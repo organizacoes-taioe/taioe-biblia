@@ -73,6 +73,7 @@ Vale para pessoas, povos e lugares, também nos comentários dos Padres.
 - Dt 20–24: os hititas (a partida dizia «heteus» em 20,17), os amorreus, os cananeus, os ferezeus, os heveus e os jebuseus, como antes; Balaão, Beor, Petor, a Mesopotâmia, Maria (a irmã de Moisés), como antes.
 - Dt 25–29: Amalec, Simeão, Levi, Judá, Issacar, José, Benjamim, Rúben, Gad, Aser, Zabulon, Dã, Neftali, Seon, Og, Hesbon, Basã, Manassés, Sodoma, Gomorra, Adamá e Seboim, como no projeto antigo e no lecionário; «os rubenitas e os gaditas» (29,7), como Dt 3.
 - Dt 30–34: Josué, filho de Num; Abarim, Nebo, Moab, Jericó, Canaã, o monte Hor, Meriba de Cades, Sin, Massa (sem acento), Faran, Seir, Jesurun, Zabulon, Issacar, Efraim, Manassés, Gad, Dã, Neftali, Aser, Galaad, Negueb, Segor, o Fasga e Bet-Fogor, como antes.
+- Js 1: Josué, filho de Num, Moisés, o Jordão, o Líbano, o Eufrates, Manassés, os rubenitas e os gaditas, como antes; os hititas (a partida dizia «heteus»). Js 1 não é lido na Missa (só no Ofício das Leituras, 2ª-feira da 10ª semana do TC).
 
 ## Vocabulário
 
@@ -410,6 +411,12 @@ Vale para pessoas, povos e lugares, também nos comentários dos Padres.
 | *heleq* / *hevel* (Dt 32,9) | a parte / o lote | | Dt 32 |
 | *merivvot qodesh* (Dt 33,2) | miríades de santos | o hebraico; a partida seguia a correção «Meriba de Cades» | Dt 33 |
 | *hofef alayv* (Dt 33,12) | ele o protege | o hebraico não traz «o Altíssimo», que a partida acrescentava | Dt 33 |
+| *mesharet Moshe* (Js 1,1) | o auxiliar de Moisés | o título de Josué; vale para Ex 24,13; 33,11 e Nm 11,28 | Js 1, a confirmar |
+| *hiskil* / *hitsliah* (Js 1,7-8) | prosperar / ser bem-sucedido | «para que prosperes aonde quer que vás», como Dt 29,8; «serás bem-sucedido no teu caminho, e então prosperarás» | Js 1 |
+| *heniah* (Js 1,13.15) | dar descanso | como Dt 3,20 e 12,10 (a partida dizia «repouso») | Js 1 |
+| *ta'arots* / *tehat* (Js 1,9) | apavorar-se / assustar-se | «não te apavores nem te assustes», como Dt 1,21.29 | Js 1 |
+| *halo tsivitikha* (Js 1,9) | Não fui eu que te ordenei? | a partida dizia «Não te mandei eu?» | Js 1 |
+| *yerushá* (Js 1,15) | possessão | «a terra da vossa possessão», como Dt 3,20; *lerishtah* (1,11) «em possessão» | Js 1 |
 
 ## Inconsistências conhecidas, para corrigir quando o capítulo entrar
 
