@@ -1,117 +1,36 @@
 {
  "livro": "josue",
  "cap": 3,
- "estado": "em preparo",
+ "estado": "em revisão",
  "atualizado": "2026-11-29",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "A travessia do Jordão",
-   "de": 1
-  }
+  {"id": "1", "titulo": "A travessia do Jordão", "de": 1}
  ],
  "texto": [
-  {
-   "s": "A travessia do Jordão"
-  },
-  {
-   "v": 1,
-   "t": "Josué levantou-se de madrugada; partiram de Setim e chegaram ao Jordão, ele e todos os filhos de Israel; e pernoitaram ali antes de atravessar."
-  },
-  {
-   "v": 2,
-   "t": "Ao fim de três dias, os oficiais passaram pelo meio do acampamento",
-   "np": 1
-  },
-  {
-   "v": 3,
-   "t": "e deram esta ordem ao povo: Quando virdes a arca da aliança do Senhor vosso Deus, levada pelos sacerdotes levitas, partireis também vós do vosso lugar e a seguireis"
-  },
-  {
-   "v": 4,
-   "t": "— haja, porém, entre vós e ela a distância de uns dois mil côvados; não vos aproximeis dela —, para que saibais o caminho por onde deveis ir, pois nunca passastes por este caminho."
-  },
-  {
-   "v": 5,
-   "t": "Josué disse ao povo: Santificai-vos, porque amanhã o Senhor fará maravilhas no meio de vós."
-  },
-  {
-   "v": 6,
-   "t": "E disse aos sacerdotes: Levantai a arca da aliança e passai à frente do povo. Eles levantaram a arca da aliança e foram à frente do povo."
-  },
-  {
-   "v": 7,
-   "t": "O Senhor disse a Josué: Hoje começarei a engrandecer-te aos olhos de todo o Israel, para que saibam que, assim como estive com Moisés, estarei contigo.",
-   "np": 1
-  },
-  {
-   "v": 8,
-   "t": "Quanto a ti, dá esta ordem aos sacerdotes que levam a arca da aliança: Quando chegardes à beira das águas do Jordão, parai no Jordão."
-  },
-  {
-   "v": 9,
-   "t": "Josué disse aos filhos de Israel: Aproximai-vos e ouvi as palavras do Senhor vosso Deus.",
-   "np": 1
-  },
-  {
-   "v": 10,
-   "t": "E acrescentou: Nisto conhecereis que o Deus vivo está no meio de vós, e que expulsará diante de vós os cananeus, os heteus, os heveus, os ferezeus, os gergeseus, os amorreus e os jebuseus:"
-  },
-  {
-   "v": 11,
-   "t": "eis que a arca da aliança do Senhor de toda a terra vai atravessar o Jordão à vossa frente."
-  },
-  {
-   "v": 12,
-   "t": "Escolhei, pois, doze homens das tribos de Israel, um homem de cada tribo;"
-  },
-  {
-   "v": 13,
-   "t": "e, logo que as plantas dos pés dos sacerdotes que levam a arca do Senhor, Senhor de toda a terra, pousarem nas águas do Jordão, as águas do Jordão serão cortadas: as águas que descem de cima pararão, formando um só dique."
-  },
-  {
-   "v": 14,
-   "t": "Quando o povo partiu das suas tendas para atravessar o Jordão, os sacerdotes que levavam a arca da aliança iam à frente do povo.",
-   "np": 1
-  },
-  {
-   "v": 15,
-   "t": "E, quando os que levavam a arca chegaram ao Jordão, e os pés dos sacerdotes que levavam a arca tocaram a beira das águas — o Jordão transborda por todas as suas margens durante todo o tempo da colheita —,"
-  },
-  {
-   "v": 16,
-   "t": "as águas que desciam de cima pararam e formaram um só dique, muito longe, junto de Adam, a cidade que fica ao lado de Sartã; e as que desciam para o mar da Arabá, o mar Salgado, escoaram-se completamente."
-  },
-  {
-   "v": 17,
-   "t": "O povo passava defronte de Jericó, e os sacerdotes que levavam a arca da aliança do Senhor estavam parados, a pé firme, em terra seca, no meio do Jordão, enquanto todo o Israel passava a pé enxuto, até que toda a nação acabou de atravessar o Jordão."
-  }
+  {"s": "A travessia do Jordão"},
+  {"v": 1, "t": "Josué levantou-se de madrugada; partiram de Setim e chegaram ao Jordão, ele e todos os filhos de Israel; e pernoitaram ali antes de atravessar."},
+  {"v": 2, "t": "Ao fim de três dias, os oficiais passaram pelo meio do acampamento", "np": 1},
+  {"v": 3, "t": "e deram esta ordem ao povo: Quando virdes a arca da aliança do Senhor vosso Deus, levada pelos sacerdotes levitas, partireis também vós do vosso lugar e a seguireis"},
+  {"v": 4, "t": "— haja, porém, entre vós e ela a distância de uns dois mil côvados; não vos aproximeis dela —, para que saibais o caminho por onde deveis ir, pois nunca passastes por este caminho."},
+  {"v": 5, "t": "Josué disse ao povo: Santificai-vos, porque amanhã o Senhor fará maravilhas no meio de vós."},
+  {"v": 6, "t": "E disse aos sacerdotes: Levantai a arca da aliança e passai à frente do povo. Eles levantaram a arca da aliança e foram à frente do povo."},
+  {"v": 7, "t": "O Senhor disse a Josué: Hoje começarei a engrandecer-te aos olhos de todo o Israel, para que saibam que, assim como estive com Moisés, estarei contigo.", "np": 1},
+  {"v": 8, "t": "Quanto a ti, dá esta ordem aos sacerdotes que levam a arca da aliança: Quando chegardes à beira das águas do Jordão, parai no Jordão."},
+  {"v": 9, "t": "Josué disse aos filhos de Israel: Aproximai-vos e ouvi as palavras do Senhor vosso Deus.", "np": 1},
+  {"v": 10, "t": "E acrescentou: Nisto conhecereis que o Deus vivo está no meio de vós, e que expulsará diante de vós os cananeus, os hititas, os heveus, os ferezeus, os gergeseus, os amorreus e os jebuseus:"},
+  {"v": 11, "t": "eis que a arca da aliança do Senhor de toda a terra vai atravessar o Jordão à vossa frente."},
+  {"v": 12, "t": "Escolhei, pois, doze homens das tribos de Israel, um homem de cada tribo;"},
+  {"v": 13, "t": "e, logo que as plantas dos pés dos sacerdotes que levam a arca do Senhor, Senhor de toda a terra, pousarem nas águas do Jordão, as águas do Jordão serão cortadas: as águas que descem de cima pararão, formando um só dique."},
+  {"v": 14, "t": "Quando o povo partiu das suas tendas para atravessar o Jordão, os sacerdotes que levavam a arca da aliança iam à frente do povo.", "np": 1},
+  {"v": 15, "t": "E, quando os que levavam a arca chegaram ao Jordão, e os pés dos sacerdotes que levavam a arca se molharam na beira das águas — o Jordão transborda por todas as suas margens durante todo o tempo da colheita —,"},
+  {"v": 16, "t": "as águas que desciam de cima pararam e formaram um só dique, muito longe, junto de Adam, a cidade que fica ao lado de Sartã; e as que desciam para o mar da Arabá, o mar Salgado, escoaram-se completamente. E o povo atravessou defronte de Jericó."},
+  {"v": 17, "t": "Os sacerdotes que levavam a arca da aliança do Senhor estavam parados, a pé firme, em terra seca, no meio do Jordão, enquanto todo o Israel passava a pé enxuto, até que toda a nação acabou de atravessar o Jordão."}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 3,
-   "texto": "A arca da aliança, cofre de madeira revestido de ouro que guardava as tábuas da Lei, era o sinal da presença do Senhor no meio do povo. Na travessia, é ela que vai à frente: quem abre o caminho é o Senhor.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 4,
-   "texto": "Dois mil côvados são cerca de um quilômetro: a distância do respeito diante do sagrado, que permitia também a todos verem a arca.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 15,
-   "texto": "A colheita da cevada, na primavera, é o tempo das cheias do Jordão, engrossado pelo degelo do Hermon.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n04",
-   "v": 16,
-   "texto": "Adam fica junto ao vau de Damiya, uns trinta quilômetros ao norte de Jericó. Ali, em 1267 e em 1927, desmoronamentos das margens represaram o rio durante horas. O texto, porém, não conta um fenômeno natural, mas um sinal: o Deus que abriu o mar Vermelho abre o Jordão.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 4, "apos": "côvados", "texto": "Dois mil côvados são cerca de um quilômetro.", "origem": "revista do projeto antigo: só a medida; saiu a interpretação"},
+  {"id": "n02", "v": 15, "apos": "colheita", "texto": "A colheita, na primavera, é o tempo das cheias do Jordão.", "origem": "revista do projeto antigo: o costume que mostra a grandeza do sinal"},
+  {"id": "n03", "v": 16, "apos": "Sartã", "texto": "Adam era uma cidade junto ao Jordão, uns trinta quilômetros rio acima de Jericó.", "origem": "revista do projeto antigo: só o lugar; saíram os desmoronamentos de 1267 e 1927 (curiosidade) e a interpretação"},
+  {"id": "n04", "v": 16, "apos": "Salgado", "texto": "O mar da Arabá, ou mar Salgado, é o mar Morto.", "origem": "nova: lugar"}
  ],
  "comentarios": {}
 }

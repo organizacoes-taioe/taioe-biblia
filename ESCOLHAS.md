@@ -75,6 +75,7 @@ Vale para pessoas, povos e lugares, também nos comentários dos Padres.
 - Dt 30–34: Josué, filho de Num; Abarim, Nebo, Moab, Jericó, Canaã, o monte Hor, Meriba de Cades, Sin, Massa (sem acento), Faran, Seir, Jesurun, Zabulon, Issacar, Efraim, Manassés, Gad, Dã, Neftali, Aser, Galaad, Negueb, Segor, o Fasga e Bet-Fogor, como antes.
 - Js 1: Josué, filho de Num, Moisés, o Jordão, o Líbano, o Eufrates, Manassés, os rubenitas e os gaditas, como antes; os hititas (a partida dizia «heteus»). Js 1 não é lido na Missa (só no Ofício das Leituras, 2ª-feira da 10ª semana do TC).
 - Js 2: Raab, como o lecionário (Mt 1,5; Hb 11,31; Tg 2,25); Setim (como Nm 25), Jericó, o mar Vermelho, os amorreus, Seon e Og, como antes. Js 2 não é lido na Missa (só no Ofício das Leituras, 3ª-feira da 10ª semana do TC).
+- Js 3–7: Adam, Sartã, o mar da Arabá (o mar Salgado), Guilgal (lecionário de Js 5,9a.10-12, 4º domingo da Quaresma, ano C), a colina dos Prepúcios, Acã, Carmi, Zabdi, Zara, Hai, Bet-Áven, Betel, Sebarim, Senaar e o vale de Acor (como Os 2,17 no lecionário); os hititas, como Js 1 (Js 3,10; a partida dizia «heteus»); Josué, filho de Num (Js 6,6; a partida dizia «Nun»).
 
 ## Vocabulário
 
@@ -424,6 +425,10 @@ Vale para pessoas, povos e lugares, também nos comentários dos Padres.
 | *elohim bashamayim mimma'al ve'al-ha'arets mittahat* (Js 2,11) | Deus em cima no céu e embaixo na terra | como Dt 4,39, de onde vem a fala | Js 2 |
 | *tiqvat hut hashani* (Js 2,18.21) | o cordão de fio escarlate / o cordão escarlate | | Js 2 |
 | *neqiyyim mishevu'atekh* (Js 2,17.20) | estaremos livres deste juramento | a partida acrescentava «se não fizeres assim», que não está no hebraico | Js 2 |
+| *ned* (Js 3,13.16) | dique | «formando um só dique», como Sl 33,7 «como num dique» | Js 3 |
+| *ḥerem* (Js 6,17–18.21; 7,1.11–13.15) | anátema / votar ao anátema | como Nm 18,14 e Js 2,10 (a partida dizia «votado ao extermínio», e só às vezes «anátema») | Js 6–7 |
+| *'akhar* / *'Akhor* (Js 6,18; 7,25–26) | trazer a desgraça / vale de Acor | a mesma palavra nos três lugares, por causa do nome do vale | Js 6–7 |
+| *vayyashba'* (Js 6,26) | fez este juramento | ao pé da letra; a partida dizia «pronunciou esta maldição», e no fim do v. 25 | Js 6 |
 
 ## Inconsistências conhecidas, para corrigir quando o capítulo entrar
 

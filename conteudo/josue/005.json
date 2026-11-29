@@ -1,134 +1,39 @@
 {
  "livro": "josue",
  "cap": 5,
- "estado": "em preparo",
+ "estado": "em revisão",
  "atualizado": "2026-11-29",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "A circuncisão em Guilgal",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "A primeira Páscoa na terra",
-   "de": 10
-  },
-  {
-   "id": "3",
-   "titulo": "O chefe do exército do Senhor",
-   "de": 13
-  }
+  {"id": "1", "titulo": "A circuncisão em Guilgal", "de": 1},
+  {"id": "2", "titulo": "A primeira Páscoa na terra", "de": 10},
+  {"id": "3", "titulo": "O chefe do exército do Senhor", "de": 13}
  ],
  "texto": [
-  {
-   "s": "A circuncisão em Guilgal"
-  },
-  {
-   "v": 1,
-   "t": "Quando todos os reis dos amorreus que estavam do outro lado do Jordão, para o ocidente, e todos os reis dos cananeus que estavam junto ao mar souberam que o Senhor tinha secado as águas do Jordão diante dos filhos de Israel até que atravessaram, desfaleceu-lhes o coração, e não houve mais ânimo neles diante dos filhos de Israel."
-  },
-  {
-   "v": 2,
-   "t": "Naquele tempo, o Senhor disse a Josué: Faze facas de pedra e circuncida de novo os filhos de Israel, pela segunda vez.",
-   "np": 1
-  },
-  {
-   "v": 3,
-   "t": "Josué fez facas de pedra e circuncidou os filhos de Israel na colina dos Prepúcios."
-  },
-  {
-   "v": 4,
-   "t": "Eis a razão por que Josué os circuncidou: todo o povo que tinha saído do Egito, os homens, todos os guerreiros, tinham morrido no deserto, pelo caminho, depois de saírem do Egito."
-  },
-  {
-   "v": 5,
-   "t": "Todo o povo que saíra estava circuncidado; mas todo o povo nascido no deserto, pelo caminho, depois da saída do Egito, não fora circuncidado."
-  },
-  {
-   "v": 6,
-   "t": "Pois os filhos de Israel andaram quarenta anos pelo deserto, até que desapareceu toda a nação, os guerreiros que tinham saído do Egito e não tinham escutado a voz do Senhor; a eles o Senhor jurara que não os deixaria ver a terra que prometera com juramento a seus pais dar-nos, terra onde corre leite e mel."
-  },
-  {
-   "v": 7,
-   "t": "Foram os seus filhos, que ele suscitou em lugar deles, que Josué circuncidou; eram incircuncisos, porque não os tinham circuncidado pelo caminho."
-  },
-  {
-   "v": 8,
-   "t": "Quando acabaram de circuncidar toda a nação, ficaram no seu lugar, no acampamento, até se curarem."
-  },
-  {
-   "v": 9,
-   "t": "E o Senhor disse a Josué: Hoje tirei de cima de vós a vergonha do Egito. Por isso aquele lugar se chama Guilgal até o dia de hoje."
-  },
-  {
-   "s": "A primeira Páscoa na terra"
-  },
-  {
-   "v": 10,
-   "t": "Os filhos de Israel acamparam em Guilgal e celebraram a Páscoa no décimo quarto dia do mês, à tarde, nas planícies de Jericó.",
-   "np": 1
-  },
-  {
-   "v": 11,
-   "t": "E, no dia seguinte à Páscoa, comeram dos produtos da terra, pães ázimos e grãos tostados, naquele mesmo dia."
-  },
-  {
-   "v": 12,
-   "t": "O maná cessou no dia seguinte, quando comeram dos produtos da terra; e os filhos de Israel não tiveram mais maná, mas comeram, naquele ano, dos frutos da terra de Canaã."
-  },
-  {
-   "s": "O chefe do exército do Senhor"
-  },
-  {
-   "v": 13,
-   "t": "Estando Josué perto de Jericó, levantou os olhos e viu um homem de pé diante dele, com a espada desembainhada na mão. Josué foi ter com ele e perguntou-lhe: És dos nossos ou dos nossos inimigos?",
-   "np": 1
-  },
-  {
-   "v": 14,
-   "t": "Ele respondeu: Não; mas eu sou o chefe do exército do Senhor, e acabo de chegar."
-  },
-  {
-   "v": 15,
-   "t": "Josué prostrou-se com o rosto por terra, adorou e disse-lhe: Que diz o meu senhor ao seu servo?"
-  },
-  {
-   "v": 16,
-   "t": "O chefe do exército do Senhor disse a Josué: Tira as sandálias dos pés, porque o lugar em que estás é santo. E Josué assim fez."
-  }
+  {"s": "A circuncisão em Guilgal"},
+  {"v": 1, "t": "Quando todos os reis dos amorreus que estavam do outro lado do Jordão, para o ocidente, e todos os reis dos cananeus que estavam junto ao mar souberam que o Senhor tinha secado as águas do Jordão diante dos filhos de Israel até que atravessaram, desfaleceu-lhes o coração, e não houve mais ânimo neles diante dos filhos de Israel."},
+  {"v": 2, "t": "Naquele tempo, o Senhor disse a Josué: Faze facas de pedra e circuncida de novo os filhos de Israel, pela segunda vez.", "np": 1},
+  {"v": 3, "t": "Josué fez facas de pedra e circuncidou os filhos de Israel na colina dos Prepúcios."},
+  {"v": 4, "t": "Eis a razão por que Josué os circuncidou: todo o povo que tinha saído do Egito, os homens, todos os guerreiros, tinham morrido no deserto, pelo caminho, depois de saírem do Egito."},
+  {"v": 5, "t": "Todo o povo que saíra estava circuncidado; mas todo o povo nascido no deserto, pelo caminho, depois da saída do Egito, não fora circuncidado."},
+  {"v": 6, "t": "Pois os filhos de Israel andaram quarenta anos pelo deserto, até que desapareceu toda a nação, os guerreiros que tinham saído do Egito e não tinham escutado a voz do Senhor; a eles o Senhor jurara que não os deixaria ver a terra que prometera com juramento a seus pais dar-nos, terra que mana leite e mel."},
+  {"v": 7, "t": "Foram os seus filhos, que ele suscitou em lugar deles, que Josué circuncidou; eram incircuncisos, porque não os tinham circuncidado pelo caminho."},
+  {"v": 8, "t": "Quando acabaram de circuncidar toda a nação, ficaram no seu lugar, no acampamento, até se curarem."},
+  {"v": 9, "t": "E o Senhor disse a Josué: Hoje tirei de cima de vós a vergonha do Egito. Por isso aquele lugar se chama Guilgal até o dia de hoje."},
+  {"s": "A primeira Páscoa na terra"},
+  {"v": 10, "t": "Os filhos de Israel acamparam em Guilgal e celebraram a Páscoa no décimo quarto dia do mês, à tarde, nas planícies de Jericó.", "np": 1},
+  {"v": 11, "t": "E, no dia seguinte à Páscoa, comeram dos produtos da terra, pães ázimos e grãos tostados, naquele mesmo dia."},
+  {"v": 12, "t": "O maná cessou no dia seguinte, quando comeram dos produtos da terra; e os filhos de Israel não tiveram mais maná, mas comeram, naquele ano, dos frutos da terra de Canaã."},
+  {"s": "O chefe do exército do Senhor"},
+  {"v": 13, "t": "Estando Josué perto de Jericó, levantou os olhos e viu um homem de pé diante dele, com a espada desembainhada na mão. Josué foi ter com ele e perguntou-lhe: És dos nossos ou dos nossos inimigos?", "np": 1},
+  {"v": 14, "t": "Ele respondeu: Não; mas eu sou o chefe do exército do Senhor, e acabo de chegar."},
+  {"v": 15, "t": "Josué prostrou-se com o rosto por terra, adorou e disse-lhe: Que diz o meu senhor ao seu servo?"},
+  {"v": 16, "t": "O chefe do exército do Senhor disse a Josué: Tira as sandálias dos pés, porque o lugar em que estás é santo. E Josué assim fez."}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 2,
-   "texto": "Facas de pedra: o rito conserva um instrumento mais antigo que o metal. Pela segunda vez não quer dizer que se circuncidassem os já circuncidados, mas que se retomava no povo o rito interrompido no deserto, como explicam os versículos seguintes.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 9,
-   "texto": "Tirei, em hebraico galloti, soa como Guilgal: o nome do lugar é explicado por um jogo de palavras, como tantas vezes na Bíblia.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 12,
-   "texto": "O maná acompanhou o povo durante os quarenta anos do deserto e cessa quando a terra dá o seu pão. A Igreja leu no maná uma figura da Eucaristia, pão do caminho até a terra definitiva.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n04",
-   "v": 14,
-   "texto": "Não: a pergunta de Josué está mal posta. O Senhor não é de um partido; é Israel que tem de estar do lado dele.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n05",
-   "v": 16,
-   "texto": "São as palavras ditas a Moisés diante da sarça: Josué é confirmado como sucessor de Moisés. A Nova Vulgata divide em dois versículos, 14 e 15, o que o hebraico conta como um só; por isso o capítulo tem um versículo a mais que em outras Bíblias.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 2, "apos": "facas de pedra", "texto": "O rito conservava as facas de pedra, mais antigas que as de metal.", "origem": "revista do projeto antigo: saiu a explicação de «pela segunda vez», que os vv. 4–7 já dão"},
+  {"id": "n02", "v": 9, "apos": "Guilgal", "texto": "Em hebraico, o nome Guilgal soa como «tirei» (ao pé da letra, «fiz rolar»): daí o nome do lugar.", "origem": "revista do projeto antigo: o jogo de palavras sem o qual o «por isso» não se entende"},
+  {"id": "n03", "v": 15, "texto": "A numeração segue a Nova Vulgata, que divide em dois (vv. 14 e 15) um versículo de outras Bíblias; por isso o capítulo tem aqui um versículo a mais.", "origem": "revista do projeto antigo: a numeração"},
+  {"id": "n04", "v": 16, "apos": "santo", "texto": "São as palavras que Deus disse a Moisés diante da sarça ardente.", "origem": "revista do projeto antigo: a referência principal; saiu a interpretação"}
  ],
  "comentarios": {}
 }
