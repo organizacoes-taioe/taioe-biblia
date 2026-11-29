@@ -1,0 +1,56 @@
+{
+ "livro": "josue",
+ "cap": 1,
+ "estado": "em revisão",
+ "atualizado": "2026-11-28",
+ "trechos": [
+  {"id": "1", "titulo": "O Senhor encarrega Josué", "de": 1},
+  {"id": "2", "titulo": "Josué manda preparar a travessia", "de": 10},
+  {"id": "3", "titulo": "As tribos do outro lado do Jordão", "de": 12}
+ ],
+ "texto": [
+  {"s": "O Senhor encarrega Josué"},
+  {"v": 1, "t": "Depois da morte de Moisés, servo do Senhor, o Senhor falou a Josué, filho de Num, o auxiliar de Moisés, e lhe disse:"},
+  {"v": 2, "t": "Moisés, meu servo, morreu. Agora, pois, levanta-te e atravessa este Jordão, tu e todo este povo, para a terra que eu vou dar a eles, aos filhos de Israel."},
+  {"v": 3, "t": "Eu vos dei todo lugar que a planta do vosso pé pisar, como disse a Moisés."},
+  {"v": 4, "t": "Desde o deserto e este Líbano até o grande rio, o rio Eufrates, toda a terra dos hititas, e até o mar Grande, para o lado do poente, será o vosso território."},
+  {"v": 5, "t": "Ninguém te poderá resistir todos os dias da tua vida: como estive com Moisés, estarei contigo; não te deixarei nem te abandonarei."},
+  {"v": 6, "t": "Sê forte e corajoso, porque tu darás a este povo em herança a terra que jurei a seus pais que lhes daria.", "np": 1},
+  {"v": 7, "t": "Somente sê forte e muito corajoso, para cuidares de cumprir toda a lei que Moisés, meu servo, te ordenou. Não te desvies dela nem para a direita nem para a esquerda, para que prosperes aonde quer que vás."},
+  {"v": 8, "t": "Que este livro da lei não se aparte da tua boca; medita nele dia e noite, para cuidares de cumprir tudo o que nele está escrito: então serás bem-sucedido no teu caminho, e então prosperarás."},
+  {"v": 9, "t": "Não fui eu que te ordenei? Sê forte e corajoso; não te apavores nem te assustes, porque o Senhor teu Deus está contigo aonde quer que vás."},
+  {"s": "Josué manda preparar a travessia"},
+  {"v": 10, "t": "Então Josué deu ordem aos oficiais do povo, dizendo:"},
+  {"v": 11, "t": "Passai pelo meio do acampamento e dai esta ordem ao povo: Preparai provisões, porque daqui a três dias atravessareis este Jordão, para entrardes e tomardes posse da terra que o Senhor vosso Deus vos dá em possessão."},
+  {"s": "As tribos do outro lado do Jordão"},
+  {"v": 12, "t": "Aos rubenitas, aos gaditas e à meia tribo de Manassés, Josué disse:"},
+  {"v": 13, "t": "Lembrai-vos da palavra que Moisés, servo do Senhor, vos ordenou, dizendo: O Senhor vosso Deus vos concede descanso e vos dá esta terra."},
+  {"v": 14, "t": "As vossas mulheres, os vossos pequenos e o vosso gado ficarão na terra que Moisés vos deu do outro lado do Jordão; mas vós, todos os guerreiros valentes, passareis armados à frente de vossos irmãos e os ajudareis,"},
+  {"v": 15, "t": "até que o Senhor dê descanso a vossos irmãos, como a vós, e também eles tomem posse da terra que o Senhor vosso Deus lhes dá. Então voltareis à terra da vossa possessão e tomareis posse dela, a terra que Moisés, servo do Senhor, vos deu do outro lado do Jordão, para o nascente."},
+  {"v": 16, "t": "Eles responderam a Josué: Faremos tudo o que nos ordenaste e iremos aonde quer que nos enviares.", "np": 1},
+  {"v": 17, "t": "Assim como obedecemos em tudo a Moisés, assim também te obedeceremos; somente esteja contigo o Senhor teu Deus, como esteve com Moisés."},
+  {"v": 18, "t": "Todo aquele que se rebelar contra as tuas ordens e não obedecer às tuas palavras, em tudo o que lhe ordenares, será morto. Somente sê forte e corajoso."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Num", "texto": "Josué e Jesus são o mesmo nome hebraico, que quer dizer «o Senhor salva».", "origem": "revista do projeto antigo: só o nome, que sustenta a leitura dos Padres"},
+  {"id": "n02", "v": 4, "apos": "Grande", "texto": "O mar Grande é o Mediterrâneo. Israel só chegou perto dessas fronteiras no tempo de Davi e de Salomão.", "origem": "revista do projeto antigo"},
+  {"id": "n03", "v": 8, "apos": "lei", "texto": "É o livro que Moisés escreveu e entregou aos levitas, para ser guardado ao lado da arca da aliança (Dt 31,24-26).", "origem": "nova: situa o leitor"},
+  {"id": "n04", "v": 13, "apos": "dizendo", "texto": "É a condição que Moisés pôs a essas tribos ao lhes dar a terra a leste do Jordão (Nm 32; Dt 3,18-20).", "origem": "revista do projeto antigo: situa o leitor"}
+ ],
+ "comentarios": {},
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "mesharet",
+    "ref": "Js 1,1",
+    "titulo": "*Mesharet Moshe*: «o auxiliar de Moisés», «o servidor» ou «o ajudante»?",
+    "contexto": "O hebraico é quem serve de perto a um chefe, e é o título de Josué antes de suceder a Moisés. A Vulgata diz *minister Moysi*, e os Padres comentam a palavra (Teodoreto pergunta por que «ministro»; Ambrósio vê nele o discípulo). O projeto antigo dizia «auxiliar» aqui e «ajudante» em Ex 33,11. A escolha vale também para Ex 24,13; 33,11 e Nm 11,28.",
+    "opcoes": [
+     {"id": "a", "texto": "«o auxiliar de Moisés»", "nota": "Diz bem o encargo de quem ajuda o chefe, sem parecer criado.", "recomendada": true},
+     {"id": "b", "texto": "«o servidor de Moisés»", "nota": "Guarda o verbo «servir», mais perto do *minister* que os Padres comentam; fica perto de «servo» (Moisés, servo do Senhor), que é outra palavra."},
+     {"id": "c", "texto": "«o ajudante de Moisés»", "nota": "Como Ex 33,11 no projeto antigo; soa mais modesto."}
+    ]
+   }
+  ]
+ }
+}
