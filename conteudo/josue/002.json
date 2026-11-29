@@ -1,0 +1,59 @@
+{
+ "livro": "josue",
+ "cap": 2,
+ "estado": "em revisão",
+ "atualizado": "2026-11-28",
+ "trechos": [
+  {"id": "1", "titulo": "Raab esconde os espiões", "de": 1},
+  {"id": "2", "titulo": "A confissão de Raab e o juramento", "de": 8},
+  {"id": "3", "titulo": "O cordão escarlate", "de": 15}
+ ],
+ "texto": [
+  {"s": "Raab esconde os espiões"},
+  {"v": 1, "t": "Josué, filho de Num, enviou secretamente de Setim dois homens como espiões, dizendo: Ide, examinai a terra e Jericó. Eles foram e entraram na casa de uma prostituta chamada Raab, e ali se alojaram."},
+  {"v": 2, "t": "Disseram ao rei de Jericó: Eis que uns homens dos filhos de Israel vieram aqui esta noite para explorar a terra."},
+  {"v": 3, "t": "O rei de Jericó mandou dizer a Raab: Faze sair os homens que vieram a ti e entraram na tua casa, porque vieram explorar toda a terra."},
+  {"v": 4, "t": "Mas a mulher tomou os dois homens e os escondeu; e disse: É verdade, esses homens vieram a mim, mas eu não sabia de onde eram;"},
+  {"v": 5, "t": "e, quando a porta da cidade ia ser fechada, ao escurecer, os homens saíram; não sei para onde foram. Persegui-os depressa, e os alcançareis."},
+  {"v": 6, "t": "Ela, porém, os tinha feito subir ao terraço e os escondera debaixo dos talos de linho que tinha estendidos sobre o terraço."},
+  {"v": 7, "t": "Os homens os perseguiram pelo caminho do Jordão, até os vaus; e, logo que saíram os perseguidores, fecharam a porta."},
+  {"s": "A confissão de Raab e o juramento"},
+  {"v": 8, "t": "Eles ainda não se tinham deitado, quando ela subiu ao terraço onde estavam"},
+  {"v": 9, "t": "e disse aos homens: Sei que o Senhor vos deu esta terra, que o terror de vós caiu sobre nós, e que todos os habitantes da terra desfalecem diante de vós."},
+  {"v": 10, "t": "Pois ouvimos como o Senhor secou as águas do mar Vermelho diante de vós, quando saístes do Egito, e o que fizestes aos dois reis dos amorreus do outro lado do Jordão, a Seon e a Og, que votastes ao anátema."},
+  {"v": 11, "t": "Ao ouvirmos isso, o nosso coração desfaleceu, e ninguém mais tem ânimo diante de vós, porque o Senhor vosso Deus é Deus em cima no céu e embaixo na terra."},
+  {"v": 12, "t": "Agora, pois, jurai-me pelo Senhor que, assim como eu vos tratei com bondade, também vós tratareis com bondade a casa de meu pai; e dai-me um sinal seguro"},
+  {"v": 13, "t": "de que deixareis com vida meu pai e minha mãe, meus irmãos e minhas irmãs, e tudo o que é deles, e nos livrareis da morte."},
+  {"v": 14, "t": "Os homens lhe responderam: A nossa vida responde pela vossa até a morte, contanto que não divulgueis este nosso assunto; e, quando o Senhor nos der a terra, usaremos contigo de bondade e de fidelidade."},
+  {"s": "O cordão escarlate"},
+  {"v": 15, "t": "Então ela os desceu com uma corda pela janela, porque a sua casa ficava na parede da muralha, e ela morava na muralha."},
+  {"v": 16, "t": "E disse-lhes: Ide para a montanha, para que os perseguidores não vos encontrem; escondei-vos ali três dias, até que eles voltem; depois seguireis o vosso caminho."},
+  {"v": 17, "t": "Os homens lhe disseram: Estaremos livres deste juramento que nos fizeste jurar:", "np": 1},
+  {"v": 18, "t": "quando entrarmos na terra, atarás este cordão de fio escarlate à janela pela qual nos desceste, e reunirás contigo em casa teu pai, tua mãe, teus irmãos e toda a família de teu pai."},
+  {"v": 19, "t": "Todo aquele que sair pelas portas da tua casa para a rua, o seu sangue cairá sobre a sua cabeça, e nós seremos inocentes; mas todo aquele que estiver contigo em casa, o seu sangue cairá sobre a nossa cabeça, se alguém puser a mão nele."},
+  {"v": 20, "t": "E, se divulgares este nosso assunto, estaremos livres do juramento que nos fizeste jurar."},
+  {"v": 21, "t": "Ela respondeu: Seja como dizeis. E despediu-os, e eles partiram; e ela atou o cordão escarlate à janela."},
+  {"v": 22, "t": "Eles partiram e foram para a montanha, e ficaram ali três dias, até que voltaram os perseguidores; estes os procuraram por todo o caminho, mas não os encontraram.", "np": 1},
+  {"v": 23, "t": "Então os dois homens voltaram, desceram da montanha, passaram o rio e foram ter com Josué, filho de Num; e contaram-lhe tudo o que lhes tinha acontecido."},
+  {"v": 24, "t": "E disseram a Josué: O Senhor entregou toda a terra em nossas mãos, e também todos os habitantes da terra desfalecem diante de nós."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Setim", "texto": "Setim, nas estepes de Moab, em frente a Jericó, foi o último acampamento de Israel antes de atravessar o Jordão.", "origem": "revista do projeto antigo: só o lugar; saiu Raab no Novo Testamento (os comentários tratam disso)"},
+  {"id": "n02", "v": 6, "apos": "terraço", "texto": "As casas tinham o teto plano, usado como terraço; ali se punham a secar os talos de linho depois da colheita.", "origem": "nova: costume que explica o esconderijo"}
+ ],
+ "comentarios": {},
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "hesed-entre-pessoas",
+    "ref": "Js 2,12.14",
+    "titulo": "*Hesed* entre pessoas: «bondade» ou «misericórdia»?",
+    "contexto": "Raab diz que tratou os espiões com *hesed* e pede o mesmo para a sua família; eles prometem *hesed ve'emet*. Quando é o *hesed* de Deus, fixamos «misericórdia» (Sl 33). Entre pessoas, o projeto antigo diz «bondade» (Gn 24,12; 40,14; 47,29). A Vulgata e os Padres leem *misericordia* aqui. A escolha vale para o *hesed* entre pessoas na Bíblia inteira (Gn 21,23; 24,49; Jz 1,24; Rt 1,8; 2Sm 9,1…).",
+    "opcoes": [
+     {"id": "a", "texto": "«assim como eu vos tratei com bondade… usaremos contigo de bondade e de fidelidade»", "nota": "O natural entre pessoas, como no Gênesis do projeto antigo.", "recomendada": true},
+     {"id": "b", "texto": "«assim como eu usei de misericórdia convosco… usaremos contigo de misericórdia e de fidelidade»", "nota": "A mesma palavra do *hesed* de Deus, como a Vulgata, que os Padres comentam."}
+    ]
+   }
+  ]
+ }
+}
