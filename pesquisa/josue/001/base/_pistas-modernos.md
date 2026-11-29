@@ -1,0 +1,10 @@
+# Pistas (modernos)
+
+- Catecismo § 120: cita o nome de Josué sem versículo (lista do cânon ou teofanias; pista geral) — https://www.vatican.va/archive/cathechism_po/index_new/p1s1c2_50-141_po.html
+- Catecismo § 707: cita o nome de Josué sem versículo (lista do cânon ou teofanias; pista geral) — https://www.vatican.va/archive/cathechism_po/index_new/p1s2cap3_683-1065_po.html
+- Missal antigo, sábado das Têmporas da Quaresma (Quad6-6, também em Quad6-6r): Dt 31,22-30 fala de Josué e do «Confortare et esto robustus» (eco de Js 1,6-9; é Deuteronômio, não Josué) — https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Quad6-6.txt
+- Missal antigo, quarta-feira da 1ª semana da Quaresma (Quad1-3): Ex 24,12-18 nomeia «Josue minister ejus» — https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Quad1-3.txt
+- Bento XVI, Audiência geral de 2012-05-02 (a oração de Santo Estêvão, At 7): cita de passagem Josué ao lado de Davi e Salomão, ligados à construção do templo (At 7,45; pista geral) — https://www.vatican.va/content/benedict-xvi/pt/audiences/2012/documents/hf_ben-xvi_aud_20120502.html
+- Santo Tomás de Aquino, *Suma* I-II q. 105 a. 1: Josué posto à frente do povo no lugar de Moisés (Js 1) — https://www.newadvent.org/summa/2105.htm
+- Papas (João Paulo II, Bento XVI, Francisco, Leão XIV): busca no vatican.va (WebSearch e leitura de Angelus dos domingos em que Js 5 e Js 24 são lidos, 21º dom. B e 4º da Quaresma C; audiências, homilias da Terra Santa de 2000, 2009 e 2014) não achou comentário dedicado a Josué, Raab ou Jericó; só o item acima. A busca interna do vatican.va («Josué», «Raab») não foi feita (não há como raspá-la): fazer à mão antes do capítulo.
+- Santo Tomás, *Suma* II-II q. 110 (a mentira) não cita Raab no texto do New Advent (conferido); a mentira de Raab (Js 2) aparece em Agostinho (*Contra mendacium*) e Gregório (*Moralia* XVIII), que são de outros grupos. Afonso de Ligório, Francisco de Sales, Bossuet, Newman, Belarmino: não se achou passagem clara sobre Josué que desse para localizar com URL (nenhuma fabricada).

@@ -1,0 +1,18 @@
+# Aphrahat, Demonstration 14: A Petition - ܬܚܘܝܬܐ ܕܦܝܣܐ
+- Autor: Aphrahat
+- Obra: Demonstration 14: A Petition - ܬܚܘܝܬܐ ܕܦܝܣܐ
+- Passagem: Js 24 (vv. 8, por citação da Peshitta; ver Nota)
+- Edição: Aphraatis Sapientis Persae Demonstrationes; JeanParisot 1894 (TEI CC BY 4.0; texto de base de domínio público)
+- Fonte: https://syriaccorpus.org/14
+- Cobre: 1 bloco(s) do texto siríaco em que o script reconheceu citação de Js 24, com um bloco de contexto antes e depois (► = bloco do achado)
+- Oriental: sim
+- Língua: syr
+- Baixado: 2026-11-28, por pesquisa/ferramentas/base/js-ori-siriaco.py
+
+> Achado por máquina (4-gramas e 3-gramas raros da Peshitta de Josué, ETCBC): o bloco marcado cita ou lembra o versículo, mas pode ser citação de paralelo (Dt, Nm, Sl, Hb) e o mesmo bloco pode servir a vários capítulos de Josué (listas das façanhas de Josué: Afraates, Dem. 3, 14). Siríaco sem tradução: ver a tradução inglesa/latina da edição no corpus. Só entram blocos com nome de Josué/Raab/Jericó/Gabaon/Acã/Guilgal ou com dois ou mais versículos reconhecidos.
+
+**[bloco 46, pág. ?, seção 23; versículos de Js 24 reconhecidos: 8; nomes: 1]**
+
+  23
+► ܘܗܝ ܟܠܗ ܐܪܥܐ ܘܗܘ ܟܠܗ ܦܪܕܝܣܐ ܠܐ ܣܦܩ ܠܝܥܢܘܬܐ ܕܥܠܬ ܥܠ ܐܕܡ ܥܕܡܐ ܕܐܬܪܓܪܓ ܕܐܦ ܡܢ ܕܐܬܦܩܕ ܢܣܒ ܘܢܐܟܘܠ܂ ܘܡܛܠ ܝܥܢܘܬܐ ܥܣܘ ܙܒܢ ܒܘܟܪܘܬܗ ܘܐܣܬܠܝ ܐܦ ܡܢ ܒܘܪܟܬܐ܂ ܘܡܛܠ ܝܥܢܘܬܗ ܕܦܪܥܘܢ ܚܪܒܬ ܐܪܥܐ ܕܡܨܪܝܢ ܘܠܐ ܣܦܩ ܠܝܥܢܘܬܗ ܟܠܗ ܥܡܐ ܕܡܕܒܪ ܗܘܐ ܐܠܐ ܘܐܦ ܠܐܝܣܪܝܠ ܨܒܐ ܠܡܟܒܫ ܒܥܒܕܘܬܐ܂ ܘܐܦ ܒ̈ܢܝ ܐܗܪܘܢ ܕܐܬܝܥܢܘ ܐܣܬܠܝܘ ܡܢ ܟܗܢܘܬܐ܂ ܘܒ̈ܢܝ ܐܝܣܪܝܠ ܕܪܓܘ ܡܐܟܘܠܬܐ ܒܝܥܢܘܬܐ ܒܙܒܢ ܙܒܢ܂ ܣܠܩ ܒܗܘܢ ܪܘܓܙܐ ܡܘܬܢܐ ܘܚܘܘ̈ܬܐ ܘܡܚ̈ܘܬܐ ܐܚܪ̈ܢܝܬܐ ܕܓܢܣ ܓܢܣ܂ ܘܐܦ ܥܟܪ ܡܛܠ ܪܓܬܐ ܕܝܥܢܘܬܐ ܐܬܪܓܡ ܒܟܐ̈ܦܐ ܘܐܒܕ ܡܢ ܓܘ ܥܡܗ܂ ܘܟܗ̈ܢܐ ܪ̈ܫܝܥܐ ܒܢ̈ܝ ܥܠܝ܂ ܝܥܢܘܬܐ ܐܘܒܕܬ ܐܢܘܢ ܡܢ ܚܝܝܗ̈ܘܢ܂ ܘܫܐܘܠ ܡܠܟܐ ܓܒܝܐ ܕܥܡܐ ܥܠ ܕܐܬܝܥܢ ܒܚܪܡܐ ܕܥܡܠܝܩ ܢܦܠ ܡܢ ܪܒܘܬܗ ܘܐܨܛܪܝܬ ܡܠܟܘܬܗ܂ ܘܐܚܒ ܒܪ ܥܡܪܝ ܡܠܟܐ ܕܐܝܣܪܝܠ ܪܓ ܘܢܣܒ ܟܪܡܗ ܕܢܒܘܬ܂ ܘܢܦܠ ܒܩܪܒܐ ܒܪܡܬ ܓܠܥܕ܂ ܘܓܚܙܝ ܬܘܒ ܬܠܡܝܕܗ ܕܐܠܝܫܥ ܝܥܢܘܬܗ ܓܪܒܐ ܐܠܒܫܬܗ܂ ܝܥܢܘܬܐ ܩܛܠܬ ܣܓܝܐ̈ܐ ܘܣܪܩܬ ܐܢܘܢ ܡܢ ܚܝܝ̈ܗܘܢ܂ ܝܗܘܕܐ ܐܣܟܪܘܛܐ ܡܢ ܬܪ̈ܥܣܪܬܐ ܠܐ ܣܒܥܬ ܝܥܢܘܬܗ ܕܓܢܒ ܗܘܐ ܥܕܡܐ ܕܢܣܒ ܕܡ̈ܝ ܝܩܝܪܐ ܘܒܗ ܒܝܥܢܘܬܐ ܐܬܦܪܫ ܡܢ ܬܠܡ̈ܝܕܐ ܚܒܪ̈ܘܗܝ܂ ܘܐܦ ܠܚܢܢܝܐ ܙܟܬܗ ܝܥܢܘܬܐ ܘܐܬܚܙܝܬ ܒܗ ܬܕܡܘܪܬܐ ܩܕܡ ܪ̈ܓܠܝܗܘܢ ܕܫܠܝ̈ܚܐ܀
+  24

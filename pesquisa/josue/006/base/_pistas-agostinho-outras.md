@@ -1,0 +1,10 @@
+# Pistas (agostinho-outras)
+
+- Santo Agostinho, Contra Faustum Manichaeum, PL 42, col. 0271 (Js 6; aprox., por palavra-chave ou nota de Migne): «…Videat in Jericho tanquam in hoc mortali saeculo meretricem, de qualibus…» (https://mlat.uzh.ch/browser/cps_2.AugHip.CoFaMa)
+- Santo Agostinho, Enarrationes in Psalmos (Sl 1–79), PL 36, col. 0553 (Js 6; aprox., por palavra-chave ou nota de Migne): «…Judaeus enim erat, de Jerusalem descendebat Jericho: transiit sacerdos,…» (https://mlat.uzh.ch/browser/cps_2.AugHip.EnInPs)
+- Santo Agostinho, Enarrationes in Psalmos (Sl 1–79), PL 36, col. 0637 (Js 6; aprox., por palavra-chave ou nota de Migne): «…stabunt. Circuit arca muros Jericho: veniet tempus septimo arcae circuitu,…» (https://mlat.uzh.ch/browser/cps_2.AugHip.EnInPs)
+- Santo Agostinho, Enarrationes in Psalmos (Sl 80–150), PL 37, col. 1105 (Js 6; aprox., por palavra-chave ou nota de Migne): «…quae ista est meretrix, illa in Jericho meretrix quae suscepit nuntios…» (https://mlat.uzh.ch/browser/cps_2.AugHip.EnInPs2)
+- Santo Agostinho, Enarrationes in Psalmos (Sl 80–150), PL 37, col. 1542 (Js 6; aprox., por palavra-chave ou nota de Migne): «…de illa superna Jerusalem, unde quidam descendens in Jericho incidit in…» (https://mlat.uzh.ch/browser/cps_2.AugHip.EnInPs2)
+- Santo Agostinho, Epistolae, PL 33, col. 0183 (Js 6; aprox., por palavra-chave ou nota de Migne): «…quem occiderat holocaustum faceret[157]. Et in Jesu Nave de Jericho, ut…» (https://mlat.uzh.ch/browser/cps_2.AugHip.Episto36)
+- Santo Agostinho, Epistolae, PL 33, col. 0185 (Js 6; aprox., por palavra-chave ou nota de Migne): «…ligna ad holocaustum adhiberi; et de Jericho, ut omne aurum, argentum,…» (https://mlat.uzh.ch/browser/cps_2.AugHip.Episto36)
+- Santo Agostinho, Epistolae, PL 33, col. 0209 (Js 6; aprox., por palavra-chave ou nota de Migne): «…Unde et illius civitatis muri, quae Jericho appellatur, quae in hebraeo…» (https://mlat.uzh.ch/browser/cps_2.AugHip.Episto36)
