@@ -1,0 +1,16 @@
+# Orígenes, escólios e fragmentos gregos sobre Josué
+- Autor: Orígenes (c. 185–c. 253), escólios de cadeia e fragmentos gregos das homilias
+- Obra: Adnotationes e Selecta in Jesum Nave; fragmentos gregos das Homiliae in Jesu Nave
+- Passagem: Js 22; In Jesu Nave homiliae, fragmentos gregos
+- Edição: PG 17, 36–37 (Adnotationes); PG 12, 820–824 (Selecta); GCS 30, Baehrens 1921 (os fragmentos das homilias, paginação da GCS)
+- Fonte: https://khazarzar.skeptik.net/pgm/PG_Migne/Origenes_PG%2011-17/Selecta%20in%20Jesum%20Nave.pdf ; https://khazarzar.skeptik.net/pgm/PG_Migne/Origenes_PG%2011-17/Adnotationes%20in%20Jesum%20filium%20Nave.pdf ; https://khazarzar.skeptik.net/pgm/PG_Migne/Origenes_PG%2011-17/In%20Jesu%20Nave%20homiliae.pdf
+- Cobre: os escólios e fragmentos gregos que tratam deste capítulo (atribuição de capítulo pela leitura do assunto)
+- Oriental: sim
+- Língua: grc
+- Baixado: 2026-11-28, por pesquisa/ferramentas/base/js-grc-origenes.py
+
+> Texto grego da «Ψηφιακή Πατρολογία» (Univ. do Egeu, 2006; uso livre com a fonte indicada). As Adnotationes e a Selecta são glosas de cadeia: a atribuição a Orígenes é incerta. Os fragmentos das homilias trazem a paginação da GCS (número solto = página; «.20» = linha 20); o texto completo das homilias é o latim de Rufino (arquivo origenes-homilias-in-iesu-nave.md). Cuidado: o mesmo grego aparece na catena de Procópio de Gaza (citar Orígenes).
+
+**[Orígenes, In Jesu Nave homiliae, fragmentos gregos (GCS 30, pp. 460–463): Js 22 (o altar dos de além do Jordão)]**
+
+460 «Τότε συνεκάλεσεν Ἰησοῦς τοὺς υἱοὺς Ῥουβήν». Ἀπολύονται οἱ πέραν Ἰορδάνου κληρονομήσαντες.Ὅταν γὰρ ἀπολαύωμεν τὰς ἐπαγγελίας οἱ ὑπὸ τῷ Ἰησοῦ στρατευόμενοι καὶ συγκάμωσιν ἡμῖν οἱ ὑπὸ Μωϋσέως λαβόντες τὴν κληρονομίαν, οὔπω δὲ κατοικήσαντες ἐν αὐτῇ, ἀπολύονται ἕκαστος εἰς τὰ ἴδια μετὰ τῶν τελῶν τῶν ὑπὸ Ἰησοῦ διδομένων, ὡς ἂν ἕκαστος κατοικήσῃ ἐν εἰρήνῃ παντὸς πολέμου καθαιρεθέντος. Οὗτοι δὲ καὶ μέγαν οἰκοδομοῦσι βωμὸν καὶ ἀπόστασιν ἐγκληθέν τες ἀπολογοῦνται, ὡς τὸ θυσιαστήριόν ἐστιν, ὅπου Ἰησοῦς ἄρχει, ἐκείνου 461.20 δὲ τοῦτο μίμημά τε καὶ σύμβολον· ὡς ἂν μὴ τοὺς ἐκτὸς Ἰορδάνου ξένους μετὰ χρόνον οἱ ἐντὸς εἶναι νομίσωσιν, κωλύοντες αὐτοὺς τῆς τοῦ ἱεροῦ μετοχῆς. ∆ηλοῖ δὲ ταῦτα, ὡς ὁ λαὸς τῆς περιτομῆς ὁ πρό τερος, οἱ υἱοὶ Ῥουβὴν τοῦ πρωτοτόκου, οἱ υἱοὶ Γὰδ ἄλλου πρωτοτό κου, οἱ υἱοὶ Μανασσῆ ἄλλου πρωτοτόκου (κατὰ χρόνον δηλονότι) 462 ποιοῦσι βωμὸν οὐ τὸν ἀληθινόν, ἀλλὰ σύμβολον· ἵνα μὴ διέλωμεν αὐτοὺς ἀπ' ἐκείνων. Ἀδελφοὶ γὰρ ἡμῶν οἱ πρὸ τῆς παρουσίας Ἰουδαῖοι καὶ τὸ ἀληθινὸν μυστήριον ᾔδεσαν ὡς οὐκ ἔχουσιν. Ἀλλ' αἱ παλαιαὶ θυσίαι τῶν ἀληθινῶν τύπος ἐτύγχανον, ὅπου ἦν Ἰησοῦς. Ἀμφότεροι τοίνυν γινόμεθα «μία ποίμνη, εἷς ποιμήν». Ὡς γὰρ πάλαι ἀπέθνησκεν ὁ λαὸς καὶ ἦλθεν Ἀαρὼν καὶ ἔστη μεταξὺ τῶν τεθνη κότων καὶ τῶν ζώντων καὶ ἀπὸ τῶν λοιπῶν τὸν θάνατον ἔστησεν, οὕτως ὁ ἀληθινὸς ἀρχιερεὺς μεταξὺ τῶν τεθνηκότων καὶ τῶν ζώντων τῶν τε μέχρι τῆς παρουσίας τὸν Ἰουδαϊσμὸν τετηροκότων καὶ τῶν αὐτὸν μὴ δεξαμένων καὶ ἑαυτοὺς μᾶλλον ἢ τὸν Ἰησοῦν νεκρωσάντων, δι' ὧν «ἐφ' ἑαυτοὺς τὸ αἷμα» φέρειν ἐτόλμησαν Ἰησοῦ (διὸ καὶ «πᾶν αἷμα δίκαιον ἔφθασεν ἐπ' αὐτούς»)· μεταξὺ τοίνυν ἐλθὼν ἔστησεν 463 ἀφ' ἡμῶν τὴν τοῦ θανάτου νομήν. τῶν νεκρῶν Ἰουδαίων μηδὲν ἔτι ποιούντων ἀληθινὸν τῶν ὑπὸ νόμου διῃρημένων. Παρ' ἡμῖν γὰρ ὁ ἀληθινὸς ναὸς ὁ ἐκ «λίθων ζώντων» καὶ Ἰησοῦς ὁ ἀληθινός. «Αὐτῷ ἡ δόξα εἰς τοὺς αἰῶνας· ἀμήν».

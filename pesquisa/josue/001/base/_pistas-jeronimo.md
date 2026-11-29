@@ -1,0 +1,4 @@
+# Pistas (jeronimo)
+
+- Jerônimo, De situ (PL 23, 859–; idno 7154), seções «De libro Jesu»: 296 entradas sem capítulo atribuído automaticamente (nome não achado na NV de Josué, ou presente em mais de 8 capítulos): Antilibanus; Asedoth; Aermon; Ahalae; Aermon; Anob; Asdod; Palaestinae; Ader; Chananaeorum; Ascalon; Agad; Aemath; Ammam; Addara; Accarca; Asthaol; Asna; Adollam; Ather; Agziph; Astemoe; Adar; Aelmon; Aphra; Bethelis; Amoeniam; Aphni; Arim; Amsa; Asar; Amarchabob; Asenna; Amathar; Anua; Ananthon; Aschaseluth; Chasalus; Aphraim; Anerith; Aemes; Alimelech; Amath; Aniel; Achran; Accho; Achziph; Addemme; Assemdim; Amath; Adami; Azanoth; Bunos; Barne; Bethfogor; Jericho; Bethsimuth; Beeroth; Bothnin; Betharam…
+- Jerônimo, De nominibus Hebraicis (PL 23, idno 21373): etimologia dos nomes de Josué («Iesus Nave»); não cortado
