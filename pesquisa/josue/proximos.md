@@ -51,3 +51,22 @@ aqui o que apareceu de passagem sobre outro.
 - **Js 24**: «eu e a minha casa serviremos ao Senhor» (21º domingo do TC B; iniciação cristã); «não podereis servir ao Senhor» e os deuses
   estrangeiros (Agostinho QH VI, 25–30); as facas de pedra no sepulcro (LXX 24,30, Orígenes H26 §§1–2); Josué sepultado em Tamnatsare
   (Jerônimo, Ep. 108). Papas: buscar à mão no vatican.va (Js 24,15).
+
+## Da pesquisa de Js 1 (28/11; detalhe nos `relatorio-*.md` de `josue/001/`)
+
+- **Js 2 (Raab)**: Crisóstomo, *De paenitentia* (PG 49, ~329–331, Raab imagem da Igreja); Teodoreto, *Explanatio in Canticum* (o fio
+  escarlate); Ambrósio, *Explanatio* Sl 12 (CSEL 64, 4.24.2).
+- **Js 3**: Nissa, *Contra os que adiam o batismo* (PG 46, 421: a arca e o Jordão; «imita Josué», achado `nissa-adiadores-…` em
+  `achados-gregos.json` de Js 1, fora da seleção) e *In sanctum Ephraim*; Sales, *Amor de Deus* (o Jordão parado e a Imaculada).
+- **Js 5**: Orígenes, *In Joh.* VI, 45, §§ 234–235 e II, 23; Teodoreto, *De sabbatis et circumcisione*; Basílio, *Contra Eunômio* (o chefe do
+  exército); Cipriano, *Testimonia* II, 8; Lactâncio, *Inst.* IV, 17; Ambrósio, *In Ps. 118* 18, 17 (Js 5,15); Granada, *Guía* I, 1.
+- **Js 6**: Cirilo, *Collectio dictorum VT* (PG 77, ~1196: o sábado em Jericó); Tomás, *Super Heb.* 11; João da Cruz, *Subida* I, 11.
+- **Js 7**: Nissa (o «sofista Acã» da língua de ouro); Teodoreto, *In XII proph.* (PG 81, ~1565); Ratramno, *De praedestinatione* III (Js 7,12).
+- **Js 8**: Atanásio, *Carta a Marcelino* (PG 27, 44–45): Josué lê o Deuteronômio «no lugar de armas e espadas» (excelente).
+- **Js 10**: Crisóstomo, *De precatione* (PG 64, ~465); Basílio, *Contra Eunômio*; Ambrósio, *De officiis* I, 99; Belarmino, *De officio principis* II;
+  Granada (a oração que fez parar o sol).
+- **Js 11,6**: Hugo de Folieto, *De claustro animae* I, 6. **Js 22**: Lourenço (o altar de Rúben e Gad). **Js 23**: Newman, SSD 12 (sermão sobre
+  Js 23,1; achado `newman-ssd12-…` em `achados-modernos.json` de Js 1).
+- **Hilário**, *Tract. myst.* II: o OCR do CSEL 65 é ilegível; para Js 2–6, conferir no volume impresso.
+- Vocabulário de Js 1 que vale adiante: «descanso» (*heniah*), «possessão» (*yerushá*), «prosperar» / «ser bem-sucedido», «Sê forte e corajoso»,
+  «não te apavores nem te assustes» (`ESCOLHAS.md`); *mesharet* espera a resposta do Gere.
