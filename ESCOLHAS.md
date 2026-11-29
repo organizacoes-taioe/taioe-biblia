@@ -74,6 +74,7 @@ Vale para pessoas, povos e lugares, também nos comentários dos Padres.
 - Dt 25–29: Amalec, Simeão, Levi, Judá, Issacar, José, Benjamim, Rúben, Gad, Aser, Zabulon, Dã, Neftali, Seon, Og, Hesbon, Basã, Manassés, Sodoma, Gomorra, Adamá e Seboim, como no projeto antigo e no lecionário; «os rubenitas e os gaditas» (29,7), como Dt 3.
 - Dt 30–34: Josué, filho de Num; Abarim, Nebo, Moab, Jericó, Canaã, o monte Hor, Meriba de Cades, Sin, Massa (sem acento), Faran, Seir, Jesurun, Zabulon, Issacar, Efraim, Manassés, Gad, Dã, Neftali, Aser, Galaad, Negueb, Segor, o Fasga e Bet-Fogor, como antes.
 - Js 1: Josué, filho de Num, Moisés, o Jordão, o Líbano, o Eufrates, Manassés, os rubenitas e os gaditas, como antes; os hititas (a partida dizia «heteus»). Js 1 não é lido na Missa (só no Ofício das Leituras, 2ª-feira da 10ª semana do TC).
+- Js 2: Raab, como o lecionário (Mt 1,5; Hb 11,31; Tg 2,25); Setim (como Nm 25), Jericó, o mar Vermelho, os amorreus, Seon e Og, como antes. Js 2 não é lido na Missa (só no Ofício das Leituras, 3ª-feira da 10ª semana do TC).
 
 ## Vocabulário
 
@@ -417,6 +418,12 @@ Vale para pessoas, povos e lugares, também nos comentários dos Padres.
 | *ta'arots* / *tehat* (Js 1,9) | apavorar-se / assustar-se | «não te apavores nem te assustes», como Dt 1,21.29 | Js 1 |
 | *halo tsivitikha* (Js 1,9) | Não fui eu que te ordenei? | a partida dizia «Não te mandei eu?» | Js 1 |
 | *yerushá* (Js 1,15) | possessão | «a terra da vossa possessão», como Dt 3,20; *lerishtah* (1,11) «em possessão» | Js 1 |
+| *hesed* entre pessoas (Js 2,12.14) | bondade | «assim como eu vos tratei com bondade»; *hesed ve'emet* «bondade e fidelidade»; o *hesed* de Deus segue «misericórdia» | Js 2, a confirmar |
+| *heheramtem* (Js 2,10) | votar ao anátema | «Seon e Og, que votastes ao anátema», como Dt 2,34 e 3,6 (a partida dizia «ao extermínio») | Js 2 |
+| *namog* / *nimmas levav* (Js 2,9.11.24) | desfalecer / o coração desfaleceu | o mesmo nos vv. 9 e 24, a fala de Raab e a dos espiões | Js 2 |
+| *elohim bashamayim mimma'al ve'al-ha'arets mittahat* (Js 2,11) | Deus em cima no céu e embaixo na terra | como Dt 4,39, de onde vem a fala | Js 2 |
+| *tiqvat hut hashani* (Js 2,18.21) | o cordão de fio escarlate / o cordão escarlate | | Js 2 |
+| *neqiyyim mishevu'atekh* (Js 2,17.20) | estaremos livres deste juramento | a partida acrescentava «se não fizeres assim», que não está no hebraico | Js 2 |
 
 ## Inconsistências conhecidas, para corrigir quando o capítulo entrar
 
