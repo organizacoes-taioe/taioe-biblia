@@ -70,3 +70,22 @@ aqui o que apareceu de passagem sobre outro.
 - **Hilário**, *Tract. myst.* II: o OCR do CSEL 65 é ilegível; para Js 2–6, conferir no volume impresso.
 - Vocabulário de Js 1 que vale adiante: «descanso» (*heniah*), «possessão» (*yerushá*), «prosperar» / «ser bem-sucedido», «Sê forte e corajoso»,
   «não te apavores nem te assustes» (`ESCOLHAS.md`); *mesharet* espera a resposta do Gere.
+
+## Da pesquisa de Js 2 (28/11; detalhe nos `relatorio-*.md` de `josue/002/`)
+
+- **Js 6 (Jericó; Raab poupada, 6,25)**: fora da seleção de Js 2, servem ali: Paulino de Nola, poema 26 (a queda de Jericó e a «boa
+  fraude»), Cassiano, *Conl.* XVII, 17 e Agostinho, *Contra mend.* 15,32 (Raab premiada pela misericórdia, Js 6,25), Fulgêncio,
+  *De remiss.* I, 20 (fora da casa como fora da arca), Granada, *Guía* I, 26 (fora da casa de Raab ninguém), Jerônimo, Ep. 22, 38,
+  Teodoreto, *In Cant.* 4,3 (o fio escarlate nos lábios da esposa), Tomás, *Super Matth.* 1 (o fio na janela = a confissão), Lourenço
+  (sermão da Paixão, o fio e a dupla caridade). Também: Agostinho, *Contra Faustum* XII, 31 (os muros e a arca; o trecho da janela já
+  está em Js 2), Ambrósio, *In Luc.* VII, 71–72, Ruperto XIX–XX, Crisóstomo, *De paenitentia* hom. 7 (o resto da homilia),
+  Cirilo de Jerusalém, *Cat.* 10, 11 («publicanos e prostitutas vos precedem»), Anfilóquio, *In Zacchaeum* (a água de Jericó), Tomás,
+  *Super Heb.* 11, l. 5, Lourenço (Advento: só a casa de Raab salva), Sales (Jericó = a alma do pecador).
+  **Já publicados em Js 2, não repetir**: Orígenes H3 §§ 4–5, Agostinho *En. in Ps.* 86, 6 e *Contra mend.* 17,34, Hilário *Tract.
+  myst.* II, 9, Ambrósio *De fide* V, 128, Fulgêncio I, 21, Cipriano *De unit.* 8, Prudêncio, Clemente *1 Cor.* 12, Justino *Dial.* 111,
+  Newman SSD 12, n. 2, Sales (sermão LXI da Assunção).
+- **Js 5,1 e 9,9 (o terror das nações)**: Teodoreto, *In Ps.* 77 (LXX), cita Js 2,9.
+- **Js 23**: Newman, SSD 12 (Js 23,1), e Lourenço.
+- Vocabulário de Js 2 que vale adiante (`ESCOLHAS.md`): «votar ao anátema» (*ḥerem*, como Dt 2–3; vale para Js 6–11), «desfalecer»
+  (*namog*, *nimmas levav*; Js 5,1; 7,5; 14,8), «o cordão de fio escarlate» (Js 6,23-25 lembra o fio), Raab; *hesed* entre pessoas
+  «bondade» espera a resposta do Gere (Js 2,12.14; volta em Jz 1,24).
