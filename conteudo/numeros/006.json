@@ -1,0 +1,51 @@
+{
+ "livro": "numeros",
+ "cap": 6,
+ "estado": "em preparo",
+ "atualizado": "2026-11-30",
+ "trechos": [
+  {"id": "1", "titulo": "O voto de nazireu", "de": 1},
+  {"id": "2", "titulo": "Se alguém morre de repente junto dele", "de": 9},
+  {"id": "3", "titulo": "O cumprimento do voto", "de": 13},
+  {"id": "4", "titulo": "A bênção sacerdotal", "de": 22}
+ ],
+ "texto": [
+  {"s": "O voto de nazireu"},
+  {"v": 1, "t": "O Senhor falou a Moisés, dizendo:"},
+  {"v": 2, "t": "Fala aos filhos de Israel e dize a eles: Quando um homem ou uma mulher fizer voto de nazireu, para se consagrar ao Senhor,"},
+  {"v": 3, "t": "há de abster-se de vinho e de bebida forte; não beberá vinagre de vinho nem vinagre de bebida forte, nem suco algum de uvas, nem comerá uvas frescas ou secas."},
+  {"v": 4, "t": "Todos os dias da sua consagração não comerá nada do que se faz da videira, desde os caroços até a casca."},
+  {"v": 5, "t": "Todos os dias do voto da sua consagração, navalha não passará sobre a sua cabeça; até se cumprirem os dias em que está consagrado ao Senhor, será santo, e deixará crescer livremente o cabelo da sua cabeça.", "np": 1},
+  {"v": 6, "t": "Todos os dias em que está consagrado ao Senhor, não se aproximará de nenhum morto;"},
+  {"v": 7, "t": "nem por seu pai, nem por sua mãe, nem por seu irmão, nem por sua irmã se contaminará quando morrerem, porque a consagração do seu Deus está sobre a sua cabeça."},
+  {"v": 8, "t": "Todos os dias da sua consagração é santo ao Senhor."},
+  {"s": "Se alguém morre de repente junto dele"},
+  {"v": 9, "t": "Se alguém morrer de repente junto dele, e assim contaminar a cabeça consagrada, rapará a cabeça no dia da sua purificação, ao sétimo dia."},
+  {"v": 10, "t": "Ao oitavo dia levará duas rolas ou dois pombinhos ao sacerdote, à entrada da tenda do encontro;"},
+  {"v": 11, "t": "e o sacerdote oferecerá um pelo pecado e o outro em holocausto, e fará expiação por ele, do que pecou por causa do morto; e naquele mesmo dia consagrará de novo a sua cabeça."},
+  {"v": 12, "t": "Consagrará ao Senhor os dias da sua consagração e trará um cordeiro de um ano como sacrifício de reparação; os dias anteriores serão perdidos, porque a sua consagração foi contaminada."},
+  {"s": "O cumprimento do voto"},
+  {"v": 13, "t": "Esta é a lei do nazireu: no dia em que se cumprirem os dias da sua consagração, ele será levado à entrada da tenda do encontro,"},
+  {"v": 14, "t": "e apresentará a sua oferta ao Senhor: um cordeiro de um ano, sem defeito, em holocausto; uma cordeira de um ano, sem defeito, pelo pecado; e um carneiro sem defeito, como sacrifício de comunhão;"},
+  {"v": 15, "t": "um cesto de pães ázimos de flor de farinha amassados com azeite, e bolos ázimos untados de azeite, com a sua oblação e as suas libações."},
+  {"v": 16, "t": "O sacerdote os apresentará diante do Senhor e oferecerá o sacrifício pelo pecado e o holocausto;", "np": 1},
+  {"v": 17, "t": "e oferecerá o carneiro como sacrifício de comunhão ao Senhor, com o cesto dos pães ázimos; e o sacerdote fará também a sua oblação e as suas libações."},
+  {"v": 18, "t": "Então o nazireu rapará, à entrada da tenda do encontro, a sua cabeça consagrada, tomará os cabelos da sua cabeça consagrada e os porá no fogo que está sob o sacrifício de comunhão.", "np": 1},
+  {"v": 19, "t": "O sacerdote tomará a espádua cozida do carneiro, um pão ázimo do cesto e um bolo ázimo, e os porá nas mãos do nazireu, depois de este ter rapado a sua consagração;"},
+  {"v": 20, "t": "e o sacerdote os moverá como oferenda movida diante do Senhor: é coisa santa, que cabe ao sacerdote, além do peito da oferenda movida e da coxa separada como oferta. Depois disso o nazireu poderá beber vinho."},
+  {"v": 21, "t": "Esta é a lei do nazireu que fez voto, e a sua oferta ao Senhor pela sua consagração, além do que os seus recursos permitirem; conforme o voto que fizer, assim fará, segundo a lei da sua consagração."},
+  {"s": "A bênção sacerdotal"},
+  {"v": 22, "t": "O Senhor falou a Moisés, dizendo:"},
+  {"v": 23, "t": "Fala a Aarão e a seus filhos e dize: Assim abençoareis os filhos de Israel; direis a eles:"},
+  {"v": 24, "l": ["O Senhor te abençoe", "e te guarde."]},
+  {"v": 25, "l": ["O Senhor faça brilhar sobre ti a sua face", "e tenha piedade de ti."]},
+  {"v": 26, "l": ["O Senhor volte para ti o seu rosto", "e te dê a paz."]},
+  {"v": 27, "t": "Assim porão o meu nome sobre os filhos de Israel, e eu os abençoarei."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 2, "texto": "O voto era por um tempo determinado, e qualquer um podia fazê-lo, homem ou mulher. Sansão e Samuel foram consagrados assim desde antes de nascer, por toda a vida (Juízes 13,5; 1 Samuel 1,11).", "apos": "nazireu", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 25, "texto": "Na linguagem da corte, fazer brilhar a face é o rosto sorridente do rei que acolhe quem se apresenta diante dele.", "apos": "face", "origem": "projeto antigo, revista"},
+  {"id": "n03", "v": 26, "texto": "É a primeira leitura da Missa de 1º de janeiro, solenidade de Santa Maria, Mãe de Deus, e Dia Mundial da Paz: o ano começa com esta bênção, que termina na paz.", "origem": "nova: a liturgia da Missa"}
+ ],
+ "comentarios": {}
+}

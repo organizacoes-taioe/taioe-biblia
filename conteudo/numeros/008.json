@@ -1,0 +1,46 @@
+{
+ "livro": "numeros",
+ "cap": 8,
+ "estado": "em preparo",
+ "atualizado": "2026-11-30",
+ "trechos": [
+  {"id": "1", "titulo": "As lâmpadas do candelabro", "de": 1},
+  {"id": "2", "titulo": "A purificação dos levitas", "de": 5},
+  {"id": "3", "titulo": "A idade do serviço levítico", "de": 23}
+ ],
+ "texto": [
+  {"s": "As lâmpadas do candelabro"},
+  {"v": 1, "t": "O Senhor falou a Moisés, dizendo:"},
+  {"v": 2, "t": "Fala a Aarão e dize a ele: Quando acenderes as lâmpadas, as sete lâmpadas iluminarão a frente do candelabro."},
+  {"v": 3, "t": "Aarão assim fez: acendeu as lâmpadas voltadas para a frente do candelabro, como o Senhor ordenara a Moisés."},
+  {"v": 4, "t": "O candelabro era feito assim: de ouro batido, desde o pé até as flores era de ouro batido; conforme o modelo que o Senhor mostrara a Moisés, assim fez o candelabro."},
+  {"s": "A purificação dos levitas"},
+  {"v": 5, "t": "O Senhor falou a Moisés, dizendo:"},
+  {"v": 6, "t": "Toma os levitas do meio dos filhos de Israel e purifica-os."},
+  {"v": 7, "t": "Farás assim para os purificar: aspergirás sobre eles a água da purificação; passarão a navalha por todo o corpo, lavarão as suas vestes e ficarão puros."},
+  {"v": 8, "t": "Tomarão um novilho com a sua oblação de flor de farinha amassada com azeite; e tu tomarás outro novilho para o sacrifício pelo pecado."},
+  {"v": 9, "t": "Farás chegar os levitas diante da tenda do encontro e reunirás toda a comunidade dos filhos de Israel.", "np": 1},
+  {"v": 10, "t": "Farás chegar os levitas diante do Senhor, e os filhos de Israel porão sobre eles as suas mãos;"},
+  {"v": 11, "t": "e Aarão apresentará os levitas diante do Senhor, como oferenda movida da parte dos filhos de Israel, para que se dediquem ao serviço do Senhor."},
+  {"v": 12, "t": "Os levitas porão as mãos sobre a cabeça dos novilhos: oferecerás um pelo pecado e o outro em holocausto ao Senhor, para fazer expiação pelos levitas."},
+  {"v": 13, "t": "Porás os levitas diante de Aarão e de seus filhos, e os apresentarás como oferenda movida ao Senhor;", "np": 1},
+  {"v": 14, "t": "assim separarás os levitas do meio dos filhos de Israel, e os levitas serão meus."},
+  {"v": 15, "t": "Depois disso os levitas entrarão para servir na tenda do encontro. Assim os purificarás e os apresentarás como oferenda movida,"},
+  {"v": 16, "t": "porque me foram inteiramente dados do meio dos filhos de Israel; tomei-os para mim em lugar de todo primogênito, do que abre o ventre em Israel."},
+  {"v": 17, "t": "Porque meu é todo primogênito entre os filhos de Israel, tanto de homens como de animais; desde o dia em que feri todo primogênito na terra do Egito, os consagrei para mim."},
+  {"v": 18, "t": "Tomei os levitas em lugar de todos os primogênitos dos filhos de Israel,"},
+  {"v": 19, "t": "e dei os levitas como dom a Aarão e a seus filhos, do meio dos filhos de Israel, para fazerem o serviço dos filhos de Israel na tenda do encontro e para fazerem expiação por eles, a fim de que não haja praga entre os filhos de Israel quando se aproximarem do santuário."},
+  {"v": 20, "t": "Moisés, Aarão e toda a comunidade dos filhos de Israel fizeram com os levitas tudo o que o Senhor ordenara a Moisés a respeito deles; assim fizeram com eles os filhos de Israel.", "np": 1},
+  {"v": 21, "t": "Os levitas purificaram-se e lavaram as suas vestes; Aarão os apresentou como oferenda movida diante do Senhor e fez expiação por eles, para os purificar."},
+  {"v": 22, "t": "Depois disso, os levitas entraram para fazer o seu serviço na tenda do encontro, diante de Aarão e de seus filhos; como o Senhor ordenara a Moisés a respeito dos levitas, assim fizeram com eles."},
+  {"s": "A idade do serviço levítico"},
+  {"v": 23, "t": "O Senhor falou a Moisés, dizendo:"},
+  {"v": 24, "t": "Esta é a regra dos levitas: dos vinte e cinco anos para cima entrarão para exercer o serviço na tenda do encontro;"},
+  {"v": 25, "t": "e aos cinquenta anos deixarão o exercício do serviço e não servirão mais."},
+  {"v": 26, "t": "Ajudarão os seus irmãos na tenda do encontro, cumprindo o encargo, mas não farão o serviço. Assim farás com os levitas quanto aos seus encargos."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 24, "texto": "Em 4,3, o serviço começa aos trinta anos; os antigos explicavam os cinco anos de diferença como tempo de aprendizado.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}
