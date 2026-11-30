@@ -1,24 +1,149 @@
 {
  "1": [
-  {"id": "um-so-peca", "titulo": "Um só peca e o povo todo sofre: Israel é um só corpo", "versiculos": [1, 11, 12],
-   "itens": ["agostinho-qhept-6-8-um-peca-o-povo-todo-e-advertido", "salviano-gub-8-19-um-so-pecado-turva-o-olho-da-igreja", "tomas-suma-2-2-q108-a4-ad1-pena-pelo-pecado-de-outro", "newman-pps-4-3-um-so-pecado-traz-a-derrota"]},
-  {"id": "tirar-do-meio", "titulo": "«Tirai do meio de vós o anátema»: corrigir e, por fim, cortar", "versiculos": [11, 12, 13],
-   "itens": ["origenes-hies-7-6-um-pecador-contamina-o-povo", "cirilo-adorat-7-19-25-pecado-de-um-fermento", "lourenco-quaresmal-2-um-membro-cortado-uma-centelha", "belarmino-penitencia-4-5-o-pecado-impune-do-povo"]},
-  {"id": "pecado-escondido", "titulo": "O pecado escondido de Acã, que pensou enganar a Deus", "versiculos": [1, 21],
-   "itens": ["adao-escoto-sermao-20-5-o-pecado-escondido-pesa-sobre-todos", "teodoreto-qiesu-10-o-ladrao-pensou-enganar-a-deus", "efrem-in-iosue-7-1-acan-como-o-servo-preguicoso"]},
-  {"id": "derrota-hai", "titulo": "A derrota diante de Hai e os que morreram ali", "versiculos": [3, 4, 5],
-   "itens": ["cirilo-adorat-7-hai-vitoria-facil-demais", "ambrosiaster-qvnt-36-os-mortos-em-hai-faltou-o-socorro"]},
-  {"id": "josue-prostrado", "titulo": "Josué prostrado diante da arca: «Que farás do teu grande nome?»", "versiculos": [6, 7, 8, 9, 10],
-   "itens": ["lapide-js7-10-josue-prostrado-oferece-se-pelo-povo", "lapide-js7-9-o-grande-nome-de-deus-em-jogo"]},
-  {"id": "a-sorte", "titulo": "A sorte que aponta Acã, tribo por tribo, até ele", "versiculos": [14, 16, 17, 18],
-   "itens": ["tomas-suma-2-2-q95-a8-a-sorte-pedida-a-deus", "ruperto-trin-21-a-confissao-de-aca-veio-tarde-demais"]},
-  {"id": "da-gloria", "titulo": "«Dá glória ao Senhor e confessa-lhe»: a confissão de Acã", "versiculos": [19, 20],
-   "itens": ["lapide-js7-19-confessar-os-pecados-glorifica-a-deus", "tomas-suma-2-2-q69-a1-o-acusado-deve-dizer-a-verdade", "newman-pps-4-8-ate-condenado-acao-e-chamado-a-dar-gloria", "lourenco-quaresmal-2-confessar-com-davi-ou-com-aca"]},
-  {"id": "cobica", "titulo": "«Vi, cobicei e tomei»: o manto, a prata e a barra de ouro", "versiculos": [21],
-   "itens": ["cirilo-adorat-7-21-viu-cobicou-tomou-soldado", "ambrosio-off-2-26-aca-e-a-avareza-que-nao-parou", "origenes-hies-7-7-lingua-de-ouro-eloquencia-que-seduz", "sales-sermao-104-a-lingua-de-ouro-de-aca-e-a-confissao"]},
-  {"id": "familia-de-aca", "titulo": "A família e os bens de Acã levados ao vale", "versiculos": [24, 25],
-   "itens": ["agostinho-qhept-6-9-os-filhos-de-aca-e-o-temor-do-povo", "efrem-in-iosue-7-25-a-familia-calou-e-foi-castigada", "efrem-in-iosue-7-24-por-que-expor-os-bens-de-acan"]},
-  {"id": "vale-de-acor", "titulo": "O vale de Acor, que Oseias chama «porta da esperança»", "versiculos": [24, 25, 26],
-   "itens": ["jeronimo-inos-2-15-o-vale-de-acor-porta-da-esperanca", "teodoreto-os-2-acor-acan-apedrejado-lamentos", "cirilo-os-2-vale-de-acor-acan-figura-do-juizo", "tomas-super-isaiam-65-vale-de-acor-esperanca"]}
+  {
+   "id": "um-so-peca",
+   "titulo": "Um só peca e o povo todo sofre: Israel é um só corpo",
+   "versiculos": [
+    1,
+    11,
+    12
+   ],
+   "itens": [
+    "agostinho-qhept-6-8-um-peca-o-povo-todo-e-advertido",
+    "salviano-gub-8-19-um-so-pecado-turva-o-olho-da-igreja",
+    "tomas-suma-2-2-q108-a4-ad1-pena-pelo-pecado-de-outro",
+    "newman-pps-4-3-um-so-pecado-traz-a-derrota"
+   ]
+  },
+  {
+   "id": "tirar-do-meio",
+   "titulo": "«Tirai do meio de vós o anátema»: corrigir e, por fim, cortar",
+   "versiculos": [
+    11,
+    12,
+    13
+   ],
+   "itens": [
+    "origenes-hies-7-6-um-pecador-contamina-o-povo",
+    "cirilo-adorat-7-19-25-pecado-de-um-fermento",
+    "lourenco-quaresmal-2-um-membro-cortado-uma-centelha",
+    "belarmino-penitencia-4-5-o-pecado-impune-do-povo"
+   ]
+  },
+  {
+   "id": "pecado-escondido",
+   "titulo": "O pecado escondido de Acã, que pensou enganar a Deus",
+   "versiculos": [
+    1,
+    21
+   ],
+   "itens": [
+    "adao-escoto-sermao-20-5-o-pecado-escondido-pesa-sobre-todos",
+    "teodoreto-qiesu-10-o-ladrao-pensou-enganar-a-deus",
+    "efrem-in-iosue-7-1-acan-como-o-servo-preguicoso"
+   ]
+  },
+  {
+   "id": "derrota-hai",
+   "titulo": "A derrota diante de Hai e os que morreram ali",
+   "versiculos": [
+    3,
+    4,
+    5
+   ],
+   "itens": [
+    "cirilo-adorat-7-hai-vitoria-facil-demais",
+    "ambrosiaster-qvnt-36-os-mortos-em-hai-faltou-o-socorro"
+   ]
+  },
+  {
+   "id": "josue-prostrado",
+   "titulo": "Josué prostrado diante da arca: «Que farás do teu grande nome?»",
+   "versiculos": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "itens": [
+    "lapide-js7-10-josue-prostrado-oferece-se-pelo-povo",
+    "lapide-js7-9-o-grande-nome-de-deus-em-jogo"
+   ]
+  },
+  {
+   "id": "a-sorte",
+   "titulo": "A sorte que aponta Acã, tribo por tribo, até ele",
+   "versiculos": [
+    14,
+    16,
+    17,
+    18
+   ],
+   "itens": [
+    "tomas-suma-2-2-q95-a8-a-sorte-pedida-a-deus",
+    "ruperto-trin-21-a-confissao-de-aca-veio-tarde-demais"
+   ]
+  },
+  {
+   "id": "da-gloria",
+   "titulo": "«Dá glória ao Senhor e confessa-lhe»: a confissão de Acã",
+   "versiculos": [
+    19,
+    20
+   ],
+   "itens": [
+    "lapide-js7-19-confessar-os-pecados-glorifica-a-deus",
+    "tomas-suma-2-2-q69-a1-o-acusado-deve-dizer-a-verdade",
+    "newman-pps-4-8-ate-condenado-acao-e-chamado-a-dar-gloria",
+    "lourenco-quaresmal-2-confessar-com-davi-ou-com-aca"
+   ]
+  },
+  {
+   "id": "cobica",
+   "titulo": "«Vi, cobicei e tomei»: o manto, a prata e a barra de ouro",
+   "versiculos": [
+    21
+   ],
+   "itens": [
+    "cirilo-adorat-7-21-viu-cobicou-tomou-soldado",
+    "ambrosio-off-2-26-aca-e-a-avareza-que-nao-parou",
+    "origenes-hies-7-7-lingua-de-ouro-eloquencia-que-seduz",
+    "sales-sermao-104-a-lingua-de-ouro-de-aca-e-a-confissao"
+   ]
+  },
+  {
+   "id": "familia-de-aca",
+   "titulo": "A família e os bens de Acã levados ao vale",
+   "versiculos": [
+    24,
+    25
+   ],
+   "itens": [
+    "agostinho-qhept-6-9-os-filhos-de-aca-e-o-temor-do-povo",
+    "efrem-in-iosue-7-25-a-familia-calou-e-foi-castigada",
+    "efrem-in-iosue-7-24-por-que-expor-os-bens-de-acan"
+   ]
+  },
+  {
+   "id": "vale-de-acor",
+   "titulo": "O vale de Acor, que Oseias chama «porta da esperança»",
+   "versiculos": [
+    24,
+    25,
+    26
+   ],
+   "itens": [
+    "jeronimo-inos-2-15-o-vale-de-acor-porta-da-esperanca",
+    {
+     "id": "teodoreto-os-2-acor-acan-apedrejado-lamentos",
+     "texto": "«E abrir o vale de Acor, para dar-lhe entendimento.» O vale de Acor lembra aquele que, no tempo de Josué, filho de Num, furtou e transgrediu o anátema que fora estabelecido, e pagou a pena, apedrejado por todo o povo. Mas, depois da morte dele, tendo compreendido quanto a transgressão da lei divina fere, choraram, lamentaram-se e aplacaram a Deus. Isto, portanto, o profeta também aqui deu a entender: assim como aqueles então aprenderam, pelo castigo de Acã, que mal é a transgressão, assim também estes, pelo cativeiro, perceberão os seus próprios erros."
+    },
+    {
+     "id": "cirilo-os-2-vale-de-acor-acan-figura-do-juizo",
+     "texto": "Que os desobedientes e indóceis, que desprezam os mandamentos divinos, cairão num castigo terrível e inevitável quando Cristo julgar, mostraria muito facilmente, em figura, o que foi feito outrora com Acã, que, desprezando o mandamento divino e furtando do que era consagrado, foi castigado com toda a sua casa, tendo Josué, que realizava a imagem de Cristo, lhe imposto a pena extrema. [..."
+    }
+   ]
+  }
  ]
 }
