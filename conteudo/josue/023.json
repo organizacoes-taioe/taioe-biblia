@@ -1,0 +1,32 @@
+{
+ "livro": "josue",
+ "cap": 23,
+ "estado": "em preparo",
+ "atualizado": "2026-11-30",
+ "trechos": [
+  {"id": "1", "titulo": "O discurso de despedida de Josué", "de": 1}
+ ],
+ "texto": [
+  {"s": "O discurso de despedida de Josué"},
+  {"v": 1, "t": "Muito tempo depois que o Senhor deu descanso a Israel de todos os seus inimigos em redor, quando Josué já estava velho e avançado em anos,"},
+  {"v": 2, "t": "Josué convocou todo o Israel, os seus anciãos, os seus chefes, os seus juízes e os seus oficiais, e disse-lhes: Eu estou velho e avançado em anos."},
+  {"v": 3, "t": "Vós vistes tudo o que o Senhor vosso Deus fez a todas estas nações por causa de vós; pois foi o Senhor vosso Deus que combateu por vós."},
+  {"v": 4, "t": "Vede: eu vos reparti por sorte, como herança das vossas tribos, estas nações que restam, assim como todas as nações que exterminei, desde o Jordão até o mar Grande, a oeste."},
+  {"v": 5, "t": "O Senhor vosso Deus as repelirá diante de vós e as expulsará da vossa presença, e vós tomareis posse da terra delas, como o Senhor vosso Deus vos prometeu."},
+  {"v": 6, "t": "Sede, pois, muito fortes para guardar e cumprir tudo o que está escrito no livro da lei de Moisés, sem vos desviardes dele nem para a direita nem para a esquerda;", "np": 1},
+  {"v": 7, "t": "não entreis no meio destas nações que ficaram entre vós; não mencioneis o nome dos seus deuses, nem jureis por eles, nem os sirvais, nem vos prostreis diante deles;"},
+  {"v": 8, "t": "mas apegai-vos ao Senhor vosso Deus, como fizestes até o dia de hoje."},
+  {"v": 9, "t": "O Senhor expulsou diante de vós nações grandes e poderosas, e ninguém vos pôde resistir até o dia de hoje:"},
+  {"v": 10, "t": "um só de vós perseguia mil, porque o Senhor vosso Deus combatia por vós, como vos prometera."},
+  {"v": 11, "t": "Cuidai, pois, muito de vós mesmos, para amardes o Senhor vosso Deus.", "np": 1},
+  {"v": 12, "t": "Porque, se vos desviardes e vos apegardes ao resto destas nações que ficaram entre vós, contraindo casamentos com elas e misturando-vos com elas, e elas convosco,"},
+  {"v": 13, "t": "sabei com certeza que o Senhor vosso Deus não continuará a expulsar estas nações de diante de vós; elas serão para vós laço e armadilha, açoite nos vossos flancos e espinhos nos vossos olhos, até que desapareçais desta boa terra que o Senhor vosso Deus vos deu."},
+  {"v": 14, "t": "Eis que hoje vou seguir o caminho de toda a terra. Vós sabeis, com todo o vosso coração e com toda a vossa alma, que não falhou uma só de todas as boas palavras que o Senhor vosso Deus disse a vosso respeito: todas se cumpriram, nenhuma delas falhou.", "np": 1},
+  {"v": 15, "t": "Mas, assim como se cumpriram todas as boas palavras que o Senhor vosso Deus vos disse, assim também o Senhor fará vir sobre vós todas as palavras de desgraça, até vos fazer desaparecer desta boa terra que o Senhor vosso Deus vos deu."},
+  {"v": 16, "t": "Se transgredirdes a aliança que o Senhor vosso Deus vos prescreveu, e fordes servir outros deuses e vos prostrardes diante deles, a ira do Senhor se inflamará contra vós, e desaparecereis depressa desta boa terra que ele vos deu."}
+ ],
+ "notas": [
+  {"id": "n03", "v": 14, "apos": "terra", "texto": "O caminho de toda a terra: a morte, que é o caminho de todos.", "origem": "projeto antigo, encurtada (sai a associação com Davi)"}
+ ],
+ "comentarios": {}
+}
