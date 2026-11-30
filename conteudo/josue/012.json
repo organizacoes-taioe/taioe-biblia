@@ -1,0 +1,78 @@
+{
+ "livro": "josue",
+ "cap": 12,
+ "estado": "em revisão",
+ "atualizado": "2026-11-30",
+ "trechos": [
+  {"id": "1", "titulo": "Os reis vencidos a leste do Jordão", "de": 1},
+  {"id": "2", "titulo": "Os reis vencidos a oeste do Jordão", "de": 7}
+ ],
+ "texto": [
+  {"s": "Os reis vencidos a leste do Jordão"},
+  {"v": 1, "t": "Estes são os reis da terra que os filhos de Israel derrotaram e cuja terra possuíram do outro lado do Jordão, a leste, desde o vale do Arnon até o monte Hermon, com toda a Arabá oriental:"},
+  {"v": 2, "t": "Seon, rei dos amorreus, que habitava em Hesbon e dominava desde Aroer, que está à beira do vale do Arnon, e desde o meio do vale e metade de Galaad até o rio Jaboc, fronteira dos filhos de Amon;"},
+  {"v": 3, "t": "e a Arabá até o mar de Ceneret, a leste, e até o mar da Arabá, o mar Salgado, a leste, pelo caminho de Bet-Jesimot, e, ao sul, até o sopé das encostas do Fasga."},
+  {"v": 4, "t": "E o território de Og, rei de Basã, um dos últimos refaim, que habitava em Astarot e em Edrai,"},
+  {"v": 5, "t": "e dominava sobre o monte Hermon, sobre Saleca e todo o Basã, até a fronteira dos gessuritas e dos maacatitas, e sobre metade de Galaad, até a fronteira de Seon, rei de Hesbon."},
+  {"v": 6, "t": "Moisés, servo do Senhor, e os filhos de Israel os derrotaram; e Moisés, servo do Senhor, deu a terra deles em posse aos rubenitas, aos gaditas e à meia tribo de Manassés."},
+  {"s": "Os reis vencidos a oeste do Jordão"},
+  {"v": 7, "t": "Estes são os reis da terra que Josué e os filhos de Israel derrotaram do lado de cá do Jordão, a oeste, desde Baal-Gad, no vale do Líbano, até o monte Calvo, que sobe para Seir; Josué deu a terra deles em posse às tribos de Israel, segundo as suas divisões,"},
+  {"v": 8, "t": "na montanha, na Sefelá, na Arabá, nas encostas, no deserto e no Negueb, terra dos hititas, dos amorreus, dos cananeus, dos ferezeus, dos heveus e dos jebuseus:"},
+  {"v": 9, "t": "o rei de Jericó, um; o rei de Hai, que fica ao lado de Betel, um;", "np": 1},
+  {"v": 10, "t": "o rei de Jerusalém, um; o rei de Hebron, um;"},
+  {"v": 11, "t": "o rei de Jarmut, um; o rei de Laquis, um;"},
+  {"v": 12, "t": "o rei de Eglon, um; o rei de Gazer, um;"},
+  {"v": 13, "t": "o rei de Dabir, um; o rei de Gader, um;"},
+  {"v": 14, "t": "o rei de Horma, um; o rei de Arad, um;"},
+  {"v": 15, "t": "o rei de Lebna, um; o rei de Odolam, um;"},
+  {"v": 16, "t": "o rei de Maceda, um; o rei de Betel, um;"},
+  {"v": 17, "t": "o rei de Tafua, um; o rei de Ofer, um;"},
+  {"v": 18, "t": "o rei de Afec, um; o rei de Saron, um;"},
+  {"v": 19, "t": "o rei de Madon, um; o rei de Hasor, um;"},
+  {"v": 20, "t": "o rei de Semeron, um; o rei de Acsaf, um;"},
+  {"v": 21, "t": "o rei de Tanac, um; o rei de Meguido, um;"},
+  {"v": 22, "t": "o rei de Cedes, um; o rei de Jecnaam, no Carmelo, um;"},
+  {"v": 23, "t": "o rei de Dor, na região de Dor, um; o rei das nações de Guilgal, um;"},
+  {"v": 24, "t": "o rei de Tersa, um. Ao todo, trinta e um reis."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 4, "texto": "Os refaim eram, na tradição de Israel, um povo antigo de gigantes.", "origem": "projeto antigo, revista no lote Js 8–12"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "seon-og",
+     "titulo": "Seon e Og, os reis que o salmo lembra: Deus vence os reis que nos dominam",
+     "versiculos": [1, 2, 4],
+     "itens": [
+      {"id": "hilario-tractpsl134-20-por-que-so-dois-reis", "autor": "Santo Hilário de Poitiers", "sobre": "bispo de Poitiers (c. 315–367), Doutor da Igreja", "obra": "Tratado sobre os Salmos (Tractatus super psalmos)", "passagem": "Sobre o Sl 134 (135), 20 (Seon e Og entre os muitos reis vencidos) (CSEL 22 / PL 9, 762)", "texto": "«Matou Seon, rei dos amorreus, e Og, rei de Basã, e todos os reinos de Canaã.» Que quer dizer isto? Tantos reinos foram destruídos, tantos reis eliminados, e só destes se faz memória? Fiel aos fatos, o salmo lembra poucos entre muitos; mas lembra só aqueles em que, embora o fato fosse conhecido, havia ainda, pelo sentido e pela força dos nomes, uma realidade espiritual escondida. […] Og, por sua vez, quer dizer «muro» ou «cerca», e Basã, «confusão» ou «vergonha». Matou, pois, esse rei da nossa confusão e vergonha, derrubando, como diz o Apóstolo, o muro, isto é, a cerca que nos impedia de conhecer a Deus.", "link": "https://mlat.uzh.ch/php_modules/download.php?idno=21450&type=file-txt", "original": "Seon regem Amorrhaeorum, et Og regem Basan, et omnia regna Chanaan occidit. Et quid istud est? Tot regna eversa sunt, tot reges extincti sunt: et horum tantum fit memoria? Fit quidem secundum gestorum fidem paucorum memoria ex pluribus: sed hi tantum memorantur, in quibus quamvis quidem res gesta cognosceretur, tamen per conditiones virtutesque nominum spiritalis in his esset conditio subtexta. [...] Og vero rex interpretationem habet maceriae sive valli: Basan vero confusionis sive pudoris. Regem hunc ergo confusionis pudorisque nostri exstinxit, solvens, secundum Apostolum, maceriam: vel vallum, id est, quo a cognitione Dei prohibebamur, obstaculum diruens."},
+      {"id": "cassiodoro-expsl135-18-19-reis-fortes-em-nos", "autor": "Cassiodoro", "sobre": "senador romano e monge (c. 485–c. 580), fundador do mosteiro de Vivário", "obra": "Exposição dos Salmos (Expositio in Psalterium)", "passagem": "Sobre o Sl 135 (136), 18–19 (Deus feriu reis magnos e matou reis fortes) (CCSL 98 / PL 70, 972)", "texto": "«Aquele que feriu reis poderosos, porque a sua misericórdia é eterna.» Fere reis poderosos quando o Senhor, na sua compaixão, extingue em nosso coração os desejos ímpios. Então nós vivemos, enquanto eles morrem; e, ao contrário, nós teríamos de perecer se eles chegassem a vencer. «E matou reis fortes, porque a sua misericórdia é eterna.» Mata reis fortes quando expulsa de nós os demônios, que nos assaltam de vários modos; a vontade perversa deles se extingue quando as almas dos fiéis são arrancadas ao seu poder.", "link": "https://mlat.uzh.ch/php_modules/download.php?idno=21404&type=file-txt", "original": "Qui percussit reges magnos, quoniam in saeculum misericordia ejus. Percutit reges magnos, quando in corde nostro impia desideria coelestis miserator exstinxerit. Tunc enim nos vivimus, dum illa moriuntur; et contraria sorte necesse est nos occumbere, si contingat illa superare. Et occidit reges fortes, quoniam in saeculum misericordia ejus. Reges fortes occidit, quando a nobis expellit daemonia, varia immissione grassantia; quorum voluntas nequam tunc exstinguitur, si fidelium animae ab eorum potestate tollantur."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "moises-josue",
+     "titulo": "Moisés dá a terra a leste do Jordão, Josué a oeste: a vitória de Cristo",
+     "versiculos": [6, 7, 8],
+     "itens": [
+      {"id": "teodoreto-qiesu-16-moises-e-josue-repartem-a-terra", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Questões sobre Josué (Quaestiones in Iesum Nave)", "passagem": "Questão XVI (Moisés reparte a terra a leste do Jordão, Josué a oeste) (ed. Fernández Marcos–Sáenz-Badillos, Madri 1979, p. 281; PG 80)", "texto": "Por que Moisés distribui as sortes da terra a uns e Josué a outros? Também isto prefigura de novo a verdade. Aos que estão do outro lado do Jordão, Moisés repartiu a terra; aos que estão depois do Jordão, Josué, que tem o nome de Jesus. Os que receberam as sortes por meio de Moisés têm a figura dos judeus; os que as receberam por meio de Josué, a das nações que creram.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Quaestiones%20in%20Octateuchum.pdf", "original": "Διὰ τί τοῖς μὲν Μωϋσῆς διανέμει τοὺς κλήρους τῆς γῆς, τοῖς δὲ Ἰησοῦς; Καὶ τοῦτο πάλιν προτυποῖ τὴν ἀλήθειαν. τοῖς μὲν γὰρ ἐπέκεινα τοῦ Ἰορδάνου Μωϋσῆς διεῖλε τὴν γῆν· τοῖς δὲ μετὰ τὸν Ἰορδάνην ὁ Ἰησοῦς. καὶ τῶν μὲν Ἰουδαίων ἔχουσι τὸν τύπον οἱ διὰ Μωϋσέως εἰληφότες τοὺς κλήρους· οἱ δέ γε διὰ Ἰησοῦ, τῶν πεπιστευκότων ἐθνῶν."},
+      {"id": "rabano-iosue-ii-8-a-luta-de-josue-e-a-de-cristo", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentário a Josué (Commentaria in librum Josue)", "passagem": "Livro II, cap. VIII (sobre Js 12,7–8) (PL 108, 1060–1062)", "texto": "«Estes são os reis da terra que Josué e os filhos de Israel derrotaram […].» A luta de Josué e a sua vitória sobre os estrangeiros significam a luta e a vitória de nosso Senhor Jesus Cristo, que ele mesmo, cabeça da Igreja, trava e leva a termo cada dia por meio dos seus membros. As sete nações que os filhos de Israel venceram combatendo significam as maldades espirituais, contra as quais o povo de Deus luta sem cessar. […] Enquanto peregrina neste mundo, a santa Igreja tem sempre tais maldades como adversárias, mas, com a esperança da vitória, nunca deixa de combatê-las. Por isso se descreve Israel, sob Josué, a derrotá-las […]: porque o povo fiel, ao reconhecer as tropas inimigas reunidas contra si, procura sempre chegar à palma da vitória, na planície e na montanha, na prosperidade e na adversidade. […] Assim os santos se esforçam por possuir as suas almas pela paciência e, pelas armas da justiça, à direita e à esquerda, na glória e na desonra, na má fama e na boa, comprazem-se em permanecer no mesmo estado de retidão.", "link": "https://mlat.uzh.ch/browser/cps_2.RabMau.CoInLiJ", "original": "« Hi sunt reges terrae quos percussit Josue, et filii Israel [...] » Pugna Josue atque victoria ejus in alienigenis significat pugnam ac victoriam Domini nostri Jesu Christi, quam per sua membra, ipse caput Ecclesiae, quotidie facit ac perficit. Septem ergo gentes quas filii Israel pugnando vicerant significant spiritales nequitias, contra quos populus Dei incessanter confligit. [...] Hujuscemodi ergo nequitias quandiu in hoc mundo peregrinatur sancta Ecclesia, semper contrarias habet, sed spe victoriae contra eas pugnare nunquam cessat. Unde Israel sub Josue [...] eos percutere describitur: quia plebs fidelium ubi congregatas contra se hostium turmas agnoverit, in planis et arduis, in prosperis et in adversis, ad victoriae palmam venire semper satagit. [...] cum sancti viri animas suas possidere per patientiam student, atque per arma justitiae a dextris et sinistris, per gloriam et ignobilitatem, per infamiam et bonam famam, in eodem aequitatis statu permanere gaudent."}
+     ]
+    },
+    {
+     "id": "trinta-e-um",
+     "titulo": "Os trinta e um reis vencidos: o pecado endurecido e a ambição",
+     "versiculos": [9, 24],
+     "itens": [
+      {"id": "efrem-iosue-12-trinta-anos-sem-conversao", "autor": "Santo Efrém, o Sírio (atribuído)", "sobre": "diácono de Edessa (c. 306–373), Doutor da Igreja; glosas da cadeia siríaca, de atribuição incerta", "obra": "Explicação do livro de Josué (In librum Josue Explanatio), em tradução latina de Assemani", "passagem": "Sobre a lista dos reis vencidos (Js 12,9–24) (Assemani, Opera Syriaca et Latina I, Roma 1737, pp. 303–304)", "texto": "É de admirar, de fato, que, tendo Josué e os filhos de Israel se empenhado talvez por trinta anos em obter a conversão dos cananeus, estes nem assim se tenham convertido. Mas, como pelo longo costume de pecar se tinham feito surdos e não ouviam o que lhes era dito, não pereceram sem razão, pois Deus vingou os crimes deles num juízo justíssimo.", "link": "https://archive.org/details/assemani-et-alii-1732-1746-ephraem-syri-opera-omnia-syr-1", "original": "Mirum fane, ut, quum Josue & filii Israel triginta fortasse per annos Chananaeorum conversionem procurare institerint, conversi tamen ii non sint. Et quoniam longa peccandi consuetudine obsurduerant, & ea, quae monebantur, non audiebant; utique non immeriti perierunt; Deo illorum scelera aequissimo judicio vindicante."},
+      {"id": "lapide-iosue-12-9-a-ambicao-e-um-ponto-de-terra", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Josué (Commentaria in Iosue)", "passagem": "cap. XII, sobre o v. 9 (Rex Jericho unus) (ed. Lyon, Pelagaud, t. II, pp. 60–61)", "texto": "«Rei de Jericó, um.» «Rei» quer dizer régulo, ou chefe. Cada cidade, com os seus povoados, tinha o seu rei, isto é, o seu governante e chefe. […] Daqui se vê quanta era a simplicidade daquela época, em que os reis, contentes com as suas cidades, não cobiçavam outras, mas se aliavam entre si contra os inimigos comuns, por exemplo os hebreus. Hoje, porém, vemos com frequência uma ambição tão grande que nem o mundo inteiro basta para saciá-la. […] Miseráveis mortais, por que cobiçais a terra? Por que vos esforçais por juntar campos a campos, cidades a cidades, reinos a reinos? Por que vos atormentais a vida inteira em alargar as vossas propriedades, se amanhã morrereis, para prestar contas ao Deus que é juiz e vingador da ambição, da injustiça e da tirania? Se sereis sepultados num túmulo de oito pés de terra? Se ardereis no inferno por toda a eternidade? Isto é o ponto de terra que os mortais disputam a ferro e fogo.", "link": "https://archive.org/details/commentariainscr02lapi/page/n67/mode/1up", "original": "Rex, id est, regulus, sive princeps. Singulae enim urbes cum suis municipiis suos habebant Reges, id est, Rectores et Principes. [...] Hinc collige quanta fuerit illius aevis simplicitas, cum Reges sui contenti urbibus alias non ambirent, sed cum eis contra communes hostes, v. g. Hebraeos conspirarent. Jam autem non raro videmus tantam esse hominum ambitionem, ut ei satiandae totus mundus non sufficiat. [...] Quid miseri mortales terram ambitis? quid agros agris, urbes urbibus, regna regnis adjicere satagitis? quid tota vita vosmetipsos in fundorum dilatatione excruciatis, cras morituri, Deo judici vindicique ambitionis, injustitiae et tyrannidis exactam rationem reddituri? in tumulo terrae octopedali sepeliendi? in gehenna per omnem aeternitatem arsuri? Hoc est terrae punctum, quod inter mortales ferro et igni dividitur."}
+     ]
+    }
+   ]
+  }
+ }
+}

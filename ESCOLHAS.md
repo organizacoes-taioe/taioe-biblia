@@ -76,6 +76,7 @@ Vale para pessoas, povos e lugares, também nos comentários dos Padres.
 - Js 1: Josué, filho de Num, Moisés, o Jordão, o Líbano, o Eufrates, Manassés, os rubenitas e os gaditas, como antes; os hititas (a partida dizia «heteus»). Js 1 não é lido na Missa (só no Ofício das Leituras, 2ª-feira da 10ª semana do TC).
 - Js 2: Raab, como o lecionário (Mt 1,5; Hb 11,31; Tg 2,25); Setim (como Nm 25), Jericó, o mar Vermelho, os amorreus, Seon e Og, como antes. Js 2 não é lido na Missa (só no Ofício das Leituras, 3ª-feira da 10ª semana do TC).
 - Js 3–7: Adam, Sartã, o mar da Arabá (o mar Salgado), Guilgal (lecionário de Js 5,9a.10-12, 4º domingo da Quaresma, ano C), a colina dos Prepúcios, Acã, Carmi, Zabdi, Zara, Hai, Bet-Áven, Betel, Sebarim, Senaar e o vale de Acor (como Os 2,17 no lecionário); os hititas, como Js 1 (Js 3,10; a partida dizia «heteus»); Josué, filho de Num (Js 6,6; a partida dizia «Nun»).
+- Js 8–12: Hai, Betel, Ebal, Garizim, Gabaon, Cafira, Berot, Cariat-Iarim, Adonisedec, Hoam, Faram, Jáfia, Dabir, Jarmut, Laquis, Eglon, Bet-Horon, Azeca, Maceda, Aialon, Lebna, Gazer, Horam, Gósen, Jabin, Hasor, Jobab, Madon, Semeron, Acsaf, Dor, Merom, Sidônia, Maserefot-Maim, Masfa, Baal-Gad, os enacim, Gat, Azoto e os reis de Js 12, que a liturgia não lê, como no projeto antigo; os hititas (a partida dizia «heteus»); Ceneret (Js 11,2; 12,3), como Dt 3 e Nm 34 (a partida dizia «Quinéret»); os refaim (Js 12,4), como Dt 3.
 
 ## Vocabulário
 
@@ -429,6 +430,10 @@ Vale para pessoas, povos e lugares, também nos comentários dos Padres.
 | *ḥerem* (Js 6,17–18.21; 7,1.11–13.15) | anátema / votar ao anátema | como Nm 18,14 e Js 2,10 (a partida dizia «votado ao extermínio», e só às vezes «anátema») | Js 6–7 |
 | *'akhar* / *'Akhor* (Js 6,18; 7,25–26) | trazer a desgraça / vale de Acor | a mesma palavra nos três lugares, por causa do nome do vale | Js 6–7 |
 | *vayyashba'* (Js 6,26) | fez este juramento | ao pé da letra; a partida dizia «pronunciou esta maldição», e no fim do v. 25 | Js 6 |
+| *ḥerem* / *heḥerim* (Js 8,26; 10,1.28–40; 11,11–21) | anátema / votar ao anátema | como Js 6–7 (a partida dizia «votar ao extermínio»); *hishmid* e *hikhrit* seguem «exterminar», «eliminar» |  Js 8–12 |
+| *ets* (Js 8,29; 10,26–27) | madeiro | o rei pendurado «num madeiro», como Dt 21,22–23 (a partida dizia «árvore») | Js 8–12 |
+| *al-tira ve'al-teḥat* (Js 8,1; 10,25) | não temas nem te assustes | como Dt 1,21 e 31,6 (a partida dizia «não te atemorizes») | Js 8–12 |
+| *avanim shelemot* / *shelamim* (Js 8,31) | pedras inteiras / sacrifícios de comunhão | como Dt 27,6–7 | Js 8–12 |
 
 ## Inconsistências conhecidas, para corrigir quando o capítulo entrar
 
