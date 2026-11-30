@@ -1,0 +1,52 @@
+{
+ "livro": "genesis",
+ "cap": 35,
+ "estado": "em preparo",
+ "atualizado": "2026-11-30",
+ "trechos": [
+  {"id": "1", "titulo": "De volta a Betel", "de": 1},
+  {"id": "2", "titulo": "A morte de Raquel", "de": 16},
+  {"id": "3", "titulo": "A morte de Isaac", "de": 27}
+ ],
+ "texto": [
+  {"s": "De volta a Betel"},
+  {"v": 1, "t": "Deus disse a Jacó: Levanta-te, sobe a Betel e habita lá; e faze ali um altar ao Deus que te apareceu quando fugias de Esaú, teu irmão."},
+  {"v": 2, "t": "Jacó reuniu toda a sua casa e disse: Tirai os deuses estrangeiros que há no meio de vós, purificai-vos e mudai de roupa."},
+  {"v": 3, "t": "Levantemo-nos e subamos a Betel, para fazer ali um altar ao Deus que me ouviu no dia da minha angústia e me acompanhou no caminho que percorri."},
+  {"v": 4, "t": "Eles entregaram a Jacó todos os deuses estrangeiros que tinham e os brincos que traziam nas orelhas; e Jacó os enterrou debaixo do carvalho que fica perto de Siquém."},
+  {"v": 5, "t": "Quando partiram, um terror enviado por Deus caiu sobre todas as cidades ao redor, e ninguém ousou perseguir os filhos de Jacó."},
+  {"v": 6, "t": "Jacó chegou a Luza, que é Betel, na terra de Canaã, ele e todo o povo que estava com ele.", "np": 1},
+  {"v": 7, "t": "Construiu ali um altar e deu ao lugar o nome de Deus de Betel, pois ali Deus lhe tinha aparecido quando fugia do irmão."},
+  {"v": 8, "t": "Naquele tempo morreu Débora, a ama de Rebeca, e foi sepultada ao pé de Betel, debaixo do carvalho, que por isso foi chamado Carvalho do Pranto."},
+  {"v": 9, "t": "Deus apareceu de novo a Jacó, depois que ele voltou de Padã-Aram, e o abençoou,", "np": 1},
+  {"v": 10, "t": "dizendo: Não te chamarás mais Jacó, mas o teu nome será Israel. E deu-lhe o nome de Israel."},
+  {"v": 11, "t": "E Deus lhe disse: Eu sou o Deus Todo-Poderoso. Sê fecundo e multiplica-te; uma nação e uma assembleia de nações sairão de ti, e reis nascerão da tua descendência."},
+  {"v": 12, "t": "A terra que dei a Abraão e a Isaac, eu a darei a ti; e à tua descendência depois de ti darei esta terra."},
+  {"v": 13, "t": "E Deus subiu, deixando-o."},
+  {"v": 14, "t": "No lugar onde Deus lhe tinha falado, Jacó ergueu uma estela de pedra, derramou sobre ela uma libação e a ungiu com óleo,", "np": 1},
+  {"v": 15, "t": "e deu àquele lugar o nome de Betel."},
+  {"s": "A morte de Raquel"},
+  {"v": 16, "t": "Partiram de Betel. Faltava ainda um trecho de caminho para chegar a Efrata, quando Raquel entrou em trabalho de parto;"},
+  {"v": 17, "t": "como o parto era difícil, ela corria perigo de vida; e a parteira lhe disse: Não tenhas medo, pois também desta vez é um filho."},
+  {"v": 18, "t": "Quando a vida já lhe escapava, pois estava morrendo, deu ao filho o nome de Benoni; mas o pai o chamou Benjamim."},
+  {"v": 19, "t": "Assim morreu Raquel, e foi sepultada no caminho de Efrata, que é Belém.", "np": 1},
+  {"v": 20, "t": "Jacó erigiu uma estela sobre o seu túmulo: é a estela do túmulo de Raquel, que existe até hoje."},
+  {"v": 21, "t": "Israel partiu dali e armou a sua tenda para além de Migdal-Éder.", "np": 1},
+  {"v": 22, "t": "Enquanto Israel habitava naquela região, Rúben foi deitar-se com Bala, concubina de seu pai; e Israel o soube. Os filhos de Jacó eram doze."},
+  {"v": 23, "t": "Filhos de Lia: Rúben, o primogênito de Jacó, Simeão, Levi, Judá, Issacar e Zabulon."},
+  {"v": 24, "t": "Filhos de Raquel: José e Benjamim."},
+  {"v": 25, "t": "Filhos de Bala, serva de Raquel: Dã e Neftali."},
+  {"v": 26, "t": "Filhos de Zelfa, serva de Lia: Gad e Aser. Estes são os filhos de Jacó que lhe nasceram em Padã-Aram."},
+  {"s": "A morte de Isaac"},
+  {"v": 27, "t": "Jacó chegou à casa de Isaac, seu pai, em Mambré, em Cariat-Arbe, que é Hebron, onde Abraão e Isaac tinham morado como estrangeiros."},
+  {"v": 28, "t": "Isaac viveu cento e oitenta anos;", "np": 1},
+  {"v": 29, "t": "e, cheio de idade, expirou, morreu e foi reunido ao seu povo, velho e cheio de dias. Esaú e Jacó, seus filhos, o sepultaram."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 8, "apos": "Débora", "texto": "Débora era a ama que acompanhou Rebeca quando ela deixou a casa do pai (24,59).", "origem": "projeto antigo, revista: ficou só quem é a pessoa; saiu a interpretação"},
+  {"id": "n02", "v": 10, "apos": "Israel", "texto": "O nome Israel já tinha sido dado a Jacó na luta junto ao Jaboc (32,29); aqui Deus o confirma.", "origem": "projeto antigo, revista: resolve o estranhamento da segunda mudança de nome"},
+  {"id": "n03", "v": 18, "apos": "Benjamim", "texto": "Benoni quer dizer «filho da minha dor»; Benjamim, «filho da direita», a mão da força e da boa sorte.", "origem": "projeto antigo, revista: o sentido dos nomes, que o versículo supõe; saiu a menção à Nova Vulgata"},
+  {"id": "n04", "v": 19, "apos": "Belém", "texto": "O túmulo de Raquel, perto de Belém, ficou na memória de Israel: Jeremias a ouve chorar pelos filhos levados ao exílio (Jr 31,15), e São Mateus lembra esse choro na matança dos inocentes (Mt 2,18).", "origem": "projeto antigo, revista: referência principal que ajuda o leitor a se localizar"}
+ ],
+ "comentarios": {}
+}
