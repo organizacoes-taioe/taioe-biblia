@@ -1,0 +1,43 @@
+{
+ "livro": "genesis",
+ "cap": 6,
+ "estado": "em preparo",
+ "atualizado": "2026-11-30",
+ "trechos": [
+  {"id": "1", "titulo": "Os filhos de Deus e as filhas dos homens", "de": 1},
+  {"id": "2", "titulo": "A maldade do homem", "de": 5},
+  {"id": "3", "titulo": "A arca", "de": 9}
+ ],
+ "texto": [
+  {"s": "Os filhos de Deus e as filhas dos homens"},
+  {"v": 1, "t": "Quando os homens começaram a multiplicar-se sobre a face da terra e lhes nasceram filhas,"},
+  {"v": 2, "t": "os filhos de Deus viram que as filhas dos homens eram belas e tomaram para si mulheres, dentre todas as que escolheram."},
+  {"v": 3, "t": "E disse o Senhor: O meu espírito não permanecerá para sempre no homem, porque ele é carne; e os seus dias serão de cento e vinte anos."},
+  {"v": 4, "t": "Naqueles dias havia gigantes sobre a terra, e também depois, quando os filhos de Deus se uniram às filhas dos homens e elas lhes deram filhos: estes são os valentes de outrora, homens de renome."},
+  {"s": "A maldade do homem"},
+  {"v": 5, "t": "Viu o Senhor que a maldade do homem era grande sobre a terra, e que todo desígnio do seu coração era só mau, continuamente."},
+  {"v": 6, "t": "E o Senhor arrependeu-se de ter feito o homem sobre a terra, e doeu-se no seu coração."},
+  {"v": 7, "t": "E disse o Senhor: Farei desaparecer da face da terra o homem que criei, desde o homem até os animais, aos répteis e às aves do céu, porque me arrependo de os ter feito."},
+  {"v": 8, "t": "Noé, porém, achou graça aos olhos do Senhor."},
+  {"s": "A arca"},
+  {"v": 9, "t": "Estas são as gerações de Noé. Noé era homem justo e íntegro entre os seus contemporâneos; Noé andava com Deus."},
+  {"v": 10, "t": "E gerou três filhos: Sem, Cam e Jafé."},
+  {"v": 11, "t": "A terra estava corrompida diante de Deus, e cheia de violência."},
+  {"v": 12, "t": "Viu Deus a terra, e eis que estava corrompida, porque toda carne havia corrompido o seu caminho sobre a terra."},
+  {"v": 13, "t": "E Deus disse a Noé: Chegou diante de mim o fim de toda carne, porque a terra está cheia de violência por causa deles; e eis que vou destruí-los juntamente com a terra."},
+  {"v": 14, "t": "Faze para ti uma arca de madeira resinosa; farás compartimentos na arca e a calafetarás com betume por dentro e por fora."},
+  {"v": 15, "t": "Farás a arca assim: o seu comprimento será de trezentos côvados; a largura, de cinquenta côvados; e a altura, de trinta côvados."},
+  {"v": 16, "t": "Farás na arca uma abertura, e a acabarás a um côvado do alto; porás a porta da arca ao lado, e farás nela um primeiro, um segundo e um terceiro andar."},
+  {"v": 17, "t": "E eis que vou trazer sobre a terra as águas do dilúvio, para destruir debaixo do céu toda carne em que há sopro de vida: tudo o que há na terra perecerá."},
+  {"v": 18, "t": "Mas contigo estabelecerei a minha aliança; e entrarás na arca, tu e teus filhos, tua mulher e as mulheres de teus filhos contigo."},
+  {"v": 19, "t": "E de tudo o que vive, de toda carne, farás entrar na arca dois de cada espécie, para que sobrevivam contigo: serão macho e fêmea."},
+  {"v": 20, "t": "Das aves segundo a sua espécie, dos animais domésticos segundo a sua espécie e de todos os répteis do solo segundo a sua espécie: dois de cada um entrarão contigo, para poderem viver."},
+  {"v": 21, "t": "E tu toma contigo de todo alimento que se possa comer, e armazena-o; e servirá de mantimento para ti e para eles."},
+  {"v": 22, "t": "E Noé fez tudo conforme Deus lhe ordenara; assim fez."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 2, "apos": "filhos de Deus", "texto": "Quem são os filhos de Deus o texto não diz: a tradição judaica antiga viu neles anjos; muitos Padres, os descendentes de Set.", "origem": "projeto antigo, revista: saiu a interpretação do episódio"},
+  {"id": "n02", "v": 15, "apos": "trinta côvados", "texto": "O côvado media cerca de 45 cm: a arca teria uns 135 metros de comprimento, 22 de largura e 13 de altura.", "origem": "nova: medida que o leitor não conhece (como Dt 3,11)"}
+ ],
+ "comentarios": {}
+}

@@ -1,0 +1,42 @@
+{
+ "livro": "genesis",
+ "cap": 8,
+ "estado": "em preparo",
+ "atualizado": "2026-11-30",
+ "trechos": [
+  {"id": "1", "titulo": "As águas baixam", "de": 1},
+  {"id": "2", "titulo": "O corvo e a pomba", "de": 6},
+  {"id": "3", "titulo": "A saída da arca", "de": 15}
+ ],
+ "texto": [
+  {"s": "As águas baixam"},
+  {"v": 1, "t": "Deus se lembrou de Noé, e de todos os animais e de todo o gado que estavam com ele na arca; Deus fez passar um vento sobre a terra, e as águas baixaram."},
+  {"v": 2, "t": "Fecharam-se as fontes do abismo e as comportas do céu, e a chuva do céu foi retida."},
+  {"v": 3, "t": "As águas foram se retirando aos poucos da terra, e ao fim de cento e cinquenta dias tinham diminuído."},
+  {"v": 4, "t": "No sétimo mês, no dia dezessete do mês, a arca repousou sobre os montes de Ararat."},
+  {"v": 5, "t": "As águas foram diminuindo até o décimo mês; e no décimo mês, no primeiro dia do mês, apareceram os cumes dos montes."},
+  {"s": "O corvo e a pomba"},
+  {"v": 6, "t": "Passados quarenta dias, Noé abriu a janela que fizera na arca"},
+  {"v": 7, "t": "e soltou um corvo, que saiu, indo e voltando, até que as águas secaram sobre a terra."},
+  {"v": 8, "t": "Soltou também uma pomba, para ver se as águas já tinham diminuído sobre a face do solo."},
+  {"v": 9, "t": "Mas a pomba, não achando onde pousar o pé, voltou para ele, à arca, porque as águas cobriam ainda toda a terra. E ele estendeu a mão, tomou-a e recolheu-a consigo na arca."},
+  {"v": 10, "t": "Esperou ainda outros sete dias, e tornou a soltar a pomba fora da arca."},
+  {"v": 11, "t": "Ela voltou para ele, à tarde, trazendo no bico um ramo verde de oliveira. Assim Noé entendeu que as águas tinham diminuído sobre a terra."},
+  {"v": 12, "t": "Esperou ainda outros sete dias, e soltou a pomba, que não tornou mais a ele."},
+  {"v": 13, "t": "No ano seiscentos e um, no primeiro mês, no primeiro dia do mês, as águas tinham secado sobre a terra. Noé removeu a cobertura da arca, olhou, e eis que a superfície do solo estava enxuta."},
+  {"v": 14, "t": "No segundo mês, aos vinte e sete dias do mês, a terra estava seca."},
+  {"s": "A saída da arca"},
+  {"v": 15, "t": "Então Deus falou a Noé, dizendo:"},
+  {"v": 16, "t": "Sai da arca, tu e a tua mulher, teus filhos e as mulheres de teus filhos contigo."},
+  {"v": 17, "t": "Faze sair contigo todos os animais que estão contigo, de toda carne: as aves, os animais domésticos e todos os répteis que rastejam sobre a terra; que povoem a terra, e sejam fecundos e se multipliquem sobre ela."},
+  {"v": 18, "t": "E Noé saiu, com seus filhos, sua mulher e as mulheres de seus filhos."},
+  {"v": 19, "t": "Também todos os animais, todos os répteis e todas as aves, tudo o que se move sobre a terra, saíram da arca segundo as suas espécies."},
+  {"v": 20, "t": "Noé edificou um altar ao Senhor e, tomando de todos os animais puros e de todas as aves puras, ofereceu holocaustos sobre o altar."},
+  {"v": 21, "t": "E o Senhor aspirou o suave odor, e disse no seu coração: Nunca mais amaldiçoarei o solo por causa do homem, porque os desígnios do coração humano são maus desde a sua mocidade; nunca mais ferirei todo ser vivente, como fiz."},
+  {"v": 22, "l": ["Enquanto durar a terra,", "sementeira e colheita,", "frio e calor,", "verão e inverno,", "dia e noite", "não hão de cessar."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 4, "apos": "Ararat", "texto": "Ararat é a região montanhosa ao norte da Mesopotâmia, na atual Armênia e no leste da Turquia.", "origem": "nova: lugar pouco conhecido"}
+ ],
+ "comentarios": {}
+}

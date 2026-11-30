@@ -1,0 +1,51 @@
+{
+ "livro": "genesis",
+ "cap": 9,
+ "estado": "em preparo",
+ "atualizado": "2026-11-30",
+ "trechos": [
+  {"id": "1", "titulo": "A aliança com Noé", "de": 1},
+  {"id": "2", "titulo": "O arco nas nuvens", "de": 8},
+  {"id": "3", "titulo": "Noé e seus filhos", "de": 18}
+ ],
+ "texto": [
+  {"s": "A aliança com Noé"},
+  {"v": 1, "t": "E Deus abençoou Noé e seus filhos, e lhes disse: Sede fecundos, multiplicai-vos e enchei a terra."},
+  {"v": 2, "t": "O temor e o espanto de vós estarão sobre todos os animais da terra, sobre todas as aves do céu e sobre tudo o que se move no solo; todos os peixes do mar estão entregues nas vossas mãos."},
+  {"v": 3, "t": "Tudo o que se move e vive vos servirá de alimento; como vos dei a erva verde, vos dou tudo."},
+  {"v": 4, "t": "Somente não comereis a carne com a sua vida, isto é, com o seu sangue."},
+  {"v": 5, "t": "E também pedirei conta do vosso sangue, que é a vossa vida: pedirei conta dele a todo animal; e ao homem pedirei conta da vida do homem, a cada um pelo seu irmão."},
+  {"v": 6, "l": ["Quem derramar o sangue do homem,", "pelo homem será derramado o seu sangue,", "porque à imagem de Deus", "foi feito o homem."]},
+  {"v": 7, "t": "Vós, pois, sede fecundos e multiplicai-vos; espalhai-vos pela terra e multiplicai-vos nela."},
+  {"s": "O arco nas nuvens"},
+  {"v": 8, "t": "Deus disse ainda a Noé e a seus filhos com ele:"},
+  {"v": 9, "t": "Eis que estabeleço a minha aliança convosco e com a vossa descendência depois de vós,"},
+  {"v": 10, "t": "e com todo ser vivente que está convosco: as aves, os animais domésticos e todas as feras da terra que estão convosco, todos os que saíram da arca, todos os animais da terra."},
+  {"v": 11, "t": "Estabeleço a minha aliança convosco: nunca mais será exterminada toda carne pelas águas do dilúvio, nem haverá mais dilúvio para devastar a terra."},
+  {"v": 12, "t": "E Deus disse: Este é o sinal da aliança que faço entre mim e vós, e todo ser vivente que está convosco, para todas as gerações:"},
+  {"v": 13, "t": "ponho o meu arco nas nuvens, e ele será o sinal da aliança entre mim e a terra."},
+  {"v": 14, "t": "Quando eu cobrir a terra de nuvens, aparecerá o arco nas nuvens,"},
+  {"v": 15, "t": "e eu me lembrarei da minha aliança convosco e com todo ser vivente de toda carne; e as águas não se tornarão mais em dilúvio que destrua toda carne."},
+  {"v": 16, "t": "O arco estará nas nuvens; e eu o verei, e me lembrarei da aliança perpétua entre Deus e todo ser vivente, de toda carne que há sobre a terra."},
+  {"v": 17, "t": "E Deus disse a Noé: Este é o sinal da aliança que estabeleci entre mim e toda carne que há sobre a terra."},
+  {"s": "Noé e seus filhos"},
+  {"v": 18, "t": "Os filhos de Noé que saíram da arca eram Sem, Cam e Jafé; e Cam é o pai de Canaã."},
+  {"v": 19, "t": "Estes três são os filhos de Noé, e deles se povoou toda a terra."},
+  {"v": 20, "t": "Noé, que era lavrador, começou a plantar uma vinha;"},
+  {"v": 21, "t": "e, bebendo do vinho, embriagou-se e ficou nu no meio da sua tenda."},
+  {"v": 22, "t": "Cam, pai de Canaã, viu a nudez de seu pai e foi contá-lo, fora, aos seus dois irmãos."},
+  {"v": 23, "t": "Mas Sem e Jafé tomaram um manto, puseram-no sobre os próprios ombros e, andando para trás, cobriram a nudez de seu pai; tinham os rostos voltados, e não viram a nudez de seu pai."},
+  {"v": 24, "t": "Quando Noé despertou do vinho e soube o que lhe fizera o seu filho mais novo,"},
+  {"v": 25, "l": ["disse:", "Maldito seja Canaã!", "Servo dos servos será para seus irmãos."]},
+  {"v": 26, "l": ["E disse:", "Bendito o Senhor, Deus de Sem!", "E seja Canaã seu servo."]},
+  {"v": 27, "l": ["Dilate Deus a Jafé,", "e habite nas tendas de Sem;", "e seja Canaã seu servo."]},
+  {"v": 28, "t": "Noé viveu, depois do dilúvio, trezentos e cinquenta anos."},
+  {"v": 29, "t": "E todos os dias de Noé foram novecentos e cinquenta anos; e morreu."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 4, "apos": "sangue", "texto": "Os Apóstolos mantiveram esta proibição para os cristãos vindos do paganismo (Atos 15,20.29).", "origem": "projeto antigo, revista: ficou só a referência principal"},
+  {"id": "n02", "v": 8, "texto": "No 1º domingo da Quaresma (ano B), esta leitura vem com a da Primeira Carta de São Pedro, que vê na arca, em que oito pessoas se salvaram pela água, a figura do batismo (1Pedro 3,20-21).", "origem": "nova: a leitura da Missa ilumina a aliança e o dilúvio"},
+  {"id": "n03", "v": 25, "apos": "Maldito seja Canaã!", "texto": "Nota do tradutor: esta maldição foi invocada, em séculos recentes, para justificar a escravidão dos povos africanos; o texto não diz nada disso.", "origem": "projeto antigo, revista: saiu a explicação do texto (regra do Sl 35,4)"}
+ ],
+ "comentarios": {}
+}
