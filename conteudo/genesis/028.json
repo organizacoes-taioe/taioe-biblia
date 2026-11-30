@@ -1,0 +1,41 @@
+{
+ "livro": "genesis",
+ "cap": 28,
+ "estado": "em preparo",
+ "atualizado": "2026-11-30",
+ "trechos": [
+  {"id": "1", "titulo": "Jacó enviado a Padã-Aram", "de": 1},
+  {"id": "2", "titulo": "A escada de Betel", "de": 10}
+ ],
+ "texto": [
+  {"s": "Jacó enviado a Padã-Aram"},
+  {"v": 1, "t": "Isaac chamou Jacó, abençoou-o e ordenou-lhe: Não tomes mulher dentre as filhas de Canaã."},
+  {"v": 2, "t": "Levanta-te, vai a Padã-Aram, à casa de Batuel, pai de tua mãe, e toma dali mulher dentre as filhas de Labão, irmão de tua mãe."},
+  {"v": 3, "t": "E que o Deus Todo-Poderoso te abençoe, te faça crescer e te multiplique, para que venhas a ser uma assembleia de povos;"},
+  {"v": 4, "t": "e te dê a bênção de Abraão, a ti e à tua descendência contigo, para que possuas a terra das tuas peregrinações, que Deus deu a Abraão."},
+  {"v": 5, "t": "Isaac despediu Jacó, que partiu para Padã-Aram, para junto de Labão, filho de Batuel, o arameu, irmão de Rebeca, mãe de Jacó e de Esaú."},
+  {"v": 6, "t": "Esaú viu que Isaac abençoara Jacó e o enviara a Padã-Aram, para tomar mulher de lá, e que, ao abençoá-lo, lhe ordenara: Não tomarás mulher dentre as filhas de Canaã;"},
+  {"v": 7, "t": "e que Jacó, obedecendo a seu pai e a sua mãe, fora para Padã-Aram;"},
+  {"v": 8, "t": "vendo, pois, Esaú que as filhas de Canaã desagradavam a Isaac, seu pai,"},
+  {"v": 9, "t": "foi ter com Ismael e tomou por mulher, além das que já tinha, Maalat, filha de Ismael, filho de Abraão, irmã de Nabaiot."},
+  {"s": "A escada de Betel"},
+  {"v": 10, "t": "Jacó saiu de Bersabeia e foi para Harã."},
+  {"v": 11, "t": "Chegou a certo lugar e ali passou a noite, porque o sol já se pusera; tomou uma das pedras do lugar, pô-la debaixo da cabeça e deitou-se ali."},
+  {"v": 12, "t": "E sonhou: eis uma escada posta na terra, cujo topo tocava o céu; e eis que os anjos de Deus subiam e desciam por ela."},
+  {"v": 13, "t": "E eis que o Senhor estava em cima dela e dizia: Eu sou o Senhor, Deus de Abraão, teu pai, e Deus de Isaac. A terra em que estás deitado, eu a darei a ti e à tua descendência."},
+  {"v": 14, "t": "A tua descendência será como o pó da terra; hás de estender-te para o ocidente e para o oriente, para o norte e para o sul; e em ti e na tua descendência serão abençoadas todas as famílias da terra."},
+  {"v": 15, "t": "E eis que eu estou contigo e te guardarei por onde quer que fores, e te farei voltar a esta terra; não te deixarei até ter cumprido o que te prometi."},
+  {"v": 16, "t": "Jacó despertou do sono e disse: Verdadeiramente o Senhor está neste lugar, e eu não o sabia."},
+  {"v": 17, "t": "E, tomado de temor, disse: Quão terrível é este lugar! Não é senão a casa de Deus e a porta do céu."},
+  {"v": 18, "t": "Jacó levantou-se de manhã cedo, tomou a pedra que pusera debaixo da cabeça, erigiu-a como estela e derramou óleo sobre ela."},
+  {"v": 19, "t": "E chamou àquele lugar Betel; antes, porém, a cidade se chamava Luza."},
+  {"v": 20, "t": "E Jacó fez um voto, dizendo: Se Deus for comigo e me guardar neste caminho que sigo, e me der pão para comer e roupa para vestir,"},
+  {"v": 21, "t": "e eu voltar em paz à casa de meu pai, então o Senhor será o meu Deus;"},
+  {"v": 22, "t": "e esta pedra, que erigi como estela, será casa de Deus; e de tudo quanto me deres, certamente te darei o dízimo."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 18, "apos": "derramou óleo sobre ela", "texto": "Erguer uma pedra e derramar óleo sobre ela era o modo de marcar um lugar como sagrado.", "origem": "nova: o costume"},
+  {"id": "n02", "v": 19, "apos": "Betel", "texto": "Betel quer dizer «casa de Deus».", "origem": "projeto antigo, revista: ficou só o sentido do nome, que liga os vv. 17 e 22; saiu a história do santuário"}
+ ],
+ "comentarios": {}
+}
