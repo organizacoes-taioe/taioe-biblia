@@ -1,0 +1,47 @@
+{
+ "livro": "josue",
+ "cap": 18,
+ "estado": "em preparo",
+ "atualizado": "2026-11-30",
+ "trechos": [
+  {"id": "1", "titulo": "A tenda do encontro em Silo", "de": 1},
+  {"id": "2", "titulo": "Benjamim", "de": 11}
+ ],
+ "texto": [
+  {"s": "A tenda do encontro em Silo"},
+  {"v": 1, "t": "Toda a comunidade dos filhos de Israel reuniu-se em Silo, e ali ergueram a tenda do encontro. A terra estava submetida diante deles."},
+  {"v": 2, "t": "Restavam ainda entre os filhos de Israel sete tribos que não tinham recebido a sua herança."},
+  {"v": 3, "t": "Josué disse aos filhos de Israel: Até quando sereis negligentes em ir tomar posse da terra que vos deu o Senhor, Deus de vossos pais?", "np": 1},
+  {"v": 4, "t": "Escolhei três homens de cada tribo, e eu os enviarei; eles se levantarão, percorrerão a terra e farão dela uma descrição, em vista da herança de cada tribo; depois voltarão a mim."},
+  {"v": 5, "t": "Vão dividi-la em sete partes: Judá ficará no seu território, ao sul, e a casa de José ficará no seu território, ao norte."},
+  {"v": 6, "t": "Vós fareis a descrição da terra em sete partes e a trareis a mim aqui, e eu lançarei as sortes por vós aqui, diante do Senhor nosso Deus."},
+  {"v": 7, "t": "Os levitas não têm parte no meio de vós, porque o sacerdócio do Senhor é a sua herança; e Gad, Rúben e a meia tribo de Manassés já receberam a sua herança do outro lado do Jordão, a leste, a que Moisés, servo do Senhor, lhes deu."},
+  {"v": 8, "t": "Os homens levantaram-se e partiram. Josué deu esta ordem aos que iam descrever a terra: Ide, percorrei a terra, descrevei-a e voltai a mim; e eu lançarei as sortes por vós aqui, diante do Senhor, em Silo.", "np": 1},
+  {"v": 9, "t": "Os homens foram, percorreram a terra e descreveram-na num livro, cidade por cidade, em sete partes; depois voltaram a Josué, ao acampamento de Silo."},
+  {"v": 10, "t": "Josué lançou as sortes por eles em Silo, diante do Senhor, e ali repartiu a terra entre os filhos de Israel, segundo as suas divisões."},
+  {"s": "Benjamim"},
+  {"v": 11, "t": "Saiu a sorte da tribo dos filhos de Benjamim, segundo os seus clãs; o território que lhes coube ficava entre os filhos de Judá e os filhos de José."},
+  {"v": 12, "t": "A sua fronteira, ao norte, partia do Jordão, subia pelo flanco norte de Jericó, subia pela montanha para o ocidente e terminava no deserto de Bet-Áven."},
+  {"v": 13, "t": "Dali passava por Luza, pelo flanco sul de Luza — que é Betel —, e descia a Atarot-Adar, no monte que está ao sul de Bet-Horon de Baixo."},
+  {"v": 14, "t": "Depois a fronteira voltava-se e dava a volta, pelo lado do ocidente, para o sul, a partir do monte que está defronte de Bet-Horon, ao sul, e terminava em Cariat-Baal, que é Cariat-Iarim, cidade dos filhos de Judá. Este era o lado ocidental."},
+  {"v": 15, "t": "O lado sul partia da extremidade de Cariat-Iarim, seguia para o ocidente e chegava à fonte das águas de Neftoa;"},
+  {"v": 16, "t": "descia à extremidade do monte que está defronte do vale de Ben-Enom, ao norte do vale de Refaim; descia pelo vale de Enom, pelo flanco sul do jebuseu, e chegava à fonte de Rogel;"},
+  {"v": 17, "t": "voltava-se para o norte, chegava a En-Semes, seguia até Gelilot, que está defronte da subida de Adomim, e descia à pedra de Boen, filho de Rúben;"},
+  {"v": 18, "t": "passava pelo flanco norte, defronte da Arabá, e descia à Arabá;"},
+  {"v": 19, "t": "passava pelo flanco norte de Bet-Hogla e terminava na língua norte do mar Salgado, na extremidade sul do Jordão. Esta era a fronteira sul."},
+  {"v": 20, "t": "O Jordão era a fronteira do lado oriental. Esta é a herança dos filhos de Benjamim, com as fronteiras em redor, segundo os seus clãs."},
+  {"v": 21, "t": "As cidades da tribo dos filhos de Benjamim, segundo os seus clãs, eram: Jericó, Bet-Hogla, Emec-Casis,", "np": 1},
+  {"v": 22, "t": "Bet-Arabá, Semaraim, Betel,"},
+  {"v": 23, "t": "Avim, Fara, Efra,"},
+  {"v": 24, "t": "Cafar-Emona, Ofni e Gabaá: doze cidades com as suas aldeias."},
+  {"v": 25, "t": "Gabaon, Ramá, Berot,"},
+  {"v": 26, "t": "Masfa, Cafira, Mosa,"},
+  {"v": 27, "t": "Recém, Jarafel, Tarala,"},
+  {"v": 28, "t": "Sela, Elef, Jebus — que é Jerusalém —, Gabaat e Cariat: catorze cidades com as suas aldeias. Esta é a herança dos filhos de Benjamim, segundo os seus clãs."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "Silo, no centro da montanha de Efraim, será o santuário de Israel até o tempo de Samuel.", "origem": "projeto antigo, revista (enxugada)"},
+  {"id": "n04", "v": 28, "texto": "Jebus, a Jerusalém dos jebuseus, ficava na fronteira entre Judá e Benjamim. Davi a tomará e fará dela a sua cidade.", "origem": "projeto antigo, revista (enxugada)"}
+ ],
+ "comentarios": {}
+}
