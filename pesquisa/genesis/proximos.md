@@ -119,3 +119,13 @@ Morte, e o *Liber Graduum* 9, 11, que precisa entrar em `ferramentas/autores.jso
 - Gn 27 e 37: Clemente Romano, *1 Clem* 4, 8-9 (o ciúme fez Jacó fugir e José ser vendido), em `004/base/`; Escrivá,
   Carta 8, 60 (os irmãos de José).
 - Gn 3 (para o enxugo, se for preciso): Tertuliano, *De patientia* 5, e Zenão, *Tract.* I, 6, 3 (a queda pela impaciência).
+
+## Gn 13–15 (da pesquisa de Gn 10–14, 2026-11-30)
+
+- Gn 13,14-17: Ambrósio, *De Abraham* II, 7. Gn 15 em diante: Ambrósio, *De Abraham* I, 3, §§ 18–21.
+- Gn 14: Ambrosiaster, q. 109, e Ambrósio, *De fide* III, 88–89 (Melquisedec é homem e figura, não anjo); os 318 e a cruz
+  (Crisóstomo, hom. 35, col. cortada na digitalização da PG 53, n338) ficaram de fora.
+- Gn 12,1: Ambrósio, *De fuga saeculi* 2; Jerônimo, *Ep.* 58. Gn 12,10-20: Agostinho, *Contra Faustum* XXII, 33–34;
+  Crisóstomo, hom. 32 (o grego de Gn 12,10-20 não foi lido).
+- Modernos: Newman, PPS III, 1 (início); Tomás, III q. 31 a. 8 e q. 61 a. 3; Granada, *Libro de la oración* III, sermão II;
+  Francisco de Sales (o *Index scripturaire* lista Gn 10–14; tomos fora do cache). A Suma baixou só em parte.
