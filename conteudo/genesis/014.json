@@ -1,0 +1,47 @@
+{
+ "livro": "genesis",
+ "cap": 14,
+ "estado": "em preparo",
+ "atualizado": "2026-11-30",
+ "trechos": [
+  {"id": "1", "titulo": "A guerra dos quatro reis", "de": 1},
+  {"id": "2", "titulo": "Abrão liberta Ló", "de": 13},
+  {"id": "3", "titulo": "Melquisedec", "de": 17},
+  {"id": "4", "titulo": "Abrão recusa o despojo", "de": 21}
+ ],
+ "texto": [
+  {"s": "A guerra dos quatro reis"},
+  {"v": 1, "t": "Naquele tempo, Anrafel, rei de Senaar, Arioc, rei de Elasar, Codorlaomor, rei de Elam, e Tadal, rei dos povos,"},
+  {"v": 2, "t": "fizeram guerra contra Bara, rei de Sodoma, contra Bersa, rei de Gomorra, contra Senaab, rei de Adamá, contra Semeber, rei de Seboim, e contra o rei de Bela, que é Segor."},
+  {"v": 3, "t": "Todos estes se ajuntaram no vale de Sidim, que é o mar Salgado."},
+  {"v": 4, "t": "Doze anos tinham servido a Codorlaomor, e no décimo terceiro ano rebelaram-se."},
+  {"v": 5, "t": "No décimo quarto ano vieram Codorlaomor e os reis que estavam com ele, e derrotaram os refaim em Astarot-Carnaim, os zuzim em Ham, os emim em Savé-Cariataim,"},
+  {"v": 6, "t": "e os horreus nas suas montanhas de Seir, até El-Farã, que está junto ao deserto."},
+  {"v": 7, "t": "Depois voltaram e vieram à fonte de Mesfat, que é Cades; e devastaram toda a região dos amalecitas, e também os amorreus que habitavam em Asason-Tamar."},
+  {"v": 8, "t": "Saíram então o rei de Sodoma, o rei de Gomorra, o rei de Adamá, o rei de Seboim e o rei de Bela, que é Segor, e ordenaram batalha contra eles no vale de Sidim:"},
+  {"v": 9, "t": "contra Codorlaomor, rei de Elam, Tadal, rei dos povos, Anrafel, rei de Senaar, e Arioc, rei de Elasar: quatro reis contra cinco."},
+  {"v": 10, "t": "O vale de Sidim estava cheio de poços de betume; e os reis de Sodoma e de Gomorra fugiram e caíram neles, e os que restaram fugiram para a montanha."},
+  {"v": 11, "t": "Os vencedores tomaram todos os bens de Sodoma e de Gomorra, e todos os seus mantimentos, e foram-se."},
+  {"v": 12, "t": "Levaram também Ló, filho do irmão de Abrão, e os seus bens; ele habitava em Sodoma."},
+  {"s": "Abrão liberta Ló"},
+  {"v": 13, "t": "Um dos que escaparam veio dar a notícia a Abrão, o hebreu, que habitava junto aos carvalhos de Mambré, o amorreu, irmão de Escol e de Aner; estes eram aliados de Abrão."},
+  {"v": 14, "t": "Quando Abrão ouviu que seu parente fora levado cativo, armou os seus homens exercitados, nascidos em sua casa, em número de trezentos e dezoito, e os perseguiu até Dã;"},
+  {"v": 15, "t": "e, dividindo-se contra eles de noite, ele e os seus servos, derrotou-os e perseguiu-os até Hobá, que fica à esquerda de Damasco."},
+  {"v": 16, "t": "E trouxe de volta todos os bens, e também Ló, seu parente, com os seus bens, e ainda as mulheres e o povo."},
+  {"s": "Melquisedec"},
+  {"v": 17, "t": "O rei de Sodoma saiu-lhe ao encontro, depois que ele voltou de derrotar Codorlaomor e os reis que estavam com ele, no vale de Savé, que é o vale do Rei."},
+  {"v": 18, "t": "E Melquisedec, rei de Salém, trouxe pão e vinho; ele era sacerdote do Deus Altíssimo."},
+  {"v": 19, "l": ["Ele o abençoou, dizendo:", "Bendito seja Abrão pelo Deus Altíssimo,", "criador do céu e da terra;"]},
+  {"v": 20, "l": ["e bendito seja o Deus Altíssimo,", "que entregou os teus inimigos nas tuas mãos.", "E Abrão deu-lhe o dízimo de tudo."]},
+  {"s": "Abrão recusa o despojo"},
+  {"v": 21, "t": "O rei de Sodoma disse a Abrão: Dá-me as pessoas, e os bens toma-os para ti."},
+  {"v": 22, "t": "Respondeu-lhe Abrão: Levanto a minha mão ao Senhor, Deus Altíssimo, criador do céu e da terra,"},
+  {"v": 23, "t": "jurando que nem um fio nem uma correia de sandália tomarei de tudo o que é teu, para que não digas: Eu enriqueci Abrão;"},
+  {"v": 24, "t": "nada para mim, a não ser o que os jovens comeram, e a parte dos homens que vieram comigo: Aner, Escol e Mambré; estes tomarão a sua parte."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 3, "apos": "mar Salgado", "texto": "O mar Salgado é o mar Morto.", "origem": "nova: lugar"},
+  {"id": "n02", "v": 18, "apos": "Salém", "texto": "Salém é, para a tradição, Jerusalém. Na Oração Eucarística I, a Igreja lembra a oferta de Melquisedec junto com as de Abel e de Abraão.", "origem": "projeto antigo, revista: ficaram o lugar e a liturgia da Missa"}
+ ],
+ "comentarios": {}
+}

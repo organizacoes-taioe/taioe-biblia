@@ -1,0 +1,38 @@
+{
+ "livro": "genesis",
+ "cap": 12,
+ "estado": "em preparo",
+ "atualizado": "2026-11-30",
+ "trechos": [
+  {"id": "1", "titulo": "A vocação de Abrão", "de": 1},
+  {"id": "2", "titulo": "Abrão no Egito", "de": 10}
+ ],
+ "texto": [
+  {"s": "A vocação de Abrão"},
+  {"v": 1, "t": "E o Senhor disse a Abrão: Sai da tua terra, da tua parentela e da casa de teu pai, para a terra que eu te mostrarei."},
+  {"v": 2, "l": ["Farei de ti uma grande nação,", "eu te abençoarei e engrandecerei o teu nome,", "e tu serás uma bênção."]},
+  {"v": 3, "l": ["Abençoarei os que te abençoarem", "e amaldiçoarei os que te amaldiçoarem;", "e em ti serão abençoadas", "todas as famílias da terra."]},
+  {"v": 4, "t": "Abrão partiu, como o Senhor lhe dissera, e Ló foi com ele. Abrão tinha setenta e cinco anos quando saiu de Harã."},
+  {"v": 5, "t": "Abrão levou Sarai, sua mulher, e Ló, filho de seu irmão, e todos os bens que tinham adquirido, e as pessoas que tinham adquirido em Harã; e saíram para ir à terra de Canaã, e chegaram à terra de Canaã."},
+  {"v": 6, "t": "Abrão atravessou a terra até o lugar de Siquém, até o carvalho de Moré. Nesse tempo os cananeus estavam na terra."},
+  {"v": 7, "t": "E o Senhor apareceu a Abrão e disse: À tua descendência darei esta terra. E Abrão edificou ali um altar ao Senhor, que lhe aparecera."},
+  {"v": 8, "t": "Dali passou à montanha que está ao oriente de Betel, e armou a sua tenda, tendo Betel ao ocidente e Hai ao oriente; ali edificou um altar ao Senhor e invocou o nome do Senhor."},
+  {"v": 9, "t": "E Abrão foi caminhando, de acampamento em acampamento, para o Negueb."},
+  {"s": "Abrão no Egito"},
+  {"v": 10, "t": "Houve fome na terra, e Abrão desceu ao Egito, para ali morar como estrangeiro, porque a fome era grave na terra."},
+  {"v": 11, "t": "Quando estava para entrar no Egito, disse a Sarai, sua mulher: Bem sei que és mulher formosa;"},
+  {"v": 12, "t": "quando os egípcios te virem, dirão: É a mulher dele; e me matarão, e a ti te deixarão viver."},
+  {"v": 13, "t": "Dize, pois, que és minha irmã, para que me façam bem por tua causa, e a minha vida seja poupada graças a ti."},
+  {"v": 14, "t": "Quando Abrão entrou no Egito, viram os egípcios que a mulher era muito formosa."},
+  {"v": 15, "t": "Os oficiais do faraó a viram e a gabaram diante dele; e a mulher foi levada para a casa do faraó."},
+  {"v": 16, "t": "E ele tratou bem a Abrão por causa dela; e Abrão teve ovelhas, bois, jumentos, servos, servas, jumentas e camelos."},
+  {"v": 17, "t": "Mas o Senhor feriu o faraó e a sua casa com grandes pragas, por causa de Sarai, mulher de Abrão."},
+  {"v": 18, "t": "Então o faraó chamou Abrão e disse: Que é isto que me fizeste? Por que não me declaraste que era tua mulher?"},
+  {"v": 19, "t": "Por que disseste: É minha irmã? De modo que eu a tomei por mulher! Agora, pois, aqui tens a tua mulher: toma-a e vai-te."},
+  {"v": 20, "t": "E o faraó deu ordens a respeito dele aos seus homens, e eles o despediram, com sua mulher e tudo o que tinha."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 9, "apos": "Negueb", "texto": "O Negueb é a região seca do sul de Canaã.", "origem": "nova: lugar (1ª vez no livro); saíram as sete notas do projeto antigo, que interpretavam"}
+ ],
+ "comentarios": {}
+}
