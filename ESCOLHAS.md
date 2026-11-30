@@ -77,6 +77,7 @@ Vale para pessoas, povos e lugares, também nos comentários dos Padres.
 - Js 2: Raab, como o lecionário (Mt 1,5; Hb 11,31; Tg 2,25); Setim (como Nm 25), Jericó, o mar Vermelho, os amorreus, Seon e Og, como antes. Js 2 não é lido na Missa (só no Ofício das Leituras, 3ª-feira da 10ª semana do TC).
 - Js 3–7: Adam, Sartã, o mar da Arabá (o mar Salgado), Guilgal (lecionário de Js 5,9a.10-12, 4º domingo da Quaresma, ano C), a colina dos Prepúcios, Acã, Carmi, Zabdi, Zara, Hai, Bet-Áven, Betel, Sebarim, Senaar e o vale de Acor (como Os 2,17 no lecionário); os hititas, como Js 1 (Js 3,10; a partida dizia «heteus»); Josué, filho de Num (Js 6,6; a partida dizia «Nun»).
 - Js 8–12: Hai, Betel, Ebal, Garizim, Gabaon, Cafira, Berot, Cariat-Iarim, Adonisedec, Hoam, Faram, Jáfia, Dabir, Jarmut, Laquis, Eglon, Bet-Horon, Azeca, Maceda, Aialon, Lebna, Gazer, Horam, Gósen, Jabin, Hasor, Jobab, Madon, Semeron, Acsaf, Dor, Merom, Sidônia, Maserefot-Maim, Masfa, Baal-Gad, os enacim, Gat, Azoto e os reis de Js 12, que a liturgia não lê, como no projeto antigo; os hititas (a partida dizia «heteus»); Ceneret (Js 11,2; 12,3), como Dt 3 e Nm 34 (a partida dizia «Quinéret»); os refaim (Js 12,4), como Dt 3.
+- Js 13–17: os lugares, os clãs e as cidades da partilha, que a liturgia não lê, como no projeto antigo; os aveus (Js 13,3, como Dt 2; a partida dizia «heveus»), Meara (Js 13,4, *me'ara*; a partida dizia «Ara»), os refaim (Js 13,12; 17,15, como Js 12,4; a partida dizia «refaítas»), o mar de Ceneret (Js 13,27), Caleb, filho de Jefoné, o quenezeu, e Otoniel, filho de Quenez (a partida dizia «cenezeu», «Cenez»), Josué, filho de Num, Guilgal (Js 15,7, o hebraico; a partida seguia a NV, «Gelilot»), En-Semes (Js 15,7; a partida dizia «a fonte do Sol») e Rabá (Js 15,60; a partida dizia «Areba»). Sem as glosas que a NV acrescenta aos nomes («isto é, cidade de Arbe», «cidade das Letras», «a cidade das Florestas»; Js 14,15; 15,13.15.60), e sem a lista das onze cidades de Belém (Js 15,59), que só a Bíblia grega e a NV trazem, como no Gn 4,8.
 
 ## Vocabulário
 
@@ -434,6 +435,7 @@ Vale para pessoas, povos e lugares, também nos comentários dos Padres.
 | *ets* (Js 8,29; 10,26–27) | madeiro | o rei pendurado «num madeiro», como Dt 21,22–23 (a partida dizia «árvore») | Js 8–12 |
 | *al-tira ve'al-teḥat* (Js 8,1; 10,25) | não temas nem te assustes | como Dt 1,21 e 31,6 (a partida dizia «não te atemorizes») | Js 8–12 |
 | *avanim shelemot* / *shelamim* (Js 8,31) | pedras inteiras / sacrifícios de comunhão | como Dt 27,6–7 | Js 8–12 |
+| *mille ahare YHWH* (Js 14,8.9.14) | seguir inteiramente o Senhor | como Nm 14,24 e Dt 1,36 (a partida dizia «fielmente») | Js 13–17 |
 
 ## Inconsistências conhecidas, para corrigir quando o capítulo entrar
 
