@@ -1,0 +1,44 @@
+{
+ "livro": "genesis",
+ "cap": 22,
+ "estado": "em preparo",
+ "atualizado": "2026-11-30",
+ "trechos": [
+  {"id": "1", "titulo": "O sacrifício de Isaac", "de": 1},
+  {"id": "2", "titulo": "O juramento", "de": 15},
+  {"id": "3", "titulo": "Os filhos de Nacor", "de": 20}
+ ],
+ "texto": [
+  {"s": "O sacrifício de Isaac"},
+  {"v": 1, "t": "Depois destas coisas, Deus pôs Abraão à prova e disse-lhe: Abraão! Ele respondeu: Eis-me aqui."},
+  {"v": 2, "t": "E Deus disse: Toma teu filho, o teu único, a quem amas, Isaac, e vai à terra de Moriá; e oferece-o ali em holocausto, sobre um dos montes que eu te indicarei."},
+  {"v": 3, "t": "Abraão levantou-se de manhã cedo, albardou o seu jumento e levou consigo dois servos e Isaac, seu filho. Rachou a lenha para o holocausto, e partiu para o lugar que Deus lhe indicara."},
+  {"v": 4, "t": "Ao terceiro dia, levantando os olhos, viu o lugar de longe;"},
+  {"v": 5, "t": "e disse aos servos: Ficai aqui com o jumento; eu e o menino iremos até lá e, depois de adorarmos, voltaremos a vós."},
+  {"v": 6, "t": "Abraão tomou a lenha do holocausto e a pôs sobre Isaac, seu filho; ele levava nas mãos o fogo e a faca. E foram ambos juntos."},
+  {"v": 7, "t": "Isaac disse a Abraão, seu pai: Meu pai! Ele respondeu: Que queres, meu filho? E disse: Eis o fogo e a lenha; mas onde está o cordeiro para o holocausto?"},
+  {"v": 8, "t": "Respondeu Abraão: Deus proverá para si o cordeiro do holocausto, meu filho. E foram ambos juntos."},
+  {"v": 9, "t": "Chegaram ao lugar que Deus lhe indicara, e ali Abraão edificou o altar e dispôs a lenha em cima; amarrou Isaac, seu filho, e o pôs sobre o altar, em cima da lenha."},
+  {"v": 10, "t": "E Abraão estendeu a mão e tomou a faca, para imolar o filho."},
+  {"v": 11, "t": "Mas o anjo do Senhor clamou-lhe do céu: Abraão, Abraão! Ele respondeu: Eis-me aqui."},
+  {"v": 12, "t": "E disse: Não estendas a mão sobre o menino, nem lhe faças nada; agora sei que temes a Deus, pois não me recusaste o teu filho, o teu único."},
+  {"v": 13, "t": "Abraão levantou os olhos e viu um carneiro preso pelos chifres num arbusto; foi, tomou o carneiro e ofereceu-o em holocausto, em lugar do filho."},
+  {"v": 14, "t": "E Abraão chamou àquele lugar: O Senhor provê. Por isso se diz até hoje: No monte o Senhor será visto."},
+  {"s": "O juramento"},
+  {"v": 15, "t": "O anjo do Senhor chamou Abraão do céu pela segunda vez,"},
+  {"v": 16, "t": "e disse: Por mim mesmo jurei, diz o Senhor: porque fizeste isto e não me recusaste o teu filho, o teu único,"},
+  {"v": 17, "t": "eu te abençoarei e multiplicarei a tua descendência como as estrelas do céu e como a areia na praia do mar; e a tua descendência possuirá as portas dos seus inimigos."},
+  {"v": 18, "t": "E na tua descendência serão abençoadas todas as nações da terra, porque obedeceste à minha voz."},
+  {"v": 19, "t": "Abraão voltou para junto dos seus servos, e levantaram-se e foram juntos para Bersabeia; e Abraão habitou em Bersabeia."},
+  {"s": "Os filhos de Nacor"},
+  {"v": 20, "t": "Depois disto, foi dito a Abraão: Eis que também Melca deu filhos a Nacor, teu irmão:"},
+  {"v": 21, "t": "Us, o primogênito, Buz, seu irmão, Camuel, pai de Aram,"},
+  {"v": 22, "t": "Cased, Azau, Feldas, Jedlaf"},
+  {"v": 23, "t": "e Batuel, do qual nasceu Rebeca. Estes oito deu Melca a Nacor, irmão de Abraão."},
+  {"v": 24, "t": "A sua concubina, chamada Reuma, deu à luz Tabee, Gaam, Taas e Maaca."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 2, "apos": "Moriá", "texto": "Uma tradição antiga identifica o monte de Moriá com o monte onde depois se ergueu o templo de Jerusalém.", "origem": "projeto antigo, revista: ficou só o lugar; saíram as outras oito, que interpretavam ou associavam outros textos"}
+ ],
+ "comentarios": {}
+}

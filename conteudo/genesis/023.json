@@ -1,0 +1,37 @@
+{
+ "livro": "genesis",
+ "cap": 23,
+ "estado": "em preparo",
+ "atualizado": "2026-11-30",
+ "trechos": [
+  {"id": "1", "titulo": "A morte de Sara", "de": 1}
+ ],
+ "texto": [
+  {"s": "A morte de Sara"},
+  {"v": 1, "t": "Sara viveu cento e vinte e sete anos."},
+  {"v": 2, "t": "E morreu em Cariat-Arbe, que é Hebron, na terra de Canaã; e Abraão veio fazer luto por Sara e chorá-la."},
+  {"v": 3, "t": "Levantando-se de junto do seu morto, Abraão falou aos filhos de Het, dizendo:"},
+  {"v": 4, "t": "Sou estrangeiro e forasteiro entre vós; dai-me entre vós uma propriedade para sepultura, para que eu sepulte o meu morto."},
+  {"v": 5, "t": "Os filhos de Het responderam:"},
+  {"v": 6, "t": "Ouve-nos, senhor: és entre nós um príncipe de Deus; sepulta o teu morto no melhor dos nossos sepulcros; nenhum de nós te negará o seu sepulcro, para nele sepultares o teu morto."},
+  {"v": 7, "t": "Abraão levantou-se e inclinou-se diante do povo da terra, os filhos de Het,"},
+  {"v": 8, "t": "e disse-lhes: Se é da vossa vontade que eu sepulte o meu morto, ouvi-me e intercedei por mim junto de Efron, filho de Seor,"},
+  {"v": 9, "t": "para que me dê a caverna de Macpela, que é dele e está no extremo do seu campo. Que ele a ceda a mim por todo o seu valor, diante de vós, como propriedade para sepultura."},
+  {"v": 10, "t": "Ora, Efron estava sentado no meio dos filhos de Het; e Efron, o hitita, respondeu a Abraão, ouvindo-o todos os filhos de Het, todos os que entravam pela porta da cidade, e disse:"},
+  {"v": 11, "t": "Não, meu senhor; escuta-me: dou-te o campo e dou-te a caverna que nele está, na presença dos filhos do meu povo; sepulta o teu morto."},
+  {"v": 12, "t": "Abraão inclinou-se diante do povo da terra"},
+  {"v": 13, "t": "e disse a Efron, ouvindo-o o povo da terra: Peço-te que me escutes: pagarei o preço do campo; aceita-o de mim, e ali sepultarei o meu morto."},
+  {"v": 14, "t": "Efron respondeu a Abraão:"},
+  {"v": 15, "t": "Meu senhor, escuta-me: uma terra de quatrocentos siclos de prata, que é isso entre mim e ti? Sepulta o teu morto."},
+  {"v": 16, "t": "Abraão atendeu a Efron e pesou-lhe a prata que ele pedira, ouvindo-o os filhos de Het: quatrocentos siclos de prata, corrente entre os mercadores."},
+  {"v": 17, "t": "Assim ficou confirmado o campo de Efron, em Macpela, defronte de Mambré, o campo e a caverna que nele havia, e todas as árvores que estavam no campo, em todo o seu contorno,"},
+  {"v": 18, "t": "como propriedade de Abraão, na presença dos filhos de Het e de todos os que entravam pela porta da cidade."},
+  {"v": 19, "t": "Depois disso, Abraão sepultou Sara, sua mulher, na caverna do campo de Macpela, defronte de Mambré, que é Hebron, na terra de Canaã."},
+  {"v": 20, "t": "E o campo, com a caverna que nele havia, foi confirmado a Abraão pelos filhos de Het, como propriedade para sepultura."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 11, "apos": "dou-te o campo", "texto": "Era a cortesia das negociações no Oriente antigo: oferecer de graça, à espera de que o outro insistisse em pagar.", "origem": "projeto antigo, revista (era do v. 13): ficou só o costume"},
+  {"id": "n02", "v": 15, "apos": "siclos de prata", "texto": "O siclo era um peso de prata de cerca de 11 gramas; quatrocentos siclos eram um preço muito alto.", "origem": "nova: o peso e o valor, que o leitor não tem; saíram as outras quatro do projeto antigo, que interpretavam"}
+ ],
+ "comentarios": {}
+}
