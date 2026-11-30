@@ -1,0 +1,109 @@
+{
+ "1": [
+  {
+   "id": "lembrou",
+   "titulo": "«Deus se lembrou de Noé»: a bondade que não esquece os que sofrem",
+   "versiculos": [
+    1
+   ],
+   "itens": [
+    "teodoreto-quaest-gn-52-deus-se-lembrou-de-noe",
+    "ruperto-trindade-4-22-noe-sofreu-na-arca-e-cristo"
+   ]
+  }
+ ],
+ "2": [
+  {
+   "id": "corvo",
+   "titulo": "O corvo que não voltou: o pecador que adia a conversão",
+   "versiculos": [
+    7
+   ],
+   "itens": [
+    "agostinho-enarr-salmo-102-16-cras-cras-o-corvo",
+    "hilario-tratado-salmo-146-12-o-corvo-figura-do-pecador",
+    "nissa-contra-quem-adia-o-batismo-o-corvo-e-a-pomba"
+   ]
+  },
+  {
+   "id": "pouso",
+   "titulo": "A pomba que não achou onde pousar: o coração que só descansa em Deus",
+   "versiculos": [
+    8,
+    9
+   ],
+   "itens": [
+    "sales-introducao-v-10-a-pomba-sem-pouso",
+    {
+     "id": "agostinho-tratado-joao-6-2-o-corvo-e-a-pomba-na-arca",
+     "texto": "Quem está bem neste século, ou antes, quem julga que está bem, quem exulta com a alegria das coisas da carne, com a abundância dos bens temporais, com uma felicidade vã, tem a voz do corvo: pois a voz do corvo é ruidosa, não gemente. [...] Mas quem sabe que está na aflição desta mortalidade e peregrina longe do Senhor, e que ainda não possui a bem-aventurança perpétua que nos foi prometida, mas a tem em esperança, para possuí-la na realidade quando o Senhor vier em manifesta glória, ele geme. E enquanto geme por isso, geme bem. [...] Com razão foi enviado da arca o corvo, e não voltou; foi enviada a pomba, e voltou: Noé enviou essas duas aves. Tinha ali o corvo, tinha também a pomba; a arca continha as duas espécies; e, se a arca figurava a Igreja, vedes que é necessário que, neste dilúvio do século, a Igreja contenha as duas espécies, o corvo e a pomba. Quem são os corvos? Os que buscam o que é seu. Quem são as pombas? Os que buscam o que é de Cristo."
+    }
+   ]
+  },
+  {
+   "id": "pomba",
+   "titulo": "A pomba de Noé e a pomba do Jordão: o Espírito Santo e o batismo",
+   "itens": [
+    "cirilo-jer-cat-17-10-a-pomba-de-noe-e-o-espirito",
+    "ambrosio-misterios-10-11-o-corvo-a-pomba-e-o-lenho",
+    "pedro-crisologo-sermao-160-a-pomba-e-o-novo-crisma",
+    "catecismo-701-a-pomba-de-noe-e-o-espirito-santo"
+   ]
+  },
+  {
+   "id": "oliveira",
+   "titulo": "O ramo verde de oliveira: o sinal da paz e da misericórdia de Deus",
+   "versiculos": [
+    11
+   ],
+   "itens": [
+    "crisostomo-batismo-de-cristo-a-pomba-e-a-oliveira",
+    "sales-tratado-do-amor-de-deus-ix-1-a-oliveira-no-diluvio",
+    "escriva-ecqp-73-o-ramo-de-oliveira-de-noe"
+   ]
+  }
+ ],
+ "3": [
+  {
+   "id": "saida",
+   "titulo": "«Sai da arca»: Noé espera a ordem de Deus e sai como quem ressuscita",
+   "versiculos": [
+    15,
+    16,
+    18
+   ],
+   "itens": [
+    "ambrosio-de-noe-75-noe-espera-a-ordem-para-sair",
+    "crisostomo-imperador-noe-sai-da-arca-figura-da-ressurreicao"
+   ]
+  },
+  {
+   "id": "altar",
+   "titulo": "O altar de Noé e o suave odor: a gratidão que agrada a Deus",
+   "versiculos": [
+    20,
+    21
+   ],
+   "itens": [
+    "ambrosio-de-noe-78-o-altar-sem-ordem",
+    "beda-in-principium-genesis-8-20-o-altar-de-noe",
+    "efrem-coment-gn-8-21-o-suave-odor-e-a-promessa",
+    "catecismo-2569-a-oferta-de-noe-e-agradavel-a-deus"
+   ]
+  },
+  {
+   "id": "coracao",
+   "titulo": "«Os desígnios do coração humano são maus desde a sua mocidade»",
+   "versiculos": [
+    21
+   ],
+   "itens": [
+    "gregorio-magno-moralia-28-19-o-coracao-inclinado-ao-mal",
+    {
+     "id": "tomas-st-i-ii-q85-a3-inclinados-ao-mal-desde-a-mocidade",
+     "texto": "«Malícia» não se toma aqui por pecado, mas por certa inclinação da vontade para o mal, conforme se diz no Gênesis: «os sentidos do homem são inclinados ao mal desde a sua adolescência»."
+    }
+   ]
+  }
+ ]
+}
