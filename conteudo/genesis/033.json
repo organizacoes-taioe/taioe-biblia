@@ -1,0 +1,39 @@
+{
+ "livro": "genesis",
+ "cap": 33,
+ "estado": "em preparo",
+ "atualizado": "2026-11-30",
+ "trechos": [
+  {"id": "1", "titulo": "O encontro com Esaú", "de": 1},
+  {"id": "2", "titulo": "Jacó em Siquém", "de": 17}
+ ],
+ "texto": [
+  {"s": "O encontro com Esaú"},
+  {"v": 1, "t": "Jacó levantou os olhos e viu que Esaú vinha, e com ele quatrocentos homens; e repartiu os filhos entre Lia, Raquel e as duas servas."},
+  {"v": 2, "t": "Pôs à frente as duas servas e os seus filhos, em segundo lugar Lia e os seus filhos, e por último Raquel e José."},
+  {"v": 3, "t": "E ele mesmo, passando adiante, prostrou-se em terra sete vezes, até se aproximar de seu irmão."},
+  {"v": 4, "t": "Esaú correu ao seu encontro, abraçou-o, lançou-se ao seu pescoço, beijou-o, e ambos choraram."},
+  {"v": 5, "t": "E, levantando os olhos, Esaú viu as mulheres e os filhos, e perguntou: Quem são estes que estão contigo? Respondeu: São os filhos que Deus concedeu ao teu servo."},
+  {"v": 6, "t": "Aproximaram-se as servas com os seus filhos, e inclinaram-se."},
+  {"v": 7, "t": "Aproximou-se também Lia com os seus filhos, e inclinaram-se; e por último inclinaram-se José e Raquel."},
+  {"v": 8, "t": "E Esaú perguntou: Que significam todos esses rebanhos que encontrei? Respondeu: É para achar graça aos olhos do meu senhor."},
+  {"v": 9, "t": "Disse Esaú: Tenho muito, meu irmão; guarda para ti o que é teu."},
+  {"v": 10, "t": "Respondeu Jacó: Não, peço-te; se achei graça aos teus olhos, aceita o meu presente das minhas mãos; porque vi o teu rosto como se visse o rosto de Deus, e me recebeste bem."},
+  {"v": 11, "t": "Recebe, peço-te, a bênção que te foi trazida, porque Deus me favoreceu e tenho de tudo. E insistiu tanto que Esaú aceitou."},
+  {"v": 12, "t": "E Esaú disse: Vamos juntos; eu te acompanharei no caminho."},
+  {"v": 13, "t": "Respondeu Jacó: O meu senhor sabe que as crianças são tenras, e que tenho comigo ovelhas e vacas de cria; se as fizer caminhar demais um só dia, morrerá todo o rebanho."},
+  {"v": 14, "t": "Passe o meu senhor adiante do seu servo, e eu seguirei devagar, no passo dos rebanhos que vão à minha frente e no passo das crianças, até chegar a meu senhor, em Seir."},
+  {"v": 15, "t": "Disse Esaú: Deixarei então contigo alguns dos homens que me acompanham. Respondeu: Não é preciso; basta-me achar graça aos olhos do meu senhor."},
+  {"v": 16, "t": "Naquele mesmo dia Esaú voltou pelo seu caminho, para Seir."},
+  {"s": "Jacó em Siquém"},
+  {"v": 17, "t": "E Jacó foi a Socot, onde edificou uma casa e armou tendas para os seus rebanhos; por isso chamou àquele lugar Socot, isto é, Tendas."},
+  {"v": 18, "t": "Jacó chegou são e salvo à cidade de Siquém, na terra de Canaã, ao voltar de Padã-Aram; e acampou nas vizinhanças da cidade."},
+  {"v": 19, "t": "E comprou aos filhos de Hemor, pai de Siquém, por cem moedas de prata, a parte do campo onde armara a sua tenda."},
+  {"v": 20, "t": "E ali erigiu um altar, ao qual chamou: Deus é o Deus de Israel."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 3, "apos": "sete vezes", "texto": "Prostrar-se sete vezes era a saudação de um vassalo diante do seu rei.", "origem": "projeto antigo, revista: ficou só o costume; saiu a ordem dos filhos"},
+  {"id": "n02", "v": 19, "apos": "a parte do campo", "texto": "Neste campo será sepultado José (Js 24,32), e é perto dele que o Evangelho de São João põe o poço da samaritana (Jo 4,5).", "origem": "projeto antigo, revista: ajuda o leitor a se localizar; saiu o resto"}
+ ],
+ "comentarios": {}
+}
