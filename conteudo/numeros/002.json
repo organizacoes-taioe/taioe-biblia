@@ -1,0 +1,61 @@
+{
+ "livro": "numeros",
+ "cap": 2,
+ "estado": "em revisão",
+ "atualizado": "2026-11-30",
+ "trechos": 2,
+ "texto": [
+  {"s": "As tribos acampadas ao redor da tenda do encontro"},
+  {"v": 1, "t": "O Senhor falou a Moisés e a Aarão, dizendo:"},
+  {"v": 2, "t": "Os filhos de Israel acamparão cada um junto ao seu estandarte, sob as insígnias das casas de seus pais; acamparão ao redor da tenda do encontro, defronte dela."},
+  {"v": 3, "t": "Ao oriente acampará o estandarte do acampamento de Judá, segundo os seus grupos; o chefe dos filhos de Judá é Naasson, filho de Aminadab,", "np": 1},
+  {"v": 4, "t": "e o seu exército recenseado é de setenta e quatro mil e seiscentos."},
+  {"v": 5, "t": "Junto a ele acampará a tribo de Issacar; o seu chefe é Natanael, filho de Suar,", "np": 1},
+  {"v": 6, "t": "e o seu exército recenseado é de cinquenta e quatro mil e quatrocentos."},
+  {"v": 7, "t": "Depois, a tribo de Zabulon; o chefe dos filhos de Zabulon é Eliab, filho de Helon,", "np": 1},
+  {"v": 8, "t": "e o seu exército recenseado é de cinquenta e sete mil e quatrocentos."},
+  {"v": 9, "t": "Todos os recenseados do acampamento de Judá são cento e oitenta e seis mil e quatrocentos, segundo os seus grupos; estes marcharão primeiro.", "np": 1},
+  {"v": 10, "t": "Ao sul, o estandarte do acampamento de Rúben, segundo os seus grupos; o seu chefe é Elisur, filho de Sedeur,", "np": 1},
+  {"v": 11, "t": "e o seu exército recenseado é de quarenta e seis mil e quinhentos."},
+  {"v": 12, "t": "Junto a ele acampará a tribo de Simeão; o seu chefe é Salamiel, filho de Surisadai,", "np": 1},
+  {"v": 13, "t": "e o seu exército recenseado é de cinquenta e nove mil e trezentos."},
+  {"v": 14, "t": "Depois, a tribo de Gad; o seu chefe é Eliasaf, filho de Duel,", "np": 1},
+  {"v": 15, "t": "e o seu exército recenseado é de quarenta e cinco mil, seiscentos e cinquenta."},
+  {"v": 16, "t": "Todos os recenseados do acampamento de Rúben são cento e cinquenta e um mil, quatrocentos e cinquenta, segundo os seus grupos; marcharão em segundo lugar.", "np": 1},
+  {"v": 17, "t": "Então partirá a tenda do encontro, com o acampamento dos levitas no meio dos demais acampamentos; como acamparem, assim marcharão, cada um no seu lugar, junto ao seu estandarte.", "np": 1},
+  {"v": 18, "t": "Ao ocidente, o estandarte do acampamento de Efraim, segundo os seus grupos; o seu chefe é Elisama, filho de Amiud,", "np": 1},
+  {"v": 19, "t": "e o seu exército recenseado é de quarenta mil e quinhentos."},
+  {"v": 20, "t": "Junto a ele, a tribo de Manassés; o seu chefe é Gamaliel, filho de Fadassur,", "np": 1},
+  {"v": 21, "t": "e o seu exército recenseado é de trinta e dois mil e duzentos."},
+  {"v": 22, "t": "Depois, a tribo de Benjamim; o seu chefe é Abidan, filho de Gedeon,", "np": 1},
+  {"v": 23, "t": "e o seu exército recenseado é de trinta e cinco mil e quatrocentos."},
+  {"v": 24, "t": "Todos os recenseados do acampamento de Efraim são cento e oito mil e cem, segundo os seus grupos; marcharão em terceiro lugar.", "np": 1},
+  {"v": 25, "t": "Ao norte, o estandarte do acampamento de Dã, segundo os seus grupos; o seu chefe é Aiezer, filho de Amisadai,", "np": 1},
+  {"v": 26, "t": "e o seu exército recenseado é de sessenta e dois mil e setecentos."},
+  {"v": 27, "t": "Junto a ele acampará a tribo de Aser; o seu chefe é Fegiel, filho de Ocran,", "np": 1},
+  {"v": 28, "t": "e o seu exército recenseado é de quarenta e um mil e quinhentos."},
+  {"v": 29, "t": "Depois, a tribo de Neftali; o seu chefe é Aíra, filho de Enan,", "np": 1},
+  {"v": 30, "t": "e o seu exército recenseado é de cinquenta e três mil e quatrocentos."},
+  {"v": 31, "t": "Todos os recenseados do acampamento de Dã são cento e cinquenta e sete mil e seiscentos; marcharão por último, junto aos seus estandartes.", "np": 1},
+  {"s": "A soma e a conclusão"},
+  {"v": 32, "t": "Estes são os recenseados dos filhos de Israel, segundo as casas de seus pais; todos os recenseados dos acampamentos, segundo os seus grupos, foram seiscentos e três mil, quinhentos e cinquenta."},
+  {"v": 33, "t": "Mas os levitas não foram recenseados entre os filhos de Israel, como o Senhor ordenara a Moisés."},
+  {"v": 34, "t": "E os filhos de Israel fizeram tudo o que o Senhor ordenara a Moisés: assim acampavam junto aos seus estandartes e assim marchavam, cada um segundo as suas famílias e as casas de seus pais."}
+ ],
+ "notas": [],
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "duel-reuel",
+    "ref": "Nm 2,14",
+    "titulo": "«Eliasaf, filho de Duel» ou «filho de Reuel»?",
+    "contexto": "O hebraico diz aqui Reuel, mas Deuel nos outros lugares em que o mesmo homem aparece (1,14; 7,42.47; 10,20); em hebraico, as letras do d e do r quase não se distinguem. A Bíblia grega diz Ragüel nos quatro lugares; a Vulgata, a Nova Vulgata e a tradução de partida dizem Duel nos quatro.",
+    "opcoes": [
+     {"id": "a", "texto": "«Eliasaf, filho de Duel», como em 1,14", "nota": "O mesmo nome para o mesmo homem em todo o livro.", "recomendada": true},
+     {"id": "b", "texto": "«Eliasaf, filho de Reuel», como o hebraico deste versículo", "nota": "Segue a letra do original; o leitor vê dois nomes para o mesmo pai."}
+    ]
+   }
+  ]
+ },
+ "comentarios": {}
+}
