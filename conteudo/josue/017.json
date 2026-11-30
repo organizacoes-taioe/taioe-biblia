@@ -1,0 +1,37 @@
+{
+ "livro": "josue",
+ "cap": 17,
+ "estado": "em preparo",
+ "atualizado": "2026-11-30",
+ "trechos": [
+  {"id": "1", "titulo": "Manassés", "de": 1},
+  {"id": "2", "titulo": "Os filhos de José pedem mais terra", "de": 14}
+ ],
+ "texto": [
+  {"s": "Manassés"},
+  {"v": 1, "t": "Esta foi a parte que coube por sorte à tribo de Manassés, pois ele era o primogênito de José. A Maquir, primogênito de Manassés e pai de Galaad, couberam Galaad e Basã, porque era um homem de guerra."},
+  {"v": 2, "t": "Couberam também partes aos outros filhos de Manassés, segundo os seus clãs: aos filhos de Abiezer, aos filhos de Helec, aos filhos de Esriel, aos filhos de Siquém, aos filhos de Héfer e aos filhos de Semida. Estes eram os filhos varões de Manassés, filho de José, segundo os seus clãs."},
+  {"v": 3, "t": "Salfaad, filho de Héfer, filho de Galaad, filho de Maquir, filho de Manassés, não tinha filhos, mas só filhas, cujos nomes eram: Maala, Noa, Hegla, Melca e Tersa.", "np": 1},
+  {"v": 4, "t": "Elas se apresentaram diante do sacerdote Eleazar, de Josué, filho de Num, e dos chefes, e disseram: O Senhor ordenou por meio de Moisés que nos fosse dada uma herança no meio dos nossos irmãos. E, segundo a ordem do Senhor, foi-lhes dada uma herança no meio dos irmãos de seu pai."},
+  {"v": 5, "t": "Couberam, assim, dez partes a Manassés, além da terra de Galaad e de Basã, que está do outro lado do Jordão;"},
+  {"v": 6, "t": "porque as filhas de Manassés receberam uma herança no meio dos seus filhos. A terra de Galaad ficou para os outros filhos de Manassés."},
+  {"v": 7, "t": "A fronteira de Manassés ia de Aser a Macmetat, que está defronte de Siquém, e seguia para o sul, até os habitantes de En-Tafua.", "np": 1},
+  {"v": 8, "t": "A terra de Tafua pertencia a Manassés; mas Tafua, na fronteira de Manassés, pertencia aos filhos de Efraim."},
+  {"v": 9, "t": "A fronteira descia até a torrente de Caná. Ao sul da torrente, essas cidades pertenciam a Efraim, no meio das cidades de Manassés; a fronteira de Manassés ficava ao norte da torrente e terminava no mar."},
+  {"v": 10, "t": "O sul era de Efraim, e o norte de Manassés, e o mar era a sua fronteira; ao norte confinavam com Aser, e a leste com Issacar."},
+  {"v": 11, "t": "Em Issacar e em Aser, Manassés possuía Bet-San e as suas cidades dependentes, Jeblaam e as suas cidades dependentes, os habitantes de Dor e as suas cidades dependentes, os habitantes de En-Dor e as suas cidades dependentes, os habitantes de Tanac e as suas cidades dependentes, e os habitantes de Meguido e as suas cidades dependentes: a região das três colinas."},
+  {"v": 12, "t": "Mas os filhos de Manassés não puderam tomar posse dessas cidades, e os cananeus conseguiram continuar habitando nessa terra."},
+  {"v": 13, "t": "Quando os filhos de Israel se tornaram mais fortes, sujeitaram os cananeus a trabalhos forçados, mas não os expulsaram."},
+  {"s": "Os filhos de José pedem mais terra"},
+  {"v": 14, "t": "Os filhos de José disseram a Josué: Por que me deste por herança uma só parte, uma só porção, sendo eu um povo tão numeroso, que o Senhor abençoou até agora?"},
+  {"v": 15, "t": "Josué respondeu-lhes: Se és um povo numeroso, sobe à floresta e desbrava para ti um espaço na terra dos ferezeus e dos refaim, já que a montanha de Efraim é estreita demais para ti."},
+  {"v": 16, "t": "Os filhos de José responderam: A montanha não nos basta, e todos os cananeus que habitam na planície têm carros de ferro, tanto os de Bet-San e das suas cidades dependentes como os da planície de Jezrael."},
+  {"v": 17, "t": "Então Josué disse à casa de José, a Efraim e a Manassés: Tu és um povo numeroso e de grande força; não terás uma só parte,"},
+  {"v": 18, "t": "mas a montanha será tua: é uma floresta, mas tu a desbravarás, e os seus limites serão teus; pois expulsarás os cananeus, ainda que tenham carros de ferro e sejam fortes."}
+ ],
+ "notas": [
+  {"id": "n02", "v": 3, "texto": "As filhas de Salfaad tinham pedido a Moisés a herança do pai, que não deixara filhos homens, e a obtiveram (Números 27).", "origem": "projeto antigo, revista"},
+  {"id": "n04", "v": 16, "texto": "Os carros de ferro eram carros de guerra reforçados com ferro, a arma mais temida da época, que só servia na planície.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}

@@ -1,0 +1,34 @@
+{
+ "livro": "josue",
+ "cap": 14,
+ "estado": "em preparo",
+ "atualizado": "2026-11-30",
+ "trechos": [
+  {"id": "1", "titulo": "A partilha a oeste do Jordão", "de": 1},
+  {"id": "2", "titulo": "Hebron, herança de Caleb", "de": 6}
+ ],
+ "texto": [
+  {"s": "A partilha a oeste do Jordão"},
+  {"v": 1, "t": "Eis o que os filhos de Israel receberam em herança na terra de Canaã, o que lhes repartiram o sacerdote Eleazar, Josué, filho de Num, e os chefes das famílias das tribos dos filhos de Israel,"},
+  {"v": 2, "t": "tirando à sorte a herança, como o Senhor ordenara por meio de Moisés, para as nove tribos e a meia tribo."},
+  {"v": 3, "t": "Pois Moisés tinha dado herança a duas tribos e meia do outro lado do Jordão; mas aos levitas não dera herança no meio dos seus irmãos;"},
+  {"v": 4, "t": "porque os filhos de José formavam duas tribos, Manassés e Efraim; e aos levitas não se deu parte na terra, senão cidades para habitarem, com as suas pastagens para os seus rebanhos e o seu gado."},
+  {"v": 5, "t": "Como o Senhor ordenara a Moisés, assim fizeram os filhos de Israel e repartiram a terra."},
+  {"s": "Hebron, herança de Caleb"},
+  {"v": 6, "t": "Os filhos de Judá aproximaram-se de Josué em Guilgal, e Caleb, filho de Jefoné, o quenezeu, disse-lhe: Tu sabes o que o Senhor disse a Moisés, homem de Deus, a meu respeito e a teu respeito, em Cades-Barne."},
+  {"v": 7, "t": "Eu tinha quarenta anos quando Moisés, servo do Senhor, me enviou de Cades-Barne para explorar a terra, e eu lhe trouxe um relatório conforme ao que tinha no coração."},
+  {"v": 8, "t": "Os meus irmãos que tinham subido comigo fizeram desfalecer o coração do povo; mas eu segui inteiramente o Senhor meu Deus."},
+  {"v": 9, "t": "Naquele dia, Moisés jurou, dizendo: A terra que o teu pé pisou será herança tua e de teus filhos para sempre, porque seguiste inteiramente o Senhor meu Deus."},
+  {"v": 10, "t": "Eis que o Senhor me conservou a vida, como prometera. Faz quarenta e cinco anos que o Senhor disse esta palavra a Moisés, quando Israel andava pelo deserto; e eis que hoje tenho oitenta e cinco anos."},
+  {"v": 11, "t": "Hoje ainda estou tão forte como no dia em que Moisés me enviou; tal como era então a minha força, tal é agora, para combater e para ir e vir."},
+  {"v": 12, "t": "Dá-me, pois, esta montanha de que o Senhor falou naquele dia; tu mesmo ouviste naquele dia que ali há enacim e grandes cidades fortificadas. Talvez o Senhor esteja comigo, e eu os expulse, como o Senhor disse."},
+  {"v": 13, "t": "Josué abençoou-o e deu Hebron em herança a Caleb, filho de Jefoné.", "np": 1},
+  {"v": 14, "t": "Por isso Hebron pertence a Caleb, filho de Jefoné, o quenezeu, até o dia de hoje, porque seguiu inteiramente o Senhor, Deus de Israel."},
+  {"v": 15, "t": "O nome de Hebron era antes Cariat-Arbe; Arbe era o maior homem entre os enacim. E a terra descansou da guerra."}
+ ],
+ "notas": [
+  {"id": "n02", "v": 4, "texto": "Com Levi fora da partilha e José dividido em duas tribos, Manassés e Efraim, as tribos que recebem terra continuam sendo doze.", "origem": "projeto antigo, revista"},
+  {"id": "n03", "v": 6, "texto": "Caleb e Josué foram os dois exploradores que, no deserto, animaram o povo a entrar na terra, quando os outros dez o desanimaram; por isso foram os únicos da geração que saiu do Egito a entrar nela (Números 13 e 14).", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}
