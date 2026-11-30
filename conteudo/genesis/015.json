@@ -1,0 +1,39 @@
+{
+ "livro": "genesis",
+ "cap": 15,
+ "estado": "em preparo",
+ "atualizado": "2026-11-30",
+ "trechos": [
+  {"id": "1", "titulo": "Abrão creu no Senhor", "de": 1},
+  {"id": "2", "titulo": "A aliança entre as vítimas", "de": 7}
+ ],
+ "texto": [
+  {"s": "Abrão creu no Senhor"},
+  {"v": 1, "t": "Depois destas coisas, a palavra do Senhor veio a Abrão numa visão, dizendo: Não temas, Abrão: eu sou o teu escudo, e a tua recompensa será muito grande."},
+  {"v": 2, "t": "Respondeu Abrão: Senhor Deus, que me darás? E eu me vou sem filhos, e o herdeiro da minha casa é Eliezer de Damasco."},
+  {"v": 3, "t": "E acrescentou Abrão: Eis que não me deste descendência, e um servo nascido em minha casa será o meu herdeiro."},
+  {"v": 4, "t": "E eis que a palavra do Senhor lhe foi dirigida: Não será esse o teu herdeiro; o que sair das tuas entranhas, esse será o teu herdeiro."},
+  {"v": 5, "t": "E, tirando-o fora, disse-lhe: Olha para o céu e conta as estrelas, se és capaz de contá-las. E acrescentou: Assim será a tua descendência."},
+  {"v": 6, "t": "E Abrão creu no Senhor, e isso lhe foi imputado como justiça."},
+  {"s": "A aliança entre as vítimas"},
+  {"v": 7, "t": "E disse-lhe: Eu sou o Senhor, que te tirei de Ur dos caldeus, para te dar esta terra em possessão."},
+  {"v": 8, "t": "Ele perguntou: Senhor Deus, como saberei que hei de possuí-la?"},
+  {"v": 9, "t": "Respondeu o Senhor: Toma para mim uma novilha de três anos, uma cabra de três anos, um carneiro de três anos, uma rola e um pombinho."},
+  {"v": 10, "t": "Abrão tomou todos estes animais, partiu-os pelo meio e pôs cada metade defronte da outra; mas as aves não partiu."},
+  {"v": 11, "t": "Desceram aves de rapina sobre os cadáveres, e Abrão as enxotava."},
+  {"v": 12, "t": "Ao pôr do sol, caiu sobre Abrão um sono profundo, e eis que um grande e escuro terror o assaltou."},
+  {"v": 13, "t": "E foi dito a Abrão: Sabe com certeza que a tua descendência será peregrina em terra que não é sua; ali serão reduzidos à servidão e afligidos por quatrocentos anos."},
+  {"v": 14, "t": "Mas eu julgarei a nação a quem servirem, e depois sairão com grandes riquezas."},
+  {"v": 15, "t": "Tu irás em paz para junto de teus pais, e serás sepultado numa boa velhice."},
+  {"v": 16, "t": "E na quarta geração voltarão para cá, porque até agora não se encheu a medida da iniquidade dos amorreus."},
+  {"v": 17, "t": "Posto o sol, houve escuridão densa; e eis um forno fumegante e uma tocha de fogo que passou por entre aqueles pedaços."},
+  {"v": 18, "t": "Naquele dia o Senhor fez aliança com Abrão, dizendo: À tua descendência darei esta terra, desde o rio do Egito até o grande rio, o rio Eufrates:"},
+  {"v": 19, "t": "os quenitas, os quenezeus, os cadmoneus,"},
+  {"v": 20, "t": "os heteus, os ferezeus, os refaim,"},
+  {"v": 21, "t": "os amorreus, os cananeus, os gergeseus e os jebuseus."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 10, "apos": "defronte da outra", "texto": "Era um rito de juramento: quem fazia a aliança passava entre as metades dos animais, chamando sobre si a sorte deles se faltasse à palavra.", "origem": "projeto antigo, revista: ficou só o costume; saíram as outras cinco, que interpretavam ou associavam outros textos"}
+ ],
+ "comentarios": {}
+}

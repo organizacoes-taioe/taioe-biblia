@@ -1,0 +1,34 @@
+{
+ "livro": "genesis",
+ "cap": 16,
+ "estado": "em preparo",
+ "atualizado": "2026-11-30",
+ "trechos": [
+  {"id": "1", "titulo": "Agar e Ismael", "de": 1},
+  {"id": "2", "titulo": "O Deus que me vê", "de": 7}
+ ],
+ "texto": [
+  {"s": "Agar e Ismael"},
+  {"v": 1, "t": "Sarai, mulher de Abrão, não lhe dava filhos; mas tinha uma escrava egípcia, chamada Agar,"},
+  {"v": 2, "t": "e disse a seu marido: Eis que o Senhor me impediu de dar à luz; vai, pois, à minha escrava; talvez por meio dela eu tenha filhos. E Abrão atendeu à voz de Sarai."},
+  {"v": 3, "t": "Assim Sarai, mulher de Abrão, tomou Agar, a egípcia, sua escrava, ao cabo de dez anos de habitarem na terra de Canaã, e a deu por mulher a Abrão, seu marido."},
+  {"v": 4, "t": "Ele a tomou, e ela concebeu; e, vendo-se grávida, começou a desprezar a sua senhora."},
+  {"v": 5, "t": "Disse então Sarai a Abrão: Recaia sobre ti a afronta que me é feita. Eu pus a minha escrava nos teus braços; e ela, vendo-se grávida, despreza-me. O Senhor julgue entre mim e ti."},
+  {"v": 6, "t": "Respondeu-lhe Abrão: A tua escrava está nas tuas mãos; faze dela o que te parecer bem. Sarai a maltratou, e ela fugiu da sua presença."},
+  {"s": "O Deus que me vê"},
+  {"v": 7, "t": "O anjo do Senhor encontrou-a junto a uma fonte de água no deserto, a fonte que está no caminho de Sur,"},
+  {"v": 8, "t": "e disse: Agar, escrava de Sarai, donde vens e para onde vais? Ela respondeu: Fujo da presença de Sarai, minha senhora."},
+  {"v": 9, "t": "Disse-lhe o anjo do Senhor: Volta para a tua senhora e humilha-te sob a sua mão."},
+  {"v": 10, "t": "E disse-lhe o anjo do Senhor: Multiplicarei de tal modo a tua descendência, que não se poderá contar de tão numerosa."},
+  {"v": 11, "t": "E disse-lhe o anjo do Senhor: Eis que concebeste e darás à luz um filho, e lhe porás o nome de Ismael, porque o Senhor ouviu a tua aflição."},
+  {"v": 12, "l": ["Ele será como um jumento selvagem:", "a sua mão contra todos,", "e a mão de todos contra ele;", "e acampará em frente de todos os seus irmãos."]},
+  {"v": 13, "t": "E ela deu ao Senhor, que lhe falava, o nome de: Tu és o Deus que me vê. Porque disse: Não vi eu aqui as costas daquele que me vê?"},
+  {"v": 14, "t": "Por isso se chamou aquele poço Lacai-Roi, isto é, poço do Vivente que me vê; está entre Cades e Barad."},
+  {"v": 15, "t": "Agar deu à luz um filho a Abrão; e Abrão pôs ao filho que Agar lhe dera o nome de Ismael."},
+  {"v": 16, "t": "Abrão tinha oitenta e seis anos quando Agar lhe deu Ismael."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 2, "apos": "filhos", "texto": "Os costumes da Mesopotâmia admitiam esta solução: o filho da escrava contava-se como filho da senhora.", "origem": "projeto antigo, revista: ficou só o costume; saíram as outras cinco, que interpretavam"}
+ ],
+ "comentarios": {}
+}
