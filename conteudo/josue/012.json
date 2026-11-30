@@ -4,136 +4,39 @@
  "estado": "em preparo",
  "atualizado": "2026-11-30",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "Os reis vencidos a leste do Jordão",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "Os reis vencidos a oeste do Jordão",
-   "de": 7
-  }
+  {"id": "1", "titulo": "Os reis vencidos a leste do Jordão", "de": 1},
+  {"id": "2", "titulo": "Os reis vencidos a oeste do Jordão", "de": 7}
  ],
  "texto": [
-  {
-   "s": "Os reis vencidos a leste do Jordão"
-  },
-  {
-   "v": 1,
-   "t": "Estes são os reis da terra que os filhos de Israel derrotaram e cuja terra possuíram do outro lado do Jordão, a leste, desde o vale do Arnon até o monte Hermon, com toda a Arabá oriental:"
-  },
-  {
-   "v": 2,
-   "t": "Seon, rei dos amorreus, que habitava em Hesbon e dominava desde Aroer, que está à beira do vale do Arnon, e desde o meio do vale e metade de Galaad até o rio Jaboc, fronteira dos filhos de Amon;"
-  },
-  {
-   "v": 3,
-   "t": "e a Arabá até o mar de Quinéret, a leste, e até o mar da Arabá, o mar Salgado, a leste, pelo caminho de Bet-Jesimot, e, ao sul, até o sopé das encostas do Fasga."
-  },
-  {
-   "v": 4,
-   "t": "E o território de Og, rei de Basã, um dos últimos refaítas, que habitava em Astarot e em Edrai,"
-  },
-  {
-   "v": 5,
-   "t": "e dominava sobre o monte Hermon, sobre Saleca e todo o Basã, até a fronteira dos gessuritas e dos maacatitas, e sobre metade de Galaad, até a fronteira de Seon, rei de Hesbon."
-  },
-  {
-   "v": 6,
-   "t": "Moisés, servo do Senhor, e os filhos de Israel os derrotaram; e Moisés, servo do Senhor, deu a terra deles em posse aos rubenitas, aos gaditas e à meia tribo de Manassés."
-  },
-  {
-   "s": "Os reis vencidos a oeste do Jordão"
-  },
-  {
-   "v": 7,
-   "t": "Estes são os reis da terra que Josué e os filhos de Israel derrotaram do lado de cá do Jordão, a oeste, desde Baal-Gad, no vale do Líbano, até o monte Calvo, que sobe para Seir; Josué deu a terra deles em posse às tribos de Israel, segundo as suas divisões,",
-   "np": 1
-  },
-  {
-   "v": 8,
-   "t": "na montanha, na Sefelá, na Arabá, nas encostas, no deserto e no Negueb, terra dos heteus, dos amorreus, dos cananeus, dos ferezeus, dos heveus e dos jebuseus:"
-  },
-  {
-   "v": 9,
-   "t": "o rei de Jericó, um; o rei de Hai, que fica ao lado de Betel, um;",
-   "np": 1
-  },
-  {
-   "v": 10,
-   "t": "o rei de Jerusalém, um; o rei de Hebron, um;"
-  },
-  {
-   "v": 11,
-   "t": "o rei de Jarmut, um; o rei de Laquis, um;"
-  },
-  {
-   "v": 12,
-   "t": "o rei de Eglon, um; o rei de Gazer, um;"
-  },
-  {
-   "v": 13,
-   "t": "o rei de Dabir, um; o rei de Gader, um;"
-  },
-  {
-   "v": 14,
-   "t": "o rei de Horma, um; o rei de Arad, um;"
-  },
-  {
-   "v": 15,
-   "t": "o rei de Lebna, um; o rei de Odolam, um;"
-  },
-  {
-   "v": 16,
-   "t": "o rei de Maceda, um; o rei de Betel, um;"
-  },
-  {
-   "v": 17,
-   "t": "o rei de Tafua, um; o rei de Ofer, um;"
-  },
-  {
-   "v": 18,
-   "t": "o rei de Afec, um; o rei de Saron, um;"
-  },
-  {
-   "v": 19,
-   "t": "o rei de Madon, um; o rei de Hasor, um;"
-  },
-  {
-   "v": 20,
-   "t": "o rei de Semeron, um; o rei de Acsaf, um;"
-  },
-  {
-   "v": 21,
-   "t": "o rei de Tanac, um; o rei de Meguido, um;"
-  },
-  {
-   "v": 22,
-   "t": "o rei de Cedes, um; o rei de Jecnaam, no Carmelo, um;"
-  },
-  {
-   "v": 23,
-   "t": "o rei de Dor, na região de Dor, um; o rei das nações de Guilgal, um;"
-  },
-  {
-   "v": 24,
-   "t": "o rei de Tersa, um. Ao todo, trinta e um reis."
-  }
+  {"s": "Os reis vencidos a leste do Jordão"},
+  {"v": 1, "t": "Estes são os reis da terra que os filhos de Israel derrotaram e cuja terra possuíram do outro lado do Jordão, a leste, desde o vale do Arnon até o monte Hermon, com toda a Arabá oriental:"},
+  {"v": 2, "t": "Seon, rei dos amorreus, que habitava em Hesbon e dominava desde Aroer, que está à beira do vale do Arnon, e desde o meio do vale e metade de Galaad até o rio Jaboc, fronteira dos filhos de Amon;"},
+  {"v": 3, "t": "e a Arabá até o mar de Ceneret, a leste, e até o mar da Arabá, o mar Salgado, a leste, pelo caminho de Bet-Jesimot, e, ao sul, até o sopé das encostas do Fasga."},
+  {"v": 4, "t": "E o território de Og, rei de Basã, um dos últimos refaim, que habitava em Astarot e em Edrai,"},
+  {"v": 5, "t": "e dominava sobre o monte Hermon, sobre Saleca e todo o Basã, até a fronteira dos gessuritas e dos maacatitas, e sobre metade de Galaad, até a fronteira de Seon, rei de Hesbon."},
+  {"v": 6, "t": "Moisés, servo do Senhor, e os filhos de Israel os derrotaram; e Moisés, servo do Senhor, deu a terra deles em posse aos rubenitas, aos gaditas e à meia tribo de Manassés."},
+  {"s": "Os reis vencidos a oeste do Jordão"},
+  {"v": 7, "t": "Estes são os reis da terra que Josué e os filhos de Israel derrotaram do lado de cá do Jordão, a oeste, desde Baal-Gad, no vale do Líbano, até o monte Calvo, que sobe para Seir; Josué deu a terra deles em posse às tribos de Israel, segundo as suas divisões,"},
+  {"v": 8, "t": "na montanha, na Sefelá, na Arabá, nas encostas, no deserto e no Negueb, terra dos hititas, dos amorreus, dos cananeus, dos ferezeus, dos heveus e dos jebuseus:"},
+  {"v": 9, "t": "o rei de Jericó, um; o rei de Hai, que fica ao lado de Betel, um;", "np": 1},
+  {"v": 10, "t": "o rei de Jerusalém, um; o rei de Hebron, um;"},
+  {"v": 11, "t": "o rei de Jarmut, um; o rei de Laquis, um;"},
+  {"v": 12, "t": "o rei de Eglon, um; o rei de Gazer, um;"},
+  {"v": 13, "t": "o rei de Dabir, um; o rei de Gader, um;"},
+  {"v": 14, "t": "o rei de Horma, um; o rei de Arad, um;"},
+  {"v": 15, "t": "o rei de Lebna, um; o rei de Odolam, um;"},
+  {"v": 16, "t": "o rei de Maceda, um; o rei de Betel, um;"},
+  {"v": 17, "t": "o rei de Tafua, um; o rei de Ofer, um;"},
+  {"v": 18, "t": "o rei de Afec, um; o rei de Saron, um;"},
+  {"v": 19, "t": "o rei de Madon, um; o rei de Hasor, um;"},
+  {"v": 20, "t": "o rei de Semeron, um; o rei de Acsaf, um;"},
+  {"v": 21, "t": "o rei de Tanac, um; o rei de Meguido, um;"},
+  {"v": 22, "t": "o rei de Cedes, um; o rei de Jecnaam, no Carmelo, um;"},
+  {"v": 23, "t": "o rei de Dor, na região de Dor, um; o rei das nações de Guilgal, um;"},
+  {"v": 24, "t": "o rei de Tersa, um. Ao todo, trinta e um reis."}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 4,
-   "texto": "Os refaítas eram, na tradição de Israel, uma raça antiga de gigantes. O Deuteronômio lembra a cama de ferro de Og, de nove côvados de comprimento.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 24,
-   "texto": "Tersa será mais tarde a capital do reino do Norte, antes de Samaria. A lista, como as dos faraós que enumeravam as cidades vencidas, resume a conquista num inventário.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 4, "texto": "Os refaim eram, na tradição de Israel, um povo antigo de gigantes.", "origem": "projeto antigo, revista no lote Js 8–12"}
  ],
  "comentarios": {}
 }
