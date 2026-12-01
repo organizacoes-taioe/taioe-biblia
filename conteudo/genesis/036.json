@@ -1,0 +1,105 @@
+{
+ "livro": "genesis",
+ "cap": 36,
+ "estado": "em revisão",
+ "atualizado": "2026-11-30",
+ "trechos": [
+  {"id": "1", "titulo": "Os descendentes de Esaú", "de": 1},
+  {"id": "2", "titulo": "Os chefes de Edom", "de": 15},
+  {"id": "3", "titulo": "Os horeus, antigos habitantes de Seir", "de": 20},
+  {"id": "4", "titulo": "Os reis de Edom", "de": 31}
+ ],
+ "texto": [
+  {"s": "Os descendentes de Esaú"},
+  {"v": 1, "t": "Esta é a descendência de Esaú, que é Edom."},
+  {"v": 2, "t": "Esaú tomou as suas mulheres entre as filhas de Canaã: Ada, filha de Elon, o heteu, e Oolibama, filha de Ana, filha de Sebeon, o heveu;", "np": 1},
+  {"v": 3, "t": "e também Basemat, filha de Ismael, irmã de Nabaiot."},
+  {"v": 4, "t": "Ada deu à luz Elifaz; Basemat deu à luz Rauel;"},
+  {"v": 5, "t": "Oolibama deu à luz Jeús, Ialam e Coré. Estes são os filhos de Esaú, que lhe nasceram na terra de Canaã."},
+  {"v": 6, "t": "Esaú tomou as suas mulheres, os seus filhos e as suas filhas, todas as pessoas da sua casa, os seus rebanhos, o seu gado e todos os bens que tinha adquirido na terra de Canaã, e foi para a terra de Seir, afastando-se de Jacó, seu irmão.", "np": 1},
+  {"v": 7, "t": "Pois os seus bens eram grandes demais para poderem habitar juntos, e a terra em que viviam como estrangeiros não os podia sustentar, por causa dos seus rebanhos."},
+  {"v": 8, "t": "Esaú habitou na montanha de Seir. Esaú é Edom.", "np": 1},
+  {"v": 9, "t": "Esta é a descendência de Esaú, pai de Edom, na montanha de Seir,", "np": 1},
+  {"v": 10, "t": "e estes são os nomes dos seus filhos: Elifaz, filho de Ada, mulher de Esaú, e Rauel, filho de Basemat, mulher de Esaú."},
+  {"v": 11, "t": "Os filhos de Elifaz foram: Temã, Omar, Sefo, Gatam e Cenez.", "np": 1},
+  {"v": 12, "t": "Tamna era concubina de Elifaz, filho de Esaú, e deu-lhe Amalec. Estes são os filhos de Ada, mulher de Esaú."},
+  {"v": 13, "t": "Os filhos de Rauel: Naat, Zara, Sama e Meza. Estes são os filhos de Basemat, mulher de Esaú.", "np": 1},
+  {"v": 14, "t": "Estes são os filhos de Oolibama, filha de Ana, filha de Sebeon, mulher de Esaú: ela lhe deu Jeús, Ialam e Coré.", "np": 1},
+  {"s": "Os chefes de Edom"},
+  {"v": 15, "t": "Estes são os chefes dos filhos de Esaú. Filhos de Elifaz, primogênito de Esaú: o chefe Temã, o chefe Omar, o chefe Sefo, o chefe Cenez,"},
+  {"v": 16, "t": "o chefe Coré, o chefe Gatam e o chefe Amalec. Estes são os chefes de Elifaz na terra de Edom; são os filhos de Ada."},
+  {"v": 17, "t": "Estes são os filhos de Rauel, filho de Esaú: o chefe Naat, o chefe Zara, o chefe Sama e o chefe Meza. Estes são os chefes de Rauel na terra de Edom; são os filhos de Basemat, mulher de Esaú.", "np": 1},
+  {"v": 18, "t": "Estes são os filhos de Oolibama, mulher de Esaú: o chefe Jeús, o chefe Ialam e o chefe Coré. Estes são os chefes de Oolibama, filha de Ana, mulher de Esaú.", "np": 1},
+  {"v": 19, "t": "Estes são os filhos de Esaú, e estes os seus chefes. Esaú é Edom.", "np": 1},
+  {"s": "Os horeus, antigos habitantes de Seir"},
+  {"v": 20, "t": "Estes são os filhos de Seir, o horeu, que habitavam a terra: Lotã, Sobal, Sebeon, Ana,"},
+  {"v": 21, "t": "Dison, Eser e Disã. Estes são os chefes dos horeus, filhos de Seir, na terra de Edom."},
+  {"v": 22, "t": "Os filhos de Lotã foram Hori e Hemã; e a irmã de Lotã era Tamna.", "np": 1},
+  {"v": 23, "t": "Estes são os filhos de Sobal: Alvã, Manaat, Ebal, Sefo e Onam.", "np": 1},
+  {"v": 24, "t": "Estes são os filhos de Sebeon: Aia e Ana. Este é o Ana que encontrou as fontes termais no deserto, quando apascentava os jumentos de Sebeon, seu pai."},
+  {"v": 25, "t": "Os filhos de Ana foram Dison e uma filha, Oolibama."},
+  {"v": 26, "t": "Estes são os filhos de Dison: Hendã, Esebã, Jetrã e Carã."},
+  {"v": 27, "t": "Estes são os filhos de Eser: Bilã, Zavã e Jacã."},
+  {"v": 28, "t": "Os filhos de Disã foram Us e Arã."},
+  {"v": 29, "t": "Estes são os chefes dos horeus: o chefe Lotã, o chefe Sobal, o chefe Sebeon, o chefe Ana,", "np": 1},
+  {"v": 30, "t": "o chefe Dison, o chefe Eser e o chefe Disã. Estes são os chefes dos horeus, segundo os seus clãs, na terra de Seir."},
+  {"s": "Os reis de Edom"},
+  {"v": 31, "t": "Estes são os reis que reinaram na terra de Edom, antes que os filhos de Israel tivessem rei."},
+  {"v": 32, "t": "Reinou em Edom Bela, filho de Beor; a sua cidade chamava-se Denaba."},
+  {"v": 33, "t": "Bela morreu, e reinou em seu lugar Jobab, filho de Zara, de Bosra."},
+  {"v": 34, "t": "Jobab morreu, e reinou em seu lugar Husam, da terra dos temanitas."},
+  {"v": 35, "t": "Husam morreu, e reinou em seu lugar Adad, filho de Badad, que derrotou os madianitas no território de Moab; a sua cidade chamava-se Avit."},
+  {"v": 36, "t": "Adad morreu, e reinou em seu lugar Semla, de Masreca."},
+  {"v": 37, "t": "Semla morreu, e reinou em seu lugar Saul, de Reobot do Rio."},
+  {"v": 38, "t": "Saul morreu, e sucedeu-lhe no reino Baal-Hanã, filho de Acobor."},
+  {"v": 39, "t": "Baal-Hanã, filho de Acobor, morreu, e reinou em seu lugar Adar; a sua cidade chamava-se Fau, e a sua mulher chamava-se Meetabel, filha de Matred, filha de Mezaab."},
+  {"v": 40, "t": "Estes são os nomes dos chefes de Esaú, segundo os seus clãs, as suas localidades e os seus nomes: o chefe Tamna, o chefe Alva, o chefe Jetet,", "np": 1},
+  {"v": 41, "t": "o chefe Oolibama, o chefe Ela, o chefe Finon,"},
+  {"v": 42, "t": "o chefe Cenez, o chefe Temã, o chefe Mabsar,"},
+  {"v": 43, "t": "o chefe Magdiel e o chefe Iram. Estes são os chefes de Edom, segundo as suas moradas na terra que possuíam. Esaú é o pai dos edomitas."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 12, "apos": "Amalec", "texto": "Amalec é o antepassado dos amalecitas, inimigos de Israel no deserto (Êx 17,8-16).", "origem": "projeto antigo, revista: quem é o povo; saíram as outras sete (variantes, análise, associações)"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "esau",
+     "titulo": "Os filhos de Esaú, que é Edom, e a sua morada em Seir",
+     "versiculos": [1, 6, 7, 8, 43],
+     "itens": [
+      {"id": "cirilo-glaph-a-lista-de-esau-e-o-relato-de-jose", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Glafiras sobre o Pentateuco (Glaphyra in Pentateuchum), José", "passagem": "Glaph. Gên., José 2 (PG 69, 285) (PG 69, 285 (texto digital da khazarzar, que segue a PG; colunas pelos marcadores do texto))", "texto": "«O autor do livro fez uma enumeração exata dos descendentes de Esaú: quem gerou quem, em que parte da terra cada um se estabeleceu e que governo coube a cada um, tudo isso a Escritura sagrada nos ensinou; mas nada de nobre, nem sequer digno de memória, foi feito por alguém. O relato passa, por assim dizer, ao largo dos que nomeou e vai direto ao insigne José, e faz uma narração brilhante dos filhos do sangue de Jacó.»", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Glaphyra%20in%20Pentateuchum.pdf", "original": "Πεποίηται μὲν γὰρ ὁ τοῦ βιβλίου συγγραφεὺς, τῶν ἐξ Ἡσαῦ γεγονότων ἀπαρίθμησιν ἀκριβῆ. Τίνες γὰρ τίνων ἐξέφυσαν, καὶ ὅποι ποτὲ γῆς ἕκαστοι αὐτῶν κατῳκήκασι, καὶ τὴν κατὰ τίνων διέλαχον ἀρχὴν, τὸ ἱερὸν ἡμᾶς ἐδίδαξε Γράμμα· γενναῖόν γε μὴν οὐδὲν, ἀλλ' οὐδὲ μνήμης ἄξιον πεπραχότος τινός. Μονονουχὶ δὲ παρανήχεται τοὺς ὠνομασμένους ὁ λόγος, καταίρει δὲ ὥσπερ ἐπὶ τὸν θεσπέσιον Ἰωσήφ· καὶ τοὺς ἐξ αἵματος Ἰακὼβ λαμπρὸν ποιεῖται διήγημα."},
+      {"id": "hugo-adnot-pent-36-esau-no-enterro-do-pai", "autor": "Hugo de São Vítor", "sobre": "cônego regular de São Vítor (Paris) (c. 1096–1141), teólogo", "obra": "Notas explicativas sobre o Pentateuco (Adnotationes elucidatoriae in Pentateuchon)", "passagem": "Gn 36 (PL 175, 56C)", "texto": "«Que quer dizer a Escritura quando afirma que, depois da morte do pai Isaac, Esaú levou para o monte Seir todos os bens que tinha na terra de Canaã e ali ficou, se antes já se dissera que Esaú habitava no monte Seir, e de lá saíra ao encontro do irmão Jacó, e depois, afastando-se do irmão, voltou para lá a fim de morar? Podemos responder que veio com os seus bens para celebrar o funeral do pai; ou que, alegre com a chegada do irmão, veio à terra de Canaã para morar com ele, e ali ficou até a morte do pai. Depois, sim, retirou-se para o monte Seir.»", "link": "https://mlat.uzh.ch/browser/cps_2.HuDeSVi.AdInPe", "original": "Quid est quod dicit post mortem patris Isaac totam substantiam suam quam habebat Esau in terra Chanaan, tulisse in montem Seir, et ibi deinceps mansisse: cum ante jam dictum fuerit, quod Esau jam in monte Seir habitabat: et inde etiam movit ut veniret in occursum Jacob fratris sui: et item a fratre recedens illuc iterum reversus est, ut ibi habitaret? Ad quod possumus dicere, quod ad funus patris celebrandum cum pecunia sua accessit: vel propter adventum fratris, laetitia exhilaratus, ut cum fratre habitaret, venit in terram Chanaan: et ibi moratus est usque ad obitum patris. Postea vero recessit in montem Seir"},
+      {"id": "antonio-sermao-28-esau-seir-e-edom", "autor": "Santo Antônio de Pádua", "sobre": "frade franciscano (1195–1231), pregador, Doutor da Igreja", "obra": "Sermões dominicais e festivos (Sermones dominicales et festivi), sermão do 8º domingo depois de Pentecostes", "passagem": "Sermão 28, 8º domingo depois de Pentecostes (Sermones dominicales et festivi, ed. crítica, Pádua, 1979; texto latino na Documenta Catholica Omnia)", "texto": "«Por isso se diz no Gênesis que Esaú habitou na terra de Seir, região de Edom. E nota que Esaú foi chamado Seir e Edom: Seir, por ser peludo; Edom, pelas lentilhas vermelhas pelas quais vendeu a primogenitura.»", "link": "https://www.documentacatholicaomnia.eu/03d/1195-1231,_Antonius_Patavinus,_Sermo_028_Dominica_VIII_Post_Pentecosten,_LT.pdf", "original": "Unde dicitur in Genesi, quod Esau habitavit in terra Seir, regionis Edom. Et nota quod Esau appellatus fuit Seir et Edom: Seir, quia pilosus, Edom propter lenticulam rufam, pro qua vendidit primogenita."}
+     ]
+    }
+   ]
+  },
+  "3": {
+   "temas": [
+    {
+     "id": "horeus",
+     "titulo": "Os horeus, que habitavam a terra antes de Esaú",
+     "versiculos": [20, 21, 22],
+     "itens": [
+      {"id": "jeronimo-quaest-hebr-36-20-os-horeus", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Questões hebraicas sobre o Gênesis (Quaestiones hebraicae in Genesim)", "passagem": "Gn 36,20–22 (PL 23, 993A–993B)", "texto": "«“Os horeus, que habitavam a terra.” Depois de enumerar os filhos de Esaú, a Escritura volta atrás e expõe quais chefes houve na terra de Edom antes de Esaú, da linhagem dos horeus, que na nossa língua se interpreta “livres”. Leiamos com atenção o Deuteronômio, onde se escreve com mais clareza como vieram os filhos de Esaú, mataram os horeus e possuíram a terra deles por herança. […] “E Tamna era concubina de Elifaz, filho primogênito de Esaú, e dela nasceu Amalec.” Lembrou-se dos horeus por isto: porque o primogênito dos filhos de Esaú tomara por concubina uma filha deles.»", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.QuHeInG", "original": "Et Chorraei habitantis terram, et reliqua. Postquam enumeravit filios Esau, altius repetit, et exponit, qui ante Esau, in Edom terra principes fuerint ex genere Chorraeorum, qui in lingua nostra interpretantur liberi. Legamus diligenter Deuteronomium (II, 21), ubi manifestius scribitur, quomodo venerint filii Esau, et interfecerint Chorraeos, ac terram eorum haereditate possederint. [...] Et Thamna erat concubina Eliphaz filii primogeniti Esau, et ex ipsa natus est Amalech. Idcirco autem Chorraeorum recordatus est, quia primogenitus filiorum Esau ex filiabus eorum acceperat concubinam."}
+     ]
+    }
+   ]
+  },
+  "4": {
+   "temas": [
+    {
+     "id": "reis",
+     "titulo": "Os reis de Edom «antes que houvesse rei em Israel»",
+     "versiculos": [31, 32, 33],
+     "itens": [
+      {"id": "agostinho-quaest-hept-i-121-reis-antes-de-israel", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Questões sobre o Heptateuco (Quaestiones in Heptateuchum)", "passagem": "I, q. 121 (PL 34, 580; CSEL 28/2)", "texto": "«Quando está escrito: “Estes são os reis que reinaram em Edom antes que houvesse rei em Israel”, não se deve entender que tenham sido nomeados todos os reis até os tempos em que começaram os reis de Israel, dos quais o primeiro foi Saul. Houve muitos reis em Edom até os tempos de Saul, e mesmo nos tempos dos Juízes, que foram anteriores aos reis; mas, desses muitos, Moisés só pôde lembrar os que viveram antes de ele morrer.»", "link": "https://mlat.uzh.ch/browser/cps_2.AugHip.QuInHe", "original": "Quod scriptum est, Et hi reges qui regnaverunt in Edom, antequam regnaret rex in Israel, non sic accipiendum est, tanquam omnes reges nominati sint usque ad ea tempora, quibus coeperunt reges Israel, quorum primus fuit Saül. Multi enim fuerunt in Edom usque ad tempora Saül, temporibus etiam Judicum, quorum tempora fuerunt ante reges: sed ex his multis eos solos potuit commemorare Moyses, qui fuerunt antequam ipse moreretur."},
+      {"id": "teodoreto-qgen-95-jo-descende-de-esau", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Perguntas sobre o Gênesis (Quaestiones in Genesin)", "passagem": "Q. 95 (pergunta XCV) (ed. N. Fernández Marcos – A. Sáenz-Badillos (Madri 1979), pelo texto digital da khazarzar; PG 80, 77–225 (colunas não conferidas; número de página da edição dentro da palavra «βεβασιλευκότων» tirado))", "texto": "«De que estirpe descende Jó? De Esaú; é o que ensina também a história dele: “Havia um homem na região de Ausítide.” O bem-aventurado Moisés também o indicou: ao registrar a sucessão dos descendentes de Esaú que reinaram, disse: “Morreu Balac, e reinou em seu lugar Jobab, filho de Zara, de Bosra.”»", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Quaestiones%20in%20Octateuchum.pdf", "original": "Ὁ Ἰὼβ πόθεν κατάγει τὸ γένος; Ἀπὸ τοῦ Ἡσαῦ· τοῦτο γὰρ καὶ ἡ κατ' αὐτὸν ἱστορία διδάσκει· «ἄνθρωπος γὰρ ἦν, φησίν, ἐν χώρᾳ τῇ Αὐσίτιδι». δεδήλωκε δὲ τοῦτο καὶ ὁ μακάριος Μωϋσῆς· τῶν γὰρ ἐκ τοῦ Ἡσαῦ βεβασιλευκότων τὰς διαδοχὰς συγγράφων, οὕτως ἔφη· «ἀπέθανε δὲ Βαλὰκ καὶ ἐβασίλευσεν ἀντ' αὐτοῦ Ἰωβὰβ υἱὸς Ζαρὰ ἐκ Βοσόρας»."}
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,56 @@
+[
+ {
+  "autor": "São Cirilo de Alexandria",
+  "autor_id": "cirilo-alexandria",
+  "datas": "c. 376–444",
+  "titulo_autor": "bispo de Alexandria, Doutor da Igreja",
+  "id": "cirilo-glaph-a-lista-de-esau-e-o-relato-de-jose",
+  "obra": "Glafiras sobre o Pentateuco (Glaphyra in Pentateuchum), José",
+  "passagem": "Glaph. Gên., José 2 (PG 69, 285)",
+  "edicao": "PG 69, 285 (texto digital da khazarzar, que segue a PG; colunas pelos marcadores do texto)",
+  "capitulo": 36,
+  "trecho": "1",
+  "versiculos": [
+   1,
+   9,
+   43
+  ],
+  "lingua": "grc",
+  "original": "Πεποίηται μὲν γὰρ ὁ τοῦ βιβλίου συγγραφεὺς, τῶν ἐξ Ἡσαῦ γεγονότων ἀπαρίθμησιν ἀκριβῆ. Τίνες γὰρ τίνων ἐξέφυσαν, καὶ ὅποι ποτὲ γῆς ἕκαστοι αὐτῶν κατῳκήκασι, καὶ τὴν κατὰ τίνων διέλαχον ἀρχὴν, τὸ ἱερὸν ἡμᾶς ἐδίδαξε Γράμμα· γενναῖόν γε μὴν οὐδὲν, ἀλλ' οὐδὲ μνήμης ἄξιον πεπραχότος τινός. Μονονουχὶ δὲ παρανήχεται τοὺς ὠνομασμένους ὁ λόγος, καταίρει δὲ ὥσπερ ἐπὶ τὸν θεσπέσιον Ἰωσήφ· καὶ τοὺς ἐξ αἵματος Ἰακὼβ λαμπρὸν ποιεῖται διήγημα.",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Glaphyra%20in%20Pentateuchum.pdf",
+  "traducao_pt": "«O autor do livro fez uma enumeração exata dos descendentes de Esaú: quem gerou quem, em que parte da terra cada um se estabeleceu e que governo coube a cada um, tudo isso a Escritura sagrada nos ensinou; mas nada de nobre, nem sequer digno de memória, foi feito por alguém. O relato passa, por assim dizer, ao largo dos que nomeou e vai direto ao insigne José, e faz uma narração brilhante dos filhos do sangue de Jacó.»",
+  "temas": [
+   "a genealogia de Esaú",
+   "Esaú e os que não são herdeiros da promessa"
+  ],
+  "resumo": "Cirilo observa que a Escritura lista os descendentes de Esaú sem nenhum feito digno de memória e logo passa ao relato de José e dos filhos de Jacó.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "autor": "Teodoreto de Ciro",
+  "autor_id": "teodoreto",
+  "datas": "c. 393–c. 460",
+  "titulo_autor": "bispo de Ciro, na Síria; escritor eclesiástico (não é santo)",
+  "id": "teodoreto-qgen-95-jo-descende-de-esau",
+  "obra": "Perguntas sobre o Gênesis (Quaestiones in Genesin)",
+  "passagem": "Q. 95 (pergunta XCV)",
+  "edicao": "ed. N. Fernández Marcos – A. Sáenz-Badillos (Madri 1979), pelo texto digital da khazarzar; PG 80, 77–225 (colunas não conferidas; número de página da edição dentro da palavra «βεβασιλευκότων» tirado)",
+  "capitulo": 36,
+  "trecho": "4",
+  "versiculos": [
+   33
+  ],
+  "lingua": "grc",
+  "original": "Ὁ Ἰὼβ πόθεν κατάγει τὸ γένος; Ἀπὸ τοῦ Ἡσαῦ· τοῦτο γὰρ καὶ ἡ κατ' αὐτὸν ἱστορία διδάσκει· «ἄνθρωπος γὰρ ἦν, φησίν, ἐν χώρᾳ τῇ Αὐσίτιδι». δεδήλωκε δὲ τοῦτο καὶ ὁ μακάριος Μωϋσῆς· τῶν γὰρ ἐκ τοῦ Ἡσαῦ βεβασιλευκότων τὰς διαδοχὰς συγγράφων, οὕτως ἔφη· «ἀπέθανε δὲ Βαλὰκ καὶ ἐβασίλευσεν ἀντ' αὐτοῦ Ἰωβὰβ υἱὸς Ζαρὰ ἐκ Βοσόρας».",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Quaestiones%20in%20Octateuchum.pdf",
+  "traducao_pt": "«De que estirpe descende Jó? De Esaú; é o que ensina também a história dele: “Havia um homem na região de Ausítide.” O bem-aventurado Moisés também o indicou: ao registrar a sucessão dos descendentes de Esaú que reinaram, disse: “Morreu Balac, e reinou em seu lugar Jobab, filho de Zara, de Bosra.”»",
+  "temas": [
+   "os reis de Edom",
+   "Jobab e Jó"
+  ],
+  "resumo": "Teodoreto identifica o rei Jobab, filho de Zara, de Gn 36,33, com Jó, da região de Ausítide, e faz assim Jó descender de Esaú.",
+  "relevancia": 1,
+  "direitos": "citação curta"
+ }
+]
