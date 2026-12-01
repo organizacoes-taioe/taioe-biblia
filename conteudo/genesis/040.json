@@ -1,0 +1,40 @@
+{
+ "livro": "genesis",
+ "cap": 40,
+ "estado": "em preparo",
+ "atualizado": "2026-12-01",
+ "trechos": [
+  {"id": "1", "titulo": "José interpreta os sonhos dos presos", "de": 1}
+ ],
+ "texto": [
+  {"s": "José interpreta os sonhos dos presos"},
+  {"v": 1, "t": "Algum tempo depois, o copeiro e o padeiro do rei do Egito ofenderam o seu senhor."},
+  {"v": 2, "t": "O faraó se irritou contra os seus dois eunucos, o chefe dos copeiros e o chefe dos padeiros,"},
+  {"v": 3, "t": "e os mandou prender na casa do chefe da guarda, no cárcere onde José estava preso."},
+  {"v": 4, "t": "O chefe da guarda os confiou a José, que os servia. Ficaram algum tempo na prisão."},
+  {"v": 5, "t": "Numa mesma noite, os dois tiveram um sonho, cada um com o seu próprio significado.", "np": 1},
+  {"v": 6, "t": "De manhã, José entrou onde eles estavam e os viu tristes."},
+  {"v": 7, "t": "Perguntou-lhes: Por que hoje estais com o rosto tão triste?"},
+  {"v": 8, "t": "Responderam: Tivemos um sonho, e não há quem o interprete. José lhes disse: Não pertencem a Deus as interpretações? Contai-me o que vistes."},
+  {"v": 9, "t": "O chefe dos copeiros contou o seu sonho a José: No meu sonho, eu via diante de mim uma videira,", "np": 1},
+  {"v": 10, "t": "e na videira havia três ramos; ela brotava, florescia, e os cachos amadureciam em uvas."},
+  {"v": 11, "t": "Eu tinha na mão a taça do faraó; tomei as uvas, espremi-as na taça do faraó e pus a taça na mão do faraó."},
+  {"v": 12, "t": "José lhe disse: Esta é a interpretação do sonho: os três ramos são três dias;"},
+  {"v": 13, "t": "dentro de três dias, o faraó levantará a tua cabeça e te restituirá ao teu cargo; e porás a taça na mão do faraó, como fazias antes, quando eras o seu copeiro."},
+  {"v": 14, "t": "Mas lembra-te de mim quando estiveres bem, e faze-me este favor: fala de mim ao faraó e tira-me desta prisão;"},
+  {"v": 15, "t": "pois fui roubado da terra dos hebreus, e também aqui não fiz nada para que me jogassem nesta cova."},
+  {"v": 16, "t": "Vendo que a interpretação tinha sido favorável, o chefe dos padeiros disse a José: Também eu tive um sonho: havia três cestos de pão branco sobre a minha cabeça;", "np": 1},
+  {"v": 17, "t": "no cesto de cima havia toda espécie de iguarias de padaria para o faraó, e as aves as comiam do cesto que estava sobre a minha cabeça."},
+  {"v": 18, "t": "José respondeu: Esta é a interpretação: os três cestos são três dias;"},
+  {"v": 19, "t": "dentro de três dias, o faraó levantará a tua cabeça de cima de ti e te pendurará num madeiro, e as aves comerão a tua carne."},
+  {"v": 20, "t": "Três dias depois, era o aniversário do faraó; ele deu um banquete a todos os seus servos e, no meio deles, levantou a cabeça do chefe dos copeiros e a cabeça do chefe dos padeiros:", "np": 1},
+  {"v": 21, "t": "restituiu o chefe dos copeiros ao seu cargo, e ele pôs a taça na mão do faraó;"},
+  {"v": 22, "t": "e mandou pendurar o chefe dos padeiros, como José lhes tinha explicado."},
+  {"v": 23, "t": "Mas o chefe dos copeiros não se lembrou de José: esqueceu-se dele.", "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 8, "apos": "interpretações", "texto": "No Egito, interpretar sonhos era ofício de especialistas, que tinham os seus livros.", "origem": "projeto antigo, revista: ficou só o costume; saiu a interpretação"},
+  {"id": "n02", "v": 19, "apos": "de cima de ti", "texto": "No v. 13, levantar a cabeça era tirar da prisão e devolver a honra; aqui, com «de cima de ti», é cortar a cabeça.", "origem": "projeto antigo, revista: juntas as notas dos vv. 13 e 19 (o jogo de palavras, que o leitor perderia); saiu a da cova"}
+ ],
+ "comentarios": {}
+}

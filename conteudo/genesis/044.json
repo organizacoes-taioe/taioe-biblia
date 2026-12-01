@@ -1,0 +1,53 @@
+{
+ "livro": "genesis",
+ "cap": 44,
+ "estado": "em preparo",
+ "atualizado": "2026-12-01",
+ "trechos": [
+  {"id": "1", "titulo": "A taça de prata", "de": 1},
+  {"id": "2", "titulo": "A súplica de Judá", "de": 18}
+ ],
+ "texto": [
+  {"s": "A taça de prata"},
+  {"v": 1, "t": "José deu esta ordem ao administrador da sua casa: Enche de trigo as sacas destes homens, quanto puderem levar, e põe o dinheiro de cada um na boca da sua saca."},
+  {"v": 2, "t": "E põe a minha taça, a taça de prata, na boca da saca do mais novo, com o dinheiro do seu trigo. E ele fez como José tinha dito."},
+  {"v": 3, "t": "Ao raiar da manhã, deixaram os homens partir com os seus jumentos.", "np": 1},
+  {"v": 4, "t": "Mal tinham saído da cidade e ainda não estavam longe, quando José disse ao administrador da sua casa: Levanta-te, vai atrás desses homens e, quando os alcançares, dize-lhes: Por que pagastes o bem com o mal? Por que roubastes a minha taça de prata?"},
+  {"v": 5, "t": "Não é esta a taça em que bebe o meu senhor e da qual se serve para adivinhar? Fizestes uma coisa muito má!"},
+  {"v": 6, "t": "O administrador os alcançou e lhes repetiu essas palavras.", "np": 1},
+  {"v": 7, "t": "Eles responderam: Por que o meu senhor fala assim? Longe dos teus servos fazer uma coisa dessas!"},
+  {"v": 8, "t": "O dinheiro que encontramos na boca das nossas sacas, nós o trouxemos de volta da terra de Canaã; como iríamos roubar prata ou ouro da casa do teu senhor?"},
+  {"v": 9, "t": "Aquele dos teus servos com quem se encontrar o que procuras, que morra; e nós seremos escravos do nosso senhor."},
+  {"v": 10, "t": "Ele respondeu: Seja como dizeis: aquele com quem se encontrar a taça será meu escravo, e vós ficareis livres.", "np": 1},
+  {"v": 11, "t": "Imediatamente cada um desceu a sua saca ao chão e a abriu."},
+  {"v": 12, "t": "Ele as revistou, começando pelo mais velho e terminando pelo mais novo, e a taça foi encontrada na saca de Benjamim."},
+  {"v": 13, "t": "Então rasgaram as vestes, carregaram de novo os jumentos e voltaram à cidade.", "np": 1},
+  {"v": 14, "t": "Judá e os seus irmãos entraram na casa de José, que ainda estava lá, e se prostraram diante dele com o rosto em terra."},
+  {"v": 15, "t": "José lhes disse: Que fizestes? Não sabíeis que um homem como eu sabe adivinhar?"},
+  {"v": 16, "t": "Judá respondeu: Que diremos ao meu senhor? Que falaremos? Como nos justificaremos? Deus descobriu a culpa dos teus servos. Eis que somos escravos do meu senhor, tanto nós como aquele com quem foi encontrada a taça."},
+  {"v": 17, "t": "José respondeu: Longe de mim fazer isso! Aquele com quem foi encontrada a taça será meu escravo; e vós voltai em paz para o vosso pai."},
+  {"s": "A súplica de Judá"},
+  {"v": 18, "t": "Então Judá aproximou-se dele e disse: Por favor, meu senhor, permite que o teu servo diga uma palavra aos ouvidos do meu senhor, e não se acenda a tua ira contra o teu servo, pois tu és como o faraó."},
+  {"v": 19, "t": "O meu senhor perguntou aos seus servos: Tendes pai ou irmão?"},
+  {"v": 20, "t": "E nós respondemos ao meu senhor: Temos um pai idoso e um irmão mais novo, filho da sua velhice; o irmão deste morreu, e só ele ficou dos filhos da sua mãe, e o pai o ama muito."},
+  {"v": 21, "t": "Tu disseste aos teus servos: Trazei-o a mim, para que eu o veja com os meus olhos."},
+  {"v": 22, "t": "Nós respondemos ao meu senhor: O rapaz não pode deixar o pai; se o deixar, o pai morrerá."},
+  {"v": 23, "t": "Mas tu disseste aos teus servos: Se o vosso irmão mais novo não descer convosco, não vereis mais o meu rosto."},
+  {"v": 24, "t": "Quando subimos à casa do teu servo, meu pai, contamos-lhe as palavras do meu senhor.", "np": 1},
+  {"v": 25, "t": "E nosso pai disse: Voltai e comprai-nos um pouco de alimento."},
+  {"v": 26, "t": "Nós respondemos: Não podemos descer. Se o nosso irmão mais novo estiver conosco, desceremos; mas sem ele não poderemos ver o rosto daquele homem."},
+  {"v": 27, "t": "O teu servo, meu pai, nos disse: Sabeis que a minha mulher me deu dois filhos."},
+  {"v": 28, "t": "Um deles saiu de junto de mim, e eu disse: Uma fera o despedaçou! E até hoje não o vi mais."},
+  {"v": 29, "t": "Se me tirardes também este, e lhe acontecer alguma desgraça no caminho, fareis descer os meus cabelos brancos com tristeza à morada dos mortos."},
+  {"v": 30, "t": "Agora, pois, se eu voltar para o teu servo, meu pai, sem o rapaz, ele, cuja vida está presa à vida do rapaz,", "np": 1},
+  {"v": 31, "t": "verá que o rapaz não está conosco e morrerá; e os teus servos farão descer com tristeza à morada dos mortos os cabelos brancos do teu servo, nosso pai."},
+  {"v": 32, "t": "O teu servo se responsabilizou pelo rapaz diante do meu pai, dizendo: Se eu não o trouxer de volta, serei culpado diante de meu pai para sempre."},
+  {"v": 33, "t": "Agora, pois, que o teu servo fique como escravo do meu senhor em lugar do rapaz, e que o rapaz volte com os seus irmãos.", "np": 1},
+  {"v": 34, "t": "Como poderia eu voltar para o meu pai sem o rapaz? Não quero ver a desgraça que cairia sobre o meu pai."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 5, "apos": "adivinhar", "texto": "Adivinhar pela taça, observando os movimentos do óleo ou os reflexos na água, era costume do antigo Oriente.", "origem": "projeto antigo, revista: ficou o costume"},
+  {"id": "n02", "v": 27, "apos": "a minha mulher", "texto": "A mulher de quem Jacó fala é Raquel, mãe de José e de Benjamim.", "origem": "projeto antigo, revista: resolve o estranhamento; saiu a interpretação"}
+ ],
+ "comentarios": {}
+}
