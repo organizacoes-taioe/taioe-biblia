@@ -106,5 +106,86 @@
   "resumo": "Orígenes nota que a Escritura só mostra o faraó e Herodes celebrando o aniversário, e ambos terminam em morte, e que nunca se vê um justo festejando o dia do seu nascimento.",
   "relevancia": 2,
   "direitos": "domínio público"
+ },
+ {
+  "autor": "São João Crisóstomo",
+  "autor_id": "crisostomo",
+  "datas": "c. 349–407",
+  "titulo_autor": "bispo de Constantinopla, Doutor da Igreja",
+  "id": "crisostomo-tit-hom6-jose-consola-os-presos",
+  "obra": "Homilias sobre a Carta a Tito (In epistulam ad Titum), hom. 6",
+  "passagem": "hom. 6, 5",
+  "edicao": "PG 62, 687–688 (texto digital da khazarzar, que segue a PG; colunas pelos marcadores do texto); número de nota solto tirado",
+  "capitulo": 40,
+  "trecho": "1",
+  "versiculos": [
+   4,
+   6,
+   7
+  ],
+  "lingua": "grc",
+  "original": "Προέστη δεσμωτηρίου, οὐχ ὡς δεσμωτηρίου, ἀλλ' ὡς οἰκίας. Πᾶσι γὰρ ἐπεκούφιζε τὰς συμφορὰς, καὶ τῶν ἐμβεβλημένων ὡς οἰκείων προΐστατο μελῶν, οὐ μόνον αὐτῶν τὰς συμφορὰς πολυπραγμονῶν καὶ παραμυθούμενος, ἀλλὰ κἂν εἰ σύννουν εἶδέ τινα, προσῄει καὶ τὴν αἰτίαν ἐμάνθανεν, οὐδὲ ἁπλῶς κατηφοῦντα ἀνεχόμενος ὁρᾷν, ἂν μὴ πρότερον αὐτὸν ἀπαλλάξῃ τῆς κατηφείας· [...] Ὅτι γὰρ τοσαύτῃ ἐκέχρητο φειδοῖ καὶ ἐπιμελείᾳ, εἶδε, φησὶ τοὺς εὐνούχους τοὺς ἐμβληθέντας ὑπὸ τοῦ Φαραὼ, τὸν ἀρχιοινοχόον, καὶ τὸν ἀρχισιτοποιὸν, καὶ εἶπε· Τί σκυθρωπὰ τὰ πρόσωπα ὑμῶν σήμερον; Καὶ οὐκ ἀπὸ τούτου μόνον, ἀλλὰ καὶ ἀφ' ὧν ἐκεῖνοι ἐποίησαν, καταμαθεῖν ἔστι τὴν ἀρετὴν τοῦ ἀνδρός. Οὐ γὰρ ὡς βασιλέως ὄντες οἰκέται διέπτυσαν αὐτὸν, οὐχ ὡς ἐν ἀθυμίᾳ ὄντες διεκρούσαντο, ἀλλ' ὡς ἀδελφῷ γνησίῳ καὶ συναλγεῖν εἰδότι πάντα αὐτῷ ἐξεκάλυπτον τὰ ἑαυτῶν.",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/In%20epistulam%20ad%20Titum.pdf",
+  "traducao_pt": "«José governou a prisão não como prisão, mas como casa. Aliviava os sofrimentos de todos e cuidava dos presos como de membros da própria família: não se contentava em se informar das desgraças deles e em consolá-los, mas, se via alguém pensativo, aproximava-se e perguntava a causa, sem suportar vê-lo simplesmente abatido antes de livrá-lo da tristeza. [...] Que ele usava de tanta solicitude e cuidado, mostra-o o texto: viu, diz a Escritura, os oficiais lançados na prisão pelo faraó, o chefe dos copeiros e o chefe dos padeiros, e lhes disse: “Por que estão tristes os vossos rostos hoje?” E não só por isto, mas também pelo que eles fizeram se pode conhecer a virtude daquele homem: sendo oficiais do rei, não o desprezaram, nem, por estarem abatidos, o repeliram; ao contrário, como a um irmão sincero, que sabe sofrer com eles, abriram-lhe tudo o que traziam consigo.»",
+  "temas": [
+   "José serve os presos",
+   "a caridade no sofrimento"
+  ],
+  "resumo": "Crisóstomo mostra José na prisão cuidando dos presos como de uma família: ao ver tristes os dois oficiais do faraó, aproxima-se e pergunta a causa, e por isso eles se abrem com ele como com um irmão.",
+  "relevancia": 3,
+  "direitos": "domínio público"
+ },
+ {
+  "autor": "São João Crisóstomo",
+  "autor_id": "crisostomo",
+  "datas": "c. 349–407",
+  "titulo_autor": "bispo de Constantinopla, Doutor da Igreja",
+  "id": "crisostomo-hgen63-jose-nao-acusa-ninguem",
+  "obra": "Homilias sobre o Gênesis (Homiliae in Genesim), hom. 63",
+  "passagem": "hom. 63, 2",
+  "edicao": "PG 54 (versão latina de Montfaucon; colunas não conferidas; OCR do archive.org corrigido à mão, não conferido na imagem)",
+  "capitulo": 40,
+  "trecho": "1",
+  "versiculos": [
+   14,
+   15
+  ],
+  "lingua": "la",
+  "original": "Et facies, inquit, in me misericordiam, et recordaberis mei apud Pharaonem, et educes me ex carcere hoc. Attende, obsecro, hic quomodo nihil dicat contra scelestam illam adulteram, neque arguat dominum, neque narret fratrum in se inhumanitatem, sed, tectis omnibus, dicit: Recordare mei, et fac educi me ex carcere hoc: quia furtim abductus sum de terra Hebraeorum, et hic nihil feci, et immiserunt me in lacum hunc. [...] Haec audientes discamus, si in talia inciderimus, ut caveamus ne conviciis illos, qui nos vexarunt, incessamus, et ad accusationem illorum linguam acuamus: sed solum demonstremus in mansuetudine et lenitate nos innoxios esse, et imitemur illum admirabilem, qui neque in calamitate existens voluit vel verbis petulantiam et libidinem Aegyptiae divulgare.",
+  "fonte_url": "https://archive.org/details/bim_early-english-books-1641-1700_1859_54",
+  "traducao_pt": "«“E tu me farás misericórdia, lembrarás de mim junto ao faraó e me tirarás deste cárcere”, diz José ao copeiro. Repara aqui, peço-te, como nada diz contra aquela adúltera perversa, nem acusa o patrão, nem conta a desumanidade dos irmãos; ao contrário, calando tudo, diz apenas: “Lembra-te de mim e faze-me sair deste cárcere, porque fui raptado da terra dos hebreus, e aqui nada fiz, e me lançaram nesta cova.” [...] Ouvindo isto, aprendamos, se cairmos em tais apuros, a não atacar com injúrias os que nos fizeram sofrer, nem a afiar a língua para acusá-los; mostremos apenas, com mansidão e brandura, que somos inocentes, e imitemos aquele homem admirável, que, mesmo na desgraça, não quis divulgar, nem com palavras, o descaramento e a luxúria da egípcia.»",
+  "temas": [
+   "«lembra-te de mim»",
+   "a mansidão de José"
+  ],
+  "resumo": "Crisóstomo observa que José, ao pedir ajuda ao copeiro, não acusa a mulher de Putifar, nem o patrão, nem os irmãos, e propõe isso como exemplo: provar a inocência com mansidão, sem atacar quem nos fez mal.",
+  "relevancia": 3,
+  "direitos": "domínio público"
+ },
+ {
+  "autor": "Orígenes",
+  "autor_id": "origenes",
+  "datas": "c. 185–c. 254",
+  "titulo_autor": "mestre de Alexandria; escritor eclesiástico (não é santo)",
+  "id": "origenes-selecta-gen-aqui-nada-fiz",
+  "obra": "Escólios sobre o Gênesis (Selecta in Genesim)",
+  "passagem": "Sel. Gên. 40,15 (PG 12, 129)",
+  "edicao": "PG 12, 129 (texto digital da khazarzar, que segue a PG; marcador de coluna tirado)",
+  "capitulo": 40,
+  "trecho": "1",
+  "versiculos": [
+   15
+  ],
+  "lingua": "grc",
+  "original": "Ὅτι κλοπῇ ἐκλάπην ἐκ γῆς Ἑβραίων, καὶ ὧδε οὐκ ἐποίησα οὐδέν. Τὸ μηδὲν ἐπιχωρίων Αἰγυπτίων ποιεῖν αἰνίσσεται διὰ τοῦ· Ὧδε οὐκ ἐποίησα οὐδέν. Αἰγυπτίων δὲ ἔργον ἦν καὶ τὸ συνελθεῖν τῇ τοῦ κυρίου γυναικί.",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Origenes_PG%2011-17/Selecta%20in%20Genesim.pdf",
+  "traducao_pt": "«“Fui raptado da terra dos hebreus e, aqui, nada fiz.” Com as palavras “aqui nada fiz” dá a entender que nada fez do que se fazia ali, entre os egípcios. Ora, também deitar-se com a mulher do patrão era obra dos egípcios.»",
+  "temas": [
+   "«aqui nada fiz»",
+   "a inocência de José"
+  ],
+  "resumo": "Orígenes lê as palavras de José ao copeiro («aqui nada fiz») como a afirmação de que não praticou nada do que se fazia entre os egípcios, e entre isso estava o adultério com a mulher do patrão.",
+  "relevancia": 2,
+  "direitos": "domínio público"
  }
 ]
