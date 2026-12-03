@@ -1,0 +1,47 @@
+{
+ "livro": "genesis",
+ "cap": 50,
+ "estado": "em preparo",
+ "atualizado": "2026-12-03",
+ "trechos": [
+  {"id": "1", "titulo": "O sepultamento de Jacó", "de": 1},
+  {"id": "2", "titulo": "José perdoa os irmãos", "de": 15},
+  {"id": "3", "titulo": "A morte de José", "de": 22}
+ ],
+ "texto": [
+  {"s": "O sepultamento de Jacó"},
+  {"v": 1, "t": "José lançou-se sobre o rosto de seu pai, chorou sobre ele e o beijou."},
+  {"v": 2, "t": "Depois ordenou aos médicos que estavam ao seu serviço que embalsamassem seu pai."},
+  {"v": 3, "t": "Eles o fizeram, e para isso passaram quarenta dias, pois esse era o tempo necessário para o embalsamamento; e os egípcios o choraram durante setenta dias."},
+  {"v": 4, "t": "Passados os dias de luto, José falou à casa do faraó: Se achei graça aos vossos olhos, dizei ao faraó", "np": 1},
+  {"v": 5, "t": "que meu pai me fez jurar, dizendo: Eis que vou morrer; sepulta-me no túmulo que cavei para mim na terra de Canaã. Permite, pois, que eu suba para sepultar meu pai, e depois voltarei."},
+  {"v": 6, "t": "O faraó respondeu: Sobe e sepulta teu pai, como ele te fez jurar."},
+  {"v": 7, "t": "José subiu para sepultar seu pai, e com ele subiram todos os servos do faraó, os anciãos da sua casa e todos os anciãos da terra do Egito,", "np": 1},
+  {"v": 8, "t": "toda a casa de José, os seus irmãos e a casa de seu pai; só deixaram na terra de Gessen as crianças, as ovelhas e os bois."},
+  {"v": 9, "t": "Subiram também com ele carros e cavaleiros; era um cortejo muito grande.", "np": 1},
+  {"v": 10, "t": "Chegando a Goren-Atad, que fica do outro lado do Jordão, celebraram ali as exéquias com um grande e intenso pranto, durante sete dias.", "np": 1},
+  {"v": 11, "t": "Os habitantes da terra, os cananeus, viram o luto em Goren-Atad e disseram: Este é um grande luto para os egípcios. Por isso aquele lugar foi chamado Abel-Mesraim."},
+  {"v": 12, "t": "Os filhos de Jacó fizeram com ele como ele lhes tinha ordenado:", "np": 1},
+  {"v": 13, "t": "levaram-no para a terra de Canaã e o sepultaram na caverna de Macpela, que Abraão tinha comprado com o campo a Efron, o heteu, para ter uma sepultura própria, defronte de Mambré."},
+  {"v": 14, "t": "Depois de sepultar seu pai, José voltou para o Egito com os seus irmãos e com todos os que o tinham acompanhado."},
+  {"s": "José perdoa os irmãos"},
+  {"v": 15, "t": "Morto o pai, os irmãos de José tiveram medo e diziam uns aos outros: E se José guardar rancor e nos retribuir todo o mal que lhe fizemos?"},
+  {"v": 16, "t": "Mandaram então dizer a José: Teu pai, antes de morrer, deu esta ordem:"},
+  {"v": 17, "t": "Assim direis a José: Peço-te que perdoes o crime dos teus irmãos e o pecado que cometeram, fazendo-te mal. E nós também te pedimos: perdoa o crime dos servos do Deus de teu pai. Ao ouvir essas palavras, José chorou."},
+  {"v": 18, "t": "Os seus irmãos também vieram, prostraram-se diante dele e disseram: Somos teus escravos."},
+  {"v": 19, "t": "Mas José lhes respondeu: Não tenhais medo. Acaso estou eu no lugar de Deus?"},
+  {"v": 20, "t": "Vós planejastes o mal contra mim, mas Deus o planejou para o bem, para fazer o que hoje vedes: conservar a vida de um povo numeroso."},
+  {"v": 21, "t": "Não tenhais medo: eu vos sustentarei, a vós e às vossas crianças. E os consolou, falando-lhes com bondade e carinho."},
+  {"s": "A morte de José"},
+  {"v": 22, "t": "José habitou no Egito com toda a casa de seu pai e viveu cento e dez anos."},
+  {"v": 23, "t": "Viu os filhos de Efraim até a terceira geração; e também os filhos de Maquir, filho de Manassés, nasceram sobre os joelhos de José."},
+  {"v": 24, "t": "Depois José disse aos irmãos: Depois da minha morte, Deus vos visitará e vos fará subir desta terra para a terra que prometeu com juramento a Abraão, a Isaac e a Jacó.", "np": 1},
+  {"v": 25, "t": "E José fez os filhos de Israel jurarem, dizendo: Deus certamente vos visitará, e então levareis daqui os meus ossos."},
+  {"v": 26, "t": "José morreu com cento e dez anos. Embalsamaram-no e o puseram num sarcófago, no Egito."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 11, "apos": "Abel-Mesraim", "texto": "Abel-Mesraim quer dizer «luto do Egito».", "origem": "projeto antigo, revista: o sentido do nome, que o versículo supõe; saiu a Nova Vulgata"},
+  {"id": "n02", "v": 23, "apos": "joelhos de José", "texto": "Nascer sobre os joelhos de alguém era ser acolhido por ele como filho.", "origem": "projeto antigo, revista: o costume"}
+ ],
+ "comentarios": {}
+}

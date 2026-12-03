@@ -1,0 +1,51 @@
+{
+ "livro": "genesis",
+ "cap": 47,
+ "estado": "em preparo",
+ "atualizado": "2026-12-03",
+ "trechos": [
+  {"id": "1", "titulo": "Jacó diante do faraó", "de": 1},
+  {"id": "2", "titulo": "José e a fome no Egito", "de": 13},
+  {"id": "3", "titulo": "O último desejo de Jacó", "de": 27}
+ ],
+ "texto": [
+  {"s": "Jacó diante do faraó"},
+  {"v": 1, "t": "José foi dar a notícia ao faraó e disse: Meu pai e meus irmãos, com as suas ovelhas, o seu gado e tudo o que possuem, vieram da terra de Canaã e estão agora na terra de Gessen."},
+  {"v": 2, "t": "Tomou cinco dos seus irmãos e os apresentou ao faraó."},
+  {"v": 3, "t": "O faraó lhes perguntou: Qual é a vossa ocupação? Responderam: Os teus servos são pastores de ovelhas, nós e os nossos pais."},
+  {"v": 4, "t": "E disseram ainda ao faraó: Viemos morar como estrangeiros nesta terra, porque não há pasto para os rebanhos dos teus servos, pois a fome é grande na terra de Canaã. Permite, pois, que os teus servos habitem na terra de Gessen."},
+  {"v": 5, "t": "O faraó disse a José: Teu pai e teus irmãos vieram para junto de ti.", "np": 1},
+  {"v": 6, "t": "A terra do Egito está à tua disposição: instala-os na melhor parte da terra; que habitem na terra de Gessen. E, se sabes que há entre eles homens capazes, põe-nos como encarregados dos meus rebanhos."},
+  {"v": 7, "t": "Depois José trouxe Jacó, seu pai, e o apresentou ao faraó; e Jacó abençoou o faraó.", "np": 1},
+  {"v": 8, "t": "O faraó lhe perguntou: Quantos são os anos da tua vida?"},
+  {"v": 9, "t": "Jacó respondeu ao faraó: Os anos da minha peregrinação são cento e trinta; poucos e maus foram os anos da minha vida, e não chegaram aos anos da vida de meus pais durante a sua peregrinação."},
+  {"v": 10, "t": "E, depois de abençoar o faraó, Jacó se retirou da sua presença."},
+  {"v": 11, "t": "José instalou seu pai e seus irmãos e lhes deu uma propriedade no Egito, na melhor parte da terra, na terra de Ramessés, como o faraó tinha ordenado.", "np": 1},
+  {"v": 12, "t": "E José sustentava seu pai, seus irmãos e toda a casa de seu pai, dando a cada um o alimento de que precisava."},
+  {"s": "José e a fome no Egito"},
+  {"v": 13, "t": "Não havia pão em toda a terra, pois a fome era muito grande; a terra do Egito e a terra de Canaã definhavam por causa da fome."},
+  {"v": 14, "t": "José recolheu todo o dinheiro que havia na terra do Egito e na terra de Canaã, em troca do trigo que compravam, e levou o dinheiro para o tesouro do faraó."},
+  {"v": 15, "t": "Quando acabou o dinheiro na terra do Egito e na terra de Canaã, todos os egípcios vieram a José e disseram: Dá-nos pão! Por que haveríamos de morrer diante de ti? Já não temos dinheiro.", "np": 1},
+  {"v": 16, "t": "José respondeu: Trazei os vossos rebanhos, e eu vos darei pão em troca deles, já que não tendes mais dinheiro."},
+  {"v": 17, "t": "Eles trouxeram os seus rebanhos a José, e José lhes deu pão em troca dos cavalos, das ovelhas, dos bois e dos jumentos; e assim, naquele ano, os sustentou com pão em troca de todos os seus rebanhos."},
+  {"v": 18, "t": "Terminado aquele ano, voltaram a ele no ano seguinte e disseram: Não escondemos ao nosso senhor que o dinheiro acabou e que os rebanhos já pertencem ao nosso senhor; não nos resta nada diante do nosso senhor senão os nossos corpos e as nossas terras.", "np": 1},
+  {"v": 19, "t": "Por que haveríamos de morrer diante dos teus olhos, nós e as nossas terras? Compra-nos, a nós e as nossas terras, em troca de pão, e seremos servos do faraó, nós e as nossas terras. Dá-nos sementes, para que vivamos e não morramos, e a terra não fique deserta."},
+  {"v": 20, "t": "Assim José comprou para o faraó todas as terras do Egito, pois os egípcios venderam cada um o seu campo, tão forte era a fome sobre eles; e a terra passou a ser do faraó.", "np": 1},
+  {"v": 21, "t": "E transferiu o povo para as cidades, de um extremo ao outro do Egito."},
+  {"v": 22, "t": "Só não comprou as terras dos sacerdotes, porque os sacerdotes recebiam do faraó uma porção fixa e viviam dela; por isso não venderam as suas terras."},
+  {"v": 23, "t": "Então José disse ao povo: Vede: agora o faraó possui a vós e as vossas terras; aqui tendes sementes: semeai os campos,", "np": 1},
+  {"v": 24, "t": "para terdes colheitas. Dareis a quinta parte ao faraó, e as outras quatro partes ficarão para vós, para semente dos campos e para o sustento das vossas famílias e dos vossos filhos."},
+  {"v": 25, "t": "Eles responderam: Tu nos salvaste a vida! Basta que o nosso senhor olhe para nós com bondade, e seremos felizes servos do faraó."},
+  {"v": 26, "t": "Desde então até hoje, em toda a terra do Egito, paga-se ao faraó a quinta parte; José fez disso uma lei, exceto para as terras dos sacerdotes, que ficaram livres dessa obrigação.", "np": 1},
+  {"s": "O último desejo de Jacó"},
+  {"v": 27, "t": "Israel habitou no Egito, na terra de Gessen; ali adquiriram propriedades, foram fecundos e se multiplicaram muito."},
+  {"v": 28, "t": "Jacó viveu dezessete anos na terra do Egito; e todos os anos da sua vida foram cento e quarenta e sete."},
+  {"v": 29, "t": "Quando se aproximou o dia da sua morte, Israel chamou seu filho José e lhe disse: Se achei graça aos teus olhos, põe a tua mão debaixo da minha coxa e usa comigo de bondade e fidelidade: não me sepultes no Egito,", "np": 1},
+  {"v": 30, "t": "mas, quando eu me deitar com os meus pais, leva-me para fora do Egito e sepulta-me no sepulcro deles. José respondeu: Farei como disseste."},
+  {"v": 31, "t": "Jacó disse: Jura-me! E José lhe jurou. Então Israel se inclinou, voltado para a cabeceira do leito.", "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 11, "apos": "Ramessés", "texto": "Ramessés: outro nome da região de Gessen, tirado da cidade que os hebreus haviam de construir no Egito (Êxodo 1,11).", "origem": "projeto antigo, revista: lugar pouco conhecido"}
+ ],
+ "comentarios": {}
+}

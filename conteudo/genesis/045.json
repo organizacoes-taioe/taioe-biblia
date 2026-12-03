@@ -1,0 +1,46 @@
+{
+ "livro": "genesis",
+ "cap": 45,
+ "estado": "em preparo",
+ "atualizado": "2026-12-03",
+ "trechos": [
+  {"id": "1", "titulo": "José se dá a conhecer", "de": 1},
+  {"id": "2", "titulo": "O convite do faraó", "de": 16}
+ ],
+ "texto": [
+  {"s": "José se dá a conhecer"},
+  {"v": 1, "t": "José não pôde mais conter-se diante de todos os que estavam ali e gritou: Fazei sair todos da minha presença! E não ficou ninguém com ele quando se deu a conhecer aos irmãos."},
+  {"v": 2, "t": "Chorou tão alto que os egípcios o ouviram, e toda a casa do faraó ouviu também."},
+  {"v": 3, "t": "José disse aos irmãos: Eu sou José! O meu pai ainda vive? Mas os irmãos não conseguiam responder-lhe, de tão apavorados que estavam diante dele."},
+  {"v": 4, "t": "José disse aos irmãos: Aproximai-vos de mim. Eles se aproximaram, e ele disse: Eu sou José, o vosso irmão, que vendestes para o Egito."},
+  {"v": 5, "t": "Mas agora não vos entristeçais nem vos aflijais por me terdes vendido para cá, pois foi para salvar vidas que Deus me enviou adiante de vós."},
+  {"v": 6, "t": "Já faz dois anos que há fome na terra, e ainda haverá cinco anos sem lavoura nem colheita."},
+  {"v": 7, "t": "Deus me enviou adiante de vós para vos conservar uma descendência na terra e salvar as vossas vidas por uma grande libertação."},
+  {"v": 8, "t": "Não fostes vós que me enviastes para cá, mas Deus; e ele me fez como um pai para o faraó, senhor de toda a sua casa e governador de toda a terra do Egito."},
+  {"v": 9, "t": "Apressai-vos, subi à casa de meu pai e dizei-lhe: Assim diz o teu filho José: Deus me fez senhor de todo o Egito; desce para junto de mim, não demores.", "np": 1},
+  {"v": 10, "t": "Habitarás na terra de Gessen e estarás perto de mim, tu, os teus filhos e os filhos dos teus filhos, as tuas ovelhas, os teus bois e tudo o que possuis."},
+  {"v": 11, "t": "Ali te sustentarei, pois haverá ainda cinco anos de fome, para que não passes miséria, tu, a tua casa e tudo o que possuis.", "np": 1},
+  {"v": 12, "t": "Vós estais vendo com os vossos olhos, e também o meu irmão Benjamim, que sou eu mesmo que vos falo."},
+  {"v": 13, "t": "Contai a meu pai toda a glória que tenho no Egito e tudo o que vistes. Apressai-vos e trazei meu pai para cá."},
+  {"v": 14, "t": "Então lançou-se ao pescoço de Benjamim, seu irmão, e chorou; e Benjamim também chorou abraçado ao seu pescoço.", "np": 1},
+  {"v": 15, "t": "Beijou todos os seus irmãos e chorou abraçado a eles. Depois disso, os irmãos conversaram com ele."},
+  {"s": "O convite do faraó"},
+  {"v": 16, "t": "Espalhou-se na casa do faraó a notícia: Chegaram os irmãos de José! E o faraó e os seus servos se alegraram."},
+  {"v": 17, "t": "O faraó disse a José: Dize aos teus irmãos: Fazei isto: carregai os vossos animais, ide à terra de Canaã,"},
+  {"v": 18, "t": "tomai vosso pai e as vossas famílias e vinde para junto de mim; eu vos darei o melhor da terra do Egito, e comereis a gordura da terra."},
+  {"v": 19, "t": "Dá-lhes também esta ordem: Levai da terra do Egito carroças para as vossas crianças e para as vossas mulheres, trazei vosso pai e vinde o quanto antes."},
+  {"v": 20, "t": "Não vos preocupeis com os vossos bens, porque o melhor de todo o Egito será vosso."},
+  {"v": 21, "t": "Os filhos de Israel fizeram assim. José lhes deu carroças, conforme a ordem do faraó, e provisões para a viagem.", "np": 1},
+  {"v": 22, "t": "Deu a cada um uma muda de roupa; mas a Benjamim deu trezentas moedas de prata e cinco mudas de roupa."},
+  {"v": 23, "t": "E mandou a seu pai dez jumentos carregados do melhor que havia no Egito, e dez jumentas carregadas de trigo, pão e provisões para a viagem de seu pai."},
+  {"v": 24, "t": "Depois despediu os irmãos e, quando partiam, disse-lhes: Não vos desentendais pelo caminho!"},
+  {"v": 25, "t": "Eles subiram do Egito e chegaram à terra de Canaã, à casa de Jacó, seu pai,", "np": 1},
+  {"v": 26, "t": "e lhe contaram: José está vivo e governa toda a terra do Egito! Mas o coração de Jacó ficou gelado, porque ele não acreditava neles."},
+  {"v": 27, "t": "Então lhe repetiram todas as palavras que José lhes tinha dito; e, quando viu as carroças que José tinha mandado para levá-lo, o espírito de Jacó, seu pai, reviveu,"},
+  {"v": 28, "t": "e Israel disse: Basta! O meu filho José ainda vive. Irei vê-lo antes de morrer."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 10, "apos": "Gessen", "texto": "Gessen: região fértil do delta do Nilo, a leste.", "origem": "projeto antigo, mantida: lugar pouco conhecido"}
+ ],
+ "comentarios": {}
+}

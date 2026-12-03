@@ -1,0 +1,38 @@
+{
+ "livro": "genesis",
+ "cap": 48,
+ "estado": "em preparo",
+ "atualizado": "2026-12-03",
+ "trechos": [
+  {"id": "1", "titulo": "Jacó abençoa Efraim e Manassés", "de": 1}
+ ],
+ "texto": [
+  {"s": "Jacó abençoa Efraim e Manassés"},
+  {"v": 1, "t": "Algum tempo depois, disseram a José: Teu pai está doente. José tomou consigo os seus dois filhos, Manassés e Efraim."},
+  {"v": 2, "t": "Avisaram Jacó: Teu filho José veio ver-te. Israel reuniu as forças e sentou-se no leito,"},
+  {"v": 3, "t": "e disse a José: O Deus Todo-Poderoso me apareceu em Luza, na terra de Canaã, e me abençoou,"},
+  {"v": 4, "t": "dizendo: Vou tornar-te fecundo e multiplicar-te e fazer de ti uma assembleia de povos; e darei esta terra à tua descendência depois de ti, como propriedade perpétua."},
+  {"v": 5, "t": "Agora, pois, os teus dois filhos que te nasceram na terra do Egito, antes que eu viesse para junto de ti no Egito, serão meus: Efraim e Manassés serão meus, como Rúben e Simeão."},
+  {"v": 6, "t": "Mas os filhos que gerares depois deles serão teus; serão chamados pelo nome dos seus irmãos na herança que lhes couber."},
+  {"v": 7, "t": "Quanto a mim, quando eu voltava de Padã-Aram, Raquel, tua mãe, morreu na terra de Canaã, no caminho, quando ainda faltava um trecho para chegar a Efrata; e eu a sepultei ali, no caminho de Efrata, que é Belém."},
+  {"v": 8, "t": "Ao ver os filhos de José, Israel perguntou: Quem são estes?", "np": 1},
+  {"v": 9, "t": "José respondeu a seu pai: São os meus filhos, que Deus me deu aqui. Jacó disse: Traze-os a mim, para que eu os abençoe."},
+  {"v": 10, "t": "Os olhos de Israel estavam enfraquecidos pela velhice, e ele não podia ver bem. José os aproximou dele; e Israel os beijou e os abraçou,"},
+  {"v": 11, "t": "e disse a José: Não fui privado de ver-te; e eis que Deus me deixou ver também a tua descendência."},
+  {"v": 12, "t": "José os tirou dos joelhos de seu pai e prostrou-se com o rosto em terra."},
+  {"v": 13, "t": "Depois José tomou os dois: Efraim com a sua mão direita, à esquerda de Israel, e Manassés com a sua mão esquerda, à direita de Israel; e os aproximou dele."},
+  {"v": 14, "t": "Mas Israel estendeu a mão direita e a pôs sobre a cabeça de Efraim, que era o mais novo, e a mão esquerda sobre a cabeça de Manassés, que era o primogênito, cruzando as mãos."},
+  {"v": 15, "l": ["E abençoou José, dizendo:", "O Deus diante de quem andaram", "os meus pais, Abraão e Isaac,", "o Deus que tem sido o meu pastor desde a minha juventude", "até o dia de hoje,"]},
+  {"v": 16, "l": ["o anjo que me livrou de todo mal,", "abençoe estes meninos!", "Que neles seja lembrado o meu nome", "e o nome dos meus pais, Abraão e Isaac,", "e que se multipliquem abundantemente", "sobre a terra!"], "np": 1},
+  {"v": 17, "t": "José viu que seu pai tinha posto a mão direita sobre a cabeça de Efraim, e isso lhe desagradou; tomou a mão do pai para passá-la da cabeça de Efraim para a de Manassés,", "np": 1},
+  {"v": 18, "t": "e disse a seu pai: Assim não, meu pai, porque o primogênito é este; põe a tua mão direita sobre a cabeça dele."},
+  {"v": 19, "t": "Mas o pai recusou e disse: Eu sei, meu filho, eu sei. Também ele se tornará um povo, também ele será grande; mas o seu irmão mais novo será maior do que ele, e a sua descendência se tornará uma multidão de nações."},
+  {"v": 20, "l": ["E naquele dia os abençoou, dizendo:", "Por ti Israel abençoará, dizendo: Que Deus te faça como Efraim e como Manassés!", "E pôs Efraim adiante de Manassés."]},
+  {"v": 21, "t": "Depois Israel disse a José: Eis que estou para morrer; mas Deus estará convosco e vos fará voltar à terra dos vossos pais."},
+  {"v": 22, "t": "E eu te dou, mais do que aos teus irmãos, uma porção que tomei das mãos dos amorreus com a minha espada e com o meu arco.", "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 5, "apos": "como Rúben e Simeão", "texto": "Jacó adota os dois netos: cada um dará origem a uma tribo de Israel.", "origem": "projeto antigo, revista: ficou a adoção; saiu a porção dupla"}
+ ],
+ "comentarios": {}
+}
