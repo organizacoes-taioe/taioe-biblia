@@ -4,98 +4,20 @@
  "estado": "em preparo",
  "atualizado": "2026-12-04",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": null,
-   "de": 1
-  }
+  {"id": "1", "titulo": null, "de": 1}
  ],
  "texto": [
-  {
-   "v": 1,
-   "l": [
-    "Aleluia.",
-    "Darei graças ao Senhor de todo o coração,",
-    "no conselho dos justos e na assembleia."
-   ],
-   "np": 1
-  },
-  {
-   "v": 2,
-   "l": [
-    "Grandes são as obras do Senhor,",
-    "dignas de estudo para todos os que as amam."
-   ],
-   "np": 1
-  },
-  {
-   "v": 3,
-   "l": [
-    "Esplendor e majestade é a sua obra,",
-    "e a sua justiça permanece para sempre."
-   ]
-  },
-  {
-   "v": 4,
-   "l": [
-    "Deixou memória das suas maravilhas:",
-    "misericordioso e compassivo é o Senhor."
-   ]
-  },
-  {
-   "v": 5,
-   "l": [
-    "Deu alimento aos que o temem;",
-    "lembra-se para sempre da sua aliança."
-   ]
-  },
-  {
-   "v": 6,
-   "l": [
-    "Mostrou ao seu povo a força das suas obras,",
-    "dando-lhe a herança das nações."
-   ]
-  },
-  {
-   "v": 7,
-   "l": [
-    "As obras das suas mãos são verdade e direito;",
-    "seguros são todos os seus preceitos,"
-   ],
-   "np": 1
-  },
-  {
-   "v": 8,
-   "l": [
-    "firmes para sempre e sempre,",
-    "feitos com verdade e retidão."
-   ]
-  },
-  {
-   "v": 9,
-   "l": [
-    "Enviou a redenção ao seu povo,",
-    "estabeleceu para sempre a sua aliança:",
-    "santo e temível é o seu nome."
-   ]
-  },
-  {
-   "v": 10,
-   "l": [
-    "O princípio da sabedoria é o temor do Senhor;",
-    "são sensatos todos os que o praticam.",
-    "O seu louvor permanece para sempre."
-   ],
-   "np": 1
-  }
+  {"v": 1, "l": ["Aleluia.", "Darei graças ao Senhor de todo o coração,", "no conselho dos justos e na assembleia."], "np": 1},
+  {"v": 2, "l": ["Grandes são as obras do Senhor,", "dignas de estudo para todos os que as amam."], "np": 1},
+  {"v": 3, "l": ["Esplendor e majestade é a sua obra,", "e a sua justiça permanece para sempre."]},
+  {"v": 4, "l": ["Deixou memória das suas maravilhas:", "misericordioso e compassivo é o Senhor."]},
+  {"v": 5, "l": ["Deu alimento aos que o temem;", "lembra-se para sempre da sua aliança."]},
+  {"v": 6, "l": ["Mostrou ao seu povo a força das suas obras,", "dando-lhe a herança das nações."]},
+  {"v": 7, "l": ["As obras das suas mãos são verdade e direito;", "seguros são todos os seus preceitos,"], "np": 1},
+  {"v": 8, "l": ["firmes para sempre e sempre,", "feitos com verdade e retidão."]},
+  {"v": 9, "l": ["Enviou a redenção ao seu povo,", "estabeleceu para sempre a sua aliança:", "santo e temível é o seu nome."]},
+  {"v": 10, "l": ["O princípio da sabedoria é o temor do Senhor;", "são sensatos todos os que o praticam.", "O seu louvor permanece para sempre."], "np": 1}
  ],
- "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "Salmo alfabético: as suas vinte e duas linhas começam, em hebraico, pelas vinte e duas letras do alfabeto, por ordem. O artifício não se pode reproduzir em português sem violentar o sentido, e por isso se perde; fica aqui o registro, porque explica por que as frases são tão curtas e pouco ligadas entre si.",
-   "origem": "projeto antigo"
-  }
- ],
+ "notas": [],
  "comentarios": {}
 }

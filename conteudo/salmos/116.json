@@ -4,179 +4,31 @@
  "estado": "em preparo",
  "atualizado": "2026-12-04",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": null,
-   "de": 1
-  }
+  {"id": "1", "titulo": null, "de": 1}
  ],
  "texto": [
-  {
-   "v": 1,
-   "l": [
-    "Aleluia.",
-    "Amo o Senhor, porque ele ouve",
-    "a voz da minha súplica."
-   ],
-   "np": 1
-  },
-  {
-   "v": 2,
-   "l": [
-    "Porque inclinou para mim o seu ouvido,",
-    "hei de invocá-lo todos os meus dias."
-   ]
-  },
-  {
-   "v": 3,
-   "l": [
-    "Envolveram-me os laços da morte,",
-    "atingiram-me as angústias do abismo;",
-    "encontrei aflição e dor."
-   ],
-   "np": 1
-  },
-  {
-   "v": 4,
-   "l": [
-    "E invoquei o nome do Senhor:",
-    "Senhor, salva a minha vida!"
-   ]
-  },
-  {
-   "v": 5,
-   "l": [
-    "Misericordioso e justo é o Senhor,",
-    "e o nosso Deus é compassivo."
-   ],
-   "np": 1
-  },
-  {
-   "v": 6,
-   "l": [
-    "O Senhor guarda os simples:",
-    "eu estava abatido, e ele me salvou."
-   ]
-  },
-  {
-   "v": 7,
-   "l": [
-    "Volta, minha alma, ao teu repouso,",
-    "porque o Senhor foi bom para ti."
-   ],
-   "np": 1
-  },
-  {
-   "v": 8,
-   "l": [
-    "Porque livraste a minha vida da morte,",
-    "os meus olhos das lágrimas",
-    "e os meus pés da queda."
-   ]
-  },
-  {
-   "v": 9,
-   "l": [
-    "Caminharei diante do Senhor",
-    "na terra dos viventes."
-   ]
-  },
-  {
-   "v": 10,
-   "l": [
-    "Mantive a confiança mesmo quando disse:",
-    "Estou muito abatido."
-   ],
-   "np": 1
-  },
-  {
-   "v": 11,
-   "l": [
-    "Eu disse na minha perturbação:",
-    "Todo homem é mentiroso."
-   ]
-  },
-  {
-   "v": 12,
-   "l": [
-    "Que darei ao Senhor",
-    "por tudo o que ele me deu?"
-   ],
-   "np": 1
-  },
-  {
-   "v": 13,
-   "l": [
-    "Tomarei o cálice da salvação",
-    "e invocarei o nome do Senhor."
-   ]
-  },
-  {
-   "v": 14,
-   "l": [
-    "Cumprirei os meus votos ao Senhor",
-    "diante de todo o seu povo."
-   ]
-  },
-  {
-   "v": 15,
-   "l": [
-    "Preciosa é aos olhos do Senhor",
-    "a morte dos seus fiéis."
-   ],
-   "np": 1
-  },
-  {
-   "v": 16,
-   "l": [
-    "Ó Senhor, eu sou teu servo,",
-    "teu servo e filho da tua serva:",
-    "tu rompeste as minhas cadeias."
-   ]
-  },
-  {
-   "v": 17,
-   "l": [
-    "Oferecerei um sacrifício de louvor",
-    "e invocarei o nome do Senhor."
-   ],
-   "np": 1
-  },
-  {
-   "v": 18,
-   "l": [
-    "Cumprirei os meus votos ao Senhor",
-    "diante de todo o seu povo,"
-   ]
-  },
-  {
-   "v": 19,
-   "l": [
-    "nos átrios da casa do Senhor,",
-    "no meio de ti, Jerusalém.",
-    "Aleluia!"
-   ]
-  }
+  {"v": 1, "l": ["Aleluia.", "Amo o Senhor, porque ele ouve", "a voz da minha súplica."], "np": 1},
+  {"v": 2, "l": ["Porque inclinou para mim o seu ouvido,", "hei de invocá-lo todos os meus dias."]},
+  {"v": 3, "l": ["Envolveram-me os laços da morte,", "atingiram-me as angústias da morada dos mortos;", "encontrei aflição e dor."], "np": 1},
+  {"v": 4, "l": ["E invoquei o nome do Senhor:", "Senhor, salva a minha vida!"]},
+  {"v": 5, "l": ["Misericordioso e justo é o Senhor,", "e o nosso Deus é compassivo."], "np": 1},
+  {"v": 6, "l": ["O Senhor guarda os simples:", "eu estava abatido, e ele me salvou."]},
+  {"v": 7, "l": ["Volta, minha alma, ao teu repouso,", "porque o Senhor foi bom para ti."], "np": 1},
+  {"v": 8, "l": ["Porque livraste a minha vida da morte,", "os meus olhos das lágrimas", "e os meus pés da queda."]},
+  {"v": 9, "l": ["Caminharei diante do Senhor", "na terra dos viventes."]},
+  {"v": 10, "l": ["Mantive a confiança mesmo quando disse:", "Estou muito abatido."], "np": 1},
+  {"v": 11, "l": ["Eu disse na minha perturbação:", "Todo homem é mentiroso."]},
+  {"v": 12, "l": ["Que darei ao Senhor", "por tudo o que ele me deu?"], "np": 1},
+  {"v": 13, "l": ["Tomarei o cálice da salvação", "e invocarei o nome do Senhor."]},
+  {"v": 14, "l": ["Cumprirei os meus votos ao Senhor", "diante de todo o seu povo."]},
+  {"v": 15, "l": ["Preciosa é aos olhos do Senhor", "a morte dos seus fiéis."], "np": 1},
+  {"v": 16, "l": ["Ó Senhor, eu sou teu servo,", "teu servo e filho da tua serva:", "tu rompeste as minhas cadeias."]},
+  {"v": 17, "l": ["Oferecerei um sacrifício de ação de graças", "e invocarei o nome do Senhor."], "np": 1},
+  {"v": 18, "l": ["Cumprirei os meus votos ao Senhor", "diante de todo o seu povo,"]},
+  {"v": 19, "l": ["nos átrios da casa do Senhor,", "no meio de ti, Jerusalém.", "Aleluia!"]}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "A antiga versão grega e a Vulgata partiam este salmo em dois, no verso 10, e daí vem a diferença de numeração que atravessa todo o saltério. A Nova Vulgata segue o hebraico e conserva-o inteiro.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 10,
-   "texto": "São Paulo cita este verso na segunda Carta aos Coríntios, na forma da versão grega: cri, por isso falei. Faz dele a divisa de quem prega sob perseguição.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 13,
-   "texto": "O cálice da salvação era, no rito, a libação de vinho que acompanhava o sacrifício de ação de graças. A liturgia cristã tomou o verso para o cálice da ceia, e é o único lugar do saltério em que um cálice se levanta para agradecer, e não para beber o juízo.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 13, "apos": "salvação", "texto": "Era provavelmente o cálice de vinho do sacrifício de ação de graças, erguido para agradecer a salvação recebida.", "origem": "revista do projeto antigo: só o costume"}
  ],
  "comentarios": {}
 }

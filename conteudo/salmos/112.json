@@ -4,104 +4,22 @@
  "estado": "em preparo",
  "atualizado": "2026-12-04",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": null,
-   "de": 1
-  }
+  {"id": "1", "titulo": null, "de": 1}
  ],
  "texto": [
-  {
-   "v": 1,
-   "l": [
-    "Aleluia.",
-    "Feliz o homem que teme o Senhor",
-    "e muito se compraz nos seus mandamentos."
-   ],
-   "np": 1
-  },
-  {
-   "v": 2,
-   "l": [
-    "Poderosa na terra será a sua descendência;",
-    "a geração dos retos será abençoada."
-   ],
-   "np": 1
-  },
-  {
-   "v": 3,
-   "l": [
-    "Bens e riquezas há na sua casa,",
-    "e a sua justiça permanece para sempre."
-   ]
-  },
-  {
-   "v": 4,
-   "l": [
-    "Nasce nas trevas como luz para os retos:",
-    "é misericordioso, compassivo e justo."
-   ]
-  },
-  {
-   "v": 5,
-   "l": [
-    "Bem lhe vai ao homem que se compadece e empresta,",
-    "que regula os seus negócios com justiça,"
-   ],
-   "np": 1
-  },
-  {
-   "v": 6,
-   "l": [
-    "porque nunca há de vacilar:",
-    "o justo será lembrado para sempre."
-   ]
-  },
-  {
-   "v": 7,
-   "l": [
-    "Não temerá más notícias;",
-    "firme está o seu coração, confiante no Senhor."
-   ]
-  },
-  {
-   "v": 8,
-   "l": [
-    "Seguro está o seu coração, não temerá,",
-    "até ver a derrota dos seus adversários."
-   ]
-  },
-  {
-   "v": 9,
-   "l": [
-    "Distribuiu, deu aos pobres;",
-    "a sua justiça permanece para sempre,",
-    "e o seu poder se levanta em glória."
-   ],
-   "np": 1
-  },
-  {
-   "v": 10,
-   "l": [
-    "O ímpio verá e se irritará,",
-    "rangerá os dentes e definhará;",
-    "o desejo dos ímpios há de perecer."
-   ]
-  }
+  {"v": 1, "l": ["Aleluia.", "Feliz o homem que teme o Senhor", "e muito se compraz nos seus mandamentos."], "np": 1},
+  {"v": 2, "l": ["Poderosa na terra será a sua descendência;", "a geração dos retos será abençoada."], "np": 1},
+  {"v": 3, "l": ["Bens e riquezas há na sua casa,", "e a sua justiça permanece para sempre."]},
+  {"v": 4, "l": ["Nasce nas trevas uma luz para os retos:", "é misericordioso, compassivo e justo."]},
+  {"v": 5, "l": ["Bem vai ao homem que se compadece e empresta,", "que regula os seus negócios com justiça,"], "np": 1},
+  {"v": 6, "l": ["porque nunca há de vacilar:", "o justo será lembrado para sempre."]},
+  {"v": 7, "l": ["Não temerá más notícias;", "firme está o seu coração, confiante no Senhor."]},
+  {"v": 8, "l": ["Seguro está o seu coração, não temerá,", "até ver a derrota dos seus adversários."]},
+  {"v": 9, "l": ["Distribuiu, deu aos pobres;", "a sua justiça permanece para sempre,", "e o seu poder se levanta em glória."], "np": 1},
+  {"v": 10, "l": ["O ímpio verá e se irritará,", "rangerá os dentes e definhará;", "o desejo dos ímpios há de perecer."]}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "Também alfabético, e par do salmo anterior: aquele descrevia as obras de Deus, este descreve as do homem que o teme, repetindo de propósito as mesmas palavras. O que ali se dizia do Senhor — misericordioso e compassivo, a sua justiça permanece para sempre — diz-se aqui do justo.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 9,
-   "texto": "São Paulo cita este verso na segunda Carta aos Coríntios, ao falar da coleta para os santos de Jerusalém.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 9, "texto": "São Paulo cita este verso ao pedir a coleta para os pobres de Jerusalém (II Coríntios 9,9).", "origem": "revista do projeto antigo: só a referência"}
  ],
  "comentarios": {}
 }

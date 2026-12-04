@@ -4,97 +4,34 @@
  "estado": "em preparo",
  "atualizado": "2026-12-04",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": null,
-   "de": 1
-  }
+  {"id": "1", "titulo": null, "de": 1}
  ],
  "texto": [
-  {
-   "v": 1,
-   "l": [
-    "De Davi. Salmo.",
-    "Disse o Senhor ao meu senhor:",
-    "Senta-te à minha direita,",
-    "até que eu ponha os teus inimigos",
-    "por escabelo dos teus pés."
-   ],
-   "np": 1
-  },
-  {
-   "v": 2,
-   "l": [
-    "O cetro do teu poder estenderá o Senhor desde Sião:",
-    "domina no meio dos teus inimigos."
-   ],
-   "np": 1
-  },
-  {
-   "v": 3,
-   "l": [
-    "Contigo está o principado no dia do teu poder,",
-    "entre os esplendores santos;",
-    "do seio, antes da aurora, eu te gerei."
-   ]
-  },
-  {
-   "v": 4,
-   "l": [
-    "Jurou o Senhor e não se há de arrepender:",
-    "Tu és sacerdote para sempre,",
-    "segundo a ordem de Melquisedec."
-   ],
-   "np": 1
-  },
-  {
-   "v": 5,
-   "l": [
-    "O Senhor está à tua direita:",
-    "esmagará os reis no dia da sua ira."
-   ],
-   "np": 1
-  },
-  {
-   "v": 6,
-   "l": [
-    "Julgará as nações, amontoando cadáveres;",
-    "esmagará as cabeças sobre a terra imensa."
-   ]
-  },
-  {
-   "v": 7,
-   "l": [
-    "Beberá da torrente no caminho,",
-    "e por isso levantará a cabeça."
-   ]
-  }
+  {"v": 1, "l": ["De Davi. Salmo.", "Disse o Senhor ao meu senhor:", "Senta-te à minha direita,", "até que eu ponha os teus inimigos", "por escabelo dos teus pés."], "np": 1},
+  {"v": 2, "l": ["O cetro do teu poder estenderá o Senhor desde Sião:", "domina no meio dos teus inimigos."], "np": 1},
+  {"v": 3, "l": ["O teu povo se oferece de boa vontade", "no dia do teu poder, em esplendores santos;", "do seio da aurora", "tens o orvalho da tua juventude."]},
+  {"v": 4, "l": ["Jurou o Senhor e não se há de arrepender:", "Tu és sacerdote para sempre,", "segundo a ordem de Melquisedec."], "np": 1},
+  {"v": 5, "l": ["O Senhor está à tua direita:", "esmagará os reis no dia da sua ira."], "np": 1},
+  {"v": 6, "l": ["Julgará as nações, amontoando cadáveres;", "esmagará as cabeças sobre a terra imensa."]},
+  {"v": 7, "l": ["Beberá da torrente no caminho,", "e por isso levantará a cabeça."]}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "É o versículo do Antigo Testamento mais citado pelo Novo — mais de vinte vezes —, e o próprio Senhor o cita no templo para perguntar como pode Davi chamar senhor ao seu filho. Em português, a distinção que o hebraico faz entre os dois nomes perde-se: o primeiro é o nome divino, o segundo é o título do rei.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 3,
-   "texto": "Dos versos mais corrompidos do saltério: as versões antigas divergem entre si quase palavra por palavra. Segue-se a Nova Vulgata, que conserva a leitura antes da aurora eu te gerei, tomada pelos Padres como anúncio da geração eterna do Filho.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 4,
-   "texto": "Sobre este único verso a Carta aos Hebreus constrói três capítulos: um sacerdócio que não vem de Levi nem se transmite por descendência, e por isso não acaba.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n04",
-   "v": 7,
-   "texto": "Verso enigmático, e de propósito: o vencedor detém-se a beber num riacho e segue. A tradição leu na torrente a humilhação assumida, e no levantar da cabeça a ressurreição.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 1, "texto": "Jesus cita este verso no Templo, para perguntar como Davi pode chamar «senhor» ao seu filho (Mateus 22,41-46).", "origem": "revista do projeto antigo: só o episódio"},
+  {"id": "n02", "v": 4, "apos": "Melquisedec", "texto": "Melquisedec, rei de Salém e sacerdote do Deus Altíssimo, ofereceu pão e vinho e abençoou Abraão (Gênesis 14,18-20). A Carta aos Hebreus (capítulos 5 a 7) aplica este verso a Cristo.", "origem": "revista do projeto antigo: quem é Melquisedec e a referência"}
  ],
- "comentarios": {}
+ "comentarios": {},
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "do-seio-da-aurora",
+    "ref": "Sl 110,3",
+    "titulo": "Sl 110,3: o hebraico («o orvalho da tua juventude») ou a leitura grega e latina («eu te gerei»)?",
+    "contexto": "As consoantes do hebraico admitem duas leituras. A massorética diz: «O teu povo se oferece de boa vontade no dia do teu poder, em esplendores santos; do seio da aurora tens o orvalho da tua juventude». A Bíblia grega, a Vulgata e a Nova Vulgata leem, com outras vogais: «Contigo está o principado no dia do teu poder, entre os esplendores santos; do seio, antes da aurora, eu te gerei», e os Padres leem ali a geração eterna do Filho. Pela regra, onde a leitura muda só nas vogais, fica o hebraico (como no Sl 97,7 e 97,11).",
+    "opcoes": [
+     {"id": "a", "texto": "«O teu povo se oferece de boa vontade no dia do teu poder, em esplendores santos; do seio da aurora tens o orvalho da tua juventude»", "nota": "O texto hebraico, como a regra pede.", "recomendada": true},
+     {"id": "b", "texto": "«Contigo está o principado no dia do teu poder, entre os esplendores santos; do seio, antes da aurora, eu te gerei»", "nota": "A leitura dos Padres, da liturgia e da Nova Vulgata; os comentários sobre a geração do Filho poderiam entrar."}
+    ]
+   }
+  ]
+ }
 }
