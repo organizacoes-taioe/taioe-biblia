@@ -4,55 +4,69 @@
  "estado": "em preparo",
  "atualizado": "2026-12-04",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": null,
-   "de": 1
-  }
+  {"id": "1", "titulo": null, "de": 1}
  ],
  "texto": [
-  {
-   "v": 1,
-   "l": [
-    "Salmo para a ação de graças.",
-    "Aclamai o Senhor, terra inteira;"
-   ],
-   "np": 1
-  },
-  {
-   "v": 2,
-   "l": [
-    "servi o Senhor com alegria,",
-    "vinde à sua presença com cânticos de júbilo."
-   ]
-  },
-  {
-   "v": 3,
-   "l": [
-    "Sabei que o Senhor é Deus:",
-    "ele nos fez, e nós somos dele,",
-    "o seu povo e as ovelhas do seu pasto."
-   ],
-   "np": 1
-  },
-  {
-   "v": 4,
-   "l": [
-    "Entrai pelas suas portas com ação de graças,",
-    "nos seus átrios com hinos;",
-    "dai-lhe graças, bendizei o seu nome,"
-   ],
-   "np": 1
-  },
-  {
-   "v": 5,
-   "l": [
-    "porque o Senhor é bom,",
-    "eterna é a sua misericórdia",
-    "e a sua fidelidade, de geração em geração."
-   ]
-  }
+  {"v": 1, "l": ["Salmo para a ação de graças.", "Aclamai o Senhor, terra inteira;"], "np": 1},
+  {"v": 2, "l": ["servi o Senhor com alegria,", "vinde à sua presença com cânticos de júbilo."]},
+  {"v": 3, "l": ["Sabei que o Senhor é Deus:", "ele nos fez, e nós somos dele,", "o seu povo e as ovelhas do seu pasto."], "np": 1},
+  {"v": 4, "l": ["Entrai pelas suas portas com ação de graças,", "nos seus átrios com hinos;", "dai-lhe graças, bendizei o seu nome,"], "np": 1},
+  {"v": 5, "l": ["porque o Senhor é bom,", "eterna é a sua misericórdia", "e a sua fidelidade, de geração em geração."]}
  ],
  "notas": [],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "terra-inteira",
+     "titulo": "«Aclamai o Senhor, terra inteira»: o louvor de quem não sabe dizer",
+     "versiculos": [1],
+     "itens": [
+      {"id": "joao-paulo-ii-audiencia-2001-11-07-horizonte-universal", "autor": "São João Paulo II", "sobre": "papa (1920–2005)", "obra": "Audiências gerais: catequeses sobre os Salmos e Cânticos de Laudes e Vésperas", "passagem": "Audiência geral de 7 de novembro de 2001, n. 3 (vatican.va (texto original italiano))", "texto": "Certamente o Salmo fixará depois a sua atenção no povo da eleição, mas o horizonte envolvido no louvor é universal, como não raro acontece no Saltério, em particular nos chamados «hinos ao Senhor rei» (cf. Sl 95–98). O mundo e a história não estão nas mãos do destino, do caos, de uma cega necessidade. São, ao contrário, governados por um Deus misterioso, sim, mas ao mesmo tempo desejoso de que a humanidade viva de modo estável segundo relações justas e autênticas.", "link": "https://www.vatican.va/content/john-paul-ii/it/audiences/2001/documents/hf_jp-ii_aud_20011107.html", "original": "Certo, il Salmo fisserà poi la sua attenzione sul popolo dell’elezione, ma l’orizzonte coinvolto nella lode è universale, come non di rado avviene nel Salterio, in particolare nei cosiddetti \"inni al Signore re\" (cfr Sal 95-98). Il mondo e la storia non sono in mano al fato, al caos, a una cieca necessità. Sono, invece, governati da un Dio misterioso, sì, ma insieme desideroso che l’umanità viva stabilmente secondo rapporti giusti e autentici"},
+      {"id": "agostinho-enarr-ps99-6-nao-calar-ao-achar", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Comentários aos Salmos (Enarrationes in Psalmos)", "passagem": "Sl 99 (Vulgata), n. 6 (PL 37, 1273–1275; texto em base/agostinho-enarrationes-in-psalmos.md)", "texto": "Quando tiveres aprendido que não se pode dizer o que sentes, calarás, não louvarás? Então serás mudo nos louvores de Deus e não darás graças àquele que quis dar-se a conhecer a ti? Louvavas quando procuravas; calarás quando achares? De modo nenhum; não serás ingrato. Devem-se a ele a honra, a reverência, o grande louvor.", "link": "https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_120_testo.htm", "original": "Cum autem ibi didiceris dici non posse quod sentis, tacebis, non laudabis? Ergo mutus eris in laudibus Dei, et gratiarum actionem non reddes ei qui voluit se notum tibi facere? Laudabas, cum quaereres; silebis, cum inveneris? Nullo pacto; non eris ingratus. Debetur honor, debetur reverentia, debetur magna laudatio."}
+     ]
+    },
+    {
+     "id": "servir",
+     "titulo": "«Servi o Senhor com alegria»: a servidão que liberta",
+     "versiculos": [2],
+     "itens": [
+      {"id": "agostinho-enarr-ps99-7-servir-sem-murmurar", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Comentários aos Salmos (Enarrationes in Psalmos)", "passagem": "Sl 99 (Vulgata), n. 7 (PL 37, 1275; texto em base/agostinho-enarrationes-in-psalmos.md)", "texto": "Toda servidão está cheia de amargura: todos os que estão presos à condição de escravos servem e murmuram. Não temais a servidão desse Senhor: ali não haverá gemido, nem murmúrio, nem indignação; ninguém pede para ser vendido dali, porque é doce sermos todos resgatados. […] Não sirvas com murmúrio: os teus murmúrios não conseguem que não sirvas, mas apenas que sirvas como mau servo.", "link": "https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_120_testo.htm", "original": "Omnis servitus amaritudine plena est: omnes conditione servili obligati et serviunt, et murmurant. Nolite timere illius Domini servitutem: non erit ibi gemitus, non murmur, non indignatio; nemo se petit inde venalem, quia dulce est quod redempti omnes sumus. [...] Noli servire cum murmure; non enim id agunt murmura tua, ut non servias, sed ut malus servus servias."},
+      {"id": "teodoreto-sl99-2-o-senhorio-manso-de-deus", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Interpretação dos Salmos (Ἑρμηνεία εἰς τοὺς Ψαλμούς)", "passagem": "Sl 99 (LXX), v. 2 (PG 80, 1669; texto em base/teodoreto-interpretatio-in-psalmos.md)", "texto": "«Servi o Senhor com alegria.» Pois o reino do nosso Deus e Salvador não é como a amarga tirania do diabo: o seu senhorio é manso e amigo dos homens. Aproximai-vos, portanto, alegres com a servidão.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Psalmos.pdf", "original": "\"Δουλεύσατε τῷ Κυρίῳ ἐν εὐφροσύνῃ.\" Οὐ γάρ ἐστι κατὰ τὴν πικρὰν τοῦ διαβόλου τυραννίδα, τοῦ Θεοῦ καὶ Σωτῆρος ἡμῶν ἡ βασιλεία, ἀλλ' ἥμερος αὐτοῦ καὶ φιλάνθρωπος ἡ δεσποτεία. Γεγηθότες τοίνυν τῇ δουλείᾳ προσέλθετε."},
+      {"id": "bruno-cartuxo-expositio-ps99-2-alegria-por-dentro", "autor": "São Bruno, o Cartuxo", "sobre": "fundador da Ordem da Cartuxa (c. 1030–1101)", "obra": "Explicação dos Salmos (Expositio in Psalmos)", "passagem": "Sl 99 (Vulgata), v. 2 (PL 152, 1158A–B; texto em base/bruno-cartuxo-expositio-in-psalmos.md)", "texto": "Pois servir a ele é reinar. Não digo «servi com alegria» para que a alegria seja fingida por fora e a tristeza se guarde por dentro, mas: estando em exultação, isto é, em alegria, entrai no segredo da vossa consciência. Quer dizer: tende por dentro essa alegria. Por isso o Senhor diz no Evangelho: «Quando orares, entra no teu quarto» (Mt 6,6), isto é, na consciência.", "link": "https://mlat.uzh.ch/php_modules/download.php?idno=10473&type=file-txt", "original": "Illi etenim servire, est regnare. Non sic autem dico in laetitia servite, ut exterius laetitia simuletur, interius autem tristitia habeatur, sed existentes in exsultatione, id est in laetitia, introite secretum conscientiae vestrae. Quod est dicere: Interius laetitiam illam habete. Unde Dominus in Evangelio. « Cum oraveris, intra in cubiculum tuum (Matth. VI, 6), » scilicet in conscientiam."},
+      {"id": "escriva-sulco-53-servir-a-deus-com-alegria", "autor": "São Josemaria Escrivá", "sobre": "presbítero (1902–1975), fundador do Opus Dei", "obra": "Sulco (Surco)", "passagem": "n. 53 («Alegría») (Sulco, ed. crítico-histórica, escriva.org)", "texto": "«Servite Domino in laetitia!» Servirei a Deus com alegria! Uma alegria que será consequência da minha fé, da minha esperança e do meu amor…, que há de durar sempre, porque, como nos assegura o Apóstolo, «Dominus prope est!»…: o Senhor me acompanha de perto. Caminharei com ele, portanto, bem seguro, já que o Senhor é meu Pai…, e com a sua ajuda cumprirei a sua amável Vontade, ainda que me custe.", "link": "https://escriva.org/es/surco/53/", "original": "«Servite Domino in laetitia!» —¡Serviré a Dios con alegría! Una alegría que será consecuencia de mi Fe, de mi Esperanza y de mi Amor…, que ha de durar siempre, porque, como nos asegura el Apóstol, «Dominus prope est!»… —el Señor me sigue de cerca. Caminaré con El, por tanto, bien seguro, ya que el Señor es mi Padre…, y con su ayuda cumpliré su amable Voluntad, aunque me cueste."}
+     ]
+    },
+    {
+     "id": "ele-nos-fez",
+     "titulo": "«Ele nos fez, e nós somos dele»: o Criador que também resgata",
+     "versiculos": [3],
+     "itens": [
+      {"id": "agostinho-enarr-ps99-15-quem-nos-fez-nos-aperfeicoa", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Comentários aos Salmos (Enarrationes in Psalmos)", "passagem": "Sl 99 (Vulgata), n. 15 (PL 37, 1280; texto em base/agostinho-enarrationes-in-psalmos.md)", "texto": "É bom para vós que quem vos fez vos leve à perfeição. «Ele nos fez, e não nós.» Não devemos ensoberbecer-nos: todo o bem que temos, temos do nosso artífice; o que fizemos em nós, por isso somos condenados; o que ele fez em nós, por isso somos coroados.", "link": "https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_120_testo.htm", "original": "Bonum est vobis ut qui fecit vos, perficiat vos. *Ipse fecit nos, et non nos.* Non debemus superbire: totum bonum quod habemus, ab artifice nostro habemus; quod in nobis nos fecimus, inde damnamur; quod in nobis ille fecit, inde coronamur."},
+      {"id": "atanasio-expositiones-ps99-3-o-criador-e-o-redentor", "autor": "Santo Atanásio", "sobre": "bispo de Alexandria (c. 296–373), Doutor da Igreja", "obra": "Exposições sobre os Salmos (Ἑρμηνεία εἰς τοὺς Ψαλμούς)", "passagem": "Sl 99 (LXX), v. 3 (PG 27, 424; texto em base/atanasio-expositiones-in-psalmos.md)", "texto": "Este, diz, é o Senhor que resgatou toda a terra com o seu próprio sangue: ele mesmo é também o criador da obra que somos. Pois não subsistimos por acaso, mas somos obra das suas mãos; por isso somos o seu povo e as suas ovelhas. […] Mas, sendo Deus e criador de todos, a todos chama e faz seus. Pois Deus salva homens e animais: uns como o seu povo, os outros como ovelhas do seu pasto.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Athanasius%20the%20Great%20of%20Alexandria_%20PG%2025-28/Expositiones%20in%20Psalmos.pdf", "original": "Οὗτος, φησὶν, ὁ Κύριος ὁ τῷ ἰδίῳ αἵματι πᾶσαν λυτρωσάμενος τὴν γῆν, αὐτός ἐστιν ὁ καὶ τοῦ ἡμετέρου ποιήματος δημιουργός. Οὐ γὰρ αὐτομάτως συνέστημεν, ἀλλὰ τῶν χειρῶν αὐτοῦ ἔργον ἐσμέν. Διὸ καὶ λαὸς αὐτοῦ καὶ πρόβατα αὐτοῦ τυγχάνομεν [...] Πλὴν ἀλλὰ, πάντων Θεὸς ὢν καὶ ποιητὴς, πάντας καλεῖ καὶ ἐξοικειοῦται. Ἀνθρώπους γὰρ καὶ κτήνη σώζει Θεός· τοὺς μὲν ὡς λαὸν αὐτοῦ, τὰ δὲ ὡς πρόβατα νομῆς αὐτοῦ."},
+      {"id": "eusebio-commentaria-ps99-3-quem-faz-os-filhos", "autor": "Eusébio de Cesareia", "sobre": "bispo de Cesareia (c. 263–339), o primeiro historiador da Igreja; escritor eclesiástico, não canonizado", "obra": "Comentários aos Salmos (Ἐξηγητικὰ εἰς τοὺς Ψαλμούς; excertos de cadeia)", "passagem": "Sl 99 (LXX), v. 3 (PG 23, 1240; texto em base/eusebio-commentaria-in-psalmos.md)", "texto": "Que não nos fazemos a nós mesmos, ainda que pareçamos ser a causa da geração dos filhos, vê-se por isto: Jó e Davi, nascidos de pai e mãe, dizem ambos: «As tuas mãos me fizeram e me formaram»; e o próprio Deus diz a Jeremias: «Antes de te formar no ventre, eu te conhecia». À mulher que, equivocada, dizia ao marido: «Dá-me filhos, ou então mata-me», o homem, sábio, repreende com doutrina: «Acaso estou eu no lugar de Deus, que te privou do fruto do ventre?» Pois, ainda que os pais pareçam fazer os filhos, é Deus quem os faz: ele é a causa, e eles são co-causas, servindo ao seu mandamento desde o princípio. Por isso muitos, embora desejem ter filhos, não podem.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Eusebius%20Caesariensis_PG%2019-24/Commentaria%20in%20Psalmos.pdf", "original": "Ὅτι δὲ οὐχ ἡμεῖς ἑαυτοὺς ποιοῦμεν, κἂν αἴτιοι δοκῶμεν τυγχάνειν τῆς τῶν παίδων γενέσεως, δῆλον ἐντεῦθεν· ἐκ πατρὸς γὰρ καὶ μητρὸς γενόμενοι Ἰὼβ καὶ Δαυῒδ, φασὶν ἑκάτεροι, Αἱ χεῖρές σου ἐποίησάν με καὶ ἔπλασάν με· καὶ πρὸς Ἱερεμίαν αὐτὸς ὁ Θεὸς, Πρὸ τοῦ με πλάσαι σε ἐν κοιλίᾳ, ἐπίσταμαί σε. Τῇ γοῦν ἐσφαλμένως λεγούσῃ τῷ ἀνδρὶ, Ἢ δός μοι τέκνα, εἰ δὲ μὴ, ἀπόκτεινόν με, σοφὸς ὢν ὁ ἀνὴρ, δογματικῶς ἐπιτιμᾷ, Μὴ ἀντὶ Θεοῦ σοι εἰμὶ ἐγὼ, ὃς ἐστέρησέ σε καρπὸν κοιλίας; Εἰ γὰρ καὶ δοκοῦσιν οἱ πατέρες ποιεῖν τὰ τέκνα, ἀλλ' οὖν ὁ Θεὸς ταῦτα ποιεῖ· καὶ ὁ μὲν αἴτιος, οἱ δὲ συναίτιοι, ὡς τῷ ἐξ ἀρχῆς αὐτοῦ διακονοῦντες προστάγματι. Διὰ τοῦτο πολλοὶ, καίτοι ἐπιθυμοῦντες παιδοποιεῖν, οὐ δύνανται."}
+     ]
+    },
+    {
+     "id": "portas",
+     "titulo": "«Entrai pelas suas portas com ação de graças»: a confissão dos pecados e a do louvor",
+     "versiculos": [4],
+     "itens": [
+      {"id": "eusebio-commentaria-ps99-4-primeiro-a-confissao", "autor": "Eusébio de Cesareia", "sobre": "bispo de Cesareia (c. 263–339), o primeiro historiador da Igreja; escritor eclesiástico, não canonizado", "obra": "Comentários aos Salmos (Ἐξηγητικὰ εἰς τοὺς Ψαλμούς; excertos de cadeia)", "passagem": "Sl 99 (LXX), v. 4 (PG 23, 1241; texto em base/eusebio-commentaria-in-psalmos.md)", "texto": "Por isso, valendo-vos da confissão dos antigos pecados como de um aspersório, entrai confiantes pelas suas portas; pois, depois das portas, isto é, depois dos começos e das primeiras entradas no serviço de Deus, tendo passado ao mais íntimo e aos átrios, já não usareis da confissão, mas vos dedicareis em seguida aos hinos em honra dele. Assim como é preciso entrar primeiro pelas portas e depois pelos átrios, assim é preciso confessar primeiro os pecados e depois cantar a Deus, para que, purificada a língua pela confissão, se ofereça um hino puro.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Eusebius%20Caesariensis_PG%2019-24/Commentaria%20in%20Psalmos.pdf", "original": "Διὸ ὡς περιῤῥαντηρίῳ χρώμενοι τῇ τῶν προτέρων ἀσεβημάτων ὁμολογίᾳ εἴσιτε εἰς τὰς πύλας αὐτοῦ θαῤῥοῦντες· ὅτι μετὰ τὰς πύλας, τουτέστι μετὰ τὰς ἀρχὰς καὶ τὰς πρώτας εἰσόδους τῆς τοῦ Θεοῦ δουλείας, εἰς τὰ ἐνδότατα καὶ τὰς αὐλὰς παρελθόντες, οὐκέτι χρήσεσθε τῇ ἐξομολογήσει, ἀλλ' ὕμνοις λοιπὸν τοῖς εἰς αὐτὸν σχολάσετε. [...] Ὥσπερ μέντοι εἰσιέναι δεῖ πρότερον εἰς τὰς πύλας, εἶτα εἰς τὰς αὐλὰς, οὕτως ἐξομολογεῖσθαι πρότερον χρὴ τὰ ἁμαρτήματα, εἶτα ὑμνεῖν τὸν Θεὸν, ἵνα, τῇ ἐξομολογήσει καθαρθείσης τῆς γλώττης, καθαρὸς ὁ ὕμνος προσενεχθείη."},
+      {"id": "bruno-segni-expositio-ps99-4-duas-confissoes", "autor": "São Bruno de Segni", "sobre": "bispo e abade de Montecassino (c. 1045–1123)", "obra": "Explicação dos Salmos (Expositio in Psalmos)", "passagem": "Sl 99 (Vulgata), v. 4 (PL 164, 1078B–C; texto em base/bruno-segni-expositio-in-psalmos.md)", "texto": "Primeiro é preciso, portanto, que confessemos os nossos pecados, e assim cheguemos aos seus átrios com hinos de confissão. Por isso está escrito: «Confessai uns aos outros os vossos pecados e orai uns pelos outros, para serdes salvos» (Tg 5,16). E, como não é bela a louvação na boca do pecador, a confissão dos pecados deve preceder aquela confissão que pertence ao louvor e ao júbilo. Uma das confissões haverá aqui e lá; a outra, lá não haverá: ninguém confessará pecado onde não houver pecado nenhum.", "link": "https://mlat.uzh.ch/php_modules/download.php?idno=10806&type=file-txt", "original": "Primum itaque necesse est ut peccata nostra confiteamur, et sic in hymnis confessionum ad ejus atria perveniamus. Unde scriptum est: « Confitemini alterutrum peccata vestra, et orate pro invicem, ut salvemini (Jac. V, 16). » Et quoniam non est pretiosa laus in ore peccatoris, peccatorum confessio illam confessionem praecedere debet, quae ad laudem pertinet et jubilationem. Et altera quidem confessio, et hic et ibi erit; altera vero ibi non erit; nullus enim ibi peccatum confitebitur, ubi peccatum nullum erit."},
+      {"id": "cassiodoro-expositio-ps99-conclusao-pranto-e-alegria", "autor": "Cassiodoro", "sobre": "senador romano e monge (c. 485–c. 580), fundador do mosteiro de Vivário", "obra": "Explicação dos Salmos (Expositio Psalmorum)", "passagem": "Sl 99 (Vulgata), conclusão do salmo (PL 70, 699C–D; texto em base/cassiodoro-expositio-psalmorum.md)", "texto": "Este salmo nos ensinou admiravelmente as duas confissões: para que jubilemos ao Senhor com presteza e choremos sem cessar as feridas dos nossos pecados. Neste mundo, com efeito, as duas coisas são necessárias: que o servo de Deus não desespere na tristeza, nem, por sua vez, o seu ânimo se eleve com a prosperidade. Pois, assim como a saúde do homem consiste na paz dos humores, assim é perfeito o cristão que se mantém, imóvel, temperado entre as vicissitudes destas coisas.", "link": "https://mlat.uzh.ch/php_modules/download.php?idno=21404&type=file-txt", "original": "Mirabiliter hic psalmus utrasque nos confessiones edocuit, ut et alacres Domino jubilemus, et peccatorum nostrorum vulnera sine intermissione plangamus. In hoc enim mundo utrumque necessarium est, ut nec in tristitia desperet Dei servus, nec iterum animus ejus prosperis reddatur elatus. Nam sicut sanitas hominis humorum pace consistit, ita perfectus est Christianus qui fuerit inter harum rerum vicissitudinem immobiliter temperatus."}
+     ]
+    },
+    {
+     "id": "bom",
+     "titulo": "«O Senhor é bom»: o louvor que alimenta e a fidelidade que não acaba",
+     "versiculos": [5],
+     "itens": [
+      {"id": "agostinho-enarr-ps99-17-louvar-e-alimentar-se", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Comentários aos Salmos (Enarrationes in Psalmos)", "passagem": "Sl 99 (Vulgata), n. 17 (PL 37, 1281; texto em base/agostinho-enarrationes-in-psalmos.md)", "texto": "Não penseis que desfaleceis ao louvar. O vosso louvor será como um alimento: quanto mais louvais, mais forças ganhais, e mais doce se torna aquele a quem louvais. […] Pois, depois de te libertar, ele não deixará de ser misericordioso; e o fato de proteger-te sempre, para a vida eterna, pertence à sua misericórdia.", "link": "https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_120_testo.htm", "original": "Nolite putare quia deficitis in laudando. Laudatio vestra quasi manducatio erit: quantum laudatis, tantum vires acquiritis, et tantum dulcescit quem laudatis. [...] Non enim cum te liberaverit, desinet esse misericors: et ut protegat semper in aeternam vitam, misericordiae eius est."},
+      {"id": "belarmino-explanatio-ps99-5-o-senhor-e-suave", "autor": "São Roberto Belarmino", "sobre": "jesuíta (1542–1621), cardeal, Doutor da Igreja", "obra": "Explicação dos Salmos (Explanatio in Psalmos)", "passagem": "Sl 99 (Vulgata), v. 5 (Opera omnia, ed. Fèvre, Paris, Vivès, 1870–1874, t. XI, pp. 169–170)", "texto": "Que propriedade admirável de uma majestade onipotente e tremenda, que habita uma luz inacessível, que é terrível sobre todos os deuses, que tira o espírito dos príncipes e de quem o Apóstolo diz: «É coisa horrenda cair nas mãos do Deus vivo» (Hb 10,31); e, no entanto, verdadeiríssimo é o que se disse: «O Senhor é suave». […] Mas facilmente se conciliam estas coisas que parecem contrárias: o Senhor é suave para os retos de coração e para os que o temem; áspero e terrível, para os de coração torto e para os que o desprezam.", "link": "https://archive.org/download/operaomnia11bell/operaomnia11bell_djvu.txt", "original": "Mira proprietas omnipotentis ac tremendae majestatis, quae lucem habitat inaccessibilem, et quae terribilis est super omnes deos, et aufert spiritum principum, et de quo Apostolus dicit Hebr. cap. x : « Horrendum est incidere in manus Dei viventis; » et tamen verissime dictum est : « Quoniam suavis est Dominus, » [...] Sed facile concordantur ista, quae videntur contraria : Deus enim suavis est rectis corde ac timentibus eum ; asper autem et terribilis distortis corde , et contemnentibus eum."}
+     ]
+    }
+   ]
+  }
+ }
 }
