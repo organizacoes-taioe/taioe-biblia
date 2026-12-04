@@ -1,0 +1,69 @@
+{
+  "1": [
+    {
+      "id": "grandeza",
+      "titulo": "«A sua grandeza não se pode medir»: Deus maior que todas as obras e íntimo a cada uma",
+      "versiculos": [
+        3
+      ],
+      "itens": [
+        "teodoreto-ps144-3-sua-grandeza-nao-tem-fim",
+        "catecismo-300-deus-maior-e-mais-intimo"
+      ]
+    },
+    {
+      "id": "bondade",
+      "titulo": "«Lento para a ira e rico em bondade»: a compaixão sobre todas as suas obras",
+      "versiculos": [
+        8,
+        9
+      ],
+      "itens": [
+        "hilario-ps144-15-o-que-ha-de-maior-em-deus",
+        "bento-xvi-aud-20060201-3-lento-para-a-ira",
+        "bruno-segni-ps144-9-misericordia-desceu-e-encheu-o-ceu"
+      ]
+    },
+    {
+      "id": "caem",
+      "titulo": "«O Senhor sustenta todos os que caem»: amparo para os que vacilam e para os caídos",
+      "versiculos": [
+        14
+      ],
+      "itens": [
+        "cassiodoro-ps144-14-amparar-os-que-vacilam-e-os-caidos",
+        "leao-sermao-36-quem-se-ve-preso-ao-costume-confie-em-deus"
+      ]
+    },
+    {
+      "id": "olhos",
+      "titulo": "«Os olhos de todos esperam em ti»: o alimento dado a seu tempo",
+      "versiculos": [
+        15,
+        16
+      ],
+      "itens": [
+        "crisostomo-ps144-1-filho-da-mesa-espiritual",
+        "agostinho-ps144-19-quem-cura-sabe-a-hora-de-dar",
+        "teodoreto-ps144-16-abrir-a-mao-e-facil-para-deus"
+      ]
+    },
+    {
+      "id": "perto",
+      "titulo": "«Perto está o Senhor de todos os que o invocam»: invocá-lo em verdade",
+      "versiculos": [
+        18,
+        19
+      ],
+      "itens": [
+        "agostinho-ps144-22-invocar-deus-em-verdade",
+        "crisostomo-ps144-5-perto-e-a-vontade-dos-que-o-temem",
+        "bernardo-cant-56-4-perto-de-todos-mais-perto-da-esposa",
+        {
+          "id": "bento-xvi-aud-20060208-4-grita-o-nome-de-jesus",
+          "texto": "A frase «O Senhor está perto de todos os que o invocam» era particularmente cara a Barsanúfio de Gaza, asceta morto por volta de meados do século VI, consultado muitas vezes por monges, clérigos e leigos pela sabedoria do seu discernimento. [...] «Quando te vier uma destas tentações, não te canses de examinar de que se trata, mas grita o nome de Jesus: “Jesus, ajuda-me.” E ele te ouvirá, porque “está perto de todos os que o invocam”.» [...] Antes, devemos gritar o nome de Jesus: «Jesus, ajuda-me!»"
+        }
+      ]
+    }
+  ]
+}
