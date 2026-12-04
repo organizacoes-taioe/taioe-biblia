@@ -1,0 +1,5 @@
+# São Francisco de Assis, Cântico das criaturas (Laudes creaturarum), ou Cântico do Irmão Sol, Estrofes sobre o sol, a lua, o vento, a água, o fogo e a terra
+
+Fonte: https://it.wikisource.org/wiki/Cantico_di_Frate_Sole
+
+Laudato sie mi signore cum tucte le tue creature, spetialmente messor lo frate sole, lo qual è iorno et allumini noi per loi. Et ellu è bellu e radiante cum grande splendore, de te altissimo porta significatione. Laudato si’ mi signore per sora luna e le stelle, in celu l’ai formate clarite et pretiose et belle. Laudato si’ mi signore per frate vento et per aere et nubilo et sereno et onne tempo, per lo quale a le tue creature dai sustentamento. Laudato si’ mi signore per sor aqua, la quale è multo utile et humile et pretiosa et casta. Laudato si’ mi signore per frate focu, per lo quale ennallumini la nocte, ed ello è bello et iocundo et robustoso et forte. Laudato si’ mi signore per sora nostra matre terra, la quale ne sustenta et governa, et produce diversi fructi con coloriti flori et herba.
