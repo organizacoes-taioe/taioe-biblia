@@ -32,6 +32,6 @@ João Paulo II não tem catequese sobre este salmo; a de Bento XVI de 04/05/2005
 
 ## Para outros salmos
 
-- Agostinho, En. in Ps 120, §§ 7–11 (a «mão da destra» e a sinistra): excerto longo e original, sobre «Dominus tegumentum tuum super manum dexterae tuae» (v. 5); não entrou por estranho ao texto atual, mas é a leitura mais original do Padre.
-- Agostinho, En. in Ps 120, § 13: a mártir Crispina de Tagaste (o v. 7, «guardará a tua vida»); pista para um capítulo sobre mártires.
+- Agostinho, En. in Ps 120, §§ 7–11 (a «mão da destra» e a sinistra): sobre «Dominus tegumentum tuum super manum dexterae tuae» (v. 5): é a leitura mais própria do Padre, mas longa e de difícil recorte; não entrou.
+- Agostinho, En. in Ps 120, § 13: Santa Crispina, mártir africana de cujo natalício ele prega (o v. 7, «guardará a tua vida»); pista para um capítulo sobre mártires.
 - Hilário, Tr. in Ps 120, §§ 12-13 (o sol e a lua que queimam): em `base/`.
