@@ -1,6 +1,6 @@
 # Salmo 60 (Vulgata 59): relatório da pesquisa geral (pesq-a)
 
-Pesquisa de 2026-12-04. **21 excertos** em `achados-geral.json` (13 de relevância 3, 8 de relevância 2), de 9 autores, cobrindo os vv. 1–14 (menos 11 e 12 em separado). Agostinho: 4 de 21.
+Pesquisa de 2026-12-04. **21 excertos** em `achados-geral.json` (16 de relevância 3, 5 de relevância 2), de 8 autores, cobrindo os vv. 1–10 e 12–14 (o v. 11 sem excerto próprio). Agostinho: 4 de 21.
 
 ## Numeração
 - Nossa numeração: o título ocupa os vv. 1–2 (o v. 3 é «Deus, repulisti nos»). A Vulgata (Clementina) e a LXX têm o título no v. 1 e lhes dão um salmo a menos: Sl 59. Os Padres contam os versículos sem o título (nosso v. N = deles N−2 na LXX); os `versiculos` seguem a nossa numeração. Cassiodoro conta Vers. 1–12 sem o título (nosso v. N+2).

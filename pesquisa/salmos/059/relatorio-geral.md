@@ -1,6 +1,6 @@
 # Salmo 59 (Vulgata 58): relatório da pesquisa geral (pesq-a)
 
-Pesquisa de 2026-12-04. **20 excertos** em `achados-geral.json` (11 de relevância 3, 9 de relevância 2), de 11 autores, cobrindo os vv. 1–18 (menos 3, 4 e 13–16 em separado). Agostinho: 4 de 20.
+Pesquisa de 2026-12-04. **20 excertos** em `achados-geral.json` (12 de relevância 3, 8 de relevância 2), de 11 autores, cobrindo os vv. 1–9, 11, 12, 15, 17 e 18 (os vv. 10 e 13–14 sem excerto próprio; o v. 16 repete o v. 8). Agostinho: 4 de 20.
 
 ## Numeração
 - Nossa numeração = hebraica = Vulgata na contagem de versículos (o título é o v. 1; «Eripe me» = v. 2). Os Padres leem o Sl 58 (LXX/Vulgata). Os vv. 7–8 repetem-se nos vv. 15–16 (os cães da tarde): os achados do v. 7 valem para os dois.

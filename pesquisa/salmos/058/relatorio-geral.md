@@ -1,6 +1,6 @@
 # Salmo 58 (Vulgata 57): relatório da pesquisa geral (pesq-a)
 
-Pesquisa de 2026-12-04. **21 excertos** em `achados-geral.json` (9 de relevância 3, 12 de relevância 2), de 10 autores, cobrindo os vv. 2–12. Agostinho: 5 de 21.
+Pesquisa de 2026-12-04. **21 excertos** em `achados-geral.json` (12 de relevância 3, 9 de relevância 2), de 10 autores, cobrindo os vv. 2–12. Agostinho: 5 de 21.
 
 ## Numeração
 - Nossa numeração = hebraica = Vulgata (o título é o v. 1, «Si vere utique» = v. 2). Os Padres leem o Sl 57. Cassiodoro conta sem o título (Vers. N = nosso v. N+1). Teodoreto numera por letras gregas (β' = v. 2).
@@ -43,5 +43,4 @@ Autores novos para `autores.json`: nenhum.
 - Liturgia: o Sl 58 foi omitido da Liturgia das Horas (imprecatório); nenhum uso no Missal.
 
 ## Para outros capítulos
-- Bernardo, *Cânticos* 76 (PL 183, 1150C) cita «Sl 58,7» (Vulgata 58 = nosso 59,7, os cães da tarde); Ambrósio, *In Lucam* (PL 15, 1769) cita o v. 15 do mesmo.
-- Gregório Magno, *Hom. in Ev.* (PL 76, 1101D) cita o Sl 60,10 (Vulg. 59,10, «sobre Edom lançarei a minha sandália»): vale para o Sl 60.
+- Bernardo (*Cânticos* 67, 10; também outro sermão), Ambrósio (*In Lucam*) e Gregório Magno (*Hom. Ev.*, *Moralia*, cartas) citam o Sl 58 da Vulgata = 59 hebraico: aproveitados no Sl 59. Gregório, *Hom. Ev.* VII, 3, cita o Sl 59,10 da Vulgata (60 hebr.): usado no Sl 60.
