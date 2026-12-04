@@ -1,0 +1,47 @@
+{
+ "livro": "exodo",
+ "cap": 2,
+ "estado": "em preparo",
+ "atualizado": "2026-12-04",
+ "trechos": [
+  {"id": "1", "titulo": "O nascimento de Moisés", "de": 1},
+  {"id": "2", "titulo": "Moisés foge para Madiã", "de": 11},
+  {"id": "3", "titulo": "Deus ouve o clamor do seu povo", "de": 23}
+ ],
+ "texto": [
+  {"s": "O nascimento de Moisés"},
+  {"v": 1, "t": "Um homem da casa de Levi foi tomar por mulher uma filha de Levi."},
+  {"v": 2, "t": "Ela concebeu e deu à luz um filho; e, vendo que era bonito, escondeu-o durante três meses."},
+  {"v": 3, "t": "Quando não pôde mais escondê-lo, tomou um cesto de papiro, vedou-o com betume e piche, pôs dentro o menino e o colocou entre os juncos, à beira do Rio,", "np": 1},
+  {"v": 4, "t": "enquanto a irmã do menino ficava de longe, para ver o que lhe aconteceria."},
+  {"v": 5, "t": "Nisso a filha do faraó desceu para se banhar no Rio, enquanto as suas criadas andavam pela margem. Ela viu o cesto no meio do juncal e mandou uma das suas servas buscá-lo.", "np": 1},
+  {"v": 6, "t": "Abriu-o e viu a criança: era um menino que chorava. Teve pena dele e disse: É um dos filhos dos hebreus."},
+  {"v": 7, "t": "A irmã do menino disse à filha do faraó: Queres que eu vá chamar uma ama entre as mulheres hebreias, para que te amamente o menino?"},
+  {"v": 8, "t": "A filha do faraó respondeu: Vai. E a moça foi chamar a mãe do menino."},
+  {"v": 9, "t": "A filha do faraó lhe disse: Leva este menino e amamenta-o para mim; eu te pagarei o teu salário. A mulher tomou o menino e o amamentou; e, quando ele cresceu, levou-o à filha do faraó."},
+  {"v": 10, "t": "Ela o adotou como filho e lhe deu o nome de Moisés, dizendo: Porque eu o tirei das águas."},
+  {"s": "Moisés foge para Madiã"},
+  {"v": 11, "t": "Naqueles dias, quando Moisés já era adulto, saiu para ver os seus irmãos e viu os trabalhos pesados que faziam; viu também um egípcio que batia num hebreu, um dos seus irmãos."},
+  {"v": 12, "t": "Olhou para um lado e para o outro e, vendo que não havia ninguém, matou o egípcio e o escondeu na areia."},
+  {"v": 13, "t": "No dia seguinte, saiu de novo e viu dois hebreus brigando; e disse ao que estava errado: Por que bates no teu companheiro?"},
+  {"v": 14, "t": "Ele respondeu: Quem te constituiu chefe e juiz sobre nós? Queres matar-me, como mataste o egípcio? Moisés ficou com medo e pensou: Com certeza o caso se tornou conhecido."},
+  {"v": 15, "t": "O faraó soube do caso e procurou matar Moisés. Moisés fugiu da presença do faraó e foi morar na terra de Madiã; chegando à terra de Madiã, sentou-se junto a um poço.", "np": 1},
+  {"v": 16, "t": "O sacerdote de Madiã tinha sete filhas, que vieram tirar água e encheram os bebedouros para dar de beber ao rebanho de seu pai."},
+  {"v": 17, "t": "Chegaram uns pastores e as expulsaram; mas Moisés se levantou, defendeu as moças e deu de beber ao rebanho delas.", "np": 1},
+  {"v": 18, "t": "Quando voltaram para junto de Raguel, seu pai, ele lhes perguntou: Por que voltastes hoje tão cedo?"},
+  {"v": 19, "t": "Responderam: Um egípcio nos defendeu dos pastores; e ainda tirou água para nós e deu de beber ao rebanho."},
+  {"v": 20, "t": "Ele disse às filhas: E onde está ele? Por que deixastes ir embora esse homem? Chamai-o para comer conosco."},
+  {"v": 21, "t": "Moisés aceitou morar com aquele homem, que lhe deu por mulher sua filha Séfora."},
+  {"v": 22, "t": "Ela deu à luz um filho, a quem Moisés chamou Gersam, porque dizia: Sou um estrangeiro em terra estranha."},
+  {"s": "Deus ouve o clamor do seu povo"},
+  {"v": 23, "t": "Muito tempo depois, o rei do Egito morreu. Os filhos de Israel gemiam por causa da escravidão e clamavam; e do fundo da sua escravidão o seu clamor subiu até Deus."},
+  {"v": 24, "t": "Deus ouviu os seus gemidos e se lembrou da sua aliança com Abraão, com Isaac e com Jacó."},
+  {"v": 25, "t": "Deus viu os filhos de Israel, e Deus tomou conhecimento."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 10, "apos": "Moisés", "texto": "Em hebraico, o nome Moisés soa como o verbo «tirar».", "origem": "projeto antigo, revista: o sentido do nome, que o versículo supõe (como Gn 50,11)"},
+  {"id": "n02", "v": 18, "apos": "Raguel", "texto": "Raguel: o sogro de Moisés, chamado mais adiante Jetro (3,1).", "origem": "projeto antigo, revista: resolve o estranhamento dos dois nomes"},
+  {"id": "n03", "v": 22, "apos": "Gersam", "texto": "Em hebraico, Gersam soa como «estrangeiro ali».", "origem": "projeto antigo, revista: o sentido do nome, que o versículo supõe"}
+ ],
+ "comentarios": {}
+}

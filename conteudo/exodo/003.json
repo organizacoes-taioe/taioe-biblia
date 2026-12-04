@@ -1,0 +1,41 @@
+{
+ "livro": "exodo",
+ "cap": 3,
+ "estado": "em preparo",
+ "atualizado": "2026-12-04",
+ "trechos": [
+  {"id": "1", "titulo": "A sarça ardente", "de": 1},
+  {"id": "2", "titulo": "O nome de Deus", "de": 13}
+ ],
+ "texto": [
+  {"s": "A sarça ardente"},
+  {"v": 1, "t": "Moisés apascentava o rebanho de Jetro, seu sogro, sacerdote de Madiã. Levou o rebanho para além do deserto e chegou ao Horeb, a montanha de Deus."},
+  {"v": 2, "t": "O anjo do Senhor lhe apareceu numa chama de fogo, do meio de uma sarça. Moisés olhou: a sarça ardia no fogo, mas não se consumia."},
+  {"v": 3, "t": "Moisés disse: Vou aproximar-me para ver este grande espetáculo: por que a sarça não se consome?", "np": 1},
+  {"v": 4, "t": "O Senhor viu que ele se aproximava para ver; e Deus o chamou do meio da sarça: Moisés, Moisés! Ele respondeu: Aqui estou."},
+  {"v": 5, "t": "Deus disse: Não te aproximes daqui; tira as sandálias dos pés, porque o lugar onde estás é terra santa."},
+  {"v": 6, "t": "E acrescentou: Eu sou o Deus de teu pai, o Deus de Abraão, o Deus de Isaac e o Deus de Jacó. Moisés cobriu o rosto, porque tinha medo de olhar para Deus."},
+  {"v": 7, "t": "O Senhor disse: Eu vi a aflição do meu povo no Egito e ouvi o seu clamor por causa dos seus capatazes.", "np": 1},
+  {"v": 8, "t": "Conheço os seus sofrimentos; por isso desci para libertá-lo das mãos dos egípcios e fazê-lo subir daquela terra para uma terra boa e espaçosa, uma terra que mana leite e mel, o território dos cananeus, dos hititas, dos amorreus, dos ferezeus, dos heveus e dos jebuseus."},
+  {"v": 9, "t": "Agora, o clamor dos filhos de Israel chegou até mim, e eu vi a opressão com que os egípcios os oprimem;"},
+  {"v": 10, "t": "vai, pois; eu te envio ao faraó, para que tires do Egito o meu povo, os filhos de Israel."},
+  {"v": 11, "t": "Moisés disse a Deus: Quem sou eu para ir ao faraó e tirar do Egito os filhos de Israel?"},
+  {"v": 12, "t": "Deus respondeu: Eu estarei contigo; e este será para ti o sinal de que sou eu que te envio: quando tiveres tirado o povo do Egito, servireis a Deus sobre esta montanha."},
+  {"s": "O nome de Deus"},
+  {"v": 13, "t": "Moisés disse a Deus: Quando eu for aos filhos de Israel e lhes disser: O Deus de vossos pais me enviou a vós, e eles me perguntarem qual é o seu nome, que lhes direi?"},
+  {"v": 14, "t": "Deus disse a Moisés: Eu sou aquele que sou. E acrescentou: Assim dirás aos filhos de Israel: Eu Sou me enviou a vós."},
+  {"v": 15, "t": "Deus disse ainda a Moisés: Assim dirás aos filhos de Israel: O Senhor, o Deus de vossos pais, o Deus de Abraão, o Deus de Isaac e o Deus de Jacó, enviou-me a vós. Este é o meu nome para sempre, e assim serei lembrado de geração em geração."},
+  {"v": 16, "t": "Vai, reúne os anciãos de Israel e dize-lhes: O Senhor, o Deus de vossos pais, o Deus de Abraão, de Isaac e de Jacó, apareceu-me e disse: Eu vos visitei e vi o que vos fazem no Egito;"},
+  {"v": 17, "t": "e decidi tirar-vos da aflição do Egito e levar-vos para a terra dos cananeus, dos hititas, dos amorreus, dos ferezeus, dos heveus e dos jebuseus, uma terra que mana leite e mel."},
+  {"v": 18, "t": "Eles ouvirão a tua voz; e tu irás com os anciãos de Israel ao rei do Egito, e lhe direis: O Senhor, o Deus dos hebreus, veio ao nosso encontro; deixa-nos, pois, ir ao deserto, a três dias de caminho, para oferecer sacrifícios ao Senhor, nosso Deus."},
+  {"v": 19, "t": "Mas eu sei que o rei do Egito não vos deixará ir, a não ser forçado por uma mão poderosa.", "np": 1},
+  {"v": 20, "t": "Por isso estenderei a minha mão e ferirei o Egito com todos os prodígios que farei no meio dele; depois disso, ele vos deixará ir."},
+  {"v": 21, "t": "Farei que este povo encontre favor aos olhos dos egípcios; e, quando partirdes, não saireis de mãos vazias.", "np": 1},
+  {"v": 22, "t": "Cada mulher pedirá à sua vizinha e à hóspede da sua casa objetos de prata e de ouro e roupas; e vós os poreis nos vossos filhos e nas vossas filhas, e assim despojareis os egípcios."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Horeb", "texto": "O Horeb é outro nome do Sinai, o monte onde Deus fará a aliança com Israel.", "origem": "projeto antigo, revista: lugar das referências principais"},
+  {"id": "n02", "v": 15, "apos": "O Senhor", "texto": "Aqui Deus revela o seu nome, escrito com as quatro letras YHWH e ligado ao «Eu Sou» do versículo anterior. Por respeito, os judeus não o pronunciavam e diziam em seu lugar «Senhor»; assim o traz esta tradução.", "origem": "projeto antigo, revista (era do v. 14): o nome que o leitor não vê no «Senhor»; saíram as variantes"}
+ ],
+ "comentarios": {}
+}

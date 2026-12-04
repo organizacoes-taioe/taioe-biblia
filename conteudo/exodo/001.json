@@ -1,0 +1,40 @@
+{
+ "livro": "exodo",
+ "cap": 1,
+ "estado": "em preparo",
+ "atualizado": "2026-12-04",
+ "trechos": [
+  {"id": "1", "titulo": "Os israelitas oprimidos no Egito", "de": 1}
+ ],
+ "texto": [
+  {"s": "Os israelitas oprimidos no Egito"},
+  {"v": 1, "t": "Estes são os nomes dos filhos de Israel que foram para o Egito com Jacó, cada um com a sua família:"},
+  {"v": 2, "t": "Rúben, Simeão, Levi e Judá,"},
+  {"v": 3, "t": "Issacar, Zabulon e Benjamim,"},
+  {"v": 4, "t": "Dã e Neftali, Gad e Aser."},
+  {"v": 5, "t": "Os descendentes de Jacó eram, ao todo, setenta pessoas; José já estava no Egito."},
+  {"v": 6, "t": "José morreu, e também todos os seus irmãos e toda aquela geração;"},
+  {"v": 7, "t": "mas os filhos de Israel foram fecundos, multiplicaram-se, cresceram e se tornaram muito poderosos, e a terra ficou cheia deles."},
+  {"v": 8, "t": "Subiu ao trono do Egito um novo rei, que não tinha conhecido José.", "np": 1},
+  {"v": 9, "t": "Ele disse ao seu povo: Vede: o povo dos filhos de Israel é mais numeroso e mais forte do que nós."},
+  {"v": 10, "t": "Vamos agir com astúcia contra ele, para que não se multiplique mais; do contrário, em caso de guerra, pode aliar-se aos nossos inimigos, combater contra nós e sair do país.", "np": 1},
+  {"v": 11, "t": "Puseram sobre eles capatazes, para oprimi-los com trabalhos forçados; e eles construíram para o faraó as cidades-armazéns de Pitom e Ramsés."},
+  {"v": 12, "t": "Mas, quanto mais os oprimiam, tanto mais eles se multiplicavam e se espalhavam; e os egípcios passaram a ter pavor dos filhos de Israel.", "np": 1},
+  {"v": 13, "t": "Os egípcios reduziram os filhos de Israel a uma dura escravidão"},
+  {"v": 14, "t": "e lhes amarguravam a vida com trabalhos pesados de barro e de tijolos e com toda espécie de trabalhos no campo, a que os obrigavam com dureza."},
+  {"v": 15, "t": "O rei do Egito falou também às parteiras dos hebreus, uma das quais se chamava Sefra, e a outra Fua,", "np": 1},
+  {"v": 16, "t": "e lhes ordenou: Quando assistirdes as mulheres hebreias no parto e as virdes sobre o assento, se for menino, matai-o; se for menina, deixai-a viver."},
+  {"v": 17, "t": "Mas as parteiras temiam a Deus e não fizeram o que o rei do Egito lhes tinha ordenado: deixavam viver os meninos."},
+  {"v": 18, "t": "O rei do Egito chamou as parteiras e lhes disse: Por que fizestes isso, deixando viver os meninos?"},
+  {"v": 19, "t": "As parteiras responderam ao faraó: As mulheres hebreias não são como as egípcias: são robustas e dão à luz antes que a parteira chegue.", "np": 1},
+  {"v": 20, "t": "Deus fez bem às parteiras; e o povo se multiplicou e se tornou muito forte."},
+  {"v": 21, "t": "E, porque as parteiras temeram a Deus, ele lhes deu uma família."},
+  {"v": 22, "t": "Então o faraó deu esta ordem a todo o seu povo: Todo menino que nascer, lançai-o ao Rio; mas deixai viver todas as meninas.", "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Jacó", "texto": "O Êxodo retoma a história onde o Gênesis a deixou: a família de Jacó, que desceu ao Egito no tempo de José (Gênesis 46–50).", "origem": "projeto antigo, revista: situa o leitor; saiu o resumo do livro"},
+  {"id": "n02", "v": 11, "apos": "Ramsés", "texto": "Pitom e Ramsés: cidades do delta do Nilo. Ramsés leva o nome do faraó Ramsés II (século XIII antes de Cristo), em cujo tempo muitos situam a saída do Egito.", "origem": "projeto antigo, revista: contexto histórico"},
+  {"id": "n03", "v": 22, "apos": "Rio", "texto": "O Rio: o Nilo.", "origem": "projeto antigo, revista: saiu a associação com Mt 2"}
+ ],
+ "comentarios": {}
+}
