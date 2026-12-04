@@ -1,0 +1,58 @@
+{
+  "1": [
+    {
+      "id": "clamo",
+      "titulo": "«Senhor, clamo a ti»: o que faz a oração ser ouvida",
+      "versiculos": [
+        1
+      ],
+      "itens": [
+        "hilario-ps140-a-oracao-silenciosa-e-um-clamor",
+        "crisostomo-ps140-nao-orar-contra-os-inimigos",
+        "crisostomo-ps140-cantar-sem-procurar-o-sentido"
+      ]
+    },
+    {
+      "id": "incenso",
+      "titulo": "«Suba a minha oração como incenso»: o sacrifício da tarde",
+      "versiculos": [
+        2
+      ],
+      "itens": [
+        "cassiano-institutos-3-3-o-sacrificio-da-tarde",
+        "agostinho-ps140-o-sacrificio-da-tarde-e-a-cruz",
+        "gregorio-magno-hom-10-a-oracao-como-incenso",
+        "joao-paulo-ii-aud-2003-11-05-a-oracao-vira-sacrificio"
+      ]
+    },
+    {
+      "id": "boca",
+      "titulo": "«Põe, Senhor, uma guarda à minha boca»",
+      "versiculos": [
+        3
+      ],
+      "itens": [
+        "crisostomo-ps140-o-vaso-de-ouro-da-boca",
+        "gregorio-magno-regra-pastoral-3-14-a-porta-da-boca",
+        "cassiodoro-ps140-conclusao-a-lingua-ocupada-no-louvor"
+      ]
+    },
+    {
+      "id": "correcao",
+      "titulo": "«Que o justo me fira»: a correção que é bondade",
+      "versiculos": [
+        5
+      ],
+      "itens": [
+        {
+          "id": "agostinho-ps140-prefere-ser-corrigido-a-ser-louvado",
+          "texto": "Vede o pecador que se confessa: quer ser corrigido com misericórdia, antes que louvado com falsidade. [...] O justo repreenderá, mas com misericórdia: repreenderá sem odiar, e repreenderá tanto mais quanto não odeia. [...] Amai, portanto, ser repreendidos pelo justo com misericórdia; não ameis ser louvados pelo pecador com escárnio."
+        },
+        {
+          "id": "crisostomo-ps140-o-oleo-do-adulador-e-a-ferida-do-amigo",
+          "texto": "A alma firmada na virtude suporta com prazer até as repreensões dos justos, e repele até as palavras agradáveis dos transgressores. Por quê? Porque os transgressores, por compaixão, muitas vezes perderam; os justos, repreendendo e apertando, corrigiram. À repreensão dos justos está ligada a misericórdia; à compaixão dos maus, a morte. [...] O mau não busca o proveito de quem escuta, mas o seu próprio, para parecer agradável e querido; o justo, antes do seu próprio agrado, olha o que convém ao outro."
+        }
+      ]
+    }
+  ]
+}
