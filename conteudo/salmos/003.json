@@ -1,0 +1,94 @@
+{
+ "livro": "salmos",
+ "cap": 3,
+ "estado": "em preparo",
+ "atualizado": "2026-12-04",
+ "trechos": [
+  {
+   "id": "1",
+   "titulo": null,
+   "de": 1
+  }
+ ],
+ "texto": [
+  {
+   "v": 1,
+   "t": "Salmo de Davi, quando fugia de Absalão, seu filho."
+  },
+  {
+   "v": 2,
+   "l": [
+    "Senhor, como são muitos os meus adversários,",
+    "muitos os que se levantam contra mim!"
+   ],
+   "np": 1
+  },
+  {
+   "v": 3,
+   "l": [
+    "Muitos dizem da minha alma:",
+    "Não há salvação para ele em Deus."
+   ]
+  },
+  {
+   "v": 4,
+   "l": [
+    "Mas tu, Senhor, és o escudo que me cerca,",
+    "a minha glória, o que ergue a minha cabeça."
+   ],
+   "np": 1
+  },
+  {
+   "v": 5,
+   "l": [
+    "Com a minha voz clamo ao Senhor,",
+    "e ele me responde do seu monte santo."
+   ]
+  },
+  {
+   "v": 6,
+   "l": [
+    "Eu me deito e adormeço, e desperto,",
+    "porque o Senhor me sustenta."
+   ]
+  },
+  {
+   "v": 7,
+   "l": [
+    "Não temo os milhares do povo",
+    "que ao redor se põem contra mim."
+   ]
+  },
+  {
+   "v": 8,
+   "l": [
+    "Levanta-te, Senhor; salva-me, meu Deus.",
+    "Tu feriste na face todos os meus inimigos;",
+    "quebraste os dentes dos ímpios."
+   ],
+   "np": 1
+  },
+  {
+   "v": 9,
+   "l": [
+    "Do Senhor vem a salvação;",
+    "sobre o teu povo, a tua bênção."
+   ]
+  }
+ ],
+ "notas": [
+  {
+   "id": "n01",
+   "v": 1,
+   "texto": "Primeiro salmo com título histórico. A revolta de Absalão está no segundo livro de Samuel.",
+   "origem": "projeto antigo"
+  },
+  {
+   "id": "n02",
+   "v": 6,
+   "texto": "Dormir é aqui ato de confiança: quem é perseguido de noite e ainda assim adormece já respondeu aos que diziam que Deus o abandonara.",
+   "origem": "projeto antigo"
+  }
+ ],
+ "comentarios": {}
+}

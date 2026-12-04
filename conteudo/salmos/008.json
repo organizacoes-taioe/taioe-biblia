@@ -1,0 +1,114 @@
+{
+ "livro": "salmos",
+ "cap": 8,
+ "estado": "em preparo",
+ "atualizado": "2026-12-04",
+ "trechos": [
+  {
+   "id": "1",
+   "titulo": null,
+   "de": 1
+  }
+ ],
+ "texto": [
+  {
+   "v": 1,
+   "t": "Ao mestre do coro. Sobre a de Gat. Salmo de Davi."
+  },
+  {
+   "v": 2,
+   "l": [
+    "Senhor, nosso Senhor,",
+    "como é admirável o teu nome em toda a terra!",
+    "Elevaste a tua majestade acima dos céus."
+   ],
+   "np": 1
+  },
+  {
+   "v": 3,
+   "l": [
+    "Da boca das crianças e dos que ainda mamam",
+    "fizeste sair o louvor, por causa dos teus adversários,",
+    "para reduzires ao silêncio o inimigo e o vingador."
+   ]
+  },
+  {
+   "v": 4,
+   "l": [
+    "Quando contemplo os teus céus, obra dos teus dedos,",
+    "a lua e as estrelas que firmaste:"
+   ],
+   "np": 1
+  },
+  {
+   "v": 5,
+   "l": [
+    "que é o homem, para te lembrares dele,",
+    "e o filho do homem, para dele cuidares?"
+   ]
+  },
+  {
+   "v": 6,
+   "l": [
+    "Fizeste-o pouco menor que os anjos",
+    "e o coroaste de glória e honra."
+   ]
+  },
+  {
+   "v": 7,
+   "l": [
+    "Deste-lhe domínio sobre as obras das tuas mãos;",
+    "tudo puseste debaixo dos seus pés:"
+   ]
+  },
+  {
+   "v": 8,
+   "l": [
+    "ovelhas e bois, todos eles,",
+    "e também os animais do campo;"
+   ]
+  },
+  {
+   "v": 9,
+   "l": [
+    "as aves do céu e os peixes do mar,",
+    "tudo o que percorre os caminhos dos mares."
+   ]
+  },
+  {
+   "v": 10,
+   "l": [
+    "Senhor, nosso Senhor,",
+    "como é admirável o teu nome em toda a terra!"
+   ],
+   "np": 1
+  }
+ ],
+ "notas": [
+  {
+   "id": "n01",
+   "v": 1,
+   "texto": "Sobre a de Gat talvez indique uma melodia conhecida, ou um instrumento vindo daquela cidade filisteia.",
+   "origem": "projeto antigo"
+  },
+  {
+   "id": "n02",
+   "v": 3,
+   "texto": "Jesus cita este verso no Templo, quando lhe reclamam das crianças que gritavam hosana.",
+   "origem": "projeto antigo"
+  },
+  {
+   "id": "n03",
+   "v": 6,
+   "texto": "O hebraico diz pouco menor que Elohim, que tanto pode ser Deus como os seres celestes; a versão grega decidiu por anjos, e é nessa forma que a Epístola aos Hebreus aplica o verso a Cristo.",
+   "origem": "projeto antigo"
+  },
+  {
+   "id": "n04",
+   "v": 10,
+   "texto": "O salmo fecha repetindo o verso com que abriu — o único do saltério construído assim, como um círculo.",
+   "origem": "projeto antigo"
+  }
+ ],
+ "comentarios": {}
+}
