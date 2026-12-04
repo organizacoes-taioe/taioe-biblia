@@ -4,121 +4,24 @@
  "estado": "em preparo",
  "atualizado": "2026-12-04",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": null,
-   "de": 1
-  }
+  {"id": "1", "titulo": null, "de": 1}
  ],
  "texto": [
-  {
-   "v": 1,
-   "l": [
-    "Poema de Davi.",
-    "Guarda-me, ó Deus, porque em ti me refugio."
-   ]
-  },
-  {
-   "v": 2,
-   "l": [
-    "Digo ao Senhor: Tu és o meu Senhor;",
-    "não há para mim bem algum fora de ti."
-   ],
-   "np": 1
-  },
-  {
-   "v": 3,
-   "l": [
-    "Quanto aos santos que estão na terra,",
-    "são os nobres em quem está todo o meu agrado."
-   ]
-  },
-  {
-   "v": 4,
-   "l": [
-    "Multiplicam-se as dores dos que correm atrás de outros deuses;",
-    "não derramarei as suas libações de sangue,",
-    "nem os seus nomes passarão pelos meus lábios."
-   ]
-  },
-  {
-   "v": 5,
-   "l": [
-    "O Senhor é a parte da minha herança e do meu cálice:",
-    "tu tens nas mãos a minha sorte."
-   ],
-   "np": 1
-  },
-  {
-   "v": 6,
-   "l": [
-    "Caiu-me a corda em terra aprazível;",
-    "e é formosa a herança que me coube."
-   ]
-  },
-  {
-   "v": 7,
-   "l": [
-    "Bendigo o Senhor, que me aconselha;",
-    "até de noite o meu íntimo me instrui."
-   ]
-  },
-  {
-   "v": 8,
-   "l": [
-    "Ponho sempre o Senhor diante de mim;",
-    "estando ele à minha direita, não vacilarei."
-   ],
-   "np": 1
-  },
-  {
-   "v": 9,
-   "l": [
-    "Por isso se alegra o meu coração e exulta a minha alma;",
-    "também a minha carne repousará em segurança,"
-   ]
-  },
-  {
-   "v": 10,
-   "l": [
-    "porque não abandonarás a minha alma na morada dos mortos,",
-    "nem deixarás que o teu fiel veja a corrupção."
-   ]
-  },
-  {
-   "v": 11,
-   "l": [
-    "Hás de ensinar-me o caminho da vida:",
-    "alegria plena na tua presença,",
-    "delícias eternas à tua direita."
-   ]
-  }
+  {"v": 1, "l": ["Poema de Davi.", "Guarda-me, ó Deus, porque em ti me refugio."]},
+  {"v": 2, "l": ["Digo ao Senhor: Tu és o meu Senhor;", "não há para mim bem algum fora de ti."], "np": 1},
+  {"v": 3, "l": ["Quanto aos santos que estão na terra,", "são os nobres em quem está todo o meu agrado."]},
+  {"v": 4, "l": ["Multiplicam-se as dores dos que correm atrás de outros deuses;", "não derramarei as suas libações de sangue,", "nem os seus nomes passarão pelos meus lábios."]},
+  {"v": 5, "l": ["O Senhor é a parte da minha herança e do meu cálice:", "tu tens nas mãos a minha sorte."], "np": 1},
+  {"v": 6, "l": ["Caiu-me a corda em terra aprazível;", "e é formosa a herança que me coube."]},
+  {"v": 7, "l": ["Bendigo o Senhor, que me aconselha;", "até de noite o meu íntimo me instrui."]},
+  {"v": 8, "l": ["Ponho sempre o Senhor diante de mim;", "estando ele à minha direita, não vacilarei."], "np": 1},
+  {"v": 9, "l": ["Por isso se alegra o meu coração e exulta a minha glória;", "também a minha carne repousará em segurança,"]},
+  {"v": 10, "l": ["porque não abandonarás a minha alma na morada dos mortos,", "nem deixarás que o teu fiel veja a corrupção."]},
+  {"v": 11, "l": ["Hás de ensinar-me o caminho da vida:", "alegria plena na tua presença,", "delícias eternas à tua direita."]}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "Poema traduz miktam, termo obscuro que encabeça seis salmos; já se entendeu inscrição, e também canto em voz baixa.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 5,
-   "texto": "Palavras ditas dos levitas, que não receberam terra porque o Senhor era a sua herança, como se lê em Números 18; aqui qualquer fiel as toma por suas.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 6,
-   "texto": "A corda é a de medir, com que se repartiam os lotes; fala-se da partilha da terra como quem fala do que recebeu da vida.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n04",
-   "v": 10,
-   "texto": "Verso que São Pedro cita em Pentecostes e São Paulo em Antioquia, ambos para dizer que em Davi não se cumpriu, pois o seu sepulcro ali estava, mas em Cristo sim.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 6, "apos": "corda", "texto": "A corda de medir, com que se repartiam os lotes de terra.", "origem": "revista do projeto antigo: só o costume"},
+  {"id": "n02", "v": 10, "texto": "São Pedro, no dia de Pentecostes, e São Paulo leem este versículo como profecia da ressurreição de Cristo, porque Davi morreu e foi sepultado (Atos 2,25-31; 13,35-37).", "origem": "revista do projeto antigo: a leitura apostólica, como o ruah do Sl 33,6"}
  ],
  "comentarios": {}
 }

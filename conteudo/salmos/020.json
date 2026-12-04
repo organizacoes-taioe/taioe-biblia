@@ -4,98 +4,22 @@
  "estado": "em preparo",
  "atualizado": "2026-12-04",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": null,
-   "de": 1
-  }
+  {"id": "1", "titulo": null, "de": 1}
  ],
  "texto": [
-  {
-   "v": 1,
-   "t": "Ao mestre do coro. Salmo de Davi."
-  },
-  {
-   "v": 2,
-   "l": [
-    "O Senhor te ouça no dia da angústia;",
-    "o nome do Deus de Jacó te proteja."
-   ],
-   "np": 1
-  },
-  {
-   "v": 3,
-   "l": [
-    "Do seu santuário te envie auxílio",
-    "e de Sião te sustente."
-   ]
-  },
-  {
-   "v": 4,
-   "l": [
-    "Lembre-se de todas as tuas oblações",
-    "e aceite o teu holocausto."
-   ]
-  },
-  {
-   "v": 5,
-   "l": [
-    "Conceda-te o que o teu coração deseja",
-    "e cumpra todos os teus desígnios."
-   ]
-  },
-  {
-   "v": 6,
-   "l": [
-    "Exultaremos pela tua vitória",
-    "e no nome do nosso Deus levantaremos os estandartes.",
-    "Cumpra o Senhor todos os teus pedidos."
-   ]
-  },
-  {
-   "v": 7,
-   "l": [
-    "Agora sei que o Senhor dá a vitória ao seu ungido;",
-    "ele lhe responde do seu santo céu,",
-    "com o poder salvador da sua direita."
-   ],
-   "np": 1
-  },
-  {
-   "v": 8,
-   "l": [
-    "Uns confiam nos carros, outros nos cavalos;",
-    "nós, porém, invocamos o nome do Senhor, nosso Deus."
-   ]
-  },
-  {
-   "v": 9,
-   "l": [
-    "Eles vacilaram e caíram;",
-    "nós nos levantamos e ficamos de pé."
-   ]
-  },
-  {
-   "v": 10,
-   "l": [
-    "Senhor, dá a vitória ao rei;",
-    "responde-nos no dia em que te invocamos."
-   ]
-  }
+  {"v": 1, "t": "Ao mestre do coro. Salmo de Davi."},
+  {"v": 2, "l": ["O Senhor te ouça no dia da angústia;", "o nome do Deus de Jacó te proteja."], "np": 1},
+  {"v": 3, "l": ["Do seu santuário te envie auxílio", "e de Sião te sustente."]},
+  {"v": 4, "l": ["Lembre-se de todas as tuas oblações", "e aceite o teu holocausto."]},
+  {"v": 5, "l": ["Conceda-te o que o teu coração deseja", "e cumpra todos os teus desígnios."]},
+  {"v": 6, "l": ["Exultaremos pela tua vitória", "e no nome do nosso Deus levantaremos os estandartes.", "Cumpra o Senhor todos os teus pedidos."]},
+  {"v": 7, "l": ["Agora sei que o Senhor dá a vitória ao seu ungido;", "ele lhe responde do seu santo céu,", "com o poder salvador da sua direita."], "np": 1},
+  {"v": 8, "l": ["Uns confiam nos carros, outros nos cavalos;", "nós, porém, invocamos o nome do Senhor, nosso Deus."]},
+  {"v": 9, "l": ["Eles vacilaram e caíram;", "nós nos levantamos e ficamos de pé."]},
+  {"v": 10, "l": ["Senhor, dá a vitória!", "Que o rei nos responda no dia em que clamarmos."]}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "Oração da assembleia pelo rei, antes de sair para a guerra; o versículo 7 parece dito por um só, talvez o sacerdote que anuncia a resposta.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 8,
-   "texto": "Carros e cavalos eram a arma dos impérios, que Israel não tinha; a frase faz da pobreza um argumento de fé.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 2, "texto": "Oração do povo pelo rei, antes de ele partir para a batalha.", "origem": "revista do projeto antigo: só o contexto"}
  ],
  "comentarios": {}
 }

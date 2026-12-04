@@ -4,149 +4,25 @@
  "estado": "em preparo",
  "atualizado": "2026-12-04",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": null,
-   "de": 1
-  }
+  {"id": "1", "titulo": null, "de": 1}
  ],
  "texto": [
-  {
-   "v": 1,
-   "l": [
-    "Oração de Davi.",
-    "Ouve, Senhor, a justa causa; atende ao meu clamor;",
-    "dá ouvidos à minha oração, que não vem de lábios enganosos."
-   ]
-  },
-  {
-   "v": 2,
-   "l": [
-    "Venha de ti a minha sentença;",
-    "vejam os teus olhos o que é reto."
-   ]
-  },
-  {
-   "v": 3,
-   "l": [
-    "Provaste o meu coração, visitaste-me de noite,",
-    "examinaste-me pelo fogo e não achaste em mim iniquidade;",
-    "a minha boca não transgrediu."
-   ],
-   "np": 1
-  },
-  {
-   "v": 4,
-   "l": [
-    "Quanto às obras dos homens,",
-    "pela palavra dos teus lábios",
-    "guardei-me dos caminhos do violento."
-   ]
-  },
-  {
-   "v": 5,
-   "l": [
-    "Os meus passos firmaram-se nas tuas veredas,",
-    "e os meus pés não vacilaram."
-   ]
-  },
-  {
-   "v": 6,
-   "l": [
-    "Eu te invoco, ó Deus, porque me respondes;",
-    "inclina para mim o teu ouvido, escuta as minhas palavras."
-   ],
-   "np": 1
-  },
-  {
-   "v": 7,
-   "l": [
-    "Mostra as maravilhas da tua misericórdia,",
-    "tu que salvas com a tua direita",
-    "os que se refugiam dos que se levantam contra eles."
-   ]
-  },
-  {
-   "v": 8,
-   "l": [
-    "Guarda-me como a pupila dos olhos;",
-    "esconde-me à sombra das tuas asas,"
-   ]
-  },
-  {
-   "v": 9,
-   "l": [
-    "dos ímpios que me oprimem,",
-    "dos inimigos mortais que me cercam."
-   ]
-  },
-  {
-   "v": 10,
-   "l": [
-    "Fecharam-se no seu sebo;",
-    "com a boca falam arrogância."
-   ],
-   "np": 1
-  },
-  {
-   "v": 11,
-   "l": [
-    "Agora cercam os meus passos;",
-    "fixam os olhos para me lançar por terra."
-   ]
-  },
-  {
-   "v": 12,
-   "l": [
-    "São como leão ávido de despedaçar,",
-    "como leãozinho emboscado nos esconderijos."
-   ]
-  },
-  {
-   "v": 13,
-   "l": [
-    "Levanta-te, Senhor, enfrenta-o e derruba-o;",
-    "livra a minha alma do ímpio com a tua espada,"
-   ],
-   "np": 1
-  },
-  {
-   "v": 14,
-   "l": [
-    "dos homens, com a tua mão, Senhor,",
-    "dos homens deste mundo, cuja parte está nesta vida.",
-    "Enches o seu ventre dos teus bens;",
-    "fartam-se os filhos",
-    "e deixam o que sobra aos seus pequeninos."
-   ]
-  },
-  {
-   "v": 15,
-   "l": [
-    "Eu, porém, na justiça contemplarei a tua face;",
-    "ao despertar, hei de saciar-me da tua imagem."
-   ]
-  }
+  {"v": 1, "l": ["Oração de Davi.", "Ouve, Senhor, a justa causa; atende ao meu clamor;", "dá ouvidos à minha oração, que não vem de lábios enganosos."]},
+  {"v": 2, "l": ["Venha de ti a minha sentença;", "vejam os teus olhos o que é reto."]},
+  {"v": 3, "l": ["Provaste o meu coração, visitaste-me de noite,", "examinaste-me pelo fogo e não achaste em mim iniquidade;", "a minha boca não transgrediu."], "np": 1},
+  {"v": 4, "l": ["Quanto às obras dos homens,", "pela palavra dos teus lábios", "guardei-me dos caminhos do violento."]},
+  {"v": 5, "l": ["Os meus passos firmaram-se nas tuas veredas,", "e os meus pés não vacilaram."]},
+  {"v": 6, "l": ["Eu te invoco, ó Deus, porque me respondes;", "inclina para mim o teu ouvido, escuta as minhas palavras."], "np": 1},
+  {"v": 7, "l": ["Mostra as maravilhas da tua misericórdia,", "tu que salvas com a tua direita", "os que se refugiam dos que se levantam contra eles."]},
+  {"v": 8, "l": ["Guarda-me como a pupila dos olhos;", "esconde-me à sombra das tuas asas,"]},
+  {"v": 9, "l": ["dos ímpios que me oprimem,", "dos inimigos mortais que me cercam."]},
+  {"v": 10, "l": ["Fecharam-se no seu sebo;", "com a boca falam arrogância."], "np": 1},
+  {"v": 11, "l": ["Agora cercam os meus passos;", "fixam os olhos para me lançar por terra."]},
+  {"v": 12, "l": ["São como leão ávido de despedaçar,", "como leãozinho emboscado nos esconderijos."]},
+  {"v": 13, "l": ["Levanta-te, Senhor, enfrenta-o e derruba-o;", "livra-me do ímpio com a tua espada,"], "np": 1},
+  {"v": 14, "l": ["dos homens, com a tua mão, Senhor,", "dos homens deste mundo, cuja parte está nesta vida.", "Enches o seu ventre dos teus bens;", "fartam-se os filhos", "e deixam o que sobra aos seus pequeninos."]},
+  {"v": 15, "l": ["Eu, porém, na justiça contemplarei a tua face;", "ao despertar, hei de saciar-me da tua imagem."]}
  ],
- "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "Um dos cinco salmos que se intitulam simplesmente oração. O orante apresenta-se como acusado que pede sentença, e o poema tem a forma de um processo.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 8,
-   "texto": "Pupila diz à letra a filhinha do olho, pela figura que ali se vê refletida; a sombra das asas é a da ave que cobre a ninhada.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 15,
-   "texto": "Ao despertar: uns entendem a manhã depois da noite passada no santuário; outros, um despertar para além da morte. O verso fica aberto às duas leituras.",
-   "origem": "projeto antigo"
-  }
- ],
+ "notas": [],
  "comentarios": {}
 }

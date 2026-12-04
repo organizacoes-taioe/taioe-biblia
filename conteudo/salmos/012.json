@@ -4,91 +4,19 @@
  "estado": "em preparo",
  "atualizado": "2026-12-04",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": null,
-   "de": 1
-  }
+  {"id": "1", "titulo": null, "de": 1}
  ],
  "texto": [
-  {
-   "v": 1,
-   "t": "Ao mestre do coro. Sobre a oitava. Salmo de Davi."
-  },
-  {
-   "v": 2,
-   "l": [
-    "Salva, Senhor, porque já não há fiéis;",
-    "a lealdade desapareceu entre os filhos dos homens."
-   ],
-   "np": 1
-  },
-  {
-   "v": 3,
-   "l": [
-    "Falam mentira uns aos outros;",
-    "falam com lábios lisonjeiros e coração dobrado."
-   ]
-  },
-  {
-   "v": 4,
-   "l": [
-    "Destrua o Senhor todos os lábios lisonjeiros",
-    "e a língua que fala com arrogância,"
-   ]
-  },
-  {
-   "v": 5,
-   "l": [
-    "os que dizem: Pela nossa língua seremos fortes;",
-    "os nossos lábios são nossos: quem é senhor sobre nós?"
-   ]
-  },
-  {
-   "v": 6,
-   "l": [
-    "Pela opressão dos pobres e pelo gemido dos necessitados,",
-    "agora me levantarei, diz o Senhor;",
-    "porei a salvo o que por ela suspira."
-   ],
-   "np": 1
-  },
-  {
-   "v": 7,
-   "l": [
-    "As palavras do Senhor são palavras puras,",
-    "prata refinada no crisol,",
-    "sete vezes purificada."
-   ]
-  },
-  {
-   "v": 8,
-   "l": [
-    "Tu, Senhor, nos guardarás;",
-    "nos protegerás desta geração para sempre,"
-   ]
-  },
-  {
-   "v": 9,
-   "l": [
-    "enquanto os ímpios rondam ao redor",
-    "e a baixeza se exalta entre os filhos dos homens."
-   ]
-  }
+  {"v": 1, "t": "Ao mestre do coro. Sobre a oitava. Salmo de Davi."},
+  {"v": 2, "l": ["Salva, Senhor, porque já não há fiéis;", "a lealdade desapareceu entre os filhos dos homens."], "np": 1},
+  {"v": 3, "l": ["Falam mentira uns aos outros;", "falam com lábios lisonjeiros e coração dobrado."]},
+  {"v": 4, "l": ["Destrua o Senhor todos os lábios lisonjeiros", "e a língua que fala com arrogância,"]},
+  {"v": 5, "l": ["os que dizem: Pela nossa língua seremos fortes;", "os nossos lábios são nossos: quem é senhor sobre nós?"]},
+  {"v": 6, "l": ["Pela opressão dos pobres e pelo gemido dos necessitados,", "agora me levantarei, diz o Senhor;", "porei a salvo o que por ela suspira."], "np": 1},
+  {"v": 7, "l": ["As palavras do Senhor são palavras puras,", "prata refinada no crisol,", "sete vezes purificada."]},
+  {"v": 8, "l": ["Tu, Senhor, nos guardarás;", "nos protegerás desta geração para sempre,"]},
+  {"v": 9, "l": ["enquanto os ímpios rondam ao redor", "e a baixeza se exalta entre os filhos dos homens."]}
  ],
- "notas": [
-  {
-   "id": "n01",
-   "v": 3,
-   "texto": "Coração dobrado diz à letra coração e coração: dois por dentro, um só por fora.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 7,
-   "texto": "Contra as palavras dos homens, ditas nos versículos anteriores, põem-se as de Deus: o salmo é todo sobre a fala, e mede-a pela pureza do metal.",
-   "origem": "projeto antigo"
-  }
- ],
+ "notas": [],
  "comentarios": {}
 }

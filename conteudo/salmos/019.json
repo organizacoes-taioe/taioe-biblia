@@ -4,137 +4,39 @@
  "estado": "em preparo",
  "atualizado": "2026-12-04",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": null,
-   "de": 1
-  }
+  {"id": "1", "titulo": null, "de": 1}
  ],
  "texto": [
-  {
-   "v": 1,
-   "t": "Ao mestre do coro. Salmo de Davi."
-  },
-  {
-   "v": 2,
-   "l": [
-    "Os céus narram a glória de Deus,",
-    "e o firmamento anuncia a obra das suas mãos."
-   ],
-   "np": 1
-  },
-  {
-   "v": 3,
-   "l": [
-    "O dia ao dia transmite a mensagem,",
-    "e a noite à noite dá a conhecer o saber."
-   ]
-  },
-  {
-   "v": 4,
-   "l": [
-    "Não é discurso, não são palavras;",
-    "a sua voz não se ouve."
-   ]
-  },
-  {
-   "v": 5,
-   "l": [
-    "E por toda a terra corre o seu som,",
-    "e as suas palavras até aos confins do mundo.",
-    "Ali armou uma tenda para o sol,"
-   ]
-  },
-  {
-   "v": 6,
-   "l": [
-    "e ele sai como esposo do seu tálamo,",
-    "e exulta como um atleta a correr o seu caminho."
-   ]
-  },
-  {
-   "v": 7,
-   "l": [
-    "Sai de um extremo dos céus",
-    "e o seu curso vai até ao outro extremo;",
-    "nada se esconde ao seu calor."
-   ]
-  },
-  {
-   "v": 8,
-   "l": [
-    "A lei do Senhor é perfeita, restaura a alma;",
-    "o testemunho do Senhor é fiel, dá sabedoria aos simples."
-   ],
-   "np": 1
-  },
-  {
-   "v": 9,
-   "l": [
-    "Os preceitos do Senhor são retos, alegram o coração;",
-    "o mandamento do Senhor é puro, ilumina os olhos."
-   ]
-  },
-  {
-   "v": 10,
-   "l": [
-    "O temor do Senhor é límpido, permanece para sempre;",
-    "os juízos do Senhor são verdadeiros, todos igualmente justos."
-   ]
-  },
-  {
-   "v": 11,
-   "l": [
-    "Mais desejáveis que o ouro, que muito ouro fino;",
-    "mais doces que o mel, que o mel que escorre dos favos."
-   ]
-  },
-  {
-   "v": 12,
-   "l": [
-    "Por eles é instruído o teu servo;",
-    "em os guardar há grande recompensa."
-   ]
-  },
-  {
-   "v": 13,
-   "l": [
-    "Quem percebe os próprios erros?",
-    "Purifica-me dos que me são ocultos."
-   ],
-   "np": 1
-  },
-  {
-   "v": 14,
-   "l": [
-    "Guarda também o teu servo da soberba,",
-    "para que não me domine.",
-    "Então serei íntegro",
-    "e limpo de grande transgressão."
-   ]
-  },
-  {
-   "v": 15,
-   "l": [
-    "Sejam aceitas as palavras da minha boca",
-    "e a meditação do meu coração diante de ti,",
-    "Senhor, minha rocha e meu redentor."
-   ]
-  }
+  {"v": 1, "t": "Ao mestre do coro. Salmo de Davi."},
+  {"v": 2, "l": ["Os céus narram a glória de Deus,", "e o firmamento anuncia a obra das suas mãos."], "np": 1},
+  {"v": 3, "l": ["O dia ao dia transmite a mensagem,", "e a noite à noite dá a conhecer o saber."]},
+  {"v": 4, "l": ["Não é discurso, não são palavras;", "a sua voz não se ouve."]},
+  {"v": 5, "l": ["Por toda a terra se estende a sua linha,", "e as suas palavras até os confins do mundo.", "Neles armou uma tenda para o sol,"]},
+  {"v": 6, "l": ["e ele sai como esposo do seu tálamo,", "e exulta como um atleta a correr o seu caminho."]},
+  {"v": 7, "l": ["Sai de um extremo dos céus", "e o seu curso vai até o outro extremo;", "nada se esconde ao seu calor."]},
+  {"v": 8, "l": ["A lei do Senhor é perfeita, restaura a alma;", "o testemunho do Senhor é fiel, dá sabedoria aos simples."], "np": 1},
+  {"v": 9, "l": ["Os preceitos do Senhor são retos, alegram o coração;", "o mandamento do Senhor é puro, ilumina os olhos."]},
+  {"v": 10, "l": ["O temor do Senhor é límpido, permanece para sempre;", "os juízos do Senhor são verdadeiros, todos igualmente justos."]},
+  {"v": 11, "l": ["Mais desejáveis que o ouro, que muito ouro fino;", "mais doces que o mel, que o mel que escorre dos favos."]},
+  {"v": 12, "l": ["Por eles é instruído o teu servo;", "em os guardar há grande recompensa."]},
+  {"v": 13, "l": ["Quem percebe os próprios erros?", "Purifica-me dos que me são ocultos."], "np": 1},
+  {"v": 14, "l": ["Guarda também o teu servo da soberba,", "para que não me domine.", "Então serei íntegro", "e limpo de grande transgressão."]},
+  {"v": 15, "l": ["Sejam aceitas as palavras da minha boca", "e a meditação do meu coração diante de ti,", "Senhor, minha rocha e meu redentor."]}
  ],
- "notas": [
-  {
-   "id": "n01",
-   "v": 4,
-   "texto": "O paradoxo é deliberado: a criação fala sem som. Não há aqui um deus-sol, como nos povos vizinhos, mas uma obra que aponta para quem a fez.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 8,
-   "texto": "Muda aqui o assunto e até o nome de Deus, que passa a ser o Senhor: à luz que corre pelo céu sucede a que ilumina por dentro. Uns tiveram o salmo por dois poemas unidos; a tradição lê-o como um só, e o sol e a Lei como as duas vozes da mesma glória.",
-   "origem": "projeto antigo"
-  }
- ],
- "comentarios": {}
+ "notas": [],
+ "comentarios": {},
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "sua-linha",
+    "ref": "Sl 19,5",
+    "titulo": "«Por toda a terra se estende a sua linha» ou «corre o seu som»?",
+    "contexto": "O hebraico diz *qavam*, «a sua linha» (a corda de medir, que marca até onde vai um domínio). A Bíblia grega e a Vulgata leram «o seu som», e é nessa forma que São Paulo cita o verso em Romanos 10,18, sobre a pregação dos Apóstolos; muitas traduções de hoje corrigem o hebraico para «a sua voz».",
+    "opcoes": [
+     {"id": "a", "texto": "«Por toda a terra se estende a sua linha»", "nota": "O hebraico ao pé da letra.", "recomendada": true},
+     {"id": "b", "texto": "«Por toda a terra corre o seu som»", "nota": "Como a Bíblia grega, a Vulgata e Romanos 10,18."}
+    ]
+   }
+  ]
+ }
 }

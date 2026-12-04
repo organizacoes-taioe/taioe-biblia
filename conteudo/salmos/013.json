@@ -4,65 +4,16 @@
  "estado": "em preparo",
  "atualizado": "2026-12-04",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": null,
-   "de": 1
-  }
+  {"id": "1", "titulo": null, "de": 1}
  ],
  "texto": [
-  {
-   "v": 1,
-   "t": "Ao mestre do coro. Salmo de Davi."
-  },
-  {
-   "v": 2,
-   "l": [
-    "Até quando, Senhor? Hás de esquecer-te de mim para sempre?",
-    "Até quando esconderás de mim a tua face?"
-   ],
-   "np": 1
-  },
-  {
-   "v": 3,
-   "l": [
-    "Até quando terei cuidados na minha alma",
-    "e tristeza no meu coração todo o dia?",
-    "Até quando se exaltará o meu inimigo sobre mim?"
-   ]
-  },
-  {
-   "v": 4,
-   "l": [
-    "Olha e responde-me, Senhor, meu Deus;",
-    "ilumina os meus olhos, para que eu não adormeça na morte,"
-   ],
-   "np": 1
-  },
-  {
-   "v": 5,
-   "l": [
-    "para que o meu inimigo não diga: Prevaleci contra ele,",
-    "e não exultem os meus adversários se eu vacilar."
-   ]
-  },
-  {
-   "v": 6,
-   "l": [
-    "Eu, porém, confio na tua misericórdia;",
-    "o meu coração exultará na tua salvação.",
-    "Cantarei ao Senhor, porque me fez bem."
-   ],
-   "np": 1
-  }
+  {"v": 1, "t": "Ao mestre do coro. Salmo de Davi."},
+  {"v": 2, "l": ["Até quando, Senhor? Hás de esquecer-te de mim para sempre?", "Até quando esconderás de mim a tua face?"], "np": 1},
+  {"v": 3, "l": ["Até quando terei cuidados na minha alma", "e tristeza no meu coração todo o dia?", "Até quando se exaltará o meu inimigo sobre mim?"]},
+  {"v": 4, "l": ["Olha e responde-me, Senhor, meu Deus;", "ilumina os meus olhos, para que eu não adormeça na morte,"], "np": 1},
+  {"v": 5, "l": ["para que o meu inimigo não diga: Prevaleci contra ele,", "e não exultem os meus adversários se eu vacilar."]},
+  {"v": 6, "l": ["Eu, porém, confio na tua misericórdia;", "o meu coração exultará na tua salvação.", "Cantarei ao Senhor, porque me fez bem."], "np": 1}
  ],
- "notas": [
-  {
-   "id": "n01",
-   "v": 2,
-   "texto": "O até quando repete-se quatro vezes em dois versículos, e é o salmo mais curto de lamento do saltério: a impaciência está na própria medida do poema.",
-   "origem": "projeto antigo"
-  }
- ],
+ "notas": [],
  "comentarios": {}
 }

@@ -4,61 +4,17 @@
  "estado": "em preparo",
  "atualizado": "2026-12-04",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": null,
-   "de": 1
-  }
+  {"id": "1", "titulo": null, "de": 1}
  ],
  "texto": [
-  {
-   "v": 1,
-   "l": [
-    "Salmo de Davi.",
-    "Senhor, quem habitará na tua tenda?",
-    "Quem morará no teu monte santo?"
-   ]
-  },
-  {
-   "v": 2,
-   "l": [
-    "O que anda sem mancha e pratica a justiça,",
-    "o que diz a verdade no seu coração;"
-   ],
-   "np": 1
-  },
-  {
-   "v": 3,
-   "l": [
-    "o que não calunia com a língua,",
-    "não faz mal ao próximo",
-    "nem lança injúria contra o seu vizinho;"
-   ]
-  },
-  {
-   "v": 4,
-   "l": [
-    "o que tem por desprezível o réprobo,",
-    "mas honra os que temem o Senhor;",
-    "o que jura em seu prejuízo e não se retrata;"
-   ]
-  },
-  {
-   "v": 5,
-   "l": [
-    "o que não empresta o seu dinheiro a juros",
-    "nem aceita suborno contra o inocente.",
-    "Quem assim procede jamais será abalado."
-   ]
-  }
+  {"v": 1, "l": ["Salmo de Davi.", "Senhor, quem habitará na tua tenda?", "Quem morará no teu monte santo?"]},
+  {"v": 2, "l": ["O que anda sem mancha e pratica a justiça,", "o que diz a verdade no seu coração;"], "np": 1},
+  {"v": 3, "l": ["o que não calunia com a língua,", "não faz mal ao próximo", "nem lança injúria contra o seu vizinho;"]},
+  {"v": 4, "l": ["o que tem por desprezível o réprobo,", "mas honra os que temem o Senhor;", "o que jura em seu prejuízo e não se retrata;"]},
+  {"v": 5, "l": ["o que não empresta o seu dinheiro a juros", "nem aceita suborno contra o inocente.", "Quem assim procede jamais será abalado."]}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "Pergunta que se fazia à entrada do santuário, e a que o sacerdote respondia com a lista que se segue. Nenhum dos requisitos é ritual: são todos de conduta para com o próximo.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 1, "texto": "Pergunta que se fazia à entrada do santuário; a resposta é a lista que se segue.", "origem": "revista do projeto antigo: só o costume"}
  ],
  "comentarios": {}
 }
