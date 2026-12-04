@@ -1,0 +1,39 @@
+{
+ "livro": "salmos",
+ "cap": 74,
+ "estado": "em preparo",
+ "atualizado": "2026-12-04",
+ "trechos": [
+  {"id": "1", "titulo": null, "de": 1}
+ ],
+ "texto": [
+  {"v": 1, "l": ["Poema de Asaf.", "Por que, ó Deus, nos rejeitaste para sempre,", "e se acende a tua ira contra as ovelhas do teu pasto?"], "np": 1},
+  {"v": 2, "l": ["Lembra-te da tua assembleia, que adquiriste desde o princípio,", "da tribo que resgataste para tua herança,", "do monte Sião, onde fizeste morada."]},
+  {"v": 3, "l": ["Dirige os teus passos a estas ruínas sem fim:", "tudo devastou o inimigo no santuário."], "np": 1},
+  {"v": 4, "l": ["Rugiram os teus adversários no lugar das tuas assembleias", "e puseram como sinais os seus estandartes."]},
+  {"v": 5, "l": ["Pareciam homens que erguem o machado", "na espessura do bosque;"]},
+  {"v": 6, "l": ["e depois, a golpes de machado e martelo,", "despedaçaram todas as suas talhas."]},
+  {"v": 7, "l": ["Lançaram fogo ao teu santuário,", "profanaram por terra a morada do teu nome."]},
+  {"v": 8, "l": ["Disseram no seu coração: Vamos esmagá-los todos!", "Queimaram na terra todos os lugares de assembleia de Deus."]},
+  {"v": 9, "l": ["Já não vemos os nossos sinais, já não há profeta,", "e entre nós ninguém sabe até quando."], "np": 1},
+  {"v": 10, "l": ["Até quando, ó Deus, há de insultar o adversário?", "Blasfemará o inimigo do teu nome para sempre?"]},
+  {"v": 11, "l": ["Por que retiras a tua mão, a tua direita?", "Tira-a do teu seio e acaba com eles!"]},
+  {"v": 12, "l": ["Mas Deus é o meu rei desde o princípio,", "o que opera salvações no meio da terra."], "np": 1},
+  {"v": 13, "l": ["Tu dividiste o mar com a tua força", "e quebraste sobre as águas as cabeças dos monstros."]},
+  {"v": 14, "l": ["Tu esmagaste as cabeças do Leviatã", "e o deste por alimento às feras do deserto."]},
+  {"v": 15, "l": ["Tu abriste fontes e torrentes,", "tu secaste rios que nunca secam."]},
+  {"v": 16, "l": ["Teu é o dia e tua é a noite;", "tu firmaste o luzeiro e o sol."]},
+  {"v": 17, "l": ["Tu fixaste todos os limites da terra;", "tu formaste o verão e o inverno."]},
+  {"v": 18, "l": ["Lembra-te disto: o inimigo insultou o Senhor,", "e um povo insensato blasfemou do teu nome."], "np": 1},
+  {"v": 19, "l": ["Não entregues à fera a vida da tua rola,", "não esqueças para sempre a vida dos teus pobres."]},
+  {"v": 20, "l": ["Olha para a aliança,", "porque os recantos da terra se encheram de covis de violência."]},
+  {"v": 21, "l": ["Não volte humilhado o oprimido;", "louvem o teu nome o pobre e o necessitado."]},
+  {"v": 22, "l": ["Levanta-te, ó Deus, defende a tua causa;", "lembra-te do insulto que o insensato te faz o dia inteiro."], "np": 1},
+  {"v": 23, "l": ["Não esqueças o clamor dos teus adversários:", "sobe sem cessar o tumulto dos que se levantam contra ti."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "O salmo chora a destruição do Templo de Jerusalém, provavelmente a de 587 antes de Cristo, quando os babilônios o incendiaram.", "origem": "projeto antigo, encurtada: só o contexto histórico"},
+  {"id": "n03", "v": 14, "apos": "Leviatã", "texto": "O Leviatã é um monstro do mar das antigas narrativas do Oriente, figura das forças do caos que só Deus domina.", "origem": "revista do projeto antigo (v. 13): só o necessário"}
+ ],
+ "comentarios": {}
+}

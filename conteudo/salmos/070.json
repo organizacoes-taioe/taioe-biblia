@@ -1,0 +1,21 @@
+{
+ "livro": "salmos",
+ "cap": 70,
+ "estado": "em preparo",
+ "atualizado": "2026-12-04",
+ "trechos": [
+  {"id": "1", "titulo": null, "de": 1}
+ ],
+ "texto": [
+  {"v": 1, "t": "Ao mestre do coro. De Davi. Para a comemoração."},
+  {"v": 2, "l": ["Ó Deus, vem libertar-me;", "Senhor, apressa-te em socorrer-me."], "np": 1},
+  {"v": 3, "l": ["Fiquem envergonhados e humilhados", "os que procuram a minha vida.", "Recuem cobertos de vergonha", "os que desejam o meu mal."], "np": 1},
+  {"v": 4, "l": ["Voltem atrás, envergonhados,", "os que dizem: Muito bem, muito bem!"]},
+  {"v": 5, "l": ["Exultem e se alegrem em ti todos os que te buscam,", "e digam sempre: Grande é Deus!,", "os que amam a tua salvação."], "np": 1},
+  {"v": 6, "l": ["Eu sou pobre e necessitado:", "ó Deus, vem depressa.", "Tu és o meu auxílio e o meu libertador:", "Senhor, não tardes."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "Repete, com pequenas diferenças, o fim do Salmo 40 (vv. 14-18).", "origem": "projeto antigo, encurtada (a Liturgia das Horas e Cassiano saem: vão aos comentários)"}
+ ],
+ "comentarios": {}
+}

@@ -1,0 +1,26 @@
+{
+ "livro": "salmos",
+ "cap": 75,
+ "estado": "em preparo",
+ "atualizado": "2026-12-04",
+ "trechos": [
+  {"id": "1", "titulo": null, "de": 1}
+ ],
+ "texto": [
+  {"v": 1, "t": "Ao mestre do coro. Segundo «Não destruas». Salmo de Asaf. Cântico."},
+  {"v": 2, "l": ["Damos-te graças, ó Deus, damos-te graças:", "o teu nome está perto,", "e contam-se as tuas maravilhas."], "np": 1},
+  {"v": 3, "l": ["Quando eu marcar o tempo,", "serei eu a julgar com retidão."], "np": 1},
+  {"v": 4, "l": ["Ainda que se dissolvam a terra e todos os que nela habitam,", "fui eu que firmei as suas colunas."]},
+  {"v": 5, "l": ["Digo aos arrogantes: Não sejais arrogantes;", "e aos ímpios: Não levanteis a fronte."], "np": 1},
+  {"v": 6, "l": ["Não levanteis tão alto a vossa fronte", "nem faleis de pescoço duro."]},
+  {"v": 7, "l": ["Porque nem do oriente nem do ocidente,", "nem do deserto dos montes vem a exaltação:"], "np": 1},
+  {"v": 8, "l": ["é Deus quem julga:", "a este humilha, àquele exalta."]},
+  {"v": 9, "l": ["Há na mão do Senhor um cálice", "de vinho forte, cheio de mistura,", "e dele derrama;", "até as borras hão de sorvê-lo", "todos os ímpios da terra."], "np": 1},
+  {"v": 10, "l": ["Eu, porém, anunciarei para sempre,", "cantarei salmos ao Deus de Jacó."], "np": 1},
+  {"v": 11, "l": ["Quebrarei todo o poder dos ímpios,", "e há de erguer-se o poder dos justos."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 3, "texto": "Dos versos 3 a 6, quem fala é Deus.", "origem": "projeto antigo, encurtada"}
+ ],
+ "comentarios": {}
+}

@@ -1,0 +1,37 @@
+{
+ "livro": "salmos",
+ "cap": 72,
+ "estado": "em preparo",
+ "atualizado": "2026-12-04",
+ "trechos": [
+  {"id": "1", "titulo": null, "de": 1}
+ ],
+ "texto": [
+  {"v": 1, "l": ["De Salomão.", "Ó Deus, dá ao rei o teu juízo", "e a tua justiça ao filho do rei,"], "np": 1},
+  {"v": 2, "l": ["para que julgue o teu povo com justiça", "e os teus pobres com retidão."], "np": 1},
+  {"v": 3, "l": ["Tragam os montes a paz ao povo,", "e as colinas, a justiça."]},
+  {"v": 4, "l": ["Faça justiça aos humildes do povo,", "salve os filhos dos pobres", "e esmague o opressor."]},
+  {"v": 5, "l": ["Temam-te enquanto houver sol", "e enquanto houver lua, por todas as gerações."], "np": 1},
+  {"v": 6, "l": ["Desça como a chuva sobre a relva ceifada,", "como o aguaceiro que rega a terra."]},
+  {"v": 7, "l": ["Floresça nos seus dias o justo", "e a abundância da paz, até que não haja lua."]},
+  {"v": 8, "l": ["Domine de mar a mar", "e desde o Rio até os confins da terra."], "np": 1},
+  {"v": 9, "l": ["Diante dele se curvem os habitantes do deserto,", "e os seus inimigos lambam o pó."]},
+  {"v": 10, "l": ["Os reis de Társis e das ilhas lhe tragam presentes;", "os reis de Sabá e de Seba lhe ofereçam dádivas."]},
+  {"v": 11, "l": ["Prostrem-se diante dele todos os reis,", "e todas as nações o sirvam."]},
+  {"v": 12, "l": ["Porque ele livrará o pobre que clama", "e o humilde que não tem quem o socorra."], "np": 1},
+  {"v": 13, "l": ["Terá piedade do fraco e do indigente", "e salvará a vida dos pobres."]},
+  {"v": 14, "l": ["Da opressão e da violência resgatará a sua vida,", "e precioso será o seu sangue diante dele."]},
+  {"v": 15, "l": ["Viva, e lhe deem do ouro de Sabá;", "orem sempre por ele", "e o bendigam o dia inteiro."], "np": 1},
+  {"v": 16, "l": ["Haja abundância de trigo na terra,", "até o cimo dos montes;", "ondule como o Líbano o seu fruto,", "e floresçam os da cidade como a erva do campo."]},
+  {"v": 17, "l": ["Permaneça para sempre o seu nome;", "enquanto durar o sol, dure o seu nome.", "Nele sejam abençoadas todas as nações,", "e todas o chamem bem-aventurado."], "np": 1},
+  {"v": 18, "l": ["Bendito seja o Senhor Deus, o Deus de Israel,", "o único que faz maravilhas."], "np": 1},
+  {"v": 19, "l": ["Bendito para sempre o seu nome glorioso,", "e encha-se da sua glória toda a terra.", "Amém! Amém!"]},
+  {"v": 20, "t": "Terminam as orações de Davi, filho de Jessé.", "np": 1}
+ ],
+ "notas": [
+  {"id": "n02", "v": 8, "apos": "Rio", "texto": "O Rio é o Eufrates.", "origem": "projeto antigo, encurtada"},
+  {"id": "n03", "v": 10, "texto": "Na Missa da Epifania, este salmo responde à leitura dos magos que vêm do Oriente com presentes para o Menino.", "origem": "revista do projeto antigo: a liturgia da Missa, sem a interpretação"},
+  {"id": "n04", "v": 18, "texto": "Os versos 18 a 20 encerram o segundo dos cinco livros em que se dividem os Salmos.", "origem": "projeto antigo (n04 e n05), encurtadas"}
+ ],
+ "comentarios": {}
+}

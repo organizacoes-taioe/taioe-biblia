@@ -1,0 +1,28 @@
+{
+ "livro": "salmos",
+ "cap": 76,
+ "estado": "em preparo",
+ "atualizado": "2026-12-04",
+ "trechos": [
+  {"id": "1", "titulo": null, "de": 1}
+ ],
+ "texto": [
+  {"v": 1, "t": "Ao mestre do coro. Com instrumentos de corda. Salmo de Asaf. Cântico."},
+  {"v": 2, "l": ["Deus é conhecido em Judá,", "grande é o seu nome em Israel."], "np": 1},
+  {"v": 3, "l": ["Em Salém está a sua tenda", "e a sua morada em Sião."]},
+  {"v": 4, "l": ["Ali quebrou as flechas fulgurantes do arco,", "o escudo, a espada e a guerra."]},
+  {"v": 5, "l": ["Resplandecente és tu, magnífico,", "mais que os montes da presa."], "np": 1},
+  {"v": 6, "l": ["Foram despojados os de coração valente e dormiram o seu sono;", "e todos os guerreiros não acharam as suas mãos."]},
+  {"v": 7, "l": ["Ante a tua ameaça, ó Deus de Jacó,", "ficaram entorpecidos carros e cavalos."]},
+  {"v": 8, "l": ["Tu és temível: quem resistirá diante de ti", "quando se acende a tua ira?"], "np": 1},
+  {"v": 9, "l": ["Do céu fizeste ouvir a sentença;", "a terra temeu e calou-se,"]},
+  {"v": 10, "l": ["quando Deus se levantou para julgar,", "para salvar todos os humildes da terra."]},
+  {"v": 11, "l": ["Até a fúria do homem te há de louvar,", "e do resto das iras te cingirás."], "np": 1},
+  {"v": 12, "l": ["Fazei votos ao Senhor vosso Deus e cumpri-os;", "todos os que o rodeiam tragam presentes ao Temível,"], "np": 1},
+  {"v": 13, "l": ["ao que abate o orgulho dos príncipes,", "ao que é temível aos reis da terra."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 3, "apos": "Salém", "texto": "Salém é o nome antigo de Jerusalém.", "origem": "projeto antigo, encurtada"}
+ ],
+ "comentarios": {}
+}
