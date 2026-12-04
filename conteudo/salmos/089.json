@@ -4,436 +4,72 @@
  "estado": "em preparo",
  "atualizado": "2026-12-04",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "A fidelidade do Senhor, cantada nos céus",
-   "de": 2
-  },
-  {
-   "id": "2",
-   "titulo": "O juramento feito a Davi",
-   "de": 20
-  },
-  {
-   "id": "3",
-   "titulo": "E agora, a coroa profanada",
-   "de": 39
-  }
+  {"id": "1", "titulo": "A fidelidade do Senhor, cantada nos céus", "de": 2},
+  {"id": "2", "titulo": "O juramento feito a Davi", "de": 20},
+  {"id": "3", "titulo": "E agora, a coroa profanada", "de": 39}
  ],
  "texto": [
-  {
-   "v": 1,
-   "t": "Poema de Etã, o ezraíta."
-  },
-  {
-   "s": "A fidelidade do Senhor, cantada nos céus"
-  },
-  {
-   "v": 2,
-   "l": [
-    "Cantarei para sempre as misericórdias do Senhor;",
-    "de geração em geração a minha boca anunciará a tua fidelidade."
-   ],
-   "np": 1
-  },
-  {
-   "v": 3,
-   "l": [
-    "Porque disseste: A misericórdia está edificada para sempre;",
-    "nos céus firmaste a tua fidelidade."
-   ]
-  },
-  {
-   "v": 4,
-   "l": [
-    "Fiz uma aliança com o meu eleito,",
-    "jurei a Davi, meu servo:"
-   ],
-   "np": 1
-  },
-  {
-   "v": 5,
-   "l": [
-    "Para sempre firmarei a tua descendência",
-    "e edificarei o teu trono por todas as gerações."
-   ]
-  },
-  {
-   "v": 6,
-   "l": [
-    "Os céus louvam as tuas maravilhas, Senhor,",
-    "e a tua fidelidade na assembleia dos santos."
-   ],
-   "np": 1
-  },
-  {
-   "v": 7,
-   "l": [
-    "Porque quem, nas nuvens, se compara ao Senhor?",
-    "Quem é semelhante ao Senhor entre os filhos de Deus?"
-   ]
-  },
-  {
-   "v": 8,
-   "l": [
-    "Deus é temível no conselho dos santos,",
-    "grande e terrível sobre todos os que o rodeiam."
-   ]
-  },
-  {
-   "v": 9,
-   "l": [
-    "Senhor, Deus dos exércitos, quem é como tu?",
-    "Poderoso és, Senhor, e a tua fidelidade te cerca."
-   ]
-  },
-  {
-   "v": 10,
-   "l": [
-    "Tu dominas o orgulho do mar;",
-    "quando se levantam as suas ondas, tu as acalmas."
-   ],
-   "np": 1
-  },
-  {
-   "v": 11,
-   "l": [
-    "Tu esmagaste Raab como um cadáver;",
-    "com o teu braço poderoso dispersaste os teus inimigos."
-   ]
-  },
-  {
-   "v": 12,
-   "l": [
-    "Teus são os céus e tua é a terra;",
-    "tu fundaste o mundo e tudo o que nele há."
-   ]
-  },
-  {
-   "v": 13,
-   "l": [
-    "Tu criaste o norte e o sul;",
-    "o Tabor e o Hermon exultam no teu nome."
-   ]
-  },
-  {
-   "v": 14,
-   "l": [
-    "Teu é o braço poderoso;",
-    "forte é a tua mão, levantada a tua destra."
-   ]
-  },
-  {
-   "v": 15,
-   "l": [
-    "Justiça e direito são a base do teu trono;",
-    "misericórdia e verdade vão adiante de ti."
-   ],
-   "np": 1
-  },
-  {
-   "v": 16,
-   "l": [
-    "Feliz o povo que sabe aclamar-te:",
-    "andará, Senhor, à luz do teu rosto."
-   ]
-  },
-  {
-   "v": 17,
-   "l": [
-    "No teu nome exultará o dia inteiro",
-    "e se elevará na tua justiça,"
-   ]
-  },
-  {
-   "v": 18,
-   "l": [
-    "porque tu és o esplendor da sua força,",
-    "e pelo teu favor se levanta o nosso poder."
-   ]
-  },
-  {
-   "v": 19,
-   "l": [
-    "Porque o Senhor é o nosso escudo,",
-    "e o Santo de Israel, o nosso rei."
-   ]
-  },
-  {
-   "s": "O juramento feito a Davi"
-  },
-  {
-   "v": 20,
-   "l": [
-    "Outrora falaste em visão aos teus fiéis e disseste:",
-    "Pus a coroa sobre um valente,",
-    "exaltei um eleito do meio do povo."
-   ],
-   "np": 1
-  },
-  {
-   "v": 21,
-   "l": [
-    "Encontrei Davi, meu servo,",
-    "e o ungi com o meu óleo santo."
-   ]
-  },
-  {
-   "v": 22,
-   "l": [
-    "A minha mão estará sempre com ele,",
-    "e o meu braço há de fortalecê-lo."
-   ]
-  },
-  {
-   "v": 23,
-   "l": [
-    "Não o surpreenderá o inimigo,",
-    "nem o oprimirá o filho da iniquidade."
-   ],
-   "np": 1
-  },
-  {
-   "v": 24,
-   "l": [
-    "Esmagarei diante dele os seus adversários",
-    "e ferirei os que o odeiam."
-   ]
-  },
-  {
-   "v": 25,
-   "l": [
-    "A minha fidelidade e a minha misericórdia estarão com ele,",
-    "e no meu nome se levantará o seu poder."
-   ]
-  },
-  {
-   "v": 26,
-   "l": [
-    "Porei a sua mão sobre o mar",
-    "e a sua destra sobre os rios."
-   ]
-  },
-  {
-   "v": 27,
-   "l": [
-    "Ele me invocará: Tu és meu pai,",
-    "meu Deus e a rocha da minha salvação."
-   ],
-   "np": 1
-  },
-  {
-   "v": 28,
-   "l": [
-    "E eu farei dele o primogênito,",
-    "o mais alto entre os reis da terra."
-   ]
-  },
-  {
-   "v": 29,
-   "l": [
-    "Para sempre lhe guardarei a minha misericórdia,",
-    "e a minha aliança com ele será firme."
-   ]
-  },
-  {
-   "v": 30,
-   "l": [
-    "Farei durar para sempre a sua descendência",
-    "e o seu trono, como os dias do céu."
-   ]
-  },
-  {
-   "v": 31,
-   "l": [
-    "Se os seus filhos abandonarem a minha lei",
-    "e não andarem segundo os meus juízos,"
-   ],
-   "np": 1
-  },
-  {
-   "v": 32,
-   "l": [
-    "se profanarem os meus preceitos",
-    "e não guardarem os meus mandamentos,"
-   ]
-  },
-  {
-   "v": 33,
-   "l": [
-    "castigarei com vara as suas transgressões",
-    "e com açoites as suas culpas."
-   ]
-  },
-  {
-   "v": 34,
-   "l": [
-    "Mas não lhe retirarei a minha misericórdia",
-    "nem trairei a minha fidelidade."
-   ]
-  },
-  {
-   "v": 35,
-   "l": [
-    "Não profanarei a minha aliança",
-    "nem mudarei o que saiu dos meus lábios."
-   ],
-   "np": 1
-  },
-  {
-   "v": 36,
-   "l": [
-    "Uma vez jurei pela minha santidade:",
-    "não mentirei a Davi."
-   ]
-  },
-  {
-   "v": 37,
-   "l": [
-    "A sua descendência durará para sempre,",
-    "e o seu trono, como o sol diante de mim;"
-   ]
-  },
-  {
-   "v": 38,
-   "l": [
-    "como a lua, firme para sempre,",
-    "testemunha fiel no céu."
-   ]
-  },
-  {
-   "s": "E agora, a coroa profanada"
-  },
-  {
-   "v": 39,
-   "l": [
-    "Tu, porém, rejeitaste e desprezaste,",
-    "indignaste-te contra o teu ungido."
-   ],
-   "np": 1
-  },
-  {
-   "v": 40,
-   "l": [
-    "Repudiaste a aliança com o teu servo,",
-    "profanaste por terra a sua coroa."
-   ]
-  },
-  {
-   "v": 41,
-   "l": [
-    "Derrubaste todos os seus muros,",
-    "reduziste a ruínas as suas fortalezas."
-   ]
-  },
-  {
-   "v": 42,
-   "l": [
-    "Saquearam-no todos os que passavam pelo caminho;",
-    "tornou-se motivo de escárnio para os seus vizinhos."
-   ]
-  },
-  {
-   "v": 43,
-   "l": [
-    "Exaltaste a destra dos seus adversários,",
-    "alegraste todos os seus inimigos."
-   ],
-   "np": 1
-  },
-  {
-   "v": 44,
-   "l": [
-    "Embotaste o fio da sua espada",
-    "e não o sustentaste no combate."
-   ]
-  },
-  {
-   "v": 45,
-   "l": [
-    "Fizeste cessar o seu esplendor",
-    "e derrubaste por terra o seu trono."
-   ]
-  },
-  {
-   "v": 46,
-   "l": [
-    "Abreviaste os dias da sua juventude",
-    "e o cobriste de vergonha."
-   ]
-  },
-  {
-   "v": 47,
-   "l": [
-    "Até quando, Senhor? Vais esconder-te para sempre?",
-    "Arderá como fogo a tua ira?"
-   ],
-   "np": 1
-  },
-  {
-   "v": 48,
-   "l": [
-    "Lembra-te de como é breve a minha vida,",
-    "de quão frágeis criaste todos os filhos dos homens."
-   ]
-  },
-  {
-   "v": 49,
-   "l": [
-    "Quem é o homem que viverá e não verá a morte,",
-    "que livrará a sua alma do poder do abismo?"
-   ]
-  },
-  {
-   "v": 50,
-   "l": [
-    "Onde estão, Senhor, as tuas antigas misericórdias,",
-    "que juraste a Davi pela tua fidelidade?"
-   ],
-   "np": 1
-  },
-  {
-   "v": 51,
-   "l": [
-    "Lembra-te, Senhor, do escárnio dos teus servos:",
-    "trago no meu seio os insultos de muitos povos,"
-   ]
-  },
-  {
-   "v": 52,
-   "l": [
-    "com que insultaram os teus inimigos, Senhor,",
-    "com que insultaram os passos do teu ungido."
-   ]
-  },
-  {
-   "v": 53,
-   "l": [
-    "Bendito seja o Senhor para sempre.",
-    "Amém! Amém!"
-   ],
-   "np": 1
-  }
+  {"v": 1, "t": "Poema de Etã, o ezraíta."},
+  {"s": "A fidelidade do Senhor, cantada nos céus"},
+  {"v": 2, "l": ["Cantarei para sempre as misericórdias do Senhor;", "de geração em geração a minha boca anunciará a tua fidelidade."], "np": 1},
+  {"v": 3, "l": ["Porque eu disse: A misericórdia está edificada para sempre;", "nos céus firmaste a tua fidelidade."]},
+  {"v": 4, "l": ["Fiz uma aliança com o meu eleito,", "jurei a Davi, meu servo:"], "np": 1},
+  {"v": 5, "l": ["Para sempre firmarei a tua descendência", "e edificarei o teu trono por todas as gerações."]},
+  {"v": 6, "l": ["Os céus louvam as tuas maravilhas, Senhor,", "e a tua fidelidade na assembleia dos santos."], "np": 1},
+  {"v": 7, "l": ["Quem, nas nuvens, se compara ao Senhor?", "Quem é semelhante ao Senhor entre os filhos de Deus?"]},
+  {"v": 8, "l": ["Deus é temível no conselho dos santos,", "grande e terrível sobre todos os que o rodeiam."]},
+  {"v": 9, "l": ["Senhor, Deus dos exércitos, quem é como tu?", "Poderoso és, Senhor, e a tua fidelidade te cerca."]},
+  {"v": 10, "l": ["Tu dominas o orgulho do mar;", "quando se levantam as suas ondas, tu as acalmas."], "np": 1},
+  {"v": 11, "l": ["Tu esmagaste Raab como um cadáver;", "com o teu braço poderoso dispersaste os teus inimigos."]},
+  {"v": 12, "l": ["Teus são os céus e tua é a terra;", "tu fundaste o mundo e tudo o que nele há."]},
+  {"v": 13, "l": ["Tu criaste o norte e o sul;", "o Tabor e o Hermon exultam no teu nome."]},
+  {"v": 14, "l": ["Teu é o braço poderoso;", "forte é a tua mão, levantada a tua destra."]},
+  {"v": 15, "l": ["Justiça e direito são a base do teu trono;", "misericórdia e verdade vão adiante de ti."], "np": 1},
+  {"v": 16, "l": ["Feliz o povo que sabe aclamar-te:", "andará, Senhor, à luz do teu rosto."]},
+  {"v": 17, "l": ["No teu nome exultará o dia inteiro", "e se elevará na tua justiça,"]},
+  {"v": 18, "l": ["porque tu és o esplendor da sua força,", "e pelo teu favor se levanta o nosso poder."]},
+  {"v": 19, "l": ["Porque do Senhor é o nosso escudo,", "e do Santo de Israel, o nosso rei."]},
+  {"s": "O juramento feito a Davi"},
+  {"v": 20, "l": ["Outrora falaste em visão aos teus fiéis e disseste:", "Prestei auxílio a um valente,", "exaltei um eleito do meio do povo."], "np": 1},
+  {"v": 21, "l": ["Encontrei Davi, meu servo,", "e o ungi com o meu óleo santo."]},
+  {"v": 22, "l": ["A minha mão estará sempre com ele,", "e o meu braço há de fortalecê-lo."]},
+  {"v": 23, "l": ["Não o surpreenderá o inimigo,", "nem o oprimirá o filho da iniquidade."], "np": 1},
+  {"v": 24, "l": ["Esmagarei diante dele os seus adversários", "e ferirei os que o odeiam."]},
+  {"v": 25, "l": ["A minha fidelidade e a minha misericórdia estarão com ele,", "e no meu nome se levantará o seu poder."]},
+  {"v": 26, "l": ["Porei a sua mão sobre o mar", "e a sua destra sobre os rios."]},
+  {"v": 27, "l": ["Ele me invocará: Tu és meu pai,", "meu Deus e a rocha da minha salvação."], "np": 1},
+  {"v": 28, "l": ["E eu farei dele o primogênito,", "o mais alto entre os reis da terra."]},
+  {"v": 29, "l": ["Para sempre lhe guardarei a minha misericórdia,", "e a minha aliança com ele será firme."]},
+  {"v": 30, "l": ["Farei durar para sempre a sua descendência", "e o seu trono, como os dias do céu."]},
+  {"v": 31, "l": ["Se os seus filhos abandonarem a minha lei", "e não andarem segundo os meus juízos,"], "np": 1},
+  {"v": 32, "l": ["se profanarem os meus preceitos", "e não guardarem os meus mandamentos,"]},
+  {"v": 33, "l": ["castigarei com vara as suas transgressões", "e com açoites as suas culpas."]},
+  {"v": 34, "l": ["Mas não lhe retirarei a minha misericórdia", "nem trairei a minha fidelidade."]},
+  {"v": 35, "l": ["Não profanarei a minha aliança", "nem mudarei o que saiu dos meus lábios."], "np": 1},
+  {"v": 36, "l": ["Uma vez jurei pela minha santidade:", "não mentirei a Davi."]},
+  {"v": 37, "l": ["A sua descendência durará para sempre,", "e o seu trono, como o sol diante de mim;"]},
+  {"v": 38, "l": ["como a lua, firme para sempre,", "testemunha fiel no céu."]},
+  {"s": "E agora, a coroa profanada"},
+  {"v": 39, "l": ["Tu, porém, rejeitaste e desprezaste,", "indignaste-te contra o teu ungido."], "np": 1},
+  {"v": 40, "l": ["Repudiaste a aliança com o teu servo,", "profanaste por terra a sua coroa."]},
+  {"v": 41, "l": ["Derrubaste todos os seus muros,", "reduziste a ruínas as suas fortalezas."]},
+  {"v": 42, "l": ["Saquearam-no todos os que passavam pelo caminho;", "tornou-se motivo de escárnio para os seus vizinhos."]},
+  {"v": 43, "l": ["Exaltaste a destra dos seus adversários,", "alegraste todos os seus inimigos."], "np": 1},
+  {"v": 44, "l": ["Embotaste o fio da sua espada", "e não o sustentaste no combate."]},
+  {"v": 45, "l": ["Fizeste cessar o seu esplendor", "e derrubaste por terra o seu trono."]},
+  {"v": 46, "l": ["Abreviaste os dias da sua juventude", "e o cobriste de vergonha."]},
+  {"v": 47, "l": ["Até quando, Senhor? Vais esconder-te para sempre?", "Arderá como fogo a tua ira?"], "np": 1},
+  {"v": 48, "l": ["Lembra-te de como é breve a minha vida,", "de quão frágeis criaste todos os filhos dos homens."]},
+  {"v": 49, "l": ["Quem é o homem que viverá e não verá a morte,", "que livrará a sua alma do poder da morada dos mortos?"]},
+  {"v": 50, "l": ["Onde estão, Senhor, as tuas antigas misericórdias,", "que juraste a Davi pela tua fidelidade?"], "np": 1},
+  {"v": 51, "l": ["Lembra-te, Senhor, do escárnio dos teus servos:", "trago no meu seio os insultos de muitos povos,"]},
+  {"v": 52, "l": ["com que insultaram os teus inimigos, Senhor,", "com que insultaram os passos do teu ungido."]},
+  {"v": 53, "l": ["Bendito seja o Senhor para sempre.", "Amém! Amém!"], "np": 1}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "Com 53 versículos, é dos salmos muito grandes, e divide-se aqui em trechos com subtítulo. Tem uma estrutura que nenhum outro repete: louva a fidelidade de Deus, recita o juramento feito a Davi e, no verso 39, vira-se de súbito contra aquilo que acabou de cantar. O contraste é o argumento.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 34,
-   "texto": "O juramento prevê o pecado e não o faz condição: promete castigo, mas não retirada. É contra esta cláusula que o resto do salmo vai bater.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 53,
-   "texto": "Não pertence ao salmo: é a doxologia que encerra o terceiro livro do saltério. Cai aqui com particular estranheza, logo depois da queixa mais amarga sobre a aliança rompida, e o contraste ficou assim na Escritura.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 11, "apos": "Raab", "texto": "Raab é um monstro do mar na poesia antiga, imagem das forças do caos que Deus domina.", "origem": "nova: o leitor não sabe quem é Raab aqui"},
+  {"id": "n02", "v": 13, "apos": "Hermon", "texto": "O Tabor e o Hermon são dois montes do norte da terra de Israel.", "origem": "nova: lugares"},
+  {"id": "n03", "v": 53, "texto": "Este versículo não é do salmo: é o louvor que fecha o terceiro dos cinco livros em que se divide o saltério (Salmos 73 a 89).", "origem": "revista do projeto antigo, como Sl 41,14"}
  ],
  "comentarios": {}
 }

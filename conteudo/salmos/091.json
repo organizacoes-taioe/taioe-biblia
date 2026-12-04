@@ -4,148 +4,29 @@
  "estado": "em preparo",
  "atualizado": "2026-12-04",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": null,
-   "de": 1
-  }
+  {"id": "1", "titulo": null, "de": 1}
  ],
  "texto": [
-  {
-   "v": 1,
-   "l": [
-    "Quem habita no abrigo do Altíssimo",
-    "e mora à sombra do Onipotente"
-   ],
-   "np": 1
-  },
-  {
-   "v": 2,
-   "l": [
-    "diz ao Senhor: Meu refúgio e minha fortaleza,",
-    "meu Deus, em quem confio."
-   ]
-  },
-  {
-   "v": 3,
-   "l": [
-    "Porque ele te livrará do laço do caçador",
-    "e da peste destruidora."
-   ],
-   "np": 1
-  },
-  {
-   "v": 4,
-   "l": [
-    "Com as suas penas te cobrirá,",
-    "e sob as suas asas terás refúgio;",
-    "escudo e couraça é a sua verdade."
-   ]
-  },
-  {
-   "v": 5,
-   "l": [
-    "Não temerás o terror da noite,",
-    "nem a flecha que voa de dia,"
-   ],
-   "np": 1
-  },
-  {
-   "v": 6,
-   "l": [
-    "nem a peste que caminha nas trevas,",
-    "nem o flagelo que devasta ao meio-dia."
-   ]
-  },
-  {
-   "v": 7,
-   "l": [
-    "Cairão mil ao teu lado",
-    "e dez mil à tua direita,",
-    "mas a ti não há de chegar."
-   ]
-  },
-  {
-   "v": 8,
-   "l": [
-    "Somente com os teus olhos olharás",
-    "e verás a paga dos ímpios."
-   ]
-  },
-  {
-   "v": 9,
-   "l": [
-    "Porque tu, Senhor, és o meu refúgio;",
-    "puseste no Altíssimo a tua morada."
-   ],
-   "np": 1
-  },
-  {
-   "v": 10,
-   "l": [
-    "Não te sobrevirá desgraça,",
-    "nem praga chegará à tua tenda,"
-   ]
-  },
-  {
-   "v": 11,
-   "l": [
-    "porque aos seus anjos mandará a teu respeito",
-    "que te guardem em todos os teus caminhos."
-   ],
-   "np": 1
-  },
-  {
-   "v": 12,
-   "l": [
-    "Nas mãos te levarão,",
-    "para que o teu pé não tropece na pedra."
-   ]
-  },
-  {
-   "v": 13,
-   "l": [
-    "Sobre o leão e a víbora caminharás,",
-    "calcarás o leãozinho e o dragão."
-   ]
-  },
-  {
-   "v": 14,
-   "l": [
-    "Porque a mim se apegou, eu o livrarei;",
-    "eu o protegerei, porque conheceu o meu nome."
-   ],
-   "np": 1
-  },
-  {
-   "v": 15,
-   "l": [
-    "Clamará por mim, e eu o ouvirei;",
-    "com ele estarei na angústia,",
-    "eu o livrarei e o glorificarei."
-   ]
-  },
-  {
-   "v": 16,
-   "l": [
-    "Com longos dias o saciarei",
-    "e lhe mostrarei a minha salvação."
-   ]
-  }
+  {"v": 1, "l": ["Quem habita no abrigo do Altíssimo", "repousa à sombra do Onipotente."], "np": 1},
+  {"v": 2, "l": ["Digo ao Senhor: Meu refúgio e minha fortaleza,", "meu Deus, em quem confio."], "np": 1},
+  {"v": 3, "l": ["Porque ele te livrará do laço do caçador", "e da peste destruidora."], "np": 1},
+  {"v": 4, "l": ["Com as suas penas te cobrirá,", "e sob as suas asas terás refúgio;", "escudo e couraça é a sua verdade."]},
+  {"v": 5, "l": ["Não temerás o terror da noite,", "nem a flecha que voa de dia,"], "np": 1},
+  {"v": 6, "l": ["nem a peste que caminha nas trevas,", "nem o flagelo que devasta ao meio-dia."]},
+  {"v": 7, "l": ["Cairão mil ao teu lado", "e dez mil à tua direita,", "mas a ti não há de chegar."]},
+  {"v": 8, "l": ["Somente com os teus olhos olharás", "e verás a paga dos ímpios."]},
+  {"v": 9, "l": ["Porque tu, Senhor, és o meu refúgio;", "puseste no Altíssimo a tua morada."], "np": 1},
+  {"v": 10, "l": ["Não te sobrevirá desgraça,", "nem praga chegará à tua tenda,"]},
+  {"v": 11, "l": ["porque aos seus anjos mandará a teu respeito", "que te guardem em todos os teus caminhos."], "np": 1},
+  {"v": 12, "l": ["Nas mãos te levarão,", "para que o teu pé não tropece na pedra."]},
+  {"v": 13, "l": ["Sobre o leão e a víbora caminharás,", "calcarás o leãozinho e o dragão."]},
+  {"v": 14, "l": ["Porque a mim se apegou, eu o livrarei;", "eu o protegerei, porque conheceu o meu nome."], "np": 1},
+  {"v": 15, "l": ["Clamará por mim, e eu o ouvirei;", "com ele estarei na angústia,", "eu o livrarei e o glorificarei."]},
+  {"v": 16, "l": ["Com longos dias o saciarei", "e lhe mostrarei a minha salvação."]}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 11,
-   "texto": "É o verso que o tentador cita ao Senhor no pináculo do templo, e que ele recusa usar — a promessa é para quem confia, não para quem quer forçar a mão de Deus.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 14,
-   "texto": "Os três últimos versos mudam de voz: até aqui falava-se ao fiel, agora é Deus quem responde, e em primeira pessoa. O salmo acaba com a promessa vinda de quem a pode cumprir.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 11, "texto": "É o verso que o diabo cita a Jesus no deserto, para tentá-lo a se atirar do alto do Templo (Mateus 4,6).", "origem": "revista do projeto antigo: só o episódio"},
+  {"id": "n02", "v": 14, "texto": "Nos três últimos versos é o próprio Deus quem fala.", "origem": "revista do projeto antigo: quem fala"}
  ],
  "comentarios": {}
 }

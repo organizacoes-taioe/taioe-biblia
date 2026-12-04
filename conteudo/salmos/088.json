@@ -4,166 +4,31 @@
  "estado": "em preparo",
  "atualizado": "2026-12-04",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": null,
-   "de": 1
-  }
+  {"id": "1", "titulo": null, "de": 1}
  ],
  "texto": [
-  {
-   "v": 1,
-   "t": "Cântico. Salmo dos filhos de Coré. Ao mestre do coro. Segundo «A doença». Para cantar. Poema de Hemã, o ezraíta."
-  },
-  {
-   "v": 2,
-   "l": [
-    "Senhor, Deus da minha salvação,",
-    "de dia clamo, de noite estou diante de ti."
-   ],
-   "np": 1
-  },
-  {
-   "v": 3,
-   "l": [
-    "Chegue à tua presença a minha oração;",
-    "inclina o teu ouvido ao meu clamor."
-   ]
-  },
-  {
-   "v": 4,
-   "l": [
-    "Porque a minha alma está farta de males",
-    "e a minha vida se aproxima do abismo."
-   ],
-   "np": 1
-  },
-  {
-   "v": 5,
-   "l": [
-    "Sou contado entre os que descem à cova,",
-    "sou como um homem sem forças."
-   ]
-  },
-  {
-   "v": 6,
-   "l": [
-    "Estou largado entre os mortos,",
-    "como os caídos que jazem no sepulcro,",
-    "dos quais já não te lembras",
-    "e que foram cortados da tua mão."
-   ]
-  },
-  {
-   "v": 7,
-   "l": [
-    "Puseste-me na cova mais profunda,",
-    "nas trevas, no abismo."
-   ],
-   "np": 1
-  },
-  {
-   "v": 8,
-   "l": [
-    "Sobre mim pesa a tua ira,",
-    "e com todas as tuas ondas me afliges."
-   ]
-  },
-  {
-   "v": 9,
-   "l": [
-    "Afastaste de mim os meus conhecidos,",
-    "fizeste-me para eles motivo de horror;",
-    "estou preso e não posso sair."
-   ]
-  },
-  {
-   "v": 10,
-   "l": [
-    "Os meus olhos se consomem de aflição.",
-    "Clamo a ti, Senhor, o dia inteiro,",
-    "estendo para ti as minhas mãos."
-   ]
-  },
-  {
-   "v": 11,
-   "l": [
-    "Farás maravilhas pelos mortos?",
-    "Hão de levantar-se as sombras para te louvar?"
-   ],
-   "np": 1
-  },
-  {
-   "v": 12,
-   "l": [
-    "Será anunciada no sepulcro a tua misericórdia",
-    "e a tua fidelidade no lugar da perdição?"
-   ]
-  },
-  {
-   "v": 13,
-   "l": [
-    "Serão conhecidas nas trevas as tuas maravilhas",
-    "e a tua justiça na terra do esquecimento?"
-   ]
-  },
-  {
-   "v": 14,
-   "l": [
-    "Eu, porém, clamo a ti, Senhor,",
-    "e de manhã a minha oração vai ao teu encontro."
-   ],
-   "np": 1
-  },
-  {
-   "v": 15,
-   "l": [
-    "Por que, Senhor, rejeitas a minha alma",
-    "e escondes de mim o teu rosto?"
-   ]
-  },
-  {
-   "v": 16,
-   "l": [
-    "Sou pobre e moribundo desde a juventude;",
-    "suportei os teus terrores e estou exausto."
-   ]
-  },
-  {
-   "v": 17,
-   "l": [
-    "Sobre mim passaram os teus furores,",
-    "e os teus espantos me aniquilaram."
-   ]
-  },
-  {
-   "v": 18,
-   "l": [
-    "Rodeiam-me como água o dia inteiro,",
-    "cercam-me todos juntos."
-   ]
-  },
-  {
-   "v": 19,
-   "l": [
-    "Afastaste de mim amigo e companheiro;",
-    "os meus conhecidos são as trevas."
-   ]
-  }
+  {"v": 1, "t": "Cântico. Salmo dos filhos de Coré. Ao mestre do coro. Sobre a doença. Para cantar. Poema de Hemã, o ezraíta."},
+  {"v": 2, "l": ["Senhor, Deus da minha salvação,", "de dia clamo, de noite estou diante de ti."], "np": 1},
+  {"v": 3, "l": ["Chegue à tua presença a minha oração;", "inclina o teu ouvido ao meu clamor."]},
+  {"v": 4, "l": ["Porque a minha alma está farta de males", "e a minha vida chega à morada dos mortos."], "np": 1},
+  {"v": 5, "l": ["Sou contado entre os que descem à cova,", "sou como um homem sem forças."]},
+  {"v": 6, "l": ["Estou largado entre os mortos,", "como os caídos que jazem no sepulcro,", "dos quais já não te lembras", "e que foram cortados da tua mão."]},
+  {"v": 7, "l": ["Puseste-me na cova mais profunda,", "nas trevas, no abismo."], "np": 1},
+  {"v": 8, "l": ["Sobre mim pesa a tua ira,", "e com todas as tuas ondas me afliges."]},
+  {"v": 9, "l": ["Afastaste de mim os meus conhecidos,", "fizeste-me para eles motivo de horror;", "estou preso e não posso sair."]},
+  {"v": 10, "l": ["Os meus olhos se consomem de aflição.", "Clamo a ti, Senhor, o dia inteiro,", "estendo para ti as minhas mãos."]},
+  {"v": 11, "l": ["Farás maravilhas pelos mortos?", "Hão de levantar-se as sombras para te louvar?"], "np": 1},
+  {"v": 12, "l": ["Será anunciada no sepulcro a tua misericórdia", "e a tua fidelidade no lugar da perdição?"]},
+  {"v": 13, "l": ["Serão conhecidas nas trevas as tuas maravilhas", "e a tua justiça na terra do esquecimento?"]},
+  {"v": 14, "l": ["Eu, porém, clamo a ti, Senhor,", "e de manhã a minha oração vai ao teu encontro."], "np": 1},
+  {"v": 15, "l": ["Por que, Senhor, rejeitas a minha alma", "e escondes de mim o teu rosto?"]},
+  {"v": 16, "l": ["Sou pobre e moribundo desde a juventude;", "suportei os teus terrores e estou exausto."]},
+  {"v": 17, "l": ["Sobre mim passaram os teus furores,", "e os teus espantos me aniquilaram."]},
+  {"v": 18, "l": ["Rodeiam-me como água o dia inteiro,", "cercam-me todos juntos."]},
+  {"v": 19, "l": ["Afastaste de mim amigo e companheiro;", "os meus conhecidos são as trevas."]}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "É o salmo mais escuro do saltério e o único que termina sem uma palavra de esperança: não há promessa no fim, nem voto de louvor, nem anúncio de socorro. A última palavra é trevas. Conserva-se assim, porque é justamente por isso que serve a quem reza de dentro do escuro.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 11,
-   "texto": "As três perguntas dos versos 11 a 13 esperam todas a resposta não. Não é dúvida sobre o poder de Deus, mas um argumento: quem morre já não pode louvar, e por isso o salmista pede que o socorro venha enquanto há tempo.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 11, "apos": "sombras", "texto": "As sombras são os mortos, que, na imagem antiga do mundo, levavam na morada dos mortos uma existência apagada.", "origem": "nova: a imagem antiga dos mortos"}
  ],
  "comentarios": {}
 }
