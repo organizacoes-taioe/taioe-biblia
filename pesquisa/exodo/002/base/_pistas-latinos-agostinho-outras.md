@@ -1,0 +1,10 @@
+# Pistas (latinos-agostinho-outras)
+
+- Santo Agostinho, Contra Faustum Manichaeum, PL 42, col. 0215 (Êx 2; nota de Migne): «…adoptavit[24]. Ipse autem Jacob, nepotes suos, filios Joseph adoptavit[25].…» (https://mlat.uzh.ch/browser/cps_2.AugHip.CoFaMa)
+- Santo Agostinho, Contra Faustum Manichaeum, PL 42, col. 0403 (Êx 2; nota de Migne): «…consilium Dei[820]. Sed nec illud, quod Moyses homicidium fecerit[821],…» (https://mlat.uzh.ch/browser/cps_2.AugHip.CoFaMa)
+- Santo Agostinho, Contra Faustum Manichaeum, PL 42, col. 0444 (Êx 2; nota de Migne): «…Ut interim omittam, quod cum percussisset Aegyptium[1008], quanquam illi…» (https://mlat.uzh.ch/browser/cps_2.AugHip.CoFaMa)
+- Santo Agostinho, Contra Faustum Manichaeum, PL 42, col. 0461 (Êx 2; nota de Migne): «…defensis occidi. Quod vero in arena obruit interemptum[1100], manifestum…» (https://mlat.uzh.ch/browser/cps_2.AugHip.CoFaMa)
+- Santo Agostinho, Enarrationes in Psalmos (Sl 1–79), PL 36, col. 1006 (Êx 2; nota de Migne): «…Moyses fuit[3853]. Nec dixit, Repulit tabernaculum Benjamin; vel, Tribum…» (https://mlat.uzh.ch/browser/cps_2.AugHip.EnInPs)
+- Santo Agostinho, Enarrationes in Psalmos (Sl 80–150), PL 37, col. 1267 (Êx 2; nota de Migne): «…peccatricem? Nam et percusso homine, fugit de Aegypto[903]. Habuit et Aaron…» (https://mlat.uzh.ch/browser/cps_2.AugHip.EnInPs2)
+- Santo Agostinho, Sermones de Scripturis, PL 38, col. 0349 (Êx 2; nota de Migne): «…natus ex Hebraea matre, et expositus, a filia Pharaonis est adoptatus[955].…» (https://mlat.uzh.ch/browser/cps_2.AugHip.SeDeSc)
+- Santo Agostinho, Sermones de Scripturis, PL 38, col. 0875 (Êx 2; nota de Migne): «…suos[2545]; humana est ista conditio. Et cum discipuli de ipso Domino dubitarent,…» (https://mlat.uzh.ch/browser/cps_2.AugHip.SeDeSc)

@@ -1,0 +1,61 @@
+# Pré-pesquisa: exodo 7
+
+Gerado por `pesquisa/ferramentas/base-indice.py`; não editar à mão. Os textos estão em `base/`,
+na língua original, cortados para este capítulo. A pesquisa do capítulo parte daqui e procura o
+que não é óbvio (`CAPITULO.md`, etapa 6).
+
+23 fontes, 6 orientais.
+
+| autor e obra | passagem | cobre | oriental | arquivo |
+|---|---|---|---|---|
+| Santo Agostinho, Locutiones in Heptateuchum II (Êxodo) | Êx 7; Locutiones in Hept. II, 10 entradas | todas as entradas deste capítulo (só gramática e idiomatismos da Vetus Latina) |  | [agostinho-locutiones-in-heptateuchum-2.md](base/agostinho-locutiones-in-heptateuchum-2.md) (4 KB) |
+| Santo Agostinho, Quaestiones in Heptateuchum II (Êxodo) | Êx 7; Quaest. in Hept. II, qq. 18…22 (5 trechos) | todas as questões de Agostinho cuja referência cai neste capítulo (convertida da Vulgata para a Nova Vulgata); questão com referências em dois capítulos aparece nos dois |  | [agostinho-quaestiones-in-heptateuchum-2.md](base/agostinho-quaestiones-in-heptateuchum-2.md) (6 KB) |
+| Santo Ambrósio, passagens sobre o Êxodo | Êx 7; 5 trecho(s) (colunas da PL no rótulo de cada um) | Êx 7: só os parágrafos de outras obras em que cita ou comenta este capítulo (corte por palavra-chave ou por nota de Migne: aproximado) |  | [ambrosio-passagens-sobre-o-exodo.md](base/ambrosio-passagens-sobre-o-exodo.md) (4 KB) |
+| Beda (atribuído), Commentarii in Pentateuchum: Êxodo | Êx 7; cabeçalhos «CAPUT 8» de Beda | o trecho do comentário sobre o capítulo (aproximado: entre dois cabeçalhos «CAPUT n» o texto é repartido pelos versículos citados) |  | [beda-comentarios-pentateuco-exodo.md](base/beda-comentarios-pentateuco-exodo.md) (5 KB) |
+| Sermões sobre o Êxodo (PL 39, Appendix, XVI–XXVII; provável Cesário de Arles 95–106) | Êx 7; Serm. 20; Serm. 21 | Êx 7 (aproximado: o sermão inteiro, que trata também de outros capítulos) |  | [cesario-sermones-in-exodum.md](base/cesario-sermones-in-exodum.md) (22 KB) |
+| São Cirilo de Alexandria, De adoratione (trechos sobre o Êxodo) | Êx 7; 1 fala(s) do diálogo com Paládio, PG 68, 257 | APROXIMADO: só as falas com ≥ 12 4-gramas da LXX deste capítulo (e ≥ 40% do capítulo mais citado na fala); alusões sem citação ficam de fora | sim | [cirilo-de-adoratione-exodo.md](base/cirilo-de-adoratione-exodo.md) (7 KB) |
+| Santo Efrém, Explanatio in Exodum | Êx 7; 4 unidade(s) de ~700 caracteres do OCR (atribuição aproximada, ver Nota); páginas ~209–209 | APROXIMADO: as unidades de texto latino atribuídas a este capítulo; o siríaco do OCR (ilegível) foi cortado | sim | [efrem-explanatio-in-exodum.md](base/efrem-explanatio-in-exodum.md) (4 KB) |
+| Santo Hilário, Tractatus mysteriorum I, «De Moyse» | Êx 7; Tract. myst. I, § 31 | a vara que vence os magos (Êx 7,8-13; aproximado) (aproximado) |  | [hilario-tractatus-mysteriorum-de-moyse.md](base/hilario-tractatus-mysteriorum-de-moyse.md) (1 KB) |
+| Hugo de São Vítor, Adnotationes in Exodum | Êx 7; notas [61] de Migne | as notas curtas de Hugo às palavras do capítulo (do marcador [n] ao seguinte; as notas de rodapé de Migne ficam no texto) |  | [hugo-adnotationes-in-exodum.md](base/hugo-adnotationes-in-exodum.md) (1 KB) |
+| Santo Isidoro, Quaestiones in Vetus Testamentum, In Exodum | Êx 7; cap. XII, cap. XIII, cap. XIV | os capítulos alegóricos que tratam deste capítulo do Êxodo (cada um inteiro); corte por assunto; APROXIMADO nos caps. XIII, XIV |  | [isidoro-quaestiones-in-exodum.md](base/isidoro-quaestiones-in-exodum.md) (8 KB) |
+| São Jerônimo, De situ et nominibus locorum Hebraicorum (entradas do Êxodo) | Êx 7; entradas cujo nome de lugar aparece em Êx 7 na Nova Vulgata | identificação e localização dos nomes de lugar (distâncias de Eleutherópolis, Aelia etc.) |  | [jeronimo-de-situ-locorum.md](base/jeronimo-de-situ-locorum.md) (0 KB) |
+| São Jerônimo, passagens sobre o Êxodo (outras obras) | Êx 7; 4 trecho(s) (colunas da PL no rótulo de cada um) | Êx 7: só os parágrafos de outras obras em que cita ou comenta este capítulo (corte por palavra-chave ou por nota de Migne: aproximado) |  | [jeronimo-passagens-sobre-o-exodo.md](base/jeronimo-passagens-sobre-o-exodo.md) (5 KB) |
+| Cornélio a Lápide, Commentaria in Exodum | Êx 7; Lápide, cap. 7 (NV 7,26-29 está no começo do cap. VIII de Lápide, em Êx 8) | o capítulo inteiro, versículo a versículo, com a SYNOPSIS CAPITIS |  | [lapide-commentaria-in-exodum.md](base/lapide-commentaria-in-exodum.md) (80 KB) |
+| Liturgia: onde Êx 7 é lido (Missa e Ofício das Leituras) | Êx 7 | Êx 7 |  (só pista, não vai ao site) | [liturgia.md](base/liturgia.md) (0 KB) |
+| São Gregório de Nissa, Vida de Moisés | Êx 7; livro 1: §§ 25, 26; livro 2: §§ 52, 53, 54, 55, 56, 57, 64, 65, 66, 67, 73, 74, 75, 76, 77, 78, 79 | os parágrafos do livro I (história) e do livro II (contemplação) que tratam deste capítulo; parágrafo → capítulo lido no começo de cada um (aproximado nas pontas) | sim | [nissa-vida-de-moises.md](base/nissa-vida-de-moises.md) (18 KB) |
+| Orígenes, escólios e fragmentos gregos sobre o Êxodo | Êx 7; Selecta in Exodum (PG 12, 281–296); Fragmenta ex commentariis in Exodum (PG 12, 264–280) | os escólios e fragmentos gregos que tratam deste capítulo; corte da Selecta por lemas (APROXIMADO nas pontas) | sim | [origenes-escolios-gregos-exodo.md](base/origenes-escolios-gregos-exodo.md) (45 KB) |
+| Orígenes, Homiliae in Exodum (Rufino) | Êx 7; H4 | a(s) homilia(s) que comentam este capítulo; corte aproximado (homilia que percorre vários capítulos de uma vez, posta inteira em cada um) |  | [origenes-homilias-in-exodum.md](base/origenes-homilias-in-exodum.md) (36 KB) |
+| Paterius, Liber testimoniorum: Êxodo (excertos de Gregório Magno) | Êx 7; cap. XII | todos os capítulos de Paterius cujo versículo-título cai neste capítulo (cada um inteiro: excertos de Gregório Magno) |  | [paterio-liber-testimoniorum-in-exodum.md](base/paterio-liber-testimoniorum-in-exodum.md) (2 KB) |
+| Procópio de Gaza, Commentarii in Exodum | Êx 7; 1 trecho(s) do OCR (fronteiras lidas à mão, aproximadas, ver Nota) | APROXIMADO: o trecho do comentário entre as fronteiras de capítulo lidas à mão nos lemas; pode faltar ou sobrar meia página nas pontas | sim | [procopio-commentarii-in-exodum.md](base/procopio-commentarii-in-exodum.md) (13 KB) |
+| pseudo-Beda, Quaestiones super Exodum | Êx 7; cap. XIII, cap. XIV, cap. XV | os capítulos alegóricos que tratam deste capítulo do Êxodo (cada um inteiro); corte por assunto; APROXIMADO nos caps. XIII, XIV, XV |  | [pseudobeda-quaestiones-super-exodum.md](base/pseudobeda-quaestiones-super-exodum.md) (8 KB) |
+| Rábano Mauro, Commentaria in Exodum | Êx 7; L. Primus, caput XIII | o comentário, versículo a versículo, ao capítulo (aproximado ±6 linhas nas fronteiras; da primeira à última linha atribuída) |  | [rabano-commentaria-in-exodum.md](base/rabano-commentaria-in-exodum.md) (14 KB) |
+| Ruperto de Deutz, De Trinitate: In Exodum | Êx 7; L. I, cap. XXVII a L. I, cap. XXXII | a leitura espiritual de Ruperto sobre o capítulo (aproximado ±6 linhas nas fronteiras; da primeira à última linha atribuída) |  | [ruperto-in-exodum.md](base/ruperto-in-exodum.md) (18 KB) |
+| Teodoreto de Ciro, Quaestiones in Exodum | Êx 7; XII «Πῶς νοητέον τὸ " ἐγὼ σκληρυνῶ τὴν καρδίαν Φαραώ "; Μάλα ῥᾴδιον ἦν τῷ Θ…»; XVII «Πῶς ἐγένετο τοῦ Ἀαρὼν θεὸς ὁ Μωϋσῆς; Ὥσπερ ὁ Θεὸς προσέταττε τῷ Μωϋσῇ…»; XVIII «Τί δήποτε συνεχώρησεν ὁ Θεὸς τοῖς φαρμάκοις ταὐτὰ δρᾶσαι τῷ Μωϋσῇ; Εἰσ…»; XIX «Τί δήποτε πρώτην αὐτοῖς τὴν τοῦ ὕδατος ἐπάγει πληγήν; Πρῶτον ἐπειδὴ μέ…»; XX «Εἰ ὅλον τὸ ὕδωρ εἰς αἷμα μετεβλήθη, πῶς ἐποίησαν οἱ ἐπαοιδοὶ τῶν αἰ γυ…» | as perguntas de Teodoreto sobre este capítulo, cada uma com a resposta (pergunta → capítulo lido do conteúdo; numeração NV) | sim | [teodoreto-quaestiones-in-exodum.md](base/teodoreto-quaestiones-in-exodum.md) (24 KB) |
+
+## Confirmado que não comentam este capítulo
+
+- Beda, De tabernaculo et vestibus sacerdotum: não trata de Êx 7 (só Êx 24–30, 38).
+- Escrivá: nenhuma citação deste capítulo no índice bíblico (escriva.org; só Êx 15, 20 e 22 têm).
+
+## Pistas (citações em outras obras, a seguir na pesquisa do capítulo)
+
+- Santo Agostinho, De civitate Dei, PL 41, col. 0285 (Êx 7; palavra-chave, aproximado): «…gesta sunt, ubi magi Pharaonis, hoc est regis Aegypti, qui populum illum…» (https://mlat.uzh.ch/browser/cps_2.AugHip.DeCiDe)
+- Santo Agostinho, De civitate Dei, PL 41, col. 0772 (Êx 7; palavra-chave, aproximado): «…si qua similia videntur, sicut a Moyse magi Pharaonis[1474], sic eorum…» (https://mlat.uzh.ch/browser/cps_2.AugHip.DeCiDe)
+- Santo Agostinho, Enarrationes in Psalmos (Sl 1–79), PL 36, col. 0939 (Êx 7; nota de Migne): «…sed draco Moysi omnium illorum magorum virgas absorbuit[3572]. Intelligatur…» (https://mlat.uzh.ch/browser/cps_2.AugHip.EnInPs)
+- Santo Agostinho, Enarrationes in Psalmos (Sl 1–79), PL 36, col. 1002 (Êx 7; palavra-chave, aproximado): «…versam, et ranas per eosdem angelos factas, quorum similia etiam magi Pharaonis…» (https://mlat.uzh.ch/browser/cps_2.AugHip.EnInPs)
+- Santo Agostinho, Enarrationes in Psalmos (Sl 80–150), PL 37, col. 1759 (Êx 7; nota de Migne): «…habet graecus, quod quidam Latini habent, «ad aquam»[3003]; sic Dominus…» (https://mlat.uzh.ch/browser/cps_2.AugHip.EnInPs2)
+- Santo Agostinho, In Ioannis Evangelium tractatus, PL 35, col. 1501 (Êx 7; palavra-chave, aproximado): «…unitatem erant magi Pharaonis, et faciebant similia Moysi[373]. Populus…» (https://mlat.uzh.ch/browser/cps_2.AugHip.InJoEvT)
+- Santo Agostinho, In Ioannis Evangelium tractatus, PL 35, col. 1861 (Êx 7; nota de Migne): «…fecit. Quis enim nisi Moyses Aegyptios plagis tot tantisque percussit[1602],…» (https://mlat.uzh.ch/browser/cps_2.AugHip.InJoEvT)
+- Santo Agostinho, Sermones de Scripturis, PL 38, col. 0067 (Êx 7; palavra-chave, aproximado): «…effecta est. Fecerunt et magi Pharaonis similiter; virgis eorum projectis…» (https://mlat.uzh.ch/browser/cps_2.AugHip.SeDeSc)
+- Santo Agostinho, Sermones de Scripturis, PL 38, col. 0562 (Êx 7; palavra-chave, aproximado): «…Ecce in vetere populo magi Pharaonis miracula faciebant[1578], Israelitae…» (https://mlat.uzh.ch/browser/cps_2.AugHip.SeDeSc)
+- Santo Agostinho, Sermones de Scripturis, PL 38, col. 0842 (Êx 7; palavra-chave, aproximado): «…hoc est, Spiritu Dei; quo Spiritu victi magi Pharaonis dixerunt, Digitus…» (https://mlat.uzh.ch/browser/cps_2.AugHip.SeDeSc)
+- Santo Agostinho, Epistolae, PL 33, col. 0219 (Êx 7; palavra-chave, aproximado): «…muscae illae brevissimae significaverunt, sub quibus magi Pharaonis defecerunt,…» (https://mlat.uzh.ch/browser/cps_2.AugHip.Episto36)
+- Santo Agostinho, Epistolae, PL 33, col. 0522 (Êx 7; nota de Migne): «…Deo simpliciter invocato, machinamenta eorum cuncta subverteret[1021].…» (https://mlat.uzh.ch/browser/cps_2.AugHip.Episto36)
+- Santo Agostinho, Epistolae, PL 33, col. 0585 (Êx 7; palavra-chave, aproximado): «…quomodo invenerint magi Pharaonis, conversa in sanguinem tota aqua Aegypti,…» (https://mlat.uzh.ch/browser/cps_2.AugHip.Episto36)
+- Agostinho, Sermones 8 e 9 (PL 38, 67 ss.): as dez pragas do Egito como os dez mandamentos violados. Não conferidos no Corpus.
+- Narsai, «On the Miracles of Moses - ܥܲܠ ܓܲܒܼܝܘܼܬܹܗ ܕܡܘܼܫܹܐ: ܘܥܲܠ ܢܘܼܪܵܐ ܕܲܚܙܵܐ» (https://syriaccorpus.org/99): trecho com o Êxodo (vv. 15); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Exodus - ܦܘܼܫܩܐ ܣܘܥܪܢܝܐ ܕܣܦܪܐ ܕܬܪܝܢ ܕܡܿܟܢܼܫ» (https://syriaccorpus.org/229): trecho com o Êxodo (vv. 1, 12, 15, 20, 21, 22, 24); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Numbers - ܦܘܼܫܩܐ ܕܣܦܪܐ ܪܒܝܼܥܝܐ ܕܡܬܼܩܪܐ ܕܡܢܝܢܐ ܕܡܦܫܩ ܣܘܥܪܢܐ» (https://syriaccorpus.org/231): trecho com o Êxodo (vv. 10); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Joshua - ܦܘܼܫܩܐ ܣܘܼܥܪܢܝܐ ܕܝܫܘܿܥ ܒܪܢܘܿܢ» (https://syriaccorpus.org/234): trecho com o Êxodo (vv. 13); fora da comunhão com Roma: só pista (não vai ao site)
+- Gregorius bar Hebraeus, «Ecclesiastical History - ܟܬܒܐ ܕܐܩܠܣܝܣܛܝܩܝ» (https://syriaccorpus.org/373): trecho com o Êxodo (vv. 13); fora da comunhão com Roma: só pista (não vai ao site)
+- Gregorius bar Hebraeus, «Treatise of Treatises, Book 1 - ܦܪܓܡܛܝܐ ܩܕܡܝܬܐ» (https://syriaccorpus.org/538): trecho com o Êxodo (vv. 19); fora da comunhão com Roma: só pista (não vai ao site)

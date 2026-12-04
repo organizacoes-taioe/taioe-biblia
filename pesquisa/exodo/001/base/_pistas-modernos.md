@@ -1,0 +1,5 @@
+# Pistas (modernos)
+
+- Santo Tomás de Aquino, *Suma teológica* II-II q. 110 a. 3: cita Êx 1,21 — https://www.newadvent.org/summa/3110.htm
+- Papas (vatican.va, só as audiências conferidas): Bento XVI, 2011-05 a 06, série «O homem em oração» (só a de 1/6 é sobre o Êxodo; 15 e 22/6 conferidas sem citar o Êxodo); Francisco, 2018, série dos Mandamentos (audiências 8 a 14, de 12/9 a 21/11, não citam o Decálogo por versículo: ler à mão para Êx 20 antes de usar; a de 11/7, 18/7 e 25/7 não estão no site). A busca interna do vatican.va não funciona por script; faltam conferir Angelus e homilias (Páscoa, 3º domingo da Quaresma).
+- Santo Tomás: *Suma* I q. 2 e q. 13 (o nome «Qui est», Êx 3,14: I q. 13 a. 11) e I-II qq. 98–108 (a Lei antiga; q. 102 as cerimônias e o tabernáculo, q. 100 o Decálogo) e II-II (religião, idolatria, juramento, mentira, guerra) varridos por «Exodus N:v» (traduções de New Advent); só lista onde o texto cita o versículo. Outros santos modernos de domínio público (Afonso, Francisco de Sales, Bossuet, Newman, Belarmino): sem passagem localizada com endereço; nada fabricado.

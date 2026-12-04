@@ -1,0 +1,39 @@
+# Pistas (modernos)
+
+- Catecismo § 708: Êx 19–20 (nota 67) — https://www.vatican.va/archive/cathechism_po/index_new/p1s2cap3_683-1065_po.html
+- Catecismo § 1456: Êx 20,17 (nota 47) — https://www.vatican.va/archive/cathechism_po/index_new/p2s2cap1_1420-1532_po.html
+- Catecismo § 2056: Êx 20,1-17 (nota 8) — https://www.vatican.va/archive/cathechism_po/index_new/p3s2-intr_2052-2082_po.html
+- Catecismo § 2061: Êx 20,2 (texto) — https://www.vatican.va/archive/cathechism_po/index_new/p3s2-intr_2052-2082_po.html
+- Catecismo § 2083: Êx 20,2-5 (texto) — https://www.vatican.va/archive/cathechism_po/index_new/p3s2cap1_2083-2195_po.html
+- Catecismo § 2141: Êx 20,7 (texto) — https://www.vatican.va/archive/cathechism_po/index_new/p3s2cap1_2083-2195_po.html
+- Catecismo § 2167: Êx 20,8-10 (texto) — https://www.vatican.va/archive/cathechism_po/index_new/p3s2cap1_2083-2195_po.html
+- Catecismo § 2169: Êx 20,11 (texto) — https://www.vatican.va/archive/cathechism_po/index_new/p3s2cap1_2083-2195_po.html
+- Catecismo § 2196: Êx 20,12 (texto) — https://www.vatican.va/archive/cathechism_po/index_new/p3s2cap2_2196-2557_po.html
+- Catecismo § 2200: Êx 20,12 (texto) — https://www.vatican.va/archive/cathechism_po/index_new/p3s2cap2_2196-2557_po.html
+- Catecismo § 2214: Êx 20,12 (nota 12) — https://www.vatican.va/archive/cathechism_po/index_new/p3s2cap2_2196-2557_po.html
+- Catecismo § 2257: Êx 20,13 (texto) — https://www.vatican.va/archive/cathechism_po/index_new/p3s2cap2_2196-2557_po.html
+- Catecismo § 2330: Êx 20 (texto) — https://www.vatican.va/archive/cathechism_po/index_new/p3s2cap2_2196-2557_po.html
+- Catecismo § 2400: Êx 20,15 (texto) — https://www.vatican.va/archive/cathechism_po/index_new/p3s2cap2_2196-2557_po.html
+- Catecismo § 2463: Êx 20,16 (texto) — https://www.vatican.va/archive/cathechism_po/index_new/p3s2cap2_2196-2557_po.html
+- Catecismo § 2504: Êx 20,16 (texto) — https://www.vatican.va/archive/cathechism_po/index_new/p3s2cap2_2196-2557_po.html
+- Catecismo § 2513: Êx 20,17 (texto) — https://www.vatican.va/archive/cathechism_po/index_new/p3s2cap2_2196-2557_po.html
+- Catecismo § 2533: Êx 20,17 (texto) — https://www.vatican.va/archive/cathechism_po/index_new/p3s2cap2_2196-2557_po.html
+- São Josemaria Escrivá, Êx 20,12: [Conversaciones, n. 101](https://escriva.org/es/conversaciones/101/) (site) (índice bíblico do escriva.org; direito autoral: só a pista)
+- Missal antigo, quarta-feira da 3ª semana da Quaresma (Quad3-3): 1ª leitura Êx 20,12-24 — https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Quad3-3.txt
+- Francisco, catequese sobre o Decálogo, Audiências gerais de 2018-06-13 a 2018-11-21 («Os Mandamentos 1» a «14»; um mandamento por audiência; o 1º cobre o Decálogo todo) — https://www.vatican.va/content/francesco/pt/audiences/2018/documents/papa-francesco_20180613_udienza-generale.html (as demais mudam só a data no endereço)
+- Francisco, Audiência geral de 2018-06-20, «Os Mandamentos 2» (a aliança, Êx 19,5-6; 34,28) — https://www.vatican.va/content/francesco/pt/audiences/2018/documents/papa-francesco_20180620_udienza-generale.html
+- Francisco, Audiência geral de 2018-06-27, «Os Mandamentos 3» (o primeiro mandamento, Êx 20,2; memória da libertação, Êx 2,23-25) — https://www.vatican.va/content/francesco/pt/audiences/2018/documents/papa-francesco_20180627_udienza-generale.html
+- Francisco, Audiência geral de 2018-08-22, «Os Mandamentos 6» (o nome de Deus, Êx 20,7) — https://www.vatican.va/content/francesco/pt/audiences/2018/documents/papa-francesco_20180822_udienza-generale.html
+- Francisco, Audiência geral de 2018-09-05, «Os Mandamentos 7» (o sábado, Êx 20,11) — https://www.vatican.va/content/francesco/pt/audiences/2018/documents/papa-francesco_20180905_udienza-generale.html
+- Santo Tomás de Aquino, *Suma teológica* I-II q. 98 a. 1: cita Êx 20,17 — https://www.newadvent.org/summa/2098.htm
+- Santo Tomás de Aquino, *Suma teológica* I-II q. 98 a. 2: cita Êx 20,12 — https://www.newadvent.org/summa/2098.htm
+- Santo Tomás de Aquino, *Suma teológica* I-II q. 98 a. 3: cita Êx 20,1 — https://www.newadvent.org/summa/2098.htm
+- Santo Tomás de Aquino, *Suma teológica* I-II q. 99 a. 2: cita Êx 20,13–15 — https://www.newadvent.org/summa/2099.htm
+- Santo Tomás de Aquino, *Suma teológica* I-II q. 100 a. 5: cita Êx 20,11 — https://www.newadvent.org/summa/2100.htm
+- Santo Tomás de Aquino, *Suma teológica* I-II q. 102 a. 4: cita Êx 20,4 — https://www.newadvent.org/summa/2102.htm
+- Santo Tomás de Aquino, *Suma teológica* I-II q. 102 a. 4: cita Êx 20,24 — https://www.newadvent.org/summa/2102.htm
+- Santo Tomás de Aquino, *Suma teológica* I-II q. 102 a. 4: cita Êx 20,26 — https://www.newadvent.org/summa/2102.htm
+- Santo Tomás de Aquino, *Suma teológica* II-II q. 40 a. 4: cita Êx 20,8 — https://www.newadvent.org/summa/3040.htm
+- Santo Tomás de Aquino, *Suma teológica* II-II q. 94 a. 2: cita Êx 20,5 — https://www.newadvent.org/summa/3094.htm
+- Santo Tomás de Aquino, *Suma teológica* II-II q. 122 a. 3: cita Êx 20,7 — https://www.newadvent.org/summa/3122.htm
+- Santo Tomás de Aquino, *Suma teológica* II-II q. 122 a. 4: cita Êx 20,11 — https://www.newadvent.org/summa/3122.htm

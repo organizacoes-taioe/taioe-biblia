@@ -1,0 +1,11 @@
+# Pistas (latinos-agostinho-outras)
+
+- Santo Agostinho, Contra Faustum Manichaeum, PL 42, col. 0270 (Êx 31; nota de Migne): «…illic scripta Lex digito Dei[272]: dicit Dominus de Spiritu sancto, In…» (https://mlat.uzh.ch/browser/cps_2.AugHip.CoFaMa)
+- Santo Agostinho, Contra Faustum Manichaeum, PL 42, col. 0306 (Êx 31; nota de Migne): «…Digito Dei scriptae sunt tabulae illae[467]: digito Dei sponsus tuus ejecit…» (https://mlat.uzh.ch/browser/cps_2.AugHip.CoFaMa)
+- Santo Agostinho, Contra Faustum Manichaeum, PL 42, col. 0499 (Êx 31; nota de Migne): «…quamvis ita legatur[1189]; sed nec sacrificiis, ut Moysi videtur, et immolationibus…» (https://mlat.uzh.ch/browser/cps_2.AugHip.CoFaMa)
+- Santo Agostinho, De civitate Dei, PL 41, col. 0522 (Êx 31; nota de Migne): «…Dei scriptae referuntur[836].…» (https://mlat.uzh.ch/browser/cps_2.AugHip.DeCiDe)
+- Santo Agostinho, Enarrationes in Psalmos (Sl 1–79), PL 36, col. 0111 (Êx 31; nota de Migne): «…Legimus digito Dei scriptam Legem, et datam per Moysen sanctum servum ejus[233]:…» (https://mlat.uzh.ch/browser/cps_2.AugHip.EnInPs)
+- Santo Agostinho, Enarrationes in Psalmos (Sl 80–150), PL 37, col. 1528 (Êx 31; nota de Migne): «…quomodo posita est populo contumaci, in tabulis lapideis[2061], non in…» (https://mlat.uzh.ch/browser/cps_2.AugHip.EnInPs2)
+- Santo Agostinho, In Ioannis Evangelium tractatus, PL 35, col. 1649 (Êx 31; nota de Migne): «…duros in lapide scripta est[801]. Nunc jam Dominus in terra scribebat,…» (https://mlat.uzh.ch/browser/cps_2.AugHip.InJoEvT)
+- Santo Agostinho, In Ioannis Evangelium tractatus, PL 35, col. 1756 (Êx 31; nota de Migne): «…Lex quae data est Judaeis, in lapide scripta est[1144]. Omnes autem rei…» (https://mlat.uzh.ch/browser/cps_2.AugHip.InJoEvT)
+- Santo Agostinho, Sermones de Scripturis, PL 38, col. 0081 (Êx 31; nota de Migne): «…lapideis conscripta erant decem praecepta Legis[198](quod est psalterium…» (https://mlat.uzh.ch/browser/cps_2.AugHip.SeDeSc)
