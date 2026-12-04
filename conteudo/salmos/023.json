@@ -4,81 +4,18 @@
  "estado": "em preparo",
  "atualizado": "2026-12-04",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": null,
-   "de": 1
-  }
+  {"id": "1", "titulo": null, "de": 1}
  ],
  "texto": [
-  {
-   "v": 1,
-   "l": [
-    "Salmo de Davi.",
-    "O Senhor é o meu pastor: nada me faltará."
-   ]
-  },
-  {
-   "v": 2,
-   "l": [
-    "Em verdes pastos me faz repousar;",
-    "conduz-me a águas tranquilas."
-   ]
-  },
-  {
-   "v": 3,
-   "l": [
-    "Restaura a minha alma;",
-    "guia-me por veredas de justiça, por causa do seu nome."
-   ]
-  },
-  {
-   "v": 4,
-   "l": [
-    "Ainda que eu caminhe por um vale tenebroso,",
-    "não temerei mal algum, porque tu estás comigo;",
-    "o teu bastão e o teu cajado me dão segurança."
-   ]
-  },
-  {
-   "v": 5,
-   "l": [
-    "Preparas diante de mim uma mesa,",
-    "à vista dos meus adversários;",
-    "unges com óleo a minha cabeça,",
-    "e o meu cálice transborda."
-   ],
-   "np": 1
-  },
-  {
-   "v": 6,
-   "l": [
-    "A bondade e a misericórdia me seguirão",
-    "todos os dias da minha vida,",
-    "e habitarei na casa do Senhor",
-    "por dias sem fim."
-   ]
-  }
+  {"v": 1, "l": ["Salmo de Davi.", "O Senhor é o meu pastor: nada me faltará."]},
+  {"v": 2, "l": ["Em verdes pastos me faz repousar;", "conduz-me a águas tranquilas."]},
+  {"v": 3, "l": ["Restaura a minha alma;", "guia-me por veredas de justiça, por causa do seu nome."]},
+  {"v": 4, "l": ["Ainda que eu caminhe por um vale tenebroso,", "não temerei mal algum, porque tu estás comigo;", "o teu bastão e o teu cajado me consolam."]},
+  {"v": 5, "l": ["Preparas diante de mim uma mesa,", "à vista dos meus adversários;", "unges com óleo a minha cabeça,", "e o meu cálice transborda."], "np": 1},
+  {"v": 6, "l": ["A bondade e a misericórdia me seguirão", "todos os dias da minha vida,", "e habitarei na casa do Senhor", "por dias sem fim."]}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "Pastor era título dos reis em todo o antigo Oriente. O salmo tira-o dos reis e dá-o só a Deus, e quem fala é uma ovelha que se sabe conduzida.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 4,
-   "texto": "Vale tenebroso traduz tsalmavet, palavra que se decompõe em sombra e morte e que a tradição verteu por sombra da morte; diz o escuro mais fundo, seja ele qual for.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 5,
-   "texto": "Muda a figura, do pastor para o anfitrião: quem era conduzido pelos caminhos é agora recebido à mesa, e a proteção do deserto torna-se a hospitalidade da casa.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 5, "texto": "Ungir com óleo perfumado a cabeça do hóspede era um gesto de honra no banquete.", "origem": "revista do projeto antigo"}
  ],
  "comentarios": {}
 }

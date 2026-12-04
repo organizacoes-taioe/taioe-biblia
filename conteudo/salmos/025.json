@@ -4,185 +4,32 @@
  "estado": "em preparo",
  "atualizado": "2026-12-04",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": null,
-   "de": 1
-  }
+  {"id": "1", "titulo": null, "de": 1}
  ],
  "texto": [
-  {
-   "v": 1,
-   "l": [
-    "De Davi.",
-    "A ti, Senhor, elevo a minha alma."
-   ]
-  },
-  {
-   "v": 2,
-   "l": [
-    "Meu Deus, em ti confio: que eu não seja envergonhado,",
-    "que os meus inimigos não exultem sobre mim."
-   ]
-  },
-  {
-   "v": 3,
-   "l": [
-    "Nenhum dos que esperam em ti será envergonhado;",
-    "envergonhados serão os que traem sem motivo."
-   ]
-  },
-  {
-   "v": 4,
-   "l": [
-    "Faze-me conhecer, Senhor, os teus caminhos;",
-    "ensina-me as tuas veredas."
-   ]
-  },
-  {
-   "v": 5,
-   "l": [
-    "Guia-me na tua verdade e ensina-me,",
-    "porque tu és o Deus da minha salvação;",
-    "em ti espero o dia inteiro."
-   ]
-  },
-  {
-   "v": 6,
-   "l": [
-    "Lembra-te, Senhor, das tuas misericórdias e das tuas graças,",
-    "porque existem desde a eternidade."
-   ]
-  },
-  {
-   "v": 7,
-   "l": [
-    "Não te lembres dos pecados da minha juventude nem das minhas transgressões;",
-    "segundo a tua misericórdia, lembra-te de mim,",
-    "por causa da tua bondade, Senhor."
-   ]
-  },
-  {
-   "v": 8,
-   "l": [
-    "O Senhor é bom e reto:",
-    "por isso mostra o caminho aos pecadores."
-   ],
-   "np": 1
-  },
-  {
-   "v": 9,
-   "l": [
-    "Guia os humildes na justiça",
-    "e ensina o seu caminho aos humildes."
-   ]
-  },
-  {
-   "v": 10,
-   "l": [
-    "Todas as veredas do Senhor são misericórdia e verdade",
-    "para os que guardam a sua aliança e os seus testemunhos."
-   ]
-  },
-  {
-   "v": 11,
-   "l": [
-    "Por causa do teu nome, Senhor,",
-    "perdoa a minha iniquidade, porque é grande."
-   ]
-  },
-  {
-   "v": 12,
-   "l": [
-    "Quem é o homem que teme o Senhor?",
-    "Ele lhe mostra o caminho que deve escolher."
-   ]
-  },
-  {
-   "v": 13,
-   "l": [
-    "A sua alma repousará no bem,",
-    "e a sua descendência possuirá a terra."
-   ]
-  },
-  {
-   "v": 14,
-   "l": [
-    "A intimidade do Senhor é para os que o temem,",
-    "e a sua aliança lhes é dada a conhecer."
-   ]
-  },
-  {
-   "v": 15,
-   "l": [
-    "Os meus olhos estão sempre voltados para o Senhor,",
-    "porque ele tira os meus pés da rede."
-   ],
-   "np": 1
-  },
-  {
-   "v": 16,
-   "l": [
-    "Volta-te para mim e tem piedade de mim,",
-    "porque estou só e aflito."
-   ]
-  },
-  {
-   "v": 17,
-   "l": [
-    "Alivia as angústias do meu coração",
-    "e tira-me das minhas tribulações."
-   ]
-  },
-  {
-   "v": 18,
-   "l": [
-    "Olha a minha aflição e o meu sofrimento,",
-    "e perdoa todos os meus pecados."
-   ]
-  },
-  {
-   "v": 19,
-   "l": [
-    "Olha os meus inimigos, como são numerosos,",
-    "e com que ódio violento me odeiam."
-   ]
-  },
-  {
-   "v": 20,
-   "l": [
-    "Guarda a minha alma e livra-me;",
-    "que eu não seja envergonhado, porque em ti me refugio."
-   ]
-  },
-  {
-   "v": 21,
-   "l": [
-    "A integridade e a retidão me guardem,",
-    "porque em ti espero."
-   ]
-  },
-  {
-   "v": 22,
-   "l": [
-    "Ó Deus, resgata Israel",
-    "de todas as suas tribulações."
-   ]
-  }
+  {"v": 1, "l": ["De Davi.", "A ti, Senhor, elevo a minha alma."]},
+  {"v": 2, "l": ["Meu Deus, em ti confio: que eu não seja envergonhado,", "que os meus inimigos não exultem sobre mim."]},
+  {"v": 3, "l": ["Nenhum dos que esperam em ti será envergonhado;", "envergonhados serão os que traem sem motivo."]},
+  {"v": 4, "l": ["Faze-me conhecer, Senhor, os teus caminhos;", "ensina-me as tuas veredas."]},
+  {"v": 5, "l": ["Guia-me na tua verdade e ensina-me,", "porque tu és o Deus da minha salvação;", "em ti espero o dia inteiro."]},
+  {"v": 6, "l": ["Lembra-te, Senhor, da tua compaixão e da tua misericórdia,", "porque existem desde a eternidade."]},
+  {"v": 7, "l": ["Não te lembres dos pecados da minha juventude nem das minhas transgressões;", "segundo a tua misericórdia, lembra-te de mim,", "por causa da tua bondade, Senhor."]},
+  {"v": 8, "l": ["O Senhor é bom e reto:", "por isso mostra o caminho aos pecadores."], "np": 1},
+  {"v": 9, "l": ["Guia os humildes na justiça", "e ensina o seu caminho aos humildes."]},
+  {"v": 10, "l": ["Todas as veredas do Senhor são misericórdia e verdade", "para os que guardam a sua aliança e os seus testemunhos."]},
+  {"v": 11, "l": ["Por causa do teu nome, Senhor,", "perdoa a minha iniquidade, porque é grande."]},
+  {"v": 12, "l": ["Quem é o homem que teme o Senhor?", "Ele lhe mostra o caminho que deve escolher."]},
+  {"v": 13, "l": ["Ele habitará na felicidade,", "e a sua descendência possuirá a terra."]},
+  {"v": 14, "l": ["A intimidade do Senhor é para os que o temem,", "e a sua aliança lhes é dada a conhecer."]},
+  {"v": 15, "l": ["Os meus olhos estão sempre voltados para o Senhor,", "porque ele tira os meus pés da rede."], "np": 1},
+  {"v": 16, "l": ["Volta-te para mim e tem piedade de mim,", "porque estou só e aflito."]},
+  {"v": 17, "l": ["Cresceram as angústias do meu coração;", "tira-me das minhas tribulações."]},
+  {"v": 18, "l": ["Olha a minha aflição e o meu sofrimento,", "e perdoa todos os meus pecados."]},
+  {"v": 19, "l": ["Olha os meus inimigos, como são numerosos,", "e com que ódio violento me odeiam."]},
+  {"v": 20, "l": ["Guarda a minha vida e livra-me;", "que eu não seja envergonhado, porque em ti me refugio."]},
+  {"v": 21, "l": ["A integridade e a retidão me guardem,", "porque em ti espero."]},
+  {"v": 22, "l": ["Ó Deus, resgata Israel", "de todas as suas tribulações."]}
  ],
- "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "Na numeração grega e na Vulgata antiga, este é o Salmo 24; sigo a numeração hebraica, adotada como principal pela Nova Vulgata. O salmo é alfabético: cada versículo começa, no hebraico, com uma letra sucessiva do alfabeto.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 14,
-   "texto": "Intimidade traduz sod: o conselho secreto, a familiaridade de quem participa dos segredos de alguém.",
-   "origem": "projeto antigo"
-  }
- ],
+ "notas": [],
  "comentarios": {}
 }

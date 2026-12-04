@@ -4,107 +4,23 @@
  "estado": "em preparo",
  "atualizado": "2026-12-04",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": null,
-   "de": 1
-  }
+  {"id": "1", "titulo": null, "de": 1}
  ],
  "texto": [
-  {
-   "v": 1,
-   "l": [
-    "Salmo de Davi.",
-    "Tributai ao Senhor, ó filhos de Deus,",
-    "tributai ao Senhor glória e poder."
-   ]
-  },
-  {
-   "v": 2,
-   "l": [
-    "Tributai ao Senhor a glória do seu nome,",
-    "adorai o Senhor no seu esplendor santo."
-   ]
-  },
-  {
-   "v": 3,
-   "l": [
-    "A voz do Senhor sobre as águas!",
-    "O Deus da glória troveja,",
-    "o Senhor sobre as muitas águas."
-   ],
-   "np": 1
-  },
-  {
-   "v": 4,
-   "l": [
-    "A voz do Senhor com força,",
-    "a voz do Senhor com majestade."
-   ]
-  },
-  {
-   "v": 5,
-   "l": [
-    "A voz do Senhor quebra os cedros,",
-    "o Senhor quebra os cedros do Líbano."
-   ]
-  },
-  {
-   "v": 6,
-   "l": [
-    "Ele faz o Líbano saltar como um bezerro,",
-    "e o Sarion, como cria de touro selvagem."
-   ]
-  },
-  {
-   "v": 7,
-   "l": [
-    "A voz do Senhor lança chamas de fogo."
-   ]
-  },
-  {
-   "v": 8,
-   "l": [
-    "A voz do Senhor sacode o deserto,",
-    "o Senhor sacode o deserto de Cades."
-   ]
-  },
-  {
-   "v": 9,
-   "l": [
-    "A voz do Senhor faz as corças darem à luz e desnuda as florestas;",
-    "e no seu templo todos clamam: Glória!"
-   ]
-  },
-  {
-   "v": 10,
-   "l": [
-    "O Senhor está entronizado sobre o dilúvio,",
-    "o Senhor está entronizado como rei para sempre."
-   ],
-   "np": 1
-  },
-  {
-   "v": 11,
-   "l": [
-    "O Senhor dará força ao seu povo,",
-    "o Senhor abençoará o seu povo com a paz."
-   ]
-  }
+  {"v": 1, "l": ["Salmo de Davi.", "Tributai ao Senhor, ó filhos de Deus,", "tributai ao Senhor glória e poder."]},
+  {"v": 2, "l": ["Tributai ao Senhor a glória do seu nome,", "adorai o Senhor no seu esplendor santo."]},
+  {"v": 3, "l": ["A voz do Senhor sobre as águas!", "O Deus da glória troveja,", "o Senhor sobre as muitas águas."], "np": 1},
+  {"v": 4, "l": ["A voz do Senhor com força,", "a voz do Senhor com majestade."]},
+  {"v": 5, "l": ["A voz do Senhor quebra os cedros,", "o Senhor quebra os cedros do Líbano."]},
+  {"v": 6, "l": ["Ele faz o Líbano saltar como um bezerro,", "e o Sarion, como cria de búfalo."]},
+  {"v": 7, "l": ["A voz do Senhor lança chamas de fogo."]},
+  {"v": 8, "l": ["A voz do Senhor sacode o deserto,", "o Senhor sacode o deserto de Cades."]},
+  {"v": 9, "l": ["A voz do Senhor faz as corças darem à luz e desnuda as florestas;", "e no seu templo todos clamam: Glória!"]},
+  {"v": 10, "l": ["O Senhor está entronizado sobre o dilúvio,", "o Senhor está entronizado como rei para sempre."], "np": 1},
+  {"v": 11, "l": ["O Senhor dará força ao seu povo,", "o Senhor abençoará o seu povo com a paz."]}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "Filhos de Deus verte bene elim: os seres celestes da corte divina, convocados a adorar.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 6,
-   "texto": "Sarion é o nome fenício do monte Hermon.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 6, "texto": "Sarion é o nome que os fenícios davam ao monte Hermon.", "origem": "revista do projeto antigo"}
  ],
  "comentarios": {}
 }

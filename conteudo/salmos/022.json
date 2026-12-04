@@ -4,296 +4,60 @@
  "estado": "em preparo",
  "atualizado": "2026-12-04",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": null,
-   "de": 1
-  }
+  {"id": "1", "titulo": null, "de": 1}
  ],
  "texto": [
-  {
-   "v": 1,
-   "t": "Ao mestre do coro. Sobre a corça da aurora. Salmo de Davi."
-  },
-  {
-   "v": 2,
-   "l": [
-    "Meu Deus, meu Deus, por que me abandonaste?",
-    "Estão longe da minha salvação as palavras do meu gemido."
-   ],
-   "np": 1
-  },
-  {
-   "v": 3,
-   "l": [
-    "Meu Deus, clamo de dia, e não respondes;",
-    "de noite, e não tenho descanso."
-   ]
-  },
-  {
-   "v": 4,
-   "l": [
-    "Mas tu és santo,",
-    "entronizado sobre os louvores de Israel."
-   ]
-  },
-  {
-   "v": 5,
-   "l": [
-    "Em ti confiaram os nossos pais;",
-    "confiaram, e tu os libertaste."
-   ]
-  },
-  {
-   "v": 6,
-   "l": [
-    "A ti clamaram e foram salvos;",
-    "em ti confiaram e não ficaram envergonhados."
-   ]
-  },
-  {
-   "v": 7,
-   "l": [
-    "Eu, porém, sou um verme, e não um homem,",
-    "opróbrio dos homens e desprezado do povo."
-   ],
-   "np": 1
-  },
-  {
-   "v": 8,
-   "l": [
-    "Todos os que me veem zombam de mim;",
-    "torcem os lábios, meneiam a cabeça:"
-   ]
-  },
-  {
-   "v": 9,
-   "l": [
-    "Confiou no Senhor: que ele o livre;",
-    "que o salve, se lhe quer bem."
-   ]
-  },
-  {
-   "v": 10,
-   "l": [
-    "Mas foste tu que me tiraste do ventre,",
-    "que me deste confiança ao peito de minha mãe."
-   ],
-   "np": 1
-  },
-  {
-   "v": 11,
-   "l": [
-    "A ti fui entregue desde o seio materno;",
-    "desde o ventre de minha mãe, tu és o meu Deus."
-   ]
-  },
-  {
-   "v": 12,
-   "l": [
-    "Não te afastes de mim, porque a angústia está perto",
-    "e não há quem me ajude."
-   ]
-  },
-  {
-   "v": 13,
-   "l": [
-    "Cercam-me novilhos numerosos;",
-    "touros de Basã me rodeiam."
-   ],
-   "np": 1
-  },
-  {
-   "v": 14,
-   "l": [
-    "Abrem contra mim a boca,",
-    "como leão que despedaça e ruge."
-   ]
-  },
-  {
-   "v": 15,
-   "l": [
-    "Derramei-me como água,",
-    "e todos os meus ossos se desconjuntaram.",
-    "O meu coração tornou-se como cera,",
-    "derretendo-se dentro do meu peito."
-   ]
-  },
-  {
-   "v": 16,
-   "l": [
-    "A minha força secou como um caco,",
-    "e a língua se colou ao paladar;",
-    "e tu me deitas no pó da morte."
-   ]
-  },
-  {
-   "v": 17,
-   "l": [
-    "Cercam-me cães,",
-    "rodeia-me um bando de malfeitores;",
-    "trespassaram as minhas mãos e os meus pés."
-   ]
-  },
-  {
-   "v": 18,
-   "l": [
-    "Posso contar todos os meus ossos;",
-    "eles olham e me observam."
-   ]
-  },
-  {
-   "v": 19,
-   "l": [
-    "Repartem entre si as minhas vestes",
-    "e sobre a minha túnica lançam sortes."
-   ]
-  },
-  {
-   "v": 20,
-   "l": [
-    "Mas tu, Senhor, não te afastes;",
-    "minha força, apressa-te em socorrer-me."
-   ],
-   "np": 1
-  },
-  {
-   "v": 21,
-   "l": [
-    "Livra a minha alma da espada;",
-    "das garras do cão, a minha única."
-   ]
-  },
-  {
-   "v": 22,
-   "l": [
-    "Salva-me da boca do leão",
-    "e dos chifres dos búfalos — tu me respondeste."
-   ]
-  },
-  {
-   "v": 23,
-   "l": [
-    "Anunciarei o teu nome aos meus irmãos;",
-    "no meio da assembleia te louvarei."
-   ],
-   "np": 1
-  },
-  {
-   "v": 24,
-   "l": [
-    "Vós que temeis o Senhor, louvai-o;",
-    "toda a descendência de Jacó, glorificai-o;",
-    "temei-o, toda a descendência de Israel."
-   ]
-  },
-  {
-   "v": 25,
-   "l": [
-    "Porque não desprezou nem desdenhou a miséria do pobre,",
-    "nem escondeu dele a sua face;",
-    "quando a ele clamou, o ouviu."
-   ]
-  },
-  {
-   "v": 26,
-   "l": [
-    "De ti vem o meu louvor na grande assembleia;",
-    "cumprirei os meus votos diante dos que te temem."
-   ]
-  },
-  {
-   "v": 27,
-   "l": [
-    "Os pobres comerão e ficarão saciados;",
-    "louvarão o Senhor os que o buscam:",
-    "viva para sempre o vosso coração."
-   ]
-  },
-  {
-   "v": 28,
-   "l": [
-    "Hão de lembrar-se e voltar ao Senhor",
-    "todos os confins da terra;",
-    "diante dele se prostrarão",
-    "todas as famílias das nações."
-   ],
-   "np": 1
-  },
-  {
-   "v": 29,
-   "l": [
-    "Porque ao Senhor pertence o reino,",
-    "e ele domina sobre as nações."
-   ]
-  },
-  {
-   "v": 30,
-   "l": [
-    "Só a ele adorarão todos os poderosos da terra;",
-    "diante dele se prostrarão todos os que descem ao pó.",
-    "E a minha alma viverá para ele;"
-   ]
-  },
-  {
-   "v": 31,
-   "l": [
-    "a minha descendência o servirá.",
-    "Há de falar-se do Senhor à geração que vem;"
-   ]
-  },
-  {
-   "v": 32,
-   "l": [
-    "anunciarão a sua justiça",
-    "ao povo que há de nascer:",
-    "Eis o que o Senhor fez."
-   ]
-  }
+  {"v": 1, "t": "Ao mestre do coro. Sobre a corça da aurora. Salmo de Davi."},
+  {"v": 2, "l": ["Meu Deus, meu Deus, por que me abandonaste?", "Estão longe da minha salvação as palavras do meu gemido."], "np": 1},
+  {"v": 3, "l": ["Meu Deus, clamo de dia, e não respondes;", "de noite, e não tenho descanso."]},
+  {"v": 4, "l": ["Mas tu és santo,", "entronizado sobre os louvores de Israel."]},
+  {"v": 5, "l": ["Em ti confiaram os nossos pais;", "confiaram, e tu os libertaste."]},
+  {"v": 6, "l": ["A ti clamaram e foram salvos;", "em ti confiaram e não ficaram envergonhados."]},
+  {"v": 7, "l": ["Eu, porém, sou um verme, e não um homem,", "opróbrio dos homens e desprezado do povo."], "np": 1},
+  {"v": 8, "l": ["Todos os que me veem zombam de mim;", "torcem os lábios, meneiam a cabeça:"]},
+  {"v": 9, "l": ["Confiou no Senhor: que ele o livre;", "que o salve, se lhe quer bem."]},
+  {"v": 10, "l": ["Mas foste tu que me tiraste do ventre,", "que me deste confiança ao peito de minha mãe."], "np": 1},
+  {"v": 11, "l": ["A ti fui entregue desde o seio materno;", "desde o ventre de minha mãe, tu és o meu Deus."]},
+  {"v": 12, "l": ["Não te afastes de mim, porque a angústia está perto", "e não há quem me ajude."]},
+  {"v": 13, "l": ["Cercam-me novilhos numerosos;", "touros de Basã me rodeiam."], "np": 1},
+  {"v": 14, "l": ["Abrem contra mim a boca,", "como leão que despedaça e ruge."]},
+  {"v": 15, "l": ["Derramei-me como água,", "e todos os meus ossos se desconjuntaram.", "O meu coração tornou-se como cera,", "derretendo-se dentro do meu peito."]},
+  {"v": 16, "l": ["A minha força secou como um caco,", "e a língua se colou ao paladar;", "e tu me deitas no pó da morte."]},
+  {"v": 17, "l": ["Cercam-me cães,", "rodeia-me um bando de malfeitores;", "trespassaram as minhas mãos e os meus pés."]},
+  {"v": 18, "l": ["Posso contar todos os meus ossos;", "eles olham e me observam."]},
+  {"v": 19, "l": ["Repartem entre si as minhas vestes", "e sobre a minha túnica lançam sortes."]},
+  {"v": 20, "l": ["Mas tu, Senhor, não te afastes;", "minha força, apressa-te em socorrer-me."], "np": 1},
+  {"v": 21, "l": ["Livra da espada a minha vida;", "das garras do cão, a minha única."]},
+  {"v": 22, "l": ["Salva-me da boca do leão", "e dos chifres dos búfalos — tu me respondeste."]},
+  {"v": 23, "l": ["Anunciarei o teu nome aos meus irmãos;", "no meio da assembleia te louvarei."], "np": 1},
+  {"v": 24, "l": ["Vós que temeis o Senhor, louvai-o;", "toda a descendência de Jacó, glorificai-o;", "temei-o, toda a descendência de Israel."]},
+  {"v": 25, "l": ["Porque não desprezou nem desdenhou a miséria do pobre,", "nem escondeu dele a sua face;", "quando a ele clamou, o ouviu."]},
+  {"v": 26, "l": ["De ti vem o meu louvor na grande assembleia;", "cumprirei os meus votos diante dos que te temem."]},
+  {"v": 27, "l": ["Os pobres comerão e ficarão saciados;", "louvarão o Senhor os que o buscam:", "viva para sempre o vosso coração."]},
+  {"v": 28, "l": ["Hão de lembrar-se e voltar ao Senhor", "todos os confins da terra;", "diante dele se prostrarão", "todas as famílias das nações."], "np": 1},
+  {"v": 29, "l": ["Porque ao Senhor pertence o reino,", "e ele domina sobre as nações."]},
+  {"v": 30, "l": ["Comerão e se prostrarão todos os poderosos da terra;", "diante dele dobrarão o joelho todos os que descem ao pó,", "os que não podem conservar a vida."]},
+  {"v": 31, "l": ["Uma descendência o servirá;", "há de falar-se do Senhor à geração que vem."]},
+  {"v": 32, "l": ["Virão e anunciarão a sua justiça", "ao povo que há de nascer:", "foi ele quem o fez."]}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "O salmo da Paixão. Jesus di-lo na cruz, e os evangelistas descrevem a cena com as palavras dele; a corça da aurora seria a melodia por que se cantava.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 2,
-   "texto": "São Mateus e São Marcos conservam o grito em aramaico antes de o traduzirem. Quem o profere não deixa de chamar por Deus: chama-o duas vezes, e chama-lhe meu.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 9,
-   "texto": "São as palavras que, segundo São Mateus, os que passavam diziam ao pé da cruz.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n04",
-   "v": 17,
-   "texto": "A última linha é o lugar mais disputado do saltério: o hebraico recebido traz como leão as minhas mãos e os meus pés, mas as versões antigas, o grego e um manuscrito achado em Qumran leem trespassaram.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n05",
-   "v": 19,
-   "texto": "Os quatro Evangelhos referem este verso ao que fizeram os soldados; São João cita-o por extenso.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n06",
-   "v": 23,
-   "texto": "Aqui o salmo vira de repente, da súplica ao louvor, sem que nada se explique; a Epístola aos Hebreus põe este verso na boca de Cristo ressuscitado.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n07",
-   "v": 32,
-   "texto": "O salmo que começou no abandono termina na palavra fez, dita de uma obra cumprida; não se afasta muito do está consumado de São João.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 2, "texto": "Jesus clamou este versículo na cruz (Mt 27,46; Mc 15,34).", "origem": "revista do projeto antigo"},
+  {"id": "n02", "v": 13, "texto": "Basã, a leste do Jordão, era famosa pelos rebanhos bem nutridos dos seus pastos.", "origem": "nova"},
+  {"id": "n03", "v": 19, "texto": "Os quatro Evangelhos referem este verso aos soldados ao pé da cruz.", "origem": "revista do projeto antigo"}
  ],
- "comentarios": {}
+ "comentarios": {},
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "trespassaram",
+    "ref": "Sl 22,17",
+    "titulo": "«Trespassaram as minhas mãos e os meus pés» ou «como um leão, as minhas mãos e os meus pés»?",
+    "contexto": "O texto hebraico recebido diz *ka'ari*, «como um leão», e a frase fica sem verbo. Um manuscrito hebraico achado no deserto da Judeia (Nahal Hever) traz *ka'aru*, um verbo, e a Bíblia grega e a Vulgata leram «trespassaram» (*foderunt*). É assim que os Padres e a liturgia da Paixão leem o verso, e o lecionário do Brasil diz «transpassaram as minhas mãos e os meus pés».",
+    "opcoes": [
+     {"id": "a", "texto": "«trespassaram as minhas mãos e os meus pés»", "nota": "Com o manuscrito hebraico de Nahal Hever, a Bíblia grega, a Vulgata e a liturgia.", "recomendada": true},
+     {"id": "b", "texto": "«como um leão, as minhas mãos e os meus pés»", "nota": "O texto hebraico recebido ao pé da letra."}
+    ]
+   }
+  ]
+ }
 }

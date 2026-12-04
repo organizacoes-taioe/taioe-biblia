@@ -4,129 +4,24 @@
  "estado": "em preparo",
  "atualizado": "2026-12-04",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": null,
-   "de": 1
-  }
+  {"id": "1", "titulo": null, "de": 1}
  ],
  "texto": [
-  {
-   "v": 1,
-   "l": [
-    "De Davi.",
-    "O Senhor é minha luz e minha salvação: a quem temerei?",
-    "O Senhor é a fortaleza da minha vida: diante de quem tremerei?"
-   ]
-  },
-  {
-   "v": 2,
-   "l": [
-    "Quando os malfeitores avançam contra mim para devorar a minha carne,",
-    "são eles, meus adversários e inimigos, que tropeçam e caem."
-   ]
-  },
-  {
-   "v": 3,
-   "l": [
-    "Ainda que um exército acampe contra mim, o meu coração não temerá;",
-    "ainda que se levante guerra contra mim, mesmo assim confiarei."
-   ]
-  },
-  {
-   "v": 4,
-   "l": [
-    "Uma só coisa pedi ao Senhor, e é o que procuro:",
-    "habitar na casa do Senhor todos os dias da minha vida,",
-    "para contemplar a doçura do Senhor e visitar o seu templo."
-   ],
-   "np": 1
-  },
-  {
-   "v": 5,
-   "l": [
-    "Porque ele me esconderá na sua tenda no dia da desgraça;",
-    "ele me ocultará no esconderijo da sua tenda",
-    "e me erguerá sobre a rocha."
-   ]
-  },
-  {
-   "v": 6,
-   "l": [
-    "E agora a minha cabeça se ergue acima dos inimigos que me cercam;",
-    "imolarei na sua tenda sacrifícios de júbilo,",
-    "cantarei e salmodiarei ao Senhor."
-   ]
-  },
-  {
-   "v": 7,
-   "l": [
-    "Ouve, Senhor, a minha voz, que clama a ti;",
-    "tem piedade de mim e responde-me."
-   ],
-   "np": 1
-  },
-  {
-   "v": 8,
-   "l": [
-    "A teu respeito diz o meu coração: Buscai a minha face.",
-    "A tua face, Senhor, eu busco."
-   ]
-  },
-  {
-   "v": 9,
-   "l": [
-    "Não escondas de mim a tua face,",
-    "não repilas com ira o teu servo.",
-    "Tu és o meu auxílio: não me rejeites nem me abandones,",
-    "ó Deus da minha salvação."
-   ]
-  },
-  {
-   "v": 10,
-   "l": [
-    "Ainda que meu pai e minha mãe me abandonem,",
-    "o Senhor me acolherá."
-   ]
-  },
-  {
-   "v": 11,
-   "l": [
-    "Mostra-me, Senhor, o teu caminho",
-    "e guia-me por vereda plana, por causa dos que me espreitam."
-   ]
-  },
-  {
-   "v": 12,
-   "l": [
-    "Não me entregues à vontade dos meus adversários,",
-    "porque contra mim se levantaram testemunhas falsas, que respiram violência."
-   ]
-  },
-  {
-   "v": 13,
-   "l": [
-    "Creio que verei os bens do Senhor",
-    "na terra dos viventes."
-   ],
-   "np": 1
-  },
-  {
-   "v": 14,
-   "l": [
-    "Espera no Senhor, sê forte,",
-    "e fortaleça-se o teu coração;",
-    "espera no Senhor."
-   ]
-  }
+  {"v": 1, "l": ["De Davi.", "O Senhor é minha luz e minha salvação: a quem temerei?", "O Senhor é a fortaleza da minha vida: diante de quem tremerei?"]},
+  {"v": 2, "l": ["Quando os malfeitores avançam contra mim para devorar a minha carne,", "são eles, meus adversários e inimigos, que tropeçam e caem."]},
+  {"v": 3, "l": ["Ainda que um exército acampe contra mim, o meu coração não temerá;", "ainda que se levante guerra contra mim, mesmo assim confiarei."]},
+  {"v": 4, "l": ["Uma só coisa pedi ao Senhor, e é o que procuro:", "habitar na casa do Senhor todos os dias da minha vida,", "para contemplar a doçura do Senhor e meditar no seu templo."], "np": 1},
+  {"v": 5, "l": ["Porque ele me esconderá na sua tenda no dia da desgraça;", "ele me ocultará no esconderijo da sua tenda", "e me erguerá sobre a rocha."]},
+  {"v": 6, "l": ["E agora a minha cabeça se ergue acima dos inimigos que me cercam;", "imolarei na sua tenda sacrifícios de aclamação,", "cantarei e salmodiarei ao Senhor."]},
+  {"v": 7, "l": ["Ouve, Senhor, a minha voz, que clama a ti;", "tem piedade de mim e responde-me."], "np": 1},
+  {"v": 8, "l": ["A teu respeito diz o meu coração: Buscai a minha face.", "A tua face, Senhor, eu busco."]},
+  {"v": 9, "l": ["Não escondas de mim a tua face,", "não repilas com ira o teu servo.", "Tu és o meu auxílio: não me rejeites nem me abandones,", "ó Deus da minha salvação."]},
+  {"v": 10, "l": ["Ainda que meu pai e minha mãe me abandonem,", "o Senhor me acolherá."]},
+  {"v": 11, "l": ["Mostra-me, Senhor, o teu caminho", "e guia-me por vereda plana, por causa dos que me espreitam."]},
+  {"v": 12, "l": ["Não me entregues à vontade dos meus adversários,", "porque contra mim se levantaram testemunhas falsas, que respiram violência."]},
+  {"v": 13, "l": ["Creio que verei os bens do Senhor", "na terra dos viventes."], "np": 1},
+  {"v": 14, "l": ["Espera no Senhor, sê forte,", "e fortaleça-se o teu coração;", "espera no Senhor."]}
  ],
- "notas": [
-  {
-   "id": "n01",
-   "v": 8,
-   "texto": "O hebraico é abrupto: literalmente, de ti disse o meu coração: buscai a minha face. O coração do orante repete para si o convite de Deus e responde a ele.",
-   "origem": "projeto antigo"
-  }
- ],
+ "notas": [],
  "comentarios": {}
 }

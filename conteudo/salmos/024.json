@@ -4,111 +4,20 @@
  "estado": "em preparo",
  "atualizado": "2026-12-04",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": null,
-   "de": 1
-  }
+  {"id": "1", "titulo": null, "de": 1}
  ],
  "texto": [
-  {
-   "v": 1,
-   "l": [
-    "De Davi. Salmo.",
-    "Do Senhor é a terra e o que a enche,",
-    "o mundo e os que nele habitam."
-   ]
-  },
-  {
-   "v": 2,
-   "l": [
-    "Porque ele a fundou sobre os mares",
-    "e a firmou sobre as correntes."
-   ]
-  },
-  {
-   "v": 3,
-   "l": [
-    "Quem subirá ao monte do Senhor?",
-    "Quem ficará no seu lugar santo?"
-   ],
-   "np": 1
-  },
-  {
-   "v": 4,
-   "l": [
-    "O de mãos inocentes e coração puro,",
-    "que não entregou a alma à vaidade",
-    "nem jurou com engano."
-   ]
-  },
-  {
-   "v": 5,
-   "l": [
-    "Este receberá a bênção do Senhor",
-    "e a recompensa de Deus, seu salvador."
-   ]
-  },
-  {
-   "v": 6,
-   "l": [
-    "Esta é a geração dos que o buscam,",
-    "dos que buscam a face do Deus de Jacó."
-   ]
-  },
-  {
-   "v": 7,
-   "l": [
-    "Levantai, ó portas, as vossas cabeças;",
-    "erguei-vos, ó portais eternos,",
-    "e entrará o rei da glória."
-   ],
-   "np": 1
-  },
-  {
-   "v": 8,
-   "l": [
-    "Quem é este rei da glória?",
-    "O Senhor, forte e poderoso,",
-    "o Senhor, poderoso na batalha."
-   ]
-  },
-  {
-   "v": 9,
-   "l": [
-    "Levantai, ó portas, as vossas cabeças;",
-    "erguei-vos, ó portais eternos,",
-    "e entrará o rei da glória."
-   ]
-  },
-  {
-   "v": 10,
-   "l": [
-    "Quem é este rei da glória?",
-    "O Senhor dos exércitos:",
-    "ele é o rei da glória."
-   ]
-  }
+  {"v": 1, "l": ["De Davi. Salmo.", "Do Senhor é a terra e o que a enche,", "o mundo e os que nele habitam."]},
+  {"v": 2, "l": ["Porque ele a fundou sobre os mares", "e a firmou sobre as correntes."]},
+  {"v": 3, "l": ["Quem subirá ao monte do Senhor?", "Quem ficará no seu lugar santo?"], "np": 1},
+  {"v": 4, "l": ["O de mãos inocentes e coração puro,", "que não voltou a alma para o que é vão", "nem jurou com engano."]},
+  {"v": 5, "l": ["Este receberá a bênção do Senhor", "e a justiça de Deus, seu salvador."]},
+  {"v": 6, "l": ["Esta é a geração dos que o buscam,", "dos que buscam a tua face: este é Jacó."]},
+  {"v": 7, "l": ["Levantai, ó portas, as vossas cabeças;", "erguei-vos, ó portais eternos,", "e entrará o rei da glória."], "np": 1},
+  {"v": 8, "l": ["Quem é este rei da glória?", "O Senhor, forte e poderoso,", "o Senhor, poderoso na batalha."]},
+  {"v": 9, "l": ["Levantai, ó portas, as vossas cabeças;", "erguei-vos, ó portais eternos,", "e entrará o rei da glória."]},
+  {"v": 10, "l": ["Quem é este rei da glória?", "O Senhor dos exércitos:", "ele é o rei da glória."]}
  ],
- "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "São Paulo cita este verso na primeira Carta aos Coríntios, para resolver a questão das carnes vendidas no mercado.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 3,
-   "texto": "A mesma pergunta do Salmo 15, feita à entrada do santuário, e com a mesma espécie de resposta: condições de conduta, e não de rito.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 7,
-   "texto": "Cantava-se ao entrar a arca em Jerusalém, em diálogo entre quem vinha de fora e quem guardava as portas; a liturgia retomou-o para a Ascensão.",
-   "origem": "projeto antigo"
-  }
- ],
+ "notas": [],
  "comentarios": {}
 }
