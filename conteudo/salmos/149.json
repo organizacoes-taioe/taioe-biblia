@@ -4,88 +4,19 @@
  "estado": "em preparo",
  "atualizado": "2026-12-04",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": null,
-   "de": 1
-  }
+  {"id": "1", "titulo": null, "de": 1}
  ],
  "texto": [
-  {
-   "v": 1,
-   "l": [
-    "Aleluia.",
-    "Cantai ao Senhor um cântico novo,",
-    "o seu louvor na assembleia dos fiéis."
-   ],
-   "np": 1
-  },
-  {
-   "v": 2,
-   "l": [
-    "Alegre-se Israel no seu Criador,",
-    "exultem no seu rei os filhos de Sião."
-   ]
-  },
-  {
-   "v": 3,
-   "l": [
-    "Louvem o seu nome com danças,",
-    "cantem-lhe salmos com tamborim e cítara,"
-   ]
-  },
-  {
-   "v": 4,
-   "l": [
-    "porque o Senhor se compraz no seu povo",
-    "e coroa de salvação os humildes."
-   ]
-  },
-  {
-   "v": 5,
-   "l": [
-    "Exultem os fiéis na glória,",
-    "alegrem-se nos seus leitos."
-   ],
-   "np": 1
-  },
-  {
-   "v": 6,
-   "l": [
-    "Os louvores de Deus estejam na sua boca",
-    "e espadas de dois gumes nas suas mãos,"
-   ]
-  },
-  {
-   "v": 7,
-   "l": [
-    "para fazer vingança entre as nações",
-    "e castigos entre os povos,"
-   ]
-  },
-  {
-   "v": 8,
-   "l": [
-    "para prender os seus reis com grilhões",
-    "e os seus nobres com algemas de ferro,"
-   ]
-  },
-  {
-   "v": 9,
-   "l": [
-    "para executar contra eles a sentença escrita.",
-    "Esta é a glória de todos os seus fiéis.",
-    "Aleluia!"
-   ]
-  }
+  {"v": 1, "l": ["Aleluia.", "Cantai ao Senhor um cântico novo,", "o seu louvor na assembleia dos fiéis."], "np": 1},
+  {"v": 2, "l": ["Alegre-se Israel no seu Criador,", "exultem no seu rei os filhos de Sião."]},
+  {"v": 3, "l": ["Louvem o seu nome com danças,", "cantem-lhe salmos com tamborim e cítara,"]},
+  {"v": 4, "l": ["porque o Senhor se compraz no seu povo", "e coroa de salvação os humildes."]},
+  {"v": 5, "l": ["Exultem os fiéis na glória,", "alegrem-se nos seus leitos."], "np": 1},
+  {"v": 6, "l": ["Os louvores de Deus estejam na sua boca", "e a espada de dois gumes nas suas mãos,"]},
+  {"v": 7, "l": ["para fazer vingança entre as nações", "e castigos entre os povos,"]},
+  {"v": 8, "l": ["para prender os seus reis com grilhões", "e os seus nobres com algemas de ferro,"]},
+  {"v": 9, "l": ["para executar contra eles a sentença escrita.", "Esta é a glória de todos os seus fiéis.", "Aleluia!"]}
  ],
- "notas": [
-  {
-   "id": "n01",
-   "v": 6,
-   "texto": "Nota do tradutor: os versos 6 a 9 foram invocados, na Idade Média e depois, para justificar guerras; é leitura que o texto não autoriza. O salmo é um canto de festa, dançado e tocado, e a sentença escrita que se executa é a de Deus, não a de quem canta. A tradição cristã leu sempre a espada de dois gumes como a palavra — é assim que a Carta aos Hebreus e o Apocalipse a tomam —, e os Padres entenderam a vitória como a que se ganha sobre o próprio mal. Traduz-se aqui a letra, e registra-se a advertência.",
-   "origem": "projeto antigo"
-  }
- ],
+ "notas": [],
  "comentarios": {}
 }

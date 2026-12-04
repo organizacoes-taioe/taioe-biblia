@@ -4,123 +4,24 @@
  "estado": "em preparo",
  "atualizado": "2026-12-04",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": null,
-   "de": 1
-  }
+  {"id": "1", "titulo": null, "de": 1}
  ],
  "texto": [
-  {
-   "v": 1,
-   "l": [
-    "Salmo de Davi.",
-    "Senhor, ouve a minha oração;",
-    "na tua fidelidade, dá ouvidos à minha súplica;",
-    "na tua justiça, responde-me."
-   ],
-   "np": 1
-  },
-  {
-   "v": 2,
-   "l": [
-    "Não entres em juízo com o teu servo,",
-    "porque nenhum vivente é justo diante de ti."
-   ]
-  },
-  {
-   "v": 3,
-   "l": [
-    "Porque o inimigo persegue a minha alma,",
-    "abateu por terra a minha vida,",
-    "fez-me habitar nas trevas",
-    "como os que morreram há muito."
-   ],
-   "np": 1
-  },
-  {
-   "v": 4,
-   "l": [
-    "Desfalece em mim o meu espírito,",
-    "e dentro de mim o meu coração está perturbado."
-   ]
-  },
-  {
-   "v": 5,
-   "l": [
-    "Lembro-me dos dias antigos,",
-    "medito em todas as tuas obras,",
-    "considero o trabalho das tuas mãos."
-   ],
-   "np": 1
-  },
-  {
-   "v": 6,
-   "l": [
-    "Estendo para ti as minhas mãos;",
-    "a minha alma tem sede de ti como terra ressequida."
-   ]
-  },
-  {
-   "v": 7,
-   "l": [
-    "Responde-me depressa, Senhor:",
-    "o meu espírito desfalece.",
-    "Não escondas de mim o teu rosto,",
-    "para que eu não seja como os que descem à cova."
-   ],
-   "np": 1
-  },
-  {
-   "v": 8,
-   "l": [
-    "Faze-me ouvir de manhã a tua misericórdia,",
-    "porque em ti confio.",
-    "Mostra-me o caminho por onde devo andar,",
-    "porque a ti elevo a minha alma."
-   ]
-  },
-  {
-   "v": 9,
-   "l": [
-    "Livra-me dos meus inimigos, Senhor:",
-    "em ti me refugio."
-   ],
-   "np": 1
-  },
-  {
-   "v": 10,
-   "l": [
-    "Ensina-me a fazer a tua vontade,",
-    "porque tu és o meu Deus.",
-    "O teu bom espírito me conduza",
-    "por terra plana."
-   ]
-  },
-  {
-   "v": 11,
-   "l": [
-    "Por amor do teu nome, Senhor, dá-me vida;",
-    "na tua justiça, tira a minha alma da angústia."
-   ],
-   "np": 1
-  },
-  {
-   "v": 12,
-   "l": [
-    "E, na tua misericórdia, destrói os meus inimigos",
-    "e faze perecer todos os que oprimem a minha alma,",
-    "porque eu sou teu servo."
-   ]
-  }
+  {"v": 1, "l": ["Salmo de Davi.", "Senhor, ouve a minha oração;", "na tua fidelidade, dá ouvidos à minha súplica;", "na tua justiça, responde-me."], "np": 1},
+  {"v": 2, "l": ["Não entres em juízo com o teu servo,", "porque nenhum vivente é justo diante de ti."]},
+  {"v": 3, "l": ["Porque o inimigo me persegue,", "esmagou por terra a minha vida,", "fez-me habitar nas trevas", "como os que morreram há muito."], "np": 1},
+  {"v": 4, "l": ["Desfalece em mim o meu espírito,", "e dentro de mim o meu coração está desolado."]},
+  {"v": 5, "l": ["Lembro-me dos dias antigos,", "medito em todas as tuas obras,", "considero o trabalho das tuas mãos."], "np": 1},
+  {"v": 6, "l": ["Estendo para ti as minhas mãos;", "a minha alma tem sede de ti como terra ressequida."]},
+  {"v": 7, "l": ["Responde-me depressa, Senhor:", "o meu espírito desfalece.", "Não escondas de mim o teu rosto,", "para que eu não seja como os que descem à cova."], "np": 1},
+  {"v": 8, "l": ["Faze-me ouvir de manhã a tua misericórdia,", "porque em ti confio.", "Mostra-me o caminho por onde devo andar,", "porque a ti elevo a minha alma."]},
+  {"v": 9, "l": ["Livra-me dos meus inimigos, Senhor:", "em ti me refugio."], "np": 1},
+  {"v": 10, "l": ["Ensina-me a fazer a tua vontade,", "porque tu és o meu Deus.", "O teu bom espírito me conduza", "por terra plana."]},
+  {"v": 11, "l": ["Por amor do teu nome, Senhor, dá-me vida;", "na tua justiça, tira-me da angústia."], "np": 1},
+  {"v": 12, "l": ["E, na tua misericórdia, destrói os meus inimigos", "e faze perecer todos os que me oprimem,", "porque eu sou teu servo."]}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "Último dos sete salmos penitenciais. O verso 2 é dos mais citados por São Paulo e por Santo Agostinho, e é o fundamento do que a teologia chamaria justificação: diante de Deus, nenhum vivente é justo por si.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 1, "texto": "É o último dos sete salmos penitenciais, que a Igreja reza desde a Antiguidade para pedir perdão dos pecados.", "origem": "revista do projeto antigo: só os salmos penitenciais, como nos Sl 38 e 51"}
  ],
  "comentarios": {}
 }

@@ -4,185 +4,31 @@
  "estado": "em preparo",
  "atualizado": "2026-12-04",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": null,
-   "de": 1
-  }
+  {"id": "1", "titulo": null, "de": 1}
  ],
  "texto": [
-  {
-   "v": 1,
-   "l": [
-    "Louvor. De Davi.",
-    "Eu te exaltarei, meu Deus e meu rei,",
-    "e bendirei o teu nome para sempre."
-   ],
-   "np": 1
-  },
-  {
-   "v": 2,
-   "l": [
-    "Todos os dias te bendirei",
-    "e louvarei o teu nome para sempre."
-   ]
-  },
-  {
-   "v": 3,
-   "l": [
-    "Grande é o Senhor e muito digno de louvor;",
-    "a sua grandeza não se pode medir."
-   ]
-  },
-  {
-   "v": 4,
-   "l": [
-    "Uma geração louvará as tuas obras à outra",
-    "e anunciará os teus feitos poderosos."
-   ],
-   "np": 1
-  },
-  {
-   "v": 5,
-   "l": [
-    "Falarão do esplendor glorioso da tua majestade",
-    "e das tuas maravilhas."
-   ]
-  },
-  {
-   "v": 6,
-   "l": [
-    "Falarão do poder dos teus feitos temíveis,",
-    "e eu contarei a tua grandeza."
-   ]
-  },
-  {
-   "v": 7,
-   "l": [
-    "Proclamarão a lembrança da tua imensa bondade",
-    "e cantarão a tua justiça."
-   ]
-  },
-  {
-   "v": 8,
-   "l": [
-    "Clemente e misericordioso é o Senhor,",
-    "lento para a ira e cheio de bondade."
-   ],
-   "np": 1
-  },
-  {
-   "v": 9,
-   "l": [
-    "O Senhor é bom para todos,",
-    "e a sua ternura se estende a todas as suas obras."
-   ]
-  },
-  {
-   "v": 10,
-   "l": [
-    "Que todas as tuas obras te deem graças, Senhor,",
-    "e os teus fiéis te bendigam."
-   ]
-  },
-  {
-   "v": 11,
-   "l": [
-    "Falarão da glória do teu reino",
-    "e contarão o teu poder,"
-   ],
-   "np": 1
-  },
-  {
-   "v": 12,
-   "l": [
-    "para dar a conhecer aos filhos dos homens os teus feitos poderosos",
-    "e o esplendor glorioso do teu reino."
-   ]
-  },
-  {
-   "v": 13,
-   "l": [
-    "O teu reino é reino de todos os séculos,",
-    "e o teu domínio, de geração em geração.",
-    "Fiel é o Senhor em todas as suas palavras",
-    "e santo em todas as suas obras."
-   ]
-  },
-  {
-   "v": 14,
-   "l": [
-    "O Senhor sustenta todos os que caem",
-    "e levanta todos os que estão abatidos."
-   ],
-   "np": 1
-  },
-  {
-   "v": 15,
-   "l": [
-    "Os olhos de todos esperam em ti,",
-    "e tu lhes dás o alimento a seu tempo."
-   ]
-  },
-  {
-   "v": 16,
-   "l": [
-    "Abres a tua mão",
-    "e sacias de bênção tudo o que vive."
-   ]
-  },
-  {
-   "v": 17,
-   "l": [
-    "Justo é o Senhor em todos os seus caminhos",
-    "e santo em todas as suas obras."
-   ],
-   "np": 1
-  },
-  {
-   "v": 18,
-   "l": [
-    "Perto está o Senhor de todos os que o invocam,",
-    "de todos os que o invocam em verdade."
-   ]
-  },
-  {
-   "v": 19,
-   "l": [
-    "Cumpre o desejo dos que o temem,",
-    "ouve o seu clamor e os salva."
-   ]
-  },
-  {
-   "v": 20,
-   "l": [
-    "O Senhor guarda todos os que o amam,",
-    "mas destruirá todos os ímpios."
-   ]
-  },
-  {
-   "v": 21,
-   "l": [
-    "A minha boca proclamará o louvor do Senhor,",
-    "e toda carne bendiga o seu santo nome",
-    "para sempre."
-   ],
-   "np": 1
-  }
+  {"v": 1, "l": ["Louvor. De Davi.", "Eu te exaltarei, meu Deus e meu rei,", "e bendirei o teu nome para sempre."], "np": 1},
+  {"v": 2, "l": ["Todos os dias te bendirei", "e louvarei o teu nome para sempre."]},
+  {"v": 3, "l": ["Grande é o Senhor e muito digno de louvor;", "a sua grandeza não se pode medir."]},
+  {"v": 4, "l": ["Uma geração à outra louvará as tuas obras", "e anunciará os teus feitos poderosos."], "np": 1},
+  {"v": 5, "l": ["Meditarei no esplendor glorioso da tua majestade", "e nas tuas obras maravilhosas."]},
+  {"v": 6, "l": ["Falarão do poder dos teus feitos temíveis,", "e eu contarei a tua grandeza."]},
+  {"v": 7, "l": ["Proclamarão a lembrança da tua imensa bondade", "e cantarão a tua justiça."]},
+  {"v": 8, "l": ["Misericordioso e compassivo é o Senhor,", "lento para a ira e rico em bondade."], "np": 1},
+  {"v": 9, "l": ["O Senhor é bom para todos,", "e a sua compaixão se estende a todas as suas obras."]},
+  {"v": 10, "l": ["Que todas as tuas obras te deem graças, Senhor,", "e os teus fiéis te bendigam."]},
+  {"v": 11, "l": ["Falarão da glória do teu reino", "e contarão o teu poder,"], "np": 1},
+  {"v": 12, "l": ["para dar a conhecer aos filhos dos homens os seus feitos poderosos", "e o esplendor glorioso do seu reino."]},
+  {"v": 13, "l": ["O teu reino é reino de todos os séculos,", "e o teu domínio, de geração em geração.", "Fiel é o Senhor em todas as suas palavras", "e santo em todas as suas obras."]},
+  {"v": 14, "l": ["O Senhor sustenta todos os que caem", "e levanta todos os que estão abatidos."], "np": 1},
+  {"v": 15, "l": ["Os olhos de todos esperam em ti,", "e tu lhes dás o alimento a seu tempo."]},
+  {"v": 16, "l": ["Abres a tua mão", "e sacias o desejo de tudo o que vive."]},
+  {"v": 17, "l": ["Justo é o Senhor em todos os seus caminhos", "e santo em todas as suas obras."], "np": 1},
+  {"v": 18, "l": ["Perto está o Senhor de todos os que o invocam,", "de todos os que o invocam em verdade."]},
+  {"v": 19, "l": ["Cumpre o desejo dos que o temem,", "ouve o seu clamor e os salva."]},
+  {"v": 20, "l": ["O Senhor guarda todos os que o amam,", "mas destruirá todos os ímpios."]},
+  {"v": 21, "l": ["A minha boca proclamará o louvor do Senhor,", "e toda carne bendiga o seu santo nome", "para sempre."], "np": 1}
  ],
- "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "Último salmo atribuído a Davi e o único que traz por título a palavra louvor — tehilá, donde vem tehilim, o nome hebraico de todo o saltério. É alfabético, e falta-lhe no texto massorético o verso da letra nun; a Nova Vulgata restitui-o na segunda metade do versículo 13, segundo a versão grega e um manuscrito de Qumran.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 9,
-   "texto": "Para todos, sem distinção: é o verso em que o saltério vai mais longe na universalidade da bondade de Deus, e o que está por trás do mandamento de amar os inimigos.",
-   "origem": "projeto antigo"
-  }
- ],
+ "notas": [],
  "comentarios": {}
 }

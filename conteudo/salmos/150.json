@@ -4,73 +4,16 @@
  "estado": "em preparo",
  "atualizado": "2026-12-04",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": null,
-   "de": 1
-  }
+  {"id": "1", "titulo": null, "de": 1}
  ],
  "texto": [
-  {
-   "v": 1,
-   "l": [
-    "Aleluia.",
-    "Louvai o Senhor no seu santuário,",
-    "louvai-o no firmamento do seu poder."
-   ],
-   "np": 1
-  },
-  {
-   "v": 2,
-   "l": [
-    "Louvai-o pelos seus feitos poderosos,",
-    "louvai-o pela sua imensa grandeza."
-   ]
-  },
-  {
-   "v": 3,
-   "l": [
-    "Louvai-o ao som da trombeta,",
-    "louvai-o com a harpa e a cítara."
-   ],
-   "np": 1
-  },
-  {
-   "v": 4,
-   "l": [
-    "Louvai-o com tamborim e dança,",
-    "louvai-o com cordas e flauta."
-   ]
-  },
-  {
-   "v": 5,
-   "l": [
-    "Louvai-o com címbalos sonoros,",
-    "louvai-o com címbalos retumbantes."
-   ]
-  },
-  {
-   "v": 6,
-   "l": [
-    "Tudo o que respira louve o Senhor.",
-    "Aleluia!"
-   ],
-   "np": 1
-  }
+  {"v": 1, "l": ["Aleluia.", "Louvai a Deus no seu santuário,", "louvai-o no firmamento do seu poder."], "np": 1},
+  {"v": 2, "l": ["Louvai-o pelos seus feitos poderosos,", "louvai-o pela sua imensa grandeza."]},
+  {"v": 3, "l": ["Louvai-o ao som da trombeta,", "louvai-o com a harpa e a cítara."], "np": 1},
+  {"v": 4, "l": ["Louvai-o com tamborim e dança,", "louvai-o com cordas e flauta."]},
+  {"v": 5, "l": ["Louvai-o com címbalos sonoros,", "louvai-o com címbalos retumbantes."]},
+  {"v": 6, "l": ["Tudo o que respira louve o Senhor.", "Aleluia!"], "np": 1}
  ],
- "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "O último salmo não pede nada e não conta nada: é só o mandato de louvar, repetido dez vezes em seis versículos, com a orquestra inteira do templo. Serve de doxologia final a todo o saltério, que abriu com um homem sozinho meditando na lei e fecha com tudo o que respira.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 6,
-   "texto": "Tudo o que respira: o hebraico diz toda a respiração, kol ha-neshamá. Nem todo o povo, nem todo o fiel — tudo o que tem fôlego. É a última palavra do saltério, e a mais larga.",
-   "origem": "projeto antigo"
-  }
- ],
+ "notas": [],
  "comentarios": {}
 }
