@@ -30,18 +30,18 @@
 ## Como se procurou
 
 - `BASE.md` e `base/` lidos: Teodoreto, Atanásio, Cirilo de Alexandria, Cassiodoro, Tomás e Agostinho entraram a partir dali (originais cortados por script).
-- Corpus Corporum (`mlat.uzh.ch`): baixados e varridos pelas notas «(Psal. XXIII, n)» Ambrósio (14 obras), Gregório Magno, Bernardo (15 obras), Beda, Pedro Crisólogo e Leão Magno: entraram Ambrósio (*Lucas* II, 37 e *Sobre a fé* IV, 2) e Bernardo (*Sermões diversos* 60 e *Sobre o amor de Deus* IV, 11).
+- Corpus Corporum (`mlat.uzh.ch`): baixados e varridos pelas notas «(Psal. XXIII, n)» Ambrósio (14 obras), Gregório Magno, Bernardo (15 obras), Beda, Pedro Crisólogo e Leão Magno (estes três sem nenhuma citação do salmo): entraram Ambrósio (*Lucas* II, 37 e *Sobre a fé* IV, 2) e Bernardo (*Sermões diversos* 60 e *Sobre o amor de Deus* IV, 11).
 - Magistério: catequese de João Paulo II de 20/6/2001 (Laudes de terça, 1ª semana; vatican.va, italiano), três trechos curtos.
 
 ## O que não existe ou ficou de fora
 
 - Cirilo de Jerusalém (*Catequese* 14, a Ascensão) e Gregório de Nissa (*Sobre a Ascensão*, o Sl 24,7 lido da subida de Cristo): grego não achado em texto corrido; fica a pista.
-- Ambrósio, Gregório Magno (*Homilia* 34: o nome de Gabriel e o «Senhor poderoso na batalha»), Bernardo (*Ascensão*, *Dedicação*) citam o salmo de passagem ou só pelo «attollite portas, principes»; deixados por dependerem de palavra ausente do nosso texto («principes») ou por serem alegoria solta.
+- Gregório Magno (*Homilia* 34, n. 9: o nome de Gabriel e o «Senhor poderoso na batalha»), Ambrósio (*Exposição do Sl 118*, *Cântico*) e Bernardo (*Ascensão*, *Dedicação*) citam o salmo de passagem ou pelo «tollite portas, principes» (palavra ausente do nosso texto); deixados.
 - Basílio, Crisóstomo, Gregório de Nissa, Hilário: não comentam o salmo. Newman e Francisco de Sales: nada verificável sobre este salmo.
 - Escrivá: a pista de *Caminho* 760 cita o Sl 23 (hebr.), não o 24; deixada. Catecismo §§ 559, 2582, 2628: só citam o salmo em nota ou de passagem; deixados.
-- Agostinho: três trechos (vv. 3–4, 8, 10), o quarto do total; o resto da enarratio é a ressurreição e a «clarificação» do Senhor.
+- Agostinho: três trechos (vv. 3–4, 8, 10), o equivalente a um sexto do total; o resto da enarratio é a ressurreição e a «clarificação» do Senhor.
 
 ## Para outros salmos
 
-- Sl 25: Ambrósio, *Sobre a penitência* (o Sl 24 Vulgata como exemplo de quem «espera»); Bernardo, *Sermões diversos*.
-- Sl 26,6 (*Lavabo*): ver o relatório do Sl 26.
+- Lc 2,1 (o recenseamento do Natal): Ambrósio, *Lucas* II, 37 (já usado aqui, no Sl 24,1: se Lucas 2 for pesquisado, não repetir).
+- Sl 25 e 26: ver os relatórios respectivos.
