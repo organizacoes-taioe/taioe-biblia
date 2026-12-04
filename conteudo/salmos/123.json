@@ -1,0 +1,19 @@
+{
+ "livro": "salmos",
+ "cap": 123,
+ "estado": "em preparo",
+ "atualizado": "2026-12-04",
+ "trechos": [
+  {"id": "1", "titulo": null, "de": 1}
+ ],
+ "texto": [
+  {"v": 1, "l": ["Cântico das subidas.", "A ti levanto os meus olhos,", "a ti, que habitas nos céus."], "np": 1},
+  {"v": 2, "l": ["Eis que, como os olhos dos servos", "na mão dos seus senhores,", "como os olhos da serva", "na mão da sua senhora,", "assim os nossos olhos no Senhor nosso Deus,", "até que tenha piedade de nós."], "np": 1},
+  {"v": 3, "l": ["Tem piedade de nós, Senhor, tem piedade de nós,", "porque estamos fartos de desprezo."], "np": 1},
+  {"v": 4, "l": ["A nossa alma está farta", "do escárnio dos que vivem tranquilos,", "do desprezo dos soberbos."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 2, "apos": "senhores", "texto": "Os servos ficavam atentos à mão do senhor: dela vinha, por um gesto, a ordem, e dela vinha o sustento.", "origem": "revista do projeto antigo: só o costume"}
+ ],
+ "comentarios": {}
+}

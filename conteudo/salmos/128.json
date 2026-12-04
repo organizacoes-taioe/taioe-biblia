@@ -1,0 +1,19 @@
+{
+ "livro": "salmos",
+ "cap": 128,
+ "estado": "em preparo",
+ "atualizado": "2026-12-04",
+ "trechos": [
+  {"id": "1", "titulo": null, "de": 1}
+ ],
+ "texto": [
+  {"v": 1, "l": ["Cântico das subidas.", "Feliz todo o que teme o Senhor", "e anda nos seus caminhos."], "np": 1},
+  {"v": 2, "l": ["Comerás do trabalho das tuas mãos:", "feliz serás, e tudo te irá bem."]},
+  {"v": 3, "l": ["A tua mulher será como videira fecunda", "no interior da tua casa;", "os teus filhos, como rebentos de oliveira", "ao redor da tua mesa."], "np": 1},
+  {"v": 4, "l": ["Assim será abençoado o homem", "que teme o Senhor."]},
+  {"v": 5, "l": ["Abençoe-te o Senhor desde Sião,", "e vejas o bem de Jerusalém", "todos os dias da tua vida,"], "np": 1},
+  {"v": 6, "l": ["e vejas os filhos dos teus filhos.", "Paz sobre Israel!"]}
+ ],
+ "notas": [],
+ "comentarios": {}
+}

@@ -1,0 +1,18 @@
+{
+ "livro": "salmos",
+ "cap": 131,
+ "estado": "em preparo",
+ "atualizado": "2026-12-04",
+ "trechos": [
+  {"id": "1", "titulo": null, "de": 1}
+ ],
+ "texto": [
+  {"v": 1, "l": ["Cântico das subidas. De Davi.", "Senhor, o meu coração não se ensoberbeceu,", "nem os meus olhos se levantaram;", "não andei em coisas grandes", "nem em maravilhas acima de mim."], "np": 1},
+  {"v": 2, "l": ["Antes acalmei e aquietei a minha alma,", "como criança desmamada no colo de sua mãe;", "como criança desmamada está em mim a minha alma."], "np": 1},
+  {"v": 3, "l": ["Espere Israel no Senhor,", "desde agora e para sempre."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 2, "apos": "mãe", "texto": "As crianças eram desmamadas tarde, por volta dos três anos. A desmamada já não busca o peito: fica no colo da mãe só para estar com ela.", "origem": "revista do projeto antigo: só o costume"}
+ ],
+ "comentarios": {}
+}

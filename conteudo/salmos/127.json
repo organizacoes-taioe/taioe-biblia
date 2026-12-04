@@ -1,0 +1,20 @@
+{
+ "livro": "salmos",
+ "cap": 127,
+ "estado": "em preparo",
+ "atualizado": "2026-12-04",
+ "trechos": [
+  {"id": "1", "titulo": null, "de": 1}
+ ],
+ "texto": [
+  {"v": 1, "l": ["Cântico das subidas. De Salomão.", "Se o Senhor não edificar a casa,", "em vão trabalham os que a edificam.", "Se o Senhor não guardar a cidade,", "em vão vigia a sentinela."], "np": 1},
+  {"v": 2, "l": ["Em vão vos levantais antes da aurora", "e vos deitais tarde,", "vós que comeis o pão da fadiga,", "pois ele o dá aos seus amados enquanto dormem."]},
+  {"v": 3, "l": ["Eis que os filhos são herança do Senhor,", "e recompensa, o fruto do ventre."], "np": 1},
+  {"v": 4, "l": ["Como flechas na mão de um guerreiro,", "assim são os filhos da juventude."]},
+  {"v": 5, "l": ["Feliz o homem que encheu deles a sua aljava:", "não será envergonhado quando disputar", "com os inimigos à porta."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 5, "apos": "porta", "texto": "À porta da cidade se faziam os julgamentos e se resolviam as disputas.", "origem": "nova: costume (a nota do v. 2, de leitura discutida, saiu)"}
+ ],
+ "comentarios": {}
+}

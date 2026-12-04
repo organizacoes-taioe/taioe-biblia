@@ -1,0 +1,23 @@
+{
+ "livro": "salmos",
+ "cap": 130,
+ "estado": "em preparo",
+ "atualizado": "2026-12-04",
+ "trechos": [
+  {"id": "1", "titulo": null, "de": 1}
+ ],
+ "texto": [
+  {"v": 1, "l": ["Cântico das subidas.", "Das profundezas clamo a ti, Senhor."], "np": 1},
+  {"v": 2, "l": ["Senhor, ouve a minha voz;", "estejam os teus ouvidos atentos", "à voz da minha súplica."]},
+  {"v": 3, "l": ["Se levares em conta as culpas, Senhor,", "Senhor, quem subsistirá?"], "np": 1},
+  {"v": 4, "l": ["Mas em ti está o perdão,", "para que te temam."]},
+  {"v": 5, "l": ["Espero no Senhor, a minha alma espera,", "e confio na sua palavra."], "np": 1},
+  {"v": 6, "l": ["A minha alma aguarda o Senhor", "mais do que os guardas pela aurora,", "mais do que os guardas pela aurora."]},
+  {"v": 7, "l": ["Espere Israel no Senhor,", "porque no Senhor está a misericórdia", "e nele, copiosa redenção."], "np": 1},
+  {"v": 8, "l": ["E ele redimirá Israel", "de todas as suas culpas."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Senhor", "texto": "É o sexto dos sete salmos penitenciais, e a Igreja o reza pelos defuntos. Em latim é conhecido pelas primeiras palavras: De profundis.", "origem": "revista do projeto antigo: só a liturgia (a nota do v. 4, de interpretação, saiu)"}
+ ],
+ "comentarios": {}
+}

@@ -1,0 +1,24 @@
+{
+ "livro": "salmos",
+ "cap": 129,
+ "estado": "em preparo",
+ "atualizado": "2026-12-04",
+ "trechos": [
+  {"id": "1", "titulo": null, "de": 1}
+ ],
+ "texto": [
+  {"v": 1, "l": ["Cântico das subidas.", "Muito me atormentaram desde a minha juventude", "— diga-o agora Israel —,"], "np": 1},
+  {"v": 2, "l": ["muito me atormentaram desde a minha juventude,", "mas não prevaleceram contra mim."]},
+  {"v": 3, "l": ["Sobre as minhas costas araram os lavradores", "e abriram longos sulcos."]},
+  {"v": 4, "l": ["O Senhor é justo:", "cortou as cordas dos ímpios."]},
+  {"v": 5, "l": ["Fiquem envergonhados e recuem", "todos os que odeiam Sião."], "np": 1},
+  {"v": 6, "l": ["Sejam como a erva dos telhados,", "que seca antes de ser arrancada,"]},
+  {"v": 7, "l": ["com que o segador não enche a mão", "nem o braço o que faz os feixes,"]},
+  {"v": 8, "l": ["e não dizem os que passam:", "A bênção do Senhor seja sobre vós;", "nós vos abençoamos em nome do Senhor."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 6, "apos": "telhados", "texto": "Os telhados eram planos e cobertos de terra: a erva que brotava ali secava logo, sem raiz.", "origem": "nova: costume"},
+  {"id": "n02", "v": 8, "texto": "Era a saudação que os que passavam davam aos ceifeiros na colheita.", "origem": "revista do projeto antigo: só o costume"}
+ ],
+ "comentarios": {}
+}

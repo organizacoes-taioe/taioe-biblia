@@ -1,0 +1,34 @@
+{
+ "livro": "salmos",
+ "cap": 132,
+ "estado": "em preparo",
+ "atualizado": "2026-12-04",
+ "trechos": [
+  {"id": "1", "titulo": null, "de": 1}
+ ],
+ "texto": [
+  {"v": 1, "l": ["Cântico das subidas.", "Lembra-te, Senhor, de Davi", "e de toda a sua aflição:"], "np": 1},
+  {"v": 2, "l": ["como jurou ao Senhor", "e fez voto ao Poderoso de Jacó:"]},
+  {"v": 3, "l": ["Não entrarei na tenda da minha casa,", "não subirei ao leito do meu descanso,"]},
+  {"v": 4, "l": ["não darei sono aos meus olhos", "nem repouso às minhas pálpebras,"]},
+  {"v": 5, "l": ["até que encontre lugar para o Senhor,", "morada para o Poderoso de Jacó."]},
+  {"v": 6, "l": ["Eis que ouvimos falar dela em Éfrata,", "encontramo-la nos campos de Jaar."], "np": 1},
+  {"v": 7, "l": ["Entremos na sua morada,", "prostremo-nos diante do escabelo dos seus pés."]},
+  {"v": 8, "l": ["Levanta-te, Senhor, e vem para o teu repouso,", "tu e a arca do teu poder."]},
+  {"v": 9, "l": ["Vistam-se de justiça os teus sacerdotes", "e exultem os teus fiéis."]},
+  {"v": 10, "l": ["Por amor de Davi, teu servo,", "não rejeites a face do teu ungido."]},
+  {"v": 11, "l": ["Jurou o Senhor a Davi", "a verdade, e não voltará atrás:", "Do fruto do teu ventre", "porei sobre o teu trono."], "np": 1},
+  {"v": 12, "l": ["Se os teus filhos guardarem a minha aliança", "e o testemunho que eu lhes ensinar,", "também os seus filhos, para sempre,", "se sentarão sobre o teu trono."]},
+  {"v": 13, "l": ["Porque o Senhor escolheu Sião,", "desejou-a para sua morada:"], "np": 1},
+  {"v": 14, "l": ["Este é o meu repouso para sempre;", "aqui habitarei, porque a desejei."]},
+  {"v": 15, "l": ["Abençoarei com fartura os seus víveres,", "saciarei de pão os seus pobres."]},
+  {"v": 16, "l": ["Vestirei de salvação os seus sacerdotes,", "e os seus fiéis exultarão de alegria."]},
+  {"v": 17, "l": ["Ali farei brotar o poder de Davi;", "preparei uma lâmpada para o meu ungido."], "np": 1},
+  {"v": 18, "l": ["Cobrirei de vergonha os seus inimigos,", "mas sobre ele florescerá a sua coroa."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 6, "texto": "Fala-se da arca, sem a nomear. Éfrata é a região de Belém, a terra de Davi; Jaar é Quiriat-Jearim, onde a arca ficou vinte anos depois de voltar dos filisteus, até que Davi a levou a Jerusalém.", "origem": "revista do projeto antigo: mais Éfrata"},
+  {"id": "n02", "v": 17, "apos": "ungido", "texto": "A lâmpada é a imagem da descendência de Davi, que Deus prometeu nunca deixar apagar-se.", "origem": "revista do projeto antigo: sem o Benedictus, que fala do poder, não da lâmpada"}
+ ],
+ "comentarios": {}
+}
