@@ -25,6 +25,8 @@
  "Antíoco de São Sabas": {"sobre": "monge da Laura de São Sabas (séc. VII), na Palestina", "oriental": true},
  "Arnóbio, o Jovem": {"sobre": "monge e comentador dos Salmos (séc. V); escritor eclesiástico, não canonizado", "oriental": false},
  "Atão de Vercelli": {"sobre": "bispo de Vercelli (c. 885–961)", "oriental": false},
+ "Autor antigo (pseudo-Basílio)": {"sobre": "homilia grega (séc. IV–V?) transmitida entre as obras de São Basílio", "oriental": true},
+ "Autor antigo (obra atribuída a São Basílio)": {"sobre": "homilia grega (séc. IV–V?) transmitida entre as obras de São Basílio", "oriental": true, "usar": "Autor antigo (pseudo-Basílio)"},
  "Autor antigo (pseudo-Jerônimo)": {"sobre": "comentário anônimo (séc. VII–VIII?) transmitido entre as obras de São Jerônimo", "oriental": false},
  "Bem-aventurado Guerrico de Igny": {"sobre": "monge cisterciense (c. 1080–1157), discípulo de São Bernardo, abade de Igny", "oriental": false},
  "Bem-aventurado Isaac de Stella": {"sobre": "monge cisterciense (c. 1100–c. 1170), abade de L’Étoile", "oriental": false},
