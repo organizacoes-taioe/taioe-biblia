@@ -25,7 +25,7 @@
 
 ## Como se procurou
 
-- Lidos o `BASE.md` e o `base/` (Agostinho, Hilário, Cassiodoro, Crisóstomo, Teodoreto, Bruno de Segni, Afonso, Atanásio, Orígenes, Eusébio, Arnóbio). Dos latinos de `base/` ficaram de fora Bruno de Segni, Arnóbio (semipelagiano), Pedro Lombardo e Belarmino (OCR): leem o texto da Vulgata («retribues...») ou entram em polêmica antiariana.
+- Lidos o `BASE.md` e o `base/` (Agostinho, Hilário, Cassiodoro, Crisóstomo, Teodoreto, Bruno de Segni, Afonso, Atanásio, Arnóbio; Orígenes e Eusébio só percorridos). Dos latinos de `base/` ficaram de fora Bruno de Segni, Arnóbio (semipelagiano), Pedro Lombardo e Belarmino (OCR): leem o texto da Vulgata («retribues...») ou entram em polêmica antiariana.
 - Fora do `base/`: varredura do texto latino (Corpus Corporum, baixado em `c/lat/`) de Bernardo (obras 11189–11260 e as cartas), Gregório Magno (*Moralia*, *Hom. Ez.*, *Reg. past.*, cartas) e Cassiano (*Instituições*, *Conferências*) por «non est exaltatum cor», «mirabilibus super me», «ablactat»; Bento da The Latin Library; Teresinha da edição de 1912 no Wikisource; Bento XVI e o Catecismo do vatican.va. Os `original` foram cortados por script, sem retoque além de tirar números de coluna, de nota e de página.
 - Tradução nossa, do original (Bento XVI e o Catecismo: do italiano e do português europeu, em português do Brasil, sem mesóclise).
 
