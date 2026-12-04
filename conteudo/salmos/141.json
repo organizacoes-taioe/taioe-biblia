@@ -1,0 +1,25 @@
+{
+ "livro": "salmos",
+ "cap": 141,
+ "estado": "em preparo",
+ "atualizado": "2026-12-04",
+ "trechos": [
+  {"id": "1", "titulo": null, "de": 1}
+ ],
+ "texto": [
+  {"v": 1, "l": ["Salmo de Davi.", "Senhor, clamo a ti: vem depressa a mim;", "escuta a minha voz quando clamo a ti."], "np": 1},
+  {"v": 2, "l": ["Suba a minha oração como incenso diante de ti,", "e as minhas mãos levantadas, como o sacrifício da tarde."]},
+  {"v": 3, "l": ["Põe, Senhor, uma guarda à minha boca", "e uma sentinela à porta dos meus lábios."], "np": 1},
+  {"v": 4, "l": ["Não inclines o meu coração a palavras más,", "a cometer ações perversas", "com os homens que praticam a iniquidade;", "e que eu não coma das suas delícias."]},
+  {"v": 5, "l": ["Que o justo me fira, é bondade, e me corrija:", "é óleo sobre a cabeça, que a minha cabeça não recuse;", "pois ainda a minha oração é contra as suas maldades."], "np": 1},
+  {"v": 6, "l": ["Quando os seus juízes forem lançados do alto da rocha,", "ouvirão as minhas palavras, porque são suaves."]},
+  {"v": 7, "l": ["Como quem fende e rompe a terra,", "assim os nossos ossos foram espalhados", "à boca do abismo."]},
+  {"v": 8, "l": ["Mas para ti, Senhor Deus, se voltam os meus olhos;", "em ti me refugio: não deixes perder-se a minha vida."], "np": 1},
+  {"v": 9, "l": ["Guarda-me do laço que me armaram", "e das armadilhas dos que praticam a iniquidade."]},
+  {"v": 10, "l": ["Caiam os ímpios nas suas próprias redes,", "enquanto eu passo ao largo."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 2, "apos": "tarde", "texto": "O sacrifício da tarde era a oferta que se queimava todos os dias no templo, ao entardecer, junto com o incenso.", "origem": "nova: costume (as notas das Vésperas e da correção saíram)"}
+ ],
+ "comentarios": {}
+}

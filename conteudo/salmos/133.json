@@ -1,0 +1,18 @@
+{
+ "livro": "salmos",
+ "cap": 133,
+ "estado": "em preparo",
+ "atualizado": "2026-12-04",
+ "trechos": [
+  {"id": "1", "titulo": null, "de": 1}
+ ],
+ "texto": [
+  {"v": 1, "l": ["Cântico das subidas. De Davi.", "Eis como é bom e como é suave", "que os irmãos vivam unidos!"], "np": 1},
+  {"v": 2, "l": ["É como o óleo precioso sobre a cabeça,", "que desce pela barba, a barba de Aarão,", "que desce sobre a gola das suas vestes."], "np": 1},
+  {"v": 3, "l": ["É como o orvalho do Hermon,", "que desce sobre os montes de Sião.", "Porque ali o Senhor ordenou a bênção:", "a vida para sempre."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 3, "apos": "Hermon", "texto": "O Hermon é o monte mais alto da região, ao norte, conhecido pelo orvalho abundante; Sião fica longe dele, no sul.", "origem": "nova: lugar (a nota do óleo e da vida comum saiu)"}
+ ],
+ "comentarios": {}
+}

@@ -1,0 +1,24 @@
+{
+ "livro": "salmos",
+ "cap": 142,
+ "estado": "em preparo",
+ "atualizado": "2026-12-04",
+ "trechos": [
+  {"id": "1", "titulo": null, "de": 1}
+ ],
+ "texto": [
+  {"v": 1, "t": "Poema de Davi, quando estava na caverna. Oração."},
+  {"v": 2, "l": ["Com a minha voz clamo ao Senhor,", "com a minha voz suplico ao Senhor."], "np": 1},
+  {"v": 3, "l": ["Derramo diante dele o meu lamento,", "diante dele exponho a minha angústia."]},
+  {"v": 4, "l": ["Quando desfalece em mim o meu espírito,", "tu conheces o meu caminho.", "No caminho por onde ando", "esconderam um laço para mim."], "np": 1},
+  {"v": 5, "l": ["Olho para a direita e vejo:", "não há quem me reconheça.", "Não tenho para onde fugir,", "não há quem cuide da minha vida."]},
+  {"v": 6, "l": ["Clamo a ti, Senhor, e digo: Tu és o meu refúgio,", "a minha porção na terra dos viventes."], "np": 1},
+  {"v": 7, "l": ["Atende ao meu clamor,", "porque estou muito abatido.", "Livra-me dos que me perseguem,", "porque são mais fortes do que eu."]},
+  {"v": 8, "l": ["Tira-me da prisão,", "para que eu dê graças ao teu nome.", "Os justos me rodearão", "quando me fizeres bem."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "caverna", "texto": "Davi escondeu-se em cavernas quando fugia do rei Saul.", "origem": "nova: situa o leitor"},
+  {"id": "n02", "v": 5, "apos": "vejo", "texto": "À direita ficava, no tribunal, o lugar do defensor. Olhar para a direita e não ver ninguém é dizer que não há quem tome a sua causa.", "origem": "projeto antigo"}
+ ],
+ "comentarios": {}
+}

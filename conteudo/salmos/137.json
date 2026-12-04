@@ -1,0 +1,26 @@
+{
+ "livro": "salmos",
+ "cap": 137,
+ "estado": "em preparo",
+ "atualizado": "2026-12-04",
+ "trechos": [
+  {"id": "1", "titulo": null, "de": 1}
+ ],
+ "texto": [
+  {"v": 1, "l": ["Junto aos rios da Babilônia,", "ali nos sentávamos e chorávamos,", "lembrando-nos de Sião."], "np": 1},
+  {"v": 2, "l": ["Nos salgueiros que há no meio dela", "penduramos as nossas cítaras."]},
+  {"v": 3, "l": ["Porque ali os que nos levaram cativos", "pediam-nos cânticos,", "e os nossos opressores, alegria:", "Cantai-nos um dos cânticos de Sião!"]},
+  {"v": 4, "l": ["Como cantaremos o cântico do Senhor", "em terra estrangeira?"]},
+  {"v": 5, "l": ["Se eu me esquecer de ti, Jerusalém,", "que a minha mão direita se esqueça."], "np": 1},
+  {"v": 6, "l": ["Que a minha língua se cole ao paladar,", "se eu não me lembrar de ti,", "se não puser Jerusalém", "acima de toda a minha alegria."]},
+  {"v": 7, "l": ["Lembra-te, Senhor, dos filhos de Edom,", "que no dia de Jerusalém diziam:", "Arrasai, arrasai até os alicerces!"], "np": 1},
+  {"v": 8, "l": ["Filha da Babilônia, a devastada:", "feliz quem te pagar", "o que nos fizeste."]},
+  {"v": 9, "l": ["Feliz quem agarrar os teus pequenos", "e os esmagar contra a rocha."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Babilônia", "texto": "O exílio na Babilônia durou de 587 a 538 antes de Cristo: os judeus foram levados para lá depois que os babilônios destruíram Jerusalém.", "origem": "revista do projeto antigo: só a história"},
+  {"id": "n02", "v": 7, "apos": "Edom", "texto": "Edom, povo vizinho e aparentado com Israel, aplaudiu e ajudou os babilônios na destruição de Jerusalém.", "origem": "nova: história"},
+  {"id": "n03", "v": 9, "texto": "Nota do tradutor: traduz-se aqui o verso como está, sem atenuar.", "origem": "revista do projeto antigo: só a nota do tradutor, como no Sl 109"}
+ ],
+ "comentarios": {}
+}
