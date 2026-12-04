@@ -1,0 +1,55 @@
+# Pré-pesquisa: exodo 4
+
+Gerado por `pesquisa/ferramentas/base-indice.py`; não editar à mão. Os textos estão em `base/`,
+na língua original, cortados para este capítulo. A pesquisa do capítulo parte daqui e procura o
+que não é óbvio (`CAPITULO.md`, etapa 6).
+
+24 fontes, 8 orientais.
+
+| autor e obra | passagem | cobre | oriental | arquivo |
+|---|---|---|---|---|
+| Santo Agostinho, Locutiones in Heptateuchum II (Êxodo) | Êx 4; Locutiones in Hept. II, 9 entradas | todas as entradas deste capítulo (só gramática e idiomatismos da Vetus Latina) |  | [agostinho-locutiones-in-heptateuchum-2.md](base/agostinho-locutiones-in-heptateuchum-2.md) (4 KB) |
+| Santo Agostinho, Quaestiones in Heptateuchum II (Êxodo) | Êx 4; Quaest. in Hept. II, qq. 7…17 (7 trechos) | todas as questões de Agostinho cuja referência cai neste capítulo (convertida da Vulgata para a Nova Vulgata); questão com referências em dois capítulos aparece nos dois |  | [agostinho-quaestiones-in-heptateuchum-2.md](base/agostinho-quaestiones-in-heptateuchum-2.md) (9 KB) |
+| Santo Ambrósio, passagens sobre o Êxodo | Êx 4; 10 trecho(s) (colunas da PL no rótulo de cada um) | Êx 4: só os parágrafos de outras obras em que cita ou comenta este capítulo (corte por palavra-chave ou por nota de Migne: aproximado) |  | [ambrosio-passagens-sobre-o-exodo.md](base/ambrosio-passagens-sobre-o-exodo.md) (6 KB) |
+| Aphrahat, Demonstration 17: On the Messiah, that he is the Son of God - ܬܚܘܝܬܐ ܕܢܚܘܐ ܥܠ ܡܫܝܚܐ ܕܒܪܗ ܗ | Êx 4 (vv. 22, 23, por citação da Peshitta; ver Nota) | 1 bloco(s) do texto siríaco em que o script reconheceu citação de Êx 4, com um bloco de contexto antes e depois (► = bloco do achado) | sim | [aphrahat-demonstration-17-exodo.md](base/aphrahat-demonstration-17-exodo.md) (2 KB) |
+| Beda (atribuído), Commentarii in Pentateuchum: Êxodo | Êx 4; cabeçalhos «CAPUT 5» de Beda | o trecho do comentário sobre o capítulo (aproximado: entre dois cabeçalhos «CAPUT n» o texto é repartido pelos versículos citados) |  | [beda-comentarios-pentateuco-exodo.md](base/beda-comentarios-pentateuco-exodo.md) (3 KB) |
+| São Cirilo de Alexandria, De adoratione (trechos sobre o Êxodo) | Êx 4; 7 fala(s) do diálogo com Paládio, PG 68, 240, 245, 248, 253, 592, 728 | APROXIMADO: só as falas com ≥ 12 4-gramas da LXX deste capítulo (e ≥ 40% do capítulo mais citado na fala); alusões sem citação ficam de fora | sim | [cirilo-de-adoratione-exodo.md](base/cirilo-de-adoratione-exodo.md) (30 KB) |
+| São Cirilo de Alexandria, Glaphyra in Exodum | Êx 4; livro II: os três sinais dados por Moisés (a vara, a mão leprosa, a água em sangue: Êx 4,1-9) | os episódios do Êxodo que a Glaphyra comenta como figura de Cristo (11 episódios, cada um com título); episódio inteiro, não versículo a versículo | sim | [cirilo-glaphyra-in-exodum.md](base/cirilo-glaphyra-in-exodum.md) (51 KB) |
+| Santo Efrém, Explanatio in Exodum | Êx 4; 10 unidade(s) de ~700 caracteres do OCR (atribuição aproximada, ver Nota); páginas ~204–207 | APROXIMADO: as unidades de texto latino atribuídas a este capítulo; o siríaco do OCR (ilegível) foi cortado | sim | [efrem-explanatio-in-exodum.md](base/efrem-explanatio-in-exodum.md) (10 KB) |
+| Santo Hilário, Tractatus mysteriorum I, «De Moyse» | Êx 4; Tract. myst. I, § 31 | o sinal da vara mudada em serpente (Êx 4,2-9) (aproximado) |  | [hilario-tractatus-mysteriorum-de-moyse.md](base/hilario-tractatus-mysteriorum-de-moyse.md) (1 KB) |
+| Hugo de São Vítor, Adnotationes in Exodum | Êx 4; notas [58] de Migne | as notas curtas de Hugo às palavras do capítulo (do marcador [n] ao seguinte; as notas de rodapé de Migne ficam no texto) |  | [hugo-adnotationes-in-exodum.md](base/hugo-adnotationes-in-exodum.md) (2 KB) |
+| Santo Isidoro, Quaestiones in Vetus Testamentum, In Exodum | Êx 4; cap. VIII, cap. IX, cap. X | os capítulos alegóricos que tratam deste capítulo do Êxodo (cada um inteiro); corte por assunto; APROXIMADO nos caps. X |  | [isidoro-quaestiones-in-exodum.md](base/isidoro-quaestiones-in-exodum.md) (3 KB) |
+| São Jerônimo, De nominibus Hebraicis (nomes do Êxodo) | Êx 4; nomes que aparecem em Êx 4 na NV | etimologias de nomes próprios do Êxodo (curtas) |  | [jeronimo-de-nominibus-hebraicis.md](base/jeronimo-de-nominibus-hebraicis.md) (0 KB) |
+| São Jerônimo, De situ et nominibus locorum Hebraicorum (entradas do Êxodo) | Êx 4; entradas cujo nome de lugar aparece em Êx 4 na Nova Vulgata | identificação e localização dos nomes de lugar (distâncias de Eleutherópolis, Aelia etc.) |  | [jeronimo-de-situ-locorum.md](base/jeronimo-de-situ-locorum.md) (0 KB) |
+| São Jerônimo, passagens sobre o Êxodo (outras obras) | Êx 4; 15 trecho(s) (colunas da PL no rótulo de cada um) | Êx 4: só os parágrafos de outras obras em que cita ou comenta este capítulo (corte por palavra-chave ou por nota de Migne: aproximado) |  | [jeronimo-passagens-sobre-o-exodo.md](base/jeronimo-passagens-sobre-o-exodo.md) (15 KB) |
+| Cornélio a Lápide, Commentaria in Exodum | Êx 4; Lápide, cap. 4 | o capítulo inteiro, versículo a versículo, com a SYNOPSIS CAPITIS |  | [lapide-commentaria-in-exodum.md](base/lapide-commentaria-in-exodum.md) (55 KB) |
+| São Gregório de Nissa, Vida de Moisés | Êx 4; livro 1: §§ 21, 22, 23; livro 2: §§ 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51 | os parágrafos do livro I (história) e do livro II (contemplação) que tratam deste capítulo; parágrafo → capítulo lido no começo de cada um (aproximado nas pontas) | sim | [nissa-vida-de-moises.md](base/nissa-vida-de-moises.md) (23 KB) |
+| Orígenes, escólios e fragmentos gregos sobre o Êxodo | Êx 4; Fragmenta ex commentariis in Exodum (PG 12, 264–280) | os escólios e fragmentos gregos que tratam deste capítulo; corte da Selecta por lemas (APROXIMADO nas pontas) | sim | [origenes-escolios-gregos-exodo.md](base/origenes-escolios-gregos-exodo.md) (41 KB) |
+| Orígenes, Homiliae in Exodum (Rufino) | Êx 4; H3, §§1–2 | a(s) homilia(s) que comentam este capítulo, inteiras ou no trecho (§) indicado |  | [origenes-homilias-in-exodum.md](base/origenes-homilias-in-exodum.md) (14 KB) |
+| Paterius, Liber testimoniorum: Êxodo (excertos de Gregório Magno) | Êx 4; cap. IX | todos os capítulos de Paterius cujo versículo-título cai neste capítulo (cada um inteiro: excertos de Gregório Magno) |  | [paterio-liber-testimoniorum-in-exodum.md](base/paterio-liber-testimoniorum-in-exodum.md) (3 KB) |
+| Procópio de Gaza, Commentarii in Exodum | Êx 4; 1 trecho(s) do OCR (fronteiras lidas à mão, aproximadas, ver Nota) | APROXIMADO: o trecho do comentário entre as fronteiras de capítulo lidas à mão nos lemas; pode faltar ou sobrar meia página nas pontas | sim | [procopio-commentarii-in-exodum.md](base/procopio-commentarii-in-exodum.md) (30 KB) |
+| pseudo-Beda, Quaestiones super Exodum | Êx 4; cap. IX, cap. X, cap. XI | os capítulos alegóricos que tratam deste capítulo do Êxodo (cada um inteiro); corte por assunto; APROXIMADO nos caps. XI |  | [pseudobeda-quaestiones-super-exodum.md](base/pseudobeda-quaestiones-super-exodum.md) (3 KB) |
+| Rábano Mauro, Commentaria in Exodum | Êx 4; L. Primus, caput VII a L. Primus, caput VIII | o comentário, versículo a versículo, ao capítulo (aproximado ±6 linhas nas fronteiras; da primeira à última linha atribuída) |  | [rabano-commentaria-in-exodum.md](base/rabano-commentaria-in-exodum.md) (16 KB) |
+| Ruperto de Deutz, De Trinitate: In Exodum | Êx 4; L. I, cap. XVI a L. I, cap. XXIII | a leitura espiritual de Ruperto sobre o capítulo (aproximado ±6 linhas nas fronteiras; da primeira à última linha atribuída) |  | [ruperto-in-exodum.md](base/ruperto-in-exodum.md) (21 KB) |
+| Teodoreto de Ciro, Quaestiones in Exodum | Êx 4; IX «Διὰ τί πρῶτον σημεῖον δέδωκε τῆς ῥάβδου τὴν εἰς ὄφιν μεταβολήν; Ἐπειδὴ…»; X «Ἡ λέπρωσις τῆς χειρὸς τί δηλοῖ; Ἐν εὐσεβείᾳ τραφὲν τὸ γένος τοῦ Ἰακὼβ…»; XI «Ὑπουργῷ κεχρημένος τῷ Μωϋσῇ τῶν ὅλων ὁ Κύριος, τί δήποτε ἰσχνό φωνον α…»; XII «Πῶς νοητέον τὸ " ἐγὼ σκληρυνῶ τὴν καρδίαν Φαραώ "; Μάλα ῥᾴδιον ἦν τῷ Θ…»; XIV «Διὰ τί ἠβουλήθη ὁ ἄγγελος ἀνελεῖν τὸν Μωϋσῆν; Ἡ γυνὴ μὲν ἐτόπασε διὰ τ…» | as perguntas de Teodoreto sobre este capítulo, cada uma com a resposta (pergunta → capítulo lido do conteúdo; numeração NV) | sim | [teodoreto-quaestiones-in-exodum.md](base/teodoreto-quaestiones-in-exodum.md) (24 KB) |
+
+## Confirmado que não comentam este capítulo
+
+- Beda, De tabernaculo et vestibus sacerdotum: não trata de Êx 4 (só Êx 24–30, 38).
+- Sermões PL 39 App. XVI–XXVII (provável Cesário 95–106): nada sobre Êx 4
+- Escrivá: nenhuma citação deste capítulo no índice bíblico (escriva.org; só Êx 15, 20 e 22 têm).
+
+## Pistas (citações em outras obras, a seguir na pesquisa do capítulo)
+
+- São João Crisóstomo, In Hebr. hom. 5–6 (PG 63, 51–62), sobre Hb 3,1-6 («Moisés fiel como servo em toda a casa»): Moisés e Cristo. [só pista: referência de memória, não baixada nem conferida]
+- Santo Agostinho, Contra Faustum Manichaeum, PL 42, col. 0269 (Êx 4; nota de Migne): «…quod apprehensa cauda ejus rursus virga redditur[256], significat quod…» (https://mlat.uzh.ch/browser/cps_2.AugHip.CoFaMa)
+- Santo Agostinho, Contra Faustum Manichaeum, PL 42, col. 0342 (Êx 4; nota de Migne): «…Dominus ad Moysen[629]: et omnia caetera in eumdem modum. Ita ergo et Matthaeus…» (https://mlat.uzh.ch/browser/cps_2.AugHip.CoFaMa)
+- Santo Agostinho, Contra Faustum Manichaeum, PL 42, col. 0443 (Êx 4; nota de Migne): «…humilem in recusando tam magnum ministerium[1007], subditum in suscipiendo,…» (https://mlat.uzh.ch/browser/cps_2.AugHip.CoFaMa)
+- Santo Agostinho, Enarrationes in Psalmos (Sl 1–79), PL 36, col. 0933 (Êx 4; nota de Migne): «…est in statum suum, virga facta, sicut antea virga erat[3544]. Quid significat?…» (https://mlat.uzh.ch/browser/cps_2.AugHip.EnInPs)
+- Santo Agostinho, Enarrationes in Psalmos (Sl 1–79), PL 36, col. 0937 (Êx 4; nota de Migne): «…revocavit, et reversa est ad colorem suum[3560]. Quando hoc facis, ait…» (https://mlat.uzh.ch/browser/cps_2.AugHip.EnInPs)
+- Santo Agostinho, Enarrationes in Psalmos (Sl 1–79), PL 36, col. 1003 (Êx 4; nota de Migne): «…obstinationem Deus cum facere dicitur[3832], non instigando et inspirando,…» (https://mlat.uzh.ch/browser/cps_2.AugHip.EnInPs)
+- Santo Agostinho, Epistolae, PL 33, col. 0096 (Êx 4; nota de Migne): «…et hoc sacramento imminentem perniciem depulisset[18]. Hoc sacramentum…» (https://mlat.uzh.ch/browser/cps_2.AugHip.Episto36)
+- Catecismo § 238: Êx 4,22 (texto) — https://www.vatican.va/archive/cathechism_po/index_new/p1s2c1_198-421_po.html
+- Catecismo § 441: Êx 4,22 (nota 45) — https://www.vatican.va/archive/cathechism_po/index_new/p1s2cap2_422-682_po.html
+- Dionysius bar Salibi, «Literal Commentary on Genesis - ܣܦܪܐ ܕܒܪܝܬܐ ܣܘܥܪܢܐܝܬ» (https://syriaccorpus.org/228): trecho com o Êxodo (vv. 11, 16); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Exodus - ܦܘܼܫܩܐ ܣܘܥܪܢܝܐ ܕܣܦܪܐ ܕܬܪܝܢ ܕܡܿܟܢܼܫ» (https://syriaccorpus.org/229): trecho com o Êxodo (vv. 10, 18, 2, 24, 25, 26, 30); fora da comunhão com Roma: só pista (não vai ao site)

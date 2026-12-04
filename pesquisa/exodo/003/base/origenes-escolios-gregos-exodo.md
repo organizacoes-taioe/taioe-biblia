@@ -1,0 +1,16 @@
+# Orígenes, escólios e fragmentos gregos sobre o Êxodo
+- Autor: Orígenes (c. 185–c. 253)
+- Obra: Adnotationes, Selecta e Fragmenta ex commentariis in Exodum; fragmentos gregos das Homiliae in Exodum
+- Passagem: Êx 3; Selecta in Exodum (PG 12, 281–296)
+- Edição: PG 12, 264–296 (Selecta, Fragmenta); PG 17, 16 (Adnotationes); Homiliae: GCS 29 (Baehrens 1920), pp. 217–230
+- Fonte: https://khazarzar.skeptik.net/pgm/PG_Migne/Origenes_PG%2011-17/ (Adnotationes, Fragmenta, Homiliae, Selecta in Exodum.pdf)
+- Cobre: os escólios e fragmentos gregos que tratam deste capítulo; corte da Selecta por lemas (APROXIMADO nas pontas)
+- Oriental: sim
+- Língua: grc
+- Baixado: 2026-12-04, por pesquisa/ferramentas/base/ex-gregos-origenes.py
+
+> Escólios de cadeia (Selecta, Adnotationes): atribuição a Orígenes incerta; no site, «Orígenes (escólio grego)». O texto completo das homilias sobre o Êxodo é o latim de Rufino (script latino do grupo de Orígenes). A pesquisa do capítulo deve cortar o trecho do capítulo. O fragmento sobre o endurecimento de Faraó entra inteiro em Êx 4, 7 e 9. Os números soltos nas Homiliae (217…230) são páginas da GCS 29.
+
+**[Selecta in Exodum (PG 12, 281–296); Êx 3,21-22 e 7,14 (a graça diante dos egípcios; «o coração de Faraó está pesado»; a vara que engole as varas dos magos)]**
+
+12.281 «Καὶ δώσω χάριν τῷ λαῷ τούτῳ ἐνώπιον τῶν Αἰγυπτίων. Ὅταν δὲ ἀποτρέχοιτε, οὐκ ἀπελεύσεσθε κενοί.» Αὕτη ἡ ἐπαγγελία τῷ Ἀβραὰμ προεδέδοτο· «Μετὰ ταῦτα, λέγοντος τοῦ Θεοῦ, ἐξελεύσονται ὧδε μετὰ ἀποσκευῆς.» «Καὶ κατίσχυσεν ἡ καρδία Φαραὼ, καὶ οὐκ εἰσή κουσεν αὐτῶν, καθάπερ ἐνετείλατο αὐτοῖς Κύριος. Εἶπε δὲ Κύριος πρὸς Μωϋσῆν· Βεβάρυται ἡ καρδία Φαραὼ, τοῦ μὴ ἐξαποστεῖλαι τὸν λαόν.» Τὸ, «Βεβά ρυται ἡ καρδία Φαραὼ,» λεγόμενον ὑπὸ τοῦ Κυρίου, μετὰ τὴν μεταβαλοῦσαν εἰς δράκοντα ῥάβδον τοῦ Ἀα ρὼν, καὶ καταπιοῦσαν τὰς τῶν Μάγων ῥάβδους, ἄξιον ἰδεῖν, εἰ ἕτερόν ἐστι τοῦ, «ἐσκληρύνθαι τὴν καρδίαν Φαραώ,» λεγομένου πολλάκις, καὶ τοῦ, «κατισχυκέναι.» Καὶ γὰρ καὶ τοῦτο οὕτως εἴρηται, «Καὶ κατίσχυσεν ἡ καρδία Φαραὼ, καὶ οὐκ εἰσήκουσεν αὐτῶν καθὼς ἐλάλησε Κύριος.» ∆οκεῖ δέ μοι ἡ μὲν ἐνδιδοῦσα καρ δία πρὸς τὰ θεῖα, ἁπαλύνεσθαι καὶ μὴ ἰσχύειν ἀνθί στασθαι τῇ θειότητι, καὶ μὴ βαρύνεσθαι, μηδὲ ἕλκε 12.284 σθαι κάτω εἰς γῆν καὶ ὕλην· ἡ δὲ ἀντιτείνουσα καὶ ἐναντιουμένη τῷ θείῳ βουλήματι, σκληρύνεσθαι καὶ ἀντιτυπεῖν δίκην λίθου, καὶ ἀποκρούεσθαι τὸν λόγον, καὶ κατ' ἀπόνοιαν ἀνθίστασθαι μετά τινος ψευδωνύ μου ἰσχύος. Ἀνάγκη δὲ τὴν τοιαύτην καρδίαν καθελ κομένην ὑπὸ τῆς κακίας οὔσης κατωφεροῦς, βαρύ νεσθαι. Οὐ μὴν κατὰ τὴν αὐτὴν διάνοιαν ταῦτα τῇ καρδίᾳ συμβαίνει, εἰ καὶ μιᾷ καὶ τῇ αὐτῇ συμβέ βηκε φαύλῃ οὔσῃ τὸ κατισχύειν καὶ τὸ βαρύνεσθαι. Ἡ μὲν γὰρ, ὡς εἴρηταί που, λιθίνη γίνεται ἡ καρ δία καὶ σκληρύνεται· ἡ δὲ οὐ παραχωρεῖ ὡς κρείτ τονι τῇ θείᾳ φύσει· ἀλλὰ θεομαχεῖν ἱσταμένη κατ' αὐτῆς καὶ ἰσχύειν λέγεται. «Εἶπε δὲ αὐτῷ Μωϋσῆς, Ὡς ἂν ἐξέλθω τὴν πόλιν, ἐκπετάσω τὰς χεῖράς μου πρὸς Κύριον, καὶ αἱ φω ναὶ παύσονται, καὶ ἡ χάλαζα, καὶ ὁ ὑετὸς οὐκέτι ἔσται.» Ὁ γὰρ πάντων δημιουργὸς πρὸς τὴν κέλευ σιν τὴν φύσιν εἴκουσαν ἔχει. Τοῦ αὐτοῦ. Σημειωτέον ὅτι οὐ πάντα τῇ ῥά βδῳ τερατουργεῖ Μωϋσῆς, ἀλλὰ καὶ χερσὶ καὶ λόγῳ, ἵνα μὴ τὴν ῥάβδον μαγικαῖς ἀπάταις τελεῖσθαι οἱ πολλοὶ νομίσωσι. «Λαβέτωσαν ἕκαστος πρόβατον κατ' οἴκους πα τριῶν·» καὶ τὰ ἑξῆς. Ἀπὸ τῆς δεκάτης φησὶ λαμ βάνειν πρόβατον καὶ τρέφειν ἕως

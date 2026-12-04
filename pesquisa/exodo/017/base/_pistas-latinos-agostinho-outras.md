@@ -1,0 +1,13 @@
+# Pistas (latinos-agostinho-outras)
+
+- Santo Agostinho, Contra Faustum Manichaeum, PL 42, col. 0270 (Êx 17; nota de Migne): «…Ducitur populus per desertum[261]; baptizati omnes nondum perfruentes promissa…» (https://mlat.uzh.ch/browser/cps_2.AugHip.CoFaMa)
+- Santo Agostinho, Contra Faustum Manichaeum, PL 42, col. 0326 (Êx 17; palavra-chave, aproximado): «…Sed sicut percussa petra manavit aqua sitientibus; sic plaga dominicae…» (https://mlat.uzh.ch/browser/cps_2.AugHip.CoFaMa)
+- Santo Agostinho, Contra Faustum Manichaeum, PL 42, col. 0462 (Êx 17; nota de Migne): «…pertractare. Satis ergo sit quod de illo bello gesto cum Amalech[1104],…» (https://mlat.uzh.ch/browser/cps_2.AugHip.CoFaMa)
+- Santo Agostinho, De civitate Dei, PL 41, col. 0140 (Êx 17; palavra-chave, aproximado): «…nec quando sitientibus aquam percussa petra profudit, Nymphas Lymphasque…» (https://mlat.uzh.ch/browser/cps_2.AugHip.DeCiDe)
+- Santo Agostinho, De civitate Dei, PL 41, col. 0286 (Êx 17; nota de Migne): «…crucis extentis, nullo Hebraeorum cadente prostratos[265]: seditiosos in…» (https://mlat.uzh.ch/browser/cps_2.AugHip.DeCiDe)
+- Santo Agostinho, De civitate Dei, PL 41, col. 0394 (Êx 17; nota de Migne): «…dicit Apostolus[435]: aut ideo de nulla petra Moyse percutiente aqua defluxerit[436],…» (https://mlat.uzh.ch/browser/cps_2.AugHip.DeCiDe)
+- Santo Agostinho, Enarrationes in Psalmos (Sl 1–79), PL 36, col. 0302 (Êx 17; palavra-chave, aproximado): «…baptizati sunt in nube et in mari: si nihil significat quod percussa petra…» (https://mlat.uzh.ch/browser/cps_2.AugHip.EnInPs)
+- Santo Agostinho, Enarrationes in Psalmos (Sl 80–150), PL 37, col. 1046 (Êx 17; nota de Migne): «…melle saturavit eos.» In eremo de petra aquam produxit[57], non mel. Mel…» (https://mlat.uzh.ch/browser/cps_2.AugHip.EnInPs2)
+- Santo Agostinho, Sermones de diversis, PL 39, col. 1553 (Êx 17; nota de Migne): «…illa petra[214], alter lapis quem sibi posuit ad caput Jacob[215]; alter…» (https://mlat.uzh.ch/browser/cps_2.AugHip.SeDeDi)
+- Santo Agostinho, Sermones de diversis, PL 39, col. 1555 (Êx 17; palavra-chave, aproximado): «…Ad Baptismum invitat. Manus Moysi contra Amalech nunc extentae,…» (https://mlat.uzh.ch/browser/cps_2.AugHip.SeDeDi)
+- Santo Agostinho, Sermones de diversis, PL 39, col. 1556 (Êx 17; nota de Migne): «…est Amalech[229]. Rebellare potuit, superare non potuit.…» (https://mlat.uzh.ch/browser/cps_2.AugHip.SeDeDi)
