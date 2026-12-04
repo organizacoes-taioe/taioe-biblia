@@ -1,6 +1,6 @@
 # Salmo 62 (LXX 61): relatório da pesquisa geral (pesq-b)
 
-**21 excertos** em `achados-geral.json` (11 de relevância 3, 10 de relevância 2), de 9 autores, cobrindo os vv. 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13. Agostinho: 2 de 21.
+**22 excertos** em `achados-geral.json` (11 de relevância 3, 11 de relevância 2), de 9 autores, cobrindo os vv. 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13. Agostinho: 2 de 22.
 
 ## O que entrou
 
@@ -22,6 +22,7 @@
 | 10 | Teodoreto de Ciro, *Interpretação dos Salmos* (Sl 61 (LXX), v. 10) | O homem é vapor que sobe e se desfaz, prato de balança que sobe e desce: nada nele é estável. |
 | 11 | São Basílio Magno, *Homilias sobre os Salmos* (Homilia sobre o Sl 61 (LXX), 3) | A riqueza é como um rio: toca quem está à margem e já se afasta; é mais fácil reter água na mão do que guardar riqueza para sempre. |
 | 11 | Cassiodoro, *Exposição dos Salmos* (Sl 61 (Vulgata), v. 10) | A riqueza não é condenada: é boa quando socorre os pobres e doentes; o mal está em pôr nela o coração, que então só deseja mais. |
+| 11 | São Josemaria Escrivá, *Caminho* (n. 636) | Se as riquezas chegam às mãos, não ponhas nelas o coração: empregá-las com generosidade e, se preciso, com heroísmo. |
 | 11 | Santo Hilário de Poitiers, *Tratados sobre os Salmos* (Sl 61 (Vulgata), Tratado, 8) | As riquezas não descem conosco à sepultura nem ressuscitam conosco: o que se deve buscar são a fé, a piedade, a bondade e, antes de tudo, o conhecimento de Deus. |
 | 11 | São João Paulo II, *Audiência geral de 10 de novembro de 2004* (Audiência geral de 10/11/2004, nn. 3–4) | O salmo desmascara três falsos deuses, a violência, a rapina e a riqueza, que prometem uma segurança que só Deus dá. |
 | 12 | Santo Ambrósio, *Comentário a doze Salmos* (Sl 61 (Vulgata), comentário, 33) | Deus fala uma só vez, na sua Palavra, e nela se ouvem muitas coisas; em Cristo se ouve até o que os profetas diziam sem ser ouvidos. |
@@ -45,7 +46,7 @@ Pesquisa de 2026-12-04. Quase tudo de `base/`; novo em `textos/`: a catequese de
 ## O que não existe
 
 - Crisóstomo, Gregório de Nissa, Tomás: não comentam este salmo (ver `BASE.md`). Catecismo: nenhum parágrafo. Papas recentes: só a audiência de 10/11/2004 (a que entrou).
-- Escrivá: só *Cartas I*, nº 3, n. 85 (v. 13), que entrou.
+- Escrivá: *Cartas I*, nº 3, n. 85 (v. 13), e *Caminho*, n. 636 (v. 11; a pista veio no `BASE.md` do Sl 63 com a referência trocada): os dois entraram.
 
 ## Para outros capítulos
 
