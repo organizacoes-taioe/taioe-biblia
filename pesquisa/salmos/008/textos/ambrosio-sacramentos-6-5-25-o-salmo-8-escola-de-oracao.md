@@ -1,0 +1,6 @@
+# Santo Ambrósio, Sobre os sacramentos (De sacramentis), livro VI, VI, 5, nº 25
+
+- Fonte: https://mlat.uzh.ch/php_modules/download.php?idno=6976&type=file-txt
+- Edição: PL 16, 460B–C
+
+Psalmorum David licet unus libellus sit, habens eas virtutes orationis quas supra diximus; tamen plerumque et in uno psalmo omnes istae orationis partes inveniuntur, quomodo in octavo psalmo invenimus. Denique sic coepit: Domine, Dominus noster, quam admirabile est nomen tuum in universa terra! Oratio ergo prima. Deinde obsecratio: Quoniam videbo coelos tuos, opera digitorum tuorum: hoc est, coelos videbo, lunam et stellas, quas tu fundasti. Utique non coelum dicit videbo, sed videbo coelos, in quibus incipit albescere gratia et splendor coelestis. Hos sibi coelos tunc promittebat Propheta dari, qui coelestem gratiam a Domino mererentur. Lunam et stellas quas tu fundasti: lunam Ecclesiam, stellas vocat sanctos coelesti gratia refulgentes. Deinde vide postulationem ejus: Quid est homo quod meministi ejus: aut filius hominis, quoniam visitas eum? Minorasti eum paulo minus ab angelis, gloria et honore coronasti eum, et constituisti eum super opera manuum tuarum. Et alia gratiarum actio: Omnia subjecisti sub pedibus ejus, oves et boves universas, insuper et pecora campi, etc.
