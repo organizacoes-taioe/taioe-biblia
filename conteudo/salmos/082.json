@@ -1,0 +1,23 @@
+{
+ "livro": "salmos",
+ "cap": 82,
+ "estado": "em preparo",
+ "atualizado": "2026-12-04",
+ "trechos": [
+  {"id": "1", "titulo": null, "de": 1}
+ ],
+ "texto": [
+  {"v": 1, "l": ["Salmo de Asaf.", "Deus levanta-se na assembleia divina;", "no meio dos deuses, julga."], "np": 1},
+  {"v": 2, "l": ["Até quando julgareis injustamente", "e favorecereis os ímpios?"], "np": 1},
+  {"v": 3, "l": ["Fazei justiça ao fraco e ao órfão,", "defendei o humilde e o indigente."]},
+  {"v": 4, "l": ["Livrai o fraco e o pobre,", "arrancai-os da mão dos ímpios."]},
+  {"v": 5, "l": ["Nada sabem, nada entendem,", "andam nas trevas:", "vacilam todos os fundamentos da terra."], "np": 1},
+  {"v": 6, "l": ["Eu disse: Sois deuses", "e todos vós, filhos do Altíssimo."], "np": 1},
+  {"v": 7, "l": ["Contudo, morrereis como homens", "e caireis como qualquer dos príncipes."]},
+  {"v": 8, "l": ["Levanta-te, ó Deus, julga a terra,", "porque a ti pertencem todas as nações."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 6, "texto": "Jesus cita este verso no Evangelho de São João (10,34-36), quando o acusam de blasfêmia por se dizer Filho de Deus.", "origem": "revista do projeto antigo: só a referência"}
+ ],
+ "comentarios": {}
+}

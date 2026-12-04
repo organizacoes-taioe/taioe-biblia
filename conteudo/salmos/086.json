@@ -1,0 +1,32 @@
+{
+ "livro": "salmos",
+ "cap": 86,
+ "estado": "em preparo",
+ "atualizado": "2026-12-04",
+ "trechos": [
+  {"id": "1", "titulo": null, "de": 1}
+ ],
+ "texto": [
+  {"v": 1, "l": ["Oração de Davi.", "Inclina, Senhor, o teu ouvido e responde-me,", "porque sou pobre e necessitado."], "np": 1},
+  {"v": 2, "l": ["Guarda a minha vida, porque te sou fiel;", "salva o teu servo, que confia em ti.", "Tu és o meu Deus:"]},
+  {"v": 3, "l": ["tem piedade de mim, Senhor,", "porque clamo a ti o dia inteiro."]},
+  {"v": 4, "l": ["Alegra a alma do teu servo,", "porque a ti, Senhor, elevo a minha alma."]},
+  {"v": 5, "l": ["Porque tu, Senhor, és bom e clemente,", "cheio de misericórdia para todos os que te invocam."], "np": 1},
+  {"v": 6, "l": ["Escuta, Senhor, a minha oração", "e atende à voz da minha súplica."]},
+  {"v": 7, "l": ["No dia da angústia clamo a ti,", "porque tu me respondes."]},
+  {"v": 8, "l": ["Não há semelhante a ti entre os deuses, Senhor,", "nem obras como as tuas."], "np": 1},
+  {"v": 9, "l": ["Todas as nações que fizeste virão", "e se prostrarão diante de ti, Senhor,", "e glorificarão o teu nome,"]},
+  {"v": 10, "l": ["porque és grande e fazes maravilhas:", "só tu és Deus."]},
+  {"v": 11, "l": ["Ensina-me, Senhor, o teu caminho,", "e andarei na tua verdade;", "une o meu coração, para que tema o teu nome."], "np": 1},
+  {"v": 12, "l": ["Eu te louvarei de todo o coração, Senhor meu Deus,", "e glorificarei o teu nome para sempre,"]},
+  {"v": 13, "l": ["porque grande é a tua misericórdia para comigo", "e livraste a minha vida do fundo da morada dos mortos."]},
+  {"v": 14, "l": ["Ó Deus, os soberbos se levantaram contra mim,", "e um bando de violentos procura a minha vida,", "e não te puseram diante dos seus olhos."], "np": 1},
+  {"v": 15, "l": ["Mas tu, Senhor, és Deus de ternura e piedade,", "lento para a ira,", "cheio de misericórdia e de verdade."]},
+  {"v": 16, "l": ["Volta-te para mim e tem piedade;", "dá a tua força ao teu servo", "e salva o filho da tua serva."]},
+  {"v": 17, "l": ["Dá-me um sinal do teu favor,", "para que vejam os que me odeiam e fiquem envergonhados,", "porque tu, Senhor, me ajudaste e me consolaste."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 15, "texto": "São as palavras com que o próprio Deus se revelou a Moisés no Sinai (Êxodo 34,6).", "origem": "revista do projeto antigo: só a referência"}
+ ],
+ "comentarios": {}
+}

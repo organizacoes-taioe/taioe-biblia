@@ -1,0 +1,35 @@
+{
+ "livro": "salmos",
+ "cap": 80,
+ "estado": "em preparo",
+ "atualizado": "2026-12-04",
+ "trechos": [
+  {"id": "1", "titulo": null, "de": 1}
+ ],
+ "texto": [
+  {"v": 1, "t": "Ao mestre do coro. Segundo «Os lírios do testemunho». Salmo de Asaf."},
+  {"v": 2, "l": ["Pastor de Israel, escuta,", "tu que conduzes José como um rebanho;", "tu que te sentas sobre os querubins, resplandece"], "np": 1},
+  {"v": 3, "l": ["diante de Efraim, Benjamim e Manassés.", "Desperta o teu poder", "e vem salvar-nos."]},
+  {"v": 4, "l": ["Ó Deus, restaura-nos;", "faze brilhar o teu rosto, e seremos salvos."], "np": 1},
+  {"v": 5, "l": ["Senhor, Deus dos exércitos,", "até quando estarás irado", "contra a oração do teu povo?"], "np": 1},
+  {"v": 6, "l": ["Deste-lhes a comer pão de lágrimas", "e a beber lágrimas em grande medida."]},
+  {"v": 7, "l": ["Fizeste de nós motivo de disputa para os vizinhos,", "e os nossos inimigos zombam de nós."]},
+  {"v": 8, "l": ["Deus dos exércitos, restaura-nos;", "faze brilhar o teu rosto, e seremos salvos."], "np": 1},
+  {"v": 9, "l": ["Arrancaste do Egito uma videira,", "expulsaste as nações e a plantaste."], "np": 1},
+  {"v": 10, "l": ["Preparaste o terreno diante dela;", "lançou raízes e encheu a terra."]},
+  {"v": 11, "l": ["Cobriu os montes a sua sombra,", "e os cedros de Deus, os seus ramos."]},
+  {"v": 12, "l": ["Estendeu os seus sarmentos até o mar", "e os seus rebentos até o Rio."]},
+  {"v": 13, "l": ["Por que derrubaste os seus muros,", "de modo que a vindimam todos os que passam pelo caminho?"], "np": 1},
+  {"v": 14, "l": ["Devasta-a o javali da floresta,", "e as feras do campo a devoram."]},
+  {"v": 15, "l": ["Ó Deus dos exércitos, volta-te;", "olha do céu e vê,", "e visita esta videira."], "np": 1},
+  {"v": 16, "l": ["Protege o que a tua destra plantou,", "o filho que fortaleceste para ti."]},
+  {"v": 17, "l": ["Foi queimada pelo fogo e cortada;", "pereçam ante a ameaça do teu rosto."]},
+  {"v": 18, "l": ["Esteja a tua mão sobre o homem da tua destra,", "sobre o filho do homem que fortaleceste para ti."], "np": 1},
+  {"v": 19, "l": ["E não nos afastaremos de ti;", "dá-nos vida, e invocaremos o teu nome."]},
+  {"v": 20, "l": ["Senhor, Deus dos exércitos, restaura-nos;", "faze brilhar o teu rosto, e seremos salvos."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 12, "apos": "Rio", "texto": "O mar é o Mediterrâneo; o Rio é o Eufrates: os limites mais largos da terra de Israel.", "origem": "nova: localização"}
+ ],
+ "comentarios": {}
+}

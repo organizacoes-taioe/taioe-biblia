@@ -1,0 +1,40 @@
+{
+ "livro": "salmos",
+ "cap": 84,
+ "estado": "em preparo",
+ "atualizado": "2026-12-04",
+ "trechos": [
+  {"id": "1", "titulo": null, "de": 1}
+ ],
+ "texto": [
+  {"v": 1, "t": "Ao mestre do coro. Segundo a de Gat. Salmo dos filhos de Coré."},
+  {"v": 2, "l": ["Como são amáveis as tuas moradas,", "Senhor dos exércitos!"], "np": 1},
+  {"v": 3, "l": ["A minha alma suspira e desfalece", "pelos átrios do Senhor;", "o meu coração e a minha carne", "exultam pelo Deus vivo."]},
+  {"v": 4, "l": ["Até o pardal encontrou casa,", "e a andorinha, um ninho onde pôr os seus filhotes:", "os teus altares, Senhor dos exércitos,", "meu rei e meu Deus."], "np": 1},
+  {"v": 5, "l": ["Felizes os que habitam na tua casa:", "hão de louvar-te sem cessar."]},
+  {"v": 6, "l": ["Feliz o homem cuja força está em ti,", "o que traz no coração os caminhos."], "np": 1},
+  {"v": 7, "l": ["Ao passar pelo vale do Pranto, ele o transforma em fonte,", "e a chuva do outono o cobre de bênçãos."]},
+  {"v": 8, "l": ["Caminham de força em força", "e se apresentam diante de Deus em Sião."]},
+  {"v": 9, "l": ["Senhor, Deus dos exércitos, ouve a minha oração;", "escuta, ó Deus de Jacó."], "np": 1},
+  {"v": 10, "l": ["Ó Deus, nosso escudo, olha", "e contempla o rosto do teu ungido."]},
+  {"v": 11, "l": ["Porque um dia nos teus átrios vale mais do que mil;", "prefiro estar à soleira da casa do meu Deus", "a habitar nas tendas dos ímpios."], "np": 1},
+  {"v": 12, "l": ["Porque o Senhor Deus é sol e escudo;", "o Senhor dá graça e glória;", "não recusa bens aos que andam na integridade."]},
+  {"v": 13, "l": ["Senhor dos exércitos,", "feliz o homem que confia em ti."], "np": 1}
+ ],
+ "notas": [],
+ "comentarios": {},
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "vale-do-pranto",
+    "ref": "Sl 84,7",
+    "titulo": "«Vale do Pranto» ou «vale árido»?",
+    "contexto": "O hebraico diz «vale do *Baká*», palavra rara: pode ser um arbusto de lugar seco (o «vale árido» de muitas traduções) ou, pelo som, o pranto. A Bíblia grega, a Vulgata e a Nova Vulgata leem «vale de lágrimas» (*in valle lacrimarum*), que é o que os Padres comentam e de onde vem o «vale de lágrimas» da Salve Rainha.",
+    "opcoes": [
+     {"id": "a", "texto": "«Ao passar pelo vale do Pranto, ele o transforma em fonte»", "nota": "Uma leitura possível do hebraico, a das versões antigas, dos Padres e da Salve Rainha.", "recomendada": true},
+     {"id": "b", "texto": "«Ao passar pelo vale árido, ele o transforma em fonte»", "nota": "Lê a palavra como o nome de um arbusto de terra seca."}
+    ]
+   }
+  ]
+ }
+}

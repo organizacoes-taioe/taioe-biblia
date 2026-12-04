@@ -1,0 +1,34 @@
+{
+ "livro": "salmos",
+ "cap": 83,
+ "estado": "em preparo",
+ "atualizado": "2026-12-04",
+ "trechos": [
+  {"id": "1", "titulo": null, "de": 1}
+ ],
+ "texto": [
+  {"v": 1, "t": "Cântico. Salmo de Asaf."},
+  {"v": 2, "l": ["Ó Deus, não fiques em silêncio;", "não te cales nem descanses, ó Deus."], "np": 1},
+  {"v": 3, "l": ["Porque eis que os teus inimigos se agitam,", "e os que te odeiam levantam a cabeça."]},
+  {"v": 4, "l": ["Contra o teu povo tramam astutamente", "e conspiram contra os que proteges."]},
+  {"v": 5, "l": ["Dizem: Vinde, risquemo-los da lista dos povos,", "e não se lembre mais o nome de Israel."], "np": 1},
+  {"v": 6, "l": ["Conspiraram de comum acordo,", "fizeram aliança contra ti:"]},
+  {"v": 7, "l": ["as tendas de Edom e os ismaelitas,", "Moab e os agarenos,"], "np": 1},
+  {"v": 8, "l": ["Gebal, Amon e Amalec,", "a Filisteia com os habitantes de Tiro."]},
+  {"v": 9, "l": ["Também a Assíria se juntou a eles", "e veio a ser o braço dos filhos de Ló."]},
+  {"v": 10, "l": ["Faze-lhes como a Madiã, como a Sísara,", "como a Jabin na torrente de Quison:"], "np": 1},
+  {"v": 11, "l": ["foram destruídos em En-Dor", "e tornaram-se esterco para a terra."]},
+  {"v": 12, "l": ["Trata os seus príncipes como a Oreb e Zeeb,", "e todos os seus chefes como a Zebá e Salmana,"]},
+  {"v": 13, "l": ["que diziam: Tomemos posse", "das pastagens de Deus."]},
+  {"v": 14, "l": ["Meu Deus, faze-os como folha que gira,", "como a palha diante do vento."], "np": 1},
+  {"v": 15, "l": ["Como o fogo que queima a floresta,", "como a chama que abrasa os montes,"]},
+  {"v": 16, "l": ["persegue-os assim com a tua tempestade", "e aterra-os com o teu vendaval."]},
+  {"v": 17, "l": ["Cobre-lhes o rosto de vergonha,", "para que busquem o teu nome, Senhor."], "np": 1},
+  {"v": 18, "l": ["Sejam envergonhados e aterrados para sempre,", "sejam humilhados e pereçam,"]},
+  {"v": 19, "l": ["e saibam que só tu tens por nome Senhor,", "o Altíssimo sobre toda a terra."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 10, "texto": "São vitórias do tempo dos Juízes: a de Débora e Barac contra Sísara e Jabin (Juízes 4–5) e a de Gedeão contra Madiã e os seus chefes Oreb, Zeeb, Zebá e Salmana (Juízes 7–8).", "origem": "revista do projeto antigo: localização dos episódios"}
+ ],
+ "comentarios": {}
+}

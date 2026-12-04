@@ -1,0 +1,32 @@
+{
+ "livro": "salmos",
+ "cap": 81,
+ "estado": "em preparo",
+ "atualizado": "2026-12-04",
+ "trechos": [
+  {"id": "1", "titulo": null, "de": 1}
+ ],
+ "texto": [
+  {"v": 1, "t": "Ao mestre do coro. Segundo a de Gat. De Asaf."},
+  {"v": 2, "l": ["Exultai em Deus, nossa força,", "aclamai o Deus de Jacó."], "np": 1},
+  {"v": 3, "l": ["Entoai o cântico e tocai o tamborim,", "a cítara suave com a harpa."]},
+  {"v": 4, "l": ["Tocai a trombeta na lua nova,", "na lua cheia, no dia da nossa festa."]},
+  {"v": 5, "l": ["Porque é uma lei para Israel,", "um preceito do Deus de Jacó."], "np": 1},
+  {"v": 6, "l": ["Estabeleceu-o como testemunho em José,", "quando saiu contra a terra do Egito.", "Ouço uma língua que não conhecia:"]},
+  {"v": 7, "l": ["Livrei os seus ombros do peso,", "e as suas mãos deixaram o cesto."], "np": 1},
+  {"v": 8, "l": ["Na angústia clamaste, e eu te livrei;", "respondi-te do esconderijo do trovão,", "provei-te junto às águas de Meribá."]},
+  {"v": 9, "l": ["Ouve, povo meu, e eu te advertirei.", "Israel, quem dera me ouvisses!"], "np": 1},
+  {"v": 10, "l": ["Não haja em ti deus estranho,", "nem adores um deus alheio."]},
+  {"v": 11, "l": ["Eu sou o Senhor teu Deus,", "que te fiz subir da terra do Egito.", "Abre bem a tua boca, e eu a encherei."]},
+  {"v": 12, "l": ["Mas o meu povo não ouviu a minha voz,", "e Israel não me obedeceu."], "np": 1},
+  {"v": 13, "l": ["Por isso os entreguei à dureza do seu coração,", "para que andassem segundo os seus próprios conselhos."]},
+  {"v": 14, "l": ["Quem dera o meu povo me ouvisse,", "que Israel andasse nos meus caminhos!"], "np": 1},
+  {"v": 15, "l": ["Num instante eu humilharia os seus inimigos", "e voltaria a mão contra os seus opressores."]},
+  {"v": 16, "l": ["Os que odeiam o Senhor o adulariam,", "e o seu tempo duraria para sempre."]},
+  {"v": 17, "l": ["E eu o alimentaria com a flor do trigo", "e o saciaria com mel da rocha."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 8, "apos": "Meribá", "texto": "Em Meribá, no deserto, o povo brigou com Moisés por falta de água, e Deus fez brotar água da rocha (Êxodo 17,1-7).", "origem": "nova: lugar e episódio"}
+ ],
+ "comentarios": {}
+}

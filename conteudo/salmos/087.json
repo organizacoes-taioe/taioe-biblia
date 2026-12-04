@@ -1,0 +1,22 @@
+{
+ "livro": "salmos",
+ "cap": 87,
+ "estado": "em preparo",
+ "atualizado": "2026-12-04",
+ "trechos": [
+  {"id": "1", "titulo": null, "de": 1}
+ ],
+ "texto": [
+  {"v": 1, "l": ["Dos filhos de Coré. Salmo. Cântico.", "A sua fundação está nos montes santos:"], "np": 1},
+  {"v": 2, "l": ["ama o Senhor as portas de Sião", "mais do que todas as moradas de Jacó."]},
+  {"v": 3, "l": ["Coisas gloriosas se dizem de ti,", "cidade de Deus."]},
+  {"v": 4, "l": ["Contarei Raab e Babilônia entre os que me conhecem;", "eis a Filisteia, Tiro e a Etiópia:", "este nasceu ali."], "np": 1},
+  {"v": 5, "l": ["E de Sião se dirá: Este e aquele nela nasceram,", "e o próprio Altíssimo a firmou."]},
+  {"v": 6, "l": ["O Senhor escreverá no registro dos povos:", "Este nasceu ali."]},
+  {"v": 7, "l": ["E cantando dançarão:", "Todas as minhas fontes estão em ti."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 4, "apos": "Raab", "texto": "Raab é um nome poético do Egito.", "origem": "revista do projeto antigo: só a identificação"}
+ ],
+ "comentarios": {}
+}
