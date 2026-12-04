@@ -1,0 +1,6 @@
+# São Beda, o Venerável, Homilias (Homiliae), livro II, homilia 40, no sábado depois das Cinzas, sobre Mc 6,47-52
+
+- Fonte: https://mlat.uzh.ch/php_modules/download.php?idno=8509&type=file-txt
+- Edição: PL 94, 354D–355A
+
+Ubi bene dicitur: Quia navis erat in medio mari, et ipse solus in terra, quia nonnunquam Ecclesia tantis gentilium pressuris non solum afflicta, sed et foedata est, ut si fieri posset, Redemptor ipsius eam prorsus deseruisse ad tempus videretur. Unde est illa vox ejus, inter undas procellasque tentationum vertentium deprehensae, atque auxilium protectionis illius gemebundo clamore quaerentis: Ut quid, Domine, recessisti longe? Despicis in opportunitatibus, in tribulatione. Quae pariter vocem inimici persequentis exponit, in sequentibus psalmi subjiciens: Dixit enim in corde suo, Oblitus est Deus, avertit faciem suam ne videat usque in finem. Verum ille non obliviscitur orationem pauperum, neque avertit faciem suam a sperantibus in se: quin potius et certantes cum hostibus ut vincant adjuvat, et victores in aeternum coronat. Unde hic quoque aperte dicitur: Quia vidit eos laborantes in remigando. Videt quippe Dominus laborantes in mari, quamvis ipse positus in terra: quia etsi ad horam differre videatur auxilium tribulatis impendere, nihilominus eos ne in tribulationibus deficiant, suae respectu pietatis corroborat

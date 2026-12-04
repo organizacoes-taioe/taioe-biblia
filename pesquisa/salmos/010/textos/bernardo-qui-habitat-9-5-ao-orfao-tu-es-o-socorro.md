@@ -1,0 +1,6 @@
+# São Bernardo de Claraval, Sermões sobre o Salmo «Qui habitat» (In psalmum Qui habitat), sermão 9, nº 5
+
+- Fonte: https://mlat.uzh.ch/php_modules/download.php?idno=11246&type=file-txt
+- Edição: PL 183, 219A–B
+
+Quidquid igitur agendum sit, quidquid declinandum, quidquid tolerandum, quidquid optandum, tu es, Domine, spes mea. Haec mihi omnium promissionum causa, haec tota ratio meae exspectationis. Praetendat alter meritum, sustinere se jactet pondus diei et aestus, jejunare bis in Sabbato dicat, postremo non esse sicut caeteros hominum glorietur: mihi autem adhaerere Deo bonum est, ponere in Domino Deo spem meam. Sperent in aliis alii; forte hic in scientia litterarum, hic in astutia saeculi, ille in nobilitate, ille in dignitate, ille in alia qualibet vanitate confidat: propter te omnia detrimentum feci, et ut stercora arbitror, quoniam tu es, Domine, spes mea. Speret qui vult in incerto divitiarum; ego vero ne ipsa quidem nisi abs te victui necessaria spero, nimirum verbo tuo confidens, in quo abjeci omnia: Quaerite primum regnum Dei et justitiam ejus, et omnia adjicientur vobis. Nempe tibi derelictus est pauper; orphano tu eris adjutor. Si mihi praemia promittuntur, per te obtinenda sperabo; si insurgant adversum me praelia, si saeviat mundus, si fremat malignus, si ipsa caro adversum spiritum concupiscat; in te ego sperabo.
