@@ -1,0 +1,59 @@
+{
+ "livro": "salmos",
+ "cap": 75,
+ "estado": "em revisão",
+ "atualizado": "2026-12-04",
+ "trechos": [
+  {"id": "1", "titulo": null, "de": 1}
+ ],
+ "texto": [
+  {"v": 1, "t": "Ao mestre do coro. Segundo «Não destruas». Salmo de Asaf. Cântico."},
+  {"v": 2, "l": ["Damos-te graças, ó Deus, damos-te graças:", "o teu nome está perto,", "e contam-se as tuas maravilhas."], "np": 1},
+  {"v": 3, "l": ["Quando eu marcar o tempo,", "serei eu a julgar com retidão."], "np": 1},
+  {"v": 4, "l": ["Ainda que se dissolvam a terra e todos os que nela habitam,", "fui eu que firmei as suas colunas."]},
+  {"v": 5, "l": ["Digo aos arrogantes: Não sejais arrogantes;", "e aos ímpios: Não levanteis a fronte."], "np": 1},
+  {"v": 6, "l": ["Não levanteis tão alto a vossa fronte", "nem faleis de pescoço duro."]},
+  {"v": 7, "l": ["Porque nem do oriente nem do ocidente,", "nem do deserto dos montes vem a exaltação:"], "np": 1},
+  {"v": 8, "l": ["é Deus quem julga:", "a este humilha, àquele exalta."]},
+  {"v": 9, "l": ["Há na mão do Senhor um cálice", "de vinho forte, cheio de mistura,", "e dele derrama;", "até as borras hão de sorvê-lo", "todos os ímpios da terra."], "np": 1},
+  {"v": 10, "l": ["Eu, porém, anunciarei para sempre,", "cantarei salmos ao Deus de Jacó."], "np": 1},
+  {"v": 11, "l": ["Quebrarei todo o poder dos ímpios,", "e há de erguer-se o poder dos justos."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 3, "texto": "Dos versos 3 a 6, quem fala é Deus.", "origem": "projeto antigo, encurtada"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "tempo-marcado",
+     "titulo": "«Quando eu marcar o tempo»: o juiz que primeiro avisa e sustenta a terra",
+     "versiculos": [3, 4],
+     "itens": [
+      {"id": "agostinho-ps74-5-primeiro-misericordia", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Comentários aos Salmos (Enarrationes in Psalmos)", "passagem": "Sl 74 (Vulgata), comentário, 5 (PL 36, 950)", "texto": "Quando julgará as justiças? Quando tiver recebido o tempo. Ainda não é esse o tempo. Graças à sua misericórdia: primeiro prega as justiças, e só então as julga. Se quisesse julgar antes de pregar, quem se acharia para ser libertado? Quem se apresentaria para ser absolvido? Agora, pois, é o tempo da pregação: «Anunciarei», diz, «todas as tuas maravilhas.» Ouve quem anuncia, ouve quem prega, pois, se desprezares: «Quando eu marcar o tempo», diz, «serei eu a julgar com retidão.» Agora, diz, perdoo os pecados a quem confessa; depois, não pouparei quem desprezou. «Cantarei a ti, Senhor, a misericórdia e o juízo», diz-se em outro salmo: agora a misericórdia, depois o juízo; na misericórdia os pecados são perdoados, no juízo são castigados. Queres não temer o castigador dos pecados? Ama quem os perdoa.", "link": "https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_093_testo.htm", "original": "Quando iudicabit iustitias? Cum acceperit tempus. Nondum est ipsum tempus. Gratias misericordiae eius: prius praedicat iustitias, et sic iudicat iustitias. Nam si ante vellet iudicare quam praedicare, quis inveniretur liberandus? quis absolvendus occurreret? Modo ergo praedicationis tempus est: Narrabo, inquit, omnia mirabilia tua. Audi narrantem, audi praedicantem; nam si contempseris: Cum accepero tempus, inquit, ego iustitias iudicabo. Dono, inquit, nunc peccata confitenti; non parcam postea contemnenti. Misericordiam et iudicium cantabo tibi, Domine , dicitur in psalmo. Misericordiam et iudicium: modo misericordiam, postea iudicium; in qua misericordia peccata donantur, in quo iudicio peccata puniuntur. Vis non timere peccatorum punitorem? Ama donatorem;"},
+      {"id": "teodoreto-sl74-4-aviso-antes-do-castigo", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Interpretação dos Salmos (Ἑρμηνεία εἰς τοὺς Ψαλμούς)", "passagem": "Sl 74 (LXX), v. 4 (PG 80, 1469)", "texto": "Eu fiz a terra e a firmei, apoiando-a, por assim dizer, em colunas, que são os meus limites. Pois estabeleci uma ordem, e ela não passará. Por isso, embora seja juiz, não quero castigar, mas anuncio de antemão os castigos, para tornar mais sensatos, pela ameaça, os que erram; e exorto e aconselho a detestar toda espécie de iniquidade e a cuidar da justiça e de um modo de pensar moderado.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Psalmos.pdf", "original": "Ἐγὼ γὰρ τὴν γῆν πεποίηκά τε καὶ ἥδρασα, οἷον στύλοις τισὶ τοῖς ἐμοῖς αὐτὴν ὅροις ἐρείδων. Πρόσταγμα γὰρ ἐθέμην, καὶ οὐ παρελεύσεται. Διὰ τοῦτο καὶ δικαστὴς ὢν, κολάζειν μὲν οὐ βούλομαι, ἀλλὰ προλέγω τὰς τιμωρίας, ἵνα τῇ ἀπειλῇ σωφρονεστέρους τοὺς πλημμελοῦντας ἐργάσωμαι· καὶ παραινῶ, καὶ συμβουλεύω, πᾶν μὲν εἶδος ἀνομίας μυσάττεσθαι, ἐπιμελεῖσθαι δὲ τοῦ δικαίου καὶ τοῦ μετρίου φρονήματος·"},
+      {"id": "belarmino-ps74-3-as-colunas", "autor": "São Roberto Belarmino", "sobre": "jesuíta (1542–1621), cardeal, Doutor da Igreja", "obra": "Comentário aos Salmos (Explanatio in Psalmos)", "passagem": "Sl 74 (Vulgata), v. 3 (nosso v. 4) (Opera omnia, Paris, Vivès, t. X)", "texto": "Responde o Senhor: «Eu firmei as suas colunas», como se dissesse: Nem toda a terra está de todo corrompida, pois eu firmei as suas colunas, os homens perfeitos, por causa dos quais a terra se sustenta; porque Deus sempre teve servos seus, eleitos e perfeitos. Pois em Gênesis 6, onde se diz: «A terra estava corrompida pelas iniquidades dos que a habitavam», ali se diz: «Noé, homem justo e perfeito.»", "link": "https://archive.org/download/operaomnia10bell/operaomnia10bell_djvu.txt", "original": "Respondet Dominus : « Ego confirmavi columnas ejus, » quasi dicat : Non omnis terra omnino corrupta est; nam ego confirmavi columnas ejus, viros perfectos, ob quos terra subsistit; semper enim habuit Deus servos suos electos et perfectos. Nam Gen. vi, ubi dicitur : «Terra corrupta ob iniquitates inhabitantium; » ibi dicitur : «Noe vir justus atque perlectus."}
+     ]
+    },
+    {
+     "id": "nao-levanteis-a-fronte",
+     "titulo": "«A este humilha, àquele exalta»: a soberba que se gaba e o publicano",
+     "versiculos": [5, 6, 8],
+     "itens": [
+      {"id": "teodoreto-sl74-5-gabar-se-do-pecado", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Interpretação dos Salmos (Ἑρμηνεία εἰς τοὺς Ψαλμούς)", "passagem": "Sl 74 (LXX), vv. 5–6 (PG 80, 1469)", "texto": "Esta é, de todas, a paixão mais grave: não só pecar, mas ainda gabar-se disso. […] Pois os animais de chifres se ufanam muito dos seus chifres. A palavra os adverte a não aumentar a iniquidade com a arrogância e a não mover a língua contra Deus.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Psalmos.pdf", "original": "Τοῦτο γὰρ πάντων χαλεπώτατον πάθος, τὸ μὴ μόνον ἁμαρτάνειν, ἀλλὰ καὶ γαυριᾷν ἐπὶ τούτῳ. [...] Καὶ γὰρ τὰ κερασφόρα ζῶα σφόδρα ἐπὶ τοῖς κέρασι γαυριᾷ. Παρεγγυᾷ δὲ αὐτοῖς ὁ λόγος, μὴ αὔξειν τῇ ἀλαζονείᾳ τὴν ἀνομίαν, μηδὲ κατὰ τοῦ Θεοῦ τὴν γλῶτταν κινεῖν."},
+      {"id": "agostinho-ps74-10-o-fariseu-e-o-publicano", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Comentários aos Salmos (Enarrationes in Psalmos)", "passagem": "Sl 74 (Vulgata), comentário, 10 (PL 36, 952)", "texto": "Olhai aqueles dois no templo, e vereis quem ele humilha e quem exalta. […] O fariseu tinha subido ao médico e lhe mostrava os membros sãos, escondendo as feridas. E o publicano, que sabia melhor de onde seria curado? «Estava de longe e batia no peito.» Vedes: está longe, e aproxima-se daquele a quem invoca. «E batia no peito, dizendo: Ó Deus, tem piedade de mim, pecador. Em verdade vos digo: este desceu justificado, mais do que aquele; porque todo o que se exalta será humilhado, e o que se humilha será exaltado.» Está explicado este versículo do salmo. Que faz Deus, o juiz? «A este humilha, àquele exalta»: humilha o soberbo, exalta o humilde.", "link": "https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_093_testo.htm", "original": "Attendite duos illos in templo, et videtis quem humilat, et quem exaltat. [...] Ad medicum ascenderat, et membra sana ostendebat; vulnera tegebat. Quid ergo ille qui melius noverat unde sanaretur? Publicanus autem de longinquo stabat, et percutiebat pectus suum. Videtis eum de longinquo stantem: illi propinquabat quem invocabat. Et percutiebat pectus suum, dicens: Deus, propitius esto mihi peccatori. Amen dico vobis; descendit iustificatus Publicanus ille, magis quam Pharisaeus ille: quia omnis qui se exaltat, humilabitur; et qui se humilat, exaltabitur . Expositus est versus psalmi huius. Deus iudex quid facit? Hunc humilat, et hunc exaltat; humilat superbum, exaltat humilem."}
+     ]
+    },
+    {
+     "id": "calice",
+     "titulo": "O cálice na mão do Senhor e o poder que se dará aos justos",
+     "versiculos": [9, 11],
+     "itens": [
+      {"id": "bruno-segni-ps74-calice-e-misericordia", "autor": "São Bruno de Segni", "sobre": "bispo e abade de Montecassino (c. 1045–1123)", "obra": "Exposição dos Salmos (Expositio in Psalmos)", "passagem": "Sl 74 (Vulgata), comentário, v. 9 (PL 164, 986B–D)", "texto": "O cálice na mão do Senhor é a medida da retribuição. E diz-se bem que está na mão do Senhor, porque está na mão e no poder dele dar a cada um segundo as suas obras. […] Quando diz: «E derramou de um para outro», aponta a grande misericórdia de Deus, que do vinho puro inclina o bastante para o misturado, a fim de que os que bebem não pereçam e possam suportar o remédio da penitência e a pena.", "link": "https://mlat.uzh.ch/php_modules/download.php?idno=10806&type=file-txt", "original": "Calix iste in manu Domini mensura retributionis est. Et bene in manu Domini esse dicitur, quia in manu et potestate illius est, reddere unicuique secundum opera sua. [...] Quod autem ait: « Et inclinavit ex hoc in hoc; » ad magnam Dei misericordiam spectat, qui de vino mero in mistum vinum tantum inclinat, ut bibentes non pereant, et poenitentiae remedium et poenam tolerare valeant."},
+      {"id": "cassiodoro-ps74-v11-ah-humildade", "autor": "Cassiodoro", "sobre": "senador romano e monge (c. 485–c. 580), fundador do mosteiro de Vivário", "obra": "Exposição dos Salmos (Expositio Psalmorum)", "passagem": "Sl 74 (Vulgata), v. 11 (PL 70, 540A)", "texto": "Aqui vemos os chifres dos pecadores, que lá não existirão; os dos justos, aqui não os vemos, e lá serão concedidos como dom perpétuo. Ó humildade, digna de ser tão ornada, tu que aqui és vista desprovida! Que maior valor poderá ter a tua beleza do que o fato de a ter assumido aqui aquele em quem toda a bem-aventurança se alegrará sem fim?", "link": "https://mlat.uzh.ch/php_modules/download.php?idno=21404&type=file-txt", "original": "Peccatorum hic cornua videmus, quae ibi non erunt: justorum hic non cernimus, quae ibi perpetuo munere conceduntur. O humilitas eximie decoranda, quae hic cerneris destituta! Quod majus pretium habere poterit decus tuum, quam ut ille eam hic assumpserit, de quo cuncta beatitudo sine fine gaudebit?"}
+     ]
+    }
+   ]
+  }
+ }
+}
