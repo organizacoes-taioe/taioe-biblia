@@ -1,0 +1,96 @@
+# Salmo 119, estrofes 12 a 22 (vv. 89-176): relatório do Pesquisador C
+
+**55 excertos** em `achados-c.json` (trechos 12 a 22); relevância 3: 54, 2: 1, 1: 0. Por estrofe: Lâmede 6, Mem 5, Nun 5, Sâmeque 4, Áin 5, Pê 5, Tsade 5, Cofe 5, Rexe 5, Sin 5, Tau 5.
+
+Autores: Santo Hilário de Poitiers 13; Santo Ambrósio 10; Santo Agostinho 10; São Bruno de Segni 6; Teodoreto de Ciro 6; Cassiodoro 5; Bento XVI 1; São Josemaria Escrivá 1; São João Paulo II 1; São Bento de Núrsia 1; Catecismo da Igreja Católica 1. Agostinho: 10 de 55 (menos de um quarto).
+
+## O que entrou
+
+| estrofe | v. | autor e obra | tema |
+|---|---|---|---|
+| Lâmede | 89 | Santo Hilário de Poitiers, *Tratado sobre os Salmos* (Sl 118 (Vulgata), letra Lamed, nº 4-5) | A palavra de Deus permanece em nós enquanto vivemos sóbrios e mansos; bate à porta de todos e entra como o sol, só onde a janela está aberta. |
+| Lâmede | 89,90 | Bento XVI, *Exortação apostólica pós-sinodal Verbum Domini (30 de setembro de 2010)* (Verbum Domini, n. 10 («O realismo da Palavra»)) | Como a palavra de Deus permanece para sempre e a sua fidelidade dura de geração em geração, quem edifica a vida sobre ela a constrói sobre a rocha. |
+| Lâmede | 92 | Santo Hilário de Poitiers, *Tratado sobre os Salmos* (Sl 118 (Vulgata), letra Lamed, nº 10) | Na doença e na perseguição não se larga a meditação da lei: é ela que sustenta quem está rebaixado e o impede de perecer. |
+| Lâmede | 94 | Santo Ambrósio, *Exposição do Salmo 118* (Sermão 12 (Lamed), nº 37-42) | Dizer a Deus «sou teu» só é verdade para quem não tem outros senhores: cada vício reclama o seu dono, e quem escolhe Cristo tem nele a sua herança. |
+| Lâmede | 94 | Santo Agostinho, *Comentários aos Salmos* (Sl 118 (Vulgata), sermão 21, nº 6) | «Sou teu» confessa o primeiro mal, o de ter querido ser dono de si: só quem se perdeu sendo seu pode ser salvo sendo de Deus. |
+| Lâmede | 96 | Santo Agostinho, *Comentários aos Salmos* (Sl 118 (Vulgata), sermão 21, nº 8) | O mandamento é largo porque é a caridade: derramada pelo Espírito, torna suave o caminho estreito e dá sentido até ao martírio. |
+| Mem | 97 | Santo Hilário de Poitiers, *Tratado sobre os Salmos* (Sl 118 (Vulgata), letra Mem, nº 2) | Cumprir a lei por medo ou por vergonha não é o mesmo que amá-la: o salmista não diz «como cumpri», mas «como amei», e por isso a medita sem intervalo. |
+| Mem | 100 | Cassiodoro, *Explicação dos Salmos* (Sl 118 (Vulgata), v. 100) | Entender mais que os anciãos não é soberba: a idade do corpo não decide, e as Escrituras mostram jovens (Jacó, Samuel, Daniel) que entenderam melhor do que os velhos. |
+| Mem | 100 | São Josemaria Escrivá, *Em diálogo com o Senhor* (n. 48) | A santidade não vem com os anos: quem procura os mandamentos do Senhor desde jovem tem mais sabedoria que os velhos, e deve começar já, pelo trabalho. |
+| Mem | 101 | Santo Ambrósio, *Exposição do Salmo 118* (Sermão 13 (Mem), nº 17, sobre o v. 101) | O que se impede não são os pés que levam ao bem, mas o pé da soberba e da fraqueza: quem se mantém de pé com Deus não teme cair, e a palavra guardada o guarda. |
+| Mem | 103 | São Bruno de Segni, *Explicação dos Salmos* (Sl 118 (Vulgata), sobre o v. 103) | A palavra só é doce como mel para quem a ouve e a põe em prática; para muitos, o bispo confessa ser um deles, ouvir é doce e fazer é amargo. |
+| Nun | 105 | São João Paulo II, *Catequese sobre os Salmos e Cânticos de Laudes e Vésperas* (Audiência geral de 21/07/2004, nº 1) | A palavra de Deus rasga de repente a treva do caminho da vida; Cristo retoma a imagem ao dizer de si mesmo: «Eu sou a luz do mundo». |
+| Nun | 105 | Santo Ambrósio, *Exposição do Salmo 118* (Sermão 14 (Nun), nº 7-11) | A lâmpada precisa de óleo, que é a humildade e a misericórdia; quem a leva diante de si vê os buracos do caminho e não confia o passo a mais ninguém. |
+| Nun | 108 | Santo Ambrósio, *Exposição do Salmo 118* (Sermão 14 (Nun), nº 25, sobre o v. 108) | Deus podia mandar, mas espera que o servo se ofereça: a oferta livre «Eis-me aqui» é a que ele enche de graça. |
+| Nun | 109 | Santo Hilário de Poitiers, *Tratado sobre os Salmos* (Sl 118 (Vulgata), letra Nun, nº 16) | Quem entrega a alma às mãos de Deus vive todo para ele: em cada obra e pensamento Deus é lembrado, e o esquecimento da lei não encontra brecha. |
+| Nun | 112 | Santo Agostinho, *Comentários aos Salmos* (Sl 118 (Vulgata), sermão 23, nº 8) | Inclinar o coração é ao mesmo tempo dom de Deus e vontade do homem; as obras de caridade passam, mas o amor com que se fazem é eterno. |
+| Sâmeque | 113 | São Bruno de Segni, *Explicação dos Salmos* (Sl 118 (Vulgata), sobre o v. 113) | O ódio do salmo não contradiz o amor aos inimigos: ama-se a pessoa segundo a natureza, e odeia-se o vício que ela pratica. |
+| Sâmeque | 116 | São Bento de Núrsia, *Regra* (cap. 58 (a admissão dos irmãos), a promessa do noviço) | Na profissão monástica o noviço canta três vezes, com a comunidade, o versículo «sustenta-me segundo a tua promessa, e viverei»: a vida inteira entregue à promessa de Deus. |
+| Sâmeque | 117 | Cassiodoro, *Explicação dos Salmos* (Sl 118 (Vulgata), v. 117) | A repetição «ampara-me» não é redundância: quem já recebeu deve pedir de novo, sempre, para que o dom não se perca, e responder com obediência. |
+| Sâmeque | 118 | Santo Hilário de Poitiers, *Tratado sobre os Salmos* (Sl 118 (Vulgata), letra Samech, nº 10) | Deus não despreza o pecador, pois todos pecam: despreza quem se afasta e recusa a penitência, porque ao pecado se reserva o perdão e à deserção, não. |
+| Áin | 121 | Santo Hilário de Poitiers, *Tratado sobre os Salmos* (Sl 118 (Vulgata), letra Ain, nº 4) | Fazer o direito é ponderar antes de agir; fazer a justiça é querer que o julgado seja justo: a justiça é concórdia, vínculo de unanimidade e fundamento da paz. |
+| Áin | 124 | Santo Ambrósio, *Exposição do Salmo 118* (Sermão 16 (Ain), nº 33, sobre o v. 124) | O servo nunca termina o seu serviço nem pode pagar o que recebeu: por isso pede a misericórdia de Deus, e não o reconhecimento dos seus méritos. |
+| Áin | 125 | Cassiodoro, *Explicação dos Salmos* (Sl 118 (Vulgata), v. 125) | Entre tudo o que se pede a Deus, o entendimento das Escrituras deve ser pedido sempre: quanto mais se tem, mais doce se torna; e só é servo quem serve segundo a vontade do Senhor. |
+| Áin | 126 | Teodoreto de Ciro, *Interpretação dos Salmos* (Sl 118 (LXX), v. 126) | Deus suporta longamente os pecados, mas, quando a maldade cresce abusando da sua paciência, chega o tempo de agir em socorro dos injustiçados. |
+| Áin | 127,128 | São Bruno de Segni, *Explicação dos Salmos* (Sl 118 (Vulgata), sobre os vv. 127-128) | Quem serve de coração ama o que o Senhor ama e odeia o que ele odeia: por isso os mandamentos valem mais do que o ouro e o caminho da iniquidade é detestado. |
+| Pê | 130 | Santo Agostinho, *Comentários aos Salmos* (Sl 118 (Vulgata), sermão 27, nº 3) | A lei boa foi dada para fazer o homem pequeno: ao mostrar que ele não tem forças próprias, leva-o a recorrer à graça. |
+| Pê | 131 | Santo Hilário de Poitiers, *Tratado sobre os Salmos* (Sl 118 (Vulgata), letra Phe, nº 5) | A «boca» que se abre é a do coração: pela fé e pelo desejo, como o recém-nascido que quer o leite, o profeta atraiu o Espírito, que não entra em quem não o deseja. |
+| Pê | 132 | Santo Agostinho, *Comentários aos Salmos* (Sl 118 (Vulgata), sermão 27, nº 5) | Quem bebeu do Espírito tem ainda mais sede e continua a bater à porta; e pode pedir misericórdia porque Deus amou primeiro os que o amam. |
+| Pê | 133 | Santo Hilário de Poitiers, *Tratado sobre os Salmos* (Sl 118 (Vulgata), letra Phe, nº 9) | O salmista não pede para ser poupado da tentação, pela qual os justos chegam à glória, mas que a iniquidade não o domine. |
+| Pê | 135,136 | Teodoreto de Ciro, *Interpretação dos Salmos* (Sl 118 (LXX), vv. 135-136) | O «rosto» de Deus que brilha é o fim das aflições; e os rios de lágrimas diante da lei violada por outros mostram a perfeição do Evangelho: sofrer com os membros que sofrem. |
+| Tsade | 137,138 | Santo Hilário de Poitiers, *Tratado sobre os Salmos* (Sl 118 (Vulgata), letra Sade, nº 1) | Na doença, na perda e na perseguição devemos continuar dizendo «justo és, Senhor»: quem nos gerou não é injusto com os seus, e o que sofremos acontece por juízo da sua bondade. |
+| Tsade | 139 | Teodoreto de Ciro, *Interpretação dos Salmos* (Sl 118 (LXX), v. 139) | O zelo que consome o salmista é o dos que sofrem ao ver Deus desprezado: o de Fineias, de Elias, de Estêvão e de Paulo em Atenas. |
+| Tsade | 140 | São Bruno de Segni, *Explicação dos Salmos* (Sl 118 (Vulgata), sobre o v. 140) | A palavra de Deus é fogo: ilumina, queima os pecados e acende o amor; e quem a ama chega a lutar até a morte por ela. |
+| Tsade | 141 | Teodoreto de Ciro, *Interpretação dos Salmos* (Sl 118 (LXX), v. 141) | O «pequeno e desprezado» é Davi, o menor dos filhos de Jessé, escolhido por Deus entre os mais fortes: a lembrança dessa graça o faz guardar os preceitos. |
+| Tsade | 143,144 | Santo Agostinho, *Comentários aos Salmos* (Sl 118 (Vulgata), sermão 28, nº 6-7) | Na tribulação a lei é meditada, e até os perseguidores continuam sendo amados; o entendimento pedido ensina a desprezar o que os perseguidores podem tirar, porque a justiça dura para sempre. |
+| Cofe | 145 | Santo Agostinho, *Comentários aos Salmos* (Sl 118 (Vulgata), sermão 29, nº 1) | Clamar a Deus é obra do coração, com ou sem voz: só clama com todo o coração quem não pensa em mais nada, e tais orações são raras. |
+| Cofe | 147 | Santo Ambrósio, *Exposição do Salmo 118* (Sermão 19 (Coph), nº 16-18, sobre o v. 147) | Quem suplica a Deus não espera horas marcadas: faz de Cristo o seu assunto em tudo o que faz, e Jesus passou noites rezando para ensinar a rezar. |
+| Cofe | 147,148 | Santo Ambrósio, *Exposição do Salmo 118* (Sermão 19 (Coph), nº 22 e 32, sobre o v. 148) | Cada dia se deve a Deus as primícias do coração e da voz: antes de ir aos afazeres, correr à igreja e à meditação da palavra, e depois sair seguro. |
+| Cofe | 147,148 | Teodoreto de Ciro, *Interpretação dos Salmos* (Sl 118 (LXX), vv. 147-148) | O rei Davi, cheio de preocupações e de guerras, rezava de noite e antes do amanhecer; nós, com menos cuidados, nem ao começar o dia oferecemos o hino a Deus. |
+| Cofe | 151 | Santo Hilário de Poitiers, *Tratado sobre os Salmos* (Sl 118 (Vulgata), letra Coph, nº 8-9) | Deus está inteiro em toda parte, como a alma em todo o corpo; por isso tudo o que fazemos, até o pecado, o fazemos dentro dele, o que agrava a ofensa e pede circunspecção. |
+| Rexe | 153,154 | Santo Hilário de Poitiers, *Tratado sobre os Salmos* (Sl 118 (Vulgata), letra Res, nº 2) | O rei Davi, em vez de armas e de vingança, apresenta a Deus apenas a sua humildade, porque sabe que «a mim a vingança, e eu retribuirei». |
+| Rexe | 155,156 | Santo Agostinho, *Comentários aos Salmos* (Sl 118 (Vulgata), sermão 30, nº 3-4) | Quem busca os estatutos de Deus não se distingue dos pecadores por mérito próprio: o próprio buscar já foi recebido, e pertence às misericórdias de Deus. |
+| Rexe | 157 | Santo Ambrósio, *Exposição do Salmo 118* (Sermão 20 (Resch), nº 47, sobre o v. 157) | Há muitos martírios além do sangue: quem vence a tentação da luxúria, da avareza e da soberba é a cada dia testemunha de Cristo, com obras e não só com palavras. |
+| Rexe | 159 | São Bruno de Segni, *Explicação dos Salmos* (Sl 118 (Vulgata), sobre o v. 159) | Quem já ama os preceitos continua a pedir misericórdia: a perfeição não dispensa a confiança na misericórdia de Deus. |
+| Rexe | 160 | Catecismo da Igreja Católica, *Catecismo da Igreja Católica* (Catecismo da Igreja Católica, n. 215) | Deus é a própria verdade e as suas palavras não podem enganar: por isso se pode confiar inteiramente na sua palavra e nas suas promessas. |
+| Sin | 161 | Teodoreto de Ciro, *Interpretação dos Salmos* (Sl 118 (LXX), v. 161) | Davi não temeu os perseguidores, mas as leis de Deus: por isso poupou Saul adormecido e pediu que poupassem o filho que o traíra. |
+| Sin | 162 | Santo Hilário de Poitiers, *Tratado sobre os Salmos* (Sl 118 (Vulgata), letra Sin, nº 2) | A palavra de Deus é para o perseguido o despojo do vencedor: com a fé ele vence o ódio dos poderosos e toma deles as armas da impiedade e da crueldade. |
+| Sin | 164 | São Bruno de Segni, *Explicação dos Salmos* (Sl 118 (Vulgata), sobre o v. 164) | «Sete vezes» quer dizer sempre: cada vez que o tentavam, o salmista estava pronto a louvar; dali nasceu o costume de a Igreja cantar os louvores sete vezes ao dia. |
+| Sin | 165 | Santo Agostinho, *Comentários aos Salmos* (Sl 118 (Vulgata), sermão 31, nº 5) | Quem ama a lei de Deus não tropeça: honra até o que não entende e não deixa a sua fé depender da conduta dos homens, mesmo santos, porque a lei, ainda que muitos nela pequem, não sabe pecar. |
+| Sin | 168 | Santo Ambrósio, *Exposição do Salmo 118* (Sermão 21 (Scin), nº 24, sobre o v. 168) | Ditoso quem pode dizer a Deus «todos os meus caminhos estão diante de ti»: Adão, Eva e Caim escondiam, mas ninguém se esconde de Deus, e convém abrir-lhe a alma. |
+| Tau | 169,170 | Cassiodoro, *Explicação dos Salmos* (Sl 118 (Vulgata), v. 170) | A súplica sobe por graus: primeiro «chegue», depois «entre» na presença de Deus, sem atribuir nada à força humana; pede entendimento para ver o alto e libertação para ser purificado da concupiscência. |
+| Tau | 172 | Cassiodoro, *Explicação dos Salmos* (Sl 118 (Vulgata), v. 172) | A língua que anuncia as palavras de Deus ganha a salvação; é culpável deixar a palavra que dá vida pelas fábulas do mundo, quando se deve prestar contas de toda palavra ociosa. |
+| Tau | 175 | Santo Hilário de Poitiers, *Tratado sobre os Salmos* (Sl 118 (Vulgata), letra Thau, nº 6) | O salmista não conta como vida a que recebeu concebido em pecado: escolheu meditar a lei de Deus para viver e louvar, ajudado pelos juízos de Deus em vista da eternidade. |
+| Tau | 176 | Santo Agostinho, *Comentários aos Salmos* (Sl 118 (Vulgata), sermão 32, nº 7) | A ovelha ainda é procurada: foi encontrada na parte que não esqueceu os mandamentos, e continua a ser buscada pelos que amam a lei e pelo sangue do pastor, em todas as nações. |
+| Tau | 176 | Santo Ambrósio, *Exposição do Salmo 118* (Sermão 22 (Thau), nº 28-29, sobre o v. 176) | A ovelha errante reconhece o erro e pede ao Pastor que venha buscá-la ele mesmo, sem cães nem mercenários: encontrada e carregada aos ombros, traz salvação à terra e alegria ao céu. |
+
+## Numeração e texto
+
+- Numeração hebraica no `versiculos`; a `passagem` dá a da Vulgata/LXX que o Padre leu (Sl 118 Vulgata = nosso 119; versículos iguais). Nº de sermão e de parágrafo conferidos no próprio texto (Agostinho: sermão = *enarratio*, que não coincide com a letra: Lâmede = sermão 21, Nun = 23, Pê = 27, Cofe = 29, Rexe = 30, Sin = 31, Tau = 32; Ambrósio: sermão = letra; Hilário: nº do parágrafo dentro da letra).
+- **Texto do Gere em escolha**: evitei o excerto que comenta palavra da Vulgata/LXX ausente do nosso texto. Fora de propósito: Agostinho sobre «scrutabor» (v. 115), Hilário e Teodoreto sobre «confige/καθήλωσον» (v. 120), Ambrósio sobre «calumnia» (v. 134); no Agostinho do v. 112 cortei a parte que dependia de «retributio». Pontos a olhar: Hilário sobre v. 153 («humilitatem», nosso «aflição») e Ambrósio sobre v. 147-148 («mane»; entrou como v. 147-148, pois fala de «antecipar a aurora»).
+- **Correções no `original`** (erros de OCR/edição da base, marcados por mim): Teodoreto v. 141 «ὃ ποι μαίνει» → «ὃ ποιμαίνει», «ἔχρι σενἀφικόμενον» → «ἔχρισεν ἀφικόμενον»; tirei notas de editor entre parênteses/colchetes (`( Mss. …)`, `[ mss. …]`, `( f. inruit)`, números de página, `[PG …]`, `[col. …]`) e o «(14)» de nota do Catecismo. Ficaram, como na fonte: «tlibi» (Cassiodoro v. 100), «corum» (Hilário v. 118), «[ὁ καλλίνικος]» (Teodoreto v. 139, acréscimo de editor), «Eruit. . . .» (Ambrósio v. 101).
+- **Páginas da PG (Teodoreto)** inferidas dos marcadores de página da base (só marcam o começo de cada página): conferir se for imprimir. As colunas da PL vêm dos marcadores `[col. …]` da base.
+- **Escrivá**: o escriva.org bloqueia o download automático; o texto do `original` vem da base (`base/_pistas-escriva.md`, que o copiou do site em 20/10/2026), sem a nota de rodapé. Autorizado pelo Opus Dei, com o link.
+- **Bento XVI (*Verbum Domini*, 10), João Paulo II (21/07/2004)**: duas ou três frases no `original`, «citação curta», em italiano; textos em `textos/c-*.md`. Catecismo 215: português europeu na fonte; a `traducao_pt` troca por «tu/fundamento».
+- Mesóclise: nenhuma (varredura com o `grep` do guia, nos `traducao_pt` e `resumo`).
+- Repetição: conferido com 8-gramas contra `pesquisa/salmos/*/achados-*.json`, contra `conteudo/*/*.json` e contra o `achados-b.json`: nenhum excerto repetido. Evitei o que o B já usou (Escrivá, *Amigos de Deus* 305; Bento, *Regra* 16 «à meia-noite me levanto»).
+
+## Como se procurou
+
+`base/` lido por versículo: Agostinho (começo de cada parágrafo dos vv. 89-176; os escolhidos, inteiros), Hilário (índice dos parágrafos de Lâmede a Tau; os escolhidos, inteiros), Ambrósio (índice por parágrafo de cada sermão; os escolhidos, inteiros), Cassiodoro (os vv. 113-176 em amostra), Bruno de Segni (todos os vv. 89-176) e Teodoreto (todos os vv. 89-176). Web (curl, para texto exato): vatican.va (João Paulo II 21/11/2001, 15/01/2003 e 21/07/2004; Bento XVI 09/11/2011 e *Verbum Domini*; Catecismo, parte I), thelatinlibrary.com (*Regra* de São Bento). O WebSearch/WebFetch devolveu quase só textos bíblicos e resumos, sem sermões de Francisco de Sales, Teresa, Newman, Teresinha ou Vianney sobre o Sl 119 neste trecho; o WebFetch resumia em vez de dar o texto, por isso baixei com `curl` (cache em `pesquisa/cache/salmos118-122/c/`, fora do git).
+
+## O que não existe (ou não achei)
+
+- Basílio, Crisóstomo (o pseudo-Crisóstomo `In Psalmum 118` está em `base/` e não entrou: espúrio), Gregório de Nissa, Tomás (*Postilla*): não comentam o Sl 119 (já no `BASE.md`).
+- Atanásio e Cirilo: glosas curtas demais para excerto; Orígenes/Eusébio (cadeias) com atribuição insegura: não usados.
+- Escrivá fora do que B pegou: *Forja* 196 (v. 94, «Tuus sum ego…, salvum me fac!») é uma linha só, não entrou; *Amigos de Deus* 54 e *Forja* 53 (v. 100) repetem a ideia da homilia que entrou.
+- Francisco de Sales, Teresa, João da Cruz, Afonso (a base só traz paráfrase), Newman, Teresinha, Vianney: nada achado sobre estes versículos.
+
+## Para outros salmos
+
+- João Paulo II, 14/11/2001 e 15/01/2003 (Sl 118,145-152): citam Ambrósio, *Expositio in Ps 118*, 22 (PL 15,1476A) e a oração das Laudes; vale para o Sl 5 (de manhã) e o Sl 63.
+- Ambrósio, Sl 118 sermão 22 (Thau), nº 28-33 (a ovelha perdida): vale para o Sl 23 e para Lc 15; a *Expositio* inteira, com os sermões 14 (Nun: a lâmpada) e 17 (Pê), tem muito para o Sl 19 e o Sl 1.
+- *Verbum Domini* 10 (Sl 119,89-90.114): vale para Mt 7,24 (a casa na rocha).
+- Bento, *Regra* 58 (o *Suscipe*): vale para o Sl 51 e para os votos religiosos; *Regra* 18 (o Sl 118 nas Horas menores) já está no `BASE.md`.
+- Hilário, Sl 118, letra Coph, nº 8-9 (Deus inteiro em toda parte, como a alma no corpo): vale para o Sl 139.
+- Cassiodoro, Sl 118,172 (a palavra ociosa): vale para Mt 12,36 e para o Sl 141.

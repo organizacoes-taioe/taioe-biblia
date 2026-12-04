@@ -1,0 +1,5 @@
+# Catecismo da Igreja Católica, § 559
+
+Fonte: https://www.vatican.va/archive/cathechism_po/index_new/p1s2cap2_422-682_po.html
+
+559. Como vai Jerusalém acolher o seu Messias? Embora tenha sempre evitado as tentativas populares de O fazerem rei (325), Jesus escolheu o momento e preparou os pormenores da sua entrada messiânica na cidade de «David, seu pai» (Lc 1, 32) (326). E é aclamado como filho de David e como aquele que traz a salvação («Hosanna» quer dizer «então salva!», «dá a salvação»). Ora, o «rei da glória» (Sl 24, 7-10) entra na «sua cidade», «montado num jumento» (Zc 9, 9). Não conquista a filha de Sião, figura da sua Igreja, nem pela astúcia nem pela violência, mas pela humildade que dá testemunho da verdade (327). Por isso é que, naquele dia, os súbditos do seu Reino, são as crianças (328) e os «pobres de Deus», que O aclamam, tal como os anjos O tinham anunciado aos pastores (329). A aclamação deles: «Bendito o que vem em nome do Senhor» (Sl 118, 26) é retomada pela Igreja no «Sanctus» da Liturgia Eucarística, a abrir o memorial da Páscoa do Senhor.
