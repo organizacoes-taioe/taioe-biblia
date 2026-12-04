@@ -1,0 +1,80 @@
+{
+ "livro": "salmos",
+ "cap": 14,
+ "estado": "em preparo",
+ "atualizado": "2026-12-04",
+ "trechos": [
+  {
+   "id": "1",
+   "titulo": null,
+   "de": 1
+  }
+ ],
+ "texto": [
+  {
+   "v": 1,
+   "l": [
+    "Ao mestre do coro. De Davi.",
+    "Diz o insensato no seu coração: Não há Deus.",
+    "Corromperam-se, tornaram-se abomináveis nas suas obras;",
+    "não há quem faça o bem."
+   ]
+  },
+  {
+   "v": 2,
+   "l": [
+    "O Senhor olha do céu para os filhos dos homens,",
+    "para ver se há algum sensato,",
+    "algum que busque a Deus."
+   ]
+  },
+  {
+   "v": 3,
+   "l": [
+    "Todos se desviaram, juntamente se corromperam;",
+    "não há quem faça o bem, não há nem um sequer."
+   ]
+  },
+  {
+   "v": 4,
+   "l": [
+    "Não têm entendimento todos os que praticam a iniquidade,",
+    "que devoram o meu povo como quem come pão",
+    "e não invocam o Senhor?"
+   ],
+   "np": 1
+  },
+  {
+   "v": 5,
+   "l": [
+    "Ali tremeram de medo,",
+    "porque Deus está com a geração dos justos."
+   ]
+  },
+  {
+   "v": 6,
+   "l": [
+    "Zombais do plano do pobre,",
+    "mas o Senhor é o seu refúgio."
+   ]
+  },
+  {
+   "v": 7,
+   "l": [
+    "Quem dará de Sião a salvação de Israel?",
+    "Quando o Senhor mudar a sorte do seu povo,",
+    "exultará Jacó, e Israel se alegrará."
+   ],
+   "np": 1
+  }
+ ],
+ "notas": [
+  {
+   "id": "n01",
+   "v": 1,
+   "texto": "O Salmo 53 repete este quase palavra por palavra, trocando Senhor por Deus, como fazem todos os salmos de 42 a 83.",
+   "origem": "projeto antigo"
+  }
+ ],
+ "comentarios": {}
+}
