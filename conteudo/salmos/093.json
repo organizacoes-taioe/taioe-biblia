@@ -1,0 +1,66 @@
+{
+ "livro": "salmos",
+ "cap": 93,
+ "estado": "em preparo",
+ "atualizado": "2026-12-04",
+ "trechos": [
+  {
+   "id": "1",
+   "titulo": null,
+   "de": 1
+  }
+ ],
+ "texto": [
+  {
+   "v": 1,
+   "l": [
+    "O Senhor reina, vestido de majestade;",
+    "vestiu-se o Senhor e cingiu-se de força.",
+    "Firmou o mundo, e ele não há de vacilar."
+   ],
+   "np": 1
+  },
+  {
+   "v": 2,
+   "l": [
+    "Firme está o teu trono desde então;",
+    "tu existes desde a eternidade."
+   ]
+  },
+  {
+   "v": 3,
+   "l": [
+    "Levantaram os rios, Senhor,",
+    "levantaram os rios a sua voz,",
+    "levantam os rios o seu fragor."
+   ],
+   "np": 1
+  },
+  {
+   "v": 4,
+   "l": [
+    "Mais do que a voz das águas caudalosas,",
+    "mais do que as ondas do mar,",
+    "poderoso nas alturas é o Senhor."
+   ]
+  },
+  {
+   "v": 5,
+   "l": [
+    "Os teus testemunhos são dignos de toda a fé;",
+    "à tua casa convém a santidade, Senhor,",
+    "por longos dias."
+   ],
+   "np": 1
+  }
+ ],
+ "notas": [
+  {
+   "id": "n01",
+   "v": 1,
+   "texto": "Começa aqui a série dos salmos do reinado do Senhor, que vai até ao 99. Todos abrem com a mesma aclamação, que era provavelmente o grito de uma festa: o Senhor reina.",
+   "origem": "projeto antigo"
+  }
+ ],
+ "comentarios": {}
+}
