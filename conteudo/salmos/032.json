@@ -1,0 +1,114 @@
+{
+ "livro": "salmos",
+ "cap": 32,
+ "estado": "em preparo",
+ "atualizado": "2026-12-04",
+ "trechos": [
+  {
+   "id": "1",
+   "titulo": null,
+   "de": 1
+  }
+ ],
+ "texto": [
+  {
+   "v": 1,
+   "l": [
+    "De Davi. Poema.",
+    "Feliz aquele cuja transgressão foi perdoada,",
+    "cujo pecado foi coberto."
+   ]
+  },
+  {
+   "v": 2,
+   "l": [
+    "Feliz o homem a quem o Senhor não imputa a culpa",
+    "e em cujo espírito não há engano."
+   ]
+  },
+  {
+   "v": 3,
+   "l": [
+    "Enquanto me calei, consumiram-se os meus ossos,",
+    "no meu gemido de todo o dia."
+   ],
+   "np": 1
+  },
+  {
+   "v": 4,
+   "l": [
+    "Porque dia e noite pesava sobre mim a tua mão;",
+    "a minha seiva mudou-se em secura de estio."
+   ]
+  },
+  {
+   "v": 5,
+   "l": [
+    "Confessei a ti o meu pecado e não escondi a minha culpa.",
+    "Eu disse: Confessarei ao Senhor as minhas transgressões.",
+    "E tu perdoaste a culpa do meu pecado."
+   ]
+  },
+  {
+   "v": 6,
+   "l": [
+    "Por isso, todo fiel te suplique no tempo da angústia;",
+    "e, ainda que transbordem muitas águas, elas não o alcançarão."
+   ],
+   "np": 1
+  },
+  {
+   "v": 7,
+   "l": [
+    "Tu és o meu refúgio, tu me guardas da tribulação;",
+    "tu me cercas de cânticos de libertação."
+   ]
+  },
+  {
+   "v": 8,
+   "l": [
+    "Eu te instruirei e te ensinarei o caminho por onde deves andar;",
+    "sobre ti fixarei os meus olhos."
+   ],
+   "np": 1
+  },
+  {
+   "v": 9,
+   "l": [
+    "Não sejais como o cavalo e a mula, sem entendimento:",
+    "com freio e cabresto se lhes dominam os ímpetos,",
+    "para que não se aproximem de ti."
+   ]
+  },
+  {
+   "v": 10,
+   "l": [
+    "Muitas são as dores do ímpio,",
+    "mas a misericórdia envolverá o que confia no Senhor."
+   ],
+   "np": 1
+  },
+  {
+   "v": 11,
+   "l": [
+    "Alegrai-vos no Senhor e exultai, ó justos;",
+    "cantai de júbilo, todos vós, retos de coração."
+   ]
+  }
+ ],
+ "notas": [
+  {
+   "id": "n01",
+   "v": 1,
+   "texto": "Poema traduz maskil, termo de sentido incerto que encabeça treze salmos; talvez indique uma composição para instruir. Este é o segundo dos sete salmos penitenciais.",
+   "origem": "projeto antigo"
+  },
+  {
+   "id": "n02",
+   "v": 3,
+   "texto": "O silêncio de que se fala não é o da discrição, mas o da culpa não confessada; é ele que adoece o corpo, e a confissão do v. 5 é que o cura.",
+   "origem": "projeto antigo"
+  }
+ ],
+ "comentarios": {}
+}
