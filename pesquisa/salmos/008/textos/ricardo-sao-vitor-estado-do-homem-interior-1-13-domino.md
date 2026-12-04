@@ -1,0 +1,6 @@
+# Ricardo de São Vítor, Sobre o estado do homem interior (De statu interioris hominis), tratado I, cap. 13–14
+
+- Fonte: https://mlat.uzh.ch/php_modules/download.php?idno=11544&type=file-txt
+- Edição: PL 196, 1126A–C
+
+Libertatis est quod ad aliquid volendum cogi non potest; privatio autem potestatis quod ad aliquid boni faciendum sufficiens non est. Potestatem itaque promerendi, peccando amittere potuit, libertatem vero arbitrii sicut nunquam non habuit, sic nunquam non habebit; quia nunquam, ut superius jam dictum est, qualicunque peccato vel poena amitti vel minui poterit. Amisit itaque potestatem, non libertatem. Sed qualem, inquis, potestatem? Audi qualem accepit, et intelliges qualem amisit. Omnia, inquit, subjecisti sub pedibus ejus, oves et boves universas, insuper et pecora campi, volucres coeli et pisces maris, qui perambulant semitas maris. [...] Quaere, obsecro, in microcosmo, nam et sic dictus est homo; quaere, inquam, in microcosmo, hoc est in minore mundo; quaere in corde humano quid sit illud quod ad imaginem et similitudinem Dei formatur, quod aliis omnibus dignitatis suae privilegio praefertur, cujus pedibus caetera omnia subjiciuntur, et invenies, ut arbitror, nihil aliud quam liberum rationalemque consensum de quo hoc rectius intelligatur.
