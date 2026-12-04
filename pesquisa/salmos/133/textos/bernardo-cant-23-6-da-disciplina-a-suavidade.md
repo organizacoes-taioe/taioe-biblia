@@ -1,0 +1,7 @@
+# São Bernardo de Claraval, Sermões sobre o Cântico dos Cânticos (Sermones in Cantica Canticorum)
+- Passagem: Sermão 23, n. 6
+- Edição: PL 183, 887A–B
+- Fonte: https://mlat.uzh.ch/php_modules/download.php?idno=11258&type=file-txt
+- Língua: la
+
+Et quidem omnes homines natura aequales genuit. At quoniam bono naturae in moribus superbia depravato, facti sunt homines aequalitatis impatientes, contendentes invicem superiores constitui, atque alterutrum supergredi cupientes, et inanis gloriae cupidi, invicem invidentes, invicem provocantes: primo omnium in cella priori, jugo disciplinae insolentia morum domanda est, quousque duris ac diutinis seniorum attrita legibus humilietur et sanetur cervicosa voluntas, bonumque in se naturae, quod superbiendo amiserat, obediendo recipiat; dum solo jam naturali affectu, non metu disciplinae, cum universis naturae suae sociis, id est cum omnibus hominibus, socialiter, quantum in se est, quieteque sese habere didicerit, in cellam tandem naturae transiens, experiensque quod scriptum est: Ecce quam bonum et quam jucundum, habitare fratres in unum! sicut unguentum in capite. Accedit nimirum disciplinatis moribus, tanquam tritis speciebus, oleum laetitiae, bonum naturae; et fit unguentum bonum atque jucundum. Quo quasi unctus redditur homo suavis et mitis, homo sine querela, neminem circumveniens, neminem concutiens, neminem laedens, nemini se superextollens aut praeferens, insuper et libenter communicans in ratione dati et accepti.

@@ -1,0 +1,7 @@
+# Santo Hilário de Poitiers, Tratados sobre os Salmos (Tractatus super Psalmos)
+- Passagem: Sl 135 (Vulgata), n. 14
+- Edição: PL 9, 775C–776A
+- Fonte: https://mlat.uzh.ch/php_modules/download.php?idno=21450&type=file-txt
+- Língua: la
+
+In caeteris vero absoluta ostendendae misericordiae Dei doctrina est: ut sciamus omnia non ob aliam causam, nisi quia Dens semper misericors sit, fuisse perfecta. De his autem, quae de Aegypti negotiis intelligi spiritaliter oportet, Tractatus psalmi anterioris, in quantum exsequi valuimus, complexus est: ad quorum confirmationem etiam hoc quod in psalmo hoc dictum est accedit, VERS. 13: Qui divisit mare Rubrum in divisiones: quoniam in saeculum misericordia ejus. Unam divisionem Rubri maris liber Exodi docet, dicens: Et fecit mare siccum, et divisa est aqua (Exod. XIV, 21): et quomodo nunc Rubrum mare in divisiones dividitur? Nisi quia existimo sub relatione gestorum spiritalis doctrinae ordinem contineri. Evadentes enim Aegyptum, quae saeculi forma est, et ad terram repromissionis quam secundum Evangelium beati haereditabunt, euntes, per mare Rubrum, id est, per ejusdem hujus saeculi turbidos aestus et fluctuantes motus transibimus, in quo plures ad iter divisiones sunt. Aliis enim per jejunia iter est, aliis per pudicitiam, aliis per eleemosynam, per fidem, per spem, per charitatem. Et haec omnia diversas necesse est habeant divisiones hujus maris transeundi, omnibus tamen per has viarum divisiones iter saeculi transituris.

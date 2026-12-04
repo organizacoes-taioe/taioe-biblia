@@ -1,0 +1,7 @@
+# São Francisco de Sales, Introdução à vida devota (Introduction à la vie dévote), parte II, cap. 2
+- Passagem: Introdução à vida devota, parte II, cap. 2
+- Edição: Introduction à la vie dévote, II, 2 (ed. Boulenger)
+- Fonte: https://fr.wikisource.org/wiki/Introduction_%C3%A0_la_vie_d%C3%A9vote_(Boulenger)/Texte_entier
+- Língua: fr
+
+Hélas, Philothée, nous ne voyons pas Dieu qui nous est présent ; et, bien que la foi nous avertisse de sa présence, si est-ce que ne le voyant pas de nos yeux, nous nous en oublions bien souvent, et nous comportons comme si Dieu était bien loin de nous ; car encore que nous sachions bien qu’il est présent à toutes choses, si est-ce que n’y pensant point, c’est tout autant comme si nous ne le savions pas. C’est pourquoi toujours, avant l’oraison, il faut provoquer notre âme à une attentive pensée et considération de cette présence de Dieu. Ce fut l’appréhension de David, quand il s’écriait: « Si je monte au ciel, o mon Dieu, vous y êtes ; si je descends aux enfers, vous y êtes » ; et ainsi nous devons user des paroles de Jacob, lequel ayant vu l’échelle sacrée: « Oh! que ce lieu, dit-il, est redoutable! Vraiment Dieu est ici, et je n’en savais rien ». Il veut dire qu’il n’y pensait pas ; car au reste il ne pouvait ignorer que Dieu ne fût en tout et partout. Venant donc à la prière, il vous faut dire de tout votre cœur et à votre cœur: « O mon cœur, mon cœur, Dieu est vraiment ici ».

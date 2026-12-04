@@ -1,0 +1,7 @@
+# Santo Hilário de Poitiers, Tratados sobre os Salmos (Tractatus super Psalmos)
+- Passagem: Sl 134 (Vulgata), n. 14
+- Edição: PL 9, 759B–C
+- Fonte: https://mlat.uzh.ch/php_modules/download.php?idno=21450&type=file-txt
+- Língua: la
+
+In eo quod omnia quae voluit fecit in coelo et in terra, in mari et in abyssis, quantum cognitioni nostrae permissum est, nihil amabilius Deo homine est. Et subest causa, ut peculiare hoc ei animal sit. Mundus verbo consistit, homo autem cum consilio efficitur, non verbo, sed opere cogitato. Fit quoque ad imaginem Dei: per inspirationem etiam Dei vivens anima perficitur. Legem accipit, voluntati suae permittitur, liber ab omnibus mundi dominus constituitur, paradisi incola est, invidia diaboli dignus est, post peccatum misericordiae reservatur (V. pag. 402, a, b), omni saeculi hujus aetate ad cognitionem Dei eruditur, judex angelis praeparatur. Revelationem ejus creatura exspectat, vanitati in spem et ipsa subjecta; ob poenitentiam ejus ex peccato Angelorum in coelis maximum gaudium est. Hic ipse per sacramentum nativitatis secundum hominem Jesum Christum assumptus in eum est. Jam ubique irreligiosum ante os ejus religionem docet, jam pollutum stupris corpus continentia purum est, jam caeca quondam a cognitione Dei mens, Israel facta est. Jam invidia in imitationem boni profecit, jam ebrietas in jejunia exarsit, jam odium in amorem demutatum est, jam vitia in virtutum vitam perempta sunt.
