@@ -1,0 +1,6 @@
+# São João da Cruz, Subida do Monte Carmelo (Subida del Monte Carmelo), livro II, cap. 7, n. 11
+- Fonte: https://archive.org/details/obrasdelmisticod01john
+- Língua: es
+- Direitos: domínio público
+
+Cuanto á lo segundo, cierto está que al punto de la muerte quedó también desamparado y como aniquilado en el alma, dejándole el Padre sin consuelo ni alivio alguno, dejándole el Padre así en íntima sequedad. Por lo cual fué necesitado diciendo en la Cruz. Deus meus, Deus meus, ut quid dereliquisti me? Dios mío, Dios mío, ¿por qué me has desamparado? Lo cual fué el mayor desamparo sensitivamente que había tenido en su vida. Y así entonces hizo la mayor obra que en toda su vida con milagros y maravillas había hecho, ni en la tierra ni el cielo, que fué reconciliar y unir al género humano por gracia con Dios. Y esto fué al tiempo y punto que este Señor estuvo más aniquilado en todo; conviene á saber: acerca de la reputación de los hombres, porque como le veían morir en un madero, antes hacían burla de él que le estimaban en algo: y acerca de la naturaleza, pues en ella se aniquilaba muriendo: y acerca del amparo y consuelo espiritual del Padre, pues en aquel tiempo le desamparó, porque puramente pagase la deuda y uniese al hombre con Dios, quedando así aniquilado y como resuelto así como en nada.

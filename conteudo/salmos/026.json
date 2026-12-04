@@ -1,0 +1,58 @@
+{
+ "livro": "salmos",
+ "cap": 26,
+ "estado": "em revisão",
+ "atualizado": "2026-12-04",
+ "trechos": [
+  {"id": "1", "titulo": null, "de": 1}
+ ],
+ "texto": [
+  {"v": 1, "l": ["De Davi.", "Faze-me justiça, Senhor, porque tenho andado na minha integridade", "e no Senhor confiei sem vacilar."]},
+  {"v": 2, "l": ["Prova-me, Senhor, e examina-me;", "passa pelo fogo os meus rins e o meu coração."]},
+  {"v": 3, "l": ["Porque a tua misericórdia está diante dos meus olhos,", "e ando na tua verdade."]},
+  {"v": 4, "l": ["Não me sentei com homens falsos", "nem entro com os dissimulados."], "np": 1},
+  {"v": 5, "l": ["Odeio a assembleia dos malfeitores", "e com os ímpios não me sento."]},
+  {"v": 6, "l": ["Lavo as minhas mãos na inocência", "e rodeio o teu altar, Senhor,"]},
+  {"v": 7, "l": ["para fazer ouvir a voz do louvor", "e narrar todas as tuas maravilhas."]},
+  {"v": 8, "l": ["Senhor, amo a morada da tua casa", "e o lugar onde habita a tua glória."]},
+  {"v": 9, "l": ["Não me arrebates com os pecadores,", "nem a minha vida com os homens sanguinários,"], "np": 1},
+  {"v": 10, "l": ["em cujas mãos há infâmia", "e cuja direita está cheia de suborno."]},
+  {"v": 11, "l": ["Eu, porém, ando na minha integridade;", "resgata-me e tem piedade de mim."]},
+  {"v": 12, "l": ["O meu pé está firme no caminho plano:", "nas assembleias bendirei o Senhor."]}
+ ],
+ "notas": [],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "prova",
+     "titulo": "«Faze-me justiça, Senhor… prova-me e examina-me»",
+     "versiculos": [1, 2, 3],
+     "itens": [
+      {"id": "cassiodoro-sl25-julgai-me-nao-e-arrogancia", "autor": "Cassiodoro", "sobre": "senador romano e monge (c. 485–c. 580), fundador do mosteiro de Vivário", "obra": "Exposição dos Salmos (Expositio Psalmorum)", "passagem": "Sl 25 (Vulgata), v. 1 (PL 70, 183)", "texto": "Parece perigoso pedir o juízo, mas a separação dos maus, que se faz no exame do Senhor, é pedida com razão por quem a merece. Por isso não há aqui detestável arrogância de méritos, mas pedido justo de quem serve fielmente, para ser separado dos péssimos e não ter parte com os maus. […] Anda na sua inocência quem, como diz mais adiante, espera no Senhor e não presume nada das próprias forças, mas da generosidade divina.", "link": "https://mlat.uzh.ch/php_modules/download.php?idno=21404&type=file-txt", "original": "Periculosa quidem judicii videtur esse petitio, sed sequestratio malorum, quae fit in examine Domini, cognoscitur a bene merito competenter optari. Quapropter non est hic detestabilis arrogantia meritorum, sed justa petitio fideliter servientis, ut sequestretur a pessimis, ne cum malis habeat portionem. [...] In innocentia vero sua ingreditur, qui, sicut inferius dicit, sperat in Domino, nec de suis quidquam viribus, sed de divina largitate praesumit."},
+      {"id": "gregorio-magno-moralia-ii-19-prova-me-segundo-as-forcas", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Comentário moral a Jó (Moralia in Iob)", "passagem": "livro II, n. 19 (PL 75, 565)", "texto": "Daí diz Paulo: «Fiel é Deus, que não permitirá que sejais tentados acima das vossas forças, mas com a tentação dará também a saída, para que possais suportar». Daí diz Davi: «Prova-me, Senhor, e tenta-me». Como se dissesse claramente: examina primeiro as minhas forças e só então permite que eu seja tentado, conforme posso suportar.", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.Morali", "original": "Hinc Paulus ait: Fidelis Deus, qui non patietur vos tentari supra id quod potestis, sed faciet cum tentatione etiam exitum, ut possitis sustinere. Hinc David ait: Proba me, Domine, et tenta me. Ac si aperte dicat: Prius vires inspice, et tunc ut ferre valeo, tentari permitte."},
+      {"id": "origenes-sl25-os-rins-e-o-coracao", "autor": "Orígenes", "sobre": "mestre de Alexandria (c. 185–c. 254), escritor eclesiástico, não canonizado; texto da tradução latina de Rufino", "obra": "Seleção sobre os Salmos (Ἐκ τῶν Ὠριγένους εἰς Ψαλμούς)", "passagem": "Sl 25 (LXX), vv. 2–3 (PG 12, 1273–1276)", "texto": "Os rins são símbolo da parte passional da alma, isto é, da cólera e do desejo; o coração, da parte racional. […] Pois a misericórdia de Deus faz que se lhe agrade em verdade, e não por fingimento.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Origenes_PG%2011-17/Selecta%20in%20Psalmos.pdf", "original": "Νεφροὶ μὲν σύμβολόν εἰσι τοῦ παθητικοῦ μέρους τῆς ψυχῆς, τουτέστι θυμοῦ καὶ ἐπιθυμίας· καρδία δὲ τοῦ λογιστικοῦ. [...] Κατ' ἀλήθειαν γὰρ καὶ οὐκ ἐπιπλάστως εὐαρεστεῖν ποιεῖ τὸ τοῦ Θεοῦ ἔλεος."}
+     ]
+    },
+    {
+     "id": "lavo",
+     "titulo": "«Lavo as minhas mãos na inocência e rodeio o teu altar»",
+     "versiculos": [6, 7],
+     "itens": [
+      {"id": "agostinho-sl25-ii-10-lavar-as-maos-nao-e-com-agua", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Comentários aos Salmos (Enarrationes in Psalmos)", "passagem": "Sl 25 (Vulgata), enarratio II, n. 10 (PL 36, 187–197)", "texto": "«Lavarei as minhas mãos entre os inocentes»: não com esta água visível. Lavas as mãos quando pensas com piedade nas tuas obras e com inocência diante dos olhos de Deus; pois há também um altar diante dos olhos de Deus, em que entrou o sacerdote que por nós se ofereceu primeiro. Há um altar celeste, e só o abraça quem lava as mãos entre os inocentes. […] «E rodearei o altar do Senhor»: onde ofereces votos ao Senhor, onde derramas preces, onde a tua consciência é pura, onde dizes a Deus quem és; e, se há em ti algo que desagrade a Deus, ele, a quem te confessas, o cura.", "link": "https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_028_testo.htm", "original": "Lavabo in innocentibus manus meas: non aqua ista visibili. Lavas manus, quando pie cogitas de operibus tuis, et innocenter coram oculis Dei: quia est et altare coram oculis Dei, quo ingressus est sacerdos, qui pro nobis se primus obtulit. Est coeleste altare, et non amplectitur illud altare, nisi qui lavat manus in innocentibus. [...] Et circumdabo altare Domini: ubi offers vota Domino, ubi preces fundis, ubi conscientia tua pura est, ubi dicis Deo qui sis; et si aliquid est in te forte quod displiceat Deo, curat ille cui confiteris."},
+      {"id": "origenes-sl25-o-altar-e-a-mente", "autor": "Orígenes", "sobre": "mestre de Alexandria (c. 185–c. 254), escritor eclesiástico, não canonizado; texto da tradução latina de Rufino", "obra": "Seleção sobre os Salmos (Ἐκ τῶν Ὠριγένους εἰς Ψαλμούς)", "passagem": "Sl 25 (LXX), v. 6 (PG 12, 1273–1276)", "texto": "O altar racional de Deus é a nossa mente, sobre o qual queimamos, com o fogo lançado à terra pelo Pai, todo pensamento irracional que se desgarra do rebanho do Senhor. Quando, pois, a alma não se inclina para fora, mas olha para si mesma e para o seu próprio centro, ela rodeia o altar de Deus, sem deixar nenhum canto aberto à corrupção. […] O altar é a contemplação das coisas corporais e incorporais, em que a mente é purificada; quem o rodeou, isto é, quem o conheceu, narra todas as maravilhas de Deus.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Origenes_PG%2011-17/Selecta%20in%20Psalmos.pdf", "original": "Λογικὸν θυσιαστήριον Θεοῦ ὁ νοῦς ἡμῶν ἐστιν, ἐφ' οὗ καίομεν τῷ παρὰ τοῦ Πατρὸς εἰς τὴν γῆν βληθέντι πυρὶ πάντα λογισμὸν ἄλογον ἀποσκιρτῶντα τῆς ἀγέλης τοῦ δεσπότου. Ὅτε τοίνυν ἡ ψυχὴ οὐκ ἔξω νεύει, ἀλλὰ βλέπει πρὸς ἑαυτὴν καὶ τὸ ἴδιον κέντρον, κυκλοῖ τὸ θυσιαστήριον τοῦ Θεοῦ· μηδεμίαν γωνίαν ἐργαζομένη φθορᾶς δεκτικήν· [...] Ἔστι δὲ θυσιαστήριον σωμάτων θεωρία καὶ ἀσωμάτων, ἐν ᾗ καθαίρεται νοῦς· ἣν ὁ κυκλώσας, τουτέστιν ἐγνωκὼς, διηγεῖται πάντα τὰ θαυμάσια τοῦ Θεοῦ."}
+     ]
+    },
+    {
+     "id": "assembleias",
+     "titulo": "«Nas assembleias bendirei o Senhor»: o louvor com a boca e com a vida",
+     "versiculos": [12],
+     "itens": [
+      {"id": "teodoreto-sl25-o-salmo-cantado-em-todas-as-igrejas", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Interpretação dos Salmos (Ἑρμηνεία εἰς τοὺς Ψαλμούς)", "passagem": "Sl 25 (LXX), v. 12 (PG 80, 1048)", "texto": "Daqui aprendemos, com mais clareza, que o salmo foi dito pelo próprio Davi. Ele prometeu, com efeito, que em todas as assembleias do mundo o cantaria e bendiria por meio do escrito dos salmos, prevendo com olhos proféticos a transformação do mundo. E a profecia teve o seu cumprimento: em toda a terra e em todo o mar, pelas bocas dos piedosos, o grande Davi entoa hinos a Deus, o benfeitor.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Psalmos.pdf", "original": "Ἐντεῦθεν μάλιστα σαφέστερον μεμαθήκαμεν, ὡς εἰς αὐτὸν εἴρηται τὸν Δαβὶδ ὁ ψαλμός. Ὑπέσχετο γὰρ ἐν ἁπάσαις αὐτὸν ταῖς κατὰ τὴν οἰκουμένην ἐκκλησίαις διὰ τῆς τῶν ψαλμῶν συγγραφῆς ὑμνήσειν τε καὶ εὐλογήσειν, προφητικοῖς ὄμμασι τὴν τῆς οἰκουμένης προβλέπων μεταβολήν. Ἔλαβε δὲ καὶ τὸ τέλος ἡ προφητεία· ἐν πάσῃ γὰρ γῇ καὶ θαλάσσῃ διὰ τῶν εὐσεβῶν στομάτων ὁ μέγας Δαβὶδ ἀνυμνεῖ τὸν εὐεργέτην Θεόν."},
+      {"id": "agostinho-sl25-ii-14-bendizer-o-senhor-com-a-vida", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Comentários aos Salmos (Enarrationes in Psalmos)", "passagem": "Sl 25 (Vulgata), enarratio II, n. 14 (PL 36, 187–197)", "texto": "Que conclui, então? «Nas assembleias bendirei a ti, Senhor.» Isto é: nas assembleias não me bendirei a mim, como quem está seguro dos homens, mas bendirei a ti nas minhas obras. Pois bendizer a Deus nas assembleias, irmãos, é viver de tal modo que, pelos costumes de cada um, Deus seja bendito. Quem bendiz o Senhor com a língua e o maldiz com as obras não o bendiz nas assembleias.", "link": "https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_028_testo.htm", "original": "Quid ergo concludit? In Ecclesiis benedicam te, Domine. Id est, in Ecclesiis non me benedicam, quasi certus de hominibus, sed te benedicam in operibus meis. Hoc est enim benedicere Deum in Ecclesiis, fratres, sic vivere ut per mores cuiusque benedicatur Deus. Nam qui benedicit Dominum lingua, et factis maledicit, non in Ecclesiis benedicit Dominum."}
+     ]
+    }
+   ]
+  }
+ }
+}
