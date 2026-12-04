@@ -4,187 +4,32 @@
  "estado": "em preparo",
  "atualizado": "2026-12-04",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": null,
-   "de": 1
-  }
+  {"id": "1", "titulo": null, "de": 1}
  ],
  "texto": [
-  {
-   "v": 1,
-   "l": [
-    "De Davi.",
-    "Bendize, minha alma, o Senhor,",
-    "e tudo o que há em mim bendiga o seu santo nome."
-   ],
-   "np": 1
-  },
-  {
-   "v": 2,
-   "l": [
-    "Bendize, minha alma, o Senhor",
-    "e não esqueças nenhum dos seus benefícios."
-   ]
-  },
-  {
-   "v": 3,
-   "l": [
-    "Ele perdoa todas as tuas culpas",
-    "e cura todas as tuas enfermidades;"
-   ],
-   "np": 1
-  },
-  {
-   "v": 4,
-   "l": [
-    "resgata da cova a tua vida",
-    "e te coroa de misericórdia e ternura;"
-   ]
-  },
-  {
-   "v": 5,
-   "l": [
-    "sacia de bens a tua existência,",
-    "e a tua juventude se renova como a da águia."
-   ]
-  },
-  {
-   "v": 6,
-   "l": [
-    "O Senhor faz justiça",
-    "e defende o direito de todos os oprimidos."
-   ],
-   "np": 1
-  },
-  {
-   "v": 7,
-   "l": [
-    "Revelou a Moisés os seus caminhos,",
-    "aos filhos de Israel as suas obras."
-   ]
-  },
-  {
-   "v": 8,
-   "l": [
-    "Misericordioso e clemente é o Senhor,",
-    "lento para a ira e rico em bondade."
-   ],
-   "np": 1
-  },
-  {
-   "v": 9,
-   "l": [
-    "Não está sempre a repreender",
-    "nem guarda rancor para sempre."
-   ]
-  },
-  {
-   "v": 10,
-   "l": [
-    "Não nos trata segundo os nossos pecados",
-    "nem nos retribui segundo as nossas culpas."
-   ]
-  },
-  {
-   "v": 11,
-   "l": [
-    "Porque, quanto o céu se eleva sobre a terra,",
-    "tão grande é a sua misericórdia para com os que o temem."
-   ],
-   "np": 1
-  },
-  {
-   "v": 12,
-   "l": [
-    "Quanto dista o oriente do ocidente,",
-    "tanto afasta de nós as nossas transgressões."
-   ]
-  },
-  {
-   "v": 13,
-   "l": [
-    "Como um pai se compadece dos filhos,",
-    "assim o Senhor se compadece dos que o temem,"
-   ]
-  },
-  {
-   "v": 14,
-   "l": [
-    "porque ele conhece a nossa condição",
-    "e se lembra de que somos pó."
-   ]
-  },
-  {
-   "v": 15,
-   "l": [
-    "O homem: os seus dias são como a erva;",
-    "floresce como a flor do campo:"
-   ],
-   "np": 1
-  },
-  {
-   "v": 16,
-   "l": [
-    "passa por ela o vento, e já não existe,",
-    "e o seu lugar não a reconhece mais."
-   ]
-  },
-  {
-   "v": 17,
-   "l": [
-    "Mas a misericórdia do Senhor é de sempre e para sempre",
-    "sobre os que o temem,",
-    "e a sua justiça sobre os filhos dos filhos,"
-   ]
-  },
-  {
-   "v": 18,
-   "l": [
-    "sobre os que guardam a sua aliança",
-    "e se lembram dos seus preceitos para os cumprir."
-   ]
-  },
-  {
-   "v": 19,
-   "l": [
-    "O Senhor firmou o seu trono nos céus,",
-    "e o seu reino domina sobre tudo."
-   ],
-   "np": 1
-  },
-  {
-   "v": 20,
-   "l": [
-    "Bendizei o Senhor, seus anjos,",
-    "valentes e fortes, que cumpris a sua palavra,",
-    "atentos à voz do seu mandato."
-   ],
-   "np": 1
-  },
-  {
-   "v": 21,
-   "l": [
-    "Bendizei o Senhor, todos os seus exércitos,",
-    "seus servos, que fazeis a sua vontade."
-   ]
-  },
-  {
-   "v": 22,
-   "l": [
-    "Bendizei o Senhor, todas as suas obras,",
-    "em todos os lugares do seu domínio.",
-    "Bendize, minha alma, o Senhor."
-   ]
-  }
+  {"v": 1, "l": ["De Davi.", "Bendize, minha alma, o Senhor,", "e tudo o que há em mim bendiga o seu santo nome."], "np": 1},
+  {"v": 2, "l": ["Bendize, minha alma, o Senhor", "e não esqueças nenhum dos seus benefícios."]},
+  {"v": 3, "l": ["Ele perdoa todas as tuas culpas", "e cura todas as tuas enfermidades;"], "np": 1},
+  {"v": 4, "l": ["resgata da cova a tua vida", "e te coroa de misericórdia e ternura;"]},
+  {"v": 5, "l": ["sacia de bens a tua existência,", "e a tua juventude se renova como a da águia."]},
+  {"v": 6, "l": ["O Senhor faz justiça", "e defende o direito de todos os oprimidos."], "np": 1},
+  {"v": 7, "l": ["Revelou a Moisés os seus caminhos,", "aos filhos de Israel as suas obras."]},
+  {"v": 8, "l": ["Misericordioso e clemente é o Senhor,", "lento para a ira e rico em bondade."], "np": 1},
+  {"v": 9, "l": ["Não está sempre a repreender", "nem guarda rancor para sempre."]},
+  {"v": 10, "l": ["Não nos trata segundo os nossos pecados", "nem nos retribui segundo as nossas culpas."]},
+  {"v": 11, "l": ["Porque, quanto o céu se eleva sobre a terra,", "tão grande é a sua misericórdia para com os que o temem."], "np": 1},
+  {"v": 12, "l": ["Quanto dista o oriente do ocidente,", "tanto afasta de nós as nossas transgressões."]},
+  {"v": 13, "l": ["Como um pai se compadece dos filhos,", "assim o Senhor se compadece dos que o temem,"]},
+  {"v": 14, "l": ["porque ele sabe de que somos feitos", "e se lembra de que somos pó."]},
+  {"v": 15, "l": ["O homem: os seus dias são como a erva;", "floresce como a flor do campo:"], "np": 1},
+  {"v": 16, "l": ["passa por ela o vento, e já não existe,", "e o seu lugar não a reconhece mais."]},
+  {"v": 17, "l": ["Mas a misericórdia do Senhor é de sempre e para sempre", "sobre os que o temem,", "e a sua justiça sobre os filhos dos filhos,"]},
+  {"v": 18, "l": ["sobre os que guardam a sua aliança", "e se lembram dos seus preceitos para os cumprir."]},
+  {"v": 19, "l": ["O Senhor firmou o seu trono nos céus,", "e o seu reino domina sobre tudo."], "np": 1},
+  {"v": 20, "l": ["Bendizei o Senhor, seus anjos,", "poderosos em força, que cumpris a sua palavra,", "atentos à voz do seu mandato."], "np": 1},
+  {"v": 21, "l": ["Bendizei o Senhor, todos os seus exércitos,", "seus servos, que fazeis a sua vontade."]},
+  {"v": 22, "l": ["Bendizei o Senhor, todas as suas obras,", "em todos os lugares do seu domínio.", "Bendize, minha alma, o Senhor."]}
  ],
- "notas": [
-  {
-   "id": "n01",
-   "v": 8,
-   "texto": "Volta aqui a fórmula do Sinai, a mesma do Salmo 86. Este salmo é o que mais longe a leva: dos versos 8 ao 14 desdobra-a em imagens — a altura do céu, a distância entre o oriente e o ocidente, a compaixão de um pai.",
-   "origem": "projeto antigo"
-  }
- ],
+ "notas": [],
  "comentarios": {}
 }

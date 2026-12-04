@@ -78,7 +78,7 @@ comenta palavra da Vulgata ou da LXX ausente do nosso texto (ler o nosso versíc
 sentido completo, de 2 a 8 frases. Nas falas dos Padres ao público, «vós» (nunca «vocês»).
 
 Nomes: os do nosso texto (Moisés, Aarão, Samuel, Abraão, Isaac, Jacó, José, Cam, Faraó, Horeb, Datã,
-Abiram, Fineias, Meribá, Sião, Canaã). Autor que a base chama «Autor anônimo antigo (pseudo-Jerônimo)»:
+Abiram, Fineias, Meriba, Sião, Canaã). Autor que a base chama «Autor anônimo antigo (pseudo-Jerônimo)»:
 gravar «Autor antigo (pseudo-Jerônimo)», como em `ferramentas/autores.json`. A citação bíblica dentro do
 comentário segue o texto que o Padre leu. **Mesóclise nunca**, nem em citação de tradução portuguesa (o
 Catecismo em português europeu traz mesóclise: refazer).

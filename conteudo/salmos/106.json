@@ -4,450 +4,71 @@
  "estado": "em preparo",
  "atualizado": "2026-12-04",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "Pecamos como os nossos pais",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "No Mar Vermelho e no deserto",
-   "de": 7
-  },
-  {
-   "id": "3",
-   "titulo": "O bezerro no Horeb e a recusa da terra",
-   "de": 19
-  },
-  {
-   "id": "4",
-   "titulo": "Baal-Peor e as águas de Meribá",
-   "de": 28
-  },
-  {
-   "id": "5",
-   "titulo": "A infidelidade em Canaã",
-   "de": 34
-  },
-  {
-   "id": "6",
-   "titulo": "Reúne-nos de entre as nações",
-   "de": 47
-  }
+  {"id": "1", "titulo": "Pecamos como os nossos pais", "de": 1},
+  {"id": "2", "titulo": "No Mar Vermelho e no deserto", "de": 7},
+  {"id": "3", "titulo": "O bezerro no Horeb e a recusa da terra", "de": 19},
+  {"id": "4", "titulo": "Baal-Peor e as águas de Meriba", "de": 28},
+  {"id": "5", "titulo": "A infidelidade em Canaã", "de": 34},
+  {"id": "6", "titulo": "Reúne-nos de entre as nações", "de": 47}
  ],
  "texto": [
-  {
-   "s": "Pecamos como os nossos pais"
-  },
-  {
-   "v": 1,
-   "l": [
-    "Aleluia!",
-    "Dai graças ao Senhor, porque é bom,",
-    "porque é eterna a sua misericórdia."
-   ],
-   "np": 1
-  },
-  {
-   "v": 2,
-   "l": [
-    "Quem contará as proezas do Senhor,",
-    "quem fará ouvir todo o seu louvor?"
-   ]
-  },
-  {
-   "v": 3,
-   "l": [
-    "Felizes os que guardam o direito",
-    "e praticam a justiça em todo o tempo."
-   ]
-  },
-  {
-   "v": 4,
-   "l": [
-    "Lembra-te de mim, Senhor, pelo amor ao teu povo;",
-    "visita-me com a tua salvação,"
-   ],
-   "np": 1
-  },
-  {
-   "v": 5,
-   "l": [
-    "para que eu veja a felicidade dos teus eleitos,",
-    "me alegre com a alegria do teu povo",
-    "e me glorie com a tua herança."
-   ]
-  },
-  {
-   "v": 6,
-   "l": [
-    "Pecamos como os nossos pais,",
-    "cometemos iniquidade, agimos com maldade."
-   ]
-  },
-  {
-   "s": "No Mar Vermelho e no deserto"
-  },
-  {
-   "v": 7,
-   "l": [
-    "Os nossos pais, no Egito, não compreenderam as tuas maravilhas,",
-    "não se lembraram da grandeza da tua misericórdia",
-    "e se revoltaram junto ao mar, no Mar Vermelho."
-   ],
-   "np": 1
-  },
-  {
-   "v": 8,
-   "l": [
-    "Mas ele os salvou por causa do seu nome,",
-    "para dar a conhecer o seu poder."
-   ]
-  },
-  {
-   "v": 9,
-   "l": [
-    "Ameaçou o Mar Vermelho, e ele secou,",
-    "e os conduziu pelos abismos como pelo deserto."
-   ]
-  },
-  {
-   "v": 10,
-   "l": [
-    "Salvou-os da mão do que os odiava",
-    "e os resgatou da mão do inimigo."
-   ]
-  },
-  {
-   "v": 11,
-   "l": [
-    "As águas cobriram os seus opressores:",
-    "nem um só deles restou."
-   ]
-  },
-  {
-   "v": 12,
-   "l": [
-    "Então creram nas suas palavras",
-    "e cantaram o seu louvor."
-   ]
-  },
-  {
-   "v": 13,
-   "l": [
-    "Depressa esqueceram as suas obras",
-    "e não esperaram pelo seu conselho."
-   ],
-   "np": 1
-  },
-  {
-   "v": 14,
-   "l": [
-    "Foram tomados de cobiça no deserto",
-    "e tentaram a Deus na solidão."
-   ]
-  },
-  {
-   "v": 15,
-   "l": [
-    "Deu-lhes o que pediam",
-    "e mandou-lhes saciedade até ao enjoo."
-   ]
-  },
-  {
-   "v": 16,
-   "l": [
-    "Tiveram inveja de Moisés no acampamento",
-    "e de Aarão, o santo do Senhor."
-   ],
-   "np": 1
-  },
-  {
-   "v": 17,
-   "l": [
-    "Abriu-se a terra e engoliu Datã,",
-    "e cobriu o bando de Abiram."
-   ]
-  },
-  {
-   "v": 18,
-   "l": [
-    "Ardeu um fogo no seu bando,",
-    "e a chama devorou os ímpios."
-   ]
-  },
-  {
-   "s": "O bezerro no Horeb e a recusa da terra"
-  },
-  {
-   "v": 19,
-   "l": [
-    "Fizeram um bezerro no Horeb",
-    "e adoraram uma imagem fundida."
-   ],
-   "np": 1
-  },
-  {
-   "v": 20,
-   "l": [
-    "Trocaram a sua glória",
-    "pela figura de um boi que come erva."
-   ]
-  },
-  {
-   "v": 21,
-   "l": [
-    "Esqueceram o Deus que os salvara,",
-    "que fizera grandes coisas no Egito,"
-   ]
-  },
-  {
-   "v": 22,
-   "l": [
-    "maravilhas na terra de Cam,",
-    "feitos terríveis no Mar Vermelho."
-   ]
-  },
-  {
-   "v": 23,
-   "l": [
-    "E falou em destruí-los,",
-    "se Moisés, seu eleito,",
-    "não se tivesse posto na brecha diante dele,",
-    "para desviar a sua ira, para que não os destruísse."
-   ]
-  },
-  {
-   "v": 24,
-   "l": [
-    "Desprezaram a terra desejável",
-    "e não creram na sua palavra."
-   ],
-   "np": 1
-  },
-  {
-   "v": 25,
-   "l": [
-    "Murmuraram nas suas tendas",
-    "e não ouviram a voz do Senhor."
-   ]
-  },
-  {
-   "v": 26,
-   "l": [
-    "Então levantou a mão contra eles,",
-    "jurando abatê-los no deserto,"
-   ]
-  },
-  {
-   "v": 27,
-   "l": [
-    "dispersar a sua descendência entre as nações",
-    "e espalhá-los pelas terras."
-   ]
-  },
-  {
-   "s": "Baal-Peor e as águas de Meribá"
-  },
-  {
-   "v": 28,
-   "l": [
-    "Entregaram-se a Baal-Peor",
-    "e comeram sacrifícios de mortos."
-   ],
-   "np": 1
-  },
-  {
-   "v": 29,
-   "l": [
-    "Irritaram-no com as suas obras,",
-    "e sobre eles irrompeu a praga."
-   ]
-  },
-  {
-   "v": 30,
-   "l": [
-    "Mas levantou-se Fineias e fez justiça,",
-    "e a praga cessou."
-   ]
-  },
-  {
-   "v": 31,
-   "l": [
-    "Isso lhe foi contado como justiça,",
-    "de geração em geração, para sempre."
-   ]
-  },
-  {
-   "v": 32,
-   "l": [
-    "Irritaram-no junto às águas de Meribá,",
-    "e por causa deles Moisés foi castigado,"
-   ],
-   "np": 1
-  },
-  {
-   "v": 33,
-   "l": [
-    "porque lhe amarguraram o espírito",
-    "e ele falou levianamente com os lábios."
-   ]
-  },
-  {
-   "s": "A infidelidade em Canaã"
-  },
-  {
-   "v": 34,
-   "l": [
-    "Não destruíram os povos",
-    "que o Senhor lhes tinha indicado."
-   ],
-   "np": 1
-  },
-  {
-   "v": 35,
-   "l": [
-    "Misturaram-se com as nações",
-    "e aprenderam as suas obras."
-   ]
-  },
-  {
-   "v": 36,
-   "l": [
-    "Serviram os seus ídolos,",
-    "que se tornaram para eles um laço."
-   ]
-  },
-  {
-   "v": 37,
-   "l": [
-    "Sacrificaram os seus filhos",
-    "e as suas filhas aos demônios."
-   ],
-   "np": 1
-  },
-  {
-   "v": 38,
-   "l": [
-    "Derramaram sangue inocente,",
-    "o sangue dos seus filhos e das suas filhas,",
-    "que sacrificaram aos ídolos de Canaã,",
-    "e a terra foi profanada pelo sangue."
-   ]
-  },
-  {
-   "v": 39,
-   "l": [
-    "Contaminaram-se com as suas obras",
-    "e se prostituíram nos seus atos."
-   ]
-  },
-  {
-   "v": 40,
-   "l": [
-    "Acendeu-se a ira do Senhor contra o seu povo,",
-    "e ele abominou a sua herança."
-   ],
-   "np": 1
-  },
-  {
-   "v": 41,
-   "l": [
-    "Entregou-os nas mãos das nações,",
-    "e dominaram sobre eles os que os odiavam."
-   ]
-  },
-  {
-   "v": 42,
-   "l": [
-    "Os seus inimigos os oprimiram,",
-    "e foram humilhados sob a sua mão."
-   ]
-  },
-  {
-   "v": 43,
-   "l": [
-    "Muitas vezes os livrou,",
-    "mas eles se revoltavam nos seus propósitos",
-    "e se afundavam na sua culpa."
-   ]
-  },
-  {
-   "v": 44,
-   "l": [
-    "Contudo, olhou para a sua angústia",
-    "quando ouviu o seu clamor."
-   ],
-   "np": 1
-  },
-  {
-   "v": 45,
-   "l": [
-    "Lembrou-se, por causa deles, da sua aliança",
-    "e se arrependeu segundo a grandeza da sua misericórdia."
-   ]
-  },
-  {
-   "v": 46,
-   "l": [
-    "E fez que encontrassem compaixão",
-    "diante de todos os que os tinham levado cativos."
-   ]
-  },
-  {
-   "s": "Reúne-nos de entre as nações"
-  },
-  {
-   "v": 47,
-   "l": [
-    "Salva-nos, Senhor nosso Deus,",
-    "e reúne-nos de entre as nações,",
-    "para que demos graças ao teu santo nome",
-    "e nos gloriemos no teu louvor."
-   ],
-   "np": 1
-  },
-  {
-   "v": 48,
-   "l": [
-    "Bendito seja o Senhor, Deus de Israel,",
-    "desde sempre e para sempre.",
-    "E diga todo o povo: Amém! Aleluia!"
-   ],
-   "np": 1
-  }
+  {"s": "Pecamos como os nossos pais"},
+  {"v": 1, "l": ["Aleluia!", "Dai graças ao Senhor, porque é bom,", "porque é eterna a sua misericórdia."]},
+  {"v": 2, "l": ["Quem contará as proezas do Senhor,", "quem fará ouvir todo o seu louvor?"]},
+  {"v": 3, "l": ["Felizes os que guardam o direito", "e praticam a justiça em todo o tempo."]},
+  {"v": 4, "l": ["Lembra-te de mim, Senhor, com o favor que mostras ao teu povo;", "visita-me com a tua salvação,"], "np": 1},
+  {"v": 5, "l": ["para que eu veja a felicidade dos teus eleitos,", "me alegre com a alegria do teu povo", "e me glorie com a tua herança."]},
+  {"v": 6, "l": ["Pecamos como os nossos pais,", "cometemos iniquidade, agimos com maldade."]},
+  {"s": "No Mar Vermelho e no deserto"},
+  {"v": 7, "l": ["Os nossos pais, no Egito, não compreenderam as tuas maravilhas,", "não se lembraram da grandeza da tua misericórdia", "e se revoltaram junto ao mar, no Mar Vermelho."]},
+  {"v": 8, "l": ["Mas ele os salvou por causa do seu nome,", "para dar a conhecer o seu poder."]},
+  {"v": 9, "l": ["Ameaçou o Mar Vermelho, e ele secou,", "e os conduziu pelos abismos como pelo deserto."]},
+  {"v": 10, "l": ["Salvou-os da mão do que os odiava", "e os resgatou da mão do inimigo."]},
+  {"v": 11, "l": ["As águas cobriram os seus opressores:", "nem um só deles restou."]},
+  {"v": 12, "l": ["Então creram nas suas palavras", "e cantaram o seu louvor."]},
+  {"v": 13, "l": ["Depressa esqueceram as suas obras", "e não esperaram pelo seu conselho."], "np": 1},
+  {"v": 14, "l": ["Foram tomados de cobiça no deserto", "e tentaram a Deus na solidão."]},
+  {"v": 15, "l": ["Deu-lhes o que pediam,", "mas fez que definhassem."]},
+  {"v": 16, "l": ["Tiveram inveja de Moisés no acampamento", "e de Aarão, o santo do Senhor."], "np": 1},
+  {"v": 17, "l": ["Abriu-se a terra e engoliu Datã,", "e cobriu o bando de Abiram."]},
+  {"v": 18, "l": ["Ardeu um fogo no seu bando,", "e a chama devorou os ímpios."]},
+  {"s": "O bezerro no Horeb e a recusa da terra"},
+  {"v": 19, "l": ["Fizeram um bezerro no Horeb", "e adoraram uma imagem fundida."]},
+  {"v": 20, "l": ["Trocaram a sua glória", "pela figura de um boi que come erva."]},
+  {"v": 21, "l": ["Esqueceram o Deus que os salvara,", "que fizera grandes coisas no Egito,"]},
+  {"v": 22, "l": ["maravilhas na terra de Cam,", "feitos terríveis no Mar Vermelho."]},
+  {"v": 23, "l": ["E falou em destruí-los,", "se Moisés, seu eleito,", "não se tivesse posto na brecha diante dele,", "para desviar a sua ira, para que não os destruísse."]},
+  {"v": 24, "l": ["Desprezaram a terra desejável", "e não creram na sua palavra."], "np": 1},
+  {"v": 25, "l": ["Murmuraram nas suas tendas", "e não ouviram a voz do Senhor."]},
+  {"v": 26, "l": ["Então ergueu a mão e jurou", "que os abateria no deserto,"]},
+  {"v": 27, "l": ["que dispersaria a sua descendência entre as nações", "e os espalharia pelas terras."]},
+  {"s": "Baal-Peor e as águas de Meriba"},
+  {"v": 28, "l": ["Entregaram-se a Baal-Peor", "e comeram sacrifícios de mortos."]},
+  {"v": 29, "l": ["Irritaram-no com as suas obras,", "e sobre eles irrompeu a praga."]},
+  {"v": 30, "l": ["Mas levantou-se Fineias e fez justiça,", "e a praga cessou."]},
+  {"v": 31, "l": ["Isso lhe foi contado como justiça,", "de geração em geração, para sempre."]},
+  {"v": 32, "l": ["Irritaram-no junto às águas de Meriba,", "e por causa deles Moisés foi castigado,"], "np": 1},
+  {"v": 33, "l": ["porque lhe amarguraram o espírito", "e ele falou levianamente com os lábios."]},
+  {"s": "A infidelidade em Canaã"},
+  {"v": 34, "l": ["Não destruíram os povos", "que o Senhor lhes tinha indicado."]},
+  {"v": 35, "l": ["Misturaram-se com as nações", "e aprenderam as suas obras."]},
+  {"v": 36, "l": ["Serviram os seus ídolos,", "que se tornaram para eles um laço."]},
+  {"v": 37, "l": ["Sacrificaram os seus filhos", "e as suas filhas aos demônios."], "np": 1},
+  {"v": 38, "l": ["Derramaram sangue inocente,", "o sangue dos seus filhos e das suas filhas,", "que sacrificaram aos ídolos de Canaã,", "e a terra foi profanada pelo sangue."]},
+  {"v": 39, "l": ["Contaminaram-se com as suas obras", "e se prostituíram nos seus atos."]},
+  {"v": 40, "l": ["Acendeu-se a ira do Senhor contra o seu povo,", "e ele abominou a sua herança."], "np": 1},
+  {"v": 41, "l": ["Entregou-os nas mãos das nações,", "e dominaram sobre eles os que os odiavam."]},
+  {"v": 42, "l": ["Os seus inimigos os oprimiram,", "e foram humilhados sob a sua mão."]},
+  {"v": 43, "l": ["Muitas vezes os livrou,", "mas eles se revoltavam nos seus propósitos", "e se afundavam na sua culpa."]},
+  {"v": 44, "l": ["Contudo, olhou para a sua angústia", "quando ouviu o seu clamor."], "np": 1},
+  {"v": 45, "l": ["Lembrou-se, por causa deles, da sua aliança", "e se arrependeu segundo a grandeza da sua misericórdia."]},
+  {"v": 46, "l": ["E fez que encontrassem compaixão", "diante de todos os que os tinham levado cativos."]},
+  {"s": "Reúne-nos de entre as nações"},
+  {"v": 47, "l": ["Salva-nos, Senhor nosso Deus,", "e reúne-nos de entre as nações,", "para que demos graças ao teu santo nome", "e nos gloriemos no teu louvor."]},
+  {"v": 48, "l": ["Bendito seja o Senhor, Deus de Israel,", "desde sempre e para sempre.", "E diga todo o povo: Amém! Aleluia!"], "np": 1}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "Com 48 versículos, é o par do Salmo 105 e o seu contrário: a mesma história, contada como confissão. Onde o outro só registrava maravilhas, este só registra infidelidades — e ainda assim acaba em louvor. Vai também em trechos com subtítulo.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 15,
-   "texto": "O castigo é receber o que se pediu. É dos avisos mais severos do saltério: Deus atende, e o atendimento é a punição.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 20,
-   "texto": "São Paulo ecoa este verso no primeiro capítulo da Carta aos Romanos, ao descrever a idolatria: trocaram a glória do Deus incorruptível por imagens de animais.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n04",
-   "v": 23,
-   "texto": "Pôr-se na brecha é imagem de guerra: o lugar do muro por onde o inimigo entra. A intercessão é aqui um corpo posto no vão.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n05",
-   "v": 48,
-   "texto": "Doxologia que encerra o quarto livro do saltério. O pedido do verso anterior — reúne-nos de entre as nações — mostra que o salmo se rezava já no exílio, ou depois dele.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n04", "v": 23, "apos": "brecha", "texto": "A brecha é o rombo no muro por onde o inimigo entra. Moisés pôs-se ali, entre Deus e o povo.", "origem": "projeto antigo, encurtada"}
  ],
  "comentarios": {}
 }
