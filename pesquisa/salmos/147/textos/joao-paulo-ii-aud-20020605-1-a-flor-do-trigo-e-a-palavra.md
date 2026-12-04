@@ -1,0 +1,7 @@
+# São João Paulo II, Catequese na audiência geral: «Salmo 147 – Jerusalém reconstruída» (série sobre os salmos de Laudes e Vésperas)
+- Passagem: n. 1
+- Edição: Audiência geral de 5 de junho de 2002 (Laudes da sexta-feira da 2ª semana)
+- Fonte: https://www.vatican.va/content/john-paul-ii/it/audiences/2002/documents/hf_jp-ii_aud_20020605.html
+- Língua: it
+
+Il Lauda Jerusalem, or ora proclamato, è caro alla liturgia cristiana. Questa ha spesso intonato il Salmo 147 riferendolo alla Parola di Dio, che "corre veloce" sulla faccia della terra, ma anche all’Eucaristia, vero "fior di frumento" elargito da Dio per «saziare» la fame dell’uomo (cfr vv. 14-15). [...] Origene, in una delle sue omelie, tradotte e diffuse in Occidente da san Girolamo, commentando il nostro Salmo, intrecciava appunto la Parola di Dio e l’Eucaristia: "Noi leggiamo le sante Scritture. Io penso che il Vangelo è il Corpo di Cristo; io penso che le sante Scritture sono il suo insegnamento. E quando egli dice: Chi non mangerà la mia carne e berrà il mio sangue (Gv 6, 53), benché queste parole si possano intendere anche del Mistero [eucaristico], tuttavia il corpo di Cristo e il suo sangue è veramente la parola della Scrittura, è l’insegnamento di Dio. Quando ci rechiamo al Mistero [eucaristico], se ne cade una briciola, ci sentiamo perduti. E quando stiamo ascoltando la Parola di Dio, e ci viene versata nelle orecchie la Parola di Dio e la carne di Cristo e il suo sangue, e noi pensiamo ad altro, in quale grande pericolo non incappiamo?"

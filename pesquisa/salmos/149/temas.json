@@ -1,0 +1,50 @@
+{
+  "1": [
+    {
+      "id": "novo",
+      "titulo": "O cântico novo na assembleia dos fiéis: cantar com a voz e com as obras",
+      "versiculos": [
+        1,
+        2,
+        3
+      ],
+      "itens": [
+        "crisostomo-ps149-1-louvor-na-assembleia-dos-santos",
+        "arnobio-ps149-1-cantar-o-cantico-novo-andando-em-vida-nova",
+        "agostinho-ps149-8-o-timpano-e-as-maos"
+      ]
+    },
+    {
+      "id": "leitos",
+      "titulo": "«Alegrem-se nos seus leitos»: a alegria escondida no coração dos fiéis",
+      "versiculos": [
+        4,
+        5
+      ],
+      "itens": [
+        {
+          "id": "teodoreto-ps149-5-o-repouso-e-a-vitoria",
+          "texto": "«Porque o Senhor se compraz no seu povo». Julgou-nos, diz, dignos de muito amor aos homens e nos mostrou a sua bondade própria. «E exaltará os mansos na salvação». Aos que estavam privados de socorro e se serviam de bons costumes, mostrará elevados e admirados. «Os santos se gloriarão na glória e se alegrarão nos seus leitos». Também os que honram o que é justo terão boa fama e gozarão de grande repouso; pois chamou de leito o descanso, porque a cama é sinal de descanso."
+        },
+        "cassiodoro-ps149-5-a-gloria-no-segredo-do-peito",
+        "gregorio-magno-moralia-23-39-o-leito-da-mente"
+      ]
+    },
+    {
+      "id": "espada",
+      "titulo": "A espada de dois gumes e os grilhões: a palavra de Deus na mão dos humildes",
+      "versiculos": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "itens": [
+        "hilario-ps149-4-os-humildes-feitos-reis",
+        "cassiodoro-ps149-6-a-espada-de-dois-gumes-e-a-palavra",
+        "joao-paulo-ii-aud-2001-05-23-ps149-n2-3",
+        "agostinho-ps149-15-grilhoes-de-ferro-e-colar-de-ouro"
+      ]
+    }
+  ]
+}
