@@ -1,0 +1,129 @@
+{
+ "livro": "salmos",
+ "cap": 30,
+ "estado": "em preparo",
+ "atualizado": "2026-12-04",
+ "trechos": [
+  {
+   "id": "1",
+   "titulo": null,
+   "de": 1
+  }
+ ],
+ "texto": [
+  {
+   "v": 1,
+   "t": "Salmo. Cântico para a dedicação da Casa. De Davi."
+  },
+  {
+   "v": 2,
+   "l": [
+    "Eu te exalto, Senhor, porque me tiraste das profundezas",
+    "e não deixaste os meus inimigos se alegrarem à minha custa."
+   ],
+   "np": 1
+  },
+  {
+   "v": 3,
+   "l": [
+    "Senhor, meu Deus, clamei a ti,",
+    "e tu me curaste."
+   ]
+  },
+  {
+   "v": 4,
+   "l": [
+    "Senhor, fizeste subir a minha alma da morada dos mortos;",
+    "deste-me vida, para que eu não descesse à cova."
+   ]
+  },
+  {
+   "v": 5,
+   "l": [
+    "Salmodiai ao Senhor, vós, os seus fiéis,",
+    "e dai graças ao seu santo nome."
+   ]
+  },
+  {
+   "v": 6,
+   "l": [
+    "Porque a sua ira dura um instante,",
+    "e a sua benevolência, a vida inteira.",
+    "Ao entardecer vem o pranto;",
+    "pela manhã, o júbilo."
+   ]
+  },
+  {
+   "v": 7,
+   "l": [
+    "Eu dizia na minha tranquilidade:",
+    "Jamais serei abalado."
+   ],
+   "np": 1
+  },
+  {
+   "v": 8,
+   "l": [
+    "Senhor, na tua benevolência me firmaste sobre montes fortes;",
+    "escondeste a tua face, e fiquei perturbado."
+   ]
+  },
+  {
+   "v": 9,
+   "l": [
+    "A ti, Senhor, clamo,",
+    "e ao meu Senhor suplico:"
+   ]
+  },
+  {
+   "v": 10,
+   "l": [
+    "Que proveito há no meu sangue, se eu descer à cova?",
+    "Acaso o pó te louvará? Anunciará a tua verdade?"
+   ]
+  },
+  {
+   "v": 11,
+   "l": [
+    "Ouve, Senhor, e tem piedade de mim;",
+    "Senhor, sê o meu auxílio."
+   ]
+  },
+  {
+   "v": 12,
+   "l": [
+    "Mudaste o meu pranto em dança,",
+    "desataste a minha veste de penitência e me cingiste de alegria,"
+   ],
+   "np": 1
+  },
+  {
+   "v": 13,
+   "l": [
+    "para que a minha alma te cante e não se cale.",
+    "Senhor, meu Deus, para sempre te darei graças."
+   ]
+  }
+ ],
+ "notas": [
+  {
+   "id": "n01",
+   "v": 1,
+   "texto": "Na numeração hebraica, seguida pela Nova Vulgata, o título conta como primeiro versículo.",
+   "origem": "projeto antigo"
+  },
+  {
+   "id": "n02",
+   "v": 4,
+   "texto": "Morada dos mortos traduz sheol, a região subterrânea dos mortos.",
+   "origem": "projeto antigo"
+  },
+  {
+   "id": "n03",
+   "v": 12,
+   "texto": "Veste de penitência traduz saq, o pano áspero do luto e da súplica.",
+   "origem": "projeto antigo"
+  }
+ ],
+ "comentarios": {}
+}
