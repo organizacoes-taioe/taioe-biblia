@@ -1,0 +1,41 @@
+{
+ "livro": "salmos",
+ "cap": 65,
+ "estado": "em revisão",
+ "atualizado": "2026-12-04",
+ "trechos": [
+  {"id": "1", "titulo": null, "de": 1}
+ ],
+ "texto": [
+  {"v": 1, "t": "Ao mestre do coro. Salmo de Davi. Cântico."},
+  {"v": 2, "l": ["A ti convém o louvor, ó Deus, em Sião,", "e a ti se cumpre o voto,"], "np": 1},
+  {"v": 3, "l": ["a ti, que escutas a oração.", "A ti vem toda a carne."]},
+  {"v": 4, "l": ["As minhas culpas são mais fortes do que eu,", "mas tu perdoas as nossas transgressões."]},
+  {"v": 5, "l": ["Feliz aquele que escolhes e atrais", "para que habite nos teus átrios!", "Havemos de fartar-nos dos bens da tua casa,", "das coisas santas do teu templo."], "np": 1},
+  {"v": 6, "l": ["Com prodígios nos respondes em justiça,", "ó Deus da nossa salvação,", "esperança de todos os confins da terra", "e dos mares mais distantes."]},
+  {"v": 7, "l": ["Tu que firmas os montes com a tua força,", "cingido de poder;"], "np": 1},
+  {"v": 8, "l": ["que acalmas o bramido dos mares,", "o bramido das suas ondas", "e o tumulto dos povos."]},
+  {"v": 9, "l": ["Temem os que habitam os confins, diante dos teus sinais;", "tu fazes exultar as portas da aurora e do poente."]},
+  {"v": 10, "l": ["Visitaste a terra e a regaste,", "e a cumulaste de riquezas.", "O rio de Deus vai cheio de água;", "preparaste o trigo dos homens, pois assim preparaste a terra:"], "np": 1},
+  {"v": 11, "l": ["regaste os seus sulcos, nivelaste os seus torrões,", "amoleceste-a com as chuvas e abençoaste os seus germes."]},
+  {"v": 12, "l": ["Coroaste o ano com a tua bondade,", "e os teus caminhos destilam fartura."], "np": 1},
+  {"v": 13, "l": ["Destilam as pastagens do deserto,", "e as colinas se cingem de júbilo."]},
+  {"v": 14, "l": ["Vestem-se de rebanhos os prados,", "e os vales se cobrem de trigo:", "tudo aclama e canta."]}
+ ],
+ "notas": [],
+ "comentarios": {},
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "convem-o-louvor",
+    "ref": "Sl 65,2",
+    "titulo": "«A ti convém o louvor» ou «para ti o silêncio é louvor»?",
+    "contexto": "As letras hebraicas admitem duas leituras. Com as vogais dos massoretas, «para ti o silêncio é louvor» (o louvor calado de quem espera em Deus). Com outras vogais, «a ti convém o louvor»: assim a Bíblia grega, a Vulgata e a Nova Vulgata (*Te decet hymnus*), o intróito da Missa de Réquiem e muitas traduções de hoje; é o que os Padres comentam.",
+    "opcoes": [
+     {"id": "a", "texto": "«A ti convém o louvor, ó Deus, em Sião»", "nota": "A leitura antiga das mesmas letras, a da liturgia e a que os Padres comentam.", "recomendada": true},
+     {"id": "b", "texto": "«Para ti o silêncio é louvor, ó Deus, em Sião»", "nota": "Segue as vogais do texto massorético."}
+    ]
+   }
+  ]
+ }
+}

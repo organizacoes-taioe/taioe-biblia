@@ -1,0 +1,23 @@
+{
+ "livro": "salmos",
+ "cap": 67,
+ "estado": "em revisão",
+ "atualizado": "2026-12-04",
+ "trechos": [
+  {"id": "1", "titulo": null, "de": 1}
+ ],
+ "texto": [
+  {"v": 1, "t": "Ao mestre do coro. Com instrumentos de corda. Salmo. Cântico."},
+  {"v": 2, "l": ["Que Deus se compadeça de nós e nos abençoe,", "que faça brilhar sobre nós o seu rosto,"], "np": 1},
+  {"v": 3, "l": ["para que se conheça na terra o teu caminho", "e entre todas as nações a tua salvação."]},
+  {"v": 4, "l": ["Que os povos te louvem, ó Deus,", "que todos os povos te louvem."], "np": 1},
+  {"v": 5, "l": ["Alegrem-se e exultem as nações,", "porque julgas os povos com retidão", "e governas as nações sobre a terra."], "np": 1},
+  {"v": 6, "l": ["Que os povos te louvem, ó Deus,", "que todos os povos te louvem."], "np": 1},
+  {"v": 7, "l": ["A terra deu o seu fruto:", "abençoe-nos Deus, o nosso Deus."], "np": 1},
+  {"v": 8, "l": ["Abençoe-nos Deus", "e temam-no todos os confins da terra."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 2, "texto": "Na Missa de 1º de janeiro, Santa Maria, Mãe de Deus, este salmo responde à leitura da bênção que os sacerdotes davam ao povo (Números 6,22-27), da qual ele toma as primeiras palavras.", "origem": "nova (no lugar da do projeto antigo): a liturgia junta o salmo à bênção de Aarão"}
+ ],
+ "comentarios": {}
+}

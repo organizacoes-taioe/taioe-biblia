@@ -1,0 +1,24 @@
+{
+ "livro": "salmos",
+ "cap": 64,
+ "estado": "em revisão",
+ "atualizado": "2026-12-04",
+ "trechos": [
+  {"id": "1", "titulo": null, "de": 1}
+ ],
+ "texto": [
+  {"v": 1, "t": "Ao mestre do coro. Salmo de Davi."},
+  {"v": 2, "l": ["Ouve, ó Deus, a voz do meu lamento;", "guarda a minha vida do terror do inimigo."], "np": 1},
+  {"v": 3, "l": ["Esconde-me do conluio dos malvados,", "do tumulto dos que praticam a iniquidade."]},
+  {"v": 4, "l": ["Afiam como espada a sua língua", "e apontam como flecha a palavra amarga,"], "np": 1},
+  {"v": 5, "l": ["para atirar às ocultas contra o íntegro;", "atiram de repente e não temem."]},
+  {"v": 6, "l": ["Firmam-se no propósito perverso,", "combinam entre si esconder os laços e dizem:", "Quem há de vê-los?"]},
+  {"v": 7, "l": ["Urdem iniquidades e escondem o que urdiram:", "o íntimo do homem e o seu coração são um abismo."]},
+  {"v": 8, "l": ["Mas Deus atira contra eles a sua flecha,", "e de repente ficam feridos."], "np": 1},
+  {"v": 9, "l": ["A própria língua os faz cair,", "e todos os que os veem meneiam a cabeça."]},
+  {"v": 10, "l": ["Então todos os homens temerão,", "anunciarão a obra de Deus", "e compreenderão os seus feitos."], "np": 1},
+  {"v": 11, "l": ["O justo se alegrará no Senhor e nele buscará refúgio,", "e todos os retos de coração hão de gloriar-se."]}
+ ],
+ "notas": [],
+ "comentarios": {}
+}

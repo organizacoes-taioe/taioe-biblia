@@ -1,0 +1,29 @@
+{
+ "livro": "salmos",
+ "cap": 60,
+ "estado": "em revisão",
+ "atualizado": "2026-12-04",
+ "trechos": [
+  {"id": "1", "titulo": null, "de": 1}
+ ],
+ "texto": [
+  {"v": 1, "t": "Ao mestre do coro. Segundo «O lírio do testemunho». Miktam de Davi. Para ensinar,"},
+  {"v": 2, "t": "quando lutou contra Aram-Naaraim e Aram-Sobá, e Joab voltou e feriu doze mil edomitas no vale do Sal."},
+  {"v": 3, "l": ["Ó Deus, tu nos rejeitaste e nos quebraste;", "indignaste-te: restaura-nos!"], "np": 1},
+  {"v": 4, "l": ["Abalaste a terra e a fendeste;", "sara as suas brechas, porque ela vacila."]},
+  {"v": 5, "l": ["Mostraste ao teu povo coisas duras,", "deste-nos a beber um vinho que atordoa."]},
+  {"v": 6, "l": ["Deste aos que te temem um estandarte,", "para que fujam de diante do arco."], "np": 1},
+  {"v": 7, "l": ["Para que se salvem os teus amados,", "socorre com a tua destra e responde-nos."]},
+  {"v": 8, "l": ["Deus falou no seu santuário:", "Exultarei e repartirei Siquém,", "e medirei o vale de Sucot."], "np": 1},
+  {"v": 9, "l": ["Meu é Galaad e meu é Manassés;", "Efraim é o elmo da minha cabeça,", "Judá, o meu cetro."]},
+  {"v": 10, "l": ["Moab é a bacia em que me lavo;", "sobre Edom lanço a minha sandália,", "contra a Filisteia dou brados de triunfo."]},
+  {"v": 11, "l": ["Quem me levará à cidade fortificada?", "Quem me guiará até Edom?"], "np": 1},
+  {"v": 12, "l": ["Não serás tu, ó Deus, que nos rejeitaste", "e já não sais, ó Deus, com os nossos exércitos?"]},
+  {"v": 13, "l": ["Dá-nos auxílio contra o opressor,", "porque vão é o socorro do homem."], "np": 1},
+  {"v": 14, "l": ["Com Deus faremos proezas,", "e ele calcará os que nos oprimem."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 2, "texto": "As guerras de Davi contra os arameus e os edomitas estão em II Samuel 8. Aram-Naaraim é a alta Mesopotâmia; Aram-Sobá, um reino arameu ao norte de Damasco.", "origem": "revista do projeto antigo: lugares pouco conhecidos"}
+ ],
+ "comentarios": {}
+}

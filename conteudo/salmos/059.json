@@ -1,0 +1,33 @@
+{
+ "livro": "salmos",
+ "cap": 59,
+ "estado": "em revisão",
+ "atualizado": "2026-12-04",
+ "trechos": [
+  {"id": "1", "titulo": null, "de": 1}
+ ],
+ "texto": [
+  {"v": 1, "t": "Ao mestre do coro. Segundo «Não destruas». De Davi. Miktam, quando Saul mandou vigiar a casa para o matar."},
+  {"v": 2, "l": ["Livra-me dos meus inimigos, meu Deus;", "dos que se levantam contra mim, defende-me."], "np": 1},
+  {"v": 3, "l": ["Livra-me dos que praticam a iniquidade", "e salva-me dos homens de sangue."]},
+  {"v": 4, "l": ["Porque eis que armam ciladas à minha vida;", "poderosos se ajuntam contra mim", "sem que haja em mim transgressão nem pecado, Senhor."], "np": 1},
+  {"v": 5, "l": ["Sem culpa minha correm e se preparam.", "Desperta, vem ao meu encontro e vê."]},
+  {"v": 6, "l": ["Tu, Senhor, Deus dos exércitos, Deus de Israel,", "desperta para castigar todas as nações;", "não tenhas piedade dos que traiçoeiramente praticam o mal."]},
+  {"v": 7, "l": ["Voltam ao cair da tarde, uivam como cães", "e rondam a cidade."], "np": 1},
+  {"v": 8, "l": ["Eis que a boca lhes transborda,", "e há espadas nos seus lábios: Quem nos ouve?"]},
+  {"v": 9, "l": ["Mas tu, Senhor, ris-te deles;", "escarneces de todas as nações."], "np": 1},
+  {"v": 10, "l": ["Ó minha força, a ti espero,", "porque Deus é o meu baluarte."]},
+  {"v": 11, "l": ["O meu Deus virá ao meu encontro na sua misericórdia;", "Deus me fará ver a queda dos meus adversários."], "np": 1},
+  {"v": 12, "l": ["Não os mates, para que o meu povo não esqueça;", "dispersa-os com o teu poder e abate-os,", "Senhor, escudo nosso."]},
+  {"v": 13, "l": ["Pelo pecado da sua boca, pela palavra dos seus lábios,", "sejam presos na sua soberba;", "pela maldição e pela mentira que espalham,"], "np": 1},
+  {"v": 14, "l": ["consome-os na tua ira, consome-os até que não existam;", "e saibam que Deus reina em Jacó", "e até os confins da terra."]},
+  {"v": 15, "l": ["Voltam ao cair da tarde, uivam como cães", "e rondam a cidade."], "np": 1},
+  {"v": 16, "l": ["Vagueiam à procura de comida", "e, se não se fartam, passam a noite rosnando."]},
+  {"v": 17, "l": ["Eu, porém, cantarei a tua força", "e de manhã exaltarei a tua misericórdia,", "porque foste o meu baluarte", "e o meu refúgio no dia da angústia."], "np": 1},
+  {"v": 18, "l": ["Ó minha força, a ti cantarei salmos,", "porque Deus é o meu baluarte, o Deus da minha misericórdia."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "A história está em I Samuel 19,11-17: Mical, filha de Saul e mulher de Davi, fez que ele descesse por uma janela enquanto os enviados do rei vigiavam a casa.", "origem": "revista do projeto antigo: só a referência ao episódio"}
+ ],
+ "comentarios": {}
+}

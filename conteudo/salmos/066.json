@@ -1,0 +1,35 @@
+{
+ "livro": "salmos",
+ "cap": 66,
+ "estado": "em revisão",
+ "atualizado": "2026-12-04",
+ "trechos": [
+  {"id": "1", "titulo": null, "de": 1}
+ ],
+ "texto": [
+  {"v": 1, "t": "Ao mestre do coro. Cântico. Salmo."},
+  {"v": 2, "l": ["Aclamai a Deus, terra inteira,", "cantai a glória do seu nome,", "dai-lhe glória com o louvor."], "np": 1},
+  {"v": 3, "l": ["Dizei a Deus: Como são temíveis as tuas obras!", "Pela grandeza do teu poder, os teus inimigos te adulam."]},
+  {"v": 4, "l": ["Que toda a terra te adore e cante para ti,", "que cante ao teu nome."]},
+  {"v": 5, "l": ["Vinde e vede as obras de Deus,", "terrível nos seus feitos sobre os filhos dos homens."], "np": 1},
+  {"v": 6, "l": ["Mudou o mar em terra seca,", "e a pé atravessaram o rio.", "Ali nos alegramos nele."]},
+  {"v": 7, "l": ["Domina para sempre com o seu poder;", "os seus olhos vigiam as nações;", "não se levantem contra ele os rebeldes."]},
+  {"v": 8, "l": ["Bendizei, ó povos, o nosso Deus,", "e fazei ouvir a voz do seu louvor,"], "np": 1},
+  {"v": 9, "l": ["ele que nos manteve com vida", "e não deixou vacilar os nossos pés."]},
+  {"v": 10, "l": ["Porque tu nos provaste, ó Deus,", "e nos refinaste como se refina a prata."]},
+  {"v": 11, "l": ["Fizeste-nos cair no laço,", "puseste um fardo sobre os nossos ombros."]},
+  {"v": 12, "l": ["Deixaste que homens cavalgassem sobre as nossas cabeças;", "passamos pelo fogo e pela água,", "mas nos conduziste a um lugar de abundância."]},
+  {"v": 13, "l": ["Entrarei na tua casa com holocaustos", "e cumprirei os meus votos,"], "np": 1},
+  {"v": 14, "l": ["os que os meus lábios pronunciaram", "e a minha boca proferiu na angústia."]},
+  {"v": 15, "l": ["Holocaustos de animais cevados te oferecerei,", "com o fumegar dos carneiros;", "hei de sacrificar bois e cabritos."]},
+  {"v": 16, "l": ["Vinde, ouvi, todos vós que temeis a Deus,", "e vos contarei o que ele fez por mim."], "np": 1},
+  {"v": 17, "l": ["A ele clamou a minha boca,", "e o louvor estava na minha língua."]},
+  {"v": 18, "l": ["Se eu tivesse visto iniquidade no meu coração,", "o Senhor não me teria ouvido."]},
+  {"v": 19, "l": ["Mas Deus me ouviu", "e atendeu à voz da minha súplica."]},
+  {"v": 20, "l": ["Bendito seja Deus, que não rejeitou a minha oração", "nem afastou de mim a sua misericórdia."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 6, "apos": "rio", "texto": "O mar é o mar Vermelho, que Israel atravessou ao sair do Egito; o rio é o Jordão, que atravessou ao entrar na terra prometida.", "origem": "revista do projeto antigo: só a localização"}
+ ],
+ "comentarios": {}
+}
