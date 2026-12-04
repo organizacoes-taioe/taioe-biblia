@@ -1,0 +1,26 @@
+{
+  "1": [
+    {"id": "amo", "titulo": "«Eu te amo, Senhor, minha força»: o amor que retribui os benefícios",
+     "itens": ["teodoreto-sl18-amar-unico-retorno", "tomas-de-aquino-sl17-n1-porque-amar-a-forca", "escriva-dialogo-n31-descanso-na-forca"]},
+    {"id": "clamor", "titulo": "Da angústia ao lugar espaçoso: o clamor que Deus ouve",
+     "itens": ["cassiodoro-sl17-v7-invocar-e-clamar", "gilberto-hoyland-cant-s5-lugar-espacoso"]},
+    {"id": "teofania", "titulo": "«O Senhor trovejou nos céus»: Deus escondido nas trevas e a tempestade que chama ao temor",
+     "itens": ["gregorio-magno-moralia17-39-trevas-esconderijo", "beda-hist-eclesiastica-4-3-ceadda-na-tempestade"]}
+  ],
+  "2": [
+    {"id": "retribuiu", "titulo": "«O Senhor me retribuiu»: o prêmio que é dom e o Deus que se mostra conforme somos",
+     "itens": ["cassiodoro-sl17-v23-retribuir-e-dom", "bernardo-diversos-s8-1-santo-com-santo", "escriva-cartas1-n4-povo-humilde"]},
+    {"id": "lampada", "titulo": "«Tu acendes a minha lâmpada»: a luz e a força que vêm de Deus",
+     "versiculos": [29, 30],
+     "itens": ["guerrico-epifania-s3-lampada-e-trevas", "apotegmas-padres-egito-n80-vontade-e-muro",
+       {"id": "cassiano-instituicoes-12-17-degraus-do-salmo", "texto": "Aprendamos também nós, sentindo em cada coisa a nossa fraqueza e, ao mesmo tempo, os auxílios dele, a proclamar todos os dias com os santos: [...] Quando virmos o nosso coração fortalecer-se no temor do Senhor e na paciência, digamos: «O Senhor se fez o meu sustentáculo e me levou a um lugar espaçoso.» Quando entendermos que a ciência cresce em nós com o progresso das obras, digamos: «Tu acendes a minha lâmpada, Senhor, meu Deus; ilumina as minhas trevas; pois em ti serei livrado da tentação e com o meu Deus transporei o muro.» Depois, sentindo que conquistamos a fortaleza da paciência e que no caminho das virtudes somos conduzidos com mais facilidade e sem fadiga, digamos: «Deus, que me cinges de força e tornaste imaculado o meu caminho, que fazes os meus pés como os do cervo e me pões nas alturas, que ensinas as minhas mãos para a luta.»"}]},
+    {"id": "palavra", "titulo": "«A palavra do Senhor é provada no fogo»: a palavra sem escória",
+     "itens": ["beda-proverbios-3-palavra-de-deus-provada-no-fogo"]}
+  ],
+  "3": [
+    {"id": "combate", "titulo": "Pés de corça e mãos para o combate: a luta contra os vícios",
+     "itens": ["jeronimo-abacuc-3-19-pes-de-cervo", "bruno-de-segni-sl17-vv38-41-quem-persegue-os-vicios"]},
+    {"id": "nacoes", "titulo": "«Um povo que eu não conhecia me serve»: as nações que creem em Cristo",
+     "itens": ["agostinho-cidade-de-deus-17-16-obedeceu-ao-ouvir", "atanasio-expos-sl17-v47-vive-o-senhor", "atanasio-expos-sl17-v50-51-nacoes-semente-de-davi"]}
+  ]
+}
