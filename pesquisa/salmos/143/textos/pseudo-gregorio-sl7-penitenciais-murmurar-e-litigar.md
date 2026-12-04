@@ -1,0 +1,7 @@
+# Autor medieval (obra atribuída a São Gregório Magno), Exposição dos sete salmos penitenciais (Expositio in septem psalmos poenitentiales)
+- Passagem: Sétimo salmo (Sl 142 Vulgata), nº 2
+- Edição: PL 79, 643C–643D
+- Fonte: https://mlat.uzh.ch/php_modules/download.php?idno=8104&type=file-txt
+- Língua: la
+
+Qui contra conditoris flagella murmurat, quasi cum eo in judicium intrat. Dei namque accusat judicium, qui se aestimat injuste percussum. Et quasi cum Deo in judicio contendit, qui inter flagella innocentem se ostendit. Hinc etenim Dominus ad beatum Job loquitur, dicens: Nunquid qui contendit cum Deo, tam facile conquiescit? Utique qui arguit Deum, debet et respondere illi. Tunc beatus Job quasi Deum arguit, cum de percussione sua an fuerit justa dubitavit. Nullius quippe delicti sibi conscius, injuste se percussum credidit, quia merita sibi augeri ex percussione nescivit. Sed qui multa de operatione sua locutus, audita sanctorum vita tacuit, quasi cum Deo contendens facile conquievit. Vel certe ille cum Deo in judicium ingreditur, qui cum oraverit, murmurat si non exauditur. Quibus dicitur: An vultis mecum judicio contendere? Quasi enim judicio contendebant, qui dicebant: Quare jejunavimus, et non aspexisti? humiliavimus animas nostrus, et nescisti? Siquidem stultum est ab oratione deficere, si Deus differat, cum rogatur, exaudire; et iniquum arguere conditorem, si effectus non sequitur orationem, praesertim cum quid oremus sicut oportet, nesciamus.

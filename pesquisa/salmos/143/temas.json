@@ -1,0 +1,54 @@
+{
+  "1": [
+    {
+      "id": "juizo",
+      "titulo": "«Não entres em juízo com o teu servo»: ninguém é justo diante de Deus",
+      "versiculos": [
+        1,
+        2
+      ],
+      "itens": [
+        "hilario-ps142-nao-e-um-juiz-tirano",
+        "agostinho-ps142-nenhum-vivente-e-justo"
+      ]
+    },
+    {
+      "id": "maos",
+      "titulo": "«Estendo para ti as minhas mãos»: a memória das obras de Deus e as mãos erguidas",
+      "versiculos": [
+        5,
+        6
+      ],
+      "itens": [
+        "crisostomo-ps142-abri-de-par-em-par-as-maos",
+        "cassiodoro-ps142-6-as-maos-erguidas-a-cruz"
+      ]
+    },
+    {
+      "id": "manha",
+      "titulo": "«De manhã a tua misericórdia»: esperar na noite e pedir o caminho",
+      "versiculos": [
+        8
+      ],
+      "itens": [
+        "agostinho-ps142-a-noite-paciencia-o-dia-alegria",
+        {
+          "id": "escriva-santo-rosario-al-lector-notam-fac-mihi-viam",
+          "texto": "Escrevem-se para homens muito barbados, e muito... homens, que alguma vez, sem dúvida, elevaram o seu coração a Deus, gritando-lhe com o Salmista: «Dá-me a conhecer o caminho que devo seguir, porque a ti elevei a minha alma». […] Amigo meu: se tens desejos de ser grande, faze-te pequeno. Ser pequeno exige crer como creem as crianças, amar como amam as crianças, abandonar-se como se abandonam as crianças..., rezar como rezam as crianças."
+        }
+      ]
+    },
+    {
+      "id": "vontade",
+      "titulo": "«Ensina-me a fazer a tua vontade»: o bom espírito que conduz",
+      "versiculos": [
+        10
+      ],
+      "itens": [
+        "teodoreto-ps142-10-saber-e-fazer-a-vontade",
+        "joao-paulo-ii-aud-2003-07-09-insina-me-a-tua-vontade",
+        "catecismo-1831-o-espirito-bom-e-os-sete-dons"
+      ]
+    }
+  ]
+}
