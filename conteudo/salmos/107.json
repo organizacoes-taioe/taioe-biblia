@@ -1,0 +1,395 @@
+{
+ "livro": "salmos",
+ "cap": 107,
+ "estado": "em preparo",
+ "atualizado": "2026-12-04",
+ "trechos": [
+  {
+   "id": "1",
+   "titulo": "Digam-no os que o Senhor resgatou",
+   "de": 1
+  },
+  {
+   "id": "2",
+   "titulo": "Os que erravam pelo deserto",
+   "de": 4
+  },
+  {
+   "id": "3",
+   "titulo": "Os que jaziam nas trevas",
+   "de": 10
+  },
+  {
+   "id": "4",
+   "titulo": "Os que adoeciam por sua culpa",
+   "de": 17
+  },
+  {
+   "id": "5",
+   "titulo": "Os que desciam ao mar em navios",
+   "de": 23
+  },
+  {
+   "id": "6",
+   "titulo": "Ele muda os rios em deserto",
+   "de": 33
+  }
+ ],
+ "texto": [
+  {
+   "s": "Digam-no os que o Senhor resgatou"
+  },
+  {
+   "v": 1,
+   "l": [
+    "Dai graças ao Senhor, porque é bom,",
+    "porque é eterna a sua misericórdia."
+   ],
+   "np": 1
+  },
+  {
+   "v": 2,
+   "l": [
+    "Digam-no os resgatados do Senhor,",
+    "os que ele resgatou da mão do opressor"
+   ]
+  },
+  {
+   "v": 3,
+   "l": [
+    "e reuniu de entre as terras,",
+    "do oriente e do ocidente,",
+    "do norte e do sul."
+   ]
+  },
+  {
+   "s": "Os que erravam pelo deserto"
+  },
+  {
+   "v": 4,
+   "l": [
+    "Erravam pelo deserto, na solidão;",
+    "não encontravam caminho para uma cidade onde habitar."
+   ],
+   "np": 1
+  },
+  {
+   "v": 5,
+   "l": [
+    "Famintos e sedentos,",
+    "a sua alma desfalecia neles."
+   ]
+  },
+  {
+   "v": 6,
+   "l": [
+    "Na angústia clamaram ao Senhor,",
+    "e ele os livrou das suas aflições."
+   ]
+  },
+  {
+   "v": 7,
+   "l": [
+    "E os conduziu por caminho reto,",
+    "para que chegassem a uma cidade onde habitar."
+   ]
+  },
+  {
+   "v": 8,
+   "l": [
+    "Deem graças ao Senhor pela sua misericórdia",
+    "e pelas suas maravilhas para com os filhos dos homens,"
+   ],
+   "np": 1
+  },
+  {
+   "v": 9,
+   "l": [
+    "porque saciou a alma sedenta",
+    "e encheu de bens a alma faminta."
+   ]
+  },
+  {
+   "s": "Os que jaziam nas trevas"
+  },
+  {
+   "v": 10,
+   "l": [
+    "Habitavam nas trevas e na sombra da morte,",
+    "prisioneiros na miséria e no ferro,"
+   ],
+   "np": 1
+  },
+  {
+   "v": 11,
+   "l": [
+    "porque se revoltaram contra as palavras de Deus",
+    "e desprezaram o conselho do Altíssimo."
+   ]
+  },
+  {
+   "v": 12,
+   "l": [
+    "Humilhou-lhes o coração com trabalhos;",
+    "vacilaram, e não havia quem os socorresse."
+   ]
+  },
+  {
+   "v": 13,
+   "l": [
+    "Na angústia clamaram ao Senhor,",
+    "e ele os salvou das suas aflições."
+   ]
+  },
+  {
+   "v": 14,
+   "l": [
+    "E os tirou das trevas e da sombra da morte",
+    "e quebrou as suas correntes."
+   ]
+  },
+  {
+   "v": 15,
+   "l": [
+    "Deem graças ao Senhor pela sua misericórdia",
+    "e pelas suas maravilhas para com os filhos dos homens,"
+   ],
+   "np": 1
+  },
+  {
+   "v": 16,
+   "l": [
+    "porque quebrou as portas de bronze",
+    "e despedaçou os ferrolhos de ferro."
+   ]
+  },
+  {
+   "s": "Os que adoeciam por sua culpa"
+  },
+  {
+   "v": 17,
+   "l": [
+    "Estavam doentes por causa dos seus caminhos de iniquidade",
+    "e afligidos por causa das suas culpas."
+   ],
+   "np": 1
+  },
+  {
+   "v": 18,
+   "l": [
+    "A sua alma abominou todo alimento,",
+    "e chegaram às portas da morte."
+   ]
+  },
+  {
+   "v": 19,
+   "l": [
+    "Na angústia clamaram ao Senhor,",
+    "e ele os salvou das suas aflições."
+   ]
+  },
+  {
+   "v": 20,
+   "l": [
+    "Enviou a sua palavra e os curou",
+    "e os arrancou da perdição."
+   ]
+  },
+  {
+   "v": 21,
+   "l": [
+    "Deem graças ao Senhor pela sua misericórdia",
+    "e pelas suas maravilhas para com os filhos dos homens,"
+   ],
+   "np": 1
+  },
+  {
+   "v": 22,
+   "l": [
+    "e ofereçam sacrifícios de louvor",
+    "e anunciem com júbilo as suas obras."
+   ]
+  },
+  {
+   "s": "Os que desciam ao mar em navios"
+  },
+  {
+   "v": 23,
+   "l": [
+    "Os que desciam ao mar em navios,",
+    "negociando sobre as grandes águas,"
+   ],
+   "np": 1
+  },
+  {
+   "v": 24,
+   "l": [
+    "esses viram as obras do Senhor",
+    "e as suas maravilhas no abismo."
+   ]
+  },
+  {
+   "v": 25,
+   "l": [
+    "Falou, e levantou-se um vento de tempestade",
+    "que ergueu as suas ondas."
+   ]
+  },
+  {
+   "v": 26,
+   "l": [
+    "Subiam até ao céu, desciam até aos abismos;",
+    "a sua alma desfalecia no perigo."
+   ]
+  },
+  {
+   "v": 27,
+   "l": [
+    "Cambaleavam e vacilavam como bêbados,",
+    "e toda a sua perícia se perdeu."
+   ]
+  },
+  {
+   "v": 28,
+   "l": [
+    "Na angústia clamaram ao Senhor,",
+    "e ele os tirou das suas aflições."
+   ],
+   "np": 1
+  },
+  {
+   "v": 29,
+   "l": [
+    "Mudou a tempestade em brisa,",
+    "e calaram-se as ondas do mar."
+   ]
+  },
+  {
+   "v": 30,
+   "l": [
+    "Alegraram-se porque se aquietaram,",
+    "e ele os conduziu ao porto desejado."
+   ]
+  },
+  {
+   "v": 31,
+   "l": [
+    "Deem graças ao Senhor pela sua misericórdia",
+    "e pelas suas maravilhas para com os filhos dos homens,"
+   ],
+   "np": 1
+  },
+  {
+   "v": 32,
+   "l": [
+    "e exaltem-no na assembleia do povo",
+    "e louvem-no no conselho dos anciãos."
+   ]
+  },
+  {
+   "s": "Ele muda os rios em deserto"
+  },
+  {
+   "v": 33,
+   "l": [
+    "Ele muda os rios em deserto",
+    "e as nascentes de água em terra sedenta,"
+   ],
+   "np": 1
+  },
+  {
+   "v": 34,
+   "l": [
+    "a terra fértil em salina,",
+    "por causa da maldade dos que nela habitam."
+   ]
+  },
+  {
+   "v": 35,
+   "l": [
+    "Muda o deserto em lagos",
+    "e a terra árida em nascentes de água."
+   ],
+   "np": 1
+  },
+  {
+   "v": 36,
+   "l": [
+    "Ali faz habitar os famintos,",
+    "e eles fundam uma cidade onde morar."
+   ]
+  },
+  {
+   "v": 37,
+   "l": [
+    "Semeiam campos e plantam vinhas",
+    "e recolhem os seus frutos."
+   ]
+  },
+  {
+   "v": 38,
+   "l": [
+    "Abençoa-os, e multiplicam-se muito,",
+    "e não deixa diminuir o seu gado."
+   ]
+  },
+  {
+   "v": 39,
+   "l": [
+    "Mas depois diminuem e definham",
+    "sob o peso da opressão, do mal e da dor."
+   ],
+   "np": 1
+  },
+  {
+   "v": 40,
+   "l": [
+    "Derrama o desprezo sobre os príncipes",
+    "e os faz errar por lugares sem caminho."
+   ]
+  },
+  {
+   "v": 41,
+   "l": [
+    "Mas levanta o pobre da miséria",
+    "e multiplica as famílias como rebanhos."
+   ]
+  },
+  {
+   "v": 42,
+   "l": [
+    "Veem os retos e se alegram,",
+    "e toda a iniquidade fecha a boca."
+   ]
+  },
+  {
+   "v": 43,
+   "l": [
+    "Quem é sábio guarde estas coisas",
+    "e compreenda as misericórdias do Senhor."
+   ],
+   "np": 1
+  }
+ ],
+ "notas": [
+  {
+   "id": "n01",
+   "v": 1,
+   "texto": "Abre-se aqui o quinto e último livro do saltério. O salmo tem 43 versículos e é feito de quatro quadros — o deserto, o cárcere, a doença, o mar —, cada um com o mesmo par de refrãos: clamaram na angústia, e ele os livrou; deem graças pela sua misericórdia. Por ser dos muito grandes, vai em trechos com subtítulo.",
+   "origem": "projeto antigo"
+  },
+  {
+   "id": "n02",
+   "v": 20,
+   "texto": "Enviou a sua palavra e os curou: a antiga leitura cristã viu neste verso, mais do que em nenhum outro do saltério, o anúncio da palavra que seria enviada em pessoa.",
+   "origem": "projeto antigo"
+  },
+  {
+   "id": "n03",
+   "v": 29,
+   "texto": "Os evangelhos contam a tempestade acalmada com as palavras deste salmo, e a pergunta que os discípulos fazem — quem é este, a quem até o vento e o mar obedecem? — tem aqui a resposta.",
+   "origem": "projeto antigo"
+  }
+ ],
+ "comentarios": {}
+}

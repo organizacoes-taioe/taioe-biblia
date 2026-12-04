@@ -1,0 +1,97 @@
+{
+ "livro": "salmos",
+ "cap": 99,
+ "estado": "em preparo",
+ "atualizado": "2026-12-04",
+ "trechos": [
+  {
+   "id": "1",
+   "titulo": null,
+   "de": 1
+  }
+ ],
+ "texto": [
+  {
+   "v": 1,
+   "l": [
+    "O Senhor reina: tremam os povos.",
+    "Está sentado sobre os querubins: estremeça a terra."
+   ],
+   "np": 1
+  },
+  {
+   "v": 2,
+   "l": [
+    "Grande é o Senhor em Sião",
+    "e elevado sobre todos os povos."
+   ]
+  },
+  {
+   "v": 3,
+   "l": [
+    "Louvem o teu nome grande e temível:",
+    "ele é santo."
+   ]
+  },
+  {
+   "v": 4,
+   "l": [
+    "Rei poderoso que ama o direito,",
+    "tu firmaste a retidão;",
+    "tu exerceste o direito e a justiça em Jacó."
+   ],
+   "np": 1
+  },
+  {
+   "v": 5,
+   "l": [
+    "Exaltai o Senhor nosso Deus",
+    "e prostrai-vos diante do escabelo dos seus pés:",
+    "ele é santo."
+   ]
+  },
+  {
+   "v": 6,
+   "l": [
+    "Moisés e Aarão, entre os seus sacerdotes,",
+    "e Samuel, entre os que invocam o seu nome:",
+    "invocavam o Senhor, e ele os ouvia."
+   ],
+   "np": 1
+  },
+  {
+   "v": 7,
+   "l": [
+    "Na coluna de nuvem lhes falava;",
+    "guardavam os seus testemunhos",
+    "e o preceito que lhes dera."
+   ]
+  },
+  {
+   "v": 8,
+   "l": [
+    "Senhor nosso Deus, tu lhes respondias;",
+    "foste para eles um Deus que perdoa,",
+    "mas que castiga as suas faltas."
+   ]
+  },
+  {
+   "v": 9,
+   "l": [
+    "Exaltai o Senhor nosso Deus,",
+    "prostrai-vos diante do seu monte santo,",
+    "porque o Senhor nosso Deus é santo."
+   ],
+   "np": 1
+  }
+ ],
+ "notas": [
+  {
+   "id": "n01",
+   "v": 3,
+   "texto": "A frase ele é santo volta nos versos 5 e 9, dividindo o salmo em três partes desiguais. É o único salmo construído sobre este refrão, e daí lhe vem a fama de ser o mais concentrado dos salmos do reinado.",
+   "origem": "projeto antigo"
+  }
+ ],
+ "comentarios": {}
+}
