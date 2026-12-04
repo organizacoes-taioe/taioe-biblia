@@ -4,90 +4,19 @@
  "estado": "em preparo",
  "atualizado": "2026-12-04",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": null,
-   "de": 1
-  }
+  {"id": "1", "titulo": null, "de": 1}
  ],
  "texto": [
-  {
-   "v": 1,
-   "l": [
-    "Cântico das subidas. De Davi.",
-    "Alegrei-me quando me disseram:",
-    "Vamos à casa do Senhor."
-   ],
-   "np": 1
-  },
-  {
-   "v": 2,
-   "l": [
-    "Já pisam os nossos pés",
-    "as tuas portas, Jerusalém."
-   ]
-  },
-  {
-   "v": 3,
-   "l": [
-    "Jerusalém, construída como cidade",
-    "bem unida em si mesma."
-   ],
-   "np": 1
-  },
-  {
-   "v": 4,
-   "l": [
-    "Para lá sobem as tribos, as tribos do Senhor,",
-    "segundo o preceito dado a Israel,",
-    "para dar graças ao nome do Senhor."
-   ]
-  },
-  {
-   "v": 5,
-   "l": [
-    "Ali estão os tronos do juízo,",
-    "os tronos da casa de Davi."
-   ]
-  },
-  {
-   "v": 6,
-   "l": [
-    "Pedi a paz para Jerusalém:",
-    "vivam seguros os que te amam."
-   ],
-   "np": 1
-  },
-  {
-   "v": 7,
-   "l": [
-    "Haja paz dentro dos teus muros",
-    "e segurança nos teus palácios."
-   ]
-  },
-  {
-   "v": 8,
-   "l": [
-    "Por amor dos meus irmãos e amigos,",
-    "eu direi: A paz esteja em ti."
-   ],
-   "np": 1
-  },
-  {
-   "v": 9,
-   "l": [
-    "Por amor da casa do Senhor nosso Deus,",
-    "buscarei o teu bem."
-   ]
-  }
+  {"v": 1, "l": ["Cântico das subidas. De Davi.", "Alegrei-me quando me disseram:", "Vamos à casa do Senhor."], "np": 1},
+  {"v": 2, "l": ["Já estão os nossos pés", "às tuas portas, Jerusalém."]},
+  {"v": 3, "l": ["Jerusalém, construída como cidade", "bem unida em si mesma."], "np": 1},
+  {"v": 4, "l": ["Para lá sobem as tribos, as tribos do Senhor,", "segundo o preceito dado a Israel,", "para dar graças ao nome do Senhor."]},
+  {"v": 5, "l": ["Ali estão os tronos do juízo,", "os tronos da casa de Davi."]},
+  {"v": 6, "l": ["Pedi a paz para Jerusalém:", "vivam seguros os que te amam."], "np": 1},
+  {"v": 7, "l": ["Haja paz dentro dos teus muros", "e segurança nos teus palácios."]},
+  {"v": 8, "l": ["Por amor dos meus irmãos e amigos,", "eu direi: A paz esteja em ti."], "np": 1},
+  {"v": 9, "l": ["Por amor da casa do Senhor nosso Deus,", "buscarei o teu bem."]}
  ],
- "notas": [
-  {
-   "id": "n01",
-   "v": 6,
-   "texto": "O nome da cidade traz dentro de si a palavra paz, e o verso joga com isso: pedir paz para Jerusalém é pedir que ela seja o que o seu nome diz.",
-   "origem": "projeto antigo"
-  }
- ],
+ "notas": [],
  "comentarios": {}
 }

@@ -4,80 +4,20 @@
  "estado": "em preparo",
  "atualizado": "2026-12-04",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": null,
-   "de": 1
-  }
+  {"id": "1", "titulo": null, "de": 1}
  ],
  "texto": [
-  {
-   "v": 1,
-   "l": [
-    "Cântico das subidas.",
-    "Na minha angústia clamei ao Senhor,",
-    "e ele me respondeu."
-   ],
-   "np": 1
-  },
-  {
-   "v": 2,
-   "l": [
-    "Senhor, livra a minha alma dos lábios mentirosos,",
-    "da língua enganadora."
-   ],
-   "np": 1
-  },
-  {
-   "v": 3,
-   "l": [
-    "Que te dará e que te acrescentará,",
-    "ó língua enganadora?"
-   ]
-  },
-  {
-   "v": 4,
-   "l": [
-    "Flechas agudas de guerreiro,",
-    "com brasas de giesta."
-   ]
-  },
-  {
-   "v": 5,
-   "l": [
-    "Ai de mim, que moro como estrangeiro em Mosoc,",
-    "que habito entre as tendas de Cedar!"
-   ],
-   "np": 1
-  },
-  {
-   "v": 6,
-   "l": [
-    "Demasiado tempo morou a minha alma",
-    "com os que odeiam a paz."
-   ]
-  },
-  {
-   "v": 7,
-   "l": [
-    "Eu sou pela paz; mas, quando falo,",
-    "eles são pela guerra."
-   ]
-  }
+  {"v": 1, "l": ["Cântico das subidas.", "Na minha angústia clamei ao Senhor,", "e ele me respondeu."], "np": 1},
+  {"v": 2, "l": ["Senhor, livra-me dos lábios mentirosos,", "da língua enganadora."], "np": 1},
+  {"v": 3, "l": ["Que te dará e que te acrescentará,", "ó língua enganadora?"]},
+  {"v": 4, "l": ["Flechas agudas de guerreiro,", "com brasas de giesta."]},
+  {"v": 5, "l": ["Ai de mim, que moro como estrangeiro em Mosoc,", "que habito entre as tendas de Cedar!"], "np": 1},
+  {"v": 6, "l": ["Demasiado tempo morou a minha alma", "com os que odeiam a paz."]},
+  {"v": 7, "l": ["Eu sou pela paz; mas, quando falo,", "eles são pela guerra."]}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "Começa aqui o grupo dos quinze Cânticos das Subidas, os Salmos 120 a 134. Cantavam-se a caminho de Jerusalém, nas três peregrinações anuais; subir é o verbo próprio de quem vai ao templo, porque a cidade está no alto. São curtos, simples e ordenados como um itinerário: o primeiro é dito no desterro, e o último, de noite, já dentro da casa do Senhor.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 5,
-   "texto": "Mosoc fica no extremo norte e Cedar no deserto do sul: ninguém pode morar nos dois. É modo de dizer que se está longe de toda parte, entre gente com quem não se pode falar.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 1, "apos": "subidas", "texto": "Começam aqui os quinze Cânticos das Subidas (Salmos 120 a 134), que os peregrinos cantavam ao subir a Jerusalém para as festas.", "origem": "revista do projeto antigo: mais curta"},
+  {"id": "n02", "v": 5, "apos": "Cedar", "texto": "Mosoc fica no extremo norte, e Cedar no deserto do sul: é modo de dizer que se vive longe de casa, entre gente hostil.", "origem": "revista do projeto antigo: lugares"}
  ],
  "comentarios": {}
 }

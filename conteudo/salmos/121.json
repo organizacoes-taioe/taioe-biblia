@@ -4,82 +4,20 @@
  "estado": "em preparo",
  "atualizado": "2026-12-04",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": null,
-   "de": 1
-  }
+  {"id": "1", "titulo": null, "de": 1}
  ],
  "texto": [
-  {
-   "v": 1,
-   "l": [
-    "Cântico das subidas.",
-    "Levanto os meus olhos para os montes:",
-    "donde me virá o socorro?"
-   ],
-   "np": 1
-  },
-  {
-   "v": 2,
-   "l": [
-    "O meu socorro vem do Senhor,",
-    "que fez o céu e a terra."
-   ]
-  },
-  {
-   "v": 3,
-   "l": [
-    "Não deixará vacilar o teu pé,",
-    "nem dormirá o que te guarda."
-   ],
-   "np": 1
-  },
-  {
-   "v": 4,
-   "l": [
-    "Eis que não dormita nem dorme",
-    "o que guarda Israel."
-   ]
-  },
-  {
-   "v": 5,
-   "l": [
-    "O Senhor é quem te guarda;",
-    "o Senhor é a tua sombra, à tua direita."
-   ],
-   "np": 1
-  },
-  {
-   "v": 6,
-   "l": [
-    "De dia o sol não te há de ferir,",
-    "nem a lua, de noite."
-   ]
-  },
-  {
-   "v": 7,
-   "l": [
-    "O Senhor te guardará de todo mal;",
-    "ele guardará a tua vida."
-   ],
-   "np": 1
-  },
-  {
-   "v": 8,
-   "l": [
-    "O Senhor guardará a tua saída e a tua entrada,",
-    "desde agora e para sempre."
-   ]
-  }
+  {"v": 1, "l": ["Cântico das subidas.", "Levanto os meus olhos para os montes:", "donde me virá o socorro?"], "np": 1},
+  {"v": 2, "l": ["O meu socorro vem do Senhor,", "que fez o céu e a terra."]},
+  {"v": 3, "l": ["Não deixará vacilar o teu pé,", "nem dormirá o que te guarda."], "np": 1},
+  {"v": 4, "l": ["Eis que não dormita nem dorme", "o que guarda Israel."]},
+  {"v": 5, "l": ["O Senhor é quem te guarda;", "o Senhor é a tua sombra, à tua direita."], "np": 1},
+  {"v": 6, "l": ["De dia o sol não te há de ferir,", "nem a lua, de noite."]},
+  {"v": 7, "l": ["O Senhor te guardará de todo mal;", "ele guardará a tua vida."], "np": 1},
+  {"v": 8, "l": ["O Senhor guardará a tua saída e a tua entrada,", "desde agora e para sempre."]}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "Os montes são ambíguos de propósito: deles vem o perigo dos salteadores, e neles estavam os santuários dos ídolos. O verso seguinte corrige a direção do olhar — o socorro não vem dos montes, vem de quem os fez.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 6, "texto": "Os antigos acreditavam que também a lua fazia mal, causando febres e loucura.", "origem": "nova: crença antiga (a nota do v. 1, de interpretação, saiu)"}
  ],
  "comentarios": {}
 }
