@@ -4,112 +4,23 @@
  "estado": "em preparo",
  "atualizado": "2026-12-04",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": null,
-   "de": 1
-  }
+  {"id": "1", "titulo": null, "de": 1}
  ],
  "texto": [
-  {
-   "v": 1,
-   "t": "Ao mestre do coro. Com instrumentos de corda. Sobre a oitava. Salmo de Davi."
-  },
-  {
-   "v": 2,
-   "l": [
-    "Senhor, não me repreendas na tua ira,",
-    "nem me castigues no teu furor."
-   ],
-   "np": 1
-  },
-  {
-   "v": 3,
-   "l": [
-    "Tem piedade de mim, Senhor, porque desfaleço;",
-    "cura-me, Senhor, porque os meus ossos estremecem."
-   ]
-  },
-  {
-   "v": 4,
-   "l": [
-    "A minha alma está profundamente perturbada;",
-    "e tu, Senhor, até quando?"
-   ]
-  },
-  {
-   "v": 5,
-   "l": [
-    "Volta-te, Senhor, livra a minha alma;",
-    "salva-me por tua misericórdia."
-   ]
-  },
-  {
-   "v": 6,
-   "l": [
-    "Porque na morte não há quem se lembre de ti;",
-    "na morada dos mortos, quem te louvará?"
-   ]
-  },
-  {
-   "v": 7,
-   "l": [
-    "Estou exausto de gemer;",
-    "todas as noites banho de lágrimas o meu leito",
-    "e com o meu pranto rego a minha cama."
-   ],
-   "np": 1
-  },
-  {
-   "v": 8,
-   "l": [
-    "Os meus olhos se consomem de tristeza;",
-    "envelhecem por causa de todos os meus adversários."
-   ]
-  },
-  {
-   "v": 9,
-   "l": [
-    "Apartai-vos de mim, todos os que praticais a iniquidade,",
-    "porque o Senhor ouviu a voz do meu pranto."
-   ],
-   "np": 1
-  },
-  {
-   "v": 10,
-   "l": [
-    "O Senhor ouviu a minha súplica;",
-    "o Senhor acolheu a minha oração."
-   ]
-  },
-  {
-   "v": 11,
-   "l": [
-    "Sejam envergonhados e profundamente perturbados",
-    "todos os meus inimigos;",
-    "recuem e sejam envergonhados num instante."
-   ]
-  }
+  {"v": 1, "t": "Ao mestre do coro. Com instrumentos de corda. Sobre a oitava. Salmo de Davi."},
+  {"v": 2, "l": ["Senhor, não me repreendas na tua ira,", "nem me castigues no teu furor."], "np": 1},
+  {"v": 3, "l": ["Tem piedade de mim, Senhor, porque desfaleço;", "cura-me, Senhor, porque os meus ossos estremecem."]},
+  {"v": 4, "l": ["A minha alma está profundamente perturbada;", "e tu, Senhor, até quando?"]},
+  {"v": 5, "l": ["Volta-te, Senhor, livra a minha vida;", "salva-me por tua misericórdia."]},
+  {"v": 6, "l": ["Porque na morte não há quem se lembre de ti;", "na morada dos mortos, quem te louvará?"]},
+  {"v": 7, "l": ["Estou exausto de gemer;", "todas as noites banho de lágrimas o meu leito", "e com o meu pranto rego a minha cama."], "np": 1},
+  {"v": 8, "l": ["Os meus olhos se consomem de tristeza;", "envelhecem por causa de todos os meus adversários."]},
+  {"v": 9, "l": ["Apartai-vos de mim, todos os que praticais a iniquidade,", "porque o Senhor ouviu a voz do meu pranto."], "np": 1},
+  {"v": 10, "l": ["O Senhor ouviu a minha súplica;", "o Senhor acolheu a minha oração."]},
+  {"v": 11, "l": ["Sejam envergonhados e profundamente perturbados", "todos os meus inimigos;", "recuem e sejam envergonhados num instante."]}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "Primeiro dos sete salmos penitenciais. Sobre a oitava talvez indique o tom grave em que se cantava.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 4,
-   "texto": "A frase fica pelo meio, sem completar a pergunta: é a única vez em que o salmo se interrompe assim, e o silêncio diz o que falta.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 9,
-   "texto": "Jesus repete esta linha no fim do Sermão da Montanha, aos que dirão Senhor, Senhor.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 1, "texto": "É o primeiro dos sete salmos penitenciais, que a Igreja reza desde a Antiguidade para pedir perdão dos pecados.", "origem": "revista do projeto antigo: só os salmos penitenciais, como nos Sl 38, 51 e 143"}
  ],
  "comentarios": {}
 }

@@ -4,127 +4,23 @@
  "estado": "em preparo",
  "atualizado": "2026-12-04",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": null,
-   "de": 1
-  }
+  {"id": "1", "titulo": null, "de": 1}
  ],
  "texto": [
-  {
-   "v": 1,
-   "t": "Ao mestre do coro. Para flautas. Salmo de Davi."
-  },
-  {
-   "v": 2,
-   "l": [
-    "Dá ouvidos às minhas palavras, Senhor;",
-    "atende ao meu gemido."
-   ],
-   "np": 1
-  },
-  {
-   "v": 3,
-   "l": [
-    "Escuta a voz do meu clamor,",
-    "meu rei e meu Deus,",
-    "porque a ti dirijo a minha oração."
-   ]
-  },
-  {
-   "v": 4,
-   "l": [
-    "Senhor, de manhã ouves a minha voz;",
-    "de manhã me apresento a ti e espero."
-   ]
-  },
-  {
-   "v": 5,
-   "l": [
-    "Porque tu não és um Deus que se agrade da maldade;",
-    "o mau não é teu hóspede,"
-   ],
-   "np": 1
-  },
-  {
-   "v": 6,
-   "l": [
-    "nem os arrogantes se põem diante dos teus olhos.",
-    "Odeias todos os que praticam a iniquidade;"
-   ]
-  },
-  {
-   "v": 7,
-   "l": [
-    "destróis os que falam mentira.",
-    "Ao homem sanguinário e fraudulento o Senhor abomina."
-   ]
-  },
-  {
-   "v": 8,
-   "l": [
-    "Eu, porém, pela abundância da tua misericórdia,",
-    "entrarei na tua casa;",
-    "hei de prostrar-me no teu santo templo, no teu temor."
-   ],
-   "np": 1
-  },
-  {
-   "v": 9,
-   "l": [
-    "Senhor, guia-me na tua justiça, por causa dos meus inimigos;",
-    "aplaina diante de mim o teu caminho."
-   ]
-  },
-  {
-   "v": 10,
-   "l": [
-    "Porque não há sinceridade na sua boca;",
-    "o seu íntimo é ruína,",
-    "a sua garganta é sepulcro aberto,",
-    "e com a língua adulam."
-   ]
-  },
-  {
-   "v": 11,
-   "l": [
-    "Condena-os, ó Deus;",
-    "caiam por seus próprios planos.",
-    "Expulsa-os pela multidão dos seus crimes,",
-    "porque se revoltaram contra ti."
-   ]
-  },
-  {
-   "v": 12,
-   "l": [
-    "Mas alegrem-se todos os que em ti se refugiam;",
-    "exultem para sempre,",
-    "e tu os protegerás;",
-    "e em ti se gloriem os que amam o teu nome."
-   ],
-   "np": 1
-  },
-  {
-   "v": 13,
-   "l": [
-    "Porque tu, Senhor, abençoas o justo",
-    "e o cercas de benevolência como de um escudo."
-   ]
-  }
+  {"v": 1, "t": "Ao mestre do coro. Para flautas. Salmo de Davi."},
+  {"v": 2, "l": ["Dá ouvidos às minhas palavras, Senhor;", "atende ao meu gemido."], "np": 1},
+  {"v": 3, "l": ["Escuta a voz do meu clamor,", "meu rei e meu Deus,", "porque a ti dirijo a minha oração."]},
+  {"v": 4, "l": ["Senhor, de manhã ouves a minha voz;", "de manhã me apresento a ti e espero."]},
+  {"v": 5, "l": ["Porque tu não és um Deus que se agrade da maldade;", "o mau não é teu hóspede,"], "np": 1},
+  {"v": 6, "l": ["nem os arrogantes se põem diante dos teus olhos.", "Odeias todos os que praticam a iniquidade;"]},
+  {"v": 7, "l": ["destróis os que falam mentira.", "Ao homem sanguinário e fraudulento o Senhor abomina."]},
+  {"v": 8, "l": ["Eu, porém, pela abundância da tua misericórdia,", "entrarei na tua casa;", "hei de prostrar-me no teu santo templo, no teu temor."], "np": 1},
+  {"v": 9, "l": ["Senhor, guia-me na tua justiça, por causa dos meus inimigos;", "aplaina diante de mim o teu caminho."]},
+  {"v": 10, "l": ["Porque não há sinceridade na sua boca;", "o seu íntimo é ruína,", "a sua garganta é sepulcro aberto,", "e com a língua adulam."]},
+  {"v": 11, "l": ["Condena-os, ó Deus;", "caiam por seus próprios planos.", "Expulsa-os pela multidão dos seus crimes,", "porque se revoltaram contra ti."]},
+  {"v": 12, "l": ["Mas alegrem-se todos os que em ti se refugiam;", "exultem para sempre,", "e tu os protegerás;", "e em ti se gloriem os que amam o teu nome."], "np": 1},
+  {"v": 13, "l": ["Porque tu, Senhor, abençoas o justo", "e o cercas de benevolência como de um escudo."]}
  ],
- "notas": [
-  {
-   "id": "n01",
-   "v": 4,
-   "texto": "O verbo é o de quem dispõe a lenha sobre o altar: a oração da manhã é posta diante de Deus como se põe o sacrifício.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 10,
-   "texto": "São Paulo junta este verso a outros na Carta aos Romanos, no retrato que faz da humanidade sem Deus.",
-   "origem": "projeto antigo"
-  }
- ],
+ "notas": [],
  "comentarios": {}
 }

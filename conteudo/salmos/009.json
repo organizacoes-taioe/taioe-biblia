@@ -4,174 +4,33 @@
  "estado": "em preparo",
  "atualizado": "2026-12-04",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": null,
-   "de": 1
-  }
+  {"id": "1", "titulo": null, "de": 1}
  ],
  "texto": [
-  {
-   "v": 1,
-   "t": "Ao mestre do coro. Sobre a melodia «A morte do filho». Salmo de Davi."
-  },
-  {
-   "v": 2,
-   "l": [
-    "Eu te darei graças, Senhor, de todo o coração;",
-    "contarei todas as tuas maravilhas."
-   ],
-   "np": 1
-  },
-  {
-   "v": 3,
-   "l": [
-    "Em ti me alegrarei e exultarei;",
-    "cantarei ao teu nome, ó Altíssimo."
-   ]
-  },
-  {
-   "v": 4,
-   "l": [
-    "Ao recuarem os meus inimigos,",
-    "tropeçam e perecem diante da tua face,"
-   ]
-  },
-  {
-   "v": 5,
-   "l": [
-    "porque defendeste o meu direito e a minha causa;",
-    "sentaste no trono, ó juiz justo."
-   ]
-  },
-  {
-   "v": 6,
-   "l": [
-    "Repreendeste as nações, destruíste o ímpio;",
-    "apagaste o seu nome para todo o sempre."
-   ],
-   "np": 1
-  },
-  {
-   "v": 7,
-   "l": [
-    "Os inimigos acabaram em ruínas perpétuas;",
-    "arrasaste as suas cidades,",
-    "e a sua memória pereceu com elas."
-   ]
-  },
-  {
-   "v": 8,
-   "l": [
-    "Mas o Senhor está entronizado para sempre;",
-    "firmou o seu trono para o julgamento."
-   ]
-  },
-  {
-   "v": 9,
-   "l": [
-    "Ele julgará o mundo com justiça",
-    "e governará os povos com retidão."
-   ]
-  },
-  {
-   "v": 10,
-   "l": [
-    "O Senhor é refúgio para o oprimido,",
-    "refúgio nos tempos de angústia."
-   ],
-   "np": 1
-  },
-  {
-   "v": 11,
-   "l": [
-    "Confiem em ti os que conhecem o teu nome,",
-    "porque não abandonas os que te buscam, Senhor."
-   ]
-  },
-  {
-   "v": 12,
-   "l": [
-    "Cantai ao Senhor, que habita em Sião;",
-    "anunciai entre os povos os seus feitos."
-   ]
-  },
-  {
-   "v": 13,
-   "l": [
-    "Porque ele, que pede contas do sangue, lembra-se deles;",
-    "não esquece o clamor dos pobres."
-   ]
-  },
-  {
-   "v": 14,
-   "l": [
-    "Tem piedade de mim, Senhor;",
-    "vê a aflição que me causam os que me odeiam,",
-    "tu que me ergues das portas da morte,"
-   ],
-   "np": 1
-  },
-  {
-   "v": 15,
-   "l": [
-    "para que eu anuncie todo o teu louvor",
-    "às portas da filha de Sião",
-    "e exulte na tua salvação."
-   ]
-  },
-  {
-   "v": 16,
-   "l": [
-    "As nações caíram na cova que abriram;",
-    "o seu pé ficou preso na rede que esconderam."
-   ],
-   "np": 1
-  },
-  {
-   "v": 17,
-   "l": [
-    "O Senhor deu-se a conhecer, fez justiça;",
-    "o ímpio caiu na obra das suas mãos."
-   ]
-  },
-  {
-   "v": 18,
-   "l": [
-    "Voltem os ímpios à morada dos mortos,",
-    "todas as nações que esquecem Deus."
-   ]
-  },
-  {
-   "v": 19,
-   "l": [
-    "Porque o pobre não será esquecido para sempre,",
-    "nem a esperança dos aflitos perecerá para sempre."
-   ],
-   "np": 1
-  },
-  {
-   "v": 20,
-   "l": [
-    "Levanta-te, Senhor; não prevaleça o homem;",
-    "sejam julgadas as nações diante de ti."
-   ]
-  },
-  {
-   "v": 21,
-   "l": [
-    "Infunde-lhes o terror, Senhor;",
-    "saibam as nações que não passam de homens."
-   ]
-  }
+  {"v": 1, "t": "Ao mestre do coro. Sobre a melodia «A morte do filho». Salmo de Davi."},
+  {"v": 2, "l": ["Eu te darei graças, Senhor, de todo o coração;", "contarei todas as tuas maravilhas."], "np": 1},
+  {"v": 3, "l": ["Em ti me alegrarei e exultarei;", "cantarei ao teu nome, ó Altíssimo."]},
+  {"v": 4, "l": ["Ao recuarem os meus inimigos,", "tropeçam e perecem diante da tua face,"]},
+  {"v": 5, "l": ["porque defendeste o meu direito e a minha causa;", "sentaste no trono, ó juiz justo."]},
+  {"v": 6, "l": ["Repreendeste as nações, destruíste o ímpio;", "apagaste o seu nome para todo o sempre."], "np": 1},
+  {"v": 7, "l": ["Os inimigos acabaram em ruínas perpétuas;", "arrasaste as suas cidades,", "e a sua memória pereceu com elas."]},
+  {"v": 8, "l": ["Mas o Senhor está entronizado para sempre;", "firmou o seu trono para o julgamento."]},
+  {"v": 9, "l": ["Ele julgará o mundo com justiça", "e governará os povos com retidão."]},
+  {"v": 10, "l": ["O Senhor é refúgio para o oprimido,", "refúgio nos tempos de angústia."], "np": 1},
+  {"v": 11, "l": ["Confiem em ti os que conhecem o teu nome,", "porque não abandonas os que te buscam, Senhor."]},
+  {"v": 12, "l": ["Cantai ao Senhor, que habita em Sião;", "anunciai entre os povos os seus feitos."]},
+  {"v": 13, "l": ["Porque ele, que pede contas do sangue, lembra-se deles;", "não esquece o clamor dos pobres."]},
+  {"v": 14, "l": ["Tem piedade de mim, Senhor;", "vê a aflição que me causam os que me odeiam,", "tu que me ergues das portas da morte,"], "np": 1},
+  {"v": 15, "l": ["para que eu anuncie todo o teu louvor", "às portas da filha de Sião", "e exulte na tua salvação."]},
+  {"v": 16, "l": ["As nações caíram na cova que abriram;", "o seu pé ficou preso na rede que esconderam."], "np": 1},
+  {"v": 17, "l": ["O Senhor deu-se a conhecer, fez justiça;", "o ímpio caiu na obra das suas mãos."]},
+  {"v": 18, "l": ["Voltem os ímpios à morada dos mortos,", "todas as nações que esquecem Deus."]},
+  {"v": 19, "l": ["Porque o pobre não será esquecido para sempre,", "nem a esperança dos aflitos perecerá para sempre."], "np": 1},
+  {"v": 20, "l": ["Levanta-te, Senhor; não prevaleça o homem;", "sejam julgadas as nações diante de ti."]},
+  {"v": 21, "l": ["Infunde-lhes o terror, Senhor;", "saibam as nações que não passam de homens."]}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "Este salmo e o seguinte formam um só poema alfabético, repartido pelas duas metades do alfabeto. Por isso o grego e o latim os contam como um só, e daí em diante a numeração deles fica uma unidade atrás da hebraica, até ao Salmo 147.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 1, "texto": "Este salmo e o seguinte formam um só poema. Por isso as Bíblias que seguem a numeração da antiga versão grega e da Vulgata os contam como um só, o Salmo 9, e daí até o Salmo 147 a numeração delas fica um número atrás.", "origem": "revista do projeto antigo: resolve o estranhamento da numeração (lição de Nm 17,1)"}
  ],
  "comentarios": {}
 }

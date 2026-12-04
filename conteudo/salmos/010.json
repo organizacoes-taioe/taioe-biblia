@@ -4,163 +4,30 @@
  "estado": "em preparo",
  "atualizado": "2026-12-04",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": null,
-   "de": 1
-  }
+  {"id": "1", "titulo": null, "de": 1}
  ],
  "texto": [
-  {
-   "v": 1,
-   "l": [
-    "Por que, Senhor, ficas ao longe?",
-    "Por que te escondes nos tempos de angústia?"
-   ]
-  },
-  {
-   "v": 2,
-   "l": [
-    "Na sua soberba, o ímpio persegue o pobre:",
-    "caiam eles nas tramas que urdiram."
-   ]
-  },
-  {
-   "v": 3,
-   "l": [
-    "O ímpio gloria-se do desejo da sua alma,",
-    "e o ganancioso blasfema e despreza o Senhor."
-   ],
-   "np": 1
-  },
-  {
-   "v": 4,
-   "l": [
-    "O ímpio, no seu orgulho, não busca:",
-    "Não há Deus — é todo o seu pensamento."
-   ]
-  },
-  {
-   "v": 5,
-   "l": [
-    "Os seus caminhos prosperam sempre;",
-    "os teus juízos estão muito acima dele;",
-    "a todos os seus adversários ele despreza."
-   ]
-  },
-  {
-   "v": 6,
-   "l": [
-    "Diz no seu coração: Não vacilarei;",
-    "de geração em geração não me alcançará o mal."
-   ]
-  },
-  {
-   "v": 7,
-   "l": [
-    "A sua boca está cheia de maldição, de engano e de violência;",
-    "sob a sua língua há tormento e iniquidade."
-   ],
-   "np": 1
-  },
-  {
-   "v": 8,
-   "l": [
-    "Põe-se de emboscada junto às aldeias;",
-    "nos esconderijos mata o inocente;",
-    "os seus olhos espiam o desvalido."
-   ]
-  },
-  {
-   "v": 9,
-   "l": [
-    "Espreita no esconderijo, como o leão na sua toca;",
-    "espreita para arrebatar o pobre;",
-    "arrebata o pobre, arrastando-o na sua rede."
-   ]
-  },
-  {
-   "v": 10,
-   "l": [
-    "Agacha-se e se abaixa,",
-    "e os desvalidos caem na sua força."
-   ]
-  },
-  {
-   "v": 11,
-   "l": [
-    "Diz no seu coração: Deus esqueceu;",
-    "escondeu a sua face, nunca verá."
-   ]
-  },
-  {
-   "v": 12,
-   "l": [
-    "Levanta-te, Senhor; ó Deus, ergue a tua mão;",
-    "não te esqueças dos pobres."
-   ],
-   "np": 1
-  },
-  {
-   "v": 13,
-   "l": [
-    "Por que despreza o ímpio a Deus,",
-    "dizendo no seu coração: Tu não pedirás contas?"
-   ]
-  },
-  {
-   "v": 14,
-   "l": [
-    "Mas tu vês o tormento e a dor,",
-    "e olhas para os tomar nas tuas mãos.",
-    "A ti se entrega o desvalido;",
-    "tu és o socorro do órfão."
-   ]
-  },
-  {
-   "v": 15,
-   "l": [
-    "Quebra o braço do ímpio e do mau;",
-    "pede-lhe contas da sua malícia,",
-    "e não se achará mais."
-   ]
-  },
-  {
-   "v": 16,
-   "l": [
-    "O Senhor é rei para todo o sempre;",
-    "as nações desapareceram da sua terra."
-   ],
-   "np": 1
-  },
-  {
-   "v": 17,
-   "l": [
-    "Senhor, ouviste o desejo dos humildes;",
-    "firmas o seu coração e lhes dás ouvidos,"
-   ]
-  },
-  {
-   "v": 18,
-   "l": [
-    "para fazer justiça ao órfão e ao oprimido,",
-    "para que o homem, feito de terra, não volte a aterrorizar."
-   ]
-  }
+  {"v": 1, "l": ["Por que, Senhor, ficas ao longe?", "Por que te escondes nos tempos de angústia?"]},
+  {"v": 2, "l": ["Na sua soberba, o ímpio persegue o pobre:", "caiam eles nas tramas que urdiram."]},
+  {"v": 3, "l": ["O ímpio gloria-se do desejo da sua alma,", "e o ganancioso blasfema e despreza o Senhor."], "np": 1},
+  {"v": 4, "l": ["O ímpio, no seu orgulho, não busca:", "Não há Deus — é todo o seu pensamento."]},
+  {"v": 5, "l": ["Os seus caminhos prosperam sempre;", "os teus juízos estão muito acima dele;", "a todos os seus adversários ele despreza."]},
+  {"v": 6, "l": ["Diz no seu coração: Não vacilarei;", "de geração em geração não me alcançará o mal."]},
+  {"v": 7, "l": ["A sua boca está cheia de maldição, de engano e de violência;", "sob a sua língua há tormento e iniquidade."], "np": 1},
+  {"v": 8, "l": ["Põe-se de emboscada junto às aldeias;", "nos esconderijos mata o inocente;", "os seus olhos espiam o desvalido."]},
+  {"v": 9, "l": ["Espreita no esconderijo, como o leão na sua toca;", "espreita para arrebatar o pobre;", "arrebata o pobre, arrastando-o na sua rede."]},
+  {"v": 10, "l": ["Agacha-se e se abaixa,", "e os desvalidos caem na sua força."]},
+  {"v": 11, "l": ["Diz no seu coração: Deus esqueceu;", "escondeu a sua face, nunca verá."]},
+  {"v": 12, "l": ["Levanta-te, Senhor; ó Deus, ergue a tua mão;", "não te esqueças dos pobres."], "np": 1},
+  {"v": 13, "l": ["Por que despreza o ímpio a Deus,", "dizendo no seu coração: Tu não pedirás contas?"]},
+  {"v": 14, "l": ["Mas tu vês o tormento e a dor,", "e olhas para os tomar nas tuas mãos.", "A ti se entrega o desvalido;", "tu és o socorro do órfão."]},
+  {"v": 15, "l": ["Quebra o braço do ímpio e do mau;", "pede-lhe contas da sua malícia,", "e não se achará mais."]},
+  {"v": 16, "l": ["O Senhor é rei para todo o sempre;", "as nações desapareceram da sua terra."], "np": 1},
+  {"v": 17, "l": ["Senhor, ouviste o desejo dos humildes;", "firmas o seu coração e lhes dás ouvidos,"]},
+  {"v": 18, "l": ["para fazer justiça ao órfão e ao oprimido,", "para que o homem, feito de terra, não volte a aterrorizar."]}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "Continua o acróstico começado no salmo anterior, e por isso não tem título: é a segunda metade do mesmo poema.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 11,
-   "texto": "É a terceira vez que o ímpio fala no seu coração, e as três frases desenham o seu credo: não vacilarei, não há Deus, Deus não vê.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 1, "texto": "Continua o poema do salmo anterior, e por isso não tem título.", "origem": "revista do projeto antigo"}
  ],
  "comentarios": {}
 }

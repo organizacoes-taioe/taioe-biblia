@@ -4,91 +4,21 @@
  "estado": "em preparo",
  "atualizado": "2026-12-04",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": null,
-   "de": 1
-  }
+  {"id": "1", "titulo": null, "de": 1}
  ],
  "texto": [
-  {
-   "v": 1,
-   "t": "Ao mestre do coro. Com instrumentos de corda. Salmo de Davi."
-  },
-  {
-   "v": 2,
-   "l": [
-    "Quando clamo, responde-me, ó Deus da minha justiça;",
-    "na angústia me deste alívio:",
-    "tem piedade de mim e ouve a minha oração."
-   ],
-   "np": 1
-  },
-  {
-   "v": 3,
-   "l": [
-    "Filhos dos homens, até quando sereis de coração pesado?",
-    "Por que amais a vaidade e buscais a mentira?"
-   ],
-   "np": 1
-  },
-  {
-   "v": 4,
-   "l": [
-    "Sabei que o Senhor faz maravilhas pelo seu fiel;",
-    "o Senhor me ouve quando clamo a ele."
-   ]
-  },
-  {
-   "v": 5,
-   "l": [
-    "Tremei e não pequeis;",
-    "falai nos vossos corações, no vosso leito, e calai-vos."
-   ]
-  },
-  {
-   "v": 6,
-   "l": [
-    "Oferecei sacrifícios de justiça",
-    "e confiai no Senhor."
-   ]
-  },
-  {
-   "v": 7,
-   "l": [
-    "Muitos dizem: Quem nos fará ver a felicidade?",
-    "Faze brilhar sobre nós, Senhor, a luz da tua face."
-   ],
-   "np": 1
-  },
-  {
-   "v": 8,
-   "l": [
-    "Puseste no meu coração mais alegria",
-    "do que a deles, quando abunda o trigo e o vinho."
-   ]
-  },
-  {
-   "v": 9,
-   "l": [
-    "Em paz me deito e logo adormeço,",
-    "porque só tu, Senhor, me fazes habitar em segurança."
-   ]
-  }
+  {"v": 1, "t": "Ao mestre do coro. Com instrumentos de corda. Salmo de Davi."},
+  {"v": 2, "l": ["Quando clamo, responde-me, ó Deus da minha justiça;", "na angústia me deste alívio:", "tem piedade de mim e ouve a minha oração."], "np": 1},
+  {"v": 3, "l": ["Filhos dos homens, até quando a minha glória será ultrajada?", "Por que amais a vaidade e buscais a mentira?"], "np": 1},
+  {"v": 4, "l": ["Sabei que o Senhor separou para si o seu fiel;", "o Senhor me ouve quando clamo a ele."]},
+  {"v": 5, "l": ["Irai-vos e não pequeis;", "falai no vosso coração, sobre o vosso leito, e calai-vos."]},
+  {"v": 6, "l": ["Oferecei sacrifícios de justiça", "e confiai no Senhor."]},
+  {"v": 7, "l": ["Muitos dizem: Quem nos fará ver o bem?", "Levanta sobre nós, Senhor, a luz da tua face."], "np": 1},
+  {"v": 8, "l": ["Puseste no meu coração mais alegria", "do que a deles, quando abunda o trigo e o vinho."]},
+  {"v": 9, "l": ["Em paz me deito e logo adormeço,", "porque só tu, Senhor, me fazes habitar em segurança."]}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 5,
-   "texto": "São Paulo cita a primeira linha na Carta aos Efésios, na forma grega: irai-vos e não pequeis.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 9,
-   "texto": "Oração da noite desde os primeiros séculos; a Liturgia das Horas ainda a canta nas completas.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 9, "texto": "Oração da noite desde os primeiros séculos; a Liturgia das Horas a reza nas Completas.", "origem": "revista do projeto antigo: uso litúrgico"}
  ],
  "comentarios": {}
 }

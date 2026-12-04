@@ -4,159 +4,30 @@
  "estado": "em preparo",
  "atualizado": "2026-12-04",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": null,
-   "de": 1
-  }
+  {"id": "1", "titulo": null, "de": 1}
  ],
  "texto": [
-  {
-   "v": 1,
-   "t": "Lamentação de Davi, que ele cantou ao Senhor por causa de Cus, o benjaminita."
-  },
-  {
-   "v": 2,
-   "l": [
-    "Senhor, meu Deus, em ti me refugio:",
-    "salva-me de todos os que me perseguem e livra-me,"
-   ],
-   "np": 1
-  },
-  {
-   "v": 3,
-   "l": [
-    "para que não arrebate a minha alma como leão",
-    "e a despedace, sem que haja quem livre."
-   ]
-  },
-  {
-   "v": 4,
-   "l": [
-    "Senhor, meu Deus, se fiz isto,",
-    "se há iniquidade nas minhas mãos,"
-   ],
-   "np": 1
-  },
-  {
-   "v": 5,
-   "l": [
-    "se paguei com o mal a quem estava em paz comigo",
-    "— eu, que livrei o que sem razão me era inimigo —,"
-   ]
-  },
-  {
-   "v": 6,
-   "l": [
-    "persiga o inimigo a minha alma e a alcance;",
-    "pise por terra a minha vida",
-    "e deite a minha glória no pó."
-   ]
-  },
-  {
-   "v": 7,
-   "l": [
-    "Levanta-te, Senhor, na tua ira;",
-    "ergue-te contra o furor dos meus adversários;",
-    "desperta, ó meu Deus, e ordena o julgamento."
-   ],
-   "np": 1
-  },
-  {
-   "v": 8,
-   "l": [
-    "Que a assembleia dos povos te rodeie,",
-    "e tu, sobre ela, volta ao alto."
-   ]
-  },
-  {
-   "v": 9,
-   "l": [
-    "O Senhor julga os povos.",
-    "Julga-me, Senhor, segundo a minha justiça",
-    "e segundo a integridade que há em mim."
-   ]
-  },
-  {
-   "v": 10,
-   "l": [
-    "Cesse a malícia dos ímpios,",
-    "e firma o justo,",
-    "ó Deus justo, que sondas os corações e os rins."
-   ]
-  },
-  {
-   "v": 11,
-   "l": [
-    "O meu escudo está em Deus,",
-    "que salva os retos de coração."
-   ],
-   "np": 1
-  },
-  {
-   "v": 12,
-   "l": [
-    "Deus é juiz justo,",
-    "Deus que se indigna todos os dias."
-   ]
-  },
-  {
-   "v": 13,
-   "l": [
-    "Se alguém não se converte, ele afia a sua espada;",
-    "retesa o seu arco e o prepara;"
-   ]
-  },
-  {
-   "v": 14,
-   "l": [
-    "prepara para ele armas de morte",
-    "e faz das suas flechas setas ardentes."
-   ]
-  },
-  {
-   "v": 15,
-   "l": [
-    "Eis que o ímpio concebe a iniquidade,",
-    "gera o tormento e dá à luz a mentira."
-   ],
-   "np": 1
-  },
-  {
-   "v": 16,
-   "l": [
-    "Abre uma cova e a cava,",
-    "mas cai no fosso que fez."
-   ]
-  },
-  {
-   "v": 17,
-   "l": [
-    "O seu tormento volta sobre a sua cabeça,",
-    "e a sua violência desce sobre o seu crânio."
-   ]
-  },
-  {
-   "v": 18,
-   "l": [
-    "Louvarei o Senhor pela sua justiça",
-    "e cantarei ao nome do Senhor, o Altíssimo."
-   ]
-  }
+  {"v": 1, "t": "Lamentação de Davi, que ele cantou ao Senhor por causa de Cus, o benjaminita."},
+  {"v": 2, "l": ["Senhor, meu Deus, em ti me refugio:", "salva-me de todos os que me perseguem e livra-me,"], "np": 1},
+  {"v": 3, "l": ["para que não me arrebate como leão", "e me despedace, sem que haja quem livre."]},
+  {"v": 4, "l": ["Senhor, meu Deus, se fiz isto,", "se há iniquidade nas minhas mãos,"], "np": 1},
+  {"v": 5, "l": ["se paguei com o mal a quem estava em paz comigo", "— eu, que livrei o que sem razão me era inimigo —,"]},
+  {"v": 6, "l": ["persiga-me o inimigo e me alcance;", "pise por terra a minha vida", "e deite a minha glória no pó."]},
+  {"v": 7, "l": ["Levanta-te, Senhor, na tua ira;", "ergue-te contra o furor dos meus adversários;", "desperta, ó meu Deus, e ordena o julgamento."], "np": 1},
+  {"v": 8, "l": ["Que a assembleia dos povos te rodeie,", "e tu, sobre ela, volta ao alto."]},
+  {"v": 9, "l": ["O Senhor julga os povos.", "Julga-me, Senhor, segundo a minha justiça", "e segundo a integridade que há em mim."]},
+  {"v": 10, "l": ["Cesse a malícia dos ímpios,", "e firma o justo,", "ó Deus justo, que sondas os corações e os rins."]},
+  {"v": 11, "l": ["O meu escudo está em Deus,", "que salva os retos de coração."], "np": 1},
+  {"v": 12, "l": ["Deus é juiz justo,", "Deus que se indigna todos os dias."]},
+  {"v": 13, "l": ["Se alguém não se converte, ele afia a sua espada;", "retesa o seu arco e o prepara;"]},
+  {"v": 14, "l": ["prepara para ele armas de morte", "e faz das suas flechas setas ardentes."]},
+  {"v": 15, "l": ["Eis que o ímpio concebe a iniquidade,", "gera o tormento e dá à luz a mentira."], "np": 1},
+  {"v": 16, "l": ["Abre uma cova e a cava,", "mas cai no fosso que fez."]},
+  {"v": 17, "l": ["O seu tormento volta sobre a sua cabeça,", "e a sua violência desce sobre o seu crânio."]},
+  {"v": 18, "l": ["Louvarei o Senhor pela sua justiça", "e cantarei ao nome do Senhor, o Altíssimo."]}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "Lamentação traduz shiggaion, termo de sentido incerto que só aparece aqui e em Habacuc; de Cus não se sabe nada fora deste título.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 6,
-   "texto": "É um juramento de inocência com maldição condicional: o acusado chama sobre si a pena, se a acusação for verdadeira.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 6, "texto": "É um juramento de inocência: o acusado chama sobre si o castigo, se a acusação for verdadeira.", "origem": "revista do projeto antigo: o costume"}
  ],
  "comentarios": {}
 }

@@ -4,73 +4,16 @@
  "estado": "em preparo",
  "atualizado": "2026-12-04",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": null,
-   "de": 1
-  }
+  {"id": "1", "titulo": null, "de": 1}
  ],
  "texto": [
-  {
-   "v": 1,
-   "l": [
-    "Feliz o homem que não segue o conselho dos ímpios,",
-    "nem se detém no caminho dos pecadores,",
-    "nem se senta na roda dos zombadores,"
-   ]
-  },
-  {
-   "v": 2,
-   "l": [
-    "mas tem o seu prazer na lei do Senhor",
-    "e medita a sua lei dia e noite."
-   ]
-  },
-  {
-   "v": 3,
-   "l": [
-    "É como árvore plantada junto às correntes de água,",
-    "que dá o seu fruto no tempo devido,",
-    "e cuja folhagem não murcha:",
-    "tudo o que faz prospera."
-   ]
-  },
-  {
-   "v": 4,
-   "l": [
-    "Não assim os ímpios, não assim:",
-    "são como a palha que o vento dispersa."
-   ],
-   "np": 1
-  },
-  {
-   "v": 5,
-   "l": [
-    "Por isso os ímpios não se levantarão no julgamento,",
-    "nem os pecadores na assembleia dos justos."
-   ]
-  },
-  {
-   "v": 6,
-   "l": [
-    "Porque o Senhor conhece o caminho dos justos,",
-    "mas o caminho dos ímpios leva à perdição."
-   ]
-  }
+  {"v": 1, "l": ["Feliz o homem que não segue o conselho dos ímpios,", "nem se detém no caminho dos pecadores,", "nem se senta na roda dos zombadores,"]},
+  {"v": 2, "l": ["mas tem o seu prazer na lei do Senhor", "e medita a sua lei dia e noite."]},
+  {"v": 3, "l": ["É como árvore plantada junto às correntes de água,", "que dá o seu fruto no tempo devido,", "e cuja folhagem não murcha:", "tudo o que faz prospera."]},
+  {"v": 4, "l": ["Não são assim os ímpios:", "são como a palha que o vento dispersa."], "np": 1},
+  {"v": 5, "l": ["Por isso os ímpios não ficarão de pé no julgamento,", "nem os pecadores na assembleia dos justos."]},
+  {"v": 6, "l": ["Porque o Senhor conhece o caminho dos justos,", "mas o caminho dos ímpios perecerá."]}
  ],
- "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "Salmo sem título, que serve de pórtico a todo o saltério: não é oração, mas convite a entrar nele. A primeira palavra do livro é ashrei, feliz.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 2,
-   "texto": "Meditar traduz hagah, que diz o murmúrio de quem lê a meia voz; no hebraico é o mesmo verbo do rugido do leão e do arrulho da pomba.",
-   "origem": "projeto antigo"
-  }
- ],
+ "notas": [],
  "comentarios": {}
 }
