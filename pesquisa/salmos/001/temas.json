@@ -1,14 +1,67 @@
 {
   "1": [
-    {"id": "portico", "titulo": "A porta do Saltério: o que dá ao homem cantar os salmos", "versiculos": [1],
-     "itens": ["basilio-hom-sl1-proemio-esperanca-do-fim", "ambrosio-enarr-sl1-9-o-salmo-reconcilia"]},
-    {"id": "duas-vias", "titulo": "«Feliz o homem que não segue»: os dois caminhos e o primeiro passo", "versiculos": [1],
-     "itens": ["basilio-hom-sl1-as-duas-vias", "ambrosio-enarr-sl1-24-viajante-desta-vida", "basilio-hom-sl1-nao-te-instales-no-mal", "ambrosio-enarr-sl1-18-primeiro-degrau"]},
-    {"id": "dia-e-noite", "titulo": "«Medita a sua lei dia e noite»: a lei amada e a vida inteira feita meditação", "versiculos": [2],
-     "itens": ["agostinho-enarr-sl1-2-na-lei-e-sob-a-lei", "hilario-tract-sl1-6-vontade-nao-temor", "hilario-tract-sl1-7-toda-a-vida-meditacao", "bruno-segni-sl1-2-dia-e-noite-prosperidade"]},
-    {"id": "arvore", "titulo": "A árvore junto às águas e a palha que o vento leva", "versiculos": [3, 4],
-     "itens": ["bernardo-nat-bento-4-as-aguas-descem-aos-vales", "tomas-postilla-sl1-3-arvore-e-po"]},
-    {"id": "julgamento", "titulo": "«O Senhor conhece o caminho dos justos»: o julgamento e o caminho que perece", "versiculos": [5, 6],
-     "itens": ["teodoreto-interp-sl1-5-nao-se-levantarao-em-juizo", "agostinho-enarr-sl1-6-o-senhor-conhece"]}
+    {
+      "id": "portico",
+      "titulo": "A porta do Saltério: o canto dos salmos e a felicidade que só Deus dá",
+      "versiculos": [
+        1
+      ],
+      "itens": [
+        "basilio-hom-sl1-proemio-esperanca-do-fim",
+        "ambrosio-enarr-sl1-9-o-salmo-reconcilia",
+        "basilio-hom-sl1-quem-chamar-feliz"
+      ]
+    },
+    {
+      "id": "duas-vias",
+      "titulo": "«Feliz o homem que não segue»: os dois caminhos e o primeiro passo",
+      "versiculos": [
+        1
+      ],
+      "itens": [
+        "basilio-hom-sl1-as-duas-vias",
+        "ambrosio-enarr-sl1-24-viajante-desta-vida",
+        "basilio-hom-sl1-nao-te-instales-no-mal",
+        "ambrosio-enarr-sl1-18-primeiro-degrau"
+      ]
+    },
+    {
+      "id": "dia-e-noite",
+      "titulo": "«Medita a sua lei dia e noite»: a lei amada e a vida inteira feita meditação",
+      "versiculos": [
+        2
+      ],
+      "itens": [
+        "agostinho-enarr-sl1-2-na-lei-e-sob-a-lei",
+        "hilario-tract-sl1-6-vontade-nao-temor",
+        "hilario-tract-sl1-7-toda-a-vida-meditacao",
+        "bruno-segni-sl1-2-dia-e-noite-prosperidade"
+      ]
+    },
+    {
+      "id": "arvore",
+      "titulo": "A árvore junto às águas e a palha que o vento leva",
+      "versiculos": [
+        3,
+        4
+      ],
+      "itens": [
+        "bernardo-nat-bento-4-as-aguas-descem-aos-vales",
+        "teodoreto-interp-sl1-3-as-folhas-da-esperanca",
+        "tomas-postilla-sl1-3-arvore-e-po"
+      ]
+    },
+    {
+      "id": "julgamento",
+      "titulo": "«O Senhor conhece o caminho dos justos»: o julgamento e o caminho que perece",
+      "versiculos": [
+        5,
+        6
+      ],
+      "itens": [
+        "teodoreto-interp-sl1-5-nao-se-levantarao-em-juizo",
+        "agostinho-enarr-sl1-6-o-senhor-conhece"
+      ]
+    }
   ]
 }

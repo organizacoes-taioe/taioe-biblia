@@ -373,5 +373,55 @@
   "resumo": "As águas correm para o vale: quem quer dar fruto deve plantar-se na humildade, onde está a abundância da graça.",
   "relevancia": 3,
   "direitos": "domínio público"
+ },
+ {
+  "id": "basilio-hom-sl1-quem-chamar-feliz",
+  "autor": "São Basílio Magno",
+  "autor_id": "basilio",
+  "datas": "c. 330–379",
+  "titulo_autor": "bispo de Cesareia da Capadócia, Doutor da Igreja",
+  "obra": "Homilias sobre os Salmos (Homiliae super Psalmos)",
+  "passagem": "Homilia sobre o Sl 1 (LXX), PG 29, 216",
+  "edicao": "PG 29, 216",
+  "trecho": "1",
+  "versiculos": [
+   1
+  ],
+  "lingua": "grc",
+  "original": "Ἔστι μὲν οὖν τὸ κυρίως καὶ πρώτως μακαριστὸν, τὸ ἀληθινῶς ἀγαθόν. Τοῦτο δέ ἐστιν ὁ Θεός. [...] Ἀμαθεῖς δὲ ἄνθρωποι καὶ φιλόκοσμοι, ἀγνοοῦντες αὐτοῦ τοῦ ἀγαθοῦ τὴν φύσιν, μακαρίζουσι πολλάκις τὰ μηδενὸς ἄξια, πλοῦτον, ὑγίειαν, περιφάνειαν βίου· ὧν οὐδέν ἐστιν ἀγαθὸν τῇ ἑαυτοῦ φύσει· οὐ μόνον καθότι ῥᾳδίαν ἔχει τὴν πρὸς τὰ ἐναντία περιτροπὴν, ἀλλ' ὅτι μηδὲ ἀγαθοὺς δύναται τοὺς κεκτημένους ἀποτελεῖν. Τίς γὰρ δίκαιος διὰ χρήματα; τίς σώφρων διὰ ὑγίειαν; Τοὐναντίον μὲν οὖν, καὶ ὑπηρεσία πολλάκις πρὸς ἁμαρτίαν τοῖς κακῶς χρωμένοις τούτων ἕκαστον γίνεται.",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Basilius%20Caesariensis_PG%2029-32/Homiliae%20super%20Psalmos.pdf",
+  "traducao_pt": "O que é próprio e primeiramente digno de ser chamado feliz é o que é verdadeiramente bom, e isso é Deus. [...] Mas os homens ignorantes e amantes do mundo, desconhecendo a natureza do próprio bem, chamam felizes, muitas vezes, coisas sem valor: riqueza, saúde, brilho de vida. Nenhuma delas é boa por natureza, não só porque se converte facilmente no contrário, mas porque não pode tornar bons os que a possuem. Pois quem é justo por causa do dinheiro? Quem é moderado por causa da saúde? Ao contrário, cada uma delas serve muitas vezes de instrumento de pecado para quem usa mal.",
+  "temas": [
+   "«Feliz o homem»",
+   "quem chamar feliz"
+  ],
+  "resumo": "Só Deus é verdadeiramente feliz; riqueza e saúde, que o mundo chama felicidade, não fazem ninguém bom.",
+  "relevancia": 3,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "teodoreto-interp-sl1-3-as-folhas-da-esperanca",
+  "autor": "Teodoreto de Ciro",
+  "autor_id": "teodoreto",
+  "datas": "c. 393–c. 460",
+  "titulo_autor": "bispo de Ciro, na Síria; escritor eclesiástico (não é santo)",
+  "obra": "Interpretação dos Salmos (Interpretatio in Psalmos)",
+  "passagem": "Sl 1 (LXX), vv. 3–4",
+  "edicao": "PG 80, 872",
+  "trecho": "1",
+  "versiculos": [
+   3
+  ],
+  "lingua": "grc",
+  "original": "Εἰκότως τοίνυν καὶ ὁ μακάριος Δαβὶδ τὸν τοῖς θείοις λογίοις ἐσχολακότα δένδροις ἀπείκασε παρὰ τὰς τῶν ὑδάτων ὄχθας πεφυτευμένοις, καὶ ἀειθαλῆ μὲν ἔχουσι τὰ φύλλα, τὸν δὲ καρπὸν φέρουσιν εἰς καιρόν. Καὶ γὰρ οἱ τῆς ἀρετῆς ἀθληταὶ τῶν μὲν πόνων κατὰ τὸν μέλλοντα βίον κομίσονται τοὺς καρπούς· οἷον δέ τινα φύλλα, τὴν ἀγαθὴν ἐλπίδα διηνεκῶς ἐν ἑαυτοῖς φέροντες τεθήλασι καὶ ἀγάλλονται, καὶ συλῶσι τῇ ψυχαγωγίᾳ τὴν τῶν πόνων βαρύτητα.",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Psalmos.pdf",
+  "traducao_pt": "Com razão, pois, o bem-aventurado Davi comparou quem se dedica às palavras divinas a árvores plantadas à beira das águas, de folhas sempre verdes, que dão o fruto no tempo certo. Os atletas da virtude receberão os frutos dos seus trabalhos na vida futura; mas, como se fossem folhas, trazendo continuamente em si a boa esperança, florescem e se alegram, e com esse encanto furtam o peso das fadigas.",
+  "temas": [
+   "«cuja folhagem não murcha»",
+   "a esperança que alegra o esforço"
+  ],
+  "resumo": "A folhagem que não murcha é a boa esperança: dá alegria agora, enquanto o fruto só vem a seu tempo.",
+  "relevancia": 3,
+  "direitos": "domínio público"
  }
 ]
