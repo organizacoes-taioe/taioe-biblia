@@ -1,0 +1,7 @@
+# João Cassiano, Instituições cenobíticas (De institutis coenobiorum)
+- Passagem: XII, 6
+- Edição: PL 49, 432–434
+- Fonte: https://mlat.uzh.ch/php_modules/download.php?idno=7531&type=file-txt
+- Língua: la
+
+superbiae labem cum posterior sit in ordine conflictuum, origine tamen anteriorem esse, omniumque peccatorum et criminum esse principium; nec sicut caetera vitia solummodo contrariam sibi virtutem, id est, humilitatem tantum exstinguere; verum etiam cunctarum simul interemptricem esse virtutum: nec mediocres tantum parvosque tentare, sed maxime in fortitudinis culmine consistentes. Ita enim de hoc spiritu propheta commemorat: Escae ejus electae. Ideoque beatus David licet tanta circumspectione cordis sui custodiret arcana, ut ad eum quem secreta conscientiae suae non latebant, audenter proclamaret: Domine, non est exaltatum cor meum, neque elati sunt oculi mei, neque ambulavi in magnis, neque in mirabilibus super me, nisi humiliter sentiebam; et iterum: Non habitabit in medio domus meae faciens superbiam; sciens tamen quam difficilis sit etiam perfectis ista custodia, non de sua tantum praesumit industria, sed orans Domini implorat auxilium, ut hujus inimici telum possit insauciatus evadere, dicens: Non veniat mihi pes superbiae: pavens ac metuens ne in illud incidat quod dicitur de superbis: Deus superbis adversatur; et iterum: Immundus est apud Deum omnis qui exaltat cor suum.
