@@ -1,0 +1,45 @@
+{
+ "livro": "exodo",
+ "cap": 19,
+ "estado": "em preparo",
+ "atualizado": "2026-12-05",
+ "trechos": [
+  {"id": "1", "titulo": "A chegada ao Sinai e a aliança proposta", "de": 1},
+  {"id": "2", "titulo": "O Senhor desce sobre o monte Sinai", "de": 16}
+ ],
+ "texto": [
+  {"s": "A chegada ao Sinai e a aliança proposta"},
+  {"v": 1, "t": "No terceiro mês depois da saída do Egito, naquele mesmo dia, os filhos de Israel chegaram ao deserto do Sinai."},
+  {"v": 2, "t": "Tinham partido de Rafidim e, chegando ao deserto do Sinai, acamparam ali; e Israel armou as suas tendas diante da montanha."},
+  {"v": 3, "l": ["Moisés subiu até Deus, e o Senhor o chamou da montanha e disse:", "Assim dirás à casa de Jacó", "e anunciarás aos filhos de Israel:"], "np": 1},
+  {"v": 4, "l": ["Vós mesmos vistes o que fiz aos egípcios,", "como vos levei sobre asas de águia", "e vos trouxe a mim."], "np": 1},
+  {"v": 5, "l": ["Agora, pois, se ouvirdes a minha voz", "e guardardes a minha aliança,", "sereis para mim uma propriedade particular entre todos os povos;", "porque toda a terra é minha."], "np": 1},
+  {"v": 6, "l": ["Vós sereis para mim um reino de sacerdotes", "e uma nação santa.", "São estas as palavras que dirás aos filhos de Israel."], "np": 1},
+  {"v": 7, "t": "Moisés veio, convocou os anciãos do povo e lhes expôs todas estas palavras que o Senhor lhe tinha ordenado.", "np": 1},
+  {"v": 8, "t": "Todo o povo respondeu a uma só voz: Faremos tudo o que o Senhor disse. E, quando Moisés levou ao Senhor a resposta do povo,"},
+  {"v": 9, "t": "o Senhor lhe disse: Eis que virei a ti numa nuvem espessa, para que o povo me ouça falar contigo e acredite em ti para sempre. E, quando Moisés transmitiu ao Senhor as palavras do povo,"},
+  {"v": 10, "t": "o Senhor lhe disse: Vai ao povo e santifica-o hoje e amanhã; que lavem as suas roupas"},
+  {"v": 11, "t": "e estejam prontos para o terceiro dia, porque no terceiro dia o Senhor descerá à vista de todo o povo sobre o monte Sinai."},
+  {"v": 12, "t": "Marcarás um limite para o povo ao redor da montanha e dirás: Guardai-vos de subir à montanha e de tocar o seu sopé; todo aquele que tocar a montanha será morto."},
+  {"v": 13, "t": "Ninguém porá a mão nele: será apedrejado ou flechado; seja animal, seja homem, não viverá. Quando soar a trombeta, então poderão subir à montanha."},
+  {"v": 14, "t": "Moisés desceu da montanha para junto do povo e o santificou; e, depois que lavaram as suas roupas,"},
+  {"v": 15, "t": "disse ao povo: Estai prontos para o terceiro dia; não vos aproximeis de mulher."},
+  {"s": "O Senhor desce sobre o monte Sinai"},
+  {"v": 16, "t": "Ao amanhecer do terceiro dia, houve trovões e relâmpagos, uma nuvem espessa cobriu a montanha, e o som da trombeta era fortíssimo; e todo o povo que estava no acampamento tremeu."},
+  {"v": 17, "t": "Moisés fez o povo sair do acampamento ao encontro de Deus, e eles ficaram ao pé da montanha."},
+  {"v": 18, "t": "Todo o monte Sinai fumegava, porque o Senhor tinha descido sobre ele no fogo; a fumaça subia como a de uma fornalha, e toda a montanha tremia violentamente."},
+  {"v": 19, "t": "O som da trombeta ia ficando cada vez mais forte; Moisés falava, e Deus lhe respondia com o trovão."},
+  {"v": 20, "t": "O Senhor desceu sobre o monte Sinai, ao cume da montanha, e chamou Moisés ao cume. Moisés subiu,", "np": 1},
+  {"v": 21, "t": "e o Senhor lhe disse: Desce e adverte o povo que não ultrapasse o limite para ver o Senhor, para que não pereçam muitos deles."},
+  {"v": 22, "t": "Também os sacerdotes, que se aproximam do Senhor, devem santificar-se, para que o Senhor não os fira."},
+  {"v": 23, "t": "Moisés disse ao Senhor: O povo não poderá subir ao monte Sinai, porque tu mesmo nos advertiste, dizendo: Marca um limite ao redor da montanha e santifica-a."},
+  {"v": 24, "t": "O Senhor lhe disse: Vai, desce; depois subirás tu, e Aarão contigo; mas os sacerdotes e o povo não ultrapassem o limite para subir até o Senhor, para que ele não os fira."},
+  {"v": 25, "t": "Moisés desceu para junto do povo e lhes disse tudo isso."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "Naquele mesmo dia: a tradição judaica situou aqui a festa de Pentecostes, cinquenta dias depois da Páscoa, como memória do dom da Lei; os cristãos celebram nela o dom do Espírito (Atos 2).", "origem": "projeto antigo"},
+  {"id": "n02", "v": 6, "texto": "A Primeira Carta de Pedro aplica estas palavras aos batizados (1 Pedro 2,9; compare Apocalipse 1,6).", "origem": "projeto antigo"},
+  {"id": "n03", "v": 19, "texto": "Com o trovão: em hebraico, com uma voz; a mesma palavra designa a voz e o trovão.", "origem": "projeto antigo"}
+ ],
+ "comentarios": {}
+}

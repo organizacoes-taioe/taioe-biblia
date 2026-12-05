@@ -1,0 +1,141 @@
+{
+ "livro": "exodo",
+ "cap": 17,
+ "estado": "em preparo",
+ "atualizado": "2026-12-05",
+ "trechos": [
+  {
+   "id": "1",
+   "titulo": "A água que sai da rocha",
+   "de": 1
+  },
+  {
+   "id": "2",
+   "titulo": "A batalha contra Amalec",
+   "de": 8
+  }
+ ],
+ "texto": [
+  {
+   "s": "A água que sai da rocha"
+  },
+  {
+   "v": 1,
+   "t": "Toda a comunidade dos filhos de Israel partiu do deserto de Sin, em etapas, conforme a ordem do Senhor, e acampou em Rafidim, onde não havia água para o povo beber."
+  },
+  {
+   "v": 2,
+   "t": "O povo discutiu com Moisés, dizendo: Dá-nos água para beber! Moisés lhes respondeu: Por que discutis comigo? Por que tentais o Senhor?"
+  },
+  {
+   "v": 3,
+   "t": "Mas o povo tinha sede e murmurou contra Moisés, dizendo: Por que nos fizeste sair do Egito, para nos matar de sede, a nós, aos nossos filhos e aos nossos rebanhos?"
+  },
+  {
+   "v": 4,
+   "t": "Moisés clamou ao Senhor, dizendo: Que farei com este povo? Mais um pouco e me apedrejarão."
+  },
+  {
+   "v": 5,
+   "t": "O Senhor disse a Moisés: Passa à frente do povo, leva contigo alguns anciãos de Israel, toma na mão o cajado com que feriste o Rio, e vai.",
+   "np": 1
+  },
+  {
+   "v": 6,
+   "t": "Eis que eu estarei ali diante de ti, sobre a rocha, no Horeb; ferirás a rocha, e dela sairá água, para que o povo beba. Moisés assim fez, diante dos anciãos de Israel."
+  },
+  {
+   "v": 7,
+   "t": "E deu àquele lugar o nome de Massá e Meribá, por causa da discussão dos filhos de Israel e porque tentaram o Senhor, dizendo: O Senhor está ou não está no meio de nós?"
+  },
+  {
+   "s": "A batalha contra Amalec"
+  },
+  {
+   "v": 8,
+   "t": "Amalec veio e atacou Israel em Rafidim."
+  },
+  {
+   "v": 9,
+   "t": "Moisés disse a Josué: Escolhe para nós alguns homens e sai para combater contra Amalec; amanhã eu ficarei de pé no alto da colina, com o cajado de Deus na mão."
+  },
+  {
+   "v": 10,
+   "t": "Josué fez como Moisés lhe tinha dito e combateu contra Amalec; e Moisés, Aarão e Hur subiram ao alto da colina."
+  },
+  {
+   "v": 11,
+   "t": "Enquanto Moisés mantinha as mãos levantadas, Israel vencia; quando as abaixava, Amalec vencia."
+  },
+  {
+   "v": 12,
+   "t": "Mas as mãos de Moisés ficaram pesadas; então tomaram uma pedra e a puseram debaixo dele, e ele se sentou; Aarão e Hur sustentavam as suas mãos, um de um lado e o outro do outro. Assim as suas mãos ficaram firmes até o pôr do sol."
+  },
+  {
+   "v": 13,
+   "t": "E Josué derrotou Amalec e o seu povo ao fio da espada."
+  },
+  {
+   "v": 14,
+   "t": "O Senhor disse a Moisés: Escreve isto num livro, como memorial, e repete-o aos ouvidos de Josué: eu apagarei a memória de Amalec de debaixo do céu."
+  },
+  {
+   "v": 15,
+   "t": "Moisés construiu um altar e lhe deu o nome de Senhor-Nissi,"
+  },
+  {
+   "v": 16,
+   "l": [
+    "dizendo:",
+    "Uma mão se ergueu contra o trono do Senhor:",
+    "o Senhor está em guerra contra Amalec",
+    "de geração em geração."
+   ]
+  }
+ ],
+ "notas": [
+  {
+   "id": "n01",
+   "v": 6,
+   "texto": "São Paulo vê nesta rocha uma figura de Cristo, que acompanhava o povo no deserto (1 Coríntios 10,4).",
+   "origem": "projeto antigo"
+  },
+  {
+   "id": "n02",
+   "v": 7,
+   "texto": "Massá quer dizer tentação, e Meribá, contenda (compare Salmo 95,8–9; Números 20,1–13).",
+   "origem": "projeto antigo"
+  },
+  {
+   "id": "n03",
+   "v": 9,
+   "texto": "Primeira menção de Josué, o futuro sucessor de Moisés.",
+   "origem": "projeto antigo"
+  },
+  {
+   "id": "n04",
+   "v": 12,
+   "texto": "Os Padres da Igreja viram nas mãos levantadas de Moisés uma imagem da oração perseverante e da cruz.",
+   "origem": "projeto antigo"
+  },
+  {
+   "id": "n05",
+   "v": 14,
+   "texto": "Nota do tradutor: a sentença contra Amalec é dura e será retomada várias vezes (Deuteronômio 25,17–19; 1 Samuel 15); o texto não foi suavizado.",
+   "origem": "projeto antigo"
+  },
+  {
+   "id": "n06",
+   "v": 15,
+   "texto": "Senhor-Nissi quer dizer o Senhor é a minha bandeira, como explica a Nova Vulgata, seguindo São Jerônimo.",
+   "origem": "projeto antigo"
+  },
+  {
+   "id": "n07",
+   "v": 16,
+   "texto": "Texto obscuro; talvez: a mão sobre a bandeira do Senhor, como gesto de juramento.",
+   "origem": "projeto antigo"
+  }
+ ],
+ "comentarios": {}
+}

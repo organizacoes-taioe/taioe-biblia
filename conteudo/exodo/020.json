@@ -1,0 +1,181 @@
+{
+ "livro": "exodo",
+ "cap": 20,
+ "estado": "em preparo",
+ "atualizado": "2026-12-05",
+ "trechos": [
+  {
+   "id": "1",
+   "titulo": "Os Dez Mandamentos",
+   "de": 1
+  },
+  {
+   "id": "2",
+   "titulo": "O povo diante de Deus",
+   "de": 18
+  },
+  {
+   "id": "3",
+   "titulo": "A lei sobre o altar",
+   "de": 22
+  }
+ ],
+ "texto": [
+  {
+   "s": "Os Dez Mandamentos"
+  },
+  {
+   "v": 1,
+   "t": "Então Deus pronunciou todas estas palavras:"
+  },
+  {
+   "v": 2,
+   "t": "Eu sou o Senhor, teu Deus, que te tirei da terra do Egito, da casa da servidão."
+  },
+  {
+   "v": 3,
+   "t": "Não terás outros deuses diante de mim.",
+   "np": 1
+  },
+  {
+   "v": 4,
+   "t": "Não farás para ti imagem esculpida, nem figura alguma do que há em cima no céu, embaixo na terra ou nas águas debaixo da terra."
+  },
+  {
+   "v": 5,
+   "t": "Não te prostrarás diante delas nem lhes prestarás culto, porque eu, o Senhor, teu Deus, sou um Deus zeloso, que castigo a iniquidade dos pais nos filhos até a terceira e a quarta geração dos que me odeiam,"
+  },
+  {
+   "v": 6,
+   "t": "mas uso de misericórdia até mil gerações com os que me amam e guardam os meus mandamentos."
+  },
+  {
+   "v": 7,
+   "t": "Não tomarás em vão o nome do Senhor, teu Deus, porque o Senhor não deixará sem castigo quem tomar o seu nome em vão.",
+   "np": 1
+  },
+  {
+   "v": 8,
+   "t": "Lembra-te do dia de sábado, para santificá-lo.",
+   "np": 1
+  },
+  {
+   "v": 9,
+   "t": "Seis dias trabalharás e farás todas as tuas obras;"
+  },
+  {
+   "v": 10,
+   "t": "mas o sétimo dia é sábado do Senhor, teu Deus: não farás nele nenhum trabalho, nem tu, nem o teu filho, nem a tua filha, nem o teu servo, nem a tua serva, nem o teu animal, nem o estrangeiro que está dentro das tuas portas."
+  },
+  {
+   "v": 11,
+   "t": "Pois em seis dias o Senhor fez o céu, a terra, o mar e tudo o que neles existe, e no sétimo dia descansou; por isso o Senhor abençoou o dia de sábado e o santificou."
+  },
+  {
+   "v": 12,
+   "t": "Honra teu pai e tua mãe, para que se prolonguem os teus dias na terra que o Senhor, teu Deus, te dá.",
+   "np": 1
+  },
+  {
+   "v": 13,
+   "t": "Não matarás.",
+   "np": 1
+  },
+  {
+   "v": 14,
+   "t": "Não cometerás adultério.",
+   "np": 1
+  },
+  {
+   "v": 15,
+   "t": "Não furtarás.",
+   "np": 1
+  },
+  {
+   "v": 16,
+   "t": "Não dirás falso testemunho contra o teu próximo.",
+   "np": 1
+  },
+  {
+   "v": 17,
+   "t": "Não cobiçarás a casa do teu próximo: não desejarás a sua mulher, nem o seu servo, nem a sua serva, nem o seu boi, nem o seu jumento, nem coisa alguma que lhe pertença.",
+   "np": 1
+  },
+  {
+   "s": "O povo diante de Deus"
+  },
+  {
+   "v": 18,
+   "t": "Todo o povo percebia os trovões e os relâmpagos, o som da trombeta e a montanha fumegante; e, cheios de medo e tremendo, ficaram de longe"
+  },
+  {
+   "v": 19,
+   "t": "e disseram a Moisés: Fala-nos tu, e nós ouviremos; mas que Deus não nos fale, para que não morramos."
+  },
+  {
+   "v": 20,
+   "t": "Moisés disse ao povo: Não tenhais medo, porque Deus veio para vos pôr à prova e para que o seu temor esteja diante de vós, a fim de que não pequeis.",
+   "np": 1
+  },
+  {
+   "v": 21,
+   "t": "O povo ficou de longe, enquanto Moisés se aproximava da nuvem escura onde Deus estava."
+  },
+  {
+   "s": "A lei sobre o altar"
+  },
+  {
+   "v": 22,
+   "t": "O Senhor disse a Moisés: Assim dirás aos filhos de Israel: Vós vistes que eu vos falei do céu."
+  },
+  {
+   "v": 23,
+   "t": "Não fareis deuses de prata ao meu lado, nem fareis para vós deuses de ouro."
+  },
+  {
+   "v": 24,
+   "t": "Farás para mim um altar de terra e sobre ele oferecerás os teus holocaustos e os teus sacrifícios de comunhão, as tuas ovelhas e os teus bois. Em todo lugar onde eu fizer lembrar o meu nome, virei a ti e te abençoarei."
+  },
+  {
+   "v": 25,
+   "t": "Se me fizeres um altar de pedra, não o construirás de pedras lavradas, porque, se passares o cinzel sobre ele, o profanarás."
+  },
+  {
+   "v": 26,
+   "t": "Não subirás por degraus ao meu altar, para que não se descubra a tua nudez."
+  }
+ ],
+ "notas": [
+  {
+   "id": "n01",
+   "v": 1,
+   "texto": "As dez palavras, o Decálogo, reaparecem com pequenas diferenças em Deuteronômio 5,6–21. A divisão dos mandamentos varia entre as tradições; a catequese católica segue a de Santo Agostinho.",
+   "origem": "projeto antigo"
+  },
+  {
+   "id": "n02",
+   "v": 2,
+   "texto": "A lei começa por lembrar a libertação: os mandamentos são o modo de viver de um povo que Deus tirou da escravidão.",
+   "origem": "projeto antigo"
+  },
+  {
+   "id": "n03",
+   "v": 11,
+   "texto": "Aqui o sábado se funda no descanso da criação (Gênesis 2,2–3); em Deuteronômio 5,15, na libertação do Egito.",
+   "origem": "projeto antigo"
+  },
+  {
+   "id": "n04",
+   "v": 18,
+   "texto": "Percebia os trovões, à letra via as vozes: o texto mistura os sentidos para dizer o que não se pode dizer.",
+   "origem": "projeto antigo"
+  },
+  {
+   "id": "n05",
+   "v": 22,
+   "texto": "Começa aqui o Código da Aliança (20,22–23,33), a coleção de leis mais antiga de Israel.",
+   "origem": "projeto antigo"
+  }
+ ],
+ "comentarios": {}
+}
