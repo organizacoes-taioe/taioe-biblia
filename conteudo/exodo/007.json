@@ -1,0 +1,51 @@
+{
+ "livro": "exodo",
+ "cap": 7,
+ "estado": "em preparo",
+ "atualizado": "2026-12-05",
+ "trechos": [
+  {"id": "1", "titulo": "Moisés e Aarão diante do faraó", "de": 1},
+  {"id": "2", "titulo": "A vara transformada em serpente", "de": 8},
+  {"id": "3", "titulo": "Primeira praga: a água transformada em sangue", "de": 14},
+  {"id": "4", "titulo": "Segunda praga: as rãs", "de": 26}
+ ],
+ "texto": [
+  {"s": "Moisés e Aarão diante do faraó"},
+  {"v": 1, "t": "O Senhor disse a Moisés: Olha, eu te constituí como um deus para o faraó, e Aarão, teu irmão, será o teu profeta."},
+  {"v": 2, "t": "Tu dirás tudo o que eu te ordenar, e Aarão, teu irmão, falará ao faraó, para que deixe os filhos de Israel saírem da sua terra."},
+  {"v": 3, "t": "Mas eu endurecerei o coração do faraó e multiplicarei os meus sinais e os meus prodígios na terra do Egito."},
+  {"v": 4, "t": "O faraó não vos ouvirá; então porei a minha mão sobre o Egito e tirarei da terra do Egito os meus exércitos, o meu povo, os filhos de Israel, com grandes julgamentos.", "np": 1},
+  {"v": 5, "t": "E os egípcios saberão que eu sou o Senhor, quando eu estender a minha mão sobre o Egito e tirar do meio deles os filhos de Israel."},
+  {"v": 6, "t": "Moisés e Aarão fizeram como o Senhor lhes tinha ordenado; assim fizeram.", "np": 1},
+  {"v": 7, "t": "Moisés tinha oitenta anos, e Aarão, oitenta e três, quando falaram ao faraó."},
+  {"s": "A vara transformada em serpente"},
+  {"v": 8, "t": "O Senhor disse a Moisés e a Aarão:"},
+  {"v": 9, "t": "Quando o faraó vos disser: Fazei um prodígio, dirás a Aarão: Toma a tua vara e joga-a diante do faraó, e ela se transformará numa serpente."},
+  {"v": 10, "t": "Moisés e Aarão foram ao faraó e fizeram como o Senhor tinha ordenado: Aarão jogou a vara diante do faraó e dos seus servos, e a vara se transformou numa serpente."},
+  {"v": 11, "t": "Mas o faraó chamou os sábios e os feiticeiros; e também os magos do Egito fizeram o mesmo com os seus encantamentos:", "np": 1},
+  {"v": 12, "t": "cada um jogou a sua vara, e as varas se transformaram em serpentes; mas a vara de Aarão engoliu as varas deles."},
+  {"v": 13, "t": "Contudo, o coração do faraó se endureceu, e ele não os ouviu, como o Senhor tinha dito.", "np": 1},
+  {"s": "Primeira praga: a água transformada em sangue"},
+  {"v": 14, "t": "O Senhor disse a Moisés: O coração do faraó está obstinado: ele se recusa a deixar o povo partir."},
+  {"v": 15, "t": "Vai ao faraó amanhã cedo, quando ele sair para ir à água; espera-o à beira do Rio e leva na mão a vara que se transformou em serpente."},
+  {"v": 16, "t": "Dize-lhe: O Senhor, o Deus dos hebreus, enviou-me a ti para dizer: Deixa partir o meu povo, para que me sirva no deserto; mas até agora não quiseste ouvir."},
+  {"v": 17, "t": "Assim diz o Senhor: Nisto saberás que eu sou o Senhor: com a vara que tenho na mão vou ferir as águas do Rio, e elas se transformarão em sangue."},
+  {"v": 18, "t": "Os peixes do Rio morrerão, o Rio ficará podre, e os egípcios terão nojo de beber a água do Rio."},
+  {"v": 19, "t": "O Senhor disse ainda a Moisés: Dize a Aarão: Toma a tua vara e estende a mão sobre as águas do Egito, sobre os seus rios, os seus canais, os seus pântanos e todos os seus reservatórios, para que se transformem em sangue; e haverá sangue em toda a terra do Egito, até nas vasilhas de madeira e de pedra.", "np": 1},
+  {"v": 20, "t": "Moisés e Aarão fizeram como o Senhor tinha ordenado. Aarão levantou a vara e feriu as águas do Rio diante do faraó e dos seus servos; e toda a água do Rio se transformou em sangue."},
+  {"v": 21, "t": "Os peixes do Rio morreram, o Rio ficou podre, e os egípcios não podiam beber a água do Rio; e houve sangue em toda a terra do Egito."},
+  {"v": 22, "t": "Mas os magos do Egito fizeram o mesmo com os seus encantamentos; e o coração do faraó se endureceu, e ele não os ouviu, como o Senhor tinha dito.", "np": 1},
+  {"v": 23, "t": "O faraó deu as costas e voltou para casa, sem dar importância a isso."},
+  {"v": 24, "t": "Todos os egípcios cavaram ao redor do Rio, em busca de água para beber, porque não podiam beber a água do Rio."},
+  {"v": 25, "t": "Passaram-se sete dias depois que o Senhor feriu o Rio."},
+  {"s": "Segunda praga: as rãs"},
+  {"v": 26, "t": "O Senhor disse a Moisés: Vai ao faraó e dize-lhe: Assim diz o Senhor: Deixa partir o meu povo, para que me sirva."},
+  {"v": 27, "t": "Se te recusares a deixá-lo partir, eu ferirei todo o teu território com rãs."},
+  {"v": 28, "t": "O Rio fervilhará de rãs, que subirão e entrarão no teu palácio, no teu quarto de dormir e na tua cama, nas casas dos teus servos e do teu povo, nos teus fornos e nas tuas amassadeiras."},
+  {"v": 29, "t": "As rãs subirão sobre ti, sobre o teu povo e sobre todos os teus servos."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 26, "texto": "Em outras Bíblias, 7,26–29 é 8,1–4, e os versículos do capítulo 8 têm ali quatro números a mais.", "origem": "revista do projeto antigo: resolve o estranhamento da numeração"}
+ ],
+ "comentarios": {}
+}

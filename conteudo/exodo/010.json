@@ -1,0 +1,47 @@
+{
+ "livro": "exodo",
+ "cap": 10,
+ "estado": "em preparo",
+ "atualizado": "2026-12-05",
+ "trechos": [
+  {"id": "1", "titulo": "Oitava praga: os gafanhotos", "de": 1},
+  {"id": "2", "titulo": "Nona praga: as trevas", "de": 21}
+ ],
+ "texto": [
+  {"s": "Oitava praga: os gafanhotos"},
+  {"v": 1, "t": "O Senhor disse a Moisés: Vai ao faraó, porque eu endureci o coração dele e o dos seus servos, para realizar estes meus sinais no meio deles,"},
+  {"v": 2, "t": "e para que contes ao teu filho e ao teu neto como tratei os egípcios e os sinais que fiz no meio deles; e sabereis que eu sou o Senhor."},
+  {"v": 3, "t": "Moisés e Aarão foram ao faraó e lhe disseram: Assim diz o Senhor, o Deus dos hebreus: Até quando te recusarás a humilhar-te diante de mim? Deixa partir o meu povo, para que me sirva.", "np": 1},
+  {"v": 4, "t": "Se te recusares a deixá-lo partir, amanhã farei vir gafanhotos sobre o teu território,", "np": 1},
+  {"v": 5, "t": "que cobrirão a face da terra, a ponto de não se poder ver o chão; eles devorarão o que escapou do granizo e roerão todas as árvores que brotam nos campos."},
+  {"v": 6, "t": "Encherão o teu palácio, as casas dos teus servos e as casas de todos os egípcios, como nunca viram os teus pais nem os teus avós, desde que existem sobre a terra até hoje. E Moisés deu as costas e saiu da presença do faraó.", "np": 1},
+  {"v": 7, "t": "Os servos do faraó lhe disseram: Até quando esse homem será uma armadilha para nós? Deixa esses homens partir, para que sirvam ao Senhor, seu Deus. Ainda não vês que o Egito está arruinado?", "np": 1},
+  {"v": 8, "t": "Mandaram chamar de novo Moisés e Aarão ao faraó, e ele lhes disse: Ide servir ao Senhor, vosso Deus. Mas quem são os que vão?", "np": 1},
+  {"v": 9, "t": "Moisés respondeu: Iremos com os nossos jovens e os nossos velhos, com os nossos filhos e as nossas filhas, com as nossas ovelhas e os nossos bois, porque é uma festa do Senhor para nós.", "np": 1},
+  {"v": 10, "t": "O faraó lhes disse: Que o Senhor esteja convosco, assim como eu vou deixar partir a vós e as vossas crianças! Está claro que tendes más intenções.", "np": 1},
+  {"v": 11, "t": "Não será assim: ide somente vós, os homens, e servi ao Senhor, pois foi isso que pedistes. E os expulsaram da presença do faraó.", "np": 1},
+  {"v": 12, "t": "O Senhor disse a Moisés: Estende a mão sobre a terra do Egito, para que venham os gafanhotos, subam sobre a terra do Egito e devorem toda a vegetação da terra, tudo o que o granizo deixou.", "np": 1},
+  {"v": 13, "t": "Moisés estendeu a vara sobre a terra do Egito, e o Senhor fez soprar o vento do oriente sobre a terra durante todo aquele dia e toda a noite. Pela manhã, o vento do oriente tinha trazido os gafanhotos."},
+  {"v": 14, "t": "Os gafanhotos subiram sobre toda a terra do Egito e pousaram em todo o território egípcio, em quantidade enorme: nunca antes tinha havido tantos gafanhotos, nem haverá depois."},
+  {"v": 15, "t": "Cobriram a face de toda a terra, e a terra ficou escura. Devoraram toda a vegetação da terra e todos os frutos das árvores que o granizo tinha deixado; não ficou nada verde nas árvores nem na vegetação dos campos, em todo o Egito."},
+  {"v": 16, "t": "O faraó mandou chamar depressa Moisés e Aarão e disse: Pequei contra o Senhor, vosso Deus, e contra vós.", "np": 1},
+  {"v": 17, "t": "Mas agora perdoai o meu pecado, só desta vez, e rogai ao Senhor, vosso Deus, que afaste de mim ao menos esta morte."},
+  {"v": 18, "t": "Moisés saiu da presença do faraó e rogou ao Senhor;"},
+  {"v": 19, "t": "e o Senhor fez soprar do ocidente um vento muito forte, que levou os gafanhotos e os lançou no mar Vermelho; não ficou nem um gafanhoto em todo o território do Egito."},
+  {"v": 20, "t": "Mas o Senhor endureceu o coração do faraó, e ele não deixou partir os filhos de Israel."},
+  {"s": "Nona praga: as trevas"},
+  {"v": 21, "t": "O Senhor disse a Moisés: Estende a mão para o céu, e haverá sobre a terra do Egito trevas tão densas que se possam apalpar."},
+  {"v": 22, "t": "Moisés estendeu a mão para o céu, e houve trevas espessas em toda a terra do Egito durante três dias."},
+  {"v": 23, "t": "Ninguém via o seu irmão, e ninguém se moveu do lugar onde estava durante três dias; mas onde habitavam os filhos de Israel havia luz."},
+  {"v": 24, "t": "O faraó chamou Moisés e disse: Ide servir ao Senhor; fiquem só as vossas ovelhas e os vossos bois; até as vossas crianças podem ir convosco.", "np": 1},
+  {"v": 25, "t": "Moisés respondeu: Tu mesmo terás de pôr em nossas mãos sacrifícios e holocaustos, para os oferecermos ao Senhor, nosso Deus;"},
+  {"v": 26, "t": "também os nossos rebanhos irão conosco; não ficará nem um casco, porque é deles que tiraremos com que servir ao Senhor, nosso Deus; e nós mesmos não sabemos com que havemos de servir ao Senhor enquanto não chegarmos lá."},
+  {"v": 27, "t": "Mas o Senhor endureceu o coração do faraó, e ele não quis deixá-los partir.", "np": 1},
+  {"v": 28, "t": "O faraó disse a Moisés: Sai da minha presença! Toma cuidado para não voltares a ver o meu rosto, porque no dia em que o vires, morrerás."},
+  {"v": 29, "t": "Moisés respondeu: Será como disseste: não verei mais o teu rosto."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 10, "texto": "O faraó fala com ironia: não pensa em deixá-los partir com as crianças.", "origem": "revista do projeto antigo"}
+ ],
+ "comentarios": {}
+}

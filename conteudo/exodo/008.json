@@ -1,0 +1,48 @@
+{
+ "livro": "exodo",
+ "cap": 8,
+ "estado": "em preparo",
+ "atualizado": "2026-12-05",
+ "trechos": [
+  {"id": "1", "titulo": "As rãs cobrem o Egito", "de": 1},
+  {"id": "2", "titulo": "Terceira praga: os mosquitos", "de": 12},
+  {"id": "3", "titulo": "Quarta praga: as moscas", "de": 16}
+ ],
+ "texto": [
+  {"s": "As rãs cobrem o Egito"},
+  {"v": 1, "t": "O Senhor disse a Moisés: Dize a Aarão: Estende a mão com a tua vara sobre os rios, os canais e os pântanos, e faze subir as rãs sobre a terra do Egito."},
+  {"v": 2, "t": "Aarão estendeu a mão sobre as águas do Egito, e as rãs subiram e cobriram a terra do Egito."},
+  {"v": 3, "t": "Mas os magos fizeram o mesmo com os seus encantamentos e fizeram subir rãs sobre a terra do Egito."},
+  {"v": 4, "t": "O faraó chamou Moisés e Aarão e disse: Rogai ao Senhor que afaste as rãs de mim e do meu povo, e eu deixarei o povo partir para oferecer sacrifícios ao Senhor.", "np": 1},
+  {"v": 5, "t": "Moisés disse ao faraó: Marca tu mesmo quando devo rogar por ti, pelos teus servos e pelo teu povo, para que as rãs se afastem de ti e das tuas casas e fiquem somente no Rio."},
+  {"v": 6, "t": "Ele respondeu: Amanhã. Moisés disse: Será como disseste, para que saibas que não há ninguém como o Senhor, nosso Deus."},
+  {"v": 7, "t": "As rãs se afastarão de ti, das tuas casas, dos teus servos e do teu povo; ficarão somente no Rio."},
+  {"v": 8, "t": "Moisés e Aarão saíram da presença do faraó, e Moisés clamou ao Senhor a respeito das rãs, como tinha combinado com o faraó."},
+  {"v": 9, "t": "O Senhor fez como Moisés tinha pedido: as rãs morreram nas casas, nos pátios e nos campos.", "np": 1},
+  {"v": 10, "t": "Juntaram-nas em montões, e a terra ficou cheirando mal."},
+  {"v": 11, "t": "Mas, quando o faraó viu que tinha alívio, endureceu o coração e não os ouviu, como o Senhor tinha dito."},
+  {"s": "Terceira praga: os mosquitos"},
+  {"v": 12, "t": "O Senhor disse a Moisés: Dize a Aarão: Estende a tua vara e fere o pó da terra, e ele se transformará em mosquitos em toda a terra do Egito."},
+  {"v": 13, "t": "Assim fizeram: Aarão estendeu a mão com a vara e feriu o pó da terra, e houve mosquitos sobre os homens e sobre os animais; todo o pó da terra se transformou em mosquitos em toda a terra do Egito."},
+  {"v": 14, "t": "Os magos tentaram fazer o mesmo com os seus encantamentos, para produzir mosquitos, mas não conseguiram. E os mosquitos estavam sobre os homens e sobre os animais;", "np": 1},
+  {"v": 15, "t": "e os magos disseram ao faraó: Isto é o dedo de Deus. Mas o coração do faraó se endureceu, e ele não os ouviu, como o Senhor tinha dito."},
+  {"s": "Quarta praga: as moscas"},
+  {"v": 16, "t": "O Senhor disse a Moisés: Levanta-te cedo, apresenta-te ao faraó quando ele sair para ir à água e dize-lhe: Assim diz o Senhor: Deixa partir o meu povo, para que me sirva."},
+  {"v": 17, "t": "Se não deixares o meu povo partir, mandarei contra ti, contra os teus servos, contra o teu povo e contra as tuas casas enxames de moscas de toda espécie; as casas dos egípcios e até o chão em que pisam ficarão cheios de moscas."},
+  {"v": 18, "t": "Mas naquele dia porei à parte a terra de Gessen, onde habita o meu povo, para que ali não haja moscas; assim saberás que eu, o Senhor, estou no meio desta terra."},
+  {"v": 19, "t": "Farei distinção entre o meu povo e o teu povo; amanhã acontecerá este sinal."},
+  {"v": 20, "t": "Assim fez o Senhor: enxames enormes de moscas entraram no palácio do faraó, nas casas dos seus servos e em toda a terra do Egito, e a terra ficou arruinada por causa das moscas."},
+  {"v": 21, "t": "O faraó chamou Moisés e Aarão e disse: Ide oferecer sacrifícios ao vosso Deus, aqui no país.", "np": 1},
+  {"v": 22, "t": "Moisés respondeu: Não convém fazer assim, porque o que sacrificamos ao Senhor, nosso Deus, é uma abominação para os egípcios. Se sacrificarmos, diante dos seus olhos, o que é abominação para os egípcios, não nos apedrejarão?"},
+  {"v": 23, "t": "Iremos ao deserto, a três dias de caminho, e ofereceremos sacrifícios ao Senhor, nosso Deus, como ele nos disser."},
+  {"v": 24, "t": "O faraó disse: Eu vos deixarei partir para oferecerdes sacrifícios ao Senhor, vosso Deus, no deserto; mas não vos afasteis demais. Rogai por mim."},
+  {"v": 25, "t": "Moisés disse: Logo que eu sair da tua presença, rogarei ao Senhor, e amanhã as moscas se afastarão do faraó, dos seus servos e do seu povo. Mas que o faraó não volte a nos enganar, recusando deixar o povo partir para oferecer sacrifícios ao Senhor."},
+  {"v": 26, "t": "Moisés saiu da presença do faraó e rogou ao Senhor;"},
+  {"v": 27, "t": "e o Senhor fez como Moisés tinha pedido: afastou as moscas do faraó, dos seus servos e do seu povo; não ficou nem uma."},
+  {"v": 28, "t": "Mas também desta vez o faraó endureceu o coração e não deixou o povo partir."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "Em outras Bíblias, 8,1–28 é 8,5–32.", "origem": "projeto antigo"}
+ ],
+ "comentarios": {}
+}
