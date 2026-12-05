@@ -1,0 +1,33 @@
+# Êxodo 19: relatório do grupo gregos
+
+13 achados em `achados-gregos.json`.
+
+## O que entrou
+- `teodoreto-quaest-ex-35-reino-de-sacerdotes-e-povo-escolhido` (Teodoreto de Ciro, Quaestiones in Exodum XXXV; trecho 1, vv. 5–8): Teodoreto explica que o povo «escolhido» não é preferido por descuido dos outros: como os levitas servem pelas outras tribos, Israel foi separado para ser reino de sacerdotes a serviço de todos.
+- `cirilo-glaph-ex19-moises-mediador-em-figura-cristo-em-verdade` (São Cirilo de Alexandria, Glaphyra in Exodum III, «Sobre a descida no monte Sinai», § 1; trecho 1, vv. 8–19): Cirilo apresenta Moisés, que desce e sobe para dar ao povo a Lei, como mediador em figura e sombra: o mediador verdadeiro é Cristo, que desceu até nós e nos faz participar da sua natureza divina.
+- `nissa-vm-2-154-as-vestes-lavadas-antes-da-subida` (São Gregório de Nissa, Vida de Moisés II, 154–155; trecho 1, vv. 10–15): Gregório lê as vestes lavadas antes da subida ao Sinai como a exigência de pureza total, de alma e de corpo, para quem quer contemplar a Deus.
+- `teodoreto-quaest-ex-36-por-que-lavar-as-vestes-e-os-trovoes` (Teodoreto de Ciro, Quaestiones in Exodum XXXVI; trecho 1, vv. 10–19): Teodoreto explica que as vestes lavadas e os sinais do Sinai conduzem do corpo ao espírito: o temor e a purificação amolecem o coração de pedra do povo.
+- `nissa-vm-2-156-os-animais-fora-do-monte` (São Gregório de Nissa, Vida de Moisés II, 156; trecho 1, vv. 12–13): Gregório lê a proibição de que animais se aproximem do monte como a necessidade de ultrapassar o conhecimento dos sentidos para contemplar as realidades inteligíveis.
+- `pseudo-dionisio-teol-mistica-1-3-a-subida-de-moises` (Pseudo-Dionísio Areopagita, Teologia mística I, 3; trecho 2, vv. 10–19): O pseudo-Dionísio descreve a subida de Moisés em etapas: purificação, separação dos impuros, trombetas e luzes, separação da multidão e chegada, com os sacerdotes escolhidos, ao cume das subidas divinas.
+- `nissa-vm-2-160-quem-sobe-sem-purificacao-e-apedrejado` (São Gregório de Nissa, Vida de Moisés II, 160–161; trecho 2, vv. 12–24): Gregório aplica o limite do monte à Igreja: quem sobe ao divino sem purificação é apedrejado pelos próprios raciocínios, pois as opiniões heréticas são pedras que matam o seu inventor.
+- `nazianzeno-or-28-2-quem-pode-subir-ao-monte` (São Gregório Nazianzeno, Discurso 28, 2; trecho 2, vv. 12–24): Gregório de Nazianzo lê o Sinai como a subida à teologia: cada um sobe até onde a sua purificação permite, e a multidão fica embaixo, ouvindo a trombeta e vendo o monte fumegar.
+- `nazianzeno-or-28-2-as-feras-e-as-pedras-do-monte` (São Gregório Nazianzeno, Discurso 28, 2; trecho 2, vv. 13–24): Gregório de Nazianzo aplica ao debate teológico o apedrejamento de quem toca o monte: para as feras que querem despedaçar a fé, as palavras verdadeiras são pedras.
+- `nissa-vm-2-158-a-teologia-e-um-monte-alcantilado` (São Gregório de Nissa, Vida de Moisés II, 158; trecho 2, vv. 16–19): Gregório compara a teologia a um monte íngreme, de que a multidão só alcança a base, enquanto quem é como Moisés sobe e ouve as trombetas, cada vez mais fortes.
+- `crisostomo-hebr-32-os-sinais-do-sinai-e-a-voz-que-responde` (São João Crisóstomo, Homilia 32 sobre Hb 12,18-24; trecho 2, vv. 16–19): Crisóstomo explica os sinais do Sinai: o fogo, as trevas e a tempestade despertavam o homem indolente, e a voz de Deus respondendo a Moisés tornava digno de crédito o legislador de voz fraca.
+- `cirilo-adorat-2-o-fogo-do-sinai-e-a-trombeta-mais-forte` (São Cirilo de Alexandria, De adoratione VII; trecho 2, vv. 16–20): Cirilo lê o fogo do Sinai como o temor sob o qual vivia a Lei, e as trombetas, cada vez mais fortes, como a voz do Evangelho, que Cristo fez chegar a todo o mundo.
+- `crisostomo-hebr-32-do-sinai-a-cidade-dos-anjos` (São João Crisóstomo, Homilia 32 sobre Hb 12,18-24; trecho 2, vv. 21–24): Crisóstomo compara o Sinai com a Igreja: lá o povo ficava embaixo, no deserto, diante de trevas e de uma voz; nós, que ouvimos a voz do Mediador feito carne, estamos perto de Deus como filhos.
+
+## Como se procurou
+- Partiu de `base/` e do `BASE.md` do capítulo (Nissa, Cirilo, Teodoreto, Orígenes grego, Procópio, Efrém, Afraates) e do corpus grego já convertido nas rodadas anteriores (Crisóstomo da PG 47–64 inteiro, Cirilo de Alexandria, Nissa, Nazianzeno, Basílio, Clemente, Justino, Damasceno, Eusébio, Orígenes, Máximo), com busca por regex sem acentos (palavras do versículo na LXX e nomes: «μάννα», «γόμορ», «πέτρα», «Ἀμαλήκ», «Ἰοθόρ», «γνόφος», «σαββατ-», «εἴδωλον»…), lendo e escolhendo cada trecho.
+- Baixados do khazarzar (Digital Patrology, Univ. do Egeu) só para este lote: Crisóstomo *In 1Cor.* e *In 2Cor.*, Nazianzeno Or. 28 (*De theologia*), pseudo-Dionísio (*Teologia mística* e *Cartas*) e Inácio (*Cartas genuínas*). Na web, **só o khazarzar**: não consultei Corpus Corporum, vatican.va nem outros sites (o grupo gregos não precisou deles para o grego).
+- **Não conferido contra a imagem da PG.** O original é o texto digital; palavras partidas na quebra de linha foram juntadas por script e conferidas por lista de formas desconhecidas; números de página, marcas de coluna e aspas de edição foram tirados. Colunas da PG só onde o PDF as traz; as outras vão marcadas «coluna não conferida».
+- Direitos: Nissa (Musurillo), Teodoreto (Fernández Marcos–Sáenz-Badillos), Damasceno (Kotter), Clemente (Stählin) e pseudo-Dionísio (Suchla) seguem edições modernas: `"citação curta"` e 1 a 3 frases. O resto é PG/GCS (domínio público).
+- Orígenes só como «escritor eclesiástico» (id `origenes`); nenhum autor da lista proibida.
+
+## Quem não comenta / limites
+- Para **Êx 19,5-6 («reino de sacerdotes»)** só o Teodoreto XXXV comenta o versículo no grego que li; Cirilo (*De adoratione*, *Glaphyra*) cita 1Pd 2,9 a propósito dos levitas e de Êx 24, sem comentar o Sinai; Crisóstomo não comentou 1Pd. «Sobre asas de águia» (v. 4): não achei comentário grego.
+- Efrém, Procópio (OCR ruim) e o escólio de Orígenes (Êx 19,21, curto e já sobre Êx 20) não usados. O pseudo-Dionísio (*Teol. mística* I, 3) é só o primeiro trecho (Êx 19); o segundo, a treva, entrou em 20.
+- Nissa 4 de 13 (31%): II, 154–155, 156, 158, 160–161; do restante, II, 163 e 166 entraram em 20.
+## Para o `proximos.md`
+- **Êx 24,1-18**: Nazianzeno *Or.* 28, 2 (Aarão, Nadab e Abiú, os anciãos) e pseudo-Dionísio *Teol. mística* I, 3 («ἱερέων ἐκκρίτων»); Cirilo *Glaphyra* III («o monte acessível aos santos», Êx 24,1).
+- **Êx 33,18-23**: Nazianzeno *Or.* 28, 3 (Moisés vê «as costas de Deus», coberto pela rocha, o Verbo encarnado) e Clemente *Strom.* II, 2, 6 (a treva).

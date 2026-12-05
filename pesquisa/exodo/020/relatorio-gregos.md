@@ -1,0 +1,43 @@
+# Êxodo 20: relatório do grupo gregos
+
+14 achados em `achados-gregos.json`.
+
+## O que entrou
+- `nissa-vm-2-166-as-duas-partes-da-piedade-no-decalogo` (São Gregório de Nissa, Vida de Moisés II, 166; trecho 1, vv. 1–17): Gregório explica a ordem do Decálogo: a piedade tem duas partes, o que toca a Deus e a retidão dos costumes; Moisés aprende primeiro o que se deve conhecer de Deus, depois as práticas da vida virtuosa.
+- `origenes-hom-ex-8-idolo-e-semelhanca-idolo-na-mente` (Orígenes, Homilia 8 sobre o Êxodo, fragmento grego (sobre Êx 20,4); trecho 1, vv. 2–4): Orígenes distingue as semelhanças (imagens de seres que existem) dos ídolos (invenções do que não existe) e estende a proibição: o pensamento que quer abarcar a natureza divina fabrica um ídolo de Deus.
+- `damasceno-imagens-moises-fez-querubins-e-proibiu-imagens` (São João Damasceno, Discursos sobre as imagens, o trecho sobre os querubins da arca; trecho 1, vv. 3–5): Damasceno responde, com os querubins da arca, a quem lê a proibição das imagens como absoluta: Moisés proíbe fazer semelhança de Deus e servir à criatura em lugar do Criador, não toda imagem.
+- `origenes-hom-ex-8-o-deus-zeloso-e-a-prostituta` (Orígenes, Homilia 8 sobre o Êxodo, fragmento grego (sobre Êx 20,5); trecho 1, vv. 5–6): Orígenes explica o «Deus zeloso» pelo ciúme do marido, que não é por uma prostituta, que é de todos, mas pela esposa, que é só dele: assim Deus em relação à alma que lhe pertence.
+- `teodoreto-quaest-ex-40-a-ameaca-e-bondade-de-deus` (Teodoreto de Ciro, Quaestiones in Exodum XL; trecho 1, vv. 5–6): Teodoreto responde à objeção de que os filhos pagam pelos pais: a ameaça é bondade, pois Deus é paciente com pais e filhos, e só castiga os descendentes que imitam a maldade; a piedade dos antepassados traz por muito tempo a salvação.
+- `teodoreto-quaest-ex-41-o-nome-reservado-para-a-oracao` (Teodoreto de Ciro, Quaestiones in Exodum XLI; trecho 1, vv. 7): Teodoreto, entre as leituras da proibição (aplicar o nome de Deus aos ídolos, jurar em falso), prefere esta: não usar o nome divino sem ensino, oração ou necessidade, assim como se guardam as melhores vestes para as festas.
+- `teodoreto-quaest-ex-42-o-sabado-escola-de-bondade` (Teodoreto de Ciro, Quaestiones in Exodum XLII; trecho 1, vv. 8–11): Teodoreto vê no descanso do sábado uma escola de bondade: o repouso se estende ao servo, à serva, aos animais e ao estrangeiro.
+- `cirilo-adorat-11-o-sabado-espiritual-e-o-repouso-de-cristo` (São Cirilo de Alexandria, De adoratione XVI; trecho 1, vv. 8–11): Cirilo lê o mandamento do sábado como figura do repouso em espírito: em Cristo repousamos das obras da carne e do peso do pecado, repouso em que Israel, segundo Paulo, não entrou.
+- `inacio-magn-9-ja-nao-guardando-o-sabado-mas-o-dia-do-senhor` (Santo Inácio de Antioquia, Carta aos Magnésios 9, 1; trecho 1, vv. 8–11): Inácio de Antioquia, um dos primeiros testemunhos cristãos sobre o sábado, diz que os que viviam sob a Lei chegaram à novidade da esperança, já não guardando o sábado, mas vivendo segundo o dia do Senhor, em que raiou a nossa vida.
+- `crisostomo-mt-16-nao-mataras-a-ira-e-a-raiz-do-homicidio` (São João Crisóstomo, Homilia 16 sobre Mt 5,21; trecho 1, vv. 13): Crisóstomo mostra que o «não te irarás» de Cristo não contradiz o «não matarás» da Lei, mas o leva à perfeição: a ira é a raiz do homicídio, e quem a corta nem deixa nascer os ramos.
+- `clemente-strom-5-12-moises-entrou-na-treva-onde-estava-deus` (Clemente de Alexandria, Tapeçarias V, 12, 78; trecho 2, vv. 21): Clemente de Alexandria lê a entrada de Moisés na treva como sinal de que Deus é invisível e inefável, e vê a verdadeira treva na incredulidade e na ignorância da multidão.
+- `nissa-vm-2-163-ver-no-nao-ver-a-treva-onde-deus-esta` (São Gregório de Nissa, Vida de Moisés II, 163; trecho 3, vv. 18–21): Gregório lê a entrada de Moisés na treva como o caminho da mente que, deixando o que os sentidos e a inteligência captam, vê a Deus no que não vê: o que se procura está acima de todo conhecimento.
+- `pseudo-dionisio-teol-mistica-1-3-moises-na-treva` (Pseudo-Dionísio Areopagita, Teologia mística I, 3; trecho 3, vv. 21): O pseudo-Dionísio vê em Moisés, que entra na treva, o modelo da união com Deus além de todo conhecimento: conhecer acima do entendimento, por nada conhecer.
+- `teodoreto-quaest-ex-44-o-altar-de-pedras-nao-lavradas` (Teodoreto de Ciro, Quaestiones in Exodum XLIV; trecho 3, vv. 24–26): Teodoreto explica a lei do altar de terra ou de pedras naturais: para que os povos vizinhos, depois da conquista, não pudessem usar altares de pedra lavrada para sacrifícios aos demônios.
+
+## Como se procurou
+- Partiu de `base/` e do `BASE.md` do capítulo (Nissa, Cirilo, Teodoreto, Orígenes grego, Procópio, Efrém, Afraates) e do corpus grego já convertido nas rodadas anteriores (Crisóstomo da PG 47–64 inteiro, Cirilo de Alexandria, Nissa, Nazianzeno, Basílio, Clemente, Justino, Damasceno, Eusébio, Orígenes, Máximo), com busca por regex sem acentos (palavras do versículo na LXX e nomes: «μάννα», «γόμορ», «πέτρα», «Ἀμαλήκ», «Ἰοθόρ», «γνόφος», «σαββατ-», «εἴδωλον»…), lendo e escolhendo cada trecho.
+- Baixados do khazarzar (Digital Patrology, Univ. do Egeu) só para este lote: Crisóstomo *In 1Cor.* e *In 2Cor.*, Nazianzeno Or. 28 (*De theologia*), pseudo-Dionísio (*Teologia mística* e *Cartas*) e Inácio (*Cartas genuínas*). Na web, **só o khazarzar**: não consultei Corpus Corporum, vatican.va nem outros sites (o grupo gregos não precisou deles para o grego).
+- **Não conferido contra a imagem da PG.** O original é o texto digital; palavras partidas na quebra de linha foram juntadas por script e conferidas por lista de formas desconhecidas; números de página, marcas de coluna e aspas de edição foram tirados. Colunas da PG só onde o PDF as traz; as outras vão marcadas «coluna não conferida».
+- Direitos: Nissa (Musurillo), Teodoreto (Fernández Marcos–Sáenz-Badillos), Damasceno (Kotter), Clemente (Stählin) e pseudo-Dionísio (Suchla) seguem edições modernas: `"citação curta"` e 1 a 3 frases. O resto é PG/GCS (domínio público).
+- Orígenes só como «escritor eclesiástico» (id `origenes`); nenhum autor da lista proibida.
+
+## Quem não comenta / limites
+- **Decálogo já está em Dt 5** (`conteudo/deuteronomio/005.json`): conferido que nenhuma das 14 traduções repete excerto de lá (rodei a regra do `conferir`: 8 palavras, metade do menor); Crisóstomo *In Eph.* 21 e *In Hebr.* 32 estão em Dt 5, por isso usei **outras partes** de *In Hebr.* 32 (no cap. 19) e deixei o *In Eph.* 21 de fora.
+- **Ireneu** (*Adv. haer.* IV, 14–16) e **Basílio** (*De Spiritu Sancto* 26): só existem no corpus em latim/OCR ruim ou não estão no khazarzar; **não li**, ficam como pista. Clemente *Strom.* VI, 16 (o Decálogo): o texto é longo, não li a fundo (só V, 12, 78 e II, 2). Teodoro Estudita (*Antirrhetici*): não baixei; Damasceno entrou no lugar.
+- **Teodoreto** XXXVII–XXXIX (Ário, imagens, o Deus zeloso) e XLIII (o sétimo dia) ficaram fora para não passar de 4 do mesmo autor; Orígenes, *Selecta* (Êx 20,5, «os pais» e o Maligno) e *Adnotationes* (Êx 20,4) é alegoria longa e repete a *Hom.* 8.
+- Teodoreto 4 de 14 (29%), Orígenes 2, Nissa 2.
+## Autores novos (não estão em `ferramentas/autores.json`)
+- **Santo Inácio de Antioquia** (`inacio-de-antioquia`): «bispo de Antioquia e mártir (†c. 107), Padre apostólico, autor das sete cartas»; **oriental: sim**. Entra em Êx 20 (*Magnésios* 9, 1).
+- **Pseudo-Dionísio Areopagita** (`pseudo-dionisio`): «autor anônimo, provavelmente sírio (c. 500), que escreveu sob o nome de Dionísio Areopagita, o discípulo de Paulo (At 17,34); suas obras tiveram grande autoridade»; **oriental: sim**. Entra em Êx 19 e 20 (*Teologia mística* I, 3).
+## Problemas
+- Original conferido no texto digital do khazarzar, **não** na imagem da PG; colunas sem «não conferida» só onde o PDF as marca (Crisóstomo, Cirilo, Orígenes).
+- Cirilo *Comentário a João* (Êx 16): edição Pusey, sem coluna da PG 73 no PDF. *Justino* 90, 4–5 e *Inácio* 9, 1: número de coluna da PG não conferido.
+- Os trechos de Nissa, Teodoreto, Damasceno, Clemente e pseudo-Dionísio têm 1 a 4 frases; Teodoreto vem com a pergunta inteira («Que significa…?») porque a pergunta situa o versículo.
+## Para o `proximos.md`
+- **Êx 21–23** (leis): Teodoreto XLV–LX (não li); Crisóstomo *In Mt.* hom. 17 (talião, Mt 5,38) para Êx 21,24 (não li).
+- **Êx 25,18-22** (querubins): Damasceno, *Imagens* (a mesma passagem usada aqui) e Cirilo *De adoratione* X (PG 68, 669).
+- **Êx 31,18; 32,15-16; 34,1** (as tábuas): Crisóstomo *In 2Cor.* hom. 11 («em lugar das tábuas de pedra, tábuas de carne»), PG 61, 476.
