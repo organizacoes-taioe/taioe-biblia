@@ -1,0 +1,39 @@
+# Relatório do grupo latinos: Êxodo 7
+
+Pesquisador: latinos (até o séc. XII). Entregue: 11 achados em `achados-latinos.json`.
+
+## O que entrou
+
+- `ruperto-trin-ex-1-26-deus-para-o-farao-e-a-humildade` — Ruperto de Deutz, Sobre a Trindade e as suas obras: o Êxodo, I, 26 (PL 167, 594); vv. 1,2; relevância 3. Porque Moisés se julgou indigno, com lábios incircuncisos, Deus o faz «deus» do faraó: não para ser adorado, mas para mandar nos elementos, enquanto Aarão anuncia as pragas.
+- `agostinho-quaest-hept-2-18-deus-usa-os-coracoes-maus` — Santo Agostinho, Questões sobre o Heptateuco, II, 18 (PL 34, 601–602); vv. 3; relevância 3. A dureza do faraó vem do seu próprio vício; o que Deus faz é dispor as circunstâncias, em que o coração mau resiste, e assim tornar evidente a justiça do castigo e corrigir os que o temem.
+- `origenes-princ-3-1-10-a-chuva-e-o-sol` — Orígenes, Sobre os Princípios, III, 1, 10–11 (PG 11 (tradução de Rufino)); vv. 3,13; relevância 3. Deus endurece o faraó como a chuva produz frutos na terra cultivada e espinhos na inculta, ou como o mesmo sol derrete a cera e seca o barro: o mesmo sinal revela a dureza de um e a obediência de outros.
+- `bruno-segni-ex-7-3-deus-nao-indura-nem-induz` — São Bruno de Segni, Exposição ao Pentateuco: Êxodo, cap. VII (sobre Êx 7, 3) (PL 164, 244); vv. 3; relevância 2. Como no Pai-nosso, Deus nem endurece nem induz à tentação; diz-se que o faz porque está em seu poder amolecer o endurecido e reter o que vai à tentação, e não o faz.
+- `agostinho-div-quest-79-os-magos-e-os-milagres` — Santo Agostinho, Oitenta e três questões diversas, q. 79, 1–4 (PL 40, 92); vv. 11,12,22; relevância 3. Os magos do faraó fazem prodígios, mas não eram mais caros a Deus que o povo que os não fazia: fazem-nos para a própria glória, por poderes que lhes são permitidos; os santos, por ordem de Deus e para a sua glória.
+- `agostinho-quaest-hept-2-21-so-deus-e-criador` — Santo Agostinho, Questões sobre o Heptateuco, II, 21 (PL 34, 602–603); vv. 12; relevância 2. Mesmo que as varas dos magos tenham virado serpentes de verdade, nem os magos nem os anjos maus as criaram: serviram-se das razões seminais que só Deus pôs nas coisas, como o lavrador não cria a messe.
+- `ruperto-trin-ex-1-30-as-varas-que-so-pareciam` — Ruperto de Deutz, Sobre a Trindade e as suas obras: o Êxodo, I, 30 (PL 167, 598); vv. 10,11,12; relevância 2. Moisés, como «deus» do faraó, muda a vara em serpente verdadeira; as varas dos magos eram só aparência, por encantamento, e por isso puderam ser devoradas e não devorar.
+- `pseudo-agostinho-serm-20-app-o-rio-dos-meninos` — Sermão antigo atribuído a Santo Agostinho, Sermão 20 do Apêndice, «Sobre as dez pragas do Egito», Sermão 20, 2 (PL 39, 1781); vv. 17,18,19,20,21; relevância 3. A água do Rio tornada sangue é castigo adequado: quem entregou à morte os meninos hebreus naquele rio teve de beber o sangue da sua própria culpa.
+- `ambrosio-off-3-15-94-a-vara-feita-serpente-e-a-cruz` — Santo Ambrósio, Sobre os deveres dos ministros, III, 15, 94 (PL 16, 171–172); vv. 10,11,12; relevância 2. Para Ambrósio a vara é o Verbo, reto e régio, que se faz serpente quando o Filho de Deus se faz Filho do homem; levantado na cruz como a serpente, derrama remédio nas feridas humanas.
+- `ambrosio-fide-5-1-22-deus-por-designacao-moises` — Santo Ambrósio, Sobre a fé, V, 1, 22–23 (PL 16, 653); vv. 1; relevância 3. Segundo as Escrituras, só o Pai é Deus verdadeiro; os santos são deuses por designação, como Moisés, constituído deus do faraó; os demônios e os ídolos, falsos.
+- `gregorio-moralia-31-26-deus-endurece-por-nao-amolecer` — São Gregório Magno, Morais sobre Jó, XXXI, 26 (PL 76, 587); vv. 3,13; relevância 3. Deus «endurece» o coração do faraó sem lhe conferir dureza: por causa dos seus méritos, não o amoleceu com o sentimento do temor; privar de sabedoria é, na verdade, justamente não a dar.
+
+Autores: Santo Agostinho 3; Ruperto de Deutz 2; Santo Ambrósio 2; Orígenes 1; São Bruno de Segni 1; Sermão antigo atribuído a Santo Agostinho 1; São Gregório Magno 1
+
+Autores novos: nenhum (todos já constam em `ferramentas/autores.json`; os sermões do Apêndice entram como «Sermão antigo atribuído a Santo Agostinho», provavelmente de Cesário de Arles, como no Êx 1).
+
+## Como se procurou
+
+Parti do `BASE.md` e do `base/` de cada capítulo e baixei do Corpus Corporum (`download.php?idno=…&type=file-txt`) o que não estava no cache: Bruno de Segni (*Expositio in Pentateuchum*, 21403, a obra que mais rendeu), Orígenes/Rufino *De principiis* (21750), Agostinho *De diversis quaestionibus* (7400), *Ad Simplicianum* (7399), *De gratia et libero arbitrio* (7476), Ambrosiaster (6990), Ruperto *De voluntate Dei* e *De victoria Verbi Dei* (10903, 10885), Hugo de São Vítor, Filipe de Harvengt (11634), Gilberto de Hoyland (11316) e outros. Varri por expressão regular todo o cache (`cache/exodo*/`, Moralia, Hom. Ez., Reg. past., Bernardo etc.) pelas frases de cada versículo, e usei a busca de frase do Corpus Corporum para achar quem cita cada versículo. O `original` de cada achado foi cortado por script (`lib.py`/`mk.py` em `~/.cache/taioe-cont-ex6-10/latinos/`) do texto do Corpus Corporum (PL), sem retoque, tirando só os números de página/nota de Migne; onde sobrou número solto ou erro óbvio, está dito abaixo. Não conferido contra edição impressa. Colunas da PL tiradas dos marcadores do Corpus Corporum (podem errar uma coluna nas pontas). **Orígenes *Hom. in Ex.* 3–5 (Rufino) e Hilário *Tract. myst.* ficaram de fora**: o OCR do `base/` (GCS 29, CSEL 65) é ruim demais para citar letra a letra e não houve tempo de conferir na imagem; Orígenes entra só pelo *De principiis* (texto limpo do Corpus Corporum, PG 11 em versão de Rufino, sem coluna).
+
+## Quem não comenta (ou não entrou)
+
+Não entrou: Hilário, *Tract. myst.* I, 31 (vara, mão, sangue; OCR ruim, CSEL 65, não conferido); Orígenes, *Hom.* 4 (OCR do GCS 29; o cap. 1 da homilia tem o melhor sumário do endurecimento e o paralelo de Rm 2,4-5, mas só se cita depois de conferir na imagem); Isidoro e pseudo-Beda (copiam Ambrósio, *De off.* III, 94, e Agostinho); Rábano (copia Agostinho e Isidoro); Ruperto XXVIII-XXIX e XXXI-XXXII (mapa «praga × mandamento», alegoria por número, quase todo cai nas regras do Gere); Cesário/pseudo-Agostinho, Sermão 21 (idem); Hugo, *Adnot.* (nota sobre «os demônios… formas»: curta). Agostinho, *De Trin.* III, 7–12 e *Civ. Dei* X, 8 não foram relidos: *Quaest.* II, 21 e *Div. quaest.* 79 já dizem o essencial dos magos.
+
+## Pistas para outros capítulos e para depois
+
+**Duplicados evitados**: Gregório, *Hom. Ez.* I, 8, 3 («Deus nuncupative…») e I, 11, 25 («Quod tamen Domini ponere est…») já foram publicados no Êx 4; usei no lugar Ambrósio, *De fide* V, 1, 22 e Gregório, *Moralia* XXXI, 26. Outros achados possíveis para o Êx 7: Ruperto, *In Regulam S. Benedicti*, Prólogo (cc_10906, «lutum, quanto magis ardenti sole uritur»; a inveja do faraó); Ambrósio, *De fide*; Eucério, *Instructiones* I (7551): «Excaecat autem et indurat Dominus peccatorem deserendo et non adjuvando» (autor fora do `autores.json`); Remígio de Lião, *De tribus epist.* e Hincmaro, *De praedest.* (carolíngios, pouco úteis).
+
+## Para conferir
+
+- Colunas da PL tiradas dos marcadores do Corpus Corporum (podem estar fora por uma coluna nas pontas).
+- Numeração de parágrafos e de livros (Moralia, Hom. Ez., *De fide*, *De officiis*, *Hexaemeron*) tirada dos cabeçalhos do Corpus Corporum: conferir antes de publicar.
+- Correções no `original` (números de página/nota de Migne e erros de digitação): Orígenes, *De princ.* III, 1: o número «XI.» entre os §§ 10 e 11 foi retirado; Ruperto I, 30: «inanimatam 181 in verum» → «inanimatam in verum»; Ambrósio, *De off.* III, 94: «venena 131 vacuaret» → «venena vacuaret»; Agostinho, *Div. quaest.* 79: o «4.» do parágrafo foi retirado; o «1291» solto (Hom. Ez. I, 11) não entrou mais (excerto trocado).
