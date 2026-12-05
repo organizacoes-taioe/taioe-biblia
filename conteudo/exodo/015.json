@@ -4,277 +4,44 @@
  "estado": "em preparo",
  "atualizado": "2026-12-05",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "O cântico de Moisés",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "As águas de Mara",
-   "de": 22
-  }
+  {"id": "1", "titulo": "O cântico de Moisés", "de": 1},
+  {"id": "2", "titulo": "As águas de Mara", "de": 22}
  ],
  "texto": [
-  {
-   "s": "O cântico de Moisés"
-  },
-  {
-   "v": 1,
-   "l": [
-    "Então Moisés e os filhos de Israel cantaram este cântico ao Senhor, dizendo:",
-    "Cantemos ao Senhor,",
-    "que se cobriu de glória:",
-    "cavalo e cavaleiro",
-    "ele lançou no mar!"
-   ]
-  },
-  {
-   "v": 2,
-   "l": [
-    "O Senhor é a minha força e o meu vigor,",
-    "ele foi a minha salvação.",
-    "Ele é o meu Deus,",
-    "e eu o glorificarei;",
-    "o Deus de meu pai,",
-    "e eu o exaltarei!"
-   ],
-   "np": 1
-  },
-  {
-   "v": 3,
-   "l": [
-    "O Senhor é um guerreiro;",
-    "Senhor é o seu nome!"
-   ],
-   "np": 1
-  },
-  {
-   "v": 4,
-   "l": [
-    "Os carros do faraó e o seu exército",
-    "ele lançou no mar;",
-    "os seus melhores guerreiros",
-    "afundaram no mar Vermelho."
-   ],
-   "np": 1
-  },
-  {
-   "v": 5,
-   "l": [
-    "Os abismos os cobriram,",
-    "desceram às profundezas como uma pedra."
-   ],
-   "np": 1
-  },
-  {
-   "v": 6,
-   "l": [
-    "A tua direita, Senhor,",
-    "é magnífica em poder;",
-    "a tua direita, Senhor,",
-    "esmagou o inimigo."
-   ],
-   "np": 1
-  },
-  {
-   "v": 7,
-   "l": [
-    "Na grandeza da tua glória",
-    "derrubaste os teus adversários;",
-    "soltaste a tua ira,",
-    "que os devorou como palha."
-   ],
-   "np": 1
-  },
-  {
-   "v": 8,
-   "l": [
-    "Ao sopro da tua ira",
-    "as águas se amontoaram;",
-    "as ondas se ergueram",
-    "como um dique,",
-    "os abismos se coalharam",
-    "no meio do mar."
-   ],
-   "np": 1
-  },
-  {
-   "v": 9,
-   "l": [
-    "O inimigo dizia:",
-    "Vou persegui-los, alcançá-los,",
-    "repartir os despojos;",
-    "vou saciar-me deles,",
-    "desembainhar a espada:",
-    "a minha mão os destruirá!"
-   ],
-   "np": 1
-  },
-  {
-   "v": 10,
-   "l": [
-    "Sopraste com o teu vento,",
-    "e o mar os cobriu;",
-    "afundaram como chumbo",
-    "nas águas impetuosas."
-   ],
-   "np": 1
-  },
-  {
-   "v": 11,
-   "l": [
-    "Quem é semelhante a ti",
-    "entre os deuses, Senhor?",
-    "Quem é semelhante a ti,",
-    "magnífico em santidade,",
-    "terrível e digno de louvor,",
-    "que realizas maravilhas?"
-   ],
-   "np": 1
-  },
-  {
-   "v": 12,
-   "l": [
-    "Estendeste a tua direita,",
-    "e a terra os engoliu."
-   ],
-   "np": 1
-  },
-  {
-   "v": 13,
-   "l": [
-    "Guiaste com o teu amor",
-    "o povo que resgataste,",
-    "e com o teu poder o conduziste",
-    "à tua santa morada."
-   ],
-   "np": 1
-  },
-  {
-   "v": 14,
-   "l": [
-    "Os povos ouviram e tremeram;",
-    "as dores se apoderaram dos habitantes da Filisteia."
-   ],
-   "np": 1
-  },
-  {
-   "v": 15,
-   "l": [
-    "Então os chefes de Edom se perturbaram,",
-    "o tremor tomou conta dos poderosos de Moab,",
-    "todos os habitantes de Canaã ficaram paralisados."
-   ],
-   "np": 1
-  },
-  {
-   "v": 16,
-   "l": [
-    "Caíram sobre eles",
-    "o terror e o pavor;",
-    "pela grandeza do teu braço",
-    "ficaram imóveis como pedra,",
-    "até que passasse o teu povo, Senhor,",
-    "até que passasse este povo",
-    "que adquiriste."
-   ],
-   "np": 1
-  },
-  {
-   "v": 17,
-   "l": [
-    "Tu os levarás e os plantarás",
-    "no monte da tua herança,",
-    "no lugar que fizeste, Senhor,",
-    "para a tua morada,",
-    "no santuário, Senhor,",
-    "que as tuas mãos estabeleceram."
-   ],
-   "np": 1
-  },
-  {
-   "v": 18,
-   "l": [
-    "O Senhor reinará",
-    "para sempre e eternamente!"
-   ],
-   "np": 1
-  },
-  {
-   "v": 19,
-   "t": "Pois os cavalos do faraó, com os seus carros e cavaleiros, entraram no mar, e o Senhor fez voltar sobre eles as águas do mar; mas os filhos de Israel caminharam em terra seca pelo meio do mar.",
-   "np": 1
-  },
-  {
-   "v": 20,
-   "t": "Então a profetisa Míriam, irmã de Aarão, tomou na mão um tamborim, e todas as mulheres saíram atrás dela com tamborins, dançando;"
-  },
-  {
-   "v": 21,
-   "l": [
-    "e Míriam entoava para elas:",
-    "Cantai ao Senhor,",
-    "que se cobriu de glória:",
-    "cavalo e cavaleiro",
-    "ele lançou no mar!"
-   ],
-   "np": 1
-  },
-  {
-   "s": "As águas de Mara"
-  },
-  {
-   "v": 22,
-   "t": "Moisés fez Israel partir do mar Vermelho, e eles saíram para o deserto de Sur; caminharam três dias pelo deserto sem encontrar água."
-  },
-  {
-   "v": 23,
-   "t": "Chegaram a Mara, mas não puderam beber as águas de Mara, porque eram amargas; por isso deram ao lugar o nome de Mara."
-  },
-  {
-   "v": 24,
-   "t": "O povo murmurou contra Moisés, dizendo: Que vamos beber?"
-  },
-  {
-   "v": 25,
-   "t": "Moisés clamou ao Senhor, e o Senhor lhe mostrou um pedaço de madeira; Moisés o lançou nas águas, e as águas se tornaram doces. Ali o Senhor deu ao povo uma lei e um direito, e ali o pôs à prova,"
-  },
-  {
-   "v": 26,
-   "t": "dizendo: Se ouvires atentamente a voz do Senhor, teu Deus, e fizeres o que é reto aos seus olhos, se obedeceres aos seus mandamentos e guardares todos os seus preceitos, não mandarei sobre ti nenhuma das doenças que mandei sobre o Egito, pois eu sou o Senhor, aquele que te cura."
-  },
-  {
-   "v": 27,
-   "t": "Chegaram a Elim, onde havia doze fontes de água e setenta palmeiras; e acamparam ali, junto às águas.",
-   "np": 1
-  }
+  {"s": "O cântico de Moisés"},
+  {"v": 1, "l": ["Então Moisés e os filhos de Israel cantaram este cântico ao Senhor, dizendo:", "Cantarei ao Senhor,", "que se cobriu de glória:", "cavalo e cavaleiro", "ele lançou no mar!"]},
+  {"v": 2, "l": ["O Senhor é a minha força e o meu canto,", "ele foi a minha salvação.", "Ele é o meu Deus,", "e eu o glorificarei;", "o Deus de meu pai,", "e eu o exaltarei!"], "np": 1},
+  {"v": 3, "l": ["O Senhor é um guerreiro;", "Senhor é o seu nome!"], "np": 1},
+  {"v": 4, "l": ["Os carros do faraó e o seu exército", "ele lançou no mar;", "os seus melhores oficiais", "afundaram no mar Vermelho."], "np": 1},
+  {"v": 5, "l": ["Os abismos os cobriram,", "desceram às profundezas como uma pedra."], "np": 1},
+  {"v": 6, "l": ["A tua direita, Senhor,", "é magnífica em poder;", "a tua direita, Senhor,", "esmagou o inimigo."], "np": 1},
+  {"v": 7, "l": ["Na grandeza da tua glória", "derrubaste os teus adversários;", "soltaste a tua ira,", "que os devorou como palha."], "np": 1},
+  {"v": 8, "l": ["Ao sopro da tua ira", "as águas se amontoaram;", "as ondas se ergueram", "como um dique,", "os abismos se coalharam", "no meio do mar."], "np": 1},
+  {"v": 9, "l": ["O inimigo dizia:", "Vou persegui-los, alcançá-los,", "repartir os despojos;", "vou saciar-me deles,", "desembainhar a espada:", "a minha mão os destruirá!"], "np": 1},
+  {"v": 10, "l": ["Sopraste com o teu vento,", "e o mar os cobriu;", "afundaram como chumbo", "nas águas impetuosas."], "np": 1},
+  {"v": 11, "l": ["Quem é semelhante a ti", "entre os deuses, Senhor?", "Quem é semelhante a ti,", "magnífico em santidade,", "terrível e digno de louvor,", "que realizas maravilhas?"], "np": 1},
+  {"v": 12, "l": ["Estendeste a tua direita,", "e a terra os engoliu."], "np": 1},
+  {"v": 13, "l": ["Com teu amor guiaste", "o povo que resgataste;", "com a tua força o levaste", "à tua santa morada."], "np": 1},
+  {"v": 14, "l": ["Os povos ouviram e tremeram;", "a angústia se apoderou", "dos que moram na Filisteia."], "np": 1},
+  {"v": 15, "l": ["Então os chefes de Edom se perturbaram,", "o tremor tomou conta dos poderosos de Moab,", "desfaleceram todos", "os que moram em Canaã."], "np": 1},
+  {"v": 16, "l": ["Caíram sobre eles", "o terror e o pavor;", "pela grandeza do teu braço", "ficaram imóveis como pedra,", "até que passasse o teu povo, Senhor,", "até que passasse este povo", "que adquiriste."], "np": 1},
+  {"v": 17, "l": ["Tu os levarás e os plantarás", "no monte da tua herança,", "no lugar que fizeste, Senhor,", "para nele habitares,", "no santuário, Senhor,", "que as tuas mãos firmaram."], "np": 1},
+  {"v": 18, "l": ["O Senhor reinará", "para sempre e eternamente!"], "np": 1},
+  {"v": 19, "t": "Pois os cavalos do faraó, com os seus carros e cavaleiros, entraram no mar, e o Senhor fez voltar sobre eles as águas do mar; mas os filhos de Israel caminharam em terra seca pelo meio do mar.", "np": 1},
+  {"v": 20, "t": "Então a profetisa Maria, irmã de Aarão, tomou na mão um tamborim, e todas as mulheres saíram atrás dela com tamborins, dançando;"},
+  {"v": 21, "l": ["e Maria entoava para elas:", "Cantai ao Senhor,", "que se cobriu de glória:", "cavalo e cavaleiro", "ele lançou no mar!"], "np": 1},
+  {"s": "As águas de Mara"},
+  {"v": 22, "t": "Moisés fez Israel partir do mar Vermelho, e eles saíram para o deserto de Sur; caminharam três dias pelo deserto sem encontrar água."},
+  {"v": 23, "t": "Chegaram a Mara, mas não puderam beber as águas de Mara, porque eram amargas; por isso deram ao lugar o nome de Mara."},
+  {"v": 24, "t": "O povo murmurou contra Moisés, dizendo: Que vamos beber?"},
+  {"v": 25, "t": "Moisés clamou ao Senhor, e o Senhor lhe mostrou um pedaço de madeira; Moisés o lançou nas águas, e as águas se tornaram doces. Ali o Senhor deu ao povo uma lei e um direito, e ali o pôs à prova,"},
+  {"v": 26, "t": "dizendo: Se ouvires atentamente a voz do Senhor, teu Deus, e fizeres o que é reto aos seus olhos, se obedeceres aos seus mandamentos e guardares todos os seus preceitos, não mandarei sobre ti nenhuma das doenças que mandei sobre o Egito, pois eu sou o Senhor, aquele que te cura."},
+  {"v": 27, "t": "Chegaram a Elim, onde havia doze fontes de água e setenta palmeiras; e acamparam ali, junto às águas.", "np": 1}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "Um dos poemas mais antigos da Bíblia. A Igreja o canta na Vigília Pascal, depois da leitura da travessia do mar.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 17,
-   "texto": "O monte da tua herança: o monte Sião, onde será construído o templo. O cântico, cantado por séculos em Israel, já olha para a chegada à terra.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 20,
-   "texto": "Míriam: em hebraico Miryam, o mesmo nome que em grego se tornou Maria, e assim o escreve a Nova Vulgata.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n04",
-   "v": 23,
-   "texto": "Mara quer dizer amargura, como explica a Nova Vulgata, seguindo São Jerônimo.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 1, "texto": "A Igreja canta este cântico na Vigília Pascal, como resposta à leitura da travessia do mar.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 17, "texto": "O monte da tua herança: o monte Sião, onde será construído o templo.", "origem": "projeto antigo, revista"},
+  {"id": "n04", "v": 23, "texto": "Mara quer dizer amarga.", "origem": "projeto antigo, revista"}
  ],
  "comentarios": {}
 }
