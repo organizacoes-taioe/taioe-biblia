@@ -1,0 +1,48 @@
+{
+ "livro": "exodo",
+ "cap": 22,
+ "estado": "em preparo",
+ "atualizado": "2026-12-06",
+ "trechos": [
+  {"id": "1", "titulo": "Leis sobre o roubo e os bens confiados", "de": 1},
+  {"id": "2", "titulo": "Leis diversas", "de": 15}
+ ],
+ "texto": [
+  {"s": "Leis sobre o roubo e os bens confiados"},
+  {"v": 1, "t": "Se um ladrão for surpreendido arrombando uma casa e for ferido de morte, quem o feriu não será culpado de sangue."},
+  {"v": 2, "t": "Mas, se o fato acontecer depois do nascer do sol, será culpado de sangue. O ladrão deverá restituir tudo; se não tiver com que pagar, será vendido para pagar o roubo."},
+  {"v": 3, "t": "Se o animal roubado, boi, jumento ou ovelha, for encontrado vivo em seu poder, restituirá o dobro."},
+  {"v": 4, "t": "Se alguém fizer pastar o seu gado num campo ou numa vinha, e o soltar para pastar no campo de outro, pagará com o melhor do seu campo e com o melhor da sua vinha.", "np": 1},
+  {"v": 5, "t": "Se um fogo se espalhar e atingir os espinheiros e queimar os feixes, o trigo ainda em pé ou o campo, quem acendeu o fogo pagará o dano.", "np": 1},
+  {"v": 6, "t": "Se alguém confiar ao seu próximo dinheiro ou objetos para guardar, e forem roubados da casa deste, o ladrão, se for encontrado, restituirá o dobro.", "np": 1},
+  {"v": 7, "t": "Se o ladrão não for encontrado, o dono da casa comparecerá diante de Deus, para se saber se não pôs a mão nos bens do seu próximo."},
+  {"v": 8, "t": "Em toda questão de apropriação indevida, seja de boi, de jumento, de ovelha, de roupa ou de qualquer coisa perdida que alguém afirme ser sua, a causa das duas partes será levada diante de Deus, e aquele que Deus condenar restituirá o dobro ao seu próximo.", "np": 1},
+  {"v": 9, "t": "Se alguém confiar ao seu próximo um jumento, um boi, uma ovelha ou qualquer outro animal para guardar, e o animal morrer, se ferir ou for levado por inimigos, sem que ninguém o veja,", "np": 1},
+  {"v": 10, "t": "haverá entre os dois um juramento pelo Senhor de que o guardião não pôs a mão nos bens do próximo; o dono aceitará o juramento, e o outro não terá de restituir."},
+  {"v": 11, "t": "Mas, se o animal lhe tiver sido roubado, indenizará o dono;"},
+  {"v": 12, "t": "se tiver sido despedaçado por uma fera, levará os restos como prova e não terá de restituir."},
+  {"v": 13, "t": "Se alguém pedir emprestado ao seu próximo um animal, e este se ferir ou morrer na ausência do dono, deverá restituí-lo.", "np": 1},
+  {"v": 14, "t": "Mas, se o dono estava presente, não restituirá. Se o animal foi alugado, o aluguel cobre o dano."},
+  {"s": "Leis diversas"},
+  {"v": 15, "t": "Se alguém seduzir uma virgem que não está prometida em casamento e se deitar com ela, pagará o dote e a tomará por mulher."},
+  {"v": 16, "t": "Se o pai da moça se recusar a dá-la a ele, pagará em dinheiro o valor do dote das virgens."},
+  {"v": 17, "t": "Não deixarás viver a feiticeira.", "np": 1},
+  {"v": 18, "t": "Quem se deitar com um animal será morto.", "np": 1},
+  {"v": 19, "t": "Quem oferecer sacrifícios a outros deuses, e não somente ao Senhor, será morto.", "np": 1},
+  {"v": 20, "t": "Não maltratarás o estrangeiro nem o oprimirás, porque vós fostes estrangeiros na terra do Egito.", "np": 1},
+  {"v": 21, "t": "Não afligireis nenhuma viúva nem nenhum órfão.", "np": 1},
+  {"v": 22, "t": "Se os afligirdes, e eles clamarem a mim, eu ouvirei o seu clamor;"},
+  {"v": 23, "t": "a minha ira se acenderá, e eu vos matarei pela espada; e as vossas mulheres ficarão viúvas, e os vossos filhos, órfãos."},
+  {"v": 24, "t": "Se emprestares dinheiro a alguém do meu povo, ao pobre que vive contigo, não agirás com ele como um credor: não lhe cobrareis juros.", "np": 1},
+  {"v": 25, "t": "Se tomares em penhor o manto do teu próximo, tu o devolverás antes do pôr do sol;", "np": 1},
+  {"v": 26, "t": "porque é a única coberta que ele tem, é o manto do seu corpo: com que dormirá? Se ele clamar a mim, eu o ouvirei, porque sou misericordioso."},
+  {"v": 27, "t": "Não blasfemarás contra Deus e não amaldiçoarás o chefe do teu povo.", "np": 1},
+  {"v": 28, "t": "Não tardarás em oferecer a abundância da tua colheita e o suco do teu lagar. Tu me darás o primogênito dos teus filhos.", "np": 1},
+  {"v": 29, "t": "Farás o mesmo com os teus bois e as tuas ovelhas: a cria ficará sete dias com a mãe, e no oitavo dia tu a darás a mim.", "np": 1},
+  {"v": 30, "t": "Sereis para mim homens consagrados: não comereis carne de animal despedaçado no campo; vós a jogareis aos cães.", "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 2, "texto": "De noite, o morador não pode saber se o ladrão vem para matar; de dia, pode defender-se sem matar.", "origem": "projeto antigo"}
+ ],
+ "comentarios": {}
+}

@@ -1,0 +1,74 @@
+{
+ "livro": "exodo",
+ "cap": 21,
+ "estado": "em preparo",
+ "atualizado": "2026-12-06",
+ "trechos": [
+  {"id": "1", "titulo": "Leis sobre os escravos", "de": 1},
+  {"id": "2", "titulo": "Leis sobre a violência", "de": 12},
+  {"id": "3", "titulo": "Leis sobre os animais e os danos", "de": 28}
+ ],
+ "texto": [
+  {"s": "Leis sobre os escravos"},
+  {"v": 1, "t": "Estas são as normas que lhes proporás:"},
+  {"v": 2, "t": "Se comprares um escravo hebreu, ele te servirá seis anos; no sétimo sairá livre, sem pagar nada."},
+  {"v": 3, "t": "Se entrou sozinho, sairá sozinho; se tinha mulher, a mulher sairá com ele."},
+  {"v": 4, "t": "Mas, se o seu senhor lhe deu uma mulher e ela lhe deu filhos ou filhas, a mulher e os filhos serão do senhor, e ele sairá sozinho."},
+  {"v": 5, "t": "Mas, se o escravo disser: Amo o meu senhor, a minha mulher e os meus filhos; não quero sair livre,"},
+  {"v": 6, "t": "o seu senhor o levará diante de Deus, o aproximará da porta ou do batente e lhe furará a orelha com uma sovela; e ele será seu escravo para sempre."},
+  {"v": 7, "t": "Se alguém vender a sua filha como serva, ela não sairá como saem os escravos.", "np": 1},
+  {"v": 8, "t": "Se ela desagradar ao seu senhor, que a tinha destinado para si, ele a deixará resgatar; não terá o direito de vendê-la a estrangeiros, porque a enganou."},
+  {"v": 9, "t": "Se a destinar ao seu filho, a tratará como se trata uma filha."},
+  {"v": 10, "t": "Se tomar para si outra mulher, não diminuirá à primeira o alimento, a roupa e os direitos conjugais."},
+  {"v": 11, "t": "Se não lhe der estas três coisas, ela sairá livre, sem pagar nada."},
+  {"s": "Leis sobre a violência"},
+  {"v": 12, "t": "Quem ferir um homem e causar a sua morte será morto."},
+  {"v": 13, "t": "Mas, se não o fez de propósito, e Deus o deixou cair nas suas mãos, eu te indicarei um lugar para onde poderá fugir."},
+  {"v": 14, "t": "Mas, se alguém matar o seu próximo de propósito e à traição, tu o arrancarás até do meu altar, para que morra."},
+  {"v": 15, "t": "Quem ferir o pai ou a mãe será morto.", "np": 1},
+  {"v": 16, "t": "Quem sequestrar uma pessoa, quer a tenha vendido, quer ela ainda esteja em seu poder, será morto.", "np": 1},
+  {"v": 17, "t": "Quem amaldiçoar o pai ou a mãe será morto.", "np": 1},
+  {"v": 18, "t": "Se dois homens brigarem, e um ferir o outro com uma pedra ou com o punho, e este não morrer, mas tiver de ficar de cama,", "np": 1},
+  {"v": 19, "t": "se ele se levantar e puder andar fora de casa apoiado no seu bastão, o que o feriu ficará sem castigo; só deverá pagar-lhe o tempo perdido e as despesas do tratamento."},
+  {"v": 20, "t": "Se alguém bater com um bastão no seu escravo ou na sua escrava, e estes morrerem nas suas mãos, será punido.", "np": 1},
+  {"v": 21, "t": "Mas, se sobreviverem um ou dois dias, não será punido, porque se trata do seu dinheiro."},
+  {"v": 22, "t": "Se alguns homens brigarem e ferirem uma mulher grávida, e o filho dela sair do ventre, sem que haja outro dano, o culpado pagará a indenização que o marido da mulher exigir e os juízes determinarem.", "np": 1},
+  {"v": 23, "t": "Mas, se houver outro dano, pagarás vida por vida,"},
+  {"v": 24, "t": "olho por olho, dente por dente, mão por mão, pé por pé,"},
+  {"v": 25, "t": "queimadura por queimadura, ferida por ferida, golpe por golpe."},
+  {"v": 26, "t": "Se alguém ferir o olho do seu escravo ou da sua escrava e o cegar, deverá deixá-lo livre em compensação pelo olho."},
+  {"v": 27, "t": "E, se lhe fizer cair um dente, deverá deixá-lo livre em compensação pelo dente."},
+  {"s": "Leis sobre os animais e os danos"},
+  {"v": 28, "t": "Se um boi chifrar um homem ou uma mulher e causar a sua morte, o boi será apedrejado e a sua carne não será comida; mas o dono do boi não será culpado."},
+  {"v": 29, "t": "Mas, se o boi já costumava chifrar, e o seu dono, avisado, não o prendeu, e o boi matar um homem ou uma mulher, o boi será apedrejado, e também o seu dono será morto.", "np": 1},
+  {"v": 30, "t": "Se lhe impuserem um resgate, ele pagará pela sua vida tudo o que lhe for exigido."},
+  {"v": 31, "t": "Se o boi chifrar um menino ou uma menina, será aplicada a mesma norma."},
+  {"v": 32, "t": "Se o boi chifrar um escravo ou uma escrava, o dono pagará ao senhor deles trinta siclos de prata, e o boi será apedrejado."},
+  {"v": 33, "t": "Se alguém abrir uma cisterna, ou cavar uma, e não a cobrir, e nela cair um boi ou um jumento,", "np": 1},
+  {"v": 34, "t": "o dono da cisterna pagará o valor do animal ao seu dono, e o animal morto será dele."},
+  {"v": 35, "t": "Se o boi de alguém ferir o boi de outro e causar a sua morte, venderão o boi vivo e repartirão o preço; e repartirão também o boi morto.", "np": 1},
+  {"v": 36, "t": "Mas, se se sabia que o boi já costumava chifrar, e o dono não o prendeu, ele pagará boi por boi, e o boi morto será dele.", "np": 1},
+  {"v": 37, "t": "Se alguém roubar um boi ou uma ovelha, e o abater ou vender, restituirá cinco bois pelo boi e quatro ovelhas pela ovelha."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 6, "texto": "Diante de Deus: talvez no santuário, ou diante dos juízes, que julgavam em nome de Deus.", "origem": "projeto antigo"},
+  {"id": "n02", "v": 13, "texto": "Mais tarde, as cidades de refúgio, onde quem matou sem querer ficava a salvo da vingança.", "origem": "projeto antigo, revista: encurtada"},
+  {"id": "n03", "v": 14, "texto": "O altar dava asilo a quem se refugiava nele, mas não ao assassino.", "origem": "projeto antigo, revista: encurtada"},
+  {"id": "n04", "v": 25, "texto": "A lei de talião limitava a vingança à medida do dano; na prática, era cumprida com indenizações.", "origem": "projeto antigo, revista: encurtada"}
+ ],
+ "comentarios": {},
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "filho-sair",
+    "ref": "Êx 21,22",
+    "titulo": "«E o filho dela sair do ventre» ou «e ela abortar»?",
+    "contexto": "O hebraico diz, ao pé da letra, «e saírem os filhos dela»: não diz se a criança nasce viva ou morta; o «outro dano» do v. 23 pode ser da mãe ou da criança. A Vulgata e a Nova Vulgata dizem «abortivum fecerit» («abortar»), e a tradução de partida também; a Bíblia grega distingue a criança «ainda não formada» da «já formada», e é essa leitura que Agostinho e outros Padres comentam.",
+    "opcoes": [
+     {"id": "a", "texto": "«e o filho dela sair do ventre, sem que haja outro dano»", "nota": "Segue o hebraico e deixa aberto o que ele deixa aberto (parto antes do tempo ou aborto).", "recomendada": true},
+     {"id": "b", "texto": "«e ela abortar, sem que haja outro dano»", "nota": "Como a Vulgata e a tradução de partida; fecha o sentido no aborto."}
+    ]
+   }
+  ]
+ }
+}

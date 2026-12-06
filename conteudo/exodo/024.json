@@ -1,0 +1,38 @@
+{
+ "livro": "exodo",
+ "cap": 24,
+ "estado": "em preparo",
+ "atualizado": "2026-12-06",
+ "trechos": [
+  {"id": "1", "titulo": "A aliança selada com sangue", "de": 1},
+  {"id": "2", "titulo": "A refeição diante de Deus", "de": 9},
+  {"id": "3", "titulo": "Moisés sobe à montanha", "de": 12}
+ ],
+ "texto": [
+  {"s": "A aliança selada com sangue"},
+  {"v": 1, "t": "E disse a Moisés: Sobe até o Senhor, tu e Aarão, Nadab e Abiú e setenta dos anciãos de Israel, e prostrai-vos de longe."},
+  {"v": 2, "t": "Só Moisés se aproximará do Senhor; os outros não se aproximarão, e o povo não subirá com ele."},
+  {"v": 3, "t": "Moisés veio e contou ao povo todas as palavras do Senhor e todas as normas; e todo o povo respondeu a uma só voz: Faremos tudo o que o Senhor disse.", "np": 1},
+  {"v": 4, "t": "Moisés escreveu todas as palavras do Senhor. Levantou-se de manhã cedo, construiu um altar ao pé da montanha e ergueu doze estelas, pelas doze tribos de Israel."},
+  {"v": 5, "t": "Depois mandou alguns jovens dos filhos de Israel oferecer holocaustos e imolar novilhos ao Senhor como sacrifícios de comunhão."},
+  {"v": 6, "t": "Moisés tomou metade do sangue e o pôs em bacias, e com a outra metade aspergiu o altar."},
+  {"v": 7, "t": "Tomou o livro da aliança e o leu diante do povo, que respondeu: Faremos tudo o que o Senhor disse e obedeceremos."},
+  {"v": 8, "t": "Então Moisés tomou o sangue, aspergiu com ele o povo e disse: Este é o sangue da aliança que o Senhor fez convosco, segundo todas estas palavras."},
+  {"s": "A refeição diante de Deus"},
+  {"v": 9, "t": "Moisés subiu com Aarão, Nadab, Abiú e setenta dos anciãos de Israel."},
+  {"v": 10, "t": "Eles viram o Deus de Israel; debaixo dos seus pés havia como um pavimento de safira, límpido como o próprio céu."},
+  {"v": 11, "t": "Ele não estendeu a mão contra esses escolhidos dos filhos de Israel: eles viram a Deus, comeram e beberam."},
+  {"s": "Moisés sobe à montanha"},
+  {"v": 12, "t": "O Senhor disse a Moisés: Sobe até mim, na montanha, e fica lá; eu te darei as tábuas de pedra, a lei e o mandamento que escrevi para os instruir."},
+  {"v": 13, "t": "Moisés se levantou com Josué, o seu auxiliar, e Moisés subiu à montanha de Deus."},
+  {"v": 14, "t": "Aos anciãos tinha dito: Esperai-nos aqui, até voltarmos a vós. Aarão e Hur estão convosco; quem tiver alguma questão, dirija-se a eles."},
+  {"v": 15, "t": "Moisés subiu à montanha, e a nuvem cobriu a montanha.", "np": 1},
+  {"v": 16, "t": "A glória do Senhor pousou sobre o monte Sinai, e a nuvem o cobriu durante seis dias; no sétimo dia, o Senhor chamou Moisés do meio da nuvem."},
+  {"v": 17, "t": "A glória do Senhor aparecia aos olhos dos filhos de Israel como um fogo devorador no cume da montanha."},
+  {"v": 18, "t": "Moisés entrou no meio da nuvem e subiu à montanha; e ficou na montanha quarenta dias e quarenta noites."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 8, "texto": "O sangue aspergido sobre o altar, que representa Deus, e sobre o povo une os dois na aliança. Jesus retoma estas palavras na Última Ceia: «Este é o meu sangue, o sangue da aliança» (Marcos 14,24).", "origem": "projeto antigo, revista: encurtada"}
+ ],
+ "comentarios": {}
+}
