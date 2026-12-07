@@ -1,0 +1,44 @@
+{
+ "livro": "exodo",
+ "cap": 33,
+ "estado": "em preparo",
+ "atualizado": "2026-12-06",
+ "trechos": [
+  {"id": "1", "titulo": "O Senhor não subirá com o povo", "de": 1},
+  {"id": "2", "titulo": "A tenda do encontro", "de": 7},
+  {"id": "3", "titulo": "Moisés pede para ver a glória de Deus", "de": 12}
+ ],
+ "texto": [
+  {"s": "O Senhor não subirá com o povo"},
+  {"v": 1, "t": "O Senhor disse a Moisés: Vai, sobe daqui, tu e o povo que tiraste da terra do Egito, para a terra que jurei a Abraão, a Isaac e a Jacó, dizendo: Eu a darei à tua descendência."},
+  {"v": 2, "t": "Enviarei um anjo à tua frente e expulsarei os cananeus, os amorreus, os hititas, os ferezeus, os heveus e os jebuseus,"},
+  {"v": 3, "t": "para que entres na terra que mana leite e mel. Mas eu não subirei no meio de ti, porque és um povo de cabeça dura, para que eu não te consuma no caminho."},
+  {"v": 4, "t": "Ao ouvir estas palavras duras, o povo ficou de luto, e ninguém pôs os seus enfeites.", "np": 1},
+  {"v": 5, "t": "O Senhor disse a Moisés: Dize aos filhos de Israel: Vós sois um povo de cabeça dura; se eu subisse um só instante no meio de ti, eu te consumiria. Agora, pois, tira os teus enfeites, e eu verei o que farei contigo.", "np": 1},
+  {"v": 6, "t": "E os filhos de Israel se despojaram dos seus enfeites desde o monte Horeb."},
+  {"s": "A tenda do encontro"},
+  {"v": 7, "t": "Moisés tomava a tenda e a armava fora do acampamento, longe dele, e a chamava tenda do encontro. Todo aquele que queria consultar o Senhor saía para a tenda do encontro, fora do acampamento."},
+  {"v": 8, "t": "Quando Moisés saía para a tenda, todo o povo se levantava; cada um ficava de pé à entrada da sua tenda e seguia Moisés com o olhar até que ele entrasse na tenda."},
+  {"v": 9, "t": "Quando Moisés entrava na tenda, a coluna de nuvem descia e parava à entrada da tenda, e o Senhor falava com Moisés."},
+  {"v": 10, "t": "Todo o povo via a coluna de nuvem parada à entrada da tenda; todos se levantavam e se prostravam, cada um à entrada da sua tenda."},
+  {"v": 11, "t": "O Senhor falava com Moisés face a face, como um homem fala com o seu amigo. Depois Moisés voltava ao acampamento; mas o seu auxiliar, o jovem Josué, filho de Num, não se afastava da tenda."},
+  {"s": "Moisés pede para ver a glória de Deus"},
+  {"v": 12, "t": "Moisés disse ao Senhor: Tu me dizes: Faze subir este povo; mas não me revelaste quem vais enviar comigo. E, no entanto, disseste: Eu te conheço pelo nome, e achaste graça aos meus olhos."},
+  {"v": 13, "t": "Agora, pois, se achei graça aos teus olhos, mostra-me os teus caminhos, para que eu te conheça e continue a achar graça aos teus olhos; e considera que esta nação é o teu povo."},
+  {"v": 14, "t": "O Senhor respondeu: A minha presença irá contigo, e eu te darei descanso."},
+  {"v": 15, "t": "Moisés disse: Se a tua presença não for conosco, não nos faças subir daqui."},
+  {"v": 16, "t": "Como se saberá que eu e o teu povo achamos graça aos teus olhos, senão caminhando tu conosco, para que sejamos distinguidos, eu e o teu povo, entre todos os povos que há sobre a terra?"},
+  {"v": 17, "t": "O Senhor disse a Moisés: Também farei isso que pediste, porque achaste graça aos meus olhos, e eu te conheço pelo nome.", "np": 1},
+  {"v": 18, "t": "Moisés disse: Mostra-me a tua glória."},
+  {"v": 19, "t": "O Senhor respondeu: Farei passar diante de ti toda a minha bondade e proclamarei diante de ti o nome do Senhor; usarei de clemência com quem eu quiser usar de clemência, e terei compaixão de quem eu quiser ter compaixão."},
+  {"v": 20, "t": "E acrescentou: Não poderás ver o meu rosto, porque o homem não pode ver-me e continuar vivo."},
+  {"v": 21, "t": "E o Senhor disse ainda: Eis aqui um lugar junto de mim: ficarás sobre a rocha;"},
+  {"v": 22, "t": "e, quando a minha glória passar, eu te porei numa fenda da rocha e te cobrirei com a minha mão até que eu tenha passado;"},
+  {"v": 23, "t": "depois retirarei a minha mão, e me verás pelas costas; mas o meu rosto não se pode ver."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 7, "texto": "Esta tenda, armada fora do acampamento, não é a Morada descrita nos capítulos 25–31, que ainda não tinha sido construída.", "origem": "projeto antigo, revista (Êx 31–35)"},
+  {"id": "n02", "v": 11, "texto": "Face a face: expressão de intimidade; não quer dizer que Moisés visse o rosto de Deus (33,20).", "origem": "projeto antigo, revista (Êx 31–35)"}
+ ],
+ "comentarios": {}
+}
