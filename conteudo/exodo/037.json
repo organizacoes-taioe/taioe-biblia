@@ -4,160 +4,60 @@
  "estado": "em preparo",
  "atualizado": "2026-12-07",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "A arca e o propiciatório",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "A mesa",
-   "de": 10
-  },
-  {
-   "id": "3",
-   "titulo": "O candelabro",
-   "de": 17
-  },
-  {
-   "id": "4",
-   "titulo": "O altar do incenso",
-   "de": 25
-  }
+  {"id": "1", "titulo": "A arca e o propiciatório", "de": 1},
+  {"id": "2", "titulo": "A mesa", "de": 10},
+  {"id": "3", "titulo": "O candelabro", "de": 17},
+  {"id": "4", "titulo": "O altar do incenso", "de": 25}
  ],
  "texto": [
-  {
-   "s": "A arca e o propiciatório"
-  },
-  {
-   "v": 1,
-   "t": "Beseleel fez a arca de madeira de acácia, de dois côvados e meio de comprimento, um côvado e meio de largura e um côvado e meio de altura."
-  },
-  {
-   "v": 2,
-   "t": "Revestiu-a de ouro puro, por dentro e por fora, e fez ao redor dela uma moldura de ouro."
-  },
-  {
-   "v": 3,
-   "t": "e fundiu para ela quatro argolas de ouro, para os seus quatro pés: duas argolas de um lado e duas do outro."
-  },
-  {
-   "v": 4,
-   "t": "Fez também varais de madeira de acácia, que revestiu de ouro,"
-  },
-  {
-   "v": 5,
-   "t": "e os passou pelas argolas dos lados da arca, para transportá-la."
-  },
-  {
-   "v": 6,
-   "t": "Fez o propiciatório de ouro puro, de dois côvados e meio de comprimento e um côvado e meio de largura.",
-   "np": 1
-  },
-  {
-   "v": 7,
-   "t": "Fez também dois querubins de ouro batido, nas duas extremidades do propiciatório:"
-  },
-  {
-   "v": 8,
-   "t": "um querubim numa extremidade e o outro na outra; fez os querubins formando uma só peça com o propiciatório, nas suas duas extremidades."
-  },
-  {
-   "v": 9,
-   "t": "Os querubins tinham as asas estendidas para o alto e cobriam com elas o propiciatório; estavam voltados um para o outro, com o rosto voltado para o propiciatório."
-  },
-  {
-   "s": "A mesa"
-  },
-  {
-   "v": 10,
-   "t": "Fez a mesa de madeira de acácia, de dois côvados de comprimento, um côvado de largura e um côvado e meio de altura;"
-  },
-  {
-   "v": 11,
-   "t": "revestiu-a de ouro puro e fez ao redor dela uma moldura de ouro."
-  },
-  {
-   "v": 12,
-   "t": "Fez também ao redor dela um friso de quatro dedos de largura e, sobre o friso, uma moldura de ouro.",
-   "np": 1
-  },
-  {
-   "v": 13,
-   "t": "Fundiu para ela quatro argolas de ouro e as pôs nos quatro cantos, junto aos seus quatro pés."
-  },
-  {
-   "v": 14,
-   "t": "As argolas ficavam junto ao friso, para por elas passarem os varais que serviam para transportar a mesa."
-  },
-  {
-   "v": 15,
-   "t": "Fez os varais de madeira de acácia e os revestiu de ouro;"
-  },
-  {
-   "v": 16,
-   "t": "e fez de ouro puro os utensílios da mesa: os pratos, as taças, as bacias e as jarras para as libações."
-  },
-  {
-   "s": "O candelabro"
-  },
-  {
-   "v": 17,
-   "t": "Fez o candelabro de ouro puro, trabalhado a martelo, a base e a haste; os seus cálices, os seus botões e as suas flores formavam uma só peça com ele."
-  },
-  {
-   "v": 18,
-   "t": "Seis braços saíam dos seus lados: três braços de um lado e três do outro."
-  },
-  {
-   "v": 19,
-   "t": "Num braço havia três cálices em forma de flor de amendoeira, com botão e flor; e no outro braço, três cálices em forma de flor de amendoeira, com botão e flor; assim eram os seis braços que saíam do candelabro."
-  },
-  {
-   "v": 20,
-   "t": "Na própria haste havia quatro cálices em forma de flor de amendoeira, com os seus botões e as suas flores:"
-  },
-  {
-   "v": 21,
-   "t": "um botão debaixo de cada par de braços, nos três pares de braços que saíam da haste."
-  },
-  {
-   "v": 22,
-   "t": "Os botões e os braços formavam uma só peça com o candelabro: tudo de ouro puro, trabalhado a martelo."
-  },
-  {
-   "v": 23,
-   "t": "Fez também as suas sete lâmpadas, as suas tesouras de pavio e os seus pratinhos, de ouro puro."
-  },
-  {
-   "v": 24,
-   "t": "Fez o candelabro, com todos os seus utensílios, de um talento de ouro puro."
-  },
-  {
-   "s": "O altar do incenso"
-  },
-  {
-   "v": 25,
-   "t": "Fez o altar do incenso de madeira de acácia, de um côvado de comprimento e um côvado de largura: era quadrado; e tinha dois côvados de altura; os seus chifres formavam uma só peça com ele."
-  },
-  {
-   "v": 26,
-   "t": "Revestiu-o de ouro puro, a parte de cima, os lados ao redor e os chifres;"
-  },
-  {
-   "v": 27,
-   "t": "fez ao redor dele uma moldura de ouro e duas argolas de ouro debaixo da moldura, dos dois lados, para nelas passarem os varais com que seria transportado."
-  },
-  {
-   "v": 28,
-   "t": "Fez os varais de madeira de acácia e os revestiu de ouro."
-  },
-  {
-   "v": 29,
-   "t": "Preparou também o óleo da unção sagrada e o incenso puro e aromático, segundo a arte do perfumista.",
-   "np": 1
-  }
+  {"s": "A arca e o propiciatório"},
+  {"v": 1, "t": "Beseleel fez a arca de madeira de acácia, de dois côvados e meio de comprimento, um côvado e meio de largura e um côvado e meio de altura."},
+  {"v": 2, "t": "Revestiu-a de ouro puro, por dentro e por fora, e fez ao redor dela uma moldura de ouro."},
+  {"v": 3, "t": "e fundiu para ela quatro argolas de ouro, para os seus quatro pés: duas argolas de um lado e duas do outro."},
+  {"v": 4, "t": "Fez também varais de madeira de acácia, que revestiu de ouro,"},
+  {"v": 5, "t": "e os passou pelas argolas dos lados da arca, para transportá-la."},
+  {"v": 6, "t": "Fez o propiciatório de ouro puro, de dois côvados e meio de comprimento e um côvado e meio de largura.", "np": 1},
+  {"v": 7, "t": "Fez também dois querubins de ouro batido, nas duas extremidades do propiciatório:"},
+  {"v": 8, "t": "um querubim numa extremidade e o outro na outra; fez os querubins formando uma só peça com o propiciatório, nas suas duas extremidades."},
+  {"v": 9, "t": "Os querubins tinham as asas estendidas para o alto e cobriam com elas o propiciatório; estavam voltados um para o outro, com o rosto voltado para o propiciatório."},
+  {"s": "A mesa"},
+  {"v": 10, "t": "Fez a mesa de madeira de acácia, de dois côvados de comprimento, um côvado de largura e um côvado e meio de altura;"},
+  {"v": 11, "t": "revestiu-a de ouro puro e fez ao redor dela uma moldura de ouro."},
+  {"v": 12, "t": "Fez também ao redor dela um friso de quatro dedos de largura e, sobre o friso, uma moldura de ouro.", "np": 1},
+  {"v": 13, "t": "Fundiu para ela quatro argolas de ouro e as pôs nos quatro cantos, junto aos seus quatro pés."},
+  {"v": 14, "t": "As argolas ficavam junto ao friso, para por elas passarem os varais que serviam para transportar a mesa."},
+  {"v": 15, "t": "Fez os varais de madeira de acácia e os revestiu de ouro;"},
+  {"v": 16, "t": "e fez de ouro puro os utensílios da mesa: os pratos, as taças, as bacias e as jarras para as libações."},
+  {"s": "O candelabro"},
+  {"v": 17, "t": "Fez o candelabro de ouro puro, trabalhado a martelo, a base e a haste; os seus cálices, os seus botões e as suas flores formavam uma só peça com ele."},
+  {"v": 18, "t": "Seis braços saíam dos seus lados: três braços de um lado e três do outro."},
+  {"v": 19, "t": "Num braço havia três cálices em forma de flor de amendoeira, com botão e flor; e no outro braço, três cálices em forma de flor de amendoeira, com botão e flor; assim eram os seis braços que saíam do candelabro."},
+  {"v": 20, "t": "Na própria haste havia quatro cálices em forma de flor de amendoeira, com os seus botões e as suas flores:"},
+  {"v": 21, "t": "um botão debaixo de cada par de braços, nos três pares de braços que saíam da haste."},
+  {"v": 22, "t": "Os botões e os braços formavam uma só peça com o candelabro: tudo de ouro puro, trabalhado a martelo."},
+  {"v": 23, "t": "Fez também as suas sete lâmpadas, as suas tesouras de pavio e os seus pratinhos, de ouro puro."},
+  {"v": 24, "t": "Fez o candelabro, com todos os seus utensílios, de um talento de ouro puro."},
+  {"s": "O altar do incenso"},
+  {"v": 25, "t": "Fez o altar do incenso de madeira de acácia, de um côvado de comprimento e um côvado de largura: era quadrado; e tinha dois côvados de altura; os seus chifres formavam uma só peça com ele."},
+  {"v": 26, "t": "Revestiu-o de ouro puro, a parte de cima, os lados ao redor e os chifres;"},
+  {"v": 27, "t": "fez ao redor dele uma moldura de ouro e duas argolas de ouro debaixo da moldura, dos dois lados, para nelas passarem os varais com que seria transportado."},
+  {"v": 28, "t": "Fez os varais de madeira de acácia e os revestiu de ouro."},
+  {"v": 29, "t": "Preparou também o óleo da unção sagrada e o incenso puro e aromático, segundo a arte do perfumista.", "np": 1}
  ],
  "notas": [],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "arca",
+     "titulo": "Beseleel faz a arca: a contemplação aprendida e a figura de Maria",
+     "versiculos": [1, 9],
+     "itens": [
+      {"id": "ricardo-benj-major-4-22-beseleel-fez-a-arca", "autor": "Ricardo de São Vítor", "sobre": "cônego regular de São Vítor (Paris) (m. 1173)", "obra": "Benjamin maior (De gratia contemplationis, Benjamin major)", "passagem": "Benjamin maior IV, 22 (PL 196, 164D–166B)", "texto": "«Que todos estes gêneros de contemplação podem ser vistos no êxtase, temo-lo no exemplo místico de Moisés. Que podem também ser alcançados sem nenhum arrebatamento da mente, temo-lo na obra figurada de Beseleel. Pois, para poder ver a arca e os dois querubins por revelação divina, Moisés subiu ao monte e entrou na nuvem; mas, para fazer e contemplar aquela obra misteriosa, não se lê que Beseleel tenha procurado o monte ou entrado na nuvem. […] Que é, com efeito, fabricar a arca, revesti-la de ouro, cingi-la com uma coroa, cobri-la com o propiciatório e juntar-lhe os querubins, senão ir adquirindo, passo a passo, a arte desses gêneros de contemplação, aprendendo-os um após outro com muito estudo e trabalho, pondo-os em prática, concluindo por fim a obra e chegando, afinal, à perfeição em tudo? E, para não falar da arca, que direi dos próprios querubins? Lê-se, porventura, que alguém, para os modelar ou para os ver modelados, tenha subido ao monte ou entrado na nuvem?»", "link": "https://mlat.uzh.ch/browser/cps_2.RiSVi.BenMaj", "original": "Quod autem haec omnia contemplationum genera possint per extasin cerni, mystico Moysi exemplo tenemus. Quod vero sine ullo mentis excessu possint in contemplationem adduci, ex typico illo Beseleel opere habemus. Ut enim Moyses arcam et utrumque cherubin ex divina revelatione videre potuisset, montem ascendit, nebulam subintravit. Ut autem Beseleel mysticum illud opus operaretur et intueretur, nec montem, nec nebulam quaesisse vel subiisse legitur. [...] Quid enim, quaeso, est arcam fabricare, auro vestire, coronaque cingere, propitiatorio tegere, cherubin adjungere, nisi gradatim quidem in dicta contemplationum genera artem comparare, et multo studio atque labore alia post alia addiscere et in usum adducere, et tandem aliquando opus consummare, et ad ultimum in omnibus perfectum esse? Sed ut de arca taceam, quid vel de ipsis cherubin dicam? Nunquid ut eos formaret, vel formatos videret legitur vel montem ascendisse, vel nubem intrasse?"},
+      {"id": "pseudo-maximo-serm-104-a-arca-e-santa-maria", "autor": "Autor antigo (pseudo-Máximo de Turim)", "sobre": "sermão latino (séc. V?) transmitido entre os de São Máximo de Turim; a autoria é discutida", "obra": "Sermões (Sermones), sermão 104", "passagem": "Sermão 104 (sobre a dança de Davi diante da arca) (PL 57, 738D–740A)", "texto": "«Dançou, pois, o profeta Davi diante da arca. E que diremos ser a arca, senão a santa Maria? Pois a arca levava dentro de si as tábuas do Testamento, e Maria levava o herdeiro do próprio Testamento. Aquela guardava em si a Lei; esta, o Evangelho. Aquela tinha a voz de Deus; esta, o Verbo verdadeiro. E a arca resplandecia, por dentro e por fora, com o brilho do ouro; também a santa Maria fulgia, por dentro e por fora, com o esplendor da virgindade. Aquela se adornava com ouro da terra; esta, com o do céu.»", "link": "https://mlat.uzh.ch/browser/cps_2.MaxTau.Sermon10", "original": "Ergo saltavit propheta David ante arcam. Arcam autem quid nisi S. Mariam dixerimus? Siquidem arca intrinsecus portabat testamenti tabulas, Maria autem ipsius testamenti gestabat haeredem. Illa intra semet legem, haec Evangelium retinebat. Illa Dei vocem habebat; haec Verbum verum; tamen arca intus forisque auri nitore radiabat; sed et S. Maria intus forisque virginitatis splendore fulgebat. Illa terreno ornabatur auro, ista coelesti."}
+     ]
+    }
+   ]
+  }
+ }
 }
