@@ -4,192 +4,82 @@
  "estado": "em preparo",
  "atualizado": "2026-12-07",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "O povo traz mais do que o necessário",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "A construção da Morada",
-   "de": 8
-  }
+  {"id": "1", "titulo": "O povo traz mais do que o necessário", "de": 1},
+  {"id": "2", "titulo": "A construção da Morada", "de": 8}
  ],
  "texto": [
-  {
-   "s": "O povo traz mais do que o necessário"
-  },
-  {
-   "v": 1,
-   "t": "Beseleel, Ooliab e todos os artesãos hábeis, a quem o Senhor tinha dado sabedoria e inteligência para saberem executar os trabalhos necessários ao serviço do santuário, fizeram tudo conforme o Senhor tinha ordenado."
-  },
-  {
-   "v": 2,
-   "t": "Moisés chamou Beseleel, Ooliab e todos os artesãos hábeis, em cujo coração o Senhor tinha posto sabedoria, todos aqueles a quem o coração movia a se aproximarem da obra para executá-la,",
-   "np": 1
-  },
-  {
-   "v": 3,
-   "t": "e eles receberam de Moisés todas as ofertas que os filhos de Israel tinham trazido para a obra do serviço do santuário. Mas o povo continuava a trazer-lhe ofertas voluntárias todas as manhãs."
-  },
-  {
-   "v": 4,
-   "t": "Então todos os artesãos que faziam toda a obra do santuário vieram, cada um deixando o trabalho que estava fazendo,"
-  },
-  {
-   "v": 5,
-   "t": "e disseram a Moisés: O povo traz mais do que é necessário para a obra que o Senhor mandou fazer."
-  },
-  {
-   "v": 6,
-   "t": "Moisés deu uma ordem, e fizeram correr este aviso no acampamento: Que nenhum homem e nenhuma mulher faça mais trabalho para a oferta do santuário! E o povo deixou de trazer ofertas,"
-  },
-  {
-   "v": 7,
-   "t": "porque o que tinham trazido bastava, e até sobrava, para toda a obra."
-  },
-  {
-   "s": "A construção da Morada"
-  },
-  {
-   "v": 8,
-   "t": "Todos os artesãos hábeis que trabalhavam na obra fizeram a Morada com dez cortinas de linho fino retorcido, de púrpura violeta, de púrpura escarlate e de carmesim; Beseleel as fez com querubins, obra de artista."
-  },
-  {
-   "v": 9,
-   "t": "Cada cortina tinha vinte e oito côvados de comprimento e quatro côvados de largura; todas as cortinas tinham a mesma medida."
-  },
-  {
-   "v": 10,
-   "t": "Uniu cinco cortinas uma à outra, e as outras cinco também uniu uma à outra."
-  },
-  {
-   "v": 11,
-   "t": "Fez laços de púrpura violeta na borda da última cortina do primeiro conjunto, e fez o mesmo na borda da última cortina do segundo conjunto."
-  },
-  {
-   "v": 12,
-   "t": "Fez cinquenta laços numa cortina e cinquenta laços na borda da cortina do segundo conjunto, de modo que os laços ficassem um diante do outro."
-  },
-  {
-   "v": 13,
-   "t": "Fez também cinquenta colchetes de ouro e com eles uniu as cortinas uma à outra, e a Morada formou um todo."
-  },
-  {
-   "v": 14,
-   "t": "Fez também cortinas de pelo de cabra, para servirem de tenda sobre a Morada; fez onze cortinas."
-  },
-  {
-   "v": 15,
-   "t": "Cada cortina tinha trinta côvados de comprimento e quatro côvados de largura; as onze cortinas tinham a mesma medida."
-  },
-  {
-   "v": 16,
-   "t": "Uniu cinco cortinas de um lado e seis do outro."
-  },
-  {
-   "v": 17,
-   "t": "Fez cinquenta laços na borda da última cortina do primeiro conjunto e cinquenta laços na borda da cortina do segundo conjunto;",
-   "np": 1
-  },
-  {
-   "v": 18,
-   "t": "e fez cinquenta colchetes de bronze para unir a tenda, de modo que formasse um todo."
-  },
-  {
-   "v": 19,
-   "t": "Fez também para a tenda uma cobertura de peles de carneiro tingidas de vermelho e, por cima dela, outra cobertura de peles finas."
-  },
-  {
-   "v": 20,
-   "t": "Fez para a Morada tábuas de madeira de acácia, postas de pé,",
-   "np": 1
-  },
-  {
-   "v": 21,
-   "t": "cada uma de dez côvados de comprimento e um côvado e meio de largura."
-  },
-  {
-   "v": 22,
-   "t": "Cada tábua tinha dois encaixes, ligados um ao outro; assim fez todas as tábuas da Morada.",
-   "np": 1
-  },
-  {
-   "v": 23,
-   "t": "Fez as tábuas da Morada: vinte tábuas do lado sul, voltado para o meio-dia;"
-  },
-  {
-   "v": 24,
-   "t": "e fez quarenta bases de prata para as vinte tábuas, duas bases debaixo de cada tábua, para os seus dois encaixes."
-  },
-  {
-   "v": 25,
-   "t": "Para o outro lado da Morada, o lado norte, fez vinte tábuas,"
-  },
-  {
-   "v": 26,
-   "t": "com as suas quarenta bases de prata, duas bases debaixo de cada tábua."
-  },
-  {
-   "v": 27,
-   "t": "Para o fundo da Morada, do lado do ocidente, fez seis tábuas;"
-  },
-  {
-   "v": 28,
-   "t": "e fez ainda duas tábuas para os cantos do fundo da Morada."
-  },
-  {
-   "v": 29,
-   "t": "Elas eram duplas desde baixo até em cima, unidas por uma só argola; assim fez com as duas, nos dois cantos."
-  },
-  {
-   "v": 30,
-   "t": "Havia, pois, oito tábuas com as suas bases de prata, dezesseis bases, duas debaixo de cada tábua."
-  },
-  {
-   "v": 31,
-   "t": "Fez também travessões de madeira de acácia: cinco para as tábuas de um lado da Morada,",
-   "np": 1
-  },
-  {
-   "v": 32,
-   "t": "cinco travessões para as tábuas do outro lado da Morada, e cinco travessões para as tábuas do fundo da Morada, do lado do ocidente."
-  },
-  {
-   "v": 33,
-   "t": "Fez o travessão do meio, que passava pelo meio das tábuas, de uma extremidade à outra."
-  },
-  {
-   "v": 34,
-   "t": "Revestiu de ouro as tábuas e fez de ouro as argolas por onde passavam os travessões; e revestiu de ouro também os travessões."
-  },
-  {
-   "v": 35,
-   "t": "Fez também o véu de púrpura violeta, de púrpura escarlate, de carmesim e de linho fino retorcido; fez com querubins, obra de artista.",
-   "np": 1
-  },
-  {
-   "v": 36,
-   "t": "Fez para ele quatro colunas de acácia, que revestiu de ouro, com ganchos de ouro, e fundiu para elas quatro bases de prata."
-  },
-  {
-   "v": 37,
-   "t": "Fez também para a entrada da tenda um véu de púrpura violeta, de púrpura escarlate, de carmesim e de linho fino retorcido, obra de bordador,",
-   "np": 1
-  },
-  {
-   "v": 38,
-   "t": "com as suas cinco colunas e os seus ganchos; revestiu de ouro os seus capitéis e as suas vergas, e as suas cinco bases eram de bronze."
-  }
+  {"s": "O povo traz mais do que o necessário"},
+  {"v": 1, "t": "Beseleel, Ooliab e todos os artesãos hábeis, a quem o Senhor tinha dado sabedoria e inteligência para saberem executar os trabalhos necessários ao serviço do santuário, fizeram tudo conforme o Senhor tinha ordenado."},
+  {"v": 2, "t": "Moisés chamou Beseleel, Ooliab e todos os artesãos hábeis, em cujo coração o Senhor tinha posto sabedoria, todos aqueles a quem o coração movia a se aproximarem da obra para executá-la,", "np": 1},
+  {"v": 3, "t": "e eles receberam de Moisés todas as ofertas que os filhos de Israel tinham trazido para a obra do serviço do santuário. Mas o povo continuava a trazer-lhe ofertas voluntárias todas as manhãs."},
+  {"v": 4, "t": "Então todos os artesãos que faziam toda a obra do santuário vieram, cada um deixando o trabalho que estava fazendo,"},
+  {"v": 5, "t": "e disseram a Moisés: O povo traz mais do que é necessário para a obra que o Senhor mandou fazer."},
+  {"v": 6, "t": "Moisés deu uma ordem, e fizeram correr este aviso no acampamento: Que nenhum homem e nenhuma mulher faça mais trabalho para a oferta do santuário! E o povo deixou de trazer ofertas,"},
+  {"v": 7, "t": "porque o que tinham trazido bastava, e até sobrava, para toda a obra."},
+  {"s": "A construção da Morada"},
+  {"v": 8, "t": "Todos os artesãos hábeis que trabalhavam na obra fizeram a Morada com dez cortinas de linho fino retorcido, de púrpura violeta, de púrpura escarlate e de carmesim; Beseleel as fez com querubins, obra de artista."},
+  {"v": 9, "t": "Cada cortina tinha vinte e oito côvados de comprimento e quatro côvados de largura; todas as cortinas tinham a mesma medida."},
+  {"v": 10, "t": "Uniu cinco cortinas uma à outra, e as outras cinco também uniu uma à outra."},
+  {"v": 11, "t": "Fez laços de púrpura violeta na borda da última cortina do primeiro conjunto, e fez o mesmo na borda da última cortina do segundo conjunto."},
+  {"v": 12, "t": "Fez cinquenta laços numa cortina e cinquenta laços na borda da cortina do segundo conjunto, de modo que os laços ficassem um diante do outro."},
+  {"v": 13, "t": "Fez também cinquenta colchetes de ouro e com eles uniu as cortinas uma à outra, e a Morada formou um todo."},
+  {"v": 14, "t": "Fez também cortinas de pelo de cabra, para servirem de tenda sobre a Morada; fez onze cortinas."},
+  {"v": 15, "t": "Cada cortina tinha trinta côvados de comprimento e quatro côvados de largura; as onze cortinas tinham a mesma medida."},
+  {"v": 16, "t": "Uniu cinco cortinas de um lado e seis do outro."},
+  {"v": 17, "t": "Fez cinquenta laços na borda da última cortina do primeiro conjunto e cinquenta laços na borda da cortina do segundo conjunto;", "np": 1},
+  {"v": 18, "t": "e fez cinquenta colchetes de bronze para unir a tenda, de modo que formasse um todo."},
+  {"v": 19, "t": "Fez também para a tenda uma cobertura de peles de carneiro tingidas de vermelho e, por cima dela, outra cobertura de peles finas."},
+  {"v": 20, "t": "Fez para a Morada tábuas de madeira de acácia, postas de pé,", "np": 1},
+  {"v": 21, "t": "cada uma de dez côvados de comprimento e um côvado e meio de largura."},
+  {"v": 22, "t": "Cada tábua tinha dois encaixes, ligados um ao outro; assim fez todas as tábuas da Morada.", "np": 1},
+  {"v": 23, "t": "Fez as tábuas da Morada: vinte tábuas do lado sul, voltado para o meio-dia;"},
+  {"v": 24, "t": "e fez quarenta bases de prata para as vinte tábuas, duas bases debaixo de cada tábua, para os seus dois encaixes."},
+  {"v": 25, "t": "Para o outro lado da Morada, o lado norte, fez vinte tábuas,"},
+  {"v": 26, "t": "com as suas quarenta bases de prata, duas bases debaixo de cada tábua."},
+  {"v": 27, "t": "Para o fundo da Morada, do lado do ocidente, fez seis tábuas;"},
+  {"v": 28, "t": "e fez ainda duas tábuas para os cantos do fundo da Morada."},
+  {"v": 29, "t": "Elas eram duplas desde baixo até em cima, unidas por uma só argola; assim fez com as duas, nos dois cantos."},
+  {"v": 30, "t": "Havia, pois, oito tábuas com as suas bases de prata, dezesseis bases, duas debaixo de cada tábua."},
+  {"v": 31, "t": "Fez também travessões de madeira de acácia: cinco para as tábuas de um lado da Morada,", "np": 1},
+  {"v": 32, "t": "cinco travessões para as tábuas do outro lado da Morada, e cinco travessões para as tábuas do fundo da Morada, do lado do ocidente."},
+  {"v": 33, "t": "Fez o travessão do meio, que passava pelo meio das tábuas, de uma extremidade à outra."},
+  {"v": 34, "t": "Revestiu de ouro as tábuas e fez de ouro as argolas por onde passavam os travessões; e revestiu de ouro também os travessões."},
+  {"v": 35, "t": "Fez também o véu de púrpura violeta, de púrpura escarlate, de carmesim e de linho fino retorcido; fez com querubins, obra de artista.", "np": 1},
+  {"v": 36, "t": "Fez para ele quatro colunas de acácia, que revestiu de ouro, com ganchos de ouro, e fundiu para elas quatro bases de prata."},
+  {"v": 37, "t": "Fez também para a entrada da tenda um véu de púrpura violeta, de púrpura escarlate, de carmesim e de linho fino retorcido, obra de bordador,", "np": 1},
+  {"v": 38, "t": "com as suas cinco colunas e os seus ganchos; revestiu de ouro os seus capitéis e as suas vergas, e as suas cinco bases eram de bronze."}
  ],
  "notas": [
-  {
-   "v": 8,
-   "apos": "Morada",
-   "texto": "Os capítulos 36 a 39 repetem, quase palavra por palavra, as ordens dos capítulos 25 a 31: agora tudo é feito como o Senhor tinha mandado.",
-   "id": "n01",
-   "origem": "projeto antigo, revista (Êx 36–40)"
-  }
+  {"v": 8, "apos": "Morada", "texto": "Os capítulos 36 a 39 repetem, quase palavra por palavra, as ordens dos capítulos 25 a 31: agora tudo é feito como o Senhor tinha mandado.", "id": "n01", "origem": "projeto antigo, revista (Êx 36–40)"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "ofertas",
+     "titulo": "«O povo traz mais do que é preciso»: dar de livre vontade, com sabedoria",
+     "versiculos": [1, 7],
+     "itens": [
+      {"id": "agostinho-quaest-hept-2-170-171-de-boa-vontade-e-com-modestia", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Questões sobre o Heptateuco (Quaestiones in Heptateuchum)", "passagem": "Questões sobre o Heptateuco II, qq. 170–171 (PL 34, 654–655)", "texto": "«“E todos os que de livre vontade quisessem ir à obra, para a concluírem, e receberam de Moisés todas as ofertas separadas.” Moisés só levou ao conhecimento do povo quais obras o Senhor tinha mandado fazer: a Morada com tudo o que havia nela e as vestes sacerdotais. Mencionou também alguns, dos quais disse que Deus lhes deu o Espírito para poderem executá-las; e, no entanto, entende-se que muitos outros foram de livre vontade a essas mesmas obras, sem que ninguém lhes tivesse mandado e sem que os nomes deles fossem citados pelo Senhor a Moisés. Não foram, portanto, só os nomeados que receberam de Deus esse encargo, mas talvez eles de modo mais especial e mais excelente. E o que se deve louvar em tudo isso é o ânimo que não foi arrastado à obra como um servo, mas se entregou com liberdade e de livre vontade. Note-se que os que são chamados sábios, executores das obras do santuário, eram tais também nos costumes. Recebiam tudo o que o povo oferecia, julgando-o necessário para se completarem todas aquelas obras; mas viram que se oferecia mais do que era preciso e o disseram a Moisés, e este, por um arauto, proibiu o povo de oferecer mais. Ora, se quisessem, poderiam ter tirado muita coisa para si; mas a modéstia os impediu, ou o temor religioso os deteve.»", "link": "https://mlat.uzh.ch/browser/cps_2.AugHip.QuInHe", "original": "Et omnes qui sponte vellent ire ad opera, ut consummarent ea, et acceperunt a Moyse omnes demptiones. In notitiam tantum Moyses pertulit quae Dominus opera fieri praeceperit, tabernaculum scilicet cum omnibus quae in eo essent, et vestes sacerdotales. Commemoravit autem quosdam, quibus dixit Spiritum divinitus datum, quo illa efficere possent: et tamen multi intelliguntur sponte ad eadem opera venisse quibus neque imperatum est, nec eorum nomina commemorata sunt a Domino dicta Moysi. Non ergo illi soli hoc munus divinitus habuerunt, qui nominatim commemorantur, sed fortasse praecipue atque excellentius. Laudandus est autem in his omnibus non attractus ad opus serviliter animus, sed liberaliter et sponte devotus. Notandum quod illi qui sapientes appellantur, effectores operum sancti, etiam moribus tales erant, ut cum ipsi susciperent omnia quae populus offerebat, existimans necessaria ex quibus illa omnia complerentur, viderunt plus offerri quam erat necesse, et dixerunt Moysi; atque ille per praeconem ultra populum offerre prohibuit. Poterant autem, si vellent, multa auferre, sed modestia prohibuit, vel religio terruit."},
+      {"id": "origenes-hom-ex-13-8-nao-basta-oferecer-so", "autor": "Orígenes", "sobre": "mestre de Alexandria (c. 185–c. 254), escritor eclesiástico, não canonizado; texto da tradução latina de Rufino", "obra": "Homilias sobre o Êxodo (In Exodum homiliae), na versão de Rufino", "passagem": "Hom. 13, 8 (sobre Êx 36,2 e as mulheres sábias) (GCS 29 (Baehrens, 1920), p. 279, ll. 5–21)", "texto": "«E depois que o povo ofereceu, “Moisés chamou”, diz a Escritura, “todo homem sábio” para fabricar e construir, a fim de que se compusessem e se fabricassem, uma a uma, as coisas que estavam escritas. “Chamou também”, diz, “as mulheres sábias”, para que fizessem o que convinha à Morada do Senhor. Vês, portanto, que todas as coisas que se fazem são feitas por sábios, e que tanto as mulheres como os homens são chamados sábios. Pois “todas as obras do Senhor” se fazem “na sabedoria”. Vem, pois, cada um, “sábio de entendimento”, e faz as obras do Senhor. Não nos basta oferecer apenas: é preciso também operar com sabedoria o que há em nós e saber misturar o ouro com o linho fino, dobrar o carmesim ou combiná-lo com a púrpura. De que te serve, com efeito, ter essas coisas e não saber usá-las, nem reconhecer como cada uma deve ser empregada no seu tempo e no seu lugar? Por isso devemos esforçar-nos por ser sábios e por poder trazer, no tempo oportuno, as coisas que ouvimos das santas Escrituras, ajustá-las, compô-las e com elas adornar “a Morada do Deus de Jacó”.»", "link": "https://archive.org/details/origenes-werke.-bd-6-1920", "original": "Et posteaquam obtulit populus, «vocavit» inquit «Moyses omnem sapientem» ad fabricandum et architectum, ut componerent et fabricarentur singula quae scripta sunt. «Sed et mulieres» inquit, «sapientes vocavit», ut facerent quae convenirent in tabernaculo Domini. Vides ergo omnia, quae fiunt, a sapientibus fieri; et mulieres sapientes vocantur et viri sapientes. «Omnia» enim «opera Domini in sapientia» fiunt. Venit ergo unusquisque «sapiens sensu» et facit opera Domini. Non sufficit nobis, si offeramus tantum, sed opus est, ut et cum sapientia ea, quae in nobis sunt, operemur, sciamus miscere aurum cum bysso et coccum duplicare vel miscere cum purpura. Quid enim tibi prodest, si habeas haec et uti his nescias neque agnoscas, quomodo unumquodque in suo tempore et in suo loco aptare debeas et proferre? Et ideo danda nobis est opera, ut sapientes simus et haec, quae audimus de scripturis sanctis, proferre in tempore et aptare possimus et componere atque ex his adornare «tabernaculum Deo Iacob»."},
+      {"id": "cirilo-alex-adorat-9-ofertas-do-povo-arca-mesa", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Sobre a adoração e o culto em espírito e verdade (De adoratione et cultu in spiritu et veritate), diálogo com Paládio, livro 9", "passagem": "livro 9, PG 68, 616 (PG 68, 616 (texto digital da khazarzar, que segue a PG))", "texto": "«Seria de grande proveito considerar que a arca foi feita como figura de Cristo, e também as outras peças: o candelabro, o propiciatório e a mesa de ouro, porque o povo as trazia, e cada um oferecia o que tinha nas mãos. Pois são muito agradáveis à glória de Deus Pai os que dão fruto em Cristo e lhe trazem as oferendas espirituais, das quais aquelas eram figuras e sombras.»", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/De%20adoratione%20et%20cultu%20in%20spiritu%20et%20veritate.pdf", "original": "Πολλὴν ἂν ἔχοι τὴν ὄνησιν, εἰ ἐννοοῖτο ὅτι πεποίηται μὲν ἡ κιβωτὸς εἰς τύπον Χριστοῦ, καὶ μέν τοι καὶ τὰ ἕτερα, λυχνία, φημὶ, καὶ τὸ ἱλαστήριον, καὶ ἐκ χρυσίου τράπεζα, προσκομίσαντος τοῦ λαοῦ καὶ ἀναθέντος ἑκάστου τὸ ἐν χερσί. Δεκτοὶ γὰρ λίαν εἰς δόξαν Θεοῦ καὶ Πατρὸς, οἱ καρποφοροῦντες Χριστῷ, καὶ δωροφορίας προσάγοντες τὰς πνευματικὰς, ὧν ἦσαν ἐκεῖνοι τύποι καὶ σκιαί."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "feito",
+     "titulo": "A Morada feita como foi mandada: cortinas unidas, tenda peregrina",
+     "versiculos": [8, 13],
+     "itens": [
+      {"id": "lapide-in-exodum-36-8-a-repeticao-das-ordens-cumpridas", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao Êxodo (Commentaria in Exodum)", "passagem": "cap. 36, v. 8 (nota) (ed. Vivès, Paris 1865-66, t. I (OCR de duas colunas do archive.org, corrigido nos pontos evidentes; não conferido na imagem))", "texto": "«Há aqui uma repetição hebraica, minuciosa e detalhada, de tudo o que o Senhor mandou fazer nos capítulos 25, 26, 27, 28 e 30, para ensinar que isso foi feito aqui e levado à perfeição. Semelhante repetição é costume entre os orientais e outros povos, como se vê entre os moscovitas, que, sempre que se dirigem ao duque ou ao príncipe, repetem de cada vez, em longa sequência, todos os títulos dele. Observe-se: o nosso tradutor não verte esta repetição palavra por palavra, mas pelo sentido, e resume brevemente a repetição hebraica.»", "link": "https://archive.org/download/commentariainscr01lapi/commentariainscr01lapi_djvu.txt", "original": "Est hic Hebraica repetitio minuta et particularis omnium quae Dominus jussit fieri, cap. XXV, XXVI, XXVII, XXVIII, XXX, ut ea hic facta et perfecta esse doceat. Similis repetitio usitata est apud Orientales aliosque populos, ut videre est apud Moscovitas, qui quoties Ducem vel Principem alloquuntur, toties seriatim longo ordine omnes ejus titulos iterant et repetunt. Nota: Noster Interpres in hac repetitione non reddit verbum verbo, sed sensum, repetitionemque Hebraeam breviter complectitur."},
+      {"id": "tomas-super-mt-9-2-cortina-puxa-cortina", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário a Mateus (Super Evangelium S. Matthaei lectura, reportação de Leodegário de Besançon)", "passagem": "cap. 9, lição 2 (sobre Mt 9,10) (ed. Marietti, Corpus Thomisticum, [87350])", "texto": "«Segue-se: “E aconteceu que, estando ele à mesa em casa, eis que muitos publicanos e pecadores vieram e sentaram-se com Jesus e seus discípulos”. Aqui se mostra como Jesus chamou muitos à intimidade. Outros dizem que Mateus lhe ofereceu um banquete, mas o próprio evangelista se cala. E é verdade que o ofereceu: convidou muitos, para que fossem atraídos a Deus, porque “uma cortina puxa a outra” (Êx 36). Por isso é sinal de que alguém se converteu firmemente ao Senhor quando atrai aqueles a quem mais ama.»", "link": "https://www.corpusthomisticum.org/cml0619.html#87350", "original": "Sequitur et factum est, eo discumbente in domo, ecce multi publicani et peccatores venientes discumbebant cum Iesu et discipulis eius. Hic tangitur quomodo multos vocavit ad familiaritatem. Alii dicunt quod fecit ei convivium; iste vero tacet. Et verum est quod fecit; unde invitavit multos, ut ad Deum traherentur, quia cortina cortinam trahit, Ex. XXXVI. Unde signum est quod aliquis firmiter conversus est ad dominum, quando alios trahit, quos magis diligit."},
+      {"id": "tomas-in-ps-41-3-a-tenda-movel-e-a-igreja-peregrina", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Exposição sobre os Salmos (In psalmos Davidis expositio)", "passagem": "Sl 41, n. 3 (Vulgata; sobre «passarei ao lugar da tenda admirável») (ed. Parma, Corpus Thomisticum, [87215])", "texto": "«“Passarei ao lugar da tenda admirável, até a casa de Deus”, como se dissesse: todo o consolo que eu poderia ter é a esperança de caminhar para Deus. […] No Antigo Testamento havia dois lugares destinados ao culto divino: a tenda, de que se trata em Êxodo 36, e, depois, crescendo a condição e a religião do povo, foi edificada a casa de Deus, isto é, o templo, não como a tenda, mas como coisa fixa. […] E diz “passarei” porque a tenda, que era móvel, significa o estado da Igreja presente, que não é perpétua nem estável senão até a consumação do século, e então será transferida. Isto se diz no Apocalipse 21: “Eis a tenda de Deus com os homens”, isto é, a Igreja presente com os homens, enquanto os homens estiverem nesta vida. E daí passarei à casa estável de Deus: “Seremos saciados dos bens da tua casa” (Sl 64); “Na casa de meu Pai” (Jo 14).»", "link": "https://www.corpusthomisticum.org/cps41.html#87215", "original": "quoniam transibo in locum tabernaculi admirabilis, usque ad domum Dei; quasi dicat: totum solatium quod habere possem, est spes tendendi in Deum. [...] In veteri testamento erat duplex locus divino cultui deputatus, scilicet tabernaculum, de quo habetur Exod. 36. Postea crescente populi statu et religione aedificata est domus Dei, scilicet templum: non ut tabernaculum, sed ut res fixa. [...] Et dicit, transibo; quia per tabernaculum, quod erat mobile, signatur status praesentis Ecclesiae; quae non est perpetua, nec stabilis nisi usque ad consummationem saeculi, et tunc transferetur. Et hoc dicitur Apoc. 21: ecce tabernaculum Dei cum hominibus, idest praesens Ecclesia cum hominibus, idest donec homines erunt in vita illa. Et ex hoc transibo ad stabilem domum Dei: Psal. 64: replebimur in bonis domus tuae: Joan. 14: in domo patris mei et cetera."}
+     ]
+    }
+   ]
+  }
+ }
 }
