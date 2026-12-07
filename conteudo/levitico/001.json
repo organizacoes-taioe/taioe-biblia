@@ -1,0 +1,125 @@
+{
+ "livro": "levitico",
+ "cap": 1,
+ "estado": "em preparo",
+ "atualizado": "2026-12-07",
+ "trechos": [
+  {
+   "id": "1",
+   "titulo": "O Senhor chama Moisés",
+   "de": 1
+  },
+  {
+   "id": "2",
+   "titulo": "O holocausto de gado maior",
+   "de": 3
+  },
+  {
+   "id": "3",
+   "titulo": "O holocausto de ovelhas e de cabras",
+   "de": 10
+  },
+  {
+   "id": "4",
+   "titulo": "O holocausto de aves",
+   "de": 14
+  }
+ ],
+ "texto": [
+  {
+   "s": "O Senhor chama Moisés"
+  },
+  {
+   "v": 1,
+   "t": "O Senhor chamou Moisés e falou com ele desde a tenda do encontro, dizendo:"
+  },
+  {
+   "v": 2,
+   "t": "Fala aos filhos de Israel e dize a eles: Quando algum de vós apresentar uma oferta ao Senhor, apresentareis a vossa oferta de entre os animais, do gado graúdo ou do gado miúdo."
+  },
+  {
+   "s": "O holocausto de gado maior"
+  },
+  {
+   "v": 3,
+   "t": "Se a sua oferta for um holocausto de gado graúdo, apresentará um macho sem defeito; ele o apresentará à entrada da tenda do encontro, para que seja aceito diante do Senhor."
+  },
+  {
+   "v": 4,
+   "t": "Porá a mão sobre a cabeça do holocausto, e este será aceito em seu favor, para fazer expiação por ele."
+  },
+  {
+   "v": 5,
+   "t": "Depois imolará o novilho diante do Senhor, e os filhos de Aarão, os sacerdotes, apresentarão o sangue e o derramarão ao redor sobre o altar que está à entrada da tenda do encontro."
+  },
+  {
+   "v": 6,
+   "t": "Então esfolará o holocausto e o cortará em pedaços."
+  },
+  {
+   "v": 7,
+   "t": "Os filhos do sacerdote Aarão porão fogo sobre o altar e arrumarão lenha sobre o fogo;"
+  },
+  {
+   "v": 8,
+   "t": "e os filhos de Aarão, os sacerdotes, disporão os pedaços, a cabeça e a gordura sobre a lenha que está no fogo, em cima do altar."
+  },
+  {
+   "v": 9,
+   "t": "As entranhas e as pernas, porém, ele as lavará com água; e o sacerdote queimará tudo sobre o altar: é um holocausto, oferta queimada de aroma agradável ao Senhor."
+  },
+  {
+   "s": "O holocausto de ovelhas e de cabras"
+  },
+  {
+   "v": 10,
+   "t": "Se a sua oferta for de gado miúdo, das ovelhas ou das cabras, para holocausto, apresentará um macho sem defeito."
+  },
+  {
+   "v": 11,
+   "t": "Ele o imolará ao lado norte do altar, diante do Senhor; e os filhos de Aarão, os sacerdotes, derramarão o sangue ao redor sobre o altar."
+  },
+  {
+   "v": 12,
+   "t": "Depois o cortará em pedaços, com a cabeça e a gordura, e o sacerdote os disporá sobre a lenha que está no fogo, em cima do altar."
+  },
+  {
+   "v": 13,
+   "t": "As entranhas e as pernas, porém, ele as lavará com água; e o sacerdote apresentará tudo e o queimará sobre o altar: é um holocausto, oferta queimada de aroma agradável ao Senhor."
+  },
+  {
+   "s": "O holocausto de aves"
+  },
+  {
+   "v": 14,
+   "t": "Se a sua oferta ao Senhor for um holocausto de aves, apresentará a sua oferta de rolas ou de pombinhos."
+  },
+  {
+   "v": 15,
+   "t": "O sacerdote a apresentará ao altar, destacará a cabeça com a unha e a queimará sobre o altar; e o seu sangue será espremido contra a parede do altar."
+  },
+  {
+   "v": 16,
+   "t": "Tirará o papo com as penas e o lançará junto ao altar, do lado do oriente, no lugar das cinzas."
+  },
+  {
+   "v": 17,
+   "t": "Depois a fenderá pelas asas, sem as separar; e o sacerdote a queimará sobre o altar, em cima da lenha que está no fogo: é um holocausto, oferta queimada de aroma agradável ao Senhor."
+  }
+ ],
+ "notas": [
+  {
+   "id": "n01",
+   "v": 2,
+   "texto": "O termo hebraico qorban, oferta, designa genericamente tudo o que se aproxima (qarab) do altar; conservei a palavra ampla, que abrange todos os sacrifícios do livro.",
+   "origem": "projeto antigo"
+  },
+  {
+   "id": "n02",
+   "v": 3,
+   "texto": "Holocausto traduz olah, literalmente a que sobe, o sacrifício inteiramente queimado; sigo o termo consagrado pela tradição grega e latina.",
+   "origem": "projeto antigo"
+  }
+ ],
+ "comentarios": {}
+}
