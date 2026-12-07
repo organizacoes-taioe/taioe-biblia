@@ -24,7 +24,7 @@
   {"v": 11, "t": "Serão para vós abominação: não comereis da sua carne e tereis por abominável o seu cadáver."},
   {"v": 12, "t": "Tudo o que nas águas não tem barbatanas e escamas será para vós abominação."},
   {"s": "As aves e os insetos"},
-  {"v": 13, "t": "Dentre as aves, tereis por abominação estas, que não serão comidas, porque são abominação: a águia, o quebrantosso e a águia-marinha,"},
+  {"v": 13, "t": "Dentre as aves, tereis por abominação estas, que não serão comidas, porque são abominação: a águia, o quebra-ossos e a águia-marinha,"},
   {"v": 14, "t": "o milhafre e o falcão, segundo a sua espécie,"},
   {"v": 15, "t": "todo corvo, segundo a sua espécie,"},
   {"v": 16, "t": "o avestruz, a coruja, a gaivota e o gavião, segundo a sua espécie,"},
@@ -57,16 +57,13 @@
   {"v": 41, "t": "Todo animal que rasteja sobre a terra é coisa abominável: não será comido."},
   {"v": 42, "t": "Tudo o que anda sobre o ventre, tudo o que anda sobre quatro patas ou sobre muitas patas, dentre todos os animais que rastejam sobre a terra, não comereis, porque são abominação."},
   {"v": 43, "t": "Não vos torneis abomináveis por nenhum desses animais que rastejam; não vos contamineis com eles, para não vos tornardes impuros por meio deles."},
-  {"v": 44, "t": "Porque eu sou o Senhor vosso Deus: santificai-vos e sede santos, porque eu sou santo; não contamineis as vossas almas com nenhum dos animais que rastejam sobre a terra."},
+  {"v": 44, "t": "Porque eu sou o Senhor vosso Deus: santificai-vos e sede santos, porque eu sou santo; não vos contamineis com nenhum dos animais que rastejam sobre a terra."},
   {"v": 45, "t": "Porque eu sou o Senhor, que vos fiz subir da terra do Egito para ser o vosso Deus: sereis santos, porque eu sou santo."},
   {"v": 46, "t": "Esta é a lei acerca dos animais, das aves, de todo ser vivo que se move nas águas e de todo ser que rasteja sobre a terra,"},
   {"v": 47, "t": "para que se faça distinção entre o impuro e o puro, entre o animal que se pode comer e o animal que não se pode comer."}
  ],
  "notas": [
-  {"id": "n01", "v": 5, "texto": "Damão traduz shafan, pequeno mamífero das rochas (Procavia); a tradução antiga arganaz ou coelho é imprecisa. Ele não rumina de fato, mas o movimento contínuo das mandíbulas lhe dá essa aparência, e a lei fala segundo o que se observa.", "origem": "projeto antigo"},
-  {"id": "n02", "v": 13, "texto": "A identificação exata de várias aves desta lista é incerta; sigo as equivalências mais prováveis, sem garantia zoológica em cada caso.", "origem": "projeto antigo"},
-  {"id": "n03", "v": 22, "texto": "Os quatro nomes hebraicos (arbeh, solam, chargol, chagab) designam variedades de gafanhotos que já não sabemos distinguir com precisão; as equivalências são aproximadas.", "origem": "projeto antigo"},
-  {"id": "n04", "v": 30, "texto": "Também aqui a identificação dos répteis é conjetural; a lista hebraica enumera pequenos animais das casas e dos muros.", "origem": "projeto antigo"}
+  {"id": "n01", "v": 5, "apos": "damão", "texto": "Pequeno animal das pedras, parecido com um coelho.", "origem": "revista do projeto antigo, como Dt 14,7 (sem a parte de língua)"}
  ],
  "comentarios": {}
 }

@@ -22,7 +22,7 @@
   {"s": "Os sacrifícios do oitavo dia"},
   {"v": 10, "t": "No oitavo dia tomará dois cordeiros sem defeito, uma ovelha de um ano sem defeito, três décimos de efá de flor de farinha amassada com azeite, como oblação, e um log de azeite."},
   {"v": 11, "t": "O sacerdote que faz a purificação apresentará o homem que se purifica, com tudo isso, diante do Senhor, à entrada da tenda do encontro."},
-  {"v": 12, "t": "O sacerdote tomará um dos cordeiros e o apresentará como sacrifício de reparação, com o log de azeite, e os moverá com um gesto para a frente e para trás, como oferenda movida diante do Senhor."},
+  {"v": 12, "t": "O sacerdote tomará um dos cordeiros e o apresentará como sacrifício de reparação, com o log de azeite, e os moverá como oferenda movida diante do Senhor."},
   {"v": 13, "t": "Imolará o cordeiro no lugar onde se imolam o sacrifício pelo pecado e o holocausto, no lugar santo; porque, como o sacrifício pelo pecado, também o sacrifício de reparação pertence ao sacerdote: é coisa santíssima."},
   {"v": 14, "t": "O sacerdote tomará do sangue do sacrifício de reparação e o porá sobre o lóbulo da orelha direita daquele que se purifica, sobre o polegar da sua mão direita e sobre o polegar do seu pé direito."},
   {"v": 15, "t": "O sacerdote tomará do log de azeite e o derramará na palma da sua própria mão esquerda;"},
@@ -34,7 +34,7 @@
   {"v": 21, "t": "Se for pobre e não tiver recursos, tomará um só cordeiro, como sacrifício de reparação, para ser movido em oferenda e fazer expiação por ele; um décimo de efá de flor de farinha amassada com azeite, como oblação, e um log de azeite;"},
   {"v": 22, "t": "e duas rolas ou dois pombinhos, conforme os seus recursos: um será para o sacrifício pelo pecado e o outro para o holocausto."},
   {"v": 23, "t": "No oitavo dia da sua purificação, ele os trará ao sacerdote, à entrada da tenda do encontro, diante do Senhor."},
-  {"v": 24, "t": "O sacerdote tomará o cordeiro do sacrifício de reparação e o log de azeite, e os moverá com um gesto para a frente e para trás, como oferenda movida diante do Senhor."},
+  {"v": 24, "t": "O sacerdote tomará o cordeiro do sacrifício de reparação e o log de azeite, e os moverá como oferenda movida diante do Senhor."},
   {"v": 25, "t": "Imolará o cordeiro do sacrifício de reparação, tomará do sangue do sacrifício de reparação e o porá sobre o lóbulo da orelha direita daquele que se purifica, sobre o polegar da sua mão direita e sobre o polegar do seu pé direito."},
   {"v": 26, "t": "O sacerdote derramará do azeite na palma da sua própria mão esquerda"},
   {"v": 27, "t": "e, com o dedo direito, aspergirá do azeite que está na palma da sua mão esquerda sete vezes diante do Senhor."},
@@ -71,8 +71,8 @@
   {"v": 57, "t": "para ensinar quando algo é impuro e quando é puro. Esta é a lei da lepra."}
  ],
  "notas": [
-  {"id": "n01", "v": 5, "texto": "Água viva, isto é, água corrente de fonte, por oposição à água parada.", "origem": "projeto antigo"},
-  {"id": "n02", "v": 10, "texto": "O log era medida de líquidos de cerca de um terço de litro.", "origem": "projeto antigo"}
+  {"id": "n01", "v": 5, "apos": "viva", "texto": "Água viva é água corrente, de fonte, e não água parada de cisterna.", "origem": "revista do projeto antigo"},
+  {"id": "n02", "v": 10, "apos": "log", "texto": "O log era uma medida de líquidos, de cerca de um terço de litro.", "origem": "projeto antigo"}
  ],
  "comentarios": {}
 }

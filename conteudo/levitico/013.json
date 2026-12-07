@@ -61,21 +61,21 @@
   {"v": 46, "t": "Durante todo o tempo em que tiver a chaga, ficará impuro. É impuro: habitará sozinho, e a sua morada será fora do acampamento."},
   {"s": "A lepra das vestes"},
   {"v": 47, "t": "Quando aparecer uma chaga de lepra numa veste, veste de lã ou veste de linho,"},
-  {"v": 48, "t": "num tecido ou numa trama de linho ou de lã, numa pele ou em qualquer objeto de pele,"},
-  {"v": 49, "t": "se a chaga na veste, na pele, no tecido, na trama ou em qualquer objeto de pele for esverdeada ou avermelhada, é chaga de lepra e será mostrada ao sacerdote."},
+  {"v": 48, "t": "na urdidura ou na trama de linho ou de lã, numa pele ou em qualquer objeto de pele,"},
+  {"v": 49, "t": "se a chaga na veste, na pele, na urdidura, na trama ou em qualquer objeto de pele for esverdeada ou avermelhada, é chaga de lepra e será mostrada ao sacerdote."},
   {"v": 50, "t": "O sacerdote examinará a chaga e isolará durante sete dias o objeto atingido."},
-  {"v": 51, "t": "Ao sétimo dia examinará a chaga: se a chaga se estendeu pela veste, pelo tecido, pela trama, pela pele ou por qualquer objeto feito de pele, é lepra corrosiva: o objeto é impuro."},
-  {"v": 52, "t": "Ele queimará a veste, o tecido, a trama de lã ou de linho, ou qualquer objeto de pele em que estiver a chaga, porque é lepra corrosiva: será queimado no fogo."},
-  {"v": 53, "t": "Mas, se o sacerdote verificar que a chaga não se estendeu pela veste, pelo tecido, pela trama ou por qualquer objeto de pele,"},
+  {"v": 51, "t": "Ao sétimo dia examinará a chaga: se a chaga se estendeu pela veste, pela urdidura, pela trama, pela pele ou por qualquer objeto feito de pele, é lepra corrosiva: o objeto é impuro."},
+  {"v": 52, "t": "Ele queimará a veste, a urdidura, a trama de lã ou de linho, ou qualquer objeto de pele em que estiver a chaga, porque é lepra corrosiva: será queimado no fogo."},
+  {"v": 53, "t": "Mas, se o sacerdote verificar que a chaga não se estendeu pela veste, pela urdidura, pela trama ou por qualquer objeto de pele,"},
   {"v": 54, "t": "o sacerdote ordenará que se lave o objeto em que está a chaga e o isolará por mais sete dias."},
   {"v": 55, "t": "Depois de lavada a chaga, o sacerdote a examinará: se a chaga não mudou de aspecto, ainda que não se tenha estendido, o objeto é impuro; tu o queimarás no fogo: é uma corrosão, no direito ou no avesso."},
-  {"v": 56, "t": "Mas, se o sacerdote verificar que a chaga, depois de lavada, se tornou baça, ele a rasgará da veste, da pele, do tecido ou da trama."},
-  {"v": 57, "t": "Se ela tornar a aparecer na veste, no tecido, na trama ou em qualquer objeto de pele, é lepra que se alastra: queimarás no fogo o objeto em que está a chaga."},
-  {"v": 58, "t": "A veste, o tecido, a trama ou qualquer objeto de pele que lavares e do qual a chaga desaparecer, será lavado pela segunda vez e ficará puro."},
-  {"v": 59, "t": "Esta é a lei da chaga de lepra na veste de lã ou de linho, no tecido, na trama e em qualquer objeto de pele, para os declarar puros ou impuros."}
+  {"v": 56, "t": "Mas, se o sacerdote verificar que a chaga, depois de lavada, se tornou baça, ele a rasgará da veste, da pele, da urdidura ou da trama."},
+  {"v": 57, "t": "Se ela tornar a aparecer na veste, na urdidura, na trama ou em qualquer objeto de pele, é lepra que se alastra: queimarás no fogo o objeto em que está a chaga."},
+  {"v": 58, "t": "A veste, a urdidura, a trama ou qualquer objeto de pele que lavares e do qual a chaga desaparecer, será lavado pela segunda vez e ficará puro."},
+  {"v": 59, "t": "Esta é a lei da chaga de lepra na veste de lã ou de linho, na urdidura, na trama e em qualquer objeto de pele, para os declarar puros ou impuros."}
  ],
  "notas": [
-  {"id": "n01", "v": 2, "texto": "Lepra traduz, segundo a tradição, o hebraico tsaraat, que abrange várias doenças da pele, e até manchas em roupas e paredes, e não coincide com a lepra da medicina moderna (hanseníase). Conservo o termo consagrado.", "origem": "projeto antigo"}
+  {"id": "n01", "v": 2, "apos": "lepra", "texto": "A lepra da Bíblia não é só a doença que hoje tem esse nome: abrange várias doenças da pele, e o mesmo nome se dá às manchas que corroem roupas e paredes (13,47; 14,34).", "origem": "revista do projeto antigo: o leitor precisa dela para entender a lepra das vestes e das casas"}
  ],
  "comentarios": {}
 }
