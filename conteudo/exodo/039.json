@@ -4,207 +4,82 @@
  "estado": "em preparo",
  "atualizado": "2026-12-07",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "As vestes sacerdotais",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "A obra é entregue a Moisés",
-   "de": 32
-  }
+  {"id": "1", "titulo": "As vestes sacerdotais", "de": 1},
+  {"id": "2", "titulo": "A obra é entregue a Moisés", "de": 32}
  ],
  "texto": [
-  {
-   "s": "As vestes sacerdotais"
-  },
-  {
-   "v": 1,
-   "t": "Com a púrpura violeta, a púrpura escarlate e o carmesim fizeram as vestes tecidas para o serviço no santuário; e fizeram as vestes sagradas de Aarão, como o Senhor tinha ordenado a Moisés."
-  },
-  {
-   "v": 2,
-   "t": "Fizeram o efod de ouro, de púrpura violeta, de púrpura escarlate, de carmesim e de linho fino retorcido,",
-   "np": 1
-  },
-  {
-   "v": 3,
-   "t": "Bateram o ouro em lâminas e as cortaram em fios, para entretecê-los com a púrpura violeta, a púrpura escarlate, o carmesim e o linho fino, obra de artista."
-  },
-  {
-   "v": 4,
-   "t": "Fizeram para o efod ombreiras, presas às suas duas extremidades, para que se unisse,"
-  },
-  {
-   "v": 5,
-   "t": "e o cinto que vai por cima do efod para o ajustar, do mesmo trabalho e formando uma só peça com ele: de ouro, de púrpura violeta, de púrpura escarlate, de carmesim e de linho fino retorcido, como o Senhor tinha ordenado a Moisés."
-  },
-  {
-   "v": 6,
-   "t": "Prepararam também as duas pedras de ônix, engastadas em filigrana de ouro e gravadas como se grava um sinete, com os nomes dos filhos de Israel;",
-   "np": 1
-  },
-  {
-   "v": 7,
-   "t": "e as puseram sobre as ombreiras do efod, como pedras de memorial para os filhos de Israel, como o Senhor tinha ordenado a Moisés."
-  },
-  {
-   "v": 8,
-   "t": "Fizeram o peitoral, obra de artista, como a obra do efod: de ouro, de púrpura violeta, de púrpura escarlate, de carmesim e de linho fino retorcido;",
-   "np": 1
-  },
-  {
-   "v": 9,
-   "t": "era quadrado e duplo, de um palmo de comprimento e um palmo de largura."
-  },
-  {
-   "v": 10,
-   "t": "Engastaram nele quatro fileiras de pedras: na primeira fileira, um sárdio, um topázio e uma esmeralda;",
-   "np": 1
-  },
-  {
-   "v": 11,
-   "t": "na segunda fileira, um carbúnculo, uma safira e um diamante;"
-  },
-  {
-   "v": 12,
-   "t": "na terceira fileira, um jacinto, uma ágata e uma ametista;"
-  },
-  {
-   "v": 13,
-   "t": "na quarta fileira, um crisólito, um ônix e um jaspe. Estavam engastadas em filigrana de ouro, cada uma no seu engaste."
-  },
-  {
-   "v": 14,
-   "t": "As pedras correspondiam aos nomes dos filhos de Israel: eram doze, segundo os seus nomes; cada uma tinha gravado, como num sinete, o nome de uma das doze tribos."
-  },
-  {
-   "v": 15,
-   "t": "Fizeram para o peitoral correntinhas de ouro puro, trançadas como cordões,"
-  },
-  {
-   "v": 16,
-   "t": "e dois engastes de filigrana de ouro e duas argolas de ouro, e puseram as duas argolas nas duas extremidades do peitoral;"
-  },
-  {
-   "v": 17,
-   "t": "prenderam as duas correntinhas de ouro às duas argolas, nas extremidades do peitoral;"
-  },
-  {
-   "v": 18,
-   "t": "e prenderam as outras duas pontas das correntinhas aos dois engastes, nas ombreiras do efod, na parte da frente."
-  },
-  {
-   "v": 19,
-   "t": "Fizeram também duas argolas de ouro e as puseram nas duas extremidades inferiores do peitoral, na borda interior, voltada para o efod, como o Senhor tinha ordenado a Moisés."
-  },
-  {
-   "v": 20,
-   "t": "Fizeram mais duas argolas de ouro e as puseram na parte de baixo das duas ombreiras do efod, na frente, junto à costura, por cima do cinto do efod.",
-   "np": 1
-  },
-  {
-   "v": 21,
-   "t": "Prenderam o peitoral pelas suas argolas às argolas do efod com um cordão de púrpura violeta, para que ficasse por cima do cinto do efod e não se separasse do efod, como o Senhor tinha ordenado a Moisés."
-  },
-  {
-   "v": 22,
-   "t": "Fizeram o manto do efod, obra de tecelão, todo de púrpura violeta,",
-   "np": 1
-  },
-  {
-   "v": 23,
-   "t": "com uma abertura no meio, como a abertura de uma couraça, e ao redor da abertura uma borda, para que não se rasgasse."
-  },
-  {
-   "v": 24,
-   "t": "Na orla inferior do manto fizeram romãs de púrpura violeta, de púrpura escarlate e de carmesim, de fios retorcidos,"
-  },
-  {
-   "v": 25,
-   "t": "e campainhas de ouro puro, que puseram entre as romãs, ao redor de toda a orla do manto:"
-  },
-  {
-   "v": 26,
-   "t": "uma campainha e uma romã, uma campainha e uma romã, ao redor de toda a orla do manto, para o ministério, como o Senhor tinha ordenado a Moisés."
-  },
-  {
-   "v": 27,
-   "t": "Fizeram também as túnicas de linho fino, obra de tecelão, para Aarão e para os seus filhos,",
-   "np": 1
-  },
-  {
-   "v": 28,
-   "t": "o turbante de linho fino, os barretes de linho fino com os seus enfeites, e os calções de linho, de linho fino retorcido,"
-  },
-  {
-   "v": 29,
-   "t": "e o cíngulo de linho fino retorcido, de púrpura violeta, de púrpura escarlate e de carmesim, obra de bordador, como o Senhor tinha ordenado a Moisés."
-  },
-  {
-   "v": 30,
-   "t": "Fizeram também a lâmina do diadema sagrado, de ouro puro, e gravaram nela, como se grava um sinete: Consagrado ao Senhor;",
-   "np": 1
-  },
-  {
-   "v": 31,
-   "t": "e lhe puseram um cordão de púrpura violeta, para prendê-la por cima do turbante, como o Senhor tinha ordenado a Moisés."
-  },
-  {
-   "s": "A obra é entregue a Moisés"
-  },
-  {
-   "v": 32,
-   "t": "Assim foi concluída toda a obra da Morada, da tenda do encontro; os filhos de Israel fizeram tudo como o Senhor tinha ordenado a Moisés: assim o fizeram."
-  },
-  {
-   "v": 33,
-   "t": "Levaram a Moisés a Morada, a tenda e todos os seus utensílios: os colchetes, as tábuas, os travessões, as colunas e as bases;",
-   "np": 1
-  },
-  {
-   "v": 34,
-   "t": "a cobertura de peles de carneiro tingidas de vermelho, a cobertura de peles finas e o véu que encobre a arca;"
-  },
-  {
-   "v": 35,
-   "t": "a arca do Testemunho com os seus varais e o propiciatório;"
-  },
-  {
-   "v": 36,
-   "t": "a mesa com todos os seus utensílios e os pães da proposição;"
-  },
-  {
-   "v": 37,
-   "t": "o candelabro de ouro puro, com as suas lâmpadas em ordem e todos os seus utensílios, e o azeite para o candelabro;"
-  },
-  {
-   "v": 38,
-   "t": "o altar de ouro, o óleo da unção, o incenso aromático e o véu da entrada da tenda;"
-  },
-  {
-   "v": 39,
-   "t": "o altar de bronze com a sua grelha de bronze, os seus varais e todos os seus utensílios; a bacia com a sua base;"
-  },
-  {
-   "v": 40,
-   "t": "as cortinas do átrio, as suas colunas e as suas bases, o véu da porta do átrio, as suas cordas e as suas estacas, e todos os utensílios do serviço da Morada, para a tenda do encontro;"
-  },
-  {
-   "v": 41,
-   "t": "as vestes tecidas para o serviço no santuário, as vestes sagradas do sacerdote Aarão e as vestes dos seus filhos, para exercerem o sacerdócio."
-  },
-  {
-   "v": 42,
-   "t": "Os filhos de Israel fizeram toda a obra exatamente como o Senhor tinha ordenado a Moisés.",
-   "np": 1
-  },
-  {
-   "v": 43,
-   "t": "Moisés viu toda a obra, e eis que a tinham feito como o Senhor tinha ordenado; assim a tinham feito. E Moisés os abençoou."
-  }
+  {"s": "As vestes sacerdotais"},
+  {"v": 1, "t": "Com a púrpura violeta, a púrpura escarlate e o carmesim fizeram as vestes tecidas para o serviço no santuário; e fizeram as vestes sagradas de Aarão, como o Senhor tinha ordenado a Moisés."},
+  {"v": 2, "t": "Fizeram o efod de ouro, de púrpura violeta, de púrpura escarlate, de carmesim e de linho fino retorcido,", "np": 1},
+  {"v": 3, "t": "Bateram o ouro em lâminas e as cortaram em fios, para entretecê-los com a púrpura violeta, a púrpura escarlate, o carmesim e o linho fino, obra de artista."},
+  {"v": 4, "t": "Fizeram para o efod ombreiras, presas às suas duas extremidades, para que se unisse,"},
+  {"v": 5, "t": "e o cinto que vai por cima do efod para o ajustar, do mesmo trabalho e formando uma só peça com ele: de ouro, de púrpura violeta, de púrpura escarlate, de carmesim e de linho fino retorcido, como o Senhor tinha ordenado a Moisés."},
+  {"v": 6, "t": "Prepararam também as duas pedras de ônix, engastadas em filigrana de ouro e gravadas como se grava um sinete, com os nomes dos filhos de Israel;", "np": 1},
+  {"v": 7, "t": "e as puseram sobre as ombreiras do efod, como pedras de memorial para os filhos de Israel, como o Senhor tinha ordenado a Moisés."},
+  {"v": 8, "t": "Fizeram o peitoral, obra de artista, como a obra do efod: de ouro, de púrpura violeta, de púrpura escarlate, de carmesim e de linho fino retorcido;", "np": 1},
+  {"v": 9, "t": "era quadrado e duplo, de um palmo de comprimento e um palmo de largura."},
+  {"v": 10, "t": "Engastaram nele quatro fileiras de pedras: na primeira fileira, um sárdio, um topázio e uma esmeralda;", "np": 1},
+  {"v": 11, "t": "na segunda fileira, um carbúnculo, uma safira e um diamante;"},
+  {"v": 12, "t": "na terceira fileira, um jacinto, uma ágata e uma ametista;"},
+  {"v": 13, "t": "na quarta fileira, um crisólito, um ônix e um jaspe. Estavam engastadas em filigrana de ouro, cada uma no seu engaste."},
+  {"v": 14, "t": "As pedras correspondiam aos nomes dos filhos de Israel: eram doze, segundo os seus nomes; cada uma tinha gravado, como num sinete, o nome de uma das doze tribos."},
+  {"v": 15, "t": "Fizeram para o peitoral correntinhas de ouro puro, trançadas como cordões,"},
+  {"v": 16, "t": "e dois engastes de filigrana de ouro e duas argolas de ouro, e puseram as duas argolas nas duas extremidades do peitoral;"},
+  {"v": 17, "t": "prenderam as duas correntinhas de ouro às duas argolas, nas extremidades do peitoral;"},
+  {"v": 18, "t": "e prenderam as outras duas pontas das correntinhas aos dois engastes, nas ombreiras do efod, na parte da frente."},
+  {"v": 19, "t": "Fizeram também duas argolas de ouro e as puseram nas duas extremidades inferiores do peitoral, na borda interior, voltada para o efod, como o Senhor tinha ordenado a Moisés."},
+  {"v": 20, "t": "Fizeram mais duas argolas de ouro e as puseram na parte de baixo das duas ombreiras do efod, na frente, junto à costura, por cima do cinto do efod.", "np": 1},
+  {"v": 21, "t": "Prenderam o peitoral pelas suas argolas às argolas do efod com um cordão de púrpura violeta, para que ficasse por cima do cinto do efod e não se separasse do efod, como o Senhor tinha ordenado a Moisés."},
+  {"v": 22, "t": "Fizeram o manto do efod, obra de tecelão, todo de púrpura violeta,", "np": 1},
+  {"v": 23, "t": "com uma abertura no meio, como a abertura de uma couraça, e ao redor da abertura uma borda, para que não se rasgasse."},
+  {"v": 24, "t": "Na orla inferior do manto fizeram romãs de púrpura violeta, de púrpura escarlate e de carmesim, de fios retorcidos,"},
+  {"v": 25, "t": "e campainhas de ouro puro, que puseram entre as romãs, ao redor de toda a orla do manto:"},
+  {"v": 26, "t": "uma campainha e uma romã, uma campainha e uma romã, ao redor de toda a orla do manto, para o ministério, como o Senhor tinha ordenado a Moisés."},
+  {"v": 27, "t": "Fizeram também as túnicas de linho fino, obra de tecelão, para Aarão e para os seus filhos,", "np": 1},
+  {"v": 28, "t": "o turbante de linho fino, os barretes de linho fino com os seus enfeites, e os calções de linho, de linho fino retorcido,"},
+  {"v": 29, "t": "e o cíngulo de linho fino retorcido, de púrpura violeta, de púrpura escarlate e de carmesim, obra de bordador, como o Senhor tinha ordenado a Moisés."},
+  {"v": 30, "t": "Fizeram também a lâmina do diadema sagrado, de ouro puro, e gravaram nela, como se grava um sinete: Consagrado ao Senhor;", "np": 1},
+  {"v": 31, "t": "e lhe puseram um cordão de púrpura violeta, para prendê-la por cima do turbante, como o Senhor tinha ordenado a Moisés."},
+  {"s": "A obra é entregue a Moisés"},
+  {"v": 32, "t": "Assim foi concluída toda a obra da Morada, da tenda do encontro; os filhos de Israel fizeram tudo como o Senhor tinha ordenado a Moisés: assim o fizeram."},
+  {"v": 33, "t": "Levaram a Moisés a Morada, a tenda e todos os seus utensílios: os colchetes, as tábuas, os travessões, as colunas e as bases;", "np": 1},
+  {"v": 34, "t": "a cobertura de peles de carneiro tingidas de vermelho, a cobertura de peles finas e o véu que encobre a arca;"},
+  {"v": 35, "t": "a arca do Testemunho com os seus varais e o propiciatório;"},
+  {"v": 36, "t": "a mesa com todos os seus utensílios e os pães da proposição;"},
+  {"v": 37, "t": "o candelabro de ouro puro, com as suas lâmpadas em ordem e todos os seus utensílios, e o azeite para o candelabro;"},
+  {"v": 38, "t": "o altar de ouro, o óleo da unção, o incenso aromático e o véu da entrada da tenda;"},
+  {"v": 39, "t": "o altar de bronze com a sua grelha de bronze, os seus varais e todos os seus utensílios; a bacia com a sua base;"},
+  {"v": 40, "t": "as cortinas do átrio, as suas colunas e as suas bases, o véu da porta do átrio, as suas cordas e as suas estacas, e todos os utensílios do serviço da Morada, para a tenda do encontro;"},
+  {"v": 41, "t": "as vestes tecidas para o serviço no santuário, as vestes sagradas do sacerdote Aarão e as vestes dos seus filhos, para exercerem o sacerdócio."},
+  {"v": 42, "t": "Os filhos de Israel fizeram toda a obra exatamente como o Senhor tinha ordenado a Moisés.", "np": 1},
+  {"v": 43, "t": "Moisés viu toda a obra, e eis que a tinham feito como o Senhor tinha ordenado; assim a tinham feito. E Moisés os abençoou."}
  ],
  "notas": [],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "nomes",
+     "titulo": "Os nomes de Israel nos ombros e o Nome de Deus na fronte do sacerdote",
+     "versiculos": [6, 31],
+     "itens": [
+      {"id": "sales-tratado-do-amor-de-deus-xii-12-o-nome-nos-ombros", "autor": "São Francisco de Sales", "sobre": "bispo de Genebra (1567–1622), Doutor da Igreja", "obra": "Tratado do amor de Deus (Traitté de l'amour de Dieu)", "passagem": "livro XII, cap. XII, 3º ponto (sobre Êx 39,14) (Œuvres de saint François de Sales, éd. d'Annecy, t. V (1894) (texto do archive.org e da edição digitalizada; não conferido na imagem))", "texto": "«É preciso considerar os benefícios divinos na sua segunda fonte, a dos méritos. Pois não sabeis, Teótimo, que o grande Sacerdote da Lei levava sobre os ombros e sobre o peito os nomes dos filhos de Israel, isto é, as pedras preciosas em que estavam gravados os nomes dos chefes de Israel? Ora, vede Jesus, nosso grande Bispo, e olhai para ele desde o instante da sua concepção: considerai que ele nos levava sobre os ombros, ao aceitar o encargo de nos resgatar pela sua morte, e morte de cruz. Ó Teótimo, Teótimo, a alma do Salvador conhecia-nos todos por nome e sobrenome.»", "link": "https://archive.org/download/oeuvresdesaintfr05fran/oeuvresdesaintfr05fran_djvu.txt", "original": "Il faut considérer les bienfaitz divins en leur seconde source méritoire ; car ne sçaves vous pas, Theotime, que le grand Prestre de la Loy portoit sur ses espaules et sur sa poitrine les noms des enfans d'Israël, c'est a dire, des pierres pretieuses esquelles les noms des chefs d'Israël estoyent gravés ? Hé, voyes Jésus, nostre grand Evesque, et regardes-le des l'instant de sa conception ; considérés qu'il nous portoit sur ses espaules, acceptant la charge de nous racheter par sa mort, et la mort de la croix. O Theotime, Theotime, cette ame du Sauveur nous connoissoit tous par nom et par sur-nom."},
+      {"id": "jeronimo-in-ez-16-12-a-lamina-e-o-nome-de-deus", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Ezequiel (Commentaria in Ezechielem)", "passagem": "Comentário a Ezequiel V, sobre Ez 16,12 (cita Êx 39,30) (PL 25, 135C–136A)", "texto": "«Se queremos saber qual é a coroa de beleza sobre a cabeça de Jerusalém, releiamos o Êxodo, onde está escrito: “Fez também uma lâmina de ouro e escreveu nela, em letras gravadas, o selo da consagração do Senhor, e a pôs sobre a cabeça de Aarão.” O sinal da consagração do Senhor é o nome do Deus onipotente, que se escreve com quatro letras hebraicas […] e que entre os hebreus se chama inefável, porque o seu nome não pode ser pronunciado. A sua majestade nem o paganismo a ignora, e o testemunha o altar dos atenienses, “ao Deus desconhecido”. Daí a palavra do Apóstolo: “O que adorais sem conhecer, esse eu vos anuncio.” Penso que é essa a coroa de que também diz o salmista: “Sobre nós foi marcada a luz do teu rosto, Senhor.”»", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Volumus scire quae sit corona decoris in capite Jerusalem, revolvamus Exodum, in quo scriptum est: Et fecit laminam auream, et scripsit in ea litteras deformatas sigillo sanctificationis Domini, et posuit super caput Aaron. Signum Dominicae sanctificationis, nomen est omnipotentis Dei, quod quatuor litteris Hebraicis scribitur [...] et apud eos vocatur ineffabile, dum nomen ejus non potest dici. Cujus majestatem etiam gentilitas non ignorat, et Atheniensium testatur ara, Ignoto Deo. Unde et Apostolus: Quem vos, inquit, ignotum colitis, hunc nos annuntiamus vobis. Istam puto coronam esse, de qua et Psalmista dicit: Signatum est super nos lumen vultus tui, Domine."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "abencoou",
+     "titulo": "«Moisés viu a obra e os abençoou»: a bênção sobre a obra acabada",
+     "versiculos": [42, 43],
+     "itens": [
+      {"id": "lapide-in-exodum-39-43-moises-viu-e-abencoou", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao Êxodo (Commentaria in Exodum)", "passagem": "cap. 39, v. 43 (nota) (ed. Vivès, Paris 1865-66, t. I (OCR de duas colunas do archive.org, corrigido nos pontos evidentes; não conferido na imagem))", "texto": "«“Abençoou-os”: isto é, Moisés abençoou os filhos de Israel, que tão generosamente tinham oferecido os seus bens ao Senhor e tão zelosamente tinham suado na obra da Morada, obedecendo com toda a prontidão à voz do Senhor. Isso é claro pelo hebraico. […] Em sentido moral: os que edificam em sua alma a Morada de Deus, pela humildade, pela caridade, pela oração e pelas outras virtudes, serão abençoados pelo Senhor quando a obra estiver completa, porque a graça e a glória lhes serão acrescentadas.»", "link": "https://archive.org/download/commentariainscr01lapi/commentariainscr01lapi_djvu.txt", "original": "Benedixit eis, scilicet Moses filiis Israel, qui tam liberaliter sua obtulerant Domino, et qui tam studiose operi tabernaculi insudarant, obedientes promptissime voci Domini. Patet ex Hebraeo. [...] Tropologice, qui in anima sua tabernaculum Dei, per humilitatem, charitatem, orationem aliasque virtutes aedificant, eo completo benedicentur a Domino, quia gratia et gloria cumulabuntur."}
+     ]
+    }
+   ]
+  }
+ }
 }
