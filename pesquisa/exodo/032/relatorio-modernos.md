@@ -1,6 +1,6 @@
 # Relatório: modernos, Êx 32
 
-Grupo modernos (séc. XIII em diante, Magistério e liturgia). **14 achados** (cota 12 a 15). Arquivo: `achados-modernos.json`.
+Grupo modernos (séc. XIII em diante, Magistério e liturgia). **15 achados** (cota 12 a 15). Arquivo: `achados-modernos.json`.
 
 ## O que entrou
 
@@ -18,6 +18,7 @@ Grupo modernos (séc. XIII em diante, Magistério e liturgia). **14 achados** (c
 - `joao-da-cruz-noite-ii-20-o-septimo-grau-de-amor` — São João da Cruz, II, 20, 2 (trecho 3, vv. 31,32; relevância 3): João da Cruz: o pedido de Moisés (perdoa ao povo ou apaga-me) é exemplo do sétimo grau do amor, que ousa tudo diante de Deus e alcança o que pede.
 - `catarina-de-sena-dialogo-13-com-a-palavra-de-moises` — Santa Catarina de Sena, cap. 13 (trecho 3, vv. 30,31,32; relevância 3): Catarina de Sena: ao interceder pela Igreja e pelo mundo, reza «quase com a palavra de Moisés»: que Deus se vingue nela e tenha misericórdia do povo, pois de que lhe valeria a vida se o povo morresse?
 - `francisco-aud-2020-06-17-moises-nao-baratea-o-povo` — Papa Francisco, audiência geral de 17 de junho de 2020 (trecho 3, vv. 30,31,32; relevância 3): Francisco: Moisés não troca o povo por vantagem própria; ao dizer «apaga-me do teu livro», faz-se ponte, intercessor, figura de Cristo que intercede por nós.
+- `catecismo-2058-as-tabuas-do-testemunho` — Catecismo da Igreja Católica, n. 2058 (trecho 2, vv. 15,16; relevância 2): O Catecismo: as duas tábuas se chamam «o testemunho» porque contêm as cláusulas da aliança entre Deus e o povo; por isso Moisés as leva do monte e depois as depõe na arca.
 
 ## Como se procurou
 
@@ -36,7 +37,7 @@ Grupo modernos (séc. XIII em diante, Magistério e liturgia). **14 achados** (c
 - Catecismo 210 (bezerro, Êx 33,18-19, 34,6) ficou para Êx 34.
 - Não procurados nesta rodada (sem texto original à mão): Afonso, *Do grande meio da oração* (o «dimitte me» como mãos de Deus atadas; o IntraText não respondeu), Teresa de Ávila e Tomás de Kempis.
 - Escrivá usa o bezerro de ouro só como imagem (Amigos de Deus 34); nenhuma passagem do índice bíblico dele cita Êx 32.
-- Trecho 2 (as tábuas quebradas, vv. 15-19): nenhum moderno achado; só os levitas (vv. 25-29).
+- Trecho 2 (as tábuas quebradas, vv. 15-19): nenhum moderno comenta a quebra das tábuas; entraram só o Catecismo 2058 (as tábuas do Testemunho, acrescentado depois) e os levitas (vv. 25-29).
 
 ## Autores novos
 
