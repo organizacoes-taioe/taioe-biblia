@@ -1,0 +1,24 @@
+{
+ "livro": "levitico",
+ "cap": 12,
+ "estado": "em preparo",
+ "atualizado": "2026-12-07",
+ "trechos": [
+  {"id": "1", "titulo": "A purificação da mãe depois do parto", "de": 1}
+ ],
+ "texto": [
+  {"s": "A purificação da mãe depois do parto"},
+  {"v": 1, "t": "O Senhor falou a Moisés, dizendo:"},
+  {"v": 2, "t": "Fala aos filhos de Israel: Quando uma mulher conceber e der à luz um menino, ficará impura durante sete dias; ficará impura como nos dias da impureza da sua menstruação."},
+  {"v": 3, "t": "No oitavo dia será circuncidada a carne do prepúcio do menino."},
+  {"v": 4, "t": "Ela ficará ainda trinta e três dias no sangue da sua purificação; não tocará nenhuma coisa santa nem entrará no santuário, até que se completem os dias da sua purificação."},
+  {"v": 5, "t": "Se der à luz uma menina, ficará impura durante duas semanas, como na sua menstruação, e ficará ainda sessenta e seis dias no sangue da sua purificação."},
+  {"v": 6, "t": "Quando se completarem os dias da sua purificação, por filho ou por filha, trará ao sacerdote, à entrada da tenda do encontro, um cordeiro de um ano para holocausto e um pombinho ou uma rola para sacrifício pelo pecado."},
+  {"v": 7, "t": "O sacerdote o apresentará diante do Senhor e fará expiação por ela, e ela ficará purificada do fluxo do seu sangue. Esta é a lei da mulher que dá à luz um menino ou uma menina."},
+  {"v": 8, "t": "Se ela não tiver recursos para um cordeiro, tomará duas rolas ou dois pombinhos, um para holocausto e outro para sacrifício pelo pecado; o sacerdote fará expiação por ela, e ela ficará pura."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 8, "texto": "Foi esta a oferta dos pobres que Maria apresentou na apresentação de Jesus no Templo (Lc 2, 24).", "origem": "projeto antigo"}
+ ],
+ "comentarios": {}
+}
