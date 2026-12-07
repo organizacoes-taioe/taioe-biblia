@@ -23,9 +23,9 @@
   {"v": 10, "t": "Mas toda oblação amassada com azeite, ou seca, pertencerá a todos os filhos de Aarão, em partes iguais."},
   {"s": "A lei do sacrifício de comunhão"},
   {"v": 11, "t": "Esta é a lei do sacrifício de comunhão que se apresenta ao Senhor."},
-  {"v": 12, "t": "Se alguém o oferecer em ação de graças, oferecerá, com o sacrifício de ação de graças, pães ázimos amassados com azeite, obreias ázimas untadas com azeite e flor de farinha embebida, em bolos amassados com azeite."},
-  {"v": 13, "t": "Com bolos de pão fermentado apresentará a sua oferta, junto com o seu sacrifício de comunhão em ação de graças."},
-  {"v": 14, "t": "De cada uma dessas ofertas apresentará um pão como oferta elevada ao Senhor: pertencerá ao sacerdote que derramar o sangue do sacrifício de comunhão."},
+  {"v": 12, "t": "Se alguém o oferecer em ação de graças, oferecerá, com o sacrifício de ação de graças, pães ázimos amassados com azeite, obreias sem fermento untadas com azeite e flor de farinha embebida, em pães amassados com azeite."},
+  {"v": 13, "t": "Com pães de massa fermentada apresentará a sua oferta, junto com o seu sacrifício de comunhão em ação de graças."},
+  {"v": 14, "t": "De cada uma dessas ofertas apresentará um como oferta ao Senhor: pertencerá ao sacerdote que derramar o sangue do sacrifício de comunhão."},
   {"v": 15, "t": "A carne do sacrifício de comunhão em ação de graças será comida no dia em que for oferecida: nada se deixará dela até de manhã."},
   {"v": 16, "t": "Se o sacrifício for oferecido por voto ou como oferta espontânea, será comido no dia em que for oferecido, e o que dele sobrar será comido no dia seguinte;", "np": 1},
   {"v": 17, "t": "mas o que ainda sobrar da carne do sacrifício ao terceiro dia será queimado no fogo."},
@@ -43,16 +43,18 @@
   {"s": "A porção dos sacerdotes"},
   {"v": 28, "t": "O Senhor falou a Moisés, dizendo:"},
   {"v": 29, "t": "Fala aos filhos de Israel: Quem apresentar ao Senhor o seu sacrifício de comunhão trará ao Senhor a sua oferta, tirada do seu sacrifício de comunhão."},
-  {"v": 30, "t": "As suas próprias mãos trarão as ofertas queimadas ao Senhor: trará a gordura com o peito, e moverá o peito com um gesto para a frente e para trás, como oferenda movida diante do Senhor."},
+  {"v": 30, "t": "As suas próprias mãos trarão as ofertas queimadas ao Senhor: trará a gordura com o peito, para movê-lo como oferenda movida diante do Senhor."},
   {"v": 31, "t": "O sacerdote queimará a gordura sobre o altar, mas o peito pertencerá a Aarão e a seus filhos."},
-  {"v": 32, "t": "Dareis também a coxa direita dos vossos sacrifícios de comunhão ao sacerdote, como oferta elevada."},
+  {"v": 32, "t": "Dareis também a coxa direita dos vossos sacrifícios de comunhão ao sacerdote, como oferta."},
   {"v": 33, "t": "Aquele dentre os filhos de Aarão que oferecer o sangue e a gordura dos sacrifícios de comunhão terá a coxa direita como sua porção."},
-  {"v": 34, "t": "Porque o peito da oferenda movida e a coxa da oferta elevada eu os tomei dos filhos de Israel, dos seus sacrifícios de comunhão, e os dei ao sacerdote Aarão e a seus filhos, como direito perpétuo da parte dos filhos de Israel."},
+  {"v": 34, "t": "Porque o peito da oferenda movida e a coxa da oferta eu os tomei dos filhos de Israel, dos seus sacrifícios de comunhão, e os dei ao sacerdote Aarão e a seus filhos, como direito perpétuo da parte dos filhos de Israel."},
   {"v": 35, "t": "Esta é a porção de Aarão e a porção de seus filhos nas ofertas queimadas ao Senhor, desde o dia em que foram apresentados para exercer o sacerdócio do Senhor;"},
-  {"v": 36, "t": "é o que o Senhor ordenou que lhes fosse dado pelos filhos de Israel, desde o dia da sua unção: preceito perpétuo pelas suas gerações."},
+  {"v": 36, "t": "é o que o Senhor ordenou que lhes fosse dado pelos filhos de Israel, desde o dia da sua unção: lei perpétua pelas suas gerações."},
   {"v": 37, "t": "Esta é a lei do holocausto, da oblação, do sacrifício pelo pecado, do sacrifício de reparação, do sacrifício de investidura e do sacrifício de comunhão,"},
   {"v": 38, "t": "que o Senhor prescreveu a Moisés no monte Sinai, no dia em que ordenou aos filhos de Israel que apresentassem as suas ofertas ao Senhor, no deserto do Sinai."}
  ],
- "notas": [],
+ "notas": [
+  {"id": "n01", "v": 30, "apos": "movida", "texto": "A oferenda movida era apresentada a Deus com um movimento das mãos para a frente e para trás.", "origem": "nova, como Êx 29,24: o gesto saiu do texto"}
+ ],
  "comentarios": {}
 }

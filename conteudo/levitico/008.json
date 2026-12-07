@@ -20,10 +20,10 @@
   {"v": 7, "t": "Vestiu em Aarão a túnica, cingiu-o com o cíngulo, revestiu-o do manto, pôs sobre ele o efod, cingiu-o com o cinto do efod e com ele o ajustou."},
   {"v": 8, "t": "Colocou sobre ele o peitoral e no peitoral pôs o Urim e o Tumim."},
   {"v": 9, "t": "Pôs o turbante sobre a sua cabeça e, no turbante, na parte da frente, colocou a lâmina de ouro, o diadema sagrado, como o Senhor ordenara a Moisés."},
-  {"v": 10, "t": "Depois Moisés tomou o óleo da unção, ungiu o tabernáculo e tudo o que nele havia, e os consagrou."},
+  {"v": 10, "t": "Depois Moisés tomou o óleo da unção, ungiu a Morada e tudo o que nele havia, e os consagrou."},
   {"v": 11, "t": "Aspergiu com ele o altar sete vezes, ungiu o altar e todos os seus utensílios, a bacia e a sua base, para os consagrar."},
   {"v": 12, "t": "Derramou do óleo da unção sobre a cabeça de Aarão e o ungiu, para o consagrar."},
-  {"v": 13, "t": "Moisés fez aproximarem-se os filhos de Aarão, vestiu neles as túnicas, cingiu-os com os cíngulos e prendeu-lhes as mitras, como o Senhor ordenara a Moisés."},
+  {"v": 13, "t": "Moisés fez aproximarem-se os filhos de Aarão, vestiu neles as túnicas, cingiu-os com os cíngulos e pôs-lhes os barretes, como o Senhor ordenara a Moisés."},
   {"s": "O novilho pelo pecado e o carneiro do holocausto"},
   {"v": 14, "t": "Fez então trazer o novilho do sacrifício pelo pecado, e Aarão e seus filhos puseram as mãos sobre a cabeça do novilho."},
   {"v": 15, "t": "Moisés o imolou, tomou o sangue e com o dedo o pôs sobre os chifres do altar, ao redor, e purificou o altar; derramou o resto do sangue na base do altar e o consagrou, fazendo por ele expiação."},
@@ -39,20 +39,20 @@
   {"v": 24, "t": "Fez aproximarem-se os filhos de Aarão, pôs do sangue sobre o lóbulo da orelha direita deles, sobre o polegar da sua mão direita e sobre o polegar do seu pé direito, e derramou o resto do sangue ao redor sobre o altar."},
   {"v": 25, "t": "Tomou a gordura, a cauda, toda a gordura que estava sobre as entranhas, o lóbulo do fígado, os dois rins com a sua gordura e a coxa direita."},
   {"v": 26, "t": "Do cesto dos ázimos, que estava diante do Senhor, tomou um pão ázimo, um bolo de pão com azeite e uma obreia, e os pôs sobre as gorduras e sobre a coxa direita."},
-  {"v": 27, "t": "Pôs tudo isso nas mãos de Aarão e nas mãos de seus filhos, e eles moveram tudo com um gesto para a frente e para trás, como oferenda movida diante do Senhor."},
+  {"v": 27, "t": "Pôs tudo isso nas mãos de Aarão e nas mãos de seus filhos, e os moveu como oferenda movida diante do Senhor."},
   {"v": 28, "t": "Depois Moisés os tomou das suas mãos e os queimou sobre o altar, em cima do holocausto: era o sacrifício de investidura, de aroma agradável, oferta queimada ao Senhor."},
-  {"v": 29, "t": "Moisés tomou o peito e o moveu com um gesto para a frente e para trás, como oferenda movida diante do Senhor; do carneiro da investidura, esta foi a porção de Moisés, como o Senhor ordenara a Moisés."},
+  {"v": 29, "t": "Moisés tomou o peito e o moveu como oferenda movida diante do Senhor; do carneiro da investidura, esta foi a porção de Moisés, como o Senhor ordenara a Moisés."},
   {"v": 30, "t": "Moisés tomou do óleo da unção e do sangue que estava sobre o altar, e os aspergiu sobre Aarão e as suas vestes, e igualmente sobre seus filhos e as vestes de seus filhos; e consagrou Aarão e as suas vestes, e com ele seus filhos e as vestes de seus filhos."},
   {"s": "Os sete dias da investidura"},
   {"v": 31, "t": "Moisés disse a Aarão e a seus filhos: Cozinhai a carne à entrada da tenda do encontro; ali a comereis, com o pão que está no cesto da investidura, conforme me foi ordenado: Aarão e seus filhos a comerão."},
   {"v": 32, "t": "O que sobrar da carne e do pão, queimareis no fogo."},
   {"v": 33, "t": "Durante sete dias não saireis da entrada da tenda do encontro, até que se completem os dias da vossa investidura, porque a vossa investidura durará sete dias."},
   {"v": 34, "t": "Como se fez hoje, assim o Senhor ordenou que se faça, para fazer expiação por vós."},
-  {"v": 35, "t": "Ficareis, pois, à entrada da tenda do encontro dia e noite, durante sete dias, e guardareis a observância do Senhor, para que não morrais: assim me foi ordenado."},
+  {"v": 35, "t": "Ficareis, pois, à entrada da tenda do encontro dia e noite, durante sete dias, e cumprireis o encargo do Senhor, para que não morrais: assim me foi ordenado."},
   {"v": 36, "t": "E Aarão e seus filhos fizeram todas as coisas que o Senhor ordenara por meio de Moisés."}
  ],
  "notas": [
-  {"id": "n01", "v": 8, "texto": "Urim e Tumim: objetos guardados no peitoral do sumo sacerdote para consultar a vontade de Deus; o sentido exato dos nomes é incerto, e por isso conservei a transliteração tradicional.", "origem": "projeto antigo"}
+  {"id": "n01", "v": 8, "apos": "Tumim", "texto": "O Urim e o Tumim eram objetos com que se consultava a vontade de Deus, talvez por sorteio.", "origem": "revista do projeto antigo, como Êx 28,30 (sem a nota de língua)"}
  ],
  "comentarios": {}
 }

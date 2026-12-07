@@ -13,9 +13,9 @@
   {"v": 1, "t": "No oitavo dia, Moisés chamou Aarão e seus filhos, e os anciãos de Israel,"},
   {"v": 2, "t": "e disse a Aarão: Toma um bezerro para sacrifício pelo pecado e um carneiro para holocausto, ambos sem defeito, e apresenta-os diante do Senhor."},
   {"v": 3, "t": "E aos filhos de Israel falarás assim: Tomai um bode para sacrifício pelo pecado, um bezerro e um cordeiro, ambos de um ano e sem defeito, para holocausto,"},
-  {"v": 4, "t": "um boi e um carneiro para sacrifício de comunhão, para os imolar diante do Senhor, e uma oblação amassada com azeite; porque hoje o Senhor aparecerá a vós."},
+  {"v": 4, "t": "um boi e um carneiro para sacrifício de comunhão, para os imolar diante do Senhor, e uma oblação amassada com azeite; porque hoje o Senhor vos aparecerá."},
   {"v": 5, "t": "Levaram, pois, diante da tenda do encontro o que Moisés ordenara, e toda a comunidade se aproximou e ficou de pé diante do Senhor."},
-  {"v": 6, "t": "E Moisés disse: Isto é o que o Senhor vos ordenou; fazei-o, e a glória do Senhor aparecerá a vós."},
+  {"v": 6, "t": "E Moisés disse: Isto é o que o Senhor vos ordenou; fazei-o, e a glória do Senhor vos aparecerá."},
   {"v": 7, "t": "Depois Moisés disse a Aarão: Aproxima-te do altar, faze o teu sacrifício pelo pecado e o teu holocausto, e faze expiação por ti e pelo povo; faze também a oferta do povo e faze expiação por ele, como o Senhor ordenou."},
   {"s": "Os sacrifícios por Aarão e pelo povo"},
   {"v": 8, "t": "Aarão aproximou-se do altar e imolou o bezerro do sacrifício pelo seu pecado."},
@@ -31,12 +31,14 @@
   {"v": 18, "t": "Imolou também o boi e o carneiro do sacrifício de comunhão do povo; os filhos de Aarão entregaram-lhe o sangue, e ele o derramou ao redor sobre o altar."},
   {"v": 19, "t": "As gorduras do boi e do carneiro, a cauda, a gordura que cobre as entranhas, os rins e o lóbulo do fígado,"},
   {"v": 20, "t": "puseram essas gorduras sobre os peitos, e ele queimou as gorduras sobre o altar."},
-  {"v": 21, "t": "Quanto aos peitos e à coxa direita, Aarão os moveu com um gesto para a frente e para trás, como oferenda movida diante do Senhor, conforme Moisés ordenara."},
+  {"v": 21, "t": "Quanto aos peitos e à coxa direita, Aarão os moveu como oferenda movida diante do Senhor, como Moisés ordenara."},
   {"s": "A bênção e o fogo do Senhor"},
   {"v": 22, "t": "Depois Aarão levantou as mãos para o povo e o abençoou; e, tendo terminado o sacrifício pelo pecado, o holocausto e o sacrifício de comunhão, desceu do altar."},
   {"v": 23, "t": "Moisés e Aarão entraram na tenda do encontro; ao sair, abençoaram o povo, e a glória do Senhor apareceu a todo o povo."},
   {"v": 24, "t": "Um fogo saiu de diante do Senhor e consumiu, sobre o altar, o holocausto e as gorduras. Vendo isto, todo o povo soltou gritos de júbilo e caiu com o rosto por terra."}
  ],
- "notas": [],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "dia", "texto": "O dia seguinte aos sete dias da investidura dos sacerdotes (Lv 8,33).", "origem": "nova"}
+ ],
  "comentarios": {}
 }
