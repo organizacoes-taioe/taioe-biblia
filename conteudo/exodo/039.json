@@ -1,0 +1,210 @@
+{
+ "livro": "exodo",
+ "cap": 39,
+ "estado": "em preparo",
+ "atualizado": "2026-12-07",
+ "trechos": [
+  {
+   "id": "1",
+   "titulo": "As vestes sacerdotais",
+   "de": 1
+  },
+  {
+   "id": "2",
+   "titulo": "A obra é entregue a Moisés",
+   "de": 32
+  }
+ ],
+ "texto": [
+  {
+   "s": "As vestes sacerdotais"
+  },
+  {
+   "v": 1,
+   "t": "Com a púrpura violeta, a púrpura escarlate e o carmesim fizeram as vestes tecidas para o serviço no santuário; e fizeram as vestes sagradas de Aarão, como o Senhor tinha ordenado a Moisés."
+  },
+  {
+   "v": 2,
+   "t": "Fizeram o efod de ouro, de púrpura violeta, de púrpura escarlate, de carmesim e de linho fino retorcido,",
+   "np": 1
+  },
+  {
+   "v": 3,
+   "t": "Bateram o ouro em lâminas e as cortaram em fios, para entretecê-los com a púrpura violeta, a púrpura escarlate, o carmesim e o linho fino, obra de artista."
+  },
+  {
+   "v": 4,
+   "t": "Fizeram para o efod ombreiras, presas às suas duas extremidades, para que se unisse,"
+  },
+  {
+   "v": 5,
+   "t": "e o cinto que vai por cima do efod para o ajustar, do mesmo trabalho e formando uma só peça com ele: de ouro, de púrpura violeta, de púrpura escarlate, de carmesim e de linho fino retorcido, como o Senhor tinha ordenado a Moisés."
+  },
+  {
+   "v": 6,
+   "t": "Prepararam também as duas pedras de ônix, engastadas em filigrana de ouro e gravadas como se grava um sinete, com os nomes dos filhos de Israel;",
+   "np": 1
+  },
+  {
+   "v": 7,
+   "t": "e as puseram sobre as ombreiras do efod, como pedras de memorial para os filhos de Israel, como o Senhor tinha ordenado a Moisés."
+  },
+  {
+   "v": 8,
+   "t": "Fizeram o peitoral, obra de artista, como a obra do efod: de ouro, de púrpura violeta, de púrpura escarlate, de carmesim e de linho fino retorcido;",
+   "np": 1
+  },
+  {
+   "v": 9,
+   "t": "era quadrado e duplo, de um palmo de comprimento e um palmo de largura."
+  },
+  {
+   "v": 10,
+   "t": "Engastaram nele quatro fileiras de pedras: na primeira fileira, um sárdio, um topázio e uma esmeralda;",
+   "np": 1
+  },
+  {
+   "v": 11,
+   "t": "na segunda fileira, um carbúnculo, uma safira e um diamante;"
+  },
+  {
+   "v": 12,
+   "t": "na terceira fileira, um jacinto, uma ágata e uma ametista;"
+  },
+  {
+   "v": 13,
+   "t": "na quarta fileira, um crisólito, um ônix e um jaspe. Estavam engastadas em filigrana de ouro, cada uma no seu engaste."
+  },
+  {
+   "v": 14,
+   "t": "As pedras correspondiam aos nomes dos filhos de Israel: eram doze, segundo os seus nomes; cada uma tinha gravado, como num sinete, o nome de uma das doze tribos."
+  },
+  {
+   "v": 15,
+   "t": "Fizeram para o peitoral correntinhas de ouro puro, trançadas como cordões,"
+  },
+  {
+   "v": 16,
+   "t": "e dois engastes de filigrana de ouro e duas argolas de ouro, e puseram as duas argolas nas duas extremidades do peitoral;"
+  },
+  {
+   "v": 17,
+   "t": "prenderam as duas correntinhas de ouro às duas argolas, nas extremidades do peitoral;"
+  },
+  {
+   "v": 18,
+   "t": "e prenderam as outras duas pontas das correntinhas aos dois engastes, nas ombreiras do efod, na parte da frente."
+  },
+  {
+   "v": 19,
+   "t": "Fizeram também duas argolas de ouro e as puseram nas duas extremidades inferiores do peitoral, na borda interior, voltada para o efod, como o Senhor tinha ordenado a Moisés."
+  },
+  {
+   "v": 20,
+   "t": "Fizeram mais duas argolas de ouro e as puseram na parte de baixo das duas ombreiras do efod, na frente, junto à costura, por cima do cinto do efod.",
+   "np": 1
+  },
+  {
+   "v": 21,
+   "t": "Prenderam o peitoral pelas suas argolas às argolas do efod com um cordão de púrpura violeta, para que ficasse por cima do cinto do efod e não se separasse do efod, como o Senhor tinha ordenado a Moisés."
+  },
+  {
+   "v": 22,
+   "t": "Fizeram o manto do efod, obra de tecelão, todo de púrpura violeta,",
+   "np": 1
+  },
+  {
+   "v": 23,
+   "t": "com uma abertura no meio, como a abertura de uma couraça, e ao redor da abertura uma borda, para que não se rasgasse."
+  },
+  {
+   "v": 24,
+   "t": "Na orla inferior do manto fizeram romãs de púrpura violeta, de púrpura escarlate e de carmesim, de fios retorcidos,"
+  },
+  {
+   "v": 25,
+   "t": "e campainhas de ouro puro, que puseram entre as romãs, ao redor de toda a orla do manto:"
+  },
+  {
+   "v": 26,
+   "t": "uma campainha e uma romã, uma campainha e uma romã, ao redor de toda a orla do manto, para o ministério, como o Senhor tinha ordenado a Moisés."
+  },
+  {
+   "v": 27,
+   "t": "Fizeram também as túnicas de linho fino, obra de tecelão, para Aarão e para os seus filhos,",
+   "np": 1
+  },
+  {
+   "v": 28,
+   "t": "o turbante de linho fino, os barretes de linho fino com os seus enfeites, e os calções de linho, de linho fino retorcido,"
+  },
+  {
+   "v": 29,
+   "t": "e o cíngulo de linho fino retorcido, de púrpura violeta, de púrpura escarlate e de carmesim, obra de bordador, como o Senhor tinha ordenado a Moisés."
+  },
+  {
+   "v": 30,
+   "t": "Fizeram também a lâmina do diadema sagrado, de ouro puro, e gravaram nela, como se grava um sinete: Consagrado ao Senhor;",
+   "np": 1
+  },
+  {
+   "v": 31,
+   "t": "e lhe puseram um cordão de púrpura violeta, para prendê-la por cima do turbante, como o Senhor tinha ordenado a Moisés."
+  },
+  {
+   "s": "A obra é entregue a Moisés"
+  },
+  {
+   "v": 32,
+   "t": "Assim foi concluída toda a obra da Morada, da tenda do encontro; os filhos de Israel fizeram tudo como o Senhor tinha ordenado a Moisés: assim o fizeram."
+  },
+  {
+   "v": 33,
+   "t": "Levaram a Moisés a Morada, a tenda e todos os seus utensílios: os colchetes, as tábuas, os travessões, as colunas e as bases;",
+   "np": 1
+  },
+  {
+   "v": 34,
+   "t": "a cobertura de peles de carneiro tingidas de vermelho, a cobertura de peles finas e o véu que encobre a arca;"
+  },
+  {
+   "v": 35,
+   "t": "a arca do Testemunho com os seus varais e o propiciatório;"
+  },
+  {
+   "v": 36,
+   "t": "a mesa com todos os seus utensílios e os pães da proposição;"
+  },
+  {
+   "v": 37,
+   "t": "o candelabro de ouro puro, com as suas lâmpadas em ordem e todos os seus utensílios, e o azeite para o candelabro;"
+  },
+  {
+   "v": 38,
+   "t": "o altar de ouro, o óleo da unção, o incenso aromático e o véu da entrada da tenda;"
+  },
+  {
+   "v": 39,
+   "t": "o altar de bronze com a sua grelha de bronze, os seus varais e todos os seus utensílios; a bacia com a sua base;"
+  },
+  {
+   "v": 40,
+   "t": "as cortinas do átrio, as suas colunas e as suas bases, o véu da porta do átrio, as suas cordas e as suas estacas, e todos os utensílios do serviço da Morada, para a tenda do encontro;"
+  },
+  {
+   "v": 41,
+   "t": "as vestes tecidas para o serviço no santuário, as vestes sagradas do sacerdote Aarão e as vestes dos seus filhos, para exercerem o sacerdócio."
+  },
+  {
+   "v": 42,
+   "t": "Os filhos de Israel fizeram toda a obra exatamente como o Senhor tinha ordenado a Moisés.",
+   "np": 1
+  },
+  {
+   "v": 43,
+   "t": "Moisés viu toda a obra, e eis que a tinham feito como o Senhor tinha ordenado; assim a tinham feito. E Moisés os abençoou."
+  }
+ ],
+ "notas": [],
+ "comentarios": {}
+}
