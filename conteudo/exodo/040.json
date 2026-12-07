@@ -4,196 +4,146 @@
  "estado": "em preparo",
  "atualizado": "2026-12-07",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "A ordem de levantar a Morada",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "A Morada é levantada",
-   "de": 17
-  },
-  {
-   "id": "3",
-   "titulo": "A glória do Senhor enche a Morada",
-   "de": 34
-  }
+  {"id": "1", "titulo": "A ordem de levantar a Morada", "de": 1},
+  {"id": "2", "titulo": "A Morada é levantada", "de": 17},
+  {"id": "3", "titulo": "A glória do Senhor enche a Morada", "de": 34}
  ],
  "texto": [
-  {
-   "s": "A ordem de levantar a Morada"
-  },
-  {
-   "v": 1,
-   "t": "O Senhor falou a Moisés e disse:"
-  },
-  {
-   "v": 2,
-   "t": "No primeiro dia do primeiro mês, levantarás a Morada, a tenda do encontro;"
-  },
-  {
-   "v": 3,
-   "t": "porás nela a arca do Testemunho e cobrirás a arca com o véu."
-  },
-  {
-   "v": 4,
-   "t": "Trarás a mesa e disporás sobre ela o que nela se dispõe; trarás o candelabro e acenderás as suas lâmpadas."
-  },
-  {
-   "v": 5,
-   "t": "Porás o altar de ouro, o do incenso, diante da arca do Testemunho, e porás o véu da entrada da Morada."
-  },
-  {
-   "v": 6,
-   "t": "Porás o altar dos holocaustos diante da entrada da Morada, da tenda do encontro,"
-  },
-  {
-   "v": 7,
-   "t": "porás a bacia entre a tenda do encontro e o altar, e lhe porás água."
-  },
-  {
-   "v": 8,
-   "t": "Levantarás o átrio ao redor e porás o véu da porta do átrio."
-  },
-  {
-   "v": 9,
-   "t": "Tomarás o óleo da unção e ungirás a Morada e tudo o que nela está; tu a consagrarás com todos os seus utensílios, e ela será santa."
-  },
-  {
-   "v": 10,
-   "t": "Ungirás também o altar dos holocaustos e todos os seus utensílios; consagrarás o altar, e ele será santíssimo."
-  },
-  {
-   "v": 11,
-   "t": "Ungirás a bacia com a sua base e a consagrarás."
-  },
-  {
-   "v": 12,
-   "t": "Farás Aarão e os seus filhos aproximarem-se da entrada da tenda do encontro e os lavarás com água;"
-  },
-  {
-   "v": 13,
-   "t": "vestirás Aarão com as vestes sagradas, o ungirás e o consagrarás, para que exerça o sacerdócio em minha honra."
-  },
-  {
-   "v": 14,
-   "t": "Farás os seus filhos aproximarem-se e os vestirás com as túnicas,"
-  },
-  {
-   "v": 15,
-   "t": "e os ungirás como ungiste o pai deles, para que exerçam o sacerdócio em minha honra; e a unção lhes dará um sacerdócio perpétuo, de geração em geração."
-  },
-  {
-   "v": 16,
-   "t": "Moisés fez tudo o que o Senhor lhe tinha ordenado: assim fez.",
-   "np": 1
-  },
-  {
-   "s": "A Morada é levantada"
-  },
-  {
-   "v": 17,
-   "t": "No primeiro dia do primeiro mês do segundo ano, a Morada foi levantada."
-  },
-  {
-   "v": 18,
-   "t": "Moisés levantou a Morada: pôs as suas bases, colocou as suas tábuas, pôs os seus travessões e ergueu as suas colunas;"
-  },
-  {
-   "v": 19,
-   "t": "estendeu a tenda sobre a Morada e pôs por cima dela a cobertura da tenda, como o Senhor tinha ordenado a Moisés."
-  },
-  {
-   "v": 20,
-   "t": "Tomou o Testemunho e o pôs na arca, colocou os varais na arca e pôs o propiciatório sobre ela."
-  },
-  {
-   "v": 21,
-   "t": "Levou a arca para dentro da Morada, pôs o véu que a encobre e cobriu com ele a arca do Testemunho, como o Senhor tinha ordenado a Moisés.",
-   "np": 1
-  },
-  {
-   "v": 22,
-   "t": "Pôs a mesa na tenda do encontro, do lado norte da Morada, fora do véu,"
-  },
-  {
-   "v": 23,
-   "t": "e dispôs sobre ela os pães da proposição diante do Senhor, como o Senhor tinha ordenado a Moisés."
-  },
-  {
-   "v": 24,
-   "t": "Pôs o candelabro na tenda do encontro, defronte da mesa, do lado sul da Morada,"
-  },
-  {
-   "v": 25,
-   "t": "e acendeu as lâmpadas diante do Senhor, como o Senhor tinha ordenado a Moisés."
-  },
-  {
-   "v": 26,
-   "t": "Pôs o altar de ouro na tenda do encontro, diante do véu,"
-  },
-  {
-   "v": 27,
-   "t": "e queimou sobre ele o incenso aromático, como o Senhor tinha ordenado a Moisés."
-  },
-  {
-   "v": 28,
-   "t": "Pôs o véu da entrada da Morada,",
-   "np": 1
-  },
-  {
-   "v": 29,
-   "t": "e colocou o altar dos holocaustos à entrada da Morada, da tenda do encontro, e ofereceu sobre ele o holocausto e a oblação, como o Senhor tinha ordenado a Moisés."
-  },
-  {
-   "v": 30,
-   "t": "Pôs a bacia entre a tenda do encontro e o altar, e a encheu de água;"
-  },
-  {
-   "v": 31,
-   "t": "e Moisés, Aarão e os seus filhos lavavam nela as mãos e os pés;"
-  },
-  {
-   "v": 32,
-   "t": "lavavam-se quando entravam na tenda do encontro e quando se aproximavam do altar, como o Senhor tinha ordenado a Moisés."
-  },
-  {
-   "v": 33,
-   "t": "Levantou o átrio ao redor da Morada e do altar e pôs o véu da porta do átrio. Assim Moisés terminou a obra.",
-   "np": 1
-  },
-  {
-   "s": "A glória do Senhor enche a Morada"
-  },
-  {
-   "v": 34,
-   "t": "Então a nuvem cobriu a tenda do encontro, e a glória do Senhor encheu a Morada."
-  },
-  {
-   "v": 35,
-   "t": "Moisés não podia entrar na tenda do encontro, porque a nuvem pousava sobre ela, e a glória do Senhor enchia a Morada."
-  },
-  {
-   "v": 36,
-   "t": "Sempre que a nuvem se levantava de cima da Morada, os filhos de Israel partiam, em todas as suas etapas;"
-  },
-  {
-   "v": 37,
-   "t": "mas, se a nuvem não se levantava, não partiam até o dia em que ela se levantasse."
-  },
-  {
-   "v": 38,
-   "t": "Pois de dia a nuvem do Senhor estava sobre a Morada, e de noite havia fogo nela, aos olhos de toda a casa de Israel, em todas as etapas da sua viagem."
-  }
+  {"s": "A ordem de levantar a Morada"},
+  {"v": 1, "t": "O Senhor falou a Moisés e disse:"},
+  {"v": 2, "t": "No primeiro dia do primeiro mês, levantarás a Morada, a tenda do encontro;"},
+  {"v": 3, "t": "porás nela a arca do Testemunho e cobrirás a arca com o véu."},
+  {"v": 4, "t": "Trarás a mesa e disporás sobre ela o que nela se dispõe; trarás o candelabro e acenderás as suas lâmpadas."},
+  {"v": 5, "t": "Porás o altar de ouro, o do incenso, diante da arca do Testemunho, e porás o véu da entrada da Morada."},
+  {"v": 6, "t": "Porás o altar dos holocaustos diante da entrada da Morada, da tenda do encontro,"},
+  {"v": 7, "t": "porás a bacia entre a tenda do encontro e o altar, e lhe porás água."},
+  {"v": 8, "t": "Levantarás o átrio ao redor e porás o véu da porta do átrio."},
+  {"v": 9, "t": "Tomarás o óleo da unção e ungirás a Morada e tudo o que nela está; tu a consagrarás com todos os seus utensílios, e ela será santa."},
+  {"v": 10, "t": "Ungirás também o altar dos holocaustos e todos os seus utensílios; consagrarás o altar, e ele será santíssimo."},
+  {"v": 11, "t": "Ungirás a bacia com a sua base e a consagrarás."},
+  {"v": 12, "t": "Farás Aarão e os seus filhos aproximarem-se da entrada da tenda do encontro e os lavarás com água;"},
+  {"v": 13, "t": "vestirás Aarão com as vestes sagradas, o ungirás e o consagrarás, para que exerça o sacerdócio em minha honra."},
+  {"v": 14, "t": "Farás os seus filhos aproximarem-se e os vestirás com as túnicas,"},
+  {"v": 15, "t": "e os ungirás como ungiste o pai deles, para que exerçam o sacerdócio em minha honra; e a unção lhes dará um sacerdócio perpétuo, de geração em geração."},
+  {"v": 16, "t": "Moisés fez tudo o que o Senhor lhe tinha ordenado: assim fez.", "np": 1},
+  {"s": "A Morada é levantada"},
+  {"v": 17, "t": "No primeiro dia do primeiro mês do segundo ano, a Morada foi levantada."},
+  {"v": 18, "t": "Moisés levantou a Morada: pôs as suas bases, colocou as suas tábuas, pôs os seus travessões e ergueu as suas colunas;"},
+  {"v": 19, "t": "estendeu a tenda sobre a Morada e pôs por cima dela a cobertura da tenda, como o Senhor tinha ordenado a Moisés."},
+  {"v": 20, "t": "Tomou o Testemunho e o pôs na arca, colocou os varais na arca e pôs o propiciatório sobre ela."},
+  {"v": 21, "t": "Levou a arca para dentro da Morada, pôs o véu que a encobre e cobriu com ele a arca do Testemunho, como o Senhor tinha ordenado a Moisés.", "np": 1},
+  {"v": 22, "t": "Pôs a mesa na tenda do encontro, do lado norte da Morada, fora do véu,"},
+  {"v": 23, "t": "e dispôs sobre ela os pães da proposição diante do Senhor, como o Senhor tinha ordenado a Moisés."},
+  {"v": 24, "t": "Pôs o candelabro na tenda do encontro, defronte da mesa, do lado sul da Morada,"},
+  {"v": 25, "t": "e acendeu as lâmpadas diante do Senhor, como o Senhor tinha ordenado a Moisés."},
+  {"v": 26, "t": "Pôs o altar de ouro na tenda do encontro, diante do véu,"},
+  {"v": 27, "t": "e queimou sobre ele o incenso aromático, como o Senhor tinha ordenado a Moisés."},
+  {"v": 28, "t": "Pôs o véu da entrada da Morada,", "np": 1},
+  {"v": 29, "t": "e colocou o altar dos holocaustos à entrada da Morada, da tenda do encontro, e ofereceu sobre ele o holocausto e a oblação, como o Senhor tinha ordenado a Moisés."},
+  {"v": 30, "t": "Pôs a bacia entre a tenda do encontro e o altar, e a encheu de água;"},
+  {"v": 31, "t": "e Moisés, Aarão e os seus filhos lavavam nela as mãos e os pés;"},
+  {"v": 32, "t": "lavavam-se quando entravam na tenda do encontro e quando se aproximavam do altar, como o Senhor tinha ordenado a Moisés."},
+  {"v": 33, "t": "Levantou o átrio ao redor da Morada e do altar e pôs o véu da porta do átrio. Assim Moisés terminou a obra.", "np": 1},
+  {"s": "A glória do Senhor enche a Morada"},
+  {"v": 34, "t": "Então a nuvem cobriu a tenda do encontro, e a glória do Senhor encheu a Morada."},
+  {"v": 35, "t": "Moisés não podia entrar na tenda do encontro, porque a nuvem pousava sobre ela, e a glória do Senhor enchia a Morada."},
+  {"v": 36, "t": "Sempre que a nuvem se levantava de cima da Morada, os filhos de Israel partiam, em todas as suas etapas;"},
+  {"v": 37, "t": "mas, se a nuvem não se levantava, não partiam até o dia em que ela se levantasse."},
+  {"v": 38, "t": "Pois de dia a nuvem do Senhor estava sobre a Morada, e de noite havia fogo nela, aos olhos de toda a casa de Israel, em todas as etapas da sua viagem."}
  ],
  "notas": [
-  {
-   "v": 17,
-   "texto": "Um ano depois da saída do Egito.",
-   "id": "n01",
-   "origem": "projeto antigo, revista (Êx 36–40)"
-  }
+  {"v": 17, "texto": "Um ano depois da saída do Egito.", "id": "n01", "origem": "projeto antigo, revista (Êx 36–40)"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "primeiro",
+     "titulo": "«No primeiro dia do primeiro mês»: a primavera da criação e da graça",
+     "versiculos": [2],
+     "itens": [
+      {"id": "teodoreto-q-exodo-72-primeiro-dia-do-primeiro-mes", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Questões sobre o Octateuco: Êxodo (Quaestiones in Octateuchum, In Exodum)", "passagem": "pergunta 72 (PG 80, 225 ss. (texto da ed. Fernández Marcos–Sáenz-Badillos, Madri 1979, na edição digital da khazarzar))", "texto": "«Por que Deus mandou levantar a Morada no primeiro dia do primeiro mês? Porque foi nessa época que ele criou o mundo, […] Ao começar a primavera, os prados florescem, as searas ondulam e as árvores dão fruto. Por isso, nessa mesma época libertou Israel da escravidão do Egito; nela o arcanjo Gabriel levou à santa Virgem a boa-nova do parto extraordinário; e nela também o Senhor Cristo sofreu a Paixão que salva.»", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Quaestiones%20in%20Octateuchum.pdf", "original": "Διὰ τί τῇ νουμηνίᾳ τοῦ πρώτου μηνὸς στῆσαι τὴν σκηνὴν προσέταξεν ὁ Θεός; Ἐπειδὴ κατὰ τοῦτον τὸν καιρὸν τὴν κτίσιν ἐδημιούργησε, [...] ἀρχομένου δὲ τοῦ ἔαρος, καὶ οἱ λειμῶνες ἀνθοῦσι καὶ κυμαίνει τὰ λήϊα καὶ τὰ δένδρα φύει καρπόν. [...] διά τοι τοῦτο καὶ τὸν Ἰσραὴλ κατὰ τουτονὶ τὸν καιρὸν ἠλευθέρωσε τῆς αἰγυπτίων δουλείας· καὶ τῇ ἁγίᾳ παρθένῳ Γαβριὴλ ὁ ἀρχάγγελος ἐκόμισε τῶν παραδόξων ὠδίνων τὰ εὐαγγέλια. κατὰ τοῦτον τὸν καιρὸν καὶ ὁ δεσπότης Χριστὸς τὸ σωτήριον ὑπέμεινε πάθος."},
+      {"id": "rabano-ex-4-24-o-primeiro-mes-do-segundo-ano", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentário ao Êxodo (Commentaria in Exodum)", "passagem": "Comentário ao Êxodo IV, 24 (PL 108, 245A–245C)", "texto": "«“Assim, no primeiro mês do segundo ano, no primeiro dia do mês, a Morada foi colocada, e Moisés a levantou”, etc. Que significa levantar-se a Morada no primeiro mês do segundo ano, no primeiro dia do mês, senão a construção da Igreja pela vinda de Cristo? Toma, pois, o primeiro ano como todo o tempo da Lei anterior à encarnação do nosso Salvador, e entende o segundo ano como o tempo que vai da vinda do mediador entre Deus e os homens até a consumação dos séculos. É como se a Morada fosse levantada no primeiro mês, no primeiro dia do mês, quando, no começo da graça, toda a ornamentação da Igreja é construída pelo nosso Redentor, e se mostra às almas fiéis, pela voz do Evangelho, qual é a beleza da nova Jerusalém, esposa do Rei celeste, que desce do céu. Depois, isto é, na ressurreição dos vivos e dos mortos, será manifestado em plena visão aquele que agora se esconde em enigma.»", "link": "https://mlat.uzh.ch/browser/cps_2.RabMau.CoInEx", "original": "Igitur mense primo anni secundi, in primo die mensis collocatum est tabernaculum, erexitque illud Moyses, et reliqua. Quod autem primo mense anni secundi, primo die mensis erigitur tabernaculum, quid significat, nisi constructionem Ecclesiae per adventum Christi? Primum ergo annum, omne tempus legis ante incarnationem Salvatoris nostri accipe, ut secundus annus ab adventu mediatoris Dei et hominum, usque ad consummationem saeculi intelligatur. Quasi ergo primo mense, prima die mensis tabernaculum erigitur, cum in initio gratiae per Redemptorem nostrum omnis Ecclesiae ornatus construitur, ac decor novae Jerusalem, sponsae videlicet coelestis regis qui de coelo descendit, qualis sit fidelibus animabus tonante Evangelio, demonstratur. Post autem, hoc est in resurrectione vivorum et mortuorum, jam manifestabitur specie, qui nunc latet in aenigmate."}
+     ]
+    },
+    {
+     "id": "uncao",
+     "titulo": "A Morada e Aarão ungidos: a santificação que vem do Ungido",
+     "versiculos": [9, 15],
+     "itens": [
+      {"id": "cirilo-alex-adorat-11-a-uncao-da-morada-e-cristo", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Sobre a adoração e o culto em espírito e verdade (De adoratione et cultu in spiritu et veritate), diálogo com Paládio, livro 11", "passagem": "livro 11, PG 68, 689–692 (PG 68, 689–692 (texto digital da khazarzar, que segue a PG))", "texto": "«Terminadas todas as obras e postas as peças sagradas, cada uma no lugar que mais lhe convinha, Deus mandou que fossem santificadas, elas e a Morada, dizendo ao admirável Moisés: “Tomarás o óleo da unção, ungirás a Morada e tudo o que nela está, e a santificarás com todos os seus utensílios, e eles serão santos. Ungirás o altar dos holocaustos e todos os seus utensílios, e santificarás o altar, e o altar será santíssimo.” Vês ungidos com o óleo santo a arca, a mesa, o candelabro e o altar de ouro do incenso; um longo discurso já nos mostrou que todas essas peças figuram o Emanuel. […] Entende, pois, o que Davi canta, falando a ele: “Amaste a justiça e odiaste a iniquidade; por isso Deus, o teu Deus, te ungiu com óleo de alegria, acima dos teus companheiros.” E Paulo escreve: “Aquele que santifica e os que são santificados vêm todos de um só.” […] Deve-se saber que, segundo a reta doutrina, ele mesmo, que como Deus é para todos os outros o dispensador e o doador da santificação, é santificado, junto conosco, para Deus Pai, segundo a humanidade; e é isso o que se chama esvaziamento. Pois aquele que é santo por natureza, enquanto Deus, diz-se que precisou de Deus que santifica; e o bem-aventurado Pedro o afirma: “Jesus de Nazaré, a quem Deus ungiu com o Espírito Santo.” A unção, portanto, refere-se à humanidade, e a santificação à carne, que não é santa por natureza, mas por participação, vinda de Deus: de fora vem a santificação às criaturas, enriquecidas da graça por adoção.»", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/De%20adoratione%20et%20cultu%20in%20spiritu%20et%20veritate.pdf", "original": "Συμπεπερασμένων τοιγαροῦν τῶν ἔργων ἁπάντων, καὶ ἐν τόπῳ τῷ ἑκάστῳ πρεπωδεστάτῳ τῶν ἱερῶν σκευῶν εὖ μάλα συντεθειμένων, ἁγιάζεσθαι δεῖν αὐτά τε καὶ τὴν σκηνὴν διετύπου Θεὸς, οὕτω λέγων τῷ θεσπεσίῳ Μωσῇ· «Καὶ λήψῃ τὸ ἔλαιον τοῦ χρίσματος, καὶ χρίσεις τὴν σκηνὴν, καὶ πάντα τὰ ἐν αὐτῇ, καὶ ἁγιάσεις αὐτὴν, καὶ πάντα τὰ σκεύη αὐτῆς, καὶ ἔσται ἅγια. Καὶ χρίσεις τὸ θυσιαστήριον τῶν καρπωμάτων, καὶ πάντα τὰ ἐν αὐτῷ σκεύη, καὶ ἁγιάσεις τὸ θυσιαστήριον, καὶ ἔσται τὸ θυσιαστήριον Ἅγιον ἁγίων.» Ἐλαίῳ δὴ οὖν τῷ ἁγίῳ καταχριουμένην ὁρᾷς τήν τε κιβωτὸν, καὶ μέντοι τὴν τράπεζαν, καὶ τὴν λυχνίαν ἐπ' αὐτῇ, καὶ τὸ χρυσοῦν ἔτι θυμιατήριον· καί τοι γὰρ πάντων μακρὸς ἡμῖν διεσάφησεν ἤδη λόγος ἀνατυπούμενον τὸν Ἐμμανουήλ. [...] Σύνες δὴ οὖν ἄρα τὸ διὰ φωνῆς τοῦ Δαβὶδ, ὡς πρὸς αὐτὸν ὑμνούμενον· «Ἠγάπησας δικαιοσύνην, καὶ ἐμίσησας ἀδικίαν. Διὰ τοῦτο ἔχρισέ σε Θεὸς, ὁ Θεός σου, ἔλαιον ἀγαλλιάσεως παρὰ τοὺς μετόχους σου.» Γράφει δὲ καὶ ὁ Παῦλος, «ὅ τε γὰρ ἁγιάζων καὶ οἱ ἁγιαζόμενοι, ἐξ ἑνὸς πάντες.» [...] Ἰστέον δὲ, ὅτι κατὰ τὸν ἀμωμήτως ἔχοντα λόγον, αὐτὸς ὑπάρχων ὁ τοῖς ἄλλοις ἅπασιν ἁγιασμοῦ χορηγὸς καὶ συνδοτὴρ, ὡς Θεὸς, τῷ Θεῷ καὶ Πατρὶ, μεθ' ἡμῶν ἁγιάζεται κατὰ τὸ ἀνθρώπινον· καὶ τοῦτό ἐστιν ἡ λεγομένη κένωσις. Ὁ γὰρ ἅγιος κατὰ φύσιν ὡς Θεὸς, δεδεῆσθαι λέγεται τοῦ ἁγιάζοντος Θεοῦ· καὶ τοῦτό φησιν ὁ μακάριος Πέτρος· «Ἵνα τὸν ἀπὸ Ναζαρὲτ, ὡς ἔχρισεν αὐτὸν ὁ Θεὸς Πνεύματι ἁγίῳ.» Οὐκοῦν περὶ τὸ ἀνθρώπινον ἡ χρίσις, καὶ τῆς σαρκὸς ὁ ἁγιασμὸς, τῆς οὐ κατὰ φύσιν ἁγίας, ἀλλ' ὡς ἐν μεθέξει τῇ παρὰ Θεοῦ· θύραθεν γὰρ τοῖς κτίσμασιν ὁ ἁγιασμὸς, καὶ εἰσποιητῶς παρὰ Θεοῦ καταπλουτοῦσι τὴν χάριν."},
+      {"id": "aldobrandino-sermoes-1-9-lavados-vestidos-ungidos", "autor": "Aldobrandino de Cavalcanti", "sobre": "frade dominicano, bispo de Orvieto (m. 1279); não canonizado", "obra": "Sermões dominicais (Sermones dominicales)", "passagem": "parte 1, n. 9 (sobre 1Cor 4,1: «ministros de Cristo») (ed. Parma, 1864, Corpus Thomisticum, [88514])", "texto": "«O Senhor exige ainda três coisas dos servos: primeiro, que sejam purificados de toda mancha de pecado; segundo, que sejam ornados de todas as virtudes; terceiro, que sejam adornados pela dignidade dos costumes. […] Sobre estas três coisas diz Êxodo 40: “Aproxima Aarão e os seus filhos, para que me sirvam, e, depois de lavá-los com água, reveste-os com as vestes sagradas, para que a unção deles lhes seja proveitosa”. Na lavagem está a pureza; nas vestes sagradas, a variedade das virtudes; na unção, a dignidade dos costumes, porque dela sai o bom odor da fama.»", "link": "https://www.corpusthomisticum.org/xaw1.html#88514", "original": "Sunt iterum tria quae requirit dominus in servis. Primum, ut sint ab omni sorde peccati mundati; secundum, ut sint omnibus virtutibus ornati; tertium, ut sint morum honestate decorati. [...] De his tribus, Exod. 40: applica Aaron et filios ejus, ut ministrent mihi, et lotos aqua indues sacris vestibus, ut unctio eorum proficiat. In lotione vero puritas, in sacris vestibus eorum virtutum varietas, in unctione eorum honestas, quia ex ea egreditur odor bonae famae"}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "levantou",
+     "titulo": "Deus mostrou, Beseleel fez, Moisés levantou: a Morada e a Encarnação",
+     "versiculos": [17, 18],
+     "itens": [
+      {"id": "nazianzeno-or-44-2-a-morada-dedicada", "autor": "São Gregório Nazianzeno", "sobre": "bispo de Constantinopla (c. 329–390), Doutor da Igreja", "obra": "Discurso 44, no novo domingo (In novam Dominicam)", "passagem": "Disc. 44, 2 (PG 36, 608–609 (texto digital da khazarzar, que segue a PG))", "texto": "«A tenda do encontro é dedicada, e com grande magnificência: Deus a mostrou, Beseleel a executou e Moisés a levantou. Dedica-se o reino de Davi, e não uma só vez: primeiro ele foi ungido, depois proclamado rei. Houve a dedicação em Jerusalém, e era inverno, o da incredulidade, e Jesus estava presente: Deus e templo, Deus eterno e templo recente, que se desfaz no mesmo dia e ressurge ao terceiro dia e permanece pelos séculos, para que eu seja salvo, seja chamado de volta da antiga queda e me torne nova criatura, modelado de novo por tal amor aos homens.»", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Gregory%20of%20Nazianzus_PG%2035-38/In%20novam%20Dominicam%201.pdf", "original": "Ἐγκαινίζεται δὲ ἡ σκηνὴ τοῦ μαρτυρίου, καὶ λίαν πολυτελῶς, ἣν Θεὸς παρέδειξε, καὶ Βεσελεὴλ ἐτελείωσε, καὶ Μωσῆς ἐπήξατο. Ἐγκαινίζεται δὲ ἡ βασιλεία Δαβὶδ, καὶ οὐχ ἅπαξ, ἀλλὰ χριομένου τὸ πρότερον, ἀναγορευομένου τὸ δεύτερον. Ἐγένετο δὲ τὰ Ἐγκαίνια ἐν Ἱεροσολύμοις, καὶ χειμὼν ἦν, ὁ τῆς ἀπιστίας, καὶ Ἰησοῦς παρῆν, ὁ Θεὸς καὶ ναὸς, Θεὸς αἰώνιος, ναὸς πρόσφατος, ὁ αὐθημερὸν λυόμενος, καὶ τριήμερος ἀνιστάμενος, καὶ μένων εἰς τοὺς αἰῶνας, ἵν' ἐγὼ σωθῶ, καὶ τοῦ παλαιοῦ πτώματος ἀνακληθῶ, καὶ γένωμαι καινὴ κτίσις, διὰ τῆς τοιαύτης φιλανθρωπίας ἀναπλαττόμενος."},
+      {"id": "maximo-ambigua-tenda-do-encontro-a-encarnacao", "autor": "São Máximo, o Confessor", "sobre": "monge e teólogo de Constantinopla (c. 580–662), mártir da fé em Cristo", "obra": "Dificuldades (Ambigua), sobre o Discurso 44 de São Gregório Nazianzeno (Περὶ διαφόρων ἀποριῶν)", "passagem": "sobre «Ἐγκαινίζεται δὲ ἡ σκηνὴ τοῦ μαρτυρίου» (Disc. 44, 2) (PG 91, 1388 (texto digital da khazarzar, que segue a PG))", "texto": "«“A tenda do encontro é dedicada, e com grande magnificência: Deus a mostrou, Beseleel a executou e Moisés a levantou.” Sendo variado o modo de elevar-se, pela contemplação, ao sentido da Morada, consideremo-lo também nós, agora, como o tomou o mestre. A tenda do encontro é, portanto, a misteriosa economia da encarnação de Deus Verbo: Deus Pai, em seu beneplácito, a mostrou; o Espírito Santo, prefigurado no sábio Beseleel, cooperou e a levou a termo; e o Moisés espiritual, o Filho unigênito de Deus Pai, a levantou ele mesmo, fixando em si a natureza humana pela união segundo a hipóstase.»", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Maximus%20Confessor_PG%2090-91/PG_91A_4.pdf", "original": "«Ἐγκαινίζεται δέ ἡ σκηνή τοῦ μαρτυρίου, καί λίαν πολυτελῶς, ἥν Θεός παρέδειξε, καί Βεσελεήλ ἐτελείωσε καί Μωϋσῆς ἐπήξατο». Πολύτροπον ὄντα τόν κατα τήν σκηνήν ἀναγωγικόν τής θεωρίας λόγον ἐπί τοῦ παρόντος ὡς ἔλαβεν αὐτόν ὁ διδάσκαλος καί ἡμεῖν θεωρήσωμεν αὐτόν. Σκηνή τοιγαροῦν τοῦ μαρτυρίου ἡ μυστηριώδης ἐστίν οἰκονομία τῆς τοῦ Θεοῦ Λόγου σαρκώσεως, ἥν ὁ Θεός καί Πατήρ εὐδοκήσας παρέδειξε, καί τό Πνεῦμα τό ἅγιον διά τοῦ σοφοῦ Βεσελεήλ προτυπούμενον συνεργῆσαν ἐτελείωσε, καί ὁ νοητός Μωϋσῆς ὁ τοῦ Θεοῦ καί Πατρός μονογενής Υἱός αὐτούργησε, τήν ἀνθρωπίνην φύσιν ἐν ἑαυτῷ πηξάμενος ἑνώσει τῇ καθ᾿ ὑπόστασιν."},
+      {"id": "lapide-in-exodum-40-2-a-morada-erguida-e-o-corpo-de-cristo", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao Êxodo (Commentaria in Exodum)", "passagem": "cap. 40, v. 2 (nota) (ed. Vivès, Paris 1865-66, t. I (OCR de duas colunas do archive.org, corrigido nos pontos evidentes; não conferido na imagem))", "texto": "«Em sentido alegórico, a Morada foi levantada quando o corpo de Cristo foi formado no seio da bem-aventurada Virgem e quando, trinta e três anos depois, foi de novo ressuscitado dos mortos, diz São Cirilo (livro IV sobre João). E ainda quando a Igreja de Cristo foi formada e reunida.»", "link": "https://archive.org/download/commentariainscr01lapi/commentariainscr01lapi_djvu.txt", "original": "Allegorice, tabernaculum erectum est, cum corpus Christi in utero B. Virginis efformatum, et post 33 annos rursum a mortuis excitatum est, inquit S. Cyrillus, lib. IV in Joan. Rursum, cum Ecclesia Christi formata et collecta est."}
+     ]
+    }
+   ]
+  },
+  "3": {
+   "temas": [
+    {
+     "id": "nuvem",
+     "titulo": "A nuvem enche a Morada, e Moisés não pode entrar",
+     "versiculos": [34, 35],
+     "itens": [
+      {"id": "lapide-in-exodum-40-31-a-gloria-e-moises-fora", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao Êxodo (Commentaria in Exodum)", "passagem": "cap. 40, vv. 31-33 (notas) (ed. Vivès, Paris 1865-66, t. I (OCR de duas colunas do archive.org, corrigido nos pontos evidentes; não conferido na imagem))", "texto": "«Chama-se “glória do Senhor” aquela nuvem augusta que, embora fosse espessa, era contudo luminosa e resplandecente, e como que velava e significava a majestade de Deus. […] “Moisés não podia entrar na tenda da aliança”, seja por reverência à majestade do Senhor, diz Caetano, seja porque aquela nuvem espessa cobria tudo, de modo que Moisés não podia ver. Algo semelhante aconteceu na dedicação do templo (1Rs 8,11). E isso só aconteceu na primeira vez, quando a tenda foi dedicada; em outras ocasiões, Moisés entrou nela.»", "link": "https://archive.org/download/commentariainscr01lapi/commentariainscr01lapi_djvu.txt", "original": "«Gloria Domini» vocatur augusta illa nubes, quae licet esset densa, erat tamen lucida et coruscans, Deique majestatem quasi velabat et significabat. [...] Nec poterat Moyses ingredi tectum foederis, tum ob reverentiam majestatis Domini, inquit Cajetanus, tum quia nubes illa densa omnia operiebat, ita ut Moses videre non posset. Simile accidit in dedicatione templi, III Reg. cap. VIII, vers. 11. Idque prima tantum vice factum est, cum dedicaretur tabernaculum; nam alias illud ingressus est Moses."},
+      {"id": "agostinho-quaest-hept-2-176-moises-nao-podia-entrar", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Questões sobre o Heptateuco (Quaestiones in Heptateuchum)", "passagem": "Questões sobre o Heptateuco II, q. 176 (PL 34, 656–657)", "texto": "«Deve-se notar uma coisa muitíssimo admirável: quando a nuvem desceu e encheu a Morada, e isso se chama a glória do Senhor, Moisés não podia entrar na Morada, ele que, no monte Sinai, quando recebeu a Lei pela primeira vez, entrou na nuvem onde estava Deus. Sem dúvida, então representava uma pessoa, e agora outra: então, os que participam da verdade íntima de Deus; agora, os judeus, a quem a glória do Senhor, que está na Morada (isto é, a graça de Cristo), se opõe como uma nuvem, porque não a compreendem, e por isso não entram na Morada do Testemunho. E deve-se crer que isso aconteceu uma só vez, logo que a Morada foi erguida, por causa desse significado ou de algum outro. Pois nem sempre a nuvem estava sobre a Morada de modo que Moisés não pudesse entrar: a nuvem só se levantava quando lhes davam o sinal de se separar, isto é, de levantar acampamento do lugar onde estavam e de ir aonde a nuvem os conduzia de dia, e a chama de noite. Esses dois sinais permaneciam alternadamente também sobre a Morada, onde quer que armassem acampamento: a nuvem de dia, a chama de noite.»", "link": "https://mlat.uzh.ch/browser/cps_2.AugHip.QuInHe", "original": "Notanda est res multum mirabilis, quod nube descendente et implente tabernaculum, quae tamen gloria Domini dicitur, non poterat Moyses intrare tabernaculum, qui in monte Sina, quando Legem primitus accepit, intravit in nubem ubi erat Deus. Procul dubio ergo aliam personam tunc figurabat, aliam nunc: et tunc eorum qui participes fiunt intimae veritatis Dei; nunc autem Judaeorum, quibus gloria Domini, quae in tabernaculo est, quod est gratia Christi, tanquam nubes opponitur, non eam intelligentibus, et ideo non intrant in tabernaculum testimonii. Et hoc credendum est semel factum, mox ut constitutum est tabernaculum, significationis hujus causa, vel alicujus alterius. Neque enim semper sic erat nubes super tabernaculum, ut illuc Moyses intrare non posset; quandoquidem non removebatur nubes, nisi cum eis hoc signum dabatur disjungendi, hoc est castra movendi ex eo loco ubi erant; et accedendi quo nubes ducebat per diem, flamma per noctem. Quae duo vicissim etiam super tabernaculum manebant, ubi castra posuissent, nubes per diem, flamma per noctem."},
+      {"id": "pseudo-anselmo-hom-4-a-nuvem-luminosa-e-a-luz-inacessivel", "autor": "Autor antigo (pseudo-Anselmo)", "sobre": "homilia latina (séc. XI–XII) transmitida entre as obras de Santo Anselmo; a autoria é discutida", "obra": "Homilias e exortações (Homiliae et exhortationes), homilia 4 (sobre a Transfiguração)", "passagem": "Homilia 4 (sobre a Transfiguração, Mt 17,5) (PL 158, 608B–608D)", "texto": "«Como Pedro queria fazer tendas, foi advertido, pela cobertura da nuvem luminosa, de que, naquela habitação da vida celeste, não são necessárias casas, pois ali o Senhor protege tudo com a sombra da sua luz eterna, ele que habita numa luz inacessível. Esta nuvem luminosa, que agora se formou sobre os discípulos e os cobriu com a sua sombra, é aquela luz inacessível em que Deus habita. Inacessível é ela às nossas forças, mas a ela se chega pelos dons divinos. Moisés, com efeito, aproximou-se da escuridão em que estava Deus. Pois aquela escuridão, esta nuvem e aquela luz são a mesma coisa. Também toda luz corporal que, por excesso de claridade, não pode ser olhada, pode com razão chamar-se escuridão e inacessível, como prova o ofuscamento dos nossos olhos diante do sol. Dessa nuvem e dessa luz se disse, em sentido místico, no Êxodo: “A nuvem cobriu a Morada do Testemunho, e a glória do Senhor a encheu, e Moisés não podia entrar na tenda da aliança, porque a nuvem cobria tudo e a majestade do Senhor resplandecia.”»", "link": "https://mlat.uzh.ch/browser/cps_2.AnsCan.HoEtEx", "original": "Quia Petrus tabernacula facere quaerebat, obtectu lucidae nubis est admonitus in illa vitae caelestis habitatione domos non fore necessarias, ubi omnia Dominus aeterna suae lucis obumbratione protegit; qui lucem habitat inaccessibilem. Haec enim nubes lucida, quae nunc super discipulos facta est, et obumbravit eos, est illa lux inaccessibilis, in qua Deus habitat. Quae inaccessibilis est viribus nostris, sed acceditur ad eam muneribus divinis. Moyses enim accessit ad caliginem in qua erat Deus. Nam illa caligo, et ista nubes, atque illa lux, idem sunt. Quia et omnis etiam corporea lux, quae prae nimietate claritatis non potest aspici, recte caligo et inaccessibilis dici potest, sicut et oculorum nostrorum reverberatio probat in aspectu solis. De hac nube et luce dictum est in Exodo mystice: Operuit nubes tabernaculum testimonii, et gloria Domini implevit illud, nec poterat Moyses ingredi tectum foederis, nube operiente omnia, et majestate Domini coruscante."}
+     ]
+    },
+    {
+     "id": "presenca",
+     "titulo": "A glória que enche a Morada: Deus presente que se sente e não se vê",
+     "versiculos": [34, 35],
+     "itens": [
+      {"id": "ricardo-4-graus-1-a-gloria-enche-a-morada-e-nao-se-ve", "autor": "Ricardo de São Vítor", "sobre": "cônego regular de São Vítor (Paris) (m. 1173)", "obra": "Sobre os quatro graus da violenta caridade (De quatuor gradibus violentae charitatis)", "passagem": "Sobre os quatro graus da violenta caridade, 1º grau (PL 196, 1218B–1218D)", "texto": "«Sem dúvida, quanto mais plenamente o amor de Deus vence todo outro afeto, tanto mais vezes e mais abundantemente reconforta a alma com uma alegria interior. Neste estado, a mente suga mel da pedra e azeite da rocha duríssima. […] Neste estado, o Senhor desce muitas vezes do céu, muitas vezes visita quem está sentado nas trevas e na sombra da morte, muitas vezes a glória do Senhor enche a Morada da aliança. Faz-se presente, porém, de modo a não mostrar o seu rosto. Derrama a sua doçura, mas não mostra a sua beleza; derrama a suavidade, mas não mostra o esplendor. A suavidade dele é sentida, mas a sua figura não é vista. Ainda há nuvem e escuridão em volta dele; ainda o seu trono está na coluna de nuvem. […] Neste estado, a alma pode sentir o seu amado, mas, como se disse, não pode vê-lo. E, se o vê, vê como de noite, como sob uma nuvem, vê, enfim, por um espelho, em enigma, ainda não face a face.»", "link": "https://mlat.uzh.ch/browser/cps_2.RiSVi.DeQuGrV", "original": "Absque dubio amor Dei quanto plenius omnem alium affectum vincit, tanto saepius, tanto uberius animum interna jucunditate reficit. Sub hoc itaque statu mens sugit mel de petra, oleumque de saxo durissimo. [...] Saepe sub hoc statu Dominus descendit de coelis, saepe visitat sedentem in tenebris et umbra mortis, saepe gloria Domini implet tabernaculum foederis. Sic tamen praesentiam suam exhibet ut faciem suam minime ostendat. Dulcorem suum infundit, sed decorem suum non ostendit. Infundit suavitatem, sed non ostendit claritatem. Suavitas itaque ejus sentitur, sed species non cernitur. Adhuc nubes et caligo in circuitu ejus. Adhuc thronus ejus in columna nubis. [...] In hoc itaque statu anima dilectum suum sentire potest, sed, sicut dictum est, videre non potest. Et si videt, quidem videt quasi in nocte, videt velut sub nube, videt denique per speculum in aenigmate, nondum autem facie ad faciem."},
+      {"id": "tomas-super-io-13-6-a-gloria-e-um-sinal-divino", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário ao Evangelho de João (Super Evangelium S. Ioannis lectura)", "passagem": "cap. 13, lição 6 (sobre Jo 13,31-32) (ed. Marietti, Corpus Thomisticum, [87510])", "texto": "«A quarta glória de Cristo é a glória do conhecimento na fé dos povos, e dela trata Orígenes. Deve-se notar que, segundo ele, a glória se entende de um modo no uso comum dos homens e de outro na Escritura. Segundo o uso comum, a glória não é senão os louvores conferidos por muitos, ou, como diz Ambrósio, “a notícia clara, com louvor”; na Sagrada Escritura, a glória significa um sinal divino sobre os homens. Por isso se diz em Êxodo 40: “A glória do Senhor apareceu sobre a Morada”, isto é, um sinal divino repousou sobre ela. E, assim como a glória corporal significa um sinal divino sobre os homens, assim também espiritualmente se diz que o intelecto do homem é glorificado quando, divinizado e transcendendo tudo o que é material, é elevado ao conhecimento de Deus.»", "link": "https://www.corpusthomisticum.org/cih13.html#87510", "original": "Quarta gloria Christi est gloria cognitionis in fide populorum; et de hac exponit Origenes. Ubi notandum est, quod gloria, secundum eum, aliter accipitur in communi usu hominum, et aliter in Scriptura. Nam secundum communem usum, gloria nihil aliud est quam a pluribus collata praeconia, vel clara cum laude notitia, ut Ambrosius dicit; in sacra Scriptura gloria importat aliquod divinum indicium super homines. Unde Ex. XL, 32: gloria domini apparuit super tabernaculum, idest, aliquod divinum indicium requievit super ipsum. Et similiter illud quod dicitur de facie Moysi, quod glorificata esset. Et sicut gloria corporaliter dicit aliquod divinum indicium super homines, ita etiam et spiritualiter intellectus hominis dicitur glorificari quando ita deificatus, et transcendens omnia materialia, elevatur ad Dei cognitionem"},
+      {"id": "tomas-super-1cor-6-3-a-gloria-enche-o-corpo-templo", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário à Primeira Carta aos Coríntios (Super I Epistolam ad Corinthios lectura)", "passagem": "cap. 6, lição 3 (sobre 1Cor 6,20) (ed. Marietti, Corpus Thomisticum, [86252])", "texto": "«Em terceiro lugar, tira a conclusão pretendida, dizendo: “Glorificai, pois, e trazei Deus em vosso corpo”. Porque os vossos membros são templo de Deus, nada deve aparecer em vosso corpo senão o que pertence à glória de Deus; e isto é glorificar a Deus em vosso corpo, pois no Salmo 28 se diz: “No seu templo todos dirão: Glória”. No fim do Êxodo se diz: “A nuvem cobriu a tenda do testemunho, e a glória do Senhor a encheu”. E porque não sois de vós mesmos, mas servos de Deus, o vosso corpo deve trazer a Deus, como o cavalo ou outro animal leva o seu senhor.»", "link": "https://www.corpusthomisticum.org/c1c.html#86252", "original": "Tertio infert conclusionem intentam, dicens glorificate ergo et portate Deum in corpore vestro. Quia enim membra vestra sunt templum Dei, in corpore vestro nihil debet apparere, nisi quod ad gloriam Dei pertinet, et hoc est glorificare Deum in corpore vestro, quia in Ps. XXVIII, 9 dicitur: in templo eius omnes dicent gloriam. Ex. ult. dicitur: operuit nubes tabernaculum testimonii, et gloria domini implevit illud. Quia vero non estis vestri, sed estis servi Dei, debet corpus vestrum portare Deum, sicut equus vel aliud animal portat dominum suum."}
+     ]
+    },
+    {
+     "id": "evangelho",
+     "titulo": "Da glória que encheu a Morada à glória maior do Evangelho",
+     "versiculos": [34, 35],
+     "itens": [
+      {"id": "haimo-is-60-a-gloria-que-apareceu-a-moises", "autor": "Haimo de Auxerre", "sobre": "monge beneditino (séc. IX (m. c. 865)); publicado na PL como «Haimo de Halberstadt»", "obra": "Comentário a Isaías (Commentaria in Isaiam)", "passagem": "Comentário a Isaías III, sobre Is 60,1 (PL 116, 1032A–1032B)", "texto": "«“E a glória do Senhor nasceu sobre ti”, ó Igreja, como o sol nasce e ilumina o mundo: aquela glória que outrora apareceu em figura a Moisés, quando dedicava a Morada no deserto, e a Salomão, quando dedicava o templo. Lemos que, quando Moisés construiu a Morada, e Salomão o templo, foi-lhes mostrada a glória do Senhor, que prefigurava o Filho de Deus, que é a glória do Pai, conforme o mesmo Pai lhe diz: “Levanta-te, minha glória”, e a sua glória lhe responde: “Eu me levantarei ao romper do dia.”»", "link": "https://mlat.uzh.ch/browser/cps_2.HayHal.CoInIs2", "original": "Et gloria Domini super te orta est, o Ecclesia, sicut sol oritur et illuminat mundum, quae quondam Mosi in deserto dedicanti tabernaculum, et Salomoni dedicanti templum in figuram apparuit. Legimus, quod quando Moses aedificavit tabernaculum, et Salomon templum, gloria Domini ostensa est eis quae praefigurabat Filium Dei, qui est gloria Patris: sicut idem Pater dixit ei: « Exsurge, gloria mea. » Et respondit illi gloria sua: « Exsurgam diluculo. »"},
+      {"id": "jeronimo-in-gal-5-26-a-gloria-vista-na-morada", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário à Carta aos Gálatas (Commentarii in Epistolam ad Galatas)", "passagem": "Comentário aos Gálatas III, sobre Gl 5,26 (PL 26, 423B–423C)", "texto": "«Também em outro sentido a Escritura divina chama de glória o que, mais augusto e mais divino, se apresenta ao olhar dos homens. Foi vista na Morada a glória do Senhor; no templo construído por Salomão havia glória; e havia glória no rosto de Moisés, quando ele não sabia que o seu rosto tinha sido glorificado. Dessa glória do rosto penso que fala também o Apóstolo: “Nós todos, de rosto descoberto, contemplando a glória do Senhor, somos transformados na mesma imagem, de glória em glória, como pelo Espírito do Senhor.” E o próprio Salvador é chamado esplendor da glória e figura da substância de Deus.»", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEpA14", "original": "Significat et aliud in Scripturis divinis gloria, cum augustius aliquid, et divinius hominum se praebet obtutibus. Visa est in tabernaculo gloria Domini, et in templo quod a Salomone constructum est, gloria erat, et in facie Moysi, quando nesciebat quod glorificatus esset vultus ejus, de qua vultus gloria, puto et Apostolum dicere: Nos autem omnes revelata facie gloriam Domini contemplantes, in eamdem imaginem transformamur a gloria in gloriam, sicut a Dei spiritu. Et ipse Salvator, splendor gloriae et figura substantiae Dei dictus est."},
+      {"id": "jeronimo-in-ez-43-a-gloria-do-evangelho-supera-a-da-morada", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Ezequiel (Commentaria in Ezechielem)", "passagem": "Comentário a Ezequiel, sobre Ez 43,3-5 (PL 25, 430C–430D)", "texto": "«Na conclusão da Morada e do edifício do templo construído por Salomão, apareceu a glória do Senhor; essa glória foi depois abolida, em comparação com a glória do Evangelho, como diz o Apóstolo: “Pois o que foi glorificado, nesta parte, não foi glorificado, por causa da glória mais excelente. Se o que passa teve glória, muito mais glória tem o que permanece.” Mas não devemos pensar que a destruição da glória anterior seja uma anulação: devemos entender que, depois que vier o que é perfeito, o que era em parte será destruído.»", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "In consummatione tabernaculi et aedificii templi quod a Salomone constructum est, apparuit gloria Domini, quae postea evangelicae gloriae comparatione destructa est, dicente Apostolo: Etenim non est glorificatum, quod glorificatum est, in hac parte, propter excellentem gloriam. Si enim quod destruitur, per gloriam est: multo magis quod manet in gloria est. Cavendumque ne destructionem prioris gloriae abolitionem putemus; sed sic sentiendum, quod postquam venerit quod perfectum est, id quod ex parte fuerat, destruetur."}
+     ]
+    },
+    {
+     "id": "maria",
+     "titulo": "A sombra do Altíssimo: Maria, a nova tenda coberta pela nuvem",
+     "versiculos": [34, 38],
+     "itens": [
+      {"id": "acatisto-estrofe-23-tenda-do-deus-e-verbo", "autor": "Liturgia bizantina", "sobre": "a liturgia das Igrejas de rito bizantino, rezada também nas Igrejas católicas orientais", "obra": "Hino Acatisto (Ἀκάθιστος ὕμνος), estrofe 23", "passagem": "estrofe 23 (Ψ) (ed. C. A. Trypanis, Fourteen early Byzantine cantica, Viena 1968 (texto em pemptousia.gr))", "texto": "«Cantando o teu parto, todos te louvamos como templo vivo, ó Mãe de Deus; pois o Senhor, que tudo sustém na mão, ao habitar no teu seio, santificou-te, glorificou-te e ensinou todos a clamar-te: “Salve, tenda do Deus e Verbo; salve, santa maior do que o Santo dos Santos; salve, arca revestida de ouro pelo Espírito; […]”»", "link": "https://www.pemptousia.gr/wp-content/uploads/2021/06/%CE%91%CE%BA%CE%AC%CE%B8%CE%B9%CF%83%CF%84%CE%BF%CF%82-%CE%8E%CE%BC%CE%BD%CE%BF%CF%82.pdf", "original": "Ψάλλοντές σου τὸν τόκον εὐφημοῦμεν σε πάντες ὡς ἔμψυχον ναόν, θεοτόκε· ἐν τῇ σῇ γὰρ οἰκήσας γαστρὶ ὁ κατέχων πάντα τῇ χειρὶ κύριος ἡγίασεν, ἐδόξασεν, ἐδίδαξε βοᾶν σοι πάντας· “Χαῖρε, σκηνὴ τοῦ θεοῦ καὶ Λόγου· χαῖρε, ἁγία ἁγίων μείζων· χαῖρε, κιβωτὲ χρυσωθεῖσα τῷ πνεύματι· [...]"},
+      {"id": "ambrosio-ps118-s5-3-a-coluna-de-nuvem-e-maria", "autor": "Santo Ambrósio", "sobre": "bispo de Milão (c. 340–397), Doutor da Igreja", "obra": "Exposição do Salmo 118 (Expositio in psalmum David CXVIII)", "passagem": "Exposição do Salmo 118, sermão 5 (letra He), 3 (PL 15, 1251B–1252A)", "texto": "«Também os nossos pais partiram da terra do Egito, por longos espaços de terra, e todas as suas paradas e estações foram registradas, até que chegassem a Cades, isto é, à terra santa. […] Deus ia à frente deles, de dia, numa coluna de nuvem, para os refrescar na caminhada; de noite, numa coluna de fogo, para mostrar o caminho aos que andavam e afastar as trevas. A coluna, de nuvem e de fogo, era a lei dos caminhos: e na coluna de nuvem Deus lhes falava. Quando queria que o exército descansasse do cansaço da marcha, a coluna de fogo não se movia, nem a nuvem de luz passava adiante; quando queria que o exército partisse, a coluna de fogo avançava de noite, e a coluna de nuvem, de dia. Essa coluna de nuvem, na aparência, ia à frente dos filhos de Israel; no mistério, porém, significava o Senhor Jesus, que viria numa nuvem leve, como disse Isaías, isto é, na Virgem Maria, que era nuvem segundo a herança de Eva, mas leve, segundo a integridade da virgindade. Leve era aquela que não procurava agradar a homem, mas ao Senhor. Leve era aquela que não tinha concebido na iniquidade, mas gerava pela vinda do Espírito sobre ela; e não no pecado, mas com graça dava à luz.»", "link": "https://mlat.uzh.ch/browser/cps_2.AmbMed.ExInPsD", "original": "Profecti sunt enim et patres nostri de terra Aegypti per longa spatia terrarum, quorum stativae omnes, mansionesque descriptae sunt; donec Cades, id est, ad sanctam terram perveniretur. [...] Praeibat enim illos Deus per diem in columna nubis, ut refrigeraret viantibus: noctu autem in columna ignis; ut viam ostenderet ambulantibus, et tenebras dimoveret. Lex viarum columna erat et ignis, et nubis: denique in columna nubis loquebatur ad eos. Ubi volebat exercitum requiescere a labore itineris, non movebatur columna ignis, nec transibat nebula lucis: quando autem volebat exercitum movere, provehebatur et columna ignis in nocte, columna autem nubis in die. Illa autem columna nubis, specie quidem praecedebat filios Israel, mysterio autem significabat Dominum Jesum in nube venturum levi, sicut dixit Esaias; hoc est, in virgine Maria, quae nubes erat secundum haereditatem Evae: levis erat secundum virginitatis integritatem. Levis erat, quae non homini quaerebat placere, sed Domino. Levis erat, quae non in iniquitate conceperat, sed Spiritu superveniente generabat: nec in delicto, sed cum gratia parturiebat."},
+      {"id": "bento-xvi-aud-2013-01-02-maria-a-nova-tenda", "autor": "Bento XVI", "sobre": "papa (1927–2022)", "obra": "Catequese na audiência geral de 2 de janeiro de 2013: «Foi concebido por obra do Espírito Santo»", "passagem": "audiência geral de 2 de janeiro de 2013 (vatican.va, audiência geral de 2 de janeiro de 2013)", "texto": "«O anjo diz a Maria: “O poder do Altíssimo te cobrirá com a sua sombra”. É uma referência à nuvem santa que, durante o caminho do êxodo, parava sobre a tenda do encontro, sobre a arca da aliança, que o povo de Israel levava consigo e que indicava a presença de Deus (cf. Êx 40,34-38). Maria, portanto, é a nova tenda santa, a nova arca da aliança: com o seu “sim” às palavras do arcanjo, Deus recebe uma morada neste mundo; Aquele que o universo não pode conter faz morada no seio de uma virgem.»", "link": "https://www.vatican.va/content/benedict-xvi/it/audiences/2013/documents/hf_ben-xvi_aud_20130102.html", "original": "L’angelo dice a Maria: «La potenza dell’Altissimo ti coprirà con la sua ombra». E’ un richiamo alla nube santa che, durante il cammino dell’esodo, si fermava sulla tenda del convegno, sull’arca dell’alleanza, che il popolo di Israele portava con sé, e che indicava la presenza di Dio (cfr Es 40,34-38). Maria, quindi, è la nuova tenda santa, la nuova arca dell’alleanza: con il suo «sì» alle parole dell’arcangelo, Dio riceve una dimora in questo mondo, Colui che l’universo non può contenere prende dimora nel grembo di una vergine."},
+      {"id": "catecismo-697-a-nuvem-cobre-maria-e-o-tabor", "autor": "Catecismo da Igreja Católica", "obra": "Catecismo da Igreja Católica (versão portuguesa)", "passagem": "n. 697 (nota 35 remete a Êx 40,36-38) (ed. portuguesa oficial (português de Portugal; números de notas omitidos))", "texto": "«Ora, estas figuras se realizam em Cristo, pelo Espírito Santo. É o Espírito que desce sobre a Virgem Maria e a cobre “com a sua sombra”, para que conceba e dê à luz Jesus. No monte da transfiguração, é ele que vem na nuvem que cobriu com a sua sombra Jesus, Moisés e Elias, Pedro, Tiago e João, nuvem da qual se fez ouvir uma voz que dizia: “Este é o meu Filho, o meu Eleito, escutai-o!” (Lc 9,35).»", "link": "https://www.vatican.va/archive/cathechism_po/index_new/p1s2cap3_683-1065_po.html", "original": "Ora estas figuras são realizadas por Cristo no Espírito Santo. É Ele que desce sobre a Virgem Maria e a cobre «com a sua sombra», para que conceba e dê à luz Jesus. No monte da transfiguração, é Ele que «sobrevém na nuvem que cobriu da sua sombra» Jesus, Moisés e Elias, Pedro, Tiago e João, nuvem da qual se fez ouvir uma voz que dizia: \"Este é o meu Filho, o meu Eleito, escutai-O!\"» (Lc 9, 35)."}
+     ]
+    },
+    {
+     "id": "coluna",
+     "titulo": "Quando a nuvem se erguia, partiam: seguir a coluna de dia e de noite",
+     "versiculos": [36, 38],
+     "itens": [
+      {"id": "cirilo-alex-adorat-11-a-nuvem-e-a-gloria-do-senhor", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Sobre a adoração e o culto em espírito e verdade (De adoratione et cultu in spiritu et veritate), diálogo com Paládio, livro 11", "passagem": "livro 11, PG 68, 692–693 (PG 68, 692–693 (texto digital da khazarzar, que segue a PG))", "texto": "«Está escrito: “Moisés terminou todas as obras, e a nuvem cobriu a tenda do encontro, e a glória do Senhor encheu a Morada. E Moisés não pôde entrar na tenda do encontro, porque a nuvem pairava sobre ela, e a glória do Senhor enchia a Morada.” […] Pois, manifestada no mundo a Morada santa e mais verdadeira, isto é, a Igreja vinda das nações, a luz de Cristo a envolveu, e a nuvem, como um orvalho espiritual que nos enche abundantemente com os dons do alto, enche o templo divino. Mas, diz o texto, Moisés não pôde entrar: é que Israel não entrou, incapaz de suportar o assalto da luz divina; não compreendeu o mistério de Cristo, nem acolheu a iluminação do Espírito, nem contemplou com os olhos da mente a glória do Senhor. A ele, como em figura da nuvem, quando parte do mundo e caminha para o alto, nós partimos com ele, seguindo as pegadas do Senhor: pois ele inaugurou para nós o caminho novo e vivo, o que leva às alturas, ao céu; e quando ele repousa e se detém, repousamos e acampamos com ele. […] Quando a nuvem partia, o povo partia com ela; quando se detinha, acampava com ela: “De dia havia a nuvem sobre a Morada, e de noite o fogo.” Pois Cristo alimenta com os dons espirituais os que estão como no dia e na luz, por alcançarem com finura e exatidão o conhecimento dele e terem a mente iluminada, e ilumina os que ainda são mais ignorantes. Nas Igrejas não há trevas do engano do mundo, porque Cristo as envolve de relâmpagos e inunda tudo de luz espiritual: “não somos da noite nem das trevas, mas filhos da luz e do dia”, como está escrito.»", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/De%20adoratione%20et%20cultu%20in%20spiritu%20et%20veritate.pdf", "original": "Γέγραπται τοίνυν ὡδί· «Καὶ συνετέλεσε Μωσῆς πάντα τὰ ἔργα, καὶ συνεκάλυψεν ἡ νεφέλη τὴν σκηνὴν τοῦ 190 μαρτυρίου, καὶ δόξης Κυρίου ἐπληρώθη ἡ σκηνή. Καὶ οὐκ ἠδυνήθη Μωσῆς εἰσελθεῖν εἰς τὴν σκηνὴν τοῦ μαρτυρίου, ὅτι ἐπεσκίαζεν ἐπ' αὐτὴν ἡ νεφέλη, καὶ δόξης Κυρίου ἐπλήσθη ἡ σκηνή. [...] Ἀναδεδειγμένης γὰρ ἐν κόσμῳ τῆς ἁγίας καὶ ἀληθεστέρας σκηνῆς, τοῦτ' ἔστι, τῆς ἐξ ἐθνῶν Ἐκκλησίας, φῶς περιελάμπετο Χριστοῦ, καὶ ἡ νεφέλη ὥσπερ τις πνευματικὴ δρόσος ἡμᾶς τοῖς ἄνωθεν πλουσίως καταπιαίνουσα, τὸν θεῖον ναὸν ἀναπίμπλησι. Πλὴν, οὐκ ἠδυνήθη, φησὶν, εἰσελθεῖν ὁ Μωσῆς, οὐ γὰρ εἰσβέβηκεν ὁ Ἰσραὴλ, τὴν τοῦ θείου φωτὸς προσβολὴν ἐνεγκεῖν οὐ δυνάμενος, ἐπείτοι οὐδὲ συνῆκε τὸ Χριστοῦ μυστήριον, ἀλλ' οὐδὲ προσήκατο τὸν ἐν πνεύματι φωτισμὸν, οὐδὲ τεθέαται τοῖς τῆς διανοίας ὄμμασι τὴν δόξαν Κυρίου, ᾧ καὶ ὡς ἐν τύπῳ νεφέλης, ἀπαίροντι μὲν τοῦ κόσμου καὶ πρὸς τὰ ἄνω βαδίζοντι, συναπαίρομεν κατ' ἴχνος ἰόντες τὸ δεσποτικὸν ἐνεκαίνισε γὰρ ἡμῖν τὴν πρόσφατόν τε καὶ ζῶσαν ὁδὸν, τὴν εἰς τὰ ἄνω φημὶ καὶ ἐν οὐρανῷ, ἀναπαυομένῳ δὲ ὥσπερ καὶ καταλύοντι, συναναπαυόμεθα καὶ συγκαταλύσομεν. [...] Ἀπαιρούσῃ δὲ τῇ νεφέλῃ, συναπῆρεν ὁ λαός· καὶ καταλυούσης, συγκατηυλίζετο· «Νεφέλη γὰρ ἦν, φησὶν, ἐπὶ τῆς σκηνῆς τὴν ἡμέραν, καὶ πῦρ τὴν νύκτα.» Καταπιαίνει μὲν γὰρ ὁ Χριστὸς χαρίσμασι τοῖς πνευματικοῖς, τοὺς ὥσπερ ἐν ἡμέρᾳ καὶ φωτὶ γεγονότας, διά γε τοῦ τὴν ἐπ' αὐτῷ γνῶσιν λεπτῶς τε καὶ ἐξητασμένως ἑλεῖν, καὶ ἐκλελαμπρύνθαι τὸν νοῦν· καταφωτίζει δὲ τοὺς ἀμαθεστέρους ἔτι. Σκότος δὲ ὅλως κοσμικῆς ἀπάτης οὐκ ἔστιν ἐν Ἐκκλησίαις, περιαστράπτοντος αὐτὰς τοῦ Χριστοῦ, καὶ νοητῷ φωτὶ τὰ σύμπαντα καταυγάζοντος· οὐ γάρ ἐσμεν νυκτὸς, οὐδὲ σκότους, ἀλλ' υἱοὶ φωτὸς καὶ ἡμέρας, κατὰ τὸ γεγραμμένον."},
+      {"id": "lapide-in-exodum-40-34-a-coluna-de-nuvem-e-a-fe", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao Êxodo (Commentaria in Exodum)", "passagem": "cap. 40, v. 34 (nota) (ed. Vivès, Paris 1865-66, t. I (OCR de duas colunas do archive.org, corrigido nos pontos evidentes; não conferido na imagem))", "texto": "«No hebraico lê-se: “quando a nuvem subia e se elevava por cima da Morada”: então a própria nuvem, isto é, a coluna de nuvem, tomava a dianteira do caminho e precedia os hebreus, para que eles a seguissem. […] Em sentido místico, esta coluna que guia o caminho, não para Canaã, mas para o céu, é a fé, a graça e a iluminação do Espírito Santo. Fixemos nela o olhar; sigamo-la com zelo, de noite e de dia, para que nos conduza, iluminados, ao reino celeste e eterno de Deus.»", "link": "https://archive.org/download/commentariainscr01lapi/commentariainscr01lapi_djvu.txt", "original": "Hebraice est, si quando nubes ascendebat, et elevabatur supra tabernaculum: tum enim ipsa nubes, puta columna nubis, prima iter inibat, illudque Hebraeis praeibat, ut ipsi eodem sequerentur. [...] Mystice, columna haec dux viae, non in Chanaan, sed in coelum, est fides, gratia et illuminatio Spiritus Sancti: hanc fixe intueamur, hanc studiose nocte et die sequamur, ut ea nos illustres in coeleste et aeternum Dei regnum deducat."}
+     ]
+    }
+   ]
+  }
+ }
 }
