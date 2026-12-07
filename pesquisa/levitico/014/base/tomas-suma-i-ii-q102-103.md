@@ -1,0 +1,28 @@
+# Santo Tomás de Aquino, Suma teológica I-II qq. 102–103: peças que citam Lv 14
+- Autor: Santo Tomás de Aquino (1225–1274)
+- Obra: Summa theologiae, Prima Secundae, qq. 102–103 (as cerimônias da Lei antiga e sua duração)
+- Passagem: Lv 14: 4 peça(s) (objeção, «sed contra», corpo ou resposta) que citam «Levit.» no capítulo da Vulgata
+- Edição: texto latino do Corpus Thomisticum (https://www.corpusthomisticum.org/); conferir os direitos da edição antes de levar ao site
+- Fonte: https://www.corpusthomisticum.org/sth2098.html (I-II qq. 95–108)
+- Cobre: Lv 14: só as peças de I-II qq. 102–103 que citam o capítulo; a peça inteira (cita também outros capítulos e livros); o capítulo é o da Vulgata (Lv 5,20–6,23: ver nota)
+- Oriental: não
+- Língua: la
+- Baixado: 2026-12-07, por pesquisa/ferramentas/base/lv-mod-suma.py
+
+> Corte por peça: cada peça traz o capítulo citado («Levit. XIX», sem versículo); a Vulgata numera 5,20–26 como 6,1–7 e 6,1–23 como 6,8–30 (Tomás cita «Levit. VI» sem versículo: conferir).
+
+**[I-II q. 102 a. 5 arg. 7]**
+
+Praeterea, illud quod iam est mundatum, non oportet iterum mundari. Inconvenienter igitur, mundata lepra hominis, vel etiam domus, alia purificatio adhibebatur; ut habetur Levit. XIV.
+
+**[I-II q. 102 a. 5 ad 7]**
+
+Ad septimum dicendum quod per ritum legis leprosus non emundabatur a macula leprae, sed emundatus ostendebatur. Et hoc significatur Lev. XIV, cum dicitur de sacerdote, cum invenerit lepram esse emundatam, praecipiet ei qui purificatur. Iam ergo lepra mundata erat, sed purificari dicebatur, inquantum iudicio sacerdotis restituebatur consortio hominum et cultui divino. Contingebat tamen quandoque ut divino miraculo per ritum legis corporalis mundaretur lepra, quando sacerdos decipiebatur in iudicio. Huiusmodi autem purificatio leprosi dupliciter fiebat, nam primo, iudicabatur esse mundus; secundo autem, restituebatur tanquam mundus consortio hominum et cultui divino, scilicet post septem dies. In prima autem purificatione offerebat pro se leprosus mundandus duos passeres vivos, et lignum cedrinum, et vermiculum, et hyssopum; hoc modo ut filo coccineo ligarentur passer et hyssopus simul cum ligno cedrino, ita scilicet quod lignum cedrinum esset quasi manubrium aspersorii. Hyssopus vero et passer erant id quod de aspersorio tingebatur in sanguine alterius passeris immolati in aquis vivis. Haec autem quatuor offerebat contra quatuor defectus leprae, nam contra putredinem, offerebatur cedrus, quae est arbor imputribilis; contra fetorem, hyssopus, quae est herba odorifera; contra insensibilitatem, passer vivus; contra turpitudinem coloris, vermiculus, qui habet vivum colorem. Passer vero vivus avolare dimittebatur in agrum, quia leprosus restituebatur pristinae libertati. In octavo vero die admittebatur ad cultum divinum, et restituebatur consortio hominum. Primo tamen rasis pilis totius corporis et vestimentis, eo quod lepra pilos corrodit, et vestimenta inquinat et fetida reddit. Et postmodum sacrificium offerebatur pro delicto eius, quia lepra plerumque inducitur pro peccato. De sanguine autem sacrificii tingebatur extremum auriculae eius qui erat mundandus, et pollices manus dextrae et pedis, quia in istis partibus primum lepra dignoscitur et sentitur. Adhibebantur etiam huic ritui tres liquores, scilicet sanguis, contra sanguinis corruptionem; oleum, ad designandam sanationem morbi; aqua viva, ad emundandum spurcitiem. Figuralis autem ratio erat quia per duos passeres significantur divinitas et humanitas Christi. Quorum unus, scilicet humanitas, immolatur in vase fictili super aquas viventes, quia per passionem Christi aquae Baptismi consecrantur. Alius autem, scilicet impassibilis divinitas, vivus remanebat, quia divinitas mori non potest. Unde et avolabat, quia passione astringi non poterat. Hic autem passer vivus, simul cum ligno cedrino et cocco, vel vermiculo, et hyssopo, idest fide, spe et caritate, ut supra dictum est, mittitur in aquam ad aspergendum, quia in fide Dei et hominis baptizamur. Lavat autem homo, per aquam Baptismi vel lacrymarum, vestimenta sua, idest opera, et omnes pilos, idest cogitationes. Tingitur autem extremum auriculae dextrae eius qui mundatur, de sanguine et de oleo, ut eius auditum muniat contra corrumpentia verba, pollices autem manus dextrae et pedis tinguntur, ut sit eius actio sancta. Alia vero quae ad hanc purificationem pertinent, vel etiam aliarum immunditiarum, non habent aliquid speciale praeter alia sacrificia pro peccatis vel pro delictis.
+
+**[I-II q. 103 a. 2 arg. 3]**
+
+Praeterea, ea quae sunt divini cultus magis pertinent ad animam quam ad corpus; secundum illud Psalmi XVIII, lex domini immaculata, convertens animas. Sed per caeremonias veteris legis mundabatur leprosus, ut dicitur Levit. XIV. Ergo multo magis caeremoniae veteris legis poterant mundare animam, iustificando.
+
+**[I-II q. 103 a. 2 ad 3]**
+
+Ad tertium dicendum quod caeremoniae illae quae erant institutae in emundatione leprosi, non ordinabantur ad tollendam immunditiam infirmitatis leprae. Quod patet ex hoc quod non adhibebantur huiusmodi caeremoniae nisi iam emundato, unde dicitur Levit. XIV, quod sacerdos, egressus de castris, cum invenerit lepram esse mundatam, praecipiet ei qui purificatur ut offerat, etc.; ex quo patet quod sacerdos constituebatur iudex leprae emundatae, non autem emundandae. Adhibebantur autem huiusmodi caeremoniae ad tollendam immunditiam irregularitatis. Dicunt tamen quod quandoque, si contingeret sacerdotem errare in iudicando, miraculose leprosus mundabatur a Deo virtute divina, non autem virtute sacrificiorum. Sicut etiam miraculose mulieris adulterae computrescebat femur, bibitis aquis in quibus sacerdos maledicta congesserat, ut habetur Num. V.

@@ -1,0 +1,26 @@
+# Pistas (modernos-suma)
+
+- Santo Tomás de Aquino, *Suma teológica* I-II q. 77 a. 4 arg. 1: cita «Levit.» (cap. 19 NV; a Vulgata numera igual, exceto 5,20–6,30) — https://www.corpusthomisticum.org/sth2075.html
+- Santo Tomás de Aquino, *Suma teológica* I-II q. 98 a. 4 co.: cita «Levit.» (cap. 19 NV; a Vulgata numera igual, exceto 5,20–6,30) — https://www.corpusthomisticum.org/sth2098.html
+- Santo Tomás de Aquino, *Suma teológica* I-II q. 99 a. 2 co.: cita «Levit.» (cap. 19 NV; a Vulgata numera igual, exceto 5,20–6,30) — https://www.corpusthomisticum.org/sth2098.html
+- Santo Tomás de Aquino, *Suma teológica* I-II q. 100 a. 11 co.: cita «Levit.» (cap. 19 NV; a Vulgata numera igual, exceto 5,20–6,30) — https://www.corpusthomisticum.org/sth2098.html
+- Santo Tomás de Aquino, *Suma teológica* I-II q. 101 a. 1 arg. 1: cita «Levit.» (cap. 19 NV; a Vulgata numera igual, exceto 5,20–6,30) — https://www.corpusthomisticum.org/sth2098.html
+- Santo Tomás de Aquino, *Suma teológica* I-II q. 105 a. 2 arg. 6: cita «Levit.» (cap. 19 NV; a Vulgata numera igual, exceto 5,20–6,30) — https://www.corpusthomisticum.org/sth2098.html
+- Santo Tomás de Aquino, *Suma teológica* I-II q. 105 a. 2 co.: cita «Levit.» (cap. 19 NV; a Vulgata numera igual, exceto 5,20–6,30) — https://www.corpusthomisticum.org/sth2098.html
+- Santo Tomás de Aquino, *Suma teológica* I-II q. 107 a. 1 arg. 2: cita «Levit.» (cap. 19 NV; a Vulgata numera igual, exceto 5,20–6,30) — https://www.corpusthomisticum.org/sth2106.html
+- Santo Tomás de Aquino, *Suma teológica* II-II q. 25 a. 4 s. c.: cita «Levit.» (cap. 19 NV; a Vulgata numera igual, exceto 5,20–6,30) — https://www.corpusthomisticum.org/sth3025.html
+- Santo Tomás de Aquino, *Suma teológica* II-II q. 25 a. 9 co.: cita «Levit.» (cap. 19 NV; a Vulgata numera igual, exceto 5,20–6,30) — https://www.corpusthomisticum.org/sth3025.html
+- Santo Tomás de Aquino, *Suma teológica* II-II q. 26 a. 4 s. c.: cita «Levit.» (cap. 19 NV; a Vulgata numera igual, exceto 5,20–6,30) — https://www.corpusthomisticum.org/sth3025.html
+- Santo Tomás de Aquino, *Suma teológica* II-II q. 44 a. 3 ad 3: cita «Levit.» (cap. 19 NV; a Vulgata numera igual, exceto 5,20–6,30) — https://www.corpusthomisticum.org/sth3044.html
+- Santo Tomás de Aquino, *Suma teológica* II-II q. 44 a. 7 co.: cita «Levit.» (cap. 19 NV; a Vulgata numera igual, exceto 5,20–6,30) — https://www.corpusthomisticum.org/sth3044.html
+- Santo Tomás de Aquino, *Suma teológica* II-II q. 56 a. 2 arg. 1: cita «Levit.» (cap. 19 NV; a Vulgata numera igual, exceto 5,20–6,30) — https://www.corpusthomisticum.org/sth3047.html
+- Santo Tomás de Aquino, *Suma teológica* II-II q. 56 a. 2 ad 2: cita «Levit.» (cap. 19 NV; a Vulgata numera igual, exceto 5,20–6,30) — https://www.corpusthomisticum.org/sth3047.html
+- Santo Tomás de Aquino, *Suma teológica* II-II q. 62 a. 8 s. c.: cita «Levit.» (cap. 19 NV; a Vulgata numera igual, exceto 5,20–6,30) — https://www.corpusthomisticum.org/sth3061.html
+- Santo Tomás de Aquino, *Suma teológica* II-II q. 63 a. 3 arg. 2: cita «Levit.» (cap. 19 NV; a Vulgata numera igual, exceto 5,20–6,30) — https://www.corpusthomisticum.org/sth3061.html
+- Santo Tomás de Aquino, *Suma teológica* II-II q. 74 a. 1 arg. 2: cita «Levit.» (cap. 19 NV; a Vulgata numera igual, exceto 5,20–6,30) — https://www.corpusthomisticum.org/sth3061.html
+- Santo Tomás de Aquino, *Suma teológica* II-II q. 98 a. 3 s. c.: cita «Levit.» (cap. 19 NV; a Vulgata numera igual, exceto 5,20–6,30) — https://www.corpusthomisticum.org/sth3092.html
+- Santo Tomás de Aquino, *Suma teológica* II-II q. 149 a. 4 arg. 1: cita «Levit.» (cap. 19 NV; a Vulgata numera igual, exceto 5,20–6,30) — https://www.corpusthomisticum.org/sth3146.html
+- Santo Tomás de Aquino, *Suma teológica* II-II q. 158 a. 1 arg. 3: cita «Levit.» (cap. 19 NV; a Vulgata numera igual, exceto 5,20–6,30) — https://www.corpusthomisticum.org/sth3155.html
+- Santo Tomás de Aquino, *Suma teológica* II-II q. 184 a. 3 s. c.: cita «Levit.» (cap. 19 NV; a Vulgata numera igual, exceto 5,20–6,30) — https://www.corpusthomisticum.org/sth3183.html
+- Santo Tomás de Aquino, *Suma teológica* III q. 36 a. 3 arg. 2: cita «Levit.» (cap. 19 NV; a Vulgata numera igual, exceto 5,20–6,30) — https://www.corpusthomisticum.org/sth4027.html
+- Santo Tomás de Aquino, *Suma teológica* III q. 64 a. 6 co.: cita «Levit.» (cap. 19 NV; a Vulgata numera igual, exceto 5,20–6,30) — https://www.corpusthomisticum.org/sth4060.html
