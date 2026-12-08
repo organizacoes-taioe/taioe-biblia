@@ -13,8 +13,8 @@
   {"v": 1, "t": "O Senhor falou a Moisés, dizendo:"},
   {"v": 2, "t": "Fala aos filhos de Israel e dize a eles: Eu sou o Senhor vosso Deus."},
   {"v": 3, "t": "Não fareis como se faz na terra do Egito, onde habitastes, nem fareis como se faz na terra de Canaã, para onde vos levo; não andareis segundo os seus costumes."},
-  {"v": 4, "t": "Praticareis os meus juízos e guardareis os meus preceitos, andando neles. Eu sou o Senhor vosso Deus."},
-  {"v": 5, "t": "Guardareis os meus preceitos e os meus juízos: o homem que os praticar viverá por eles. Eu sou o Senhor."},
+  {"v": 4, "t": "Praticareis as minhas normas e guardareis os meus estatutos, andando neles. Eu sou o Senhor vosso Deus."},
+  {"v": 5, "t": "Guardareis os meus estatutos e as minhas normas: o homem que os praticar viverá por eles. Eu sou o Senhor."},
   {"s": "As uniões proibidas"},
   {"v": 6, "t": "Nenhum de vós se aproximará daquela que é sua parenta próxima, para descobrir a sua nudez. Eu sou o Senhor."},
   {"v": 7, "t": "Não descobrirás a nudez de teu pai nem a nudez de tua mãe: ela é tua mãe, não descobrirás a sua nudez."},
@@ -37,16 +37,15 @@
   {"s": "A terra que vomita os seus habitantes"},
   {"v": 24, "t": "Não vos contamineis com nenhuma dessas coisas, porque com todas elas se contaminaram as nações que expulso de diante de vós."},
   {"v": 25, "t": "A terra ficou contaminada; eu castiguei a sua iniquidade, e a terra vomitou os seus habitantes."},
-  {"v": 26, "t": "Vós, porém, guardareis os meus preceitos e os meus juízos, e não cometereis nenhuma dessas abominações, nem o natural da terra nem o estrangeiro que mora no meio de vós;"},
+  {"v": 26, "t": "Vós, porém, guardareis os meus estatutos e as minhas normas, e não cometereis nenhuma dessas abominações, nem o natural da terra nem o estrangeiro que mora no meio de vós;"},
   {"v": 27, "t": "porque todas essas abominações cometeram os homens daquela terra que ali estavam antes de vós, e a terra ficou contaminada."},
   {"v": 28, "t": "Que a terra não vos vomite também, por a contaminardes, como vomitou a nação que ali estava antes de vós."},
   {"v": 29, "t": "Porque todo aquele que cometer qualquer dessas abominações será eliminado do meio do seu povo."},
-  {"v": 30, "t": "Guardareis, pois, a minha observância, não praticando nenhum dos costumes abomináveis que se praticaram antes de vós, e não vos contaminareis com eles. Eu sou o Senhor vosso Deus."}
+  {"v": 30, "t": "Guardareis, pois, o que vos mandei guardar, não praticando nenhum dos costumes abomináveis que se praticaram antes de vós, e não vos contaminareis com eles. Eu sou o Senhor vosso Deus."}
  ],
  "notas": [
-  {"id": "n01", "v": 5, "texto": "Versículo citado por São Paulo (Rm 10, 5; Gl 3, 12) como síntese da justiça que vem da lei.", "origem": "projeto antigo"},
-  {"id": "n02", "v": 6, "texto": "Descobrir a nudez é o eufemismo hebraico para a união carnal; conservei a expressão literal, que estrutura todo o capítulo.", "origem": "projeto antigo"},
-  {"id": "n03", "v": 21, "texto": "Moloc: divindade a quem se imolavam crianças pelo fogo; o texto diz literalmente fazer passar a Moloc, alusão ao rito de fazer passar os filhos pelo fogo.", "origem": "projeto antigo"}
+  {"id": "n01", "v": 6, "apos": "nudez", "texto": "Descobrir a nudez quer dizer ter relações sexuais.", "origem": "revista do projeto antigo: sem a parte de língua"},
+  {"id": "n02", "v": 21, "apos": "Moloc", "texto": "Moloc era um deus a quem se ofereciam crianças, queimadas no fogo.", "origem": "revista do projeto antigo: sem a parte de língua"}
  ],
  "comentarios": {}
 }
