@@ -1,0 +1,43 @@
+{
+ "livro": "levitico",
+ "cap": 24,
+ "estado": "em preparo",
+ "atualizado": "2026-12-08",
+ "trechos": [
+  {"id": "1", "titulo": "A lâmpada e os pães da proposição", "de": 1},
+  {"id": "2", "titulo": "O blasfemo", "de": 10},
+  {"id": "3", "titulo": "«Olho por olho, dente por dente»", "de": 17}
+ ],
+ "texto": [
+  {"s": "A lâmpada e os pães da proposição"},
+  {"v": 1, "t": "O Senhor falou a Moisés, dizendo:"},
+  {"v": 2, "t": "Ordena aos filhos de Israel que te tragam azeite puro de oliva, extraído com pilão, para a iluminação, a fim de manter acesa continuamente uma lâmpada."},
+  {"v": 3, "t": "Fora do véu do testemunho, na tenda do encontro, Aarão o preparará, para que arda do entardecer até de manhã, diante do Senhor, continuamente: é preceito perpétuo pelas vossas gerações."},
+  {"v": 4, "t": "Sobre o candelabro puro ele disporá as lâmpadas, diante do Senhor, continuamente."},
+  {"v": 5, "t": "Tomarás flor de farinha e dela cozerás doze pães: cada pão será de dois décimos de efá."},
+  {"v": 6, "t": "Tu os disporás em duas fileiras, seis em cada fileira, sobre a mesa pura, diante do Senhor."},
+  {"v": 7, "t": "Sobre cada fileira porás incenso puro, que será para o pão um memorial, oferta queimada ao Senhor."},
+  {"v": 8, "t": "A cada sábado ele os disporá continuamente diante do Senhor, da parte dos filhos de Israel: é aliança perpétua."},
+  {"v": 9, "t": "Pertencerão a Aarão e a seus filhos, que os comerão em lugar santo, porque são para ele coisa santíssima dentre as ofertas queimadas ao Senhor: é preceito perpétuo."},
+  {"s": "O blasfemo"},
+  {"v": 10, "t": "O filho de uma mulher israelita, filho de um homem egípcio, saiu no meio dos filhos de Israel; e no acampamento brigaram o filho da israelita e um homem israelita."},
+  {"v": 11, "t": "O filho da mulher israelita blasfemou o Nome e o amaldiçoou; e o levaram a Moisés. O nome da sua mãe era Salomite, filha de Dibri, da tribo de Dã."},
+  {"v": 12, "t": "Puseram-no sob guarda, até que houvesse decisão pela palavra do Senhor."},
+  {"v": 13, "t": "O Senhor falou a Moisés, dizendo:"},
+  {"v": 14, "t": "Leva o blasfemo para fora do acampamento; todos os que o ouviram porão as mãos sobre a cabeça dele, e toda a comunidade o apedrejará."},
+  {"v": 15, "t": "E dirás aos filhos de Israel: Todo homem que amaldiçoar o seu Deus carregará o seu pecado;"},
+  {"v": 16, "t": "quem blasfemar o nome do Senhor será morto: toda a comunidade o apedrejará. Tanto o estrangeiro como o natural da terra, se blasfemar o Nome, será morto."},
+  {"s": "«Olho por olho, dente por dente»"},
+  {"v": 17, "t": "Quem ferir de morte qualquer homem será morto."},
+  {"v": 18, "t": "Quem ferir de morte um animal o restituirá: vida por vida."},
+  {"v": 19, "t": "Se alguém causar uma lesão ao seu próximo, como fez, assim se fará a ele:"},
+  {"v": 20, "t": "fratura por fratura, olho por olho, dente por dente; a lesão que causou a outrem, essa mesma sofrerá."},
+  {"v": 21, "t": "Quem matar um animal o restituirá; quem matar um homem será morto."},
+  {"v": 22, "t": "Tereis um único direito, tanto para o estrangeiro como para o natural da terra. Porque eu sou o Senhor vosso Deus."},
+  {"v": 23, "t": "Moisés falou aos filhos de Israel, e eles levaram o blasfemo para fora do acampamento e o apedrejaram. Os filhos de Israel fizeram como o Senhor ordenara a Moisés."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 11, "apos": "Nome", "texto": "O Nome é o nome próprio de Deus, que os israelitas evitavam pronunciar.", "origem": "revista do projeto antigo: sem a parte de língua"}
+ ],
+ "comentarios": {}
+}
