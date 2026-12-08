@@ -192,5 +192,8 @@
  "Autor antigo (pseudo-Anselmo)": {"sobre": "homilia latina (séc. XI–XII) transmitida entre as obras de Santo Anselmo; a autoria é discutida", "oriental": false},
  "Homilia atribuída a Santo Anselmo": {"sobre": "homilia latina (séc. XI–XII)", "oriental": false, "usar": "Autor antigo (pseudo-Anselmo)"},
  "Nicolau de Gorran": {"sobre": "frade dominicano francês (c. 1232–1295), comentador da Escritura; não canonizado", "oriental": false},
- "Aldobrandino de Cavalcanti": {"sobre": "frade dominicano, bispo de Orvieto (m. 1279); não canonizado", "oriental": false}
+ "Aldobrandino de Cavalcanti": {"sobre": "frade dominicano, bispo de Orvieto (m. 1279); não canonizado", "oriental": false},
+ "Pedro Lombardo": {"sobre": "bispo de Paris (c. 1100–1160), autor das *Sentenças*", "oriental": false},
+ "Autor antigo (pseudo-Crisóstomo)": {"sobre": "homilia grega (séc. IV–V?) transmitida entre as obras de São João Crisóstomo", "oriental": true},
+ "Autor antigo (obra atribuída a São João Crisóstomo)": {"sobre": "homilia grega (séc. IV–V?) transmitida entre as obras de São João Crisóstomo", "oriental": true, "usar": "Autor antigo (pseudo-Crisóstomo)"}
 }
