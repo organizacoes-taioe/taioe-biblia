@@ -1,0 +1,52 @@
+{
+ "livro": "levitico",
+ "cap": 18,
+ "estado": "em preparo",
+ "atualizado": "2026-12-08",
+ "trechos": [
+  {"id": "1", "titulo": "«O homem que os praticar viverá por eles»", "de": 1},
+  {"id": "2", "titulo": "As uniões proibidas", "de": 6},
+  {"id": "3", "titulo": "A terra que vomita os seus habitantes", "de": 24}
+ ],
+ "texto": [
+  {"s": "«O homem que os praticar viverá por eles»"},
+  {"v": 1, "t": "O Senhor falou a Moisés, dizendo:"},
+  {"v": 2, "t": "Fala aos filhos de Israel e dize a eles: Eu sou o Senhor vosso Deus."},
+  {"v": 3, "t": "Não fareis como se faz na terra do Egito, onde habitastes, nem fareis como se faz na terra de Canaã, para onde vos levo; não andareis segundo os seus costumes."},
+  {"v": 4, "t": "Praticareis os meus juízos e guardareis os meus preceitos, andando neles. Eu sou o Senhor vosso Deus."},
+  {"v": 5, "t": "Guardareis os meus preceitos e os meus juízos: o homem que os praticar viverá por eles. Eu sou o Senhor."},
+  {"s": "As uniões proibidas"},
+  {"v": 6, "t": "Nenhum de vós se aproximará daquela que é sua parenta próxima, para descobrir a sua nudez. Eu sou o Senhor."},
+  {"v": 7, "t": "Não descobrirás a nudez de teu pai nem a nudez de tua mãe: ela é tua mãe, não descobrirás a sua nudez."},
+  {"v": 8, "t": "Não descobrirás a nudez da mulher de teu pai: é a nudez de teu pai."},
+  {"v": 9, "t": "Não descobrirás a nudez de tua irmã, filha de teu pai ou filha de tua mãe, nascida em casa ou nascida fora."},
+  {"v": 10, "t": "Não descobrirás a nudez da filha de teu filho ou da filha de tua filha, porque é a tua própria nudez."},
+  {"v": 11, "t": "Não descobrirás a nudez da filha da mulher de teu pai, gerada por teu pai: é tua irmã."},
+  {"v": 12, "t": "Não descobrirás a nudez da irmã de teu pai: é carne de teu pai."},
+  {"v": 13, "t": "Não descobrirás a nudez da irmã de tua mãe: é carne de tua mãe."},
+  {"v": 14, "t": "Não descobrirás a nudez do irmão de teu pai: não te aproximarás da sua mulher; ela é tua tia."},
+  {"v": 15, "t": "Não descobrirás a nudez de tua nora: é a mulher de teu filho, não descobrirás a sua nudez."},
+  {"v": 16, "t": "Não descobrirás a nudez da mulher de teu irmão: é a nudez de teu irmão."},
+  {"v": 17, "t": "Não descobrirás a nudez de uma mulher e de sua filha; não tomarás a filha do filho dela nem a filha da filha dela, para descobrir a sua nudez: são a sua própria carne; é uma infâmia."},
+  {"v": 18, "t": "Não tomarás uma mulher junto com a sua irmã, fazendo dela rival, descobrindo a sua nudez enquanto a primeira vive."},
+  {"v": 19, "t": "Não te aproximarás de uma mulher durante a impureza da sua menstruação, para descobrir a sua nudez."},
+  {"v": 20, "t": "Não te deitarás com a mulher do teu próximo, para não te tornares impuro com ela."},
+  {"v": 21, "t": "Não darás nenhum dos teus filhos para ser oferecido a Moloc, e não profanarás o nome do teu Deus. Eu sou o Senhor."},
+  {"v": 22, "t": "Não te deitarás com um homem como quem se deita com uma mulher: é abominação."},
+  {"v": 23, "t": "Não te unirás a nenhum animal, para não te tornares impuro com ele, nem a mulher se porá diante de um animal para se unir a ele: é uma perversão."},
+  {"s": "A terra que vomita os seus habitantes"},
+  {"v": 24, "t": "Não vos contamineis com nenhuma dessas coisas, porque com todas elas se contaminaram as nações que expulso de diante de vós."},
+  {"v": 25, "t": "A terra ficou contaminada; eu castiguei a sua iniquidade, e a terra vomitou os seus habitantes."},
+  {"v": 26, "t": "Vós, porém, guardareis os meus preceitos e os meus juízos, e não cometereis nenhuma dessas abominações, nem o natural da terra nem o estrangeiro que mora no meio de vós;"},
+  {"v": 27, "t": "porque todas essas abominações cometeram os homens daquela terra que ali estavam antes de vós, e a terra ficou contaminada."},
+  {"v": 28, "t": "Que a terra não vos vomite também, por a contaminardes, como vomitou a nação que ali estava antes de vós."},
+  {"v": 29, "t": "Porque todo aquele que cometer qualquer dessas abominações será eliminado do meio do seu povo."},
+  {"v": 30, "t": "Guardareis, pois, a minha observância, não praticando nenhum dos costumes abomináveis que se praticaram antes de vós, e não vos contaminareis com eles. Eu sou o Senhor vosso Deus."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 5, "texto": "Versículo citado por São Paulo (Rm 10, 5; Gl 3, 12) como síntese da justiça que vem da lei.", "origem": "projeto antigo"},
+  {"id": "n02", "v": 6, "texto": "Descobrir a nudez é o eufemismo hebraico para a união carnal; conservei a expressão literal, que estrutura todo o capítulo.", "origem": "projeto antigo"},
+  {"id": "n03", "v": 21, "texto": "Moloc: divindade a quem se imolavam crianças pelo fogo; o texto diz literalmente fazer passar a Moloc, alusão ao rito de fazer passar os filhos pelo fogo.", "origem": "projeto antigo"}
+ ],
+ "comentarios": {}
+}
