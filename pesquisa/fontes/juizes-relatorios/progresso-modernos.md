@@ -1,0 +1,7 @@
+- agostinho: jz-mod-agostinho.py; caps 2,4,6–11,13–17,19 (76 trechos); palavra-chave/nota de Migne, aproximado
+- ambrosio: jz-mod-ambrosio.py; caps 4–7,11,13–16,19–21 (69); palavra-chave/nota de Migne, aproximado
+- jeronimo: jz-mod-jeronimo.py; caps 1,3–9,11,13,14,16,17,19,21 (112); palavra-chave/nota de Migne, aproximado
+- padres: jz-mod-padres.py; caps 2–7,9,11,13,15,16 (50); palavra-chave/nota de Migne, aproximado
+- suma: jz-mod-suma.py; peças com «Judic.» em Jz 3–7, 11, 14–16 (+ pistas por nome em 6 e 16); latim, Corpus Thomisticum (II-II q. 64 a. 5, q. 88 a. 2, I q. 108 a. 7...)
+- pistas: jz-mod-pistas.py; Catecismo (Jz 3?,6,13), Lecionário/Ofício (Jz 2,4,6,8,9,11,13,16 e outros), papas (EG 187, Dilexi te 8: Jz 3,15; Gaudete 3: Gedeão); Missal antigo: nada
+- escriva: jz-mod-escriva.py; sem citação explícita; só Amigos de Deus 286 (Débora), pista no Jz 4

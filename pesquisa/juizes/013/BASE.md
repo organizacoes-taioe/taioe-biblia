@@ -1,0 +1,49 @@
+# Pré-pesquisa: juizes 13
+
+Gerado por `pesquisa/ferramentas/base-indice.py`; não editar à mão. Os textos estão em `base/`,
+na língua original, cortados para este capítulo. A pesquisa do capítulo parte daqui e procura o
+que não é óbvio (`CAPITULO.md`, etapa 6).
+
+22 fontes, 6 orientais.
+
+| autor e obra | passagem | cobre | oriental | arquivo |
+|---|---|---|---|---|
+| Santo Agostinho, Locutiones in Heptateuchum VII (Juízes) | Jz 13; Locutiones in Hept. VII, 2 entradas | todas as entradas deste capítulo (só gramática e idiomatismos da Vetus Latina) |  | [agostinho-locutiones-in-heptateuchum-7.md](base/agostinho-locutiones-in-heptateuchum-7.md) (1 KB) |
+| Santo Agostinho, passagens sobre Juízes (outras obras) | Jz 13; 5 trecho(s) (colunas da PL no rótulo de cada um) | Jz 13: só os parágrafos de outras obras em que cita ou comenta este capítulo (corte por palavra-chave ou por nota de Migne: aproximado) |  | [agostinho-passagens-sobre-juizes.md](base/agostinho-passagens-sobre-juizes.md) (12 KB) |
+| Santo Agostinho, Quaestiones in Heptateuchum VII (Juízes) | Jz 13; Quaest. in Hept. VII, qq. 50–54 | todas as questões de Agostinho sobre este capítulo (as referências entre colchetes são da Vulgata, igual à Nova Vulgata em Juízes) |  | [agostinho-quaestiones-in-heptateuchum-7.md](base/agostinho-quaestiones-in-heptateuchum-7.md) (7 KB) |
+| Santo Ambrósio, passagens sobre Juízes | Jz 13; 4 trecho(s) (colunas da PL no rótulo de cada um) | Jz 13: só os parágrafos de outras obras em que cita ou comenta este capítulo (corte por palavra-chave ou por nota de Migne: aproximado) |  | [ambrosio-passagens-sobre-juizes.md](base/ambrosio-passagens-sobre-juizes.md) (3 KB) |
+| Pedro Comestor, Historia scholastica: Historia libri Judicum | Jz 13; continuação de capítulo de Comestor | o relato de Comestor sobre este capítulo (resumo corrido do texto bíblico com glosas históricas; aproximado ±6 linhas nas fronteiras) |  | [comestor-historia-libri-iudicum.md](base/comestor-historia-libri-iudicum.md) (2 KB) |
+| São João Crisóstomo, Homilia 27 sobre Hebreus (Hb 11,32: os Juízes) | Jz 13; Hb 11,32: Sansão entre os fiéis (Jz 13–16) | só o trecho da homilia sobre Hb 11,32 («Gedeão, Barac, Sansão, Jefté»); o mesmo corte serve a Jz 4, 6, 11 e 13 | sim | [crisostomo-hebreus-hom27-juizes.md](base/crisostomo-hebreus-hom27-juizes.md) (2 KB) |
+| São João Crisóstomo, Homilia 3 sobre Hebreus (os anjos de Bocim, dos Juízes, de Sansão) | Jz 13; Hb 2,2: «a palavra dita por anjos» (anjos no choro/Bocim, nos Juízes, em Sansão) | só o trecho da homilia que lista as vezes em que Deus mandou anjos antes da Lei (Bocim, os Juízes, Sansão); serve a Jz 2 e a Jz 13 | sim | [crisostomo-hebreus-hom3-juizes.md](base/crisostomo-hebreus-hom3-juizes.md) (8 KB) |
+| Santo Efrém (atribuído), In librum Judicum Explanatio | Jz 13 (o nascimento de Sansão, Manoé); linhas 61341–61387 do OCR, páginas ~323–323 | o latim de Assemani deste capítulo (fronteiras lidas à mão, aproximadas); o siríaco do OCR (ilegível) foi cortado | sim | [efrem-in-iudicum.md](base/efrem-in-iudicum.md) (2 KB) |
+| Hugo de São Vítor, Adnotatiunculae in librum Judicum | Jz 13; nota «[12]» de Migne em diante, col. 0093A | as notas de Hugo desde a que cita este capítulo até a do capítulo seguinte |  | [hugo-adnotatiunculae-in-librum-iudicum.md](base/hugo-adnotatiunculae-in-librum-iudicum.md) (1 KB) |
+| Santo Isidoro, Allegoriae (figuras de Juízes) | Jz 13; Allegoriae nº 80 | os itens numerados que dão a figura (typus) dos personagens deste capítulo, inteiros (1 a 4 linhas cada) |  | [isidoro-allegoriae-juizes.md](base/isidoro-allegoriae-juizes.md) (1 KB) |
+| Santo Isidoro, Quaestiones in Vetus Testamentum, In librum Judicum | Jz 13; In Judicum, cap. VIII | os capítulos alegóricos de Isidoro que tratam deste capítulo; cada capítulo dele é inteiro |  | [isidoro-quaestiones-in-librum-iudicum.md](base/isidoro-quaestiones-in-librum-iudicum.md) (4 KB) |
+| São Jerônimo, passagens sobre Juízes | Jz 13; 3 trecho(s) (colunas da PL no rótulo de cada um) | Jz 13: só os parágrafos de outras obras em que cita ou comenta este capítulo (corte por palavra-chave ou por nota de Migne: aproximado) |  | [jeronimo-passagens-sobre-juizes.md](base/jeronimo-passagens-sobre-juizes.md) (3 KB) |
+| Cornélio a Lápide, Commentaria in librum Judicum | Jz 13; Lápide, cap. XIII | o capítulo inteiro, versículo a versículo, com a SYNOPSIS CAPITIS |  | [lapide-commentaria-in-iudices.md](base/lapide-commentaria-in-iudices.md) (30 KB) |
+| Liturgia: onde Jz 13 é lido (Missa e Ofício das Leituras) | Jz 13 | Jz 13 |  (só pista, não vai ao site) | [liturgia.md](base/liturgia.md) (1 KB) |
+| Orígenes, escólios gregos sobre Juízes | Jz 13; Jz 13,2 (a mulher de Manoé «estéril»); Jz 13,5 e 16,17 (nazireu: o ferro na cabeça; os cabelos de Sansão; «Naziraion» em siríaco) | os escólios gregos que tratam deste capítulo (atribuição de capítulo pelo lema) | sim | [origenes-escolios-gregos-juizes.md](base/origenes-escolios-gregos-juizes.md) (2 KB) |
+| Padres latinos, passagens sobre Juízes (Tertuliano a Alcuíno) | Jz 13; 1 trecho(s) (colunas da PL no rótulo de cada um) | Jz 13: só os parágrafos de outras obras em que cita ou comenta este capítulo (corte por palavra-chave ou por nota de Migne: aproximado) |  | [padres-passagens-sobre-juizes.md](base/padres-passagens-sobre-juizes.md) (2 KB) |
+| Paterius, Liber testimoniorum, In librum Judicum (excertos de Gregório Magno) | Jz 13; In librum Judicum, cap. III | os excertos de Gregório Magno (Moralia in Iob e outros) que Paterius reúne sobre este passo de Juízes |  | [paterio-liber-testimoniorum-in-iudices.md](base/paterio-liber-testimoniorum-in-iudices.md) (1 KB) |
+| Procópio de Gaza, Commentarii in Judices | Jz 13; Jz 13 (Manoé, o Anjo, o nazireu) | o trecho do comentário atribuído a este capítulo (fronteiras lidas à mão, aproximadas) | sim | [procopio-commentarii-in-iudices.md](base/procopio-commentarii-in-iudices.md) (10 KB) |
+| pseudo-Beda, Quaestiones super librum Judicum | Jz 13; In Judicum, cap. VIII | os capítulos alegóricos da obra que tratam deste capítulo; cada capítulo dele é inteiro |  | [pseudobeda-quaestiones-super-librum-iudicum.md](base/pseudobeda-quaestiones-super-librum-iudicum.md) (4 KB) |
+| Rábano Mauro, Commentaria in librum Judicum | Jz 13; L. Secundus, caput XVI | o comentário, versículo a versículo, ao capítulo (aproximado ±6 linhas nas fronteiras; da primeira à última linha atribuída) |  | [rabano-commentaria-in-librum-iudicum.md](base/rabano-commentaria-in-librum-iudicum.md) (8 KB) |
+| Ruperto de Deutz, In librum Judicum | Jz 13; Ruperto, cap. XIII, XIV | os capítulos de Ruperto que comentam este capítulo de Juízes (leitura espiritual por figuras; cada capítulo dele entra inteiro, por assunto, não versículo a versículo) |  | [ruperto-in-librum-iudicum.md](base/ruperto-in-librum-iudicum.md) (6 KB) |
+| Teodoreto de Ciro, Quaestiones in Iudices | Jz 13; XXI Sansão e a graça do Espírito (Jz 13–14) | as perguntas de Teodoreto sobre este capítulo (cada uma com a resposta curta; pergunta → capítulo lido do conteúdo, aproximado nas VII, IX, XVIII, XXI) | sim | [teodoreto-quaestiones-in-iudices.md](base/teodoreto-quaestiones-in-iudices.md) (3 KB) |
+
+## Confirmado que não comentam este capítulo
+
+- Sermões PL 39 App. (provável Cesário): nada sobre Jz 13; o único sermão sobre Juízes é o XXXVI (Gedeão, Jz 6)
+- Escrivá: nenhuma citação explícita de Jz 13 (o índice bíblico do escriva.org não traz o livro de Juízes).
+- Suma: nenhuma peça cita «Judic.» para Jz 13 (as pistas por nome, se houver, estão em _pistas-modernos-suma.md).
+- Orígenes, Homiliae in librum Iudicum: nenhuma das 9 homilias trata de Jz 13 (as homilias vão de Jz 2,7 a Jz 7)
+
+## Pistas (citações em outras obras, a seguir na pesquisa do capítulo)
+
+- Nicéforo Teotoques (ed.), Σειρὰ ἑνὸς καὶ πεντήκοντα ὑπομνηματιστῶν εἰς τὴν Ὀκτάτευχον καὶ τὰ τῶν Βασιλειῶν, Leipzig 1772–1773, 2 vols.: a grande catena grega do Octateuco (Juízes no 2.º vol.), com Orígenes, Teodoreto, Procópio, Cirilo, Dídimo, Severiano e outros; não está no khazarzar (o PDF «Commentarii in Octateuchum et Reges» de Dídimo traz só 3 KB, de Gênesis). Procurar o volume digitalizado (Google Books / archive.org) e conferir as passagens de Juízes; o texto de Procópio (PG 87/1) já foi cortado em procopio-commentarii-in-iudices.md. [só pista: referência de memória, não baixada nem conferida]
+- Flávio Josefo, Antiquitates Iudaicae V (grego; ed. Niese, Berlim 1887–1895; Loeb): o relato de Juízes (Jz 1–21), com Aod, Débora, Gedeão, Jefté, Sansão, Micas e Benjamim recontados; muito usado pelos Padres (p. ex., Crisóstomo e Teodoreto). Só contexto, não é Padre; a conferir a numeração (§§ 1–317 de Ant. V). [só pista: referência de memória, não baixada nem conferida]
+- Sansão: Teodoreto (Quaestiones XXI–XXIII, cortadas), Procópio (peça única sobre Jz 14–16, cortada), Efrém (atribuído; latim de Assemani, cortado), Orígenes (Selecta, o nazireu), Crisóstomo (In Hebr. hom. 27, cortada). Hesíquio de Jerusalém e Gregório de Nissa: sem passagem localizada. Narsai, «On Samson» (Digital Syriac Corpus nº 101): fora da comunhão com Roma, só pista (ver jz-ori-siriaco.py). [só pista: referência de memória, não baixada nem conferida]
+- Dionysius bar Salibi, «Literal Commentary on Leviticus - ܦܘܼܫܩܐ ܣܘܼܥܪܢܝܐ ܕܣܦܪܐ ܕܬܠܬ ܕܡܬܼܩܪܐ ܕܟܗ̈ܢܐ» (https://syriaccorpus.org/230): trecho com Juízes/Raab/Jericó… (vv. 14); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Deuteronomy - ܦܘܼܫܩܐ ܣܘܼܥܪܢܝܐ ܕܣܦܪܐ ܚܡܝܼܫܝܐ ܕܡܘܫܐ ܕܡܬܩܪܐ ܬ» (https://syriaccorpus.org/232): trecho com Juízes/Raab/Jericó… (vv. 9); fora da comunhão com Roma: só pista (não vai ao site)
+- Catecismo § 206: Jz 13,1 (nota 7) — https://www.vatican.va/archive/cathechism_po/index_new/p1s2c1_198-421_po.html
+- Catecismo § 332: Jz 13 (nota 179) — https://www.vatican.va/archive/cathechism_po/index_new/p1s2c1_198-421_po.html
