@@ -1,7 +1,0 @@
-- Teodoreto, Quaestiones in Iudices (28 perguntas): `jz-gregos-teodoreto.py`; 18 arquivos: Jz 1–4, 6–15, 17, 18, 20, 21 (ausentes 5, 16, 19).
-- Procópio, Commentarii in Iudices: `jz-gregos-procopio.py`; 17 arquivos: Jz 1–9, 11–16 (14–16 = peça única sobre Sansão), 19, 20 (ausentes 10, 17, 18, 21).
-- Orígenes gregos (Adnotationes + Selecta in Iudices): `jz-gregos-origenes.py`; 8 arquivos: Jz 11, 12, 13, 15, 16, 17, 20, 21. Sem Homiliae gregas (404 no khazarzar).
-- Efrém, In librum Judicum (Assemani I, OCR): `jz-gregos-efrem.py`; 20 arquivos: Jz 1–9, 11–21 (sem Jz 10); fronteiras à mão.
-- Siríacos (Digital Syriac Corpus x Peshitta de Juízes): `jz-ori-siriaco.py gravar`; 16 arquivos (Aphrahat Dem. 7, 11, 14, 15, 23; Rabbula; Anton; João o Solitário; memra 28) em Jz 2, 4–7, 9–11, 15, 18, 19; critério: nome próprio ou 3+ versículos no mesmo bloco; pistas: Dionísio bar Salibi (nº 235), Narsai (nº 101, Sansão).
-- Crisóstomo, In Hebr. hom. 27 (Hb 11,32) e hom. 3 (Hb 2,2): `jz-gregos-crisostomo.py`; 6 arquivos: Jz 2, 4, 6, 11, 13 (e hom. 3 em Jz 2 e 13).
-- Pistas gregas (memória) + ausentes conferidos: `jz-gregos-pistas.py`: 10 grupos de pistas, todos os 21 capítulos (Nicéforo, Josefo, Clemente, Eusébio, Sansão, Jefté, velo).
