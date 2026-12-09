@@ -12,7 +12,7 @@
   {"s": "Jefté"},
   {"v": 1, "t": "Jefté, o galaadita, era um guerreiro valente; era filho de uma prostituta, e Galaad o tinha gerado."},
   {"v": 2, "t": "A mulher de Galaad também lhe deu filhos, e, quando estes cresceram, expulsaram Jefté, dizendo: Não terás herança na casa de nosso pai, porque és filho de outra mulher."},
-  {"v": 3, "t": "Jefté fugiu de seus irmãos e habitou na terra de Tob; juntaram-se a ele homens vadios, que saíam com ele em incursões."},
+  {"v": 3, "t": "Jefté fugiu de seus irmãos e habitou na terra de Tob; juntaram-se a Jefté homens vadios, que saíam com ele."},
   {"v": 4, "t": "Algum tempo depois, os filhos de Amon fizeram guerra a Israel.", "np": 1},
   {"v": 5, "t": "Quando os filhos de Amon atacaram Israel, os anciãos de Galaad foram buscar Jefté na terra de Tob."},
   {"v": 6, "t": "E disseram a Jefté: Vem e sê o nosso comandante, para que combatamos contra os filhos de Amon."},
@@ -22,7 +22,7 @@
   {"v": 10, "t": "Os anciãos de Galaad responderam a Jefté: O Senhor seja testemunha entre nós: faremos segundo a tua palavra."},
   {"v": 11, "t": "Jefté foi com os anciãos de Galaad, e o povo o constituiu chefe e comandante; e Jefté repetiu todas as suas palavras diante do Senhor, em Masfa."},
   {"s": "Jefté e o rei dos amonitas"},
-  {"v": 12, "t": "Jefté enviou mensageiros ao rei dos filhos de Amon, dizendo: Que há entre mim e ti, para que venhas contra mim fazer guerra à minha terra?"},
+  {"v": 12, "t": "Jefté enviou mensageiros ao rei dos filhos de Amon, dizendo: Que há entre mim e ti, para que venhas a mim para combater na minha terra?"},
   {"v": 13, "t": "O rei dos filhos de Amon respondeu aos mensageiros de Jefté: É que Israel, quando subiu do Egito, tomou a minha terra, desde o Arnon até o Jaboc e até o Jordão. Agora, pois, restitui-a em paz."},
   {"v": 14, "t": "Jefté enviou de novo mensageiros ao rei dos filhos de Amon,"},
   {"v": 15, "t": "e disse-lhe: Assim diz Jefté: Israel não tomou a terra de Moab nem a terra dos filhos de Amon."},
@@ -54,14 +54,11 @@
   {"v": 40, "t": "todos os anos, as filhas de Israel vão durante quatro dias lamentar a filha de Jefté, o galaadita."}
  ],
  "notas": [
-  {"id": "n01", "v": 3, "texto": "Como Davi mais tarde, Jefté é um marginal à frente de um bando. Deus escolhe os seus instrumentos onde quer.", "origem": "projeto antigo"},
-  {"id": "n02", "v": 15, "texto": "O discurso de Jefté resume a história dos Números: Israel contornou Edom e Moab e só combateu contra Seon, rei dos amorreus, que lhe negou passagem. O território disputado não era amonita, mas amorreu.", "origem": "projeto antigo"},
-  {"id": "n03", "v": 24, "texto": "Camos era o deus de Moab; o dos amonitas era Milcom: Jefté fala talvez a um rei que dominava as duas terras. Não reconhece Camos como Deus; usa a linguagem do adversário para argumentar.", "origem": "projeto antigo"},
-  {"id": "n04", "v": 26, "texto": "Trezentos anos é aproximadamente a soma dos anos de opressão e de descanso dos capítulos anteriores. É um número de retórica, para dizer que a posse é antiga.", "origem": "projeto antigo"},
-  {"id": "n05", "v": 31, "texto": "Nota do tradutor: o voto é ambíguo desde a primeira palavra — quem sair, ou o que sair: nas casas antigas, os animais viviam no térreo. Mas Jefté fala de quem vem ao encontro, e um guerreiro que volta vitorioso é recebido por pessoas. A Lei de Moisés proibia os sacrifícios humanos como abominação dos cananeus. O voto já é, em si, um erro: Deus não pedia nada.", "origem": "projeto antigo"},
-  {"id": "n06", "v": 34, "texto": "Com tamborins e danças: como Míriam depois do mar Vermelho, as mulheres celebravam as vitórias. A filha faz o que se esperava de uma filha.", "origem": "projeto antigo"},
-  {"id": "n07", "v": 37, "texto": "Chorar a virgindade: morrer sem ter sido mãe, sem descendência, era para uma mulher de Israel a maior desolação.", "origem": "projeto antigo"},
-  {"id": "n08", "v": 39, "texto": "Nota do tradutor: o texto não diz que a jovem foi queimada, mas diz que o pai cumpriu nela o voto de um holocausto. Desde a Idade Média, alguns intérpretes judeus e cristãos entenderam que ela foi consagrada a Deus em virgindade perpétua, e não morta; a maior parte dos antigos leu um sacrifício real e o condenou. O narrador não aprova: conta. O livro mostra um Israel em decadência, e este é um dos seus momentos mais sombrios. Deus não pediu o voto, e a Escritura não diz que o aceitou. A Carta aos Hebreus lembra Jefté entre os homens de fé pela sua vitória, e não por este gesto.", "origem": "projeto antigo"}
+  {"id": "n01", "v": 15, "texto": "O território disputado tinha sido tomado de Seon, rei dos amorreus, e não dos amonitas.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 24, "texto": "Camos era o deus de Moab; o dos amonitas era Milcom.", "origem": "projeto antigo, revista"},
+  {"id": "n03", "v": 34, "texto": "As mulheres recebiam os vencedores com tamborins e danças.", "origem": "projeto antigo, revista"},
+  {"id": "n04", "v": 37, "texto": "Morrer sem ter sido mãe era, para uma mulher de Israel, a maior desolação.", "origem": "projeto antigo, revista"},
+  {"id": "n05", "v": 39, "texto": "Nota do tradutor: o narrador conta sem aprovar. A Lei de Moisés proibia os sacrifícios humanos.", "origem": "projeto antigo, revista"}
  ],
  "comentarios": {}
 }

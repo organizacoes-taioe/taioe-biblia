@@ -14,7 +14,7 @@
   {"v": 3, "t": "O anjo do Senhor apareceu à mulher e disse-lhe: Eis que és estéril e não tens filhos; mas conceberás e darás à luz um filho."},
   {"v": 4, "t": "Agora, pois, guarda-te de beber vinho ou bebida fermentada, e não comas nada impuro,"},
   {"v": 5, "t": "porque vais conceber e dar à luz um filho. Navalha não passará pela sua cabeça, porque o menino será nazireu de Deus desde o ventre materno; e ele começará a livrar Israel das mãos dos filisteus."},
-  {"v": 6, "t": "A mulher foi dizer ao marido: Um homem de Deus veio a mim; o seu aspecto era como o de um anjo de Deus, muito terrível. Não lhe perguntei de onde era, e ele não me disse o seu nome."},
+  {"v": 6, "t": "A mulher foi dizer ao marido: Um homem de Deus veio a mim; o seu aspecto era como o de um anjo de Deus, muito temível. Não lhe perguntei de onde era, e ele não me disse o seu nome."},
   {"v": 7, "t": "Mas disse-me: Vais conceber e dar à luz um filho; agora, pois, não bebas vinho nem bebida fermentada, e não comas nada impuro, porque o menino será nazireu de Deus desde o ventre materno até o dia da sua morte."},
   {"v": 8, "t": "Manué orou ao Senhor, dizendo: Ah, Senhor! Que o homem de Deus que enviaste volte a nós e nos ensine o que devemos fazer com o menino que vai nascer.", "np": 1},
   {"v": 9, "t": "Deus ouviu a voz de Manué, e o anjo de Deus voltou à mulher, quando ela estava sentada no campo; mas Manué, seu marido, não estava com ela."},
@@ -37,14 +37,9 @@
   {"v": 25, "t": "E o Espírito do Senhor começou a impeli-lo em Maané-Dã, entre Saraá e Estaol."}
  ],
  "notas": [
-  {"id": "n01", "v": 1, "texto": "Os filisteus, um dos Povos do Mar vindos do Egeu no século XII antes de Cristo, instalaram-se na costa sul de Canaã e dominavam a metalurgia do ferro. Por meio dos gregos e dos romanos, deram à terra o nome de Palestina.", "origem": "projeto antigo"},
-  {"id": "n02", "v": 2, "texto": "A mulher estéril a quem Deus dá um filho, como Sara, Rebeca, Raquel, a mãe de Samuel e Isabel: o nascimento é dom, e o filho tem uma missão.", "origem": "projeto antigo"},
-  {"id": "n03", "v": 5, "texto": "O nazireu era consagrado a Deus: não bebia vinho, não cortava o cabelo, não tocava cadáveres, segundo o livro dos Números. O voto costumava ser temporário; o de Sansão é para a vida inteira e começa antes do nascimento — por isso também a mãe se abstém. Começará: a libertação dos filisteus só será completa com Davi.", "origem": "projeto antigo"},
-  {"id": "n04", "v": 7, "texto": "Até o dia da sua morte: a mãe acrescenta, sem saber, o que o anjo não dissera, e que se cumprirá.", "origem": "projeto antigo"},
-  {"id": "n05", "v": 18, "texto": "Maravilhoso, peli: o mesmo adjetivo que Isaías dará ao Menino prometido, cujo nome será Conselheiro Maravilhoso. O nome de Deus não se deixa possuir.", "origem": "projeto antigo"},
-  {"id": "n06", "v": 23, "texto": "A mulher, que nem nome tem no relato, é quem raciocina com fé; o marido tem medo. O anjo dirigira-se primeiro a ela.", "origem": "projeto antigo"},
-  {"id": "n07", "v": 24, "texto": "Sansão, Shimshon, vem de shemesh, sol: pequeno sol. Bet-Sames, a casa do sol, ficava perto.", "origem": "projeto antigo"},
-  {"id": "n08", "v": 25, "texto": "Maané-Dã quer dizer acampamento de Dã.", "origem": "projeto antigo"}
+  {"id": "n01", "v": 1, "texto": "Os filisteus, vindos do mar Egeu, ocupavam a costa sul de Canaã e dominavam o trabalho do ferro. Deles vem o nome Palestina.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 5, "texto": "O nazireu era consagrado a Deus: não bebia vinho, não cortava o cabelo e não tocava em mortos. Sansão o será desde o ventre; por isso também a mãe se abstém.", "origem": "projeto antigo, revista"},
+  {"id": "n03", "v": 25, "texto": "Maané-Dã quer dizer «acampamento de Dã».", "origem": "projeto antigo"}
  ],
  "comentarios": {}
 }
