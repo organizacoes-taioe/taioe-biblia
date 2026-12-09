@@ -1,0 +1,58 @@
+[
+ {
+  "autor": "Santo Efrém, o Sírio (atribuído)",
+  "autor_id": "efrem",
+  "datas": "c. 306–373",
+  "titulo_autor": "diácono de Edessa, Doutor da Igreja; glosas da cadeia siríaca de atribuição incerta, em latim de Assemani",
+  "id": "efrem-atrib-in-iud-jz18-17-20-deus-feito-por-maos-de-homem",
+  "obra": "Explicação do livro dos Juízes (In librum Judicum Explanatio), sobre Jz 18",
+  "passagem": "Jz 18,17-20",
+  "edicao": "Assemani, Opera Syriaca et Latina I, Roma 1737, p. ~327 (latim; páginas estimadas)",
+  "capitulo": 18,
+  "trecho": "2",
+  "versiculos": [
+   17,
+   19,
+   20,
+   24
+  ],
+  "lingua": "lat",
+  "original": "Tulerunt igitur filii Dan simulacrum, non ut illud confringerent, imo ut Deum sibi facerent. [...] Levita hic erat, qui a Micha mercede conductus idoli illius sacrificus institutus fuerat. Hunc aliquando Danitae idolum consulere rogarunt; post etiam, ut auferret et abeuntes sequeretur, persuaserunt, polliciti se illum patris et antistitis loco in posterum habituros.",
+  "fonte_url": "https://archive.org/details/assemani-et-alii-1732-1746-ephraem-syri-opera-omnia-syr-1",
+  "traducao_pt": "Os filhos de Dã, portanto, tomaram o ídolo, não para quebrá-lo, mas para fazer dele um deus para si. [...] Este era o levita que Micas tinha contratado e feito sacerdote daquele ídolo. Os danitas lhe pediram primeiro que consultasse o ídolo e depois o persuadiram a levá-lo e a segui-los, prometendo tê-lo daí em diante como pai e chefe.",
+  "temas": [
+   "o ídolo roubado",
+   "o sacerdote que troca de senhor"
+  ],
+  "resumo": "Efrém (atribuído): os danitas tomam o ídolo para fazer dele o seu deus e arrastam o levita contratado com a promessa de honra.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "autor": "Teodoreto de Ciro",
+  "autor_id": "teodoreto",
+  "datas": "c. 393–c. 460",
+  "titulo_autor": "bispo de Ciro, na Síria; escritor eclesiástico (não é santo)",
+  "id": "teodoreto-quaest-iud-26-jz18-30-jonatas-neto-de-moises",
+  "obra": "Questões sobre o Octateuco: Juízes (Quaestiones in Octateuchum, Quaestiones in Iudices), questão 26",
+  "passagem": "Questão 26 (Jz 18,28-30)",
+  "edicao": "PG 80 (texto digital segundo a ed. Fernández Marcos–Sáenz-Badillos, Madri 1979, pp. 308–309)",
+  "capitulo": 18,
+  "trecho": "2",
+  "versiculos": [
+   28,
+   30
+  ],
+  "lingua": "grc",
+  "original": "Αὕτη δὲ πάλαι μὲν Λαϊσὰ προσηγόρευται· πολιορκηθεῖσα δὲ ὑπὸ τούτων μετεκλήθη Δάν. [...] «Ἰωναθάν, γάρ φησιν, υἱὸς Μανασσῆ υἱοῦ Γηρσώμ, υἱοῦ Μωϋσῆ, αὐτὸς καὶ οἱ υἱοὶ αὐτοῦ ἦσαν ἱερεῖς τῇ φυλῇ Δάν, ἕως τῆς μετοικεσίας τῆς γῆς.» [...] Παρανόμως τοιγαροῦν ἱεράτευον, οὐ μόνον εἰδώλοις λατρεύοντες, ἀλλὰ καὶ ἱερατικὸν ἔργον τολμῶντες πληροῦν. Λευῗται γὰρ ἦσαν, οὐχ ἱερεῖς· μόνον γὰρ τοῦ Ἀαρὼν τὸ γένος ἱερατεύειν ὁ δεσπότης Θεὸς διηγόρευσε.",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Quaestiones%20in%20Octateuchum.pdf",
+  "traducao_pt": "Essa cidade chamava-se antigamente Lais; cercada por eles, foi chamada Dã. [...] «Jônatas, diz o texto, filho de Manassés, filho de Gérson, filho de Moisés, ele e os seus filhos foram sacerdotes da tribo de Dã, até o exílio da terra.» [...] Exerciam, portanto, o sacerdócio contra a lei: não só serviam a ídolos, mas ousavam cumprir uma função sacerdotal. Eram levitas, não sacerdotes, pois o Senhor Deus determinou que apenas a descendência de Aarão exercesse o sacerdócio.",
+  "temas": [
+   "Jônatas, neto de Moisés",
+   "o sacerdócio ilegítimo"
+  ],
+  "resumo": "Teodoreto identifica Lais com Dã e condena Jônatas, neto de Moisés, e os seus filhos: levitas que usurpavam o sacerdócio, ao serviço de um ídolo.",
+  "relevancia": 3,
+  "direitos": "citação curta"
+ }
+]
