@@ -4,260 +4,64 @@
  "estado": "em preparo",
  "atualizado": "2026-12-09",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "A assembleia de Masfa",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "A guerra contra Benjamim",
-   "de": 18
-  }
+  {"id": "1", "titulo": "A assembleia de Masfa", "de": 1},
+  {"id": "2", "titulo": "A guerra contra Benjamim", "de": 18}
  ],
  "texto": [
-  {
-   "s": "A assembleia de Masfa"
-  },
-  {
-   "v": 1,
-   "t": "Todos os filhos de Israel saíram, desde Dã até Bersabeia e a terra de Galaad, e a comunidade reuniu-se como um só homem diante do Senhor, em Masfa."
-  },
-  {
-   "v": 2,
-   "t": "Os chefes de todo o povo, de todas as tribos de Israel, apresentaram-se na assembleia do povo de Deus: quatrocentos mil homens a pé, que empunhavam a espada."
-  },
-  {
-   "v": 3,
-   "t": "Os filhos de Benjamim souberam que os filhos de Israel tinham subido a Masfa. E os filhos de Israel perguntaram como se cometera tamanho crime."
-  },
-  {
-   "v": 4,
-   "t": "O levita, marido da mulher assassinada, respondeu: Eu cheguei a Gabaá de Benjamim com a minha concubina, para passar a noite."
-  },
-  {
-   "v": 5,
-   "t": "Os senhores de Gabaá levantaram-se contra mim e cercaram de noite a casa onde eu estava. Queriam matar-me; e violentaram a minha concubina, e ela morreu."
-  },
-  {
-   "v": 6,
-   "t": "Tomei a minha concubina, cortei-a em pedaços e enviei-os por todo o território da herança de Israel, porque cometeram uma infâmia e uma torpeza em Israel."
-  },
-  {
-   "v": 7,
-   "t": "Aqui estais todos vós, filhos de Israel: dai aqui a vossa opinião e o vosso conselho."
-  },
-  {
-   "v": 8,
-   "t": "Todo o povo levantou-se como um só homem, dizendo: Nenhum de nós irá para a sua tenda, nenhum voltará para a sua casa,",
-   "np": 1
-  },
-  {
-   "v": 9,
-   "t": "mas eis o que faremos agora a Gabaá: marcharemos contra ela por sorte."
-  },
-  {
-   "v": 10,
-   "t": "Tomaremos, de todas as tribos de Israel, dez homens de cada cem, cem de cada mil e mil de cada dez mil, para buscarem provisões para o povo, a fim de que, quando chegarem a Gabaá de Benjamim, a tratem conforme toda a infâmia que cometeu em Israel."
-  },
-  {
-   "v": 11,
-   "t": "Todos os homens de Israel reuniram-se contra a cidade, unidos como um só homem."
-  },
-  {
-   "v": 12,
-   "t": "As tribos de Israel enviaram homens por toda a tribo de Benjamim, para dizer: Que crime é este que se cometeu no meio de vós?",
-   "np": 1
-  },
-  {
-   "v": 13,
-   "t": "Entregai agora esses homens perversos que estão em Gabaá, para que os matemos e tiremos o mal do meio de Israel. Mas os filhos de Benjamim não quiseram ouvir a voz dos seus irmãos, os filhos de Israel;"
-  },
-  {
-   "v": 14,
-   "t": "e, das suas cidades, os filhos de Benjamim reuniram-se em Gabaá para sair a combater contra os filhos de Israel."
-  },
-  {
-   "v": 15,
-   "t": "Naquele dia, os filhos de Benjamim vindos das cidades foram recenseados: vinte e seis mil homens que empunhavam a espada, sem contar os habitantes de Gabaá, que eram setecentos homens escolhidos."
-  },
-  {
-   "v": 16,
-   "t": "Entre toda essa gente havia setecentos homens escolhidos que eram canhotos; todos estes atiravam uma pedra com a funda a um fio de cabelo, sem errar."
-  },
-  {
-   "v": 17,
-   "t": "Os homens de Israel, sem contar Benjamim, foram recenseados: quatrocentos mil homens que empunhavam a espada, todos homens de guerra."
-  },
-  {
-   "s": "A guerra contra Benjamim"
-  },
-  {
-   "v": 18,
-   "t": "Levantaram-se, subiram a Betel e consultaram a Deus. Os filhos de Israel perguntaram: Quem de nós subirá primeiro a combater contra os filhos de Benjamim? O Senhor respondeu: Judá subirá primeiro.",
-   "np": 1
-  },
-  {
-   "v": 19,
-   "t": "Os filhos de Israel levantaram-se de manhã e acamparam diante de Gabaá."
-  },
-  {
-   "v": 20,
-   "t": "Os homens de Israel saíram a combater contra Benjamim e dispuseram-se em ordem de batalha contra eles, diante de Gabaá."
-  },
-  {
-   "v": 21,
-   "t": "Os filhos de Benjamim saíram de Gabaá e prostraram por terra, naquele dia, vinte e dois mil homens de Israel."
-  },
-  {
-   "v": 22,
-   "t": "Mas os homens de Israel recobraram o ânimo e voltaram a dispor-se em ordem de batalha no mesmo lugar onde se tinham disposto no primeiro dia;"
-  },
-  {
-   "v": 23,
-   "t": "antes, porém, tinham subido e chorado diante do Senhor até a tarde, e tinham-no consultado, dizendo: Devo voltar a combater contra os filhos de Benjamim, meu irmão? O Senhor respondeu: Subi contra ele."
-  },
-  {
-   "v": 24,
-   "t": "No segundo dia, os filhos de Israel avançaram contra os filhos de Benjamim;"
-  },
-  {
-   "v": 25,
-   "t": "e Benjamim saiu de Gabaá ao seu encontro também no segundo dia, e prostrou por terra mais dezoito mil homens dos filhos de Israel, todos homens que empunhavam a espada."
-  },
-  {
-   "v": 26,
-   "t": "Então todos os filhos de Israel e todo o povo subiram, foram a Betel, choraram e ficaram ali sentados diante do Senhor; jejuaram naquele dia até a tarde e ofereceram holocaustos e sacrifícios pacíficos diante do Senhor.",
-   "np": 1
-  },
-  {
-   "v": 27,
-   "t": "E os filhos de Israel consultaram o Senhor — naquele tempo, estava ali a arca da aliança de Deus,"
-  },
-  {
-   "v": 28,
-   "t": "e Fineias, filho de Eleazar, filho de Aarão, estava a serviço dela —, dizendo: Devo sair ainda a combater contra os filhos de Benjamim, meu irmão, ou devo desistir? O Senhor respondeu: Subi, porque amanhã os entregarei nas vossas mãos."
-  },
-  {
-   "v": 29,
-   "t": "Israel pôs emboscadas em redor de Gabaá.",
-   "np": 1
-  },
-  {
-   "v": 30,
-   "t": "No terceiro dia, os filhos de Israel subiram contra os filhos de Benjamim e dispuseram-se em ordem de batalha contra Gabaá, como das outras vezes."
-  },
-  {
-   "v": 31,
-   "t": "Os filhos de Benjamim saíram ao encontro do povo e foram atraídos para longe da cidade. Começaram, como das outras vezes, a ferir alguns do povo pelos caminhos — um dos quais sobe para Betel e o outro para Gabaá —, no campo: cerca de trinta homens de Israel."
-  },
-  {
-   "v": 32,
-   "t": "Os filhos de Benjamim pensaram: Estão derrotados diante de nós, como antes. Mas os filhos de Israel tinham dito: Fujamos e atraiamo-los para longe da cidade, para os caminhos."
-  },
-  {
-   "v": 33,
-   "t": "Todos os homens de Israel levantaram-se do seu lugar e dispuseram-se em Baal-Tamar, enquanto a emboscada de Israel saía do seu lugar, a oeste de Gabaá."
-  },
-  {
-   "v": 34,
-   "t": "Dez mil homens escolhidos de todo o Israel chegaram diante de Gabaá, e o combate foi duro; e os benjaminitas não sabiam que a desgraça estava prestes a atingi-los."
-  },
-  {
-   "v": 35,
-   "t": "O Senhor derrotou Benjamim diante de Israel; e os filhos de Israel mataram naquele dia vinte e cinco mil e cem homens de Benjamim, todos homens que empunhavam a espada."
-  },
-  {
-   "v": 36,
-   "t": "Os filhos de Benjamim viram que estavam derrotados. Os homens de Israel tinham cedido terreno a Benjamim, porque confiavam na emboscada que tinham posto contra Gabaá.",
-   "np": 1
-  },
-  {
-   "v": 37,
-   "t": "A emboscada lançou-se depressa sobre Gabaá; avançou e passou toda a cidade ao fio da espada."
-  },
-  {
-   "v": 38,
-   "t": "Os homens de Israel tinham combinado com os da emboscada um sinal: fazer subir da cidade uma grande coluna de fumaça."
-  },
-  {
-   "v": 39,
-   "t": "Os homens de Israel voltaram-se no combate; e Benjamim começou a ferir e matar uns trinta homens de Israel, pensando: Certamente estão derrotados diante de nós, como na primeira batalha."
-  },
-  {
-   "v": 40,
-   "t": "Mas, quando a coluna de fumaça começou a subir da cidade, Benjamim olhou para trás e viu que a cidade inteira subia em chamas para o céu."
-  },
-  {
-   "v": 41,
-   "t": "Então os homens de Israel voltaram-se, e os homens de Benjamim ficaram aterrorizados, porque viram que a desgraça os tinha alcançado."
-  },
-  {
-   "v": 42,
-   "t": "Voltaram as costas diante dos homens de Israel, na direção do deserto; mas o combate os alcançou, e os que tinham incendiado a cidade saíram ao seu encontro;"
-  },
-  {
-   "v": 43,
-   "t": "assim ficaram cercados de um lado e do outro, e eram mortos sem descanso; e foram esmagados até defronte de Gabaá, ao nascente."
-  },
-  {
-   "v": 44,
-   "t": "Caíram de Benjamim dezoito mil homens, todos homens valentes."
-  },
-  {
-   "v": 45,
-   "t": "Os restantes voltaram-se e fugiram para o deserto, para o rochedo de Remon; e os de Israel, como quem rebusca a vinha, mataram pelos caminhos cinco mil homens; perseguiram-nos até Gidom e mataram deles mais dois mil."
-  },
-  {
-   "v": 46,
-   "t": "O total dos que caíram de Benjamim naquele dia foi de vinte e cinco mil homens que empunhavam a espada, todos homens valentes."
-  },
-  {
-   "v": 47,
-   "t": "Seiscentos homens voltaram-se e fugiram para o deserto, para o rochedo de Remon, e ficaram no rochedo de Remon durante quatro meses."
-  },
-  {
-   "v": 48,
-   "t": "Os homens de Israel voltaram contra os filhos de Benjamim e passaram ao fio da espada as cidades, homens e animais, e tudo o que encontravam; e incendiaram todas as cidades que encontraram."
-  }
+  {"s": "A assembleia de Masfa"},
+  {"v": 1, "t": "Todos os filhos de Israel saíram, desde Dã até Bersabeia e a terra de Galaad, e a comunidade reuniu-se como um só homem diante do Senhor, em Masfa."},
+  {"v": 2, "t": "Os chefes de todo o povo, de todas as tribos de Israel, apresentaram-se na assembleia do povo de Deus: quatrocentos mil homens a pé, que empunhavam a espada."},
+  {"v": 3, "t": "Os filhos de Benjamim souberam que os filhos de Israel tinham subido a Masfa. E os filhos de Israel perguntaram como se cometera tamanho crime."},
+  {"v": 4, "t": "O levita, marido da mulher assassinada, respondeu: Eu cheguei a Gabaá de Benjamim com a minha concubina, para passar a noite."},
+  {"v": 5, "t": "Os senhores de Gabaá levantaram-se contra mim e cercaram de noite a casa onde eu estava. Queriam matar-me; e violentaram a minha concubina, e ela morreu."},
+  {"v": 6, "t": "Tomei a minha concubina, cortei-a em pedaços e enviei-os por todo o território da herança de Israel, porque cometeram uma infâmia e uma torpeza em Israel."},
+  {"v": 7, "t": "Aqui estais todos vós, filhos de Israel: dai aqui a vossa opinião e o vosso conselho."},
+  {"v": 8, "t": "Todo o povo levantou-se como um só homem, dizendo: Nenhum de nós irá para a sua tenda, nenhum voltará para a sua casa,", "np": 1},
+  {"v": 9, "t": "mas eis o que faremos agora a Gabaá: marcharemos contra ela por sorte."},
+  {"v": 10, "t": "Tomaremos, de todas as tribos de Israel, dez homens de cada cem, cem de cada mil e mil de cada dez mil, para buscarem provisões para o povo, a fim de que, quando chegarem a Gabaá de Benjamim, a tratem conforme toda a infâmia que cometeu em Israel."},
+  {"v": 11, "t": "Todos os homens de Israel reuniram-se contra a cidade, unidos como um só homem."},
+  {"v": 12, "t": "As tribos de Israel enviaram homens por toda a tribo de Benjamim, para dizer: Que crime é este que se cometeu no meio de vós?", "np": 1},
+  {"v": 13, "t": "Entregai agora esses homens perversos que estão em Gabaá, para que os matemos e tiremos o mal do meio de Israel. Mas os filhos de Benjamim não quiseram ouvir a voz dos seus irmãos, os filhos de Israel;"},
+  {"v": 14, "t": "e, das suas cidades, os filhos de Benjamim reuniram-se em Gabaá para sair a combater contra os filhos de Israel."},
+  {"v": 15, "t": "Naquele dia, os filhos de Benjamim vindos das cidades foram recenseados: vinte e seis mil homens que empunhavam a espada, sem contar os habitantes de Gabaá, que eram setecentos homens escolhidos."},
+  {"v": 16, "t": "Entre toda essa gente havia setecentos homens escolhidos que eram canhotos; todos estes atiravam uma pedra com a funda a um fio de cabelo, sem errar."},
+  {"v": 17, "t": "Os homens de Israel, sem contar Benjamim, foram recenseados: quatrocentos mil homens que empunhavam a espada, todos homens de guerra."},
+  {"s": "A guerra contra Benjamim"},
+  {"v": 18, "t": "Levantaram-se, subiram a Betel e consultaram a Deus. Os filhos de Israel perguntaram: Quem de nós subirá primeiro a combater contra os filhos de Benjamim? O Senhor respondeu: Judá subirá primeiro."},
+  {"v": 19, "t": "Os filhos de Israel levantaram-se de manhã e acamparam diante de Gabaá."},
+  {"v": 20, "t": "Os homens de Israel saíram a combater contra Benjamim e dispuseram-se em ordem de batalha contra eles, diante de Gabaá."},
+  {"v": 21, "t": "Os filhos de Benjamim saíram de Gabaá e prostraram por terra, naquele dia, vinte e dois mil homens de Israel."},
+  {"v": 22, "t": "Mas os homens de Israel recobraram o ânimo e voltaram a dispor-se em ordem de batalha no mesmo lugar onde se tinham disposto no primeiro dia;"},
+  {"v": 23, "t": "antes, porém, tinham subido e chorado diante do Senhor até a tarde, e tinham-no consultado, dizendo: Devo voltar a combater contra os filhos de Benjamim, meu irmão? O Senhor respondeu: Subi contra ele."},
+  {"v": 24, "t": "No segundo dia, os filhos de Israel avançaram contra os filhos de Benjamim;"},
+  {"v": 25, "t": "e Benjamim saiu de Gabaá ao seu encontro também no segundo dia, e prostrou por terra mais dezoito mil homens dos filhos de Israel, todos homens que empunhavam a espada."},
+  {"v": 26, "t": "Então todos os filhos de Israel e todo o povo subiram, foram a Betel, choraram e ficaram ali sentados diante do Senhor; jejuaram naquele dia até a tarde e ofereceram holocaustos e sacrifícios pacíficos diante do Senhor.", "np": 1},
+  {"v": 27, "t": "E os filhos de Israel consultaram o Senhor — naquele tempo, estava ali a arca da aliança de Deus,"},
+  {"v": 28, "t": "e Fineias, filho de Eleazar, filho de Aarão, estava a serviço dela —, dizendo: Devo sair ainda a combater contra os filhos de Benjamim, meu irmão, ou devo desistir? O Senhor respondeu: Subi, porque amanhã os entregarei nas vossas mãos."},
+  {"v": 29, "t": "Israel pôs emboscadas em redor de Gabaá.", "np": 1},
+  {"v": 30, "t": "No terceiro dia, os filhos de Israel subiram contra os filhos de Benjamim e dispuseram-se em ordem de batalha contra Gabaá, como das outras vezes."},
+  {"v": 31, "t": "Os filhos de Benjamim saíram ao encontro do povo e foram atraídos para longe da cidade. Começaram, como das outras vezes, a ferir alguns do povo pelos caminhos — um dos quais sobe para Betel e o outro para Gabaá —, no campo: cerca de trinta homens de Israel."},
+  {"v": 32, "t": "Os filhos de Benjamim pensaram: Estão derrotados diante de nós, como antes. Mas os filhos de Israel tinham dito: Fujamos e atraiamo-los para longe da cidade, para os caminhos."},
+  {"v": 33, "t": "Todos os homens de Israel levantaram-se do seu lugar e dispuseram-se em Baal-Tamar, enquanto a emboscada de Israel saía do seu lugar, a oeste de Gabaá."},
+  {"v": 34, "t": "Dez mil homens escolhidos de todo o Israel chegaram diante de Gabaá, e o combate foi duro; e os benjaminitas não sabiam que a desgraça estava prestes a atingi-los."},
+  {"v": 35, "t": "O Senhor derrotou Benjamim diante de Israel; e os filhos de Israel mataram naquele dia vinte e cinco mil e cem homens de Benjamim, todos homens que empunhavam a espada."},
+  {"v": 36, "t": "Os filhos de Benjamim viram que estavam derrotados. Os homens de Israel tinham cedido terreno a Benjamim, porque confiavam na emboscada que tinham posto contra Gabaá.", "np": 1},
+  {"v": 37, "t": "A emboscada lançou-se depressa sobre Gabaá; avançou e passou toda a cidade ao fio da espada."},
+  {"v": 38, "t": "Os homens de Israel tinham combinado com os da emboscada um sinal: fazer subir da cidade uma grande coluna de fumaça."},
+  {"v": 39, "t": "Os homens de Israel voltaram-se no combate; e Benjamim começou a ferir e matar uns trinta homens de Israel, pensando: Certamente estão derrotados diante de nós, como na primeira batalha."},
+  {"v": 40, "t": "Mas, quando a coluna de fumaça começou a subir da cidade, Benjamim olhou para trás e viu que a cidade inteira subia em chamas para o céu."},
+  {"v": 41, "t": "Então os homens de Israel voltaram-se, e os homens de Benjamim ficaram aterrorizados, porque viram que a desgraça os tinha alcançado."},
+  {"v": 42, "t": "Voltaram as costas diante dos homens de Israel, na direção do deserto; mas o combate os alcançou, e os que vinham das cidades os destruíam no meio deles;"},
+  {"v": 43, "t": "assim ficaram cercados de um lado e do outro, e eram mortos sem descanso; e foram esmagados até defronte de Gabaá, ao nascente."},
+  {"v": 44, "t": "Caíram de Benjamim dezoito mil homens, todos homens valentes."},
+  {"v": 45, "t": "Os restantes voltaram-se e fugiram para o deserto, para o rochedo de Remon; e os de Israel, como quem rebusca a vinha, mataram pelos caminhos cinco mil homens; perseguiram-nos até Gidom e mataram deles mais dois mil."},
+  {"v": 46, "t": "O total dos que caíram de Benjamim naquele dia foi de vinte e cinco mil homens que empunhavam a espada, todos homens valentes."},
+  {"v": 47, "t": "Seiscentos homens voltaram-se e fugiram para o deserto, para o rochedo de Remon, e ficaram no rochedo de Remon durante quatro meses."},
+  {"v": 48, "t": "Os homens de Israel voltaram contra os filhos de Benjamim e passaram ao fio da espada as cidades, homens e animais, e tudo o que encontravam; e incendiaram todas as cidades que encontraram."}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 5,
-   "texto": "O levita conta a história a seu favor: diz que queriam matá-lo, e cala que foi ele quem entregou a mulher.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 16,
-   "texto": "Benjamim, filho da direita, tinha fama de fundibulários canhotos, como Aod.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 18,
-   "texto": "É a pergunta do primeiro capítulo do livro, com a mesma resposta. Mas agora o inimigo é um irmão: o livro termina como começou, e ao contrário.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n04",
-   "v": 28,
-   "texto": "Fineias, neto de Aarão, ainda vive: o episódio situa-se, pois, no princípio do período dos juízes, embora venha contado no fim do livro.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n05",
-   "v": 35,
-   "texto": "Os versículos 29 a 48 contam a mesma batalha duas vezes, com detalhes diferentes: o narrador juntou duas tradições.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n06",
-   "v": 48,
-   "texto": "Nota do tradutor: Israel aplica a um irmão o extermínio que antes aplicara a Canaã. O livro não celebra: mostra o abismo a que chega um povo sem rei nem lei, em que o castigo de um crime se torna outro crime.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 28, "texto": "Fineias, neto de Aarão, ainda vivia: o episódio é do começo do tempo dos juízes, embora venha contado no fim do livro.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 36, "texto": "Os versículos 36 a 48 voltam a contar, com outros detalhes, a batalha resumida nos versículos 29 a 35.", "origem": "projeto antigo, revista"}
  ],
  "comentarios": {}
 }

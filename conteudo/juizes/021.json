@@ -9,7 +9,7 @@
  ],
  "texto": [
   {"s": "As virgens de Jabes de Galaad"},
-  {"v": 1, "t": "Os homens de Israel tinham jurado em Masfa: Nenhum de nós dará a sua filha por mulher a um benjaminita.", "np": 1},
+  {"v": 1, "t": "Os homens de Israel tinham jurado em Masfa: Nenhum de nós dará a sua filha por mulher a um benjaminita."},
   {"v": 2, "t": "O povo foi a Betel e ficou ali até a tarde diante de Deus; levantaram a voz e choraram amargamente,"},
   {"v": 3, "t": "dizendo: Por que, Senhor, Deus de Israel, aconteceu isto em Israel, que falte hoje uma tribo em Israel?"},
   {"v": 4, "t": "No dia seguinte, o povo levantou-se de madrugada, construiu ali um altar e ofereceu holocaustos e sacrifícios pacíficos."},
@@ -24,25 +24,21 @@
   {"v": 13, "t": "Toda a comunidade enviou mensageiros aos filhos de Benjamim que estavam no rochedo de Remon e ofereceu-lhes a paz.", "np": 1},
   {"v": 14, "t": "Naquele tempo, Benjamim voltou, e deram-lhes as mulheres que tinham deixado com vida dentre as mulheres de Jabes de Galaad; mas não foram suficientes para eles."},
   {"s": "As filhas de Silo"},
-  {"v": 15, "t": "O povo teve compaixão de Benjamim, porque o Senhor tinha aberto uma brecha nas tribos de Israel.", "np": 1},
+  {"v": 15, "t": "O povo teve compaixão de Benjamim, porque o Senhor tinha aberto uma brecha nas tribos de Israel."},
   {"v": 16, "t": "Os anciãos da comunidade disseram: Que faremos pelos que restam, para que tenham mulheres, já que as mulheres de Benjamim foram exterminadas?", "np": 1},
   {"v": 17, "t": "E disseram: Deve haver uma herança para os sobreviventes de Benjamim, para que não se apague uma tribo de Israel."},
   {"v": 18, "t": "Mas nós não podemos dar-lhes as nossas filhas por mulheres, porque os filhos de Israel juraram, dizendo: Maldito quem der mulher a Benjamim!"},
   {"v": 19, "t": "Então disseram: Eis que há todos os anos uma festa do Senhor em Silo, que fica ao norte de Betel, a leste do caminho que sobe de Betel a Siquém, e ao sul de Lebona."},
   {"v": 20, "t": "E deram esta ordem aos filhos de Benjamim: Ide e ponde-vos de emboscada nas vinhas;"},
   {"v": 21, "t": "e, quando virdes as filhas de Silo saírem para dançar em coro, saí das vinhas, e cada um de vós rapte uma mulher dentre as filhas de Silo, e ide para a terra de Benjamim."},
-  {"v": 22, "t": "Quando os pais delas ou os irmãos vierem queixar-se a nós, diremos: Tende piedade de nós e deles, porque não tomamos na guerra uma mulher para cada um deles; e vós não pecastes, porque não fostes vós que as destes."},
+  {"v": 22, "t": "Quando os pais delas ou os irmãos vierem queixar-se a nós, diremos: Fazei-nos o favor de deixá-las com eles, porque não tomamos na guerra uma mulher para cada um deles; e não fostes vós que as destes a eles: senão, seríeis agora culpados."},
   {"v": 23, "t": "Os filhos de Benjamim assim fizeram: tomaram mulheres segundo o seu número, dentre as dançarinas que raptaram; depois partiram, voltaram para a sua herança, reconstruíram as cidades e habitaram nelas."},
   {"v": 24, "t": "Naquele tempo, os filhos de Israel partiram dali, cada um para a sua tribo e a sua família; saíram dali, cada um para a sua herança.", "np": 1},
   {"v": 25, "t": "Naqueles dias não havia rei em Israel: cada um fazia o que lhe parecia reto."}
  ],
  "notas": [
-  {"id": "n01", "v": 3, "texto": "O povo pergunta a Deus pelo que ele mesmo causou. É o drama de todo o apêndice: Israel faz o mal e chora as consequências.", "origem": "projeto antigo"},
-  {"id": "n02", "v": 10, "texto": "A Nova Vulgata, com a Vulgata antiga, diz dez mil.", "origem": "projeto antigo"},
-  {"id": "n03", "v": 12, "texto": "Nota do tradutor: para remediar uma guerra entre irmãos, Israel extermina uma cidade inteira e toma as suas filhas à força. O narrador deixa ver, sem comentário, a espiral: um juramento imprudente, uma violência para contorná-lo, e mulheres tratadas como coisa. Jabes de Galaad será, mais tarde, a cidade que Saul, um benjaminita, vai salvar.", "origem": "projeto antigo"},
-  {"id": "n04", "v": 19, "texto": "Talvez a festa das Tendas, na vindima, com as danças das jovens nas vinhas.", "origem": "projeto antigo"},
-  {"id": "n05", "v": 23, "texto": "Nota do tradutor: o rapto das filhas de Silo resolve o problema do juramento com uma astúcia que desrespeita as mulheres e as suas famílias. O livro não o apresenta como exemplo; encerra com ele o retrato de um tempo em que cada um fazia o que queria.", "origem": "projeto antigo"},
-  {"id": "n06", "v": 25, "texto": "A última frase do livro é o seu veredicto. O livro seguinte, na ordem da Bíblia cristã, é Rute: uma história do mesmo tempo, em que a bondade de uma estrangeira prepara o nascimento de Davi, o rei.", "origem": "projeto antigo"}
+  {"id": "n01", "v": 19, "texto": "Talvez a festa das Tendas, na vindima, com as danças das jovens nas vinhas.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 23, "texto": "Nota do tradutor: o narrador conta sem aprovar.", "origem": "projeto antigo, revista"}
  ],
  "comentarios": {}
 }

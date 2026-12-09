@@ -4,210 +4,48 @@
  "estado": "em preparo",
  "atualizado": "2026-12-09",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "O levita e a sua concubina",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "O crime de Gabaá",
-   "de": 22
-  }
+  {"id": "1", "titulo": "O levita e a sua concubina", "de": 1},
+  {"id": "2", "titulo": "O crime de Gabaá", "de": 22}
  ],
  "texto": [
-  {
-   "s": "O levita e a sua concubina"
-  },
-  {
-   "v": 1,
-   "t": "Naqueles dias, quando não havia rei em Israel, um levita que residia como estrangeiro nos confins da montanha de Efraim tomou por concubina uma mulher de Belém de Judá."
-  },
-  {
-   "v": 2,
-   "t": "Mas a sua concubina irritou-se contra ele e deixou-o, voltando para a casa de seu pai, em Belém de Judá; e ficou lá quatro meses."
-  },
-  {
-   "v": 3,
-   "t": "O marido levantou-se e foi atrás dela, para lhe falar ao coração e trazê-la de volta; levava consigo o seu servo e dois jumentos. Ela o fez entrar na casa de seu pai, e o pai da jovem, ao vê-lo, foi alegre ao seu encontro"
-  },
-  {
-   "v": 4,
-   "t": "e reteve-o. O genro ficou três dias em casa do sogro; comiam, bebiam e pernoitavam ali."
-  },
-  {
-   "v": 5,
-   "t": "No quarto dia, levantaram-se de madrugada, e o levita dispunha-se a partir; mas o pai da jovem disse ao genro: Toma um pedaço de pão para te fortaleceres, e depois partireis.",
-   "np": 1
-  },
-  {
-   "v": 6,
-   "t": "Sentaram-se, e os dois comeram e beberam juntos. Depois o pai da jovem disse ao homem: Faze-me o favor de ficar mais esta noite, e alegra-te."
-  },
-  {
-   "v": 7,
-   "t": "O homem levantou-se para partir, mas o sogro insistiu tanto que ele ficou ainda ali aquela noite."
-  },
-  {
-   "v": 8,
-   "t": "No quinto dia, levantou-se de madrugada para partir, mas o pai da jovem disse: Fortalece-te primeiro. E demoraram-se até a tarde, e os dois comeram."
-  },
-  {
-   "v": 9,
-   "t": "O homem levantou-se para partir, com a sua concubina e o seu servo; mas o sogro, pai da jovem, disse-lhe: Olha, o dia está declinando e a tarde se aproxima; passai aqui a noite. O dia está acabando; passa aqui a noite e alegra-te, e amanhã de manhã vos poreis a caminho e irás para tua casa."
-  },
-  {
-   "v": 10,
-   "t": "Mas o homem não quis passar a noite; levantou-se e partiu, e chegou defronte de Jebus, que é Jerusalém; levava consigo os dois jumentos carregados e a sua concubina.",
-   "np": 1
-  },
-  {
-   "v": 11,
-   "t": "Quando estavam perto de Jebus, o dia já tinha declinado muito, e o servo disse ao seu senhor: Vem, desviemo-nos para esta cidade dos jebuseus e passemos nela a noite."
-  },
-  {
-   "v": 12,
-   "t": "O seu senhor respondeu-lhe: Não entraremos numa cidade de estrangeiros, que não são dos filhos de Israel; iremos até Gabaá."
-  },
-  {
-   "v": 13,
-   "t": "E disse ao seu servo: Vem, aproximemo-nos de um destes lugares e passemos a noite em Gabaá ou em Ramá."
-  },
-  {
-   "v": 14,
-   "t": "Passaram adiante e continuaram o caminho, e o sol se pôs quando estavam perto de Gabaá, que pertence a Benjamim."
-  },
-  {
-   "v": 15,
-   "t": "Desviaram-se para lá, para passar a noite em Gabaá. O levita entrou e sentou-se na praça da cidade; mas ninguém os recebeu em casa para passar a noite."
-  },
-  {
-   "v": 16,
-   "t": "Eis que um velho voltava à tarde do seu trabalho no campo; era da montanha de Efraim e residia como estrangeiro em Gabaá; mas os homens do lugar eram benjaminitas.",
-   "np": 1
-  },
-  {
-   "v": 17,
-   "t": "Levantando os olhos, viu o viajante na praça da cidade, e o velho perguntou-lhe: Para onde vais, e de onde vens?"
-  },
-  {
-   "v": 18,
-   "t": "Ele respondeu-lhe: Viemos de Belém de Judá e vamos para os confins da montanha de Efraim, de onde sou; fui a Belém de Judá e agora vou para a minha casa; e não há ninguém que me receba em casa,"
-  },
-  {
-   "v": 19,
-   "t": "embora tenhamos palha e forragem para os nossos jumentos, e pão e vinho para mim, para a tua serva e para o jovem que está com o teu servo; não nos falta nada, a não ser pousada."
-  },
-  {
-   "v": 20,
-   "t": "O velho disse-lhe: A paz esteja contigo! Tudo o que te faltar fica por minha conta; somente não passes a noite na praça."
-  },
-  {
-   "v": 21,
-   "t": "Levou-o para sua casa e deu forragem aos jumentos; eles lavaram os pés, comeram e beberam."
-  },
-  {
-   "s": "O crime de Gabaá"
-  },
-  {
-   "v": 22,
-   "t": "Enquanto se alegravam, eis que os homens da cidade, gente perversa, cercaram a casa, bateram à porta e disseram ao velho, dono da casa: Traze para fora o homem que entrou em tua casa, para que abusemos dele.",
-   "np": 1
-  },
-  {
-   "v": 23,
-   "t": "O dono da casa saiu ao encontro deles e disse-lhes: Não, meus irmãos, não façais esse mal! Já que este homem entrou em minha casa, não cometais esta infâmia."
-  },
-  {
-   "v": 24,
-   "t": "Aqui está a minha filha, que é virgem, e a concubina dele; vou trazê-las para fora; violentai-as e fazei com elas o que vos parecer; mas não cometais com este homem essa infâmia."
-  },
-  {
-   "v": 25,
-   "t": "Mas aqueles homens não quiseram ouvi-lo. Então o levita agarrou a sua concubina e levou-a para fora, até eles. Eles a violentaram e abusaram dela toda a noite, até de manhã; e deixaram-na ao romper da aurora."
-  },
-  {
-   "v": 26,
-   "t": "Ao amanhecer, a mulher veio e caiu à porta da casa do homem onde estava o seu senhor, e ali ficou até ser dia claro."
-  },
-  {
-   "v": 27,
-   "t": "O seu senhor levantou-se de manhã, abriu a porta da casa e saiu para seguir caminho; e eis que a mulher, a sua concubina, estava caída à entrada da casa, com as mãos sobre a soleira."
-  },
-  {
-   "v": 28,
-   "t": "Ele lhe disse: Levanta-te, vamos. Mas não houve resposta. Então, percebendo que estava morta, pô-la sobre o jumento e partiu para a sua terra."
-  },
-  {
-   "v": 29,
-   "t": "Chegando a casa, tomou uma faca, pegou a sua concubina e cortou-a, membro por membro, em doze pedaços, e enviou-os por todo o território de Israel."
-  },
-  {
-   "v": 30,
-   "t": "Todos os que viam diziam: Nunca se fez nem se viu coisa semelhante, desde o dia em que os filhos de Israel subiram da terra do Egito até hoje! Pois ele ordenara aos homens que enviara: Dizei a todo homem de Israel: Aconteceu alguma coisa assim, desde o dia em que os filhos de Israel subiram da terra do Egito até hoje? Pensai nisto, consultai-vos e decidi o que se deve fazer."
-  }
+  {"s": "O levita e a sua concubina"},
+  {"v": 1, "t": "Naqueles dias, quando não havia rei em Israel, um levita que residia como estrangeiro nos confins da montanha de Efraim tomou por concubina uma mulher de Belém de Judá."},
+  {"v": 2, "t": "Mas a sua concubina foi-lhe infiel e deixou-o, voltando para a casa de seu pai, em Belém de Judá; e ficou lá quatro meses."},
+  {"v": 3, "t": "O marido levantou-se e foi atrás dela, para lhe falar ao coração e trazê-la de volta; levava consigo o seu servo e dois jumentos. Ela o fez entrar na casa de seu pai, e o pai da jovem, ao vê-lo, foi alegre ao seu encontro"},
+  {"v": 4, "t": "e reteve-o. O genro ficou três dias em casa do sogro; comiam, bebiam e pernoitavam ali."},
+  {"v": 5, "t": "No quarto dia, levantaram-se de madrugada, e o levita dispunha-se a partir; mas o pai da jovem disse ao genro: Toma um pedaço de pão para te fortaleceres, e depois partireis.", "np": 1},
+  {"v": 6, "t": "Sentaram-se, e os dois comeram e beberam juntos. Depois o pai da jovem disse ao homem: Faze-me o favor de ficar mais esta noite, e alegra-te."},
+  {"v": 7, "t": "O homem levantou-se para partir, mas o sogro insistiu tanto que ele ficou ainda ali aquela noite."},
+  {"v": 8, "t": "No quinto dia, levantou-se de madrugada para partir, mas o pai da jovem disse: Fortalece-te primeiro. E demoraram-se até a tarde, e os dois comeram."},
+  {"v": 9, "t": "O homem levantou-se para partir, com a sua concubina e o seu servo; mas o sogro, pai da jovem, disse-lhe: Olha, o dia está declinando e a tarde se aproxima; passai aqui a noite. O dia está acabando; passa aqui a noite e alegra-te, e amanhã de manhã vos poreis a caminho e irás para tua casa."},
+  {"v": 10, "t": "Mas o homem não quis passar a noite; levantou-se e partiu, e chegou defronte de Jebus, que é Jerusalém; levava consigo os dois jumentos carregados e a sua concubina.", "np": 1},
+  {"v": 11, "t": "Quando estavam perto de Jebus, o dia já tinha declinado muito, e o servo disse ao seu senhor: Vem, desviemo-nos para esta cidade dos jebuseus e passemos nela a noite."},
+  {"v": 12, "t": "O seu senhor respondeu-lhe: Não entraremos numa cidade de estrangeiros, que não são dos filhos de Israel; iremos até Gabaá."},
+  {"v": 13, "t": "E disse ao seu servo: Vem, aproximemo-nos de um destes lugares e passemos a noite em Gabaá ou em Ramá."},
+  {"v": 14, "t": "Passaram adiante e continuaram o caminho, e o sol se pôs quando estavam perto de Gabaá, que pertence a Benjamim."},
+  {"v": 15, "t": "Desviaram-se para lá, para passar a noite em Gabaá. O levita entrou e sentou-se na praça da cidade; mas ninguém os recebeu em casa para passar a noite."},
+  {"v": 16, "t": "Eis que um velho voltava à tarde do seu trabalho no campo; era da montanha de Efraim e residia como estrangeiro em Gabaá; mas os homens do lugar eram benjaminitas.", "np": 1},
+  {"v": 17, "t": "Levantando os olhos, viu o viajante na praça da cidade, e o velho perguntou-lhe: Para onde vais, e de onde vens?"},
+  {"v": 18, "t": "Ele respondeu-lhe: Viemos de Belém de Judá e vamos para os confins da montanha de Efraim, de onde sou; fui a Belém de Judá e vou à casa do Senhor; e não há ninguém que me receba em casa,"},
+  {"v": 19, "t": "embora tenhamos palha e forragem para os nossos jumentos, e pão e vinho para mim, para a tua serva e para o jovem que está com o teu servo; não nos falta nada, a não ser pousada."},
+  {"v": 20, "t": "O velho disse-lhe: A paz esteja contigo! Tudo o que te faltar fica por minha conta; somente não passes a noite na praça."},
+  {"v": 21, "t": "Levou-o para sua casa e deu forragem aos jumentos; eles lavaram os pés, comeram e beberam."},
+  {"s": "O crime de Gabaá"},
+  {"v": 22, "t": "Enquanto se alegravam, eis que os homens da cidade, gente perversa, cercaram a casa, bateram à porta e disseram ao velho, dono da casa: Traze para fora o homem que entrou em tua casa, para que abusemos dele."},
+  {"v": 23, "t": "O dono da casa saiu ao encontro deles e disse-lhes: Não, meus irmãos, não façais esse mal! Já que este homem entrou em minha casa, não cometais esta infâmia."},
+  {"v": 24, "t": "Aqui está a minha filha, que é virgem, e a concubina dele; vou trazê-las para fora; violentai-as e fazei com elas o que vos parecer; mas não cometais com este homem essa infâmia."},
+  {"v": 25, "t": "Mas aqueles homens não quiseram ouvi-lo. Então o levita agarrou a sua concubina e levou-a para fora, até eles. Eles a violentaram e abusaram dela toda a noite, até de manhã; e deixaram-na ao romper da aurora."},
+  {"v": 26, "t": "Ao amanhecer, a mulher veio e caiu à porta da casa do homem onde estava o seu senhor, e ali ficou até ser dia claro."},
+  {"v": 27, "t": "O seu senhor levantou-se de manhã, abriu a porta da casa e saiu para seguir caminho; e eis que a mulher, a sua concubina, estava caída à entrada da casa, com as mãos sobre a soleira."},
+  {"v": 28, "t": "Ele lhe disse: Levanta-te, vamos. Mas não houve resposta. Então, percebendo que estava morta, pô-la sobre o jumento e partiu para a sua terra."},
+  {"v": 29, "t": "Chegando a casa, tomou uma faca, pegou a sua concubina e cortou-a, membro por membro, em doze pedaços, e enviou-os por todo o território de Israel."},
+  {"v": 30, "t": "Todos os que viam diziam: Nunca se fez nem se viu coisa semelhante, desde o dia em que os filhos de Israel subiram da terra do Egito até hoje! Pensai nisto, consultai-vos e falai."}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "O último episódio do livro é o mais sombrio. Tem as marcas de uma Sodoma às avessas: em Gênesis 19, a cidade culpada era estrangeira; aqui é Gabaá, uma cidade de Israel, e ninguém intervém do céu.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 2,
-   "texto": "O hebraico diz que ela lhe foi infiel; a versão grega e a Nova Vulgata, que se irritou com ele. De qualquer modo, é o marido que vai buscá-la, para lhe falar ao coração.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 3,
-   "texto": "Falar ao coração: a expressão do amor que reconquista, que Oseias usará para Deus e o seu povo.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n04",
-   "v": 5,
-   "texto": "A hospitalidade insistente do sogro, que se estende por cinco dias, contrasta com a falta de hospitalidade de Gabaá.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n05",
-   "v": 12,
-   "texto": "Ironia amarga: o levita evita a cidade estrangeira, confiando nos irmãos israelitas. O perigo estará entre eles.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n06",
-   "v": 22,
-   "texto": "Gente perversa, à letra filhos de Belial, de nada: a expressão hebraica para os malfeitores. A cena repete quase à letra a de Sodoma, no Gênesis.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n07",
-   "v": 24,
-   "texto": "Nota do tradutor: a proposta do velho, como a de Ló em Sodoma, mostra até onde a lei da hospitalidade, que protegia o hóspede homem, pesava sobre as mulheres da casa. O texto narra o horror sem o aprovar; o capítulo inteiro denuncia o que acontece quando não há temor de Deus nem justiça, e cada um faz o que lhe parece reto.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n08",
-   "v": 28,
-   "texto": "A frieza do marido é talvez o mais terrível do relato: levanta-te, vamos. O texto nunca dá voz à mulher, nem nome.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n09",
-   "v": 29,
-   "texto": "O gesto macabro é uma convocação: Saul fará o mesmo com uma junta de bois, no Primeiro Livro de Samuel, para chamar as tribos à guerra.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n10",
-   "v": 30,
-   "texto": "O hebraico é mais breve; a Nova Vulgata, com a versão grega, conserva as palavras do levita aos mensageiros. O profeta Oseias lembrará: corromperam-se profundamente, como nos dias de Gabaá.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 1, "apos": "concubina", "texto": "A concubina era uma esposa de segunda categoria, sem os direitos da esposa principal.", "origem": "nova"},
+  {"id": "n02", "v": 18, "apos": "casa do Senhor", "texto": "Talvez o santuário de Silo, onde estava a arca.", "origem": "nova"},
+  {"id": "n03", "v": 24, "texto": "Nota do tradutor: o narrador conta sem aprovar; o capítulo inteiro denuncia o crime.", "origem": "projeto antigo, revista"},
+  {"id": "n04", "v": 29, "texto": "Mandar às tribos os pedaços de um corpo era uma convocação à guerra.", "origem": "projeto antigo, revista"}
  ],
  "comentarios": {}
 }
