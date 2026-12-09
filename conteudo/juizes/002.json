@@ -1,0 +1,45 @@
+{
+ "livro": "juizes",
+ "cap": 2,
+ "estado": "em preparo",
+ "atualizado": "2026-12-09",
+ "trechos": [
+  {"id": "1", "titulo": "O anjo do Senhor em Boquim", "de": 1},
+  {"id": "2", "titulo": "A geração que não conhecia o Senhor", "de": 6}
+ ],
+ "texto": [
+  {"s": "O anjo do Senhor em Boquim"},
+  {"v": 1, "t": "O anjo do Senhor subiu de Guilgal a Boquim e disse: Eu vos fiz subir do Egito e vos trouxe à terra que jurara dar a vossos pais; e disse: Nunca romperei a minha aliança convosco,"},
+  {"v": 2, "t": "com a condição de que não fizésseis aliança com os habitantes desta terra, mas derrubásseis os seus altares. Mas não obedecestes à minha voz. Por que fizestes isto?"},
+  {"v": 3, "t": "Por isso também eu digo: Não os expulsarei de diante de vós; eles estarão aos vossos flancos, e os seus deuses serão para vós uma armadilha."},
+  {"v": 4, "t": "Quando o anjo do Senhor disse estas palavras a todos os filhos de Israel, o povo levantou a voz e chorou."},
+  {"v": 5, "t": "E deram àquele lugar o nome de Boquim; e ofereceram ali sacrifícios ao Senhor."},
+  {"s": "A geração que não conhecia o Senhor"},
+  {"v": 6, "t": "Quando Josué despediu o povo, os filhos de Israel foram, cada um para a sua herança, para tomar posse da terra."},
+  {"v": 7, "t": "O povo serviu o Senhor durante toda a vida de Josué e durante toda a vida dos anciãos que sobreviveram a Josué e que tinham visto toda a grande obra que o Senhor fizera por Israel."},
+  {"v": 8, "t": "Josué, filho de Num, servo do Senhor, morreu com a idade de cento e dez anos,"},
+  {"v": 9, "t": "e sepultaram-no no território da sua herança, em Tamnat-Saré, na montanha de Efraim, ao norte do monte Gaás."},
+  {"v": 10, "t": "Também toda aquela geração foi reunida a seus pais, e depois dela levantou-se outra geração, que não conhecia o Senhor, nem a obra que ele fizera por Israel."},
+  {"v": 11, "t": "Os filhos de Israel fizeram o que era mau aos olhos do Senhor e serviram os baais.", "np": 1},
+  {"v": 12, "t": "Abandonaram o Senhor, Deus de seus pais, que os fizera sair da terra do Egito, e seguiram outros deuses, dos deuses dos povos que os rodeavam; prostraram-se diante deles e irritaram o Senhor."},
+  {"v": 13, "t": "Abandonaram o Senhor e serviram Baal e as Astartes."},
+  {"v": 14, "t": "A ira do Senhor inflamou-se contra Israel, e ele os entregou nas mãos de saqueadores, que os saquearam; vendeu-os às mãos dos inimigos que os rodeavam, e eles não puderam mais resistir aos seus inimigos."},
+  {"v": 15, "t": "Em tudo o que empreendiam, a mão do Senhor estava contra eles para o mal, como o Senhor dissera e como lhes jurara; e ficaram em grande aflição."},
+  {"v": 16, "t": "Então o Senhor suscitou juízes, que os livraram das mãos dos que os saqueavam.", "np": 1},
+  {"v": 17, "t": "Mas também não escutaram os seus juízes, porque se prostituíram com outros deuses e se prostraram diante deles. Desviaram-se depressa do caminho por onde tinham andado os seus pais, que obedeciam aos mandamentos do Senhor; não fizeram como eles."},
+  {"v": 18, "t": "Quando o Senhor lhes suscitava juízes, o Senhor estava com o juiz e os livrava das mãos dos seus inimigos durante toda a vida do juiz; pois o Senhor se compadecia dos seus gemidos por causa dos que os oprimiam e maltratavam."},
+  {"v": 19, "t": "Mas, quando o juiz morria, voltavam a corromper-se mais do que os seus pais, seguindo outros deuses, servindo-os e prostrando-se diante deles; não renunciavam às suas práticas nem ao seu caminho obstinado."},
+  {"v": 20, "t": "Por isso a ira do Senhor inflamou-se contra Israel, e ele disse: Porque esta nação transgrediu a aliança que eu prescrevi a seus pais e não escutou a minha voz,", "np": 1},
+  {"v": 21, "t": "também eu não expulsarei mais de diante deles nenhuma das nações que Josué deixou quando morreu,"},
+  {"v": 22, "t": "para por meio delas pôr Israel à prova, se guardam ou não o caminho do Senhor, andando nele como os seus pais o guardaram."},
+  {"v": 23, "t": "Por isso o Senhor deixou ficar essas nações, sem as expulsar logo, e não as entregou nas mãos de Josué."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "O anjo do Senhor é, em muitas páginas antigas, o próprio Senhor que se torna visível; por isso fala em nome de Deus.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 5, "texto": "Boquim quer dizer «os que choram».", "origem": "projeto antigo, revista"},
+  {"id": "n03", "v": 6, "texto": "Os versículos 6 a 9 retomam o fim do livro de Josué (Js 24,28-31), para recomeçar a história a partir da morte dele.", "origem": "projeto antigo, revista"},
+  {"id": "n05", "v": 11, "texto": "Os baais eram as figuras locais de Baal, deus cananeu da tempestade e da fertilidade.", "origem": "projeto antigo, revista"},
+  {"id": "n06", "v": 13, "texto": "Astarte era a deusa cananeia do amor e da guerra, companheira de Baal.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}

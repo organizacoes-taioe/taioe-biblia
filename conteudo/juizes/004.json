@@ -1,0 +1,43 @@
+{
+ "livro": "juizes",
+ "cap": 4,
+ "estado": "em preparo",
+ "atualizado": "2026-12-09",
+ "trechos": [
+  {"id": "1", "titulo": "Débora e Barac", "de": 1},
+  {"id": "2", "titulo": "Jael e a morte de Sísara", "de": 11}
+ ],
+ "texto": [
+  {"s": "Débora e Barac"},
+  {"v": 1, "t": "Depois da morte de Aod, os filhos de Israel voltaram a fazer o que era mau aos olhos do Senhor;"},
+  {"v": 2, "t": "e o Senhor os entregou nas mãos de Jabin, rei de Canaã, que reinava em Hasor. O chefe do seu exército chamava-se Sísara e habitava em Haroset-Goim."},
+  {"v": 3, "t": "Os filhos de Israel clamaram ao Senhor, porque Jabin tinha novecentos carros de ferro e oprimira duramente os filhos de Israel durante vinte anos."},
+  {"v": 4, "t": "Naquele tempo, Débora, uma profetisa, mulher de Lapidot, julgava Israel.", "np": 1},
+  {"v": 5, "t": "Ela se sentava debaixo da palmeira de Débora, entre Ramá e Betel, na montanha de Efraim; e os filhos de Israel subiam a ela para os julgamentos."},
+  {"v": 6, "t": "Ela mandou chamar Barac, filho de Abinoem, de Cedes de Neftali, e disse-lhe: O Senhor, Deus de Israel, te ordena: Vai, reúne gente no monte Tabor e toma contigo dez mil homens dos filhos de Neftali e dos filhos de Zabulon."},
+  {"v": 7, "t": "Eu atrairei para ti, à torrente de Quison, Sísara, chefe do exército de Jabin, com os seus carros e a sua multidão, e o entregarei nas tuas mãos."},
+  {"v": 8, "t": "Barac respondeu-lhe: Se vieres comigo, irei; mas, se não vieres comigo, não irei."},
+  {"v": 9, "t": "Ela disse: Irei contigo, certamente; mas não será tua a glória no caminho que vais seguir, porque o Senhor entregará Sísara nas mãos de uma mulher. Débora levantou-se e foi com Barac a Cedes."},
+  {"v": 10, "t": "Barac convocou Zabulon e Neftali a Cedes; dez mil homens subiram atrás dele, e Débora subiu com ele."},
+  {"s": "Jael e a morte de Sísara"},
+  {"v": 11, "t": "Héber, o quenita, tinha-se separado dos quenitas, descendentes de Hobab, parente de Moisés, e armara a sua tenda junto ao carvalho de Saananim, perto de Cedes."},
+  {"v": 12, "t": "Anunciaram a Sísara que Barac, filho de Abinoem, tinha subido ao monte Tabor."},
+  {"v": 13, "t": "Sísara reuniu todos os seus carros, novecentos carros de ferro, e todo o povo que estava com ele, desde Haroset-Goim até a torrente de Quison."},
+  {"v": 14, "t": "Débora disse a Barac: Levanta-te, porque este é o dia em que o Senhor entregou Sísara nas tuas mãos. Não é o Senhor que sai à tua frente? Barac desceu do monte Tabor, e dez mil homens atrás dele.", "np": 1},
+  {"v": 15, "t": "O Senhor lançou o pânico em Sísara, em todos os seus carros e em todo o seu exército, diante de Barac, ao fio da espada; e Sísara desceu do carro e fugiu a pé."},
+  {"v": 16, "t": "Barac perseguiu os carros e o exército até Haroset-Goim, e todo o exército de Sísara caiu ao fio da espada; não ficou nenhum."},
+  {"v": 17, "t": "Sísara fugiu a pé para a tenda de Jael, mulher de Héber, o quenita, porque havia paz entre Jabin, rei de Hasor, e a casa de Héber, o quenita.", "np": 1},
+  {"v": 18, "t": "Jael saiu ao encontro de Sísara e disse-lhe: Entra, meu senhor, entra aqui; não tenhas medo. Ele entrou na tenda dela, e ela o cobriu com um manto."},
+  {"v": 19, "t": "Ele lhe disse: Dá-me, por favor, um pouco de água para beber, porque tenho sede. Ela abriu o odre de leite, deu-lhe de beber e o cobriu."},
+  {"v": 20, "t": "Ele lhe disse: Fica à entrada da tenda; e, se alguém vier e te perguntar: Há alguém aqui?, responde: Não."},
+  {"v": 21, "t": "Mas Jael, mulher de Héber, tomou uma estaca da tenda, pegou o martelo, aproximou-se dele devagar e cravou-lhe a estaca na têmpora, até pregá-la no chão; ele estava profundamente adormecido, esgotado, e morreu."},
+  {"v": 22, "t": "E eis que Barac, que perseguia Sísara, chegou. Jael saiu ao seu encontro e disse-lhe: Vem, que eu te mostrarei o homem que procuras. Ele entrou com ela: Sísara jazia morto, com a estaca na têmpora.", "np": 1},
+  {"v": 23, "t": "Assim, naquele dia, Deus humilhou Jabin, rei de Canaã, diante dos filhos de Israel;"},
+  {"v": 24, "t": "e a mão dos filhos de Israel foi pesando cada vez mais sobre Jabin, rei de Canaã, até que o exterminaram."}
+ ],
+ "notas": [
+  {"id": "n02", "v": 4, "texto": "Débora é a única mulher entre os juízes de Israel: ao mesmo tempo julga o povo e fala em nome de Deus.", "origem": "projeto antigo, revista"},
+  {"id": "n05", "v": 21, "texto": "Armar e desarmar a tenda era trabalho das mulheres: Jael usa as ferramentas que conhecia.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}
