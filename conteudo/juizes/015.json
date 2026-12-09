@@ -1,0 +1,48 @@
+{
+ "livro": "juizes",
+ "cap": 15,
+ "estado": "em preparo",
+ "atualizado": "2026-12-09",
+ "trechos": [
+  {"id": "1", "titulo": "As raposas e as searas dos filisteus", "de": 1},
+  {"id": "2", "titulo": "A queixada de jumento", "de": 9}
+ ],
+ "texto": [
+  {"s": "As raposas e as searas dos filisteus"},
+  {"v": 1, "t": "Algum tempo depois, no tempo da colheita do trigo, Sansão foi visitar a sua mulher, levando-lhe um cabrito; e quis entrar no quarto dela. Mas o pai dela não o deixou entrar"},
+  {"v": 2, "t": "e disse-lhe: Pensei que a odiavas, e a dei ao teu companheiro. A sua irmã mais nova não é mais bonita do que ela? Fica com ela em seu lugar."},
+  {"v": 3, "t": "Sansão disse-lhes: Desta vez não terei culpa diante dos filisteus, se lhes fizer mal."},
+  {"v": 4, "t": "Sansão foi, apanhou trezentas raposas, tomou tochas, amarrou as raposas cauda com cauda e pôs uma tocha entre cada par de caudas."},
+  {"v": 5, "t": "Acendeu as tochas e soltou as raposas nas searas dos filisteus; e queimou tanto os feixes como o trigo por colher, e até as vinhas e os olivais."},
+  {"v": 6, "t": "Os filisteus perguntaram: Quem fez isto? Responderam: Foi Sansão, genro do tamnita, porque este lhe tomou a mulher e a deu ao companheiro. Os filisteus subiram e queimaram-na, a ela e ao pai dela."},
+  {"v": 7, "t": "Sansão disse-lhes: Já que fazeis assim, não descansarei enquanto não me vingar de vós."},
+  {"v": 8, "t": "E feriu-os com grande derrota, coxa e perna. Depois desceu e habitou na fenda do rochedo de Etam."},
+  {"s": "A queixada de jumento"},
+  {"v": 9, "t": "Os filisteus subiram, acamparam em Judá e espalharam-se por Lequi."},
+  {"v": 10, "t": "Os homens de Judá perguntaram-lhes: Por que subistes contra nós? Responderam: Subimos para prender Sansão e fazer-lhe o que ele nos fez."},
+  {"v": 11, "t": "Três mil homens de Judá desceram à fenda do rochedo de Etam e disseram a Sansão: Não sabes que os filisteus dominam sobre nós? Que é isto que nos fizeste? Ele respondeu-lhes: O que eles me fizeram, isso lhes fiz eu."},
+  {"v": 12, "t": "Disseram-lhe: Descemos para te amarrar e te entregar nas mãos dos filisteus. Sansão disse-lhes: Jurai-me que vós mesmos não me matareis."},
+  {"v": 13, "t": "Responderam-lhe: Não; só te amarraremos e te entregaremos nas mãos deles, mas não te mataremos. Amarraram-no com duas cordas novas e fizeram-no subir do rochedo."},
+  {"v": 14, "t": "Quando ele chegou a Lequi, os filisteus vieram ao seu encontro com gritos de triunfo. Então o Espírito do Senhor apoderou-se dele, e as cordas que lhe prendiam os braços ficaram como fios de linho queimados pelo fogo, e as amarras caíram-lhe das mãos."},
+  {"v": 15, "t": "Achou uma queixada de jumento ainda fresca, estendeu a mão, tomou-a e matou com ela mil homens"},
+  {"v": 16, "l": ["e disse:", "Com a queixada de um jumento", "fiz deles um montão!", "Com a queixada de um jumento", "matei mil homens!"]},
+  {"v": 17, "t": "Quando acabou de falar, lançou fora a queixada; e deu àquele lugar o nome de Ramat-Lequi."},
+  {"v": 18, "t": "Sansão teve muita sede e clamou ao Senhor, dizendo: Tu deste pela mão do teu servo esta grande salvação; e agora vou morrer de sede e cair nas mãos dos incircuncisos?", "np": 1},
+  {"v": 19, "t": "Deus fendeu a cavidade que há em Lequi, e dela saiu água. Sansão bebeu, recobrou o ânimo e reviveu. Por isso deu àquela fonte o nome de En-Hacoré; ela está em Lequi até o dia de hoje."},
+  {"v": 20, "t": "Sansão julgou Israel, no tempo dos filisteus, durante vinte anos."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 3, "texto": "Sansão age por vingança pessoal, e o livro não o esconde; mas os seus golpes enfraquecem o opressor de Israel.", "origem": "projeto antigo"},
+  {"id": "n02", "v": 4, "texto": "Raposas, ou chacais, que andam em bandos e são mais fáceis de apanhar.", "origem": "projeto antigo"},
+  {"id": "n03", "v": 6, "texto": "A ameaça que os filisteus fizeram à mulher no capítulo anterior cumpre-se, embora ela lhes tenha obedecido. A violência chama a violência.", "origem": "projeto antigo"},
+  {"id": "n04", "v": 8, "texto": "Coxa e perna: expressão proverbial, de sentido incerto, para uma derrota completa.", "origem": "projeto antigo"},
+  {"id": "n05", "v": 9, "texto": "Lequi quer dizer queixada: o nome prepara o episódio.", "origem": "projeto antigo"},
+  {"id": "n06", "v": 11, "texto": "Judá prefere a submissão tranquila ao risco da liberdade: três mil homens vêm prender o único que resiste.", "origem": "projeto antigo"},
+  {"id": "n07", "v": 15, "texto": "Uma queixada ainda fresca, de um animal morto havia pouco: outro contato com cadáver.", "origem": "projeto antigo"},
+  {"id": "n08", "v": 16, "texto": "Em hebraico, jumento e montão dizem-se com a mesma palavra, chamor: o cântico da vitória é um jogo de palavras.", "origem": "projeto antigo"},
+  {"id": "n09", "v": 17, "texto": "Ramat-Lequi quer dizer a colina da queixada.", "origem": "projeto antigo"},
+  {"id": "n10", "v": 18, "texto": "É a primeira oração de Sansão: o herói da força descobre-se dependente de um pouco de água.", "origem": "projeto antigo"},
+  {"id": "n11", "v": 19, "texto": "En-Hacoré quer dizer a fonte daquele que clama.", "origem": "projeto antigo"}
+ ],
+ "comentarios": {}
+}

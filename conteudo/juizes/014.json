@@ -1,0 +1,44 @@
+{
+ "livro": "juizes",
+ "cap": 14,
+ "estado": "em preparo",
+ "atualizado": "2026-12-09",
+ "trechos": [
+  {"id": "1", "titulo": "Sansão e o leão", "de": 1},
+  {"id": "2", "titulo": "O enigma de Sansão", "de": 10}
+ ],
+ "texto": [
+  {"s": "Sansão e o leão"},
+  {"v": 1, "t": "Sansão desceu a Tamna e viu ali uma mulher, uma das filhas dos filisteus."},
+  {"v": 2, "t": "Subiu e contou-o a seu pai e a sua mãe, dizendo: Vi em Tamna uma mulher, uma das filhas dos filisteus; tomai-a agora para mim por mulher."},
+  {"v": 3, "t": "Seu pai e sua mãe disseram-lhe: Não há mulher entre as filhas de teus irmãos e em todo o meu povo, para ires tomar mulher dos filisteus incircuncisos? Sansão respondeu a seu pai: Toma-a para mim, porque ela me agrada."},
+  {"v": 4, "t": "Seu pai e sua mãe não sabiam que isto vinha do Senhor, que buscava uma ocasião contra os filisteus; pois naquele tempo os filisteus dominavam sobre Israel."},
+  {"v": 5, "t": "Sansão desceu com seu pai e sua mãe a Tamna. Quando chegaram às vinhas de Tamna, eis que um leão novo veio rugindo ao seu encontro.", "np": 1},
+  {"v": 6, "t": "O Espírito do Senhor apoderou-se de Sansão, e ele despedaçou o leão como se despedaça um cabrito, sem ter nada na mão; mas não contou a seu pai nem a sua mãe o que tinha feito."},
+  {"v": 7, "t": "Desceu e falou à mulher, e ela agradou a Sansão."},
+  {"v": 8, "t": "Alguns dias depois, voltou para casar-se com ela e desviou-se do caminho para ver o cadáver do leão: havia no corpo do leão um enxame de abelhas e mel."},
+  {"v": 9, "t": "Tirou o mel com as mãos e foi comendo pelo caminho; quando chegou a seu pai e a sua mãe, deu-lhes, e eles comeram; mas não lhes disse que tinha tirado o mel do corpo do leão."},
+  {"s": "O enigma de Sansão"},
+  {"v": 10, "t": "Seu pai desceu à casa da mulher, e Sansão ofereceu ali um banquete, como os jovens costumavam fazer."},
+  {"v": 11, "t": "Quando o viram, escolheram trinta companheiros para ficarem com ele."},
+  {"v": 12, "t": "Sansão disse-lhes: Vou propor-vos um enigma; se o decifrardes dentro dos sete dias do banquete e o acertardes, eu vos darei trinta túnicas de linho e trinta mudas de roupa;"},
+  {"v": 13, "t": "mas, se não puderdes decifrá-lo, vós me dareis trinta túnicas de linho e trinta mudas de roupa. Eles responderam-lhe: Propõe o teu enigma, que o ouviremos."},
+  {"v": 14, "l": ["Ele lhes disse:", "Do que come saiu comida,", "e do forte saiu doçura.", "Durante três dias, não conseguiram decifrar o enigma."]},
+  {"v": 15, "t": "No quarto dia, disseram à mulher de Sansão: Seduz o teu marido para que nos revele o enigma; senão, queimaremos a ti e a casa de teu pai. Foi para nos despojar que nos convidastes?"},
+  {"v": 16, "t": "A mulher de Sansão chorava junto dele e dizia: Tu me odeias e não me amas; propuseste um enigma aos filhos do meu povo e a mim não o explicaste. Ele respondeu-lhe: Nem a meu pai nem a minha mãe o expliquei, e havia de explicá-lo a ti?"},
+  {"v": 17, "t": "Ela chorou junto dele durante os sete dias do banquete; e, no sétimo dia, ele o explicou, porque ela o importunava; e ela logo o explicou aos filhos do seu povo."},
+  {"v": 18, "l": ["No sétimo dia, antes do pôr do sol, os homens da cidade disseram-lhe:", "Que há mais doce que o mel?", "E que há mais forte que o leão?", "Ele respondeu-lhes:", "Se não tivésseis lavrado com a minha novilha,", "não teríeis decifrado o meu enigma."]},
+  {"v": 19, "t": "Então o Espírito do Senhor apoderou-se dele; desceu a Ascalon, matou ali trinta homens, tomou os seus despojos e deu as mudas de roupa aos que tinham decifrado o enigma; e, ardendo de ira, subiu à casa de seu pai.", "np": 1},
+  {"v": 20, "t": "E a mulher de Sansão foi dada ao companheiro que lhe servira de padrinho."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 3, "texto": "Ela me agrada, à letra é reta aos meus olhos: a mesma expressão com que o livro se fecha — cada um fazia o que era reto aos seus olhos. Sansão é o espelho de um Israel que faz o que quer.", "origem": "projeto antigo"},
+  {"id": "n02", "v": 4, "texto": "Deus escreve com as linhas tortas de Sansão: as suas paixões serão ocasião de libertação para Israel.", "origem": "projeto antigo"},
+  {"id": "n03", "v": 8, "texto": "Tocar num cadáver era proibido ao nazireu. Sansão passa por cima da sua consagração, um passo de cada vez.", "origem": "projeto antigo"},
+  {"id": "n04", "v": 10, "texto": "Banquete, à letra festa de bebida: difícil de imaginar sem vinho, outra proibição do nazireu.", "origem": "projeto antigo"},
+  {"id": "n05", "v": 15, "texto": "O hebraico diz no sétimo dia; a Nova Vulgata, com a versão grega, lê no quarto, o que concorda com os três dias do versículo anterior.", "origem": "projeto antigo"},
+  {"id": "n06", "v": 18, "texto": "Lavrar com a novilha alheia: usar sem direito o que é de outro. A imagem é grosseira, como a situação.", "origem": "projeto antigo"},
+  {"id": "n07", "v": 19, "texto": "Ascalon ficava a uns quarenta quilômetros. O Espírito que vem sobre Sansão dá-lhe força, e não sabedoria: a força de Deus nas mãos de um homem sem freio.", "origem": "projeto antigo"}
+ ],
+ "comentarios": {}
+}
