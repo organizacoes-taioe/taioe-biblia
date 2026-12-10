@@ -1,0 +1,42 @@
+{
+ "livro": "1samuel",
+ "cap": 4,
+ "estado": "em preparo",
+ "atualizado": "2026-12-10",
+ "trechos": [
+  {"id": "1", "titulo": "A arca tomada pelos filisteus", "de": 1},
+  {"id": "2", "titulo": "A morte de Heli", "de": 12}
+ ],
+ "texto": [
+  {"s": "A arca tomada pelos filisteus"},
+  {"v": 1, "t": "Israel saiu ao encontro dos filisteus para o combate e acampou junto a Ebenézer; os filisteus acamparam em Afec."},
+  {"v": 2, "t": "Os filisteus dispuseram-se em linha de batalha contra Israel. Travou-se o combate, e Israel foi derrotado pelos filisteus, que mataram no campo de batalha cerca de quatro mil homens."},
+  {"v": 3, "t": "O povo voltou ao acampamento, e os anciãos de Israel disseram: Por que o Senhor nos deixou derrotar hoje diante dos filisteus? Vamos buscar em Silo a arca da aliança do Senhor, para que venha para o meio de nós e nos salve da mão dos nossos inimigos."},
+  {"v": 4, "t": "O povo mandou buscar em Silo a arca da aliança do Senhor dos exércitos, que está sentado sobre os querubins; e os dois filhos de Heli, Ofni e Fineias, estavam ali com a arca da aliança de Deus."},
+  {"v": 5, "t": "Quando a arca da aliança do Senhor chegou ao acampamento, todo o Israel soltou um grande grito de guerra, e a terra estremeceu."},
+  {"v": 6, "t": "Os filisteus ouviram o barulho do grito e disseram: Que significa este grande grito no acampamento dos hebreus? E souberam que a arca do Senhor tinha chegado ao acampamento."},
+  {"v": 7, "t": "Os filisteus tiveram medo, porque diziam: Deus veio ao acampamento! E gemiam, dizendo:"},
+  {"v": 8, "t": "Ai de nós! Nunca, até agora, houve tal júbilo entre eles. Ai de nós! Quem nos livrará da mão destes deuses poderosos? São os deuses que feriram o Egito com toda espécie de pragas no deserto."},
+  {"v": 9, "t": "Coragem, filisteus, e sede homens, para não serdes escravos dos hebreus, como eles foram vossos escravos! Sede homens e combatei!"},
+  {"v": 10, "t": "Os filisteus combateram, e Israel foi derrotado; cada um fugiu para a sua tenda. A derrota foi muito grande: caíram de Israel trinta mil homens de infantaria.", "np": 1},
+  {"v": 11, "t": "A arca de Deus foi tomada, e os dois filhos de Heli, Ofni e Fineias, morreram."},
+  {"s": "A morte de Heli"},
+  {"v": 12, "t": "Um homem de Benjamim correu do campo de batalha e chegou a Silo naquele mesmo dia, com as vestes rasgadas e a cabeça coberta de terra."},
+  {"v": 13, "t": "Quando chegou, Heli estava sentado na cadeira, junto à porta, olhando para o caminho, porque o seu coração tremia pela arca de Deus. O homem entrou na cidade para dar a notícia, e toda a cidade soltou gritos."},
+  {"v": 14, "t": "Heli ouviu o barulho dos gritos e perguntou: Que barulho é este? O homem veio depressa e deu a notícia a Heli."},
+  {"v": 15, "t": "Heli tinha noventa e oito anos; os seus olhos tinham escurecido, e já não podia ver."},
+  {"v": 16, "t": "O homem disse a Heli: Sou eu que vim do campo de batalha; fugi hoje do campo de batalha. Heli perguntou: Que aconteceu, meu filho?"},
+  {"v": 17, "t": "O mensageiro respondeu: Israel fugiu diante dos filisteus, e houve grande mortandade entre o povo; também os teus dois filhos, Ofni e Fineias, morreram, e a arca de Deus foi tomada."},
+  {"v": 18, "t": "Quando ele mencionou a arca de Deus, Heli caiu da cadeira para trás, junto à porta, quebrou o pescoço e morreu, porque era velho e pesado. Tinha julgado Israel durante quarenta anos."},
+  {"v": 19, "t": "Sua nora, mulher de Fineias, estava grávida e prestes a dar à luz. Quando ouviu a notícia de que a arca de Deus tinha sido tomada e de que o sogro e o marido tinham morrido, curvou-se e deu à luz, porque lhe sobrevieram as dores.", "np": 1},
+  {"v": 20, "t": "No momento em que ia morrer, as mulheres que a assistiam disseram-lhe: Não tenhas medo, porque deste à luz um filho. Mas ela não respondeu nem fez caso."},
+  {"v": 21, "t": "Deu ao menino o nome de Icabod, por causa da arca de Deus, que tinha sido tomada, e por causa do sogro e do marido; e disse: A glória foi exilada de Israel!"},
+  {"v": 22, "t": "E disse: A glória foi exilada de Israel, porque a arca de Deus foi tomada."}
+ ],
+ "notas": [
+  {"id": "n03", "v": 4, "texto": "«Sentado sobre os querubins»: a arca era vista como o escabelo do trono invisível de Deus, guardado por dois querubins de ouro.", "origem": "projeto antigo, enxugada"},
+  {"id": "n04", "v": 6, "texto": "«Hebreus» é o nome que os estrangeiros dão aos israelitas.", "origem": "projeto antigo, enxugada"},
+  {"id": "n08", "v": 21, "texto": "Icabod quer dizer «sem glória».", "origem": "projeto antigo, enxugada"}
+ ],
+ "comentarios": {}
+}

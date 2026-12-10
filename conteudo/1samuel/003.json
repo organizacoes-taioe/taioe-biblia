@@ -1,0 +1,51 @@
+{
+ "livro": "1samuel",
+ "cap": 3,
+ "estado": "em preparo",
+ "atualizado": "2026-12-10",
+ "trechos": [
+  {"id": "1", "titulo": "O chamado de Samuel", "de": 1}
+ ],
+ "texto": [
+  {"s": "O chamado de Samuel"},
+  {"v": 1, "t": "O menino Samuel servia o Senhor diante de Heli. Naqueles dias, a palavra do Senhor era rara, e as visões não eram frequentes."},
+  {"v": 2, "t": "Certo dia, Heli estava deitado no seu lugar; os seus olhos tinham começado a enfraquecer, e já não podia ver."},
+  {"v": 3, "t": "A lâmpada de Deus ainda não se tinha apagado, e Samuel dormia no templo do Senhor, onde estava a arca de Deus."},
+  {"v": 4, "t": "O Senhor chamou Samuel, e ele respondeu: Eis-me aqui!"},
+  {"v": 5, "t": "Correu a Heli e disse: Eis-me aqui, porque me chamaste. Heli respondeu: Não te chamei; volta a deitar-te. E ele foi deitar-se."},
+  {"v": 6, "t": "O Senhor chamou de novo: Samuel! Samuel levantou-se, foi a Heli e disse: Eis-me aqui, porque me chamaste. Heli respondeu: Não te chamei, meu filho; volta a deitar-te."},
+  {"v": 7, "t": "Samuel ainda não conhecia o Senhor, e a palavra do Senhor ainda não lhe tinha sido revelada."},
+  {"v": 8, "t": "O Senhor chamou Samuel pela terceira vez; ele levantou-se e foi a Heli"},
+  {"v": 9, "t": "e disse: Eis-me aqui, porque me chamaste. Então Heli compreendeu que era o Senhor que chamava o menino, e disse a Samuel: Vai deitar-te; e, se te chamarem de novo, dirás: Fala, Senhor, porque o teu servo escuta. Samuel foi e deitou-se no seu lugar."},
+  {"v": 10, "t": "O Senhor veio, pôs-se ali e chamou como das outras vezes: Samuel, Samuel! Samuel respondeu: Fala, porque o teu servo escuta.", "np": 1},
+  {"v": 11, "t": "O Senhor disse a Samuel: Eis que vou fazer em Israel uma coisa que fará zunir os dois ouvidos de quem a ouvir."},
+  {"v": 12, "t": "Naquele dia cumprirei contra Heli tudo o que disse a respeito da sua casa, do princípio ao fim."},
+  {"v": 13, "t": "Anunciei-lhe que vou julgar a sua casa para sempre, por causa do pecado que ele conhecia: os seus filhos amaldiçoavam a Deus, e ele não os repreendeu."},
+  {"v": 14, "t": "Por isso jurei à casa de Heli que o pecado da casa de Heli jamais será expiado, nem por sacrifícios nem por ofertas."},
+  {"v": 15, "t": "Samuel ficou deitado até de manhã; depois abriu as portas da casa do Senhor. Mas tinha medo de contar a visão a Heli.", "np": 1},
+  {"v": 16, "t": "Heli chamou Samuel e disse: Samuel, meu filho! Ele respondeu: Eis-me aqui."},
+  {"v": 17, "t": "Heli perguntou: Que foi que ele te disse? Não me escondas nada. Que Deus te faça isto e mais aquilo, se me esconderes uma só palavra de tudo o que ele te disse."},
+  {"v": 18, "t": "Samuel contou-lhe tudo, sem nada esconder. E Heli disse: Ele é o Senhor; faça o que lhe parecer bom."},
+  {"v": 19, "t": "Samuel crescia, e o Senhor estava com ele e não deixava cair por terra nenhuma das suas palavras.", "np": 1},
+  {"v": 20, "t": "Todo o Israel, desde Dã até Bersabeia, reconheceu que Samuel estava confirmado como profeta do Senhor."},
+  {"v": 21, "t": "O Senhor continuou a manifestar-se em Silo, porque o Senhor se revelava a Samuel em Silo, pela sua palavra. E a palavra de Samuel chegava a todo o Israel."}
+ ],
+ "notas": [
+  {"id": "n02", "v": 3, "texto": "A lâmpada do santuário ardia de noite até a madrugada.", "origem": "projeto antigo, enxugada"}
+ ],
+ "comentarios": {},
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "amaldicoavam",
+    "ref": "1Sm 3,13",
+    "titulo": "«Os seus filhos amaldiçoavam a Deus» ou «atraíam sobre si a maldição»?",
+    "contexto": "O hebraico diz «amaldiçoavam a si mesmos» (lahem), mas a tradição judaica conta este lugar entre as «correções dos escribas», que trocaram «a Deus» (Elohim) por «a si mesmos» para não escrever a blasfêmia. A Bíblia grega lê «amaldiçoavam a Deus»; a Vulgata e a Nova Vulgata, «agiam indignamente». A acusação contra Heli em 2,29-30 é de desprezo a Deus.",
+    "opcoes": [
+     {"id": "a", "texto": "«os seus filhos amaldiçoavam a Deus»", "nota": "A leitura anterior à correção dos escribas, a da Bíblia grega; deixa clara a gravidade do pecado.", "recomendada": true},
+     {"id": "b", "texto": "«os seus filhos atraíam sobre si a maldição»", "nota": "Segue o hebraico como chegou até nós."}
+    ]
+   }
+  ]
+ }
+}

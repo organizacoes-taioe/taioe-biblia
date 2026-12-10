@@ -1,0 +1,51 @@
+{
+ "livro": "1samuel",
+ "cap": 1,
+ "estado": "em preparo",
+ "atualizado": "2026-12-10",
+ "trechos": [
+  {"id": "1", "titulo": "A oração de Ana", "de": 1},
+  {"id": "2", "titulo": "O nascimento de Samuel e a sua entrega ao Senhor", "de": 19}
+ ],
+ "texto": [
+  {"s": "A oração de Ana"},
+  {"v": 1, "t": "Havia um homem de Ramataim-Sofim, da montanha de Efraim, chamado Elcana, filho de Jeroam, filho de Eliú, filho de Tou, filho de Suf, efraimita."},
+  {"v": 2, "t": "Tinha duas mulheres: uma chamava-se Ana, e a outra, Fenena. Fenena tinha filhos, mas Ana não tinha."},
+  {"v": 3, "t": "Todos os anos, esse homem subia da sua cidade para adorar e oferecer sacrifícios ao Senhor dos exércitos em Silo; ali estavam os dois filhos de Heli, Ofni e Fineias, sacerdotes do Senhor."},
+  {"v": 4, "t": "No dia em que Elcana oferecia o sacrifício, dava porções a Fenena, sua mulher, e a todos os filhos e filhas dela;", "np": 1},
+  {"v": 5, "t": "mas a Ana dava uma porção escolhida, porque amava Ana, embora o Senhor lhe tivesse fechado o ventre."},
+  {"v": 6, "t": "A sua rival a afligia duramente, para irritá-la, porque o Senhor lhe tinha fechado o ventre."},
+  {"v": 7, "t": "Assim acontecia todos os anos: sempre que subiam à casa do Senhor, a outra a irritava; e Ana chorava e não comia."},
+  {"v": 8, "t": "Elcana, seu marido, disse-lhe: Ana, por que choras? Por que não comes? Por que está triste o teu coração? Não sou eu para ti melhor do que dez filhos?"},
+  {"v": 9, "t": "Depois que comeram e beberam em Silo, Ana levantou-se. O sacerdote Heli estava sentado na cadeira, junto à ombreira do templo do Senhor.", "np": 1},
+  {"v": 10, "t": "Ela, com a alma amargurada, orou ao Senhor, chorando muito,"},
+  {"v": 11, "t": "e fez este voto: Senhor dos exércitos, se olhares para a aflição da tua serva e te lembrares de mim, se não te esqueceres da tua serva e deres à tua serva um filho homem, eu o darei ao Senhor por todos os dias da sua vida, e a navalha não passará pela sua cabeça."},
+  {"v": 12, "t": "Enquanto ela prolongava a sua oração diante do Senhor, Heli observava-lhe a boca."},
+  {"v": 13, "t": "Ana falava no seu coração; só os lábios se moviam, mas não se ouvia a voz. Heli pensou que ela estivesse embriagada,"},
+  {"v": 14, "t": "e disse-lhe: Até quando estarás embriagada? Livra-te do teu vinho!"},
+  {"v": 15, "t": "Ana respondeu: Não, meu senhor; sou uma mulher angustiada. Não bebi vinho nem bebida fermentada, mas derramava a minha alma diante do Senhor."},
+  {"v": 16, "t": "Não tomes a tua serva por uma mulher perversa; foi pela grandeza da minha dor e da minha aflição que falei até agora."},
+  {"v": 17, "t": "Heli respondeu: Vai em paz, e o Deus de Israel te conceda o que lhe pediste."},
+  {"v": 18, "t": "Ela disse: Que a tua serva encontre graça aos teus olhos. E a mulher seguiu o seu caminho e comeu, e o seu rosto não era mais o mesmo."},
+  {"s": "O nascimento de Samuel e a sua entrega ao Senhor"},
+  {"v": 19, "t": "Levantaram-se cedo e prostraram-se diante do Senhor; depois voltaram para casa, em Ramá. Elcana uniu-se a Ana, sua mulher, e o Senhor lembrou-se dela."},
+  {"v": 20, "t": "Passado algum tempo, Ana concebeu e deu à luz um filho, e pôs-lhe o nome de Samuel, porque disse: Pedi-o ao Senhor.", "np": 1},
+  {"v": 21, "t": "Elcana subiu com toda a sua família para oferecer ao Senhor o sacrifício anual e cumprir o seu voto.", "np": 1},
+  {"v": 22, "t": "Mas Ana não subiu, porque disse ao marido: Não irei até que o menino seja desmamado; então o levarei, para que seja apresentado diante do Senhor e fique ali para sempre."},
+  {"v": 23, "t": "Elcana, seu marido, respondeu-lhe: Faze o que te parecer bem; fica até que o desmames; somente o Senhor cumpra a sua palavra. A mulher ficou e amamentou o filho até desmamá-lo."},
+  {"v": 24, "t": "Depois de desmamado, levou-o consigo, com três novilhos, um efá de farinha e um odre de vinho, e levou-o à casa do Senhor, em Silo. O menino era ainda muito pequeno."},
+  {"v": 25, "t": "Imolaram o novilho e apresentaram o menino a Heli."},
+  {"v": 26, "t": "Ana disse: Com licença, meu senhor! Pela tua vida, meu senhor, eu sou aquela mulher que esteve aqui junto de ti, orando ao Senhor."},
+  {"v": 27, "t": "Foi por este menino que orei, e o Senhor concedeu-me o que lhe pedi."},
+  {"v": 28, "t": "Por isso também eu o cedo ao Senhor: por todos os dias da sua vida, ele será cedido ao Senhor. E ele prostrou-se ali diante do Senhor."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "Os livros de Samuel, um só na Bíblia hebraica, contam a passagem de Israel do tempo dos juízes à monarquia. As Bíblias antigas os chamavam Primeiro e Segundo dos Reis.", "origem": "projeto antigo, enxugada"},
+  {"id": "n02", "v": 3, "texto": "«Senhor dos exércitos» aparece aqui pela primeira vez na Bíblia. Os exércitos são os astros e os anjos, e também as tropas de Israel.", "origem": "projeto antigo, enxugada"},
+  {"id": "n04", "v": 11, "texto": "A navalha que não passa pela cabeça é o sinal do nazireu, consagrado a Deus, como Sansão.", "origem": "projeto antigo, enxugada"},
+  {"id": "n05", "v": 13, "texto": "Rezava-se em voz alta; por isso Heli estranha a oração silenciosa de Ana.", "origem": "projeto antigo, enxugada"},
+  {"id": "n07", "v": 20, "texto": "Em hebraico, o nome Samuel soa como o verbo «pedir», que volta no fim do capítulo: Ana «cede» ao Senhor o filho que lhe «pediu».", "origem": "projeto antigo, enxugada"},
+  {"id": "n08", "v": 22, "texto": "O desmame dava-se então por volta dos três anos.", "origem": "projeto antigo, enxugada"}
+ ],
+ "comentarios": {}
+}
