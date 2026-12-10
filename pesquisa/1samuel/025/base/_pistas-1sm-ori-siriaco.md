@@ -1,0 +1,10 @@
+# Pistas (1sm-ori-siriaco)
+
+- Narsai, «On Lent III - ܕܚܲܕܼܒܿܫܲܒܵܐ ܕܲܬܼܠܵܬܼܵܐ ܕܨܵܘܡܵܐ» (https://syriaccorpus.org/49): trecho com citação de I Samuel (vv. 26); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Exodus - ܦܘܼܫܩܐ ܣܘܥܪܢܝܐ ܕܣܦܪܐ ܕܬܪܝܢ ܕܡܿܟܢܼܫ» (https://syriaccorpus.org/229): trecho com citação de I Samuel (vv. 22); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Isaiah - ܦܘܼܫܩܐ ܣܘܼܥܪܢܝܐ ܕܐܫܥܝܐ ܢܒܝܐ» (https://syriaccorpus.org/242): trecho com citação de I Samuel (vv. 7); fora da comunhão com Roma: só pista (não vai ao site)
+- Gregorius bar Hebraeus, «Ecclesiastical History - ܟܬܒܐ ܕܐܩܠܣܝܣܛܝܩܝ» (https://syriaccorpus.org/373): trecho com citação de I Samuel (vv. 24, 3); fora da comunhão com Roma: só pista (não vai ao site)
+- Philoxenos of Mabbug, «Discourse 2: On Faith - ܡܐܡܪܐ ܕܬܪܝܢ ܕܥܠ ܗܝܡܢܘܬܐ» (https://syriaccorpus.org/375): trecho com citação de I Samuel (vv. 8); fora da comunhão com Roma: só pista (não vai ao site)
+- Philoxenos of Mabbug, «Discourse 13: On Fornication - ܡܐܡܪܐ ܕܬܠܬܥܣܪ ܕܥܠ ܙܢܝܘܬܐ» (https://syriaccorpus.org/386): trecho com citação de I Samuel (vv. 17); fora da comunhão com Roma: só pista (não vai ao site)
+- Anton of Tagrit, «On Divine Providence - ܡܐܡܪ̈ܐ ܕܥܠ ܒܛܝܠܘܼܬܐ ܣܿܥܪܬ ܛܒ̈ܬܐ ܕܐܠܗܐ» (https://syriaccorpus.org/502): trecho com citação de I Samuel (vv. 21); fora da comunhão com Roma: só pista (não vai ao site)
+- Gregorius bar Hebraeus, «Metrical Grammar - ܟܬܳܒܳܐ ܕܰܓܪܰܡܰܛܺܝܩܺܝ» (https://syriaccorpus.org/537): trecho com citação de I Samuel (vv. 26); fora da comunhão com Roma: só pista (não vai ao site)

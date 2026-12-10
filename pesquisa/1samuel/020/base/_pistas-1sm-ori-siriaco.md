@@ -1,0 +1,10 @@
+# Pistas (1sm-ori-siriaco)
+
+- Narsai, «On Lent III - ܕܚܲܕܼܒܿܫܲܒܵܐ ܕܲܬܼܠܵܬܼܵܐ ܕܨܵܘܡܵܐ» (https://syriaccorpus.org/49): trecho com citação de I Samuel (vv. 3); fora da comunhão com Roma: só pista (não vai ao site)
+- Narsai, «On Joseph - ܥܲܠ ܝܵܘܣܸܦ ܟܲܕܼ ܙܲܒܿܢܘܼܗܝ ܐܲܚܵܘ̈ܗܝ» (https://syriaccorpus.org/97): trecho com citação de I Samuel (vv. 1); fora da comunhão com Roma: só pista (não vai ao site)
+- Narsai, «On the Miracles of Moses - ܥܲܠ ܓܲܒܼܝܘܼܬܹܗ ܕܡܘܼܫܹܐ: ܘܥܲܠ ܢܘܼܪܵܐ ܕܲܚܙܵܐ» (https://syriaccorpus.org/99): trecho com citação de I Samuel (vv. 21); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Genesis - ܣܦܪܐ ܕܒܪܝܬܐ ܣܘܥܪܢܐܝܬ» (https://syriaccorpus.org/228): trecho com citação de I Samuel (vv. 29, 42); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal and Spiritual Commentary on Jeremiah - ܦܘܼܫܩܐ ܕܬܠܬܐ ܕܟܬܒܐ ܕܐܪܡܝܐ ܢܒܝܐ ܣܘ» (https://syriaccorpus.org/243): trecho com citação de I Samuel (vv. 15, 21); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Malachi - ܢܘܼܗܪܐ ܕܡܠܐܟܝܼ ܢܒܝܐ ܣܘܼܥܪܢܐܝܼܬ» (https://syriaccorpus.org/257): trecho com citação de I Samuel (vv. 21, 26); fora da comunhão com Roma: só pista (não vai ao site)
+- Moshe bar Kepha, «On the Soul - ܡܐܡܪܐ ܕܥܠ ܢܦܫܐ» (https://syriaccorpus.org/474): trecho com citação de I Samuel (vv. 3); fora da comunhão com Roma: só pista (não vai ao site)
+- Gregorius bar Hebraeus, «Metrical Grammar - ܟܬܳܒܳܐ ܕܰܓܪܰܡܰܛܺܝܩܺܝ» (https://syriaccorpus.org/537): trecho com citação de I Samuel (vv. 3); fora da comunhão com Roma: só pista (não vai ao site)

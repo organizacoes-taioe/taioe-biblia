@@ -1,0 +1,13 @@
+# Pistas (1sm-ori-siriaco)
+
+- Dionysius bar Salibi, «Literal Commentary on Exodus - ܦܘܼܫܩܐ ܣܘܥܪܢܝܐ ܕܣܦܪܐ ܕܬܪܝܢ ܕܡܿܟܢܼܫ» (https://syriaccorpus.org/229): trecho com citação de I Samuel (vv. 13, 26, 35); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Leviticus - ܦܘܼܫܩܐ ܣܘܼܥܪܢܝܐ ܕܣܦܪܐ ܕܬܠܬ ܕܡܬܼܩܪܐ ܕܟܗ̈ܢܐ» (https://syriaccorpus.org/230): trecho com citação de I Samuel (vv. 19); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Samuel - ܦܘܼܫܩܐ ܣܘܼܥܪܢܝܐ ܕܫܡܘܐܝܠ ܢܒܝܐ» (https://syriaccorpus.org/236): trecho com citação de I Samuel (vv. 1, 10, 12, 30); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal and Spiritual Commentary on Jeremiah - ܦܘܼܫܩܐ ܕܬܠܬܐ ܕܟܬܒܐ ܕܐܪܡܝܐ ܢܒܝܐ ܣܘ» (https://syriaccorpus.org/243): trecho com citação de I Samuel (vv. 27, 31); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Ezekiel - ܦܘܼܫܩܐ ܣܘܼܥܪܢܝܐ ܕܚܙܩܝܐܝܠ ܢܒܝܐ» (https://syriaccorpus.org/244): trecho com citação de I Samuel (vv. 33); fora da comunhão com Roma: só pista (não vai ao site)
+- Gregorius bar Hebraeus, «Ecclesiastical History - ܟܬܒܐ ܕܐܩܠܣܝܣܛܝܩܝ» (https://syriaccorpus.org/373): trecho com citação de I Samuel (vv. 13); fora da comunhão com Roma: só pista (não vai ao site)
+- Philoxenos of Mabbug, «Discourse 2: On Faith - ܡܐܡܪܐ ܕܬܪܝܢ ܕܥܠ ܗܝܡܢܘܬܐ» (https://syriaccorpus.org/375): trecho com citação de I Samuel (vv. 23); fora da comunhão com Roma: só pista (não vai ao site)
+- Philoxenos of Mabbug, «Discourse 13: On Fornication - ܡܐܡܪܐ ܕܬܠܬܥܣܪ ܕܥܠ ܙܢܝܘܬܐ» (https://syriaccorpus.org/386): trecho com citação de I Samuel (vv. 25); fora da comunhão com Roma: só pista (não vai ao site)
+- Isaac of Nineveh, «Discourse 35» (https://syriaccorpus.org/426): trecho com citação de I Samuel (vv. 16); fora da comunhão com Roma: só pista (não vai ao site)
+- Isaac of Nineveh, «Discourse 71» (https://syriaccorpus.org/462): trecho com citação de I Samuel (vv. 23); fora da comunhão com Roma: só pista (não vai ao site)
+- Timothy II, «On the Priesthood - ܥܲܠ ܫܘܼܒܼܚܵܗ̇ ܕܟܼܵܗܢܘܼܬܐ» (https://syriaccorpus.org/541): trecho com citação de I Samuel (vv. 30, 35); fora da comunhão com Roma: só pista (não vai ao site)
