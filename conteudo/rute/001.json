@@ -1,0 +1,52 @@
+{
+ "livro": "rute",
+ "cap": 1,
+ "estado": "em preparo",
+ "atualizado": "2026-12-10",
+ "trechos": [
+  {"id": "1", "titulo": "Noemi em Moab", "de": 1},
+  {"id": "2", "titulo": "Rute fica com Noemi", "de": 6},
+  {"id": "3", "titulo": "Noemi volta a Belém", "de": 19}
+ ],
+ "texto": [
+  {"s": "Noemi em Moab"},
+  {"v": 1, "t": "No tempo em que os juízes governavam, houve uma fome na terra. Um homem de Belém de Judá foi morar como estrangeiro nos campos de Moab, com a sua mulher e os seus dois filhos."},
+  {"v": 2, "t": "O homem chamava-se Elimelec, a sua mulher, Noemi, e os seus dois filhos, Maalon e Quelion; eram efrateus, de Belém de Judá. Chegaram aos campos de Moab e ali ficaram."},
+  {"v": 3, "t": "Elimelec, marido de Noemi, morreu, e ela ficou com os seus dois filhos."},
+  {"v": 4, "t": "Estes tomaram mulheres moabitas; uma chamava-se Orfa, e a outra, Rute. E ficaram ali cerca de dez anos."},
+  {"v": 5, "t": "Morreram também os dois, Maalon e Quelion; e a mulher ficou privada dos seus dois filhos e do marido."},
+  {"s": "Rute fica com Noemi"},
+  {"v": 6, "t": "Então ela se levantou com as suas noras para voltar dos campos de Moab, porque ouvira dizer nos campos de Moab que o Senhor visitara o seu povo, dando-lhe pão.", "np": 1},
+  {"v": 7, "t": "Saiu, pois, do lugar onde estivera, com as suas duas noras, e puseram-se a caminho para voltar à terra de Judá."},
+  {"v": 8, "t": "Noemi disse às suas duas noras: Ide, voltai cada uma para a casa de sua mãe. Que o Senhor use de bondade para convosco, como vós usastes para com os que morreram e para comigo."},
+  {"v": 9, "t": "O Senhor vos conceda encontrar repouso, cada uma na casa de um marido. E beijou-as; mas elas levantaram a voz e choraram,"},
+  {"v": 10, "t": "e disseram-lhe: Não, iremos contigo para o teu povo."},
+  {"v": 11, "t": "Noemi respondeu: Voltai, minhas filhas; por que haveis de vir comigo? Tenho eu ainda filhos no ventre, que possam ser vossos maridos?"},
+  {"v": 12, "t": "Voltai, minhas filhas, ide; já estou velha demais para ter marido. Ainda que eu dissesse: Tenho esperança, e ainda que esta noite eu tivesse marido e desse à luz filhos,"},
+  {"v": 13, "t": "iríeis vós esperar que eles crescessem? Iríeis ficar sem casar por causa deles? Não, minhas filhas; a minha amargura é maior do que a vossa, porque a mão do Senhor se voltou contra mim."},
+  {"v": 14, "t": "Elas levantaram a voz e choraram de novo; Orfa beijou a sogra e despediu-se, mas Rute ficou com ela."},
+  {"v": 15, "t": "Noemi disse: Vê, a tua cunhada voltou para o seu povo e para os seus deuses; volta tu também com a tua cunhada."},
+  {"v": 16, "t": "Mas Rute respondeu: Não insistas comigo para que te deixe e me afaste de ti; aonde fores, irei eu; onde pousares, pousarei eu; o teu povo será o meu povo, e o teu Deus será o meu Deus."},
+  {"v": 17, "t": "Onde morreres, morrerei, e ali serei sepultada. Que o Senhor me faça isto e mais aquilo, se outra coisa que não a morte me separar de ti!"},
+  {"v": 18, "t": "Vendo Noemi que ela estava decidida a ir com ela, não insistiu mais."},
+  {"s": "Noemi volta a Belém"},
+  {"v": 19, "t": "Foram, pois, as duas, até que chegaram a Belém. Quando chegaram a Belém, toda a cidade se agitou por causa delas, e as mulheres diziam: Não é esta Noemi?", "np": 1},
+  {"v": 20, "t": "Ela lhes respondeu: Não me chameis Noemi; chamai-me Mara, porque o Todo-Poderoso me encheu de amargura."},
+  {"v": 21, "t": "Saí cheia, e o Senhor me faz voltar vazia. Por que me chamais Noemi, se o Senhor testemunhou contra mim e o Todo-Poderoso me afligiu?"},
+  {"v": 22, "t": "Assim voltou Noemi, e com ela Rute, a moabita, sua nora, que viera dos campos de Moab. Chegaram a Belém no princípio da colheita da cevada."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "O livro de Rute conta uma história do tempo dos juízes em tom oposto ao do livro anterior: não há guerra nem crime, mas fidelidade, bondade e a mão discreta de Deus nos acontecimentos de cada dia. Belém quer dizer casa do pão, e é de lá que se foge por causa da fome.", "origem": "projeto antigo"},
+  {"id": "n02", "v": 2, "texto": "Os nomes falam: Elimelec, meu Deus é rei; Noemi, a agradável; Maalon e Quelion soam como doença e definhamento. Os filhos têm nomes de quem vai morrer cedo.", "origem": "projeto antigo"},
+  {"id": "n03", "v": 4, "texto": "O Deuteronômio proibia que um moabita entrasse na assembleia do Senhor, até a décima geração. O livro vai mostrar uma moabita que entra na história de Israel pela porta da bondade.", "origem": "projeto antigo"},
+  {"id": "n04", "v": 8, "texto": "Bondade traduz hesed, palavra-chave do livro: a lealdade generosa, que vai além do que é devido. Todas as personagens boas do livro praticam o hesed, e Deus também.", "origem": "projeto antigo"},
+  {"id": "n05", "v": 11, "texto": "Noemi pensa na lei do levirato: a viúva sem filhos casava com o irmão do marido, para dar descendência ao morto. Mas não há mais irmãos.", "origem": "projeto antigo"},
+  {"id": "n06", "v": 14, "texto": "Ficou com ela, à letra apegou-se a ela: o verbo com que o Gênesis diz que o homem se une à sua mulher.", "origem": "projeto antigo"},
+  {"id": "n07", "v": 16, "texto": "É uma das mais belas profissões de fé da Escritura, e é de uma estrangeira. Rute não escolhe primeiro Deus e depois o povo: escolhe uma pessoa, e com ela o seu povo e o seu Deus.", "origem": "projeto antigo"},
+  {"id": "n08", "v": 17, "texto": "Que o Senhor me faça isto e mais aquilo: fórmula de juramento, acompanhada talvez de um gesto. Rute jura pelo Senhor, o Deus de Israel.", "origem": "projeto antigo"},
+  {"id": "n09", "v": 20, "texto": "Noemi quer dizer agradável; Mara, amarga. Todo-Poderoso traduz Shaddai, o antigo nome de Deus dos patriarcas.", "origem": "projeto antigo"},
+  {"id": "n10", "v": 21, "texto": "Vazia, diz Noemi, com Rute ao lado. A amargura não a deixa ver ainda a plenitude que traz consigo.", "origem": "projeto antigo"},
+  {"id": "n11", "v": 22, "texto": "A colheita da cevada, em abril: a casa do pão volta a ter pão. Os judeus leem o livro de Rute na festa das Semanas, o Pentecostes, festa da colheita.", "origem": "projeto antigo"}
+ ],
+ "comentarios": {}
+}

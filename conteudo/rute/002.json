@@ -1,0 +1,50 @@
+{
+ "livro": "rute",
+ "cap": 2,
+ "estado": "em preparo",
+ "atualizado": "2026-12-10",
+ "trechos": [
+  {"id": "1", "titulo": "Rute respiga no campo de Booz", "de": 1},
+  {"id": "2", "titulo": "A bondade de Booz", "de": 14}
+ ],
+ "texto": [
+  {"s": "Rute respiga no campo de Booz"},
+  {"v": 1, "t": "Noemi tinha um parente do seu marido, homem poderoso e rico, do clã de Elimelec, que se chamava Booz."},
+  {"v": 2, "t": "Rute, a moabita, disse a Noemi: Deixa-me ir ao campo respigar espigas atrás de quem me acolher com bondade. Ela respondeu-lhe: Vai, minha filha."},
+  {"v": 3, "t": "Ela foi, chegou e respigou no campo atrás dos segadores; e aconteceu que foi parar na parte do campo que pertencia a Booz, que era do clã de Elimelec."},
+  {"v": 4, "t": "E eis que Booz chegava de Belém e disse aos segadores: O Senhor esteja convosco! Eles responderam-lhe: O Senhor te abençoe!", "np": 1},
+  {"v": 5, "t": "Booz perguntou ao servo que estava encarregado dos segadores: De quem é esta jovem?"},
+  {"v": 6, "t": "O servo encarregado dos segadores respondeu: É a jovem moabita que voltou com Noemi dos campos de Moab,"},
+  {"v": 7, "t": "e pediu para respigar as espigas que ficam, atrás dos segadores; está no campo desde a manhã até agora, e só agora descansou um pouco."},
+  {"v": 8, "t": "Booz disse a Rute: Ouve, minha filha: não vás respigar em outro campo, nem te afastes daqui; fica junto das minhas servas."},
+  {"v": 9, "t": "Olha para o campo que estiverem ceifando e vai atrás delas. Mandei aos meus servos que não te molestem. Quando tiveres sede, vai aos cântaros e bebe da água que os servos tiverem tirado."},
+  {"v": 10, "t": "Ela caiu com o rosto por terra, prostrou-se e disse-lhe: Por que encontrei graça aos teus olhos, para que te interesses por mim, que sou estrangeira?"},
+  {"v": 11, "t": "Booz respondeu-lhe: Contaram-me tudo o que fizeste por tua sogra depois da morte do teu marido, e como deixaste teu pai, tua mãe e a terra onde nasceste, para vires a um povo que antes não conhecias."},
+  {"v": 12, "t": "O Senhor te retribua o que fizeste, e recebas plena recompensa do Senhor, Deus de Israel, debaixo de cujas asas te vieste refugiar."},
+  {"v": 13, "t": "Ela disse: Que eu encontre graça aos teus olhos, meu senhor, pois me consolaste e falaste ao coração da tua serva, embora eu não seja nem como uma das tuas servas."},
+  {"s": "A bondade de Booz"},
+  {"v": 14, "t": "À hora da refeição, Booz disse-lhe: Chega aqui, come do pão e molha o teu bocado no vinagre. Ela sentou-se ao lado dos segadores, e ele lhe deu grãos tostados; ela comeu até se fartar e ainda lhe sobrou.", "np": 1},
+  {"v": 15, "t": "Depois levantou-se para respigar, e Booz deu esta ordem aos seus servos: Deixai-a respigar também entre os feixes, e não a envergonheis;"},
+  {"v": 16, "t": "e até tirai de propósito algumas espigas dos feixes e deixai-as para que ela as recolha, e não a repreendais."},
+  {"v": 17, "t": "Ela respigou no campo até a tarde e debulhou o que tinha respigado: havia cerca de um efá de cevada."},
+  {"v": 18, "t": "Tomou-o, voltou à cidade, e a sogra viu o que ela tinha respigado; e Rute entregou-lhe também o que lhe sobrara depois de se fartar."},
+  {"v": 19, "t": "A sogra perguntou-lhe: Onde respigaste hoje? Onde trabalhaste? Bendito seja quem te acolheu! Ela contou à sogra com quem tinha trabalhado e disse: O homem com quem trabalhei hoje chama-se Booz.", "np": 1},
+  {"v": 20, "t": "Noemi disse à nora: Bendito seja ele pelo Senhor, que não deixou de usar de bondade com os vivos e com os mortos! E Noemi acrescentou: Esse homem é nosso parente próximo; é um dos que têm sobre nós o direito de resgate."},
+  {"v": 21, "t": "Rute, a moabita, disse: Ele disse-me também: Fica junto dos meus servos até que tenham terminado toda a minha colheita."},
+  {"v": 22, "t": "Noemi disse a Rute, sua nora: É bom, minha filha, que saias com as servas dele, para que não te molestem em outro campo."},
+  {"v": 23, "t": "Assim, ela ficou junto das servas de Booz, respigando até o fim da colheita da cevada e da colheita do trigo; e morava com a sua sogra."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "Poderoso e rico, gibbor hayil: homem de valor. Rute será chamada, no capítulo 3, mulher de valor, com a mesma palavra: os dois correspondem-se.", "origem": "projeto antigo"},
+  {"id": "n02", "v": 2, "texto": "A Lei mandava deixar para o pobre, o estrangeiro, o órfão e a viúva as espigas que caíam durante a colheita. Rute é três destas coisas: pobre, estrangeira e viúva.", "origem": "projeto antigo"},
+  {"id": "n03", "v": 3, "texto": "Aconteceu, à letra deu-se a sorte: o narrador sorri. O que parece acaso é a mão de Deus.", "origem": "projeto antigo"},
+  {"id": "n04", "v": 4, "texto": "A saudação de Booz passou à liturgia da Igreja: o Senhor esteja convosco.", "origem": "projeto antigo"},
+  {"id": "n05", "v": 10, "texto": "Interessar-se e estrangeira são, em hebraico, palavras quase iguais, nakar e nokriyyah: um jogo de palavras que diz o milagre de ser reconhecida quando se é de fora.", "origem": "projeto antigo"},
+  {"id": "n06", "v": 11, "texto": "Deixar o pai, a mãe e a terra natal é o chamado de Abraão. Rute faz o caminho de Abraão, sem nenhuma promessa de Deus a sustentá-la.", "origem": "projeto antigo"},
+  {"id": "n07", "v": 12, "texto": "Debaixo das asas: a imagem dos salmos para a proteção de Deus. No capítulo seguinte, Rute pedirá a Booz que estenda sobre ela a orla do seu manto, e a palavra hebraica é a mesma, asa. Booz será a resposta à sua própria bênção.", "origem": "projeto antigo"},
+  {"id": "n08", "v": 14, "texto": "O vinagre era vinho azedo misturado com água, bebida refrescante dos trabalhadores.", "origem": "projeto antigo"},
+  {"id": "n09", "v": 17, "texto": "Um efá, uns vinte e dois litros: o equivalente a várias semanas de salário de um trabalhador.", "origem": "projeto antigo"},
+  {"id": "n10", "v": 20, "texto": "O resgatador, go'el, era o parente próximo que tinha o dever de resgatar a terra vendida por um membro da família, libertá-lo da escravidão ou vingar o seu sangue. A palavra será aplicada a Deus: eu sei que o meu resgatador vive, dirá Jó. Noemi começa a sair da amargura: bendito seja.", "origem": "projeto antigo"}
+ ],
+ "comentarios": {}
+}

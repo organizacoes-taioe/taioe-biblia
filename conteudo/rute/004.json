@@ -1,0 +1,51 @@
+{
+ "livro": "rute",
+ "cap": 4,
+ "estado": "em preparo",
+ "atualizado": "2026-12-10",
+ "trechos": [
+  {"id": "1", "titulo": "Booz resgata a herança de Elimelec", "de": 1},
+  {"id": "2", "titulo": "O nascimento de Obed", "de": 13},
+  {"id": "3", "titulo": "A genealogia de Davi", "de": 18}
+ ],
+ "texto": [
+  {"s": "Booz resgata a herança de Elimelec"},
+  {"v": 1, "t": "Booz subiu à porta da cidade e sentou-se ali. E eis que passava o parente de que Booz tinha falado. Booz disse-lhe: Chega aqui, fulano, senta-te aqui. Ele se aproximou e sentou-se."},
+  {"v": 2, "t": "Booz tomou dez homens dos anciãos da cidade e disse-lhes: Sentai-vos aqui. E eles se sentaram."},
+  {"v": 3, "t": "Então disse ao parente: Noemi, que voltou dos campos de Moab, vende a parte do campo que pertencia ao nosso irmão Elimelec."},
+  {"v": 4, "t": "Pensei em informar-te e dizer-te: Adquire-a diante dos que estão aqui sentados e diante dos anciãos do meu povo. Se queres resgatá-la, resgata-a; se não, dize-me, para que eu saiba; pois não há outro, além de ti, que tenha o direito de resgate, e eu venho depois de ti. Ele respondeu: Eu a resgatarei."},
+  {"v": 5, "t": "Booz disse: No dia em que adquirires o campo das mãos de Noemi, adquires também Rute, a moabita, mulher do falecido, para suscitar o nome do falecido sobre a sua herança."},
+  {"v": 6, "t": "O parente respondeu: Não posso resgatá-lo, para não prejudicar a minha própria herança. Exerce tu o meu direito de resgate, porque eu não posso resgatar."},
+  {"v": 7, "t": "Havia outrora em Israel este costume, em caso de resgate ou de troca, para confirmar qualquer negócio: um tirava a sandália e dava-a ao outro. Esta era a forma de atestação em Israel.", "np": 1},
+  {"v": 8, "t": "O parente disse a Booz: Adquire-o tu. E tirou a sandália."},
+  {"v": 9, "t": "Booz disse aos anciãos e a todo o povo: Sois hoje testemunhas de que adquiro das mãos de Noemi tudo o que pertencia a Elimelec, a Quelion e a Maalon;"},
+  {"v": 10, "t": "e de que tomo também por mulher Rute, a moabita, mulher de Maalon, para suscitar o nome do falecido sobre a sua herança, a fim de que o seu nome não se apague entre os seus irmãos e da porta da sua cidade. Vós sois hoje testemunhas."},
+  {"v": 11, "l": ["Todo o povo que estava à porta e os anciãos disseram: Somos testemunhas. O Senhor torne esta mulher que entra em tua casa como Raquel e Lia, as duas que edificaram a casa de Israel.", "Sê poderoso em Éfrata", "e torna o teu nome célebre em Belém!"], "np": 1},
+  {"v": 12, "t": "Seja a tua casa como a casa de Farés, que Tamar deu a Judá, pela descendência que o Senhor te der desta jovem."},
+  {"s": "O nascimento de Obed"},
+  {"v": 13, "t": "Booz tomou Rute, e ela se tornou sua mulher; uniu-se a ela, e o Senhor concedeu-lhe conceber, e ela deu à luz um filho.", "np": 1},
+  {"v": 14, "t": "As mulheres disseram a Noemi: Bendito seja o Senhor, que não te deixou hoje sem um resgatador! Que o seu nome seja célebre em Israel!"},
+  {"v": 15, "t": "Ele será para ti consolador da alma e amparo da tua velhice; pois nasceu da tua nora, que te ama e que vale mais para ti do que sete filhos."},
+  {"v": 16, "t": "Noemi tomou o menino, colocou-o no seu regaço e foi para ele como uma ama."},
+  {"v": 17, "t": "As vizinhas deram-lhe um nome, dizendo: Nasceu um filho a Noemi! E chamaram-no Obed. Ele foi o pai de Jessé, pai de Davi."},
+  {"s": "A genealogia de Davi"},
+  {"v": 18, "t": "Esta é a descendência de Farés: Farés gerou Esrom;", "np": 1},
+  {"v": 19, "t": "Esrom gerou Aram; Aram gerou Aminadab;"},
+  {"v": 20, "t": "Aminadab gerou Naasson; Naasson gerou Salmon;"},
+  {"v": 21, "t": "Salmon gerou Booz; Booz gerou Obed;"},
+  {"v": 22, "t": "Obed gerou Jessé; e Jessé gerou Davi."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "A porta da cidade era o lugar do tribunal e dos negócios. O parente fica sem nome: fulano, à letra fulano de tal. Quem se recusa a dar nome ao morto perde o seu.", "origem": "projeto antigo"},
+  {"id": "n02", "v": 5, "texto": "Booz junta duas obrigações que a Lei não unia expressamente: o resgate da terra e o casamento com a viúva. O filho que nascesse seria herdeiro do morto, e o campo comprado não ficaria para o resgatador.", "origem": "projeto antigo"},
+  {"id": "n03", "v": 7, "texto": "A sandália, que pisa a terra, simbolizava o direito de posse. O narrador explica o costume como coisa antiga: escreve muito depois dos fatos.", "origem": "projeto antigo"},
+  {"id": "n04", "v": 11, "texto": "Raquel e Lia são as mães das tribos de Israel. Éfrata é o antigo nome da região de Belém, que o profeta Miqueias ligará ao Messias: e tu, Belém de Éfrata.", "origem": "projeto antigo"},
+  {"id": "n05", "v": 12, "texto": "Tamar, também ela estrangeira e viúva sem filhos, obteve de Judá, com astúcia, a descendência devida ao marido morto. Farés, o filho dela, é o antepassado de Booz.", "origem": "projeto antigo"},
+  {"id": "n06", "v": 13, "texto": "É a única vez no livro que se diz que Deus age diretamente: concedeu-lhe conceber. A estéril de Moab — dez anos de casamento sem filhos — torna-se mãe.", "origem": "projeto antigo"},
+  {"id": "n07", "v": 15, "texto": "Sete filhos eram a plenitude da bênção para uma mãe em Israel. A nora estrangeira vale mais.", "origem": "projeto antigo"},
+  {"id": "n08", "v": 16, "texto": "Noemi, que se dizia vazia, tem agora o regaço cheio.", "origem": "projeto antigo"},
+  {"id": "n09", "v": 17, "texto": "Obed quer dizer servo. O livro termina com o nome de Davi: a estrangeira moabita é bisavó do grande rei. São Mateus a porá na genealogia de Jesus.", "origem": "projeto antigo"},
+  {"id": "n10", "v": 22, "texto": "São dez gerações de Farés a Davi, como as de Adão a Noé e de Noé a Abraão no Gênesis. A história de uma família pobre de Belém torna-se a pré-história do Messias.", "origem": "projeto antigo"}
+ ],
+ "comentarios": {}
+}
