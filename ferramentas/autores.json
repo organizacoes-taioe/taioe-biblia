@@ -197,5 +197,8 @@
  "Aldobrandino de Cavalcanti": {"sobre": "frade dominicano, bispo de Orvieto (m. 1279); não canonizado", "oriental": false},
  "Pedro Lombardo": {"sobre": "bispo de Paris (c. 1100–1160), autor das *Sentenças*", "oriental": false},
  "Autor antigo (pseudo-Crisóstomo)": {"sobre": "homilia grega (séc. IV–V?) transmitida entre as obras de São João Crisóstomo", "oriental": true},
- "Autor antigo (obra atribuída a São João Crisóstomo)": {"sobre": "homilia grega (séc. IV–V?) transmitida entre as obras de São João Crisóstomo", "oriental": true, "usar": "Autor antigo (pseudo-Crisóstomo)"}
+ "Autor antigo (obra atribuída a São João Crisóstomo)": {"sobre": "homilia grega (séc. IV–V?) transmitida entre as obras de São João Crisóstomo", "oriental": true, "usar": "Autor antigo (pseudo-Crisóstomo)"},
+ "Pseudo-Agostinho, Sobre os milagres da Sagrada Escritura": {"sobre": "", "oriental": false, "usar": "Agostinho Hibérnico (pseudo-Agostinho)"},
+ "Agostinho Hibérnico (pseudo-Agostinho)": {"sobre": "autor desconhecido, provavelmente um monge irlandês (séc. VII), cujo tratado sobre os milagres da Escritura foi transmitido sob o nome de Agostinho", "oriental": false},
+ "Quodvultdeus (atribuído)": {"sobre": "bispo de Cartago (m. c. 453), discípulo de Agostinho; a autoria da obra é discutida", "oriental": false}
 }
