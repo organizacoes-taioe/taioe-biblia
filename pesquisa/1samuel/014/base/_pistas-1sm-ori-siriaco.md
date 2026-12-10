@@ -1,0 +1,10 @@
+# Pistas (1sm-ori-siriaco)
+
+- Dionysius bar Salibi, «Literal Commentary on Genesis - ܣܦܪܐ ܕܒܪܝܬܐ ܣܘܥܪܢܐܝܬ» (https://syriaccorpus.org/228): trecho com citação de I Samuel (vv. 2, 45); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Exodus - ܦܘܼܫܩܐ ܣܘܥܪܢܝܐ ܕܣܦܪܐ ܕܬܪܝܢ ܕܡܿܟܢܼܫ» (https://syriaccorpus.org/229): trecho com citação de I Samuel (vv. 2); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Samuel - ܦܘܼܫܩܐ ܣܘܼܥܪܢܝܐ ܕܫܡܘܐܝܠ ܢܒܝܐ» (https://syriaccorpus.org/236): trecho com citação de I Samuel (vv. 33, 37); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on the Psalms - ܦܘܼܫܩܐ ܣܘܥܪܢܝܐ ܕܟܬܒܐ ܕܡܙܡܘܪ̈ܐ» (https://syriaccorpus.org/238): trecho com citação de I Samuel (vv. 24); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal and Spiritual Commentary on Jeremiah - ܦܘܼܫܩܐ ܕܬܠܬܐ ܕܟܬܒܐ ܕܐܪܡܝܐ ܢܒܝܐ ܣܘ» (https://syriaccorpus.org/243): trecho com citação de I Samuel (vv. 24, 28, 39); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Ezekiel - ܦܘܼܫܩܐ ܣܘܼܥܪܢܝܐ ܕܚܙܩܝܐܝܠ ܢܒܝܐ» (https://syriaccorpus.org/244): trecho com citação de I Samuel (vv. 45); fora da comunhão com Roma: só pista (não vai ao site)
+- Gregorius bar Hebraeus, «Ecclesiastical History - ܟܬܒܐ ܕܐܩܠܣܝܣܛܝܩܝ» (https://syriaccorpus.org/373): trecho com citação de I Samuel (vv. 2); fora da comunhão com Roma: só pista (não vai ao site)
+- Philoxenos of Mabbug, «Discourse 4: On Faith and Simplicity - ܡܐܡܪܐ ܕܐܪܒܥܐ ܕܥܠ ܦܫܝܛܘܬܐ» (https://syriaccorpus.org/377): trecho com citação de I Samuel (vv. 13); fora da comunhão com Roma: só pista (não vai ao site)
