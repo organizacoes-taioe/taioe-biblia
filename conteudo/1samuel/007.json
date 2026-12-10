@@ -1,0 +1,38 @@
+{
+ "livro": "1samuel",
+ "cap": 7,
+ "estado": "em preparo",
+ "atualizado": "2026-12-10",
+ "trechos": [
+  {"id": "1", "titulo": "Israel volta ao Senhor em Masfa", "de": 1},
+  {"id": "2", "titulo": "A vitória de Masfa e a Pedra do Socorro", "de": 7}
+ ],
+ "texto": [
+  {"s": "Israel volta ao Senhor em Masfa"},
+  {"v": 1, "t": "Os homens de Cariat-Iarim vieram e levaram a arca do Senhor; introduziram-na na casa de Abinadab, na colina, e consagraram Eleazar, seu filho, para guardar a arca do Senhor."},
+  {"v": 2, "t": "Desde o dia em que a arca ficou em Cariat-Iarim, passou muito tempo — vinte anos —, e toda a casa de Israel suspirava pelo Senhor.", "np": 1},
+  {"v": 3, "t": "Samuel disse a toda a casa de Israel: Se é de todo o coração que voltais ao Senhor, tirai do meio de vós os deuses estrangeiros e as Astartes, dirigi o vosso coração para o Senhor e servi somente a ele; e ele vos livrará da mão dos filisteus."},
+  {"v": 4, "t": "Os filhos de Israel tiraram do meio deles os baais e as Astartes e serviram somente ao Senhor."},
+  {"v": 5, "t": "Samuel disse: Reuni todo o Israel em Masfa, e eu orarei ao Senhor por vós.", "np": 1},
+  {"v": 6, "t": "Reuniram-se em Masfa, tiraram água e derramaram-na diante do Senhor; jejuaram naquele dia e disseram ali: Pecamos contra o Senhor. E Samuel julgou os filhos de Israel em Masfa."},
+  {"s": "A vitória de Masfa e a Pedra do Socorro"},
+  {"v": 7, "t": "Quando os filisteus souberam que os filhos de Israel se tinham reunido em Masfa, os príncipes dos filisteus subiram contra Israel. Os filhos de Israel souberam disso e tiveram medo dos filisteus,"},
+  {"v": 8, "t": "e disseram a Samuel: Não deixes de clamar por nós ao Senhor nosso Deus, para que nos salve da mão dos filisteus."},
+  {"v": 9, "t": "Samuel tomou um cordeiro de leite e ofereceu-o inteiro em holocausto ao Senhor; e Samuel clamou ao Senhor por Israel, e o Senhor o atendeu."},
+  {"v": 10, "t": "Enquanto Samuel oferecia o holocausto, os filisteus avançaram para combater contra Israel; mas o Senhor trovejou naquele dia com grande estrondo sobre os filisteus, lançou-os em pânico, e foram derrotados diante de Israel."},
+  {"v": 11, "t": "Os homens de Israel saíram de Masfa, perseguiram os filisteus e derrotaram-nos até abaixo de Bet-Car."},
+  {"v": 12, "t": "Samuel tomou uma pedra e colocou-a entre Masfa e Sen, e deu àquele lugar o nome de Ebenézer, isto é, Pedra do Socorro, dizendo: Até aqui o Senhor nos socorreu.", "np": 1},
+  {"v": 13, "t": "Os filisteus foram humilhados e não voltaram mais a entrar no território de Israel; e a mão do Senhor pesou sobre os filisteus durante todos os dias de Samuel."},
+  {"v": 14, "t": "As cidades que os filisteus tinham tomado de Israel voltaram a Israel, desde Acaron até Gat; e Israel libertou o seu território da mão dos filisteus. E havia paz entre Israel e os amorreus."},
+  {"v": 15, "t": "Samuel julgou Israel durante todos os dias da sua vida.", "np": 1},
+  {"v": 16, "t": "Todos os anos, fazia um percurso por Betel, Guilgal e Masfa, e julgava Israel em todos esses lugares."},
+  {"v": 17, "t": "Depois voltava a Ramá, porque ali estava a sua casa; e ali julgava Israel. E construiu ali um altar ao Senhor."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "A arca ficará em Cariat-Iarim até que Davi a leve para Jerusalém. Silo, segundo Jeremias, foi destruída: por isso a arca não volta para lá.", "origem": "projeto antigo"},
+  {"id": "n02", "v": 6, "texto": "Derramar água diante do Senhor: rito de penitência de que não há outro exemplo na Bíblia. Talvez significasse o coração derramado como água, na expressão das Lamentações.", "origem": "projeto antigo"},
+  {"id": "n03", "v": 10, "texto": "Samuel vence como Moisés, pela oração: o povo não combate, e o céu troveja.", "origem": "projeto antigo"},
+  {"id": "n04", "v": 12, "texto": "O nome de Ebenézer, que no capítulo 4 marcava a derrota, marca agora a vitória. A frase de Samuel, até aqui o Senhor nos socorreu, tornou-se oração de agradecimento na tradição cristã.", "origem": "projeto antigo"}
+ ],
+ "comentarios": {}
+}

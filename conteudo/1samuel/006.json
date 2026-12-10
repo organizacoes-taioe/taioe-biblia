@@ -1,0 +1,43 @@
+{
+ "livro": "1samuel",
+ "cap": 6,
+ "estado": "em preparo",
+ "atualizado": "2026-12-10",
+ "trechos": [
+  {"id": "1", "titulo": "A arca devolvida pelos filisteus", "de": 1},
+  {"id": "2", "titulo": "A arca em Bet-Sames", "de": 13}
+ ],
+ "texto": [
+  {"s": "A arca devolvida pelos filisteus"},
+  {"v": 1, "t": "A arca do Senhor ficou sete meses na terra dos filisteus."},
+  {"v": 2, "t": "Os filisteus chamaram os sacerdotes e os adivinhos e disseram: Que faremos com a arca do Senhor? Dizei-nos como a devolveremos ao seu lugar. Eles responderam:"},
+  {"v": 3, "t": "Se devolverdes a arca do Deus de Israel, não a mandeis vazia, mas pagai-lhe uma oferta de reparação; então sereis curados e sabereis por que a sua mão não se afastava de vós."},
+  {"v": 4, "t": "Eles perguntaram: Que oferta de reparação lhe devemos pagar? Responderam:"},
+  {"v": 5, "t": "Segundo o número dos príncipes dos filisteus, cinco tumores de ouro e cinco ratos de ouro, porque a mesma praga atingiu todos vós e os vossos príncipes. Fareis imagens dos vossos tumores e imagens dos ratos que devastam a terra, e dareis glória ao Deus de Israel; talvez ele alivie a sua mão de sobre vós, de sobre os vossos deuses e de sobre a vossa terra."},
+  {"v": 6, "t": "Por que endureceríeis o vosso coração, como os egípcios e o faraó endureceram o seu? Não foi depois de castigados por ele que os egípcios deixaram partir os israelitas, e eles se foram?"},
+  {"v": 7, "t": "Agora, pois, preparai um carro novo e tomai duas vacas que estejam amamentando, e que nunca tenham levado jugo; atrelai as vacas ao carro e prendei em casa os seus bezerros.", "np": 1},
+  {"v": 8, "t": "Tomai a arca do Senhor e ponde-a no carro; e os objetos de ouro que lhe pagais como oferta de reparação, ponde-os numa caixa ao lado dela; e deixai-a ir."},
+  {"v": 9, "t": "E observai: se ela subir pelo caminho do seu território, em direção a Bet-Sames, foi ele quem nos fez este grande mal; se não, saberemos que não foi a sua mão que nos feriu, mas foi um acaso que nos aconteceu."},
+  {"v": 10, "t": "Assim fizeram: tomaram duas vacas que amamentavam, atrelaram-nas ao carro e prenderam os bezerros em casa."},
+  {"v": 11, "t": "Puseram no carro a arca do Senhor e a caixa com os ratos de ouro e as imagens dos tumores."},
+  {"v": 12, "t": "As vacas foram direto pelo caminho de Bet-Sames; seguiam por uma única estrada, mugindo enquanto andavam, sem se desviarem nem para a direita nem para a esquerda. Os príncipes dos filisteus foram atrás delas até a fronteira de Bet-Sames."},
+  {"s": "A arca em Bet-Sames"},
+  {"v": 13, "t": "Os habitantes de Bet-Sames ceifavam o trigo no vale; levantaram os olhos, viram a arca e alegraram-se ao vê-la."},
+  {"v": 14, "t": "O carro chegou ao campo de Josué, o betsamita, e parou ali. Havia ali uma grande pedra; racharam a madeira do carro e ofereceram as vacas em holocausto ao Senhor."},
+  {"v": 15, "t": "Os levitas desceram a arca do Senhor e a caixa que estava junto dela, com os objetos de ouro, e puseram-nas sobre a grande pedra. Naquele dia, os homens de Bet-Sames ofereceram holocaustos e sacrifícios ao Senhor."},
+  {"v": 16, "t": "Os cinco príncipes dos filisteus viram isso e voltaram a Acaron naquele mesmo dia."},
+  {"v": 17, "t": "Estes são os tumores de ouro que os filisteus pagaram ao Senhor como oferta de reparação: um por Azoto, um por Gaza, um por Ascalon, um por Gat e um por Acaron;", "np": 1},
+  {"v": 18, "t": "e os ratos de ouro eram tantos quantas as cidades dos filisteus pertencentes aos cinco príncipes, desde as cidades fortificadas até as aldeias sem muralha. E a grande pedra, sobre a qual puseram a arca do Senhor, está ainda hoje como testemunha no campo de Josué, o betsamita."},
+  {"v": 19, "t": "Mas os filhos de Jeconias não se alegraram com os homens de Bet-Sames, quando viram a arca do Senhor; e o Senhor feriu setenta homens do povo. O povo ficou de luto, porque o Senhor ferira o povo com uma grande mortandade.", "np": 1},
+  {"v": 20, "t": "E os homens de Bet-Sames disseram: Quem pode subsistir diante do Senhor, este Deus santo? E para quem subirá ele, saindo de nós?"},
+  {"v": 21, "t": "Enviaram mensageiros aos habitantes de Cariat-Iarim, dizendo: Os filisteus devolveram a arca do Senhor; descei e levai-a para junto de vós."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 5, "texto": "As imagens de ouro dos males eram oferendas conhecidas na antiguidade: devolvia-se à divindade a imagem da doença de que se pedia a cura.", "origem": "projeto antigo"},
+  {"id": "n02", "v": 6, "texto": "Os filisteus conhecem a história do Êxodo: a fama do Deus de Israel corre entre os pagãos.", "origem": "projeto antigo"},
+  {"id": "n03", "v": 9, "texto": "Vacas que amamentam, com os bezerros presos em casa, voltariam naturalmente para eles. Se forem na direção oposta, contra o instinto, é Deus quem as leva.", "origem": "projeto antigo"},
+  {"id": "n04", "v": 12, "texto": "Mugindo: chamam os bezerros, e seguem no sentido contrário. É a imagem do sinal pedido.", "origem": "projeto antigo"},
+  {"id": "n05", "v": 19, "texto": "Nota do tradutor: o hebraico diz que o Senhor feriu os homens de Bet-Sames por terem olhado para a arca do Senhor, e feriu do povo setenta homens, cinquenta mil homens — número duplo, que parece somar duas tradições. A Nova Vulgata segue aqui a versão grega, na qual a culpa é de um clã, os filhos de Jeconias, que ficaram indiferentes à volta da arca; e conserva só os setenta. Em um caso ou em outro, a lição é a mesma: a santidade de Deus não é coisa com que se brinque.", "origem": "projeto antigo"}
+ ],
+ "comentarios": {}
+}
