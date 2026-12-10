@@ -36,16 +36,11 @@
   {"v": 22, "t": "Obed gerou Jessé; e Jessé gerou Davi."}
  ],
  "notas": [
-  {"id": "n01", "v": 1, "texto": "A porta da cidade era o lugar do tribunal e dos negócios. O parente fica sem nome: fulano, à letra fulano de tal. Quem se recusa a dar nome ao morto perde o seu.", "origem": "projeto antigo"},
-  {"id": "n02", "v": 5, "texto": "Booz junta duas obrigações que a Lei não unia expressamente: o resgate da terra e o casamento com a viúva. O filho que nascesse seria herdeiro do morto, e o campo comprado não ficaria para o resgatador.", "origem": "projeto antigo"},
-  {"id": "n03", "v": 7, "texto": "A sandália, que pisa a terra, simbolizava o direito de posse. O narrador explica o costume como coisa antiga: escreve muito depois dos fatos.", "origem": "projeto antigo"},
-  {"id": "n04", "v": 11, "texto": "Raquel e Lia são as mães das tribos de Israel. Éfrata é o antigo nome da região de Belém, que o profeta Miqueias ligará ao Messias: e tu, Belém de Éfrata.", "origem": "projeto antigo"},
-  {"id": "n05", "v": 12, "texto": "Tamar, também ela estrangeira e viúva sem filhos, obteve de Judá, com astúcia, a descendência devida ao marido morto. Farés, o filho dela, é o antepassado de Booz.", "origem": "projeto antigo"},
-  {"id": "n06", "v": 13, "texto": "É a única vez no livro que se diz que Deus age diretamente: concedeu-lhe conceber. A estéril de Moab — dez anos de casamento sem filhos — torna-se mãe.", "origem": "projeto antigo"},
-  {"id": "n07", "v": 15, "texto": "Sete filhos eram a plenitude da bênção para uma mãe em Israel. A nora estrangeira vale mais.", "origem": "projeto antigo"},
-  {"id": "n08", "v": 16, "texto": "Noemi, que se dizia vazia, tem agora o regaço cheio.", "origem": "projeto antigo"},
-  {"id": "n09", "v": 17, "texto": "Obed quer dizer servo. O livro termina com o nome de Davi: a estrangeira moabita é bisavó do grande rei. São Mateus a porá na genealogia de Jesus.", "origem": "projeto antigo"},
-  {"id": "n10", "v": 22, "texto": "São dez gerações de Farés a Davi, como as de Adão a Noé e de Noé a Abraão no Gênesis. A história de uma família pobre de Belém torna-se a pré-história do Messias.", "origem": "projeto antigo"}
+  {"id": "n01", "v": 1, "apos": "porta da cidade", "texto": "A porta da cidade era o lugar onde se julgavam as causas e se faziam os negócios.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 6, "texto": "O filho que nascesse de Rute seria tido como filho do falecido e herdaria o campo: o parente pagaria a terra e não ficaria com ela.", "origem": "projeto antigo, revista"},
+  {"id": "n03", "v": 7, "texto": "Tirar a sandália e dá-la ao outro era o sinal de que se cedia a ele o direito sobre a terra.", "origem": "projeto antigo, revista"},
+  {"id": "n04", "v": 11, "apos": "Éfrata", "texto": "Raquel e Lia são as mães das tribos de Israel. Éfrata é o antigo nome da região de Belém.", "origem": "projeto antigo, revista"},
+  {"id": "n05", "v": 12, "apos": "a Judá", "texto": "Tamar, viúva sem filhos, obteve de Judá a descendência devida ao marido morto; Farés, o filho dela, é antepassado de Booz.", "origem": "projeto antigo, revista"}
  ],
  "comentarios": {}
 }

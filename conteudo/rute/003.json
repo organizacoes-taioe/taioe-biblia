@@ -14,11 +14,11 @@
   {"v": 4, "t": "Quando ele se deitar, repara no lugar onde se deita; vai, descobre-lhe os pés e deita-te ali; ele te dirá o que deves fazer."},
   {"v": 5, "t": "Rute respondeu-lhe: Farei tudo o que me disseres."},
   {"v": 6, "t": "Desceu à eira e fez tudo o que a sogra lhe ordenara.", "np": 1},
-  {"v": 7, "t": "Booz comeu e bebeu, e o seu coração ficou alegre; foi deitar-se junto ao monte de cevada. Ela veio devagar, descobriu-lhe os pés e deitou-se."},
+  {"v": 7, "t": "Booz comeu e bebeu, e o seu coração ficou alegre; foi deitar-se junto ao monte de cevada. Ela veio em silêncio, descobriu-lhe os pés e deitou-se."},
   {"v": 8, "t": "À meia-noite, o homem estremeceu, voltou-se, e eis que uma mulher estava deitada a seus pés."},
   {"v": 9, "t": "Ele perguntou: Quem és tu? Ela respondeu: Sou Rute, a tua serva. Estende a orla do teu manto sobre a tua serva, porque tens o direito de resgate."},
   {"v": 10, "t": "Ele disse: Bendita sejas do Senhor, minha filha! Esta tua última bondade é ainda maior do que a primeira, porque não foste atrás de jovens, pobres ou ricos."},
-  {"v": 11, "t": "Agora, minha filha, não temas; farei por ti tudo o que disseres, pois toda a gente do meu povo sabe que és uma mulher de valor."},
+  {"v": 11, "t": "Agora, minha filha, não temas; farei por ti tudo o que disseres, pois toda a cidade sabe que és uma mulher de valor."},
   {"v": 12, "t": "É verdade que sou teu parente com direito de resgate; mas há outro parente mais próximo do que eu."},
   {"v": 13, "t": "Passa aqui a noite; e amanhã, se ele quiser resgatar-te pelo direito de parentesco, que te resgate; mas, se não quiser, eu te resgatarei, pela vida do Senhor! Dorme até amanhã."},
   {"v": 14, "t": "Ela dormiu a seus pés até de manhã, e levantou-se antes que uma pessoa pudesse reconhecer outra; e ele disse: Que ninguém saiba que uma mulher veio à eira.", "np": 1},
@@ -28,12 +28,9 @@
   {"v": 18, "t": "Noemi disse: Fica tranquila, minha filha, até saberes como terminará o caso; pois esse homem não descansará enquanto não resolver a questão hoje mesmo."}
  ],
  "notas": [
-  {"id": "n01", "v": 2, "texto": "Joeirava-se ao entardecer, quando se levanta a brisa, lançando ao ar o grão debulhado para que o vento leve a palha.", "origem": "projeto antigo"},
-  {"id": "n02", "v": 4, "texto": "Nota do tradutor: a cena é ousada e deliberadamente ambígua — pés é às vezes eufemismo na Bíblia —, mas o narrador conduz tudo para a honra: Rute pede casamento, e Booz responde com a lei e com a bênção de Deus. O livro não conta uma sedução; conta um pedido feito às claras, de noite.", "origem": "projeto antigo"},
-  {"id": "n03", "v": 9, "texto": "Estender a orla do manto sobre uma mulher era um gesto de casamento, que Ezequiel usará para Deus e Jerusalém. Orla, à letra asa: Rute pede a Booz que seja ele as asas de Deus sobre ela.", "origem": "projeto antigo"},
-  {"id": "n04", "v": 10, "texto": "A primeira bondade de Rute foi para com Noemi; a última é pedir em casamento o resgatador, para dar descendência à família do marido morto, em vez de procurar um jovem.", "origem": "projeto antigo"},
-  {"id": "n05", "v": 11, "texto": "Mulher de valor, eshet hayil: a expressão do poema final dos Provérbios, que na Bíblia hebraica vem logo antes do livro de Rute.", "origem": "projeto antigo"},
-  {"id": "n06", "v": 17, "texto": "Vazia foi a palavra de Noemi ao voltar a Belém. Booz não quer que ela fique vazia: o presente é uma mensagem para ela.", "origem": "projeto antigo"}
+  {"id": "n01", "v": 2, "apos": "eira", "texto": "Joeirava-se ao entardecer, quando se levanta a brisa: lançava-se ao ar o grão debulhado, para que o vento levasse a palha.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 9, "texto": "Estender a orla do manto sobre uma mulher era um gesto de casamento: tomá-la sob a própria proteção.", "origem": "projeto antigo, revista"},
+  {"id": "n03", "v": 10, "apos": "do que a primeira", "texto": "A primeira bondade de Rute foi para com Noemi; a última é procurar casamento com um parente do marido, para dar descendência ao morto, em vez de procurar um jovem.", "origem": "projeto antigo, revista"}
  ],
  "comentarios": {}
 }
