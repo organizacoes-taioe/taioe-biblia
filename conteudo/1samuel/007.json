@@ -21,7 +21,7 @@
   {"v": 9, "t": "Samuel tomou um cordeiro de leite e ofereceu-o inteiro em holocausto ao Senhor; e Samuel clamou ao Senhor por Israel, e o Senhor o atendeu."},
   {"v": 10, "t": "Enquanto Samuel oferecia o holocausto, os filisteus avançaram para combater contra Israel; mas o Senhor trovejou naquele dia com grande estrondo sobre os filisteus, lançou-os em pânico, e foram derrotados diante de Israel."},
   {"v": 11, "t": "Os homens de Israel saíram de Masfa, perseguiram os filisteus e derrotaram-nos até abaixo de Bet-Car."},
-  {"v": 12, "t": "Samuel tomou uma pedra e colocou-a entre Masfa e Sen, e deu àquele lugar o nome de Ebenézer, isto é, Pedra do Socorro, dizendo: Até aqui o Senhor nos socorreu.", "np": 1},
+  {"v": 12, "t": "Samuel tomou uma pedra e colocou-a entre Masfa e Sen, e deu-lhe o nome de Eben-Ezer, dizendo: Até aqui o Senhor nos socorreu.", "np": 1},
   {"v": 13, "t": "Os filisteus foram humilhados e não voltaram mais a entrar no território de Israel; e a mão do Senhor pesou sobre os filisteus durante todos os dias de Samuel."},
   {"v": 14, "t": "As cidades que os filisteus tinham tomado de Israel voltaram a Israel, desde Acaron até Gat; e Israel libertou o seu território da mão dos filisteus. E havia paz entre Israel e os amorreus."},
   {"v": 15, "t": "Samuel julgou Israel durante todos os dias da sua vida.", "np": 1},
@@ -29,10 +29,9 @@
   {"v": 17, "t": "Depois voltava a Ramá, porque ali estava a sua casa; e ali julgava Israel. E construiu ali um altar ao Senhor."}
  ],
  "notas": [
-  {"id": "n01", "v": 1, "texto": "A arca ficará em Cariat-Iarim até que Davi a leve para Jerusalém. Silo, segundo Jeremias, foi destruída: por isso a arca não volta para lá.", "origem": "projeto antigo"},
-  {"id": "n02", "v": 6, "texto": "Derramar água diante do Senhor: rito de penitência de que não há outro exemplo na Bíblia. Talvez significasse o coração derramado como água, na expressão das Lamentações.", "origem": "projeto antigo"},
-  {"id": "n03", "v": 10, "texto": "Samuel vence como Moisés, pela oração: o povo não combate, e o céu troveja.", "origem": "projeto antigo"},
-  {"id": "n04", "v": 12, "texto": "O nome de Ebenézer, que no capítulo 4 marcava a derrota, marca agora a vitória. A frase de Samuel, até aqui o Senhor nos socorreu, tornou-se oração de agradecimento na tradição cristã.", "origem": "projeto antigo"}
+  {"id": "n01", "v": 1, "texto": "A arca ficará em Cariat-Iarim até que Davi a leve para Jerusalém.", "origem": "projeto antigo, enxugada"},
+  {"id": "n02", "v": 6, "texto": "Derramar água diante do Senhor era um rito de penitência, de que não há outro exemplo na Bíblia.", "origem": "projeto antigo, enxugada"},
+  {"id": "n03", "v": 12, "texto": "Eben-Ezer quer dizer «Pedra do Socorro». O nome, que no capítulo 4 marcava o lugar da derrota, marca agora a vitória.", "origem": "projeto antigo, refeita"}
  ],
  "comentarios": {}
 }

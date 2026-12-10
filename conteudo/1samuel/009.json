@@ -24,7 +24,7 @@
   {"v": 13, "t": "Logo que entrardes na cidade, o encontrareis, antes que ele suba ao lugar alto para comer; o povo não comerá antes que ele chegue, porque é ele quem abençoa o sacrifício, e depois comem os convidados. Subi, pois, agora, e logo o encontrareis."},
   {"v": 14, "t": "Subiram à cidade. Quando entravam na cidade, Samuel vinha saindo ao encontro deles, para subir ao lugar alto."},
   {"s": "Samuel acolhe Saul"},
-  {"v": 15, "t": "Ora, um dia antes da chegada de Saul, o Senhor tinha feito a Samuel esta revelação:"},
+  {"v": 15, "t": "Ora, um dia antes da chegada de Saul, o Senhor tinha falado ao ouvido de Samuel, dizendo:"},
   {"v": 16, "t": "Amanhã, a esta mesma hora, enviarei a ti um homem da terra de Benjamim; tu o ungirás como chefe do meu povo Israel, e ele salvará o meu povo da mão dos filisteus, porque olhei para o meu povo, pois o seu clamor chegou até mim."},
   {"v": 17, "t": "Quando Samuel viu Saul, o Senhor lhe disse: Eis o homem de quem te falei; é ele quem governará o meu povo."},
   {"v": 18, "t": "Saul aproximou-se de Samuel no meio da porta e disse: Indica-me, por favor, onde é a casa do vidente."},
@@ -33,22 +33,17 @@
   {"v": 21, "t": "Saul respondeu: Não sou eu um benjaminita, da menor das tribos de Israel? E a minha família não é a menor de todas as famílias da tribo de Benjamim? Por que, pois, me falas deste modo?"},
   {"v": 22, "t": "Samuel tomou Saul e o seu servo, levou-os à sala e deu-lhes lugar à cabeceira dos convidados, que eram cerca de trinta homens.", "np": 1},
   {"v": 23, "t": "Samuel disse ao cozinheiro: Traze a porção que te dei, aquela que te mandei guardar à parte."},
-  {"v": 24, "t": "O cozinheiro tirou a coxa e a cauda e colocou-as diante de Saul. Samuel disse: Aqui está o que foi reservado; serve-te e come, porque foi guardado de propósito para ti, quando convidei o povo. E Saul comeu com Samuel naquele dia."},
-  {"v": 25, "t": "Desceram do lugar alto para a cidade. Prepararam uma cama para Saul no terraço, e ele dormiu.", "np": 1},
-  {"v": 26, "t": "Levantaram-se cedo; ao romper do dia, Samuel chamou Saul no terraço, dizendo: Levanta-te, e eu te deixarei partir. Saul levantou-se, e saíram os dois, ele e Samuel."},
+  {"v": 24, "t": "O cozinheiro tirou a coxa e o que estava sobre ela e colocou-os diante de Saul. Samuel disse: Aqui está o que foi reservado; serve-te e come, porque foi guardado para ti para esta ocasião, quando convidei o povo. E Saul comeu com Samuel naquele dia."},
+  {"v": 25, "t": "Desceram do lugar alto para a cidade. E Samuel conversou com Saul no terraço.", "np": 1},
+  {"v": 26, "t": "Levantaram-se cedo; ao romper do dia, Samuel chamou Saul ao terraço, dizendo: Levanta-te, e eu te deixarei partir. Saul levantou-se, e saíram os dois, ele e Samuel."},
   {"v": 27, "t": "Quando desciam para a saída da cidade, Samuel disse a Saul: Dize ao servo que passe adiante de nós — e ele passou adiante —; tu, porém, para um momento, para que eu te faça ouvir a palavra do Senhor."}
  ],
  "notas": [
-  {"id": "n01", "v": 2, "texto": "Saul quer dizer pedido: o nome lembra o pedido do povo. É o rei que o povo queria, alto e belo como os reis das nações.", "origem": "projeto antigo"},
-  {"id": "n02", "v": 7, "texto": "Não se consultava um vidente de mãos vazias: o presente era o costume.", "origem": "projeto antigo"},
-  {"id": "n03", "v": 9, "texto": "Observação do narrador, que explica aos leitores do seu tempo uma palavra antiga, que vai aparecer logo adiante.", "origem": "projeto antigo"},
-  {"id": "n04", "v": 12, "texto": "O lugar alto era o santuário ao ar livre, no alto de uma colina. Antes do templo de Jerusalém, o culto nesses lugares era legítimo.", "origem": "projeto antigo"},
-  {"id": "n05", "v": 15, "texto": "À letra, o Senhor tinha descoberto o ouvido de Samuel: tinha-lhe falado em segredo.", "origem": "projeto antigo"},
-  {"id": "n06", "v": 16, "texto": "Chefe, em hebraico nagid: o designado, o príncipe escolhido por Deus. O texto ainda evita a palavra rei.", "origem": "projeto antigo"},
-  {"id": "n07", "v": 20, "texto": "Samuel responde à preocupação de Saul antes de ser perguntado, e já alude à realeza.", "origem": "projeto antigo"},
-  {"id": "n08", "v": 21, "texto": "Benjamim quase desaparecera na guerra contada no fim dos Juízes. A humildade de Saul lembra a de Gedeão.", "origem": "projeto antigo"},
-  {"id": "n09", "v": 24, "texto": "A coxa era a porção de honra. A cauda: a Nova Vulgata segue uma correção provável do hebraico, que diz e o que estava sobre ela; a cauda gorda dos carneiros era parte escolhida.", "origem": "projeto antigo"},
-  {"id": "n10", "v": 25, "texto": "Assim a versão grega, que a Nova Vulgata segue; o hebraico diz que Samuel conversou com Saul no terraço. Os terraços planos das casas serviam de dormitório nas noites quentes.", "origem": "projeto antigo"}
+  {"id": "n01", "v": 7, "texto": "Não se consultava um vidente de mãos vazias: o presente era o costume.", "origem": "projeto antigo"},
+  {"id": "n02", "v": 12, "texto": "O lugar alto era o santuário ao ar livre, no alto de uma colina. Antes do templo de Jerusalém, o culto nesses lugares era legítimo.", "origem": "projeto antigo"},
+  {"id": "n03", "v": 21, "texto": "Benjamim quase desaparecera na guerra contada no fim do livro dos Juízes.", "origem": "projeto antigo, enxugada"},
+  {"id": "n04", "v": 24, "texto": "A coxa era a porção de honra.", "origem": "projeto antigo, enxugada"},
+  {"id": "n05", "v": 25, "texto": "Os telhados das casas eram planos, em terraço, e serviam para conversar e, nas noites quentes, para dormir.", "origem": "projeto antigo, refeita"}
  ],
  "comentarios": {}
 }

@@ -27,17 +27,28 @@
   {"v": 15, "t": "Os levitas desceram a arca do Senhor e a caixa que estava junto dela, com os objetos de ouro, e puseram-nas sobre a grande pedra. Naquele dia, os homens de Bet-Sames ofereceram holocaustos e sacrifícios ao Senhor."},
   {"v": 16, "t": "Os cinco príncipes dos filisteus viram isso e voltaram a Acaron naquele mesmo dia."},
   {"v": 17, "t": "Estes são os tumores de ouro que os filisteus pagaram ao Senhor como oferta de reparação: um por Azoto, um por Gaza, um por Ascalon, um por Gat e um por Acaron;", "np": 1},
-  {"v": 18, "t": "e os ratos de ouro eram tantos quantas as cidades dos filisteus pertencentes aos cinco príncipes, desde as cidades fortificadas até as aldeias sem muralha. E a grande pedra, sobre a qual puseram a arca do Senhor, está ainda hoje como testemunha no campo de Josué, o betsamita."},
-  {"v": 19, "t": "Mas os filhos de Jeconias não se alegraram com os homens de Bet-Sames, quando viram a arca do Senhor; e o Senhor feriu setenta homens do povo. O povo ficou de luto, porque o Senhor ferira o povo com uma grande mortandade.", "np": 1},
+  {"v": 18, "t": "e os ratos de ouro eram tantos quantas as cidades dos filisteus pertencentes aos cinco príncipes, desde as cidades fortificadas até as aldeias sem muralha, e até a grande pedra sobre a qual puseram a arca do Senhor, que está até hoje no campo de Josué, o betsamita."},
+  {"v": 19, "t": "O Senhor feriu os homens de Bet-Sames, porque tinham olhado para a arca do Senhor; feriu do povo setenta homens, cinquenta mil homens. O povo ficou de luto, porque o Senhor ferira o povo com uma grande mortandade.", "np": 1},
   {"v": 20, "t": "E os homens de Bet-Sames disseram: Quem pode subsistir diante do Senhor, este Deus santo? E para quem subirá ele, saindo de nós?"},
   {"v": 21, "t": "Enviaram mensageiros aos habitantes de Cariat-Iarim, dizendo: Os filisteus devolveram a arca do Senhor; descei e levai-a para junto de vós."}
  ],
  "notas": [
   {"id": "n01", "v": 5, "texto": "As imagens de ouro dos males eram oferendas conhecidas na antiguidade: devolvia-se à divindade a imagem da doença de que se pedia a cura.", "origem": "projeto antigo"},
-  {"id": "n02", "v": 6, "texto": "Os filisteus conhecem a história do Êxodo: a fama do Deus de Israel corre entre os pagãos.", "origem": "projeto antigo"},
-  {"id": "n03", "v": 9, "texto": "Vacas que amamentam, com os bezerros presos em casa, voltariam naturalmente para eles. Se forem na direção oposta, contra o instinto, é Deus quem as leva.", "origem": "projeto antigo"},
-  {"id": "n04", "v": 12, "texto": "Mugindo: chamam os bezerros, e seguem no sentido contrário. É a imagem do sinal pedido.", "origem": "projeto antigo"},
-  {"id": "n05", "v": 19, "texto": "Nota do tradutor: o hebraico diz que o Senhor feriu os homens de Bet-Sames por terem olhado para a arca do Senhor, e feriu do povo setenta homens, cinquenta mil homens — número duplo, que parece somar duas tradições. A Nova Vulgata segue aqui a versão grega, na qual a culpa é de um clã, os filhos de Jeconias, que ficaram indiferentes à volta da arca; e conserva só os setenta. Em um caso ou em outro, a lição é a mesma: a santidade de Deus não é coisa com que se brinque.", "origem": "projeto antigo"}
+  {"id": "n02", "v": 9, "texto": "Vacas que amamentam, com os bezerros presos em casa, voltariam naturalmente para eles. Se fossem na direção oposta, contra o instinto, era Deus quem as levava.", "origem": "projeto antigo, enxugada (a do v. 12 entrou aqui)"}
  ],
- "comentarios": {}
+ "comentarios": {},
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "setenta-cinquenta-mil",
+    "ref": "1Sm 6,19",
+    "titulo": "«Setenta homens, cinquenta mil homens» ou só «setenta homens»?",
+    "contexto": "O hebraico diz, um número atrás do outro, «feriu do povo setenta homens, cinquenta mil homens». O «cinquenta mil» falta em alguns manuscritos hebraicos e na paráfrase de Flávio Josefo, e muitos o têm por um acréscimo antigo. A Bíblia grega, a Vulgata e a Nova Vulgata trazem os dois números (a grega e a Nova Vulgata põem a culpa nos «filhos de Jeconias»; o nosso texto segue o hebraico: «porque olharam para a arca do Senhor»).",
+    "opcoes": [
+     {"id": "a", "texto": "«feriu do povo setenta homens, cinquenta mil homens»", "nota": "O hebraico como chegou até nós, com os dois números.", "recomendada": true},
+     {"id": "b", "texto": "«feriu do povo setenta homens»", "nota": "Sem o número que parece acrescentado; o leitor não tropeça na conta."}
+    ]
+   }
+  ]
+ }
 }
