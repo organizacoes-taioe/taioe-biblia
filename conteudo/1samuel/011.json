@@ -1,0 +1,36 @@
+{
+ "livro": "1samuel",
+ "cap": 11,
+ "estado": "em preparo",
+ "atualizado": "2026-12-11",
+ "trechos": [
+  {"id": "1", "titulo": "Saul liberta Jabes de Galaad", "de": 1},
+  {"id": "2", "titulo": "A realeza renovada em Guilgal", "de": 12}
+ ],
+ "texto": [
+  {"s": "Saul liberta Jabes de Galaad"},
+  {"v": 1, "t": "Naás, o amonita, subiu e começou a atacar Jabes de Galaad. Todos os homens de Jabes disseram a Naás: Faze aliança conosco, e nós te serviremos."},
+  {"v": 2, "t": "Naás, o amonita, respondeu-lhes: Farei aliança convosco com esta condição: que eu arranque a todos vós o olho direito, e faça de vós a vergonha de todo o Israel."},
+  {"v": 3, "t": "Os anciãos de Jabes disseram-lhe: Dá-nos sete dias, para enviarmos mensageiros por todo o território de Israel; e, se não houver quem nos defenda, sairemos e nos entregaremos a ti."},
+  {"v": 4, "t": "Os mensageiros chegaram a Gabaá de Saul e referiram essas palavras aos ouvidos do povo; e todo o povo levantou a voz e chorou.", "np": 1},
+  {"v": 5, "t": "Nisso Saul vinha do campo, atrás dos bois, e perguntou: Por que o povo está chorando? E contaram-lhe as palavras dos homens de Jabes."},
+  {"v": 6, "t": "Ao ouvir essas palavras, o Espírito do Senhor apoderou-se de Saul, e a sua ira se inflamou muito."},
+  {"v": 7, "t": "Tomou uma junta de bois, cortou-os em pedaços e enviou-os por todo o território de Israel, por meio dos mensageiros, dizendo: Assim se fará com os bois de quem não sair atrás de Saul e de Samuel. O temor do Senhor caiu sobre o povo, e saíram como um só homem."},
+  {"v": 8, "t": "Saul passou-os em revista em Bezec: os filhos de Israel eram trezentos mil, e os homens de Judá, trinta mil."},
+  {"v": 9, "t": "Saul disse aos mensageiros que tinham vindo: Assim direis aos homens de Jabes de Galaad: Amanhã, quando o sol aquecer, tereis a salvação. Os mensageiros foram e anunciaram isso aos homens de Jabes, que se alegraram,", "np": 1},
+  {"v": 10, "t": "e disseram: Amanhã sairemos a vós, e fareis conosco tudo o que vos parecer bem."},
+  {"v": 11, "t": "No dia seguinte, Saul dividiu o povo em três grupos; eles penetraram no meio do acampamento na vigília da manhã e bateram os amonitas até o calor do dia. Os que sobreviveram dispersaram-se, de modo que não ficaram dois deles juntos.", "np": 1},
+  {"s": "A realeza renovada em Guilgal"},
+  {"v": 12, "t": "O povo disse a Samuel: Quem é que dizia: Acaso Saul reinará sobre nós? Entregai esses homens, e nós os mataremos."},
+  {"v": 13, "t": "Mas Saul disse: Ninguém será morto neste dia, porque hoje o Senhor realizou a salvação em Israel."},
+  {"v": 14, "t": "Samuel disse ao povo: Vinde, vamos a Guilgal, e renovemos ali a realeza."},
+  {"v": 15, "t": "Todo o povo foi a Guilgal, e ali proclamaram Saul rei diante do Senhor, em Guilgal; ofereceram ali sacrifícios de comunhão diante do Senhor, e Saul e todos os homens de Israel se alegraram muito."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 2, "texto": "Sem o olho direito, o guerreiro ficava inútil para a batalha; e a mutilação era uma humilhação para todo o povo.", "origem": "projeto antigo, enxugada"},
+  {"id": "n02", "v": 4, "texto": "Jabes de Galaad tinha laços de sangue com Benjamim: depois da guerra contada no fim dos Juízes, as moças de Jabes foram dadas como mulheres aos benjaminitas.", "origem": "projeto antigo"},
+  {"id": "n03", "v": 10, "texto": "Os homens de Jabes falam aos amonitas: fingem render-se, para que o inimigo se descuide.", "origem": "projeto antigo, enxugada"},
+  {"id": "n04", "v": 11, "texto": "A vigília da manhã era a última parte da noite, antes da aurora.", "origem": "projeto antigo"}
+ ],
+ "comentarios": {}
+}

@@ -1,0 +1,46 @@
+{
+ "livro": "1samuel",
+ "cap": 13,
+ "estado": "em preparo",
+ "atualizado": "2026-12-11",
+ "trechos": [
+  {"id": "1", "titulo": "Começa a guerra contra os filisteus", "de": 1},
+  {"id": "2", "titulo": "A desobediência de Saul", "de": 8},
+  {"id": "3", "titulo": "Israel sem ferreiros", "de": 16}
+ ],
+ "texto": [
+  {"s": "Começa a guerra contra os filisteus"},
+  {"v": 1, "t": "Saul tinha … anos quando começou a reinar, e reinou dois anos sobre Israel."},
+  {"v": 2, "t": "Saul escolheu para si três mil homens de Israel: dois mil estavam com Saul em Micmás e na montanha de Betel, e mil com Jônatas em Gabaá de Benjamim; o resto do povo, mandou-o embora, cada um para a sua tenda."},
+  {"v": 3, "t": "Jônatas atacou o posto dos filisteus que estava em Gabaá, e os filisteus souberam disso. Saul mandou tocar a trombeta por toda a terra, dizendo: Ouçam os hebreus!"},
+  {"v": 4, "t": "Todo o Israel ouviu esta notícia: Saul atacou o posto dos filisteus, e Israel tornou-se odioso aos filisteus. E o povo foi convocado para junto de Saul, em Guilgal."},
+  {"v": 5, "t": "Os filisteus reuniram-se para combater contra Israel: trinta mil carros, seis mil cavaleiros e uma multidão de soldados, numerosa como a areia da praia do mar. Subiram e acamparam em Micmás, a leste de Bet-Áven.", "np": 1},
+  {"v": 6, "t": "Os homens de Israel, vendo-se em apuros — porque o povo estava acuado —, esconderam-se nas cavernas, nos esconderijos, entre os rochedos, nas grutas e nas cisternas."},
+  {"v": 7, "t": "Alguns hebreus passaram o Jordão, para a terra de Gad e de Galaad. Saul ainda estava em Guilgal, e todo o povo que o seguia tremia de medo."},
+  {"s": "A desobediência de Saul"},
+  {"v": 8, "t": "Esperou sete dias, conforme o prazo marcado por Samuel; mas Samuel não chegava a Guilgal, e o povo começava a abandonar Saul."},
+  {"v": 9, "t": "Então Saul disse: Trazei-me o holocausto e os sacrifícios de comunhão. E ofereceu o holocausto."},
+  {"v": 10, "t": "Mal tinha acabado de oferecer o holocausto, eis que Samuel chegou; e Saul saiu ao seu encontro para saudá-lo."},
+  {"v": 11, "t": "Samuel perguntou: Que fizeste? Saul respondeu: Vi que o povo me abandonava, que tu não tinhas vindo no prazo marcado e que os filisteus estavam reunidos em Micmás;"},
+  {"v": 12, "t": "e disse comigo: Agora os filisteus vão descer contra mim em Guilgal, e eu ainda não implorei o favor do Senhor. Forçado pela necessidade, ofereci o holocausto."},
+  {"v": 13, "t": "Samuel disse a Saul: Procedeste como insensato. Oxalá tivesses guardado os mandamentos que o Senhor teu Deus te deu! Agora o Senhor teria firmado para sempre o teu reino sobre Israel;"},
+  {"v": 14, "t": "mas o teu reino não subsistirá. O Senhor procurou para si um homem segundo o seu coração e o constituiu chefe do seu povo, porque não guardaste o que o Senhor te ordenou."},
+  {"v": 15, "t": "Samuel levantou-se e subiu de Guilgal a Gabaá de Benjamim. Saul passou em revista o povo que estava com ele: cerca de seiscentos homens."},
+  {"s": "Israel sem ferreiros"},
+  {"v": 16, "t": "Saul, seu filho Jônatas e o povo que estava com eles ficaram em Gabaá de Benjamim, enquanto os filisteus acampavam em Micmás."},
+  {"v": 17, "t": "Do acampamento dos filisteus saíram três grupos para saquear: um tomou o caminho de Efra, para a terra de Sual;"},
+  {"v": 18, "t": "outro tomou o caminho de Bet-Horon; e o terceiro tomou o caminho da fronteira que domina o vale de Seboim, voltado para o deserto."},
+  {"v": 19, "t": "Não se encontrava ferreiro em toda a terra de Israel, porque os filisteus tinham tomado precauções para que os hebreus não fizessem espadas nem lanças.", "np": 1},
+  {"v": 20, "t": "Todo o Israel tinha de descer aos filisteus para afiar cada um a sua relha, a sua enxada, o seu machado e a sua foice."},
+  {"v": 21, "t": "O preço da afiação era de dois terços de siclo pelas relhas e pelas enxadas, e de um terço de siclo para afiar os machados e consertar os aguilhões."},
+  {"v": 22, "t": "No dia da batalha de Micmás, não se encontrava espada nem lança na mão de ninguém do povo que estava com Saul e Jônatas; só Saul e seu filho Jônatas as tinham."},
+  {"v": 23, "t": "Um posto dos filisteus avançou até o desfiladeiro de Micmás."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "Nota do tradutor: o texto hebraico está incompleto. Diz, à letra, «Saul tinha um ano»: o número caiu. Os «dois anos» de reinado também parecem truncados; Atos 13,21 dá a Saul quarenta anos.", "origem": "projeto antigo, enxugada"},
+  {"id": "n02", "v": 2, "texto": "Jônatas, filho de Saul, aparece aqui pela primeira vez.", "origem": "projeto antigo, enxugada"},
+  {"id": "n03", "v": 14, "texto": "Um homem segundo o seu coração: Davi, que Samuel ungirá no capítulo 16.", "origem": "projeto antigo, enxugada"},
+  {"id": "n04", "v": 19, "texto": "Os filisteus dominavam a técnica do ferro e guardavam o monopólio: era a maneira de manter Israel desarmado.", "origem": "projeto antigo, enxugada"}
+ ],
+ "comentarios": {}
+}
