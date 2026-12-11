@@ -1,0 +1,155 @@
+{
+ "livro": "1samuel",
+ "cap": 16,
+ "estado": "em preparo",
+ "atualizado": "2026-12-11",
+ "trechos": [
+  {
+   "id": "1",
+   "titulo": "A unção de Davi",
+   "de": 1
+  },
+  {
+   "id": "2",
+   "titulo": "Davi a serviço de Saul",
+   "de": 14
+  }
+ ],
+ "texto": [
+  {
+   "s": "A unção de Davi"
+  },
+  {
+   "v": 1,
+   "t": "O Senhor disse a Samuel: Até quando chorarás por Saul, se eu o rejeitei, para que não reine mais sobre Israel? Enche de óleo o teu chifre e vai; eu te envio a Jessé, o belemita, porque escolhi para mim um rei entre os seus filhos."
+  },
+  {
+   "v": 2,
+   "t": "Samuel respondeu: Como irei? Saul o saberá e me matará. O Senhor disse: Leva contigo uma novilha e dize: Vim oferecer um sacrifício ao Senhor."
+  },
+  {
+   "v": 3,
+   "t": "Convidarás Jessé para o sacrifício, e eu te mostrarei o que deves fazer: ungirás aquele que eu te indicar."
+  },
+  {
+   "v": 4,
+   "t": "Samuel fez o que o Senhor lhe dissera e foi a Belém. Os anciãos da cidade vieram ao seu encontro, assustados, e perguntaram: A tua vinda é de paz?",
+   "np": 1
+  },
+  {
+   "v": 5,
+   "t": "Ele respondeu: É de paz; vim oferecer um sacrifício ao Senhor. Santificai-vos e vinde comigo ao sacrifício. E ele santificou Jessé e os seus filhos e convidou-os para o sacrifício."
+  },
+  {
+   "v": 6,
+   "t": "Quando entraram, Samuel viu Eliab e pensou: Certamente está aqui, diante do Senhor, o seu ungido!",
+   "np": 1
+  },
+  {
+   "v": 7,
+   "t": "Mas o Senhor disse a Samuel: Não olhes para a sua aparência nem para a sua grande estatura, porque eu o rejeitei. Não julgo como o homem julga: o homem vê as aparências, mas o Senhor vê o coração."
+  },
+  {
+   "v": 8,
+   "t": "Jessé chamou Abinadab e o fez passar diante de Samuel, que disse: Também a este o Senhor não escolheu."
+  },
+  {
+   "v": 9,
+   "t": "Jessé fez passar Samá, e Samuel disse: Também a este o Senhor não escolheu."
+  },
+  {
+   "v": 10,
+   "t": "Jessé fez passar assim sete de seus filhos diante de Samuel, e Samuel disse a Jessé: O Senhor não escolheu nenhum destes."
+  },
+  {
+   "v": 11,
+   "t": "Samuel perguntou a Jessé: São estes todos os teus filhos? Ele respondeu: Ainda falta o mais novo, que está apascentando as ovelhas. Samuel disse a Jessé: Manda buscá-lo, porque não nos sentaremos à mesa enquanto ele não chegar."
+  },
+  {
+   "v": 12,
+   "t": "Jessé mandou buscá-lo. Era ruivo, de belo aspecto e de rosto formoso. O Senhor disse: Levanta-te e unge-o: é este.",
+   "np": 1
+  },
+  {
+   "v": 13,
+   "t": "Samuel tomou o chifre de óleo e ungiu-o no meio de seus irmãos; e, daquele dia em diante, o Espírito do Senhor apoderou-se de Davi. Samuel levantou-se e foi para Ramá."
+  },
+  {
+   "s": "Davi a serviço de Saul"
+  },
+  {
+   "v": 14,
+   "t": "O Espírito do Senhor retirou-se de Saul, e um espírito mau, vindo do Senhor, o atormentava.",
+   "np": 1
+  },
+  {
+   "v": 15,
+   "t": "Os servos de Saul disseram-lhe: Um espírito mau, vindo de Deus, te atormenta."
+  },
+  {
+   "v": 16,
+   "t": "Ordene o nosso senhor, e os servos que estão diante de ti procurarão um homem que saiba tocar a cítara; e, quando o espírito mau, vindo de Deus, se apoderar de ti, ele tocará com a sua mão, e te sentirás aliviado."
+  },
+  {
+   "v": 17,
+   "t": "Saul disse aos seus servos: Procurai-me um homem que toque bem e trazei-o a mim."
+  },
+  {
+   "v": 18,
+   "t": "Um dos servos tomou a palavra e disse: Conheço um filho de Jessé, o belemita, que sabe tocar; é valente e guerreiro, fala com prudência, tem boa aparência, e o Senhor está com ele."
+  },
+  {
+   "v": 19,
+   "t": "Saul enviou mensageiros a Jessé, dizendo: Manda-me teu filho Davi, que está com o rebanho."
+  },
+  {
+   "v": 20,
+   "t": "Jessé tomou um jumento carregado de pão, um odre de vinho e um cabrito, e enviou-os a Saul por meio de seu filho Davi."
+  },
+  {
+   "v": 21,
+   "t": "Davi chegou junto de Saul e entrou ao seu serviço. Saul afeiçoou-se muito a ele, e Davi tornou-se o seu escudeiro."
+  },
+  {
+   "v": 22,
+   "t": "Saul mandou dizer a Jessé: Que Davi fique ao meu serviço, porque ganhou a minha simpatia."
+  },
+  {
+   "v": 23,
+   "t": "Assim, sempre que o espírito vindo de Deus se apoderava de Saul, Davi tomava a cítara e tocava com a sua mão; Saul se acalmava e se sentia melhor, e o espírito mau o deixava."
+  }
+ ],
+ "notas": [
+  {
+   "id": "n01",
+   "v": 4,
+   "texto": "A visita inesperada do profeta, depois da ruptura com o rei, podia trazer um julgamento.",
+   "origem": "projeto antigo"
+  },
+  {
+   "id": "n02",
+   "v": 7,
+   "texto": "É o centro do capítulo. Saul era alto e belo; Deus escolhe agora pelo coração. Mas o texto dirá, logo depois, que Davi também era belo: Deus não despreza a beleza, apenas não se fia nela.",
+   "origem": "projeto antigo"
+  },
+  {
+   "id": "n03",
+   "v": 11,
+   "texto": "O mais novo, o pastor, nem fora chamado: é o escolhido. O menor dos filhos, como José, como Gedeão; e o pastor do rebanho será o pastor do povo.",
+   "origem": "projeto antigo"
+  },
+  {
+   "id": "n04",
+   "v": 13,
+   "texto": "Davi, que quer dizer talvez amado, é nomeado aqui pela primeira vez, no momento em que recebe o Espírito.",
+   "origem": "projeto antigo"
+  },
+  {
+   "id": "n05",
+   "v": 14,
+   "texto": "O Espírito passa de Saul para Davi. A Bíblia atribui tudo a Deus, até o mal que ele permite: o espírito mau é a melancolia, talvez a loucura, que se apodera de Saul. A música era o remédio conhecido.",
+   "origem": "projeto antigo"
+  }
+ ],
+ "comentarios": {}
+}
