@@ -1,0 +1,14 @@
+# Lecionário (Vatican News, português): nomes próprios e termos de 1 Sm 26–31 (modernos)
+
+Só a tabela de nomes e termos, como o lecionário os escreve (o texto da leitura não foi copiado). Páginas baixadas por `curl` e lidas no texto: os nomes e as grafias valem como estão na página.
+
+| leitura | dia | link | nomes e termos como escritos |
+|---|---|---|---|
+| 1 Sm 26,2.7-9.12-13.22-23 (com 1 Cor 15,45-49 e Lc 6,27-38) | 23/02/2025 (7º domingo do TC, ano C) | https://www.vaticannews.va/pt/palavra-do-dia/2025/02/23.html | **deserto de Zif**; **«três mil homens, escolhidos de Israel»**; Saul **«deitado e dormindo no meio das barricadas»** (o nosso: «no meio do acampamento»); **«lança à cabeceira, fincada no chão»**; **Abner e seus soldados** (o nosso: «Abner e o povo»); **Abisai**; **«Deus entregou hoje em tuas mãos o teu inimigo»**; **«cravá-lo em terra com uma lançada, e não será preciso repetir o golpe»** (o nosso: «de um só golpe; não será preciso o segundo»); **«Não o mates! Pois quem poderia estender a mão contra o ungido do Senhor, e ficar impune?»**; **«a lança e a bilha de água»** (**bilha**, não «cantil»); **«todos dormiam um profundo sono que o Senhor lhes tinha enviado»**; «parou no alto do monte, ao longe, deixando um grande espaço entre eles»; **«Venha cá um dos teus servos buscá-la»** (o nosso: «um dos rapazes»); **«O Senhor retribuirá a cada um conforme a sua justiça e a sua fidelidade»**. Não aparecem na leitura: Haquila, Aquimelec, Sárvia, Joab, Abisai «filho de Sárvia» (cortes da leitura). |
+| 2 Sm 1,1-4.11-12.19.23-27 | 24/01/2026 (sábado, 2ª sem. do TC, ano par; S. Francisco de Sales) | https://www.vaticannews.va/pt/palavra-do-dia/2026/01/24.html | **Siceleg** (Davi «esteve dois dias em Siceleg»); **amalecitas**; «no terceiro dia»; «acampamento de Saul»; Saul e **Jônatas**; «jejuaram até à tarde». Não é 1 Sm 31: nesse dia a Missa lê só 2 Sm 1. |
+
+Observações:
+- Na Missa só se lê 1 Sm 26 (7º domingo do TC, ano C). **1 Sm 27–31 não são lidos na Missa dominical nem na de dias de semana** (a de 24/01 abre o 2 Sm, com o fim de Saul contado pelo mensageiro). Na Liturgia das Horas (Ofício das Leituras, segundo `base/liturgia.md`, não conferido na tela) leem-se 1 Sm 26,5-25 (13º domingo do TC) e 1 Sm 31,1-4 com 2 Sm 1 (terça da 13ª semana do TC): o texto dessas leituras não está no Vatican News, não foi aberto.
+- «Palavra dos Papas» da página de 23/02/2025: Francisco, Angelus de 24/02/2019, sobre o Evangelho (amar os inimigos); **não menciona Davi nem 1 Sm 26**. Os Angelus de Bento XVI (18/02/2007) e de Francisco (24/02/2019, 20/02/2022, 23/02/2025) **não citam Davi** (conferido nos textos do vatican.va).
+- A página de 24/01/2026 traz, como palavra dos Papas, Francisco (missa com os novos cardeais, 15/02/2015); nada sobre 2 Sm 1.
+- Não mexi em `conteudo/`.
