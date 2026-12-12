@@ -1,0 +1,46 @@
+{
+ "livro": "1samuel",
+ "cap": 28,
+ "estado": "em preparo",
+ "atualizado": "2026-12-12",
+ "trechos": [
+  {"id": "1", "titulo": "Aquis convoca Davi", "de": 1},
+  {"id": "2", "titulo": "Saul e a necromante de En-Dor", "de": 3}
+ ],
+ "texto": [
+  {"s": "Aquis convoca Davi"},
+  {"v": 1, "t": "Naqueles dias, os filisteus reuniram as suas tropas para fazer guerra contra Israel. Aquis disse a Davi: Fica sabendo que sairás comigo ao acampamento, tu e os teus homens."},
+  {"v": 2, "t": "Davi respondeu a Aquis: Pois bem, verás o que o teu servo é capaz de fazer. E Aquis disse a Davi: Pois bem, farei de ti para sempre o guarda da minha pessoa."},
+  {"s": "Saul e a necromante de En-Dor"},
+  {"v": 3, "t": "Samuel tinha morrido; todo o Israel o tinha chorado, e o tinham sepultado em Ramá, sua cidade. E Saul tinha expulsado do país os necromantes e os adivinhos."},
+  {"v": 4, "t": "Os filisteus reuniram-se e foram acampar em Sunam; e Saul reuniu todo o Israel, e acamparam em Gelboé."},
+  {"v": 5, "t": "Quando Saul viu o acampamento dos filisteus, teve medo, e o seu coração tremeu muito."},
+  {"v": 6, "t": "Saul consultou o Senhor, mas o Senhor não lhe respondeu, nem por sonhos, nem pelo Urim, nem pelos profetas."},
+  {"v": 7, "t": "Então Saul disse aos seus servos: Procurai-me uma mulher que evoque os mortos, para que eu vá consultá-la. Os servos lhe responderam: Há em En-Dor uma mulher que evoca os mortos."},
+  {"v": 8, "t": "Saul disfarçou-se, vestindo outras roupas, e foi com dois homens. Chegaram de noite à casa da mulher, e ele disse: Adivinha para mim evocando um morto, e faze subir aquele que eu te disser.", "np": 1},
+  {"v": 9, "t": "A mulher lhe respondeu: Sabes bem o que fez Saul, como eliminou do país os necromantes e os adivinhos. Por que armas uma cilada à minha vida, para me fazer morrer?"},
+  {"v": 10, "t": "Saul jurou-lhe pelo Senhor, dizendo: Pela vida do Senhor, nenhuma culpa recairá sobre ti por causa disto."},
+  {"v": 11, "t": "A mulher perguntou: Quem devo fazer subir para ti? Ele respondeu: Faze subir Samuel."},
+  {"v": 12, "t": "Quando a mulher viu Samuel, deu um grande grito e disse a Saul: Por que me enganaste? Tu és Saul!"},
+  {"v": 13, "t": "O rei lhe disse: Não tenhas medo. Que vês? A mulher respondeu a Saul: Vejo um ser divino subindo da terra."},
+  {"v": 14, "t": "Ele perguntou: Qual é o seu aspecto? Ela respondeu: Sobe um homem idoso, envolto num manto. Então Saul compreendeu que era Samuel, inclinou-se com o rosto em terra e prostrou-se."},
+  {"v": 15, "t": "Samuel disse a Saul: Por que perturbaste o meu repouso, fazendo-me subir? Saul respondeu: Estou em grande aperto: os filisteus me fazem guerra, e Deus se retirou de mim e não quis mais responder-me, nem pelos profetas nem por sonhos. Por isso te chamei, para que me mostres o que devo fazer.", "np": 1},
+  {"v": 16, "t": "Samuel disse: Por que me consultas, se o Senhor se retirou de ti e se tornou teu adversário?"},
+  {"v": 17, "t": "O Senhor fez o que tinha dito por meu intermédio: arrancou o reino da tua mão e o deu a outro, a Davi,"},
+  {"v": 18, "t": "porque não obedeceste à voz do Senhor e não executaste o ardor da sua ira contra Amalec. Por isso o Senhor te faz hoje o que estás sofrendo."},
+  {"v": 19, "t": "E o Senhor entregará também Israel, contigo, nas mãos dos filisteus: amanhã tu e os teus filhos estareis comigo; e o acampamento de Israel, o Senhor o entregará nas mãos dos filisteus."},
+  {"v": 20, "t": "Saul caiu imediatamente estendido por terra, aterrorizado pelas palavras de Samuel; e estava sem forças, porque não tinha comido nada todo aquele dia e toda aquela noite.", "np": 1},
+  {"v": 21, "t": "A mulher aproximou-se de Saul e, vendo-o tão perturbado, disse-lhe: A tua serva ouviu a tua voz: arrisquei a vida e obedeci às palavras que me disseste."},
+  {"v": 22, "t": "Agora, pois, ouve também tu a voz da tua serva: deixa-me pôr diante de ti um bocado de pão, e come, para que tenhas forças para seguir o teu caminho."},
+  {"v": 23, "t": "Ele recusou, dizendo: Não comerei. Mas os seus servos e a mulher insistiram, e por fim ele cedeu: levantou-se do chão e sentou-se no divã."},
+  {"v": 24, "t": "A mulher tinha em casa um bezerro cevado; matou-o depressa, tomou farinha, amassou-a e cozeu pães sem fermento."},
+  {"v": 25, "t": "Serviu-os a Saul e aos seus servos. Eles comeram, levantaram-se e partiram naquela mesma noite."}
+ ],
+ "notas": [
+  {"id": "n03", "v": 6, "texto": "O Urim era um dos meios que o sacerdote tinha para consultar a Deus.", "origem": "projeto antigo, revista", "apos": "Urim"},
+  {"id": "n05", "v": 13, "texto": "Os mortos, na imagem antiga do mundo, habitavam debaixo da terra, no Xeol: por isso o morto «sobe» da terra.", "origem": "projeto antigo, revista"},
+  {"id": "n06", "v": 14, "texto": "O manto era a marca de Samuel: foi a orla dele que Saul rasgou (15,27).", "origem": "projeto antigo, revista"},
+  {"id": "n07", "v": 19, "texto": "Estareis comigo: entre os mortos.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}

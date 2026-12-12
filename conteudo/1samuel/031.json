@@ -1,0 +1,32 @@
+{
+ "livro": "1samuel",
+ "cap": 31,
+ "estado": "em preparo",
+ "atualizado": "2026-12-12",
+ "trechos": [
+  {"id": "1", "titulo": "A morte de Saul", "de": 1},
+  {"id": "2", "titulo": "Os homens de Jabes de Galaad", "de": 11}
+ ],
+ "texto": [
+  {"s": "A morte de Saul"},
+  {"v": 1, "t": "Os filisteus combateram contra Israel; os homens de Israel fugiram diante dos filisteus e caíram mortos no monte Gelboé."},
+  {"v": 2, "t": "Os filisteus lançaram-se sobre Saul e os seus filhos, e mataram Jônatas, Abinadab e Melquisua, filhos de Saul."},
+  {"v": 3, "t": "Todo o peso do combate voltou-se contra Saul; os arqueiros o alcançaram, e ele foi gravemente ferido pelos arqueiros."},
+  {"v": 4, "t": "Saul disse ao seu escudeiro: Desembainha a tua espada e traspassa-me com ela, para que não venham esses incircuncisos traspassar-me e zombar de mim. Mas o escudeiro não quis, porque estava tomado de grande temor. Então Saul tomou a espada e lançou-se sobre ela."},
+  {"v": 5, "t": "Vendo que Saul estava morto, o escudeiro lançou-se também sobre a sua espada e morreu com ele."},
+  {"v": 6, "t": "Assim morreram juntos, naquele dia, Saul, os seus três filhos, o seu escudeiro e todos os seus homens."},
+  {"v": 7, "t": "Quando os homens de Israel que estavam do outro lado do vale e do outro lado do Jordão viram que os israelitas tinham fugido e que Saul e os seus filhos estavam mortos, abandonaram as suas cidades e fugiram; e os filisteus vieram e se estabeleceram nelas.", "np": 1},
+  {"v": 8, "t": "No dia seguinte, os filisteus vieram despojar os mortos e encontraram Saul e os seus três filhos caídos no monte Gelboé."},
+  {"v": 9, "t": "Cortaram a cabeça de Saul, tiraram-lhe as armas e mandaram mensageiros por toda a terra dos filisteus, para anunciar a notícia nos templos dos seus ídolos e ao povo."},
+  {"v": 10, "t": "Puseram as suas armas no templo de Astarte e penduraram o seu cadáver na muralha de Bet-San."},
+  {"s": "Os homens de Jabes de Galaad"},
+  {"v": 11, "t": "Quando os habitantes de Jabes de Galaad souberam o que os filisteus tinham feito a Saul,"},
+  {"v": 12, "t": "todos os homens valentes se levantaram, caminharam a noite inteira e tiraram da muralha de Bet-San o cadáver de Saul e os cadáveres de seus filhos; voltaram a Jabes e ali os queimaram."},
+  {"v": 13, "t": "Depois tomaram os seus ossos, sepultaram-nos debaixo da tamargueira de Jabes e jejuaram sete dias."}
+ ],
+ "notas": [
+  {"id": "n03", "v": 10, "texto": "Bet-San ficava no vale de Jezrael, junto ao Jordão. Expor o cadáver do rei vencido era a última humilhação.", "origem": "projeto antigo, revista"},
+  {"id": "n04", "v": 12, "texto": "Jabes não esqueceu que Saul, no começo do seu reinado, a tinha salvado dos amonitas (capítulo 11).", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}

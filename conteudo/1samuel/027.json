@@ -1,0 +1,29 @@
+{
+ "livro": "1samuel",
+ "cap": 27,
+ "estado": "em preparo",
+ "atualizado": "2026-12-12",
+ "trechos": [
+  {"id": "1", "titulo": "Davi entre os filisteus", "de": 1}
+ ],
+ "texto": [
+  {"s": "Davi entre os filisteus"},
+  {"v": 1, "t": "Davi disse consigo: Um dia destes cairei nas mãos de Saul. Não é melhor fugir para a terra dos filisteus? Assim Saul desistirá de mim e deixará de me procurar em todo o território de Israel, e escaparei da sua mão."},
+  {"v": 2, "t": "Davi levantou-se e passou, com os seiscentos homens que estavam com ele, para junto de Aquis, filho de Maoc, rei de Gat."},
+  {"v": 3, "t": "Davi ficou em Gat com Aquis, ele e os seus homens, cada um com a sua família; Davi, com as suas duas mulheres, Aquinoam de Jezrael e Abigail de Carmel, mulher de Nabal."},
+  {"v": 4, "t": "Informaram a Saul que Davi tinha fugido para Gat, e ele deixou de procurá-lo."},
+  {"v": 5, "t": "Davi disse a Aquis: Se gozo do teu favor, que me seja dado um lugar numa das cidades do campo, para que eu more ali. Por que há de morar o teu servo contigo na cidade real?", "np": 1},
+  {"v": 6, "t": "Naquele dia Aquis lhe deu Siceleg; por isso Siceleg pertence aos reis de Judá até o dia de hoje."},
+  {"v": 7, "t": "O tempo que Davi morou na terra dos filisteus foi de um ano e quatro meses."},
+  {"v": 8, "t": "Davi e os seus homens subiam e faziam incursões contra os gessuritas, os gerzitas e os amalecitas; porque esses povos habitavam desde antigamente a região que vai na direção de Sur até a terra do Egito.", "np": 1},
+  {"v": 9, "t": "Davi devastava a região e não deixava com vida nem homem nem mulher; e, tomando ovelhas, bois, jumentos, camelos e roupas, voltava para junto de Aquis."},
+  {"v": 10, "t": "Aquis perguntava: Contra quem fizestes hoje a incursão? E Davi respondia: Contra o Negueb de Judá, ou contra o Negueb dos jerameelitas, ou contra o Negueb dos quenitas."},
+  {"v": 11, "t": "Davi não deixava com vida nem homem nem mulher, para levá-los a Gat, pensando: Que eles não nos denunciem, dizendo: Assim fez Davi. Esse foi o seu modo de agir durante todo o tempo que morou na terra dos filisteus."},
+  {"v": 12, "t": "E Aquis confiava em Davi, pensando: Ele se tornou odioso ao seu povo, a Israel; será meu servo para sempre."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 6, "texto": "Siceleg era uma cidade do Negueb, a região seca do sul de Judá, que estava em poder dos filisteus.", "origem": "projeto antigo, revista"},
+  {"id": "n03", "v": 10, "texto": "Davi engana Aquis: diz que ataca o sul de Judá e dos clãs aliados de Judá, quando na verdade ataca os inimigos de Israel.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}

@@ -1,0 +1,29 @@
+{
+ "livro": "1samuel",
+ "cap": 29,
+ "estado": "em preparo",
+ "atualizado": "2026-12-12",
+ "trechos": [
+  {"id": "1", "titulo": "Os filisteus desconfiam de Davi", "de": 1}
+ ],
+ "texto": [
+  {"s": "Os filisteus desconfiam de Davi"},
+  {"v": 1, "t": "Os filisteus reuniram todas as suas tropas em Afec, e Israel acampou junto à fonte que há em Jezrael."},
+  {"v": 2, "t": "Os príncipes dos filisteus desfilavam com as suas companhias de cem e de mil, e Davi e os seus homens desfilavam na retaguarda, com Aquis."},
+  {"v": 3, "t": "Os chefes dos filisteus perguntaram: Que fazem aqui esses hebreus? Aquis respondeu aos chefes dos filisteus: Não é este Davi, o servo de Saul, rei de Israel? Está comigo há dias, ou antes, há anos, e não achei nele nada de mau desde o dia em que passou para o meu lado até hoje."},
+  {"v": 4, "t": "Mas os chefes dos filisteus irritaram-se contra ele e lhe disseram: Manda embora esse homem, e que ele volte ao lugar que lhe designaste; que não desça conosco à batalha, para que não se torne nosso adversário no combate. Pois com que poderia ele reconciliar-se com o seu senhor, senão com as cabeças destes homens?"},
+  {"v": 5, "t": "Não é este Davi, a quem cantavam em coro, dizendo: Saul matou os seus milhares, e Davi, os seus dez milhares?"},
+  {"v": 6, "t": "Aquis chamou Davi e disse-lhe: Pela vida do Senhor, tu és reto, e eu gostaria que saísses e entrasses comigo no acampamento, porque não achei em ti nada de mau desde o dia em que vieste a mim até hoje. Mas não agradas aos príncipes.", "np": 1},
+  {"v": 7, "t": "Volta, pois, e vai em paz, para não desagradar aos príncipes dos filisteus."},
+  {"v": 8, "t": "Davi disse a Aquis: Mas que fiz eu? Que achaste no teu servo, desde o dia em que entrei ao teu serviço até hoje, para que eu não possa ir combater contra os inimigos do rei, meu senhor?"},
+  {"v": 9, "t": "Aquis respondeu a Davi: Eu sei que és bom aos meus olhos, como um anjo de Deus; mas os chefes dos filisteus disseram: Ele não subirá conosco à batalha."},
+  {"v": 10, "t": "Levanta-te, pois, de madrugada, tu e os servos do teu senhor que vieram contigo; levantai-vos de madrugada e parti assim que clarear o dia."},
+  {"v": 11, "t": "Davi levantou-se de madrugada com os seus homens, para partir pela manhã e voltar à terra dos filisteus. E os filisteus subiram a Jezrael."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "A narrativa volta atrás no tempo: antes da noite em En-Dor, os filisteus ainda se reuniam em Afec.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 4, "texto": "Com as cabeças destes homens: as dos próprios filisteus.", "origem": "projeto antigo, revista"},
+  {"id": "n03", "v": 6, "texto": "Aquis, que é filisteu, jura pelo Deus de Israel, o Deus de Davi.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}

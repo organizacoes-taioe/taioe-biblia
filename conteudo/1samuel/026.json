@@ -1,0 +1,43 @@
+{
+ "livro": "1samuel",
+ "cap": 26,
+ "estado": "em preparo",
+ "atualizado": "2026-12-12",
+ "trechos": [
+  {"id": "1", "titulo": "Davi poupa Saul pela segunda vez", "de": 1}
+ ],
+ "texto": [
+  {"s": "Davi poupa Saul pela segunda vez"},
+  {"v": 1, "t": "Os zifeus foram ter com Saul em Gabaá e disseram: Davi não está escondido na colina de Haquila, defronte do deserto?"},
+  {"v": 2, "t": "Saul levantou-se e desceu ao deserto de Zif, com três mil homens escolhidos de Israel, para procurar Davi no deserto de Zif."},
+  {"v": 3, "t": "Saul acampou na colina de Haquila, defronte do deserto, junto ao caminho. Davi estava no deserto; e, vendo que Saul tinha vindo atrás dele ao deserto,"},
+  {"v": 4, "t": "enviou espiões e soube que Saul tinha de fato chegado."},
+  {"v": 5, "t": "Davi levantou-se e foi ao lugar onde Saul estava acampado. Viu o lugar onde dormiam Saul e Abner, filho de Ner, chefe do seu exército: Saul dormia no meio do acampamento, e o povo estava acampado ao seu redor.", "np": 1},
+  {"v": 6, "t": "Davi perguntou a Aquimelec, o heteu, e a Abisai, filho de Sárvia, irmão de Joab: Quem descerá comigo ao acampamento, até Saul? Abisai respondeu: Eu descerei contigo."},
+  {"v": 7, "t": "Davi e Abisai foram de noite até o povo, e eis que Saul estava deitado, dormindo no meio do acampamento, com a lança fincada na terra à cabeceira; Abner e o povo dormiam ao seu redor."},
+  {"v": 8, "t": "Abisai disse a Davi: Deus entregou hoje o teu inimigo nas tuas mãos. Deixa-me cravá-lo na terra com a lança, de um só golpe; não será preciso o segundo."},
+  {"v": 9, "t": "Mas Davi disse a Abisai: Não o mates! Quem poderá levantar a mão contra o ungido do Senhor e ficar impune?"},
+  {"v": 10, "t": "E Davi acrescentou: Pela vida do Senhor, o próprio Senhor o ferirá: ou chegará o seu dia de morrer, ou descerá à batalha e perecerá."},
+  {"v": 11, "t": "O Senhor me livre de levantar a mão contra o ungido do Senhor! Toma agora a lança que está à sua cabeceira e a bilha de água, e vamo-nos."},
+  {"v": 12, "t": "Davi tomou a lança e a bilha de água que estavam à cabeceira de Saul, e eles se foram. Ninguém os viu, ninguém percebeu nada, ninguém acordou: todos dormiam, porque um sono profundo, enviado pelo Senhor, tinha caído sobre eles."},
+  {"v": 13, "t": "Davi passou para o outro lado e ficou de pé no alto do monte, ao longe, havendo um grande espaço entre eles.", "np": 1},
+  {"v": 14, "t": "E Davi gritou ao povo e a Abner, filho de Ner: Não respondes, Abner? Abner respondeu: Quem és tu, que gritas ao rei?"},
+  {"v": 15, "t": "Davi disse a Abner: Não és tu um homem? Quem há como tu em Israel? Por que, então, não guardaste o rei, teu senhor? Pois um do povo entrou para matar o rei, teu senhor."},
+  {"v": 16, "t": "Não é bom o que fizeste. Pela vida do Senhor, mereceis a morte, porque não guardastes o vosso senhor, o ungido do Senhor. Vê agora onde estão a lança do rei e a bilha de água que estavam à sua cabeceira."},
+  {"v": 17, "t": "Saul reconheceu a voz de Davi e disse: É esta a tua voz, meu filho Davi? Davi respondeu: É a minha voz, ó rei, meu senhor.", "np": 1},
+  {"v": 18, "t": "E acrescentou: Por que o meu senhor persegue o seu servo? Que fiz eu? Que mal há na minha mão?"},
+  {"v": 19, "t": "Agora, pois, que o rei, meu senhor, ouça as palavras do seu servo: se é o Senhor que te incita contra mim, que ele aspire o aroma de uma oferta; mas, se são os homens, malditos sejam diante do Senhor, porque hoje me expulsam, para que eu não tenha parte na herança do Senhor, dizendo: Vai servir a outros deuses!"},
+  {"v": 20, "t": "Que o meu sangue não seja derramado na terra, longe da presença do Senhor; porque o rei de Israel saiu à procura de uma pulga, como quem caça uma perdiz nos montes."},
+  {"v": 21, "t": "Saul disse: Pequei. Volta, meu filho Davi; não te farei mais mal, porque hoje a minha vida foi preciosa aos teus olhos. Procedi como um insensato e errei gravemente.", "np": 1},
+  {"v": 22, "t": "Davi respondeu: Aqui está a lança do rei; venha um dos rapazes buscá-la."},
+  {"v": 23, "t": "O Senhor retribuirá a cada um segundo a sua justiça e a sua fidelidade: hoje o Senhor te entregou nas minhas mãos, e eu não quis levantar a mão contra o ungido do Senhor."},
+  {"v": 24, "t": "Assim como hoje a tua vida foi preciosa aos meus olhos, assim seja preciosa a minha vida aos olhos do Senhor, e que ele me livre de toda angústia."},
+  {"v": 25, "t": "Saul disse a Davi: Bendito sejas, meu filho Davi! Certamente farás grandes coisas e triunfarás. Davi seguiu o seu caminho, e Saul voltou para a sua casa."}
+ ],
+ "notas": [
+  {"id": "n07", "v": 2, "texto": "Este episódio é lido na Missa do 7º domingo do Tempo Comum (ano C), junto com o Evangelho em que Jesus manda amar os inimigos (Lucas 6,27-38).", "origem": "nova: a leitura da Missa que ilumina o capítulo"},
+  {"id": "n02", "v": 6, "texto": "Sárvia era irmã de Davi (1 Crônicas 2,16): Joab, Abisai e Asael são sobrinhos do futuro rei.", "origem": "projeto antigo, revista"},
+  {"id": "n05", "v": 19, "texto": "Aspire o aroma de uma oferta: que se deixe aplacar por um sacrifício. Ser expulso da terra de Israel era, para a mentalidade da época, ser obrigado a servir aos deuses do país estrangeiro.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}
