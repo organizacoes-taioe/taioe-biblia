@@ -1,0 +1,11 @@
+# Pistas (2sm-ori-siriaco)
+
+- Dionysius bar Salibi, «Literal Commentary on Exodus - ܦܘܼܫܩܐ ܣܘܥܪܢܝܐ ܕܣܦܪܐ ܕܬܪܝܢ ܕܡܿܟܢܼܫ» (https://syriaccorpus.org/229): trecho com citação de II Samuel (vv. 37); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Leviticus - ܦܘܼܫܩܐ ܣܘܼܥܪܢܝܐ ܕܣܦܪܐ ܕܬܠܬ ܕܡܬܼܩܪܐ ܕܟܗ̈ܢܐ» (https://syriaccorpus.org/230): trecho com citação de II Samuel (vv. 9); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Samuel - ܦܘܼܫܩܐ ܣܘܼܥܪܢܝܐ ܕܫܡܘܐܝܠ ܢܒܝܐ» (https://syriaccorpus.org/236): trecho com citação de II Samuel (vv. 22); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Daniel - ܦܘܼܫܩܐ ܕܟܬܒܐ ܕܕܢܝܐܝܠ ܢܒܝܐ ܣܘܼܥܪܢܐܝܼܬ» (https://syriaccorpus.org/245): trecho com citação de II Samuel (vv. 37); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Amos - ܦܘܼܫܩܐ ܕܥܡܘܿܣ ܣܘܼܥܪܢܐܝܼܬ» (https://syriaccorpus.org/248): trecho com citação de II Samuel (vv. 13); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Zechariah - ܦܘܼܫܩܐ ܕܙܟܪܝܐ ܢܒܝܐ ܣܘܼܥܪܢܐܝܼܬ» (https://syriaccorpus.org/256): trecho com citação de II Samuel (vv. 13); fora da comunhão com Roma: só pista (não vai ao site)
+- Gregorius bar Hebraeus, «Ecclesiastical History - ܟܬܒܐ ܕܐܩܠܣܝܣܛܝܩܝ» (https://syriaccorpus.org/373): trecho com citação de II Samuel (vv. 37); fora da comunhão com Roma: só pista (não vai ao site)
+- Isaac of Nineveh, «Discourse 6» (https://syriaccorpus.org/397): trecho com citação de II Samuel (vv. 25); fora da comunhão com Roma: só pista (não vai ao site)
+- Timothy II, «On Baptism - ܡܛܠ ܫܘܼܡܠܝܐ ܕܒܝܕ ܥܡܵܕܐ ܩܕܝܫܐ» (https://syriaccorpus.org/543): trecho com citação de II Samuel (vv. 13); fora da comunhão com Roma: só pista (não vai ao site)

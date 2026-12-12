@@ -1,0 +1,13 @@
+# Pistas (2sm-ori-siriaco)
+
+- Narsai, «On Works - ܥܲܠ ܓܡܝܼܪܘܼܬ ܕܘܼܒܵܪܹ̈ܐ» (https://syriaccorpus.org/45): trecho com citação de II Samuel (vv. 36); fora da comunhão com Roma: só pista (não vai ao site)
+- Narsai, «On Reproof of the Clergy - ܥܲܠ ܡܲܟܿܣܵܢܘܼܬܼܵܐ ܕܟܼܵܗܢܹ̈ܐ» (https://syriaccorpus.org/106): trecho com citação de II Samuel (vv. 36); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on the Psalms - ܦܘܼܫܩܐ ܣܘܥܪܢܝܐ ܕܟܬܒܐ ܕܡܙܡܘܪ̈ܐ» (https://syriaccorpus.org/238): trecho com citação de II Samuel (vv. 20, 26); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Isaiah - ܦܘܼܫܩܐ ܣܘܼܥܪܢܝܐ ܕܐܫܥܝܐ ܢܒܝܐ» (https://syriaccorpus.org/242): trecho com citação de II Samuel (vv. 15); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Ezekiel - ܦܘܼܫܩܐ ܣܘܼܥܪܢܝܐ ܕܚܙܩܝܐܝܠ ܢܒܝܐ» (https://syriaccorpus.org/244): trecho com citação de II Samuel (vv. 5); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Daniel - ܦܘܼܫܩܐ ܕܟܬܒܐ ܕܕܢܝܐܝܠ ܢܒܝܐ ܣܘܼܥܪܢܐܝܼܬ» (https://syriaccorpus.org/245): trecho com citação de II Samuel (vv. 43); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Commentary on Ben Sira - ܦܘܼܫܩܐ ܕܟܬܒܐ ܕܒܪ ܐܣܝܼܪܐ» (https://syriaccorpus.org/258): trecho com citação de II Samuel (vv. 19); fora da comunhão com Roma: só pista (não vai ao site)
+- Gregorius bar Hebraeus, «Ecclesiastical History - ܟܬܒܐ ܕܐܩܠܣܝܣܛܝܩܝ» (https://syriaccorpus.org/373): trecho com citação de II Samuel (vv. 19, 3, 33); fora da comunhão com Roma: só pista (não vai ao site)
+- Isaac of Nineveh, «Discourse 35» (https://syriaccorpus.org/426): trecho com citação de II Samuel (vv. 38); fora da comunhão com Roma: só pista (não vai ao site)
+- Isaac of Nineveh, «Discourse 36» (https://syriaccorpus.org/427): trecho com citação de II Samuel (vv. 36); fora da comunhão com Roma: só pista (não vai ao site)
+- Anton of Tagrit, «On Divine Providence - ܡܐܡܪ̈ܐ ܕܥܠ ܒܛܝܠܘܼܬܐ ܣܿܥܪܬ ܛܒ̈ܬܐ ܕܐܠܗܐ» (https://syriaccorpus.org/502): trecho com citação de II Samuel (vv. 8); fora da comunhão com Roma: só pista (não vai ao site)

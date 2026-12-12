@@ -1,0 +1,10 @@
+# Pistas (2sm-ori-siriaco)
+
+- Narsai, «On the Three Doctors - ܥܲܠ ܐܲܒܼܗ̈ܬܼܵܐ ܘܡܲܠܦܵܢܹ̈ܐ ܝܵܘܢܝܹ̈ܐ» (https://syriaccorpus.org/37): trecho com citação de II Samuel (vv. 20); fora da comunhão com Roma: só pista (não vai ao site)
+- Narsai, «On Works - ܥܲܠ ܓܡܝܼܪܘܼܬ ܕܘܼܒܵܪܹ̈ܐ» (https://syriaccorpus.org/45): trecho com citação de II Samuel (vv. 20); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Genesis - ܣܦܪܐ ܕܒܪܝܬܐ ܣܘܥܪܢܐܝܬ» (https://syriaccorpus.org/228): trecho com citação de II Samuel (vv. 11); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on the Psalms - ܦܘܼܫܩܐ ܣܘܥܪܢܝܐ ܕܟܬܒܐ ܕܡܙܡܘܪ̈ܐ» (https://syriaccorpus.org/238): trecho com citação de II Samuel (vv. 17); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Proverbs - ܦܘܼܫܩܐ ܕܡ̈ܬܠܐ ܐܝܟ ܡܦܩܼܬܐ ܦܫܝܼܛܬܐ ܡܢܬܐܝܼܬ» (https://syriaccorpus.org/239): trecho com citação de II Samuel (vv. 15, 16); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Nahum - ܢܘܼܗܪܐ ܕܢܚܘܡ ܢܒܝܐ ܣܘܼܥܪܢܐܝܼܬ» (https://syriaccorpus.org/252): trecho com citação de II Samuel (vv. 4); fora da comunhão com Roma: só pista (não vai ao site)
+- Philoxenos of Mabbug, «Discourse 11: On Abstinence - ܡܐܡܪܐ ܕܚܕܥܣܪ ܕܥܠ ܥܳܢܘܳܝܽܘܬܐ» (https://syriaccorpus.org/384): trecho com citação de II Samuel (vv. 15, 16); fora da comunhão com Roma: só pista (não vai ao site)
+- Timothy II, «On the Consecration of the Church - ܡܛܠ ܩܘܼܕܵܫ ܥܕܬܐ» (https://syriaccorpus.org/542): trecho com citação de II Samuel (vv. 11); fora da comunhão com Roma: só pista (não vai ao site)
