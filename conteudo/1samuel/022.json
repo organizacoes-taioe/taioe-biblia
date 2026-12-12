@@ -4,176 +4,39 @@
  "estado": "em preparo",
  "atualizado": "2026-12-12",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "Davi chefe de um bando",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "O massacre dos sacerdotes de Nob",
-   "de": 6
-  }
+  {"id": "1", "titulo": "Davi chefe de um bando", "de": 1},
+  {"id": "2", "titulo": "O massacre dos sacerdotes de Nob", "de": 6}
  ],
  "texto": [
-  {
-   "s": "Davi chefe de um bando"
-  },
-  {
-   "v": 1,
-   "t": "Davi partiu dali e refugiou-se na caverna de Odolam. Seus irmãos e toda a casa de seu pai souberam disso e desceram até lá para junto dele."
-  },
-  {
-   "v": 2,
-   "t": "Juntaram-se a ele todos os que estavam em apuros, os endividados e os descontentes, e ele se tornou o seu chefe. Havia com ele cerca de quatrocentos homens."
-  },
-  {
-   "v": 3,
-   "t": "Dali Davi foi a Masfa de Moab e disse ao rei de Moab: Permite que meu pai e minha mãe fiquem convosco, até que eu saiba o que Deus fará de mim.",
-   "np": 1
-  },
-  {
-   "v": 4,
-   "t": "E deixou-os na presença do rei de Moab; e eles ficaram com ele todo o tempo em que Davi esteve no refúgio."
-  },
-  {
-   "v": 5,
-   "t": "O profeta Gad disse a Davi: Não fiques no refúgio; parte e vai para a terra de Judá. Davi partiu e foi para o bosque de Haret."
-  },
-  {
-   "s": "O massacre dos sacerdotes de Nob"
-  },
-  {
-   "v": 6,
-   "t": "Saul soube que Davi e os homens que estavam com ele tinham sido descobertos. Saul estava em Gabaá, sentado debaixo da tamargueira, no alto, com a lança na mão, e todos os seus servos estavam de pé à sua volta.",
-   "np": 1
-  },
-  {
-   "v": 7,
-   "t": "Saul disse aos servos que o rodeavam: Ouvi, benjaminitas! Acaso o filho de Jessé vos dará a todos campos e vinhas, e fará de todos vós chefes de mil e chefes de cem,"
-  },
-  {
-   "v": 8,
-   "t": "para que todos vos tenhais conjurado contra mim? Ninguém me avisou de que o meu filho fez aliança com o filho de Jessé; ninguém de vós se compadece de mim, nem me avisa de que o meu filho incitou o meu servo contra mim, para me armar ciladas, como hoje se vê."
-  },
-  {
-   "v": 9,
-   "t": "Doeg, o edomita, que estava entre os servos de Saul, tomou a palavra e disse: Vi o filho de Jessé chegar a Nob, à casa de Aquimelec, filho de Aquitob;"
-  },
-  {
-   "v": 10,
-   "t": "ele consultou o Senhor por Davi, deu-lhe provisões e deu-lhe também a espada de Golias, o filisteu."
-  },
-  {
-   "v": 11,
-   "t": "O rei mandou chamar o sacerdote Aquimelec, filho de Aquitob, e toda a família de seu pai, os sacerdotes que estavam em Nob; e todos vieram ter com o rei.",
-   "np": 1
-  },
-  {
-   "v": 12,
-   "t": "Saul disse: Ouve, filho de Aquitob! Ele respondeu: Aqui estou, meu senhor."
-  },
-  {
-   "v": 13,
-   "t": "Saul lhe disse: Por que conspirastes contra mim, tu e o filho de Jessé? Tu lhe deste pão e uma espada e consultaste a Deus por ele, para que ele se levantasse contra mim e me armasse ciladas, como hoje se vê."
-  },
-  {
-   "v": 14,
-   "t": "Aquimelec respondeu ao rei: Quem há, entre todos os teus servos, tão fiel como Davi, genro do rei, chefe da tua guarda pessoal e honrado em tua casa?"
-  },
-  {
-   "v": 15,
-   "t": "Foi hoje que comecei a consultar a Deus por ele? Longe de mim! Que o rei não impute tal coisa ao seu servo nem a toda a família de meu pai, porque o teu servo não sabia nada deste assunto, nem pouco nem muito."
-  },
-  {
-   "v": 16,
-   "t": "O rei disse: Morrerás, Aquimelec, tu e toda a família de teu pai."
-  },
-  {
-   "v": 17,
-   "t": "E o rei disse aos guardas que o rodeavam: Voltai-vos e matai os sacerdotes do Senhor, porque também eles estão do lado de Davi: sabiam que ele fugia e não me avisaram. Mas os servos do rei não quiseram levantar a mão contra os sacerdotes do Senhor."
-  },
-  {
-   "v": 18,
-   "t": "Então o rei disse a Doeg: Volta-te tu e lança-te sobre os sacerdotes. Doeg, o edomita, voltou-se e lançou-se sobre os sacerdotes; e matou naquele dia oitenta e cinco homens que vestiam o efod de linho."
-  },
-  {
-   "v": 19,
-   "t": "E passou ao fio da espada Nob, a cidade dos sacerdotes: homens e mulheres, crianças e bebês de peito, bois, jumentos e ovelhas, ao fio da espada."
-  },
-  {
-   "v": 20,
-   "t": "Mas escapou um dos filhos de Aquimelec, filho de Aquitob, chamado Abiatar, que fugiu para junto de Davi",
-   "np": 1
-  },
-  {
-   "v": 21,
-   "t": "e lhe contou que Saul tinha matado os sacerdotes do Senhor."
-  },
-  {
-   "v": 22,
-   "t": "Davi disse a Abiatar: Eu sabia, naquele dia, que Doeg, o edomita, estando ali, certamente avisaria Saul. Sou eu o culpado da morte de todos os da casa de teu pai."
-  },
-  {
-   "v": 23,
-   "t": "Fica comigo, não tenhas medo: quem procura a minha vida procura também a tua; comigo estarás em segurança."
-  }
+  {"s": "Davi chefe de um bando"},
+  {"v": 1, "t": "Davi partiu dali e refugiou-se na caverna de Adulam. Seus irmãos e toda a casa de seu pai souberam disso e desceram até lá para junto dele."},
+  {"v": 2, "t": "Juntaram-se a ele todos os que estavam em apuros, os endividados e os descontentes, e ele se tornou o seu chefe. Havia com ele cerca de quatrocentos homens."},
+  {"v": 3, "t": "Dali Davi foi a Masfa de Moab e disse ao rei de Moab: Permite que meu pai e minha mãe fiquem convosco, até que eu saiba o que Deus fará de mim.", "np": 1},
+  {"v": 4, "t": "E deixou-os na presença do rei de Moab; e eles ficaram com ele todo o tempo em que Davi esteve no refúgio."},
+  {"v": 5, "t": "O profeta Gad disse a Davi: Não fiques no refúgio; parte e vai para a terra de Judá. Davi partiu e foi para o bosque de Haret."},
+  {"s": "O massacre dos sacerdotes de Nob"},
+  {"v": 6, "t": "Saul soube que Davi e os homens que estavam com ele tinham sido descobertos. Saul estava em Gabaá, sentado debaixo da tamargueira, no alto, com a lança na mão, e todos os seus servos estavam de pé à sua volta."},
+  {"v": 7, "t": "Saul disse aos servos que o rodeavam: Ouvi, benjaminitas! Acaso o filho de Jessé vos dará a todos campos e vinhas, e fará de todos vós chefes de mil e chefes de cem,"},
+  {"v": 8, "t": "para que todos vos tenhais conjurado contra mim? Ninguém me avisou de que o meu filho fez aliança com o filho de Jessé; ninguém de vós se compadece de mim, nem me avisa de que o meu filho incitou o meu servo contra mim, para me armar ciladas, como hoje se vê."},
+  {"v": 9, "t": "Doeg, o edomita, que estava entre os servos de Saul, tomou a palavra e disse: Vi o filho de Jessé chegar a Nob, à casa de Aquimelec, filho de Aquitob;"},
+  {"v": 10, "t": "ele consultou o Senhor por Davi, deu-lhe provisões e deu-lhe também a espada de Golias, o filisteu."},
+  {"v": 11, "t": "O rei mandou chamar o sacerdote Aquimelec, filho de Aquitob, e toda a família de seu pai, os sacerdotes que estavam em Nob; e todos vieram ter com o rei.", "np": 1},
+  {"v": 12, "t": "Saul disse: Ouve, filho de Aquitob! Ele respondeu: Aqui estou, meu senhor."},
+  {"v": 13, "t": "Saul lhe disse: Por que conspirastes contra mim, tu e o filho de Jessé? Tu lhe deste pão e uma espada e consultaste a Deus por ele, para que ele se levantasse contra mim e me armasse ciladas, como hoje se vê."},
+  {"v": 14, "t": "Aquimelec respondeu ao rei: Quem há, entre todos os teus servos, tão fiel como Davi, genro do rei, chefe da tua guarda pessoal e honrado em tua casa?"},
+  {"v": 15, "t": "Foi hoje que comecei a consultar a Deus por ele? Longe de mim! Que o rei não impute tal coisa ao seu servo nem a toda a família de meu pai, porque o teu servo não sabia nada deste assunto, nem pouco nem muito."},
+  {"v": 16, "t": "O rei disse: Morrerás, Aquimelec, tu e toda a família de teu pai."},
+  {"v": 17, "t": "E o rei disse aos guardas que o rodeavam: Voltai-vos e matai os sacerdotes do Senhor, porque também eles estão do lado de Davi: sabiam que ele fugia e não me avisaram. Mas os servos do rei não quiseram levantar a mão contra os sacerdotes do Senhor."},
+  {"v": 18, "t": "Então o rei disse a Doeg: Volta-te tu e lança-te sobre os sacerdotes. Doeg, o edomita, voltou-se e lançou-se sobre os sacerdotes; e matou naquele dia oitenta e cinco homens que vestiam o efod de linho."},
+  {"v": 19, "t": "E passou ao fio da espada Nob, a cidade dos sacerdotes: homens e mulheres, crianças e bebês de peito, bois, jumentos e ovelhas, ao fio da espada."},
+  {"v": 20, "t": "Mas escapou um dos filhos de Aquimelec, filho de Aquitob, chamado Abiatar, que fugiu para junto de Davi", "np": 1},
+  {"v": 21, "t": "e lhe contou que Saul tinha matado os sacerdotes do Senhor."},
+  {"v": 22, "t": "Davi disse a Abiatar: Eu sabia, naquele dia, que Doeg, o edomita, estando ali, certamente avisaria Saul. Sou eu o culpado da morte de todos os da casa de teu pai."},
+  {"v": 23, "t": "Fica comigo, não tenhas medo: quem procura a minha vida procura também a tua; comigo estarás em segurança."}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 2,
-   "texto": "Um bando de marginalizados: Davi começa como Jefté, à frente de homens sem lugar na sociedade.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 3,
-   "texto": "Davi descendia de Rute, a moabita (Rute 4,17): talvez por isso confia os pais ao rei de Moab.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 5,
-   "texto": "Gad acompanhará Davi até a velhice (2 Samuel 24,11).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n04",
-   "v": 7,
-   "texto": "Saul fala aos da sua tribo: o reino tornou-se para ele um negócio de família e de clientela.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n05",
-   "v": 10,
-   "texto": "Doeg acrescenta a consulta ao Senhor, que o capítulo anterior não menciona. O Salmo 52, segundo o título, visa este delator.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n06",
-   "v": 17,
-   "texto": "A recusa dos guardas mostra até onde chegou o desvario de Saul: nem os seus o seguem.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n07",
-   "v": 18,
-   "texto": "Cumpre-se, pela mão de um estrangeiro, a sentença contra a casa de Heli (2,31-33).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n08",
-   "v": 19,
-   "texto": "Saul faz contra os sacerdotes do Senhor o extermínio que não quis fazer contra Amalec.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n09",
-   "v": 23,
-   "texto": "Abiatar será o sacerdote de Davi durante todo o seu reinado, até ser exilado por Salomão (1 Reis 2,26-27).",
-   "origem": "projeto antigo"
-  }
+  {"id": "n02", "v": 3, "texto": "Davi descendia de Rute, a moabita (Rute 4,17).", "origem": "projeto antigo, revista"},
+  {"id": "n07", "v": 18, "texto": "Cumpre-se a sentença anunciada contra a casa de Eli (2,31-33).", "origem": "projeto antigo, revista"}
  ],
  "comentarios": {}
 }

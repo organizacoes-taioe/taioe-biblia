@@ -4,135 +4,32 @@
  "estado": "em preparo",
  "atualizado": "2026-12-12",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "Davi em Nob",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "Davi junto de Aquis, rei de Gat",
-   "de": 11
-  }
+  {"id": "1", "titulo": "Davi em Nob", "de": 1},
+  {"id": "2", "titulo": "Davi junto de Aquis, rei de Gat", "de": 11}
  ],
  "texto": [
-  {
-   "s": "Davi em Nob"
-  },
-  {
-   "v": 1,
-   "t": "Davi levantou-se e partiu, e Jônatas voltou para a cidade."
-  },
-  {
-   "v": 2,
-   "t": "Davi foi a Nob, ter com o sacerdote Aquimelec. Aquimelec, assustado com a chegada de Davi, veio ao seu encontro e perguntou-lhe: Por que estás sozinho, e ninguém contigo?",
-   "np": 1
-  },
-  {
-   "v": 3,
-   "t": "Davi respondeu ao sacerdote Aquimelec: O rei encarregou-me de uma missão e me disse: Que ninguém saiba nada do assunto para o qual te envio, nem das ordens que te dei. Quanto aos meus homens, marquei encontro com eles em tal e tal lugar."
-  },
-  {
-   "v": 4,
-   "t": "Agora, pois, que tens à mão? Dá-me cinco pães, ou o que puderes encontrar."
-  },
-  {
-   "v": 5,
-   "t": "O sacerdote respondeu a Davi: Não tenho à mão pão comum, só pão consagrado; contanto que os teus homens se tenham abstido de mulheres."
-  },
-  {
-   "v": 6,
-   "t": "Davi respondeu ao sacerdote: Certamente; quanto a mulheres, temo-nos abstido desde anteontem. Sempre que parto em expedição, os corpos dos meus homens se conservam santos, ainda que se trate de uma viagem profana; quanto mais hoje estarão santos os seus corpos!"
-  },
-  {
-   "v": 7,
-   "t": "O sacerdote deu-lhe então o pão consagrado, porque não havia ali outro pão senão os pães da proposição, que tinham sido retirados da presença do Senhor, para serem substituídos por pães quentes."
-  },
-  {
-   "v": 8,
-   "t": "Estava ali naquele dia, retido diante do Senhor, um dos servos de Saul, chamado Doeg, o edomita, chefe dos pastores de Saul."
-  },
-  {
-   "v": 9,
-   "t": "Davi disse a Aquimelec: Não tens aqui à mão uma lança ou uma espada? Não trouxe comigo nem a minha espada nem as minhas armas, porque a missão do rei era urgente.",
-   "np": 1
-  },
-  {
-   "v": 10,
-   "t": "O sacerdote respondeu: Aqui está a espada de Golias, o filisteu que mataste no vale do Terebinto; está envolta num pano, atrás do efod. Se quiseres levá-la, leva-a, porque aqui não há outra senão esta. Davi disse: Não há outra igual; dá-me essa."
-  },
-  {
-   "s": "Davi junto de Aquis, rei de Gat"
-  },
-  {
-   "v": 11,
-   "t": "Naquele dia, Davi levantou-se e fugiu de Saul, e foi ter com Aquis, rei de Gat.",
-   "np": 1
-  },
-  {
-   "v": 12,
-   "t": "Os servos de Aquis disseram-lhe: Não é este Davi, o rei da terra? Não é a ele que cantavam em coro, dizendo: Saul matou os seus milhares, e Davi, os seus dez milhares?"
-  },
-  {
-   "v": 13,
-   "t": "Davi guardou essas palavras no coração e teve muito medo de Aquis, rei de Gat."
-  },
-  {
-   "v": 14,
-   "t": "Então fingiu-se louco diante deles: fazia-se de insano nas mãos deles, batia contra os batentes da porta e deixava a saliva escorrer pela barba."
-  },
-  {
-   "v": 15,
-   "t": "Aquis disse aos seus servos: Vedes que este homem está louco. Por que o trouxestes a mim?"
-  },
-  {
-   "v": 16,
-   "t": "Falta-me acaso gente louca, para que me trouxésseis este, para fazer loucuras diante de mim? Há de entrar este homem em minha casa?"
-  }
+  {"s": "Davi em Nob"},
+  {"v": 1, "t": "Davi levantou-se e partiu, e Jônatas voltou para a cidade."},
+  {"v": 2, "t": "Davi foi a Nob, ter com o sacerdote Aquimelec. Aquimelec, assustado com a chegada de Davi, veio ao seu encontro e perguntou-lhe: Por que estás sozinho, e ninguém contigo?", "np": 1},
+  {"v": 3, "t": "Davi respondeu ao sacerdote Aquimelec: O rei encarregou-me de uma missão e me disse: Que ninguém saiba nada do assunto para o qual te envio, nem das ordens que te dei. Quanto aos meus homens, marquei encontro com eles em tal e tal lugar."},
+  {"v": 4, "t": "Agora, pois, que tens à mão? Dá-me cinco pães, ou o que puderes encontrar."},
+  {"v": 5, "t": "O sacerdote respondeu a Davi: Não tenho à mão pão comum, só pão consagrado; contanto que os teus homens se tenham abstido de mulheres."},
+  {"v": 6, "t": "Davi respondeu ao sacerdote: Certamente; quanto a mulheres, temo-nos abstido desde anteontem. Sempre que parto em expedição, os corpos dos meus homens se conservam santos, ainda que se trate de uma viagem profana; quanto mais hoje estarão santos os seus corpos!"},
+  {"v": 7, "t": "O sacerdote deu-lhe então o pão consagrado, porque não havia ali outro pão senão os pães da proposição, que tinham sido retirados da presença do Senhor, para serem substituídos por pães quentes."},
+  {"v": 8, "t": "Estava ali naquele dia, retido diante do Senhor, um dos servos de Saul, chamado Doeg, o edomita, chefe dos pastores de Saul."},
+  {"v": 9, "t": "Davi disse a Aquimelec: Não tens aqui à mão uma lança ou uma espada? Não trouxe comigo nem a minha espada nem as minhas armas, porque a missão do rei era urgente.", "np": 1},
+  {"v": 10, "t": "O sacerdote respondeu: Aqui está a espada de Golias, o filisteu que mataste no vale do Terebinto; está envolta num pano, atrás do efod. Se quiseres levá-la, leva-a, porque aqui não há outra senão esta. Davi disse: Não há outra igual; dá-me essa."},
+  {"s": "Davi junto de Aquis, rei de Gat"},
+  {"v": 11, "t": "Naquele dia, Davi levantou-se e fugiu de Saul, e foi ter com Aquis, rei de Gat."},
+  {"v": 12, "t": "Os servos de Aquis disseram-lhe: Não é este Davi, o rei da terra? Não é a ele que cantavam em coro, dizendo: Saul matou os seus milhares, e Davi, os seus dez milhares?"},
+  {"v": 13, "t": "Davi guardou essas palavras no coração e teve muito medo de Aquis, rei de Gat."},
+  {"v": 14, "t": "Então mudou o seu modo de agir diante deles e fingiu-se louco nas mãos deles: fazia riscos nas portas da entrada e deixava a saliva escorrer pela barba."},
+  {"v": 15, "t": "Aquis disse aos seus servos: Vedes que este homem está louco. Por que o trouxestes a mim?"},
+  {"v": 16, "t": "Falta-me acaso gente louca, para que me trouxésseis este, para fazer loucuras diante de mim? Há de entrar este homem em minha casa?"}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 2,
-   "texto": "Nob, perto de Jerusalém, era então o santuário dos sacerdotes descendentes de Heli; Aquimelec é talvez o mesmo Aías de 14,3.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 3,
-   "texto": "Davi mente para obter ajuda; a mentira custará a vida aos sacerdotes de Nob (22,22).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 6,
-   "texto": "A continência sexual era exigida dos combatentes da guerra santa e de quem tocava as coisas sagradas.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n04",
-   "v": 7,
-   "texto": "Os doze pães da proposição ficavam expostos diante do Senhor e eram trocados todos os sábados; só os sacerdotes podiam comê-los (Levítico 24,5-9). Jesus lembrará este episódio para mostrar que a necessidade do homem está acima da regra ritual (Marcos 2,25-26).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n05",
-   "v": 8,
-   "texto": "Retido diante do Senhor: talvez por um voto ou por uma purificação. A menção prepara o capítulo seguinte.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n06",
-   "v": 11,
-   "texto": "Davi refugia-se entre os inimigos, e justamente em Gat, a cidade de Golias, levando a espada do gigante.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n07",
-   "v": 14,
-   "texto": "Os títulos dos Salmos 34 e 56 lembram este episódio. Os loucos eram temidos e respeitados, como tocados pela divindade.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 2, "texto": "Nob, perto de Jerusalém, era então a cidade dos sacerdotes, descendentes de Eli.", "origem": "projeto antigo, revista"},
+  {"id": "n04", "v": 7, "texto": "Os pães da proposição eram doze pães postos diante do Senhor e trocados todos os sábados; só os sacerdotes podiam comê-los. Jesus lembra este episódio em Marcos 2,25-26.", "origem": "projeto antigo, revista"}
  ],
  "comentarios": {}
 }
