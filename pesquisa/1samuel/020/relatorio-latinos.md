@@ -4,7 +4,7 @@
 
 ## Entrou
 - Santo Ambrósio, Sl 118, sermão 14, 22 (PL 15, 1399), trecho 1, v. 1-3,8: Davi se humilha diante de Jônatas, herdeiro do reino, e faz dele defensor.
-- Aelredo de Rievaulx, *De spirituali amicitia* III (PL 195, 677 e 678), trecho 1, v. 13-17,42: o pacto de Davi e Jônatas nasceu da virtude, não do interesse.
+- Aelredo de Rievaulx, *De spirituali amicitia* III (PL 195, 677), trecho 1, v. 13-17,42: o pacto de Davi e Jônatas nasceu da virtude, não do interesse.
 - São Beda, *Allegorica expositio* III, 7 (PL 91, 640), trecho 1, v. 3: o «um passo» entre Davi e a morte era a parede da casa vigiada (Sl 58, título).
 - Filipe de Harvengt, *De institutione clericorum* IV, 68-69 (PL 203, 1084), trecho 2, v. 30,33: Saul se enfurece contra o filho que louva Davi; assim os superiores que se voltam contra quem os corrige.
 - Aelredo de Rievaulx, *De spirituali amicitia* III (PL 195, 693), trecho 2, v. 30-33: Jônatas defende Davi diante do pai furioso, enfrenta a lança e as injúrias.
