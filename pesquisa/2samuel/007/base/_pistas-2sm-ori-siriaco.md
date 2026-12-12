@@ -1,0 +1,15 @@
+# Pistas (2sm-ori-siriaco)
+
+- Narsai, «On the Temptation of Christ - ܥܲܠ ܕܪ̈ܵܘܗܝ ܕܡܵܪܲܢ» (https://syriaccorpus.org/48): trecho com citação de II Samuel (vv. 18); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Genesis - ܣܦܪܐ ܕܒܪܝܬܐ ܣܘܥܪܢܐܝܬ» (https://syriaccorpus.org/228): trecho com citação de II Samuel (vv. 7); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Job - ܦܘܼܫܩܐ ܣܘܼܥܪܢܝܐ ܕܟܬܒܐ ܕܐܝܘܒ ܒܙܥܘܪ̈ܝܬܐ» (https://syriaccorpus.org/233): trecho com citação de II Samuel (vv. 26); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Samuel - ܦܘܼܫܩܐ ܣܘܼܥܪܢܝܐ ܕܫܡܘܐܝܠ ܢܒܝܐ» (https://syriaccorpus.org/236): trecho com citação de II Samuel (vv. 5); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Isaiah - ܦܘܼܫܩܐ ܣܘܼܥܪܢܝܐ ܕܐܫܥܝܐ ܢܒܝܐ» (https://syriaccorpus.org/242): trecho com citação de II Samuel (vv. 28); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal and Spiritual Commentary on Jeremiah - ܦܘܼܫܩܐ ܕܬܠܬܐ ܕܟܬܒܐ ܕܐܪܡܝܐ ܢܒܝܐ ܣܘ» (https://syriaccorpus.org/243): trecho com citação de II Samuel (vv. 4); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Hosea - ܦܘܼܫܩܐ ܣܘܼܥܪܢܝܐ ܕܗܘܼܫܥ ܢܒܝܐ» (https://syriaccorpus.org/246): trecho com citação de II Samuel (vv. 1); fora da comunhão com Roma: só pista (não vai ao site)
+- Philoxenos of Mabbug, «Discourse 4: On Faith and Simplicity - ܡܐܡܪܐ ܕܐܪܒܥܐ ܕܥܠ ܦܫܝܛܘܬܐ» (https://syriaccorpus.org/377): trecho com citação de II Samuel (vv. 8); fora da comunhão com Roma: só pista (não vai ao site)
+- Isaac of Nineveh, «Discourse 34» (https://syriaccorpus.org/425): trecho com citação de II Samuel (vv. 13); fora da comunhão com Roma: só pista (não vai ao site)
+- Gregorius bar Hebraeus, «Metrical Grammar - ܟܬܳܒܳܐ ܕܰܓܪܰܡܰܛܺܝܩܺܝ» (https://syriaccorpus.org/537): trecho com citação de II Samuel (vv. 28); fora da comunhão com Roma: só pista (não vai ao site)
+- Timothy II, «On the Priesthood - ܥܲܠ ܫܘܼܒܼܚܵܗ̇ ܕܟܼܵܗܢܘܼܬܐ» (https://syriaccorpus.org/541): trecho com citação de II Samuel (vv. 16, 7); fora da comunhão com Roma: só pista (não vai ao site)
+- Timothy II, «On the Monastic Profession - ܡܛܠ ܫܘܼܡܠܝ ܡܢ̈ܝܼܚܢܐ» (https://syriaccorpus.org/545): trecho com citação de II Samuel (vv. 1); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionísio bar Salibi (†1171, siríaco ortodoxo), Literal Commentary on Samuel (Digital Syriac Corpus nº 236, https://syriaccorpus.org/236; ~22 KB de XML, versículos escolhidos de 1–2 Samuel): fora da comunhão com Roma, só pista (uso: só pista); conferir capítulo a capítulo (2 Sm 7: a promessa a Davi, lida com Cristo).

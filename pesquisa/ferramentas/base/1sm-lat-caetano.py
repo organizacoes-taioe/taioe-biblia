@@ -3,7 +3,7 @@
     systemd-run --user --scope --slice=pesado.slice -q -- python3 -I -X utf8 pesquisa/ferramentas/base/1sm-lat-caetano.py
 
 Usa o OCR do Google Books/archive.org já baixado para Rute (https://archive.org/details/bub_gb_aTy7bVVB6xAC ; .../download/bub_gb_aTy7bVVB6xAC/bub_gb_aTy7bVVB6xAC_djvu.txt; cópia em pesquisa/cache/1samuel/caetano_1533_djvu.txt).
-O comentário a I Regum (cap. 1–31 = 1 Sm 1–31) vai das linhas ~8426 («IN LIBROS REGUM COMMENTARII. Et primum in eum qui primus Samuelis inscribitur») a ~15517 (antes do «SECVNDI REG.»). Cada página tem cabeçalho «CAPVT .N.»:
+O comentário a I Regum (cap. 1–31 = 1 Sm 1–31) vai das linhas ~8426 («IN LIBROS REGUM COMMENTARII. Et primum in eum qui primus Samuelis inscribitur») a ~15280 (antes do «secundum librum Samuelis commentarii», como no 2sm-lat-caetano; até 12/12 ia a 15517 e o 1 Sm 31 levava 2 Sm 1–2). Cada página tem cabeçalho «CAPVT .N.»:
 corte pelo primeiro cabeçalho de cada capítulo (leitura do numeral romano do OCR, monotônica), recuando até 25 linhas. Aproximado: ±1 página. O OCR (gótico/itálico do séc. XVI, ligaduras e abreviaturas, «s» longo = «f») é RUIM: conferir na imagem.
 Caetano comenta o texto bíblico por lemas, em prosa seca (sentido literal), com remissão aos «hebraeos» e a Jerônimo.
 """
@@ -20,7 +20,7 @@ p = C.baixar(OCR, 'caetano_1533_djvu.txt', minimo=100000)
 L = C.ler(p).split('\n')
 ini = next(i for i in range(8000, 9000) if re.search(r'bros\s+regum\s+commentarij', L[i]))
 ini = ini - 3
-fim = next(i for i in range(ini, len(L)) if re.search(r'SECVNDI\s+REG', L[i])) - 2
+fim = next(i for i in range(15200, 15400) if re.search(r'fecundum\s+librum\s+iemut', L[i])) - 3  # começo do II Reg. (2sm-lat-caetano)
 OCRTAB = str.maketrans({'l': 'I', '!': 'I', '1': 'I', 't': 'I', 'T': 'I', 'f': 'I', '|': 'I', 'i': 'I', 'x': 'X', 'v': 'V', 'u': 'V', 'U': 'V'})
 def leituras(tok):
     out = []

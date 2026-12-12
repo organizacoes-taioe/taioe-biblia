@@ -1,0 +1,54 @@
+# Pré-pesquisa: 2samuel 6
+
+Gerado por `pesquisa/ferramentas/base-indice.py`; não editar à mão. Os textos estão em `base/`,
+na língua original, cortados para este capítulo. A pesquisa do capítulo parte daqui e procura o
+que não é óbvio (`CAPITULO.md`, etapa 6).
+
+24 fontes, 5 orientais.
+
+| autor e obra | passagem | cobre | oriental | arquivo |
+|---|---|---|---|---|
+| Santo Agostinho, Enarrationes in Psalmos, Sl 131 (Vulgata; Sl 132 (hebr.)), sobre 2 Sm 6 | Sl 131 (Vulgata), o salmo inteiro; liga-se a 2 Sm 6 e 7 («Lembrai-vos, Senhor, de Davi»: a arca e o propósito de edificar a casa) | 2 Sm 6: o comentário de Agostinho ao salmo ligado a este episódio; só o título e as citações de 2 Sm tratam do livro, o resto é do salmo |  | [agostinho-enarrationes-sl-131.md](base/agostinho-enarrationes-sl-131.md) (41 KB) |
+| Santo Agostinho, passagens sobre II Samuel (outras obras) | 2 Sm 6; 5 trecho(s) (colunas da PL no rótulo de cada um) | 2 Sm 6: só os parágrafos de outras obras em que cita ou comenta este capítulo (corte por citação de Migne ou palavra-chave: aproximado) |  | [agostinho-passagens-sobre-2samuel.md](base/agostinho-passagens-sobre-2samuel.md) (7 KB) |
+| Santo Ambrósio, passagens sobre II Samuel | 2 Sm 6; 11 trecho(s) (colunas da PL no rótulo de cada um) | 2 Sm 6: só os parágrafos de outras obras em que cita ou comenta este capítulo (corte por citação de Migne ou palavra-chave: aproximado) |  | [ambrosio-passagens-sobre-2samuel.md](base/ambrosio-passagens-sobre-2samuel.md) (7 KB) |
+| Angelômo de Luxeuil, Enarrationes in libros Regum (Livro II) | 2 Sm 6; caput 6 | o comentário (literal e alegórico) ao capítulo; inteiro (corte pelo «CAPUT») |  | [angelomo-enarrationes-in-libros-regum-l2.md](base/angelomo-enarrationes-in-libros-regum-l2.md) (17 KB) |
+| Aphrahat, Demonstration 14: A Petition - ܬܚܘܝܬܐ ܕܦܝܣܐ | 2 Sm 6 (vv. 3, 8, 10, 11, 12, 16, 20, por citação da Peshitta; ver Nota) | 1 bloco(s) do texto siríaco em que o script reconheceu citação de 2 Sm 6, com um bloco de contexto antes e depois (► = bloco do achado) | sim | [aphrahat-demonstration-14-2samuel.md](base/aphrahat-demonstration-14-2samuel.md) (4 KB) |
+| São Bernardo de Claraval, passagens sobre II Samuel | 2 Sm 6; 3 trecho(s) (colunas da PL no rótulo de cada um) | 2 Sm 6: só os parágrafos de outras obras em que cita ou comenta este capítulo (corte por citação de Migne ou palavra-chave: aproximado) |  | [bernardo-passagens-sobre-2samuel.md](base/bernardo-passagens-sobre-2samuel.md) (2 KB) |
+| Cardeal Caetano, In libros Regum commentarii (II Samuel) | 2 Sm 6 | o comentário literal ao capítulo; aproximado (conferir na fonte), ±1 página nas fronteiras |  | [caetano-commentarii-in-ii-regum.md](base/caetano-commentarii-in-ii-regum.md) (13 KB) |
+| Pedro Comestor, Historia scholastica, Historia libri II Regum | 2 Sm 6; CAP. IX a CAP. X | o relato e as glosas ao capítulo; aproximado (conferir na fonte), ±6 linhas nas fronteiras |  | [comestor-historia-libri-ii-regum.md](base/comestor-historia-libri-ii-regum.md) (3 KB) |
+| Dionísio Cartuxo, Enarratio in secundum librum Regum | 2 Sm 6 | o comentário (elucidação literal, depois alegórica e moral) ao capítulo; APROXIMADO (conferir na fonte): o corte por OCR ruim pode errar até 1–2 capítulos, sobretudo a partir da metade do livro |  | [dionisio-cartuxo-enarratio-in-ii-regum.md](base/dionisio-cartuxo-enarratio-in-ii-regum.md) (31 KB) |
+| Santo Efrém (atribuído), In II Samuelem Explanatio | 2 Sm 6 | o trecho atribuído a este capítulo (fronteiras por lema da Vulgata e palavras-chave; aproximado, ± algumas dezenas de linhas) | sim | [efrem-in-samuelem.md](base/efrem-in-samuelem.md) (4 KB) |
+| Glossa ordinária, Liber II Regum | 2 Sm 6 (CAPUT 6; versículos pela numeração da Vulgata) | as glosas ao capítulo, inteiras (versículo a versículo) |  | [glossa-ordinaria-liber-ii-regum.md](base/glossa-ordinaria-liber-ii-regum.md) (4 KB) |
+| São Gregório Magno, passagens sobre II Samuel (outras obras) | 2 Sm 6; 6 trecho(s) (colunas da PL no rótulo de cada um) | 2 Sm 6: só os parágrafos de outras obras em que cita ou comenta este capítulo (corte por citação de Migne ou palavra-chave: aproximado) |  | [gregorio-passagens-sobre-2samuel.md](base/gregorio-passagens-sobre-2samuel.md) (9 KB) |
+| São Jerônimo, passagens sobre II Samuel | 2 Sm 6; 13 trecho(s) (colunas da PL no rótulo de cada um) | 2 Sm 6: só os parágrafos de outras obras em que cita ou comenta este capítulo (corte por citação de Migne ou palavra-chave: aproximado) |  | [jeronimo-passagens-sobre-2samuel.md](base/jeronimo-passagens-sobre-2samuel.md) (18 KB) |
+| Cornélio a Lápide, Commentaria in II Regum | 2 Sm 6 | o comentário versículo a versículo ao capítulo; aproximado (conferir na fonte), ±1 página nas fronteiras |  | [lapide-commentaria-in-ii-regum.md](base/lapide-commentaria-in-ii-regum.md) (47 KB) |
+| Liturgia: onde 2 Sm 6 é lido (Missa e Liturgia das Horas) | 2 Sm 6: 2 leitura(s) | 2 Sm 6: só os versículos lidos em cada ocasião (sub-versículos lidos inteiros); a leitura litúrgica pode cortar o versículo |  | [liturgia.md](base/liturgia.md) (5 KB) |
+| Latinos medievais, passagens sobre II Samuel (Alcuíno a Pedro de Blois) | 2 Sm 6; 18 trecho(s) (colunas da PL no rótulo de cada um) | 2 Sm 6: só os parágrafos de outras obras em que cita ou comenta este capítulo (corte por citação de Migne ou palavra-chave: aproximado) |  | [medievais-passagens-sobre-2samuel.md](base/medievais-passagens-sobre-2samuel.md) (28 KB) |
+| São Gregório de Nazianzo, Oratio 2: passagens sobre II Samuel | 2 Sm 6 (trechos que citam ou recordam o episódio; achados por palavra-chave) | só 1 trecho(s) em que a obra cita ou recorda este capítulo (janelas em volta da palavra-chave; não é comentário contínuo) | sim | [nazianzeno-or2-apologetica.md](base/nazianzeno-or2-apologetica.md) (2 KB) |
+| Padres latinos, passagens sobre II Samuel (Tertuliano a Isidoro) | 2 Sm 6; 9 trecho(s) (colunas da PL no rótulo de cada um) | 2 Sm 6: só os parágrafos de outras obras em que cita ou comenta este capítulo (corte por citação de Migne ou palavra-chave: aproximado) |  | [padres-passagens-sobre-2samuel.md](base/padres-passagens-sobre-2samuel.md) (10 KB) |
+| Procópio de Gaza, Commentarii in II Regum (II Samuel) | 2 Sm 6; a arca; Oza; «dos príncipes de Judá» (2 Sm 6) | os trechos do comentário atribuídos a este capítulo (fronteiras lidas dos títulos «ΚΕΦΑΛ.»/«CAP.» do OCR, traduzidos para o capítulo NV pelo lema; aproximado; grego e latim de um capítulo vêm em blocos separados) | sim | [procopio-commentarii-in-regna.md](base/procopio-commentarii-in-regna.md) (9 KB) |
+| Pseudo-Jerônimo, Quaestiones Hebraicae in libros Regum (In librum II Regum), sobre 2 Sm 6 | 2 Sm 6: 3 entrada(s) sobre versículos do capítulo (Vulgata «II Reg.») | 2 Sm 6: as entradas do comentário que as notas de Migne situam neste capítulo (aproximado; conferir na fonte) |  | [pseudojeronimo-quaestiones-hebraicae-reg.md](base/pseudojeronimo-quaestiones-hebraicae-reg.md) (2 KB) |
+| Rábano Mauro, Commentaria in libros Regum (Livro II) | 2 Sm 6 (caput 6 do L. II de Rábano) | o comentário ao capítulo, inteiro (corte exato pelo «CAPUT» de Rábano) |  | [rabano-commentaria-in-libros-regum-l2.md](base/rabano-commentaria-in-libros-regum-l2.md) (16 KB) |
+| Ruperto de Deutz, De Trinitate et operibus eius, In libros Regum | 2 Sm 6; L. II, caput 26 a L. II, caput 29 | a leitura mística (Cristo e a Igreja) do capítulo (caput 20–39 do L. II); aproximado (conferir na fonte), ±6 linhas nas fronteiras |  | [ruperto-de-trinitate-in-libros-regum.md](base/ruperto-de-trinitate-in-libros-regum.md) (11 KB) |
+| Teodoreto de Ciro, Quaestiones in II Regnorum (II Samuel) | 2 Sm 6; perguntas ΙΘʹ, Κʹ | as perguntas de Teodoreto sobre este capítulo, cada uma com a resposta (pergunta → capítulo lido do conteúdo, aproximado; a pergunta pode tratar também de capítulo vizinho) | sim | [teodoreto-quaestiones-in-regnorum.md](base/teodoreto-quaestiones-in-regnorum.md) (7 KB) |
+| Santo Tomás de Aquino, Suma teológica: peças que citam 2 Sm 6 | 2 Sm 6: 1 peça(s) (objeção, «sed contra», corpo ou resposta) que citam «II Reg. 6» (capítulo da Vulgata, convertido à NV) | 2 Sm 6: só as peças que citam o capítulo; a peça inteira (cita também outros capítulos e livros) |  | [tomas-suma-pecas-que-citam-2samuel.md](base/tomas-suma-pecas-que-citam-2samuel.md) (1 KB) |
+
+## Confirmado que não comentam este capítulo
+
+- Crisóstomo: nenhuma homilia conservada trata deste capítulo (varridos, por palavras-chave, De paenitentia, De jejunio, Ad Theodorum lapsum, De mansuetudine, Quod nemo laeditur, De libello repudii, In Ps. 50; Semei, Absalão, Mical, Oza, a arca e o recenseamento não aparecem).
+- Pedro de Riga, Aurora (fragmentos do Corpus): nenhum verso sobre 2 Sm 6.
+- Beda, Quaestiones XXX in libros Regum: sem questão sobre 2 Sm 6 (só 2 Sm 1, 8 e 23 têm questão).
+- Pseudo-Beda, Quaestiones super libros Regum (L. II, 6 caput): nenhum trecho próprio sobre 2 Sm 6.
+- Hugo de São Vítor, Adnotatiunculae in Regum secundum: sem nota sobre 2 Sm 6.
+- Isidoro, Quaestiones in Vetus Testamentum, In Regum secundum: nenhum trecho próprio sobre 2 Sm 6 (só 6 caput: 7, 11–12, 15/18, 22, 23).
+- São Josemaria Escrivá, Bento XVI, Francisco de Sales, Afonso de Ligório, Teresa, João da Cruz, Luís de Granada, Bossuet: não varridos para este capítulo (só as pistas gerais em 6, 7, 11, 12, 16, 18, 24).
+
+## Pistas (citações em outras obras, a seguir na pesquisa do capítulo)
+
+- Dionysius bar Salibi, «Literal Commentary on the Psalms - ܦܘܼܫܩܐ ܣܘܥܪܢܝܐ ܕܟܬܒܐ ܕܡܙܡܘܪ̈ܐ» (https://syriaccorpus.org/238): trecho com citação de II Samuel (vv. 2); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal and Spiritual Commentary on Jeremiah - ܦܘܼܫܩܐ ܕܬܠܬܐ ܕܟܬܒܐ ܕܐܪܡܝܐ ܢܒܝܐ ܣܘ» (https://syriaccorpus.org/243): trecho com citação de II Samuel (vv. 12, 21, 8); fora da comunhão com Roma: só pista (não vai ao site)
+- Philoxenos of Mabbug, «Discourse 9: On Poverty - ܡܐܡܪܐ ܕܬܫܥܐ ܕܥܠ ܡܣܪܩܘܬܐ» (https://syriaccorpus.org/382): trecho com citação de II Samuel (vv. 12); fora da comunhão com Roma: só pista (não vai ao site)
+- Jacó de Sarug: procurar nos ~195 memre de Bedjan (Homiliae selectae I–V, archive.org `homiliaeselectae01jaco`…) memre sobre a arca e Davi dançando (2 Sm 6) e sobre Davi e Absalão (2 Sm 13–19): o corpus só tem 39; não conferido: só pista.
+- Gregório de Nissa, In Psalmos (título do Sl 58/«Mical»: 1 Sm 19, não 2 Sm 6) e De vita Mosis II (a arca): não é comentário de 2 Sm 6; a dança de Davi diante da arca fica em Ambrósio (De officiis) e Jerônimo (Ep. 22), em 006/base/ (latinos).
+- São Francisco de Sales, Tratado do Amor de Deus, livro de Davi dançando diante da arca (2 Sm 6,14) e Micol: passagem não localizada; conferir no corpus salesiano.
+- Bossuet, Politique tirée de l'Écriture sainte, livro sobre a religião e a arca (Oza): passagem não localizada.

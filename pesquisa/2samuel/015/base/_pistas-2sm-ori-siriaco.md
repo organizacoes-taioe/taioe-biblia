@@ -1,0 +1,13 @@
+# Pistas (2sm-ori-siriaco)
+
+- Narsai, «On Lent III - ܕܚܲܕܼܒܿܫܲܒܵܐ ܕܲܬܼܠܵܬܼܵܐ ܕܨܵܘܡܵܐ» (https://syriaccorpus.org/49): trecho com citação de II Samuel (vv. 21); fora da comunhão com Roma: só pista (não vai ao site)
+- Narsai, «On Isaiah's Vision - ܥܲܠ ܚܙܵܬ̣ܵܐ ܕܲܣܪ̈ܵܦܹܐ ܕܲܚܙܵܐ ܐܹܫܲܥܝܵܐ» (https://syriaccorpus.org/85): trecho com citação de II Samuel (vv. 20); fora da comunhão com Roma: só pista (não vai ao site)
+- Narsai, «On Joseph - ܥܲܠ ܝܵܘܣܸܦ ܟܲܕܼ ܙܲܒܿܢܘܼܗܝ ܐܲܚܵܘ̈ܗܝ» (https://syriaccorpus.org/97): trecho com citação de II Samuel (vv. 4); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Genesis - ܣܦܪܐ ܕܒܪܝܬܐ ܣܘܥܪܢܐܝܬ» (https://syriaccorpus.org/228): trecho com citação de II Samuel (vv. 19); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Leviticus - ܦܘܼܫܩܐ ܣܘܼܥܪܢܝܐ ܕܣܦܪܐ ܕܬܠܬ ܕܡܬܼܩܪܐ ܕܟܗ̈ܢܐ» (https://syriaccorpus.org/230): trecho com citação de II Samuel (vv. 4); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Numbers - ܦܘܼܫܩܐ ܕܣܦܪܐ ܪܒܝܼܥܝܐ ܕܡܬܼܩܪܐ ܕܡܢܝܢܐ ܕܡܦܫܩ ܣܘܥܪܢܐ» (https://syriaccorpus.org/231): trecho com citação de II Samuel (vv. 11); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Joel - ܦܘܼܫܩܐ ܕܢܒܝܘܼܬܗ ܕܝܘܿܐܝܠ ܢܒܝܐ ܣܘܼܥܪܢܐܝܼܬ» (https://syriaccorpus.org/247): trecho com citação de II Samuel (vv. 2); fora da comunhão com Roma: só pista (não vai ao site)
+- Gregorius bar Hebraeus, «Ecclesiastical History - ܟܬܒܐ ܕܐܩܠܣܝܣܛܝܩܝ» (https://syriaccorpus.org/373): trecho com citação de II Samuel (vv. 2, 20, 7); fora da comunhão com Roma: só pista (não vai ao site)
+- Philoxenos of Mabbug, «Discourse 4: On Faith and Simplicity - ܡܐܡܪܐ ܕܐܪܒܥܐ ܕܥܠ ܦܫܝܛܘܬܐ» (https://syriaccorpus.org/377): trecho com citação de II Samuel (vv. 12); fora da comunhão com Roma: só pista (não vai ao site)
+- Isaac of Nineveh, «Discourse 35» (https://syriaccorpus.org/426): trecho com citação de II Samuel (vv. 34); fora da comunhão com Roma: só pista (não vai ao site)
+- Gregorius bar Hebraeus, «Metrical Grammar - ܟܬܳܒܳܐ ܕܰܓܪܰܡܰܛܺܝܩܺܝ» (https://syriaccorpus.org/537): trecho com citação de II Samuel (vv. 21); fora da comunhão com Roma: só pista (não vai ao site)

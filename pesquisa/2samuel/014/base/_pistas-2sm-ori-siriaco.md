@@ -1,0 +1,10 @@
+# Pistas (2sm-ori-siriaco)
+
+- Narsai, «On Lent III - ܕܚܲܕܼܒܿܫܲܒܵܐ ܕܲܬܼܠܵܬܼܵܐ ܕܨܵܘܡܵܐ» (https://syriaccorpus.org/49): trecho com citação de II Samuel (vv. 19); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Leviticus - ܦܘܼܫܩܐ ܣܘܼܥܪܢܝܐ ܕܣܦܪܐ ܕܬܠܬ ܕܡܬܼܩܪܐ ܕܟܗ̈ܢܐ» (https://syriaccorpus.org/230): trecho com citação de II Samuel (vv. 26); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Job - ܦܘܼܫܩܐ ܣܘܼܥܪܢܝܐ ܕܟܬܒܐ ܕܐܝܘܒ ܒܙܥܘܪ̈ܝܬܐ» (https://syriaccorpus.org/233): trecho com citação de II Samuel (vv. 19); fora da comunhão com Roma: só pista (não vai ao site)
+- Gregorius bar Hebraeus, «Ecclesiastical History - ܟܬܒܐ ܕܐܩܠܣܝܣܛܝܩܝ» (https://syriaccorpus.org/373): trecho com citação de II Samuel (vv. 19, 29); fora da comunhão com Roma: só pista (não vai ao site)
+- Philoxenos of Mabbug, «Discourse 5: On Simplicity - ܡܐܡܪܐ ܕܚܡܫܐ ܕܥܠ ܦܫܝܛܘܬܐ» (https://syriaccorpus.org/378): trecho com citação de II Samuel (vv. 32); fora da comunhão com Roma: só pista (não vai ao site)
+- Gregorius bar Hebraeus, «Metrical Grammar - ܟܬܳܒܳܐ ܕܰܓܪܰܡܰܛܺܝܩܺܝ» (https://syriaccorpus.org/537): trecho com citação de II Samuel (vv. 19); fora da comunhão com Roma: só pista (não vai ao site)
+- Ishoʿyahb III of Adiabene, «Letter 17: To the brothers in the monastery of Izla who were seperated from thei» (https://syriaccorpus.org/594): trecho com citação de II Samuel (vv. 14); fora da comunhão com Roma: só pista (não vai ao site)
+- Ishoʿyahb III of Adiabene, «Letter 43: To Mar Yazdannan on the true faith - ܠܡܗܝܡܢܐ ܕܩܘܫܬܐ ܘܕܚܤܝܪ ܩܠܝܠ ܡ̣ܢ ܝ» (https://syriaccorpus.org/620): trecho com citação de II Samuel (vv. 14); fora da comunhão com Roma: só pista (não vai ao site)
