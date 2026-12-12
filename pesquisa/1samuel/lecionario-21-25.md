@@ -1,0 +1,16 @@
+# Lecionário (Vatican News, português): nomes próprios e termos de 1 Sm 21–25 (modernos)
+
+Só a tabela de nomes e termos, como o lecionário os escreve (o texto da leitura não foi copiado). Páginas baixadas
+por `curl` e lidas no texto (não por resumidor): os nomes e as grafias valem como estão na página.
+
+| leitura | dia | link | nomes e termos como escritos |
+|---|---|---|---|
+| 1 Sm 24,3-21 (com Mc 3,13-19) | 23/01/2026 (sexta, 2ª sem. do TC, ano par) | https://www.vaticannews.va/pt/palavra-do-dia/2026/01/23.html | Saul, Davi, Israel; **três mil homens escolhidos** («em todo o Israel»); **rochedos das cabras monteses**; **currais de ovelhas**; **gruta** (nunca «caverna»); **satisfazer suas necessidades**; **ungido do Senhor**; **«a ponta do manto»** (o nosso texto traz «orla»); **«cortou a ponta do manto»**; o coração «se encheu de remorsos» (o nosso: «o coração de Davi o acusou»); **«Senhor, meu rei!»** (o nosso: «Ó rei, meu senhor!»); **«meu pai»** («e meu pai»); **«Que o Senhor seja nosso juiz»** (24,13) e **«O senhor seja juiz e julgue entre mim e ti»** (24,16); **«Dos ímpios sairá a impiedade»**; **«Um cão morto! E uma pulga!»**; **«É esta a tua voz, ó meu filho Davi?»**; **«Tu és mais justo do que eu»**; **«Qual é o homem que, encontrando o seu inimigo, o deixa ir embora tranquilamente?»**. Engadi, Gabaá e o juramento (24,22-23) não aparecem (a leitura acaba em 24,21). |
+| Mc 2,23-28 (com 1 Sm 16,1-13) | 20/01/2026 (terça, 2ª sem. do TC, ano par) | https://www.vaticannews.va/pt/palavra-do-dia/2026/01/20.html | Davi **e seus companheiros**; «**passaram necessidade e tiveram fome**»; «**entrou na casa de Deus**»; «**no tempo em que Abiatar era sumo sacerdote**» (o nosso 21,2 traz Aquimelec); «**comeu os pães oferecidos a Deus**» (não «pães da proposição»); «**só aos sacerdotes é permitido comer esses pães**» |
+| Mt 12,1-8 (com Is 38) | 17/07/2026 (sexta, 15ª sem. do TC, ano par) | https://www.vaticannews.va/pt/palavra-do-dia/2026/07/17.html | Davi **e seus companheiros**; «**estavam sentindo fome**»; «**entrou na casa de Deus**»; «**comeram os pães oferecidos a Deus**»; «**os pães reservados apenas aos sacerdotes**» (esta página traz «Vocês», tradução diferente da de 20/01) |
+
+Observações:
+- Na Missa de dias de semana e nos domingos só se lê 1 Sm 24,3-21 (e, de passagem, 21,2-7 pelos evangelhos de Mc 2 e Mt 12). Na Liturgia das Horas (Ofício das Leituras, segundo a base do capítulo, não conferido na tela) leem-se 1 Sm 21,2-10; 22,1-5 (quinta da 12ª semana do TC) e 1 Sm 25,14-24.28-39 (sábado da 12ª semana do TC): o texto dessas leituras não foi aberto, só a indicação da `base/liturgia.md`.
+- Diferenças do lecionário com o nosso texto (`conteudo/1samuel/024.json`): «gruta» × «caverna»; «ponta do manto» × «orla do manto»; «Senhor, meu rei!» × «Ó rei, meu senhor!»; «se encheu de remorsos» × «o coração de Davi o acusou»; «Que o Senhor seja nosso juiz» (24,13) × «O Senhor seja juiz entre mim e ti». A diferença «Abiatar» (Mc 2,26) × «Aquimelec» (1 Sm 21,2) vem do próprio Evangelho.
+- A página de 23/01 traz, como «palavra dos Papas», Bento XVI (Audiência de 15/03/2006, os Doze); a de 20/01, Francisco (Santa Marta, 07/09/2013). Nenhum deles comenta 1 Sm 24.
+- Não mexi em `conteudo/`.
