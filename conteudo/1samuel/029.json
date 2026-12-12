@@ -25,5 +25,19 @@
   {"id": "n02", "v": 4, "texto": "Com as cabeças destes homens: as dos próprios filisteus.", "origem": "projeto antigo, revista"},
   {"id": "n03", "v": 6, "texto": "Aquis, que é filisteu, jura pelo Deus de Israel, o Deus de Davi.", "origem": "projeto antigo, revista"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "dispensado",
+     "titulo": "Dispensado pelos filisteus: a providência livra Davi de lutar contra Israel",
+     "versiculos": [4, 6, 7, 11],
+     "itens": [
+      {"id": "lapide-i-regum-29-4-deus-corta-o-no-que-prendia-davi", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao livro I dos Reis (Commentaria in I Regum), cap. 29, v. 4, p. 371", "passagem": "cap. 29, v. 4, p. 371 (Lyon, Pelagaud, t. II (OCR do archive.org, corrigido à mão e conferido na imagem da página))", "texto": "«Nota aqui a admirável providência de Deus para com o seu Davi. Davi estava num caso plenamente perigoso e enredado: seria forçado a ser traidor do rei Aquis, se na batalha passasse para Saul e os hebreus, ou inimigo da pátria e dos seus concidadãos, se combatesse contra eles. Mas Deus, como com uma espada, cortou esse nó embaraçado. Inspirou aos filisteus desconfiança da fidelidade de Davi e medo do perigo que correriam se Davi, na batalha, voltasse as costas para os seus hebreus e virasse as armas contra os filisteus, como já fizera antes. Por isso mandam que ele se retire da batalha e seja enviado para casa. Aquis o fez com grande honra e louvor de Davi, e também em proveito e vantagem dele. Pois Davi, retirando-se da batalha, perseguiu os amalecitas e lhes tirou os despojos que tinham arrebatado da sua Siceleg, com a rica presa deles mesmos: o que não teria podido fazer, se tivesse permanecido com Aquis.»", "link": "https://archive.org/details/commentariainscr02lapi", "original": "Nota hic miram Dei erga suum Davidem providentiam. David enim hic erat in casu plane periculoso et implexo, ut cogeretur vel Achis regis esse proditor, si in praelio ad Saulem et Hebraeos deficeret, vel patriae et civium suorum esse hostis, si contra eos pugnaret. Sed Deus nodum hunc perplexum ense quasi abscidit. Immisit enim Philisthaeis diffidentiam de Davidis fide, et periculi metum quod subibant, si David in praelio ad suos Hebraeos terga verteret, cum iisque arma in Philisthaeos converteret, uti ante fecerat. Quare jubent illum e praelio recedere, et domum remitti. Fecit id Achis magno cum honore et laude Davidis aeque ac ejus utilitate et commodo. David enim e praelio recedens persecutus est Amalecitas, eisque spolia quae ex sua Siceleg rapuerant, abstulit cum opima ipsorummet praeda: quod si mansisset cum Achis, facere nequivisset."},
+      {"id": "teodoreto-quaest-1reg-64-davi-nao-combate-com-os-filisteus", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Questões sobre o primeiro livro dos Reinos (Quaestiones in libros Regnorum), pergunta 64", "passagem": "Pergunta 64 (cf. 1 Sm 29,4-11) (PG 80, 596; texto digital da «Ψηφιακή Πατρολογία» (Univ. do Egeu))", "texto": "«Quanto a Davi não ter combatido ao lado dos filisteus, julgo que foi disposição da economia divina. Pois Deus não teria deixado que o povo perecesse; ao contrário, cuidou de todos, do povo e de Saul.»", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Quaestiones%20in%20libros%20Regnorum%20et%20Paralipomenon.pdf", "original": "Τὸ μέντοι τὸν Δαβὶδ μὴ συμπαρατάξασθαι τοῖς ἀλλοφύλοις, θείας οἰκονομίας εἶναι ὑπείληφα. Οὐ γὰρ ἂν περιεῖδε τὸν λαὸν διολλύμενον· ἀλλὰ πᾶσαν καὶ τοῦ λαοῦ, καὶ τοῦ Σαοὺλ ἐποιήσατο πρόνοιαν."}
+     ]
+    }
+   ]
+  }
+ }
 }
