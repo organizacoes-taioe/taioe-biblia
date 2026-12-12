@@ -1,0 +1,48 @@
+{
+ "livro": "2samuel",
+ "cap": 1,
+ "estado": "em preparo",
+ "atualizado": "2026-12-12",
+ "trechos": [
+  {"id": "1", "titulo": "Davi sabe da morte de Saul", "de": 1},
+  {"id": "2", "titulo": "O lamento de Davi por Saul e Jônatas", "de": 17}
+ ],
+ "texto": [
+  {"s": "Davi sabe da morte de Saul"},
+  {"v": 1, "t": "Depois da morte de Saul, Davi voltou da vitória sobre os amalecitas e ficou dois dias em Siceleg."},
+  {"v": 2, "t": "No terceiro dia, chegou do acampamento de Saul um homem com as vestes rasgadas e a cabeça coberta de terra. Ao chegar junto de Davi, lançou-se por terra e prostrou-se."},
+  {"v": 3, "t": "Davi perguntou-lhe: De onde vens? Ele respondeu: Fugi do acampamento de Israel."},
+  {"v": 4, "t": "Davi perguntou: Que aconteceu? Conta-me. Ele respondeu: O povo fugiu da batalha, e muitos do povo caíram mortos; e também Saul e seu filho Jônatas morreram."},
+  {"v": 5, "t": "Davi perguntou ao jovem que lhe trazia a notícia: Como sabes que Saul e seu filho Jônatas estão mortos?", "np": 1},
+  {"v": 6, "t": "O jovem que lhe dava a notícia respondeu: Por acaso eu estava no monte Gelboé, e Saul estava apoiado na sua lança, e os carros e os cavaleiros se aproximavam dele."},
+  {"v": 7, "t": "Voltando-se para trás, ele me viu e me chamou. Eu respondi: Aqui estou."},
+  {"v": 8, "t": "Ele me perguntou: Quem és tu? Respondi: Sou um amalecita."},
+  {"v": 9, "t": "Ele me disse: Põe-te sobre mim e mata-me, porque me tomou a agonia, e a vida ainda está toda em mim."},
+  {"v": 10, "t": "Pus-me sobre ele e o matei, porque sabia que ele não sobreviveria à sua queda. Depois tomei o diadema que tinha na cabeça e o bracelete que tinha no braço, e os trouxe aqui ao meu senhor."},
+  {"v": 11, "t": "Davi tomou as suas vestes e as rasgou, e o mesmo fizeram todos os homens que estavam com ele;", "np": 1},
+  {"v": 12, "t": "e lamentaram-se, choraram e jejuaram até a tarde por Saul e por seu filho Jônatas, pelo povo do Senhor e pela casa de Israel, porque tinham caído pela espada."},
+  {"v": 13, "t": "Davi perguntou ao jovem que lhe trouxera a notícia: De onde és? Ele respondeu: Sou filho de um estrangeiro, de um amalecita.", "np": 1},
+  {"v": 14, "t": "Davi lhe disse: Como não tiveste medo de estender a mão para matar o ungido do Senhor?"},
+  {"v": 15, "t": "Davi chamou um dos seus rapazes e disse: Aproxima-te e mata-o! Ele o feriu, e ele morreu."},
+  {"v": 16, "t": "E Davi lhe disse: O teu sangue caia sobre a tua cabeça, porque a tua própria boca te acusou, quando disseste: Eu matei o ungido do Senhor."},
+  {"s": "O lamento de Davi por Saul e Jônatas"},
+  {"v": 17, "t": "Davi entoou esta lamentação sobre Saul e sobre seu filho Jônatas,"},
+  {"v": 18, "t": "e mandou ensiná-la aos filhos de Judá: é o Cântico do Arco, que está escrito no livro do Justo. Ele disse:"},
+  {"v": 19, "l": ["A tua glória, ó Israel, jaz morta sobre os teus montes!", "Como caíram os heróis!"]},
+  {"v": 20, "l": ["Não o anuncieis em Gat,", "não o publiqueis nas ruas de Ascalon,", "para que não se alegrem as filhas dos filisteus,", "para que não exultem as filhas dos incircuncisos."]},
+  {"v": 21, "l": ["Montes de Gelboé, não caia sobre vós orvalho nem chuva,", "nem haja em vós campos de primícias!", "Porque ali foi aviltado o escudo dos heróis,", "o escudo de Saul, como se não fosse ungido com óleo."]},
+  {"v": 22, "l": ["Do sangue dos feridos, da gordura dos heróis,", "o arco de Jônatas nunca recuou,", "e a espada de Saul não voltava vazia."]},
+  {"v": 23, "l": ["Saul e Jônatas, amáveis e encantadores na vida,", "nem na morte se separaram;", "eram mais velozes que as águias,", "mais fortes que os leões."]},
+  {"v": 24, "l": ["Filhas de Israel, chorai por Saul,", "que vos vestia de escarlate e de delícias,", "que punha enfeites de ouro nos vossos vestidos."]},
+  {"v": 25, "l": ["Como caíram os heróis no meio da batalha!", "Jônatas jaz morto sobre os teus montes."]},
+  {"v": 26, "l": ["Estou em angústia por ti, meu irmão Jônatas;", "tu me eras tão querido!", "O teu amor me era maravilhoso,", "mais que o amor das mulheres."]},
+  {"v": 27, "l": ["Como caíram os heróis,", "e pereceram as armas de guerra!"]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "O Segundo Livro de Samuel continua o primeiro (na Bíblia hebraica, os dois eram um só livro) e conta o reinado de Davi.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 6, "texto": "Em 1 Samuel 31,4, Saul se lança sobre a própria espada: o amalecita mente, esperando uma recompensa do novo rei.", "origem": "projeto antigo, revista"},
+  {"id": "n05", "v": 18, "texto": "O livro do Justo era uma coleção de cânticos antigos, hoje perdida, citada também em Josué 10,13.", "origem": "projeto antigo, revista"},
+  {"id": "n07", "v": 21, "texto": "Os escudos de couro eram untados com óleo antes do combate.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}

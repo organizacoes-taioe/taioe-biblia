@@ -1,0 +1,28 @@
+{
+ "livro": "2samuel",
+ "cap": 4,
+ "estado": "em preparo",
+ "atualizado": "2026-12-12",
+ "trechos": [
+  {"id": "1", "titulo": "O assassinato de Isbaal", "de": 1}
+ ],
+ "texto": [
+  {"s": "O assassinato de Isbaal"},
+  {"v": 1, "t": "Quando Isbaal, filho de Saul, soube que Abner tinha morrido em Hebron, desfaleceu-lhe a coragem, e todo o Israel ficou consternado."},
+  {"v": 2, "t": "O filho de Saul tinha dois chefes de bando: um chamava-se Baana, e o outro, Recab; eram filhos de Remon, de Berot, da tribo de Benjamim, pois também Berot era considerada parte de Benjamim.", "np": 1},
+  {"v": 3, "t": "Os habitantes de Berot tinham fugido para Getaim, onde vivem como estrangeiros até hoje."},
+  {"v": 4, "t": "Jônatas, filho de Saul, tinha um filho aleijado dos pés. Tinha cinco anos quando chegou de Jezrael a notícia da morte de Saul e de Jônatas; a sua ama o tomou e fugiu, mas, na pressa da fuga, o menino caiu e ficou coxo. Chamava-se Meribaal."},
+  {"v": 5, "t": "Os filhos de Remon, de Berot, Recab e Baana, partiram e chegaram, no maior calor do dia, à casa de Isbaal, que dormia a sesta.", "np": 1},
+  {"v": 6, "t": "Entraram até o interior da casa, como quem vai buscar trigo, e o feriram no ventre; e Recab e seu irmão Baana escaparam."},
+  {"v": 7, "t": "Entraram na casa quando ele dormia na cama, no seu quarto; feriram-no, mataram-no e cortaram-lhe a cabeça. Depois, levando a cabeça, caminharam a noite inteira pelo caminho da Arabá."},
+  {"v": 8, "t": "Levaram a cabeça de Isbaal a Davi, em Hebron, e disseram ao rei: Aqui está a cabeça de Isbaal, filho de Saul, teu inimigo, que procurava tirar-te a vida. Hoje o Senhor concedeu ao rei, meu senhor, vingança de Saul e da sua descendência."},
+  {"v": 9, "t": "Davi respondeu a Recab e a seu irmão Baana, filhos de Remon, de Berot: Pela vida do Senhor, que me livrou de toda angústia:", "np": 1},
+  {"v": 10, "t": "aquele que me trouxe a notícia de que Saul estava morto, julgando trazer uma boa notícia, eu o prendi e o matei em Siceleg; foi essa a recompensa que lhe dei pela notícia."},
+  {"v": 11, "t": "Quanto mais agora, quando homens perversos mataram um homem inocente em sua casa, na sua cama! Não hei de pedir-vos contas do seu sangue e eliminar-vos da terra?"},
+  {"v": 12, "t": "Davi deu ordem aos seus rapazes, e eles os mataram; cortaram-lhes as mãos e os pés e os penduraram junto ao tanque de Hebron. A cabeça de Isbaal, tomaram-na e a sepultaram no túmulo de Abner, em Hebron."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 4, "texto": "Meribaal: em muitas Bíblias, Mefiboset.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}

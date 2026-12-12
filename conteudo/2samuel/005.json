@@ -1,0 +1,50 @@
+{
+ "livro": "2samuel",
+ "cap": 5,
+ "estado": "em preparo",
+ "atualizado": "2026-12-12",
+ "trechos": [
+  {"id": "1", "titulo": "Davi rei de todo o Israel", "de": 1},
+  {"id": "2", "titulo": "A conquista de Jerusalém", "de": 6},
+  {"id": "3", "titulo": "Vitórias sobre os filisteus", "de": 17}
+ ],
+ "texto": [
+  {"s": "Davi rei de todo o Israel"},
+  {"v": 1, "t": "Todas as tribos de Israel vieram ter com Davi em Hebron e disseram: Somos teus ossos e tua carne."},
+  {"v": 2, "t": "Já antes, quando Saul era nosso rei, eras tu que conduzias Israel nas suas saídas e entradas. E o Senhor te disse: Tu apascentarás o meu povo Israel e serás o chefe de Israel."},
+  {"v": 3, "t": "Todos os anciãos de Israel vieram ter com o rei em Hebron; o rei Davi fez aliança com eles em Hebron, diante do Senhor, e eles ungiram Davi rei sobre Israel."},
+  {"v": 4, "t": "Davi tinha trinta anos quando começou a reinar, e reinou quarenta anos:", "np": 1},
+  {"v": 5, "t": "em Hebron reinou sobre Judá sete anos e seis meses, e em Jerusalém reinou trinta e três anos sobre todo o Israel e Judá."},
+  {"s": "A conquista de Jerusalém"},
+  {"v": 6, "t": "O rei marchou com os seus homens sobre Jerusalém, contra os jebuseus que habitavam a região. Estes disseram a Davi: Não entrarás aqui; até os cegos e os coxos te repelirão! Queriam dizer: Davi não entrará aqui."},
+  {"v": 7, "t": "Mas Davi tomou a fortaleza de Sião, que é a Cidade de Davi."},
+  {"v": 8, "t": "Naquele dia Davi dissera: Quem quiser ferir os jebuseus, suba pelo canal da fonte, até esses coxos e cegos que Davi detesta. Por isso se diz: Cego e coxo não entrarão na casa."},
+  {"v": 9, "t": "Davi estabeleceu-se na fortaleza e chamou-a Cidade de Davi; e construiu ao redor, desde o Milo para dentro."},
+  {"v": 10, "t": "Davi ia crescendo em poder, e o Senhor, Deus dos exércitos, estava com ele."},
+  {"v": 11, "t": "Hiram, rei de Tiro, enviou mensageiros a Davi, com madeira de cedro, carpinteiros e pedreiros, que construíram uma casa para Davi.", "np": 1},
+  {"v": 12, "t": "E Davi reconheceu que o Senhor o tinha confirmado rei sobre Israel e tinha exaltado o seu reino por amor do seu povo Israel."},
+  {"v": 13, "t": "Depois de vir de Hebron, Davi tomou ainda concubinas e mulheres de Jerusalém, e nasceram-lhe outros filhos e filhas.", "np": 1},
+  {"v": 14, "t": "Estes são os nomes dos que lhe nasceram em Jerusalém: Samua, Sobab, Natã, Salomão,"},
+  {"v": 15, "t": "Jebaar, Elisua, Nefeg,"},
+  {"v": 16, "t": "Jafia, Elisama, Eliada e Elifalet."},
+  {"s": "Vitórias sobre os filisteus"},
+  {"v": 17, "t": "Quando os filisteus souberam que Davi tinha sido ungido rei sobre Israel, subiram todos à sua procura. Davi soube disso e desceu à fortaleza."},
+  {"v": 18, "t": "Os filisteus chegaram e espalharam-se pelo vale dos Refaim."},
+  {"v": 19, "t": "Davi consultou o Senhor: Devo subir contra os filisteus? Tu os entregarás nas minhas mãos? O Senhor respondeu a Davi: Sobe, porque certamente entregarei os filisteus nas tuas mãos."},
+  {"v": 20, "t": "Davi foi a Baal-Farasim e ali os derrotou, e disse: O Senhor abriu brecha entre os meus inimigos diante de mim, como as águas abrem brecha. Por isso deram àquele lugar o nome de Baal-Farasim."},
+  {"v": 21, "t": "Os filisteus deixaram ali os seus ídolos, e Davi e os seus homens os levaram."},
+  {"v": 22, "t": "Os filisteus tornaram a subir e espalharam-se pelo vale dos Refaim.", "np": 1},
+  {"v": 23, "t": "Davi consultou o Senhor, que lhe respondeu: Não subas; dá a volta por trás deles e ataca-os pelo lado das balsameiras."},
+  {"v": 24, "t": "Quando ouvires um ruído de passos na copa das balsameiras, então lança-te ao combate, porque o Senhor terá saído à tua frente para ferir o exército dos filisteus."},
+  {"v": 25, "t": "Davi fez como o Senhor lhe ordenara e bateu os filisteus desde Gabaá até a entrada de Gazer."}
+ ],
+ "notas": [
+  {"id": "n02", "v": 2, "texto": "Os versículos 1 a 3 são a primeira leitura da solenidade de Cristo Rei, no ano C, com o Evangelho de Jesus que reina da cruz (Lucas 23,35-43): o rei e pastor de Israel aponta para Cristo.", "origem": "projeto antigo, revista"},
+  {"id": "n04", "v": 6, "texto": "Jerusalém, cidade cananeia que nenhuma tribo tinha conquistado, ficava entre Judá e Benjamim; tomada por Davi, tornou-se a capital do reino. Os jebuseus confiavam tanto nas muralhas que diziam bastarem cegos e coxos para defendê-las.", "origem": "projeto antigo, revista"},
+  {"id": "n05", "v": 8, "texto": "O canal da fonte: talvez o poço que levava da cidade à fonte de Gion, por onde os homens de Davi teriam entrado.", "origem": "projeto antigo, revista"},
+  {"id": "n06", "v": 9, "texto": "O Milo era provavelmente um aterro em terraços que sustentava as construções na encosta da colina.", "origem": "projeto antigo, revista"},
+  {"id": "n07", "v": 11, "texto": "Tiro, na costa fenícia, era famosa pelos seus artesãos e pela madeira de cedro do Líbano.", "origem": "projeto antigo, revista"},
+  {"id": "n08", "v": 14, "texto": "Natã é, segundo Lucas 3,31, o antepassado de Jesus; Salomão, segundo Mateus 1,6.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}
