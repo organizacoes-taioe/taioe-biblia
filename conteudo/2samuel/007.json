@@ -1,0 +1,50 @@
+{
+ "livro": "2samuel",
+ "cap": 7,
+ "estado": "em preparo",
+ "atualizado": "2026-12-13",
+ "trechos": [
+  {"id": "1", "titulo": "A profecia de Natã", "de": 1},
+  {"id": "2", "titulo": "A oração de Davi", "de": 18}
+ ],
+ "texto": [
+  {"s": "A profecia de Natã"},
+  {"v": 1, "t": "Quando o rei já habitava em sua casa, e o Senhor lhe tinha dado descanso de todos os inimigos ao redor,"},
+  {"v": 2, "t": "disse ao profeta Natã: Vê: eu moro numa casa de cedro, e a arca de Deus mora entre cortinas!"},
+  {"v": 3, "t": "Natã respondeu ao rei: Vai e faze tudo o que tens no coração, porque o Senhor está contigo."},
+  {"v": 4, "t": "Mas naquela mesma noite a palavra do Senhor foi dirigida a Natã nestes termos:", "np": 1},
+  {"v": 5, "t": "Vai e dize ao meu servo Davi: Assim diz o Senhor: És tu que me construirás uma casa para eu habitar?"},
+  {"v": 6, "t": "Desde o dia em que tirei os filhos de Israel do Egito até hoje, nunca habitei numa casa; andei de um lugar para outro numa tenda e numa Morada."},
+  {"v": 7, "t": "Em todos os lugares por onde andei com todos os filhos de Israel, acaso disse alguma vez a alguma das tribos de Israel, a quem ordenei que apascentasse o meu povo Israel: Por que não me construístes uma casa de cedro?"},
+  {"v": 8, "t": "Agora, pois, assim dirás ao meu servo Davi: Assim diz o Senhor dos exércitos: Eu te tirei das pastagens, de detrás das ovelhas, para que fosses chefe do meu povo Israel.", "np": 1},
+  {"v": 9, "t": "Estive contigo por onde quer que andaste e exterminei diante de ti todos os teus inimigos; e te farei um nome grande como o nome dos grandes da terra."},
+  {"v": 10, "t": "Prepararei um lugar para o meu povo Israel e o plantarei, e ele habitará no seu lugar e não será mais perturbado; e os perversos não tornarão a oprimi-lo como antes,"},
+  {"v": 11, "t": "desde o dia em que constituí juízes sobre o meu povo Israel; e te darei descanso de todos os teus inimigos. E o Senhor te anuncia que o Senhor te fará uma casa."},
+  {"v": 12, "t": "Quando se completarem os teus dias e repousares com teus pais, suscitarei depois de ti a tua descendência, que sairá das tuas entranhas, e firmarei o seu reino."},
+  {"v": 13, "t": "Ele construirá uma casa ao meu nome, e eu firmarei para sempre o trono do seu reino."},
+  {"v": 14, "t": "Eu serei para ele um pai, e ele será para mim um filho. Se ele cometer alguma falta, eu o castigarei com vara de homens e com açoites humanos,"},
+  {"v": 15, "t": "mas não retirarei dele a minha misericórdia, como a retirei de Saul, a quem afastei de diante de ti."},
+  {"v": 16, "t": "A tua casa e o teu reino serão estáveis para sempre diante de ti, e o teu trono será firme para sempre."},
+  {"v": 17, "t": "Natã falou a Davi segundo todas estas palavras e toda esta visão."},
+  {"s": "A oração de Davi"},
+  {"v": 18, "t": "Então o rei Davi entrou, sentou-se diante do Senhor e disse: Quem sou eu, Senhor Deus, e que é a minha casa, para que me tenhas trazido até aqui?"},
+  {"v": 19, "t": "E ainda isso te pareceu pouco, Senhor Deus: falaste também da casa do teu servo para um futuro distante. Esta é a lei para os homens, Senhor Deus!"},
+  {"v": 20, "t": "Que mais poderia Davi dizer-te? Tu conheces o teu servo, Senhor Deus."},
+  {"v": 21, "t": "Por causa da tua palavra e segundo o teu coração, fizeste todas estas grandes coisas, para dá-las a conhecer ao teu servo."},
+  {"v": 22, "t": "Por isso és grande, Senhor Deus: não há ninguém como tu, e não há Deus fora de ti, segundo tudo o que ouvimos com os nossos ouvidos."},
+  {"v": 23, "t": "E que outra nação há na terra como o teu povo Israel, que Deus foi resgatar para fazer dele o seu povo, para dar-lhe um nome e fazer por eles coisas grandes e terríveis em favor da tua terra, diante do teu povo, que resgataste para ti do Egito, das nações e dos seus deuses?"},
+  {"v": 24, "t": "Tu firmaste para ti o teu povo Israel, para que fosse o teu povo para sempre; e tu, Senhor, te tornaste o seu Deus."},
+  {"v": 25, "t": "Agora, pois, Senhor Deus, confirma para sempre a palavra que disseste sobre o teu servo e sobre a sua casa, e faze como disseste!", "np": 1},
+  {"v": 26, "t": "Que o teu nome seja engrandecido para sempre, e que se diga: O Senhor dos exércitos é o Deus de Israel! E a casa do teu servo Davi será firme diante de ti,"},
+  {"v": 27, "t": "porque tu, Senhor dos exércitos, Deus de Israel, fizeste esta revelação ao teu servo: Eu te construirei uma casa. Por isso o teu servo encontrou coragem para te dirigir esta oração."},
+  {"v": 28, "t": "Agora, pois, Senhor Deus, tu és Deus, e as tuas palavras são verdade; e prometeste ao teu servo este bem."},
+  {"v": 29, "t": "Digna-te, pois, abençoar a casa do teu servo, para que ela permaneça para sempre diante de ti; porque tu, Senhor Deus, falaste, e com a tua bênção a casa do teu servo será bendita para sempre."}
+ ],
+ "notas": [
+  {"id": "n02", "v": 5, "texto": "O capítulo joga com a palavra casa: Davi quer construir uma casa, isto é, um templo, para Deus; é Deus quem construirá uma casa, isto é, uma dinastia, para Davi.", "origem": "projeto antigo"},
+  {"id": "n03", "v": 12, "texto": "É a promessa pela qual Israel passou a esperar o Messias, filho de Davi, de reino sem fim; o anjo Gabriel a recorda a Maria (Lucas 1,32-33).", "origem": "projeto antigo, revista"},
+  {"id": "n07", "v": 16, "texto": "Os versículos 1 a 16, com cortes, são lidos no 4º domingo do Advento do ano B e na Missa da manhã de 24 de dezembro; os versículos 4-5, 12-14 e 16, na solenidade de São José.", "origem": "nova: uso na liturgia"},
+  {"id": "n05", "v": 18, "texto": "Diante do Senhor: na tenda da arca.", "origem": "projeto antigo"}
+ ],
+ "comentarios": {}
+}

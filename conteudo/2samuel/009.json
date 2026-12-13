@@ -1,0 +1,30 @@
+{
+ "livro": "2samuel",
+ "cap": 9,
+ "estado": "em preparo",
+ "atualizado": "2026-12-13",
+ "trechos": [
+  {"id": "1", "titulo": "Davi e Meribaal", "de": 1}
+ ],
+ "texto": [
+  {"s": "Davi e Meribaal"},
+  {"v": 1, "t": "Davi perguntou: Resta ainda alguém da casa de Saul, com quem eu possa usar de bondade por amor de Jônatas?"},
+  {"v": 2, "t": "Havia um servo da casa de Saul chamado Siba. Chamaram-no à presença de Davi, e o rei lhe perguntou: És tu Siba? Ele respondeu: Sou eu, teu servo."},
+  {"v": 3, "t": "O rei perguntou: Não resta mais ninguém da casa de Saul, com quem eu possa usar da bondade de Deus? Siba respondeu ao rei: Resta ainda um filho de Jônatas, aleijado dos pés."},
+  {"v": 4, "t": "Onde está ele? perguntou o rei. Siba respondeu ao rei: Está na casa de Maquir, filho de Amiel, em Lodabar."},
+  {"v": 5, "t": "O rei Davi mandou buscá-lo na casa de Maquir, filho de Amiel, em Lodabar.", "np": 1},
+  {"v": 6, "t": "Quando Meribaal, filho de Jônatas, filho de Saul, chegou junto de Davi, caiu com o rosto por terra e prostrou-se. Davi disse: Meribaal! Ele respondeu: Aqui está o teu servo."},
+  {"v": 7, "t": "Davi lhe disse: Não tenhas medo, porque certamente usarei de bondade contigo por amor de Jônatas, teu pai; eu te restituirei todas as terras de Saul, teu pai, e tu comerás sempre à minha mesa."},
+  {"v": 8, "t": "Ele se prostrou e disse: Quem é o teu servo, para que te voltes para um cão morto como eu?"},
+  {"v": 9, "t": "Então o rei chamou Siba, servo de Saul, e lhe disse: Tudo o que pertencia a Saul e a toda a sua casa, eu o dou ao filho do teu senhor.", "np": 1},
+  {"v": 10, "t": "Tu, os teus filhos e os teus servos lavrareis a terra para ele e recolhereis os frutos, para que o filho do teu senhor tenha pão para comer; mas Meribaal, filho do teu senhor, comerá sempre à minha mesa. Siba tinha quinze filhos e vinte servos."},
+  {"v": 11, "t": "Siba respondeu ao rei: O teu servo fará tudo o que o rei, meu senhor, ordenou ao seu servo. E Meribaal comia à mesa do rei como um dos filhos do rei."},
+  {"v": 12, "t": "Meribaal tinha um filho pequeno, chamado Mica; e todos os que moravam na casa de Siba estavam a serviço de Meribaal."},
+  {"v": 13, "t": "Meribaal morava em Jerusalém, porque comia sempre à mesa do rei; e era coxo dos dois pés."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "Davi cumpre a promessa feita a Jônatas, de nunca retirar a sua bondade da casa dele (1 Samuel 20,14-15).", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 7, "texto": "Não tenhas medo: o novo rei costumava exterminar a família do rei anterior, e Meribaal esperava o pior.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}

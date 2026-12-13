@@ -1,0 +1,45 @@
+{
+ "livro": "2samuel",
+ "cap": 6,
+ "estado": "em preparo",
+ "atualizado": "2026-12-13",
+ "trechos": [
+  {"id": "1", "titulo": "A arca levada para Jerusalém", "de": 1},
+  {"id": "2", "titulo": "Davi e Micol", "de": 20}
+ ],
+ "texto": [
+  {"s": "A arca levada para Jerusalém"},
+  {"v": 1, "t": "Davi reuniu de novo todos os homens escolhidos de Israel, trinta mil."},
+  {"v": 2, "t": "Levantou-se e partiu de Baala de Judá, com todo o povo que estava com ele, para fazer subir de lá a arca de Deus, sobre a qual é invocado o nome do Senhor dos exércitos, que está sentado sobre os querubins."},
+  {"v": 3, "t": "Puseram a arca de Deus num carro novo e a tiraram da casa de Abinadab, que ficava na colina. Oza e Aio, filhos de Abinadab, conduziam o carro novo."},
+  {"v": 4, "t": "Levaram-no da casa de Abinadab, que ficava na colina, com a arca de Deus; e Aio ia à frente da arca."},
+  {"v": 5, "t": "Davi e todo o Israel dançavam diante do Senhor ao som de toda sorte de instrumentos de madeira de cipreste, de cítaras, harpas, tamborins, sistros e címbalos."},
+  {"v": 6, "t": "Quando chegaram à eira de Nacon, Oza estendeu a mão para a arca de Deus e a segurou, porque os bois tropeçaram.", "np": 1},
+  {"v": 7, "t": "A ira do Senhor inflamou-se contra Oza, e Deus o feriu ali por aquela temeridade; e ele morreu ali, junto da arca de Deus."},
+  {"v": 8, "t": "Davi ficou indignado porque o Senhor tinha aberto uma brecha em Oza; e aquele lugar se chama até hoje Farés-Oza."},
+  {"v": 9, "t": "Naquele dia Davi teve medo do Senhor e disse: Como poderá a arca do Senhor vir para junto de mim?"},
+  {"v": 10, "t": "E Davi não quis levar a arca do Senhor para junto de si, na Cidade de Davi, mas a fez levar para a casa de Obed-Edom, de Gat."},
+  {"v": 11, "t": "A arca do Senhor ficou três meses na casa de Obed-Edom, de Gat, e o Senhor abençoou Obed-Edom e toda a sua casa."},
+  {"v": 12, "t": "Contaram ao rei Davi: O Senhor abençoou Obed-Edom e tudo o que ele tem, por causa da arca de Deus. Então Davi foi e fez subir com alegria a arca de Deus da casa de Obed-Edom para a Cidade de Davi.", "np": 1},
+  {"v": 13, "t": "Quando os que levavam a arca do Senhor tinham dado seis passos, ele sacrificou um boi e um bezerro cevado."},
+  {"v": 14, "t": "E Davi dançava com todas as forças diante do Senhor; Davi estava cingido com um efod de linho."},
+  {"v": 15, "t": "Assim Davi e toda a casa de Israel fizeram subir a arca do Senhor entre aclamações e ao som da trombeta."},
+  {"v": 16, "t": "Quando a arca do Senhor entrou na Cidade de Davi, Micol, filha de Saul, olhando pela janela, viu o rei Davi pulando e dançando diante do Senhor, e desprezou-o no seu coração.", "np": 1},
+  {"v": 17, "t": "Introduziram a arca do Senhor e a colocaram no seu lugar, no meio da tenda que Davi tinha armado para ela; e Davi ofereceu diante do Senhor holocaustos e sacrifícios de comunhão."},
+  {"v": 18, "t": "Quando acabou de oferecer os holocaustos e os sacrifícios de comunhão, Davi abençoou o povo em nome do Senhor dos exércitos."},
+  {"v": 19, "t": "E distribuiu a todo o povo, a toda a multidão de Israel, homens e mulheres, a cada um, um pão redondo, um bolo de tâmaras e um bolo de passas. Depois todo o povo voltou, cada um para a sua casa."},
+  {"s": "Davi e Micol"},
+  {"v": 20, "t": "Davi voltou para abençoar a sua casa, e Micol, filha de Saul, saiu ao encontro de Davi e disse: Que glória para o rei de Israel, hoje, descobrir-se diante das servas dos seus servos, como se descobre um bufão qualquer!"},
+  {"v": 21, "t": "Davi respondeu a Micol: Foi diante do Senhor, que me escolheu de preferência a teu pai e a toda a sua casa, para me constituir chefe do povo do Senhor, de Israel: diante do Senhor eu dançarei."},
+  {"v": 22, "t": "E me farei ainda mais desprezível do que isto, e serei humilde aos meus próprios olhos; mas as servas de quem falaste, junto delas serei honrado."},
+  {"v": 23, "t": "E Micol, filha de Saul, não teve filhos até o dia da sua morte."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 2, "texto": "Baala de Judá é Cariat-Iarim, onde a arca estava desde a sua volta da terra dos filisteus (1 Samuel 7,1). Levando-a para Jerusalém, Davi faz da sua capital política também o centro religioso de todo o Israel.", "origem": "projeto antigo"},
+  {"id": "n03", "v": 7, "texto": "A Lei mandava que a arca fosse levada nos ombros pelos levitas, e ninguém podia tocá-la (Números 4,15). O carro novo era o modo dos filisteus (1 Samuel 6,7).", "origem": "projeto antigo, revista"},
+  {"id": "n04", "v": 10, "texto": "Obed-Edom era provavelmente um filisteu da cidade de Gat, a serviço de Davi.", "origem": "projeto antigo, revista"},
+  {"id": "n05", "v": 13, "texto": "Agora a arca é levada nos ombros, como a Lei mandava.", "origem": "projeto antigo"},
+  {"id": "n06", "v": 14, "texto": "O efod de linho era uma veste curta, própria dos sacerdotes, como a que Samuel usava menino (1 Samuel 2,18).", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}

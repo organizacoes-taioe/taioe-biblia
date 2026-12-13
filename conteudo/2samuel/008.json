@@ -1,0 +1,40 @@
+{
+ "livro": "2samuel",
+ "cap": 8,
+ "estado": "em preparo",
+ "atualizado": "2026-12-13",
+ "trechos": [
+  {"id": "1", "titulo": "As vitórias de Davi", "de": 1},
+  {"id": "2", "titulo": "Os oficiais de Davi", "de": 15}
+ ],
+ "texto": [
+  {"s": "As vitórias de Davi"},
+  {"v": 1, "t": "Depois disso, Davi derrotou os filisteus e os humilhou, e tomou das mãos dos filisteus Meteg-Ama."},
+  {"v": 2, "t": "Derrotou também Moab e mediu os moabitas com um cordel, fazendo-os deitar no chão: media dois cordéis para os matar e um cordel inteiro para os deixar com vida. E Moab ficou sujeito a Davi, pagando-lhe tributo."},
+  {"v": 3, "t": "Davi derrotou também Adadezer, filho de Roob, rei de Soba, quando este ia estabelecer o seu domínio sobre o rio Eufrates.", "np": 1},
+  {"v": 4, "t": "Davi tomou-lhe mil e setecentos cavaleiros e vinte mil soldados de infantaria; e cortou os jarretes a todos os cavalos dos carros, deixando só os necessários para cem carros."},
+  {"v": 5, "t": "Os arameus de Damasco vieram em socorro de Adadezer, rei de Soba, e Davi matou vinte e dois mil homens dos arameus."},
+  {"v": 6, "t": "E Davi estabeleceu guarnições na Síria de Damasco, e os arameus ficaram sujeitos a Davi, pagando-lhe tributo. O Senhor dava vitória a Davi por onde quer que ele fosse."},
+  {"v": 7, "t": "Davi tomou os escudos de ouro que os servos de Adadezer tinham e levou-as para Jerusalém;"},
+  {"v": 8, "t": "e de Betá e de Berotai, cidades de Adadezer, o rei Davi tomou grande quantidade de bronze."},
+  {"v": 9, "t": "Tou, rei de Emat, soube que Davi tinha derrotado todo o exército de Adadezer,", "np": 1},
+  {"v": 10, "t": "e enviou seu filho Joram ao rei Davi, para saudá-lo e felicitá-lo por ter combatido contra Adadezer e o ter derrotado; porque Adadezer estava em guerra com Tou. Joram trouxe objetos de prata, de ouro e de bronze,"},
+  {"v": 11, "t": "que o rei Davi também consagrou ao Senhor, junto com a prata e o ouro que tinha consagrado de todas as nações que submetera:"},
+  {"v": 12, "t": "da Síria, de Moab, dos amonitas, dos filisteus, de Amalec, e do despojo de Adadezer, filho de Roob, rei de Soba."},
+  {"v": 13, "t": "Davi ganhou fama quando voltou de derrotar os arameus no vale do Sal: dezoito mil homens."},
+  {"v": 14, "t": "Estabeleceu guarnições em Edom, e todo o Edom ficou sujeito a Davi. O Senhor dava vitória a Davi por onde quer que ele fosse."},
+  {"s": "Os oficiais de Davi"},
+  {"v": 15, "t": "Davi reinou sobre todo o Israel, e praticava o direito e a justiça para com todo o seu povo."},
+  {"v": 16, "t": "Joab, filho de Sárvia, comandava o exército; Josafá, filho de Ailud, era o arauto;"},
+  {"v": 17, "t": "Sadoc, filho de Aquitob, e Aquimelec, filho de Abiatar, eram sacerdotes; Saraías era o escriba;"},
+  {"v": 18, "t": "Banaías, filho de Joiada, comandava os cereteus e os feleteus; e os filhos de Davi eram sacerdotes."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "Meteg-Ama: nome obscuro; talvez «as rédeas da capital», isto é, o domínio sobre os filisteus.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 2, "texto": "Dois terços dos moabitas vencidos foram mortos, e um terço poupado.", "origem": "projeto antigo, revista"},
+  {"id": "n03", "v": 3, "texto": "Soba era um reino arameu ao norte de Damasco, o mais poderoso da Síria naquele tempo.", "origem": "projeto antigo"},
+  {"id": "n04", "v": 4, "texto": "Cortar os jarretes inutilizava os cavalos para a guerra; Israel, povo da montanha, ainda não usava carros.", "origem": "projeto antigo, revista"},
+  {"id": "n09", "v": 18, "texto": "Os cereteus e os feleteus, cretenses e filisteus, formavam a guarda estrangeira do rei.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}
