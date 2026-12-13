@@ -1,0 +1,12 @@
+# Pistas (ori-siriaco)
+
+- Narsai, «On the Divine Revelations to Abraham - ܥܠ ܓܠܝܢ̈ܐ ܐܠܗܝ̈ܐ ܕܗܘܘ ܠܘܬ ܐܒܪܗܡ» (https://syriaccorpus.org/27): trecho com citação de I Reis (vv. 4); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Job - ܦܘܼܫܩܐ ܣܘܼܥܪܢܝܐ ܕܟܬܒܐ ܕܐܝܘܒ ܒܙܥܘܪ̈ܝܬܐ» (https://syriaccorpus.org/233): trecho com citação de I Reis (vv. 20, 26); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Isaiah - ܦܘܼܫܩܐ ܣܘܼܥܪܢܝܐ ܕܐܫܥܝܐ ܢܒܝܐ» (https://syriaccorpus.org/242): trecho com citação de I Reis (vv. 1); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal and Spiritual Commentary on Jeremiah - ܦܘܼܫܩܐ ܕܬܠܬܐ ܕܟܬܒܐ ܕܐܪܡܝܐ ܢܒܝܐ ܣܘ» (https://syriaccorpus.org/243): trecho com citação de I Reis (vv. 4); fora da comunhão com Roma: só pista (não vai ao site)
+- Gregorius bar Hebraeus, «Ecclesiastical History - ܟܬܒܐ ܕܐܩܠܣܝܣܛܝܩܝ» (https://syriaccorpus.org/373): trecho com citação de I Reis (vv. 15); fora da comunhão com Roma: só pista (não vai ao site)
+- Isaac of Nineveh, «Discourse 34» (https://syriaccorpus.org/425): trecho com citação de I Reis (vv. 19); fora da comunhão com Roma: só pista (não vai ao site)
+- Isaac of Nineveh, «Discourse 60» (https://syriaccorpus.org/451): trecho com citação de I Reis (vv. 20); fora da comunhão com Roma: só pista (não vai ao site)
+- Isaac of Nineveh, «Discourse 70» (https://syriaccorpus.org/461): trecho com citação de I Reis (vv. 4); fora da comunhão com Roma: só pista (não vai ao site)
+- Isaac of Nineveh, «Discourse 72» (https://syriaccorpus.org/463): trecho com citação de I Reis (vv. 18); fora da comunhão com Roma: só pista (não vai ao site)
+- Ishoʿyahb III of Adiabene, «Letter 20: To Mar Iazdshapur, a reply to the duality of persons - ܦܘܢܝ ܦܬܓܡܐ ܠܘܬ» (https://syriaccorpus.org/597): trecho com citação de I Reis (vv. 18); fora da comunhão com Roma: só pista (não vai ao site)

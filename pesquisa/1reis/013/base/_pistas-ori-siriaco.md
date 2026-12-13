@@ -1,0 +1,13 @@
+# Pistas (ori-siriaco)
+
+- Narsai, «On Reproof - ܥܲܠ ܡܲܟܿܣܵܢܘܼܬܼܵܐ» (https://syriaccorpus.org/41): trecho com citação de I Reis (vv. 12); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Exodus - ܦܘܼܫܩܐ ܣܘܥܪܢܝܐ ܕܣܦܪܐ ܕܬܪܝܢ ܕܡܿܟܢܼܫ» (https://syriaccorpus.org/229): trecho com citação de I Reis (vv. 22); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Leviticus - ܦܘܼܫܩܐ ܣܘܼܥܪܢܝܐ ܕܣܦܪܐ ܕܬܠܬ ܕܡܬܼܩܪܐ ܕܟܗ̈ܢܐ» (https://syriaccorpus.org/230): trecho com citação de I Reis (vv. 1); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Deuteronomy - ܦܘܼܫܩܐ ܣܘܼܥܪܢܝܐ ܕܣܦܪܐ ܚܡܝܼܫܝܐ ܕܡܘܫܐ ܕܡܬܩܪܐ ܬ» (https://syriaccorpus.org/232): trecho com citação de I Reis (vv. 6); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Proverbs - ܦܘܼܫܩܐ ܕܡ̈ܬܠܐ ܐܝܟ ܡܦܩܼܬܐ ܦܫܝܼܛܬܐ ܡܢܬܐܝܼܬ» (https://syriaccorpus.org/239): trecho com citação de I Reis (vv. 9); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal and Spiritual Commentary on Jeremiah - ܦܘܼܫܩܐ ܕܬܠܬܐ ܕܟܬܒܐ ܕܐܪܡܝܐ ܢܒܝܐ ܣܘ» (https://syriaccorpus.org/243): trecho com citação de I Reis (vv. 26, 34); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Ezekiel - ܦܘܼܫܩܐ ܣܘܼܥܪܢܝܐ ܕܚܙܩܝܐܝܠ ܢܒܝܐ» (https://syriaccorpus.org/244): trecho com citação de I Reis (vv. 18); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Amos - ܦܘܼܫܩܐ ܕܥܡܘܿܣ ܣܘܼܥܪܢܐܝܼܬ» (https://syriaccorpus.org/248): trecho com citação de I Reis (vv. 32); fora da comunhão com Roma: só pista (não vai ao site)
+- Gregorius bar Hebraeus, «Ecclesiastical History - ܟܬܒܐ ܕܐܩܠܣܝܣܛܝܩܝ» (https://syriaccorpus.org/373): trecho com citação de I Reis (vv. 26); fora da comunhão com Roma: só pista (não vai ao site)
+- Anton of Tagrit, «On Divine Providence - ܡܐܡܪ̈ܐ ܕܥܠ ܒܛܝܠܘܼܬܐ ܣܿܥܪܬ ܛܒ̈ܬܐ ܕܐܠܗܐ» (https://syriaccorpus.org/502): trecho com citação de I Reis (vv. 4); fora da comunhão com Roma: só pista (não vai ao site)
+- Timothy II, «On the Eucharist» (https://syriaccorpus.org/544): trecho com citação de I Reis (vv. 23); fora da comunhão com Roma: só pista (não vai ao site)
