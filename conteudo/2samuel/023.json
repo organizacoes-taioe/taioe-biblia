@@ -20,8 +20,8 @@
   {"v": 7, "l": ["quem quiser tocá-los", "arma-se de ferro e de haste de lança,", "e são queimados no fogo."]},
   {"s": "Os três valentes"},
   {"v": 8, "t": "Estes são os nomes dos valentes de Davi: Jesbaal, o hacamonita, chefe dos Três; foi ele que brandiu a lança contra oitocentos homens e os matou de uma só vez.", "np": 1},
-  {"v": 9, "t": "Depois dele vinha Eleazar, filho de Dodo, o aoíta, um dos três valentes. Estava com Davi em Efes-Domim, quando os filisteus se reuniram ali para a batalha."},
-  {"v": 10, "t": "Os homens de Israel retiraram-se, mas ele ficou firme e bateu os filisteus até que a sua mão se cansou e ficou colada à espada. O Senhor deu naquele dia uma grande vitória, e o povo voltou atrás dele só para despojar os mortos."},
+  {"v": 9, "t": "Depois dele vinha Eleazar, filho de Dodo, o aoíta, um dos três valentes. Estava com Davi quando desafiaram os filisteus que se tinham reunido ali para a batalha, e os homens de Israel se retiraram."},
+  {"v": 10, "t": "Ele ficou firme e bateu os filisteus até que a sua mão se cansou e ficou colada à espada. O Senhor deu naquele dia uma grande vitória, e o povo voltou atrás dele só para despojar os mortos."},
   {"v": 11, "t": "Depois dele vinha Samá, filho de Agé, o ararita. Os filisteus tinham-se reunido em Lequi, onde havia um campo cheio de lentilhas; e, quando o povo fugiu diante dos filisteus,"},
   {"v": 12, "t": "ele se postou no meio do campo, defendeu-o e bateu os filisteus; e o Senhor deu uma grande vitória."},
   {"s": "A água da cisterna de Belém"},
@@ -55,16 +55,12 @@
   {"v": 39, "t": "Urias, o hitita. Ao todo, trinta e sete."}
  ],
  "notas": [
-  {"id": "n01", "v": 1, "texto": "Um oráculo, à maneira dos profetas: Davi, o ungido, fala como inspirado. O suave cantor de Israel: a tradição atribuiu-lhe grande parte do Saltério.", "origem": "projeto antigo"},
-  {"id": "n02", "v": 2, "texto": "Os Atos dos Apóstolos lembrarão que o Espírito Santo falou pela boca de Davi (Atos 1,16; 4,25).", "origem": "projeto antigo"},
-  {"id": "n03", "v": 4, "texto": "O rei justo é luz e fecundidade para o seu povo. Os profetas aplicarão a imagem ao Messias, sol de justiça (Malaquias 3,20).", "origem": "projeto antigo"},
-  {"id": "n04", "v": 5, "texto": "A aliança eterna é a promessa de Natã (capítulo 7). Germinar: a palavra hebraica, tsémah, dará o título messiânico de Germe, o rebento da casa de Davi (Jeremias 23,5; Zacarias 3,8).", "origem": "projeto antigo"},
-  {"id": "n05", "v": 8, "texto": "Jesbaal: assim a Nova Vulgata, restituindo o nome antigo; o hebraico traz aqui um texto corrompido, e 1 Crônicas 11,11 chama-o Jesbaam. Os Três eram a elite da elite; os Trinta, o corpo dos heróis de Davi.", "origem": "projeto antigo"},
-  {"id": "n06", "v": 15, "texto": "Davi tem saudade da água da sua terra natal, ocupada pelo inimigo.", "origem": "projeto antigo"},
-  {"id": "n07", "v": 17, "texto": "A água conquistada com risco de vida vale o sangue dos que a trouxeram; e o sangue pertence a Deus. Davi transforma o seu capricho num sacrifício, e honra os seus homens.", "origem": "projeto antigo"},
-  {"id": "n08", "v": 23, "texto": "Banaías será o chefe do exército de Salomão (1 Reis 2,35).", "origem": "projeto antigo"},
-  {"id": "n09", "v": 34, "texto": "Eliam é talvez o pai de Betsabeia (11,3), e Aquitofel o conselheiro que traiu Davi.", "origem": "projeto antigo"},
-  {"id": "n10", "v": 39, "texto": "A lista dos heróis termina com o nome de Urias, o soldado fiel que Davi mandou matar: o narrador não o esquece. Trinta e sete: os Trinta, com os Três, Abisai, Banaías e Asael, ou com os substitutos dos que morreram.", "origem": "projeto antigo"}
+  {"id": "n01", "v": 1, "texto": "O suave cantor de Israel: a tradição atribui a Davi grande parte dos Salmos.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 5, "texto": "A aliança eterna é a promessa que Natã fez a Davi (capítulo 7).", "origem": "projeto antigo, revista"},
+  {"id": "n03", "v": 8, "texto": "Os Três e os Trinta eram os grupos de elite dos guerreiros de Davi.", "origem": "projeto antigo, revista"},
+  {"id": "n04", "v": 17, "texto": "Na Lei, o sangue, que é a vida, pertence a Deus (Levítico 17,11): por isso Davi não bebe a água e a derrama diante do Senhor.", "origem": "projeto antigo, revista"},
+  {"id": "n05", "v": 34, "texto": "Eliam é talvez o pai de Betsabé (11,3); Aquitofel é o conselheiro que traiu Davi (15–17).", "origem": "projeto antigo, revista"},
+  {"id": "n06", "v": 39, "texto": "Urias, o marido de Betsabé, que Davi mandou matar (capítulo 11).", "origem": "projeto antigo, revista"}
  ],
  "comentarios": {}
 }

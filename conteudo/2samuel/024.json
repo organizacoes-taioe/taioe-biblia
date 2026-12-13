@@ -4,191 +4,57 @@
  "estado": "em preparo",
  "atualizado": "2026-12-13",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "O recenseamento do povo",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "A peste",
-   "de": 10
-  },
-  {
-   "id": "3",
-   "titulo": "O altar na eira de Areúna",
-   "de": 18
-  }
+  {"id": "1", "titulo": "O recenseamento do povo", "de": 1},
+  {"id": "2", "titulo": "A peste", "de": 10},
+  {"id": "3", "titulo": "O altar na eira de Areúna", "de": 18}
  ],
  "texto": [
-  {
-   "s": "O recenseamento do povo"
-  },
-  {
-   "v": 1,
-   "t": "A ira do Senhor inflamou-se de novo contra Israel, e ele incitou Davi contra eles, dizendo: Vai, faze o recenseamento de Israel e de Judá."
-  },
-  {
-   "v": 2,
-   "t": "O rei disse a Joab e aos chefes do exército que estavam com ele: Percorrei todas as tribos de Israel, desde Dã até Bersabeia, e contai o povo, para que eu saiba o seu número."
-  },
-  {
-   "v": 3,
-   "t": "Joab respondeu ao rei: Que o Senhor teu Deus multiplique o povo cem vezes mais do que é, e que os olhos do rei, meu senhor, o vejam! Mas por que o rei, meu senhor, deseja tal coisa?"
-  },
-  {
-   "v": 4,
-   "t": "Mas a ordem do rei prevaleceu sobre Joab e os chefes do exército; e Joab e os chefes do exército saíram da presença do rei para fazer o recenseamento do povo de Israel."
-  },
-  {
-   "v": 5,
-   "t": "Atravessaram o Jordão e começaram por Aroer e pela cidade que está no meio do vale, na direção de Gad e de Jazer.",
-   "np": 1
-  },
-  {
-   "v": 6,
-   "t": "Chegaram a Galaad e à terra dos hititas, em Cades, e foram até Dã; e de Dã voltaram-se para Sidon."
-  },
-  {
-   "v": 7,
-   "t": "Chegaram à fortaleza de Tiro e a todas as cidades dos heveus e dos cananeus, e terminaram no Negueb de Judá, em Bersabeia."
-  },
-  {
-   "v": 8,
-   "t": "Depois de percorrerem todo o país, voltaram a Jerusalém ao cabo de nove meses e vinte dias."
-  },
-  {
-   "v": 9,
-   "t": "Joab entregou ao rei o resultado do recenseamento do povo: havia em Israel oitocentos mil homens valentes, capazes de manejar a espada, e em Judá quinhentos mil combatentes."
-  },
-  {
-   "s": "A peste"
-  },
-  {
-   "v": 10,
-   "t": "Depois de feito o recenseamento, o coração de Davi o acusou, e Davi disse ao Senhor: Pequei gravemente com o que fiz. Mas agora, Senhor, perdoa, peço-te, a culpa do teu servo, porque agi como um insensato.",
-   "np": 1
-  },
-  {
-   "v": 11,
-   "t": "Quando Davi se levantou pela manhã, a palavra do Senhor foi dirigida ao profeta Gad, vidente de Davi, nestes termos:"
-  },
-  {
-   "v": 12,
-   "t": "Vai e dize a Davi: Assim diz o Senhor: Proponho-te três coisas; escolhe uma delas, e eu a farei."
-  },
-  {
-   "v": 13,
-   "t": "Gad foi ter com Davi e lhe comunicou: Queres que venham sobre a tua terra três anos de fome, ou que fujas três meses diante dos teus inimigos, que te perseguirão, ou que haja três dias de peste na tua terra? Pensa agora e vê o que devo responder àquele que me enviou."
-  },
-  {
-   "v": 14,
-   "t": "Davi respondeu a Gad: Estou em grande angústia! Mas caiamos antes nas mãos do Senhor, porque é grande a sua misericórdia, do que nas mãos dos homens!"
-  },
-  {
-   "v": 15,
-   "t": "Davi escolheu a peste. Eram os dias da colheita do trigo. O Senhor enviou a peste a Israel, desde a manhã até o tempo marcado; e morreram do povo, desde Dã até Bersabeia, setenta mil homens."
-  },
-  {
-   "v": 16,
-   "t": "Quando o anjo estendeu a mão sobre Jerusalém para destruí-la, o Senhor arrependeu-se daquele mal e disse ao anjo que exterminava o povo: Basta! Retira agora a tua mão. O anjo do Senhor estava junto à eira de Areúna, o jebuseu."
-  },
-  {
-   "v": 17,
-   "t": "Vendo o anjo que feria o povo, Davi disse ao Senhor: Fui eu que pequei, fui eu que cometi o mal; mas estas ovelhas, que fizeram? Que a tua mão se volte contra mim e contra a casa de meu pai!"
-  },
-  {
-   "s": "O altar na eira de Areúna"
-  },
-  {
-   "v": 18,
-   "t": "Naquele dia Gad foi ter com Davi e lhe disse: Sobe e ergue um altar ao Senhor na eira de Areúna, o jebuseu.",
-   "np": 1
-  },
-  {
-   "v": 19,
-   "t": "Davi subiu, segundo a palavra de Gad, como o Senhor tinha ordenado."
-  },
-  {
-   "v": 20,
-   "t": "Areúna olhou e viu o rei e os seus servos, que vinham na sua direção;"
-  },
-  {
-   "v": 21,
-   "t": "saiu e prostrou-se diante do rei com o rosto em terra, e disse: Por que vem o rei, meu senhor, à casa do seu servo? Davi respondeu: Para comprar de ti a eira e erguer nela um altar ao Senhor, para que cesse a mortandade que assola o povo."
-  },
-  {
-   "v": 22,
-   "t": "Areúna disse a Davi: Que o rei, meu senhor, tome e ofereça o que lhe parecer bem. Aqui estão os bois para o holocausto, e o carro e as cangas dos bois para a lenha."
-  },
-  {
-   "v": 23,
-   "t": "Tudo isso, ó rei, Areúna dá ao rei. E Areúna disse ao rei: Que o Senhor teu Deus aceite a tua oferta!"
-  },
-  {
-   "v": 24,
-   "t": "Mas o rei respondeu a Areúna: Não; eu quero comprá-lo de ti pelo seu preço, porque não oferecerei ao Senhor meu Deus holocaustos que nada me custaram. E Davi comprou a eira e os bois por cinquenta siclos de prata."
-  },
-  {
-   "v": 25,
-   "t": "Davi ergueu ali um altar ao Senhor e ofereceu holocaustos e sacrifícios de comunhão. E o Senhor teve piedade da terra, e a praga cessou em Israel."
-  }
+  {"s": "O recenseamento do povo"},
+  {"v": 1, "t": "A ira do Senhor inflamou-se de novo contra Israel, e ele incitou Davi contra eles, dizendo: Vai, faze o recenseamento de Israel e de Judá."},
+  {"v": 2, "t": "O rei disse a Joab, chefe do exército, que estava com ele: Percorrei todas as tribos de Israel, desde Dã até Bersabeia, e contai o povo, para que eu saiba o seu número."},
+  {"v": 3, "t": "Joab respondeu ao rei: Que o Senhor teu Deus multiplique o povo cem vezes mais do que é, e que os olhos do rei, meu senhor, o vejam! Mas por que o rei, meu senhor, deseja tal coisa?"},
+  {"v": 4, "t": "Mas a ordem do rei prevaleceu sobre Joab e os chefes do exército; e Joab e os chefes do exército saíram da presença do rei para fazer o recenseamento do povo de Israel."},
+  {"v": 5, "t": "Atravessaram o Jordão e acamparam em Aroer, à direita da cidade que está no meio do vale de Gad, e na direção de Jazer.", "np": 1},
+  {"v": 6, "t": "Chegaram a Galaad e à terra dos hititas, em Cades, e foram até Dã; e de Dã voltaram-se para Sidon."},
+  {"v": 7, "t": "Chegaram à fortaleza de Tiro e a todas as cidades dos heveus e dos cananeus, e terminaram no Negueb de Judá, em Bersabeia."},
+  {"v": 8, "t": "Depois de percorrerem todo o país, voltaram a Jerusalém ao cabo de nove meses e vinte dias."},
+  {"v": 9, "t": "Joab entregou ao rei o resultado do recenseamento do povo: havia em Israel oitocentos mil homens valentes, capazes de manejar a espada, e em Judá quinhentos mil combatentes."},
+  {"s": "A peste"},
+  {"v": 10, "t": "Depois de feito o recenseamento, o coração de Davi o acusou, e Davi disse ao Senhor: Pequei gravemente com o que fiz. Mas agora, Senhor, perdoa, peço-te, a culpa do teu servo, porque agi como um insensato.", "np": 1},
+  {"v": 11, "t": "Quando Davi se levantou pela manhã, a palavra do Senhor foi dirigida ao profeta Gad, vidente de Davi, nestes termos:"},
+  {"v": 12, "t": "Vai e dize a Davi: Assim diz o Senhor: Proponho-te três coisas; escolhe uma delas, e eu a farei."},
+  {"v": 13, "t": "Gad foi ter com Davi e lhe comunicou: Queres que venham sobre a tua terra sete anos de fome, ou que fujas três meses diante dos teus inimigos, que te perseguirão, ou que haja três dias de peste na tua terra? Pensa agora e vê o que devo responder àquele que me enviou."},
+  {"v": 14, "t": "Davi respondeu a Gad: Estou em grande angústia! Mas caiamos antes nas mãos do Senhor, porque é grande a sua misericórdia, do que nas mãos dos homens!"},
+  {"v": 15, "t": "O Senhor enviou a peste a Israel, desde a manhã até o tempo marcado; e morreram do povo, desde Dã até Bersabeia, setenta mil homens."},
+  {"v": 16, "t": "Quando o anjo estendeu a mão sobre Jerusalém para destruí-la, o Senhor arrependeu-se daquele mal e disse ao anjo que exterminava o povo: Basta! Retira agora a tua mão. O anjo do Senhor estava junto à eira de Areúna, o jebuseu."},
+  {"v": 17, "t": "Vendo o anjo que feria o povo, Davi disse ao Senhor: Fui eu que pequei, fui eu que cometi o mal; mas estas ovelhas, que fizeram? Que a tua mão se volte contra mim e contra a casa de meu pai!"},
+  {"s": "O altar na eira de Areúna"},
+  {"v": 18, "t": "Naquele dia Gad foi ter com Davi e lhe disse: Sobe e ergue um altar ao Senhor na eira de Areúna, o jebuseu.", "np": 1},
+  {"v": 19, "t": "Davi subiu, segundo a palavra de Gad, como o Senhor tinha ordenado."},
+  {"v": 20, "t": "Areúna olhou e viu o rei e os seus servos, que vinham na sua direção;"},
+  {"v": 21, "t": "saiu e prostrou-se diante do rei com o rosto em terra, e disse: Por que vem o rei, meu senhor, à casa do seu servo? Davi respondeu: Para comprar de ti a eira e erguer nela um altar ao Senhor, para que cesse a mortandade que assola o povo."},
+  {"v": 22, "t": "Areúna disse a Davi: Que o rei, meu senhor, tome e ofereça o que lhe parecer bem. Aqui estão os bois para o holocausto, e o carro e as cangas dos bois para a lenha."},
+  {"v": 23, "t": "Tudo isso, ó rei, Areúna dá ao rei. E Areúna disse ao rei: Que o Senhor teu Deus aceite a tua oferta!"},
+  {"v": 24, "t": "Mas o rei respondeu a Areúna: Não; eu quero comprá-lo de ti pelo seu preço, porque não oferecerei ao Senhor meu Deus holocaustos que nada me custaram. E Davi comprou a eira e os bois por cinquenta siclos de prata."},
+  {"v": 25, "t": "Davi ergueu ali um altar ao Senhor e ofereceu holocaustos e sacrifícios de comunhão. E o Senhor teve piedade da terra, e a praga cessou em Israel."}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "O texto não diz o motivo da ira de Deus. As Crônicas, escritas mais tarde, atribuem a Satanás a incitação (1 Crônicas 21,1): a teologia aprendeu a distinguir o que Deus quer do que Deus permite. O recenseamento era visto como obra de orgulho: contar o povo era tratá-lo como propriedade do rei, e não de Deus.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 3,
-   "texto": "Até Joab, pouco escrupuloso, percebe o perigo.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 13,
-   "texto": "Três anos: assim a versão grega e 1 Crônicas 21,12; o hebraico diz sete.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n04",
-   "v": 14,
-   "texto": "Uma das frases mais profundas de Davi: mesmo castigado, prefere entregar-se a Deus, cuja misericórdia é maior que a sua ira.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n05",
-   "v": 15,
-   "texto": "A escolha de Davi e a menção da colheita vêm da versão grega, que a Nova Vulgata segue.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n06",
-   "v": 16,
-   "texto": "Areúna era um jebuseu, antigo habitante de Jerusalém. A sua eira, no alto da colina ao norte da Cidade de Davi, será o lugar do templo de Salomão (2 Crônicas 3,1).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n07",
-   "v": 17,
-   "texto": "O rei pastor se oferece pelo rebanho. A frase anuncia o bom pastor que dá a vida pelas ovelhas (João 10,11).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n08",
-   "v": 24,
-   "texto": "Um sacrifício que nada custa não é sacrifício. As Crônicas falam de seiscentos siclos de ouro, pelo terreno inteiro (1 Crônicas 21,25).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n09",
-   "v": 25,
-   "texto": "Os livros de Samuel terminam com um altar no lugar onde Salomão construirá o templo: o pecado e o perdão de Davi preparam a casa de Deus, que ele desejara construir (capítulo 7).",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 1, "texto": "As Crônicas, escritas mais tarde, contam o mesmo episódio dizendo que foi Satanás quem incitou Davi (1 Crônicas 21,1).", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 16, "texto": "Areúna era um jebuseu, dos antigos habitantes de Jerusalém. A sua eira será o lugar do templo de Salomão (2 Crônicas 3,1).", "origem": "projeto antigo, revista"}
  ],
- "comentarios": {}
+ "comentarios": {},
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "sete-anos-fome",
+    "ref": "2Sm 24,13",
+    "titulo": "«Sete anos de fome» ou «três anos de fome»?",
+    "contexto": "O hebraico diz «sete anos de fome». A versão grega, 1Cr 21,12 e a Nova Vulgata dizem «três anos», que faz par com os três meses de fuga e os três dias de peste. O nosso texto segue o hebraico, como em 2Sm 15,7.",
+    "opcoes": [
+     {"id": "a", "texto": "«Sete anos de fome»", "nota": "O hebraico como chegou até nós.", "recomendada": true},
+     {"id": "b", "texto": "«Três anos de fome»", "nota": "O número da versão grega, das Crônicas e da Nova Vulgata, em paralelo com os três meses e os três dias."}
+    ]
+   }
+  ]
+ }
 }
