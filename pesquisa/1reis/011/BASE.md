@@ -1,0 +1,68 @@
+# Pré-pesquisa: 1reis 11
+
+Gerado por `pesquisa/ferramentas/base-indice.py`; não editar à mão. Os textos estão em `base/`,
+na língua original, cortados para este capítulo. A pesquisa do capítulo parte daqui e procura o
+que não é óbvio (`CAPITULO.md`, etapa 6).
+
+27 fontes, 7 orientais.
+
+| autor e obra | passagem | cobre | oriental | arquivo |
+|---|---|---|---|---|
+| Santo Agostinho, passagens sobre I Reis (outras obras) | 1 Rs 11; 11 trecho(s) (colunas da PL no rótulo de cada um) | 1 Rs 11: só os parágrafos de outras obras em que cita ou comenta este capítulo (corte por citação de Migne ou palavra-chave: aproximado) |  | [agostinho-passagens-sobre-1reis.md](base/agostinho-passagens-sobre-1reis.md) (19 KB) |
+| Santo Ambrósio, passagens sobre I Reis | 1 Rs 11; 11 trecho(s) (colunas da PL no rótulo de cada um) | 1 Rs 11: só os parágrafos de outras obras em que cita ou comenta este capítulo (corte por citação de Migne ou palavra-chave: aproximado) |  | [ambrosio-passagens-sobre-1reis.md](base/ambrosio-passagens-sobre-1reis.md) (10 KB) |
+| Angelômo de Luxeuil, Enarrationes in libros Regum (Livro III) | 1 Rs 11; continuação de caput | o comentário (literal e alegórico) ao capítulo; aproximado (conferir na fonte), ±6 linhas nas fronteiras (o texto do Corpus junta capítulos sob um só «CAPUT») |  | [angelomo-enarrationes-in-libros-regum-l3.md](base/angelomo-enarrationes-in-libros-regum-l3.md) (4 KB) |
+| Anonymous, Memra 23: On Satan and Pharoah and the Israelites - ܡܺܐܡܪܳܐ ܕܥܶܣܪܺܝܢ ܘܰܬܠܳܬܳܐ ܕܥܰܠ ܤܳܛܳܢܳܐ | 1 Rs 11 (vv. 10, por citação da Peshitta; ver Nota) | 1 bloco(s) do texto siríaco em que o script reconheceu citação de 1 Rs 11, com um bloco de contexto antes e depois (► = bloco do achado) | sim | [anonymous-memra-23-1reis.md](base/anonymous-memra-23-1reis.md) (3 KB) |
+| Aphrahat, Demonstration 18: Against the Jews, On Virginity and Holiness - ܬܚܘܝܬܐ ܕܠܘܩܒܠ ܝܗܘ̈ܕܝܐ ܘܥܠ | 1 Rs 11 (vv. 31, por citação da Peshitta; ver Nota) | 1 bloco(s) do texto siríaco em que o script reconheceu citação de 1 Rs 11, com um bloco de contexto antes e depois (► = bloco do achado) | sim | [aphrahat-demonstration-18-1reis.md](base/aphrahat-demonstration-18-1reis.md) (3 KB) |
+| Aphrahat, Demonstration 6: On the Bnay Qyama - ܬܚܘܝܬܐ ܕܒ̈ܢܝ ܩܝܡܐ | 1 Rs 11 (vv. 4, por citação da Peshitta; ver Nota) | 1 bloco(s) do texto siríaco em que o script reconheceu citação de 1 Rs 11, com um bloco de contexto antes e depois (► = bloco do achado) | sim | [aphrahat-demonstration-6-1reis.md](base/aphrahat-demonstration-6-1reis.md) (3 KB) |
+| São Bernardo de Claraval, passagens sobre I Reis | 1 Rs 11; 1 trecho(s) (colunas da PL no rótulo de cada um) | 1 Rs 11: só os parágrafos de outras obras em que cita ou comenta este capítulo (corte por citação de Migne ou palavra-chave: aproximado) |  | [bernardo-passagens-sobre-1reis.md](base/bernardo-passagens-sobre-1reis.md) (2 KB) |
+| Cardeal Caetano, In libros Regum commentarii (1 Reis) | 1 Rs 11 | o comentário literal ao capítulo; aproximado (conferir na fonte), ±1 página nas fronteiras |  | [caetano-commentarii-in-iii-regum.md](base/caetano-commentarii-in-iii-regum.md) (18 KB) |
+| São Cirilo de Alexandria, Fragmenta in libros Regum (I Reis) | 1 Rs 11; 1 Rs 11,7; 1 Rs 11,9 | os fragmentos de catena de Cirilo sob lemas deste capítulo (lema → capítulo, certo; só os versículos comentados) | sim | [cirilo-fragmenta-in-regna.md](base/cirilo-fragmenta-in-regna.md) (4 KB) |
+| Pedro Comestor, Historia scholastica, Historia libri III Regum | 1 Rs 11; CAP. XXVII | o relato e as glosas ao capítulo, pelos «CAP.» de Comestor cujo título trata dele (corte exato pelos «CAP.», atribuição pelos títulos; um «CAP.» que trata de dois capítulos vai aos dois) |  | [comestor-historia-libri-iii-regum.md](base/comestor-historia-libri-iii-regum.md) (4 KB) |
+| Dionísio Cartuxo, Enarratio in tertium librum Regum | 1 Rs 11 | o comentário (elucidação literal, depois alegórica e moral) ao capítulo; APROXIMADO (conferir na fonte): o corte por OCR ruim pode errar até 1–2 capítulos, sobretudo a partir da metade do livro |  | [dionisio-cartuxo-enarratio-in-iii-regum.md](base/dionisio-cartuxo-enarratio-in-iii-regum.md) (23 KB) |
+| Santo Efrém (atribuído), In primum Regnorum (III Reg.) Explanatio | 1 Rs 11 | o trecho atribuído a este capítulo (fronteiras por lema da Vulgata e palavras-chave; aproximado, ± algumas dezenas de linhas) | sim | [efrem-in-regum-iii.md](base/efrem-in-regum-iii.md) (4 KB) |
+| Glossa ordinária, Liber III Regum | 1 Rs 11 (CAPUT 11; versículos pela numeração da Vulgata) | as glosas ao capítulo, inteiras (versículo a versículo) |  | [glossa-ordinaria-liber-iii-regum.md](base/glossa-ordinaria-liber-iii-regum.md) (2 KB) |
+| São Gregório Magno, passagens sobre I Reis (outras obras) | 1 Rs 11; 5 trecho(s) (colunas da PL no rótulo de cada um) | 1 Rs 11: só os parágrafos de outras obras em que cita ou comenta este capítulo (corte por citação de Migne ou palavra-chave: aproximado) |  | [gregorio-passagens-sobre-1reis.md](base/gregorio-passagens-sobre-1reis.md) (5 KB) |
+| Hugo de São Vítor, Adnotatiunculae in Regum tertium | 1 Rs 11 (nota 30 da série) | só a(s) nota(s) de Hugo a este capítulo, inteira(s) |  | [hugo-adnotatiunculae-in-regum-tertium.md](base/hugo-adnotatiunculae-in-regum-tertium.md) (1 KB) |
+| Santo Isidoro, Quaestiones in Vetus Testamentum, In Regum tertium | 1 Rs 11; caput VI | o «CAPUT» inteiro |  | [isidoro-quaestiones-in-regum-tertium.md](base/isidoro-quaestiones-in-regum-tertium.md) (1 KB) |
+| São Jerônimo, passagens sobre I Reis | 1 Rs 11; 20 trecho(s) (colunas da PL no rótulo de cada um) | 1 Rs 11: só os parágrafos de outras obras em que cita ou comenta este capítulo (corte por citação de Migne ou palavra-chave: aproximado) |  | [jeronimo-passagens-sobre-1reis.md](base/jeronimo-passagens-sobre-1reis.md) (29 KB) |
+| Cornélio a Lápide, Commentaria in III Regum | 1 Rs 11 | o comentário versículo a versículo ao capítulo; aproximado (conferir na fonte), ±1 página nas fronteiras |  | [lapide-commentaria-in-iii-regum.md](base/lapide-commentaria-in-iii-regum.md) (41 KB) |
+| Liturgia: onde 1 Rs 11 é lido (Missa e Liturgia das Horas) | 1 Rs 11: 2 leitura(s) | 1 Rs 11: só os versículos lidos em cada ocasião (sub-versículos lidos inteiros); a leitura litúrgica pode cortar o versículo |  | [liturgia.md](base/liturgia.md) (3 KB) |
+| Latinos medievais, passagens sobre I Reis (Alcuíno a Pedro de Blois) | 1 Rs 11; 20 trecho(s) (colunas da PL no rótulo de cada um) | 1 Rs 11: só os parágrafos de outras obras em que cita ou comenta este capítulo (corte por citação de Migne ou palavra-chave: aproximado) |  | [medievais-passagens-sobre-1reis.md](base/medievais-passagens-sobre-1reis.md) (31 KB) |
+| Padres latinos, passagens sobre I Reis (Tertuliano a Isidoro) | 1 Rs 11; 7 trecho(s) (colunas da PL no rótulo de cada um) | 1 Rs 11: só os parágrafos de outras obras em que cita ou comenta este capítulo (corte por citação de Migne ou palavra-chave: aproximado) |  | [padres-passagens-sobre-1reis.md](base/padres-passagens-sobre-1reis.md) (10 KB) |
+| Procópio de Gaza, Commentarii in III Regum (I Reis) | 1 Rs 11 | os trechos do comentário atribuídos a este capítulo (latim: títulos «CAP.» do OCR; grego: blocos ligados ao capítulo pelo conteúdo e por Teodoreto; aproximado; grego e latim vêm em blocos separados) | sim | [procopio-commentarii-in-regna.md](base/procopio-commentarii-in-regna.md) (5 KB) |
+| Pseudo-Beda, Quaestiones super libros Regum | 1 Rs 11; caput VI | o «CAPUT» inteiro |  | [pseudo-beda-quaestiones-super-libros-regum.md](base/pseudo-beda-quaestiones-super-libros-regum.md) (2 KB) |
+| Rábano Mauro, Commentaria in libros Regum (Livro III) | 1 Rs 11 (Rábano, L. III, CAPUT XI) | o comentário ao capítulo, inteiro (corte exato pelo «CAPUT») |  | [rabano-commentaria-in-libros-regum-l3.md](base/rabano-commentaria-in-libros-regum-l3.md) (2 KB) |
+| Ruperto de Deutz, De Trinitate et operibus eius, In libros Regum (III Reg.) | 1 Rs 11; L. III, caput 32; L. V, caput 1–5 | a leitura mística (Cristo e a Igreja) do capítulo (L. III, caput 32; L. V, caput 1–5); corte exato pelos «CAPUT», atribuição ao capítulo bíblico pelos títulos; dois trechos separados por […] |  | [ruperto-de-trinitate-in-libros-regum-iii-v.md](base/ruperto-de-trinitate-in-libros-regum-iii-v.md) (15 KB) |
+| Teodoreto de Ciro, Quaestiones in III Regnorum (I Reis) | 1 Rs 11; perguntas 36, 37, 38 | as perguntas de Teodoreto sobre este capítulo, cada uma com a resposta (pergunta → capítulo lido do conteúdo, aproximado; a pergunta pode tratar também de capítulo vizinho; numeração hebraica) | sim | [teodoreto-quaestiones-in-regnorum.md](base/teodoreto-quaestiones-in-regnorum.md) (10 KB) |
+| Santo Tomás de Aquino, Suma teológica: peças que citam 1 Rs 11 | 1 Rs 11: 1 peça(s) (objeção, «sed contra», corpo ou resposta) que citam «III Reg. 11» (capítulo da Vulgata, convertido à NV) | 1 Rs 11: só as peças que citam o capítulo; a peça inteira (cita também outros capítulos e livros) |  | [tomas-suma-pecas-que-citam-1reis.md](base/tomas-suma-pecas-que-citam-1reis.md) (1 KB) |
+
+## Confirmado que não comentam este capítulo
+
+- Crisóstomo: nenhuma homilia conservada (índice da pasta de 398 PDFs e varredura de 30 obras) trata deste capítulo; só Elias (17–19). Sem homilia sobre Salomão e o templo, Nabot, Miqueias, Jeroboão.
+- Orígenes, Fragmenta in Regna (3 Reinos): sem fragmento de catena sobre este capítulo (só 1 Rs 2 e 19).
+- Varridos por palavra-chave e por citação da LXX, sem trecho que trate deste capítulo: Basílio, Nissa, Atanásio, Nazianzo, Crisóstomo (as obras varridas são as das homilias sobre Salmos, esmola, paciência, os discursos, as Orationes contra Arianos etc.; não é comentário contínuo).
+- Pedro de Riga, Aurora (fragmentos do Corpus): nenhum verso sobre 1 Rs 11.
+- Beda, Quaestiones XXX in libros Regum: sem questão sobre 1 Rs 11 (só 1 Rs 6, 8, 16 e 20 têm questão).
+- Beda, De templo Salomonis: nenhum trecho sobre 1 Rs 11 (a obra só trata de 1 Rs 5–7).
+- Catena aurea: nenhuma lectio de Mt, Mc, Lc ou Jo cita diretamente 1 Rs 11.
+- pseudo-Jerônimo, Quaestiones Hebraicae in Reg.: nenhuma entrada atribuída a 1 Rs 11 (a obra comenta só alguns versículos).
+- Santos modernos e Carmelo (Teresa, João da Cruz, Francisco de Sales, Afonso, Luís de Granada), Bossuet: não varridos nesta rodada (só as pistas gerais em 17 e 19).
+
+## Pistas (citações em outras obras, a seguir na pesquisa do capítulo)
+
+- Basílio, Comm. in Isaiam e Hom. in Ps. 33; Atanásio, Ep. festalis: Salomão e as mulheres estrangeiras; não achei mais passagens nas obras varridas.
+- Nicolau de Lira, Postilla litteralis super Biblia (III Regum): fora do Corpus Corporum e sem PDF limpo conferido; procurar no archive.org («Biblia sacra cum glossa ordinaria et postilla Nicolai de Lyra», edições do séc. XV–XVII, OCR ruim) ou na edição de Roma (1471–72, Sweynheym e Pannartz). Também a «Postilla moralis» e as «Additiones» de Paulo de Burgos e Mateus Doring.
+- Narsai, «On the Birth of Our Lord - ܥܲܠ ܝܲܠܕܹܗ ܕܡܵܪܢ» (https://syriaccorpus.org/30): trecho com citação de I Reis (vv. 14); fora da comunhão com Roma: só pista (não vai ao site)
+- Narsai, «On the Raising of Lazarus - ܥܲܠ ܩܝܵܡܬܹܗ ܕܠܵܠܙܲܪ» (https://syriaccorpus.org/54): trecho com citação de I Reis (vv. 22); fora da comunhão com Roma: só pista (não vai ao site)
+- Narsai, «On Joseph - ܥܲܠ ܝܵܘܣܸܦ ܟܲܕܼ ܙܲܒܿܢܘܼܗܝ ܐܲܚܵܘ̈ܗܝ» (https://syriaccorpus.org/97): trecho com citação de I Reis (vv. 18); fora da comunhão com Roma: só pista (não vai ao site)
+- Narsai, «On Samson - ܥܲܠ ܫܸܡܫܘܿܢ ܓܲܢ̄ܒܵܪܵܐ» (https://syriaccorpus.org/101): trecho com citação de I Reis (vv. 28); fora da comunhão com Roma: só pista (não vai ao site)
+- Narsai, «On Solomon - ܥܲܠ ܫܠܹܝܡܘܿܢ ܘܥܲܠ ܓܒܝܼܬܹܗ ܘܥܲܠ ܕܝܢܘܼܬܹܗ» (https://syriaccorpus.org/103): trecho com citação de I Reis (vv. 9); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Deuteronomy - ܦܘܼܫܩܐ ܣܘܼܥܪܢܝܐ ܕܣܦܪܐ ܚܡܝܼܫܝܐ ܕܡܘܫܐ ܕܡܬܩܪܐ ܬ» (https://syriaccorpus.org/232): trecho com citação de I Reis (vv. 6); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Isaiah - ܦܘܼܫܩܐ ܣܘܼܥܪܢܝܐ ܕܐܫܥܝܐ ܢܒܝܐ» (https://syriaccorpus.org/242): trecho com citação de I Reis (vv. 9); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal and Spiritual Commentary on Jeremiah - ܦܘܼܫܩܐ ܕܬܠܬܐ ܕܟܬܒܐ ܕܐܪܡܝܐ ܢܒܝܐ ܣܘ» (https://syriaccorpus.org/243): trecho com citação de I Reis (vv. 29); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Ezekiel - ܦܘܼܫܩܐ ܣܘܼܥܪܢܝܐ ܕܚܙܩܝܐܝܠ ܢܒܝܐ» (https://syriaccorpus.org/244): trecho com citação de I Reis (vv. 29); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Daniel - ܦܘܼܫܩܐ ܕܟܬܒܐ ܕܕܢܝܐܝܠ ܢܒܝܐ ܣܘܼܥܪܢܐܝܼܬ» (https://syriaccorpus.org/245): trecho com citação de I Reis (vv. 29); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Zechariah - ܦܘܼܫܩܐ ܕܙܟܪܝܐ ܢܒܝܐ ܣܘܼܥܪܢܐܝܼܬ» (https://syriaccorpus.org/256): trecho com citação de I Reis (vv. 38); fora da comunhão com Roma: só pista (não vai ao site)
+- Gregorius bar Hebraeus, «Ecclesiastical History - ܟܬܒܐ ܕܐܩܠܣܝܣܛܝܩܝ» (https://syriaccorpus.org/373): trecho com citação de I Reis (vv. 29, 6, 9); fora da comunhão com Roma: só pista (não vai ao site)
+- Isaac of Nineveh, «Discourse 47» (https://syriaccorpus.org/438): trecho com citação de I Reis (vv. 4); fora da comunhão com Roma: só pista (não vai ao site)
+- Isaac of Nineveh, «Discourse 50» (https://syriaccorpus.org/441): trecho com citação de I Reis (vv. 28); fora da comunhão com Roma: só pista (não vai ao site)

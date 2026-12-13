@@ -1,0 +1,16 @@
+# Pistas (ori-siriaco)
+
+- Narsai, «On Lent III - ܕܚܲܕܼܒܿܫܲܒܵܐ ܕܲܬܼܠܵܬܼܵܐ ܕܨܵܘܡܵܐ» (https://syriaccorpus.org/49): trecho com citação de I Reis (vv. 7); fora da comunhão com Roma: só pista (não vai ao site)
+- Narsai, «Against the Jews - ܠܘܼܩܒܲܠ ܝܗ̄ܘܼܕܼܵܝܹ̈ܐ» (https://syriaccorpus.org/58): trecho com citação de I Reis (vv. 11); fora da comunhão com Roma: só pista (não vai ao site)
+- Narsai, «On the Mysteries - ܥܲܠ ܦܘܼܫܵܩ ܐ̄ܪ̈ܵܙܹܐ» (https://syriaccorpus.org/62): trecho com citação de I Reis (vv. 8); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Exodus - ܦܘܼܫܩܐ ܣܘܥܪܢܝܐ ܕܣܦܪܐ ܕܬܪܝܢ ܕܡܿܟܢܼܫ» (https://syriaccorpus.org/229): trecho com citação de I Reis (vv. 8); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Numbers - ܦܘܼܫܩܐ ܕܣܦܪܐ ܪܒܝܼܥܝܐ ܕܡܬܼܩܪܐ ܕܡܢܝܢܐ ܕܡܦܫܩ ܣܘܥܪܢܐ» (https://syriaccorpus.org/231): trecho com citação de I Reis (vv. 4); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Deuteronomy - ܦܘܼܫܩܐ ܣܘܼܥܪܢܝܐ ܕܣܦܪܐ ܚܡܝܼܫܝܐ ܕܡܘܫܐ ܕܡܬܩܪܐ ܬ» (https://syriaccorpus.org/232): trecho com citação de I Reis (vv. 11); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Kings - ܦܘܼܫܩܐ ܣܘܼܥܪܢܝܐ ܕܣܦܪ ܡܠ̈ܟܐ» (https://syriaccorpus.org/237): trecho com citação de I Reis (vv. 13, 9); fora da comunhão com Roma: só pista (não vai ao site)
+- Gregorius bar Hebraeus, «Ecclesiastical History - ܟܬܒܐ ܕܐܩܠܣܝܣܛܝܩܝ» (https://syriaccorpus.org/373): trecho com citação de I Reis (vv. 4); fora da comunhão com Roma: só pista (não vai ao site)
+- Philoxenos of Mabbug, «Discourse 9: On Poverty - ܡܐܡܪܐ ܕܬܫܥܐ ܕܥܠ ܡܣܪܩܘܬܐ» (https://syriaccorpus.org/382): trecho com citação de I Reis (vv. 20); fora da comunhão com Roma: só pista (não vai ao site)
+- Isaac of Nineveh, «Discourse 35» (https://syriaccorpus.org/426): trecho com citação de I Reis (vv. 8); fora da comunhão com Roma: só pista (não vai ao site)
+- Isaac of Nineveh, «Discourse 82» (https://syriaccorpus.org/473): trecho com citação de I Reis (vv. 12); fora da comunhão com Roma: só pista (não vai ao site)
+- Anton of Tagrit, «On Divine Providence - ܡܐܡܪ̈ܐ ܕܥܠ ܒܛܝܠܘܼܬܐ ܣܿܥܪܬ ܛܒ̈ܬܐ ܕܐܠܗܐ» (https://syriaccorpus.org/502): trecho com citação de I Reis (vv. 19); fora da comunhão com Roma: só pista (não vai ao site)
+- Timothy II, «On the Priesthood - ܥܲܠ ܫܘܼܒܼܚܵܗ̇ ܕܟܼܵܗܢܘܼܬܐ» (https://syriaccorpus.org/541): trecho com citação de I Reis (vv. 15, 16, 19); fora da comunhão com Roma: só pista (não vai ao site)
+- Isho`dad de Merv e Dionísio bar Salibi (comentários ao AT; fora da comunhão com Roma): Elias em Horeb e a «voz de silêncio sutil»; Moisés bar Cefa; só pista (uso: só pista).

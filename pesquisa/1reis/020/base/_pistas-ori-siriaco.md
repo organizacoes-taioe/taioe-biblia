@@ -1,0 +1,12 @@
+# Pistas (ori-siriaco)
+
+- Narsai, «On Reproof - ܥܲܠ ܡܲܟܿܣܵܢܘܼܬܼܵܐ» (https://syriaccorpus.org/41): trecho com citação de I Reis (vv. 38); fora da comunhão com Roma: só pista (não vai ao site)
+- Narsai, «Against the Jews - ܠܘܼܩܒܲܠ ܝܗ̄ܘܼܕܼܵܝܹ̈ܐ» (https://syriaccorpus.org/58): trecho com citação de I Reis (vv. 28); fora da comunhão com Roma: só pista (não vai ao site)
+- Narsai, «On the Resurrection - ܡܲܪܒܚܲܕ ܒܫܲܒܵܐ ܩܲܕܝܼܫܵܐ ܕܲܩܝܵܡܬܐ» (https://syriaccorpus.org/67): trecho com citação de I Reis (vv. 13); fora da comunhão com Roma: só pista (não vai ao site)
+- Narsai, «On the Finding of the Holy Cross - ܥܲܠ ܥܹܐܕܵܐ ܕܲܫܟܼܵܚܬܵܐ ܕܲܨܠܝܼܒܼܵܐ ܩܲܕܿܝܼܫܵܐ» (https://syriaccorpus.org/81): trecho com citação de I Reis (vv. 35); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal and Spiritual Commentary on Jeremiah - ܦܘܼܫܩܐ ܕܬܠܬܐ ܕܟܬܒܐ ܕܐܪܡܝܐ ܢܒܝܐ ܣܘ» (https://syriaccorpus.org/243): trecho com citação de I Reis (vv. 13, 33); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Hosea - ܦܘܼܫܩܐ ܣܘܼܥܪܢܝܐ ܕܗܘܼܫܥ ܢܒܝܐ» (https://syriaccorpus.org/246): trecho com citação de I Reis (vv. 28); fora da comunhão com Roma: só pista (não vai ao site)
+- Gregorius bar Hebraeus, «Ecclesiastical History - ܟܬܒܐ ܕܐܩܠܣܝܣܛܝܩܝ» (https://syriaccorpus.org/373): trecho com citação de I Reis (vv. 2, 37, 38, 7); fora da comunhão com Roma: só pista (não vai ao site)
+- Philoxenos of Mabbug, «Discourse 9: On Poverty - ܡܐܡܪܐ ܕܬܫܥܐ ܕܥܠ ܡܣܪܩܘܬܐ» (https://syriaccorpus.org/382): trecho com citação de I Reis (vv. 9); fora da comunhão com Roma: só pista (não vai ao site)
+- Isaac of Nineveh, «Discourse 35» (https://syriaccorpus.org/426): trecho com citação de I Reis (vv. 13, 22, 28); fora da comunhão com Roma: só pista (não vai ao site)
+- Moshe bar Kepha, «On the Soul - ܡܐܡܪܐ ܕܥܠ ܢܦܫܐ» (https://syriaccorpus.org/474): trecho com citação de I Reis (vv. 37); fora da comunhão com Roma: só pista (não vai ao site)
