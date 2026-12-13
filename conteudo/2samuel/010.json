@@ -1,0 +1,54 @@
+{
+ "livro": "2samuel",
+ "cap": 10,
+ "estado": "em revisão",
+ "atualizado": "2026-12-13",
+ "trechos": [
+  {"id": "1", "titulo": "A afronta dos amonitas", "de": 1},
+  {"id": "2", "titulo": "Guerra contra os amonitas e os arameus", "de": 6}
+ ],
+ "texto": [
+  {"s": "A afronta dos amonitas"},
+  {"v": 1, "t": "Depois disso, morreu o rei dos amonitas, e seu filho Hanon reinou em seu lugar."},
+  {"v": 2, "t": "Davi disse: Usarei de bondade com Hanon, filho de Naás, como seu pai usou de bondade comigo. E Davi enviou os seus servos para consolá-lo pela morte do pai. Quando os servos de Davi chegaram à terra dos amonitas,"},
+  {"v": 3, "t": "os chefes dos amonitas disseram a Hanon, seu senhor: Pensas que é para honrar teu pai que Davi te enviou consoladores? Não é antes para investigar e explorar a cidade, e destruí-la, que Davi te enviou os seus servos?"},
+  {"v": 4, "t": "Hanon tomou os servos de Davi, rapou-lhes metade da barba, cortou-lhes as vestes pelo meio, até as nádegas, e despediu-os."},
+  {"v": 5, "t": "Contaram isso a Davi, e ele mandou alguém ao encontro deles, porque estavam profundamente envergonhados; e o rei lhes mandou dizer: Ficai em Jericó até que a vossa barba cresça, e depois voltai."},
+  {"s": "Guerra contra os amonitas e os arameus"},
+  {"v": 6, "t": "Os amonitas, vendo que se tinham tornado odiosos a Davi, mandaram contratar os arameus de Bet-Roob e os arameus de Soba, vinte mil soldados de infantaria, o rei de Maaca, com mil homens, e os homens de Tob, doze mil."},
+  {"v": 7, "t": "Quando Davi soube disso, enviou Joab com todo o exército dos valentes."},
+  {"v": 8, "t": "Os amonitas saíram e dispuseram-se em linha de batalha diante da porta da cidade; os arameus de Soba e de Roob e os homens de Tob e de Maaca estavam à parte, no campo."},
+  {"v": 9, "t": "Joab, vendo que tinha de enfrentar o combate pela frente e pela retaguarda, escolheu os melhores de Israel e dispôs-se em linha contra os arameus;"},
+  {"v": 10, "t": "o resto do povo, confiou-o a seu irmão Abisai, que se dispôs em linha contra os amonitas."},
+  {"v": 11, "t": "E Joab disse: Se os arameus forem mais fortes do que eu, virás em meu socorro; e, se os amonitas forem mais fortes do que tu, eu irei socorrer-te."},
+  {"v": 12, "t": "Sê valente, e mostremo-nos fortes pelo nosso povo e pelas cidades do nosso Deus; e o Senhor faça o que lhe parecer bem."},
+  {"v": 13, "t": "Joab e o povo que estava com ele avançaram para o combate contra os arameus, que fugiram diante dele."},
+  {"v": 14, "t": "Os amonitas, vendo que os arameus fugiam, fugiram também diante de Abisai e entraram na cidade. Joab deixou os amonitas e voltou a Jerusalém."},
+  {"v": 15, "t": "Os arameus, vendo que tinham sido derrotados por Israel, reuniram-se todos juntos.", "np": 1},
+  {"v": 16, "t": "Adadezer mandou buscar os arameus que estavam do outro lado do Rio, e eles vieram a Helam, tendo à frente Sobac, chefe do exército de Adadezer."},
+  {"v": 17, "t": "Informaram Davi, e ele reuniu todo o Israel, atravessou o Jordão e chegou a Helam. Os arameus dispuseram-se em linha contra Davi e combateram contra ele."},
+  {"v": 18, "t": "Mas os arameus fugiram diante de Israel; e Davi matou dos arameus os homens de setecentos carros e quarenta mil cavaleiros, e feriu Sobac, chefe do exército, que morreu ali."},
+  {"v": 19, "t": "Todos os reis vassalos de Adadezer, vendo-se derrotados por Israel, fizeram a paz com Israel e ficaram-lhe sujeitos. E os arameus tiveram medo de socorrer de novo os amonitas."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 2, "texto": "Naás, talvez o mesmo que Saul derrotou em Jabes (1 Samuel 11), tinha ajudado Davi, inimigo de Saul, no tempo da sua fuga.", "origem": "projeto antigo"},
+  {"id": "n02", "v": 4, "texto": "Cortar a barba de um homem era a pior afronta; a barba era sinal de dignidade e de virilidade.", "origem": "projeto antigo"},
+  {"id": "n04", "v": 16, "texto": "O Rio, sem outro nome, é o Eufrates.", "origem": "projeto antigo"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "afronta",
+     "titulo": "Davi manda consolar Hanon, e Hanon responde com afronta",
+     "versiculos": [1, 2, 3, 4, 5],
+     "itens": [
+      {"id": "crisostomo-ad-stagirium-a-consolacao-recebida-com-insulto", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "A Estagírio, atormentado pelo demônio (Ad Stagirium a daemone vexatum)", "passagem": "Livro 1, 5 (cf. 2 Sm 10,1-5) (PG 47, 482–483; texto digital da «Ψηφιακή Πατρολογία» (Univ. do Egeu); marcas de coluna removidas)", "texto": "«Depois disto, tendo morrido o rei dos amonitas, Davi, fazendo uma obra de homem bom e humano, enviou alguém para consolar o filho dele e persuadi-lo a suportar com serenidade a morte do pai; mas este, em vez de retribuir a honra, insultou vergonhosamente os enviados e assim os mandou de volta ao rei. Parece-te pouca coisa isto para ferir e abater uma alma? Não o mostra aquela guerra, que não teve outro motivo e se estendeu a tamanha violência a ponto de cercar Davi de males sem conta?»", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/Ad%20Stagirium%20a%20daemone%20vexatum.pdf", "original": "Μετὰ δὲ ταῦτα τελευτήσαντος τοῦ Ἀμμανιτῶν βασιλέως, πρᾶγμα ἀνδρὸς χρηστοῦ καὶ φιλανθρώπου ποιῶν, ἔπεμψε παραμυθησόμενος τὸν υἱὸν τὸν ἐκείνου, καὶ πείθων πράως ἐνεγκεῖν τὴν τοῦ πατρὸς τελευτήν· ὁ δὲ ἀντὶ τῆς τιμῆς ταύτης ὑβρίσας τοὺς ἀπελθόντας αἰσχρῶς, οὕτως ἀπέπεμψε τῷ βασιλεῖ. Ἆρά σοι μικρὸν εἶναι τοῦτο δοκεῖ πρὸς τὸ πλῆξαι ψυχὴν καὶ καταβαλεῖν; ἆρ' οὐχ ὁ πόλεμος ἐκεῖνος τοῦτο δείκνυσιν, ὁ μηδαμόθεν ἑτέρωθεν τὴν ὑπόθεσιν ἐσχηκὼς, καὶ πρὸς τοσαύτην σφοδρότητα ἐκταθεὶς, ὡς μυρίοις αὐτὸν περιβαλεῖν κακοῖς"},
+      {"id": "aelredo-amic-3-hanon-ingrato-e-o-suspeitoso", "autor": "Santo Aelredo de Rievaulx", "sobre": "abade cisterciense (1110–1167)", "obra": "Sobre a amizade espiritual (De spirituali amicitia)", "passagem": "III (PL 195, 683)", "texto": "«O rei Davi ofereceu com bondade a Hanon a amizade que dera a Naás, rei dos filhos de Amon, mas ele, soberbo e ingrato para com o amigo, acrescentou o insulto ao desprezo; por esta causa, tanto ele como o seu povo e as suas cidades foram consumidos pela espada e pelo fogo. […] Que mais convém à amizade do que uma paz mútua e a tranquilidade do coração, da qual o suspeitoso está sempre privado? Nunca descansa: a curiosidade acompanha sempre o suspeitoso, e, aguilhoando-o sem cessar, dá-lhe matéria de inquietação e perturbação. Se vir o amigo falar em segredo com alguém, pensará que é traição. Se o amigo se mostrar benévolo ou amável com outro, proclamará que é menos amado. Se o corrigir, interpretará como ódio. Se julgar que o louva, se queixará de que zombam dele.»", "link": "https://mlat.uzh.ch/browser/cps_2.AelRie.DeSpAm", "original": "Rex David amicitiam, quam Naas regi filiorum Ammon exhibuerat, cum filio ejus Hanon misericorditer obtulisset, ille superbus et ingratus amico, contumeliam adjecit contemptui; ob quam causam tam ipsum, quam populum ejus et urbes, gladius simul et ignis absumpsit. [...] Quid praeterea magis competit amicitiae, quam pax quaedam ad invicem et tranquillitas cordis, cujus semper expers est suspiciosus? Nunquam enim requiescit. Suspiciosum quippe semper curiositas comitatur, quae continuos ei stimulos acuens, inquietudinis et perturbationis ei materias subministrat. Si enim viderit amicum secretius loquentem cum aliquo proditionem putabit. Si se benevolum alteri praebuerit, vel jucundum, ille se minus diligi proclamabit. Si eum corripuerit, odium interpretabitur."},
+      {"id": "lapide-ii-reg-10-4-a-triplice-afronta-aos-mensageiros", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentários à Sagrada Escritura (Commentaria in Scripturam Sacram), Livro II dos Reis (Samuel)", "passagem": "sobre 10,4 (Lyon, Pelagaud, t. II, comentário a 2 Sm 10 (OCR do archive.org, texto corrigido à mão; não conferido na imagem; página não conferida))", "texto": "«E raspou metade da barba.» Em 1 Crônicas 19,4 acrescenta-se: raspou-lhes também a cabeça e cortou-lhes as vestes. Tríplice foi, pois, a afronta que Hanon, contra o direito das gentes, fez aos mensageiros que Davi lhe enviara para o consolar. A primeira: raspar-lhes a cabeça. A segunda: raspar a barba, não toda, mas só metade, para zombaria. A terceira: cortar-lhes até as nádegas as vestes longas, que à maneira dos orientais chegavam aos pés, deixando-os, assim, desnudos; pois os hebreus leigos não usavam calções, só os sacerdotes. Tudo isso era, naquele tempo, muito vergonhoso, ignominioso e infamante, sobretudo entre os hebreus; […] aliás, em todas as nações é desonroso arrancar a barba de alguém.", "link": "https://archive.org/details/commentariainscr02lapi", "original": "Rasitque dimidiam partem barbae] 1. Paral. 19. 4. additur: Decalvavit, et rasit, et praecidit tunicas eorum. Triplex ergo fuit haec ignominia, quam Hanon contra jus gentium legatis Davidis ad se consolandum missis irrogavit. Prima, fuit capitis decalvatio; secunda, barbae non totius, sed dimidiae ad ludibrium rasio. Tertia, vestium longarum et ad pedes (more Orientalium) promissarum usque ad nates praecisio, ideoque natium denudatio. Hebraei enim laici non utebantur femoralibus, nisi sacerdotes: quae omnia tunc temporis erant valde foeda, ignominiosa et infamia, praesertim apud Hebraeos; [...] imo apud omnes nationes probrosum est barbam vellere."}
+     ]
+    }
+   ]
+  }
+ }
+}

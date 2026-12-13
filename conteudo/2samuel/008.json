@@ -1,0 +1,67 @@
+{
+ "livro": "2samuel",
+ "cap": 8,
+ "estado": "em revisão",
+ "atualizado": "2026-12-13",
+ "trechos": [
+  {"id": "1", "titulo": "As vitórias de Davi", "de": 1},
+  {"id": "2", "titulo": "Os oficiais de Davi", "de": 15}
+ ],
+ "texto": [
+  {"s": "As vitórias de Davi"},
+  {"v": 1, "t": "Depois disso, Davi derrotou os filisteus e os humilhou, e tomou das mãos dos filisteus Meteg-Ama."},
+  {"v": 2, "t": "Derrotou também Moab e mediu os moabitas com um cordel, fazendo-os deitar no chão: media dois cordéis para os matar e um cordel inteiro para os deixar com vida. E Moab ficou sujeito a Davi, pagando-lhe tributo."},
+  {"v": 3, "t": "Davi derrotou também Adadezer, filho de Roob, rei de Soba, quando este ia estabelecer o seu domínio sobre o rio Eufrates.", "np": 1},
+  {"v": 4, "t": "Davi tomou-lhe mil e setecentos cavaleiros e vinte mil soldados de infantaria; e cortou os jarretes a todos os cavalos dos carros, deixando só os necessários para cem carros."},
+  {"v": 5, "t": "Os arameus de Damasco vieram em socorro de Adadezer, rei de Soba, e Davi matou vinte e dois mil homens dos arameus."},
+  {"v": 6, "t": "E Davi estabeleceu guarnições na Síria de Damasco, e os arameus ficaram sujeitos a Davi, pagando-lhe tributo. O Senhor dava vitória a Davi por onde quer que ele fosse."},
+  {"v": 7, "t": "Davi tomou os escudos de ouro que os servos de Adadezer tinham e levou-as para Jerusalém;"},
+  {"v": 8, "t": "e de Betá e de Berotai, cidades de Adadezer, o rei Davi tomou grande quantidade de bronze."},
+  {"v": 9, "t": "Tou, rei de Emat, soube que Davi tinha derrotado todo o exército de Adadezer,", "np": 1},
+  {"v": 10, "t": "e enviou seu filho Joram ao rei Davi, para saudá-lo e felicitá-lo por ter combatido contra Adadezer e o ter derrotado; porque Adadezer estava em guerra com Tou. Joram trouxe objetos de prata, de ouro e de bronze,"},
+  {"v": 11, "t": "que o rei Davi também consagrou ao Senhor, junto com a prata e o ouro que tinha consagrado de todas as nações que submetera:"},
+  {"v": 12, "t": "da Síria, de Moab, dos amonitas, dos filisteus, de Amalec, e do despojo de Adadezer, filho de Roob, rei de Soba."},
+  {"v": 13, "t": "Davi ganhou fama quando voltou de derrotar os arameus no vale do Sal: dezoito mil homens."},
+  {"v": 14, "t": "Estabeleceu guarnições em Edom, e todo o Edom ficou sujeito a Davi. O Senhor dava vitória a Davi por onde quer que ele fosse."},
+  {"s": "Os oficiais de Davi"},
+  {"v": 15, "t": "Davi reinou sobre todo o Israel, e praticava o direito e a justiça para com todo o seu povo."},
+  {"v": 16, "t": "Joab, filho de Sárvia, comandava o exército; Josafá, filho de Ailud, era o arauto;"},
+  {"v": 17, "t": "Sadoc, filho de Aquitob, e Aquimelec, filho de Abiatar, eram sacerdotes; Saraías era o escriba;"},
+  {"v": 18, "t": "Banaías, filho de Joiada, comandava os cereteus e os feleteus; e os filhos de Davi eram sacerdotes."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "Meteg-Ama: nome obscuro; talvez «as rédeas da capital», isto é, o domínio sobre os filisteus.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 2, "texto": "Dois terços dos moabitas vencidos foram mortos, e um terço poupado.", "origem": "projeto antigo, revista"},
+  {"id": "n03", "v": 3, "texto": "Soba era um reino arameu ao norte de Damasco, o mais poderoso da Síria naquele tempo.", "origem": "projeto antigo"},
+  {"id": "n04", "v": 4, "texto": "Cortar os jarretes inutilizava os cavalos para a guerra; Israel, povo da montanha, ainda não usava carros.", "origem": "projeto antigo, revista"},
+  {"id": "n09", "v": 18, "texto": "Os cereteus e os feleteus, cretenses e filisteus, formavam a guarda estrangeira do rei.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "cavalos",
+     "titulo": "Davi corta os jarretes dos cavalos: não confiar na força dos carros",
+     "versiculos": [4],
+     "itens": [
+      {"id": "teodoreto-quaest-2reg-23-os-carros-e-os-cavalos", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Questões sobre o Segundo Livro dos Reinos (Quaestiones in II Regnorum)", "passagem": "Pergunta 23 (ΚΓ΄) (PG 80, 620–621; texto digital da «Ψηφιακή Πατρολογία» (Univ. do Egeu); marcas de coluna removidas)", "texto": "«Por que Davi destruiu a maior parte dos carros dos sírios? A lei divina manda que os reis não se sirvam de muitos cavalos, para que confiem não neles, mas no poder de Deus. Guardando esta lei, destruiu a maior parte dos carros. Podemos ouvi-lo também nos Salmos, quando canta: «O rei não se salva pelo seu grande poder, e o gigante não será salvo pela grandeza da sua força. Falso é o cavalo para a salvação, e na grandeza da sua força não se salvará.»»", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Quaestiones%20in%20libros%20Regnorum%20et%20Paralipomenon.pdf", "original": "Τί δήποτε τὰ ἅρματα τῶν Σύρων τὰ πλεῖστα διέλυσεν; Ὁ θεῖος παρακελεύεται νόμος, μὴ πολλοῖς ἵπποις κεχρῆσθαι τοὺς βασιλέας, ἵνα μὴ αὐτοῖς, ἀλλὰ τῇ θείᾳ δυνάμει θαῤῥῶσι. Τοῦτον τηρῶν τὸν νόμον, τὰ πλεῖστα τῶν ἁρμάτων διέλυσεν. Ἔστι δὲ αὐτοῦ ἀκοῦσαι καὶ ἐν τοῖς Ψαλμοῖς μελῳδοῦντος, καὶ λέγοντος· \"Οὐ σώζεται βασιλεὺς διὰ πολλὴν δύναμιν, καὶ γίγας οὐ σωθήσεται ἐν πλήθει ἰσχύος αὐτοῦ. Ψευδὴς ἵππος εἰς σωτηρίαν, ἐν δὲ πλήθει δυνάμεως αὐτοῦ οὐ σωθήσεται.\""},
+      {"id": "lapide-ii-reg-8-4-os-jarretes-dos-cavalos-dos-carros", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentários à Sagrada Escritura (Commentaria in Scripturam Sacram), Livro II dos Reis (Samuel)", "passagem": "sobre 8,4 (Lyon, Pelagaud, t. II, comentário a 2 Sm 8 (OCR do archive.org, texto corrigido à mão; não conferido na imagem; página não conferida))", "texto": "«Cortou os jarretes de todos os cavalos dos carros»: isto é, como se explica em 1 Crônicas 18,6, cortou os jarretes de todos os cavalos dos carros, exceto cem carros, que reservou para si. Cortar os jarretes é cortar os tendões ou jarretes dos cavalos, para que não possam andar e fiquem inúteis tanto para combater como para puxar os carros; outros dizem «desjarretar». O mesmo fez Josué (cap. 11).", "link": "https://archive.org/details/commentariainscr02lapi", "original": "Subnervavit omnes jugales curruum,] hoc est, ut explicatur 1. Paralip. 18. 6. Subnervavit omnes equos curruum, exceptis centum quadrigis, quas reservavit sibi. Porro subnervare, est nervos vel suffragines equorum incidere ut progredi nequeant, et inutiles fiant tam ad bellandum, quam ad currus trahendum, quod alii subpernare vocant. Idem fecit Josue c. 11."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "justica",
+     "titulo": "Davi pratica o direito e a justiça para todo o seu povo",
+     "versiculos": [15],
+     "itens": [
+      {"id": "teodoreto-quaest-2reg-23-direito-e-justica-antes-da-queda", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Questões sobre o Segundo Livro dos Reinos (Quaestiones in II Regnorum)", "passagem": "Pergunta 23 (ΚΓ΄) (PG 80, 621; texto digital da «Ψηφιακή Πατρολογία» (Univ. do Egeu); marcas de coluna removidas)", "texto": "«O escritor, prestes a narrar a transgressão em que caiu o homem divino, julgou necessário mostrar primeiro a virtude desse homem, para que saibamos que a falta não veio de propósito, mas das circunstâncias: «Davi praticava o direito e a justiça para com todo o seu povo.»»", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Quaestiones%20in%20libros%20Regnorum%20et%20Paralipomenon.pdf", "original": "Ὁ δὲ συγγραφεὺς διηγεῖσθαι μέλλων τὴν παρανομίαν, ᾗ περιπέπτωκεν ὁ θεῖος ἀνὴρ, ἀναγκαῖον ᾠήθη πρῶτον ἐπιδεῖξαι τὴν τοῦ ἀνδρὸς ἀρετήν· ἵνα γνῶμεν ὡς οὐ γνώμης ἦν, ἀλλὰ περιστάσεως τὸ πλημμέλημα. \"Ἦν γὰρ, φησὶ, Δαβὶδ ποιῶν κρῖμα καὶ δικαιοσύνην εἰς πάντα τὸν λαὸν αὐτοῦ.\""},
+      {"id": "rabano-par-18-davi-fazia-direito-e-justica-cristo", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentário aos Paralipômenos (Commentaria in Paralipomena)", "passagem": "II, cap. 18 (paralelo de 2 Sm 8,15) (PL 109, 370)", "texto": "«Davi reinou sobre todo o Israel e fazia direito e justiça a todo o seu povo. Por que se lê que Davi fez direito e justiça a todo o seu povo, senão porque o nosso Salvador dá sempre ao povo inteiro da Igreja o direito e a equidade? O Davi da história, com efeito, nem sempre guardou a justiça, e a transgressão da lei o mostra repreensível. O verdadeiro Rei, porém, que não cometeu pecado, mas veio tirar os pecados do mundo, distribui assim os seus juízos a todo o seu povo; dele está escrito: “O Senhor é justo e ama a justiça; o seu rosto contempla a retidão”.»", "link": "https://mlat.uzh.ch/browser/cps_2.RabMau.CoInPa", "original": "Regnavit ergo David super universum Israel, et faciebat judicium et justitiam cuncto populo suo. Quid est quod David legitur fecisse judicium et justitiam cuncto populo suo, nisi quod Salvator noster omni populo Ecclesiae judicium et aequitatem semper impendit? Historicus enim David non ubique justitiam servavit, quem transgressio legis reprehensibilem ostendit. Verus autem, qui peccatum non fecit, sed peccata mundi tollere venit, universo populo suo ita judicia tribuit, de quo scriptum est: Justus Dominus, et justitiam diligit, aequitatem vidit vultus ejus."}
+     ]
+    }
+   ]
+  }
+ }
+}
