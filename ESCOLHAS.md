@@ -478,3 +478,4 @@ Vale para pessoas, povos e lugares, também nos comentários dos Padres.
 - *Aiṓn* = «século» em 1Cor 1,20; 2,6–8 («os príncipes deste século»), mas «mundo» em 2Cor 4,4, Gl 1,4 e Ef 2,2: decidir com o Gere ao entrar 1 Coríntios («século» hoje se entende como cem anos).
 - 2Cor 5–7 (02/11): *splánchna* («entranhas» → «afeto»), *gnôsis* («ciência» → «conhecimento») e *ápistos* («infiel» → «incrédulo») no resto do NT ao entrarem; *metánoia* conforme a escolha de 2Cor 7,10.
 - Dt 6 e 9 (23/11): «Massá» → «Massa» em Êx 17,7 e no Sl 95 ao entrarem; *qeshe-oref* conforme a escolha de Dt 9,6.
+- 2 Sm 11 (13/12): «Urias, o hitita», como o ESCOLHAS e o lecionário (a partida dizia «heteu»); acertar «heteu» → «hitita» em Gn 15, 36, 49, 50 e 1 Sm 26 numa próxima revisão.
