@@ -4,166 +4,44 @@
  "estado": "em preparo",
  "atualizado": "2026-12-13",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "Davi e Siba",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "Semei amaldiçoa Davi",
-   "de": 5
-  },
-  {
-   "id": "3",
-   "titulo": "Absalão em Jerusalém",
-   "de": 15
-  }
+  {"id": "1", "titulo": "Davi e Siba", "de": 1},
+  {"id": "2", "titulo": "Semei amaldiçoa Davi", "de": 5},
+  {"id": "3", "titulo": "Absalão em Jerusalém", "de": 15}
  ],
  "texto": [
-  {
-   "s": "Davi e Siba"
-  },
-  {
-   "v": 1,
-   "t": "Davi tinha passado um pouco além do cume do monte, quando Siba, servo de Meribaal, veio ao seu encontro com dois jumentos selados, carregados de duzentos pães, cem cachos de passas, cem frutas de verão e um odre de vinho."
-  },
-  {
-   "v": 2,
-   "t": "O rei perguntou a Siba: Que queres fazer com isso? Siba respondeu: Os jumentos são para a família do rei montar; os pães e as frutas de verão, para os teus servos comerem; e o vinho, para beber quem desfalecer no deserto."
-  },
-  {
-   "v": 3,
-   "t": "O rei perguntou: Onde está o filho do teu senhor? Siba respondeu ao rei: Ficou em Jerusalém, porque disse: Hoje a casa de Israel me devolverá o reino de meu pai."
-  },
-  {
-   "v": 4,
-   "t": "O rei disse a Siba: Pois bem, tudo o que era de Meribaal é teu. Siba disse: Prostro-me diante de ti! Que eu ache graça aos teus olhos, ó rei, meu senhor!"
-  },
-  {
-   "s": "Semei amaldiçoa Davi"
-  },
-  {
-   "v": 5,
-   "t": "Quando o rei Davi chegou a Baurim, saiu de lá um homem da família da casa de Saul, chamado Semei, filho de Gera; vinha saindo e amaldiçoando,",
-   "np": 1
-  },
-  {
-   "v": 6,
-   "t": "e atirava pedras contra Davi e contra todos os servos do rei Davi, embora todo o povo e todos os valentes estivessem à direita e à esquerda do rei."
-  },
-  {
-   "v": 7,
-   "t": "Semei dizia assim, amaldiçoando: Vai-te, vai-te, homem sanguinário, homem perverso!"
-  },
-  {
-   "v": 8,
-   "t": "O Senhor fez recair sobre ti todo o sangue da casa de Saul, cujo reino usurpaste; e o Senhor entregou o reino nas mãos de Absalão, teu filho. Aí estás na desgraça, porque és um homem sanguinário!"
-  },
-  {
-   "v": 9,
-   "t": "Abisai, filho de Sárvia, disse ao rei: Por que este cão morto amaldiçoa o rei, meu senhor? Deixa-me ir cortar-lhe a cabeça.",
-   "np": 1
-  },
-  {
-   "v": 10,
-   "t": "Mas o rei disse: Que tenho eu convosco, filhos de Sárvia? Se ele amaldiçoa, e se o Senhor lhe disse: Amaldiçoa Davi, quem poderá dizer-lhe: Por que fazes isso?"
-  },
-  {
-   "v": 11,
-   "t": "E o rei disse a Abisai e a todos os seus servos: Vede: o meu filho, que saiu das minhas entranhas, procura tirar-me a vida; quanto mais este benjaminita! Deixai-o amaldiçoar, porque foi o Senhor que lhe mandou."
-  },
-  {
-   "v": 12,
-   "t": "Talvez o Senhor olhe para a minha aflição e me pague com bens esta maldição de hoje."
-  },
-  {
-   "v": 13,
-   "t": "Davi e os seus homens seguiam pelo caminho, e Semei ia pela encosta do monte, ao lado dele, amaldiçoando, atirando pedras e levantando poeira contra ele."
-  },
-  {
-   "v": 14,
-   "t": "O rei e todo o povo que estava com ele chegaram cansados junto às águas, e ali descansaram."
-  },
-  {
-   "s": "Absalão em Jerusalém"
-  },
-  {
-   "v": 15,
-   "t": "Absalão e todo o povo, os homens de Israel, entraram em Jerusalém, e Aquitofel com ele.",
-   "np": 1
-  },
-  {
-   "v": 16,
-   "t": "Quando Cusai, o araquita, amigo de Davi, chegou junto de Absalão, disse-lhe: Viva o rei! Viva o rei!"
-  },
-  {
-   "v": 17,
-   "t": "Absalão lhe disse: É esta a tua lealdade para com o teu amigo? Por que não foste com o teu amigo?"
-  },
-  {
-   "v": 18,
-   "t": "Cusai respondeu a Absalão: Não! Aquele que o Senhor, este povo e todos os homens de Israel escolheram, dele serei, e com ele ficarei."
-  },
-  {
-   "v": 19,
-   "t": "Além disso, a quem vou servir? Não é ao filho do rei? Como servi a teu pai, assim te servirei."
-  },
-  {
-   "v": 20,
-   "t": "Absalão disse a Aquitofel: Aconselhai-vos: que devemos fazer?",
-   "np": 1
-  },
-  {
-   "v": 21,
-   "t": "Aquitofel respondeu a Absalão: Une-te às concubinas de teu pai, que ele deixou para guardar a casa; e, quando todo o Israel souber que ultrajaste teu pai, as mãos de todos os que estão contigo se fortalecerão."
-  },
-  {
-   "v": 22,
-   "t": "Armaram então para Absalão uma tenda no terraço, e Absalão uniu-se às concubinas de seu pai à vista de todo o Israel."
-  },
-  {
-   "v": 23,
-   "t": "O conselho que Aquitofel dava naqueles dias era tido como se alguém consultasse a palavra de Deus: assim era todo conselho de Aquitofel, tanto para Davi como para Absalão."
-  }
+  {"s": "Davi e Siba"},
+  {"v": 1, "t": "Davi tinha passado um pouco além do cume do monte, quando Siba, servo de Meribaal, veio ao seu encontro com dois jumentos selados, carregados de duzentos pães, cem cachos de passas, cem frutas de verão e um odre de vinho."},
+  {"v": 2, "t": "O rei perguntou a Siba: Que queres fazer com isso? Siba respondeu: Os jumentos são para a família do rei montar; os pães e as frutas de verão, para os moços comerem; e o vinho, para beber quem desfalecer no deserto."},
+  {"v": 3, "t": "O rei perguntou: Onde está o filho do teu senhor? Siba respondeu ao rei: Está em Jerusalém, porque disse: Hoje a casa de Israel me devolverá o reino de meu pai."},
+  {"v": 4, "t": "O rei disse a Siba: Pois bem, tudo o que era de Meribaal é teu. Siba disse: Prostro-me diante de ti! Que eu ache graça aos teus olhos, ó rei, meu senhor!"},
+  {"s": "Semei amaldiçoa Davi"},
+  {"v": 5, "t": "Quando o rei Davi chegou a Baurim, saiu de lá um homem da família da casa de Saul, chamado Semei, filho de Gera; vinha saindo e amaldiçoando,"},
+  {"v": 6, "t": "e atirava pedras contra Davi e contra todos os servos do rei Davi, embora todo o povo e todos os valentes estivessem à direita e à esquerda do rei."},
+  {"v": 7, "t": "Semei dizia assim, amaldiçoando: Vai-te, vai-te, homem sanguinário, homem perverso!"},
+  {"v": 8, "t": "O Senhor fez recair sobre ti todo o sangue da casa de Saul, em cujo lugar reinaste; e o Senhor entregou o reino nas mãos de Absalão, teu filho. Aí estás na desgraça, porque és um homem sanguinário!"},
+  {"v": 9, "t": "Abisai, filho de Sárvia, disse ao rei: Por que este cão morto amaldiçoa o rei, meu senhor? Deixa-me ir cortar-lhe a cabeça.", "np": 1},
+  {"v": 10, "t": "Mas o rei disse: Que tenho eu convosco, filhos de Sárvia? Se ele amaldiçoa, e se o Senhor lhe disse: Amaldiçoa Davi, quem poderá dizer-lhe: Por que fazes isso?"},
+  {"v": 11, "t": "E o rei disse a Abisai e a todos os seus servos: Vede: o meu filho, que saiu das minhas entranhas, procura tirar-me a vida; quanto mais este benjaminita! Deixai-o amaldiçoar, porque foi o Senhor que lho mandou."},
+  {"v": 12, "t": "Talvez o Senhor olhe para a minha aflição e me pague com bens esta maldição de hoje."},
+  {"v": 13, "t": "Davi e os seus homens seguiam pelo caminho, e Semei ia pela encosta do monte, ao lado dele, amaldiçoando, atirando pedras e levantando poeira contra ele."},
+  {"v": 14, "t": "O rei e todo o povo que estava com ele chegaram exaustos, e ali tomaram fôlego."},
+  {"s": "Absalão em Jerusalém"},
+  {"v": 15, "t": "Absalão e todo o povo, os homens de Israel, entraram em Jerusalém, e Aquitofel com ele."},
+  {"v": 16, "t": "Quando Cusai, o araquita, amigo de Davi, chegou junto de Absalão, disse-lhe: Viva o rei! Viva o rei!"},
+  {"v": 17, "t": "Absalão lhe disse: É esta a tua lealdade para com o teu amigo? Por que não foste com o teu amigo?"},
+  {"v": 18, "t": "Cusai respondeu a Absalão: Não! Aquele que o Senhor, este povo e todos os homens de Israel escolheram, dele serei, e com ele ficarei."},
+  {"v": 19, "t": "Além disso, a quem vou servir? Não é ao filho dele? Como servi a teu pai, assim te servirei."},
+  {"v": 20, "t": "Absalão disse a Aquitofel: Aconselhai-vos: que devemos fazer?", "np": 1},
+  {"v": 21, "t": "Aquitofel respondeu a Absalão: Une-te às concubinas de teu pai, que ele deixou para guardar a casa; e, quando todo o Israel souber que te tornaste odioso a teu pai, as mãos de todos os que estão contigo se fortalecerão."},
+  {"v": 22, "t": "Armaram então para Absalão uma tenda no terraço, e Absalão uniu-se às concubinas de seu pai à vista de todo o Israel."},
+  {"v": 23, "t": "O conselho que Aquitofel dava naqueles dias era tido como se alguém consultasse a palavra de Deus: assim era todo conselho de Aquitofel, tanto para Davi como para Absalão."}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 3,
-   "texto": "Siba calunia o seu senhor para ficar com os seus bens; Meribaal dará a sua versão em 19,25-31.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 8,
-   "texto": "Para os partidários de Saul, Davi tinha subido ao trono sobre os cadáveres de Abner, de Isbaal e, talvez, dos descendentes de Saul entregues aos gabaonitas (capítulo 21).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 12,
-   "texto": "Davi aceita a humilhação como vinda de Deus, e espera dele a reviravolta. A atitude é a do justo perseguido dos Salmos.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n04",
-   "v": 16,
-   "texto": "Cusai não diz qual rei: a sua aclamação é ambígua, como a sua lealdade.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n05",
-   "v": 21,
-   "texto": "Tomar o harém do rei era proclamar-se seu sucessor e tornar a ruptura irreparável: os partidários de Absalão já não teriam como voltar atrás.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n06",
-   "v": 22,
-   "texto": "No mesmo terraço de onde Davi vira Betsabeia (11,2): cumpre-se à letra a palavra de Natã (12,11-12).",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 3, "texto": "Siba calunia o seu senhor para ficar com os seus bens; Meribaal dará a sua versão em 19,25-31.", "origem": "projeto antigo"},
+  {"id": "n02", "v": 8, "texto": "Para os partidários de Saul, Davi tinha subido ao trono sobre os cadáveres de Abner, de Isbaal e, talvez, dos descendentes de Saul entregues aos gabaonitas (capítulo 21).", "origem": "projeto antigo"},
+  {"id": "n04", "v": 16, "texto": "Cusai não diz qual rei: a sua aclamação é ambígua, como a sua lealdade.", "origem": "projeto antigo"},
+  {"id": "n05", "v": 21, "texto": "Tomar o harém do rei era proclamar-se seu sucessor e tornar a ruptura irreparável: os partidários de Absalão já não teriam como voltar atrás.", "origem": "projeto antigo"},
+  {"id": "n06", "v": 22, "texto": "No mesmo terraço de onde Davi vira Betsabé (11,2): cumpre-se a palavra de Natã (12,11-12).", "origem": "projeto antigo, revista"}
  ],
  "comentarios": {}
 }
