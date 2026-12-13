@@ -1,7 +1,7 @@
 {
  "livro": "2samuel",
  "cap": 9,
- "estado": "em preparo",
+ "estado": "em revisão",
  "atualizado": "2026-12-13",
  "trechos": [
   {"id": "1", "titulo": "Davi e Meribaal", "de": 1}
@@ -26,5 +26,29 @@
   {"id": "n01", "v": 1, "texto": "Davi cumpre a promessa feita a Jônatas, de nunca retirar a sua bondade da casa dele (1 Samuel 20,14-15).", "origem": "projeto antigo, revista"},
   {"id": "n02", "v": 7, "texto": "Não tenhas medo: o novo rei costumava exterminar a família do rei anterior, e Meribaal esperava o pior.", "origem": "projeto antigo, revista"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "fidelidade",
+     "titulo": "Davi faz bem ao filho de Jônatas por fidelidade ao amigo morto",
+     "versiculos": [1, 3, 7],
+     "itens": [
+      {"id": "teodoreto-quaest-2reg-23-por-amor-de-jonatas-meribaal", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Questões sobre o Segundo Livro dos Reinos (Quaestiones in II Regnorum)", "passagem": "Pergunta 23 (ΚΓ΄) (PG 80, 621–624; texto digital da «Ψηφιακή Πατρολογία» (Univ. do Egeu); marcas de coluna removidas)", "texto": "«Aquele que era humano com os inimigos não ia esquecer-se dos amigos. Por isso perguntou: «Resta ainda alguém da casa de Saul, para que eu use de bondade com ele por amor de Jônatas?» Pois, por causa da afeição a Jônatas, passava por cima da hostilidade de Saul. Depois julga Meribaal digno de cuidado, declarando-o senhor de todos os bens de Saul, e mandando que vivesse sempre com ele, à sua mesa.»", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Quaestiones%20in%20libros%20Regnorum%20et%20Paralipomenon.pdf", "original": "Ὁ δὲ περὶ τοὺς ἐχθροὺς φιλάνθρωπος, οὐκ ἄρα ἤμελλεν ἀμνημονήσειν τῶν φίλων. Ὅθεν ἤρετο, \"Εἰ ἔστι τις ἔτι ὑπολελειμμένος τῷ οἴκῳ Σαοὺλ, καὶ ποιήσω μετ' αὐτοῦ ἔλεος ἕνεκεν Ἰωνάθαν;\" Διὰ γὰρ τὴν περὶ τοῦτον εὔνοιαν παρεώρα τὴν ἐκείνου δυσμένειαν. Εἶτα ἀξιοῖ τὸν Μεμφιβαὰλ θεραπείας, πάντων μὲν αὐτὸν ἀποφήνας εἶναι τῶν τοῦ Σαοὺλ κτημάτων δεσπότην· συνεῖναι δὲ αὐτῷ κελεύσας, καὶ ὁμοδίαιτον εἶναι διηνεκῶς."},
+      {"id": "rabano-reg-2-9-davi-cumpre-o-juramento-a-jonatas", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentário aos livros dos Reis (Commentaria in libros Regum)", "passagem": "II, cap. 9 (PL 109, 95–96)", "texto": "«Eis que Davi, não esquecido do juramento e do pacto que outrora fizera com Jônatas, cumpriu no filho a misericórdia que prometera ao pai. Este fato comprovou, segundo a história, a fidelidade do homem.»", "link": "https://mlat.uzh.ch/browser/cps_2.RabMau.CoInLiR3", "original": "Ecce David non oblitus juramenti ac foederis sui, quod cum Jonatha olim pepigerat: sed misericordiam, quam patri promiserat, implevit in filio. Quae res et fidelitatem probavit secundum historiam in viro"},
+      {"id": "lapide-ii-reg-9-1-davi-fiel-ao-amigo-morto", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentários à Sagrada Escritura (Commentaria in Scripturam Sacram), Livro II dos Reis (Samuel)", "passagem": "sobre 9,1 (Lyon, Pelagaud, t. II, comentário a 2 Sm 9 (OCR do archive.org, texto corrigido à mão; não conferido na imagem; página não conferida))", "texto": "«Por amor de Jônatas.» Eis quão fiel e constante foi Davi na amizade com Jônatas: faz o bem a ele não só vivo, mas também morto, enriquecendo o seu filho. Pois, como diz Teodoreto, quem era benigno até com os inimigos nunca se esquecia dos amigos.", "link": "https://archive.org/details/commentariainscr02lapi", "original": "Propter Jonatham.] Ecce quam fidus et constans in amicitia Jonathae fuit David, utpote qui non tantum vivo, sed et mortuo benefaciat, ditando ejus filium. Nam ut ait Theodor. Qui in hostes benignus erat, amicorum nunquam obliviscebatur."}
+     ]
+    },
+    {
+     "id": "cao-morto",
+     "titulo": "«Um cão morto como eu»: o coxo Meribaal à mesa do rei",
+     "versiculos": [7, 8, 13],
+     "itens": [
+      {"id": "lapide-ii-reg-9-8-um-cao-morto-como-eu", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentários à Sagrada Escritura (Commentaria in Scripturam Sacram), Livro II dos Reis (Samuel)", "passagem": "sobre 9,8 (Lyon, Pelagaud, t. II, comentário a 2 Sm 9 (OCR do archive.org, texto corrigido à mão; não conferido na imagem; página não conferida))", "texto": "«Olhaste para um cão morto como eu?» Como se dissesse: olhaste para um cão morto, tal como eu sou. Assim diz Vatablo. Ele se compara, de fato, a um cão morto, para se humilhar e mostrar a sua baixeza, pois, órfão de avô e de pai, ainda criança, coxo, miserável e necessitado, abandonado e desprezado por todos, era tratado como um cão morto.", "link": "https://archive.org/details/commentariainscr02lapi", "original": "Respexisti super canem mortuum similem mei?] q. d. Respexisti super canem mortuum, qualis ego sum. Ita Vatabl. se enim assimilat, vocatque canem mortuum, ut se humiliet suamque vilitatem indicet, utpote qui avo et patre mortuis orphanus, imo parvulus, claudus, miser et egens relictus, ac ab omnibus neglectus, spernebatur quasi canis mortuus."},
+      {"id": "lapide-ii-reg-9-7-cristo-escolhe-o-coxo-e-o-pobre", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentários à Sagrada Escritura (Commentaria in Scripturam Sacram), Livro II dos Reis (Samuel)", "passagem": "sobre 9,7-13 (alegórico) (Lyon, Pelagaud, t. II, comentário a 2 Sm 9 (OCR do archive.org, texto corrigido à mão; não conferido na imagem; página não conferida))", "texto": "Em sentido alegórico, Davi, que exalta Meribaal, humilhado e coxo, representa Cristo, que escolhe o que é fraco e desprezível no mundo para confundir o que é forte (1 Cor 1). Assim, como diz Angelômo, aquele que vê fraco, em palavras e ações, para os ofícios do mundo e os negócios mundanos, ele o escolhe para o serviço divino; pois quem o mundo despreza por soberba, a esse Deus toma para si por causa da devoção da sua humildade.", "link": "https://archive.org/details/commentariainscr02lapi", "original": "Alleg. David, extollens abjectum et claudum Miphiboseth, repraesentat Christum, qui infirma et contemptibilia mundi eligit, ut confundat fortia, 1. Corinth. 1. cum scilicet ipse, ut ait Angelom., eum, quem ad saeculi ministeria et mundana negotia exercenda sermone et actione debilem conspicit, ad divinum ministerium eligit; quia quem mundus per fastum elationis spernit, hunc Deus propter devotionem humilitatis acquirit."}
+     ]
+    }
+   ]
+  }
+ }
 }
