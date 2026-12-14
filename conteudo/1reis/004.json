@@ -1,0 +1,54 @@
+{
+ "livro": "1reis",
+ "cap": 4,
+ "estado": "em revisão",
+ "atualizado": "2026-12-14",
+ "trechos": [
+  {"id": "1", "titulo": "Os oficiais de Salomão", "de": 1},
+  {"id": "2", "titulo": "Os doze intendentes", "de": 7}
+ ],
+ "texto": [
+  {"s": "Os oficiais de Salomão"},
+  {"v": 1, "t": "O rei Salomão reinava sobre todo o Israel."},
+  {"v": 2, "t": "Estes eram os seus altos funcionários: Azarias, filho de Sadoc, era o sacerdote;"},
+  {"v": 3, "t": "Elioref e Aías, filhos de Sisa, eram secretários; Josafá, filho de Ailud, era o arauto;"},
+  {"v": 4, "t": "Banaías, filho de Joiada, comandava o exército; Sadoc e Abiatar eram sacerdotes;"},
+  {"v": 5, "t": "Azarias, filho de Natã, era o chefe dos intendentes; Zabud, filho de Natã, sacerdote, era o amigo do rei;"},
+  {"v": 6, "t": "Aisar era o mordomo do palácio; e Adoniram, filho de Abda, era o encarregado dos trabalhos forçados."},
+  {"s": "Os doze intendentes"},
+  {"v": 7, "t": "Salomão tinha doze intendentes sobre todo o Israel, que abasteciam o rei e a sua casa; cada um se encarregava do abastecimento durante um mês do ano."},
+  {"v": 8, "t": "Estes são os seus nomes: Ben-Hur, na montanha de Efraim;"},
+  {"v": 9, "t": "Ben-Decar, em Macés, em Salebim, em Bet-Sames, em Elon e em Bet-Hanã;"},
+  {"v": 10, "t": "Ben-Hesed, em Arubot: pertenciam-lhe Soco e toda a terra de Éfer;"},
+  {"v": 11, "t": "Ben-Abinadab, que tinha toda a região de Dor; era casado com Tafat, filha de Salomão;"},
+  {"v": 12, "t": "Baana, filho de Ailud, governava Tanac e Meguido e toda a região de Bet-San, que fica junto de Sartã, abaixo de Jezrael, desde Bet-San até Abel-Meula e até além de Jecmaam;"},
+  {"v": 13, "t": "Ben-Gaber, em Ramot de Galaad: tinha as aldeias de Jair, filho de Manassés, em Galaad, e governava também toda a região de Argob, em Basã: sessenta cidades grandes, com muralhas e ferrolhos de bronze;"},
+  {"v": 14, "t": "Ainadab, filho de Ado, em Maanaim;"},
+  {"v": 15, "t": "Aquimaás, em Neftali; também ele se casara com uma filha de Salomão, Basemat;"},
+  {"v": 16, "t": "Baana, filho de Cusai, em Aser e em Balot;"},
+  {"v": 17, "t": "Josafá, filho de Farué, em Issacar;"},
+  {"v": 18, "t": "Semei, filho de Ela, em Benjamim;"},
+  {"v": 19, "t": "Gaber, filho de Uri, na terra de Galaad, a terra de Seon, rei dos amorreus, e de Og, rei de Basã; e havia um único intendente na terra."},
+  {"v": 20, "t": "Judá e Israel eram inumeráveis como a areia do mar; comiam, bebiam e viviam contentes.", "np": 1}
+ ],
+ "notas": [
+  {"id": "n02", "v": 4, "texto": "Abiatar já tinha sido afastado (2,26-27): a lista vem talvez de outro momento do reinado.", "origem": "projeto antigo, revista"},
+  {"id": "n03", "v": 7, "texto": "Os distritos não coincidem com os territórios das tribos, e Judá, a tribo do rei, parece isento: o peso que caía sobre o Norte alimentará o ressentimento contra a casa de Davi.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {
+  "2": {
+   "temas": [
+    {
+     "id": "areia",
+     "titulo": "Judá e Israel, inumeráveis como a areia do mar: a promessa cumprida",
+     "versiculos": [20],
+     "itens": [
+      {"id": "tomas-romanos-4-juda-e-israel-como-a-areia-do-mar", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário à Carta aos Romanos (Super Epistolam ad Romanos lectura), cap. 4, lição 3, sobre Rm 4,18", "passagem": "Super Rom., cap. 4 l. 3, sobre 1 Rs 4,20 (Corpus Thomisticum (reportatio vulgata))", "texto": "«Conforme lhe foi dito (Gn 22,17): Assim será a tua descendência, como as estrelas do céu e como a areia do mar. Uma e outra imagem se empregam pela semelhança da multidão incontável. Pois, quanto às estrelas, diz-se em Dt 1,10: O Senhor vosso Deus vos multiplicou, e hoje sois como as estrelas do céu. Quanto à areia, diz-se em 3 Rs 4,20: Judá e Israel eram inumeráveis como a areia do mar. Pode-se, porém, notar certa diferença entre as duas: as estrelas são comparadas aos justos, que foram da descendência de Abraão (Dn 12,3: os que instruem muitos na justiça brilharão como estrelas por toda a eternidade); e a areia, aos pecadores, porque são oprimidos pelas ondas do mundo, como as de um mar (Jr 5,22: Pus a areia como limite do mar).»", "link": "https://www.corpusthomisticum.org/cro016.html", "original": "secundum quod dictum est ei, scilicet Gen. XXII, 17: sic erit semen tuum sicut stellae caeli et sicut arena maris. Utrumque autem horum inducitur propter similitudinem innumerabilis multitudinis. Nam, quantum ad stellas, dicitur Deut. I, 10: dominus Deus vester multiplicavit vos, et estis hodie sicut stellae caeli. Quantum ad arenam, dicitur III Reg. IV, 20: Iuda et Israel innumerabiles sicut arena maris sunt. Potest tamen aliqua differentia inter utrumque attendi, ut stellis comparentur iusti, qui fuerunt ex semine Abrahae, Dan. XII, 3: qui ad iustitiam erudiunt plurimos, quasi stellae in perpetuas aeternitates. Arenae autem comparantur peccatores, quia fluctibus mundi quasi cuiusdam maris opprimuntur, Ier. V, v. 22: posui arenam terminum maris."},
+      {"id": "lapide-3reg-4-20-a-felicidade-do-reino-de-salomao-e-de-cristo", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário aos Reis (Commentarius in libros Regum), III Reg. 4,20", "passagem": "comentário a III Reg. 4,20 (nosso 1 Rs 4,20) (Antuérpia, 1676 (OCR do archive.org, corrigido à mão; não conferido na imagem))", "texto": "«“Judá e Israel eram inumeráveis como a areia do mar”: no tempo de Salomão cresceram a tribo de Judá e as outras onze tribos de Israel até uma multidão quase inumerável; e havia então a máxima abundância de todas as coisas, de modo que todos se alegravam e exultavam nas suas riquezas e delícias. Em sentido alegórico, a felicidade do reino de Salomão representou a suprema felicidade do reino de Cristo: na Igreja, pela graça; no céu, pela glória.»", "link": "https://archive.org/details/bub_gb_0IkLIeJcWf4C", "original": "Iuda et Israel innumerabiles sicut arena maris] q.d. Tempore Salomonis crevit tribus Iuda et ceterae undecim tribus Israelis in innumerabilem quasi multitudinem: eratque tum summa rerum omnium abundantia, ita ut omnes in suis opibus et deliciis gauderent et exsultarent. Allegorice, regni Salomonis felicitas repraesentavit felicitatem summam regni Christi in Ecclesia per gratiam, in caelo per gloriam."},
+      {"id": "dionisio-3reg-4-20-juda-e-israel-comendo-e-bebendo", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário ao primeiro livro dos Reis, o «terceiro» (Enarratio in primum Malachim, id est Regum tertium librum), comentário a III Reg. 4,20", "passagem": "comentário a III Reg. 4,20, sobre 1 Rs 4,20 (Colônia, 1552 (digitalização do Google Books; OCR de tipo do séc. XVI, lido e corrigido à mão; não conferido na imagem))", "texto": "«“Judá” é o povo da tribo de Judá, que, pela razão muitas vezes indicada, é nomeado à parte; “e Israel” é o povo das outras tribos; eram “inumeráveis”, isto é, difíceis de contar, “como a areia do mar na multidão”, por hipérbole; “comendo, bebendo e alegrando-se”, isto é, abundando em prosperidade temporal, como na Lei foi prometido aos que prestam culto a Deus, e servindo ao Senhor com o seu rei.»", "link": "https://archive.org/details/bub_gb_BmY0Bu32zqUC", "original": "[Iuda] id est populus tribus Iudae, qui ob causam saepe praehabitam specialiter numeratur, [et Israel] id est populus tribuum ceterarum, erat [innumerabilis,] id est difficulter numerabilis, [sicut arena maris in multitudine,] per hyperbolen, [comedentes et bibentes atque laetantes,] id est temporali prosperitate abundantes, sicut in lege fuit promissum cultoribus Dei, ac etiam Domino servientes cum rege suo."}
+     ]
+    }
+   ]
+  }
+ }
+}
