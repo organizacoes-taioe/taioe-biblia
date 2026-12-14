@@ -24,7 +24,7 @@
   {"v": 13, "t": "O rei Salomão deu à rainha de Sabá tudo o que ela desejou e pediu, além do que ele mesmo lhe ofereceu com generosidade real. Depois ela voltou para a sua terra com os seus servos."},
   {"s": "As riquezas de Salomão"},
   {"v": 14, "t": "O peso do ouro que chegava a Salomão cada ano era de seiscentos e sessenta e seis talentos de ouro,", "np": 1},
-  {"v": 15, "t": "sem contar o que vinha dos tributos dos povos sujeitos, do comércio dos mercadores, de todos os reis da Arábia e dos governadores do país."},
+  {"v": 15, "t": "sem contar o que vinha dos mercadores ambulantes e do comércio dos negociantes, de todos os reis da Arábia e dos governadores do país."},
   {"v": 16, "t": "O rei Salomão fez duzentos escudos grandes de ouro puro, empregando seiscentos siclos de ouro em cada escudo;"},
   {"v": 17, "t": "e trezentos escudos pequenos de ouro fino, empregando três minas de ouro em cada escudo; e o rei os pôs na Casa da Floresta do Líbano."},
   {"v": 18, "t": "O rei fez também um grande trono de marfim e revestiu-o de ouro fino."},
@@ -38,17 +38,13 @@
   {"v": 26, "t": "Salomão reuniu carros e cavaleiros: tinha mil e quatrocentos carros e doze mil cavaleiros, que distribuiu pelas cidades dos carros e junto do rei, em Jerusalém.", "np": 1},
   {"v": 27, "t": "O rei fez que em Jerusalém a prata fosse tão comum como as pedras, e os cedros tão numerosos como os sicômoros que crescem na Sefelá."},
   {"v": 28, "t": "Os cavalos de Salomão vinham do Egito e de Cua; os mercadores do rei os compravam em Cua por um preço fixo."},
-  {"v": 29, "t": "Um carro trazido do Egito custava seiscentos siclos de prata, e um cavalo, cento e cinquenta; e da mesma forma, por meio deles, eram exportados para todos os reis dos heteus e da Síria."}
+  {"v": 29, "t": "Um carro trazido do Egito custava seiscentos siclos de prata, e um cavalo, cento e cinquenta; e da mesma forma, por meio deles, eram exportados para todos os reis dos hititas e da Síria."}
  ],
  "notas": [
-  {"id": "n01", "v": 1, "texto": "Sabá ficava no sul da Arábia, no atual Iêmen, e enriquecia com o comércio do incenso. Jesus lembrará a rainha do Sul, que veio dos confins da terra para ouvir a sabedoria de Salomão (Mateus 12,42).", "origem": "projeto antigo"},
-  {"id": "n02", "v": 9, "texto": "A estrangeira reconhece o Deus de Israel e o sentido da realeza: o rei existe para o direito e a justiça.", "origem": "projeto antigo"},
-  {"id": "n03", "v": 11, "texto": "Madeira de sândalo: identificação provável da madeira que o hebraico chama almuguim.", "origem": "projeto antigo"},
-  {"id": "n04", "v": 14, "texto": "Mais de vinte toneladas. As riquezas de Salomão tornaram-se lendárias; mas o Deuteronômio mandava o rei não acumular ouro nem prata (Deuteronômio 17,17).", "origem": "projeto antigo"},
-  {"id": "n05", "v": 17, "texto": "Os escudos de ouro, que serviam só para as cerimônias, serão levados pelo faraó Sesac no tempo de Roboão (14,26).", "origem": "projeto antigo"},
-  {"id": "n06", "v": 22, "texto": "Navios de Társis: navios de alto-mar, capazes de ir até Társis, no extremo ocidente.", "origem": "projeto antigo"},
-  {"id": "n07", "v": 28, "texto": "Cua é a Cilícia, no sudeste da atual Turquia, famosa pelos seus cavalos.", "origem": "projeto antigo"},
-  {"id": "n08", "v": 29, "texto": "Salomão enriquece também como intermediário no comércio de cavalos e carros. O Deuteronômio proibia ao rei multiplicar os cavalos e fazer o povo voltar ao Egito para isso (Deuteronômio 17,16): a glória de Salomão já traz as sementes da sua queda.", "origem": "projeto antigo"}
+  {"id": "n01", "v": 1, "texto": "Sabá ficava no sul da Arábia, no atual Iêmen, e enriquecia com o comércio do incenso.", "origem": "projeto antigo, revista (1 Rs 6–10)"},
+  {"id": "n04", "v": 14, "texto": "Mais de vinte toneladas.", "origem": "projeto antigo, revista (1 Rs 6–10)"},
+  {"id": "n06", "v": 22, "texto": "Navios de Társis: navios de alto-mar, capazes de ir até Társis, no extremo ocidente.", "origem": "projeto antigo, revista (1 Rs 6–10)"},
+  {"id": "n07", "v": 28, "texto": "Cua é a Cilícia, no sudeste da atual Turquia, famosa pelos seus cavalos.", "origem": "projeto antigo, revista (1 Rs 6–10)"}
  ],
  "comentarios": {}
 }
