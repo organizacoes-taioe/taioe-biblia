@@ -4,331 +4,80 @@
  "estado": "em preparo",
  "atualizado": "2026-12-14",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "A velhice de Davi",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "A conspiração de Adonias",
-   "de": 5
-  },
-  {
-   "id": "3",
-   "titulo": "Natã e Betsabeia",
-   "de": 11
-  },
-  {
-   "id": "4",
-   "titulo": "Salomão ungido rei",
-   "de": 28
-  },
-  {
-   "id": "5",
-   "titulo": "O medo de Adonias",
-   "de": 41
-  }
+  {"id": "1", "titulo": "A velhice de Davi", "de": 1},
+  {"id": "2", "titulo": "A conspiração de Adonias", "de": 5},
+  {"id": "3", "titulo": "Natã e Betsabé", "de": 11},
+  {"id": "4", "titulo": "Salomão ungido rei", "de": 28},
+  {"id": "5", "titulo": "O medo de Adonias", "de": 41}
  ],
  "texto": [
-  {
-   "s": "A velhice de Davi"
-  },
-  {
-   "v": 1,
-   "t": "O rei Davi estava velho, de idade muito avançada; cobriam-no de roupas, mas ele não se aquecia."
-  },
-  {
-   "v": 2,
-   "t": "Os seus servos lhe disseram: Procure-se para o rei, nosso senhor, uma jovem virgem, que o assista e cuide dele; que durma nos teus braços, e o rei, nosso senhor, se aquecerá."
-  },
-  {
-   "v": 3,
-   "t": "Procuraram uma jovem bonita por todo o território de Israel; encontraram Abisag, a sunamita, e levaram-na ao rei."
-  },
-  {
-   "v": 4,
-   "t": "A jovem era muito bonita; cuidava do rei e o servia, mas o rei não a conheceu."
-  },
-  {
-   "s": "A conspiração de Adonias"
-  },
-  {
-   "v": 5,
-   "t": "Adonias, filho de Hagit, encheu-se de pretensões, dizendo: Eu serei rei! Arranjou para si carros e cavaleiros, e cinquenta homens que corriam à sua frente.",
-   "np": 1
-  },
-  {
-   "v": 6,
-   "t": "Seu pai nunca o tinha contrariado, dizendo: Por que fazes isso? Ele também era muito bonito, e tinha nascido depois de Absalão."
-  },
-  {
-   "v": 7,
-   "t": "Entendeu-se com Joab, filho de Sárvia, e com o sacerdote Abiatar, que tomaram o partido de Adonias."
-  },
-  {
-   "v": 8,
-   "t": "Mas o sacerdote Sadoc, Banaías, filho de Joiada, o profeta Natã, Semei, Rei e os valentes de Davi não estavam com Adonias."
-  },
-  {
-   "v": 9,
-   "t": "Adonias sacrificou ovelhas, bois e bezerros cevados junto à pedra de Zoelet, que fica perto da fonte de Rogel, e convidou todos os seus irmãos, filhos do rei, e todos os homens de Judá que estavam a serviço do rei;"
-  },
-  {
-   "v": 10,
-   "t": "mas não convidou o profeta Natã, nem Banaías, nem os valentes, nem Salomão, seu irmão."
-  },
-  {
-   "s": "Natã e Betsabeia"
-  },
-  {
-   "v": 11,
-   "t": "Então Natã disse a Betsabeia, mãe de Salomão: Não ouviste que Adonias, filho de Hagit, se fez rei, sem que Davi, nosso senhor, o saiba?",
-   "np": 1
-  },
-  {
-   "v": 12,
-   "t": "Agora, pois, vem, deixa-me dar-te um conselho, para salvares a tua vida e a de teu filho Salomão."
-  },
-  {
-   "v": 13,
-   "t": "Vai, entra na presença do rei Davi e dize-lhe: Ó rei, meu senhor, não juraste à tua serva: Teu filho Salomão reinará depois de mim e se sentará no meu trono? Por que, então, reina Adonias?"
-  },
-  {
-   "v": 14,
-   "t": "E, enquanto ainda estiveres falando com o rei, eu entrarei depois de ti e confirmarei as tuas palavras."
-  },
-  {
-   "v": 15,
-   "t": "Betsabeia entrou no quarto do rei. O rei estava muito velho, e Abisag, a sunamita, o servia.",
-   "np": 1
-  },
-  {
-   "v": 16,
-   "t": "Betsabeia inclinou-se e prostrou-se diante do rei, e o rei lhe perguntou: Que desejas?"
-  },
-  {
-   "v": 17,
-   "t": "Ela respondeu: Meu senhor, tu juraste à tua serva pelo Senhor teu Deus: Teu filho Salomão reinará depois de mim e se sentará no meu trono."
-  },
-  {
-   "v": 18,
-   "t": "E agora Adonias se fez rei, sem que tu, ó rei, meu senhor, o saibas."
-  },
-  {
-   "v": 19,
-   "t": "Sacrificou bois, bezerros cevados e grande quantidade de ovelhas, e convidou todos os filhos do rei, o sacerdote Abiatar e Joab, chefe do exército; mas não convidou Salomão, teu servo."
-  },
-  {
-   "v": 20,
-   "t": "E agora, ó rei, meu senhor, os olhos de todo o Israel estão voltados para ti, para que lhes anuncies quem se sentará no trono do rei, meu senhor, depois dele."
-  },
-  {
-   "v": 21,
-   "t": "Senão, quando o rei, meu senhor, repousar com seus pais, eu e meu filho Salomão seremos tratados como culpados."
-  },
-  {
-   "v": 22,
-   "t": "Ela ainda falava com o rei quando chegou o profeta Natã.",
-   "np": 1
-  },
-  {
-   "v": 23,
-   "t": "Anunciaram ao rei: Está aqui o profeta Natã. Ele entrou na presença do rei e prostrou-se diante dele com o rosto em terra,"
-  },
-  {
-   "v": 24,
-   "t": "e disse: Ó rei, meu senhor, disseste então: Adonias reinará depois de mim e se sentará no meu trono?"
-  },
-  {
-   "v": 25,
-   "t": "Porque ele desceu hoje e sacrificou bois, bezerros cevados e grande quantidade de carneiros, e convidou todos os filhos do rei, os chefes do exército e o sacerdote Abiatar; e eles estão comendo e bebendo na sua presença e dizendo: Viva o rei Adonias!"
-  },
-  {
-   "v": 26,
-   "t": "Mas a mim, teu servo, ao sacerdote Sadoc, a Banaías, filho de Joiada, e a Salomão, teu servo, não convidou."
-  },
-  {
-   "v": 27,
-   "t": "Foi o rei, meu senhor, que ordenou isso, sem dizer aos teus servos quem se sentaria no trono do rei, meu senhor, depois dele?"
-  },
-  {
-   "s": "Salomão ungido rei"
-  },
-  {
-   "v": 28,
-   "t": "O rei Davi respondeu: Chamai-me Betsabeia. Ela entrou na presença do rei e ficou de pé diante dele.",
-   "np": 1
-  },
-  {
-   "v": 29,
-   "t": "E o rei jurou: Pela vida do Senhor, que me livrou de toda angústia,"
-  },
-  {
-   "v": 30,
-   "t": "assim como te jurei pelo Senhor, Deus de Israel, dizendo: Teu filho Salomão reinará depois de mim e se sentará no meu trono em meu lugar, assim farei hoje mesmo."
-  },
-  {
-   "v": 31,
-   "t": "Betsabeia inclinou-se com o rosto em terra, prostrou-se diante do rei e disse: Viva para sempre o rei Davi, meu senhor!"
-  },
-  {
-   "v": 32,
-   "t": "Depois o rei Davi disse: Chamai-me o sacerdote Sadoc, o profeta Natã e Banaías, filho de Joiada. Eles entraram na presença do rei,",
-   "np": 1
-  },
-  {
-   "v": 33,
-   "t": "e o rei lhes disse: Tomai convosco os servos do vosso senhor, fazei montar meu filho Salomão na minha mula e levai-o a Gion."
-  },
-  {
-   "v": 34,
-   "t": "Ali o sacerdote Sadoc e o profeta Natã o ungirão rei sobre Israel; tocareis a trombeta e direis: Viva o rei Salomão!"
-  },
-  {
-   "v": 35,
-   "t": "Depois subireis atrás dele, e ele virá sentar-se no meu trono e reinará em meu lugar; porque é a ele que designo como chefe de Israel e de Judá."
-  },
-  {
-   "v": 36,
-   "t": "Banaías, filho de Joiada, respondeu ao rei: Amém! Assim o diga o Senhor, Deus do rei, meu senhor."
-  },
-  {
-   "v": 37,
-   "t": "Assim como o Senhor esteve com o rei, meu senhor, assim esteja com Salomão, e torne o seu trono ainda maior que o trono do rei Davi, meu senhor!"
-  },
-  {
-   "v": 38,
-   "t": "O sacerdote Sadoc, o profeta Natã, Banaías, filho de Joiada, os cereteus e os feleteus desceram, fizeram Salomão montar na mula do rei Davi e o levaram a Gion.",
-   "np": 1
-  },
-  {
-   "v": 39,
-   "t": "O sacerdote Sadoc tomou da tenda o chifre de óleo e ungiu Salomão; tocaram a trombeta, e todo o povo disse: Viva o rei Salomão!"
-  },
-  {
-   "v": 40,
-   "t": "Todo o povo subiu atrás dele, tocando flautas e com grande alegria, e a terra estremecia com os seus gritos."
-  },
-  {
-   "s": "O medo de Adonias"
-  },
-  {
-   "v": 41,
-   "t": "Adonias e todos os seus convidados ouviram o barulho, quando já tinham acabado de comer. Joab, ouvindo o som da trombeta, perguntou: Que significa este barulho da cidade em alvoroço?",
-   "np": 1
-  },
-  {
-   "v": 42,
-   "t": "Ainda estava falando quando chegou Jônatas, filho do sacerdote Abiatar. Adonias lhe disse: Entra, porque és um homem de bem e trazes boas notícias."
-  },
-  {
-   "v": 43,
-   "t": "Jônatas respondeu a Adonias: Pelo contrário! O rei Davi, nosso senhor, fez rei Salomão;"
-  },
-  {
-   "v": 44,
-   "t": "enviou com ele o sacerdote Sadoc, o profeta Natã, Banaías, filho de Joiada, os cereteus e os feleteus, e eles o fizeram montar na mula do rei."
-  },
-  {
-   "v": 45,
-   "t": "O sacerdote Sadoc e o profeta Natã ungiram-no rei em Gion, e de lá subiram com alegria, e a cidade está em alvoroço: é esse o barulho que ouvistes."
-  },
-  {
-   "v": 46,
-   "t": "E Salomão já se sentou no trono real;"
-  },
-  {
-   "v": 47,
-   "t": "e os servos do rei vieram felicitar o rei Davi, nosso senhor, dizendo: Que Deus torne o nome de Salomão ainda mais célebre que o teu, e o seu trono ainda maior que o teu! E o rei prostrou-se no seu leito."
-  },
-  {
-   "v": 48,
-   "t": "E disse ainda: Bendito seja o Senhor, Deus de Israel, que hoje concedeu que alguém se sentasse no meu trono, e os meus olhos o veem!"
-  },
-  {
-   "v": 49,
-   "t": "Todos os convidados de Adonias, apavorados, levantaram-se e foram-se, cada um para o seu lado.",
-   "np": 1
-  },
-  {
-   "v": 50,
-   "t": "Adonias, com medo de Salomão, levantou-se e foi agarrar-se às pontas do altar."
-  },
-  {
-   "v": 51,
-   "t": "Foram dizer a Salomão: Adonias tem medo do rei Salomão e está agarrado às pontas do altar, dizendo: Que o rei Salomão me jure hoje que não matará o seu servo à espada."
-  },
-  {
-   "v": 52,
-   "t": "Salomão disse: Se ele se portar como homem de bem, não cairá por terra um só cabelo da sua cabeça; mas, se for achado nele algum mal, morrerá."
-  },
-  {
-   "v": 53,
-   "t": "O rei Salomão mandou tirá-lo do altar, e ele veio prostrar-se diante do rei Salomão; e Salomão lhe disse: Vai para tua casa."
-  }
+  {"s": "A velhice de Davi"},
+  {"v": 1, "t": "O rei Davi estava velho, de idade muito avançada; cobriam-no de roupas, mas ele não se aquecia."},
+  {"v": 2, "t": "Os seus servos lhe disseram: Procure-se para o rei, nosso senhor, uma jovem virgem, que o assista e cuide dele; que durma nos teus braços, e o rei, nosso senhor, se aquecerá."},
+  {"v": 3, "t": "Procuraram uma jovem bonita por todo o território de Israel; encontraram Abisag, a sunamita, e levaram-na ao rei."},
+  {"v": 4, "t": "A jovem era muito bonita; cuidava do rei e o servia, mas o rei não a conheceu."},
+  {"s": "A conspiração de Adonias"},
+  {"v": 5, "t": "Adonias, filho de Hagit, encheu-se de pretensões, dizendo: Eu serei rei! Arranjou para si carros e cavaleiros, e cinquenta homens que corriam à sua frente."},
+  {"v": 6, "t": "Seu pai nunca o tinha contrariado, dizendo: Por que fazes isso? Ele também era muito bonito, e tinha nascido depois de Absalão."},
+  {"v": 7, "t": "Entendeu-se com Joab, filho de Sárvia, e com o sacerdote Abiatar, que tomaram o partido de Adonias."},
+  {"v": 8, "t": "Mas o sacerdote Sadoc, Banaías, filho de Joiada, o profeta Natã, Semei, Rei e os valentes de Davi não estavam com Adonias."},
+  {"v": 9, "t": "Adonias sacrificou ovelhas, bois e bezerros cevados junto à pedra de Zoelet, que fica perto da fonte de Rogel, e convidou todos os seus irmãos, filhos do rei, e todos os homens de Judá que estavam a serviço do rei;"},
+  {"v": 10, "t": "mas não convidou o profeta Natã, nem Banaías, nem os valentes, nem Salomão, seu irmão."},
+  {"s": "Natã e Betsabé"},
+  {"v": 11, "t": "Então Natã disse a Betsabé, mãe de Salomão: Não ouviste que Adonias, filho de Hagit, se fez rei, sem que Davi, nosso senhor, o saiba?"},
+  {"v": 12, "t": "Agora, pois, vem, deixa-me dar-te um conselho, para salvares a tua vida e a de teu filho Salomão."},
+  {"v": 13, "t": "Vai, entra na presença do rei Davi e dize-lhe: Ó rei, meu senhor, não juraste à tua serva: Teu filho Salomão reinará depois de mim e se sentará no meu trono? Por que, então, reina Adonias?"},
+  {"v": 14, "t": "E, enquanto ainda estiveres falando com o rei, eu entrarei depois de ti e confirmarei as tuas palavras."},
+  {"v": 15, "t": "Betsabé entrou no quarto do rei. O rei estava muito velho, e Abisag, a sunamita, o servia.", "np": 1},
+  {"v": 16, "t": "Betsabé inclinou-se e prostrou-se diante do rei, e o rei lhe perguntou: Que desejas?"},
+  {"v": 17, "t": "Ela respondeu: Meu senhor, tu juraste à tua serva pelo Senhor teu Deus: Teu filho Salomão reinará depois de mim e se sentará no meu trono."},
+  {"v": 18, "t": "E agora Adonias se fez rei, sem que tu, ó rei, meu senhor, o saibas."},
+  {"v": 19, "t": "Sacrificou bois, bezerros cevados e grande quantidade de ovelhas, e convidou todos os filhos do rei, o sacerdote Abiatar e Joab, chefe do exército; mas não convidou Salomão, teu servo."},
+  {"v": 20, "t": "E agora, ó rei, meu senhor, os olhos de todo o Israel estão voltados para ti, para que lhes anuncies quem se sentará no trono do rei, meu senhor, depois dele."},
+  {"v": 21, "t": "Senão, quando o rei, meu senhor, repousar com seus pais, eu e meu filho Salomão seremos tratados como culpados."},
+  {"v": 22, "t": "Ela ainda falava com o rei quando chegou o profeta Natã.", "np": 1},
+  {"v": 23, "t": "Anunciaram ao rei: Está aqui o profeta Natã. Ele entrou na presença do rei e prostrou-se diante dele com o rosto em terra,"},
+  {"v": 24, "t": "e disse: Ó rei, meu senhor, disseste então: Adonias reinará depois de mim e se sentará no meu trono?"},
+  {"v": 25, "t": "Porque ele desceu hoje e sacrificou bois, bezerros cevados e grande quantidade de ovelhas, e convidou todos os filhos do rei, os chefes do exército e o sacerdote Abiatar; e eles estão comendo e bebendo na sua presença e dizendo: Viva o rei Adonias!"},
+  {"v": 26, "t": "Mas a mim, teu servo, ao sacerdote Sadoc, a Banaías, filho de Joiada, e a Salomão, teu servo, não convidou."},
+  {"v": 27, "t": "Foi o rei, meu senhor, que ordenou isso, sem dizer aos teus servos quem se sentaria no trono do rei, meu senhor, depois dele?"},
+  {"s": "Salomão ungido rei"},
+  {"v": 28, "t": "O rei Davi respondeu: Chamai-me Betsabé. Ela entrou na presença do rei e ficou de pé diante dele."},
+  {"v": 29, "t": "E o rei jurou: Pela vida do Senhor, que me livrou de toda angústia,"},
+  {"v": 30, "t": "assim como te jurei pelo Senhor, Deus de Israel, dizendo: Teu filho Salomão reinará depois de mim e se sentará no meu trono em meu lugar, assim farei hoje mesmo."},
+  {"v": 31, "t": "Betsabé inclinou-se com o rosto em terra, prostrou-se diante do rei e disse: Viva para sempre o rei Davi, meu senhor!"},
+  {"v": 32, "t": "Depois o rei Davi disse: Chamai-me o sacerdote Sadoc, o profeta Natã e Banaías, filho de Joiada. Eles entraram na presença do rei,", "np": 1},
+  {"v": 33, "t": "e o rei lhes disse: Tomai convosco os servos do vosso senhor, fazei montar meu filho Salomão na minha mula e levai-o a Gion."},
+  {"v": 34, "t": "Ali o sacerdote Sadoc e o profeta Natã o ungirão rei sobre Israel; tocareis a trombeta e direis: Viva o rei Salomão!"},
+  {"v": 35, "t": "Depois subireis atrás dele, e ele virá sentar-se no meu trono e reinará em meu lugar; porque é a ele que designo como chefe de Israel e de Judá."},
+  {"v": 36, "t": "Banaías, filho de Joiada, respondeu ao rei: Amém! Assim o diga o Senhor, Deus do rei, meu senhor."},
+  {"v": 37, "t": "Assim como o Senhor esteve com o rei, meu senhor, assim esteja com Salomão, e torne o seu trono ainda maior que o trono do rei Davi, meu senhor!"},
+  {"v": 38, "t": "O sacerdote Sadoc, o profeta Natã, Banaías, filho de Joiada, os cereteus e os feleteus desceram, fizeram Salomão montar na mula do rei Davi e o levaram a Gion.", "np": 1},
+  {"v": 39, "t": "O sacerdote Sadoc tomou da tenda o chifre de óleo e ungiu Salomão; tocaram a trombeta, e todo o povo disse: Viva o rei Salomão!"},
+  {"v": 40, "t": "Todo o povo subiu atrás dele, tocando flautas e com grande alegria, e a terra estremecia com os seus gritos."},
+  {"s": "O medo de Adonias"},
+  {"v": 41, "t": "Adonias e todos os seus convidados ouviram o barulho, quando já tinham acabado de comer. Joab, ouvindo o som da trombeta, perguntou: Que significa este barulho da cidade em alvoroço?"},
+  {"v": 42, "t": "Ainda estava falando quando chegou Jônatas, filho do sacerdote Abiatar. Adonias lhe disse: Entra, porque és um homem de bem e trazes boas notícias."},
+  {"v": 43, "t": "Jônatas respondeu a Adonias: Pelo contrário! O rei Davi, nosso senhor, fez rei Salomão;"},
+  {"v": 44, "t": "enviou com ele o sacerdote Sadoc, o profeta Natã, Banaías, filho de Joiada, os cereteus e os feleteus, e eles o fizeram montar na mula do rei."},
+  {"v": 45, "t": "O sacerdote Sadoc e o profeta Natã ungiram-no rei em Gion, e de lá subiram com alegria, e a cidade está em alvoroço: é esse o barulho que ouvistes."},
+  {"v": 46, "t": "E Salomão já se sentou no trono real;"},
+  {"v": 47, "t": "e os servos do rei vieram felicitar o rei Davi, nosso senhor, dizendo: Que Deus torne o nome de Salomão ainda mais célebre que o teu, e o seu trono ainda maior que o teu! E o rei prostrou-se no seu leito."},
+  {"v": 48, "t": "E disse ainda: Bendito seja o Senhor, Deus de Israel, que hoje concedeu que alguém se sentasse no meu trono, e os meus olhos o veem!"},
+  {"v": 49, "t": "Todos os convidados de Adonias, apavorados, levantaram-se e foram-se, cada um para o seu lado.", "np": 1},
+  {"v": 50, "t": "Adonias, com medo de Salomão, levantou-se e foi agarrar-se às pontas do altar."},
+  {"v": 51, "t": "Foram dizer a Salomão: Adonias tem medo do rei Salomão e está agarrado às pontas do altar, dizendo: Que o rei Salomão me jure hoje que não matará o seu servo à espada."},
+  {"v": 52, "t": "Salomão disse: Se ele se portar como homem de bem, não cairá por terra um só cabelo da sua cabeça; mas, se for achado nele algum mal, morrerá."},
+  {"v": 53, "t": "O rei Salomão mandou tirá-lo do altar, e ele veio prostrar-se diante do rei Salomão; e Salomão lhe disse: Vai para tua casa."}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "Os livros dos Reis continuam a história de Samuel, da morte de Davi até o exílio da Babilônia. Na Bíblia hebraica formavam um só livro; a antiga Vulgata chamava-os Terceiro e Quarto dos Reis. Julgam cada rei pela sua fidelidade ao Senhor, segundo a lei do Deuteronômio, e ao único templo de Jerusalém.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 4,
-   "texto": "O detalhe é importante para o capítulo seguinte: Abisag passa por concubina do rei, e pedi-la como esposa será reivindicar o trono (2,22).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 5,
-   "texto": "Adonias era o mais velho dos filhos vivos de Davi, depois da morte de Amnon e de Absalão; o direito de primogenitura parecia estar do seu lado. Imita Absalão (2 Samuel 15,1).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n04",
-   "v": 6,
-   "texto": "Davi, pai fraco com os filhos, como com Amnon e Absalão.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n05",
-   "v": 8,
-   "texto": "Dois partidos na corte: de um lado, os velhos companheiros de Hebron, Joab e Abiatar; do outro, os homens de Jerusalém, Sadoc, Natã e a guarda de Banaías.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n06",
-   "v": 12,
-   "texto": "O novo rei costumava eliminar os rivais: se Adonias reinasse, Salomão e sua mãe corriam perigo de morte.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n07",
-   "v": 13,
-   "texto": "Esse juramento não aparece em outro lugar. Natã e Betsabeia talvez se aproveitem da memória fraca do velho rei; mas a escolha de Salomão está de acordo com o amor de Deus por ele (2 Samuel 12,24-25).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n08",
-   "v": 33,
-   "texto": "A mula do rei: montá-la era já tomar posse do trono. Gion é a fonte que abastecia Jerusalém, no vale do Cedron, não longe da fonte de Rogel, onde Adonias fazia festa.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n09",
-   "v": 39,
-   "texto": "A tenda onde estava a arca, em Jerusalém (2 Samuel 6,17). A unção de Salomão é, desde então, cantada na liturgia da sagração dos reis cristãos.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n10",
-   "v": 50,
-   "texto": "As pontas do altar, em forma de chifres, davam direito de asilo a quem tivesse matado sem intenção (Êxodo 21,13-14).",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 1, "texto": "Os livros dos Reis continuam a história de Samuel, da morte de Davi até o exílio da Babilônia; na Bíblia hebraica eram um só livro. Julgam cada rei pela sua fidelidade ao Senhor.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 4, "texto": "Abisag passava por mulher do rei: pedi-la como esposa, depois da morte de Davi, será reivindicar o trono (2,22).", "origem": "projeto antigo, revista"},
+  {"id": "n03", "v": 5, "texto": "Mortos Amnon e Absalão, Adonias era o mais velho dos filhos de Davi: a sucessão parecia caber a ele.", "origem": "projeto antigo, revista"},
+  {"id": "n06", "v": 12, "texto": "O novo rei costumava eliminar os rivais: se Adonias reinasse, Salomão e a mãe corriam perigo de morte.", "origem": "projeto antigo, revista"},
+  {"id": "n08", "v": 33, "texto": "Montar a mula do rei era tomar posse do trono. Gion é a fonte que abastecia Jerusalém, no vale do Cedron, não longe da fonte de Rogel, onde Adonias fazia festa.", "origem": "projeto antigo, revista"},
+  {"id": "n09", "v": 39, "texto": "A tenda onde estava a arca, em Jerusalém (2 Samuel 6,17). A antífona «Ungiram Salomão o sacerdote Sadoc e o profeta Natã» foi cantada por séculos na sagração dos reis cristãos.", "origem": "projeto antigo, revista"},
+  {"id": "n10", "v": 50, "texto": "As pontas do altar, em forma de chifres, davam asilo a quem tivesse matado sem querer (Êxodo 21,13-14).", "origem": "projeto antigo, revista"}
  ],
  "comentarios": {}
 }

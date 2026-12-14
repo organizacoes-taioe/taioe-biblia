@@ -4,138 +4,36 @@
  "estado": "em preparo",
  "atualizado": "2026-12-14",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "Os oficiais de Salomão",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "Os doze intendentes",
-   "de": 7
-  }
+  {"id": "1", "titulo": "Os oficiais de Salomão", "de": 1},
+  {"id": "2", "titulo": "Os doze intendentes", "de": 7}
  ],
  "texto": [
-  {
-   "s": "Os oficiais de Salomão"
-  },
-  {
-   "v": 1,
-   "t": "O rei Salomão reinava sobre todo o Israel."
-  },
-  {
-   "v": 2,
-   "t": "Estes eram os seus altos funcionários: Azarias, filho de Sadoc, era o sacerdote;"
-  },
-  {
-   "v": 3,
-   "t": "Elioref e Aías, filhos de Sisa, eram secretários; Josafá, filho de Ailud, era o arauto;"
-  },
-  {
-   "v": 4,
-   "t": "Banaías, filho de Joiada, comandava o exército; Sadoc e Abiatar eram sacerdotes;"
-  },
-  {
-   "v": 5,
-   "t": "Azarias, filho de Natã, era o chefe dos intendentes; Zabud, filho de Natã, sacerdote, era o amigo do rei;"
-  },
-  {
-   "v": 6,
-   "t": "Aisar era o mordomo do palácio; e Adoniram, filho de Abda, era o encarregado dos trabalhos forçados."
-  },
-  {
-   "s": "Os doze intendentes"
-  },
-  {
-   "v": 7,
-   "t": "Salomão tinha doze intendentes sobre todo o Israel, que abasteciam o rei e a sua casa; cada um se encarregava do abastecimento durante um mês do ano.",
-   "np": 1
-  },
-  {
-   "v": 8,
-   "t": "Estes são os seus nomes: Ben-Hur, na montanha de Efraim;"
-  },
-  {
-   "v": 9,
-   "t": "Ben-Decar, em Macés, em Salebim, em Bet-Sames, em Elon e em Bet-Hanã;"
-  },
-  {
-   "v": 10,
-   "t": "Ben-Hesed, em Arubot: pertenciam-lhe Soco e toda a terra de Éfer;"
-  },
-  {
-   "v": 11,
-   "t": "Ben-Abinadab, que tinha toda a região de Dor; era casado com Tafat, filha de Salomão;"
-  },
-  {
-   "v": 12,
-   "t": "Baana, filho de Ailud, governava Tanac e Meguido e toda a região de Bet-San, que fica junto de Sartã, abaixo de Jezrael, desde Bet-San até Abel-Meula e até além de Jecmaam;"
-  },
-  {
-   "v": 13,
-   "t": "Ben-Gaber, em Ramot de Galaad: tinha as aldeias de Jair, filho de Manassés, em Galaad, e governava também toda a região de Argob, em Basã: sessenta cidades grandes, com muralhas e ferrolhos de bronze;"
-  },
-  {
-   "v": 14,
-   "t": "Ainadab, filho de Ado, em Maanaim;"
-  },
-  {
-   "v": 15,
-   "t": "Aquimaás, em Neftali; também ele se casara com uma filha de Salomão, Basemat;"
-  },
-  {
-   "v": 16,
-   "t": "Baana, filho de Cusai, em Aser e em Balot;"
-  },
-  {
-   "v": 17,
-   "t": "Josafá, filho de Farué, em Issacar;"
-  },
-  {
-   "v": 18,
-   "t": "Semei, filho de Ela, em Benjamim;"
-  },
-  {
-   "v": 19,
-   "t": "Gaber, filho de Uri, na terra de Galaad, a terra de Seon, rei dos amorreus, e de Og, rei de Basã; e havia um único intendente na terra."
-  },
-  {
-   "v": 20,
-   "t": "Judá e Israel eram inumeráveis como a areia do mar; comiam, bebiam e viviam contentes.",
-   "np": 1
-  }
+  {"s": "Os oficiais de Salomão"},
+  {"v": 1, "t": "O rei Salomão reinava sobre todo o Israel."},
+  {"v": 2, "t": "Estes eram os seus altos funcionários: Azarias, filho de Sadoc, era o sacerdote;"},
+  {"v": 3, "t": "Elioref e Aías, filhos de Sisa, eram secretários; Josafá, filho de Ailud, era o arauto;"},
+  {"v": 4, "t": "Banaías, filho de Joiada, comandava o exército; Sadoc e Abiatar eram sacerdotes;"},
+  {"v": 5, "t": "Azarias, filho de Natã, era o chefe dos intendentes; Zabud, filho de Natã, sacerdote, era o amigo do rei;"},
+  {"v": 6, "t": "Aisar era o mordomo do palácio; e Adoniram, filho de Abda, era o encarregado dos trabalhos forçados."},
+  {"s": "Os doze intendentes"},
+  {"v": 7, "t": "Salomão tinha doze intendentes sobre todo o Israel, que abasteciam o rei e a sua casa; cada um se encarregava do abastecimento durante um mês do ano."},
+  {"v": 8, "t": "Estes são os seus nomes: Ben-Hur, na montanha de Efraim;"},
+  {"v": 9, "t": "Ben-Decar, em Macés, em Salebim, em Bet-Sames, em Elon e em Bet-Hanã;"},
+  {"v": 10, "t": "Ben-Hesed, em Arubot: pertenciam-lhe Soco e toda a terra de Éfer;"},
+  {"v": 11, "t": "Ben-Abinadab, que tinha toda a região de Dor; era casado com Tafat, filha de Salomão;"},
+  {"v": 12, "t": "Baana, filho de Ailud, governava Tanac e Meguido e toda a região de Bet-San, que fica junto de Sartã, abaixo de Jezrael, desde Bet-San até Abel-Meula e até além de Jecmaam;"},
+  {"v": 13, "t": "Ben-Gaber, em Ramot de Galaad: tinha as aldeias de Jair, filho de Manassés, em Galaad, e governava também toda a região de Argob, em Basã: sessenta cidades grandes, com muralhas e ferrolhos de bronze;"},
+  {"v": 14, "t": "Ainadab, filho de Ado, em Maanaim;"},
+  {"v": 15, "t": "Aquimaás, em Neftali; também ele se casara com uma filha de Salomão, Basemat;"},
+  {"v": 16, "t": "Baana, filho de Cusai, em Aser e em Balot;"},
+  {"v": 17, "t": "Josafá, filho de Farué, em Issacar;"},
+  {"v": 18, "t": "Semei, filho de Ela, em Benjamim;"},
+  {"v": 19, "t": "Gaber, filho de Uri, na terra de Galaad, a terra de Seon, rei dos amorreus, e de Og, rei de Basã; e havia um único intendente na terra."},
+  {"v": 20, "t": "Judá e Israel eram inumeráveis como a areia do mar; comiam, bebiam e viviam contentes.", "np": 1}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "A lista dos oficiais mostra a organização de um verdadeiro Estado, à maneira do Egito: o reino de Davi tornou-se uma monarquia administrativa.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 4,
-   "texto": "A menção de Abiatar, exilado em 2,26-27, vem talvez de uma lista mais antiga.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 7,
-   "texto": "Os distritos não coincidem com os territórios das tribos: Salomão reorganiza o país segundo as necessidades do Estado. Judá, a tribo do rei, parece isento, o que alimentará o ressentimento do Norte.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n04",
-   "v": 19,
-   "texto": "Um único intendente na terra: talvez a terra de Judá, que teria um regime à parte.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n05",
-   "v": 20,
-   "texto": "Cumpre-se a promessa feita a Abraão: uma descendência numerosa como a areia do mar (Gênesis 22,17).",
-   "origem": "projeto antigo"
-  }
+  {"id": "n02", "v": 4, "texto": "Abiatar já tinha sido afastado (2,26-27): a lista vem talvez de outro momento do reinado.", "origem": "projeto antigo, revista"},
+  {"id": "n03", "v": 7, "texto": "Os distritos não coincidem com os territórios das tribos, e Judá, a tribo do rei, parece isento: o peso que caía sobre o Norte alimentará o ressentimento contra a casa de Davi.", "origem": "projeto antigo, revista"}
  ],
  "comentarios": {}
 }
