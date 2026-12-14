@@ -4,168 +4,57 @@
  "estado": "em preparo",
  "atualizado": "2026-12-14",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "Elias anuncia a seca",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "A viúva de Sarepta",
-   "de": 7
-  },
-  {
-   "id": "3",
-   "titulo": "Elias ressuscita o filho da viúva",
-   "de": 17
-  }
+  {"id": "1", "titulo": "Elias anuncia a seca", "de": 1},
+  {"id": "2", "titulo": "A viúva de Sarepta", "de": 7},
+  {"id": "3", "titulo": "Elias ressuscita o filho da viúva", "de": 17}
  ],
  "texto": [
-  {
-   "s": "Elias anuncia a seca"
-  },
-  {
-   "v": 1,
-   "t": "Elias, o tesbita, de Tesbi, em Galaad, disse a Acab: Pela vida do Senhor, Deus de Israel, a quem sirvo: nestes anos não haverá orvalho nem chuva, senão pela minha palavra."
-  },
-  {
-   "v": 2,
-   "t": "A palavra do Senhor foi dirigida a Elias nestes termos:"
-  },
-  {
-   "v": 3,
-   "t": "Sai daqui, vai para o oriente e esconde-te junto à torrente de Carit, a leste do Jordão."
-  },
-  {
-   "v": 4,
-   "t": "Beberás da torrente, e ordenei aos corvos que ali te deem de comer."
-  },
-  {
-   "v": 5,
-   "t": "Ele partiu e fez segundo a palavra do Senhor: foi e ficou junto à torrente de Carit, a leste do Jordão."
-  },
-  {
-   "v": 6,
-   "t": "Os corvos traziam-lhe pão e carne de manhã, e pão e carne à tarde; e ele bebia da torrente."
-  },
-  {
-   "s": "A viúva de Sarepta"
-  },
-  {
-   "v": 7,
-   "t": "Mas, depois de algum tempo, a torrente secou, porque não chovia na terra.",
-   "np": 1
-  },
-  {
-   "v": 8,
-   "t": "Então a palavra do Senhor lhe foi dirigida nestes termos:"
-  },
-  {
-   "v": 9,
-   "t": "Levanta-te, vai a Sarepta, que pertence a Sidônia, e fica lá: ordenei a uma viúva de lá que te sustente."
-  },
-  {
-   "v": 10,
-   "t": "Ele se levantou e foi a Sarepta. Chegando à porta da cidade, viu uma viúva que apanhava lenha. Chamou-a e disse: Traze-me, por favor, um pouco de água numa vasilha, para eu beber."
-  },
-  {
-   "v": 11,
-   "t": "Enquanto ela ia buscá-la, ele a chamou e disse: Traze-me também, por favor, um pedaço de pão na tua mão."
-  },
-  {
-   "v": 12,
-   "t": "Ela respondeu: Pela vida do Senhor teu Deus, não tenho pão; tenho apenas um punhado de farinha na vasilha e um pouco de azeite na botija. Estou apanhando uns pedaços de lenha, para ir prepará-lo para mim e para o meu filho: nós o comeremos e depois morreremos."
-  },
-  {
-   "v": 13,
-   "t": "Elias lhe disse: Não tenhas medo; vai e faze como disseste. Mas primeiro faze-me com isso um pãozinho cozido na cinza e traze-o para mim; depois o farás para ti e para o teu filho."
-  },
-  {
-   "v": 14,
-   "t": "Porque assim diz o Senhor, Deus de Israel: A vasilha de farinha não se esvaziará, nem a botija de azeite se esgotará, até o dia em que o Senhor mandar a chuva sobre a face da terra."
-  },
-  {
-   "v": 15,
-   "t": "Ela foi e fez segundo a palavra de Elias; e comeram ela, ele e a sua família durante muito tempo."
-  },
-  {
-   "v": 16,
-   "t": "A vasilha de farinha não se esvaziou, nem a botija de azeite se esgotou, segundo a palavra que o Senhor tinha dito por meio de Elias."
-  },
-  {
-   "s": "Elias ressuscita o filho da viúva"
-  },
-  {
-   "v": 17,
-   "t": "Depois disso, o filho da mulher, dona da casa, caiu doente; e a doença foi tão grave que ele deixou de respirar.",
-   "np": 1
-  },
-  {
-   "v": 18,
-   "t": "Ela disse a Elias: Que tenho eu contigo, homem de Deus? Vieste à minha casa para trazer à lembrança os meus pecados e fazer morrer o meu filho?"
-  },
-  {
-   "v": 19,
-   "t": "Ele respondeu: Dá-me o teu filho. Tomou-o dos braços dela, levou-o ao quarto de cima, onde morava, e o deitou na sua cama."
-  },
-  {
-   "v": 20,
-   "t": "Depois clamou ao Senhor, dizendo: Senhor meu Deus, até à viúva que me hospeda quiseste afligir, fazendo morrer o seu filho?"
-  },
-  {
-   "v": 21,
-   "t": "Estendeu-se três vezes sobre o menino e clamou ao Senhor, dizendo: Senhor meu Deus, peço-te, faze voltar a este menino a sua alma!"
-  },
-  {
-   "v": 22,
-   "t": "O Senhor ouviu a voz de Elias: a alma do menino voltou a ele, e ele reviveu."
-  },
-  {
-   "v": 23,
-   "t": "Elias tomou o menino, desceu com ele do quarto de cima para dentro de casa e o entregou à mãe, dizendo: Olha, o teu filho está vivo!"
-  },
-  {
-   "v": 24,
-   "t": "A mulher disse a Elias: Agora reconheço que és um homem de Deus e que a palavra do Senhor na tua boca é verdade."
-  }
+  {"s": "Elias anuncia a seca"},
+  {"v": 1, "t": "Elias, o tesbita, um dos moradores de Galaad, disse a Acab: Pela vida do Senhor, Deus de Israel, diante de quem estou: nestes anos não haverá orvalho nem chuva, senão pela minha palavra."},
+  {"v": 2, "t": "A palavra do Senhor foi dirigida a Elias nestes termos:"},
+  {"v": 3, "t": "Sai daqui, vai para o oriente e esconde-te junto à torrente de Carit, a leste do Jordão."},
+  {"v": 4, "t": "Beberás da torrente, e ordenei aos corvos que ali te deem de comer."},
+  {"v": 5, "t": "Ele partiu e fez segundo a palavra do Senhor: foi e ficou junto à torrente de Carit, a leste do Jordão."},
+  {"v": 6, "t": "Os corvos traziam-lhe pão e carne de manhã, e pão e carne à tarde; e ele bebia da torrente."},
+  {"s": "A viúva de Sarepta"},
+  {"v": 7, "t": "Mas, depois de algum tempo, a torrente secou, porque não chovia na terra."},
+  {"v": 8, "t": "Então a palavra do Senhor lhe foi dirigida nestes termos:"},
+  {"v": 9, "t": "Levanta-te, vai a Sarepta, que pertence a Sidônia, e fica lá: ordenei a uma viúva de lá que te sustente."},
+  {"v": 10, "t": "Ele se levantou e foi a Sarepta. Chegando à porta da cidade, viu uma viúva que apanhava lenha. Chamou-a e disse: Traze-me, por favor, um pouco de água numa vasilha, para eu beber."},
+  {"v": 11, "t": "Enquanto ela ia buscá-la, ele a chamou e disse: Traze-me também, por favor, um pedaço de pão na tua mão."},
+  {"v": 12, "t": "Ela respondeu: Pela vida do Senhor teu Deus, não tenho pão; tenho apenas um punhado de farinha na vasilha e um pouco de azeite na botija. Estou apanhando uns pedaços de lenha, para ir prepará-lo para mim e para o meu filho: nós o comeremos e depois morreremos."},
+  {"v": 13, "t": "Elias lhe disse: Não tenhas medo; vai e faze como disseste. Mas primeiro faze-me com isso um pãozinho cozido na cinza e traze-o para mim; depois o farás para ti e para o teu filho."},
+  {"v": 14, "t": "Porque assim diz o Senhor, Deus de Israel: A vasilha de farinha não se esvaziará, nem a botija de azeite se esgotará, até o dia em que o Senhor mandar a chuva sobre a face da terra."},
+  {"v": 15, "t": "Ela foi e fez segundo a palavra de Elias; e comeram ela, ele e a sua família durante muito tempo."},
+  {"v": 16, "t": "A vasilha de farinha não se esvaziou, nem a botija de azeite se esgotou, segundo a palavra que o Senhor tinha dito por meio de Elias."},
+  {"s": "Elias ressuscita o filho da viúva"},
+  {"v": 17, "t": "Depois disso, o filho da mulher, dona da casa, caiu doente; e a doença foi tão grave que ele deixou de respirar."},
+  {"v": 18, "t": "Ela disse a Elias: Que tenho eu contigo, homem de Deus? Vieste à minha casa para trazer à lembrança os meus pecados e fazer morrer o meu filho?"},
+  {"v": 19, "t": "Ele respondeu: Dá-me o teu filho. Tomou-o dos braços dela, levou-o ao quarto de cima, onde morava, e o deitou na sua cama."},
+  {"v": 20, "t": "Depois clamou ao Senhor, dizendo: Senhor meu Deus, até à viúva que me hospeda quiseste afligir, fazendo morrer o seu filho?"},
+  {"v": 21, "t": "Estendeu-se três vezes sobre o menino e clamou ao Senhor, dizendo: Senhor meu Deus, peço-te, faze voltar a vida a este menino!"},
+  {"v": 22, "t": "O Senhor ouviu a voz de Elias: a vida do menino voltou a ele, e ele reviveu."},
+  {"v": 23, "t": "Elias tomou o menino, desceu com ele do quarto de cima para dentro de casa e o entregou à mãe, dizendo: Olha, o teu filho está vivo!"},
+  {"v": 24, "t": "A mulher disse a Elias: Agora reconheço que és um homem de Deus e que a palavra do Senhor na tua boca é verdade."}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "Elias, em hebraico Eliyahu, quer dizer o meu Deus é o Senhor: o nome resume a sua missão. Aparece de repente, sem genealogia. A seca é um desafio a Baal, deus da tempestade e da chuva, que o povo julgava senhor da fertilidade. A Carta de Tiago lembra a oração de Elias (Tiago 5,17-18).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 6,
-   "texto": "Como o maná no deserto, Deus alimenta o profeta perseguido.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 9,
-   "texto": "Sarepta ficava na costa fenícia, na terra de Jezabel e de Baal. Jesus lembrará que Elias foi enviado a uma estrangeira (Lucas 4,25-26).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n04",
-   "v": 13,
-   "texto": "Elias pede à pobre o último pão: é a prova da fé, antes do milagre.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n05",
-   "v": 18,
-   "texto": "A mulher pensa que a presença do homem de Deus pôs em evidência, diante de Deus, alguma culpa antiga, castigada com a morte do filho.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n06",
-   "v": 22,
-   "texto": "A primeira ressurreição narrada na Bíblia. Eliseu fará o mesmo em Sunam (2 Reis 4,34), e Jesus devolverá à viúva de Naim o filho morto (Lucas 7,11-17).",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 1, "texto": "Baal era o deus cananeu da tempestade e da chuva, que o povo julgava senhor da fertilidade.", "origem": "revista do projeto antigo (encurtada pelo critério das notas)"},
+  {"id": "n02", "v": 9, "texto": "Sarepta ficava na costa fenícia, na terra de Jezabel e de Baal.", "origem": "revista do projeto antigo (encurtada pelo critério das notas)"},
+  {"id": "n03", "v": 18, "texto": "A mulher pensa que a presença do homem de Deus trouxe à lembrança de Deus alguma culpa antiga, castigada com a morte do filho.", "origem": "revista do projeto antigo (encurtada pelo critério das notas)"}
  ],
- "comentarios": {}
+ "comentarios": {},
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "diante-de-quem-estou",
+    "ref": "1Rs 17,1",
+    "titulo": "«Diante de quem estou» ou «a quem sirvo»?",
+    "contexto": "O hebraico diz, à letra, «diante de quem estou de pé» (também em 18,15, e Eliseu em 2Rs 3,14; 5,16): é a postura do servo diante do seu senhor. O projeto antigo dava «a quem sirvo»; a Vulgata, «in cuius conspectu sto», e os Padres comentam a presença de Deus diante de quem o profeta vive (é também o lema do Carmelo). O nosso texto leva a recomendada nos dois versículos.",
+    "opcoes": [
+     {"id": "a", "texto": "«Pela vida do Senhor, Deus de Israel, diante de quem estou»", "nota": "A letra do hebraico, que os comentários seguem.", "recomendada": true},
+     {"id": "b", "texto": "«Pela vida do Senhor, Deus de Israel, a quem sirvo»", "nota": "O sentido da expressão, em palavras de hoje."}
+    ]
+   }
+  ]
+ }
 }

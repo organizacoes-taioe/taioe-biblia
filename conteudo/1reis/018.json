@@ -4,305 +4,68 @@
  "estado": "em preparo",
  "atualizado": "2026-12-14",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "Elias e Abdias",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "Elias diante de Acab",
-   "de": 16
-  },
-  {
-   "id": "3",
-   "titulo": "O sacrifício no monte Carmelo",
-   "de": 20
-  },
-  {
-   "id": "4",
-   "titulo": "O fim da seca",
-   "de": 41
-  }
+  {"id": "1", "titulo": "Elias e Abdias", "de": 1},
+  {"id": "2", "titulo": "Elias diante de Acab", "de": 16},
+  {"id": "3", "titulo": "O sacrifício no monte Carmelo", "de": 20},
+  {"id": "4", "titulo": "O fim da seca", "de": 41}
  ],
  "texto": [
-  {
-   "s": "Elias e Abdias"
-  },
-  {
-   "v": 1,
-   "t": "Muito tempo depois, no terceiro ano, a palavra do Senhor foi dirigida a Elias nestes termos: Vai e apresenta-te a Acab, porque vou mandar a chuva sobre a face da terra."
-  },
-  {
-   "v": 2,
-   "t": "Elias foi apresentar-se a Acab. A fome era grande em Samaria."
-  },
-  {
-   "v": 3,
-   "t": "Acab chamou Abdias, o mordomo do palácio. Abdias temia muito o Senhor;",
-   "np": 1
-  },
-  {
-   "v": 4,
-   "t": "quando Jezabel exterminava os profetas do Senhor, Abdias tomou cem profetas, escondeu-os, cinquenta em cada caverna, e os sustentou com pão e água."
-  },
-  {
-   "v": 5,
-   "t": "Acab disse a Abdias: Vai pelo país a todas as fontes de água e a todos os vales; talvez encontremos erva para manter vivos os cavalos e as mulas, e não tenhamos de matar os animais."
-  },
-  {
-   "v": 6,
-   "t": "Dividiram entre si o país para percorrê-lo: Acab foi sozinho por um caminho, e Abdias foi sozinho por outro."
-  },
-  {
-   "v": 7,
-   "t": "Estando Abdias a caminho, Elias veio ao seu encontro. Abdias o reconheceu, prostrou-se com o rosto em terra e disse: És tu, meu senhor Elias?"
-  },
-  {
-   "v": 8,
-   "t": "Ele respondeu: Sou eu. Vai e dize ao teu senhor: Elias está aqui."
-  },
-  {
-   "v": 9,
-   "t": "Mas Abdias disse: Que pecado cometi, para entregares o teu servo nas mãos de Acab, para que ele me mate?"
-  },
-  {
-   "v": 10,
-   "t": "Pela vida do Senhor teu Deus, não há nação nem reino aonde o meu senhor não tenha mandado procurar-te; e, quando diziam: Ele não está aqui, fazia o reino e a nação jurar que não te tinham encontrado."
-  },
-  {
-   "v": 11,
-   "t": "E agora me dizes: Vai e dize ao teu senhor: Elias está aqui!"
-  },
-  {
-   "v": 12,
-   "t": "Quando eu me afastar de ti, o Espírito do Senhor te levará para onde eu não sei; e, quando eu for avisar Acab e ele não te encontrar, ele me matará. E o teu servo teme o Senhor desde a juventude!"
-  },
-  {
-   "v": 13,
-   "t": "Não contaram ao meu senhor o que fiz quando Jezabel matava os profetas do Senhor: que escondi cem homens dos profetas do Senhor, cinquenta em cada caverna, e os sustentei com pão e água?"
-  },
-  {
-   "v": 14,
-   "t": "E agora me dizes: Vai e dize ao teu senhor: Elias está aqui! Ele me matará."
-  },
-  {
-   "v": 15,
-   "t": "Elias respondeu: Pela vida do Senhor dos exércitos, a quem sirvo: hoje mesmo me apresentarei a ele."
-  },
-  {
-   "s": "Elias diante de Acab"
-  },
-  {
-   "v": 16,
-   "t": "Abdias foi ao encontro de Acab e lhe deu a notícia. E Acab foi ao encontro de Elias",
-   "np": 1
-  },
-  {
-   "v": 17,
-   "t": "e, ao vê-lo, disse-lhe: És tu, que trazes a desgraça a Israel?"
-  },
-  {
-   "v": 18,
-   "t": "Elias respondeu: Não sou eu que trago a desgraça a Israel, mas tu e a casa de teu pai, porque abandonastes os mandamentos do Senhor, e tu seguiste os baais."
-  },
-  {
-   "v": 19,
-   "t": "Agora, pois, manda reunir junto de mim, no monte Carmelo, todo o Israel, com os quatrocentos e cinquenta profetas de Baal e os quatrocentos profetas de Aserá, que comem à mesa de Jezabel."
-  },
-  {
-   "s": "O sacrifício no monte Carmelo"
-  },
-  {
-   "v": 20,
-   "t": "Acab mandou chamar todos os filhos de Israel e reuniu os profetas no monte Carmelo.",
-   "np": 1
-  },
-  {
-   "v": 21,
-   "t": "Elias aproximou-se de todo o povo e disse: Até quando coxeareis dos dois lados? Se o Senhor é Deus, segui-o; se é Baal, segui a ele. E o povo não lhe respondeu uma palavra."
-  },
-  {
-   "v": 22,
-   "t": "Elias disse ainda ao povo: Só eu fiquei como profeta do Senhor, enquanto os profetas de Baal são quatrocentos e cinquenta."
-  },
-  {
-   "v": 23,
-   "t": "Deem-nos dois novilhos: que eles escolham um, o cortem em pedaços e o ponham sobre a lenha, sem pôr fogo; eu prepararei o outro novilho e o porei sobre a lenha, sem pôr fogo."
-  },
-  {
-   "v": 24,
-   "t": "Invocai o nome do vosso deus, e eu invocarei o nome do Senhor: o Deus que responder com o fogo, esse é Deus! Todo o povo respondeu: Está bem dito."
-  },
-  {
-   "v": 25,
-   "t": "Elias disse aos profetas de Baal: Escolhei para vós um novilho e começai vós, porque sois mais numerosos; invocai o nome do vosso deus, mas não ponhais fogo.",
-   "np": 1
-  },
-  {
-   "v": 26,
-   "t": "Eles tomaram o novilho que lhes foi dado, prepararam-no e invocaram o nome de Baal desde a manhã até o meio-dia, dizendo: Baal, responde-nos! Mas não houve voz, nem quem respondesse. E dançavam, saltando em volta do altar que tinham feito."
-  },
-  {
-   "v": 27,
-   "t": "Ao meio-dia, Elias zombava deles, dizendo: Gritai mais alto, porque ele é deus: talvez esteja ocupado, ou tenha saído, ou esteja de viagem; ou talvez esteja dormindo e precise ser acordado!"
-  },
-  {
-   "v": 28,
-   "t": "Eles gritavam mais alto e faziam incisões em si mesmos, segundo o seu costume, com espadas e lanças, até ficarem cobertos de sangue."
-  },
-  {
-   "v": 29,
-   "t": "Passado o meio-dia, continuaram em transe até a hora em que se oferece a oblação da tarde; mas não houve voz, nem quem respondesse, nem quem desse atenção."
-  },
-  {
-   "v": 30,
-   "t": "Então Elias disse a todo o povo: Aproximai-vos de mim. Todo o povo se aproximou dele, e ele reparou o altar do Senhor, que tinha sido demolido.",
-   "np": 1
-  },
-  {
-   "v": 31,
-   "t": "Elias tomou doze pedras, segundo o número das tribos dos filhos de Jacó, a quem a palavra do Senhor fora dirigida, dizendo: Israel será o teu nome."
-  },
-  {
-   "v": 32,
-   "t": "Com as pedras construiu um altar ao nome do Senhor, e fez em volta do altar um rego capaz de conter duas medidas de semente."
-  },
-  {
-   "v": 33,
-   "t": "Depois arrumou a lenha, cortou o novilho em pedaços e o pôs sobre a lenha,"
-  },
-  {
-   "v": 34,
-   "t": "e disse: Enchei quatro jarros de água e derramai-a sobre o holocausto e sobre a lenha. E disse: Fazei-o outra vez. Eles o fizeram outra vez. E disse: Fazei-o pela terceira vez. E eles o fizeram pela terceira vez,"
-  },
-  {
-   "v": 35,
-   "t": "e a água corria em volta do altar, e também o rego ficou cheio de água."
-  },
-  {
-   "v": 36,
-   "t": "Quando chegou a hora de oferecer a oblação, o profeta Elias aproximou-se e disse: Senhor, Deus de Abraão, de Isaac e de Israel, mostra hoje que tu és Deus em Israel, que eu sou teu servo e que por ordem tua fiz todas estas coisas.",
-   "np": 1
-  },
-  {
-   "v": 37,
-   "t": "Responde-me, Senhor, responde-me, para que este povo saiba que tu, Senhor, és Deus, e que és tu que fazes voltar o coração deles!"
-  },
-  {
-   "v": 38,
-   "t": "Então caiu o fogo do Senhor e devorou o holocausto, a lenha, as pedras e a terra, e secou a água que estava no rego."
-  },
-  {
-   "v": 39,
-   "t": "Vendo isso, todo o povo caiu com o rosto por terra e disse: O Senhor é Deus! O Senhor é Deus!"
-  },
-  {
-   "v": 40,
-   "t": "Elias lhes disse: Prendei os profetas de Baal, e que nenhum deles escape! Eles os prenderam, e Elias os levou à torrente de Quison, e ali os matou."
-  },
-  {
-   "s": "O fim da seca"
-  },
-  {
-   "v": 41,
-   "t": "Elias disse a Acab: Sobe, come e bebe, porque já se ouve o ruído de chuva forte.",
-   "np": 1
-  },
-  {
-   "v": 42,
-   "t": "Acab subiu para comer e beber. Elias subiu ao cume do Carmelo, prostrou-se por terra e pôs o rosto entre os joelhos,"
-  },
-  {
-   "v": 43,
-   "t": "e disse ao seu servo: Sobe e olha para o lado do mar. Ele subiu, olhou e disse: Não há nada. Elias disse: Volta lá, sete vezes."
-  },
-  {
-   "v": 44,
-   "t": "Na sétima vez, o servo disse: Eis que uma nuvenzinha, pequena como a mão de um homem, sobe do mar. Elias disse: Sobe e dize a Acab: Atrela o carro e desce, para que a chuva não te detenha!"
-  },
-  {
-   "v": 45,
-   "t": "Num instante, o céu escureceu com nuvens e vento, e caiu uma grande chuva. Acab subiu ao carro e foi para Jezrael."
-  },
-  {
-   "v": 46,
-   "t": "A mão do Senhor veio sobre Elias: ele cingiu os rins e correu à frente de Acab até a entrada de Jezrael."
-  }
+  {"s": "Elias e Abdias"},
+  {"v": 1, "t": "Muito tempo depois, no terceiro ano, a palavra do Senhor foi dirigida a Elias nestes termos: Vai e apresenta-te a Acab, porque vou mandar a chuva sobre a face da terra."},
+  {"v": 2, "t": "Elias foi apresentar-se a Acab. A fome era grande em Samaria."},
+  {"v": 3, "t": "Acab chamou Abdias, o mordomo do palácio. Abdias temia muito o Senhor;", "np": 1},
+  {"v": 4, "t": "quando Jezabel exterminava os profetas do Senhor, Abdias tomou cem profetas, escondeu-os, cinquenta em cada caverna, e os sustentou com pão e água."},
+  {"v": 5, "t": "Acab disse a Abdias: Vai pelo país a todas as fontes de água e a todos os vales; talvez encontremos erva para manter vivos os cavalos e as mulas, e não tenhamos de matar os animais."},
+  {"v": 6, "t": "Dividiram entre si o país para percorrê-lo: Acab foi sozinho por um caminho, e Abdias foi sozinho por outro."},
+  {"v": 7, "t": "Estando Abdias a caminho, Elias veio ao seu encontro. Abdias o reconheceu, prostrou-se com o rosto em terra e disse: És tu, meu senhor Elias?"},
+  {"v": 8, "t": "Ele respondeu: Sou eu. Vai e dize ao teu senhor: Elias está aqui."},
+  {"v": 9, "t": "Mas Abdias disse: Que pecado cometi, para entregares o teu servo nas mãos de Acab, para que ele me mate?"},
+  {"v": 10, "t": "Pela vida do Senhor teu Deus, não há nação nem reino aonde o meu senhor não tenha mandado procurar-te; e, quando diziam: Ele não está aqui, fazia o reino e a nação jurar que não te tinham encontrado."},
+  {"v": 11, "t": "E agora me dizes: Vai e dize ao teu senhor: Elias está aqui!"},
+  {"v": 12, "t": "Quando eu me afastar de ti, o Espírito do Senhor te levará para onde eu não sei; e, quando eu for avisar Acab e ele não te encontrar, ele me matará. E o teu servo teme o Senhor desde a juventude!"},
+  {"v": 13, "t": "Não contaram ao meu senhor o que fiz quando Jezabel matava os profetas do Senhor: que escondi cem homens dos profetas do Senhor, cinquenta em cada caverna, e os sustentei com pão e água?"},
+  {"v": 14, "t": "E agora me dizes: Vai e dize ao teu senhor: Elias está aqui! Ele me matará."},
+  {"v": 15, "t": "Elias respondeu: Pela vida do Senhor dos exércitos, diante de quem estou: hoje mesmo me apresentarei a ele."},
+  {"s": "Elias diante de Acab"},
+  {"v": 16, "t": "Abdias foi ao encontro de Acab e lhe deu a notícia. E Acab foi ao encontro de Elias"},
+  {"v": 17, "t": "e, ao vê-lo, disse-lhe: És tu, o perturbador de Israel?"},
+  {"v": 18, "t": "Elias respondeu: Não sou eu que perturbo Israel, mas tu e a casa de teu pai, porque abandonastes os mandamentos do Senhor, e tu seguiste os baais."},
+  {"v": 19, "t": "Agora, pois, manda reunir junto de mim, no monte Carmelo, todo o Israel, com os quatrocentos e cinquenta profetas de Baal e os quatrocentos profetas de Aserá, que comem à mesa de Jezabel."},
+  {"s": "O sacrifício no monte Carmelo"},
+  {"v": 20, "t": "Acab mandou chamar todos os filhos de Israel e reuniu os profetas no monte Carmelo."},
+  {"v": 21, "t": "Elias aproximou-se de todo o povo e disse: Até quando coxeareis dos dois lados? Se o Senhor é Deus, segui-o; se é Baal, segui a ele. E o povo não lhe respondeu uma palavra."},
+  {"v": 22, "t": "Elias disse ainda ao povo: Só eu fiquei como profeta do Senhor, enquanto os profetas de Baal são quatrocentos e cinquenta."},
+  {"v": 23, "t": "Deem-nos dois novilhos: que eles escolham um, o cortem em pedaços e o ponham sobre a lenha, sem pôr fogo; eu prepararei o outro novilho e o porei sobre a lenha, sem pôr fogo."},
+  {"v": 24, "t": "Invocai o nome do vosso deus, e eu invocarei o nome do Senhor: o Deus que responder com o fogo, esse é Deus! Todo o povo respondeu: Está bem."},
+  {"v": 25, "t": "Elias disse aos profetas de Baal: Escolhei para vós um novilho e começai vós, porque sois mais numerosos; invocai o nome do vosso deus, mas não ponhais fogo.", "np": 1},
+  {"v": 26, "t": "Eles tomaram o novilho que lhes foi dado, prepararam-no e invocaram o nome de Baal desde a manhã até o meio-dia, dizendo: Baal, responde-nos! Mas não houve voz, nem quem respondesse. E dançavam, saltando em volta do altar que tinham feito."},
+  {"v": 27, "t": "Ao meio-dia, Elias zombava deles, dizendo: Gritai mais alto, porque ele é deus: talvez esteja ocupado, ou tenha saído, ou esteja de viagem; ou talvez esteja dormindo e precise ser acordado!"},
+  {"v": 28, "t": "Eles gritavam mais alto e faziam incisões em si mesmos, segundo o seu costume, com espadas e lanças, até ficarem cobertos de sangue."},
+  {"v": 29, "t": "Passado o meio-dia, continuaram em transe até a hora em que se oferece a oblação da tarde; mas não houve voz, nem quem respondesse, nem quem desse atenção."},
+  {"v": 30, "t": "Então Elias disse a todo o povo: Aproximai-vos de mim. Todo o povo se aproximou dele, e ele reparou o altar do Senhor, que tinha sido demolido.", "np": 1},
+  {"v": 31, "t": "Elias tomou doze pedras, segundo o número das tribos dos filhos de Jacó, a quem a palavra do Senhor fora dirigida, dizendo: Israel será o teu nome."},
+  {"v": 32, "t": "Com as pedras construiu um altar ao nome do Senhor, e fez em volta do altar um rego capaz de conter duas medidas de semente."},
+  {"v": 33, "t": "Depois arrumou a lenha, cortou o novilho em pedaços e o pôs sobre a lenha,"},
+  {"v": 34, "t": "e disse: Enchei quatro jarros de água e derramai-a sobre o holocausto e sobre a lenha. E disse: Fazei-o outra vez. Eles o fizeram outra vez. E disse: Fazei-o pela terceira vez. E eles o fizeram pela terceira vez,"},
+  {"v": 35, "t": "e a água corria em volta do altar, e também o rego ficou cheio de água."},
+  {"v": 36, "t": "Quando chegou a hora de oferecer a oblação, o profeta Elias aproximou-se e disse: Senhor, Deus de Abraão, de Isaac e de Israel, mostra hoje que tu és Deus em Israel, que eu sou teu servo e que por ordem tua fiz todas estas coisas.", "np": 1},
+  {"v": 37, "t": "Responde-me, Senhor, responde-me, para que este povo saiba que tu, Senhor, és Deus, e que és tu que fazes voltar o coração deles!"},
+  {"v": 38, "t": "Então caiu o fogo do Senhor e devorou o holocausto, a lenha, as pedras e a terra, e secou a água que estava no rego."},
+  {"v": 39, "t": "Vendo isso, todo o povo caiu com o rosto por terra e disse: O Senhor é Deus! O Senhor é Deus!"},
+  {"v": 40, "t": "Elias lhes disse: Prendei os profetas de Baal, e que nenhum deles escape! Eles os prenderam, e Elias os levou à torrente de Quison, e ali os matou."},
+  {"s": "O fim da seca"},
+  {"v": 41, "t": "Elias disse a Acab: Sobe, come e bebe, porque já se ouve o ruído de chuva forte."},
+  {"v": 42, "t": "Acab subiu para comer e beber. Elias subiu ao cume do Carmelo, prostrou-se por terra e pôs o rosto entre os joelhos,"},
+  {"v": 43, "t": "e disse ao seu servo: Sobe e olha para o lado do mar. Ele subiu, olhou e disse: Não há nada. Elias disse: Volta lá, sete vezes."},
+  {"v": 44, "t": "Na sétima vez, o servo disse: Eis que uma nuvenzinha, pequena como a mão de um homem, sobe do mar. Elias disse: Sobe e dize a Acab: Atrela o carro e desce, para que a chuva não te detenha!"},
+  {"v": 45, "t": "Num instante, o céu escureceu com nuvens e vento, e caiu uma grande chuva. Acab subiu ao carro e foi para Jezrael."},
+  {"v": 46, "t": "A mão do Senhor veio sobre Elias: ele cingiu os rins e correu à frente de Acab até a entrada de Jezrael."}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "No terceiro ano: Jesus e Tiago falam de três anos e seis meses (Lucas 4,25; Tiago 5,17), número que se tornara tradicional para um tempo de provação.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 17,
-   "texto": "Trazer a desgraça: o verbo usado para Acã, que perturbou Israel (Josué 7,25). Para Acab, o culpado da seca é o profeta, não o seu próprio pecado.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 19,
-   "texto": "O Carmelo, promontório sobre o mar, na fronteira entre Israel e a Fenícia, era um lugar sagrado disputado entre o Senhor e Baal.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n04",
-   "v": 21,
-   "texto": "Coxear dos dois lados: a imagem de quem manca, apoiando-se ora num pé ora no outro. O povo não renegava o Senhor, mas servia também a Baal: é contra essa mistura que Elias luta.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n05",
-   "v": 27,
-   "texto": "A ironia de Elias desmascara o ídolo: um deus à imagem do homem, com as suas ocupações, as suas viagens e o seu sono. O Deus de Israel, diz o Salmo, não dorme nem cochila (Salmo 121,4).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n06",
-   "v": 28,
-   "texto": "As incisões rituais eram praticadas nos cultos cananeus; a Lei as proibia (Levítico 19,28; Deuteronômio 14,1).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n07",
-   "v": 31,
-   "texto": "Doze pedras: no reino dividido, Elias lembra que Israel é um só povo de doze tribos.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n08",
-   "v": 34,
-   "texto": "A água, preciosa depois de três anos de seca, torna impossível qualquer truque.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n09",
-   "v": 37,
-   "texto": "A oração de Elias, breve e sóbria, contrasta com os gritos dos profetas de Baal. O que ele pede não é a sua glória, mas a conversão do povo.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n10",
-   "v": 39,
-   "texto": "É a resposta ao nome de Elias: o meu Deus é o Senhor.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n11",
-   "v": 40,
-   "texto": "O massacre segue a lei da guerra santa contra a idolatria (Deuteronômio 13,6; 17,2-5). O Evangelho mudará o espírito: Jesus repreenderá os discípulos que querem fazer descer fogo do céu como Elias (Lucas 9,54-55).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n12",
-   "v": 46,
-   "texto": "Uns trinta quilômetros a pé, à frente do carro do rei: o profeta, cheio da força de Deus, escolta o rei que parece reconciliado com o Senhor.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 19, "texto": "O Carmelo, promontório sobre o mar, na fronteira entre Israel e a Fenícia, era um lugar sagrado disputado entre o Senhor e Baal.", "origem": "projeto antigo"},
+  {"id": "n02", "v": 21, "texto": "O povo não renegava o Senhor, mas servia também a Baal.", "origem": "revista do projeto antigo (encurtada pelo critério das notas)"},
+  {"id": "n03", "v": 28, "texto": "As incisões rituais faziam parte dos cultos cananeus; a Lei as proibia (Levítico 19,28).", "origem": "revista do projeto antigo (encurtada pelo critério das notas)"},
+  {"id": "n04", "v": 46, "texto": "Uns trinta quilômetros a pé, à frente do carro do rei.", "origem": "revista do projeto antigo (encurtada pelo critério das notas)"}
  ],
  "comentarios": {}
 }

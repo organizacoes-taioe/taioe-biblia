@@ -4,219 +4,55 @@
  "estado": "em preparo",
  "atualizado": "2026-12-14",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "A profecia de Jeú contra Baasa",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "Ela e Zambri",
-   "de": 8
-  },
-  {
-   "id": "3",
-   "titulo": "Amri, rei de Israel",
-   "de": 21
-  },
-  {
-   "id": "4",
-   "titulo": "Acab, rei de Israel",
-   "de": 29
-  }
+  {"id": "1", "titulo": "A profecia de Jeú contra Baasa", "de": 1},
+  {"id": "2", "titulo": "Ela e Zambri", "de": 8},
+  {"id": "3", "titulo": "Amri, rei de Israel", "de": 21},
+  {"id": "4", "titulo": "Acab, rei de Israel", "de": 29}
  ],
  "texto": [
-  {
-   "s": "A profecia de Jeú contra Baasa"
-  },
-  {
-   "v": 1,
-   "t": "A palavra do Senhor foi dirigida a Jeú, filho de Hanani, contra Baasa, nestes termos:"
-  },
-  {
-   "v": 2,
-   "t": "Eu te levantei do pó e te fiz chefe do meu povo Israel; mas tu andaste no caminho de Jeroboão e fizeste pecar o meu povo Israel, irritando-me com os seus pecados."
-  },
-  {
-   "v": 3,
-   "t": "Por isso varrerei Baasa e a sua casa, e tornarei a tua casa semelhante à casa de Jeroboão, filho de Nabat."
-  },
-  {
-   "v": 4,
-   "t": "Os da casa de Baasa que morrerem na cidade, os cães os comerão; e os que morrerem no campo, as aves do céu os comerão."
-  },
-  {
-   "v": 5,
-   "t": "O resto dos feitos de Baasa, tudo o que fez e a sua valentia, não está escrito no livro dos Anais dos Reis de Israel?",
-   "np": 1
-  },
-  {
-   "v": 6,
-   "t": "Baasa adormeceu com seus pais e foi sepultado em Tersa; e seu filho Ela reinou em seu lugar."
-  },
-  {
-   "v": 7,
-   "t": "A palavra do Senhor tinha sido dirigida, por meio do profeta Jeú, filho de Hanani, contra Baasa e contra a sua casa, por todo o mal que ele tinha feito aos olhos do Senhor, irritando-o com as obras das suas mãos e tornando-se semelhante à casa de Jeroboão, e também por ele a ter exterminado."
-  },
-  {
-   "s": "Ela e Zambri"
-  },
-  {
-   "v": 8,
-   "t": "No vigésimo sexto ano de Asa, rei de Judá, Ela, filho de Baasa, começou a reinar sobre Israel em Tersa, e reinou dois anos.",
-   "np": 1
-  },
-  {
-   "v": 9,
-   "t": "Zambri, seu servo, chefe da metade dos carros, conspirou contra ele. Ela estava em Tersa, bebendo e embriagando-se em casa de Arsa, mordomo do palácio em Tersa;"
-  },
-  {
-   "v": 10,
-   "t": "Zambri entrou, feriu-o e o matou, no vigésimo sétimo ano de Asa, rei de Judá, e reinou em seu lugar."
-  },
-  {
-   "v": 11,
-   "t": "Logo que se tornou rei e se sentou no trono, exterminou toda a casa de Baasa: não deixou vivo nenhum homem, nem parente, nem amigo."
-  },
-  {
-   "v": 12,
-   "t": "Assim Zambri exterminou toda a casa de Baasa, segundo a palavra que o Senhor tinha dito contra Baasa por meio do profeta Jeú,"
-  },
-  {
-   "v": 13,
-   "t": "por causa de todos os pecados de Baasa e dos pecados de Ela, seu filho, que eles cometeram e fizeram Israel cometer, irritando o Senhor, Deus de Israel, com os seus ídolos vãos."
-  },
-  {
-   "v": 14,
-   "t": "O resto dos feitos de Ela, tudo o que fez, não está escrito no livro dos Anais dos Reis de Israel?"
-  },
-  {
-   "v": 15,
-   "t": "No vigésimo sétimo ano de Asa, rei de Judá, Zambri reinou sete dias em Tersa. O exército sitiava então Gebeton, cidade dos filisteus.",
-   "np": 1
-  },
-  {
-   "v": 16,
-   "t": "Quando o exército acampado soube que Zambri tinha conspirado e matado o rei, todo o Israel, naquele mesmo dia, no acampamento, proclamou rei de Israel Amri, chefe do exército."
-  },
-  {
-   "v": 17,
-   "t": "Amri, e todo o Israel com ele, subiu de Gebeton e sitiou Tersa."
-  },
-  {
-   "v": 18,
-   "t": "Quando Zambri viu que a cidade ia ser tomada, entrou na torre do palácio real, incendiou o palácio sobre si e morreu no fogo,"
-  },
-  {
-   "v": 19,
-   "t": "por causa dos pecados que tinha cometido, fazendo o que é mau aos olhos do Senhor, andando no caminho de Jeroboão e no pecado que ele tinha feito Israel cometer."
-  },
-  {
-   "v": 20,
-   "t": "O resto dos feitos de Zambri e a conspiração que tramou não estão escritos no livro dos Anais dos Reis de Israel?"
-  },
-  {
-   "s": "Amri, rei de Israel"
-  },
-  {
-   "v": 21,
-   "t": "Então o povo de Israel dividiu-se em dois partidos: metade do povo seguia Tebni, filho de Ginet, para o fazer rei, e a outra metade seguia Amri.",
-   "np": 1
-  },
-  {
-   "v": 22,
-   "t": "Mas o povo que seguia Amri prevaleceu sobre o que seguia Tebni, filho de Ginet; Tebni morreu, e Amri tornou-se rei."
-  },
-  {
-   "v": 23,
-   "t": "No trigésimo primeiro ano de Asa, rei de Judá, Amri começou a reinar sobre Israel, e reinou doze anos; seis anos reinou em Tersa."
-  },
-  {
-   "v": 24,
-   "t": "Depois comprou de Semer o monte de Samaria por dois talentos de prata, fortificou o monte e deu à cidade que construiu o nome de Samaria, do nome de Semer, dono do monte."
-  },
-  {
-   "v": 25,
-   "t": "Amri fez o que é mau aos olhos do Senhor, e procedeu pior que todos os que foram antes dele."
-  },
-  {
-   "v": 26,
-   "t": "Andou em todo o caminho de Jeroboão, filho de Nabat, e no pecado que ele tinha feito Israel cometer, irritando o Senhor, Deus de Israel, com os seus ídolos vãos."
-  },
-  {
-   "v": 27,
-   "t": "O resto dos feitos de Amri e as proezas que realizou não estão escritos no livro dos Anais dos Reis de Israel?"
-  },
-  {
-   "v": 28,
-   "t": "Amri adormeceu com seus pais e foi sepultado em Samaria; e seu filho Acab reinou em seu lugar."
-  },
-  {
-   "s": "Acab, rei de Israel"
-  },
-  {
-   "v": 29,
-   "t": "Acab, filho de Amri, começou a reinar sobre Israel no trigésimo oitavo ano de Asa, rei de Judá; e Acab, filho de Amri, reinou vinte e dois anos sobre Israel, em Samaria.",
-   "np": 1
-  },
-  {
-   "v": 30,
-   "t": "Acab, filho de Amri, fez o que é mau aos olhos do Senhor, mais do que todos os que foram antes dele."
-  },
-  {
-   "v": 31,
-   "t": "Como se fosse pouco andar nos pecados de Jeroboão, filho de Nabat, tomou por mulher Jezabel, filha de Etbaal, rei dos sidônios, e passou a servir a Baal e a adorá-lo."
-  },
-  {
-   "v": 32,
-   "t": "Ergueu um altar a Baal no templo de Baal que construiu em Samaria."
-  },
-  {
-   "v": 33,
-   "t": "Acab fez também um poste sagrado. Acab fez mais para irritar o Senhor, Deus de Israel, do que todos os reis de Israel que foram antes dele."
-  },
-  {
-   "v": 34,
-   "t": "No seu tempo, Hiel, de Betel, reconstruiu Jericó: lançou os alicerces à custa de Abiram, seu primogênito, e pôs as portas à custa de Segub, seu filho mais novo, segundo a palavra que o Senhor tinha dito por meio de Josué, filho de Nun."
-  }
+  {"s": "A profecia de Jeú contra Baasa"},
+  {"v": 1, "t": "A palavra do Senhor foi dirigida a Jeú, filho de Hanani, contra Baasa, nestes termos:"},
+  {"v": 2, "t": "Eu te levantei do pó e te fiz chefe do meu povo Israel; mas tu andaste no caminho de Jeroboão e fizeste pecar o meu povo Israel, irritando-me com os seus pecados."},
+  {"v": 3, "t": "Por isso varrerei Baasa e a sua casa, e tornarei a tua casa semelhante à casa de Jeroboão, filho de Nabat."},
+  {"v": 4, "t": "Os da casa de Baasa que morrerem na cidade, os cães os comerão; e os que morrerem no campo, as aves do céu os comerão."},
+  {"v": 5, "t": "O resto dos feitos de Baasa, tudo o que fez e a sua valentia, não está escrito no livro dos Anais dos Reis de Israel?", "np": 1},
+  {"v": 6, "t": "Baasa adormeceu com seus pais e foi sepultado em Tersa; e seu filho Ela reinou em seu lugar."},
+  {"v": 7, "t": "A palavra do Senhor tinha sido dirigida, por meio do profeta Jeú, filho de Hanani, contra Baasa e contra a sua casa, por todo o mal que ele tinha feito aos olhos do Senhor, irritando-o com as obras das suas mãos e tornando-se semelhante à casa de Jeroboão, e também por ele a ter exterminado."},
+  {"s": "Ela e Zambri"},
+  {"v": 8, "t": "No vigésimo sexto ano de Asa, rei de Judá, Ela, filho de Baasa, começou a reinar sobre Israel em Tersa, e reinou dois anos."},
+  {"v": 9, "t": "Zambri, seu servo, chefe da metade dos carros, conspirou contra ele. Ela estava em Tersa, bebendo e embriagando-se em casa de Arsa, mordomo do palácio em Tersa;"},
+  {"v": 10, "t": "Zambri entrou, feriu-o e o matou, no vigésimo sétimo ano de Asa, rei de Judá, e reinou em seu lugar."},
+  {"v": 11, "t": "Logo que se tornou rei e se sentou no trono, exterminou toda a casa de Baasa: não deixou vivo nenhum homem, nem parente, nem amigo."},
+  {"v": 12, "t": "Assim Zambri exterminou toda a casa de Baasa, segundo a palavra que o Senhor tinha dito contra Baasa por meio do profeta Jeú,"},
+  {"v": 13, "t": "por causa de todos os pecados de Baasa e dos pecados de Ela, seu filho, que eles cometeram e fizeram Israel cometer, irritando o Senhor, Deus de Israel, com os seus ídolos vãos."},
+  {"v": 14, "t": "O resto dos feitos de Ela, tudo o que fez, não está escrito no livro dos Anais dos Reis de Israel?"},
+  {"v": 15, "t": "No vigésimo sétimo ano de Asa, rei de Judá, Zambri reinou sete dias em Tersa. O exército sitiava então Gebeton, cidade dos filisteus.", "np": 1},
+  {"v": 16, "t": "Quando o exército acampado soube que Zambri tinha conspirado e matado o rei, todo o Israel, naquele mesmo dia, no acampamento, proclamou rei de Israel Amri, chefe do exército."},
+  {"v": 17, "t": "Amri, e todo o Israel com ele, subiu de Gebeton e sitiou Tersa."},
+  {"v": 18, "t": "Quando Zambri viu que a cidade ia ser tomada, entrou na torre do palácio real, incendiou o palácio sobre si e morreu no fogo,"},
+  {"v": 19, "t": "por causa dos pecados que tinha cometido, fazendo o que é mau aos olhos do Senhor, andando no caminho de Jeroboão e no pecado que ele tinha feito Israel cometer."},
+  {"v": 20, "t": "O resto dos feitos de Zambri e a conspiração que tramou não estão escritos no livro dos Anais dos Reis de Israel?"},
+  {"s": "Amri, rei de Israel"},
+  {"v": 21, "t": "Então o povo de Israel dividiu-se em dois partidos: metade do povo seguia Tebni, filho de Ginet, para o fazer rei, e a outra metade seguia Amri."},
+  {"v": 22, "t": "Mas o povo que seguia Amri prevaleceu sobre o que seguia Tebni, filho de Ginet; Tebni morreu, e Amri tornou-se rei."},
+  {"v": 23, "t": "No trigésimo primeiro ano de Asa, rei de Judá, Amri começou a reinar sobre Israel, e reinou doze anos; seis anos reinou em Tersa."},
+  {"v": 24, "t": "Depois comprou de Semer o monte de Samaria por dois talentos de prata, fortificou o monte e deu à cidade que construiu o nome de Samaria, do nome de Semer, dono do monte."},
+  {"v": 25, "t": "Amri fez o que é mau aos olhos do Senhor, e procedeu pior que todos os que foram antes dele."},
+  {"v": 26, "t": "Andou em todo o caminho de Jeroboão, filho de Nabat, e no pecado que ele tinha feito Israel cometer, irritando o Senhor, Deus de Israel, com os seus ídolos vãos."},
+  {"v": 27, "t": "O resto dos feitos de Amri e as proezas que realizou não estão escritos no livro dos Anais dos Reis de Israel?"},
+  {"v": 28, "t": "Amri adormeceu com seus pais e foi sepultado em Samaria; e seu filho Acab reinou em seu lugar."},
+  {"s": "Acab, rei de Israel"},
+  {"v": 29, "t": "Acab, filho de Amri, começou a reinar sobre Israel no trigésimo oitavo ano de Asa, rei de Judá; e Acab, filho de Amri, reinou vinte e dois anos sobre Israel, em Samaria."},
+  {"v": 30, "t": "Acab, filho de Amri, fez o que é mau aos olhos do Senhor, mais do que todos os que foram antes dele."},
+  {"v": 31, "t": "Como se fosse pouco andar nos pecados de Jeroboão, filho de Nabat, tomou por mulher Jezabel, filha de Etbaal, rei dos sidônios, e passou a servir a Baal e a adorá-lo."},
+  {"v": 32, "t": "Ergueu um altar a Baal no templo de Baal que construiu em Samaria."},
+  {"v": 33, "t": "Acab fez também um poste sagrado. Acab fez mais para irritar o Senhor, Deus de Israel, do que todos os reis de Israel que foram antes dele."},
+  {"v": 34, "t": "No seu tempo, Hiel, de Betel, reconstruiu Jericó: lançou os alicerces à custa de Abiram, seu primogênito, e pôs as portas à custa de Segub, seu filho mais novo, segundo a palavra que o Senhor tinha dito por meio de Josué, filho de Nun."}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 3,
-   "texto": "A mesma sentença, quase com as mesmas palavras, que Aías pronunciou contra Jeroboão (14,10-11): o usurpador cai no mesmo pecado e terá a mesma sorte.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 7,
-   "texto": "Baasa executou a sentença de Deus contra Jeroboão, mas por ambição, não por obediência: o sangue derramado pesa sobre ele. Oseias dirá o mesmo de Jeú (Oseias 1,4).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 19,
-   "texto": "Em sete dias de reinado Zambri não teve tempo de fazer muito; mas o narrador julga-o como a todos os reis do Norte, pela fidelidade à política religiosa de Jeroboão.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n04",
-   "v": 24,
-   "texto": "Samaria será a capital do reino do Norte até a sua queda, em 722 antes de Cristo. Amri foi um rei poderoso: as inscrições assírias chamarão Israel, durante muito tempo, a casa de Amri. O livro dos Reis despacha-o em poucas linhas, porque o julga apenas pela fidelidade ao Senhor.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n05",
-   "v": 31,
-   "texto": "O casamento selava a aliança com a Fenícia. Jezabel, sacerdotisa de Baal segundo a tradição, fará do culto de Baal a religião da corte: é contra ela que se levantará Elias.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n06",
-   "v": 34,
-   "texto": "Cumpre-se a maldição de Josué 6,26 contra quem reconstruísse Jericó. Talvez se trate de sacrifícios de fundação, costume cananeu: tal era a época de Acab.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 24, "texto": "Samaria será a capital do reino do Norte até a sua queda, em 722 antes de Cristo. As inscrições assírias chamarão Israel, durante muito tempo, «a casa de Amri».", "origem": "revista do projeto antigo (encurtada pelo critério das notas)"},
+  {"id": "n02", "v": 31, "texto": "O casamento selava a aliança com a Fenícia. Jezabel fará do culto de Baal a religião da corte.", "origem": "revista do projeto antigo (encurtada pelo critério das notas)"},
+  {"id": "n03", "v": 34, "texto": "Cumpre-se a maldição de Josué contra quem reconstruísse Jericó (Josué 6,26).", "origem": "revista do projeto antigo (encurtada pelo critério das notas)"}
  ],
  "comentarios": {}
 }
