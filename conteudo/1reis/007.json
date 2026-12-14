@@ -16,7 +16,7 @@
   {"v": 2, "t": "Construiu também a Casa da Floresta do Líbano, com cem côvados de comprimento, cinquenta de largura e trinta de altura, sobre quatro fileiras de colunas de cedro, com vigas de cedro sobre as colunas."},
   {"v": 3, "t": "Era coberta de cedro por cima das vigas que se apoiavam nas colunas: quarenta e cinco colunas, quinze em cada fileira."},
   {"v": 4, "t": "Havia três fileiras de janelas, janela diante de janela, três vezes."},
-  {"v": 5, "t": "Todas as portas e umbrais tinham molduras quadradas."},
+  {"v": 5, "t": "Todas as portas e umbrais tinham molduras quadradas, e as janelas ficavam frente a frente, três vezes."},
   {"v": 6, "t": "Fez também o pórtico das colunas, com cinquenta côvados de comprimento e trinta de largura; e diante dele, outro pórtico, com colunas e um alpendre."},
   {"v": 7, "t": "Fez o pórtico do trono, onde ele julgava, o pórtico do julgamento, e revestiu-o de cedro do chão ao teto."},
   {"v": 8, "t": "O palácio onde ele morava ficava em outro átrio, por trás do pórtico, e era da mesma construção. Fez também, para a filha do faraó, com quem Salomão se casara, uma casa semelhante a esse pórtico."},
@@ -27,7 +27,7 @@
   {"s": "Hiram, o artífice do bronze"},
   {"v": 13, "t": "O rei Salomão mandou buscar Hiram, de Tiro.", "np": 1},
   {"v": 14, "t": "Era filho de uma viúva da tribo de Neftali, e o pai era de Tiro; trabalhava o bronze, e era cheio de sabedoria, de inteligência e de habilidade para fazer toda obra de bronze. Ele veio ter com o rei Salomão e fez todas as suas obras."},
-  {"v": 15, "t": "Moldou as duas colunas de bronze: cada coluna tinha dezoito côvados de altura, e um fio de doze côvados media a sua circunferência; a espessura era de quatro dedos, e era oca por dentro; assim também a outra coluna."},
+  {"v": 15, "t": "Moldou as duas colunas de bronze: cada coluna tinha dezoito côvados de altura, e um cordão de doze côvados dava a volta a cada uma."},
   {"v": 16, "t": "Fez também dois capitéis de bronze fundido, para pôr no alto das colunas: um capitel tinha cinco côvados de altura, e o outro capitel também cinco côvados de altura;"},
   {"v": 17, "t": "e redes em forma de trança, franjas em forma de correntes entrelaçadas com arte, para os capitéis que estavam no alto das colunas: sete para um capitel e sete para o outro."},
   {"v": 18, "t": "Fez também romãs, em duas fileiras, ao redor de cada rede, para cobrir os capitéis que estavam no alto das colunas; e fez o mesmo para o segundo capitel."},
@@ -37,7 +37,7 @@
   {"v": 22, "t": "No alto das colunas pôs uma obra em forma de lírio. Assim ficou terminada a obra das colunas."},
   {"s": "O mar de bronze"},
   {"v": 23, "t": "Fez também o mar de metal fundido: tinha dez côvados de uma borda à outra, e era redondo; tinha cinco côvados de altura, e um cordão de trinta côvados media a sua circunferência.", "np": 1},
-  {"v": 24, "t": "Por baixo da borda, ao redor, havia coloquíntidas em relevo, em duas fileiras, fundidas numa só peça com o mar."},
+  {"v": 24, "t": "Por baixo da borda, ao redor, havia coloquíntidas em relevo, dez em cada côvado, que rodeavam o mar em duas fileiras, fundidas numa só peça com ele."},
   {"v": 25, "t": "Assentava sobre doze bois: três voltados para o norte, três para o oeste, três para o sul e três para o leste; o mar estava por cima deles, e as suas ancas ficavam todas para dentro."},
   {"v": 26, "t": "A sua espessura era de um palmo, e a borda era como a borda de um cálice, como a flor do lírio aberta. Levava dois mil batos."},
   {"s": "As bases e as bacias"},
@@ -69,17 +69,11 @@
   {"v": 51, "t": "Assim ficou terminada toda a obra que o rei Salomão fez para a casa do Senhor. E Salomão trouxe as coisas que Davi, seu pai, tinha consagrado: a prata, o ouro e os objetos, e os depositou nos tesouros da casa do Senhor."}
  ],
  "notas": [
-  {"id": "n01", "v": 1, "texto": "Treze anos para o palácio, sete para o templo: o narrador deixa o leitor tirar a conclusão.", "origem": "projeto antigo"},
-  {"id": "n02", "v": 2, "texto": "A Casa da Floresta do Líbano, assim chamada por causa das suas colunas de cedro, servia de arsenal e de sala de recepção (10,17).", "origem": "projeto antigo"},
-  {"id": "n03", "v": 14, "texto": "Não é o rei Hiram, mas um artesão do mesmo nome. Como Beseleel, o artífice do santuário do deserto, é cheio de sabedoria (Êxodo 31,3).", "origem": "projeto antigo"},
-  {"id": "n04", "v": 15, "texto": "A espessura e o interior oco vêm da versão grega, que a Nova Vulgata segue.", "origem": "projeto antigo"},
-  {"id": "n05", "v": 21, "texto": "Jaquin quer dizer ele firma; Booz, nele está a força. Os nomes formavam talvez uma frase de bênção sobre a dinastia: que o Senhor firme o trono com força.", "origem": "projeto antigo"},
-  {"id": "n06", "v": 23, "texto": "O mar era um enorme reservatório de água para as abluções dos sacerdotes (2 Crônicas 4,6). O nome evoca também o oceano primordial, dominado pelo Criador.", "origem": "projeto antigo"},
-  {"id": "n07", "v": 25, "texto": "Os doze bois lembram as doze tribos, em volta dos quatro pontos cardeais.", "origem": "projeto antigo"},
-  {"id": "n08", "v": 26, "texto": "Mais de quarenta mil litros.", "origem": "projeto antigo"},
-  {"id": "n09", "v": 27, "texto": "As bases eram carrinhos de bronze com rodas, que levavam bacias de água para o serviço do altar. A descrição, muito técnica, é às vezes obscura.", "origem": "projeto antigo"},
-  {"id": "n10", "v": 46, "texto": "O vale do Jordão, rico em argila, prestava-se à fundição de grandes peças.", "origem": "projeto antigo"},
-  {"id": "n11", "v": 49, "texto": "No santuário do deserto havia um só candelabro de sete braços (Êxodo 25,31-40); o templo de Salomão tem dez.", "origem": "projeto antigo"}
+  {"id": "n02", "v": 2, "texto": "A Casa da Floresta do Líbano, assim chamada por causa das suas colunas de cedro, servia de arsenal e de sala de recepção.", "origem": "projeto antigo, revista (1 Rs 6–10)"},
+  {"id": "n03", "v": 14, "texto": "Não é o rei Hiram, mas um artesão do mesmo nome.", "origem": "projeto antigo, revista (1 Rs 6–10)"},
+  {"id": "n06", "v": 23, "texto": "O mar era um enorme reservatório de água para as abluções dos sacerdotes.", "origem": "projeto antigo, revista (1 Rs 6–10)"},
+  {"id": "n08", "v": 26, "texto": "Mais de quarenta mil litros.", "origem": "projeto antigo, revista (1 Rs 6–10)"},
+  {"id": "n09", "v": 27, "texto": "As bases eram carrinhos de bronze com rodas, que levavam bacias de água para o serviço do altar.", "origem": "projeto antigo, revista (1 Rs 6–10)"}
  ],
  "comentarios": {}
 }
