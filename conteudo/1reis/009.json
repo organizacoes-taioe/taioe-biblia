@@ -1,0 +1,74 @@
+{
+ "livro": "1reis",
+ "cap": 9,
+ "estado": "em revisão",
+ "atualizado": "2026-12-14",
+ "trechos": [
+  {"id": "1", "titulo": "O Senhor aparece de novo a Salomão", "de": 1},
+  {"id": "2", "titulo": "As obras de Salomão", "de": 10},
+  {"id": "3", "titulo": "A frota de Salomão", "de": 26}
+ ],
+ "texto": [
+  {"s": "O Senhor aparece de novo a Salomão"},
+  {"v": 1, "t": "Quando Salomão acabou de construir a casa do Senhor, o palácio real e tudo o que desejara fazer,"},
+  {"v": 2, "t": "o Senhor apareceu-lhe pela segunda vez, como lhe tinha aparecido em Gabaon."},
+  {"v": 3, "t": "E o Senhor lhe disse: Ouvi a oração e a súplica que me dirigiste. Consagrei esta casa que construíste, para nela pôr o meu nome para sempre; e os meus olhos e o meu coração estarão ali todos os dias."},
+  {"v": 4, "t": "Quanto a ti, se andares diante de mim como andou Davi, teu pai, com integridade de coração e retidão, fazendo tudo o que te ordenei e guardando os meus estatutos e as minhas normas,"},
+  {"v": 5, "t": "firmarei para sempre o trono do teu reino sobre Israel, como prometi a Davi, teu pai, dizendo: Não faltará à tua descendência um homem no trono de Israel."},
+  {"v": 6, "t": "Mas, se vós e os vossos filhos vos afastardes de mim, não seguindo os meus mandamentos e os meus estatutos que vos propus, e fordes servir a outros deuses e adorá-los,", "np": 1},
+  {"v": 7, "t": "eliminarei Israel da face da terra que lhes dei, e rejeitarei de diante de mim o templo que consagrei ao meu nome; e Israel será objeto de provérbio e de zombaria entre todos os povos."},
+  {"v": 8, "t": "E diante desta casa, tão elevada, todo aquele que passar ficará espantado, assobiará e dirá: Por que fez o Senhor isto a esta terra e a esta casa?"},
+  {"v": 9, "t": "E responderão: Porque abandonaram o Senhor seu Deus, que tirou os seus pais da terra do Egito, e seguiram outros deuses, adoraram-nos e os serviram; por isso o Senhor fez vir sobre eles todo este mal."},
+  {"s": "As obras de Salomão"},
+  {"v": 10, "t": "Ao fim de vinte anos, durante os quais Salomão construiu as duas casas, a casa do Senhor e o palácio real"},
+  {"v": 11, "t": "— Hiram, rei de Tiro, tinha fornecido a Salomão madeira de cedro e de cipreste e ouro, tanto quanto ele quis —, o rei Salomão deu a Hiram vinte cidades na terra da Galileia."},
+  {"v": 12, "t": "Hiram saiu de Tiro para ver as cidades que Salomão lhe tinha dado, e elas não lhe agradaram."},
+  {"v": 13, "t": "E disse: Que cidades são estas que me deste, meu irmão? E chamou-as terra de Cabul, nome que conservam até hoje."},
+  {"v": 14, "t": "Hiram tinha enviado ao rei cento e vinte talentos de ouro."},
+  {"v": 15, "t": "Esta é a razão dos trabalhos forçados que o rei Salomão impôs para construir a casa do Senhor, o seu palácio, o Milo, a muralha de Jerusalém, Hasor, Meguido e Gazer.", "np": 1},
+  {"v": 16, "t": "O faraó, rei do Egito, tinha subido e tomado Gazer; incendiou-a, matou os cananeus que habitavam a cidade e deu-a como dote à sua filha, mulher de Salomão."},
+  {"v": 17, "t": "Salomão reconstruiu Gazer, Bet-Horon de baixo,"},
+  {"v": 18, "t": "Baalat e Tamar, no deserto,"},
+  {"v": 19, "t": "todas as cidades de armazéns que lhe pertenciam, as cidades dos carros e as cidades dos cavalos, e tudo o que Salomão quis construir em Jerusalém, no Líbano e em todo o território do seu domínio."},
+  {"v": 20, "t": "Todo o povo que restava dos amorreus, dos hititas, dos ferezeus, dos heveus e dos jebuseus, que não eram dos filhos de Israel,"},
+  {"v": 21, "t": "os seus descendentes, que tinham ficado depois deles na terra, e que os filhos de Israel não tinham podido exterminar, Salomão sujeitou-os ao trabalho forçado, até hoje."},
+  {"v": 22, "t": "Mas dos filhos de Israel Salomão não fez escravo nenhum: eram os seus soldados, os seus servidores, os seus oficiais, os seus combatentes e os comandantes dos seus carros e da sua cavalaria."},
+  {"v": 23, "t": "Os chefes dos intendentes que dirigiam as obras de Salomão eram quinhentos e cinquenta; tinham autoridade sobre o povo que trabalhava nas obras."},
+  {"v": 24, "t": "A filha do faraó subiu da Cidade de Davi para a casa que Salomão lhe tinha construído; então ele construiu o Milo.", "np": 1},
+  {"v": 25, "t": "Três vezes por ano Salomão oferecia holocaustos e sacrifícios de comunhão sobre o altar que tinha construído ao Senhor, e queimava incenso diante do Senhor. Assim ficou terminado o templo."},
+  {"s": "A frota de Salomão"},
+  {"v": 26, "t": "O rei Salomão construiu também uma frota em Asion-Gaber, perto de Elat, na costa do mar Vermelho, na terra de Edom."},
+  {"v": 27, "t": "Hiram mandou naquela frota os seus servos, marinheiros que conheciam o mar, com os servos de Salomão."},
+  {"v": 28, "t": "Eles foram a Ofir, tomaram de lá quatrocentos e vinte talentos de ouro e os trouxeram ao rei Salomão."}
+ ],
+ "notas": [
+  {"id": "n04", "v": 18, "texto": "Tamar ficava no sul de Judá, perto do deserto.", "origem": "projeto antigo, revista (1 Rs 6–10)"},
+  {"id": "n06", "v": 25, "texto": "Três vezes por ano: nas três festas de peregrinação, a Páscoa, as Semanas e as Tendas.", "origem": "projeto antigo, revista (1 Rs 6–10)"},
+  {"id": "n07", "v": 28, "texto": "Ofir, a terra do ouro, ficava talvez no sul da Arábia ou na costa oriental da África.", "origem": "projeto antigo, revista (1 Rs 6–10)"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "olhos-coracao",
+     "titulo": "«Ali estarão os meus olhos e o meu coração todos os dias»",
+     "versiculos": [3],
+     "itens": [
+      {"id": "filipe-harvengt-clerigos-117-o-templo-de-salomao-e-a-presenca", "autor": "Filipe de Harvengt", "sobre": "abade premonstratense de Bonne-Espérance (c. 1100–1183)", "obra": "Sobre a instituição dos clérigos (De institutione clericorum)", "passagem": "cap. 117 (PL 203, 1131-1132)", "texto": "«Pelo projeto de Davi e pelo ministério de Salomão, que lhe sucedeu, Deus quis que lhe fizessem um templo no monte da visão, onde outrora Abraão não se recusou a imolar o seu filho Isaac, e onde, detido pelo anjo, o pai obediente nada fez de mal ao menino. Neste templo Deus quis que estivessem presentes o seu nome e como que a sua presença, e que, para os que pedem coisas dignas, estivesse à mão a sua benevolência, de modo que, para todos os que desejassem ir, fosse certo que naquele templo e naquele lugar Deus estava verdadeiramente. Dele disse o Senhor a Salomão: “Consagrei esta casa que edificaste, para nela pôr o meu nome para sempre; e os meus olhos e o meu coração estarão ali todos os dias.”»", "link": "https://mlat.uzh.ch/browser/cps_2.PhDeHa.DeInCl", "original": "Descriptione quippe David, succedentis vero ministerio Salomonis, templum sibi fieri voluit Deus in monte visionis, in quo pridem Abraham filium suum Isaac non renuit immolare, et revocante angelo nihil mali puero pater obediens irrogare. In quo templo suum nomen, suam quasi praesentiam Deus voluit sic adesse, suis digna petentibus suam sic benevolentiam praesto esse, ut cunctis ire volentibus certum esset, quod in illo et templo et loco veraciter Deus esset. De quo Dominus ad Salomonem: « Sanctificavi, ait, domum hanc quam aedificasti, ut ponerem nomen meum ibi in sempiternum, et erunt oculi mei, et cor meum ibi cunctis diebus. »"},
+      {"id": "lourenco-de-brindisi-mariale-dominus-tecum-templo-salomao", "autor": "São Lourenço de Bríndisi", "sobre": "presbítero capuchinho (1559–1619), Doutor da Igreja", "obra": "Mariale: sermões sobre a Virgem Mãe de Deus (Mariale), sobre a Saudação angélica: «Dominus tecum»", "passagem": "Mariale, sobre «Dominus tecum», p. 214 da edição (Opera omnia, vol. I, Mariale, Pádua, 1964 (OCR do archive.org; corrigido à mão, não conferido na imagem))", "texto": "«O Senhor é contigo! Assim como no seu santuário: “Que me façam um santuário, e habitarei no meio deles”; como no templo de Salomão, do qual diz: “Escolhi e santifiquei este lugar para mim, a fim de que o meu nome esteja nele para sempre, e os meus olhos e o meu coração permaneçam ali todos os dias”. O Senhor é contigo! Diz-se que o Criador de todas as coisas está e habita singularmente ali onde opera singularmente.»", "link": "https://archive.org/details/opera-omnia-s.-laurentii-a-brundusio-1-17-vol.-i-mariale-sermones-de-virgine-deipara", "original": "Dominus tecum! Sicut in sanctuario suo: Faciant mihi sanctuarium, et habitabo in medio eorum; sicut in templo Salomonis, de quo ait: Elegi et sanctificavi mihi locum istum, ut sit nomen meum ibi in sempiternum, et permaneant oculi mei et cor meum ibi cunctis diebus. Dominus tecum! Ibi singulariter esse et habitare dicitur Creator omnium, ubi singulariter operatur."},
+      {"id": "afonso-visitas-ao-santissimo-xiii-olhos-e-coracao-aqui", "autor": "Santo Afonso Maria de Ligório", "sobre": "bispo de Sant'Agata dei Goti (1696–1787), fundador dos Redentoristas, Doutor da Igreja", "obra": "Visitas ao Santíssimo Sacramento e a Maria Santíssima (Visite al SS.mo Sacramento e a Maria SS.ma), Visita XIII: «Jesus prisioneiro de amor»", "passagem": "Visita XIII, «A Jesus» (Contemplazione Eucaristica, Città del Vaticano 1983 (Visitas parafraseadas em italiano corrente; Bibliotheca Alphonsiana, IntraText))", "texto": "«Os meus olhos e o meu coração estarão voltados para esta casa para sempre (1 Reis 9,3). Jesus cumpriu a sua promessa de ficar conosco até o fim do mundo. Senhor, o amor te fez prisioneiro. Permaneces na terra dia e noite.»", "link": "https://www.documentacatholicaomnia.eu/03d/1696-1787,_De_Ligorio_Alphonsus,_Visite_Al_Santissimo,_IT.doc", "original": "I miei occhi e il mio cuore saranno rivolti verso questa casa per sempre (1 Re 9, 3). Gesù ha mantenuto la sua promessa di rimanere con noi sino alla fine del mondo. Signore, l'amore ti ha fatto prigioniero. Ti trattieni in terra giorno e notte."}
+     ]
+    },
+    {
+     "id": "condicao",
+     "titulo": "«Se andares diante de mim…»: a casa consagrada fica sob condição",
+     "versiculos": [4, 5, 6, 7],
+     "itens": [
+      {"id": "teodoreto-qreg-30-o-senhor-adverte-salomao-depois-da-festa", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Questões sobre os livros dos Reis (Quaestiones in III Regnorum)", "passagem": "Pergunta 30 (sobre 1 Rs 9,1-9) (PG 80, 696–697)", "texto": "Depois do fim da festa, o Senhor Deus aconselha de novo a Salomão, cuidando da sua salvação. Para que ele, livre da preocupação, não resvalasse para a displicência, lembrou-lhe necessariamente as leis, prometeu confirmar a promessa feita ao pai dele, ameaçou de ruína os que transgredissem as leis e disse que deixaria deserto, por causa deles, o templo que fora santificado […]", "link": "https://web.archive.org/web/2024id_/https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Quaestiones%20in%20libros%20Regnorum%20et%20Paralipomenon.pdf", "original": "Μετὰ δὲ τὸ τέλος τῆς ἑορτῆς, ὑποτίθεται πάλιν ὁ Δεσπότης Θεὸς τῷ Σολομῶντι, ταυτὶ τὴν σωτηρίαν πραγματευόμενος. Ἵνα γὰρ μὴ τῆς φροντίδος ἀπαλλαγεὶς εἰς ῥᾳθυμίαν ἀποκλίνῃ, καὶ τῶν νόμων αὐτὸν ἀναγκαίως ἀνέμνησε, καὶ τὴν πρὸς τὸν πατέρα γεγενημένην ἐπαγγελίαν ἐμπεδώσειν ὑπέσχετο, καὶ ὄλεθρον ἠπείλησε παραβᾶσι τοὺς νόμους, καὶ τὸν ἁγιασθέντα νεὼν ἔρημον δι' αὐτοὺς καταλείψειν [...]"},
+      {"id": "ruperto-oseias-8-a-casa-estava-sob-condicao", "autor": "Ruperto de Deutz", "sobre": "abade beneditino (c. 1075–1129), teólogo", "obra": "Comentário aos profetas menores (Commentaria in duodecim prophetas minores), sobre Os 8,1", "passagem": "livro 3 (PL 168, 120)", "texto": "«Para não falar das outras coisas, o Senhor disse a Salomão, que foi o primeiro a edificar aquela casa do Senhor: “Ouvi a tua oração e a súplica que fizeste diante de mim. Consagrei esta casa que edificaste, para nela pôr o meu nome para sempre.” Mas vê o que se segue: “Se vós e os vossos filhos vos afastardes de mim, não seguindo os meus mandamentos nem guardando as cerimônias que vos propus, mas fordes servir a deuses estranhos e adorá-los, eliminarei Israel da terra que lhes dei, e rejeitarei de diante de mim o templo que consagrei ao meu nome.” […] Aquela casa, portanto, ficou de pé em virtude de um pacto, isto é, sob a condição de se guardar a justiça.»", "link": "https://mlat.uzh.ch/browser/cps_2.RupTui.CoInDuP", "original": "Nam ut de caeteris taceamus, nunc ad Salomonem qui primus aedificavit illam domum Domini, taliter dixit: Exaudivi orationem tuam et deprecationem, qua deprecatus es coram me. Sanctificavi domum hanc quam aedificasti ut ponerem nomen meum ibi in sempiternum. Sed vide quid postmodum sequitur: Si autem aversione aversi fueritis vos et filii vestri, non sequentes me, nec custodientes mandata mea, et caeremonias quas proposui vobis, sed abieritis et colueritis deos alienos, et adoraveritis eos, auferam Israel de superficie terrae quam dedi eis, et templum quod sanctificavi nomini meo projiciam, a conspectu meo, [...] Ergo in pacto domus illa stetit, id est sub conditione servandae justitiae."}
+     ]
+    }
+   ]
+  }
+ }
+}
