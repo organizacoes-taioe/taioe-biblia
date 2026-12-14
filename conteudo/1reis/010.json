@@ -4,194 +4,51 @@
  "estado": "em preparo",
  "atualizado": "2026-12-14",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "A rainha de Sabá",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "As riquezas de Salomão",
-   "de": 14
-  }
+  {"id": "1", "titulo": "A rainha de Sabá", "de": 1},
+  {"id": "2", "titulo": "As riquezas de Salomão", "de": 14}
  ],
  "texto": [
-  {
-   "s": "A rainha de Sabá"
-  },
-  {
-   "v": 1,
-   "t": "A rainha de Sabá ouviu falar da fama de Salomão, por causa do nome do Senhor, e veio pô-lo à prova com enigmas."
-  },
-  {
-   "v": 2,
-   "t": "Chegou a Jerusalém com um séquito muito numeroso, com camelos carregados de perfumes, de ouro em grande quantidade e de pedras preciosas; foi ter com Salomão e falou-lhe de tudo o que tinha no coração."
-  },
-  {
-   "v": 3,
-   "t": "Salomão respondeu a todas as suas perguntas: não houve pergunta tão oculta que o rei não soubesse responder."
-  },
-  {
-   "v": 4,
-   "t": "Quando a rainha de Sabá viu toda a sabedoria de Salomão, o palácio que ele tinha construído,",
-   "np": 1
-  },
-  {
-   "v": 5,
-   "t": "as iguarias da sua mesa, os aposentos dos seus oficiais, o serviço dos seus criados e as suas librés, os seus copeiros e os holocaustos que ele oferecia na casa do Senhor, ficou sem fôlego,"
-  },
-  {
-   "v": 6,
-   "t": "e disse ao rei: Era verdade o que ouvi na minha terra acerca de ti e da tua sabedoria!"
-  },
-  {
-   "v": 7,
-   "t": "Eu não acreditava no que me contavam, até que vim e vi com os meus próprios olhos: e não me tinham contado nem a metade! A tua sabedoria e a tua prosperidade superam a fama que ouvi."
-  },
-  {
-   "v": 8,
-   "t": "Felizes os teus homens, felizes estes teus servos, que estão sempre diante de ti e ouvem a tua sabedoria!"
-  },
-  {
-   "v": 9,
-   "t": "Bendito seja o Senhor teu Deus, que se agradou de ti e te pôs no trono de Israel! Porque o Senhor ama Israel para sempre, constituiu-te rei, para praticares o direito e a justiça."
-  },
-  {
-   "v": 10,
-   "t": "Ela deu ao rei cento e vinte talentos de ouro, grande quantidade de perfumes e pedras preciosas. Nunca mais chegaram tantos perfumes como os que a rainha de Sabá deu ao rei Salomão."
-  },
-  {
-   "v": 11,
-   "t": "Também a frota de Hiram, que trazia ouro de Ofir, trouxe de Ofir grande quantidade de madeira de sândalo e pedras preciosas."
-  },
-  {
-   "v": 12,
-   "t": "Com a madeira de sândalo o rei fez balaustradas para a casa do Senhor e para o palácio real, e cítaras e harpas para os cantores. Nunca mais chegou nem se viu madeira de sândalo como aquela, até hoje."
-  },
-  {
-   "v": 13,
-   "t": "O rei Salomão deu à rainha de Sabá tudo o que ela desejou e pediu, além do que ele mesmo lhe ofereceu com generosidade real. Depois ela voltou para a sua terra com os seus servos."
-  },
-  {
-   "s": "As riquezas de Salomão"
-  },
-  {
-   "v": 14,
-   "t": "O peso do ouro que chegava a Salomão cada ano era de seiscentos e sessenta e seis talentos de ouro,",
-   "np": 1
-  },
-  {
-   "v": 15,
-   "t": "sem contar o que vinha dos tributos dos povos sujeitos, do comércio dos mercadores, de todos os reis da Arábia e dos governadores do país."
-  },
-  {
-   "v": 16,
-   "t": "O rei Salomão fez duzentos escudos grandes de ouro puro, empregando seiscentos siclos de ouro em cada escudo;"
-  },
-  {
-   "v": 17,
-   "t": "e trezentos escudos pequenos de ouro fino, empregando três minas de ouro em cada escudo; e o rei os pôs na Casa da Floresta do Líbano."
-  },
-  {
-   "v": 18,
-   "t": "O rei fez também um grande trono de marfim e revestiu-o de ouro fino."
-  },
-  {
-   "v": 19,
-   "t": "O trono tinha seis degraus; o espaldar era arredondado na parte de trás; havia braços de um lado e de outro do assento, e dois leões de pé junto dos braços;"
-  },
-  {
-   "v": 20,
-   "t": "e doze leões estavam de pé sobre os seis degraus, de um lado e de outro. Nada de semelhante se fez em reino algum."
-  },
-  {
-   "v": 21,
-   "t": "Todas as taças em que o rei Salomão bebia eram de ouro, e todos os utensílios da Casa da Floresta do Líbano eram de ouro puríssimo; não havia prata, que no tempo de Salomão não tinha valor algum,"
-  },
-  {
-   "v": 22,
-   "t": "porque o rei tinha no mar navios de Társis, com a frota de Hiram, e de três em três anos os navios de Társis voltavam trazendo ouro, prata, marfim, macacos e pavões."
-  },
-  {
-   "v": 23,
-   "t": "Assim o rei Salomão superou todos os reis da terra em riqueza e em sabedoria.",
-   "np": 1
-  },
-  {
-   "v": 24,
-   "t": "Toda a terra desejava ver o rosto de Salomão, para ouvir a sabedoria que Deus lhe tinha posto no coração."
-  },
-  {
-   "v": 25,
-   "t": "E cada um lhe trazia o seu presente, todos os anos: objetos de prata e de ouro, vestes, armas, perfumes, cavalos e mulas."
-  },
-  {
-   "v": 26,
-   "t": "Salomão reuniu carros e cavaleiros: tinha mil e quatrocentos carros e doze mil cavaleiros, que distribuiu pelas cidades dos carros e junto do rei, em Jerusalém.",
-   "np": 1
-  },
-  {
-   "v": 27,
-   "t": "O rei fez que em Jerusalém a prata fosse tão comum como as pedras, e os cedros tão numerosos como os sicômoros que crescem na Sefelá."
-  },
-  {
-   "v": 28,
-   "t": "Os cavalos de Salomão vinham do Egito e de Cua; os mercadores do rei os compravam em Cua por um preço fixo."
-  },
-  {
-   "v": 29,
-   "t": "Um carro trazido do Egito custava seiscentos siclos de prata, e um cavalo, cento e cinquenta; e da mesma forma, por meio deles, eram exportados para todos os reis dos heteus e da Síria."
-  }
+  {"s": "A rainha de Sabá"},
+  {"v": 1, "t": "A rainha de Sabá ouviu falar da fama de Salomão, por causa do nome do Senhor, e veio pô-lo à prova com enigmas."},
+  {"v": 2, "t": "Chegou a Jerusalém com um séquito muito numeroso, com camelos carregados de perfumes, de ouro em grande quantidade e de pedras preciosas; foi ter com Salomão e falou-lhe de tudo o que tinha no coração."},
+  {"v": 3, "t": "Salomão respondeu a todas as suas perguntas: não houve pergunta tão oculta que o rei não soubesse responder."},
+  {"v": 4, "t": "Quando a rainha de Sabá viu toda a sabedoria de Salomão, o palácio que ele tinha construído,", "np": 1},
+  {"v": 5, "t": "as iguarias da sua mesa, os aposentos dos seus oficiais, o serviço dos seus criados e as suas librés, os seus copeiros e os holocaustos que ele oferecia na casa do Senhor, ficou sem fôlego,"},
+  {"v": 6, "t": "e disse ao rei: Era verdade o que ouvi na minha terra acerca de ti e da tua sabedoria!"},
+  {"v": 7, "t": "Eu não acreditava no que me contavam, até que vim e vi com os meus próprios olhos: e não me tinham contado nem a metade! A tua sabedoria e a tua prosperidade superam a fama que ouvi."},
+  {"v": 8, "t": "Felizes os teus homens, felizes estes teus servos, que estão sempre diante de ti e ouvem a tua sabedoria!"},
+  {"v": 9, "t": "Bendito seja o Senhor teu Deus, que se agradou de ti e te pôs no trono de Israel! Porque o Senhor ama Israel para sempre, constituiu-te rei, para praticares o direito e a justiça."},
+  {"v": 10, "t": "Ela deu ao rei cento e vinte talentos de ouro, grande quantidade de perfumes e pedras preciosas. Nunca mais chegaram tantos perfumes como os que a rainha de Sabá deu ao rei Salomão."},
+  {"v": 11, "t": "Também a frota de Hiram, que trazia ouro de Ofir, trouxe de Ofir grande quantidade de madeira de sândalo e pedras preciosas."},
+  {"v": 12, "t": "Com a madeira de sândalo o rei fez balaustradas para a casa do Senhor e para o palácio real, e cítaras e harpas para os cantores. Nunca mais chegou nem se viu madeira de sândalo como aquela, até hoje."},
+  {"v": 13, "t": "O rei Salomão deu à rainha de Sabá tudo o que ela desejou e pediu, além do que ele mesmo lhe ofereceu com generosidade real. Depois ela voltou para a sua terra com os seus servos."},
+  {"s": "As riquezas de Salomão"},
+  {"v": 14, "t": "O peso do ouro que chegava a Salomão cada ano era de seiscentos e sessenta e seis talentos de ouro,", "np": 1},
+  {"v": 15, "t": "sem contar o que vinha dos tributos dos povos sujeitos, do comércio dos mercadores, de todos os reis da Arábia e dos governadores do país."},
+  {"v": 16, "t": "O rei Salomão fez duzentos escudos grandes de ouro puro, empregando seiscentos siclos de ouro em cada escudo;"},
+  {"v": 17, "t": "e trezentos escudos pequenos de ouro fino, empregando três minas de ouro em cada escudo; e o rei os pôs na Casa da Floresta do Líbano."},
+  {"v": 18, "t": "O rei fez também um grande trono de marfim e revestiu-o de ouro fino."},
+  {"v": 19, "t": "O trono tinha seis degraus; o espaldar era arredondado na parte de trás; havia braços de um lado e de outro do assento, e dois leões de pé junto dos braços;"},
+  {"v": 20, "t": "e doze leões estavam de pé sobre os seis degraus, de um lado e de outro. Nada de semelhante se fez em reino algum."},
+  {"v": 21, "t": "Todas as taças em que o rei Salomão bebia eram de ouro, e todos os utensílios da Casa da Floresta do Líbano eram de ouro puríssimo; não havia prata, que no tempo de Salomão não tinha valor algum,"},
+  {"v": 22, "t": "porque o rei tinha no mar navios de Társis, com a frota de Hiram, e de três em três anos os navios de Társis voltavam trazendo ouro, prata, marfim, macacos e pavões."},
+  {"v": 23, "t": "Assim o rei Salomão superou todos os reis da terra em riqueza e em sabedoria.", "np": 1},
+  {"v": 24, "t": "Toda a terra desejava ver o rosto de Salomão, para ouvir a sabedoria que Deus lhe tinha posto no coração."},
+  {"v": 25, "t": "E cada um lhe trazia o seu presente, todos os anos: objetos de prata e de ouro, vestes, armas, perfumes, cavalos e mulas."},
+  {"v": 26, "t": "Salomão reuniu carros e cavaleiros: tinha mil e quatrocentos carros e doze mil cavaleiros, que distribuiu pelas cidades dos carros e junto do rei, em Jerusalém.", "np": 1},
+  {"v": 27, "t": "O rei fez que em Jerusalém a prata fosse tão comum como as pedras, e os cedros tão numerosos como os sicômoros que crescem na Sefelá."},
+  {"v": 28, "t": "Os cavalos de Salomão vinham do Egito e de Cua; os mercadores do rei os compravam em Cua por um preço fixo."},
+  {"v": 29, "t": "Um carro trazido do Egito custava seiscentos siclos de prata, e um cavalo, cento e cinquenta; e da mesma forma, por meio deles, eram exportados para todos os reis dos heteus e da Síria."}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "Sabá ficava no sul da Arábia, no atual Iêmen, e enriquecia com o comércio do incenso. Jesus lembrará a rainha do Sul, que veio dos confins da terra para ouvir a sabedoria de Salomão (Mateus 12,42).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 9,
-   "texto": "A estrangeira reconhece o Deus de Israel e o sentido da realeza: o rei existe para o direito e a justiça.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 11,
-   "texto": "Madeira de sândalo: identificação provável da madeira que o hebraico chama almuguim.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n04",
-   "v": 14,
-   "texto": "Mais de vinte toneladas. As riquezas de Salomão tornaram-se lendárias; mas o Deuteronômio mandava o rei não acumular ouro nem prata (Deuteronômio 17,17).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n05",
-   "v": 17,
-   "texto": "Os escudos de ouro, que serviam só para as cerimônias, serão levados pelo faraó Sesac no tempo de Roboão (14,26).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n06",
-   "v": 22,
-   "texto": "Navios de Társis: navios de alto-mar, capazes de ir até Társis, no extremo ocidente.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n07",
-   "v": 28,
-   "texto": "Cua é a Cilícia, no sudeste da atual Turquia, famosa pelos seus cavalos.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n08",
-   "v": 29,
-   "texto": "Salomão enriquece também como intermediário no comércio de cavalos e carros. O Deuteronômio proibia ao rei multiplicar os cavalos e fazer o povo voltar ao Egito para isso (Deuteronômio 17,16): a glória de Salomão já traz as sementes da sua queda.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 1, "texto": "Sabá ficava no sul da Arábia, no atual Iêmen, e enriquecia com o comércio do incenso. Jesus lembrará a rainha do Sul, que veio dos confins da terra para ouvir a sabedoria de Salomão (Mateus 12,42).", "origem": "projeto antigo"},
+  {"id": "n02", "v": 9, "texto": "A estrangeira reconhece o Deus de Israel e o sentido da realeza: o rei existe para o direito e a justiça.", "origem": "projeto antigo"},
+  {"id": "n03", "v": 11, "texto": "Madeira de sândalo: identificação provável da madeira que o hebraico chama almuguim.", "origem": "projeto antigo"},
+  {"id": "n04", "v": 14, "texto": "Mais de vinte toneladas. As riquezas de Salomão tornaram-se lendárias; mas o Deuteronômio mandava o rei não acumular ouro nem prata (Deuteronômio 17,17).", "origem": "projeto antigo"},
+  {"id": "n05", "v": 17, "texto": "Os escudos de ouro, que serviam só para as cerimônias, serão levados pelo faraó Sesac no tempo de Roboão (14,26).", "origem": "projeto antigo"},
+  {"id": "n06", "v": 22, "texto": "Navios de Társis: navios de alto-mar, capazes de ir até Társis, no extremo ocidente.", "origem": "projeto antigo"},
+  {"id": "n07", "v": 28, "texto": "Cua é a Cilícia, no sudeste da atual Turquia, famosa pelos seus cavalos.", "origem": "projeto antigo"},
+  {"id": "n08", "v": 29, "texto": "Salomão enriquece também como intermediário no comércio de cavalos e carros. O Deuteronômio proibia ao rei multiplicar os cavalos e fazer o povo voltar ao Egito para isso (Deuteronômio 17,16): a glória de Salomão já traz as sementes da sua queda.", "origem": "projeto antigo"}
  ],
  "comentarios": {}
 }
