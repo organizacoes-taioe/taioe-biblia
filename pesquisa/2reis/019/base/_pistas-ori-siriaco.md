@@ -1,0 +1,18 @@
+# Pistas (ori-siriaco)
+
+- Narsai, «On Creation III - ܥܲܠ ܬܘܼܩܵܢܵܗ̇ ܕܲܒܼܪܝܼܬܼܵܐ ܘܡܵܘܕܲܥ ܐܵܦ ܥܲܠ» (https://syriaccorpus.org/89): trecho com citação de II Reis (vv. 25); fora da comunhão com Roma: só pista (não vai ao site)
+- Narsai, «On Creation I - ܥܲܠ ܬܘܼܩܵܢܵܐ ܕܲܒܼܪܝܼܬܼܵܐ» (https://syriaccorpus.org/90): trecho com citação de II Reis (vv. 7); fora da comunhão com Roma: só pista (não vai ao site)
+- Narsai, «On the Flood - ܥܲܠ ܛܵܘܦܵܢܵܐ» (https://syriaccorpus.org/98): trecho com citação de II Reis (vv. 9); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Job - ܦܘܼܫܩܐ ܣܘܼܥܪܢܝܐ ܕܟܬܒܐ ܕܐܝܘܒ ܒܙܥܘܪ̈ܝܬܐ» (https://syriaccorpus.org/233): trecho com citação de II Reis (vv. 10); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on the Psalms - ܦܘܼܫܩܐ ܣܘܥܪܢܝܐ ܕܟܬܒܐ ܕܡܙܡܘܪ̈ܐ» (https://syriaccorpus.org/238): trecho com citação de II Reis (vv. 15, 9); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Isaiah - ܦܘܼܫܩܐ ܣܘܼܥܪܢܝܐ ܕܐܫܥܝܐ ܢܒܝܐ» (https://syriaccorpus.org/242): trecho com citação de II Reis (vv. 21, 29, 34, 4, 9); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal and Spiritual Commentary on Jeremiah - ܦܘܼܫܩܐ ܕܬܠܬܐ ܕܟܬܒܐ ܕܐܪܡܝܐ ܢܒܝܐ ܣܘ» (https://syriaccorpus.org/243): trecho com citação de II Reis (vv. 19); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Ezekiel - ܦܘܼܫܩܐ ܣܘܼܥܪܢܝܐ ܕܚܙܩܝܐܝܠ ܢܒܝܐ» (https://syriaccorpus.org/244): trecho com citação de II Reis (vv. 25); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Micah - ܦܘܼܫܩܐ ܕܢܒܝܘܼܬܗ ܕܡܝܼ̣ܐ ܣܘܼܥܪܢܐܝܼܬ ܡܝܼܟܐ» (https://syriaccorpus.org/251): trecho com citação de II Reis (vv. 31); fora da comunhão com Roma: só pista (não vai ao site)
+- Gregorius bar Hebraeus, «Ecclesiastical History - ܟܬܒܐ ܕܐܩܠܣܝܣܛܝܩܝ» (https://syriaccorpus.org/373): trecho com citação de II Reis (vv. 9); fora da comunhão com Roma: só pista (não vai ao site)
+- Philoxenos of Mabbug, «Discourse 2: On Faith - ܡܐܡܪܐ ܕܬܪܝܢ ܕܥܠ ܗܝܡܢܘܬܐ» (https://syriaccorpus.org/375): trecho com citação de II Reis (vv. 19); fora da comunhão com Roma: só pista (não vai ao site)
+- Philoxenos of Mabbug, «Discourse 10: On the Lust of the Belly - ܡܐܡܪܐ ܕܥܣܪܐ ܕܥܠ ܪܚܡܬ ܟܪܣܐ» (https://syriaccorpus.org/383): trecho com citação de II Reis (vv. 18); fora da comunhão com Roma: só pista (não vai ao site)
+- Isaac of Nineveh, «Discourse 4» (https://syriaccorpus.org/395): trecho com citação de II Reis (vv. 29); fora da comunhão com Roma: só pista (não vai ao site)
+- Isaac of Nineveh, «Discourse 6» (https://syriaccorpus.org/397): trecho com citação de II Reis (vv. 29); fora da comunhão com Roma: só pista (não vai ao site)
+- Isaac of Nineveh, «Discourse 54» (https://syriaccorpus.org/445): trecho com citação de II Reis (vv. 34); fora da comunhão com Roma: só pista (não vai ao site)
+- Isho`dad de Merv e Dionísio bar Salibi (comentários ao AT; fora da comunhão com Roma): Ezequias, Senaquerib e a oração no templo; Moisés bar Cefa; só pista (uso: só pista).

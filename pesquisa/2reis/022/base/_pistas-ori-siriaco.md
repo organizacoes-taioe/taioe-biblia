@@ -1,0 +1,10 @@
+# Pistas (ori-siriaco)
+
+- Narsai, «On Human Nature - ܥܠ ܟܝܢܐ ܐܢܫܝܐ» (https://syriaccorpus.org/42): trecho com citação de II Reis (vv. 19); fora da comunhão com Roma: só pista (não vai ao site)
+- Narsai, «On Lent III - ܕܚܲܕܼܒܿܫܲܒܵܐ ܕܲܬܼܠܵܬܼܵܐ ܕܨܵܘܡܵܐ» (https://syriaccorpus.org/49): trecho com citação de II Reis (vv. 16); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Genesis - ܣܦܪܐ ܕܒܪܝܬܐ ܣܘܥܪܢܐܝܬ» (https://syriaccorpus.org/228): trecho com citação de II Reis (vv. 1); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal and Spiritual Commentary on Jeremiah - ܦܘܼܫܩܐ ܕܬܠܬܐ ܕܟܬܒܐ ܕܐܪܡܝܐ ܢܒܝܐ ܣܘ» (https://syriaccorpus.org/243): trecho com citação de II Reis (vv. 16); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Ezekiel - ܦܘܼܫܩܐ ܣܘܼܥܪܢܝܐ ܕܚܙܩܝܐܝܠ ܢܒܝܐ» (https://syriaccorpus.org/244): trecho com citação de II Reis (vv. 15); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Amos - ܦܘܼܫܩܐ ܕܥܡܘܿܣ ܣܘܼܥܪܢܐܝܼܬ» (https://syriaccorpus.org/248): trecho com citação de II Reis (vv. 20); fora da comunhão com Roma: só pista (não vai ao site)
+- Isaac of Nineveh, «Discourse 5» (https://syriaccorpus.org/396): trecho com citação de II Reis (vv. 20); fora da comunhão com Roma: só pista (não vai ao site)
+- Anton of Tagrit, «On Divine Providence - ܡܐܡܪ̈ܐ ܕܥܠ ܒܛܝܠܘܼܬܐ ܣܿܥܪܬ ܛܒ̈ܬܐ ܕܐܠܗܐ» (https://syriaccorpus.org/502): trecho com citação de II Reis (vv. 17); fora da comunhão com Roma: só pista (não vai ao site)

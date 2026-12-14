@@ -1,0 +1,10 @@
+# Pistas (ori-siriaco)
+
+- Dionysius bar Salibi, «Literal Commentary on Numbers - ܦܘܼܫܩܐ ܕܣܦܪܐ ܪܒܝܼܥܝܐ ܕܡܬܼܩܪܐ ܕܡܢܝܢܐ ܕܡܦܫܩ ܣܘܥܪܢܐ» (https://syriaccorpus.org/231): trecho com citação de II Reis (vv. 28); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Kings - ܦܘܼܫܩܐ ܣܘܼܥܪܢܝܐ ܕܣܦܪ ܡܠ̈ܟܐ» (https://syriaccorpus.org/237): trecho com citação de II Reis (vv. 5); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Ezekiel - ܦܘܼܫܩܐ ܣܘܼܥܪܢܝܐ ܕܚܙܩܝܐܝܠ ܢܒܝܐ» (https://syriaccorpus.org/244): trecho com citação de II Reis (vv. 26); fora da comunhão com Roma: só pista (não vai ao site)
+- Gregorius bar Hebraeus, «Ecclesiastical History - ܟܬܒܐ ܕܐܩܠܣܝܣܛܝܩܝ» (https://syriaccorpus.org/373): trecho com citação de II Reis (vv. 25, 5); fora da comunhão com Roma: só pista (não vai ao site)
+- Philoxenos of Mabbug, «Discourse 11: On Abstinence - ܡܐܡܪܐ ܕܚܕܥܣܪ ܕܥܠ ܥܳܢܘܳܝܽܘܬܐ» (https://syriaccorpus.org/384): trecho com citação de II Reis (vv. 21); fora da comunhão com Roma: só pista (não vai ao site)
+- Moshe bar Kepha, «On the Soul - ܡܐܡܪܐ ܕܥܠ ܢܦܫܐ» (https://syriaccorpus.org/474): trecho com citação de II Reis (vv. 3); fora da comunhão com Roma: só pista (não vai ao site)
+- Timothy II, «On the Consecration of the Church - ܡܛܠ ܩܘܼܕܵܫ ܥܕܬܐ» (https://syriaccorpus.org/542): trecho com citação de II Reis (vv. 5); fora da comunhão com Roma: só pista (não vai ao site)
+- Timothy II, «On Baptism - ܡܛܠ ܫܘܼܡܠܝܐ ܕܒܝܕ ܥܡܵܕܐ ܩܕܝܫܐ» (https://syriaccorpus.org/543): trecho com citação de II Reis (vv. 33); fora da comunhão com Roma: só pista (não vai ao site)

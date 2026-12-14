@@ -1,0 +1,10 @@
+# Pistas (ori-siriaco)
+
+- Narsai, «On the Three Doctors - ܥܲܠ ܐܲܒܼܗ̈ܬܼܵܐ ܘܡܲܠܦܵܢܹ̈ܐ ܝܵܘܢܝܹ̈ܐ» (https://syriaccorpus.org/37): trecho com citação de II Reis (vv. 5); fora da comunhão com Roma: só pista (não vai ao site)
+- Narsai, «On Lent III - ܕܚܲܕܼܒܿܫܲܒܵܐ ܕܲܬܼܠܵܬܼܵܐ ܕܨܵܘܡܵܐ» (https://syriaccorpus.org/49): trecho com citação de II Reis (vv. 3); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal and Spiritual Commentary on Jeremiah - ܦܘܼܫܩܐ ܕܬܠܬܐ ܕܟܬܒܐ ܕܐܪܡܝܐ ܢܒܝܐ ܣܘ» (https://syriaccorpus.org/243): trecho com citação de II Reis (vv. 6); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Ezekiel - ܦܘܼܫܩܐ ܣܘܼܥܪܢܝܐ ܕܚܙܩܝܐܝܠ ܢܒܝܐ» (https://syriaccorpus.org/244): trecho com citação de II Reis (vv. 12); fora da comunhão com Roma: só pista (não vai ao site)
+- Philoxenos of Mabbug, «Discourse 8: On Poverty - ܡܐܡܪܐ ܕܬܡܢܝܐ ܕܥܠ ܡܣܪܩܘܬܐ» (https://syriaccorpus.org/381): trecho com citação de II Reis (vv. 11); fora da comunhão com Roma: só pista (não vai ao site)
+- Philoxenos of Mabbug, «Discourse 11: On Abstinence - ܡܐܡܪܐ ܕܚܕܥܣܪ ܕܥܠ ܥܳܢܘܳܝܽܘܬܐ» (https://syriaccorpus.org/384): trecho com citação de II Reis (vv. 5); fora da comunhão com Roma: só pista (não vai ao site)
+- Isaac of Nineveh, «Discourse 17» (https://syriaccorpus.org/408): trecho com citação de II Reis (vv. 5); fora da comunhão com Roma: só pista (não vai ao site)
+- Timothy II, «On the Priesthood - ܥܲܠ ܫܘܼܒܼܚܵܗ̇ ܕܟܼܵܗܢܘܼܬܐ» (https://syriaccorpus.org/541): trecho com citação de II Reis (vv. 2); fora da comunhão com Roma: só pista (não vai ao site)
