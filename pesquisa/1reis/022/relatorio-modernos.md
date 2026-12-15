@@ -20,12 +20,12 @@ Nada para o trecho 3 (a morte de Acab, a flecha ao acaso) nem para os trechos 4�
 
 ## Limites e o que não entrou
 - Escrivá: a pista de `base/_pistas-escriva.md` («En diálogo con el Señor», n. 9, «1 Reyes 22, 2») é falsa: a nota de rodapé é «Cfr. 2 S 22,2» (Davi, a rocha e a fortaleza), não 1 Rs 22.
-- Granada, carta ao rei Filipe II (t. XIV): aplica a visão de Miqueias (o espírito de mentira) a teólogos e pregadores que apoiavam Dom António, prior do Crato: caso político concreto, confunde fora do contexto; não entrou.
+- Granada, carta autógrafa (Arquivo de Simancas) a Sua Majestade (t. XIV): aplica a visão de Miqueias (o espírito de mentira) a teólogos e pregadores que apoiavam Dom António, prior do Crato: caso político concreto, confunde fora do contexto; não entrou.
 - Lourenço, *Explanatio in Genesim* (t. III): o espírito que se apresenta diante do Senhor em 22,19-23 não está «à direita» de Deus, porque é mau, e Deus «permitiu», não aprovou, a mentira: repete Tomás e Belarmino; pista.
 - Vianney, sermão do 14º domingo depois de Pentecostes («fugir do mundo»): conta Josafá e Acab com acréscimos (Josafá é salvo em batalha, o profeta o repreende depois); trecho 4 do capítulo, mas é recontagem solta; não entrou.
 - Newman, *PPS* 4,14 e 8,7: «o rei Josias morreu da morte de Acab, o adorador de Baal; os cristãos verdadeiros morrem como os outros» (a maneira da morte não prova nada): serve ao 22,34-37 só de leve; não entrou (Newman já tem três entradas no capítulo).
-- Tomás, *Super Jer.* 26, lição 3 e *Super Ps* 77 (?): citam «odi eum quia non prophetat mihi bonum» (22,8) como exemplo do ódio ao profeta, sem comentar; pista.
-- Bossuet, *Sobre a justiça* e *Sobre o ódio da verdade* (outras passagens): citam o pedido de Josafá e Acab (22,7-8) em frases curtas; só o trecho da *Carême de Saint-Germain* entrou.
+- Tomás, *Super Jer.* 26, lição 3: cita «odi eum, quia non prophetat mihi bonum» (22,8) como prova da maldade dos que prendem Jeremias, sem comentar o versículo; pista.
+- Bossuet: no mesmo tomo V há outra passagem da *Carême de Saint-Germain* (p. 95, sobre o conhecimento de si) em que Acab «não pode suportar Miqueias», que repete a entrada; o índice do tomo remete também a «Sur la justice» (V, 157), não lida.
 
 ## OCR e conferência
 Tomás e Newman: texto limpo. Bossuet, Belarmino: OCR do archive.org corrigido à mão (chamadas de nota retiradas, «exeeutionem→executionem»), **não conferido na imagem**. Antônio de Pádua: texto do Documenta Catholica Omnia, com um «afjalsis→a falsis» corrigido.
