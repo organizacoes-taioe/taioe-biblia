@@ -48,7 +48,7 @@
   {"v": 32, "t": "Quando os comandantes dos carros viram Josafá, pensaram: É o rei de Israel; e lançaram-se sobre ele para atacá-lo. Mas Josafá gritou,"},
   {"v": 33, "t": "e os comandantes dos carros perceberam que não era o rei de Israel, e deixaram de persegui-lo."},
   {"v": 34, "t": "Mas um homem retesou o arco ao acaso e atingiu o rei de Israel entre as juntas da couraça. O rei disse ao seu cocheiro: Volta o carro e tira-me do combate, porque estou gravemente ferido."},
-  {"v": 35, "t": "Mas a batalha tornou-se violenta naquele dia, e o rei ficou de pé no seu carro, diante dos arameus, e à tarde morreu; o sangue da ferida escorria para o fundo do carro."},
+  {"v": 35, "t": "Mas a batalha tornou-se violenta naquele dia, e o rei foi mantido de pé no seu carro, diante dos arameus, e à tarde morreu; o sangue da ferida escorria para o fundo do carro."},
   {"v": 36, "t": "Ao pôr do sol, um grito correu pelo exército: Cada um para a sua cidade, cada um para a sua terra!"},
   {"v": 37, "t": "Assim morreu o rei; levaram-no para Samaria e ali o sepultaram."},
   {"v": 38, "t": "Lavaram o carro no tanque de Samaria, e os cães lamberam o seu sangue, e as prostitutas se banharam nele, segundo a palavra que o Senhor tinha dito."},
@@ -72,23 +72,11 @@
   {"v": 54, "t": "Serviu a Baal e o adorou, e irritou o Senhor, Deus de Israel, em tudo como tinha feito seu pai."}
  ],
  "notas": [
-  {"id": "n01", "v": 2, "texto": "Pela primeira vez desde a divisão, os dois reinos aliam-se; o filho de Josafá casará com Atalia, filha de Acab (2 Reis 8,18).", "origem": "projeto antigo"},
-  {"id": "n02", "v": 6, "texto": "Profetas da corte, pagos pelo rei, que dizem o que o rei quer ouvir.", "origem": "projeto antigo"},
-  {"id": "n03", "v": 8, "texto": "Não é Miqueias de Morasti, cujo livro está entre os profetas, mas um profeta do reino do Norte, contemporâneo de Elias.", "origem": "projeto antigo"},
-  {"id": "n04", "v": 11, "texto": "Uma ação simbólica à maneira dos profetas: os chifres, sinal de força, representam a vitória.", "origem": "projeto antigo"},
-  {"id": "n05", "v": 15, "texto": "Miqueias repete com ironia as palavras dos profetas da corte, e o rei percebe.", "origem": "projeto antigo"},
-  {"id": "n06", "v": 17, "texto": "Ovelhas sem pastor: o rei, pastor do povo, vai morrer. Jesus terá compaixão das multidões, que eram como ovelhas sem pastor (Marcos 6,34).", "origem": "projeto antigo"},
-  {"id": "n07", "v": 19, "texto": "Uma visão do conselho celeste, como a de Isaías (Isaías 6) e a do começo de Jó.", "origem": "projeto antigo"},
-  {"id": "n08", "v": 22, "texto": "A linguagem antiga atribui a Deus até o engano dos falsos profetas: o Senhor entrega Acab à mentira que ele mesmo preferiu à verdade. Paulo dirá algo semelhante dos que recusam a verdade (2 Tessalonicenses 2,10-11).", "origem": "projeto antigo"},
-  {"id": "n09", "v": 24, "texto": "A bofetada no profeta anuncia a que Jesus receberá diante do sumo sacerdote (João 18,22).", "origem": "projeto antigo"},
-  {"id": "n10", "v": 28, "texto": "A última frase é a mesma com que começa o livro do profeta Miqueias (Miqueias 1,2): talvez um copista tenha confundido os dois profetas do mesmo nome.", "origem": "projeto antigo"},
-  {"id": "n11", "v": 30, "texto": "Acab tenta escapar à palavra do profeta disfarçando-se, e expõe o aliado.", "origem": "projeto antigo"},
-  {"id": "n12", "v": 34, "texto": "Ao acaso: o homem atira sem mirar; Deus dirige a flecha. Não há disfarce contra a palavra de Deus.", "origem": "projeto antigo"},
-  {"id": "n13", "v": 35, "texto": "O narrador, que tanto condenou Acab, reconhece a sua coragem: mantém-se de pé no carro para não desanimar as tropas.", "origem": "projeto antigo"},
-  {"id": "n14", "v": 38, "texto": "Cumpre-se a palavra de Elias (21,19), embora em Samaria e não em Jezrael.", "origem": "projeto antigo"},
-  {"id": "n15", "v": 39, "texto": "A casa de marfim: um palácio decorado com placas de marfim esculpido, das quais os arqueólogos encontraram muitas em Samaria. Amós condenará esse luxo (Amós 3,15).", "origem": "projeto antigo"},
-  {"id": "n16", "v": 49, "texto": "Josafá tenta renovar o comércio marítimo de Salomão, sem sucesso. As Crônicas atribuem o naufrágio à aliança com o rei de Israel (2 Crônicas 20,35-37).", "origem": "projeto antigo"},
-  {"id": "n17", "v": 52, "texto": "A história de Ocozias continua no Segundo Livro dos Reis: a divisão entre os dois livros é artificial, feita pelos tradutores gregos.", "origem": "projeto antigo"}
+  {"id": "n01", "v": 2, "texto": "Josafá era rei de Judá, o reino do Sul. Depois de muitas guerras entre os dois reinos, Josafá e Acab eram agora aliados.", "origem": "revista do projeto antigo (encurtada pelo critério do Gere)"},
+  {"id": "n02", "v": 6, "apos": "quatrocentos homens", "texto": "Eram profetas a serviço da corte do rei de Israel.", "origem": "revista do projeto antigo (encurtada pelo critério do Gere)"},
+  {"id": "n03", "v": 8, "apos": "filho de Jemla", "texto": "Não é o profeta Miqueias cujo livro está na Bíblia, que viveu mais de um século depois.", "origem": "revista do projeto antigo (encurtada pelo critério do Gere)"},
+  {"id": "n04", "v": 15, "texto": "Miqueias repete por ironia as palavras dos outros profetas, e o rei percebe.", "origem": "revista do projeto antigo (encurtada pelo critério do Gere)"},
+  {"id": "n05", "v": 39, "apos": "casa de marfim", "texto": "Um palácio decorado com placas de marfim esculpido; muitas delas foram encontradas nas escavações de Samaria.", "origem": "revista do projeto antigo (encurtada pelo critério do Gere)"}
  ],
  "comentarios": {}
 }
