@@ -124,7 +124,7 @@
   },
   {
    "v": 23,
-   "t": "Ele perguntou: Por que vais hoje ter com ele? Não é lua nova nem sábado. Ela respondeu: Fica em paz."
+   "t": "Ele perguntou: Por que vais hoje ter com ele? Não é lua nova nem sábado. Ela respondeu: Tudo bem."
   },
   {
    "v": 24,
@@ -224,8 +224,8 @@
   {
    "id": "n01",
    "v": 1,
-   "texto": "A Lei permitia que o devedor insolvente pagasse com o trabalho dos filhos, mas mandava tratá-los como assalariados e libertá-los no ano jubilar (Levítico 25,39-41). Os milagres de Eliseu, contados como pequenas histórias populares, mostram Deus atento aos pobres.",
-   "origem": "projeto antigo"
+   "texto": "A Lei permitia que o devedor que não podia pagar pagasse com o trabalho dos filhos, mas mandava tratá-los como assalariados e libertá-los no ano jubilar (Levítico 25,39-41).",
+   "origem": "projeto antigo, revista (só o contexto)"
   },
   {
    "id": "n02",
@@ -234,40 +234,16 @@
    "origem": "projeto antigo"
   },
   {
-   "id": "n03",
-   "v": 16,
-   "texto": "Como Sara, à qual o Senhor anunciou um filho no mesmo prazo (Gênesis 18,10-14).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n04",
-   "v": 19,
-   "texto": "Talvez uma insolação, no calor da colheita.",
-   "origem": "projeto antigo"
-  },
-  {
    "id": "n05",
    "v": 23,
-   "texto": "Nos dias de festa, costumava-se visitar os profetas. A mulher não conta nada ao marido: vai, com fé silenciosa, ao homem de Deus.",
-   "origem": "projeto antigo"
+   "texto": "Nos dias de festa, costumava-se visitar os profetas.",
+   "origem": "projeto antigo, revista (só o contexto)"
   },
   {
    "id": "n06",
    "v": 29,
-   "texto": "Não saudar ninguém pelo caminho: a missão não admite demora. Jesus dará a mesma ordem aos setenta e dois (Lucas 10,4).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n07",
-   "v": 31,
-   "texto": "O bastão, sem a oração e a presença do profeta, não basta: não há magia.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n08",
-   "v": 34,
-   "texto": "Como Elias com o filho da viúva de Sarepta (1 Reis 17,21): o profeta dá ao menino, por assim dizer, a sua própria vida.",
-   "origem": "projeto antigo"
+   "texto": "Não saudar ninguém pelo caminho: a missão não admite demora.",
+   "origem": "projeto antigo, revista (só o contexto)"
   },
   {
    "id": "n09",
@@ -278,14 +254,8 @@
   {
    "id": "n10",
    "v": 42,
-   "texto": "As primícias eram oferecidas aos sacerdotes; aqui são trazidas ao profeta, num tempo em que o templo de Jerusalém estava longe do reino do Norte.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n11",
-   "v": 44,
-   "texto": "Os pães de cevada, a pergunta do servo e as sobras anunciam a multiplicação dos pães por Jesus, que os Evangelhos contam com as mesmas palavras (João 6,9-13).",
-   "origem": "projeto antigo"
+   "texto": "As primícias eram oferecidas aos sacerdotes; aqui são trazidas ao profeta.",
+   "origem": "projeto antigo, revista (só o contexto)"
   }
  ],
  "comentarios": {}
