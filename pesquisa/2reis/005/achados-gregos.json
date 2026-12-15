@@ -7,7 +7,7 @@
   "titulo_autor": "bispo de Ciro, na Síria; escritor eclesiástico (não é santo)",
   "obra": "Questões sobre o Quarto Livro dos Reinos (Quaestiones in IV Regnorum)",
   "passagem": "Pergunta 19 (ΙΘʹ), parte sobre Naamã",
-  "edicao": "PG 80, 760; texto digital da «Ψηφιακή Πατρολογία» (Univ. do Egeu); marcas de coluna removidas",
+  "edicao": "PG 80, 757–760; texto digital da «Ψηφιακή Πατρολογία» (Univ. do Egeu); marcas de coluna removidas",
   "capitulo": 5,
   "trecho": "1",
   "versiculos": [
@@ -167,31 +167,85 @@
   "direitos": "domínio público"
  },
  {
-  "id": "cirilo-alexandria-lc-4-27-naama-e-as-nacoes",
-  "autor": "São Cirilo de Alexandria",
-  "autor_id": "cirilo-alexandria",
-  "datas": "c. 376–444",
-  "titulo_autor": "bispo de Alexandria, Doutor da Igreja",
-  "obra": "Comentário ao Evangelho de Lucas (Commentarii in Lucam)",
-  "passagem": "Sobre Lc 4,25-27 (PG 72, 544)",
-  "edicao": "PG 72, 544; texto digital da «Ψηφιακή Πατρολογία» (Univ. do Egeu)",
+  "id": "crisostomo-2cor-23-o-servo-de-eliseu-e-a-lepra",
+  "autor": "São João Crisóstomo",
+  "autor_id": "crisostomo",
+  "datas": "c. 349–407",
+  "titulo_autor": "bispo de Constantinopla, Doutor da Igreja",
+  "obra": "Homilias sobre a Segunda Carta aos Coríntios (In epistulam ii ad Corinthios)",
+  "passagem": "Homilia 23, 2",
+  "edicao": "PG 61, 561–562; texto digital da «Ψηφιακή Πατρολογία» (Univ. do Egeu)",
+  "capitulo": 5,
+  "trecho": "2",
+  "versiculos": [
+   20,
+   26,
+   27
+  ],
+  "lingua": "grc",
+  "original": "Ὥστε ὅταν ἴδῃς πλούσιον ἁρπάζοντα πένητα, ἀφεὶς τὸν ἐπηρεαζόμενον, δάκρυσον τὸν ἁρπάζοντα. Ὁ μὲν γὰρ ἀποτίθεται ῥύπον, ὁ δὲ προστρίβεται ῥύπον. Οὕτω καὶ ὁ τοῦ Ἑλισσαίου παῖς ἔπαθεν, ἐπὶ τοῦ Νεεμάν· εἰ γὰρ καὶ μὴ ἥρπασεν, ἀλλὰ τὸ ἐν ἀπάτῃ λαβεῖν, ἀδικία. Τί οὖν γέγονεν; ἔλαβε μετὰ τῆς ἀδικίας καὶ τὴν λέπραν· καὶ ὁ μὲν ἀδικηθεὶς, ὠφελεῖτο, ὁ δὲ ἀδικήσας, τὰ μέγιστα βλάπτεται.",
+  "fonte_url": "http://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/In%20epistulam%20ii%20ad%20Corinthios.pdf",
+  "traducao_pt": "«Por isso, quando vires um rico a arrebatar o bem de um pobre, deixa o que sofre o dano e chora pelo que arrebata. Pois um tira de si a sujeira, e o outro a passa a si mesmo. Assim também sofreu o servo de Eliseu, no caso de Naamã: ainda que não tenha arrebatado, receber com engano é injustiça. Que aconteceu, então? Recebeu com a injustiça também a lepra; e o que foi lesado saiu beneficiado, enquanto o que lesou recebe o maior dano.»",
+  "temas": [
+   "Giezi e a injustiça",
+   "a lepra de quem lesa"
+  ],
+  "resumo": "Crisóstomo: Giezi, que recebeu de Naamã com engano, recebeu com o ganho injusto também a lepra; quem sofre a injustiça sai beneficiado, quem a comete sai gravemente lesado.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "afraates-dem-18-7-giezi-e-os-bens-deste-mundo",
+  "autor": "Afraates, o Sábio Persa",
+  "autor_id": "afraates",
+  "datas": "c. 270–c. 345",
+  "titulo_autor": "bispo e asceta siríaco, o primeiro Padre da Igreja de língua siríaca",
+  "obra": "Demonstrações, 18: Contra os judeus, sobre a virgindade e a santidade (Demonstratio 18)",
+  "passagem": "Demonstração 18, 7",
+  "edicao": "Parisot, Patrologia Syriaca I, 1894; texto do Digital Syriac Corpus (CC BY 4.0)",
+  "capitulo": 5,
+  "trecho": "2",
+  "versiculos": [
+   26,
+   27
+  ],
+  "lingua": "syr",
+  "original": "ܘܚܙܝ ܕܟܕ ܓܚܙܝ ܬܠܡܝܕܗ ܕܐܠܝܫܥ܂ ܐܨܛܠܝ ܪܥܝܢܗ ܥܠ ܥܠܡܐ ܗܢܐ܂ ܘܪܓ ܩܢܝܢܐ ܘܐܢܬܬܐ ܘܒ̈ܢܝܐ܂ ܐܡܪ ܠܗ ܐܠܝܫܥ܂ ܗܢܘ ܙܒܢܐ ܕܬܩܢܐ ܩܢܝܢܐ ܘܟܪ̈ܡܐ ܘܙܝ̈ܬܐ܂ ܡܟܝܠ ܕܥܒܕܬ ܗܕܐ܂ ܓܪܒܗ ܕܢܥܡܢ ܢܠܒܫܝܘܗܝ ܓܚܙܝ܂ ܘܟܘܠܗ ܫܪܒܬܗ ܠܥܠܡ",
+  "fonte_url": "https://syriaccorpus.org/18",
+  "traducao_pt": "«Vê também que Giezi, discípulo de Eliseu, entregou o seu pensamento a este mundo e desejou possessões, mulher e filhos. Eliseu lhe disse: É este o tempo de adquirir posses, vinhas e olivais? Porque fizeste isto, a lepra de Naamã te revista, Giezi, e a toda a tua descendência, para sempre.»",
+  "temas": [
+   "Giezi e o apego ao mundo",
+   "a lepra de Naamã"
+  ],
+  "resumo": "Afraates: Giezi, discípulo de Eliseu, prendeu o coração aos bens deste mundo; por isso o profeta lhe passou a lepra de Naamã, para ele e para a sua descendência.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "afraates-dem-6-13-naama-e-giezi-cristo-e-judas",
+  "autor": "Afraates, o Sábio Persa",
+  "autor_id": "afraates",
+  "datas": "c. 270–c. 345",
+  "titulo_autor": "bispo e asceta siríaco, o primeiro Padre da Igreja de língua siríaca",
+  "obra": "Demonstrações, 6: Sobre os filhos do pacto (Demonstratio 6: De filiis pactionis)",
+  "passagem": "Demonstração 6, 13",
+  "edicao": "Parisot, Patrologia Syriaca I, 1894; texto do Digital Syriac Corpus (CC BY 4.0)",
   "capitulo": 5,
   "trecho": "1",
   "versiculos": [
-   1,
    14,
-   15
+   27
   ],
-  "lingua": "grc",
-  "original": "Ἐπειδὴ γὰρ, ὡς ἔφην, τὰς περὶ αὐτοῦ προφητείας εἰς τέλος ἦχθαι διεβεβαιοῦντό τινες τῶν Ἰουδαίων, ἢ ἐπὶ προφήταις ἁγίοις, ἢ ἐπί τισι τῶν ἐνδόξων παρ' αὐτοῖς γεγονότων, ἀποφέρει χρησίμως αὐτοὺς τῆς τοιαύτης ὑπονοίας, πρὸς μίαν χήραν ἀπεστάλθαι Ἠλίαν εἰπὼν, ἕνα δὲ θεραπεῦσαι λεπρὸν τὸν προφήτην Ἐλισσαῖον, Νεεμὰν τὸν Σύρον· διὰ τούτων τὴν ἐξ ἐθνῶν σημαίνων Ἐκκλησίαν, τὴν μέλλουσαν αὐτὸν ὑποδέχεσθαι, καὶ τῆς λέπρας ἐλευθεροῦσθαι, διὰ τὴν ἀναισθησίαν τοῦ Ἰσραήλ.",
-  "fonte_url": "http://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarii%20in%20Lucam_.pdf",
-  "traducao_pt": "«Como alguns dos judeus afirmavam que as profecias a seu respeito já tinham chegado ao cumprimento, ou em profetas santos, ou em algum dos homens ilustres entre eles, o Senhor, com proveito, os afasta dessa suposição, dizendo que Elias foi enviado a uma só viúva, e que o profeta Eliseu curou um só leproso, Naamã, o sírio. Com isso indicava a Igreja vinda das nações, que havia de recebê-lo e ser libertada da lepra, por causa da insensibilidade de Israel.»",
+  "lingua": "syr",
+  "original": "ܐܠܝܫܥ ܕܟܝ ܠܢܥܡܢ ܓܪܒܐ܂ ܘܦܪܘܩܢ ܕܟܝ ܠܥܣܪܐ [...] ܐܠܝܫܥ ܠܛ ܠܓܚܙܝ ܬܠܡܝܕܗ܂ ܘܦܪܘܩܢ ܠܛ ܠܝܗܘܕܐ ܬܠܡܝܕܗ܂ ܘܒܪܟ ܠܟܠܗܘܢ ܬܠܡ̈ܝܕܘܗܝ",
+  "fonte_url": "https://syriaccorpus.org/6",
+  "traducao_pt": "«Eliseu purificou Naamã da lepra, e o nosso Redentor purificou dez. [...] Eliseu amaldiçoou Giezi, seu discípulo; e o nosso Redentor amaldiçoou Judas, seu discípulo, e abençoou todos os seus outros discípulos.»",
   "temas": [
-   "Naamã, figura das nações",
-   "Lc 4,27"
+   "Naamã e os dez leprosos",
+   "Giezi e Judas"
   ],
-  "resumo": "Cirilo de Alexandria: o único leproso que Eliseu curou foi um estrangeiro, Naamã o sírio, e nele o Senhor indicava a Igreja das nações, curada da lepra enquanto Israel permanecia insensível.",
-  "relevancia": 3,
+  "resumo": "Afraates: Eliseu curou Naamã da lepra, e Cristo dez leprosos; Eliseu amaldiçoou Giezi, seu discípulo, como Cristo a Judas.",
+  "relevancia": 2,
   "direitos": "domínio público"
  }
 ]
