@@ -1,0 +1,94 @@
+{
+ "livro": "1reis",
+ "cap": 16,
+ "estado": "em revisão",
+ "atualizado": "2026-12-14",
+ "trechos": [
+  {"id": "1", "titulo": "A profecia de Jeú contra Baasa", "de": 1},
+  {"id": "2", "titulo": "Ela e Zambri", "de": 8},
+  {"id": "3", "titulo": "Amri, rei de Israel", "de": 21},
+  {"id": "4", "titulo": "Acab, rei de Israel", "de": 29}
+ ],
+ "texto": [
+  {"s": "A profecia de Jeú contra Baasa"},
+  {"v": 1, "t": "A palavra do Senhor foi dirigida a Jeú, filho de Hanani, contra Baasa, nestes termos:"},
+  {"v": 2, "t": "Eu te levantei do pó e te fiz chefe do meu povo Israel; mas tu andaste no caminho de Jeroboão e fizeste pecar o meu povo Israel, irritando-me com os seus pecados."},
+  {"v": 3, "t": "Por isso varrerei Baasa e a sua casa, e tornarei a tua casa semelhante à casa de Jeroboão, filho de Nabat."},
+  {"v": 4, "t": "Os da casa de Baasa que morrerem na cidade, os cães os comerão; e os que morrerem no campo, as aves do céu os comerão."},
+  {"v": 5, "t": "O resto dos feitos de Baasa, tudo o que fez e a sua valentia, não está escrito no livro dos Anais dos Reis de Israel?", "np": 1},
+  {"v": 6, "t": "Baasa adormeceu com seus pais e foi sepultado em Tersa; e seu filho Ela reinou em seu lugar."},
+  {"v": 7, "t": "A palavra do Senhor tinha sido dirigida, por meio do profeta Jeú, filho de Hanani, contra Baasa e contra a sua casa, por todo o mal que ele tinha feito aos olhos do Senhor, irritando-o com as obras das suas mãos e tornando-se semelhante à casa de Jeroboão, e também por ele a ter exterminado."},
+  {"s": "Ela e Zambri"},
+  {"v": 8, "t": "No vigésimo sexto ano de Asa, rei de Judá, Ela, filho de Baasa, começou a reinar sobre Israel em Tersa, e reinou dois anos."},
+  {"v": 9, "t": "Zambri, seu servo, chefe da metade dos carros, conspirou contra ele. Ela estava em Tersa, bebendo e embriagando-se em casa de Arsa, mordomo do palácio em Tersa;"},
+  {"v": 10, "t": "Zambri entrou, feriu-o e o matou, no vigésimo sétimo ano de Asa, rei de Judá, e reinou em seu lugar."},
+  {"v": 11, "t": "Logo que se tornou rei e se sentou no trono, exterminou toda a casa de Baasa: não deixou vivo nenhum homem, nem parente, nem amigo."},
+  {"v": 12, "t": "Assim Zambri exterminou toda a casa de Baasa, segundo a palavra que o Senhor tinha dito contra Baasa por meio do profeta Jeú,"},
+  {"v": 13, "t": "por causa de todos os pecados de Baasa e dos pecados de Ela, seu filho, que eles cometeram e fizeram Israel cometer, irritando o Senhor, Deus de Israel, com os seus ídolos vãos."},
+  {"v": 14, "t": "O resto dos feitos de Ela, tudo o que fez, não está escrito no livro dos Anais dos Reis de Israel?"},
+  {"v": 15, "t": "No vigésimo sétimo ano de Asa, rei de Judá, Zambri reinou sete dias em Tersa. O exército sitiava então Gebeton, cidade dos filisteus.", "np": 1},
+  {"v": 16, "t": "Quando o exército acampado soube que Zambri tinha conspirado e matado o rei, todo o Israel, naquele mesmo dia, no acampamento, proclamou rei de Israel Amri, chefe do exército."},
+  {"v": 17, "t": "Amri, e todo o Israel com ele, subiu de Gebeton e sitiou Tersa."},
+  {"v": 18, "t": "Quando Zambri viu que a cidade ia ser tomada, entrou na torre do palácio real, incendiou o palácio sobre si e morreu no fogo,"},
+  {"v": 19, "t": "por causa dos pecados que tinha cometido, fazendo o que é mau aos olhos do Senhor, andando no caminho de Jeroboão e no pecado que ele tinha feito Israel cometer."},
+  {"v": 20, "t": "O resto dos feitos de Zambri e a conspiração que tramou não estão escritos no livro dos Anais dos Reis de Israel?"},
+  {"s": "Amri, rei de Israel"},
+  {"v": 21, "t": "Então o povo de Israel dividiu-se em dois partidos: metade do povo seguia Tebni, filho de Ginet, para o fazer rei, e a outra metade seguia Amri."},
+  {"v": 22, "t": "Mas o povo que seguia Amri prevaleceu sobre o que seguia Tebni, filho de Ginet; Tebni morreu, e Amri tornou-se rei."},
+  {"v": 23, "t": "No trigésimo primeiro ano de Asa, rei de Judá, Amri começou a reinar sobre Israel, e reinou doze anos; seis anos reinou em Tersa."},
+  {"v": 24, "t": "Depois comprou de Semer o monte de Samaria por dois talentos de prata, fortificou o monte e deu à cidade que construiu o nome de Samaria, do nome de Semer, dono do monte."},
+  {"v": 25, "t": "Amri fez o que é mau aos olhos do Senhor, e procedeu pior que todos os que foram antes dele."},
+  {"v": 26, "t": "Andou em todo o caminho de Jeroboão, filho de Nabat, e no pecado que ele tinha feito Israel cometer, irritando o Senhor, Deus de Israel, com os seus ídolos vãos."},
+  {"v": 27, "t": "O resto dos feitos de Amri e as proezas que realizou não estão escritos no livro dos Anais dos Reis de Israel?"},
+  {"v": 28, "t": "Amri adormeceu com seus pais e foi sepultado em Samaria; e seu filho Acab reinou em seu lugar."},
+  {"s": "Acab, rei de Israel"},
+  {"v": 29, "t": "Acab, filho de Amri, começou a reinar sobre Israel no trigésimo oitavo ano de Asa, rei de Judá; e Acab, filho de Amri, reinou vinte e dois anos sobre Israel, em Samaria."},
+  {"v": 30, "t": "Acab, filho de Amri, fez o que é mau aos olhos do Senhor, mais do que todos os que foram antes dele."},
+  {"v": 31, "t": "Como se fosse pouco andar nos pecados de Jeroboão, filho de Nabat, tomou por mulher Jezabel, filha de Etbaal, rei dos sidônios, e passou a servir a Baal e a adorá-lo."},
+  {"v": 32, "t": "Ergueu um altar a Baal no templo de Baal que construiu em Samaria."},
+  {"v": 33, "t": "Acab fez também um poste sagrado. Acab fez mais para irritar o Senhor, Deus de Israel, do que todos os reis de Israel que foram antes dele."},
+  {"v": 34, "t": "No seu tempo, Hiel, de Betel, reconstruiu Jericó: lançou os alicerces à custa de Abiram, seu primogênito, e pôs as portas à custa de Segub, seu filho mais novo, segundo a palavra que o Senhor tinha dito por meio de Josué, filho de Nun."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 24, "texto": "Samaria será a capital do reino do Norte até a sua queda, em 722 antes de Cristo. As inscrições assírias chamarão Israel, durante muito tempo, «a casa de Amri».", "origem": "revista do projeto antigo (encurtada pelo critério das notas)"},
+  {"id": "n02", "v": 31, "texto": "O casamento selava a aliança com a Fenícia. Jezabel fará do culto de Baal a religião da corte.", "origem": "revista do projeto antigo (encurtada pelo critério das notas)"},
+  {"id": "n03", "v": 34, "texto": "Cumpre-se a maldição de Josué contra quem reconstruísse Jericó (Josué 6,26).", "origem": "revista do projeto antigo (encurtada pelo critério das notas)"}
+ ],
+ "comentarios": {
+  "2": {
+   "temas": [
+    {
+     "id": "zambri",
+     "titulo": "Zambri derruba a casa de Baasa e morre no palácio em chamas",
+     "versiculos": [10, 12, 18, 19],
+     "itens": [
+      {"id": "teodoreto-3reg-zambri-deus-castiga-os-maus-uns-pelos-outros", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Questões sobre os livros dos Reis (Quaestiones in libros Regnorum et Paralipomenon)", "passagem": "comentário a 1 Rs 16 (Baasa, Ela e Zambri) (PG 80, 720-721 (colunas a conferir))", "texto": "«A casa de Jeroboão sofreu a destruição total, segundo a predição de Aías de Silo. […] O mesmo sofreu também Baasa, pois também ele abraçou a mesma impiedade e iniquidade. Ela, filho de Baasa, recebeu o golpe de Zambri; e este, por sua vez, segundo a predição feita, destruiu toda a casa de Baasa. Quando o povo proclamou Zambri rei e ele foi cercado, incendiou a casa em que vivia e morreu queimado com ela. Aprendemos com isso que o Senhor Deus castiga os que vivem na maldade por meio uns dos outros, e entrega o mau a outro pior, servindo-se deles como de carrascos.»", "link": "https://web.archive.org/web/2024id_/https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Quaestiones%20in%20libros%20Regnorum%20et%20Paralipomenon.pdf", "original": "Τοῦ δὲ Ἱεροβοὰμ ὁ οἶκος τὴν πανωλεθρίαν ὑπέμεινε, κατὰ τὴν πρόῤῥησιν Ἀχιὰ τοῦ Σιλωνίτου. [...] Τὰ αὐτὰ δὲ καὶ Βαασὰ πέπονθε. Τὴν αὐτὴν γὰρ καὶ αὐτὸς δυσσέβειαν καὶ παρανομίαν ἠσπάσατο. Κεϊλᾶ δὲ ὁ τούτου παῖς παρὰ Ζαμβρῆ ἐδέξατο τὴν πληγήν. Οὗτος δὲ πάλιν, κατὰ τὴν γεγενημένην πρόῤῥησιν, πάντα τὸν τοῦ Βαασὰ κατέλυσεν οἶκον. Τοῦ δὲ λαοῦ τὸν Ζαμβρῆ χειροτονήσαντος βασιλέα, πολιορκούμενος ὁ Ζαμβρῆ τὸν οἶκον ἐν ᾧ διῆγεν ἐνέπρησε, καὶ σὺν ἐκείνῳ καυθεὶς τετελεύτηκε. Διδασκόμεθα δὲ διὰ τούτων ἡμεῖς, ὡς τοὺς πονηρίᾳ συζῶντας δι' ἀλλήλων Δεσπότης κολάζει Θεός. Καὶ τῷ πονηροτέρῳ τὸν πονηρὸν παραδίδωσιν, οἷόν τισι δημίοις κεχρημένος αὐτοῖς."},
+      {"id": "antonio-sermao-26-zambri-incendeia-o-palacio-a-ira", "autor": "Santo Antônio de Pádua", "sobre": "frade franciscano (1195–1231), pregador, Doutor da Igreja", "obra": "Sermões dominicais e festivos (Sermones dominicales et festivi), 6º domingo depois de Pentecostes", "passagem": "Sermão 26, sobre 1 Rs 16,18-19 (Sermones dominicales et festivi, ed. B. Costa e outros, Pádua, Messaggero, 1979; texto latino em Documenta Catholica Omnia)", "texto": "«Este é aquele homicida Zambri, de quem se diz no terceiro livro dos Reis que entrou no palácio e se queimou com a casa do rei; e morreu nos pecados que cometera, fazendo o mal diante do Senhor (1 Rs 16,18-19). Zambri se interpreta “o que provoca” ou “o que amargura”, e significa o iracundo, que se queima, e à casa real, isto é, a sua alma, comprada com sangue real, com o fogo da ira; e assim, pecando mortalmente, morre diante do Senhor.»", "link": "https://www.documentacatholicaomnia.eu/03d/1195-1231,_Antonius_Patavinus,_Sermo_026_Dominica_VI_Post_Pentecosten,_LT.pdf", "original": "Hic est ille homicida Zamri, de quo dicitur in tertio libro Regum, quod ingressus palatium, succendit se cum domo regia; et mortuus est in peccatis suis, quae peccaverat, faciens malum coram Domino (3 Reg 16, 18-19). Zamri interpretatur iste lacessens vel amaricans, et significat iracundum, qui se et domum regiam, idest animam suam, regio sanguine emptam, igne iracundiae succendit; et sic peccans mortaliter moritur coram Domino."}
+     ]
+    }
+   ]
+  },
+  "4": {
+   "temas": [
+    {
+     "id": "baal",
+     "titulo": "Acab casa com Jezabel e leva Baal para Samaria",
+     "versiculos": [29, 30, 31, 32, 33],
+     "itens": [
+      {"id": "jeronimo-oseias-11-acab-casou-com-jezabel-e-trouxe-baal", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Oseias (Commentaria in Osee)", "passagem": "livro III, sobre Os 11,2 (PL 25, 914)", "texto": "«Nem lhes bastou desprezar os que os chamavam: ainda imolaram a Baal e queimaram incenso aos seus ídolos e simulacros. Lemos que adoraram Baal pela primeira vez sob Acab, rei de Israel, que casou com Jezabel, filha do rei de Sidônia, e transportou para Samaria o ídolo babilônico e fenício.»", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInOs2", "original": "Nec eis suffecit vocantes contemnere, nisi immolarent Baal et sculptilibus suis, sive simulacris adolerent incensum. Adorasse eos Baal primum sub Achab rege Israel legimus, qui Sidonii regis filiam Jezabel duxit uxorem, et Babylonium ac Phoenicis idolum transtulit in Samariam."},
+      {"id": "teodoreto-3reg-q50-que-baal-e-esse", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Questões sobre os livros dos Reis (Quaestiones in libros Regnorum et Paralipomenon)", "passagem": "Pergunta 50 (sobre 1 Rs 16,31-32) (PG 80, 724)", "texto": "«Que Baal é esse de que fala a Escritura? Como disse Josefo, era o deus dos tírios, ao passo que Astarte era a dos sidônios. Isso a Escritura já tinha ensinado ao escrever sobre Salomão: que ele construiu um santuário para Astarte, abominação dos sidônios.»", "link": "https://web.archive.org/web/2024id_/https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Quaestiones%20in%20libros%20Regnorum%20et%20Paralipomenon.pdf", "original": "Τίνα δὲ λέγει τὸν Βαάλ; Ὡς Ἰώσηπος ἔφη, Τυρίων ἦν οὗτος θεός· ἡ δὲ Ἀστάρτη Σιδωνίων. Τοῦτο γὰρ καὶ ἐν τοῖς πρόσθεν ἐδίδαξε τὰ περὶ τοῦ Σολομῶντος συγγράφων, ὅτι τέμενος ᾠκοδόμησε τῇ Ἀστάρτῃ βδελύγματι Σιδωνίων."},
+      {"id": "ruperto-miqueias-1-samaria-nasceu-prostituida-a-baal", "autor": "Ruperto de Deutz", "sobre": "abade beneditino (c. 1075–1129), teólogo", "obra": "Comentário aos doze profetas menores (Commentaria in duodecim prophetas minores)", "passagem": "sobre Mq 1,7 (PL 168, 447)", "texto": "«[…] mas, na verdade, foi meretriz, porque, como atesta a história do livro dos Reis, Samaria, a mesma metrópole, nasceu como que de uma fornicação, isto é, foi fundada, e logo que foi fundada prostituiu-se a Baal. […] “Acab, filho de Amri, reinou sobre Israel em Samaria vinte e dois anos. E Acab, filho de Amri, fez o mal aos olhos do Senhor, mais do que todos os que o precederam; e não lhe bastou andar nos pecados de Jeroboão, filho de Nabat: tomou ainda por esposa Jezabel, filha de Etbaal, rei dos sidônios, e foi servir a Baal e o adorou, e pôs um altar no templo de Baal que edificara em Samaria.” […] Com efeito, a alma de Amri, o fundador, foi prostituta, como as dos outros reis que fornicavam com os bezerros de ouro, e Jezabel foi meretriz dos demônios; com ela, a alma de seu marido Acab e todo o povo da cidade nova logo começaram a prostituir-se com Baal.»", "link": "https://mlat.uzh.ch/browser/cps_2.RupTui.CoInDuP", "original": "sed revera meretrix fuit, quia sicut historia libri Regum testatur, metropolis eadem Samaria quasi per fornicationem nata, id est condita fuerat, et statim ut condita fuit, prostituta est Baal. [...] Et regnavit Achab filius Amri super Israel in Samaria viginti et duobus annis. Et fecit Achab filius Amri malum in conspectu Domini super omnes qui fuerunt ante eum, nec suffecit ei ut ambularet in peccatis Heiroboam filii Naboth; insuper duxit uxorem Jezabel filiam Ethbaal regis Sydoniorum, et abiit et servivit Baal, et adoravit eum, et posuit aram in templo Baal, quod aedificaverat in Samaria. [...] Profecto enim et anima conditoris Amri meretrix fuit, ut caeterorum regum fornicantium cum vitulis aureis, et Jezabel meretrix daemonum fuit, cum qua et anima viri ejus Achab, et universa novae civitatis plebs statim coepit meretricari cum Baal."}
+     ]
+    },
+    {
+     "id": "jerico",
+     "titulo": "Hiel reconstrói Jericó à custa do primogênito e do caçula",
+     "versiculos": [34],
+     "itens": [
+      {"id": "pedro-de-blois-sermao-62-hiel-reconstruiu-jerico", "autor": "Pedro de Blois", "sobre": "arcediago de Bath e escritor eclesiástico (c. 1130–1211), autor de cartas e tratados espirituais", "obra": "Sermões (Sermones), sermão 62, aos claustrais", "passagem": "sermão 62 (PL 207, 741-742)", "texto": "«“Maldito o que reconstruir Jericó.” Lê-se que Hiel, de Betel, reconstruiu Jericó, mas, ao assentar a primeira porta, morreu-lhe o primogênito, e, ao pôr a última, morreu o mais novo dos seus filhos; porque, desde que alguém volta às afeições do mundo, o bem que tivesse feito, no século ou no claustro, perde-se e se anula. Dessas portas diz o profeta: “Da primeira porta virá o clamor, e da segunda, o lamento.”»", "link": "https://mlat.uzh.ch/browser/cps_2.PetBle.Sermon50", "original": "Maledictus, inquit, qui reaedificabit Jericho. Hiel de Bethel legitur reaedificasse Jericho; sed in constructione primae portae mortuus est primogenitus, et in porta novissima mortuus est filiorum suorum novissimus, quia ex quo quis ad mundanos affectus regreditur, si quid boni vel in saeculo fecerat, vel in claustro, deperit et cassatur. De illis portis dicit propheta: A prima porta erit clamor, et a secunda ululatus."}
+     ]
+    }
+   ]
+  }
+ }
+}
