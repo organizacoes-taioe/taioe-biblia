@@ -1,121 +1,87 @@
 {
  "livro": "2reis",
  "cap": 1,
- "estado": "em preparo",
+ "estado": "em revisão",
  "atualizado": "2026-12-15",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "Ocozias consulta Belzebu",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "Elias e os chefes de cinquenta",
-   "de": 9
-  }
+  {"id": "1", "titulo": "Ocozias consulta Belzebu", "de": 1},
+  {"id": "2", "titulo": "Elias e os chefes de cinquenta", "de": 9}
  ],
  "texto": [
-  {
-   "s": "Ocozias consulta Belzebu"
-  },
-  {
-   "v": 1,
-   "t": "Depois da morte de Acab, Moab revoltou-se contra Israel."
-  },
-  {
-   "v": 2,
-   "t": "Ocozias caiu pela grade do seu quarto de cima, em Samaria, e ficou doente. Então enviou mensageiros, dizendo-lhes: Ide consultar Belzebu, deus de Acaron, para saber se sobreviverei a esta doença."
-  },
-  {
-   "v": 3,
-   "t": "Mas o anjo do Senhor disse a Elias, o tesbita: Levanta-te, sobe ao encontro dos mensageiros do rei de Samaria e dize-lhes: Acaso não há Deus em Israel, para irdes consultar Belzebu, deus de Acaron?"
-  },
-  {
-   "v": 4,
-   "t": "Por isso assim diz o Senhor: Não descerás da cama a que subiste, mas certamente morrerás. E Elias partiu."
-  },
-  {
-   "v": 5,
-   "t": "Os mensageiros voltaram a Ocozias, e ele lhes perguntou: Por que voltastes?",
-   "np": 1
-  },
-  {
-   "v": 6,
-   "t": "Eles responderam: Um homem veio ao nosso encontro e nos disse: Ide, voltai ao rei que vos enviou e dizei-lhe: Assim diz o Senhor: Acaso não há Deus em Israel, para mandares consultar Belzebu, deus de Acaron? Por isso não descerás da cama a que subiste, mas certamente morrerás."
-  },
-  {
-   "v": 7,
-   "t": "Ele lhes perguntou: Qual era o aspecto do homem que veio ao vosso encontro e vos disse essas palavras?"
-  },
-  {
-   "v": 8,
-   "t": "Eles responderam: Era um homem vestido de pelos, com um cinto de couro à cintura. Ele disse: É Elias, o tesbita!"
-  },
-  {
-   "s": "Elias e os chefes de cinquenta"
-  },
-  {
-   "v": 9,
-   "t": "O rei enviou-lhe um chefe de cinquenta com os seus cinquenta homens. Ele subiu até Elias, que estava sentado no alto do monte, e disse-lhe: Homem de Deus, o rei ordena: Desce!"
-  },
-  {
-   "v": 10,
-   "t": "Elias respondeu ao chefe de cinquenta: Se sou homem de Deus, desça fogo do céu e te devore, a ti e aos teus cinquenta! E desceu fogo do céu e o devorou, a ele e aos seus cinquenta."
-  },
-  {
-   "v": 11,
-   "t": "O rei tornou a enviar-lhe outro chefe de cinquenta com os seus cinquenta homens, e este lhe disse: Homem de Deus, assim diz o rei: Desce depressa!"
-  },
-  {
-   "v": 12,
-   "t": "Elias respondeu-lhes: Se sou homem de Deus, desça fogo do céu e te devore, a ti e aos teus cinquenta! E desceu fogo de Deus do céu e o devorou, a ele e aos seus cinquenta."
-  },
-  {
-   "v": 13,
-   "t": "O rei enviou ainda um terceiro chefe de cinquenta com os seus cinquenta homens. Este subiu e, chegando, dobrou os joelhos diante de Elias e suplicou-lhe: Homem de Deus, que a minha vida e a vida destes cinquenta servos teus sejam preciosas aos teus olhos!"
-  },
-  {
-   "v": 14,
-   "t": "Desceu fogo do céu e devorou os dois primeiros chefes de cinquenta com os seus homens; mas agora, peço-te, tem piedade da minha vida!"
-  },
-  {
-   "v": 15,
-   "t": "O anjo do Senhor disse a Elias: Desce com ele; não tenhas medo dele. Elias levantou-se e desceu com ele até o rei,"
-  },
-  {
-   "v": 16,
-   "t": "e disse-lhe: Assim diz o Senhor: Porque enviaste mensageiros para consultar Belzebu, deus de Acaron, como se não houvesse Deus em Israel para consultar a sua palavra, não descerás da cama a que subiste, mas certamente morrerás."
-  },
-  {
-   "v": 17,
-   "t": "E Ocozias morreu, segundo a palavra do Senhor que Elias tinha dito. Jorão, seu irmão, reinou em seu lugar, no segundo ano de Jorão, filho de Josafá, rei de Judá, porque Ocozias não tinha filho.",
-   "np": 1
-  },
-  {
-   "v": 18,
-   "t": "O resto dos feitos de Ocozias, o que ele fez, não está escrito no livro dos Anais dos Reis de Israel?"
-  }
+  {"s": "Ocozias consulta Belzebu"},
+  {"v": 1, "t": "Depois da morte de Acab, Moab revoltou-se contra Israel."},
+  {"v": 2, "t": "Ocozias caiu pela grade do seu quarto de cima, em Samaria, e ficou doente. Então enviou mensageiros, dizendo-lhes: Ide consultar Belzebu, deus de Acaron, para saber se sobreviverei a esta doença."},
+  {"v": 3, "t": "Mas o anjo do Senhor disse a Elias, o tesbita: Levanta-te, sobe ao encontro dos mensageiros do rei de Samaria e dize-lhes: Acaso não há Deus em Israel, para irdes consultar Belzebu, deus de Acaron?"},
+  {"v": 4, "t": "Por isso assim diz o Senhor: Não descerás da cama a que subiste, mas certamente morrerás. E Elias partiu."},
+  {"v": 5, "t": "Os mensageiros voltaram a Ocozias, e ele lhes perguntou: Por que voltastes?", "np": 1},
+  {"v": 6, "t": "Eles responderam: Um homem veio ao nosso encontro e nos disse: Ide, voltai ao rei que vos enviou e dizei-lhe: Assim diz o Senhor: Acaso não há Deus em Israel, para mandares consultar Belzebu, deus de Acaron? Por isso não descerás da cama a que subiste, mas certamente morrerás."},
+  {"v": 7, "t": "Ele lhes perguntou: Qual era o aspecto do homem que veio ao vosso encontro e vos disse essas palavras?"},
+  {"v": 8, "t": "Eles responderam: Era um homem vestido de pelos, com um cinto de couro à cintura. Ele disse: É Elias, o tesbita!"},
+  {"s": "Elias e os chefes de cinquenta"},
+  {"v": 9, "t": "O rei enviou-lhe um chefe de cinquenta com os seus cinquenta homens. Ele subiu até Elias, que estava sentado no alto do monte, e disse-lhe: Homem de Deus, o rei ordena: Desce!"},
+  {"v": 10, "t": "Elias respondeu ao chefe de cinquenta: Se sou homem de Deus, desça fogo do céu e te devore, a ti e aos teus cinquenta! E desceu fogo do céu e o devorou, a ele e aos seus cinquenta."},
+  {"v": 11, "t": "O rei tornou a enviar-lhe outro chefe de cinquenta com os seus cinquenta homens, e este lhe disse: Homem de Deus, assim diz o rei: Desce depressa!"},
+  {"v": 12, "t": "Elias respondeu-lhes: Se sou homem de Deus, desça fogo do céu e te devore, a ti e aos teus cinquenta! E desceu fogo de Deus do céu e o devorou, a ele e aos seus cinquenta."},
+  {"v": 13, "t": "O rei enviou ainda um terceiro chefe de cinquenta com os seus cinquenta homens. Este subiu e, chegando, dobrou os joelhos diante de Elias e suplicou-lhe: Homem de Deus, que a minha vida e a vida destes cinquenta servos teus sejam preciosas aos teus olhos!"},
+  {"v": 14, "t": "Desceu fogo do céu e devorou os dois primeiros chefes de cinquenta com os seus homens; mas agora, peço-te, tem piedade da minha vida!"},
+  {"v": 15, "t": "O anjo do Senhor disse a Elias: Desce com ele; não tenhas medo dele. Elias levantou-se e desceu com ele até o rei,"},
+  {"v": 16, "t": "e disse-lhe: Assim diz o Senhor: Porque enviaste mensageiros para consultar Belzebu, deus de Acaron, como se não houvesse Deus em Israel para consultar a sua palavra, não descerás da cama a que subiste, mas certamente morrerás."},
+  {"v": 17, "t": "E Ocozias morreu, segundo a palavra do Senhor que Elias tinha dito. Jorão, seu irmão, reinou em seu lugar, no segundo ano de Jorão, filho de Josafá, rei de Judá, porque Ocozias não tinha filho.", "np": 1},
+  {"v": 18, "t": "O resto dos feitos de Ocozias, o que ele fez, não está escrito no livro dos Anais dos Reis de Israel?"}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "O Segundo Livro dos Reis continua o primeiro sem interrupção: vai do reinado de Ocozias à queda de Jerusalém e ao exílio da Babilônia, em 587 antes de Cristo.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 2,
-   "texto": "Belzebu: deformação zombeteira («senhor das moscas») do nome Baal-Zebul, «Baal príncipe», o deus venerado em Acaron, cidade dos filisteus.",
-   "origem": "projeto antigo, revista (só o contexto)"
-  },
-  {
-   "id": "n06",
-   "v": 17,
-   "texto": "Dois reis do mesmo nome, Jorão, reinavam então, um em Israel e outro em Judá.",
-   "origem": "projeto antigo, revista (só o contexto)"
-  }
+  {"id": "n01", "v": 1, "texto": "O Segundo Livro dos Reis continua o primeiro sem interrupção: vai do reinado de Ocozias à queda de Jerusalém e ao exílio da Babilônia, em 587 antes de Cristo.", "origem": "projeto antigo"},
+  {"id": "n02", "v": 2, "texto": "Belzebu: deformação zombeteira («senhor das moscas») do nome Baal-Zebul, «Baal príncipe», o deus venerado em Acaron, cidade dos filisteus.", "origem": "projeto antigo, revista (só o contexto)"},
+  {"id": "n06", "v": 17, "texto": "Dois reis do mesmo nome, Jorão, reinavam então, um em Israel e outro em Judá.", "origem": "projeto antigo, revista (só o contexto)"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "belzebu",
+     "titulo": "«Não há Deus em Israel?»: o rei que consulta Belzebu, o deus das moscas",
+     "versiculos": [2, 3, 4, 6],
+     "itens": [
+      {"id": "teodoreto-4reg-3-a-mosca-feita-deus", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Questões sobre o Quarto Livro dos Reinos (Quaestiones in IV Regnorum)", "passagem": "Pergunta 3 (Γʹ), segunda parte (PG 80, 745–748; texto digital da «Ψηφιακή Πατρολογία» (Univ. do Egeu); marcas de coluna removidas)", "texto": "«É de lamentar a insensatez dos ímpios. Pois não deificaram apenas os maiores animais, mas também os menores e mais desprezíveis, cheios de imundície. Que há de mais repugnante que uma mosca? E, no entanto, proclamaram deus a sua imagem; deixando o Deus verdadeiro, interrogavam a sua efígie sobre a vida; e daquela que, viva, afastam com leques, é a figura que chamaram deus.»", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Quaestiones%20in%20libros%20Regnorum%20et%20Paralipomenon.pdf", "original": "Ἄξιον δὲ θρηνῆσαι τῶν δυσσεβῶν τὴν ἀλογίαν. Οὐ γὰρ μόνον τὰ μέγιστα τῶν ζώων ἐθεοποίησαν, ἀλλὰ καὶ τὰ σμικρότατα καὶ εὐτελέστατα, καὶ μύσους μεστά. Τί γὰρ μυσαρώτερον μυίας; Ἀλλ' ὅμως τὴν εἰκόνα ταύτης θεὸν ἀνηγόρευσαν, καὶ τὸν ὄντως καταλελοιπότες Θεὸν, τὸ αὐτῆς ἴνδαλμα περὶ ζωῆς ἐπηρώτων· καὶ ἣν ζῶσαν ταῖς ῥιπίσιν ἐλαύνουσι, ταύτης τὸν τύπον θεὸν προσηγόρευσαν."},
+      {"id": "tomas-super-mt-12-belzebu-o-deus-de-acaron-das-moscas", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário ao Evangelho de Mateus (Super Evangelium Matthaei)", "passagem": "cap. 12, sobre Mt 12,24 (texto latino do Corpus Thomisticum)", "texto": "««Este não expulsa os demônios senão por Belzebu», que é o deus de Acaron (2 Reis 1,16), chamado deus das moscas por causa do ritual torpíssimo de sangue imolado, que atraía muitas moscas. Por isso julgavam que ele era o demônio, príncipe dos demônios.»", "link": "https://www.corpusthomisticum.org/cml0619.html", "original": "Hic non eiicit Daemonia, nisi in Beelzebub, qui est Deus Accaron, ut habetur IV Reg. I, 16, qui dicitur Deus muscarum propter turpissimum ritum sanguinis immolatitii, ratione cuius multae muscae congregabantur. Ideo credebant illum Daemonem principem Daemoniorum"},
+      {"id": "tomas-suma-ii-ii-174-5-ad4-deus-responde-por-elias", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Suma teológica (Summa theologiae)", "passagem": "II-II, q. 174, a. 5, ad 4 (texto latino do Corpus Thomisticum)", "texto": "«Embora os demônios não possam evocar a alma de um santo nem obrigá-la a coisa alguma, pode acontecer, por virtude divina, que, quando se consulta o demônio, o próprio Deus anuncie a verdade por meio de um mensageiro seu, como respondeu a verdade, por Elias, aos mensageiros do rei que eram enviados a consultar o deus de Acaron, como se vê em 2 Reis 1.»", "link": "https://www.corpusthomisticum.org/sth3171.html", "original": "Quia etsi Daemones animam alicuius sancti evocare non possunt, neque cogere ad aliquid agendum; potest tamen hoc fieri divina virtute ut, dum Daemon consulitur, ipse Deus per suum nuntium veritatem enuntiat, sicut per Eliam veritatem respondit nuntiis regis qui mittebantur ad consulendum Deum Accaron, ut habetur IV Reg. I."}
+     ]
+    },
+    {
+     "id": "cinto",
+     "titulo": "O homem peludo com o cinto de couro: o hábito de Elias que passa a João Batista",
+     "versiculos": [8],
+     "itens": [
+      {"id": "crisostomo-mt-10-a-veste-de-joao-e-elias", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Homilias sobre o Evangelho de Mateus (In Matthaeum)", "passagem": "Homilia 10, 3-4 (sobre Mt 3,4) (PG 57, 188–189; texto digital da «Ψηφιακή Πατρολογία» (Univ. do Egeu))", "texto": "«“João tinha a sua veste de pelos de camelo e um cinto de couro à volta dos rins.” […] Era admirável e inesperado ver num corpo humano tamanha austeridade; e isso atraía ainda mais os judeus, que viam nele o grande Elias e eram levados, pelo que viam, à memória daquele bem-aventurado; e também a um assombro maior. Pois Elias era alimentado nas cidades e nas casas, mas este habitou sempre o deserto, desde a infância.»", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/In%20Matthaeum.pdf", "original": "Αὐτὸς δὲ ὁ Ἰωάννης εἶχε τὸ ἔνδυμα αὐτοῦ ἀπὸ τριχῶν καμήλου, καὶ ζώνην δερματίνην περὶ τὴν ὀσφὺν αὐτοῦ. [...] Καὶ γὰρ ἦν θαυμαστὸν καὶ παράδοξον ἐν ἀνθρωπίνῳ σώματι τοσαύτην καρτερίαν ἰδεῖν· ὃ δὴ καὶ τοὺς Ἰουδαίους μᾶλλον ἐφείλκετο, τὸν μέγαν Ἠλίαν ἐν αὐτῷ βλέποντας, καὶ πρὸς τὴν τοῦ μακαρίου μνήμην ἐκείνου παραπεμπομένους ἐκ τῶν ὁρωμένων τότε· μᾶλλον δὲ καὶ πρὸς πλείονα ἔκπληξιν. Ἐκεῖνος μὲν γὰρ καὶ ἐν πόλεσι καὶ ἐν οἰκίαις ἐτρέφετο, οὗτος δὲ δι' ὅλου τὴν ἔρημον ᾤκησεν ἐκ σπαργάνων αὐτῶν."},
+      {"id": "afraates-dem-6-13-elias-e-joao-o-cinto-de-couro", "autor": "Afraates, o Sábio Persa", "sobre": "bispo e asceta siríaco (c. 270–c. 345), o primeiro Padre da Igreja de língua siríaca", "obra": "Demonstrações, 6: Sobre os filhos do pacto (Demonstratio 6: De filiis pactionis)", "passagem": "Demonstração 6, 13 (Parisot, Patrologia Syriaca I, 1894; texto do Digital Syriac Corpus (CC BY 4.0))", "texto": "«E como Elias habitava no Horeb, assim também João, conduzido pelo Espírito de Deus, habitava nos desertos, nos montes e nas cavernas. Elias era sustentado por pássaros, e João comia gafanhotos, que voam. Elias tinha um cinto de couro atado aos rins, e João tinha um cinto de couro atado aos rins. Jezabel perseguiu Elias, e Herodíades perseguiu João. Elias repreendeu Acab, e João repreendeu Herodes.»", "link": "https://syriaccorpus.org/6", "original": "ܘܐܝܟ ܕܐܠܝܐ ܒܚܘܪܒܐ ܥܡܪ ܗܘܐ܂ ܗܟܢܐ ܐܦ ܝܘܚܢܢ܂ ܪܘܚܗ ܕܐܠܗܐ ܕܒܪܬܗ܂ ܘܒܚܘܪܒܐ ܘܒܛܘܪ̈ܐ ܘܒܡܥܪ̈ܐ ܥܡܪ ܗܘܐ܂ ܐܠܝܐ ܦܪܚܬܐ ܬܪܣܝܬܗ܂ ܘܝܘܚܢܢ ܩܡ̈ܨܐ ܕܦܪܚܝܢ ܐܟܠ ܗܘܐ܂ ܐܠܝܐ ܩܡܪܐ ܕܡܫܟܐ ܐܣܝܪ ܗܘܐ ܒܚܨ̈ܘܗܝ܂ ܘܝܘܚܢܢ ܥܪܩܬܐ ܕܡܫܟܐ ܐܣܝܪ ܗܘܐ ܒܚܨ̈ܘܗܝ܂ ܠܐܠܝܐ ܪܕܦܬܗ ܐܝܙܒܠ܂ ܘܠܝܘܚܢܢ ܪܕܦܬܗ ܗܪܘܕܝܐ܂ ܐܠܝܐ ܐܟܣ ܠܐܚܒ܂ ܘܝܘܚܢܢ ܐܟܣ ܠܗܪܘܕܣ"},
+      {"id": "cassiano-institutas-1-2-elias-vir-peludo-cinto-de-couro", "autor": "São João Cassiano", "sobre": "monge e abade em Marselha (c. 360–c. 435), mestre da vida monástica", "obra": "Instituições cenobíticas (De coenobiorum institutis)", "passagem": "livro I, 2 (PL 49, 61-63)", "texto": "«O monge, como soldado de Cristo sempre em posição de combate, deve andar continuamente com os rins cingidos. A autoridade das divinas Escrituras mostra que usaram este hábito também aqueles que, no Antigo Testamento, lançaram os primeiros fundamentos desta profissão, Elias e Eliseu: […] Pois, voltando a ele os mensageiros e referindo-lhe a sentença do profeta, o rei perguntou de que figura e de que hábito era o homem que lhes saíra ao encontro e dissera tais palavras. Um homem, disseram, peludo e cingido nos rins com cinto de couro; e, por esse hábito, logo o rei, reconhecendo o homem de Deus, disse: É Elias, o tesbita: pelo sinal do cinto e pela aparência do corpo peludo e inculto reconheceu sem dúvida o homem de Deus, porque esse sinal próprio do seu modo de vestir, como que impresso nele, o acompanhava sempre entre tantos milhares do povo de Israel. […] Também de João, que foi como o limite sacratíssimo entre o Antigo e o Novo Testamento, fim e começo, sabemos pelo Evangelista: O próprio João tinha uma veste de pelos de camelo e um cinto de couro em torno dos rins.»", "link": "https://mlat.uzh.ch/browser/cps_2.JoaCas.DeCoIn", "original": "Itaque monachum ut militem Christi in procinctu semper belli positum, accinctis lumbis jugiter oportet incedere (Lucae XII). Hoc enim habitu etiam illos ambulasse, qui in veteri Testamento professionis hujus fundavere primordia, Eliam scilicet et Elisaeum, divinarum Scripturarum auctoritate monstratur: [...] Reversos enim ad se nuntios, ac referentes sibi prophetae sententiam, sciscitatus est cujus esset figurae et habitus vir, qui occurrisset eis, et locutus fuisset hujuscemodi verba: Vir, inquiunt, pilosus et zona pellicea accinctus renibus; ex quo habitu confestim rex contemplatus hominem Dei, ait: Elias Thesbites est: zonae videlicet indicio, et hirti incultique corporis specie virum Dei indubitanter agnoscens: eo quod istud ei inter tot Israelitici populi millia commoranti, cultus proprii velut quoddam impressum speciale signum perpetuo cohaereret. [...] De Joanne quoque, qui veteris novique Testamenti velut quidam sacratissimus limes, finis initiumque processit, ita Evangelista narrante cognoscimus: Ipse autem Joannes habebat vestimentum de pilis camelorum, et zonam pelliceam circa lumbos suos."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "fogo",
+     "titulo": "O fogo sobre os chefes de cinquenta: juízo de Deus, não vingança do profeta",
+     "versiculos": [9, 10, 11, 12, 13, 14, 15],
+     "itens": [
+      {"id": "teodoreto-4reg-4-o-fogo-sobre-os-chefes", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Questões sobre o Quarto Livro dos Reinos (Quaestiones in IV Regnorum)", "passagem": "Pergunta 4 (∆ʹ) (PG 80, 748; texto digital da «Ψηφιακή Πατρολογία» (Univ. do Egeu); marcas de coluna removidas)", "texto": "«Alguns acusaram o profeta de crueldade, porque entregou ao fogo do céu os dois chefes de cinquenta com os seus subordinados. Os que acusam o profeta movem a língua contra o Deus do profeta: foi ele mesmo quem enviou o fogo. É temerário, portanto, indignar-se contra as disposições divinas. É preciso reconhecer a justiça da providência divina e que ela com razão castiga os que pecam e beneficia os que a servem. Os chefes de cinquenta e os seus subordinados eram evidentemente cúmplices do propósito de quem os enviara; por isso suportaram os castigos enviados por Deus. O terceiro chefe de cinquenta, porém, adornado de moderação e de fé, e tendo aprendido pela experiência o poder do profeta, usou de palavras brandas e escapou ao castigo.»", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Quaestiones%20in%20libros%20Regnorum%20et%20Paralipomenon.pdf", "original": "Τινὲς ὠμότητα τοῦ προφήτου κατηγόρησαν, ὅτι δὴ τοὺς δύο πεντηκοντάρχους μετὰ τῶν ὑπηκόων οὐρανίῳ πυρὶ παραδέδωκεν. Οἱ τοῦ προφήτου κατηγοροῦντες κατὰ τοῦ Θεοῦ τοῦ προφήτου κινοῦσι τὰς γλώττας· αὐτὸς γὰρ ἐπαφῆκε τὸ πῦρ. Τολμηρὸν τοίνυν ἄγαν τὸ νεμεσῆσαι ταῖς θείαις οἰκονομίαις. Χρὴ γὰρ εἰδέναι τῆς θείας προμηθείας τὸ δίκαιον, καὶ ὡς ἐνδίκως κολάζει τοὺς ἁμαρτάνοντας, καὶ εὐεργετεῖ τοὺς θεραπεύοντας. Δῆλοι δὲ ἦσαν οἱ πεντηκόνταρχοι, καὶ οἱ τούτων ὑπήκοοι, συμβαίνοντες τῷ σκοπῷ τοῦ πεπομφότος. Ὅθεν καὶ τὰς θεηλάτους τιμωρίας ὑπέμειναν. Ὁ γὰρ τρίτος πεντηκόνταρχος, ἐπιεικείᾳ καὶ πίστει κοσμούμενος, καὶ τῇ πείρᾳ μαθὼν τοῦ προφήτου τὴν δύναμιν, ἠπίοις λόγοις χρησάμενος τὴν τιμωρίαν διέφυγεν."},
+      {"id": "gregorio-moralia-4-2-a-sentenca-de-elias-e-o-juizo-de-deus", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Comentário moral a Jó (Moralia in Iob)", "passagem": "livro IV, 2 (PL 75, 639)", "texto": "«Quando os santos pronunciam uma sentença de maldição, não o fazem por desejo de vingança, mas por exame de justiça. Contemplam, por dentro, o sutil juízo de Deus e reconhecem os males que surgem por fora, que devem ferir com a maldição; e, nessa maldição, não pecam, porque não discordam do juízo interior. […] Por isso Pedro, a Simão, que lhe oferecia dinheiro, lançou esta sentença: O teu dinheiro vá contigo para a perdição. […] Assim Elias, aos dois chefes de cinquenta que vinham a ele, disse: Se sou homem de Deus, desça fogo do céu e vos consuma. O desfecho mostrou com que razão de verdade uma e outra sentença se firmou: Simão pereceu em perdição eterna, e as chamas, descendo do alto, consumiram os dois chefes de cinquenta. O efeito que se segue é, pois, testemunho do espírito com que a sentença foi pronunciada.»", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.Morali", "original": "Cum vero sancti viri maledictionis sententiam proferunt, non ad hanc ex voto ultionis, sed ex justitiae examine erumpunt. Intus enim subtile Dei judicium aspiciunt, et mala foras exsurgentia, quia maledicto debeant ferire, cognoscunt; et eo in maledicto non peccant, quo ab interno judicio non discordant. [...] Hinc est quod Petrus in offerentem sibi pecuniam Simonem, sententiam maledictionis intorsit, dicens: Pecunia tua tecum sit in perditionem. [...] Hinc Elias duobus quinquagenariis ad se venientibus dixit: Si homo Dei sum, descendat ignis de coelo, et consumat vos. Quorum utrorumque sententia quanta veritatis ratione convaluit, terminus causae monstravit. Nam et Simon aeterna perditione interiit, et duos quinquagenarios desuper veniens flamma consumpsit. Virtus ergo subsequens testificatur, qua mente maledictionis sententia promitur."},
+      {"id": "gerhoh-salmos-70-13-o-terceiro-chefe-de-cinquenta", "autor": "Gerhoh de Reichersberg", "sobre": "cônego regular, preboste de Reichersberg (1093–1169); escritor eclesiástico, não canonizado", "obra": "Comentário de ouro aos Salmos (Commentarius aureus in Psalmos)", "passagem": "Sl 70,13 (Vulgata) (PL 193, 290)", "texto": "«Eram três os chefes de cinquenta enviados contra Elias pelo rei ímpio de Israel, adorador de Belzebu; dois deles, com os seus cinquenta, foram consumidos quando Elias disse: Se sou homem de Deus, desça fogo do céu e te devore, a ti e aos teus cinquenta. O terceiro chefe de cinquenta não foi consumido, porque, humilde de sentimento, ficou confuso e pediu misericórdia, em vez de provocar a ira. […] Sejam consumidos pelo fogo de uma oração ardentíssima ou pela justa sentença de excomunhão os adversários da minha alma, não para que deixem de existir, mas para que deixem de ser adversários e não possam mais falar mal da minha alma.»", "link": "https://mlat.uzh.ch/browser/cps_2.GerRei.CoAuInP2", "original": "Tres erant quinquagenarii contra Eliam missi ab impio rege Israel cultore Beelzebub, quorum duo cum suis quinquaginta sunt consumpti Elia dicente: «Si homo Dei sum, descendat ignis de coelo, et devoret te, et quinquaginta tuos. Tertius quinquagenarius non est consumptus, quia humiliter sentiens confusus est misericordiam precando, non iram provocando. [...] Consumantur igne ardentissimae orationis vel justa sententia excommunicationis adversarii animae meae, non ut omnino non sint, sed adversarii non sint, nec adversari possint vel detrahere animae meae"}
+     ]
+    },
+    {
+     "id": "espirito",
+     "titulo": "«Não sabeis de que espírito sois»: o fogo de Elias e a mansidão de Cristo",
+     "versiculos": [10, 11, 12],
+     "itens": [
+      {"id": "crisostomo-mt-56-nao-sabeis-de-que-espirito-sois", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Homilias sobre o Evangelho de Mateus (In Matthaeum)", "passagem": "Homilia 56, 4 (sobre Mt 17,1-9) (PG 58, 551–552; texto digital da «Ψηφιακή Πατρολογία» (Univ. do Egeu))", "texto": "«Quando disseram: “Digamos que desça fogo do céu”, e se lembraram de Elias, que o fizera, o Senhor lhes diz: “Não sabeis de que espírito sois”, fazendo-os crescer na paciência diante do mal por meio da diferença do dom recebido. E ninguém pense que censuramos Elias como imperfeito: não é isso o que dizemos, pois ele era sumamente perfeito; mas, nos seus tempos, quando a mente dos homens era mais infantil, também precisavam dessa pedagogia.»", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/In%20Matthaeum.pdf", "original": "Ὅτε γοῦν εἶπον, Εἴπωμεν πῦρ καταβῆναι ἐκ τοῦ οὐρανοῦ, καὶ ἐμνημόνευσαν Ἠλία ὡς τοῦτο πεποιηκότος, φησίν· Οὐκ οἴδατε ποίου πνεύματός ἐστε· εἰς ἀνεξικακίαν αὐτοὺς ἀλείφων διὰ τῆς κατὰ τὸ χάρισμα διαφορᾶς. Καὶ μή τις ἡμᾶς νομιζέτω καταγινώσκειν Ἠλίου, ὡς ἀτελοῦς· οὐ τοῦτό φαμεν· καὶ γὰρ σφόδρα τέλειος ἦν· ἀλλ' ἐν τοῖς καιροῖς τοῖς ἑαυτοῦ, ὅτε παιδικωτέρα ἡ τῶν ἀνθρώπων διάνοια ἦν, καὶ ταύτης ἐδέοντο τῆς παιδαγωγίας."},
+      {"id": "jeronimo-ep-121-5-os-apostolos-querem-imitar-elias", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Carta 121, a Algásia (Epistola 121)", "passagem": "questão 5 (PL 22, 1017)", "texto": "«Os apóstolos, versados na Lei, em que só conheciam a justiça — olho por olho, dente por dente —, procuram vingar a injúria e imitar Elias, a cuja voz o fogo consumira dois chefes de cinquenta soldados, e dizem ao Senhor: Queres que mandemos descer fogo do céu e os consuma? […] Em contraste, o Senhor, que não viera para julgar, mas para salvar, não no poder, mas na humildade, não na glória do Pai, mas na pequenez do homem, repreende-os por não se lembrarem da sua doutrina e da bondade do Evangelho, em que dissera: Se alguém te ferir na face, oferece-lhe também a outra; e: Amai os vossos inimigos.»", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.Episto32", "original": "Denique Apostoli in Lege versati, in qua tantum justitiam noverant, oculum pro oculo, dentem pro dente, ulcisci nituntur injuriam, et imitari Eliam, ad cujus vocem duos pentecontarchos militum ignis absumpserat: dicuntque ad Dominum: Vis, dicimus, ut ignis descendat de coelo, et consumat eos? [...] E regione Dominus, qui non ad judicandum venerat; sed ad salvandum, non in potestate, sed in humilitate, non in Patris gloria, sed in hominis vilitate, increpat eos, quod non meminerint doctrinae suae, et bonitatis Evangelicae, in qua dixerat: Qui te percusserit in maxillam, praebe ei et alteram: Et, Diligite inimicos vestros."},
+      {"id": "bruno-segni-lucas-9-os-apostolos-nao-sabiam-de-que-espirito", "autor": "São Bruno de Segni", "sobre": "bispo e abade de Montecassino (c. 1045–1123)", "obra": "Comentário ao Evangelho de Lucas (Commentaria in Lucam)", "passagem": "sobre Lc 9,54-56 (PL 165, 383)", "texto": "«Quando viram isso, os discípulos Tiago e João disseram: Senhor, queres que mandemos descer fogo do céu e os consuma, como Elias fez? E ele os repreendeu, dizendo: Não sabeis de que espírito sois. O Filho do homem não veio para perder as almas dos homens, mas para salvar. E foram para outra aldeia. Os apóstolos, com efeito, não sabiam de que espírito eram, eles que tanto desejavam vingar-se. Se soubessem que eram servos e discípulos do espírito de piedade, de paciência e de mansidão, jamais, por algum arrebatamento do seu espírito, teriam querido, irados, matar tantos homens. Isto se provou depois, quando rezaram pelos inimigos e perseguidores.»", "link": "https://mlat.uzh.ch/browser/cps_2.BruAst.CoInLu", "original": "Cum vidissent autem discipuli Jacobus et Joannes, dixerunt: Domine, vis, dicimus, ut ignis descendat de coelo, et consumat illos, sicut Elias fecit? Et increpavit dicens: Nescitis cujus spiritus estis. Filius hominis non venit animas hominum perdere, sed salvare. Et abierunt in aliud castellum. Nesciebant enim apostoli cujus spiritus essent, qui se tantopere vindicare cupiebant. Si enim se spiritus pietatis, patientiae, et mansuetudinis servos, et discipulos esse novissent, nequaquam aliqua sui spiritus commotione tot homines, irati occidere voluissent. Hoc enim postea probatum est, cum pro inimicis et persecutoribus orarent."}
+     ]
+    }
+   ]
+  }
+ }
 }

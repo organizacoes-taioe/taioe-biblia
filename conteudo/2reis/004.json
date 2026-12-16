@@ -1,259 +1,178 @@
 {
  "livro": "2reis",
  "cap": 4,
- "estado": "em preparo",
+ "estado": "em revisão",
  "atualizado": "2026-12-15",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "O azeite da viúva",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "A sunamita e o seu filho",
-   "de": 8
-  },
-  {
-   "id": "3",
-   "titulo": "A panela envenenada",
-   "de": 38
-  },
-  {
-   "id": "4",
-   "titulo": "A multiplicação dos pães",
-   "de": 42
-  }
+  {"id": "1", "titulo": "O azeite da viúva", "de": 1},
+  {"id": "2", "titulo": "A sunamita e o seu filho", "de": 8},
+  {"id": "3", "titulo": "A panela envenenada", "de": 38},
+  {"id": "4", "titulo": "A multiplicação dos pães", "de": 42}
  ],
  "texto": [
-  {
-   "s": "O azeite da viúva"
-  },
-  {
-   "v": 1,
-   "t": "A mulher de um dos filhos dos profetas clamou a Eliseu: O teu servo, meu marido, morreu, e tu sabes que o teu servo temia o Senhor; e agora o credor veio para levar os meus dois filhos como escravos."
-  },
-  {
-   "v": 2,
-   "t": "Eliseu lhe disse: Que queres que eu faça por ti? Dize-me: que tens em casa? Ela respondeu: A tua serva não tem nada em casa, senão uma botija de azeite."
-  },
-  {
-   "v": 3,
-   "t": "Ele disse: Vai, pede emprestadas a todos os teus vizinhos vasilhas vazias, e não poucas;"
-  },
-  {
-   "v": 4,
-   "t": "depois entra, fecha a porta atrás de ti e dos teus filhos, e derrama o azeite em todas essas vasilhas; e, à medida que forem ficando cheias, põe-nas de lado."
-  },
-  {
-   "v": 5,
-   "t": "Ela foi e fechou a porta atrás de si e dos filhos: eles lhe traziam as vasilhas, e ela derramava."
-  },
-  {
-   "v": 6,
-   "t": "Quando as vasilhas ficaram cheias, ela disse a um dos filhos: Traze-me mais uma vasilha. Ele respondeu: Não há mais nenhuma. E o azeite parou."
-  },
-  {
-   "v": 7,
-   "t": "Ela foi contá-lo ao homem de Deus, e ele disse: Vai, vende o azeite e paga a tua dívida; e tu e os teus filhos vivereis do resto."
-  },
-  {
-   "s": "A sunamita e o seu filho"
-  },
-  {
-   "v": 8,
-   "t": "Um dia, Eliseu passava por Sunam. Havia ali uma mulher importante, que insistiu com ele para que comesse em sua casa. E, desde então, sempre que passava por ali, ele se hospedava em sua casa para comer."
-  },
-  {
-   "v": 9,
-   "t": "Ela disse ao marido: Tenho reparado que este homem que passa sempre por aqui é um santo homem de Deus."
-  },
-  {
-   "v": 10,
-   "t": "Façamos em cima, no terraço, um pequeno quarto de alvenaria, e ponhamos nele uma cama, uma mesa, uma cadeira e uma lâmpada; assim, quando ele vier à nossa casa, poderá ficar ali."
-  },
-  {
-   "v": 11,
-   "t": "Um dia, Eliseu chegou, retirou-se para o quarto de cima e descansou ali."
-  },
-  {
-   "v": 12,
-   "t": "Disse a Giezi, seu servo: Chama esta sunamita. Ele a chamou, e ela se apresentou diante dele."
-  },
-  {
-   "v": 13,
-   "t": "Eliseu disse a Giezi: Dize-lhe: Tu te deste a todo este trabalho por nossa causa; que posso fazer por ti? Precisas de alguma coisa? Queres que eu fale por ti ao rei ou ao chefe do exército? Ela respondeu: Eu vivo no meio da minha gente."
-  },
-  {
-   "v": 14,
-   "t": "Eliseu perguntou: Que se pode fazer por ela? Giezi respondeu: Ela não tem filho, e o marido é velho."
-  },
-  {
-   "v": 15,
-   "t": "Eliseu disse: Chama-a. Ele a chamou, e ela ficou de pé à porta."
-  },
-  {
-   "v": 16,
-   "t": "Eliseu disse: Por esta época, daqui a um ano, terás um filho nos braços. Ela respondeu: Não, meu senhor, homem de Deus, não enganes a tua serva!"
-  },
-  {
-   "v": 17,
-   "t": "A mulher concebeu e deu à luz um filho, na mesma época, um ano depois, como Eliseu lhe tinha dito."
-  },
-  {
-   "v": 18,
-   "t": "O menino cresceu. Um dia, foi ter com seu pai, junto dos ceifadores,",
-   "np": 1
-  },
-  {
-   "v": 19,
-   "t": "e disse ao pai: Ai, a minha cabeça! Ai, a minha cabeça! O pai disse a um servo: Leva-o à mãe dele."
-  },
-  {
-   "v": 20,
-   "t": "O servo o tomou e o levou à mãe. Ela o teve no colo até o meio-dia, e ele morreu."
-  },
-  {
-   "v": 21,
-   "t": "Ela subiu, deitou-o na cama do homem de Deus, fechou a porta e saiu;"
-  },
-  {
-   "v": 22,
-   "t": "chamou o marido e lhe disse: Manda-me, por favor, um dos servos com uma jumenta; vou correndo ao homem de Deus e volto."
-  },
-  {
-   "v": 23,
-   "t": "Ele perguntou: Por que vais hoje ter com ele? Não é lua nova nem sábado. Ela respondeu: Tudo bem."
-  },
-  {
-   "v": 24,
-   "t": "Mandou selar a jumenta e disse ao servo: Toca, e depressa; não me faças ir devagar, a não ser que eu te mande."
-  },
-  {
-   "v": 25,
-   "t": "Ela partiu e chegou junto do homem de Deus, no monte Carmelo. Quando o homem de Deus a viu ao longe, disse a Giezi, seu servo: Aí vem a sunamita."
-  },
-  {
-   "v": 26,
-   "t": "Corre ao seu encontro e pergunta-lhe: Tudo bem contigo? Tudo bem com o teu marido? Tudo bem com o menino? Ela respondeu: Tudo bem."
-  },
-  {
-   "v": 27,
-   "t": "Mas, quando chegou junto do homem de Deus, no monte, agarrou-se aos seus pés. Giezi aproximou-se para afastá-la, mas o homem de Deus disse: Deixa-a, porque a sua alma está amargurada, e o Senhor me escondeu isso e não me revelou."
-  },
-  {
-   "v": 28,
-   "t": "Ela disse: Acaso pedi um filho ao meu senhor? Não te disse: Não me enganes?"
-  },
-  {
-   "v": 29,
-   "t": "Eliseu disse a Giezi: Cinge os rins, toma o meu bastão na mão e vai. Se encontrares alguém, não o saúdes; e, se alguém te saudar, não lhe respondas. E porás o meu bastão sobre o rosto do menino."
-  },
-  {
-   "v": 30,
-   "t": "Mas a mãe do menino disse: Pela vida do Senhor e pela tua vida, não te deixarei! Então ele se levantou e a seguiu."
-  },
-  {
-   "v": 31,
-   "t": "Giezi tinha ido adiante deles e posto o bastão sobre o rosto do menino; mas não houve voz nem sinal de vida. Voltou ao encontro de Eliseu e lhe disse: O menino não acordou."
-  },
-  {
-   "v": 32,
-   "t": "Eliseu entrou na casa, e eis que o menino estava morto, deitado na sua cama.",
-   "np": 1
-  },
-  {
-   "v": 33,
-   "t": "Entrou, fechou a porta atrás de si e do menino, e orou ao Senhor."
-  },
-  {
-   "v": 34,
-   "t": "Depois subiu na cama e deitou-se sobre o menino, pondo a boca sobre a boca dele, os olhos sobre os olhos dele, as mãos sobre as mãos dele; estendeu-se sobre ele, e o corpo do menino se aqueceu."
-  },
-  {
-   "v": 35,
-   "t": "Depois desceu, andou pela casa de um lado para outro, tornou a subir e estendeu-se sobre ele; e o menino espirrou sete vezes e abriu os olhos."
-  },
-  {
-   "v": 36,
-   "t": "Eliseu chamou Giezi e disse: Chama esta sunamita. Ele a chamou, e ela entrou. Eliseu disse: Toma o teu filho."
-  },
-  {
-   "v": 37,
-   "t": "Ela entrou, lançou-se aos seus pés e prostrou-se por terra; depois tomou o filho e saiu."
-  },
-  {
-   "s": "A panela envenenada"
-  },
-  {
-   "v": 38,
-   "t": "Eliseu voltou a Guilgal. Havia fome no país, e os filhos dos profetas estavam sentados diante dele. Ele disse ao seu servo: Põe a panela grande no fogo e cozinha um caldo para os filhos dos profetas."
-  },
-  {
-   "v": 39,
-   "t": "Um deles saiu ao campo para colher ervas; encontrou uma espécie de trepadeira silvestre e colheu dela coloquíntidas silvestres, até encher o manto. Voltou e cortou-as em pedaços na panela do caldo, sem saber o que eram."
-  },
-  {
-   "v": 40,
-   "t": "Serviram aos homens para comerem; mas, ao provarem o caldo, gritaram: A morte está na panela, homem de Deus! E não puderam comer."
-  },
-  {
-   "v": 41,
-   "t": "Eliseu disse: Trazei farinha. Lançou-a na panela e disse: Serve ao povo, para que coma. E já não havia nada de nocivo na panela."
-  },
-  {
-   "s": "A multiplicação dos pães"
-  },
-  {
-   "v": 42,
-   "t": "Veio de Baal-Salisa um homem, trazendo ao homem de Deus pães das primícias: vinte pães de cevada e trigo novo no seu alforje. Eliseu disse: Dá ao povo, para que coma."
-  },
-  {
-   "v": 43,
-   "t": "Mas o seu servo respondeu: Como posso servir isto a cem homens? Ele repetiu: Dá ao povo, para que coma; porque assim diz o Senhor: Comerão, e ainda sobrará."
-  },
-  {
-   "v": 44,
-   "t": "Ele serviu-lhes; comeram, e ainda sobrou, segundo a palavra do Senhor."
-  }
+  {"s": "O azeite da viúva"},
+  {"v": 1, "t": "A mulher de um dos filhos dos profetas clamou a Eliseu: O teu servo, meu marido, morreu, e tu sabes que o teu servo temia o Senhor; e agora o credor veio para levar os meus dois filhos como escravos."},
+  {"v": 2, "t": "Eliseu lhe disse: Que queres que eu faça por ti? Dize-me: que tens em casa? Ela respondeu: A tua serva não tem nada em casa, senão uma botija de azeite."},
+  {"v": 3, "t": "Ele disse: Vai, pede emprestadas a todos os teus vizinhos vasilhas vazias, e não poucas;"},
+  {"v": 4, "t": "depois entra, fecha a porta atrás de ti e dos teus filhos, e derrama o azeite em todas essas vasilhas; e, à medida que forem ficando cheias, põe-nas de lado."},
+  {"v": 5, "t": "Ela foi e fechou a porta atrás de si e dos filhos: eles lhe traziam as vasilhas, e ela derramava."},
+  {"v": 6, "t": "Quando as vasilhas ficaram cheias, ela disse a um dos filhos: Traze-me mais uma vasilha. Ele respondeu: Não há mais nenhuma. E o azeite parou."},
+  {"v": 7, "t": "Ela foi contá-lo ao homem de Deus, e ele disse: Vai, vende o azeite e paga a tua dívida; e tu e os teus filhos vivereis do resto."},
+  {"s": "A sunamita e o seu filho"},
+  {"v": 8, "t": "Um dia, Eliseu passava por Sunam. Havia ali uma mulher importante, que insistiu com ele para que comesse em sua casa. E, desde então, sempre que passava por ali, ele se hospedava em sua casa para comer."},
+  {"v": 9, "t": "Ela disse ao marido: Tenho reparado que este homem que passa sempre por aqui é um santo homem de Deus."},
+  {"v": 10, "t": "Façamos em cima, no terraço, um pequeno quarto de alvenaria, e ponhamos nele uma cama, uma mesa, uma cadeira e uma lâmpada; assim, quando ele vier à nossa casa, poderá ficar ali."},
+  {"v": 11, "t": "Um dia, Eliseu chegou, retirou-se para o quarto de cima e descansou ali."},
+  {"v": 12, "t": "Disse a Giezi, seu servo: Chama esta sunamita. Ele a chamou, e ela se apresentou diante dele."},
+  {"v": 13, "t": "Eliseu disse a Giezi: Dize-lhe: Tu te deste a todo este trabalho por nossa causa; que posso fazer por ti? Precisas de alguma coisa? Queres que eu fale por ti ao rei ou ao chefe do exército? Ela respondeu: Eu vivo no meio da minha gente."},
+  {"v": 14, "t": "Eliseu perguntou: Que se pode fazer por ela? Giezi respondeu: Ela não tem filho, e o marido é velho."},
+  {"v": 15, "t": "Eliseu disse: Chama-a. Ele a chamou, e ela ficou de pé à porta."},
+  {"v": 16, "t": "Eliseu disse: Por esta época, daqui a um ano, terás um filho nos braços. Ela respondeu: Não, meu senhor, homem de Deus, não enganes a tua serva!"},
+  {"v": 17, "t": "A mulher concebeu e deu à luz um filho, na mesma época, um ano depois, como Eliseu lhe tinha dito."},
+  {"v": 18, "t": "O menino cresceu. Um dia, foi ter com seu pai, junto dos ceifadores,", "np": 1},
+  {"v": 19, "t": "e disse ao pai: Ai, a minha cabeça! Ai, a minha cabeça! O pai disse a um servo: Leva-o à mãe dele."},
+  {"v": 20, "t": "O servo o tomou e o levou à mãe. Ela o teve no colo até o meio-dia, e ele morreu."},
+  {"v": 21, "t": "Ela subiu, deitou-o na cama do homem de Deus, fechou a porta e saiu;"},
+  {"v": 22, "t": "chamou o marido e lhe disse: Manda-me, por favor, um dos servos com uma jumenta; vou correndo ao homem de Deus e volto."},
+  {"v": 23, "t": "Ele perguntou: Por que vais hoje ter com ele? Não é lua nova nem sábado. Ela respondeu: Tudo bem."},
+  {"v": 24, "t": "Mandou selar a jumenta e disse ao servo: Toca, e depressa; não me faças ir devagar, a não ser que eu te mande."},
+  {"v": 25, "t": "Ela partiu e chegou junto do homem de Deus, no monte Carmelo. Quando o homem de Deus a viu ao longe, disse a Giezi, seu servo: Aí vem a sunamita."},
+  {"v": 26, "t": "Corre ao seu encontro e pergunta-lhe: Tudo bem contigo? Tudo bem com o teu marido? Tudo bem com o menino? Ela respondeu: Tudo bem."},
+  {"v": 27, "t": "Mas, quando chegou junto do homem de Deus, no monte, agarrou-se aos seus pés. Giezi aproximou-se para afastá-la, mas o homem de Deus disse: Deixa-a, porque a sua alma está amargurada, e o Senhor me escondeu isso e não me revelou."},
+  {"v": 28, "t": "Ela disse: Acaso pedi um filho ao meu senhor? Não te disse: Não me enganes?"},
+  {"v": 29, "t": "Eliseu disse a Giezi: Cinge os rins, toma o meu bastão na mão e vai. Se encontrares alguém, não o saúdes; e, se alguém te saudar, não lhe respondas. E porás o meu bastão sobre o rosto do menino."},
+  {"v": 30, "t": "Mas a mãe do menino disse: Pela vida do Senhor e pela tua vida, não te deixarei! Então ele se levantou e a seguiu."},
+  {"v": 31, "t": "Giezi tinha ido adiante deles e posto o bastão sobre o rosto do menino; mas não houve voz nem sinal de vida. Voltou ao encontro de Eliseu e lhe disse: O menino não acordou."},
+  {"v": 32, "t": "Eliseu entrou na casa, e eis que o menino estava morto, deitado na sua cama.", "np": 1},
+  {"v": 33, "t": "Entrou, fechou a porta atrás de si e do menino, e orou ao Senhor."},
+  {"v": 34, "t": "Depois subiu na cama e deitou-se sobre o menino, pondo a boca sobre a boca dele, os olhos sobre os olhos dele, as mãos sobre as mãos dele; estendeu-se sobre ele, e o corpo do menino se aqueceu."},
+  {"v": 35, "t": "Depois desceu, andou pela casa de um lado para outro, tornou a subir e estendeu-se sobre ele; e o menino espirrou sete vezes e abriu os olhos."},
+  {"v": 36, "t": "Eliseu chamou Giezi e disse: Chama esta sunamita. Ele a chamou, e ela entrou. Eliseu disse: Toma o teu filho."},
+  {"v": 37, "t": "Ela entrou, lançou-se aos seus pés e prostrou-se por terra; depois tomou o filho e saiu."},
+  {"s": "A panela envenenada"},
+  {"v": 38, "t": "Eliseu voltou a Guilgal. Havia fome no país, e os filhos dos profetas estavam sentados diante dele. Ele disse ao seu servo: Põe a panela grande no fogo e cozinha um caldo para os filhos dos profetas."},
+  {"v": 39, "t": "Um deles saiu ao campo para colher ervas; encontrou uma espécie de trepadeira silvestre e colheu dela coloquíntidas silvestres, até encher o manto. Voltou e cortou-as em pedaços na panela do caldo, sem saber o que eram."},
+  {"v": 40, "t": "Serviram aos homens para comerem; mas, ao provarem o caldo, gritaram: A morte está na panela, homem de Deus! E não puderam comer."},
+  {"v": 41, "t": "Eliseu disse: Trazei farinha. Lançou-a na panela e disse: Serve ao povo, para que coma. E já não havia nada de nocivo na panela."},
+  {"s": "A multiplicação dos pães"},
+  {"v": 42, "t": "Veio de Baal-Salisa um homem, trazendo ao homem de Deus pães das primícias: vinte pães de cevada e trigo novo no seu alforje. Eliseu disse: Dá ao povo, para que coma."},
+  {"v": 43, "t": "Mas o seu servo respondeu: Como posso servir isto a cem homens? Ele repetiu: Dá ao povo, para que coma; porque assim diz o Senhor: Comerão, e ainda sobrará."},
+  {"v": 44, "t": "Ele serviu-lhes; comeram, e ainda sobrou, segundo a palavra do Senhor."}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "A Lei permitia que o devedor que não podia pagar pagasse com o trabalho dos filhos, mas mandava tratá-los como assalariados e libertá-los no ano jubilar (Levítico 25,39-41).",
-   "origem": "projeto antigo, revista (só o contexto)"
-  },
-  {
-   "id": "n02",
-   "v": 13,
-   "texto": "Eu vivo no meio da minha gente: não preciso de proteção, tenho a minha família e a minha terra.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n05",
-   "v": 23,
-   "texto": "Nos dias de festa, costumava-se visitar os profetas.",
-   "origem": "projeto antigo, revista (só o contexto)"
-  },
-  {
-   "id": "n06",
-   "v": 29,
-   "texto": "Não saudar ninguém pelo caminho: a missão não admite demora.",
-   "origem": "projeto antigo, revista (só o contexto)"
-  },
-  {
-   "id": "n09",
-   "v": 39,
-   "texto": "A coloquíntida silvestre é um purgante violento, que pode ser mortal.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n10",
-   "v": 42,
-   "texto": "As primícias eram oferecidas aos sacerdotes; aqui são trazidas ao profeta.",
-   "origem": "projeto antigo, revista (só o contexto)"
-  }
+  {"id": "n01", "v": 1, "texto": "A Lei permitia que o devedor que não podia pagar pagasse com o trabalho dos filhos, mas mandava tratá-los como assalariados e libertá-los no ano jubilar (Levítico 25,39-41).", "origem": "projeto antigo, revista (só o contexto)"},
+  {"id": "n02", "v": 13, "texto": "Eu vivo no meio da minha gente: não preciso de proteção, tenho a minha família e a minha terra.", "origem": "projeto antigo"},
+  {"id": "n05", "v": 23, "texto": "Nos dias de festa, costumava-se visitar os profetas.", "origem": "projeto antigo, revista (só o contexto)"},
+  {"id": "n06", "v": 29, "texto": "Não saudar ninguém pelo caminho: a missão não admite demora.", "origem": "projeto antigo, revista (só o contexto)"},
+  {"id": "n09", "v": 39, "texto": "A coloquíntida silvestre é um purgante violento, que pode ser mortal.", "origem": "projeto antigo"},
+  {"id": "n10", "v": 42, "texto": "As primícias eram oferecidas aos sacerdotes; aqui são trazidas ao profeta.", "origem": "projeto antigo, revista (só o contexto)"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "azeite",
+     "titulo": "O azeite da viúva corre enquanto houver vasilhas vazias",
+     "versiculos": [1, 2, 3, 4, 5, 6, 7],
+     "itens": [
+      {"id": "gregorio-hom-ez-1-3-6-o-azeite-da-viuva-e-os-vasos-vazios", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Homilias sobre Ezequiel (Homiliae in Ezechielem)", "passagem": "livro I, homilia 3, 6 (PL 76, 808)", "texto": "«A palavra da pregação é semente no coração de quem ouve. E o bom ouvinte produz depois grande colheita de ciência daquilo de que recebera, antes, uma pequena semente da língua. […] A isto convém bem o milagre feito por Eliseu em favor da viúva, que, para não perder os dois filhos que o credor lhe queria tirar, obedeceu às palavras do profeta e, do pouco azeite que tinha, derramou em vasilhas vazias, e todas ficaram cheias até o alto, e, com o seu enchimento, a mulher foi quitada da dívida ao credor. […] Obedecendo, porém, às palavras do profeta, isto é, aos preceitos da Sagrada Escritura, derramou do pouco azeite que tinha nas vasilhas vazias, porque, quando as mentes vazias de muitos ouvem da boca de um só mestre um pouco do amor da Divindade, enchem-se, pela graça que transborda, até o alto, com o óleo do amor divino.»", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.HoInEz", "original": "Verbum quippe praedicationis semen in corde audientis est. Et auditor bonus inde profert postmodum magnam messem scientiae, unde parvum prius acceperat semen linguae. [...] Cui rei bene concinit factum in vidua ab Elisaeo propheta miraculum, quae, ne duos filios auferente creditore amitteret, prophetae dictis obedivit, et ex eo quod parum olei habebat, per vasa vacua effudit, quae cuncta post usque ad summum repleta sunt, et ex eorum repletione mulier a creditoris sui debito est soluta. [...] Sed prophetae verbis, id est Scripturae sacrae praeceptis, obediens, ex parvo quod habebat olei vasa vacua infudit, quia dum ab unius ore doctoris parum quid de amore Divinitatis multorum vacuae mentes audiunt, exuberante gratia, unguento divini amoris usque ad summum replentur."},
+      {"id": "bernardo-ascensao-3-7-o-azeite-para-onde-ha-vasos-vazios", "autor": "São Bernardo de Claraval", "sobre": "abade cisterciense (1090–1153), Doutor da Igreja", "obra": "Sermões na Ascensão do Senhor (In ascensione Domini)", "passagem": "sermão 3, 7 (PL 183, 308)", "texto": "«Dessa fonte nasce uma tibieza tão perniciosa: o afeto, isto é, a vontade deles, ainda não foi purificada, e não querem o bem tanto quanto o conhecem, arrastados e seduzidos pela própria cobiça. Amam, com efeito, em sua carne as pequenas consolações da terra, seja em palavra, seja em sinal, seja em ato, seja em outra coisa; e, se por vezes as interrompem, nunca as rompem por completo. Por isso raramente dirigem os seus afetos a Deus, e a sua compunção não é contínua, mas de uma hora, e, para dizer com mais verdade, de um instante. […] A alma sujeita a tais distrações não pode ser enchida pelas visitas do Senhor: quanto mais se esvaziar daquelas, tanto mais será cheia destas; se muito, muito; se pouco, pouco. Ou, se preferes, nunca poderão misturar-se para sempre; pois, onde o azeite não encontra vasilhas vazias, é necessário que pare; e também não se põe vinho novo senão em odres novos, para que ambos se conservem.»", "link": "https://mlat.uzh.ch/browser/cps_2.BerCla.InAsDo", "original": "Inde autem tam perniciosa tepiditas emanat, quia affectus, id est voluntas eorum nondum purgata est, nec bonum sic volunt sicut noverunt, a propria concupiscentia abstracti graviter et illecti. Amant enim in carne sua terrenas consolatiunculas, sive in verbo, sive in signo, sive in facto, sive in aliquo alio; et si haec interrumpunt aliquando, non tamen penitus rumpunt. Inde est quod raro affectiones suas dirigunt in Deum, et eorum compunctio non continua, sed horaria est, et, ut verius dicam, momentanea. [...] Impleri autem visitationibus Domini anima non potest, quae his distractionibus subjacet: et quanto magis illis evacuabitur, tanto amplius istis implebitur; si multum, multum; si parum, parum. Vel certe si magis probas, nunquam istae illis misceri poterunt in aeternum; quia ubi vasa vacua non invenit oleum, stare necesse est; nec mittunt vinum novum nisi in utres novos, ut ambo conserventur."},
+      {"id": "antonio-sermao-57-a-viuda-fecha-a-porta-e-o-oleo", "autor": "Santo Antônio de Pádua", "sobre": "frade franciscano (1195–1231), pregador, Doutor da Igreja", "obra": "Sermões dominicais e festivos (Sermones dominicales et festivi)", "passagem": "sermão 57, 2º domingo depois da oitava da Epifania (documentacatholicaomnia.eu, texto latino)", "texto": "«Por isso se diz no quarto livro dos Reis que, à palavra de Eliseu, a mulher foi, fechou a porta sobre si e sobre os seus filhos (2 Rs 4,5). E Mateus: «Fechada a porta, ora a teu Pai em segredo; e teu Pai, que vê o que está oculto, te recompensará» (Mt 6,6).»", "link": "https://www.documentacatholicaomnia.eu/03d/1195-1231,_Antonius_Patavinus,_Sermo_057_Dominica_II_Post_Octavam_Epiphaniae,_LT.pdf", "original": "Unde dicitur in quarto libro Regum, quod ad verbum Elisei ivit mulier et clausit ostium super se et super filios suos (4 Reg 4, 5). Matthaeus: Clauso, inquit, ostio, ora Patrem tuum in abscondito; et Pater tuus, qui videt in abscondito, reddet tibi (Mt 6, 6)."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "hospitalidade",
+     "titulo": "A sunamita e o quarto do profeta: a hospitalidade que Deus recompensa",
+     "versiculos": [8, 9, 10, 13, 21],
+     "itens": [
+      {"id": "afraates-dem-6-o-quarto-de-eliseu", "autor": "Afraates, o Sábio Persa", "sobre": "bispo e asceta siríaco (c. 270–c. 345), o primeiro Padre da Igreja de língua siríaca", "obra": "Demonstrações, 6: Sobre os filhos do pacto (Demonstratio 6: De filiis pactionis)", "passagem": "Demonstração 6, 5 (Parisot, Patrologia Syriaca I, 1894; texto do Digital Syriac Corpus (CC BY 4.0))", "texto": "«Também Eliseu andou nos passos do seu mestre, e habitou no quarto de cima da sunamita, e era servido pelo seu discípulo. Foi assim, com efeito, que a sunamita falou: O profeta de Deus é santo e passa por nós sempre. Pois convinha à santidade dele que se lhe fizesse um quarto de cima e um serviço nele. E qual foi o serviço no quarto de cima de Eliseu? Apenas uma cama, uma mesa, uma cadeira e uma lâmpada.»", "link": "https://syriaccorpus.org/6", "original": "ܘܐܦ ܐܠܝܫܥ ܗܠܟ ܒܥܩ̈ܒܬܐ ܕܪܒܗ܂ ܘܒܥܠܝܬܐ ܕܫܝܠܘܡܝܬܐ ܥܡܪ ܗܘܐ܂ ܘܡܢ ܬܠܡܝܕܗ ܡܫܬܡܫ ܗܘܐ܂ ܗܟܢܐ ܓܝܪ ܐܡܪܬ ܗܝ ܫܝܠܘܡܝܬܐ܂ ܕܢܒܝܗ ܕܐܠܗܐ ܩܕܝܫ ܗܘ܂ ܘܥܒܪ ܥܠܝܢ ܒܟܠܙܒܢ܂ ܗܟܢܐ ܓܝܪ ܝܐܐ ܠܗ ܠܩܕܝܫܘܬܗ܂ ܕܢܥܒܕ ܠܗ ܥܠܝܬܐ ܘܬܫܡܫܬܐ ܕܒܗ܂ ܘܡܢܐ ܗܘܬ ܬܫܡܫܬܐ ܕܒܥܠܝܬܗ ܕܐܠܝܫܥ܂ ܐܠܐ ܐܢ ܥܪܣܐ ܘܦܬܘܪܐ܂ ܘܟܘܪܣܝܐ ܘܡܢܪܬܐ ܒܠܚܘܕ"},
+      {"id": "pedro-blois-ep-29-a-hospitalidade-da-sunamita", "autor": "Pedro de Blois", "sobre": "arcediago de Bath e escritor eclesiástico (c. 1130–1211), autor de cartas e tratados espirituais", "obra": "Cartas (Epistolae), carta 29, a um abade e à sua comunidade", "passagem": "carta 29 (PL 207, 99)", "texto": "«É palavra do Apóstolo aos Hebreus: Não vos esqueçais da hospitalidade; por ela, alguns agradaram a anjos, que receberam como hóspedes. […] A hospitalidade da sunamita lhe deu um filho, pelas preces de Eliseu, e depois o ressuscitou, morto. À pobre viúva que acolheu Elias como hóspede e o alimentou, derramando-se a graça do céu, nunca mais faltaram o azeite nem a farinha.»", "link": "https://mlat.uzh.ch/browser/cps_2.PetBle.Episto337", "original": "Verbum Apostoli est ad Hebraeos: Hospitalitatem nolite oblivisci: propter hanc enim placuerunt quidam angelis in hospitio receptis. [...] Hospitalitas Sunamitidis dedit ei filium precibus Elisaei, eumdemque mortuum suscitavit. Pauperi viduae, quae Eliam hospitio suscepit et pavit, coelesti gratia influente, postea nec oleum, nec farina defecit."},
+      {"id": "tomas-suma-ii-ii-187-2-ad3-eliseu-e-os-palacios-dos-reis", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Suma teológica (Summa theologiae)", "passagem": "II-II, q. 187, a. 2, ad 3 (texto latino do Corpus Thomisticum)", "texto": "«Frequentar os palácios dos reis por regalos, por glória ou por cobiça não convém aos religiosos; mas convém-lhes ir a eles por causas piedosas. Por isso se diz em 2 Reis 4 que Eliseu disse à mulher: «Tens algum negócio? Queres que eu fale ao rei ou ao chefe do exército?»»", "link": "https://www.corpusthomisticum.org/sth3183.html", "original": "Frequentare palatia regum propter delicias vel gloriam vel cupiditatem, non competit religiosis, sed ea adire propter pias causas competit eis. Unde dicitur IV Reg. IV, quod Eliseus dixit ad mulierem, nunquid habes negotium, et vis ut loquar regi vel principi militiae?"},
+      {"id": "crisostomo-romanos-30-a-mesa-e-a-cama-de-eliseu", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Homilias sobre a Carta aos Romanos (In epistulam ad Romanos)", "passagem": "Homilia 30, 3 (sobre Rm 16,3-5) (PG 60, 666; texto digital da «Ψηφιακή Πατρολογία» (Univ. do Egeu))", "texto": "«Pois a mesa em que o santo comeu, a cadeira em que se sentou e a cama em que se deitou sabem comover o que o hospedou, mesmo depois de ele ter partido. Como pensas que se comovia aquela sunamita, ao entrar no quarto de cima onde se hospedava Eliseu e ao ver a mesa e a cama em que dormia aquele santo? Quanta reverência não recebia dali! Pois não teria deitado ali o menino morto, se não colhesse dali grande proveito.»", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/In%20epistulam%20ad%20Romanos.pdf", "original": "Οἶδε γὰρ καὶ τράπεζα ἐφ' ἧς ὁ ἅγιος ἔφαγε, καὶ καθέδρα ἐφ' ἧς ἐκάθισε, καὶ κλίνη ἐφ' ἧς κατεκλίθη, κατανύξαι τὸν ὑποδεξάμενον, καὶ ἀπελθόντος ἐκείνου. Πῶς γοῦν οἴει τὴν Σωναμῖτιν ἐκείνην κατανύττεσθαι, εἰσελθοῦσαν εἰς τὸ ὑπερῷον ἔνθα κατέμενεν ὁ Ἐλισσαῖος, ὁρῶσαν τὴν τράπεζαν, τὴν κλίνην ἐφ' ἧς ὁ ἅγιος ἐκεῖνος ἐκάθευδε; πόσην ἐντεῦθεν δέχεσθαι τὴν εὐλάβειαν; Οὐδὲ γὰρ ἂν, εἰ μὴ τοῦτο ἦν, ἔῤῥιψεν ἐκεῖ τὸ παιδίον νεκρὸν, εἰ μὴ πολλὴν ἐκεῖθεν ἐκαρποῦτο τὴν ὠφέλειαν."}
+     ]
+    },
+    {
+     "id": "aflita",
+     "titulo": "«Deixa-a, está aflita»: a dor da mãe e o que o Senhor ocultou ao profeta",
+     "versiculos": [27],
+     "itens": [
+      {"id": "crisostomo-salmo-119-deixa-a-pois-esta-aflita", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Exposições sobre os Salmos (Expositiones in Psalmos)", "passagem": "Sobre o Salmo 119 (LXX; 120 no hebraico) (PG 55, 340; texto digital da «Ψηφιακή Πατρολογία» (Univ. do Egeu))", "texto": "«Se o profeta Eliseu, sendo homem, não permite ao discípulo repelir a mulher que se aproxima, mas diz: “Deixa-a, porque a sua alma está em angústia”, nada mais mostrando com isso senão que a aflição tem grande defesa e grande advogado, com muito mais razão Deus não te repelirá, quando te aproximares dele com a alma angustiada.»", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/Expositiones%20in%20Psalmos.pdf", "original": "Εἰ γὰρ ὁ προφήτης Ἐλισσαῖος ἄνθρωπος ὢν, προσιοῦσαν τὴν γυναῖκα οὐκ ἀφίησι τὸν μαθητὴν ἀπώσασθαι, Ἄφες, λέγων, αὐτὴν, ὅτι κατώδυνός ἐστιν ἡ ψυχὴ αὐτῆς· οὐδὲν ἕτερον ἐμφαίνων ἐκ τούτου, ἢ ὅτι ἀπολογίαν ἔχει μεγάλην, καὶ συνηγορίαν τὴν θλίψιν· πολλῷ μᾶλλον ὁ Θεὸς οὐ διακρούσεταί σε μετὰ κατωδύνου ψυχῆς προσιόντα."},
+      {"id": "gregorio-hom-ez-1-1-15-o-senhor-me-ocultou", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Homilias sobre Ezequiel (Homiliae in Ezechielem)", "passagem": "livro I, homilia 1, 15 (PL 76, 792-793)", "texto": "«Às vezes o espírito de profecia falta aos profetas e não está sempre presente à sua mente, para que, quando não o têm, reconheçam que o têm como dom quando o têm. Assim Eliseu, quando impedia que Giezi, o servo, afastasse dos seus pés a sunamita que chorava, disse: Deixa-a, pois a sua alma está em amargura, e o Senhor me ocultou isto e não me revelou.»", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.HoInEz", "original": "Aliquando vero prophetiae spiritus prophetis deest, nec semper eorum mentibus praesto est, quatenus cum hunc non habent, se hunc agnoscant ex dono habere cum habent. Unde Elisaeus cum flentem Sunamitem mulierem a suis pedibus per Giezi puerum avelli prohiberet, dixit: Dimitte illam, anima enim ejus in amaritudine est, et Dominus celavit a me, et non indicavit mihi."}
+     ]
+    },
+    {
+     "id": "nao-saudes",
+     "titulo": "«Não saúdes ninguém pelo caminho»: a pressa de quem leva a obra de Deus",
+     "versiculos": [29],
+     "itens": [
+      {"id": "teodoreto-4reg-17-nao-saudes-ninguem", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Questões sobre o Quarto Livro dos Reinos (Quaestiones in IV Regnorum)", "passagem": "Pergunta 17 (ΙΖʹ) (PG 80, 756; texto digital da «Ψηφιακή Πατρολογία» (Univ. do Egeu); marcas de coluna removidas)", "texto": "«Por que Eliseu, ao enviar Giezi para a ressurreição do menino, lhe ordenou: “Se encontrares alguém no caminho, não o saúdes; e se alguém te saudar, não lhe respondas”? Sabia que ele era ambicioso de honras e vaidoso, e que diria aos que encontrasse no caminho o motivo da sua pressa; ora, a vanglória impede o milagre.»", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Quaestiones%20in%20libros%20Regnorum%20et%20Paralipomenon.pdf", "original": "Τί δήποτε εἰς τὴν ἀνάστασιν τοῦ παιδὸς ἀποστείλας τὸν Γιεζεὶ, παρηγγύησεν αὐτῷ· \"Ἐὰν εὕρῃς τινὰ ἐν τῇ ὁδῷ, μὴ εὐλογήσῃς αὐτόν· καὶ ἐὰν εὐλογήσῃ σέ τις, μὴ ἀποκριθῇς αὐτῷ;\" Ἤδει αὐτὸν φιλότιμον καὶ κενόδοξον, καὶ ὅτι τοῖς κατὰ τὴν ὁδὸν ἐντυγχάνουσι τοῦ δρόμου τὴν αἰτίαν ἐρεῖ· ἡ δὲ κενοδοξία τὴν θαυματουργίαν κωλύει."},
+      {"id": "cirilo-alexandria-lc-10-4-eliseu-e-a-saudacao", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário ao Evangelho de Lucas (Commentarii in Lucam)", "passagem": "Sobre Lc 10,4 (PG 72, 668) (PG 72, 668; texto digital da «Ψηφιακή Πατρολογία» (Univ. do Egeu))", "texto": "«O Senhor não permite sequer ter cuidado com o corpo, quanto mais ocupar-se com o que está fora dele: nem mesmo cuidar de provisões, nem levar algo que ainda não se tenha vestido, como sandálias; manda pôr nele toda a preocupação. Tampouco deixou admitir algum atraso do zelo, pois não consentiu que se fosse retido nem pela saudação de quem se encontrasse. É o que antigamente também Eliseu dizia ao enviado: ir à obra em linha reta e, ainda que o abençoassem, não retribuir a bênção. Pois o desvio para outros é prejuízo para o zelo: que isto, diz, não seja obstáculo ao anúncio, interpondo-se uma conversa no meio e uma demora a pretexto de amizade.»", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarii%20in%20Lucam_.pdf", "original": "Οὐδὲ τὴν περὶ τοῦ σώματος ἔχειν φροντίδα ἐπιτρέπει, μὴ ὅτι περὶ τὰ ἔξω τοῦ σώματος ἀσχολεῖσθαι, ὅπου μηδὲ ἐφοδίων φροντίσαι, μηδὲ ἐπικομίσασθαί τι τῶν οὐκ ἤδη περικειμένων τῷ σώματι, οἷον ὑποδήματα· ἀλλ' ἐπ' αὐτῷ πᾶσαν τίθεσθαι τὴν φροντίδα. Ἀλλ' οὐδὲ τῆς σπουδῆς παρελκυσμόν τινα παρῆκε προσδέξασθαι, μηδὲ ἄχρι τοῦ τῶν συντυγχανόντων ἀσπασμοῦ συγχωρήσας ἀφέλκεσθαι· ὃ καὶ πάλαι ὑπὸ Ἐλισσαίου ἐλέγετο τῷ ἀποσταλέντι, εὐθείᾳ ὁρμῇ ἐπὶ τὸ ἔργον χωρεῖν, καὶ μηδὲ εὐλογοῦντα ἀντευλογεῖν. Ζημία γὰρ τῆς σπουδῆς ἡ πρὸς ἑτέρους ἀπόνευσις· μηδὲ τοῦτο, φησὶν, ἐμπόδιον τοῦ κηρύγματος γένηται, ὁμιλίας ἐν μέσῳ παρεμπιπτούσης, καὶ βραδύτητος προφάσει φιλίας."},
+      {"id": "ambrosio-lc-7-63-nao-saudeis-ninguem-pelo-caminho", "autor": "Santo Ambrósio", "sobre": "bispo de Milão (c. 340–397), Doutor da Igreja", "obra": "Comentário ao Evangelho de Lucas (Expositio Evangelii secundum Lucam)", "passagem": "livro VII, 63 (PL 15, 1715)", "texto": "«Mas considera que não é só isto: Não saudeis ninguém; e não foi por acaso que se acrescentou: pelo caminho. Também Eliseu, quando enviou o seu servo para pôr o bastão sobre o corpo do menino morto, mandou-lhe que não saudasse ninguém pelo caminho; mandava-o ir depressa, para cumprir o ofício de celebrar a ressurreição, e não ser desviado da missão pela conversa de algum que encontrasse. Assim, também aqui não se tira o zelo da saudação, mas se afasta o obstáculo que impediria a devoção: quando se mandam coisas divinas, ponham-se um pouco de lado as humanas. Bela é a saudação, mas mais bela é a execução pronta das coisas divinas, cuja demora muitas vezes trouxe ofensa.»", "link": "https://mlat.uzh.ch/browser/cps_2.AmbMed.ExEvSeL", "original": "Sed considera non hoc esse solum: Neminem salutaveritis: sed non frustra additum, In via. Denique et Elisaeus cum mitteret servum suum, ut baculum ejus poneret supra corpus defuncti pueri, mandavit ei ne in via aliquem salutaret; festinantem enim eum jubebat pergere, ut celebrandae resurrectionis exsequeretur officium, ne confabulatione alicujus obvii, mandato reflecteretur a munere. Ergo et hic non salutationis sedulitas aufertur: sed obstaculum impediendae devotionis aboletur; ut quando divina mandantur, paulisper sequestrentur humana. Pulchra est salutatio, sed pulchrior matura exsecutio divinorum, quae per moram saepe traxit offensam."}
+     ]
+    },
+    {
+     "id": "bastao",
+     "titulo": "O bastão de Giezi não dá vida: é preciso que o profeta venha em pessoa",
+     "versiculos": [27, 29, 30, 31, 32, 33, 34, 35],
+     "itens": [
+      {"id": "agostinho-serm-136-6-o-bastao-e-o-profeta-que-se-encolhe", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Sermões (Sermones), sermão 136, sobre o cego de nascença (Jo 9)", "passagem": "sermão 136, 6 (PL 38, 753-754)", "texto": "«Receba, pois, Giezi, servo de Eliseu, o bastão, como o servo de Deus, Moisés, recebeu a Lei. […] Se a Lei tivesse sido dada para poder dar vida, o menino teria ressuscitado com o bastão; mas, como a Escritura encerrou tudo sob o pecado, ele continua morto. […] Venha, pois, Eliseu, que enviou o bastão por meio do servo para convencer o morto; venha ele mesmo, ele mesmo venha; entre ele mesmo na casa da mulher, suba até o menino, encontre o morto, conforme-se com os membros do morto, não morto, mas vivo. Foi isto que ele fez: pôs rosto sobre rosto, olhos sobre olhos, mãos sobre mãos, pés sobre pés; encolheu-se, contraiu-se; sendo grande, fez-se pequeno. Contraiu-se, por assim dizer, diminuiu-se, pois, existindo em forma de Deus, esvaziou-se, tomando a forma de servo. […] Isto é conformar-se, vivo, com o morto: vir a nós em semelhança de carne de pecado, não em carne de pecado.»", "link": "https://mlat.uzh.ch/browser/cps_2.AugHip.SeDeSc", "original": "Accipiat ergo Giezi servus Elisaei baculum, tanquam Legem acceperit servus Dei Moyses. [...] Si data esset Lex quae posset vivificare, puer resuscitatus esset baculo: sed quia conclusit Scriptura omnia sub peccato, adhuc jacet mortuus. [...] Veniat ergo Elisaeus, qui misit baculum per servum ad convincendum mortuum: veniat ipse, ipse veniat, ipse hospitium mulieris introeat, ascendat ad puerum, inveniat mortuum, conformet se membris mortui, non mortuus, sed vivus. Hoc enim fecit: faciem super faciem, oculos super oculos, manus super manus, vestigia super pedes posuit, coarctavit se, contraxit se, cum magnus esset parvum se fecit. Contraxit se; ut ita dicam, minoravit se. Quia cum in forma Dei esset, exinanivit se, formam servi accipiens. [...] Hoc est conformare se mortuo vivum: venire ad nos in similitudinem carnis peccati, non in carne peccati."},
+      {"id": "bernardo-cantico-2-5-nao-ressuscito-se-o-profeta-nao-descer", "autor": "São Bernardo de Claraval", "sobre": "abade cisterciense (1090–1153), Doutor da Igreja", "obra": "Sermões sobre o Cântico dos Cânticos (Sermones in Cantica canticorum)", "passagem": "sermão 2, 5 (PL 183, 792)", "texto": "«Prove Deus a veracidade dos seus mensageiros (se é que são mensageiros seus) e venha ele mesmo atrás deles, como tantas vezes prometeram, pois sem ele nada podem fazer. Foi enviado o servo, levou o bastão, e ainda não há voz nem vida. Não me levanto, não ressuscito, não me sacudo do pó, não respiro na esperança, se o próprio profeta não descer e me beijar com o beijo da sua boca.»", "link": "https://mlat.uzh.ch/browser/cps_2.BerCla.SeInCaC", "original": "Probet veridicos nuntios suos Deus (si tamen nuntii ejus sunt), et sequatur eos ipse, ut saepius promiserunt, quia sine ipso possunt facere nihil. Misit puerum, tulit baculum, et necdum est vox neque vita. Non surgo, non suscitor, non excutior de pulvere, non respiro in spem, si non propheta ipse descendat, et osculetur me osculo oris sui."},
+      {"id": "hildeberto-sermao-domingo-de-ramos-nao-te-deixarei", "autor": "Hildeberto de Lavardin", "sobre": "bispo de Le Mans e arcebispo de Tours (c. 1056–1133), poeta e pregador", "obra": "Sermões (Sermones), no Domingo de Ramos", "passagem": "sermão no Domingo de Ramos (PL 171, 948)", "texto": "«Para ressuscitar o filho da sunamita, Giezi, precedendo Eliseu, levou o bastão, entrou na casa, e o bastão foi posto sobre o menino; mas não havia nele nem voz nem sentido. Com razão, pois, a mãe do menino segurou os pés de Eliseu, com razão não se afastou de Eliseu, com razão esperou em Eliseu, dizendo: Pela vida do Senhor e pela tua vida, não te deixarei. Eliseu ouviu e atendeu a quem lhe suplicava, desceu e entrou, estendeu-se todo sobre o menino morto e o ressuscitou.»", "link": "https://mlat.uzh.ch/browser/cps_2.HilCen.Sermon36", "original": "Ad suscitandum filium Sunamitis, Giezi praecedens Elizaeum portavit baculum, domum intravit, superpositus est puero baculus; sed non erat puero nec vox, nec sensus. Merito itaque mater pueri pedes Elizaei tenuit, merito ab Elizaeo non discessit, merito in Elizaeo speravit, dicens: « Vivit Dominus, et vivit anima tua, non dimittam te. » Audivit et exaudivit Elizaeus deprecantem, descendit et intravit, totum se super puerum mortuum expandit, et mortuum suscitavit."}
+     ]
+    },
+    {
+     "id": "boca-sobre-boca",
+     "titulo": "Boca sobre boca: Eliseu estendido sobre o menino, figura da Encarnação",
+     "versiculos": [34, 35],
+     "itens": [
+      {"id": "teodoreto-4reg-18-olhos-sobre-olhos", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Questões sobre o Quarto Livro dos Reinos (Quaestiones in IV Regnorum)", "passagem": "Pergunta 18 (ΙΗʹ), segunda parte (PG 80, 756–757; texto digital da «Ψηφιακή Πατρολογία» (Univ. do Egeu); marcas de coluna removidas)", "texto": "«O profeta ajustou os seus próprios membros aos do menino: olhos sobre olhos, boca sobre boca, mãos sobre mãos, para que o morto participasse da vida do vivo, sendo a graça do Espírito quem lhe dava a vida.»", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Quaestiones%20in%20libros%20Regnorum%20et%20Paralipomenon.pdf", "original": "Τὰ δὲ οἰκεῖα αἰσθητήρια τοῖς ἐκείνου προσήρμοσεν, ὀφθαλμοὺς ὀφθαλμοῖς, στόμα στόματι, χεῖρας χερσίν· ἵνα τῆς τοῦ ζῶντος ὁ τεθνεὼς μεταλάβῃ ζωῆς, τῆς πνευματικῆς δηλονότι χάριτος τὴν ζωὴν χορηγούσης."},
+      {"id": "ambrosio-carta-81-5-7-lancou-se-sobre-o-morto", "autor": "Santo Ambrósio", "sobre": "bispo de Milão (c. 340–397), Doutor da Igreja", "obra": "Cartas (Epistolae, classe II), carta 81", "passagem": "carta 81, 5-7 (PL 16, 1274)", "texto": "«Por isso, em Eliseu esteve prefigurado o Senhor, que se lançou sobre o morto para levantá-lo: nisso há um sinal de que Cristo morreu conosco, para ressuscitar por nós. Lançou-se, assim, Cristo até a nossa fragilidade, para nos levantar. Lançou-se, mas não caiu: levantou o companheiro. […] Frio estava o menino; Eliseu o aqueceu com o seu espírito e deu-lhe o calor da vida. Deitou-se com ele, para que o calor do seu repouso, ele que em figura fora sepultado com o menino, o despertasse.»", "link": "https://mlat.uzh.ch/browser/cps_2.AmbMed.EpClIi", "original": "Unde et in Elisaeo figura Domini praecessit, qui projecit se, ut mortuum erigeret: in quo symbolum est, quod nobis Christus commortuus sit, ut nobis resurgeret. Projecit itaque se usque ad nostram Christus fragilitatem, ut nos erigeret. Projecit se, non cecidit, sed erexit consortem. [...] Frigidus erat puer, calefecit eum Elisaeus spiritu suo, dedit ei vitae calorem. Condormivit ei, ut eum calor quietis ejus, qui in symbolo consepultus ei fuerat, excitaret."},
+      {"id": "antonio-sermao-60-eliseu-se-encolhe-sobre-o-menino", "autor": "Santo Antônio de Pádua", "sobre": "frade franciscano (1195–1231), pregador, Doutor da Igreja", "obra": "Sermões dominicais e festivos (Sermones dominicales et festivi)", "passagem": "sermão 60, Santo Estêvão, protomártir (documentacatholicaomnia.eu, texto latino)", "texto": "«Quem quer consolar um enfermo precisa revestir-se do afeto do enfermo. Por isso se diz no quarto livro dos Reis que Eliseu se estendeu sobre o menino, e a carne do menino aqueceu (2 Rs 4,34). O inclinar-se de Eliseu é a Encarnação de Cristo, pela qual recebemos o calor da fé e recuperamos a vida.»", "link": "https://www.documentacatholicaomnia.eu/03d/1195-1231,_Antonius_Patavinus,_Sermo_060_in_Festo_S_Stephani_Protomartyris,_LT.pdf", "original": "Qui infirmum vult consolari, necesse est ut affectum induat infirmanti. Unde dicitur quarto Regum IV, quod Eliseus incurvavit se super puerum; et calefacta est caro pueri (4 Reg 4, 34). Elisei incurvatio, Christi Incarnatio, ex qua calorem fidei recepimus et vitam recuperavimus."}
+     ]
+    },
+    {
+     "id": "quem-ressuscita",
+     "titulo": "Quem ressuscita o menino é Deus: os profetas e a Ressurreição de Cristo",
+     "versiculos": [32, 33, 34, 35],
+     "itens": [
+      {"id": "atanasio-contra-arianos-3-eliseu-invoca-a-deus", "autor": "Santo Atanásio", "sobre": "bispo de Alexandria (c. 296–373), Doutor da Igreja", "obra": "Discursos contra os arianos (Orationes contra Arianos)", "passagem": "Discurso 3 (PG 26, 328) (PG 26, 328; texto digital da «Ψηφιακή Πατρολογία» (Univ. do Egeu))", "texto": "«E as obras que os santos realizavam, diziam que não eram suas, mas de Deus, que lhes dera o poder; como Elias e Eliseu, que invocavam a Deus para que ele próprio ressuscitasse os mortos.»", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Athanasius%20the%20Great%20of%20Alexandria_%20PG%2025-28/Orationes%20contra%20Arianos.pdf", "original": "καὶ τὰ ἔργα, ἃ ἐποίουν οἱ ἅγιοι, οὐκ ἴδια, ἀλλὰ τοῦ δεδωκότος τὴν δύναμιν Θεοῦ ἔλεγον εἶναι· ὡς ὁ μὲν Ἠλίας καὶ Ἐλισσαῖος ἐπικαλούμενοι τὸν Θεὸν, ἵνα τοὺς νεκροὺς αὐτὸς ἐγείρῃ·"},
+      {"id": "cirilo-jerusalem-cat-14-16-eliseu-ressuscitou-duas-vezes", "autor": "São Cirilo de Jerusalém", "sobre": "bispo de Jerusalém (c. 313–386), Doutor da Igreja", "obra": "Catequeses aos que vão ser iluminados (Catecheses ad illuminandos)", "passagem": "Catequese 14, 16 (PG 33; texto digital da «Ψηφιακή Πατρολογία» (Univ. do Egeu))", "texto": "«Mas é impossível, diz alguém, que os mortos ressuscitem. E, no entanto, Eliseu fez ressuscitar duas vezes: vivo, e depois de morto. Então acreditamos que um morto, lançado sobre Eliseu já morto, o tocou e ressuscitou, e Cristo não teria ressuscitado dos mortos? […] Eliseu ressuscitou um morto, mas não dominou o mundo habitado; Elias ressuscitou um morto, mas não é em nome de Elias que os demônios são expulsos. Não falamos mal dos profetas: louvamos ainda mais o Senhor deles.»", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyrillus%20Hierosolymitanus_PG%2033/Catecheses%20ad%20illuminandos.pdf", "original": "Ἀλλ' ἀδύνατον, λέγει τις, τὸ ἀναστῆναι νεκρούς. καὶ μὴν ἤγειρεν Ἐλισσαῖος δίς, καὶ ζῶν καὶ τελευτήσας. εἶτα πιστεύομεν ὅτι Ἐλισσαίου νεκροῦ ὄντος ἥψατο νεκρὸς ἐπιῤῥιφεὶς καὶ ἀνέστη, Χριστὸς δὲ ἄρα ἐκ νεκρῶν οὐκ ἐγήγερται; [...] ἤγειρε μὲν οὖν Ἐλισσαῖος νεκρόν, ἀλλ' οὐκ ἐκράτησεν οἰκουμένης. ἤγειρεν Ἠλίας νεκρόν, ἀλλ' οὐκ ἐν τῷ ὀνόματι Ἠλία δαίμονες ἀπελαύνονται. οὐ κακῶς λέγομεν τοὺς προφήτας, ἀλλὰ τὸν δεσπότην τὸν ἐκείνων μειζόνως ἀνυμνοῦμεν."}
+     ]
+    }
+   ]
+  },
+  "3": {
+   "temas": [
+    {
+     "id": "panela",
+     "titulo": "«Há morte na panela!»: a farinha do profeta e a mesa pobre",
+     "versiculos": [38, 39, 40, 41],
+     "itens": [
+      {"id": "teodoreto-4reg-19-a-panela-e-os-vinte-paes", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Questões sobre o Quarto Livro dos Reinos (Quaestiones in IV Regnorum)", "passagem": "Pergunta 19 (ΙΘʹ), primeira parte (PG 80, 757; texto digital da «Ψηφιακή Πατρολογία» (Univ. do Egeu); marcas de coluna removidas)", "texto": "«Os que colhiam os legumes silvestres misturaram a eles, sem saber, a coloquíntida; mas o profeta atenuou a ação do veneno, mandando lançar farinha na panela. E não foi a natureza da farinha que a atenuou, mas a graça do profeta. Assim também, não foi o sal que mudou a esterilidade das águas em fecundidade, mas o poder do espírito profético. A história ensina, aliás, a vida sem posses dos profetas. O primeiro deles ora os convidou a uma refeição de legumes silvestres, ora pôs diante de cem homens vinte pães de cevada, trazidos por outros; e deu-lhes tal bênção que bastou à necessidade dos cem e ainda sobraram pães depois de eles se saciarem.»", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Quaestiones%20in%20libros%20Regnorum%20et%20Paralipomenon.pdf", "original": "Τούτοις τὴν τολύπην οἱ συλλέγοντες ἀγνοοῦντες ἀνέμιξαν· ἀλλὰ τοῦ δηλητηρίου τὴν ἐνέργειαν ἤμβλυνεν ὁ προφήτης, ἄλευρον ἐπιβληθῆναι κελεύσας τῷ λέβητι. Ἤμβλυνε δὲ οὐχ ἡ τοῦ ἀλεύρου φύσις, ἀλλ' ἡ τοῦ προφήτου χάρις. Οὕτω καὶ τῶν ὑδάτων ἀγονίαν εἰς πολυγονίαν οὐχ οἱ ἅλες μετέβαλον, ἀλλ' ἡ τοῦ προφητικοῦ πνεύματος δύναμις. Τῶν μέντοι προφητῶν τὸν ἀκτήμονα βίον ἡ ἱστορία διδάσκει. Ὁ γὰρ τούτων πρωτεύων νῦν μὲν ἀγρίοις αὐτοὺς λαχάνοις εἱστίασε· νῦν δὲ κριθίνους εἴκοσιν ἑκατὸν ἀνδράσι παρέθηκε, καὶ τούτους ὑφ' ἑτέρων προσενεχθέντας. Τοσαύτης δὲ αὐτοῖς εὐλογίας μετέδωκεν, ὡς καὶ τῶν ἑκατὸν πληρῶσαι τὴν χρείαν, καὶ μετὰ τὸν ἐκείνων κόρον ἱκανοὺς περιττεῦσαι."},
+      {"id": "basilio-jejum-10-eliseu-a-sunamita-e-a-panela", "autor": "São Basílio Magno", "sobre": "bispo de Cesareia da Capadócia (c. 330–379), Doutor da Igreja", "obra": "Sobre o jejum, no florilégio «Sermões sobre os costumes» (Sermones de moribus, 10: De ieiunio)", "passagem": "Sermão 10, Sobre o jejum (PG 32, 1251–1252) (PG 32, 1251–1252; texto digital da «Ψηφιακή Πατρολογία» (Univ. do Egeu))", "texto": "«E Eliseu, que vida levava? Como recebia hospitalidade da sunamita? Como ele mesmo acolhia os profetas? Não eram legumes silvestres e um pouco de farinha que enchiam a hospitalidade? Quando se juntou a coloquíntida, os que a tocaram estavam em perigo, se pela oração daquele que jejuava o veneno não tivesse sido enfraquecido. Em suma, acharás que o jejum conduziu todos os santos à vida segundo Deus.»", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Basilius%20Caesariensis_PG%2029-32/Sermones%20de%20moribus%20a%20Symeone%20Metaphrasta%20collecti.pdf", "original": "Ἑλισσαίῳ δὲ ποταπὸς ὁ βίος; πῶς μὲν παρὰ τῆς Σουναμίτιδος τῆς ξενίας ἀπέλαυε; πῶς δὲ αὐτὸς τοὺς προφήτας ἐδεξιοῦτο; Οὐχὶ λάχανα ἄγρια καὶ ἄλευρον βραχὺ τὴν φιλοξενίαν ἐπλήρου; ὅτε καὶ τῆς τολύπης παραληφθείσης, κινδυνεύειν ἔμελλον οἱ ἁψάμενοι, εἰ μὴ τῇ εὐχῇ τοῦ νηστευτοῦ ἠμαυρώθη τὸ δηλητήριον. Καὶ ἁπαξαπλῶς, εὕροις ἂν τὴν νηστείαν πάντας τοὺς ἁγίους εἰς τὴν κατὰ Θεὸν πολιτείαν χειραγωγήσασαν."},
+      {"id": "jeronimo-ep-22-9-morte-na-panela-e-a-farinha", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Carta 22, a Eustóquio (Epistola 22)", "passagem": "9 (PL 22, 400)", "texto": "«Eliseu convida os filhos dos profetas para a refeição e, alimentando-os com ervas silvestres, ouve o clamor dos que comiam: Há morte na panela! O homem de Deus não se irritou com os cozinheiros, pois não tinha o costume de uma mesa mais fina, mas lançou farinha por cima e adoçou a amargura, pela mesma virtude do Espírito com que Moisés mudara Mara em doçura.»", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.Episto32", "original": "Elisaeus filios Prophetarum invitat ad prandium, et herbis agrestibus eos alens, consonum prandentium audit clamorem: « Mors in olla ». Homo Dei non iratus est cocis, lautioris enim mensae consuetudinem non habebat, sed farina desuper jacta, amaritudinem dulcoravit: eadem spiritus virtute, qua Moyses mutaverat Maram in dulcedinem."},
+      {"id": "bernardo-qui-habitat-1-1-onde-esta-a-farinha-do-profeta", "autor": "São Bernardo de Claraval", "sobre": "abade cisterciense (1090–1153), Doutor da Igreja", "obra": "Sermões sobre o salmo «Quem habita» (In psalmum Qui habitat)", "passagem": "sermão 1, 1 (PL 183, 185)", "texto": "«Considero os vossos trabalhos, irmãos, com grande sentimento de compaixão. […] Que fazemos, então? Onde está a farinha do profeta? Pois há morte na panela; e sois mortificados o dia inteiro, em muitos jejuns, em trabalhos frequentes, em vigílias além da medida, além do que há por dentro: a contrição do coração e a multidão das tentações. Sois mortificados, mas por aquele que morreu por vós.»", "link": "https://mlat.uzh.ch/browser/cps_2.BerCla.InPsQuH", "original": "Considero labores vestros, fratres, non sine magno miserationis affectu. [...] Quid tamen agimus? ubi prophetae farinula? Siquidem mors in olla est; et mortificamini tota die in jejuniis multis, in laboribus frequenter, in vigiliis supra modum, praeter ea quae intrinsecus sunt contritio cordium, et multitudo tentationum. Mortificamini, sed propter eum qui mortuus est pro vobis."}
+     ]
+    }
+   ]
+  },
+  "4": {
+   "temas": [
+    {
+     "id": "paes",
+     "titulo": "Vinte pães para cem homens: o sinal que prepara a multiplicação de Cristo",
+     "versiculos": [42, 43, 44],
+     "itens": [
+      {"id": "crisostomo-joao-42-andre-e-os-paes-de-eliseu", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Homilias sobre o Evangelho de João (In Joannem)", "passagem": "Homilia 42, 2 (sobre Jo 6,8-9) (PG 59, 240; texto digital da «Ψηφιακή Πατρολογία» (Univ. do Egeu))", "texto": "«Interrogado Filipe, diz André, irmão de Simão Pedro: “Há aqui um menino que tem cinco pães de cevada e dois peixes; mas que é isto para tantos?” André era mais elevado do que Filipe, mas não chegou ao fim. Creio que não o disse sem motivo: tinha ouvido falar dos milagres dos profetas, e de como Eliseu fez o sinal dos pães. Por isso subiu a certa altura, mas não conseguiu alcançar o cume.»", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/In%20Joannem.pdf", "original": "Ἐρωτηθέντος τοίνυν τοῦ Φιλίππου, Φησὶν Ἀνδρέας ὁ ἀδελφὸς Σίμωνος Πέτρου· Ἔστιν ὧδε παιδάριον ἔχον πέντε ἄρτους κριθίνους, καὶ δύο ὀψάρια· ἀλλὰ ταῦτα τί ἐστιν εἰς τοσούτους; Ὑψηλότερος μὲν τοῦ Φιλίππου ὁ Ἀνδρέας, οὐ μὴν εἰς τὸ πᾶν ἔφθασε. Οἶμαι δὲ μηδὲ ἁπλῶς τοῦτο εἰπεῖν, ἀλλ' ἀκηκοότα αὐτὸν τῶν προφητῶν τὰ θαύματα, καὶ πῶς Ἑλισσαῖος ἐποίησε τὸ ἐπὶ τῶν ἄρτων σημεῖον. Διὰ δὴ τοῦτο ἀνέβη μὲν ἐπί τι ὕψος, οὐκ ἴσχυσε δὲ πρὸς αὐτὴν φθάσαι τὴν κορυφήν."},
+      {"id": "afraates-dem-6-13-os-pes-de-eliseu-e-os-de-cristo", "autor": "Afraates, o Sábio Persa", "sobre": "bispo e asceta siríaco (c. 270–c. 345), o primeiro Padre da Igreja de língua siríaca", "obra": "Demonstrações, 6: Sobre os filhos do pacto (Demonstratio 6: De filiis pactionis)", "passagem": "Demonstração 6, 13 (Parisot, Patrologia Syriaca I, 1894; texto do Digital Syriac Corpus (CC BY 4.0))", "texto": "«Eliseu saciou cem homens apenas, com um pouco de pão; e o nosso Redentor saciou cinco mil homens com um pouco de pão, sem contar as crianças e as mulheres. […] Eliseu ressuscitou um morto, e só ele; e o nosso Redentor ressuscitou três.»", "link": "https://syriaccorpus.org/6", "original": "ܐܠܝܫܥ ܣܒܥ ܡܢ ܠܚܡܐ ܙܥܘܪܐ ܡܐܐ ܓܒܪ̈ܝܢ ܒܠܚܘܕ܂ ܘܦܪܘܩܢ ܣܒܥ ܡܢ ܠܚܡܐ ܙܥܘܪܐ ܚܡܫܐ ܐ̈ܠܦܝܢ ܓܒܪ̈ܝܢ܂ ܣܛܪ ܡܢ ܛ̈ܠܝܐ ܘܢ̈ܫܐ [...] ܐܠܝܫܥ ܐܚܝ ܚܕ ܡܝܬܐ ܒܠܚܘܕܘܗܝ܂ ܘܦܪܘܩܢ ܐܚܝ ܬܠܬܐ"},
+      {"id": "pedro-damiao-apologetico-28-eliseu-livre-e-humilde", "autor": "São Pedro Damião", "sobre": "cardeal bispo de Óstia (1007–1072), Doutor da Igreja", "obra": "Apologético sobre o desprezo do mundo (Apologeticum de contemptu saeculi)", "passagem": "cap. 28, sobre a liberdade e o discernimento de Eliseu (PL 145, 282)", "texto": "«Eliseu, discípulo do Espírito Santo, rico de esperança, abastado no tesouro da fé, embora sustentasse cem filhos de profetas sob a disciplina do seu magistério, desprezou o dinheiro, repeliu os presentes e recusou, com louvor, receber paga pela graça concedida, para não parecer vender, em ofensa a quem a dera, o que de graça recebera. […] Acaso se há de julgar ministro da humildade aquele que teria deixado Naamã de pé, à porta, por soberba, ele que, do monte Carmelo onde morava, se deixou arrastar por uma mulher e não só acompanhou aquela sunamita, mas até a seguiu? Pois, quando ela disse: Pela vida do Senhor e pela tua vida, não te deixarei, a Escritura logo acrescenta: Levantou-se e a seguiu. Acaso rejeitou com a altivez de um orgulho inchado os presentes copiosos aquele que não desdenhou receber com caridade os pobres pães de cevada de um homem de Baal-Salisa que vinha a ele?»", "link": "https://mlat.uzh.ch/browser/cps_2.PetDam.ApDeCoS", "original": "Eliseus autem Spiritus sancti discipulus, spe dives, thesauro fidei locuples, licet centum prophetarum filios sub disciplinae suae magisterio sustentaret, pecuniam sprevit, munera repulit, et impensae gratiae vicem recipere laudabiliter recusavit, ne videlicet quod gratis acceperat, ad dantis injuriam vendere videretur. [...] Nunquid enim minister humilitatis existimandus est, Naaman superbe fixisse pro foribus, qui de monte Carmeli in quo manebat, a femina se passus est pertrahi, et Sunamitem illam non solum comitatus, verum insuper est secutus? Nam cum illa diceret: « Vivit Dominus, et vivit anima tua, non dimittam te; » mox sequitur Scriptura, dicens: « Surrexit, et secutus est eam. » Nunquid etiam copiosa munera tumidi fastus supercilio respuit, qui a viro quodam de Balsalisa veniente, viles hordeaceos panes charitative suscipere non despexit?"}
+     ]
+    }
+   ]
+  }
+ }
 }
