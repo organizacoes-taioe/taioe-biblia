@@ -10,7 +10,7 @@
  ],
  "texto": [
   {"s": "O extermínio da casa de Acab"},
-  {"v": 1, "t": "Acab tinha setenta descendentes em Samaria. Jeú escreveu cartas e enviou-as a Samaria, aos notáveis da cidade, aos anciãos e aos tutores dos filhos de Acab, dizendo:"},
+  {"v": 1, "t": "Acab tinha setenta filhos em Samaria. Jeú escreveu cartas e enviou-as a Samaria, aos chefes de Jezrael, aos anciãos e aos tutores dos filhos de Acab, dizendo:"},
   {"v": 2, "t": "Logo que receberdes estas cartas, vós, que tendes convosco os filhos do vosso senhor, os carros e os cavalos, uma cidade fortificada e armas,"},
   {"v": 3, "t": "escolhei o melhor e o mais digno dos filhos do vosso senhor, ponde-o no trono de seu pai e combatei pela casa do vosso senhor."},
   {"v": 4, "t": "Eles ficaram muito aterrorizados e disseram: Dois reis não puderam resistir-lhe; como poderemos nós resistir?"},
@@ -28,7 +28,7 @@
   {"v": 16, "t": "e disse: Vem comigo e verás o meu zelo pelo Senhor. E, tendo-o feito subir ao seu carro,"},
   {"v": 17, "t": "levou-o a Samaria. E matou em Samaria todos os que restavam de Acab, até exterminá-los, segundo a palavra que o Senhor tinha dito a Elias."},
   {"s": "O massacre dos adoradores de Baal"},
-  {"v": 18, "t": "Depois Jeú reuniu todo o povo e lhes disse: Acab serviu a Baal um pouco; Jeú o servirá muito mais.", "np": 1},
+  {"v": 18, "t": "Depois Jeú reuniu todo o povo e lhes disse: Acab serviu a Baal um pouco; Jeú o servirá muito mais."},
   {"v": 19, "t": "Agora, pois, convocai-me todos os profetas de Baal, todos os seus fiéis e todos os seus sacerdotes; que não falte ninguém, porque vou oferecer um grande sacrifício a Baal; quem faltar não viverá. Mas Jeú agia com astúcia, para exterminar os adoradores de Baal."},
   {"v": 20, "t": "Jeú disse: Proclamai uma assembleia solene em honra de Baal. E a proclamaram."},
   {"v": 21, "t": "Jeú mandou mensageiros por todo o Israel, e vieram todos os fiéis de Baal: não houve um só que não viesse. Entraram no templo de Baal, e o templo de Baal ficou cheio de ponta a ponta."},
@@ -36,10 +36,10 @@
   {"v": 23, "t": "Então Jeú entrou no templo de Baal com Jonadab, filho de Recab, e disse aos fiéis de Baal: Procurai bem e vede se não há aqui convosco algum servo do Senhor, mas só fiéis de Baal."},
   {"v": 24, "t": "E entraram para oferecer sacrifícios e holocaustos. Mas Jeú tinha posto do lado de fora oitenta homens, dizendo-lhes: Quem deixar escapar um só dos homens que eu entregar nas vossas mãos pagará com a sua vida pela vida dele."},
   {"v": 25, "t": "Quando acabaram de oferecer o holocausto, Jeú disse aos guardas e aos oficiais: Entrai e matai-os; que ninguém escape! Os guardas e os oficiais os passaram ao fio da espada e os lançaram fora; e chegaram até o santuário do templo de Baal."},
-  {"v": 26, "t": "Tiraram a estela de Baal e a queimaram,"},
-  {"v": 27, "t": "e a despedaçaram. Demoliram também o templo de Baal e fizeram dele uma latrina, que existe até hoje."},
+  {"v": 26, "t": "Tiraram as estelas do templo de Baal e as queimaram;"},
+  {"v": 27, "t": "despedaçaram a estela de Baal, demoliram o templo de Baal e fizeram dele uma latrina, que existe até hoje."},
   {"s": "O reinado de Jeú"},
-  {"v": 28, "t": "Assim Jeú exterminou Baal de Israel.", "np": 1},
+  {"v": 28, "t": "Assim Jeú exterminou Baal de Israel."},
   {"v": 29, "t": "Mas não se afastou dos pecados de Jeroboão, filho de Nabat, que fizera Israel pecar: não abandonou os bezerros de ouro que estavam em Betel e em Dã."},
   {"v": 30, "t": "O Senhor disse a Jeú: Porque fizeste bem o que é reto aos meus olhos, e fizeste contra a casa de Acab tudo o que eu tinha no coração, os teus filhos se sentarão no trono de Israel até a quarta geração."},
   {"v": 31, "t": "Mas Jeú não se cuidou de andar de todo o coração na lei do Senhor, Deus de Israel, e não se afastou dos pecados de Jeroboão, que fizera Israel pecar."},
@@ -50,13 +50,9 @@
   {"v": 36, "t": "Jeú reinou sobre Israel, em Samaria, vinte e oito anos."}
  ],
  "notas": [
-  {"id": "n01", "v": 6, "texto": "As cabeças dos filhos do vosso senhor: a expressão é ambígua de propósito, podendo significar os chefes. Jeú deixa que os notáveis de Samaria tomem a iniciativa do massacre e a responsabilidade dele.", "origem": "projeto antigo"},
-  {"id": "n02", "v": 11, "texto": "O profeta Oseias condenará mais tarde este banho de sangue: castigarei a casa de Jeú pelo sangue de Jezrael (Oseias 1,4). O zelo de Jeú ultrapassou a missão recebida.", "origem": "projeto antigo"},
-  {"id": "n03", "v": 13, "texto": "A rainha-mãe era Jezabel. Os príncipes de Judá ainda não sabiam de nada.", "origem": "projeto antigo"},
-  {"id": "n04", "v": 15, "texto": "Jonadab, filho de Recab, era o fundador dos recabitas, grupo fiel ao Senhor que recusava a vida sedentária, o vinho e as casas, por fidelidade ao tempo do deserto (Jeremias 35).", "origem": "projeto antigo"},
-  {"id": "n05", "v": 29, "texto": "Jeú elimina o culto de Baal, religião estrangeira, mas conserva o culto de Jeroboão, religião nacional do reino do Norte.", "origem": "projeto antigo"},
-  {"id": "n06", "v": 30, "texto": "A dinastia de Jeú será a mais longa do reino do Norte: quase um século, até Zacarias (15,12).", "origem": "projeto antigo"},
-  {"id": "n07", "v": 33, "texto": "Toda a Transjordânia israelita cai nas mãos de Damasco. Um obelisco assírio mostra Jeú prostrado diante do rei Salmanasar III, pagando tributo.", "origem": "projeto antigo"}
+  {"id": "n01", "v": 13, "texto": "A rainha-mãe é Jezabel.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 15, "texto": "Jonadab foi o pai dos recabitas, que, por fidelidade ao tempo do deserto, não bebiam vinho nem moravam em casas (Jeremias 35).", "origem": "projeto antigo, revista"},
+  {"id": "n03", "v": 29, "texto": "Os bezerros de ouro eram o culto que Jeroboão instituiu em Betel e em Dã, para que o povo não subisse a Jerusalém (1 Reis 12,26-30).", "origem": "projeto antigo, revista"}
  ],
  "comentarios": {}
 }

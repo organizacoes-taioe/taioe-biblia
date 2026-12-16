@@ -13,7 +13,7 @@
   {"v": 3, "t": "Havia quatro leprosos à entrada da porta, que disseram uns aos outros: Por que ficarmos aqui até morrer?", "np": 1},
   {"v": 4, "t": "Se resolvermos entrar na cidade, morreremos lá, porque há fome na cidade; e, se ficarmos aqui, também morreremos. Vamos, pois, passar para o acampamento dos arameus: se nos pouparem a vida, viveremos; se nos matarem, morreremos."},
   {"v": 5, "t": "Levantaram-se ao anoitecer para ir ao acampamento dos arameus; e, quando chegaram à entrada do acampamento, não havia ali ninguém."},
-  {"v": 6, "t": "Porque o Senhor tinha feito ouvir no acampamento dos arameus um ruído de carros, de cavalos e de um grande exército, e eles disseram uns aos outros: O rei de Israel contratou contra nós os reis dos heteus e os reis do Egito, para virem atacar-nos!"},
+  {"v": 6, "t": "Porque o Senhor tinha feito ouvir no acampamento dos arameus um ruído de carros, de cavalos e de um grande exército, e eles disseram uns aos outros: O rei de Israel contratou contra nós os reis dos hititas e os reis do Egito, para virem atacar-nos!"},
   {"v": 7, "t": "Levantaram-se e fugiram ao escurecer, abandonando as tendas, os cavalos e os jumentos, o acampamento tal como estava; e fugiram para salvar a vida."},
   {"v": 8, "t": "Os leprosos chegaram à entrada do acampamento, entraram numa tenda, comeram e beberam, e levaram de lá prata, ouro e roupas, e foram escondê-los. Voltaram, entraram em outra tenda, levaram também o que havia e foram escondê-lo."},
   {"v": 9, "t": "Depois disseram uns aos outros: Não estamos agindo bem. Hoje é dia de boas notícias, e nós ficamos calados! Se esperarmos até o amanhecer, seremos castigados. Vamos, pois, avisar o palácio do rei."},
@@ -30,10 +30,8 @@
   {"v": 20, "t": "Foi isso mesmo o que lhe aconteceu: o povo o pisoteou na porta, e ele morreu."}
  ],
  "notas": [
-  {"id": "n01", "v": 2, "texto": "Janelas no céu: as comportas por onde caía a chuva, segundo a imagem antiga do mundo (Gênesis 7,11).", "origem": "projeto antigo"},
-  {"id": "n02", "v": 3, "texto": "Os leprosos viviam fora das muralhas (Levítico 13,46). A salvação da cidade será anunciada pelos excluídos.", "origem": "projeto antigo"},
-  {"id": "n03", "v": 9, "texto": "A boa notícia não se guarda para si: é preciso anunciá-la. A palavra hebraica, besorá, é a que os gregos traduzirão por evangelho.", "origem": "projeto antigo"},
-  {"id": "n04", "v": 20, "texto": "A repetição insiste: a palavra do profeta se cumpre até o fim, para o bem e para o mal.", "origem": "projeto antigo"}
+  {"id": "n01", "v": 2, "texto": "Janelas no céu: as comportas por onde, na imagem antiga do mundo, caía a chuva.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 3, "texto": "Os leprosos tinham de viver fora da cidade.", "origem": "projeto antigo, revista"}
  ],
  "comentarios": {}
 }
