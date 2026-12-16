@@ -1,0 +1,39 @@
+{
+ "livro": "2reis",
+ "cap": 7,
+ "estado": "em preparo",
+ "atualizado": "2026-12-16",
+ "trechos": [
+  {"id": "1", "titulo": "Os quatro leprosos e o fim do cerco", "de": 1}
+ ],
+ "texto": [
+  {"s": "Os quatro leprosos e o fim do cerco"},
+  {"v": 1, "t": "Eliseu disse: Ouvi a palavra do Senhor. Assim diz o Senhor: Amanhã, a esta hora, uma medida de flor de farinha valerá um siclo, e duas medidas de cevada valerão um siclo, à porta de Samaria."},
+  {"v": 2, "t": "O oficial em cujo braço o rei se apoiava respondeu ao homem de Deus: Ainda que o Senhor abrisse janelas no céu, poderia acontecer o que dizes? Eliseu respondeu: Tu o verás com os teus olhos, mas não comerás disso."},
+  {"v": 3, "t": "Havia quatro leprosos à entrada da porta, que disseram uns aos outros: Por que ficarmos aqui até morrer?", "np": 1},
+  {"v": 4, "t": "Se resolvermos entrar na cidade, morreremos lá, porque há fome na cidade; e, se ficarmos aqui, também morreremos. Vamos, pois, passar para o acampamento dos arameus: se nos pouparem a vida, viveremos; se nos matarem, morreremos."},
+  {"v": 5, "t": "Levantaram-se ao anoitecer para ir ao acampamento dos arameus; e, quando chegaram à entrada do acampamento, não havia ali ninguém."},
+  {"v": 6, "t": "Porque o Senhor tinha feito ouvir no acampamento dos arameus um ruído de carros, de cavalos e de um grande exército, e eles disseram uns aos outros: O rei de Israel contratou contra nós os reis dos heteus e os reis do Egito, para virem atacar-nos!"},
+  {"v": 7, "t": "Levantaram-se e fugiram ao escurecer, abandonando as tendas, os cavalos e os jumentos, o acampamento tal como estava; e fugiram para salvar a vida."},
+  {"v": 8, "t": "Os leprosos chegaram à entrada do acampamento, entraram numa tenda, comeram e beberam, e levaram de lá prata, ouro e roupas, e foram escondê-los. Voltaram, entraram em outra tenda, levaram também o que havia e foram escondê-lo."},
+  {"v": 9, "t": "Depois disseram uns aos outros: Não estamos agindo bem. Hoje é dia de boas notícias, e nós ficamos calados! Se esperarmos até o amanhecer, seremos castigados. Vamos, pois, avisar o palácio do rei."},
+  {"v": 10, "t": "Foram, chamaram os porteiros da cidade e lhes contaram: Fomos ao acampamento dos arameus, e não há ali ninguém, nem voz humana; só há cavalos e jumentos amarrados, e as tendas tal como estavam."},
+  {"v": 11, "t": "Os porteiros gritaram a notícia, e ela foi anunciada dentro do palácio do rei."},
+  {"v": 12, "t": "O rei levantou-se de noite e disse aos seus servos: Vou dizer-vos o que os arameus nos fizeram. Sabem que estamos passando fome; por isso saíram do acampamento e se esconderam no campo, pensando: Quando saírem da cidade, nós os prenderemos vivos e entraremos na cidade.", "np": 1},
+  {"v": 13, "t": "Um dos seus servos respondeu: Tomemos cinco dos cavalos que restam na cidade — de qualquer modo, terão a sorte de toda a multidão de Israel que já pereceu —, e mandemos ver."},
+  {"v": 14, "t": "Tomaram dois carros com cavalos, e o rei os mandou atrás do exército arameu, dizendo: Ide e vede."},
+  {"v": 15, "t": "Eles os seguiram até o Jordão; e todo o caminho estava cheio de roupas e objetos que os arameus tinham jogado fora na sua fuga precipitada. Os mensageiros voltaram e contaram tudo ao rei."},
+  {"v": 16, "t": "Então o povo saiu e saqueou o acampamento dos arameus; e uma medida de flor de farinha passou a valer um siclo, e duas medidas de cevada, um siclo, segundo a palavra do Senhor.", "np": 1},
+  {"v": 17, "t": "O rei tinha posto de guarda à porta o oficial em cujo braço se apoiava; e o povo o pisoteou na porta, e ele morreu, como o homem de Deus tinha dito quando o rei descera até ele."},
+  {"v": 18, "t": "Aconteceu segundo a palavra que o homem de Deus tinha dito ao rei: Amanhã, a esta hora, duas medidas de cevada valerão um siclo, e uma medida de flor de farinha, um siclo, à porta de Samaria;"},
+  {"v": 19, "t": "quando o oficial respondeu ao homem de Deus: Ainda que o Senhor abrisse janelas no céu, poderia acontecer o que dizes?, e ele lhe disse: Tu o verás com os teus olhos, mas não comerás disso."},
+  {"v": 20, "t": "Foi isso mesmo o que lhe aconteceu: o povo o pisoteou na porta, e ele morreu."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 2, "texto": "Janelas no céu: as comportas por onde caía a chuva, segundo a imagem antiga do mundo (Gênesis 7,11).", "origem": "projeto antigo"},
+  {"id": "n02", "v": 3, "texto": "Os leprosos viviam fora das muralhas (Levítico 13,46). A salvação da cidade será anunciada pelos excluídos.", "origem": "projeto antigo"},
+  {"id": "n03", "v": 9, "texto": "A boa notícia não se guarda para si: é preciso anunciá-la. A palavra hebraica, besorá, é a que os gregos traduzirão por evangelho.", "origem": "projeto antigo"},
+  {"id": "n04", "v": 20, "texto": "A repetição insiste: a palavra do profeta se cumpre até o fim, para o bem e para o mal.", "origem": "projeto antigo"}
+ ],
+ "comentarios": {}
+}
