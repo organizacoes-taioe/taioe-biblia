@@ -18,7 +18,7 @@
   {"v": 6, "t": "mas não matou os filhos dos assassinos, segundo o que está escrito no livro da Lei de Moisés, onde o Senhor ordenou: Os pais não serão mortos pelos filhos, nem os filhos pelos pais; cada um morrerá pelo seu próprio pecado."},
   {"v": 7, "t": "Ele derrotou dez mil edomitas no vale do Sal, tomou Sela na guerra e deu-lhe o nome de Jecteel, que conserva até hoje."},
   {"s": "A guerra contra Joás, rei de Israel"},
-  {"v": 8, "t": "Então Amasias enviou mensageiros a Joás, filho de Joacaz, filho de Jeú, rei de Israel, para lhe dizer: Vem, enfrentemo-nos!", "np": 1},
+  {"v": 8, "t": "Então Amasias enviou mensageiros a Joás, filho de Joacaz, filho de Jeú, rei de Israel, para lhe dizer: Vem, enfrentemo-nos!"},
   {"v": 9, "t": "Joás, rei de Israel, mandou responder a Amasias, rei de Judá: O cardo do Líbano mandou dizer ao cedro do Líbano: Dá a tua filha por mulher ao meu filho. Mas os animais selvagens do Líbano passaram e pisaram o cardo."},
   {"v": 10, "t": "Derrotaste Edom, e o teu coração se ensoberbeceu. Contenta-te com essa glória e fica em casa. Por que provocar uma desgraça, para caíres, tu e Judá contigo?"},
   {"v": 11, "t": "Mas Amasias não o ouviu. Joás, rei de Israel, subiu, e ele e Amasias, rei de Judá, enfrentaram-se em Bet-Sames, que pertence a Judá."},
@@ -34,23 +34,20 @@
   {"v": 21, "t": "Então todo o povo de Judá tomou Azarias, que tinha dezesseis anos, e o proclamou rei em lugar de Amasias, seu pai."},
   {"v": 22, "t": "Foi ele que reconstruiu Elat e a devolveu a Judá, depois que o rei adormeceu com seus pais."},
   {"s": "Jeroboão II, rei de Israel"},
-  {"v": 23, "t": "No décimo quinto ano de Amasias, filho de Joás, rei de Judá, Jeroboão, filho de Joás, rei de Israel, começou a reinar em Samaria, e reinou quarenta e um anos.", "np": 1},
+  {"v": 23, "t": "No décimo quinto ano de Amasias, filho de Joás, rei de Judá, Jeroboão, filho de Joás, rei de Israel, começou a reinar em Samaria, e reinou quarenta e um anos."},
   {"v": 24, "t": "Fez o que é mau aos olhos do Senhor; não se afastou de nenhum dos pecados de Jeroboão, filho de Nabat, que fizera Israel pecar."},
   {"v": 25, "t": "Foi ele que restabeleceu as fronteiras de Israel, desde a entrada de Emat até o mar da Arabá, segundo a palavra do Senhor, Deus de Israel, que ele tinha dito por meio do seu servo, o profeta Jonas, filho de Amati, de Gat-Hefer."},
-  {"v": 26, "t": "Porque o Senhor viu a aflição muito amarga de Israel: não restava ninguém, nem jovem nem adulto, e não havia quem socorresse Israel."},
+  {"v": 26, "t": "Porque o Senhor viu a aflição muito amarga de Israel: não restava ninguém, nem escravo nem livre, e não havia quem socorresse Israel."},
   {"v": 27, "t": "O Senhor não tinha dito que apagaria o nome de Israel de debaixo do céu; e os salvou por meio de Jeroboão, filho de Joás."},
   {"v": 28, "t": "O resto dos feitos de Jeroboão, tudo o que fez, a valentia com que combateu, e como reconquistou para Israel Damasco e Emat, que tinham pertencido a Judá, não está escrito no livro dos Anais dos Reis de Israel?"},
   {"v": 29, "t": "Jeroboão adormeceu com seus pais, os reis de Israel, e seu filho Zacarias reinou em seu lugar."}
  ],
  "notas": [
-  {"id": "n01", "v": 6, "texto": "Citação de Deuteronômio 24,16: um dos primeiros sinais, na história, da aplicação da lei do Deuteronômio e da responsabilidade pessoal, que Ezequiel desenvolverá (Ezequiel 18).", "origem": "projeto antigo"},
-  {"id": "n02", "v": 7, "texto": "Sela, a Rocha: talvez a futura Petra, capital dos nabateus, ou outra fortaleza de Edom.", "origem": "projeto antigo"},
-  {"id": "n03", "v": 9, "texto": "Uma fábula, como a de Joatão (Juízes 9,8-15): Amasias, o cardo, pretende tratar de igual para igual com o cedro, Israel, muito mais poderoso.", "origem": "projeto antigo"},
-  {"id": "n04", "v": 15, "texto": "Esta conclusão repete a de 13,12-13, porque a guerra com Amasias acabava de ser contada.", "origem": "projeto antigo"},
-  {"id": "n05", "v": 21, "texto": "Azarias é também chamado Ozias (15,30; Isaías 6,1).", "origem": "projeto antigo"},
-  {"id": "n06", "v": 23, "texto": "Jeroboão II deu ao reino do Norte o seu último tempo de prosperidade: é o tempo em que pregaram os profetas Amós e Oseias, denunciando a injustiça escondida sob a riqueza.", "origem": "projeto antigo"},
-  {"id": "n07", "v": 25, "texto": "O mar da Arabá é o mar Morto. Jonas, filho de Amati, é o mesmo profeta a quem se atribui o livro de Jonas.", "origem": "projeto antigo"},
-  {"id": "n08", "v": 27, "texto": "Mesmo um rei infiel pode ser instrumento da misericórdia de Deus para com o seu povo.", "origem": "projeto antigo"}
+  {"id": "n01", "v": 6, "texto": "A lei citada está em Deuteronômio 24,16.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 9, "texto": "Uma fábula: o cardo é Amasias, que se julga igual ao cedro, Joás, rei de Israel.", "origem": "projeto antigo, revista"},
+  {"id": "n03", "v": 21, "texto": "Azarias é também chamado Ozias (15,13.30-34; Isaías 6,1).", "origem": "projeto antigo, revista"},
+  {"id": "n04", "v": 23, "texto": "No tempo de Jeroboão II pregaram os profetas Amós e Oseias.", "origem": "projeto antigo, revista"},
+  {"id": "n05", "v": 25, "texto": "O mar da Arabá é o mar Morto. Jonas, filho de Amati, é o profeta do livro de Jonas.", "origem": "projeto antigo, revista"}
  ],
  "comentarios": {}
 }

@@ -24,30 +24,24 @@
   {"v": 12, "t": "O resto dos feitos de Joás, tudo o que ele fez e a valentia com que combateu contra Amasias, rei de Judá, não está escrito no livro dos Anais dos Reis de Israel?"},
   {"v": 13, "t": "Joás adormeceu com seus pais, e Jeroboão sentou-se no seu trono. Joás foi sepultado em Samaria, com os reis de Israel."},
   {"s": "A morte de Eliseu"},
-  {"v": 14, "t": "Eliseu caiu doente da doença de que havia de morrer. Joás, rei de Israel, desceu para visitá-lo e chorava diante dele, dizendo: Meu pai, meu pai! Carro de Israel e seu cavaleiro!", "np": 1},
+  {"v": 14, "t": "Eliseu caiu doente da doença de que havia de morrer. Joás, rei de Israel, desceu para visitá-lo e chorava diante dele, dizendo: Meu pai, meu pai! Carro de Israel e seu cavaleiro!"},
   {"v": 15, "t": "Eliseu lhe disse: Traze um arco e flechas. Ele trouxe um arco e flechas,"},
   {"v": 16, "t": "e Eliseu disse ao rei de Israel: Põe a mão no arco. Ele pôs a mão, e Eliseu pôs as suas mãos sobre as mãos do rei,"},
   {"v": 17, "t": "e disse: Abre a janela do lado do oriente. Ele a abriu, e Eliseu disse: Atira! E ele atirou. Eliseu disse: Flecha de vitória do Senhor! Flecha de vitória contra a Síria! Tu baterás os arameus em Afec, até exterminá-los."},
   {"v": 18, "t": "E disse ainda: Toma as flechas. Ele as tomou, e Eliseu disse ao rei de Israel: Bate no chão! Ele bateu três vezes e parou."},
   {"v": 19, "t": "O homem de Deus irritou-se contra ele e disse: Devias ter batido cinco ou seis vezes: então terias batido os arameus até exterminá-los; agora só os baterás três vezes."},
-  {"v": 20, "t": "Eliseu morreu, e o sepultaram. Naquele ano, bandos de moabitas invadiram o país.", "np": 1},
+  {"v": 20, "t": "Eliseu morreu, e o sepultaram. Ao chegar o ano novo, bandos de moabitas invadiam o país.", "np": 1},
   {"v": 21, "t": "Uns homens que sepultavam um morto viram um desses bandos, lançaram o cadáver no túmulo de Eliseu e fugiram. Assim que o morto tocou os ossos de Eliseu, reviveu e se pôs de pé."},
   {"s": "Vitórias sobre a Síria"},
-  {"v": 22, "t": "Hazael, rei da Síria, oprimiu Israel durante todo o reinado de Joacaz.", "np": 1},
-  {"v": 23, "t": "Mas o Senhor teve compaixão deles e voltou-se para eles, por causa da sua aliança com Abraão, Isaac e Jacó; não quis destruí-los nem rejeitá-los da sua presença, até agora."},
+  {"v": 22, "t": "Hazael, rei da Síria, oprimiu Israel durante todo o reinado de Joacaz."},
+  {"v": 23, "t": "Mas o Senhor teve piedade deles, compadeceu-se deles e voltou-se para eles, por causa da sua aliança com Abraão, Isaac e Jacó; não quis destruí-los nem rejeitá-los da sua presença, até agora."},
   {"v": 24, "t": "Hazael, rei da Síria, morreu, e seu filho Ben-Adad reinou em seu lugar."},
   {"v": 25, "t": "Então Joás, filho de Joacaz, retomou das mãos de Ben-Adad, filho de Hazael, as cidades que este tinha tomado pela guerra a Joacaz, seu pai. Três vezes Joás o derrotou, e recuperou as cidades de Israel."}
  ],
  "notas": [
-  {"id": "n01", "v": 4, "texto": "O esquema do livro dos Juízes reaparece: pecado, opressão, súplica, libertação.", "origem": "projeto antigo"},
-  {"id": "n02", "v": 5, "texto": "O salvador não é nomeado: talvez o rei da Assíria, que atacou Damasco e aliviou a pressão sobre Israel; ou os reis Joás e Jeroboão II, que reconquistarão o território.", "origem": "projeto antigo"},
-  {"id": "n03", "v": 13, "texto": "A conclusão do reinado vem antes da história da morte de Eliseu, que aconteceu no seu tempo.", "origem": "projeto antigo"},
-  {"id": "n04", "v": 14, "texto": "As mesmas palavras que Eliseu gritara quando Elias foi arrebatado (2,12): o rei reconhece que o profeta era a verdadeira força de Israel.", "origem": "projeto antigo"},
-  {"id": "n05", "v": 17, "texto": "Uma ação simbólica: o gesto do profeta dá eficácia à palavra. O oriente é a direção de Damasco.", "origem": "projeto antigo"},
-  {"id": "n06", "v": 19, "texto": "O rei limita, com a sua fé medrosa, a vitória que Deus lhe queria dar.", "origem": "projeto antigo"},
-  {"id": "n07", "v": 21, "texto": "Mesmo depois de morto, o profeta dá a vida (Eclesiástico 48,13-14). A tradição cristã viu neste episódio uma das raízes da veneração das relíquias dos santos.", "origem": "projeto antigo"},
-  {"id": "n08", "v": 23, "texto": "Até agora: a frase foi escrita antes da queda de Samaria. A aliança com os patriarcas é mais antiga e mais forte que os pecados dos reis.", "origem": "projeto antigo"},
-  {"id": "n09", "v": 25, "texto": "Três vezes, como Eliseu tinha dito (versículo 19).", "origem": "projeto antigo"}
+  {"id": "n01", "v": 13, "texto": "A morte de Eliseu, que aconteceu no tempo de Joás, vem contada depois do fim do reinado dele.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 14, "texto": "Joás repete o grito de Eliseu quando Elias foi arrebatado (2,12).", "origem": "projeto antigo, revista"},
+  {"id": "n03", "v": 17, "texto": "A janela do oriente dava para o lado da Síria.", "origem": "projeto antigo, revista"}
  ],
  "comentarios": {}
 }
