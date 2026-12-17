@@ -1,7 +1,7 @@
 {
  "livro": "1cronicas",
  "cap": 4,
- "estado": "em preparo",
+ "estado": "em revisão",
  "atualizado": "2026-12-17",
  "trechos": [
   {"id": "1", "titulo": "Outros clãs de Judá", "de": 1},
@@ -19,7 +19,7 @@
   {"v": 7, "t": "Filhos de Halaa: Seret, Soar e Etnã."},
   {"v": 8, "t": "Cos gerou Anob, Sobeba e as famílias de Aarel, filho de Arum."},
   {"s": "A oração de Jabes"},
-  {"v": 9, "t": "Jabes foi mais honrado que os seus irmãos; sua mãe lhe dera o nome de Jabes, dizendo: Porque o dei à luz com dor.", "np": 1},
+  {"v": 9, "t": "Jabes foi mais honrado que os seus irmãos; sua mãe lhe dera o nome de Jabes, dizendo: Porque o dei à luz com dor."},
   {"v": 10, "t": "Jabes invocou o Deus de Israel, dizendo: Ah, se me abençoares e alargares o meu território, se a tua mão estiver comigo e me livrares do mal, para que a dor não me atinja! E Deus lhe concedeu o que tinha pedido."},
   {"v": 11, "t": "Quelub, irmão de Suaa, gerou Mair, que foi pai de Eston.", "np": 1},
   {"v": 12, "t": "Eston gerou Bet-Rafa, Fasea e Teína, pai de Ir-Naás, isto é, a cidade de Naás. Estes são os homens de Reca."},
@@ -35,7 +35,7 @@
   {"v": 22, "t": "Joquim, os homens de Cozeba, Joás e Saraf, que dominaram em Moab, e Jasubi-Leem. Estas são coisas antigas."},
   {"v": 23, "t": "Eram oleiros e habitavam em Netaim e em Gedera; moravam ali com o rei, a serviço dele."},
   {"s": "Os descendentes de Simeão"},
-  {"v": 24, "t": "Filhos de Simeão: Namuel, Jamin, Jarib, Zara e Saul;", "np": 1},
+  {"v": 24, "t": "Filhos de Simeão: Namuel, Jamin, Jarib, Zara e Saul;"},
   {"v": 25, "t": "Selum, seu filho; Mabsam, seu filho; Masma, seu filho."},
   {"v": 26, "t": "Filhos de Masma: Hamuel, seu filho; Zacur, seu filho; Semei, seu filho."},
   {"v": 27, "t": "Semei teve dezesseis filhos e seis filhas; mas os seus irmãos não tiveram muitos filhos, e todas as suas famílias juntas não chegaram ao número dos filhos de Judá."},
@@ -60,5 +60,20 @@
   {"id": "n01", "v": 1, "texto": "Não são filhos no sentido estrito, mas uma linha de descendência: as genealogias bíblicas chamam filhos também os descendentes distantes.", "origem": "revista do projeto antigo"},
   {"id": "n02", "v": 13, "apos": "Otoniel", "texto": "Otoniel é o primeiro dos juízes (Juízes 3,9-11).", "origem": "revista do projeto antigo"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "2": {
+   "temas": [
+    {
+     "id": "jabes",
+     "titulo": "A oração de Jabes, que Deus atendeu",
+     "versiculos": [9, 10],
+     "itens": [
+      {"id": "caetano-1par-4-9-10-a-oracao-de-jabes", "autor": "Cardeal Caetano (Tomás de Vio)", "sobre": "dominicano, mestre-geral da Ordem e cardeal (1469–1534), comentador de Santo Tomás e da Bíblia; não canonizado", "obra": "Comentário aos livros dos Paralipômenos (In libros Paralipomenon commentarii)", "passagem": "cap. IV, sobre os vv. 9-10 (a oração de Jabes) (In omnes authenticos Veteris Testamenti historiales libros commentarii, Roma, 1533, fol. 276v (archive.org, bub_gb_aTy7bVVB6xAC, folha n568))", "texto": "«Jabes invocou o Deus de Israel, dizendo: […] «Se me abençoares, alargares o meu território, e a tua mão estiver comigo.» Como nada se acrescenta que seja prometido a Deus, o «se» não deve ser entendido como se introduzisse um voto condicional, mas como interrogativo, de modo que é sinal de quem suplica. Pois os hebreus usam muitas vezes essa maneira de falar para afirmar. É, portanto, uma afirmação de quem suplica, mas em esperança. A bênção refere-se à multiplicação, tanto dos filhos como dos bens; o alargamento do território, às terras; a mão divina com ele, ao poder de vencer. […] Segundo o hebraico, lê-se: «E me livrarás do mal, para que eu não sofra.» As três primeiras coisas dizem respeito à obtenção do bem; esta quarta, à preservação do mal. E Deus concedeu o que ele pediu. […] Por isso foi relatada a oração de Jabes: para que se saiba que ele foi ilustre nestas quatro coisas, e que as obteve de Deus por intercessão da sua oração, […]»", "link": "https://archive.org/details/bub_gb_aTy7bVVB6xAC/page/n568/mode/1up", "original": "Invocavitque Iabez Deum Israel dicendo. [...] Si benedicendo benedices mihi et dilatabis terminos meos et erit manus tua mecum. Quia nihil subiungitur promissum Deo, non est dictio si intelligenda ut constituat conditionalem votivam: sed interrogative, ita quod supplicantis est nota. Saepe enim hoc loquendi modo utuntur Hebraei ad affirmandum. Est igitur supplicantis affirmatio, in spe tamen. Et benedictio refertur ad multiplicationem tum filiorum tum rerum: dilatatio autem terminorum ad terras: manus autem divina cum eo, ad praevalendum. [...] Iuxta hebraeum habetur: Et facies a malo non dolere me. Tria prima pertinent ad assecutionem boni: hoc autem quartum spectat ad praeservationem a malo. Et praestitit Deus quae petiit. [...] Ideo relata est oratio Iabez, ut sciatur quod in his quattuor fuit inclytus, et quod haec habuit a Deo intercedente illius oratione, [...]"},
+      {"id": "dionisio-1par-4-10-jabes-pede-por-zelo-de-justica", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário a 1 Paralipômenos (Enarratio in primum librum Paralipomenon)", "passagem": "cap. 4, sobre o v. 10 (a invocação de Jabes) (Colônia, herdeiros de João Quentel, 1552, p. 516 (archive.org, bub_gb_BmY0Bu32zqUC, folha n524))", "texto": "«Jabes invocara, pois, o Deus de Israel, dizendo: Qual foi essa invocação, deduz-se do que se acrescenta: «Se me abençoares.» […] Assim, se me abençoares, isto é, se me concederes os dons da tua graça e os multiplicares em mim, e alargares o meu território, isto é, a terra da minha herança, dando-me vitória sobre os meus inimigos pagãos e infiéis, cuja terra nos prometeste. Portanto, não por cobiça ou ambição, mas por zelo de justiça ele pediu isso. E a tua mão estiver comigo, isto é, a tua onipotência me ajudar com benevolência e me proteger.»", "link": "https://archive.org/details/bub_gb_BmY0Bu32zqUC/page/n524/mode/1up", "original": "Invocaverat ergo Iabes Deum Israel, dicens: Qualis fuerit invocatio ista, elicitur ex eo quod subditur: Si benedicens benedixeris mihi. [...] Itaque, si benedicens benedixeris mihi, id est dona gratiae tuae contuleris mihi, et multiplicaveris ea in me, et dilataveris terminos meos, hoc est, terram possessionis meae, dando mihi victoriam super hostes meos gentiles ac infideles, quorum terram nobis promisisti. Itaque non ex cupiditate aut ambitione, sed zelo iustitiae istud optavit. Et fuerit manus tua mecum, id est omnipotentia tua gratiose adiuverit atque protexerit me."},
+      {"id": "rabano-paralipomenos-4-9-10-jabes-figura-de-cristo", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentário aos Paralipômenos (Commentaria in Paralipomena), livro II", "passagem": "caput 4, sobre «Fuit autem Jabes inclytus» e «Invocabit vero Jabes» (PL 109, 303–304)", "texto": "«Quando se diz que Jabes foi mais honrado que os seus irmãos, isso mostra, em sentido espiritual, o nosso Redentor, exaltado, pelo poder da sua virtude, acima de toda a altura dos santos; dele diz o Profeta: “Tu és o mais belo dos filhos dos homens, a graça se derramou nos teus lábios”. […] Esta súplica convém muito bem ao Jabes espiritual, que o Pai santificou e enviou ao mundo. […] Deus abençoou, pois, este Jabes com a multiplicação dos seus filhos, que a santa Igreja lhe dá à luz pela água do batismo. Alargou o seu território, porque lhe deu a herança de todos os povos e estendeu a sua posse até os confins da terra. A mão do Senhor esteve com ele, porque o poder da divindade realizou por meio dele prodígios e milagres. […] A malícia dos invejosos não pôde feri-lo, e o diabo não teve nenhum domínio sobre ele, porque não encontrou nele pecado algum.»", "link": "https://mlat.uzh.ch/browser/cps_2.RabMau.CoInPa", "original": "Quod autem Jabes dicitur inclytus esse prae fratribus suis, mystice ostendit Redemptorem nostrum supra omnem altitudinem sanctorum potentia virtutis suae exaltatum, de quo Propheta dicit: Speciosus forma prae filiis hominum, diffusa est gratia in labiis tuis. [...] Haec deprecatio bene convenit Jabes spirituali, quem Pater sanctificavit et misit in mundum [...] Benedixit ergo Deus huic Jabes in multiplicatione filiorum suorum, quos per aquam baptismatis sacrosancta illi parit Ecclesia. Dilatavit terminos ejus, quia omnium gentium dedit illi haereditatem, et possessionem ejus extendit usque terminos orbis terrae. Cum quo fuit manus Domini, quia potentia Divinitatis per illum effecit virtutes et miracula. [...] Cui malitia invidorum nocere non potuit, nec diabolus ullum in eo habuit dominatum, quia nullum ibi invenit peccatum."}
+     ]
+    }
+   ]
+  }
+ }
 }

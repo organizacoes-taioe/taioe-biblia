@@ -1,7 +1,7 @@
 {
  "livro": "1cronicas",
  "cap": 2,
- "estado": "em preparo",
+ "estado": "em revisão",
  "atualizado": "2026-12-17",
  "trechos": [
   {"id": "1", "titulo": "Os filhos de Israel e os descendentes de Judá", "de": 1},
@@ -19,7 +19,7 @@
   {"v": 7, "t": "Filho de Carmi: Acar, que trouxe a desgraça a Israel, violando o anátema."},
   {"v": 8, "t": "Filho de Etã: Azarias."},
   {"s": "A família de Davi"},
-  {"v": 9, "t": "Filhos que nasceram a Esrom: Jerameel, Aram e Caleb.", "np": 1},
+  {"v": 9, "t": "Filhos que nasceram a Esrom: Jerameel, Aram e Caleb."},
   {"v": 10, "t": "Aram gerou Aminadab, e Aminadab gerou Naasson, chefe dos filhos de Judá."},
   {"v": 11, "t": "Naasson gerou Salmon, de quem nasceu Booz."},
   {"v": 12, "t": "Booz gerou Obed, e Obed gerou Jessé."},
@@ -29,7 +29,7 @@
   {"v": 16, "t": "As irmãs deles foram Sárvia e Abigail. Filhos de Sárvia: Abisai, Joab e Asael, três."},
   {"v": 17, "t": "Abigail deu à luz Amasa, cujo pai foi Jeter, o ismaelita."},
   {"s": "Os clãs de Caleb e de Jerameel"},
-  {"v": 18, "t": "Caleb, filho de Esrom, teve filhos de sua mulher Azuba; os filhos dela foram Jeriot, Jeser, Sobab e Ardon.", "np": 1},
+  {"v": 18, "t": "Caleb, filho de Esrom, teve filhos de sua mulher Azuba; os filhos dela foram Jeriot, Jeser, Sobab e Ardon."},
   {"v": 19, "t": "Quando Azuba morreu, Caleb tomou por mulher Efrata, que lhe deu Hur."},
   {"v": 20, "t": "Hur gerou Uri, e Uri gerou Beseleel."},
   {"v": 21, "t": "Depois disso, Esrom uniu-se à filha de Maquir, pai de Galaad; tomou-a por mulher quando tinha sessenta anos, e ela lhe deu Segub."},
@@ -74,5 +74,20 @@
   {"id": "n03", "v": 20, "apos": "Beseleel", "texto": "Beseleel é o artista que construiu o santuário do deserto (Êxodo 31,1-5).", "origem": "revista do projeto antigo"},
   {"id": "n04", "v": 24, "apos": "Técua", "texto": "«Pai» de uma cidade quer dizer o fundador ou o chefe do clã que a habitava.", "origem": "revista do projeto antigo"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "tamar",
+     "titulo": "Tamar e os pecadores na linhagem do Salvador",
+     "versiculos": [3, 4],
+     "itens": [
+      {"id": "ambrosio-lucas-3-17-19-tamar-mais-justa-que-famosa", "autor": "Santo Ambrósio", "sobre": "bispo de Milão (c. 340–397), Doutor da Igreja", "obra": "Exposição do Evangelho segundo Lucas (Expositio Evangelii secundum Lucam), livro III", "passagem": "III, 17–19 (sobre a genealogia de Mt 1,3) (PL 15, 1595–1597)", "texto": "«Muitos se admiram de que Mateus tenha julgado dever lembrar, na genealogia do Senhor, Tamar, mulher de má fama, como lhes parece. […] Se atenderes, porém, à verdade, essa mulher não é tanto infame quanto justa: não buscou o prazer de um momento, mas desejou a graça de ter descendência. […] Judá a havia prometido ao seu filho Sela e adiara por muito tempo o cumprimento do compromisso de casamento. Nessa demora, morreu o noivo. […] Magoada por ficar sem filhos, imaginou, por zelo de gerar, um ardil e antecipou-se, com este plano, a Judá. […] O próprio Judá o confessou, dizendo: “Ela é mais justa do que eu, porque não a dei a Sela, meu filho”. […]»", "link": "https://mlat.uzh.ch/browser/cps_2.AmbMed.ExEvSeL", "original": "Plerique etiam mirantur cur Thamar mulieris famosae, ut illis videtur, Matthaeus commemorationem in Dominica generatione contexendam putaverit. [...] Primum enim si veris intendas, animum, haec mulier non tam famosa, quam justa; non enim temporalis usum libidinis requisivit, sed successionis gratiam concupivit. [...] Promiserat eam filio suo Judas, et diu pactarum foedera distulerat nuptiarum. Per moram promissi defunctus est sponsus. [...] Dolens se sine filiis remansisse, dolum studio generationis commenta est, et Judam consilio praevertit [...] Denique ipse confessus est dicens: Justificata est Thamar magis quam ego; propter quod non dedi eam Selon filio meo [...]"},
+      {"id": "ruperto-trindade-gn-8-28-her-tamar-e-a-gloria-dos-meritos", "autor": "Ruperto de Deutz", "sobre": "abade beneditino (c. 1075–1129), teólogo", "obra": "Sobre a Santíssima Trindade e as suas obras (De Trinitate et operibus eius), Gênesis, livro VIII", "passagem": "cap. 28, sobre Gn 38,7 («Fuitque Her primogenitus Judae nequam in conspectu Domini»; = 1 Cr 2,3) (PL 167, 515D–516B)", "texto": "«“Her, o primogênito de Judá, foi mau aos olhos do Senhor, e o Senhor o fez morrer.” Em toda parte Deus reparte e modera os dons da sua graça aos seus eleitos de tal modo que haja a justiça da fé, pela qual ele seja proclamado, e haja a presunção da carne, da qual não se possa glorificar […] Toda a glória do povo, toda a sua nobreza, procedeu desse adultério, para que, como já foi dito, toda boca se cale e ninguém se glorie dos seus méritos, e só Deus seja justo e justifique o que vive da fé. Se o texto da letra parece, à superfície, sem brilho, procuremos por dentro a beleza do Espírito, em honra daquele que não veio chamar os justos, mas todos os pecadores e ímpios. Pois não se deve pensar que foi em vão que ele quis nascer de patriarcas saídos de tais princípios, ele que, segundo a carne, havia de nascer deles e é, sobre todas as coisas, Deus bendito pelos séculos.»", "link": "https://mlat.uzh.ch/browser/cps_2.RupTui.DeTrEtO", "original": "Fuitque Her primogenitus Judae nequam in conspectu Domini, et ab eo occisus est, etc. Ubique Deus gratiae suae dona circa electos suos ita dispensat ac moderatur, quatenus et justitia fidei sit, unde praedicetur, et praesumptio carnis sit unde non glorietur [...] Omnis gloria gentis, cuncta nobilitas populi hujus, ex hoc adulterio profluxit, ut, sicut jam dictum est, omne os obstruatur, et de meritis suis nemo glorietur, sitque solus justus et justificans eum qui ex fide est Deus. Jam quia patet litterae textus in superficie decolor, pulchritudinem spiritus introrsum quaeramus ad honorem [...] ejus qui neminem venit vocare justum, sed omnes peccatores et impios. Neque enim arbitrandum est quod frustra talibus ex principiis nasci voluerit patres, ex quibus ipse secundum carnem nasciturus erat, qui est super omnia Deus benedictus in saecula."},
+      {"id": "tomas-suma-iiia-q31a3-ad5-as-mulheres-da-genealogia", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Suma Teológica (Summa Theologiae)", "passagem": "III, q. 31, a. 3, resposta à 5ª objeção (Corpus Thomisticum (ed. Leonina))", "texto": "«Como diz Jerônimo sobre Mateus, na genealogia do Salvador não é acolhida nenhuma das mulheres santas, mas aquelas que a Escritura reprova, para que aquele que viera por causa dos pecadores, nascendo de pecadores, apagasse os pecados de todos. Por isso é posta Tamar, que é repreendida por ter-se unido ao sogro; e Raab, que foi meretriz; e Rute, que foi estrangeira; e Betsabé, mulher de Urias, que foi adúltera.»", "link": "https://www.corpusthomisticum.org/sth4027.html", "original": "Ad quintum dicendum quod, sicut Hieronymus dicit, super Matth., in genealogia salvatoris nulla sanctarum mulierum assumitur, sed eas quas Scriptura reprehendit, ut qui propter peccatores venerat, de peccatoribus nascens, omnium peccata deleret. Unde ponitur Thamar, quae reprehenditur de socerino concubitu; et Rahab, quae fuit meretrix; et Ruth, quae fuit alienigena; et Bethsabee, uxor Uriae, quae fuit adultera."}
+     ]
+    }
+   ]
+  }
+ }
 }
