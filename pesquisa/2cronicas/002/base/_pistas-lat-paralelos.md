@@ -1,0 +1,5 @@
+# Pistas (lat-paralelos)
+
+- 2 Cr 2 ≈ 1reis 5: 2,1-17 (Hiram e os materiais; Vg 2,2-18) — não copiar a base de lá; ver 1reis/005/base/; já tem 12 arquivo(s) latinos/medievais (angelomo-enarrationes-in-libros-regum-l3, beda-de-templo-salomonis, caetano-commentarii-in-iii-regum, comestor-historia-libri-iii-regum, dionisio-cartuxo-enarratio-in-iii-regum, glossa-ordinaria-liber-iii-regum…)
+- 2 Cr 2 ≈ 1reis 7: 2,12-13 (Hiram-Abi, artífice) — não copiar a base de lá; ver 1reis/007/base/; já tem 14 arquivo(s) latinos/medievais (angelomo-enarrationes-in-libros-regum-l3, beda-de-templo-salomonis, caetano-commentarii-in-iii-regum, comestor-historia-libri-iii-regum, dionisio-cartuxo-enarratio-in-iii-regum, glossa-ordinaria-liber-iii-regum…)
+- 2 Cr 2 ≈ 1reis 8: 2,5-6 (o céu dos céus não te pode conter) — não copiar a base de lá; ver 1reis/008/base/; já tem 13 arquivo(s) latinos/medievais (angelomo-enarrationes-in-libros-regum-l3, beda-quaestiones-in-libros-regum, caetano-commentarii-in-iii-regum, comestor-historia-libri-iii-regum, dionisio-cartuxo-enarratio-in-iii-regum, glossa-ordinaria-liber-iii-regum…)

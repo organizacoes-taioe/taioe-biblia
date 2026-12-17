@@ -1,0 +1,12 @@
+# Pistas (ori-siriaco)
+
+- Narsai, «On Epiphany - ܥܲܠ ܕܸܢܚܵܐ» (https://syriaccorpus.org/32): trecho com citação de II Crônicas (vv. 11, 14); fora da comunhão com Roma: só pista (não vai ao site)
+- Narsai, «On Joseph - ܥܲܠ ܝܵܘܣܸܦ ܟܲܕܼ ܙܲܒܿܢܘܼܗܝ ܐܲܚܵܘ̈ܗܝ» (https://syriaccorpus.org/97): trecho com citação de II Crônicas (vv. 12); fora da comunhão com Roma: só pista (não vai ao site)
+- Narsai, «On th Reproof of Women - ܥܲܠ ܡܲܟܼܣܵܢܘܼܬܼܵܐ ܕܒܼܢܵܬܼ̈ ܚܵܘܵܐ ܘܥܲܒܠ» (https://syriaccorpus.org/108): trecho com citação de II Crônicas (vv. 11, 14); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Genesis - ܣܦܪܐ ܕܒܪܝܬܐ ܣܘܥܪܢܐܝܬ» (https://syriaccorpus.org/228): trecho com citação de II Crônicas (vv. 15); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on the Psalms - ܦܘܼܫܩܐ ܣܘܥܪܢܝܐ ܕܟܬܒܐ ܕܡܙܡܘܪ̈ܐ» (https://syriaccorpus.org/238): trecho com citação de II Crônicas (vv. 27); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Isaiah - ܦܘܼܫܩܐ ܣܘܼܥܪܢܝܐ ܕܐܫܥܝܐ ܢܒܝܐ» (https://syriaccorpus.org/242): trecho com citação de II Crônicas (vv. 14); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal and Spiritual Commentary on Jeremiah - ܦܘܼܫܩܐ ܕܬܠܬܐ ܕܟܬܒܐ ܕܐܪܡܝܐ ܢܒܝܐ ܣܘ» (https://syriaccorpus.org/243): trecho com citação de II Crônicas (vv. 22, 23); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Jonah - ܦܘܼܫܩܐ ܕܝܘܢܢ ܢܒܝܐ ܣܘܼܥܪܢܐܝܼܬ» (https://syriaccorpus.org/250): trecho com citação de II Crônicas (vv. 5); fora da comunhão com Roma: só pista (não vai ao site)
+- Gregorius bar Hebraeus, «Ecclesiastical History - ܟܬܒܐ ܕܐܩܠܣܝܣܛܝܩܝ» (https://syriaccorpus.org/373): trecho com citação de II Crônicas (vv. 16); fora da comunhão com Roma: só pista (não vai ao site)
+- Philoxenos of Mabbug, «Discourse 4: On Faith and Simplicity - ܡܐܡܪܐ ܕܐܪܒܥܐ ܕܥܠ ܦܫܝܛܘܬܐ» (https://syriaccorpus.org/377): trecho com citação de II Crônicas (vv. 23); fora da comunhão com Roma: só pista (não vai ao site)

@@ -1,0 +1,4 @@
+# Pistas (gregos-paralelos)
+
+- Salomão em Gabaon e o pedido de sabedoria (1 Rs 3,4-15). Base já existente em pesquisa/1reis/<ccc>/base/: 1 Rs 3: 3 gregos (cirilo-fragmenta-in-regna, procopio-commentarii-in-regna, teodoreto-quaestiones-in-regnorum), 2 orientais (aphrahat-demonstration-15-1reis, john-dialogue-on-the-soul-1reis). Os gregos e os orientais de lá valem aqui; NÃO foram copiados.
+- os cavalos e carros vindos do Egito (1 Rs 10,26-29). Base já existente em pesquisa/1reis/<ccc>/base/: 1 Rs 10: 5 gregos (cirilo-fragmenta-in-regna, padres-nazianzo-passagens, procopio-commentarii-in-regna, pseudo-atanasio-synopsis-reis-iii, teodoreto-quaestiones-in-regnorum), 2 orientais (anonymous-memra-3-1reis, aphrahat-demonstration-6-1reis). Os gregos e os orientais de lá valem aqui; NÃO foram copiados.

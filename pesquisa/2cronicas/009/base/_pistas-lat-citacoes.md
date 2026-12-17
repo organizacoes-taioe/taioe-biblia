@@ -1,0 +1,4 @@
+# Pistas (lat-citacoes)
+
+- Pedro Comestor, Historia scholastica (PL 198), remissão de Migne «(II Paral. IX)» → 2 Cr 9 (versículos pela Vulgata): «…gni rubiginem non sentirent, nec solum arma ad pugnandum, sed et ad decorem et ad ostentationem regii fastus. « Fecit enim rex Salomon ducenta scuta aurea, et sexcenta sicli erant in unoquoque scuto . » In Paralipomenon additur de totidem lanceis aureis» — https://mlat.uzh.ch/browser/cps_2.PetCom.HisSch
+- Beda, Quaestiones in libros Regum (PL 93), remissão de Migne «(II Par. IX)» → 2 Cr 9 (versículos pela Vulgata): «…crum, reptilium et piscium; vel quod in libro Verborum dierum dicitur: Reliqua vero operum Salomonis priorum et novissimorum scripta sunt in verbis Nathan prophetae, et in libris Ahiae Silonitis. In visione quoque Addo videntis contra Jeroboam filium Nabath» — https://mlat.uzh.ch/browser/cps_2.Beda.QuInLiR

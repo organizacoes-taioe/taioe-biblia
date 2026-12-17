@@ -1,0 +1,16 @@
+# Teodoreto de Ciro, Quaestiones in II Paralipomena (II Crônicas)
+- Autor: Teodoreto de Ciro (c. 393–c. 460)
+- Obra: Quaestiones in libros Regnorum et Paralipomenon: Εἰς τὴν δευτέραν τῶν Παραλειπομένων (II Crônicas)
+- Passagem: 2 Cr 16
+- Edição: PG 80, c. 829–832 (colunas lidas das marcas «80.xxx» do PDF; II Par. começa em ~820)
+- Fonte: https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Quaestiones%20in%20libros%20Regnorum%20et%20Paralipomenon.pdf (fora do ar em 2026-12; baixado da cópia do Wayback Machine, http://web.archive.org/web/20240619112846id_/http://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Quaestiones%20in%20libros%20Regnorum%20et%20Paralipomenon.pdf)
+- Cobre: as frases do comentário corrido de Teodoreto (e a «Pergunta 1», sobre 10,15, no cap. 10) que tratam deste capítulo (corte por conteúdo, aproximado; numeração da NV = LXX)
+- Oriental: sim
+- Língua: grc
+- Baixado: 2026-12-17, por pesquisa/ferramentas/base/2cr-gregos-teodoreto.py
+
+> Transcrição da «Ψηφιακή Πατρολογία» (Univ. do Egeu) da PG 80 (domínio público); a digitação deixa hífens e espaços no meio das palavras. Teodoreto não fez perguntas capítulo a capítulo para II Par.: o comentário segue o livro em ordem (nenhum comentário para 2 Cr 4 e 6; 34 só a remissão a 4 Reinos). Os capítulos paralelos de 3–4 Reinos (Salomão, Roboão, Asa, Josafá, Joás, Ezequias, Josias) têm também as «Quaestiones» sobre Reis, já na base de lá, a que Teodoreto remete.
+
+**[Teodoreto, In II Paralipomena, ~col. 829–832]**
+
+Ἔπειτα δὲ τοῦ Βαασᾶ στρατεύσαντος κατ' αὐτοῦ, καὶ τὴν Ῥαμὰ τοῖς Ἱεροσολύμοις ἐπιτειχίσαντος, δέον εἰς συμμαχίαν καλέσαι τὸν τοσούτων ἀγαθῶν αὐτῷ γενόμενον χορηγὸν, τὸν βασιλέα τῆς Συρίας εἰς συμμαχίαν ἐκάλεσεν· ἐκ τῶν βασιλικῶν θησαυ ρῶν, καὶ μέντοι καὶ τῶν θείων, χρυσὸν αὐτῷ πέμψας ὅτι μάλιστα πλεῖστον. Ἀλλ' οὐκ εἴασεν αὐτὸν ἀνία τον ὁ φιλάνθρωπος Κύριος· Ἀνανὶ δὲ τὸν προφή την ἀποστείλας, τὴν ἀπιστίαν διήλεγξε, τάδε εἰπών· "Ἐν τῷ πεποιθέναι σε ἐπὶ βασιλέα Συρίας, καὶ μὴ πεποιθέναι ἐπὶ Κύριον τὸν Θεόν σου, διὰ τοῦτο διεσώθη ἡ δυνάμις βασιλέως Ἰσραήλ." Ἡ σὴ, φησὶν, ἀπιστία προὐξένησεν ἐκείνοις τὴν σωτη ρίαν. Εἰ γὰρ συνήθως ἐπίστευσας, ἄρδην ἂν πάντας κατέκτεινας. Ἀναμιμνήσκει δὲ αὐτὸν καὶ τῶν Αἰθιό πων, καὶ τῶν Λιβύων, καὶ τῶν ἵππων, καὶ τῶν ἁρμάτων, καὶ τῆς αὐτοῦ πίστεως, δι' ἣν αὐτοὺς κατηνάλωσεν ἅπαντας· ὅτι "Ὀφθαλμοὶ Κυρίου, φησὶν, ἐπιβλέπουσιν ἐπὶ πᾶσαν τὴν γῆν, κατισχῦ σαι ἐν πάσῃ καρδίᾳ πλήρει πρὸς αὐτόν." Πᾶς γὰρ, φησὶ, γνησίως αὐτὸν καλῶν, τεύξεται τῆς σω τηρίας. Εἶτα σαφέστερον ἐλέγχει· "Ἠγνόησας ἐπὶ τούτῳ·" ἔπειτα προλέγει τὰ ἐσόμενα σκυθρωπά· "Ἀπὸ τοῦ νῦν γὰρ, φησὶν, ἔσται σοι πόλεμος." Ἐντεῦθεν ἔστι μαθεῖν, ὡς οἱ Ἀμαζονεὶμ Λιβυκόν ἐστιν ἔθνος. Οὓς γὰρ ἄνω Ἀμαζονεὶμ ὠνόμασεν, ἐνταῦθα Λίβυας κέκληκεν. Ὁ δὲ Ἀσὰ, δέον ἀλγῆσαι, καὶ θρηνῆσαι, καὶ τὴν θείαν καλέσαι φιλαν θρωπίαν, οὐ μόνον ὠργίσθη, ἀλλὰ καὶ δεσμωτηρίῳ τὸν προφήτην παρέδωκε. Συναπήλαυσε δὲ καὶ ὁ λαὸς τῆς τούτου πλημμελείας. "Ἐλυμήνατο γὰρ, φησὶν, Ἀσὰ ἐν τῷ λαῷ, ἐν τῷ καιρῷ ἐκείνῳ." Ἐπιμέμφεται δὲ αὐτῷ, ὅτι ἀῤῥωστήσας οὐ τὸν Κύριον ἐζήτησεν, ἀλλ' ἰατρούς. Ἀλλὰ τούτου τὴν σαφήνειαν ἐν τῇ τετάρτῃ τῶν Βασιλειῶν τεθεικὼς, ἐπὶ τὰ ἑξῆς βαδιοῦμαι τῆς ἑρμηνείας.

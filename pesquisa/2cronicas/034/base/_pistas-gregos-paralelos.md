@@ -1,0 +1,4 @@
+# Pistas (gregos-paralelos)
+
+- Josias e o livro da Lei (2 Rs 22). Base já existente em pesquisa/2reis/<ccc>/base/: 2 Rs 22: 2 gregos (pseudo-atanasio-synopsis-reis-iv, teodoreto-quaestiones-in-regnorum), 7 orientais (aphrahat-demonstration-10-2reis, aphrahat-demonstration-19-2reis, aphrahat-demonstration-2-2reis, aphrahat-demonstration-23-2reis, aphrahat-demonstration-4-2reis, ephrem-against-bardaisan-s-domnus-2reis, ephrem-against-marcion-2reis). Os gregos e os orientais de lá valem aqui; NÃO foram copiados.
+- a aliança e a reforma (2 Rs 23,1-20). Base já existente em pesquisa/2reis/<ccc>/base/: 2 Rs 23: 4 gregos (padres-crisostomo-passagens, procopio-commentarii-in-regna, pseudo-atanasio-synopsis-reis-iv, teodoreto-quaestiones-in-regnorum), 3 orientais (aphrahat-demonstration-15-2reis, aphrahat-demonstration-23-2reis, thomas-on-the-birth-of-the-lord-jesus-christ-2reis). Os gregos e os orientais de lá valem aqui; NÃO foram copiados.

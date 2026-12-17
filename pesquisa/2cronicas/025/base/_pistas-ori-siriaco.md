@@ -1,0 +1,12 @@
+# Pistas (ori-siriaco)
+
+- Abraham of Nathpar, «On the Solitaries - ܥܸܠܬܐ ܕܕܘܒܪ̈ܐ ܕܝܼܚܝܕܝܘܬܐ» (https://syriaccorpus.org/187): trecho com citação de II Crônicas (vv. 4); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Numbers - ܦܘܼܫܩܐ ܕܣܦܪܐ ܪܒܝܼܥܝܐ ܕܡܬܼܩܪܐ ܕܡܢܝܢܐ ܕܡܦܫܩ ܣܘܥܪܢܐ» (https://syriaccorpus.org/231): trecho com citação de II Crônicas (vv. 5); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Kings - ܦܘܼܫܩܐ ܣܘܼܥܪܢܝܐ ܕܣܦܪ ܡܠ̈ܟܐ» (https://syriaccorpus.org/237): trecho com citação de II Crônicas (vv. 25); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Micah - ܦܘܼܫܩܐ ܕܢܒܝܘܼܬܗ ܕܡܝܼ̣ܐ ܣܘܼܥܪܢܐܝܼܬ ܡܝܼܟܐ» (https://syriaccorpus.org/251): trecho com citação de II Crônicas (vv. 18); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Zephaniah - ܢܘܗܪܐ ܣܘܼܥܪܢܝܐ ܕܨܦܢܝܐ ܢܒܝܐ» (https://syriaccorpus.org/254): trecho com citação de II Crônicas (vv. 7); fora da comunhão com Roma: só pista (não vai ao site)
+- Gregorius bar Hebraeus, «Ecclesiastical History - ܟܬܒܐ ܕܐܩܠܣܝܣܛܝܩܝ» (https://syriaccorpus.org/373): trecho com citação de II Crônicas (vv. 5, 7); fora da comunhão com Roma: só pista (não vai ao site)
+- Philoxenos of Mabbug, «Discourse 13: On Fornication - ܡܐܡܪܐ ܕܬܠܬܥܣܪ ܕܥܠ ܙܢܝܘܬܐ» (https://syriaccorpus.org/386): trecho com citação de II Crônicas (vv. 5); fora da comunhão com Roma: só pista (não vai ao site)
+- Isaac of Nineveh, «Discourse 35» (https://syriaccorpus.org/426): trecho com citação de II Crônicas (vv. 7); fora da comunhão com Roma: só pista (não vai ao site)
+- Isaac of Nineveh, «Discourse 41» (https://syriaccorpus.org/432): trecho com citação de II Crônicas (vv. 15); fora da comunhão com Roma: só pista (não vai ao site)
+- Moshe bar Kepha, «On the Soul - ܡܐܡܪܐ ܕܥܠ ܢܦܫܐ» (https://syriaccorpus.org/474): trecho com citação de II Crônicas (vv. 4); fora da comunhão com Roma: só pista (não vai ao site)
