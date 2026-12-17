@@ -4,196 +4,47 @@
  "estado": "em preparo",
  "atualizado": "2026-12-17",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "Os levitas preparam-se para levar a arca",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "Os cantores e os músicos",
-   "de": 16
-  },
-  {
-   "id": "3",
-   "titulo": "A arca entra na Cidade de Davi",
-   "de": 25
-  }
+  {"id": "1", "titulo": "Os levitas preparam-se para levar a arca", "de": 1},
+  {"id": "2", "titulo": "Os cantores e os músicos", "de": 16},
+  {"id": "3", "titulo": "A arca entra na Cidade de Davi", "de": 25}
  ],
  "texto": [
-  {
-   "s": "Os levitas preparam-se para levar a arca"
-  },
-  {
-   "v": 1,
-   "t": "Davi construiu para si casas na Cidade de Davi, preparou um lugar para a arca de Deus e armou para ela uma tenda."
-  },
-  {
-   "v": 2,
-   "t": "Então Davi disse: Ninguém deve levar a arca de Deus, a não ser os levitas, porque o Senhor os escolheu para levarem a arca de Deus e para o servirem para sempre."
-  },
-  {
-   "v": 3,
-   "t": "Davi reuniu todo o Israel em Jerusalém, para fazer subir a arca do Senhor ao lugar que lhe tinha preparado."
-  },
-  {
-   "v": 4,
-   "t": "Reuniu também os filhos de Aarão e os levitas:",
-   "np": 1
-  },
-  {
-   "v": 5,
-   "t": "dos filhos de Caat, Uriel, o chefe, e os seus irmãos: cento e vinte;"
-  },
-  {
-   "v": 6,
-   "t": "dos filhos de Merari, Asaías, o chefe, e os seus irmãos: duzentos e vinte;"
-  },
-  {
-   "v": 7,
-   "t": "dos filhos de Gérson, Joel, o chefe, e os seus irmãos: cento e trinta;"
-  },
-  {
-   "v": 8,
-   "t": "dos filhos de Elisafã, Semeías, o chefe, e os seus irmãos: duzentos;"
-  },
-  {
-   "v": 9,
-   "t": "dos filhos de Hebron, Eliel, o chefe, e os seus irmãos: oitenta;"
-  },
-  {
-   "v": 10,
-   "t": "dos filhos de Oziel, Aminadab, o chefe, e os seus irmãos: cento e doze."
-  },
-  {
-   "v": 11,
-   "t": "Davi chamou os sacerdotes Sadoc e Abiatar, e os levitas Uriel, Asaías, Joel, Semeías, Eliel e Aminadab,",
-   "np": 1
-  },
-  {
-   "v": 12,
-   "t": "e lhes disse: Vós sois os chefes das famílias levíticas; santificai-vos, vós e os vossos irmãos, e fazei subir a arca do Senhor, Deus de Israel, ao lugar que lhe preparei."
-  },
-  {
-   "v": 13,
-   "t": "Porque, da primeira vez, não estáveis presentes, o Senhor nosso Deus abriu brecha entre nós: não o buscamos como a norma mandava."
-  },
-  {
-   "v": 14,
-   "t": "Os sacerdotes e os levitas santificaram-se, pois, para fazer subir a arca do Senhor, Deus de Israel;"
-  },
-  {
-   "v": 15,
-   "t": "e os filhos de Levi levaram a arca de Deus nos ombros, com os varais, como Moisés tinha ordenado, segundo a palavra do Senhor."
-  },
-  {
-   "s": "Os cantores e os músicos"
-  },
-  {
-   "v": 16,
-   "t": "Davi disse aos chefes dos levitas que designassem, dentre os seus irmãos, cantores com instrumentos de música, harpas, cítaras e címbalos, para fazerem ressoar com força os sons de alegria.",
-   "np": 1
-  },
-  {
-   "v": 17,
-   "t": "Os levitas designaram Hemã, filho de Joel; dentre os seus irmãos, Asaf, filho de Baraquias; e, dentre os filhos de Merari, seus irmãos, Etã, filho de Casaías;"
-  },
-  {
-   "v": 18,
-   "t": "e com eles os seus irmãos de segunda ordem: Zacarias, Bani, Jaziel, Semiramot, Jaiel, Ani, Eliab, Banaías, Maasias, Matatias, Elifalu, Macenias, Obed-Edom e Jeiel, os porteiros."
-  },
-  {
-   "v": 19,
-   "t": "Os cantores Hemã, Asaf e Etã tocavam címbalos de bronze bem sonoros;"
-  },
-  {
-   "v": 20,
-   "t": "Zacarias, Oziel, Semiramot, Jaiel, Ani, Eliab, Maasias e Banaías tocavam harpas sobre as virgens;"
-  },
-  {
-   "v": 21,
-   "t": "Matatias, Elifalu, Macenias, Obed-Edom, Jeiel e Ozazias tocavam cítaras sobre a oitava, para dirigir o canto."
-  },
-  {
-   "v": 22,
-   "t": "Conenias, chefe dos levitas encarregados do transporte, dirigia o transporte, porque era muito entendido nisso."
-  },
-  {
-   "v": 23,
-   "t": "Baraquias e Elcana eram porteiros da arca."
-  },
-  {
-   "v": 24,
-   "t": "Os sacerdotes Sebanias, Josafá, Natanael, Amasai, Zacarias, Banaías e Eliezer tocavam as trombetas diante da arca de Deus; Obed-Edom e Jeías eram porteiros da arca."
-  },
-  {
-   "s": "A arca entra na Cidade de Davi"
-  },
-  {
-   "v": 25,
-   "t": "Assim, Davi, os anciãos de Israel e os chefes de mil foram buscar com alegria a arca da aliança do Senhor na casa de Obed-Edom.",
-   "np": 1
-  },
-  {
-   "v": 26,
-   "t": "E, porque Deus ajudou os levitas que levavam a arca da aliança do Senhor, sacrificaram sete touros e sete carneiros."
-  },
-  {
-   "v": 27,
-   "t": "Davi estava vestido com um manto de linho fino, assim como todos os levitas que levavam a arca, os cantores e Conenias, chefe do transporte; e Davi trazia também um efod de linho."
-  },
-  {
-   "v": 28,
-   "t": "E todo o Israel fez subir a arca da aliança do Senhor entre aclamações, ao som da corneta, das trombetas e dos címbalos, e ao som das harpas e das cítaras."
-  },
-  {
-   "v": 29,
-   "t": "Quando a arca da aliança do Senhor chegou à Cidade de Davi, Micol, filha de Saul, olhando pela janela, viu o rei Davi dançando e pulando, e desprezou-o no seu coração."
-  }
+  {"s": "Os levitas preparam-se para levar a arca"},
+  {"v": 1, "t": "Davi construiu para si casas na Cidade de Davi, preparou um lugar para a arca de Deus e armou para ela uma tenda."},
+  {"v": 2, "t": "Então Davi disse: Ninguém deve levar a arca de Deus, a não ser os levitas, porque o Senhor os escolheu para levarem a arca de Deus e para o servirem para sempre."},
+  {"v": 3, "t": "Davi reuniu todo o Israel em Jerusalém, para fazer subir a arca do Senhor ao lugar que lhe tinha preparado."},
+  {"v": 4, "t": "Reuniu também os filhos de Aarão e os levitas:", "np": 1},
+  {"v": 5, "t": "dos filhos de Caat, Uriel, o chefe, e os seus irmãos: cento e vinte;"},
+  {"v": 6, "t": "dos filhos de Merari, Asaías, o chefe, e os seus irmãos: duzentos e vinte;"},
+  {"v": 7, "t": "dos filhos de Gérson, Joel, o chefe, e os seus irmãos: cento e trinta;"},
+  {"v": 8, "t": "dos filhos de Elisafã, Semeías, o chefe, e os seus irmãos: duzentos;"},
+  {"v": 9, "t": "dos filhos de Hebron, Eliel, o chefe, e os seus irmãos: oitenta;"},
+  {"v": 10, "t": "dos filhos de Oziel, Aminadab, o chefe, e os seus irmãos: cento e doze."},
+  {"v": 11, "t": "Davi chamou os sacerdotes Sadoc e Abiatar, e os levitas Uriel, Asaías, Joel, Semeías, Eliel e Aminadab,", "np": 1},
+  {"v": 12, "t": "e lhes disse: Vós sois os chefes das famílias levíticas; santificai-vos, vós e os vossos irmãos, e fazei subir a arca do Senhor, Deus de Israel, ao lugar que lhe preparei."},
+  {"v": 13, "t": "Porque da primeira vez não fostes vós que a levastes, o Senhor nosso Deus abriu brecha entre nós, pois não o buscamos como a norma mandava."},
+  {"v": 14, "t": "Os sacerdotes e os levitas santificaram-se, pois, para fazer subir a arca do Senhor, Deus de Israel;"},
+  {"v": 15, "t": "e os filhos de Levi levaram a arca de Deus nos ombros, com os varais, como Moisés tinha ordenado, segundo a palavra do Senhor."},
+  {"s": "Os cantores e os músicos"},
+  {"v": 16, "t": "Davi disse aos chefes dos levitas que designassem, dentre os seus irmãos, cantores com instrumentos de música, harpas, cítaras e címbalos, para fazerem ressoar com força os sons de alegria."},
+  {"v": 17, "t": "Os levitas designaram Hemã, filho de Joel; dentre os seus irmãos, Asaf, filho de Baraquias; e, dentre os filhos de Merari, seus irmãos, Etã, filho de Casaías;"},
+  {"v": 18, "t": "e com eles os seus irmãos de segunda ordem: Zacarias, Bani, Jaziel, Semiramot, Jaiel, Ani, Eliab, Banaías, Maasias, Matatias, Elifalu, Macenias, Obed-Edom e Jeiel, os porteiros."},
+  {"v": 19, "t": "Os cantores Hemã, Asaf e Etã tocavam címbalos de bronze bem sonoros;"},
+  {"v": 20, "t": "Zacarias, Oziel, Semiramot, Jaiel, Ani, Eliab, Maasias e Banaías tocavam harpas sobre as virgens;"},
+  {"v": 21, "t": "Matatias, Elifalu, Macenias, Obed-Edom, Jeiel e Ozazias tocavam cítaras sobre a oitava, para dirigir o canto."},
+  {"v": 22, "t": "Conenias, chefe dos levitas encarregados do transporte, dirigia o transporte, porque era muito entendido nisso."},
+  {"v": 23, "t": "Baraquias e Elcana eram porteiros da arca."},
+  {"v": 24, "t": "Os sacerdotes Sebanias, Josafá, Natanael, Amasai, Zacarias, Banaías e Eliezer tocavam as trombetas diante da arca de Deus; Obed-Edom e Jeías eram porteiros da arca."},
+  {"s": "A arca entra na Cidade de Davi"},
+  {"v": 25, "t": "Assim, Davi, os anciãos de Israel e os chefes de mil foram buscar com alegria a arca da aliança do Senhor na casa de Obed-Edom."},
+  {"v": 26, "t": "E, porque Deus ajudou os levitas que levavam a arca da aliança do Senhor, sacrificaram sete touros e sete carneiros."},
+  {"v": 27, "t": "Davi estava vestido com um manto de linho fino, assim como todos os levitas que levavam a arca, os cantores e Conenias, chefe do transporte; e Davi trazia também um efod de linho."},
+  {"v": 28, "t": "E todo o Israel fez subir a arca da aliança do Senhor entre aclamações, ao som da trombeta de chifre, das trombetas e dos címbalos, e ao som das harpas e das cítaras."},
+  {"v": 29, "t": "Quando a arca da aliança do Senhor chegou à Cidade de Davi, Micol, filha de Saul, olhando pela janela, viu o rei Davi dançando e pulando, e desprezou-o no seu coração."}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 2,
-   "texto": "Davi aprendeu a lição da morte de Oza: a arca deve ser levada como a Lei manda (Números 4,15; Deuteronômio 10,8).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 8,
-   "texto": "Elisafã e, nos versículos seguintes, Hebron e Oziel eram clãs de Caat (Êxodo 6,18.22), que se tinham tornado famílias levíticas importantes.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 16,
-   "texto": "O cronista, provavelmente ele próprio um levita cantor, faz remontar a Davi a organização da música do templo.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n04",
-   "v": 17,
-   "texto": "Hemã, Asaf e Etã são os três mestres de canto, cujos nomes aparecem nos títulos de vários salmos. Etã é chamado Iditun em 16,41 e 25,1.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n05",
-   "v": 20,
-   "texto": "Sobre as virgens e, no versículo seguinte, sobre a oitava, como nos títulos dos Salmos 46 e 6: indicações musicais de sentido incerto, talvez vozes agudas e graves.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n06",
-   "v": 26,
-   "texto": "Em 2 Samuel 6,13, Davi oferece um sacrifício depois dos primeiros seis passos: aqui se sublinha que Deus, desta vez, ajudou os levitas.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n07",
-   "v": 29,
-   "texto": "O cronista não conta a discussão entre Davi e Micol (2 Samuel 6,20-23); lembra só o desprezo da filha de Saul, que não buscou a arca.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n04", "v": 17, "texto": "Hemã, Asaf e Etã são os mestres de canto cujos nomes aparecem nos títulos de vários salmos.", "origem": "projeto antigo, enxugada"},
+  {"id": "n05", "v": 20, "texto": "Sobre as virgens e, no versículo seguinte, sobre a oitava: indicações musicais de sentido incerto, que aparecem também nos títulos de alguns salmos.", "origem": "projeto antigo, enxugada"}
  ],
  "comentarios": {}
 }

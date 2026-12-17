@@ -4,239 +4,56 @@
  "estado": "em preparo",
  "atualizado": "2026-12-17",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "Os que se juntaram a Davi em Siceleg",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "O exército que proclamou Davi rei",
-   "de": 24
-  }
+  {"id": "1", "titulo": "Os que se juntaram a Davi em Siceleg", "de": 1},
+  {"id": "2", "titulo": "O exército que proclamou Davi rei", "de": 24}
  ],
  "texto": [
-  {
-   "s": "Os que se juntaram a Davi em Siceleg"
-  },
-  {
-   "v": 1,
-   "t": "Estes são os que vieram ter com Davi em Siceleg, quando ainda se escondia de Saul, filho de Cis. Eram guerreiros valentes, que o ajudaram na guerra:"
-  },
-  {
-   "v": 2,
-   "t": "atiravam com o arco e com a funda, com a mão direita e com a esquerda, pedras e flechas. Eram benjaminitas, irmãos de Saul:"
-  },
-  {
-   "v": 3,
-   "t": "Aiezer, o chefe, e Joás, filhos de Samaá, de Gabaá; Jaziel e Falet, filhos de Azmavet; Beraca e Jeú, de Anatot;"
-  },
-  {
-   "v": 4,
-   "t": "Jesmaías, de Gabaon, valente entre os Trinta e chefe dos Trinta;"
-  },
-  {
-   "v": 5,
-   "t": "Jeremias, Jaaziel, Joanã e Jozabad, de Gederot;"
-  },
-  {
-   "v": 6,
-   "t": "Eluzai, Jerimot, Baalias, Samarias e Safatias, de Haruf;"
-  },
-  {
-   "v": 7,
-   "t": "Elcana, Jesias, Azareel, Joezer e Jesbaam, coreítas;"
-  },
-  {
-   "v": 8,
-   "t": "Joela e Zabadias, filhos de Jeroam, de Gedor."
-  },
-  {
-   "v": 9,
-   "t": "Também de Gad passaram para o lado de Davi, quando estava escondido no refúgio do deserto, guerreiros valentes, soldados treinados para a guerra, armados de escudo e lança; tinham rostos de leão e eram ágeis como as gazelas nos montes:",
-   "np": 1
-  },
-  {
-   "v": 10,
-   "t": "Ezer, o chefe; Abdias, o segundo; Eliab, o terceiro;"
-  },
-  {
-   "v": 11,
-   "t": "Masmana, o quarto; Jeremias, o quinto;"
-  },
-  {
-   "v": 12,
-   "t": "Etei, o sexto; Eliel, o sétimo;"
-  },
-  {
-   "v": 13,
-   "t": "Joanã, o oitavo; Elzabad, o nono;"
-  },
-  {
-   "v": 14,
-   "t": "Jeremias, o décimo; Macbanai, o décimo primeiro."
-  },
-  {
-   "v": 15,
-   "t": "Estes, dos filhos de Gad, eram chefes do exército: o menor valia por cem, e o maior por mil."
-  },
-  {
-   "v": 16,
-   "t": "Foram eles que atravessaram o Jordão no primeiro mês, quando transborda sobre todas as suas margens, e puseram em fuga todos os habitantes dos vales, a oriente e a ocidente."
-  },
-  {
-   "v": 17,
-   "t": "Vieram também filhos de Benjamim e de Judá ao refúgio onde Davi estava.",
-   "np": 1
-  },
-  {
-   "v": 18,
-   "t": "Davi saiu ao seu encontro e lhes disse: Se viestes a mim em paz, para me ajudar, o meu coração se unirá a vós; mas, se é para me trair em favor dos meus adversários, embora não haja violência nas minhas mãos, que o Deus de nossos pais o veja e faça justiça."
-  },
-  {
-   "v": 19,
-   "l": [
-    "Então o Espírito revestiu Amasai, chefe dos Trinta, e ele disse:",
-    "Somos teus, ó Davi;",
-    "estamos contigo, filho de Jessé!",
-    "Paz, paz a ti,",
-    "e paz aos que te ajudam,",
-    "porque o teu Deus te ajuda.",
-    "E Davi os acolheu e os fez chefes das suas tropas."
-   ]
-  },
-  {
-   "v": 20,
-   "t": "Também de Manassés passaram alguns para o lado de Davi, quando ele ia com os filisteus combater contra Saul. Mas ele não combateu com eles, porque os chefes dos filisteus, depois de deliberar, o despediram, dizendo: Ele passaria para o lado de Saul, seu senhor, à custa das nossas cabeças.",
-   "np": 1
-  },
-  {
-   "v": 21,
-   "t": "Quando ele voltou a Siceleg, passaram para o seu lado, de Manassés, Ednas, Jozabad, Jediel, Micael, Jozabad, Eliú e Seletai, chefes de mil em Manassés."
-  },
-  {
-   "v": 22,
-   "t": "Eles ajudaram Davi contra os bandos de saqueadores, porque eram todos guerreiros valentes; e tornaram-se chefes no exército."
-  },
-  {
-   "v": 23,
-   "t": "Cada dia vinham homens para junto de Davi, para ajudá-lo, até que se formou um grande exército, como um exército de Deus."
-  },
-  {
-   "s": "O exército que proclamou Davi rei"
-  },
-  {
-   "v": 24,
-   "t": "Este é o número dos chefes das tropas armadas que vieram ter com Davi em Hebron, para lhe transferir o reino de Saul, segundo a palavra do Senhor:",
-   "np": 1
-  },
-  {
-   "v": 25,
-   "t": "filhos de Judá, armados de escudo e lança: seis mil e oitocentos, prontos para a guerra;"
-  },
-  {
-   "v": 26,
-   "t": "dos filhos de Simeão, guerreiros valentes: sete mil e cem;"
-  },
-  {
-   "v": 27,
-   "t": "dos filhos de Levi: quatro mil e seiscentos;"
-  },
-  {
-   "v": 28,
-   "t": "e Joiada, chefe da família de Aarão, e com ele três mil e setecentos;"
-  },
-  {
-   "v": 29,
-   "t": "e Sadoc, jovem valente, e a sua família: vinte e dois chefes;"
-  },
-  {
-   "v": 30,
-   "t": "dos filhos de Benjamim, irmãos de Saul: três mil, porque até então a maior parte deles tinha permanecido fiel à casa de Saul;"
-  },
-  {
-   "v": 31,
-   "t": "dos filhos de Efraim: vinte mil e oitocentos, guerreiros valentes, homens famosos nas suas famílias;"
-  },
-  {
-   "v": 32,
-   "t": "da meia tribo de Manassés: dezoito mil, designados nominalmente para virem proclamar Davi rei;"
-  },
-  {
-   "v": 33,
-   "t": "dos filhos de Issacar, homens entendidos, que sabiam discernir os tempos e o que Israel devia fazer: duzentos chefes, e todos os seus irmãos às suas ordens;"
-  },
-  {
-   "v": 34,
-   "t": "de Zabulon, homens aptos para o combate, prontos para a batalha com toda espécie de armas: cinquenta mil, que vieram para se unir a ele sem duplicidade de coração;"
-  },
-  {
-   "v": 35,
-   "t": "de Neftali: mil chefes, e com eles trinta e sete mil homens armados de escudo e lança;"
-  },
-  {
-   "v": 36,
-   "t": "de Dã, prontos para a batalha: vinte e oito mil e seiscentos;"
-  },
-  {
-   "v": 37,
-   "t": "de Aser, aptos para o combate e prontos para a batalha: quarenta mil;"
-  },
-  {
-   "v": 38,
-   "t": "e do outro lado do Jordão, dos filhos de Rúben, de Gad e da meia tribo de Manassés, com toda espécie de armas de guerra: cento e vinte mil."
-  },
-  {
-   "v": 39,
-   "t": "Todos estes homens de guerra, prontos para a batalha, vieram a Hebron de coração íntegro, para proclamar Davi rei sobre todo o Israel; e também todo o resto de Israel era unânime em proclamar Davi rei.",
-   "np": 1
-  },
-  {
-   "v": 40,
-   "t": "Ficaram ali com Davi três dias, comendo e bebendo, porque os seus irmãos lhes tinham preparado provisões."
-  },
-  {
-   "v": 41,
-   "t": "E também os seus vizinhos, até Issacar, Zabulon e Neftali, traziam víveres em jumentos, camelos, mulas e bois: farinha, tortas de figos e de passas, vinho, azeite, bois e ovelhas em abundância; porque havia alegria em Israel."
-  }
+  {"s": "Os que se juntaram a Davi em Siceleg"},
+  {"v": 1, "t": "Estes são os que vieram ter com Davi em Siceleg, quando ainda se escondia de Saul, filho de Cis. Eram guerreiros valentes, que o ajudaram na guerra:"},
+  {"v": 2, "t": "armados de arco, atiravam pedras e flechas com a mão direita e com a esquerda. Eram benjaminitas, irmãos de Saul:"},
+  {"v": 3, "t": "Aiezer, o chefe, e Joás, filhos de Samaá, de Gabaá; Jaziel e Falet, filhos de Azmavet; Beraca e Jeú, de Anatot;"},
+  {"v": 4, "t": "Jesmaías, de Gabaon, valente entre os Trinta e chefe dos Trinta;"},
+  {"v": 5, "t": "Jeremias, Jaaziel, Joanã e Jozabad, de Gederot;"},
+  {"v": 6, "t": "Eluzai, Jerimot, Baalias, Samarias e Safatias, de Haruf;"},
+  {"v": 7, "t": "Elcana, Jesias, Azareel, Joezer e Jesbaam, coreítas;"},
+  {"v": 8, "t": "Joela e Zabadias, filhos de Jeroam, de Gedor."},
+  {"v": 9, "t": "Também de Gad passaram para o lado de Davi, quando estava escondido no refúgio do deserto, guerreiros valentes, soldados treinados para a guerra, armados de escudo e lança; tinham rostos de leão e eram ágeis como as gazelas nos montes:", "np": 1},
+  {"v": 10, "t": "Ezer, o chefe; Abdias, o segundo; Eliab, o terceiro;"},
+  {"v": 11, "t": "Masmana, o quarto; Jeremias, o quinto;"},
+  {"v": 12, "t": "Etei, o sexto; Eliel, o sétimo;"},
+  {"v": 13, "t": "Joanã, o oitavo; Elzabad, o nono;"},
+  {"v": 14, "t": "Jeremias, o décimo; Macbanai, o décimo primeiro."},
+  {"v": 15, "t": "Estes, dos filhos de Gad, eram chefes do exército: o menor valia por cem, e o maior por mil."},
+  {"v": 16, "t": "Foram eles que atravessaram o Jordão no primeiro mês, quando transborda sobre todas as suas margens, e puseram em fuga todos os habitantes dos vales, a oriente e a ocidente."},
+  {"v": 17, "t": "Vieram também filhos de Benjamim e de Judá ao refúgio onde Davi estava.", "np": 1},
+  {"v": 18, "t": "Davi saiu ao seu encontro e lhes disse: Se viestes a mim em paz, para me ajudar, o meu coração se unirá a vós; mas, se é para me trair em favor dos meus adversários, embora não haja violência nas minhas mãos, que o Deus de nossos pais o veja e faça justiça."},
+  {"v": 19, "l": ["Então o Espírito revestiu Amasai, chefe dos Trinta, e ele disse:", "Somos teus, ó Davi;", "estamos contigo, filho de Jessé!", "Paz, paz a ti,", "e paz aos que te ajudam,", "porque o teu Deus te ajuda.", "E Davi os acolheu e os fez chefes das suas tropas."]},
+  {"v": 20, "t": "Também de Manassés passaram alguns para o lado de Davi, quando ele ia com os filisteus combater contra Saul. Mas ele não combateu com eles, porque os chefes dos filisteus, depois de deliberar, o despediram, dizendo: Ele passaria para o lado de Saul, seu senhor, à custa das nossas cabeças.", "np": 1},
+  {"v": 21, "t": "Quando ele voltou a Siceleg, passaram para o seu lado, de Manassés, Ednas, Jozabad, Jediel, Micael, Jozabad, Eliú e Seletai, chefes de mil em Manassés."},
+  {"v": 22, "t": "Eles ajudaram Davi contra os bandos de saqueadores, porque eram todos guerreiros valentes; e tornaram-se chefes no exército."},
+  {"v": 23, "t": "Cada dia vinham homens para junto de Davi, para ajudá-lo, até que se formou um grande exército, como um exército de Deus."},
+  {"s": "O exército que proclamou Davi rei"},
+  {"v": 24, "t": "Este é o número dos chefes das tropas armadas que vieram ter com Davi em Hebron, para lhe transferir o reino de Saul, segundo a palavra do Senhor:"},
+  {"v": 25, "t": "filhos de Judá, armados de escudo e lança: seis mil e oitocentos, prontos para a guerra;"},
+  {"v": 26, "t": "dos filhos de Simeão, guerreiros valentes: sete mil e cem;"},
+  {"v": 27, "t": "dos filhos de Levi: quatro mil e seiscentos;"},
+  {"v": 28, "t": "e Joiada, chefe da família de Aarão, e com ele três mil e setecentos;"},
+  {"v": 29, "t": "e Sadoc, jovem valente, e a sua família: vinte e dois chefes;"},
+  {"v": 30, "t": "dos filhos de Benjamim, irmãos de Saul: três mil, porque até então a maior parte deles tinha permanecido fiel à casa de Saul;"},
+  {"v": 31, "t": "dos filhos de Efraim: vinte mil e oitocentos, guerreiros valentes, homens famosos nas suas famílias;"},
+  {"v": 32, "t": "da meia tribo de Manassés: dezoito mil, designados nominalmente para virem proclamar Davi rei;"},
+  {"v": 33, "t": "dos filhos de Issacar, homens entendidos, que sabiam discernir os tempos e o que Israel devia fazer: duzentos chefes, e todos os seus irmãos às suas ordens;"},
+  {"v": 34, "t": "de Zabulon, homens aptos para o combate, prontos para a batalha com toda espécie de armas: cinquenta mil, que vieram para se unir a ele sem duplicidade de coração;"},
+  {"v": 35, "t": "de Neftali: mil chefes, e com eles trinta e sete mil homens armados de escudo e lança;"},
+  {"v": 36, "t": "de Dã, prontos para a batalha: vinte e oito mil e seiscentos;"},
+  {"v": 37, "t": "de Aser, aptos para o combate e prontos para a batalha: quarenta mil;"},
+  {"v": 38, "t": "e do outro lado do Jordão, dos filhos de Rúben, de Gad e da meia tribo de Manassés, com toda espécie de armas de guerra: cento e vinte mil."},
+  {"v": 39, "t": "Todos estes homens de guerra, prontos para a batalha, vieram a Hebron de coração íntegro, para proclamar Davi rei sobre todo o Israel; e também todo o resto de Israel era unânime em proclamar Davi rei.", "np": 1},
+  {"v": 40, "t": "Ficaram ali com Davi três dias, comendo e bebendo, porque os seus irmãos lhes tinham preparado provisões."},
+  {"v": 41, "t": "E também os seus vizinhos, até Issacar, Zabulon e Neftali, traziam víveres em jumentos, camelos, mulas e bois: farinha, tortas de figos e de passas, vinho, azeite, bois e ovelhas em abundância; porque havia alegria em Israel."}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "Até da tribo de Saul vieram homens para Davi: o cronista mostra que todo o Israel reconheceu, pouco a pouco, o rei escolhido por Deus.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 16,
-   "texto": "No primeiro mês, na primavera, o Jordão enche com o degelo do Hermon: atravessá-lo era uma façanha.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 19,
-   "texto": "O Espírito revestiu Amasai, como a um profeta: é Deus quem proclama, pela sua boca, a lealdade a Davi.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n04",
-   "v": 20,
-   "texto": "Ver 1 Samuel 29.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n05",
-   "v": 33,
-   "texto": "Homens que sabiam discernir os tempos: a sabedoria de reconhecer a hora de Deus. Jesus censurará os que sabem ler o céu, mas não os sinais dos tempos (Mateus 16,3).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n06",
-   "v": 41,
-   "texto": "A proclamação de Davi é uma grande festa de todo o povo, figura do reino messiânico.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n02", "v": 16, "texto": "No primeiro mês, na primavera, o Jordão enche com o degelo do Hermon: atravessá-lo era uma façanha.", "origem": "projeto antigo"}
  ],
  "comentarios": {}
 }
