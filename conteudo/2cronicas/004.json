@@ -34,5 +34,19 @@
  "notas": [
   {"id": "n01", "v": 1, "texto": "O altar dos holocaustos, no átrio, diante do templo.", "origem": "projeto antigo, encurtada"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "mar-e-atrio",
+     "titulo": "O mar de bronze e o grande átrio: o batismo e os fiéis de fé simples",
+     "versiculos": [2, 6, 9],
+     "itens": [
+      {"id": "beda-templo-19-o-mar-de-bronze-e-o-batismo", "autor": "São Beda, o Venerável", "sobre": "monge (c. 673–735), Doutor da Igreja", "obra": "Sobre o templo de Salomão (De templo Salomonis)", "passagem": "cap. 19 (PL 91, 786C-D)", "texto": "«“Fez também o mar de metal fundido”, e o que segue. Este mar fundido foi feito como figura do banho da salvação, em que somos purificados para a remissão dos pecados. Os sacerdotes, de fato, se lavavam nele, como as Crônicas atestam claramente. Ora, é sabido que as Escrituras chamam “sacerdotes”, em figura, a todos os eleitos, porque são membros do sumo sacerdote, nosso Senhor Jesus Cristo. E com razão a Escritura deu a este recipiente o nome de mar, em memória do mar Vermelho, em que a figura do batismo já se tinha dado antes, pela morte dos egípcios e pela libertação do povo de Deus, como explica o Apóstolo: “Todos os nossos pais estiveram debaixo da nuvem, todos atravessaram o mar, e todos foram batizados em Moisés, na nuvem e no mar.”»", "link": "https://mlat.uzh.ch/browser/cps_2.Beda.DeTeSa", "original": "Fecit quoque mare fusile, etc. Mare hoc fusile in figuram lavacri salutaris, quo in remissionem peccatorum emundamur, factum est. Namque sacerdotes in eo lavabantur, ut verba dierum aperte testantur. Sacerdotes autem constat omnes electos typice in Scripturis vocari, eo quod sint membra summi sacerdotis Domini nostri Jesu Christi. Et recte huic vasi nomen maris Scriptura indidit, in memoriam videlicet maris Rubri, in quo prius per exstinctionem Aegyptiorum, et populi Dei liberationem forma baptismi praecessit, exponente Apostolo ac dicente: Quoniam omnes patres nostri sub nube fuerunt, et omnes mare transierunt, et omnes in Moyse baptizati sunt in nube et in mari."},
+      {"id": "hugo-fouilloy-claustro-24-o-grande-atrio", "autor": "Hugo de Fouilloy", "sobre": "cônego regular, prior de Saint-Laurent-au-Bois, na Picardia (c. 1100–c. 1173), autor do tratado *Sobre o claustro da alma*", "obra": "Sobre o claustro da alma (De claustro animae)", "passagem": "livro 3, cap. 24, «O átrio exterior» (PL 176, 1126B-D)", "texto": "«[…] isto é, o átrio exterior, no qual se figuram os corações dos que ainda vivem segundo a carne. Estes, por permanecerem na fé comum e simples, pertencem ao edifício do templo. Mas não chegam a imolar por si mesmos as vítimas: apresentam-nas pela mão dos sacerdotes, para que rezem por eles. Também oferecem vítimas quando, do que lhes sobra, sustentam os necessitados e os ministros da Igreja. Clamam ao Senhor desde a sua fraqueza, quando desejam, com todo o desejo da alma, ser tirados do fundo da sua morada terrena. Estão longe do templo e, no entanto, dirigem o olhar para o templo: admiram o brilho do ouro e a beleza da obra, e veneram, com afeto de piedosa devoção, a vida dos homens elevados, que não conseguem alcançar na prática.»", "link": "https://mlat.uzh.ch/browser/cps_2.HuDeFo.DeClAn", "original": "[...] id est, exterius atrium, in quo designantur corda carnalium. Qui per hoc quod in communi et simplici fide manent, ad aedificium templi pertinent. Nec tamen tales sunt, ut per se hostias immolent, sed in manu sacerdotum eas offerunt, ut pro eis orent. Hostias etiam offerunt, dum ex abundantia rerum, quas possident, egentes quosque sive ministros Ecclesiae offerendo pascunt. De infirmis ad Dominum clamant, dum de profundo terrenae habitationis erui toto desiderio mentis exoptant. Longe a templo remoti sunt, et tamen in templum intuitum dirigunt. Auri fulgorem et pulchritudinem operis admirantur, dum virorum sublimium vitam, quam attingere nequeunt effectu, piae devotionis venerantur affectu."}
+     ]
+    }
+   ]
+  }
+ }
 }
