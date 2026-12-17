@@ -22,7 +22,7 @@
   {"v": 10, "t": "E o escriba Safã contou ao rei: O sacerdote Helcias deu-me um livro. E Safã o leu diante do rei."},
   {"v": 11, "t": "Quando o rei ouviu as palavras do livro da Lei, rasgou as vestes,"},
   {"v": 12, "t": "e deu esta ordem ao sacerdote Helcias, a Aicam, filho de Safã, a Acobor, filho de Mica, ao escriba Safã e a Asaías, servo do rei:"},
-  {"v": 13, "t": "Ide consultar o Senhor por mim, pelo povo e por todo o Judá, a respeito das palavras deste livro que foi encontrado; porque é grande a ira do Senhor que se acendeu contra nós, porque os nossos pais não obedeceram às palavras deste livro, praticando tudo o que nele está escrito para nós."},
+  {"v": 13, "t": "Ide consultar o Senhor por mim, pelo povo e por todo o Judá, a respeito das palavras deste livro que foi encontrado; porque é grande a ira do Senhor que se acendeu contra nós, porque os nossos pais não obedeceram às palavras deste livro, para cumprirem tudo o que nele está escrito a nosso respeito."},
   {"v": 14, "t": "O sacerdote Helcias, Aicam, Acobor, Safã e Asaías foram ter com a profetisa Hulda, mulher de Selum, filho de Tecua, filho de Haraas, o guarda do vestuário; ela morava em Jerusalém, no bairro novo. E falaram com ela.", "np": 1},
   {"v": 15, "t": "Ela lhes respondeu: Assim diz o Senhor, Deus de Israel: Dizei ao homem que vos enviou a mim:"},
   {"v": 16, "t": "Assim diz o Senhor: Vou fazer vir a desgraça sobre este lugar e sobre os seus habitantes, todas as palavras do livro que o rei de Judá leu,"},
@@ -32,12 +32,9 @@
   {"v": 20, "t": "Por isso te reunirei a teus pais, e serás recolhido em paz ao teu túmulo, e os teus olhos não verão toda a desgraça que farei vir sobre este lugar. E levaram ao rei a resposta."}
  ],
  "notas": [
-  {"id": "n01", "v": 2, "texto": "Josias é o rei ideal do livro dos Reis, anunciado três séculos antes pelo homem de Deus de Betel (1 Reis 13,2).", "origem": "projeto antigo"},
-  {"id": "n02", "v": 3, "texto": "Em 622 antes de Cristo.", "origem": "projeto antigo"},
-  {"id": "n03", "v": 8, "texto": "O livro da Lei era provavelmente o núcleo do Deuteronômio, talvez escondido durante a perseguição de Manassés. A sua descoberta desencadeia a grande reforma de Josias.", "origem": "projeto antigo"},
-  {"id": "n04", "v": 13, "texto": "O rei lê as maldições da Lei contra a infidelidade (Deuteronômio 28) e compreende que o povo está sob a ameaça delas.", "origem": "projeto antigo"},
-  {"id": "n05", "v": 14, "texto": "Hulda é uma das poucas profetisas do Antigo Testamento, com Míriam e Débora. É a ela, e não a Jeremias, já ativo, que o rei manda consultar.", "origem": "projeto antigo"},
-  {"id": "n06", "v": 20, "texto": "Em paz: Josias morrerá na batalha de Meguido (23,29), mas antes da catástrofe de Jerusalém.", "origem": "projeto antigo"}
+  {"id": "n01", "v": 3, "texto": "Em 622 antes de Cristo.", "origem": "projeto antigo"},
+  {"id": "n02", "v": 8, "texto": "O livro da Lei era, ao que tudo indica, o Deuteronômio ou uma parte dele.", "origem": "projeto antigo, encurtada"},
+  {"id": "n03", "v": 20, "texto": "Em paz: Josias morrerá na batalha de Meguido (23,29), mas antes da catástrofe de Jerusalém.", "origem": "projeto antigo"}
  ],
  "comentarios": {}
 }
