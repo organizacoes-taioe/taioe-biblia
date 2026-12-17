@@ -4,14 +4,14 @@
  "estado": "em preparo",
  "atualizado": "2026-12-17",
  "trechos": [
-  {"id": "1", "titulo": "Atalia e o menino Joás", "de": 1},
-  {"id": "2", "titulo": "A morte de Atalia", "de": 13}
+  {"id": "1", "titulo": "Atália e o menino Joás", "de": 1},
+  {"id": "2", "titulo": "A morte de Atália", "de": 13}
  ],
  "texto": [
-  {"s": "Atalia e o menino Joás"},
-  {"v": 1, "t": "Quando Atalia, mãe de Ocozias, viu que o seu filho tinha morrido, levantou-se e exterminou toda a descendência real."},
-  {"v": 2, "t": "Mas Josaba, filha do rei Jorão, irmã de Ocozias, tomou Joás, filho de Ocozias, e o tirou às escondidas do meio dos filhos do rei que estavam sendo mortos, e o pôs com a sua ama no quarto das camas; e assim o esconderam de Atalia, e ele não foi morto."},
-  {"v": 3, "t": "Ele ficou escondido com ela na casa do Senhor durante seis anos, enquanto Atalia reinava sobre o país."},
+  {"s": "Atália e o menino Joás"},
+  {"v": 1, "t": "Quando Atália, mãe de Ocozias, viu que o seu filho tinha morrido, levantou-se e exterminou toda a descendência real."},
+  {"v": 2, "t": "Mas Josaba, filha do rei Jorão, irmã de Ocozias, tomou Joás, filho de Ocozias, e o tirou às escondidas do meio dos filhos do rei que estavam sendo mortos, e o pôs com a sua ama no quarto das camas; e assim o esconderam de Atália, e ele não foi morto."},
+  {"v": 3, "t": "Ele ficou escondido com ela na casa do Senhor durante seis anos, enquanto Atália reinava sobre o país."},
   {"v": 4, "t": "No sétimo ano, Joiada mandou chamar os chefes de cem dos cários e da guarda, e os fez entrar consigo na casa do Senhor. Fez com eles uma aliança e, depois de os fazer jurar na casa do Senhor, mostrou-lhes o filho do rei.", "np": 1},
   {"v": 5, "t": "E deu-lhes esta ordem: Eis o que haveis de fazer: um terço de vós, os que entram de serviço no sábado, montará guarda no palácio do rei;"},
   {"v": 6, "t": "outro terço estará na porta de Sur, e outro terço na porta que fica atrás do quartel da guarda; e montareis guarda à casa, por turnos."},
@@ -21,18 +21,18 @@
   {"v": 10, "t": "O sacerdote deu aos chefes de cem as lanças e os escudos do rei Davi, que estavam na casa do Senhor."},
   {"v": 11, "t": "Os guardas postaram-se, cada um com as armas na mão, desde o lado direito do templo até o lado esquerdo, entre o altar e o templo, em volta do rei."},
   {"v": 12, "t": "Então Joiada fez sair o filho do rei, pôs-lhe o diadema e o Testemunho; e o proclamaram rei e o ungiram. E bateram palmas, gritando: Viva o rei!"},
-  {"s": "A morte de Atalia"},
-  {"v": 13, "t": "Atalia ouviu o clamor dos guardas e do povo e foi ter com a multidão, na casa do Senhor."},
-  {"v": 14, "t": "Viu o rei de pé junto à coluna, segundo o costume, e os chefes e as trombetas junto do rei, e todo o povo da terra em festa, tocando as trombetas. Então Atalia rasgou as vestes e gritou: Traição! Traição!"},
+  {"s": "A morte de Atália"},
+  {"v": 13, "t": "Atália ouviu o clamor dos guardas e do povo e foi ter com a multidão, na casa do Senhor."},
+  {"v": 14, "t": "Viu o rei de pé junto à coluna, segundo o costume, e os chefes e as trombetas junto do rei, e todo o povo da terra em festa, tocando as trombetas. Então Atália rasgou as vestes e gritou: Traição! Traição!"},
   {"v": 15, "t": "Mas o sacerdote Joiada deu esta ordem aos chefes de cem que comandavam o exército: Fazei-a sair por entre as fileiras; e quem a seguir, matai-o à espada. Porque o sacerdote tinha dito: Que ela não seja morta na casa do Senhor."},
   {"v": 16, "t": "Agarraram-na e a levaram pelo caminho da entrada dos Cavalos até o palácio, e ali ela foi morta."},
   {"v": 17, "t": "Joiada fez entre o Senhor, o rei e o povo uma aliança, para que fossem o povo do Senhor; e também entre o rei e o povo.", "np": 1},
   {"v": 18, "t": "Todo o povo da terra foi ao templo de Baal e o demoliu; despedaçaram completamente os seus altares e as suas imagens, e mataram Matã, sacerdote de Baal, diante dos altares. O sacerdote pôs guardas na casa do Senhor;"},
   {"v": 19, "t": "depois tomou os chefes de cem, os cários, os guardas e todo o povo da terra, e fizeram descer o rei da casa do Senhor; entraram no palácio pelo caminho da porta dos Guardas, e ele se sentou no trono dos reis."},
-  {"v": 20, "t": "Todo o povo da terra se alegrou, e a cidade ficou tranquila. Atalia tinha sido morta à espada no palácio do rei."}
+  {"v": 20, "t": "Todo o povo da terra se alegrou, e a cidade ficou tranquila. Atália tinha sido morta à espada no palácio do rei."}
  ],
  "notas": [
-  {"id": "n01", "v": 1, "texto": "Atalia, filha de Acab e de Jezabel, foi a única mulher a reinar em Jerusalém. Matando a descendência real, quase extinguiu a casa de Davi.", "origem": "projeto antigo, revista"},
+  {"id": "n01", "v": 1, "texto": "Atália, filha de Acab e de Jezabel, foi a única mulher a reinar em Jerusalém. Matando a descendência real, quase extinguiu a casa de Davi.", "origem": "projeto antigo, revista"},
   {"id": "n02", "v": 2, "texto": "Segundo o livro das Crônicas, Josaba era mulher do sacerdote Joiada; por isso pôde esconder o menino na casa do Senhor (2 Crônicas 22,11).", "origem": "projeto antigo, revista"},
   {"id": "n03", "v": 4, "texto": "Os cários eram soldados estrangeiros a serviço da guarda do rei.", "origem": "projeto antigo, revista"},
   {"id": "n04", "v": 12, "texto": "O Testemunho: provavelmente o texto da Lei ou da aliança, entregue ao rei no dia da coroação (Deuteronômio 17,18-19).", "origem": "projeto antigo, revista"}
