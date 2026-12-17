@@ -47,8 +47,8 @@
  ],
  "notas": [
   {"id": "n01", "v": 1, "apos": "filhos de Noé", "texto": "Esta lista, chamada tábua das nações, reparte a humanidade inteira em setenta povos, todos descendentes de Noé.", "origem": "projeto antigo, revista: saiu o comentário"},
-  {"id": "n02", "v": 10, "apos": "Senaar", "texto": "Babel é a Babilônia, e Senaar, a planície da Mesopotâmia, entre os rios Tigre e Eufrates.", "origem": "nova: lugares (servem também a Gn 11,2.9); saiu a de Nemrod, que interpretava"},
-  {"id": "n03", "v": 21, "apos": "Héber", "texto": "De Héber vem, ao que parece, o nome dos hebreus.", "origem": "projeto antigo, revista: ficou só a identificação"}
+  {"id": "n02", "v": 10, "apos": "Senaar", "texto": "Babel é a Babilônia, e Senaar, a planície da Mesopotâmia, entre os rios Tigre e Eufrates.", "origem": "nova: lugares (servem também a Gn 11,2.9); saiu a de Nemrod, que interpretava", "revista": true},
+  {"id": "n03", "v": 21, "apos": "Héber", "texto": "De Héber vem, ao que parece, o nome dos hebreus.", "origem": "projeto antigo, revista: ficou só a identificação", "revista": true}
  ],
  "comentarios": {
   "2": {

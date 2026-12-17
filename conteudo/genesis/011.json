@@ -46,10 +46,10 @@
   {"v": 32, "t": "Os dias de Taré foram duzentos e cinco anos; e Taré morreu em Harã."}
  ],
  "notas": [
-  {"id": "n01", "v": 3, "apos": "argamassa", "texto": "Na Mesopotâmia quase não há pedra: constrói-se com tijolo cozido e betume.", "origem": "projeto antigo, revista: saiu a ironia"},
-  {"id": "n02", "v": 4, "apos": "torre", "texto": "As cidades da Babilônia tinham grandes torres de degraus, que se diziam ligar a terra ao céu.", "origem": "projeto antigo, revista: ficou só o contexto"},
-  {"id": "n03", "v": 9, "apos": "Babel", "texto": "Em hebraico, o nome Babel soa como o verbo «confundir».", "origem": "projeto antigo, revista: ficou só o jogo do nome, que o versículo explica"},
-  {"id": "n04", "v": 31, "apos": "Harã", "texto": "Ur ficava no sul da Mesopotâmia; Harã, no norte, no caminho para Canaã.", "origem": "nova: lugares pouco conhecidos (no lugar da nota do projeto antigo, que interpretava)"}
+  {"id": "n01", "v": 3, "apos": "argamassa", "texto": "Na Mesopotâmia quase não há pedra: constrói-se com tijolo cozido e betume.", "origem": "projeto antigo, revista: saiu a ironia", "revista": true},
+  {"id": "n02", "v": 4, "apos": "torre", "texto": "As cidades da Babilônia tinham grandes torres de degraus, que se diziam ligar a terra ao céu.", "origem": "projeto antigo, revista: ficou só o contexto", "revista": true},
+  {"id": "n03", "v": 9, "apos": "Babel", "texto": "Em hebraico, o nome Babel soa como o verbo «confundir».", "origem": "projeto antigo, revista: ficou só o jogo do nome, que o versículo explica", "revista": true},
+  {"id": "n04", "v": 31, "apos": "Harã", "texto": "Ur ficava no sul da Mesopotâmia; Harã, no norte, no caminho para Canaã.", "origem": "nova: lugares pouco conhecidos (no lugar da nota do projeto antigo, que interpretava)", "revista": true}
  ],
  "comentarios": {
   "1": {

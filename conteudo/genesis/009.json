@@ -43,9 +43,8 @@
   {"v": 29, "t": "E todos os dias de Noé foram novecentos e cinquenta anos; e morreu."}
  ],
  "notas": [
-  {"id": "n01", "v": 4, "apos": "sangue", "texto": "Os Apóstolos mantiveram esta proibição para os cristãos vindos do paganismo (Atos 15,20.29).", "origem": "projeto antigo, revista: ficou só a referência principal"},
-  {"id": "n02", "v": 8, "texto": "No 1º domingo da Quaresma (ano B), esta leitura vem com a da Primeira Carta de São Pedro, que vê na arca, em que oito pessoas se salvaram pela água, a figura do batismo (1Pedro 3,20-21).", "origem": "nova: a leitura da Missa ilumina a aliança e o dilúvio"},
-  {"id": "n03", "v": 25, "apos": "Maldito seja Canaã!", "texto": "Nota do tradutor: esta maldição foi invocada, em séculos recentes, para justificar a escravidão dos povos africanos; o texto não diz nada disso.", "origem": "projeto antigo, revista: saiu a explicação do texto (regra do Sl 35,4)"}
+  {"id": "n01", "v": 4, "apos": "sangue", "texto": "Os Apóstolos mantiveram esta proibição para os cristãos vindos do paganismo (Atos 15,20.29).", "origem": "projeto antigo, revista: ficou só a referência principal", "revista": true},
+  {"id": "n02", "v": 8, "texto": "No 1º domingo da Quaresma (ano B), esta leitura vem com a da Primeira Carta de São Pedro, que vê na arca, em que oito pessoas se salvaram pela água, a figura do batismo (1Pedro 3,20-21).", "origem": "nova: a leitura da Missa ilumina a aliança e o dilúvio", "revista": true}
  ],
  "comentarios": {
   "1": {
