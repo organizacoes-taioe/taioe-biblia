@@ -1,0 +1,86 @@
+[
+ {
+  "autor_id": "Cornélio a Lápide",
+  "direitos": "domínio público",
+  "autor": "Cornélio a Lápide",
+  "datas": "1567–1637",
+  "titulo_autor": "jesuíta, exegeta",
+  "obra": "Comentário ao Primeiro Livro dos Paralipômenos (Commentaria in librum I Paralipomenon)",
+  "passagem": "cap. 24, notas aos vv. 3 e 5",
+  "edicao": "Commentaria in Scripturam Sacram, Lyon (Pelagaud), t. II, p. 709; OCR do archive.org, não conferido na imagem",
+  "capitulo": 24,
+  "trecho": "1",
+  "versiculos": [
+   3,
+   5,
+   31
+  ],
+  "lingua": "la",
+  "original": "Divisit, inquam, David non per se, sed per duos Pontifices, scilicet per Sadoc qui erat ex posteris Eleazar, et per Ahimelech qui erat ex posteris Ithamar. Ad Pontificem enim spectabat haec sacerdotum distributio, non ad regem. [...] Porro divisit utrasque inter se familias sortibus, ne quis queri posset se inique postpositum, et alterum ex favore antepositum, sed omnes pari jure et conditione censerentur: quare sorte res acta est, et sors cuique suum ordinem et vicem assignavit.",
+  "fonte_url": "https://archive.org/details/commentariainscr02lapi",
+  "traducao_pt": "«Davi dividiu os sacerdotes não por si mesmo, mas por meio dos dois sumos sacerdotes, Sadoc, descendente de Eleazar, e Aquimelec, descendente de Itamar. Pois cabia ao sumo sacerdote essa distribuição dos sacerdotes, não ao rei. [...] «Dividiu as duas famílias entre si por sorteio», para que ninguém pudesse queixar-se de ter sido injustamente posto atrás, ou de que outro tivesse sido preferido por favor; todos foram tratados com igual direito e condição. Por isso o assunto se resolveu por sorte, e a sorte atribuiu a cada um a sua ordem e o seu turno.»",
+  "temas": [
+   "a sorte que reparte por igual",
+   "o rei e o sumo sacerdote"
+  ],
+  "resumo": "Lápide: Davi dividiu as vinte e quatro classes por meio dos sumos sacerdotes Sadoc e Aquimelec, e pela sorte, para que ninguém se sentisse preterido ou favorecido.",
+  "relevancia": 2,
+  "nota": "OCR limpo à mão; conferir na p. 709 (n716).",
+  "id": "lapide-comentario-ao--24-3-5-a-sorte-que-"
+ },
+ {
+  "autor_id": "São Tomás de Aquino",
+  "direitos": "domínio público",
+  "autor": "São Tomás de Aquino",
+  "datas": "1225–1274",
+  "titulo_autor": "dominicano, Doutor da Igreja",
+  "obra": "Catena Áurea sobre Lucas (Catena aurea in Lucam), cap. 1, lição 3 (compilação de Tomás; falas de Beda e de Ambrósio)",
+  "passagem": "cap. 1, lição 3, sobre Lc 1,8-9",
+  "edicao": "Corpus Thomisticum (texto leonino)",
+  "capitulo": 24,
+  "trecho": "1",
+  "versiculos": [
+   10
+  ],
+  "lingua": "la",
+  "original": "Per Moysen dominus unum constituit summum sacerdotem, cui mortuo unum succedere iussit; et hoc usque ad David tempora servatum est, a quo plures fieri domino agente decretum est: unde nunc Zacharias in ordine vicis suae sacerdotio functus esse asseritur cum dicitur factum est autem cum sacerdotio fungeretur Zacharias in ordine vicis suae ante Deum, secundum consuetudinem sacerdotalem, sorte exiit ut incensum poneret ingressus in templum domini . Ambrosius. Videtur autem hic Zacharias summus designari sacerdos: quia semel in anno solus summus sacerdos in secundo sanctuario intrabat, non sine sanguine, quem offerret pro se, et pro populi delictis . Beda. Non autem nunc nova sorte electus est cum incensum esset adolendum, sed prisca sorte, cum ex ordine sui pontificatus in vicem Abia succederet. [...] Ille igitur quaerebatur, et alius figurabatur, verus in aeternum sacerdos, qui non hostiarum cruore, sed proprio, patrem Deum generi reconciliaret humano: et tunc quidem vices erant, nunc autem est perpetuitas",
+  "fonte_url": "https://www.corpusthomisticum.org/clc012.html",
+  "traducao_pt": "«Por Moisés, o Senhor constituiu um só sumo sacerdote, e mandou que, morto este, um só lhe sucedesse; isso se guardou até o tempo de Davi, por quem, agindo o Senhor, se decretou que houvesse vários. Por isso se diz agora que Zacarias exercia o sacerdócio «na ordem do seu turno», e que «pela sorte lhe coube entrar para pôr o incenso». Não foi escolhido por uma sorte nova quando se devia queimar o incenso, mas pela sorte antiga, ao suceder, na ordem do seu sacerdócio, ao turno de Abias. [...] Aquele sumo sacerdote era procurado, e outro era prefigurado: o verdadeiro sacerdote para sempre, que reconciliaria o gênero humano com Deus Pai não com o sangue de vítimas, mas com o próprio. Então havia turnos; agora há perpetuidade.»",
+  "temas": [
+   "Zacarias, da classe de Abias",
+   "os turnos e o sacerdócio perpétuo de Cristo"
+  ],
+  "resumo": "Beda e Ambrósio, reunidos por Tomás: Davi multiplicou os sacerdotes em turnos, e Zacarias servia pelo turno de Abias; os turnos passam, o sacerdócio de Cristo é perpétuo.",
+  "relevancia": 2,
+  "nota": "Falas de Beda e Ambrósio na Catena; o principal decide se fica com a atribuição à Catena ou ao grupo dos latinos (Beda, In Lucam; Ambrósio, Exp. Lc. I). Ambas as falas já aparecem em 024/base/tomas-catena-aurea.md.",
+  "id": "aquino-catena-aurea-s-24-10-zacarias-da"
+ },
+ {
+  "autor_id": "São Tomás de Aquino",
+  "direitos": "domínio público",
+  "autor": "São Tomás de Aquino",
+  "datas": "1225–1274",
+  "titulo_autor": "dominicano, Doutor da Igreja",
+  "obra": "Contra os que atacam o culto de Deus e a vida religiosa (Contra impugnantes Dei cultum et religionem), parte 2",
+  "passagem": "parte 2, cap. 4 (sobre a pregação confiada a quem não é pároco)",
+  "edicao": "Corpus Thomisticum (texto leonino)",
+  "capitulo": 24,
+  "trecho": "1",
+  "versiculos": [
+   1,
+   3,
+   19
+  ],
+  "lingua": "la",
+  "original": "David enim laudatur de hoc quod cultum Dei ampliavit, vigintiquatuor sacerdotes constituendo, ut magis posset populus expediri, ut patet I Paral. XXIV.",
+  "fonte_url": "https://www.corpusthomisticum.org/oci2.html",
+  "traducao_pt": "«Davi é louvado por ter ampliado o culto de Deus, constituindo vinte e quatro sacerdotes, para que o povo pudesse ser melhor atendido, como se vê em 1 Crônicas 24.»",
+  "temas": [
+   "as vinte e quatro classes servem ao povo"
+  ],
+  "resumo": "Tomás cita Davi, que ampliou o culto dividindo os sacerdotes em vinte e quatro turnos para atender melhor o povo.",
+  "relevancia": 1,
+  "nota": "Curta; argumento de Tomás sobre os frades pregadores. Na numeração do nosso texto, o capítulo é 1 Cr 24.",
+  "id": "aquino-contra-os-que--24-1-3-as-vinte-e-q"
+ }
+]
