@@ -1,0 +1,76 @@
+{
+ "livro": "1cronicas",
+ "cap": 3,
+ "estado": "em revisão",
+ "atualizado": "2026-12-17",
+ "trechos": [
+  {"id": "1", "titulo": "Os filhos de Davi", "de": 1},
+  {"id": "2", "titulo": "Os reis de Judá", "de": 10},
+  {"id": "3", "titulo": "Os descendentes de Jeconias", "de": 17}
+ ],
+ "texto": [
+  {"s": "Os filhos de Davi"},
+  {"v": 1, "t": "Estes são os filhos de Davi que lhe nasceram em Hebron: o primogênito, Amnon, de Aquinoam de Jezrael; o segundo, Daniel, de Abigail de Carmel;"},
+  {"v": 2, "t": "o terceiro, Absalão, filho de Maaca, filha de Tolmai, rei de Gessur; o quarto, Adonias, filho de Hagit;"},
+  {"v": 3, "t": "o quinto, Safatias, de Abital; o sexto, Jetraam, de Egla, sua mulher."},
+  {"v": 4, "t": "Seis lhe nasceram em Hebron, onde reinou sete anos e seis meses. Em Jerusalém reinou trinta e três anos."},
+  {"v": 5, "t": "Os filhos que lhe nasceram em Jerusalém foram estes: Samua, Sobab, Natã e Salomão, quatro de Betsabé, filha de Amiel;", "np": 1},
+  {"v": 6, "t": "e ainda Jebaar, Elisama, Elifalet,"},
+  {"v": 7, "t": "Noga, Nefeg, Jafia,"},
+  {"v": 8, "t": "Elisama, Eliada e Elifalet: nove."},
+  {"v": 9, "t": "Todos estes eram filhos de Davi, sem contar os filhos das concubinas; e Tamar era irmã deles."},
+  {"s": "Os reis de Judá"},
+  {"v": 10, "t": "O filho de Salomão foi Roboão; seu filho, Abias; seu filho, Asa; seu filho, Josafá;"},
+  {"v": 11, "t": "seu filho, Jorão; seu filho, Ocozias; seu filho, Joás;"},
+  {"v": 12, "t": "seu filho, Amasias; seu filho, Azarias; seu filho, Joatão;"},
+  {"v": 13, "t": "seu filho, Acaz; seu filho, Ezequias; seu filho, Manassés;"},
+  {"v": 14, "t": "seu filho, Amon; seu filho, Josias."},
+  {"v": 15, "t": "Filhos de Josias: o primogênito, Joanã; o segundo, Joaquim; o terceiro, Sedecias; o quarto, Selum."},
+  {"v": 16, "t": "Filhos de Joaquim: Jeconias, seu filho; Sedecias, seu filho."},
+  {"s": "Os descendentes de Jeconias"},
+  {"v": 17, "t": "Filhos de Jeconias, o cativo: Salatiel, seu filho,"},
+  {"v": 18, "t": "Melquiram, Fadaías, Senaser, Jecemias, Hosama e Nadabias."},
+  {"v": 19, "t": "De Fadaías nasceram Zorobabel e Semei. Zorobabel gerou Mosolam, Hananias e Salomit, irmã deles;"},
+  {"v": 20, "t": "e também Hasaba, Ool, Baraquias, Hasadias e Josab-Hesed: cinco."},
+  {"v": 21, "t": "Filhos de Hananias: Feltias, Jesaías, Rafaías, Arnã, Abdias e Secenias."},
+  {"v": 22, "t": "Filhos de Secenias: Semeías, Hatus, Igal, Baria, Naarias e Safat: seis."},
+  {"v": 23, "t": "Filhos de Naarias: Elioenai, Ezequias e Ezricam: três."},
+  {"v": 24, "t": "Filhos de Elioenai: Odovias, Eliasib, Feleías, Acub, Joanã, Dalaías e Anani: sete."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Daniel", "texto": "Daniel é o Queleab de 2 Samuel 3,3.", "origem": "revista do projeto antigo"},
+  {"id": "n02", "v": 15, "apos": "Selum", "texto": "Selum é o nome que Jeremias dá a Joacaz (Jeremias 22,11).", "origem": "revista do projeto antigo"},
+  {"id": "n03", "v": 19, "apos": "Zorobabel", "texto": "Em outros lugares, Zorobabel, que conduziu a volta do exílio, é chamado filho de Salatiel (Esdras 3,2; Mateus 1,12).", "origem": "revista do projeto antigo"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "nata",
+     "titulo": "Natã e Salomão, filhos de Betsabé: as duas linhagens de Cristo",
+     "versiculos": [5],
+     "itens": [
+      {"id": "teodoreto-1cr-3-5-natan-irmao-de-salomao", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Questões sobre os livros dos Reis e das Crônicas (Quaestiones in libros Regnorum et Paralipomenon)", "passagem": "Sobre I Paralipômenos, genealogia de Judá (1 Cr 3,5) (PG 80, 801)", "texto": "«Como o livro menciona somente o reino de Judá, ensina quais são as suas cidades e aldeias e de onde tiraram os seus nomes. Daqui aprendemos que Natã, de quem o admirável Lucas deriva a genealogia do nosso Salvador e Senhor, era filho de Davi e irmão de Salomão pela mesma mãe.»", "link": "https://web.archive.org/web/2024id_/https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Quaestiones%20in%20libros%20Regnorum%20et%20Paralipomenon.pdf", "original": "Ἐπειδὴ δὲ μόνης τῆς Ἰούδα βασιλείας ποιεῖ τὴν μνήμην, διδάσκει τίνες αἱ τούτων πόλεις καὶ κῶμαι, καὶ ἐκ τίνων τὰς προσηγορίας ἐσχήκασιν. Ἐντεῦθεν μανθάνομεν ὡς Νάθαν, ἐξ οὗ τὸν Σωτῆρα καὶ Κύριον ἡμῶν ἐγενεαλόγησεν ὁ Λουκᾶς ὁ θαυμάσιος, καὶ τοῦ Δαβὶδ ἦν υἱὸς, καὶ τοῦ Σολομῶντος ὁμομήτριος ἀδελφός."},
+      {"id": "agostinho-consenso-ev-1-2-4-salomao-e-nata", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "A concordância dos evangelistas (De consensu Evangelistarum)", "passagem": "livro I, cap. 2, n. 4 (PL 34, 1044)", "texto": "«Entende-se que Mateus acolheu a encarnação do Senhor segundo a estirpe real. […] Lucas, ao contrário, parece mais ocupado com a estirpe e a pessoa sacerdotal do Senhor. Com efeito, também até Davi ele não segue a linhagem real: sobe por aqueles que não foram reis e chega a Natã, filho de Davi, que também não foi rei. Não como Mateus, que desce por Salomão, rei, e percorre em ordem também os outros reis […]»", "link": "https://mlat.uzh.ch/browser/cps_2.AugHip.DeCoEv", "original": "Nam Matthaeus suscepisse intelligitur incarnationem Domini secundum stirpem regiam [...] Lucas autem circa sacerdotalem Domini stirpem atque personam magis occupatus apparet. Nam et ad ipsum David non regium stemma secutus ascendit, sed per eos qui reges non fuerunt, exiit ad Nathan filium David, qui nec ipse rex fuit. Non sicut Matthaeus, qui per Salomonem regem descendens, caeteros etiam reges ex ordine persecutus est [...]"},
+      {"id": "tomas-suma-iiia-q31a3-ad3-salomao-e-nata", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Suma Teológica (Summa Theologiae)", "passagem": "III, q. 31, a. 3, resposta à 3ª objeção (com Agostinho, Sobre a concordância dos evangelistas) (Corpus Thomisticum (ed. Leonina))", "texto": "«Como diz Agostinho no livro Sobre a concordância dos evangelistas, Mateus se propusera mostrar em Cristo a pessoa régia, Lucas, a sacerdotal. Por isso, nas genealogias de Mateus significa-se a assunção, pelo Senhor Jesus Cristo, dos nossos pecados, enquanto, pela origem da carne, assumiu a semelhança da carne do pecado; nas de Lucas, porém, significa-se a purificação dos nossos pecados, que se faz pelo sacrifício de Cristo. E por isso Mateus enumera as gerações descendo, e Lucas subindo. Daí vem também que Mateus desce do próprio Davi por Salomão, com cuja mãe ele pecou; Lucas, porém, sobe até o próprio Davi por Natã, por meio de cujo homônimo, o profeta, Deus expiou o pecado de Davi.»", "link": "https://www.corpusthomisticum.org/sth4027.html", "original": "Ad tertium dicendum quod, sicut Augustinus dicit, in libro de consensu Evang., Matthaeus regiam in Christo instituerat insinuare personam, Lucas autem sacerdotalem. Unde in generationibus Matthaei significatur nostrorum susceptio peccatorum a domino Iesu Christo, inquantum scilicet per carnis originem similitudinem carnis peccati assumpsit. In generationibus autem Lucae significatur nostrorum ablutio peccatorum, quae est per sacrificium Christi. Et ideo generationes Matthaeus descendens enumerat, Lucas autem ascendens. Inde etiam est quod Matthaeus ab ipso David per Salomonem descendit, in cuius matre ille peccavit, Lucas vero ad ipsum David per Nathan ascendit per cuius nominis prophetam Deus peccatum illius expiavit."},
+      {"id": "ambrosio-apologia-davi-ii-1-33-os-maiores-de-cristo", "autor": "Santo Ambrósio", "sobre": "bispo de Milão (c. 340–397), Doutor da Igreja", "obra": "Segunda apologia do profeta Davi (Apologia David altera)", "passagem": "cap. 6, § 33 (PL 14, 899C–900B)", "texto": "«Assim, por esta disposição, Betsabeia e Tamar são contadas entre os antepassados do gênero do Senhor: uma cometeu adultério, a outra, incesto. […] Vês quantos e quão gravemente culpados a série da genealogia do Senhor abrange, de cuja origem Cristo não se envergonhou de nascer por tua causa? Se creres nisto, são dons da misericórdia divina para ti e sinal da potência celeste. “Onde abundou o pecado, superabundou a graça.” Davi não foi, portanto, isento de culpa para ser escolhido para a graça.»", "link": "https://mlat.uzh.ch/browser/cps_2.AmbMed.ApAlPrD", "original": "Denique ea dispositione Bethsabee et Thamar inter auctores Dominici generis computantur: quarum altera adulterium fecit, altera commisit incestum. [...] Vides quantos [...] et quam graviter criminosos Dominicae generationis series comprehendat, de quorum origine propter te nasci Christus non erubuit? Et haec si credas, divinae miserationis in te munera sunt, et hoc coelestis insigne est potestatis. Superabundavit enim peccatum, ut superabundaret gratia. Non fuerit igitur David exceptus a culpa, ut esset electus ad gratiam."}
+     ]
+    }
+   ]
+  },
+  "3": {
+   "temas": [
+    {
+     "id": "zorobabel",
+     "titulo": "Jeconias, Salatiel e Zorobabel: a linhagem de Davi guardada no exílio",
+     "versiculos": [17, 18, 19],
+     "itens": [
+      {"id": "jeronimo-ageu-1-1-zorobabel-figura-do-salvador", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Ageu (Commentaria in Aggaeum)", "passagem": "sobre Ag 1,1, citando 1 Cr 3,17-19 (Vg 3,17-19) (PL 25, 1390D–1391A)", "texto": "«Lemos nos Paralipômenos que Salatiel foi filho de Jeconias, que foi levado a Babilônia, e que dele nasceu Zorobabel. Também Mateus, ao enumerar a genealogia do Salvador, diz: “Depois da deportação para Babilônia, Jeconias gerou Salatiel; Salatiel gerou Zorobabel; Zorobabel gerou Abiud.” Este Zorobabel, da tribo de Judá, isto é, descendente da estirpe de Davi, é figura do Salvador, que reconstruiu de verdade o templo destruído, isto é, a Igreja, e trouxe o povo de volta do cativeiro. E, tanto com as pedras do templo antigo quanto com as novas, antes sem lavrar, edificou a Igreja: com os restos do povo judeu e com a multidão das nações construiu a tenda de Deus Pai.»", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInAg", "original": "Legimus in Paralipomenon, Jeconiae qui in Babylonem ductus est, filium fuisse Salathiel, de quo natus est Zorobabel. Quod quidem et Matthaeus generationem Salvatoris enumerans, ait: Post transmigrationem autem Babylonis, Jeconias genuit Salathiel: Salathiel autem genuit Zorobabel: Zorobabel autem genuit Abiud. Hic Zorobabel de tribu Juda, hoc est de David stirpe descendens, typus est Salvatoris: qui vere destructum aedificavit templum, id est, Ecclesiam; et reduxit populum de captivitate. Et tam de veteris templi lapidibus, quam de novis, qui prius fuerant impoliti, aedificavit Ecclesiam, id est, et de reliquiis populi Judaici, et de gentium multitudine, Deo Patri exstruxit tabernaculum."},
+      {"id": "tomas-mateus-1-salatiel-zorobabel-e-os-paralipomenos", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário a Mateus (Super Evangelium S. Matthaei lectura)", "passagem": "cap. 1 (sobre Mt 1,12: «Salatiel gerou Zorobabel») (Corpus Thomisticum (reportatio))", "texto": "«Salatiel gerou Zorobabel. Objeção: em 1 Paralipômenos 3,17 diz-se que os filhos de Jeconias foram […] Salatiel, Melquiram e Fadaías. Ora, Fadaías teve por filhos Zorobabel e Semei; de Abiud, porém, não se faz ali nenhuma menção. Logo, parece que o Evangelista se engana ao dizer que Salatiel gerou Zorobabel e que Zorobabel gerou Abiud. […] A terceira resposta, e a mais verdadeira, é que Salatiel e Fadaías eram irmãos, como diz o livro dos Paralipômenos. Fadaías gerou um filho a quem deu o mesmo nome, isto é, Zorobabel, e este gerou Abiud. Deve-se dizer também que o livro dos Paralipômenos narra a genealogia do próprio Fadaías, e o Evangelista, a de Salatiel, porque dele havia de nascer Cristo.»", "link": "https://www.corpusthomisticum.org/cma01.html", "original": "Salathiel autem genuit Zorobabel. Contra: I Paralipom. III, 17 dicitur, quod filii Iechoniae fuerunt [...] Salathiel, et Melchiram, et Phadaia. Phadaia autem filios habuit Zorobabel, et Semei; de Abiud autem nulla prorsus fit ibi mentio. Ergo videtur, quod male dicit Evangelista, quod Salathiel genuit Zorobabel, et quod Zorobabel genuit Abiud. [...] Tertia est responsio, et verior, quod Salathiel, et Caphadara fuerunt fratres, sicut dicit liber Paralipomenon. Caphadara autem genuit filium quem vocavit eodem nomine, scilicet Zorobabel, et iste genuit Abiud. Dicendum etiam quod liber Paralipomenon narrat genealogiam ipsius Capha; Evangelista generationem Salathiel, quia de eo erat Christus nasciturus."},
+      {"id": "basilio-ep-236-3-jeconias-e-o-trono-de-davi", "autor": "São Basílio Magno", "sobre": "bispo de Cesareia da Capadócia (c. 330–379), Doutor da Igreja", "obra": "Cartas (Epistulae), a Anfilóquio", "passagem": "Carta 236, 3 (ed. Courtonne (Les Belles Lettres); carta na PG 32)", "texto": "«Sobre Jeconias, que o profeta Jeremias diz ter sido lançado fora da terra de Judá quando afirma: “Jeconias foi desonrado como um vaso sem utilidade; foi lançado fora, ele e a sua descendência, e da sua descendência não se levantará quem se assente no trono de Davi e governe em Judá”. […] Ao voltarem, Salatiel e Zorobabel conduziram o povo à maneira de homens do povo, passando depois o governo ao sacerdócio, porque se misturaram a tribo sacerdotal e a real. Por isso o Senhor é Rei e Sumo Sacerdote nas coisas que se referem a Deus.»", "link": "https://web.archive.org/web/2024id_/https://khazarzar.skeptik.net/pgm/PG_Migne/Basilius%20Caesariensis_PG%2029-32/Epistulae.pdf", "original": "Περὶ δὲ τοῦ Ἰεχονίου ὃν ἐκκήρυκτον ἀπὸ τῆς Ἰουδαίας γῆς γεγενῆσθαί φησιν ὁ προφήτης Ἱερεμίας εἰπών· «Ἠτιμώθη Ἰεχονίας ὡς σκεῦος οὗ οὐκ ἔστιν αὐτοῦ χρεία, καὶ ὅτι ἀπερρίφη αὐτὸς καὶ τὸ σπέρμα αὐτοῦ, καὶ οὐ μὴ ἀναστῇ ἐκ τοῦ σπέρματος αὐτοῦ καθήμενος ἐπὶ τοῦ θρόνου Δαβίδ, ἄρχων ἐν τῷ Ἰούδᾳ.» [...] Ἐπανελθόντες δὲ οἱ περὶ τὸν Σαλαθιὴλ καὶ Ζοροβάβελ δημοτικώτερον καθηγοῦντο τοῦ λαοῦ, τῆς ἀρχῆς λοιπὸν ἐπὶ τὴν ἱερωσύνην μεταπεσούσης διὰ τὸ ἀναμιγῆναι τὴν ἱερατικὴν καὶ βασιλικὴν φυλήν. Ὅθεν ὁ Κύριος καὶ βασιλεύς ἐστι καὶ ἀρχιερεὺς τὰ πρὸς τὸν Θεόν."}
+     ]
+    }
+   ]
+  }
+ }
+}
