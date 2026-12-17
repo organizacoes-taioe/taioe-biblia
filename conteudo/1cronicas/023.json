@@ -1,7 +1,7 @@
 {
  "livro": "1cronicas",
  "cap": 23,
- "estado": "em preparo",
+ "estado": "em revisão",
  "atualizado": "2026-12-17",
  "trechos": [
   {"id": "1", "titulo": "Salomão rei; o recenseamento dos levitas", "de": 1},
@@ -50,5 +50,30 @@
   {"id": "n02", "v": 26, "texto": "No deserto, os levitas carregavam a tenda e os seus objetos (Números 4); com o templo fixo, passam ao serviço do culto e do canto.", "origem": "projeto antigo"},
   {"id": "n03", "v": 27, "texto": "Vinte anos, e não trinta como no versículo 3: a idade do serviço mudou com o tempo.", "origem": "projeto antigo"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "cantores",
+     "titulo": "Os quatro mil que louvam o Senhor com voz e instrumentos",
+     "versiculos": [5],
+     "itens": [
+      {"id": "cassiodoro-prefacio-2-os-quatro-mil-cantores-de-davi", "autor": "Cassiodoro", "sobre": "senador romano e monge (c. 485–c. 580), fundador do mosteiro de Vivário", "obra": "Exposição dos Salmos (Expositio in Psalterium)", "passagem": "Prefácio, cap. 2 (PL 70, 13–14)", "texto": "«Lê-se no primeiro livro dos Paralipômenos que o profeta Davi, já velho e devoto do Senhor, escolheu quatro mil jovens do povo de Israel para que cantassem, com grande alegria pela graça do alto, os salmos que ele próprio compusera por inspiração do Senhor, ao som de órgãos, cítaras, harpas, tambores, címbalos e trombetas, e com a própria voz. Esse doce conjunto compunha-se de três partes: a racional pertencia à voz humana; a irracional, aos instrumentos musicais; e a comum compunha-se de ambas, de modo que a voz do homem se erguesse em modulações precisas e o som dos instrumentos se unisse a ela em consonância. Aquela música suave e alegre anunciava assim a Igreja católica, que, com o auxílio do Senhor, havia de formar-se de línguas diversas e de múltiplos concertos na unidade de uma só fé. Os nomes que vemos com frequência nos títulos dos salmos (Iditun, Asaf, os filhos de Coré e outros) vêm dessa multidão. Não que eles fossem, como alguns pretendem, autores dos salmos, mas porque, postos à frente dos artistas, foram administradores reconhecidos dessas coisas e recebiam a honra de ser mencionados por servirem no santo ofício com ânimo devoto; […] pois esses homens não foram escolhidos para compor salmos: lemos apenas que foram reunidos para cantar. Nenhuma história atesta que fossem salmistas, e é presunção afirmar o que nenhuma autoridade pode confirmar.»", "link": "https://mlat.uzh.ch/browser/cps_2.CasViv.Praefa79", "original": "In primo libro Paralipomenon legitur, cum propheta David devota Domino aetate senuisset, quatuor millia juvenum ex Israelitico populo delegisse qui psalmos, quos ipse Domini aspiratione protulerat, organis, citharis, nablis, tympanis, cymbalis, tubis, propriaque voce in magnam jucunditatem supernae gratiae personarent. Quae suavis adunatio tribus partibus divisa constabat: rationabilis pertinebat ad humanam vocem; irrationabilis ad instrumenta musica; communis autem de utrisque partibus aptabatur; ut et vox hominis certis modulationibus ederetur, et instrumentorum melos consona se vicinitate conjungeret. Sic suavis illa et jucunda musica Ecclesiam catholicam tali actu praedicebat, quae ex diversis linguis, varioque concentu in unam fidei concordiam erat, Domino praestante, creditura. Ex quo numero indita nomina frequenter in titulis invenimus, ut Idithun, Asaph, filii Core, et his similia. Non quia ipsi, ut quidam volunt, auctores fuere psalmorum, sed quoniam praepositi artificibus, administratores earum rerum probabiles exstiterunt, ut honorem de tali commemoratione sumerent, qui officio sancto devotis mentibus serviebant; [...] Non enim supradicti viri ad psalmos faciendos electi sunt, sed eos congregatos tantum legimus ad canendum; psalmographos autem fuisse historia nulla testatur; et praesumptuosum est dicere quod nulla possit auctoritate firmari."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "filhos-de-moises",
+     "titulo": "Os filhos de Moisés, simples levitas: a humildade de Moisés",
+     "versiculos": [14],
+     "itens": [
+      {"id": "lapide-comentario-ao--23-14-a-humildade-", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao Primeiro Livro dos Paralipômenos (Commentaria in librum I Paralipomenon)", "passagem": "cap. 23, nota ao v. 14 (Commentaria in Scripturam Sacram, Lyon (Pelagaud), t. II, p. 708; OCR do archive.org, não conferido na imagem)", "texto": "«Admirável foi a resignação e a humildade de Moisés, que se submeteu à ordenação de Deus, o qual determinou que o governo do povo passasse a Josué e que os filhos de Moisés fossem contados não entre os sacerdotes, mas entre os levitas. Pois o sacerdócio fora destinado por Deus aos descendentes de Arão, que era irmão mais velho de Moisés.»", "link": "https://archive.org/details/commentariainscr02lapi", "original": "Mira fuit Moysis resignatio et humilitas, quia se submisit ordinationi Dei statuentis, ut principatum populi transferret in Josue, filios vero suos non sacerdotibus sed Levitis annumeraret. Nam sacerdotium a Deo addictum erat posteris Aaronis, qui erat frater senior Moysis."}
+     ]
+    }
+   ]
+  }
+ }
 }
