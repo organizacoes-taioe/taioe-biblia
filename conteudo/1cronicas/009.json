@@ -4,266 +4,64 @@
  "estado": "em preparo",
  "atualizado": "2026-12-17",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "Os habitantes de Jerusalém depois do exílio",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "Os sacerdotes",
-   "de": 10
-  },
-  {
-   "id": "3",
-   "titulo": "Os levitas e os porteiros",
-   "de": 14
-  },
-  {
-   "id": "4",
-   "titulo": "A família de Saul",
-   "de": 35
-  }
+  {"id": "1", "titulo": "Os habitantes de Jerusalém depois do exílio", "de": 1},
+  {"id": "2", "titulo": "Os sacerdotes", "de": 10},
+  {"id": "3", "titulo": "Os levitas e os porteiros", "de": 14},
+  {"id": "4", "titulo": "A família de Saul", "de": 35}
  ],
  "texto": [
-  {
-   "s": "Os habitantes de Jerusalém depois do exílio"
-  },
-  {
-   "v": 1,
-   "t": "Todo o Israel foi recenseado, e o seu registro está escrito no livro dos reis de Israel e de Judá. E foram deportados para a Babilônia por causa da sua infidelidade."
-  },
-  {
-   "v": 2,
-   "t": "Os primeiros que voltaram a habitar nas suas propriedades, nas suas cidades, foram israelitas, sacerdotes, levitas e natineus.",
-   "np": 1
-  },
-  {
-   "v": 3,
-   "t": "Em Jerusalém habitaram filhos de Judá, de Benjamim, de Efraim e de Manassés."
-  },
-  {
-   "v": 4,
-   "t": "Utai, filho de Amiud, filho de Amri, filho de Imri, filho de Bani, dos filhos de Farés, filho de Judá;"
-  },
-  {
-   "v": 5,
-   "t": "dos selanitas: Asaías, o primogênito, e os seus filhos;"
-  },
-  {
-   "v": 6,
-   "t": "dos filhos de Zara: Jeuel e os seus irmãos: seiscentos e noventa."
-  },
-  {
-   "v": 7,
-   "t": "Dos filhos de Benjamim: Salu, filho de Mosolam, filho de Odovias, filho de Asana;"
-  },
-  {
-   "v": 8,
-   "t": "Jobanias, filho de Jeroam; Ela, filho de Ozi, filho de Mocori; e Mosolam, filho de Safatias, filho de Rauel, filho de Jebanias;"
-  },
-  {
-   "v": 9,
-   "t": "e os seus irmãos, segundo as suas genealogias: novecentos e cinquenta e seis. Todos estes eram chefes de famílias, segundo as suas famílias."
-  },
-  {
-   "s": "Os sacerdotes"
-  },
-  {
-   "v": 10,
-   "t": "Dos sacerdotes: Jedaías, Joiarib e Jaquin;",
-   "np": 1
-  },
-  {
-   "v": 11,
-   "t": "Azarias, filho de Helcias, filho de Mosolam, filho de Sadoc, filho de Meraiot, filho de Aquitob, chefe da casa de Deus;"
-  },
-  {
-   "v": 12,
-   "t": "Adaías, filho de Jeroam, filho de Fassur, filho de Melquias; e Maasai, filho de Adiel, filho de Jezra, filho de Mosolam, filho de Mosolamot, filho de Emer;"
-  },
-  {
-   "v": 13,
-   "t": "e os seus irmãos, chefes das suas famílias: mil setecentos e sessenta, homens muito capazes para o serviço da casa de Deus."
-  },
-  {
-   "s": "Os levitas e os porteiros"
-  },
-  {
-   "v": 14,
-   "t": "Dos levitas: Semeías, filho de Hassub, filho de Ezricam, filho de Hasabias, dos filhos de Merari;",
-   "np": 1
-  },
-  {
-   "v": 15,
-   "t": "Bacbacar, Hares, Galal e Matanias, filho de Mica, filho de Zecri, filho de Asaf;"
-  },
-  {
-   "v": 16,
-   "t": "Abdias, filho de Semeías, filho de Galal, filho de Iditun; e Baraquias, filho de Asa, filho de Elcana, que habitava nas aldeias dos netofatitas."
-  },
-  {
-   "v": 17,
-   "t": "Os porteiros: Selum, Acub, Telmon, Aimã e os seus irmãos; Selum era o chefe,",
-   "np": 1
-  },
-  {
-   "v": 18,
-   "t": "e até hoje está na porta do rei, a oriente. Estes eram os porteiros dos acampamentos dos filhos de Levi."
-  },
-  {
-   "v": 19,
-   "t": "Selum, filho de Coré, filho de Abiasaf, filho de Coré, e os seus irmãos da casa de seu pai, os coreítas, estavam encarregados do serviço, guardando as soleiras da tenda; os seus pais tinham guardado a entrada do acampamento do Senhor,"
-  },
-  {
-   "v": 20,
-   "t": "e Fineias, filho de Eleazar, fora outrora o seu chefe — o Senhor esteja com ele!"
-  },
-  {
-   "v": 21,
-   "t": "Zacarias, filho de Mosolamias, era o porteiro da entrada da tenda da reunião."
-  },
-  {
-   "v": 22,
-   "t": "Todos estes, escolhidos para guardar as soleiras, eram duzentos e doze, inscritos nas genealogias das suas aldeias. Davi e o vidente Samuel os tinham estabelecido no seu cargo permanente,"
-  },
-  {
-   "v": 23,
-   "t": "a eles e aos seus filhos, para guardarem as portas da casa do Senhor, a casa da tenda."
-  },
-  {
-   "v": 24,
-   "t": "Os porteiros estavam dos quatro lados: a oriente, a ocidente, ao norte e ao sul."
-  },
-  {
-   "v": 25,
-   "t": "Os seus irmãos, que moravam nas suas aldeias, vinham de tempos em tempos, por sete dias, para ficar com eles."
-  },
-  {
-   "v": 26,
-   "t": "Porque estes quatro chefes dos porteiros tinham um cargo permanente. Eram levitas, e estavam encarregados das salas e dos tesouros da casa do Senhor;"
-  },
-  {
-   "v": 27,
-   "t": "passavam a noite em volta da casa de Deus, de guarda, e deviam abri-la todas as manhãs."
-  },
-  {
-   "v": 28,
-   "t": "Alguns deles cuidavam dos objetos do culto, que contavam ao trazê-los e ao levá-los;",
-   "np": 1
-  },
-  {
-   "v": 29,
-   "t": "outros estavam encarregados dos utensílios, de todos os objetos sagrados, da flor de farinha, do vinho, do azeite, do incenso e dos perfumes."
-  },
-  {
-   "v": 30,
-   "t": "Alguns filhos dos sacerdotes preparavam a mistura dos perfumes."
-  },
-  {
-   "v": 31,
-   "t": "Matatias, levita, primogênito de Selum, o coreíta, tinha a seu cargo permanente as oferendas fritas na assadeira."
-  },
-  {
-   "v": 32,
-   "t": "Alguns dos filhos de Caat, seus irmãos, cuidavam dos pães da proposição, para prepará-los de novo todos os sábados."
-  },
-  {
-   "v": 33,
-   "t": "Estes eram os cantores, chefes de famílias levitas, que moravam nas salas do templo, livres de outros serviços, porque estavam ocupados no seu ministério dia e noite."
-  },
-  {
-   "v": 34,
-   "t": "Estes eram os chefes das famílias levitas, segundo as suas genealogias; moravam em Jerusalém."
-  },
-  {
-   "s": "A família de Saul"
-  },
-  {
-   "v": 35,
-   "t": "Em Gabaon habitaram o pai de Gabaon, Jeiel, cuja mulher se chamava Maaca,",
-   "np": 1
-  },
-  {
-   "v": 36,
-   "t": "e o seu filho primogênito, Abdon, e Sur, Cis, Baal, Ner, Nadab,"
-  },
-  {
-   "v": 37,
-   "t": "Gedor, Aio, Zacarias e Macelot."
-  },
-  {
-   "v": 38,
-   "t": "Macelot gerou Samaam. Estes também habitaram em Jerusalém, defronte dos seus irmãos, com os seus irmãos."
-  },
-  {
-   "v": 39,
-   "t": "Ner gerou Cis, e Cis gerou Saul. Saul gerou Jônatas, Melquisua, Abinadab e Isbaal."
-  },
-  {
-   "v": 40,
-   "t": "O filho de Jônatas foi Meribaal, e Meribaal gerou Mica."
-  },
-  {
-   "v": 41,
-   "t": "Filhos de Mica: Piton, Melec, Taraa e Acaz."
-  },
-  {
-   "v": 42,
-   "t": "Acaz gerou Jara, e Jara gerou Almat, Azmavet e Zambri; e Zambri gerou Mosa."
-  },
-  {
-   "v": 43,
-   "t": "Mosa gerou Banaa, cujo filho Rafaías gerou Elasa, de quem nasceu Asel."
-  },
-  {
-   "v": 44,
-   "t": "Asel teve seis filhos, cujos nomes eram: Ezricam, o primogênito, Ismael, Saria, Azarias, Obdias e Hanã. Estes eram os filhos de Asel."
-  }
+  {"s": "Os habitantes de Jerusalém depois do exílio"},
+  {"v": 1, "t": "Todo o Israel foi registrado nas genealogias, e eis que estão escritos no livro dos reis de Israel. E Judá foi deportado para a Babilônia por causa da sua infidelidade."},
+  {"v": 2, "t": "Os primeiros que voltaram a habitar nas suas propriedades, nas suas cidades, foram israelitas, sacerdotes, levitas e natineus.", "np": 1},
+  {"v": 3, "t": "Em Jerusalém habitaram filhos de Judá, de Benjamim, de Efraim e de Manassés."},
+  {"v": 4, "t": "Utai, filho de Amiud, filho de Amri, filho de Imri, filho de Bani, dos filhos de Farés, filho de Judá;"},
+  {"v": 5, "t": "dos silonitas: Asaías, o primogênito, e os seus filhos;"},
+  {"v": 6, "t": "dos filhos de Zara: Jeuel e os seus irmãos: seiscentos e noventa."},
+  {"v": 7, "t": "Dos filhos de Benjamim: Salu, filho de Mosolam, filho de Odovias, filho de Asenua;"},
+  {"v": 8, "t": "Jobanias, filho de Jeroam; Ela, filho de Ozi, filho de Mocori; e Mosolam, filho de Safatias, filho de Rauel, filho de Jebanias;"},
+  {"v": 9, "t": "e os seus irmãos, segundo as suas genealogias: novecentos e cinquenta e seis. Todos estes eram chefes de famílias, segundo as suas famílias."},
+  {"s": "Os sacerdotes"},
+  {"v": 10, "t": "Dos sacerdotes: Jedaías, Joiarib e Jaquin;"},
+  {"v": 11, "t": "Azarias, filho de Helcias, filho de Mosolam, filho de Sadoc, filho de Meraiot, filho de Aquitob, chefe da casa de Deus;"},
+  {"v": 12, "t": "Adaías, filho de Jeroam, filho de Fassur, filho de Melquias; e Maasai, filho de Adiel, filho de Jezra, filho de Mosolam, filho de Mosolamot, filho de Emer;"},
+  {"v": 13, "t": "e os seus irmãos, chefes das suas famílias: mil setecentos e sessenta, homens muito capazes para o serviço da casa de Deus."},
+  {"s": "Os levitas e os porteiros"},
+  {"v": 14, "t": "Dos levitas: Semeías, filho de Hassub, filho de Ezricam, filho de Hasabias, dos filhos de Merari;"},
+  {"v": 15, "t": "Bacbacar, Hares, Galal e Matanias, filho de Mica, filho de Zecri, filho de Asaf;"},
+  {"v": 16, "t": "Obadias, filho de Semeías, filho de Galal, filho de Iditun; e Baraquias, filho de Asa, filho de Elcana, que habitava nas aldeias dos netofatitas."},
+  {"v": 17, "t": "Os porteiros: Selum, Acub, Telmon, Aimã e os seus irmãos; Selum era o chefe,", "np": 1},
+  {"v": 18, "t": "e até hoje está na porta do rei, a oriente. Estes eram os porteiros dos acampamentos dos filhos de Levi."},
+  {"v": 19, "t": "Selum, filho de Coré, filho de Abiasaf, filho de Coré, e os seus irmãos da casa de seu pai, os coreítas, estavam encarregados do serviço, guardando as soleiras da tenda; os seus pais tinham guardado a entrada do acampamento do Senhor,"},
+  {"v": 20, "t": "e Fineias, filho de Eleazar, fora outrora o seu chefe, e o Senhor estava com ele."},
+  {"v": 21, "t": "Zacarias, filho de Mosolamias, era o porteiro da entrada da tenda da reunião."},
+  {"v": 22, "t": "Todos estes, escolhidos para guardar as soleiras, eram duzentos e doze, inscritos nas genealogias das suas aldeias. Davi e o vidente Samuel os tinham estabelecido no seu cargo permanente,"},
+  {"v": 23, "t": "a eles e aos seus filhos, para guardarem, em turnos, as portas da casa do Senhor, a casa da tenda."},
+  {"v": 24, "t": "Os porteiros estavam dos quatro lados: a oriente, a ocidente, ao norte e ao sul."},
+  {"v": 25, "t": "Os seus irmãos, que moravam nas suas aldeias, vinham de tempos em tempos, por sete dias, para ficar com eles."},
+  {"v": 26, "t": "Porque estes quatro chefes dos porteiros tinham um cargo permanente. Eram levitas, e estavam encarregados das salas e dos tesouros da casa do Senhor;"},
+  {"v": 27, "t": "passavam a noite em volta da casa de Deus, porque estavam de guarda, e tinham a chave para abri-la cada manhã."},
+  {"v": 28, "t": "Alguns deles cuidavam dos objetos do culto, que contavam ao trazê-los e ao levá-los;", "np": 1},
+  {"v": 29, "t": "outros estavam encarregados dos utensílios, de todos os objetos sagrados, da flor de farinha, do vinho, do azeite, do incenso e dos perfumes."},
+  {"v": 30, "t": "Alguns filhos dos sacerdotes preparavam a mistura dos perfumes."},
+  {"v": 31, "t": "Matatias, levita, primogênito de Selum, o coreíta, tinha a seu cargo permanente as oferendas fritas na assadeira."},
+  {"v": 32, "t": "Alguns dos filhos de Caat, seus irmãos, cuidavam dos pães da proposição, para prepará-los de novo todos os sábados."},
+  {"v": 33, "t": "Estes eram os cantores, chefes de famílias levitas, que moravam nas salas do templo, livres de outros serviços, porque estavam ocupados no seu ministério dia e noite."},
+  {"v": 34, "t": "Estes eram os chefes das famílias levitas, segundo as suas genealogias; moravam em Jerusalém."},
+  {"s": "A família de Saul"},
+  {"v": 35, "t": "Em Gabaon habitaram o pai de Gabaon, Jeiel, cuja mulher se chamava Maaca,"},
+  {"v": 36, "t": "e o seu filho primogênito, Abdon, e Sur, Cis, Baal, Ner, Nadab,"},
+  {"v": 37, "t": "Gedor, Aio, Zacarias e Macelot."},
+  {"v": 38, "t": "Macelot gerou Samaam. Estes também habitaram em Jerusalém, defronte dos seus irmãos, com os seus irmãos."},
+  {"v": 39, "t": "Ner gerou Cis, e Cis gerou Saul. Saul gerou Jônatas, Melquisua, Abinadab e Isbaal."},
+  {"v": 40, "t": "O filho de Jônatas foi Meribaal, e Meribaal gerou Mica."},
+  {"v": 41, "t": "Filhos de Mica: Piton, Melec e Taraa."},
+  {"v": 42, "t": "Acaz gerou Jara, e Jara gerou Almat, Azmavet e Zambri; e Zambri gerou Mosa."},
+  {"v": 43, "t": "Mosa gerou Banaa; Rafaías, seu filho; Elasa, seu filho; Asel, seu filho."},
+  {"v": 44, "t": "Asel teve seis filhos, cujos nomes eram: Ezricam, Bocru, Ismael, Searias, Obadias e Hanã. Estes eram os filhos de Asel."}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "Com uma só frase o cronista salta da monarquia ao exílio: as genealogias desembocam na comunidade que voltou da Babilônia. A lista seguinte tem muitos pontos em comum com Neemias 11.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 2,
-   "texto": "Os natineus, isto é, os doados, eram servidores do templo, talvez descendentes de estrangeiros postos a serviço do santuário (Josué 9,27).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 3,
-   "texto": "Efraim e Manassés: também gente das tribos do Norte veio juntar-se a Jerusalém. Para o cronista, Israel inteiro está representado na comunidade restaurada.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n04",
-   "v": 18,
-   "texto": "Os acampamentos dos filhos de Levi: o templo é imaginado como o acampamento de Israel no deserto, guardado pelos levitas em volta da tenda.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n05",
-   "v": 20,
-   "texto": "Fineias, neto de Aarão, que mostrou o seu zelo pelo Senhor (Números 25,7-13).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n06",
-   "v": 33,
-   "texto": "Dia e noite: o louvor contínuo no templo, que a oração das Horas da Igreja quer prolongar.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n07",
-   "v": 35,
-   "texto": "A genealogia de Saul, já dada em 8,29-38, é repetida para introduzir a narrativa da sua morte.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n02", "v": 2, "texto": "Os natineus, isto é, os «doados», eram servidores do templo.", "origem": "projeto antigo"},
+  {"id": "n05", "v": 20, "texto": "Fineias, neto de Aarão, é o do zelo pelo Senhor em Números 25,7-13.", "origem": "projeto antigo"}
  ],
  "comentarios": {}
 }

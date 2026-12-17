@@ -4,101 +4,28 @@
  "estado": "em preparo",
  "atualizado": "2026-12-17",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "A morte de Saul",
-   "de": 1
-  }
+  {"id": "1", "titulo": "A morte de Saul", "de": 1}
  ],
  "texto": [
-  {
-   "s": "A morte de Saul"
-  },
-  {
-   "v": 1,
-   "t": "Os filisteus combateram contra Israel; os homens de Israel fugiram diante dos filisteus e caíram mortos no monte Gelboé."
-  },
-  {
-   "v": 2,
-   "t": "Os filisteus perseguiram de perto Saul e os seus filhos, e mataram Jônatas, Abinadab e Melquisua, filhos de Saul."
-  },
-  {
-   "v": 3,
-   "t": "O combate tornou-se violento contra Saul; os arqueiros o alcançaram e o feriram com as suas flechas."
-  },
-  {
-   "v": 4,
-   "t": "Saul disse ao seu escudeiro: Desembainha a tua espada e mata-me, para que não venham esses incircuncisos zombar de mim. Mas o escudeiro não quis, porque estava tomado de grande temor. Então Saul tomou a espada e lançou-se sobre ela."
-  },
-  {
-   "v": 5,
-   "t": "Vendo que Saul estava morto, o escudeiro lançou-se também sobre a sua espada e morreu."
-  },
-  {
-   "v": 6,
-   "t": "Assim morreram Saul e os seus três filhos: toda a sua casa pereceu com ele."
-  },
-  {
-   "v": 7,
-   "t": "Quando os homens de Israel que habitavam no vale viram que os israelitas tinham fugido e que Saul e os seus filhos estavam mortos, abandonaram as suas cidades e se dispersaram; e os filisteus vieram e se estabeleceram nelas.",
-   "np": 1
-  },
-  {
-   "v": 8,
-   "t": "No dia seguinte, os filisteus vieram despojar os mortos e encontraram Saul e os seus filhos caídos no monte Gelboé."
-  },
-  {
-   "v": 9,
-   "t": "Despojaram-no, cortaram-lhe a cabeça, tiraram-lhe as armas e mandaram mensageiros por toda a terra dos filisteus, para anunciar a notícia nos templos dos seus ídolos e aos seus povos."
-  },
-  {
-   "v": 10,
-   "t": "Puseram as suas armas no templo de Astarte e pregaram a sua cabeça no templo de Dagon."
-  },
-  {
-   "v": 11,
-   "t": "Quando os homens de Jabes de Galaad souberam tudo o que os filisteus tinham feito a Saul,",
-   "np": 1
-  },
-  {
-   "v": 12,
-   "t": "todos os homens valentes se levantaram, tomaram os corpos de Saul e dos seus filhos e os levaram a Jabes; sepultaram os seus ossos debaixo do carvalho de Jabes e jejuaram sete dias."
-  },
-  {
-   "v": 13,
-   "t": "Assim morreu Saul, por causa da sua infidelidade: tinha transgredido a palavra que o Senhor lhe dera e não a tinha guardado; e, além disso, tinha consultado uma necromante",
-   "np": 1
-  },
-  {
-   "v": 14,
-   "t": "e não tinha buscado o Senhor. Por isso o Senhor o fez morrer e transferiu o reino a Davi, filho de Jessé."
-  }
+  {"s": "A morte de Saul"},
+  {"v": 1, "t": "Os filisteus combateram contra Israel; os homens de Israel fugiram diante dos filisteus e caíram mortos no monte Gelboé."},
+  {"v": 2, "t": "Os filisteus perseguiram de perto Saul e os seus filhos, e mataram Jônatas, Abinadab e Melquisua, filhos de Saul."},
+  {"v": 3, "t": "Todo o peso do combate voltou-se contra Saul; os arqueiros o alcançaram, e ele foi ferido pelos arqueiros."},
+  {"v": 4, "t": "Saul disse ao seu escudeiro: Desembainha a tua espada e traspassa-me com ela, para que não venham esses incircuncisos e zombem de mim. Mas o escudeiro não quis, porque estava tomado de grande temor. Então Saul tomou a espada e lançou-se sobre ela."},
+  {"v": 5, "t": "Vendo que Saul estava morto, o escudeiro lançou-se também sobre a sua espada e morreu."},
+  {"v": 6, "t": "Assim morreram Saul e os seus três filhos: toda a sua casa pereceu com ele."},
+  {"v": 7, "t": "Quando os homens de Israel que habitavam no vale viram que os israelitas tinham fugido e que Saul e os seus filhos estavam mortos, abandonaram as suas cidades e se dispersaram; e os filisteus vieram e se estabeleceram nelas.", "np": 1},
+  {"v": 8, "t": "No dia seguinte, os filisteus vieram despojar os mortos e encontraram Saul e os seus filhos caídos no monte Gelboé."},
+  {"v": 9, "t": "Despojaram-no, levaram a sua cabeça e as suas armas, e mandaram mensageiros por toda a terra dos filisteus, para anunciar a notícia aos seus ídolos e ao povo."},
+  {"v": 10, "t": "Puseram as suas armas no templo dos seus deuses e pregaram o seu crânio no templo de Dagon."},
+  {"v": 11, "t": "Quando toda Jabes de Galaad soube tudo o que os filisteus tinham feito a Saul,", "np": 1},
+  {"v": 12, "t": "todos os homens valentes se levantaram, tomaram os corpos de Saul e dos seus filhos e os levaram a Jabes; sepultaram os seus ossos debaixo do carvalho de Jabes e jejuaram sete dias."},
+  {"v": 13, "t": "Assim morreu Saul, pela infidelidade que cometeu contra o Senhor: não guardou a palavra do Senhor e, além disso, consultou uma necromante, para buscar resposta,", "np": 1},
+  {"v": 14, "t": "e não buscou o Senhor. Por isso o Senhor o fez morrer e passou o reino a Davi, filho de Jessé."}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "A história propriamente dita começa com a morte de Saul, contada quase como em 1 Samuel 31: o cronista não conta nada do reinado de Saul, e passa logo a Davi.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 6,
-   "texto": "Toda a sua casa: o cronista simplifica, porque a família de Saul sobreviveu (8,33-40); quer dizer que a dinastia de Saul acabou ali.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 13,
-   "texto": "O cronista lembra a desobediência de 1 Samuel 13 e 15, e a consulta à necromante de En-Dor (1 Samuel 28).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n04",
-   "v": 14,
-   "texto": "Segundo 1 Samuel 28,6, Saul consultou o Senhor, mas sem resposta. Para o cronista, buscar o Senhor é mais que consultá-lo: é voltar-se para ele com todo o coração. É o critério com que julgará todos os reis.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n02", "v": 6, "texto": "A família de Saul não acabou ali (8,33-40): o texto quer dizer que a sua casa perdeu o reino.", "origem": "projeto antigo"},
+  {"id": "n03", "v": 13, "texto": "A necromante é a de En-Dor, que Saul foi consultar na véspera da batalha (1 Samuel 28).", "origem": "projeto antigo"}
  ],
  "comentarios": {}
 }

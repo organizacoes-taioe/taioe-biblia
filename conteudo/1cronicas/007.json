@@ -4,251 +4,65 @@
  "estado": "em preparo",
  "atualizado": "2026-12-17",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "Os descendentes de Issacar",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "Os descendentes de Benjamim",
-   "de": 6
-  },
-  {
-   "id": "3",
-   "titulo": "Os descendentes de Neftali e de Manassés",
-   "de": 13
-  },
-  {
-   "id": "4",
-   "titulo": "Os descendentes de Efraim",
-   "de": 20
-  },
-  {
-   "id": "5",
-   "titulo": "Os descendentes de Aser",
-   "de": 30
-  }
+  {"id": "1", "titulo": "Os descendentes de Issacar", "de": 1},
+  {"id": "2", "titulo": "Os descendentes de Benjamim", "de": 6},
+  {"id": "3", "titulo": "Os descendentes de Neftali e de Manassés", "de": 13},
+  {"id": "4", "titulo": "Os descendentes de Efraim", "de": 20},
+  {"id": "5", "titulo": "Os descendentes de Aser", "de": 30}
  ],
  "texto": [
-  {
-   "s": "Os descendentes de Issacar"
-  },
-  {
-   "v": 1,
-   "t": "Filhos de Issacar: Tola, Fua, Jasub e Semron: quatro."
-  },
-  {
-   "v": 2,
-   "t": "Filhos de Tola: Ozi, Rafaías, Jeriel, Jemai, Jebsem e Samuel, chefes das suas famílias. Os descendentes de Tola, homens valentes, recenseados segundo as suas genealogias no tempo de Davi, eram vinte e dois mil e seiscentos."
-  },
-  {
-   "v": 3,
-   "t": "Filho de Ozi: Izraías; filhos de Izraías: Micael, Obadias, Joel e Jesias: cinco, todos chefes."
-  },
-  {
-   "v": 4,
-   "t": "Tinham, segundo as genealogias das suas famílias, tropas prontas para a guerra, homens valentes, trinta e seis mil; porque tinham muitas mulheres e filhos."
-  },
-  {
-   "v": 5,
-   "t": "Os seus irmãos, de todas as famílias de Issacar, homens muito valentes, recenseados, eram oitenta e sete mil."
-  },
-  {
-   "s": "Os descendentes de Benjamim"
-  },
-  {
-   "v": 6,
-   "t": "Filhos de Benjamim: Bela, Bocor e Jediel: três.",
-   "np": 1
-  },
-  {
-   "v": 7,
-   "t": "Filhos de Bela: Esebon, Ozi, Oziel, Jerimot e Urai: cinco chefes de famílias, guerreiros valentes; o seu número era de vinte e dois mil e trinta e quatro."
-  },
-  {
-   "v": 8,
-   "t": "Filhos de Bocor: Zamira, Joás, Eliezer, Elioenai, Amri, Jerimot, Abias, Anatot e Almat. Todos estes eram filhos de Bocor."
-  },
-  {
-   "v": 9,
-   "t": "Recenseados nas suas genealogias, os chefes das suas famílias, homens valentes, eram vinte mil e duzentos."
-  },
-  {
-   "v": 10,
-   "t": "Filho de Jediel: Bilã; filhos de Bilã: Jeús, Benjamim, Aod, Canaana, Zetã, Társis e Aisaar."
-  },
-  {
-   "v": 11,
-   "t": "Todos estes eram filhos de Jediel, chefes de famílias, homens valentes, dezessete mil e duzentos, prontos para sair à guerra."
-  },
-  {
-   "v": 12,
-   "t": "E também Sufim e Hufim, filhos de Hir, e Husim, filho de Aer."
-  },
-  {
-   "s": "Os descendentes de Neftali e de Manassés"
-  },
-  {
-   "v": 13,
-   "t": "Filhos de Neftali: Jasiel, Guni, Jeser e Selum, filhos de Bala.",
-   "np": 1
-  },
-  {
-   "v": 14,
-   "t": "Filho de Manassés: Asriel, que lhe deu a sua concubina síria; ela deu à luz também Maquir, pai de Galaad."
-  },
-  {
-   "v": 15,
-   "t": "Maquir tomou mulher de Hufim e de Sufim; a sua irmã chamava-se Maaca. O nome do segundo filho era Salfaad, e Salfaad teve filhas."
-  },
-  {
-   "v": 16,
-   "t": "Maaca, mulher de Maquir, deu à luz um filho e lhe deu o nome de Farés; o seu irmão chamava-se Sares, e os seus filhos foram Ulam e Recém."
-  },
-  {
-   "v": 17,
-   "t": "Filho de Ulam: Badã. Estes são os filhos de Galaad, filho de Maquir, filho de Manassés."
-  },
-  {
-   "v": 18,
-   "t": "A sua irmã, Amaleguet, deu à luz Isod, Abiezer e Maala."
-  },
-  {
-   "v": 19,
-   "t": "Os filhos de Semida eram Ain, Siquém, Leci e Aniam."
-  },
-  {
-   "s": "Os descendentes de Efraim"
-  },
-  {
-   "v": 20,
-   "t": "Filhos de Efraim: Sutala; Bared, seu filho; Taat, seu filho; Elada, seu filho; Taat, seu filho;",
-   "np": 1
-  },
-  {
-   "v": 21,
-   "t": "Zabad, seu filho; Sutala, seu filho; e Ezer e Elad. Os homens de Gat, nativos do país, os mataram, porque tinham descido para roubar os seus rebanhos."
-  },
-  {
-   "v": 22,
-   "t": "Efraim, seu pai, fez luto por muitos dias, e os seus irmãos vieram consolá-lo."
-  },
-  {
-   "v": 23,
-   "t": "Depois ele se uniu à sua mulher, que concebeu e deu à luz um filho; e ele lhe deu o nome de Beria, porque tinha nascido quando a desgraça estava na sua casa."
-  },
-  {
-   "v": 24,
-   "t": "Sua filha foi Sara, que construiu Bet-Horon de baixo e de cima, e Ozen-Sara."
-  },
-  {
-   "v": 25,
-   "t": "Seu filho foi Rafa, e também Resef; Tale, seu filho, de quem nasceu Taã;"
-  },
-  {
-   "v": 26,
-   "t": "este gerou Laadã; seu filho Amiud gerou Elisama,"
-  },
-  {
-   "v": 27,
-   "t": "de quem nasceu Nun, que teve por filho Josué."
-  },
-  {
-   "v": 28,
-   "t": "As suas propriedades e moradas eram: Betel e as suas aldeias; a leste, Norã; a oeste, Gazer e as suas aldeias; Siquém e as suas aldeias, até Hai e as suas aldeias.",
-   "np": 1
-  },
-  {
-   "v": 29,
-   "t": "Junto dos filhos de Manassés: Bet-San e as suas aldeias, Tanac e as suas aldeias, Meguido e as suas aldeias, Dor e as suas aldeias. Nestas cidades habitaram os filhos de José, filho de Israel."
-  },
-  {
-   "s": "Os descendentes de Aser"
-  },
-  {
-   "v": 30,
-   "t": "Filhos de Aser: Jemna, Jesua, Isui e Beria, e Sara, irmã deles.",
-   "np": 1
-  },
-  {
-   "v": 31,
-   "t": "Filhos de Beria: Héber e Melquiel, que foi pai de Barzait."
-  },
-  {
-   "v": 32,
-   "t": "Héber gerou Jeflat, Somer e Hotam, e Suaa, irmã deles."
-  },
-  {
-   "v": 33,
-   "t": "Filhos de Jeflat: Fosec, Bamaal e Asot. Estes são os filhos de Jeflat."
-  },
-  {
-   "v": 34,
-   "t": "Filhos de Somer, seu irmão: Roaga, Haba e Aram."
-  },
-  {
-   "v": 35,
-   "t": "Filhos de Hotam, seu irmão: Sufa, Jemna, Seles e Amal."
-  },
-  {
-   "v": 36,
-   "t": "Filhos de Sufa: Sué, Harnafer, Sual, Beri, Jamra,"
-  },
-  {
-   "v": 37,
-   "t": "Bosor, Od, Samá, Salusa, Jetrã e Beera."
-  },
-  {
-   "v": 38,
-   "t": "Filhos de Jeter: Jefoné, Fasfa e Ara."
-  },
-  {
-   "v": 39,
-   "t": "Filhos de Ola: Area, Haniel e Resia."
-  },
-  {
-   "v": 40,
-   "t": "Todos estes eram filhos de Aser, chefes de famílias, homens escolhidos e valentes, chefes dos príncipes. O número dos que foram inscritos no exército para a guerra era de vinte e seis mil."
-  }
+  {"s": "Os descendentes de Issacar"},
+  {"v": 1, "t": "Filhos de Issacar: Tola, Fua, Jasub e Semron: quatro."},
+  {"v": 2, "t": "Filhos de Tola: Ozi, Rafaías, Jeriel, Jemai, Jebsem e Samuel, chefes das suas famílias. Os descendentes de Tola, homens valentes, recenseados segundo as suas genealogias no tempo de Davi, eram vinte e dois mil e seiscentos."},
+  {"v": 3, "t": "Filho de Ozi: Izraías; filhos de Izraías: Micael, Obadias, Joel e Jesias: cinco, todos chefes."},
+  {"v": 4, "t": "Tinham, segundo as genealogias das suas famílias, tropas prontas para a guerra, homens valentes, trinta e seis mil; porque tinham muitas mulheres e filhos."},
+  {"v": 5, "t": "Os seus irmãos, de todas as famílias de Issacar, homens muito valentes, recenseados, eram oitenta e sete mil."},
+  {"s": "Os descendentes de Benjamim"},
+  {"v": 6, "t": "Filhos de Benjamim: Bela, Bocor e Jediel: três."},
+  {"v": 7, "t": "Filhos de Bela: Esebon, Ozi, Oziel, Jerimot e Iri: cinco chefes de famílias, guerreiros valentes; o seu número era de vinte e dois mil e trinta e quatro."},
+  {"v": 8, "t": "Filhos de Bocor: Zamira, Joás, Eliezer, Elioenai, Amri, Jerimot, Abias, Anatot e Almat. Todos estes eram filhos de Bocor."},
+  {"v": 9, "t": "Recenseados nas suas genealogias, os chefes das suas famílias, homens valentes, eram vinte mil e duzentos."},
+  {"v": 10, "t": "Filho de Jediel: Bilã; filhos de Bilã: Jeús, Benjamim, Aod, Canaana, Zetã, Társis e Aisaar."},
+  {"v": 11, "t": "Todos estes eram filhos de Jediel, chefes de famílias, homens valentes, dezessete mil e duzentos, prontos para sair à guerra."},
+  {"v": 12, "t": "E também Sufim e Hufim, filhos de Hir, e Husim, filho de Aer."},
+  {"s": "Os descendentes de Neftali e de Manassés"},
+  {"v": 13, "t": "Filhos de Neftali: Jasiel, Guni, Jeser e Selum, filhos de Bala."},
+  {"v": 14, "t": "Filhos de Manassés: Asriel, que lhe deu à luz a sua concubina síria; ela deu à luz também Maquir, pai de Galaad."},
+  {"v": 15, "t": "Maquir tomou mulher para Hufim e Sufim; a sua irmã chamava-se Maaca. O nome do segundo era Salfaad, e Salfaad teve filhas."},
+  {"v": 16, "t": "Maaca, mulher de Maquir, deu à luz um filho e lhe deu o nome de Peres; o seu irmão chamava-se Sares, e os seus filhos foram Ulam e Recém."},
+  {"v": 17, "t": "Filho de Ulam: Badã. Estes são os filhos de Galaad, filho de Maquir, filho de Manassés."},
+  {"v": 18, "t": "A sua irmã, Amaleguet, deu à luz Isod, Abiezer e Maala."},
+  {"v": 19, "t": "Os filhos de Semida eram Ain, Siquém, Leci e Aniam."},
+  {"s": "Os descendentes de Efraim"},
+  {"v": 20, "t": "Filhos de Efraim: Sutala; Bared, seu filho; Taat, seu filho; Elada, seu filho; Taat, seu filho;"},
+  {"v": 21, "t": "Zabad, seu filho; Sutala, seu filho; e Ezer e Elad. Os homens de Gat, nativos do país, os mataram, porque tinham descido para roubar os seus rebanhos."},
+  {"v": 22, "t": "Efraim, seu pai, fez luto por muitos dias, e os seus irmãos vieram consolá-lo."},
+  {"v": 23, "t": "Depois ele se uniu à sua mulher, que concebeu e deu à luz um filho; e ele lhe deu o nome de Beria, porque tinha nascido quando a desgraça estava na sua casa."},
+  {"v": 24, "t": "Sua filha foi Seera, que construiu Bet-Horon de baixo e de cima, e Ozen-Seera."},
+  {"v": 25, "t": "Rafa, seu filho; Resef; Tale, seu filho; Taã, seu filho;"},
+  {"v": 26, "t": "Laadã, seu filho; Amiud, seu filho; Elisama, seu filho;"},
+  {"v": 27, "t": "Num, seu filho; Josué, seu filho."},
+  {"v": 28, "t": "As suas propriedades e moradas eram: Betel e as suas aldeias; a leste, Naarã; a oeste, Gazer e as suas aldeias; Siquém e as suas aldeias, até Aia e as suas aldeias.", "np": 1},
+  {"v": 29, "t": "Junto dos filhos de Manassés: Bet-San e as suas aldeias, Tanac e as suas aldeias, Meguido e as suas aldeias, Dor e as suas aldeias. Nestas cidades habitaram os filhos de José, filho de Israel."},
+  {"s": "Os descendentes de Aser"},
+  {"v": 30, "t": "Filhos de Aser: Jemna, Jesua, Isui e Beria, e Sara, irmã deles."},
+  {"v": 31, "t": "Filhos de Beria: Héber e Melquiel, que foi pai de Barzait."},
+  {"v": 32, "t": "Héber gerou Jeflat, Somer e Hotam, e Suaa, irmã deles."},
+  {"v": 33, "t": "Filhos de Jeflat: Fosec, Bamaal e Asot. Estes são os filhos de Jeflat."},
+  {"v": 34, "t": "Filhos de Somer, seu irmão: Roaga, Haba e Aram."},
+  {"v": 35, "t": "Filhos de Helem, seu irmão: Sufa, Jemna, Seles e Amal."},
+  {"v": 36, "t": "Filhos de Sufa: Sué, Harnafer, Sual, Beri, Jamra,"},
+  {"v": 37, "t": "Bosor, Od, Samá, Salusa, Jetrã e Beera."},
+  {"v": 38, "t": "Filhos de Jeter: Jefoné, Fasfa e Ara."},
+  {"v": 39, "t": "Filhos de Ola: Area, Haniel e Resia."},
+  {"v": 40, "t": "Todos estes eram filhos de Aser, chefes de famílias, homens escolhidos e valentes, chefes dos príncipes. O número dos que foram inscritos no exército para a guerra era de vinte e seis mil."}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "As listas das tribos do Norte, mais breves, parecem tiradas de antigos registros militares: indicam o número de guerreiros de cada clã.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 13,
-   "texto": "Bala, a serva de Raquel, mãe de Dã e de Neftali (Gênesis 30,7-8). A tribo de Dã não aparece nestas genealogias.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 15,
-   "texto": "As filhas de Salfaad, que obtiveram de Moisés o direito à herança do pai (Números 27,1-11).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n04",
-   "v": 18,
-   "texto": "Abiezer: o clã de Gedeão (Juízes 6,11).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n05",
-   "v": 23,
-   "texto": "Beria soa como bera'á, na desgraça. Uma pequena história de luto e de consolo no meio das listas.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n06",
-   "v": 27,
-   "texto": "Josué, o sucessor de Moisés, era efraimita.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n02", "v": 13, "texto": "Bala era a serva de Raquel, mãe de Dã e de Neftali.", "origem": "projeto antigo"},
+  {"id": "n03", "v": 15, "texto": "As filhas de Salfaad obtiveram de Moisés o direito à herança do pai (Números 27,1-11).", "origem": "projeto antigo"},
+  {"id": "n04", "v": 18, "texto": "Abiezer é o clã de Gedeão (Juízes 6,11).", "origem": "projeto antigo"},
+  {"id": "n05", "v": 23, "texto": "O nome Beria lembra, em hebraico, a palavra «desgraça».", "origem": "projeto antigo"},
+  {"id": "n06", "v": 27, "texto": "É Josué, o sucessor de Moisés.", "origem": "projeto antigo"}
  ],
  "comentarios": {}
 }
