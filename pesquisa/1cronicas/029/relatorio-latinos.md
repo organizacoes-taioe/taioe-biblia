@@ -1,0 +1,24 @@
+# 1 Cr 29, latinos (até o séc. XII)
+
+Achados: 6 (trecho 2: Floro, Ruperto, Alcuíno, Orange; trecho 3: Rábano 29,22; trecho 4: Rábano 29,28). Trecho 1 sem achado.
+
+- **Floro de Lião**, *Exposição da Missa* § 64 (PL 119, 55-56), v. 14: na oração «Unde et memores» a Igreja oferece «de seus dons e dádivas», e Floro cita 29,14; a hóstia é a que recebeu do Senhor. O melhor do grupo (a ligação 29,14 e o Cânon da Missa). O trecho correspondente do Pseudo-Alcuíno (*De divinis officiis*) não traz a citação; ela é de Floro.
+- **Ruperto de Deutz**, *De meditatione mortis* I, 16 (PL 170, 373), vv. 12 e 14: o ouro e a prata nunca foram nossos, são dom de Deus; Davi o sabia. Há quatro «[...]» no meio; o contexto original é a redenção («admirável troca»), cortado.
+- **Alcuíno**, carta 200 (CC na PL) a Edilthruda (PL 100, 474-475), v. 15: «somos exilados e peregrinos como todos os nossos pais»; por isso, administradores e não possuidores. A carta consola uma mãe enlutada; a citação de 29,15 vem num parágrafo sobre a esmola (a PL traz a remissão «I Paral. XXIX, 15, et Psal. XXXVIII, 13», que tirei do `original`).
+- **II Concílio de Orange**, cânon 11 (529), v. 14: ninguém promete a Deus o que não tenha recebido dele. **Concílio, não Padre: o principal decide** se fica (mesma autoria `concilio-orange-ii` do lote 2 Cor 3). Texto do Corpus Corporum (PL), não da edição de Maassen (archive.org fora do ar); conferir na edição de Maassen se for publicar.
+- **Rábano Mauro** (PL 109, 413A-C), v. 22: Salomão e Sadoc ungidos figuram Cristo rei e sacerdote; o fiel o unge no batismo e depois pregando. O Corpus traz «dona operatione», erro de «bona operatione» (a Glosa diz «operando»); copiei o Corpus no `original` e traduzi «boa obra». Conferir na imagem da PL se for exigido.
+- **Rábano Mauro** (PL 109, 414B-C), v. 28: «boa velhice» = fim de vida com abundância de virtudes. Relevância 1; é o mais fraco, cortável. Omiti Abraão: Rábano diz «172 anos» (Gn 25,7: 175).
+
+**Liturgia** (anotado): 29,10-13 é o cântico das Laudes de segunda-feira da 1ª semana; 29,10-12 é o salmo responsorial da quinta-feira da 4ª semana (ano II) e da sexta-feira da 33ª semana (ano I) do Tempo Comum (conforme `base/liturgia.md`; não conferi no lecionário). O ofertório da Dedicação «Domine Deus, in simplicitate cordis mei laetus obtuli universa» (29,17) está no Antifonário atribuído a Gregório Magno (PL 78, «Offert.»), mas só como texto litúrgico, sem comentário.
+
+Como se procurou: a `base/` do capítulo (Rábano, Glosa, Pseudo-Jerônimo, Agostinho, Bernardo, Alcuíno); busca de frase no Corpus Corporum (`fulltext_search`) com as frases da Vulgata de 29,2-3, 9-11, 14-18, 22, 28 e as variantes («de manu tua accepimus», «peregrini enim sumus», «dies nostri quasi umbra», «in simplicitate cordis mei», «tuum Domine regnum», «Salomon sedit», «unxerunt secundo», «mortuus est in senectute bona»); textos completos baixados dos achados novos (`cache/1cr26-29/latinos`). Mais as remissões de Migne («I Par. XXIX»), que a busca de frase não indexa: só nas obras já baixadas. Nenhum OCR (Lápide, Caetano, Dionísio) usado.
+
+Quem não comenta (nada útil): Glosa (só repete Rábano), Pseudo-Jerônimo (29,21-22, notas de uma linha), Agostinho (só 29,29 em *De civ. Dei* XVIII, 38, para dizer que há livros de profetas fora do cânon; sem comentário a 29), Bernardo (*Ep.* 29,11 de passagem; *Serm. div.* cita «in simplicitate cordis sui laetus obtulit Salomon», só de passagem e atribui a Salomão), Gregório, Ambrósio, Jerônimo, Cassiodoro, Isidoro (Ps 38,13 «advena et peregrinus» é o salmo, não 29,15: fora).
+
+Pistas e descartados:
+- **Agobardo de Lião**, *De dispensatione ecclesiasticarum rerum* XXVII (cita 29,14: Deus recebe do homem o que ele mesmo deu, e por isso as coisas consagradas não se tomam): **já publicado em Dt 26** (mesmo `original`; o `conferir` recusa). Aplica-se também a 1 Cr 26,26-28.
+- **Jonas de Orléans**, *De institutione laicali* II, 14 (cita 28,9): já publicado em 1 Rs 2.
+- **Beda**, *De templo* cap. 4 (PL 91, 745-746): sobre 29,2 «mármore em abundância»; o mármore branco figura a ação e a consciência limpas dos eleitos (2 Cor 7,1). Depende de «marmor Parium» da Vulgata e é alegoria de uma peça; não entrou. Beda não tem «tudo isto por escrito da mão do Senhor» (28,19).
+- **Rupert**, *De victoria Verbi Dei* IV, 13 (28,2-3 «cogitavi ut aedificarem domum»): é do lote de 1 Cr 22 (vv. 7-8, já publicado).
+- Fora da faixa ou sem texto: Tomás Cisterciense (*In Cant.*, «universa haec tibi laetus obtuli»; séc. XIII), Salimbene (séc. XIII).
+- Nada do ofertório «in simplicitate cordis» em Amalário, Ruperto (*De divinis officiis*), Honório (*Gemma animae*, *Sacramentarium*) ou Sicardo; a busca de frase só acha o Antifonário e um Breviário antigo (Corpus 8228; 29,14-17 como responsórios do sábado).

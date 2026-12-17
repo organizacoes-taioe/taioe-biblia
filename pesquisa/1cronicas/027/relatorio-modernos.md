@@ -1,0 +1,6 @@
+# 1 Cr 27: relatório do grupo modernos
+1 achado.
+- Lápide (27,1): as doze divisões, um mês cada uma, imitam o rodízio dos sacerdotes e levitas e dão ao reino um exército pronto sem peso para o povo (rel. 2; conferido na imagem, p. 714). Só explica como funcionava a escala; não tem alcance espiritual.
+Nada sobre 27,23-24 (recenseamento dos menores de vinte anos; Lápide só remete a 2 Sm 24: «Deus mandou a peste pelo recenseamento») nem 27,32-34 (Lápide: Joiada e Abiatar sucedem a Aquitofel, só histórico); Efrém não é do meu grupo. Tomás, Catecismo, Escrivá, Papas, Sales: nada.
+Como se procurou: base/ do capítulo e mapa das fontes; Corpus Thomisticum (657 páginas do cache de 1 Cr 21–25, varridas por «Par./Paral.» 26–29, «ult.» e frases do texto); Francisco de Sales (20 tomos do cache), Antônio de Pádua (80 sermões) e Newman (cache): só Sales t. II cita 1 Cr 29,20; Corpus Corporum (frases de 28,9, 28,19, 29,14, 29,15, 29,17: só autores até o séc. XII, que são do grupo latinos); vatican.va (João Paulo II, 6/6/2001); Catecismo (todos os arquivos de vatican.va/archive/cathechism_po varridos por «1 Cr»: só 17,13); índice do escriva.org (só 29,17; o site bloqueia o acesso automático, o texto veio da pista da base). Imagens do archive.org conferidas para Dionísio, Lápide e Caetano; Sales só pelo OCR. A web em geral deu pouco.
+Autores novos: nenhum.
