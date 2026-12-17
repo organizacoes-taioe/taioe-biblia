@@ -1,0 +1,4 @@
+# Pistas (lat-citacoes)
+
+- Pedro Comestor, Historia scholastica (PL 198), remissão de Migne «(I Paral. XXIV)» → 1 Cr 24 (versículos pela Vulgata): «…mus patris tui, » id est auferam sacerdotium de domo tua pro quo debebatur ei armus dexter, « et videbis aemulum tuum in templo. » Quod factum est in diebus Salomonis cum Sadoc, qui fuit de Eleazar, factus est sacerdos, ejecto Abiathar, qui fuit de Ithamar» — https://mlat.uzh.ch/browser/cps_2.PetCom.HisSch
+- Pedro Comestor, Historia scholastica (PL 198), remissão de Migne «(I Reg. X; I Par. XXIV)» → 1 Cr 24 (versículos pela Vulgata): «…necdum figurae legales penitus cessaverant. Ideo adhuc positae sunt sortes, sicut in Veteri Testamento saepe factum legitur. Nam Saul sorte electus est, Jonathas, et armiger ejus sortes jecerunt. David quoque sortes jecit quando 24 summos sacerdotes elegit» — https://mlat.uzh.ch/browser/cps_2.PetCom.HisSch

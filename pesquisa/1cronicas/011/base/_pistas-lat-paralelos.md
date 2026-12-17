@@ -1,0 +1,5 @@
+# Pistas (lat-paralelos)
+
+- 1 Cr 11 ≈ 2samuel 5: 11,1-9 (Davi rei em Hebron e Jerusalém; Sião) — não copiar a base de lá; ver 2samuel/005/base/; já tem 10 arquivo(s) latinos/medievais (angelomo-enarrationes-in-libros-regum-l2, caetano-commentarii-in-ii-regum, comestor-historia-libri-ii-regum, dionisio-cartuxo-enarratio-in-ii-regum, glossa-ordinaria-liber-ii-regum, hugo-adnotatiunculae-in-regum-secundum…)
+- 1 Cr 11 ≈ 2samuel 23: 11,10-47 (os valentes de Davi) — não copiar a base de lá; ver 2samuel/023/base/; já tem 15 arquivo(s) latinos/medievais (angelomo-enarrationes-in-libros-regum-l2, beda-quaestiones-in-libros-regum, caetano-commentarii-in-ii-regum, comestor-historia-libri-ii-regum, dionisio-cartuxo-enarratio-in-ii-regum, glossa-ordinaria-liber-ii-regum…)
+- 1 Cr 11 ≈ 2samuel 24: 11,18-19 (águas de Belém) — não copiar a base de lá; ver 2samuel/024/base/; já tem 12 arquivo(s) latinos/medievais (angelomo-enarrationes-in-libros-regum-l2, caetano-commentarii-in-ii-regum, comestor-historia-libri-ii-regum, dionisio-cartuxo-enarratio-in-ii-regum, glossa-ordinaria-liber-ii-regum, hugo-adnotatiunculae-in-regum-secundum…)

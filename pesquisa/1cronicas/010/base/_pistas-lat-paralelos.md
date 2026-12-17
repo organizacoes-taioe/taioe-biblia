@@ -1,0 +1,5 @@
+# Pistas (lat-paralelos)
+
+- 1 Cr 10 ≈ 1samuel 31: 10,1-14 (morte de Saul em Gelboé) — não copiar a base de lá; ver 1samuel/031/base/; já tem 13 arquivo(s) latinos/medievais (angelomo-enarrationes-in-libros-regum-l1, beda-in-primam-partem-samuhelis, caetano-commentarii-in-i-regum, comestor-historia-libri-i-regum, dionisio-cartuxo-enarratio-in-i-regum, glossa-ordinaria-liber-i-regum…)
+- 1 Cr 10 ≈ 2samuel 1: 10,1-12 (lamento; versículos paralelos) — não copiar a base de lá; ver 2samuel/001/base/; já tem 12 arquivo(s) latinos/medievais (angelomo-enarrationes-in-libros-regum-l2, beda-quaestiones-in-libros-regum, caetano-commentarii-in-ii-regum, comestor-historia-libri-ii-regum, dionisio-cartuxo-enarratio-in-ii-regum, glossa-ordinaria-liber-ii-regum…)
+- 1 Cr 10 ≈ 1samuel 28: 10,13-14 (pitonisa; Saul consulta o espírito) — não copiar a base de lá; ver 1samuel/028/base/; já tem 13 arquivo(s) latinos/medievais (angelomo-enarrationes-in-libros-regum-l1, beda-in-primam-partem-samuhelis, caetano-commentarii-in-i-regum, comestor-historia-libri-i-regum, dionisio-cartuxo-enarratio-in-i-regum, glossa-ordinaria-liber-i-regum…)

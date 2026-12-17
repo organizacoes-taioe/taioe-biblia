@@ -1,0 +1,4 @@
+# Pistas (lat-citacoes)
+
+- Ruperto de Deutz, De Trinitate et operibus eius (PL 167–169), remissão de Migne «(I Par. XI)» → 1 Cr 11 (versículos pela Vulgata): «…proselyti de terra Israel, et constituit ex eis latomos ad caedendos lapides et poliendos, ut aedificaretur domus Domini , » etc. David ergo gloriabundus in multitudine exercitus, quem, ut in Paralipomenon legitur, incitavit Satan, ut numeraret Israel» — https://mlat.uzh.ch/browser/cps_2.RupTui.DeTrOp
+- Beda, Quaestiones in libros Regum (PL 93), remissão de Migne «(I Paral. XI)» → 1 Cr 11 (versículos pela Vulgata): «…9.  Ipse est quasi tenerrimus ligni vermiculus. Quod dicitur de sapientissimo principe fortium David, cujus quidem nomen in Regum libro tacetur, at vero in libro Paralipomenon Jesbaam nominatur, et fuisse filius Hachamoni commemoratur» — https://mlat.uzh.ch/browser/cps_2.Beda.QuInLiR

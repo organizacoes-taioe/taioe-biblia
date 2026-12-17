@@ -1,0 +1,5 @@
+# Pistas (lat-citacoes)
+
+- Pedro Comestor, Historia scholastica (PL 198), remissão de Migne «(I Paral. XXI)» → 1 Cr 21 (versículos pela Vulgata): «…non, dicens: « Consurrexit Satan adversus Israel, et incitavit David, ut numeraret    populum» — https://mlat.uzh.ch/browser/cps_2.PetCom.HisSch
+- Pedro Comestor, Historia scholastica (PL 198), remissão de Migne «(I Paral. XXI)» → 1 Cr 21 (versículos pela Vulgata): «…tilentiam in Israel de mane usque ad tempus constitutum, » id est usque ad horam prandii, secundum Josephum, vel usque ad horam sacrificii vespertini, secundum alios, « et mortui sunt de populo extra Jerusalem septuaginta millia virorum. » In Paralipomenon» — https://mlat.uzh.ch/browser/cps_2.PetCom.HisSch
+- Pedro Comestor, Historia scholastica (PL 198), remissão de Migne «(I Paral. XXI)» → 1 Cr 21 (versículos pela Vulgata): «…um in usu lignorum. » Et ait   rex: « Nequaquam, sed emam pretio, et non offeram Domino holocausta gratuita. » Emit ergo David aream « sexcentis siclis auri, » ut in Paralipomenon legitur» — https://mlat.uzh.ch/browser/cps_2.PetCom.HisSch

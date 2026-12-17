@@ -1,0 +1,5 @@
+# Pistas (lat-paralelos)
+
+- 1 Cr 27 ≈ 2samuel 23: 27,1-15 (os 12 chefes mensais e os valentes) — não copiar a base de lá; ver 2samuel/023/base/; já tem 15 arquivo(s) latinos/medievais (angelomo-enarrationes-in-libros-regum-l2, beda-quaestiones-in-libros-regum, caetano-commentarii-in-ii-regum, comestor-historia-libri-ii-regum, dionisio-cartuxo-enarratio-in-ii-regum, glossa-ordinaria-liber-ii-regum…)
+- 1 Cr 27 ≈ 2samuel 15: 27,33-34 (Aquitofel, Hušai) — não copiar a base de lá; ver 2samuel/015/base/; já tem 14 arquivo(s) latinos/medievais (angelomo-enarrationes-in-libros-regum-l2, caetano-commentarii-in-ii-regum, comestor-historia-libri-ii-regum, dionisio-cartuxo-enarratio-in-ii-regum, glossa-ordinaria-liber-ii-regum, hugo-adnotatiunculae-in-regum-secundum…)
+- 1 Cr 27 ≈ 2samuel 8: 27,34 (Joab, Abiatar) — não copiar a base de lá; ver 2samuel/008/base/; já tem 11 arquivo(s) latinos/medievais (angelomo-enarrationes-in-libros-regum-l2, beda-quaestiones-in-libros-regum, caetano-commentarii-in-ii-regum, comestor-historia-libri-ii-regum, dionisio-cartuxo-enarratio-in-ii-regum, glossa-ordinaria-liber-ii-regum…)

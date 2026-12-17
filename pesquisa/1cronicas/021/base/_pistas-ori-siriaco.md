@@ -1,0 +1,15 @@
+# Pistas (ori-siriaco)
+
+- Dionysius bar Salibi, «Literal Commentary on Genesis - ܣܦܪܐ ܕܒܪܝܬܐ ܣܘܥܪܢܐܝܬ» (https://syriaccorpus.org/228): trecho com citação de I Crônicas (vv. 16); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Exodus - ܦܘܼܫܩܐ ܣܘܥܪܢܝܐ ܕܣܦܪܐ ܕܬܪܝܢ ܕܡܿܟܢܼܫ» (https://syriaccorpus.org/229): trecho com citação de I Crônicas (vv. 16); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Samuel - ܦܘܼܫܩܐ ܣܘܼܥܪܢܝܐ ܕܫܡܘܐܝܠ ܢܒܝܐ» (https://syriaccorpus.org/236): trecho com citação de I Crônicas (vv. 14, 5); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Kings - ܦܘܼܫܩܐ ܣܘܼܥܪܢܝܐ ܕܣܦܪ ܡܠ̈ܟܐ» (https://syriaccorpus.org/237): trecho com citação de I Crônicas (vv. 30); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Isaiah - ܦܘܼܫܩܐ ܣܘܼܥܪܢܝܐ ܕܐܫܥܝܐ ܢܒܝܐ» (https://syriaccorpus.org/242): trecho com citação de I Crônicas (vv. 15); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal and Spiritual Commentary on Jeremiah - ܦܘܼܫܩܐ ܕܬܠܬܐ ܕܟܬܒܐ ܕܐܪܡܝܐ ܢܒܝܐ ܣܘ» (https://syriaccorpus.org/243): trecho com citação de I Crônicas (vv. 10, 11, 30); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Ezekiel - ܦܘܼܫܩܐ ܣܘܼܥܪܢܝܐ ܕܚܙܩܝܐܝܠ ܢܒܝܐ» (https://syriaccorpus.org/244): trecho com citação de I Crônicas (vv. 10, 16); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Habakkuk - ܢܘܼܗܪܐ ܕܚܒܩܘܿܩ ܢܒܝܐ ܣܘܼܥܪܢܐܝܼܬ» (https://syriaccorpus.org/253): trecho com citação de I Crônicas (vv. 15); fora da comunhão com Roma: só pista (não vai ao site)
+- Gregorius bar Hebraeus, «Ecclesiastical History - ܟܬܒܐ ܕܐܩܠܣܝܣܛܝܩܝ» (https://syriaccorpus.org/373): trecho com citação de I Crônicas (vv. 16); fora da comunhão com Roma: só pista (não vai ao site)
+- Barlaha, «Letter from Barlaha to Simeon on the Translation of the Psalms - ܐܓܪܬܐ ܡܚܦܛܢܝܬܐ » (https://syriaccorpus.org/515): trecho com citação de I Crônicas (vv. 29); fora da comunhão com Roma: só pista (não vai ao site)
+- Barlaha, «Letter from Simeon of Mart Maryam in Response to Barlaha - ܐܓܪܬܐ ܥܢܝܢܐ ܕܝܠܗܿ ܕܐܓ» (https://syriaccorpus.org/516): trecho com citação de I Crônicas (vv. 29); fora da comunhão com Roma: só pista (não vai ao site)
+- Timothy II, «On the Consecration of the Church - ܡܛܠ ܩܘܼܕܵܫ ܥܕܬܐ» (https://syriaccorpus.org/542): trecho com citação de I Crônicas (vv. 16); fora da comunhão com Roma: só pista (não vai ao site)
+- Efrém e Jacó de Sarug: o recenseamento de Davi e o anjo na eira de Ornã (1 Cr 21; paralelo 2 Sm 24): ver a base de 2 Samuel 24, siríacos; só pista.

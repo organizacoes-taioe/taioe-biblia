@@ -1,0 +1,5 @@
+# Pistas (lat-paralelos)
+
+- 1 Cr 24 ≈ levitico 10: 24,1-2 (Nadab e Abiú) — não copiar a base de lá; ver levitico/010/base/; já tem 6 arquivo(s) latinos/medievais (agostinho-quaestiones-in-heptateuchum-3, beda-comentarios-pentateuco-levitico, isidoro-quaestiones-in-leviticum, lapide-commentaria-in-leviticum, rabano-expositiones-in-leviticum, ruperto-in-leviticum)
+- 1 Cr 24 ≈ 2samuel 8: 24,6 (Sadoc e Abimelec) — não copiar a base de lá; ver 2samuel/008/base/; já tem 11 arquivo(s) latinos/medievais (angelomo-enarrationes-in-libros-regum-l2, beda-quaestiones-in-libros-regum, caetano-commentarii-in-ii-regum, comestor-historia-libri-ii-regum, dionisio-cartuxo-enarratio-in-ii-regum, glossa-ordinaria-liber-ii-regum…)
+- 1 Cr 24 ≈ numeros 3: 24,1-19 (descendentes de Aarão) — não copiar a base de lá; ver numeros/003/base/; já tem 5 arquivo(s) latinos/medievais (agostinho-quaestiones-in-heptateuchum-4, isidoro-quaestiones-in-numeros, lapide-commentaria-in-numeros, rabano-enarrationes-numeros, ruperto-in-numeros)

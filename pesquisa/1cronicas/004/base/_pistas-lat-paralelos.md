@@ -1,0 +1,7 @@
+# Pistas (lat-paralelos)
+
+- 1 Cr 4 ≈ genesis 38: 4,1 (Farés) — não copiar a base de lá; ver genesis/038/base/; já tem 8 arquivo(s) latinos/medievais (agostinho-quaestiones-in-heptateuchum-1, alcuino-interrogationes-in-genesin, hugo-adnotationes-in-pentateuchon, isidoro-quaestiones-in-genesin, jeronimo-quaestiones-hebraicae, lapide-commentaria-in-genesim…)
+- 1 Cr 4 ≈ genesis 46: 4,1 (descendência de Judá) — não copiar a base de lá; ver genesis/046/base/; já tem 7 arquivo(s) latinos/medievais (agostinho-quaestiones-in-heptateuchum-1, alcuino-interrogationes-in-genesin, hugo-adnotationes-in-pentateuchon, isidoro-quaestiones-in-genesin, lapide-commentaria-in-genesim, rabano-in-genesim…)
+- 1 Cr 4 ≈ josue 15: 4,13-15 (Otoniel, Caleb) — não copiar a base de lá; ver josue/015/base/; já tem 2 arquivo(s) latinos/medievais (lapide-commentaria-in-iosue, rabano-commentaria-in-iosue)
+- 1 Cr 4 ≈ josue 19: 4,28-33 (cidades de Simeão) — não copiar a base de lá; ver josue/019/base/; já tem 3 arquivo(s) latinos/medievais (agostinho-quaestiones-in-heptateuchum-6, lapide-commentaria-in-iosue, rabano-commentaria-in-iosue)
+- 1 Cr 4 ≈ numeros 26: 4,24 (clãs de Simeão) — não copiar a base de lá; ver numeros/026/base/; já tem 6 arquivo(s) latinos/medievais (dionisio-bar-salibi-comentario-numeros, isidoro-quaestiones-in-numeros, lapide-commentaria-in-numeros, pseudobeda-quaestiones-super-numeros, rabano-enarrationes-numeros, ruperto-in-numeros)

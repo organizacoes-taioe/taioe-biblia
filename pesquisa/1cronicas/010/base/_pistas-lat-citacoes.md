@@ -1,0 +1,4 @@
+# Pistas (lat-citacoes)
+
+- Pedro Comestor, Historia scholastica (PL 198), remissão de Migne «(I Paral. X)» → 1 Cr 10 (versículos pela Vulgata): «…rmis suis, et filios suos, et praecisa capita eorum cum armis, miserunt in terram suam per circuitum, ut annuntiaretur hoc in templo idolorum, et in populis. Et posuerunt arma ejus in templo Astaroth, caput vero in templo Dagon, ut in Paralipomenon legitur» — https://mlat.uzh.ch/browser/cps_2.PetCom.HisSch
+- Pedro Comestor, Historia scholastica (PL 198), remissão de Migne «(I Paral. X)» → 1 Cr 10 (versículos pela Vulgata): «…---------------------- tota nocte et tulerunt cadavera de muro Bethsan, et combusserunt ea igni, et sepelierunt ossa in nemore Jabes. Et planxerunt eum jejunantes septem diebus. Nota quod in Paralipomenon legitur: « Mortuus est Saul propter iniquitates suas» — https://mlat.uzh.ch/browser/cps_2.PetCom.HisSch

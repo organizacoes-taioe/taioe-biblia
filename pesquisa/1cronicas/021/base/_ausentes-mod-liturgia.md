@@ -1,0 +1,3 @@
+# Ausentes (mod-liturgia)
+
+- Liturgia: 1 Cr 21 não é lido na Missa (Lecionário de 1981, tabelas de Felix Just) nem no Ofício das Leituras (índice bíblico), nem como cântico das Laudes.

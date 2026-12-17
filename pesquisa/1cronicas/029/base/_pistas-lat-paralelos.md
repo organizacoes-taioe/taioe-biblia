@@ -1,0 +1,5 @@
+# Pistas (lat-paralelos)
+
+- 1 Cr 29 ≈ 1reis 1: 29,22-25 (unção de Salomão e Sadoc) — não copiar a base de lá; ver 1reis/001/base/; já tem 13 arquivo(s) latinos/medievais (angelomo-enarrationes-in-libros-regum-l3, caetano-commentarii-in-iii-regum, comestor-historia-libri-iii-regum, dionisio-cartuxo-enarratio-in-iii-regum, glossa-ordinaria-liber-iii-regum, isidoro-quaestiones-in-regum-tertium…)
+- 1 Cr 29 ≈ 1reis 2: 29,26-30 (morte de Davi, reinado de 40 anos) — não copiar a base de lá; ver 1reis/002/base/; já tem 10 arquivo(s) latinos/medievais (angelomo-enarrationes-in-libros-regum-l3, caetano-commentarii-in-iii-regum, comestor-historia-libri-iii-regum, dionisio-cartuxo-enarratio-in-iii-regum, glossa-ordinaria-liber-iii-regum, lapide-commentaria-in-iii-regum…)
+- 1 Cr 29 ≈ 1reis 8: 29,10-19 (bênção de Davi; paralelo da oração de Salomão) — não copiar a base de lá; ver 1reis/008/base/; já tem 13 arquivo(s) latinos/medievais (angelomo-enarrationes-in-libros-regum-l3, beda-quaestiones-in-libros-regum, caetano-commentarii-in-iii-regum, comestor-historia-libri-iii-regum, dionisio-cartuxo-enarratio-in-iii-regum, glossa-ordinaria-liber-iii-regum…)
