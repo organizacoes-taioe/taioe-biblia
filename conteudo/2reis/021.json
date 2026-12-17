@@ -1,0 +1,51 @@
+{
+ "livro": "2reis",
+ "cap": 21,
+ "estado": "em preparo",
+ "atualizado": "2026-12-17",
+ "trechos": [
+  {"id": "1", "titulo": "Manassés, rei de Judá", "de": 1},
+  {"id": "2", "titulo": "A palavra dos profetas contra Jerusalém", "de": 10},
+  {"id": "3", "titulo": "Amon, rei de Judá", "de": 19}
+ ],
+ "texto": [
+  {"s": "Manassés, rei de Judá"},
+  {"v": 1, "t": "Manassés tinha doze anos quando começou a reinar, e reinou cinquenta e cinco anos em Jerusalém. Sua mãe chamava-se Hafsiba."},
+  {"v": 2, "t": "Fez o que é mau aos olhos do Senhor, segundo as abominações das nações que o Senhor tinha expulsado diante dos filhos de Israel."},
+  {"v": 3, "t": "Reconstruiu os lugares altos que Ezequias, seu pai, tinha destruído; ergueu altares a Baal e fez um poste sagrado, como tinha feito Acab, rei de Israel; prostrou-se diante de todo o exército do céu e o serviu."},
+  {"v": 4, "t": "Construiu altares na casa do Senhor, da qual o Senhor tinha dito: Em Jerusalém porei o meu nome."},
+  {"v": 5, "t": "Construiu altares a todo o exército do céu nos dois átrios da casa do Senhor."},
+  {"v": 6, "t": "Fez passar pelo fogo o seu filho, praticou a magia e os augúrios, instituiu necromantes e multiplicou os adivinhos, fazendo o que é mau aos olhos do Senhor, para irritá-lo."},
+  {"v": 7, "t": "Pôs a imagem de Aserá, que tinha feito, no templo do qual o Senhor tinha dito a Davi e a Salomão, seu filho: Neste templo e em Jerusalém, que escolhi entre todas as tribos de Israel, porei o meu nome para sempre;"},
+  {"v": 8, "t": "e não farei mais errar o pé de Israel longe da terra que dei aos seus pais, contanto que cuidem de pôr em prática tudo o que lhes ordenei e toda a Lei que o meu servo Moisés lhes prescreveu."},
+  {"v": 9, "t": "Mas eles não ouviram; e Manassés os desviou, a ponto de fazerem pior que as nações que o Senhor tinha exterminado diante dos filhos de Israel."},
+  {"s": "A palavra dos profetas contra Jerusalém"},
+  {"v": 10, "t": "Então o Senhor falou por meio dos seus servos, os profetas, dizendo:"},
+  {"v": 11, "t": "Porque Manassés, rei de Judá, cometeu estas abominações, pior que tudo o que fizeram os amorreus antes dele, e fez Judá pecar com os seus ídolos,"},
+  {"v": 12, "t": "por isso assim diz o Senhor, Deus de Israel: Vou fazer vir sobre Jerusalém e Judá uma desgraça tal que a quem a ouvir lhe retinirão os dois ouvidos."},
+  {"v": 13, "t": "Estenderei sobre Jerusalém o cordel de Samaria e o prumo da casa de Acab; e limparei Jerusalém como se limpa um prato: limpa-se e vira-se de boca para baixo."},
+  {"v": 14, "t": "Rejeitarei o resto da minha herança e o entregarei nas mãos dos seus inimigos; serão presa e saque para todos os seus inimigos,"},
+  {"v": 15, "t": "porque fizeram o que é mau aos meus olhos e não deixaram de me irritar, desde o dia em que os seus pais saíram do Egito até hoje."},
+  {"v": 16, "t": "Manassés derramou também sangue inocente em grande quantidade, até inundar Jerusalém de um extremo a outro, além dos pecados com que fez Judá pecar, fazendo o que é mau aos olhos do Senhor."},
+  {"v": 17, "t": "O resto dos feitos de Manassés, tudo o que ele fez e o pecado que cometeu, não está escrito no livro dos Anais dos Reis de Judá?", "np": 1},
+  {"v": 18, "t": "Manassés adormeceu com seus pais e foi sepultado no jardim da sua casa, o jardim de Oza; e seu filho Amon reinou em seu lugar."},
+  {"s": "Amon, rei de Judá"},
+  {"v": 19, "t": "Amon tinha vinte e dois anos quando começou a reinar, e reinou dois anos em Jerusalém. Sua mãe chamava-se Mesalemet, filha de Harus, de Jeteba."},
+  {"v": 20, "t": "Fez o que é mau aos olhos do Senhor, como tinha feito Manassés, seu pai."},
+  {"v": 21, "t": "Andou em todo o caminho em que seu pai tinha andado; serviu aos ídolos que seu pai tinha servido e prostrou-se diante deles."},
+  {"v": 22, "t": "Abandonou o Senhor, Deus de seus pais, e não andou no caminho do Senhor."},
+  {"v": 23, "t": "Os servos de Amon conspiraram contra ele e mataram o rei em sua casa."},
+  {"v": 24, "t": "Mas o povo da terra matou todos os que tinham conspirado contra o rei Amon, e proclamou rei, em seu lugar, seu filho Josias."},
+  {"v": 25, "t": "O resto dos feitos de Amon, o que ele fez, não está escrito no livro dos Anais dos Reis de Judá?"},
+  {"v": 26, "t": "Sepultaram-no no seu túmulo, no jardim de Oza; e seu filho Josias reinou em seu lugar."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "O reinado mais longo da história de Judá foi, para o autor, o mais ímpio. Vassalo fiel da Assíria, Manassés abriu o país a todos os cultos estrangeiros.", "origem": "projeto antigo"},
+  {"id": "n02", "v": 7, "texto": "A imagem da deusa no próprio santuário do Senhor: é o cúmulo da profanação.", "origem": "projeto antigo"},
+  {"id": "n03", "v": 13, "texto": "O cordel e o prumo dos construtores servirão para demolir: Jerusalém terá a sorte de Samaria e da casa de Acab.", "origem": "projeto antigo"},
+  {"id": "n04", "v": 16, "texto": "Segundo uma tradição judaica, o profeta Isaías foi serrado ao meio por ordem de Manassés; a Carta aos Hebreus parece aludir a isso (Hebreus 11,37). As Crônicas contam que Manassés, levado cativo para a Babilônia, se converteu (2 Crônicas 33,11-16).", "origem": "projeto antigo"},
+  {"id": "n05", "v": 18, "texto": "Na genealogia de Jesus, Mateus escreve Amós (Mateus 1,10).", "origem": "projeto antigo"},
+  {"id": "n06", "v": 24, "texto": "O povo da terra, os proprietários de Judá, fiéis à dinastia de Davi, intervém para garantir a sucessão.", "origem": "projeto antigo"}
+ ],
+ "comentarios": {}
+}
