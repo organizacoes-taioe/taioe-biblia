@@ -44,7 +44,7 @@
   {"s": "Os descendentes de Levi: os sumos sacerdotes"},
   {"v": 27, "t": "Filhos de Levi: Gérson, Caat e Merari.", "np": 1},
   {"v": 28, "t": "Filhos de Caat: Amram, Isaar, Hebron e Oziel."},
-  {"v": 29, "t": "Filhos de Amram: Aarão, Moisés e Míriam. Filhos de Aarão: Nadab, Abiú, Eleazar e Itamar."},
+  {"v": 29, "t": "Filhos de Amram: Aarão, Moisés e Maria. Filhos de Aarão: Nadab, Abiú, Eleazar e Itamar."},
   {"v": 30, "t": "Eleazar gerou Fineias, e Fineias gerou Abisue;"},
   {"v": 31, "t": "Abisue gerou Boci, e Boci gerou Ozi;"},
   {"v": 32, "t": "Ozi gerou Zaraías, e Zaraías gerou Meraiot;"},
@@ -59,15 +59,11 @@
   {"v": 41, "t": "e Josedec partiu para o exílio, quando o Senhor deportou Judá e Jerusalém pelas mãos de Nabucodonosor."}
  ],
  "notas": [
-  {"id": "n01", "v": 1, "texto": "Rúben unira-se a Bala, concubina de seu pai (Gênesis 35,22; 49,4).", "origem": "projeto antigo"},
-  {"id": "n02", "v": 2, "texto": "Um chefe: Davi, e depois dele o Messias. O cronista distingue a primogenitura, que passou a José, e a realeza, dada a Judá.", "origem": "projeto antigo"},
-  {"id": "n03", "v": 10, "texto": "Os agarenos eram tribos nômades, que se diziam descendentes de Agar, mãe de Ismael.", "origem": "projeto antigo"},
-  {"id": "n04", "v": 20, "texto": "É a teologia do cronista: a vitória vem da oração e da confiança em Deus.", "origem": "projeto antigo"},
-  {"id": "n05", "v": 26, "texto": "Ful e Teglat-Falasar são o mesmo rei (2 Reis 15,19). O exílio das tribos do Norte é, também para o cronista, o castigo da infidelidade.", "origem": "projeto antigo"},
-  {"id": "n06", "v": 27, "texto": "Nas traduções que seguem a numeração grega, os versículos 5,27-41 são 6,1-15, e todo o capítulo 6 tem outra numeração. A tribo de Levi, a do cronista, ocupa o centro das genealogias.", "origem": "projeto antigo"},
-  {"id": "n07", "v": 34, "texto": "A linhagem dos sumos sacerdotes, de Aarão a Josedec, liga Sadoc diretamente a Aarão: legitima o sacerdócio do templo de Jerusalém.", "origem": "projeto antigo"},
-  {"id": "n08", "v": 39, "texto": "Helcias é o sumo sacerdote que encontrou o livro da Lei no tempo de Josias (2 Reis 22,8).", "origem": "projeto antigo"},
-  {"id": "n09", "v": 41, "texto": "Josedec será o pai de Josué, o sumo sacerdote da volta do exílio (Ageu 1,1).", "origem": "projeto antigo"}
+  {"id": "n01", "v": 1, "apos": "pai", "texto": "Rúben se unira a Bala, concubina de seu pai (Gênesis 35,22).", "origem": "revista do projeto antigo"},
+  {"id": "n02", "v": 10, "apos": "agarenos", "texto": "Os agarenos eram tribos nômades que se diziam descendentes de Agar, a mãe de Ismael.", "origem": "revista do projeto antigo"},
+  {"id": "n03", "v": 26, "apos": "Teglat-Falasar", "texto": "Ful e Teglat-Falasar são o mesmo rei (2 Reis 15,19).", "origem": "revista do projeto antigo"},
+  {"id": "n04", "v": 27, "texto": "Nas Bíblias que seguem a numeração grega e latina, os versículos 5,27-41 são 6,1-15, e todo o capítulo 6 tem outra numeração.", "origem": "revista do projeto antigo"},
+  {"id": "n05", "v": 39, "apos": "Helcias", "texto": "Helcias é o sumo sacerdote que encontrou o livro da Lei no tempo de Josias (2 Reis 22,8).", "origem": "revista do projeto antigo"}
  ],
  "comentarios": {}
 }

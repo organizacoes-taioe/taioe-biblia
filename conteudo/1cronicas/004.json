@@ -19,21 +19,21 @@
   {"v": 7, "t": "Filhos de Halaa: Seret, Soar e Etnã."},
   {"v": 8, "t": "Cos gerou Anob, Sobeba e as famílias de Aarel, filho de Arum."},
   {"s": "A oração de Jabes"},
-  {"v": 9, "t": "Jabes foi mais ilustre que os seus irmãos; sua mãe lhe dera o nome de Jabes, dizendo: Porque o dei à luz com dor.", "np": 1},
-  {"v": 10, "t": "Jabes invocou o Deus de Israel, dizendo: Ah, se me abençoares, se alargares o meu território, se a tua mão estiver comigo e me livrares do mal, para que eu não seja atormentado! E Deus lhe concedeu o que tinha pedido."},
+  {"v": 9, "t": "Jabes foi mais honrado que os seus irmãos; sua mãe lhe dera o nome de Jabes, dizendo: Porque o dei à luz com dor.", "np": 1},
+  {"v": 10, "t": "Jabes invocou o Deus de Israel, dizendo: Ah, se me abençoares e alargares o meu território, se a tua mão estiver comigo e me livrares do mal, para que a dor não me atinja! E Deus lhe concedeu o que tinha pedido."},
   {"v": 11, "t": "Quelub, irmão de Suaa, gerou Mair, que foi pai de Eston.", "np": 1},
   {"v": 12, "t": "Eston gerou Bet-Rafa, Fasea e Teína, pai de Ir-Naás, isto é, a cidade de Naás. Estes são os homens de Reca."},
   {"v": 13, "t": "Filhos de Cenez: Otoniel e Saraías. Filhos de Otoniel: Hatat e Maonati."},
   {"v": 14, "t": "Maonati gerou Ofra; e Saraías gerou Joab, pai de Ge-Harasim, isto é, o vale dos Artesãos, porque eram artesãos."},
   {"v": 15, "t": "Filhos de Caleb, filho de Jefoné: Hir, Ela e Naam. Filho de Ela: Cenez."},
   {"v": 16, "t": "Filhos de Jalelel: Zif, Zifa, Tiria e Asarel."},
-  {"v": 17, "t": "Filhos de Ezra: Jeter, Mered, Éfer e Jalon. Jeter gerou Míriam, Samai e Jesba, pai de Estemo."},
-  {"v": 18, "t": "Estes são os filhos de Bítia, filha do faraó, com quem Mered se casou: ela deu à luz Jared, pai de Gedor, Héber, pai de Soco, e Jecutiel, pai de Zanoa."},
+  {"v": 17, "t": "Filhos de Ezra: Jeter, Mered, Éfer e Jalon. Ela concebeu Maria, Samai e Jesba, pai de Estemo."},
+  {"v": 18, "t": "A sua mulher judia deu à luz Jared, pai de Gedor, Héber, pai de Soco, e Jecutiel, pai de Zanoa. Estes são os filhos de Bítia, filha do faraó, que Mered tomou por mulher."},
   {"v": 19, "t": "Filhos da sua mulher judia, irmã de Naam, pai de Ceila: Dalaías e Simeão, pai de Joman. Filhos de Naam, pai de Ceila: os garmitas e Estemo, dos maacatitas."},
   {"v": 20, "t": "Filhos de Simão: Amnon, Rina, Ben-Hanã e Tilon. Filhos de Jesi: Zoet e Ben-Zoet."},
   {"v": 21, "t": "Filhos de Sela, filho de Judá: Her, pai de Leca; Laada, pai de Maresa; e as famílias da casa dos tecelões de linho fino, em Bet-Asbea;", "np": 1},
-  {"v": 22, "t": "Joquim, os homens de Cozeba, Joás e Saraf, que dominaram em Moab e depois voltaram a Belém. Mas são coisas antigas."},
-  {"v": 23, "t": "Eram oleiros, e habitavam em Netaim e em Gedera; moravam ali junto do rei, trabalhando para ele."},
+  {"v": 22, "t": "Joquim, os homens de Cozeba, Joás e Saraf, que dominaram em Moab, e Jasubi-Leem. Estas são coisas antigas."},
+  {"v": 23, "t": "Eram oleiros e habitavam em Netaim e em Gedera; moravam ali com o rei, a serviço dele."},
   {"s": "Os descendentes de Simeão"},
   {"v": 24, "t": "Filhos de Simeão: Namuel, Jamin, Jarib, Zara e Saul;", "np": 1},
   {"v": 25, "t": "Selum, seu filho; Mabsam, seu filho; Masma, seu filho."},
@@ -57,12 +57,8 @@
   {"v": 43, "t": "e bateram o resto dos amalecitas que tinham escapado, e habitaram ali até hoje."}
  ],
  "notas": [
-  {"id": "n01", "v": 1, "texto": "Não são filhos no sentido estrito, mas uma linha de descendência: as genealogias bíblicas chamam filhos também os descendentes distantes.", "origem": "projeto antigo"},
-  {"id": "n02", "v": 9, "texto": "Jabes soa em hebraico como dor, otsev, com as letras trocadas. No meio das listas de nomes, o cronista conta a história de um homem que transformou o nome de dor numa oração.", "origem": "projeto antigo"},
-  {"id": "n03", "v": 13, "texto": "Otoniel, o primeiro dos juízes (Juízes 3,9-11).", "origem": "projeto antigo"},
-  {"id": "n04", "v": 18, "texto": "A Nova Vulgata reordena as frases dos versículos 17 e 18, que no hebraico estão fora de lugar. Uma princesa egípcia entra na linhagem de Judá.", "origem": "projeto antigo"},
-  {"id": "n05", "v": 23, "texto": "Os oleiros do rei: foram encontrados muitos jarros marcados com o selo real de Judá, fabricados em oficinas da coroa.", "origem": "projeto antigo"},
-  {"id": "n06", "v": 24, "texto": "A tribo de Simeão, pouco numerosa, vivia dentro do território de Judá, no Negueb, e acabou absorvida por ele (Josué 19,1-9).", "origem": "projeto antigo"}
+  {"id": "n01", "v": 1, "texto": "Não são filhos no sentido estrito, mas uma linha de descendência: as genealogias bíblicas chamam filhos também os descendentes distantes.", "origem": "revista do projeto antigo"},
+  {"id": "n02", "v": 13, "apos": "Otoniel", "texto": "Otoniel é o primeiro dos juízes (Juízes 3,9-11).", "origem": "revista do projeto antigo"}
  ],
  "comentarios": {}
 }

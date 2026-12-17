@@ -14,7 +14,7 @@
   {"v": 2, "t": "o terceiro, Absalão, filho de Maaca, filha de Tolmai, rei de Gessur; o quarto, Adonias, filho de Hagit;"},
   {"v": 3, "t": "o quinto, Safatias, de Abital; o sexto, Jetraam, de Egla, sua mulher."},
   {"v": 4, "t": "Seis lhe nasceram em Hebron, onde reinou sete anos e seis meses. Em Jerusalém reinou trinta e três anos."},
-  {"v": 5, "t": "Os filhos que lhe nasceram em Jerusalém foram estes: Samua, Sobab, Natã e Salomão, quatro de Betsabeia, filha de Amiel;", "np": 1},
+  {"v": 5, "t": "Os filhos que lhe nasceram em Jerusalém foram estes: Samua, Sobab, Natã e Salomão, quatro de Betsabé, filha de Amiel;", "np": 1},
   {"v": 6, "t": "e ainda Jebaar, Elisama, Elifalet,"},
   {"v": 7, "t": "Noga, Nefeg, Jafia,"},
   {"v": 8, "t": "Elisama, Eliada e Elifalet: nove."},
@@ -38,12 +38,9 @@
   {"v": 24, "t": "Filhos de Elioenai: Odovias, Eliasib, Feleías, Acub, Joanã, Dalaías e Anani: sete."}
  ],
  "notas": [
-  {"id": "n01", "v": 1, "texto": "Daniel é o Queleab de 2 Samuel 3,3.", "origem": "projeto antigo"},
-  {"id": "n02", "v": 5, "texto": "Amiel é o Eliam de 2 Samuel 11,3: os dois nomes têm o mesmo sentido.", "origem": "projeto antigo"},
-  {"id": "n03", "v": 10, "texto": "A lista dos reis de Judá, de pai para filho, sem interrupção: é a prova da fidelidade de Deus à promessa feita a Davi.", "origem": "projeto antigo"},
-  {"id": "n04", "v": 15, "texto": "Selum é o nome que Jeremias dá a Joacaz (Jeremias 22,11).", "origem": "projeto antigo"},
-  {"id": "n05", "v": 17, "texto": "A dinastia de Davi continua depois do exílio: as genealogias a acompanham até o tempo do cronista, umas oito gerações depois de Jeconias.", "origem": "projeto antigo"},
-  {"id": "n06", "v": 19, "texto": "Em outros lugares, Zorobabel, que conduzirá a volta do exílio, é chamado filho de Salatiel (Esdras 3,2; Ageu 1,1; Mateus 1,12).", "origem": "projeto antigo"}
+  {"id": "n01", "v": 1, "apos": "Daniel", "texto": "Daniel é o Queleab de 2 Samuel 3,3.", "origem": "revista do projeto antigo"},
+  {"id": "n02", "v": 15, "apos": "Selum", "texto": "Selum é o nome que Jeremias dá a Joacaz (Jeremias 22,11).", "origem": "revista do projeto antigo"},
+  {"id": "n03", "v": 19, "apos": "Zorobabel", "texto": "Em outros lugares, Zorobabel, que conduziu a volta do exílio, é chamado filho de Salatiel (Esdras 3,2; Mateus 1,12).", "origem": "revista do projeto antigo"}
  ],
  "comentarios": {}
 }

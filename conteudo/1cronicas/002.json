@@ -35,7 +35,7 @@
   {"v": 21, "t": "Depois disso, Esrom uniu-se à filha de Maquir, pai de Galaad; tomou-a por mulher quando tinha sessenta anos, e ela lhe deu Segub."},
   {"v": 22, "t": "Segub gerou Jair, que possuiu vinte e três cidades na terra de Galaad."},
   {"v": 23, "t": "Gessur e Aram tomaram-lhes as aldeias de Jair, com Canat e as suas dependências: sessenta cidades. Todos estes eram filhos de Maquir, pai de Galaad."},
-  {"v": 24, "t": "Depois da morte de Esrom, Caleb uniu-se a Efrata, mulher de Esrom, seu pai. Esrom tinha também como mulher Abia, que lhe deu Asur, pai de Técua."},
+  {"v": 24, "t": "Depois da morte de Esrom, em Caleb-Efrata, Abia, mulher de Esrom, deu-lhe Asur, pai de Técua."},
   {"v": 25, "t": "Os filhos de Jerameel, primogênito de Esrom, foram: Ram, o primogênito, Buna, Arã, Asom e Aías.", "np": 1},
   {"v": 26, "t": "Jerameel teve outra mulher, chamada Atara, que foi mãe de Onam."},
   {"v": 27, "t": "Os filhos de Ram, primogênito de Jerameel, foram: Moos, Jamin e Acar."},
@@ -66,21 +66,13 @@
   {"v": 52, "t": "Os filhos de Sobal, pai de Cariat-Iarim, foram: Raaia e metade dos manaatitas,"},
   {"v": 53, "t": "e as famílias de Cariat-Iarim: os jetreus, os futeus, os sumateus e os maseraus. Destes saíram os saraítas e os estaolitas."},
   {"v": 54, "t": "Filhos de Salmon: Belém, os netofatitas, Atarot-Bet-Joab e metade dos manaatitas, de Saraá;"},
-  {"v": 55, "t": "e as famílias de Cariat-Séfer, que habitavam em Jabes: os tiratitas, os simeatitas e os sucatitas. Estes são os quenitas, descendentes de Amat, pai da casa de Recab."}
+  {"v": 55, "t": "e as famílias dos escribas que habitavam em Jabes: os tiratitas, os simeatitas e os sucatitas. Estes são os quenitas, que vieram de Amat, pai da casa de Recab."}
  ],
  "notas": [
-  {"id": "n01", "v": 3, "texto": "O cronista começa pela tribo de Judá, a tribo de Davi, e dedica-lhe mais espaço que a qualquer outra. A história de Judá e Tamar está em Gênesis 38.", "origem": "projeto antigo"},
-  {"id": "n02", "v": 6, "texto": "Etã, Hemã, Calcol e Darda são os sábios famosos de 1 Reis 5,11.", "origem": "projeto antigo"},
-  {"id": "n03", "v": 7, "texto": "Acar é o Acã do livro de Josué (Josué 7). O cronista escreve Acar, que soa como trazer desgraça, akhar em hebraico.", "origem": "projeto antigo"},
-  {"id": "n04", "v": 10, "texto": "A mesma linhagem aparece no fim do livro de Rute (Rute 4,18-22) e na genealogia de Jesus (Mateus 1,3-6).", "origem": "projeto antigo"},
-  {"id": "n05", "v": 15, "texto": "Segundo 1 Samuel 16,10-11, Davi era o oitavo filho. O cronista faz dele o sétimo, número da plenitude.", "origem": "projeto antigo"},
-  {"id": "n06", "v": 18, "texto": "Este Caleb, descendente de Judá, é o antepassado dos clãs que habitavam o sul de Judá; tem o mesmo nome que o companheiro de Josué.", "origem": "projeto antigo"},
-  {"id": "n07", "v": 20, "texto": "Beseleel, o artista a quem Deus confiou a construção do santuário do deserto (Êxodo 31,2).", "origem": "projeto antigo"},
-  {"id": "n08", "v": 24, "texto": "Assim a Nova Vulgata, com a versão grega; o hebraico, obscuro, diz: depois da morte de Esrom em Caleb-Efrata. Pai de uma cidade quer dizer fundador ou chefe do clã que a habitava.", "origem": "projeto antigo"},
-  {"id": "n09", "v": 35, "texto": "O escravo estrangeiro, casado com a filha do senhor, entra na linhagem de Judá: as genealogias acolhem também os de fora.", "origem": "projeto antigo"},
-  {"id": "n10", "v": 49, "texto": "Acsa, a filha que Caleb deu por mulher a Otoniel (Josué 15,16-17).", "origem": "projeto antigo"},
-  {"id": "n11", "v": 51, "texto": "Salmon, pai de Belém: as genealogias ligam também a cidade de Davi à família de Caleb.", "origem": "projeto antigo"},
-  {"id": "n12", "v": 55, "texto": "Cariat-Séfer: assim a Nova Vulgata; o hebraico diz as famílias dos escribas. Os quenitas e os recabitas, estrangeiros de origem, foram incorporados a Judá.", "origem": "projeto antigo"}
+  {"id": "n01", "v": 7, "apos": "Acar", "texto": "Acar é o Acã do livro de Josué (Josué 7).", "origem": "revista do projeto antigo"},
+  {"id": "n02", "v": 10, "texto": "É a linhagem de Davi que o Evangelho de Mateus segue na genealogia de Jesus (Mateus 1,3-6).", "origem": "revista do projeto antigo"},
+  {"id": "n03", "v": 20, "apos": "Beseleel", "texto": "Beseleel é o artista que construiu o santuário do deserto (Êxodo 31,1-5).", "origem": "revista do projeto antigo"},
+  {"id": "n04", "v": 24, "apos": "Técua", "texto": "«Pai» de uma cidade quer dizer o fundador ou o chefe do clã que a habitava.", "origem": "revista do projeto antigo"}
  ],
  "comentarios": {}
 }

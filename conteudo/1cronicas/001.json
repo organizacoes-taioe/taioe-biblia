@@ -42,7 +42,7 @@
   {"v": 29, "t": "Estas são as suas gerações: o primogênito de Ismael foi Nabaiot; depois Cedar, Adbeel, Mabsam,"},
   {"v": 30, "t": "Masma, Duma, Massa, Hadad, Tema,"},
   {"v": 31, "t": "Jetur, Nafis e Cedma. Estes são os filhos de Ismael."},
-  {"v": 32, "t": "Filhos de Quetura, concubina de Abraão: ela deu à luz Zamran, Jecsan, Madan, Madiã, Jesboc e Sué. Filhos de Jecsan: Sabá e Dedan. Filhos de Dedan: os assurim, os latusim e os loomim."},
+  {"v": 32, "t": "Filhos de Quetura, concubina de Abraão: ela deu à luz Zamran, Jecsan, Madan, Madiã, Jesboc e Sué. Filhos de Jecsan: Sabá e Dedan."},
   {"v": 33, "t": "Filhos de Madiã: Efa, Ofer, Henoc, Abida e Eldaa. Todos estes são filhos de Quetura."},
   {"v": 34, "t": "Abraão gerou Isaac. Filhos de Isaac: Esaú e Israel.", "np": 1},
   {"s": "Os descendentes de Esaú"},
@@ -68,13 +68,7 @@
   {"v": 54, "t": "o chefe Magdiel e o chefe Iram. Estes foram os chefes de Edom."}
  ],
  "notas": [
-  {"id": "n01", "v": 1, "texto": "Os livros das Crônicas, que os gregos chamaram Paralipômenos, isto é, as coisas deixadas de lado, releem toda a história de Israel, de Adão até o edito de Ciro, em torno de Davi, do templo e do culto. Foram escritos depois do exílio, talvez por volta de 400 antes de Cristo, por um levita de Jerusalém. Os nove primeiros capítulos são genealogias: resumem a história desde a criação e mostram que a pequena comunidade que voltou do exílio é herdeira de todas as promessas.", "origem": "projeto antigo"},
-  {"id": "n02", "v": 5, "texto": "A lista das nações segue Gênesis 10: toda a humanidade entra na história antes que ela se concentre em Israel.", "origem": "projeto antigo"},
-  {"id": "n03", "v": 27, "texto": "A linha que vai de Adão a Abraão, em vinte gerações, desemboca na escolha de um homem, com quem começa a história da salvação.", "origem": "projeto antigo"},
-  {"id": "n04", "v": 32, "texto": "Os filhos de Dedan vêm de Gênesis 25,3: a Nova Vulgata os acrescenta aqui.", "origem": "projeto antigo"},
-  {"id": "n05", "v": 34, "texto": "O cronista chama Jacó sempre de Israel: é o pai do povo.", "origem": "projeto antigo"},
-  {"id": "n06", "v": 35, "texto": "Esta lista resume Gênesis 36.", "origem": "projeto antigo"},
-  {"id": "n07", "v": 38, "texto": "Seir, a montanha de Edom, era habitada antes pelos hurritas, descendentes de Seir, com quem os de Esaú se misturaram.", "origem": "projeto antigo"}
+  {"id": "n01", "v": 1, "texto": "Os livros das Crônicas, que as Bíblias antigas chamam Paralipômenos, releem a história de Israel, de Adão até a volta do exílio, em torno de Davi, do templo e do culto. Foram escritos depois do exílio.", "origem": "revista do projeto antigo"}
  ],
  "comentarios": {}
 }
