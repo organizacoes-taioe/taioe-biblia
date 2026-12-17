@@ -40,8 +40,8 @@
   {"v": 24, "t": "nada para mim, a não ser o que os jovens comeram, e a parte dos homens que vieram comigo: Aner, Escol e Mambré; estes tomarão a sua parte."}
  ],
  "notas": [
-  {"id": "n01", "v": 3, "apos": "mar Salgado", "texto": "O mar Salgado é o mar Morto.", "origem": "nova: lugar"},
-  {"id": "n02", "v": 18, "apos": "Salém", "texto": "Salém é, para a tradição, Jerusalém. Na Oração Eucarística I, a Igreja lembra a oferta de Melquisedec junto com as de Abel e de Abraão.", "origem": "projeto antigo, revista: ficaram o lugar e a liturgia da Missa"}
+  {"id": "n01", "v": 3, "apos": "mar Salgado", "texto": "O mar Salgado é o mar Morto.", "origem": "nova: lugar", "revista": true},
+  {"id": "n02", "v": 18, "apos": "Salém", "texto": "Salém é, para a tradição, Jerusalém. Na Oração Eucarística I, a Igreja lembra a oferta de Melquisedec junto com as de Abel e de Abraão.", "origem": "projeto antigo, revista: ficaram o lugar e a liturgia da Missa", "revista": true}
  ],
  "comentarios": {
   "2": {
