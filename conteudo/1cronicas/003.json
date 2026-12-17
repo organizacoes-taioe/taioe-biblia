@@ -1,0 +1,49 @@
+{
+ "livro": "1cronicas",
+ "cap": 3,
+ "estado": "em preparo",
+ "atualizado": "2026-12-17",
+ "trechos": [
+  {"id": "1", "titulo": "Os filhos de Davi", "de": 1},
+  {"id": "2", "titulo": "Os reis de Judá", "de": 10},
+  {"id": "3", "titulo": "Os descendentes de Jeconias", "de": 17}
+ ],
+ "texto": [
+  {"s": "Os filhos de Davi"},
+  {"v": 1, "t": "Estes são os filhos de Davi que lhe nasceram em Hebron: o primogênito, Amnon, de Aquinoam de Jezrael; o segundo, Daniel, de Abigail de Carmel;"},
+  {"v": 2, "t": "o terceiro, Absalão, filho de Maaca, filha de Tolmai, rei de Gessur; o quarto, Adonias, filho de Hagit;"},
+  {"v": 3, "t": "o quinto, Safatias, de Abital; o sexto, Jetraam, de Egla, sua mulher."},
+  {"v": 4, "t": "Seis lhe nasceram em Hebron, onde reinou sete anos e seis meses. Em Jerusalém reinou trinta e três anos."},
+  {"v": 5, "t": "Os filhos que lhe nasceram em Jerusalém foram estes: Samua, Sobab, Natã e Salomão, quatro de Betsabeia, filha de Amiel;", "np": 1},
+  {"v": 6, "t": "e ainda Jebaar, Elisama, Elifalet,"},
+  {"v": 7, "t": "Noga, Nefeg, Jafia,"},
+  {"v": 8, "t": "Elisama, Eliada e Elifalet: nove."},
+  {"v": 9, "t": "Todos estes eram filhos de Davi, sem contar os filhos das concubinas; e Tamar era irmã deles."},
+  {"s": "Os reis de Judá"},
+  {"v": 10, "t": "O filho de Salomão foi Roboão; seu filho, Abias; seu filho, Asa; seu filho, Josafá;", "np": 1},
+  {"v": 11, "t": "seu filho, Jorão; seu filho, Ocozias; seu filho, Joás;"},
+  {"v": 12, "t": "seu filho, Amasias; seu filho, Azarias; seu filho, Joatão;"},
+  {"v": 13, "t": "seu filho, Acaz; seu filho, Ezequias; seu filho, Manassés;"},
+  {"v": 14, "t": "seu filho, Amon; seu filho, Josias."},
+  {"v": 15, "t": "Filhos de Josias: o primogênito, Joanã; o segundo, Joaquim; o terceiro, Sedecias; o quarto, Selum."},
+  {"v": 16, "t": "Filhos de Joaquim: Jeconias, seu filho; Sedecias, seu filho."},
+  {"s": "Os descendentes de Jeconias"},
+  {"v": 17, "t": "Filhos de Jeconias, o cativo: Salatiel, seu filho,", "np": 1},
+  {"v": 18, "t": "Melquiram, Fadaías, Senaser, Jecemias, Hosama e Nadabias."},
+  {"v": 19, "t": "De Fadaías nasceram Zorobabel e Semei. Zorobabel gerou Mosolam, Hananias e Salomit, irmã deles;"},
+  {"v": 20, "t": "e também Hasaba, Ool, Baraquias, Hasadias e Josab-Hesed: cinco."},
+  {"v": 21, "t": "Filhos de Hananias: Feltias, Jesaías, Rafaías, Arnã, Abdias e Secenias."},
+  {"v": 22, "t": "Filhos de Secenias: Semeías, Hatus, Igal, Baria, Naarias e Safat: seis."},
+  {"v": 23, "t": "Filhos de Naarias: Elioenai, Ezequias e Ezricam: três."},
+  {"v": 24, "t": "Filhos de Elioenai: Odovias, Eliasib, Feleías, Acub, Joanã, Dalaías e Anani: sete."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "Daniel é o Queleab de 2 Samuel 3,3.", "origem": "projeto antigo"},
+  {"id": "n02", "v": 5, "texto": "Amiel é o Eliam de 2 Samuel 11,3: os dois nomes têm o mesmo sentido.", "origem": "projeto antigo"},
+  {"id": "n03", "v": 10, "texto": "A lista dos reis de Judá, de pai para filho, sem interrupção: é a prova da fidelidade de Deus à promessa feita a Davi.", "origem": "projeto antigo"},
+  {"id": "n04", "v": 15, "texto": "Selum é o nome que Jeremias dá a Joacaz (Jeremias 22,11).", "origem": "projeto antigo"},
+  {"id": "n05", "v": 17, "texto": "A dinastia de Davi continua depois do exílio: as genealogias a acompanham até o tempo do cronista, umas oito gerações depois de Jeconias.", "origem": "projeto antigo"},
+  {"id": "n06", "v": 19, "texto": "Em outros lugares, Zorobabel, que conduzirá a volta do exílio, é chamado filho de Salatiel (Esdras 3,2; Ageu 1,1; Mateus 1,12).", "origem": "projeto antigo"}
+ ],
+ "comentarios": {}
+}
