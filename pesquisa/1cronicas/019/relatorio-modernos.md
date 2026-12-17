@@ -1,0 +1,5 @@
+# 1 Cr 19: relatório do grupo modernos
+
+Zero achados. Nada de santos modernos, Papas, Catecismo ou Tomás cita ou comenta este capítulo nas obras varridas (ver o método abaixo). Lápide e Caetano remetem a 2 Sm; Dionísio (OCR ruim) só harmoniza números e nomes (cavalos, carros, a coroa de Melcom), sem valor espiritual.
+
+Como se procurou: base/ do capítulo (_pistas, _ausentes, Lápide, Caetano, Dionísio); Corpus Thomisticum inteiro (Suma, comentários bíblicos, Sentenças, Contra gentios: 386 páginas baixadas e varridas por «I Par.» 16–20, só 2 acertos, ambos no Super Ps 41); Catecismo em português (25 dos 34 arquivos varridos por «1 Cr»; só § 441); Francisco de Sales (Œuvres, 20 tomos do archive.org, OCR) e Newman (252 sermões do newmanreader): nenhuma citação de 1 Cr 16–20 (só 1 Cr 21 e 29); Pio XII, Mediator Dei, Musicae sacrae, Munificentissimus Deus; Bento XVI (homilias e Angelus da Assunção). A busca por frase no Corpus Corporum (mlat.uzh.ch) cobre quase só até o séc. XIII e não deu nada de modernos. O escriva.org bloqueia o curl (Cloudflare); o texto veio do WebFetch e da pista da base.
