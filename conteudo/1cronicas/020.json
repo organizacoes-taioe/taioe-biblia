@@ -1,0 +1,80 @@
+{
+ "livro": "1cronicas",
+ "cap": 20,
+ "estado": "em preparo",
+ "atualizado": "2026-12-17",
+ "trechos": [
+  {
+   "id": "1",
+   "titulo": "A tomada de Rabá",
+   "de": 1
+  },
+  {
+   "id": "2",
+   "titulo": "Os gigantes filisteus",
+   "de": 4
+  }
+ ],
+ "texto": [
+  {
+   "s": "A tomada de Rabá"
+  },
+  {
+   "v": 1,
+   "t": "Na volta do ano, no tempo em que os reis costumam sair para a guerra, Joab levou a força do exército, devastou a terra dos amonitas e foi sitiar Rabá, enquanto Davi ficava em Jerusalém. Joab atacou Rabá e a destruiu."
+  },
+  {
+   "v": 2,
+   "t": "Davi tirou da cabeça de Milcom a coroa, e encontrou nela o peso de um talento de ouro e uma pedra preciosíssima; e ela foi posta na cabeça de Davi. Levou também da cidade um despojo muito grande."
+  },
+  {
+   "v": 3,
+   "t": "Quanto à sua população, fê-la sair e a condenou a trabalhar nas pedreiras, com machados e picaretas de ferro; e o mesmo fez com todas as cidades dos amonitas. Depois Davi voltou com todo o exército para Jerusalém."
+  },
+  {
+   "s": "Os gigantes filisteus"
+  },
+  {
+   "v": 4,
+   "t": "Depois disso, houve uma batalha contra os filisteus em Gazer; foi então que Sobocai, de Husa, matou Safai, da descendência dos Refaim, e os filisteus foram humilhados.",
+   "np": 1
+  },
+  {
+   "v": 5,
+   "t": "Houve ainda outra batalha contra os filisteus, na qual Elcanã, filho de Jair, matou Lami, irmão de Golias, de Gat, cuja lança tinha uma haste como o cilindro de um tear."
+  },
+  {
+   "v": 6,
+   "t": "Houve também uma batalha em Gat, onde havia um homem de alta estatura, que tinha seis dedos em cada mão e em cada pé, vinte e quatro ao todo, e que também era da descendência de Rafa."
+  },
+  {
+   "v": 7,
+   "t": "Ele desafiou Israel, e Jônatas, filho de Samá, irmão de Davi, o matou."
+  },
+  {
+   "v": 8,
+   "t": "Esses eram descendentes de Rafa, de Gat, e caíram pela mão de Davi e dos seus servos."
+  }
+ ],
+ "notas": [
+  {
+   "id": "n01",
+   "v": 1,
+   "texto": "Entre esta frase e a seguinte, 2 Samuel 11-12 conta o adultério de Davi com Betsabeia e o assassinato de Urias. O cronista omite esses fatos, como omitirá a revolta de Absalão: o seu Davi é sobretudo o fundador do culto do templo. Mas não os nega; supõe que o leitor conhece os livros de Samuel.",
+   "origem": "projeto antigo"
+  },
+  {
+   "id": "n02",
+   "v": 4,
+   "texto": "Os Refaim eram, segundo a tradição, um povo de gigantes, antigos habitantes da terra (Deuteronômio 2,10-11).",
+   "origem": "projeto antigo"
+  },
+  {
+   "id": "n03",
+   "v": 5,
+   "texto": "Em 2 Samuel 21,19, o texto diz que Elcanã matou Golias; o cronista, ou o texto que ele lia, harmoniza a notícia com a vitória de Davi sobre Golias (1 Samuel 17).",
+   "origem": "projeto antigo"
+  }
+ ],
+ "comentarios": {}
+}
