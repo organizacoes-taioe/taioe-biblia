@@ -1,0 +1,3 @@
+# Pistas (gregos-paralelos)
+
+- 1reis 1: Salomão feito rei; base existente em pesquisa/1reis/<ccc>/base/. Os gregos e os orientais (Teodoreto, Procópio, Cirilo, Efrém, Afraates) de lá valem aqui; NÃO foram copiados.

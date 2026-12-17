@@ -1,0 +1,5 @@
+# Pistas (lat-paralelos)
+
+- 1 Cr 7 ≈ genesis 46: 7,1-13 (filhos de Issacar, Benjamim, Neftali) — não copiar a base de lá; ver genesis/046/base/; já tem 7 arquivo(s) latinos/medievais (agostinho-quaestiones-in-heptateuchum-1, alcuino-interrogationes-in-genesin, hugo-adnotationes-in-pentateuchon, isidoro-quaestiones-in-genesin, lapide-commentaria-in-genesim, rabano-in-genesim…)
+- 1 Cr 7 ≈ numeros 26: 7,14-40 (clãs de Manassés, Efraim, Aser) — não copiar a base de lá; ver numeros/026/base/; já tem 6 arquivo(s) latinos/medievais (dionisio-bar-salibi-comentario-numeros, isidoro-quaestiones-in-numeros, lapide-commentaria-in-numeros, pseudobeda-quaestiones-super-numeros, rabano-enarrationes-numeros, ruperto-in-numeros)
+- 1 Cr 7 ≈ josue 1: 7,27 (Josué, filho de Nun) — não copiar a base de lá; ver josue/001/base/; já tem 6 arquivo(s) latinos/medievais (agostinho-quaestiones-in-heptateuchum-6, isidoro-quaestiones-in-iosue, lapide-commentaria-in-iosue, pseudobeda-quaestiones-in-iosue, rabano-commentaria-in-iosue, ruperto-in-librum-iosue)

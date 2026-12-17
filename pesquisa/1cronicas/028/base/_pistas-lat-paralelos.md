@@ -1,0 +1,5 @@
+# Pistas (lat-paralelos)
+
+- 1 Cr 28 ≈ 2samuel 7: 28,2-7 (Davi quer construir o templo) — não copiar a base de lá; ver 2samuel/007/base/; já tem 13 arquivo(s) latinos/medievais (angelomo-enarrationes-in-libros-regum-l2, caetano-commentarii-in-ii-regum, comestor-historia-libri-ii-regum, dionisio-cartuxo-enarratio-in-ii-regum, glossa-ordinaria-liber-ii-regum, hugo-adnotatiunculae-in-regum-secundum…)
+- 1 Cr 28 ≈ exodo 25: 28,11-19 (o modelo; arca e tenda) — não copiar a base de lá; ver exodo/025/base/; já tem 9 arquivo(s) latinos/medievais (agostinho-quaestiones-in-heptateuchum-2, beda-comentarios-pentateuco-exodo, beda-de-tabernaculo, hugo-adnotationes-in-exodum, isidoro-quaestiones-in-exodum, lapide-commentaria-in-exodum…)
+- 1 Cr 28 ≈ 1reis 8: 28,9-10 (dedicação do templo; fonte para 2 Cr 6) — não copiar a base de lá; ver 1reis/008/base/; já tem 13 arquivo(s) latinos/medievais (angelomo-enarrationes-in-libros-regum-l3, beda-quaestiones-in-libros-regum, caetano-commentarii-in-iii-regum, comestor-historia-libri-iii-regum, dionisio-cartuxo-enarratio-in-iii-regum, glossa-ordinaria-liber-iii-regum…)

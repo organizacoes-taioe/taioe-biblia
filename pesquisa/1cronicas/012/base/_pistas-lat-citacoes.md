@@ -1,0 +1,5 @@
+# Pistas (lat-citacoes)
+
+- Ruperto de Deutz, De Trinitate et operibus eius (PL 167–169), remissão de Migne «(I Par. XII)» → 1 Cr 12 (versículos pela Vulgata): «…caeterarum tribuum essent, monstratur ex libro Paralipomenon ubi ait: De filiis quoque Isachar eruditi viri, qui notant singula tempora, ad praecipiendum quid facere deberent Israel, principes ducenti. Omnes autem reliquae tribus eorum consilium sequebantur» — https://mlat.uzh.ch/browser/cps_2.RupTui.DeTrOp
+- Ruperto de Deutz, De Trinitate et operibus eius (PL 167–169), remissão de Migne «(I Par. XII)» → 1 Cr 12 (versículos pela Vulgata): «…age 1111A]------------------------------ Domini induit Abisai principem inter triginta, et ait: Tui sumus, o David, et tecum, fili Isai, pax, pax tibi, et pax adjutoribus, te enim adjuvat Deus tuus. Suscepit ergo eos David, et constituit eos principes turmae» — https://mlat.uzh.ch/browser/cps_2.RupTui.DeTrOp
+- Ruperto de Deutz, De Trinitate et operibus eius (PL 167–169), remissão de Migne «(I Par. XII.)» → 1 Cr 12 (versículos pela Vulgata): «…uo dictum    est: « Novissimus centum millibus praeerat, et maximus mille?» — https://mlat.uzh.ch/browser/cps_2.RupTui.DeTrOp

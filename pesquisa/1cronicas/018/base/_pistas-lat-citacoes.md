@@ -1,0 +1,5 @@
+# Pistas (lat-citacoes)
+
+- Ruperto de Deutz, De Trinitate et operibus eius (PL 167–169), remissão de Migne «(I Reg. VIII; I Par. XVIII)» → 1 Cr 18 (versículos pela Vulgata): «…r servierit    minori, et juxta historiam notum est, quia percussit David Edom» — https://mlat.uzh.ch/browser/cps_2.RupTui.DeTrOp
+- Ruperto de Deutz, De Trinitate et operibus eius (PL 167–169), remissão de Migne «(I Par. XVIII)» → 1 Cr 18 (versículos pela Vulgata): «…uit, gladio, et fratri tuo servies.   Quod et, secundum historiam, factum est. Posuit namque David in Idumaea custodes, statuitque praesidium, et facta est universa Idumaea serviens David» — https://mlat.uzh.ch/browser/cps_2.RupTui.DeTrOp
+- Ruperto de Deutz, De Trinitate et operibus eius (PL 167–169), remissão de Migne «(II Reg. VIII, X; I Par. XVIII)» → 1 Cr 18 (versículos pela Vulgata): «…ibilitatem, propter susceptam inscriptionem tituli saepe dicti, quae inscriptio facta fuit ipsi David. Sequitur adhuc: « In doctrinam cum succendit Mesopotamiam Syriae, et Syriam Sobal, et convertit Joab, et percussit Edom in valle Salinarum duodecim millia» — https://mlat.uzh.ch/browser/cps_2.RupTui.DeTrOp

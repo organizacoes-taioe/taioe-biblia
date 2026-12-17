@@ -1,0 +1,11 @@
+# Pistas (ori-siriaco)
+
+- Narsai, «On Epiphany - ܥܲܠ ܕܸܢܚܵܐ» (https://syriaccorpus.org/32): trecho com citação de I Crônicas (vv. 40); fora da comunhão com Roma: só pista (não vai ao site)
+- Narsai, «On the Dedication of the Church - ܥܲܠ ܩܘܼܕܵܫܥܹܕܿܬܵܐ» (https://syriaccorpus.org/87): trecho com citação de I Crônicas (vv. 35); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Numbers - ܦܘܼܫܩܐ ܕܣܦܪܐ ܪܒܝܼܥܝܐ ܕܡܬܼܩܪܐ ܕܡܢܝܢܐ ܕܡܦܫܩ ܣܘܥܪܢܐ» (https://syriaccorpus.org/231): trecho com citação de I Crônicas (vv. 36); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on the Psalms - ܦܘܼܫܩܐ ܣܘܥܪܢܝܐ ܕܟܬܒܐ ܕܡܙܡܘܪ̈ܐ» (https://syriaccorpus.org/238): trecho com citação de I Crônicas (vv. 20, 25, 34, 8); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Micah - ܦܘܼܫܩܐ ܕܢܒܝܘܼܬܗ ܕܡܝܼ̣ܐ ܣܘܼܥܪܢܐܝܼܬ ܡܝܼܟܐ» (https://syriaccorpus.org/251): trecho com citação de I Crônicas (vv. 35); fora da comunhão com Roma: só pista (não vai ao site)
+- Gregorius bar Hebraeus, «Ecclesiastical History - ܟܬܒܐ ܕܐܩܠܣܝܣܛܝܩܝ» (https://syriaccorpus.org/373): trecho com citação de I Crônicas (vv. 22); fora da comunhão com Roma: só pista (não vai ao site)
+- Barlaha, «Letter from Barlaha to Simeon on the Translation of the Psalms - ܐܓܪܬܐ ܡܚܦܛܢܝܬܐ » (https://syriaccorpus.org/515): trecho com citação de I Crônicas (vv. 8); fora da comunhão com Roma: só pista (não vai ao site)
+- Barlaha, «Letter from Simeon of Mart Maryam in Response to Barlaha - ܐܓܪܬܐ ܥܢܝܢܐ ܕܝܠܗܿ ܕܐܓ» (https://syriaccorpus.org/516): trecho com citação de I Crônicas (vv. 34, 8); fora da comunhão com Roma: só pista (não vai ao site)
+- Ishoʿyahb III of Adiabene, «Letter 1: Untitled» (https://syriaccorpus.org/578): trecho com citação de I Crônicas (vv. 31); fora da comunhão com Roma: só pista (não vai ao site)

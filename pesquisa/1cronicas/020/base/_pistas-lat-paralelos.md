@@ -1,0 +1,5 @@
+# Pistas (lat-paralelos)
+
+- 1 Cr 20 ≈ 2samuel 11: 20,1 (Rabá) — não copiar a base de lá; ver 2samuel/011/base/; já tem 14 arquivo(s) latinos/medievais (angelomo-enarrationes-in-libros-regum-l2, caetano-commentarii-in-ii-regum, comestor-historia-libri-ii-regum, dionisio-cartuxo-enarratio-in-ii-regum, glossa-ordinaria-liber-ii-regum, hugo-adnotatiunculae-in-regum-secundum…)
+- 1 Cr 20 ≈ 2samuel 12: 20,1-3 (coroa de Moloc; tomada de Rabá) — não copiar a base de lá; ver 2samuel/012/base/; já tem 11 arquivo(s) latinos/medievais (angelomo-enarrationes-in-libros-regum-l2, caetano-commentarii-in-ii-regum, comestor-historia-libri-ii-regum, dionisio-cartuxo-enarratio-in-ii-regum, glossa-ordinaria-liber-ii-regum, isidoro-quaestiones-in-regum-secundum…)
+- 1 Cr 20 ≈ 2samuel 21: 20,4-8 (gigantes de Gat) — não copiar a base de lá; ver 2samuel/021/base/; já tem 11 arquivo(s) latinos/medievais (angelomo-enarrationes-in-libros-regum-l2, caetano-commentarii-in-ii-regum, comestor-historia-libri-ii-regum, dionisio-cartuxo-enarratio-in-ii-regum, glossa-ordinaria-liber-ii-regum, hugo-adnotatiunculae-in-regum-secundum…)

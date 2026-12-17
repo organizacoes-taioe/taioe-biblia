@@ -1,0 +1,5 @@
+# Pistas (lat-paralelos)
+
+- 1 Cr 23 ≈ numeros 3: 23,6-23 (clãs levitas) — não copiar a base de lá; ver numeros/003/base/; já tem 5 arquivo(s) latinos/medievais (agostinho-quaestiones-in-heptateuchum-4, isidoro-quaestiones-in-numeros, lapide-commentaria-in-numeros, rabano-enarrationes-numeros, ruperto-in-numeros)
+- 1 Cr 23 ≈ numeros 4: 23,24-32 (serviço dos levitas) — não copiar a base de lá; ver numeros/004/base/; já tem 6 arquivo(s) latinos/medievais (agostinho-quaestiones-in-heptateuchum-4, isidoro-quaestiones-in-numeros, lapide-commentaria-in-numeros, pseudobeda-quaestiones-super-numeros, rabano-enarrationes-numeros, ruperto-in-numeros)
+- 1 Cr 23 ≈ 1reis 1: 23,1 (Davi nomeia Salomão rei) — não copiar a base de lá; ver 1reis/001/base/; já tem 13 arquivo(s) latinos/medievais (angelomo-enarrationes-in-libros-regum-l3, caetano-commentarii-in-iii-regum, comestor-historia-libri-iii-regum, dionisio-cartuxo-enarratio-in-iii-regum, glossa-ordinaria-liber-iii-regum, isidoro-quaestiones-in-regum-tertium…)
