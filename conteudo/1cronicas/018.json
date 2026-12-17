@@ -4,134 +4,30 @@
  "estado": "em preparo",
  "atualizado": "2026-12-17",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "As vitórias de Davi",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "Os oficiais de Davi",
-   "de": 14
-  }
+  {"id": "1", "titulo": "As vitórias de Davi", "de": 1},
+  {"id": "2", "titulo": "Os oficiais de Davi", "de": 14}
  ],
  "texto": [
-  {
-   "s": "As vitórias de Davi"
-  },
-  {
-   "v": 1,
-   "t": "Depois disso, Davi derrotou os filisteus e os humilhou, e tomou das mãos dos filisteus Gat e as suas cidades."
-  },
-  {
-   "v": 2,
-   "t": "Derrotou também Moab, e os moabitas ficaram sujeitos a Davi, pagando-lhe tributo."
-  },
-  {
-   "v": 3,
-   "t": "Davi derrotou também Adadezer, rei de Soba, na direção de Emat, quando este ia estender o seu domínio até o rio Eufrates.",
-   "np": 1
-  },
-  {
-   "v": 4,
-   "t": "Davi tomou-lhe mil carros, sete mil cavaleiros e vinte mil soldados de infantaria; e cortou os jarretes a todos os cavalos dos carros, deixando só os necessários para cem carros."
-  },
-  {
-   "v": 5,
-   "t": "Os arameus de Damasco vieram em socorro de Adadezer, rei de Soba, e Davi matou vinte e dois mil homens dos arameus."
-  },
-  {
-   "v": 6,
-   "t": "E Davi estabeleceu guarnições na Síria de Damasco, e os arameus ficaram sujeitos a Davi, pagando-lhe tributo. O Senhor dava vitória a Davi por onde quer que ele fosse."
-  },
-  {
-   "v": 7,
-   "t": "Davi tomou as armas de ouro que os servos de Adadezer tinham e levou-as para Jerusalém;"
-  },
-  {
-   "v": 8,
-   "t": "e de Tebá e de Cun, cidades de Adadezer, tomou grande quantidade de bronze, com o qual Salomão fez o mar de bronze, as colunas e os utensílios de bronze."
-  },
-  {
-   "v": 9,
-   "t": "Tou, rei de Emat, soube que Davi tinha derrotado todo o exército de Adadezer, rei de Soba,",
-   "np": 1
-  },
-  {
-   "v": 10,
-   "t": "e enviou seu filho Adoram ao rei Davi, para saudá-lo e felicitá-lo por ter combatido contra Adadezer e o ter derrotado; porque Adadezer estava em guerra com Tou."
-  },
-  {
-   "v": 11,
-   "t": "Também todos os objetos de ouro, de prata e de bronze, o rei Davi os consagrou ao Senhor, junto com a prata e o ouro que tinha tomado de todas as nações: de Edom, de Moab, dos amonitas, dos filisteus e de Amalec."
-  },
-  {
-   "v": 12,
-   "t": "Abisai, filho de Sárvia, derrotou Edom no vale do Sal: dezoito mil homens.",
-   "np": 1
-  },
-  {
-   "v": 13,
-   "t": "Estabeleceu guarnições em Edom, e todos os edomitas ficaram sujeitos a Davi. O Senhor dava vitória a Davi por onde quer que ele fosse."
-  },
-  {
-   "s": "Os oficiais de Davi"
-  },
-  {
-   "v": 14,
-   "t": "Davi reinou sobre todo o Israel, e praticava o direito e a justiça para com todo o seu povo.",
-   "np": 1
-  },
-  {
-   "v": 15,
-   "t": "Joab, filho de Sárvia, comandava o exército; Josafá, filho de Ailud, era o arauto;"
-  },
-  {
-   "v": 16,
-   "t": "Sadoc, filho de Aquitob, e Aquimelec, filho de Abiatar, eram sacerdotes; Susa era o escriba;"
-  },
-  {
-   "v": 17,
-   "t": "Banaías, filho de Joiada, comandava os cereteus e os feleteus; e os filhos de Davi eram os primeiros ao lado do rei."
-  }
+  {"s": "As vitórias de Davi"},
+  {"v": 1, "t": "Depois disso, Davi derrotou os filisteus e os humilhou, e tomou das mãos dos filisteus Gat e as suas cidades."},
+  {"v": 2, "t": "Derrotou também Moab, e os moabitas ficaram sujeitos a Davi, pagando-lhe tributo."},
+  {"v": 3, "t": "Davi derrotou também Adadezer, rei de Soba, na direção de Emat, quando este ia estender o seu domínio até o rio Eufrates.", "np": 1},
+  {"v": 4, "t": "Davi tomou-lhe mil carros, sete mil cavaleiros e vinte mil soldados de infantaria; e cortou os jarretes a todos os cavalos dos carros, deixando só os necessários para cem carros."},
+  {"v": 5, "t": "Os arameus de Damasco vieram em socorro de Adadezer, rei de Soba, e Davi matou vinte e dois mil homens dos arameus."},
+  {"v": 6, "t": "E Davi estabeleceu guarnições na Síria de Damasco, e os arameus ficaram sujeitos a Davi, pagando-lhe tributo. O Senhor dava vitória a Davi por onde quer que ele fosse."},
+  {"v": 7, "t": "Davi tomou os escudos de ouro que os servos de Adadezer tinham e levou-os para Jerusalém;"},
+  {"v": 8, "t": "e de Tebat e de Cun, cidades de Adadezer, tomou grande quantidade de bronze, com o qual Salomão fez o mar de bronze, as colunas e os utensílios de bronze."},
+  {"v": 9, "t": "Tou, rei de Emat, soube que Davi tinha derrotado todo o exército de Adadezer, rei de Soba,", "np": 1},
+  {"v": 10, "t": "e enviou seu filho Adoram ao rei Davi, para saudá-lo e felicitá-lo por ter combatido contra Adadezer e o ter derrotado; porque Adadezer estava em guerra com Tou. E mandou-lhe toda espécie de objetos de ouro, de prata e de bronze."},
+  {"v": 11, "t": "Também esses o rei Davi consagrou ao Senhor, junto com a prata e o ouro que tinha tomado de todas as nações: de Edom, de Moab, dos amonitas, dos filisteus e de Amalec."},
+  {"v": 12, "t": "Abisai, filho de Sárvia, derrotou Edom no vale do Sal: dezoito mil homens.", "np": 1},
+  {"v": 13, "t": "Estabeleceu guarnições em Edom, e todos os edomitas ficaram sujeitos a Davi. O Senhor dava vitória a Davi por onde quer que ele fosse."},
+  {"s": "Os oficiais de Davi"},
+  {"v": 14, "t": "Davi reinou sobre todo o Israel, e praticava o direito e a justiça para com todo o seu povo."},
+  {"v": 15, "t": "Joab, filho de Sárvia, comandava o exército; Josafá, filho de Ailud, era o arauto;"},
+  {"v": 16, "t": "Sadoc, filho de Aquitob, e Abimelec, filho de Abiatar, eram sacerdotes; Susa era o escriba;"},
+  {"v": 17, "t": "Banaías, filho de Joiada, comandava os cereteus e os feleteus; e os filhos de Davi eram os primeiros ao lado do rei."}
  ],
- "notas": [
-  {
-   "id": "n01",
-   "v": 2,
-   "texto": "O cronista omite o tratamento cruel dos prisioneiros moabitas (2 Samuel 8,2).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 4,
-   "texto": "Em 2 Samuel 8,4: mil e setecentos cavaleiros, sem menção dos carros.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 8,
-   "texto": "O cronista liga as vitórias de Davi à construção do templo: os despojos das guerras servirão à casa de Deus.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n04",
-   "v": 12,
-   "texto": "Em 2 Samuel 8,13, a vitória é atribuída a Davi; no título do Salmo 60, a Joab. O chefe e os seus generais partilham a mesma glória.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n05",
-   "v": 16,
-   "texto": "Aquimelec, filho de Abiatar: assim também em 24,6. O sacerdote de Davi era Abiatar, filho de Aquimelec (1 Samuel 22,20; 2 Samuel 8,17); talvez o filho de Abiatar tivesse o nome do avô.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n06",
-   "v": 17,
-   "texto": "Em 2 Samuel 8,18, os filhos de Davi são chamados sacerdotes; para o cronista, só os descendentes de Aarão podiam sê-lo.",
-   "origem": "projeto antigo"
-  }
- ],
+ "notas": [],
  "comentarios": {}
 }
