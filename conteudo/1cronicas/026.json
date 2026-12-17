@@ -1,7 +1,7 @@
 {
  "livro": "1cronicas",
  "cap": 26,
- "estado": "em preparo",
+ "estado": "em revisão",
  "atualizado": "2026-12-17",
  "trechos": [
   {"id": "1", "titulo": "Os porteiros", "de": 1},
@@ -29,7 +29,7 @@
   {"v": 18, "t": "no Parbar, ao ocidente, quatro no caminho e dois no Parbar."},
   {"v": 19, "t": "Estas eram as classes dos porteiros, dos filhos de Coré e dos filhos de Merari."},
   {"s": "Os tesoureiros e os oficiais"},
-  {"v": 20, "t": "Dos levitas, Aías estava encarregado dos tesouros da casa de Deus e dos tesouros das coisas consagradas.", "np": 1},
+  {"v": 20, "t": "Dos levitas, Aías estava encarregado dos tesouros da casa de Deus e dos tesouros das coisas consagradas."},
   {"v": 21, "t": "Dos filhos de Ladã, o gersonita, os chefes das famílias de Ladã, o gersonita, eram os jaielitas."},
   {"v": 22, "t": "Os filhos de Jaiel, Zetam e Joel, seu irmão, estavam encarregados dos tesouros da casa do Senhor."},
   {"v": 23, "t": "Dos amramitas, dos isaaritas, dos hebronitas e dos ozielitas:", "np": 1},
@@ -49,5 +49,31 @@
   {"id": "n03", "v": 14, "texto": "Selemias é o Meselemias do versículo 1.", "origem": "projeto antigo"},
   {"id": "n04", "v": 18, "texto": "Parbar: palavra de sentido incerto; talvez um pátio ou uma colunata a oeste do templo.", "origem": "projeto antigo, revista"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "porteiros",
+     "titulo": "A dignidade dos porteiros, guardas da casa de Deus e dos seus tesouros",
+     "versiculos": [12],
+     "itens": [
+      {"id": "lapide-1par-26-v12-a-dignidade-dos-porteiros", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a 1 Paralipômenos (Commentaria in librum I Paralipomenon)", "passagem": "cap. 26, nota ao v. 12 (Commentaria in Sacram Scripturam, t. II, p. 713 (archive.org, commentariainscr02lapi, folha n720; conferido na imagem))", "texto": "«Grande era, portanto, a dignidade desses porteiros. Primeiro, porque eram eles os chefes das guardas, como se dissesse: assim como os soldados pretorianos comandam a guarda do rei e do palácio real, assim estes porteiros comandavam a guarda e todos os guardas da casa de Deus, isto é, do templo. Segundo, porque eles mesmos comandavam a guarda dos tesouros, tanto do templo como do rei, como se vê nos versículos 20, 26 e 30; e também a conservação das construções do templo, no versículo 27. Terceiro, porque deles eram escolhidos os mestres do povo, os administradores e os juízes, tanto nas causas sagradas como nas profanas, como se vê nos versículos 29, 30 e 32.»", "link": "https://archive.org/details/commentariainscr02lapi", "original": "Hi divisi sunt in janitores, ut semper principes custodiarum, etc., ministrarent in domo Domini. Erat ergo magna Janitorum horum dignitas; primo, quia ipsi erant principes custodiarum, q. d. Sicut praetoriani milites praesunt custodiae regis et domus regiae, sic hi janitores praeerant custodiae et custodibus omnibus domus Dei, scilicet templi. Secundo, quia iidem praeerant custodiae thesauri tam templi quam regis, ut patet vers. 20, 26 et 30. Item sartis tectis templi, vers. 27. Tertio, quia ex iis creabantur populi doctores, praefecti, et judices in causis tam sacris quam profanis, ut patet vers. 29, 30 et 32."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "despojos-consagrados",
+     "titulo": "Os despojos consagrados ao templo: o fruto do trabalho atribuído a Deus",
+     "versiculos": [24, 26, 27, 28],
+     "itens": [
+      {"id": "teodoreto-1par-26-tesouros-despojos-consagrados", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário aos Paralipômenos (Quaestiones in Paralipomena, comentário corrido)", "passagem": "comentário a 1 Cr 26,24-28 (os tesouros e as coisas consagradas) (PG 80, 816 (colunas pelas marcas do PDF; a conferir))", "texto": "«Dos descendentes de Moisés, o grande, fez guardas dos tesouros sagrados. Nesses tesouros ficavam também as primícias dos despojos das guerras e os dons oferecidos a Deus.»", "link": "https://web.archive.org/web/2024id_/https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Quaestiones%20in%20libros%20Regnorum%20et%20Paralipomenon.pdf", "original": "Καὶ Μωσέως δὲ τοῦ μεγάλου τοὺς ἀπογόνους τῶν ἱερῶν θησαυρῶν ἀπέφηνε φύλακας. Ἀπέκειντο δὲ ἐν τούτοις, καὶ τὰ ἐκ τῶν πολέμων ἀκροθίνια, καὶ τὰ δῶρα τὰ προσφερόμενα τῷ Θεῷ. «Ὅσα γὰρ, φησὶν, ἡγίασε Δαβὶδ ὁ βασιλεὺς, καὶ οἱ ἄρχοντες τῶν πατριῶν, χιλίαρχοι, καὶ ἑκατόνταρχοι, καὶ οἱ ἄρχοντες τῆς δυνάμεως, ἃ ἔλαβον ἐκ τῶν πολέμων, καὶ ἐκ τῶν λαφύρων, καὶ ἡγίασεν ἀπ' αὐτῶν τοῦ μὴ καθυστερῆσαι τὴν οἰκοδομὴν τοῦ οἴκου Κυρίου, καὶ ἐπὶ πάντων ἁγίων τοῦ Θεοῦ, ὅσα ἡγίασε Σαμουὴλ ὁ ὁρῶν, καὶ Σαοὺλ ὁ τοῦ Κὶς, καὶ Ἀβεννὴρ ὁ τοῦ Νὴρ, καὶ Ἰωὰβ ὁ τοῦ Σαρουΐα, καὶ πᾶς ὁ ἁγιάζων διὰ χειρὸς Σαλωμὴθ, καὶ τῶν ἀδελφῶν αὐτοῦ.»"},
+      {"id": "rabano-par-1-26-26-28-os-despojos-consagrados", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentários aos Paralipômenos (Commentaria in Paralipomena)", "passagem": "livro I (= 1 Crônicas), cap. 26, sobre os vv. 26-28 (PL 109, 400C–D)", "texto": "«O próprio Selemit e os seus irmãos estavam encarregados dos tesouros das coisas santas que o rei Davi, os chefes das famílias, os tribunos, os centuriões e os chefes do exército consagraram, dos despojos das guerras e dos combates, para a manutenção e o mobiliário do templo do Senhor. Tudo isto consagrou o vidente Samuel, e Saul, filho de Cis, e Abner, filho de Ner, e Joab, filho de Sárvia, etc. Com esta frase mostra-se que as ofertas dos príncipes são tesouros dos santos. Pois o que esses reis ou chefes ofereciam, tirado dos despojos dos inimigos, destinavam ao mobiliário do templo do Senhor, significando em sentido místico que quem, trabalhando bem, adquire algum fruto de virtude e de boas obras deve atribuí-lo à graça de Deus, e não aos seus méritos, e referir tudo ao louvor de Deus, dizendo com o Profeta: «Não a nós, Senhor, não a nós, mas ao teu nome dá a glória.»»", "link": "https://mlat.uzh.ch/browser/cps_2.RabMau.CoInPa", "original": "Ipse Selemith et fratres ejus super thesauros sanctorum, quae sanctificavit David rex, et principes familiarum, et tribuni, et centuriones, et duces exercitus de bellis et manubiis praeliorum, quae consecraverant ad instaurationem et supellectilem templi Domini. Haec autem universa sanctificavit Samuel videns, et Saul filius Cis, et Abnez filius Nez, Joab filius Sarviae, etc. Hac sententia ostendit donaria principum thesauros esse sanctorum. Quae enim praedicti reges sive duces de manubiis hostium ablata offerebant, in supellectilem templi Domini redigebant, hoc mystice significando quod quicunque bene laborans aliquid virtutis bonorum operum acquisierit, Dei hoc gratiae, non suis meritis deputare debet, atque ad laudem ipsius cuncta transferre, dicendo cum Propheta: Non nobis, Domine, non nobis, sed nomini tuo da gloriam."}
+     ]
+    }
+   ]
+  }
+ }
 }

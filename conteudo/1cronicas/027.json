@@ -1,7 +1,7 @@
 {
  "livro": "1cronicas",
  "cap": 27,
- "estado": "em preparo",
+ "estado": "em revisão",
  "atualizado": "2026-12-17",
  "trechos": [
   {"id": "1", "titulo": "As doze divisões do exército", "de": 1},
@@ -27,7 +27,7 @@
   {"v": 14, "t": "O décimo primeiro, para o décimo primeiro mês, era Banaías, de Faraton, dos filhos de Efraim; e na sua divisão havia vinte e quatro mil."},
   {"v": 15, "t": "O décimo segundo, para o décimo segundo mês, era Holdai, de Netofa, da família de Otoniel; e na sua divisão havia vinte e quatro mil."},
   {"s": "Os chefes das tribos"},
-  {"v": 16, "t": "À frente das tribos de Israel estavam: dos rubenitas, Eliezer, filho de Zecri; dos simeonitas, Safatias, filho de Maaca;", "np": 1},
+  {"v": 16, "t": "À frente das tribos de Israel estavam: dos rubenitas, Eliezer, filho de Zecri; dos simeonitas, Safatias, filho de Maaca;"},
   {"v": 17, "t": "de Levi, Hasabias, filho de Camuel; de Aarão, Sadoc;"},
   {"v": 18, "t": "de Judá, Eliú, um dos irmãos de Davi; de Issacar, Amri, filho de Micael;"},
   {"v": 19, "t": "de Zabulon, Jesmaías, filho de Abdias; de Neftali, Jerimot, filho de Azriel;"},
@@ -37,7 +37,7 @@
   {"v": 23, "t": "Davi não fez o recenseamento dos que tinham vinte anos para baixo, porque o Senhor tinha prometido multiplicar Israel como as estrelas do céu.", "np": 1},
   {"v": 24, "t": "Joab, filho de Sárvia, tinha começado a fazer o recenseamento, mas não o terminou, porque por causa disso a ira caiu sobre Israel; e o número não foi registrado nos anais do rei Davi."},
   {"s": "Os administradores dos bens do rei"},
-  {"v": 25, "t": "Azmavet, filho de Adiel, estava encarregado dos tesouros do rei; e Jônatas, filho de Ozias, dos tesouros que havia no campo, nas cidades, nas aldeias e nas torres.", "np": 1},
+  {"v": 25, "t": "Azmavet, filho de Adiel, estava encarregado dos tesouros do rei; e Jônatas, filho de Ozias, dos tesouros que havia no campo, nas cidades, nas aldeias e nas torres."},
   {"v": 26, "t": "Ezri, filho de Quelub, estava à frente dos trabalhadores do campo que cultivavam a terra;"},
   {"v": 27, "t": "Semei, de Ramá, das vinhas; Zabdi, de Sefam, das provisões de vinho nas vinhas;"},
   {"v": 28, "t": "Baal-Hanã, de Gader, dos olivais e dos sicômoros da Sefelá; Joás, dos depósitos de azeite;"},
@@ -45,7 +45,7 @@
   {"v": 30, "t": "Ubil, o ismaelita, dos camelos; Jedeías, de Meronot, das jumentas;"},
   {"v": 31, "t": "Jaziz, o agareno, das ovelhas. Todos estes eram administradores dos bens do rei Davi."},
   {"s": "Os conselheiros do rei"},
-  {"v": 32, "t": "Jônatas, tio de Davi, homem sensato e escriba, era conselheiro; ele e Jaiel, filho de Hacamoni, estavam com os filhos do rei.", "np": 1},
+  {"v": 32, "t": "Jônatas, tio de Davi, homem sensato e escriba, era conselheiro; ele e Jaiel, filho de Hacamoni, estavam com os filhos do rei."},
   {"v": 33, "t": "Aquitofel era conselheiro do rei, e Cusai, o araquita, amigo do rei."},
   {"v": 34, "t": "Depois de Aquitofel, foram conselheiros Joiada, filho de Banaías, e Abiatar. O chefe do exército do rei era Joab."}
  ],
@@ -55,5 +55,30 @@
   {"id": "n03", "v": 32, "texto": "Estavam com os filhos do rei: eram os seus preceptores.", "origem": "projeto antigo"},
   {"id": "n04", "v": 33, "texto": "«Amigo do rei» era um título da corte. Aquitofel passou para o lado de Absalão; Cusai ficou fiel a Davi (2 Samuel 15–17).", "origem": "projeto antigo, revista"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "doze-divisoes",
+     "titulo": "As doze divisões, um mês cada uma: o serviço do rei em turnos",
+     "versiculos": [1],
+     "itens": [
+      {"id": "lapide-1par-27-v1-as-doze-divisoes-um-mes-cada-uma", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a 1 Paralipômenos (Commentaria in librum I Paralipomenon)", "passagem": "cap. 27, nota ao v. 1 (Commentaria in Sacram Scripturam, t. II, p. 714 (archive.org, commentariainscr02lapi, folha n721; conferido na imagem))", "texto": "«Assim como Davi, nos dois capítulos anteriores, distribuiu os sacerdotes e os levitas em vinte e quatro classes, para servirem a Deus no templo cada uma por sua semana, assim aqui distribuiu o resto do povo, isto é, os israelitas aptos para a guerra, em doze classes, e pôs à frente de cada classe um chefe, para que as classes servissem ao rei e ao Estado na guerra uma de cada vez, um mês por ano, de modo que sempre houvesse à disposição, para qualquer expedição militar, vinte e quatro mil homens armados com o seu chefe. […] Isto não pesava aos súditos, porque cada um só tinha de apresentar-se armado um mês por ano, e nos outros meses cuidava em casa dos seus bens. Além disso, assim se poupavam as exações de dinheiro que costumam ser impostas para recrutar e sustentar um exército.»", "link": "https://archive.org/details/commentariainscr02lapi", "original": "Nota. Sicut David duobus capitibus praeced. Sacerdotes aeque ac Levitas in 24 classes distribuit, quae vicissim Deo in templo hebdomadatim deservirent; sic hic reliquum populum, puta Israelitas ad bellum idoneos, in 12 classes distribuit, et cuique classi suum praeficit principem, ut singulae classes vicissim semel in anno per mensem Regi et Reipub. ad bellum deservirent, ut scilicet vicissim 24 millia armatorum cum suo duce sibi essent praesto ad omnem bellicam expeditionem. [...] Hoc autem subditis non erat grave, quia uno tantum mense in anno quisque cum armis in aciem prodire debebat, reliquis vero mensibus domi res suas curabat. Rursum, hac ratione parcebatur exactionibus pecuniarum, quae ingentes pro exercitu conscribendo et alendo indici solent."}
+     ]
+    }
+   ]
+  },
+  "4": {
+   "temas": [
+    {
+     "id": "amigo-do-rei",
+     "titulo": "«Cusai, amigo do rei»: a amizade fiel na hora da desgraça",
+     "versiculos": [33],
+     "itens": [
+      {"id": "aelredo-amizade-espiritual-2-cusai-o-amigo-do-rei", "autor": "Aelredo de Rievaulx", "sobre": "monge cisterciense, abade de Rievaulx, na Inglaterra (1110–1167), autor de *A amizade espiritual*", "obra": "A amizade espiritual (De spirituali amicitia)", "passagem": "livro 2 (PL 195, 676)", "texto": "«Que sabedoria é essa, a de detestar a amizade para evitar a preocupação, não ter cuidados e livrar-se do temor! Como se alguma virtude pudesse ser adquirida ou conservada sem preocupação. […] Agiu, então, insensatamente Cusai, o araquita, ao guardar com tanta fidelidade a amizade que tinha com Davi, a ponto de preferir a preocupação à segurança, e de querer antes participar das dores do amigo do que se desfazer nas alegrias e nas honras de um parricida?»", "link": "https://mlat.uzh.ch/browser/cps_2.AelRie.DeSpAm", "original": "Qualis sapientia amicitiam detestari, ut sollicitudinem caveas, curis careas, exuaris timore! quasi virtus ulla sine sollicitudine vel acquiri possit, vel servari. [...] Stulte Chusai Arachites amicitiam, quae erat ei cum David, tanta fide servavit, ut sollicitudinem securitati praeferret; malletque amici participare doloribus, quam parricidae gaudiis honoribusque dissolvi?"}
+     ]
+    }
+   ]
+  }
+ }
 }
