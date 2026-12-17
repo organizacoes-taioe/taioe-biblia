@@ -1,0 +1,5 @@
+# 2 Cr 1: relatório gregos
+Entrou (1): Teodoreto, *Quaest. in Par.* (PG 80, 820): a tenda de Moisés em Gabaon, a arca na tenda de Davi, os mil holocaustos no altar de Moisés (1,3-6).
+Sem achado: Procópio (nenhuma nota a este capítulo), Crisóstomo, Basílio, Nazianzo, Nissa. Sobre 1,10-11 (sabedoria para governar) nenhum grego achado.
+Pista: Crisóstomo, *In 2 Cor.* (hom. sobre o altar cristão) cita Beseleel e o altar, sem citar 2 Cr 1,5.
+Como se procurou: BASE.md e base/ de cada capítulo; busca sem acentos (script próprio) nos 398 textos de Crisóstomo e em Basílio já em cache (PG 47-64, 29-32), nos corpora gregos de Gênesis/Êxodo/Reis e no Teodoreto sobre os Salmos (PG 80), com as frases de 2,5/6,18 («céus dos céus»), 5,13 («uma só voz»), 5,14 (nuvem), 2,11, 3,1, 3,14 e 1,5. Web: busca por comentário patrístico a 2 Cr 5,13 sem resultado (só pregação moderna). Não feito: Cirilo (De adoratione, Glaphyra sobre o Moriá), Orígenes, Eusébio HE X 4, Damasceno (De imaginibus), Máximo, Germano, hinografia dos Encênios (PDFs grandes; não baixados).
