@@ -1,0 +1,36 @@
+{
+ "livro": "1cronicas",
+ "cap": 13,
+ "estado": "em preparo",
+ "atualizado": "2026-12-17",
+ "trechos": [
+  {"id": "1", "titulo": "Davi traz a arca de Cariat-Iarim", "de": 1},
+  {"id": "2", "titulo": "A morte de Oza", "de": 9}
+ ],
+ "texto": [
+  {"s": "Davi traz a arca de Cariat-Iarim"},
+  {"v": 1, "t": "Davi consultou os chefes de mil e os chefes de cem, e todos os chefes,"},
+  {"v": 2, "t": "e disse a toda a assembleia de Israel: Se vos parece bem, e se esta palavra vem do Senhor nosso Deus, mandemos mensageiros aos nossos irmãos que ficaram em todas as regiões de Israel, e também aos sacerdotes e aos levitas que habitam nas suas cidades e nas suas pastagens, para que se reúnam conosco;"},
+  {"v": 3, "t": "e tragamos para junto de nós a arca do nosso Deus, porque no tempo de Saul não a buscamos."},
+  {"v": 4, "t": "Toda a assembleia respondeu que assim se fizesse, porque a proposta agradou a todo o povo."},
+  {"v": 5, "t": "Davi reuniu, pois, todo o Israel, desde o Sior do Egito até a entrada de Emat, para trazer de Cariat-Iarim a arca de Deus.", "np": 1},
+  {"v": 6, "t": "Davi subiu com todo o Israel a Baala, isto é, a Cariat-Iarim, que pertence a Judá, para trazer de lá a arca de Deus, o Senhor, que está sentado sobre os querubins, onde é invocado o seu nome."},
+  {"v": 7, "t": "Puseram a arca de Deus num carro novo e a tiraram da casa de Abinadab; Oza e Aio conduziam o carro."},
+  {"v": 8, "t": "Davi e todo o Israel dançavam diante de Deus com todas as forças, com cânticos, cítaras, harpas, tamborins, címbalos e trombetas."},
+  {"s": "A morte de Oza"},
+  {"v": 9, "t": "Quando chegaram à eira de Quidon, Oza estendeu a mão para segurar a arca, porque os bois a tinham feito balançar.", "np": 1},
+  {"v": 10, "t": "A ira do Senhor inflamou-se contra Oza, e ele o feriu por ter estendido a mão sobre a arca; e ele morreu ali, diante de Deus."},
+  {"v": 11, "t": "Davi ficou aborrecido porque o Senhor tinha aberto uma brecha em Oza; e aquele lugar se chama até hoje Farés-Oza, isto é, Brecha de Oza."},
+  {"v": 12, "t": "Naquele dia Davi teve medo de Deus e disse: Como poderei levar para junto de mim a arca de Deus?"},
+  {"v": 13, "t": "Por isso Davi não levou a arca para junto de si, na Cidade de Davi, mas a fez levar para a casa de Obed-Edom, de Gat."},
+  {"v": 14, "t": "A arca de Deus ficou três meses com a família de Obed-Edom, na sua casa; e o Senhor abençoou a casa de Obed-Edom e tudo o que ele possuía."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "O primeiro cuidado de Davi, feito rei, é a arca de Deus. O cronista antecipa este episódio, que em 2 Samuel 6 vem depois das vitórias sobre os filisteus.", "origem": "projeto antigo"},
+  {"id": "n02", "v": 3, "texto": "Buscar a arca é buscar a Deus: o que Saul não fez (10,14), Davi o faz desde o começo do seu reinado.", "origem": "projeto antigo"},
+  {"id": "n03", "v": 5, "texto": "O Sior do Egito, ao sul, e a entrada de Emat, ao norte, são os limites ideais da terra de Israel. Todo o povo participa.", "origem": "projeto antigo"},
+  {"id": "n04", "v": 9, "texto": "Quidon: em 2 Samuel 6,6, Nacon.", "origem": "projeto antigo"},
+  {"id": "n05", "v": 10, "texto": "A arca devia ser levada nos ombros pelos levitas, e ninguém podia tocá-la (Números 4,15). O próprio Davi reconhecerá o erro (15,13).", "origem": "projeto antigo"}
+ ],
+ "comentarios": {}
+}
