@@ -1,0 +1,4 @@
+# Pistas (gregos-paralelos)
+
+- o mar de bronze, as bacias e os utensílios (1 Rs 7,23-51). Base já existente em pesquisa/1reis/<ccc>/base/: 1 Rs 7: 2 gregos (procopio-commentarii-in-regna, teodoreto-quaestiones-in-regnorum), 0 orientais (—). Os gregos e os orientais de lá valem aqui; NÃO foram copiados.
+- candelabro, mesa e altar do tabernáculo. Base já existente em pesquisa/exodo/<ccc>/base/: Ex 25: 4 gregos (cirilo-de-adoratione-exodo, nissa-vida-de-moises, procopio-commentarii-in-exodum, teodoreto-quaestiones-in-exodum), 1 orientais (anonymous-memra-19-exodo); Ex 27: 4 gregos (cirilo-de-adoratione-exodo, nissa-vida-de-moises, procopio-commentarii-in-exodum, teodoreto-quaestiones-in-exodum), 0 orientais (—); Ex 30: 2 gregos (cirilo-de-adoratione-exodo, procopio-commentarii-in-exodum), 0 orientais (—); Ex 37: 0 gregos (—), 0 orientais (—); Ex 38: 1 gregos (cirilo-de-adoratione-exodo), 0 orientais (—). Os gregos e os orientais de lá valem aqui; NÃO foram copiados.

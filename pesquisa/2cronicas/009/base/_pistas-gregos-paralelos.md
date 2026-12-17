@@ -1,0 +1,3 @@
+# Pistas (gregos-paralelos)
+
+- a rainha de Sabá e a glória de Salomão (1 Rs 10); morte de Salomão (11,41-43). Base já existente em pesquisa/1reis/<ccc>/base/: 1 Rs 10: 5 gregos (cirilo-fragmenta-in-regna, padres-nazianzo-passagens, procopio-commentarii-in-regna, pseudo-atanasio-synopsis-reis-iii, teodoreto-quaestiones-in-regnorum), 2 orientais (anonymous-memra-3-1reis, aphrahat-demonstration-6-1reis); 1 Rs 11: 3 gregos (cirilo-fragmenta-in-regna, procopio-commentarii-in-regna, teodoreto-quaestiones-in-regnorum), 3 orientais (anonymous-memra-23-1reis, aphrahat-demonstration-18-1reis, aphrahat-demonstration-6-1reis). Os gregos e os orientais de lá valem aqui; NÃO foram copiados.

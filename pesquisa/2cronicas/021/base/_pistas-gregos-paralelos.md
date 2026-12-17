@@ -1,0 +1,4 @@
+# Pistas (gregos-paralelos)
+
+- Joram de Judá e a revolta de Edom (2 Rs 8,16-24). Base já existente em pesquisa/2reis/<ccc>/base/: 2 Rs 8: 3 gregos (procopio-commentarii-in-regna, pseudo-atanasio-synopsis-reis-iv, teodoreto-quaestiones-in-regnorum), 3 orientais (aphrahat-demonstration-14-2reis, aphrahat-demonstration-19-2reis, aphrahat-demonstration-23-2reis). Os gregos e os orientais de lá valem aqui; NÃO foram copiados.
+- Elias (2 Rs 1). Base já existente em pesquisa/2reis/<ccc>/base/: 2 Rs 1: 4 gregos (crisostomo-elias-e-ascensao, procopio-commentarii-in-regna, pseudo-atanasio-synopsis-reis-iv, teodoreto-quaestiones-in-regnorum), 4 orientais (anonymous-memra-8-2reis, aphrahat-demonstration-15-2reis, aphrahat-demonstration-4-2reis, aphrahat-demonstration-6-2reis). Os gregos e os orientais de lá valem aqui; NÃO foram copiados.

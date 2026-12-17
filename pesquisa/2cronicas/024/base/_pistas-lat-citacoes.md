@@ -1,0 +1,4 @@
+# Pistas (lat-citacoes)
+
+- Ruperto de Deutz, De Trinitate et operibus eius (PL 167–169), remissão de Migne «(II Par. XXIV)» → 2 Cr 24 (versículos pela Vulgata): «…]. » Athalia vero interfecta est gladio . At ille videlicet Joas mala reddidit pro bonis. Nam quandiu quidem vixit Joiada fecit quod bonum erat coram Domino, postquam autem obiit, dereliquit Dominum Deum patrum suorum, servivitque lucis et sculptilibus» — https://mlat.uzh.ch/browser/cps_2.RupTui.DeTrOp
+- Pedro Comestor, Historia scholastica (PL 198), remissão de Migne «(II Paral. XXIV)» → 2 Cr 24 (versículos pela Vulgata): «…lud ad dexteram ingredientium domum non longe ab altari. « Cumque appareret plurima pecunia in gazophylacio, scriba regis et pontifex effundebant eam, et dabant his qui praeerant caementariis domus Domini. Et non fiebat cum eis ratio, sed in fide tractabant» — https://mlat.uzh.ch/browser/cps_2.PetCom.HisSch

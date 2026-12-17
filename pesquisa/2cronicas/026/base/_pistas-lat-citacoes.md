@@ -1,0 +1,4 @@
+# Pistas (lat-citacoes)
+
+- Ruperto de Deutz, De Trinitate et operibus eius (PL 167–169), remissão de Migne «(II Paral. XXVI)» → 2 Cr 26 (versículos pela Vulgata): «…uperbiam ejus loco competenti percussit, orta est enim lepra in fronte ejus in domo Domini coram sacerdotibus, unde et leprosus usque ad diem mortis suae habitavit secundum legem leprosi in domo separata, plenus lepra, ob quam ejectus fuerat de domo Domini» — https://mlat.uzh.ch/browser/cps_2.RupTui.DeTrOp
+- Ruperto de Deutz, De Trinitate et operibus eius (PL 167–169), remissão de Migne «(II Par. XXVI)» → 2 Cr 26 (versículos pela Vulgata): «…atem haberent, et caelaturam possent recipere. Pulchreque juxta intelligentiam spiritualem firmiora et caelata sunt ostia, ut et firmitatem habeant et pulchritudinem, ne quis ad sancta sanctorum similis Oziae posset irrumpere, et sibi sacerdotium vindicare» — https://mlat.uzh.ch/browser/cps_2.RupTui.DeTrOp

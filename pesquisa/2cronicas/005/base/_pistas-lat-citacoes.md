@@ -1,0 +1,4 @@
+# Pistas (lat-citacoes)
+
+- Ruperto de Deutz, De Trinitate et operibus eius (PL 167–169), remissão de Migne «(III Reg. VIII; II Paral. V)» → 2 Cr 5 (versículos pela Vulgata): «…------------ eam Samuel et Saul in Galgala. Inde translata est a Saul in Nobe, de Nobe in Gabaa. De Gabaa translata est a David in domum Obeth Edom, de domo Obeth Edom transtulit eam David in Sion , et de Sion transtulit eam Salomon in Sancta sanctorum» — https://mlat.uzh.ch/browser/cps_2.RupTui.DeTrOp
+- Beda, Quaestiones in libros Regum (PL 93), remissão de Migne «(II Paral. V)» → 2 Cr 5 (versículos pela Vulgata): «…non apparebant ultra extrinsecus; hoc manifestius in Paralipomenon volumine scribitur. Vectium, inquit, quibus portabant arcam, quod paululum longiores erant, capita parebant ante oraculum. Si vero quis paululum fuisset extrinsecus, eos videre non poterat» — https://mlat.uzh.ch/browser/cps_2.Beda.QuInLiR

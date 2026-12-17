@@ -1,0 +1,4 @@
+# Pistas (gregos-paralelos)
+
+- a arca levada ao templo e a nuvem (1 Rs 8,1-11). Base já existente em pesquisa/1reis/<ccc>/base/: 1 Rs 8: 4 gregos (cirilo-fragmenta-in-regna, padres-basilio-passagens, procopio-commentarii-in-regna, teodoreto-quaestiones-in-regnorum), 9 orientais (anonymous-memra-9-1reis, aphrahat-demonstration-11-1reis, aphrahat-demonstration-14-1reis, aphrahat-demonstration-19-1reis, aphrahat-demonstration-23-1reis, aphrahat-demonstration-5-1reis, aphrahat-demonstration-7-1reis, ephrem-against-marcion-1reis, titus-against-the-manichaeans-1reis). Os gregos e os orientais de lá valem aqui; NÃO foram copiados.
+- Sl 132(131) e Sl 136(135), citados nos caps. 5–7, e o refrão «porque é eterno o seu amor» (5,13; 7,3.6): ver os gregos dos Salmos 135–136 (base de Salmos, quando houver).

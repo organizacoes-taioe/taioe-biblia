@@ -1,0 +1,4 @@
+# Pistas (gregos-paralelos)
+
+- Josafá e as naus de Társis (1 Rs 22,41-51). Base já existente em pesquisa/1reis/<ccc>/base/: 1 Rs 22: 3 gregos (padres-atanasio-passagens, procopio-commentarii-in-regna, teodoreto-quaestiones-in-regnorum), 6 orientais (aphrahat-demonstration-12-1reis, aphrahat-demonstration-21-1reis, aphrahat-demonstration-23-1reis, aphrahat-demonstration-5-1reis, aphrahat-demonstration-8-1reis, joseph-on-prayer-1reis). Os gregos e os orientais de lá valem aqui; NÃO foram copiados.
+- a campanha contra Moab (2 Rs 3). Base já existente em pesquisa/2reis/<ccc>/base/: 2 Rs 3: 3 gregos (procopio-commentarii-in-regna, pseudo-atanasio-synopsis-reis-iv, teodoreto-quaestiones-in-regnorum), 3 orientais (aphrahat-demonstration-11-2reis, aphrahat-demonstration-6-2reis, ephrem-nisibis-39-2reis). Os gregos e os orientais de lá valem aqui; NÃO foram copiados.

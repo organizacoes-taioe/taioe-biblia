@@ -1,0 +1,4 @@
+# Pistas (lat-citacoes)
+
+- Ruperto de Deutz, De Trinitate et operibus eius (PL 167–169), remissão de Migne «(II Par. XX)» → 2 Cr 20 (versículos pela Vulgata): «…Ipse enim spiritus testimonium reddit spiritui nostro quod sumus filii Dei . Ab hoc, inquam, sacramento dare illud testimonium coepit, nam, antequam conderetur, eramus inimici. Et si aliqui fuerant amici, vel uti Abraham, qui amicus Dei appellatus est» — https://mlat.uzh.ch/browser/cps_2.RupTui.DeTrOp
+- Pedro Comestor, Historia scholastica (PL 198), remissão de Migne «(II Paral. XX)» → 2 Cr 20 (versículos pela Vulgata): «…osaphat   in templo, ut legitur in Paralipomenon, confortavit eum Jaziel filius Zachariae, propheta dicens: « O Juda et Jerusalem, nolite timere, cras egrediemini, et Dominus erit vobiscum» — https://mlat.uzh.ch/browser/cps_2.PetCom.HisSch
