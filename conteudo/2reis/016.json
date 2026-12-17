@@ -14,7 +14,7 @@
   {"v": 3, "t": "mas andou no caminho dos reis de Israel; chegou a fazer passar pelo fogo o seu filho, segundo as abominações das nações que o Senhor tinha expulsado diante dos filhos de Israel."},
   {"v": 4, "t": "Oferecia sacrifícios e queimava incenso nos lugares altos, sobre as colinas e debaixo de toda árvore frondosa."},
   {"v": 5, "t": "Então Rasin, rei da Síria, e Faceia, filho de Romelias, rei de Israel, subiram contra Jerusalém para atacá-la; sitiaram Acaz, mas não conseguiram vencê-lo.", "np": 1},
-  {"v": 6, "t": "Naquele tempo, Rasin, rei da Síria, devolveu Elat a Edom e expulsou os judeus de Elat; e os edomitas vieram a Elat e ali habitam até hoje."},
+  {"v": 6, "t": "Naquele tempo, Rasin, rei da Síria, devolveu Elat à Síria e expulsou os judeus de Elat; e os edomitas vieram a Elat e ali habitam até hoje."},
   {"v": 7, "t": "Acaz enviou mensageiros a Teglat-Falasar, rei da Assíria, para lhe dizer: Sou teu servo e teu filho. Sobe e livra-me da mão do rei da Síria e da mão do rei de Israel, que se levantaram contra mim."},
   {"v": 8, "t": "E Acaz tomou a prata e o ouro que se encontravam na casa do Senhor e nos tesouros do palácio real, e os enviou como presente ao rei da Assíria."},
   {"v": 9, "t": "O rei da Assíria atendeu-o: subiu contra Damasco, tomou-a, deportou os seus habitantes para Cir e matou Rasin."},
@@ -24,20 +24,17 @@
   {"v": 12, "t": "Quando o rei voltou de Damasco, viu o altar, aproximou-se dele e subiu"},
   {"v": 13, "t": "e queimou nele o seu holocausto e a sua oblação, derramou a sua libação e aspergiu sobre o altar o sangue dos seus sacrifícios de comunhão."},
   {"v": 14, "t": "Quanto ao altar de bronze que estava diante do Senhor, ele o tirou da frente do templo, do lugar entre o novo altar e a casa do Senhor, e o pôs ao lado do novo altar, ao norte."},
-  {"v": 15, "t": "E o rei Acaz deu esta ordem ao sacerdote Urias: Sobre o altar grande oferecerás o holocausto da manhã e a oblação da tarde, o holocausto do rei e a sua oblação, o holocausto de todo o povo da terra, as suas oblações e as suas libações; e sobre ele derramarás todo o sangue dos holocaustos e todo o sangue dos sacrifícios. Quanto ao altar de bronze, eu verei o que fazer com ele."},
+  {"v": 15, "t": "E o rei Acaz deu esta ordem ao sacerdote Urias: Sobre o altar grande oferecerás o holocausto da manhã e a oblação da tarde, o holocausto do rei e a sua oblação, o holocausto de todo o povo da terra, as suas oblações e as suas libações; e sobre ele derramarás todo o sangue dos holocaustos e todo o sangue dos sacrifícios. Quanto ao altar de bronze, ele ficará para mim, para as consultas."},
   {"v": 16, "t": "O sacerdote Urias fez tudo o que o rei Acaz lhe tinha ordenado."},
   {"v": 17, "t": "O rei Acaz cortou os painéis das bases e tirou delas as bacias; tirou também o mar de cima dos bois de bronze que o sustentavam, e o pôs sobre um pavimento de pedra."},
-  {"v": 18, "t": "Por causa do rei da Assíria, modificou também no templo do Senhor o pórtico coberto do sábado, que tinha sido construído no templo, e a entrada exterior do rei."},
+  {"v": 18, "t": "Por causa do rei da Assíria, retirou também da casa do Senhor o pórtico coberto do sábado, que tinham construído no templo, e a entrada exterior do rei."},
   {"v": 19, "t": "O resto dos feitos de Acaz, o que ele fez, não está escrito no livro dos Anais dos Reis de Judá?"},
   {"v": 20, "t": "Acaz adormeceu com seus pais e foi sepultado com eles na Cidade de Davi; e seu filho Ezequias reinou em seu lugar."}
  ],
  "notas": [
-  {"id": "n01", "v": 3, "texto": "Fazer passar pelo fogo: o sacrifício de crianças, praticado nos cultos cananeus e fenícios, e severamente proibido pela Lei (Levítico 18,21; Deuteronômio 18,10).", "origem": "projeto antigo"},
+  {"id": "n01", "v": 3, "texto": "Fazer passar pelo fogo: sacrificar o filho, queimando-o, como se fazia nos cultos cananeus; a Lei o proibia.", "origem": "projeto antigo, revista"},
   {"id": "n02", "v": 5, "texto": "É nesta situação que Isaías vai ao encontro de Acaz e lhe pede que confie no Senhor, anunciando o sinal do Emanuel (Isaías 7,1-16).", "origem": "projeto antigo"},
-  {"id": "n03", "v": 7, "texto": "Em vez de confiar no Senhor, como Isaías lhe pedia, Acaz se faz vassalo da Assíria: Judá perde a sua independência.", "origem": "projeto antigo"},
-  {"id": "n04", "v": 9, "texto": "Em 732 antes de Cristo, Damasco cai; o reino arameu desaparece.", "origem": "projeto antigo"},
-  {"id": "n05", "v": 15, "texto": "O altar de Salomão é posto de lado para dar lugar a uma cópia do altar de Damasco: a submissão política traz consigo a imitação religiosa.", "origem": "projeto antigo"},
-  {"id": "n06", "v": 17, "texto": "O bronze foi talvez usado para pagar o tributo à Assíria.", "origem": "projeto antigo"}
+  {"id": "n03", "v": 17, "texto": "O «mar» era a grande bacia de bronze do templo, apoiada sobre doze bois (1 Reis 7,23-26).", "origem": "nova: o leitor pode não lembrar o que é o «mar»"}
  ],
  "comentarios": {}
 }

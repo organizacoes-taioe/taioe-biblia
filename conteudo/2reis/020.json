@@ -4,173 +4,45 @@
  "estado": "em preparo",
  "atualizado": "2026-12-17",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "A doença de Ezequias",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "Os enviados da Babilônia",
-   "de": 12
-  }
+  {"id": "1", "titulo": "A doença de Ezequias", "de": 1},
+  {"id": "2", "titulo": "Os enviados da Babilônia", "de": 12}
  ],
  "texto": [
-  {
-   "s": "A doença de Ezequias"
-  },
-  {
-   "v": 1,
-   "t": "Naqueles dias, Ezequias caiu gravemente doente, à beira da morte. O profeta Isaías, filho de Amós, veio ter com ele e disse-lhe: Assim diz o Senhor: Põe em ordem a tua casa, porque vais morrer; não viverás."
-  },
-  {
-   "v": 2,
-   "t": "Ezequias voltou o rosto para a parede e orou ao Senhor, dizendo:"
-  },
-  {
-   "v": 3,
-   "t": "Ah, Senhor, lembra-te de que andei diante de ti com fidelidade e de coração íntegro, e fiz o que é bom aos teus olhos! E Ezequias chorou muito."
-  },
-  {
-   "v": 4,
-   "t": "Isaías ainda não tinha saído do átrio do meio, quando a palavra do Senhor lhe foi dirigida nestes termos:"
-  },
-  {
-   "v": 5,
-   "t": "Volta e dize a Ezequias, chefe do meu povo: Assim diz o Senhor, Deus de Davi, teu pai: Ouvi a tua oração, vi as tuas lágrimas: eis que te curarei; daqui a três dias subirás à casa do Senhor."
-  },
-  {
-   "v": 6,
-   "t": "Acrescentarei quinze anos à tua vida; e te livrarei, a ti e a esta cidade, da mão do rei da Assíria, e protegerei esta cidade por amor de mim e de Davi, meu servo."
-  },
-  {
-   "v": 7,
-   "t": "Isaías disse: Trazei uma pasta de figos. Trouxeram-na, puseram-na sobre a úlcera, e ele sarou."
-  },
-  {
-   "v": 8,
-   "t": "Ezequias tinha perguntado a Isaías: Qual será o sinal de que o Senhor me curará e de que daqui a três dias subirei à casa do Senhor?",
-   "np": 1
-  },
-  {
-   "v": 9,
-   "t": "Isaías respondeu: Este será para ti o sinal, da parte do Senhor, de que o Senhor cumprirá a palavra que disse: Queres que a sombra avance dez degraus, ou que recue dez degraus?"
-  },
-  {
-   "v": 10,
-   "t": "Ezequias respondeu: É fácil a sombra descer dez degraus; não é isso que quero, mas que a sombra recue dez degraus."
-  },
-  {
-   "v": 11,
-   "t": "O profeta Isaías invocou o Senhor, e o Senhor fez a sombra recuar dez degraus nos degraus de Acaz, que ela já tinha descido."
-  },
-  {
-   "s": "Os enviados da Babilônia"
-  },
-  {
-   "v": 12,
-   "t": "Naquele tempo, Merodac-Baladã, filho de Baladã, rei da Babilônia, enviou cartas e um presente a Ezequias, porque soubera que Ezequias estivera doente.",
-   "np": 1
-  },
-  {
-   "v": 13,
-   "t": "Ezequias alegrou-se com a chegada deles e mostrou-lhes toda a sua casa do tesouro: a prata, o ouro, os perfumes e o azeite fino, o seu arsenal e tudo o que havia nos seus tesouros. Não houve nada em sua casa e em todo o seu domínio que Ezequias não lhes mostrasse."
-  },
-  {
-   "v": 14,
-   "t": "Então o profeta Isaías veio ter com o rei Ezequias e lhe perguntou: Que disseram esses homens, e de onde vieram a ti? Ezequias respondeu: Vieram de uma terra distante, da Babilônia."
-  },
-  {
-   "v": 15,
-   "t": "Isaías perguntou: Que viram em tua casa? Ezequias respondeu: Viram tudo o que há em minha casa; não há nada nos meus tesouros que eu não lhes tenha mostrado."
-  },
-  {
-   "v": 16,
-   "t": "Então Isaías disse a Ezequias: Ouve a palavra do Senhor:"
-  },
-  {
-   "v": 17,
-   "t": "Eis que virão dias em que tudo o que há em tua casa, e o que os teus pais acumularam até hoje, será levado para a Babilônia; não ficará nada, diz o Senhor."
-  },
-  {
-   "v": 18,
-   "t": "E dos filhos que sairão de ti, que tu gerarás, tomarão alguns para serem eunucos no palácio do rei da Babilônia."
-  },
-  {
-   "v": 19,
-   "t": "Ezequias disse a Isaías: É boa a palavra do Senhor que disseste. E pensava: Não haverá paz e segurança durante a minha vida?"
-  },
-  {
-   "v": 20,
-   "t": "O resto dos feitos de Ezequias, toda a sua valentia, e como fez o tanque e o aqueduto e trouxe a água para dentro da cidade, não está escrito no livro dos Anais dos Reis de Judá?",
-   "np": 1
-  },
-  {
-   "v": 21,
-   "t": "Ezequias adormeceu com seus pais, e seu filho Manassés reinou em seu lugar."
-  }
+  {"s": "A doença de Ezequias"},
+  {"v": 1, "t": "Naqueles dias, Ezequias caiu gravemente doente, à beira da morte. O profeta Isaías, filho de Amós, veio ter com ele e disse-lhe: Assim diz o Senhor: Põe em ordem a tua casa, porque vais morrer; não viverás."},
+  {"v": 2, "t": "Ezequias voltou o rosto para a parede e orou ao Senhor, dizendo:"},
+  {"v": 3, "t": "Ah, Senhor, lembra-te de que andei diante de ti com fidelidade e de coração íntegro, e fiz o que é bom aos teus olhos! E Ezequias chorou muito."},
+  {"v": 4, "t": "Isaías ainda não tinha saído do átrio do meio, quando a palavra do Senhor lhe foi dirigida nestes termos:"},
+  {"v": 5, "t": "Volta e dize a Ezequias, chefe do meu povo: Assim diz o Senhor, Deus de Davi, teu pai: Ouvi a tua oração, vi as tuas lágrimas: eis que te curarei; daqui a três dias subirás à casa do Senhor."},
+  {"v": 6, "t": "Acrescentarei quinze anos à tua vida; e te livrarei, a ti e a esta cidade, da mão do rei da Assíria, e protegerei esta cidade por amor de mim e de Davi, meu servo."},
+  {"v": 7, "t": "Isaías disse: Trazei uma pasta de figos. Trouxeram-na, puseram-na sobre a úlcera, e ele sarou."},
+  {"v": 8, "t": "Ezequias tinha perguntado a Isaías: Qual será o sinal de que o Senhor me curará e de que daqui a três dias subirei à casa do Senhor?", "np": 1},
+  {"v": 9, "t": "Isaías respondeu: Este será para ti o sinal, da parte do Senhor, de que o Senhor cumprirá a palavra que disse: Queres que a sombra avance dez degraus, ou que recue dez degraus?"},
+  {"v": 10, "t": "Ezequias respondeu: É fácil a sombra descer dez degraus; não é isso que quero, mas que a sombra recue dez degraus."},
+  {"v": 11, "t": "O profeta Isaías invocou o Senhor, e o Senhor fez a sombra recuar dez degraus nos degraus de Acaz, que ela já tinha descido."},
+  {"s": "Os enviados da Babilônia"},
+  {"v": 12, "t": "Naquele tempo, Merodac-Baladã, filho de Baladã, rei da Babilônia, enviou cartas e um presente a Ezequias, porque soubera que Ezequias estivera doente.", "np": 1},
+  {"v": 13, "t": "Ezequias deu-lhes ouvidos e mostrou-lhes toda a sua casa do tesouro: a prata, o ouro, os perfumes e o azeite fino, o seu arsenal e tudo o que havia nos seus tesouros. Não houve nada em sua casa e em todo o seu domínio que Ezequias não lhes mostrasse."},
+  {"v": 14, "t": "Então o profeta Isaías veio ter com o rei Ezequias e lhe perguntou: Que disseram esses homens, e de onde vieram a ti? Ezequias respondeu: Vieram de uma terra distante, da Babilônia."},
+  {"v": 15, "t": "Isaías perguntou: Que viram em tua casa? Ezequias respondeu: Viram tudo o que há em minha casa; não há nada nos meus tesouros que eu não lhes tenha mostrado."},
+  {"v": 16, "t": "Então Isaías disse a Ezequias: Ouve a palavra do Senhor:"},
+  {"v": 17, "t": "Eis que virão dias em que tudo o que há em tua casa, e o que os teus pais acumularam até hoje, será levado para a Babilônia; não ficará nada, diz o Senhor."},
+  {"v": 18, "t": "E dos filhos que sairão de ti, que tu gerarás, tomarão alguns para serem eunucos no palácio do rei da Babilônia."},
+  {"v": 19, "t": "Ezequias disse a Isaías: É boa a palavra do Senhor que disseste. E disse: Não é bom, se houver paz e segurança nos meus dias?"},
+  {"v": 20, "t": "O resto dos feitos de Ezequias, toda a sua valentia, e como fez o tanque e o aqueduto e trouxe a água para dentro da cidade, não está escrito no livro dos Anais dos Reis de Judá?", "np": 1},
+  {"v": 21, "t": "Ezequias adormeceu com seus pais, e seu filho Manassés reinou em seu lugar."}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "A doença é talvez anterior à invasão de Senaquerib (versículo 6).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 3,
-   "texto": "O cântico de Ezequias, conservado em Isaías 38,10-20, desenvolve esta oração.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 5,
-   "texto": "A oração muda a sentença: Deus se deixa comover pelas lágrimas do homem.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n04",
-   "v": 7,
-   "texto": "O remédio de figos era conhecido na medicina antiga: o milagre não dispensa os meios humanos.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n05",
-   "v": 11,
-   "texto": "Os degraus de Acaz eram talvez uma escadaria que servia de relógio de sol: a sombra marcava as horas.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n06",
-   "v": 12,
-   "texto": "Merodac-Baladã, rei da Babilônia revoltado contra a Assíria, procurava aliados no Ocidente: a visita tinha fins políticos.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n07",
-   "v": 17,
-   "texto": "Pela primeira vez, a Babilônia, e não a Assíria, aparece como a ameaça futura: o exílio é anunciado mais de um século antes.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n08",
-   "v": 18,
-   "texto": "Daniel e os seus companheiros serão educados na corte da Babilônia sob as ordens do chefe dos eunucos (Daniel 1,3-7).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n09",
-   "v": 19,
-   "texto": "A resposta de Ezequias pode ser aceitação humilde da vontade de Deus, ou alívio egoísta de quem não verá a desgraça.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n10",
-   "v": 20,
-   "texto": "O túnel de Ezequias, cavado na rocha para levar a água da fonte de Gion ao tanque de Siloé, dentro da cidade, ainda existe; nele se encontrou em 1880 uma inscrição hebraica que conta o encontro das duas equipes de escavadores.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 1, "texto": "A doença é talvez anterior à invasão de Senaquerib (versículo 6).", "origem": "projeto antigo"},
+  {"id": "n02", "v": 3, "texto": "O cântico de Ezequias, conservado em Isaías 38,10-20, desenvolve esta oração.", "origem": "projeto antigo"},
+  {"id": "n03", "v": 5, "texto": "A oração muda a sentença: Deus se deixa comover pelas lágrimas do homem.", "origem": "projeto antigo"},
+  {"id": "n04", "v": 7, "texto": "O remédio de figos era conhecido na medicina antiga: o milagre não dispensa os meios humanos.", "origem": "projeto antigo"},
+  {"id": "n05", "v": 11, "texto": "Os degraus de Acaz eram talvez uma escadaria que servia de relógio de sol: a sombra marcava as horas.", "origem": "projeto antigo"},
+  {"id": "n06", "v": 12, "texto": "Merodac-Baladã, rei da Babilônia revoltado contra a Assíria, procurava aliados no Ocidente: a visita tinha fins políticos.", "origem": "projeto antigo"},
+  {"id": "n07", "v": 17, "texto": "Pela primeira vez, a Babilônia, e não a Assíria, aparece como a ameaça futura: o exílio é anunciado mais de um século antes.", "origem": "projeto antigo"},
+  {"id": "n08", "v": 18, "texto": "Daniel e os seus companheiros serão educados na corte da Babilônia sob as ordens do chefe dos eunucos (Daniel 1,3-7).", "origem": "projeto antigo"},
+  {"id": "n09", "v": 19, "texto": "A resposta de Ezequias pode ser aceitação humilde da vontade de Deus, ou alívio egoísta de quem não verá a desgraça.", "origem": "projeto antigo"},
+  {"id": "n10", "v": 20, "texto": "O túnel de Ezequias, cavado na rocha para levar a água da fonte de Gion ao tanque de Siloé, dentro da cidade, ainda existe; nele se encontrou em 1880 uma inscrição hebraica que conta o encontro das duas equipes de escavadores.", "origem": "projeto antigo"}
  ],
  "comentarios": {}
 }

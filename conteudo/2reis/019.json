@@ -4,337 +4,59 @@
  "estado": "em preparo",
  "atualizado": "2026-12-17",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "Ezequias consulta Isaías",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "A carta de Senaquerib e a oração de Ezequias",
-   "de": 8
-  },
-  {
-   "id": "3",
-   "titulo": "O oráculo de Isaías contra Senaquerib",
-   "de": 20
-  },
-  {
-   "id": "4",
-   "titulo": "A libertação de Jerusalém",
-   "de": 35
-  }
+  {"id": "1", "titulo": "Ezequias consulta Isaías", "de": 1},
+  {"id": "2", "titulo": "A carta de Senaquerib e a oração de Ezequias", "de": 8},
+  {"id": "3", "titulo": "O oráculo de Isaías contra Senaquerib", "de": 20},
+  {"id": "4", "titulo": "A libertação de Jerusalém", "de": 35}
  ],
  "texto": [
-  {
-   "s": "Ezequias consulta Isaías"
-  },
-  {
-   "v": 1,
-   "t": "Quando o rei Ezequias ouviu isso, rasgou as vestes, cobriu-se de pano de saco e foi à casa do Senhor."
-  },
-  {
-   "v": 2,
-   "t": "E enviou Eliacim, mordomo do palácio, Sobna, o escriba, e os anciãos dos sacerdotes, cobertos de pano de saco, ao profeta Isaías, filho de Amós."
-  },
-  {
-   "v": 3,
-   "t": "Eles lhe disseram: Assim diz Ezequias: Este é um dia de angústia, de castigo e de afronta: os filhos chegaram à hora do parto, e não há força para dar à luz."
-  },
-  {
-   "v": 4,
-   "t": "Talvez o Senhor teu Deus ouça todas as palavras do Rabsaces, a quem o rei da Assíria, seu senhor, enviou para insultar o Deus vivo, e castigue as palavras que o Senhor teu Deus ouviu. Eleva, pois, uma oração pelo resto que ainda subsiste."
-  },
-  {
-   "v": 5,
-   "t": "Os servos do rei Ezequias foram ter com Isaías,"
-  },
-  {
-   "v": 6,
-   "t": "e Isaías lhes disse: Assim direis ao vosso senhor: Assim diz o Senhor: Não tenhas medo das palavras que ouviste, com as quais os servos do rei da Assíria me insultaram."
-  },
-  {
-   "v": 7,
-   "t": "Eis que porei nele um espírito: ele ouvirá uma notícia e voltará para a sua terra, e na sua terra eu o farei cair à espada."
-  },
-  {
-   "s": "A carta de Senaquerib e a oração de Ezequias"
-  },
-  {
-   "v": 8,
-   "t": "O Rabsaces voltou e encontrou o rei da Assíria atacando Lebna, porque tinha sabido que o rei partira de Laquis.",
-   "np": 1
-  },
-  {
-   "v": 9,
-   "t": "Então o rei ouviu dizer que Taraca, rei da Etiópia, tinha saído para combatê-lo; e de novo enviou mensageiros a Ezequias, para lhe dizer:"
-  },
-  {
-   "v": 10,
-   "t": "Assim direis a Ezequias, rei de Judá: Que o teu Deus, em quem confias, não te engane, dizendo: Jerusalém não será entregue nas mãos do rei da Assíria."
-  },
-  {
-   "v": 11,
-   "t": "Tu mesmo ouviste o que os reis da Assíria fizeram a todos os países, como os devastaram; e tu escaparias?"
-  },
-  {
-   "v": 12,
-   "t": "Acaso os deuses das nações que os meus pais devastaram livraram-nas: Gozã, Harã, Resef e os filhos de Éden, que estavam em Telassar?"
-  },
-  {
-   "v": 13,
-   "t": "Onde estão o rei de Emat, o rei de Arfad e o rei da cidade de Sefarvaim, de Ana e de Ava?"
-  },
-  {
-   "v": 14,
-   "t": "Ezequias recebeu a carta das mãos dos mensageiros e a leu; depois subiu à casa do Senhor e a abriu diante do Senhor.",
-   "np": 1
-  },
-  {
-   "v": 15,
-   "t": "E Ezequias orou diante do Senhor, dizendo: Senhor, Deus de Israel, que estás sentado sobre os querubins, só tu és Deus de todos os reinos da terra; tu fizeste o céu e a terra."
-  },
-  {
-   "v": 16,
-   "t": "Inclina, Senhor, o teu ouvido e ouve; abre, Senhor, os teus olhos e vê; ouve todas as palavras de Senaquerib, que ele mandou para insultar o Deus vivo."
-  },
-  {
-   "v": 17,
-   "t": "É verdade, Senhor, que os reis da Assíria devastaram as nações e as suas terras,"
-  },
-  {
-   "v": 18,
-   "t": "e lançaram ao fogo os seus deuses; é que não eram deuses, mas obra de mãos humanas, madeira e pedra; por isso os destruíram."
-  },
-  {
-   "v": 19,
-   "t": "Agora, pois, Senhor nosso Deus, salva-nos da sua mão, para que todos os reinos da terra saibam que só tu, Senhor, és Deus."
-  },
-  {
-   "s": "O oráculo de Isaías contra Senaquerib"
-  },
-  {
-   "v": 20,
-   "t": "Então Isaías, filho de Amós, mandou dizer a Ezequias: Assim diz o Senhor, Deus de Israel: Ouvi a oração que me fizeste a respeito de Senaquerib, rei da Assíria.",
-   "np": 1
-  },
-  {
-   "v": 21,
-   "l": [
-    "Esta é a palavra que o Senhor pronunciou contra ele:",
-    "Ela te despreza e zomba de ti,",
-    "a virgem, filha de Sião;",
-    "atrás de ti meneia a cabeça",
-    "a filha de Jerusalém."
-   ]
-  },
-  {
-   "v": 22,
-   "l": [
-    "A quem insultaste e blasfemaste?",
-    "Contra quem levantaste a voz",
-    "e ergueste com altivez os teus olhos?",
-    "Contra o Santo de Israel!"
-   ]
-  },
-  {
-   "v": 23,
-   "l": [
-    "Por meio dos teus servos",
-    "insultaste o Senhor,",
-    "e disseste: Com a multidão dos meus carros",
-    "subi aos cumes dos montes, às alturas do Líbano;",
-    "cortei os seus cedros mais altos,",
-    "os seus ciprestes mais belos;",
-    "cheguei até os seus confins,",
-    "à sua floresta mais densa."
-   ]
-  },
-  {
-   "v": 24,
-   "l": [
-    "Cavei poços e bebi águas estrangeiras;",
-    "com a planta dos meus pés sequei todos os rios do Egito."
-   ]
-  },
-  {
-   "v": 25,
-   "l": [
-    "Não ouviste",
-    "que foi eu que preparei isto desde o princípio?",
-    "Desde os dias antigos o planejei,",
-    "e agora o fiz acontecer:",
-    "as cidades fortificadas serão arrasadas,",
-    "reduzidas a montões de ruínas."
-   ]
-  },
-  {
-   "v": 26,
-   "l": [
-    "Os seus habitantes, sem forças,",
-    "tremeram e ficaram confusos;",
-    "tornaram-se como a erva do campo,",
-    "como a relva verde, como o capim dos telhados, que seca antes de crescer."
-   ]
-  },
-  {
-   "v": 27,
-   "l": [
-    "Eu sei quando te sentas,",
-    "quando sais e quando entras,",
-    "e conheço o teu furor contra mim."
-   ]
-  },
-  {
-   "v": 28,
-   "l": [
-    "Porque te enfureceste contra mim,",
-    "e a tua arrogância subiu aos meus ouvidos,",
-    "porei a minha argola no teu nariz",
-    "e o meu freio nos teus lábios,",
-    "e te farei voltar pelo caminho",
-    "por onde vieste."
-   ]
-  },
-  {
-   "v": 29,
-   "l": [
-    "E para ti, Ezequias, este será o sinal:",
-    "este ano comereis o que brotar dos grãos caídos, e no segundo ano o que nascer por si mesmo;",
-    "mas no terceiro ano semeai e colhei,",
-    "plantai vinhas e comei os seus frutos."
-   ]
-  },
-  {
-   "v": 30,
-   "l": [
-    "O resto que escapar da casa de Judá",
-    "lançará raízes para baixo",
-    "e dará frutos para cima;"
-   ]
-  },
-  {
-   "v": 31,
-   "l": [
-    "porque de Jerusalém sairá um resto,",
-    "e do monte Sião, sobreviventes.",
-    "O zelo do Senhor dos exércitos fará isto."
-   ]
-  },
-  {
-   "v": 32,
-   "l": [
-    "Por isso, assim diz o Senhor a respeito do rei da Assíria:",
-    "Ele não entrará nesta cidade,",
-    "nem atirará nela uma flecha,",
-    "nem a enfrentará com escudo,",
-    "nem levantará contra ela rampas de cerco."
-   ]
-  },
-  {
-   "v": 33,
-   "l": [
-    "Pelo caminho por onde veio voltará,",
-    "e nesta cidade não entrará, diz o Senhor."
-   ]
-  },
-  {
-   "v": 34,
-   "l": [
-    "Protegerei esta cidade e a salvarei,",
-    "por amor de mim e de Davi, meu servo."
-   ]
-  },
-  {
-   "s": "A libertação de Jerusalém"
-  },
-  {
-   "v": 35,
-   "t": "Naquela mesma noite, o anjo do Senhor saiu e feriu no acampamento dos assírios cento e oitenta e cinco mil homens. Quando se levantaram de manhã, só havia cadáveres.",
-   "np": 1
-  },
-  {
-   "v": 36,
-   "t": "Senaquerib, rei da Assíria, levantou acampamento, partiu e voltou; e ficou em Nínive."
-  },
-  {
-   "v": 37,
-   "t": "Um dia, quando adorava no templo de Nesroc, seu deus, Adramelec e Sarasar, seus filhos, o mataram à espada e fugiram para a terra de Ararat. E seu filho Asaradon reinou em seu lugar."
-  }
+  {"s": "Ezequias consulta Isaías"},
+  {"v": 1, "t": "Quando o rei Ezequias ouviu isso, rasgou as vestes, cobriu-se de pano de saco e foi à casa do Senhor."},
+  {"v": 2, "t": "E enviou Eliacim, mordomo do palácio, Sobna, o escriba, e os anciãos dos sacerdotes, cobertos de pano de saco, ao profeta Isaías, filho de Amós."},
+  {"v": 3, "t": "Eles lhe disseram: Assim diz Ezequias: Este é um dia de angústia, de castigo e de afronta: os filhos chegaram à hora do parto, e não há força para dar à luz."},
+  {"v": 4, "t": "Talvez o Senhor teu Deus ouça todas as palavras do Rabsaces, a quem o rei da Assíria, seu senhor, enviou para insultar o Deus vivo, e o castigue pelas palavras que o Senhor teu Deus ouviu. Eleva, pois, uma oração pelo resto que ainda subsiste."},
+  {"v": 5, "t": "Os servos do rei Ezequias foram ter com Isaías,"},
+  {"v": 6, "t": "e Isaías lhes disse: Assim direis ao vosso senhor: Assim diz o Senhor: Não tenhas medo das palavras que ouviste, com as quais os servos do rei da Assíria me insultaram."},
+  {"v": 7, "t": "Eis que porei nele um espírito: ele ouvirá uma notícia e voltará para a sua terra, e na sua terra eu o farei cair à espada."},
+  {"s": "A carta de Senaquerib e a oração de Ezequias"},
+  {"v": 8, "t": "O Rabsaces voltou e encontrou o rei da Assíria atacando Lebna, porque tinha sabido que o rei partira de Laquis.", "np": 1},
+  {"v": 9, "t": "Então o rei ouviu dizer que Taraca, rei da Etiópia, tinha saído para combatê-lo; e de novo enviou mensageiros a Ezequias, para lhe dizer:"},
+  {"v": 10, "t": "Assim direis a Ezequias, rei de Judá: Que o teu Deus, em quem confias, não te engane, dizendo: Jerusalém não será entregue nas mãos do rei da Assíria."},
+  {"v": 11, "t": "Tu mesmo ouviste o que os reis da Assíria fizeram a todos os países, como os devastaram; e tu escaparias?"},
+  {"v": 12, "t": "Acaso os deuses das nações que os meus pais devastaram livraram-nas: Gozã, Harã, Resef e os filhos de Éden, que estavam em Telassar?"},
+  {"v": 13, "t": "Onde estão o rei de Emat, o rei de Arfad e o rei da cidade de Sefarvaim, de Ana e de Ava?"},
+  {"v": 14, "t": "Ezequias recebeu a carta das mãos dos mensageiros e a leu; depois subiu à casa do Senhor e a abriu diante do Senhor.", "np": 1},
+  {"v": 15, "t": "E Ezequias orou diante do Senhor, dizendo: Senhor, Deus de Israel, que estás sentado sobre os querubins, só tu és Deus de todos os reinos da terra; tu fizeste o céu e a terra."},
+  {"v": 16, "t": "Inclina, Senhor, o teu ouvido e ouve; abre, Senhor, os teus olhos e vê; ouve todas as palavras de Senaquerib, que ele mandou para insultar o Deus vivo."},
+  {"v": 17, "t": "É verdade, Senhor, que os reis da Assíria devastaram as nações e as suas terras,"},
+  {"v": 18, "t": "e lançaram ao fogo os seus deuses; é que não eram deuses, mas obra de mãos humanas, madeira e pedra; por isso os destruíram."},
+  {"v": 19, "t": "Agora, pois, Senhor nosso Deus, salva-nos da sua mão, para que todos os reinos da terra saibam que só tu, Senhor, és Deus."},
+  {"s": "O oráculo de Isaías contra Senaquerib"},
+  {"v": 20, "t": "Então Isaías, filho de Amós, mandou dizer a Ezequias: Assim diz o Senhor, Deus de Israel: Ouvi a oração que me fizeste a respeito de Senaquerib, rei da Assíria.", "np": 1},
+  {"v": 21, "l": ["Esta é a palavra que o Senhor pronunciou contra ele:", "Ela te despreza e zomba de ti,", "a virgem, filha de Sião;", "atrás de ti meneia a cabeça", "a filha de Jerusalém."]},
+  {"v": 22, "l": ["A quem insultaste e blasfemaste?", "Contra quem levantaste a voz", "e ergueste com altivez os teus olhos?", "Contra o Santo de Israel!"]},
+  {"v": 23, "l": ["Por meio dos teus servos", "insultaste o Senhor,", "e disseste: Com a multidão dos meus carros", "subi aos cumes dos montes, às alturas do Líbano;", "cortei os seus cedros mais altos,", "os seus ciprestes mais belos;", "cheguei até os seus confins,", "à sua floresta mais densa."]},
+  {"v": 24, "l": ["Cavei poços e bebi águas estrangeiras;", "com a planta dos meus pés sequei todos os rios do Egito."]},
+  {"v": 25, "l": ["Não ouviste", "que foi eu que preparei isto desde o princípio?", "Desde os dias antigos o planejei,", "e agora o fiz acontecer:", "que tu reduzisses a montões de ruínas", "cidades fortificadas."]},
+  {"v": 26, "l": ["Os seus habitantes, sem forças,", "tremeram e ficaram confusos;", "tornaram-se como a erva do campo,", "como a relva verde, como o capim dos telhados, que seca antes de crescer."]},
+  {"v": 27, "l": ["Eu sei quando te sentas,", "quando sais e quando entras,", "e conheço o teu furor contra mim."]},
+  {"v": 28, "l": ["Porque te enfureceste contra mim,", "e a tua arrogância subiu aos meus ouvidos,", "porei a minha argola no teu nariz", "e o meu freio nos teus lábios,", "e te farei voltar pelo caminho", "por onde vieste."]},
+  {"v": 29, "l": ["E para ti, Ezequias, este será o sinal:", "este ano comereis o que brotar dos grãos caídos, e no segundo ano o que nascer por si mesmo;", "mas no terceiro ano semeai e colhei,", "plantai vinhas e comei os seus frutos."]},
+  {"v": 30, "l": ["O resto que escapou da casa de Judá,", "o que ficou, voltará a lançar raízes para baixo", "e a dar frutos para cima;"]},
+  {"v": 31, "l": ["porque de Jerusalém sairá um resto,", "e do monte Sião, sobreviventes.", "O zelo do Senhor dos exércitos fará isto."]},
+  {"v": 32, "l": ["Por isso, assim diz o Senhor a respeito do rei da Assíria:", "Ele não entrará nesta cidade,", "nem atirará nela uma flecha,", "nem a enfrentará com escudo,", "nem levantará contra ela rampas de cerco."]},
+  {"v": 33, "l": ["Pelo caminho por onde veio voltará,", "e nesta cidade não entrará, diz o Senhor."]},
+  {"v": 34, "l": ["Protegerei esta cidade e a salvarei,", "por amor de mim e de Davi, meu servo."]},
+  {"s": "A libertação de Jerusalém"},
+  {"v": 35, "t": "Naquela mesma noite, o anjo do Senhor saiu e feriu no acampamento dos assírios cento e oitenta e cinco mil homens. Quando se levantaram de manhã, só havia cadáveres.", "np": 1},
+  {"v": 36, "t": "Senaquerib, rei da Assíria, levantou acampamento, partiu e voltou; e ficou em Nínive."},
+  {"v": 37, "t": "Um dia, quando adorava no templo de Nesroc, seu deus, Adramelec e Sarasar, seus filhos, o mataram à espada e fugiram para a terra de Ararat. E seu filho Asaradon reinou em seu lugar."}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 2,
-   "texto": "É a primeira vez que o livro dos Reis nomeia Isaías, o grande profeta de Jerusalém.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 9,
-   "texto": "Taraca, faraó da dinastia etíope que governava então o Egito, marcha em socorro de Judá.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 14,
-   "texto": "O rei põe a carta diante de Deus, como quem lhe entrega a causa: é a atitude de confiança que Acaz, seu pai, não soube ter.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n04",
-   "v": 18,
-   "texto": "A mesma crítica dos ídolos que o Segundo Isaías e os Salmos desenvolverão (Isaías 44,9-20; Salmo 115,4-8).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n05",
-   "v": 21,
-   "texto": "Jerusalém, a virgem que nenhum conquistador tomou, zomba do assírio que foge. Menear a cabeça era gesto de desprezo.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n06",
-   "v": 22,
-   "texto": "O Santo de Israel: o título de Deus preferido por Isaías.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n07",
-   "v": 25,
-   "texto": "O assírio julga-se senhor da história; mas é Deus quem a conduz, e a Assíria é apenas o seu instrumento (Isaías 10,5-15).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n08",
-   "v": 28,
-   "texto": "Os assírios levavam os prisioneiros com argolas no nariz e nos lábios: o opressor sofrerá o que fez sofrer.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n09",
-   "v": 29,
-   "texto": "O sinal: a vida do campo voltará ao normal em três anos. O país devastado não pôde semear durante a invasão.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n10",
-   "v": 31,
-   "texto": "O resto: tema central de Isaías. Da catástrofe sobrevive um pequeno grupo fiel, semente de um povo novo.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n11",
-   "v": 35,
-   "texto": "Talvez uma epidemia no exército assírio. O historiador grego Heródoto conta que ratos roeram numa noite as cordas dos arcos do exército de Senaquerib. Os anais assírios, sem explicar por quê, não falam da tomada de Jerusalém.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n12",
-   "v": 37,
-   "texto": "O assassinato de Senaquerib, em 681 antes de Cristo, vinte anos depois da campanha contra Judá, é confirmado pelas fontes babilônicas.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 2, "texto": "Isaías, filho de Amós, é o profeta de Jerusalém cujas profecias estão no livro de Isaías.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 9, "texto": "Taraca era o faraó do Egito, de uma dinastia vinda da Etiópia.", "origem": "projeto antigo, revista"},
+  {"id": "n03", "v": 28, "texto": "Os assírios levavam os prisioneiros com argolas presas no nariz ou nos lábios.", "origem": "projeto antigo, revista"},
+  {"id": "n04", "v": 29, "texto": "O país, devastado pela invasão, não pôde semear: a vida do campo só volta ao normal no terceiro ano.", "origem": "projeto antigo, revista"}
  ],
  "comentarios": {}
 }
