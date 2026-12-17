@@ -1,0 +1,52 @@
+{
+ "livro": "2cronicas",
+ "cap": 4,
+ "estado": "em revisão",
+ "atualizado": "2026-12-17",
+ "trechos": [
+  {"id": "1", "titulo": "Os objetos do templo", "de": 1}
+ ],
+ "texto": [
+  {"s": "Os objetos do templo"},
+  {"v": 1, "t": "Fez também um altar de bronze de vinte côvados de comprimento, vinte côvados de largura e dez côvados de altura."},
+  {"v": 2, "t": "Fez também o mar de metal fundido: tinha dez côvados de uma borda à outra, e era redondo; tinha cinco côvados de altura, e um cordão de trinta côvados media a sua circunferência.", "np": 1},
+  {"v": 3, "t": "Por baixo dele, ao redor, havia figuras de bois, dez por côvado, que o cercavam em toda a volta; os bois estavam em duas fileiras, fundidos numa só peça com o mar."},
+  {"v": 4, "t": "Assentava sobre doze bois: três voltados para o norte, três para o oeste, três para o sul e três para o leste; o mar estava por cima deles, e as suas ancas ficavam todas para dentro."},
+  {"v": 5, "t": "A sua espessura era de um palmo, e a borda era como a borda de um cálice, como a flor do lírio aberta. Levava três mil batos."},
+  {"v": 6, "t": "Fez também dez bacias e pôs cinco à direita e cinco à esquerda, para nelas se lavar o que se oferecia em holocausto; o mar, porém, servia para as abluções dos sacerdotes."},
+  {"v": 7, "t": "Fez os dez candelabros de ouro, segundo o modelo prescrito, e colocou-os no templo, cinco à direita e cinco à esquerda.", "np": 1},
+  {"v": 8, "t": "Fez também dez mesas e colocou-as no templo, cinco à direita e cinco à esquerda; e fez cem bacias de aspersão de ouro."},
+  {"v": 9, "t": "Fez o átrio dos sacerdotes e o grande átrio, com as suas portas, que revestiu de bronze."},
+  {"v": 10, "t": "Colocou o mar do lado direito, a sudeste."},
+  {"v": 11, "t": "Hiram fez também as panelas, as pás e as bacias de aspersão. Assim Hiram terminou a obra que fazia para o rei Salomão na casa de Deus:", "np": 1},
+  {"v": 12, "t": "as duas colunas, os dois capitéis arredondados no alto das colunas, as duas redes para cobrir os dois capitéis arredondados no alto das colunas;"},
+  {"v": 13, "t": "as quatrocentas romãs para as duas redes, duas fileiras de romãs em cada rede, para cobrir os dois capitéis arredondados no alto das colunas;"},
+  {"v": 14, "t": "fez também as bases, e as bacias sobre as bases;"},
+  {"v": 15, "t": "o mar, único, e os doze bois debaixo dele;"},
+  {"v": 16, "t": "as panelas, as pás e os garfos. Todos esses objetos, o mestre Hiram os fez de bronze polido para o rei Salomão, para a casa do Senhor."},
+  {"v": 17, "t": "O rei os fundiu na planície do Jordão, em moldes de argila, entre Sucot e Sareda."},
+  {"v": 18, "t": "Salomão fez todos esses objetos em tão grande quantidade que não se pôde calcular o peso do bronze."},
+  {"v": 19, "t": "Salomão fez também todos os objetos da casa de Deus: o altar de ouro e as mesas sobre as quais se colocavam os pães da proposição;", "np": 1},
+  {"v": 20, "t": "os candelabros e as suas lâmpadas de ouro puro, para arderem, segundo o rito, diante do Debir;"},
+  {"v": 21, "t": "as flores, as lâmpadas e as tenazes de ouro, do ouro mais puro;"},
+  {"v": 22, "t": "as facas, as bacias de aspersão, as colheres e os turíbulos de ouro puro. E, na entrada da casa, as portas interiores do Santo dos Santos e as portas da sala do templo eram de ouro."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "O altar dos holocaustos, no átrio, diante do templo.", "origem": "projeto antigo, encurtada"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "mar-e-atrio",
+     "titulo": "O mar de bronze e o grande átrio: o batismo e os fiéis de fé simples",
+     "versiculos": [2, 6, 9],
+     "itens": [
+      {"id": "beda-templo-19-o-mar-de-bronze-e-o-batismo", "autor": "São Beda, o Venerável", "sobre": "monge (c. 673–735), Doutor da Igreja", "obra": "Sobre o templo de Salomão (De templo Salomonis)", "passagem": "cap. 19 (PL 91, 786C-D)", "texto": "«“Fez também o mar de metal fundido”, e o que segue. Este mar fundido foi feito como figura do banho da salvação, em que somos purificados para a remissão dos pecados. Os sacerdotes, de fato, se lavavam nele, como as Crônicas atestam claramente. Ora, é sabido que as Escrituras chamam “sacerdotes”, em figura, a todos os eleitos, porque são membros do sumo sacerdote, nosso Senhor Jesus Cristo. E com razão a Escritura deu a este recipiente o nome de mar, em memória do mar Vermelho, em que a figura do batismo já se tinha dado antes, pela morte dos egípcios e pela libertação do povo de Deus, como explica o Apóstolo: “Todos os nossos pais estiveram debaixo da nuvem, todos atravessaram o mar, e todos foram batizados em Moisés, na nuvem e no mar.”»", "link": "https://mlat.uzh.ch/browser/cps_2.Beda.DeTeSa", "original": "Fecit quoque mare fusile, etc. Mare hoc fusile in figuram lavacri salutaris, quo in remissionem peccatorum emundamur, factum est. Namque sacerdotes in eo lavabantur, ut verba dierum aperte testantur. Sacerdotes autem constat omnes electos typice in Scripturis vocari, eo quod sint membra summi sacerdotis Domini nostri Jesu Christi. Et recte huic vasi nomen maris Scriptura indidit, in memoriam videlicet maris Rubri, in quo prius per exstinctionem Aegyptiorum, et populi Dei liberationem forma baptismi praecessit, exponente Apostolo ac dicente: Quoniam omnes patres nostri sub nube fuerunt, et omnes mare transierunt, et omnes in Moyse baptizati sunt in nube et in mari."},
+      {"id": "hugo-fouilloy-claustro-24-o-grande-atrio", "autor": "Hugo de Fouilloy", "sobre": "cônego regular, prior de Saint-Laurent-au-Bois, na Picardia (c. 1100–c. 1173), autor do tratado *Sobre o claustro da alma*", "obra": "Sobre o claustro da alma (De claustro animae)", "passagem": "livro 3, cap. 24, «O átrio exterior» (PL 176, 1126B-D)", "texto": "«[…] isto é, o átrio exterior, no qual se figuram os corações dos que ainda vivem segundo a carne. Estes, por permanecerem na fé comum e simples, pertencem ao edifício do templo. Mas não chegam a imolar por si mesmos as vítimas: apresentam-nas pela mão dos sacerdotes, para que rezem por eles. Também oferecem vítimas quando, do que lhes sobra, sustentam os necessitados e os ministros da Igreja. Clamam ao Senhor desde a sua fraqueza, quando desejam, com todo o desejo da alma, ser tirados do fundo da sua morada terrena. Estão longe do templo e, no entanto, dirigem o olhar para o templo: admiram o brilho do ouro e a beleza da obra, e veneram, com afeto de piedosa devoção, a vida dos homens elevados, que não conseguem alcançar na prática.»", "link": "https://mlat.uzh.ch/browser/cps_2.HuDeFo.DeClAn", "original": "[...] id est, exterius atrium, in quo designantur corda carnalium. Qui per hoc quod in communi et simplici fide manent, ad aedificium templi pertinent. Nec tamen tales sunt, ut per se hostias immolent, sed in manu sacerdotum eas offerunt, ut pro eis orent. Hostias etiam offerunt, dum ex abundantia rerum, quas possident, egentes quosque sive ministros Ecclesiae offerendo pascunt. De infirmis ad Dominum clamant, dum de profundo terrenae habitationis erui toto desiderio mentis exoptant. Longe a templo remoti sunt, et tamen in templum intuitum dirigunt. Auri fulgorem et pulchritudinem operis admirantur, dum virorum sublimium vitam, quam attingere nequeunt effectu, piae devotionis venerantur affectu."}
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,4 @@
+# 2 Cr 4: relatório gregos
+Zero achados. Teodoreto e Procópio não comentam este capítulo; nenhum grego em cache cita o mar de bronze, as bacias, os candelabros e as mesas de modo que ilumine o texto.
+Pista: Crisóstomo, *Fragmenta in Jeremiam* (Jr 52,20: as colunas, o mar e as bacias de Salomão) apenas lista os objetos, sem comentar.
+Como se procurou: BASE.md e base/ de cada capítulo; busca sem acentos (script próprio) nos 398 textos de Crisóstomo e em Basílio já em cache (PG 47-64, 29-32), nos corpora gregos de Gênesis/Êxodo/Reis e no Teodoreto sobre os Salmos (PG 80), com as frases de 2,5/6,18 («céus dos céus»), 5,13 («uma só voz»), 5,14 (nuvem), 2,11, 3,1, 3,14 e 1,5. Web: busca por comentário patrístico a 2 Cr 5,13 sem resultado (só pregação moderna). Não feito: Cirilo (De adoratione, Glaphyra sobre o Moriá), Orígenes, Eusébio HE X 4, Damasceno (De imaginibus), Máximo, Germano, hinografia dos Encênios (PDFs grandes; não baixados).
