@@ -1,0 +1,35 @@
+{
+ "livro": "2cronicas",
+ "cap": 3,
+ "estado": "em preparo",
+ "atualizado": "2026-12-17",
+ "trechos": [
+  {"id": "1", "titulo": "A construção do templo", "de": 1}
+ ],
+ "texto": [
+  {"s": "A construção do templo"},
+  {"v": 1, "t": "Salomão começou a construir a casa do Senhor em Jerusalém, no monte Moriá, onde o Senhor tinha aparecido a Davi, seu pai, no lugar que Davi tinha preparado, na eira de Ornã, o jebuseu."},
+  {"v": 2, "t": "Começou a construção no segundo mês do quarto ano do seu reinado."},
+  {"v": 3, "t": "Estas são as medidas que Salomão estabeleceu para a construção da casa de Deus: sessenta côvados de comprimento, segundo a medida antiga, e vinte côvados de largura.", "np": 1},
+  {"v": 4, "t": "O vestíbulo, na frente, tinha vinte côvados de comprimento, igual à largura da casa, e cento e vinte de altura; e ele o revestiu por dentro de ouro puro."},
+  {"v": 5, "t": "Revestiu a sala maior de madeira de cipreste, que cobriu de ouro fino, e fez esculpir nela palmeiras e correntes."},
+  {"v": 6, "t": "Adornou a casa com pedras preciosas, para lhe dar beleza; e o ouro era ouro de Parvaim."},
+  {"v": 7, "t": "Revestiu de ouro a casa, as vigas, os umbrais, as paredes e as portas; e esculpiu querubins nas paredes."},
+  {"v": 8, "t": "Fez também a sala do Santo dos Santos: tinha vinte côvados de comprimento, igual à largura da casa, e vinte côvados de largura; e revestiu-a de ouro fino, seiscentos talentos.", "np": 1},
+  {"v": 9, "t": "O peso dos pregos era de cinquenta siclos de ouro. Revestiu também de ouro as salas superiores."},
+  {"v": 10, "t": "Na sala do Santo dos Santos fez dois querubins, obra de escultura, e revestiu-os de ouro."},
+  {"v": 11, "t": "As asas dos querubins tinham vinte côvados de comprimento: uma asa do primeiro, de cinco côvados, tocava a parede da casa; e a outra asa, de cinco côvados, tocava a asa do outro querubim."},
+  {"v": 12, "t": "Do mesmo modo, uma asa do segundo querubim, de cinco côvados, tocava a parede da casa; e a outra asa, de cinco côvados, tocava a asa do primeiro querubim."},
+  {"v": 13, "t": "As asas destes querubins estendiam-se por vinte côvados. Eles estavam de pé, com o rosto voltado para a sala."},
+  {"v": 14, "t": "Fez também o véu de púrpura violeta, de púrpura, de carmesim e de linho fino, e bordou nele querubins."},
+  {"v": 15, "t": "Diante da casa fez duas colunas de trinta e cinco côvados de altura, e o capitel que estava no alto de cada uma tinha cinco côvados.", "np": 1},
+  {"v": 16, "t": "Fez também correntes no Debir e pô-las no alto das colunas; e fez cem romãs, que pôs nas correntes."},
+  {"v": 17, "t": "Ergueu as colunas diante do templo, uma à direita e outra à esquerda; à da direita deu o nome de Jaquin, e à da esquerda, o de Booz."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Moriá", "texto": "Moriá: o lugar aonde Abraão foi para sacrificar Isaac (Gênesis 22,2). Só aqui a Bíblia identifica esse lugar com o monte do templo.", "origem": "projeto antigo, encurtada"},
+  {"id": "n02", "v": 6, "apos": "Parvaim", "texto": "Região de localização desconhecida, famosa pelo seu ouro.", "origem": "projeto antigo"},
+  {"id": "n03", "v": 16, "apos": "Debir", "texto": "O Debir é a sala do fundo do templo, o Santo dos Santos (v. 8).", "origem": "nova: a palavra aparece aqui pela primeira vez no livro"}
+ ],
+ "comentarios": {}
+}

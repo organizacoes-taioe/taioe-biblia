@@ -1,0 +1,36 @@
+{
+ "livro": "2cronicas",
+ "cap": 1,
+ "estado": "em preparo",
+ "atualizado": "2026-12-17",
+ "trechos": [
+  {"id": "1", "titulo": "Salomão pede a sabedoria", "de": 1},
+  {"id": "2", "titulo": "A riqueza de Salomão", "de": 14}
+ ],
+ "texto": [
+  {"s": "Salomão pede a sabedoria"},
+  {"v": 1, "t": "Salomão, filho de Davi, firmou-se no seu reino; o Senhor seu Deus estava com ele e o engrandeceu sobremaneira."},
+  {"v": 2, "t": "Salomão falou a todo o Israel, aos chefes de mil e de cem, aos juízes e a todos os chefes de todo o Israel, os chefes das famílias;"},
+  {"v": 3, "t": "e foi, com toda a assembleia, ao lugar alto de Gabaon, porque ali estava a tenda do encontro de Deus, que Moisés, servo do Senhor, tinha feito no deserto."},
+  {"v": 4, "t": "A arca de Deus, porém, Davi a tinha trazido de Cariat-Iarim para o lugar que lhe tinha preparado, porque lhe tinha armado uma tenda em Jerusalém."},
+  {"v": 5, "t": "E o altar de bronze feito por Beseleel, filho de Uri, filho de Hur, estava ali, diante da Morada do Senhor; e ali Salomão e a assembleia buscaram o Senhor."},
+  {"v": 6, "t": "Salomão subiu ali ao altar de bronze, diante do Senhor, junto à tenda do encontro, e ofereceu sobre ele mil holocaustos."},
+  {"v": 7, "t": "Naquela noite, Deus apareceu a Salomão e lhe disse: Pede o que queres que eu te dê.", "np": 1},
+  {"v": 8, "t": "Salomão respondeu a Deus: Tu usaste de grande misericórdia com Davi, meu pai, e me fizeste reinar em seu lugar."},
+  {"v": 9, "t": "Agora, Senhor Deus, que se cumpra a palavra que deste a Davi, meu pai; porque tu me fizeste reinar sobre um povo numeroso como o pó da terra."},
+  {"v": 10, "t": "Dá-me, pois, sabedoria e conhecimento, para que eu saia e entre à frente deste povo; pois quem poderia julgar este teu povo tão grande?"},
+  {"v": 11, "t": "Deus respondeu a Salomão: Porque isto estava no teu coração, e não pediste riquezas, nem bens, nem glória, nem a vida dos teus inimigos, nem mesmo vida longa, mas pediste para ti sabedoria e conhecimento para julgar o meu povo, sobre o qual te fiz reinar,"},
+  {"v": 12, "t": "a sabedoria e o conhecimento te são dados; e te darei também riquezas, bens e glória, como não tiveram os reis que houve antes de ti, nem terão os que virão depois de ti."},
+  {"v": 13, "t": "Salomão voltou do lugar alto de Gabaon, de diante da tenda do encontro, para Jerusalém, e reinou sobre Israel."},
+  {"s": "A riqueza de Salomão"},
+  {"v": 14, "t": "Salomão reuniu carros e cavaleiros: tinha mil e quatrocentos carros e doze mil cavaleiros, que distribuiu pelas cidades dos carros e junto do rei, em Jerusalém.", "np": 1},
+  {"v": 15, "t": "O rei fez que em Jerusalém a prata e o ouro fossem tão comuns como as pedras, e os cedros tão numerosos como os sicômoros que crescem na Sefelá."},
+  {"v": 16, "t": "Os cavalos de Salomão vinham do Egito e de Cua; os mercadores do rei os compravam em Cua por um preço fixo."},
+  {"v": 17, "t": "Um carro trazido do Egito custava seiscentos siclos de prata, e um cavalo, cento e cinquenta; e da mesma forma, por meio deles, eram exportados para todos os reis dos hititas e da Síria."},
+  {"v": 18, "t": "Salomão decidiu construir uma casa ao nome do Senhor e um palácio real para si.", "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "Os dois livros das Crônicas formavam na origem uma só obra.", "origem": "projeto antigo, encurtada"}
+ ],
+ "comentarios": {}
+}

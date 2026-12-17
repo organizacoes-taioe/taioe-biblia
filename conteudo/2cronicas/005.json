@@ -1,0 +1,32 @@
+{
+ "livro": "2cronicas",
+ "cap": 5,
+ "estado": "em preparo",
+ "atualizado": "2026-12-17",
+ "trechos": [
+  {"id": "1", "titulo": "A arca é levada para o templo", "de": 1},
+  {"id": "2", "titulo": "A glória do Senhor enche o templo", "de": 11}
+ ],
+ "texto": [
+  {"s": "A arca é levada para o templo"},
+  {"v": 1, "t": "Assim ficou terminada toda a obra que Salomão fez para a casa do Senhor. E Salomão trouxe as coisas que Davi, seu pai, tinha consagrado: a prata, o ouro e todos os objetos, e os depositou nos tesouros da casa de Deus."},
+  {"v": 2, "t": "Então Salomão reuniu em Jerusalém os anciãos de Israel, todos os chefes das tribos e os chefes das famílias dos filhos de Israel, para trazer da Cidade de Davi, isto é, de Sião, a arca da aliança do Senhor.", "np": 1},
+  {"v": 3, "t": "Todos os homens de Israel reuniram-se junto do rei na festa, que é no sétimo mês."},
+  {"v": 4, "t": "Vieram todos os anciãos de Israel, e os levitas levaram a arca."},
+  {"v": 5, "t": "Levaram a arca, a tenda do encontro e todos os objetos sagrados que havia na tenda: os sacerdotes levitas os levavam."},
+  {"v": 6, "t": "O rei Salomão e toda a comunidade de Israel, reunida junto dele diante da arca, sacrificavam ovelhas e bois em quantidade tal que não se podia contar nem calcular."},
+  {"v": 7, "t": "Os sacerdotes introduziram a arca da aliança do Senhor no seu lugar, no Debir do templo, no Santo dos Santos, debaixo das asas dos querubins.", "np": 1},
+  {"v": 8, "t": "Os querubins estendiam as asas sobre o lugar da arca, e cobriam por cima a arca e os seus varais."},
+  {"v": 9, "t": "Os varais eram tão compridos que as suas pontas se viam, a partir da arca, diante do Debir, mas não se viam de fora; e a arca está lá até o dia de hoje."},
+  {"v": 10, "t": "Na arca não havia outra coisa senão as duas tábuas que Moisés ali tinha posto no Horeb, quando o Senhor fez aliança com os filhos de Israel, ao saírem do Egito."},
+  {"s": "A glória do Senhor enche o templo"},
+  {"v": 11, "t": "Quando os sacerdotes saíram do santuário — pois todos os sacerdotes que ali se encontravam se tinham santificado, sem observar a ordem das classes;", "np": 1},
+  {"v": 12, "t": "e os levitas cantores, todos, os de Asaf, de Hemã e de Iditun, com os seus filhos e os seus irmãos, vestidos de linho fino, estavam de pé a oriente do altar, com címbalos, harpas e cítaras, e com eles cento e vinte sacerdotes que tocavam as trombetas —"},
+  {"v": 13, "t": "quando todos juntos, os que tocavam as trombetas e os cantores, fizeram ouvir em uníssono uma só voz para louvar e dar graças ao Senhor, e ergueram a voz com as trombetas, os címbalos e os outros instrumentos de música, louvando o Senhor: Porque é bom, porque é eterna a sua misericórdia, então a casa de Deus encheu-se de uma nuvem,"},
+  {"v": 14, "t": "e os sacerdotes não puderam ficar ali para fazer o seu serviço, por causa da nuvem, porque a glória do Senhor enchia a casa de Deus."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 3, "apos": "festa", "texto": "A festa das Tendas, a grande festa da colheita, no outono.", "origem": "projeto antigo"}
+ ],
+ "comentarios": {}
+}

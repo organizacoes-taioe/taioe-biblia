@@ -1,0 +1,33 @@
+{
+ "livro": "2cronicas",
+ "cap": 2,
+ "estado": "em preparo",
+ "atualizado": "2026-12-17",
+ "trechos": [
+  {"id": "1", "titulo": "Salomão e Hiram, rei de Tiro", "de": 1}
+ ],
+ "texto": [
+  {"s": "Salomão e Hiram, rei de Tiro"},
+  {"v": 1, "t": "Salomão recrutou setenta mil carregadores e oitenta mil cortadores de pedra na montanha, e três mil e seiscentos capatazes para dirigi-los."},
+  {"v": 2, "t": "E Salomão mandou dizer a Hiram, rei de Tiro: Como fizeste com Davi, meu pai, a quem enviaste madeira de cedro para construir uma casa onde habitasse,", "np": 1},
+  {"v": 3, "t": "faze também comigo, pois vou construir uma casa ao nome do Senhor meu Deus, para consagrá-la a ele, para queimar diante dele incenso aromático, para a apresentação contínua dos pães e para os holocaustos da manhã e da tarde, dos sábados, das luas novas e das festas do Senhor nosso Deus, como é prescrito para sempre a Israel."},
+  {"v": 4, "t": "A casa que vou construir será grande, porque o nosso Deus é maior que todos os deuses."},
+  {"v": 5, "t": "Mas quem será capaz de lhe construir uma casa digna dele, se os céus, e os céus dos céus, não o podem conter? E quem sou eu para lhe construir uma casa, a não ser para queimar incenso diante dele?"},
+  {"v": 6, "t": "Envia-me, pois, um homem hábil em trabalhar o ouro, a prata, o bronze e o ferro, a púrpura, o carmesim e a púrpura violeta, e que saiba fazer esculturas, para trabalhar com os artesãos que tenho comigo em Judá e em Jerusalém, e que Davi, meu pai, preparou."},
+  {"v": 7, "t": "Envia-me também do Líbano madeira de cedro, de cipreste e de sândalo, porque sei que os teus servos sabem cortar as árvores do Líbano; e os meus servos estarão com os teus servos,"},
+  {"v": 8, "t": "para me prepararem madeira em grande quantidade, porque a casa que vou construir será grande e maravilhosa."},
+  {"v": 9, "t": "Aos teus servos, os lenhadores que cortarem as árvores, darei vinte mil coros de trigo, vinte mil coros de cevada, vinte mil batos de vinho e vinte mil batos de azeite."},
+  {"v": 10, "t": "Hiram, rei de Tiro, respondeu numa carta que enviou a Salomão: Porque o Senhor ama o seu povo, ele te fez rei sobre ele.", "np": 1},
+  {"v": 11, "t": "E acrescentou: Bendito seja o Senhor, Deus de Israel, que fez o céu e a terra, porque deu ao rei Davi um filho sábio, dotado de prudência e de inteligência, que vai construir uma casa ao Senhor e um palácio real para si!"},
+  {"v": 12, "t": "Envio-te, pois, um homem hábil e muito entendido, o mestre Hiram,"},
+  {"v": 13, "t": "filho de uma mulher das filhas de Dã e de pai tírio. Sabe trabalhar o ouro, a prata, o bronze, o ferro, a pedra e a madeira, a púrpura, a púrpura violeta, o linho fino e o carmesim; sabe fazer toda espécie de esculturas e executar qualquer projeto que se lhe confie, com os teus artesãos e com os artesãos do meu senhor Davi, teu pai."},
+  {"v": 14, "t": "Agora, pois, o trigo, a cevada, o azeite e o vinho de que falou o meu senhor, que ele os mande aos seus servos."},
+  {"v": 15, "t": "Nós cortaremos no Líbano toda a madeira de que precisares e a levaremos em jangadas, por mar, até Jope; e tu a farás subir a Jerusalém."},
+  {"v": 16, "t": "Salomão fez o recenseamento de todos os estrangeiros que moravam na terra de Israel, depois do recenseamento que Davi, seu pai, tinha feito; e encontraram-se cento e cinquenta e três mil e seiscentos.", "np": 1},
+  {"v": 17, "t": "Deles, fez setenta mil carregadores, oitenta mil cortadores de pedra na montanha e três mil e seiscentos capatazes, para fazer trabalhar o povo."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 12, "apos": "Hiram", "texto": "Não é o rei Hiram, mas um artífice com o mesmo nome.", "origem": "projeto antigo, reescrita"}
+ ],
+ "comentarios": {}
+}
