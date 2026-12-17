@@ -1,0 +1,73 @@
+{
+ "livro": "1cronicas",
+ "cap": 24,
+ "estado": "em revisão",
+ "atualizado": "2026-12-17",
+ "trechos": [
+  {"id": "1", "titulo": "As vinte e quatro classes dos sacerdotes", "de": 1},
+  {"id": "2", "titulo": "Os outros levitas", "de": 20}
+ ],
+ "texto": [
+  {"s": "As vinte e quatro classes dos sacerdotes"},
+  {"v": 1, "t": "Estas eram as classes dos filhos de Aarão. Filhos de Aarão: Nadab, Abiú, Eleazar e Itamar."},
+  {"v": 2, "t": "Nadab e Abiú morreram antes de seu pai, sem deixar filhos; e Eleazar e Itamar exerceram o sacerdócio."},
+  {"v": 3, "t": "Davi, com Sadoc, dos filhos de Eleazar, e com Aquimelec, dos filhos de Itamar, os dividiu em classes, segundo o seu serviço."},
+  {"v": 4, "t": "Os filhos de Eleazar tinham mais chefes do que os filhos de Itamar; e foram divididos assim: para os filhos de Eleazar, dezesseis chefes de famílias; e para os filhos de Itamar, oito chefes de famílias."},
+  {"v": 5, "t": "Foram divididos por sorte, uns e outros, porque havia chefes do santuário e chefes de Deus tanto entre os filhos de Eleazar como entre os filhos de Itamar."},
+  {"v": 6, "t": "O escriba Semeías, filho de Natanael, levita, os inscreveu diante do rei e dos chefes, do sacerdote Sadoc, de Aquimelec, filho de Abiatar, e dos chefes das famílias sacerdotais e levíticas: tirava-se uma família para Eleazar e outra para Itamar."},
+  {"v": 7, "t": "A primeira sorte saiu para Joiarib; a segunda, para Jedaías;", "np": 1},
+  {"v": 8, "t": "a terceira, para Harim; a quarta, para Seorim;"},
+  {"v": 9, "t": "a quinta, para Melquias; a sexta, para Miamin;"},
+  {"v": 10, "t": "a sétima, para Acos; a oitava, para Abias;"},
+  {"v": 11, "t": "a nona, para Jesua; a décima, para Secenias;"},
+  {"v": 12, "t": "a décima primeira, para Eliasib; a décima segunda, para Jacim;"},
+  {"v": 13, "t": "a décima terceira, para Hufa; a décima quarta, para Isbaab;"},
+  {"v": 14, "t": "a décima quinta, para Belga; a décima sexta, para Emer;"},
+  {"v": 15, "t": "a décima sétima, para Hezir; a décima oitava, para Afses;"},
+  {"v": 16, "t": "a décima nona, para Fetaías; a vigésima, para Ezequiel;"},
+  {"v": 17, "t": "a vigésima primeira, para Jaquin; a vigésima segunda, para Gamul;"},
+  {"v": 18, "t": "a vigésima terceira, para Dalaías; a vigésima quarta, para Maazias."},
+  {"v": 19, "t": "Esta era a ordem do seu serviço, para entrarem na casa do Senhor segundo a regra estabelecida por Aarão, seu pai, como lhe tinha ordenado o Senhor, Deus de Israel."},
+  {"s": "Os outros levitas"},
+  {"v": 20, "t": "Quanto aos outros filhos de Levi: dos filhos de Amram, Subael; dos filhos de Subael, Jedeías;"},
+  {"v": 21, "t": "dos filhos de Roobia, Jesias, o chefe;"},
+  {"v": 22, "t": "dos isaaritas, Salomot; dos filhos de Salomot, Jaat;"},
+  {"v": 23, "t": "dos filhos de Hebron: Jeriau, o chefe; Amarias, o segundo; Jaaziel, o terceiro; Jecmaam, o quarto;"},
+  {"v": 24, "t": "filho de Oziel, Micas; dos filhos de Micas, Samir;"},
+  {"v": 25, "t": "o irmão de Micas, Jesias; dos filhos de Jesias, Zacarias."},
+  {"v": 26, "t": "Filhos de Merari: Mooli e Musi. Filhos de Jazias, seu filho:"},
+  {"v": 27, "t": "os filhos de Merari, por Jazias, seu filho: Soam, Zacur e Hebri."},
+  {"v": 28, "t": "De Mooli: Eleazar, que não teve filhos;"},
+  {"v": 29, "t": "de Cis: o filho de Cis, Jerameel;"},
+  {"v": 30, "t": "filhos de Musi: Mooli, Eder e Jerimot. Estes eram os filhos dos levitas, segundo as suas famílias."},
+  {"v": 31, "t": "Também eles tiraram a sorte, como os seus irmãos, os filhos de Aarão, diante do rei Davi, de Sadoc, de Aquimelec e dos chefes das famílias sacerdotais e levíticas, o chefe de família do mesmo modo que o seu irmão mais novo."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 2, "texto": "Morreram por oferecer ao Senhor um fogo que ele não tinha mandado (Levítico 10,1-2).", "origem": "projeto antigo"},
+  {"id": "n02", "v": 7, "texto": "As vinte e quatro classes serviam no templo por turno, uma semana cada uma.", "origem": "projeto antigo"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "sorte",
+     "titulo": "As classes dos sacerdotes repartidas por sorte, sem favor, para servir melhor",
+     "versiculos": [1, 3, 5, 19],
+     "itens": [
+      {"id": "lapide-comentario-ao--24-3-5-a-sorte-que-", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao Primeiro Livro dos Paralipômenos (Commentaria in librum I Paralipomenon)", "passagem": "cap. 24, notas aos vv. 3 e 5 (Commentaria in Scripturam Sacram, Lyon (Pelagaud), t. II, p. 709; OCR do archive.org, não conferido na imagem)", "texto": "«Davi dividiu os sacerdotes não por si mesmo, mas por meio dos dois sumos sacerdotes, Sadoc, descendente de Eleazar, e Aquimelec, descendente de Itamar. Pois cabia ao sumo sacerdote essa distribuição dos sacerdotes, não ao rei. […] «Dividiu as duas famílias entre si por sorteio», para que ninguém pudesse queixar-se de ter sido injustamente posto atrás, ou de que outro tivesse sido preferido por favor; todos foram tratados com igual direito e condição. Por isso o assunto se resolveu por sorte, e a sorte atribuiu a cada um a sua ordem e o seu turno.»", "link": "https://archive.org/details/commentariainscr02lapi", "original": "Divisit, inquam, David non per se, sed per duos Pontifices, scilicet per Sadoc qui erat ex posteris Eleazar, et per Ahimelech qui erat ex posteris Ithamar. Ad Pontificem enim spectabat haec sacerdotum distributio, non ad regem. [...] Porro divisit utrasque inter se familias sortibus, ne quis queri posset se inique postpositum, et alterum ex favore antepositum, sed omnes pari jure et conditione censerentur: quare sorte res acta est, et sors cuique suum ordinem et vicem assignavit."},
+      {"id": "aquino-contra-os-que--24-1-3-as-vinte-e-q", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Contra os que atacam o culto de Deus e a vida religiosa (Contra impugnantes Dei cultum et religionem), parte 2", "passagem": "parte 2, cap. 4 (sobre a pregação confiada a quem não é pároco) (Corpus Thomisticum (texto leonino))", "texto": "«Davi é louvado por ter ampliado o culto de Deus, constituindo vinte e quatro sacerdotes, para que o povo pudesse ser melhor atendido, como se vê em 1 Crônicas 24.»", "link": "https://www.corpusthomisticum.org/oci2.html", "original": "David enim laudatur de hoc quod cultum Dei ampliavit, vigintiquatuor sacerdotes constituendo, ut magis posset populus expediri, ut patet I Paral. XXIV."}
+     ]
+    },
+    {
+     "id": "abias",
+     "titulo": "«A oitava, para Abias»: a classe de Zacarias, pai de João Batista",
+     "versiculos": [3, 4, 5, 10],
+     "itens": [
+      {"id": "teodoreto-1par-24-eleazar-itamar-e-a-classe-de-abias-de-lucas", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário aos Paralipômenos (Quaestiones in I Paralipomena, comentário corrido)", "passagem": "comentário a 1 Cr 24,3-5.10 (as classes e a de Abias) (PG 80, 813 (coluna aproximada, a conferir))", "texto": "«O livro ensinou também que Sadoc, o sumo sacerdote, descendia de Eleazar, e Aquimelec, de Itamar; e que, como se encontraram mais chefes de família descendentes de Eleazar, Davi deu a estes dois lotes entre as classes e um só aos descendentes de Itamar: “Davi os dividiu, diz, entre os filhos de Eleazar, em chefes segundo as casas de seus pais, e os dividiu por sorte.” Dessas classes também o bem-aventurado Lucas faz memória, logo no começo do Evangelho, pois disse que Zacarias era da classe de Abias.»", "link": "https://web.archive.org/web/2024id_/https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Quaestiones%20in%20libros%20Regnorum%20et%20Paralipomenon.pdf", "original": "Ἐδίδαξε δὲ καὶ ὡς Σαδοὺκ ὁ ἀρχιερεὺς τοῦ Ἐλεάζαρ ἀπόγονος ἦν, ὁ δὲ Ἀβιμέλεχ τοῦ Ἰθάμαρ· καὶ ὅτι πλειόνων εὑρεθέντων ἀπὸ τοῦ Ἐλεάζαρ καταγόντων τὸ γένος, δύο μοίρας ἐν ταῖς ἐφημερίαις ἀπένειμε τούτοις, μίαν δὲ τοῖς ἀπὸ τοῦ Ἰθάμαρ· «Διεῖλε γὰρ καὶ αὐτοὺς, φησὶ, Δαβὶδ τοῖς υἱοῖς Ἐλεάζαρ ἄρχοντας κατ' οἴκους πατριῶν αὐτῶν, καὶ διεῖλεν αὐτοὺς ἐν κλήροις.» Τούτων τῶν ἐφημεριῶν καὶ ὁ μακάριος μέμνηται Λουκᾶς ἐν αὐτῇ τῇ τοῦ Εὐαγγελίου ἀρχῇ. Ἔφη γὰρ εἶναι τὸν Ζαχαρίαν ἐξ ἐφημερίας Ἀβιᾶ·"},
+      {"id": "beda-hom-1-13-a-oitava-sorte-abias-e-zacarias", "autor": "São Beda, o Venerável", "sobre": "monge (c. 673–735), Doutor da Igreja", "obra": "Homilias (Homiliae)", "passagem": "livro 1, homilia 13, na vigília de São João Batista (PL 94, 204)", "texto": "«Davi quis que, com o crescimento do culto e da magnificência do templo, crescesse também o número dos que serviam. Convocou, pois, toda a descendência de Aarão, tanto os que vinham de Eleazar como os que vinham de Itamar, e dividiu-os em vinte e quatro partes. De cada uma escolheu um pontífice e mandou que os outros, do sacerdócio menor, que hoje se chama presbiterado, exercessem o ofício; assim, quando um pontífice morresse, o que se tivesse por melhor na sua parte lhe sucederia no pontificado. Dispôs essas partes de modo que cada pontífice, com os sacerdotes a ele sujeitos, servisse durante oito dias, de sábado a sábado. […] A ordem que cada parte havia de observar era decidida por sorte, diante do rei Davi e dos chefes das famílias sacerdotais e levíticas. Na distribuição das sortes, Abias, de cujo turno e linhagem procede Zacarias, ficou em oitavo lugar. E é com razão que o arauto do Novo Testamento, em que se declara ao mundo a glória da ressurreição, nasce no lugar da oitava sorte: porque também o nosso Senhor ressuscitou dos mortos no primeiro dia da semana, que é o oitavo a contar da criação; e a nós, depois das seis idades deste mundo e da sétima, a do repouso das almas na outra vida, promete-se, no fim, a oitava idade, a da ressurreição perpétua.»", "link": "https://mlat.uzh.ch/browser/cps_2.Beda.Homili8", "original": "Volensque ut crescente cultu et magnificentia templi, decus quoque ministerii illius et ministrantium cresceret coetus, convocavit omnem progeniem filiorum Aaron, et eos videlicet qui de Eleazar, et illos qui de Ithamar stirpe descenderant, divisitque hos in partes viginti quatuor, ac de his singulis singulos pontifices eligens, caeteros qui in partibus erant sacerdotii minoris, qui nunc presbyteratus vocatur, officio fungi praecepit, ea videlicet provisione ut dum quilibet pontificum vita decederet, quicunque in ejus parte optimus putaretur, ei in pontificatu succederet. Quas videlicet partes taliter ordinavit ut singuli pontifices cum subjectis sibi sacerdotibus, per octonos dies, hoc est a sabbato usque ad sabbatum, ministrarent. [...] Qui autem ordo partium earumdem servari deberet, missa coram David rege et principibus familiarum sacerdotalium, et Levitarum sorte quaerebatur. In quarum distributione sortium, Abia, de cujus vice et genere Zacharias oritur, octavo loco positus invenitur. Et recte praeco Novi Testamenti, in quo gloria resurrectionis mundo declaratur, loco octavae sortis nascitur: quia et Dominus noster una sabbati, quae est a die conditionis octava, resurrexit a mortuis, et nobis post sex hujus saeculi aetates, ac septimam quietis animarum, quae est in alia vita, octava jam aetas perpetuae resurrectionis in fine promittitur."}
+     ]
+    }
+   ]
+  }
+ }
+}

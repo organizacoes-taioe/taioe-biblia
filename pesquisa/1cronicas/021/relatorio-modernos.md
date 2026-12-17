@@ -1,0 +1,8 @@
+# 1 Cr 21: relatório do grupo modernos
+3 achados.
+- Belarmino, *De amissione gratiae* II,13: 1 Cr 21,1 explica 2 Sm 24,1; o diabo incitou, Deus permitiu (rel. 3).
+- Lourenço de Bríndisi, Sexta-feira da Paixão: a eira de Ornã, o monte Moriá, o Calvário (rel. 2; não cita 1 Cr, refere 2 Sm 24 e 2 Cr 3,1).
+- Tolomeu de Luca (continuador de Tomás, *De regno*): Davi recusa a eira de graça e paga os seiscentos ciclos (rel. 2). Autor novo, não santo; passagem sobre a justiça do rei.
+Pistas, não gravadas: Lourenço (Quaresma, 2.ª-feira): o anjo de espada desembainhada de 21,16 como Cristo no juízo (nota 126, vol. VI); Granada, *Guia de pecadores* I: Deus permitiu a Davi cair na soberba do recenseamento como castigo (OCR em numeros20-modernos/granada, t. 1); Francisco de Sales, *Teótimo* X,13: Davi castigado pelo único pecado venial do recenseamento; Newman PPS 2,29 já publicado em 2 Sm 24. Tomás cita 2 Sm 24, não 1 Cr 21 (publicados). Lápide e Caetano ao cap. 21 só remetem a 2 Sm 24.
+Quem não comenta: Escrivá, Catecismo, Papas.
+Como se procurou (comum aos cinco capítulos): base/ do capítulo; Corpus Thomisticum inteiro (657 páginas baixadas, varridas por 1 Par. 21–25, Asaf, Iditun, Abias, Ornã, Moriá, Salomão, sangue, etc.); Newman (268 sermões do newmanreader: só PPS 2,29, já publicado em 2 Sm 24); Francisco de Sales (20 tomos do archive.org: só o dénombrement de 2 Sm 24 como pecado venial, e 1 Cr 29,20); Antônio de Pádua (80 sermões da DCO: nada); Lourenço de Bríndisi, Belarmino, Granada, Bossuet (cache local); Escrivá (índice e todos os pontos: nenhuma citação de 1 Cr 21–25); Pio XII, Catecismo, Laudis canticum, IGLH. O escriva.org e a web em geral deram pouco. OCR de Lápide e de Lourenço não conferido na imagem.

@@ -1,0 +1,6 @@
+# 1 Cr 22: relatório do grupo modernos
+2 achados.
+- Tomás, *S. Th.* I-II q.102 a.4 ad 2: por que o templo só no tempo de Davi e Salomão, no lugar de Abraão; os gentios cooperam (rel. 2; não cita 1 Cr).
+- Lápide, notas a 22,14-16: Deus dá os meios à obra que manda fazer (rel. 2; OCR).
+Excluído: Tomás, *Super Hebr.* 1,5 (cita 1 Cr 22,10): já publicado em 2 Sm 7. Liturgia: 22,5-19 no Ofício das Leituras da 5.ª-feira da 14.ª semana; a 2.ª leitura não foi verificada. Pista: Lourenço, Mariale (Imaculada Conceição) e Natal (vol. VII) usam 22,5 («a casa deve ser magnífica») para Maria e a Encarnação: alegoria, não gravado. Escrivá não cita 22,13.16.
+Como se procurou (comum aos cinco capítulos): base/ do capítulo; Corpus Thomisticum inteiro (657 páginas baixadas, varridas por 1 Par. 21–25, Asaf, Iditun, Abias, Ornã, Moriá, Salomão, sangue, etc.); Newman (268 sermões do newmanreader: só PPS 2,29, já publicado em 2 Sm 24); Francisco de Sales (20 tomos do archive.org: só o dénombrement de 2 Sm 24 como pecado venial, e 1 Cr 29,20); Antônio de Pádua (80 sermões da DCO: nada); Lourenço de Bríndisi, Belarmino, Granada, Bossuet (cache local); Escrivá (índice e todos os pontos: nenhuma citação de 1 Cr 21–25); Pio XII, Catecismo, Laudis canticum, IGLH. O escriva.org e a web em geral deram pouco. OCR de Lápide e de Lourenço não conferido na imagem.
