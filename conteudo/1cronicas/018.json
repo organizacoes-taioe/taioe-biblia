@@ -1,7 +1,7 @@
 {
  "livro": "1cronicas",
  "cap": 18,
- "estado": "em preparo",
+ "estado": "em revisão",
  "atualizado": "2026-12-17",
  "trechos": [
   {"id": "1", "titulo": "As vitórias de Davi", "de": 1},
@@ -29,5 +29,18 @@
   {"v": 17, "t": "Banaías, filho de Joiada, comandava os cereteus e os feleteus; e os filhos de Davi eram os primeiros ao lado do rei."}
  ],
  "notas": [],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "despojos",
+     "titulo": "Os despojos das nações consagrados ao Senhor",
+     "versiculos": [11],
+     "itens": [
+      {"id": "rabano-par-1-18-11-os-despojos-consagrados-ao-senhor", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentários aos Paralipômenos (Commentaria in Paralipomena)", "passagem": "livro I (= 1 Crônicas), cap. 18, sobre o v. 11 (PL 109, 369C–D)", "texto": "«“O rei Davi consagrou ao Senhor também todos os vasos de ouro, de prata e de bronze, com a prata e o ouro que tinha tomado de todas as nações: tanto de Edom e de Moab e dos amonitas como dos filisteus e de Amalec.” Que significa que Davi tenha santificado ao Senhor os vasos de ouro, de prata e de bronze que tomara de todas as nações, senão que Cristo santifica ao Senhor todos os que chama de todas as nações à sua fé? Uns são como o ouro, isto é, brilhantes pelo sentido espiritual; outros, como a prata, isto é, resplandecentes pelo brilho da eloquência; outros, ainda, como o bronze, que ressoa pela pregação divina. Para que, no tabernáculo do Senhor, cada um fielmente em seu lugar, exerça para sempre o seu ministério com toda a dignidade.»", "link": "https://mlat.uzh.ch/browser/cps_2.RabMau.CoInPa", "original": "Sed et omnia vasa aurea et argentea et aenea consecravit rex David Domino, cum argento et auro quod tulerat ex universis gentibus, tam de Idumaea et Moab et filiis Ammon, quam de Philisthiim et Amalech. Quid autem significat, quod David vasa aurea, argentea et aerea, quae tulerat de universis gentibus, sanctificavit Domino? nisi quod Christus omnes, quos de universis gentibus convocat ad fidem suam, alios auri loco, hoc est, sensu spirituali praeclaros; alios argenti, hoc est, eloquentiae nitore splendentes; alios vero praedicatione divina sonores sanctificat Domino, ut in ejus tabernaculo fideliter discernentes, ipsius ministerio in aeternum decentissime perfungantur."}
+     ]
+    }
+   ]
+  }
+ }
 }

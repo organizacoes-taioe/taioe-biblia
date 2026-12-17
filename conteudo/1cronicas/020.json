@@ -1,7 +1,7 @@
 {
  "livro": "1cronicas",
  "cap": 20,
- "estado": "em preparo",
+ "estado": "em revisão",
  "atualizado": "2026-12-17",
  "trechos": [
   {"id": "1", "titulo": "A tomada de Rabá", "de": 1},
@@ -23,5 +23,38 @@
   {"id": "n01", "v": 1, "texto": "Entre esta frase e a seguinte, 2 Samuel 11–12 conta o pecado de Davi com Betsabé e a morte de Urias, que o cronista não narra.", "origem": "projeto antigo, encurtada"},
   {"id": "n02", "v": 4, "texto": "Os Refaim eram, segundo a tradição, um povo de gigantes, antigos habitantes da terra.", "origem": "projeto antigo, encurtada"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "sossego",
+     "titulo": "«Davi ficou em Jerusalém»: o perigo do sossego depois da guerra",
+     "versiculos": [1],
+     "itens": [
+      {"id": "crisostomo-expos-sl-9-davi-e-o-descanso-depois-da-guerra", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Comentário aos Salmos (Expositiones in Psalmos), sobre o Salmo 9", "passagem": "sobre o Sl 9,14 (LXX) (PG 55, 131)", "texto": "«Precisamos sempre da providência de Deus, mas sobretudo quando nos vemos livres dos males. Pois a essa guerra sucede outra, mais dura que a primeira: a do descuido e da presunção; e então o diabo sopra com mais força. […] Também Davi, livre das provações do tempo de Saul e dos outros inimigos, quando gozou de sossego, sofreu uma guerra mais dura, a do desejo desregrado, que o castigou ainda mais. Por isso é sobretudo então que devemos temer: quando nos vemos livres das provações.»", "link": "https://web.archive.org/web/2024id_/https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/Expositiones%20in%20Psalmos.pdf", "original": "Ἀεὶ μὲν γὰρ δεόμεθα τῆς τοῦ Θεοῦ προνοίας, μάλιστα δὲ ἐν τῇ τῶν κακῶν ἀπαλλαγῇ. Ἕτερος γὰρ διαδέχεται πόλεμος τοῦ προτέρου χαλεπώτερος, ὁ τῆς ῥᾳθυμίας, ὁ τῆς ἀπονοίας· καὶ σφοδρότερον τότε ὁ διάβολος πνεῖ. [...] Καὶ ὁ Δαυῒδ ἐπὶ τοῦ Σαοὺλ ἀπαλλαγεὶς τῶν δεινῶν καὶ τῶν ἄλλων πολεμίων, ἐπειδὴ ἀνέσεως ἀπέλαυσε, χαλεπώτερον ὑπέστη πόλεμον, τὸν τῆς ἀκολάστου ἐπιθυμίας, ὃς δὴ καὶ μειζόνως αὐτὸν ἐκόλασε. Διὸ δὴ μάλιστα τότε χρὴ φοβεῖσθαι, ὅταν τῶν δεινῶν ἀπαλλαγῶμεν."}
+     ]
+    },
+    {
+     "id": "coroa",
+     "titulo": "A coroa tirada do rei inimigo e posta na cabeça de Davi",
+     "versiculos": [1, 2],
+     "itens": [
+      {"id": "ruperto-div-off-11-1-os-generais-e-a-coroa-do-rei", "autor": "Ruperto de Deutz", "sobre": "abade beneditino (c. 1075–1129), teólogo", "obra": "Sobre os ofícios divinos (De divinis officiis)", "passagem": "livro XI, cap. 1 (PL 170, 293)", "texto": "«Assim começou a espalhar-se pela terra o nome da fortaleza do Senhor, combatendo os chefes do grande rei Davi, que é Cristo (ele ausente em corpo, mas dirigindo e dispondo, pela presença da sua divindade, toda a marcha da guerra), e esforçando-se com sumo cuidado os seus fidelíssimos generais, enquanto se toma a cidade inimiga, para que a vitória seja atribuída não ao nome deles, mas ao dele. […] Disto se diz que ele tomou da cabeça do rei deles o diadema, e este foi posto na cabeça de Davi. […] Assim o nosso Davi tirou o culto dos ídolos e, dos grandes príncipes que os adoravam, como que do diadema deles coroou a si e à sua Igreja. Por isso diz à sua Igreja no Cântico: “Serás coroada desde o cimo do Amana, do vértice do Sanir e do Hermon, dos covis dos leões, dos montes dos leopardos.”»", "link": "https://mlat.uzh.ch/browser/cps_2.RupTui.DeDiOf3", "original": "Sicque coepit innotescere terris fortitudinis nomen Domini, propugnantibus magni David regis Christi ducibus, ipso quidem corporaliter absente, sed per divinitatis praesentiam totam belli summam regente ac disponente, summaque cura nitentibus fidissimis ejus ducibus, dum capitur civitas adversa, ut non suo, sed ejus nomini ascribatur victoria [...] De quo et subditur quia tulit diadema regis eorum de capite ejus, et impositum est super caput David. [...] Sic utique cultum idolorum tulit noster David, et de summis principibus illa colentibus, tanquam quam de diademate illorum se atque Ecclesiam suam coronavit. Unde eidem Ecclesiae suae dicit in canticis: « Coronaberis de capite Amana, de vertice Sanir et Hermon, de cubilibus leonum, de montibus pardorum. »"}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "gigantes",
+     "titulo": "Os gigantes que caíram pela mão de Davi e dos seus servos",
+     "versiculos": [4, 5, 6, 7, 8],
+     "itens": [
+      {"id": "rabano-par-1-20-8-os-gigantes-e-a-guerra-de-cristo", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentários aos Paralipômenos (Commentaria in Paralipomena)", "passagem": "livro I (= 1 Crônicas), cap. 20, sobre os vv. 4-8 (PL 109, 374D–375A)", "texto": "«Note-se que nas Crônicas a Escritura enumera três guerras principais de Davi contra os filisteus, e nos Reis, quatro. […] Que significam estas guerras de Davi e dos seus servos contra os filisteus, senão a guerra de Cristo, que em todo o tempo desta vida se trava sem cessar, nos seus membros, contra todos os incrédulos deste século e contra as maldades espirituais? Pois, por mais que se levante contra a Igreja de Deus a arrogância do mundo ou a insolência dos maus, todo o poder dos adversários cede ao verdadeiro Davi, isto é, a Cristo rei, que manda e dispõe as batalhas dos seus servos: todos os adversários são vencidos, prostrados e reduzidos a nada. Por isso diz o Salmista, em nome da Igreja: “Vã é a salvação do homem. Em Deus faremos proezas, e ele reduzirá a nada os que nos oprimem.”»", "link": "https://mlat.uzh.ch/browser/cps_2.RabMau.CoInPa", "original": "Et notandum quod in Paralipomenon tria bella principalia David contra Philistaeos Scriptura numerat, in Regum vero quatuor. [...] Quid quatuor bella ista David et servorum ejus contra Palaestinos significant, nisi bellum Christi, quod omni tempore istius vitae in membris suis contra perfidos quosque istius saeculi, et contra spiritales nequitias incessanter agitur? Licet enim fastus mundanus, vel protervitas malignorum se erigat contra Ecclesiam Dei Christi, omnis tamen principatus adversariorum, vero David, hoc est, rege Christo imperante, ac praelia servorum suorum disponente, cedit, et omnes adversarii vincuntur, prosternuntur atque ad nihilum rediguntur. Unde Psalmista ex persona Ecclesiae confidenter dicit: Vana salus hominis. In Deo faciemus virtutem, et ipse ad nihilum deducet tribulantes nos."}
+     ]
+    }
+   ]
+  }
+ }
 }
