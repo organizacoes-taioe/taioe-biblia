@@ -4,134 +4,36 @@
  "estado": "em preparo",
  "atualizado": "2026-12-18",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "A profecia de Azarias",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "A reforma de Asa",
-   "de": 8
-  }
+  {"id": "1", "titulo": "A profecia de Azarias", "de": 1},
+  {"id": "2", "titulo": "A reforma de Asa", "de": 8}
  ],
  "texto": [
-  {
-   "s": "A profecia de Azarias"
-  },
-  {
-   "v": 1,
-   "t": "O Espírito de Deus veio sobre Azarias, filho de Oded,"
-  },
-  {
-   "v": 2,
-   "t": "que saiu ao encontro de Asa e lhe disse: Ouvi-me, Asa e todo o Judá e Benjamim! O Senhor está convosco enquanto estais com ele. Se o buscardes, ele se deixará encontrar por vós; mas, se o abandonardes, ele vos abandonará."
-  },
-  {
-   "v": 3,
-   "t": "Durante muito tempo, Israel esteve sem o Deus verdadeiro, sem sacerdote que o ensinasse e sem lei."
-  },
-  {
-   "v": 4,
-   "t": "Mas na sua angústia voltaram-se para o Senhor, Deus de Israel, buscaram-no, e ele se deixou encontrar por eles."
-  },
-  {
-   "v": 5,
-   "t": "Naqueles tempos, não havia paz para quem saía nem para quem entrava, mas grandes perturbações pesavam sobre todos os habitantes das terras."
-  },
-  {
-   "v": 6,
-   "t": "Uma nação era esmagada por outra, e uma cidade por outra, porque Deus os perturbava com toda espécie de angústias."
-  },
-  {
-   "v": 7,
-   "t": "Mas vós, sede fortes e não deixeis cair os braços, porque o vosso trabalho terá a sua recompensa."
-  },
-  {
-   "s": "A reforma de Asa"
-  },
-  {
-   "v": 8,
-   "t": "Quando Asa ouviu estas palavras e esta profecia, cobrou ânimo e fez desaparecer os ídolos abomináveis de toda a terra de Judá e de Benjamim e das cidades que tinha tomado na montanha de Efraim; e restaurou o altar do Senhor que estava diante do vestíbulo do Senhor.",
-   "np": 1
-  },
-  {
-   "v": 9,
-   "t": "Reuniu todo o Judá e Benjamim, e com eles os que tinham vindo de Efraim, de Manassés e de Simeão; porque muitos de Israel tinham passado para o seu lado, vendo que o Senhor seu Deus estava com ele."
-  },
-  {
-   "v": 10,
-   "t": "Reuniram-se em Jerusalém no terceiro mês do décimo quinto ano do reinado de Asa."
-  },
-  {
-   "v": 11,
-   "t": "Naquele dia ofereceram ao Senhor, do despojo que tinham trazido, setecentos bois e sete mil ovelhas."
-  },
-  {
-   "v": 12,
-   "t": "E comprometeram-se, por uma aliança, a buscar o Senhor, Deus de seus pais, de todo o coração e de toda a alma;"
-  },
-  {
-   "v": 13,
-   "t": "e todo aquele que não buscasse o Senhor, Deus de Israel, seria morto, pequeno ou grande, homem ou mulher."
-  },
-  {
-   "v": 14,
-   "t": "Juraram ao Senhor em alta voz, com aclamações, ao som das trombetas e das cornetas."
-  },
-  {
-   "v": 15,
-   "t": "Todo o Judá alegrou-se com o juramento, porque tinham jurado de todo o coração e o tinham buscado com toda a vontade, e ele se deixou encontrar por eles. E o Senhor lhes deu descanso de todos os lados."
-  },
-  {
-   "v": 16,
-   "t": "O rei Asa chegou a destituir sua avó Maaca da dignidade de rainha-mãe, porque ela tinha feito um ídolo abominável para Aserá. Asa abateu o ídolo, despedaçou-o e o queimou na torrente do Cedron.",
-   "np": 1
-  },
-  {
-   "v": 17,
-   "t": "Mas os lugares altos não foram suprimidos de Israel; contudo o coração de Asa foi íntegro durante toda a sua vida."
-  },
-  {
-   "v": 18,
-   "t": "Levou para a casa de Deus as coisas que seu pai tinha consagrado e as que ele mesmo tinha consagrado: prata, ouro e objetos."
-  },
-  {
-   "v": 19,
-   "t": "E não houve guerra até o trigésimo quinto ano do reinado de Asa."
-  }
+  {"s": "A profecia de Azarias"},
+  {"v": 1, "t": "O Espírito de Deus veio sobre Azarias, filho de Oded,"},
+  {"v": 2, "t": "que saiu ao encontro de Asa e lhe disse: Ouvi-me, Asa e todo o Judá e Benjamim! O Senhor está convosco enquanto estais com ele. Se o buscardes, ele se deixará encontrar por vós; mas, se o abandonardes, ele vos abandonará."},
+  {"v": 3, "t": "Durante muito tempo, Israel esteve sem o Deus verdadeiro, sem sacerdote que o ensinasse e sem lei."},
+  {"v": 4, "t": "Mas na sua angústia voltaram-se para o Senhor, Deus de Israel, buscaram-no, e ele se deixou encontrar por eles."},
+  {"v": 5, "t": "Naqueles tempos, não havia paz para quem saía nem para quem entrava, mas grandes perturbações pesavam sobre todos os habitantes das terras."},
+  {"v": 6, "t": "Uma nação era esmagada por outra, e uma cidade por outra, porque Deus os perturbava com toda espécie de angústias."},
+  {"v": 7, "t": "Mas vós, sede fortes e não deixeis cair os braços, porque o vosso trabalho terá a sua recompensa."},
+  {"s": "A reforma de Asa"},
+  {"v": 8, "t": "Quando Asa ouviu estas palavras e a profecia do profeta Oded, cobrou ânimo e fez desaparecer os ídolos abomináveis de toda a terra de Judá e de Benjamim e das cidades que tinha tomado na montanha de Efraim; e restaurou o altar do Senhor que estava diante do vestíbulo do Senhor."},
+  {"v": 9, "t": "Reuniu todo o Judá e Benjamim, e os que, vindos de Efraim, de Manassés e de Simeão, moravam com eles; porque muitos de Israel tinham passado para o seu lado, vendo que o Senhor seu Deus estava com ele."},
+  {"v": 10, "t": "Reuniram-se em Jerusalém no terceiro mês do décimo quinto ano do reinado de Asa."},
+  {"v": 11, "t": "Naquele dia ofereceram ao Senhor, do despojo que tinham trazido, setecentos bois e sete mil ovelhas."},
+  {"v": 12, "t": "E comprometeram-se, por uma aliança, a buscar o Senhor, Deus de seus pais, de todo o coração e de toda a alma;"},
+  {"v": 13, "t": "e todo aquele que não buscasse o Senhor, Deus de Israel, seria morto, pequeno ou grande, homem ou mulher."},
+  {"v": 14, "t": "Juraram ao Senhor em alta voz, com aclamações, ao som das trombetas e das cornetas."},
+  {"v": 15, "t": "Todo o Judá alegrou-se com o juramento, porque tinham jurado de todo o coração e o tinham buscado com toda a vontade, e ele se deixou encontrar por eles. E o Senhor lhes deu descanso de todos os lados."},
+  {"v": 16, "t": "O rei Asa chegou a destituir sua mãe Maaca da dignidade de rainha-mãe, porque ela tinha feito um ídolo abominável para Aserá. Asa abateu o ídolo, despedaçou-o e o queimou na torrente do Cedron.", "np": 1},
+  {"v": 17, "t": "Mas os lugares altos não foram suprimidos de Israel; contudo o coração de Asa foi íntegro durante toda a sua vida."},
+  {"v": 18, "t": "Levou para a casa de Deus as coisas que seu pai tinha consagrado e as que ele mesmo tinha consagrado: prata, ouro e objetos."},
+  {"v": 19, "t": "E não houve guerra até o trigésimo quinto ano do reinado de Asa."}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 2,
-   "texto": "É o princípio que o cronista aplica a toda a história dos reis de Judá.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 3,
-   "texto": "Talvez uma alusão ao tempo dos juízes, ou ao reino do Norte; Oseias usará palavras semelhantes (Oseias 3,4).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 10,
-   "texto": "O terceiro mês é o da festa das Semanas, que a tradição judaica ligou à aliança do Sinai: a renovação da aliança acontece nesse tempo.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n04",
-   "v": 13,
-   "texto": "A dureza da pena reflete a lei antiga contra a idolatria (Deuteronômio 13,7-10; 17,2-7).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n05",
-   "v": 16,
-   "texto": "À letra, sua mãe; ver 1 Reis 15,10 e a nota.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 8, "texto": "Nota do tradutor: o texto hebraico diz aqui «Oded», que em 15,1 é o pai de Azarias.", "origem": "nova", "apos": "Oded"},
+  {"id": "n02", "v": 10, "texto": "O terceiro mês é o da festa das Semanas, a festa da colheita, cinquenta dias depois da Páscoa.", "origem": "projeto antigo, revista"},
+  {"id": "n03", "v": 16, "texto": "Maaca era mãe de Abias e avó de Asa; «mãe» é aqui o título da rainha-mãe, que ela conservou.", "origem": "projeto antigo, revista (como 1 Rs 15,10)"}
  ],
  "comentarios": {}
 }

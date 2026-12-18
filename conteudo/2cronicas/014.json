@@ -4,108 +4,29 @@
  "estado": "em preparo",
  "atualizado": "2026-12-18",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "Asa, rei de Judá",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "A vitória sobre Zara, o etíope",
-   "de": 8
-  }
+  {"id": "1", "titulo": "Asa, rei de Judá", "de": 1},
+  {"id": "2", "titulo": "A vitória sobre Zara, o etíope", "de": 8}
  ],
  "texto": [
-  {
-   "s": "Asa, rei de Judá"
-  },
-  {
-   "v": 1,
-   "t": "Asa fez o que é bom e reto aos olhos do Senhor seu Deus. Suprimiu os altares estrangeiros e os lugares altos,"
-  },
-  {
-   "v": 2,
-   "t": "quebrou as estelas e cortou os postes sagrados;"
-  },
-  {
-   "v": 3,
-   "t": "e ordenou a Judá que buscasse o Senhor, Deus de seus pais, e praticasse a lei e os mandamentos."
-  },
-  {
-   "v": 4,
-   "t": "Suprimiu de todas as cidades de Judá os lugares altos e os altares de incenso; e o reino esteve em paz sob ele."
-  },
-  {
-   "v": 5,
-   "t": "Construiu cidades fortificadas em Judá, porque a terra estava em paz e não houve guerra contra ele naqueles anos, pois o Senhor lhe deu descanso.",
-   "np": 1
-  },
-  {
-   "v": 6,
-   "t": "Disse a Judá: Construamos estas cidades e cerquemo-las de muralhas, torres, portas e ferrolhos, enquanto a terra ainda está livre de guerras; porque buscamos o Senhor nosso Deus, e ele nos buscou e nos deu descanso de todos os lados. Construíram, pois, e prosperaram."
-  },
-  {
-   "v": 7,
-   "t": "Asa tinha um exército de trezentos mil homens de Judá, que traziam escudo grande e lança, e duzentos e oitenta mil de Benjamim, que traziam escudo pequeno e atiravam com o arco; todos eram guerreiros valentes."
-  },
-  {
-   "s": "A vitória sobre Zara, o etíope"
-  },
-  {
-   "v": 8,
-   "t": "Zara, o etíope, saiu contra eles com um exército de um milhão de homens e trezentos carros, e chegou até Maresa.",
-   "np": 1
-  },
-  {
-   "v": 9,
-   "t": "Asa saiu ao seu encontro, e dispuseram-se em linha de batalha no vale que fica ao norte de Maresa."
-  },
-  {
-   "v": 10,
-   "t": "Asa invocou o Senhor seu Deus e disse: Senhor, ninguém como tu socorre o fraco diante do forte. Ajuda-nos, Senhor nosso Deus, porque em ti nos apoiamos e em teu nome viemos contra esta multidão. Senhor, tu és o nosso Deus: que nenhum homem prevaleça contra ti!"
-  },
-  {
-   "v": 11,
-   "t": "O Senhor derrotou os etíopes diante de Asa e de Judá, e os etíopes fugiram."
-  },
-  {
-   "v": 12,
-   "t": "Asa e o povo que estava com ele os perseguiram até Gerara; e caíram tantos etíopes que não restou deles nenhum com vida, porque foram destroçados diante do Senhor e do seu exército. E levaram um despojo muito grande."
-  },
-  {
-   "v": 13,
-   "t": "Atacaram todas as cidades em volta de Gerara, porque o terror do Senhor tinha caído sobre elas; e saquearam todas as cidades, porque havia nelas muito despojo."
-  },
-  {
-   "v": 14,
-   "t": "Atacaram também os acampamentos dos pastores e levaram ovelhas e camelos em grande quantidade. Depois voltaram para Jerusalém."
-  }
+  {"s": "Asa, rei de Judá"},
+  {"v": 1, "t": "Asa fez o que é bom e reto aos olhos do Senhor seu Deus."},
+  {"v": 2, "t": "Suprimiu os altares estrangeiros e os lugares altos, quebrou as estelas e cortou os postes sagrados;"},
+  {"v": 3, "t": "e ordenou a Judá que buscasse o Senhor, Deus de seus pais, e praticasse a lei e os mandamentos."},
+  {"v": 4, "t": "Suprimiu de todas as cidades de Judá os lugares altos e os altares de incenso; e o reino esteve em paz sob ele."},
+  {"v": 5, "t": "Construiu cidades fortificadas em Judá, porque a terra estava em paz e não houve guerra contra ele naqueles anos, pois o Senhor lhe deu descanso.", "np": 1},
+  {"v": 6, "t": "Disse a Judá: Construamos estas cidades e cerquemo-las de muralhas, torres, portas e ferrolhos, enquanto a terra ainda está à nossa disposição; porque buscamos o Senhor nosso Deus; nós o buscamos, e ele nos deu descanso de todos os lados. Construíram, pois, e prosperaram."},
+  {"v": 7, "t": "Asa tinha um exército de trezentos mil homens de Judá, que traziam escudo grande e lança, e duzentos e oitenta mil de Benjamim, que traziam escudo pequeno e atiravam com o arco; todos eram guerreiros valentes."},
+  {"s": "A vitória sobre Zara, o etíope"},
+  {"v": 8, "t": "Zara, o etíope, saiu contra eles com um exército de um milhão de homens e trezentos carros, e chegou até Maresa."},
+  {"v": 9, "t": "Asa saiu ao seu encontro, e dispuseram-se em linha de batalha no vale de Sefata, junto de Maresa."},
+  {"v": 10, "t": "Asa invocou o Senhor seu Deus e disse: Senhor, não há outro como tu para socorrer, entre o forte e o fraco. Ajuda-nos, Senhor nosso Deus, porque em ti nos apoiamos e em teu nome viemos contra esta multidão. Senhor, tu és o nosso Deus: que nenhum homem prevaleça contra ti!"},
+  {"v": 11, "t": "O Senhor derrotou os etíopes diante de Asa e de Judá, e os etíopes fugiram."},
+  {"v": 12, "t": "Asa e o povo que estava com ele os perseguiram até Gerara; e caíram tantos etíopes que não restou deles nenhum com vida, porque foram destroçados diante do Senhor e do seu exército. E levaram um despojo muito grande."},
+  {"v": 13, "t": "Atacaram todas as cidades em volta de Gerara, porque o terror do Senhor tinha caído sobre elas; e saquearam todas as cidades, porque havia nelas muito despojo."},
+  {"v": 14, "t": "Atacaram também os acampamentos dos pastores e levaram ovelhas e camelos em grande quantidade. Depois voltaram para Jerusalém."}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 4,
-   "texto": "Segundo 15,17 e 1 Reis 15,14, os lugares altos não foram suprimidos: talvez se trate aqui dos santuários pagãos.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 6,
-   "texto": "E ele nos buscou: assim a Nova Vulgata, com a versão grega; o hebraico repete: nós o buscamos.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 8,
-   "texto": "Zara, o etíope, ou cuchita: talvez um chefe das tribos do sul, a serviço do Egito.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n04",
-   "v": 9,
-   "texto": "Ao norte de Maresa: assim a Nova Vulgata, com a versão grega; o hebraico diz no vale de Sefata, junto de Maresa.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 8, "texto": "Etíope: de Cuch, a terra ao sul do Egito.", "origem": "projeto antigo, encurtada", "apos": "etíope"}
  ],
  "comentarios": {}
 }

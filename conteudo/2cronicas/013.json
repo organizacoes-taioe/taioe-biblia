@@ -4,171 +4,41 @@
  "estado": "em preparo",
  "atualizado": "2026-12-18",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "Abias, rei de Judá",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "O discurso de Abias",
-   "de": 4
-  },
-  {
-   "id": "3",
-   "titulo": "A vitória de Judá",
-   "de": 13
-  }
+  {"id": "1", "titulo": "Abias, rei de Judá", "de": 1},
+  {"id": "2", "titulo": "O discurso de Abias", "de": 4},
+  {"id": "3", "titulo": "A vitória de Judá", "de": 13}
  ],
  "texto": [
-  {
-   "s": "Abias, rei de Judá"
-  },
-  {
-   "v": 1,
-   "t": "No décimo oitavo ano do rei Jeroboão, Abias começou a reinar sobre Judá."
-  },
-  {
-   "v": 2,
-   "t": "Reinou três anos em Jerusalém. Sua mãe chamava-se Micaia, filha de Uriel, de Gabaá. Houve guerra entre Abias e Jeroboão."
-  },
-  {
-   "v": 3,
-   "t": "Abias entrou em combate com um exército de valentes guerreiros, quatrocentos mil homens escolhidos; e Jeroboão dispôs-se em linha de batalha contra ele com oitocentos mil homens escolhidos, guerreiros valentes."
-  },
-  {
-   "s": "O discurso de Abias"
-  },
-  {
-   "v": 4,
-   "t": "Abias subiu ao monte Semaraim, que está na montanha de Efraim, e disse: Ouvi-me, Jeroboão e todo o Israel!",
-   "np": 1
-  },
-  {
-   "v": 5,
-   "t": "Não sabeis que o Senhor, Deus de Israel, deu para sempre a Davi o reino sobre Israel, a ele e aos seus filhos, por uma aliança de sal?"
-  },
-  {
-   "v": 6,
-   "t": "Mas Jeroboão, filho de Nabat, servo de Salomão, filho de Davi, levantou-se e revoltou-se contra o seu senhor."
-  },
-  {
-   "v": 7,
-   "t": "Juntaram-se a ele homens sem valor, gente perversa, que se impuseram a Roboão, filho de Salomão, quando Roboão era jovem e de coração tímido, e não pôde resistir-lhes."
-  },
-  {
-   "v": 8,
-   "t": "E agora pensais poder resistir ao reino do Senhor, que está nas mãos dos filhos de Davi, porque sois uma grande multidão e tendes convosco os bezerros de ouro que Jeroboão vos fez como deuses."
-  },
-  {
-   "v": 9,
-   "t": "Não expulsastes os sacerdotes do Senhor, os filhos de Aarão, e os levitas, e não fizestes para vós sacerdotes como os povos das outras terras? Qualquer um que venha com um novilho e sete carneiros para ser consagrado torna-se sacerdote dos que não são deuses."
-  },
-  {
-   "v": 10,
-   "t": "Mas, quanto a nós, o Senhor é o nosso Deus, e não o abandonamos; os sacerdotes que servem ao Senhor são filhos de Aarão, e os levitas estão no seu serviço."
-  },
-  {
-   "v": 11,
-   "t": "Oferecem ao Senhor holocaustos todas as manhãs e todas as tardes, e o incenso aromático; põem os pães sobre a mesa pura e acendem todas as tardes o candelabro de ouro com as suas lâmpadas. Porque nós guardamos os mandamentos do Senhor nosso Deus, e vós o abandonastes."
-  },
-  {
-   "v": 12,
-   "t": "Vede: Deus está conosco, à nossa frente, e os seus sacerdotes com as trombetas de guerra, para tocarem o alarme contra vós. Filhos de Israel, não combatais contra o Senhor, Deus de vossos pais, porque não tereis êxito!"
-  },
-  {
-   "s": "A vitória de Judá"
-  },
-  {
-   "v": 13,
-   "t": "Jeroboão, porém, tinha mandado uma emboscada dar a volta para atacá-los pela retaguarda; assim, eles estavam diante de Judá, e a emboscada por trás.",
-   "np": 1
-  },
-  {
-   "v": 14,
-   "t": "Quando os de Judá se voltaram, viram que tinham de combater pela frente e pela retaguarda. Clamaram ao Senhor, e os sacerdotes tocaram as trombetas."
-  },
-  {
-   "v": 15,
-   "t": "Os homens de Judá deram o grito de guerra; e, quando os homens de Judá gritaram, Deus derrotou Jeroboão e todo o Israel diante de Abias e de Judá."
-  },
-  {
-   "v": 16,
-   "t": "Os filhos de Israel fugiram diante de Judá, e Deus os entregou nas suas mãos."
-  },
-  {
-   "v": 17,
-   "t": "Abias e o seu povo infligiram-lhes uma grande derrota: caíram mortos de Israel quinhentos mil homens escolhidos."
-  },
-  {
-   "v": 18,
-   "t": "Assim os filhos de Israel foram humilhados naquele tempo, e os filhos de Judá prevaleceram, porque se tinham apoiado no Senhor, Deus de seus pais."
-  },
-  {
-   "v": 19,
-   "t": "Abias perseguiu Jeroboão e tomou-lhe algumas cidades: Betel e as suas aldeias, Jesana e as suas aldeias, Efron e as suas aldeias."
-  },
-  {
-   "v": 20,
-   "t": "Jeroboão não recuperou mais as suas forças durante a vida de Abias; o Senhor o feriu, e ele morreu."
-  },
-  {
-   "v": 21,
-   "t": "Abias, porém, fortaleceu-se; tomou catorze mulheres e gerou vinte e dois filhos e dezesseis filhas.",
-   "np": 1
-  },
-  {
-   "v": 22,
-   "t": "O resto dos feitos de Abias, o seu procedimento e as suas palavras estão escritos no comentário do profeta Ado."
-  },
-  {
-   "v": 23,
-   "t": "Abias adormeceu com seus pais, e o sepultaram na Cidade de Davi; e seu filho Asa reinou em seu lugar. No seu tempo, a terra ficou em paz durante dez anos."
-  }
+  {"s": "Abias, rei de Judá"},
+  {"v": 1, "t": "No décimo oitavo ano do rei Jeroboão, Abias começou a reinar sobre Judá."},
+  {"v": 2, "t": "Reinou três anos em Jerusalém. Sua mãe chamava-se Micaia, filha de Uriel, de Gabaá. Houve guerra entre Abias e Jeroboão."},
+  {"v": 3, "t": "Abias entrou em combate com um exército de valentes guerreiros, quatrocentos mil homens escolhidos; e Jeroboão dispôs-se em linha de batalha contra ele com oitocentos mil homens escolhidos, guerreiros valentes."},
+  {"s": "O discurso de Abias"},
+  {"v": 4, "t": "Abias pôs-se de pé no alto do monte Semaraim, que está na montanha de Efraim, e disse: Ouvi-me, Jeroboão e todo o Israel!"},
+  {"v": 5, "t": "Não sabeis que o Senhor, Deus de Israel, deu para sempre a Davi o reino sobre Israel, a ele e aos seus filhos, por uma aliança de sal?"},
+  {"v": 6, "t": "Mas Jeroboão, filho de Nabat, servo de Salomão, filho de Davi, levantou-se e revoltou-se contra o seu senhor."},
+  {"v": 7, "t": "Juntaram-se a ele homens sem valor, gente perversa, que se impuseram a Roboão, filho de Salomão, quando Roboão era jovem e de coração tímido, e não pôde resistir-lhes."},
+  {"v": 8, "t": "E agora pensais poder resistir ao reino do Senhor, que está nas mãos dos filhos de Davi, porque sois uma grande multidão e tendes convosco os bezerros de ouro que Jeroboão vos fez como deuses."},
+  {"v": 9, "t": "Não expulsastes os sacerdotes do Senhor, os filhos de Aarão, e os levitas, e não fizestes para vós sacerdotes como os povos das outras terras? Qualquer um que venha com um novilho e sete carneiros para ser consagrado torna-se sacerdote do que não é deus."},
+  {"v": 10, "t": "Mas, quanto a nós, o Senhor é o nosso Deus, e não o abandonamos; os sacerdotes que servem ao Senhor são filhos de Aarão, e os levitas estão no seu serviço."},
+  {"v": 11, "t": "Oferecem ao Senhor holocaustos todas as manhãs e todas as tardes, e o incenso aromático; põem os pães sobre a mesa pura e acendem todas as tardes o candelabro de ouro com as suas lâmpadas. Porque nós guardamos os mandamentos do Senhor nosso Deus, e vós o abandonastes."},
+  {"v": 12, "t": "Vede: Deus está conosco, à nossa frente, e os seus sacerdotes com as trombetas de guerra, para tocarem o alarme contra vós. Filhos de Israel, não combatais contra o Senhor, Deus de vossos pais, porque não tereis êxito!"},
+  {"s": "A vitória de Judá"},
+  {"v": 13, "t": "Jeroboão, porém, tinha mandado uma emboscada dar a volta para atacá-los pela retaguarda; assim, eles estavam diante de Judá, e a emboscada por trás."},
+  {"v": 14, "t": "Quando os de Judá se voltaram, viram que tinham de combater pela frente e pela retaguarda. Clamaram ao Senhor, e os sacerdotes tocaram as trombetas."},
+  {"v": 15, "t": "Os homens de Judá deram o grito de guerra; e, quando os homens de Judá gritaram, Deus derrotou Jeroboão e todo o Israel diante de Abias e de Judá."},
+  {"v": 16, "t": "Os filhos de Israel fugiram diante de Judá, e Deus os entregou nas suas mãos."},
+  {"v": 17, "t": "Abias e o seu povo infligiram-lhes uma grande derrota: caíram mortos de Israel quinhentos mil homens escolhidos."},
+  {"v": 18, "t": "Assim os filhos de Israel foram humilhados naquele tempo, e os filhos de Judá prevaleceram, porque se tinham apoiado no Senhor, Deus de seus pais."},
+  {"v": 19, "t": "Abias perseguiu Jeroboão e tomou-lhe algumas cidades: Betel e as suas aldeias, Jesana e as suas aldeias, Efron e as suas aldeias."},
+  {"v": 20, "t": "Jeroboão não recuperou mais as suas forças durante a vida de Abias; o Senhor o feriu, e ele morreu."},
+  {"v": 21, "t": "Abias, porém, fortaleceu-se; tomou catorze mulheres e gerou vinte e dois filhos e dezesseis filhas.", "np": 1},
+  {"v": 22, "t": "O resto dos feitos de Abias, o seu procedimento e as suas palavras estão escritos no comentário do profeta Ado."},
+  {"v": 23, "t": "Abias adormeceu com seus pais, e o sepultaram na Cidade de Davi; e seu filho Asa reinou em seu lugar. No seu tempo, a terra ficou em paz durante dez anos."}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 2,
-   "texto": "Micaia: em 11,20 e em 1 Reis 15,2, Maaca, filha de Absalão; talvez neta dele, por meio de uma filha casada com Uriel.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 3,
-   "texto": "Números enormes, à maneira do cronista: a vitória virá de Deus, e não do número.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 4,
-   "texto": "O rei de Judá faz um verdadeiro sermão às tribos do Norte: é o cronista que fala por ele.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n04",
-   "v": 5,
-   "texto": "Aliança de sal: aliança inviolável. O sal, que conserva, era sinal de duração e acompanhava os sacrifícios (Levítico 2,13; Números 18,19).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n05",
-   "v": 8,
-   "texto": "O reino do Senhor nas mãos dos filhos de Davi: é o centro da teologia do cronista.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n06",
-   "v": 22,
-   "texto": "Comentário: em hebraico midrash, palavra que designará mais tarde a interpretação das Escrituras.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n07",
-   "v": 23,
-   "texto": "Nas traduções que seguem a numeração grega, este versículo é 14,1, e os versículos do capítulo 14 são numerados de 2 a 15.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 2, "texto": "Em 11,20 a mãe de Abias se chama Maaca, filha de Absalão; talvez fosse neta dele.", "origem": "projeto antigo, encurtada"},
+  {"id": "n02", "v": 5, "texto": "Aliança de sal: aliança que não se rompe. O sal, que conserva, acompanhava os sacrifícios e selava os pactos.", "origem": "projeto antigo, revista", "apos": "sal"}
  ],
  "comentarios": {}
 }
