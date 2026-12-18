@@ -4,152 +4,39 @@
  "estado": "em preparo",
  "atualizado": "2026-12-18",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "Ozias, rei de Judá",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "O orgulho de Ozias",
-   "de": 16
-  }
+  {"id": "1", "titulo": "Ozias, rei de Judá", "de": 1},
+  {"id": "2", "titulo": "O orgulho de Ozias", "de": 16}
  ],
  "texto": [
-  {
-   "s": "Ozias, rei de Judá"
-  },
-  {
-   "v": 1,
-   "t": "Todo o povo de Judá tomou Ozias, que tinha dezesseis anos, e o proclamou rei em lugar de Amasias, seu pai."
-  },
-  {
-   "v": 2,
-   "t": "Foi ele que reconstruiu Elat e a devolveu a Judá, depois que o rei adormeceu com seus pais."
-  },
-  {
-   "v": 3,
-   "t": "Ozias tinha dezesseis anos quando começou a reinar, e reinou cinquenta e dois anos em Jerusalém. Sua mãe chamava-se Jequelia, de Jerusalém."
-  },
-  {
-   "v": 4,
-   "t": "Fez o que é reto aos olhos do Senhor, em tudo como tinha feito Amasias, seu pai."
-  },
-  {
-   "v": 5,
-   "t": "Buscou a Deus durante a vida de Zacarias, que o instruía no temor de Deus; e, enquanto buscou o Senhor, Deus o fez prosperar."
-  },
-  {
-   "v": 6,
-   "t": "Saiu a combater os filisteus, derrubou as muralhas de Gat, de Jabne e de Azoto, e construiu cidades no território de Azoto e entre os filisteus.",
-   "np": 1
-  },
-  {
-   "v": 7,
-   "t": "Deus o ajudou contra os filisteus, contra os árabes que habitavam em Gur-Baal e contra os meunitas."
-  },
-  {
-   "v": 8,
-   "t": "Os amonitas pagavam tributo a Ozias, e a sua fama chegou até a entrada do Egito, porque se tornou muito poderoso."
-  },
-  {
-   "v": 9,
-   "t": "Ozias construiu torres em Jerusalém, sobre a porta do Ângulo, sobre a porta do Vale e sobre o Ângulo, e as fortificou."
-  },
-  {
-   "v": 10,
-   "t": "Construiu também torres no deserto e cavou muitas cisternas, porque tinha muito gado na Sefelá e na planície; tinha também agricultores e vinhateiros nas montanhas e nos campos férteis, porque amava a terra."
-  },
-  {
-   "v": 11,
-   "t": "Ozias tinha um exército de guerreiros que saíam em campanha por divisões, segundo o recenseamento feito pelo escriba Jeiel e pelo oficial Maasias, sob as ordens de Hananias, um dos chefes do rei.",
-   "np": 1
-  },
-  {
-   "v": 12,
-   "t": "O número total dos chefes de famílias, guerreiros valentes, era de dois mil e seiscentos."
-  },
-  {
-   "v": 13,
-   "t": "Sob as suas ordens havia um exército de trezentos e sete mil e quinhentos homens aptos para a guerra, fortes e valentes para ajudar o rei contra o inimigo."
-  },
-  {
-   "v": 14,
-   "t": "Ozias forneceu a todo o exército escudos, lanças, capacetes, couraças, arcos e fundas para atirar pedras."
-  },
-  {
-   "v": 15,
-   "t": "Em Jerusalém mandou fazer máquinas, inventadas por engenheiros, para ficarem nas torres e nos ângulos das muralhas, para atirar flechas e grandes pedras. A sua fama espalhou-se ao longe, porque foi ajudado de modo maravilhoso, até se tornar poderoso."
-  },
-  {
-   "s": "O orgulho de Ozias"
-  },
-  {
-   "v": 16,
-   "t": "Mas, quando se tornou poderoso, o seu coração se ensoberbeceu, para a sua ruína: foi infiel ao Senhor seu Deus e entrou no templo do Senhor para queimar incenso no altar do incenso.",
-   "np": 1
-  },
-  {
-   "v": 17,
-   "t": "O sacerdote Azarias entrou atrás dele, com oitenta sacerdotes do Senhor, homens corajosos."
-  },
-  {
-   "v": 18,
-   "t": "Opuseram-se ao rei Ozias e lhe disseram: Não te cabe, Ozias, queimar incenso ao Senhor, mas aos sacerdotes, filhos de Aarão, que foram consagrados para isso. Sai do santuário, porque cometeste uma infidelidade, e isso não te dará glória diante do Senhor Deus."
-  },
-  {
-   "v": 19,
-   "t": "Ozias, que tinha na mão o incensório para queimar o incenso, irritou-se; e, enquanto se irritava contra os sacerdotes, apareceu-lhe a lepra na fronte, diante dos sacerdotes, na casa do Senhor, junto ao altar do incenso."
-  },
-  {
-   "v": 20,
-   "t": "O sumo sacerdote Azarias e todos os sacerdotes olharam para ele e viram que estava leproso na fronte; fizeram-no sair dali imediatamente, e ele mesmo se apressou em sair, porque o Senhor o tinha ferido."
-  },
-  {
-   "v": 21,
-   "t": "O rei Ozias ficou leproso até o dia da sua morte, e morou numa casa à parte, leproso, porque tinha sido excluído da casa do Senhor. Seu filho Joatão governava o palácio e julgava o povo da terra."
-  },
-  {
-   "v": 22,
-   "t": "O resto dos feitos de Ozias, os primeiros e os últimos, foi escrito pelo profeta Isaías, filho de Amós.",
-   "np": 1
-  },
-  {
-   "v": 23,
-   "t": "Ozias adormeceu com seus pais, e o sepultaram com seus pais no campo dos túmulos reais, porque diziam: É leproso. E seu filho Joatão reinou em seu lugar."
-  }
+  {"s": "Ozias, rei de Judá"},
+  {"v": 1, "t": "Todo o povo de Judá tomou Ozias, que tinha dezesseis anos, e o proclamou rei em lugar de Amasias, seu pai."},
+  {"v": 2, "t": "Foi ele que reconstruiu Elat e a devolveu a Judá, depois que o rei adormeceu com seus pais."},
+  {"v": 3, "t": "Ozias tinha dezesseis anos quando começou a reinar, e reinou cinquenta e dois anos em Jerusalém. Sua mãe chamava-se Jequelia, de Jerusalém."},
+  {"v": 4, "t": "Fez o que é reto aos olhos do Senhor, em tudo como tinha feito Amasias, seu pai."},
+  {"v": 5, "t": "Buscou a Deus durante a vida de Zacarias, que era entendido nas visões de Deus; e, enquanto buscou o Senhor, Deus o fez prosperar."},
+  {"v": 6, "t": "Saiu a combater os filisteus, derrubou as muralhas de Gat, de Jabne e de Azoto, e construiu cidades no território de Azoto e entre os filisteus.", "np": 1},
+  {"v": 7, "t": "Deus o ajudou contra os filisteus, contra os árabes que habitavam em Gur-Baal e contra os meunitas."},
+  {"v": 8, "t": "Os amonitas pagavam tributo a Ozias, e a sua fama chegou até a entrada do Egito, porque se tornou muito poderoso."},
+  {"v": 9, "t": "Ozias construiu torres em Jerusalém, sobre a porta do Ângulo, sobre a porta do Vale e sobre o Ângulo, e as fortificou."},
+  {"v": 10, "t": "Construiu também torres no deserto e cavou muitas cisternas, porque tinha muito gado na Sefelá e na planície; tinha também agricultores e vinhateiros nas montanhas e nos campos férteis, porque amava a terra."},
+  {"v": 11, "t": "Ozias tinha um exército de guerreiros que saíam em campanha por divisões, segundo o recenseamento feito pelo escriba Jeiel e pelo oficial Maasias, sob as ordens de Hananias, um dos chefes do rei.", "np": 1},
+  {"v": 12, "t": "O número total dos chefes de famílias, guerreiros valentes, era de dois mil e seiscentos."},
+  {"v": 13, "t": "Sob as suas ordens havia um exército de trezentos e sete mil e quinhentos homens aptos para a guerra, fortes e valentes para ajudar o rei contra o inimigo."},
+  {"v": 14, "t": "Ozias forneceu a todo o exército escudos, lanças, capacetes, couraças, arcos e fundas para atirar pedras."},
+  {"v": 15, "t": "Em Jerusalém mandou fazer máquinas, inventadas por engenheiros, para ficarem nas torres e nos ângulos das muralhas, para atirar flechas e grandes pedras. A sua fama espalhou-se ao longe, porque foi ajudado de modo maravilhoso, até se tornar poderoso."},
+  {"s": "O orgulho de Ozias"},
+  {"v": 16, "t": "Mas, quando se tornou poderoso, o seu coração se ensoberbeceu, para a sua ruína: foi infiel ao Senhor seu Deus e entrou no templo do Senhor para queimar incenso no altar do incenso."},
+  {"v": 17, "t": "O sacerdote Azarias entrou atrás dele, com oitenta sacerdotes do Senhor, homens corajosos."},
+  {"v": 18, "t": "Opuseram-se ao rei Ozias e lhe disseram: Não te cabe, Ozias, queimar incenso ao Senhor, mas aos sacerdotes, filhos de Aarão, que foram consagrados para isso. Sai do santuário, porque cometeste uma infidelidade, e isso não te dará glória diante do Senhor Deus."},
+  {"v": 19, "t": "Ozias, que tinha na mão o incensório para queimar o incenso, irritou-se; e, enquanto se irritava contra os sacerdotes, apareceu-lhe a lepra na fronte, diante dos sacerdotes, na casa do Senhor, junto ao altar do incenso."},
+  {"v": 20, "t": "O sumo sacerdote Azarias e todos os sacerdotes olharam para ele e viram que estava leproso na fronte; fizeram-no sair dali imediatamente, e ele mesmo se apressou em sair, porque o Senhor o tinha ferido."},
+  {"v": 21, "t": "O rei Ozias ficou leproso até o dia da sua morte, e morou numa casa à parte, leproso, porque tinha sido excluído da casa do Senhor. Seu filho Joatão governava o palácio e julgava o povo da terra."},
+  {"v": 22, "t": "O resto dos feitos de Ozias, os primeiros e os últimos, foi escrito pelo profeta Isaías, filho de Amós.", "np": 1},
+  {"v": 23, "t": "Ozias adormeceu com seus pais, e o sepultaram com seus pais no campo dos túmulos reais, porque diziam: É leproso. E seu filho Joatão reinou em seu lugar."}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "Ozias é chamado Azarias em 2 Reis 14,21 e 15,1-7.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 5,
-   "texto": "Zacarias: um conselheiro do rei, de resto desconhecido. No temor de Deus: assim a Nova Vulgata, com as versões antigas; o hebraico diz nas visões de Deus.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 10,
-   "texto": "Amava a terra: o rei agricultor. A arqueologia encontrou no deserto de Judá fortalezas e cisternas desta época.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n04",
-   "v": 16,
-   "texto": "O pecado de Ozias é o orgulho: querer ser também sacerdote, apoderando-se de uma função reservada aos filhos de Aarão (Números 18,1-7).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n05",
-   "v": 22,
-   "texto": "Isaías recebeu a sua vocação no ano da morte do rei Ozias (Isaías 6,1).",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 1, "texto": "Ozias é chamado Azarias em 2 Reis 14,21 e 15,1-7.", "origem": "projeto antigo: o outro nome do rei"},
+  {"id": "n02", "v": 22, "texto": "Isaías recebeu a sua vocação no ano da morte do rei Ozias (Isaías 6,1).", "origem": "projeto antigo: situa Isaías"}
  ],
  "comentarios": {}
 }

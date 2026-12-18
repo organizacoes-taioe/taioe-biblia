@@ -4,208 +4,53 @@
  "estado": "em preparo",
  "atualizado": "2026-12-18",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "Ezequias purifica o templo",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "O sacrifício de expiação",
-   "de": 20
-  },
-  {
-   "id": "3",
-   "titulo": "Os sacrifícios do povo",
-   "de": 31
-  }
+  {"id": "1", "titulo": "Ezequias purifica o templo", "de": 1},
+  {"id": "2", "titulo": "O sacrifício de expiação", "de": 20},
+  {"id": "3", "titulo": "Os sacrifícios do povo", "de": 31}
  ],
  "texto": [
-  {
-   "s": "Ezequias purifica o templo"
-  },
-  {
-   "v": 1,
-   "t": "Ezequias começou a reinar com vinte e cinco anos, e reinou vinte e nove anos em Jerusalém. Sua mãe chamava-se Abi, filha de Zacarias."
-  },
-  {
-   "v": 2,
-   "t": "Fez o que é reto aos olhos do Senhor, em tudo como tinha feito Davi, seu pai."
-  },
-  {
-   "v": 3,
-   "t": "No primeiro mês do primeiro ano do seu reinado, abriu as portas da casa do Senhor e as restaurou.",
-   "np": 1
-  },
-  {
-   "v": 4,
-   "t": "Mandou vir os sacerdotes e os levitas, reuniu-os na praça oriental"
-  },
-  {
-   "v": 5,
-   "t": "e lhes disse: Ouvi-me, levitas! Santificai-vos agora e santificai a casa do Senhor, Deus de vossos pais, e tirai do santuário toda impureza."
-  },
-  {
-   "v": 6,
-   "t": "Os nossos pais foram infiéis e fizeram o que é mau aos olhos do Senhor nosso Deus; abandonaram-no, desviaram o rosto da morada do Senhor e lhe voltaram as costas."
-  },
-  {
-   "v": 7,
-   "t": "Fecharam até as portas do vestíbulo, apagaram as lâmpadas, não queimaram incenso nem ofereceram holocaustos no santuário ao Deus de Israel."
-  },
-  {
-   "v": 8,
-   "t": "Por isso a ira do Senhor caiu sobre Judá e sobre Jerusalém, e ele os entregou ao terror, à desolação e à zombaria, como vedes com os vossos olhos."
-  },
-  {
-   "v": 9,
-   "t": "Eis que os nossos pais caíram à espada, e os nossos filhos, as nossas filhas e as nossas mulheres foram levados cativos por causa disso."
-  },
-  {
-   "v": 10,
-   "t": "Agora, pois, tenho no coração fazer uma aliança com o Senhor, Deus de Israel, para que afaste de nós o ardor da sua ira."
-  },
-  {
-   "v": 11,
-   "t": "Meus filhos, não sejais negligentes, porque o Senhor vos escolheu para estardes diante dele, para o servirdes, para serdes os seus ministros e lhe queimardes incenso."
-  },
-  {
-   "v": 12,
-   "t": "Então levantaram-se os levitas: Maat, filho de Amasai, e Joel, filho de Azarias, dos filhos de Caat; dos filhos de Merari, Cis, filho de Abdi, e Azarias, filho de Jalelel; dos filhos de Gérson, Joá, filho de Zima, e Éden, filho de Joá;",
-   "np": 1
-  },
-  {
-   "v": 13,
-   "t": "dos filhos de Elisafã, Semri e Jeiel; dos filhos de Asaf, Zacarias e Matanias;"
-  },
-  {
-   "v": 14,
-   "t": "dos filhos de Hemã, Jaiel e Semei; dos filhos de Iditun, Semeías e Oziel."
-  },
-  {
-   "v": 15,
-   "t": "Reuniram os seus irmãos, santificaram-se e vieram, segundo a ordem do rei e as palavras do Senhor, para purificar a casa do Senhor."
-  },
-  {
-   "v": 16,
-   "t": "Os sacerdotes entraram no interior da casa do Senhor para purificá-la, e levaram para o átrio da casa do Senhor toda a impureza que encontraram no templo do Senhor; e os levitas a recolheram e a levaram para fora, para a torrente do Cedron."
-  },
-  {
-   "v": 17,
-   "t": "Começaram a purificação no primeiro dia do primeiro mês; no oitavo dia do mês chegaram ao vestíbulo do Senhor, e em oito dias purificaram a casa do Senhor; e no décimo sexto dia do primeiro mês terminaram."
-  },
-  {
-   "v": 18,
-   "t": "Depois foram ter com o rei Ezequias e disseram: Purificamos toda a casa do Senhor, o altar dos holocaustos com todos os seus utensílios, e a mesa dos pães da proposição com todos os seus utensílios.",
-   "np": 1
-  },
-  {
-   "v": 19,
-   "t": "E todos os objetos que o rei Acaz tinha profanado durante o seu reinado, na sua infidelidade, nós os restauramos e santificamos: eis que estão diante do altar do Senhor."
-  },
-  {
-   "s": "O sacrifício de expiação"
-  },
-  {
-   "v": 20,
-   "t": "O rei Ezequias levantou-se de madrugada, reuniu os chefes da cidade e subiu à casa do Senhor.",
-   "np": 1
-  },
-  {
-   "v": 21,
-   "t": "Trouxeram sete touros, sete carneiros, sete cordeiros e sete bodes, em sacrifício pelo pecado, pelo reino, pelo santuário e por Judá; e o rei ordenou aos sacerdotes, filhos de Aarão, que os oferecessem sobre o altar do Senhor."
-  },
-  {
-   "v": 22,
-   "t": "Imolaram os touros, e os sacerdotes recolheram o sangue e o derramaram sobre o altar; imolaram os carneiros e derramaram o sangue sobre o altar; imolaram os cordeiros e derramaram o sangue sobre o altar."
-  },
-  {
-   "v": 23,
-   "t": "Depois trouxeram os bodes do sacrifício pelo pecado diante do rei e da assembleia, que impuseram as mãos sobre eles;"
-  },
-  {
-   "v": 24,
-   "t": "e os sacerdotes os imolaram e fizeram com o seu sangue, sobre o altar, a expiação por todo o Israel; porque o rei tinha ordenado o holocausto e o sacrifício pelo pecado por todo o Israel."
-  },
-  {
-   "v": 25,
-   "t": "Estabeleceu os levitas na casa do Senhor, com címbalos, harpas e cítaras, segundo as disposições de Davi, de Gad, vidente do rei, e do profeta Natã; porque a ordem vinha do Senhor, por meio dos seus profetas.",
-   "np": 1
-  },
-  {
-   "v": 26,
-   "t": "Os levitas estavam de pé com os instrumentos de Davi, e os sacerdotes com as trombetas."
-  },
-  {
-   "v": 27,
-   "t": "Ezequias ordenou que se oferecesse o holocausto sobre o altar; e, no momento em que começou o holocausto, começou também o cântico do Senhor, ao som das trombetas e dos instrumentos de Davi, rei de Israel."
-  },
-  {
-   "v": 28,
-   "t": "Toda a assembleia se prostrava, os cantores cantavam e as trombetas soavam, até que se terminou o holocausto."
-  },
-  {
-   "v": 29,
-   "t": "Terminado o holocausto, o rei e todos os que estavam com ele inclinaram-se e se prostraram."
-  },
-  {
-   "v": 30,
-   "t": "O rei Ezequias e os chefes mandaram os levitas louvar o Senhor com as palavras de Davi e do vidente Asaf; e eles o louvaram com alegria, inclinaram-se e se prostraram."
-  },
-  {
-   "s": "Os sacrifícios do povo"
-  },
-  {
-   "v": 31,
-   "t": "Então Ezequias disse: Agora que vos consagrastes ao Senhor, aproximai-vos e trazei sacrifícios e ofertas de ação de graças à casa do Senhor. E a assembleia trouxe sacrifícios e ofertas de ação de graças, e todos os de coração generoso trouxeram holocaustos.",
-   "np": 1
-  },
-  {
-   "v": 32,
-   "t": "O número dos holocaustos que a assembleia trouxe foi de setenta touros, cem carneiros e duzentos cordeiros, tudo em holocausto ao Senhor."
-  },
-  {
-   "v": 33,
-   "t": "As ofertas consagradas foram seiscentos bois e três mil ovelhas."
-  },
-  {
-   "v": 34,
-   "t": "Mas os sacerdotes eram poucos e não bastavam para esfolar todos os holocaustos; por isso os levitas, seus irmãos, os ajudaram até terminar o trabalho e até que os sacerdotes se santificassem, porque os levitas tinham sido mais retos de coração do que os sacerdotes para se santificarem."
-  },
-  {
-   "v": 35,
-   "t": "Houve também holocaustos em abundância, com a gordura dos sacrifícios de comunhão e as libações dos holocaustos. Assim foi restabelecido o culto da casa do Senhor."
-  },
-  {
-   "v": 36,
-   "t": "Ezequias e todo o povo alegraram-se pelo que Deus tinha preparado para o povo, porque a coisa se fez de repente."
-  }
+  {"s": "Ezequias purifica o templo"},
+  {"v": 1, "t": "Ezequias começou a reinar com vinte e cinco anos, e reinou vinte e nove anos em Jerusalém. Sua mãe chamava-se Abia, filha de Zacarias."},
+  {"v": 2, "t": "Fez o que é reto aos olhos do Senhor, em tudo como tinha feito Davi, seu pai."},
+  {"v": 3, "t": "No primeiro mês do primeiro ano do seu reinado, abriu as portas da casa do Senhor e as restaurou.", "np": 1},
+  {"v": 4, "t": "Mandou vir os sacerdotes e os levitas, reuniu-os na praça oriental"},
+  {"v": 5, "t": "e lhes disse: Ouvi-me, levitas! Santificai-vos agora e santificai a casa do Senhor, Deus de vossos pais, e tirai do santuário toda impureza."},
+  {"v": 6, "t": "Os nossos pais foram infiéis e fizeram o que é mau aos olhos do Senhor nosso Deus; abandonaram-no, desviaram o rosto da Morada do Senhor e lhe voltaram as costas."},
+  {"v": 7, "t": "Fecharam até as portas do vestíbulo, apagaram as lâmpadas, não queimaram incenso nem ofereceram holocaustos no santuário ao Deus de Israel."},
+  {"v": 8, "t": "Por isso a ira do Senhor caiu sobre Judá e sobre Jerusalém, e ele os entregou ao terror, à desolação e à zombaria, como vedes com os vossos olhos."},
+  {"v": 9, "t": "Eis que os nossos pais caíram à espada, e os nossos filhos, as nossas filhas e as nossas mulheres foram levados cativos por causa disso."},
+  {"v": 10, "t": "Agora, pois, tenho no coração fazer uma aliança com o Senhor, Deus de Israel, para que afaste de nós o ardor da sua ira."},
+  {"v": 11, "t": "Meus filhos, não sejais negligentes, porque o Senhor vos escolheu para estardes diante dele, para o servirdes, para serdes os seus ministros e lhe queimardes incenso."},
+  {"v": 12, "t": "Então levantaram-se os levitas: Maat, filho de Amasai, e Joel, filho de Azarias, dos filhos de Caat; dos filhos de Merari, Cis, filho de Abdi, e Azarias, filho de Jalelel; dos filhos de Gérson, Joá, filho de Zima, e Éden, filho de Joá;", "np": 1},
+  {"v": 13, "t": "dos filhos de Elisafã, Semri e Jeiel; dos filhos de Asaf, Zacarias e Matanias;"},
+  {"v": 14, "t": "dos filhos de Hemã, Jaiel e Semei; dos filhos de Iditun, Semeías e Oziel."},
+  {"v": 15, "t": "Reuniram os seus irmãos, santificaram-se e vieram, segundo a ordem do rei e as palavras do Senhor, para purificar a casa do Senhor."},
+  {"v": 16, "t": "Os sacerdotes entraram no interior da casa do Senhor para purificá-la, e levaram para o átrio da casa do Senhor toda a impureza que encontraram no templo do Senhor; e os levitas a recolheram e a levaram para fora, para a torrente do Cedron."},
+  {"v": 17, "t": "Começaram a purificação no primeiro dia do primeiro mês; no oitavo dia do mês chegaram ao vestíbulo do Senhor, e em oito dias purificaram a casa do Senhor; e no décimo sexto dia do primeiro mês terminaram."},
+  {"v": 18, "t": "Depois foram ter com o rei Ezequias e disseram: Purificamos toda a casa do Senhor, o altar dos holocaustos com todos os seus utensílios, e a mesa dos pães da proposição com todos os seus utensílios.", "np": 1},
+  {"v": 19, "t": "E todos os objetos que o rei Acaz tinha rejeitado durante o seu reinado, na sua infidelidade, nós os restauramos e santificamos: eis que estão diante do altar do Senhor."},
+  {"s": "O sacrifício de expiação"},
+  {"v": 20, "t": "O rei Ezequias levantou-se de madrugada, reuniu os chefes da cidade e subiu à casa do Senhor."},
+  {"v": 21, "t": "Trouxeram sete touros, sete carneiros, sete cordeiros e sete bodes, em sacrifício pelo pecado, pelo reino, pelo santuário e por Judá; e o rei ordenou aos sacerdotes, filhos de Aarão, que os oferecessem sobre o altar do Senhor."},
+  {"v": 22, "t": "Imolaram os touros, e os sacerdotes recolheram o sangue e o derramaram sobre o altar; imolaram os carneiros e derramaram o sangue sobre o altar; imolaram os cordeiros e derramaram o sangue sobre o altar."},
+  {"v": 23, "t": "Depois trouxeram os bodes do sacrifício pelo pecado diante do rei e da assembleia, que impuseram as mãos sobre eles;"},
+  {"v": 24, "t": "e os sacerdotes os imolaram e fizeram com o seu sangue, sobre o altar, a expiação por todo o Israel; porque o rei tinha ordenado o holocausto e o sacrifício pelo pecado por todo o Israel."},
+  {"v": 25, "t": "Estabeleceu os levitas na casa do Senhor, com címbalos, harpas e cítaras, segundo as disposições de Davi, de Gad, vidente do rei, e do profeta Natã; porque a ordem vinha do Senhor, por meio dos seus profetas.", "np": 1},
+  {"v": 26, "t": "Os levitas estavam de pé com os instrumentos de Davi, e os sacerdotes com as trombetas."},
+  {"v": 27, "t": "Ezequias ordenou que se oferecesse o holocausto sobre o altar; e, no momento em que começou o holocausto, começou também o cântico do Senhor, ao som das trombetas e dos instrumentos de Davi, rei de Israel."},
+  {"v": 28, "t": "Toda a assembleia se prostrava, os cantores cantavam e as trombetas soavam, até que se terminou o holocausto."},
+  {"v": 29, "t": "Terminado o holocausto, o rei e todos os que estavam com ele inclinaram-se e se prostraram."},
+  {"v": 30, "t": "O rei Ezequias e os chefes mandaram os levitas louvar o Senhor com as palavras de Davi e do vidente Asaf; e eles o louvaram com alegria, inclinaram-se e se prostraram."},
+  {"s": "Os sacrifícios do povo"},
+  {"v": 31, "t": "Então Ezequias disse: Agora que vos consagrastes ao Senhor, aproximai-vos e trazei sacrifícios e ofertas de ação de graças à casa do Senhor. E a assembleia trouxe sacrifícios e ofertas de ação de graças, e todos os de coração generoso trouxeram holocaustos."},
+  {"v": 32, "t": "O número dos holocaustos que a assembleia trouxe foi de setenta touros, cem carneiros e duzentos cordeiros, tudo em holocausto ao Senhor."},
+  {"v": 33, "t": "As ofertas consagradas foram seiscentos bois e três mil ovelhas."},
+  {"v": 34, "t": "Mas os sacerdotes eram poucos e não bastavam para esfolar todos os holocaustos; por isso os levitas, seus irmãos, os ajudaram até terminar o trabalho e até que os sacerdotes se santificassem, porque os levitas tinham sido mais retos de coração do que os sacerdotes para se santificarem."},
+  {"v": 35, "t": "Houve também holocaustos em abundância, com a gordura dos sacrifícios de comunhão e as libações dos holocaustos. Assim foi restabelecido o culto da casa do Senhor."},
+  {"v": 36, "t": "Ezequias e todo o povo alegraram-se pelo que Deus tinha preparado para o povo, porque a coisa se fez de repente."}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "O cronista dedica quatro capítulos a Ezequias (29-32), novo Davi e novo Salomão, e sobretudo à sua reforma do culto, que 2 Reis 18,4 apenas menciona.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 24,
-   "texto": "Por todo o Israel: Ezequias pensa também nas tribos do Norte, que a Assíria acabava de deportar (30,1-9).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 30,
-   "texto": "As palavras de Davi e de Asaf: os salmos, que já formavam o livro de cânticos do templo.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n04",
-   "v": 34,
-   "texto": "O cronista, amigo dos levitas, nota com certa ironia a lentidão dos sacerdotes.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 30, "texto": "As palavras de Davi e de Asaf: os salmos que levam o nome deles.", "origem": "revista do projeto antigo"}
  ],
  "comentarios": {}
 }
