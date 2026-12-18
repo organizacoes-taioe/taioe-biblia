@@ -1,0 +1,7 @@
+# Pistas (lat-paralelos)
+
+- Esd 8 ≈ Esdras A: 8,1-36 ≈ 1 Esdr 8,28-64 (a lista dos que subiram com Esdras) — não copiar; apócrifo Esdras A = «III Esdrae» na Vulgata (apêndice) e «1 Esdras» na LXX; sem pasta própria: ver o Comestor (cita «III Esdr.») e Josefo, Ant. XI
+- Esd 8 ≈ neemias 7: 8,2-14 (famílias; cf. Esd 2) — não copiar a base de lá; ver neemias/007/base/; SEM base/ nesse capítulo (ainda a fazer)
+- Esd 8 ≈ 2cronicas 20: 8,21-23 (jejum para pedir proteção; 2 Cr 20,3-4) — não copiar a base de lá; ver 2cronicas/020/base/; já tem 8 arquivo(s) latinos/medievais (caetano-commentarii-in-ii-paralipomenon, dionisio-cartuxo-enarratio-in-ii-paralipomenon, glossa-ordinaria-liber-ii-paralipomenon, lapide-commentaria-in-ii-paralipomenon, medievais-passagens-sobre-2cronicas, pseudo-atanasio-synopsis-paralipomena…)
+- Esd 8 ≈ numeros 3: 8,15-20 (levitas e netineus; Nm 3–4; 8) — não copiar a base de lá; ver numeros/003/base/; já tem 5 arquivo(s) latinos/medievais (agostinho-quaestiones-in-heptateuchum-4, isidoro-quaestiones-in-numeros, lapide-commentaria-in-numeros, rabano-enarrationes-numeros, ruperto-in-numeros)
+- Esd 8 ≈ exodo 25: 8,26-27 (vasos de ouro e bronze; Ex 25) — não copiar a base de lá; ver exodo/025/base/; já tem 9 arquivo(s) latinos/medievais (agostinho-quaestiones-in-heptateuchum-2, beda-comentarios-pentateuco-exodo, beda-de-tabernaculo, hugo-adnotationes-in-exodum, isidoro-quaestiones-in-exodum, lapide-commentaria-in-exodum…)

@@ -1,0 +1,3 @@
+# Ausentes (gregos-padres)
+
+- Varridos por palavra-chave e por citação da LXX, sem trecho que trate deste capítulo: Basílio, Nissa, Nazianzo (as obras varridas são as homilias sobre Salmos, esmola, paciência, discursos, Orationes contra Arianos etc.; não é comentário contínuo).

@@ -1,0 +1,3 @@
+# Pistas (gregos-padres)
+
+- Esdras A (1 Esdr 3–4, os três pajens de Dario, Zorobabel e «a verdade vence»; só do apócrifo, não de Esd): Atanásio, Apologia ad Constantium (https://khazarzar.skeptik.net/pgm/PG_Migne/Athanasius%20the%20Great%20of%20Alexandria_%20PG%2025-28/ (obra «Apologia ad Constantium»; fora do ar em 12/2026, ver o Wayback http://web.archive.org/web/2024id_/http://khazarzar.skeptik.net/pgm/PG_Migne/)): 1 trecho(s); começo do 1.º: «Ταύτην προβαλὼν Ζοροβάβελ ὁ σοφὸς νενίκηκε· καὶ πᾶς ὁ λαὸς ἐφώνησε· «Μεγάλη ἡ ἀλήθεια καὶ ὑπερισχύει». 12 Εἰ μὲν οὖν παρ' ἄλλοις ἤμην διαβληθείς, τὴν σὴν εὐσέβειαν ἐπεκαλούμην ὡς ὁ Ἀπόστολος ἐπεκαλέσατο τότε τὸν Καίσαρα καὶ πέπαυται τῶν ἐχθρῶν ἡ κατ' αὐτοῦ ἐπι…» (ler no PDF; conferir se é mesmo o Esdras A).

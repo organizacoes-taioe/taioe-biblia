@@ -1,0 +1,10 @@
+# Pistas (lat-paralelos)
+
+- Esd 1 ≈ 2cronicas 36: 1,1-3 = 2 Cr 36,22-23 (o decreto de Ciro; o comentário latino a 2 Cr 36,22 abre o de Esdras em Caetano, Dionísio e Pseudo-Jerônimo) — não copiar a base de lá; ver 2cronicas/036/base/; já tem 8 arquivo(s) latinos/medievais (caetano-commentarii-in-ii-paralipomenon, dionisio-cartuxo-enarratio-in-ii-paralipomenon, glossa-ordinaria-liber-ii-paralipomenon, lapide-commentaria-in-ii-paralipomenon, medievais-passagens-sobre-2cronicas, pseudo-atanasio-synopsis-paralipomena…)
+- Esd 1 ≈ isaias 44: 1,1-2 (Ciro, «meu pastor», Is 44,28; 45,1-13; Jerônimo, Comentário a Isaías) — não copiar a base de lá; ver isaias/044/base/; SEM base/ nesse capítulo (ainda a fazer)
+- Esd 1 ≈ isaias 45: 1,1-4 (Ciro «ungido») — não copiar a base de lá; ver isaias/045/base/; SEM base/ nesse capítulo (ainda a fazer)
+- Esd 1 ≈ jeremias 25: 1,1 (setenta anos, Jr 25,11-12) — não copiar a base de lá; ver jeremias/025/base/; SEM base/ nesse capítulo (ainda a fazer)
+- Esd 1 ≈ jeremias 29: 1,1 (setenta anos; Jr 29,10) — não copiar a base de lá; ver jeremias/029/base/; SEM base/ nesse capítulo (ainda a fazer)
+- Esd 1 ≈ daniel 9: 1,1 (Dn 9,2; os setenta anos) — não copiar a base de lá; ver daniel/009/base/; SEM base/ nesse capítulo (ainda a fazer)
+- Esd 1 ≈ 2reis 25: 1,7-11 (os vasos do templo levados em 2 Rs 24–25; 2 Cr 36,7.10) — não copiar a base de lá; ver 2reis/025/base/; já tem 11 arquivo(s) latinos/medievais (angelomo-enarrationes-in-libros-regum-l4, caetano-commentarii-in-iv-regum, comestor-historia-libri-iv-regum, dionisio-cartuxo-enarratio-in-iv-regum, glossa-ordinaria-liber-iv-regum, isidoro-quaestiones-in-regum-quartum…)
+- Esd 1 ≈ exodo 12: 1,6 (despojar os egípcios; Ex 12,35-36) — não copiar a base de lá; ver exodo/012/base/; já tem 8 arquivo(s) latinos/medievais (agostinho-quaestiones-in-heptateuchum-2, beda-comentarios-pentateuco-exodo, hugo-adnotationes-in-exodum, isidoro-quaestiones-in-exodum, lapide-commentaria-in-exodum, pseudobeda-quaestiones-super-exodum…)

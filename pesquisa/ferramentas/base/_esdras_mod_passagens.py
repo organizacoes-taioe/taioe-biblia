@@ -1,0 +1,242 @@
+"""Auxiliar do grupo `mod` (Esdras): passagens de obras latinas que citam Esdras («I Esdr.», «Esdr.», «1 Esdras»), cortadas por parágrafo, por capítulo (1–10).
+
+Dois sinais, como em _esdras_mod_passagens.py: (1) citações de Migne «(I Esdr. IX, 5)» (notas «N: (I Esdr. …)», que apontam o parágrafo da chamada [N], e
+citações entre parênteses no próprio texto); numeração da Vulgata = Nova Vulgata = hebraico (sem conversão). «II Esdr.» (= Neemias) e «IV Esdr.» ficam de fora;
+«III Esdr.» (o apócrifo, Esdras A) vai só como PISTA no cap. 1 (obra e coluna); (2) palavras-chave distintivas por capítulo (REGRAS; APROXIMADO). Corte: o parágrafo (bloco entre linhas em branco,
+com o bloco de notas que o segue), limitado a ~3500 caracteres em volta do achado. Máximo de `por_obra` trechos por (capítulo, obra), citações de Migne primeiro.
+"""
+import glob, os, re, shutil
+import _esdras_comum as C
+
+CIT = re.compile(r'(?<![\w.])(?:(?:I|1|Prim\w*)\.?\s*Esdr\w*|(?<!II )(?<!III )(?<!IV )(?<!2 )(?<!3 )(?<!4 )(?<!Sec\. )Esdr\w*)\.?\s*,?\s*(?:lib\.\s*)?(?:cap\.\s*)?([IVXLivxl]+\b|\d+)\s*\.?\s*(?:,\s*(\d+))?', re.I)
+APOC = re.compile(r'(?<![\w.])(?:III|3)\.?\s*Esdr\w*', re.I)
+NOTA_RE = re.compile(r'^\s*(_{5,}|\d+: \()')
+NOTALIN = re.compile(r'^\s+(\d+): \(')
+OUTROS = os.path.join(C.RAIZ, 'cache')  # caches de outros livros (só leitura; 'cache' é link para o da pasta principal)
+APOCS = []  # (nome, vol, col) de parágrafos que citam «III Esdr.» (apócrifo): só pista
+SEMCAP = re.compile(r'(?<![\w.])(?:I|1)\.?\s*Esdr\w*\.?(?!\s*,?\s*(?:cap\.\s*)?(?:[IVXLivxl]+\b|\d))')
+SEMCAPS = []  # citações «I Esdr.» sem capítulo: só pista
+EXCL = re.compile(r'Judaei|Judaeor')
+
+
+def garantir(idno):
+    """Põe cc_<idno>.txt no cache de Esdras (copia de outro cache, se houver; senão baixa)."""
+    nome = f'cc_{idno}.txt'
+    if not os.path.exists(C.caminho(nome)):
+        for f in glob.glob(os.path.join(OUTROS, '*', nome)) + glob.glob(os.path.join(OUTROS, '*', '*', nome)):
+            os.makedirs(C.CACHE, exist_ok=True)
+            shutil.copy(f, C.caminho(nome))
+            break
+    return C.cc_linhas(idno)
+
+
+def converter(cap, v):
+    """Esdras: Vulgata = Nova Vulgata = hebraico (1–10); sem conversão."""
+    return cap
+
+
+def num(s):
+    s = s.strip()
+    return int(s) if s.isdigit() else C.romano(s)
+
+
+def chunk(L, i):
+    a = i
+    while a > 0 and L[a - 1].strip():
+        a -= 1
+    b = i
+    while b + 1 < len(L) and L[b + 1].strip():
+        b += 1
+    j = b + 1
+    while j < len(L) and not L[j].strip():
+        j += 1
+    if j < len(L) and NOTA_RE.match(L[j]):
+        k = j
+        while k + 1 < len(L) and L[k + 1].strip():
+            k += 1
+        b = k
+    return a, b
+
+
+def recorte(L, a, b, i, limite=3500):
+    tam = sum(len(x) + 1 for x in L[a:b + 1])
+    if tam <= limite:
+        return a, b
+    x, y, soma = i, i, len(L[i])
+    while soma < limite and (x > a or y < b):
+        if x > a:
+            x -= 1
+            soma += len(L[x]) + 1
+        if y < b and soma < limite:
+            y += 1
+            soma += len(L[y]) + 1
+    return x, y
+
+
+def achar(obras, regras, por_obra=6, so_citacoes=False):
+    """obras: {idno: (nome, vol)}; regras: [(cap, regex)]. Devolve {cap: [(idno, a, b, via)]}."""
+    out = {}
+    for idno, (nome, vol) in obras.items():
+        L = garantir(idno)
+        achados = {}
+
+        def add(cap, via, anc):
+            if cap not in C.CAPS:
+                return
+            a, b = chunk(L, anc)
+            a, b = recorte(L, a, b, anc)
+            achados.setdefault(cap, []).append((0 if via != 'palavra-chave' else 1, a, b, via))
+
+        # notas de Migne: «N: (I Esdr. XXIX, 14)» aponta o parágrafo da chamada [N]
+        for i, l in enumerate(L):
+            nota = NOTALIN.match(l)
+            if not nota:
+                continue
+            if APOC.search(l):
+                APOCS.append((nome, vol, C.ultima_col(L, i)))
+            if SEMCAP.search(l) and not CIT.search(l):
+                SEMCAPS.append((nome, vol, C.ultima_col(L, i)))
+            m = CIT.search(l)
+            if not m:
+                continue
+            try:
+                cap = converter(num(m.group(1)), int(m.group(2)) if m.group(2) else None)
+            except (KeyError, ValueError):
+                continue
+            k = nota.group(1)
+            anc = next((j for j in range(i, max(0, i - 80), -1) if f'[{k}]' in L[j] and not NOTA_RE.match(L[j])), None)
+            if anc is not None:
+                add(cap, 'nota de Migne', anc)
+        # parágrafos de texto: citações entre parênteses e palavras-chave
+        i = 0
+        while i < len(L):
+            if not L[i].strip():
+                i += 1
+                continue
+            j = i
+            while j + 1 < len(L) and L[j + 1].strip():
+                j += 1
+            blk = L[i:j + 1]
+            if not (NOTA_RE.match(blk[0]) or NOTALIN.match(blk[0])):
+                txt = ' '.join(x.strip() for x in blk)
+                txt = re.sub(r'\[col\. \w+\]', ' ', txt)
+                txt = re.sub(r'\s+', ' ', txt)
+                ms = list(CIT.finditer(txt))
+                if SEMCAP.search(txt) and not CIT.search(txt):
+                    SEMCAPS.append((nome, vol, C.ultima_col(L, i)))
+                if APOC.search(txt):
+                    col = C.ultima_col(L, i)
+                    APOCS.append((nome, vol, col))
+                got = False
+                for m in ms:
+                    try:
+                        cap = converter(num(m.group(1)), int(m.group(2)) if m.group(2) else None)
+                    except (KeyError, ValueError):
+                        continue
+                    add(cap, 'citação no texto', i)
+                    got = True
+                if not got and not so_citacoes and not EXCL.search(txt):
+                    for c, p in regras:
+                        if re.search(p, txt):
+                            add(c, 'palavra-chave', i)
+                            break
+            i = j + 1
+        for cap, lst in achados.items():
+            vistos, escolhidos = [], []
+            for pri, a, b, via in sorted(lst):
+                if any(not (b < x or a > y) for x, y in vistos):
+                    continue
+                vistos.append((a, b))
+                escolhidos.append((a, b, via))
+                if len(escolhidos) >= por_obra:
+                    break
+            for a, b, via in sorted(escolhidos):
+                out.setdefault(cap, []).append((idno, a, b, via))
+    return out
+
+
+def gravar_cap(cap, arquivo, titulo, autor, obras, trechos, extra_cob='', nota_extra='', curto=None):
+    partes, vols = [], set()
+    for idno, a, b, via in sorted(trechos, key=lambda t: (t[0], t[1])):
+        nome, vol = obras[idno]
+        L = C.cc_linhas(idno)
+        col = C.ultima_col(L, a)
+        rot = f'{nome}, PL {vol}' + (f', col. {col}' if col else '')
+        vols.add(vol)
+        partes.append(f'**[{curto or autor}, {rot}; achado por {via}]**\n\n' + C.cortar(L, a, b + 1))
+    corpo = '\n\n'.join(partes)
+    campos = {
+        'Autor': autor,
+        'Obra': 'passagens sobre Esdras em: ' + '; '.join(sorted({obras[t[0]][0] for t in trechos})),
+        'Passagem': f'Esd {cap}; {len(trechos)} trecho(s) (colunas da PL no rótulo de cada um)',
+        'Edição': ' e '.join(f'PL {v}' for v in sorted(vols, key=str)) + ' (Migne, Patrologia Latina; texto do Corpus Corporum; as colunas estão no rótulo de cada trecho)',
+        'Fonte': 'https://mlat.uzh.ch/ (Corpus Corporum, PL): idno ' + ', '.join(str(i) for i in sorted({t[0] for t in trechos})),
+        'Cobre': f'Esd {cap}: só os parágrafos de outras obras em que cita ou comenta este capítulo (corte por citação de Migne ou palavra-chave: aproximado)' + extra_cob,
+        'Oriental': 'não',
+        'Língua': 'la',
+    }
+    nota = ('Corte APROXIMADO: cada trecho é o parágrafo em que o autor cita Esdras (I Esdr.; citação de Migne «(I Esdr. N, v)» ou palavra-chave), com as notas de Migne; '
+            'o parágrafo pode tratar também de outros assuntos e a atribuição do capítulo pode errar (as palavras-chave são frases e nomes distintivos de Esdras; Neemias, Ageu, Zacarias, Isaías (Ciro) e Daniel dão ruído, por isso o capítulo exato deve ser conferido; '
+            'numeração de Migne = Vulgata = Nova Vulgata = hebraico). ' + nota_extra)
+    C.gravar(cap, arquivo, titulo, campos, corpo, nota)
+    return len(corpo)
+
+
+# palavras-chave distintivas por capítulo (APROXIMADO; a primeira que casar vale). Do mais específico ao mais genérico (Ciro e Esdras, nomes comuns, ficam por último).
+REGRAS = [
+    (10, r'Sechenia\w*|uxores alienigenas .{0,80}dimitt\w+|dimitt\w+ .{0,60}uxores alienigenas|eiciamus uxores|educamus uxores|dimittere uxores|mulieres alienigenas .{0,60}(?:dimitt|eicer)|Esdras .{0,60}(?:planxit|ieiunavit|luxit)'),
+    (9, r'scidi pallium|scidi tunicam|evelli capillos|confusus .{0,30}erubesco|erubesco levare|semen sanctum|sacrificium vespertinum|filias eorum acceperunt|uxores alienigenas|Chananaeorum .{0,60}Hethaeorum'),
+    (8, r'flumen Ahava|fluvium Ahava|\bAhava\b|ieiunium .{0,60}(?:Ahava|viam rectam)|erubui petere|viam rectam .{0,60}(?:nobis|parvulis)|manus Dei nostri .{0,60}bona|Sarabias|insidiatore'),
+    (7, r'scriba velox|scriba doctus in lege Moysi|Esdras paravit cor suum|paravit cor suum .{0,60}legem|Artarxerxes .{0,80}Esdr\w+|Esdr\w+ .{0,80}Artarxerx\w+|Artaxerxes .{0,80}Esdr\w+|Esdr\w+ .{0,80}Artaxerx\w+|scribae legis Dei caeli|Esdras .{0,60}(?:scriba|sacerdos et scriba)'),
+    (6, r'dedicationem domus Dei|dedicatio\w* templi .{0,60}(?:Zorobabel|Darius)|Darius .{0,100}(?:templ\w+|decret\w+|domum Dei)|Ecbatanis|phase .{0,60}(?:Esdr|filii transmigrationis|filii captivitatis)|azymorum .{0,60}(?:septem diebus|Esdr)|templum .{0,60}(?:consummatum|finitum) .{0,60}Darii'),
+    (5, r'Aggae\w+ .{0,80}Zachari\w+|Zachari\w+ .{0,80}Aggae\w+|Aggaeus et Zacharias|Thathanai|Starbuzanai|Sassabasar|quis dedit vobis potestatem|Zorobabel .{0,60}Iesus .{0,40}Iosedec|Iosedec'),
+    (4, r'adversarii Iud\w+|Rathum|\bRehum\b|Samsai|Beselam|civitatem rebellem|cessavit opus domus Dei|(?:Samaritan\w+|Cuthae\w+) .{0,80}(?:templ\w+|aedific\w+|adversa\w+)|Artaxerxes .{0,60}(?:epistol|litteras|aedific)|Asoraddan'),
+    (3, r'fundamenta templi|iecerunt fundamenta|fundamenta .{0,60}Zorobabel|altare Dei Israel|Iesus filius Iosedec|flebant voce magna|senes qui viderant templum|vociferabantur|clangor .{0,40}populi|mense septimo .{0,80}altar'),
+    (2, r'Zorobabel|Nathinae\w+|quadraginta duo milia|quadraginta et duo milia|Urim et Thummim|filii transmigrationis|seniores .{0,40}Nathinaei|genealogi\w+ .{0,60}sacerdot\w+'),
+    (1, r'spiritum Cyri|suscitavit Dominus spiritum Cyri|Cyr\w+ .{0,120}(?:aedific\w+ .{0,30}(?:domum|templum)|dimitt\w+ .{0,40}(?:captiv|Iudae)|captivita\w+ .{0,60}reduc\w+|edict\w+|decret\w+)|(?:edict\w+|decret\w+) .{0,60}Cyr\w+|Mithridat\w+|vasa templi .{0,80}Nabuchodonosor|primo anno Cyri|anno primo Cyri|reduc\w+ .{0,60}ex Babylon\w+ .{0,60}(?:Hierusalem|Hierosolym|templ)'),
+]
+
+
+def rodar(grupo, arquivo, titulo, autor, curto, obras, por_obra=4, nota_extra='', regras=None, cap_pistas=None, so_citacoes=False):
+    """Corta as passagens de `obras` e grava `arquivo` em cada capítulo achado; ausentes nos demais."""
+    res = achar(obras, regras or REGRAS, por_obra=por_obra, so_citacoes=so_citacoes)
+    n, tot = 0, 0
+    for cap in C.CAPS:
+        tr = res.get(cap)
+        if not tr:
+            C.ausente(cap, grupo, f'{curto}: nenhuma passagem localizada sobre Esd {cap} nas obras varridas (citação de Migne ou palavra-chave).')
+            continue
+        kb = gravar_cap(cap, arquivo, titulo, autor, obras, tr, curto=curto, nota_extra=nota_extra)
+        n += 1
+        tot += len(tr)
+        print(f'Esd {cap:2d}: {len(tr)} trecho(s) {kb // 1024} KB')
+    if SEMCAPS:
+        vistos = list(dict.fromkeys(SEMCAPS))
+        C.pista(1, grupo, f'{curto}: citações de «I Esdr.» SEM capítulo (conferir; podem ser de qualquer capítulo): ' + '; '.join(f'{n}, PL {v}' + (f', col. {c}' if c else '') for n, v, c in vistos[:12]) + (f' (+{len(vistos) - 12})' if len(vistos) > 12 else ''))
+    if APOCS:
+        vistos = []
+        for x in APOCS:
+            if x not in vistos:
+                vistos.append(x)
+        C.pista(1, grupo, f'{curto}: citações de «III Esdr.» (o apócrifo, Esdras A; NÃO é Esd; só pista; o paralelo Esd 1–10 está em 1 Esdr 2 e 5,7–9,55): ' + '; '.join(f'{n}, PL {v}' + (f', col. {c}' if c else '') for n, v, c in vistos[:12]) + (f' (+{len(vistos) - 12})' if len(vistos) > 12 else ''))
+    for cap, linha in (cap_pistas or {}).items():
+        C.pista(cap, grupo, linha)
+    C.gravar_extras(grupo)
+    C.finalizar()
+    print(n, 'arquivos;', tot, 'trechos')
+    registrar(grupo, titulo, [c for c in C.CAPS if res.get(c)], f'{n} arquivos em {n} caps; {tot} trechos; palavra-chave APROXIMADA, ruído provável')
+    return n
+
+
+import json
+
+
+def registrar(script, obra, caps, problemas, arquivos=None):
+    """Mantém cache/esdras/relatorios/achados-modernos.json (uma entrada por script, regravada)."""
+    p = os.path.join(C.CACHE, 'relatorios', 'achados-modernos.json')
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    L = json.load(open(p, encoding='utf-8')) if os.path.exists(p) else []
+    L = [x for x in L if x.get('script') != script]
+    L.append({'script': script, 'obra': obra, 'caps': caps, 'arquivos': arquivos if arquivos is not None else len(caps), 'problemas': problemas})
+    with open(p, 'w', encoding='utf-8') as f:
+        json.dump(L, f, ensure_ascii=False, indent=1)

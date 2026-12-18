@@ -1,0 +1,70 @@
+# Pré-pesquisa: esdras 10
+
+Gerado por `pesquisa/ferramentas/base-indice.py`; não editar à mão. Os textos estão em `base/`,
+na língua original, cortados para este capítulo. A pesquisa do capítulo parte daqui e procura o
+que não é óbvio (`CAPITULO.md`, etapa 6).
+
+18 fontes, 6 orientais.
+
+| autor e obra | passagem | cobre | oriental | arquivo |
+|---|---|---|---|---|
+| Santo Agostinho, passagens sobre Esdras (outras obras) | Esd 10; 2 trecho(s) (colunas da PL no rótulo de cada um) | Esd 10: só os parágrafos de outras obras em que cita ou comenta este capítulo (corte por citação de Migne ou palavra-chave: aproximado) |  | [agostinho-passagens-sobre-esdras.md](base/agostinho-passagens-sobre-esdras.md) (4 KB) |
+| Santo Ambrósio, passagens sobre Esdras | Esd 10; 1 trecho(s) (colunas da PL no rótulo de cada um) | Esd 10: só os parágrafos de outras obras em que cita ou comenta este capítulo (corte por citação de Migne ou palavra-chave: aproximado) |  | [ambrosio-passagens-sobre-esdras.md](base/ambrosio-passagens-sobre-esdras.md) (2 KB) |
+| Beda, Allegorica expositio in Esdram et Nehemiam | Esd 10 (Beda: Caput 13 (parte; corte aproximado); Caput 14) | o comentário alegórico de Beda ao capítulo, inteiro; os «capita» são de Beda (L. I: caput 1–5; L. II: 6–14), não os bíblicos |  | [beda-in-ezram-et-neemiam.md](base/beda-in-ezram-et-neemiam.md) (16 KB) |
+| Cardeal Caetano, Commentarii in librum Hezrae (Esdras) | Esd 10 | o comentário literal ao capítulo; aproximado (conferir na fonte), ±1 página nas fronteiras |  | [caetano-commentarii-in-hezram.md](base/caetano-commentarii-in-hezram.md) (9 KB) |
+| Pedro Comestor, Historia scholastica: Esdras | Esd 10 (aproximado) | a narrativa de Comestor sobre o capítulo, com glosas e «Incidentia»; corte por pontuação (aproximado, conferir) |  | [comestor-historia-scholastica-esdrae.md](base/comestor-historia-scholastica-esdrae.md) (2 KB) |
+| Dionísio Cartuxo, Enarratio in Esdrae librum primum | Esd 10 | o comentário (elucidação literal, com o texto bíblico entre colchetes; depois moral) ao capítulo; APROXIMADO (conferir na fonte): o corte por OCR ruim pode errar 1 capítulo nas fronteiras |  | [dionisio-cartuxo-enarratio-in-esdram.md](base/dionisio-cartuxo-enarratio-in-esdram.md) (7 KB) |
+| Glossa ordinária, Liber I Esdrae | Esd 10 (CAPUT 10; versículos pela numeração da Vulgata) | as glosas ao capítulo, inteiras (versículo a versículo); corte exato pelo «CAPUT» |  | [glossa-ordinaria-liber-i-esdrae.md](base/glossa-ordinaria-liber-i-esdrae.md) (4 KB) |
+| São Jerônimo, passagens sobre Esdras | Esd 10; 3 trecho(s) (colunas da PL no rótulo de cada um) | Esd 10: só os parágrafos de outras obras em que cita ou comenta este capítulo (corte por citação de Migne ou palavra-chave: aproximado) |  | [jeronimo-passagens-sobre-esdras.md](base/jeronimo-passagens-sobre-esdras.md) (5 KB) |
+| Cornélio a Lápide, Commentaria in Esdram | Esd 10 | o comentário versículo a versículo ao capítulo (texto da Vulgata, depois a explicação); aproximado (conferir na fonte), ±1 página nas fronteiras |  | [lapide-commentaria-in-esdram.md](base/lapide-commentaria-in-esdram.md) (25 KB) |
+| Latinos medievais, passagens sobre Esdras (Alcuíno a Pedro de Blois) | Esd 10; 5 trecho(s) (colunas da PL no rótulo de cada um) | Esd 10: só os parágrafos de outras obras em que cita ou comenta este capítulo (corte por citação de Migne ou palavra-chave: aproximado) |  | [medievais-passagens-sobre-esdras.md](base/medievais-passagens-sobre-esdras.md) (9 KB) |
+| São Cirilo de Alexandria: passagens sobre Esdras | Esd 10 (trechos que citam ou recordam o episódio; achados por palavra-chave ou citação da LXX) | só 8 trecho(s) em que as obras citam ou recordam este capítulo (janelas em volta da palavra-chave ou da citação da LXX; não é comentário contínuo) | sim | [obras-cirilo-passagens.md](base/obras-cirilo-passagens.md) (16 KB) |
+| São João Crisóstomo: passagens sobre Esdras | Esd 10 (trechos que citam ou recordam o episódio; achados por palavra-chave ou citação da LXX) | só 4 trecho(s) em que as obras citam ou recordam este capítulo (janelas em volta da palavra-chave ou da citação da LXX; não é comentário contínuo) | sim | [obras-crisostomo-passagens.md](base/obras-crisostomo-passagens.md) (9 KB) |
+| Eusébio de Cesareia: passagens sobre Esdras | Esd 10 (trechos que citam ou recordam o episódio; achados por palavra-chave ou citação da LXX) | só 13 trecho(s) em que as obras citam ou recordam este capítulo (janelas em volta da palavra-chave ou da citação da LXX; não é comentário contínuo) | sim | [obras-eusebio-passagens.md](base/obras-eusebio-passagens.md) (29 KB) |
+| Orígenes de Alexandria: passagens sobre Esdras | Esd 10 (trechos que citam ou recordam o episódio; achados por palavra-chave ou citação da LXX) | só 3 trecho(s) em que as obras citam ou recordam este capítulo (janelas em volta da palavra-chave ou da citação da LXX; não é comentário contínuo) | sim | [obras-origenes-passagens.md](base/obras-origenes-passagens.md) (8 KB) |
+| São João Crisóstomo: passagens sobre Esdras | Esd 10 (trechos que citam ou recordam o episódio; achados por palavra-chave ou citação da LXX) | só 1 trecho(s) em que as obras citam ou recordam este capítulo (janelas em volta da palavra-chave ou da citação da LXX; não é comentário contínuo) | sim | [padres-crisostomo-passagens.md](base/padres-crisostomo-passagens.md) (2 KB) |
+| Padres latinos, passagens sobre Esdras (Tertuliano a Isidoro) | Esd 10; 2 trecho(s) (colunas da PL no rótulo de cada um) | Esd 10: só os parágrafos de outras obras em que cita ou comenta este capítulo (corte por citação de Migne ou palavra-chave: aproximado) |  | [padres-passagens-sobre-esdras.md](base/padres-passagens-sobre-esdras.md) (2 KB) |
+| Pseudo-Atanásio, Synopsis scripturae sacrae: Esdras (resumo) | Esd 10: a expulsão das mulheres estrangeiras e a purificação do povo (Esd 9–10); Esdras, ao ver as mulheres misturadas aos hebreus, chora, faz jurar a guarda da Lei e expulsa as mulheres (Esd 9–10; o trecho vem do «segundo livro») | o resumo do livro (síntese de poucas linhas, não comentário) | sim | [pseudo-atanasio-synopsis-esdras.md](base/pseudo-atanasio-synopsis-esdras.md) (2 KB) |
+| Santo Tomás de Aquino, Suma teológica: peças que citam Esd 10 | Esd 10: 1 peça(s) (objeção, «sed contra», corpo ou resposta) que citam «I Esdr. 10» (capítulo da Vulgata, convertido à NV) | Esd 10: só as peças que citam o capítulo; a peça inteira (cita também outros capítulos e livros) |  | [tomas-suma-pecas-que-citam-esdras.md](base/tomas-suma-pecas-que-citam-esdras.md) (1 KB) |
+
+## Confirmado que não comentam este capítulo
+
+- Catenas gregas a Esdras: nenhuma edição acessível (Procópio, PG 87, não vai além dos Paralipômenos; qualquer catena manuscrita a Esdras-Neemias não está editada na PG).
+- Sem nenhum arquivo neste capítulo (varridas ou conferidas): Teodoreto (sem comentário nem Quaestiones a Esdras (só o paralelo de 2 Cr 36 no cap. 1)); Procópio (sem comentário a Esdras na PG 87); Basílio; Gregório de Nazianzo; Gregório de Nissa; Atanásio; Hipólito (sem fonte grega acessível (a pasta do khazarzar só tem o ANF em inglês)); Efrém, o Sírio; Afraates.
+- Varridos por palavra-chave e por citação da LXX, sem trecho que trate deste capítulo: Basílio, Nissa, Atanásio, Nazianzo (as obras varridas são as homilias sobre Salmos, esmola, paciência, discursos, Orationes contra Arianos etc.; não é comentário contínuo).
+- Procópio de Gaza: sem comentário a Esdras na PG 87/1 (OCR do archive.org: 0 títulos «In Esdram», 5 menções soltas ao nome, em notas de outros livros).
+- Teodoreto de Ciro: não há comentário nem «Quaestiones» a Esdras (a coleção PG 80 cobre Octateuco, Reinos e Paralipômenos; 0 títulos «Εἰς τὸν Ἔσδραν» no PDF de Reinos e Paralipômenos).
+- Sem comentário a Esdras nem remissão numerada «I Esdr. N» no texto do Corpus Corporum de: Pseudo-Beda, Quaestiones super libros Regum (PL 93); Hugo de S. Vítor, Adnotationes in libros Regum (PL 175); Isidoro de Sevilha, Quaestiones in Vetus Testamentum (PL 83, fora da seção «In Esdram»); Pedro de Riga, Aurora (fragmentos, Corpus 11794). Rábano Mauro não escreveu comentário a Esdras (PL 109 tem Paralipômenos, Judite, Ester, Macabeus); Hugo de S. Vítor, Angelomo e o Pseudo-Beda só comentam Regum; Alcuíno não tem comentário a Esdras; Ruperto de Deutz não tem comentário a Esdras (só remissões soltas em De Trinitate); Beda: os comentários a Esdras e Neemias estão em esd-lat-beda.py (as Quaestiones in Regum só citam o livro). (Menções soltas sem número não foram procuradas.)
+- Pseudo-Jerônimo, Quaestiones Hebraicae in libros Regum et Paralipomenon: a obra não tem seção sobre Esdras (a última entrada é 2 Cr 36,22 = Esd 1,1-3).
+- Bernardo: nenhuma passagem localizada sobre Esd 10 nas obras varridas (citação de Migne ou palavra-chave).
+- Catena aurea: nenhuma lectio das páginas disponíveis nomeia as pessoas de Esd 10 (Ciro, Zorobabel, Ageu, Dario, Esdras, Artaxerxes).
+- Gregório: nenhuma passagem localizada sobre Esd 10 nas obras varridas (citação de Migne ou palavra-chave).
+- Liturgia: Esd 10 não é lido na Missa (Lecionário de 1981, tabelas de Felix Just) nem no Ofício das Leituras (índice bíblico), nem como cântico das Laudes (Felix Just lista só Esd 1; 6; 9 nas férias da 25ª semana, ano ímpar).
+- Menções ao livro e a Esdras como escriba (sem citação de capítulo): ver a pista do cap. 1 e o arquivo do cap. 7.
+- Papas (Angelus, audiências, encíclicas), Catecismo e santos modernos (Teresa de Ávila, João da Cruz, Francisco de Sales, Afonso, Newman): não varridos nesta rodada (só as pistas gerais nos caps. 1, 3, 6, 7, 9, 10).
+- Efrém, o Sírio (Assemani, Opera Syriaca et Latina I): sem comentário a Esdras (nenhum título «In … Esdram»; 19 menções a Esdras e 2 a Zorobabel no OCR do tomo, nenhuma em comentário ao livro); ver os achados por citação em ori-siriaco.
+
+## Pistas (citações em outras obras, a seguir na pesquisa do capítulo)
+
+- Neemias 13,23-31 e Ml 2,10-16 (casamentos mistos) e Dt 7,1-4; Malaquias e Neemias, SEM base nesta pasta.
+- Nicolau de Lira, Postilla litteralis super Biblia (Esdras): fora do Corpus Corporum e sem PDF limpo conferido; procurar no archive.org («Biblia sacra cum glossa ordinaria et postilla Nicolai de Lyra», edições do séc. XV–XVII, OCR ruim) ou na edição de Roma (1471–72). Também a «Postilla moralis» e as «Additiones» de Paulo de Burgos e Mateus Doring.
+- Pedro de Riga, Aurora: o «Liber Esdrae» em versos não está no Corpus Corporum (só fragmentos); procurar a edição Beichner (1965) ou impressos antigos no archive.org.
+- Esd 10 (repúdio das mulheres estrangeiras): ver os arquivos latinos de Esd 10 (Beda, Glossa, Dionísio, Caetano, Lápide); os paralelos do Evangelho (Mt 5,32; 19,9) seriam leitura própria.
+- Esd 10 é o fim do livro; o comentário latino segue com Neemias (II Esdrae). Em Beda, L. III (caput XV ss.) e na Glossa, Liber II Esdrae (Corpus 8962); fora desta pesquisa.
+- Esd 10 ≈ neemias 13: 10,1-44 (divórcio das mulheres estrangeiras; Ne 13,23-30) — não copiar a base de lá; ver neemias/013/base/; SEM base/ nesse capítulo (ainda a fazer)
+- Esd 10 ≈ malaquias 2: 10,3 (Ml 2,16) — não copiar a base de lá; ver malaquias/002/base/; SEM base/ nesse capítulo (ainda a fazer)
+- Esd 10 ≈ Esdras A: 10,1-44 ≈ 1 Esdr 8,88–9,36 (III Esdrae) — não copiar; apócrifo Esdras A = «III Esdrae» na Vulgata (apêndice) e «1 Esdras» na LXX; sem pasta própria: ver o Comestor (cita «III Esdr.») e Josefo, Ant. XI
+- Esd 10 ≈ neemias 10: 10,3.5 (aliança; Ne 10,1-40) — não copiar a base de lá; ver neemias/010/base/; SEM base/ nesse capítulo (ainda a fazer)
+- Esd 10 ≈ josue 7: 10,9 (a confissão de Acã; Js 7,19) — não copiar a base de lá; ver josue/007/base/; já tem 6 arquivo(s) latinos/medievais (agostinho-quaestiones-in-heptateuchum-6, isidoro-quaestiones-in-iosue, lapide-commentaria-in-iosue, pseudobeda-quaestiones-in-iosue, rabano-commentaria-in-iosue, ruperto-in-librum-iosue)
+- Paralelo em neemias 13 (os casamentos mistos: Ne 13,23-31; Ne 10,31); base em `pesquisa/neemias/<ccc>/base/` (13: sem base ainda). NÃO copiada para cá.
+- Paralelo em deuteronomio 7 (Dt 7,1-6; 23,4-9); base em `pesquisa/deuteronomio/<ccc>/base/` (7: sem base ainda). NÃO copiada para cá.
+- Os casamentos mistos (Esd 9–10): leitura contestada já nos Padres (Jerônimo, Agostinho citam o repúdio; ver Mt 19,6 e 1Cor 7,12-15); Catecismo NÃO varrido.
+- Narsai, «On Epiphany - ܥܲܠ ܕܸܢܚܵܐ» (https://syriaccorpus.org/32): trecho com citação de Esdras (vv. 8); fora da comunhão com Roma: só pista (não vai ao site)
+- Narsai, «On Holy Week - ܕܚܲܡܫܵܒܿܫܲܒܵܐ ܕܦܸܨܚܵܐ» (https://syriaccorpus.org/61): trecho com citação de Esdras (vv. 8); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Numbers - ܦܘܼܫܩܐ ܕܣܦܪܐ ܪܒܝܼܥܝܐ ܕܡܬܼܩܪܐ ܕܡܢܝܢܐ ܕܡܦܫܩ ܣܘܥܪܢܐ» (https://syriaccorpus.org/231): trecho com citação de Esdras (vv. 9); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Job - ܦܘܼܫܩܐ ܣܘܼܥܪܢܝܐ ܕܟܬܒܐ ܕܐܝܘܒ ܒܙܥܘܪ̈ܝܬܐ» (https://syriaccorpus.org/233): trecho com citação de Esdras (vv. 18); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Daniel - ܦܘܼܫܩܐ ܕܟܬܒܐ ܕܕܢܝܐܝܠ ܢܒܝܐ ܣܘܼܥܪܢܐܝܼܬ» (https://syriaccorpus.org/245): trecho com citação de Esdras (vv. 15); fora da comunhão com Roma: só pista (não vai ao site)
+- Philoxenos of Mabbug, «Discourse 8: On Poverty - ܡܐܡܪܐ ܕܬܡܢܝܐ ܕܥܠ ܡܣܪܩܘܬܐ» (https://syriaccorpus.org/381): trecho com citação de Esdras (vv. 10); fora da comunhão com Roma: só pista (não vai ao site)
+- Philoxenos of Mabbug, «Discourse 13: On Fornication - ܡܐܡܪܐ ܕܬܠܬܥܣܪ ܕܥܠ ܙܢܝܘܬܐ» (https://syriaccorpus.org/386): trecho com citação de Esdras (vv. 3); fora da comunhão com Roma: só pista (não vai ao site)
+- Timothy II, «On Funeral Rites - ܡܛܠ ܐܲܝܕܿܐ ܕܡܸܫܬܲܡܠܝܐ» (https://syriaccorpus.org/546): trecho com citação de Esdras (vv. 8); fora da comunhão com Roma: só pista (não vai ao site)
+- A expulsão das mulheres estrangeiras (Esd 9–10): Efrém e Afraates: só pista (indicação de memória, a conferir).
