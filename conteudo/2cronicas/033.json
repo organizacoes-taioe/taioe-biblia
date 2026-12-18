@@ -1,0 +1,46 @@
+{
+ "livro": "2cronicas",
+ "cap": 33,
+ "estado": "em preparo",
+ "atualizado": "2026-12-18",
+ "trechos": [
+  {"id": "1", "titulo": "Manassés, rei de Judá", "de": 1},
+  {"id": "2", "titulo": "O cativeiro e a conversão de Manassés", "de": 10},
+  {"id": "3", "titulo": "Amon, rei de Judá", "de": 21}
+ ],
+ "texto": [
+  {"s": "Manassés, rei de Judá"},
+  {"v": 1, "t": "Manassés tinha doze anos quando começou a reinar, e reinou cinquenta e cinco anos em Jerusalém."},
+  {"v": 2, "t": "Fez o que é mau aos olhos do Senhor, segundo as abominações das nações que o Senhor tinha expulsado diante dos filhos de Israel."},
+  {"v": 3, "t": "Reconstruiu os lugares altos que Ezequias, seu pai, tinha destruído; ergueu altares aos baals, fez postes sagrados, prostrou-se diante de todo o exército do céu e o serviu."},
+  {"v": 4, "t": "Construiu altares na casa do Senhor, da qual o Senhor tinha dito: Em Jerusalém estará o meu nome para sempre."},
+  {"v": 5, "t": "Construiu altares a todo o exército do céu nos dois átrios da casa do Senhor."},
+  {"v": 6, "t": "Fez passar pelo fogo os seus filhos no vale de Ben-Enom, praticou a magia, os augúrios e a feitiçaria, instituiu necromantes e adivinhos, e multiplicou o mal aos olhos do Senhor, para irritá-lo."},
+  {"v": 7, "t": "Pôs a imagem do ídolo que tinha feito na casa de Deus, da qual Deus tinha dito a Davi e a Salomão, seu filho: Nesta casa e em Jerusalém, que escolhi entre todas as tribos de Israel, porei o meu nome para sempre;"},
+  {"v": 8, "t": "e não farei mais sair o pé de Israel da terra que dei aos seus pais, contanto que cuidem de pôr em prática tudo o que lhes ordenei, toda a Lei, os estatutos e as normas dados por meio de Moisés."},
+  {"v": 9, "t": "Mas Manassés desencaminhou Judá e os habitantes de Jerusalém, a ponto de fazerem pior que as nações que o Senhor tinha exterminado diante dos filhos de Israel."},
+  {"s": "O cativeiro e a conversão de Manassés"},
+  {"v": 10, "t": "O Senhor falou a Manassés e ao seu povo, mas eles não quiseram ouvir."},
+  {"v": 11, "t": "Então o Senhor fez vir contra eles os chefes do exército do rei da Assíria, que prenderam Manassés com ganchos, o amarraram com correntes de bronze e o levaram para a Babilônia."},
+  {"v": 12, "t": "Na sua angústia, implorou o Senhor seu Deus e humilhou-se profundamente diante do Deus de seus pais."},
+  {"v": 13, "t": "Orou a ele, e Deus se deixou comover, ouviu a sua súplica e o fez voltar para Jerusalém, para o seu reino. E Manassés reconheceu que o Senhor é Deus."},
+  {"v": 14, "t": "Depois disso, construiu uma muralha exterior à Cidade de Davi, a oeste do Gion, no vale, até a entrada da porta dos Peixes, em volta do Ofel, e a elevou muito; e pôs chefes militares em todas as cidades fortificadas de Judá.", "np": 1},
+  {"v": 15, "t": "Tirou da casa do Senhor os deuses estrangeiros e o ídolo, e todos os altares que tinha construído no monte da casa do Senhor e em Jerusalém, e lançou-os fora da cidade."},
+  {"v": 16, "t": "Restaurou o altar do Senhor e ofereceu sobre ele sacrifícios de comunhão e de ação de graças; e ordenou a Judá que servisse ao Senhor, Deus de Israel."},
+  {"v": 17, "t": "Contudo, o povo continuava a oferecer sacrifícios nos lugares altos, mas somente ao Senhor seu Deus."},
+  {"v": 18, "t": "O resto dos feitos de Manassés, a sua oração ao seu Deus e as palavras dos videntes que lhe falavam em nome do Senhor, Deus de Israel, estão nos Atos dos Reis de Israel.", "np": 1},
+  {"v": 19, "t": "A sua oração e como Deus o ouviu, todos os seus pecados e a sua infidelidade, os lugares onde construiu lugares altos e erigiu postes sagrados e ídolos antes de se humilhar, estão escritos na história de Hozai."},
+  {"v": 20, "t": "Manassés adormeceu com seus pais, e o sepultaram na sua casa; e seu filho Amon reinou em seu lugar."},
+  {"s": "Amon, rei de Judá"},
+  {"v": 21, "t": "Amon tinha vinte e dois anos quando começou a reinar, e reinou dois anos em Jerusalém."},
+  {"v": 22, "t": "Fez o que é mau aos olhos do Senhor, como tinha feito Manassés, seu pai; ofereceu sacrifícios a todos os ídolos que Manassés, seu pai, tinha feito, e os serviu."},
+  {"v": 23, "t": "Mas não se humilhou diante do Senhor, como se tinha humilhado Manassés, seu pai; ao contrário, multiplicou as suas culpas."},
+  {"v": 24, "t": "Os seus servos conspiraram contra ele e o mataram em sua casa."},
+  {"v": 25, "t": "Mas o povo da terra matou todos os que tinham conspirado contra o rei Amon, e proclamou rei, em seu lugar, seu filho Josias."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 11, "texto": "Só as Crônicas contam o cativeiro e a conversão de Manassés. Os documentos assírios citam Manassés entre os reis vassalos da Assíria.", "origem": "revista do projeto antigo"},
+  {"id": "n02", "v": 18, "texto": "Uma oração atribuída a Manassés, conservada em grego, circulou na Igreja antiga; não faz parte do cânon das Escrituras.", "origem": "projeto antigo: a Oração de Manassés"}
+ ],
+ "comentarios": {}
+}

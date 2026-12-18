@@ -1,0 +1,64 @@
+{
+ "livro": "2cronicas",
+ "cap": 36,
+ "estado": "em preparo",
+ "atualizado": "2026-12-18",
+ "trechos": [
+  {"id": "1", "titulo": "Os últimos reis de Judá", "de": 1},
+  {"id": "2", "titulo": "Sedecias e a infidelidade do povo", "de": 11},
+  {"id": "3", "titulo": "A destruição de Jerusalém", "de": 17},
+  {"id": "4", "titulo": "O edito de Ciro", "de": 22}
+ ],
+ "texto": [
+  {"s": "Os últimos reis de Judá"},
+  {"v": 1, "t": "O povo da terra tomou Joacaz, filho de Josias, e o proclamou rei em Jerusalém, em lugar de seu pai."},
+  {"v": 2, "t": "Joacaz tinha vinte e três anos quando começou a reinar, e reinou três meses em Jerusalém."},
+  {"v": 3, "t": "O rei do Egito o destituiu em Jerusalém e impôs ao país um tributo de cem talentos de prata e um talento de ouro."},
+  {"v": 4, "t": "O rei do Egito proclamou rei sobre Judá e Jerusalém Eliacim, irmão de Joacaz, e mudou-lhe o nome para Joaquim. Quanto a Joacaz, seu irmão, Necao o levou para o Egito."},
+  {"v": 5, "t": "Joaquim tinha vinte e cinco anos quando começou a reinar, e reinou onze anos em Jerusalém. Fez o que é mau aos olhos do Senhor seu Deus.", "np": 1},
+  {"v": 6, "t": "Nabucodonosor, rei dos caldeus, subiu contra ele e o prendeu com correntes de bronze, para levá-lo à Babilônia."},
+  {"v": 7, "t": "Nabucodonosor levou também para a Babilônia parte dos objetos da casa do Senhor e os pôs no seu templo, na Babilônia."},
+  {"v": 8, "t": "O resto dos feitos de Joaquim, as abominações que cometeu e o que se encontrou contra ele, estão escritos no livro dos Reis de Israel e de Judá. E seu filho Joaquin reinou em seu lugar."},
+  {"v": 9, "t": "Joaquin tinha oito anos quando começou a reinar, e reinou três meses e dez dias em Jerusalém. Fez o que é mau aos olhos do Senhor.", "np": 1},
+  {"v": 10, "t": "Na volta do ano, o rei Nabucodonosor mandou levá-lo para a Babilônia, com os objetos preciosos da casa do Senhor; e proclamou rei sobre Judá e Jerusalém Sedecias, irmão dele."},
+  {"s": "Sedecias e a infidelidade do povo"},
+  {"v": 11, "t": "Sedecias tinha vinte e um anos quando começou a reinar, e reinou onze anos em Jerusalém."},
+  {"v": 12, "t": "Fez o que é mau aos olhos do Senhor seu Deus e não se humilhou diante do profeta Jeremias, que lhe falava da parte do Senhor."},
+  {"v": 13, "t": "Revoltou-se também contra o rei Nabucodonosor, que o tinha feito jurar por Deus; endureceu a sua cerviz e obstinou o seu coração, para não voltar ao Senhor, Deus de Israel."},
+  {"v": 14, "t": "Também todos os chefes dos sacerdotes e o povo multiplicaram as suas infidelidades, segundo todas as abominações das nações, e profanaram a casa do Senhor, que ele tinha consagrado em Jerusalém."},
+  {"v": 15, "t": "O Senhor, Deus de seus pais, enviava-lhes sem cessar os seus mensageiros, desde cedo, porque tinha compaixão do seu povo e da sua morada."},
+  {"v": 16, "t": "Mas eles zombavam dos mensageiros de Deus, desprezavam as suas palavras e escarneciam dos seus profetas, até que a ira do Senhor se levantou contra o seu povo, e não houve mais remédio."},
+  {"s": "A destruição de Jerusalém"},
+  {"v": 17, "t": "Então ele fez vir contra eles o rei dos caldeus, que matou à espada os seus jovens na casa do seu santuário, sem ter compaixão do jovem nem da virgem, do velho nem do ancião: o Senhor entregou todos nas suas mãos."},
+  {"v": 18, "t": "Todos os objetos da casa de Deus, grandes e pequenos, os tesouros da casa do Senhor e os tesouros do rei e dos seus chefes, tudo ele levou para a Babilônia."},
+  {"v": 19, "t": "Incendiaram a casa de Deus, derrubaram a muralha de Jerusalém, queimaram todos os seus palácios e destruíram todos os seus objetos preciosos."},
+  {"v": 20, "t": "Os que escaparam da espada, ele os deportou para a Babilônia, e foram escravos dele e dos seus filhos, até que se estabeleceu o reino dos persas;"},
+  {"v": 21, "t": "para que se cumprisse a palavra do Senhor dita pela boca de Jeremias: até que a terra tivesse gozado os seus sábados, ela descansou durante todos os dias da desolação, até se completarem setenta anos."},
+  {"s": "O edito de Ciro"},
+  {"v": 22, "t": "No primeiro ano de Ciro, rei da Pérsia, para que se cumprisse a palavra do Senhor dita pela boca de Jeremias, o Senhor despertou o espírito de Ciro, rei da Pérsia, que mandou publicar em todo o seu reino, de viva voz e por escrito, esta proclamação:"},
+  {"v": 23, "t": "Assim diz Ciro, rei da Pérsia: O Senhor, o Deus do céu, deu-me todos os reinos da terra, e ele me encarregou de lhe construir uma casa em Jerusalém, que está em Judá. Quem dentre vós pertence a todo o seu povo? Que o Senhor seu Deus esteja com ele, e que suba!"}
+ ],
+ "notas": [
+  {"id": "n01", "v": 6, "texto": "Segundo 2 Reis 24,6, Joaquim adormeceu com seus pais: talvez tenha sido só ameaçado de deportação.", "origem": "projeto antigo: o fim de Joaquim"},
+  {"id": "n02", "v": 10, "texto": "Irmão, isto é, parente: Sedecias era tio de Joaquin (2 Reis 24,17).", "origem": "projeto antigo: o parentesco"},
+  {"id": "n03", "v": 17, "texto": "Em 587 antes de Cristo.", "origem": "revista do projeto antigo: só a data"},
+  {"id": "n04", "v": 21, "texto": "Jeremias anunciou setenta anos de servidão (Jeremias 25,11). A Lei mandava deixar a terra descansar a cada sete anos; o cronista vê no exílio o descanso que ela não tivera.", "origem": "revista do projeto antigo"},
+  {"id": "n05", "v": 22, "texto": "Em 538 antes de Cristo. Estes dois últimos versículos se repetem no começo do livro de Esdras (Esdras 1,1-3), que continua a história.", "origem": "projeto antigo: Esdras"},
+  {"id": "n06", "v": 23, "texto": "Na Bíblia hebraica, as Crônicas são o último livro: as Escrituras de Israel terminam com uma palavra de esperança, e que suba!, o convite a voltar a Jerusalém.", "origem": "projeto antigo: o fim da Bíblia hebraica"}
+ ],
+ "comentarios": {},
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "oito-anos",
+    "ref": "2Cr 36,9",
+    "titulo": "«Oito anos» ou «dezoito anos»?",
+    "contexto": "O hebraico diz que Joaquin tinha «oito anos» quando começou a reinar. 2Rs 24,8, parte da versão grega e a Nova Vulgata dizem «dezoito», o que cabe melhor na história (ele já tinha mulheres, 2Rs 24,15). O nosso texto segue o hebraico, como em 2Cr 22,2.",
+    "opcoes": [
+     {"id": "a", "texto": "«Oito anos»", "nota": "O hebraico como chegou até nós.", "recomendada": true},
+     {"id": "b", "texto": "«Dezoito anos»", "nota": "O número de 2 Reis 24,8, de parte da versão grega e da Nova Vulgata."}
+    ]
+   }
+  ]
+ }
+}
