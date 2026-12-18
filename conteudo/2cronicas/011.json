@@ -1,0 +1,59 @@
+{
+ "livro": "2cronicas",
+ "cap": 11,
+ "estado": "em revisão",
+ "atualizado": "2026-12-18",
+ "trechos": [
+  {"id": "1", "titulo": "Semeías impede a guerra", "de": 1},
+  {"id": "2", "titulo": "Roboão fortifica Judá", "de": 5},
+  {"id": "3", "titulo": "Os sacerdotes e os levitas vêm para Judá", "de": 13},
+  {"id": "4", "titulo": "A família de Roboão", "de": 18}
+ ],
+ "texto": [
+  {"s": "Semeías impede a guerra"},
+  {"v": 1, "t": "Roboão chegou a Jerusalém e reuniu a casa de Judá e de Benjamim, cento e oitenta mil guerreiros escolhidos, para combater contra Israel e devolver o reino a Roboão."},
+  {"v": 2, "t": "Mas a palavra do Senhor foi dirigida a Semeías, homem de Deus, nestes termos:"},
+  {"v": 3, "t": "Dize a Roboão, filho de Salomão, rei de Judá, e a todo o Israel que está em Judá e em Benjamim:"},
+  {"v": 4, "t": "Assim diz o Senhor: Não subais a combater contra os vossos irmãos; volte cada um para sua casa, porque isto vem de mim. Eles ouviram as palavras do Senhor e desistiram de marchar contra Jeroboão."},
+  {"s": "Roboão fortifica Judá"},
+  {"v": 5, "t": "Roboão habitou em Jerusalém e construiu cidades fortificadas em Judá."},
+  {"v": 6, "t": "Reconstruiu Belém, Etam, Técua,"},
+  {"v": 7, "t": "Bet-Sur, Soco, Odolam,"},
+  {"v": 8, "t": "Gat, Maresa, Zif,"},
+  {"v": 9, "t": "Aduram, Laquis, Azeca,"},
+  {"v": 10, "t": "Saraá, Aialon e Hebron, cidades fortificadas em Judá e em Benjamim."},
+  {"v": 11, "t": "Reforçou as fortalezas e pôs nelas comandantes e depósitos de víveres, de azeite e de vinho."},
+  {"v": 12, "t": "Em cada cidade pôs escudos e lanças, e as fortificou muito. Assim Judá e Benjamim ficaram com ele."},
+  {"s": "Os sacerdotes e os levitas vêm para Judá"},
+  {"v": 13, "t": "Os sacerdotes e os levitas que havia em todo o Israel vieram de todo o seu território para junto dele."},
+  {"v": 14, "t": "Os levitas deixaram as suas pastagens e as suas propriedades e vieram para Judá e para Jerusalém, porque Jeroboão e os seus filhos os tinham excluído do sacerdócio do Senhor,"},
+  {"v": 15, "t": "e ele tinha estabelecido sacerdotes para os lugares altos, para os sátiros e para os bezerros que tinha feito."},
+  {"v": 16, "t": "Depois deles, de todas as tribos de Israel, os que tinham posto o coração em buscar o Senhor, Deus de Israel, vieram a Jerusalém para oferecer sacrifícios ao Senhor, Deus de seus pais."},
+  {"v": 17, "t": "Assim fortaleceram o reino de Judá e sustentaram Roboão, filho de Salomão, durante três anos; porque durante três anos andaram no caminho de Davi e de Salomão."},
+  {"s": "A família de Roboão"},
+  {"v": 18, "t": "Roboão tomou por mulher Maalat, filha de Jerimot, filho de Davi, e de Abiail, filha de Eliab, filho de Jessé."},
+  {"v": 19, "t": "Ela lhe deu os filhos Jeús, Semarias e Zaam."},
+  {"v": 20, "t": "Depois dela, tomou Maaca, filha de Absalão, que lhe deu Abias, Etai, Ziza e Salomit."},
+  {"v": 21, "t": "Roboão amou Maaca, filha de Absalão, mais do que todas as suas mulheres e concubinas; pois teve dezoito mulheres e sessenta concubinas, e gerou vinte e oito filhos e sessenta filhas."},
+  {"v": 22, "t": "Roboão pôs Abias, filho de Maaca, à frente, como chefe entre os seus irmãos, porque queria fazê-lo rei."},
+  {"v": 23, "t": "Agiu com habilidade, distribuindo alguns dos seus filhos por todas as regiões de Judá e de Benjamim, por todas as cidades fortificadas; deu-lhes víveres em abundância e procurou para eles muitas mulheres."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 15, "texto": "Os sátiros eram demônios em figura de bode, que se cultuavam nos campos. Os bezerros são os de ouro que Jeroboão pôs em Betel e em Dã.", "origem": "projeto antigo, revista (como Lv 17,7)"}
+ ],
+ "comentarios": {
+  "3": {
+   "temas": [
+    {
+     "id": "levitas-deixam-tudo",
+     "titulo": "Os levitas deixam as suas terras, e com eles vêm os que buscam o Senhor",
+     "versiculos": [13, 14, 16, 17],
+     "itens": [
+      {"id": "teodoreto-par-11-levitas-deixam-tudo-e-vao-a-jerusalem", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Questões sobre os Paralipômenos (Quaestiones in Paralipomena)", "passagem": "comentário a II Paralipômenos, sobre 2 Cr 11,13-17 (PG 80, 821–829)", "texto": "«Depois da divisão do reino, quando Jeroboão fabricou os bezerros de ouro, os sacerdotes e os levitas que moravam nas dez tribos passaram para o reino de Davi, pois ali estava o templo de Deus. […] A narrativa ensina aqui que Jeroboão e os seus filhos os expulsaram contra a vontade deles, para que não servissem ao Senhor, e que puseram no lugar deles sacerdotes dos lugares altos, dos ídolos, das coisas vãs e dos bezerros. Seguiram os sacerdotes e os levitas também homens piedosos das outras tribos: “Foram atrás deles, de todas as tribos de Israel, os que tinham posto o coração em buscar o Senhor, Deus de Israel.” E “vieram a Jerusalém para sacrificar ao Senhor, o Deus deles, e fortaleceram o reino de Judá.”»", "link": "https://web.archive.org/web/2024id_/https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Quaestiones%20in%20libros%20Regnorum%20et%20Paralipomenon.pdf", "original": "Τῆς μέντοι διαιρέσεως γενομένης, καὶ τοῦ Ἱεροβοὰμ τὰς χρυσᾶς δαμάλεις κατασκευάσαντος, οἱ ἐν ταῖς δέκα φυλαῖς οἰκοῦντες ἱερεῖς καὶ Λευῖται πρὸς τὴν Δαβιδικὴν μετέστησαν βασιλείαν· ἐν ἐκείνῃ γὰρ ὁ θεῖος ναός. [...] Ἐνταῦθα δὲ ἡ ἱστορία διδάσκει, ὅτι καὶ ἄκοντας αὐτοὺς ἐξέβαλεν Ἱεροβοὰμ, καὶ οἱ υἱοὶ αὐτοῦ, τοῦ μὴ λειτουργεῖν τῷ Κυρίῳ· καὶ κατέστησεν αὐτῷ ἱερεῖς τῶν ὑψηλῶν, καὶ τοῖς εἰδώλοις, καὶ τοῖς ματαίοις, καὶ ταῖς δαμάλεσιν αἷς ἐποίησεν Ἱεροβοάμ. Ἠκολούθησαν δὲ τοῖς ἱερεῦσι, καὶ τοῖς Λευΐταις, καὶ ἐκ τῶν ἄλλων φυλῶν εὐσεβεῖς· \"Ἀπῆλθον γὰρ, φησὶν, ὀπίσω αὐτῶν ἀπὸ πασῶν φυλῶν Ἰσραὴλ, οἳ ἔδωκαν καρδίαν αὐτῶν ζητῆσαι Κύριον τὸν Θεὸν Ἰσραήλ.\" Καὶ, \"Ἦλθον εἰς Ἱερουσαλὴμ θῦσαι Κυρίῳ τῷ Θεῷ αὐτῶν, καὶ κατισχῦσαι τὴν βασιλείαν Ἰούδα.\""},
+      {"id": "dionisio-2par-11-14-os-levitas-deixam-tudo", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário ao segundo livro dos Paralipômenos (Enarratio in secundum librum Paralipomenon)", "passagem": "art. XI, sobre 2 Par 11,13-16 (nosso 2 Cr 11,13-16) (Opera omnia, t. IV (Montreuil, Cartuxa de Santa Maria dos Prados, 1897), pp. 211–212 (OCR do Google, limpo à mão; não conferido na imagem))", "texto": "«Os sacerdotes e levitas que havia em todo o Israel, isto é, na terra e no reino das dez tribos, que conservaram o nome de Israel por serem muito mais numerosas que as outras, vieram para junto dele, de todas as suas moradas, isto é, das suas habitações e cidades, deixando os arredores e as suas propriedades e passando a Judá e a Jerusalém, porque Jeroboão e os seus descendentes os tinham rejeitado, para que não exercessem o sacerdócio do Senhor. […] Jeroboão fez também para si sacerdotes tirados da ralé do povo; e, porque os levitas não quiseram consentir na idolatria dele nem tomar parte nela, ele os expulsou do seu domínio. Mas também de todas as dez tribos de Israel, quantos tinham dado o seu coração, isto é, se mostraram prontos para buscar o Senhor, Deus de Israel — isto é, esforçar-se por agradar a Deus e unir-se a ele —, vieram a Jerusalém para imolar as suas vítimas diante do Senhor, Deus de seus pais, segundo os preceitos da Lei, nos tempos fixados do ano. […] E fizeram isso com grande perigo, porque era contra o mandamento perverso do seu rei.»", "link": "https://archive.org/details/dionysii-enarr.-genesis-exodus-1-19", "original": "Sacerdotes autem et Levitæ qui erant in universo Israel, id est in terra et regno decem tribuum quæ sibi nomen Israel retinuerunt, eo quod multo plures essent quam reliquæ tribus; venerunt ad eum de cunctis sedibus, id est mansionibus et urbibus suis, relinquentes suburbana et possessiones suas, et transeuntes ad Judam et Jerusalem: eo quod abjecisset eos Jeroboam et posteri ejus, ne sacerdotio Domini fungerentur. [...] Fecit quoque Jeroboam sibi sacerdotes de extremis populorum; et quia Levitæ noluerunt sibi in sua idololatria consentire aut communicare, ipsos de suo abjecit dominio. Sed et de cunctis tribubus Israel decem præfatis, quicumque dederant cor suum, id est, promptos se exhibuerunt, ut quærerent Dominum Deum Israel, id est, Deo placere niterentur et ei uniri, venerunt in Jerusalem ad immolandum victimas suas coram Domino Deo patrum suorum, secundum legis præcepta, statutis temporibus anni. [...] Et istud fecerunt cum magno periculo, quia contra regis sui iniqui vitiosum præceptum."}
+     ]
+    }
+   ]
+  }
+ }
+}

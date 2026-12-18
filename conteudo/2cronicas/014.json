@@ -1,0 +1,45 @@
+{
+ "livro": "2cronicas",
+ "cap": 14,
+ "estado": "em revisão",
+ "atualizado": "2026-12-18",
+ "trechos": [
+  {"id": "1", "titulo": "Asa, rei de Judá", "de": 1},
+  {"id": "2", "titulo": "A vitória sobre Zara, o etíope", "de": 8}
+ ],
+ "texto": [
+  {"s": "Asa, rei de Judá"},
+  {"v": 1, "t": "Asa fez o que é bom e reto aos olhos do Senhor seu Deus."},
+  {"v": 2, "t": "Suprimiu os altares estrangeiros e os lugares altos, quebrou as estelas e cortou os postes sagrados;"},
+  {"v": 3, "t": "e ordenou a Judá que buscasse o Senhor, Deus de seus pais, e praticasse a lei e os mandamentos."},
+  {"v": 4, "t": "Suprimiu de todas as cidades de Judá os lugares altos e os altares de incenso; e o reino esteve em paz sob ele."},
+  {"v": 5, "t": "Construiu cidades fortificadas em Judá, porque a terra estava em paz e não houve guerra contra ele naqueles anos, pois o Senhor lhe deu descanso.", "np": 1},
+  {"v": 6, "t": "Disse a Judá: Construamos estas cidades e cerquemo-las de muralhas, torres, portas e ferrolhos, enquanto a terra ainda está à nossa disposição; porque buscamos o Senhor nosso Deus; nós o buscamos, e ele nos deu descanso de todos os lados. Construíram, pois, e prosperaram."},
+  {"v": 7, "t": "Asa tinha um exército de trezentos mil homens de Judá, que traziam escudo grande e lança, e duzentos e oitenta mil de Benjamim, que traziam escudo pequeno e atiravam com o arco; todos eram guerreiros valentes."},
+  {"s": "A vitória sobre Zara, o etíope"},
+  {"v": 8, "t": "Zara, o etíope, saiu contra eles com um exército de um milhão de homens e trezentos carros, e chegou até Maresa."},
+  {"v": 9, "t": "Asa saiu ao seu encontro, e dispuseram-se em linha de batalha no vale de Sefata, junto de Maresa."},
+  {"v": 10, "t": "Asa invocou o Senhor seu Deus e disse: Senhor, não há outro como tu para socorrer, entre o forte e o fraco. Ajuda-nos, Senhor nosso Deus, porque em ti nos apoiamos e em teu nome viemos contra esta multidão. Senhor, tu és o nosso Deus: que nenhum homem prevaleça contra ti!"},
+  {"v": 11, "t": "O Senhor derrotou os etíopes diante de Asa e de Judá, e os etíopes fugiram."},
+  {"v": 12, "t": "Asa e o povo que estava com ele os perseguiram até Gerara; e caíram tantos etíopes que não restou deles nenhum com vida, porque foram destroçados diante do Senhor e do seu exército. E levaram um despojo muito grande."},
+  {"v": 13, "t": "Atacaram todas as cidades em volta de Gerara, porque o terror do Senhor tinha caído sobre elas; e saquearam todas as cidades, porque havia nelas muito despojo."},
+  {"v": 14, "t": "Atacaram também os acampamentos dos pastores e levaram ovelhas e camelos em grande quantidade. Depois voltaram para Jerusalém."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 8, "texto": "Etíope: de Cuch, a terra ao sul do Egito.", "origem": "projeto antigo, encurtada", "apos": "etíope"}
+ ],
+ "comentarios": {
+  "2": {
+   "temas": [
+    {
+     "id": "oracao-de-asa",
+     "titulo": "A oração de Asa: «Que nenhum homem prevaleça contra ti»",
+     "versiculos": [10],
+     "itens": [
+      {"id": "dionisio-2par-14-10-nenhuma-multidao-prevaleca", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário ao segundo livro dos Paralipômenos (Enarratio in secundum librum Paralipomenon)", "passagem": "art. XIV, sobre 2 Par 14,11 (nosso 2 Cr 14,10), a oração de Asa (Opera omnia, t. IV (Montreuil, Cartuxa de Santa Maria dos Prados, 1897), p. 219 (OCR do Google, limpo à mão; não conferido na imagem))", "texto": "«“Ajuda-nos, Senhor, nosso Deus. Pois é em ti e em teu nome” — isto é, na invocação do teu poder e da tua bondade — “que, tendo confiança, viemos contra esta multidão.” […] “Senhor, tu és o nosso Deus”: isto é, ó Senhor, tu és o nosso Deus; ou então: ó Senhor, nosso Deus, “tu és”, isto é, só a ti compete o ser verdadeiro, pleno e infinito; comparado contigo, o ser das criaturas é como não ser. […] “Que nenhum homem prevaleça contra ti”: isto é, que nenhuma multidão de homens prevaleça sobre nós, que te servimos; pois, prevalecendo sobre nós, julgariam ter de algum modo prevalecido sobre o nosso Deus, como se ele não tivesse podido livrar-nos deles.»", "link": "https://archive.org/details/dionysii-enarr.-genesis-exodus-1-19", "original": "Adjuva nos, Domine Deus noster. In te enim et in nomine tuo, id est in tuæ potestatis ac pietatis invocatione, habentes fiduciam, venimus contra hanc multitudinem. [...] Domine, Deus noster tu es, hoc est, o Domine, tu es Deus noster. Vel, o Domine Deus noster, tu es, id est, tibi soli competit verum, plenum, infinitumque esse, cujus comparatione, esse creaturarum est quasi non esse. [...] Non prævaleat contra te homo, hoc est, nulla hominum multitudo prævaleat nobis cultoribus tuis, quibus prævalendo reputarent se Deo nostro quodammodo prævaluisse, quasi nequiverit nos liberare ab ipsis."}
+     ]
+    }
+   ]
+  }
+ }
+}
