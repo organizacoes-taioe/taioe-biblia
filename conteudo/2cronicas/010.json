@@ -1,7 +1,7 @@
 {
  "livro": "2cronicas",
  "cap": 10,
- "estado": "em preparo",
+ "estado": "em revisão",
  "atualizado": "2026-12-18",
  "trechos": [
   {
@@ -109,5 +109,50 @@
    "origem": "projeto antigo, encurtada"
   }
  ],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "deus-tinha-disposto",
+     "titulo": "«Porque Deus tinha disposto assim»: quem não ouve a Deus anda ao acaso",
+     "versiculos": [
+      15
+     ],
+     "itens": [
+      {
+       "id": "teodoreto-par-10-pergunta-1-por-que-nao-ouviu-o-povo",
+       "autor": "Teodoreto de Ciro",
+       "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico",
+       "obra": "Questões sobre os Paralipômenos (Quaestiones in Paralipomena)",
+       "passagem": "comentário a II Paralipômenos, Pergunta 1 (sobre 2 Cr 10,15) (PG 80, 821–824)",
+       "texto": "«Como entender estas palavras: “O rei não atendeu o povo, porque Deus tinha disposto assim, para cumprir a palavra que o Senhor tinha dito por meio de Aías, de Silo”? Os que gozam do cuidado divino enxergam o que devem fazer, instruídos por Deus; os que estão privados dessa graça andam ao acaso. É isto que o texto mostra aqui: pareceu bem ao Senhor Deus partir em duas partes o reino, por causa das transgressões do pai.»",
+       "link": "https://web.archive.org/web/2024id_/https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Quaestiones%20in%20libros%20Regnorum%20et%20Paralipomenon.pdf",
+       "original": "Πῶς νοητέον τὸ, \"Οὐκ ἤκουσεν ὁ βασιλεὺς τοῦ λαοῦ, ὅτι ἦν μεταστροφὴ ἀπὸ τοῦ Θεοῦ, ἵνα στήσῃ Κύριος τὸν λόγον αὐτοῦ, ὃν ἐλάλησεν ἐν χειρὶ Ἀχιὰ τοῦ Σιλωνίτου;\" Οἱ τῆς θείας κηδεμονίας ἀπολαύοντες συνορῶσι τὸ πρακτέον ὑπὸ τοῦ Θεοῦ σοφιζόμενοι. Οἱ δὲ ταύτης ἐστερημένοι τῆς χάριτος, ὡς ἔτυχε φέρονται. Τοῦτο γὰρ ἐνταῦθα ὁ λόγος δεδήλωκεν, ὅτι ἔδοξε τῷ Δεσπότῃ Θεῷ ῥῆξαι διχῆ τὴν βασιλείαν διὰ τὰς τοῦ πατρὸς παρανομίας."
+      }
+     ]
+    },
+    {
+     "id": "conselho-dos-jovens",
+     "titulo": "Roboão ouve os jovens: imaturos de juízo, não de idade",
+     "versiculos": [
+      8,
+      9,
+      10
+     ],
+     "itens": [
+      {
+       "id": "rabano-paralipomenos-l4-c10-jovens-de-animo-nao-de-idade",
+       "autor": "Rábano Mauro",
+       "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato",
+       "obra": "Comentário aos Paralipômenos (Commentaria in Paralipomena)",
+       "passagem": "livro 4, cap. 10, sobre o conselho dos jovens (PL 109, 483)",
+       "texto": "«“Ele, porém, deixou o conselho dos anciãos e consultou os jovens que tinham crescido com ele e o acompanhavam.” A Escritura nem sempre chama alguém de jovem pela idade, mas pela instabilidade do espírito. Roboão não era, então, jovem de idade, pois começou a reinar aos quarenta e um anos; era, porém, rude e imaturo de juízo. […] Isso representa os maus governantes da Igreja, que, entregues aos desejos terrenos, descuidam dos súditos, comprazem-se na multidão dos que os adulam e, no entanto, não têm a solicitude devida pelos que lhes foram confiados.»",
+       "link": "https://mlat.uzh.ch/browser/cps_2.RabMau.CoInPa",
+       "original": "At ille reliquit consilium senum et cum juvenibus tractare coepit qui cum eo nutriti fuerant, et erant in comitatu illius, etc. Juvenem autem non semper juxta aetatem nominat Scriptura, sed juxta instabilitatem animi. Non enim fuit Roboam eo tempore juvenis aetate, quia quadragesimo primo anno aetatis suae regnare coepit; sed sensu fuit brutus et puer. [...] Significat ergo malos rectores in Ecclesia, qui terrenis cupiditatibus dediti negligunt curam habere subditorum, et delectantes gaudent in multitudine sibi obsequentium, nec tamen condignam habent sollicitudinem sibi commissorum."
+      }
+     ]
+    }
+   ]
+  }
+ }
 }

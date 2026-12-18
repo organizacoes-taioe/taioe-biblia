@@ -1,7 +1,7 @@
 {
  "livro": "2cronicas",
  "cap": 6,
- "estado": "em preparo",
+ "estado": "em revisão",
  "atualizado": "2026-12-18",
  "trechos": [
   {
@@ -209,5 +209,109 @@
    "origem": "projeto antigo, encurtada"
   }
  ],
- "comentarios": {}
+ "comentarios": {
+  "2": {
+   "temas": [
+    {
+     "id": "estrado-de-bronze",
+     "titulo": "Salomão de joelhos sobre o estrado, no meio do povo: a oração pública e humilde",
+     "versiculos": [
+      13
+     ],
+     "itens": [
+      {
+       "id": "lapide-2par-6-13-o-estrado-onde-o-rei-ora",
+       "autor": "Cornélio a Lápide",
+       "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado",
+       "obra": "Comentário ao segundo livro dos Paralipômenos (Commentaria in librum II Paralipomenon)",
+       "passagem": "comentário a II Par. 6,13 (nosso 2 Cr 6,13), p. 726 (Commentaria in Sacram Scripturam, t. II, Lyon, Pelagaud, ed. oitocentista, p. 726 (conferido na imagem do archive.org))",
+       "texto": "«“Salomão tinha feito um estrado de bronze”: como uma tribuna elevada, de onde o rei, sentado a ensinar ou de joelhos a orar, fosse ouvido por todo o povo ao redor. Por isso acrescenta: “no meio do átrio”, isto é, no meio do átrio do povo.»",
+       "link": "https://archive.org/details/commentariainscr02lapi",
+       "original": "Fecerat Salomon basim aeneam] per modum suggestus altioris, in quo sedens docensque, vel genuflectens et orans audiretur à toto populo circumstante. Unde addit: In medio basilicae,] id est, in medio atrii populi."
+      },
+      {
+       "id": "rabano-paralipomenos-l3-c6-o-estrado-e-a-humildade",
+       "autor": "Rábano Mauro",
+       "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato",
+       "obra": "Comentário aos Paralipômenos (Commentaria in Paralipomena)",
+       "passagem": "livro 3, cap. 6, sobre o estrado de bronze (PL 109, 463)",
+       "texto": "«“Salomão tinha feito um estrado de bronze e o tinha colocado no meio do átrio; subiu nele.” Que significa o estrado de bronze feito por Salomão, senão a solidez da verdadeira humildade? Foi ela que o nosso Salvador ensinou de modo todo especial com a palavra, e mostrou com o exemplo […].»",
+       "link": "https://mlat.uzh.ch/browser/cps_2.RabMau.CoInPa",
+       "original": "Siquidem fecerat Salomon basin aeneam, et posuerat eam in medio basilicae [...]: stetitque super eam, et reliqua. Quid per basim aeneam, quam fecerat Salomon, nisi soliditas verae humilitatis designatur? quam Salvator noster praecipue docuit verbo, et ostendit exemplo [...]."
+      }
+     ]
+    },
+    {
+     "id": "habitar-com-os-homens",
+     "titulo": "«Será que Deus habitará com os homens na terra?»: quem nem os céus contêm alarga o coração do fiel",
+     "versiculos": [
+      18
+     ],
+     "itens": [
+      {
+       "id": "agostinho-sermao-23-cap7-o-coracao-nao-e-estreito",
+       "autor": "Santo Agostinho",
+       "sobre": "bispo de Hipona (354–430), Doutor da Igreja",
+       "obra": "Sermões sobre as Escrituras (Sermones de Scripturis)",
+       "passagem": "sermão 23, cap. 7 (PL 38, 158)",
+       "texto": "«O coração do fiel não é estreito demais para Deus. O temor tem apertos; o amor tem largura. Não é estreito o coração do fiel, para quem foi estreito o templo de Salomão. Pois o próprio Salomão, ao construí-lo, disse a Deus: “Se nem o céu dos céus te basta...” E, no entanto, “o templo de Deus é santo, e esse templo sois vós”. E diz o Apóstolo em outro lugar: “Nós somos o templo do Deus vivo.” E como o prova? Pelo que está escrito: “Habitarei neles.” […] Não temas a vinda do teu Deus, não temas o afeto do teu Deus: ele não te aperta ao chegar; ao contrário, vindo, te alargará. E para que saibas que te alargará, não prometeu apenas vir: “Habitarei neles”; prometeu também a largura, acrescentando: “E andarei entre eles.”»",
+       "link": "https://mlat.uzh.ch/browser/cps_2.AugHip.SeDeSc",
+       "original": "Cor fidelis templum non angustum Deo. Timor habet angustias, amor latitudinem. Non est angustum cor fidelis, cui angustum fuit templum Salomonis. Nam et ipse cum fabricaret hoc, dixit: Si coelum coeli non sufficit tibi. Et certe templum Dei sanctum est, quod estis vos. Nos enim, ait alio loco, templum Dei vivi sumus. Et hoc unde probas, tanquam ei diceretur? Sicut scriptum est, inquit, Habitabo in eis. [...] Noli timere adventum Dei tui, noli timere affectum Dei tui: non te angustat, cum venerit; imo veniendo dilatabit te. Nam ut scias, quoniam dilatabit te, non solum adventum suum promisit, Habitabo in eis: sed ipsam etiam latitudinem, addendo, Et deambulabo."
+      }
+     ]
+    },
+    {
+     "id": "orar-na-casa",
+     "titulo": "«Ouve a oração feita neste lugar»: orar na casa de Deus, convertido do pecado",
+     "versiculos": [
+      19,
+      20,
+      21,
+      26
+     ],
+     "itens": [
+      {
+       "id": "hildeberto-sermao-87-dedicacao-orar-na-casa",
+       "autor": "Hildeberto de Lavardin",
+       "sobre": "bispo de Le Mans e arcebispo de Tours (c. 1056–1133), poeta e pregador",
+       "obra": "Sermões (Sermones)",
+       "passagem": "sermão 87, na dedicação da igreja de São Nicolau, sexto (PL 171, 748)",
+       "texto": "«“Ouve, Senhor, a voz da oração que o teu servo faz a ti neste lugar, e ouve a oração do teu povo Israel, qualquer que seja a que fizer neste lugar.” […] Irmãos caríssimos, tudo o que se fez na Lei antiga é figura da nova e foi posto por escrito por causa de nós. O templo do Senhor, construído outrora, foi figura da Igreja, e a sua dedicação, exemplo da nossa. Se foi chamada casa do Senhor aquela onde se ofereciam sacrifícios e vítimas, com muito mais razão deve chamar-se casa do Senhor a casa de oração em que se celebram os sacramentos do seu corpo e do seu sangue. E se o Senhor prometeu ouvir ali a oração do seu povo, com quanto mais razão serão acolhidas as nossas preces nesta casa, onde há verdadeiros orantes da paixão do Senhor!»",
+       "link": "https://mlat.uzh.ch/browser/cps_2.HilCen.Sermon36",
+       "original": "Exaudi, Domine, vocem orationis, quam orat ad te servus tuus in loco isto, ut exaudias orationem populi tui Israel, quodcunque oraverit in loco isto. [...] Omnia, fratres charissimi, facta antiquae legis sunt figura novae, et propter nos memoriae commendata. Templum autem Domini antiquitus factum figura fuit Ecclesiae, et dedicatio ejus, nostrae dedicationis exemplum. Si domus Domini vocata est ubi sacrificia et hostiae offerebantur, multo magis orationis domus, in qua carnis et sanguinis ejus celebrantur sacramenta, [domus] Domini vocanda est; et si Dominus orationem populi sui in illa se promisit audire, quanto magis preces nostrae recipientur in ista, ubi sunt veri oratores passionis Dominicae?"
+      },
+      {
+       "id": "pseudojeronimo-quest-hebr-2par-6-26-converter-se",
+       "autor": "Autor antigo (pseudo-Jerônimo)",
+       "sobre": "comentário anônimo (séc. VII–VIII?) transmitido entre as obras de São Jerônimo",
+       "obra": "Questões hebraicas aos livros dos Reis e dos Paralipômenos (Quaestiones Hebraicae in libros Regum et Paralipomenon)",
+       "passagem": "II Paralipômenos, sobre 6,26 (PL 23, 1389D)",
+       "texto": "«“E se converterem do seu pecado.” Note-se: quando se vai orar, é preciso converter-se dos pecados.»",
+       "link": "https://mlat.uzh.ch/browser/cps_2.AuInHiS.QuHeInL",
+       "original": "Et conversi a peccatis suis, exaudias eos. Notandum, quod cum ad orandum pergitur, a peccatis convertendum est."
+      }
+     ]
+    },
+    {
+     "id": "vem-para-o-teu-repouso",
+     "titulo": "«Vem para o teu repouso»: Deus que habita no templo e os sacerdotes vestidos de salvação",
+     "versiculos": [
+      41
+     ],
+     "itens": [
+      {
+       "id": "lapide-2par-6-41-sacerdotes-vestidos-de-salvacao",
+       "autor": "Cornélio a Lápide",
+       "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado",
+       "obra": "Comentário ao segundo livro dos Paralipômenos (Commentaria in librum II Paralipomenon)",
+       "passagem": "comentário a II Par. 6,41 (nosso 2 Cr 6,41), pp. 726–727 (Commentaria in Sacram Scripturam, t. II, Lyon, Pelagaud, ed. oitocentista, p. 726 (conferido na imagem do archive.org))",
+       "texto": "«“Levanta-te, Senhor, e vem para o teu repouso”: para que neste templo, que me mandaste fazer, repouses conosco, no meio de nós, e nele habites sempre. O repouso de Deus é, pois, o templo: ali ele é adorado com preces, votos e sacrifícios. […] “Que os teus sacerdotes, Senhor Deus, se vistam de salvação”: para que estejam plenamente sãos e salvos, e assim possam salvar também os leigos. Por salvação entende a corporal, mas sobretudo a espiritual, isto é, a justiça e a santidade. Alude, com efeito, ao Salmo 132,9 (Vulgata, 131): “Que os teus sacerdotes se vistam de justiça”; quer dizer, que abundem de tal modo em justiça e santidade de vida que pareçam cobertos e cingidos por elas como por uma veste.»",
+       "link": "https://archive.org/details/commentariainscr02lapi",
+       "original": "CONSURGE, DOMINE, IN REQUIEM TUAM,] ut in templo hoc, quod à me fieri jussisti, nobiscum et inter nos quiescas, habitesque jugiter. Requies ergo Dei est templum; ibi enim colitur ipse precibus, votis, sacrificiis, etc. [...] SACERDOTES TUI, DOMINE DEUS, INDUANTUR SALUTEM,] ut plane pleneque sint sani et salvi, ut et laicos salvare queant. Salutem intelligit tum corporalem, tum potius spiritualem, nimirum justitiam et sanctitatem. Alludit enim ad Psalm. 131. 9. Sacerdotes tui induantur justitiam, id est, justitia et vitae sanctitate ita abundent, ut ea quasi veste undique ambiri cingique videantur."
+      }
+     ]
+    }
+   ]
+  }
+ }
 }

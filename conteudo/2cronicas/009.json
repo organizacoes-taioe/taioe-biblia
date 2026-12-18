@@ -1,7 +1,7 @@
 {
  "livro": "2cronicas",
  "cap": 9,
- "estado": "em preparo",
+ "estado": "em revisão",
  "atualizado": "2026-12-18",
  "trechos": [
   {
@@ -171,5 +171,31 @@
    "origem": "projeto antigo, encurtada"
   }
  ],
- "comentarios": {}
+ "comentarios": {
+  "3": {
+   "temas": [
+    {
+     "id": "primeiros-e-ultimos",
+     "titulo": "Os feitos de Salomão, «os primeiros e os últimos»: a grandeza e a queda",
+     "versiculos": [
+      29,
+      30,
+      31
+     ],
+     "itens": [
+      {
+       "id": "rabano-paralipomenos-l4-c9-as-obras-primeiras-e-ultimas",
+       "autor": "Rábano Mauro",
+       "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato",
+       "obra": "Comentário aos Paralipômenos (Commentaria in Paralipomena)",
+       "passagem": "livro 4, cap. 9, sobre «as primeiras e as últimas obras de Salomão» (PL 109, 482)",
+       "texto": "«Quando a Escritura fala das primeiras obras de Salomão, indica as que ele fez antes de prevaricar, como a construção do templo e a variedade das oferendas. As últimas são as que fez depois de transgredir a lei de Deus, ao tomar mulheres estrangeiras, que o levaram até a idolatria. Que direi dessas obras de Salomão? A Sagrada Escritura as censura com veemência e as condena, e não menciona de modo algum nem a penitência dele nem o perdão que Deus lhe tenha dado. Os hebreus, é verdade, pensam que ele escreveu o livro do Eclesiastes em penitência. […] Pois na pessoa de Salomão aparecem uma grandeza admirável e uma queda admirável. O que nele se deu em tempos diversos, primeiro o bem e depois o mal, mostra-se na Igreja, neste mundo, ao mesmo tempo: o bem dele eu entendo como figura dos bons da Igreja, e o mal, dos maus.»",
+       "link": "https://mlat.uzh.ch/browser/cps_2.RabMau.CoInPa",
+       "original": "Quod vero dicit Scriptura opera priora Salomonis, ea demonstrat opera quae gessit antequam praevaricaretur, ut fuerunt aedificatio templi, et oblationum varietas, etc. Novissima autem ea quae dicit opera, sunt ea quae gessit postquam transgressus est legem Dei, ducens alienigenas uxores, quae eum ad idololatriam usque perduxerunt. De his ergo operibus Salomonis quid dicam? quae vehementer arguit sacra Scriptura, atque condemnat, nihilque de poenitentia ejus, vel in eum indulgentia Dei omnino commemorat. Licet Hebraei autument librum Ecclesiasten in poenitentia sua illum conscripsisse. [...] Apparet enim in persona Salomonis mira excellentia et mira submersio. Quod ergo in illo diversis temporibus et prius bonum, et posterius malum, haec in Ecclesia in isto adhuc saeculo simul in uno tempore ostenditur; nam bona illius bonos Ecclesiae, mala autem illius malos Ecclesiae significare puto."
+      }
+     ]
+    }
+   ]
+  }
+ }
 }

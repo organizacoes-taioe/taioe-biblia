@@ -1,7 +1,7 @@
 {
  "livro": "2cronicas",
  "cap": 8,
- "estado": "em preparo",
+ "estado": "em revisão",
  "atualizado": "2026-12-18",
  "trechos": [
   {
@@ -105,5 +105,42 @@
    "origem": "projeto antigo, encurtada"
   }
  ],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "lugares-santos-e-culto",
+     "titulo": "«São santos os lugares onde entrou a arca»: a piedade de Salomão e o holocausto de cada dia",
+     "versiculos": [
+      11,
+      12,
+      13,
+      14
+     ],
+     "itens": [
+      {
+       "id": "teodoreto-par-8-a-filha-do-farao-e-a-arca",
+       "autor": "Teodoreto de Ciro",
+       "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico",
+       "obra": "Questões sobre os Paralipômenos (Quaestiones in Paralipomena)",
+       "passagem": "comentário a II Paralipômenos, sobre 2 Cr 8,11-14 (PG 80, 821)",
+       "texto": "«Tão grande era a piedade de Salomão que transferiu a filha do faraó para o palácio recém-construído, dizendo: “A minha mulher não deve habitar na casa de Davi, rei de Israel, porque são santos os lugares onde entrou a arca do Senhor.” Estabeleceu também os porteiros e os cantores, segundo as disposições de Davi.»",
+       "link": "https://web.archive.org/web/2024id_/https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Quaestiones%20in%20libros%20Regnorum%20et%20Paralipomenon.pdf",
+       "original": "Τοσαύτη δὲ ἦν ἡ τοῦ Σολομῶντος εὐσέβεια, ὅτι τοῦ Φαραὼ τὴν θυγατέρα εἰς τὰ νεόδμητα μετέστησε βασίλεια, λέγων· \"Οὐ κατοικήσει ἡ γυνή μου ἐν οἴκῳ Δαβὶδ βασιλέως Ἰσραήλ, ὅτι ἅγιος οὗτος, οὗ εἰσῆλθεν ἐκεῖ ἡ κιβωτὸς Κυρίου.\" Κατέστησε δὲ καὶ τοὺς πυλωροὺς, καὶ τοὺς ᾠδούς, κατὰ τὰς τοῦ Δαβὶδ διατάξεις."
+      },
+      {
+       "id": "rabano-paralipomenos-l3-c8-o-holocausto-de-cada-dia",
+       "autor": "Rábano Mauro",
+       "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato",
+       "obra": "Comentário aos Paralipômenos (Commentaria in Paralipomena)",
+       "passagem": "livro 3, cap. 8, sobre os holocaustos de cada dia e as classes dos sacerdotes (PL 109, 471)",
+       "texto": "«“Então Salomão ofereceu holocaustos ao Senhor sobre o altar do Senhor que tinha construído diante do vestíbulo, segundo o que era prescrito para cada dia, conforme o mandamento de Moisés: nos sábados, nas luas novas e nas festas.” […] O nosso Pacífico oferece, pelos seus membros, no altar da fé católica que ergueu na sua Igreja diante da entrada da pátria celeste, holocaustos de boas obras ao Senhor cada dia, isto é, em todo o tempo da vida presente, até a consumação do século. […] “Holocausto” quer dizer “totalmente queimado”: o holocausto se consome no altar quando, no coração de um eleito que se consagrou todo a Deus, no corpo e no coração, se realiza uma obra boa no fogo ardente da caridade.»",
+       "link": "https://mlat.uzh.ch/browser/cps_2.RabMau.CoInPa",
+       "original": "Tunc obtulit Salomon holocausta Domino super altare Domini quod exstruxerat ante porticum, ut per singulos dies offerretur in eo juxta praeceptum Moysi in sabbatis, in kalendis, et in festis diebus [...]. Offert pacificus noster per membra sua, in altari fidei catholicae, quod construxit in Ecclesia sua ante ingressum coelestis patriae, holocausta bonorum operum Domino per singulos dies, hoc est, per omne tempus praesentis vitae, usque ad consummationem videlicet saeculi. [...] Holocaustum ergo, totum incensum dicitur: nam holocaustum crematur in altari, cum in corde cujuscunque electi, qui seipsum totum, et carne videlicet et corde Deo voverat, opus bonum fervente charitatis igne patratur."
+      }
+     ]
+    }
+   ]
+  }
+ }
 }
