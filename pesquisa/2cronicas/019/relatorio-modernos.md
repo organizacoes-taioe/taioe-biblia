@@ -1,0 +1,15 @@
+# 2 Cr 19: relatório do grupo modernos
+9 achados (Belarmino 2, Bossuet 2, Dionísio 2, Tomás 1, Vianney 1, Escrivá 1).
+- Vianney, sermão do 14.º domingo depois de Pentecostes (t. I, pp. 136-138), 19,2-3: o santo Josafá quase pereceu com Acab; frequentar o mundo faz tomar o seu espírito; as boas obras o salvaram (rel. 3; OCR do archive.org corrigido à mão, não conferido na imagem).
+- Belarmino, *De officio principis christiani* II, 19,2-3: Deus se desagrada de quem, tendo recebido benefícios, põe a confiança nos homens e se alia aos inimigos dele (rel. 3).
+- Dionísio, art. XIX, 19,2-3: amar os ímpios como homens à imagem de Deus, evitar a familiaridade e não os socorrer em causa injusta (rel. 3).
+- Tomás, Suma II-II q.71 a.3, 19,2: «prestar auxílio ao ímpio» = cooperar no mal; o advogado e a causa injusta (rel. 2; o «em sentido contrário» e o corpo).
+- Dionísio, art. XIX, 19,6-7: o juiz exerce o julgamento de Deus e será julgado por ele; Deus não faz acepção de pessoas (rel. 3).
+- Bossuet, *Fragmento sobre a ambição*, 19,5-7: Josafá, o poder a serviço da justiça; «imitai a sua justiça» (rel. 3).
+- Belarmino, *De officio principis christiani* II, 19,5-7.11: a justiça com temor de Deus e a divisão entre os assuntos do sacerdote e os do rei (rel. 3).
+- Bossuet, *Sermão sobre a unidade da Igreja* (1681), 19,11: Josafá e Amarias entre os pares rei e sacerdote (rel. 2; uma frase numa lista).
+- Escrivá, *É Cristo que passa* 33 (Epifania), nota a 2 Cr 19,7: «Deus não faz acepção de pessoas» (rel. 2; três frases, citação curta; texto conferido só pela página do escriva.org).
+Dúvidas de leitura: no Belarmino o OCR lê «Amasios» onde pus «Amarias» (Vulgata) e «mereberis» onde pus «merebaris»; conferir na imagem se o principal publicar. Dionísio: texto digital do Google, não conferido na imagem.
+Pistas não gravadas: Escrivá, *Conversaciones* 40 («La vocación la da Dios, y para Dios no hay acepción de personas»; nota a 2 Cr 19,7); Tomás, *Super Rom.* 1 (consentir com o pecado, «impio praebes auxilium»), *Super Rom.* 8 (todo pecador é inimigo de Deus, 19,2), *Super Tit.* 3; Belarmino, *De Conciliis* I, 20 (19,11, Josafá e Amarias contra Ozias) e vol. 7 (19,11 em polêmica); Lápide, notas a 19,2 e 19,6 (repetem Dionísio); Suma II-II q.74 a.2 e q.186 a.10 (só objeções). Dionísio 19,11 e Lápide não gravados para não passar de um terço.
+Como se procurou: base/ do capítulo (Lápide, Dionísio e Caetano em OCR; Suma, Bernardo, medievais) e o mapa das fontes; Corpus Thomisticum (975 páginas dos caches, por «II Par./Paral. N» e por frases do texto); caches de Belarmino (12 tomos), Granada (13), Bossuet (7), Sales (20), Vianney, Antônio de Pádua (80 sermões) e Newman (268), por citação e por frases; Dionísio, o Cartuxo (Opera omnia t. IV, 1897, texto digital do Google) e Lápide (t. II, archive.org, páginas conferidas na imagem onde se cita); João da Cruz (Subida), Afonso (Do grande meio da oração); escriva.org (só pelo WebFetch: o site bloqueia o acesso automático); busca na web (vatican.va, Catecismo, papas): nada achado sobre 2 Cr 16–20.
+Autores novos: nenhum.

@@ -1,0 +1,13 @@
+# 2 Cr 20: relatório do grupo gregos
+
+**4 achados** (relevância)
+- Teodoreto, PG 80, 833-836: 20,3-4: Josafá não confiou no número nem nas armas; buscou o Senhor e jejuou (2).
+- Teodoreto, 20,20-22: levitas cantores à frente do exército, no lugar dos combatentes armados; Deus volta os inimigos uns contra os outros (3).
+- Teodoreto, 20,35-37: Deus, «médico das almas», censura pelo profeta Eliezer a amizade com Ocozias e anuncia a correção (2).
+- **Cirilo de Jerusalém**, *Catequese* 16,28 (1): Jaziel, no tempo de Josafá, participou do Espírito Santo, como os outros profetas dos Paralipômenos. Atenção: o texto grego da PG lê «Ὀζιήλ» (por Ἰεζιήλ/Jaziel) e «Ἀσάφ» (por Asa): conferir na ed. crítica (Reischl-Rupp) antes de publicar; a tradução usa os nomes do nosso texto. Entra só se o principal aceitar um achado de relevância 1.
+- Fora: 20,12 e 20,15-17 em Teodoreto (só paráfrase do texto, sem acréscimo; a base já traz); Teodoreto sobre «Vale da Bênção» (só nome); Procópio (cópia de Teodoreto).
+- **Liturgia das Horas**: 2 Cr 20,1-9.13-24 é a 1ª leitura do Ofício das Leituras da sexta-feira da 15ª semana do Tempo Comum (ver `base/liturgia.md`).
+- Afraates *Dem.* 16, 19, 21, 23: falsos positivos; Dem. 23,54 («ouviste Asa e ajudaste Josafá») é só lista (fora).
+
+**Como se procurou**: base e pistas do capítulo; texto grego limpo de Teodoreto (PG 80, cópia do Wayback, já em `base/`); varredura sem acentos de todos os textos gregos do cache (≈1.700 arquivos: Crisóstomo, Basílio, Nazianzo, Nissa, Cirilo de Alexandria e de Jerusalém, Atanásio, Damasceno, Máximo, Epifânio, Clemente, Teodoreto nos Salmos, Isaías, Ezequiel e Profetas) por 17 frases da LXX de 2 Cr 16–20 e pelo nome Josafá: só Teodoreto e Cirilo de Jerusalém comentam; busca de frase no texto completo do archive.org (volumes da PG, OCR) e na web: só devolveu a Bíblia, os catenistas que copiam Teodoreto e as *Constituições Apostólicas* (19,2 em lista de «não se associar aos maus», sem comentário). Siríaco (Afraates *Dem.* 16, 19, 21, 23): os blocos são falsos positivos de máquina (Dem. 16, 19, 21: Isaías, Ezequiel, Manassés/Judá; Dem. 23,54: «ouviste Asa e ajudaste Josafá» em lista de orações atendidas, sem comentário), ficam de fora. Procópio e Pseudo-Atanásio, *Synopsis*: cópia/resumo de Teodoreto, não duplicados.
+**Limite para o principal decidir**: o grupo só achou Teodoreto (um autor só por capítulo, contra a regra do terço); os Padres gregos não deixaram comentário a estes capítulos nos textos que se consegue ler (o grego patrístico não se busca por frase na web; faltam Crisóstomo em Mt/Sl/Is, Basílio *Reg. fus.* 55, Doroteu, Barsanúfio e Clímaco, que não estão em texto limpo).

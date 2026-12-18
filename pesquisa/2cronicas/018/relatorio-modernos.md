@@ -1,0 +1,8 @@
+# 2 Cr 18: relatório do grupo modernos
+0 achados. Quase tudo é paralelo de 1 Rs 22 (já publicado) e os modernos só repetem a cena.
+- Vianney, sermão do 14.º domingo depois de Pentecostes (Sermons, t. I, pp. 136-138) conta o socorro de Deus a Josafá cercado («le Seigneur le secourut et écarta de lui tous ses ennemis», 18,31), mas ligado à repreensão de Jeú: gravei no cap. 19 (2-3). Se o principal quiser 18,31 em separado, o trecho é «Ayant livré le combat ... écarta de lui tous ses ennemis».
+- Bossuet (Œuvres oratoires, t. 5, sermão do Quaresmal de Saint-Germain) usa «Acab: eu o odeio» (18,7), tema já publicado em 1 Rs 22,8: fora.
+- Lápide 18: remete a 3 Rs 22; nada novo. Dionísio 18: só o texto. Belarmino, *De Conciliis* e *De Romano Pontifice*, usa os 400 profetas e Miqueias como argumento: é paralelo de Reis, fora.
+- Suma, pistas da base (I q.114 a.1 ad 1; II-II q.172 a.6 arg.2): só nomeiam Sedecias/Miqueias sem comentar 2 Cr; fora.
+Como se procurou: base/ do capítulo (Lápide, Dionísio e Caetano em OCR; Suma, Bernardo, medievais) e o mapa das fontes; Corpus Thomisticum (975 páginas dos caches, por «II Par./Paral. N» e por frases do texto); caches de Belarmino (12 tomos), Granada (13), Bossuet (7), Sales (20), Vianney, Antônio de Pádua (80 sermões) e Newman (268), por citação e por frases; Dionísio, o Cartuxo (Opera omnia t. IV, 1897, texto digital do Google) e Lápide (t. II, archive.org, páginas conferidas na imagem onde se cita); João da Cruz (Subida), Afonso (Do grande meio da oração); escriva.org (só pelo WebFetch: o site bloqueia o acesso automático); busca na web (vatican.va, Catecismo, papas): nada achado sobre 2 Cr 16–20.
+Autores novos: nenhum.

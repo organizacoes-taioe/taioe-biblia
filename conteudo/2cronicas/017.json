@@ -1,0 +1,79 @@
+{
+ "livro": "2cronicas",
+ "cap": 17,
+ "estado": "em revisão",
+ "atualizado": "2026-12-18",
+ "trechos": [
+  {"id": "1", "titulo": "Josafá, rei de Judá", "de": 1},
+  {"id": "2", "titulo": "Os mestres da Lei", "de": 7},
+  {"id": "3", "titulo": "O poder de Josafá", "de": 10}
+ ],
+ "texto": [
+  {"s": "Josafá, rei de Judá"},
+  {"v": 1, "t": "Seu filho Josafá reinou em seu lugar e fortaleceu-se contra Israel."},
+  {"v": 2, "t": "Pôs tropas em todas as cidades fortificadas de Judá e estabeleceu guarnições na terra de Judá e nas cidades de Efraim que Asa, seu pai, tinha tomado."},
+  {"v": 3, "t": "O Senhor esteve com Josafá, porque ele andou nos primeiros caminhos de Davi, seu pai, e não buscou os baals,"},
+  {"v": 4, "t": "mas buscou o Deus de seu pai e andou nos seus mandamentos, e não fez como Israel."},
+  {"v": 5, "t": "O Senhor consolidou o reino nas suas mãos, e todo o Judá trazia presentes a Josafá, que teve riquezas e glória em abundância."},
+  {"v": 6, "t": "O seu coração tornou-se ousado nos caminhos do Senhor, e ele suprimiu ainda de Judá os lugares altos e os postes sagrados."},
+  {"s": "Os mestres da Lei"},
+  {"v": 7, "t": "No terceiro ano do seu reinado, enviou os seus oficiais Ben-Hail, Abdias, Zacarias, Natanael e Miqueias para ensinar nas cidades de Judá;"},
+  {"v": 8, "t": "e com eles os levitas Semeías, Natanias, Zabadias, Asael, Semiramot, Jônatas, Adonias, Tobias e Tob-Adonias, e os sacerdotes Elisama e Jorão."},
+  {"v": 9, "t": "Ensinavam em Judá, tendo consigo o livro da lei do Senhor; percorriam todas as cidades de Judá e instruíam o povo."},
+  {"s": "O poder de Josafá"},
+  {"v": 10, "t": "O terror do Senhor caiu sobre todos os reinos das terras em volta de Judá, e não ousaram fazer guerra contra Josafá."},
+  {"v": 11, "t": "Também dos filisteus traziam presentes a Josafá e um tributo em prata; e os árabes lhe traziam rebanhos: sete mil e setecentos carneiros e sete mil e setecentos bodes."},
+  {"v": 12, "t": "Josafá foi crescendo cada vez mais em poder; e construiu em Judá fortalezas e cidades de armazéns."},
+  {"v": 13, "t": "Tinha muitos recursos nas cidades de Judá e, em Jerusalém, guerreiros valentes."},
+  {"v": 14, "t": "Este é o seu recenseamento, segundo as suas famílias. De Judá, os chefes de mil: Ednas, o chefe, com trezentos mil guerreiros valentes;", "np": 1},
+  {"v": 15, "t": "depois dele, o chefe Joanã, com duzentos e oitenta mil;"},
+  {"v": 16, "t": "depois dele, Amasias, filho de Zecri, que se tinha oferecido ao Senhor, com duzentos mil guerreiros valentes."},
+  {"v": 17, "t": "De Benjamim: Eliada, guerreiro valente, com duzentos mil homens armados de arco e de escudo;"},
+  {"v": 18, "t": "depois dele, Jozabad, com cento e oitenta mil homens armados para a guerra."},
+  {"v": 19, "t": "Estes estavam a serviço do rei, sem contar os que o rei tinha posto nas cidades fortificadas de todo o Judá."}
+ ],
+ "notas": [],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "primeiros-caminhos",
+     "titulo": "Nos primeiros caminhos de Davi, com o coração ousado nos caminhos do Senhor",
+     "versiculos": [3, 4, 5, 6],
+     "itens": [
+      {"id": "jeronimo-contra-pelagianos-2-21-primeiros-caminhos", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Diálogo contra os pelagianos (Dialogus contra Pelagianos)", "passagem": "livro 2, 21, sobre 2 Cr 17,3-6 (PL 23, 558B)", "texto": "«De Josafá, rei de Judá, está escrito: «O Senhor esteve com Josafá, que andou nos primeiros caminhos de Davi, seu pai.» Daí se entende que ele teve as primeiras justiças de Davi, e não os pecados que vieram depois. «Não pôs a esperança nos baals, mas no Deus de seu pai, e andou nos seus mandamentos, e não segundo os pecados de Israel. E o Senhor consolidou o reino na sua mão, e todo o Judá deu presentes a Josafá, e ele teve riquezas sem conta e muita glória.» E, «tomando o seu coração ousadia nos caminhos do Senhor, suprimiu também os lugares altos e os bosques de Judá.»»", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.DiCoPe", "original": "De Josaphat rege Juda scriptum est: Et fuit Dominus cum Josaphat, qui ambulavit in viis David patris sui prioribus. Ex quo intelligitur primas eum David habuisse justitias, et novissima non habuisse peccata. Non speravit, ait, in Baalim, sed in Deo patris sui, et ambulavit in praeceptis illius, et non juxta peccata Israel. Confirmavitque Dominus regnum in manu ejus et dedit omnis Juda munera Josaphat, factaeque sunt ei infinitae pecuniae atque divitiae, et multa gloria. Cumque sumpsisset cor ejus audaciam propter vias Domini, etiam excelsa et lucos de Juda abstulit."},
+      {"id": "teodoreto-2par-17-3-5-buscou-o-deus-de-seu-pai", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário aos Paralipômenos (Quaestiones in Paralipomena, comentário corrido)", "passagem": "comentário a 2 Cr 17,3-5 (Josafá busca o Deus de seu pai e o Senhor firma o reino) (PG 80, 832 (colunas pelas marcas do PDF; a conferir))", "texto": "«A narrativa louva Josafá por ter imitado, nos primeiros tempos, a virtude de Davi. […] E conta também as suas obras dignas de louvor: “Buscou o Senhor, o Deus de seu pai, andou nos seus mandamentos e não fez como Israel.” Mostra, além disso, o fruto dessas obras: “O Senhor consolidou o reino nas suas mãos, e ele teve riqueza e muita glória”».", "link": "https://web.archive.org/web/2024id_/https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Quaestiones%20in%20libros%20Regnorum%20et%20Paralipomenon.pdf", "original": "Ἐπαινεῖ τὸν Ἰωσαφὰτ ἡ ἱστορία, ὡς κατ᾽ ἀρχὰς τοῦ Δαβὶδ ζηλώσαντα τὴν ἀρετήν· [...] Διηγεῖται δὲ αὐτοῦ καὶ τὰ ἀξιέπαινα κατορθώματα. «Κύριον γὰρ, φησὶ, τὸν Θεὸν τοῦ πατρὸς αὑτοῦ ἐξεζήτησε, καὶ ἐν ταῖς ἐντολαῖς αὐτοῦ ἐπορεύθη, καὶ οὐ κατὰ τὰ ἔργα Ἰσραήλ.» Δείκνυσι δὲ καὶ τὸν τούτων καρπόν· «Καὶ κατεύθυνε Κύριος τὴν βασιλείαν ἐν χειρὶ αὐτοῦ, καὶ ἐγένετο αὐτῷ πλοῦτος καὶ δόξα πολλή.»"},
+      {"id": "lapide-2par-17-6-7-a-piedade-torna-audaz", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao segundo livro dos Paralipômenos (Commentaria in librum II Paralipomenon)", "passagem": "comentário a II Par. 17,6-7, p. 739 (Commentaria in Sacram Scripturam, t. II, Lyon, Pelagaud, ed. oitocentista, p. 739 (conferido na imagem do archive.org))", "texto": "«A piedade, a religião e a guarda da lei divina tornavam Josafá audaz, de modo que não temia nenhum súdito nem inimigo, mas, apoiado em Deus, arrancou com ousadia os lugares altos e os bosques sagrados que outros reis piedosos, por medo de ofender o povo ou de o ver revoltado, tinham tolerado e permitido. […] Vê aqui o que faz a piedade e a reta intenção, que nada teme e tudo ousa, com a ajuda de Deus.»", "link": "https://archive.org/details/commentariainscr02lapi", "original": "Josaphat audacem faciebat pietas, religio et custodia legis divinæ, ut neminem subditorum vel hostium timeret, sed fisus Deo audacter excelsa et lucos succideret, quæ alii pii reges, timentes populi offensam vel rebellionem, tolerarant et permiserant. [...] Vide hic quid faciat pietas piaque intentio, quæ nil timet, et omnia audet Deo secundante. Talis fuit hoc ævo Pius V Pontifex, qui Deo nixus reges non timuit, sed regum, imo et Turcarum fuit terror et flagellum. Sanctitas enim omnibus est terrori, æque ac venerationi. [...] Insignis hic fuit zelus regis Josaphat, quem olim imitati sunt S. Stephanus Hungarorum primus rex, S. Ludovicus Francorum, S. Wenceslaus dux Bohemorum, et nostro ævo reges Hispaniæ et Lusitaniæ, qui magnis impensis Indias utrasque subjugarunt, ut earum incolas ad veri Dei cognitionem et cultum per viros religiosos traducerent."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "mestres-da-lei",
+     "titulo": "Mestres enviados pelas cidades com o livro da Lei, para ensinar o povo",
+     "versiculos": [7, 8, 9],
+     "itens": [
+      {"id": "bossuet-fragmento-ambicao-josafa-manda-ensinar-o-povo", "autor": "Jacques-Bénigne Bossuet", "sobre": "bispo de Meaux (1627–1704), pregador e escritor; não canonizado", "obra": "Fragmento sobre a ambição (Fragment sur l'ambition), do Quaresmal de Saint-Germain (1666), não pregado", "passagem": "Œuvres oratoires, t. 5, p. 129, sobre 2 Cr 17,7-9 (Œuvres oratoires, ed. J. Lebarq, t. 5 (OCR do archive.org, corrigido à mão; sem as notas e variantes do editor; não conferido na imagem))", "texto": "«Este príncipe, considerando que todo bem lhe vinha de Deus e tocado por justo reconhecimento, empenhou-se em fazê-lo reinar em todo o seu império. E a Escritura observa que, para realizar tão belo desígnio, tinha particular cuidado em escolher, entre os levitas e os ministros de Deus, os mais versados na sua santa lei, que enviava às cidades para que o povo fosse instruído: “Percorriam todas as cidades de Judá e instruíam o povo.” E não é sem razão que os antigos concílios da Igreja da Gália propuseram muitas vezes aos nossos reis o exemplo deste grande monarca, cuja conduta foi seguida de uma bênção de Deus toda manifesta.»", "link": "https://archive.org/details/uvresoratoiresd05boss", "original": "Ce prince, considérant que tout bien lui venait de Dieu et touché d'une juste reconnaissance, entreprit de le faire régner dans tout son empire. Et l'Écriture remarque que, pour accomplir un si beau dessein, il avait un soin particulier de choisir entre les lévites et les ministres de Dieu ceux qui étaient les mieux versés dans sa sainte loi, qu'il envoyait dans les villes afin que le peuple fût instruit : Circuibant cunctas urbes Juda, et erudiebant populum. Et ce n'est pas sans raison que les anciens conciles de l'Église gallicane ont souvent proposé à nos rois l'exemple de ce grand monarque, dont la conduite fut suivie d'une bénédiction de Dieu toute manifeste."},
+      {"id": "dionisio-2par-17-7-9-os-doutores-enviados-ao-povo", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário ao segundo livro dos Paralipômenos (Enarratio in secundum librum Paralipomenon)", "passagem": "art. XVII, sobre 2 Cr 17,7-9, p. 226 (Opera omnia, t. IV (Montreuil, Cartuxa de Santa Maria dos Prados, 1897), p. 226 (texto digital do Google, limpo à mão; não conferido na imagem))", "texto": "«Aqui se conta como o rei enviou sacerdotes e levitas e príncipes tementes a Deus, que iam de cidade em cidade instruir o povo na Lei de Deus. Nisto se vê a grande bondade e devoção deste rei, que instruiu e governou o seu povo não só com leis civis e positivas, mas também com as divinas; e oxalá os prelados e os príncipes cristãos se edifiquem devidamente com este glorioso exemplo.»", "link": "https://archive.org/details/dionysii-enarr.-genesis-exodus-1-19", "original": "Hic recitatur qualiter misit quosdam sacerdotes atque Levitas, timoratosque principes, qui pergebant de urbe in urbem ad populum instruendum in lege Dei. In quo patet magna bonitas et devotio regis hujus, qui non solum legibus civilibus ac positivis, sed etiam divinis plebem suam instruxit, rexitque: quo glorioso exemplo utinam prælati et principes christiani debite ædificentur."},
+      {"id": "rabano-paralipomenos-l4-c17-doutores-enviados", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentário aos Paralipômenos (Commentaria in Paralipomena)", "passagem": "livro 4, cap. 17, sobre 2 Cr 17,6-9 (PL 109, 489A–B)", "texto": "«Retirou os lugares altos e os bosques da terra de Judá, porque se esforça por tirar todo escândalo do meio das fileiras dos fiéis. Este rei envia os seus príncipes e sacerdotes às cidades de Judá, para que instruam o povo nos preceitos da lei do Senhor, quando manda santos doutores a diversos povos, para lhes pregar o Evangelho de Cristo.»", "link": "https://mlat.uzh.ch/browser/cps_2.RabMau.CoInPa", "original": "Excelsa et lucos de terra Juda tulit, quia omne scandalum de credentium turmis auferre contendit. Mittit rex iste principes suos ac sacerdotes in urbes Juda, ut erudiant populum praecepta legis Domini, cum doctores sanctos ad diversos populos dirigit, ut illis praedicent Evangelium Christi."}
+     ]
+    }
+   ]
+  },
+  "3": {
+   "temas": [
+    {
+     "id": "oferecido-ao-senhor",
+     "titulo": "Amasias, «que se tinha oferecido ao Senhor»: a oferta de boa vontade",
+     "versiculos": [16],
+     "itens": [
+      {"id": "lapide-2par-17-16-amasias-oferecido-ao-senhor", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao segundo livro dos Paralipômenos (Commentaria in librum II Paralipomenon)", "passagem": "comentário a II Par. 17,16, pp. 739–740 (Commentaria in Sacram Scripturam, t. II, Lyon, Pelagaud, ed. oitocentista, p. 739–740 (conferido na imagem do archive.org))", "texto": "«“Amasias, consagrado ao Senhor.” Em hebraico, hammitnaddab, isto é, segundo Vatablo, aquele que se ofereceu de livre vontade ao Senhor, ou seja, que se devotou à milícia sagrada, para combater por Deus e pelo culto de Deus contra os ídolos e os idólatras, e pelo seu fiel e piedoso rei Josafá. Semelhantes foram outrora os soldados do Templo, ou templários, que se devotaram à milícia sagrada para a defesa da Terra Santa e do templo de Jerusalém. Vede São Bernardo, no sermão aos soldados do Templo.»", "link": "https://archive.org/details/commentariainscr02lapi", "original": "Amasias consecratus Domino. Hebr. hammitnaddab, id est ut Vatablus, qui sponte se obtulit Domino, hoc est, militiæ sacræ se devovit, ut pugnaret pro Deo Deique cultu contra idola et idololatras, ac pro fideli et pio rege suo Josaphat. Similes olim fuere milites Templi sive Templarii, qui militiæ sacræ se devoverunt pro tutela terræ sanctæ et templi Jerosolymitani. Vide S. Bernardum in serm. ad milites Templi."},
+      {"id": "teodoreto-2par-17-16-oferecer-se-ao-senhor-dons-nao-pecados", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário aos Paralipômenos (Quaestiones in Paralipomena, comentário corrido)", "passagem": "comentário a 2 Cr 17,16 (Amasias, que se tinha oferecido ao Senhor) (PG 80, 832 (colunas pelas marcas do PDF; a conferir))", "texto": "«Chama de “oferecido ao Senhor” de boa vontade aquele que oferece não por causa de pecados, mas que traz dons a Deus».", "link": "https://web.archive.org/web/2024id_/https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Quaestiones%20in%20libros%20Regnorum%20et%20Paralipomenon.pdf", "original": "Ἑκουσιαζόμενον δὲ τῷ Κυρίῳ λέγει τὸν οὐχ ὑπὲρ ἁμαρτημάτων προσφέροντα, ἀλλὰ δῶρα προσκομίζοντα τῷ Θεῷ."}
+     ]
+    }
+   ]
+  }
+ }
+}

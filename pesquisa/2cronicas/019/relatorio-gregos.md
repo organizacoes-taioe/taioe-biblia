@@ -1,0 +1,10 @@
+# 2 Cr 19: relatório do grupo gregos
+
+**3 achados**, os três de Teodoreto (PG 80, 832-833)
+- 19,2-3 (relevância 3): do «ajudar o ímpio» tira que o bem anterior abranda o castigo (Deus poupou Josafá) e que devemos fugir do parentesco e da amizade dos que Deus odeia.
+- 19,6-7 (relevância 3): os juízes diante do olhar de Deus: não vender a justiça por presentes nem por amizade.
+- 19,11 (relevância 2): sacerdote, chefe e levitas; «o Senhor estará com o bom» (não simplesmente «convosco»: com quem tem bom propósito).
+- 19,2 também aparece nas *Constituições Apostólicas* VI (reproduzidas nas catenas da PG 55), mas só em lista, sem comentar, e a obra é pseudoepígrafa: fora.
+
+**Como se procurou**: base e pistas do capítulo; texto grego limpo de Teodoreto (PG 80, cópia do Wayback, já em `base/`); varredura sem acentos de todos os textos gregos do cache (≈1.700 arquivos: Crisóstomo, Basílio, Nazianzo, Nissa, Cirilo de Alexandria e de Jerusalém, Atanásio, Damasceno, Máximo, Epifânio, Clemente, Teodoreto nos Salmos, Isaías, Ezequiel e Profetas) por 17 frases da LXX de 2 Cr 16–20 e pelo nome Josafá: só Teodoreto e Cirilo de Jerusalém comentam; busca de frase no texto completo do archive.org (volumes da PG, OCR) e na web: só devolveu a Bíblia, os catenistas que copiam Teodoreto e as *Constituições Apostólicas* (19,2 em lista de «não se associar aos maus», sem comentário). Siríaco (Afraates *Dem.* 16, 19, 21, 23): os blocos são falsos positivos de máquina (Dem. 16, 19, 21: Isaías, Ezequiel, Manassés/Judá; Dem. 23,54: «ouviste Asa e ajudaste Josafá» em lista de orações atendidas, sem comentário), ficam de fora. Procópio e Pseudo-Atanásio, *Synopsis*: cópia/resumo de Teodoreto, não duplicados.
+**Limite para o principal decidir**: o grupo só achou Teodoreto (um autor só por capítulo, contra a regra do terço); os Padres gregos não deixaram comentário a estes capítulos nos textos que se consegue ler (o grego patrístico não se busca por frase na web; faltam Crisóstomo em Mt/Sl/Is, Basílio *Reg. fus.* 55, Doroteu, Barsanúfio e Clímaco, que não estão em texto limpo).
