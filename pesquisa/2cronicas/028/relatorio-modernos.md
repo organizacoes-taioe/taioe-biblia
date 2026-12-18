@@ -1,0 +1,9 @@
+# 2 Cr 28: relatório do grupo modernos
+4 achados (Lápide 2, Dionísio 1, Lourenço 1). No mínimo do pedido (4 a 7); Lápide tem 2 de 4.
+- Lápide, nota a 28,15 (rel. 3): a clemência dos israelitas com os cativos de Judá, modelo para os príncipes cristãos; a clemência pode mais do que a violência. Não achei nenhum moderno que ligue 28,15 ao bom samaritano.
+- Lápide, nota a 28,23 (rel. 2): os deuses de Damasco eram demônios; a loucura igual dos romanos (Agostinho).
+- Dionísio, art. 28 (28,22-23) (rel. 2): na tribulação Acaz «não voltou a si»; serviu os deuses que o feriam.
+- Lourenço, Quaresmal II p. 94 (28,24) (rel. 2): Acaz fecha o templo e apaga as lâmpadas; Ezequias os reabre; imagem do endemoninhado.
+Não gravados: Dionísio 28,3 («Deus de Acaz por criação, não por veneração»; rel. 1); Dionísio 28,5-8 (narrativa, remete a 2 Rs 16); Lápide 28,5 (Rasin, flagelo de Judá); Dionísio, sobre Oded e 28,9-15 (narração).
+Quem não comenta: Catecismo, Papas, Escrivá, Tomás (Acaz só em Is 7, já publicado), Newman, Belarmino (Acaz em 2 Rs 16 e Is 7), Granada, Sales.
+Como se procurou: base/ do capítulo e mapa das fontes; caches de pesquisa (Corpus Thomisticum, 657 páginas, por «Par./Paral.» 26–30 e por nomes; Lourenço de Bríndisi, 12 volumes do Opera omnia, por nomes e pelas notas «2 Par»; Belarmino, 12 tomos; Granada; Bossuet; Francisco de Sales; Antônio de Pádua; Newman; Francisco, homilias de Santa Marta; Dionísio Cartuxo t. IV, texto do Google Books no archive.org, bem melhor que o da base). Escrivá: o índice só tem 2 Cr 7 e 19 (nada em 26–30). Catecismo: nenhuma citação de 2 Cr 26–30 achada nos arquivos em cache (não varrido no site). Liturgia: 2 Cr 26–30 não é lido na Missa nem nas Horas (base). Busca na web (WebSearch) deu só textos bíblicos: nada de Papas ou santos. Nada conferido na imagem (OCR do archive.org, limpo à mão). Autores novos: nenhum (todos em autores.json).
