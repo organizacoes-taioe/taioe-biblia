@@ -1,7 +1,7 @@
 {
  "livro": "2cronicas",
  "cap": 14,
- "estado": "em preparo",
+ "estado": "em revisão",
  "atualizado": "2026-12-18",
  "trechos": [
   {"id": "1", "titulo": "Asa, rei de Judá", "de": 1},
@@ -28,5 +28,18 @@
  "notas": [
   {"id": "n01", "v": 8, "texto": "Etíope: de Cuch, a terra ao sul do Egito.", "origem": "projeto antigo, encurtada", "apos": "etíope"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "2": {
+   "temas": [
+    {
+     "id": "oracao-de-asa",
+     "titulo": "A oração de Asa: «Que nenhum homem prevaleça contra ti»",
+     "versiculos": [10],
+     "itens": [
+      {"id": "dionisio-2par-14-10-nenhuma-multidao-prevaleca", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário ao segundo livro dos Paralipômenos (Enarratio in secundum librum Paralipomenon)", "passagem": "art. XIV, sobre 2 Par 14,11 (nosso 2 Cr 14,10), a oração de Asa (Opera omnia, t. IV (Montreuil, Cartuxa de Santa Maria dos Prados, 1897), p. 219 (OCR do Google, limpo à mão; não conferido na imagem))", "texto": "«“Ajuda-nos, Senhor, nosso Deus. Pois é em ti e em teu nome” — isto é, na invocação do teu poder e da tua bondade — “que, tendo confiança, viemos contra esta multidão.” […] “Senhor, tu és o nosso Deus”: isto é, ó Senhor, tu és o nosso Deus; ou então: ó Senhor, nosso Deus, “tu és”, isto é, só a ti compete o ser verdadeiro, pleno e infinito; comparado contigo, o ser das criaturas é como não ser. […] “Que nenhum homem prevaleça contra ti”: isto é, que nenhuma multidão de homens prevaleça sobre nós, que te servimos; pois, prevalecendo sobre nós, julgariam ter de algum modo prevalecido sobre o nosso Deus, como se ele não tivesse podido livrar-nos deles.»", "link": "https://archive.org/details/dionysii-enarr.-genesis-exodus-1-19", "original": "Adjuva nos, Domine Deus noster. In te enim et in nomine tuo, id est in tuæ potestatis ac pietatis invocatione, habentes fiduciam, venimus contra hanc multitudinem. [...] Domine, Deus noster tu es, hoc est, o Domine, tu es Deus noster. Vel, o Domine Deus noster, tu es, id est, tibi soli competit verum, plenum, infinitumque esse, cujus comparatione, esse creaturarum est quasi non esse. [...] Non prævaleat contra te homo, hoc est, nulla hominum multitudo prævaleat nobis cultoribus tuis, quibus prævalendo reputarent se Deo nostro quodammodo prævaluisse, quasi nequiverit nos liberare ab ipsis."}
+     ]
+    }
+   ]
+  }
+ }
 }
