@@ -1,0 +1,34 @@
+{
+ "livro": "esdras",
+ "cap": 3,
+ "estado": "em preparo",
+ "atualizado": "2026-12-18",
+ "trechos": [
+  {"id": "1", "titulo": "A reconstrução do altar", "de": 1},
+  {"id": "2", "titulo": "Os alicerces do templo", "de": 7}
+ ],
+ "texto": [
+  {"s": "A reconstrução do altar"},
+  {"v": 1, "t": "Quando chegou o sétimo mês, estando os filhos de Israel nas suas cidades, o povo reuniu-se como um só homem em Jerusalém."},
+  {"v": 2, "t": "Então Josué, filho de Josedec, com os seus irmãos, os sacerdotes, e Zorobabel, filho de Salatiel, com os seus irmãos, puseram-se a construir o altar do Deus de Israel, para oferecerem sobre ele holocaustos, como está escrito na lei de Moisés, homem de Deus."},
+  {"v": 3, "t": "Assentaram o altar sobre os seus alicerces, porque tinham medo dos povos das terras, e ofereceram sobre ele holocaustos ao Senhor, os holocaustos da manhã e da tarde."},
+  {"v": 4, "t": "Celebraram a festa das Tendas, como está escrito, e ofereceram holocaustos cada dia, segundo o número prescrito para cada dia;"},
+  {"v": 5, "t": "e depois disso, o holocausto perpétuo, os das luas novas e de todas as festas consagradas ao Senhor, e os de todos os que faziam ofertas voluntárias ao Senhor."},
+  {"v": 6, "t": "Desde o primeiro dia do sétimo mês começaram a oferecer holocaustos ao Senhor, embora os alicerces do templo do Senhor ainda não tivessem sido lançados."},
+  {"s": "Os alicerces do templo"},
+  {"v": 7, "t": "Deram dinheiro aos cortadores de pedra e aos carpinteiros, e comida, bebida e azeite aos sidônios e aos tírios, para que trouxessem madeira de cedro do Líbano, por mar, até Jope, conforme a autorização que Ciro, rei da Pérsia, lhes tinha dado."},
+  {"v": 8, "t": "No segundo mês do segundo ano da sua chegada à casa de Deus, em Jerusalém, Zorobabel, filho de Salatiel, e Josué, filho de Josedec, com o resto dos seus irmãos, os sacerdotes e os levitas, e todos os que tinham voltado do cativeiro para Jerusalém, começaram a obra; e encarregaram os levitas de vinte anos para cima de dirigir os trabalhos da casa do Senhor."},
+  {"v": 9, "t": "Jesua, com os seus filhos e os seus irmãos, e Cadmiel com os seus filhos, os filhos de Judá, como um só homem, dirigiam os que faziam a obra na casa de Deus; e também os filhos de Henadad, com os seus filhos e os seus irmãos, os levitas."},
+  {"v": 10, "t": "Quando os construtores lançaram os alicerces do templo do Senhor, os sacerdotes, com as suas vestes, puseram-se de pé com as trombetas, e os levitas, filhos de Asaf, com os címbalos, para louvar o Senhor, segundo as disposições de Davi, rei de Israel.", "np": 1},
+  {"v": 11, "t": "E cantavam, louvando e dando graças ao Senhor: Porque ele é bom, porque é eterna a sua misericórdia para com Israel! E todo o povo erguia grandes aclamações, louvando o Senhor, porque tinham sido lançados os alicerces da casa do Senhor."},
+  {"v": 12, "t": "Muitos dos sacerdotes, dos levitas e dos chefes de famílias, já idosos, que tinham visto o primeiro templo, choravam em alta voz quando se lançaram diante dos seus olhos os alicerces desta casa, enquanto muitos outros erguiam a voz em aclamações de alegria."},
+  {"v": 13, "t": "E ninguém podia distinguir o clamor das aclamações de alegria do clamor do choro do povo, porque o povo erguia grandes aclamações, e o ruído se ouvia de longe."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "O sétimo mês era o das grandes festas: o dia das Aclamações, o dia da Expiação e a festa das Tendas.", "origem": "revista do projeto antigo: sem a referência"},
+  {"id": "n02", "v": 2, "texto": "Josué era o sumo sacerdote; o seu pai, Josedec, tinha sido levado para o exílio.", "origem": "revista do projeto antigo: só quem é"},
+  {"id": "n03", "v": 9, "texto": "Este Jesua é o levita de 2,40, não o sumo sacerdote.", "origem": "projeto antigo"},
+  {"id": "n04", "v": 12, "texto": "O templo de Salomão, destruído uns cinquenta anos antes.", "origem": "revista do projeto antigo: sem a interpretação"}
+ ],
+ "comentarios": {}
+}

@@ -1,0 +1,48 @@
+{
+ "livro": "esdras",
+ "cap": 4,
+ "estado": "em preparo",
+ "atualizado": "2026-12-18",
+ "trechos": [
+  {"id": "1", "titulo": "Os adversários impedem a obra", "de": 1},
+  {"id": "2", "titulo": "Cartas contra Jerusalém", "de": 6}
+ ],
+ "texto": [
+  {"s": "Os adversários impedem a obra"},
+  {"v": 1, "t": "Quando os adversários de Judá e de Benjamim souberam que os exilados estavam construindo um templo ao Senhor, Deus de Israel,"},
+  {"v": 2, "t": "vieram ter com Zorobabel e com os chefes das famílias e lhes disseram: Queremos construir convosco, porque, como vós, buscamos o vosso Deus, e é a ele que oferecemos sacrifícios desde o tempo de Asaradon, rei da Assíria, que nos trouxe para cá."},
+  {"v": 3, "t": "Mas Zorobabel, Josué e os outros chefes das famílias de Israel lhes responderam: Não vos cabe construir conosco uma casa ao nosso Deus; nós, sozinhos, a construiremos ao Senhor, Deus de Israel, como nos ordenou Ciro, rei da Pérsia."},
+  {"v": 4, "t": "Então o povo da terra desencorajava o povo de Judá e o amedrontava, para impedi-lo de construir."},
+  {"v": 5, "t": "E subornaram conselheiros contra eles, para frustrar o seu projeto, durante todo o reinado de Ciro, rei da Pérsia, até o reinado de Dario, rei da Pérsia."},
+  {"s": "Cartas contra Jerusalém"},
+  {"v": 6, "t": "No reinado de Assuero, no começo do seu reinado, escreveram uma acusação contra os habitantes de Judá e de Jerusalém."},
+  {"v": 7, "t": "E no tempo de Artaxerxes, Beselam, Mitridates, Tabeel e os seus outros companheiros escreveram a Artaxerxes, rei da Pérsia; a carta estava escrita em caracteres aramaicos e redigida em aramaico."},
+  {"v": 8, "t": "O chanceler Reum e o escriba Samsai escreveram ao rei Artaxerxes uma carta contra Jerusalém, nestes termos:"},
+  {"v": 9, "t": "O chanceler Reum, o escriba Samsai e os seus outros companheiros, os juízes, os governadores, os funcionários persas, os homens de Uruk, os babilônios, os de Susa, isto é, os elamitas,"},
+  {"v": 10, "t": "e os outros povos que o grande e ilustre Asenafar deportou e estabeleceu nas cidades de Samaria e no resto da Transeufratênia, e assim por diante."},
+  {"v": 11, "t": "Esta é a cópia da carta que lhe enviaram: Ao rei Artaxerxes, os teus servos, os homens da Transeufratênia. E agora:"},
+  {"v": 12, "t": "saiba o rei que os judeus que subiram de junto de ti vieram até nós, a Jerusalém, e estão reconstruindo a cidade rebelde e perversa; acabam de levantar as muralhas e estão consertando os alicerces."},
+  {"v": 13, "t": "Saiba agora o rei que, se esta cidade for reconstruída e as suas muralhas restauradas, não pagarão mais tributo, nem imposto, nem taxa, e o tesouro dos reis sofrerá prejuízo."},
+  {"v": 14, "t": "Nós, que comemos o sal do palácio, não achamos justo ver o rei desonrado; por isso mandamos informar o rei,"},
+  {"v": 15, "t": "para que se procure no livro das memórias de teus pais; e encontrarás nesse livro e saberás que esta cidade é uma cidade rebelde, danosa aos reis e às províncias, e que nela se fazem revoltas desde os tempos antigos; foi por isso que esta cidade foi destruída."},
+  {"v": 16, "t": "Fazemos saber ao rei que, se esta cidade for reconstruída e as suas muralhas restauradas, não terás mais nenhuma posse na Transeufratênia."},
+  {"v": 17, "t": "O rei enviou esta resposta ao chanceler Reum, ao escriba Samsai e aos seus outros companheiros que habitavam em Samaria e no resto da Transeufratênia: Paz! E agora:", "np": 1},
+  {"v": 18, "t": "a carta que nos enviastes foi lida claramente diante de mim."},
+  {"v": 19, "t": "Dei ordem, e procuraram, e encontraram que esta cidade, desde os tempos antigos, se levanta contra os reis, e que nela se fazem rebeliões e revoltas;"},
+  {"v": 20, "t": "houve em Jerusalém reis poderosos, que dominaram toda a Transeufratênia e recebiam tributo, imposto e taxa."},
+  {"v": 21, "t": "Dai, pois, ordem para que esses homens parem, e para que esta cidade não seja reconstruída enquanto eu não der nova ordem."},
+  {"v": 22, "t": "Tende cuidado para não serdes negligentes nisto: por que haveria de crescer o dano, com prejuízo para os reis?"},
+  {"v": 23, "t": "Logo que a cópia da carta do rei Artaxerxes foi lida diante de Reum, do escriba Samsai e dos seus companheiros, eles foram depressa a Jerusalém, aos judeus, e os fizeram parar pela força das armas.", "np": 1},
+  {"v": 24, "t": "Assim foi interrompida a obra da casa de Deus em Jerusalém, e ficou parada até o segundo ano do reinado de Dario, rei da Pérsia."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "Os adversários: a população da região de Samaria, descendente em parte dos colonos estrangeiros que os assírios estabeleceram ali.", "origem": "revista do projeto antigo: sem a data e as referências"},
+  {"id": "n02", "v": 5, "texto": "Dario I reinou de 522 a 486 antes de Cristo.", "origem": "revista do projeto antigo"},
+  {"id": "n03", "v": 6, "texto": "Os versículos 6 a 23 saem da ordem dos tempos: contam acusações posteriores, sob Assuero (Xerxes I) e Artaxerxes I, contra a reconstrução das muralhas de Jerusalém.", "origem": "revista do projeto antigo"},
+  {"id": "n04", "v": 10, "texto": "Asenafar: provavelmente Assurbanípal, rei da Assíria. A Transeufratênia, «o outro lado do rio», era a região a oeste do Eufrates: a Síria e a Palestina.", "origem": "revista do projeto antigo"},
+  {"id": "n05", "v": 14, "texto": "Comer o sal do palácio: estar a serviço do rei e receber dele o sustento; o sal selava a lealdade.", "origem": "projeto antigo"},
+  {"id": "n06", "v": 20, "texto": "Davi e Salomão.", "origem": "projeto antigo"},
+  {"id": "n07", "v": 24, "texto": "O autor volta ao tempo de Dario (versículo 5): o segundo ano dele é 520 antes de Cristo.", "origem": "revista do projeto antigo"}
+ ],
+ "comentarios": {}
+}

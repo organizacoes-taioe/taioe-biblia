@@ -1,0 +1,34 @@
+{
+ "livro": "esdras",
+ "cap": 5,
+ "estado": "em preparo",
+ "atualizado": "2026-12-18",
+ "trechos": [
+  {"id": "1", "titulo": "Ageu e Zacarias; a construção recomeça", "de": 1}
+ ],
+ "texto": [
+  {"s": "Ageu e Zacarias; a construção recomeça"},
+  {"v": 1, "t": "Os profetas Ageu e Zacarias, filho de Ado, profetizaram aos judeus que estavam em Judá e em Jerusalém, em nome do Deus de Israel, que estava sobre eles."},
+  {"v": 2, "t": "Então Zorobabel, filho de Salatiel, e Josué, filho de Josedec, levantaram-se e começaram a reconstruir a casa de Deus em Jerusalém; e com eles estavam os profetas de Deus, que os ajudavam."},
+  {"v": 3, "t": "Naquele tempo, Tatanai, governador da Transeufratênia, Setar-Buzanai e os seus companheiros vieram ter com eles e lhes disseram: Quem vos deu ordem para construir esta casa e acabar esta estrutura?", "np": 1},
+  {"v": 4, "t": "Então lhes dissemos assim: Quais são os nomes dos homens que estão fazendo esta construção?"},
+  {"v": 5, "t": "Mas os olhos do seu Deus velavam sobre os anciãos dos judeus, e não os fizeram parar, até que o caso fosse levado a Dario e viesse a resposta por escrito sobre isso."},
+  {"v": 6, "t": "Cópia da carta que Tatanai, governador da Transeufratênia, Setar-Buzanai e os seus companheiros, os funcionários da Transeufratênia, enviaram ao rei Dario.", "np": 1},
+  {"v": 7, "t": "Enviaram-lhe um relatório redigido assim: Ao rei Dario, toda a paz!"},
+  {"v": 8, "t": "Saiba o rei que fomos à província de Judá, à casa do grande Deus. Ela está sendo construída com grandes pedras, e põe-se madeira nas paredes; a obra se faz com diligência e progride nas suas mãos."},
+  {"v": 9, "t": "Interrogamos então aqueles anciãos e lhes dissemos: Quem vos deu ordem para construir esta casa e acabar esta estrutura?"},
+  {"v": 10, "t": "Perguntamos-lhes também os seus nomes, para te informar, e escrevemos os nomes dos homens que estão à frente deles."},
+  {"v": 11, "t": "Eles nos responderam assim: Nós somos servos do Deus do céu e da terra, e reconstruímos a casa que tinha sido construída há muitos anos, e que um grande rei de Israel tinha construído e terminado."},
+  {"v": 12, "t": "Mas, porque os nossos pais irritaram o Deus do céu, ele os entregou nas mãos de Nabucodonosor, rei da Babilônia, o caldeu, que destruiu esta casa e deportou o povo para a Babilônia."},
+  {"v": 13, "t": "Mas, no primeiro ano de Ciro, rei da Babilônia, o rei Ciro deu ordem para que esta casa de Deus fosse reconstruída."},
+  {"v": 14, "t": "E os objetos de ouro e de prata da casa de Deus, que Nabucodonosor tinha tirado do templo de Jerusalém e levado para o templo da Babilônia, o rei Ciro os tirou do templo da Babilônia, e foram entregues a um homem chamado Sasabassar, a quem nomeou governador;"},
+  {"v": 15, "t": "e disse-lhe: Toma estes objetos, vai e coloca-os no templo de Jerusalém, e que a casa de Deus seja reconstruída no seu lugar."},
+  {"v": 16, "t": "Então esse Sasabassar veio e lançou os alicerces da casa de Deus em Jerusalém; e desde então até agora ela está sendo construída, e ainda não está terminada."},
+  {"v": 17, "t": "Agora, pois, se parecer bem ao rei, procure-se nos arquivos reais, que estão na Babilônia, se é verdade que o rei Ciro deu ordem para reconstruir esta casa de Deus em Jerusalém; e que o rei nos comunique a sua vontade a esse respeito."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 4, "apos": "dissemos", "texto": "Nota do tradutor: «dissemos» no original, como no relatório dos versículos 9 e 10.", "origem": "nova: o «dissemos» do aramaico"},
+  {"id": "n02", "v": 13, "texto": "Rei da Babilônia: Ciro tomou esse título depois de conquistar a cidade.", "origem": "projeto antigo"}
+ ],
+ "comentarios": {}
+}

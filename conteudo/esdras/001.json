@@ -1,0 +1,30 @@
+{
+ "livro": "esdras",
+ "cap": 1,
+ "estado": "em preparo",
+ "atualizado": "2026-12-18",
+ "trechos": [
+  {"id": "1", "titulo": "O edito de Ciro", "de": 1},
+  {"id": "2", "titulo": "A volta dos exilados", "de": 5}
+ ],
+ "texto": [
+  {"s": "O edito de Ciro"},
+  {"v": 1, "t": "No primeiro ano de Ciro, rei da Pérsia, para que se cumprisse a palavra do Senhor dita pela boca de Jeremias, o Senhor despertou o espírito de Ciro, rei da Pérsia, que mandou publicar em todo o seu reino, de viva voz e por escrito, esta proclamação:"},
+  {"v": 2, "t": "Assim diz Ciro, rei da Pérsia: O Senhor, o Deus do céu, deu-me todos os reinos da terra, e ele me encarregou de lhe construir uma casa em Jerusalém, que está em Judá."},
+  {"v": 3, "t": "Quem dentre vós pertence a todo o seu povo? Que o seu Deus esteja com ele, e que suba a Jerusalém, que está em Judá, e construa a casa do Senhor, Deus de Israel: ele é o Deus que está em Jerusalém."},
+  {"v": 4, "t": "E todos os que restarem, em qualquer lugar onde morem, sejam ajudados pela gente do lugar com prata, ouro, bens e gado, além das ofertas voluntárias para a casa de Deus que está em Jerusalém."},
+  {"s": "A volta dos exilados"},
+  {"v": 5, "t": "Então os chefes das famílias de Judá e de Benjamim, os sacerdotes e os levitas, e todos aqueles cujo espírito Deus tinha despertado, levantaram-se para subir e construir a casa do Senhor, que está em Jerusalém."},
+  {"v": 6, "t": "E todos os seus vizinhos os ajudaram com objetos de prata e de ouro, bens, gado e presentes, além de todas as ofertas voluntárias."},
+  {"v": 7, "t": "O rei Ciro devolveu também os objetos da casa do Senhor que Nabucodonosor tinha levado de Jerusalém e posto no templo do seu deus."},
+  {"v": 8, "t": "Ciro, rei da Pérsia, mandou-os tirar por meio de Mitridates, o tesoureiro, que os contou e entregou a Sasabassar, príncipe de Judá."},
+  {"v": 9, "t": "Esta é a sua lista: trinta bacias de ouro, mil bacias de prata, vinte e nove facas,"},
+  {"v": 10, "t": "trinta taças de ouro, quatrocentas e dez taças de prata de segunda ordem e mil outros objetos:"},
+  {"v": 11, "t": "ao todo, cinco mil e quatrocentos objetos de ouro e de prata. Sasabassar levou tudo isso, quando os exilados subiram da Babilônia para Jerusalém."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "Em 538 antes de Cristo, logo depois da conquista da Babilônia. Ciro permitia aos povos deportados voltar às suas terras e restaurar os seus cultos.", "origem": "revista do projeto antigo: só a data e o costume persa"},
+  {"id": "n02", "v": 8, "texto": "Sasabassar, nome babilônico, foi o chefe da primeira volta; o seu papel passará logo a Zorobabel.", "origem": "revista do projeto antigo: sem a hipótese do parentesco"}
+ ],
+ "comentarios": {}
+}
