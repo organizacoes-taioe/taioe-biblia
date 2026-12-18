@@ -4,127 +4,36 @@
  "estado": "em preparo",
  "atualizado": "2026-12-18",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "Joiada proclama Joás rei",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "A morte de Atalia",
-   "de": 12
-  },
-  {
-   "id": "3",
-   "titulo": "A aliança e a reforma de Joiada",
-   "de": 16
-  }
+  {"id": "1", "titulo": "Joiada proclama Joás rei", "de": 1},
+  {"id": "2", "titulo": "A morte de Atália", "de": 12},
+  {"id": "3", "titulo": "A aliança e a reforma de Joiada", "de": 16}
  ],
  "texto": [
-  {
-   "s": "Joiada proclama Joás rei"
-  },
-  {
-   "v": 1,
-   "t": "No sétimo ano, Joiada tomou coragem e fez aliança com os chefes de cem: Azarias, filho de Jeroam; Ismael, filho de Joanã; Azarias, filho de Obed; Maasias, filho de Adaías; e Elisafat, filho de Zecri."
-  },
-  {
-   "v": 2,
-   "t": "Eles percorreram Judá, reuniram os levitas de todas as cidades de Judá e os chefes das famílias de Israel, e vieram a Jerusalém."
-  },
-  {
-   "v": 3,
-   "t": "Toda a assembleia fez aliança com o rei na casa de Deus. Joiada disse-lhes: Eis o filho do rei! Ele reinará, como o Senhor disse a respeito dos filhos de Davi."
-  },
-  {
-   "v": 4,
-   "t": "Eis, pois, o que haveis de fazer:"
-  },
-  {
-   "v": 5,
-   "t": "um terço de vós, sacerdotes e levitas, que entrais de serviço no sábado, guardará as portas; outro terço estará no palácio do rei, e outro terço na porta do Fundamento; e todo o povo estará nos átrios da casa do Senhor."
-  },
-  {
-   "v": 6,
-   "t": "Ninguém entre na casa do Senhor, a não ser os sacerdotes e os levitas que estão de serviço: estes poderão entrar, porque estão consagrados; e todo o povo observará as prescrições do Senhor."
-  },
-  {
-   "v": 7,
-   "t": "Os levitas cercarão o rei, cada um com as armas na mão; e quem entrar no templo será morto. Acompanhareis o rei quando ele entrar e quando sair."
-  },
-  {
-   "v": 8,
-   "t": "Os levitas e todo o Judá fizeram tudo o que o sacerdote Joiada tinha ordenado. Cada um tomou os seus homens, os que entravam de serviço no sábado e os que saíam de serviço no sábado; porque o sacerdote Joiada não tinha dispensado as turmas.",
-   "np": 1
-  },
-  {
-   "v": 9,
-   "t": "O sacerdote Joiada deu aos chefes de cem as lanças, os escudos grandes e os escudos pequenos do rei Davi, que estavam na casa de Deus."
-  },
-  {
-   "v": 10,
-   "t": "E postou todo o povo, cada um com a arma na mão, desde o lado direito do templo até o lado esquerdo, entre o altar e o templo, em volta do rei."
-  },
-  {
-   "v": 11,
-   "t": "Então fizeram sair o filho do rei, puseram-lhe o diadema e as insígnias e o proclamaram rei. Joiada e os seus filhos o ungiram e gritaram: Viva o rei!"
-  },
-  {
-   "s": "A morte de Atalia"
-  },
-  {
-   "v": 12,
-   "t": "Atalia ouviu o clamor do povo que corria e aclamava o rei, e foi ter com o povo, na casa do Senhor.",
-   "np": 1
-  },
-  {
-   "v": 13,
-   "t": "Viu o rei de pé no seu estrado, à entrada, e os chefes e as trombetas junto do rei, e todo o povo da terra em festa, tocando as trombetas, e os cantores com os instrumentos de música, dirigindo o louvor. Então Atalia rasgou as vestes e gritou: Traição! Traição!"
-  },
-  {
-   "v": 14,
-   "t": "Mas o sacerdote Joiada fez sair os chefes de cem que comandavam o exército e lhes disse: Levai-a para fora do recinto; e quem a seguir, seja morto à espada. Porque o sacerdote tinha dito: Não a mateis na casa do Senhor."
-  },
-  {
-   "v": 15,
-   "t": "Agarraram-na, e, quando ela chegou à entrada da porta dos Cavalos do palácio real, ali a mataram."
-  },
-  {
-   "s": "A aliança e a reforma de Joiada"
-  },
-  {
-   "v": 16,
-   "t": "Joiada fez uma aliança entre si, todo o povo e o rei, para que fossem o povo do Senhor.",
-   "np": 1
-  },
-  {
-   "v": 17,
-   "t": "Todo o povo foi ao templo de Baal e o demoliu; despedaçaram os seus altares e as suas imagens, e mataram Matã, sacerdote de Baal, diante dos altares."
-  },
-  {
-   "v": 18,
-   "t": "Joiada confiou a guarda da casa do Senhor aos sacerdotes levitas, que Davi tinha distribuído em classes na casa do Senhor, para oferecerem os holocaustos ao Senhor, como está escrito na lei de Moisés, com alegria e cânticos, segundo as disposições de Davi."
-  },
-  {
-   "v": 19,
-   "t": "Pôs também porteiros às portas da casa do Senhor, para que não entrasse ninguém impuro por qualquer motivo."
-  },
-  {
-   "v": 20,
-   "t": "Depois tomou os chefes de cem, os nobres, os governantes do povo e todo o povo da terra, e fizeram descer o rei da casa do Senhor; entraram no palácio pela porta Superior e fizeram o rei sentar-se no trono real."
-  },
-  {
-   "v": 21,
-   "t": "Todo o povo da terra se alegrou, e a cidade ficou tranquila. Atalia tinha sido morta à espada."
-  }
+  {"s": "Joiada proclama Joás rei"},
+  {"v": 1, "t": "No sétimo ano, Joiada tomou coragem e fez aliança com os chefes de cem: Azarias, filho de Jeroam; Ismael, filho de Joanã; Azarias, filho de Obed; Maasias, filho de Adaías; e Elisafat, filho de Zecri."},
+  {"v": 2, "t": "Eles percorreram Judá, reuniram os levitas de todas as cidades de Judá e os chefes das famílias de Israel, e vieram a Jerusalém."},
+  {"v": 3, "t": "Toda a assembleia fez aliança com o rei na casa de Deus. Joiada disse-lhes: Eis o filho do rei! Ele reinará, como o Senhor disse a respeito dos filhos de Davi."},
+  {"v": 4, "t": "Eis, pois, o que haveis de fazer: um terço de vós, sacerdotes e levitas, que entrais de serviço no sábado, guardará as portas;"},
+  {"v": 5, "t": "outro terço estará no palácio do rei, e outro terço na porta do Fundamento; e todo o povo estará nos átrios da casa do Senhor."},
+  {"v": 6, "t": "Ninguém entre na casa do Senhor, a não ser os sacerdotes e os levitas que estão de serviço: estes poderão entrar, porque estão consagrados; e todo o povo observará as prescrições do Senhor."},
+  {"v": 7, "t": "Os levitas cercarão o rei, cada um com as armas na mão; e quem entrar no templo será morto. Acompanhareis o rei quando ele entrar e quando sair."},
+  {"v": 8, "t": "Os levitas e todo o Judá fizeram tudo o que o sacerdote Joiada tinha ordenado. Cada um tomou os seus homens, os que entravam de serviço no sábado e os que saíam de serviço no sábado; porque o sacerdote Joiada não tinha dispensado as turmas.", "np": 1},
+  {"v": 9, "t": "O sacerdote Joiada deu aos chefes de cem as lanças, os escudos grandes e os escudos pequenos do rei Davi, que estavam na casa de Deus."},
+  {"v": 10, "t": "E postou todo o povo, cada um com a arma na mão, desde o lado direito do templo até o lado esquerdo, entre o altar e o templo, em volta do rei."},
+  {"v": 11, "t": "Então fizeram sair o filho do rei, puseram-lhe o diadema e o Testemunho e o proclamaram rei. Joiada e os seus filhos o ungiram e gritaram: Viva o rei!"},
+  {"s": "A morte de Atália"},
+  {"v": 12, "t": "Atália ouviu o clamor do povo que corria e aclamava o rei, e foi ter com o povo, na casa do Senhor."},
+  {"v": 13, "t": "Viu o rei de pé junto à sua coluna, à entrada, e os chefes e as trombetas junto do rei, e todo o povo da terra em festa, tocando as trombetas, e os cantores com os instrumentos de música, dirigindo o louvor. Então Atália rasgou as vestes e gritou: Traição! Traição!"},
+  {"v": 14, "t": "Mas o sacerdote Joiada fez sair os chefes de cem que comandavam o exército e lhes disse: Fazei-a sair entre as fileiras; e quem a seguir, seja morto à espada. Porque o sacerdote tinha dito: Não a mateis na casa do Senhor."},
+  {"v": 15, "t": "Puseram-lhe as mãos, e, quando ela chegou à entrada da porta dos Cavalos do palácio real, ali a mataram."},
+  {"s": "A aliança e a reforma de Joiada"},
+  {"v": 16, "t": "Joiada fez uma aliança entre si, todo o povo e o rei, para que fossem o povo do Senhor."},
+  {"v": 17, "t": "Todo o povo foi ao templo de Baal e o demoliu; despedaçaram os seus altares e as suas imagens, e mataram Matã, sacerdote de Baal, diante dos altares."},
+  {"v": 18, "t": "Joiada confiou a guarda da casa do Senhor aos sacerdotes levitas, que Davi tinha distribuído em classes na casa do Senhor, para oferecerem os holocaustos ao Senhor, como está escrito na lei de Moisés, com alegria e cânticos, segundo as disposições de Davi."},
+  {"v": 19, "t": "Pôs também porteiros às portas da casa do Senhor, para que não entrasse ninguém impuro por qualquer motivo."},
+  {"v": 20, "t": "Depois tomou os chefes de cem, os nobres, os governantes do povo e todo o povo da terra, e fizeram descer o rei da casa do Senhor; entraram no palácio pela porta Superior e fizeram o rei sentar-se no trono real."},
+  {"v": 21, "t": "Todo o povo da terra se alegrou, e a cidade ficou tranquila. Atália tinha sido morta à espada."}
  ],
- "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "O cronista reconta 2 Reis 11: em lugar dos mercenários estrangeiros, são os levitas que guardam o rei no templo, porque ninguém mais podia entrar nele.",
-   "origem": "projeto antigo"
-  }
- ],
+ "notas": [],
  "comentarios": {}
 }

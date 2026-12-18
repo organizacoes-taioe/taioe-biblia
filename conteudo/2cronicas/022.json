@@ -4,102 +4,43 @@
  "estado": "em preparo",
  "atualizado": "2026-12-18",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "Ocozias, rei de Judá",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "A morte de Ocozias",
-   "de": 7
-  },
-  {
-   "id": "3",
-   "titulo": "Atalia usurpa o trono",
-   "de": 10
-  }
+  {"id": "1", "titulo": "Ocozias, rei de Judá", "de": 1},
+  {"id": "2", "titulo": "A morte de Ocozias", "de": 7},
+  {"id": "3", "titulo": "Atália usurpa o trono", "de": 10}
  ],
  "texto": [
-  {
-   "s": "Ocozias, rei de Judá"
-  },
-  {
-   "v": 1,
-   "t": "Os habitantes de Jerusalém fizeram rei, em lugar de Jorão, Ocozias, seu filho mais novo, porque o bando que viera com os árabes ao acampamento tinha matado todos os mais velhos. Assim reinou Ocozias, filho de Jorão, rei de Judá."
-  },
-  {
-   "v": 2,
-   "t": "Ocozias tinha vinte e dois anos quando começou a reinar, e reinou um ano em Jerusalém. Sua mãe chamava-se Atalia, neta de Amri."
-  },
-  {
-   "v": 3,
-   "t": "Também ele andou nos caminhos da casa de Acab, porque sua mãe o aconselhava a agir impiamente."
-  },
-  {
-   "v": 4,
-   "t": "Fez o que é mau aos olhos do Senhor, como a casa de Acab, porque, depois da morte de seu pai, foram eles os seus conselheiros, para a sua ruína."
-  },
-  {
-   "v": 5,
-   "t": "Seguindo os seus conselhos, foi com Jorão, filho de Acab, rei de Israel, combater contra Hazael, rei da Síria, em Ramot de Galaad; e os arameus feriram Jorão."
-  },
-  {
-   "v": 6,
-   "t": "Jorão voltou a Jezrael para se tratar das feridas que tinha recebido naquele combate. E Ocozias, filho de Jorão, rei de Judá, desceu a Jezrael para visitar Jorão, filho de Acab, que estava doente."
-  },
-  {
-   "s": "A morte de Ocozias"
-  },
-  {
-   "v": 7,
-   "t": "Foi por disposição de Deus que Ocozias, para a sua ruína, veio visitar Jorão; pois, quando chegou, saiu com Jorão ao encontro de Jeú, filho de Namsi, que o Senhor tinha ungido para exterminar a casa de Acab.",
-   "np": 1
-  },
-  {
-   "v": 8,
-   "t": "Enquanto Jeú fazia justiça contra a casa de Acab, encontrou os chefes de Judá e os sobrinhos de Ocozias, que estavam a serviço de Ocozias, e matou-os."
-  },
-  {
-   "v": 9,
-   "t": "Depois procurou Ocozias, que foi apanhado escondido em Samaria; trouxeram-no a Jeú, que o matou. Deram-lhe sepultura, porque diziam: É filho de Josafá, que buscou o Senhor de todo o coração. E não ficou ninguém da casa de Ocozias capaz de reinar."
-  },
-  {
-   "s": "Atalia usurpa o trono"
-  },
-  {
-   "v": 10,
-   "t": "Quando Atalia, mãe de Ocozias, viu que o seu filho tinha morrido, levantou-se e exterminou toda a descendência real da casa de Judá.",
-   "np": 1
-  },
-  {
-   "v": 11,
-   "t": "Mas Josaba, filha do rei, tomou Joás, filho de Ocozias, e o tirou às escondidas do meio dos filhos do rei que estavam sendo mortos, e o pôs com a sua ama no quarto das camas. Assim Josaba, filha do rei Jorão, mulher do sacerdote Joiada e irmã de Ocozias, o escondeu de Atalia, e ela não o matou."
-  },
-  {
-   "v": 12,
-   "t": "Ele ficou escondido com eles na casa de Deus durante seis anos, enquanto Atalia reinava sobre o país."
-  }
+  {"s": "Ocozias, rei de Judá"},
+  {"v": 1, "t": "Os habitantes de Jerusalém fizeram rei, em lugar de Jorão, Ocozias, seu filho mais novo, porque o bando que viera com os árabes ao acampamento tinha matado todos os mais velhos. Assim reinou Ocozias, filho de Jorão, rei de Judá."},
+  {"v": 2, "t": "Ocozias tinha quarenta e dois anos quando começou a reinar, e reinou um ano em Jerusalém. Sua mãe chamava-se Atália, neta de Amri."},
+  {"v": 3, "t": "Também ele andou nos caminhos da casa de Acab, porque sua mãe o aconselhava a agir impiamente."},
+  {"v": 4, "t": "Fez o que é mau aos olhos do Senhor, como a casa de Acab, porque, depois da morte de seu pai, foram eles os seus conselheiros, para a sua ruína."},
+  {"v": 5, "t": "Seguindo os seus conselhos, foi com Jorão, filho de Acab, rei de Israel, combater contra Hazael, rei da Síria, em Ramot de Galaad; e os arameus feriram Jorão."},
+  {"v": 6, "t": "Jorão voltou a Jezrael para se tratar das feridas que lhe tinham feito em Ramá, quando combatia contra Hazael, rei da Síria. E Azarias, filho de Jorão, rei de Judá, desceu a Jezrael para visitar Jorão, filho de Acab, que estava doente."},
+  {"s": "A morte de Ocozias"},
+  {"v": 7, "t": "Foi por disposição de Deus, para a ruína de Ocozias, que ele veio visitar Jorão; pois, quando chegou, saiu com Jorão ao encontro de Jeú, filho de Namsi, que o Senhor tinha ungido para exterminar a casa de Acab."},
+  {"v": 8, "t": "Enquanto Jeú fazia justiça contra a casa de Acab, encontrou os chefes de Judá e os sobrinhos de Ocozias, que estavam a serviço de Ocozias, e matou-os."},
+  {"v": 9, "t": "Depois procurou Ocozias, que foi apanhado escondido em Samaria; trouxeram-no a Jeú, que o matou. Deram-lhe sepultura, porque diziam: É filho de Josafá, que buscou o Senhor de todo o coração. E não ficou ninguém da casa de Ocozias capaz de reinar."},
+  {"s": "Atália usurpa o trono"},
+  {"v": 10, "t": "Quando Atália, mãe de Ocozias, viu que o seu filho tinha morrido, levantou-se e exterminou toda a descendência real da casa de Judá."},
+  {"v": 11, "t": "Mas Josaba, filha do rei, tomou Joás, filho de Ocozias, e o tirou às escondidas do meio dos filhos do rei que estavam sendo mortos, e o pôs com a sua ama no quarto das camas. Assim Josaba, filha do rei Jorão, mulher do sacerdote Joiada e irmã de Ocozias, o escondeu de Atália, e ela não o matou."},
+  {"v": 12, "t": "Ele ficou escondido com eles na casa de Deus durante seis anos, enquanto Atália reinava sobre o país."}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 2,
-   "texto": "Vinte e dois: assim a Nova Vulgata, com 2 Reis 8,26; o hebraico diz aqui quarenta e dois, o que é impossível, pois seu pai morreu com quarenta anos (21,20).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 9,
-   "texto": "O relato difere de 2 Reis 9,27-28, onde Ocozias, ferido, morre em Meguido e é sepultado em Jerusalém.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 11,
-   "texto": "Só as Crônicas dizem que Josaba era mulher do sacerdote Joiada: o sacerdócio salva a descendência de Davi.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 6, "apos": "Azarias", "texto": "Nota do tradutor: o texto hebraico diz aqui «Azarias»; é o mesmo Ocozias de 22,1.", "origem": "nova: o hebraico, como em 2Cr 15,8"}
  ],
- "comentarios": {}
+ "comentarios": {},
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "quarenta-e-dois-anos",
+    "ref": "2Cr 22,2",
+    "titulo": "«Quarenta e dois anos» ou «vinte e dois anos»?",
+    "contexto": "O hebraico diz que Ocozias tinha «quarenta e dois anos» quando começou a reinar, número que não cabe na história (o seu pai Jorão morreu com quarenta, 21,20). 2Rs 8,26, parte da versão grega e a Nova Vulgata dizem «vinte e dois». O nosso texto segue o hebraico, como em 2Sm 15,7 e 24,13.",
+    "opcoes": [
+     {"id": "a", "texto": "«Quarenta e dois anos»", "nota": "O hebraico como chegou até nós.", "recomendada": true},
+     {"id": "b", "texto": "«Vinte e dois anos»", "nota": "O número de 2 Reis 8,26, de parte da versão grega e da Nova Vulgata; o leitor não tropeça na conta."}
+    ]
+   }
+  ]
+ }
 }

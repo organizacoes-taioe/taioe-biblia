@@ -4,128 +4,35 @@
  "estado": "em preparo",
  "atualizado": "2026-12-18",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "Jorão, rei de Judá",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "A carta de Elias",
-   "de": 12
-  }
+  {"id": "1", "titulo": "Jorão, rei de Judá", "de": 1},
+  {"id": "2", "titulo": "A carta de Elias", "de": 12}
  ],
  "texto": [
-  {
-   "s": "Jorão, rei de Judá"
-  },
-  {
-   "v": 1,
-   "t": "Josafá adormeceu com seus pais e foi sepultado com eles na Cidade de Davi; e seu filho Jorão reinou em seu lugar."
-  },
-  {
-   "v": 2,
-   "t": "Jorão tinha irmãos, filhos de Josafá: Azarias, Jaiel, Zacarias, Azarias, Micael e Safatias; todos estes eram filhos de Josafá, rei de Israel."
-  },
-  {
-   "v": 3,
-   "t": "Seu pai lhes tinha dado muitos presentes de prata, de ouro e de objetos preciosos, com cidades fortificadas em Judá; mas deu o reino a Jorão, porque era o primogênito."
-  },
-  {
-   "v": 4,
-   "t": "Quando Jorão tomou posse do reino de seu pai e se consolidou, matou à espada todos os seus irmãos e também alguns chefes de Israel."
-  },
-  {
-   "v": 5,
-   "t": "Jorão tinha trinta e dois anos quando começou a reinar, e reinou oito anos em Jerusalém.",
-   "np": 1
-  },
-  {
-   "v": 6,
-   "t": "Andou no caminho dos reis de Israel, como tinha feito a casa de Acab, porque a sua mulher era filha de Acab; e fez o que é mau aos olhos do Senhor."
-  },
-  {
-   "v": 7,
-   "t": "Mas o Senhor não quis destruir a casa de Davi, por causa da aliança que tinha feito com Davi, conforme lhe tinha prometido dar sempre uma lâmpada, a ele e aos seus filhos."
-  },
-  {
-   "v": 8,
-   "t": "No seu tempo, Edom revoltou-se contra o domínio de Judá e fez para si um rei.",
-   "np": 1
-  },
-  {
-   "v": 9,
-   "t": "Jorão partiu com os seus chefes e com todos os seus carros; levantou-se de noite e bateu os edomitas, que o tinham cercado, e os comandantes dos carros."
-  },
-  {
-   "v": 10,
-   "t": "Assim Edom se separou do domínio de Judá, até hoje. Naquele tempo também Lebna se revoltou contra o seu domínio, porque ele tinha abandonado o Senhor, Deus de seus pais."
-  },
-  {
-   "v": 11,
-   "t": "Além disso, construiu lugares altos nas montanhas de Judá, fez os habitantes de Jerusalém prostituir-se aos ídolos e desencaminhou Judá."
-  },
-  {
-   "s": "A carta de Elias"
-  },
-  {
-   "v": 12,
-   "t": "Chegou-lhe então uma carta do profeta Elias, que dizia: Assim diz o Senhor, Deus de Davi, teu pai: Porque não andaste nos caminhos de Josafá, teu pai, nem nos caminhos de Asa, rei de Judá,",
-   "np": 1
-  },
-  {
-   "v": 13,
-   "t": "mas andaste no caminho dos reis de Israel, e fizeste Judá e os habitantes de Jerusalém prostituir-se, como a casa de Acab se prostituiu, e além disso mataste os teus irmãos, a família de teu pai, que eram melhores do que tu,"
-  },
-  {
-   "v": 14,
-   "t": "eis que o Senhor ferirá com um grande flagelo o teu povo, os teus filhos, as tuas mulheres e todos os teus bens;"
-  },
-  {
-   "v": 15,
-   "t": "e tu sofrerás de uma grave doença nas entranhas, até que, com a doença, as tuas entranhas saiam, dia após dia."
-  },
-  {
-   "v": 16,
-   "t": "O Senhor despertou contra Jorão a hostilidade dos filisteus e dos árabes que vivem perto dos etíopes.",
-   "np": 1
-  },
-  {
-   "v": 17,
-   "t": "Eles subiram contra Judá, invadiram-no e levaram todos os bens que se encontraram no palácio do rei, e também os seus filhos e as suas mulheres; não lhe ficou nenhum filho, senão Joacaz, o mais novo."
-  },
-  {
-   "v": 18,
-   "t": "Depois de tudo isso, o Senhor o feriu nas entranhas com uma doença incurável."
-  },
-  {
-   "v": 19,
-   "t": "Passaram-se os dias, e, ao fim de dois anos, as suas entranhas saíram por causa da doença, e ele morreu em meio a dores atrozes. O seu povo não acendeu em sua honra o fogo, como tinha feito para os seus pais."
-  },
-  {
-   "v": 20,
-   "t": "Tinha trinta e dois anos quando começou a reinar, e reinou oito anos em Jerusalém. Partiu sem deixar saudade, e o sepultaram na Cidade de Davi, mas não nos túmulos dos reis."
-  }
+  {"s": "Jorão, rei de Judá"},
+  {"v": 1, "t": "Josafá adormeceu com seus pais e foi sepultado com eles na Cidade de Davi; e seu filho Jorão reinou em seu lugar."},
+  {"v": 2, "t": "Jorão tinha irmãos, filhos de Josafá: Azarias, Jaiel, Zacarias, Azarias, Micael e Safatias; todos estes eram filhos de Josafá, rei de Israel."},
+  {"v": 3, "t": "Seu pai lhes tinha dado muitos presentes de prata, de ouro e de objetos preciosos, com cidades fortificadas em Judá; mas deu o reino a Jorão, porque era o primogênito."},
+  {"v": 4, "t": "Quando Jorão tomou posse do reino de seu pai e se consolidou, matou à espada todos os seus irmãos e também alguns chefes de Israel."},
+  {"v": 5, "t": "Jorão tinha trinta e dois anos quando começou a reinar, e reinou oito anos em Jerusalém.", "np": 1},
+  {"v": 6, "t": "Andou no caminho dos reis de Israel, como tinha feito a casa de Acab, porque a sua mulher era filha de Acab; e fez o que é mau aos olhos do Senhor."},
+  {"v": 7, "t": "Mas o Senhor não quis destruir a casa de Davi, por causa da aliança que tinha feito com Davi, conforme lhe tinha prometido dar sempre uma lâmpada, a ele e aos seus filhos."},
+  {"v": 8, "t": "No seu tempo, Edom revoltou-se contra o domínio de Judá e fez para si um rei.", "np": 1},
+  {"v": 9, "t": "Jorão passou com os seus chefes e com todos os seus carros; levantou-se de noite e bateu os edomitas, que o tinham cercado, e os comandantes dos carros."},
+  {"v": 10, "t": "Assim Edom se separou do domínio de Judá, até hoje. Naquele tempo também Lebna se revoltou contra o seu domínio, porque ele tinha abandonado o Senhor, Deus de seus pais."},
+  {"v": 11, "t": "Além disso, construiu lugares altos nas montanhas de Judá, fez os habitantes de Jerusalém prostituir-se e desencaminhou Judá."},
+  {"s": "A carta de Elias"},
+  {"v": 12, "t": "Chegou-lhe então uma carta do profeta Elias, que dizia: Assim diz o Senhor, Deus de Davi, teu pai: Porque não andaste nos caminhos de Josafá, teu pai, nem nos caminhos de Asa, rei de Judá,"},
+  {"v": 13, "t": "mas andaste no caminho dos reis de Israel, e fizeste Judá e os habitantes de Jerusalém prostituir-se, como a casa de Acab se prostituiu, e além disso mataste os teus irmãos, a família de teu pai, que eram melhores do que tu,"},
+  {"v": 14, "t": "eis que o Senhor ferirá com um grande flagelo o teu povo, os teus filhos, as tuas mulheres e todos os teus bens;"},
+  {"v": 15, "t": "e tu sofrerás de muitas doenças, de uma doença nas entranhas, até que, com a doença, as tuas entranhas saiam, dia após dia."},
+  {"v": 16, "t": "O Senhor despertou contra Jorão o ânimo dos filisteus e dos árabes que vivem perto dos etíopes.", "np": 1},
+  {"v": 17, "t": "Eles subiram contra Judá, invadiram-no e levaram todos os bens que se encontraram no palácio do rei, e também os seus filhos e as suas mulheres; não lhe ficou nenhum filho, senão Joacaz, o mais novo."},
+  {"v": 18, "t": "Depois de tudo isso, o Senhor o feriu nas entranhas com uma doença incurável."},
+  {"v": 19, "t": "Passaram-se os dias, e, ao fim de dois anos, as suas entranhas saíram por causa da doença, e ele morreu em meio a dores atrozes. O seu povo não acendeu em sua honra o fogo, como tinha feito para os seus pais."},
+  {"v": 20, "t": "Tinha trinta e dois anos quando começou a reinar, e reinou oito anos em Jerusalém. Partiu sem deixar saudade, e o sepultaram na Cidade de Davi, mas não nos túmulos dos reis."}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 2,
-   "texto": "Rei de Israel: o cronista dá o título ao rei de Judá, herdeiro do verdadeiro Israel.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 12,
-   "texto": "Segundo 2 Reis 2-3, Elias já tinha sido arrebatado no tempo de Josafá. A carta seria uma profecia escrita deixada por ele, ou obra de um dos seus discípulos. É a única menção de Elias nas Crônicas.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 17,
-   "texto": "Joacaz é o Ocozias de 22,1: os dois nomes significam o Senhor segura, com as duas partes invertidas.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 17, "apos": "Joacaz", "texto": "Joacaz é o mesmo Ocozias que reinará depois de Jorão (22,1).", "origem": "revista do projeto antigo: só o necessário para não confundir os nomes"}
  ],
  "comentarios": {}
 }
