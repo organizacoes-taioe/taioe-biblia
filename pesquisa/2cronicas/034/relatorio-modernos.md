@@ -1,0 +1,8 @@
+# 2 Cr 34: relatório do grupo modernos
+2 achados (Dionísio 1, Belarmino 1).
+- Dionísio, art. 34 (34,32-33): o povo não se afastou do Senhor em toda a vida de Josias; quanto bem faz o superior virtuoso (rel. 2).
+- Belarmino, *De officio principis*, II, p. 156 (34,3-7): Josias, semelhante a Ezequias, purificou o reino da idolatria; as obras provam a fé (rel. 1).
+Capítulo fraco: o comentário de Dionísio a 2 Cr 34 remete a 4 Reis e quase só descreve; Lápide só trata do livro achado e do «em paz» (temas já publicados de 2 Rs 22). Nada achado para 34,3 (buscar a Deus na juventude), 34,12 nem 34,27 (o coração comovido), apesar da busca em Sales, Granada, Bossuet, Vianney, Newman e na web.
+Não gravados: Granada (*Memorial*, prólogo, e *Introdução do símbolo*: Josias e a leitura do livro; é o tema já publicado de 2 Rs 22); Lápide 34,28 («em paz» = paz pública; repete tema publicado).
+Como se procurou: base/ do capítulo e mapa das fontes; Dionísio Cartuxo t. IV (texto do Google Books no archive.org, art. 31-36, bem melhor que o da base), Lápide t. II (OCR do archive.org, notas dos caps. 31-36, muito danificadas), Corpus Thomisticum (todas as obras, por «II Par. XXXI–XXXVI»), os 12 tomos de Belarmino, os 13 de Granada, os volumes de Lourenço de Bríndisi (por «Par.» e pelos nomes), Francisco de Sales, Bossuet, Vianney, Afonso; Newman e Papas na web (vatican.va, newmanreader.org). Nada foi conferido na imagem (OCR do archive.org, limpo à mão). Autores novos: nenhum (todos em autores.json).
+Quem não comenta: Escrivá (o índice só tem 2 Cr 7 e 19), Catecismo (nenhuma citação de 2 Cr 31-36 achada), Vianney, Bossuet, Teresa de Jesus, Sales (só menções a Ezequias e Josias de 2 Rs). Liturgia: só 2 Cr 36,14-16.19-23 (4.º domingo da Quaresma, ano B), nada nas Horas.

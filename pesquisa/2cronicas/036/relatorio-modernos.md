@@ -1,0 +1,11 @@
+# 2 Cr 36: relatório do grupo modernos
+4 achados (Bento XVI 1, Dionísio 2, Lápide 1).
+- Bento XVI, homilia de 26/3/2006, 4.º domingo da Quaresma (36,14-16.19-23): o castigo do exílio faz parte de um desígnio de misericórdia; Deus liberta por meio de Ciro (rel. 3; citação curta, direitos LEV).
+- Dionísio, art. 36 (36,15-16): Deus enviou os profetas cedo e todos os dias, querendo poupar o povo e o templo; piedade de Deus e ingratidão do povo (rel. 2).
+- Dionísio, art. 36 (36,22-23): «despertar o espírito de Ciro» é mover-lhe o coração; Ciro e o livro de Isaías, segundo Jerônimo (rel. 2).
+- Lápide, nota a 36,21 (reconstruída de um OCR muito danificado; conferir): os 490 anos desde Saul contêm setenta sábados da terra, e os setenta anos do exílio os restituem (rel. 2).
+Não gravados: Lourenço, quaresmais (36,15-16 e 36,21 citados só em notas do editor; o texto liga a morte dos profetas à ruína da sinagoga, de tom antijudaico: fora); Lápide 36,15-16 (*de nocte consurgens* = *manicando*; repete Dionísio); Dionísio sobre os últimos reis (36,1-10: só narração); Francisco, Angelus do 4.º domingo da Quaresma 2015, 2018, 2021 e 2024, e Bento XVI, Angelus 2009 e 2012: não citam a leitura de Crônicas.
+Liturgia: 36,14-16.19-23 é a 1.ª leitura do 4.º domingo da Quaresma, ano B; não achei outra homilia de Papa que comente a leitura.
+Pista: Dionísio comenta a *Oração de Manassés* logo depois de 2 Cr 36 (fora do nosso texto).
+Como se procurou: base/ do capítulo e mapa das fontes; Dionísio Cartuxo t. IV (texto do Google Books no archive.org, art. 31-36, bem melhor que o da base), Lápide t. II (OCR do archive.org, notas dos caps. 31-36, muito danificadas), Corpus Thomisticum (todas as obras, por «II Par. XXXI–XXXVI»), os 12 tomos de Belarmino, os 13 de Granada, os volumes de Lourenço de Bríndisi (por «Par.» e pelos nomes), Francisco de Sales, Bossuet, Vianney, Afonso; Newman e Papas na web (vatican.va, newmanreader.org). Nada foi conferido na imagem (OCR do archive.org, limpo à mão). Autores novos: nenhum (todos em autores.json).
+Quem não comenta: Escrivá (o índice só tem 2 Cr 7 e 19), Catecismo (nenhuma citação de 2 Cr 31-36 achada), Vianney, Bossuet, Teresa de Jesus, Sales (só menções a Ezequias e Josias de 2 Rs). Liturgia: só 2 Cr 36,14-16.19-23 (4.º domingo da Quaresma, ano B), nada nas Horas.

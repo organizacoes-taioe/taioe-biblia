@@ -1,0 +1,8 @@
+# 2 Cr 31: relatório do grupo modernos
+2 achados (Dionísio 1, Lápide 1).
+- Dionísio, art. 31 (31,20-21): «bom, reto e verdadeiro» = preceitos morais, cerimoniais e de justiça para com o próximo; buscar a Deus de todo o coração (rel. 2).
+- Lápide, nota a 31,3-4: o povo sustenta os sacerdotes e levitas para que se dediquem à lei do Senhor (rel. 2; OCR danificado, reconstruído).
+Não gravados (pistas): Dionísio sobre os dízimos e as primícias (31,4-5; é o mesmo do art. 31, só descritivo); Lápide 31,16 (as crianças também eram sustentadas); Sales, *Tratado do amor de Deus* V (David, Ezequias e Josias amaram a Deus de todo o coração, mas não igualmente; cita 2 Rs 18,5 e 23,25, não 2 Cr).
+Capítulo fraco, como previsto: só os dois comentários literais.
+Como se procurou: base/ do capítulo e mapa das fontes; Dionísio Cartuxo t. IV (texto do Google Books no archive.org, art. 31-36, bem melhor que o da base), Lápide t. II (OCR do archive.org, notas dos caps. 31-36, muito danificadas), Corpus Thomisticum (todas as obras, por «II Par. XXXI–XXXVI»), os 12 tomos de Belarmino, os 13 de Granada, os volumes de Lourenço de Bríndisi (por «Par.» e pelos nomes), Francisco de Sales, Bossuet, Vianney, Afonso; Newman e Papas na web (vatican.va, newmanreader.org). Nada foi conferido na imagem (OCR do archive.org, limpo à mão). Autores novos: nenhum (todos em autores.json).
+Quem não comenta: Escrivá (o índice só tem 2 Cr 7 e 19), Catecismo (nenhuma citação de 2 Cr 31-36 achada), Vianney, Bossuet, Teresa de Jesus, Sales (só menções a Ezequias e Josias de 2 Rs). Liturgia: só 2 Cr 36,14-16.19-23 (4.º domingo da Quaresma, ano B), nada nas Horas.
