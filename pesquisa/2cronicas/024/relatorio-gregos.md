@@ -1,0 +1,11 @@
+# 2 Cr 24: relatório do grupo gregos
+
+**5 achados** (relevância)
+- Teodoreto, PG 80, 841-844: 24,2.15-16: Joiada, causa do bem do reinado, sepultado com os reis (2).
+- Teodoreto, 24,17-19: morto Joiada, Joás cede aos chefes; o médico das almas envia profetas (2).
+- Teodoreto, 24,20-22: Zacarias apedrejado; dupla ingratidão de Joás, para com Deus e para com Joiada (3).
+- Teodoreto, 24,22-25: o pedido «Que o Senhor veja…» atendido; pequeno exército sírio; Gn 9,6 (2).
+- **Crisóstomo**, *In Mt.* hom. 74 (PG 58, 681-682): Mt 23,35: quem é Zacarias (o pai de João, o profeta, ou o filho de Joiada); o crime foi duplo, santos mortos em lugar santo (3). Texto: «ὃν καὶ Ἰωδάε φησὶν ἡ Γραφή» é elíptico; traduzi «a quem a Escritura apresenta também como filho de Joiada» (o principal decide). Comenta o paralelo de Mt, não o texto de Crônicas.
+
+**Limite**: Teodoreto 4 de 5 (acima de um terço) e abaixo de 6. Não achados em grego: lisonja (24,17), «Senhor enviou profetas» além de Teodoreto, 24,24 além de Teodoreto. Pistas não conferidas: Orígenes *In Mt.* (PG 13), Cirilo de Alexandria *In Lc* 11,51 (só Siríaco/fragmentos), Basílio; Nissa, *In diem natalem* (PG 46) cita Zacarias «entre o templo e o altar», mas o pai de João (tradição do Protoevangelho): fora. *Sacra parallela* (Damasceno) traz 2 Cr 24 em LXX sob «ingratos», com escólio sem autor certo: fora. Liturgia: 24,17-25 na Missa (sábado da 11ª semana, anos pares).
+**Como se procurou**: base e pistas do capítulo; varredura sem acentos, por frases da LXX e pelos nomes (Joiada, Zacarias, Joás, Jorão, Ocozias, Atalia, Josaba, Amasias, Elias, Seir), de ≈940 textos gregos já convertidos (Crisóstomo 445, Cirilo de Alexandria, Atanásio, Basílio, Nazianzo, Nissa, Cirilo de Jerusalém, Clemente, Epifânio, Máximo, Macário etc.; falta Orígenes, Doroteu, Barsanúfio, Clímaco, Isidoro, Nilo, Estudita, Damasceno fora da Expositio, Romano); busca na web (só devolveu comentários modernos). Procópio e Pseudo-Atanásio (*Synopsis*): cópia ou resumo de Teodoreto, fora. Afraates (Dem. 23): falso positivo de máquina, fora. Texto grego de Teodoreto tirado da base (PG 80, digitação com espaços no meio de palavras: juntados à mão, sem conferir na imagem); Crisóstomo lido no texto digital da PG 58 (acentuado). **Autores novos**: nenhum. **Liturgia**: ver `base/liturgia.md`.
