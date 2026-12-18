@@ -1,0 +1,8 @@
+# 2 Cr 18: latinos
+
+Entrou: nada (0 achados).
+
+Como se procurou: BASE.md e base/ do capítulo; busca de frases da Vulgata (e variantes dos Padres) no Corpus Corporum (fulltext_search por sentença, scripts em ~/.cache/taioe-cont-2cr16-20/latinos/); varredura dos nomes (Josafá, Asa, Hanani/Anani) até o séc. XII; leitura do texto inteiro das obras achadas (cache do Corpus) e conferência do original por script (o original sai do texto do Corpus, só limpo de marcas de página e notas de Migne). O Corpus quase não traz citações de 2 Cr 16–19 fora de 19,2.
+Quase tudo é paralelo de 1 Rs 22 e já está publicado: Cassiano (*Colações*, PL 49, 510, 715 e 1309: «Egrediar et ero spiritus mendax»), Gregório (*Moralia* II, 20-23: o espírito de mentira), Rábano 18 (Miqueias e o espírito mentiroso, o «Eu sou como tu»), Glosa (idem), Agostinho (*Contra Petiliano*, sermões espúrios, *Contra Juliano*: não comentam o capítulo), Jerônimo (Abacuc, Joel, Amós, Ezequiel, Oseias: citam só palavras soltas), Bernardo (*Ep.* sobre o «irascere et noli peccare»: nada de 2 Cr 18), Ruperto, Gerhoh, Pedro de Celle, Tomás Cisterciense (palavra-chave, ruído).
+Rábano 18,1-3 e a Glosa leem a aliança de Josafá com Acab como amizade entre católicos e hereges («Qui tetigerit picem inquinabitur»): é o tema «Eu sou como tu», já publicado, e já entra em 2 Cr 20,35-37 e 19,2. 18,31 («o Senhor o socorreu, e Deus os afastou dele»): nenhuma citação de Padre latino no Corpus (buscas: «avertit eos ab eo», «Dominus adjuvit illum»). pseudo-Jerônimo 18,38 só reconta que Acab se manteve de pé no carro: nota histórica, fora.
+Autores novos: nenhum.
