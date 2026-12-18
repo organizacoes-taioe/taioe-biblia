@@ -1,0 +1,11 @@
+# 2 Cr 28: relatório do grupo gregos
+
+**4 achados** (relevância)
+- Teodoreto, PG 80, 848-852: 28,9-15: Oded repreende os vencedores (esqueceram o parentesco); os chefes vestem, ungem, alimentam e levam os cativos a Jericó (3).
+- Teodoreto, PG 80, 851-852: 28,20-24: Acaz castigado aumenta a impiedade; os deuses de Damasco só lhe trazem desgraças (3).
+- Cirilo de Alexandria, *In Is.* 7,3-9 (PG 70, 196): Deus oferece socorro a Acaz embriagado de desgraças; contraste com 28,22 (2). É paralelo de Is 7: só entra pelo aspecto novo (a misericórdia de Deus na angústia dele); o principal decide, por causa do tema publicado «Acaz recusa o sinal».
+- Cirilo de Alexandria, *In Is.* 1,1 (PG 70, 12-13): 28,3.24: Acaz fecha o templo, levanta altares, queima os filhos aos demônios (2).
+
+**Limite**: Teodoreto e Cirilo, 2 de 4 cada (acima de um terço).
+**Sem Padre grego**: o bom samaritano ligado a 28,15 (Crisóstomo, *In illud Homo quidam descendebat*, e Cirilo, *In Lc.*, não citam Oded nem 2 Cr 28; varridos por «Ἰεριχώ», «πόλιν φοινίκων», «Ὠδήδ» + Samaria); 28,3 além de Cirilo.
+**Como se procurou**: base e pistas do capítulo; varredura sem acentos, por frases da LXX e pelos nomes (Ozias, Joatão, Acaz, Ezequias, Oded, Zacarias, Azarias), de 942 textos gregos já convertidos (Crisóstomo 445, Cirilo de Alexandria, Atanásio, Basílio, os dois Gregórios, Clemente, Epifânio, Máximo, Macário, Eusébio etc.). Faltam nesse acervo: Orígenes, Doroteu, Barsanúfio, Clímaco, Isidoro de Pelúsio, Nilo, Teodoro Estudita, Damasceno fora da Expositio, Romano e a hinografia. A busca na web (patrística em grego sobre 2 Cr 26–30) só devolveu comentários modernos; o Corpus Corporum só deu a Vulgata, Jerônimo e Tomás (grupo dos latinos). Texto grego de Teodoreto tirado da base (PG 80, digitação com espaços no meio de palavras: juntados com conferência de vocabulário, sem conferir na imagem da PG); Cirilo e Crisóstomo lidos no texto digital da PG (Ψηφιακή Πατρολογία), com marcas de coluna só aproximadas (a conferir). Procópio e Pseudo-Atanásio (*Synopsis*): cópia ou resumo de Teodoreto, fora. Afraates: falso positivo de máquina, fora. **Autores novos**: nenhum. Os siríacos fora da comunhão (Dionísio bar Salibi, Bar Hebraeus, Moisés bar Kepha, Timóteo II): só pista, não vão ao site.

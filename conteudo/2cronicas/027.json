@@ -1,0 +1,40 @@
+{
+ "livro": "2cronicas",
+ "cap": 27,
+ "estado": "em revisão",
+ "atualizado": "2026-12-18",
+ "trechos": [
+  {"id": "1", "titulo": "Joatão, rei de Judá", "de": 1}
+ ],
+ "texto": [
+  {"s": "Joatão, rei de Judá"},
+  {"v": 1, "t": "Joatão tinha vinte e cinco anos quando começou a reinar, e reinou dezesseis anos em Jerusalém. Sua mãe chamava-se Jerusa, filha de Sadoc."},
+  {"v": 2, "t": "Fez o que é reto aos olhos do Senhor, em tudo como tinha feito Ozias, seu pai; somente não entrou no templo do Senhor. Mas o povo continuava a proceder mal."},
+  {"v": 3, "t": "Foi ele que construiu a porta Superior da casa do Senhor e fez muitas obras na muralha do Ofel."},
+  {"v": 4, "t": "Construiu também cidades na montanha de Judá, e fortalezas e torres nos bosques."},
+  {"v": 5, "t": "Combateu contra o rei dos amonitas e venceu-os; e os amonitas lhe deram naquele ano cem talentos de prata, dez mil coros de trigo e dez mil de cevada; e o mesmo lhe deram no segundo e no terceiro ano."},
+  {"v": 6, "t": "Joatão tornou-se poderoso, porque dirigiu os seus caminhos diante do Senhor seu Deus."},
+  {"v": 7, "t": "O resto dos feitos de Joatão, todas as suas guerras e os seus caminhos, estão escritos no livro dos Reis de Israel e de Judá.", "np": 1},
+  {"v": 8, "t": "Tinha vinte e cinco anos quando começou a reinar, e reinou dezesseis anos em Jerusalém."},
+  {"v": 9, "t": "Joatão adormeceu com seus pais, e o sepultaram na Cidade de Davi; e seu filho Acaz reinou em seu lugar."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 2, "texto": "Não entrou no templo: não repetiu o pecado de seu pai (26,16).", "origem": "revista do projeto antigo"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "nao-entrou",
+     "titulo": "«Somente não entrou no templo»: Joatão aprende com o castigo do pai",
+     "versiculos": [1, 2, 8],
+     "itens": [
+      {"id": "cirilo-in-is-7-1-joatao-nao-fez-como-ozias", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário ao profeta Isaías (Commentarius in Isaiam prophetam)", "passagem": "comentário a Is 7,1 (Joatão, filho de Ozias e pai de Acaz) (PG 70, 192 (colunas pelas marcas do texto digital; a conferir))", "texto": "«Morto Azarias, que é o mesmo Ozias, sucede no reino Joatão, que seguiu o propósito e os costumes do seu próprio pai. Diz-se, com efeito, que também ele fez o que é reto aos olhos do Senhor, como Ozias; mas não eliminou os lugares altos, e o povo ainda queimava incenso neles. Ozias procurou, contra o que era lícito, exercer o sacerdócio de Deus e oferecer incenso, e por isso foi ferido de lepra. Joatão, porém, não fez assim.»", "link": "https://web.archive.org/web/2024id_/https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20Isaiam%20prophetam.pdf", "original": "Τεθνεῶτος τοιγαροῦν Ἀζαρίου καὶ τοῦ Ὀζίου, διαδέχεται τὴν βασιλείαν Ἰωαθὰν, ἠκολούθησέ τε τῷ σκοπῷ, καὶ τοῖς ἐπιτηδεύμασι τοῦ ἰδίου πατρός. Λέγεται μὲν γὰρ καὶ αὐτὸς ἐν ὀφθαλμοῖς Κυρίου ποιῆσαι τὸ εὐθὲς, καθὰ καὶ Ὀζίας, πλὴν τὰ ὑψηλὰ οὐκ ἐξῆρεν, ἀλλ' ἔτι ὁ λαὸς ἐθυμίων ἐν τοῖς ὑψηλοῖς. Καὶ ἐζήτησε μὲν Ὀζίας παρὰ τὸ ἐξὸν ἱερατεῦσαι Θεῷ, καὶ προσενεγκεῖν θυμιάματα, καὶ λελέπρωται ταύτης ἕνεκα τῆς αἰτίας. Ἰωαθάν γε μὴν οὐχ οὕτως."},
+      {"id": "dionisio-2par-27-2-joatao-temeroso-pela-pena-do-pai", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário a 2 Paralipômenos (Enarratio in secundum librum Paralipomenon), art. 27", "passagem": "art. 27 (sobre 2 Cr 27,2), p. 248 (Opera omnia, t. IV (Montreuil, Cartuxa de Santa Maria dos Prados, 1897), p. 248 (texto do archive.org, OCR corrigido à mão; não conferido na imagem))", "texto": "«“Fez o que era reto diante do Senhor, em tudo como tinha feito Ozias, seu pai.” Viu, com efeito, o castigo tão terrível e repentino do pai, e por isso tornou-se mais temente. “Somente não entrou no templo do Senhor” para exercer o ofício sacerdotal, como Ozias. Isto não se refere ao que foi dito antes, “fez o que era reto”, pois entrar assim no templo teria sido torto; refere-se ao que vem logo depois, “em tudo como tinha feito Ozias”: nesse ingresso não seguiu o pai. “E o povo continuava a delinquir”, sacrificando nos lugares altos.»", "link": "https://archive.org/details/doctorisecstati06unkngoog", "original": "Fecitque quod rectum erat coram Domino, juxta omnia quae fecerat Ozias pater suus. Vidit enim patris sui satis terribilem ac subitaneam plagam: ex qua timoratior factus est. Excepto quod non est ingressus templum Domini ad exercendum sacerdotale officium, sicut Ozias. Hoc refertur non ad illud quod dictum est, Fecitque rectum, quia sic ingredi templum, fuisset obliquum; sed ad illud, Juxta omnia quae fecerat Ozias, quia in tali ingressu non est patrem suum secutus. Et adhuc populus delinquebat, in excelsis sacrificando."},
+      {"id": "rabano-paralipomenos-27-joatao-comecou-e-perseverou", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentário aos Paralipômenos (Commentaria in Paralipomena), livro III", "passagem": "cap. 27, sobre 2 Cr 27,1 (PL 109, 513B–C)", "texto": "«Joatão tinha vinte e cinco anos quando começou a reinar, e reinou dezesseis anos em Jerusalém. Por que a Escritura enumera os anos de Joatão do mesmo modo no começo do seu reinado e no fim, senão para indicar que ele perseverou até o fim da vida na justiça que começou? Com efeito, quem começa a viver bem e leva a vida religiosa até um bom fim recebe com razão, para todos os tempos da sua vida, o louvor que lhe é devido; e diz-se bem que reinou em Jerusalém, porque, governando bem o reino que lhe fora confiado, tanto em si mesmo como nos seus súditos, mereceu alcançar a visão da paz eterna.»", "link": "https://mlat.uzh.ch/browser/cps_2.RabMau.CoInPa", "original": "Viginti quinque annorum erat Joathan, cum regnare coepisset, et sedecim annis regnavit in Jerusalem. Quid sibi vult quod Scriptura annos Joathan eodem tenore in capite regni ipsius, quo et in fine enumerat, nisi quod eum significat in incoepta justitia usque ad finem vitae perseverasse? Qui enim bene vivere inchoat, et religiosam vitam usque ad bonum finem perduxerit, merito tempora vitae ipsius laude praedicantur condigna; et bene dicitur regnasse in Hierusalem, quia regnum sibi commendatum, tam in se quam in sibi subditis bene gerens, aeternae pacis visionem adipisci promeruit."}
+     ]
+    }
+   ]
+  }
+ }
+}

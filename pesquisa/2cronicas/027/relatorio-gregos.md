@@ -1,0 +1,8 @@
+# 2 Cr 27: relatório do grupo gregos
+
+**2 achados** (relevância)
+- Cirilo de Alexandria, *In Is.* 7,1 (PG 70, 192): 27,2: Joatão fez como o pai no que era reto, mas não tentou o sacerdócio de Ozias (2). Os «lugares altos» vêm de 2 Rs 15,35 (o nosso 27,2 diz só «o povo continuava a proceder mal»).
+- Teodoreto, PG 80, 848: 27,6: o autor dá a causa do poder de Joatão: «preparou os seus caminhos diante do Senhor» (1). Fraco: só resume.
+
+Nada sobre 27,6 («andar diante de Deus») nem 27,2 em Crisóstomo, Basílio ou Nissa.
+**Como se procurou**: base e pistas do capítulo; varredura sem acentos, por frases da LXX e pelos nomes (Ozias, Joatão, Acaz, Ezequias, Oded, Zacarias, Azarias), de 942 textos gregos já convertidos (Crisóstomo 445, Cirilo de Alexandria, Atanásio, Basílio, os dois Gregórios, Clemente, Epifânio, Máximo, Macário, Eusébio etc.). Faltam nesse acervo: Orígenes, Doroteu, Barsanúfio, Clímaco, Isidoro de Pelúsio, Nilo, Teodoro Estudita, Damasceno fora da Expositio, Romano e a hinografia. A busca na web (patrística em grego sobre 2 Cr 26–30) só devolveu comentários modernos; o Corpus Corporum só deu a Vulgata, Jerônimo e Tomás (grupo dos latinos). Texto grego de Teodoreto tirado da base (PG 80, digitação com espaços no meio de palavras: juntados com conferência de vocabulário, sem conferir na imagem da PG); Cirilo e Crisóstomo lidos no texto digital da PG (Ψηφιακή Πατρολογία), com marcas de coluna só aproximadas (a conferir). Procópio e Pseudo-Atanásio (*Synopsis*): cópia ou resumo de Teodoreto, fora. Afraates: falso positivo de máquina, fora. **Autores novos**: nenhum. Os siríacos fora da comunhão (Dionísio bar Salibi, Bar Hebraeus, Moisés bar Kepha, Timóteo II): só pista, não vão ao site.
