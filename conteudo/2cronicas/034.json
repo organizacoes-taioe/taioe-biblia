@@ -1,7 +1,7 @@
 {
  "livro": "2cronicas",
  "cap": 34,
- "estado": "em preparo",
+ "estado": "em revisão",
  "atualizado": "2026-12-18",
  "trechos": [
   {"id": "1", "titulo": "Josias, rei de Judá", "de": 1},
@@ -49,5 +49,20 @@
   {"v": 33, "t": "Josias fez desaparecer todas as abominações de todos os territórios dos filhos de Israel, e obrigou todos os que se encontravam em Israel a servir ao Senhor seu Deus. Durante toda a sua vida, não se afastaram do Senhor, Deus de seus pais."}
  ],
  "notas": [],
- "comentarios": {}
+ "comentarios": {
+  "4": {
+   "temas": [
+    {
+     "id": "livro-e-alianca",
+     "titulo": "O livro da aliança lido ao povo e o rei que o leva a não se afastar de Deus",
+     "versiculos": [30, 32, 33],
+     "itens": [
+      {"id": "atanasio-ad-marcellinum-josias-e-o-livro-lido", "autor": "Santo Atanásio", "sobre": "bispo de Alexandria (c. 296–373), Doutor da Igreja", "obra": "Carta a Marcelino sobre a interpretação dos Salmos (Epistula ad Marcellinum de interpretatione Psalmorum)", "passagem": "Carta a Marcelino sobre a interpretação dos Salmos (a Escritura como defesa) (PG 27, 41-45 (colunas pelas marcas do texto digital; a conferir))", "texto": "«O rei Josias, depois que o livro foi encontrado e lido aos ouvidos de todos, já não temia os inimigos. E quando havia guerra para o povo, a arca, que continha as tábuas da Lei, ia à frente de todos e bastava, em vez de toda formação de batalha, para o socorro, a não ser que houvesse entre os que a levavam e entre o povo algum pecado dominante e hipocrisia. Pois é preciso fé e disposição sincera para que a Lei opere conforme o desejo.»", "link": "https://web.archive.org/web/2024id_/https://khazarzar.skeptik.net/pgm/PG_Migne/Athanasius%20the%20Great%20of%20Alexandria_%20PG%2025-28/Epistula%20ad%20Marcellinum%20de%20interpretatione%20Psalmorum.pdf", "original": "Ὁ δὲ βασιλεὺς Ἰωσίας, εὑρεθέντος τοῦ βιβλίου, καὶ ἀναγνωσθέντος εἰς τὰς πάντων ἀκοὰς, οὐκέτι τοὺς ἐχθροὺς ἐφοβεῖτο. [...] Καὶ εἴ ποτε δὲ πόλεμος ἦν τῷ λαῷ, ἡ κιβωτὸς ἔχουσα τὰ πυξία τοῦ νόμου προώδευε πάντων, καὶ ἠρκεῖτο τούτοις ἀντὶ πάσης παρατάξεως εἰς βοήθειαν, εἰ μή τις ἦν παρὰ τοῖς βαστάζουσι καὶ ἐν τοῖς λαοῖς προκρατήσασα ἁμαρτία καὶ ὑπόκρισις. Πίστεως γὰρ καὶ γνησίας διαθέσεως χρεία, ἵνα ὁ νόμος εἰς τὰ κατ' εὐχὴν συνεργάζηται."},
+      {"id": "dionisio-2par-34-32-33-o-bom-governante", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário a 2 Paralipômenos (Enarratio in secundum librum Paralipomenon), art. 34", "passagem": "art. 34 (sobre 2 Cr 34,32-33), p. 268 (Opera omnia, t. IV (Montreuil, Cartuxa de Santa Maria dos Prados, 1897), p. 268 (texto do archive.org, OCR corrigido à mão; não conferido na imagem))", "texto": "«“Josias eliminou, pois, todas as abominações de todas as regiões dos filhos de Israel”, isto é, de toda a terra deles […], “e fez que todos os que ainda restavam em Israel servissem ao Senhor, seu Deus. Durante todos os dias da sua vida, não se afastaram do Senhor, Deus de seus pais”, nem pela idolatria nem por uma deformação geral. Daqui se vê quanto bem faz ao rebanho que lhe foi confiado o superior que é virtuoso.»", "link": "https://archive.org/details/doctorisecstati06unkngoog", "original": "Abstulit ergo Josias cunctas abominationes de universis regionibus filiorum Israel, id est de tota terra eorum [...]; et fecit omnes qui residui erant in Israel, servire Domino Deo suo. Cunctis diebus vitae suae non recesserunt a Domino Deo patrum suorum, per idololatriam, aut per generalem deformationem. Quo constat, quanta bona faciat in grege sibi commisso praesidens virtuosus."},
+      {"id": "beda-esdras-2-70-josias-resto-de-israel-nao-se-afastaram", "autor": "São Beda, o Venerável", "sobre": "monge (c. 673–735), Doutor da Igreja", "obra": "Exposição alegórica de Esdras e Neemias (Allegorica expositio in Esdram et Nehemiam)", "passagem": "livro I, sobre Esd 2,70, citando 2 Cr 34,33 (PL 91, 823D–824A)", "texto": "«Pois, tendo as dez tribos sido transferidas para os assírios e os samaritanos postos no lugar delas, na sua terra, todos os que tinham ficado abandonaram e quebraram todos os ídolos e começaram a servir ao Senhor de coração íntegro e a oferecer as suas vítimas no templo, como o mostram claramente as palavras dos Dias, onde está escrito: «Josias fez desaparecer todas as abominações de todas as regiões dos filhos de Israel e fez que todos os que restavam em Israel servissem ao Senhor, seu Deus; durante toda a sua vida não se afastaram do Senhor, Deus de seus pais.»»", "link": "https://mlat.uzh.ch/browser/cps_2.Beda.AlExInE", "original": "Nam decem tribubus in Assyrios transmigratis, et Samaritis in terra eorum substitutis, quicunque remanserant, dereliquerunt ac fregerunt omnia simulacra, et integro ex corde Domino servire, atque in templum hostias suas offerre coeperunt; ut Verba dierum manifeste probant, ubi scriptum est: Abstulit ergo Josias cunctas abominationes de universis regionibus filiorum Israel, et fecit omnes qui residui erant in Israel servire Domino Deo suo, cunctis diebus ejus non recesserunt a Domino Deo patrum suorum"}
+     ]
+    }
+   ]
+  }
+ }
 }

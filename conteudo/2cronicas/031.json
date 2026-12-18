@@ -1,7 +1,7 @@
 {
  "livro": "2cronicas",
  "cap": 31,
- "estado": "em preparo",
+ "estado": "em revisão",
  "atualizado": "2026-12-18",
  "trechos": [
   {"id": "1", "titulo": "A reforma de Ezequias e as contribuições do povo", "de": 1}
@@ -34,5 +34,20 @@
   {"id": "n01", "v": 2, "texto": "O acampamento do Senhor: o templo, pensado como o acampamento de Israel no deserto.", "origem": "projeto antigo: o templo como acampamento"},
   {"id": "n02", "v": 7, "texto": "Do terceiro ao sétimo mês: da colheita do trigo até a vindima.", "origem": "projeto antigo: o calendário agrícola"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "reforma-ofertas",
+     "titulo": "Ezequias restaura o culto: as ofertas do povo e o coração inteiro",
+     "versiculos": [1, 4, 5, 20, 21],
+     "itens": [
+      {"id": "teodoreto-2par-31-a-reforma-e-as-primicias-aos-sacerdotes", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário aos Paralipômenos (Quaestiones in Paralipomena, comentário corrido)", "passagem": "comentário a 2 Cr 31,1-4 (PG 80, 853 (coluna pela marca do PDF; a conferir))", "texto": "«Partindo dali, destruíram os santuários dos ídolos, cortaram os bosques sagrados e arrancaram dos alicerces os altares dedicados a Deus nos lugares altos. Cuidou também da ordem sacerdotal: confirmou a que o antepassado tinha estabelecido e fez que o povo desse aos sacerdotes as primícias, segundo a lei.»", "link": "https://web.archive.org/web/2024id_/https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Quaestiones%20in%20libros%20Regnorum%20et%20Paralipomenon.pdf", "original": "Ἐντεῦθεν ὁρμήσαντες, καὶ τὰ τεμένη τῶν εἰδώλων κατέλυσαν, καὶ τὰ ἄλση ἐξέτεμον, καὶ μετὰ τούτων τὰ ἐν τοῖς ὑψηλοῖς ἀνατεθέντα τῷ Θεῷ θυσιαστήρια ἐκ βάθρων ἀνέσπασαν. Ἐφρόντισε δὲ καὶ τῆς ἱερατικῆς τάξεως, καὶ τὴν ὑπὸ τοῦ προγόνου γεγενημένην ἐκράτυνε, καὶ τὸν λαὸν παρεσκεύασε τὰς κατὰ νόμον ἀπαρχὰς ἀποδοῦναι τοῖς ἱερεῦσιν."},
+      {"id": "lapide-2par-31-4-sustento-para-vacar-a-lei", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a 2 Paralipômenos (Commentaria in librum II Paralipomenon)", "passagem": "cap. 31, nota ao v. 3 («Pars autem regis erat»), p. 763 (sobre 2 Cr 31,3-4) (Commentaria in Sacram Scripturam, t. II, Lyon, Pelagaud, p. 763 (OCR do archive.org, corrigido à mão, parte sem dano do OCR; não conferido na imagem))", "texto": "«“Cabia ao rei a sua parte.” Quer dizer: Ezequias tomou para si estes encargos em torno do serviço do templo: custear com os seus bens o sacrifício perpétuo e as outras vítimas, enquanto o povo sustentaria os sacerdotes e os levitas (pois as rendas deles tinham sido dispersas e dissipadas por Acaz e por outros reis ímpios), “para que pudessem dedicar-se à lei do Senhor”: isto é, para que, livres do cuidado de arranjar o sustento, se dedicassem inteiramente ao seu ofício e ao serviço do templo.»", "link": "https://archive.org/details/commentariainscr02lapi", "original": "Pars autem regis erat. Q. d. Ezechias rex has partes, haec munia circa templi ministeria sibi assumpsit, ut ipse suppeditaret sumptus pro jugi sacrificio, aliisque victimis, populus vero aleret Sacerdotes et Levitas (eorum enim reditus ab Achaz et aliis impiis regibus erant dispersi et dissipati) ut possent vacare legi Domini, ut scilicet expediti a cura procurandi alimenta, toti vacarent suo officio et templi ministerio."},
+      {"id": "dionisio-2par-31-20-21-bom-reto-e-verdadeiro", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário a 2 Paralipômenos (Enarratio in secundum librum Paralipomenon), art. 31", "passagem": "art. 31 (sobre 2 Cr 31,20-21), p. 260 (Opera omnia, t. IV (Montreuil, Cartuxa de Santa Maria dos Prados, 1897), p. 260 (texto do archive.org, OCR corrigido à mão; não conferido na imagem))", "texto": "«“Ezequias fez, pois, tudo o que dissemos, em todo o Judá. Fez o que era bom, reto e verdadeiro diante do Senhor, seu Deus, em todo o serviço da casa do Senhor, segundo a lei e as cerimônias, querendo buscar o seu Deus de todo o coração”: bom, quanto aos preceitos morais, que tornam melhor quem os observa; reto, quanto aos preceitos cerimoniais, nos quais se atendia à maneira do culto divino; e verdadeiro, quanto aos preceitos judiciais, nos quais consistia a verdade da justiça para com o próximo. “Fez e foi bem-sucedido”: porque tudo lhe correu bem nessas coisas e por elas progrediu para a verdadeira salvação.»", "link": "https://archive.org/details/doctorisecstati06unkngoog", "original": "Fecit ergo Ezechias universa quae diximus, in omni Juda. Operatusque est bonum, et rectum, et verum coram Domino Deo suo, in universa cultura ministerii domus Domini, juxta legem et caerimonias, volens requirere Deum suum in toto corde suo: bonum, quoad praecepta moralia, quae magis bonificant observantem; et rectum, quoad praecepta caerimonialia, in quibus modus divini cultus attendebatur; et verum, quoad praecepta judicialia, in quibus consistebat veritas justitiae, quantum ad proximos. Fecit, et prosperatus est. Quia bene sibi successit in his, et profecit per ea ad veram salutem."}
+     ]
+    }
+   ]
+  }
+ }
 }
