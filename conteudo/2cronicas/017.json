@@ -4,137 +4,34 @@
  "estado": "em preparo",
  "atualizado": "2026-12-18",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "Josafá, rei de Judá",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "Os mestres da Lei",
-   "de": 7
-  },
-  {
-   "id": "3",
-   "titulo": "O poder de Josafá",
-   "de": 10
-  }
+  {"id": "1", "titulo": "Josafá, rei de Judá", "de": 1},
+  {"id": "2", "titulo": "Os mestres da Lei", "de": 7},
+  {"id": "3", "titulo": "O poder de Josafá", "de": 10}
  ],
  "texto": [
-  {
-   "s": "Josafá, rei de Judá"
-  },
-  {
-   "v": 1,
-   "t": "Seu filho Josafá reinou em seu lugar e fortaleceu-se contra Israel."
-  },
-  {
-   "v": 2,
-   "t": "Pôs tropas em todas as cidades fortificadas de Judá e estabeleceu guarnições na terra de Judá e nas cidades de Efraim que Asa, seu pai, tinha tomado."
-  },
-  {
-   "v": 3,
-   "t": "O Senhor esteve com Josafá, porque ele andou nos primeiros caminhos de seu pai e não buscou os baals,"
-  },
-  {
-   "v": 4,
-   "t": "mas buscou o Deus de seu pai e andou nos seus mandamentos, e não fez como Israel."
-  },
-  {
-   "v": 5,
-   "t": "O Senhor consolidou o reino nas suas mãos, e todo o Judá trazia presentes a Josafá, que teve riquezas e glória em abundância."
-  },
-  {
-   "v": 6,
-   "t": "O seu coração tornou-se ousado nos caminhos do Senhor, e ele suprimiu ainda de Judá os lugares altos e os postes sagrados."
-  },
-  {
-   "s": "Os mestres da Lei"
-  },
-  {
-   "v": 7,
-   "t": "No terceiro ano do seu reinado, enviou os seus oficiais Ben-Hail, Abdias, Zacarias, Natanael e Miqueias para ensinar nas cidades de Judá;",
-   "np": 1
-  },
-  {
-   "v": 8,
-   "t": "e com eles os levitas Semeías, Natanias, Zabadias, Asael, Semiramot, Jônatas, Adonias e Tobias, e os sacerdotes Elisama e Jorão."
-  },
-  {
-   "v": 9,
-   "t": "Ensinavam em Judá, tendo consigo o livro da lei do Senhor; percorriam todas as cidades de Judá e instruíam o povo."
-  },
-  {
-   "s": "O poder de Josafá"
-  },
-  {
-   "v": 10,
-   "t": "O terror do Senhor caiu sobre todos os reinos das terras em volta de Judá, e não ousaram fazer guerra contra Josafá.",
-   "np": 1
-  },
-  {
-   "v": 11,
-   "t": "Também dos filisteus traziam presentes a Josafá e um tributo em prata; e os árabes lhe traziam rebanhos: sete mil e setecentos carneiros e sete mil e setecentos bodes."
-  },
-  {
-   "v": 12,
-   "t": "Josafá foi crescendo cada vez mais em poder; e construiu em Judá fortalezas e cidades de armazéns."
-  },
-  {
-   "v": 13,
-   "t": "Tinha muitos recursos nas cidades de Judá e, em Jerusalém, guerreiros valentes."
-  },
-  {
-   "v": 14,
-   "t": "Este é o seu recenseamento, segundo as suas famílias. De Judá, os chefes de mil: Ednas, o chefe, com trezentos mil guerreiros valentes;",
-   "np": 1
-  },
-  {
-   "v": 15,
-   "t": "depois dele, o chefe Joanã, com duzentos e oitenta mil;"
-  },
-  {
-   "v": 16,
-   "t": "depois dele, Amasias, filho de Zecri, que se tinha oferecido ao Senhor, com duzentos mil guerreiros valentes."
-  },
-  {
-   "v": 17,
-   "t": "De Benjamim: Eliada, guerreiro valente, com duzentos mil homens armados de arco e de escudo;"
-  },
-  {
-   "v": 18,
-   "t": "depois dele, Jozabad, com cento e oitenta mil homens armados para a guerra."
-  },
-  {
-   "v": 19,
-   "t": "Estes estavam a serviço do rei, sem contar os que o rei tinha posto nas cidades fortificadas de todo o Judá."
-  }
+  {"s": "Josafá, rei de Judá"},
+  {"v": 1, "t": "Seu filho Josafá reinou em seu lugar e fortaleceu-se contra Israel."},
+  {"v": 2, "t": "Pôs tropas em todas as cidades fortificadas de Judá e estabeleceu guarnições na terra de Judá e nas cidades de Efraim que Asa, seu pai, tinha tomado."},
+  {"v": 3, "t": "O Senhor esteve com Josafá, porque ele andou nos primeiros caminhos de Davi, seu pai, e não buscou os baals,"},
+  {"v": 4, "t": "mas buscou o Deus de seu pai e andou nos seus mandamentos, e não fez como Israel."},
+  {"v": 5, "t": "O Senhor consolidou o reino nas suas mãos, e todo o Judá trazia presentes a Josafá, que teve riquezas e glória em abundância."},
+  {"v": 6, "t": "O seu coração tornou-se ousado nos caminhos do Senhor, e ele suprimiu ainda de Judá os lugares altos e os postes sagrados."},
+  {"s": "Os mestres da Lei"},
+  {"v": 7, "t": "No terceiro ano do seu reinado, enviou os seus oficiais Ben-Hail, Abdias, Zacarias, Natanael e Miqueias para ensinar nas cidades de Judá;", "np": 1},
+  {"v": 8, "t": "e com eles os levitas Semeías, Natanias, Zabadias, Asael, Semiramot, Jônatas, Adonias, Tobias e Tob-Adonias, e os sacerdotes Elisama e Jorão."},
+  {"v": 9, "t": "Ensinavam em Judá, tendo consigo o livro da lei do Senhor; percorriam todas as cidades de Judá e instruíam o povo."},
+  {"s": "O poder de Josafá"},
+  {"v": 10, "t": "O terror do Senhor caiu sobre todos os reinos das terras em volta de Judá, e não ousaram fazer guerra contra Josafá.", "np": 1},
+  {"v": 11, "t": "Também dos filisteus traziam presentes a Josafá e um tributo em prata; e os árabes lhe traziam rebanhos: sete mil e setecentos carneiros e sete mil e setecentos bodes."},
+  {"v": 12, "t": "Josafá foi crescendo cada vez mais em poder; e construiu em Judá fortalezas e cidades de armazéns."},
+  {"v": 13, "t": "Tinha muitos recursos nas cidades de Judá e, em Jerusalém, guerreiros valentes."},
+  {"v": 14, "t": "Este é o seu recenseamento, segundo as suas famílias. De Judá, os chefes de mil: Ednas, o chefe, com trezentos mil guerreiros valentes;", "np": 1},
+  {"v": 15, "t": "depois dele, o chefe Joanã, com duzentos e oitenta mil;"},
+  {"v": 16, "t": "depois dele, Amasias, filho de Zecri, que se tinha oferecido ao Senhor, com duzentos mil guerreiros valentes."},
+  {"v": 17, "t": "De Benjamim: Eliada, guerreiro valente, com duzentos mil homens armados de arco e de escudo;"},
+  {"v": 18, "t": "depois dele, Jozabad, com cento e oitenta mil homens armados para a guerra."},
+  {"v": 19, "t": "Estes estavam a serviço do rei, sem contar os que o rei tinha posto nas cidades fortificadas de todo o Judá."}
  ],
- "notas": [
-  {
-   "id": "n01",
-   "v": 6,
-   "texto": "Mas 20,33 dirá que os lugares altos não desapareceram.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 7,
-   "texto": "Primeira notícia de uma missão para ensinar a Lei ao povo: prefigura a obra de Esdras e dos levitas (Neemias 8,7-9).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 16,
-   "texto": "Que se tinha oferecido ao Senhor: talvez um voluntário para a guerra santa.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n04",
-   "v": 19,
-   "texto": "Mais de um milhão de homens: números que exprimem a bênção de Deus sobre o rei fiel.",
-   "origem": "projeto antigo"
-  }
- ],
+ "notas": [],
  "comentarios": {}
 }

@@ -4,122 +4,32 @@
  "estado": "em preparo",
  "atualizado": "2026-12-18",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "A aliança de Asa com a Síria",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "O vidente Hanani",
-   "de": 7
-  },
-  {
-   "id": "3",
-   "titulo": "A morte de Asa",
-   "de": 11
-  }
+  {"id": "1", "titulo": "A aliança de Asa com a Síria", "de": 1},
+  {"id": "2", "titulo": "O vidente Hanani", "de": 7},
+  {"id": "3", "titulo": "A morte de Asa", "de": 11}
  ],
  "texto": [
-  {
-   "s": "A aliança de Asa com a Síria"
-  },
-  {
-   "v": 1,
-   "t": "No trigésimo sexto ano do reinado de Asa, Baasa, rei de Israel, subiu contra Judá e fortificou Ramá, para impedir a entrada e a saída das tropas de Asa, rei de Judá."
-  },
-  {
-   "v": 2,
-   "t": "Então Asa tirou prata e ouro dos tesouros da casa do Senhor e do palácio real e os enviou a Ben-Adad, rei da Síria, que morava em Damasco, com esta mensagem:"
-  },
-  {
-   "v": 3,
-   "t": "Há uma aliança entre mim e ti, como houve entre meu pai e teu pai. Envio-te prata e ouro: rompe a tua aliança com Baasa, rei de Israel, para que ele se retire de mim."
-  },
-  {
-   "v": 4,
-   "t": "Ben-Adad atendeu o rei Asa e enviou os chefes do seu exército contra as cidades de Israel; e eles devastaram Aion, Dã, Abel-Maim e todas as cidades de armazéns de Neftali."
-  },
-  {
-   "v": 5,
-   "t": "Quando Baasa soube disso, deixou de fortificar Ramá e suspendeu a sua obra."
-  },
-  {
-   "v": 6,
-   "t": "Então o rei Asa reuniu todo o Judá, e levaram as pedras e a madeira com que Baasa fortificava Ramá; e com elas fortificou Gabaá e Masfa."
-  },
-  {
-   "s": "O vidente Hanani"
-  },
-  {
-   "v": 7,
-   "t": "Naquele tempo, o vidente Hanani foi ter com Asa, rei de Judá, e lhe disse: Porque te apoiaste no rei da Síria e não te apoiaste no Senhor teu Deus, o exército do rei da Síria escapou das tuas mãos.",
-   "np": 1
-  },
-  {
-   "v": 8,
-   "t": "Os etíopes e os líbios não formavam um exército enorme, com carros e cavaleiros em grande número? E, porque te apoiaste no Senhor, ele os entregou nas tuas mãos."
-  },
-  {
-   "v": 9,
-   "t": "Porque os olhos do Senhor percorrem toda a terra, para fortalecer aqueles cujo coração é íntegro para com ele. Nisto agiste como um insensato; por isso, daqui em diante, terás guerras."
-  },
-  {
-   "v": 10,
-   "t": "Asa irritou-se contra o vidente e mandou metê-lo no cepo, porque estava furioso contra ele por causa disso; e naquele tempo Asa oprimiu também alguns do povo."
-  },
-  {
-   "s": "A morte de Asa"
-  },
-  {
-   "v": 11,
-   "t": "Os feitos de Asa, os primeiros e os últimos, estão escritos no livro dos Reis de Judá e de Israel.",
-   "np": 1
-  },
-  {
-   "v": 12,
-   "t": "No trigésimo nono ano do seu reinado, Asa adoeceu dos pés, com uma doença muito grave; e nem na sua doença buscou o Senhor, mas confiou nos médicos."
-  },
-  {
-   "v": 13,
-   "t": "Asa adormeceu com seus pais e morreu no quadragésimo primeiro ano do seu reinado."
-  },
-  {
-   "v": 14,
-   "t": "Sepultaram-no no túmulo que tinha mandado cavar para si na Cidade de Davi. Puseram-no sobre um leito cheio de aromas e de perfumes de toda espécie, preparados segundo a arte dos perfumistas, e em sua honra acenderam um fogo enorme."
-  }
+  {"s": "A aliança de Asa com a Síria"},
+  {"v": 1, "t": "No trigésimo sexto ano do reinado de Asa, Baasa, rei de Israel, subiu contra Judá e fortificou Ramá, para impedir a entrada e a saída das tropas de Asa, rei de Judá."},
+  {"v": 2, "t": "Então Asa tirou prata e ouro dos tesouros da casa do Senhor e do palácio real e os enviou a Ben-Adad, rei da Síria, que morava em Damasco, com esta mensagem:"},
+  {"v": 3, "t": "Há uma aliança entre mim e ti, como houve entre meu pai e teu pai. Envio-te prata e ouro: rompe a tua aliança com Baasa, rei de Israel, para que ele se retire de mim."},
+  {"v": 4, "t": "Ben-Adad atendeu o rei Asa e enviou os chefes do seu exército contra as cidades de Israel; e eles devastaram Aion, Dã, Abel-Maim e todas as cidades de armazéns de Neftali."},
+  {"v": 5, "t": "Quando Baasa soube disso, deixou de fortificar Ramá e suspendeu a sua obra."},
+  {"v": 6, "t": "Então o rei Asa reuniu todo o Judá, e levaram as pedras e a madeira com que Baasa fortificava Ramá; e com elas fortificou Gabaá e Masfa."},
+  {"s": "O vidente Hanani"},
+  {"v": 7, "t": "Naquele tempo, o vidente Hanani foi ter com Asa, rei de Judá, e lhe disse: Porque te apoiaste no rei da Síria e não te apoiaste no Senhor teu Deus, o exército do rei da Síria escapou das tuas mãos.", "np": 1},
+  {"v": 8, "t": "Os etíopes e os líbios não formavam um exército enorme, com carros e cavaleiros em grande número? E, porque te apoiaste no Senhor, ele os entregou nas tuas mãos."},
+  {"v": 9, "t": "Porque os olhos do Senhor percorrem toda a terra, para fortalecer aqueles cujo coração é íntegro para com ele. Nisto agiste como um insensato; por isso, daqui em diante, terás guerras."},
+  {"v": 10, "t": "Asa irritou-se contra o vidente e mandou metê-lo no cepo, porque estava furioso contra ele por causa disso; e naquele tempo Asa oprimiu também alguns do povo."},
+  {"s": "A morte de Asa"},
+  {"v": 11, "t": "Os feitos de Asa, os primeiros e os últimos, estão escritos no livro dos Reis de Judá e de Israel.", "np": 1},
+  {"v": 12, "t": "No trigésimo nono ano do seu reinado, Asa adoeceu dos pés, com uma doença muito grave; e nem na sua doença buscou o Senhor, mas confiou nos médicos."},
+  {"v": 13, "t": "Asa adormeceu com seus pais e morreu no quadragésimo primeiro ano do seu reinado."},
+  {"v": 14, "t": "Sepultaram-no no túmulo que tinha mandado cavar para si na Cidade de Davi. Puseram-no sobre um leito cheio de aromas e de perfumes de toda espécie, preparados segundo a arte dos perfumistas, e em sua honra acenderam um fogo enorme."}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "Segundo 1 Reis 16,8, Baasa já tinha morrido no vigésimo sexto ano de Asa. A cronologia do cronista é difícil de harmonizar com a dos Reis.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 9,
-   "texto": "Os olhos do Senhor percorrem toda a terra: a mesma imagem em Zacarias 4,10.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 10,
-   "texto": "O primeiro profeta perseguido por um rei de Judá. Jeremias também será posto no cepo (Jeremias 20,2).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n04",
-   "v": 12,
-   "texto": "Não se condena a medicina, mas a confiança nos médicos em lugar de Deus. O Eclesiástico dirá: honra o médico, porque também ele foi criado pelo Senhor (Eclesiástico 38,1-15).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n05",
-   "v": 14,
-   "texto": "Não era cremação: queimavam-se perfumes em honra do rei morto (Jeremias 34,5).",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 10, "texto": "O cepo era um tronco de madeira com furos, em que se prendiam os pés do preso.", "origem": "nova", "apos": "cepo"},
+  {"id": "n02", "v": 14, "texto": "Não era cremação: queimavam-se perfumes em honra do rei morto.", "origem": "projeto antigo, revista"}
  ],
  "comentarios": {}
 }

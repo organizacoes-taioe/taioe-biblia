@@ -4,96 +4,24 @@
  "estado": "em preparo",
  "atualizado": "2026-12-18",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "O vidente Jeú repreende Josafá",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "A reforma da justiça",
-   "de": 4
-  }
+  {"id": "1", "titulo": "O vidente Jeú repreende Josafá", "de": 1},
+  {"id": "2", "titulo": "A reforma da justiça", "de": 4}
  ],
  "texto": [
-  {
-   "s": "O vidente Jeú repreende Josafá"
-  },
-  {
-   "v": 1,
-   "t": "Josafá, rei de Judá, voltou em paz para a sua casa, em Jerusalém."
-  },
-  {
-   "v": 2,
-   "t": "O vidente Jeú, filho de Hanani, saiu ao seu encontro e disse ao rei Josafá: Devias tu ajudar o ímpio e ser amigo dos que odeiam o Senhor? Por isso a ira do Senhor caiu sobre ti."
-  },
-  {
-   "v": 3,
-   "t": "Mas há em ti coisas boas, porque fizeste desaparecer da terra os postes sagrados e dispuseste o teu coração para buscar a Deus."
-  },
-  {
-   "s": "A reforma da justiça"
-  },
-  {
-   "v": 4,
-   "t": "Josafá habitou em Jerusalém. Depois voltou a percorrer o povo, desde Bersabeia até a montanha de Efraim, e o reconduziu ao Senhor, Deus de seus pais.",
-   "np": 1
-  },
-  {
-   "v": 5,
-   "t": "Estabeleceu juízes na terra, em todas as cidades fortificadas de Judá, cidade por cidade,"
-  },
-  {
-   "v": 6,
-   "t": "e disse aos juízes: Vede bem o que fazeis, porque não julgais em nome dos homens, mas em nome do Senhor, que está convosco quando pronunciais a sentença."
-  },
-  {
-   "v": 7,
-   "t": "Que o temor do Senhor esteja convosco; agi com cuidado, porque no Senhor nosso Deus não há injustiça, nem acepção de pessoas, nem aceitação de presentes."
-  },
-  {
-   "v": 8,
-   "t": "Também em Jerusalém Josafá estabeleceu levitas, sacerdotes e chefes das famílias de Israel, para julgarem em nome do Senhor e para as causas dos habitantes de Jerusalém.",
-   "np": 1
-  },
-  {
-   "v": 9,
-   "t": "E deu-lhes estas ordens: Assim agireis, no temor do Senhor, com fidelidade e com coração íntegro."
-  },
-  {
-   "v": 10,
-   "t": "Em toda causa que vos for apresentada pelos vossos irmãos que habitam nas suas cidades, seja questão de sangue, seja de lei, de mandamento, de estatutos ou de normas, adverti-os, para que não se tornem culpados diante do Senhor e a ira não caia sobre vós e sobre os vossos irmãos. Assim fareis, e não sereis culpados."
-  },
-  {
-   "v": 11,
-   "t": "O sumo sacerdote Amarias presidirá sobre vós em todos os assuntos do Senhor, e Zabadias, filho de Ismael, chefe da casa de Judá, em todos os assuntos do rei; e os levitas estarão à vossa disposição como oficiais. Sede fortes e agi, e o Senhor estará com o homem de bem."
-  }
+  {"s": "O vidente Jeú repreende Josafá"},
+  {"v": 1, "t": "Josafá, rei de Judá, voltou em paz para a sua casa, em Jerusalém."},
+  {"v": 2, "t": "O vidente Jeú, filho de Hanani, saiu ao seu encontro e disse ao rei Josafá: Devias tu ajudar o ímpio e amar os que odeiam o Senhor? Por isso a ira do Senhor caiu sobre ti."},
+  {"v": 3, "t": "Mas há em ti coisas boas, porque fizeste desaparecer da terra os postes sagrados e dispuseste o teu coração para buscar a Deus."},
+  {"s": "A reforma da justiça"},
+  {"v": 4, "t": "Josafá habitou em Jerusalém. Depois voltou a percorrer o povo, desde Bersabeia até a montanha de Efraim, e o reconduziu ao Senhor, Deus de seus pais.", "np": 1},
+  {"v": 5, "t": "Estabeleceu juízes na terra, em todas as cidades fortificadas de Judá, cidade por cidade,"},
+  {"v": 6, "t": "e disse aos juízes: Vede bem o que fazeis, porque não julgais em nome dos homens, mas em nome do Senhor, que está convosco quando pronunciais a sentença."},
+  {"v": 7, "t": "Que o temor do Senhor esteja convosco; agi com cuidado, porque no Senhor nosso Deus não há injustiça, nem acepção de pessoas, nem aceitação de presentes."},
+  {"v": 8, "t": "Também em Jerusalém Josafá estabeleceu levitas, sacerdotes e chefes das famílias de Israel, para o julgamento do Senhor e para as causas. E voltaram a Jerusalém.", "np": 1},
+  {"v": 9, "t": "E deu-lhes estas ordens: Assim agireis, no temor do Senhor, com fidelidade e com coração íntegro."},
+  {"v": 10, "t": "Em toda causa que vos for apresentada pelos vossos irmãos que habitam nas suas cidades, seja questão de sangue, seja de lei, de mandamento, de estatutos ou de normas, adverti-os, para que não se tornem culpados diante do Senhor e a ira não caia sobre vós e sobre os vossos irmãos. Assim fareis, e não sereis culpados."},
+  {"v": 11, "t": "O sumo sacerdote Amarias presidirá sobre vós em todos os assuntos do Senhor, e Zabadias, filho de Ismael, chefe da casa de Judá, em todos os assuntos do rei; e os levitas estarão à vossa disposição como oficiais. Sede fortes e agi, e o Senhor estará com o homem de bem."}
  ],
- "notas": [
-  {
-   "id": "n01",
-   "v": 4,
-   "texto": "O nome de Josafá significa o Senhor julga: o cronista lhe atribui a organização da justiça.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 7,
-   "texto": "Ver Deuteronômio 1,17; 10,17; 16,19.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 8,
-   "texto": "Um tribunal central em Jerusalém, como prescreve Deuteronômio 17,8-13.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n04",
-   "v": 11,
-   "texto": "A distinção entre os assuntos de Deus e os assuntos do rei anuncia a organização da comunidade depois do exílio.",
-   "origem": "projeto antigo"
-  }
- ],
+ "notas": [],
  "comentarios": {}
 }
