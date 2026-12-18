@@ -1,0 +1,8 @@
+# 2 Cr 22: relatório do grupo modernos
+2 achados (Dionísio 1, Lápide 1).
+- Dionísio, art. 22, 22,3-5 (rel. 3): Atália instigou o filho à idolatria e os conselheiros da casa de Acab o levaram à ruína: tríplice morte (p. 237).
+- Lápide, notas a 22,10-11 (rel. 2): Atália mata os netos para reinar só: «a quantos parricídios a cobiça de reinar leva uma mulher»; Josaba é filha de Jorão por outra mulher (OCR; p. 748).
+Retirado (repetido, `conferir` recusaria): Lourenço de Bríndisi, Santos Inocentes (Joás salvo, figura de Cristo salvo de Herodes; 22,10-12): já publicado em 2 Rs 11,1-3 (tema «linhagem»).
+Não gravados: Lápide 22,2 (idade de Ocozias: aritmética); Dionísio 22,7 («foi por disposição de Deus»: só repete o texto); Francisco, Santa Marta 20/6/2014 (resumo do L'Osservatore Romano sobre Atália, 2 Rs 11: «o poder acaba»; direitos e paralelo de Reis).
+Sem nada achado: 22,9 (sepultado por ser filho de Josafá) e 22,7 em modernos; Catecismo; papas; Escrivá; liturgia (2 Cr 22 não entra).
+Como se procurou: base/ do capítulo (Lápide, Dionísio e Caetano em OCR; Catena aurea); os caches de Belarmino (12 tomos), Granada (13), Bossuet (7), Sales (20), Lourenço de Bríndisi (opera omnia, 14 vols.), Antônio de Pádua, Newman e Corpus Thomisticum, por nomes próprios (Joiada, Zacarias, Joás, Amasias, Ocozias, Atália, Jorão) e por citação («2 Par 21–25»); Dionísio, o Cartuxo, no t. IV (Montreuil, 1897; archive.org, texto digital do Google, bem melhor que o da base); Corpus Corporum por frases; busca na web (vatican.va, Santa Marta, escriva.org): nada. Nada conferido na imagem (OCR do archive.org, corrigido à mão; erros evidentes corrigidos: «Achan»→Achaz em Belarmino, «me filium» em Lápide). Autores novos: nenhum (todos já em autores.json).

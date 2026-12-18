@@ -1,0 +1,73 @@
+{
+ "livro": "2cronicas",
+ "cap": 22,
+ "estado": "em revisão",
+ "atualizado": "2026-12-18",
+ "trechos": [
+  {"id": "1", "titulo": "Ocozias, rei de Judá", "de": 1},
+  {"id": "2", "titulo": "A morte de Ocozias", "de": 7},
+  {"id": "3", "titulo": "Atália usurpa o trono", "de": 10}
+ ],
+ "texto": [
+  {"s": "Ocozias, rei de Judá"},
+  {"v": 1, "t": "Os habitantes de Jerusalém fizeram rei, em lugar de Jorão, Ocozias, seu filho mais novo, porque o bando que viera com os árabes ao acampamento tinha matado todos os mais velhos. Assim reinou Ocozias, filho de Jorão, rei de Judá."},
+  {"v": 2, "t": "Ocozias tinha quarenta e dois anos quando começou a reinar, e reinou um ano em Jerusalém. Sua mãe chamava-se Atália, neta de Amri."},
+  {"v": 3, "t": "Também ele andou nos caminhos da casa de Acab, porque sua mãe o aconselhava a agir impiamente."},
+  {"v": 4, "t": "Fez o que é mau aos olhos do Senhor, como a casa de Acab, porque, depois da morte de seu pai, foram eles os seus conselheiros, para a sua ruína."},
+  {"v": 5, "t": "Seguindo os seus conselhos, foi com Jorão, filho de Acab, rei de Israel, combater contra Hazael, rei da Síria, em Ramot de Galaad; e os arameus feriram Jorão."},
+  {"v": 6, "t": "Jorão voltou a Jezrael para se tratar das feridas que lhe tinham feito em Ramá, quando combatia contra Hazael, rei da Síria. E Azarias, filho de Jorão, rei de Judá, desceu a Jezrael para visitar Jorão, filho de Acab, que estava doente."},
+  {"s": "A morte de Ocozias"},
+  {"v": 7, "t": "Foi por disposição de Deus, para a ruína de Ocozias, que ele veio visitar Jorão; pois, quando chegou, saiu com Jorão ao encontro de Jeú, filho de Namsi, que o Senhor tinha ungido para exterminar a casa de Acab."},
+  {"v": 8, "t": "Enquanto Jeú fazia justiça contra a casa de Acab, encontrou os chefes de Judá e os sobrinhos de Ocozias, que estavam a serviço de Ocozias, e matou-os."},
+  {"v": 9, "t": "Depois procurou Ocozias, que foi apanhado escondido em Samaria; trouxeram-no a Jeú, que o matou. Deram-lhe sepultura, porque diziam: É filho de Josafá, que buscou o Senhor de todo o coração. E não ficou ninguém da casa de Ocozias capaz de reinar."},
+  {"s": "Atália usurpa o trono"},
+  {"v": 10, "t": "Quando Atália, mãe de Ocozias, viu que o seu filho tinha morrido, levantou-se e exterminou toda a descendência real da casa de Judá."},
+  {"v": 11, "t": "Mas Josaba, filha do rei, tomou Joás, filho de Ocozias, e o tirou às escondidas do meio dos filhos do rei que estavam sendo mortos, e o pôs com a sua ama no quarto das camas. Assim Josaba, filha do rei Jorão, mulher do sacerdote Joiada e irmã de Ocozias, o escondeu de Atália, e ela não o matou."},
+  {"v": 12, "t": "Ele ficou escondido com eles na casa de Deus durante seis anos, enquanto Atália reinava sobre o país."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 6, "apos": "Azarias", "texto": "Nota do tradutor: o texto hebraico diz aqui «Azarias»; é o mesmo Ocozias de 22,1.", "origem": "nova: o hebraico, como em 2Cr 15,8"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "maus-conselheiros",
+     "titulo": "«Sua mãe o aconselhava a agir impiamente»: os maus conselheiros de Ocozias",
+     "versiculos": [3, 4, 5],
+     "itens": [
+      {"id": "dionisio-2par-22-3-4-a-mae-e-os-maus-conselheiros", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário a 2 Paralipômenos (Enarratio in secundum librum Paralipomenon), art. 22", "passagem": "art. 22 (sobre 2 Cr 22,3-5), p. 237 (Opera omnia, t. IV (Montreuil, Cartuxa de Santa Maria dos Prados, 1897), p. 237 (texto do archive.org, OCR corrigido à mão; não conferido na imagem))", "texto": "«“Também ele andou nos caminhos da casa de Acab. Porque sua mãe o aconselhava a agir impiamente”: isto é, Atália instigou com veemência o seu filho Ocozias e o arrastou à idolatria. […] Os da linhagem e da família de Acab foram os seus conselheiros, isto é, de Ocozias, depois da morte do pai, para a sua ruína; e ele andou nos conselhos deles. Por esse conselho iníquo caiu tão gravemente que mereceu ser morto no corpo e condenado para sempre; e assim, por conselho deles, incorreu em tríplice morte: a morte da culpa mortal, a morte corporal do homicídio e a miséria infernal.»", "link": "https://archive.org/details/doctorisecstati06unkngoog", "original": "Sed et ipse ingressus est per vias domus Achab. Mater enim ejus impulit eum, ut impie ageret, hoc est, Athalia filium suum Ochoziam vehementer instigavit et traxit ad idololatriam. [...] Ipsi enim, qui erant de genere et familia Achab, fuerunt ei, scilicet Ochoziae, consiliarii post mortem patris sui in interitum ejus; ambulavitque in consiliis eorum. Ex eorum ergo iniquo consilio tam dire excessit, quod meruit corporaliter occidi, aeternaliter damnari: et ita ex illorum consilio incurrit triplicem mortem, videlicet mortem culpae mortalis, et corporalis occisionis, atque miseria infernalis."},
+      {"id": "teodoreto-2par-22-3-9-a-mae-mestra-e-o-merito-do-avo", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário aos Paralipômenos (Quaestiones in Paralipomena, comentário corrido)", "passagem": "comentário a 2 Cr 22,3-4.9 (Ocozias, a mãe e o sepultamento por causa de Josafá) (PG 80, 841 (coluna pelas marcas do PDF; a conferir))", "texto": "«Ao dizer aqui que fizeram rei, em lugar dele, a Ocozias, o seu filho mais novo, […] Também este imitou a impiedade do pai, pois tinha por mestra a sua mãe, a mais ímpia das mulheres. Jeú o matou, junto com Jorão, rei de Israel. Obteve, contudo, sepultura por causa da piedade do avô: Jeú o sepultou, “porque, disse, é filho de Josafá, que buscou o Senhor de todo o coração”».", "link": "https://web.archive.org/web/2024id_/https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Quaestiones%20in%20libros%20Regnorum%20et%20Paralipomenon.pdf", "original": "Ἐνταῦθα δὲ εἰπὼν, ὅτι καὶ τὸν Ὀχοζίαν ἐβασίλευσαν ἀντ' αὐτοῦ, τὸν υἱὸν αὐτοῦ τὸν νεώτερον, [...] Καὶ οὗτος δὲ τοῦ πατρὸς ἐζήλωσε τὴν ἀσέβειαν. Διδάσκαλον γὰρ εἶχε τὴν μιαρωτάτην μητέρα. Τοῦτον ἀνεῖλεν ὁ Ἰηοῦ, σὺν τῷ Ἰωρὰμ τῷ βασιλεῖ Ἰσραήλ. Ἔτυχε μέντοι ταφῆς διὰ τὴν τοῦ πάππου εὐσέβειαν· ἔθαψε γὰρ αὐτὸν Ἰηοῦ, «Ὅτι, εἶπεν, υἱός ἐστιν Ἰωσαφὰτ, ὅστις ἐζήτησε τὸν Κύριον ἐν ὅλῃ καρδίᾳ αὑτοῦ.»"}
+     ]
+    }
+   ]
+  },
+  "3": {
+   "temas": [
+    {
+     "id": "josaba",
+     "titulo": "Atália mata por cobiça do trono; Josaba, filha do rei e mulher do sacerdote, salva Joás",
+     "versiculos": [10, 11, 12],
+     "itens": [
+      {"id": "lapide-2par-22-10-a-cobica-de-reinar-e-o-menino-escondido", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a 2 Paralipômenos (Commentaria in librum II Paralipomenon)", "passagem": "cap. 22, notas aos vv. 10-11 (Commentaria in Sacram Scripturam, t. II, Lyon, Pelagaud, p. 748 (OCR do archive.org, corrigido à mão; não conferido na imagem))", "texto": "«Atália exterminou toda a descendência real, isto é, todos os filhos do seu filho, o rei Ocozias, que ele tivera em grande número, de muitas mulheres, como então era costume dos reis. Matou, pois, todos os seus netos, nascidos do filho Ocozias, para que, eliminados os que eram como herdeiros do reino, ela reinasse sozinha, como avó, livremente e sem castigo. Vê a quantos parricídios a cobiça e a paixão de reinar levaram uma mulher! Josaba, porém, filha do rei Jorão (não de Atália, mas de outra mulher), roubou o menino.»", "link": "https://archive.org/details/commentariainscr02lapi", "original": "Interfecit omnem stirpem regiam, scilicet omnes filios filii sui Ochoziae regis, quos ipse multos ex multis uxoribus (uti tum regibus mos erat) susceperat. Occidit ergo omnes suos ex filio Ochozia nepotes, ut iis quasi haeredibus regni sublatis, ipsa sola quasi avia libere et impune regnaret. Vide ad quanta parricidia feminam adegerit regnandi cupido et libido. Porro Jozabeth filia regis Joram (non ex Athalia, sed ex alia uxore) furata est eum."},
+      {"id": "beda-homilias-1-1-josaba-mulher-de-joiada-duas-tribos", "autor": "São Beda, o Venerável", "sobre": "monge (c. 673–735), Doutor da Igreja", "obra": "Homilias (Homiliae genuinae)", "passagem": "livro I, homilia 1 (festa da Anunciação), sobre Lc 1,36 (PL 94, 13C–14A)", "texto": "«Não é de admirar, quanto à história, que Isabel seja chamada parenta de Maria, pois acima se narra que esta era da casa de Davi e aquela, das filhas de Aarão. Lemos, com efeito, que o próprio Aarão tomou mulher da tribo de Judá, da qual descendeu Davi, a saber, Eliseba, filha de Aminadab e irmã de Naasson, que foi chefe da tribo de Judá no deserto, quando saíram do Egito. […] E lemos também que, no tempo dos descendentes de Davi, o sumo sacerdote Joiada teve por mulher uma da tribo real, a saber, Josaba, filha do rei Jorão. Esse é o Joiada cujo filho Zacarias, homem igualmente santíssimo, apedrejaram entre o templo e o altar, como também o próprio Senhor atesta no Evangelho, ao lembrar os santos mártires. Por isso se vê que as duas tribos, a real e a sacerdotal, estiveram sempre unidas por laços de parentesco. Mas essa união pôde dar-se também em tempo mais recente, dando-se mulheres em casamento de uma tribo a outra, de modo que constasse claramente que a Mãe de Deus, descendente da tribo real, tinha parentesco de família com a tribo sacerdotal, o que muito convém aos ministérios celestes. Convinha, com efeito, que o mediador entre Deus e os homens, ao aparecer no mundo, recebesse a origem da carne das duas tribos, porque, na humanidade assumida, ia ter as duas pessoas: a de sacerdote e a de rei.»", "link": "https://mlat.uzh.ch/browser/cps_2.Beda.Homili8", "original": "Nec mirandum juxta historiam, quod Elizabeth cognata dicatur Mariae, cum superius haec de domo David, illa de filiabus Aaron orta esse narratur. Legimus namque quod ipse Aaron de tribu Juda, de qua David ortus est, uxorem acceperit, videlicet Elizabeth filiam Amminadab, sororem Naason, qui fuit dux tribus Juda in deserto, cum egrederentur ex Aegypto. [...] Rursusque regnantibus David posteris legimus, quod Joiada pontifex maximus uxorem habuerit de tribu regali, hoc est, Josabeth, filiam regis Joram. Ipse est Joiada, cujus filium Zachariam virum aeque sanctissimum lapidaverunt inter templum et altare, sicut etiam ipse Dominus beatorum martyrum mentionem faciens in Evangelio testatur. Unde tribus utraque, hoc est, regia et sacerdotalis, cognatione semper adinvicem probatur esse conjuncta. Potuit autem hujusmodi conjunctio etiam recentiori tempore fieri, datis nuptum feminis de tribu in tribum, ut manifeste beatam Dei genitricem, quae de tribu regia descendit, cum tribu sacerdotali cognationem generis habuisse constaret, quod ministeriis coelestibus aptissime congruit. Oportebat namque ut apparens in mundo mediator Dei et hominum de utraque tribu carnis originem haberet, quia nimirum ipse in humanitate assumpta utramque habiturus erat personam, sacerdotis scilicet et regis."}
+     ]
+    }
+   ]
+  }
+ },
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "quarenta-e-dois-anos",
+    "ref": "2Cr 22,2",
+    "titulo": "«Quarenta e dois anos» ou «vinte e dois anos»?",
+    "contexto": "O hebraico diz que Ocozias tinha «quarenta e dois anos» quando começou a reinar, número que não cabe na história (o seu pai Jorão morreu com quarenta, 21,20). 2Rs 8,26, parte da versão grega e a Nova Vulgata dizem «vinte e dois». O nosso texto segue o hebraico, como em 2Sm 15,7 e 24,13.",
+    "opcoes": [
+     {"id": "a", "texto": "«Quarenta e dois anos»", "nota": "O hebraico como chegou até nós.", "recomendada": true},
+     {"id": "b", "texto": "«Vinte e dois anos»", "nota": "O número de 2 Reis 8,26, de parte da versão grega e da Nova Vulgata; o leitor não tropeça na conta."}
+    ]
+   }
+  ]
+ }
+}
