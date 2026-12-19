@@ -1,0 +1,28 @@
+{
+ "livro": "neemias",
+ "cap": 1,
+ "estado": "em preparo",
+ "atualizado": "2026-12-19",
+ "trechos": [
+  {"id": "1", "titulo": "A oração de Neemias", "de": 1}
+ ],
+ "texto": [
+  {"s": "A oração de Neemias"},
+  {"v": 1, "t": "Palavras de Neemias, filho de Hacalias. No mês de Casleu, no vigésimo ano, estando eu na cidadela de Susa,"},
+  {"v": 2, "t": "Hanani, um dos meus irmãos, chegou com alguns homens de Judá. Perguntei-lhes pelos judeus que tinham escapado, os que tinham sobrevivido ao cativeiro, e por Jerusalém."},
+  {"v": 3, "t": "Eles me responderam: Os que sobreviveram ao cativeiro, lá na província, estão em grande miséria e humilhação; a muralha de Jerusalém está em ruínas, e as suas portas foram queimadas."},
+  {"v": 4, "t": "Ao ouvir estas palavras, sentei-me e chorei; fiquei de luto durante vários dias, jejuando e orando diante do Deus do céu."},
+  {"v": 5, "t": "E disse: Ah, Senhor, Deus do céu, Deus grande e temível, que guardas a aliança e a misericórdia para com os que te amam e guardam os teus mandamentos!", "np": 1},
+  {"v": 6, "t": "Que os teus ouvidos estejam atentos e os teus olhos abertos, para ouvires a oração que o teu servo faz hoje diante de ti, dia e noite, pelos filhos de Israel, teus servos, confessando os pecados dos filhos de Israel, que cometemos contra ti. Também eu e a casa de meu pai pecamos."},
+  {"v": 7, "t": "Agimos muito mal contra ti, e não guardamos os mandamentos, os estatutos e as normas que prescreveste a Moisés, teu servo."},
+  {"v": 8, "t": "Lembra-te da palavra que ordenaste a Moisés, teu servo: Se fordes infiéis, eu vos dispersarei entre os povos;"},
+  {"v": 9, "t": "mas, se voltardes a mim, guardardes os meus mandamentos e os puserdes em prática, ainda que os vossos dispersos estejam nos confins do céu, de lá os reunirei e os trarei ao lugar que escolhi para nele fazer habitar o meu nome."},
+  {"v": 10, "t": "Eles são os teus servos e o teu povo, que resgataste com o teu grande poder e com a tua mão forte."},
+  {"v": 11, "t": "Ah, Senhor, que os teus ouvidos estejam atentos à oração do teu servo e à oração dos teus servos, que desejam temer o teu nome! Faze que hoje o teu servo seja bem-sucedido e encontre compaixão diante deste homem. Eu era então copeiro do rei."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "Casleu: novembro e dezembro. O vigésimo ano do rei Artaxerxes (2,1) é 445 antes de Cristo. Susa era uma das residências dos reis persas.", "origem": "projeto antigo, revista", "apos": "Casleu"},
+  {"id": "n02", "v": 11, "texto": "O copeiro, que servia e provava o vinho do rei, era um homem da sua inteira confiança.", "origem": "projeto antigo, revista", "apos": "copeiro"}
+ ],
+ "comentarios": {}
+}

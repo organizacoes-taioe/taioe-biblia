@@ -1,0 +1,37 @@
+{
+ "livro": "neemias",
+ "cap": 5,
+ "estado": "em preparo",
+ "atualizado": "2026-12-19",
+ "trechos": [
+  {"id": "1", "titulo": "Neemias defende os pobres", "de": 1},
+  {"id": "2", "titulo": "O desinteresse de Neemias", "de": 14}
+ ],
+ "texto": [
+  {"s": "Neemias defende os pobres"},
+  {"v": 1, "t": "Levantou-se um grande clamor do povo e das suas mulheres contra os seus irmãos judeus."},
+  {"v": 2, "t": "Uns diziam: Nós, os nossos filhos e as nossas filhas, somos muitos; consigamos trigo, para comermos e vivermos!"},
+  {"v": 3, "t": "Outros diziam: Hipotecamos os nossos campos, as nossas vinhas e as nossas casas, para conseguir trigo durante a fome!"},
+  {"v": 4, "t": "E outros diziam: Tomamos dinheiro emprestado, dando em garantia os nossos campos e as nossas vinhas, para pagar o tributo do rei."},
+  {"v": 5, "t": "E, no entanto, a nossa carne é como a carne dos nossos irmãos, e os nossos filhos são como os filhos deles; e eis que temos de sujeitar à escravidão os nossos filhos e as nossas filhas, e algumas das nossas filhas já são escravas, sem que possamos resgatá-las, porque os nossos campos e as nossas vinhas pertencem a outros."},
+  {"v": 6, "t": "Fiquei muito irritado quando ouvi o seu clamor e estas palavras.", "np": 1},
+  {"v": 7, "t": "Depois de refletir comigo mesmo, repreendi os nobres e os magistrados, e disse-lhes: Emprestais a juros aos vossos irmãos! E convoquei contra eles uma grande assembleia."},
+  {"v": 8, "t": "E disse-lhes: Nós, segundo as nossas possibilidades, resgatamos os nossos irmãos judeus que tinham sido vendidos às nações; e vós vendeis os vossos irmãos, para que depois sejam vendidos a nós! Eles se calaram e não souberam o que responder."},
+  {"v": 9, "t": "Eu disse ainda: Não está bem o que fazeis. Não deveríeis andar no temor do nosso Deus, para não sermos insultados pelas nações, nossas inimigas?"},
+  {"v": 10, "t": "Também eu, os meus irmãos e os meus servos emprestamos a muitos dinheiro e trigo. Deixemos de cobrar esses juros!"},
+  {"v": 11, "t": "Devolvei-lhes hoje mesmo os seus campos, as suas vinhas, os seus olivais e as suas casas, e o juro de um por cento do dinheiro, do trigo, do vinho e do azeite que costumais exigir deles."},
+  {"v": 12, "t": "Eles responderam: Devolveremos, e não lhes exigiremos nada; faremos como dizes. Então chamei os sacerdotes e os fiz jurar que fariam o que tinham prometido."},
+  {"v": 13, "t": "Depois sacudi a dobra do meu manto e disse: Assim sacuda Deus da sua casa e dos seus bens todo homem que não cumprir esta palavra; assim seja ele sacudido e fique vazio! E toda a assembleia respondeu: Amém! E louvaram o Senhor. E o povo fez como tinha prometido."},
+  {"s": "O desinteresse de Neemias"},
+  {"v": 14, "t": "Desde o dia em que o rei me nomeou governador na terra de Judá, do vigésimo ao trigésimo segundo ano do rei Artaxerxes, durante doze anos, nem eu nem os meus irmãos comemos a provisão devida ao governador."},
+  {"v": 15, "t": "Os governadores anteriores, que me precederam, oprimiam o povo, tomando dele pão e vinho, além de quarenta siclos de prata; e até os seus servos tiranizavam o povo. Mas eu não fiz assim, por temor de Deus."},
+  {"v": 16, "t": "Pelo contrário, dediquei-me ao trabalho da muralha, e não compramos nenhum campo; e todos os meus servos estavam reunidos ali para a obra."},
+  {"v": 17, "t": "À minha mesa comiam cento e cinquenta homens, judeus e magistrados, além dos que vinham a nós das nações vizinhas."},
+  {"v": 18, "t": "Preparava-se para mim, cada dia, um boi, seis ovelhas escolhidas e aves; e de dez em dez dias, vinho de toda espécie em abundância. Apesar disso, não exigi a provisão devida ao governador, porque o trabalho pesava muito sobre este povo."},
+  {"v": 19, "t": "Lembra-te de mim, meu Deus, para o meu bem, por tudo o que fiz por este povo."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 7, "texto": "A Lei de Moisés proibia emprestar a juros a um irmão israelita e limitava a servidão por dívidas.", "origem": "projeto antigo, revista", "apos": "juros"}
+ ],
+ "comentarios": {}
+}
