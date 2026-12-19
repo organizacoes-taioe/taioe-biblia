@@ -33,7 +33,7 @@
   {"v": 21, "t": "de Helcias, Hasabias; de Jedaías, Natanael."},
   {"v": 22, "t": "No tempo de Eliasib, de Joiada, de Joanã e de Jedua, os levitas foram registrados como chefes de famílias, e também os sacerdotes, até o reinado de Dario, o persa."},
   {"v": 23, "t": "Os filhos de Levi, chefes de famílias, foram registrados no livro das Crônicas até o tempo de Joanã, filho de Eliasib."},
-  {"v": 24, "t": "Os chefes dos levitas, Hasabias, Serebias, Jesua, Benui e Cadmiel, e os seus irmãos, que ficavam diante deles para louvar e dar graças, segundo a ordem de Davi, homem de Deus, turno por turno;", "np": 1},
+  {"v": 24, "t": "Os chefes dos levitas, Hasabias, Serebias e Jesua, filho de Cadmiel, e os seus irmãos, que ficavam diante deles para louvar e dar graças, segundo a ordem de Davi, homem de Deus, um turno diante do outro;", "np": 1},
   {"v": 25, "t": "Matanias, Becbecias, Abdias, Mosolam, Telmon e Acub, porteiros, que faziam a guarda dos armazéns junto às portas."},
   {"v": 26, "t": "Estes viveram no tempo de Joaquim, filho de Josué, filho de Josedec, e no tempo de Neemias, o governador, e do sacerdote e escriba Esdras."},
   {"s": "A dedicação das muralhas"},
@@ -46,8 +46,8 @@
   {"v": 33, "t": "Azarias, Esdras, Mosolam,"},
   {"v": 34, "t": "Judá, Benjamim, Semeías e Jeremias;"},
   {"v": 35, "t": "e, dentre os sacerdotes, com as trombetas, Zacarias, filho de Jônatas, filho de Semeías, filho de Matanias, filho de Micaías, filho de Zacur, filho de Asaf,"},
-  {"v": 36, "t": "e os seus irmãos Semeías, Azareel, Malalai, Galalai, Maai, Natanael, Judá e Hanani, com os instrumentos de música de Davi, homem de Deus. O escriba Esdras ia à frente deles. Na porta da Fonte,"},
-  {"v": 37, "t": "subiram pelos degraus da Cidade de Davi, pela subida da muralha, acima da casa de Davi, até a porta das Águas, a oriente."},
+  {"v": 36, "t": "e os seus irmãos Semeías, Azareel, Malalai, Galalai, Maai, Natanael, Judá e Hanani, com os instrumentos de música de Davi, homem de Deus. O escriba Esdras ia à frente deles."},
+  {"v": 37, "t": "Na porta da Fonte, em frente deles, subiram pelos degraus da Cidade de Davi, pela subida da muralha, acima da casa de Davi, até a porta das Águas, a oriente."},
   {"v": 38, "t": "O segundo coro de ação de graças ia pelo lado oposto; e eu o seguia, com a metade do povo, sobre a muralha, passando pela torre dos Fornos até a muralha Larga,", "np": 1},
   {"v": 39, "t": "por cima da porta de Efraim, da porta Velha, da porta dos Peixes, da torre de Hananeel e da torre dos Cem, até a porta das Ovelhas; e pararam na porta da Guarda."},
   {"v": 40, "t": "Os dois coros de ação de graças pararam na casa de Deus; e eu também, com a metade dos magistrados que estavam comigo,"},
@@ -61,12 +61,8 @@
   {"v": 47, "t": "E todo o Israel, no tempo de Zorobabel e no tempo de Neemias, dava as porções dos cantores e dos porteiros, dia após dia; consagravam aos levitas a sua parte, e os levitas consagravam aos filhos de Aarão a parte deles."}
  ],
  "notas": [
-  {"id": "n01", "v": 4, "texto": "Ado: talvez o avô do profeta Zacarias (Zacarias 1,1).", "origem": "projeto antigo"},
-  {"id": "n02", "v": 10, "texto": "A lista dos sumos sacerdotes vai de Josué, contemporâneo de Zorobabel, até Jedua, que segundo Flávio Josefo viveu no tempo de Alexandre Magno: o livro foi completado bem depois de Neemias.", "origem": "projeto antigo"},
-  {"id": "n03", "v": 22, "texto": "Dario II (423-404 antes de Cristo), ou talvez Dario III (336-331).", "origem": "projeto antigo"},
   {"id": "n04", "v": 23, "texto": "O livro das Crônicas: os anais oficiais do templo, e não o nosso livro das Crônicas.", "origem": "projeto antigo"},
-  {"id": "n05", "v": 31, "texto": "Recomeça aqui o relato de Neemias na primeira pessoa. Os dois coros partem do lado ocidental e dão a volta às muralhas em sentidos opostos, até se encontrarem no templo.", "origem": "projeto antigo"},
-  {"id": "n06", "v": 43, "texto": "Cinco vezes, no hebraico, aparece neste versículo a palavra alegria: é o ponto alto do livro.", "origem": "projeto antigo"}
+  {"id": "n05", "v": 31, "texto": "Os dois coros partem do lado ocidental e dão a volta às muralhas em sentidos opostos, até se encontrarem no templo.", "origem": "projeto antigo, revista"}
  ],
  "comentarios": {}
 }
