@@ -1,0 +1,4 @@
+# Pistas (gregos-paralelos)
+
+- a esmola ao pobre (Dt 15,7-11; 14,28-29), base de Tb 4,7-11. Base já existente em pesquisa/deuteronomio/<ccc>/base/: Dt 14: SEM pasta de base; Dt 15: SEM pasta de base. Os gregos e os orientais de lá valem aqui; NÃO foram copiados.
+- honra aos pais (Ex 20,12) e o salário do pobre/penhor (Ex 22,24-26). Base já existente em pesquisa/exodo/<ccc>/base/: Ex 20: 5 gregos (cirilo-de-adoratione-exodo, nissa-vida-de-moises, origenes-escolios-gregos-exodo, procopio-commentarii-in-exodum, teodoreto-quaestiones-in-exodum), 2 orientais (aphrahat-demonstration-13-exodo, aphrahat-demonstration-2-exodo); Ex 22: 4 gregos (cirilo-de-adoratione-exodo, nissa-vida-de-moises, procopio-commentarii-in-exodum, teodoreto-quaestiones-in-exodum), 0 orientais (—). Os gregos e os orientais de lá valem aqui; NÃO foram copiados.

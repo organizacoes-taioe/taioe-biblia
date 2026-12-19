@@ -1,0 +1,6 @@
+# Pistas (lat-paralelos)
+
+- Tb 1 ≈ 2reis 17: 1,2.15 (a deportação de Neftali por Salmanasar/Teglat-Falasar; 2 Rs 15,29; 17,1-6; 18,9-12) — não copiar a base de lá; ver 2reis/017/base/; já tem 11 arquivo(s) latinos/medievais (agostinho-passagens-sobre-2reis, ambrosio-passagens-sobre-2reis, beda-quaestiones-in-libros-regum, caetano-commentarii-in-iv-regum, comestor-historia-libri-iv-regum, dionisio-cartuxo-enarratio-in-iv-regum…)
+- Tb 1 ≈ deuteronomio 14: 1,6-8 (dízimos aos pobres, ao órfão e ao prosélito; Dt 14,22-29; 26,12) — não copiar a base de lá; ver deuteronomio/014/base/; SEM base/ nesse capítulo (ainda a fazer)
+- Tb 1 ≈ 1reis 12: 1,4-5 (os bezerros de Jeroboão; 1 Rs 12,26-33) — não copiar a base de lá; ver 1reis/012/base/; já tem 10 arquivo(s) latinos/medievais (agostinho-passagens-sobre-1reis, ambrosio-passagens-sobre-1reis, caetano-commentarii-in-iii-regum, comestor-historia-libri-iii-regum, dionisio-cartuxo-enarratio-in-iii-regum, glossa-ordinaria-liber-iii-regum…)
+- Tb 1 ≈ 2reis 19: 1,18-21 (Senaquerib derrotado, 185 mil mortos; 2 Rs 19,35-37) — não copiar a base de lá; ver 2reis/019/base/; já tem 8 arquivo(s) latinos/medievais (ambrosio-passagens-sobre-2reis, caetano-commentarii-in-iv-regum, comestor-historia-libri-iv-regum, glossa-ordinaria-liber-iv-regum, jeronimo-passagens-sobre-2reis, lapide-commentaria-in-iv-regum…)

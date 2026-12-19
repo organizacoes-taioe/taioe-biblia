@@ -1,0 +1,3 @@
+# Pistas (gregos-paralelos)
+
+- a ajuda semelhante a Adão (Gn 2,18-24), na oração nupcial de Tb 8,6. Base já existente em pesquisa/genesis/<ccc>/base/: Gn 2: 15 gregos (atanasio-de-incarnatione, cirilo-glaphyra-in-genesim, cirilo-in-joannem, cirilo-jerusalem-catecheses, clemente-stromata, crisostomo-in-ephesios, crisostomo-sermones-in-genesim, damasceno-expositio-fidei, eucologio-1862-matrimonio, metodio-symposium, nazianzeno-oratio-38, nissa-de-opificio-hominis, teodoreto-quaestiones-in-genesim, teofilo-ad-autolycum, triodio-1876-sabado-santo), 4 orientais (afraates-demonstracao-13, efrem-contra-marciao, jaco-de-sarug-veu-de-moises, liber-graduum-memra-15). Os gregos e os orientais de lá valem aqui; NÃO foram copiados.

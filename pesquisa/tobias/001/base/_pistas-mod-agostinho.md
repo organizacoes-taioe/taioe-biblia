@@ -1,0 +1,3 @@
+# Pistas (mod-agostinho)
+
+- Agostinho: citações de «Tob.» SEM capítulo (conferir; podem ser de qualquer capítulo): Sermones de diversis, PL 39, col. 1617; Sermones 1, PL 46, col. 0958; Contra Faustum Manichaeum, PL 42, col. 0458; De civitate Dei, PL 41, col. 0395; Enarrationes in Psalmos (Sl 1–79), PL 36, col. 0884; Sermones de Scripturis, PL 38, col. 0072; Sermones de Scripturis, PL 38, col. 0547; Sermones de tempore, PL 38, col. 1243; Epistolae, PL 33, col. 1038; Contra Iulianum, PL 44, col. 0646; De doctrina christiana, PL 34, col. 0076; [pseudo-Agostinho] Quaestiones Veteris et Novi Testamenti, PL 35, col. 2363 (+2)

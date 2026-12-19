@@ -1,0 +1,16 @@
+# Pseudo-Atanásio: passagens sobre Tobias
+- Autor: Pseudo-Atanásio (obras atribuídas a Santo Atanásio, de autoria incerta)
+- Obra: Synopsis scripturae sacrae
+- Passagem: Tb 9 (passagens que citam ou recordam o livro; capítulo atribuído por palavra-chave ou citação da LXX, a conferir; numeração da nossa tradução = Nova Vulgata)
+- Edição: PG 28 (marcas «NN.xxx» no texto = coluna)
+- Fonte: https://khazarzar.skeptik.net/pgm/PG_Migne/Athanasius%20the%20Great%20of%20Alexandria_%20PG%2025-28/Synopsis%20scripturae%20sacrae.pdf (fora do ar em 12/2026; cópia do Wayback Machine: http://web.archive.org/web/2024/http://khazarzar.skeptik.net/pgm/PG_Migne/Athanasius%20the%20Great%20of%20Alexandria_%20PG%2025-28/Synopsis%20scripturae%20sacrae.pdf)
+- Cobre: só 1 trecho(s) em que as obras citam ou recordam este capítulo (janelas em volta da palavra-chave ou da citação da LXX; não é comentário contínuo)
+- Oriental: sim
+- Língua: grc
+- Baixado: 2026-12-19, por pesquisa/ferramentas/base/tb-gregos-atanasio.py
+
+> Passagens de máquina: a janela em volta de cada ocorrência (entre «[…]» quando o corte é no meio da frase), achada por nome (Τωβίτ, Τωβίας, Ῥαφαήλ, Ἀσμοδαῖος, Σάρρα, Ῥαγουήλ, Γαβαήλ, Ἀχιάχαρος), por frase típica (ὃ μισεῖς μηδενὶ ποιήσῃς; ἐλεημοσύνη ἐκ θανάτου ῥύεται; μυστήριον βασιλέως) ou por citação da LXX (Tobias S, longo, e BA, breve). Nenhum Padre grego comentou Tobias seguidamente: são citações e alusões. Texto da «Ψηφιακή Πατρολογία» (Univ. do Egeu) da PG, domínio público; as marcas numéricas («5.118», «29.395») são páginas/colunas da edição; hifens e espaços no meio de palavras são da digitação. O capítulo é atribuído pelo conteúdo e pode estar errado; muito do que se acha (esmola que livra da morte, regra de ouro negativa, anjos, Raphael nas listas de arcanjos de Enoque) tem paralelos em Pr 10,2; 11,4; Eclo 3,30; 29,12; Mt 7,12; Lc 6,31; Ap 8,2 (ver _pistas-gregos-paralelos.md). Numeração: a nossa tradução segue o grego longo, com os versículos da Nova Vulgata.
+
+**[Synopsis scripturae sacrae, ~pág./col. 28.289; achado por palavra-chave]**
+
+Ἐκτὸς δὲ τούτων εἰσὶ πάλιν ἕτερα βιβλία τῆς αὐ τῆς Παλαιᾶς ∆ιαθήκης, οὐ κανονιζόμενα μὲν, ἀναγινωσκόμενα δὲ μόνον τοῖς κατηχουμένοις ταῦτα· Σοφία Σολομῶνος, οὗ ἡ ἀρχή· «Ἀγαπήσατε δι καιοσύνην, οἱ κρίνοντες τὴν γῆν.» Σοφία Ἰησοῦ υἱοῦ Σιρὰχ, οὗ ἡ ἀρχή· «Πᾶσα σο φία παρὰ Κυρίου, καὶ μετ' αὐτοῦ ἐστιν εἰς τὸν αἰῶνα.» Ἐσθὴρ, οὗ ἡ ἀρχή· «Ἔτους δευτέρου, βα σιλεύοντος Ἀρταξέρξου τοῦ μεγάλου, τῇ μιᾷ τοῦ Νει σᾶν ἐνύπνιον εἶδε Μαρδοχαῖος ὁ τοῦ Ἰαείρου τοῦ Σεμεεὶ τοῦ Κισαίου, ἐκ φυλῆς Βενιαμίν.» Ἰουδὴθ, οὗ ἀρχή· «Ἔτους δωδεκάτου τῆς βασι λείας Ναβουχοδονόσωρ, ὃς ἐβασίλευσεν Ἀσσυρίων ἐν Νινευὶ, τῇ πόλει τῇ μεγάλῃ, ἐν ταῖς ἡμέραις Ἀρφαξὰδ, ὃς ἐβασίλευσε Μήδων ἐν Ἐκβατάνοις.» Τωβὶτ, οὗ ἡ ἀρχή· «Βίβλος λόγων Τωβὶτ, τοῦ Τωβιὴλ, τοῦ Ἀνανιὴλ, τοῦ Ἀδουὴλ, τοῦ Γαβαὴλ, ἐκτοῦ σπέρματος Ἀσεὴλ, ἐκ τῆς φυλῆς Νεφθαλεὶμ, ὃς ᾐχμαλωτεύθη ἐν ἡμέραις Ἐννεμεσάρου τοῦ βασιλέως Ἀσσυρίων.» Τοσαῦτα καὶ τὰ μὴ κανονιζόμενα. Τινὲς μέντοι τῶν παλαιῶν εἰρήκασι κανονίζεσθαι 2 παρ' Ἑβραίοις καὶ τὴν Ἐσθήρ· καὶ τὴν μὲν Ῥοὺθ, μετὰ τῶν Κριτῶν ἑνουμένην, εἰς ἓν βιβλίον ἀριθμεῖσθαι· τὴν δὲ Ἐσθὴρ εἰς ἕτερον ἕν· καὶ οὕτω πάλιν εἰς εἴκοσι δύο συμπληροῦσθαι τὸν ἀριθμὸν τῶν κανονιζομένων παρ' αὐτοῖς βιβλίων.
