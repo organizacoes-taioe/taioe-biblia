@@ -1,0 +1,15 @@
+# Pistas (ori-siriaco)
+
+- Aphrahat, «Demonstration 5: On Wars - ܬܚܘܝܬܐ ܕܩܪ̈ܒܐ» (https://syriaccorpus.org/5): 1–2 versículos reconhecidos de Ne 2 (vv. 2), sem nome próprio: provável falso positivo; conferir no texto antes de usar (não gravado como base).
+- Aphrahat, «Demonstration 11: On Circumcision - ܬܚܘܝܬܐ ܕܓܙܘܪܬܐ» (https://syriaccorpus.org/11): 1–2 versículos reconhecidos de Ne 2 (vv. 10), sem nome próprio: provável falso positivo; conferir no texto antes de usar (não gravado como base).
+- Aphrahat, «Demonstration 14: A Petition - ܬܚܘܝܬܐ ܕܦܝܣܐ» (https://syriaccorpus.org/14): 1–2 versículos reconhecidos de Ne 2 (vv. 10), sem nome próprio: provável falso positivo; conferir no texto antes de usar (não gravado como base).
+- Aphrahat, «Demonstration 16: On the Peoples, who have replaced the People - ܬܚܘܝܬܐ ܕܥܠ ܥܡܡ̈» (https://syriaccorpus.org/16): 1–2 versículos reconhecidos de Ne 2 (vv. 10), sem nome próprio: provável falso positivo; conferir no texto antes de usar (não gravado como base).
+- Anonymous, «Memra 19: On the Discernment of the Way of Perfection - ܡܺܐܡܪܳܐ ܕܰܬܫܰܥܣܰܪ ܕܥܰܠ ܦ» (https://syriaccorpus.org/206): 1–2 versículos reconhecidos de Ne 2 (vv. 2, 19), sem nome próprio: provável falso positivo; conferir no texto antes de usar (não gravado como base).
+- Anonymous, «Memra 27: About the History of the Thief Who is Saved - ܡܺܐܡܪܳܐ ܕܥܶܣܪܺܝܢ ܘܫܰܒܥܳܐ» (https://syriaccorpus.org/214): 1–2 versículos reconhecidos de Ne 2 (vv. 6), sem nome próprio: provável falso positivo; conferir no texto antes de usar (não gravado como base).
+- Jacob of Serugh, «On the Rich Man and Lazarus - ܲܥܲܠ ܥܲܬ݁ܝܼܪܵܐ ܘܠܵܥܵܙܲܪ» (https://syriaccorpus.org/355): 1–2 versículos reconhecidos de Ne 2 (vv. 14), sem nome próprio: provável falso positivo; conferir no texto antes de usar (não gravado como base).
+- Narsai, «On the Rich Man and Lazarus - ܥܲܠ ܥܲܬܿܝܼܪܵܐ ܘܠܵܥܵܙܵܪ» (https://syriaccorpus.org/75): trecho com citação de Neemias (vv. 14); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Isaiah - ܦܘܼܫܩܐ ܣܘܼܥܪܢܝܐ ܕܐܫܥܝܐ ܢܒܝܐ» (https://syriaccorpus.org/242): trecho com citação de Neemias (vv. 12); fora da comunhão com Roma: só pista (não vai ao site)
+- Dionysius bar Salibi, «Literal Commentary on Daniel - ܦܘܼܫܩܐ ܕܟܬܒܐ ܕܕܢܝܐܝܠ ܢܒܝܐ ܣܘܼܥܪܢܐܝܼܬ» (https://syriaccorpus.org/245): trecho com citação de Neemias (vv. 3); fora da comunhão com Roma: só pista (não vai ao site)
+- Philoxenos of Mabbug, «Discourse 5: On Simplicity - ܡܐܡܪܐ ܕܚܡܫܐ ܕܥܠ ܦܫܝܛܘܬܐ» (https://syriaccorpus.org/378): trecho com citação de Neemias (vv. 19); fora da comunhão com Roma: só pista (não vai ao site)
+- Anton of Tagrit, «On Divine Providence - ܡܐܡܪ̈ܐ ܕܥܠ ܒܛܝܠܘܼܬܐ ܣܿܥܪܬ ܛܒ̈ܬܐ ܕܐܠܗܐ» (https://syriaccorpus.org/502): trecho com citação de Neemias (vv. 19); fora da comunhão com Roma: só pista (não vai ao site)
+- O muro de Jerusalém e Neemias, o copeiro (Ne 1–2; 4): Efrém (Hinos de Nísibis e Comentário ao Diatessaron) e Afraates (Dem. 19, sobre os judeus; Dn 9 e as setenta semanas contadas desde Artaxerxes); só pista (indicação de memória, a conferir).

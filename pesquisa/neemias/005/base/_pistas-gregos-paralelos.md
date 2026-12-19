@@ -1,0 +1,5 @@
+# Pistas (gregos-paralelos)
+
+- o penhor e os juros (Ex 22,24-26). Base já existente em pesquisa/exodo/<ccc>/base/: Ex 22: 4 gregos (cirilo-de-adoratione-exodo, nissa-vida-de-moises, procopio-commentarii-in-exodum, teodoreto-quaestiones-in-exodum), 0 orientais (—). Os gregos e os orientais de lá valem aqui; NÃO foram copiados.
+- o resgate e os juros (Lv 25,35-43: o irmão empobrecido, o escravo, o ano jubilar). Base já existente em pesquisa/levitico/<ccc>/base/: Lv 25: 3 gregos (cirilo-de-adoratione-levitico, procopio-commentarii-in-leviticum, teodoreto-quaestiones-in-leviticum), 3 orientais (aphrahat-demonstration-2-levitico, aphrahat-demonstration-20-levitico, titus-against-the-manichaeans-levitico). Os gregos e os orientais de lá valem aqui; NÃO foram copiados.
+- a remissão das dívidas (Dt 15) e os juros ao irmão (Dt 23,20-21). Base já existente em pesquisa/deuteronomio/<ccc>/base/: Dt 15: SEM pasta de base; Dt 23: SEM pasta de base. Os gregos e os orientais de lá valem aqui; NÃO foram copiados.

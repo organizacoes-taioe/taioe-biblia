@@ -1,0 +1,30 @@
+"""Eusébio de Cesareia: Demonstratio evangelica, Praeparatio evangelica, Eclogae/Generalis elementaria introductio, De theophania, Fragmenta in Danielem, Commentarius in Isaiam, Quaestiones evangelicae e Comentário aos Salmos, por capítulo de Neemias 1–13 (Ciro e o edito, Dario, Artaxerxes, as setenta semanas de Dn 9 e a volta do exílio, Zorobabel e a genealogia de Cristo, Esdras e a Lei).
+
+    systemd-run --user --scope --slice=pesado.slice -q -- python3 -I -X utf8 ne-gregos-eusebio.py
+
+Obras (PDFs da «Ψηφιακή Πατρολογία», PG; khazarzar fora do ar: cópias do Wayback Machine; o PDF é apagado depois de extraído; capturas truncadas em 1 MiB são recusadas e anotadas): Demonstratio evangelica; Praeparatio evangelica; Generalis elementaria introductio (Eclogae propheticae); De theophania; Fragmenta in Danielem; Commentarius in Isaiam; Quaestiones evangelicae ad Stephanum (genealogia de Cristo); Quaestiones evangelicae ad Marinum; Commentaria in Psalmos; Historia ecclesiastica (Esdras e o cânon, HE IV 26 e VI 25).
+Palavra-chave e citação da LXX de Neemias (2 Esdr 11–23) (REGRAS_NE em _neemias_gregos.py). O Chronicon grego está perdido (Jerônimo e o armênio são outros grupos).
+"""
+import os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import _neemias_gregos as G, _neemias_comum as C
+
+PASTA = 'Eusebius Caesariensis_PG 19-24'
+OBRAS = [('Demonstratio evangelica.pdf', 'Demonstratio evangelica'), ('Praeparatio evangelica__.pdf', 'Praeparatio evangelica'), ('Generalis elementaria introductio.pdf', 'Generalis elementaria introductio (Eclogae propheticae)'), ('De theophania.pdf', 'De theophania'), ('Fragmenta in Danielem.pdf', 'Fragmenta in Danielem'), ('Commentarius in Isaiam.pdf', 'Commentarius in Isaiam'), ('Quaestiones evangelicae ad Stephanum.pdf', 'Quaestiones evangelicae ad Stephanum (genealogia de Cristo)'), ('Quaestiones evangelicae ad Marinum.pdf', 'Quaestiones evangelicae ad Marinum'), ('Commentaria in Psalmos.pdf', 'Commentaria in Psalmos'), ('Historia ecclesiastica.pdf', 'Historia ecclesiastica (Esdras e o cânon, HE IV 26 e VI 25)')]
+AUT = {'Eusébio': 'Eusébio de Cesareia (c. 265–339)'}
+VOL = {'Eusébio': '19–24'}
+falhas = []
+fontes = G.baixar_lista(PASTA, OBRAS, 'Eusébio', 'euseb', falhas)
+print(len(fontes), 'obras;', falhas)
+GR = 'gregos-eusebio'
+arquivos, tem, A_HITS = G.varrer(fontes, GR, 'obras', AUT, VOL)
+for cap in C.CAPS:
+    if 'Eusébio' not in tem.get(cap, set()):
+        C.ausente(cap, GR, 'Eusébio, obras varridas por palavra-chave e citação da LXX (' + ', '.join(t for _, _, t, _ in fontes) + '): sem trecho que trate deste capítulo.')
+for f in falhas:
+    C.pista(1, GR, 'Eusébio' + ', obra não varrida (' + f + '); tentar de novo ou ler direto na PG.')
+C.pista(2, GR, 'Eusébio, Chronicon (grego perdido; sobrevive em Jerônimo, em armênio e em Sincelo): o 20.º ano de Artaxerxes e Neemias (Ne 2,1) como data da reconstrução de Jerusalém; ver os grupos latino (Jerônimo, Chronicon) e oriental; não varrido aqui.')
+C.pista(2, GR, 'Eusébio, Demonstratio evangelica VIII (Dn 9,24-27, as setenta semanas desde a ordem de reconstruir Jerusalém: Ne 2,1-8, o 20.º ano de Artaxerxes): ver o trecho achado, se houver (indicação de memória, a conferir).')
+C.gravar_extras(GR)
+C.finalizar()
+G.registrar('ne-gregos-eusebio', 'Eusébio de Cesareia por palavra-chave e LXX (Demonstratio, Praeparatio, Eclogae, Theophania, Fragmenta in Danielem, In Isaiam, Quaestiones evangelicae, In Ps., HE)', sorted(tem), arquivos, ('não baixado: ' + '; '.join(falhas) + '; ' if falhas else '') + f'janelas aproximadas')

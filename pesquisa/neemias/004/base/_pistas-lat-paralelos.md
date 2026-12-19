@@ -1,0 +1,5 @@
+# Pistas (lat-paralelos)
+
+- Ne 4 ≈ esdras 4: 4,1-17 (a oposição aos construtores; Esd 4,1-24: mesmos nomes) — não copiar a base de lá; ver esdras/004/base/; já tem 7 arquivo(s) latinos/medievais (beda-in-ezram-et-neemiam, caetano-commentarii-in-hezram, comestor-historia-scholastica-esdrae, dionisio-cartuxo-enarratio-in-esdram, glossa-ordinaria-liber-i-esdrae, lapide-commentaria-in-esdram…)
+- Ne 4 ≈ 2cronicas 20: 4,9-14 (orar e vigiar; 2 Cr 20,3-17) — não copiar a base de lá; ver 2cronicas/020/base/; já tem 8 arquivo(s) latinos/medievais (caetano-commentarii-in-ii-paralipomenon, dionisio-cartuxo-enarratio-in-ii-paralipomenon, glossa-ordinaria-liber-ii-paralipomenon, lapide-commentaria-in-ii-paralipomenon, medievais-passagens-sobre-2cronicas, pseudo-atanasio-synopsis-paralipomena…)
+- Ne 4 ≈ 1reis 8: 4,14 (lutai por vossos irmãos; Dt 20,1-4; 1 Mc 3,18-22) — não copiar a base de lá; ver 1reis/008/base/; já tem 13 arquivo(s) latinos/medievais (angelomo-enarrationes-in-libros-regum-l3, beda-quaestiones-in-libros-regum, caetano-commentarii-in-iii-regum, comestor-historia-libri-iii-regum, dionisio-cartuxo-enarratio-in-iii-regum, glossa-ordinaria-liber-iii-regum…)
