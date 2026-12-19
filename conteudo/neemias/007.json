@@ -4,342 +4,87 @@
  "estado": "em preparo",
  "atualizado": "2026-12-19",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "A guarda de Jerusalém",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "A lista dos que voltaram do exílio",
-   "de": 5
-  }
+  {"id": "1", "titulo": "A guarda de Jerusalém", "de": 1},
+  {"id": "2", "titulo": "A lista dos que voltaram do exílio", "de": 5}
  ],
  "texto": [
-  {
-   "s": "A guarda de Jerusalém"
-  },
-  {
-   "v": 1,
-   "t": "Quando a muralha foi reconstruída e coloquei as folhas das portas, e foram designados os porteiros, os cantores e os levitas,"
-  },
-  {
-   "v": 2,
-   "t": "confiei o governo de Jerusalém a meu irmão Hanani e a Hananias, comandante da cidadela, porque era um homem fiel e temente a Deus mais do que muitos outros;"
-  },
-  {
-   "v": 3,
-   "t": "e disse-lhes: As portas de Jerusalém não se abrirão antes que o sol aqueça; e, enquanto os guardas ainda estiverem de serviço, fechem-se as portas e passem-se as trancas. Ponham-se guardas dentre os habitantes de Jerusalém, cada um no seu posto, cada um em frente da sua casa."
-  },
-  {
-   "v": 4,
-   "t": "A cidade era espaçosa e grande, mas havia pouca gente dentro dela, e as casas não tinham sido reconstruídas.",
-   "np": 1
-  },
-  {
-   "s": "A lista dos que voltaram do exílio"
-  },
-  {
-   "v": 5,
-   "t": "Então o meu Deus me pôs no coração reunir os nobres, os magistrados e o povo, para fazer o seu recenseamento; e encontrei o registro genealógico dos que tinham voltado primeiro, e encontrei escrito nele:",
-   "np": 1
-  },
-  {
-   "v": 6,
-   "t": "Estes são os filhos da província que voltaram do cativeiro, dentre os exilados que Nabucodonosor, rei da Babilônia, tinha deportado, e que voltaram para Jerusalém e para Judá, cada um para a sua cidade."
-  },
-  {
-   "v": 7,
-   "t": "Vieram com Zorobabel, Josué, Neemias, Azarias, Raamias, Naamani, Mardoqueu, Belsã, Mesferet, Beguai, Naum e Baana. Este é o número dos homens do povo de Israel:"
-  },
-  {
-   "v": 8,
-   "t": "os filhos de Farós, dois mil cento e setenta e dois;",
-   "np": 1
-  },
-  {
-   "v": 9,
-   "t": "os filhos de Safatias, trezentos e setenta e dois;"
-  },
-  {
-   "v": 10,
-   "t": "os filhos de Area, seiscentos e cinquenta e dois;"
-  },
-  {
-   "v": 11,
-   "t": "os filhos de Faat-Moab, isto é, os filhos de Jesua e de Joab, dois mil oitocentos e dezoito;"
-  },
-  {
-   "v": 12,
-   "t": "os filhos de Elam, mil duzentos e cinquenta e quatro;"
-  },
-  {
-   "v": 13,
-   "t": "os filhos de Zetua, oitocentos e quarenta e cinco;"
-  },
-  {
-   "v": 14,
-   "t": "os filhos de Zacai, setecentos e sessenta;"
-  },
-  {
-   "v": 15,
-   "t": "os filhos de Benui, seiscentos e quarenta e oito;"
-  },
-  {
-   "v": 16,
-   "t": "os filhos de Bebai, seiscentos e vinte e oito;"
-  },
-  {
-   "v": 17,
-   "t": "os filhos de Azgad, dois mil trezentos e vinte e dois;"
-  },
-  {
-   "v": 18,
-   "t": "os filhos de Adonicam, seiscentos e sessenta e sete;"
-  },
-  {
-   "v": 19,
-   "t": "os filhos de Beguai, dois mil e sessenta e sete;"
-  },
-  {
-   "v": 20,
-   "t": "os filhos de Adin, seiscentos e cinquenta e cinco;"
-  },
-  {
-   "v": 21,
-   "t": "os filhos de Ater, da família de Ezequias, noventa e oito;"
-  },
-  {
-   "v": 22,
-   "t": "os filhos de Hasum, trezentos e vinte e oito;"
-  },
-  {
-   "v": 23,
-   "t": "os filhos de Besai, trezentos e vinte e quatro;"
-  },
-  {
-   "v": 24,
-   "t": "os filhos de Haref, cento e doze;"
-  },
-  {
-   "v": 25,
-   "t": "os filhos de Gabaon, noventa e cinco;"
-  },
-  {
-   "v": 26,
-   "t": "os homens de Belém e de Netofa, cento e oitenta e oito;"
-  },
-  {
-   "v": 27,
-   "t": "os homens de Anatot, cento e vinte e oito;"
-  },
-  {
-   "v": 28,
-   "t": "os homens de Bet-Azmavet, quarenta e dois;"
-  },
-  {
-   "v": 29,
-   "t": "os homens de Cariat-Iarim, de Cafira e de Berot, setecentos e quarenta e três;"
-  },
-  {
-   "v": 30,
-   "t": "os homens de Ramá e de Gaba, seiscentos e vinte e um;"
-  },
-  {
-   "v": 31,
-   "t": "os homens de Macmas, cento e vinte e dois;"
-  },
-  {
-   "v": 32,
-   "t": "os homens de Betel e de Hai, cento e vinte e três;"
-  },
-  {
-   "v": 33,
-   "t": "os homens do outro Nebo, cinquenta e dois;"
-  },
-  {
-   "v": 34,
-   "t": "os homens do outro Elam, mil duzentos e cinquenta e quatro;"
-  },
-  {
-   "v": 35,
-   "t": "os filhos de Harim, trezentos e vinte;"
-  },
-  {
-   "v": 36,
-   "t": "os filhos de Jericó, trezentos e quarenta e cinco;"
-  },
-  {
-   "v": 37,
-   "t": "os filhos de Lod, de Hadid e de Ono, setecentos e vinte e um;"
-  },
-  {
-   "v": 38,
-   "t": "os filhos de Senaá, três mil novecentos e trinta."
-  },
-  {
-   "v": 39,
-   "t": "Os sacerdotes: os filhos de Jedaías, da casa de Jesua, novecentos e setenta e três;",
-   "np": 1
-  },
-  {
-   "v": 40,
-   "t": "os filhos de Emer, mil e cinquenta e dois;"
-  },
-  {
-   "v": 41,
-   "t": "os filhos de Fassur, mil duzentos e quarenta e sete;"
-  },
-  {
-   "v": 42,
-   "t": "os filhos de Harim, mil e dezessete."
-  },
-  {
-   "v": 43,
-   "t": "Os levitas: os filhos de Jesua, isto é, os filhos de Cadmiel, de Benui e de Odovias, setenta e quatro.",
-   "np": 1
-  },
-  {
-   "v": 44,
-   "t": "Os cantores: os filhos de Asaf, cento e quarenta e oito."
-  },
-  {
-   "v": 45,
-   "t": "Os porteiros: os filhos de Selum, os filhos de Ater, os filhos de Telmon, os filhos de Acub, os filhos de Hatita, os filhos de Sobai: cento e trinta e oito."
-  },
-  {
-   "v": 46,
-   "t": "Os natineus: os filhos de Siá, os filhos de Hasufa, os filhos de Tabaot,",
-   "np": 1
-  },
-  {
-   "v": 47,
-   "t": "os filhos de Queros, os filhos de Siaa, os filhos de Fadon,"
-  },
-  {
-   "v": 48,
-   "t": "os filhos de Lebana, os filhos de Hagaba, os filhos de Selmai,"
-  },
-  {
-   "v": 49,
-   "t": "os filhos de Hanã, os filhos de Gidel, os filhos de Gaer,"
-  },
-  {
-   "v": 50,
-   "t": "os filhos de Raaías, os filhos de Rasin, os filhos de Necoda,"
-  },
-  {
-   "v": 51,
-   "t": "os filhos de Gazam, os filhos de Oza, os filhos de Faseia,"
-  },
-  {
-   "v": 52,
-   "t": "os filhos de Besai, os filhos dos meunitas, os filhos dos nefuseus,"
-  },
-  {
-   "v": 53,
-   "t": "os filhos de Bacbuc, os filhos de Hacufa, os filhos de Harur,"
-  },
-  {
-   "v": 54,
-   "t": "os filhos de Baslut, os filhos de Maida, os filhos de Harsa,"
-  },
-  {
-   "v": 55,
-   "t": "os filhos de Barcos, os filhos de Sísara, os filhos de Tema,"
-  },
-  {
-   "v": 56,
-   "t": "os filhos de Nasias, os filhos de Hatifa."
-  },
-  {
-   "v": 57,
-   "t": "Os filhos dos servos de Salomão: os filhos de Sotai, os filhos de Soferet, os filhos de Feruda,",
-   "np": 1
-  },
-  {
-   "v": 58,
-   "t": "os filhos de Jaala, os filhos de Darcon, os filhos de Gidel,"
-  },
-  {
-   "v": 59,
-   "t": "os filhos de Safatias, os filhos de Hatil, os filhos de Foqueret-Hasebaim, os filhos de Amon."
-  },
-  {
-   "v": 60,
-   "t": "Ao todo, os natineus e os filhos dos servos de Salomão eram trezentos e noventa e dois."
-  },
-  {
-   "v": 61,
-   "t": "Estes são os que vieram de Tel-Mela, de Tel-Harsa, de Querub, de Adon e de Emer, e não puderam provar se a sua família e a sua descendência eram de Israel:",
-   "np": 1
-  },
-  {
-   "v": 62,
-   "t": "os filhos de Dalaías, os filhos de Tobias, os filhos de Necoda, seiscentos e quarenta e dois."
-  },
-  {
-   "v": 63,
-   "t": "E, entre os sacerdotes, os filhos de Hobias, os filhos de Acos e os filhos de Berzelai, que tinha tomado por mulher uma das filhas de Berzelai, o galaadita, e foi chamado pelo nome deles."
-  },
-  {
-   "v": 64,
-   "t": "Estes procuraram o seu registro nas genealogias, mas não o encontraram, e foram excluídos do sacerdócio como impuros."
-  },
-  {
-   "v": 65,
-   "t": "O governador disse-lhes que não comessem das coisas santíssimas enquanto não se apresentasse um sacerdote para consultar os Urim e os Tumim."
-  },
-  {
-   "v": 66,
-   "t": "Toda a assembleia era de quarenta e dois mil trezentos e sessenta,",
-   "np": 1
-  },
-  {
-   "v": 67,
-   "t": "sem contar os seus servos e servas, que eram sete mil trezentos e trinta e sete; tinham também duzentos e quarenta e cinco cantores e cantoras."
-  },
-  {
-   "v": 68,
-   "t": "Tinham setecentos e trinta e seis cavalos, duzentas e quarenta e cinco mulas,"
-  },
-  {
-   "v": 69,
-   "t": "quatrocentos e trinta e cinco camelos e seis mil setecentos e vinte jumentos."
-  },
-  {
-   "v": 70,
-   "t": "Alguns chefes de famílias fizeram doações para a obra. O governador deu ao tesouro mil dracmas de ouro, cinquenta bacias e quinhentas e trinta túnicas sacerdotais.",
-   "np": 1
-  },
-  {
-   "v": 71,
-   "t": "E alguns chefes de famílias deram ao tesouro da obra vinte mil dracmas de ouro e duas mil e duzentas minas de prata."
-  },
-  {
-   "v": 72,
-   "t": "O que o resto do povo deu foi vinte mil dracmas de ouro, duas mil minas de prata e sessenta e sete túnicas sacerdotais. Os sacerdotes e os levitas habitaram ali; os porteiros, os cantores, uma parte do povo, os natineus e todo o Israel habitaram nas suas cidades. Chegou o sétimo mês, e os filhos de Israel estavam nas suas cidades."
-  }
+  {"s": "A guarda de Jerusalém"},
+  {"v": 1, "t": "Quando a muralha foi reconstruída e coloquei as folhas das portas, e foram designados os porteiros, os cantores e os levitas,"},
+  {"v": 2, "t": "confiei o governo de Jerusalém a meu irmão Hanani e a Hananias, comandante da cidadela, porque era um homem fiel e temente a Deus mais do que muitos outros;"},
+  {"v": 3, "t": "e disse-lhes: As portas de Jerusalém não se abrirão antes que o sol aqueça; e, enquanto os guardas ainda estiverem de serviço, fechem-se as portas e passem-se as trancas. Ponham-se guardas dentre os habitantes de Jerusalém, cada um no seu posto, cada um em frente da sua casa."},
+  {"v": 4, "t": "A cidade era espaçosa e grande, mas havia pouca gente dentro dela, e as casas não tinham sido reconstruídas.", "np": 1},
+  {"s": "A lista dos que voltaram do exílio"},
+  {"v": 5, "t": "Então o meu Deus me pôs no coração reunir os nobres, os magistrados e o povo, para fazer o seu recenseamento; e encontrei o registro genealógico dos que tinham voltado primeiro, e encontrei escrito nele:"},
+  {"v": 6, "t": "Estes são os filhos da província que voltaram do cativeiro, dentre os exilados que Nabucodonosor, rei da Babilônia, tinha deportado, e que voltaram para Jerusalém e para Judá, cada um para a sua cidade."},
+  {"v": 7, "t": "Vieram com Zorobabel, Josué, Neemias, Azarias, Raamias, Naamani, Mardoqueu, Belsã, Mesferet, Beguai, Naum e Baana. Este é o número dos homens do povo de Israel:"},
+  {"v": 8, "t": "os filhos de Farós, dois mil cento e setenta e dois;", "np": 1},
+  {"v": 9, "t": "os filhos de Safatias, trezentos e setenta e dois;"},
+  {"v": 10, "t": "os filhos de Area, seiscentos e cinquenta e dois;"},
+  {"v": 11, "t": "os filhos de Faat-Moab, isto é, os filhos de Jesua e de Joab, dois mil oitocentos e dezoito;"},
+  {"v": 12, "t": "os filhos de Elam, mil duzentos e cinquenta e quatro;"},
+  {"v": 13, "t": "os filhos de Zetua, oitocentos e quarenta e cinco;"},
+  {"v": 14, "t": "os filhos de Zacai, setecentos e sessenta;"},
+  {"v": 15, "t": "os filhos de Benui, seiscentos e quarenta e oito;"},
+  {"v": 16, "t": "os filhos de Bebai, seiscentos e vinte e oito;"},
+  {"v": 17, "t": "os filhos de Azgad, dois mil trezentos e vinte e dois;"},
+  {"v": 18, "t": "os filhos de Adonicam, seiscentos e sessenta e sete;"},
+  {"v": 19, "t": "os filhos de Beguai, dois mil e sessenta e sete;"},
+  {"v": 20, "t": "os filhos de Adin, seiscentos e cinquenta e cinco;"},
+  {"v": 21, "t": "os filhos de Ater, da família de Ezequias, noventa e oito;"},
+  {"v": 22, "t": "os filhos de Hasum, trezentos e vinte e oito;"},
+  {"v": 23, "t": "os filhos de Besai, trezentos e vinte e quatro;"},
+  {"v": 24, "t": "os filhos de Haref, cento e doze;"},
+  {"v": 25, "t": "os filhos de Gabaon, noventa e cinco;"},
+  {"v": 26, "t": "os homens de Belém e de Netofa, cento e oitenta e oito;"},
+  {"v": 27, "t": "os homens de Anatot, cento e vinte e oito;"},
+  {"v": 28, "t": "os homens de Bet-Azmavet, quarenta e dois;"},
+  {"v": 29, "t": "os homens de Cariat-Iarim, de Cafira e de Berot, setecentos e quarenta e três;"},
+  {"v": 30, "t": "os homens de Ramá e de Gaba, seiscentos e vinte e um;"},
+  {"v": 31, "t": "os homens de Macmas, cento e vinte e dois;"},
+  {"v": 32, "t": "os homens de Betel e de Hai, cento e vinte e três;"},
+  {"v": 33, "t": "os homens do outro Nebo, cinquenta e dois;"},
+  {"v": 34, "t": "os homens do outro Elam, mil duzentos e cinquenta e quatro;"},
+  {"v": 35, "t": "os filhos de Harim, trezentos e vinte;"},
+  {"v": 36, "t": "os filhos de Jericó, trezentos e quarenta e cinco;"},
+  {"v": 37, "t": "os filhos de Lod, de Hadid e de Ono, setecentos e vinte e um;"},
+  {"v": 38, "t": "os filhos de Senaá, três mil novecentos e trinta."},
+  {"v": 39, "t": "Os sacerdotes: os filhos de Jedaías, da casa de Jesua, novecentos e setenta e três;", "np": 1},
+  {"v": 40, "t": "os filhos de Emer, mil e cinquenta e dois;"},
+  {"v": 41, "t": "os filhos de Fassur, mil duzentos e quarenta e sete;"},
+  {"v": 42, "t": "os filhos de Harim, mil e dezessete."},
+  {"v": 43, "t": "Os levitas: os filhos de Jesua e de Cadmiel, dos filhos de Odovias, setenta e quatro.", "np": 1},
+  {"v": 44, "t": "Os cantores: os filhos de Asaf, cento e quarenta e oito."},
+  {"v": 45, "t": "Os porteiros: os filhos de Selum, os filhos de Ater, os filhos de Telmon, os filhos de Acub, os filhos de Hatita, os filhos de Sobai: cento e trinta e oito."},
+  {"v": 46, "t": "Os natineus: os filhos de Siá, os filhos de Hasufa, os filhos de Tabaot,", "np": 1},
+  {"v": 47, "t": "os filhos de Queros, os filhos de Siaa, os filhos de Fadon,"},
+  {"v": 48, "t": "os filhos de Lebana, os filhos de Hagaba, os filhos de Selmai,"},
+  {"v": 49, "t": "os filhos de Hanã, os filhos de Gidel, os filhos de Gaer,"},
+  {"v": 50, "t": "os filhos de Raaías, os filhos de Rasin, os filhos de Necoda,"},
+  {"v": 51, "t": "os filhos de Gazam, os filhos de Oza, os filhos de Faseia,"},
+  {"v": 52, "t": "os filhos de Besai, os filhos dos meunitas, os filhos dos nefuseus,"},
+  {"v": 53, "t": "os filhos de Bacbuc, os filhos de Hacufa, os filhos de Harur,"},
+  {"v": 54, "t": "os filhos de Baslut, os filhos de Maida, os filhos de Harsa,"},
+  {"v": 55, "t": "os filhos de Barcos, os filhos de Sísara, os filhos de Tema,"},
+  {"v": 56, "t": "os filhos de Nasias, os filhos de Hatifa."},
+  {"v": 57, "t": "Os filhos dos servos de Salomão: os filhos de Sotai, os filhos de Soferet, os filhos de Feruda,", "np": 1},
+  {"v": 58, "t": "os filhos de Jaala, os filhos de Darcon, os filhos de Gidel,"},
+  {"v": 59, "t": "os filhos de Safatias, os filhos de Hatil, os filhos de Foqueret-Hasebaim, os filhos de Amon."},
+  {"v": 60, "t": "Ao todo, os natineus e os filhos dos servos de Salomão eram trezentos e noventa e dois."},
+  {"v": 61, "t": "Estes são os que vieram de Tel-Mela, de Tel-Harsa, de Querub, de Adon e de Emer, e não puderam provar se a sua família e a sua descendência eram de Israel:", "np": 1},
+  {"v": 62, "t": "os filhos de Dalaías, os filhos de Tobias, os filhos de Necoda, seiscentos e quarenta e dois."},
+  {"v": 63, "t": "E, entre os sacerdotes, os filhos de Hobias, os filhos de Acos e os filhos de Berzelai, que tinha tomado por mulher uma das filhas de Berzelai, o galaadita, e foi chamado pelo nome deles."},
+  {"v": 64, "t": "Estes procuraram o seu registro nas genealogias, mas não o encontraram, e foram excluídos do sacerdócio como impuros."},
+  {"v": 65, "t": "O governador disse-lhes que não comessem das coisas santíssimas enquanto não se apresentasse um sacerdote para consultar os Urim e os Tumim."},
+  {"v": 66, "t": "Toda a assembleia era de quarenta e dois mil trezentos e sessenta,", "np": 1},
+  {"v": 67, "t": "sem contar os seus servos e servas, que eram sete mil trezentos e trinta e sete; tinham também duzentos e quarenta e cinco cantores e cantoras."},
+  {"v": 68, "t": "Tinham setecentos e trinta e seis cavalos, duzentas e quarenta e cinco mulas,"},
+  {"v": 69, "t": "quatrocentos e trinta e cinco camelos e seis mil setecentos e vinte jumentos."},
+  {"v": 70, "t": "Alguns chefes de famílias fizeram doações para a obra. O governador deu ao tesouro mil dracmas de ouro, cinquenta bacias e quinhentas e trinta túnicas sacerdotais.", "np": 1},
+  {"v": 71, "t": "E alguns chefes de famílias deram ao tesouro da obra vinte mil dracmas de ouro e duas mil e duzentas minas de prata."},
+  {"v": 72, "t": "O que o resto do povo deu foi vinte mil dracmas de ouro, duas mil minas de prata e sessenta e sete túnicas sacerdotais. Os sacerdotes e os levitas habitaram ali; os porteiros, os cantores, uma parte do povo, os natineus e todo o Israel habitaram nas suas cidades. Chegou o sétimo mês, e os filhos de Israel estavam nas suas cidades."}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 4,
-   "texto": "Neemias resolverá o problema fazendo vir para Jerusalém um décimo da população (11,1-2).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 5,
-   "texto": "A lista que segue é a de Esdras 2, com pequenas diferenças nos nomes e nos números.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 72,
-   "texto": "A última frase introduz a leitura da Lei (capítulo 8), como em Esdras 3,1.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n02", "v": 5, "texto": "A lista que segue é a de Esdras 2, com pequenas diferenças nos nomes e nos números.", "origem": "revista do projeto antigo"}
  ],
  "comentarios": {}
 }
