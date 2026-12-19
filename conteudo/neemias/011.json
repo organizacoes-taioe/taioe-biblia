@@ -1,0 +1,69 @@
+{
+ "livro": "neemias",
+ "cap": 11,
+ "estado": "em revisão",
+ "atualizado": "2026-12-19",
+ "trechos": [
+  {"id": "1", "titulo": "Os habitantes de Jerusalém", "de": 1},
+  {"id": "2", "titulo": "As cidades de Judá e de Benjamim", "de": 25}
+ ],
+ "texto": [
+  {"s": "Os habitantes de Jerusalém"},
+  {"v": 1, "t": "Os chefes do povo habitaram em Jerusalém; o resto do povo tirou a sorte, para que um em cada dez viesse morar em Jerusalém, a cidade santa, e os outros nove ficassem nas demais cidades."},
+  {"v": 2, "t": "E o povo abençoou todos os homens que se ofereceram espontaneamente para morar em Jerusalém."},
+  {"v": 3, "t": "Estes são os chefes da província que habitaram em Jerusalém; nas cidades de Judá, cada um habitou na sua propriedade, nas suas cidades: Israel, os sacerdotes, os levitas, os natineus e os filhos dos servos de Salomão.", "np": 1},
+  {"v": 4, "t": "Em Jerusalém habitaram filhos de Judá e filhos de Benjamim. Dos filhos de Judá: Ataías, filho de Ozias, filho de Zacarias, filho de Amarias, filho de Safatias, filho de Malaleel, dos filhos de Farés;"},
+  {"v": 5, "t": "e Maasias, filho de Baruc, filho de Col-Hoze, filho de Hazias, filho de Adaías, filho de Joiarib, filho de Zacarias, filho do selanita."},
+  {"v": 6, "t": "Todos os filhos de Farés que habitaram em Jerusalém eram quatrocentos e sessenta e oito homens valentes."},
+  {"v": 7, "t": "Estes são os filhos de Benjamim: Salu, filho de Mosolam, filho de Joed, filho de Fadaías, filho de Colaías, filho de Maasias, filho de Eteel, filho de Jesaías;", "np": 1},
+  {"v": 8, "t": "e depois dele, Gabai e Salai: novecentos e vinte e oito."},
+  {"v": 9, "t": "Joel, filho de Zecri, era o seu chefe, e Judá, filho de Senua, o segundo chefe da cidade."},
+  {"v": 10, "t": "Dos sacerdotes: Jedaías, filho de Joiarib; Jaquin;", "np": 1},
+  {"v": 11, "t": "Saraías, filho de Helcias, filho de Mosolam, filho de Sadoc, filho de Meraiot, filho de Aquitob, chefe da casa de Deus;"},
+  {"v": 12, "t": "e os seus irmãos, que faziam o serviço do templo: oitocentos e vinte e dois. E Adaías, filho de Jeroam, filho de Felelias, filho de Amsi, filho de Zacarias, filho de Fassur, filho de Melquias;"},
+  {"v": 13, "t": "e os seus irmãos, chefes de famílias: duzentos e quarenta e dois. E Amasai, filho de Azareel, filho de Aazai, filho de Mosolamot, filho de Emer;"},
+  {"v": 14, "t": "e os seus irmãos, homens valentes: cento e vinte e oito. O seu chefe era Zabdiel, filho de Gadolim."},
+  {"v": 15, "t": "Dos levitas: Semeías, filho de Hasub, filho de Ezricam, filho de Hasabias, filho de Buni;", "np": 1},
+  {"v": 16, "t": "Sabetai e Jozabad, dos chefes dos levitas, encarregados do serviço exterior da casa de Deus;"},
+  {"v": 17, "t": "Matanias, filho de Mica, filho de Zabdi, filho de Asaf, o chefe do coro, que entoava a ação de graças na oração; Becbecias, o segundo entre os seus irmãos; e Abda, filho de Samua, filho de Galal, filho de Iditun."},
+  {"v": 18, "t": "Todos os levitas na cidade santa eram duzentos e oitenta e quatro."},
+  {"v": 19, "t": "Os porteiros: Acub, Telmon e os seus irmãos, que guardavam as portas: cento e setenta e dois."},
+  {"v": 20, "t": "O resto de Israel, os sacerdotes e os levitas, habitaram em todas as cidades de Judá, cada um na sua propriedade.", "np": 1},
+  {"v": 21, "t": "Os natineus habitavam no Ofel; Siá e Gaspa estavam à frente dos natineus."},
+  {"v": 22, "t": "O chefe dos levitas em Jerusalém era Ozi, filho de Bani, filho de Hasabias, filho de Matanias, filho de Mica, dos filhos de Asaf, os cantores do serviço da casa de Deus."},
+  {"v": 23, "t": "Porque havia uma ordem do rei a respeito deles, e um regulamento fixava a tarefa dos cantores para cada dia."},
+  {"v": 24, "t": "Fetaías, filho de Mesezabel, dos filhos de Zara, filho de Judá, representava o rei em todos os assuntos do povo."},
+  {"s": "As cidades de Judá e de Benjamim"},
+  {"v": 25, "t": "Quanto às aldeias com os seus campos, alguns dos filhos de Judá habitaram em Cariat-Arbe e nas suas dependências, em Dibon e nas suas dependências, em Cabseel e nas suas aldeias,"},
+  {"v": 26, "t": "em Jesua, em Molada, em Bet-Falet,"},
+  {"v": 27, "t": "em Hasar-Sual, em Bersabeia e nas suas dependências,"},
+  {"v": 28, "t": "em Siceleg, em Mocona e nas suas dependências,"},
+  {"v": 29, "t": "em En-Remon, em Saraá, em Jerimot,"},
+  {"v": 30, "t": "em Zanoa, em Odolam e nas suas aldeias, em Laquis e nos seus campos, em Azeca e nas suas dependências. Estabeleceram-se desde Bersabeia até o vale de Enom."},
+  {"v": 31, "t": "Os filhos de Benjamim habitaram em Gaba, Macmas, Hai, Betel e nas suas dependências,", "np": 1},
+  {"v": 32, "t": "em Anatot, Nob, Ananias,"},
+  {"v": 33, "t": "Hasor, Ramá, Getaim,"},
+  {"v": 34, "t": "Hadid, Seboim, Nebalat,"},
+  {"v": 35, "t": "Lod e Ono, e no vale dos Artesãos."},
+  {"v": 36, "t": "Dos levitas, alguns grupos de Judá passaram a Benjamim."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "Morar em Jerusalém era um sacrifício: a cidade, pouco povoada, era pobre e exposta aos inimigos.", "origem": "projeto antigo, revista"},
+  {"id": "n05", "v": 30, "texto": "De Bersabeia, ao sul, até o vale de Enom, junto de Jerusalém: todo o antigo território de Judá.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "os-que-se-ofereceram",
+     "titulo": "O povo abençoa os que se oferecem para morar na cidade santa",
+     "versiculos": [1, 2],
+     "itens": [
+      {"id": "dionisio-nehemiae-11-2-os-que-se-ofereceram-a-morar", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário ao segundo livro de Esdras, isto é, Neemias (Enarratio in Nehemiam, qui est Esdrae secundus)", "passagem": "sobre Ne 11,1-2 (art. 11) (Colônia, 1551, fol. 395 (conferido na imagem do archive.org, n404; abreviaturas desfeitas))", "texto": "«O resto do povo», isto é, das tribos de Judá, de Levi e de Benjamim, «tirou a sorte para tomar uma parte de dez»: de cada dez homens, um moraria na cidade de Jerusalém; «as outras nove partes», isto é, os demais, habitariam «nas cidades» de Judá. «O povo abençoou todos os homens que se ofereceram espontaneamente para morar em Jerusalém», porque morar nela era mais perigoso, já que os gentios em volta procuravam sobretudo devastar a própria Jerusalém; por isso o povo os louvou e lhes desejava todo o bem, a eles que escolheram de livre vontade fixar-se ali.", "link": "https://archive.org/details/bub_gb_5Y9z9osxBkQC", "original": "[Reliqua vero plebs] de tribubus Iudae, Levi ac Beniamin, [misit sortem, ut tolleret unam partem de decem,] id est de decem viris unus moraretur in urbe Hierusalem. [Novem vero partes,] id est ceteri, habitarent [in civitatibus] Iudae. [Benedixit autem populus omnibus viris, qui se sponte obtulerant ut habitarent in Hierusalem,] quoniam periculosius fuit habitare in ea, eo quod Gentiles per gyrum specialiter conarentur ipsam Hierusalem devastare: ideo populus commendavit eos, et bona ipsis imprecabatur, qui voluntarie elegerunt commorari in ea."},
+      {"id": "beda-ne-l3-c31-ne11-1-2-a-sorte-e-a-bencao-do-povo", "autor": "São Beda, o Venerável", "sobre": "monge (c. 673–735), Doutor da Igreja", "obra": "Exposição alegórica sobre Esdras e Neemias (Allegorica expositio in Esdram et Nehemiam), livro III", "passagem": "sobre Ne 11,1-2 (livro III, caput 31) (PL 91, 910A–D)", "texto": "«Os chefes do povo moram em Jerusalém, e isto convém ao que significa: convém aos chefes da santa Igreja que, quanto superam o povo pela altura do poder, tanto o superem também pelos méritos da vida. […] E diz-se bem que a habitação da cidade santa lhes coube não por escolha da previsão humana, mas pelo desfecho da sorte, como também a posse das demais cidades foi dada por sorte aos filhos de Israel no tempo de Josué; porque tanto os pequenos bens dos pequenos como os grandes bens dos grandes não os recebem pela liberdade ou pelo empenho da própria vontade, mas como dom do juiz oculto que os concede. “E o povo abençoou os homens”, etc. Também nós devemos fazer nossa a vida sublime dos eleitos, que não podemos imitar, alegrando-nos com ela e venerando-a.»", "link": "https://mlat.uzh.ch/browser/cps_2.Beda.AlExInE", "original": "Congruit autem figuris sacramentorum quod principes populi in Hierusalem habitasse referuntur. Decet namque praesules sanctae Ecclesiae, quantum culmine potentiae plebem transcendunt, tantum eam et vitae meritis transcendere. [...] Bene dicitur, quia non eis humanae providentia electionis, sed proventu sortis contigerit habitatio sanctae civitatis, sicut et caeterarum possessio civitatum temporibus Josue sorte data est filiis Israel; quia nimirum et parva parvi et magna bona magni, non sui libertate, vel industria arbitrii, sed occulti judicis ac largitoris munere percipiunt. Benedixit autem populus viris, etc. Et nos sublimem vitam electorum, quam sequi imitando non possumus, congaudendo ac venerando nostram facere debemus."}
+     ]
+    }
+   ]
+  }
+ }
+}
