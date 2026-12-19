@@ -1,0 +1,41 @@
+{
+ "livro": "tobias",
+ "cap": 4,
+ "estado": "em preparo",
+ "atualizado": "2026-12-19",
+ "trechos": [
+  {"id": "1", "titulo": "Tobit chama o filho: a mãe e a justiça", "de": 1},
+  {"id": "2", "titulo": "A esmola livra da morte", "de": 7},
+  {"id": "3", "titulo": "Os outros conselhos de Tobit", "de": 12}
+ ],
+ "texto": [
+  {"s": "Tobit chama o filho: a mãe e a justiça"},
+  {"v": 1, "t": "Naquele dia Tobit lembrou-se do dinheiro que tinha deixado em depósito com Gabael, em Rages, na Média,"},
+  {"v": 2, "t": "e disse consigo: Eis que pedi a morte; por que não chamo meu filho Tobias e não lhe falo desse dinheiro, antes de morrer?"},
+  {"v": 3, "t": "Chamou seu filho Tobias, que veio ter com ele, e lhe disse: Meu filho, quando eu morrer, dá-me uma sepultura digna. Honra tua mãe e não a abandones nunca, em todos os dias da sua vida; faze o que lhe agrada e não a entristeças em nada."},
+  {"v": 4, "t": "Lembra-te, meu filho, de que ela passou por muitos perigos por tua causa, quando te trazia no seio. Quando ela morrer, sepulta-a junto de mim, no mesmo túmulo."},
+  {"v": 5, "t": "Em todos os teus dias, meu filho, lembra-te do Senhor e não queiras pecar nem transgredir os seus mandamentos. Pratica a justiça todos os dias da tua vida e não andes pelos caminhos da iniquidade;", "np": 1},
+  {"v": 6, "t": "porque, se praticares a verdade, terás êxito em tudo o que fizeres, como todos os que praticam a justiça."},
+  {"s": "A esmola livra da morte"},
+  {"v": 7, "t": "Dá esmola dos teus bens, meu filho, e não desvies o rosto de nenhum pobre, para que Deus não desvie de ti o seu rosto."},
+  {"v": 8, "t": "Dá esmola segundo o que tiveres: se tiveres muito, dá mais; se tiveres pouco, não tenhas medo de dar esmola segundo esse pouco."},
+  {"v": 9, "t": "Assim acumularás um bom tesouro para o dia da necessidade,"},
+  {"v": 10, "t": "porque a esmola livra da morte e não deixa entrar nas trevas."},
+  {"v": 11, "t": "A esmola é, para todos os que a praticam, uma oferta agradável diante do Altíssimo."},
+  {"s": "Os outros conselhos de Tobit"},
+  {"v": 12, "t": "Guarda-te, meu filho, de toda fornicação. Primeiro, toma uma mulher da descendência de teus pais; não tomes uma mulher estrangeira, que não seja da tribo de teu pai, porque somos filhos dos profetas. Noé, Abraão, Isaac e Jacó foram os nossos pais desde o princípio. Lembra-te, meu filho, de que todos eles tomaram mulheres da sua parentela e foram abençoados nos seus filhos, e a sua descendência herdará a terra."},
+  {"v": 13, "t": "E tu, meu filho, ama os teus irmãos e não desprezes no teu coração os teus irmãos, os filhos e as filhas do teu povo, deixando de tomar dentre eles uma mulher; porque no orgulho há ruína e grande desordem, e na ociosidade há perda e grande miséria: a ociosidade é a mãe da fome."},
+  {"v": 14, "t": "Não retenhas contigo o salário de quem trabalhou para ti, mas paga-o no mesmo dia; e a tua recompensa não será diminuída: se servires a Deus com verdade, serás recompensado. Presta atenção, meu filho, em todas as tuas obras, e sê sábio em todas as tuas palavras;"},
+  {"v": 15, "t": "e o que tu detestas, não o faças a ninguém. Não bebas vinho até a embriaguez, e que a embriaguez não te acompanhe no teu caminho."},
+  {"v": 16, "t": "Dá do teu pão ao faminto e das tuas roupas aos que estão nus; dá em esmola tudo o que te sobrar, e que o teu olho não seja mesquinho quando deres esmola."},
+  {"v": 17, "t": "Parte o teu pão e derrama o teu vinho sobre o túmulo dos justos, mas não os dês aos pecadores."},
+  {"v": 18, "t": "Pede conselho a todo homem sensato e não desprezes nenhum conselho útil."},
+  {"v": 19, "t": "Bendize o Senhor em todo tempo e pede-lhe que dirija os teus caminhos e que todas as tuas veredas e os teus projetos tenham bom êxito; porque as nações não têm o bom conselho: é o próprio Senhor quem dá o bom conselho. Ele levanta quem quer e faz descer quem quer até o fundo da morada dos mortos. E agora, meu filho, lembra-te destes mandamentos, e que não se apaguem do teu coração."},
+  {"v": 20, "t": "E agora, meu filho, faço-te saber que deixei em depósito dez talentos de prata com Gabael, filho de Gabri, em Rages, na Média.", "np": 1},
+  {"v": 21, "t": "Não tenhas medo, meu filho, por termos levado uma vida pobre. Terás muitos bens, se temeres a Deus, fugires de todo pecado e fizeres o que é bom aos olhos do Senhor teu Deus."}
+ ],
+ "notas": [
+  {"id": "n03", "v": 12, "texto": "Os patriarcas são chamados profetas. O casamento dentro da parentela era, para os judeus dispersos, um modo de conservar a fé.", "origem": "revista do projeto antigo"}
+ ],
+ "comentarios": {}
+}

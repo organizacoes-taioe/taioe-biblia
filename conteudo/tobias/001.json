@@ -1,0 +1,45 @@
+{
+ "livro": "tobias",
+ "cap": 1,
+ "estado": "em preparo",
+ "atualizado": "2026-12-19",
+ "trechos": [
+  {"id": "1", "titulo": "Tobit, fiel na terra de Israel", "de": 1},
+  {"id": "2", "titulo": "Em Nínive: as esmolas e os mortos sepultados", "de": 10}
+ ],
+ "texto": [
+  {"s": "Tobit, fiel na terra de Israel"},
+  {"v": 1, "t": "Livro da história de Tobit, filho de Tobiel, filho de Ananiel, filho de Aduel, filho de Gabael, filho de Rafael, filho de Raguel, da descendência de Asiel, da tribo de Neftali,"},
+  {"v": 2, "t": "que foi levado cativo no tempo de Salmanasar, rei da Assíria, de Tisbe, que fica ao sul de Cedes de Neftali, na alta Galileia, acima de Hasor, a ocidente, à esquerda de Fogor."},
+  {"v": 3, "t": "Eu, Tobit, andei nos caminhos da verdade e da justiça todos os dias da minha vida, e dei muitas esmolas aos meus irmãos e ao meu povo, que tinham ido comigo para o cativeiro, na terra da Assíria, em Nínive.", "np": 1},
+  {"v": 4, "t": "Quando eu ainda estava na minha terra, na terra de Israel, e era jovem, toda a tribo de Neftali, meu antepassado, se separou da casa de Davi, meu antepassado, e de Jerusalém, a cidade escolhida entre todas as tribos de Israel, onde foi consagrado e construído o templo em que Deus habita, para que ali oferecessem sacrifícios todas as tribos de Israel, por todas as gerações."},
+  {"v": 5, "t": "Todos os meus irmãos e toda a casa de Neftali, meu antepassado, ofereciam sacrifícios ao bezerro que Jeroboão, rei de Israel, tinha feito em Dã, em todos os montes da Galileia."},
+  {"v": 6, "t": "Só eu ia muitas vezes a Jerusalém, nas festas, como está prescrito a todo o Israel por um decreto eterno. Levava comigo a Jerusalém as primícias e os primeiros frutos, os dízimos do gado e a primeira tosquia das ovelhas,"},
+  {"v": 7, "t": "e os dava aos sacerdotes, filhos de Aarão, para o altar; e o dízimo do trigo, do vinho, do azeite, das romãs, dos figos e dos outros frutos, aos filhos de Levi que serviam em Jerusalém; e o segundo dízimo, eu o convertia em dinheiro durante seis anos e ia gastá-lo em Jerusalém cada ano."},
+  {"v": 8, "t": "E o dava aos órfãos, às viúvas e aos prosélitos unidos aos filhos de Israel; levava-o e dava-o a eles no terceiro ano, e o comíamos segundo o preceito prescrito a esse respeito na lei de Moisés e segundo as recomendações de Débora, mãe de Ananiel, nosso antepassado; porque meu pai tinha morrido e me deixara órfão."},
+  {"v": 9, "t": "Quando me tornei homem, tomei por mulher uma da descendência da nossa família, e tive dela um filho, a quem dei o nome de Tobias.", "np": 1},
+  {"s": "Em Nínive: as esmolas e os mortos sepultados"},
+  {"v": 10, "t": "Depois que fui levado cativo para a Assíria, vivendo no cativeiro, fui para Nínive. Todos os meus irmãos e os da minha raça comiam dos alimentos dos pagãos;"},
+  {"v": 11, "t": "mas eu me guardei de comer dos alimentos dos pagãos."},
+  {"v": 12, "t": "E, porque me lembrava do meu Deus de toda a minha alma,"},
+  {"v": 13, "t": "o Altíssimo me concedeu graça e favor junto de Salmanasar, e eu comprava para ele tudo o que era do seu uso;"},
+  {"v": 14, "t": "e ia à Média e de lá lhe comprava, até a sua morte. Na terra da Média, deixei em depósito com Gabael, irmão de Gabri, uns sacos com dez talentos de prata."},
+  {"v": 15, "t": "Quando Salmanasar morreu, e seu filho Senaquerib reinou em seu lugar, as estradas da Média ficaram inseguras, e não pude mais ir à Média."},
+  {"v": 16, "t": "No tempo de Salmanasar, dei muitas esmolas aos meus irmãos, os da minha raça.", "np": 1},
+  {"v": 17, "t": "Dava o meu pão aos famintos e as minhas roupas aos nus; e, se via algum dos meus compatriotas morto e atirado para trás da muralha de Nínive, eu o sepultava."},
+  {"v": 18, "t": "E também, se o rei Senaquerib matava alguém, quando voltou fugindo da Judeia, nos dias do castigo que o Rei do céu lhe infligiu pelas blasfêmias que tinha proferido — porque na sua ira matou muitos filhos de Israel —, eu roubava os corpos e os sepultava; e Senaquerib os procurava e não os encontrava."},
+  {"v": 19, "t": "Mas um ninivita foi contar ao rei que era eu quem os sepultava, e eu me escondi; e, quando soube que o rei estava informado a meu respeito e que me procuravam para me matar, tive medo e fugi."},
+  {"v": 20, "t": "Todos os meus bens foram saqueados, e não me ficou nada que não fosse confiscado para o tesouro do rei, senão Ana, minha mulher, e Tobias, meu filho."},
+  {"v": 21, "t": "Não se passaram quarenta dias, e dois dos seus filhos o mataram e fugiram para os montes de Ararat; e seu filho Asaradon reinou em seu lugar. Ele pôs Aicar, filho de meu irmão Anael, à frente de todas as finanças do seu reino, e ele tinha autoridade sobre toda a administração.", "np": 1},
+  {"v": 22, "t": "Então Aicar intercedeu por mim, e voltei para Nínive. Aicar era chefe dos copeiros, guarda do selo, administrador e tesoureiro no tempo de Senaquerib, rei da Assíria, e Asaradon o manteve no cargo. Era meu sobrinho, da minha parentela."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "A história se passa entre os israelitas do reino do Norte deportados para a Assíria. O pai chama-se Tobit, e o filho, Tobias.", "origem": "revista do projeto antigo"},
+  {"id": "n03", "v": 5, "texto": "Jeroboão, primeiro rei do Norte, pôs um bezerro de ouro em Dã, para que o povo não subisse ao templo de Jerusalém.", "origem": "revista do projeto antigo"},
+  {"id": "n05", "v": 10, "texto": "Os alimentos dos pagãos eram impuros segundo a Lei de Moisés.", "origem": "revista do projeto antigo"},
+  {"id": "n06", "v": 14, "texto": "Dez talentos: uns trezentos e cinquenta quilos de prata, uma fortuna.", "origem": "revista do projeto antigo"},
+  {"id": "n08", "v": 17, "texto": "Deixar um corpo sem sepultura era a pior desonra.", "origem": "revista do projeto antigo"},
+  {"id": "n09", "v": 18, "texto": "O castigo é a derrota de Senaquerib diante de Jerusalém, quando o seu exército foi destruído (2 Reis 19,35-37).", "origem": "revista do projeto antigo"}
+ ],
+ "comentarios": {}
+}

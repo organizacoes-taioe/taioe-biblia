@@ -1,0 +1,34 @@
+{
+ "livro": "tobias",
+ "cap": 2,
+ "estado": "em preparo",
+ "atualizado": "2026-12-19",
+ "trechos": [
+  {"id": "1", "titulo": "A festa e o morto sepultado", "de": 1},
+  {"id": "2", "titulo": "Tobit fica cego", "de": 9}
+ ],
+ "texto": [
+  {"s": "A festa e o morto sepultado"},
+  {"v": 1, "t": "No tempo do rei Asaradon voltei para a minha casa, e me foram restituídos minha mulher Ana e meu filho Tobias. Na festa de Pentecostes, a nossa festa, que é a santa festa das Semanas, prepararam-me um bom almoço, e reclinei-me para comer."},
+  {"v": 2, "t": "Puseram-me a mesa, e vi muitos pratos. Disse então a meu filho Tobias: Vai, meu filho, e, se encontrares algum pobre dos nossos irmãos deportados para Nínive, que se lembre do Senhor de todo o coração, traze-o, e ele comerá comigo. Eu te espero, meu filho, até que voltes."},
+  {"v": 3, "t": "Tobias foi procurar algum pobre dos nossos irmãos e, ao voltar, disse-me: Pai! Eu lhe respondi: Aqui estou, meu filho. Ele continuou: Um homem do nosso povo foi assassinado e atirado na praça; acabam de estrangulá-lo ali mesmo."},
+  {"v": 4, "t": "Levantei-me de um salto, deixei o almoço sem prová-lo, tirei o morto da praça e o pus num quarto, até que o sol se pusesse, para então sepultá-lo."},
+  {"v": 5, "t": "Voltei, lavei-me e comi o meu pão com tristeza,"},
+  {"v": 6, "l": ["e lembrei-me da palavra que o profeta Amós pronunciou em Betel:", "Todas as vossas festas se mudarão em luto,", "e todos os vossos cânticos em lamentação."]},
+  {"v": 7, "t": "E chorei. Depois do pôr do sol, fui cavar uma sepultura e o sepultei."},
+  {"v": 8, "t": "Os meus vizinhos zombavam de mim, dizendo: Este homem ainda não tem medo! Já o procuraram por isso para matá-lo, e ele fugiu; e eis que de novo sepulta os mortos!"},
+  {"s": "Tobit fica cego"},
+  {"v": 9, "t": "Naquela noite, depois de sepultá-lo, lavei-me, entrei no meu pátio e adormeci junto ao muro do pátio, com o rosto descoberto por causa do calor."},
+  {"v": 10, "t": "Eu não sabia que havia pardais no muro, acima de mim; o seu excremento quente caiu-me nos olhos e produziu manchas brancas. Fui aos médicos para me tratar, mas, quanto mais me aplicavam os seus remédios, mais os meus olhos se cegavam pelas manchas, até que fiquei completamente cego. Fiquei privado da vista durante quatro anos, e todos os meus irmãos se afligiam por mim. Aicar sustentou-me durante dois anos, antes de partir para Elimaida."},
+  {"v": 11, "t": "Naquele tempo, minha mulher Ana trabalhava por salário em trabalhos de mulher, fiando lã.", "np": 1},
+  {"v": 12, "t": "Entregava o trabalho aos donos, e eles lhe pagavam. No sétimo dia do mês de Distro, ela terminou uma peça de tecido e a entregou aos donos; eles lhe pagaram o salário inteiro e lhe deram ainda um cabrito."},
+  {"v": 13, "t": "Quando o cabrito entrou em casa, começou a balir. Chamei minha mulher e disse: De onde vem este cabrito? Não será roubado? Devolve-o aos donos, porque não nos é permitido comer nada roubado."},
+  {"v": 14, "t": "Ela me respondeu: Foi-me dado de presente, além do salário. Mas eu não acreditava nela e insistia que o devolvesse aos donos, e me irritava com ela por isso. Então ela me respondeu: Onde estão as tuas esmolas? Onde estão as tuas obras de justiça? Agora se vê bem o que és!"}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "Pentecostes, a festa das Semanas, cinquenta dias depois da Páscoa.", "origem": "revista do projeto antigo"},
+  {"id": "n04", "v": 10, "texto": "Elimaida é o Elam, a leste da Babilônia.", "origem": "revista do projeto antigo"},
+  {"id": "n05", "v": 12, "texto": "Distro: mês do calendário macedônio, entre fevereiro e março.", "origem": "revista do projeto antigo"}
+ ],
+ "comentarios": {}
+}
