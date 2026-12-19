@@ -1,0 +1,50 @@
+{
+ "livro": "esdras",
+ "cap": 7,
+ "estado": "em preparo",
+ "atualizado": "2026-12-19",
+ "trechos": [
+  {"id": "1", "titulo": "Esdras chega a Jerusalém", "de": 1},
+  {"id": "2", "titulo": "A carta de Artaxerxes", "de": 11},
+  {"id": "3", "titulo": "A ação de graças de Esdras", "de": 27}
+ ],
+ "texto": [
+  {"s": "Esdras chega a Jerusalém"},
+  {"v": 1, "t": "Depois destes acontecimentos, no reinado de Artaxerxes, rei da Pérsia, Esdras, filho de Saraías, filho de Azarias, filho de Helcias,"},
+  {"v": 2, "t": "filho de Selum, filho de Sadoc, filho de Aquitob,"},
+  {"v": 3, "t": "filho de Amarias, filho de Azarias, filho de Meraiot,"},
+  {"v": 4, "t": "filho de Zaraías, filho de Ozi, filho de Boci,"},
+  {"v": 5, "t": "filho de Abisue, filho de Fineias, filho de Eleazar, filho do sumo sacerdote Aarão:"},
+  {"v": 6, "t": "este Esdras subiu da Babilônia. Era um escriba versado na lei de Moisés, que o Senhor, Deus de Israel, tinha dado. E, porque a mão do Senhor seu Deus estava sobre ele, o rei lhe concedeu tudo o que pediu."},
+  {"v": 7, "t": "Com ele subiram a Jerusalém, no sétimo ano do rei Artaxerxes, alguns dos filhos de Israel, dos sacerdotes, dos levitas, dos cantores, dos porteiros e dos natineus."},
+  {"v": 8, "t": "Chegou a Jerusalém no quinto mês do sétimo ano do rei."},
+  {"v": 9, "t": "Tinha partido da Babilônia no primeiro dia do primeiro mês, e chegou a Jerusalém no primeiro dia do quinto mês, porque a mão bondosa do seu Deus estava sobre ele."},
+  {"v": 10, "t": "Pois Esdras tinha aplicado o seu coração a estudar a lei do Senhor, a praticá-la e a ensinar em Israel os estatutos e as normas."},
+  {"s": "A carta de Artaxerxes"},
+  {"v": 11, "t": "Esta é a cópia da carta que o rei Artaxerxes entregou a Esdras, sacerdote e escriba, versado nos mandamentos do Senhor e nos seus estatutos para Israel:"},
+  {"v": 12, "t": "Artaxerxes, rei dos reis, a Esdras, sacerdote, escriba da lei do Deus do céu: saudação!"},
+  {"v": 13, "t": "Por mim foi decretado que todo aquele do povo de Israel, dos seus sacerdotes e dos levitas, que no meu reino quiser ir a Jerusalém, vá contigo."},
+  {"v": 14, "t": "Porque és enviado pelo rei e pelos seus sete conselheiros para inspecionar Judá e Jerusalém, segundo a lei do teu Deus, que está na tua mão,"},
+  {"v": 15, "t": "e para levar a prata e o ouro que o rei e os seus conselheiros ofereceram voluntariamente ao Deus de Israel, cuja morada está em Jerusalém,"},
+  {"v": 16, "t": "e toda a prata e todo o ouro que encontrares em toda a província da Babilônia, com as ofertas voluntárias do povo e dos sacerdotes para a casa do seu Deus em Jerusalém."},
+  {"v": 17, "t": "Com esse dinheiro, pois, comprarás com diligência touros, carneiros e cordeiros, com as suas oblações e libações, e os oferecerás sobre o altar da casa do vosso Deus em Jerusalém."},
+  {"v": 18, "t": "E o que a ti e aos teus irmãos parecer bem fazer com o resto da prata e do ouro, fazei-o segundo a vontade do vosso Deus."},
+  {"v": 19, "t": "Os objetos que te são dados para o serviço da casa do teu Deus, entrega-os diante do Deus de Jerusalém."},
+  {"v": 20, "t": "E o que mais for necessário para a casa do teu Deus, e que tiveres de gastar, será pago pelo tesouro do rei."},
+  {"v": 21, "t": "E eu, o rei Artaxerxes, dou ordem a todos os tesoureiros da Transeufratênia: tudo o que vos pedir Esdras, sacerdote, escriba da lei do Deus do céu, dai-o sem demora,"},
+  {"v": 22, "t": "até cem talentos de prata, cem coros de trigo, cem batos de vinho, cem batos de azeite, e sal sem medida."},
+  {"v": 23, "t": "Tudo o que for ordenado pelo Deus do céu seja feito com zelo para a casa do Deus do céu, para que a sua ira não caia sobre o reino do rei e dos seus filhos."},
+  {"v": 24, "t": "Também vos fazemos saber que não é permitido impor tributo, imposto ou taxa a nenhum dos sacerdotes, levitas, cantores, porteiros, natineus e servidores desta casa de Deus."},
+  {"v": 25, "t": "E tu, Esdras, segundo a sabedoria do teu Deus, que está na tua mão, estabelece magistrados e juízes que julguem todo o povo da Transeufratênia, todos os que conhecem a lei do teu Deus; e ensinai-a aos que não a conhecem."},
+  {"v": 26, "t": "E todo aquele que não cumprir com exatidão a lei do teu Deus e a lei do rei seja julgado com rigor e condenado à morte, ao desterro, ao confisco dos bens ou à prisão."},
+  {"s": "A ação de graças de Esdras"},
+  {"v": 27, "t": "Bendito seja o Senhor, Deus de nossos pais, que pôs isto no coração do rei, para glorificar a casa do Senhor que está em Jerusalém,"},
+  {"v": 28, "t": "e me fez encontrar favor diante do rei, dos seus conselheiros e de todos os poderosos chefes do rei! Fortalecido pela mão do Senhor meu Deus, que estava sobre mim, reuni chefes de Israel para subirem comigo."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "Entre o capítulo 6 e o 7 passam mais de cinquenta anos.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 6, "texto": "Escriba: não um simples copista, mas um mestre da Lei.", "origem": "projeto antigo, revista"},
+  {"id": "n03", "v": 27, "texto": "Começam aqui as memórias de Esdras, contadas por ele mesmo (7,27 a 9,15).", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}

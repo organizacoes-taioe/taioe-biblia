@@ -1,0 +1,33 @@
+{
+ "livro": "esdras",
+ "cap": 9,
+ "estado": "em preparo",
+ "atualizado": "2026-12-19",
+ "trechos": [
+  {"id": "1", "titulo": "Os casamentos com estrangeiras", "de": 1},
+  {"id": "2", "titulo": "A oração de Esdras", "de": 5}
+ ],
+ "texto": [
+  {"s": "Os casamentos com estrangeiras"},
+  {"v": 1, "t": "Terminadas estas coisas, os chefes vieram ter comigo e disseram: O povo de Israel, os sacerdotes e os levitas não se separaram dos povos destas terras e das suas abominações: dos cananeus, dos heteus, dos ferezeus, dos jebuseus, dos amonitas, dos moabitas, dos egípcios e dos amorreus."},
+  {"v": 2, "t": "Porque tomaram das filhas deles mulheres para si e para os seus filhos, e a descendência santa misturou-se com os povos destas terras; e os chefes e os magistrados foram os primeiros nesta infidelidade."},
+  {"v": 3, "t": "Quando ouvi isto, rasguei a minha túnica e o meu manto, arranquei os cabelos da cabeça e da barba, e sentei-me consternado.", "np": 1},
+  {"v": 4, "t": "Reuniram-se junto de mim todos os que tremiam diante das palavras do Deus de Israel, por causa da infidelidade dos exilados; e eu fiquei sentado, consternado, até o sacrifício da tarde."},
+  {"s": "A oração de Esdras"},
+  {"v": 5, "t": "Na hora do sacrifício da tarde, levantei-me do meu jejum, com a túnica e o manto rasgados, caí de joelhos, estendi as mãos para o Senhor meu Deus"},
+  {"v": 6, "t": "e disse: Meu Deus, estou confuso e envergonhado de levantar o rosto para ti, porque as nossas iniquidades se multiplicaram acima das nossas cabeças, e as nossas culpas cresceram até o céu."},
+  {"v": 7, "t": "Desde os dias de nossos pais até hoje, temos sido muito culpados; e, por causa das nossas iniquidades, nós, os nossos reis e os nossos sacerdotes fomos entregues nas mãos dos reis das terras, à espada, ao cativeiro, ao saque e à vergonha, como ainda hoje."},
+  {"v": 8, "t": "Agora, por um breve momento, o Senhor nosso Deus nos concedeu a graça de deixar-nos um resto e de fixar para nós uma estaca no seu lugar santo, para que o nosso Deus iluminasse os nossos olhos e nos desse um pouco de alívio na nossa servidão."},
+  {"v": 9, "t": "Porque somos escravos; mas na nossa escravidão o nosso Deus não nos abandonou: fez-nos encontrar favor diante dos reis da Pérsia, para nos dar alívio, para levantar a casa do nosso Deus e restaurar as suas ruínas, e para nos dar um muro de proteção em Judá e em Jerusalém."},
+  {"v": 10, "t": "E agora, nosso Deus, que diremos depois disto? Porque abandonamos os teus mandamentos,", "np": 1},
+  {"v": 11, "t": "que prescreveste por meio dos teus servos, os profetas, dizendo: A terra em que ides entrar para possuí-la é uma terra impura, pela impureza dos povos destas terras, pelas abominações com que a encheram de um extremo ao outro com a sua imundície."},
+  {"v": 12, "t": "Agora, pois, não deis as vossas filhas aos filhos deles, nem tomeis as filhas deles para os vossos filhos; e não procureis nunca a sua paz nem a sua prosperidade, para que vos torneis fortes, comais os bens da terra e a deixeis em herança aos vossos filhos para sempre."},
+  {"v": 13, "t": "E, depois de tudo o que nos aconteceu por causa das nossas más obras e da nossa grande culpa — e tu, nosso Deus, nos castigaste menos do que mereciam as nossas iniquidades e nos deixaste um resto como este —,"},
+  {"v": 14, "t": "voltaríamos a violar os teus mandamentos e a aparentar-nos com estes povos abomináveis? Não te irritarias contra nós até nos exterminar, sem deixar resto nem sobreviventes?"},
+  {"v": 15, "t": "Senhor, Deus de Israel, tu és justo: por isso restamos hoje como sobreviventes. Eis-nos diante de ti com a nossa culpa; porque, com ela, ninguém pode ficar de pé diante de ti."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 12, "texto": "Não é a citação de um texto só: junta palavras de várias leis (Deuteronômio 7,3; 23,7).", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}

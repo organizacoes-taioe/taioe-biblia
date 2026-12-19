@@ -1,0 +1,46 @@
+{
+ "livro": "esdras",
+ "cap": 6,
+ "estado": "em preparo",
+ "atualizado": "2026-12-19",
+ "trechos": [
+  {"id": "1", "titulo": "O decreto de Dario", "de": 1},
+  {"id": "2", "titulo": "A dedicação do templo", "de": 13},
+  {"id": "3", "titulo": "A Páscoa dos que voltaram", "de": 19}
+ ],
+ "texto": [
+  {"s": "O decreto de Dario"},
+  {"v": 1, "t": "Então o rei Dario deu ordem, e procuraram nos arquivos do tesouro, que estavam na Babilônia;"},
+  {"v": 2, "t": "e encontrou-se em Ecbátana, a fortaleza que está na província da Média, um rolo em que estava escrito este memorando:"},
+  {"v": 3, "t": "No primeiro ano do rei Ciro, o rei Ciro deu esta ordem a respeito da casa de Deus em Jerusalém: Que a casa seja reconstruída, como lugar onde se oferecem sacrifícios, e que se firmem os seus alicerces. A sua altura será de sessenta côvados, e a sua largura de sessenta côvados,"},
+  {"v": 4, "t": "com três fileiras de grandes pedras e uma fileira de madeira nova; as despesas serão pagas pela casa do rei."},
+  {"v": 5, "t": "Além disso, os objetos de ouro e de prata da casa de Deus, que Nabucodonosor tirou do templo de Jerusalém e levou para a Babilônia, sejam devolvidos e levados ao templo de Jerusalém, cada um para o seu lugar, e sejam postos na casa de Deus."},
+  {"v": 6, "t": "Agora, pois, Tatanai, governador da Transeufratênia, Setar-Buzanai e os vossos companheiros, os funcionários da Transeufratênia, afastai-vos de lá.", "np": 1},
+  {"v": 7, "t": "Deixai que se faça a obra dessa casa de Deus; que o governador dos judeus e os anciãos dos judeus reconstruam essa casa de Deus no seu lugar."},
+  {"v": 8, "t": "E eis a minha ordem sobre o que deveis fazer com esses anciãos dos judeus, para a reconstrução dessa casa de Deus: dos bens do rei, provenientes do tributo da Transeufratênia, as despesas sejam pagas pontualmente a esses homens, sem interrupção."},
+  {"v": 9, "t": "E o que for necessário, novilhos, carneiros e cordeiros para os holocaustos ao Deus do céu, trigo, sal, vinho e azeite, segundo as indicações dos sacerdotes de Jerusalém, lhes seja dado dia após dia, sem falta,"},
+  {"v": 10, "t": "para que ofereçam sacrifícios de agradável odor ao Deus do céu e orem pela vida do rei e dos seus filhos."},
+  {"v": 11, "t": "Dou também esta ordem: se alguém transgredir este decreto, arranque-se uma viga da sua casa, e seja ele empalado nela; e, por isso, a sua casa seja reduzida a um monturo."},
+  {"v": 12, "t": "E que o Deus que fez habitar ali o seu nome destrua todo rei e todo povo que estender a mão para transgredir esta ordem e destruir essa casa de Deus que está em Jerusalém. Eu, Dario, dei este decreto; que seja executado pontualmente."},
+  {"s": "A dedicação do templo"},
+  {"v": 13, "t": "Então Tatanai, governador da Transeufratênia, Setar-Buzanai e os seus companheiros executaram pontualmente o que o rei Dario tinha ordenado."},
+  {"v": 14, "t": "E os anciãos dos judeus construíam com êxito, segundo a profecia do profeta Ageu e de Zacarias, filho de Ado; e terminaram a construção por ordem do Deus de Israel e por ordem de Ciro, de Dario e de Artaxerxes, reis da Pérsia."},
+  {"v": 15, "t": "Esta casa foi terminada no terceiro dia do mês de Adar, no sexto ano do reinado do rei Dario."},
+  {"v": 16, "t": "Os filhos de Israel, os sacerdotes, os levitas e os outros exilados celebraram com alegria a dedicação dessa casa de Deus."},
+  {"v": 17, "t": "Ofereceram para a dedicação dessa casa de Deus cem touros, duzentos carneiros, quatrocentos cordeiros e, como sacrifício pelo pecado de todo o Israel, doze bodes, segundo o número das tribos de Israel."},
+  {"v": 18, "t": "E estabeleceram os sacerdotes segundo as suas classes e os levitas segundo os seus turnos, para o serviço de Deus em Jerusalém, como está escrito no livro de Moisés."},
+  {"s": "A Páscoa dos que voltaram"},
+  {"v": 19, "t": "Os exilados celebraram a Páscoa no décimo quarto dia do primeiro mês."},
+  {"v": 20, "t": "Pois os sacerdotes e os levitas tinham-se purificado como um só: estavam todos puros; e imolaram a Páscoa por todos os exilados, pelos seus irmãos, os sacerdotes, e por si mesmos."},
+  {"v": 21, "t": "E comeram-na os filhos de Israel que tinham voltado do exílio e todos os que, separando-se da impureza das nações da terra, se tinham unido a eles para buscar o Senhor, Deus de Israel."},
+  {"v": 22, "t": "E celebraram com alegria, durante sete dias, a festa dos Pães sem Fermento, porque o Senhor os tinha alegrado, inclinando para eles o coração do rei da Assíria, para que os ajudasse na obra da casa de Deus, do Deus de Israel."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 2, "texto": "Ecbátana, capital da Média, era a residência de verão dos reis persas.", "origem": "projeto antigo"},
+  {"id": "n02", "v": 3, "texto": "É o edito de Ciro na forma do registro oficial persa; 1,2-4 dava a proclamação ao povo.", "origem": "projeto antigo, revista"},
+  {"id": "n03", "v": 14, "texto": "Artaxerxes reinou depois; é mencionado talvez porque favoreceu mais tarde o culto do templo (7,15-24).", "origem": "projeto antigo"},
+  {"id": "n04", "v": 15, "texto": "Adar é o décimo segundo mês, entre fevereiro e março. Era o ano 515 antes de Cristo, uns setenta anos depois da destruição do primeiro templo.", "origem": "projeto antigo, revista"},
+  {"id": "n05", "v": 22, "texto": "Rei da Assíria: título antigo, dado ao rei da Pérsia, senhor dos antigos territórios assírios.", "origem": "projeto antigo"}
+ ],
+ "comentarios": {}
+}
