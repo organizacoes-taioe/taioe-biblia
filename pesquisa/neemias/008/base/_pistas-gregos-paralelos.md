@@ -1,0 +1,6 @@
+# Pistas (gregos-paralelos)
+
+- o sétimo mês e a Lei (Esd 3,1-6; 7,6-10). Base já existente em pesquisa/esdras/<ccc>/base/: Esd 3: 5 gregos (obras-crisostomo-passagens, obras-origenes-passagens, padres-atanasio-passagens, pseudo-atanasio-synopsis-esdras, teodoreto-teodoreto-passagens), 1 orientais (aphrahat-demonstration-19-esdras); Esd 7: 5 gregos (obras-crisostomo-passagens, obras-origenes-passagens, padres-atanasio-passagens, pseudo-atanasio-synopsis-esdras, teodoreto-teodoreto-passagens), 0 orientais (—). Os gregos e os orientais de lá valem aqui; NÃO foram copiados.
+- a festa das Tendas (Lv 23,33-43), citada em Ne 8,14-15. Base já existente em pesquisa/levitico/<ccc>/base/: Lv 23: 4 gregos (cirilo-de-adoratione-levitico, origenes-escolios-gregos-levitico, procopio-commentarii-in-leviticum, teodoreto-quaestiones-in-leviticum), 0 orientais (—). Os gregos e os orientais de lá valem aqui; NÃO foram copiados.
+- a leitura da Lei na festa (Dt 31,10-13). Base já existente em pesquisa/deuteronomio/<ccc>/base/: Dt 31: SEM pasta de base. Os gregos e os orientais de lá valem aqui; NÃO foram copiados.
+- 1 Esdras 9,37-55 (= Ne 8,1-12, a leitura da Lei por Esdras: livro apócrifo, o «Esdras A») e a lenda de 4 Esd 14 (Esdras restaura os livros): ambos SEM base nesta pasta. Gregos úteis: a Synopsis do Pseudo-Atanásio (ne-gregos-synopsis).

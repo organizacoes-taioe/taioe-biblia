@@ -1,0 +1,5 @@
+# Pistas (gregos-paralelos)
+
+- a dedicação do templo (Esd 6,16-18) e os cantores e levitas (Esd 3,10-11). Base já existente em pesquisa/esdras/<ccc>/base/: Esd 3: 5 gregos (obras-crisostomo-passagens, obras-origenes-passagens, padres-atanasio-passagens, pseudo-atanasio-synopsis-esdras, teodoreto-teodoreto-passagens), 1 orientais (aphrahat-demonstration-19-esdras); Esd 6: 4 gregos (obras-crisostomo-passagens, obras-origenes-passagens, padres-atanasio-passagens, pseudo-atanasio-synopsis-esdras), 1 orientais (aphrahat-demonstration-19-esdras). Os gregos e os orientais de lá valem aqui; NÃO foram copiados.
+- a purificação e o louvor com instrumentos (2 Cr 29,25-30), que Ne 12,27 evoca. Base já existente em pesquisa/2cronicas/<ccc>/base/: 2 Cr 29: 2 gregos (procopio-commentarii-in-paralipomena, teodoreto-quaestiones-in-paralipomena), 1 orientais (aphrahat-demonstration-23-2cronicas). Os gregos e os orientais de lá valem aqui; NÃO foram copiados.
+- Sl 30(29) (título: «cântico para a dedicação do templo») e Sl 118(117): os Padres gregos os leem em dedicações de muralhas e templos; ver os arquivos dos salmos, se houver.
