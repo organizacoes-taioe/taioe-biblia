@@ -1,0 +1,100 @@
+{
+ "livro": "neemias",
+ "cap": 9,
+ "estado": "em revisão",
+ "atualizado": "2026-12-19",
+ "trechos": [
+  {"id": "1", "titulo": "A confissão dos pecados", "de": 1},
+  {"id": "2", "titulo": "A oração dos levitas: as maravilhas de Deus", "de": 5},
+  {"id": "3", "titulo": "A rebeldia do povo e a misericórdia de Deus", "de": 16},
+  {"id": "4", "titulo": "A súplica", "de": 32}
+ ],
+ "texto": [
+  {"s": "A confissão dos pecados"},
+  {"v": 1, "t": "No vigésimo quarto dia do mesmo mês, os filhos de Israel reuniram-se para um jejum, vestidos de saco e com terra sobre a cabeça."},
+  {"v": 2, "t": "Os da raça de Israel separaram-se de todos os estrangeiros; puseram-se de pé e confessaram os seus pecados e as iniquidades de seus pais."},
+  {"v": 3, "t": "Levantaram-se, cada um no seu lugar, e leram no livro da lei do Senhor seu Deus durante a quarta parte do dia; e durante outra quarta parte confessavam os pecados e se prostravam diante do Senhor seu Deus."},
+  {"v": 4, "t": "Sobre o estrado dos levitas estavam de pé Jesua, Bani, Cadmiel, Sebanias, Buni, Serebias, Bani e Canani, e clamaram em alta voz ao Senhor seu Deus."},
+  {"s": "A oração dos levitas: as maravilhas de Deus"},
+  {"v": 5, "l": ["Os levitas Jesua, Cadmiel, Bani, Hasabnias, Serebias, Hodias, Sebanias e Fetaías disseram:", "Levantai-vos, bendizei o Senhor vosso Deus,", "desde sempre e para sempre!", "E bendigam o teu nome glorioso,", "exaltado acima de toda bênção e louvor."]},
+  {"v": 6, "l": ["Só tu és o Senhor;", "tu fizeste os céus, os céus dos céus", "e todo o seu exército,", "a terra e tudo o que ela contém, os mares e tudo o que neles há;", "tu dás a vida a todos eles,", "e o exército do céu te adora."]},
+  {"v": 7, "l": ["Tu és o Senhor Deus, que escolheste Abrão,", "o tiraste de Ur dos caldeus", "e lhe deste o nome de Abraão."]},
+  {"v": 8, "l": ["Achaste o seu coração fiel diante de ti", "e fizeste com ele a aliança,", "para dar a terra do cananeu, do heteu e do amorreu,", "do ferezeu, do jebuseu e do gergeseu,", "para dá-la à sua descendência;", "e cumpriste a tua palavra,", "porque és justo."]},
+  {"v": 9, "l": ["Viste a aflição de nossos pais no Egito", "e ouviste o seu clamor junto ao mar Vermelho."], "np": 1},
+  {"v": 10, "l": ["Fizeste sinais e prodígios contra o faraó,", "contra todos os seus servos e todo o povo da sua terra,", "porque sabias que tinham agido com arrogância contra eles;", "e fizeste para ti um nome, como ainda hoje."]},
+  {"v": 11, "l": ["Abriste o mar diante deles,", "e passaram pelo meio do mar a pé enxuto;", "mas lançaste nas profundezas os seus perseguidores,", "como uma pedra nas águas impetuosas."]},
+  {"v": 12, "l": ["Com uma coluna de nuvem os guiaste de dia,", "e com uma coluna de fogo de noite,", "para iluminar o caminho por onde deviam andar."]},
+  {"v": 13, "l": ["Desceste sobre o monte Sinai", "e falaste com eles do céu;", "deste-lhes normas justas", "e leis verdadeiras, estatutos e mandamentos bons."]},
+  {"v": 14, "l": ["Deste-lhes a conhecer o teu santo sábado,", "e lhes prescreveste mandamentos, estatutos e uma lei", "por meio de Moisés, teu servo."]},
+  {"v": 15, "l": ["Deste-lhes pão do céu na sua fome", "e fizeste sair água da rocha na sua sede;", "e lhes disseste que entrassem e possuíssem a terra", "que tinhas jurado, de mão erguida, dar-lhes."]},
+  {"s": "A rebeldia do povo e a misericórdia de Deus"},
+  {"v": 16, "l": ["Mas eles, os nossos pais, agiram com arrogância,", "endureceram a cerviz e não ouviram os teus mandamentos."]},
+  {"v": 17, "l": ["Recusaram-se a ouvir", "e não se lembraram das maravilhas que fizeste por eles;", "endureceram a cerviz", "e escolheram um chefe", "para voltar, na sua rebeldia, à sua escravidão.", "Mas tu és um Deus que perdoa, clemente e misericordioso,", "lento para a ira e rico em misericórdia, e não os abandonaste."]},
+  {"v": 18, "l": ["E mesmo quando fizeram para si um bezerro de metal fundido", "e disseram: Este é o teu Deus,", "que te tirou do Egito,", "e cometeram grandes blasfêmias,"]},
+  {"v": 19, "l": ["tu, na tua grande misericórdia,", "não os abandonaste no deserto:", "a coluna de nuvem não se afastou deles de dia,", "para guiá-los no caminho,", "nem a coluna de fogo de noite,", "para iluminar o caminho por onde deviam andar."]},
+  {"v": 20, "l": ["Deste-lhes o teu bom espírito para os instruir,", "não recusaste o teu maná à sua boca", "e lhes deste água na sua sede."]},
+  {"v": 21, "l": ["Durante quarenta anos os sustentaste no deserto,", "e nada lhes faltou;", "as suas vestes não se gastaram,", "e os seus pés não incharam."]},
+  {"v": 22, "l": ["Deste-lhes reinos e povos", "e os repartiste por regiões;", "possuíram a terra de Seon, a terra do rei de Hesbon,", "e a terra de Og, rei de Basã."], "np": 1},
+  {"v": 23, "l": ["Multiplicaste os seus filhos como as estrelas do céu", "e os levaste à terra da qual tinhas dito a seus pais", "que nela entrariam para possuí-la."]},
+  {"v": 24, "l": ["Os filhos entraram e possuíram a terra;", "humilhaste diante deles os habitantes da terra, os cananeus,", "e os entregaste nas suas mãos,", "com os seus reis e os povos da terra,", "para que fizessem deles o que quisessem."]},
+  {"v": 25, "l": ["Tomaram cidades fortificadas e uma terra fértil,", "e possuíram casas cheias de toda espécie de bens,", "cisternas já cavadas, vinhas, olivais", "e árvores frutíferas em abundância.", "Comeram, saciaram-se, engordaram", "e deleitaram-se na tua grande bondade."]},
+  {"v": 26, "l": ["Mas foram desobedientes e revoltaram-se contra ti,", "lançaram a tua lei para trás das costas,", "mataram os teus profetas,", "que os advertiam para os fazer voltar a ti,", "e cometeram grandes blasfêmias."], "np": 1},
+  {"v": 27, "l": ["Então os entregaste nas mãos dos seus inimigos,", "que os oprimiram;", "e no tempo da sua angústia clamaram a ti,", "e tu os ouviste do céu", "e, na tua grande misericórdia, lhes deste salvadores,", "que os livraram das mãos dos seus inimigos."]},
+  {"v": 28, "l": ["Mas, logo que tinham descanso, voltavam", "a fazer o mal diante de ti;", "e tu os abandonavas nas mãos dos seus inimigos,", "que os dominavam.", "Eles voltavam a clamar a ti,", "e tu os ouvias do céu", "e, na tua misericórdia, os livraste muitas vezes."]},
+  {"v": 29, "l": ["Tu os advertiste, para reconduzi-los à tua lei;", "mas eles agiram com arrogância e não ouviram os teus mandamentos,", "pecaram contra as tuas normas, que dão a vida a quem as pratica, e voltaram as costas rebeldes,", "endureceram a cerviz e não quiseram ouvir."]},
+  {"v": 30, "l": ["Tiveste paciência com eles durante muitos anos", "e os advertiste pelo teu espírito,", "por meio dos teus profetas; mas não quiseram ouvir;", "e os entregaste nas mãos dos povos das terras."]},
+  {"v": 31, "l": ["Mas, na tua grande misericórdia,", "não os aniquilaste", "nem os abandonaste,", "porque és um Deus clemente e misericordioso."]},
+  {"s": "A súplica"},
+  {"v": 32, "l": ["E agora, nosso Deus, Deus grande, forte e temível,", "que guardas a aliança e a misericórdia,", "não tenhas por pouca coisa toda a aflição", "que caiu sobre nós, sobre os nossos reis, os nossos chefes,", "os nossos sacerdotes, os nossos profetas,", "os nossos pais e todo o teu povo,", "desde o tempo dos reis da Assíria até hoje."]},
+  {"v": 33, "l": ["Tu foste justo em tudo o que nos aconteceu,", "porque agiste com fidelidade,", "enquanto nós agimos com impiedade."]},
+  {"v": 34, "l": ["Os nossos reis, os nossos chefes, os nossos sacerdotes e os nossos pais", "não praticaram a tua lei", "nem atenderam aos teus mandamentos e aos teus testemunhos,", "com que os advertias."]},
+  {"v": 35, "l": ["Mesmo no seu reino, no meio dos muitos bens que lhes deste,", "na terra vasta e fértil", "que puseste diante deles,", "não te serviram nem se converteram das suas más obras."]},
+  {"v": 36, "l": ["Eis que hoje somos escravos;", "e na terra que deste a nossos pais,", "para comerem os seus frutos e os seus bens, eis que somos escravos."]},
+  {"v": 37, "l": ["Os seus ricos produtos são para os reis", "que puseste sobre nós por causa dos nossos pecados;", "eles dominam sobre os nossos corpos e sobre o nosso gado", "como lhes agrada,", "e estamos em grande angústia."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 3, "texto": "A quarta parte do dia: umas três horas.", "origem": "revista do projeto antigo"},
+  {"id": "n03", "v": 6, "texto": "O exército do céu: os astros, e também os anjos.", "origem": "revista do projeto antigo"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "penitencia",
+     "titulo": "Jejum, saco e terra: a confissão dos próprios pecados e dos pecados dos pais",
+     "versiculos": [1, 2, 3],
+     "itens": [
+      {"id": "lapide-nehemiam-9-1-os-tres-sinais-da-penitencia", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Neemias, ou ao livro II de Esdras (Commentaria in Nehemiam, sive lib. II Esdrae)", "passagem": "sobre Ne 9,1 («Et humus super eos») (Lyon, Pelagaud, t. II, p. 822 (conferido na imagem do archive.org, n829; página impressa = imagem − 7))", "texto": "«E terra sobre a cabeça» (isto é, pó e cinza). Observa aqui os três atos da penitência, que são também símbolos. O primeiro é espalhar cinza sobre a cabeça, como quem confessa que somos vis e cinzas, porque fomos formados do pó e voltaremos ao pó, segundo as palavras de Gn 3,19: «Tu és pó e ao pó voltarás». O segundo é o jejum público e solene. O terceiro é o saco, isto é, o cilício.", "link": "https://archive.org/details/commentariainscr02lapi", "original": "Et humus (id est pulvis et cinis) super eos.] Nota hic tria pœnitentiæ officia, æque ac Symbola. Primum est, caput aspergere cinere, quasi confitendo quod viles et cinerei sumus, utpote ex cinere formati et in cinerem rediturï, juxta illud Genes. 3. 19: Pulvis es et in pulverem reverteris. Secundum est, publicum et solemne jejunium. Tertium, saccus, sive cilicium."},
+      {"id": "beda-ne-9-1-3-jejum-confissao-e-as-horas-de-leitura", "autor": "São Beda, o Venerável", "sobre": "monge (c. 673–735), Doutor da Igreja", "obra": "Exposição alegórica sobre Esdras e Neemias (Allegorica expositio in Esdram et Nehemiam), livro III, cap. 28", "passagem": "sobre Ne 9,1-3 (PL 91, 908A–C)", "texto": "«“Os filhos de Israel reuniram-se com jejum e saco”, etc. É de notar a devoção do povo corrigido depois do cativeiro: concluída devidamente a solenidade mandada pela lei do Senhor, com um único dia de intervalo reuniram-se logo, por própria vontade, em jejum e penitência, e puseram diligentemente em prática o que tinham ouvido nos dias de santas leituras e de alegria, separando-se de espírito e de corpo da convivência dos que se mostram alheios ao Senhor e ao seu culto, para que não caíssem de novo, pela companhia e pelo exemplo dos réprobos, nos males do cativeiro e da aflição. […] Quem não admiraria que aquele povo tivesse tão grande zelo de piedade: quatro vezes ao dia, isto é, de manhã cedo, à terceira hora, à sexta e à nona, horas em que se devia vagar à oração e à salmodia, entregava-se à audição da lei divina, a fim de que, renovada a mente em Deus, voltasse mais pura e devota a implorar a sua misericórdia; e também quatro vezes à noite, sacudido o torpor do sono, se levantavam para confessar os pecados e pedir perdão. Creio que desse exemplo nasceu na Igreja o costume de que, em cada hora da salmodia do dia, se diga de cor uma leitura do Antigo ou do Novo Testamento, para todos os que ouvem; e assim, confirmados pelas palavras dos apóstolos ou dos profetas, dobrem os joelhos para insistir na oração.»", "link": "https://mlat.uzh.ch/browser/cps_2.Beda.AlExInE", "original": "Convenerunt filii Israel in jejunio et saccis, etc. Notanda devotio correcti post captivitatem populi, ut completa rite solemnitate quae per legem Domini mandata est, uno tantum intermisso die, mox in jejunio et in poenitentia ipsi sua sponte convenirent, et quod diebus lectionum sanctarum ac laetitiae gerendum audierant, diligenter ex tempore gererent, separando scilicet seipsos et mente et corpore a consortio eorum qui alieni a Domino esse, et ab ejus cultura comprobantur, ne rursus per societatem et exempla reproborum inciderent in mala captivitatis et aerumnae [...] Quis enim non miretur populum tam eximiam habuisse curam pietatis, ut quater in die, hoc est primo mane, tertia hora, sexta et nona, quibus orationi sive psalmodiae vacandum erat, auditui se legis divinae contraderent, quo, innovata in Deum mente, purior ac devotior ad deprecandam ejus misericordiam rediret; sed et in nocte quater, excusso torpore somni, ad confitenda peccata sua et postulandam veniam exsurgerent. Quo exemplo reor in Ecclesia morem inoluisse, ut per singulas diurnae psalmodiae horas lectio una de Veteri sive Novo Testamento cunctis audientibus ex corde dicatur; et sic apostolicis sive propheticis confirmati verbis, ad instantiam orationis genua flectant."},
+      {"id": "dionisio-nehemiae-9-2-confessar-os-pecados-dos-pais", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário ao segundo livro de Esdras, isto é, Neemias (Enarratio in Nehemiam, qui est Esdrae secundus)", "passagem": "sobre Ne 9,2 («Et steterunt, et confitebantur peccata sua, et iniquitates patrum suorum») (Colônia, 1551, p. 390 (conferido na imagem do archive.org, imagem 401; abreviaturas desfeitas))", "texto": "«De pé, confessavam os seus pecados e as iniquidades de seus pais», iniquidades que em grande parte tinham imitado; assim rezavam também pelos pais já mortos. Confessavam, porém, os seus pecados não pela confissão sacramental, como se faz na lei evangélica, mas diante de Deus ou publicamente diante do sacerdote, como era costume na Lei, conforme o que diz o Sl 32,5: «Disse: Confessarei ao Senhor, contra mim mesmo, a minha injustiça». Por isso também Salomão disse: «Quem esconde os seus crimes não prosperará; mas quem os confessa e os abandona alcançará misericórdia» (Pr 28,13).", "link": "https://archive.org/details/bub_gb_5Y9z9osxBkQC", "original": "[Et steterunt et confitebantur peccata sua, et iniquitates patrum suorum:] quas fuerunt magna ex parte imitati, sicque et pro patribus suis defunctis orabant. Confitebantur autem peccata sua non sacramentali confessione, sicut fit in evangelica lege, sed coram Deo seu publice coram sacerdote, prout moris fuit in lege, iuxta illud Psal. 31: Dixi, confitebor adversum me iniustitiam meam Domino. Unde et Salomon dixit: Qui abscondit scelera sua, non dirigetur. Qui autem confessus fuerit, et reliquerit ea, misericordiam consequetur."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "abraao",
+     "titulo": "«Achaste o seu coração fiel»: Abraão escolhido e firme na fé",
+     "versiculos": [7, 8],
+     "itens": [
+      {"id": "dionisio-nehemiae-9-7-8-abraao-coracao-fiel", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário ao segundo livro de Esdras, isto é, Neemias (Enarratio in Nehemiam, qui est Esdrae secundus)", "passagem": "sobre Ne 9,7-8 («Tu elegisti Abram»; «Et invenisti cor eius fidele coram te») (Colônia, 1551, pp. 390–391 (conferido na imagem do archive.org, imagens 401–402; abreviaturas desfeitas))", "texto": "«Tu escolheste Abrão»: pela predestinação desde a eternidade, e no tempo previamente ordenado o chamaste ao teu serviço e à terra prometida. […] «E achaste o seu coração fiel diante de ti», porque nas adversidades e nas prosperidades ele se apegou a ti com constância e permaneceu na fé até o fim, ele que, contra toda esperança, creu na esperança.", "link": "https://archive.org/details/bub_gb_5Y9z9osxBkQC", "original": "[Tu elegisti Abram] per praedestinationem ab aeterno, et tempore praeordinato vocasti eum ad tuum obsequium, atque ad terram promissam. [...] [Et invenisti cor eius fidele coram te.] Quia in adversis et prosperis tibi constanter adhaesit, et fuit in fide perpetuus, qui contra spem in spem credidit."}
+     ]
+    }
+   ]
+  },
+  "3": {
+   "temas": [
+    {
+     "id": "bom-espirito",
+     "titulo": "«Deste-lhes o teu bom espírito para os instruir»: o Espírito Santo antes de Cristo",
+     "versiculos": [20],
+     "itens": [
+      {"id": "cirilo-jerus-cat-16-28-o-bom-espirito-dado-aos-pais", "autor": "São Cirilo de Jerusalém", "sobre": "bispo de Jerusalém (c. 313–386), Doutor da Igreja", "obra": "Catequeses aos que vão ser iluminados (Κατηχήσεις φωτιζομένων), 16 (sobre o Espírito Santo)", "passagem": "Cat. 16, 28 (PG 33 (coluna não conferida))", "texto": "«E, como temos nos Paralipômenos, participaram do Espírito Santo Azarias, no tempo do rei Asa, e Oziel, no tempo do rei Josafá, e também outro Azarias, o que foi apedrejado. E Esdras diz: \"Deste-lhes também o teu bom espírito para os instruir.\" De Elias, que foi arrebatado, e de Eliseu, homens portadores do Espírito e operadores de prodígios, é claro, mesmo sem que o digamos, que estavam cheios do Espírito Santo.»", "link": "https://web.archive.org/web/2024id_/https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Jerusalem_PG%2033/Catecheses%20ad%20illuminandos.pdf", "original": "Καὶ ὡς ἐν παραλειπομένοις ἔχομεν, ἁγίου πνεύματος μετέσχον Ἀζαρίας μὲν ἐπὶ τοῦ Ἀσὰφ βασιλέως καὶ Ὀζιὴλ ἐπὶ Ἰωσαφὰτ βασιλέως, καὶ πάλιν ἄλλος Ἀζαρίας ὁ λιθασθείς. ὁ δὲ Ἔσδρας φησίν· καὶ τὸ πνεῦμά σου τὸ ἀγαθὸν ἔδωκας συνετίσαι αὐτούς. περὶ δὲ Ἠλία τοῦ ἀναληφθέντος καὶ Ἐλισσαίου τῶν πνευματοφόρων καὶ θαυματοποιῶν φανερὸν κἂν μὴ λέγωμεν, ὅτι πλήρεις ἦσαν ἁγίου πνεύματος."},
+      {"id": "newman-pps-2-19-ne-9-20-o-bom-espirito-instruir", "autor": "São John Henry Newman", "sobre": "cardeal (1801–1890), Doutor da Igreja", "obra": "Sermões paroquiais e simples (Parochial and Plain Sermons), vol. 2, sermão 19, «O Espírito que habita em nós» (The Indwelling Spirit)", "passagem": "sobre Ne 9,20, citado na versão inglesa «Authorized» (Londres, 1835 (Newman ainda era anglicano), pp. 218–219; texto do newmanreader.org)", "texto": "O Espírito Santo suplica ao homem desde o princípio. […] Do mesmo modo, quando Deus tomou para si um povo particular, o Espírito Santo quis estar especialmente presente junto dele. Diz Neemias: «Deste também o teu bom Espírito para os instruir», e Isaías: «Rebelaram-se e entristeceram o seu Espírito Santo» (Is 63,10).", "link": "https://www.newmanreader.org/works/parochial/volume2/sermon19.html", "original": "The Holy Spirit has from the beginning pleaded with man. [...] Again, when God took to Him a peculiar people, the Holy Spirit was pleased to be especially present with them. Nehemiah says, \"Thou gavest also Thy Good Spirit to instruct them,\" [Neh. ix. 20.] and Isaiah, \"They rebelled and vexed His Holy Spirit.\" [Isa. lxiii. 10.]"}
+     ]
+    }
+   ]
+  }
+ }
+}
