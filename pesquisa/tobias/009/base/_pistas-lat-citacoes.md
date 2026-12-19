@@ -1,0 +1,5 @@
+# Pistas (lat-citacoes)
+
+- Alcuinus — Epistolae, remissão de Migne «(Tob. IX, 11)» → Tb 9,11 (Vulgata de Jerônimo; conferir o versículo): «…eri vero patres, Noe, Abraham in saeculo, sed non a saeculo fuerunt: sicut omnes humani generis series in saeculo fuerunt, vel sunt, vel futurae sunt. In saeculum vero saeculi, futurum est saeculum, quod post hoc erit saeculum, quod et in saecula saeculorum» — https://mlat.uzh.ch/browser/cps_2.Alcuin.Episto163
+- Petrus Damianus — Epistolae, remissão de Migne «(Tob. IX)» → Tb 9 (Vulgata de Jerônimo; conferir o versículo): «…   ex nido birundinum dormienti illi callida stercora insisterent super oculos ejus, fieretque caecus» — https://mlat.uzh.ch/browser/cps_2.PetDam.Episto243
+- Ambrosius Mediolanensis — De fide, remissão de Migne «(Tobiae IX, 3)» → Tb 9,3 (Vulgata de Jerônimo; conferir o versículo): «…) 713: (Rom. VIII, 3)   eum qui mittitur, eo videlicet a quo mittitur; disce quod et minor majorem misit, et majores ad minores missi sunt. Nam et Tobias Raphaelem archangelum misit» — https://mlat.uzh.ch/browser/cps_2.AmbMed.DeFid

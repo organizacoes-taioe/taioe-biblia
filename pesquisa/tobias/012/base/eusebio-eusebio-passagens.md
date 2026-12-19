@@ -1,0 +1,16 @@
+# Eusébio de Cesareia: passagens sobre Tobias
+- Autor: Eusébio de Cesareia (c. 265–339)
+- Obra: Historia ecclesiastica
+- Passagem: Tb 12 (passagens que citam ou recordam o livro; capítulo atribuído por palavra-chave ou citação da LXX, a conferir; numeração da nossa tradução = Nova Vulgata)
+- Edição: PG 19–24 (marcas «NN.xxx» no texto = coluna)
+- Fonte: https://khazarzar.skeptik.net/pgm/PG_Migne/Eusebius%20Caesariensis_PG%2019-24/Historia%20ecclesiastica.pdf (fora do ar em 12/2026; cópia do Wayback Machine: http://web.archive.org/web/2024/http://khazarzar.skeptik.net/pgm/PG_Migne/Eusebius%20Caesariensis_PG%2019-24/Historia%20ecclesiastica.pdf)
+- Cobre: só 1 trecho(s) em que as obras citam ou recordam este capítulo (janelas em volta da palavra-chave ou da citação da LXX; não é comentário contínuo)
+- Oriental: sim
+- Língua: grc
+- Baixado: 2026-12-19, por pesquisa/ferramentas/base/tb-gregos-eusebio.py
+
+> Passagens de máquina: a janela em volta de cada ocorrência (entre «[…]» quando o corte é no meio da frase), achada por nome (Τωβίτ, Τωβίας, Ῥαφαήλ, Ἀσμοδαῖος, Σάρρα, Ῥαγουήλ, Γαβαήλ, Ἀχιάχαρος), por frase típica (ὃ μισεῖς μηδενὶ ποιήσῃς; ἐλεημοσύνη ἐκ θανάτου ῥύεται; μυστήριον βασιλέως) ou por citação da LXX (Tobias S, longo, e BA, breve). Nenhum Padre grego comentou Tobias seguidamente: são citações e alusões. Texto da «Ψηφιακή Πατρολογία» (Univ. do Egeu) da PG, domínio público; as marcas numéricas («5.118», «29.395») são páginas/colunas da edição; hifens e espaços no meio de palavras são da digitação. O capítulo é atribuído pelo conteúdo e pode estar errado; muito do que se acha (esmola que livra da morte, regra de ouro negativa, anjos, Raphael nas listas de arcanjos de Enoque) tem paralelos em Pr 10,2; 11,4; Eclo 3,30; 29,12; Mt 7,12; Lc 6,31; Ap 8,2 (ver _pistas-gregos-paralelos.md). Numeração: a nossa tradução segue o grego longo, com os versículos da Nova Vulgata.
+
+**[Historia ecclesiastica, ~pág./col. ?; achado por palavra-chave]**
+
+7.11.1 Περὶ δὲ τοῦ κατ' αὐτὸν διωγμοῦ σφοδρότατα πνεύσαντος οἷα σὺν ἑτέροις ὁ αὐτὸς διὰ τὴν εἰς τὸν τῶν ὅλων θεὸν εὐσέβειαν ὑπέστη, δηλώσουσιν αἱ αὐτοῦ φωναὶ ἃς πρὸς Γερμανὸν τῶν κατ' αὐτὸν ἐπισκόπων κακῶς ἀγορεύειν αὐτὸν πειρώμενον ἀποτεινόμενος, τοῦτον παρατίθεται τὸν τρόπον· 7.11.2 «εἰς ἀφροσύνην δὲ κινδυνεύω πολλὴν καὶ ἀναισθησίαν ὄντως ἐμπεσεῖν, εἰς ἀνάγκην συμβιβαζόμενος τοῦ διηγεῖσθαι τὴν θαυμαστὴν περὶ ἡμᾶς οἰκονομίαν τοῦ θεοῦ· ἀλλ' ἐπεὶ μυστήριον, φησίν, βασιλέως κρύψαι καλόν, τὰ δὲ ἔργα τοῦ θεοῦ ἀνακαλύπτειν ἔνδοξον, ὁμόσε χωρήσω τῇ Γερμανοῦ βίᾳ. 7.11.3 ἧκον πρὸς Αἰμιλιανόν, οὐ μόνος, ἠκολούθησαν δέ μοι συμπρεσβύτερός τέ μου Μάξιμος καὶ διά κονοι Φαῦστος Εὐσέβιος Χαιρήμων, καί τις τῶν ἀπὸ Ῥώμης παρόντων ἀδελφῶν ἡμῖν συνεισῆλθεν. 7.11.4 Αἰμιλιανὸς δὲ οὐκ εἶπέν μοι προηγουμένως «μὴ σύναγε». περιττὸν γὰρ τοῦτο ἦν αὐτῷ καὶ τὸ τελευταῖον, ἐπὶ τὸ πρῶτον ἀνατρέχοντι· οὐ γὰρ περὶ τοῦ μὴ συνάγειν ἑτέρους ὁ λόγος ἦν αὐτῷ, ἀλλὰ περὶ τοῦ μηδ' αὐτοὺς ἡμᾶς εἶναι Χριστιανούς, καὶ τούτου προσέταττεν πεπαῦσθαι, εἰ μεταβαλοίμην ἐγώ, καὶ τοὺς ἄλλους ἕψεσθαί μοι νομίζων. 7.11.5 ἀπεκρινάμην δὲ οὐκ ἀπεοικότως οὐδὲ μακρὰν τοῦ πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις, ἀλλ' ἄντικρυς διεμαρτυράμην ὅτι τὸν θεὸν τὸν ὄντα μόνον καὶ οὐδένα ἕτερον σέβω οὐδ' ἂν μεταθείμην οὐδὲ παυσαίμην ποτὲ Χριστιανὸς ὤν.

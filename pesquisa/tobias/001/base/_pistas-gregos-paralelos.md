@@ -1,0 +1,4 @@
+# Pistas (gregos-paralelos)
+
+- as dízimas e primícias de Tb 1,6-8 (Dt 14,22-29; 26,12-15; Nm 18). Base já existente em pesquisa/deuteronomio/<ccc>/base/: Dt 14: SEM pasta de base; Dt 26: SEM pasta de base. Os gregos e os orientais de lá valem aqui; NÃO foram copiados.
+- a impureza do contato com os mortos (Tb 2,9: Tobit se purifica depois de enterrar; Lv 21,1-4). Base já existente em pesquisa/levitico/<ccc>/base/: Lv 21: 3 gregos (cirilo-de-adoratione-levitico, procopio-commentarii-in-leviticum, teodoreto-quaestiones-in-leviticum), 0 orientais (—); Lv 22: 3 gregos (cirilo-de-adoratione-levitico, procopio-commentarii-in-leviticum, teodoreto-quaestiones-in-leviticum), 2 orientais (aphrahat-demonstration-12-levitico, aphrahat-demonstration-4-levitico). Os gregos e os orientais de lá valem aqui; NÃO foram copiados.

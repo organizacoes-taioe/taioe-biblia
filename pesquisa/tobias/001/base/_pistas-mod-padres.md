@@ -1,0 +1,3 @@
+# Pistas (mod-padres)
+
+- Padres: citações de «Tob.» SEM capítulo (conferir; podem ser de qualquer capítulo): Santo Isidoro, De ecclesiasticis officiis, PL 83, col. 0746A; Santo Isidoro, De ecclesiasticis officiis, PL 83, col. 0749B; São Cipriano, De oratione dominica, PL 4; São Cipriano, De oratione dominica, PL 4, col. 0540B; São Cipriano, Testimonia ad Quirinum [CSEL], PL 4, col. 109; São Cipriano, De bono patientiae, PL 4, col. 0621C; Ambrosiaster, Quaestiones veteris et novi testamenti [CSEL], PL 35, col. 360; Prudêncio, Carmina, PL 59, col. 0882A; São Zeno de Verona, Tractatus, PL 11, col. 0271C
