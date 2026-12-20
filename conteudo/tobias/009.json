@@ -1,0 +1,34 @@
+{
+ "livro": "tobias",
+ "cap": 9,
+ "estado": "em revisão",
+ "atualizado": "2026-12-20",
+ "trechos": [
+  {"id": "1", "titulo": "Rafael vai buscar o dinheiro", "de": 1}
+ ],
+ "texto": [
+  {"s": "Rafael vai buscar o dinheiro"},
+  {"v": 1, "t": "Então Tobias chamou Rafael e lhe disse:"},
+  {"v": 2, "t": "Irmão Azarias, toma contigo quatro servos e dois camelos, vai a Rages, à casa de Gabael, entrega-lhe o documento, recebe o dinheiro e traze Gabael contigo para a festa de casamento."},
+  {"v": 3, "t": "Tu sabes que meu pai está contando os dias; se eu me atrasar um só dia, vou deixá-lo muito triste."},
+  {"v": 4, "t": "Mas vês o juramento que Raguel fez, e não posso desprezar o seu juramento."},
+  {"v": 5, "t": "Rafael partiu com os quatro servos e os dois camelos para Rages, na Média, e hospedaram-se em casa de Gabael. Rafael entregou-lhe o seu documento e lhe contou que Tobias, filho de Tobit, tinha tomado por mulher a filha de Raguel, e que o convidava para a festa de casamento. Gabael levantou-se e contou-lhe os sacos, com os selos, e os carregaram.", "np": 1},
+  {"v": 6, "t": "Levantaram-se cedo, juntos, e foram à festa de casamento. Entraram em casa de Raguel e encontraram Tobias reclinado à mesa. Ele se levantou de um salto e o saudou; Gabael chorou, abençoou-o e lhe disse: Filho bom e excelente de um homem bom e excelente, justo e generoso nas esmolas! Que o Senhor te dê a bênção do céu, a ti e à tua mulher, ao teu pai e à mãe da tua mulher! Bendito seja Deus, porque vi Tobit, meu primo, neste que tanto se parece com ele!"}
+ ],
+ "notas": [],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "filho-de-um-homem-bom",
+     "titulo": "«Filho bom de um homem bom, justo e generoso»: a bênção de Gabael",
+     "versiculos": [6],
+     "itens": [
+      {"id": "lapide-tobiam-9-6-a-honra-do-filho-honra-o-pai-tb9-6", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Tobias (Commentaria in Tobiam)", "passagem": "cap. 9, vv. 9-10 (Vg) (Lyon, Pelagaud, t. II (OCR do archive.org; letras corrigidas só nos erros evidentes; não conferido na imagem))", "texto": "«“Que o Deus de Israel te abençoe, porque és filho de um homem excelente, e justo, e temente a Deus, e que dá esmolas; e que a bênção seja dita sobre a tua mulher e sobre os vossos pais.” […] Para que todos, vendo a vossa virtude e, por isso, a bênção e a prosperidade de Deus, vos abençoem ao desejar-vos bem, e digam: “Bendita Sara, que é esposa de um homem tão íntegro como Tobias; benditos os pais de ambos, que deixam depois de si filhos e filhas tão nobres.” Pois a honra e o louvor dos filhos são honra e louvor dos pais; e a desonra, assim como a honra, dos filhos recai sobre os pais.»", "link": "https://archive.org/details/commentariainscr02lapi", "original": "Benedicat te Deus Israel, quia filius es optimi viri, et justi, et timentis Deum, et eleemosynas facientis; et dicatur benedictio super uxorem tuam, et super parentes vestros. [...] ut omnes videntes vestram virtutem, ideoque Dei benedictionem et prosperitatem, vobis benedicendo apprecentur, et dicant: Benedicta Sara, quae tam probi viri Tobiae est uxor; benedicti sint parentes utriusque, qui tam ingenuos post se relinquunt filios et filias. Honor enim et laus filiorum est honor et laus parentum: nam dedecus, aeque ac decus filiorum, in parentes redundat."},
+      {"id": "escriva-cristo-que-passa-40-justo-e-caritativo-tb9-6", "autor": "São Josemaria Escrivá", "sobre": "presbítero (1902–1975), fundador do Opus Dei", "obra": "É Cristo que passa (Es Cristo que pasa), n. 40, «Na oficina de José»", "passagem": "n. 40 (escriva.org (original espanhol))", "texto": "«Por isso a Sagrada Escritura louva José, afirmando que era justo. E, na língua hebraica, justo quer dizer piedoso, servidor irrepreensível de Deus, cumpridor da vontade divina; outras vezes significa bom e caridoso com o próximo. Em uma palavra, o justo é aquele que ama a Deus e demonstra esse amor cumprindo os seus mandamentos e orientando toda a sua vida a serviço dos seus irmãos, os demais homens.»", "link": "https://escriva.org/es/es-cristo-que-pasa/40/", "original": "Por eso, la Escritura Santa alaba a José, afirmando que era justo. Y, en el lenguaje hebreo, justo quiere decir piadoso, servidor irreprochable de Dios, cumplidor de la voluntad divina; otras veces significa bueno y caritativo con el prójimo. En una palabra, el justo es el que ama a Dios y demuestra ese amor, cumpliendo sus mandamientos y orientando toda su vida en servicio de sus hermanos, los demás hombres."}
+     ]
+    }
+   ]
+  }
+ }
+}
