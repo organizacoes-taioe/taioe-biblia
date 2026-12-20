@@ -1,0 +1,42 @@
+{
+ "livro": "tobias",
+ "cap": 8,
+ "estado": "em preparo",
+ "atualizado": "2026-12-20",
+ "trechos": [
+  {"id": "1", "titulo": "A oração de Tobias e de Sara na noite de núpcias", "de": 1},
+  {"id": "2", "titulo": "A cova de Raguel e a ação de graças", "de": 9},
+  {"id": "3", "titulo": "A festa de casamento", "de": 19}
+ ],
+ "texto": [
+  {"s": "A oração de Tobias e de Sara na noite de núpcias"},
+  {"v": 1, "t": "Quando terminaram de comer e de beber, quiseram ir dormir; levaram o jovem e o introduziram no quarto."},
+  {"v": 2, "t": "Tobias lembrou-se das palavras de Rafael, tirou do saco que trazia o coração e o fígado do peixe e os pôs sobre as brasas do incenso."},
+  {"v": 3, "t": "O cheiro do peixe afastou o demônio, que fugiu para as regiões do alto Egito; Rafael foi atrás dele, amarrou-lhe ali os pés e o prendeu no mesmo instante."},
+  {"v": 4, "t": "Os pais saíram e fecharam a porta do quarto. Tobias levantou-se do leito e disse a Sara: Levanta-te, minha irmã! Oremos e supliquemos ao nosso Senhor que tenha misericórdia de nós e nos salve."},
+  {"v": 5, "t": "Ela se levantou, e começaram a orar e a suplicar ao Senhor que os salvasse. E ele começou a dizer: Bendito sejas tu, Deus de nossos pais, e bendito seja o teu nome por todos os séculos dos séculos! Que os céus e todas as tuas criaturas te bendigam por todos os séculos!", "np": 1},
+  {"v": 6, "t": "Tu criaste Adão e lhe deste Eva, sua mulher, como auxílio e amparo; e dos dois nasceu a raça humana. Tu disseste: Não é bom que o homem esteja só; façamos-lhe uma auxiliar semelhante a ele."},
+  {"v": 7, "t": "E agora, não é por luxúria que tomo esta minha irmã, mas com sinceridade. Tem piedade de mim e dela, e concede-nos envelhecer juntos."},
+  {"v": 8, "t": "E disseram juntos: Amém, amém!"},
+  {"s": "A cova de Raguel e a ação de graças"},
+  {"v": 9, "t": "E dormiram aquela noite. Raguel, porém, levantou-se, chamou os seus servos, e foram cavar uma cova."},
+  {"v": 10, "t": "Porque ele pensava: Talvez ele morra, e sejamos motivo de zombaria e de vergonha."},
+  {"v": 11, "t": "Quando acabaram de cavar a cova, Raguel voltou para casa, chamou sua mulher"},
+  {"v": 12, "t": "e disse-lhe: Manda uma das servas entrar para ver se ele está vivo; e, se estiver morto, vamos sepultá-lo sem que ninguém saiba."},
+  {"v": 13, "t": "Mandaram a serva, acenderam a lâmpada e abriram a porta; ela entrou e encontrou-os deitados, dormindo juntos."},
+  {"v": 14, "t": "A serva voltou e lhes anunciou que ele estava vivo e que não tinha acontecido nenhum mal."},
+  {"v": 15, "t": "Então bendisseram o Deus do céu, dizendo: Bendito sejas tu, ó Deus, com toda bênção pura! Que te bendigam por todos os séculos!", "np": 1},
+  {"v": 16, "t": "Bendito sejas, porque me alegraste: não me aconteceu o que eu temia, mas agiste conosco segundo a tua grande misericórdia."},
+  {"v": 17, "t": "Bendito sejas, porque tiveste compaixão de dois filhos únicos. Concede-lhes, Senhor, misericórdia e salvação, e faze que terminem a sua vida na alegria e na misericórdia."},
+  {"v": 18, "t": "Depois ordenou aos seus servos que enchessem a cova antes do amanhecer."},
+  {"s": "A festa de casamento"},
+  {"v": 19, "t": "E mandou à sua mulher que fizesse muitos pães; foi ao rebanho, trouxe dois bois e quatro carneiros e mandou prepará-los; e começaram os preparativos."},
+  {"v": 20, "t": "Chamou Tobias e lhe disse: Durante catorze dias não sairás daqui, mas ficarás aqui, comendo e bebendo comigo, e alegrarás a alma de minha filha, tão atormentada."},
+  {"v": 21, "t": "Toma a metade de tudo o que possuo e volta com saúde para a casa de teu pai; a outra metade será vossa quando eu e minha mulher morrermos. Coragem, meu filho! Eu sou teu pai, e Edna é tua mãe; somos teus e de tua irmã, de agora em diante e para sempre. Coragem, meu filho!"}
+ ],
+ "notas": [
+  {"id": "n01", "v": 3, "texto": "O deserto do Egito era tido como morada dos demônios.", "origem": "revista do projeto antigo"},
+  {"id": "n02", "v": 6, "texto": "A oração de Tobias e de Sara é uma das leituras da liturgia do matrimônio.", "origem": "revista do projeto antigo"}
+ ],
+ "comentarios": {}
+}

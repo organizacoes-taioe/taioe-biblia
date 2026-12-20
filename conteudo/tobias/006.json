@@ -1,0 +1,38 @@
+{
+ "livro": "tobias",
+ "cap": 6,
+ "estado": "em preparo",
+ "atualizado": "2026-12-20",
+ "trechos": [
+  {"id": "1", "titulo": "O peixe do rio Tigre", "de": 1},
+  {"id": "2", "titulo": "Rafael fala de Sara a Tobias", "de": 10}
+ ],
+ "texto": [
+  {"s": "O peixe do rio Tigre"},
+  {"v": 1, "t": "E ela parou de chorar."},
+  {"v": 2, "t": "O jovem partiu, e o anjo com ele; e o cão saiu com ele e foi com eles. Os dois foram andando, e a primeira noite os surpreendeu; e pararam junto ao rio Tigre.", "np": 1},
+  {"v": 3, "t": "O jovem desceu para lavar os pés no rio, e um grande peixe saltou da água e quis devorar-lhe o pé; e ele gritou."},
+  {"v": 4, "t": "O anjo lhe disse: Agarra-o e segura-o! O jovem agarrou o peixe e o tirou para a terra."},
+  {"v": 5, "t": "O anjo lhe disse: Abre o peixe, tira-lhe o fel, o coração e o fígado e guarda-os contigo, e joga fora as entranhas; porque o fel, o coração e o fígado dele são úteis como remédio."},
+  {"v": 6, "t": "O jovem abriu o peixe e recolheu o fel, o coração e o fígado; assou uma parte do peixe e a comeu, e salgou o resto. Depois os dois continuaram juntos o caminho, até chegarem perto da Média."},
+  {"v": 7, "t": "Então o jovem perguntou ao anjo: Irmão Azarias, que remédio há no coração, no fígado e no fel do peixe?", "np": 1},
+  {"v": 8, "t": "Ele respondeu: Quando se queimam o coração e o fígado do peixe diante de um homem ou de uma mulher atacados por um demônio ou por um espírito mau, todo ataque foge dele, e eles não voltam a ficar com ele nunca mais."},
+  {"v": 9, "t": "E o fel serve para untar os olhos de um homem que tem manchas brancas: sopra-se sobre as manchas, e ele fica curado."},
+  {"s": "Rafael fala de Sara a Tobias"},
+  {"v": 10, "t": "Quando entraram na Média e já se aproximavam de Ecbátana,"},
+  {"v": 11, "t": "Rafael disse ao jovem: Irmão Tobias! Ele respondeu: Aqui estou. Rafael continuou: Esta noite devemos ficar em casa de Raguel. É teu parente e tem uma filha chamada Sara;"},
+  {"v": 12, "t": "não tem filho nem outra filha, senão Sara, e tu és o parente mais próximo dela, com direito a tomá-la por mulher antes de todos os outros; e é justo que herdes os bens de seu pai. A moça é sensata, corajosa e muito bela, e o pai dela é um homem bom."},
+  {"v": 13, "t": "E acrescentou: É justo que a tomes. Ouve-me, irmão: esta noite falarei da moça ao pai dela, para que a peçamos para ti como esposa; e, quando voltarmos de Rages, celebraremos o casamento. Sei que Raguel não poderá recusá-la a ti, porque sabe que, se a desse a outro homem, incorreria na pena de morte, segundo a sentença do livro de Moisés; porque a ti, mais do que a qualquer outro, cabe receber a herança e a filha dele. E agora, irmão, ouve-me: esta noite falaremos desta moça e a pediremos em casamento para ti; e, quando voltarmos de Rages, iremos buscá-la e a levaremos conosco para a tua casa."},
+  {"v": 14, "t": "Então Tobias respondeu a Rafael: Irmão Azarias, ouvi dizer que ela já foi dada a sete maridos, e que eles morreram no quarto nupcial, de noite: quando se aproximavam dela, morriam. Ouvi também dizer que é um demônio que os mata;", "np": 1},
+  {"v": 15, "t": "e agora tenho medo, porque a ela ele não faz mal, mas mata quem quer aproximar-se dela. Sou filho único de meu pai; tenho medo de morrer e de fazer descer ao túmulo a vida de meu pai e de minha mãe, de tanta dor por mim. E eles não têm outro filho que os sepulte."},
+  {"v": 16, "t": "O anjo lhe disse: Não te lembras das recomendações de teu pai, que te mandou tomar uma mulher da casa de teu pai? Agora, ouve-me, irmão: não te preocupes com esse demônio, mas toma-a; e sei que esta noite ela te será dada como mulher."},
+  {"v": 17, "t": "Quando entrares no quarto, toma um pouco do fígado e do coração do peixe e põe-nos sobre as brasas do incenso. O cheiro se espalhará; o demônio o sentirá, fugirá e nunca mais aparecerá junto dela."},
+  {"v": 18, "t": "E, antes de vos unirdes, levantai-vos primeiro os dois, orai e suplicai ao Senhor do céu que vos conceda misericórdia e salvação. Não tenhas medo: ela te foi destinada desde sempre, tu a salvarás, e ela irá contigo; e creio que terás dela filhos, que serão para ti como irmãos. Não te preocupes. Quando Tobias ouviu as palavras de Rafael, que ela era sua irmã, da descendência da família de seu pai, amou-a muito, e o seu coração se prendeu a ela."}
+ ],
+ "notas": [
+  {"id": "n02", "v": 9, "texto": "A medicina popular do tempo usava o fel de peixe para tratar os olhos.", "origem": "revista do projeto antigo"},
+  {"id": "n03", "v": 13, "texto": "A Lei de Moisés mandava a filha herdeira casar-se dentro da tribo do pai (Números 36,6-9), mas não previa pena de morte para esse caso.", "origem": "revista do projeto antigo"},
+  {"id": "n04", "v": 18, "texto": "Irmã: parenta, do mesmo povo; era também o modo afetuoso de chamar a esposa.", "origem": "revista do projeto antigo", "apos": "sua irmã"}
+ ],
+ "comentarios": {}
+}
