@@ -1,7 +1,7 @@
 {
  "livro": "tobias",
  "cap": 7,
- "estado": "em preparo",
+ "estado": "em revisão",
  "atualizado": "2026-12-20",
  "trechos": [
   {"id": "1", "titulo": "Em casa de Raguel", "de": 1},
@@ -29,5 +29,19 @@
   {"v": 17, "t": "Coragem, minha filha! Que o Senhor do céu te dê alegria em lugar da tua tristeza. Coragem! E saiu."}
  ],
  "notas": [],
- "comentarios": {}
+ "comentarios": {
+  "2": {
+   "temas": [
+    {
+     "id": "raguel-diz-a-verdade",
+     "titulo": "«Vou dizer-te a verdade»: a honestidade de Raguel e o contrato de casamento",
+     "versiculos": [10, 11, 12, 13],
+     "itens": [
+      {"id": "ambrosio-deveres-3-16-tb7-10-11-raguel-diz-a-verdade", "autor": "Santo Ambrósio", "sobre": "bispo de Milão (c. 340–397), Doutor da Igreja", "obra": "Sobre os deveres dos ministros (De officiis ministrorum)", "passagem": "livro 3, cap. 16, nn. 96–97 (PL 16, 172BC)", "texto": "«Raguel mais que todos: por zelo da honestidade, quando lhe pediam a filha em casamento, não calava também os defeitos dela, para não parecer enganar com o silêncio quem a pedia. Assim, quando Tobias, filho de Tobit, pediu que lhe dessem a moça, ele respondeu que, pela lei, ela lhe cabia, como a parente próximo, mas que já a tinha dado a seis maridos, e todos eles tinham morrido. O homem justo temia mais pelos estranhos e preferia que a filha ficasse sem casar a que, por causa do casamento dela, outros corressem perigo. Quão brevemente ele resolve todas as questões dos filósofos! Aqueles discutem os defeitos das casas, se o vendedor deve ocultá-los ou revelá-los; este nosso julgou que nem os defeitos da filha deviam ser escondidos. E, sem dúvida, não era ele que desejava entregá-la: era pedido. Quanto ele é mais honesto do que eles, não podemos duvidar, se compararmos quanto mais excelente é a causa de uma filha do que o dinheiro de uma coisa à venda.»", "link": "https://mlat.uzh.ch/browser/cps_2.AmbMed.DeOfMi", "original": "Raguel praecipue, qui contemplatione honestatis, cum rogaretur ut filiam suam in conjugium daret, vitia quoque filiae non tacebat; ne circumvenire petitorem videretur tacendo. Itaque cum Tobis filius Tobis posceret ut sibi daretur puella, respondit lege quidem ipsi eam deberi tamquam propinquo, sed dedisse se eam jam sex viris, et omnes eos esse mortuos. Justus itaque vir plus alienis timebat, et malebat innuptam sibi manere filiam, quam propter nuptias ejus extraneos periclitari. Quam breviter absolvit omnes quaestiones philosophorum. Illi de vitiis tractant domorum, tegenda an prodenda a venditore videantur: noster iste nec filiae vitia celanda arbitratus est. Et certe non ipse affectabat ut eam traderet, sed rogabatur. Quanto utique iste honestior sit illis, dubitare non possumus, si conferamus quanto praestantior sit filiae causa, quam rei venalis pecunia."},
+      {"id": "lapide-tobiam-7-13-o-contrato-de-casamento-tb7-13", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Tobias (Commentaria in Tobiam)", "passagem": "cap. 7, v. 16 (Vg) (Lyon, Pelagaud, t. II (OCR do archive.org; letras corrigidas só nos erros evidentes; não conferido na imagem))", "texto": "«“Fizeram o contrato de casamento.” Fizeram um documento autêntico, no qual escreveram as condições e os pactos do matrimônio, a saber, as promessas, tanto do noivo como da noiva e de seus pais. Os pais não hesitaram em dar a filha Sara a Tobias, embora aterrados com a morte dos sete noivos: em parte porque Rafael o aconselhava com a gravidade, antes, com a majestade do rosto e das palavras, e garantia a segurança; em parte porque Deus os movia interiormente a realizar este casamento.»", "link": "https://archive.org/details/commentariainscr02lapi", "original": "Fecerunt conscriptionem conjugii. Fecerunt instrumentum authenticum, in quo conscripserunt conditiones et pacta conjugii, scilicet promissa tam sponsi quam sponsae ejusque parentum. Non dubitarunt parentes, licet territi nece septem sponsorum, dare Saram filiam Tobiae; tum quia Raphael vultus verborumque gravitate, imo majestate id suadebat, et securitatem spondebat; tum quia Deus eos interius ad connubium hoc peragendum incitabat."}
+     ]
+    }
+   ]
+  }
+ }
 }

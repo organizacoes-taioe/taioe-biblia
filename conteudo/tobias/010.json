@@ -1,7 +1,7 @@
 {
  "livro": "tobias",
  "cap": 10,
- "estado": "em preparo",
+ "estado": "em revisão",
  "atualizado": "2026-12-20",
  "trechos": [
   {"id": "1", "titulo": "A angústia dos pais", "de": 1},
@@ -27,5 +27,20 @@
  "notas": [
   {"id": "n01", "v": 7, "texto": "A cena passa de Nínive a Ecbátana no meio do versículo.", "origem": "revista do projeto antigo"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "ana-olha-o-caminho",
+     "titulo": "«Luz dos meus olhos»: Ana olha todos os dias o caminho, o amor que espera",
+     "versiculos": [4, 5, 7],
+     "itens": [
+      {"id": "lapide-tobiam-10-4-luz-dos-olhos-ana-chora-tb10-5", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Tobias (Commentaria in Tobiam)", "passagem": "cap. 10, v. 4 (Vg) (Lyon, Pelagaud, t. II (OCR do archive.org; letras corrigidas só nos erros evidentes; não conferido na imagem))", "texto": "«“Ai de mim, meu filho, por que te deixamos partir, luz dos nossos olhos?” O pai, com efeito, era cego, e a mãe, pela velhice, via mal; por isso o filho era para eles como os próprios olhos, para que por meio dele vissem, lessem e fizessem o que havia de ser visto, lido e feito.»", "link": "https://archive.org/details/commentariainscr02lapi", "original": "Heu, heu me, fili mi, ut quid te misimus peregrinari, lumen oculorum nostrorum? Pater enim erat caecus, mater prae senio caecutiebat: quare filius eis erat instar oculorum, ut per eum viderent, legerent, agerentque quae videnda, legenda, agenda erant. [...] Et solatium vitae nostrae: filii enim solantur senectutem parentum, ejusque miserias et acrumnas. Et spem posteritatis nostrae: erat enim unicus ille filius, a quo omnis familiae propagatio pendebat."},
+      {"id": "ambrosio-salmo-118-sermao-11-n9-tb10-7-ana-no-caminho", "autor": "Santo Ambrósio", "sobre": "bispo de Milão (c. 340–397), Doutor da Igreja", "obra": "Exposição do Salmo 118 (Expositio in psalmum David CXVIII)", "passagem": "sermão 11, n. 9 (PL 15, 1351C–1351D)", "texto": "«O que é desfalecerem os olhos? Falemos dos olhos do corpo, para entender os do espírito. Quando desejamos alguém e esperamos que venha, não dirigimos os olhos para o lugar de onde esperamos que venha? E assim, cansados de uma longa espera de cada dia, desfalecemos. Assim Ana, olhando para o caminho, vigiava com solícitas sentinelas a chegada do filho. Assim o profeta Davi, quando o filho corria do combate, pôs sentinelas na torre, e o pai zeloso queria saber como ele estava. Assim a esposa de tenra idade, do alto de um mirante à beira-mar, espera sem se cansar a chegada do marido: a toda nau que vê, pensa que nela vem navegando o esposo, e teme que outra se adiante a ter a graça de ver o amado, e que ela não possa dizer primeiro: “Eu te vejo, marido”, como Ana dizia ao filho: “Eu te vejo, meu filho; de agora em diante morrerei de bom grado”, sem sentir a dor da morte, pela doçura de ver quem tanto desejava.»", "link": "https://mlat.uzh.ch/browser/cps_2.AmbMed.ExInPsD", "original": "Quid est oculos deficere? De corporalibus dicamus, ut intelligamus de spiritalibus. Nonne quando aliquem desideramus, et speramus adfore, eo dirigimus oculos, unde speramus esse venturum? Itaque contenti diu quotidiana exspectatione deficimus. Sic Anna circumspiciens in viam, sollicitis adventum filii explorabat excubiis. Sic David propheta, currentem de praelio, positis in turre exploratoribus, interrogare de salute filii pater sedulus gestiebat. Sic tenerae uxor aetatis de specula littorali, indefessa exspectatione viri praestolatur adventum; ut quamcumque navim viderit, illic putet conjugem navigare, metuatque ne videndi gratiam dilecti alius antevertat, nec ipsa possit prima dicere: Video te, marite; sicut Anna dicebat ad filium: Video te, fili, amodo libentius moriar; mortis videlicet dolorem exoptati conspectus suavitate non sentiens."},
+      {"id": "ambrosio-salmo-118-sermao-11-n3-tb10-5-mae-que-espera", "autor": "Santo Ambrósio", "sobre": "bispo de Milão (c. 340–397), Doutor da Igreja", "obra": "Exposição do Salmo 118 (Expositio in psalmum David CXVIII)", "passagem": "sermão 11, n. 3 (PL 15, 1349AB)", "texto": "«Quanto mais longe está o que se deseja, tanto mais desfalece quem deseja. Desfalecer é, pois, lançar-se com todo o empenho rumo àquilo que se ama: pensa nisso, apega-se a isso, fala disso, e naquilo que recebeu para amar se derrama numa espécie de desfalecimento da alma. É como a mãe que espera a presença do filho, tal como esperava a mulher de Tobit o filho que andava em viagem: desfalecendo de desejo, em angústias, como que sem forças. […] Mas quanto mais o afeto se cansa, mais o amor cresce; e quanto mais tempo está ausente o que se deseja, tanto mais, pela força do amor, se inflamam os desejos de quem espera. A carne desfalece, mas o desejo se alimenta e aumenta.»", "link": "https://mlat.uzh.ch/browser/cps_2.AmbMed.ExInPsD", "original": "Itaque quanto longius est istud quod desideratur, tanto magis deficit qui desiderat. Id est ergo deficere; unumquemque in id totis studiis migrare quod diligat. Illud cogitat, illi adhaeret, illud personat, quod receperit diligendum, in id quadam animae defectione transfunditur; ut si mater filii exspectet praesentiam, quemadmodum exspectabat Tobiae uxor filium peregrinantem, deficiens a desiderio, et in angustiis constituta, et tamquam resoluta viribus. [...] Sed quo magis lassatur affectus, eo amplius amor crescit: et quo diutius abest qui desideratur, eo exspectantis desideria majore quadam vi amoris ignescunt. Caro deficit, sed cupiditas alitur et augetur."}
+     ]
+    }
+   ]
+  }
+ }
 }
