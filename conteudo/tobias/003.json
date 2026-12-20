@@ -1,0 +1,80 @@
+{
+ "livro": "tobias",
+ "cap": 3,
+ "estado": "em revisão",
+ "atualizado": "2026-12-19",
+ "trechos": [
+  {"id": "1", "titulo": "A oração de Tobit", "de": 1},
+  {"id": "2", "titulo": "A oração de Sara", "de": 7},
+  {"id": "3", "titulo": "Deus ouve as duas orações", "de": 16}
+ ],
+ "texto": [
+  {"s": "A oração de Tobit"},
+  {"v": 1, "t": "Com a alma cheia de tristeza, suspirei e chorei, e comecei a orar entre gemidos:"},
+  {"v": 2, "t": "Tu és justo, Senhor, e todas as tuas obras são justas; todos os teus caminhos são misericórdia e verdade, e tu julgas o mundo."},
+  {"v": 3, "t": "E agora, Senhor, lembra-te de mim e olha para mim; não me castigues pelos meus pecados e pelas minhas faltas, nem pelas de meus pais, que pecaram diante de ti,"},
+  {"v": 4, "t": "porque não obedecemos aos teus mandamentos; e tu nos entregaste ao saque, ao cativeiro e à morte, e fizeste de nós objeto de provérbio, de zombaria e de ultraje entre todas as nações por onde nos dispersaste."},
+  {"v": 5, "t": "E agora, são verdadeiros os teus muitos juízos, quando me tratas segundo os meus pecados, porque não cumprimos os teus mandamentos e não andamos na verdade diante de ti."},
+  {"v": 6, "t": "Agora, pois, faze de mim o que te agradar; manda que me seja tirado o espírito, para que eu desapareça da face da terra e me torne terra, porque para mim é melhor morrer do que viver, pois ouvi insultos injustos e a minha tristeza é grande. Manda, Senhor, que eu seja libertado desta aflição, deixa-me partir para a morada eterna e não desvies de mim o teu rosto, Senhor; porque para mim é melhor morrer do que ver tanta aflição na minha vida e ouvir insultos."},
+  {"s": "A oração de Sara"},
+  {"v": 7, "t": "No mesmo dia, aconteceu que Sara, filha de Raguel, que morava em Ecbátana, na Média, também ouviu insultos de uma das servas de seu pai,"},
+  {"v": 8, "t": "porque tinha sido dada em casamento a sete maridos, e o perverso demônio Asmodeu os matava antes que se unissem a ela, como se faz com as mulheres. A serva lhe disse: És tu que estrangulas os teus maridos! Já foste dada a sete maridos, e de nenhum deles levaste o nome!"},
+  {"v": 9, "t": "Por que nos castigas por causa dos teus maridos, se eles morreram? Vai com eles, e que nunca vejamos de ti filho nem filha!"},
+  {"v": 10, "t": "Naquele dia, ela ficou com a alma entristecida, chorou e subiu ao quarto de cima da casa de seu pai, com a intenção de se enforcar. Mas pensou de novo e disse: Não, para que não insultem meu pai e lhe digam: Tinhas uma filha única, muito querida, e ela se enforcou por causa das suas desgraças; e eu faria descer a velhice de meu pai, cheia de tristeza, à morada dos mortos. É melhor para mim não me enforcar, mas suplicar ao Senhor que me faça morrer, para não ouvir mais insultos na minha vida."},
+  {"v": 11, "t": "Na mesma hora, com as mãos estendidas para a janela, ela orou assim: Bendito sejas tu, Deus misericordioso, e bendito seja para sempre o teu nome! Que todas as tuas obras te bendigam para sempre!"},
+  {"v": 12, "t": "E agora, Senhor, para ti voltei o meu rosto e os meus olhos."},
+  {"v": 13, "t": "Manda que eu seja tirada da terra, para que não ouça mais insultos."},
+  {"v": 14, "t": "Tu sabes, Senhor, que estou pura de toda impureza com homem,"},
+  {"v": 15, "t": "e que não desonrei o meu nome nem o nome de meu pai na terra do meu cativeiro. Sou a filha única de meu pai; ele não tem outro filho que seja seu herdeiro, nem irmão, nem parente próximo, para quem eu deva guardar-me como esposa. Já perdi sete maridos; para que ainda viver? Mas, se não te agrada, Senhor, fazer-me morrer, escuta agora os insultos que ouço."},
+  {"s": "Deus ouve as duas orações"},
+  {"v": 16, "t": "Naquele momento, a oração dos dois foi ouvida diante da glória de Deus,"},
+  {"v": 17, "t": "e o anjo Rafael foi enviado para curar os dois: tirar as manchas brancas dos olhos de Tobit, para que visse com os seus olhos a luz de Deus; e dar Sara, filha de Raguel, como mulher a Tobias, filho de Tobit, e livrá-la do perverso demônio Asmodeu; porque a Tobias cabia o direito de tomá-la, antes de todos os que a quisessem. Naquele momento Tobit voltou do pátio para a sua casa, e Sara, filha de Raguel, desceu também do quarto de cima."}
+ ],
+ "notas": [
+  {"id": "n05", "v": 11, "texto": "Voltada para a janela: na direção de Jerusalém, como Daniel ao rezar no exílio.", "origem": "revista do projeto antigo"},
+  {"id": "n06", "v": 15, "texto": "Pela Lei, a filha herdeira devia casar-se dentro da família, para conservar a herança.", "origem": "revista do projeto antigo"},
+  {"id": "n07", "v": 17, "texto": "Rafael quer dizer «Deus cura».", "origem": "revista do projeto antigo"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "rezar-na-dor",
+     "titulo": "«Tu és justo, Senhor»: a oração que louva a Deus em plena dor",
+     "versiculos": [1, 2, 6],
+     "itens": [
+      {"id": "origenes-oratione-14-4-tb3-2-oracao-com-louvor", "autor": "Orígenes", "sobre": "mestre de Alexandria (c. 185–c. 254), escritor eclesiástico, não canonizado; texto da tradução latina de Rufino", "obra": "Sobre a oração (Περὶ εὐχῆς, De oratione)", "passagem": "cap. 14, 2-4 (PG 11 (Περὶ εὐχῆς, cap. 14; GCS 3, Koetschau))", "texto": "«Penso, portanto, que a súplica é a oração que sobe a Deus, com instância, da parte de quem carece de algo e quer obtê-lo; a prece, porém, é a oração que sobe, com louvor e com maior elevação, a respeito de bens maiores. […] Do segundo tipo, temos exemplo em Daniel: “E Azarias, de pé, orou assim e, abrindo a boca no meio do fogo, disse”; e em Tobit: “E eu orei com dor, dizendo: Tu és justo, Senhor, e todas as tuas obras; todos os teus caminhos são misericórdia e verdade, e tu julgas com juízo verdadeiro e justo para sempre.” Mas, como o texto de Daniel foi marcado com obelo, por não estar no hebraico, e como os da circuncisão contradizem o livro de Tobit, por não ser do Testamento, vou citar, do primeiro livro dos Reinos, a oração de Ana: “E ela orou ao Senhor e chorou muito. E fez um voto e disse: Senhor dos exércitos, se vires, se olhares para a humilhação da tua serva”, e o que segue.»", "link": "https://web.archive.org/web/2024/https://khazarzar.skeptik.net/pgm/PG_Migne/Origenes_PG%2011-17/De%20oratione.pdf", "original": "ἡγοῦμαι τοίνυν δέησιν μὲν εἶναι τὴν ἐλλείποντός τινι μεθ' ἱκεσίας περὶ τοῦ ἐκείνου τυχεῖν ἀναπεμπομένην εὐχὴν, τὴν δὲ προσευχὴν τὴν μετὰ δοξολογίας περὶ μειζόνων μεγαλοφυέστερον ἀναπεμπομένην ὑπό του [...] τοῦ δὲ δευτέρου ἐν τῷ Δανιήλ· «καὶ συστὰς Ἀζαρίας προσηύξατο οὕτως καὶ ἀνοίξας τὸ στόμα αὐτοῦ ἐν μέσῳ πυρὸς εἶπε,» καὶ ἐν τῷ Τωβήτ· «καὶ προσηυξάμην μετ' ὀδύνης λέγων· δίκαιος εἶ, κύριε, καὶ πάντα τὰ ἔργα σου, πᾶσαι αἱ ὁδοί σου ἐλεημοσύνη καὶ ἀλήθεια, καὶ κρίσιν ἀληθινὴν καὶ δικαίαν σὺ κρίνεις εἰς τὸν αἰῶνα.» ἐπεὶ δὲ τὸ μὲν ἐν τῷ Δανιὴλ ῥητὸν ὠβέλισαν, ὡς μὴ κείμενον ἐν τῷ Ἑβραϊκῷ, τῇ δὲ τοῦ Τωβὴτ βίβλῳ ἀντιλέγουσιν οἱ ἐκ περιτομῆς, ὡς μὴ ἐνδιαθήκῳ, παραθήσομαι ἐκ τῆς πρώτης τῶν Βασιλειῶν τὸ τῆς Ἄννης· «καὶ προσηύξατο πρὸς κύριον καὶ κλαυθμῷ ἔκλαυσε. καὶ ηὔξατο εὐχὴν καὶ εἶπε· κύριε τῶν δυνάμεων, ἐὰν ἐφοράσει ἐπίδῃς ἐπὶ τὴν ταπείνωσιν τῆς δούλης σου» καὶ τὰ ἑξῆς"},
+      {"id": "francisco-cotidie-2017-06-09-tb3-oracao-nos-maus-momentos", "autor": "Papa Francisco", "sobre": "papa (1936–2025)", "obra": "Meditação matutina na Casa Santa Marta: «Conselho para o fim de semana» (resumo do «L'Osservatore Romano»)", "passagem": "homilia de 9 de junho de 2017 (vatican.va)", "texto": "«“Sara pensa: ‘Se eu me enforcar, farei sofrer os meus pais?’; para e reza.” Por sua vez, “Tobit diz: ‘Esta é a minha vida, vamos em frente’, e reza”. Exatamente “esta”, explicou o Papa, “é a atitude que nos salva nos maus momentos: a oração”. E também “a paciência, porque os dois são pacientes com a própria dor”. E ainda “a esperança de que Deus nos ouça e faça passar estes maus momentos”.»", "link": "https://www.vatican.va/content/francesco/pt/cotidie/2017/documents/papa-francesco-cotidie_20170609_conselho-para-fim-de-semana.html", "original": "Mas «Sara pensa: “se eu me enforcar, farei sofrer os meus pais?”; para e reza». Por sua vez, «Tobit diz: “esta é a minha vida, vamos em frente” e reza». Exatamente «esta — explicou o Papa — é a atitude que nos salva nos maus momentos: a oração». Assim como «a paciência, porque ambos são pacientes com a própria dor». E inclusive «a esperança de que Deus nos ouça e faça passar estes maus momentos»."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "sara-no-mesmo-dia",
+     "titulo": "No mesmo dia, a aflição de Sara, que perdeu sete maridos",
+     "versiculos": [7, 8, 9],
+     "itens": [
+      {"id": "lapide-tobiam-3-7-as-duas-oracoes-no-mesmo-dia-tb3-7", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Tobias (Commentaria in Tobiam)", "passagem": "cap. 3, v. 7 (Vg) (Lyon, Pelagaud, t. II (OCR do archive.org; letras corrigidas só nos erros evidentes; não conferido na imagem))", "texto": "«“Aconteceu, pois, no mesmo dia que Sara...” Nota aqui a admirável providência de Deus para com os seus fiéis. Pois ele combinou o insulto sofrido por Tobit com o insulto sofrido por Sara, e a oração e o arrependimento de Tobit com a oração e o arrependimento de Sara, para que os dois fossem consolados por meio do casamento.»", "link": "https://archive.org/details/commentariainscr02lapi", "original": "Eadem itaque die contigit ut Sara. Nota hic miram Dei erga suos fideles providentiam. Combinavit enim calumniam Tobiae cum calumnia Sarae, ac orationem et compunctionem Tobiae cum oratione et compunctione Sarae, ut uterque consolaretur per mutuum conjugium."},
+      {"id": "joaopaulo2-audiencia-1984-06-27-sara-sete-maridos-tb3", "autor": "São João Paulo II", "sobre": "papa (1920–2005)", "obra": "Audiência geral de 27 de junho de 1984: o livro de Tobias (Audiencia general)", "passagem": "n. 2 (vatican.va, texto espanhol)", "texto": "«Lemos ali que Sara, filha de Raguel, tinha sido antes “dada a sete maridos”, mas todos morreram antes de unir-se a ela. Isso acontecera por obra do espírito maligno, e também o jovem Tobias tinha razões para temer uma morte semelhante. Assim, o amor de Tobias devia enfrentar desde o primeiro momento a prova da vida e da morte.»", "link": "https://www.vatican.va/content/john-paul-ii/es/audiences/1984/documents/hf_jp-ii_aud_19840627.html", "original": "Leemos allí que Sara, hija de Raguel, con anterioridad había \"sido dada a siete maridos\" (Tob 6, 13), pero todos murieron antes de unirse a ella. Esto había acaecido por obra del espíritu maligno y también el joven Tobías tenía razones para temer una muerte análoga. De este modo, el amor de Tobías debía afrontar desde el primer momento la prueba de la vida y de la muerte."}
+     ]
+    }
+   ]
+  },
+  "3": {
+   "temas": [
+    {
+     "id": "rafael-enviado-para-curar",
+     "titulo": "Rafael leva a Deus as duas orações e é enviado para curar",
+     "versiculos": [16, 17],
+     "itens": [
+      {"id": "origenes-oratione-11-1-tb3-16-rafael-leva-a-oracao", "autor": "Orígenes", "sobre": "mestre de Alexandria (c. 185–c. 254), escritor eclesiástico, não canonizado; texto da tradução latina de Rufino", "obra": "Sobre a oração (Περὶ εὐχῆς, De oratione)", "passagem": "cap. 11, 1 (PG 11 (Περὶ εὐχῆς, cap. 11; GCS 3, Koetschau))", "texto": "«Não é somente o sumo sacerdote que ora junto com os que oram de verdade, mas também os anjos “que estão no céu”, que se alegram “por um só pecador que se arrepende, mais do que por noventa e nove justos, que não precisam de arrependimento”, e as almas dos santos que já adormeceram. Isso se mostra quando Rafael oferece a Deus, em favor de Tobit e de Sara, um culto espiritual. Com efeito, depois da oração dos dois, diz a Escritura: “A oração de ambos foi ouvida diante da glória do grande Rafael, e ele foi enviado para curar os dois.” E o próprio Rafael, ao revelar que é anjo e que cumpria, por ordem de Deus, a sua missão junto aos dois, diz: “Quando oraste, tu e Sara, tua nora, eu apresentei o memorial da vossa oração diante do Santo.” E pouco depois: “Eu sou Rafael, um dos sete anjos que apresentam as orações dos santos e entram diante da glória do Santo.” E é segundo a palavra de Rafael que “a oração é boa, com jejum, esmola e justiça”.»", "link": "https://web.archive.org/web/2024/https://khazarzar.skeptik.net/pgm/PG_Migne/Origenes_PG%2011-17/De%20oratione.pdf", "original": "Οὐ μόνος δὲ ὁ ἀρχιερεὺς τοῖς γνησίως εὐχομένοις συνεύχεται ἀλλὰ καὶ οἱ «ἐν οὐρανῷ» χαίροντες ἄγγελοι «ἐπὶ ἑνὶ ἁμαρτωλῷ μετανοοῦντι ἢ ἐπὶ ἐνενήκοντα ἐννέα δικαίοις, οἳ οὐ χρείαν ἔχουσι μετανοίας,» αἵ τε τῶν προκεκοιμημένων ἁγίων ψυχαί. ἅτινα δηλοῦται, Ῥαφαὴλ μὲν προσφέροντος περὶ Τωβὴτ καὶ Σάῤῥας λογικὴν ἱερουργίαν τῷ θεῷ (μετὰ γὰρ τὴν εὐχὴν ἀμφοτέρων «εἰσηκούσθη,» φησὶν ἡ γραφὴ, «προσευχὴ ἀμφοτέρων ἐνώπιον τῆς δόξης τοῦ μεγάλου Ῥαφαὴλ, καὶ ἀπεστάλη ἰάσασθαι τοὺς δύο»· καὶ αὐτὸς δὲ ὁ Ῥαφαὴλ, φανερῶν ἑαυτοῦ ὡς ἀγγέλου τὴν κατὰ πρόσταγμα τοῦ θεοῦ πρὸς ἀμφοτέρους οἰκονομίαν, φησί· «καὶ νῦν ὅτε προσηύξω σὺ καὶ ἡ νύμφη σου Σάῤῥα, ἐγὼ προσήγαγον τὸ μνημόσυνον τῆς προσευχῆς ὑμῶν ἐνώπιον τοῦ ἁγίου,» καὶ μετ' ὀλίγα· «ἐγώ εἰμι Ῥαφαὴλ, εἷς τῶν ἑπτὰ ἀγγέλων, οἳ προσαναφέρουσι <τὰς προσευχὰς τῶν ἁγίων> καὶ εἰσπορεύονται ἐνώπιον τῆς δόξης τοῦ ἁγίου»· κατὰ τὸν λόγον γοῦν τοῦ Ῥαφαὴλ «ἀγαθὸν προσευχὴ μετὰ νηστείας καὶ ἐλεημοσύνης καὶ δικαιοσύνης») [...]"},
+      {"id": "beda-tobiam-rafael-medicina-de-deus-tb3-17", "autor": "São Beda, o Venerável", "sobre": "monge (c. 673–735), Doutor da Igreja", "obra": "Interpretação alegórica do livro de Tobias (Allegorica interpretatio in Tobiam)", "passagem": "sobre Tb 3,24-25 Vg (NV 3,16-17) (PL 91, 926D)", "texto": "«Foi enviado, pois, o santo anjo do Senhor, Rafael, nome que significa “medicina de Deus”, para libertar Tobit da cegueira e Sara do demônio. Também o Senhor foi enviado ao mundo, ele que disse de si mesmo: “Não são os sãos que precisam de médico, mas os doentes”, para redimir o povo judeu das trevas da incredulidade e os pagãos da servidão da idolatria. Dele disse o profeta: “E será chamado o seu nome Anjo do grande conselho.”»", "link": "https://mlat.uzh.ch/browser/cps_2.Beda.AlInInT", "original": "Missus est ergo angelus Domini sanctus Raphael, qui interpretatur medicina Dei, ut et Tobiam a caecitate, et Saram a daemonio liberaret. Missus est Dominus in mundum, qui de seipso ait, Non est opus valentibus medico, sed male habentibus; qui et populum Judaicum a tenebris perfidiae, et gentilitatem ab idololatriae servitute redimeret. De quo dixit propheta: Et vocabitur nomen ejus Magni consilii angelus."},
+      {"id": "bento16-ordenacao-2007-rafael-cura-tb3-17", "autor": "Bento XVI", "sobre": "papa (1927–2022)", "obra": "Homilia na ordenação episcopal de seis bispos, festa dos Arcanjos Miguel, Rafael e Gabriel", "passagem": "homilia de 29 de setembro de 2007 (vatican.va, tradução portuguesa oficial)", "texto": "«São Rafael nos é apresentado sobretudo no Livro de Tobias como o anjo a quem é confiada a tarefa de curar. […] Do arcanjo Rafael são referidas no Livro de Tobias duas tarefas emblemáticas de cura. Ele cura a comunhão perturbada entre o homem e a mulher. Cura o seu amor. Afasta os demônios que, sempre de novo, dilaceram e destroem esse amor. […] Em segundo lugar, o Livro de Tobias fala da cura dos olhos cegos.»", "link": "https://www.vatican.va/content/benedict-xvi/pt/homilies/2007/documents/hf_ben-xvi_hom_20070929_episc-ordinations.html", "original": "São Rafael é-nos apresentado sobretudo no Livro de Tobias como o Anjo ao qual é confiada a tarefa de curar. [...] Do Arcanjo Rafael são referidas no Livro de Tobias duas tarefas emblemáticas de cura. Ele cura a comunhão importunada entre homem e mulher. Cura o seu amor. Afasta os demónios que, sempre de novo, rasgam e destroem o seu amor. [...] Em segundo lugar, o Livro de Tobias fala da cura dos olhos cegos."}
+     ]
+    }
+   ]
+  }
+ }
+}
