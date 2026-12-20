@@ -1,116 +1,35 @@
 {
  "livro": "tobias",
  "cap": 14,
- "estado": "em preparo",
+ "estado": "em revisão",
  "atualizado": "2026-12-20",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "A morte de Tobit",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "O fim de Tobias",
-   "de": 12
-  }
+  {"id": "1", "titulo": "As últimas palavras e a morte de Tobit", "de": 1},
+  {"id": "2", "titulo": "O fim de Tobias", "de": 12}
  ],
  "texto": [
-  {
-   "s": "A morte de Tobit"
-  },
-  {
-   "v": 1,
-   "t": "Assim terminaram as palavras de ação de graças de Tobit. Ele morreu em paz, com cento e doze anos, e foi sepultado com honra em Nínive."
-  },
-  {
-   "v": 2,
-   "t": "Tinha sessenta e dois anos quando ficou cego; e, depois de recuperar a vista, viveu na prosperidade, deu esmolas e continuou a bendizer a Deus e a proclamar a sua grandeza."
-  },
-  {
-   "v": 3,
-   "t": "Quando estava para morrer, chamou seu filho Tobias e lhe deu estas instruções: Meu filho, toma os teus filhos",
-   "np": 1
-  },
-  {
-   "v": 4,
-   "t": "e foge para a Média, porque creio na palavra de Deus que Naum pronunciou contra Nínive: tudo o que disseram os profetas de Israel, enviados por Deus, acontecerá e cairá sobre a Assíria e sobre Nínive; tudo se cumprirá, e nada será diminuído de todas as suas palavras, mas tudo acontecerá no seu tempo. Na Média haverá mais segurança do que na Assíria e na Babilônia; porque eu sei e creio que tudo o que Deus disse acontecerá. Tudo se cumprirá, e nenhuma das suas palavras falhará. Os nossos irmãos que habitam na terra de Israel serão todos dispersos e levados cativos para longe desta terra tão boa. Toda a terra de Israel ficará deserta, Samaria e Jerusalém ficarão desertas, e a casa de Deus estará de luto, será incendiada e ficará deserta por algum tempo."
-  },
-  {
-   "v": 5,
-   "t": "Mas Deus terá de novo compaixão deles e os fará voltar para a terra de Israel; e reconstruirão a casa de Deus, mas não como a primeira, até que se complete o tempo das maldições. Depois disso, todos voltarão do cativeiro e reconstruirão Jerusalém com esplendor, e a casa de Deus será reconstruída nela, como anunciaram todos os profetas de Israel."
-  },
-  {
-   "v": 6,
-   "t": "E todas as nações da terra se converterão e temerão a Deus de verdade; abandonarão todos os seus ídolos, que as enganam com a sua mentira,"
-  },
-  {
-   "v": 7,
-   "t": "e bendirão o Deus eterno com justiça. Todos os filhos de Israel que forem salvos naqueles dias, lembrando-se de Deus com sinceridade, serão reunidos e virão a Jerusalém, e habitarão para sempre em segurança na terra de Abraão, que lhes será dada. Os que amam a Deus de verdade se alegrarão; mas os que praticam a iniquidade e o pecado desaparecerão de toda a terra."
-  },
-  {
-   "v": 8,
-   "t": "E agora, meus filhos, eu vos recomendo: servi a Deus de verdade e fazei o que lhe agrada. E ensinai os vossos filhos a praticar a justiça e a esmola, a lembrar-se de Deus e a bendizer o seu nome em todo tempo, com verdade e com todas as suas forças.",
-   "np": 1
-  },
-  {
-   "v": 9,
-   "t": "Agora, meu filho, sai de Nínive e não fiques aqui;"
-  },
-  {
-   "v": 10,
-   "t": "no dia em que tiveres sepultado tua mãe junto de mim, nesse mesmo dia não fiques mais no seu território. Porque vejo que há nela muita iniquidade, e nela se comete muita fraude, e ninguém se envergonha. Vê, meu filho, o que Nadab fez a Aicar, que o tinha criado: não o fez descer vivo para debaixo da terra? Mas Deus fez recair a desonra sobre ele: Aicar saiu para a luz, e Nadab entrou nas trevas eternas, porque tinha procurado matar Aicar. Por ter dado esmolas, Aicar escapou do laço mortal que Nadab lhe tinha armado, e Nadab caiu no laço da morte, que o destruiu."
-  },
-  {
-   "v": 11,
-   "t": "E agora, meus filhos, vede o que faz a esmola, e o que faz a iniquidade: ela mata. Mas eis que a minha alma desfalece! Deitaram-no no leito, e ele morreu; e foi sepultado com honra."
-  },
-  {
-   "s": "O fim de Tobias"
-  },
-  {
-   "v": 12,
-   "t": "Quando sua mãe morreu, Tobias sepultou-a junto de seu pai; depois partiu com a sua mulher para a Média e habitou em Ecbátana, com Raguel, seu sogro.",
-   "np": 1
-  },
-  {
-   "v": 13,
-   "t": "Cuidou com respeito da velhice deles e sepultou-os em Ecbátana, na Média; e herdou os bens da casa de Raguel e de Tobit, seu pai."
-  },
-  {
-   "v": 14,
-   "t": "Morreu com honra, aos cento e dezessete anos."
-  },
-  {
-   "v": 15,
-   "t": "Antes de morrer, viu e ouviu falar da ruína de Nínive, e viu os seus cativos levados para a Média por Assuero, rei da Média; e bendisse a Deus por tudo o que tinha feito aos habitantes de Nínive e da Assíria. Antes de morrer, alegrou-se por causa de Nínive e bendisse o Senhor Deus pelos séculos dos séculos."
-  }
+  {"s": "As últimas palavras e a morte de Tobit"},
+  {"v": 1, "t": "Assim terminaram as palavras de ação de graças de Tobit. Ele morreu em paz, com cento e doze anos, e foi sepultado com honra em Nínive."},
+  {"v": 2, "t": "Tinha sessenta e dois anos quando ficou cego; e, depois de recuperar a vista, viveu na prosperidade, deu esmolas e continuou a bendizer a Deus e a proclamar a sua grandeza."},
+  {"v": 3, "t": "Quando estava para morrer, chamou seu filho Tobias e lhe deu estas instruções: Meu filho, toma os teus filhos", "np": 1},
+  {"v": 4, "t": "e foge para a Média, porque creio na palavra de Deus que Naum pronunciou contra Nínive: tudo o que disseram os profetas de Israel, enviados por Deus, acontecerá e cairá sobre a Assíria e sobre Nínive; tudo se cumprirá, e nada será diminuído de todas as suas palavras, mas tudo acontecerá no seu tempo. Na Média haverá mais segurança do que na Assíria e na Babilônia; porque eu sei e creio que tudo o que Deus disse acontecerá. Tudo se cumprirá, e nenhuma das suas palavras falhará. Os nossos irmãos que habitam na terra de Israel serão todos dispersos e levados cativos para longe desta terra tão boa. Toda a terra de Israel ficará deserta, Samaria e Jerusalém ficarão desertas, e a casa de Deus estará de luto e será incendiada, por algum tempo."},
+  {"v": 5, "t": "Mas Deus terá de novo compaixão deles e os fará voltar para a terra de Israel; e reconstruirão a casa de Deus, mas não como a primeira, até que se completem os tempos. Depois disso, todos voltarão do cativeiro e reconstruirão Jerusalém com esplendor, e a casa de Deus será reconstruída nela, como anunciaram todos os profetas de Israel."},
+  {"v": 6, "t": "E todas as nações da terra se converterão e temerão a Deus de verdade; abandonarão todos os seus ídolos, que as enganam com a sua mentira,"},
+  {"v": 7, "t": "e bendirão o Deus eterno com justiça. Todos os filhos de Israel que forem salvos naqueles dias, lembrando-se de Deus com sinceridade, serão reunidos e virão a Jerusalém, e habitarão para sempre em segurança na terra de Abraão, que lhes será dada. Os que amam a Deus de verdade se alegrarão; mas os que praticam a iniquidade e o pecado desaparecerão de toda a terra."},
+  {"v": 8, "t": "E agora, meus filhos, eu vos recomendo: servi a Deus de verdade e fazei o que lhe agrada. E ensinai os vossos filhos a praticar a justiça e a esmola, a lembrar-se de Deus e a bendizer o seu nome em todo tempo, com verdade e com todas as suas forças.", "np": 1},
+  {"v": 9, "t": "Agora, meu filho, sai de Nínive e não fiques aqui;"},
+  {"v": 10, "t": "no dia em que tiveres sepultado tua mãe junto de mim, nesse mesmo dia não fiques mais no seu território. Porque vejo que há nela muita iniquidade, e nela se comete muita fraude, e ninguém se envergonha. Vê, meu filho, o que Nadab fez a Aicar, que o tinha criado: não o fez descer vivo para debaixo da terra? Mas Deus fez recair a desonra sobre ele: Aicar saiu para a luz, e Nadab entrou nas trevas eternas, porque tinha procurado matar Aicar. Por ter dado esmolas, Aicar escapou do laço mortal que Nadab lhe tinha armado, e Nadab caiu no laço da morte, que o destruiu."},
+  {"v": 11, "t": "E agora, meus filhos, vede o que faz a esmola, e o que faz a iniquidade: ela mata. Mas eis que a minha alma desfalece! Deitaram-no no leito, e ele morreu; e foi sepultado com honra."},
+  {"s": "O fim de Tobias"},
+  {"v": 12, "t": "Quando sua mãe morreu, Tobias sepultou-a junto de seu pai; depois partiu com a sua mulher para a Média e habitou em Ecbátana, com Raguel, seu sogro."},
+  {"v": 13, "t": "Cuidou com respeito da velhice deles e sepultou-os em Ecbátana, na Média; e herdou os bens da casa de Raguel e de Tobit, seu pai."},
+  {"v": 14, "t": "Morreu com honra, aos cento e dezessete anos."},
+  {"v": 15, "t": "Antes de morrer, viu e ouviu falar da ruína de Nínive, e viu os seus cativos levados para a Média por Aquiacar, rei da Média; e bendisse a Deus por tudo o que tinha feito aos habitantes de Nínive e da Assíria. Antes de morrer, alegrou-se por causa de Nínive e bendisse o Senhor Deus pelos séculos dos séculos."}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 4,
-   "texto": "Naum: assim a Nova Vulgata, com o grego do códice Sinaítico; outros manuscritos dizem Jonas. O profeta Naum anunciou a queda de Nínive, que aconteceu em 612 antes de Cristo.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 5,
-   "texto": "O autor conhece o segundo templo, mais modesto que o de Salomão (Esdras 3,12; Ageu 2,3), e espera para o fim dos tempos um templo glorioso.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 10,
-   "texto": "Alusão à história de Aicar (1,21): traído pelo sobrinho, que o fez encerrar num túmulo, o sábio foi salvo, e o traidor pereceu.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n04",
-   "v": 15,
-   "texto": "Assuero é aqui provavelmente Ciaxares, rei dos medos, que destruiu Nínive com os babilônios em 612 antes de Cristo. A palavra dos profetas se cumpriu, como Tobit tinha anunciado.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 4, "texto": "O profeta Naum anunciou a queda de Nínive, que aconteceu em 612 antes de Cristo.", "origem": "revista do projeto antigo"},
+  {"id": "n03", "v": 10, "texto": "A história de Aicar era conhecida em todo o Oriente antigo: traído pelo sobrinho que tinha criado, e que o fez encerrar num esconderijo debaixo da terra, o sábio foi salvo, e o traidor pereceu.", "origem": "revista do projeto antigo", "apos": "Aicar"},
+  {"id": "n04", "v": 15, "texto": "Provavelmente Ciaxares, rei dos medos, que destruiu Nínive com os babilônios em 612 antes de Cristo.", "origem": "revista do projeto antigo", "apos": "rei da Média"}
  ],
  "comentarios": {}
 }

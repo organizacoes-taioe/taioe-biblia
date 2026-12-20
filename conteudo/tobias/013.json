@@ -1,210 +1,34 @@
 {
  "livro": "tobias",
  "cap": 13,
- "estado": "em preparo",
+ "estado": "em revisão",
  "atualizado": "2026-12-20",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "O cântico de Tobit",
-   "de": 1
-  }
+  {"id": "1", "titulo": "O cântico de Tobit", "de": 1},
+  {"id": "2", "titulo": "Jerusalém reconstruída", "de": 9}
  ],
  "texto": [
-  {
-   "s": "O cântico de Tobit"
-  },
-  {
-   "v": 1,
-   "t": "Então Tobit escreveu uma oração de alegria, e disse:"
-  },
-  {
-   "v": 2,
-   "l": [
-    "Bendito seja Deus, que vive para sempre, e bendito o seu reino!",
-    "Porque ele castiga e tem compaixão,",
-    "faz descer até o fundo da morada dos mortos",
-    "e faz subir da perdição com o seu poder,",
-    "e não há quem escape da sua mão."
-   ],
-   "np": 1
-  },
-  {
-   "v": 3,
-   "l": [
-    "Dai-lhe graças, filhos de Israel, diante das nações,",
-    "porque ele vos dispersou entre elas"
-   ]
-  },
-  {
-   "v": 4,
-   "l": [
-    "e ali vos mostrou a sua grandeza.",
-    "Exaltai-o diante de todos os viventes,",
-    "porque ele é o nosso Senhor, ele é o nosso Pai,",
-    "ele é o nosso Deus por todos os séculos."
-   ]
-  },
-  {
-   "v": 5,
-   "l": [
-    "Ele vos castigará pelas vossas iniquidades,",
-    "e terá compaixão de todos vós;",
-    "e vos reunirá de todas as nações",
-    "por onde fostes dispersos."
-   ]
-  },
-  {
-   "v": 6,
-   "l": [
-    "Se vos voltardes para ele",
-    "de todo o coração e de toda a alma,",
-    "para praticar a verdade diante dele,",
-    "então ele se voltará para vós",
-    "e não vos esconderá mais o seu rosto.",
-    "Vede agora o que ele fez convosco",
-    "e dai-lhe graças em alta voz. Bendizei o Senhor da justiça",
-    "e exaltai o Rei dos séculos.",
-    "Eu, na terra do meu cativeiro, lhe dou graças",
-    "e mostro o seu poder e a sua grandeza a uma nação de pecadores.",
-    "Convertei-vos, pecadores, e praticai a justiça diante dele.",
-    "Quem sabe se ele não vos acolherá e terá misericórdia de vós?"
-   ]
-  },
-  {
-   "v": 7,
-   "l": [
-    "Eu e a minha alma cantamos a nossa alegria ao Rei do céu,",
-    "e a minha alma se alegrará todos os dias da sua vida."
-   ]
-  },
-  {
-   "v": 8,
-   "l": [
-    "Bendizei o Senhor, todos os seus eleitos;",
-    "e todos vós, louvai a sua grandeza.",
-    "Celebrai dias de alegria e dai-lhe graças."
-   ]
-  },
-  {
-   "v": 9,
-   "l": [
-    "Jerusalém, cidade santa,",
-    "ele te castigará pelas obras das tuas mãos."
-   ],
-   "np": 1
-  },
-  {
-   "v": 10,
-   "l": [
-    "Dá graças ao Senhor com boas obras e bendize o Rei dos séculos,",
-    "para que de novo se levante em ti a sua tenda com alegria,",
-    "e ele alegre em ti todos os cativos e ame em ti todos os infelizes, por todos os séculos dos séculos."
-   ]
-  },
-  {
-   "v": 11,
-   "l": [
-    "Uma luz resplandecente brilhará até os confins da terra;",
-    "nações numerosas virão a ti de longe,",
-    "e dos extremos da terra, ao teu santo nome,",
-    "trazendo nas mãos os seus presentes para o Rei do céu.",
-    "As gerações das gerações manifestarão em ti a sua alegria,",
-    "e o nome da cidade escolhida permanecerá pelos séculos dos séculos."
-   ]
-  },
-  {
-   "v": 12,
-   "l": [
-    "Malditos todos os que te insultarem!",
-    "Malditos serão todos os que te derrubarem",
-    "e destruírem as tuas muralhas,",
-    "todos os que derrubarem as tuas torres e incendiarem as tuas casas. E benditos para sempre todos os que te veneram!"
-   ]
-  },
-  {
-   "v": 13,
-   "l": [
-    "Então alegra-te e exulta por causa dos filhos dos justos,",
-    "porque todos serão reunidos",
-    "e bendirão o Senhor eterno."
-   ]
-  },
-  {
-   "v": 14,
-   "l": [
-    "Felizes os que te amam,",
-    "e felizes os que se alegrarem com a tua paz!",
-    "Felizes todos os homens",
-    "que se afligirem por todos os teus castigos,",
-    "porque em ti se alegrarão",
-    "e verão toda a tua alegria para sempre."
-   ]
-  },
-  {
-   "v": 15,
-   "l": [
-    "Minha alma, bendize o Senhor, o grande Rei,"
-   ],
-   "np": 1
-  },
-  {
-   "v": 16,
-   "l": [
-    "porque na cidade de Jerusalém será reconstruída",
-    "a sua casa para todos os séculos.",
-    "Feliz serei, se restar alguém da minha descendência",
-    "para ver a tua glória",
-    "e dar graças ao Rei do céu.",
-    "As portas de Jerusalém serão construídas de safira e de esmeralda,",
-    "e todas as tuas muralhas de pedras preciosas;",
-    "as torres de Jerusalém serão construídas de ouro,",
-    "e as suas defesas de ouro puro."
-   ]
-  },
-  {
-   "v": 17,
-   "l": [
-    "As praças de Jerusalém serão pavimentadas de rubis",
-    "e de pedras de Ofir;"
-   ]
-  },
-  {
-   "v": 18,
-   "l": [
-    "as portas de Jerusalém entoarão cânticos de alegria,",
-    "e todas as suas casas dirão: Aleluia!",
-    "Bendito seja o Deus de Israel,",
-    "e benditos os que bendizem o seu santo nome",
-    "para sempre e eternamente!"
-   ]
-  }
+  {"s": "O cântico de Tobit"},
+  {"v": 1, "t": "E Tobit disse:"},
+  {"v": 2, "l": ["Bendito seja Deus, que vive para sempre, e bendito o seu reino!", "Porque ele castiga e tem compaixão,", "faz descer à morada dos mortos, no mais fundo da terra,", "e faz subir da grande perdição,", "e não há nada que escape da sua mão."], "np": 1},
+  {"v": 3, "l": ["Dai-lhe graças, filhos de Israel, diante das nações,", "porque ele vos dispersou entre elas"]},
+  {"v": 4, "l": ["e ali vos mostrou a sua grandeza.", "Exaltai-o diante de todos os viventes,", "porque ele é o nosso Senhor, ele é o nosso Deus,", "ele é o nosso Pai, ele é Deus por todos os séculos."]},
+  {"v": 5, "l": ["Ele vos castigará pelas vossas iniquidades,", "e de todos vós terá compaixão,", "em todas as nações", "por onde tiverdes sido dispersos."]},
+  {"v": 6, "l": ["Quando vos voltardes para ele", "de todo o coração e de toda a alma,", "para praticar a verdade diante dele,", "então ele se voltará para vós", "e não vos esconderá mais o seu rosto.", "Vede agora o que ele fez convosco", "e dai-lhe graças em alta voz. Bendizei o Senhor da justiça", "e exaltai o Rei dos séculos.", "Eu, na terra do meu cativeiro, lhe dou graças", "e mostro o seu poder e a sua grandeza a uma nação de pecadores.", "Convertei-vos, pecadores, e praticai a justiça diante dele.", "Quem sabe se ele não vos acolherá e terá misericórdia de vós?"]},
+  {"v": 7, "l": ["Eu e a minha alma cantamos a nossa alegria ao Rei do céu,", "e a minha alma se alegrará todos os dias da sua vida."]},
+  {"v": 8, "l": ["Bendizei o Senhor, todos os seus eleitos;", "e todos vós, louvai a sua grandeza.", "Celebrai dias de alegria e dai-lhe graças."]},
+  {"s": "Jerusalém reconstruída"},
+  {"v": 9, "l": ["Jerusalém, cidade santa,", "ele te castigará pelas obras das tuas mãos."]},
+  {"v": 10, "l": ["Dá graças ao Senhor com boas obras e bendize o Rei dos séculos,", "para que de novo seja erguida em ti, com alegria, a tua tenda,", "e ele alegre em ti todos os cativos e ame em ti todos os infelizes, por todos os séculos dos séculos."]},
+  {"v": 11, "l": ["Uma luz resplandecente brilhará até os confins da terra;", "nações numerosas virão a ti de longe,", "e os habitantes de todos os extremos da terra, ao teu santo nome,", "trazendo nas mãos os seus presentes para o Rei do céu.", "As gerações das gerações manifestarão em ti a sua alegria,", "e o nome da cidade escolhida permanecerá pelos séculos dos séculos."]},
+  {"v": 12, "l": ["Malditos todos os que te insultarem!", "Malditos serão todos os que te derrubarem", "e destruírem as tuas muralhas,", "todos os que derrubarem as tuas torres e incendiarem as tuas casas. E benditos para sempre todos os que te temem!"]},
+  {"v": 13, "l": ["Vai, então, e exulta por causa dos filhos dos justos,", "porque todos serão reunidos", "e bendirão o Senhor eterno."]},
+  {"v": 14, "l": ["Felizes os que te amam,", "e felizes os que se alegrarem com a tua paz!", "Felizes todos os homens", "que se afligirem por todos os teus castigos,", "porque em ti se alegrarão", "e verão toda a tua alegria para sempre."]},
+  {"v": 15, "l": ["Minha alma, bendize o Senhor, o grande Rei,"], "np": 1},
+  {"v": 16, "l": ["porque na cidade de Jerusalém será reconstruída", "a sua casa para todos os séculos.", "Feliz serei, se restar alguém da minha descendência", "para ver a tua glória", "e dar graças ao Rei do céu.", "As portas de Jerusalém serão construídas de safira e de esmeralda,", "e todas as tuas muralhas de pedras preciosas;", "as torres de Jerusalém serão construídas de ouro,", "e as suas defesas de ouro puro."]},
+  {"v": 17, "l": ["As praças de Jerusalém serão pavimentadas de rubis", "e de pedras de Ofir;"]},
+  {"v": 18, "l": ["as portas de Jerusalém entoarão cânticos de alegria,", "e todas as suas casas dirão: Aleluia!", "Bendito seja o Deus de Israel,", "e os benditos bendirão o seu santo nome", "para sempre e eternamente!"]}
  ],
- "notas": [
-  {
-   "id": "n01",
-   "v": 2,
-   "texto": "O cântico passa da experiência de Tobit à história do povo: como ele, Israel foi castigado e será curado.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 4,
-   "texto": "Deus é chamado Pai: título raro no Antigo Testamento (Deuteronômio 32,6; Isaías 63,16), que Jesus fará o centro da sua oração.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 9,
-   "texto": "O hino volta-se agora para Jerusalém, destruída e reconstruída. O Apocalipse descreverá a Jerusalém celeste com as mesmas imagens (Apocalipse 21,10-21).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n04",
-   "v": 11,
-   "texto": "Ver Isaías 60,1-6.",
-   "origem": "projeto antigo"
-  }
- ],
+ "notas": [],
  "comentarios": {}
 }
