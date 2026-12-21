@@ -1,128 +1,41 @@
 {
  "livro": "judite",
  "cap": 10,
- "estado": "em preparo",
+ "estado": "em revisão",
  "atualizado": "2026-12-21",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "Judite vai ao acampamento dos assírios",
-   "de": 1
-  }
+  {"id": "1", "titulo": "Judite se enfeita e sai de Betúlia", "de": 1},
+  {"id": "2", "titulo": "Judite no acampamento dos assírios", "de": 11}
  ],
  "texto": [
-  {
-   "s": "Judite vai ao acampamento dos assírios"
-  },
-  {
-   "v": 1,
-   "t": "Quando Judite acabou de clamar ao Deus de Israel e terminou todas estas palavras,"
-  },
-  {
-   "v": 2,
-   "t": "levantou-se da sua prostração, chamou a sua serva e desceu à casa onde passava os dias de sábado e os dias de festa."
-  },
-  {
-   "v": 3,
-   "t": "Tirou o saco que vestia, despiu as roupas da sua viuvez, lavou o corpo com água e ungiu-se com um perfume espesso; penteou os cabelos, pôs um turbante na cabeça e vestiu as roupas de festa que usava quando vivia seu marido Manassés."
-  },
-  {
-   "v": 4,
-   "t": "Calçou as sandálias, pôs as correntes dos tornozelos, os braceletes, os anéis, os brincos e todos os seus enfeites, e ficou belíssima, capaz de seduzir os olhos de todos os homens que a vissem."
-  },
-  {
-   "v": 5,
-   "t": "Deu à sua serva um odre de vinho e um jarro de azeite, encheu um alforje de farinha de cevada torrada, de bolos de figos, de pães e de queijo, embrulhou todos os seus utensílios e os pôs sobre ela."
-  },
-  {
-   "v": 6,
-   "t": "Saíram para a porta da cidade de Betúlia e encontraram ali Ozias e os anciãos da cidade, Cabris e Carmis.",
-   "np": 1
-  },
-  {
-   "v": 7,
-   "t": "Quando a viram, com o rosto transformado e as roupas mudadas, ficaram muito admirados, e lhe disseram:"
-  },
-  {
-   "v": 8,
-   "t": "Que o Deus de nossos pais te conceda o seu favor e leve a bom termo os teus projetos, para a glória dos filhos de Israel e a exaltação de Jerusalém!"
-  },
-  {
-   "v": 9,
-   "t": "Ela prostrou-se e adorou a Deus, e lhes disse: Mandai abrir a porta da cidade, e eu sairei para cumprir o que me dissestes. Eles mandaram os jovens abrir-lhe a porta, como ela tinha pedido;"
-  },
-  {
-   "v": 10,
-   "t": "e assim fizeram. Judite saiu, ela e a sua serva com ela; e os homens da cidade a seguiram com os olhos até que desceu o monte e atravessou o vale, e não a viram mais."
-  },
-  {
-   "v": 11,
-   "t": "Elas iam direto pelo vale, e a primeira sentinela dos assírios veio ao seu encontro.",
-   "np": 1
-  },
-  {
-   "v": 12,
-   "t": "Prenderam-na e perguntaram-lhe: De que povo és? De onde vens e aonde vais? Ela respondeu: Sou filha dos hebreus e fujo deles, porque estão para ser entregues a vós, para serem devorados."
-  },
-  {
-   "v": 13,
-   "t": "E venho ter com Holofernes, general-chefe do vosso exército, para lhe dar informações verdadeiras e mostrar-lhe o caminho por onde poderá passar e dominar toda a montanha, sem que se perca um só dos seus homens, nem uma vida."
-  },
-  {
-   "v": 14,
-   "t": "Quando os homens ouviram as suas palavras e contemplaram o seu rosto — e ela lhes parecia maravilhosamente bela —, disseram-lhe:"
-  },
-  {
-   "v": 15,
-   "t": "Salvaste a tua vida, apressando-te em descer para te apresentares ao nosso senhor. Agora vai à sua tenda; alguns dos nossos te acompanharão, até te entregarem nas mãos dele."
-  },
-  {
-   "v": 16,
-   "t": "Quando estiveres diante dele, não tenhas medo no teu coração, mas dize-lhe o que disseste, e ele te tratará bem."
-  },
-  {
-   "v": 17,
-   "t": "Escolheram entre eles cem homens, que acompanharam Judite e a sua serva e as levaram à tenda de Holofernes."
-  },
-  {
-   "v": 18,
-   "t": "Houve um alvoroço em todo o acampamento, porque a notícia da sua chegada se espalhou pelas tendas; vieram e cercaram-na, enquanto ela esperava fora da tenda de Holofernes, até que o avisassem a seu respeito.",
-   "np": 1
-  },
-  {
-   "v": 19,
-   "t": "Admiravam a sua beleza e escutavam as suas palavras, que eram muito belas, e por causa dela admiravam os filhos de Israel. E diziam uns aos outros: Quem poderá desprezar um povo que tem mulheres como esta? Não convém deixar vivo nenhum dos seus homens, porque, se ficarem, serão capazes de enganar toda a terra."
-  },
-  {
-   "v": 20,
-   "t": "Então saíram os guardas pessoais de Holofernes e todos os seus servos, e a introduziram na tenda."
-  },
-  {
-   "v": 21,
-   "t": "Holofernes estava descansando no seu leito, debaixo de um dossel tecido de púrpura, de ouro, de esmeraldas e de pedras preciosíssimas."
-  },
-  {
-   "v": 22,
-   "t": "Anunciaram-lhe a chegada dela, e ele saiu para o vestíbulo da tenda, precedido de muitas lâmpadas de prata. Levaram-na até ele."
-  },
-  {
-   "v": 23,
-   "t": "Quando Judite chegou diante dele e dos seus servos, todos admiraram a beleza do seu rosto; ela se prostrou com o rosto em terra diante dele, e os servos a levantaram."
-  }
+  {"s": "Judite se enfeita e sai de Betúlia"},
+  {"v": 1, "t": "Quando Judite acabou de clamar ao Deus de Israel e terminou todas estas palavras,"},
+  {"v": 2, "t": "levantou-se da sua prostração, chamou a sua serva e desceu à casa onde passava os dias de sábado e os dias de festa."},
+  {"v": 3, "t": "Tirou o pano de saco que vestia, despiu as roupas da sua viuvez, lavou o corpo com água e ungiu-se com um perfume espesso; penteou os cabelos, pôs um turbante na cabeça e vestiu as roupas de festa que usava quando vivia seu marido Manassés."},
+  {"v": 4, "t": "Calçou as sandálias, pôs as correntes dos tornozelos, os braceletes, os anéis, os brincos e todos os seus enfeites, e ficou belíssima, capaz de seduzir os olhos de todos os homens que a vissem."},
+  {"v": 5, "t": "Deu à sua serva um odre de vinho e um jarro de azeite, encheu um alforje de farinha de cevada torrada, de bolos de figos e de pães puros, embrulhou todos os seus utensílios e os pôs sobre ela."},
+  {"v": 6, "t": "Saíram para a porta da cidade de Betúlia e encontraram ali Ozias e os anciãos da cidade, Cabris e Carmis.", "np": 1},
+  {"v": 7, "t": "Quando a viram, com o rosto transformado e as roupas mudadas, admiraram muitíssimo a sua beleza, e lhe disseram:"},
+  {"v": 8, "t": "Que o Deus de nossos pais te conceda o seu favor e leve a bom termo os teus projetos, para a glória dos filhos de Israel e a exaltação de Jerusalém!"},
+  {"v": 9, "t": "Ela prostrou-se e adorou a Deus, e lhes disse: Mandai abrir a porta da cidade, e eu sairei para cumprir o que me dissestes. Eles mandaram os jovens abrir-lhe a porta, como ela tinha pedido;"},
+  {"v": 10, "t": "e assim fizeram. Judite saiu, ela e a sua serva com ela; e os homens da cidade a seguiram com os olhos até que desceu o monte e atravessou o vale, e não a viram mais."},
+  {"s": "Judite no acampamento dos assírios"},
+  {"v": 11, "t": "Elas iam direto pelo vale, e a primeira sentinela dos assírios veio ao seu encontro."},
+  {"v": 12, "t": "Prenderam-na e perguntaram-lhe: De que povo és? De onde vens e aonde vais? Ela respondeu: Sou filha dos hebreus e fujo deles, porque estão para ser entregues a vós, para serem devorados."},
+  {"v": 13, "t": "E venho ter com Holofernes, general-chefe do vosso exército, para lhe dar informações verdadeiras e mostrar-lhe o caminho por onde poderá passar e dominar toda a montanha, sem que se perca um só dos seus homens, nem uma vida."},
+  {"v": 14, "t": "Quando os homens ouviram as suas palavras e contemplaram o seu rosto, que lhes parecia de uma beleza maravilhosa, disseram-lhe:"},
+  {"v": 15, "t": "Salvaste a tua vida, apressando-te em descer para te apresentares ao nosso senhor. Agora vai à sua tenda; alguns dos nossos te acompanharão, até te entregarem nas mãos dele."},
+  {"v": 16, "t": "Quando estiveres diante dele, não tenhas medo no teu coração, mas dize-lhe o que disseste, e ele te tratará bem."},
+  {"v": 17, "t": "Escolheram entre eles cem homens, que acompanharam Judite e a sua serva e as levaram à tenda de Holofernes."},
+  {"v": 18, "t": "Houve um alvoroço em todo o acampamento, porque a notícia da sua chegada se espalhou pelas tendas; vieram e cercaram-na, enquanto ela esperava fora da tenda de Holofernes, até que o avisassem a seu respeito.", "np": 1},
+  {"v": 19, "t": "Admiravam a sua beleza e, por causa dela, admiravam os filhos de Israel. E diziam uns aos outros: Quem poderá desprezar um povo que tem mulheres como esta? Não convém deixar vivo nenhum dos seus homens, porque, se ficarem, serão capazes de enganar toda a terra."},
+  {"v": 20, "t": "Então saíram os guardas pessoais de Holofernes e todos os seus servos, e a introduziram na tenda."},
+  {"v": 21, "t": "Holofernes estava descansando no seu leito, debaixo de um dossel tecido de púrpura, de ouro, de esmeraldas e de pedras preciosíssimas."},
+  {"v": 22, "t": "Anunciaram-lhe a chegada dela, e ele saiu para o vestíbulo da tenda, precedido de lâmpadas de prata."},
+  {"v": 23, "t": "Quando Judite chegou diante dele e dos seus servos, todos admiraram a beleza do seu rosto; ela se prostrou com o rosto em terra diante dele, e os servos a levantaram."}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 5,
-   "texto": "Judite leva a sua própria comida, para não comer alimentos impuros no acampamento pagão (12,2).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 21,
-   "texto": "O dossel, cortinado que protegia dos mosquitos, terá o seu papel na história (13,9.15; 16,19).",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 5, "texto": "Judite leva a sua própria comida para não comer alimentos impuros no acampamento pagão.", "origem": "projeto antigo, sem a remissão"}
  ],
  "comentarios": {}
 }

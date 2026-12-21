@@ -1,113 +1,37 @@
 {
  "livro": "judite",
  "cap": 6,
- "estado": "em preparo",
+ "estado": "em revisão",
  "atualizado": "2026-12-21",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "Aquior entregue aos israelitas",
-   "de": 1
-  }
+  {"id": "1", "titulo": "Holofernes ameaça Aquior", "de": 1},
+  {"id": "2", "titulo": "Aquior entregue aos israelitas", "de": 10}
  ],
  "texto": [
-  {
-   "s": "Aquior entregue aos israelitas"
-  },
-  {
-   "v": 1,
-   "t": "Quando cessou o tumulto dos homens que estavam em volta do conselho, Holofernes, general-chefe do exército da Assíria, disse a Aquior, diante de todo o povo estrangeiro e de todos os filhos de Moab:"
-  },
-  {
-   "v": 2,
-   "t": "E quem és tu, Aquior, e vós, mercenários de Efraim, para nos profetizar como fizeste hoje, dizendo que não se deve combater a raça dos filhos de Israel, porque o seu Deus os protegerá? E quem é Deus, senão Nabucodonosor, rei de toda a terra? Ele enviará o seu poder e os exterminará da face da terra, e o seu Deus não os livrará."
-  },
-  {
-   "v": 3,
-   "t": "Nós, os seus servos, os derrotaremos como a um só homem, e eles não resistirão à força dos nossos cavalos."
-  },
-  {
-   "v": 4,
-   "t": "Nós os esmagaremos com eles; os seus montes se embriagarão do seu sangue, as suas planícies se encherão dos seus mortos; não poderão resistir diante de nós, mas perecerão completamente. Assim diz o rei Nabucodonosor, senhor de toda a terra; porque ele falou, e as palavras da sua boca não falharão."
-  },
-  {
-   "v": 5,
-   "t": "Quanto a ti, Aquior, mercenário de Amon, que disseste estas palavras no dia da tua iniquidade, não verás mais o meu rosto, a partir de hoje, até que me vingue dessa raça saída do Egito."
-  },
-  {
-   "v": 6,
-   "t": "Então o ferro do meu exército e a lança dos meus servos traspassarão os teus flancos, e cairás entre os feridos deles, quando eu voltar."
-  },
-  {
-   "v": 7,
-   "t": "Os meus servos te levarão para a montanha e te deixarão numa das cidades das subidas,"
-  },
-  {
-   "v": 8,
-   "t": "e não morrerás enquanto não fores exterminado com eles."
-  },
-  {
-   "v": 9,
-   "t": "E, se esperas no teu coração que eles não serão tomados, não fiques de rosto abatido! Eu disse, e nenhuma das minhas palavras cairá por terra."
-  },
-  {
-   "v": 10,
-   "t": "Holofernes ordenou aos servos que estavam na sua tenda que prendessem Aquior, o levassem a Betúlia e o entregassem nas mãos dos filhos de Israel.",
-   "np": 1
-  },
-  {
-   "v": 11,
-   "t": "Os servos o prenderam, levaram-no para fora do acampamento, para a planície, e da planície subiram para a montanha e chegaram às fontes que estavam abaixo de Betúlia."
-  },
-  {
-   "v": 12,
-   "t": "Quando os homens da cidade os viram do alto do monte, pegaram nas armas e saíram da cidade para o cume do monte, e todos os fundibulários ocuparam a subida e lhes atiravam pedras."
-  },
-  {
-   "v": 13,
-   "t": "Eles, abrigando-se ao pé do monte, amarraram Aquior, deixaram-no estendido no sopé do monte e voltaram para o seu senhor."
-  },
-  {
-   "v": 14,
-   "t": "Os filhos de Israel desceram da cidade, aproximaram-se dele, desamarraram-no, levaram-no para Betúlia e o apresentaram aos chefes da sua cidade,",
-   "np": 1
-  },
-  {
-   "v": 15,
-   "t": "que eram naqueles dias Ozias, filho de Micas, da tribo de Simeão, Cabris, filho de Gotoniel, e Carmis, filho de Melquiel."
-  },
-  {
-   "v": 16,
-   "t": "Convocaram todos os anciãos da cidade, e acorreram à assembleia todos os jovens e também as mulheres e as crianças. Puseram Aquior no meio de todo o povo, e Ozias interrogou-o sobre o que tinha acontecido."
-  },
-  {
-   "v": 17,
-   "t": "Ele respondeu contando-lhes as palavras do conselho de Holofernes, tudo o que tinha dito no meio dos chefes dos assírios, e tudo o que Holofernes tinha proferido com arrogância contra a casa de Israel."
-  },
-  {
-   "v": 18,
-   "t": "Então todo o povo se prostrou, adorou a Deus e clamou, dizendo:"
-  },
-  {
-   "v": 19,
-   "t": "Senhor, Deus do céu, olha para a arrogância deles, tem compaixão da humilhação da nossa raça, e olha hoje para o rosto dos que te são consagrados!"
-  },
-  {
-   "v": 20,
-   "t": "E consolaram Aquior e o elogiaram muito."
-  },
-  {
-   "v": 21,
-   "t": "Ozias levou-o da assembleia para a sua casa e deu um banquete aos anciãos; e durante toda aquela noite invocaram o Deus de Israel, pedindo o seu auxílio."
-  }
+  {"s": "Holofernes ameaça Aquior"},
+  {"v": 1, "t": "Quando cessou o tumulto dos homens que estavam em volta do conselho, Holofernes, general-chefe do exército da Assíria, disse a Aquior e a todos os filhos de Moab, diante de toda a multidão dos estrangeiros:"},
+  {"v": 2, "t": "E quem és tu, Aquior, e vós, mercenários de Efraim, para profetizar entre nós como fizeste hoje, dizendo que não se deve combater a raça de Israel, porque o seu Deus os protegerá? E quem é deus, senão Nabucodonosor? Ele enviará o seu poder e os exterminará da face da terra, e o seu Deus não os livrará."},
+  {"v": 3, "t": "Mas nós, os seus servos, os derrotaremos como a um só homem, e eles não resistirão à força dos nossos cavalos."},
+  {"v": 4, "t": "Nós os queimaremos com eles; os seus montes se embriagarão do seu sangue, as suas planícies se encherão dos seus mortos; os seus pés não se firmarão diante de nós, mas perecerão completamente. Assim diz o rei Nabucodonosor, senhor de toda a terra; porque ele falou, e as suas palavras não serão vãs."},
+  {"v": 5, "t": "Quanto a ti, Aquior, mercenário de Amon, que disseste estas palavras no dia da tua iniquidade, não verás mais o meu rosto, a partir de hoje, até que me vingue dessa raça saída do Egito."},
+  {"v": 6, "t": "Então o ferro do meu exército e a multidão dos meus servos traspassarão os teus flancos, e cairás entre os feridos deles, quando eu voltar."},
+  {"v": 7, "t": "Os meus servos te levarão para a montanha e te deixarão numa das cidades das subidas,"},
+  {"v": 8, "t": "e não morrerás enquanto não fores exterminado com eles."},
+  {"v": 9, "t": "E, se esperas no teu coração que eles não serão tomados, não fiques de rosto abatido! Eu disse, e nenhuma das minhas palavras cairá por terra."},
+  {"s": "Aquior entregue aos israelitas"},
+  {"v": 10, "t": "Holofernes ordenou aos servos que estavam na sua tenda que prendessem Aquior, o levassem a Betúlia e o entregassem nas mãos dos filhos de Israel."},
+  {"v": 11, "t": "Os servos o prenderam, levaram-no para fora do acampamento, para a planície, e da planície subiram para a montanha e chegaram às fontes que estavam abaixo de Betúlia."},
+  {"v": 12, "t": "Quando os homens da cidade os viram do alto do monte, pegaram nas armas e saíram da cidade para o cume do monte, e todos os fundibulários ocuparam a subida e lhes atiravam pedras."},
+  {"v": 13, "t": "Eles, abrigando-se ao pé do monte, amarraram Aquior, deixaram-no estendido no sopé do monte e voltaram para o seu senhor."},
+  {"v": 14, "t": "Os filhos de Israel desceram da cidade, aproximaram-se dele, desamarraram-no, levaram-no para Betúlia e o apresentaram aos chefes da sua cidade,", "np": 1},
+  {"v": 15, "t": "que eram naqueles dias Ozias, filho de Micas, da tribo de Simeão, Cabris, filho de Gotoniel, e Carmis, filho de Melquiel."},
+  {"v": 16, "t": "Convocaram todos os anciãos da cidade, e acorreram à assembleia todos os jovens e também as mulheres. Puseram Aquior no meio de todo o povo, e Ozias interrogou-o sobre o que tinha acontecido."},
+  {"v": 17, "t": "Ele respondeu contando-lhes as palavras do conselho de Holofernes, tudo o que tinha dito no meio dos chefes dos assírios, e tudo o que Holofernes tinha proferido com arrogância contra a casa de Israel."},
+  {"v": 18, "t": "Então todo o povo se prostrou, adorou a Deus e clamou, dizendo:"},
+  {"v": 19, "t": "Senhor, Deus do céu, olha para a arrogância deles, tem compaixão da humilhação da nossa raça, e olha hoje para o rosto dos que te são consagrados!"},
+  {"v": 20, "t": "E consolaram Aquior e o elogiaram muito."},
+  {"v": 21, "t": "Ozias levou-o da assembleia para a sua casa e deu um banquete aos anciãos; e durante toda aquela noite invocaram o Deus de Israel, pedindo o seu auxílio."}
  ],
- "notas": [
-  {
-   "id": "n01",
-   "v": 2,
-   "texto": "Quem é Deus, senão Nabucodonosor? Toda a narrativa responde a esta pergunta.",
-   "origem": "projeto antigo"
-  }
- ],
+ "notas": [],
  "comentarios": {}
 }

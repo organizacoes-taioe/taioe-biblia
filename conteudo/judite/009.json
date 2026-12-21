@@ -1,109 +1,30 @@
 {
  "livro": "judite",
  "cap": 9,
- "estado": "em preparo",
+ "estado": "em revisão",
  "atualizado": "2026-12-21",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "A oração de Judite",
-   "de": 1
-  }
+  {"id": "1", "titulo": "A oração de Judite", "de": 1}
  ],
  "texto": [
-  {
-   "s": "A oração de Judite"
-  },
-  {
-   "v": 1,
-   "t": "Judite prostrou-se com o rosto em terra, pôs cinza sobre a cabeça, rasgou a túnica e deixou ver o saco que vestia por baixo; e, na mesma hora em que se oferecia em Jerusalém, na casa de Deus, o incenso daquela tarde, Judite clamou em alta voz ao Senhor e disse:"
-  },
-  {
-   "v": 2,
-   "t": "Senhor, Deus de meu pai Simeão, a quem puseste na mão uma espada para se vingar dos estrangeiros que tinham desatado o cinto de uma virgem para desonrá-la, desnudado a sua coxa para a sua vergonha e profanado o seu ventre para a sua humilhação! Pois tinhas dito: Não se fará assim! E eles o fizeram."
-  },
-  {
-   "v": 3,
-   "t": "Por isso entregaste os seus chefes à morte, e o seu leito, envergonhado da traição deles, foi traído até o sangue; feriste os servos com os senhores, e os senhores nos seus tronos."
-  },
-  {
-   "v": 4,
-   "t": "Entregaste as suas mulheres ao saque, as suas filhas ao cativeiro, e todos os seus despojos à partilha entre os filhos que tu amavas, que se abrasaram de zelo por ti, abominaram a profanação do seu sangue e te invocaram em seu socorro. Ó Deus, meu Deus, ouve também a mim, que sou viúva."
-  },
-  {
-   "v": 5,
-   "t": "Porque tu fizeste o que aconteceu antes daquilo, e aquilo, e o que veio depois; tu pensaste o que é agora e o que há de vir; e o que pensaste aconteceu.",
-   "np": 1
-  },
-  {
-   "v": 6,
-   "t": "O que decidiste apresentou-se e disse: Eis-nos aqui! Porque todos os teus caminhos estão preparados, e as tuas obras estão na tua presciência."
-  },
-  {
-   "v": 7,
-   "t": "Eis que os assírios estão cheios do seu poder: orgulham-se dos seus cavalos e cavaleiros, gloriam-se da força da sua infantaria, confiam nos escudos, na lança, no arco e na funda, e não sabem que tu és o Senhor que despedaça as guerras;"
-  },
-  {
-   "v": 8,
-   "t": "o teu nome é Senhor. Quebra a força deles com o teu poder, ó Deus eterno, abate o seu orgulho com a tua ira; porque decidiram profanar o teu santuário, manchar a tenda onde repousa o teu nome glorioso e derrubar com o ferro os chifres do teu altar."
-  },
-  {
-   "v": 9,
-   "t": "Olha para a sua arrogância, faze cair a tua ira sobre a cabeça deles; dá à minha mão de viúva a força para realizar o que planejei."
-  },
-  {
-   "v": 10,
-   "t": "Fere, pela sedução dos meus lábios, o servo com o chefe e o chefe com o seu servo; abate o seu orgulho pela mão de uma viúva."
-  },
-  {
-   "v": 11,
-   "t": "Porque o teu poder não está no número, nem a tua força nos valentes; mas tu és o Deus dos humildes, o socorro dos pequenos, o amparo dos fracos, o protetor dos abandonados, o salvador dos desesperados."
-  },
-  {
-   "v": 12,
-   "t": "Sim, sim, Deus de meu pai e Deus da herança de Israel, Senhor do céu e da terra, Criador das águas, Rei de toda a tua criação, ouve a minha súplica",
-   "np": 1
-  },
-  {
-   "v": 13,
-   "t": "e faze que a minha palavra e a minha astúcia firam e machuquem os que tramaram coisas cruéis contra a tua aliança, contra a tua casa santa, contra o monte Sião e contra a casa que pertence aos teus filhos."
-  },
-  {
-   "v": 14,
-   "t": "Faze que toda a tua nação e todas as tribos reconheçam que tu és o Deus de todo o poder e de toda a força, e que não há outro protetor da raça de Israel senão tu."
-  }
+  {"s": "A oração de Judite"},
+  {"v": 1, "t": "Judite prostrou-se com o rosto em terra, pôs cinza sobre a cabeça e descobriu o pano de saco que vestia; e, na mesma hora em que se oferecia em Jerusalém, na casa de Deus, o incenso daquela tarde, Judite clamou em alta voz ao Senhor e disse:"},
+  {"v": 2, "t": "Senhor, Deus de meu pai Simeão, a quem puseste na mão uma espada para se vingar dos estrangeiros que tinham violado o ventre de uma virgem para manchá-la, desnudado a sua coxa para a sua vergonha e profanado o seu ventre para a sua desonra! Pois tinhas dito: Não será assim! E eles o fizeram."},
+  {"v": 3, "t": "Por isso entregaste os seus chefes à morte, e o seu leito, envergonhado do engano deles, foi enganado até o sangue; feriste os servos com os senhores, e os senhores nos seus tronos."},
+  {"v": 4, "t": "Entregaste as suas mulheres ao saque, as suas filhas ao cativeiro, e todos os seus despojos à partilha entre os filhos que tu amavas, que se abrasaram de zelo por ti, abominaram a profanação do seu sangue e te invocaram em seu socorro. Ó Deus, meu Deus, ouve também a mim, que sou viúva."},
+  {"v": 5, "t": "Porque tu fizeste o que aconteceu antes daquilo, e aquilo, e o que veio depois; tu pensaste o que é agora e o que há de vir; e o que pensaste aconteceu.", "np": 1},
+  {"v": 6, "t": "O que decidiste apresentou-se e disse: Eis-nos aqui! Porque todos os teus caminhos estão preparados, e o teu juízo se faz com presciência."},
+  {"v": 7, "t": "Eis que os assírios se multiplicaram na sua força: orgulham-se dos seus cavalos e cavaleiros, gloriam-se do braço da sua infantaria, confiam nos escudos, na lança, no arco e na funda, e não sabem que tu és o Senhor que despedaça as guerras;"},
+  {"v": 8, "t": "o teu nome é Senhor. Quebra a força deles com o teu poder, ó Deus eterno, abate o seu orgulho com a tua ira; porque decidiram profanar o teu santuário, manchar a tenda onde repousa o teu nome glorioso e derrubar com o ferro os chifres do teu altar."},
+  {"v": 9, "t": "Olha para a sua arrogância, faze cair a tua ira sobre a cabeça deles; dá à minha mão de viúva a força para realizar o que planejei."},
+  {"v": 10, "t": "Fere, pelo engano dos meus lábios, o servo com o chefe e o chefe com o seu servo; quebra a sua altivez pela mão de uma mulher."},
+  {"v": 11, "t": "Porque o teu poder não está no número, nem a tua força nos valentes; mas tu és o Deus dos humildes, o socorro dos pequenos, o amparo dos fracos, o protetor dos abandonados, o salvador dos desesperados."},
+  {"v": 12, "t": "Sim, sim, Deus de meu pai e Deus da herança de Israel, Senhor do céu e da terra, Criador das águas, Rei de toda a tua criação, ouve a minha súplica", "np": 1},
+  {"v": 13, "t": "e faze que a minha palavra e o meu engano firam e machuquem os que tramaram coisas cruéis contra a tua aliança, contra a tua casa santa, contra o cimo de Sião e contra a casa que pertence aos teus filhos."},
+  {"v": 14, "t": "Faze que toda a tua nação e todas as tribos reconheçam que tu és o Deus de todo o poder e de toda a força, e que não há outro protetor da raça de Israel senão tu."}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "Judite une a sua oração à oferta do incenso da tarde no templo (Salmo 141,2).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 2,
-   "texto": "Nota do tradutor: Judite louva a vingança de Simeão contra Siquém, que violentara Dina (Gênesis 34). O próprio Jacó tinha amaldiçoado essa violência (Gênesis 49,5-7). O texto não é atenuado: reflete a mentalidade de um povo que se via ameaçado de extermínio e enxergava na guerra a justiça de Deus.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 7,
-   "texto": "O Senhor que despedaça as guerras: título que o grego dá a Deus no cântico de Moisés (Êxodo 15,3); ver também o Salmo 76,4.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n04",
-   "v": 11,
-   "texto": "Uma das mais belas definições de Deus no Antigo Testamento; o cântico de Maria respira o mesmo espírito (Lucas 1,51-53).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n05",
-   "v": 13,
-   "texto": "Nota do tradutor: Judite pede a Deus o êxito do seu engano. A Bíblia conta a astúcia dos fracos contra o opressor, como a das parteiras do Egito (Êxodo 1,19) ou a de Raab (Josué 2); não a propõe como regra moral, mas celebra a libertação de um povo indefeso.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 2, "apos": "Simeão", "texto": "Simeão e Levi mataram os homens de Siquém, cujo príncipe tinha violentado Dina, irmã deles (Gênesis 34).", "origem": "revista do projeto antigo: só quem é Simeão e o que fez; saiu a explicação"}
  ],
  "comentarios": {}
 }

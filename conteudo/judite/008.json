@@ -1,217 +1,54 @@
 {
  "livro": "judite",
  "cap": 8,
- "estado": "em preparo",
+ "estado": "em revisão",
  "atualizado": "2026-12-21",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "Judite, a viúva de Betúlia",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "Judite repreende os chefes",
-   "de": 9
-  },
-  {
-   "id": "3",
-   "titulo": "O plano de Judite",
-   "de": 32
-  }
+  {"id": "1", "titulo": "Judite, a viúva de Betúlia", "de": 1},
+  {"id": "2", "titulo": "Judite repreende os chefes", "de": 9},
+  {"id": "3", "titulo": "O plano de Judite", "de": 32}
  ],
  "texto": [
-  {
-   "s": "Judite, a viúva de Betúlia"
-  },
-  {
-   "v": 1,
-   "t": "Morava naqueles dias na cidade Judite, filha de Merari, filho de Ox, filho de José, filho de Oziel, filho de Helcias, filho de Ananias, filho de Gedeão, filho de Rafaim, filho de Aquitob, filho de Eliab, filho de Natanael, filho de Salamiel, filho de Surisadai, filho de Simeão, filho de Israel."
-  },
-  {
-   "v": 2,
-   "t": "Seu marido, Manassés, era da sua tribo e da sua família; tinha morrido no tempo da colheita da cevada."
-  },
-  {
-   "v": 3,
-   "t": "Estava de pé junto aos que atavam os feixes no campo, e o calor do sol atingiu-lhe a cabeça; caiu de cama e morreu em Betúlia, sua cidade. Sepultaram-no com seus pais, no campo que fica entre Dotaim e Balamon."
-  },
-  {
-   "v": 4,
-   "t": "Judite ficou viúva em sua casa durante três anos e quatro meses.",
-   "np": 1
-  },
-  {
-   "v": 5,
-   "t": "Tinha feito para si uma tenda sobre o terraço da casa; cingia os rins com um saco e vestia as roupas da sua viuvez;"
-  },
-  {
-   "v": 6,
-   "t": "e jejuava todos os dias da sua viuvez, exceto nas vésperas dos sábados e nos sábados, nas vésperas das luas novas e nas luas novas, e nas festas e dias de alegria da casa de Israel."
-  },
-  {
-   "v": 7,
-   "t": "Era de bela aparência e de rosto muito formoso, sábia de coração e de bom juízo, e muito considerada. Seu marido Manassés, filho de José, filho de Aquitob, filho de Melquis, filho de Eliab, filho de Natanael, filho de Surisadai, filho de Simeão, filho de Israel, tinha-lhe deixado ouro e prata, servos e servas, gado e terras, e ela vivia nas suas propriedades;"
-  },
-  {
-   "v": 8,
-   "t": "e ninguém dizia uma palavra má contra ela, porque temia muito a Deus."
-  },
-  {
-   "s": "Judite repreende os chefes"
-  },
-  {
-   "v": 9,
-   "t": "Judite soube das palavras amargas do povo contra o chefe, porque tinham perdido o ânimo pela falta de água; e soube também de todas as palavras que Ozias lhes tinha dito, e como lhes tinha jurado que entregaria a cidade aos assírios depois de cinco dias.",
-   "np": 1
-  },
-  {
-   "v": 10,
-   "t": "Mandou a sua serva, que administrava todos os seus bens, chamar Ozias, Cabris e Carmis, os anciãos da sua cidade."
-  },
-  {
-   "v": 11,
-   "t": "Eles vieram, e ela lhes disse: Ouvi-me, chefes dos habitantes de Betúlia: não é justa a palavra que dissestes hoje diante do povo, nem o juramento que pronunciastes entre Deus e vós, dizendo que entregaríeis a cidade aos nossos inimigos, se nestes dias o Senhor nosso Deus não viesse em nosso socorro."
-  },
-  {
-   "v": 12,
-   "t": "Quem sois vós, que hoje pusestes Deus à prova e vos colocastes no lugar de Deus no meio dos filhos dos homens?"
-  },
-  {
-   "v": 13,
-   "t": "Agora pondes à prova o Senhor todo-poderoso, e nunca compreendereis nada."
-  },
-  {
-   "v": 14,
-   "t": "Se não podeis sondar a profundidade do coração humano nem compreender os pensamentos da sua mente, como haveis de perscrutar a Deus, que fez todas estas coisas, conhecer a sua mente e compreender o seu pensamento? Não, irmãos, não provoqueis a ira do Senhor nosso Deus."
-  },
-  {
-   "v": 15,
-   "t": "Porque, se ele não quiser socorrer-nos nestes cinco dias, tem poder para nos proteger quando quiser, ou para nos destruir diante dos nossos inimigos."
-  },
-  {
-   "v": 16,
-   "t": "Não exijais garantias dos desígnios do Senhor nosso Deus, porque Deus não é como um homem, que se intimida com ameaças, nem como um filho de homem, que se possa julgar."
-  },
-  {
-   "v": 17,
-   "t": "Por isso, esperando dele a salvação, invoquemo-lo em nosso socorro, e ele ouvirá a nossa voz, se lhe agradar."
-  },
-  {
-   "v": 18,
-   "t": "Porque não surgiu na nossa geração, e não há hoje entre nós, nem tribo, nem família, nem povo, nem cidade que adore deuses feitos por mãos humanas, como aconteceu nos tempos antigos,",
-   "np": 1
-  },
-  {
-   "v": 19,
-   "t": "e por isso os nossos pais foram entregues à espada e ao saque, e caíram numa grande ruína diante dos nossos inimigos."
-  },
-  {
-   "v": 20,
-   "t": "Nós não conhecemos outro Deus senão ele; por isso esperamos que ele não nos despreze nem afaste a sua salvação da nossa raça."
-  },
-  {
-   "v": 21,
-   "t": "Porque, se formos tomados, toda a Judeia será tomada, e o nosso santuário será saqueado; e Deus pedirá contas da sua profanação ao nosso sangue."
-  },
-  {
-   "v": 22,
-   "t": "E fará recair sobre a nossa cabeça, entre as nações onde formos escravos, a morte dos nossos irmãos, o cativeiro da terra e a devastação da nossa herança; seremos objeto de escândalo e de ultraje diante dos que nos possuírem,"
-  },
-  {
-   "v": 23,
-   "t": "porque a nossa escravidão não nos trará favor, mas o Senhor nosso Deus fará dela uma desonra."
-  },
-  {
-   "v": 24,
-   "t": "Agora, pois, irmãos, mostremos aos nossos irmãos que a vida deles depende de nós, e que o santuário, o templo e o altar se apoiam em nós."
-  },
-  {
-   "v": 25,
-   "t": "Além de tudo isso, demos graças ao Senhor nosso Deus, que nos põe à prova como fez com os nossos pais.",
-   "np": 1
-  },
-  {
-   "v": 26,
-   "t": "Lembrai-vos de tudo o que ele fez com Abraão e com Isaac, e de tudo o que aconteceu a Jacó na Mesopotâmia da Síria, quando apascentava as ovelhas de Labão, irmão de sua mãe."
-  },
-  {
-   "v": 27,
-   "t": "Porque ele não nos submeteu ao fogo, como fez com eles, para sondar os seus corações, nem se vingou de nós; mas o Senhor castiga os que se aproximam dele, para adverti-los."
-  },
-  {
-   "v": 28,
-   "t": "Ozias lhe respondeu: Tudo o que disseste, o disseste com bom coração, e ninguém pode opor-se às tuas palavras,",
-   "np": 1
-  },
-  {
-   "v": 29,
-   "t": "porque não é de hoje que se manifesta a tua sabedoria: desde o começo dos teus dias todo o povo conhece o teu entendimento, porque são bons os pensamentos do teu coração."
-  },
-  {
-   "v": 30,
-   "t": "Mas o povo tinha muita sede e nos obrigou a fazer o que lhes prometemos, e a fazer um juramento que não podemos violar."
-  },
-  {
-   "v": 31,
-   "t": "Agora, pois, ora por nós, porque és uma mulher piedosa, e talvez o nosso Deus te ouça e mande a chuva para encher as nossas cisternas, e não desfaleceremos mais."
-  },
-  {
-   "s": "O plano de Judite"
-  },
-  {
-   "v": 32,
-   "t": "Judite lhes disse: Ouvi-me: vou realizar uma obra que será lembrada de geração em geração pelos filhos da nossa raça.",
-   "np": 1
-  },
-  {
-   "v": 33,
-   "t": "Estareis esta noite à porta da cidade, e eu sairei com a minha serva; e, antes do dia em que dissestes que entregaríeis a cidade aos nossos inimigos, o Senhor visitará Israel pela minha mão, como confio."
-  },
-  {
-   "v": 34,
-   "t": "Mas não procureis saber o que vou fazer; não vos direi nada, até que esteja cumprido o que vou fazer."
-  },
-  {
-   "v": 35,
-   "t": "Ozias e os chefes lhe disseram: Vai em paz, e que o Senhor Deus esteja à tua frente para castigar os nossos inimigos."
-  },
-  {
-   "v": 36,
-   "t": "E, deixando a sua tenda, voltaram aos seus postos."
-  }
+  {"s": "Judite, a viúva de Betúlia"},
+  {"v": 1, "t": "Naqueles dias, soube disso Judite, filha de Merari, filho de Ox, filho de José, filho de Oziel, filho de Elcias, filho de Ananias, filho de Gedeão, filho de Rafaim, filho de Aquitob, filho de Elias, filho de Helcias, filho de Eliab, filho de Natanael, filho de Salamiel, filho de Surisadai, filho de Israel."},
+  {"v": 2, "t": "Seu marido, Manassés, era da sua tribo e da sua família; tinha morrido no tempo da colheita da cevada."},
+  {"v": 3, "t": "Estava de pé junto aos que atavam os feixes no campo, e o calor do sol atingiu-lhe a cabeça; caiu de cama e morreu em Betúlia, sua cidade. Sepultaram-no com seus pais, no campo que fica entre Dotaim e Balamon."},
+  {"v": 4, "t": "Judite ficou viúva em sua casa durante três anos e quatro meses.", "np": 1},
+  {"v": 5, "t": "Tinha feito para si uma tenda sobre o terraço da casa; cingia os rins com pano de saco e vestia as roupas da sua viuvez;"},
+  {"v": 6, "t": "e jejuava todos os dias da sua viuvez, exceto nas vésperas dos sábados e nos sábados, nas vésperas das luas novas e nas luas novas, e nas festas e dias de alegria da casa de Israel."},
+  {"v": 7, "t": "Era de bela aparência e de rosto muito formoso. Seu marido Manassés tinha-lhe deixado ouro e prata, servos e servas, gado e campos, e ela vivia nas suas propriedades;"},
+  {"v": 8, "t": "e ninguém dizia uma palavra má contra ela, porque temia muito a Deus."},
+  {"s": "Judite repreende os chefes"},
+  {"v": 9, "t": "Judite soube das palavras más do povo contra o chefe, porque tinham perdido o ânimo pela falta de água; e soube também de todas as palavras que Ozias lhes tinha dito, e como lhes tinha jurado que entregaria a cidade aos assírios depois de cinco dias."},
+  {"v": 10, "t": "Mandou a sua serva, que administrava todos os seus bens, chamar Cabris e Carmis, os anciãos da sua cidade."},
+  {"v": 11, "t": "Eles vieram, e ela lhes disse: Ouvi-me, chefes dos habitantes de Betúlia: não é justa a palavra que dissestes hoje diante do povo, nem o juramento que pronunciastes entre Deus e vós, dizendo que entregaríeis a cidade aos nossos inimigos, se nestes dias o Senhor não voltasse em vosso socorro."},
+  {"v": 12, "t": "E agora, quem sois vós, que hoje pusestes Deus à prova e vos colocastes no lugar de Deus no meio dos filhos dos homens?"},
+  {"v": 13, "t": "Agora pondes à prova o Senhor todo-poderoso, e nunca compreendereis nada."},
+  {"v": 14, "t": "Se não podeis sondar a profundidade do coração humano nem compreender os pensamentos da sua mente, como haveis de perscrutar a Deus, que fez todas estas coisas, conhecer a sua mente e compreender o seu pensamento? Não, irmãos, não provoqueis a ira do Senhor nosso Deus."},
+  {"v": 15, "t": "Porque, se ele não quiser socorrer-nos nestes cinco dias, tem poder para nos proteger quando quiser, ou para nos destruir diante dos nossos inimigos."},
+  {"v": 16, "t": "Não exijais garantias dos desígnios do Senhor nosso Deus, porque Deus não é como um homem, que se intimida com ameaças, nem como um filho de homem, que se deixa convencer."},
+  {"v": 17, "t": "Por isso, esperando dele a salvação, invoquemo-lo em nosso socorro, e ele ouvirá a nossa voz, se lhe agradar."},
+  {"v": 18, "t": "Porque não surgiu na nossa geração, e não há hoje entre nós, nem tribo, nem família, nem povo, nem cidade que adore deuses feitos por mãos humanas, como aconteceu nos tempos antigos,", "np": 1},
+  {"v": 19, "t": "e por isso os nossos pais foram entregues à espada e ao saque, e caíram numa grande ruína diante dos nossos inimigos."},
+  {"v": 20, "t": "Nós não conhecemos outro Deus senão ele; por isso esperamos que ele não nos despreze, nem a ninguém da nossa raça."},
+  {"v": 21, "t": "Porque, se formos tomados, toda a Judeia será tomada, e o nosso santuário será saqueado; e Deus pedirá contas da sua profanação ao nosso sangue."},
+  {"v": 22, "t": "E fará recair sobre a nossa cabeça, entre as nações onde formos escravos, a morte dos nossos irmãos, o cativeiro da terra e a devastação da nossa herança; seremos objeto de escândalo e de ultraje diante dos que nos possuírem,"},
+  {"v": 23, "t": "porque a nossa escravidão não nos trará favor, mas o Senhor nosso Deus fará dela uma desonra."},
+  {"v": 24, "t": "Agora, pois, irmãos, mostremos aos nossos irmãos que a vida deles depende de nós, e que o santuário, o templo e o altar se apoiam em nós."},
+  {"v": 25, "t": "Além de tudo isso, demos graças ao Senhor nosso Deus, que nos põe à prova como fez com os nossos pais.", "np": 1},
+  {"v": 26, "t": "Lembrai-vos de tudo o que ele fez com Abraão, de como pôs Isaac à prova, e de tudo o que aconteceu a Jacó na Mesopotâmia da Síria, quando apascentava as ovelhas de Labão, irmão de sua mãe."},
+  {"v": 27, "t": "Porque ele não nos submeteu ao fogo, como fez com eles, para sondar os seus corações, nem se vingou de nós; mas o Senhor castiga os que se aproximam dele, para adverti-los."},
+  {"v": 28, "t": "Ozias lhe respondeu: Tudo o que disseste, o disseste com bom coração, e ninguém pode opor-se às tuas palavras,", "np": 1},
+  {"v": 29, "t": "porque não é de hoje que se manifesta a tua sabedoria: desde o começo dos teus dias todo o povo conhece o teu entendimento, porque são bons os pensamentos do teu coração."},
+  {"v": 30, "t": "Mas o povo tinha muita sede e nos obrigou a fazer o que lhes prometemos, e a fazer um juramento que não podemos violar."},
+  {"v": 31, "t": "Agora, pois, ora por nós, porque és uma mulher piedosa, e o Senhor mandará a chuva para encher as nossas cisternas, e não desfaleceremos mais."},
+  {"s": "O plano de Judite"},
+  {"v": 32, "t": "Judite lhes disse: Ouvi-me: vou realizar uma obra que será lembrada de geração em geração pelos filhos da nossa raça."},
+  {"v": 33, "t": "Estareis esta noite à porta da cidade, e eu sairei com a minha serva; e, antes do dia em que dissestes que entregaríeis a cidade aos nossos inimigos, o Senhor visitará Israel pela minha mão."},
+  {"v": 34, "t": "Mas não procureis saber o que vou fazer; não vos direi nada, até que esteja cumprido o que vou fazer."},
+  {"v": 35, "t": "Ozias e os chefes lhe disseram: Vai em paz, e que o Senhor Deus esteja à tua frente para castigar os nossos inimigos."},
+  {"v": 36, "t": "E, deixando a sua tenda, voltaram aos seus postos."}
  ],
- "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "Judite quer dizer a judia: ela personifica o povo fiel. A longa genealogia, rara para uma mulher, sublinha a sua dignidade. É da tribo de Simeão (9,2).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 6,
-   "texto": "Como a profetisa Ana, que servia a Deus noite e dia com jejuns e orações (Lucas 2,36-37).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 12,
-   "texto": "Pôr Deus à prova, impondo-lhe prazos e condições: é o pecado de Israel no deserto (Êxodo 17,7; Deuteronômio 6,16), que Jesus recusará (Mateus 4,7).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n04",
-   "v": 16,
-   "texto": "Ver Números 23,19.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n05",
-   "v": 27,
-   "texto": "A provação como pedagogia de Deus: a Carta aos Hebreus retomará o tema (Hebreus 12,5-11).",
-   "origem": "projeto antigo"
-  }
- ],
+ "notas": [],
  "comentarios": {}
 }
