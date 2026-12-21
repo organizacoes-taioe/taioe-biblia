@@ -1,0 +1,5 @@
+# Pistas (lat-paralelos)
+
+- Est 4 ≈ judite 4: 4,1-3 (cilício e cinza; Jdt 4,9-15; Jn 3,5-9) — não copiar a base de lá; ver judite/004/base/; já tem 5 arquivo(s) latinos/medievais (comestor-historia-scholastica-judith, dionisio-cartuxo-enarratio-in-judith, glossa-ordinaria-liber-judith, lapide-commentaria-in-judith, rabano-expositio-in-librum-judith)
+- Est 4 ≈ neemias 9: 4,1-3.16 (jejum, cilício e cinza; Ne 9,1-3) — não copiar a base de lá; ver neemias/009/base/; já tem 7 arquivo(s) latinos/medievais (beda-in-ezram-et-neemiam, caetano-commentarii-in-nehemiam, comestor-historia-scholastica-nehemiae, dionisio-cartuxo-enarratio-in-nehemiam, glossa-ordinaria-liber-ii-esdrae, lapide-commentaria-in-nehemiam…)
+- Est 4 ≈ genesis 44: 4,13-14 (Judá intercede; Gn 44,18-34; Mt 10,32-33) — não copiar a base de lá; ver genesis/044/base/; já tem 6 arquivo(s) latinos/medievais (agostinho-locutiones-in-heptateuchum-1, agostinho-quaestiones-in-heptateuchum-1, ambrosio-de-ioseph, jeronimo-quaestiones-hebraicae, lapide-commentaria-in-genesim, rabano-in-genesim)
