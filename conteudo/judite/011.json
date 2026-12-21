@@ -35,5 +35,19 @@
  "notas": [
   {"id": "n01", "v": 5, "apos": "meu senhor", "texto": "Para Judite, «o meu senhor» é Deus; Holofernes entende que é ele.", "origem": "revista do projeto antigo: só o duplo sentido, sem a frase sobre a ironia"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "duplo-sentido",
+     "titulo": "«Não direi mentira ao meu senhor»: as palavras de duplo sentido de Judite",
+     "versiculos": [5, 6, 16, 17, 18, 19],
+     "itens": [
+      {"id": "ps-agostinho-sermao-49-1-nao-convinha-a-pudica-mentir", "autor": "Sermão antigo atribuído a Santo Agostinho", "sobre": "sermão do Apêndice dos sermões de Agostinho (séc. V–VI), de autor desconhecido", "obra": "Sermão 49, sobre Judite, II (Sermo XLIX, De Judith II)", "passagem": "sermão 49, § 1 (apêndice) (PL 39, 1840–1841) (PL 39, 1840–1841 (Corpus Corporum, mlat.uzh.ch))", "texto": "Conserva o aspecto que atrai e, para que o pudor assim guardado não seja violentado, fala a Holofernes de modo que ele conceba um desejo vazio: «Eu, tua serva, o Senhor Deus me enviou para fazer uma coisa de que se admirará todo aquele que a ouvir; pois eu, tua serva, adoro o Deus do céu; e agora sairei de noite e orarei ao Senhor do céu, e ele me anunciará quando fará isso; e então te conduzirei pelo meio da Judeia e porei o teu trono no meio da cidade, e nenhum cão moverá a língua contra ti, porque isto me foi mostrado pelo Senhor.» Não convinha a uma mulher pudica mentir: falou a quem não entendia, e cumpriu pelas obras o que prometeu.", "link": "https://mlat.uzh.ch/browser/cps_2.AuInAuH.SeSuDeS", "original": "Species custodit, quae blanditur; et ne violenter pudicitia custodita laedatur, Holofernem alloquitur, ut desiderium inane concipiatur: Ego, inquit, ancilla tua, misit me Dominus Deus facere rem, in qua nurabitur omnis qui audierit eam; quoniam ancilla tua Deum coeli observo; et nunc ibo per noctem, et orabo ad Dominum coeli: et nuntrabit mihi quando faciet haec, et ducam te per mediam Judaeam, et ponam sedem tuam in media civitate, et canis non mutiet lingua sua contra te, quoniam mihi haec ostensa sunt a Domino. Non decuit pudicam mentiri, non intelligentibus dixit, perfecit actibus quod promisit."},
+      {"id": "lapide-jdt11-6-palavras-de-duplo-sentido-e-o-oraculo-de-pirro", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Judite (Commentaria in Judith)", "passagem": "Comentário a Jdt 11,6 (Vg 11,5): «Perfectam rem faciet Dominus tecum» (Lyon, Pelagaud, t. II (OCR do archive.org; letras corrigidas nos erros evidentes, sem conferência na imagem); Lápide numera pela Vulgata)", "texto": "«O Senhor fará contigo uma obra perfeita»: isto é, Deus dará a vitória perfeita, não a ti, Holofernes, como pensas, mas a mim e aos judeus, contra ti. É um estratagema de guerra, com o qual Judite brinca com Holofernes e o engana pela ambiguidade das palavras, e assim o leva à armadilha da morte.", "link": "https://archive.org/details/commentariainscr02lapi", "original": "Perfectam rem faciet Dominus tecum, scilicet perfectam Deus dabit victoriam, non tibi, ut tu putas, o Holofernes, sed mihi et Judaeis de te. Est stratagema bellicum, quo Judith Holofernem ambiguitate verborum ludit et illudit, itaque in fraudem et laqueum necis inducit. [...] Sic Apollo Delphicus illusit Pyrrho, de victoria contra Romanos consulenti, dicens: Aio te, Aeacida, Romanos vincere posse. Quod perperam sibi applicuit Pyrrhus, quasi ipse Romanos esset victurus, cum Apollo intelligeret de Romanis, quod ipsi vincerent Pyrrhum, ut re ipsa vicerunt."}
+     ]
+    }
+   ]
+  }
+ }
 }
