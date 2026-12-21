@@ -1,0 +1,17 @@
+"""São Gregório de Nissa (PG 44-46) por nome, frase típica e citação da LXX de Ester (REGRAS_EST em _ester_gregos.py). Nenhum Padre grego comentou Ester seguidamente: são passagens.
+
+    systemd-run --user --scope --slice=pesado.slice -q -- python3 -I -X utf8 est-gregos-nissa.py
+
+Grava ester/<ccc>/base/nissa-<autor>-passagens.md. Aproximado: ler o contexto no PDF antes de citar.
+"""
+import os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import _ester_gregos as G, _ester_comum as C
+
+AUT = {'Nissa': 'São Gregório de Nissa (c. 335–c. 395)'}
+VOL = {'Nissa': '44–46'}
+falhas, fontes = [], []
+fontes += G.colher('Gregory of Nyssa_PG 44-46', 'Nissa', [(x + '.pdf', x) for x in ['De beneficentia', 'Contra usurarios', 'De pauperum amore', 'De virginitate', 'De vita Mosis', 'In Ecclesiasten', 'Orationes viii de beatitudinibus', 'Oratio catechetica magna', 'De instituto Christiano', 'De perfectione Christiana ad Olympium monachum', 'De mortuis non esse dolendum', 'De infantibus praemature abreptis', 'De oratione dominica orationes v', 'Dialogus de anima et resurrectione', 'In inscriptiones Psalmorum', 'Testimonia adversus Judaeos', 'De iis qui baptismum differunt', 'Epistulae', 'In sanctum pascha', 'In diem luminum', 'Contra fornicarios', 'Adversus eos qui castigationes aegre ferunt', 'De professione Christiana ad Harmonium', 'De opificio hominis', 'In Canticum canticorum', 'Vita sanctae Macrinae', 'Encomium in xl martyres i', 'Encomium in xl martyres ii', 'De pythonissa ad Theodosium episcopum', 'De sancto Theodoro', 'In illud Quatenus uni ex his fecistis mihi fecistis', 'Epistula canonica ad Letoium']], falhas, 'nissa')
+print(len(fontes), 'obras;', falhas)
+PISTAS = [(4, 'Gregório de Nissa, De virginitate e Vita Mosis: mulheres fortes (Ester): só se achadas acima (indicação de memória, a conferir).')]
+G.lote('est-gregos-nissa', 'gregos-nissa', 'nissa', AUT, VOL, fontes, falhas, PISTAS, descr='Gregório de Nissa por nome, frase e LXX (De beneficentia, De virginitate, Vita Mosis, In Eccl., Beatitudes etc.)', obras_txt='obras da PG 44–46 listadas no script')

@@ -1,0 +1,5 @@
+# Pistas (gregos-paralelos)
+
+- Agag, rei de Amalec, e o agagita Amã (Est 3,1 ≈ 1 Sm 15; os Padres veem em Amã o descendente de Amalec). Base já existente em pesquisa/1samuel/<ccc>/base/: 1Sm 15: 3 gregos (origenes-fragmenta-in-i-regnorum, procopio-commentarii-in-regna, teodoreto-quaestiones-in-regnorum), 2 orientais (aphrahat-demonstration-15-1samuel, aphrahat-demonstration-3-1samuel). Os gregos e os orientais de lá valem aqui; NÃO foram copiados.
+- a guerra eterna contra Amalec (Ex 17,8-16; Est 3 e 9). Base já existente em pesquisa/exodo/<ccc>/base/: Ex 17: 6 gregos (cirilo-de-adoratione-exodo, cirilo-glaphyra-in-exodum, nissa-vida-de-moises, origenes-escolios-gregos-exodo, procopio-commentarii-in-exodum, teodoreto-quaestiones-in-exodum), 3 orientais (aphrahat-demonstration-3-exodo, ephrem-against-mani-exodo, ephrem-fifth-discourse-to-hypatius-exodo). Os gregos e os orientais de lá valem aqui; NÃO foram copiados.
+- apagar a memória de Amalec (Dt 25,17-19). Base já existente em pesquisa/deuteronomio/<ccc>/base/: Dt 25: SEM pasta de base. Os gregos e os orientais de lá valem aqui; NÃO foram copiados.
