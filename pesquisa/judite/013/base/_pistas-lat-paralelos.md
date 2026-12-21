@@ -1,0 +1,5 @@
+# Pistas (lat-paralelos)
+
+- Jdt 13 ≈ juizes 4: 13,6-10 (a mulher que mata o chefe inimigo, Jael e Sísara; Jz 4,17-22; 5,24-27) — não copiar a base de lá; ver juizes/004/base/; já tem 9 arquivo(s) latinos/medievais (agostinho-locutiones-in-heptateuchum-7, agostinho-passagens-sobre-juizes, agostinho-quaestiones-in-heptateuchum-7, ambrosio-passagens-sobre-juizes, comestor-historia-libri-iudicum, jeronimo-de-situ-locorum…)
+- Jdt 13 ≈ 1samuel 17: 13,10.19 (Davi corta a cabeça de Golias; 1 Sm 17,45-51) — não copiar a base de lá; ver 1samuel/017/base/; já tem 12 arquivo(s) latinos/medievais (agostinho-enarrationes-sl-143, agostinho-passagens-sobre-1samuel, ambrosio-passagens-sobre-1samuel, beda-in-primam-partem-samuhelis, caetano-commentarii-in-i-regum, comestor-historia-libri-i-regum…)
+- Jdt 13 ≈ juizes 9: 13,10.19 (a mulher e a pedra de moinho; Jz 9,53-54) — não copiar a base de lá; ver juizes/009/base/; já tem 8 arquivo(s) latinos/medievais (agostinho-locutiones-in-heptateuchum-7, agostinho-passagens-sobre-juizes, agostinho-quaestiones-in-heptateuchum-7, comestor-historia-libri-iudicum, jeronimo-de-situ-locorum, jeronimo-passagens-sobre-juizes…)

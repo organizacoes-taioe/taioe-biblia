@@ -1,0 +1,4 @@
+# Pistas (lat-citacoes)
+
+- Rupertus Tuitiensis — Commentaria in Apocalypsim, remissão de Migne «(Judith. III)» → Jdt 3 (Vulgata de Jerônimo; conferir o versículo): «…s qui eripiat vos de manu mea? » Itemque in libro Judith scriptum est: « Praeceperat enim Holoferni Nabuchodonosor rex, ut omnes deos terrae exterminaret, videlicet ut ipse solus diceretur Deus ab iis nationibus quae potuissent ejus potentiae subjugari» — https://mlat.uzh.ch/browser/cps_2.RupTui.CoInAp3
+- Herveus Burgidolensis — Commentaria in Isaiam, remissão de Migne «(Judith III, 1-7)» → Jdt 3,1 (Vulgata de Jerônimo; conferir o versículo): «…parabili, quia Filius ex Patre est. Qui scilicet Pater dabit in conspectu ejus gentes, secundum quod legati populorum ad Holofernem dixisse feruntur: « Ecce nos servi Nabuchodonosor regis magni in conspectu tuo sumus: utere nobis, ut placet ante faciem tuam» — https://mlat.uzh.ch/browser/cps_2.HerBur.CoInIs3

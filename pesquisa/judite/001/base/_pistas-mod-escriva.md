@@ -1,0 +1,4 @@
+# Pistas (mod-escriva)
+
+- São Josemaria Escrivá, amigos-de-dios 286 (https://escriva.org/es/amigos-de-dios/286/): menciona Judite sem citar o capítulo («…yaba esa esperanza? ¿Quién era Ella, para los hombres y mujeres de entonces? Las grandes heroínas del Viejo Testamento –Judit, Ester, Débora– consiguieron ya en la tierra una gloria humana, fueron aclamadas por el pueblo, ensalzadas. El trono de María, como el de su Hijo, es la Cruz. …»); SÓ INDÍCIO, original espanhol, conferir
+- São Josemaria Escrivá, la-abadesa-de-las-huelgas 1. Generalidades (https://escriva.org/es/la-abadesa-de-las-huelgas/95/): menciona Judite sem citar o capítulo («… hacer cesar, o a los menos disminuir en gran parte el motivo y causa de tanto pasmo y admiración; porque sin hablar de Judit, en cuyas manos había puesto Dios la salud de su pueblo, registrarán muchos establecimientos semejantes a los de Fuente Embraud. En la Orden de Santa Brígida[^…»); SÓ INDÍCIO, original espanhol, conferir

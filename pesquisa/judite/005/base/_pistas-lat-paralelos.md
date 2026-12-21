@@ -1,0 +1,5 @@
+# Pistas (lat-paralelos)
+
+- Jdt 5 ≈ genesis 11: 5,6-9 (Aquior conta a história dos hebreus: Ur, Harã, Abraão; Gn 11,31–12,5) — não copiar a base de lá; ver genesis/011/base/; já tem 7 arquivo(s) latinos/medievais (agostinho-de-civitate-dei, agostinho-locutiones-in-heptateuchum-1, agostinho-quaestiones-in-heptateuchum-1, beda-in-principium-genesis, jeronimo-quaestiones-hebraicae, lapide-commentaria-in-genesim…)
+- Jdt 5 ≈ exodo 14: 5,10-14 (o Egito, o mar Vermelho, o maná e a água do rochedo; Ex 14–17) — não copiar a base de lá; ver exodo/014/base/; já tem 9 arquivo(s) latinos/medievais (agostinho-locutiones-in-heptateuchum-2, agostinho-quaestiones-in-heptateuchum-2, ambrosio-passagens-sobre-o-exodo, beda-comentarios-pentateuco-exodo, jeronimo-de-situ-locorum, jeronimo-ep-78-mansoes…)
+- Jdt 5 ≈ numeros 21: 5,15-18 (Amorreus e a terra prometida; Nm 21) — não copiar a base de lá; ver numeros/021/base/; já tem 5 arquivo(s) latinos/medievais (agostinho-locutiones-in-heptateuchum-4, agostinho-quaestiones-in-heptateuchum-4, dionisio-bar-salibi-comentario-numeros, lapide-commentaria-in-numeros, rabano-enarrationes-numeros)

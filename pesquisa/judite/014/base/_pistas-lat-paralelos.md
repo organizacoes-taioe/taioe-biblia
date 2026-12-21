@@ -1,0 +1,4 @@
+# Pistas (lat-paralelos)
+
+- Jdt 14 ≈ 2samuel 20: 14,1-10 (a cabeça pendurada nos muros; 2 Sm 20,21-22; 1 Sm 31,10; 2 Rs 10,6-8) — não copiar a base de lá; ver 2samuel/020/base/; já tem 9 arquivo(s) latinos/medievais (agostinho-passagens-sobre-2samuel, caetano-commentarii-in-ii-regum, comestor-historia-libri-ii-regum, dionisio-cartuxo-enarratio-in-ii-regum, glossa-ordinaria-liber-ii-regum, jeronimo-passagens-sobre-2samuel…)
+- Jdt 14 ≈ esdras 6: 14,5-10 (Aquior vê a cabeça de Holofernes, crê e se circuncida; Gn 17,10-14; Rt 1,16) — não copiar a base de lá; ver esdras/006/base/; já tem 9 arquivo(s) latinos/medievais (agostinho-passagens-sobre-esdras, beda-in-ezram-et-neemiam, caetano-commentarii-in-hezram, comestor-historia-scholastica-esdrae, dionisio-cartuxo-enarratio-in-esdram, glossa-ordinaria-liber-i-esdrae…)

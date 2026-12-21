@@ -1,0 +1,5 @@
+# Pistas (lat-paralelos)
+
+- Jdt 4 ≈ 2reis 19: 4,1-15 (o povo e o sumo sacerdote clamam; Ezequias no templo; 2 Rs 19,1-19) — não copiar a base de lá; ver 2reis/019/base/; já tem 8 arquivo(s) latinos/medievais (ambrosio-passagens-sobre-2reis, caetano-commentarii-in-iv-regum, comestor-historia-libri-iv-regum, glossa-ordinaria-liber-iv-regum, jeronimo-passagens-sobre-2reis, lapide-commentaria-in-iv-regum…)
+- Jdt 4 ≈ neemias 9: 4,9-15 (jejum, cilício e cinza; Ne 9,1-3; Jn 3,5-9; Est 4,1-3) — não copiar a base de lá; ver neemias/009/base/; já tem 7 arquivo(s) latinos/medievais (beda-in-ezram-et-neemiam, caetano-commentarii-in-nehemiam, comestor-historia-scholastica-nehemiae, dionisio-cartuxo-enarratio-in-nehemiam, glossa-ordinaria-liber-ii-esdrae, lapide-commentaria-in-nehemiam…)
+- Jdt 4 ≈ josue 7: 4,9-12 (cinza sobre a cabeça; Js 7,6) — não copiar a base de lá; ver josue/007/base/; já tem 7 arquivo(s) latinos/medievais (agostinho-locutiones-in-heptateuchum-6, agostinho-quaestiones-in-heptateuchum-6, ambrosio-passagens-sobre-josue, jeronimo-de-situ-locorum, jeronimo-passagens-sobre-josue, lapide-commentaria-in-iosue…)
