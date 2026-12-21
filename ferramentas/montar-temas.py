@@ -47,7 +47,17 @@ T = json.load(open(temas_arq, encoding='utf-8'))
 cap_json = json.load(open(ARQ, encoding='utf-8'))
 trechos = cap_json['trechos']
 ultimo = max(int(v['v']) for v in cap_json['texto'] if 'v' in v and str(v['v']).isdigit())
-faixa = {t['id']: (t['de'], (trechos[i + 1]['de'] - 1) if i + 1 < len(trechos) else ultimo) for i, t in enumerate(trechos)}
+
+def _num(v):
+    """Número do versículo; os de letra (Est 4,17a) valem pelo número."""
+    return int(re.match(r'\d+', str(v)).group())
+
+
+def _fim(prox):
+    return _num(prox) if not str(prox).isdigit() else _num(prox) - 1
+
+
+faixa = {t['id']: (_num(t['de']), _fim(trechos[i + 1]['de']) if i + 1 < len(trechos) else ultimo) for i, t in enumerate(trechos)}
 
 publicados = {}
 for com in (cap_json.get('comentarios') or {}).values():

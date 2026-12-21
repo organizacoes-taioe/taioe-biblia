@@ -1,0 +1,4 @@
+# Est 2: modernos
+Nada entregue (0). Não deu tempo de ler Lápide e Dionísio de 2,15 ao 2,17; pistas de Escrivá: Amigos de Deus 173 e 286 só mencionam Ester sem comentar (indício, não serve).
+Como se procurou: BASE.md e base/ de cada capítulo, mapa fontes/ester.md; texto de Tomás baixado e conferido no Corpus Thomisticum; Lápide e Dionísio lidos do OCR da base (não conferidos na imagem; o latim foi normalizado pela leitura do OCR); Escrivá do trecho já gravado em _pistas-escriva.md (o escriva.org bloqueou o download por Cloudflare). A busca na web por Francisco de Sales, Teresa de Lisieux e «non pro te sed pro omnibus» não achou texto utilizável; por falta de tempo (prazo curto) não foram buscados Afonso de Ligório, Montfort, Boaventura (Speculo), Lourenço de Bríndisi, Belarmino, Catecismo e Papas.
+

@@ -1,0 +1,80 @@
+{
+ "livro": "ester",
+ "cap": 2,
+ "estado": "em revisão",
+ "atualizado": "2026-12-21",
+ "trechos": [
+  {"id": "1", "titulo": "A procura de uma nova rainha", "de": 1},
+  {"id": "2", "titulo": "Mardoqueu e Ester", "de": 5},
+  {"id": "3", "titulo": "Ester torna-se rainha", "de": 15},
+  {"id": "4", "titulo": "Mardoqueu descobre uma conspiração", "de": 19}
+ ],
+ "texto": [
+  {"s": "A procura de uma nova rainha"},
+  {"v": 1, "t": "Depois desses acontecimentos, quando a ira do rei Assuero se acalmou, ele se lembrou de Vasti, do que ela tinha feito e do que fora decretado contra ela."},
+  {"v": 2, "t": "Então os jovens que serviam o rei disseram: Procurem-se para o rei moças virgens de bela aparência;"},
+  {"v": 3, "t": "nomeie o rei comissários em todas as províncias do seu reino, e reúnam eles todas as moças virgens de bela aparência na cidadela de Susa, na casa das mulheres, aos cuidados de Egeu, eunuco do rei, guarda das mulheres; e que lhes sejam dados os unguentos de beleza."},
+  {"v": 4, "t": "E a moça que agradar aos olhos do rei reinará em lugar de Vasti. A proposta agradou ao rei, e ele assim fez."},
+  {"s": "Mardoqueu e Ester"},
+  {"v": 5, "t": "Havia na cidadela de Susa um judeu chamado Mardoqueu, filho de Jair, filho de Semei, filho de Cis, benjaminita,"},
+  {"v": 6, "t": "que fora levado de Jerusalém para o exílio com os deportados que foram levados com Jeconias, rei de Judá, deportados por Nabucodonosor, rei da Babilônia."},
+  {"v": 7, "t": "Ele criava Hadassa, isto é, Ester, filha do seu tio, porque ela não tinha pai nem mãe. A moça era de belo porte e de bela aparência; e, quando o pai e a mãe dela morreram, Mardoqueu adotou-a como filha."},
+  {"v": 8, "t": "Quando se divulgaram a ordem do rei e o seu decreto, e muitas moças foram reunidas na cidadela de Susa aos cuidados de Egeu, também Ester foi levada ao palácio do rei, aos cuidados de Egeu, guarda das mulheres.", "np": 1},
+  {"v": 9, "t": "A moça agradou-lhe e ganhou a sua benevolência; ele se apressou a dar-lhe os unguentos de beleza e as suas porções de comida, e também as sete moças escolhidas do palácio do rei que lhe cabiam; e transferiu-a com as suas moças para o melhor lugar da casa das mulheres."},
+  {"v": 10, "t": "Ester não tinha revelado o seu povo nem a sua origem, porque Mardoqueu lhe ordenara que não o revelasse."},
+  {"v": 11, "t": "E todos os dias Mardoqueu passeava diante do pátio da casa das mulheres, para saber como Ester estava e o que acontecia com ela."},
+  {"v": 12, "t": "Quando chegava a vez de cada moça ir ao rei Assuero, depois de ter cumprido o regulamento das mulheres durante doze meses — pois assim se completavam os dias dos seus tratamentos de beleza: seis meses com óleo de mirra e seis meses com bálsamos e unguentos de mulheres —,", "np": 1},
+  {"v": 13, "t": "a moça ia ao rei deste modo: tudo o que ela pedisse lhe era dado, para levar consigo da casa das mulheres ao palácio do rei."},
+  {"v": 14, "t": "Ela ia à tarde e, pela manhã, voltava para a segunda casa das mulheres, aos cuidados de Sasagaz, eunuco do rei, guarda das concubinas. Não voltava mais ao rei, a não ser que o rei a desejasse e ela fosse chamada pelo nome."},
+  {"s": "Ester torna-se rainha"},
+  {"v": 15, "t": "Quando chegou a vez de Ester, filha de Abiail, tio de Mardoqueu, que a adotara como filha, de ir ao rei, ela não pediu nada além do que Egeu, eunuco do rei, guarda das mulheres, lhe indicou. E Ester ganhava a simpatia de todos os que a viam."},
+  {"v": 16, "t": "Ester foi levada ao rei Assuero, ao seu palácio real, no décimo mês, que é o mês de Tebet, no sétimo ano do seu reinado."},
+  {"v": 17, "t": "O rei amou Ester mais do que todas as mulheres, e ela ganhou a sua simpatia e o seu favor mais do que todas as virgens. Ele pôs a coroa real na cabeça dela e a fez rainha em lugar de Vasti."},
+  {"v": 18, "t": "Depois o rei deu um grande banquete a todos os seus príncipes e servidores, o banquete de Ester; concedeu às províncias uma dispensa de impostos e distribuiu presentes com generosidade real."},
+  {"s": "Mardoqueu descobre uma conspiração"},
+  {"v": 19, "t": "Quando as virgens foram reunidas pela segunda vez, Mardoqueu estava sentado à porta do rei."},
+  {"v": 20, "t": "Ester ainda não tinha revelado a sua origem nem o seu povo, como Mardoqueu lhe ordenara; pois Ester cumpria as ordens de Mardoqueu, como no tempo em que era criada por ele."},
+  {"v": 21, "t": "Naqueles dias, enquanto Mardoqueu estava sentado à porta do rei, Bagatã e Tares, dois eunucos do rei, guardas da entrada, se irritaram e procuravam um modo de atentar contra o rei Assuero.", "np": 1},
+  {"v": 22, "t": "Mardoqueu soube da trama e a contou à rainha Ester, e Ester a comunicou ao rei em nome de Mardoqueu."},
+  {"v": 23, "t": "Investigou-se o caso e foi comprovado, e os dois foram pendurados numa forca. E isso foi escrito no livro dos Anais, na presença do rei."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 6, "texto": "Jeconias é o rei Joaquin, levado para a Babilônia em 597 a.C.", "origem": "revista do projeto antigo", "apos": "Jeconias"}
+ ],
+ "comentarios": {
+  "3": {
+   "temas": [
+    {
+     "id": "ester-sem-enfeites",
+     "titulo": "«Não pediu nada»: Ester sem enfeites, amada e coroada, figura de Maria e da Igreja",
+     "versiculos": [15, 16, 17],
+     "itens": [
+      {"id": "antonio-sermoes-assuncao-ester-nao-pediu-enfeites", "autor": "Santo Antônio de Pádua", "sobre": "frade franciscano (1195–1231), pregador, Doutor da Igreja", "obra": "Sermões festivos: sermão da Assunção da Bem-aventurada Virgem Maria (Sermones festivi)", "passagem": "Sermão da Assunção, sobre Est 2,15-16 (Sermones dominicales et festivi, ed. crítica (Pádua, Messaggero, 1979), pelo texto de documentacatholicaomnia.eu; trecho curto)", "texto": "Ester, quando devia entrar na presença do rei, não buscou adornos de mulher; deu-lhe para enfeite tudo o que quis Egeu, o eunuco, guarda das virgens. Era muito bela, de uma beleza incrível, e parecia graciosa e amável aos olhos de todos. Foi levada, pois, ao quarto do rei Assuero. E o rei a amou mais do que a todas as mulheres e pôs a coroa real na sua cabeça (Est 2,15-16). Ester significa «escondida»; Egeu, «festivo»; Assuero, «felicidade». Ester é a bem-aventurada Virgem Maria, que viveu recolhida por todos os lados e que o anjo encontrou escondida. Egeu, guarda das virgens, é Jesus Cristo. […] Esse Egeu adornou a nossa Ester, isto é, a bem-aventurada Virgem, tanto mais abundantemente quanto ela não buscou adornos de mulher. Pois não quis ter outro adornador, mas entregou-se toda ao arbítrio do guarda, por quem foi tão dignamente adornada que, neste dia, foi exaltada acima dos anjos.", "link": "https://www.documentacatholicaomnia.eu/03d/1195-1231,_Antonius_Patavinus,_Sermo_037_in_Assumptione_Beatae_Mariae,_LT.pdf", "original": "Esther, cum intrare deberet ad regem, non quaesivit cultum muliebrem, sed quaecumque voluit Egeus eunuchus, custos virginum, haec ei ad ornamentum dedit. Erat enim formosa valde, et incredibili pulchritudine omniumque oculis gratiosa et amabilis videbatur. Ducta est itaque ad cubiculum regis Assueri. Et amavit eam rex plusquam omnes mulieres; et posuit diadema regni in capite eius (Esth 2, 15-16). Esther absconsa, Egeus solemnis, Assuerus beatitudo interpretatur. Esther est beata Virgo Maria, quae circumquaque clausa latuit, quam absconsam Angelus invenit. Egeus, custos virginum, est Iesus Christus. [...] Hic Egeus nostram Esther, idest beatam Virginem, eo copiosius ornavit, quo ipsa cultum muliebrem non quaesivit. Nec enim se vel alium habere voluit ornatorem, sed totam se commisit custodis arbitrio, a quo tam decenter est ornata, ut hodierna die super angelos sit exaltata."},
+      {"id": "conrado-espelho-bmv-lectio-v-ester-coroada-e-o-seu-povo", "autor": "Conrado de Saxe (atribuído a São Boaventura)", "sobre": "franciscano alemão (†1279), pregador; o seu Espelho da Virgem Maria correu por séculos com o nome de São Boaventura; não canonizado", "obra": "Espelho da Bem-aventurada Virgem Maria, lição 5 (Speculum Beatae Mariae Virginis)", "passagem": "Lectio V (Quaracchi, 1904, p. 71) (ed. Quaracchi, 1904 (Bibliotheca Franciscana Ascetica Medii Aevi, t. IX), OCR do archive.org)", "texto": "Também a graça de Maria livra da morte eterna todos os que são livrados. Isso está bem representado em Ester, da qual se lê: «O rei a amou mais do que todas as mulheres, e ela encontrou graça e misericórdia diante dele mais do que todas as mulheres, e ele pôs a coroa real na sua cabeça.» Dessa graça que Ester teve diante do rei leem-se duas utilidades: uma, que ela mesma obteve a coroa; a outra, que livrou da morte o seu povo, condenado a morrer. Assim, nossa Ester, a bem-aventurada Maria, encontrou tanta graça diante do rei eterno que por ela não só chegou à coroa, mas socorreu também o gênero humano, entregue à morte.", "link": "https://archive.org/details/speculumbeataem00brungoog", "original": "Item, gratia Mariae liberat a morte aeterna universos, qui liberantur. Hoc bene signatum est in Esther, de qua legitur sic: Adamavit eam rex plus quam omnes mulieres, habuitque gratiam et misericordiam coram eo super omnes mulieres, et posuit diadema regni in capite eius. Huius autem gratiae, quam Esther coram rege habuit, duplex legitur fuisse utilitas: una, quod ipsa diadema regni obtinuit, alia, quod ipsa gentem suam morti dedicatam a morte eripuit. Sic certe nostra Esther, beata Maria, tantam gratiam coram rege aeterno invenit, quod per hanc non solum ipsa ad coronam pervenit, sed etiam generi humano, morti addicto subvenit."},
+      {"id": "rabano-expositio-ester-cap4-rei-ama-ester-diadema", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Exposição ao livro de Ester (Expositio in librum Esther)", "passagem": "livro IV (Est 2,16-17) (PL 109 (Migne; texto do Corpus Corporum))", "texto": "«Foi levada ao quarto do rei Assuero no décimo mês, chamado Tebet, no sétimo ano do seu reinado; e o rei a amou mais do que a todas as mulheres, e pôs na cabeça dela o diadema do reino, e fê-la reinar no lugar de Vasti.» […] No sétimo ano de Assuero, Ester chegou ao tálamo do rei; assim também a Igreja foi conduzida e unida a Cristo rei, no qual a graça do Espírito de sete dons permanece imutavelmente. «Amou-a mais do que a todas as mulheres», e ela obteve graça e misericórdia diante dele acima de todas as mulheres, isto é, acima de todas as nações da terra. «Pôs-lhe na cabeça o diadema do reino», quando a associou a si como consorte do reino; […] O Profeta, vendo a excelência dessa rainha, diz ao rei Cristo: «À tua direita está a rainha, vestida de ouro, em trajes bordados.» E logo, falando a ela, acrescenta: «Ouve, filha, vê, inclina o teu ouvido, esquece o teu povo e a casa de teu pai, pois o rei desejou a tua beleza.»", "link": "https://mlat.uzh.ch/browser/cps_2.RabMau.ExInLiE", "original": "« Ducta est itaque in cubiculum regis Assueri mense decimo, qui vocatur Tebeth, septimo anno regni ejus, et amavit eam rex plus quam omnes mulieres; et posuit diadema regni in capite ejus, fecitque eam regnare in loco Vasthi. » [...] Septimo ergo anno Assueri, Esther accessit ad thalamum regis. Et Ecclesia ad regem Christum, in quo septiformis Spiritus gratia incommutabiliter manet, adducta atque conjuncta est. « Quam ipse adamavit plus quam omnes mulieres, » habuitque gratiam et misericordiam coram eo super omnes mulieres, hoc est, super omnes nationes terrarum. « In cujus capite diadema regni posuit, » cum ipsam sibi consortem regni ascivit; [...] Hujus scilicet reginae excellentiam Propheta intuens ad regem Christum loquitur dicens: « Astitit regina a dextris tuis in vestitu deaurato, circumamicta varietate» Et statim ad ipsam loquens subjungit dicens: « Audi, filia, et vide, et inclina aurem tuam, et obliviscere populum tuum, et domum patris tui, quoniam concupivit rex decorem tuum."}
+     ]
+    },
+    {
+     "id": "casamento-com-o-rei",
+     "titulo": "Podia Ester casar-se com um rei pagão?",
+     "versiculos": [16, 17],
+     "itens": [
+      {"id": "lapide-ester-2-16-podia-ester-casar-com-um-infiel", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Ester (Commentaria in Esther)", "passagem": "Comentário a Ester 2, v. 16 (Lyon, Pelagaud, t. II (OCR do archive.org; não conferido na imagem); numeração da Vulgata de Jerônimo)", "texto": "Perguntarás se Ester, sendo fiel, podia licitamente casar-se com Assuero, que não o era. Respondo que podia, porque em Dt 7,3 só se proíbem aos judeus os casamentos com os cananeus, e não com os persas e outros povos; assim pensam Belarmino, Serário, Sánchez e outros. Acrescenta que Ester não podia recusar esse edito do rei sem provocar a sua ira contra si e contra os outros judeus; mais ainda, se ela resistisse, o rei poderia abusar dela contra a sua vontade e usar de violência. Enfim, Ester e Mardoqueu sentiam um impulso de Deus para aceitar o casamento com o rei, a fim de conquistá-lo para todo o seu povo e assim afastar o perigo de morte que Amã lhes preparava.", "link": "https://archive.org/details/commentariainscr02lapi", "original": "Quaeres an Esther fidelis licite potuerit nubere Assuero infideli. Resp. potuisse, quia Deut. 7, 3 tantum vetantur Iudaeis coniugia cum Chananitis, non autem cum Persis aliisque Gentibus. Ita Bellar., Serarius, Sanchez et alii. Adde Estherem non potuisse recusare hoc Regis edictum, ne eius in se ceterosque Iudaeos iram provocaret; imo si ipsa restitisset, potuisset rex ea nolente abuti, illique vim inferre. Denique sentiebant Esther et Mardochaeus Dei instinctum ad coniugium cum rege iucundum, ut eum toti genti suae conciliarent; itaque periculum necis ab Amano illis impendens discuterent."}
+     ]
+    }
+   ]
+  },
+  "4": {
+   "temas": [
+    {
+     "id": "rainha-obediente",
+     "titulo": "Rainha, e ainda obediente a Mardoqueu: a humildade de Ester",
+     "versiculos": [20],
+     "itens": [
+      {"id": "ruperto-victoria-verbi-viii-15-ester-obedece-humilde", "autor": "Ruperto de Deutz", "sobre": "abade beneditino (c. 1075–1129), teólogo", "obra": "A vitória do Verbo de Deus (De victoria Verbi Dei)", "passagem": "livro VIII, cap. 15 (PL 169 (Migne; texto do Corpus Corporum))", "texto": "A virtude da temperança brilha nela quando, no ápice do reino e no grande aposento do rei, aparece casta e humilde. Assim está escrito dela, depois de a Escritura ter narrado que o diadema do reino já fora posto na sua cabeça: «Ester ainda não tinha revelado a sua pátria nem o seu povo, segundo a ordem dele», isto é, de Mardoqueu. «Tudo o que ele mandava, Ester observava, e fazia tudo como no tempo em que ele a criava pequena.» E ela mesma diz na sua oração: «Tu sabes, Senhor, a minha necessidade: abomino o sinal da minha soberba e da minha glória, que está sobre a minha cabeça nos dias da minha ostentação, e o detesto como um pano de mulher menstruada, e não o uso nos dias do meu retiro.» Eis aqui, na verdade, um exímio exemplo de temperança, pois esta palavra exala grande suavidade de humildade.", "link": "https://mlat.uzh.ch/browser/cps_2.RupTui.DeViVeD", "original": "Temperantiae virtus in ea splendet, dum in summo regni fastigio, in magno regis cubiculo casta et humilis apparet. Sic enim de ea scriptum est, cum jam diadema regni in capite ejus positum Scriptura narrasset: « Necdumque prodiderat Hester patriam suam, et populum suum juxta mandatum ejus, » videlicet Mardochaei. « Quidquid enim ille praecipiebat, observabat Hester, et ita cuncta faciebat, ut eo tempore solita erat, quo eam parvulam nutriebat. » Item, ipsa dicit in oratione sua: « Tu scis, Domine, necessitatem meam, quod abominer signum superbiae et gloriae meae, quod est super caput meum in diebus ostentationis meae, et detester illud quasi pannum menstruatae, et non portem in diebus silentii mei. » Veraciter eximium temperantiae documentum hic apparet, quia magnam humilitatis suavitatem sermo iste redolet."}
+     ]
+    }
+   ]
+  }
+ }
+}
