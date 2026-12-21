@@ -1,0 +1,52 @@
+{
+ "1": [
+  {
+   "id": "medo-e-preparo",
+   "titulo": "No perigo, correr a Deus e fazer o que está ao alcance",
+   "versiculos": [
+    1,
+    2,
+    3,
+    6,
+    7,
+    8
+   ],
+   "itens": [
+    "sulpicio-severo-cronica-2-15-o-povo-corre-ao-templo",
+    "lapide-judith-4-13-rezar-e-fazer-o-que-cabe"
+   ]
+  }
+ ],
+ "2": [
+  {
+   "id": "penitencia-de-todo-o-povo",
+   "titulo": "O jejum e o pano de saco de todo o povo: a penitência pública na calamidade",
+   "versiculos": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "itens": [
+    "lapide-judith-4-8-oracao-e-penitencia-publicas",
+    {
+     "id": "rabano-mauro-judite-4-9-jejum-saco-altar",
+     "texto": "«Humilharam as suas almas em jejuns e orações, eles e as suas mulheres.» Humilham a sua alma em jejuns os que pela continência salutar não só maceram a carne, mas também castigam a mente, refreando os desejos ilícitos. […] Os sacerdotes se vestem de pano de saco e cobrem com ele o altar do Senhor quando os doutores do Evangelho e os chefes do povo de Deus tomam, juntamente com o povo, a devoção e a prática da penitência, para conciliar a majestade divina e alcançar a misericórdia da sua bondade."
+    }
+   ]
+  },
+  {
+   "id": "armas-da-oracao",
+   "titulo": "«O Senhor ouviu a sua voz»: oração, jejum e cinza, as armas do povo de Deus",
+   "versiculos": [
+    13,
+    14,
+    15
+   ],
+   "itens": [
+    "lapide-judith-4-11-oracao-jejum-esmola-armas",
+    "rabano-mauro-judite-4-14-sacerdotes-com-cinza"
+   ]
+  }
+ ]
+}
