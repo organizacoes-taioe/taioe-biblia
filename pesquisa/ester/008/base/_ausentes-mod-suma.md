@@ -1,0 +1,3 @@
+# Ausentes (mod-suma)
+
+- Suma: nenhuma peça cita «Esther 8» para Est 8 (as pistas por nome, se houver, estão em _pistas-mod-suma.md).

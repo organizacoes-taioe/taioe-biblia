@@ -1,0 +1,5 @@
+# Pistas (lat-paralelos)
+
+- Est 9 ≈ 1samuel 15: 9,1-16 (os judeus contra os descendentes de Amalec; 1 Sm 15,2-3) — não copiar a base de lá; ver 1samuel/015/base/; já tem 10 arquivo(s) latinos/medievais (agostinho-passagens-sobre-1samuel, ambrosio-passagens-sobre-1samuel, beda-in-primam-partem-samuhelis, comestor-historia-libri-i-regum, dionisio-cartuxo-enarratio-in-i-regum, glossa-ordinaria-liber-i-regum…)
+- Est 9 ≈ exodo 17: 9,1-16 (a guerra contra Amalec; Ex 17,14-16) — não copiar a base de lá; ver exodo/017/base/; já tem 10 arquivo(s) latinos/medievais (agostinho-locutiones-in-heptateuchum-2, agostinho-quaestiones-in-heptateuchum-2, ambrosio-passagens-sobre-o-exodo, beda-comentarios-pentateuco-exodo, jeronimo-de-nominibus-hebraicis, jeronimo-de-situ-locorum…)
+- Est 9 ≈ judite 16: 9,17-32 (o dia de festa e alegria; Jdt 16,31) — não copiar a base de lá; ver judite/016/base/; já tem 8 arquivo(s) latinos/medievais (ambrosio-passagens-sobre-judite, comestor-historia-scholastica-judith, dionisio-cartuxo-enarratio-in-judith, glossa-ordinaria-liber-judith, jeronimo-passagens-sobre-judite, lapide-commentaria-in-judith…)
