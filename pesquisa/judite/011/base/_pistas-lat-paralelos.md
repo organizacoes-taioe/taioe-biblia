@@ -1,0 +1,4 @@
+# Pistas (lat-paralelos)
+
+- Jdt 11 ≈ 1samuel 25: 11,1-23 (a mulher sábia que pacifica o chefe e prediz o futuro; 1 Sm 25,23-35; 2 Sm 14,1-20; 20,16-22) — não copiar a base de lá; ver 1samuel/025/base/; já tem 12 arquivo(s) latinos/medievais (agostinho-passagens-sobre-1samuel, ambrosio-passagens-sobre-1samuel, beda-in-primam-partem-samuhelis, beda-quaestiones-in-libros-regum, caetano-commentarii-in-i-regum, comestor-historia-libri-i-regum…)
+- Jdt 11 ≈ genesis 12: 11,16-19 (Abraão e Sara diante do poderoso: Gn 12,10-20) — não copiar a base de lá; ver genesis/012/base/; já tem 8 arquivo(s) latinos/medievais (agostinho-de-civitate-dei, agostinho-locutiones-in-heptateuchum-1, agostinho-quaestiones-in-heptateuchum-1, ambrosio-de-abraham, beda-in-principium-genesis, jeronimo-quaestiones-hebraicae…)

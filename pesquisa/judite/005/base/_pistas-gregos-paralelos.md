@@ -1,0 +1,5 @@
+# Pistas (gregos-paralelos)
+
+- o resumo da história de Israel por Aquior (Js 24,2-13), que Jdt 5,6-19 retoma. Base já existente em pesquisa/josue/<ccc>/base/: Js 24: 1 gregos (teodoreto-quaestiones-in-iosue), 5 orientais (aphrahat-demonstration-11-josue, aphrahat-demonstration-14-josue, aphrahat-demonstration-15-josue, aphrahat-demonstration-23-josue, aphrahat-demonstration-8-josue). Os gregos e os orientais de lá valem aqui; NÃO foram copiados.
+- Abraão saído de Ur dos caldeus (Jdt 5,6-8; Gn 11-12). Base já existente em pesquisa/genesis/<ccc>/base/: Gn 11: 1 gregos (cirilo-glaphyra-in-genesim), 0 orientais (—); Gn 12: 1 gregos (teodoreto-quaestiones-in-genesim), 0 orientais (—). Os gregos e os orientais de lá valem aqui; NÃO foram copiados.
+- a travessia do Mar Vermelho (Jdt 5,13; Ex 14). Base já existente em pesquisa/exodo/<ccc>/base/: Ex 14: 5 gregos (cirilo-de-adoratione-exodo, nissa-vida-de-moises, origenes-escolios-gregos-exodo, procopio-commentarii-in-exodum, teodoreto-quaestiones-in-exodum), 0 orientais (—). Os gregos e os orientais de lá valem aqui; NÃO foram copiados.

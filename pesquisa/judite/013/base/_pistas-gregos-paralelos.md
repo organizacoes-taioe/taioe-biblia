@@ -1,0 +1,5 @@
+# Pistas (gregos-paralelos)
+
+- Jael e a cabeça de Sísera (Jdt 13 ≈ Jz 4,17-22; 5,24-27). Base já existente em pesquisa/juizes/<ccc>/base/: Jz 4: 3 gregos (crisostomo-hebreus-hom27-juizes, procopio-commentarii-in-iudices, teodoreto-quaestiones-in-iudices), 1 orientais (aphrahat-demonstration-14-juizes); Jz 5: 1 gregos (procopio-commentarii-in-iudices), 1 orientais (aphrahat-demonstration-14-juizes). Os gregos e os orientais de lá valem aqui; NÃO foram copiados.
+- Davi corta a cabeça de Golias com a própria espada (Jdt 13,6-8.15 ≈ 1 Sm 17,51). Base já existente em pesquisa/1samuel/<ccc>/base/: 1Sm 17: 3 gregos (crisostomo-de-davide-et-saule, procopio-commentarii-in-regna, teodoreto-quaestiones-in-regnorum), 0 orientais (—). Os gregos e os orientais de lá valem aqui; NÃO foram copiados.
+- Lc 1,42 (Isabel: «bendita és tu entre as mulheres», eco de Jdt 13,18): Lucas SEM base nesta pasta; Gn 3,15 (a cabeça esmagada) nos Padres, como figura de Maria e da Igreja: Gênesis tem base. (indicação de memória, a conferir).

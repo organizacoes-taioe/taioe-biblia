@@ -1,0 +1,6 @@
+# Pistas (lat-paralelos)
+
+- Jdt 16 ≈ exodo 15: 16,1-17 (cântico de Judite e cântico de Moisés; Ex 15,1-18; Sl 33[32]; 96[95],1) — não copiar a base de lá; ver exodo/015/base/; já tem 10 arquivo(s) latinos/medievais (agostinho-locutiones-in-heptateuchum-2, agostinho-quaestiones-in-heptateuchum-2, ambrosio-passagens-sobre-o-exodo, beda-comentarios-pentateuco-exodo, jeronimo-de-nominibus-hebraicis, jeronimo-de-situ-locorum…)
+- Jdt 16 ≈ juizes 5: 16,1-17 (o cântico de Débora e Barac; Jz 5; Lc 1,46-55) — não copiar a base de lá; ver juizes/005/base/; já tem 8 arquivo(s) latinos/medievais (agostinho-locutiones-in-heptateuchum-7, agostinho-quaestiones-in-heptateuchum-7, ambrosio-passagens-sobre-juizes, comestor-historia-libri-iudicum, jeronimo-de-situ-locorum, jeronimo-passagens-sobre-juizes…)
+- Jdt 16 ≈ 1samuel 2: 16,1-17 (a oração de Ana; 1 Sm 2,1-10) — não copiar a base de lá; ver 1samuel/002/base/; já tem 12 arquivo(s) latinos/medievais (agostinho-passagens-sobre-1samuel, ambrosio-passagens-sobre-1samuel, beda-in-primam-partem-samuhelis, beda-quaestiones-in-libros-regum, caetano-commentarii-in-i-regum, comestor-historia-libri-i-regum…)
+- Jdt 16 ≈ salmos 33: 16,1-17 (o louvor ao Deus que quebra as guerras; Sl 33; 98; 149) — não copiar a base de lá; ver salmos/033/base/; pasta base/ existe (sem arquivos latinos)

@@ -1,0 +1,6 @@
+# Pistas (gregos-paralelos)
+
+- Simeão vinga Dina (Jdt 9,2-4 ≈ Gn 34). Base já existente em pesquisa/genesis/<ccc>/base/: Gn 34: 0 gregos (—), 0 orientais (—). Os gregos e os orientais de lá valem aqui; NÃO foram copiados.
+- o Senhor que esmaga as guerras (Jdt 9,7 ≈ Ex 15,3). Base já existente em pesquisa/exodo/<ccc>/base/: Ex 14: 5 gregos (cirilo-de-adoratione-exodo, nissa-vida-de-moises, origenes-escolios-gregos-exodo, procopio-commentarii-in-exodum, teodoreto-quaestiones-in-exodum), 0 orientais (—); Ex 15: 6 gregos (cirilo-de-adoratione-exodo, cirilo-glaphyra-in-exodum, nissa-vida-de-moises, origenes-escolios-gregos-exodo, procopio-commentarii-in-exodum, teodoreto-quaestiones-in-exodum), 0 orientais (—). Os gregos e os orientais de lá valem aqui; NÃO foram copiados.
+- a mão de uma mulher (Jdt 9,10 ≈ Jz 4,9). Base já existente em pesquisa/juizes/<ccc>/base/: Jz 4: 3 gregos (crisostomo-hebreus-hom27-juizes, procopio-commentarii-in-iudices, teodoreto-quaestiones-in-iudices), 1 orientais (aphrahat-demonstration-14-juizes); Jz 5: 1 gregos (procopio-commentarii-in-iudices), 1 orientais (aphrahat-demonstration-14-juizes). Os gregos e os orientais de lá valem aqui; NÃO foram copiados.
+- Est 4,17 (a oração de Ester, LXX), Dn 3,24-90 e Sl 78: Ester e Daniel SEM base nesta pasta. (indicação de memória, a conferir).
