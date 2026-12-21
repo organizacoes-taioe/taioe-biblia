@@ -1,0 +1,49 @@
+{
+ "livro": "judite",
+ "cap": 3,
+ "estado": "em revisão",
+ "atualizado": "2026-12-21",
+ "trechos": [
+  {"id": "1", "titulo": "A submissão dos povos da costa", "de": 1}
+ ],
+ "texto": [
+  {"s": "A submissão dos povos da costa"},
+  {"v": 1, "t": "Enviaram-lhe mensageiros com palavras de paz, dizendo:"},
+  {"v": 2, "t": "Eis que nós, servos do grande rei Nabucodonosor, estamos prostrados diante de ti: trata-nos como te parecer bem."},
+  {"v": 3, "t": "Eis as nossas aldeias, todo o nosso território, todos os campos de trigo, os rebanhos e o gado, e todos os apriscos dos nossos acampamentos estão à tua disposição: usa-os como te agradar."},
+  {"v": 4, "t": "Também as nossas cidades e os que nelas habitam são teus servos: vem e trata-os como te parecer bem."},
+  {"v": 5, "t": "Os homens foram ter com Holofernes e lhe transmitiram estas palavras.", "np": 1},
+  {"v": 6, "t": "Ele desceu à costa com o seu exército, pôs guarnições nas cidades fortificadas e tomou delas homens escolhidos como tropas auxiliares."},
+  {"v": 7, "t": "E eles e toda a região ao redor o receberam com coroas, danças e tamborins."},
+  {"v": 8, "t": "Mas ele arrasou todo o território deles e cortou os seus bosques sagrados, porque lhe tinha sido ordenado exterminar todos os deuses da terra, para que todas as nações adorassem só a Nabucodonosor, e todas as línguas e todas as tribos o invocassem como deus."},
+  {"v": 9, "t": "Chegou diante de Esdrelon, perto de Dotaim, que fica em frente da grande serra da Judeia,", "np": 1},
+  {"v": 10, "t": "e acamparam entre Gaba e Citópolis; e ficou ali um mês inteiro, para reunir todas as bagagens do seu exército."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 10, "texto": "Citópolis é a antiga Bet-Sã, no vale do Jordão.", "origem": "projeto antigo, revista", "apos": "Citópolis"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "coroas-nao-aplacam",
+     "titulo": "Recebido com coroas e danças, o tirano nem assim poupa os que se rendem",
+     "versiculos": [1, 2, 3, 4, 5, 6, 7],
+     "itens": [
+      {"id": "rabano-mauro-judite-3-1-coroas-e-dancas-nao-aplacam", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Exposição sobre o livro de Judite (Expositio in librum Judith)", "passagem": "cap. 3, sobre 3,1-7 (PL 109, 549-550)", "texto": "«Tão grande foi o medo que caiu sobre aquelas províncias que os habitantes de todas as cidades, os chefes e os notáveis, juntamente com os povos, saíram ao encontro dele que chegava, recebendo-o com coroas e lâmpadas, conduzindo coros com tímpanos e flautas; e nem assim puderam abrandar a ferocidade do seu coração: arrasou as suas cidades e cortou os seus bosques sagrados.» Do alto dos montes desce com os cavaleiros a turba imensa dos perseguidores, quando o plano iníquo de uma mente soberba sai para fora a praticar ações perversas. […] Os próprios que, ao fazerem tudo isso, executam a vontade do tirano não escapam à sua ferocidade: depois de ter realizado por meio deles o ardil do seu engano contra outros, ele consumará também a ruína deles.", "link": "https://mlat.uzh.ch/browser/cps_2.RabMau.ExInLiJ2", "original": "Tantusque metus provinciis illis incubuit, ut universarum urbium habitatores principes, et honorati simul cum populis exirent obviam venienti, excipientes eum cum coronis et lampadibus, ducentes choros in tympanis et tibiis, nec ista tamen facientes ferocitatem ejus pectoris mitigare potuerunt: nam et civitates eorum destruxit, et lucos eorum excidit. » De montibus cum equitibus immanis turba persecutorum descendit, cum de iniquo consilio superbae mentis ad perpetrandas pravas actiones foris procedit. [...] Nec tamen ipsi exsecutores suae voluntatis ista facientes ferocitatem ejus [...] evadunt, sed cum per eos sui doli in aliis machinamentum expleverit, ipsorum quoque consequenter interitum consummabit."}
+     ]
+    },
+    {
+     "id": "invocado-como-deus",
+     "titulo": "«Que o invocassem como deus»: a soberba do homem que quer ser adorado",
+     "versiculos": [8],
+     "itens": [
+      {"id": "rabano-mauro-judite-3-8-so-ele-seria-deus", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Exposição sobre o livro de Judite (Expositio in librum Judith)", "passagem": "cap. 3, sobre 3,8 (PL 109, 549-550)", "texto": "«Pois Nabucodonosor lhe tinha ordenado exterminar todos os deuses da terra, para que ele só fosse chamado Deus pelas nações que o poder de Holofernes pudesse subjugar.» Porque o próprio diabo, chefe e cabeça de todos os iníquos, trama isto por ciladas ocultas e maquina por perseguições abertas: que o pensamento e o trabalho de todos os terrenos se mudem inteiramente em culto seu e que ele domine sobre todos. E não é de admirar que se empenhe em fazê-lo com os homens, ele que ousou, com a astúcia do seu engano, atacar o próprio Homem-Deus e, levando-o a um monte alto e mostrando-lhe toda a glória do mundo, o tentou com palavra nefanda: «Tudo isto te darei, se, prostrado, me adorares.» Mas dele se retirou confundido, porque nele não teve efeito nenhum a sua malícia […]", "link": "https://mlat.uzh.ch/browser/cps_2.RabMau.ExInLiJ2", "original": "Praeceperat enim illi Nabuchodonosor rex, ut omnes deos terrae exterminaret, ut ipse solus diceretur Deus ab his nationibus, quae potuissent Holofernis potentia subjugari. » Quia ipse diabolus, qui rector et caput omnium est iniquorum, hoc per occultas insidias molitur, hocque per apertas persecutiones machinatur, ut sensus et labor terrestrium universus in suum cultum commutetur, et ipse omnium dominetur. Nec mirum, quia in hominibus hoc agere certat, cum et hominem Deum fraudis suae dolo aggredi praesumpsit, et illum in montem excelsum ducens, et omnem gloriam mundi ei ostendens sermone nefando tentavit dicens: « Haec omnia tibi dabo si procidens adoraveris me. » Sed confusus ab eo recessit, in quo malitiae suae effectum nullum habuit [...]"},
+      {"id": "ruperto-de-deutz-apocalipse-8-nabucodonosor-deus", "autor": "Ruperto de Deutz", "sobre": "abade beneditino (c. 1075–1129), teólogo", "obra": "Comentário ao Apocalipse (Commentaria in Apocalypsim)", "passagem": "livro VIII, sobre Ap 13,1 (PL 169, 1067-1068)", "texto": "«E sobre as suas cabeças, nomes de blasfêmia.» «Nomes de blasfêmia» quer dizer nomes de uma divindade usurpada ou de uma semelhança divina pretendida. […] Do reino dos babilônios é notório que se gloriou com magnificência, sobretudo quando ergueu a estátua de ouro, obrigando a adorá-la, blasfemou e disse: «E que deus vos livrará da minha mão?» E também no livro de Judite está escrito: «Nabucodonosor tinha ordenado a Holofernes que exterminasse todos os deuses da terra, para que ele só fosse chamado Deus pelas nações que pudessem ser subjugadas pelo seu poder.»", "link": "https://mlat.uzh.ch/browser/cps_2.RupTui.CoInAp3", "original": "« Et super capita ejus nomina blasphemiae. » « Nomina blasphemiae, » id est nomina divinitatis usurpatae vel affectatae similitudinis divinae. [...] De regno Babyloniorum notum est quia magnifice gloriatum est, maxime quando statuam crexit auream, compellens ut adorarent eam, blasphemavit et dixit: « Et quis est Deus qui eripiat vos de manu mea? » Itemque in libro Judith scriptum est: « Praeceperat enim Holoferni Nabuchodonosor rex, ut omnes deos terrae exterminaret, videlicet ut ipse solus diceretur Deus ab iis nationibus quae potuissent ejus potentiae subjugari"},
+      {"id": "lapide-judith-3-13-o-homem-que-quer-ser-deus", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Judite (Commentaria in Judith)", "passagem": "cap. 3, v. 13 (Vg), nota (Lyon, Pelagaud, t. II (OCR do archive.org; letras corrigidas só nos erros evidentes; não conferido na imagem))", "texto": "«Para exterminar todos os deuses, a fim de que só ele fosse chamado Deus.» Vê até onde se levanta a soberba do homem, que […] declara guerra a Deus e à divindade, e quer ser tido e adorado como Deus, ou melhor, como o único Deus. […] A soberba é, pois, pura loucura, […] a ponto de ousar provocar Deus como a um duelo, como se o cão provocasse o elefante, ou o rato, o leão, para o combate.", "link": "https://archive.org/details/commentariainscr02lapi", "original": "Ut omnes deos exterminaret, ut ipse solus diceretur Deus. Vide quo assurgat fastus hominis, [...] Deo et divinitati bellum indicit, ipseque vult haberi et coli ut Deus, imo solus Deus. [...] Superbia ergo mera est insania, [...] ut Deum quasi ad duellum provocare audeat, perinde ac si canis elephantem, mus leonem ad certamen provocet."}
+     ]
+    }
+   ]
+  }
+ }
+}
