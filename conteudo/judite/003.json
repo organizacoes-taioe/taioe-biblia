@@ -1,0 +1,75 @@
+{
+ "livro": "judite",
+ "cap": 3,
+ "estado": "em preparo",
+ "atualizado": "2026-12-21",
+ "trechos": [
+  {
+   "id": "1",
+   "titulo": "A submissão dos povos da costa",
+   "de": 1
+  }
+ ],
+ "texto": [
+  {
+   "s": "A submissão dos povos da costa"
+  },
+  {
+   "v": 1,
+   "t": "Enviaram-lhe mensageiros com palavras de paz, dizendo:"
+  },
+  {
+   "v": 2,
+   "t": "Eis que nós, servos do grande rei Nabucodonosor, estamos diante de ti: trata-nos como te parecer bem."
+  },
+  {
+   "v": 3,
+   "t": "Eis as nossas aldeias, todo o nosso território, todos os campos de trigo, os rebanhos e o gado, e todos os currais dos nossos animais estão à tua disposição: usa-os como te agradar."
+  },
+  {
+   "v": 4,
+   "t": "Também as nossas cidades e os que nelas habitam são teus servos: vem e trata-os como te parecer bem."
+  },
+  {
+   "v": 5,
+   "t": "Os homens foram ter com Holofernes e lhe transmitiram estas palavras.",
+   "np": 1
+  },
+  {
+   "v": 6,
+   "t": "Ele desceu à costa com o seu exército, pôs guarnições nas cidades fortificadas e tomou delas homens escolhidos como tropas auxiliares."
+  },
+  {
+   "v": 7,
+   "t": "E eles e toda a região ao redor o receberam com coroas, danças e tamborins."
+  },
+  {
+   "v": 8,
+   "t": "Mas ele destruiu todos os seus santuários e cortou os seus bosques sagrados, porque lhe tinha sido ordenado exterminar todos os deuses da terra, para que todas as nações adorassem só a Nabucodonosor, e todas as línguas e todas as tribos o invocassem como deus."
+  },
+  {
+   "v": 9,
+   "t": "Chegou diante de Esdrelon, perto de Dotaim, que fica em frente da grande serra da Judeia,",
+   "np": 1
+  },
+  {
+   "v": 10,
+   "t": "e acamparam entre Gaba e Citópolis; e ficou ali um mês inteiro, para reunir todas as bagagens do seu exército."
+  }
+ ],
+ "notas": [
+  {
+   "id": "n01",
+   "v": 8,
+   "texto": "A pretensão de ser adorado como deus lembra Antíoco IV Epífanes, que no século II antes de Cristo quis impor aos judeus o culto pagão (1 Macabeus 1,41-50).",
+   "origem": "projeto antigo"
+  },
+  {
+   "id": "n02",
+   "v": 10,
+   "texto": "Citópolis, a cidade dos citas: a antiga Bet-Sã, no vale do Jordão.",
+   "origem": "projeto antigo"
+  }
+ ],
+ "comentarios": {}
+}
