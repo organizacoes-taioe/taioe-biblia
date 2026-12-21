@@ -1,0 +1,75 @@
+{
+ "livro": "judite",
+ "cap": 7,
+ "estado": "em revisão",
+ "atualizado": "2026-12-21",
+ "trechos": [
+  {"id": "1", "titulo": "O cerco de Betúlia", "de": 1},
+  {"id": "2", "titulo": "A sede e o desânimo do povo", "de": 19}
+ ],
+ "texto": [
+  {"s": "O cerco de Betúlia"},
+  {"v": 1, "t": "No dia seguinte, Holofernes ordenou a todo o seu exército e a todas as tropas que tinham vindo em sua ajuda que marchassem contra Betúlia, ocupassem as subidas da montanha e fizessem guerra contra os filhos de Israel."},
+  {"v": 2, "t": "Naquele dia, todos os seus guerreiros se puseram em marcha; o seu exército era de cento e setenta mil homens de infantaria e doze mil cavaleiros, sem contar a bagagem e os homens que iam a pé com ela, uma multidão muito grande."},
+  {"v": 3, "t": "Acamparam no vale, perto de Betúlia, junto à fonte, e estenderam-se em largura para o lado de Dotaim até Belbaim, e em comprimento de Betúlia até Ciamon, que fica em frente de Esdrelon."},
+  {"v": 4, "t": "Quando os filhos de Israel viram a sua multidão, ficaram muito perturbados e disseram uns aos outros: Agora eles vão lamber a face de toda a terra: nem os montes altos, nem os vales, nem as colinas suportarão o seu peso."},
+  {"v": 5, "t": "Cada um pegou nas suas armas, acenderam fogueiras nas torres das suas muralhas e ficaram de guarda toda aquela noite."},
+  {"v": 6, "t": "No segundo dia, Holofernes fez sair toda a sua cavalaria diante dos filhos de Israel que estavam em Betúlia,", "np": 1},
+  {"v": 7, "t": "inspecionou as subidas da sua cidade, percorreu as fontes de água e ocupou-as; pôs junto delas guarnições de guerreiros e voltou para o seu exército."},
+  {"v": 8, "t": "Então todos os príncipes dos filhos de Esaú, todos os chefes do povo de Moab e os generais da costa vieram ter com ele e disseram:"},
+  {"v": 9, "t": "Que o nosso soberano ouça uma palavra, para que não haja derrota no teu exército."},
+  {"v": 10, "t": "Este povo dos filhos de Israel não confia nas suas lanças, mas na altura dos montes onde habita; porque não é fácil subir aos cumes dos seus montes."},
+  {"v": 11, "t": "Agora, pois, soberano, não combatas contra eles em batalha campal, e não cairá um só homem do teu povo."},
+  {"v": 12, "t": "Fica no teu acampamento, poupando todos os homens do teu exército, e que os teus servos ocupem a fonte de água que brota ao pé do monte,"},
+  {"v": 13, "t": "porque é dali que todos os habitantes de Betúlia tiram água. A sede os matará, e entregarão a sua cidade. Nós e o nosso povo subiremos aos cumes dos montes vizinhos e acamparemos neles, de guarda, para que não saia da cidade um só homem."},
+  {"v": 14, "t": "Eles se consumirão de fome, com as suas mulheres e os seus filhos, e, antes que a espada chegue até eles, cairão estendidos nas ruas da sua cidade."},
+  {"v": 15, "t": "E tu lhes darás uma dura paga, porque se rebelaram e não vieram em paz ao teu encontro."},
+  {"v": 16, "t": "As suas palavras agradaram a Holofernes e a todos os seus servos, e ele decidiu fazer como tinham dito.", "np": 1},
+  {"v": 17, "t": "O acampamento dos filhos de Amon se moveu, e com eles cinco mil assírios; acamparam no vale e ocuparam as águas e as fontes dos filhos de Israel."},
+  {"v": 18, "t": "Os filhos de Esaú e os filhos de Amon subiram e acamparam na montanha, em frente de Dotaim, e mandaram alguns dos seus para o sul e para o oriente, em frente de Egrebel, que fica perto de Cus, junto à torrente de Mocmur. O resto do exército assírio acampou na planície e cobriu toda a face da terra; as suas tendas e as suas bagagens formavam uma multidão imensa."},
+  {"s": "A sede e o desânimo do povo"},
+  {"v": 19, "t": "Os filhos de Israel clamaram ao Senhor seu Deus, porque perdiam o ânimo, vendo-se cercados por todos os seus inimigos, sem poder escapar do meio deles."},
+  {"v": 20, "t": "Todo o exército da Assíria, a infantaria, os carros e a cavalaria, ficou em volta deles durante trinta e quatro dias. Todos os habitantes de Betúlia viram esgotar-se toda a água dos seus reservatórios,"},
+  {"v": 21, "t": "e as cisternas se esvaziavam; não tinham água para beber à vontade um só dia, porque lhes davam de beber em quantidade medida."},
+  {"v": 22, "t": "As crianças desfaleciam, e as mulheres e os jovens desmaiavam de sede e caíam nas ruas da cidade e nas passagens das portas, sem forças."},
+  {"v": 23, "t": "Todo o povo, os jovens, as mulheres e as crianças, reuniu-se junto de Ozias e dos chefes da cidade, e clamaram em alta voz, dizendo diante de todos os anciãos:", "np": 1},
+  {"v": 24, "t": "Que Deus seja juiz entre vós e nós, porque cometestes contra nós uma grande injustiça não fazendo a paz com os assírios."},
+  {"v": 25, "t": "Agora não há quem nos ajude: Deus nos vendeu nas suas mãos, para cairmos diante deles de sede e de total ruína."},
+  {"v": 26, "t": "Agora, pois, chamai-os e entregai toda a cidade ao saque do povo de Holofernes e de todo o seu exército."},
+  {"v": 27, "t": "Porque é melhor para nós ser presa deles: seremos seus escravos e escravas, mas viveremos, e não veremos com os nossos olhos a morte das nossas crianças, nem as nossas mulheres e os nossos filhos a desfalecer."},
+  {"v": 28, "t": "Tomamos por testemunhas contra vós o céu e a terra, e o nosso Deus e Senhor de nossos pais, que nos castiga segundo os nossos pecados e os pecados de nossos pais, para que não nos trate hoje segundo estas palavras."},
+  {"v": 29, "t": "Houve então um grande pranto no meio da assembleia, de todos juntos, e clamaram ao Senhor Deus em alta voz."},
+  {"v": 30, "t": "Ozias lhes disse: Coragem, irmãos! Aguentemos ainda cinco dias, nos quais o Senhor nosso Deus voltará para nós a sua misericórdia; porque ele não nos abandonará até o fim.", "np": 1},
+  {"v": 31, "t": "Mas, se estes cinco dias passarem sem que nos venha socorro, farei o que dizeis."},
+  {"v": 32, "t": "E despediu o povo, cada um para o seu posto; subiram às muralhas e às torres da cidade, e mandaram as mulheres e as crianças para as suas casas. E na cidade estavam em grande humilhação."}
+ ],
+ "notas": [],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "fonte-cortada",
+     "titulo": "A fonte cortada: o inimigo que vence pela sede",
+     "versiculos": [7, 12, 13],
+     "itens": [
+      {"id": "lapide-judite-7-12-a-sede-e-o-aqueduto-do-diabo", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Judite (Commentaria in Judith)", "passagem": "sobre os vv. 6-12 da Vulgata (7,12-13) (Lyon, Pelagaud, t. II (OCR do archive.org; letras corrigidas só nos erros evidentes; não conferido na imagem; Lápide numera pela Vulgata))", "texto": "Nada é mais atroz para os sitiados do que a sede, pois a sede atormenta muito mais do que a fome; por isso os generais que cercam uma cidade costumam desviar as águas, para consumir os cidadãos de sede e assim forçá-los a render-se. […] Também o diabo corta o aqueduto quando nos desvia da oração: pois pela oração, como por um canal, toda a graça de Deus corre para nós; cortada ela, o diabo nos vence e nos prende.", "link": "https://archive.org/details/commentariainscr02lapi", "original": "Nihil enim atrocius obsessis accidit, quam sitis; longe enim acrius cruciat sitis, quam fames: unde Duces, urbem quampiam obsidentes, solent avertere aquas, ut cives siti conficiant, itaque ad deditionem cogant. [...] Rursum incidit diabolus aquaeductum, cum nos ab oratione avertit: per orationem enim quasi canalem omnis Dei gratia in nos influit; unde ea succisa diabolus nos superat et capit."},
+      {"id": "gerhoh-salmo-76-10-jdt7-aqueduto-cortado", "autor": "Gerhoh de Reichersberg", "sobre": "cônego regular, preboste de Reichersberg (1093–1169); escritor eclesiástico, não canonizado", "obra": "Comentário de ouro aos Salmos (Commentarius aureus in Psalmos), sobre o Sl 76,10 (Vg)", "passagem": "Sl 76 (Vg), v. 10 (PL 194, 426D–427A)", "texto": "Por acaso a fonte da misericórdia inesgotável vai secar, só porque ameaça a seca da miséria? […] Por acaso pode secar a correnteza que procede da fonte inesgotável da misericórdia e alegra a cidade de Deus? Ela não pode ser cortada nem desviada, como Holofernes, general do rei dos assírios, mandou cortar o aqueduto dos filhos de Israel, sitiados em Betúlia. Os ímpios não poderão cortá-la assim, nem conseguirão que o próprio Deus a corte, essa correnteza do rio que alegra a cidade de Deus com as verdadeiras promessas de misericórdia.", "link": "https://mlat.uzh.ch/browser/cps_2.GerRei.CoAuInP2", "original": "Nunquid fons inexhaustae misericordiae desiccabitur imminente siccitate miseriae? [...] Nunquid ita siccari potest fluminis impetus de inexhausto fonte misericordiae procedens ac proinde laetificans civitatem Dei, quia non potest intercidi, vel abscindi, sicut Holofernes dux regis Assyriorum fecit abscindi aquae ductum filiis Israel in Bethulia obsessis? Non sic impii, non sic abscindere poterunt, neque, ut ipse Deus abscindat, efficere valebunt impetum fluminis civitatem Dei laetificantis ex veridicis misericordiae promissis."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "desanimo-e-prazo",
+     "titulo": "«Seremos escravos, mas viveremos»: o desânimo e os cinco dias dados a Deus",
+     "versiculos": [25, 26, 27, 30, 31],
+     "itens": [
+      {"id": "rabano-judite-7-voz-dos-carnais-prefere-viver", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Exposição sobre o livro de Judite (Expositio in librum Judith)", "passagem": "cap. 7, sobre 7,23-27 (PL 109, 557D–558A)", "texto": "«É melhor, com efeito, que, cativos, bendigamos ao Senhor vivendo, do que morrer e ser objeto de opróbrio para toda carne.» […] Esta é a voz dos carnais, que permanecem na Igreja só pela fé, mas discrepam muito nos costumes, como na parábola do Evangelho em que os peixes maus estão por ora encerrados na rede do Senhor com os bons, até que sejam separados na praia do juízo futuro. Também estes, suportando mal os incômodos da vida presente, julgam melhor gozar os prazeres do momento do que sofrer penas corporais pelo nome de Cristo e, por isso, ser recompensados no futuro com os bens celestes. Muitas vezes sobrecarregam os seus mestres com queixas importunas e os forçam a lhes permitir seguir o luxo do mundo.", "link": "https://mlat.uzh.ch/browser/cps_2.RabMau.ExInLiJ2", "original": "Melius enim ut captivi benedicamus Dominum viventes, quam moriamur et simus opprobrium omni carni. [...] Haec vox carnalium est, qui fide tantum manent in Ecclesia, caeterum moribus valde discrepant, juxta illam Evangelii parabolam, ubi mali pisces cum bonis in sagena Domini hactenus inclusi memorantur, donec ad littus futuri judicii penitus excludantur. Hi quoque praesentis vitae incommoda graviter ferentes melius esse credunt praesentibus uti deliciis, quam pro Christi nomine corporalibus affici poenis, et coelestibus pro hoc in futuro remunerari bonis. Tales frequenter magistros suos importunis querimoniis gravant, et sibi ad luxum saeculi sequendum cogunt."},
+      {"id": "francisco-audiencia-2017-jdt7-cinco-dias-a-deus", "autor": "Papa Francisco", "sobre": "papa (1936–2025)", "obra": "Audiência geral de 25 de janeiro de 2017 (Udienza generale)", "passagem": "Audiência geral de 25/01/2017, sobre Jdt 7,25-32 (vatican.va, texto italiano; versículos citados pelo Papa na numeração da Nova Vulgata)", "texto": "Diante de tanto desespero, o chefe do povo tenta propor um fio de esperança: resistir ainda cinco dias, esperando a intervenção salvadora de Deus. […] Cinco dias são concedidos a Deus (e aqui está o pecado); cinco dias são concedidos a Deus para intervir; cinco dias de espera, mas já com a perspectiva do fim.", "link": "https://www.vatican.va/content/francesco/it/audiences/2017/documents/papa-francesco_20170125_udienza-generale.html", "original": "E davanti a tanta disperazione, il capo del popolo tenta di proporre un appiglio di speranza: resistere ancora cinque giorni, aspettando l’intervento salvifico di Dio. [...] Cinque giorni vengono concessi a Dio – e qui è il peccato -; cinque giorni vengono concessi a Dio per intervenire; cinque giorni di attesa, ma già con la prospettiva della fine."}
+     ]
+    }
+   ]
+  }
+ }
+}
