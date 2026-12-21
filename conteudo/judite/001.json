@@ -4,91 +4,29 @@
  "estado": "em preparo",
  "atualizado": "2026-12-21",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "Nabucodonosor contra Arfaxad",
-   "de": 1
-  }
+  {"id": "1", "titulo": "Nabucodonosor contra Arfaxad", "de": 1}
  ],
  "texto": [
-  {
-   "s": "Nabucodonosor contra Arfaxad"
-  },
-  {
-   "v": 1,
-   "t": "No décimo segundo ano do reinado de Nabucodonosor, que reinou sobre os assírios em Nínive, a grande cidade, no tempo de Arfaxad, que reinou sobre os medos em Ecbátana"
-  },
-  {
-   "v": 2,
-   "t": "e que construiu em volta de Ecbátana muralhas de pedras talhadas, de três côvados de largura e seis de comprimento; deu à muralha setenta côvados de altura e cinquenta de largura;"
-  },
-  {
-   "v": 3,
-   "t": "levantou junto às suas portas torres de cem côvados, sobre alicerces de sessenta côvados de largura;"
-  },
-  {
-   "v": 4,
-   "t": "e fez as suas portas elevando-se a setenta côvados de altura, com quarenta de largura, para a saída dos seus poderosos exércitos e para a formação da sua infantaria —"
-  },
-  {
-   "v": 5,
-   "t": "naqueles dias, o rei Nabucodonosor fez guerra contra o rei Arfaxad na grande planície, que é a planície do território de Ragau.",
-   "np": 1
-  },
-  {
-   "v": 6,
-   "t": "Juntaram-se para a batalha todos os habitantes da montanha, todos os habitantes da região do Eufrates, do Tigre e do Hidaspes, e da planície de Arioc, rei dos elimeus; e muitos povos se reuniram para a guerra dos filhos dos caldeus."
-  },
-  {
-   "v": 7,
-   "t": "Então Nabucodonosor, rei dos assírios, mandou mensageiros a todos os habitantes da Pérsia e a todos os habitantes do Ocidente: aos habitantes da Cilícia, de Damasco, do Líbano e do Antilíbano, e a todos os habitantes da costa;"
-  },
-  {
-   "v": 8,
-   "t": "aos povos do Carmelo e de Galaad, à alta Galileia e à grande planície de Esdrelon;"
-  },
-  {
-   "v": 9,
-   "t": "a todos os que estavam em Samaria e nas suas cidades, e além do Jordão até Jerusalém, Batana, Quelus, Cades e a torrente do Egito, Táfnis, Ramessés e toda a terra de Gessen,"
-  },
-  {
-   "v": 10,
-   "t": "até além de Tânis e de Mênfis, e a todos os habitantes do Egito, até as fronteiras da Etiópia."
-  },
-  {
-   "v": 11,
-   "t": "Mas todos os habitantes de toda a terra desprezaram a palavra de Nabucodonosor, rei dos assírios, e não se juntaram a ele para a guerra, porque não tinham medo dele, mas o tinham por um homem qualquer; e despediram os seus embaixadores de mãos vazias e com desprezo.",
-   "np": 1
-  },
-  {
-   "v": 12,
-   "t": "Então o rei Nabucodonosor irou-se muito contra toda aquela terra, e jurou pelo seu trono e pelo seu reino que se vingaria de todo o território da Cilícia, de Damasco e da Síria, e que exterminaria com a sua espada todos os habitantes de Moab, os filhos de Amon, toda a Judeia e todos os que estavam no Egito, até as fronteiras dos dois mares."
-  },
-  {
-   "v": 13,
-   "t": "No décimo sétimo ano, preparou-se com o seu exército contra o rei Arfaxad, venceu-o na batalha e desbaratou todo o exército de Arfaxad, toda a sua cavalaria e todos os seus carros;",
-   "np": 1
-  },
-  {
-   "v": 14,
-   "t": "e apoderou-se das suas cidades. Chegou até Ecbátana, tomou as suas torres, saqueou as suas praças e fez da sua beleza uma vergonha."
-  },
-  {
-   "v": 15,
-   "t": "Apanhou Arfaxad nos montes de Ragau, traspassou-o com as suas lanças e o exterminou para sempre."
-  },
-  {
-   "v": 16,
-   "t": "Depois voltou para Nínive, ele e todo o seu exército de muitos povos, uma multidão imensa de guerreiros; e ali descansou e banqueteou-se, ele e o seu exército, durante cento e vinte dias."
-  }
+  {"s": "Nabucodonosor contra Arfaxad"},
+  {"v": 1, "t": "No décimo segundo ano do reinado de Nabucodonosor, que reinou sobre os assírios em Nínive, a grande cidade, no tempo de Arfaxad, que reinou sobre os medos em Ecbátana"},
+  {"v": 2, "t": "e que construiu em volta de Ecbátana muralhas de pedras talhadas, de três côvados de largura e seis de comprimento; deu à muralha setenta côvados de altura e cinquenta de largura;"},
+  {"v": 3, "t": "levantou junto às suas portas torres de cem côvados, sobre alicerces de sessenta côvados de largura;"},
+  {"v": 4, "t": "e fez as suas portas elevando-se a setenta côvados de altura, com quarenta de largura, para as saídas do exército dos seus valentes e para as formações da sua infantaria —"},
+  {"v": 5, "t": "naqueles dias, o rei Nabucodonosor fez guerra contra o rei Arfaxad na grande planície, que é a planície do território de Ragau.", "np": 1},
+  {"v": 6, "t": "Juntaram-se a ele todos os habitantes da região montanhosa, todos os habitantes da região do Eufrates, do Tigre e do Hidaspes, e das planícies de Arioc, rei dos elimeus; e muitos povos se reuniram para a batalha dos filhos de Queleud."},
+  {"v": 7, "t": "Então Nabucodonosor, rei dos assírios, mandou mensageiros a todos os habitantes da Pérsia e a todos os habitantes do Ocidente: aos habitantes da Cilícia, de Damasco, do Líbano e do Antilíbano, e a todos os habitantes da costa;"},
+  {"v": 8, "t": "aos povos do Carmelo e de Galaad, à alta Galileia e à grande planície de Esdrelon;"},
+  {"v": 9, "t": "a todos os que estavam em Samaria e nas suas cidades, e além do Jordão até Jerusalém, Batana, Quelus, Cades e a torrente do Egito, Táfnis, Ramsés e toda a terra de Gessen,"},
+  {"v": 10, "t": "até além de Tânis e de Mênfis, e a todos os habitantes do Egito, até as fronteiras da Etiópia."},
+  {"v": 11, "t": "Mas todos os habitantes de toda a terra desprezaram a palavra de Nabucodonosor, rei dos assírios, e não se juntaram a ele para a guerra, porque não tinham medo dele, mas ele era, aos olhos deles, como um homem só; e mandaram de volta os seus mensageiros de mãos vazias e humilhados.", "np": 1},
+  {"v": 12, "t": "Então o rei Nabucodonosor irou-se muito contra toda aquela terra, e jurou pelo seu trono e pelo seu reino que se vingaria de todo o território da Cilícia, de Damasco e da Síria, e que exterminaria com a sua espada todos os habitantes de Moab, os filhos de Amon, toda a Judeia e todos os que estavam no Egito, até as fronteiras dos dois mares."},
+  {"v": 13, "t": "No décimo sétimo ano, preparou-se com o seu exército contra o rei Arfaxad, venceu-o na batalha e desbaratou todo o exército de Arfaxad, toda a sua cavalaria e todos os seus carros;", "np": 1},
+  {"v": 14, "t": "e apoderou-se das suas cidades. Chegou até Ecbátana, tomou as suas torres, saqueou as suas praças e fez da sua beleza uma vergonha."},
+  {"v": 15, "t": "Apanhou Arfaxad nos montes de Ragau, traspassou-o com as suas lanças e o exterminou para sempre."},
+  {"v": 16, "t": "Depois voltou para Nínive, ele e todo o seu exército de muitos povos, uma multidão imensa de guerreiros; e ali descansou e banqueteou-se, ele e o seu exército, durante cento e vinte dias."}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "O livro de Judite é uma narrativa edificante, escrita provavelmente no século II antes de Cristo, que mistura de propósito épocas e lugares: Nabucodonosor foi rei da Babilônia, e não da Assíria, e Nínive já estava destruída quando ele reinava. O autor não quer fazer história, mas mostrar como Deus salva o seu povo pela mão de uma mulher. O texto chegou até nós em grego.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 1, "texto": "Nabucodonosor foi rei da Babilônia, e não da Assíria, e Nínive já estava destruída quando ele reinava. O livro mistura de propósito épocas e lugares: não quer fazer história, mas mostrar como Deus salva o seu povo pela mão de uma mulher.", "origem": "projeto antigo, revista", "apos": "Nabucodonosor"}
  ],
  "comentarios": {}
 }
