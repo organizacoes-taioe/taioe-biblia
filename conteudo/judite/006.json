@@ -33,5 +33,30 @@
   {"v": 21, "t": "Ozias levou-o da assembleia para a sua casa e deu um banquete aos anciãos; e durante toda aquela noite invocaram o Deus de Israel, pedindo o seu auxílio."}
  ],
  "notas": [],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "quem-e-deus",
+     "titulo": "«Quem é deus, senão Nabucodonosor?»: a blasfêmia do tirano",
+     "versiculos": [2, 3, 4],
+     "itens": [
+      {"id": "dionisio-judite-art6-blasfemia-do-tirano", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário ao livro de Judite (Enarratio in librum Judith)", "passagem": "Art. 6, sobre as palavras de Holofernes a Aquior (Colônia, 1551 (OCR do archive.org, tipo do séc. XVI com «s» longo e abreviaturas; texto refeito a partir do OCR, abreviaturas desfeitas; não conferido na imagem; Dionísio numera pela Vulgata))", "texto": "Ó palavras estultíssimas! Pois, mesmo que os filhos de Israel e Aquior fossem entregues a Holofernes para serem mortos, daí não se seguiria que Nabucodonosor fosse o deus da terra, mas apenas que ele era um tirano e um perseguidor cruel. Com efeito, também nesta vida os ímpios se ensanham com frequência contra os justos, a quem Deus exercita, purifica e coroa por meio dos ímpios.", "link": "https://archive.org/details/bub_gb_5Y9z9osxBkQC", "original": "O quam stolidissima verba! Quia et dato quod filii Israel et Achior permissi fuissent occidi ab Holoferne, ex hoc consequens non fuisset quod Nabuchodonosor esset deus terrae, sed quod esset tyrannus et persecutor crudelis. Nam et impii in hac vita frequenter saeviunt contra iustos, quos Deus exercet, purgat, et coronat per impios."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "noite-de-oracao",
+     "titulo": "A noite inteira em oração: as vigílias do povo no perigo",
+     "versiculos": [21],
+     "itens": [
+      {"id": "lapide-judite-6-21-a-noite-de-oracao-do-povo", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Judite (Commentaria in Judith)", "passagem": "sobre o v. 21 da Vulgata (6,21) (Lyon, Pelagaud, t. II (OCR do archive.org; letras corrigidas só nos erros evidentes; não conferido na imagem; Lápide numera pela Vulgata))", "texto": "«Durante toda aquela noite invocaram o Deus de Israel, pedindo o seu auxílio.» Vê aqui a antiguidade das vigílias noturnas: nas grandes festas, ou em calamidades urgentes, todo o povo velava em oração no templo de Jerusalém e, fora de Jerusalém, na casa de oração, isto é, na sinagoga.", "link": "https://archive.org/details/commentariainscr02lapi", "original": "Postea vero (post refectionem et convivium frugale) convocatus est omnis populus, et per totam noctem intra Ecclesiam oraverunt, petentes auxilium a Deo Israel. [...] Nota: τὸ intra Ecclesiam, id est intra Synagogam, hoc est, concionis et orationis locum, qui exinde Graece προσευχή dicitur: nam Judaei templum non habebant in Bethulia, sed tantum in Jerusalem; Synagogam vero loco templi habebant in singulis urbibus majoribus. Vide hic pariter antiquitatem nocturnarum vigiliarum, qua magnis festis, vel ob urgentes calamitates, totus populus pervigilabat in templo Jerosolymis, et extra Jerosolymam in προσευχῇ (ut habet Graecus hic) sive synagoga vacans orationi."}
+     ]
+    }
+   ]
+  }
+ }
 }
