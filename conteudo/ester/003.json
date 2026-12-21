@@ -1,0 +1,52 @@
+{
+ "livro": "ester",
+ "cap": 3,
+ "estado": "em revisão",
+ "atualizado": "2026-12-21",
+ "trechos": [
+  {"id": "1", "titulo": "Amã decide exterminar os judeus", "de": 1},
+  {"id": "2", "titulo": "O decreto contra os judeus", "de": 12}
+ ],
+ "texto": [
+  {"s": "Amã decide exterminar os judeus"},
+  {"v": 1, "t": "Depois desses acontecimentos, o rei Assuero engrandeceu Amã, filho de Amadata, o agagita; elevou-o e pôs o seu assento acima de todos os príncipes que estavam com ele."},
+  {"v": 2, "t": "Todos os servidores do rei que ficavam à porta do rei dobravam o joelho e se prostravam diante de Amã, porque assim o rei tinha ordenado a respeito dele. Mas Mardoqueu não dobrava o joelho nem se prostrava."},
+  {"v": 3, "t": "Os servidores do rei que ficavam à porta do rei disseram a Mardoqueu: Por que transgrides a ordem do rei?"},
+  {"v": 4, "t": "Como lhe diziam isso todos os dias e ele não os escutava, contaram-no a Amã, para ver se as palavras de Mardoqueu se sustentariam; pois ele lhes tinha dito que era judeu."},
+  {"v": 5, "t": "Amã viu que Mardoqueu não dobrava o joelho nem se prostrava diante dele, e encheu-se de furor.", "np": 1},
+  {"v": 6, "t": "Mas achou pouco pôr as mãos somente em Mardoqueu, porque lhe tinham dito qual era o povo de Mardoqueu; e Amã procurou exterminar todos os judeus que havia em todo o reino de Assuero, o povo de Mardoqueu."},
+  {"v": 7, "t": "No primeiro mês, que é o mês de Nisan, no décimo segundo ano do rei Assuero, lançou-se o pur, isto é, a sorte, diante de Amã, de dia em dia e de mês em mês, até o décimo segundo, que é o mês de Adar.", "np": 1},
+  {"v": 8, "t": "Então Amã disse ao rei Assuero: Há um povo espalhado e disperso entre os povos, em todas as províncias do teu reino, cujas leis são diferentes das de todos os outros povos, e que não cumpre as leis do rei. Não convém ao rei deixá-lo em paz."},
+  {"v": 9, "t": "Se parecer bem ao rei, escreva-se um decreto para exterminá-los, e eu pesarei dez mil talentos de prata nas mãos dos funcionários, para que sejam levados ao tesouro do rei."},
+  {"v": 10, "t": "O rei tirou o anel da sua mão e o deu a Amã, filho de Amadata, o agagita, inimigo dos judeus."},
+  {"v": 11, "t": "E o rei disse a Amã: A prata fica contigo, e o povo também; faze com ele o que te parecer bem."},
+  {"s": "O decreto contra os judeus"},
+  {"v": 12, "t": "No dia treze do primeiro mês foram convocados os escribas do rei, e escreveu-se tudo o que Amã ordenou aos sátrapas do rei, aos governadores de cada província e aos chefes de cada povo, a cada província segundo a sua escrita e a cada povo segundo a sua língua. Foi escrito em nome do rei Assuero e selado com o anel do rei."},
+  {"v": 13, "t": "As cartas foram enviadas por meio de mensageiros a todas as províncias do rei, com ordem de exterminar, matar e aniquilar todos os judeus, jovens e velhos, crianças e mulheres, num só dia, o dia treze do décimo segundo mês, que é o mês de Adar, e de saquear os seus bens."},
+  {"v": "13a", "t": "Esta era a cópia da carta: O grande rei Artaxerxes escreve o seguinte aos sátrapas e governadores das cento e vinte e sete províncias, da Índia até a Etiópia, que estão sujeitos ao seu domínio:", "np": 1},
+  {"v": "13b", "t": "Tendo eu domínio sobre muitíssimas nações e havendo submetido ao meu poder o mundo inteiro, quis não abusar da grandeza do meu poder, mas, procedendo sempre com clemência e brandura, governar a vida dos meus súditos sem nenhum temor, oferecer um reino tranquilo e transitável até os seus confins e restabelecer a paz que todos os mortais desejam."},
+  {"v": "13c", "t": "Quando perguntei aos meus conselheiros como se poderia realizar isso, um deles, que se distingue entre todos pela prudência, pela boa vontade e pela fidelidade constante, e que ocupa o segundo lugar depois do rei, chamado Amã,"},
+  {"v": "13d", "t": "mostrou-me que, entre as tribos de toda a terra, está disperso um povo hostil, que, com as suas leis, age contra os costumes de todas as nações e despreza continuamente as ordens dos reis, de modo que não pode subsistir a concórdia das nações que consolidamos."},
+  {"v": "13e", "t": "Informados disso, e vendo que esta nação, a única rebelde a todo o gênero humano, segue leis perversas, se opõe aos nossos interesses, comete os piores crimes e impede a paz do reino,"},
+  {"v": "13f", "t": "ordenamos que todos os que Amã, que está à frente dos negócios públicos e a quem honramos como a um pai, vos indicar por carta sejam exterminados pela raiz, com as mulheres e os filhos, pela espada dos inimigos, sem que ninguém tenha piedade deles, no dia catorze do décimo segundo mês, Adar, deste ano;"},
+  {"v": "13g", "t": "para que esses homens, perversos desde há muito tempo, descendo violentamente num só dia à morada dos mortos, nos deixem para o futuro os negócios do Estado plenamente estáveis e tranquilos."},
+  {"v": "13h", "t": "Quem esconder alguém dessa raça ficará sem lugar onde morar, não só entre os homens, mas nem mesmo entre as aves, e será queimado no fogo sagrado; e os seus bens serão confiscados para o reino. Passai bem."},
+  {"v": 14, "t": "Uma cópia do escrito devia ser promulgada como lei em cada província e dada a conhecer a todos os povos, para que estivessem preparados para aquele dia.", "np": 1},
+  {"v": 15, "t": "Os mensageiros partiram apressados por ordem do rei, e o decreto foi promulgado na cidadela de Susa. E, enquanto o rei e Amã se sentavam para beber, a cidade de Susa estava consternada."},
+  {"v": "15a", "t": "Todos os povos fizeram festa; e o rei e Amã, tendo entrado no palácio, entregavam-se aos prazeres com os seus amigos.", "np": 1},
+  {"v": "15b", "t": "E, onde quer que se afixasse a cópia da carta, havia pranto e grande luto entre todos os judeus."},
+  {"v": "15c", "t": "E os judeus invocavam o Deus dos seus pais, dizendo:"},
+  {"v": "15d", "l": ["Senhor Deus, só tu és Deus lá no alto do céu,", "e não há outro Deus além de ti."], "np": 1},
+  {"v": "15e", "l": ["Se tivéssemos cumprido a tua lei", "e os teus mandamentos,", "teríamos vivido em segurança e em paz todo o tempo da nossa vida."], "np": 1},
+  {"v": "15f", "l": ["Mas agora, porque não cumprimos", "os teus mandamentos,", "veio sobre nós toda esta tribulação."], "np": 1},
+  {"v": "15g", "l": ["Tu és justo e clemente, altíssimo e grande, Senhor,", "e todos os teus caminhos são justiça."], "np": 1},
+  {"v": "15h", "l": ["E agora, Senhor, não entregues os teus filhos ao cativeiro,", "nem as nossas mulheres à violação", "e à perdição,", "tu que foste propício para conosco desde o Egito até hoje."], "np": 1},
+  {"v": "15i", "l": ["Tem piedade da tua porção principal", "e não entregues à infâmia a tua herança,", "deixando que os inimigos nos dominem."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "Agagita: descendente de Agag, rei de Amalec, o antigo inimigo de Israel, a quem Saul, filho de Cis, poupou. Mardoqueu é da família de Cis.", "origem": "revista do projeto antigo", "apos": "agagita"},
+  {"id": "n03", "v": 7, "texto": "Do pur vem o nome da festa de Purim, que os judeus celebram até hoje em memória destes acontecimentos.", "origem": "revista do projeto antigo", "apos": "sorte"},
+  {"id": "n04", "v": 9, "texto": "Dez mil talentos são mais de trezentas toneladas de prata.", "origem": "revista do projeto antigo", "apos": "prata"}
+ ],
+ "comentarios": {}
+}

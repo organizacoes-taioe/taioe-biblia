@@ -1,0 +1,45 @@
+{
+ "livro": "ester",
+ "cap": 2,
+ "estado": "em revisão",
+ "atualizado": "2026-12-21",
+ "trechos": [
+  {"id": "1", "titulo": "A procura de uma nova rainha", "de": 1},
+  {"id": "2", "titulo": "Mardoqueu e Ester", "de": 5},
+  {"id": "3", "titulo": "Ester torna-se rainha", "de": 15},
+  {"id": "4", "titulo": "Mardoqueu descobre uma conspiração", "de": 19}
+ ],
+ "texto": [
+  {"s": "A procura de uma nova rainha"},
+  {"v": 1, "t": "Depois desses acontecimentos, quando a ira do rei Assuero se acalmou, ele se lembrou de Vasti, do que ela tinha feito e do que fora decretado contra ela."},
+  {"v": 2, "t": "Então os jovens que serviam o rei disseram: Procurem-se para o rei moças virgens de bela aparência;"},
+  {"v": 3, "t": "nomeie o rei comissários em todas as províncias do seu reino, e reúnam eles todas as moças virgens de bela aparência na cidadela de Susa, na casa das mulheres, aos cuidados de Egeu, eunuco do rei, guarda das mulheres; e que lhes sejam dados os unguentos de beleza."},
+  {"v": 4, "t": "E a moça que agradar aos olhos do rei reinará em lugar de Vasti. A proposta agradou ao rei, e ele assim fez."},
+  {"s": "Mardoqueu e Ester"},
+  {"v": 5, "t": "Havia na cidadela de Susa um judeu chamado Mardoqueu, filho de Jair, filho de Semei, filho de Cis, benjaminita,"},
+  {"v": 6, "t": "que fora levado de Jerusalém para o exílio com os deportados que foram levados com Jeconias, rei de Judá, deportados por Nabucodonosor, rei da Babilônia."},
+  {"v": 7, "t": "Ele criava Hadassa, isto é, Ester, filha do seu tio, porque ela não tinha pai nem mãe. A moça era de belo porte e de bela aparência; e, quando o pai e a mãe dela morreram, Mardoqueu adotou-a como filha."},
+  {"v": 8, "t": "Quando se divulgaram a ordem do rei e o seu decreto, e muitas moças foram reunidas na cidadela de Susa aos cuidados de Egeu, também Ester foi levada ao palácio do rei, aos cuidados de Egeu, guarda das mulheres.", "np": 1},
+  {"v": 9, "t": "A moça agradou-lhe e ganhou a sua benevolência; ele se apressou a dar-lhe os unguentos de beleza e as suas porções de comida, e também as sete moças escolhidas do palácio do rei que lhe cabiam; e transferiu-a com as suas moças para o melhor lugar da casa das mulheres."},
+  {"v": 10, "t": "Ester não tinha revelado o seu povo nem a sua origem, porque Mardoqueu lhe ordenara que não o revelasse."},
+  {"v": 11, "t": "E todos os dias Mardoqueu passeava diante do pátio da casa das mulheres, para saber como Ester estava e o que acontecia com ela."},
+  {"v": 12, "t": "Quando chegava a vez de cada moça ir ao rei Assuero, depois de ter cumprido o regulamento das mulheres durante doze meses — pois assim se completavam os dias dos seus tratamentos de beleza: seis meses com óleo de mirra e seis meses com bálsamos e unguentos de mulheres —,", "np": 1},
+  {"v": 13, "t": "a moça ia ao rei deste modo: tudo o que ela pedisse lhe era dado, para levar consigo da casa das mulheres ao palácio do rei."},
+  {"v": 14, "t": "Ela ia à tarde e, pela manhã, voltava para a segunda casa das mulheres, aos cuidados de Sasagaz, eunuco do rei, guarda das concubinas. Não voltava mais ao rei, a não ser que o rei a desejasse e ela fosse chamada pelo nome."},
+  {"s": "Ester torna-se rainha"},
+  {"v": 15, "t": "Quando chegou a vez de Ester, filha de Abiail, tio de Mardoqueu, que a adotara como filha, de ir ao rei, ela não pediu nada além do que Egeu, eunuco do rei, guarda das mulheres, lhe indicou. E Ester ganhava a simpatia de todos os que a viam."},
+  {"v": 16, "t": "Ester foi levada ao rei Assuero, ao seu palácio real, no décimo mês, que é o mês de Tebet, no sétimo ano do seu reinado."},
+  {"v": 17, "t": "O rei amou Ester mais do que todas as mulheres, e ela ganhou a sua simpatia e o seu favor mais do que todas as virgens. Ele pôs a coroa real na cabeça dela e a fez rainha em lugar de Vasti."},
+  {"v": 18, "t": "Depois o rei deu um grande banquete a todos os seus príncipes e servidores, o banquete de Ester; concedeu às províncias uma dispensa de impostos e distribuiu presentes com generosidade real."},
+  {"s": "Mardoqueu descobre uma conspiração"},
+  {"v": 19, "t": "Quando as virgens foram reunidas pela segunda vez, Mardoqueu estava sentado à porta do rei."},
+  {"v": 20, "t": "Ester ainda não tinha revelado a sua origem nem o seu povo, como Mardoqueu lhe ordenara; pois Ester cumpria as ordens de Mardoqueu, como no tempo em que era criada por ele."},
+  {"v": 21, "t": "Naqueles dias, enquanto Mardoqueu estava sentado à porta do rei, Bagatã e Tares, dois eunucos do rei, guardas da entrada, se irritaram e procuravam um modo de atentar contra o rei Assuero.", "np": 1},
+  {"v": 22, "t": "Mardoqueu soube da trama e a contou à rainha Ester, e Ester a comunicou ao rei em nome de Mardoqueu."},
+  {"v": 23, "t": "Investigou-se o caso e foi comprovado, e os dois foram pendurados numa forca. E isso foi escrito no livro dos Anais, na presença do rei."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 6, "texto": "Jeconias é o rei Joaquin, levado para a Babilônia em 597 a.C.", "origem": "revista do projeto antigo", "apos": "Jeconias"}
+ ],
+ "comentarios": {}
+}

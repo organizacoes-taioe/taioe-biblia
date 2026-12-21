@@ -59,7 +59,7 @@ for (const l of livros) {
       if (vistos.has(String(v.v))) erro(onde, `v. ${v.v} duplicado`);
       vistos.add(String(v.v));
       if (Number.isInteger(n) && n !== ant + 1 && String(n) === String(v.v)) erro(onde, `depois do v. ${ant} vem o v. ${n}`);
-      if (Number.isInteger(n)) ant = n;
+      if (Number.isInteger(n) && String(n) === String(v.v)) ant = n;   // versículo com letra (Est 1,1a) pode vir antes do número
       if (depoisDeSub && v.np) erro(onde, `v. ${v.v}: np logo depois de subtítulo`);
       depoisDeSub = false;
       (v.l || [v.t]).forEach((s) => texto(`${onde} v. ${v.v}`, s));

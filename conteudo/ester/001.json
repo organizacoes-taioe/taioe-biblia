@@ -1,0 +1,67 @@
+{
+ "livro": "ester",
+ "cap": 1,
+ "estado": "em revisão",
+ "atualizado": "2026-12-21",
+ "trechos": [
+  {"id": "1", "titulo": "O sonho de Mardoqueu", "de": "1a"},
+  {"id": "2", "titulo": "O banquete do rei Assuero", "de": 1},
+  {"id": "3", "titulo": "A rainha Vasti é deposta", "de": 10}
+ ],
+ "texto": [
+  {"s": "O sonho de Mardoqueu"},
+  {"v": "1a", "t": "No segundo ano do reinado do grande rei Artaxerxes, no primeiro dia do mês de Nisan, teve um sonho Mardoqueu, filho de Jair, filho de Semei, filho de Cis, da tribo de Benjamim,"},
+  {"v": "1b", "t": "homem importante, que servia na corte do rei."},
+  {"v": "1c", "t": "Este foi o seu sonho: houve vozes e tumulto, trovões e terremoto, e grande confusão sobre a terra.", "np": 1},
+  {"v": "1d", "t": "E eis que avançaram dois grandes dragões, ambos prontos para lutar;"},
+  {"v": "1e", "t": "travou-se entre eles uma grande batalha, e eles dominavam, e as nações se reuniram"},
+  {"v": "1f", "t": "num dia de trevas e de desgraça; e houve grande perturbação entre os habitantes da terra."},
+  {"v": "1g", "t": "Tiveram medo de ser destruídos"},
+  {"v": "1h", "t": "e clamaram a Deus. E do som do seu clamor nasceu uma pequena fonte, que cresceu até se tornar um rio muito grande e transbordou em águas abundantes."},
+  {"v": "1i", "t": "A luz e o sol se levantaram; os humildes foram exaltados e devoraram os ilustres.", "np": 1},
+  {"v": "1k", "t": "Quando Mardoqueu, depois de ver esse sonho, se levantou do leito, pôs-se a pensar no que Deus queria fazer; e guardou o sonho gravado no espírito até que lhe fosse revelado.", "np": 1},
+  {"s": "O banquete do rei Assuero"},
+  {"v": 1, "t": "Nos dias de Assuero — o Assuero que reinou desde a Índia até a Etiópia, sobre cento e vinte e sete províncias —,"},
+  {"v": 2, "t": "naqueles dias, quando o rei Assuero se sentava no trono do seu reino, na cidadela de Susa,"},
+  {"v": 3, "t": "no terceiro ano do seu reinado, ele deu um banquete a todos os seus príncipes e servidores; o exército da Pérsia e da Média, os nobres e os governadores das províncias estavam na sua presença,"},
+  {"v": 4, "t": "enquanto ele mostrava a riqueza gloriosa do seu reino e o esplendor magnífico da sua grandeza, durante muitos dias: cento e oitenta dias."},
+  {"v": 5, "t": "Terminados esses dias, o rei deu a todo o povo que se encontrava na cidadela de Susa, do maior ao menor, um banquete de sete dias no pátio do jardim do palácio real.", "np": 1},
+  {"v": 6, "t": "Havia tapeçarias de linho branco, de algodão e de púrpura violeta, presas por cordões de linho fino e de púrpura a argolas de prata e a colunas de mármore; havia leitos de ouro e de prata sobre um pavimento de pórfiro e de mármore, de nácar e de pedras coloridas."},
+  {"v": 7, "t": "Serviam-se as bebidas em taças de ouro, cada uma diferente da outra, e o vinho real corria em abundância, conforme a generosidade do rei."},
+  {"v": 8, "t": "E bebia-se conforme a regra: ninguém era obrigado; pois o rei tinha ordenado a todos os mordomos do seu palácio que fizessem conforme a vontade de cada um."},
+  {"v": 9, "t": "Também a rainha Vasti deu um banquete para as mulheres, no palácio real do rei Assuero.", "np": 1},
+  {"s": "A rainha Vasti é deposta"},
+  {"v": 10, "t": "No sétimo dia, quando o coração do rei estava alegre com o vinho, ele ordenou a Maumã, Bazata, Harbona, Bagata, Abgata, Zetar e Carcas, os sete eunucos que serviam na presença do rei Assuero,"},
+  {"v": 11, "t": "que trouxessem à presença do rei a rainha Vasti, com a coroa real, para mostrar aos povos e aos príncipes a sua beleza, pois era muito formosa."},
+  {"v": 12, "t": "Mas a rainha Vasti recusou-se a vir, como o rei lhe mandara dizer pelos eunucos. O rei enfureceu-se muito, e a sua ira ardeu dentro dele.", "np": 1},
+  {"v": 13, "t": "Então o rei consultou os sábios que conheciam os tempos (pois era assim que se tratavam os assuntos do rei, diante de todos os que conheciam a lei e o direito,"},
+  {"v": 14, "t": "e os mais próximos dele eram Carsena, Setar, Admata, Társis, Mares, Marsana e Mamucã, os sete príncipes da Pérsia e da Média, que viam a face do rei e ocupavam os primeiros lugares no reino):"},
+  {"v": 15, "t": "Segundo a lei, que se deve fazer à rainha Vasti, por não ter cumprido a ordem do rei Assuero, transmitida pelos eunucos?"},
+  {"v": 16, "t": "Mamucã respondeu diante do rei e dos príncipes: A rainha Vasti não ofendeu somente o rei, mas também todos os príncipes e todos os povos que há em todas as províncias do rei Assuero.", "np": 1},
+  {"v": 17, "t": "Pois o procedimento da rainha chegará ao conhecimento de todas as mulheres, e elas passarão a desprezar os seus maridos, dizendo: O rei Assuero mandou trazer à sua presença a rainha Vasti, e ela não foi."},
+  {"v": 18, "t": "Hoje mesmo as princesas da Pérsia e da Média, que souberem do procedimento da rainha, falarão disso a todos os príncipes do rei; e haverá desprezo e cólera de sobra."},
+  {"v": 19, "t": "Se parecer bem ao rei, saia da sua parte um decreto real, e seja escrito entre as leis da Pérsia e da Média, que não podem ser revogadas: que Vasti não volte mais à presença do rei Assuero, e que o rei dê a sua dignidade de rainha a outra melhor do que ela."},
+  {"v": 20, "t": "E, quando o edito que o rei promulgar for conhecido em todo o seu reino, que é imenso, todas as mulheres honrarão os seus maridos, do maior ao menor."},
+  {"v": 21, "t": "A proposta agradou ao rei e aos príncipes, e o rei fez conforme a palavra de Mamucã.", "np": 1},
+  {"v": 22, "t": "Enviou cartas a todas as províncias do rei, a cada província segundo a sua escrita e a cada povo segundo a sua língua, para que todo homem fosse senhor na sua casa e falasse a língua do seu povo."}
+ ],
+ "notas": [
+  {"id": "n01", "v": "1a", "texto": "Os versículos numerados com letra são os trechos de Ester que só a Bíblia grega e a latina trazem. Em outras Bíblias eles ficam no fim do livro (capítulos 11 a 16) ou têm outra numeração. Artaxerxes é o nome que esses trechos dão ao rei Assuero.", "origem": "revista do projeto antigo", "apos": "Artaxerxes"},
+  {"id": "n05", "v": 1, "texto": "Assuero é Xerxes I, rei da Pérsia de 486 a 465 a.C.", "origem": "revista do projeto antigo", "apos": "Assuero"}
+ ],
+ "comentarios": {},
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "acrescimos-gregos",
+    "ref": "Est 1,1a",
+    "titulo": "Os trechos gregos de Ester: pela Nova Vulgata ou pelo grego?",
+    "contexto": "Os trechos de Ester que não estão no hebraico (os versículos com letra: o sonho de Mardoqueu, as cartas do rei, as orações, a entrada de Ester) chegaram em duas formas. A Nova Vulgata segue neles a antiga versão latina, anterior a São Jerônimo, que em vários pontos difere do grego: na oração de Ester traz a lista «Ouvi ler nos livros dos meus antepassados» (Noé, Abraão, Jonas, Daniel…), que o grego não tem, e não traz frases do grego («não entregues o teu cetro aos que não existem»); traz a oração dos judeus (3,15a-15i), que o grego não tem, e não traz a conjura dos eunucos depois do sonho. O Lecionário (quinta-feira da 1ª semana da Quaresma, Est 4,17n.p-r.aa-bb.gg-hh) lê a forma da Nova Vulgata. Os Padres e a antiga Vulgata (capítulos 11–16) leem a forma grega. Com o grego, a numeração da Nova Vulgata não se pode seguir à risca nesses trechos. Vale para Est 1, 3, 4, 5, 8 e 10.",
+    "opcoes": [
+     {"id": "a", "texto": "Pela Nova Vulgata (a antiga versão latina), como está", "nota": "Mantém à risca a numeração da Nova Vulgata e o texto que se ouve na Missa; os comentários que giram em frases só do grego ficam fora.", "recomendada": true},
+     {"id": "b", "texto": "Pelo grego (Septuaginta), com a numeração adaptada", "nota": "Segue a regra de traduzir do original e casa com os Padres; os versículos que só a Nova Vulgata tem saem, e os que só o grego tem entram com letras próprias."}
+    ]
+   }
+  ]
+ }
+}

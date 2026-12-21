@@ -1,0 +1,49 @@
+{
+ "livro": "ester",
+ "cap": 5,
+ "estado": "em revisão",
+ "atualizado": "2026-12-21",
+ "trechos": [
+  {"id": "1", "titulo": "Ester apresenta-se ao rei", "de": 1},
+  {"id": "2", "titulo": "O primeiro banquete de Ester", "de": 3},
+  {"id": "3", "titulo": "Amã prepara a forca para Mardoqueu", "de": 9}
+ ],
+ "texto": [
+  {"s": "Ester apresenta-se ao rei"},
+  {"v": 1, "t": "No terceiro dia, Ester vestiu-se com as vestes reais e ficou de pé no pátio interior do palácio do rei, em frente à sala do rei. O rei estava sentado no seu trono real, na sala do trono, em frente à entrada do palácio."},
+  {"v": 2, "t": "Quando o rei viu a rainha Ester de pé no pátio, ela encontrou graça aos seus olhos; e o rei estendeu para Ester o cetro de ouro que tinha na mão. Ester aproximou-se e tocou a ponta do cetro."},
+  {"v": "2a", "t": "Resplandecendo nos trajes reais, depois de invocar a Deus, que tudo governa e salva, Ester tomara consigo duas servas:", "np": 1},
+  {"v": "2b", "t": "numa delas se apoiava, como mulher delicada,"},
+  {"v": "2c", "t": "e a outra seguia a sua senhora, segurando-lhe as vestes, que arrastavam pelo chão."},
+  {"v": "2d", "t": "Ela, com o rosto corado e os olhos graciosos e brilhantes, escondia um coração triste e apertado pelo medo da morte."},
+  {"v": "2e", "t": "Tendo passado, uma após outra, todas as portas, parou na sala interior, diante do rei, que estava sentado no trono do seu reino, vestido com as vestes reais, resplandecente de ouro e de pedras preciosas; tinha um aspecto terrível, e o cetro de ouro na mão."},
+  {"v": "2f", "t": "Quando levantou o rosto, olhou para ela como um touro no ímpeto da sua ira e, pensando em matá-la, gritou, hesitante: Quem ousou entrar na sala sem ser chamado? A rainha desfaleceu e, mudando de cor, pálida, deixou-se cair, sem forças, sobre a cabeça da servinha que ia à sua frente.", "np": 1},
+  {"v": "2g", "t": "Mas o Deus dos judeus, Senhor de toda a criação, mudou o espírito do rei em mansidão; e ele, apressado e aflito, saltou do trono e, amparando-a nos braços até que voltasse a si, acalmava-a com palavras de paz:"},
+  {"v": "2h", "t": "Que tens, rainha Ester, minha irmã e companheira no reino? Eu sou teu irmão; não tenhas medo."},
+  {"v": "2i", "t": "Não morrerás; esta lei não foi feita para ti, mas para todos os outros."},
+  {"v": "2k", "t": "Aproxima-te."},
+  {"v": "2l", "t": "E, levantando o cetro de ouro, pô-lo sobre o pescoço dela, beijou-a e disse: Fala comigo.", "np": 1},
+  {"v": "2m", "t": "Ela respondeu: Eu te vi, senhor, como um anjo de Deus, e o meu coração perturbou-se de temor diante da tua glória;"},
+  {"v": "2n", "t": "pois és muito admirável, senhor, e o teu rosto é cheio de graça."},
+  {"v": "2o", "t": "Enquanto falava, desfaleceu de novo e quase perdeu os sentidos."},
+  {"v": "2p", "t": "O rei ficou perturbado, e todos os seus servidores também."},
+  {"s": "O primeiro banquete de Ester"},
+  {"v": 3, "t": "Então o rei lhe disse: Que tens, rainha Ester? Qual é o teu pedido? Ainda que seja a metade do reino, te será dado."},
+  {"v": 4, "t": "Ester respondeu: Se parecer bem ao rei, venha hoje o rei com Amã ao banquete que lhe preparei."},
+  {"v": 5, "t": "O rei disse: Chamai depressa Amã, para que se faça o que Ester deseja. E o rei e Amã foram ao banquete que Ester tinha preparado."},
+  {"v": 6, "t": "Enquanto bebiam vinho, o rei disse a Ester: Qual é a tua petição? Ela te será concedida. Qual é o teu pedido? Ainda que seja a metade do reino, será feito."},
+  {"v": 7, "t": "Ester respondeu: A minha petição e o meu pedido são estes:"},
+  {"v": 8, "t": "se encontrei graça aos olhos do rei, e se parecer bem ao rei conceder a minha petição e atender ao meu pedido, venha o rei com Amã ao banquete que lhes prepararei, e amanhã farei como o rei diz."},
+  {"s": "Amã prepara a forca para Mardoqueu"},
+  {"v": 9, "t": "Naquele dia Amã saiu alegre e de bom humor. Mas, quando viu Mardoqueu à porta do rei, e que ele não se levantava nem se movia diante dele, encheu-se de furor contra Mardoqueu."},
+  {"v": 10, "t": "Contudo Amã se conteve e foi para casa. Mandou chamar os seus amigos e Zares, sua mulher,"},
+  {"v": 11, "t": "e falou-lhes do esplendor da sua riqueza, do grande número dos seus filhos e de tudo aquilo com que o rei o tinha engrandecido, e de como o elevara acima dos príncipes e dos servidores do rei."},
+  {"v": 12, "t": "E acrescentou: Além disso, a rainha Ester não convidou ninguém, senão a mim, para ir com o rei ao banquete que ela preparou; e também amanhã estou convidado por ela, com o rei."},
+  {"v": 13, "t": "Mas tudo isso não significa nada para mim, enquanto eu vir o judeu Mardoqueu sentado à porta do rei.", "np": 1},
+  {"v": 14, "t": "Zares, sua mulher, e todos os seus amigos lhe disseram: Manda levantar uma forca de cinquenta côvados de altura e, amanhã de manhã, pede ao rei que Mardoqueu seja pendurado nela; depois irás alegre com o rei ao banquete. A proposta agradou a Amã, e ele mandou levantar a forca."}
+ ],
+ "notas": [
+  {"id": "n03", "v": 14, "texto": "Uns vinte e dois metros.", "origem": "revista do projeto antigo", "apos": "altura"}
+ ],
+ "comentarios": {}
+}
