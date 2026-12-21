@@ -1,247 +1,43 @@
 {
  "livro": "judite",
  "cap": 16,
- "estado": "em preparo",
+ "estado": "em revisão",
  "atualizado": "2026-12-21",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "O cântico de Judite",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "O fim da vida de Judite",
-   "de": 18
-  }
+  {"id": "1", "titulo": "O cântico de Judite", "de": 1},
+  {"id": "2", "titulo": "O fim da vida de Judite", "de": 18}
  ],
  "texto": [
-  {
-   "s": "O cântico de Judite"
-  },
-  {
-   "v": 1,
-   "l": [
-    "Então Judite disse:",
-    "Entoai um cântico ao meu Deus com tamborins,",
-    "cantai ao meu Senhor com címbalos,",
-    "tocai para ele um salmo novo,",
-    "exaltai e invocai o seu nome."
-   ]
-  },
-  {
-   "v": 2,
-   "l": [
-    "Tu és o Deus que despedaça as guerras,",
-    "que estabeleces o teu acampamento no meio do teu povo, para me livrar das mãos dos meus perseguidores."
-   ]
-  },
-  {
-   "v": 3,
-   "l": [
-    "Veio a Assíria das montanhas do norte,",
-    "veio com os milhares do seu exército; a sua multidão bloqueou as torrentes,",
-    "e a sua cavalaria cobriu as colinas."
-   ],
-   "np": 1
-  },
-  {
-   "v": 4,
-   "l": [
-    "Disse que incendiaria o meu território,",
-    "que mataria à espada os meus jovens,",
-    "que esmagaria no chão as minhas crianças de peito,",
-    "que tomaria como presa os meus pequeninos",
-    "e raptaria as minhas virgens."
-   ]
-  },
-  {
-   "v": 5,
-   "l": [
-    "Mas o Senhor todo-poderoso os rejeitou",
-    "e os confundiu pela mão de uma mulher!"
-   ]
-  },
-  {
-   "v": 6,
-   "l": [
-    "Pois o seu valente não caiu pelas mãos de jovens,",
-    "nem os filhos dos titãs o abateram,",
-    "nem gigantes altíssimos se lançaram sobre ele;",
-    "mas Judite, filha de Merari,",
-    "com a beleza do seu rosto o desfez."
-   ]
-  },
-  {
-   "v": 7,
-   "l": [
-    "Despojou-se das vestes da sua viuvez",
-    "para exaltar os aflitos de Israel. Ungiu o rosto com perfume,"
-   ],
-   "np": 1
-  },
-  {
-   "v": 8,
-   "l": [
-    "prendeu os cabelos com um turbante",
-    "e vestiu uma túnica de linho para seduzi-lo."
-   ]
-  },
-  {
-   "v": 9,
-   "l": [
-    "A sua sandália arrebatou-lhe os olhos,",
-    "a sua beleza cativou-lhe a alma,",
-    "e a espada atravessou-lhe o pescoço."
-   ]
-  },
-  {
-   "v": 10,
-   "l": [
-    "Os persas estremeceram diante da sua audácia,",
-    "e os medos se perturbaram diante da sua firmeza."
-   ]
-  },
-  {
-   "v": 11,
-   "l": [
-    "Então os meus humildes gritaram de alegria,",
-    "os meus fracos clamaram, e os inimigos se aterraram;",
-    "levantaram a voz,",
-    "e eles fugiram."
-   ],
-   "np": 1
-  },
-  {
-   "v": 12,
-   "l": [
-    "Os filhos das jovens os traspassaram",
-    "e os feriam como a filhos de desertores;",
-    "pereceram na batalha do meu Senhor."
-   ]
-  },
-  {
-   "v": 13,
-   "l": [
-    "Cantarei ao meu Deus um hino novo:",
-    "Senhor, tu és grande e glorioso,",
-    "admirável em poder e invencível."
-   ],
-   "np": 1
-  },
-  {
-   "v": 14,
-   "l": [
-    "Que toda a tua criação te sirva,",
-    "porque disseste, e as coisas foram feitas;",
-    "enviaste o teu espírito, e elas foram construídas;",
-    "e não há quem resista à tua voz."
-   ]
-  },
-  {
-   "v": 15,
-   "l": [
-    "Os montes serão abalados desde os alicerces com as águas,",
-    "e os rochedos se derreterão como cera diante da tua face;",
-    "mas aos que te temem",
-    "continuarás a ser propício."
-   ]
-  },
-  {
-   "v": 16,
-   "l": [
-    "Porque todo sacrifício de agradável odor é coisa pequena,",
-    "e toda a gordura oferecida em holocausto é pouca coisa para ti;",
-    "mas quem teme o Senhor",
-    "será sempre grande diante dele."
-   ]
-  },
-  {
-   "v": 17,
-   "l": [
-    "Ai das nações que se levantarem contra a minha raça!",
-    "O Senhor todo-poderoso as castigará,",
-    "no dia do juízo as visitará,",
-    "entregando a sua carne ao fogo e aos vermes,",
-    "e elas serão queimadas e sentirão a dor para sempre."
-   ],
-   "np": 1
-  },
-  {
-   "s": "O fim da vida de Judite"
-  },
-  {
-   "v": 18,
-   "t": "Quando chegaram a Jerusalém, adoraram a Deus; e, depois que o povo se purificou, ofereceram ao Senhor os seus holocaustos, as suas ofertas voluntárias e os seus dons.",
-   "np": 1
-  },
-  {
-   "v": 19,
-   "t": "Judite ofereceu todos os objetos de Holofernes que o povo lhe tinha dado, e consagrou ao Senhor o dossel que ela mesma tinha tirado do seu quarto."
-  },
-  {
-   "v": 20,
-   "t": "O povo celebrou festas em Jerusalém, diante do santuário, durante três meses, e Judite ficou com eles."
-  },
-  {
-   "v": 21,
-   "t": "Depois disso, cada um voltou para a sua herança, e Judite voltou para Betúlia e viveu nas suas propriedades; e foi famosa no seu tempo em toda a terra.",
-   "np": 1
-  },
-  {
-   "v": 22,
-   "t": "Muitos a desejaram, mas nenhum homem a conheceu em todos os dias da sua vida, desde o dia em que seu marido Manassés morreu e foi reunido ao seu povo."
-  },
-  {
-   "v": 23,
-   "t": "A sua fama foi crescendo cada vez mais; envelheceu em casa de seu marido Manassés, até a idade de cento e cinco anos; e deu a liberdade à sua serva. Morreu em Betúlia, e a sepultaram na gruta."
-  },
-  {
-   "v": 24,
-   "t": "Toda a casa de Israel a chorou durante sete dias. Antes de morrer, ela distribuiu os seus bens a todos os parentes de seu marido Manassés e aos seus próprios parentes."
-  },
-  {
-   "v": 25,
-   "t": "E não houve mais ninguém que aterrorizasse os filhos de Israel no tempo de Judite, e ainda por muito tempo depois da sua morte."
-  }
+  {"s": "O cântico de Judite"},
+  {"v": 1, "l": ["Então Judite disse:", "Entoai ao meu Deus com tamborins,", "cantai ao Senhor com címbalos,", "modulai para ele um salmo e um louvor,", "exaltai e invocai o seu nome."]},
+  {"v": 2, "l": ["Porque o Senhor é um Deus que despedaça as guerras;", "porque ao seu acampamento, no meio do povo,", "me arrancou da mão dos meus perseguidores."]},
+  {"v": 3, "l": ["Veio a Assíria das montanhas do norte,", "veio com os milhares do seu exército; a sua multidão bloqueou as torrentes,", "e a sua cavalaria cobriu as colinas."], "np": 1},
+  {"v": 4, "l": ["Disse que incendiaria o meu território,", "que mataria à espada os meus jovens,", "que esmagaria no chão as minhas crianças de peito,", "que faria presa dos meus pequeninos", "e raptaria as minhas virgens."]},
+  {"v": 5, "l": ["Mas o Senhor todo-poderoso os frustrou", "pela mão de uma mulher!"]},
+  {"v": 6, "l": ["Pois o seu valente não caiu pelas mãos de jovens,", "nem os filhos dos titãs o abateram,", "nem gigantes altíssimos se lançaram sobre ele;", "mas Judite, filha de Merari,", "com a beleza do seu rosto o paralisou."]},
+  {"v": 7, "l": ["Despojou-se das vestes da sua viuvez", "para exaltar os aflitos de Israel. Ungiu o rosto com perfume,"], "np": 1},
+  {"v": 8, "l": ["prendeu os cabelos com um turbante", "e vestiu túnica de linho para seduzi-lo."]},
+  {"v": 9, "l": ["A sua sandália arrebatou-lhe os olhos,", "a sua beleza cativou-lhe a alma,", "e a espada atravessou-lhe o pescoço."]},
+  {"v": 10, "l": ["Tremeram os persas da sua audácia,", "e os medos se turbaram da sua firmeza."]},
+  {"v": 11, "l": ["Então os meus humildes gritaram de alegria,", "os meus fracos clamaram, e os inimigos se aterraram;", "levantaram a voz,", "e eles fugiram."], "np": 1},
+  {"v": 12, "l": ["Os filhos das jovens os traspassaram", "e os feriam como a filhos de desertores;", "pereceram na batalha do meu Senhor."]},
+  {"v": 13, "l": ["Cantarei ao meu Deus um hino novo:", "Senhor, tu és grande e glorioso,", "admirável em poder e invencível."], "np": 1},
+  {"v": 14, "l": ["Que toda a tua criação te sirva,", "porque disseste, e as coisas foram feitas;", "enviaste o teu espírito, e ele as edificou;", "e não há quem resista à tua voz."]},
+  {"v": 15, "l": ["Os montes, desde os alicerces,", "serão abalados com as águas;", "as rochas, diante da tua face,", "como cera se derreterão;", "mas tu, aos que te temem,", "ainda serás propício."]},
+  {"v": 16, "l": ["Porque todo sacrifício de agradável odor é coisa pequena,", "e toda a gordura oferecida em holocausto é pouca coisa para ti;", "mas quem teme o Senhor", "será sempre grande diante dele."]},
+  {"v": 17, "l": ["Ai das nações que se levantarem contra a minha raça!", "O Senhor todo-poderoso as castigará", "no dia do juízo:", "porá fogo e vermes nas suas carnes,", "e elas chorarão de dor para sempre."], "np": 1},
+  {"s": "O fim da vida de Judite"},
+  {"v": 18, "t": "Quando chegaram a Jerusalém, adoraram a Deus; e, depois que o povo se purificou, ofereceram ao Senhor os seus holocaustos, as suas ofertas voluntárias e os seus dons."},
+  {"v": 19, "t": "Judite ofereceu todos os objetos de Holofernes que o povo lhe tinha dado, e consagrou ao Senhor o dossel que ela mesma tinha tirado do seu quarto."},
+  {"v": 20, "t": "O povo celebrou festas em Jerusalém, diante do santuário, durante três meses, e Judite ficou com eles."},
+  {"v": 21, "t": "Depois disso, cada um voltou para a sua herança, e Judite voltou para Betúlia e viveu nas suas propriedades; e foi famosa no seu tempo em toda a terra.", "np": 1},
+  {"v": 22, "t": "Muitos a desejaram, mas nenhum homem a conheceu em todos os dias da sua vida, desde o dia em que seu marido Manassés morreu e foi reunido ao seu povo."},
+  {"v": 23, "t": "A sua fama foi crescendo cada vez mais; envelheceu na casa de seu marido, até os cento e cinco anos, e deu a liberdade à sua serva. Morreu em Betúlia, e a sepultaram na gruta de seu marido Manassés."},
+  {"v": 24, "t": "Toda a casa de Israel a chorou durante sete dias. Antes de morrer, ela distribuiu os seus bens a todos os parentes de seu marido Manassés e aos seus próprios parentes."},
+  {"v": 25, "t": "E não houve mais ninguém que aterrorizasse os filhos de Israel no tempo de Judite, e ainda por muito tempo depois da sua morte."}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 6,
-   "texto": "Titãs e gigantes: imagens da mitologia grega, que o texto grego usa para falar dos heróis antigos (Gênesis 6,4).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 14,
-   "texto": "Ecos do Salmo 33,6-9 e do Salmo 104,30.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 16,
-   "texto": "O verdadeiro culto é o temor do Senhor, mais que os sacrifícios (1 Samuel 15,22; Salmo 51,18-19).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n04",
-   "v": 17,
-   "texto": "Nota do tradutor: A maldição final contra as nações inimigas não é atenuada. Ela anuncia o juízo final com as imagens de Isaías 66,24; Jesus usará as mesmas imagens para falar da Geena (Marcos 9,48).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n05",
-   "v": 19,
-   "texto": "O que foi tomado ao inimigo é consagrado a Deus: a vitória pertence a ele.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n06",
-   "v": 25,
-   "texto": "O livro termina como os relatos dos juízes: a terra teve paz (Juízes 3,11.30; 5,31).",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 6, "apos": "titãs", "texto": "Os titãs são figuras da mitologia grega; aqui, como os gigantes, representam os guerreiros mais fortes.", "origem": "revista do projeto antigo, sem a remissão"}
  ],
  "comentarios": {}
 }

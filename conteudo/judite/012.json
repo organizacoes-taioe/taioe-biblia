@@ -1,130 +1,36 @@
 {
  "livro": "judite",
  "cap": 12,
- "estado": "em preparo",
+ "estado": "em revisão",
  "atualizado": "2026-12-21",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "Judite no acampamento",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "O banquete de Holofernes",
-   "de": 10
-  }
+  {"id": "1", "titulo": "Judite no acampamento", "de": 1},
+  {"id": "2", "titulo": "O banquete de Holofernes", "de": 10}
  ],
  "texto": [
-  {
-   "s": "Judite no acampamento"
-  },
-  {
-   "v": 1,
-   "t": "Mandou que a levassem para onde estava guardada a sua prataria, e que lhe servissem das suas iguarias e lhe dessem de beber do seu vinho."
-  },
-  {
-   "v": 2,
-   "t": "Mas Judite disse: Não comerei disso, para não cair em falta; serei servida do que trouxe comigo."
-  },
-  {
-   "v": 3,
-   "t": "Holofernes lhe perguntou: E, se acabar o que tens contigo, onde encontraremos coisa semelhante para te dar? Não há entre nós ninguém da tua raça."
-  },
-  {
-   "v": 4,
-   "t": "Judite lhe respondeu: Pela tua vida, meu senhor, a tua serva não acabará o que tem consigo antes que o Senhor realize pela minha mão o que decidiu."
-  },
-  {
-   "v": 5,
-   "t": "Os servos de Holofernes a conduziram à tenda, e ela dormiu até a meia-noite. Levantou-se antes da vigília da manhã",
-   "np": 1
-  },
-  {
-   "v": 6,
-   "t": "e mandou dizer a Holofernes: Que o meu senhor dê ordem que deixem a tua serva sair para a oração."
-  },
-  {
-   "v": 7,
-   "t": "Holofernes ordenou aos seus guardas que não a impedissem. Ela ficou no acampamento três dias; cada noite saía para o vale de Betúlia e banhava-se na fonte."
-  },
-  {
-   "v": 8,
-   "t": "E, ao subir, pedia ao Senhor, Deus de Israel, que dirigisse o seu caminho para a exaltação do seu povo."
-  },
-  {
-   "v": 9,
-   "t": "Voltava purificada e ficava na tenda, até que lhe trouxessem a comida, à tarde."
-  },
-  {
-   "s": "O banquete de Holofernes"
-  },
-  {
-   "v": 10,
-   "t": "No quarto dia, Holofernes deu um banquete só para os seus servos, e não convidou nenhum dos oficiais.",
-   "np": 1
-  },
-  {
-   "v": 11,
-   "t": "E disse a Bagoas, o eunuco que administrava todos os seus bens: Vai convencer a mulher hebreia que está contigo a vir comer e beber conosco."
-  },
-  {
-   "v": 12,
-   "t": "Seria uma vergonha para nós deixar ir embora uma mulher como esta sem ter estado com ela; porque, se não a atrairmos, ela zombará de nós."
-  },
-  {
-   "v": 13,
-   "t": "Bagoas saiu da presença de Holofernes, entrou onde ela estava e lhe disse: Que esta bela jovem não hesite em vir ao meu senhor, para ser honrada na sua presença, beber conosco o vinho com alegria e tornar-se hoje como uma das filhas dos nobres da Assíria que servem no palácio de Nabucodonosor."
-  },
-  {
-   "v": 14,
-   "t": "Judite lhe respondeu: Quem sou eu, para contradizer o meu senhor? Farei depressa tudo o que for agradável aos seus olhos, e isso será para mim uma alegria até o dia da minha morte."
-  },
-  {
-   "v": 15,
-   "t": "Levantou-se, adornou-se com o seu vestido e com todos os seus enfeites de mulher; a sua serva foi à frente e estendeu no chão, diante de Holofernes, as peles que Judite tinha recebido de Bagoas para o seu uso diário, para comer reclinada sobre elas."
-  },
-  {
-   "v": 16,
-   "t": "Judite entrou e reclinou-se. O coração de Holofernes ficou fascinado por ela, a sua alma se perturbou e ardia de desejo de unir-se a ela; porque procurava a ocasião de seduzi-la, desde o dia em que a tinha visto.",
-   "np": 1
-  },
-  {
-   "v": 17,
-   "t": "Holofernes lhe disse: Bebe e alegra-te conosco!"
-  },
-  {
-   "v": 18,
-   "t": "Judite respondeu: Beberei, meu senhor, porque hoje a minha vida foi engrandecida mais do que em todos os dias desde que nasci."
-  },
-  {
-   "v": 19,
-   "t": "E comeu e bebeu diante dele o que a sua serva lhe tinha preparado."
-  },
-  {
-   "v": 20,
-   "t": "Holofernes alegrou-se com ela e bebeu muito vinho, mais do que jamais tinha bebido num só dia, desde que nascera."
-  }
+  {"s": "Judite no acampamento"},
+  {"v": 1, "t": "Mandou que a levassem para onde estava guardada a sua prataria, e que lhe servissem das suas iguarias e lhe dessem de beber do seu vinho."},
+  {"v": 2, "t": "Mas Judite disse: Não comerei disso, para não cair em falta; serei servida do que trouxe comigo."},
+  {"v": 3, "t": "Holofernes lhe perguntou: E, se acabar o que tens contigo, onde encontraremos coisa semelhante para te dar? Não há entre nós ninguém da tua raça."},
+  {"v": 4, "t": "Judite lhe respondeu: Pela tua vida, meu senhor, a tua serva não acabará o que tem consigo antes que o Senhor realize pela minha mão o que decidiu."},
+  {"v": 5, "t": "Os servos de Holofernes a conduziram à tenda, e ela dormiu até a meia-noite. Levantou-se perto da vigília da manhã", "np": 1},
+  {"v": 6, "t": "e mandou dizer a Holofernes: Que o meu senhor dê ordem que deixem a tua serva sair para a oração."},
+  {"v": 7, "t": "Holofernes ordenou aos seus guardas que não a impedissem. Ela ficou no acampamento três dias; cada noite saía para o vale de Betúlia e banhava-se, no acampamento, na fonte de água."},
+  {"v": 8, "t": "E, ao subir, pedia ao Senhor, Deus de Israel, que dirigisse o seu caminho para reerguer os filhos do seu povo."},
+  {"v": 9, "t": "Voltava purificada e ficava na tenda, até que lhe trouxessem a comida, à tarde."},
+  {"s": "O banquete de Holofernes"},
+  {"v": 10, "t": "No quarto dia, Holofernes deu um banquete só para os seus servos, e não convidou nenhum dos oficiais."},
+  {"v": 11, "t": "E disse a Bagoas, o eunuco que administrava todos os seus bens: Vai convencer a mulher hebreia que está contigo a vir comer e beber conosco."},
+  {"v": 12, "t": "Seria uma vergonha para nós deixar ir embora uma mulher como esta sem ter estado com ela; porque, se não a atrairmos, ela zombará de nós."},
+  {"v": 13, "t": "Bagoas saiu da presença de Holofernes, entrou onde ela estava e lhe disse: Que esta bela jovem não hesite em vir ao meu senhor, para ser honrada na sua presença, beber conosco o vinho com alegria e tornar-se hoje como uma das filhas dos assírios que servem no palácio de Nabucodonosor."},
+  {"v": 14, "t": "Judite lhe respondeu: Quem sou eu, para contradizer o meu senhor? Farei depressa tudo o que for agradável aos seus olhos, e isso será para mim uma alegria até o dia da minha morte."},
+  {"v": 15, "t": "Levantou-se, adornou-se com o seu vestido e com todos os seus enfeites de mulher; a sua serva foi à frente e estendeu no chão, diante de Holofernes, as peles que Judite tinha recebido de Bagoas para o seu uso diário, para comer reclinada sobre elas."},
+  {"v": 16, "t": "Judite entrou e reclinou-se. O coração de Holofernes ficou fascinado por ela, a sua alma se perturbou e ardia de desejo de unir-se a ela; porque procurava a ocasião de seduzi-la, desde o dia em que a tinha visto.", "np": 1},
+  {"v": 17, "t": "Holofernes lhe disse: Bebe e alegra-te conosco!"},
+  {"v": 18, "t": "Judite respondeu: Beberei, meu senhor, porque hoje a minha vida foi engrandecida mais do que em todos os dias desde que nasci."},
+  {"v": 19, "t": "E comeu e bebeu diante dele o que a sua serva lhe tinha preparado."},
+  {"v": 20, "t": "Holofernes alegrou-se com ela e bebeu muito vinho, mais do que jamais tinha bebido num só dia, desde que nascera."}
  ],
- "notas": [
-  {
-   "id": "n01",
-   "v": 2,
-   "texto": "Judite observa as leis alimentares, como Daniel na corte da Babilônia (Daniel 1,8).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 14,
-   "texto": "Novo duplo sentido: o Senhor de Judite é Deus.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 18,
-   "texto": "Mais um duplo sentido: é o dia da vitória de Deus.",
-   "origem": "projeto antigo"
-  }
- ],
+ "notas": [],
  "comentarios": {}
 }

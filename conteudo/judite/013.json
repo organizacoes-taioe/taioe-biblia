@@ -1,124 +1,38 @@
 {
  "livro": "judite",
  "cap": 13,
- "estado": "em preparo",
+ "estado": "em revisão",
  "atualizado": "2026-12-21",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "A morte de Holofernes",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "Judite volta a Betúlia",
-   "de": 11
-  }
+  {"id": "1", "titulo": "A morte de Holofernes", "de": 1},
+  {"id": "2", "titulo": "Judite volta a Betúlia", "de": 11}
  ],
  "texto": [
-  {
-   "s": "A morte de Holofernes"
-  },
-  {
-   "v": 1,
-   "t": "Quando anoiteceu, os seus servos apressaram-se a retirar-se; Bagoas fechou a tenda por fora e afastou da presença do seu senhor os que estavam ali. Todos foram para os seus leitos, porque estavam cansados de tanto beber."
-  },
-  {
-   "v": 2,
-   "t": "Ficou só Judite na tenda, e Holofernes estava caído no leito, prostrado pelo vinho."
-  },
-  {
-   "v": 3,
-   "t": "Judite tinha dito à sua serva que ficasse fora do quarto e esperasse a sua saída, como nos outros dias, porque disse que ia sair para a oração; e o mesmo tinha dito a Bagoas."
-  },
-  {
-   "v": 4,
-   "t": "Todos se retiraram da presença dele, e ninguém ficou no quarto, do menor ao maior. Então Judite, de pé junto à cabeça dele, disse: Senhor, Senhor, Deus de todo o poder, olha nesta hora para a obra das minhas mãos, para a exaltação de Jerusalém.",
-   "np": 1
-  },
-  {
-   "v": 5,
-   "t": "Porque agora é o tempo de socorrer a tua herança e de realizar o meu projeto para esmagar os inimigos que se levantaram contra nós."
-  },
-  {
-   "v": 6,
-   "t": "Aproximou-se da coluna do leito, que estava junto à cabeça de Holofernes, e tirou dela a espada dele."
-  },
-  {
-   "v": 7,
-   "t": "Aproximou-se do leito, agarrou-lhe os cabelos da cabeça e disse: Dá-me força, Senhor, Deus de Israel, neste dia!"
-  },
-  {
-   "v": 8,
-   "t": "E golpeou-lhe o pescoço duas vezes, com toda a sua força, e cortou-lhe a cabeça."
-  },
-  {
-   "v": 9,
-   "t": "Rolou o corpo para fora do leito e arrancou o dossel das colunas; pouco depois saiu e entregou à sua serva a cabeça de Holofernes,"
-  },
-  {
-   "v": 10,
-   "t": "que a pôs no alforje das provisões. E as duas saíram juntas, como costumavam, para a oração. Atravessaram o acampamento, contornaram o vale, subiram o monte de Betúlia e chegaram às suas portas."
-  },
-  {
-   "s": "Judite volta a Betúlia"
-  },
-  {
-   "v": 11,
-   "t": "De longe, Judite gritou aos que guardavam as portas: Abri, abri a porta! Deus, o nosso Deus, está conosco, para mostrar ainda a sua força em Israel e o seu poder contra os nossos inimigos, como fez hoje!",
-   "np": 1
-  },
-  {
-   "v": 12,
-   "t": "Quando os homens da cidade ouviram a sua voz, apressaram-se a descer à porta da cidade e chamaram os anciãos da cidade."
-  },
-  {
-   "v": 13,
-   "t": "Acorreram todos, do menor ao maior, porque não esperavam que ela voltasse. Abriram a porta, receberam-nas, acenderam uma fogueira para ter luz e rodearam-na."
-  },
-  {
-   "v": 14,
-   "t": "Ela lhes disse em alta voz: Louvai o nosso Senhor, louvai-o! Porque não retirou a sua misericórdia da casa de Israel, mas esmagou os nossos inimigos pela minha mão, esta noite."
-  },
-  {
-   "v": 15,
-   "t": "E, tirando a cabeça do alforje, mostrou-a e lhes disse: Eis a cabeça de Holofernes, general-chefe do exército dos assírios, e eis o dossel debaixo do qual estava deitado na sua embriaguez. O Senhor o feriu pela mão de uma mulher."
-  },
-  {
-   "v": 16,
-   "t": "Pela vida do Senhor, que me guardou no caminho por onde andei: foi o meu rosto que o seduziu para a sua perdição, mas ele não cometeu comigo nenhum pecado que me manchasse ou me envergonhasse."
-  },
-  {
-   "v": 17,
-   "t": "Todo o povo ficou muito admirado; inclinaram-se, adoraram a Deus e disseram a uma só voz: Bendito sejas tu, nosso Deus, que hoje reduziste a nada os inimigos do teu povo!",
-   "np": 1
-  },
-  {
-   "v": 18,
-   "t": "E Ozias lhe disse: Bendita sejas tu, minha filha, pelo Deus Altíssimo, mais do que todas as mulheres da terra! E bendito seja o Senhor Deus, que criou o céu e a terra e te guiou para cortar a cabeça do chefe dos nossos inimigos."
-  },
-  {
-   "v": 19,
-   "t": "Porque o louvor que mereceste não se apagará do coração dos homens, que se lembrarão para sempre do poder de Deus."
-  },
-  {
-   "v": 20,
-   "t": "Que Deus faça de ti uma glória eterna e te cumule de bens, porque não poupaste a tua vida diante da humilhação da nossa raça, mas enfrentaste a nossa ruína, andando com retidão diante do nosso Deus. E todo o povo disse: Assim seja! Assim seja!"
-  }
+  {"s": "A morte de Holofernes"},
+  {"v": 1, "t": "Quando anoiteceu, os seus servos apressaram-se a retirar-se; Bagoas fechou a tenda por fora e afastou da presença do seu senhor os que estavam ali. Todos foram para os seus leitos, porque estavam cansados de tanto beber."},
+  {"v": 2, "t": "Ficou só Judite na tenda, e Holofernes estava caído no leito, prostrado pelo vinho."},
+  {"v": 3, "t": "Judite tinha dito à sua serva que ficasse fora do quarto e esperasse a sua saída, como nos outros dias, porque disse que ia sair para a oração; e o mesmo tinha dito a Bagoas."},
+  {"v": 4, "t": "Todos se retiraram da presença dele, e ninguém ficou no quarto, do menor ao maior. Então Judite, de pé junto ao leito dele, disse no seu coração: Senhor, Deus de todo o poder, olha nesta hora para as obras das minhas mãos, para a exaltação de Jerusalém.", "np": 1},
+  {"v": 5, "t": "Porque agora é o tempo de socorrer a tua herança e de realizar o meu projeto para esmagar os inimigos que se levantaram contra nós."},
+  {"v": 6, "t": "Aproximou-se da coluna do leito, que estava junto à cabeça de Holofernes, e tirou dela a espada dele."},
+  {"v": 7, "t": "Aproximou-se do leito, agarrou-lhe os cabelos da cabeça e disse: Dá-me força, Senhor, Deus de Israel, neste dia!"},
+  {"v": 8, "t": "E golpeou-lhe o pescoço duas vezes, com toda a sua força, e cortou-lhe a cabeça."},
+  {"v": 9, "t": "Rolou o corpo para fora do leito e arrancou o dossel das colunas; pouco depois saiu e entregou à sua serva a cabeça de Holofernes,"},
+  {"v": 10, "t": "que a pôs no alforje das provisões. E as duas saíram juntas, como costumavam, para a oração. Atravessaram o acampamento, contornaram o vale, subiram o monte de Betúlia e chegaram às suas portas."},
+  {"s": "Judite volta a Betúlia"},
+  {"v": 11, "t": "De longe, Judite gritou aos que guardavam as portas: Abri, abri a porta! Deus, o nosso Deus, está conosco, para mostrar ainda a sua força em Israel e o seu poder contra os nossos inimigos, como fez hoje!"},
+  {"v": 12, "t": "Quando os homens da cidade ouviram a sua voz, apressaram-se a descer à porta da cidade e chamaram os anciãos da cidade."},
+  {"v": 13, "t": "Acorreram todos, do menor ao maior, porque não esperavam que ela voltasse. Abriram a porta, receberam-nas, acenderam uma fogueira para ter luz e rodearam-nas."},
+  {"v": 14, "t": "Ela lhes disse em alta voz: Louvai a Deus, louvai-o! Louvai a Deus, que não retirou a sua misericórdia da casa de Israel, mas esmagou os nossos inimigos pela minha mão, esta noite."},
+  {"v": 15, "t": "E, tirando a cabeça do alforje, mostrou-a e lhes disse: Eis a cabeça de Holofernes, general-chefe do exército dos assírios, e eis o dossel debaixo do qual estava deitado na sua embriaguez. O Senhor o feriu pela mão de uma mulher."},
+  {"v": 16, "t": "Pela vida do Senhor, que me guardou no caminho por onde andei: foi o meu rosto que o seduziu para a sua perdição, mas ele não cometeu comigo nenhum pecado que me manchasse ou me envergonhasse."},
+  {"v": 17, "t": "Todo o povo ficou muito admirado; inclinaram-se, adoraram a Deus e disseram a uma só voz: Bendito sejas tu, nosso Deus, que hoje reduziste a nada os inimigos do teu povo!", "np": 1},
+  {"v": 18, "t": "E Ozias lhe disse: Bendita sejas tu, minha filha, pelo Deus Altíssimo, mais do que todas as mulheres da terra! E bendito seja o Senhor Deus, que criou o céu e a terra e te guiou para ferir a cabeça do chefe dos nossos inimigos."},
+  {"v": 19, "t": "Porque a tua esperança não se afastará do coração dos homens, que se lembrarão para sempre da força de Deus."},
+  {"v": 20, "t": "Que Deus faça de ti uma glória eterna e te cumule de bens, porque não poupaste a tua vida diante da humilhação da nossa raça, mas enfrentaste a nossa ruína, andando com retidão diante do nosso Deus. E todo o povo disse: Assim seja! Assim seja!"}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 8,
-   "texto": "Como Jael, que matou Sísara (Juízes 4,21; 5,26): Deus salva o seu povo pela mão de uma mulher.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 18,
-   "texto": "As palavras de Ozias, como as de Débora a Jael (Juízes 5,24), serão retomadas por Isabel para saudar Maria: Bendita és tu entre as mulheres (Lucas 1,42). A liturgia aplica a Maria o louvor de Judite.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 18, "apos": "mulheres da terra", "texto": "Isabel saudará Maria com palavras parecidas: «Bendita és tu entre as mulheres» (Lucas 1,42). A liturgia canta este louvor nas Missas de Nossa Senhora.", "origem": "revista do projeto antigo: Lucas e a liturgia, sem Débora e Jael"}
  ],
  "comentarios": {}
 }
