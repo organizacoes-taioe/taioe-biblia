@@ -1,0 +1,73 @@
+# Pré-pesquisa: ester 8
+
+Gerado por `pesquisa/ferramentas/base-indice.py`; não editar à mão. Os textos estão em `base/`,
+na língua original, cortados para este capítulo. A pesquisa do capítulo parte daqui e procura o
+que não é óbvio (`CAPITULO.md`, etapa 6).
+
+14 fontes, 1 orientais.
+
+| autor e obra | passagem | cobre | oriental | arquivo |
+|---|---|---|---|---|
+| Caetano, In librum Esther commentarii | Est 8 (parte hebraica, = Vulgata de Jerônimo 8; aproximado) | o comentário ao capítulo (cita a Vulgata, depois «iuxta hebraicam» e a explicação literal); inícios fixados à mão pelos cabeçalhos «CAPVT» e pelo conteúdo, ±1 página; OCR gótico muito ruim |  | [caetano-in-librum-esther.md](base/caetano-in-librum-esther.md) (7 KB) |
+| Pedro Comestor, Historia scholastica: Ester | Est 8 (parte hebraica, = Vulgata de Jerônimo 8; aproximado) | a narrativa de Comestor sobre o capítulo (reconta o livro; poucas glosas); corte por pontuação e pelas notas «(Esther N)» de Migne (aproximado, conferir) |  | [comestor-historia-scholastica-esther.md](base/comestor-historia-scholastica-esther.md) (3 KB) |
+| Dionísio Cartuxo, Enarratio in librum Hester (CAPUT 16 da Vulgata) | Est 8: o «CAPUT 16» da Vulgata de Jerônimo (Vg 16 = 16,1-24 (o edito de Artaxerxes a favor dos judeus, acréscimo E = nosso 8,12a-12cc)) | a enarratio ao Art. 16 (= cap. 16 da Vulgata), inteira; OCR ruim |  | [dionisio-cartuxo-enarratio-in-hester-vg16.md](base/dionisio-cartuxo-enarratio-in-hester-vg16.md) (8 KB) |
+| Dionísio Cartuxo, Enarratio in librum Hester | Est 8 (Art. 8; Vulgata de Jerônimo) | a enarratio ao capítulo (elucidação literal, com o texto bíblico entre colchetes, depois moral e alegórica); inícios pelos marcadores «Expositio/Elucidatio Cap. N» do OCR (±1 página); OCR ruim |  | [dionisio-cartuxo-enarratio-in-hester.md](base/dionisio-cartuxo-enarratio-in-hester.md) (5 KB) |
+| Glossa ordinária, Liber Esther | Est 8 (CAPUT 8; Vulgata de Jerônimo, parte hebraica) | as glosas ao capítulo, inteiras (versículo a versículo); corte exato pelo «CAPUT»; sem glosa aos acréscimos gregos |  | [glossa-ordinaria-liber-esther.md](base/glossa-ordinaria-liber-esther.md) (4 KB) |
+| São Jerônimo, notas aos acréscimos gregos de Ester | Vg 16,1: «Exemplar epistolae regis Artaxerxis… quod et ipsum in Hebraico volumine non habetur» (o edito a favor dos judeus, nosso 8,12a-12cc) | só a nota (poucas linhas) com o fim do trecho anterior; o texto dos acréscimos está na Vulgata (grupo latinos) |  | [jeronimo-notas-aos-acrescimos.md](base/jeronimo-notas-aos-acrescimos.md) (1 KB) |
+| São Jerônimo, passagens sobre Ester | Est 8; 2 trecho(s) (colunas da PL no rótulo de cada um) | Est 8: só os parágrafos de outras obras em que cita ou comenta este capítulo (corte por citação de Migne ou palavra-chave: aproximado) |  | [jeronimo-passagens-sobre-ester.md](base/jeronimo-passagens-sobre-ester.md) (3 KB) |
+| Cornélio a Lápide, Commentaria in Esther (CAPUT 16 da Vulgata) | Est 8: o «CAPUT 16» da Vulgata de Jerônimo (Vg 16 = 16,1-24 (o edito de Artaxerxes a favor dos judeus, acréscimo E = nosso 8,12a-12cc)) | o comentário ao capítulo 16 da Vulgata, inteiro (acréscimos gregos) |  | [lapide-commentaria-in-esther-vg16.md](base/lapide-commentaria-in-esther-vg16.md) (12 KB) |
+| Cornélio a Lápide, Commentaria in Esther | Est 8 (Lápide numera pela Vulgata de Jerônimo) | o comentário versículo a versículo ao capítulo (texto da Vulgata, depois a explicação); aproximado (conferir na fonte), ±1 página nas fronteiras |  | [lapide-commentaria-in-esther.md](base/lapide-commentaria-in-esther.md) (14 KB) |
+| Latinos medievais, passagens sobre Ester (Alcuíno a Pedro de Blois) | Est 8; 1 trecho(s) (colunas da PL no rótulo de cada um) | Est 8: só os parágrafos de outras obras em que cita ou comenta este capítulo (corte por citação de Migne ou palavra-chave: aproximado) |  | [medievais-passagens-sobre-ester.md](base/medievais-passagens-sobre-ester.md) (2 KB) |
+| Orígenes de Alexandria: passagens sobre Ester | Est 8 (passagens que citam ou recordam o livro; capítulo atribuído por palavra-chave ou citação da LXX, a conferir; numeração da nossa tradução = Nova Vulgata) | só 2 trecho(s) em que as obras citam ou recordam este capítulo (janelas em volta da palavra-chave ou da citação da LXX; não é comentário contínuo) | sim | [origenes-origenes-passagens.md](base/origenes-origenes-passagens.md) (7 KB) |
+| Padres latinos, passagens sobre Ester (Tertuliano a Isidoro) | Est 8; 1 trecho(s) (colunas da PL no rótulo de cada um) | Est 8: só os parágrafos de outras obras em que cita ou comenta este capítulo (corte por citação de Migne ou palavra-chave: aproximado) |  | [padres-passagens-sobre-ester.md](base/padres-passagens-sobre-ester.md) (3 KB) |
+| Rábano Mauro, Expositio in librum Esther | Est 8 (parte hebraica, = Vulgata de Jerônimo 8) | o comentário alegórico ao capítulo; corte aproximado por conteúdo (Rábano usa 14 «CAPUT» próprios, não os da Vulgata; conferir as fronteiras) |  | [rabano-expositio-in-librum-esther.md](base/rabano-expositio-in-librum-esther.md) (13 KB) |
+| Ruperto de Deutz, De victoria Verbi Dei, Livro VIII (Ester) | Est 8: Livro VIII, caput 25 (leitura alegórica de Ester e Mardoqueu contra Amã, dois dragões; escolha por tema, conferir) | só os caputs do Livro VIII que tratam do tema deste capítulo: (25: Quid mysterii contineat, quod domus Aman data sit) |  | [ruperto-de-victoria-verbi-dei-viii.md](base/ruperto-de-victoria-verbi-dei-viii.md) (3 KB) |
+
+## Confirmado que não comentam este capítulo
+
+- Varridos por nome, frase típica e citação da LXX, sem passagem que trate deste capítulo: São Policarpo de Esmirna, São Clemente de Roma, Hermas, Pseudo-Barnabé, Constituições Apostólicas (obras varridas: Policarpo, 1 e 2 Clemente, Pastor, Barnabé, Constituições Apostólicas).
+- Varridos por nome, frase típica e citação da LXX, sem passagem que trate deste capítulo: Santo Atanásio de Alexandria, Pseudo-Atanásio (obras varridas: obras de Atanásio da PG 25–28 (dogmáticas, ascéticas e a Synopsis)).
+- Varridos por nome, frase típica e citação da LXX, sem passagem que trate deste capítulo: São Basílio de Cesareia (obras varridas: homilias, Regulae morales, Epistulae, Hexaemeron, In Isaiam, Adversus Eunomium, Asceticon).
+- Catenas gregas a Ester: nenhuma edição acessível (as catenas da PG e as de Karo-Lietzmann cobrem outros livros; a Procópio de Gaza, PG 87, vai do Octateuco aos Paralipômenos, Isaías e Cântico; a catena a Ester é de Polícronio? (indicação de memória: sem edição acessível); Ester não tem comentário grego antigo conservado, e os escólios existentes nos manuscritos (Hesíquio, Pseudo-Polícronio) não estão em edição acessível).
+- Varridos por nome, frase típica e citação da LXX, sem passagem que trate deste capítulo: São Cirilo de Alexandria (obras varridas: obras de Cirilo da PG 68–77 (lista no script)).
+- Varridos por nome, frase típica e citação da LXX, sem passagem que trate deste capítulo: Clemente de Alexandria (obras varridas: Stromata, Paedagogus, Protrepticus, Quis dives, Eclogae, Fragmenta, Excerpta).
+- Varridos por nome, frase típica e citação da LXX, sem passagem que trate deste capítulo: São João Crisóstomo (obras varridas: cerca de 100 homilias e comentários da PG 47–64 (lista no script)).
+- Varridos por nome, frase típica e citação da LXX, sem passagem que trate deste capítulo: São João Damasceno (obras varridas: obras de Damasceno da PG 94–96 (lista no script)).
+- Varridos por nome, frase típica e citação da LXX, sem passagem que trate deste capítulo: Pseudo-Dionísio Areopagita (obras varridas: Hierarquia celeste, eclesiástica, Nomes divinos, Cartas).
+- Varridos por nome, frase típica e citação da LXX, sem passagem que trate deste capítulo: Eusébio de Cesareia (obras varridas: obras de Eusébio da PG 19–24 (lista no script)).
+- Varridos por nome, frase típica e citação da LXX, sem passagem que trate deste capítulo: São Gregório de Nazianzo (obras varridas: discursos, Epistulae e Carmina da PG 35–38).
+- Varridos por nome, frase típica e citação da LXX, sem passagem que trate deste capítulo: São Gregório de Nissa (obras varridas: obras da PG 44–46 listadas no script).
+- Sem nenhum arquivo neste capítulo (varridas ou conferidas): Policarpo (o trecho de Ad Phil. só em latim); 1–2 Clemente; Clemente de Alexandria; Atanásio; Basílio; Gregório de Nazianzo; Gregório de Nissa; Crisóstomo; Cirilo de Alexandria; Eusébio; Teodoreto; João Damasceno; Pseudo-Dionísio; Cirilo de Jerusalém; Dídimo; Epifânio; Hermas (Pastor sem passagem); Constituições Apostólicas.
+- Varridos por nome, frase típica e citação da LXX, sem passagem que trate deste capítulo: São Cirilo de Jerusalém, Dídimo, o Cego, Santo Epifânio de Salamina, Santo Anfilóquio de Icônio (obras varridas: Catecheses, Didimo (Zacarias, Eclesiastes, Jó, Salmos, Gênesis), Panarion, De mensuribus, Iambi).
+- Varridos por nome, frase típica e citação da LXX, sem passagem que trate deste capítulo: Teodoreto de Ciro (obras varridas: obras de Teodoreto da PG 80–84 (lista no script)).
+- Caetano (1533): não comenta os acréscimos gregos (Vg 10,4–16,24): «terminatur liber Esther iuxta hebraicam veritatem. Ita quod sex seu septem sequentia capitula sunt apochrypha: et propterea non exponemus illa» (OCR, cache 1samuel/caetano_1533_djvu.txt l. ~46395).
+- Glossa ordinária (PL 113): sem glosa aos acréscimos gregos (Vg 10,4–16,24): «In antiquis Glossae ordinariae exemplaribus nulla, hinc usque ad finem libri, textui sacro expositio adjacet. Ideo capita 11-16 praetermittimus».
+- Sem comentário a Ester (acessível): Hugo de S. Vítor (Adnotatiunculae não cobrem Ester; não conferido), Angelomo (só Regum), Alcuíno, Isidoro (nada sobre Ester nas Quaestiones), Walafrido (só a Glossa), Beda (nenhum comentário a Ester no Corpus Corporum 8454–8470: Tobias, Esdras, Samuel, Cântico etc.).
+- Rábano Mauro (PL 109, Corpus 8907): não comenta os acréscimos gregos (Vg 10,4–16,24); a obra termina no «CAPUT XIV» (= Vg 10,1-3).
+- Agostinho: nenhuma passagem localizada sobre Est 8 nas obras varridas (citação de Migne ou palavra-chave).
+- Ambrósio: nenhuma passagem localizada sobre Est 8 nas obras varridas (citação de Migne ou palavra-chave).
+- Bernardo: nenhuma passagem localizada sobre Est 8 nas obras varridas (citação de Migne ou palavra-chave).
+- Catena aurea: nenhuma lectio das páginas disponíveis nomeia as pessoas de Est 8 (Ester, Mardoqueu, Amã, Assuero).
+- São Josemaria Escrivá: nenhum ponto do escriva.org cita este capítulo de Ester (índice do site, notas e texto).
+- Gregório: nenhuma passagem localizada sobre Est 8 nas obras varridas (citação de Migne ou palavra-chave).
+- Liturgia: Est 8 não é lido na Missa (Lecionário de 1981: só Est 4,17 = Vg 13,8–14,19 e C 12-25, na Quaresma, nas Missas Várias e no Comum dos santos; Felix Just).
+- Poetas: nenhuma passagem localizada sobre Est 8 nas obras varridas (citação de Migne ou palavra-chave).
+- Suma: nenhuma peça cita «Esther 8» para Est 8 (as pistas por nome, se houver, estão em _pistas-mod-suma.md).
+- Papas (JP II, Bento XVI, Francisco, Leão XIV), Catecismo (além das remissões acima) e santos modernos: sem varredura sistemática dos textos; só as pistas dos caps. 2, 4 e 5.
+
+## Pistas (citações em outras obras, a seguir na pesquisa do capítulo)
+
+- Dn 6 (o decreto que não se pode revogar; Daniel salvo) e Dn 3: SEM base nesta pasta. (indicação de memória, a conferir).
+- Petrus Damianus — Contra intemperantes clericos, remissão de Migne «(Esther VIII)» → Est (Vg) 8 (Vulgata de Jerônimo, caps. 11–16 convertidos para o nosso capítulo; conferir o versículo): «…excitet, et furorem accendat. Posuistis vos tempus miserationi Domini, et in arbitrium vestrum diem constituistis ei? » Esther dum pro salute populi sui morti se viriliter objicit, Aman Israelitarum sanguinem avide sitientem suspendio interire compellit» — https://mlat.uzh.ch/browser/cps_2.PetDam.CoInCl
+- Petrus Abaelardus — Epistolae, remissão de Migne «(Esther VIII, 5)» → Est (Vg) 8,5 (Vulgata de Jerônimo, caps. 11–16 convertidos para o nosso capítulo; conferir o versículo): «…   regiae deliberationis sententiam quasi uno temporis momento in contrarium convertit» — https://mlat.uzh.ch/browser/cps_2.PetAba.Episto301
+- Hieronymus Stridonensis — Commentaria in Ezechielem, remissão de Migne «(Esther VIII)» → Est (Vg) 8 (Vulgata de Jerônimo, caps. 11–16 convertidos para o nosso capítulo; conferir o versículo): «…it Darius cognomento Νόθος, qui regnavit annis decem et novem. Post quem Artaxerxes cognomento Μνήμων [ Al. Memnon], Darii et Parisatidis filius, regnavit annis quadraginta, qui ab Hebraeis Assuerus appellatur; sub quo Mardochei et Esther narratur historia» — https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz
+- Nicolau de Lira, Postilla litteralis super Biblia (Ester): fora do Corpus Corporum e sem PDF limpo conferido; procurar no archive.org («Biblia sacra cum glossa ordinaria et postilla Nicolai de Lyra», edições do séc. XV–XVII, OCR ruim). Dionísio e Lápide o citam.
+- Hugo de S. Caro (Hugo de Saint-Cher), Postilla in Esther: só em edições impressas (Veneza, 1600; Lyon, 1645, t. 3); não está no Corpus Corporum nem foi achada digitalizada com texto; procurar no archive.org/Google Books.
+- Est 8,12a-12cc (Vg 16): o edito de Artaxerxes a favor dos judeus; comentado por Lápide e Dionísio no arquivo «-vg16».
+- Est 8 ≈ genesis 41: 8,1-2 (o anel e a dignidade de José; Gn 41,42) — não copiar a base de lá; ver genesis/041/base/; já tem 6 arquivo(s) latinos/medievais (agostinho-locutiones-in-heptateuchum-1, agostinho-quaestiones-in-heptateuchum-1, ambrosio-de-ioseph, jeronimo-quaestiones-hebraicae, lapide-commentaria-in-genesim, rabano-in-genesim)
+- Est 8 ≈ daniel 6: 8,5-8 (a lei irrevogável dos medos e persas; Dn 6,9.13) — não copiar a base de lá; ver daniel/006/base/; SEM base/ nesse capítulo (ainda a fazer)
+- Paralelo em daniel 6 (Dn 6: o decreto do rei que não se revoga, e o contradecreto); base em `pesquisa/daniel/<ccc>/base/` (6: sem base ainda). NÃO copiada para cá.
+- Narsai, «On David and Saul - ܥܠ ܕܘܼܝܼܕ ܘܫܐܘܿ» (https://syriaccorpus.org/102): trecho com citação de Ester (vv. 13); fora da comunhão com Roma: só pista (não vai ao site)
+- Narsai, «On Solomon - ܥܲܠ ܫܠܹܝܡܘܿܢ ܘܥܲܠ ܓܒܝܼܬܹܗ ܘܥܲܠ ܕܝܢܘܼܬܹܗ» (https://syriaccorpus.org/103): trecho com citação de Ester (vv. 6); fora da comunhão com Roma: só pista (não vai ao site)
+- Isaac of Nineveh, «Discourse 35» (https://syriaccorpus.org/426): trecho com citação de Ester (vv. 6); fora da comunhão com Roma: só pista (não vai ao site)
+- Timothy II, «On Baptism - ܡܛܠ ܫܘܼܡܠܝܐ ܕܒܝܕ ܥܡܵܕܐ ܩܕܝܫܐ» (https://syriaccorpus.org/543): trecho com citação de Ester (vv. 6); fora da comunhão com Roma: só pista (não vai ao site)
