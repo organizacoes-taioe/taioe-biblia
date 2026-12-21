@@ -1,0 +1,53 @@
+{
+ "livro": "judite",
+ "cap": 11,
+ "estado": "em revisão",
+ "atualizado": "2026-12-21",
+ "trechos": [
+  {"id": "1", "titulo": "Judite diante de Holofernes", "de": 1}
+ ],
+ "texto": [
+  {"s": "Judite diante de Holofernes"},
+  {"v": 1, "t": "Holofernes lhe disse: Coragem, mulher, não tenhas medo no teu coração, porque eu nunca fiz mal a ninguém que tenha aceitado servir a Nabucodonosor, rei de toda a terra."},
+  {"v": 2, "t": "Também o teu povo, que habita na montanha, se não me tivesse desprezado, eu não teria levantado a lança contra eles; foram eles mesmos que atraíram isto sobre si."},
+  {"v": 3, "t": "Agora dize-me: por que fugiste deles e vieste até nós? Vieste para a tua salvação. Coragem! Esta noite viverás, e depois também."},
+  {"v": 4, "t": "Ninguém te fará mal; ao contrário, serás bem tratada, como os servos do meu senhor, o rei Nabucodonosor."},
+  {"v": 5, "t": "Judite lhe respondeu: Acolhe as palavras da tua serva; que a tua serva possa falar diante de ti, e não direi mentira ao meu senhor esta noite.", "np": 1},
+  {"v": 6, "t": "Se seguires as palavras da tua serva, Deus realizará contigo uma obra perfeita, e o meu senhor não falhará nos seus planos."},
+  {"v": 7, "t": "Pela vida de Nabucodonosor, rei de toda a terra, e pelo seu poder, que te enviou para pôr em ordem todos os seres vivos: não só os homens o servirão por teu meio, mas também os animais do campo, o gado e as aves do céu viverão, pela tua força, para Nabucodonosor e para toda a sua casa."},
+  {"v": 8, "t": "Porque ouvimos falar da tua sabedoria e da habilidade do teu espírito, e toda a terra sabe que és o único homem bom em todo o reino, poderoso em prudência e admirável na arte da guerra."},
+  {"v": 9, "t": "E agora, meu senhor, quanto às palavras que Aquior disse no teu conselho, nós as ouvimos, porque os homens de Betúlia o acolheram, e ele lhes contou tudo o que tinha dito diante de ti.", "np": 1},
+  {"v": 10, "t": "Por isso, soberano senhor, não desprezes a sua palavra, mas guarda-a no teu coração, porque é verdadeira: o castigo não cai sobre a nossa raça, e a espada não tem poder sobre eles, a não ser que pequem contra o seu Deus."},
+  {"v": 11, "t": "Mas agora, para que o meu senhor não fique frustrado e sem resultado, a morte cairá sobre eles: apanhou-os um pecado com que irritarão o seu Deus, logo que cometerem esse desatino."},
+  {"v": 12, "t": "Como lhes faltaram os víveres e se esgotou a água, decidiram lançar mão do seu gado e resolveram comer tudo o que Deus, nas suas leis, lhes proibiu de comer."},
+  {"v": 13, "t": "Resolveram consumir as primícias do trigo e os dízimos do vinho e do azeite, que tinham consagrado e reservado para os sacerdotes que servem em Jerusalém diante do nosso Deus, coisas em que nenhum do povo pode sequer tocar com as mãos."},
+  {"v": 14, "t": "E mandaram a Jerusalém mensageiros, para lhes trazerem a autorização do conselho dos anciãos, porque também os habitantes de lá fizeram o mesmo."},
+  {"v": 15, "t": "E, quando lhes chegar a resposta e o fizerem, nesse mesmo dia serão entregues a ti para a destruição."},
+  {"v": 16, "t": "Por isso eu, tua serva, sabendo de tudo isso, fugi deles; e Deus me enviou para realizar contigo coisas que deixarão admirada toda a terra, todos os que as ouvirem.", "np": 1},
+  {"v": 17, "t": "Porque a tua serva é piedosa e serve noite e dia ao Deus do céu. Agora ficarei contigo, meu senhor; de noite a tua serva sairá ao vale e orará a Deus, e ele me revelará quando tiverem cometido os seus pecados."},
+  {"v": 18, "t": "Então virei avisar-te, e sairás com todo o teu exército, e nenhum deles te resistirá."},
+  {"v": 19, "t": "E eu te conduzirei através da Judeia, até chegar diante de Jerusalém; porei o teu trono no meio dela, e tu os levarás como ovelhas sem pastor, e nem um cão mexerá a língua contra ti. Porque isto me foi dito e revelado segundo a minha presciência, e fui enviada para te anunciar."},
+  {"v": 20, "t": "As suas palavras agradaram a Holofernes e a todos os seus servos; admiraram a sua sabedoria e disseram:", "np": 1},
+  {"v": 21, "t": "Não há mulher como esta, de um extremo ao outro da terra, pela beleza do rosto e pela sabedoria das palavras!"},
+  {"v": 22, "t": "Holofernes lhe disse: Deus fez bem em te enviar à frente do povo, para que a força esteja nas nossas mãos, e a ruína nos que desprezaram o meu senhor."},
+  {"v": 23, "t": "Tu és bela no aspecto e sábia nas palavras. Se fizeres o que disseste, o teu Deus será o meu Deus, e tu habitarás no palácio do rei Nabucodonosor e serás famosa em toda a terra."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 5, "apos": "meu senhor", "texto": "Para Judite, «o meu senhor» é Deus; Holofernes entende que é ele.", "origem": "revista do projeto antigo: só o duplo sentido, sem a frase sobre a ironia"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "duplo-sentido",
+     "titulo": "«Não direi mentira ao meu senhor»: as palavras de duplo sentido de Judite",
+     "versiculos": [5, 6, 16, 17, 18, 19],
+     "itens": [
+      {"id": "ps-agostinho-sermao-49-1-nao-convinha-a-pudica-mentir", "autor": "Sermão antigo atribuído a Santo Agostinho", "sobre": "sermão do Apêndice dos sermões de Agostinho (séc. V–VI), de autor desconhecido", "obra": "Sermão 49, sobre Judite, II (Sermo XLIX, De Judith II)", "passagem": "sermão 49, § 1 (apêndice) (PL 39, 1840–1841) (PL 39, 1840–1841 (Corpus Corporum, mlat.uzh.ch))", "texto": "Conserva o aspecto que atrai e, para que o pudor assim guardado não seja violentado, fala a Holofernes de modo que ele conceba um desejo vazio: «Eu, tua serva, o Senhor Deus me enviou para fazer uma coisa de que se admirará todo aquele que a ouvir; pois eu, tua serva, adoro o Deus do céu; e agora sairei de noite e orarei ao Senhor do céu, e ele me anunciará quando fará isso; e então te conduzirei pelo meio da Judeia e porei o teu trono no meio da cidade, e nenhum cão moverá a língua contra ti, porque isto me foi mostrado pelo Senhor.» Não convinha a uma mulher pudica mentir: falou a quem não entendia, e cumpriu pelas obras o que prometeu.", "link": "https://mlat.uzh.ch/browser/cps_2.AuInAuH.SeSuDeS", "original": "Species custodit, quae blanditur; et ne violenter pudicitia custodita laedatur, Holofernem alloquitur, ut desiderium inane concipiatur: Ego, inquit, ancilla tua, misit me Dominus Deus facere rem, in qua nurabitur omnis qui audierit eam; quoniam ancilla tua Deum coeli observo; et nunc ibo per noctem, et orabo ad Dominum coeli: et nuntrabit mihi quando faciet haec, et ducam te per mediam Judaeam, et ponam sedem tuam in media civitate, et canis non mutiet lingua sua contra te, quoniam mihi haec ostensa sunt a Domino. Non decuit pudicam mentiri, non intelligentibus dixit, perfecit actibus quod promisit."},
+      {"id": "lapide-jdt11-6-palavras-de-duplo-sentido-e-o-oraculo-de-pirro", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Judite (Commentaria in Judith)", "passagem": "Comentário a Jdt 11,6 (Vg 11,5): «Perfectam rem faciet Dominus tecum» (Lyon, Pelagaud, t. II (OCR do archive.org; letras corrigidas nos erros evidentes, sem conferência na imagem); Lápide numera pela Vulgata)", "texto": "«O Senhor fará contigo uma obra perfeita»: isto é, Deus dará a vitória perfeita, não a ti, Holofernes, como pensas, mas a mim e aos judeus, contra ti. É um estratagema de guerra, com o qual Judite brinca com Holofernes e o engana pela ambiguidade das palavras, e assim o leva à armadilha da morte.", "link": "https://archive.org/details/commentariainscr02lapi", "original": "Perfectam rem faciet Dominus tecum, scilicet perfectam Deus dabit victoriam, non tibi, ut tu putas, o Holofernes, sed mihi et Judaeis de te. Est stratagema bellicum, quo Judith Holofernem ambiguitate verborum ludit et illudit, itaque in fraudem et laqueum necis inducit. [...] Sic Apollo Delphicus illusit Pyrrho, de victoria contra Romanos consulenti, dicens: Aio te, Aeacida, Romanos vincere posse. Quod perperam sibi applicuit Pyrrhus, quasi ipse Romanos esset victurus, cum Apollo intelligeret de Romanis, quod ipsi vincerent Pyrrhum, ut re ipsa vicerunt."}
+     ]
+    }
+   ]
+  }
+ }
+}

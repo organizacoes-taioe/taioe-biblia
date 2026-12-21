@@ -1,0 +1,61 @@
+{
+ "livro": "judite",
+ "cap": 14,
+ "estado": "em revisão",
+ "atualizado": "2026-12-21",
+ "trechos": [
+  {"id": "1", "titulo": "As ordens de Judite e a fé de Aquior", "de": 1},
+  {"id": "2", "titulo": "Os assírios encontram Holofernes morto", "de": 11}
+ ],
+ "texto": [
+  {"s": "As ordens de Judite e a fé de Aquior"},
+  {"v": 1, "t": "Judite lhes disse: Ouvi-me, irmãos: tomai esta cabeça e pendurai-a no alto da vossa muralha."},
+  {"v": 2, "t": "E, quando a aurora raiar e o sol se levantar sobre a terra, tomai cada um as vossas armas e saí da cidade, todos os homens valentes; ponde um chefe à frente deles, como se fôsseis descer à planície contra o posto avançado dos assírios; mas não desçais."},
+  {"v": 3, "t": "Eles pegarão nas armas, irão ao seu acampamento e acordarão os generais do exército assírio; correrão à tenda de Holofernes, não o encontrarão, e o medo cairá sobre eles, e fugirão diante de vós."},
+  {"v": 4, "t": "Então vós e todos os que habitam todo o território de Israel os perseguireis e os derrubareis nos seus caminhos."},
+  {"v": 5, "t": "Mas, antes de fazerdes isso, chamai-me Aquior, o amonita, para que veja e reconheça aquele que desprezou a casa de Israel e o enviou a nós como que para a morte.", "np": 1},
+  {"v": 6, "t": "Chamaram Aquior da casa de Ozias; quando ele chegou e viu a cabeça de Holofernes na mão de um homem, na assembleia do povo, caiu com o rosto em terra e desmaiou."},
+  {"v": 7, "t": "Quando o reanimaram, lançou-se aos pés de Judite, prostrou-se diante dela e disse: Bendita sejas em todas as tendas de Judá e em todas as nações: os que ouvirem o teu nome ficarão perturbados!"},
+  {"v": 8, "t": "E agora conta-me tudo o que fizeste nestes dias. E Judite lhe contou, no meio do povo, tudo o que tinha feito, desde o dia em que saíra até a hora em que lhes falava."},
+  {"v": 9, "t": "Quando ela acabou de falar, todo o povo exultou em alta voz e encheu a cidade de gritos de alegria."},
+  {"v": 10, "t": "Aquior, vendo tudo o que o Deus de Israel tinha feito, creu firmemente em Deus, fez-se circuncidar e foi incorporado à casa de Israel, até hoje."},
+  {"s": "Os assírios encontram Holofernes morto"},
+  {"v": 11, "t": "Quando raiou a aurora, penduraram a cabeça de Holofernes na muralha; e todos os homens pegaram nas armas e saíram, por grupos, para as subidas do monte."},
+  {"v": 12, "t": "Os assírios, vendo-os, mandaram avisar os seus comandantes, e estes foram ter com os generais, os chefes de mil e todos os seus oficiais."},
+  {"v": 13, "t": "Vieram à tenda de Holofernes e disseram ao administrador de todos os seus bens: Acorda o nosso senhor, porque os escravos ousaram descer contra nós para a guerra, para serem exterminados até o último!"},
+  {"v": 14, "t": "Bagoas entrou e bateu na cortina da tenda, porque pensava que ele estivesse dormindo com Judite."},
+  {"v": 15, "t": "Como ninguém respondia, abriu a cortina, entrou no quarto e encontrou-o jogado sobre o estrado, morto, e a cabeça lhe tinha sido tirada."},
+  {"v": 16, "t": "Deu um grande grito, com choro, gemidos e grandes clamores, e rasgou as vestes."},
+  {"v": 17, "t": "Entrou na tenda onde Judite estava hospedada e não a encontrou. Então correu para o povo e gritou:"},
+  {"v": 18, "t": "Os escravos nos traíram! Uma só mulher hebreia cobriu de vergonha a casa do rei Nabucodonosor: eis Holofernes estendido no chão, e sem cabeça!"},
+  {"v": 19, "t": "Quando os chefes do exército assírio ouviram estas palavras, rasgaram as túnicas, ficaram muito perturbados, e houve um grande clamor e alarido no meio do acampamento."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 10, "apos": "casa de Israel", "texto": "A Lei proibia receber um amonita na assembleia do Senhor (Deuteronômio 23,4).", "origem": "revista do projeto antigo: só o fato, sem a interpretação"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "cabeca-na-muralha",
+     "titulo": "A cabeça na muralha: a prudência de Judite vence o exército inteiro",
+     "versiculos": [1, 2, 3, 4],
+     "itens": [
+      {"id": "ambrosio-viuvas-7-41-a-cabeca-pendurada-vence-o-exercito", "autor": "Santo Ambrósio", "sobre": "bispo de Milão (c. 340–397), Doutor da Igreja", "obra": "Sobre as viúvas (De viduis)", "passagem": "cap. 7, § 41 (PL 16, 247A–B) (PL 16, 247 (Corpus Corporum, mlat.uzh.ch))", "texto": "E a obra não foi só da mão: foi muito maior o troféu da sabedoria. Pois, tendo vencido pela mão apenas Holofernes, venceu pelo conselho todo o exército dos inimigos. Com a cabeça de Holofernes pendurada, ela fez o que o conselho dos homens não pôde imaginar: ergueu o ânimo dos seus, quebrou o dos inimigos, despertando os seus pela vergonha e enchendo os adversários de terror; por isso foram mortos e postos em fuga. Assim, a temperança e a sobriedade de uma só viúva não só venceram a sua natureza, mas, o que é mais, tornaram fortes até os homens.", "link": "https://mlat.uzh.ch/browser/cps_2.AmbMed.DeVid", "original": "Nec dexterae tantum hoc opus, sed multo major trophaea sapientiae. Nam cum manu solum Holophernem vicisset, consilio omnem hostium vicit exercitum. Suspenso enim Holophernis capite, quod virorum non potuit excogitari consilio, suorum erexit animos, hostium fregit: suos pudore excitans, hostes quoque terrore percellens; eoque caesi sunt et fugati. Ita unius viduae temperantia atque sobrietas non solum naturam suam vicit, sed quod est amplius, fecit viros etiam fortiores."},
+      {"id": "lapide-jdt14-1-a-cabeca-na-muralha-prudencia-de-judite", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Judite (Commentaria in Judith)", "passagem": "Comentário a Jdt 14,1-3 (Vg 14,1-3) (Lyon, Pelagaud, t. II (OCR do archive.org; letras corrigidas nos erros evidentes, sem conferência na imagem); Lápide numera pela Vulgata)", "texto": "«Pendurai a cabeça sobre a muralha», para que os assírios, vendo morto o seu chefe, se aterrorizem e fujam. […] Judite não queria que os assírios fossem atacados antes que a morte de Holofernes se espalhasse e os deixasse sem ânimo e sem plano; mas, feito isso, mandou que logo caíssem sobre os apavorados e fugitivos. […] Vê, pois, aqui a prudência e a destreza de Judite na guerra, que levou a vitória começada até o fim.", "link": "https://archive.org/details/commentariainscr02lapi", "original": "Suspendite caput super muros, ut Assyrii videntes ducem suum caesum perterreantur et fugiant. [...] Nolebat enim Judith Assyrios invadi, antequam mors Holofernis percrebuisset, et Assyrios inopes animi et consilii reddidisset; sed eo facto jussit ut illico in pavidos et fugientes irruerent. [...] Vide ergo hic prudentiam et solertiam bellicam Judithae, quae coeptam victoriam ad finem usque prosecuta est."}
+     ]
+    },
+    {
+     "id": "aquior",
+     "titulo": "Aquior crê e é circuncidado: o pagão que entra no povo de Deus",
+     "versiculos": [10],
+     "itens": [
+      {"id": "ambrosiaster-questoes-12-aquior-circuncidou-se", "autor": "Ambrosiaster", "sobre": "escritor eclesiástico (séc. IV), autor do comentário às cartas de Paulo que a tradição atribuiu a Santo Ambrósio", "obra": "Questões sobre o Antigo e o Novo Testamento (Quaestiones Veteris et Novi Testamenti), questão 12", "passagem": "questão 12, § 1 (PL 35, 2224) (PL 35, 2224 (Corpus Corporum, mlat.uzh.ch); = CSEL 50, q. 12)", "texto": "Aquior, um dos príncipes dos gentios, vendo tamanho poder no Deus de Abraão, que Holofernes, chefe do exército assírio, cujo poder fazia tremer a terra inteira, foi decapitado com a sua própria espada pela mão de uma mulher, circuncidou-se por vontade própria, julgando que com isso lhe vinha uma dignidade. Não ostenta isso quem perdeu um olho ou outro membro pelo nome de Cristo? Não mostra aos olhos dos homens essa parte do corpo, para parecer glorioso? Perder algo por um tempo, por causa da fé, é lucro.", "link": "https://mlat.uzh.ch/browser/cps_2.AuInAuH.QuVeEtN", "original": "Si velis advertere, non incongruum videbis quod putas diversum esse a ratione. Credens enim se filium habiturum, in quo omnes gentes benedicerentur, et a quo sanctimonium exoriendum erat, illa in parte signum accepit, per quam generatio filiorum et inchoat, et cessat, ut sanctior sit. Sed si aliquibus deformatio videtur, animadvertant Abraham in eo gavisum, et filios ejus hoc testimonio fuisse gloriosos. Nam Achior utique unus ex principibus Gentilium videns tantam virtutem esse in Deo Abrahae, ut Holofernem ducem exercitus Assyriorum, cujus potentiam tota terra tremebat, proprio gladio manu feminae decollaret; sponte se circumcidit, arbitratus ex eo ipso dignitatem sibi esse quaesitam. Nonne prae se fert, si aliquis pro nomine Christi oculum aut aliquod membrum amiserit? Nonne partem ipsam humanis vultibus ingerit, ut appareat gloriosus? Pro fide enim aliquid ad tempus amittere, lucrum est facere."},
+      {"id": "beda-atos-2-10-aquior-o-proselito", "autor": "São Beda, o Venerável", "sobre": "monge (c. 673–735), Doutor da Igreja", "obra": "Exposição sobre os Atos dos Apóstolos (Expositio super Acta Apostolorum), cap. 2, sobre At 2,10", "passagem": "cap. 2, sobre At 2,10 (PL 92, 947D–948A) (PL 92, 947–948 (Corpus Corporum, mlat.uzh.ch))", "texto": "Judeus também e prosélitos. Chamavam prosélitos, isto é, forasteiros, os que, de origem pagã, preferiam escolher a circuncisão e o judaísmo, como se narra que fez Aquior no livro de Judite. Não tinham vindo, pois, de várias partes do mundo, dizem, apenas os que são judeus por natureza, mas também os que, nascidos no prepúcio, aderiram ao seu rito.", "link": "https://mlat.uzh.ch/browser/cps_2.Beda.ExSuAcA", "original": "Judaei quoque et proselyti. Proselytos, id est, advenas nuncupabant eos, qui, de gentibus originem ducentes, circumcisionem et Judaismum eligere malebant, sicut Achior in libro Judith fecisse narratur. Non solum ergo, inquiunt, qui natura sunt Judaei ex diverso orbe convenerant, verum et ii qui, de praeputio nati, eorum adhaesere ritui."},
+      {"id": "lapide-jdt14-10-aquior-circuncisao-e-batismo", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Judite (Commentaria in Judith)", "passagem": "Comentário a Jdt 14,6 (Vg 14,6): a circuncisão de Aquior (Lyon, Pelagaud, t. II (OCR do archive.org; letras corrigidas nos erros evidentes, sem conferência na imagem); Lápide numera pela Vulgata)", "texto": "Aquior, embora amonita, era incircunciso; mas, diante deste feito de Judite, converteu-se ao judaísmo e fez-se circuncidar. Pois a circuncisão era a profissão do judaísmo e da lei de Moisés, como o batismo é agora a profissão do cristianismo e da lei do Evangelho. […] Embora Deus tivesse proibido, em Deuteronômio 23,3, que amonitas e moabitas fossem admitidos na assembleia de Israel, nesta lei permitiu dispensa por méritos insignes para com Israel, como os de Aquior […].", "link": "https://archive.org/details/commentariainscr02lapi", "original": "Achior ergo, licet Ammonita, fuit incircumcisus, sed hoc facto Judith conversus ad Judaismum, se circumcidit. Circumcisio enim erat professio Judaismi et legis Mosaicae, sicut baptismus jam est professio Christianismi et legis Evangelicae. [...] Licet enim Deus vetuisset Deut. 23,3 Ammonitas et Moabitas admitti in coetum Israel, tamen in hac lege permisit dispensari ob insignia alicujus in Israelem merita, qualia fuerunt Achior [...]."}
+     ]
+    }
+   ]
+  }
+ }
+}
