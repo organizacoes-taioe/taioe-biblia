@@ -20,6 +20,6 @@ Isidoro (*De eccl. officiis*) e Rábano (*De clericorum institutione*): só cat�
 - **Tomás Cisterciense** (séc. XII), monge cisterciense, comentador do Cântico dos Cânticos (PL 206); a identificação (Tomás de Perseigne?) é discutida; não oriental. Se o principal preferir, pode-se tirar este achado e ficar com Pedro Cantor para 5,53-54.
 
 ## Pistas
-- Ricardo de São Vítor, *Explicatio in Cantica* (Corpus Corporum 11708): Judas atravessa a torrente primeiro como sinal de vitória (5,40-43); não usado, para não repetir Filipe.
+- Ricardo de São Vítor, *Explicatio in Cantica*: Judas atravessa a torrente primeiro como sinal de vitória (5,40-43); não usado, para não repetir Filipe.
 - Hugo de Fouilloy, *De claustro animae* V, 6: Judas = «confissão», com 5,53; alegoria.
 - Salimbene, *Cronica*: usa 5,62 contra gente de baixa origem; sem valor exegético.
