@@ -1,95 +1,61 @@
 {
  "livro": "ester",
  "cap": 10,
- "estado": "em preparo",
+ "estado": "em revisão",
  "atualizado": "2026-12-22",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "A grandeza de Mardoqueu",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "A explicação do sonho de Mardoqueu",
-   "de": "3a"
-  }
+  {"id": "1", "titulo": "A grandeza de Mardoqueu", "de": 1},
+  {"id": "2", "titulo": "A explicação do sonho de Mardoqueu", "de": "3a"}
  ],
  "texto": [
-  {
-   "s": "A grandeza de Mardoqueu"
-  },
-  {
-   "v": 1,
-   "t": "O rei Assuero impôs tributo à terra e às ilhas do mar."
-  },
-  {
-   "v": 2,
-   "t": "Todos os feitos do seu poder e da sua força, e a descrição exata da grandeza a que o rei elevou Mardoqueu, não estão escritos no livro dos Anais dos reis da Média e da Pérsia?"
-  },
-  {
-   "v": 3,
-   "t": "Pois o judeu Mardoqueu era o segundo depois do rei Assuero, grande entre os judeus e querido pela multidão dos seus irmãos; procurava o bem do seu povo e falava pela paz de toda a sua descendência."
-  },
-  {
-   "s": "A explicação do sonho de Mardoqueu"
-  },
-  {
-   "v": "3a",
-   "t": "E Mardoqueu disse a todos: Foi Deus quem fez essas coisas!"
-  },
-  {
-   "v": "3b",
-   "t": "Pois Mardoqueu se lembrou do sonho que tinha tido, que significava essas mesmas coisas; e nada dele deixou de se cumprir."
-  },
-  {
-   "v": "3c",
-   "t": "A pequena fonte que se tornou um rio, e a luz, e o sol, e as águas abundantes: a fonte e o rio são Ester, que o rei tomou por esposa e quis que fosse rainha;"
-  },
-  {
-   "v": "3d",
-   "t": "os dois dragões somos eu e Amã;"
-  },
-  {
-   "v": "3e",
-   "t": "as nações que se tinham reunido são as que tentaram apagar o nome dos judeus;"
-  },
-  {
-   "v": "3f",
-   "t": "e o meu povo, isto é, Israel, são os que clamaram ao Senhor; e o Senhor salvou o seu povo, livrou-nos de todos os males e fez grandes sinais e prodígios, como nunca se fizeram entre as nações."
-  },
-  {
-   "v": "3g",
-   "t": "Ele determinou que houvesse duas sortes: uma para o povo de Deus e outra para todas as nações."
-  },
-  {
-   "v": "3h",
-   "t": "E as duas sortes chegaram à hora e ao dia do julgamento, diante de Deus, para todas as nações."
-  },
-  {
-   "v": "3i",
-   "t": "E Deus se lembrou do seu povo e fez justiça à sua herança."
-  },
-  {
-   "v": "3k",
-   "t": "Esses dias do mês de Adar, o dia catorze e o dia quinze desse mês, serão celebrados como dias de reunião, de júbilo e de alegria diante de Deus, ao longo das vossas gerações, no povo de Israel."
-  }
+  {"s": "A grandeza de Mardoqueu"},
+  {"v": 1, "t": "O rei Assuero impôs tributo à terra e às ilhas do mar."},
+  {"v": 2, "t": "Todos os feitos do seu poder e da sua força, e a descrição exata da grandeza a que o rei elevou Mardoqueu, não estão escritos no livro dos Anais dos reis da Média e da Pérsia?"},
+  {"v": 3, "t": "Pois o judeu Mardoqueu era o segundo depois do rei Assuero, grande entre os judeus e querido pela multidão dos seus irmãos; procurava o bem do seu povo e falava pela paz de toda a sua descendência."},
+  {"s": "A explicação do sonho de Mardoqueu"},
+  {"v": "3a", "t": "E Mardoqueu disse a todos: Foi Deus quem fez essas coisas!"},
+  {"v": "3b", "t": "Pois Mardoqueu se lembrou do sonho que tinha tido, que significava essas mesmas coisas; e nada dele deixou de se cumprir."},
+  {"v": "3c", "t": "A pequena fonte que se tornou um rio, e a luz, e o sol, e as águas abundantes: a fonte e o rio são Ester, que o rei tomou por esposa e quis que fosse rainha;"},
+  {"v": "3d", "t": "os dois dragões somos eu e Amã;"},
+  {"v": "3e", "t": "as nações que se tinham reunido são as que tentaram apagar o nome dos judeus;"},
+  {"v": "3f", "t": "e o meu povo, isto é, Israel, são os que clamaram ao Senhor; e o Senhor salvou o seu povo, livrou-nos de todos os males e fez grandes sinais e prodígios, como nunca se fizeram entre as nações."},
+  {"v": "3g", "t": "Ele determinou que houvesse duas sortes: uma para o povo de Deus e outra para todas as nações."},
+  {"v": "3h", "t": "E as duas sortes chegaram à hora e ao dia do julgamento, diante de Deus, para todas as nações."},
+  {"v": "3i", "t": "E Deus se lembrou do seu povo e fez justiça à sua herança."},
+  {"v": "3k", "t": "Esses dias do mês de Adar, o dia catorze e o dia quinze desse mês, serão celebrados como dias de reunião, de júbilo e de alegria diante de Deus, ao longo das vossas gerações, no povo de Israel."}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": "3b",
-   "apos": "sonho que tinha tido",
-   "texto": "O sonho está no início do livro (1,1a-1k).",
-   "origem": "revista do projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": "3g",
-   "apos": "duas sortes",
-   "texto": "A sorte lembra o pur lançado por Amã (3,7), de onde vem o nome da festa de Purim.",
-   "origem": "revista do projeto antigo"
-  }
+  {"id": "n01", "v": "3b", "apos": "sonho que tinha tido", "texto": "O sonho está no início do livro (1,1a-1k).", "origem": "revista do projeto antigo"},
+  {"id": "n02", "v": "3g", "apos": "duas sortes", "texto": "A sorte lembra o pur lançado por Amã (3,7), de onde vem o nome da festa de Purim.", "origem": "revista do projeto antigo"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "bem-do-povo",
+     "titulo": "Mardoqueu, o segundo depois do rei, procurava o bem do seu povo",
+     "versiculos": [3],
+     "itens": [
+      {"id": "lapide-ester-10-3-mardoqueu-buscava-o-bem-do-povo", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Ester (Commentaria in Esther)", "passagem": "Comentário a Ester 10, v. 3 (Lyon, Pelagaud, t. II (OCR do archive.org; não conferido na imagem); numeração da Vulgata de Jerônimo)", "texto": "«Mardoqueu, o segundo depois do rei Assuero.» Era, portanto, como o vice-rei, e na ausência do rei era o próprio rei; mais ainda, mesmo com o rei presente, Mardoqueu governava o império com prudência e vigilância raras. […] «Falando o que dizia respeito à paz da sua descendência», isto é, ao bem e à prosperidade dos judeus. Como se dissesse: Mardoqueu não buscava o seu proveito, mas o do seu povo.", "link": "https://archive.org/details/commentariainscr02lapi", "original": "Mardochaeus Judaici generis secundus a rege Assuero. Erat ergo quasi regis vicarius, et in ejus absentia rex; imo rege praesente Mardochaeus rara sua prudentia et vigilantia gubernabat imperium. [...] Loquens ea quae ad pacem seminis sui pertinerent, id est, quae ad commoda et prosperitatem Judaeorum: q. d. Mardochaeus studebat commodis non propriis, sed populi sui."},
+      {"id": "rabano-expositio-ester-10-3-procurava-o-bem-do-povo", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Exposição sobre o livro de Ester (Expositio in librum Esther)", "passagem": "livro 14 (Est 10,1-3) (PL 109 (Migne; texto do Corpus Corporum, mlat.uzh.ch), col. 670B–D)", "texto": "«Mardoqueu foi o segundo depois do rei Assuero, grande entre os judeus e querido da multidão dos seus irmãos, procurando o bem do seu povo e falando o que servia à paz da sua descendência.» […] Cristo, o Rei, desde o princípio exaltou os seus eleitos pelo dom da sua graça e os tornou gloriosos e honrados à vista de todas as nações; estes procuram o bem do seu povo e falam o que pertence à paz da sua descendência, pois, segundo a profecia de Isaías, «os vigias do Senhor ergueram a voz e juntos louvarão», «cujos pés são belos, os que anunciam a paz, os que anunciam o bem»; porque pedem sempre o que serve à paz de Jerusalém.", "link": "https://mlat.uzh.ch/browser/cps_2.RabMau.ExInLiE", "original": "« Rex vero Assuerus omnem terram et cunctas maris insulas fecit tributarias: cujus fortitudo et imperium, et dignitas atque sublimitas, qua exaltavit Mardochaeum, scripta sunt in libris Medorum atque Persarum, et quomodo Mardochaeus Judaici generis secundus a rege Assuero fuerit, et magnus apud Judaeos, et acceptabilis plebi fratrum suorum, quaerens bona populo suo, et loquens ea quae ad pacem sui seminis pertinerent. » [...] Qui electos suos ab initio dono gratiae suae exaltavit, et gloriosos atque honorabiles in conspectu omnium gentium fecit: hi quaerunt bona populo suo, et loquuntur quae ad pacem pertinent seminis sui, quia juxta Isaiae vaticinationem: « Speculatores Domini levaverunt vocem, simulque laudabunt, quorum pedes sunt speciosi evangelizantium pacem, evangelizantium bona, » quia semper ea rogant quae ad pacem sunt in Jerusalem, et scietur in gentibus semen eorum, et germen eorum in medio populorum. Omnes qui viderunt eos cognoscent illos, quia isti sunt semen cui benedixit Dominus."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "pequena-fonte",
+     "titulo": "A pequena fonte que se tornou rio e sol: Ester, Maria e Cristo",
+     "versiculos": ["3c"],
+     "itens": [
+      {"id": "ruperto-vitoria-verbo-8-4-a-pequena-fonte-esther", "autor": "Ruperto de Deutz", "sobre": "abade beneditino (c. 1075–1129), teólogo", "obra": "A vitória do Verbo de Deus (De victoria Verbi Dei)", "passagem": "livro VIII, cap. 4 (sobre Est 10,3a-3c) (PL 169 (Migne; texto do Corpus Corporum, mlat.uzh.ch), col. 1381D–1382A)", "texto": "«A pequena fonte cresceu até se tornar um grande rio e transbordou em águas abundantes»: isto é, Ester, cativa, pobrezinha e privada de pai e de mãe, tornou-se rainha de muitos povos e senhora de muitas províncias, no dia fixado por Deus, no tempo oportuno, guardada para isso pela providência do Altíssimo. […] Obra de piedade, feita com piedade trabalhosa: teve por juiz e testemunha o próprio Deus, a quem, em ato tão generoso, foi oferecida uma esmola agradável. De fato, o Senhor aspirou o odor de suavidade e abençoou a ambos, a ela, que fora adotada, e a ele, que adotara; abençoou-os para que ambos crescessem para a salvação do povo, para a salvação da sua gente.", "link": "https://mlat.uzh.ch/browser/cps_2.RupTui.DeViVeD", "original": "« Parvus fons crevit in fluvium maximum, et in aquas plurimas redundavit, » scilicet Esther captiva et paupercula, et utroque parente orbata, multarum gentium regina, multarum provinciarum domina effecta est in diem placiti Dei, in tempus opportunum, altissimo providente, bene reservata. [...] Opus pium pietas operosa, pium habuit judicem et inspectorem Deum, cui tali in facto in tam liberali gratia suavis utique oblata erat eleemosyna. Revera odoratus est Dominus odorem suavitatis, et revera benedixit eis, et huic quae adoptata fuerat, et illi qui adoptaverat; benedixit, inquam, ut ambo crescerent in salutem populi, in salvationem suae gentis"},
+      {"id": "lapide-ester-10-6-deus-humilha-antes-de-exaltar", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Ester (Commentaria in Esther)", "passagem": "Comentário a Ester 10, v. 6 (Vg 10,6) (Lyon, Pelagaud, t. II (OCR do archive.org; não conferido na imagem); numeração da Vulgata de Jerônimo)", "texto": "«Do meio das águas, o sol», isto é: da tribulação nasce a alegria, da adversidade a prosperidade, da desolação o consolo, da tristeza o júbilo, da humilhação a exultação, da morte a ressurreição. […] É este, sem dúvida, o caminho da providência de Deus: aqueles a quem quer exaltar e glorificar, humilha-os primeiro e torna-os pequenos e obscuros. Quem passa por isso em si mesmo levante o ânimo, na esperança certa de coisas melhores, e saiba que está no caminho reto por onde Deus conduz os seus à grandeza e à glória; pois, como diz o Sábio, «a humildade precede a glória».", "link": "https://archive.org/details/commentariainscr02lapi", "original": "Ex aquis sol, id est, ex tribulatione oritur gaudium, ex adversitate prosperitas, ex desolatione consolatio, ex maerore laetitia, ex humiliatione exsultatio, ex mortificatione resurrectio. [...] Nimirum haec est via et methodus [...] Dei providentia, ut eos, quos vult exaltare et glorificare, prius humiliet, viles et ignobiles efficiat. Qui ergo idipsum in se experitur, spe certa meliorum erigat animum, sciatque se esse in recta via, qua Deus suos deducit ad sublimitatem et gloriam; quia ut ait Sapiens: Gloriam praecedit humilitas."},
+      {"id": "ruperto-vitoria-verbo-8-26-fonte-e-sol-cristo", "autor": "Ruperto de Deutz", "sobre": "abade beneditino (c. 1075–1129), teólogo", "obra": "A vitória do Verbo de Deus (De victoria Verbi Dei)", "passagem": "livro VIII, cap. 26 (sobre Est 10,3c) (PL 169 (Migne; texto do Corpus Corporum, mlat.uzh.ch), col. 1395D–1396C)", "texto": "Quem não vê cumprido o sonho verdadeiro? «A pequena fonte que cresceu até se tornar um rio, e se converteu em luz e em sol, e transbordou em águas abundantes, é Ester, que o rei tomou por esposa e quis que fosse rainha.» […] É preciso reconhecer que nenhuma alegria passageira, por maior que seja, merece chamar-se sol ou comparar-se ao sol, cuja luz não muda como a da lua, mas permanece plena. Por isso, nem Jacó, no sonho de José, nem Ester, no sonho de Mardoqueu, foram comparados ao sol por causa de si mesmos, mas por causa de Cristo, o único Sol de justiça, que um e outra significaram: aquele, porque já o tinha na promessa; esta, porque guardou a linhagem de que Cristo havia de nascer, ajudada pela graça da sua beleza e precedida pelo mérito da sua fé e da sua mente casta. O fim e a causa final do que então se fez é Cristo; e por isso dizes com verdade que «a pequena fonte se converteu em sol».", "link": "https://mlat.uzh.ch/browser/cps_2.RupTui.DeViVeD", "original": "Quis tandem non videat effectum somnii verum, sicut dictum est: « Parvus fons qui crevit in fluvium, et in lucem solemque conversus est, et in aquas plurimas redundavit, Hester est, quam rex accepit uxorem, et voluit esse reginam. [...] Concedendum est quia nullum gaudium transitorium pro quantacunque sui magnitudine meretur nuncupari sol, aut comparari soli, cujus videlicet solis lux sive forma non mutatur ut luna, sed plena perseverat. Igitur neque Jacob in somnio Joseph, neque Hester in somnio Mardochaei propter suam personam soli assimilata est, sed propter Christum solem justitiae unum et solum, tam ille quam haec per solem signatus est. Ille quia jam Christum habebat in promissione haec idcirco, quia Christi genus unde nasceretur, reservavit adjuvante sui corporis gratiosa pulchritudine, fideique et castae mentis merito praeeunte. Finis et causa finalis eorum quae tunc facta sunt, Christus est, et idcirco veraciter dicis quia « parvus fons in solem conversus est."},
+      {"id": "lapide-ester-10-6-a-fonte-e-maria-mulher-vestida-de-sol", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Ester (Commentaria in Esther)", "passagem": "Comentário a Ester 10, v. 6 (Vg 10,6), sentido alegórico (Lyon, Pelagaud, t. II (OCR do archive.org; não conferido na imagem); numeração da Vulgata de Jerônimo)", "texto": "No sentido alegórico, esta fonte que se muda em sol, e que é Ester, representa misticamente a Virgem, a quem o Apocalipse (12,1) chama «mulher vestida de sol». Por isso diz São Fulgêncio no sermão em louvor da Virgem: «Maria tornou-se a janela do céu, porque por meio dela Deus derramou sobre o mundo a verdadeira luz.» […] A Igreja, no prefácio da Missa da Virgem, serve-se desta mesma imagem: «Ela, conservando a glória da virgindade, derramou sobre o mundo a luz eterna, Jesus Cristo, nosso Senhor.»", "link": "https://archive.org/details/commentariainscr02lapi", "original": "Allegor. hic fons in solem conversus [...] Estherem [...] mystice repraesentat Virginem, quae Apoc. 12. 1. vocatur mulier amicta sole. Unde S. Fulgentius serm. de laud. Virg.: Facta, inquit, Maria fenestra coeli, quia per ipsam Deus verum fudit saeculi lumen. [...] Ecclesia in Missa, in praefatione de B. Virgine, hac eadem metaphora utitur illis verbis: Quae virginitatis gloria permanente lumen aeternum mundo effudit, Jesum Christum Dominum Nostrum."}
+     ]
+    }
+   ]
+  }
+ }
 }

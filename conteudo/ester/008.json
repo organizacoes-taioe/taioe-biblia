@@ -1,261 +1,122 @@
 {
  "livro": "ester",
  "cap": 8,
- "estado": "em preparo",
+ "estado": "em revisão",
  "atualizado": "2026-12-22",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "Mardoqueu recebe o anel do rei",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "Ester intercede pelo seu povo",
-   "de": 3
-  },
-  {
-   "id": "3",
-   "titulo": "O decreto a favor dos judeus",
-   "de": 9
-  },
-  {
-   "id": "4",
-   "titulo": "A carta do rei a favor dos judeus",
-   "de": "12c"
-  },
-  {
-   "id": "5",
-   "titulo": "A alegria dos judeus",
-   "de": 15
-  }
+  {"id": "1", "titulo": "Mardoqueu recebe o anel do rei", "de": 1},
+  {"id": "2", "titulo": "Ester intercede pelo seu povo", "de": 3},
+  {"id": "3", "titulo": "O decreto a favor dos judeus", "de": 9},
+  {"id": "4", "titulo": "A carta do rei a favor dos judeus", "de": "12c"},
+  {"id": "5", "titulo": "A alegria dos judeus", "de": 15}
  ],
  "texto": [
-  {
-   "s": "Mardoqueu recebe o anel do rei"
-  },
-  {
-   "v": 1,
-   "t": "Naquele mesmo dia, o rei Assuero deu à rainha Ester a casa de Amã, o inimigo dos judeus; e Mardoqueu apresentou-se diante do rei, porque Ester lhe tinha revelado o que ele era para ela."
-  },
-  {
-   "v": 2,
-   "t": "O rei tirou o seu anel, que tinha retomado de Amã, e o deu a Mardoqueu. E Ester pôs Mardoqueu à frente da casa de Amã."
-  },
-  {
-   "s": "Ester intercede pelo seu povo"
-  },
-  {
-   "v": 3,
-   "t": "Ester falou de novo diante do rei, lançou-se aos seus pés e, chorando, suplicou-lhe que anulasse a maldade de Amã, o agagita, e o plano que ele tinha tramado contra os judeus."
-  },
-  {
-   "v": 4,
-   "t": "O rei estendeu para Ester o cetro de ouro; Ester levantou-se e ficou de pé diante do rei,"
-  },
-  {
-   "v": 5,
-   "t": "e disse: Se parecer bem ao rei, se encontrei graça diante dele, se a coisa parecer justa ao rei e se eu lhe agrado, escreva-se para revogar as cartas, o plano de Amã, filho de Amadata, o agagita, que ele escreveu para exterminar os judeus que estão em todas as províncias do rei."
-  },
-  {
-   "v": 6,
-   "t": "Pois como poderia eu ver a desgraça que vai atingir o meu povo? Como poderia eu ver a destruição da minha família?"
-  },
-  {
-   "v": 7,
-   "t": "O rei Assuero respondeu à rainha Ester e ao judeu Mardoqueu: Eis que dei a Ester a casa de Amã, e ele foi pendurado na forca por ter levantado a mão contra os judeus.",
-   "np": 1
-  },
-  {
-   "v": 8,
-   "t": "Escrevei vós, pois, a respeito dos judeus o que vos parecer bem, em nome do rei, e selai com o anel do rei; porque um documento escrito em nome do rei e selado com o anel do rei não pode ser revogado."
-  },
-  {
-   "s": "O decreto a favor dos judeus"
-  },
-  {
-   "v": 9,
-   "t": "Foram então convocados os escribas do rei, no terceiro mês, que é o mês de Sivan, no dia vinte e três; e escreveu-se tudo o que Mardoqueu ordenou aos judeus, aos sátrapas, aos governadores e aos chefes das províncias, da Índia até a Etiópia, cento e vinte e sete províncias, a cada província segundo a sua escrita e a cada povo segundo a sua língua, e também aos judeus segundo a sua escrita e a sua língua."
-  },
-  {
-   "v": 10,
-   "t": "Escreveu em nome do rei Assuero, selou com o anel do rei e enviou as cartas por meio de mensageiros montados nos cavalos velozes do serviço real, criados nas coudelarias do rei."
-  },
-  {
-   "v": 11,
-   "t": "Nelas o rei concedia aos judeus de cada cidade o direito de se reunirem e defenderem a sua vida, de exterminar, matar e aniquilar todas as forças armadas de qualquer povo ou província que os atacassem, com as suas crianças e mulheres, e de saquear os seus bens,"
-  },
-  {
-   "v": 12,
-   "t": "num só dia, em todas as províncias do rei Assuero: o dia treze do décimo segundo mês, que é o mês de Adar."
-  },
-  {
-   "v": "12a",
-   "t": "Assim ele lhes ordenou que seguissem as suas próprias leis em toda cidade, que se ajudassem e que tratassem os seus inimigos e adversários como quisessem, num só dia,",
-   "np": 1
-  },
-  {
-   "v": "12b",
-   "t": "em todo o reino de Artaxerxes, no dia catorze do décimo segundo mês, que é Adar."
-  },
-  {
-   "s": "A carta do rei a favor dos judeus"
-  },
-  {
-   "v": "12c",
-   "t": "Esta é a cópia da carta:"
-  },
-  {
-   "v": "12d",
-   "t": "O grande rei Artaxerxes saúda os sátrapas das cento e vinte e sete províncias, da Índia até a Etiópia, e todos os que obedecem às nossas ordens.",
-   "np": 1
-  },
-  {
-   "v": "12e",
-   "t": "Muitos, abusando da excessiva bondade dos príncipes e da honra que lhes foi conferida, encheram-se de soberba;"
-  },
-  {
-   "v": "12f",
-   "t": "e não somente procuram oprimir os súditos dos reis, mas, incapazes de suportar a glória que lhes foi dada, tramam ciladas contra aqueles mesmos que a deram."
-  },
-  {
-   "v": "12g",
-   "t": "Não se contentam em banir dentre os homens a gratidão, mas, inchados pelas palavras vãs dos que não conhecem o bem, julgam poder escapar até à sentença de Deus, que tudo vê e odeia o mal.",
-   "np": 1
-  },
-  {
-   "v": "12h",
-   "t": "Muitas vezes também muitos dos que estão constituídos em autoridade, pelo conselho de amigos a quem tinham confiado os negócios, tornaram-se cúmplices do derramamento de sangue inocente e se envolveram em desgraças irremediáveis,"
-  },
-  {
-   "v": "12i",
-   "t": "quando esses amigos, com artifícios perversos e mentirosos, enganavam a sincera benevolência dos príncipes."
-  },
-  {
-   "v": "12k",
-   "t": "Isso não se comprova tanto pelas histórias antigas quanto pelo que está à vista de quem observa os crimes cometidos pela peste dos que governam indignamente."
-  },
-  {
-   "v": "12l",
-   "t": "Por isso, para o futuro, é preciso zelar pela paz de todas as províncias."
-  },
-  {
-   "v": "12m",
-   "t": "Se mudamos as nossas ordens, é porque sempre julgamos com a mais clemente atenção os casos que nos chegam aos olhos."
-  },
-  {
-   "v": "12n",
-   "t": "Pois Amã, filho de Amadata, macedônio, estranho ao sangue dos persas e muito distante da nossa bondade, foi acolhido por nós como hóspede.",
-   "np": 1
-  },
-  {
-   "v": "12o",
-   "t": "E experimentou em si a benevolência que temos para com todos os povos, a ponto de ser publicamente chamado nosso pai e reverenciado por todos como o segundo depois do rei."
-  },
-  {
-   "v": "12p",
-   "t": "Mas ele se inflou de tamanha arrogância que procurou privar-nos do reino e da vida."
-  },
-  {
-   "v": "12q",
-   "t": "Com efeito, por meio de tramas tortuosas e enganadoras, pediu a morte de Mardoqueu, nosso salvador e benfeitor constante, e de Ester, irrepreensível companheira do nosso reino, com todo o povo deles,"
-  },
-  {
-   "v": "12r",
-   "t": "pensando em, depois de os matar, atacar-nos à traição, a nós que ficaríamos sozinhos, e transferir para os macedônios o reino dos persas.",
-   "np": 1
-  },
-  {
-   "v": "12s",
-   "t": "Nós, porém, verificamos que os judeus, destinados à morte por esse homem, o pior dos mortais, não têm culpa alguma; pelo contrário, vivem segundo leis justíssimas",
-   "np": 1
-  },
-  {
-   "v": "12t",
-   "t": "e são filhos do Deus altíssimo, grandíssimo e sempre vivo, graças ao qual o reino foi conduzido, para nós e para os nossos pais, na melhor ordem."
-  },
-  {
-   "v": "12u",
-   "t": "Fareis bem, portanto, em não fazer uso das cartas enviadas por Amã, filho de Amadata.",
-   "np": 1
-  },
-  {
-   "v": "12v",
-   "t": "Por esse crime, o próprio autor da trama está pendurado na forca, com toda a sua família, diante das portas desta cidade, isto é, de Susa; pois Deus, que governa todas as coisas, rapidamente lhe deu o que merecia."
-  },
-  {
-   "v": "12x",
-   "t": "Seja afixada em todas as cidades a cópia deste edito que agora enviamos, para que os judeus possam viver segundo as suas leis.",
-   "np": 1
-  },
-  {
-   "v": "12y",
-   "t": "Deveis ajudá-los, para que possam defender-se dos que os atacarem no tempo da tribulação, no dia catorze do décimo segundo mês, que se chama Adar."
-  },
-  {
-   "v": "12z",
-   "t": "Porque Deus todo-poderoso mudou para eles em alegria este dia, que estava destinado à ruína do povo escolhido."
-  },
-  {
-   "v": "12aa",
-   "t": "Por isso também vós, entre os vossos dias de festa, tende este dia por insigne e celebrai-o com toda a alegria,"
-  },
-  {
-   "v": "12bb",
-   "t": "para que, agora e no futuro, ele seja a salvação para nós e para os persas que nos são fiéis, e para os que nos armam ciladas, uma lembrança da sua perdição."
-  },
-  {
-   "v": "12cc",
-   "t": "Toda cidade ou província que não quiser participar desta festa pereça, na ira, pela espada e pelo fogo; e seja destruída de tal modo que fique para sempre não só inacessível aos homens, mas odiosa até às feras e às aves. Passai bem.",
-   "np": 1
-  },
-  {
-   "v": 13,
-   "t": "Uma cópia do escrito devia ser promulgada como lei em cada província e dada a conhecer a todos os povos, para que os judeus estivessem preparados para aquele dia, para se vingarem dos seus inimigos.",
-   "np": 1
-  },
-  {
-   "v": 14,
-   "t": "Os mensageiros, montados nos cavalos velozes do serviço real, partiram às pressas, impelidos pela ordem do rei; e o decreto foi promulgado na cidadela de Susa."
-  },
-  {
-   "s": "A alegria dos judeus"
-  },
-  {
-   "v": 15,
-   "t": "Mardoqueu saiu da presença do rei com uma veste real de púrpura violeta e de linho branco, uma grande coroa de ouro e um manto de linho fino e de púrpura; e a cidade de Susa gritava de alegria e se regozijava."
-  },
-  {
-   "v": 16,
-   "t": "Para os judeus houve luz e alegria, júbilo e honra."
-  },
-  {
-   "v": 17,
-   "t": "Em cada província e em cada cidade, em todo lugar aonde chegavam a ordem do rei e o seu decreto, havia alegria e júbilo para os judeus, banquetes e dias de festa. E muitos dentre os povos da terra se fizeram judeus, porque o temor dos judeus caíra sobre eles."
-  }
+  {"s": "Mardoqueu recebe o anel do rei"},
+  {"v": 1, "t": "Naquele mesmo dia, o rei Assuero deu à rainha Ester a casa de Amã, o inimigo dos judeus; e Mardoqueu apresentou-se diante do rei, porque Ester lhe tinha revelado o que ele era para ela."},
+  {"v": 2, "t": "O rei tirou o seu anel, que tinha retomado de Amã, e o deu a Mardoqueu. E Ester pôs Mardoqueu à frente da casa de Amã."},
+  {"s": "Ester intercede pelo seu povo"},
+  {"v": 3, "t": "Ester falou de novo diante do rei, lançou-se aos seus pés e, chorando, suplicou-lhe que anulasse a maldade de Amã, o agagita, e o plano que ele tinha tramado contra os judeus."},
+  {"v": 4, "t": "O rei estendeu para Ester o cetro de ouro; Ester levantou-se e ficou de pé diante do rei,"},
+  {"v": 5, "t": "e disse: Se parecer bem ao rei, se encontrei graça diante dele, se a coisa parecer justa ao rei e se eu lhe agrado, escreva-se para revogar as cartas, o plano de Amã, filho de Amadata, o agagita, que ele escreveu para exterminar os judeus que estão em todas as províncias do rei."},
+  {"v": 6, "t": "Pois como poderia eu ver a desgraça que vai atingir o meu povo? Como poderia eu ver a destruição da minha família?"},
+  {"v": 7, "t": "O rei Assuero respondeu à rainha Ester e ao judeu Mardoqueu: Eis que dei a Ester a casa de Amã, e ele foi pendurado na forca por ter levantado a mão contra os judeus.", "np": 1},
+  {"v": 8, "t": "Escrevei vós, pois, a respeito dos judeus o que vos parecer bem, em nome do rei, e selai com o anel do rei; porque um documento escrito em nome do rei e selado com o anel do rei não pode ser revogado."},
+  {"s": "O decreto a favor dos judeus"},
+  {"v": 9, "t": "Foram então convocados os escribas do rei, no terceiro mês, que é o mês de Sivan, no dia vinte e três; e escreveu-se tudo o que Mardoqueu ordenou aos judeus, aos sátrapas, aos governadores e aos chefes das províncias, da Índia até a Etiópia, cento e vinte e sete províncias, a cada província segundo a sua escrita e a cada povo segundo a sua língua, e também aos judeus segundo a sua escrita e a sua língua."},
+  {"v": 10, "t": "Escreveu em nome do rei Assuero, selou com o anel do rei e enviou as cartas por meio de mensageiros montados nos cavalos velozes do serviço real, criados nas coudelarias do rei."},
+  {"v": 11, "t": "Nelas o rei concedia aos judeus de cada cidade o direito de se reunirem e defenderem a sua vida, de exterminar, matar e aniquilar todas as forças armadas de qualquer povo ou província que os atacassem, com as suas crianças e mulheres, e de saquear os seus bens,"},
+  {"v": 12, "t": "num só dia, em todas as províncias do rei Assuero: o dia treze do décimo segundo mês, que é o mês de Adar."},
+  {"v": "12a", "t": "Assim ele lhes ordenou que seguissem as suas próprias leis em toda cidade, que se ajudassem e que tratassem os seus inimigos e adversários como quisessem, num só dia,", "np": 1},
+  {"v": "12b", "t": "em todo o reino de Artaxerxes, no dia catorze do décimo segundo mês, que é Adar."},
+  {"s": "A carta do rei a favor dos judeus"},
+  {"v": "12c", "t": "Esta é a cópia da carta:"},
+  {"v": "12d", "t": "O grande rei Artaxerxes saúda os sátrapas das cento e vinte e sete províncias, da Índia até a Etiópia, e todos os que obedecem às nossas ordens.", "np": 1},
+  {"v": "12e", "t": "Muitos, abusando da excessiva bondade dos príncipes e da honra que lhes foi conferida, encheram-se de soberba;"},
+  {"v": "12f", "t": "e não somente procuram oprimir os súditos dos reis, mas, incapazes de suportar a glória que lhes foi dada, tramam ciladas contra aqueles mesmos que a deram."},
+  {"v": "12g", "t": "Não se contentam em banir dentre os homens a gratidão, mas, inchados pelas palavras vãs dos que não conhecem o bem, julgam poder escapar até à sentença de Deus, que tudo vê e odeia o mal.", "np": 1},
+  {"v": "12h", "t": "Muitas vezes também muitos dos que estão constituídos em autoridade, pelo conselho de amigos a quem tinham confiado os negócios, tornaram-se cúmplices do derramamento de sangue inocente e se envolveram em desgraças irremediáveis,"},
+  {"v": "12i", "t": "quando esses amigos, com artifícios perversos e mentirosos, enganavam a sincera benevolência dos príncipes."},
+  {"v": "12k", "t": "Isso não se comprova tanto pelas histórias antigas quanto pelo que está à vista de quem observa os crimes cometidos pela peste dos que governam indignamente."},
+  {"v": "12l", "t": "Por isso, para o futuro, é preciso zelar pela paz de todas as províncias."},
+  {"v": "12m", "t": "Se mudamos as nossas ordens, é porque sempre julgamos com a mais clemente atenção os casos que nos chegam aos olhos."},
+  {"v": "12n", "t": "Pois Amã, filho de Amadata, macedônio, estranho ao sangue dos persas e muito distante da nossa bondade, foi acolhido por nós como hóspede.", "np": 1},
+  {"v": "12o", "t": "E experimentou em si a benevolência que temos para com todos os povos, a ponto de ser publicamente chamado nosso pai e reverenciado por todos como o segundo depois do rei."},
+  {"v": "12p", "t": "Mas ele se inflou de tamanha arrogância que procurou privar-nos do reino e da vida."},
+  {"v": "12q", "t": "Com efeito, por meio de tramas tortuosas e enganadoras, pediu a morte de Mardoqueu, nosso salvador e benfeitor constante, e de Ester, irrepreensível companheira do nosso reino, com todo o povo deles,"},
+  {"v": "12r", "t": "pensando em, depois de os matar, atacar-nos à traição, a nós que ficaríamos sozinhos, e transferir para os macedônios o reino dos persas.", "np": 1},
+  {"v": "12s", "t": "Nós, porém, verificamos que os judeus, destinados à morte por esse homem, o pior dos mortais, não têm culpa alguma; pelo contrário, vivem segundo leis justíssimas", "np": 1},
+  {"v": "12t", "t": "e são filhos do Deus altíssimo, grandíssimo e sempre vivo, graças ao qual o reino foi conduzido, para nós e para os nossos pais, na melhor ordem."},
+  {"v": "12u", "t": "Fareis bem, portanto, em não fazer uso das cartas enviadas por Amã, filho de Amadata.", "np": 1},
+  {"v": "12v", "t": "Por esse crime, o próprio autor da trama está pendurado na forca, com toda a sua família, diante das portas desta cidade, isto é, de Susa; pois Deus, que governa todas as coisas, rapidamente lhe deu o que merecia."},
+  {"v": "12x", "t": "Seja afixada em todas as cidades a cópia deste edito que agora enviamos, para que os judeus possam viver segundo as suas leis.", "np": 1},
+  {"v": "12y", "t": "Deveis ajudá-los, para que possam defender-se dos que os atacarem no tempo da tribulação, no dia catorze do décimo segundo mês, que se chama Adar."},
+  {"v": "12z", "t": "Porque Deus todo-poderoso mudou para eles em alegria este dia, que estava destinado à ruína do povo escolhido."},
+  {"v": "12aa", "t": "Por isso também vós, entre os vossos dias de festa, tende este dia por insigne e celebrai-o com toda a alegria,"},
+  {"v": "12bb", "t": "para que, agora e no futuro, ele seja a salvação para nós e para os persas que nos são fiéis, e para os que nos armam ciladas, uma lembrança da sua perdição."},
+  {"v": "12cc", "t": "Toda cidade ou província que não quiser participar desta festa pereça, na ira, pela espada e pelo fogo; e seja destruída de tal modo que fique para sempre não só inacessível aos homens, mas odiosa até às feras e às aves. Passai bem.", "np": 1},
+  {"v": 13, "t": "Uma cópia do escrito devia ser promulgada como lei em cada província e dada a conhecer a todos os povos, para que os judeus estivessem preparados para aquele dia, para se vingarem dos seus inimigos.", "np": 1},
+  {"v": 14, "t": "Os mensageiros, montados nos cavalos velozes do serviço real, partiram às pressas, impelidos pela ordem do rei; e o decreto foi promulgado na cidadela de Susa."},
+  {"s": "A alegria dos judeus"},
+  {"v": 15, "t": "Mardoqueu saiu da presença do rei com uma veste real de púrpura violeta e de linho branco, uma grande coroa de ouro e um manto de linho fino e de púrpura; e a cidade de Susa gritava de alegria e se regozijava."},
+  {"v": 16, "t": "Para os judeus houve luz e alegria, júbilo e honra."},
+  {"v": 17, "t": "Em cada província e em cada cidade, em todo lugar aonde chegavam a ordem do rei e o seu decreto, havia alegria e júbilo para os judeus, banquetes e dias de festa. E muitos dentre os povos da terra se fizeram judeus, porque o temor dos judeus caíra sobre eles."}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 11,
-   "apos": "saquear os seus bens",
-   "texto": "Nota do tradutor: o decreto retoma, palavra por palavra, os termos do decreto de Amã (3,13), agora voltados contra os que atacassem os judeus.",
-   "origem": "revista do projeto antigo: só o que situa, sem explicar"
-  },
-  {
-   "id": "n02",
-   "v": "12b",
-   "apos": "dia catorze",
-   "texto": "Os trechos com letra dizem dia catorze (também em 8,12y); as partes hebraicas, dia treze (8,12; 9,1).",
-   "origem": "revista do projeto antigo: resolve o estranhamento do leitor"
-  },
-  {
-   "id": "n03",
-   "v": "12n",
-   "apos": "macedônio",
-   "texto": "Nas partes hebraicas, Amã é agagita (3,1). Este trecho, escrito depois de Alexandre Magno, faz dele um macedônio, do povo que tomou o império dos persas.",
-   "origem": "revista do projeto antigo"
-  }
+  {"id": "n01", "v": 11, "apos": "saquear os seus bens", "texto": "Nota do tradutor: o decreto retoma, palavra por palavra, os termos do decreto de Amã (3,13), agora voltados contra os que atacassem os judeus.", "origem": "revista do projeto antigo: só o que situa, sem explicar"},
+  {"id": "n02", "v": "12b", "apos": "dia catorze", "texto": "Os trechos com letra dizem dia catorze (também em 8,12y); as partes hebraicas, dia treze (8,12; 9,1).", "origem": "revista do projeto antigo: resolve o estranhamento do leitor"},
+  {"id": "n03", "v": "12n", "apos": "macedônio", "texto": "Nas partes hebraicas, Amã é agagita (3,1). Este trecho, escrito depois de Alexandre Magno, faz dele um macedônio, do povo que tomou o império dos persas.", "origem": "revista do projeto antigo"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "casa-de-ama",
+     "titulo": "Mardoqueu exaltado e a casa de Amã dada a Ester",
+     "versiculos": [1, 2],
+     "itens": [
+      {"id": "jeronimo-daniel-2-48-mardoqueu-consolo-no-exilio", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Daniel (Commentaria in Danielem)", "passagem": "livro II, sobre Dn 2,48 (Est 8,1-2) (PL 25 (Migne; texto do Corpus Corporum, mlat.uzh.ch), col. 505B)", "texto": "«Então o rei exaltou Daniel e lhe deu muitos e grandes presentes, e o constituiu governador de todas as províncias de Babilônia.» […] Lemos que o mesmo aconteceu com José junto do Faraó e do Egito, e com Mardoqueu junto de Assuero: para que, em uma e outra nação, os judeus cativos e peregrinos tivessem consolo, vendo um homem da sua gente como príncipe dos egípcios ou dos caldeus.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInDa", "original": "Tunc rex Danielem in sublime extulit, et munera magna, et multa dedit ei, et constituit eum principem super omnes provincias Babylonis, etc. Et in hoc calumniator Ecclesiae prophetam reprehendere nititur, quare non recusarit munera, et honorem Babylonium libenter susceperit: non considerans ideo regem vidisse somnium, et interpretationis mysteria per puerum revelata, ut Daniel cresceret, et in loco captivitatis princeps omnium fieret Chaldaeorum, et Dei omnipotentia nosceretur. Quod quidem et in Joseph apud Pharaonem et Aegyptum factum legimus: et in Mardochaeo apud Assuerum (Esther, VIII), ut in utraque gente haberent captivi et peregrinantes Judaei solatia, videntes hominem gentis suae Aegyptiorum esse principem vel Chaldaeorum."},
+      {"id": "ruperto-vitoria-verbo-8-25-casa-de-ama-a-ester", "autor": "Ruperto de Deutz", "sobre": "abade beneditino (c. 1075–1129), teólogo", "obra": "A vitória do Verbo de Deus (De victoria Verbi Dei)", "passagem": "livro VIII, cap. 25 (sobre Est 8,1-2) (PL 169 (Migne; texto do Corpus Corporum, mlat.uzh.ch), col. 1395B–D)", "texto": "Também isto tem algo que ver com a semelhança mística: pendurado Amã na forca, diz a Escritura: «Naquele dia o rei Assuero deu à rainha Ester a casa de Amã, o inimigo dos judeus.» Dando-a a Ester, deu-a a Mardoqueu, pois logo se escreve: «Ester pôs Mardoqueu à frente da sua casa.» Quão belo é isto, se recordas o que diz a Verdade no Evangelho, ao indicar que o diabo será expulso da sua casa: «Quando o homem forte, bem armado, guarda o seu átrio, tudo o que possui está em paz; mas, se vier outro mais forte e o vencer, tira-lhe todas as armas em que confiava e reparte os seus despojos.» Assim havia de ser, e assim foi: o diabo, como homem forte armado, tinha poder sobre o gênero humano por causa do pecado e possuía o mundo como sua casa ou seu átrio; mas o Verbo encarnado, vindo com mão mais forte, venceu-o e fez do átrio dele o seu. Com razão, pois, Mardoqueu, escapando da forca, possuiu vivo, com Ester, a casa de Amã suspenso, porque assim havia de ser: Cristo, o Verbo de Deus, cuja origem segundo a carne foi defendida por Ester e Mardoqueu, depois que o príncipe da morte foi condenado na cruz, tomaria com a sua Igreja o governo.", "link": "https://mlat.uzh.ch/browser/cps_2.RupTui.DeViVeD", "original": "Sed et illud ad mysticam similitudinem nonnihil attinet, quod suspenso Aman in patibulo: « Die illo, ait Scriptura, dedit rex Assuerus Hester reginae domum Aman adversarii Judaeorum. » Utique dando Hester dedit Mardochaeo. Nam subinde sic scriptum est: « Hester autem constituit Mardochaeum super domum suam. » Quantum ergo pulchritudinis in hoc facto est, si illud recolas, quod in Evangelio Veritas ait, significans diabolum de domo sua fore ejiciendum: « Cum, inquit, fortis armatus custodit atrium suum, in pace sunt omnia quae possidet, si autem fortior illo superveniens vicerit eum, universa arma ejus auferet, in quibus confidebat, et spolia ejus distribuet. » Sic futurum erat, et sic factum est, quia diabolus tanquam fortis armatus in genere humano potestatem habens per peccatum, sic obtinebat mundum, tanquam domum suam, sive atrium suum, sed Verbum incarnatum fortiore manu superveniens vicit illum, et atrium illius fecit suum. Pulchre igitur cum Hester Mardochaeus evadens patibulum, vivus suspensi Aman domum possedit, quia sic futurum erat ut Christus, Verbum Dei, cujus origo carnis per Hester et Mardochaeum defensa est in cruce, damnato principe mortis, ipse cum Ecclesia sua principatum teneret"}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "ester-aos-pes-do-rei",
+     "titulo": "Ester aos pés do rei: as lágrimas, a prudência e a Igreja que intercede",
+     "versiculos": [3, 4, 5],
+     "itens": [
+      {"id": "lapide-ester-8-5-a-prudencia-de-ester-diante-do-rei", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Ester (Commentaria in Esther)", "passagem": "Comentário a Ester 8, vv. 3-5 (Lyon, Pelagaud, t. II (OCR do archive.org; não conferido na imagem); numeração da Vulgata de Jerônimo)", "texto": "Aqui estava a dificuldade: Amã tinha escrito e selado, em nome do rei, as cartas que mandavam matar os judeus; ora, as cartas e os decretos dos reis da Pérsia eram irrevogáveis, como se vê em Daniel, condenado à cova dos leões. Por isso Ester, de joelhos e em lágrimas, empregou toda a arte para dobrar o rei e fazê-lo anular essas cartas. E agiu com prudência, pois conseguiu o que queria dizendo que as cartas não eram do rei, mas de Amã, que as escrevera às escondidas e as selara com o anel real, sem o rei saber.", "link": "https://archive.org/details/commentariainscr02lapi", "original": "Hic erat nodus difficilis; nam Aman scripserat, et sigillaverat litteras de occidendis Judaeis nomine regis; regis autem Persarum litterae et decreta erant irrevocabilia, ut patet in Daniele damnato ad lacum leonum, Dan. c. 6. v. 15. Quocirca Esther genuflexione, lacrymis, omnique arte connisa est ut regem flecteret ad irritandas hasce litteras. Ac prudenter hac ratione et methodo usa rem confecit, quod diceret has non esse regis, sed Amani litteras, quas ipse inscio rege subdole scripserat, et annulo regio obsignarat."},
+      {"id": "rabano-expositio-ester-8-3-8-ester-aos-pes-do-rei", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Exposição sobre o livro de Ester (Expositio in librum Esther)", "passagem": "livro 10 (Est 8,3-8) (PL 109 (Migne; texto do Corpus Corporum, mlat.uzh.ch), col. 661D–662C)", "texto": "«Não contente com isso, Ester lançou-se aos pés do rei e, chorando, falou-lhe e suplicou que mandasse tornar sem efeito a malícia de Amã, o agagita, e as péssimas maquinações que tinha urdido contra os judeus.» […] Que é Ester lançar-se aos pés do rei e rogar pela salvação do seu povo, senão a santa Igreja pedir humildemente, cada dia, ao Senhor onipotente, pela fé e pelos mistérios da encarnação do Filho Unigênito de Deus, que pela sua graça se reprima a audácia dos inimigos e a inocência dos fiéis seja libertada das suas mãos? O supremo Rei estende o cetro de ouro à rainha que suplica, porque derrama sobre ela, com poder, a sua clemência. Ela pede que as antigas cartas do péssimo Amã sejam trocadas por escritos novos; porque este é o empenho da verdadeira rainha: que toda seita de erro e todas as maquinações contrárias, que o antigo inimigo tenta, por meio dos seus ministros, para a destruição do povo de Deus, sejam repelidas e apagadas pelos saudabilíssimos ensinamentos do Evangelho.", "link": "https://mlat.uzh.ch/browser/cps_2.RabMau.ExInLiE", "original": "« Nec his contenta procidit ad pedes regis flevitque et locuta ad eum oravit, ut malitiam Aman Agagitae et machinationes ejus pessimas, quas excogitaverat contra Judaeos, juberet irritas fieri. [...] Quid est ergo Esther procidere ad pedes regis eumque pro salute populi exorare, nisi sanctam Ecclesiam pro ereptione filiorum suorum quotidie Dominum omnipotentem per fidem et mysteria incarnationis Unigeniti Dei humiliter postulare, quatenus ejus gratia et hostium comprimatur audacia, et de manibus eorum fidelium liberetur innocentia. Extendit supernus rex sceptrum aureum contra petentem reginam, quia pietatis suae potenter ipsi impendit clementiam. Postulat illa ut nequissimi Aman veteres litterae novis scriptis permutentur; quia hoc studium est verae reginae, ut omnis erroris secta, omnesque contrariae machinationes, quae antiquus hostis ad exstinctionem populi Dei per ministros suos molitur, saluberrimis Evangelii documentis repellantur atque deleantur."}
+     ]
+    }
+   ]
+  },
+  "4": {
+   "temas": [
+    {
+     "id": "maus-conselheiros",
+     "titulo": "Os príncipes enganados pelos maus conselheiros",
+     "versiculos": ["12h", "12i"],
+     "itens": [
+      {"id": "lapide-ester-8-12g-nao-crer-logo-nos-acusadores", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Ester (Commentaria in Esther)", "passagem": "Comentário a Ester 16 (Vg), vv. 6-7 (nosso 8,12g-12i) (Lyon, Pelagaud, t. II (OCR do archive.org; não conferido na imagem); numeração da Vulgata de Jerônimo)", "texto": "Daqui aprendam os príncipes, e quaisquer outros, a não dar crédito fácil às acusações e aos acusadores, nem a confiar demais num só conselheiro, mas a ouvir vários, se querem saber a verdade; pois «quem logo crê é leviano de coração e será diminuído» (Eclesiástico 19,4). Assim Josué e os hebreus foram enganados pelos gabaonitas, porque creram com demasiada facilidade em quem mentia. Assim Holofernes foi morto por Judite, porque lhe deu crédito sem cautela. Assim Sansão foi traído por Dalila, porque lhe confiou o segredo da sua força, que estava nos cabelos.", "link": "https://archive.org/details/commentariainscr02lapi", "original": "Hinc discant principes et quivis alii non facile accusationibus et accusatoribus credere, nec nimis uni consiliario confidere; sed plures audiant, si veritatem scire volunt; nam qui cito credit levis est corde, et minorabitur, Eccli. 19. 4. Sic Josue et Hebraei decepti sunt a Gabaonitis, quia nimis facile eis mentientibus crediderunt. Sic Holofernes caesus est a Judith, quia temere ei credidit. Sic Samson a Dalila sua proditus est, quia ei secretum fortitudinis suae in capillis suis credidit."}
+     ]
+    }
+   ]
+  },
+  "5": {
+   "temas": [
+    {
+     "id": "muitos-se-fizeram-judeus",
+     "titulo": "«Muitos se fizeram judeus»: a salvação de Israel atrai os povos",
+     "versiculos": [16, 17],
+     "itens": [
+      {"id": "lapide-ester-8-17-muitos-se-fizeram-judeus", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Ester (Commentaria in Esther)", "passagem": "Comentário a Ester 8, v. 17 (Lyon, Pelagaud, t. II (OCR do archive.org; não conferido na imagem); numeração da Vulgata de Jerônimo)", "texto": "«Muitos de outra nação e seita se uniram à religião e às cerimônias deles», isto é, foram circuncidados e se converteram ao judaísmo e ao verdadeiro culto de Deus. Viam que esta salvação admirável e inesperada dos judeus, e a sua exaltação, não podiam ter acontecido sem uma providência especial de Deus, que cuida das coisas do seu povo. Por isso, reconhecendo o poder, a clemência e a providência de Deus para com os judeus, professavam e veneravam que ele é o Deus verdadeiro. Ajudou também, e não pouco, a religião e a santidade de Ester e de Mardoqueu, unidas a tanta autoridade e glória.", "link": "https://archive.org/details/commentariainscr02lapi", "original": "In tantum ut plures alterius gentis et sectae eorum religioni et caeremoniis jungerentur: id est circumciderentur, et ad Judaismum verumque Dei cultum converterentur. Videbant enim hanc mirabilem et insperatam Judaeorum salutem et exaltationem sine speciali Dei, res populi sui curantis, providentia accidere non potuisse. Quare Dei potentiam, clementiam et providentiam erga Judaeos agnoscentes, eum verum esse Deum profitebantur et venerabantur. Ad hoc etiam juvit non parum Estheris et Mardochaei religio et sanctitas, juncta cum tanta auctoritate et gloria."},
+      {"id": "rabano-expositio-ester-8-15-17-luz-e-alegria", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Exposição sobre o livro de Ester (Expositio in librum Esther)", "passagem": "livro 12 (Est 8,15-17) (PL 109 (Migne; texto do Corpus Corporum, mlat.uzh.ch), col. 664D–665A)", "texto": "«Para os judeus pareceu surgir uma luz nova, com alegria, honra e júbilo. Em todos os povos, cidades e províncias aonde chegavam as ordens do rei, havia grande exultação, banquetes e festins, e dia de festa; a tal ponto que muitos de outra nação e seita se uniram à religião e às cerimônias deles, pois um grande temor do nome judeu tinha tomado a todos.» Muitos, portanto, do número dos gentios e dos inimigos da Igreja, pela força, pela sabedoria e pela constância dos santos mártires, e pela virtude de Cristo que resplandecia neles, abandonaram a idolatria e a superstição pagã e converteram-se à religião cristã; isso não escapa a quem lê as paixões dos santos e os triunfos dos mártires. Assim, pela misericórdia de Deus, cresce cada dia o número dos fiéis e se enchem os recintos da Igreja. Pois a força do nome cristão, em toda a terra, causa temor aos incrédulos e desperta alegria nos que creem.", "link": "https://mlat.uzh.ch/browser/cps_2.RabMau.ExInLiE", "original": "« Judaeis autem nova lux oriri visa est, gaudium, et honor, et tripudium. Apud omnes populos, urbes atque provincias, quocunque regis jussa veniebant, mira exsultatio, epulae, atque convivia, et festus dies: in tantum ut plures alterius gentis et sectae eorum religioni et caeremoniis jungerentur. Grandis enim cunctos Judaici nominis terror invaserat. » Plurimi ergo ex gentilium atque hostium Ecclesiae numero, vi, sapientia atque constantia sanctorum martyrum virtuteque Christi per illos clarescente, relicta idololatria atque superstitione gentili, ad Christianam religionem conversi sunt; quod eos qui passiones sanctorum atque triumphos martyrum legunt, minime latet; indeque per Dei misericordiam numerositas quotidie crescit fidelium et septa replentur Ecclesiae. Christiani enim nominis vigor in toto orbe terrarum infidelibus terrorem et credentibus excitat gaudium."}
+     ]
+    }
+   ]
+  }
+ }
 }
