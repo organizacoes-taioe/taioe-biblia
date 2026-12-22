@@ -1,0 +1,3 @@
+# Ausentes (mod-padres)
+
+- Padres: nenhuma passagem localizada sobre 1 Mc 14 nas obras varridas (citação de Migne, frase da Vulgata ou palavra-chave).

@@ -1,0 +1,4 @@
+# Pistas (mod-medievais)
+
+- Medievais: 14 parágrafo(s) sobre «Macabeus» descartados por serem de 2 Mc (os sete irmãos, Eleazar, mãe; NÃO é I Macabeus), p. ex.: Gerhoh de Reichersberg, Commentarius aureus in Psalmos, PL 193, col. 0249D; Pedro Abelardo, Epistolae, PL 178, col. 0244B; Honório de Autun, Speculum ecclesiae, PL 172, col. 0987D; Hildeberto de Lavardin, De Machabaeis, PL 171; Bruno Astensis, Sententiae, PL , col. 0928B; Rupertus Tuitiensis, De victoria Verbi Dei, PL , col. 1420B; Rupertus Tuitiensis, De victoria Verbi Dei, PL , col. 1421B; Rupertus Tuitiensis, De victoria Verbi Dei, PL , col. 1422C (+6)
+- São Boaventura (Opera omnia, Quaracchi; I Macabeus em comentários e sermões): NÃO baixado (fora do Corpus Corporum; sem fonte livre em texto simples achada nesta rodada); conferir em franciscan-archive.org ou documentacatholicaomnia.eu antes da pesquisa do capítulo.

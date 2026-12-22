@@ -1,0 +1,4 @@
+# Pistas (lat-paralelos)
+
+- 1 Mc 14 ≈ 1reis 5: 14,12 (cada um sob a sua videira e figueira; 1 Rs 5,5 [4,25]; Mq 4,4; Zc 3,10) — não copiar a base de lá; ver 1reis/005/base/; já tem 11 arquivo(s) latinos/medievais (agostinho-passagens-sobre-1reis, ambrosio-passagens-sobre-1reis, beda-de-templo-salomonis, caetano-commentarii-in-iii-regum, comestor-historia-libri-iii-regum, dionisio-cartuxo-enarratio-in-iii-regum…)
+- 1 Mc 14 ≈ 2samuel 7: 14,41 (Simão chefe e sumo sacerdote «até que surja um profeta fiel»; 2 Sm 7; Dt 18,15) — não copiar a base de lá; ver 2samuel/007/base/; já tem 12 arquivo(s) latinos/medievais (agostinho-enarrationes-sl-131, agostinho-enarrationes-sl-88, agostinho-passagens-sobre-2samuel, ambrosio-passagens-sobre-2samuel, caetano-commentarii-in-ii-regum, comestor-historia-libri-ii-regum…)
