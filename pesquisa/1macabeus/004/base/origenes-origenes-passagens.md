@@ -1,0 +1,20 @@
+# Orígenes de Alexandria: passagens sobre I Macabeus
+- Autor: Orígenes de Alexandria (c. 185–253)
+- Obra: Contra Celsum; Selecta in Psalmos
+- Passagem: 1 Mc 4 (passagens que citam ou recordam o livro; capítulo atribuído por palavra-chave ou citação da LXX, a conferir; numeração da nossa tradução = Nova Vulgata)
+- Edição: PG 11–17 (marcas «NN.xxx» no texto = coluna)
+- Fonte: https://khazarzar.skeptik.net/pgm/PG_Migne/Origenes_PG%2011-17/Contra%20Celsum.pdf (fora do ar em 12/2026; cópia do Wayback Machine: http://web.archive.org/web/2024/http://khazarzar.skeptik.net/pgm/PG_Migne/Origenes_PG%2011-17/Contra%20Celsum.pdf) | https://khazarzar.skeptik.net/pgm/PG_Migne/Origenes_PG%2011-17/Selecta%20in%20Psalmos.pdf (fora do ar em 12/2026; cópia do Wayback Machine: http://web.archive.org/web/2024/http://khazarzar.skeptik.net/pgm/PG_Migne/Origenes_PG%2011-17/Selecta%20in%20Psalmos.pdf)
+- Cobre: aproximado: só 2 trecho(s) em que as obras citam ou recordam este capítulo (janelas em volta da palavra-chave ou da citação da LXX; não é comentário contínuo)
+- Oriental: sim
+- Língua: grc
+- Baixado: 2026-12-22, por pesquisa/ferramentas/base/1mc-gregos-origenes.py
+
+> Passagens de máquina: a janela em volta de cada ocorrência (entre «[…]» quando o corte é no meio da frase), achada por nome (Ματταθίας, Μακκαβαῖος, Ἀντίοχος ὁ Ἐπιφανής, Ἰωνάθαν, Σίμων, Νικάνωρ, Βακχίδης, Ἄλκιμος, Λυσίας, Τρύφων, Δημήτριος, Μωδεΐν, Ἀσιδαῖοι), por frase típica (βδέλυγμα ἐρημώσεως, ἐγκαίνια, o elefante de Eleazar, ἀναστῆναι προφήτην πιστόν) ou por citação da LXX de I Macabeus. Nenhum Padre grego comentou I Macabeus seguidamente: são citações e alusões. Texto da «Ψηφιακή Πατρολογία» (Univ. do Egeu) da PG, domínio público; as marcas numéricas («5.118», «29.395») são páginas/colunas da edição; hifens e espaços no meio de palavras são da digitação. O capítulo é aproximado, atribuído pelo conteúdo, e pode estar errado; o que resume o livro inteiro foi posto no cap. 1. Cuidado: quase tudo o que os Padres dizem dos «Macabeus» é sobre os sete irmãos e Eleazar de 2 Mc 6-7 (descartado quando o contexto é claro; o que sobra pode ainda ser de 2 Mc); Antíoco, Demétrio, Simão, Jônatas, Judas e Nicanor têm muitos homônimos (e Nicanor aparece também em 2 Mc 14-15). Numeração: a nossa tradução segue o grego, com os versículos da Nova Vulgata.
+
+**[Contra Celsum, ~pág./col. ?; achado por citação da LXX]**
+
+8.4 Τοιαῦτα καὶ περὶ κυρίου καὶ κυρίων διδάσκουσιν ἡμᾶς ἐξετάζειν καὶ φρονεῖν οἱ θεῖοι λόγοι, ὅπου μὲν λέγοντες· "Ἐξομολογεῖσθε τῷ θεῷ τῶν θεῶν, ὅτι εἰς τὸν αἰῶνα τὸ ἔλεος αὐτοῦ· ἐξομολογεῖσθε τῷ κυρίῳ τῶν κυρίων, ὅτι εἰς τὸν αἰῶνα τὸ ἔλεος αὐτοῦ", ὅπου δὲ ὅτι ἐστὶν ὁ θεὸς "βασιλεὺς τῶν βασιλευόντων καὶ κύριος τῶν κυριευόντων". Οἶδε δὲ ὁ λόγος θεοὺς τοὺς μέν τινας λεγομένους τοὺς δὲ καὶ ὄντας, εἴτε λεγομένους εἴτε μή· τὸ δ' αὐτὸ διδάσκων καὶ περὶ κυρίων τῶν ὄντων καὶ μὴ λέγει ὁ Παῦλος· "Καὶ γὰρ εἴπερ εἰσὶ λεγόμενοι θεοὶ εἴτ' ἐν οὐρανῶ εἴτ' ἐπὶ τῆς γῆς, ὥσπερ εἰσὶ θεοὶ πολλοὶ καὶ κύριοι πολλοί." Εἶτ' ἐπεὶ "ὁ τῶν θεῶν θεὸς" καλεῖ "ἀπ' ἀνατολῶν" καὶ "δυσμῶν" ἐπὶ τὴν ἑαυτοῦ μερίδα διὰ τοῦ Ἰησοῦ οὓς βούλεται, κύριος δὲ ὢν ὁ Χριστὸς τοῦ θεοῦ δείκνυσιν δι' ὧν ἐπέβη τοῖς πάντων ὁρίοις καὶ πρὸς ἑαυτὸν ἀπὸ πάντων ὁρίων καλεῖ ὅτι ἐστὶ πάντων τῶν κυριευόντων διαφέρων· διὰ τοῦτο ταῦτ' ἐπιστάμενος ὁ Παῦλός φησι μεθ' ἃ παρεθέμην· "Ἀλλ' ἡμῖν εἷς θεὸς […]
+
+**[Selecta in Psalmos, ~pág./col. ?; achado por citação da LXX]**
+
+Ἐξομολογεῖσθε τῷ Κυρίῳ, ὅτι ἀγαθὸς, ὅτι εἰς τὸν αἰῶνα τὸ ἔλεος αὐτοῦ, κ. τ. ἑ. Οἱ ταλαιπω ροῦντες ἐν τῷ αἰῶνι εἰκότως χρῄζουσι καὶ ἐλέ ους ἐν τῷ αἰῶνι. Ἐξομολογεῖσθε τῷ Θεῷ τῶν θεῶν, ὅτι εἰς τὸν αἰῶνα τὸ ἔλεος αὐτοῦ, κ. τ. ἑ. Ἡ ἐξομολόγη σις τὴν εὐχαριστίαν καὶ δοξολογίαν 159 σημαίνει· 12.1656 κεῖται δὲ καὶ ἐπὶ τῆς ἐξομολογήσεως τῶν ἁμαρτιῶν, ὡς ἐνταῦθα. Τοῦ αὐτοῦ. Θεὸς θεῶν ἐστιν ἐκείνων τῶν πρὸς οὓς ὁ λόγος τοῦ Θεοῦ ἐγένετο, κατὰ τὴν Γραφὴν τὴν λέγουσαν· «Ἐγὼ εἶπα· Θεοί ἐστε· καὶ, Ἐγὼ Θεὸς Ἀβραὰμ, καὶ Θεὸς Ἰσαὰκ, καὶ Θεὸς Ἰακώβ·» δηλαδὴκατὰ τὴν πολλὴν πρὸς αὐτοὺς ἀγάπην καὶ οἰκείωσιν.

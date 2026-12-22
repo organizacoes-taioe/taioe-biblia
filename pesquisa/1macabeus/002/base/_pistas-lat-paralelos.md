@@ -1,0 +1,5 @@
+# Pistas (lat-paralelos)
+
+- 1 Mc 2 ≈ numeros 25: 2,24-26 (o zelo de Matatias é o de Fineias; Nm 25,6-13) — não copiar a base de lá; ver numeros/025/base/; já tem 5 arquivo(s) latinos/medievais (agostinho-locutiones-in-heptateuchum-4, agostinho-quaestiones-in-heptateuchum-4, dionisio-bar-salibi-comentario-numeros, lapide-commentaria-in-numeros, rabano-enarrationes-numeros)
+- 1 Mc 2 ≈ 1reis 19: 2,58 (Elias, pelo zelo, foi levado ao céu; 1 Rs 19,10.14) — não copiar a base de lá; ver 1reis/019/base/; já tem 11 arquivo(s) latinos/medievais (agostinho-passagens-sobre-1reis, ambrosio-de-elia-et-ieiunio, ambrosio-passagens-sobre-1reis, caetano-commentarii-in-iii-regum, comestor-historia-libri-iii-regum, dionisio-cartuxo-enarratio-in-iii-regum…)
+- 1 Mc 2 ≈ genesis 22: 2,52 (Abraão achado fiel na prova; Gn 22; Eclo 44,20) — não copiar a base de lá; ver genesis/022/base/; já tem 7 arquivo(s) latinos/medievais (agostinho-de-civitate-dei, agostinho-locutiones-in-heptateuchum-1, agostinho-quaestiones-in-heptateuchum-1, ambrosio-de-abraham, ambrosio-de-isaac, lapide-commentaria-in-genesim…)

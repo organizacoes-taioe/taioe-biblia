@@ -1,0 +1,9 @@
+# Pistas (gregos-cirilo)
+
+- Cirilo de Alexandria, In Danielem (fragmentos) e In Isaiam: Antíoco Epifânio e a abominação da desolação (Dn 8; 11; 1 Mc 1,54): só se achado acima (indicação de memória, a conferir).
+- Ocorrências descartadas (Jônatas sem contexto macabaico (Saul/Davi ou outro)): Collectio dictorum veteris testamenti (1); Commentarius in xii prophetas minores (1); Expositio in Psalmos (1). Nada foi gravado; reconferir na PG se precisar.
+- Ocorrências descartadas (Lísias sem contexto macabaico (orador ou Cláudio Lísias)): Commentarius in Isaiam prophetam (1). Nada foi gravado; reconferir na PG se precisar.
+- Ocorrências descartadas (Simão sem contexto macabaico): Commentarius in Isaiam prophetam (1); De adoratione et cultu in spiritu et veritate (1); Expositio in Psalmos (1); Glaphyra in Pentateuchum (2); Commentarii in Lucam_ (14); Commentarii in Matthaeum (1); Epistulae paschales sive Homiliae paschales (1); De sancta trinitate dialogi (1); Quod unus sit Christus ok (1). Nada foi gravado; reconferir na PG se precisar.
+- Ocorrências descartadas (Trifão/τρυφῶν sem contexto macabaico (verbo «viver em luxo» ou o Diálogo de Justino)): Commentarius in xii prophetas minores (1); Expositio in Psalmos (1); Commentarii in Lucam_ (1); De exitu animi (1). Nada foi gravado; reconferir na PG se precisar.
+- Ocorrências descartadas («Encênias» sem Macabeus (Jo 10,22 ou outras encênias)): Collectio dictorum veteris testamenti (1); Commentarius in Isaiam prophetam (6); Commentarius in xii prophetas minores (2); De adoratione et cultu in spiritu et veritate (8); Epistulae paschales sive Homiliae paschales (1). Nada foi gravado; reconferir na PG se precisar.
+- Ocorrências descartadas («Macabeus» dos sete irmãos e de Eleazar (2 Mc 6-7)): Commentarius in xii prophetas minores (1). Nada foi gravado; reconferir na PG se precisar.

@@ -1,0 +1,4 @@
+# Pistas (lat-paralelos)
+
+- 1 Mc 4 ≈ 2cronicas 29: 4,36-58 (purificação e dedicação do templo; 2 Cr 29,15-36; 1 Rs 8) — não copiar a base de lá; ver 2cronicas/029/base/; já tem 7 arquivo(s) latinos/medievais (caetano-commentarii-in-ii-paralipomenon, dionisio-cartuxo-enarratio-in-ii-paralipomenon, glossa-ordinaria-liber-ii-paralipomenon, jeronimo-passagens-sobre-2cronicas, lapide-commentaria-in-ii-paralipomenon, medievais-passagens-sobre-2cronicas…)
+- 1 Mc 4 ≈ exodo 14: 4,9 (lembrar como foram salvos no mar Vermelho; Ex 14) — não copiar a base de lá; ver exodo/014/base/; já tem 9 arquivo(s) latinos/medievais (agostinho-locutiones-in-heptateuchum-2, agostinho-quaestiones-in-heptateuchum-2, ambrosio-passagens-sobre-o-exodo, beda-comentarios-pentateuco-exodo, jeronimo-de-situ-locorum, jeronimo-ep-78-mansoes…)

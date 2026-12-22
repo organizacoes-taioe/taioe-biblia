@@ -1,0 +1,11 @@
+# Pistas (gregos-teodoreto)
+
+- Teodoreto, Interpretatio in Danielem 8 e 11 (PG 81): Antíoco Epifânio e a profanação do templo (1 Mc 1): ver os trechos acima, se achados; Hipólito, In Danielem (PG 10), sem captura: pista (indicação de memória, a conferir).
+- Ocorrências descartadas (Demétrio sem contexto macabaico (outro Demétrio)): Quaestiones in libros Regnorum et Paralipomenon (1); Interpretatio in Psalmos (1); Interpretatio in xii prophetas minores (1); Graecarum affectionum curatio (1). Nada foi gravado; reconferir na PG se precisar.
+- Ocorrências descartadas (Jônatas sem contexto macabaico (Saul/Davi ou outro)): Quaestiones in libros Regnorum et Paralipomenon (16); Quaestiones in Octateuchum (1); Interpretatio in Psalmos (2); Interpretatio in Jeremiam (1); Interpretatio in xii prophetas minores (1); Quaestiones et responsiones ad orthodoxos (4). Nada foi gravado; reconferir na PG se precisar.
+- Ocorrências descartadas (Simão sem contexto macabaico): Quaestiones in Octateuchum (1); Interpretatio in Psalmos (1); Interpretatio in Danielem (1); Interpretatio in xii prophetas minores (1); Historia religiosa (3); Eranistes (2); Explanatio in Canticum canticorum (1); Epistulae Collectio Sirmondiana (2); Haereticarum fabularum compendium (15). Nada foi gravado; reconferir na PG se precisar.
+- Ocorrências descartadas (Trifão/τρυφῶν sem contexto macabaico (verbo «viver em luxo» ou o Diálogo de Justino)): Interpretatio in Danielem (1); Interpretatio in xii prophetas minores (2). Nada foi gravado; reconferir na PG se precisar.
+- Ocorrências descartadas (homônimo, sem contexto macabaico): Graecarum affectionum curatio (1). Nada foi gravado; reconferir na PG se precisar.
+- Ocorrências descartadas («Encênias» sem Macabeus (Jo 10,22 ou outras encênias)): Quaestiones in libros Regnorum et Paralipomenon (2); Interpretatio in Psalmos (4); Interpretatio in Danielem (2); Interpretatio in Ezechielem (1); Commentaria in Isaiam (2); Historia ecclesiastica (1). Nada foi gravado; reconferir na PG se precisar.
+- Ocorrências descartadas («Macabeus» dos sete irmãos e de Eleazar (2 Mc 6-7)): Interpretatio in Psalmos (2). Nada foi gravado; reconferir na PG se precisar.
+- Ocorrências descartadas («abominação da desolação» de Dn/Mt, sem Antíoco): Interpretatio in Psalmos (1); Interpretatio in Danielem (5). Nada foi gravado; reconferir na PG se precisar.

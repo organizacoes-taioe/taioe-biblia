@@ -1,0 +1,3 @@
+# Ausentes (mod-jeronimo)
+
+- Jerônimo: nenhuma passagem localizada sobre 1 Mc 8 nas obras varridas (citação de Migne, frase da Vulgata ou palavra-chave).
