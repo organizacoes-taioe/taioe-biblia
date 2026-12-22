@@ -1,0 +1,282 @@
+{
+ "livro": "ester",
+ "cap": 8,
+ "estado": "em preparo",
+ "atualizado": "2026-12-22",
+ "trechos": [
+  {
+   "id": "1",
+   "titulo": "Mardoqueu recebe o anel do rei",
+   "de": 1
+  },
+  {
+   "id": "2",
+   "titulo": "Ester intercede pelo seu povo",
+   "de": 3
+  },
+  {
+   "id": "3",
+   "titulo": "O decreto a favor dos judeus",
+   "de": 9
+  },
+  {
+   "id": "4",
+   "titulo": "A carta do rei a favor dos judeus",
+   "de": "12c"
+  },
+  {
+   "id": "5",
+   "titulo": "A alegria dos judeus",
+   "de": 15
+  }
+ ],
+ "texto": [
+  {
+   "s": "Mardoqueu recebe o anel do rei"
+  },
+  {
+   "v": 1,
+   "t": "Naquele mesmo dia, o rei Assuero deu à rainha Ester a casa de Amã, o inimigo dos judeus; e Mardoqueu apresentou-se diante do rei, porque Ester lhe tinha revelado o que ele era para ela."
+  },
+  {
+   "v": 2,
+   "t": "O rei tirou o seu anel, que tinha retomado de Amã, e o deu a Mardoqueu. E Ester pôs Mardoqueu à frente da casa de Amã."
+  },
+  {
+   "s": "Ester intercede pelo seu povo"
+  },
+  {
+   "v": 3,
+   "t": "Ester falou de novo diante do rei, lançou-se aos seus pés e, chorando, suplicou-lhe que anulasse a maldade de Amã, o agagita, e o plano que ele tinha tramado contra os judeus."
+  },
+  {
+   "v": 4,
+   "t": "O rei estendeu para Ester o cetro de ouro; Ester levantou-se e ficou de pé diante do rei,"
+  },
+  {
+   "v": 5,
+   "t": "e disse: Se parecer bem ao rei, se encontrei graça diante dele, se a coisa parecer justa ao rei e se eu lhe agrado, escreva-se para revogar as cartas, o plano de Amã, filho de Amadata, o agagita, que ele escreveu para exterminar os judeus que estão em todas as províncias do rei."
+  },
+  {
+   "v": 6,
+   "t": "Pois como poderia eu ver a desgraça que vai atingir o meu povo? Como poderia eu ver a destruição da minha família?"
+  },
+  {
+   "v": 7,
+   "t": "O rei Assuero respondeu à rainha Ester e ao judeu Mardoqueu: Eis que dei a Ester a casa de Amã, e ele foi pendurado na forca por ter levantado a mão contra os judeus.",
+   "np": 1
+  },
+  {
+   "v": 8,
+   "t": "Escrevei vós, pois, a respeito dos judeus o que vos parecer bem, em nome do rei, e selai com o anel do rei; porque um documento escrito em nome do rei e selado com o anel do rei não pode ser revogado."
+  },
+  {
+   "s": "O decreto a favor dos judeus"
+  },
+  {
+   "v": 9,
+   "t": "Foram então convocados os escribas do rei, no terceiro mês, que é o mês de Sivan, no dia vinte e três; e escreveu-se tudo o que Mardoqueu ordenou aos judeus, aos sátrapas, aos governadores e aos chefes das províncias, da Índia até a Etiópia, cento e vinte e sete províncias, a cada província segundo a sua escrita e a cada povo segundo a sua língua, e também aos judeus segundo a sua escrita e a sua língua."
+  },
+  {
+   "v": 10,
+   "t": "Escreveu em nome do rei Assuero, selou com o anel do rei e enviou as cartas por meio de mensageiros montados nos cavalos velozes do serviço real, criados nas coudelarias do rei."
+  },
+  {
+   "v": 11,
+   "t": "Nelas o rei concedia aos judeus de cada cidade o direito de se reunirem e defenderem a sua vida, de exterminar, matar e aniquilar todas as forças armadas de qualquer povo ou província que os atacassem, com as suas crianças e mulheres, e de saquear os seus bens,"
+  },
+  {
+   "v": 12,
+   "t": "num só dia, em todas as províncias do rei Assuero: o dia treze do décimo segundo mês, que é o mês de Adar."
+  },
+  {
+   "v": "12a",
+   "t": "Assim ele lhes ordenou que seguissem as suas próprias leis em toda cidade, que se ajudassem e que tratassem os seus inimigos e adversários como quisessem, num só dia,",
+   "np": 1
+  },
+  {
+   "v": "12b",
+   "t": "em todo o reino de Artaxerxes, no dia catorze do décimo segundo mês, que é Adar."
+  },
+  {
+   "s": "A carta do rei a favor dos judeus"
+  },
+  {
+   "v": "12c",
+   "t": "Esta é a cópia da carta:"
+  },
+  {
+   "v": "12d",
+   "t": "O grande rei Artaxerxes saúda os sátrapas das cento e vinte e sete províncias, da Índia até a Etiópia, e todos os que obedecem às nossas ordens.",
+   "np": 1
+  },
+  {
+   "v": "12e",
+   "t": "Muitos, abusando da excessiva bondade dos príncipes e da honra que lhes foi conferida, encheram-se de soberba;"
+  },
+  {
+   "v": "12f",
+   "t": "e não somente procuram oprimir os súditos dos reis, mas, incapazes de suportar a glória que lhes foi dada, tramam ciladas contra aqueles mesmos que a deram."
+  },
+  {
+   "v": "12g",
+   "t": "Não se contentam em banir dentre os homens a gratidão, mas, inchados pelas palavras vãs dos que não conhecem o bem, julgam poder escapar até à sentença de Deus, que tudo vê e odeia o mal.",
+   "np": 1
+  },
+  {
+   "v": "12h",
+   "t": "Muitas vezes também muitos dos que estão constituídos em autoridade, pelo conselho de amigos a quem tinham confiado os negócios, tornaram-se cúmplices do derramamento de sangue inocente e se envolveram em desgraças irremediáveis,"
+  },
+  {
+   "v": "12i",
+   "t": "quando esses amigos, com artifícios perversos e mentirosos, enganavam a sincera benevolência dos príncipes."
+  },
+  {
+   "v": "12k",
+   "t": "Isso não se comprova tanto pelas histórias antigas quanto pelo que está à vista de quem observa os crimes cometidos pela peste dos que governam indignamente."
+  },
+  {
+   "v": "12l",
+   "t": "Por isso, para o futuro, é preciso zelar pela paz de todas as províncias."
+  },
+  {
+   "v": "12m",
+   "t": "Se mudamos as nossas ordens, é porque sempre julgamos com a mais clemente atenção os casos que nos chegam aos olhos."
+  },
+  {
+   "v": "12n",
+   "t": "Pois Amã, filho de Amadata, macedônio, estranho ao sangue dos persas e muito distante da nossa bondade, foi acolhido por nós como hóspede.",
+   "np": 1
+  },
+  {
+   "v": "12o",
+   "t": "E experimentou em si a benevolência que temos para com todos os povos, a ponto de ser publicamente chamado nosso pai e reverenciado por todos como o segundo depois do rei."
+  },
+  {
+   "v": "12p",
+   "t": "Mas ele se inflou de tamanha arrogância que procurou privar-nos do reino e da vida."
+  },
+  {
+   "v": "12q",
+   "t": "Com efeito, por meio de tramas tortuosas e enganadoras, pediu a morte de Mardoqueu, nosso salvador e benfeitor constante, e de Ester, irrepreensível companheira do nosso reino, com todo o povo deles,"
+  },
+  {
+   "v": "12r",
+   "t": "pensando em, depois de os matar, atacar-nos à traição, a nós que ficaríamos sozinhos, e transferir para os macedônios o reino dos persas.",
+   "np": 1
+  },
+  {
+   "v": "12s",
+   "t": "Nós, porém, verificamos que os judeus, destinados à morte por esse homem, o pior dos mortais, não têm culpa alguma; pelo contrário, vivem segundo leis justíssimas",
+   "np": 1
+  },
+  {
+   "v": "12t",
+   "t": "e são filhos do Deus altíssimo, grandíssimo e sempre vivo, graças ao qual o reino foi conduzido, para nós e para os nossos pais, na melhor ordem."
+  },
+  {
+   "v": "12u",
+   "t": "Fareis bem, portanto, em não fazer uso das cartas enviadas por Amã, filho de Amadata.",
+   "np": 1
+  },
+  {
+   "v": "12v",
+   "t": "Por esse crime, o próprio autor da trama está pendurado na forca, com toda a sua família, diante das portas desta cidade, isto é, de Susa; pois Deus, que governa todas as coisas, rapidamente lhe deu o que merecia."
+  },
+  {
+   "v": "12x",
+   "t": "Seja afixada em todas as cidades a cópia deste edito que agora enviamos, para que os judeus possam viver segundo as suas leis.",
+   "np": 1
+  },
+  {
+   "v": "12y",
+   "t": "Deveis ajudá-los, para que possam defender-se dos que os atacarem no tempo da tribulação, no dia catorze do décimo segundo mês, que se chama Adar."
+  },
+  {
+   "v": "12z",
+   "t": "Porque Deus todo-poderoso mudou para eles em alegria este dia, que estava destinado à ruína do povo escolhido."
+  },
+  {
+   "v": "12aa",
+   "t": "Por isso também vós, entre os vossos dias de festa, tende este dia por insigne e celebrai-o com toda a alegria,"
+  },
+  {
+   "v": "12bb",
+   "t": "para que, agora e no futuro, ele seja a salvação para nós e para os persas que nos são fiéis, e para os que nos armam ciladas, uma lembrança da sua perdição."
+  },
+  {
+   "v": "12cc",
+   "t": "Toda cidade ou província que não quiser participar desta festa pereça, na ira, pelo fogo e pela espada; e seja destruída de tal modo que fique para sempre não só inacessível aos homens, mas odiosa até às feras e às aves. Passai bem.",
+   "np": 1
+  },
+  {
+   "v": 13,
+   "t": "Uma cópia do escrito devia ser promulgada como lei em cada província e dada a conhecer a todos os povos, para que os judeus estivessem preparados para aquele dia, para se vingarem dos seus inimigos.",
+   "np": 1
+  },
+  {
+   "v": 14,
+   "t": "Os mensageiros, montados nos cavalos velozes do serviço real, partiram às pressas, impelidos pela ordem do rei; e o decreto foi promulgado na cidadela de Susa."
+  },
+  {
+   "s": "A alegria dos judeus"
+  },
+  {
+   "v": 15,
+   "t": "Mardoqueu saiu da presença do rei com uma veste real de púrpura violeta e de linho branco, uma grande coroa de ouro e um manto de linho fino e de púrpura; e a cidade de Susa gritava de alegria e se regozijava."
+  },
+  {
+   "v": 16,
+   "t": "Para os judeus houve luz e alegria, júbilo e honra."
+  },
+  {
+   "v": 17,
+   "t": "Em cada província e em cada cidade, em todo lugar aonde chegavam a ordem do rei e o seu decreto, havia alegria e júbilo para os judeus, banquetes e dias de festa. E muitos dentre os povos da terra se fizeram judeus, porque o temor dos judeus caíra sobre eles."
+  }
+ ],
+ "notas": [
+  {
+   "id": "n01",
+   "v": 10,
+   "texto": "Os termos persas que designam esses cavalos são de sentido incerto.",
+   "origem": "projeto antigo"
+  },
+  {
+   "id": "n02",
+   "v": 11,
+   "texto": "Nota do tradutor: O novo decreto retoma, palavra por palavra, os termos do decreto de Amã (3,13), agora voltados contra os agressores: exterminar, matar e aniquilar, com crianças e mulheres, e saquear. Alguns entendem que as crianças e mulheres são as dos próprios judeus, a quem se permite defender a família. O texto não é atenuado: o livro narra, com a linguagem da guerra antiga, a inversão da sorte de um povo condenado ao extermínio.",
+   "origem": "projeto antigo"
+  },
+  {
+   "id": "n03",
+   "v": "12a",
+   "texto": "Os versículos 12a–12b resumem, segundo o grego, o que foi dito em 8,11–12.",
+   "origem": "projeto antigo"
+  },
+  {
+   "id": "n04",
+   "v": "12b",
+   "texto": "Dia catorze: assim a Nova Vulgata aqui e em 8,12y; o hebraico diz dia treze (8,12; 9,1).",
+   "origem": "projeto antigo"
+  },
+  {
+   "id": "n05",
+   "v": "12c",
+   "texto": "Os versículos 12c–12cc trazem, segundo o grego, o texto do segundo decreto (16,1–24 na antiga Vulgata).",
+   "origem": "projeto antigo"
+  },
+  {
+   "id": "n06",
+   "v": "12n",
+   "texto": "Macedônio: no grego, Amã é um estrangeiro que trama entregar o império persa aos macedônios (8,12r), o que reflete a época em que o texto grego foi escrito, depois de Alexandre Magno.",
+   "origem": "projeto antigo"
+  },
+  {
+   "id": "n07",
+   "v": "12t",
+   "texto": "Filhos do Deus altíssimo: no texto grego, é o próprio rei persa quem reconhece o Deus de Israel.",
+   "origem": "projeto antigo"
+  }
+ ],
+ "comentarios": {}
+}

@@ -1,0 +1,99 @@
+{
+ "livro": "ester",
+ "cap": 10,
+ "estado": "em preparo",
+ "atualizado": "2026-12-22",
+ "trechos": [
+  {
+   "id": "1",
+   "titulo": "A grandeza de Mardoqueu",
+   "de": 1
+  },
+  {
+   "id": "2",
+   "titulo": "A explicação do sonho de Mardoqueu",
+   "de": "3a"
+  }
+ ],
+ "texto": [
+  {
+   "s": "A grandeza de Mardoqueu"
+  },
+  {
+   "v": 1,
+   "t": "O rei Assuero impôs tributo à terra firme e às ilhas do mar."
+  },
+  {
+   "v": 2,
+   "t": "Todos os feitos do seu poder e da sua força, e a descrição exata da grandeza a que o rei elevou Mardoqueu, não estão escritos no livro dos Anais dos reis da Média e da Pérsia?"
+  },
+  {
+   "v": 3,
+   "t": "Pois o judeu Mardoqueu era o segundo depois do rei Assuero, grande entre os judeus e querido pela multidão dos seus irmãos; procurava o bem do seu povo e falava pela paz de toda a sua descendência."
+  },
+  {
+   "s": "A explicação do sonho de Mardoqueu"
+  },
+  {
+   "v": "3a",
+   "t": "E Mardoqueu disse a todos: Foi Deus quem fez essas coisas!"
+  },
+  {
+   "v": "3b",
+   "t": "Pois Mardoqueu se lembrou do sonho que tinha tido, que significava essas mesmas coisas; e nada dele deixou de se cumprir."
+  },
+  {
+   "v": "3c",
+   "t": "A pequena fonte que se tornou um rio, e a luz, e o sol, e as águas abundantes: a fonte e o rio são Ester, que o rei tomou por esposa e quis que fosse rainha;"
+  },
+  {
+   "v": "3d",
+   "t": "os dois dragões somos eu e Amã;"
+  },
+  {
+   "v": "3e",
+   "t": "as nações que se tinham reunido são as que tentaram apagar o nome dos judeus;"
+  },
+  {
+   "v": "3f",
+   "t": "e o meu povo, isto é, Israel, são os que clamaram ao Senhor; e o Senhor salvou o seu povo, livrou-nos de todos os males e fez grandes sinais e prodígios, como nunca se fizeram entre as nações."
+  },
+  {
+   "v": "3g",
+   "t": "Ele determinou que houvesse duas sortes: uma para o povo de Deus e outra para todas as nações."
+  },
+  {
+   "v": "3h",
+   "t": "E as duas sortes chegaram à hora e ao dia do julgamento, diante de Deus, para todas as nações."
+  },
+  {
+   "v": "3i",
+   "t": "E Deus se lembrou do seu povo e fez justiça à sua herança."
+  },
+  {
+   "v": "3k",
+   "t": "Esses dias do mês de Adar, o dia catorze e o dia quinze desse mês, serão celebrados como dias de reunião, de júbilo e de alegria diante de Deus, de geração em geração, para sempre, no povo de Israel."
+  }
+ ],
+ "notas": [
+  {
+   "id": "n01",
+   "v": "3a",
+   "texto": "Os versículos 3a–3k (10,4–13 na antiga Vulgata) explicam, segundo o grego, o sonho do início do livro (1,1a–1k).",
+   "origem": "projeto antigo"
+  },
+  {
+   "id": "n02",
+   "v": "3g",
+   "texto": "Duas sortes: jogo com a palavra pur, sorte, de onde vem o nome da festa. A sorte lançada por Amã (3,7) foi mudada por Deus.",
+   "origem": "projeto antigo"
+  },
+  {
+   "id": "n03",
+   "v": "3k",
+   "texto": "O grego termina com uma nota sobre a tradução desta carta de Purim, levada ao Egito no reinado de Ptolomeu e Cleópatra (11,1 na antiga Vulgata); a Nova Vulgata não a traz.",
+   "origem": "projeto antigo"
+  }
+ ],
+ "comentarios": {}
+}

@@ -1,0 +1,87 @@
+{
+ "livro": "ester",
+ "cap": 6,
+ "estado": "em preparo",
+ "atualizado": "2026-12-22",
+ "trechos": [
+  {
+   "id": "1",
+   "titulo": "Mardoqueu é honrado pelo rei",
+   "de": 1
+  }
+ ],
+ "texto": [
+  {
+   "s": "Mardoqueu é honrado pelo rei"
+  },
+  {
+   "v": 1,
+   "t": "Naquela noite o rei não conseguia dormir, e mandou trazer o livro das Memórias, os Anais; e foram lidos diante do rei."
+  },
+  {
+   "v": 2,
+   "t": "Encontrou-se escrito ali como Mardoqueu tinha denunciado Bagatã e Tares, dois eunucos do rei, guardas da entrada, que tinham procurado atentar contra o rei Assuero."
+  },
+  {
+   "v": 3,
+   "t": "O rei perguntou: Que honra e que distinção se deu a Mardoqueu por isso? Os jovens que serviam o rei responderam: Nada se fez por ele.",
+   "np": 1
+  },
+  {
+   "v": 4,
+   "t": "O rei perguntou: Quem está no pátio? Ora, Amã acabava de entrar no pátio exterior do palácio do rei, para pedir ao rei que mandasse pendurar Mardoqueu na forca que ele lhe tinha preparado."
+  },
+  {
+   "v": 5,
+   "t": "Os jovens do rei lhe responderam: É Amã, que está no pátio. O rei disse: Que entre."
+  },
+  {
+   "v": 6,
+   "t": "Amã entrou, e o rei lhe perguntou: Que se deve fazer ao homem a quem o rei deseja honrar? Amã pensou consigo: A quem o rei desejaria honrar mais do que a mim?",
+   "np": 1
+  },
+  {
+   "v": 7,
+   "t": "E Amã respondeu ao rei: Para o homem a quem o rei deseja honrar,"
+  },
+  {
+   "v": 8,
+   "t": "tragam uma veste real que o rei já tenha usado e um cavalo que o rei tenha montado, e em cuja cabeça se tenha posto uma coroa real;"
+  },
+  {
+   "v": 9,
+   "t": "entreguem-se a veste e o cavalo a um dos príncipes mais nobres do rei; vistam com ela o homem a quem o rei deseja honrar e o levem a cavalo pela praça da cidade, proclamando diante dele: Assim se faz ao homem a quem o rei deseja honrar."
+  },
+  {
+   "v": 10,
+   "t": "Então o rei disse a Amã: Depressa, toma a veste e o cavalo, como disseste, e faze assim ao judeu Mardoqueu, que está sentado à porta do rei. Não omitas nada de tudo o que disseste.",
+   "np": 1
+  },
+  {
+   "v": 11,
+   "t": "Amã tomou a veste e o cavalo, vestiu Mardoqueu e o levou a cavalo pela praça da cidade, proclamando diante dele: Assim se faz ao homem a quem o rei deseja honrar."
+  },
+  {
+   "v": 12,
+   "t": "Depois Mardoqueu voltou à porta do rei, e Amã correu para casa, de luto e com a cabeça coberta.",
+   "np": 1
+  },
+  {
+   "v": 13,
+   "t": "Amã contou a Zares, sua mulher, e a todos os seus amigos tudo o que lhe tinha acontecido. Os seus sábios e Zares, sua mulher, lhe disseram: Se Mardoqueu, diante de quem começaste a cair, é da raça dos judeus, não prevalecerás contra ele; pelo contrário, certamente cairás diante dele."
+  },
+  {
+   "v": 14,
+   "t": "Ainda estavam falando com ele, quando chegaram os eunucos do rei e o levaram às pressas ao banquete que Ester tinha preparado."
+  }
+ ],
+ "notas": [
+  {
+   "id": "n01",
+   "v": 8,
+   "texto": "Em cuja cabeça: a do cavalo, que nos relevos da Assíria e da Pérsia aparece com um penacho em forma de coroa. A Nova Vulgata entende que a coroa é posta na cabeça do homem.",
+   "origem": "projeto antigo"
+  }
+ ],
+ "comentarios": {}
+}
