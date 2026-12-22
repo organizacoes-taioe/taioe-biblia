@@ -206,7 +206,7 @@
   },
   {
    "v": "12cc",
-   "t": "Toda cidade ou província que não quiser participar desta festa pereça, na ira, pelo fogo e pela espada; e seja destruída de tal modo que fique para sempre não só inacessível aos homens, mas odiosa até às feras e às aves. Passai bem.",
+   "t": "Toda cidade ou província que não quiser participar desta festa pereça, na ira, pela espada e pelo fogo; e seja destruída de tal modo que fique para sempre não só inacessível aos homens, mas odiosa até às feras e às aves. Passai bem.",
    "np": 1
   },
   {
@@ -237,45 +237,24 @@
  "notas": [
   {
    "id": "n01",
-   "v": 10,
-   "texto": "Os termos persas que designam esses cavalos são de sentido incerto.",
-   "origem": "projeto antigo"
+   "v": 11,
+   "apos": "saquear os seus bens",
+   "texto": "Nota do tradutor: o decreto retoma, palavra por palavra, os termos do decreto de Amã (3,13), agora voltados contra os que atacassem os judeus.",
+   "origem": "revista do projeto antigo: só o que situa, sem explicar"
   },
   {
    "id": "n02",
-   "v": 11,
-   "texto": "Nota do tradutor: O novo decreto retoma, palavra por palavra, os termos do decreto de Amã (3,13), agora voltados contra os agressores: exterminar, matar e aniquilar, com crianças e mulheres, e saquear. Alguns entendem que as crianças e mulheres são as dos próprios judeus, a quem se permite defender a família. O texto não é atenuado: o livro narra, com a linguagem da guerra antiga, a inversão da sorte de um povo condenado ao extermínio.",
-   "origem": "projeto antigo"
+   "v": "12b",
+   "apos": "dia catorze",
+   "texto": "Os trechos com letra dizem dia catorze (também em 8,12y); as partes hebraicas, dia treze (8,12; 9,1).",
+   "origem": "revista do projeto antigo: resolve o estranhamento do leitor"
   },
   {
    "id": "n03",
-   "v": "12a",
-   "texto": "Os versículos 12a–12b resumem, segundo o grego, o que foi dito em 8,11–12.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n04",
-   "v": "12b",
-   "texto": "Dia catorze: assim a Nova Vulgata aqui e em 8,12y; o hebraico diz dia treze (8,12; 9,1).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n05",
-   "v": "12c",
-   "texto": "Os versículos 12c–12cc trazem, segundo o grego, o texto do segundo decreto (16,1–24 na antiga Vulgata).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n06",
    "v": "12n",
-   "texto": "Macedônio: no grego, Amã é um estrangeiro que trama entregar o império persa aos macedônios (8,12r), o que reflete a época em que o texto grego foi escrito, depois de Alexandre Magno.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n07",
-   "v": "12t",
-   "texto": "Filhos do Deus altíssimo: no texto grego, é o próprio rei persa quem reconhece o Deus de Israel.",
-   "origem": "projeto antigo"
+   "apos": "macedônio",
+   "texto": "Nas partes hebraicas, Amã é agagita (3,1). Este trecho, escrito depois de Alexandre Magno, faz dele um macedônio, do povo que tomou o império dos persas.",
+   "origem": "revista do projeto antigo"
   }
  ],
  "comentarios": {}

@@ -68,7 +68,7 @@
   },
   {
    "v": 13,
-   "t": "Amã contou a Zares, sua mulher, e a todos os seus amigos tudo o que lhe tinha acontecido. Os seus sábios e Zares, sua mulher, lhe disseram: Se Mardoqueu, diante de quem começaste a cair, é da raça dos judeus, não prevalecerás contra ele; pelo contrário, certamente cairás diante dele."
+   "t": "Amã contou a Zares, sua mulher, e a todos os seus amigos tudo o que lhe tinha acontecido. Os seus sábios e Zares, sua mulher, lhe disseram: Se Mardoqueu, diante de quem começaste a cair, é da descendência dos judeus, não prevalecerás contra ele; pelo contrário, certamente cairás diante dele."
   },
   {
    "v": 14,
@@ -79,8 +79,9 @@
   {
    "id": "n01",
    "v": 8,
-   "texto": "Em cuja cabeça: a do cavalo, que nos relevos da Assíria e da Pérsia aparece com um penacho em forma de coroa. A Nova Vulgata entende que a coroa é posta na cabeça do homem.",
-   "origem": "projeto antigo"
+   "apos": "coroa real",
+   "texto": "A coroa é posta na cabeça do cavalo: nos relevos da Assíria e da Pérsia, os cavalos do rei aparecem com um penacho em forma de coroa.",
+   "origem": "revista do projeto antigo: sai a variante da Nova Vulgata"
   }
  ],
  "comentarios": {}

@@ -21,7 +21,7 @@
   },
   {
    "v": 1,
-   "t": "O rei Assuero impôs tributo à terra firme e às ilhas do mar."
+   "t": "O rei Assuero impôs tributo à terra e às ilhas do mar."
   },
   {
    "v": 2,
@@ -72,27 +72,23 @@
   },
   {
    "v": "3k",
-   "t": "Esses dias do mês de Adar, o dia catorze e o dia quinze desse mês, serão celebrados como dias de reunião, de júbilo e de alegria diante de Deus, de geração em geração, para sempre, no povo de Israel."
+   "t": "Esses dias do mês de Adar, o dia catorze e o dia quinze desse mês, serão celebrados como dias de reunião, de júbilo e de alegria diante de Deus, ao longo das vossas gerações, no povo de Israel."
   }
  ],
  "notas": [
   {
    "id": "n01",
-   "v": "3a",
-   "texto": "Os versículos 3a–3k (10,4–13 na antiga Vulgata) explicam, segundo o grego, o sonho do início do livro (1,1a–1k).",
-   "origem": "projeto antigo"
+   "v": "3b",
+   "apos": "sonho que tinha tido",
+   "texto": "O sonho está no início do livro (1,1a-1k).",
+   "origem": "revista do projeto antigo"
   },
   {
    "id": "n02",
    "v": "3g",
-   "texto": "Duas sortes: jogo com a palavra pur, sorte, de onde vem o nome da festa. A sorte lançada por Amã (3,7) foi mudada por Deus.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": "3k",
-   "texto": "O grego termina com uma nota sobre a tradução desta carta de Purim, levada ao Egito no reinado de Ptolomeu e Cleópatra (11,1 na antiga Vulgata); a Nova Vulgata não a traz.",
-   "origem": "projeto antigo"
+   "apos": "duas sortes",
+   "texto": "A sorte lembra o pur lançado por Amã (3,7), de onde vem o nome da festa de Purim.",
+   "origem": "revista do projeto antigo"
   }
  ],
  "comentarios": {}
