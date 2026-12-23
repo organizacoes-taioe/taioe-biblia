@@ -1,0 +1,4 @@
+# Pistas (ori-siriaco)
+
+- Afraates, Demonstração 5 (Das guerras: «os filhos de Shmuni», Eleazar e Nicanor?) e Demonstrações 13 e 21 (os Macabeus; Daniel e os mártires): ver os arquivos acima, se achados; Efrém (Hinos contra as heresias, Comentário a Daniel) e Jacó de Sarug, Homilias sobre os Macabeus (há homilia «sobre os mártires Macabeus» atribuída a Jacó de Sarug e a Efrém, em edição de Bedjan; não consta do Digital Syriac Corpus): só pista (indicação de memória, a conferir).
+- Tradição siríaca da mãe dos sete: Shmuni (também Shmuni-Hannah), com festa dos Macabeus em 1.º de agosto e na liturgia siríaca; Atos dos Macabeus em siríaco (Martírio de Shmuni e seus filhos): fora do corpus; autores fora da comunhão com Roma (Dionísio bar Salibi, Bar Hebreu, Moisés bar Kefa, Timóteo II) e a Crônica de Zuqnin: só pista (indicação de memória, a conferir).

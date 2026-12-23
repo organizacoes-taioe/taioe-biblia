@@ -1,0 +1,16 @@
+# Orígenes de Alexandria: passagens sobre II Macabeus
+- Autor: Orígenes de Alexandria (c. 185–253)
+- Obra: De oratione
+- Passagem: 2 Mc 15 (passagens que citam ou recordam o livro; capítulo atribuído por palavra-chave ou citação da LXX, a conferir; numeração da nossa tradução = Nova Vulgata)
+- Edição: PG 11–17 (marcas «NN.xxx» no texto = coluna)
+- Fonte: https://khazarzar.skeptik.net/pgm/PG_Migne/Origenes_PG%2011-17/De%20oratione.pdf (se o site estiver fora do ar: cópia do Wayback Machine: http://web.archive.org/web/2024/http://khazarzar.skeptik.net/pgm/PG_Migne/Origenes_PG%2011-17/De%20oratione.pdf)
+- Cobre: aproximado: só 1 trecho(s) em que as obras citam ou recordam este capítulo (janelas em volta da palavra-chave ou da citação da LXX; não é comentário contínuo)
+- Oriental: sim
+- Língua: grc
+- Baixado: 2026-12-23, por pesquisa/ferramentas/base/2mc-gregos-origenes.py
+
+> Passagens de máquina: a janela em volta de cada ocorrência (entre «[…]» quando o corte é no meio da frase), achada por nome (Μακκαβαῖοι, Ἐλεάζαρ, Σαλαμωνή, Ἡλιόδωρος, Ἰάσων, Μενέλαος, Ὀνίας, Ῥαζίς, Νικάνωρ, Ναφθαρ), por frase típica (ἐξ οὐκ ὄντων 7,28; ὑπὲρ νεκρῶν εὔχεσθαι 12,43-45; Ὀνίας e Ἱερεμίας 15,12-16; Ἱερεμίας esconde a tenda e a arca 2,4-8; ἀναβίωσις αἰώνιος 7,9; ἀνδρείως μεταλλάξαι 6,28) ou por citação da LXX de II Macabeus. Nenhum Padre grego comentou II Macabeus seguidamente: são citações, alusões (e, no cap. 12, passagens sobre a oração e a oferenda pelos mortos, que NÃO citam 2 Mc 12 necessariamente: são o tema) e homilias sobre os sete irmãos e Eleazar (essas, quando inteiras, vão em arquivos «obra inteira»). Texto da «Ψηφιακή Πατρολογία» (Univ. do Egeu) da PG, domínio público; as marcas numéricas («5.118», «29.395») são páginas/colunas da edição; hifens e espaços no meio de palavras são da digitação. O capítulo é aproximado, atribuído pelo conteúdo, e pode estar errado. Cuidado: Judas Macabeu, Matatias, Antíoco, Nicanor, Górgias, Timóteo e Lísias aparecem também em I Macabeus; o que não tem sinal claro de 2 Mc foi descartado e contado nas pistas do cap. 1 (reconferir na PG). «Os Macabeus» dos Padres são quase sempre 2 Mc 6-7. Numeração: a nossa tradução segue o grego, com os versículos da Nova Vulgata.
+
+**[De oratione, ~pág./col. ?; achado por citação da LXX]**
+
+πόροι 25%). 11 αὐτὸν ὑπεροχὴν, καὶ προ τείνοντος «τὴν δεξιὰν» παραδιδόντος τε «τῷ Ἰούδᾳ ῥομφαίαν χρυ σῆν,» ᾧ ἐμαρτύρει ἄλλος ἅγιος προκεκοιμημένος λέγων· «οὗτός ἐστιν ὁ προσευχόμενος πολλὰ περὶ τοῦ λαοῦ καὶ τῆς ἁγίας πόλεως, Ἱερεμίας ὁ τοῦ θεοῦ προφήτης.» 11.2 καὶ γὰρ ἄτοπον, τῆς γνώσεως «δι' ἐσόπτρου» καὶ «ἐν αἰνίγματι» ἐπὶ τοῦ παρόντος τοῖς ἀξίοις φανερουμένης «τότε δὲ πρόσωπον πρὸς πρόσωπον» ἀποκαλυπτομένης, μὴ τὸ ἀνάλογον καὶ ἐπὶ τῶν λοιπῶν ἀρετῶν νοεῖν, <τό>τε κυρίως τῶν προπαρεσκευασμένων ἐν τῷ βίῳ τούτῳ τελειουμένων. μία δὲ κυριωτάτη τῶν ἀρετῶν κατὰ τὸν θεῖον λόγον ἐστὶν ἡ πρὸς τὸν πλησίον ἀγάπη· ἣν πολλῷ μᾶλλον προσεῖναι τοῖς προκεκοιμημένοις ἁγίοις πρὸς τοὺς ἐν βίῳ ἀγωνιζομένους ἀναγκαῖον νοεῖν παρὰ τοὺς ἐν τῇ ἀνθρωπίνῃ ἀσθε νείᾳ τυγχάνοντας καὶ συναγωνιζομένους τοῖς ὑποδεεστέροις, οὐ μόνον ἐνταῦθα τοῦ «εἰ πάσχει μέλος ἓν, συμπάσχει πάντα τὰ μέλη· καὶ εἰ δοξάζεται μέλος ἓν, συγχαίρει πάντα τὰ μέλη» τοῖς φιλαδέλφοις ἐγγινομένου· πρέπον γάρ ἐστι καὶ τῇ τῶν ἔξω τῆς παρούσης ζωῆς ἀγάπῃ λέγειν· «ἡ μέριμνα πασῶν τῶν ἐκκλησιῶν.

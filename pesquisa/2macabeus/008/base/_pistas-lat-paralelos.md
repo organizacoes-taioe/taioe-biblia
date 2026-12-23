@@ -1,0 +1,4 @@
+# Pistas (lat-paralelos)
+
+- 2 Mc 8 ≈ 1macabeus 3: 8,8-36 (Nicanor e Górgias vencidos; 1 Mc 3,38–4,25) — passagem paralela do outro livro; não copiar a base de lá, mas ver 1macabeus/003/base/; já tem 5 arquivo(s) latinos/medievais (comestor-historia-scholastica-i-machabaeorum, dionisio-cartuxo-enarratio-in-i-machabaeorum, lapide-commentaria-in-i-machabaeorum, medievais-passagens-sobre-1macabeus, rabano-commentaria-in-libros-machabaeorum-i)
+- 2 Mc 8 ≈ 1macabeus 4: 8,8-36 (Nicanor e Górgias vencidos; 1 Mc 3,38–4,25) — passagem paralela do outro livro; não copiar a base de lá, mas ver 1macabeus/004/base/; já tem 7 arquivo(s) latinos/medievais (comestor-historia-scholastica-i-machabaeorum, dionisio-cartuxo-enarratio-in-i-machabaeorum, jeronimo-passagens-sobre-1macabeus, lapide-commentaria-in-i-machabaeorum, medievais-passagens-sobre-1macabeus, rabano-commentaria-in-libros-machabaeorum-i…)

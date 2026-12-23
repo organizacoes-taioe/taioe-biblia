@@ -1,0 +1,3 @@
+# Ausentes (mod-liturgia)
+
+- Liturgia: 2 Mc 2 não é lido na Missa (Lecionário de 1981: só 2 Mc 1, 2, 4 e 6 na 33.ª semana do Tempo Comum e nas Missas rituais/diversas; Felix Just).
