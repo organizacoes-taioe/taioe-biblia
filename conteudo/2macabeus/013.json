@@ -1,0 +1,72 @@
+{
+ "livro": "2macabeus",
+ "cap": 13,
+ "estado": "em revisão",
+ "atualizado": "2026-12-23",
+ "trechos": [
+  {"id": "1", "titulo": "A morte de Menelau", "de": 1},
+  {"id": "2", "titulo": "A vitória de Judas perto de Modin", "de": 9},
+  {"id": "3", "titulo": "Antíoco Eupátor faz a paz", "de": 18}
+ ],
+ "texto": [
+  {"s": "A morte de Menelau"},
+  {"v": 1, "t": "No ano cento e quarenta e nove, os homens de Judas souberam que Antíoco Eupátor vinha com uma multidão contra a Judeia,"},
+  {"v": 2, "t": "e com ele Lísias, o seu tutor e encarregado do governo, cada um com um exército grego de cento e dez mil soldados de infantaria, cinco mil e trezentos cavaleiros, vinte e dois elefantes e trezentos carros armados de foices."},
+  {"v": 3, "t": "Menelau também se juntou a eles e, com muita hipocrisia, incitava Antíoco, não pela salvação da pátria, mas na esperança de ser restabelecido no cargo."},
+  {"v": 4, "t": "Mas o Rei dos reis excitou a cólera de Antíoco contra aquele criminoso; e, como Lísias mostrou que ele era a causa de todos os males, o rei mandou levá-lo a Bereia e executá-lo, segundo o costume daquele lugar."},
+  {"v": 5, "t": "Há ali uma torre de cinquenta côvados cheia de cinza, com um dispositivo giratório que de todos os lados despenha na cinza."},
+  {"v": 6, "t": "Ali todos empurram para a morte o culpado de sacrilégio ou de outros crimes extraordinários."},
+  {"v": 7, "t": "Foi desse modo que morreu o transgressor Menelau, sem ter nem mesmo sepultura na terra;"},
+  {"v": 8, "t": "e com toda a justiça: como cometera muitos pecados contra o altar, cujo fogo e cinza eram santos, encontrou a morte na cinza."},
+  {"s": "A vitória de Judas perto de Modin"},
+  {"v": 9, "t": "O rei, com sentimentos bárbaros, vinha para mostrar aos judeus coisas piores do que as que tinham acontecido no tempo do seu pai."},
+  {"v": 10, "t": "Ao saber disso, Judas mandou ao povo que invocasse o Senhor dia e noite, para que, como em outras ocasiões, também agora os socorresse,"},
+  {"v": 11, "t": "a eles que estavam para ser privados da Lei, da pátria e do templo santo, e não permitisse que o povo, que havia pouco começara a respirar, caísse nas mãos das nações blasfemas."},
+  {"v": 12, "t": "Todos juntos fizeram isso e suplicaram ao Senhor misericordioso com lágrimas, jejuns e prostrações, durante três dias sem parar; então Judas os animou e mandou que se preparassem.", "np": 1},
+  {"v": 13, "t": "Depois, reunido à parte com os anciãos, decidiu sair e resolver a questão com o auxílio de Deus, antes que o exército do rei invadisse a Judeia e se apoderasse da cidade."},
+  {"v": 14, "t": "Confiando a decisão ao Criador do mundo, exortou os seus a combater com valentia até a morte pelas leis, pelo templo, pela cidade, pela pátria e pelas instituições, e acampou perto de Modin."},
+  {"v": 15, "t": "Deu aos seus como senha Vitória de Deus e, com os jovens mais valentes, atacou de noite a tenda do rei no acampamento; matou cerca de dois mil homens e trespassou o maior dos elefantes com o homem que estava na torre."},
+  {"v": 16, "t": "Por fim, encheram o acampamento de medo e de confusão, e retiraram-se vitoriosos."},
+  {"v": 17, "t": "Quando o dia começava a raiar, estava tudo terminado, graças à proteção do Senhor, que o assistia."},
+  {"s": "Antíoco Eupátor faz a paz"},
+  {"v": 18, "t": "O rei, tendo provado a audácia dos judeus, tentou tomar as posições por meio de estratagemas."},
+  {"v": 19, "t": "Avançou contra Bet-Sur, fortaleza bem defendida dos judeus; mas era repelido, atacava, era derrotado."},
+  {"v": 20, "t": "Judas mandava aos sitiados o que era necessário."},
+  {"v": 21, "t": "Mas Rodoco, um dos soldados judeus, revelou os segredos aos inimigos; procuraram-no, prenderam-no e o encarceraram."},
+  {"v": 22, "t": "O rei negociou de novo com os de Bet-Sur: deu-lhes a mão direita, recebeu a deles, retirou-se;", "np": 1},
+  {"v": 23, "t": "atacou os homens de Judas e foi vencido; soube que Filipe, que ficara à frente do governo em Antioquia, se tinha revoltado, e ficou desconcertado; apelou aos judeus, submeteu-se e jurou respeitar todos os seus direitos; reconciliou-se com eles, ofereceu um sacrifício, honrou o templo e foi generoso com o lugar santo;"},
+  {"v": 24, "t": "acolheu bem o Macabeu e deixou Hegemônides como governador desde Ptolemaida até a terra dos gerrênios."},
+  {"v": 25, "t": "Foi a Ptolemaida, onde os habitantes estavam descontentes com o tratado; indignavam-se muito e queriam anular os acordos."},
+  {"v": 26, "t": "Lísias subiu à tribuna, defendeu o tratado como pôde, convenceu-os, acalmou-os, tornou-os favoráveis e voltou para Antioquia. Assim se passaram a expedição do rei e a sua volta."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "quarenta e nove", "texto": "Ano cento e quarenta e nove: 163 a.C.", "origem": "revista do projeto antigo (sem a remissão a 1 Macabeus)"},
+  {"id": "n02", "v": 4, "apos": "Bereia", "texto": "Bereia é Alepo, na Síria.", "origem": "projeto antigo"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "morte-na-cinza",
+     "titulo": "Menelau morre na cinza: pelo que se peca, por isso se é castigado",
+     "versiculos": [4, 5, 6, 7, 8],
+     "itens": [
+      {"id": "lapide-2mc-13-6-8-a-pena-que-corresponde-ao-pecado", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao Segundo Livro dos Macabeus (Commentaria in librum secundum Machabaeorum)", "passagem": "cap. 13, sobre o v. 6 (Vulgata) (Lyon, Pelagaud, t. II (OCR do archive.org, letras corrigidas nos erros evidentes e o texto da Vulgata abreviado; não conferido na imagem); Lápide numera pela Vulgata)", "texto": "Vê aqui a pena justa e conveniente, de talião, que Deus vingador infligiu a Menelau: mandou sepultá-lo e cobri-lo de cinzas profanas, porque ele tinha espalhado as cinzas do altar de Deus e as tinha contaminado com os seus sacrilégios, como se diz expressamente no v. 8.", "link": "https://archive.org/details/commentariainscr02lapi", "original": "Vide hic justam congruamque talionis poenam a Deo vindice Menelao inflictam: fecit enim eum cineribus profanis obrui et sepeliri, eo quod ipse cineres altaris Dei dispersisset, et suis sacrilegiis contaminasset, uti expresse dicitur v. 8."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "rezar-antes-de-combater",
+     "titulo": "Rezar com fé e resistir ao inimigo logo no começo",
+     "versiculos": [10, 11, 12, 13, 14],
+     "itens": [
+      {"id": "lira-2mc-13-10-14-orar-e-resistir-no-comeco", "autor": "Nicolau de Lira", "sobre": "frade franciscano francês (c. 1270–1349), mestre em Paris, autor da *Postilla* literal à Bíblia inteira; não canonizado", "obra": "Postilla litteralis sobre o Segundo Livro dos Macabeus (Postilla super II Machabaeorum)", "passagem": "Comentário moral a 2 Mc 13,10-14 (Vg 13,10-14) (Biblia sacra cum glossa ordinaria et postilla Nicolai Lyrani, Veneza, 1603, t. 4 (OCR do archive.org; leitura reconstituída, não conferida na imagem))", "texto": "Pelo fato de Judas ter exortado o seu povo a buscar o auxílio divino com orações devotas, entende-se o bom prelado, que exorta o povo a ele confiado a resistir aos espíritos malignos pelo auxílio das orações, que procedem de uma fé firme (1 Pd 5). […] E pelo fato de Judas ter saído ao encontro do rei antes que entrasse na terra de Judá, entende-se que o bom combatente contra o demônio não deve permitir que ele entre na terra do coração pelo deleite ou pelo consentimento, mas repeli-lo no começo da tentação, segundo o dito do poeta: «Resiste no princípio: tarde se prepara o remédio». E em Tiago 4: «Resisti ao demônio, e ele fugirá de vós».", "link": "https://archive.org/details/bibliorumsacror04strauoft", "original": "Per hoc quod Judas monuit populum suum orationibus devotis auxilium quaerere divinum, significatur bonus praelatus, qui monet populum sibi subditum resistere spiritibus malignis per orationum suffragia, procedentium ex fide firma, 1 Petr. 5: [...] Per hoc autem quod Judas occurrit regi antequam intraret terram Judae, significatur quod bonus pugnator contra diabolum non debet permittere quod ingrediatur terram cordis per delectationem vel consensum, sed in principio tentationis ipsum repellere, secundum poeticum dictum: Principiis obsta, sero medicina paratur. Et Jacobi 4: Resistite diabolo, et fugiet a vobis."}
+     ]
+    }
+   ]
+  }
+ }
+}
