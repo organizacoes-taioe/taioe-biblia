@@ -13,17 +13,6 @@
 
 **[Supplementum q. 71 a. 1–2 (da pergunta do art. 2 em diante; inclui 2 Mc 12,43-46 no sed contra), OCR da edição Leonina t. XII]**
 
-meritorium alicui non solum considerata eius dispositione,
-sed etiam quantum ad aliquid consequens dispositionem
-vel statum eius, ut ex dictis * patet.
-Ad quartum dicendum quod auferre alicui quod sibi de-
-betur, hoc directe iustitiae repugnat. Sed dare aHquid ali-
-cui quod ei non debetur, hoc non est iustitiae contrarium,
-sed metas iustitiae excedit: est enim liberalitatis. Non
-autem posset aliquis laedi ex malis alterius nisi ahquid
-ei de suo subtraheretur. Et ideo non ita convenit quod
-aliquis puniatur pro peccatis alterius, sicut quod emolu-
-mentum percipiat ex bonis alterius.
 art. ii. utrum mortui possint luvari
 ex operibus vivorum
 IV SenLf dist. xv, qu. 11, art. 5, qu* 3, ad 2.

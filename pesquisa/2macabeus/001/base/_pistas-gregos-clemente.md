@@ -6,5 +6,5 @@
 - Ocorrências descartadas (Neemias sem sinal de 2 Mc 1-2 (livro de Neemias)): Stromata (1). Nada foi gravado; reconferir na PG se precisar.
 - Ocorrências descartadas (Nicanor sem contexto macabaico (o diácono de At 6 ou homônimo)): Protrepticus (1). Nada foi gravado; reconferir na PG se precisar.
 - Ocorrências descartadas (Timóteo sem contexto macabaico (o de Paulo)): Stromata (8); Paedagogus (1); Fragmenta (1). Nada foi gravado; reconferir na PG se precisar.
-- Ocorrências descartadas (frase de 2 Mc sem capítulo): Stromata (3). Nada foi gravado; reconferir na PG se precisar.
 - Ocorrências descartadas (Μενέλαος sem contexto (o de Homero e a tragédia)): Stromata (1); Paedagogus (1). Nada foi gravado; reconferir na PG se precisar.
+- Ocorrências descartadas (Ἰάσων sem contexto (Jasão dos Argonautas, Jasão de At 17, Rm 16)): Stromata (1). Nada foi gravado; reconferir na PG se precisar.

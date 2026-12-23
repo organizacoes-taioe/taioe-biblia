@@ -4,4 +4,3 @@
 - Ocorrências descartadas (Eleazar de outro contexto (filho de Aarão, genealogia, o elefante de 1 Mc 6, Lázaro)): Commentarii in evangelium Joannis (1). Nada foi gravado; reconferir na PG se precisar.
 - Ocorrências descartadas (Neemias sem sinal de 2 Mc 1-2 (livro de Neemias)): Epistula ad Africanum (1). Nada foi gravado; reconferir na PG se precisar.
 - Ocorrências descartadas (Timóteo sem contexto macabaico (o de Paulo)): De oratione (2); Contra Celsum (1); Commentarii in evangelium Joannis (3); Commentarium in evangelium Matthaei (1); Philocalia (1); Selecta in Psalmos (1). Nada foi gravado; reconferir na PG se precisar.
-- Ocorrências descartadas (frase de 2 Mc sem capítulo): Contra Celsum (4). Nada foi gravado; reconferir na PG se precisar.
