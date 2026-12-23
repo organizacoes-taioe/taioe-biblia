@@ -1,0 +1,36 @@
+{
+ "livro": "jo",
+ "cap": 10,
+ "estado": "em preparo",
+ "atualizado": "2026-12-23",
+ "trechos": [
+  {"id": "1", "titulo": "Jó: por que me tiraste do seio materno?", "de": 1}
+ ],
+ "texto": [
+  {"s": "Jó: por que me tiraste do seio materno?"},
+  {"v": 1, "l": ["Estou farto da minha vida;", "darei livre curso à minha queixa,", "falarei na amargura da minha alma."]},
+  {"v": 2, "l": ["Direi a Deus: Não me condenes;", "faze-me saber por que me acusas."], "np": 1},
+  {"v": 3, "l": ["Achas bom oprimir-me,", "desprezar a obra das tuas mãos", "e favorecer os planos dos ímpios?"]},
+  {"v": 4, "l": ["Tens olhos de carne?", "Vês as coisas como as vê o homem?"]},
+  {"v": 5, "l": ["São os teus dias como os dias de um mortal,", "e os teus anos como os de um homem,"]},
+  {"v": 6, "l": ["para que andes à procura da minha culpa", "e investigues o meu pecado,"]},
+  {"v": 7, "l": ["sabendo que não sou culpado", "e que ninguém pode livrar-me da tua mão?"]},
+  {"v": 8, "l": ["As tuas mãos me formaram e me fizeram", "inteiro, por todos os lados;", "e agora me destróis?"], "np": 1},
+  {"v": 9, "l": ["Lembra-te de que me fizeste como o barro;", "e agora me farás voltar ao pó?"]},
+  {"v": 10, "l": ["Não me derramaste como leite", "e me coalhaste como queijo?"]},
+  {"v": 11, "l": ["Vestiste-me de pele e de carne,", "teceste-me de ossos e de nervos."]},
+  {"v": 12, "l": ["Deste-me a vida e a tua misericórdia,", "e o teu cuidado guardou o meu espírito."]},
+  {"v": 13, "l": ["E, no entanto, escondias isto no teu coração;", "eu sei que era este o teu propósito:"], "np": 1},
+  {"v": 14, "l": ["se eu pecasse, tu me vigiarias", "e não me absolverias da minha culpa."]},
+  {"v": 15, "l": ["Se sou culpado, ai de mim!", "Se sou justo, não ouso levantar a cabeça,", "farto de vergonha e vendo a minha miséria."]},
+  {"v": 16, "l": ["Se me levanto, tu me caças como a um leão", "e voltas a mostrar contra mim o teu poder prodigioso."]},
+  {"v": 17, "l": ["Renovas contra mim as tuas testemunhas", "e aumentas a tua ira contra mim;", "tropas após tropas me atacam."]},
+  {"v": 18, "l": ["Por que me tiraste do seio materno?", "Eu teria morrido, sem que olho algum me visse;"], "np": 1},
+  {"v": 19, "l": ["seria como se nunca tivesse existido,", "levado do ventre para o túmulo."]},
+  {"v": 20, "l": ["Não são poucos os meus dias?", "Deixa-me, para que eu tenha um pouco de alívio,"]},
+  {"v": 21, "l": ["antes que eu parta, para não mais voltar,", "para a terra das trevas e da sombra da morte,"]},
+  {"v": 22, "l": ["terra de escuridão e de desordem,", "onde reina a sombra da morte,", "onde a própria luz é como a escuridão."]}
+ ],
+ "notas": [],
+ "comentarios": {}
+}

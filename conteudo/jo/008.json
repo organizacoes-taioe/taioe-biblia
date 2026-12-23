@@ -1,0 +1,36 @@
+{
+ "livro": "jo",
+ "cap": 8,
+ "estado": "em preparo",
+ "atualizado": "2026-12-23",
+ "trechos": [
+  {"id": "1", "titulo": "Primeiro discurso de Baldad", "de": 1}
+ ],
+ "texto": [
+  {"s": "Primeiro discurso de Baldad"},
+  {"v": 1, "t": "Então Baldad, o suíta, tomou a palavra e disse:"},
+  {"v": 2, "l": ["Até quando falarás assim,", "e as palavras da tua boca serão um vento impetuoso?"], "np": 1},
+  {"v": 3, "l": ["Pode Deus torcer o direito?", "Pode o Todo-Poderoso falsear a justiça?"]},
+  {"v": 4, "l": ["Se os teus filhos pecaram contra ele", "e ele os entregou ao poder da sua culpa,"]},
+  {"v": 5, "l": ["tu, se buscares a Deus", "e suplicares ao Todo-Poderoso,"]},
+  {"v": 6, "l": ["se fores puro e reto,", "ele logo velará por ti", "e restabelecerá a morada da tua justiça."]},
+  {"v": 7, "l": ["O teu começo terá sido pequeno,", "e o teu futuro será muito grande."]},
+  {"v": 8, "l": ["Interroga as gerações passadas", "e considera a experiência dos seus pais;"], "np": 1},
+  {"v": 9, "l": ["nós somos de ontem e não sabemos nada,", "pois os nossos dias sobre a terra são uma sombra."]},
+  {"v": 10, "l": ["Não te ensinarão eles e não te falarão,", "tirando as palavras do seu coração?"]},
+  {"v": 11, "l": ["Pode crescer o papiro fora do pântano?", "Pode o junco medrar sem água?"], "np": 1},
+  {"v": 12, "l": ["Ainda verde, sem que ninguém o corte,", "seca antes de qualquer outra erva."]},
+  {"v": 13, "l": ["Assim é o destino de todos os que esquecem a Deus;", "assim perece a esperança do ímpio."]},
+  {"v": 14, "l": ["A sua confiança é um fio frágil,", "a sua segurança, uma teia de aranha."]},
+  {"v": 15, "l": ["Apoia-se na sua casa, e ela não se mantém;", "agarra-se a ela, e ela não resiste."]},
+  {"v": 16, "l": ["Ele é como uma planta viçosa ao sol,", "que estende os rebentos pelo jardim,"]},
+  {"v": 17, "l": ["que entrelaça as raízes num monte de pedras", "e se agarra entre as rochas."]},
+  {"v": 18, "l": ["Se a arrancam do seu lugar,", "este a renega: Nunca te vi."]},
+  {"v": 19, "l": ["Esta é a alegria do seu caminho:", "do pó brotarão outros."]},
+  {"v": 20, "l": ["Deus não rejeita o homem íntegro", "nem dá a mão aos malfeitores."], "np": 1},
+  {"v": 21, "l": ["Ele ainda encherá de riso a tua boca,", "e os teus lábios de gritos de alegria."]},
+  {"v": 22, "l": ["Os que te odeiam serão cobertos de vergonha,", "e a tenda dos ímpios desaparecerá."]}
+ ],
+ "notas": [],
+ "comentarios": {}
+}
