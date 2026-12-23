@@ -1,224 +1,140 @@
 {
-  "livro": "2macabeus",
-  "cap": 7,
-  "estado": "em preparo",
-  "atualizado": "2026-12-23",
-  "trechos": [
+ "livro": "2macabeus",
+ "cap": 7,
+ "estado": "em preparo",
+ "atualizado": "2026-12-23",
+ "trechos": [
+  {"id": "1", "titulo": "O martírio dos sete irmãos", "de": 1},
+  {"id": "2", "titulo": "A mãe e o filho mais novo", "de": 20}
+ ],
+ "texto": [
+  {"s": "O martírio dos sete irmãos"},
+  {"v": 1, "t": "Aconteceu também que sete irmãos foram presos com a mãe, e o rei, torturando-os com chicotes e nervos de boi, queria obrigá-los a provar a carne de porco proibida."},
+  {"v": 2, "t": "Um deles, falando em nome de todos, disse: Que pretendes perguntar e saber de nós? Estamos prontos a morrer antes que transgredir as leis dos nossos pais."},
+  {"v": 3, "t": "O rei, furioso, mandou pôr ao fogo assadeiras e caldeirões."},
+  {"v": 4, "t": "Quando ficaram em brasa, ordenou que cortassem a língua daquele que tinha falado em nome dos outros, que lhe arrancassem o couro cabeludo e lhe cortassem as mãos e os pés, à vista dos outros irmãos e da mãe."},
+  {"v": 5, "t": "Estando ele completamente mutilado, mandou que o aproximassem do fogo, ainda respirando, e o fritassem na assadeira. Enquanto o vapor da assadeira se espalhava longamente, os outros, com a mãe, animavam-se mutuamente a morrer com coragem, dizendo:"},
+  {"v": 6, "t": "O Senhor Deus vê tudo e verdadeiramente tem compaixão de nós, como Moisés declarou no cântico que dá testemunho contra o povo, dizendo: Ele terá compaixão dos seus servos."},
+  {"v": 7, "t": "Morto o primeiro desse modo, levaram o segundo para o suplício; arrancaram-lhe a pele da cabeça com os cabelos e perguntaram-lhe: Vais comer, antes que o teu corpo seja torturado membro por membro?"},
+  {"v": 8, "t": "Ele respondeu na língua dos seus pais: Não! Por isso sofreu também os mesmos tormentos que o primeiro."},
+  {"v": 9, "t": "E, quando estava para dar o último suspiro, disse: Tu, malvado, nos tiras a vida presente, mas o Rei do mundo nos ressuscitará para uma vida eterna, a nós que morremos pelas suas leis."},
+  {"v": 10, "t": "Depois dele, torturaram o terceiro. Quando lhe pediram a língua, ele a pôs logo para fora e estendeu as mãos com coragem,"},
+  {"v": 11, "t": "e disse com nobreza: Do Céu recebi estes membros, e por causa das suas leis os desprezo, e dele espero recebê-los de novo."},
+  {"v": 12, "t": "O próprio rei e os que estavam com ele ficaram admirados com a coragem daquele jovem, que não fazia caso das dores."},
+  {"v": 13, "t": "Morto este, submeteram o quarto aos mesmos tormentos."},
+  {"v": 14, "t": "Estando para morrer, disse: É melhor morrer pela mão dos homens, esperando de Deus a promessa de ser ressuscitado por ele; mas para ti não haverá ressurreição para a vida."},
+  {"v": 15, "t": "Em seguida trouxeram o quinto e o torturaram.", "np": 1},
+  {"v": 16, "t": "Mas ele, olhando para o rei, disse: Tens poder sobre os homens, embora sejas mortal, e fazes o que queres; mas não penses que o nosso povo foi abandonado por Deus."},
+  {"v": 17, "t": "Espera um pouco, e verás o seu grande poder, como ele atormentará a ti e à tua descendência."},
+  {"v": 18, "t": "Depois dele trouxeram o sexto, que, estando para morrer, disse: Não te iludas: é por nossa culpa que sofremos isto, porque pecamos contra o nosso Deus; por isso nos aconteceram coisas espantosas."},
+  {"v": 19, "t": "Mas não penses que ficarás impune, tu que ousaste lutar contra Deus."},
+  {"s": "A mãe e o filho mais novo"},
+  {"v": 20, "t": "Mas extremamente admirável e digna de boa memória foi a mãe, que, vendo morrer os seus sete filhos num só dia, suportou tudo com coragem, pela esperança que tinha no Senhor."},
+  {"v": 21, "t": "Animava cada um deles na língua dos pais, cheia de nobres sentimentos, e, unindo à ternura de mulher uma coragem varonil, dizia-lhes:"},
+  {"v": 22, "t": "Não sei como aparecestes no meu ventre; não fui eu que vos dei o espírito e a vida, nem fui eu que organizei os membros de cada um de vós."},
+  {"v": 23, "t": "Por isso o Criador do mundo, que formou o homem no seu nascimento e deu origem a todas as coisas, vos devolverá na sua misericórdia o espírito e a vida, porque agora vos desprezais a vós mesmos por amor às suas leis."},
+  {"v": 24, "t": "Antíoco, julgando-se desprezado e suspeitando de insulto naquelas palavras, como o mais novo ainda estava vivo, não só procurava persuadi-lo com palavras, mas lhe prometia com juramentos torná-lo rico e feliz se abandonasse as tradições dos seus pais, fazê-lo seu amigo e confiar-lhe altos cargos."},
+  {"v": 25, "t": "Como o jovem não lhe dava nenhuma atenção, o rei chamou a mãe e exortou-a a aconselhar o rapaz a salvar a vida."},
+  {"v": 26, "t": "Depois de muita insistência dele, ela aceitou persuadir o filho."},
+  {"v": 27, "t": "Inclinou-se para ele e, zombando do cruel tirano, disse-lhe na língua dos pais: Filho, tem piedade de mim, que te trouxe nove meses no ventre, te amamentei três anos, te criei e te eduquei até esta idade, e te sustentei."},
+  {"v": 28, "t": "Peço-te, filho, que olhes para o céu e para a terra e, vendo tudo o que neles há, reconheças que Deus não os fez de coisas que existiam; e assim também foi feito o gênero humano."},
+  {"v": 29, "t": "Não temas este carrasco; mostra-te digno dos teus irmãos e aceita a morte, para que eu te recupere com os teus irmãos no tempo da misericórdia."},
+  {"v": 30, "t": "Ela ainda estava falando, quando o jovem disse: Que esperais? Não obedeço à ordem do rei, mas obedeço à ordem da Lei dada aos nossos pais por meio de Moisés."},
+  {"v": 31, "t": "E tu, que inventaste toda espécie de maldade contra os hebreus, não escaparás das mãos de Deus."},
+  {"v": 32, "t": "Nós sofremos por causa dos nossos pecados;"},
+  {"v": 33, "t": "e, se o nosso Senhor, que vive, se irritou por pouco tempo para nos repreender e corrigir, de novo se reconciliará com os seus servos."},
+  {"v": 34, "t": "Mas tu, ímpio e o mais infame de todos os homens, não te ensoberbeças em vão, embalado por vãs esperanças, levantando a mão contra os filhos do Céu;"},
+  {"v": 35, "t": "pois ainda não escapaste ao juízo do Deus todo-poderoso, que tudo vê."},
+  {"v": 36, "t": "Os nossos irmãos, depois de suportar um breve sofrimento, caíram, sob a aliança de Deus, para a vida eterna; e tu, pelo juízo de Deus, receberás o justo castigo da tua soberba."},
+  {"v": 37, "t": "Eu, como os meus irmãos, entrego o corpo e a vida pelas leis dos nossos pais, suplicando a Deus que logo se mostre propício à nossa nação e que tu, por meio de provações e castigos, reconheças que só ele é Deus;"},
+  {"v": 38, "t": "e que em mim e nos meus irmãos se detenha a ira do Todo-poderoso, que caiu com justiça sobre toda a nossa raça."},
+  {"v": 39, "t": "Enfurecido, o rei tratou este com mais crueldade ainda do que os outros, irritado com a zombaria."},
+  {"v": 40, "t": "Assim morreu também este, sem mancha, confiando plenamente no Senhor."},
+  {"v": 41, "t": "Por último, depois dos filhos, morreu a mãe."},
+  {"v": 42, "t": "Basta o que foi dito sobre os banquetes sacrílegos e as torturas extremas.", "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 6, "texto": "É o cântico de Moisés, em Deuteronômio 32,36.", "origem": "revista do projeto antigo"},
+  {"id": "n02", "v": 8, "apos": "pais", "texto": "Na língua dos seus pais: em hebraico ou em aramaico.", "origem": "projeto antigo"},
+  {"id": "n03", "v": 9, "texto": "É uma das afirmações mais claras da ressurreição no Antigo Testamento. Por isso a Igreja lê este trecho (7,1-2.9-14) no 32º domingo do Tempo Comum, ano C, com o Evangelho em que Jesus responde aos saduceus sobre a ressurreição (Lucas 20,27-38).", "origem": "revista do projeto antigo: com a leitura da Missa"},
+  {"id": "n04", "v": 28, "texto": "É a primeira vez que a Bíblia diz com clareza que Deus criou tudo a partir do nada.", "origem": "revista do projeto antigo"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
     {
-      "id": "1",
-      "titulo": "O martírio dos sete irmãos",
-      "de": 1
+     "id": "prontos-a-morrer",
+     "titulo": "«Prontos a morrer»: os únicos justos antigos que a Igreja celebra como mártires",
+     "versiculos": [1, 2],
+     "itens": [
+      {"id": "gaudencio-sermao-15-7-1-fidelidade-no-pouco", "autor": "São Gaudêncio de Bréscia", "sobre": "bispo de Bréscia († c. 410), discípulo de Santo Ambrósio", "obra": "Sermão 15, No natal dos Macabeus (Sermones)", "passagem": "Sermão 15 (sobre 2 Mc 7,1) (PL 20, 952)", "texto": "Guarda a fidelidade a Deus quem não viola os direitos do seu mandamento. Os irmãos não recusaram comer o que era proibido por sentirem horror da própria carne, mas porque temeram, com toda a justiça, fazer injúria a Deus, que o proibia. «Quem é fiel no pouco», diz o Senhor, «é fiel também no muito.» Foram fiéis no muito quando rejeitaram, em meio aos suplícios, as carnes imoladas aos ídolos; foram fiéis no pouco quando, só para não comer a carne proibida, entregaram a própria carne para ser devorada pelos tormentos. Mais notável é a fé que não é violada nem nas coisas pequenas.", "link": "https://mlat.uzh.ch/browser/cps_2.GauBri.Sermon2", "original": "Nam fidem Dei servat qui mandati ejus jura non violat; quoniam non idcirco illi manducare illicita noluerunt, quod horrorem paterentur in specie, sed contumeliam facere prohibenti Deo, justissime formidarunt. Qui in modico fidelis est, ait Dominus, et in magno fidelis est. In magno fuerunt isti fideles, cum idolothyta inter supplicia respuerunt: in parvo fuerunt fideles, cum solum ut carnes prohibitas non comederent, suas potius devorandas suppliciis tradiderunt. Insignior fides est quae nec in modicis violatur."},
+      {"id": "bernardo-carta-98-macabeus-7-2-por-que-a-festa", "autor": "São Bernardo de Claraval", "sobre": "abade cisterciense (1090–1153), Doutor da Igreja", "obra": "Carta 98, Sobre os Macabeus (Epistola XCVIII)", "passagem": "Carta 98, 2 (sobre 2 Mc 7,1-2) (PL 182, 231-232)", "texto": "Dos antigos, só os Macabeus tiveram não apenas a causa, mas também a forma do novo martírio; por isso, com razão, alcançaram na Igreja, com os novos mártires da Igreja, a mesma glória da celebração habitual. Pois, como os nossos mártires, eram obrigados a oferecer libações a deuses estranhos, a abandonar a lei da pátria, a transgredir os mandamentos de Deus; recusavam, e morriam. […] E não perturbe que eles, ao contrário dos mártires, não tenham sofrido expressamente por Cristo: pois não importa se alguém sofre sob a Lei, pelas observâncias legais, ou sob a Graça, pelos mandamentos do Evangelho. Ambos sofrem igualmente pela verdade e, portanto, por Cristo, que disse: «Eu sou a verdade.»", "link": "https://mlat.uzh.ch/browser/cps_2.BerCla.Episto308", "original": "Soli ex veteribus Machabaei, quia non solum causam, sed et formam, ut dixi, novi martyrii tenuerunt; jure fortasse in Ecclesia cum novis Ecclesiae martyribus eamdem consuetae celebritatis gloriam assecuti sunt. Instar quippe martyrum nostrorum libare et ipsi diis alienis, patriamque deserere legem, imo mandata Dei transgredi cogebantur; renuebant, et moriebantur. [...] Nec moveat sane, quod, quemadmodum martyres, nominatim et ipsi pro Christo minime passi sunt: quia non interest, sive sub Lege pro legalibus observantiis, sive sub Gratia pro mandatis evangelicis quis patiatur. Uterque enim aeque pro veritate, ac per hoc pro Christo, qui dixit, Ego sum veritas, pati cognoscitur."}
+     ]
     },
     {
-      "id": "2",
-      "titulo": "A mãe e o filho mais novo",
-      "de": 20
+     "id": "ressuscitara-para-vida-eterna",
+     "titulo": "«O Rei do mundo nos ressuscitará para uma vida eterna»",
+     "versiculos": [9, 14],
+     "itens": [
+      {"id": "catecismo-992-a-ressurreicao-revelada-aos-poucos", "autor": "Catecismo da Igreja Católica", "obra": "Catecismo da Igreja Católica", "passagem": "n. 992 (cita 2 Mc 7,9.14) (Santa Sé (vatican.va), texto em português de Portugal)", "texto": "A ressurreição dos mortos foi revelada progressivamente por Deus ao seu povo. A esperança na ressurreição corporal dos mortos impôs-se como consequência intrínseca da fé num Deus criador do homem todo, alma e corpo. […] Nas suas provações, os mártires Macabeus confessam: «O Rei do universo nos ressuscitará para uma vida eterna, a nós que morremos pelas suas leis» (2 Mc 7,9).", "link": "https://www.vatican.va/archive/cathechism_po/index_new/p1s2cap3_683-1065_po.html", "original": "A ressurreição dos mortos foi revelada progressivamente por Deus ao seu povo. A esperança na ressurreição corporal dos mortos impôs-se como consequência intrínseca da fé num Deus criador do homem todo, alma e corpo. [...] Nas suas provações, os mártires Macabeus confessam: «O Rei do universo ressuscitar-nos-á para uma vida eterna, a nós que morremos pelas suas leis» (2 Mac 7, 9)."},
+      {"id": "tomas-hebreus-11-l8-os-sete-irmaos-e-a-melhor-ressurreicao", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário à Carta aos Hebreus (Super Epistolam ad Hebraeos lectura)", "passagem": "cap. 11, lição 8 (sobre Hb 11,35; cita 2 Mc 7,1) (Corpus Thomisticum (Reportatio; texto leonino))", "texto": "Outros, porém, sofreram muito por causa da fé: alguns foram distendidos no cavalete, como se diz em 1 Macabeus 2,1 e em 2 Macabeus 6,10 (as crianças penduradas ao pescoço das mães) e 7,1 (os sete irmãos). […] Mas por que não foram libertados? Não porque Deus não cuidasse deles, mas para que achassem a vida eterna, que é melhor do que a libertação de qualquer pena presente ou do que qualquer ressurreição da vida presente; por isso diz: «para alcançarem uma ressurreição melhor».", "link": "https://www.corpusthomisticum.org/che11.html", "original": "Sed alii multa propter fidem passi sunt, quorum quidam distenti sunt in eculeis: sicut dicitur I Mach. II, 1, et II Mach. VI, 10 de pueris suspensis ad cervices matrum, et VII, 1 de septem fratribus. [...] Sed quare non fuerunt liberati, ostendit, quia hoc non fuit propter hoc quin Deus haberet providentiam de ipsis, sed ut invenirent vitam aeternam, quae melior est, quam liberatio in quacumque poena praesenti, vel quaecumque resurrectio vitae praesentis, et ideo dicit ut meliorem invenirent resurrectionem"},
+      {"id": "origenes-exhortatio-7-9-14-o-tirano-nao-ressuscita-p-vida", "autor": "Orígenes", "sobre": "mestre de Alexandria (c. 185–c. 254), escritor eclesiástico, não canonizado; texto da tradução latina de Rufino", "obra": "Exortação ao martírio (Εἰς μαρτύριον προτρεπτικός)", "passagem": "Exortação ao martírio, 24-25 (sobre 2 Mc 7,9.14) (PG 11, 586-596; GCS 2, § 24-25)", "texto": "Sem de modo algum se deixar quebrar nem ceder às dores, o segundo disse ao ímpio: «Tu, maldito, nos desligas da vida presente; mas o Rei do mundo, quando tivermos morrido pelas suas leis, nos ressuscitará para uma vida eterna.» […] Do mesmo modo, o quarto era torturado, suportando os maus-tratos, e dizia: «É preferível, ao deixar os homens, esperar de Deus a esperança de ser por ele ressuscitado» — ressurreição que o tirano não alcançará: pois não ressuscitará «para a vida», mas para o opróbrio e a vergonha eternos.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Origenes_PG%2011-17/Exhortatio%20ad%20martyrium.pdf", "original": "μηδαμῶς γὰρ θραυσθεὶς μηδὲ ἐνδοὺς πρὸς τοὺς πόνους ταῦτα εἶπε πρὸς τὸν ἀσεβῆ· «σὺ μᾶλλον, ἀλάστορ, ἐκ τοῦ παρόντος ἡμᾶς ζῆν ἀπολύεις, ὁ δὲ τοῦ κόσμου βασιλεὺς ἀποθανόντας ἡμᾶς ὑπὲρ τῶν αὐτοῦ νόμων εἰς αἰώνιον ἀναβίωσιν ζωῆς ἀναστήσει.» [...] ὡσαύτως δὲ καὶ ὁ τέταρτος ἐβασανίζετο τὰς αἰκίας φέρων καὶ λέγων ὅτι· «αἱρετὸν μεταλλάσσοντας ἀπ' ἀνθρώπων τὰς ἀπὸ τοῦ θεοῦ προσδοκᾶν ἐλπίδας καὶ ὑπ' αὐτοῦ ἀναστήσεσθαι» ἀνάστασιν, ἣν οὐκ ἀναστήσεται ὁ τύραννος· οὐ γὰρ «εἰς ζωὴν» ἀλλὰ εἰς ὀνειδισμὸν καὶ εἰς αἰσχύνην αἰώνιον ἀναστήσεται."}
+     ]
+    },
+    {
+     "id": "maos-estendidas",
+     "titulo": "O terceiro irmão estende a língua e as mãos: o sangue que tem voz",
+     "versiculos": [10, 11],
+     "itens": [
+      {"id": "cipriano-ad-fortunatum-11-7-10-maos-estendidas", "autor": "São Cipriano de Cartago", "sobre": "bispo de Cartago (c. 200–258), mártir", "obra": "A Fortunato: exortação ao martírio (Ad Fortunatum)", "passagem": "Ad Fortunatum, 11 (sobre 2 Mc 7,10) (CSEL 3,1, p. 339)", "texto": "O terceiro, quando lhe pediram a língua, logo a pôs para fora; pois já tinha aprendido do irmão a desprezar a pena de ter a língua cortada. Estendeu também com firmeza as mãos que iam ser amputadas, muito feliz com aquele gênero de suplício, que lhe permitiu, ao estender as mãos para o castigo, imitar a imagem da paixão do Senhor.", "link": "https://mlat.uzh.ch/browser/cps_19.CypCar.AdFortCSEL", "original": "tertius linguam postulatus cito protulit. nam poenam linguae exsecandae iam didicerat a fratre contemnere. manus quoque amputandas constanter extendit multum beatus genere isto supplicii, cui contigit extensis ad poenam manibus passionis dominicae instar imitari."},
+      {"id": "ambrosio-de-officiis-i-201-o-sangue-tem-voz", "autor": "Santo Ambrósio", "sobre": "bispo de Milão (c. 340–397), Doutor da Igreja", "obra": "Sobre os deveres (De officiis ministrorum)", "passagem": "I, 41, 201 (sobre 2 Mc 7,7.10) (PL 16, 83-84)", "texto": "Um, despojado do couro cabeludo, mudou de aspecto e cresceu em coragem. Outro, mandado pôr para fora a língua para que a cortassem, respondeu: «O Senhor não escuta só os que falam: escutava Moisés calado. Mais escuta os pensamentos silenciosos dos seus do que as vozes de todos. Temes o açoite da língua e não temes o açoite do sangue? O sangue também tem a sua voz, com a qual clama a Deus, como clamou em Abel.»", "link": "https://mlat.uzh.ch/browser/cps_2.AmbMed.DeOfMi", "original": "Alius corium capitis exutus, speciem mutaverat, virtutem auxerat. Alius linguam jussus amputandam promere, respondit: Non solum Dominus audit loquentes, qui audiebat Moysen tacentem. Plus audit tacitas cogitationes suorum, quam voces omnium. Linguae flagellum times, flagellum sanguinis non times? Habet et sanguis vocem suam, qua clamat ad Deum, sicut clamavit in Abel."}
+     ]
+    },
+    {
+     "id": "por-nossa-culpa",
+     "titulo": "«É por nossa culpa que sofremos isto»: a humildade dos mártires",
+     "versiculos": [18, 19],
+     "itens": [
+      {"id": "cipriano-ad-fortunatum-11-7-18-humildade-do-martir", "autor": "São Cipriano de Cartago", "sobre": "bispo de Cartago (c. 200–258), mártir", "obra": "A Fortunato: exortação ao martírio (Ad Fortunatum)", "passagem": "Ad Fortunatum, 11 (sobre 2 Mc 7,18-19) (CSEL 3,1, p. 340)", "texto": "No sexto irmão deve-se louvar não só a coragem, mas também a humildade: o mártir nada reivindicou para si, nem espalhou com palavras soberbas a honra da sua confissão; atribuiu antes aos seus pecados o sofrer a perseguição do rei, e a Deus o que depois seria vingado. Ensinou que os mártires são modestos, confiam na justiça de Deus e nada ostentam na paixão. «Não te iludas em vão», disse. «Nós sofremos isto por nossa causa, porque pecamos contra o nosso Deus.»", "link": "https://mlat.uzh.ch/browser/cps_19.CypCar.AdFortCSEL", "original": "in sexto uero non uirtus sola sed et humilitas praedicanda est, nihil sibi martyrem uindicasse nec confessionis suae honorem superbis uocibus uentilasse, peccatis potius suis adscripsisse quod persecutionem a rege pateretur, Deo uero dedisse quod postmodum uindicaretur. docuit esse martyras uerecundos, de ultione fidere et nihil in passione iactare. noli, inquit, frustra errare. nos enim propter nosmet ipsos haec patimur peccantes in Deum nostrum."},
+      {"id": "agostinho-sermao-301-2-3-coroados-em-segredo", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Sermão 301, Na solenidade dos santos Macabeus (Sermones de Sanctis)", "passagem": "Sermão 301, 2-3 (sobre 2 Mc 7,18.32-36) (PL 38, 1380-1381)", "texto": "Ouvimos há pouco estes irmãos, quando se lia a sua paixão, confessar os seus pecados e dizer que tudo aquilo sofriam por ira do Senhor contra eles e também por mérito dos pais. […] Pois diz João: «Se dissermos que não temos pecado, enganamo-nos a nós mesmos, e a verdade não está em nós. Mas, se confessarmos os nossos pecados, fiel e justo é ele para nos perdoar os pecados e nos purificar de toda iniquidade.» Cabe, portanto, aos justos a confissão dos pecados; aos soberbos, a defesa dos méritos. […] Por que aqueles são livrados dos fogos, e estes são consumidos pelos fogos? Então Deus estava com aqueles e abandonou estes? Longe disso! Esteve com uns e com outros: com aqueles, às claras; com estes, em segredo. A aqueles libertava visivelmente; a estes coroava invisivelmente.", "link": "https://mlat.uzh.ch/browser/cps_2.AugHip.SeDeSa", "original": "Audivimus enim istos paulo ante, cum passio eorum legeretur, confiteri peccata sua, et dicere quoniam omnia illa irascente Domino sibi, sed et paterno merito paterentur. [...] Si enim dixerimus, ait, Joannes, quia peccatum non habemus; nos ipsos decipimus, et veritas in nobis non est. Si autem peccata nostra confessi fuerimus; fidelis est et justus, qui dimittat nobis peccata, et emundet nos ab omni iniquitate. Ad justos ergo pertinet confessio peccatorum: ad superbos pertinet defensio meritorum. [...] Quare illi ab ignibus liberantur, isti ab ignibus consumuntur? Ergo illis Deus aderat, hos deseruerat? Absit: imo utrisque adfuit; illis in aperto, istis in occulto. Illos visibiliter liberabat: istos invisibiliter coronabat."},
+      {"id": "lapide-2mc7-18-o-sexto-irmao-e-os-pecados-do-povo", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao Segundo Livro dos Macabeus (Commentaria in librum secundum Machabaeorum)", "passagem": "Comentário a 2 Mc 7,18 (Vg 7,18) (Lyon, Pelagaud, t. II (OCR do archive.org, letras corrigidas nos erros evidentes e o texto da Vulgata abreviado; não conferido na imagem); Lápide numera pela Vulgata)", "texto": "«Depois deste levavam o sexto, e ele, a ponto de morrer, disse: “Não te enganes em vão; nós sofremos isto por causa de nós mesmos, por termos pecado contra o nosso Deus”.» Neste sexto irmão brilha maior humildade, contrição e compunção pelos pecados, não tanto os seus, mas os de todo o povo; e, ao mesmo tempo, resplandeceu nele a mesma grandeza de ânimo que nos demais.", "link": "https://archive.org/details/commentariainscr02lapi", "original": "18. Post hunc ducebant sextum, et is mori incipiens sic ait: Noli frustra errare; nos enim propter nosmetipsos haec patimur, peccantes in Deum nostrum. Major in hoc sexto elucet humilitas, contritio et compunctio de peccatis, non tam suis, quam totius gentis; par tamen cum caeteris in eodem emicuit animi magnitudo."}
+     ]
     }
-  ],
-  "texto": [
+   ]
+  },
+  "2": {
+   "temas": [
     {
-      "s": "O martírio dos sete irmãos"
+     "id": "mae-admiravel",
+     "titulo": "A mãe que viu morrer os sete filhos num só dia",
+     "versiculos": [20, 21],
+     "itens": [
+      {"id": "nazianzeno-or-15-macabeus-7-20-a-mae-maior-que-abraao", "autor": "São Gregório Nazianzeno", "sobre": "bispo de Constantinopla (c. 329–390), Doutor da Igreja", "obra": "Oração 15, Em louvor dos Macabeus (Εἰς τοὺς Μακκαβαίους)", "passagem": "Or. 15, 4 (sobre 2 Mc 7,20-21) (PG 35, 912-917)", "texto": "A mãe, ali, jovem de ânimo e nobre, amiga dos filhos e amiga de Deus, tinha as entranhas maternas dilaceradas, contra o que se esperaria da natureza. Não se compadecia dos filhos que sofriam: o que a angustiava era que algum deles não sofresse. Nem sentia mais saudade dos que tinham partido do que desejava que os restantes se juntassem a eles; e dos restantes tinha mais cuidado do que dos que já se tinham ido. Pois para estes a luta era incerta, e para aqueles, segura a libertação: os primeiros já os entregara a Deus, e quanto aos outros cuidava de que Deus os recebesse. Ó alma varonil em corpo de mulher! Ó oferta admirável e magnânima! Ó sacrifício maior do que aquele de Abraão, se é lícito ousar dizê-lo! Pois Abraão oferece de bom grado um só filho, o unigênito, o da promessa, aquele em quem a promessa se cumpria; e, o que é mais, torna-se primícia e raiz não só de uma raça, mas de vítimas como essas. Ela, porém, consagrou a Deus um povo inteiro de filhos, superando mães e sacerdotes, com vítimas prontas para a imolação, holocaustos racionais, oferendas que se apressavam.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Gregory%20of%20Nazianzus_PG%2035-38/In%20Machabaeorum%20laudem%201.pdf", "original": "Μήτηρ ἐκεῖ νεανικὴ καὶ γενναία, φιλόπαις ὁμοῦ καὶ φιλόθεος, καὶ τὰ μητρῷα σπλάγχνα σπαρασσομένη παρὰ τὸ εἰκὸς τῆς φύσεως. Οὐ γὰρ πάσχοντας ἠλέει τοὺς παῖδας, ἀλλ' ἠγωνία τὸ μὴ παθεῖν· οὐδὲ τοὺς ἀπελθόντας ἐπόθει μᾶλλον, ἢ προστεθῆναι τοὺς ὑπολειφθέντας ηὔχετο· καὶ τούτων ἦν αὐτῇ πλείων ὁ λόγος, ἢ τῶν μεταστάντων. Τῶν μὲν γὰρ ἀμφίβολος ἡ πάλη, τῶν δὲ ἀσφαλὴς ἡ κατάλυσις· καὶ τοὺς μὲν ἤδη Θεῷ παρετίθετο, τοὺς δὲ ὅπως λάβῃ Θεὸς ἐφρόντιζεν. Ὢ ψυχῆς ἀνδρείας ἐν γυναικείῳ τῷ σώματι! ὢ θαυμασίας ἐπιδόσεως καὶ μεγαλοψύχου! ὢ τῆς Ἀβραμιαίου θυσίας ἐκείνης εἰ μή τι τολμητέον, καὶ μεῖζον! Ὁ μὲν γὰρ ἕνα προσάγει προθύμως, εἰ καὶ τὸν μονογενῆ, καὶ τὸν ἐκ τῆς ἐπαγγελίας, καὶ εἰς ὃν ἡ ἐπαγγελία· καὶ τὸ μεῖζον, ὅτι μὴ τοῦ γένους μόνον, ἀλλὰ καὶ τῶν τοιούτων θυμάτων, ἀπαρχὴ καὶ ῥίζα καθίσταται· ἡ δὲ δῆμον ὅλων παίδων καθιέρωσε τῷ Θεῷ, νικήσασα καὶ μητέρας, καὶ ἱερέας, τοῖς θύμασι προθύμοις εἰς σφαγὴν, ὁλοκαυτώμασι λογικοῖς, ἱερείοις ἐπειγομένοις"},
+      {"id": "tomas-1corintios-13-l1-a-mae-que-ve-morrer-os-filhos", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário à Primeira Carta aos Coríntios (Super I Epistolam ad Corinthios lectura)", "passagem": "cap. 13, lição 1 (sobre 1Cor 13,3; cita 2 Mc 7,20) (Corpus Thomisticum (Reportatio; texto leonino))", "texto": "Entre os males que se sofrem com paciência, o maior é o martírio, como se diz em Mateus 5,10: «Bem-aventurados os que sofrem perseguição por causa da justiça». […] Em terceiro lugar, é mais digno de louvor expor o próprio corpo ao suplício do que o corpo de um filho ou de outro parente; neste ponto é louvada uma mulher, em 2 Macabeus 7,20: «Mulher admirável acima de toda medida e digna de lembrança, que, vendo perecerem sete filhos no espaço de um só dia, suportava-o com ânimo valente». Por isso diz o Apóstolo «o meu».", "link": "https://www.corpusthomisticum.org/c1v.html", "original": "Inter mala vero quae quis sustinet patienter, potissimum est martyrium. Unde dicitur Matth. V, 10: beati qui persecutionem patiuntur propter iustitiam. [...] Tertio laudabilius est quod aliquis exponat corpus suum supplicio, quam corpus filii, vel cuiuscumque propinqui, de quo tamen commendatur quaedam mulier II Mac. VII, 20: supra modum videtur mirabilis et bonorum memoria digna, quae pereuntes septem filios sub unius diei tempore conspiciens, bono animo ferebat. Et ideo dicit meum."},
+      {"id": "isidoro-quaestiones-de-machabaeis-mae-e-igreja", "autor": "Santo Isidoro de Sevilha", "sobre": "bispo de Sevilha (c. 560–636), Doutor da Igreja", "obra": "Questões sobre o Antigo Testamento, «Sobre os Macabeus» (Quaestiones in Vetus Testamentum)", "passagem": "«De Machabaeis», 1-2 (sobre 2 Mc 7,20-21) (PL 83, 423-424)", "texto": "Que direi aos irmãos sobre os Macabeus, que sob o rei Antíoco suportaram horríveis tormentos pelas leis sagradas? A mãe piedosa, enquanto os filhos eram pressionados por vários suplícios, não só não chorou, mas, alegre, os exortava à glória da paixão. […] Assim também a mãe Igreja se alegra e se rejubila nos seus mártires, e alcança maior glória pelos martírios dos filhos, ao congratular-se de que eles, pelo Espírito setiforme, venceram o diabo.", "link": "https://mlat.uzh.ch/browser/cps_2.IsiHis.QuInVeT", "original": "De Machabaeis autem quid fratribus loquar, qui sub Antiocho rege pro sacris legibus dira tormenta perpessi sunt? Mater pia cum diversis suppliciis urgeretur, non solum non flevit, sed et gaudens hortabatur ad gloriam passionis. [...] Sic et mater Ecclesia gaudet, atque in martyribus suis collaetatur, majoremque gloriam per martyria filiorum consequitur, dum eos per septiformem Spiritum superasse diabolum gratulatur."}
+     ]
     },
     {
-      "v": 1,
-      "t": "Aconteceu também que sete irmãos foram presos com a mãe, e o rei, torturando-os com chicotes e nervos de boi, queria obrigá-los a provar a carne de porco proibida."
+     "id": "criacao-do-nada",
+     "titulo": "«Deus não os fez de coisas que existiam»: a criação a partir do nada",
+     "versiculos": [22, 23, 28],
+     "itens": [
+      {"id": "catecismo-297-a-mae-e-a-criacao-do-nada", "autor": "Catecismo da Igreja Católica", "obra": "Catecismo da Igreja Católica", "passagem": "n. 297 (cita 2 Mc 7,22-23.28) (Santa Sé (vatican.va), texto em português de Portugal)", "texto": "A fé na criação a partir «do nada» é testemunhada na Escritura como uma verdade cheia de promessa e de esperança. É assim que a mãe dos sete filhos os anima ao martírio: […] «Peço-te, meu filho, que olhes para o céu e para a terra. Vê todas as coisas que neles se encontram, para saberes que Deus não as fez do que já existia, e que o mesmo sucede com o gênero humano» (2 Mc 7,22-23.28).", "link": "https://www.vatican.va/archive/cathechism_po/index_new/p1s2c1_198-421_po.html", "original": "A fé na criação a partir «do nada» é testemunhada na Escritura como uma verdade cheia de promessa e de esperança. É assim que a mãe dos sete filhos os anima ao martírio: [...] «Peço-te, meu filho, que olhes para o céu e para a terra. Vê todas as coisas que neles se encontram, para saberes que Deus não as fez do que já existia, e que o mesmo sucede com o género humano» (2 Mac 7, 22-23.28)."},
+      {"id": "joao-paulo-ii-audiencia-1986-01-15-a-criacao-do-nada", "autor": "São João Paulo II", "sobre": "papa (1920–2005)", "obra": "Audiência geral de 15 de janeiro de 1986: «Creio em Deus Criador do céu e da terra» (Udienza generale, 15 gennaio 1986)", "passagem": "n. 5 (Santa Sé (vatican.va), texto italiano)", "texto": "É o caso da mãe dos sete filhos, de que fala o Livro dos Macabeus: diante da ameaça de morte, ela encoraja o mais novo a professar a fé de Israel, dizendo-lhe: «Contempla o céu e a terra. […] Deus os fez não de coisas preexistentes; assim também é a origem do gênero humano» (2 Mc 7,28). […] Com a reflexão pós-exílica compreende-se cada vez melhor o alcance da intervenção divina inicial, que no Segundo Livro dos Macabeus (2 Mc 7,28) é finalmente apresentada como um produzir «não de coisas preexistentes». Os Padres da Igreja e os teólogos esclarecerão ainda mais o sentido da ação divina falando de criação «do nada» («creatio ex nihilo», mais precisamente «ex nihilo sui et subiecti»).", "link": "https://www.vatican.va/content/john-paul-ii/it/audiences/1986/documents/hf_jp-ii_aud_19860115.html", "original": "È il caso della madre dei sette figli, di cui parla il Libro dei Maccabei, la quale dinanzi alla minaccia della morte, incoraggia il più giovane di essi a professare la fede di Israele: dicendogli: “Contempla il cielo e la terra . . . Dio li ha fatti non da cose preesistenti; tale è anche l’origine del genere umano” (2 Mac 7, 28). [...] Con la riflessione postesilica viene compresa sempre meglio la portata dell’intervento divino iniziale, che nel Secondo Libro dei Maccabei (2 Mac 7, 28) è finalmente presentato come un produrre “non da cose preesistenti”. I Padri della Chiesa e i teologi chiariranno ulteriormente il significato dell’azione divina parlando di creazione “dal nulla” (“creatio ex nihilo” - più precisamente - “ex nihilo sui et subiecti”)."},
+      {"id": "tomas-hebreus-12-l2-pai-do-corpo-e-pai-das-almas", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário à Carta aos Hebreus (Super Epistolam ad Hebraeos lectura)", "passagem": "cap. 12, lição 2 (sobre Hb 12,9; cita 2 Mc 7,22) (Corpus Thomisticum (Reportatio; texto leonino))", "texto": "A primeira diferença entre Deus Pai e o pai carnal é esta: o homem gera o homem quanto ao corpo, não quanto à alma, que vem por criação e não por transmissão. Assim diz 2 Macabeus 7,22: «Eu não vos dei o espírito e a alma». Por isso o texto diz que tivemos pais da nossa carne como educadores. Eclesiástico 7,25: «Tens filhos? Educa-os». «E os reverenciávamos». Êxodo 20,12: «Honra teu pai e tua mãe». Mas Deus é pai nosso de modo mais excelente, quanto à alma, que ele cria imediatamente. Eclesiastes, no fim: «o espírito volta a Deus, que o deu».", "link": "https://www.corpusthomisticum.org/che11.html", "original": "Est autem haec prima differentia Dei patris ad patrem carnalem. Homo enim generat hominem quantum ad corpus, non quantum ad animam, quae est per creationem, et non traducitur. II Mach. VII, 22: neque enim ego spiritum et animam donavi vobis. Unde dicit quod nos habuimus patres carnis nostrae eruditores. Eccli. VII, 25: filii tibi sunt? Erudi illos. Et reverebamur eos. Ex. XX, v. 12: honora patrem tuum, et matrem, et cetera. Deus autem excellentius est pater noster, scilicet quantum ad animam, quam immediate creat. Eccle. ult.: spiritus redeat ad Deum, qui dedit illum."},
+      {"id": "lapide-2mc7-28-criado-do-nada-nao-temas-o-tirano", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao Segundo Livro dos Macabeus (Commentaria in librum secundum Machabaeorum)", "passagem": "Comentário a 2 Mc 7,28 (Vg 7,28) (Lyon, Pelagaud, t. II (OCR do archive.org, letras corrigidas nos erros evidentes e o texto da Vulgata abreviado; não conferido na imagem); Lápide numera pela Vulgata)", "texto": "«Peço-te, meu filho, que olhes para o céu e para a terra e para tudo o que neles há, e entendas que Deus fez todas essas coisas do nada.» […] E, portanto, pensa que também tu foste criado do nada por Deus, e teme, ama, adora e obedece só a ele, como a teu Criador. Não temas o tirano, que Deus criou do mesmo modo e a quem pôs limites à crueldade: ele não pode infligir-te mais tormentos, nem maiores, do que Deus permitir. Deus sabe quanto podes suportar e quanta graça e força te dará para suportá-lo, a fim de premiar-te como vencedor na terra e triunfante no céu, e de devolver-te, na ressurreição, o corpo dilacerado pelo tirano, são e glorioso.", "link": "https://archive.org/details/commentariainscr02lapi", "original": "28. Peto, nate, ut aspicias ad coelum et terram, et ad omnia quae in eis sunt, et intelligas quia ex nihilo fecit illa Deus, [...] ac proinde cogites te quoque ex nihilo a Deo creatum, et eum solum quasi creatorem timeas, ames, colas, eique obedias; nec timeas tyrannum, quem pariter Deus creavit, eique limites saeviendi praefixit, ut non plura nec majora tibi possit inferre tormenta, quam Deus permiserit, qui scit quantum commode pati possis, quamque copiosam gratiam et robur ad ea sustinendum sit tibi daturus, ut te in terra victorem, in coelo triumphantem praemiet, et corpus a tyranno laceratum, sanum et gloriosum tibi in resurrectione restituat."}
+     ]
     },
     {
-      "v": 2,
-      "t": "Um deles, falando em nome de todos, disse: Que pretendes perguntar e saber de nós? Estamos prontos a morrer antes que transgredir as leis dos nossos pais."
-    },
-    {
-      "v": 3,
-      "t": "O rei, furioso, mandou pôr ao fogo assadeiras e caldeirões."
-    },
-    {
-      "v": 4,
-      "t": "Quando ficaram em brasa, ordenou que cortassem a língua daquele que tinha falado em nome dos outros, que lhe arrancassem o couro cabeludo e lhe cortassem as mãos e os pés, à vista dos outros irmãos e da mãe."
-    },
-    {
-      "v": 5,
-      "t": "Estando ele completamente mutilado, mandou que o aproximassem do fogo, ainda respirando, e o fritassem na assadeira. Enquanto o vapor da assadeira se espalhava longamente, os outros, com a mãe, animavam-se mutuamente a morrer com coragem, dizendo:"
-    },
-    {
-      "v": 6,
-      "t": "O Senhor Deus vê tudo e verdadeiramente tem compaixão de nós, como Moisés declarou no cântico que dá testemunho contra o povo, dizendo: Ele terá compaixão dos seus servos."
-    },
-    {
-      "v": 7,
-      "t": "Morto o primeiro desse modo, levaram o segundo para o suplício; arrancaram-lhe a pele da cabeça com os cabelos e perguntaram-lhe: Vais comer, antes que o teu corpo seja torturado membro por membro?"
-    },
-    {
-      "v": 8,
-      "t": "Ele respondeu na língua dos seus pais: Não! Por isso sofreu também os mesmos tormentos que o primeiro."
-    },
-    {
-      "v": 9,
-      "t": "E, quando estava para dar o último suspiro, disse: Tu, malvado, nos tiras a vida presente, mas o Rei do mundo nos ressuscitará para uma vida eterna, a nós que morremos pelas suas leis."
-    },
-    {
-      "v": 10,
-      "t": "Depois dele, torturaram o terceiro. Quando lhe pediram a língua, ele a pôs logo para fora e estendeu as mãos com coragem,"
-    },
-    {
-      "v": 11,
-      "t": "e disse com nobreza: Do Céu recebi estes membros, e por causa das suas leis os desprezo, e dele espero recebê-los de novo."
-    },
-    {
-      "v": 12,
-      "t": "O próprio rei e os que estavam com ele ficaram admirados com a coragem daquele jovem, que não fazia caso das dores."
-    },
-    {
-      "v": 13,
-      "t": "Morto este, submeteram o quarto aos mesmos tormentos."
-    },
-    {
-      "v": 14,
-      "t": "Estando para morrer, disse: É melhor morrer pela mão dos homens, esperando de Deus a promessa de ser ressuscitado por ele; mas para ti não haverá ressurreição para a vida."
-    },
-    {
-      "v": 15,
-      "t": "Em seguida trouxeram o quinto e o torturaram.",
-      "np": 1
-    },
-    {
-      "v": 16,
-      "t": "Mas ele, olhando para o rei, disse: Tens poder sobre os homens, embora sejas mortal, e fazes o que queres; mas não penses que o nosso povo foi abandonado por Deus."
-    },
-    {
-      "v": 17,
-      "t": "Espera um pouco, e verás o seu grande poder, como ele atormentará a ti e à tua descendência."
-    },
-    {
-      "v": 18,
-      "t": "Depois dele trouxeram o sexto, que, estando para morrer, disse: Não te iludas: é por nossa culpa que sofremos isto, porque pecamos contra o nosso Deus; por isso nos aconteceram coisas espantosas."
-    },
-    {
-      "v": 19,
-      "t": "Mas não penses que ficarás impune, tu que ousaste lutar contra Deus."
-    },
-    {
-      "s": "A mãe e o filho mais novo"
-    },
-    {
-      "v": 20,
-      "t": "Mas extremamente admirável e digna de boa memória foi a mãe, que, vendo morrer os seus sete filhos num só dia, suportou tudo com coragem, pela esperança que tinha no Senhor."
-    },
-    {
-      "v": 21,
-      "t": "Animava cada um deles na língua dos pais, cheia de nobres sentimentos, e, unindo à ternura de mulher uma coragem varonil, dizia-lhes:"
-    },
-    {
-      "v": 22,
-      "t": "Não sei como aparecestes no meu ventre; não fui eu que vos dei o espírito e a vida, nem fui eu que organizei os membros de cada um de vós."
-    },
-    {
-      "v": 23,
-      "t": "Por isso o Criador do mundo, que formou o homem no seu nascimento e deu origem a todas as coisas, vos devolverá na sua misericórdia o espírito e a vida, porque agora vos desprezais a vós mesmos por amor às suas leis."
-    },
-    {
-      "v": 24,
-      "t": "Antíoco, julgando-se desprezado e suspeitando de insulto naquelas palavras, como o mais novo ainda estava vivo, não só procurava persuadi-lo com palavras, mas lhe prometia com juramentos torná-lo rico e feliz se abandonasse as tradições dos seus pais, fazê-lo seu amigo e confiar-lhe altos cargos."
-    },
-    {
-      "v": 25,
-      "t": "Como o jovem não lhe dava nenhuma atenção, o rei chamou a mãe e exortou-a a aconselhar o rapaz a salvar a vida."
-    },
-    {
-      "v": 26,
-      "t": "Depois de muita insistência dele, ela aceitou persuadir o filho."
-    },
-    {
-      "v": 27,
-      "t": "Inclinou-se para ele e, zombando do cruel tirano, disse-lhe na língua dos pais: Filho, tem piedade de mim, que te trouxe nove meses no ventre, te amamentei três anos, te criei e te eduquei até esta idade, e te sustentei."
-    },
-    {
-      "v": 28,
-      "t": "Peço-te, filho, que olhes para o céu e para a terra e, vendo tudo o que neles há, reconheças que Deus não os fez de coisas que existiam; e assim também foi feito o gênero humano."
-    },
-    {
-      "v": 29,
-      "t": "Não temas este carrasco; mostra-te digno dos teus irmãos e aceita a morte, para que eu te recupere com os teus irmãos no tempo da misericórdia."
-    },
-    {
-      "v": 30,
-      "t": "Ela ainda estava falando, quando o jovem disse: Que esperais? Não obedeço à ordem do rei, mas obedeço à ordem da Lei dada aos nossos pais por meio de Moisés."
-    },
-    {
-      "v": 31,
-      "t": "E tu, que inventaste toda espécie de maldade contra os hebreus, não escaparás das mãos de Deus."
-    },
-    {
-      "v": 32,
-      "t": "Nós sofremos por causa dos nossos pecados;"
-    },
-    {
-      "v": 33,
-      "t": "e, se o nosso Senhor, que vive, se irritou por pouco tempo para nos repreender e corrigir, de novo se reconciliará com os seus servos."
-    },
-    {
-      "v": 34,
-      "t": "Mas tu, ímpio e o mais infame de todos os homens, não te ensoberbeças em vão, embalado por vãs esperanças, levantando a mão contra os filhos do Céu;"
-    },
-    {
-      "v": 35,
-      "t": "pois ainda não escapaste ao juízo do Deus todo-poderoso, que tudo vê."
-    },
-    {
-      "v": 36,
-      "t": "Os nossos irmãos, depois de suportar um breve sofrimento, caíram, sob a aliança de Deus, para a vida eterna; e tu, pelo juízo de Deus, receberás o justo castigo da tua soberba."
-    },
-    {
-      "v": 37,
-      "t": "Eu, como os meus irmãos, entrego o corpo e a vida pelas leis dos nossos pais, suplicando a Deus que logo se mostre propício à nossa nação e que tu, por meio de provações e castigos, reconheças que só ele é Deus;"
-    },
-    {
-      "v": 38,
-      "t": "e que em mim e nos meus irmãos se detenha a ira do Todo-poderoso, que caiu com justiça sobre toda a nossa raça."
-    },
-    {
-      "v": 39,
-      "t": "Enfurecido, o rei tratou este com mais crueldade ainda do que os outros, irritado com a zombaria."
-    },
-    {
-      "v": 40,
-      "t": "Assim morreu também este, sem mancha, confiando plenamente no Senhor."
-    },
-    {
-      "v": 41,
-      "t": "Por último, depois dos filhos, morreu a mãe."
-    },
-    {
-      "v": 42,
-      "t": "Basta o que foi dito sobre os banquetes sacrílegos e as torturas extremas.",
-      "np": 1
+     "id": "tempo-da-misericordia",
+     "titulo": "«No tempo da misericórdia»: o mais novo vai à morte com os olhos da fé",
+     "versiculos": [29, 30],
+     "itens": [
+      {"id": "agostinho-corr-e-graca-41-7-29-misericordia-no-juizo", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "A correção e a graça (De correptione et gratia)", "passagem": "§ 41 (sobre 2 Mc 7,29) (PL 44, 941)", "texto": "Que mesmo então a misericórdia de Deus lhes é necessária, a Sagrada Escritura o atesta, quando o santo diz à sua alma, sobre o Senhor seu Deus: «Ele te coroa de graça e misericórdia.» Diz também o apóstolo Tiago: «O juízo será sem misericórdia para quem não praticou a misericórdia.» Com isso mostra que, mesmo naquele juízo em que os justos são coroados e os injustos condenados, uns serão julgados com misericórdia e outros sem ela. Por isso a mãe dos Macabeus diz ao filho: «Para que eu te recupere com os teus irmãos no tempo da misericórdia.» […] Por isso também ali é necessária a misericórdia de Deus, pela qual é bem-aventurado aquele a quem o Senhor não imputou o pecado.", "link": "https://mlat.uzh.ch/browser/cps_2.AugHip.DeCoEtG", "original": "Nam et tunc esse illis Dei misericordiam necessariam sancta Scriptura testatur, ubi sanctus de Domino Deo suo dicit animae suae, Qui coronat te in miseratione et misericordia. Dicit etiam Jacobus apostolus, Judicium sine misericordia illi qui non fecit misericordiam: ubi ostendit etiam in illo judicio, in quo justi coronantur, injustique damnantur, alios cum misericordia, alios sine misericordia judicandos. Propter quod etiam mater Machabaeorum filio suo dicit, Ut in illa miseratione cum fratribus te recipiam. [...] Ac per hoc etiam ibi Dei misericordia necessaria est, qua fit beatus, cui non imputavit Dominus peccatum."},
+      {"id": "crisostomo-macabeus-ii-7-30-o-tirano-viu-frigideiras", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Homilia II sobre os santos Macabeus (Εἰς τοὺς ἁγίους Μακκαβαίους)", "passagem": "Homilia II, 1 (sobre 2 Mc 7,30-35) (PG 50, 624)", "texto": "Estava, pois, de pé, desamarrado, e dizia palavras cheias de sabedoria. Queria, de fato, trazer o tirano à sua própria piedade; como não conseguiu, tomou o resto para si e entregou-se ao suplício. O rei teve pena da sua idade, e ele chorou a impiedade do rei: pois o tirano e o mártir não veem as mesmas coisas. Os olhos são os mesmos nos dois, mas são os da carne; os olhos da fé já não são os mesmos. Um via a vida presente; o outro via a futura, para a qual estava prestes a voar. O tirano via as frigideiras; o mártir via a geena, na qual o tirano estava prestes a lançar-se.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/De%20Maccabeis.pdf", "original": "Εἰστήκει τοίνυν λελυμένος, καὶ φθεγγόμενος ῥήματα φιλοσοφίας γέμοντα· ἐβούλετο μὲν γὰρ μεταστῆσαι τὸν τύραννον πρὸς τὴν οἰκείαν εὐσέβειαν· ὡς δὲ οὐκ ἴσχυσε, τὸ ἑαυτοῦ λοιπὸν ἐποίησεν, ἐξέδωκεν ἑαυτὸν τῇ τιμωρίᾳ. Κἀκεῖνος μὲν ᾤκτειρεν αὐτὸν τῆς ἡλικίας, οὗτος δὲ ἐδάκρυσεν αὐτὸν τῆς ἀσεβείας· οὐ γὰρ τὰ αὐτὰ βλέπει ὁ τύραννος καὶ ὁ μάρτυς· ἀμφοτέροις μὲν γὰρ οἱ αὐτοὶ ὀφθαλμοὶ, ἀλλὰ τῆς σαρκός· οἱ δὲ τῆς πίστεως οὐκ ἔτι οἱ αὐτοί· ἀλλ' ἐκεῖνος μὲν ἔβλεπε τὴν παροῦσαν ζωὴν, οὗτος δὲ ἔβλεπε τὴν μέλλουσαν, πρὸς ἣν ἔμελλεν ἀναπτήσεσθαι· καὶ ὁ μὲν τύραννος ἑώρα τήγανα, ὁ δὲ μάρτυς ἑώρα τὴν γέενναν, εἰς ἣν ἔμελλεν ἑαυτὸν ἐμβαλεῖν ὁ τύραννος."}
+     ]
     }
-  ],
-  "notas": [
-    {
-      "id": "n01",
-      "v": 6,
-      "texto": "É o cântico de Moisés, em Deuteronômio 32,36.",
-      "origem": "revista do projeto antigo"
-    },
-    {
-      "id": "n02",
-      "v": 8,
-      "apos": "pais",
-      "texto": "Na língua dos seus pais: em hebraico ou em aramaico.",
-      "origem": "projeto antigo"
-    },
-    {
-      "id": "n03",
-      "v": 9,
-      "texto": "É uma das afirmações mais claras da ressurreição no Antigo Testamento. Por isso a Igreja lê este trecho (7,1-2.9-14) no 32º domingo do Tempo Comum, ano C, com o Evangelho em que Jesus responde aos saduceus sobre a ressurreição (Lucas 20,27-38).",
-      "origem": "revista do projeto antigo: com a leitura da Missa"
-    },
-    {
-      "id": "n04",
-      "v": 28,
-      "texto": "É a primeira vez que a Bíblia diz com clareza que Deus criou tudo a partir do nada.",
-      "origem": "revista do projeto antigo"
-    }
-  ],
-  "comentarios": {}
+   ]
+  }
+ }
 }
