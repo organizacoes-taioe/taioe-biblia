@@ -1,7 +1,7 @@
 {
  "livro": "2macabeus",
  "cap": 13,
- "estado": "em preparo",
+ "estado": "em revisão",
  "atualizado": "2026-12-23",
  "trechos": [
   {"id": "1", "titulo": "A morte de Menelau", "de": 1},
@@ -43,5 +43,30 @@
   {"id": "n01", "v": 1, "apos": "quarenta e nove", "texto": "Ano cento e quarenta e nove: 163 a.C.", "origem": "revista do projeto antigo (sem a remissão a 1 Macabeus)"},
   {"id": "n02", "v": 4, "apos": "Bereia", "texto": "Bereia é Alepo, na Síria.", "origem": "projeto antigo"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "morte-na-cinza",
+     "titulo": "Menelau morre na cinza: pelo que se peca, por isso se é castigado",
+     "versiculos": [4, 5, 6, 7, 8],
+     "itens": [
+      {"id": "lapide-2mc-13-6-8-a-pena-que-corresponde-ao-pecado", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao Segundo Livro dos Macabeus (Commentaria in librum secundum Machabaeorum)", "passagem": "cap. 13, sobre o v. 6 (Vulgata) (Lyon, Pelagaud, t. II (OCR do archive.org, letras corrigidas nos erros evidentes e o texto da Vulgata abreviado; não conferido na imagem); Lápide numera pela Vulgata)", "texto": "Vê aqui a pena justa e conveniente, de talião, que Deus vingador infligiu a Menelau: mandou sepultá-lo e cobri-lo de cinzas profanas, porque ele tinha espalhado as cinzas do altar de Deus e as tinha contaminado com os seus sacrilégios, como se diz expressamente no v. 8.", "link": "https://archive.org/details/commentariainscr02lapi", "original": "Vide hic justam congruamque talionis poenam a Deo vindice Menelao inflictam: fecit enim eum cineribus profanis obrui et sepeliri, eo quod ipse cineres altaris Dei dispersisset, et suis sacrilegiis contaminasset, uti expresse dicitur v. 8."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "rezar-antes-de-combater",
+     "titulo": "Rezar com fé e resistir ao inimigo logo no começo",
+     "versiculos": [10, 11, 12, 13, 14],
+     "itens": [
+      {"id": "lira-2mc-13-10-14-orar-e-resistir-no-comeco", "autor": "Nicolau de Lira", "sobre": "frade franciscano francês (c. 1270–1349), mestre em Paris, autor da *Postilla* literal à Bíblia inteira; não canonizado", "obra": "Postilla litteralis sobre o Segundo Livro dos Macabeus (Postilla super II Machabaeorum)", "passagem": "Comentário moral a 2 Mc 13,10-14 (Vg 13,10-14) (Biblia sacra cum glossa ordinaria et postilla Nicolai Lyrani, Veneza, 1603, t. 4 (OCR do archive.org; leitura reconstituída, não conferida na imagem))", "texto": "Pelo fato de Judas ter exortado o seu povo a buscar o auxílio divino com orações devotas, entende-se o bom prelado, que exorta o povo a ele confiado a resistir aos espíritos malignos pelo auxílio das orações, que procedem de uma fé firme (1 Pd 5). […] E pelo fato de Judas ter saído ao encontro do rei antes que entrasse na terra de Judá, entende-se que o bom combatente contra o demônio não deve permitir que ele entre na terra do coração pelo deleite ou pelo consentimento, mas repeli-lo no começo da tentação, segundo o dito do poeta: «Resiste no princípio: tarde se prepara o remédio». E em Tiago 4: «Resisti ao demônio, e ele fugirá de vós».", "link": "https://archive.org/details/bibliorumsacror04strauoft", "original": "Per hoc quod Judas monuit populum suum orationibus devotis auxilium quaerere divinum, significatur bonus praelatus, qui monet populum sibi subditum resistere spiritibus malignis per orationum suffragia, procedentium ex fide firma, 1 Petr. 5: [...] Per hoc autem quod Judas occurrit regi antequam intraret terram Judae, significatur quod bonus pugnator contra diabolum non debet permittere quod ingrediatur terram cordis per delectationem vel consensum, sed in principio tentationis ipsum repellere, secundum poeticum dictum: Principiis obsta, sero medicina paratur. Et Jacobi 4: Resistite diabolo, et fugiet a vobis."}
+     ]
+    }
+   ]
+  }
+ }
 }
