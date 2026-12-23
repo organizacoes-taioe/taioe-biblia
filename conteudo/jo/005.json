@@ -1,0 +1,44 @@
+{
+ "livro": "jo",
+ "cap": 5,
+ "estado": "em preparo",
+ "atualizado": "2026-12-23",
+ "trechos": [
+  {"id": "1", "titulo": "Elifaz: Deus fere e cura", "de": 1}
+ ],
+ "texto": [
+  {"s": "Elifaz: Deus fere e cura"},
+  {"v": 1, "l": ["Clama, se quiseres: haverá quem te responda?", "A qual dos santos te voltarás?"]},
+  {"v": 2, "l": ["Pois a cólera mata o insensato,", "e a inveja faz morrer o tolo."]},
+  {"v": 3, "l": ["Eu vi o insensato lançar raízes,", "e logo amaldiçoei a sua morada."]},
+  {"v": 4, "l": ["Os seus filhos ficam longe da salvação,", "são esmagados à porta da cidade, e não há quem os livre."]},
+  {"v": 5, "l": ["O faminto devora a sua colheita,", "tira-a até do meio dos espinhos,", "e os sedentos cobiçam os seus bens."]},
+  {"v": 6, "l": ["Pois a desgraça não brota do pó,", "nem o sofrimento germina da terra;"]},
+  {"v": 7, "l": ["mas o homem nasce para o sofrimento,", "como as faíscas voam para o alto."]},
+  {"v": 8, "l": ["Eu, no teu lugar, recorreria a Deus", "e a Deus confiaria a minha causa,"], "np": 1},
+  {"v": 9, "l": ["a ele, que faz coisas grandes e insondáveis,", "maravilhas sem conta;"]},
+  {"v": 10, "l": ["que dá a chuva à face da terra", "e manda as águas sobre os campos;"]},
+  {"v": 11, "l": ["que põe no alto os humildes", "e eleva à salvação os que estão de luto;"]},
+  {"v": 12, "l": ["que frustra os planos dos astutos,", "para que as suas mãos não realizem nada de sólido;"]},
+  {"v": 13, "l": ["que apanha os sábios na sua própria astúcia,", "e o conselho dos perversos se desfaz."]},
+  {"v": 14, "l": ["De dia encontram trevas,", "e ao meio-dia tateiam como de noite."]},
+  {"v": 15, "l": ["Mas ele salva o pobre da espada da boca deles", "e da mão do poderoso."]},
+  {"v": 16, "l": ["Assim há esperança para o fraco,", "e a iniquidade fecha a boca."]},
+  {"v": 17, "l": ["Feliz o homem a quem Deus corrige!", "Não desprezes, pois, a lição do Todo-Poderoso."], "np": 1},
+  {"v": 18, "l": ["Pois ele fere e pensa a ferida,", "golpeia, e as suas mãos curam."]},
+  {"v": 19, "l": ["De seis angústias te livrará,", "e na sétima o mal não te atingirá."]},
+  {"v": 20, "l": ["Na fome te resgatará da morte,", "e na guerra, do poder da espada."]},
+  {"v": 21, "l": ["Estarás protegido do açoite da língua,", "e não temerás a devastação quando vier."]},
+  {"v": 22, "l": ["Rirás da devastação e da fome,", "e não temerás as feras da terra."]},
+  {"v": 23, "l": ["Farás aliança com as pedras do campo,", "e as feras do campo viverão em paz contigo."]},
+  {"v": 24, "l": ["Saberás que a tua tenda está em paz;", "visitarás os teus rebanhos, e nada te faltará."]},
+  {"v": 25, "l": ["Saberás que a tua descendência será numerosa,", "e os teus rebentos, como a erva da terra."]},
+  {"v": 26, "l": ["Descerás ao túmulo em plena velhice,", "como se recolhe o feixe de trigo no seu tempo."]},
+  {"v": 27, "l": ["Isto é o que investigamos, e assim é;", "ouve e aprende para o teu bem."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "santos", "texto": "Os santos são os anjos.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 13, "texto": "São Paulo cita este versículo em 1 Coríntios 3,19.", "origem": "projeto antigo"}
+ ],
+ "comentarios": {}
+}

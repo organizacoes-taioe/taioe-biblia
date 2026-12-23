@@ -1,0 +1,31 @@
+{
+ "livro": "jo",
+ "cap": 2,
+ "estado": "em preparo",
+ "atualizado": "2026-12-23",
+ "trechos": [
+  {"id": "1", "titulo": "A segunda prova", "de": 1},
+  {"id": "2", "titulo": "Os três amigos de Jó", "de": 11}
+ ],
+ "texto": [
+  {"s": "A segunda prova"},
+  {"v": 1, "t": "Num outro dia, os filhos de Deus vieram apresentar-se diante do Senhor, e veio também Satanás no meio deles, para se apresentar diante do Senhor."},
+  {"v": 2, "t": "O Senhor perguntou a Satanás: De onde vens? Satanás respondeu ao Senhor: De percorrer a terra e passear por ela."},
+  {"v": 3, "t": "O Senhor disse a Satanás: Reparaste no meu servo Jó? Não há ninguém como ele na terra: homem íntegro e reto, que teme a Deus e se afasta do mal. Ele continua firme na sua integridade, embora me tenhas incitado contra ele para arruiná-lo sem motivo.", "np": 1},
+  {"v": 4, "t": "Satanás respondeu ao Senhor: Pele por pele! Tudo o que o homem possui ele dá pela sua vida."},
+  {"v": 5, "t": "Mas estende a mão e toca-lhe nos ossos e na carne: garanto que te amaldiçoará na tua cara!"},
+  {"v": 6, "t": "O Senhor disse a Satanás: Pois bem, ele está em teu poder; mas poupa-lhe a vida."},
+  {"v": 7, "t": "Satanás saiu da presença do Senhor e feriu Jó com uma úlcera maligna, desde a planta dos pés até o alto da cabeça.", "np": 1},
+  {"v": 8, "t": "Jó pegou um caco de telha para se coçar, sentado no meio da cinza."},
+  {"v": 9, "l": ["A sua mulher lhe disse:", "Ainda continuas firme na tua integridade?", "Amaldiçoa a Deus e morre!"]},
+  {"v": 10, "l": ["Ele lhe respondeu:", "Falas como uma mulher insensata!", "Se recebemos de Deus o bem,", "por que não receberíamos também o mal?", "Em tudo isso, Jó não pecou com os lábios."], "np": 1},
+  {"s": "Os três amigos de Jó"},
+  {"v": 11, "t": "Três amigos de Jó, Elifaz, o temanita, Baldad, o suíta, e Sofar, o naamatita, souberam de todas as desgraças que lhe tinham acontecido e vieram, cada um da sua terra; tinham combinado ir juntos compadecer-se dele e consolá-lo."},
+  {"v": 12, "t": "Quando levantaram os olhos de longe, não o reconheceram; puseram-se a chorar em alta voz, rasgaram cada um o seu manto e lançaram pó para o céu, sobre a cabeça."},
+  {"v": 13, "t": "Depois ficaram sentados no chão com ele durante sete dias e sete noites, sem lhe dizer uma palavra, porque viam que a sua dor era muito grande."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 8, "apos": "cinza", "texto": "O monte de cinza e de lixo que ficava fora da cidade.", "origem": "projeto antigo, revista: sem a variante"}
+ ],
+ "comentarios": {}
+}

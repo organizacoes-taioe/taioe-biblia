@@ -1,0 +1,42 @@
+{
+ "livro": "jo",
+ "cap": 3,
+ "estado": "em preparo",
+ "atualizado": "2026-12-23",
+ "trechos": [
+  {"id": "1", "titulo": "Jó amaldiçoa o dia em que nasceu", "de": 1}
+ ],
+ "texto": [
+  {"s": "Jó amaldiçoa o dia em que nasceu"},
+  {"v": 1, "t": "Depois disso, Jó abriu a boca e amaldiçoou o dia do seu nascimento."},
+  {"v": 2, "t": "Tomou a palavra e disse:"},
+  {"v": 3, "l": ["Pereça o dia em que nasci,", "e a noite em que se disse: Foi concebido um menino!"], "np": 1},
+  {"v": 4, "l": ["Aquele dia, que se torne trevas;", "que Deus lá do alto não se importe com ele,", "e que a luz não brilhe sobre ele."], "np": 1},
+  {"v": 5, "l": ["Que as trevas e a sombra da morte o reclamem,", "que uma nuvem pouse sobre ele,", "que os eclipses do dia o apavorem."]},
+  {"v": 6, "l": ["Aquela noite, que a escuridão se apodere dela;", "que não se junte aos dias do ano,", "nem entre na conta dos meses."], "np": 1},
+  {"v": 7, "l": ["Sim, aquela noite, que fique estéril,", "que nela não entre nenhum grito de alegria."]},
+  {"v": 8, "l": ["Que a amaldiçoem os que amaldiçoam os dias,", "os que são capazes de despertar Leviatã."]},
+  {"v": 9, "l": ["Que se escureçam as estrelas do seu crepúsculo;", "que espere a luz, e ela não venha,", "e não veja as pálpebras da aurora,"]},
+  {"v": 10, "l": ["porque não fechou as portas do ventre que me trouxe,", "nem escondeu o sofrimento aos meus olhos."]},
+  {"v": 11, "l": ["Por que não morri no seio materno,", "por que não expirei ao sair do ventre?"], "np": 1},
+  {"v": 12, "l": ["Por que uns joelhos me acolheram,", "por que seios para eu mamar?"]},
+  {"v": 13, "l": ["Agora eu estaria deitado em paz,", "estaria dormindo e descansando"], "np": 1},
+  {"v": 14, "l": ["com os reis e os conselheiros da terra,", "que construíram para si mausoléus,"]},
+  {"v": 15, "l": ["ou com os príncipes que possuíam ouro", "e enchiam de prata as suas casas."]},
+  {"v": 16, "l": ["Ou, como um aborto escondido, eu não existiria,", "como as crianças que não viram a luz."]},
+  {"v": 17, "l": ["Lá os ímpios cessam de agitar-se,", "lá descansam os que estão sem forças."]},
+  {"v": 18, "l": ["Lá os prisioneiros ficam juntos em paz,", "já não ouvem a voz do capataz."]},
+  {"v": 19, "l": ["Lá estão o pequeno e o grande,", "e o escravo, livre do seu senhor."]},
+  {"v": 20, "l": ["Por que dar a luz ao infeliz,", "e a vida aos que têm a alma amargurada,"], "np": 1},
+  {"v": 21, "l": ["aos que esperam a morte, e ela não vem,", "e a procuram mais do que a um tesouro escondido,"]},
+  {"v": 22, "l": ["que se alegrariam até exultar,", "que ficariam felizes se encontrassem o túmulo?"]},
+  {"v": 23, "l": ["Por que dar a luz ao homem cujo caminho está oculto,", "a quem Deus cercou por todos os lados?"]},
+  {"v": 24, "l": ["Pois em vez de pão vêm os meus suspiros,", "e os meus gemidos se derramam como água."], "np": 1},
+  {"v": 25, "l": ["O que eu temia caiu sobre mim,", "o que eu receava veio sobre mim."]},
+  {"v": 26, "l": ["Não tenho paz, nem sossego, nem descanso;", "só me vem a agitação."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 8, "apos": "Leviatã", "texto": "Monstro marinho das antigas mitologias do Oriente, figura do caos.", "origem": "projeto antigo, revista: sem os magos e os eclipses"}
+ ],
+ "comentarios": {}
+}

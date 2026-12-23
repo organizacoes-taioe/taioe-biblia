@@ -1,0 +1,42 @@
+{
+ "livro": "jo",
+ "cap": 1,
+ "estado": "em preparo",
+ "atualizado": "2026-12-23",
+ "trechos": [
+  {"id": "1", "titulo": "Jó, o homem justo", "de": 1},
+  {"id": "2", "titulo": "A primeira prova", "de": 6}
+ ],
+ "texto": [
+  {"s": "Jó, o homem justo"},
+  {"v": 1, "t": "Havia na terra de Us um homem chamado Jó. Esse homem era íntegro e reto, temia a Deus e se afastava do mal."},
+  {"v": 2, "t": "Nasceram-lhe sete filhos e três filhas."},
+  {"v": 3, "t": "Possuía sete mil ovelhas, três mil camelos, quinhentas juntas de bois, quinhentas jumentas e muitíssimos servos; era o homem mais importante de todos os filhos do Oriente."},
+  {"v": 4, "t": "Os seus filhos costumavam dar banquetes, cada um na sua casa, no seu dia, e mandavam convidar as três irmãs para comerem e beberem com eles.", "np": 1},
+  {"v": 5, "t": "Terminado o ciclo dos dias de banquete, Jó mandava chamá-los para purificá-los; levantava-se de madrugada e oferecia holocaustos segundo o número de todos eles, pois Jó dizia: Talvez os meus filhos tenham pecado e amaldiçoado a Deus no seu coração. Assim fazia Jó todas as vezes.", "np": 1},
+  {"s": "A primeira prova"},
+  {"v": 6, "t": "Num dia em que os filhos de Deus vieram apresentar-se diante do Senhor, veio também Satanás no meio deles."},
+  {"v": 7, "t": "O Senhor perguntou a Satanás: De onde vens? Satanás respondeu ao Senhor: De percorrer a terra e passear por ela."},
+  {"v": 8, "t": "O Senhor disse a Satanás: Reparaste no meu servo Jó? Não há ninguém como ele na terra: homem íntegro e reto, que teme a Deus e se afasta do mal."},
+  {"v": 9, "t": "Satanás respondeu ao Senhor: Será que é de graça que Jó teme a Deus?", "np": 1},
+  {"v": 10, "t": "Não o cercaste de proteção, a ele, à sua casa e a tudo o que é dele? Abençoaste o trabalho das suas mãos, e os seus rebanhos se espalham pela terra."},
+  {"v": 11, "t": "Mas estende a mão e toca em tudo o que ele possui: garanto que te amaldiçoará na tua cara!"},
+  {"v": 12, "t": "O Senhor disse a Satanás: Pois bem, tudo o que ele possui está em teu poder; só não estendas a mão contra ele. E Satanás saiu da presença do Senhor."},
+  {"v": 13, "t": "Num dia em que os seus filhos e filhas comiam e bebiam vinho na casa do irmão mais velho,", "np": 1},
+  {"v": 14, "t": "chegou um mensageiro a Jó e disse: Os bois estavam arando, e as jumentas pastavam perto deles,"},
+  {"v": 15, "t": "quando os sabeus caíram sobre eles e os levaram, e passaram os servos a fio de espada. Só eu escapei para te contar."},
+  {"v": 16, "t": "Ele ainda estava falando, quando chegou outro e disse: Caiu do céu o fogo de Deus, queimou as ovelhas e os servos e os devorou. Só eu escapei para te contar.", "np": 1},
+  {"v": 17, "t": "Ele ainda estava falando, quando chegou outro e disse: Os caldeus formaram três bandos, lançaram-se sobre os camelos e os levaram, e passaram os servos a fio de espada. Só eu escapei para te contar."},
+  {"v": 18, "t": "Ele ainda estava falando, quando chegou outro e disse: Os teus filhos e as tuas filhas comiam e bebiam vinho na casa do irmão mais velho,", "np": 1},
+  {"v": 19, "t": "quando um vento fortíssimo veio do outro lado do deserto e atingiu os quatro cantos da casa; ela desabou sobre os jovens, e eles morreram. Só eu escapei para te contar."},
+  {"v": 20, "t": "Então Jó se levantou, rasgou o manto, rapou a cabeça, caiu por terra e adorou,", "np": 1},
+  {"v": 21, "l": ["dizendo:", "Nu saí do ventre de minha mãe,", "e nu voltarei para lá.", "O Senhor deu, o Senhor tirou:", "bendito seja o nome do Senhor!"]},
+  {"v": 22, "t": "Em tudo isso, Jó não pecou, nem atribuiu a Deus coisa alguma insensata.", "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Us", "texto": "Região a leste de Israel, provavelmente em Edom ou no norte da Arábia; Jó não é israelita.", "origem": "projeto antigo, revista: sem a apresentação do livro"},
+  {"id": "n02", "v": 6, "apos": "filhos de Deus", "texto": "Os filhos de Deus são os anjos, que a cena mostra como a corte reunida diante do Senhor.", "origem": "projeto antigo, revista: sem a nota de língua sobre o satã"},
+  {"id": "n03", "v": 21, "apos": "para lá", "texto": "Para lá: para o seio da terra, como para uma mãe.", "origem": "projeto antigo, revista: sem a variante"}
+ ],
+ "comentarios": {}
+}

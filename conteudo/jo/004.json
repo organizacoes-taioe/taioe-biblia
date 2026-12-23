@@ -1,0 +1,35 @@
+{
+ "livro": "jo",
+ "cap": 4,
+ "estado": "em preparo",
+ "atualizado": "2026-12-23",
+ "trechos": [
+  {"id": "1", "titulo": "Primeiro discurso de Elifaz", "de": 1}
+ ],
+ "texto": [
+  {"s": "Primeiro discurso de Elifaz"},
+  {"v": 1, "t": "Então Elifaz, o temanita, tomou a palavra e disse:"},
+  {"v": 2, "l": ["Se alguém arriscar dizer-te uma palavra, ficarás aborrecido?", "Mas quem poderia conter as palavras?"], "np": 1},
+  {"v": 3, "l": ["Tu instruíste a muitos", "e fortaleceste as mãos cansadas;"]},
+  {"v": 4, "l": ["as tuas palavras levantavam quem tropeçava,", "e firmavas os joelhos vacilantes."]},
+  {"v": 5, "l": ["Mas agora que a desgraça chega a ti, desanimas;", "agora que te atinge, ficas perturbado."]},
+  {"v": 6, "l": ["O teu temor de Deus não é a tua segurança,", "e a integridade dos teus caminhos, a tua esperança?"]},
+  {"v": 7, "l": ["Lembra-te: que inocente pereceu alguma vez?", "Onde foram os justos exterminados?"], "np": 1},
+  {"v": 8, "l": ["Pelo que tenho visto, os que lavram a iniquidade", "e semeiam a desgraça colhem o que semearam;"]},
+  {"v": 9, "l": ["ao sopro de Deus perecem,", "o vento da sua ira os consome."]},
+  {"v": 10, "l": ["O rugido do leão, o bramido da fera,", "os dentes dos leõezinhos são quebrados."]},
+  {"v": 11, "l": ["O leão perece por falta de presa,", "e os filhotes da leoa se dispersam."]},
+  {"v": 12, "l": ["Uma palavra chegou-me às escondidas,", "e o meu ouvido captou dela um sussurro,"], "np": 1},
+  {"v": 13, "l": ["entre os pensamentos inquietos das visões noturnas,", "quando o sono profundo cai sobre os homens."]},
+  {"v": 14, "l": ["Veio sobre mim o terror e o tremor,", "e todos os meus ossos estremeceram."]},
+  {"v": 15, "l": ["Um sopro passou diante do meu rosto,", "e os pelos do meu corpo se arrepiaram."]},
+  {"v": 16, "l": ["Alguém parou diante de mim, e não reconheci o seu aspecto;", "uma figura estava diante dos meus olhos;", "houve silêncio, e ouvi uma voz:"]},
+  {"v": 17, "l": ["Pode o homem ser justo diante de Deus?", "Pode um mortal ser puro diante do seu Criador?"], "np": 1},
+  {"v": 18, "l": ["Se ele não confia nos seus servos", "e encontra falhas nos seus anjos,"]},
+  {"v": 19, "l": ["quanto mais nos que moram em casas de barro,", "cujos alicerces estão no pó!", "São esmagados como a traça."]},
+  {"v": 20, "l": ["Entre a manhã e a tarde são destruídos;", "perecem para sempre, sem que ninguém repare."]},
+  {"v": 21, "l": ["Não é arrancada a corda da sua tenda?", "Morrem, e sem sabedoria."]}
+ ],
+ "notas": [],
+ "comentarios": {}
+}
