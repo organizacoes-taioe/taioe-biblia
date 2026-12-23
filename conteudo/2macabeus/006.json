@@ -1,163 +1,118 @@
 {
-  "livro": "2macabeus",
-  "cap": 6,
-  "estado": "em preparo",
-  "atualizado": "2026-12-23",
-  "trechos": [
+ "livro": "2macabeus",
+ "cap": 6,
+ "estado": "em preparo",
+ "atualizado": "2026-12-23",
+ "trechos": [
+  {"id": "1", "titulo": "A perseguição religiosa", "de": 1},
+  {"id": "2", "titulo": "O sentido da provação", "de": 12},
+  {"id": "3", "titulo": "O martírio de Eleazar", "de": 18}
+ ],
+ "texto": [
+  {"s": "A perseguição religiosa"},
+  {"v": 1, "t": "Pouco tempo depois, o rei enviou um ancião ateniense para obrigar os judeus a abandonar as leis dos seus pais e a não viver mais segundo as leis de Deus,"},
+  {"v": 2, "t": "e para profanar o templo de Jerusalém e dedicá-lo a Zeus Olímpico, e o do Garizim a Zeus Hospitaleiro, conforme eram os habitantes daquele lugar."},
+  {"v": 3, "t": "Essa enxurrada de males era penosa e insuportável para todos."},
+  {"v": 4, "t": "O templo ficou cheio de libertinagem e orgias dos pagãos, que se divertiam com prostitutas e tinham relações com mulheres nos átrios sagrados, e ainda levavam para dentro coisas proibidas."},
+  {"v": 5, "t": "O altar estava coberto de ofertas ilícitas, proibidas pelas leis."},
+  {"v": 6, "t": "Não era permitido guardar o sábado, nem celebrar as festas dos pais, nem sequer declarar-se judeu."},
+  {"v": 7, "t": "Todo mês, no dia do aniversário do rei, eram levados, sob dura coação, a comer as vísceras dos sacrifícios; e, quando chegava a festa de Dioniso, eram obrigados a desfilar em procissão em honra de Dioniso, coroados de hera."},
+  {"v": 8, "t": "Por sugestão de Ptolomeu, foi publicado nas cidades gregas vizinhas um decreto para que agissem do mesmo modo contra os judeus e os obrigassem a comer as vísceras dos sacrifícios,", "np": 1},
+  {"v": 9, "t": "e que matassem os que não quisessem adotar os costumes gregos. Podia-se ver, então, a desgraça que se abatia sobre eles."},
+  {"v": 10, "t": "Duas mulheres foram denunciadas por terem circuncidado os filhos; levaram-nas publicamente pela cidade, com as crianças penduradas aos seios, e depois as atiraram do alto da muralha."},
+  {"v": 11, "t": "Outros, que se tinham reunido nas cavernas vizinhas para celebrar às escondidas o sábado, foram denunciados a Filipe e queimados todos juntos, porque, por respeito à santidade daquele dia, não quiseram defender-se."},
+  {"s": "O sentido da provação"},
+  {"v": 12, "t": "Peço aos que lerem este livro que não desanimem por causa dessas desgraças, mas considerem que esses castigos não foram para a destruição, e sim para a correção do nosso povo."},
+  {"v": 13, "t": "Pois não deixar por muito tempo impunes os pecadores, mas castigá-los logo, é sinal de grande benevolência."},
+  {"v": 14, "t": "Com as outras nações, o Senhor espera com paciência, para castigá-las quando tiverem chegado ao cúmulo dos seus pecados; mas conosco não quis agir assim,"},
+  {"v": 15, "t": "para não ter de nos castigar mais tarde, quando os nossos pecados tivessem chegado ao máximo."},
+  {"v": 16, "t": "Por isso, nunca retira de nós a sua misericórdia; corrige o seu povo com desgraças, mas não o abandona."},
+  {"v": 17, "t": "Seja isto dito como lembrança; agora voltemos brevemente à narrativa."},
+  {"s": "O martírio de Eleazar"},
+  {"v": 18, "t": "Eleazar, um dos principais escribas, homem já de idade avançada e de nobre aparência, era obrigado, abrindo-lhe a boca à força, a comer carne de porco."},
+  {"v": 19, "t": "Mas ele, preferindo uma morte gloriosa a uma vida desonrada, caminhava por sua própria vontade para o instrumento de tortura,", "np": 1},
+  {"v": 20, "t": "cuspindo a carne, como devem fazer os que têm a coragem de rejeitar o que não é lícito provar, mesmo por amor à vida."},
+  {"v": 21, "t": "Os encarregados daquele banquete sacrílego, por causa da antiga amizade com aquele homem, chamaram-no à parte e insistiram com ele para que mandasse trazer carne que lhe fosse permitido comer, preparada por ele mesmo, e fingisse comer a carne do sacrifício ordenada pelo rei,"},
+  {"v": 22, "t": "para que, fazendo assim, escapasse da morte e fosse tratado com humanidade, por causa da velha amizade que tinha com eles."},
+  {"v": 23, "t": "Mas ele tomou uma nobre decisão, digna da sua idade, da dignidade da sua velhice, dos cabelos brancos que tinha conquistado com honra, da sua conduta irrepreensível desde a infância e, sobretudo, da santa Lei dada por Deus; e respondeu logo que o mandassem para a morada dos mortos."},
+  {"v": 24, "t": "E disse: Não é digno da nossa idade fingir; muitos jovens poderiam pensar que Eleazar, aos noventa anos, passou para os costumes estrangeiros,"},
+  {"v": 25, "t": "e, por causa do meu fingimento, por um breve instante de vida, seriam enganados por mim, e eu atrairia desonra e mancha sobre a minha velhice."},
+  {"v": 26, "t": "Pois, ainda que no momento eu escape do castigo dos homens, não escaparei, nem vivo nem morto, das mãos do Todo-poderoso.", "np": 1},
+  {"v": 27, "t": "Por isso, deixando agora a vida com coragem, eu me mostrarei digno da minha velhice"},
+  {"v": 28, "t": "e deixarei aos jovens um nobre exemplo de como morrer, de boa vontade e com generosidade, pelas veneráveis e santas leis. Dito isso, foi logo para o suplício."},
+  {"v": 29, "t": "Os que o conduziam, que pouco antes lhe tinham mostrado benevolência, tornaram-se hostis a ele, porque achavam que as palavras que tinha dito eram loucura."},
+  {"v": 30, "t": "Quando estava para morrer sob os golpes, disse gemendo: O Senhor, que tem a santa ciência, sabe bem que eu, podendo escapar da morte, suporto no corpo dores cruéis, açoitado; mas na alma sofro isto com alegria, por temor a ele."},
+  {"v": 31, "t": "Assim morreu, deixando a sua morte como exemplo de nobreza e memorial de virtude, não só aos jovens, mas à maior parte da nação."}
+ ],
+ "notas": [],
+ "comentarios": {
+  "1": {
+   "temas": [
     {
-      "id": "1",
-      "titulo": "A perseguição religiosa",
-      "de": 1
-    },
-    {
-      "id": "2",
-      "titulo": "O sentido da provação",
-      "de": 12
-    },
-    {
-      "id": "3",
-      "titulo": "O martírio de Eleazar",
-      "de": 18
+     "id": "coacao-e-cavernas",
+     "titulo": "A perseguição: a coação que não desculpa e os mortos nas cavernas",
+     "versiculos": [7, 11],
+     "itens": [
+      {"id": "dionisio-2mc6-7-a-necessidade-que-nao-desculpa", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Enarração ao Segundo Livro dos Macabeus (In secundum librum Machabaeorum enarratio)", "passagem": "Enarração a 2 Mc 6,7 (Vg 6,7), art. 6 (Colônia (?), 1551 (OCR muito ruim, texto normalizado e abreviado: NÃO conferido na imagem); Dionísio numera pela Vulgata)", "texto": "«Eram levados com amarga necessidade», isto é, com grave temor da morte, «no dia do natalício do rei, aos sacrifícios» de Zeus ou dos outros deuses que ele cultuava. Mas aquela não era necessidade absoluta, e sim condicionada: só valia se quisessem viver; do contrário, seriam mortos se não sacrificassem. Por isso aquela necessidade não os desculpava do pecado mortal, pois estavam obrigados a antes morrer do que transgredir a lei de Deus.", "link": "https://archive.org/details/bub_gb_5Y9z9osxBkQC", "original": "[Ducebantur autem Judaei cum amara necessitate] i. gravi mortis formidine [in die natalis regis Antiochi ad sacrificia Jovis] seu aliorum deorum quos coluit. Veruntamen illa non fuit absoluta necessitas, sed conditionata, videlicet si vivere vellent; alioquin fuissent occisi nisi sacrificassent. Ideo illa necessitas non excusabat eos a peccato mortali, quoniam tenebantur potius mori quam transgredi legem Dei."},
+      {"id": "herve-bourg-dieu-hebreus-11-38-os-das-cavernas-no-sabado", "autor": "Hervé de Bourg-Dieu", "sobre": "monge beneditino (c. 1080–1150); o comentário saiu impresso entre as obras de Santo Anselmo", "obra": "Comentário às epístolas de Paulo (Commentaria in epistolas Pauli)", "passagem": "sobre Hb 11,37-38 (PL 181, col. 1664B–D)", "texto": "Também eram necessitados, atribulados e aflitos aqueles de quem se conta que Judas Macabeu, ocupada Jerusalém pelos antioquenos, retirou-se para um lugar deserto e ali vivia entre as feras, nos montes, com os seus. […] Outros, porém, reunindo-se em cavernas vizinhas e celebrando às escondidas o dia do sábado, foram denunciados a Filipe, encarregado do rei, e queimados pelas chamas, porque, por causa da religião e da observância, temiam levantar a mão em sua própria defesa; e é deles que o Apóstolo diz agora que habitaram em grutas e em cavernas da terra. As grutas são as naturais; as cavernas, as feitas pela mão do homem ou por algum acidente.", "link": "https://mlat.uzh.ch/browser/cps_2.HerBur.CoInEpP2", "original": "Illi quoque erant egentes et angustiati atque afflicti, de quibus refertur, quia Judas Machabaeus cum Jerusalem ab Antiochenis occupata esset, secesserat in desertum locum, ibique inter feras vitam in montibus cum suis agebat [...] Alii vero ad proximas coeuntes speluncas, et latenter Sabbati diem celebrantes, cum indicati essent Philippo praeposito regis, flammis succensi sunt, eo quod verebantur propter religionem et observantiam manu sibimet auxilium ferre, et hos nunc dicit Apostolus in speluncis et in cavernis terrae mansisse. Speluncae quidem naturales. cavernae autem quae manu vel aliquo casu factae sunt."}
+     ]
     }
-  ],
-  "texto": [
+   ]
+  },
+  "2": {
+   "temas": [
     {
-      "s": "A perseguição religiosa"
-    },
-    {
-      "v": 1,
-      "t": "Pouco tempo depois, o rei enviou um ancião ateniense para obrigar os judeus a abandonar as leis dos seus pais e a não viver mais segundo as leis de Deus,"
-    },
-    {
-      "v": 2,
-      "t": "e para profanar o templo de Jerusalém e dedicá-lo a Zeus Olímpico, e o do Garizim a Zeus Hospitaleiro, conforme eram os habitantes daquele lugar."
-    },
-    {
-      "v": 3,
-      "t": "Essa enxurrada de males era penosa e insuportável para todos."
-    },
-    {
-      "v": 4,
-      "t": "O templo ficou cheio de libertinagem e orgias dos pagãos, que se divertiam com prostitutas e tinham relações com mulheres nos átrios sagrados, e ainda levavam para dentro coisas proibidas."
-    },
-    {
-      "v": 5,
-      "t": "O altar estava coberto de ofertas ilícitas, proibidas pelas leis."
-    },
-    {
-      "v": 6,
-      "t": "Não era permitido guardar o sábado, nem celebrar as festas dos pais, nem sequer declarar-se judeu."
-    },
-    {
-      "v": 7,
-      "t": "Todo mês, no dia do aniversário do rei, eram levados, sob dura coação, a comer as vísceras dos sacrifícios; e, quando chegava a festa de Dioniso, eram obrigados a desfilar em procissão em honra de Dioniso, coroados de hera."
-    },
-    {
-      "v": 8,
-      "t": "Por sugestão de Ptolomeu, foi publicado nas cidades gregas vizinhas um decreto para que agissem do mesmo modo contra os judeus e os obrigassem a comer as vísceras dos sacrifícios,",
-      "np": 1
-    },
-    {
-      "v": 9,
-      "t": "e que matassem os que não quisessem adotar os costumes gregos. Podia-se ver, então, a desgraça que se abatia sobre eles."
-    },
-    {
-      "v": 10,
-      "t": "Duas mulheres foram denunciadas por terem circuncidado os filhos; levaram-nas publicamente pela cidade, com as crianças penduradas aos seios, e depois as atiraram do alto da muralha."
-    },
-    {
-      "v": 11,
-      "t": "Outros, que se tinham reunido nas cavernas vizinhas para celebrar às escondidas o sábado, foram denunciados a Filipe e queimados todos juntos, porque, por respeito à santidade daquele dia, não quiseram defender-se."
-    },
-    {
-      "s": "O sentido da provação"
-    },
-    {
-      "v": 12,
-      "t": "Peço aos que lerem este livro que não desanimem por causa dessas desgraças, mas considerem que esses castigos não foram para a destruição, e sim para a correção do nosso povo."
-    },
-    {
-      "v": 13,
-      "t": "Pois não deixar por muito tempo impunes os pecadores, mas castigá-los logo, é sinal de grande benevolência."
-    },
-    {
-      "v": 14,
-      "t": "Com as outras nações, o Senhor espera com paciência, para castigá-las quando tiverem chegado ao cúmulo dos seus pecados; mas conosco não quis agir assim,"
-    },
-    {
-      "v": 15,
-      "t": "para não ter de nos castigar mais tarde, quando os nossos pecados tivessem chegado ao máximo."
-    },
-    {
-      "v": 16,
-      "t": "Por isso, nunca retira de nós a sua misericórdia; corrige o seu povo com desgraças, mas não o abandona."
-    },
-    {
-      "v": 17,
-      "t": "Seja isto dito como lembrança; agora voltemos brevemente à narrativa."
-    },
-    {
-      "s": "O martírio de Eleazar"
-    },
-    {
-      "v": 18,
-      "t": "Eleazar, um dos principais escribas, homem já de idade avançada e de nobre aparência, era obrigado, abrindo-lhe a boca à força, a comer carne de porco."
-    },
-    {
-      "v": 19,
-      "t": "Mas ele, preferindo uma morte gloriosa a uma vida desonrada, caminhava por sua própria vontade para o instrumento de tortura,",
-      "np": 1
-    },
-    {
-      "v": 20,
-      "t": "cuspindo a carne, como devem fazer os que têm a coragem de rejeitar o que não é lícito provar, mesmo por amor à vida."
-    },
-    {
-      "v": 21,
-      "t": "Os encarregados daquele banquete sacrílego, por causa da antiga amizade com aquele homem, chamaram-no à parte e insistiram com ele para que mandasse trazer carne que lhe fosse permitido comer, preparada por ele mesmo, e fingisse comer a carne do sacrifício ordenada pelo rei,"
-    },
-    {
-      "v": 22,
-      "t": "para que, fazendo assim, escapasse da morte e fosse tratado com humanidade, por causa da velha amizade que tinha com eles."
-    },
-    {
-      "v": 23,
-      "t": "Mas ele tomou uma nobre decisão, digna da sua idade, da dignidade da sua velhice, dos cabelos brancos que tinha conquistado com honra, da sua conduta irrepreensível desde a infância e, sobretudo, da santa Lei dada por Deus; e respondeu logo que o mandassem para a morada dos mortos."
-    },
-    {
-      "v": 24,
-      "t": "E disse: Não é digno da nossa idade fingir; muitos jovens poderiam pensar que Eleazar, aos noventa anos, passou para os costumes estrangeiros,"
-    },
-    {
-      "v": 25,
-      "t": "e, por causa do meu fingimento, por um breve instante de vida, seriam enganados por mim, e eu atrairia desonra e mancha sobre a minha velhice."
-    },
-    {
-      "v": 26,
-      "t": "Pois, ainda que no momento eu escape do castigo dos homens, não escaparei, nem vivo nem morto, das mãos do Todo-poderoso.",
-      "np": 1
-    },
-    {
-      "v": 27,
-      "t": "Por isso, deixando agora a vida com coragem, eu me mostrarei digno da minha velhice"
-    },
-    {
-      "v": 28,
-      "t": "e deixarei aos jovens um nobre exemplo de como morrer, de boa vontade e com generosidade, pelas veneráveis e santas leis. Dito isso, foi logo para o suplício."
-    },
-    {
-      "v": 29,
-      "t": "Os que o conduziam, que pouco antes lhe tinham mostrado benevolência, tornaram-se hostis a ele, porque achavam que as palavras que tinha dito eram loucura."
-    },
-    {
-      "v": 30,
-      "t": "Quando estava para morrer sob os golpes, disse gemendo: O Senhor, que tem a santa ciência, sabe bem que eu, podendo escapar da morte, suporto no corpo dores cruéis, açoitado; mas na alma sofro isto com alegria, por temor a ele."
-    },
-    {
-      "v": 31,
-      "t": "Assim morreu, deixando a sua morte como exemplo de nobreza e memorial de virtude, não só aos jovens, mas à maior parte da nação."
+     "id": "castigo-para-correcao",
+     "titulo": "«Não para a destruição, e sim para a correção»: Deus castiga logo os seus",
+     "versiculos": [12, 13, 14, 15, 16],
+     "itens": [
+      {"id": "origenes-filocalia-27-6-castigo-e-beneficio", "autor": "Orígenes", "sobre": "mestre de Alexandria (c. 185–c. 254), escritor eclesiástico, não canonizado; texto da tradução latina de Rufino", "obra": "Filocalia (Philocalia)", "passagem": "cap. 27, § 6 (sobre o endurecimento do Faraó) (Philocalia, ed. J. A. Robinson, cap. 27, § 6 (texto da PG, Ψηφιακή Πατρολογία))", "texto": "Nos livros dos Macabeus diz-se algo assim: «Peço aos que lerem este livro que não desanimem por causa das desgraças, mas considerem que o que acontece não é para a ruína, e sim para a correção do nosso povo. Pois não deixar por muito tempo impunes os ímpios, mas fazê-los cair logo em castigos, é sinal de grande benefício; porque o Senhor não espera com paciência, como faz com as outras nações, até que, deixados os seus pecados, por fim os castigue mais tarde: não decidiu assim a nosso respeito. Corrigindo-nos com a desgraça, não abandona o seu povo.» Ora, se cair em castigos por causa dos pecados é sinal de grande benefício, então vê se o Faraó, castigado depois de endurecido o seu coração, e castigado junto com o seu povo, não foi castigado em vão, nem para o seu próprio mal.", "link": "https://web.archive.org/web/2024id_/https://khazarzar.skeptik.net/pgm/PG_Migne/Origenes_PG%2011-17/Philocalia.pdf", "original": "ἐν δὲ τοῖς Μακκαβαϊκοῖς τοιοῦτόν τι λέγεται· Παρακαλῶ δὲ τοὺς ἐντυγχάνοντας τῇδε τῇ βίβλῳ μὴ συστέλλεσθαι διὰ τὰς συμφορὰς, νομίζειν δὲ τὰ γινόμενα μὴ πρὸς ὄλεθρον ἀλλὰ πρὸς παιδείαν τοῦ γένους ἡμῶν εἶναι· καὶ γὰρ τὸ μὴ πολὺν χρόνον ἐᾶσθαι δυσσεβοῦντας, ἀλλ᾽ εὐθέως περιπίπτειν ἐπιτιμίοις, μεγάλης εὐεργεσίας σημεῖόν ἐστι· οὐ γὰρ καθάπερ ἐπὶ τῶν ἄλλων ἐθνῶν ἀναμένει μακροθυμῶν ὁ δεσπότης, ἕως εἰς τέλος ἀφιεμένων αὐτῶν τῶν ἁμαρτημάτων ὕστερον αὐτοὺς ἐκδικῇ, οὕτως καὶ ἐφ᾽ ἡμῶν ἔκρινεν· παιδεύων δὲ μετὰ συμφορᾶς οὐκ ἐγκαταλείπει τὸν ἑαυτοῦ λαόν. εἰ γὰρ τὸ ὑποπίπτειν ἐπιτιμίοις διὰ τὰ ἁμαρτήματα μεγάλης εὐεργεσίας ἐστὶ σημεῖον, ἐπιτιμώμενος καὶ ὁ Φαραὼ μετὰ τὸ ἐσκληρύνθαι αὐτοῦ τὴν καρδίαν, καὶ κολαζόμενος ἅμα τῷ λαῷ αὐτοῦ, ὅρα εἰ μὴ οὐ μάτην ἐπιτετίμηται μηδὲ ἐπὶ τῷ ἰδίῳ κακῷ."},
+      {"id": "filipe-harvengt-instituicao-clerigos-111-castigo-que-cura", "autor": "Filipe de Harvengt", "sobre": "abade premonstratense de Bonne-Espérance (c. 1100–1183)", "obra": "A formação dos clérigos (De institutione clericorum)", "passagem": "cap. 111 (PL 203, col. 1181D–1182B)", "texto": "Às vezes os eleitos sofrem coisas duras e tristes, e nesta vida miserável são sacudidos por misérias e moléstias, para que a sua maldade, como que cozida na fornalha, se reduza a cinza, e a pureza das virtudes adquiridas brilhe como a da prata ou do ouro. […] E no livro dos Macabeus: «Por muito tempo não deixar os pecadores agirem a seu gosto, mas castigá-los logo, é sinal de grande benefício.» E pouco adiante: «Corrigindo-nos nas adversidades, não abandona o seu povo.» Vedes que Deus não permite que os vícios dos seus eleitos cheguem ao cúmulo, mas quer cortá-los mais depressa pelo castigo, a fim de que, quanto mais miseráveis se achem agora por sofrerem por Cristo, mais dignos se tornem da misericórdia dele; e quanto mais forem contidos pelo jugo penoso que os aflige, de cabeça inclinada, tanto mais sejam exaltados quando chegar o tempo da glória.", "link": "https://mlat.uzh.ch/browser/cps_2.PhDeHa.DeInCl", "original": "Aliquando quippe ad hoc electi dura et tristia patiuntur, et in hac vita misera miseriis et molestiis quatiuntur, ut velut in camino vitiorum suorum decocta pravitas cinerescat, et in modum argenti sive auri, acquisita virtutum puritas enitescat. [...] Et in libro Machabaeorum: « Multo, ait, tempore non sinere peccatoribus ex sententia agere, sed statim ultiones adhibere, magni beneficii est indicium. » Et paulo infra: « Corripiens, ait, in adversis, populum suum non derelinquit. » Videtis quia electorum suorum Deus non sinit ad summum vitia cumulari, sed afflictione ultoria vult ea citius resecari, ut quo inpraesentiarum patiendo pro Christo inveniuntur miseriores, eo reddantur ejusdem misericordia digniores; et quo magis affligente poenali jugo cervice subdita coercentur, eo amplius, cum tempus gloriae venerit, exaltentur."},
+      {"id": "gorran-1pedro-4-17-deus-comeca-pelos-seus", "autor": "Nicolau de Gorran", "sobre": "frade dominicano francês (c. 1232–1295), comentador da Escritura; não canonizado", "obra": "Exposição das sete Epístolas Canônicas (In VII epistolas canonicas expositio)", "passagem": "Comentário a 1Pd 4,17 (cita 2 Mc 6,14) (Corpus Thomisticum (Parma 1869; entre as obras atribuídas a Tomás))", "texto": "«Comece pela casa de Deus», isto é, pelos santos, que são da família de Deus, em número e em mérito; o castigo terminará no futuro sobre o Diabo, porque os bons são punidos temporalmente no presente, e os maus, eternamente no futuro. Em 2 Macabeus 6: «Não é como nas outras nações, que o Senhor espera com paciência, para as punir, quando chegar o dia do juízo, na plenitude dos seus pecados». «Se o juízo», isto é, o da vingança divina, «começa primeiro por nós», isto é, pelos fiéis, que, fazendo penitência dos pecados, já obtivemos o perdão.", "link": "https://www.corpusthomisticum.org/xec2.html", "original": "Incipiat a domo Dei, idest a sanctis qui sunt de familia Dei, et numero et merito: terminabitur vero tempore futuro in Diabolo; quia boni puniuntur in praesenti temporaliter, mali vero in futuro aeternaliter. 2 Mach. 6, non enim sicut in ceteris nationibus Deus patienter expectat, ut eos cum judicii dies venerit, in plenitudine peccatorum puniat. Si autem judicium, scilicet ultionis divinae, incipit primum a nobis, scilicet fidelibus, qui de peccatis poenitendo jam veniam impetravimus."}
+     ]
     }
-  ],
-  "notas": [],
-  "comentarios": {}
+   ]
+  },
+  "3": {
+   "temas": [
+    {
+     "id": "primeiro-dos-lutadores",
+     "titulo": "Eleazar, o ancião que abriu o combate dos mártires",
+     "versiculos": [18, 19, 20],
+     "itens": [
+      {"id": "crisostomo-macabeus-3-eleazar-o-primeiro-dos-lutadores", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Sobre os santos Macabeus, homilia 3 (Εἰς τοὺς ἁγίους Μακκαβαίους)", "passagem": "homilia 3 (PG 50, col. 626–627)", "texto": "Venha, pois, ao meio de nós, em primeiro lugar, Eleazar, o ancião: princípio dos combates, alicerce do martírio, porta da arena, chefe da coragem, precursor da constância, cabelo branco que rejuvenesce, protomártir da Antiga Aliança, imagem de Pedro, o corifeu dos apóstolos. O inimigo cansou-se de lisonjear e de açoitar, e o castigado não deixou de falar. De pé estava o velho, a tremer de velhice; sentado, a respirar ameaça e morte, o tirano; e o que tremia saiu cheio de vigor, enquanto o que transbordava de força saiu vencido. […] Que modo novo de vitória! Sozinho, um velho açoitado pôs em fuga um exército inteiro que o crivava de setas.", "link": "https://web.archive.org/web/2024id_/https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/De%20Maccabeis.pdf", "original": "Οὐκοῦν πρῶτος ἡμῖν Ἐλεάζαρος ὁ πρεσβύτης εἰς μέσον ἡκέτω, ἡ τῶν ἀγώνων ἀρχὴ, ὁ τῆς μαρτυρίας θεμέλιος, τῶν σκαμμάτων ἡ θύρα, τῆς ἀνδρείας ὁ ἀρχηγὸς, τῆς καρτερίας ὁ πρόδρομος, ἡ νεάζουσα πολιὰ, ὁ τῆς Παλαιᾶς πρωτόμαρτυς, ἡ Πέτρου τοῦ κορυφαίου τῶν ἀποστόλων εἰκών· ἔκαμε κολακεύων καὶ μαστιγῶν ὁ πολέμιος, καὶ οὐκ ἐπαύσατο ῥητορεύων ὁ κολαζόμενος· εἱστήκει τρέμων ὁ πρεσβύτης ὑπὸ τοῦ γήρως, ἐκάθητο δὲ ἀπειλῆς καὶ φόνου πνέων ὁ τύραννος, καὶ ὁ μὲν τρέμων ἀπῆλθεν ἀκμάζων, ὁ δὲ σφριγῶν ἀπῆλθε νενικημένος· [...] Ὢ τρόπου νικητηρίων καινοῦ· ὅλην ὁμοῦ τοξεύουσαν στρατιὰν τυπτόμενος εἷς ἐτρέψατο γέρων."},
+      {"id": "escriva-amigos-de-deus-77-eleazar-e-a-fortaleza", "autor": "São Josemaria Escrivá", "sobre": "presbítero (1902–1975), fundador do Opus Dei", "obra": "Amigos de Deus (Amigos de Dios), homilia «Virtudes humanas»", "passagem": "n. 77 (cita 2 Mc 6,27-28) (escriva.org (texto oficial, em espanhol))", "texto": "Quando a contradição aumenta, o forte não se dobra. Lembrai o exemplo que nos narra o livro dos Macabeus: aquele ancião, Eleazar, que prefere morrer a quebrantar a lei de Deus. «Com ânimo darei a vida e me mostrarei digno da minha velhice, deixando aos jovens um nobre exemplo, para morrer valente e generosamente pelas nossas veneráveis e santas leis».", "link": "https://escriva.org/es/amigos-de-dios/77/", "original": "Cuando la contradicción arrecia, no se dobla. Recordad el ejemplo que nos narra el libro de los Macabeos: aquel anciano, Eleazar, que prefiere morir antes que quebrantar la ley de Dios. Animosamente entregaré la vida y me mostraré digno de mi vejez, dejando a los jóvenes un ejemplo noble, para morir valiente y generosamente por nuestras venerables y santas leyes."}
+     ]
+    },
+    {
+     "id": "fidelidade-no-pequeno",
+     "titulo": "Por que não comer: a fidelidade nas coisas pequenas",
+     "versiculos": [21, 22, 23, 26],
+     "itens": [
+      {"id": "ambrosio-de-iacob-ii-10-43-a-abstinencia-escola-de-virtude", "autor": "Santo Ambrósio", "sobre": "bispo de Milão (c. 340–397), Doutor da Igreja", "obra": "Sobre Jacó e a vida feliz (De Iacob et vita beata)", "passagem": "livro II, cap. 10, § 43 (PL 14, col. 632–633)", "texto": "O rei começou pelas lisonjas, porque julgava que os tormentos dele ainda se podiam vencer. «Envergonho-me da tua cabeça branca», disse Antíoco, «respeito a tua velhice, admiro a tua prudência: por que julgas que deves abster-te de bons manjares, que a natureza dá?» […] A isso respondeu o ancião: «Nós, Antíoco, não nos guiamos por capricho, mas somos presos ao respeito pela Lei, que manda abster-se da carne de porco. […] Se achas leve que comamos carne de porco, quem despreza a lei nas coisas mínimas, como a guardará nas grandes? […] A nossa abstinência é escola de castidade. Aprendemos assim a cortar a luxúria, a vencer os desejos, a excluir as concupiscências, a opor-nos aos prazeres do corpo. É também exercício de fortaleza não ceder aos castigos por causa da Lei.»", "link": "https://mlat.uzh.ch/browser/cps_2.AmbMed.DeJaEtV", "original": "Denique a blandimentis coepit, quia judicabat tormenta sua posse superari. Erubesco, inquit, canitiem tuam, revereor senectutem, miror prudentiam: cur abstinendum bonis epulis putes quas natura largitur? [...] Ad haec respondit senex: Nos, Antioche, non intentione ducimur, sed reverentia Legis tenemur, quae a suilla carne abstinendum praecipit. [...] Quod si hoc leve putas, ut carne vescamur suilla: qui in minimis legem contempserit, quomodo in magnis tenebit? [...] Abstinentia autem nostra disciplina est castimoniae. Discimus enim resecare luxuriam, cupiditates vincere, excludere concupiscentias, delectationibus corporis obviare. Fortitudinis quoque exercitium est, poenis pro Lege non cedere."},
+      {"id": "lapide-2mc6-26-por-que-comer-seria-pecado-mortal", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao Segundo Livro dos Macabeus (Commentaria in librum secundum Machabaeorum)", "passagem": "Comentário a 2 Mc 6,26 (Vg 6,26) (Lyon, Pelagaud, t. II (OCR do archive.org, letras corrigidas nos erros evidentes e o texto da Vulgata abreviado; não conferido na imagem); Lápide numera pela Vulgata)", "texto": "«Ainda que agora eu seja arrancado aos suplícios dos homens, nem vivo nem morto escaparei da mão do Todo-poderoso.» […] Eleazar teria pecado mortalmente contra Deus se comesse carne de porco por ordem de Antíoco, porque este mandava comê-la em desprezo da Lei e de Deus, para que, com esse sinal, se testemunhasse que se passava da Lei e de Deus para Antíoco e os seus deuses.", "link": "https://archive.org/details/commentariainscr02lapi", "original": "26. Nam etsi in praesenti tempore suppliciis hominum eripiar, sed manum Omnipotentis nec vivus nec defunctus effugiam. [...] Peccasset enim mortaliter Eleazarus in Deum, si porcinam jussu Antiochi comedisset; quia is eam comedi jubebat in contemptum legis et Dei, ut eo quasi signo testaretur se a lege et Deo ad Antiochum ejusque deos apostatare."}
+     ]
+    },
+    {
+     "id": "nao-fingir",
+     "titulo": "«Não é digno da nossa idade fingir»: o exemplo deixado aos jovens",
+     "versiculos": [24, 25, 27, 28],
+     "itens": [
+      {"id": "ambrosio-de-iacob-ii-10-44-a-velhice-e-porto", "autor": "Santo Ambrósio", "sobre": "bispo de Milão (c. 340–397), Doutor da Igreja", "obra": "Sobre Jacó e a vida feliz (De Iacob et vita beata)", "passagem": "livro II, cap. 10, § 44 (PL 14, col. 632–633)", "texto": "Um dos presentes, ou por compaixão da idade avançada ou por querer enganá-lo, disse: «Responde apenas que vais comer; nós te pouparemos de comer o alimento.» Mas Eleazar clamou: «De modo nenhum! Que eu não me torne, já velho, incentivo ao erro dos jovens, eu que até aqui fui modelo de uma conduta que salva! […] A velhice deve ser porto, e não naufrágio da vida anterior. Não te renegarei, Lei da pátria; não vos abjurarei, santas instituições dos antepassados; não vos descorarei, insígnias sacerdotais; não te mancharei em público, cabeça branca, com o pó da infidelidade!» Para que dizer mais? Morrendo entre os tormentos, tornou-se para os outros mestre de perseverança aquele que fora escolhido para exemplo de fraqueza.", "link": "https://mlat.uzh.ch/browser/cps_2.AmbMed.DeJaEtV", "original": "Et quidam seu longaevam miseratus aetatem, seu tentamentis circumvenire desiderans: Responde, inquit, tantummodo te manducaturum: nos te escae ejus immunem praestabimus. At ille clamans: Nequaquam, inquit, contingat mihi, ut fiam senex incentivum juvenilis erroris, qui huc usque eram forma salutaris instituti. [...] Senectus portus debet esse, non vitae superioris naufragium. Non te negabo, Lex patria; non abjurabo vos, sancta instituta majorum, non decolorabo vos, infulae sacerdotales; non te perfidiae pulvere turpabo palam, canities! Quid multa? Immoriendo tormentis factus est caeteris magisterium perseverantiae, qui electus erat ad infirmitatis exemplum."},
+      {"id": "joao-salisbury-policraticus-1-5-eleazar-e-o-exemplo", "autor": "João de Salisbury", "sobre": "bispo de Chartres (c. 1115–1180), secretário de São Tomás Becket", "obra": "Policraticus (Policraticus)", "passagem": "livro I, cap. 5 (PL 199, col. 400D)", "texto": "«Mais fortemente e mais depressa nos corrompem os exemplos de vício vindos de casa, quando se insinuam nas almas com grandes autores.» Eleazar mostrou-o de modo admirável: quando o instavam a ceder contra a lei do Senhor para salvar a vida, opôs o perigo do exemplo e disse: «Quem sou eu, Eleazar, de noventa anos, para passar à vida dos estrangeiros e seduzir jovens piedosos?»", "link": "https://mlat.uzh.ch/browser/cps_2.JoaSar.Polycr", "original": "Fortius et citius nos Corrumpunt vitiorum exempla domestica, magnis Cum subeunt animos auctoribus. Egregiae quidem Eleazarus cum redimendae vitae causa sollicitaretur committere in legem Domini, exempli periculum opposuit, dicens: « Quis ego sum Eleazarus nonaginta annorum, ut transeam ad vitam alienigenarum, et juvenes religiosos seducam? »"},
+      {"id": "francisco-audiencia-2022-05-04-eleazar-honra-da-fe", "autor": "Papa Francisco", "sobre": "papa (1936–2025)", "obra": "Audiência geral de 4 de maio de 2022: Catequese sobre a velhice, 8. «Eleazar, a coerência da fé, herança da honra»", "passagem": "n. 3 (sobre 2 Mc 6,18-31) (Santa Sé (vatican.va), texto italiano)", "texto": "O ponto central é este: desonrar a fé na velhice, para ganhar um punhado de dias, não se compara com a herança que ela deve deixar aos jovens, por gerações inteiras. […] Um velho que viveu a vida inteira na coerência da própria fé, e agora se adapta a fingir que a repudia, condena a nova geração a pensar que a fé toda foi uma ficção, um revestimento exterior que pode ser abandonado, pensando-se que se possa conservá-la no íntimo. […] Esse comportamento não honra a fé, nem diante de Deus.", "link": "https://www.vatican.va/content/francesco/it/audiences/2022/documents/20220504-udienza-generale.html", "original": "Il punto centrale è questo: disonorare la fede nella vecchiaia, per guadagnare una manciata di giorni, non è paragonabile con l’eredità che essa deve lasciare ai giovani, per intere generazioni a venire. [...] Un vecchio che è vissuto nella coerenza della propria fede per un’intera vita, e ora si adatta a fingerne il ripudio, condanna la nuova generazione a pensare che l’intera fede sia stata una finzione, un rivestimento esteriore che può essere abbandonato, pensando di poterlo conservare nel proprio intimo. [...] Un tale comportamento non onora la fede, neppure di fronte a Dio."}
+     ]
+    },
+    {
+     "id": "dor-no-corpo-alegria-na-alma",
+     "titulo": "«Suporto no corpo dores cruéis, mas na alma sofro isto com alegria»",
+     "versiculos": [30, 31],
+     "itens": [
+      {"id": "tomas-suma-ii-ii-q123a8-dor-e-alegria-de-eleazar", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Suma teológica (Summa theologiae)", "passagem": "II-II, q. 123, a. 8, corpo (cita 2 Mc 6,30) (Corpus Thomisticum (texto leonino))", "texto": "O ato principal da fortaleza é suportar certas tristezas segundo a apreensão da alma, como perder a vida do corpo (que o virtuoso ama, não só por ser um bem natural, mas por ser necessária às obras da virtude) e o que a ela pertence, e também suportar coisas dolorosas segundo o tato do corpo, como feridas e açoites. Por isso o forte tem, de um lado, de que se deleitar, a saber, com o próprio ato da virtude e com o seu fim, e, de outro, de que se doer, ao considerar a perda da própria vida e no corpo. Assim lemos em 2 Macabeus 6 que Eleazar disse: «Suporto duras dores no corpo; segundo a alma, porém, por temor de ti, sofro isto de bom grado». A dor sensível do corpo faz que não se sinta o deleite espiritual da virtude, a não ser que, por superabundante graça de Deus, a alma seja elevada às coisas divinas com tal força que o deleite nelas vença os tormentos do corpo; assim o bem-aventurado Tibúrcio, caminhando com os pés descalços sobre brasas acesas, disse que lhe parecia andar sobre flores de rosas.", "link": "https://www.corpusthomisticum.org/sth3123.html", "original": "Principalis vero actus fortitudinis est sustinere aliqua tristia secundum apprehensionem animae, puta quod homo amittit corporalem vitam (quam virtuosus amat, non solum inquantum est quoddam bonum naturale, sed etiam inquantum est necessaria ad opera virtutum) et quae ad eam pertinent, et iterum sustinere aliqua dolorosa secundum tactum corporis, puta vulnera et flagella. Et ideo fortis ex una parte habet unde delectetur, scilicet secundum delectationem animalem, scilicet de ipso actu virtutis et de fine eius, ex alia vero parte habet unde doleat, et animaliter, dum considerat amissionem propriae vitae, et corporaliter. Unde, ut legitur II Machab. VI, Eleazarus dixit, diros corporis sustineo dolores, secundum animam vero, propter timorem tuum, libenter haec patior. Sensibilis autem dolor corporis facit non sentiri animalem delectationem virtutis, nisi forte propter superabundantem Dei gratiam, quae fortius elevat animam ad divina, in quibus delectatur, quam a corporalibus poenis afficiatur; sicut beatus Tiburtius, cum super carbones incensos nudis plantis incederet, dixit quod videbatur sibi super roseos flores ambulare."},
+      {"id": "origenes-exortacao-22-eleazar-morte-livre-6-30", "autor": "Orígenes", "sobre": "mestre de Alexandria (c. 185–c. 254), escritor eclesiástico, não canonizado; texto da tradução latina de Rufino", "obra": "Exortação ao martírio (Exhortatio ad martyrium)", "passagem": "§ 22 (PG 11, col. 586–596 (ed. de Koetschau, § 22))", "texto": "Quem poderia ser louvado com tanta razão, depois de morto, como aquele que aceitou a morte por piedade, de livre vontade? Tal foi Eleazar, que, «preferindo uma morte gloriosa a uma vida desonrada, caminhava por sua própria vontade para o instrumento de tortura». […] Peço que, ao chegardes às portas da morte, ou melhor, da liberdade, sobretudo se vos infligirem dores (pois não há como desesperar de que, por desígnio das forças adversas, venhais a sofrê-las), possais dizer algo assim: «Ao Senhor, que possui o santo conhecimento, é manifesto que, podendo livrar-me da morte, suporto no corpo dores cruéis sob os açoites, mas na alma as sofro com alegria, por temor dele.» Tal foi a morte de Eleazar, que se pôde dizer dele: «Não só aos jovens, mas à maior parte da nação deixou a sua morte como exemplo de nobreza e memória de virtude.»", "link": "https://web.archive.org/web/2024id_/https://khazarzar.skeptik.net/pgm/PG_Migne/Origenes_PG%2011-17/Exhortatio%20ad%20martyrium.pdf", "original": "τίς δ᾽ ἂν οὕτως εὐλόγως ἐπαινοῖτο τεθνηκὼς ὡς ὁ αὐτοπροαιρέτως τὸν θάνατον ὑπὲρ εὐσεβείας ἀναδεξάμενος; ὁποῖος ἦν ὁ Ἐλεάζαρος «τὸν μετ᾽ εὐκλείας θάνατον μᾶλλον ἢ τὸν μετὰ μύσους βίον ἀναδεξάμενος καὶ αὐτοπροαιρέτως ἐπὶ τὸ τύμπανον προάγων» [...] εὔχομαι δὲ ὑμᾶς παρὰ ταῖς θύραις τοῦ θανάτου μᾶλλον δὲ τῆς ἐλευθερίας γενομένους, μάλιστα εἰ πόνοι προσάγοιντο (οὐδὲν γάρ ἐστιν ἀπελπίσαι ἀπὸ τῆς βουλῆς τῶν ἀντικειμένων ἐνεργειῶν παθεῖν ὑμᾶς), τοιαῦτα εἰπεῖν· «τῷ κυρίῳ τῷ τὴν ἁγίαν γνῶσιν ἔχοντι φανερόν ἐστιν ὅτι δυνάμενος ἀπολυθῆναι τοῦ θανάτου σκληρὰς ὑποφέρω κατὰ σῶμα ἀλγηδόνας μαστιγούμενος, κατὰ ψυχὴν δὲ ἡδέως διὰ τὸν αὐτοῦ φόβον ταῦτα πάσχω.» τοιοῦτος δὴ ὁ θάνατος Ἐλεαζάρου ἦν, ὡς ἐπειρῆσθαι αὐτῷ· «οὐ μόνον τοῖς νέοις ἀλλὰ καὶ τοῖς πλείστοις τοῦ ἔθνους τὸν ἑαυτοῦ θάνατον γενναιότητος ὑπόδειγμα καὶ μνημόσυνον ἀρετῆς καταλέλοιπε.»"}
+     ]
+    }
+   ]
+  }
+ }
 }
