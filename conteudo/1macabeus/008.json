@@ -1,0 +1,78 @@
+{
+ "livro": "1macabeus",
+ "cap": 8,
+ "estado": "em revisão",
+ "atualizado": "2026-12-22",
+ "trechos": [
+  {"id": "1", "titulo": "A fama dos romanos", "de": 1},
+  {"id": "2", "titulo": "A aliança com Roma", "de": 17}
+ ],
+ "texto": [
+  {"s": "A fama dos romanos"},
+  {"v": 1, "t": "Judas ouviu falar da fama dos romanos: que tratavam com benevolência todos os que se aliavam a eles e faziam amizade com todos os que os procuravam,"},
+  {"v": 2, "t": "e que eram muito poderosos. Contaram-lhe as suas guerras e as façanhas que tinham realizado entre os gálatas, como os tinham dominado e submetido a tributo;"},
+  {"v": 3, "t": "o que tinham feito na Espanha para se apoderarem das minas de prata e de ouro que ali há;"},
+  {"v": 4, "t": "como, com a sua prudência e perseverança, tinham conquistado toda aquela terra, embora ficasse muito longe deles; como tinham vencido os reis que vieram contra eles desde os confins da terra, esmagando-os e infligindo-lhes grandes derrotas, enquanto os outros lhes pagam tributo todos os anos;"},
+  {"v": 5, "t": "como tinham derrotado na guerra e submetido Filipe e Perseu, reis de Cetim, e os que se tinham levantado contra eles;"},
+  {"v": 6, "t": "como Antíoco, o grande rei da Ásia, que lhes movera guerra com cento e vinte elefantes, cavalaria, carros e um exército muito numeroso, fora esmagado por eles;"},
+  {"v": 7, "t": "como o tinham capturado vivo e lhe tinham imposto, a ele e aos seus sucessores, um pesado tributo, a entrega de reféns e a cessão"},
+  {"v": 8, "t": "da Índia, da Média e da Lídia, das suas melhores províncias, que tomaram dele e deram ao rei Eumenes;"},
+  {"v": 9, "t": "como os da Grécia planejaram atacá-los e destruí-los, e os romanos o souberam;"},
+  {"v": 10, "t": "enviaram contra eles um só general e os combateram; muitos deles caíram mortos, levaram cativas as suas mulheres e os seus filhos, saquearam-nos, apoderaram-se da sua terra, derrubaram as suas fortalezas e os reduziram à escravidão até o dia de hoje;"},
+  {"v": 11, "t": "como aniquilaram e submeteram os outros reinos e as ilhas que alguma vez lhes resistiram;"},
+  {"v": 12, "t": "mas com os seus amigos e com os que confiavam neles mantiveram a amizade. Dominaram reinos próximos e distantes, e todos os que ouviam o seu nome os temiam."},
+  {"v": 13, "t": "Aqueles a quem querem ajudar a reinar, reinam; e depõem os que querem. Assim se elevaram muito alto."},
+  {"v": 14, "t": "E, apesar de tudo isso, nenhum deles pôs o diadema nem se vestiu de púrpura para se engrandecer."},
+  {"v": 15, "t": "Criaram um senado, onde trezentos e vinte conselheiros deliberam todos os dias, cuidando sempre do povo, para que seja bem governado."},
+  {"v": 16, "t": "Todos os anos confiam a um só homem o governo e o domínio de toda a sua terra; todos obedecem a esse único, e não há entre eles inveja nem rivalidade."},
+  {"s": "A aliança com Roma"},
+  {"v": 17, "t": "Judas escolheu Eupólemo, filho de João, filho de Acos, e Jasão, filho de Eleazar, e enviou-os a Roma para estabelecerem amizade e aliança com eles,"},
+  {"v": 18, "t": "e para que os livrassem do jugo, pois viam que o reino dos gregos reduzia Israel à escravidão."},
+  {"v": 19, "t": "Foram a Roma, depois de uma viagem muito longa, entraram no senado e tomaram a palavra:"},
+  {"v": 20, "t": "Judas, chamado Macabeu, os seus irmãos e o povo dos judeus nos enviaram a vós para estabelecer convosco aliança e paz, e para sermos inscritos entre os vossos aliados e amigos."},
+  {"v": 21, "t": "A proposta lhes agradou."},
+  {"v": 22, "t": "Esta é a cópia da carta que responderam, gravada em placas de bronze e enviada a Jerusalém, para que ficasse lá como memorial da paz e da aliança:"},
+  {"v": 23, "t": "Prosperidade aos romanos e à nação dos judeus, no mar e na terra, para sempre; e que a espada e o inimigo estejam longe deles."},
+  {"v": 24, "t": "Se Roma, primeiro, ou algum dos seus aliados, em qualquer parte do seu domínio, sofrer uma guerra,"},
+  {"v": 25, "t": "a nação dos judeus lutará ao seu lado de todo o coração, conforme as circunstâncias o exigirem;"},
+  {"v": 26, "t": "e não darão nem fornecerão aos inimigos trigo, armas, dinheiro ou navios, conforme decidiu Roma; e cumprirão os seus compromissos sem receber nada em troca."},
+  {"v": 27, "t": "Do mesmo modo, se a nação dos judeus sofrer primeiro uma guerra, os romanos lutarão ao seu lado de boa vontade, conforme as circunstâncias o permitirem;"},
+  {"v": 28, "t": "e aos inimigos não se darão trigo, armas, dinheiro ou navios, conforme decidiu Roma; e cumprirão esses compromissos sem fraude."},
+  {"v": 29, "t": "Nesses termos os romanos fizeram o tratado com o povo dos judeus."},
+  {"v": 30, "t": "Se, depois disso, uma ou outra parte quiser acrescentar ou suprimir alguma cláusula, poderá fazê-lo de comum acordo, e o que for acrescentado ou suprimido terá valor."},
+  {"v": 31, "t": "Quanto aos males que o rei Demétrio lhes está causando, nós lhe escrevemos, dizendo: Por que fizeste pesar o teu jugo sobre os nossos amigos e aliados judeus?"},
+  {"v": 32, "t": "Se eles voltarem a queixar-se de ti, nós lhes faremos justiça e te faremos guerra por mar e por terra."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 5, "texto": "Filipe V e o seu filho Perseu, reis da Macedônia.", "origem": "revista do projeto antigo: só quem são", "apos": "Cetim"},
+  {"id": "n02", "v": 6, "texto": "Antíoco III, o Grande, pai de Antíoco Epífanes.", "origem": "revista do projeto antigo: só quem é", "apos": "Ásia"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "o-elogio-dos-romanos",
+     "titulo": "O elogio dos romanos: a prudência que vence e a inveja que se esconde",
+     "versiculos": [4, 14, 16],
+     "itens": [
+      {"id": "lapide-1mc8-4-vencer-os-vicios-com-conselho-e-paciencia", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao Primeiro Livro dos Macabeus (Commentaria in librum primum Machabaeorum)", "passagem": "Comentário a 1 Mc 8,4 (Vg 8,3-4): «possederunt omnem locum consilio suo et patientia» (Lyon, Pelagaud, t. II (OCR do archive.org; letras corrigidas nos erros evidentes, sem conferência na imagem); Lápide numera pela Vulgata)", "texto": "Em sentido moral: aprende aqui dos romanos que todos os inimigos, tanto do corpo como da alma, isto é, todas as paixões e todos os vícios, se vencem com prudência e paciência, isto é, com longanimidade, com constância e perseverança paciente em combatê-los; pois nada há tão estranho, tão poderoso, tão feroz, que a prudência e a constância não domem. […] Em sentido místico, diz Hugo: Os santos possuem o céu pela prudência, quando seguem o conselho de Cristo: «Bem-aventurados os pobres em espírito, porque deles é o reino dos céus»; e possuem a terra pela paciência, segundo as palavras de Cristo no mesmo lugar: «Bem-aventurados os mansos, porque possuirão a terra».", "link": "https://archive.org/details/commentariainscr02lapi", "original": "Moral. Disce hic a Romanis omnes hostes, tam corporis quam animae, adeoque omnes cupiditates et passiones animi, omniaque vitia superari consilio et patientia, id est longanimitate, longanimique constantia et perseverantia in illis debellandis; nihil enim tam insolitum, tam potens, tam efferum, quod consilium et constantia non edoment. [...] Mystice Hugo: Sancti, ait, possident caelum consilio, dum scilicet sequuntur consilium Christi: Beati pauperes spiritu, quoniam ipsorum est regnum caelorum; terram vero possident patientia, juxta illud Christi ibidem: Beati mites, quoniam ipsi possidebunt terram."},
+      {"id": "lapide-1mc8-16-sem-inveja-entre-os-romanos", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao Primeiro Livro dos Macabeus (Commentaria in librum primum Machabaeorum)", "passagem": "Comentário a 1 Mc 8,16 (Vg 8,16): «Et non est invidia, neque zelus inter eos» (Lyon, Pelagaud, t. II (OCR do archive.org; letras corrigidas nos erros evidentes, sem conferência na imagem); Lápide numera pela Vulgata)", "texto": "Não havia inveja entre os primeiros romanos, que, contentes com pouco, desprezavam riquezas e honras, como foram Camilo, Cincinato, Cúrio, Fábio e outros; mas os seus descendentes, no tempo de Judas Macabeu, cobiçando as riquezas e as dignidades da república, começaram a sofrer de ambição e de inveja, ainda que ocultas: não ousavam mostrá-las por fora, para não serem tidos por soberbos e avarentos e, por isso, afastados do governo. Pouco depois, porém, a ambição e a inveja interiores romperam para fora, quando Mário disputou com Sila em guerra civil, Júlio César com Pompeu, Augusto com Antônio; e então a sua república foi arruinada.", "link": "https://archive.org/details/commentariainscr02lapi", "original": "Non erat invidia apud Romanos primos, qui paucis contenti, opes et honores spernebant, ut fuere Camillus, Cincinnatus, Curius, Fabius, etc.; sed posteri eorum inhiantes opibus et dignitatibus Reipublicae tempore Judae Machabaei coepere laborare ambitione et invidia, sed interna: non enim audebant exterius eam prodere, ne haberentur superbi, avari, ideoque a gubernatione repellerentur; sed paulo post interna ambitio et invidia in externam erupit, cum Marius contra Syllam bello civili contendit, Julius Caesar contra Pompeium, Augustus contra Antonium; tuncque respublica eorum pessundata est."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "alianca-com-roma",
+     "titulo": "A aliança com Roma: falta de confiança em Deus ou prudência lícita?",
+     "versiculos": [17, 18, 20],
+     "itens": [
+      {"id": "ruperto-victoria-verbi-x-26-alianca-com-roma", "autor": "Ruperto de Deutz", "sobre": "abade beneditino (c. 1075–1129), teólogo", "obra": "Sobre a vitória do Verbo de Deus (De victoria Verbi Dei) X, 26", "passagem": "sobre 1 Mc 8,17-20 (PL 169, col. 1441D–1442D)", "texto": "Aos Macabeus vitoriosos, no meio do seu esplendor, sobreveio algo obscuro: a Judas, Jônatas e Simão. Ilustres pelas suas vitórias, eles mesmos enviaram embaixadas a Roma, poderosa e famosa, para estabelecer aliança e amizade. A Escritura, que conta os seus feitos, não os repreende por isso; contudo, é fácil ver que não era seguro diante de Deus, nem permitido pela Lei aos judeus, buscar a amizade das nações. Mas, assim como foram gloriosos em vida, também o foram depois da morte, porque, se contraíram nisso algum pó, algum pó de vaidade, ele foi inteiramente apagado pela morte prematura de cada um. Judas foi o primeiro a enviar a Roma, para firmar com os romanos amizade e aliança; e entretanto o rei Demétrio, depois da queda de Nicanor e do seu exército, mandou de novo à Judeia Báquides e Alcimo, e naquela batalha caiu o herói que salvava o povo de Israel. Depois Jônatas enviou a Roma para renovar a amizade com eles, e pouco depois foi cercado e morto por traição de Trífon. Do mesmo modo, Simão enviou para renovar a amizade, e logo depois foi morto à traição pelo seu genro Ptolomeu. Tais desfechos parecem obscurecer o fim de cada um, como se eles tivessem diminuído o auxílio do Céu ao buscar nos homens do mundo um apoio de paz e de segurança. Mas um espírito atento prefere de bom grado outra causa: eles partiram tão cedo porque, como o Apóstolo diz dos santos, «dos quais o mundo não era digno», assim também desses chefes, tão grandes, o povo daquele tempo não era digno, para que permanecessem por muito tempo.", "link": "https://mlat.uzh.ch/browser/cps_2.RupTui.DeViVeD", "original": "Sub obscurum quiddam fratribus victoriosis in medio suae claritatis accidit, Judae, Jonathae atque Simoni, quod videlicet victoriis clarificati, ultro miserunt societatem et amicitiam statuere cum Romanis potentibus et famosis, quamvis super hac re non culpet eos Scriptura, res gestas continens ipsorum, nihilominus tamen animadvertere promptum est non fuisse tutum coram Deo neque lege concessum Judaeis, ut expeterent amicitias gentium, verumtamen sicut fuerunt in vita sua, ita et post mortem gloriosi sunt, quia si quid pulveris aut pulvere vanitatis taliter admiserunt, omnino deletum est cita subsequente morte singulorum. Denique Judas primus miserat Romam, constituere cum illis amicitiam et societatem, et interea Demetrius rex post casum Nicanoris et exercitus ejus, apposuit Bachidem et Alchimum rursus mittere in Judaeam et in illo praelio cecidit ille potens qui salvum faciebat populum Israel. Deinde Jonathas Romam miserat, statuere et renovare cum illis amicitiam, et postmodum a Triphone dolis circumventus atque occisus est. Similiter Simon miserat cum illis renovare amicitiam, nec multum post a genero suo Ptolomaeo per insidias interfectus est. Tales eventus singulorum fines obscurare videntur, quod videlicet, in eo sibi coeleste diminuerint auxilium, dum quaerunt ab hominibus saeculi quasi pacis et securitatis firmamentum. Porro diligens animus causam aliam libentius arbitratur, scilicet, quod idcirco taliter in brevi decesserint, quia sicut de sanctis dicit Apostolus: « Quibus dignus non erat mundus; » ita et talibus ac tantis ducibus ut diu permanerent, tunc temporis dignus non erat ille populus"},
+      {"id": "lapide-1mc8-17-judas-podia-aliar-se-com-roma", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao Primeiro Livro dos Macabeus (Commentaria in librum primum Machabaeorum)", "passagem": "Comentário a 1 Mc 8,17 (Vg 8,17): «Et misit eos Romam constituere cum illis amicitiam» (Lyon, Pelagaud, t. II (OCR do archive.org; letras corrigidas nos erros evidentes, sem conferência na imagem); Lápide numera pela Vulgata)", "texto": "Judas estava pressionado de um lado pelas tropas poderosas de Demétrio, de outro pelas ciladas de Menelau, de Jasão e de Alcimo, falsos pontífices, e portanto apóstatas, rivais e inimigos seus; e via que, com poucos judeus fiéis, não podia resistir-lhes por muito tempo. Recorreu, pois, com prudência, aos romanos, que então eram os senhores do mundo, e pediu o seu auxílio por meio de uma aliança. […] Também não havia nessa aliança perigo de idolatria nem de outro mal, porque os romanos permitiam a todos os povos os seus deuses e a religião da pátria. […] Foi, portanto, lícito, e até piedoso e santo, que Judas fizesse pacto com os romanos, para defender e proteger, com o auxílio deles, a pátria, a república, a Igreja, a fé verdadeira e a religião, que Antíoco e os apóstatas tentavam destruir.", "link": "https://archive.org/details/commentariainscr02lapi", "original": "Premebatur Judas hinc validis copiis Demetrii, inde dolis Menelai, Jasonis et Alcimi pseudo-Pontificum, ideoque apostatarum, aemulorum et hostium suorum: ac videbat se cum paucis fidis Judaeis diu eis resistere non posse. Prudenter ergo ad Romanos tunc rerum dominos confugit, eorumque opem foedus ineundo imploravit. [...] Nec erat in hoc foedere periculum idololatriae, aut alterius mali, quia Romani omnibus gentibus permittebant suos deos patriamque religionem. [...] Licite ergo, imo pie et sancte Judas cum Romanis pactum iniit, ut eorum ope patriam, rempublicam, Ecclesiam, veramque fidem et religionem, quam Antiochus et Apostatae evertere conabantur, tueretur et propugnaret."}
+     ]
+    }
+   ]
+  }
+ }
+}
