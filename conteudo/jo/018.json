@@ -1,0 +1,37 @@
+{
+ "livro": "jo",
+ "cap": 18,
+ "estado": "em preparo",
+ "atualizado": "2026-12-23",
+ "trechos": [
+  {"id": "1", "titulo": "Segundo discurso de Baldad", "de": 1}
+ ],
+ "texto": [
+  {"s": "Segundo discurso de Baldad"},
+  {"v": 1, "t": "Então Baldad, o suíta, tomou a palavra e disse:"},
+  {"v": 2, "l": ["Até quando ficareis caçando palavras?", "Refleti primeiro, e depois falaremos."], "np": 1},
+  {"v": 3, "l": ["Por que somos tidos como animais", "e passamos por estúpidos aos vossos olhos?"]},
+  {"v": 4, "l": ["Tu, que te despedaças na tua ira,", "deverá a terra ficar deserta por tua causa,", "e a rocha mudar de lugar?"]},
+  {"v": 5, "l": ["Sim, a luz do ímpio se apaga,", "e a chama do seu fogo deixa de brilhar."], "np": 1},
+  {"v": 6, "l": ["A luz se escurece na sua tenda,", "e a lâmpada que o ilumina se apaga."]},
+  {"v": 7, "l": ["Os seus passos vigorosos se encurtam,", "e os seus próprios planos o derrubam."]},
+  {"v": 8, "l": ["Pois os seus pés o levam para a rede,", "e ele caminha sobre as malhas."]},
+  {"v": 9, "l": ["O laço o agarra pelo calcanhar,", "e a armadilha o prende."]},
+  {"v": 10, "l": ["A corda está escondida no chão para ele,", "e a armadilha, no caminho."]},
+  {"v": 11, "l": ["Terrores o assustam de todos os lados", "e o perseguem a cada passo."], "np": 1},
+  {"v": 12, "l": ["A fome consome o seu vigor,", "e a desgraça está pronta ao seu lado."]},
+  {"v": 13, "l": ["Devora-lhe os membros da pele,", "o primogênito da morte devora-lhe os membros."]},
+  {"v": 14, "l": ["É arrancado da tenda em que confiava", "e levado ao rei dos terrores."]},
+  {"v": 15, "l": ["Na sua tenda mora quem não é dos seus,", "e espalha-se enxofre sobre a sua morada."]},
+  {"v": 16, "l": ["Embaixo secam as suas raízes,", "em cima murcham os seus ramos."], "np": 1},
+  {"v": 17, "l": ["A sua memória desaparece da terra,", "e já não se diz o seu nome nas ruas."]},
+  {"v": 18, "l": ["Empurram-no da luz para as trevas", "e o expulsam do mundo."]},
+  {"v": 19, "l": ["Não deixa filho nem neto no seu povo,", "nem sobrevivente na sua morada."]},
+  {"v": 20, "l": ["Com o seu dia se espantam os do ocidente,", "e os do oriente se enchem de horror."]},
+  {"v": 21, "l": ["Assim são as moradas do injusto,", "tal é o lugar de quem não conhece a Deus."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 13, "apos": "morte", "texto": "O primogênito da morte: imagem de uma doença mortal.", "origem": "projeto antigo, revista (tirado o «talvez»)"}
+ ],
+ "comentarios": {}
+}

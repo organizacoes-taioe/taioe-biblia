@@ -1,0 +1,38 @@
+{
+ "livro": "jo",
+ "cap": 16,
+ "estado": "em preparo",
+ "atualizado": "2026-12-23",
+ "trechos": [
+  {"id": "1", "titulo": "Jó: consoladores que só fazem sofrer", "de": 1},
+  {"id": "2", "titulo": "Jó: tenho uma testemunha no céu", "de": 18}
+ ],
+ "texto": [
+  {"s": "Jó: consoladores que só fazem sofrer"},
+  {"v": 1, "t": "Jó tomou a palavra e disse:"},
+  {"v": 2, "l": ["Já ouvi muitas coisas como essas;", "sois todos consoladores que só fazem sofrer."], "np": 1},
+  {"v": 3, "l": ["Não terão fim essas palavras de vento?", "Que é que te provoca a responder?"]},
+  {"v": 4, "l": ["Também eu poderia falar como vós,", "se estivésseis no meu lugar;", "poderia fazer discursos contra vós", "e abanar a cabeça sobre vós."]},
+  {"v": 5, "l": ["Eu vos animaria com a minha boca,", "e o mover dos meus lábios vos daria alívio."]},
+  {"v": 6, "l": ["Se falo, a minha dor não se alivia;", "se me calo, em que ela diminui?"], "np": 1},
+  {"v": 7, "l": ["Mas agora ele me esgotou;", "devastaste toda a minha família."]},
+  {"v": 8, "l": ["Tu me agarraste, e isso se tornou testemunha contra mim;", "a minha magreza se levanta contra mim", "e me acusa na minha cara."]},
+  {"v": 9, "l": ["Na sua ira ele me rasga e me persegue;", "range os dentes contra mim;", "o meu inimigo afia contra mim os olhos."]},
+  {"v": 10, "l": ["Abrem a boca contra mim,", "batem-me nas faces com desprezo,", "juntam-se todos contra mim."]},
+  {"v": 11, "l": ["Deus me entregou aos injustos", "e me lançou nas mãos dos ímpios."]},
+  {"v": 12, "l": ["Eu vivia tranquilo, e ele me despedaçou;", "agarrou-me pela nuca e me esmigalhou;", "fez de mim o seu alvo."], "np": 1},
+  {"v": 13, "l": ["Os seus arqueiros me cercam;", "atravessa os meus rins sem piedade", "e derrama por terra o meu fel."]},
+  {"v": 14, "l": ["Abre em mim brecha sobre brecha,", "lança-se sobre mim como um guerreiro."]},
+  {"v": 15, "l": ["Costurei um saco sobre a minha pele", "e afundei no pó a minha força."]},
+  {"v": 16, "l": ["O meu rosto está vermelho de tanto chorar,", "e sobre as minhas pálpebras paira a sombra da morte,"]},
+  {"v": 17, "l": ["embora não haja violência nas minhas mãos", "e a minha oração seja pura."]},
+  {"s": "Jó: tenho uma testemunha no céu"},
+  {"v": 18, "l": ["Terra, não cubras o meu sangue,", "e que o meu clamor não encontre lugar onde parar!"], "np": 1},
+  {"v": 19, "l": ["Ainda agora tenho uma testemunha no céu,", "um defensor nas alturas."]},
+  {"v": 20, "l": ["Os meus amigos zombam de mim,", "mas os meus olhos derramam lágrimas diante de Deus,"]},
+  {"v": 21, "l": ["para que ele defenda o homem diante de Deus,", "como um homem defende o seu amigo."]},
+  {"v": 22, "l": ["Pois os meus poucos anos estão passando,", "e vou pelo caminho de onde não voltarei."]}
+ ],
+ "notas": [],
+ "comentarios": {}
+}

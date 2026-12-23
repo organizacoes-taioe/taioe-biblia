@@ -1,0 +1,32 @@
+{
+ "livro": "jo",
+ "cap": 17,
+ "estado": "em preparo",
+ "atualizado": "2026-12-23",
+ "trechos": [
+  {"id": "1", "titulo": "Jó: só me resta o túmulo", "de": 1}
+ ],
+ "texto": [
+  {"s": "Jó: só me resta o túmulo"},
+  {"v": 1, "l": ["O meu espírito se desfaz,", "os meus dias se apagam,", "só me resta o túmulo."], "np": 1},
+  {"v": 2, "l": ["Não estou cercado de zombadores?", "Os meus olhos passam a noite vendo as suas provocações."]},
+  {"v": 3, "l": ["Sê tu mesmo o meu fiador junto de ti;", "quem mais me daria a mão como garantia?"]},
+  {"v": 4, "l": ["Pois fechaste a inteligência deles;", "por isso não os deixarás triunfar."]},
+  {"v": 5, "l": ["Quem entrega os amigos para repartir os seus bens,", "os olhos dos seus filhos se consumirão."]},
+  {"v": 6, "l": ["Fez de mim o assunto dos provérbios do povo;", "sou alguém em cujo rosto se cospe."], "np": 1},
+  {"v": 7, "l": ["Os meus olhos se apagam de tristeza,", "e todos os meus membros são como uma sombra."]},
+  {"v": 8, "l": ["Os retos ficam assombrados com isso,", "e o inocente se indigna contra o ímpio."]},
+  {"v": 9, "l": ["Mas o justo se mantém no seu caminho,", "e quem tem as mãos puras aumenta a sua força."]},
+  {"v": 10, "l": ["Quanto a vós, voltai todos, vinde de novo:", "não encontrarei entre vós um só sábio."], "np": 1},
+  {"v": 11, "l": ["Os meus dias passaram, desfizeram-se os meus planos,", "os desejos do meu coração."]},
+  {"v": 12, "l": ["Eles transformam a noite em dia:", "a luz, dizem, está perto das trevas."]},
+  {"v": 13, "l": ["Se espero, a morada dos mortos é a minha casa;", "nas trevas estendi o meu leito."], "np": 1},
+  {"v": 14, "l": ["À cova eu disse: Tu és meu pai;", "aos vermes: Minha mãe e minha irmã!"]},
+  {"v": 15, "l": ["Onde está, então, a minha esperança?", "A minha esperança, quem a verá?"]},
+  {"v": 16, "l": ["Descerá ela às portas da morada dos mortos,", "quando juntos descermos ao pó?"]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 3, "apos": "garantia", "texto": "Apertar a mão de alguém era o gesto de quem se tornava fiador dele, responsável pela sua dívida.", "origem": "nova (costume: o aperto de mão do fiador)"}
+ ],
+ "comentarios": {}
+}
