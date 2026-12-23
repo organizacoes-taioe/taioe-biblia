@@ -1,7 +1,7 @@
 {
  "livro": "1macabeus",
  "cap": 11,
- "estado": "em preparo",
+ "estado": "em revisão",
  "atualizado": "2026-12-23",
  "trechos": [
   {"id": "1", "titulo": "Ptolomeu contra Alexandre", "de": 1},
@@ -97,5 +97,57 @@
   {"id": "n01", "v": 32, "texto": "Pai e parente: títulos honoríficos da corte.", "origem": "projeto antigo, revista"},
   {"id": "n02", "v": 59, "texto": "A Escada de Tiro era um promontório íngreme ao sul de Tiro.", "origem": "projeto antigo, revista"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "ambicao-de-ptolomeu",
+     "titulo": "A ambição de Ptolomeu, que morre três dias depois do triunfo",
+     "versiculos": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18],
+     "itens": [
+      {"id": "lapide-1mc11-1-18-ambicao-de-ptolomeu-e-castigo", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao Primeiro Livro dos Macabeus (Commentaria in librum primum Machabaeorum)", "passagem": "Comentário a 1 Mc 11,1 e 11,18 (Vg 11,1 e 11,18): «Et rex Aegypti congregavit exercitum» e «mortuus est in die tertia» (Lyon, Pelagaud, t. II (OCR do archive.org; letras corrigidas nos erros evidentes, sem conferência na imagem); Lápide numera pela Vulgata)", "texto": "O rei do Egito, Ptolomeu Filométor, reuniu o exército […] para tirar a Síria a Alexandre, seu genro, e juntá-la ao seu reino, o Egito. Vede aqui como a ambição de reinar é desumana e cruel, a ponto de não poupar nem o genro. […] O rei Ptolomeu morreu no terceiro dia. Vede aqui a pronta vingança da Divindade contra o pérfido. Ele cobiçou o reino do genro, invadiu-o e ocupou-o; mas o possuiu apenas três dias depois da morte de Alexandre, e logo foi despojado da vida, do reino e de todos os bens por Deus, justo juiz e vingador. Foi justo, com efeito, que Ptolomeu, ao invadir o reino alheio da Síria, perdesse o seu próprio, o do Egito, e que, tendo se alegrado com a cabeça cortada de Alexandre, seu inimigo, desse também aos seus inimigos o motivo de se alegrarem com a sua própria morte.", "link": "https://archive.org/details/commentariainscr02lapi", "original": "Et rex Aegypti (Ptolemaeus Philometor) congregavit exercitum [...] ut Syriam Alexandro genero suo eriperet, eamque regno suo, puta Aegypto adjiceret. Vide hic quam ambitio regnandi sit inhumana et crudelis, utpote quae nec genero parcat. [...] Et rex Ptolemaeus mortuus est in die tertia. Vide hic celerem in perfidum Philometorem vindictam Numinis. Regnum ille generi ambivit, invasit, occupavit; sed ad tres duntaxat dies a nece Alexandri illud possedit, illico tam vita quam regno, bonisque omnibus a justo judice et vindice Deo spoliatus. Justum enim fuit ut Philometor, invadens regnum alienum Syriae, amitteret suum Aegypti, et qui de Alexandri hostis sui caesi capite laetabatur, de suo ipsius quoque interitu laetos redderet hostes suos."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "jonatas-diante-do-rei",
+     "titulo": "Jônatas vai ao rei e vence os acusadores da sua nação",
+     "versiculos": [20, 21, 22, 23, 24, 25, 26, 27],
+     "itens": [
+      {"id": "rabano-macabeus-11-20-27-os-acusadores-de-jonatas", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentário aos livros dos Macabeus (Commentaria in libros Machabaeorum)", "passagem": "livro I, cap. 11 (sobre 11,20-27) (PL 109, col. 1192B–C)", "texto": "«Naquele tempo Jônatas reuniu os que estavam na Judeia para tomar a Cidadela que está em Jerusalém», etc. Que significa Jônatas atacar os que estavam na Cidadela de Jerusalém por meio dos que estavam na Judeia, senão que os santos doutores combatem a contumácia dos que, apoiados na elevação do coração e na soberba, ousam resistir aos preceitos divinos? Contra eles Jônatas faz muitas máquinas, porque os doutores se empenham em vencê-los, com muita disciplina e com a variada doutrina das Escrituras, e em levá-los à humildade. Mas, assim como então alguns homens iníquos, dos que odiavam a própria nação, foram ao rei acusar Jônatas, assim também agora os que não querem receber a disciplina da Igreja detestam os que se esforçam por tirar-lhes a iniquidade e os acusam diante dos poderes do século, para voltá-los contra eles e levantar perseguição; mas não prevalecem, porque Deus é o seu auxílio e protetor, e os livrou de todas as suas tribulações.", "link": "https://mlat.uzh.ch/browser/cps_2.RabMau.CoInLiM", "original": "In diebus illis congregavit Jonathas eos qui erant in Judaea ut expugnaret arcem quae est in Hierusalem, etc. Quid est quod Jonathas eos qui erant in arce Hierosolymitana expugnat per eos qui sunt in Judaea, nisi quod doctores sancti insectantur eorum contumaciam qui, exaltatione cordis atque superbiae innitentes, divinis praeceptis resistere audent, contra quos facit machinas multas, quia multiplici disciplina ac diversa Scripturarum doctrina eos expugnare et ad humilitatem provocare student: sed sicut tunc quidam de his qui oderant gentem suam viri iniqui adierunt regem accusantes Jonatham, sic et nunc hi qui disciplinam ecclesiasticam recipere nolunt, abominantur eos qui sibi iniquitatem suam auferre conantur, accusantes eos apud saeculi potestates, quatenus eos in odium illorum convertant et persecutionem eis insistant [suscitent]; sed non praevalent, quoniam Deus adjutor et protector eorum est, et ex omnibus tribulationibus eorum liberavit eos."},
+      {"id": "lapide-1mc11-23-jonatas-confia-em-deus-e-vence-o-perigo", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao Primeiro Livro dos Macabeus (Commentaria in librum primum Machabaeorum)", "passagem": "Comentário a 1 Mc 11,23 (Vg 11,23): «Et dedit se periculo» (Lyon, Pelagaud, t. II (OCR do archive.org; letras corrigidas nos erros evidentes, sem conferência na imagem); Lápide numera pela Vulgata)", "texto": "«Expôs-se ao perigo.» O perigo, com efeito, era que o rei Demétrio acolhesse mal Jônatas, porque ele não obedecera à sua ordem de levantar o cerco da Cidadela de Sião; mas Jônatas, confiando em Deus, afastou esse perigo com os ricos presentes que levou ao rei: com eles ganhou a sua simpatia, a ponto de ser feito por ele príncipe dos cortesãos e dos grandes.", "link": "https://archive.org/details/commentariainscr02lapi", "original": "Et dedit se periculo; periculum enim erat ne rex Demetrius male exciperet Jonatham, eo quod suo mandato de solvenda obsidione arcis Sion non paruisset; sed Jonathas Deo confisus hoc periculum per magna dona, quae regi detulit, discussit: iis enim ejus gratiam iniit, adeo ut ab eo factus sit aulicorum et principum Princeps."}
+     ]
+    }
+   ]
+  },
+  "4": {
+   "temas": [
+    {
+     "id": "bem-pago-com-o-mal",
+     "titulo": "Demétrio mente em tudo e paga o bem com o mal",
+     "versiculos": [52, 53],
+     "itens": [
+      {"id": "rabano-macabeus-11-53-demetrio-paga-o-bem-com-o-mal", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentário aos livros dos Macabeus (Commentaria in libros Machabaeorum)", "passagem": "livro I, cap. 11 (sobre 11,52-53) (PL 109, col. 1194A)", "texto": "«E o rei Demétrio sentou-se no trono do seu reino», etc. Quando Demétrio paga a Jônatas os benefícios com males, isso significa que os homens carnais e insensatos, quando se lhes aconselha o que é para a sua salvação, não retribuem aos benfeitores segundo os benefícios devidos, e sim segundo os maus conselhos do seu coração obstinado: tudo o que se faz para o seu proveito, eles o tomam por dano e, movidos pelo aguilhão da inveja, preferem servir à sua vontade perversa.", "link": "https://mlat.uzh.ch/browser/cps_2.RabMau.CoInLiM", "original": "Et sedit Demetrius rex in sede regni sui, etc. Quod Demetrius Jonathae pro beneficiis retribuit mala, significat carnales stultos, cum eis consulitur ad salutem, non reddere benefactoribus suis secundum debita beneficia, sed secundum obtrusi cordis sui prava consilia: quidquid enim eis agitur ad utilitatem, illi totum reputant ad noxietatem, et invidiae stimulo incitati nequissimae suae eligunt deservire voluntati."},
+      {"id": "lapide-1mc11-53-ingratidao-e-perfidia-de-demetrio", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao Primeiro Livro dos Macabeus (Commentaria in librum primum Machabaeorum)", "passagem": "Comentário a 1 Mc 11,53 (Vg 11,53): «Et mentitus est omnia quaecumque dixit» (Lyon, Pelagaud, t. II (OCR do archive.org; letras corrigidas nos erros evidentes, sem conferência na imagem); Lápide numera pela Vulgata)", "texto": "«Mentiu em tudo o que havia dito», isto é: Demétrio, vendo-se em segurança, ou melhor, julgando-se com os seus em segurança, faltou à palavra dada a Jônatas e começou a vexá-lo e a persegui-lo. Grande foi essa ingratidão e perfídia de Demétrio; por causa dela, pouco depois foi vencido em batalha por Trifão, tutor de Antíoco, e expulso do reino, abandonado por Jônatas e pelos judeus.", "link": "https://archive.org/details/commentariainscr02lapi", "original": "Et mentitus est omnia quaecumque dixit, q. d. Demetrius videns, vel potius putans se suaque esse in tuto, fidem datam Jonathae fefellit, coepitque eum vexare et persequi. Magna fuit haec Demetrii ingratitudo et perfidia, ob quam paulo post a Tryphone Paedagogo Antiochi proelio superatus et regno pulsus fuit, utpote desertus a Jonatha et Judaeis."}
+     ]
+    }
+   ]
+  },
+  "6": {
+   "temas": [
+    {
+     "id": "jonatas-reza-e-vence",
+     "titulo": "Todos fogem: Jônatas rasga as vestes, reza e vence",
+     "versiculos": [70, 71, 72, 73, 74],
+     "itens": [
+      {"id": "rabano-macabeus-11-71-rasgar-as-vestes-e-rezar", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentário aos livros dos Macabeus (Commentaria in libros Machabaeorum)", "passagem": "livro I, cap. 11 (sobre 11,70-72) (PL 109, col. 1196C–D)", "texto": "«E Jônatas rasgou as suas vestes e pôs terra sobre a cabeça», etc. Assim devem agir os superiores e mestres da Igreja quando veem os seus esconderem-se na batalha e voltarem as costas aos inimigos: rasgar as suas vestes, isto é, afligir o corpo com jejuns e lágrimas; e pôr terra sobre a cabeça, isto é, ter presente no espírito a fragilidade do corpo, e rezar ao Senhor pelas suas faltas ou as do povo, para que ele, que é onipotente, opere a salvação dos fracos e os reconduza à antiga saúde; e assim convém exortar cada um a que se desprenda dos laços do diabo, de quem era cativo para fazer a sua vontade, e volte ao Senhor, que terá compaixão de quem volta, e ao nosso Deus, porque é rico em perdoar.", "link": "https://mlat.uzh.ch/browser/cps_2.RabMau.CoInLiM", "original": "Et scidit Jonathas vestimenta sua et posuit terram in capite suo, etc. Sic enim praepositi et magistri Ecclesiae agere debent cum suos latescere in praelio ac terga hostibus vertere conspiciunt: scindere vestimenta sua, hoc est, corpus jejuniis ac lacrymis affligere; et ponere terram in capite suo, hoc est, fragilitatem corporis revolvere in mente sua, et orare Dominum pro delictis suis vel populi, ut ipse, qui omnipotens est, operetur salutem erga infirmos, et reducat eos ad pristinam sanitatem; sicque exhortari unumquemque oportet ut resipiscat a diaboli laqueis, qui captivus fuerat ad ejus voluntatem, et revertatur ad Dominum, et miserebitur ejus, et ad Dominum nostrum, quoniam multus est ad ignoscendum."},
+      {"id": "lapide-1mc11-71-jonatas-so-com-dois-reza-e-vence", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao Primeiro Livro dos Macabeus (Commentaria in librum primum Machabaeorum)", "passagem": "Comentário a 1 Mc 11,71 (Vg 11,71): «Et scidit Jonathas vestimenta sua, et posuit terram in capite suo» (Lyon, Pelagaud, t. II (OCR do archive.org; letras corrigidas nos erros evidentes, sem conferência na imagem); Lápide numera pela Vulgata)", "texto": "«Jônatas rasgou as vestes e pôs terra sobre a cabeça.» Espalhou pó sobre a cabeça em sinal de dor e de penitência; assim, compungido de todo o coração, suplicou a Deus que, em apuro tão grande e quase desesperado, lhe desse o socorro de costume. Por isso, lançando-se como um leão contra os inimigos, com poucos homens, derrubou-os e pôs em fuga. […] Aprende aqui, em sentido moral, quanto valem, nas guerras e nas coisas árduas, a constância e a grandeza de alma do chefe, a ponto de tornar vencedores os seus soldados já vencidos. Daí o dito: mais forte é um exército de cervos com um leão por chefe do que um exército de leões com um cervo por chefe.", "link": "https://archive.org/details/commentariainscr02lapi", "original": "Et scidit Jonathas vestimenta sua, et posuit terram in capite suo. Pulverem inspersit capiti suo in signum doloris et poenitentiae; itaque toto corde compunctus supplex oravit Deum, ut in re tam arcta, et quasi desperata solitam opem ferret. Quare cum paucis quasi leo irruens in hostes eos cecidit et fudit. [...] Moraliter disce hic quantum in bellis rebusque arduis valeat ducis constantia et magnanimitas, adeo ut milites suos jam victos faciat victores. Unde illud: Fortior est exercitus cervorum, duce leone, quam leonum duce cervo."}
+     ]
+    }
+   ]
+  }
+ }
 }
