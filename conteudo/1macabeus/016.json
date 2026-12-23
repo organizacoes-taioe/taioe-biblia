@@ -1,0 +1,78 @@
+{
+ "livro": "1macabeus",
+ "cap": 16,
+ "estado": "em revisão",
+ "atualizado": "2026-12-23",
+ "trechos": [
+  {"id": "1", "titulo": "A vitória dos filhos de Simão", "de": 1},
+  {"id": "2", "titulo": "O assassinato de Simão", "de": 11}
+ ],
+ "texto": [
+  {"s": "A vitória dos filhos de Simão"},
+  {"v": 1, "t": "João subiu de Gazer e contou ao seu pai Simão o que Cendebeu estava fazendo."},
+  {"v": 2, "t": "Simão chamou os seus dois filhos mais velhos, Judas e João, e disse-lhes: Eu, os meus irmãos e a casa de meu pai combatemos os inimigos de Israel desde a juventude até hoje, e muitas vezes conseguimos libertar Israel."},
+  {"v": 3, "t": "Agora estou velho, mas vós, pela misericórdia de Deus, estais na idade certa: tomai o meu lugar e o do meu irmão, saí e combatei pela nossa nação; e que o auxílio do Céu esteja convosco."},
+  {"v": 4, "t": "João escolheu no país vinte mil guerreiros e cavaleiros; marcharam contra Cendebeu e passaram a noite em Modin."},
+  {"v": 5, "t": "Levantaram-se de manhã e avançaram para a planície; e eis que um exército numeroso de infantaria e cavalaria vinha ao seu encontro. Entre eles havia uma torrente."},
+  {"v": 6, "t": "João acampou diante deles com o seu povo; vendo que o povo tinha medo de atravessar a torrente, atravessou primeiro; os homens o viram e atravessaram atrás dele."},
+  {"v": 7, "t": "Dividiu o povo e pôs a cavalaria no meio da infantaria, porque a cavalaria dos adversários era muito numerosa."},
+  {"v": 8, "t": "Tocaram as trombetas, e Cendebeu e o seu exército foram postos em fuga; muitos deles caíram mortos, e os restantes fugiram para a fortaleza."},
+  {"v": 9, "t": "Nessa ocasião, Judas, irmão de João, ficou ferido; mas João os perseguiu até Cedron, a cidade que Cendebeu tinha reconstruído."},
+  {"v": 10, "t": "Eles fugiram para as torres que havia nos campos de Azoto, e João incendiou a cidade; caíram deles uns dois mil homens. E voltou em paz para a Judeia.", "np": 1},
+  {"s": "O assassinato de Simão"},
+  {"v": 11, "t": "Ptolomeu, filho de Abubo, tinha sido nomeado governador da planície de Jericó e possuía muita prata e muito ouro,"},
+  {"v": 12, "t": "pois era genro do sumo sacerdote."},
+  {"v": 13, "t": "O seu coração se ensoberbeceu; ambicionou apoderar-se do país e tramou traiçoeiramente eliminar Simão e os seus filhos."},
+  {"v": 14, "t": "Simão percorria as cidades do país, cuidando da sua administração. Desceu a Jericó com os seus filhos Matatias e Judas, no ano cento e setenta e sete, no décimo primeiro mês, que é o mês de Sabat."},
+  {"v": 15, "t": "O filho de Abubo recebeu-os traiçoeiramente na pequena fortaleza chamada Doc, que ele tinha construído; ofereceu-lhes um grande banquete e escondeu ali alguns homens."},
+  {"v": 16, "t": "Quando Simão e os seus filhos estavam embriagados, Ptolomeu e os seus homens se levantaram, pegaram as armas, irromperam na sala do banquete e mataram Simão, os seus dois filhos e alguns dos seus servos."},
+  {"v": 17, "t": "Cometeu assim uma grande traição e pagou o bem com o mal."},
+  {"v": 18, "t": "Depois Ptolomeu escreveu ao rei contando isso, para que lhe enviasse tropas em seu auxílio e lhe entregasse as cidades e o país."},
+  {"v": 19, "t": "Mandou outros a Gazer para matar João, e escreveu aos comandantes do exército que viessem ter com ele, para lhes dar prata, ouro e presentes."},
+  {"v": 20, "t": "E enviou outros para ocupar Jerusalém e o monte do templo."},
+  {"v": 21, "t": "Mas alguém correu na frente e foi contar a João, em Gazer, que o seu pai e os seus irmãos tinham sido mortos, e disse-lhe: Ele mandou matar-te também.", "np": 1},
+  {"v": 22, "t": "Ao ouvir isso, ficou consternado; prendeu os homens que tinham vindo para matá-lo e os mandou matar, pois soube que procuravam tirar-lhe a vida."},
+  {"v": 23, "t": "O resto da história de João, das suas guerras e das façanhas que realizou, da construção das muralhas que levantou e dos seus outros feitos,", "np": 1},
+  {"v": 24, "t": "está escrito no livro dos anais do seu sumo sacerdócio, desde que se tornou sumo sacerdote depois do seu pai."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 24, "texto": "João Hircano I foi sumo sacerdote e etnarca de 134 a 104 a.C.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "atravessa-primeiro",
+     "titulo": "João atravessa primeiro a torrente, e os homens o seguem",
+     "versiculos": [6],
+     "itens": [
+      {"id": "dionisio-1mc16-6-o-chefe-que-vai-na-frente", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário ao Primeiro Livro dos Macabeus (Enarratio in I Machabaeorum)", "passagem": "Comentário a 1 Mc 16,6 (Vg 16,6): «Et transfretavit primus» (1551, OCR do archive.org (não conferido na imagem; o s longo e as abreviaturas foram desfeitos por conjetura nos erros do OCR, e o que não se leu ficou como [...]); numeração da Vulgata)", "texto": "«Viu que o seu povo tinha medo de atravessar a torrente», porque os adversários eram muitíssimos. «E atravessou primeiro»: com o seu exemplo conforta e anima os seus. «Os homens o viram» atravessar com tanta magnanimidade, «e atravessaram atrás dele.» Assim, quem governa deve mostrar-se modelo e valente em toda obra de virtude, nas causas árduas e nos combates espirituais, edificar os súditos com o exemplo, mostrar o modo de vencer e ser o primeiro na linha de frente.", "link": "https://archive.org/details/bub_gb_5Y9z9osxBkQC", "original": "[Et vidit populum suum trepidantem ad transfretandum torrentem,] quia adversarii erant plurimi valde. [Et transfretavit primus,] suo exemplo confortat et animat suos. [Et viderunt eum viri] sui tam magnanimiter transfretantem, [et transierunt] transfretando [post eum.] Sic is qui praeest, in omni actu virtutum et arduis causis ac spiritualibus pugnis, debet se exemplarem ac strenuum exhibere, subditos aedificare exemplis, ac formam victoriae demonstrare, et esse primus in acie."},
+      {"id": "rabano-comentario-1mc-16-6-o-chefe-atravessa-primeiro", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentário aos livros dos Macabeus (Commentaria in libros Machabaeorum)", "passagem": "livro I, cap. 16 (sobre 16,6) (PL 109, col. 1212B)", "texto": "João acampou diante deles com o seu povo. Que o chefe, ao ver o povo tremer diante da travessia da torrente, a tenha atravessado primeiro, mostra que aqueles que na Igreja fazem as vezes de mestres e exercem o ofício de doutor devem fortalecer a timidez dos que lhes estão sujeitos com o exemplo da sua fé e da sua firmeza, e, com as trombetas sagradas, isto é, com os dogmas divinos, aguçá-los para o combate contra os inimigos.", "link": "https://mlat.uzh.ch/browser/cps_2.RabMau.CoInLiM", "original": "Et admovit castra contra faciem eorum ipse et populus ejus, etc. Quod dux cum ipse videret populum trepidantem ad transfretandum torrentem transfretavit primus, ostendit quod illi aegrotorum [Forte, magistrorum] loco et doctoris officio in Ecclesia funguntur, timiditatem subjectorum suae fidei atque constantiae exemplo confortare debent, ac sacris tubis, hoc est dogmatibus divinis, in aciem contra hostes exacuere"}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "ambicao-de-ptolomeu",
+     "titulo": "A ambição de Ptolomeu, que mata o sogro no banquete",
+     "versiculos": [11, 12, 13, 14, 15, 16, 17],
+     "itens": [
+      {"id": "dionisio-1mc16-11-a-ambicao-nao-se-sacia-e-nao-poupa", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário ao Primeiro Livro dos Macabeus (Enarratio in I Machabaeorum)", "passagem": "Comentário a 1 Mc 16,11-15 (Vg 16,11-15): Ptolomeu, filho de Abubo (1551, OCR do archive.org (não conferido na imagem; o s longo e as abreviaturas foram desfeitos por conjetura nos erros do OCR, e o que não se leu ficou como [...]); numeração da Vulgata)", "texto": "«O seu coração se ensoberbeceu» por causa das suas riquezas e por ser genro de Simão; «e queria apoderar-se da região», isto é, governar toda a Judeia; por isso «pensou em matar Simão, seu sogro, e os filhos dele». Maldita ambição, que nunca se sacia e não poupa ninguém! […] «Recebeu-os na pequena fortaleza, com astúcia», para fazer pela fraude o que não pôde fazer nem pelo poder nem pelo direito. O engano, com efeito, é companheiro da ambição e filha peçonhenta dela.", "link": "https://archive.org/details/bub_gb_5Y9z9osxBkQC", "original": "[Et exaltatum est cor eius] ex suis divitiis, et quoniam gener exstitit Simonis, [et volebat obtinere regionem,] id est toti Iudaeae praeesse, propter quod [cogitavit Simon socerum suum et filios eius occidere.] Maledicta namque ambitio non satiatur et nemini parcit. [...] [Et suscepit eos in munitiunculam cum dolo,] ut fraude faceret quod nec potestate nec aequitate facere quivit. Dolus namque ambitionis est comes et filia venenata."},
+      {"id": "lapide-1mc16-11-o-parricidio-e-o-sacrilegio-de-ptolomeu", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao Primeiro Livro dos Macabeus (Commentaria in librum primum Machabaeorum)", "passagem": "Comentário a 1 Mc 16,11 (Vg 16,11): «Et Ptolemaeus filius Abobi constitutus erat dux in campo Hiericho» (Lyon, Pelagaud, t. II (OCR do archive.org; letras corrigidas nos erros evidentes, sem conferência na imagem); Lápide numera pela Vulgata)", "texto": "«Ptolomeu, filho de Abubo, tinha sido nomeado governador da planície de Jericó», a saber, por Simão, chefe e pontífice, seu sogro, como se segue. Esse Ptolomeu era rico e, por meio das suas riquezas, pretendia obter o governo da Judeia; por isso pensava em eliminar Simão com os filhos e toda a estirpe dos Asmoneus. Vede aqui o monstruoso parricídio e sacrilégio de Ptolomeu, que matou por fraude o sumo sacerdote, de quem tinha desposado a filha. Que não ousam a ambição e a ânsia de reinar?", "link": "https://archive.org/details/commentariainscr02lapi", "original": "Et Ptolemaeus filius Abobi constitutus erat dux in campo Hiericho, scilicet a Simone duce et Pont. socero suo, ut sequitur. Hic Ptolemaeus erat opulentus, ac per opes suas destinabat obtinere ducatum Judaeae; ideoque Simonem cum filiis totamque Assamonaeorum stirpem delere cogitabat. Vide hic immane Ptolemaei parricidium et sacrilegium, quo summum Pontificem, cujus filiam ipse duxerat uxorem, per fraudem interfecit. Quid non audet ambitio et regnandi libido?"},
+      {"id": "rabano-comentario-1mc-16-11-ptolomeu-e-os-hipocritas", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentário aos livros dos Macabeus (Commentaria in libros Machabaeorum)", "passagem": "livro I, cap. 16 (sobre 16,11-17) (PL 109, col. 1212D–1213A)", "texto": "Ptolomeu, filho de Abubo, tinha sido nomeado governador da planície de Jericó. Que se figura por Ptolomeu senão os homens hipócritas e dissimulados? Esses, unindo-se com fingida disciplina aos bons mestres e simulando uma piedade cuja força ignoram por completo, chegam muitas vezes à honra e à dignidade eclesiástica, concedidas pelos próprios mestres. Pois ser genro do sumo sacerdote é receber sob o seu governo aquelas mesmas pessoas que os bons mestres regeneravam com a água e a palavra. Mas, uma vez alcançado o grau, quando começam a ter poder próprio, cada um, escravo das suas ambições, procura suplantar e derrubar, com enganos e mentiras, os que foram os autores da sua honra.", "link": "https://mlat.uzh.ch/browser/cps_2.RabMau.CoInLiM", "original": "Et Ptolemaeus filius Abobi constitutus erat dux in campo Jericho, etc. Quid per Ptolemaeum nisi hypocritae atque versuti homines figurantur. Hi ergo ficto disciplinatu bonis magistris adhaerentes, simulantesque pietatem, cujus virtutem penitus ignorant, plerumque ad honorem ecclesiasticamque dignitatem, ipsis magistris tribuentibus, perveniunt: hoc est enim summi sacerdotis generum esse, illas utique personas quas boni magistri aqua et verbo regenerabant, in potestatem regiminis sui accipere; sed cum, accepto gradu, propriae potestatis esse coeperunt, singuli cupiditatibus servientes, ipsos sui auctores honoris dolis et mentitionibus supplantare atque subvertere student"}
+     ]
+    },
+    {
+     "id": "simples-e-prudente",
+     "titulo": "João, avisado da traição, une a simplicidade à prudência",
+     "versiculos": [21, 22],
+     "itens": [
+      {"id": "rabano-comentario-1mc-16-21-simplicidade-e-prudencia", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentário aos livros dos Macabeus (Commentaria in libros Machabaeorum)", "passagem": "livro I, cap. 16 (sobre 16,21-22) (PL 109, col. 1213A–C)", "texto": "Alguém correu na frente e foi contar a João, em Gazer, que o seu pai tinha morrido. João, com efeito, morto o pai por traição, guarda-se com cautela do inimigo e manda matar os homens que tinham vindo para eliminá-lo; pois todo fiel, salvo pela graça de Deus, previdente e solícito quanto à sua própria salvação, ao saber da traição de outros inimigos, procura precaver-se das ciladas e desfazer as suas maquinações perversas. Com efeito, a simples simplicidade não basta a ninguém para guardar a salvação: junto com a simplicidade deve haver também a prudência. Por isso o Salvador diz no Evangelho aos seus discípulos: «Sede prudentes como as serpentes e simples como as pombas»; e o Apóstolo diz: «Não sejais crianças no juízo; na malícia, sim, sede pequeninos.» Devemos, portanto, ter a simplicidade, para não prejudicar ninguém, e ter também a prudência, para não sermos desprezados pelos outros: pouco distam entre si enganar alguém e poder ser enganado por outro.", "link": "https://mlat.uzh.ch/browser/cps_2.RabMau.CoInLiM", "original": "Et praecurrens quidam nuntiavit Joanni in Gazara quia periit pater ejus, etc. Joannes quidem, patre per dolum necato, se cautus ab hoste observat, ac viros qui eum venerant perdere occidit, quoniam quilibet ex fidelium numero gratia Dei salvatus, ac providus ac sollicitus de sua salute servanda, audita deceptione aliorum hostium, insidias praecavere ac machinas eorum perversas conterere studet: non enim sola simplicitas cuique sufficit ad salutem servandam, sed cum simplicitate pariter debet esse prudentia. Unde Salvator in Evangelio ait discipulis suis: Estote ergo prudentes sicut serpentes, et simplices sicut columbae; et Apostolus ait: Nolite pueri effici sensibus, sed malitia parvuli estote. Debet ergo simplicitas a nobis haberi ut neminem noceamus; debet et prudentia, ne despiciamur ab aliis: nec multum distat inter decipere quemlibet et ab alio decipi posse."}
+     ]
+    }
+   ]
+  }
+ }
+}

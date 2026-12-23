@@ -1,0 +1,89 @@
+{
+ "livro": "1macabeus",
+ "cap": 15,
+ "estado": "em revisão",
+ "atualizado": "2026-12-23",
+ "trechos": [
+  {"id": "1", "titulo": "Antíoco VII e Simão", "de": 1},
+  {"id": "2", "titulo": "O cerco de Dor", "de": 10},
+  {"id": "3", "titulo": "A carta dos romanos", "de": 15},
+  {"id": "4", "titulo": "Antíoco rompe com Simão", "de": 25},
+  {"id": "5", "titulo": "Cendebeu na Judeia", "de": 38}
+ ],
+ "texto": [
+  {"s": "Antíoco VII e Simão"},
+  {"v": 1, "t": "Antíoco, filho do rei Demétrio, enviou das ilhas do mar uma carta a Simão, sacerdote e etnarca dos judeus, e a toda a nação."},
+  {"v": 2, "t": "A carta dizia assim: O rei Antíoco saúda Simão, sumo sacerdote e etnarca, e a nação dos judeus."},
+  {"v": 3, "t": "Como homens perversos se apoderaram do reino dos nossos pais, e eu quero reivindicar o reino para restaurá-lo como era antes, recrutei um grande exército de mercenários e preparei navios de guerra."},
+  {"v": 4, "t": "Pretendo desembarcar no país para castigar os que arruinaram o nosso país e devastaram muitas cidades do meu reino."},
+  {"v": 5, "t": "Agora, pois, confirmo-te todas as isenções que os reis antes de mim te concederam, e todos os outros presentes que te cederam.", "np": 1},
+  {"v": 6, "t": "Concedo-te o direito de cunhar moeda própria para o teu país."},
+  {"v": 7, "t": "Jerusalém e o santuário sejam livres; e todas as armas que fabricaste e as fortalezas que construíste e que ocupas fiquem contigo."},
+  {"v": 8, "t": "Todas as dívidas para com o tesouro real, e as que houver no futuro, te sejam perdoadas de agora em diante e para sempre."},
+  {"v": 9, "t": "Quando tivermos reconquistado o nosso reino, cobriremos de grande glória a ti, a tua nação e o templo, de modo que a vossa glória se torne manifesta em toda a terra."},
+  {"s": "O cerco de Dor"},
+  {"v": 10, "t": "No ano cento e setenta e quatro, Antíoco partiu para a terra dos seus pais, e todas as tropas se passaram para ele, de modo que poucos ficaram com Trifão."},
+  {"v": 11, "t": "O rei Antíoco o perseguiu, e Trifão fugiu para Dor, à beira-mar,"},
+  {"v": 12, "t": "pois percebia que os males se acumulavam sobre ele e que as tropas o tinham abandonado."},
+  {"v": 13, "t": "Antíoco acampou diante de Dor com cento e vinte mil guerreiros e oito mil cavaleiros.", "np": 1},
+  {"v": 14, "t": "Cercou a cidade, e os navios a atacaram pelo mar; apertou a cidade por terra e por mar e não deixava ninguém sair nem entrar."},
+  {"s": "A carta dos romanos"},
+  {"v": 15, "t": "Numênio e os seus companheiros chegaram de Roma, trazendo cartas para os reis e os países, nas quais estava escrito:"},
+  {"v": 16, "t": "Lúcio, cônsul dos romanos, saúda o rei Ptolomeu."},
+  {"v": 17, "t": "Os embaixadores dos judeus, nossos amigos e aliados, vieram a nós para renovar a antiga amizade e aliança, enviados pelo sumo sacerdote Simão e pelo povo dos judeus."},
+  {"v": 18, "t": "Trouxeram um escudo de ouro de mil minas."},
+  {"v": 19, "t": "Decidimos, pois, escrever aos reis e aos países que não lhes façam mal, nem lhes façam guerra, a eles, às suas cidades e ao seu país, nem se aliem com os que os combatem."},
+  {"v": 20, "t": "Pareceu-nos bem aceitar deles o escudo."},
+  {"v": 21, "t": "Portanto, se alguns homens perversos fugiram do seu país para junto de vós, entregai-os ao sumo sacerdote Simão, para que os castigue segundo a lei deles."},
+  {"v": 22, "t": "O mesmo escreveu ao rei Demétrio, a Átalo, a Ariarates e a Arsaces,"},
+  {"v": 23, "t": "e a todos os países: a Sampsaces, aos espartanos, a Delos, a Mindo, a Sícion, à Cária, a Samos, à Panfília, à Lícia, a Halicarnasso, a Rodes, a Fasélis, a Cós, a Side, a Arados, a Gortina, a Cnido, a Chipre e a Cirene."},
+  {"v": 24, "t": "E enviaram uma cópia dessas cartas ao sumo sacerdote Simão.", "np": 1},
+  {"s": "Antíoco rompe com Simão"},
+  {"v": 25, "t": "O rei Antíoco acampou diante de Dor no segundo dia; atacava-a sem cessar, construía máquinas de guerra e encurralou Trifão, de modo que ele não podia entrar nem sair."},
+  {"v": 26, "t": "Simão enviou-lhe dois mil homens escolhidos para ajudá-lo, além de prata, ouro e abundante material."},
+  {"v": 27, "t": "Mas o rei não quis aceitar; anulou tudo o que antes tinha combinado com ele e tornou-se hostil a ele."},
+  {"v": 28, "t": "Enviou-lhe Atenóbio, um dos seus amigos, para negociar com ele, com esta mensagem: Vós ocupais Jope, Gazer e a Cidadela de Jerusalém, que são cidades do meu reino."},
+  {"v": 29, "t": "Devastastes os seus territórios, causastes grandes males ao país e vos apoderastes de muitos lugares do meu reino."},
+  {"v": 30, "t": "Entregai, pois, as cidades que tomastes e os tributos dos lugares de que vos apoderastes fora das fronteiras da Judeia;"},
+  {"v": 31, "t": "ou então dai, em troca, quinhentos talentos de prata, e mais quinhentos talentos pelos estragos que causastes e pelos tributos das cidades. Se não, viremos fazer-vos guerra."},
+  {"v": 32, "t": "Atenóbio, amigo do rei, chegou a Jerusalém; viu o esplendor de Simão, o seu aparador com baixelas de ouro e de prata e o grande aparato que o cercava, e ficou admirado. Depois lhe transmitiu as palavras do rei."},
+  {"v": 33, "t": "Simão respondeu-lhe: Não tomamos terra alheia nem nos apoderamos de bens alheios, mas da herança dos nossos pais, que por algum tempo foi injustamente ocupada pelos nossos inimigos."},
+  {"v": 34, "t": "Nós, quando tivemos ocasião, recuperamos a herança dos nossos pais."},
+  {"v": 35, "t": "Quanto a Jope e a Gazer, que reclamas, essas cidades causavam grandes males ao povo e ao nosso país; por elas daremos cem talentos. Atenóbio não lhe respondeu palavra."},
+  {"v": 36, "t": "Voltou furioso para junto do rei e contou-lhe essas palavras, o esplendor de Simão e tudo o que tinha visto; e o rei enfureceu-se muito."},
+  {"v": 37, "t": "Enquanto isso, Trifão embarcou num navio e fugiu para Ortósia."},
+  {"s": "Cendebeu na Judeia"},
+  {"v": 38, "t": "O rei nomeou Cendebeu comandante militar do litoral e deu-lhe tropas de infantaria e de cavalaria;"},
+  {"v": 39, "t": "ordenou-lhe que acampasse diante da Judeia, que reconstruísse Cedron, fortificasse as suas portas e fizesse guerra ao povo. O rei, por sua vez, perseguia Trifão."},
+  {"v": 40, "t": "Cendebeu chegou a Jâmnia e começou a provocar o povo, a invadir a Judeia, a fazer prisioneiros e a matar."},
+  {"v": 41, "t": "Reconstruiu Cedron e pôs ali cavalaria e infantaria, para que fizessem incursões pelos caminhos da Judeia, como o rei lhe ordenara."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "Antíoco VII Sidetes, irmão de Demétrio II, que estava prisioneiro dos partos.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 16, "texto": "Talvez Lúcio Cecílio Metelo, cônsul em 142 a.C.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {
+  "4": {
+   "temas": [
+    {
+     "id": "promete-enquanto-precisa",
+     "titulo": "Antíoco promete tudo enquanto precisa e rompe quando já não precisa",
+     "versiculos": [26, 27],
+     "itens": [
+      {"id": "lapide-1mc15-27-antioco-rompe-quando-ja-nao-precisa", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao Primeiro Livro dos Macabeus (Commentaria in librum primum Machabaeorum)", "passagem": "Comentário a 1 Mc 15,27 (Vg 15,27): «Et noluit ea accipere» (Lyon, Pelagaud, t. II (OCR do archive.org; letras corrigidas nos erros evidentes, sem conferência na imagem); Lápide numera pela Vulgata)", "texto": "«O rei Antíoco não quis aceitar» os soldados e os presentes enviados pelo pontífice Simão. […] «Anulou tudo o que antes tinha combinado com ele», porque se via munido de tantas tropas por terra e por mar, tinha reduzido Trifão ao extremo e já não precisava do auxílio de Simão; e porque queria juntar a Judeia, como parte da Síria, ao seu reino da Ásia e da Síria; indignava-se, de fato, de que um só canto da Judeia quisesse subtrair-se ao seu vasto império da Ásia e da Síria.", "link": "https://archive.org/details/commentariainscr02lapi", "original": "Et noluit (Antiochus rex) ea, scilicet milites et dona a Simone Pont. missa accipere. [...] Sed rupit omnia quae pactus est cum eo: quia videbat se tot copiis terra marique instructum, Tryphonem ad extrema redegisse, nec Simonis opera indigere; et quia Judaeam quasi Syriae partem regno suo Asiae et Syriae adjungere volebat; indignabatur enim unum Judaeae angulum velle se subducere ab amplo suo Asiae et Syriae imperio."}
+     ]
+    },
+    {
+     "id": "heranca-dos-pais",
+     "titulo": "«Não tomamos terra alheia»: Simão defende a herança dos pais",
+     "versiculos": [28, 29, 30, 31, 32, 33, 34, 35],
+     "itens": [
+      {"id": "bossuet-politique-v-simao-defende-a-heranca-dos-pais", "autor": "Jacques-Bénigne Bossuet", "sobre": "bispo de Meaux (1627–1704), pregador e escritor; não canonizado", "obra": "Política tirada das próprias palavras da Escritura Santa (Politique tirée des propres paroles de l'Écriture sainte)", "passagem": "Política tirada da Escritura, livro V, art. I, 10.ª proposição (sobre 1 Mc 15,28-35) (Paris, N. Pichard, 1821 (obra póstuma, de 1709; OCR do archive.org, letras corrigidas nos erros evidentes, sem conferência na imagem))", "texto": "O príncipe deve conhecer os negócios. Assim se viu Jefté, eleito príncipe do povo de Deus, provar, pela discussão dos direitos desse povo, que o rei dos amonitas lhe fazia guerra injustamente. […] Uma discussão semelhante deu muita honra a Simão, o Macabeu. «O rei da Ásia mandou reclamar-lhe, por Atenóbio, a Cidadela de Jerusalém, com Jope e Gazer, praças importantes, que ele pretendia serem do seu reino.» Simão, na sua resposta, faz primeiro as distinções necessárias. Distingue as antigas terras, que sempre pertenceram aos judeus, daquelas que eles haviam conquistado há pouco. «Nada usurpamos dos nossos vizinhos, diz ele, e não possuímos nada do bem alheio, mas a herança dos nossos pais, que os nossos inimigos possuíram por algum tempo injustamente, […] e não fazemos mais do que reivindicar a herança dos nossos pais.» Vimos as ofertas que fez por Jope e por Gazer, ainda que as tivesse tomado numa guerra boa e justa; e ele se pôs de tal modo na razão que Atenóbio, enviado do rei da Ásia, não teve nada a responder. É belo e útil que os negócios de certa importância sejam discutidos, quanto possível, pelo próprio príncipe, com grande raciocínio. Quando ele se fia totalmente nos outros, expõe-se a ser enganado ou a ver os seus direitos negligenciados. Ninguém penetra mais nos negócios do que aquele que neles tem o principal interesse.", "link": "https://archive.org/details/sc_0000866718_00000001218901", "original": "Le prince doit savoir les affaires. Ainsi a-t-on vu Jephté, élu prince du peuple de Dieu, prouver, par la discussion des droits de ce peuple, que le roi des Ammonites leur faisoit injustement la guerre. [...] Une semblable discussion fit beaucoup d'honneur à Simon le Machabée. «Le roi d'Asie lui envoya redemander par Athénobius la citadelle de Jérusalem, avec Joppé et Gazara, places importantes, qu'il prétendoit être de son royaume.» Simon, dans sa réponse, fait premièrement les distinctions nécessaires. Il distingue les anciennes terres qui appartenoient de tout temps aux Juifs d'avec celles qu'ils avoient conquises depuis peu. «Nous n'avons, dit-il, rien usurpé sur nos voisins, et ne possédons rien du bien d'autrui, mais l'héritage de nos pères, que nos ennemis ont possédé quelque temps injustement, [...] et nous ne faisons que revendiquer l'héritage de nos pères.» On a vu les offres qu'il fit pour Joppé et pour Gazara, encore qu'il les eût prises par une bonne et juste guerre; et il se mit si bien à la raison, qu'Athénobius, envoyé du roi d'Asie, n'eut rien à répondre. Il est beau et utile que les affaires d'une certaine importance soient discutées autant qu'il se peut par le prince même, avec un grand raisonnement. Quand il s'en fie tout-à-fait aux autres, il s'expose à être trompé, ou à voir ses droits négligés. Personne ne pénètre plus dans les affaires que celui qui y a le principal intérêt."},
+      {"id": "bossuet-politique-ii-o-direito-de-conquista-e-os-cem-talentos", "autor": "Jacques-Bénigne Bossuet", "sobre": "bispo de Meaux (1627–1704), pregador e escritor; não canonizado", "obra": "Política tirada das próprias palavras da Escritura Santa (Politique tirée des propres paroles de l'Écriture sainte)", "passagem": "Política tirada da Escritura, livro II, art. II, 2.ª proposição (sobre 1 Mc 15,35) (Paris, N. Pichard, 1821 (obra póstuma, de 1709; OCR do archive.org, letras corrigidas nos erros evidentes, sem conferência na imagem))", "texto": "É preciso notar, porém, duas coisas neste direito de conquista: uma, que lhe deve juntar-se uma posse pacífica, como se viu na discussão de Jefté; a outra, que, para tornar esse direito incontestável, se o confirma oferecendo um acordo amigável. Assim, o sábio Simão, o Macabeu, interpelado pelo rei da Ásia sobre as cidades de Jope e de Gazer, respondeu: «Quanto a essas duas cidades, elas devastavam o nosso país, e por isso vos oferecemos cem talentos.» Embora a conquista fosse legítima, e embora os de Jope e de Gazer, sendo agressores injustos, tivessem sido tomados em boa guerra, Simão oferecia cem talentos para ter a paz e tornar o seu direito incontestável. Vê-se assim que esse direito de conquista, que começa pela força, se reduz, por assim dizer, ao direito comum e natural, pelo consentimento dos povos e pela posse pacífica.", "link": "https://archive.org/details/sc_0000866718_00000001218901", "original": "Il faut pourtant remarquer deux choses dans ce droit de conquête: l'une, qu'il y faut joindre une possession paisible, ainsi qu'on a vu dans la discussion de Jephté; l'autre, que pour rendre ce droit incontestable, on le confirme en offrant une composition amiable. Ainsi le sage Simon le Machabée, querellé par le roi d'Asie sur les villes de Joppé et de Gazara, répondit: «Pour ce qui est de ces deux villes, elles ravageoient notre pays, et pour cela nous vous offrons cent talens.» Quoique la conquête fût légitime, et que ceux de Joppé et de Gazara étant agresseurs injustes, eussent été pris de bonne guerre, Simon offroit cent talens pour avoir la paix, et rendre son droit incontestable. Ainsi, on voit que ce droit de conquête, qui commence par la force, se réduit, pour ainsi dire, au droit commun et naturel, du consentement des peuples, et par la possession paisible."},
+      {"id": "rabano-comentario-1mc-15-33-a-heranca-dos-pais", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentário aos livros dos Macabeus (Commentaria in libros Machabaeorum)", "passagem": "livro I, cap. 15 (sobre 15,28-35) (PL 109, col. 1211A–B)", "texto": "[…] Que Antíoco reclame de Simão as cidades conquistadas em batalha significa que o antigo inimigo sempre tem inveja das virtudes dos santos e quer submetê-los a uma servidão injusta; mas Simão, reivindicando para si as coisas espirituais, declarou-as de seu direito e herança de seus pais, e que o outro não tem ali comunhão alguma, porque a posse das virtudes é própria dos eleitos, e não dos réprobos. Assim também, as terras dos cananeus, para onde foram introduzidos os filhos de Israel, tinham sido outrora sorteadas aos filhos de Sem na divisão do mundo, e a posteridade as possuiu depois, pela violência e pela força; e nisto se comprova o juízo retíssimo de Deus, que expulsou aqueles dos lugares alheios que tinham ocupado indevidamente.", "link": "https://mlat.uzh.ch/browser/cps_2.RabMau.CoInLiM", "original": "[...] quod Antiochus possessas per praelia civitates a Simone repetit, significat antiquum hostem semper sanctorum virtutibus invidere et injusto servitio sibi eos subjugare velle: sed eos Simon spiritalis sibi vindicando, sui juris dixit ac patrum suorum haereditatem, nec ullam ibi habere communionem, quia possessio virtutum proprie electorum est, non reproborum. Unde terras Chananaeorum in quas introducuntur filii Israel, filii Sem fuerant quondam in orbis divisione sortiti, quas deinceps per vim atque potentiam posteritas [...] possedit: in quo et Dei judicium rectissimum comprobatur, qui et illos de locis alienis, quae male occupaverant, expulit"}
+     ]
+    }
+   ]
+  }
+ }
+}
