@@ -1,0 +1,7 @@
+# Pistas (lat-gregorio)
+
+- Gregório, Moralia, livro 16 (comentando Jó 22), remissão de Migne «(Job XLI, 25)» → Jó 41,25 (Vulgata; conferir): «…quia, quantum per membrorum ministerium deprehendi potest, prima superbiae ostensio esse in oculis solet. Hinc enim scriptum est: Et oculos superborum humiliabis[1526]. Hinc de ipso superbientium capite dicitur: Omne sublime videt» — https://mlat.uzh.ch/browser/cps_2.GreI.Morali
+- Gregório, Moralia, livro 17 (comentando Jó 26), remissão de Migne «(Job. XLI, 25)» → Jó 41,25 (Vulgata; conferir): «…[col. 0032B] ut nullum timeret, et ipse est rex super omnes filios superbiae » — https://mlat.uzh.ch/browser/cps_2.GreI.Morali2
+- Gregório, Moralia, livro 26 (comentando Jó 36), remissão de Migne «(Job. XLI, 25)» → Jó 41,25 (Vulgata; conferir): «… [col. 0375B] » — https://mlat.uzh.ch/browser/cps_2.GreI.Morali2
+- Gregório, Moralia, livro 29 (comentando Jó 38), remissão de Migne «(Job. XLI, 25)» → Jó 41,25 (Vulgata; conferir): «…credit; cujus alterius membrum est, nisi ejus de quo scriptum est: Omne sublime videt, et ipse est rex super universos filios superbiae » — https://mlat.uzh.ch/browser/cps_2.GreI.Morali2
+- Gregório, Moralia, livro 31 (comentando Jó 39), remissão de Migne «(Job. XLI, 11)» → Jó 41,11 (Vulgata; conferir): «…hostis accipitur, quod in hoc eodem libro de illo Dominus attestatur, dicens: De naribus ejus procedit fumus » — https://mlat.uzh.ch/browser/cps_2.GreI.Morali2

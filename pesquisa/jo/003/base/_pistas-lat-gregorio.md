@@ -1,0 +1,4 @@
+# Pistas (lat-gregorio)
+
+- Gregório, Moralia, livro 0 (comentando Jó 1), remissão de Migne «(Job. III, 2)» → Jó 3,2 (Vulgata; conferir): «…crevisse inter verbera suspendio vitam finire? Aliquando etiam, ne fortasse intelligi juxta litteram debeant, ipsa se verba litterae impugnant. Ait namque: Pereat dies in qua natus sum, et nox in qua dictum est: Conceptus est homo» — https://mlat.uzh.ch/browser/cps_2.GreI.Morali
+- Gregório, Moralia, livro 9 (comentando Jó 10), remissão de Migne «(Job. III, 16)» → Jó 3,16 (Vulgata; conferir): «…oque quod hic adjicit, subdens,--VERS. 19.-- Fuissem quasi non essem, de utero translatus ad tumulum, illic verbis aliis non aliter adjungit, dicens: Sicut abortivum absconditum non subsisterem, vel qui concepti non viderunt lucem» — https://mlat.uzh.ch/browser/cps_2.GreI.Morali

@@ -1,0 +1,5 @@
+# Pistas (mod-suma)
+
+- Santo Tomás de Aquino, *Suma teológica* II-II q. 127 a. 1 arg. 1: cita Jó 39,? («…Ad primum sic proceditur. Videtur quod audacia non sit peccatum. Dicitur enim Iob XXXIX, de equo, per quem significatur bonus praedicator, secundum Gregorium, in Moral., quod audacter in occursum pergit arma…»; Vulgata; conferir o versículo) — https://www.corpusthomisticum.org/sth3123.html
+- Santo Tomás de Aquino, *Suma teológica* II-II q. 38 a. 1 arg. 4: cita Jó 39,? («…Praeterea, Iob videtur cum Deo contendisse, secundum illud Iob XXXIX, numquid qui contendit cum Deo tam facile conquiescit? Et tamen Iob non peccavit mortaliter, quia dominus de eo dicit, …»; Vulgata; conferir o versículo) — https://www.corpusthomisticum.org/sth3034.html
+- Santo Tomás de Aquino, *Suma teológica* III q. 41 a. 4 co.: cita Jó 39,? («… levioribus incipit, ut postmodum ad graviora perducat. Unde Gregorius, XXXI Moral., exponens illud Iob XXXIX, procul odoratur bellum, exhortationem ducum et ululatum exercitus, dicit, bene duces exhortari dicti sunt, exercitus u…»; Vulgata; conferir o versículo) — https://www.corpusthomisticum.org/sth4040.html

@@ -1,0 +1,50 @@
+# Pistas (gregos-catena)
+
+- Catena grega de Jó (Nicetas de Heracleia, séc. XI; ed. Patrício Júnio, Londres 1637, Graece e Latine): scans do Google Books no archive.org (https://archive.org/details/bub_gb_foIYWSkcYzMC , bub_gb_qxkxbvXdpTUC , bub_gb_Hlz1LR_j4T0C); o OCR do archive.org lê o grego como lixo em alfabeto latino e as legendas de capítulo (CAP. n) saem trocadas: não deu para cortar por capítulo. O latim de Júnio está no mesmo OCR. Os fragmentos de Orígenes e de Dídimo que a catena traz estão cortados em origenes-enarr-iob e didimo-iob-catena (PG 17 e 39).
+- Catena grega de Jó: outros autores só nela (Polícrônio de Apameia, Zacarias de Cesareia, Ecumênio, Olimpiodoro, Severo de Antioquia, este fora da comunhão: não entra): fragmentos na catena de Nicetas (Júnio 1637) e nos códices; edição moderna da catena: Hagedorn, Die älteren griechischen Katenen zum Buch Hiob (PTA, com direitos). Sem texto digital livre achado.
+- Teodoro de Mopsuéstia, Comentário a Jó: perdido, só fragmentos na catena (condenado em 553 na pessoa); Teodoreto e Cirilo de Alexandria não deixaram comentário a Jó (as obras sobre Jó que se lhes atribuem são fragmentos de catena).
+- Juliano, o Ariano, Commentarius in Iob (ed. Hagedorn, PTA 14, 1973) e o «Anônimo ariano» do PG 17: arianos, só pista, não vai ao site; não baixados.
+- Hesíquio de Jerusalém (séc. V), comentário/homilias sobre Jó: só em armênio, em tradução moderna (com direitos); no grego, o cache traz só homilias de PG 93 sem Jó (pg93_hes_cols.txt). Pista, não baixado.
+- Efrém, o Sírio: o comentário a Jó está em jo-ori-efrem (Assemani, 1740, OCR; fronteiras aproximadas); os hinos de Nisibis e da Natividade nomeiam Jó (ver _pistas-ori-siriaco.md).
+- Crisóstomo: De patientia sermo 1 e 2 (PG 60, 723 e 729; espúrios) só citam Jó de passagem; o comentário está em crisostomo-comm-iob e crisostomo-fragm-iob.
+- Gregório de Nissa e Basílio não deixaram obra sobre Jó; as citações estão nos arquivos *-passagens.md quando a LXX é citada.
+- Eclogae ex diversis homiliis (arquivo crisx-Eclogae-ex-diversis-homiliis): nomeia Jó 47×; obra do cache da PG; varrer à mão em busca de comentário ao capítulo.
+- Expositiones in Psalmos (arquivo crisx-Expositiones-in-Psalmos): nomeia Jó 36×; obra do cache da PG; varrer à mão em busca de comentário ao capítulo.
+- In Matthaeum (homiliae 1-90) (arquivo crisx-In-Matthaeum): nomeia Jó 28×; obra do cache da PG; varrer à mão em busca de comentário ao capítulo.
+- Ad populum Antiochenum (arquivo crisx-Ad-populum-Antiochenum): nomeia Jó 27×; obra do cache da PG; varrer à mão em busca de comentário ao capítulo.
+- Selecta in Psalmos (arquivo orig-Selecta-in-Psalmos): nomeia Jó 24×; obra do cache da PG; varrer à mão em busca de comentário ao capítulo.
+- Commentaria in Psalmos (arquivo euseb-Commentaria-in-Psalmos): nomeia Jó 22×; obra do cache da PG; varrer à mão em busca de comentário ao capítulo.
+- Fragmenta in Psalmos (arquivo didimo-Fragmenta-in-Psalmos): nomeia Jó 22×; obra do cache da PG; varrer à mão em busca de comentário ao capítulo.
+- Commentarii in Psalmos (arquivo didimo-Commentarii-in-Psalmos): nomeia Jó 21×; obra do cache da PG; varrer à mão em busca de comentário ao capítulo.
+- De diabolo tentatore (arquivo crisx-De-diabolo-tentatore): nomeia Jó 21×; obra do cache da PG; varrer à mão em busca de comentário ao capítulo.
+- In epistulam i ad Corinthios (homiliae 1-44) (arquivo crisx-In-epistulam-i-ad-Corinthios): nomeia Jó 17×; obra do cache da PG; varrer à mão em busca de comentário ao capítulo.
+- Demonstratio evangelica (arquivo euseb-Demonstratio-evangelica): nomeia Jó 16×; obra do cache da PG; varrer à mão em busca de comentário ao capítulo.
+- In epistulam i ad Thessalonicenses (homiliae 111) (arquivo crisx-In-epistulam-i-ad-Thessalonicenses): nomeia Jó 14×; obra do cache da PG; varrer à mão em busca de comentário ao capítulo.
+- ∆ιαταγαὶ τῶν ἁγίων ἀποστόλων διὰ Κλήμεντος τοῦ Ῥωμαίων ἐπισκόπου τε (arquivo const-Constitutiones-Apostolorum): nomeia Jó 14×; obra do cache da PG; varrer à mão em busca de comentário ao capítulo.
+- In epistulam ii ad Corinthios (homiliae 1-30) (arquivo crisx-In-epistulam-ii-ad-Corinthios): nomeia Jó 13×; obra do cache da PG; varrer à mão em busca de comentário ao capítulo.
+- De oratione (arquivo orig-De-oratione): nomeia Jó 12×; obra do cache da PG; varrer à mão em busca de comentário ao capítulo.
+- In Genesim (arquivo didimo-In-Genesim): nomeia Jó 11×; obra do cache da PG; varrer à mão em busca de comentário ao capítulo.
+- Sacra parallela (recensiones secundum alphabeti litteras dispositae, (arquivo dam-Sacra-parallela-recensiones-secundum-alphabeti): nomeia Jó 11×; obra do cache da PG; varrer à mão em busca de comentário ao capítulo.
+- Catecheses ad illuminandos (arquivo cirj-Catecheses-ad-illuminandos): nomeia Jó 11×; obra do cache da PG; varrer à mão em busca de comentário ao capítulo.
+- Synopsis scripturae sacrae (arquivo g-synopsis-scripturae-sacrae): nomeia Jó 10×; obra do cache da PG; varrer à mão em busca de comentário ao capítulo.
+- Panarion † Adversus haereses (arquivo epif-Panarion): nomeia Jó 10×; obra do cache da PG; varrer à mão em busca de comentário ao capítulo.
+- De trinitate (arquivo didimo-De-trinitate): nomeia Jó 10×; obra do cache da PG; varrer à mão em busca de comentário ao capítulo.
+- De Lazaro (arquivo cris1-De-Lazaro): nomeia Jó 10×; obra do cache da PG; varrer à mão em busca de comentário ao capítulo.
+- Generalis elementaria introductio † Eclogae propheticae (arquivo euseb-Generalis-elementaria-introductio): nomeia Jó 9×; obra do cache da PG; varrer à mão em busca de comentário ao capítulo.
+- Epistulae ad Olympiadem (arquivo crisx-Epistulae-ad-Olympiadem): nomeia Jó 9×; obra do cache da PG; varrer à mão em busca de comentário ao capítulo.
+- Sermones de moribus a Symeone Metaphrasta collecti (arquivo bas-Sermones-de-moribus-a-Symeone-Metaphrasta-collecti): nomeia Jó 9×; obra do cache da PG; varrer à mão em busca de comentário ao capítulo.
+- Stromata ΚΛΗΜΕΝΤΟΣ ΤΩΝ ΚΑΤΑ ΤΗΝ ΑΛΗΘΗ ΦΙΛΟΣΟΦΙΑΝ ΓΝΩΣΤΙΚΩΝ (arquivo clem-alex-Stromata): nomeia Jó 8×; obra do cache da PG; varrer à mão em busca de comentário ao capítulo.
+- Philocalia (arquivo orig-Philocalia): nomeia Jó 7×; obra do cache da PG; varrer à mão em busca de comentário ao capítulo.
+- Contra Celsum (arquivo orig-Contra-Celsum): nomeia Jó 7×; obra do cache da PG; varrer à mão em busca de comentário ao capítulo.
+- Homilia in Psalmum XXXVII (arquivo g-homilia-in-psalmum-xxxvii-1): nomeia Jó 7×; obra do cache da PG; varrer à mão em busca de comentário ao capítulo.
+- 7.Pin.t Ζ ΤΑ∆Ε ΤΟ ΕΒ∆ΟΜΟΝ ΠΕΡΙΕΧΕΙ ΣΥΓΓΡΑΜΜΑ ΤΗ ΕΥΑΓΓΕΛΙΚΗΣ (arquivo euseb-Praeparatio-evangelica__): nomeia Jó 7×; obra do cache da PG; varrer à mão em busca de comentário ao capítulo.
+- In Psalmos 101-107 [Sp.] (arquivo crisy-In-Psalmos-101_107): nomeia Jó 7×; obra do cache da PG; varrer à mão em busca de comentário ao capítulo.
+- In epistulam ii ad Timotheum (homiliae 1-10) (arquivo crisx-In-epistulam-ii-ad-Timotheum): nomeia Jó 7×; obra do cache da PG; varrer à mão em busca de comentário ao capítulo.
+- Epistulae (arquivo bas-Epistulae): nomeia Jó 7×; obra do cache da PG; varrer à mão em busca de comentário ao capítulo.
+- Adversus Eunomium (arquivo bas-Adversus-Eunomium): nomeia Jó 7×; obra do cache da PG; varrer à mão em busca de comentário ao capítulo.
+- Interpretatio in Psalmos (arquivo teodoreto-Interpretatio-in-Psalmos): nomeia Jó 6×; obra do cache da PG; varrer à mão em busca de comentário ao capítulo.
+- Homiliae super Psalmos (arquivo g-homiliae-super-psalmos): nomeia Jó 6×; obra do cache da PG; varrer à mão em busca de comentário ao capítulo.
+- Commentarius in Isaiam 1.1 (arquivo euseb-Commentarius-in-Isaiam): nomeia Jó 6×; obra do cache da PG; varrer à mão em busca de comentário ao capítulo.
+- Expositio fidei (arquivo dam-Expositio-fidei): nomeia Jó 6×; obra do cache da PG; varrer à mão em busca de comentário ao capítulo.
+- In epistulam ad Romanos (homiliae 1-32) (arquivo crisx-In-epistulam-ad-Romanos): nomeia Jó 6×; obra do cache da PG; varrer à mão em busca de comentário ao capítulo.
+- In epistulam ad Philippenses (homiliae 115) (arquivo crisx-In-epistulam-ad-Philippenses): nomeia Jó 6×; obra do cache da PG; varrer à mão em busca de comentário ao capítulo.

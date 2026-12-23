@@ -1,0 +1,7 @@
+# Pistas (lat-gregorio)
+
+- Gregório, Moralia, livro 0 (comentando Jó 1), remissão de Migne «(Job. VII, 15)» → Jó 7,15 (Vulgata; conferir): «… 4: (Job. IX, 13) [col. 0514A] mea, et mortem ossa mea» — https://mlat.uzh.ch/browser/cps_2.GreI.Morali
+- Gregório, Moralia, livro 0 (comentando Jó 1), remissão de Migne «(Job. VII, 19)» → Jó 7,19 (Vulgata; conferir): «…rat, quo pacto hanc fieri solitariam exoptat? Quae ut a lapsu temporis figi non potuit, ita etiam nec a reliquarum noctium conjunctione separari. Qui rursum dicit: Usquequo non parcis mihi, nec dimittis me, ut glutiam salivam meam» — https://mlat.uzh.ch/browser/cps_2.GreI.Morali
+- Gregório, Moralia, livro 0 (comentando Jó 1), remissão de Migne «(Job. VII, 20)» → Jó 7,20 (Vulgata; conferir): «… 10: (Job. VI, 7) [col. 0514C] tibi, o custos hominum» — https://mlat.uzh.ch/browser/cps_2.GreI.Morali
+- Gregório, Moralia, livro 18 (comentando Jó 27), remissão de Migne «(Job. VII, 20)» → Jó 7,20 (Vulgata; conferir): «…suo reprehendi se denegat, qui se peccasse superius accusat, dicens: Peccavi, quid faciam tibi, o custos 561 hominum » — https://mlat.uzh.ch/browser/cps_2.GreI.Morali2
+- Gregório, Moralia, livro 20 (comentando Jó 29), remissão de Migne «(Job. VII, 1)» → Jó 7,1 (Vulgata; conferir): «…prosperetur, quia adhuc in hac vita sunt; de qua per eumdem Job dicitur: Tentatio est vita humana super terram » — https://mlat.uzh.ch/browser/cps_2.GreI.Morali2

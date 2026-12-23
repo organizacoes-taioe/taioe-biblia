@@ -1,0 +1,4 @@
+# Pistas (mod-suma)
+
+- Santo Tomás de Aquino, *Suma teológica* I q. 10 a. 3 ad 2: cita Jó 24,? («… aeternus propter interminabilitatem tantum. Est tamen in poenis eorum transmutatio, secundum illud Iob XXIV, ad nimium calorem transibunt ab aquis nivium. Unde in Inferno non est vera aeternitas, sed magis tempus; secundum illu…»; Vulgata; conferir o versículo) — https://www.corpusthomisticum.org/sth1003.html
+- Santo Tomás de Aquino, *Suma teológica* I-II q. 105 a. 4 ad 9: cita Jó 24,? («… de facili, propter delectationem; et latenter, quia oculus adulteri observat caliginem, ut dicitur Iob XXIV. Non autem est similis ratio de filio ad patrem, vel de servo ad dominum, quia talis infidelitas non procedit ex concup…»; Vulgata; conferir o versículo) — https://www.corpusthomisticum.org/sth2098.html

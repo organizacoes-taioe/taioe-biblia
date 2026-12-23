@@ -1,0 +1,14 @@
+# Santo Agostinho, Annotationes in Iob
+- Autor: Santo Agostinho (354–430)
+- Obra: Annotationes in Iob liber unus (Adnotationes)
+- Passagem: Jó 22 (nota 22, vv. 2-30; Agostinho segue a Vetus Latina / LXX)
+- Edição: PL 34, 825–886 (sem a coluna por capítulo; conferir na PL)
+- Fonte: https://www.augustinus.it/latino/annotazioni_giobbe/annotazioni_giobbe_libro.htm
+- Cobre: a nota do capítulo (vv. 2-30 da numeração dele)
+- Oriental: não
+- Língua: la
+- Baixado: 2026-12-23, por pesquisa/ferramentas/base/jo-lat-agostinho-adnotationes.py
+
+> Obra breve (notas esparsas) que Agostinho ditou em Hipona como fichas de leitura; cada «N. (cap, vv)» = o capítulo de Jó pela numeração da Vetus Latina; _x_ = lema de Jó. Os números entre [ ] são as remissões que o augustinus.it põe em nota. Jó 1–42: a nossa tradução segue o hebraico com a versificação da Nova Vulgata (a do hebraico); a Vulgata de São Jerônimo difere no fim (hebr. 40,25–41,26 = Vg 40,20–41,25); a LXX é mais curta e numera por vezes diferente. Latinos citam pela Vulgata; gregos, pela LXX. Conferir caso a caso, pelo conteúdo.
+
+22. (22, 2-30) Verba Eliphaz Themanitis. _Nonne Dominus est qui docet sensum et scientiam?_ Quasi dixerit Iob non eum recte iudicare; cum utique reprehendi Deus non possit, nisi per intellegentiam, qua superior est, siquidem ab ipso detur homini. _Et veniet tecum in iudicium?_ ut compareris ei. _Lumen tuum in tenebras conversum est_: dignitas. _Et dormientem te aqua operuit_: securum inundatio tribulationis. _An per nebulam diiudicat?_ quasi per nebulam videre non possit. _Nubes latibulum eius, et non videbitur?_ Latent eum quae in terra sunt. _Et ambitum coeli percurrit_: figuram, non et terram. _Ergone semitam saeculi custodis?_ Quasi Iob putarit a Deo res humanas non curari. _Quia capti sunt immaturi?_ secundum se immaturi. Putabant enim se in perpetuum permansuros. Aut certe antequam pervenirent ad sapientiam: sed quia hoc audierant, non quia ista sentiebant isti amici Iob. _Et cogitatio impii longe est ab eo, et implet domos eorum bonis._ Et longe est ab eo cogitatio impii, quia non sic facit sicut sperat impius; id est, aut quia placet ei impietas, aut non videt eam. _Videntes iusti riserunt_ : intellegentes; quamvis isti non intellexerint, putantes quia hic redditur impiis. _Et inculpabilis subsannavit_ _eos_: impios. _Esto durus, si sustinueris:_ _patiens_, hoc est, dura. _Procul facies iniquitatem a tabernaculo tuo_: conversationem vel vitam tuam; quamvis haec isti carnaliter dicant. _Et pones_ _illud super aggerem in petram_: adversus id quod dixit: _Flumen decurrens fundamenta eorum. Quia humilavit semetipsum_: ipsum lumen. _Et dices: Elatus est in superbiam_: adversus superbos. _Erue innocentem, et salvaberis <in>_ _munditia manuum tuarum._ Noli deficere in bonis operibus, quia curat Deus humana.

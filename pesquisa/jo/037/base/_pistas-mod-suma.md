@@ -1,0 +1,4 @@
+# Pistas (mod-suma)
+
+- Santo Tomás de Aquino, *Suma teológica* III q. 36 a. 3 arg. 2: cita Jó 37,? («…Praeterea, manifestatio divinae veritatis praecipue debet fieri ad Dei amicos, secundum illud Iob XXXVII, annuntiat de ea amico suo. Sed magi videntur esse Dei inimici, dicitur enim Levit. XIX, non declinetis ad magos, nec a…»; Vulgata; conferir o versículo) — https://www.corpusthomisticum.org/sth4027.html
+- Santo Tomás de Aquino, *Suma teológica* III q. 39 a. 5 arg. 2: cita Jó 37,? («…t intelligi corporaliter, quia corpora caelestia sunt impassibilia et infrangibilia, secundum illud Iob XXXVII, tu forsitan fabricatus es caelos, qui solidissimi quasi aere fusi sunt? Similiter etiam nec potest intelligi spiritual…»; Vulgata; conferir o versículo) — https://www.corpusthomisticum.org/sth4027.html
