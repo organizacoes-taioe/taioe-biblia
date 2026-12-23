@@ -1,0 +1,24 @@
+# Clemente de Alexandria: passagens sobre II Macabeus
+- Autor: Clemente de Alexandria (c. 150–c. 215)
+- Obra: Stromata
+- Passagem: 2 Mc 4 (passagens que citam ou recordam o livro; capítulo atribuído por palavra-chave ou citação da LXX, a conferir; numeração da nossa tradução = Nova Vulgata)
+- Edição: PG 8–9 (marcas «NN.xxx» no texto = coluna)
+- Fonte: https://khazarzar.skeptik.net/pgm/PG_Migne/Clement%20of%20Alexandria_PG%2008-09/Stromata.pdf (se o site estiver fora do ar: cópia do Wayback Machine: http://web.archive.org/web/2024/http://khazarzar.skeptik.net/pgm/PG_Migne/Clement%20of%20Alexandria_PG%2008-09/Stromata.pdf)
+- Cobre: aproximado: só 3 trecho(s) em que as obras citam ou recordam este capítulo (janelas em volta da palavra-chave ou da citação da LXX; não é comentário contínuo)
+- Oriental: sim
+- Língua: grc
+- Baixado: 2026-12-23, por pesquisa/ferramentas/base/2mc-gregos-clemente.py
+
+> Passagens de máquina: a janela em volta de cada ocorrência (entre «[…]» quando o corte é no meio da frase), achada por nome (Μακκαβαῖοι, Ἐλεάζαρ, Σαλαμωνή, Ἡλιόδωρος, Ἰάσων, Μενέλαος, Ὀνίας, Ῥαζίς, Νικάνωρ, Ναφθαρ), por frase típica (ἐξ οὐκ ὄντων 7,28; ὑπὲρ νεκρῶν εὔχεσθαι 12,43-45; Ὀνίας e Ἱερεμίας 15,12-16; Ἱερεμίας esconde a tenda e a arca 2,4-8; ἀναβίωσις αἰώνιος 7,9; ἀνδρείως μεταλλάξαι 6,28) ou por citação da LXX de II Macabeus. Nenhum Padre grego comentou II Macabeus seguidamente: são citações, alusões e homilias sobre os sete irmãos e Eleazar (essas, quando inteiras, vão em arquivos «obra inteira»). Texto da «Ψηφιακή Πατρολογία» (Univ. do Egeu) da PG, domínio público; as marcas numéricas («5.118», «29.395») são páginas/colunas da edição; hifens e espaços no meio de palavras são da digitação. O capítulo é aproximado, atribuído pelo conteúdo, e pode estar errado. Cuidado: Judas Macabeu, Matatias, Antíoco, Nicanor, Górgias, Timóteo e Lísias aparecem também em I Macabeus; o que não tem sinal claro de 2 Mc foi descartado e contado nas pistas do cap. 1 (reconferir na PG). «Os Macabeus» dos Padres são quase sempre 2 Mc 6-7. Numeração: a nossa tradução segue o grego, com os versículos da Nova Vulgata.
+
+**[Stromata, ~pág./col. ?; achado por palavra-chave]**
+
+Εἴραμος τὴν ἑαυτοῦ θυγατέρα Σολομῶνι δίδωσι καθ' οὓς χρόνους μετὰ τὴν Τροίας ἅλωσιν Μενελάῳ εἰς Φοινίκην ἄφιξις, ὥς φησι Μένανδρος ὁ 1.21.114.3 Περγαμηνὸς καὶ Λαῖτος ἐν τοῖς Φοινικικοῖς. μετὰ δὲ Σολομῶνα βασιλεύει Ῥοβοὰμ υἱὸς αὐτοῦ ἔτη ἑπτακαίδεκα, καὶ ἦν ἀρχιερεὺς 1.21.114.4 Ἀβιμέλεχ ὁ τοῦ Σαδώκ. ἐπὶ τούτου μερισθείσης τῆς βασιλείας ἐν Σαμαρείᾳ βασιλεύει Ἱεροβοὰμ ἐκ φυλῆς Ἐφραῒμ ὁ δοῦλος Σολομῶνος,προφητεύει δὲ ἔτι Ἀχίας ὁ Σηλωνίτης καὶ Σαμαίας υἱὸς Αἰλαμὶ καὶ ὁ ἐξ Ἰούδα ἀπελθὼν ἐπὶ Ἱεροβοὰμ καὶ προφητεύσας ἐπὶ τοῦ θυσια1.21.115.1 στηρίου. μετὰ τοῦτον βασιλεύει Ἀβιοὺμ υἱὸς αὐτοῦ ἔτη εἴκοσι τρία, καὶ ὁμοίως ὁ τούτου υἱὸς Ἄσα μαʹ· οὗτος ἐπὶ γήρως ἐποδάγρησε, προφητεύει δὲ ἐπ' αὐτοῦ Ἰοὺ υἱὸς Ἀνανίου.
+
+**[Stromata, ~pág./col. ?; achado por palavra-chave]**
+
+ῥᾴδιον τοίνυν συνιδεῖν Σολομῶνα τὸν κατὰ Μενέλαον γενόμενον (ὃ δὲ κατὰ τὰ Ἰλιακὰ ἦν) πολλοῖς ἔτεσι πρεσβύτερον τῶν παρ' Ἕλλησι σοφῶν. τούτου δ' αὖ ὁπόσοις ἔτεσι Μωυσῆς προτερεῖ, ἐν τοῖς ἔμπροσθεν ἡμῖν δεδήλωται. 1.21.130.3 Ἀλέξανδρος δὲ ὁ Πολυΐστωρ ἐπικληθεὶς ἐν τῷ περὶ Ἰουδαίων συγγράμματι ἀνέγραψέν τινας ἐπιστολὰς Σολομῶνος μὲν πρός τε Οὐάφρην τὸν Αἰγύπτου βασιλέα πρός τε τὸν Φοινίκης Τυρίων τάς τε αὐτῶν πρὸς Σολομῶντα, καθ' ἃς δείκνυται ὁ μὲν Οὐάφρης ὀκτὼ μυριάδας ἀνδρῶν Αἰγυπτίων ἀπεσταλκέναι αὐτῷ εἰς οἰκοδομὴν τοῦ νεώ, ἅτερος δὲ τὰς ἴσας σὺν ἀρχιτέκτονι Τυρίῳ ἐκ μητρὸς Ἰουδαίας ἐκ τῆς φυλῆς ∆αβίδ, ὡς ἐκεῖ γέγραπται, Ὑπέρων τοὔνομα. 1.21.131.1 Ναὶ μὴν Ὀνομάκριτος ὁ Ἀθηναῖος, οὗ τὰ εἰς Ὀρφέα φερόμεναποιήματα λέγεται εἶναι, κατὰ τὴν τῶν Πεισιστρατιδῶν ἀρχὴν περὶ τὴν πεντηκοστὴν ὀλυμπιάδα εὑρίσκεται, Ὀρφεὺς δὲ, ὁ συμπλεύσας 1.21.131.2 Ἡρακλεῖ, Μουσαίου διδάσκαλος· Ἀμφίων γὰρ δυσὶ προάγει γενεαῖς τῶν Ἰλιακῶν, ∆ημόδοκος δὲ καὶ Φήμιος μετὰ τὴν Ἰλίου ἅλωσιν ὃ μὲν γὰρ παρὰ τοῖς Φαίαξιν, ὃ δὲ παρὰ τοῖς μνηστῆρσι) κατὰ τὸ 1.21.131.3 κιθαρίζειν εὐδοκίμουν.
+
+**[Stromata, ~pág./col. ?; achado por palavra-chave]**
+
+8.9.27.4 οὐ γὰρ ἂν ἐτεκνοκτόνησεν Μήδεια, εἰ μὴ ὠργίσθη, οὐδ' ἂν ὠργίσθη, εἰ μὴ ἐζήλωσεν, οὐδὲ τοῦτο, εἰ μὴ ἠράσθη, οὐδὲ τοῦτο, εἰ μὴ Ἰάσων ἔπλευσεν εἰς Κόλχους, οὐδὲ τοῦτο, εἰ μὴ Ἀργὼ κατεσκευάσθη, οὐδὲ 8.9.27.5 τοῦτο, εἰ μὴ τὰ ξύλα ἐκ τοῦ Πηλίου ἐτμήθη. ἐν τούτοις γὰρ ἅπασιν τοῦ "7δι' ὃ"7 τυγχάνοντος οὐ πάντα τῆς τεκνοκτονίας αἴτια τυγχάνει, μόνη δὲ ἡ Μήδεια. 8.9.27.6 ∆ιὸ τὸ μὴ κωλῦον ἀνενέργητόν ἐστιν, διὸ οὐκ ἔστιν αἴτιον τὸ 8.9.27.6 μὴ κωλῦον, ἀλλὰ τὸ κωλῦον. ἐν γὰρ τῷ ἐνεργεῖν καὶ δρᾶν τι τὸ 8.9.28.1 αἴτιον νοεῖται. ἔτι τὸ μὴ κωλῦον κεχώρισται τοῦ γινομένου (διὰ τοῦτο γοῦν ἐπιτελεῖται, ὅτι τὸ δυνάμενον κωλύειν οὐ πάρεστιν), τὸ δὲ αἴτιον πρὸς τὸ γινόμενον· οὐκ ἂν οὖν εἴη αἴτιον τὸ μὴ κωλῦον. 8.9.28.2 Τετραχῶς τὸ αἴτιον λέγεται τὸ ποιοῦν ὡς ὁ ἀνδριαντοποιός, καὶ ἡ ὕλη ὡς ὁ χαλκός, καὶ τὸ εἶδος ὡς ὁ χαρακτήρ, καὶ τὸ τέλος 8.9.28.3 ὡς ἡ τιμὴ τοῦ γυμνασιάρχου.

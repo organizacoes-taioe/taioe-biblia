@@ -1,0 +1,16 @@
+# Santo Atanásio de Alexandria: passagens sobre II Macabeus
+- Autor: Santo Atanásio de Alexandria (c. 296–373)
+- Obra: Expositiones in Psalmos
+- Passagem: 2 Mc 7 (passagens que citam ou recordam o livro; capítulo atribuído por palavra-chave ou citação da LXX, a conferir; numeração da nossa tradução = Nova Vulgata)
+- Edição: PG 25–28 (marcas «NN.xxx» no texto = coluna)
+- Fonte: https://khazarzar.skeptik.net/pgm/PG_Migne/Athanasius%20the%20Great%20of%20Alexandria_%20PG%2025-28/Expositiones%20in%20Psalmos.pdf (se o site estiver fora do ar: cópia do Wayback Machine: http://web.archive.org/web/2024/http://khazarzar.skeptik.net/pgm/PG_Migne/Athanasius%20the%20Great%20of%20Alexandria_%20PG%2025-28/Expositiones%20in%20Psalmos.pdf)
+- Cobre: aproximado: só 1 trecho(s) em que as obras citam ou recordam este capítulo (janelas em volta da palavra-chave ou da citação da LXX; não é comentário contínuo)
+- Oriental: sim
+- Língua: grc
+- Baixado: 2026-12-23, por pesquisa/ferramentas/base/2mc-gregos-atanasio.py
+
+> Passagens de máquina: a janela em volta de cada ocorrência (entre «[…]» quando o corte é no meio da frase), achada por nome (Μακκαβαῖοι, Ἐλεάζαρ, Σαλαμωνή, Ἡλιόδωρος, Ἰάσων, Μενέλαος, Ὀνίας, Ῥαζίς, Νικάνωρ, Ναφθαρ), por frase típica (ἐξ οὐκ ὄντων 7,28; ὑπὲρ νεκρῶν εὔχεσθαι 12,43-45; Ὀνίας e Ἱερεμίας 15,12-16; Ἱερεμίας esconde a tenda e a arca 2,4-8; ἀναβίωσις αἰώνιος 7,9; ἀνδρείως μεταλλάξαι 6,28) ou por citação da LXX de II Macabeus. Nenhum Padre grego comentou II Macabeus seguidamente: são citações, alusões e homilias sobre os sete irmãos e Eleazar (essas, quando inteiras, vão em arquivos «obra inteira»). Texto da «Ψηφιακή Πατρολογία» (Univ. do Egeu) da PG, domínio público; as marcas numéricas («5.118», «29.395») são páginas/colunas da edição; hifens e espaços no meio de palavras são da digitação. O capítulo é aproximado, atribuído pelo conteúdo, e pode estar errado. Cuidado: Judas Macabeu, Matatias, Antíoco, Nicanor, Górgias, Timóteo e Lísias aparecem também em I Macabeus; o que não tem sinal claro de 2 Mc foi descartado e contado nas pistas do cap. 1 (reconferir na PG). «Os Macabeus» dos Padres são quase sempre 2 Mc 6-7. Numeração: a nossa tradução segue o grego, com os versículos da Nova Vulgata.
+
+**[Expositiones in Psalmos, ~pág./col. 27.561; achado por palavra-chave]**
+
+Ταῦτα δέ φησιν ὁ χορὸς ὁ προφητικὸς κατὰ τὸν μέγαν Ἀθανάσιον, οἰκοιούμενος τοῦ λαοῦ τὰς συμφοράς· κατὰ δὲ τοὺς ἄλλους, ὁ τῶν Μακκαβαίων στρατός. Ἀθανάσιος. Ὕπνῳ μὲν οὖν παραβάλλουσι 27.564 τὴν πολλὴν ἀνοχὴν τοῦ Θεοῦ ἣν ἐποιεῖτο διὰ τὰς ἁμαρτίας αὐτῶν. Εὔχονται δὲ δοθῆναι αὐτοῖς τὴν ἐπιφάνειαν τοῦ Χριστοῦ τὴν ἐπ' ἐσχάτων τῶν και ρῶν, ἵνα μὴ τῆς παρ' αὐτοῦ ἀμοιρήσωσι ζωῆς· καί φασιν· Ἵνα τί τὸ πρόσωπόν σου ἀποκρύπτεις, καὶ ἐπιλανθάνῃ τῆς κακώσεως ἡμῶν καὶ θλί ψεως; Κρύπτεις μὲν τὸ σεαυτοῦ πρόσωπον, ὁ Θεὸς, καὶ ἀποστρέφεις, πρὸς τὸ μὴ βλέπειν τὰ αἰσχρὰ καὶ ἀπρεπῆ, καὶ τῆς σῆς θέας ἀλλότρια· ἀλλ' ἐπεὶ ἡμεῖς ἐπὶ τοῖς λεχθεῖσι κατορθώμασι παῤῥησίαν ἄγομεν, ἵνα τί τὸ πρόσωπόν σου κρύπτεις; Τοσαῦτα δὲ πασχόντων καὶ κακοπαθούντων τῆς σῆς ἕνεκεν εὐσε βείας, ἵνα τί ἐπιλανθάνῃ τῆς κακώσεως ἡμῶν, ἤτοι τῆς πτωχείας; Εἰ γὰρ καὶ μεγάλα ταῦτα ὡς πρὸς ἡμᾶς τὰ κατορθώματα, ἀλλ' ὡς πρὸς σὲ πάντα πτωχὰ καὶ σμικρὰ καὶ ὀλίγιστα· πλὴν ὡς ἐξ ἡμῶν μεγάλα.

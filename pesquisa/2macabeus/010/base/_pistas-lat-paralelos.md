@@ -1,0 +1,4 @@
+# Pistas (lat-paralelos)
+
+- 2 Mc 10 ≈ 1macabeus 4: 10,1-8 (a purificação do templo e a festa da Dedicação; 1 Mc 4,36-59) — passagem paralela do outro livro; não copiar a base de lá, mas ver 1macabeus/004/base/; já tem 7 arquivo(s) latinos/medievais (comestor-historia-scholastica-i-machabaeorum, dionisio-cartuxo-enarratio-in-i-machabaeorum, jeronimo-passagens-sobre-1macabeus, lapide-commentaria-in-i-machabaeorum, medievais-passagens-sobre-1macabeus, rabano-commentaria-in-libros-machabaeorum-i…)
+- 2 Mc 10 ≈ 1macabeus 5: 10,14-38 (Timóteo e Gorgias; cf. 1 Mc 5,6-8.55-62) — passagem paralela do outro livro; não copiar a base de lá, mas ver 1macabeus/005/base/; já tem 5 arquivo(s) latinos/medievais (comestor-historia-scholastica-i-machabaeorum, dionisio-cartuxo-enarratio-in-i-machabaeorum, lapide-commentaria-in-i-machabaeorum, medievais-passagens-sobre-1macabeus, rabano-commentaria-in-libros-machabaeorum-i)

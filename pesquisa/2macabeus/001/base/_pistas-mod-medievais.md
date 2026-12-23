@@ -1,0 +1,3 @@
+# Pistas (mod-medievais)
+
+- Medievais: 13 parágrafo(s) sobre «Macabeus» descartados por serem de 1 Mc (Matatias, Judas, Jônatas, Simão, elefantes…; NÃO é II Macabeus), p. ex.: Hugo de Fouilloy, De claustro animae, PL 176, col. 1158B; Gerhoh de Reichersberg, Commentarius aureus in Psalmos, PL 193, col. 0489A; Pedro de Blois, Sermones, PL 207, col. 0654B; Tomás Cisterciense, Commentaria in Cantica canticorum, PL 206, col. 0425C; Honório de Autun, Expositio in Cantica canticorum, PL 172, col. 0458C; Rupertus Tuitiensis, De victoria Verbi Dei, PL , col. 1411A; Honorius Augustodunensis, De scriptoribus ecclesiasti, PL , col. 0199B; Joannes Saresberiensis, Polycraticus, PL , col. 0616D (+5)
