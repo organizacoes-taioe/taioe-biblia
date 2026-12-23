@@ -1,0 +1,47 @@
+{
+ "livro": "2macabeus",
+ "cap": 5,
+ "estado": "em preparo",
+ "atualizado": "2026-12-23",
+ "trechos": [
+  {"id": "1", "titulo": "Sinais no céu e a revolta de Jasão", "de": 1},
+  {"id": "2", "titulo": "Antíoco saqueia o templo", "de": 11},
+  {"id": "3", "titulo": "O massacre de Apolônio", "de": 21}
+ ],
+ "texto": [
+  {"s": "Sinais no céu e a revolta de Jasão"},
+  {"v": 1, "t": "Por esse tempo, Antíoco preparou a sua segunda expedição ao Egito."},
+  {"v": 2, "t": "Aconteceu então que, em toda a cidade, durante quase quarenta dias, apareceram pelos ares cavaleiros em corrida, com vestes bordadas de ouro, armados de lanças como em batalhões, com espadas desembainhadas;"},
+  {"v": 3, "t": "esquadrões de cavalaria em ordem de batalha, ataques e investidas de um lado e de outro, escudos agitados, uma multidão de lanças, lançamento de dardos, o brilho de ornamentos de ouro e couraças de todo tipo."},
+  {"v": 4, "t": "Por isso, todos rezavam para que aquela aparição fosse de bom agouro."},
+  {"v": 5, "t": "Tendo corrido o falso boato de que Antíoco tinha morrido, Jasão tomou pelo menos mil homens e atacou a cidade de surpresa. Os que estavam na muralha foram repelidos, e a cidade acabou sendo tomada; Menelau refugiou-se na acrópole.", "np": 1},
+  {"v": 6, "t": "Jasão massacrava sem piedade os seus próprios concidadãos, sem compreender que o êxito contra os seus parentes era o maior dos fracassos, como se levantasse troféus sobre inimigos e não sobre compatriotas."},
+  {"v": 7, "t": "Mas não conseguiu o poder; tendo colhido a vergonha como fruto da sua conspiração, fugiu de novo para a terra dos amonitas."},
+  {"v": 8, "t": "Por fim teve um triste destino. Acusado diante de Aretas, rei dos árabes, fugindo de cidade em cidade, perseguido por todos, odiado como apóstata das leis e abominado como carrasco da pátria e dos concidadãos, foi parar no Egito."},
+  {"v": 9, "t": "E ele, que expulsara tantos da pátria, morreu em terra estrangeira, depois de ter ido para junto dos lacedemônios, esperando encontrar proteção por causa do parentesco."},
+  {"v": 10, "t": "E ele, que deixara tantos sem sepultura, não foi chorado por ninguém, nem teve funerais, nem lugar no túmulo dos seus pais."},
+  {"s": "Antíoco saqueia o templo"},
+  {"v": 11, "t": "Quando essas notícias chegaram ao rei, ele pensou que a Judeia se revoltava. Voltou, pois, do Egito, furioso como uma fera, tomou a cidade à força"},
+  {"v": 12, "t": "e ordenou aos soldados que matassem sem piedade os que encontrassem e degolassem os que se refugiassem nas casas."},
+  {"v": 13, "t": "Foi um massacre de jovens e velhos, um extermínio de adolescentes, mulheres e crianças, uma matança de moças e de pequeninos."},
+  {"v": 14, "t": "Em três dias ao todo pereceram oitenta mil pessoas: quarenta mil morreram no combate, e outras tantas foram vendidas como escravas."},
+  {"v": 15, "t": "Não contente com isso, teve a audácia de entrar no templo mais santo de toda a terra, guiado por Menelau, traidor das leis e da pátria;"},
+  {"v": 16, "t": "com as suas mãos impuras pegou os objetos sagrados e, com as suas mãos profanas, arrebatou as ofertas que outros reis tinham feito para o engrandecimento, a glória e a honra do lugar."},
+  {"v": 17, "t": "Antíoco se ensoberbecia, sem compreender que o Senhor estava irritado por pouco tempo, por causa dos pecados dos habitantes da cidade, e que por isso desviara os olhos do lugar santo."},
+  {"v": 18, "t": "Se não estivessem envolvidos em muitos pecados, também ele, como Heliodoro, enviado pelo rei Seleuco para inspecionar o tesouro, teria sido açoitado logo que se aproximasse e desistido da sua audácia."},
+  {"v": 19, "t": "Mas o Senhor não escolheu o povo por causa do lugar, e sim o lugar por causa do povo."},
+  {"v": 20, "t": "Por isso, o próprio lugar, que participou das desgraças do povo, participou depois dos seus benefícios; e, abandonado quando o Todo-poderoso se irou, foi restaurado com toda a glória quando o grande Senhor se reconciliou com o seu povo."},
+  {"s": "O massacre de Apolônio"},
+  {"v": 21, "t": "Antíoco, tendo tirado do templo mil e oitocentos talentos, voltou às pressas para Antioquia, julgando na sua arrogância, pelo orgulho do seu coração, que poderia navegar sobre a terra e caminhar sobre o mar."},
+  {"v": 22, "t": "Deixou também governadores para maltratar a nação: em Jerusalém, Filipe, frígio de origem, de costumes mais bárbaros do que quem o nomeara;"},
+  {"v": 23, "t": "no Garizim, Andrônico; e, além deles, Menelau, que pesava sobre os seus concidadãos mais duramente do que os outros."},
+  {"v": 24, "t": "Enviou também Apolônio, chefe dos mísios, com um exército de vinte e dois mil homens, com ordem de degolar todos os homens adultos e vender as mulheres e os jovens."},
+  {"v": 25, "t": "Ele chegou a Jerusalém fingindo intenções pacíficas e esperou até o santo dia de sábado; e, encontrando os judeus em descanso, mandou os seus homens pegar em armas."},
+  {"v": 26, "t": "Passou a fio de espada todos os que tinham saído para ver o espetáculo e, correndo pela cidade com os seus soldados armados, matou uma grande multidão."},
+  {"v": 27, "t": "Mas Judas, chamado Macabeu, com uns nove companheiros, retirou-se para o deserto; vivia nas montanhas como os animais selvagens, com os seus, alimentando-se de ervas, para não se contaminar."}
+ ],
+ "notas": [
+  {"id": "n02", "v": 9, "texto": "Os judeus e os espartanos se tinham por parentes, descendentes de Abraão (1 Macabeus 12,21).", "origem": "revista do projeto antigo: encurtada"}
+ ],
+ "comentarios": {}
+}
