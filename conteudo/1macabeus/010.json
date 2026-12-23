@@ -1,7 +1,7 @@
 {
  "livro": "1macabeus",
  "cap": 10,
- "estado": "em preparo",
+ "estado": "em revisão",
  "atualizado": "2026-12-22",
  "trechos": [
   {"id": "1", "titulo": "Demétrio procura a amizade de Jônatas", "de": 1},
@@ -114,5 +114,19 @@
   {"id": "n01", "v": 20, "texto": "Jônatas não era da família dos sumos sacerdotes anteriores, e recebe o cargo das mãos de um rei pagão.", "origem": "revista do projeto antigo: passou do v. 21 ao 20", "apos": "nação"},
   {"id": "n02", "v": 29, "texto": "As coroas eram uma contribuição em ouro, de início um presente ao rei, depois um imposto.", "origem": "revista do projeto antigo", "apos": "coroas"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "2": {
+   "temas": [
+    {
+     "id": "purpura-e-sacerdocio",
+     "titulo": "Jônatas recebe de um rei pagão a púrpura e o sumo sacerdócio",
+     "versiculos": [20, 21],
+     "itens": [
+      {"id": "lapide-1mc10-20-o-sumo-sacerdocio-dado-pelo-rei", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao Primeiro Livro dos Macabeus (Commentaria in librum primum Machabaeorum)", "passagem": "Comentário a 1 Mc 10,20 (Vg 10,20): «Constituimus te hodie summum sacerdotem gentis tuae» (Lyon, Pelagaud, t. II (OCR do archive.org; letras corrigidas nos erros evidentes, sem conferência na imagem); Lápide numera pela Vulgata)", "texto": "Jônatas, diz Serário, já tinha sido eleito pelo povo como chefe e pontífice; mas aqui Alexandre lhe confirma o pontificado, como rei da Ásia e da Síria, a quem parecia caber, pelo direito político dos reinos, a escolha do pontífice, assim como outrora os imperadores romanos se arrogavam o direito de nomear o Pontífice romano. Com razão, porém, os Pontífices posteriores tiraram esse direito aos imperadores e o passaram ao clero, isto é, aos bispos e cardeais. Esse ofício já tinha sido usurpado por Antíoco Epífanes, pai de Alexandre, que pôs Jasão e depois Menelau como pontífices, e depois dele o rei Demétrio pôs Alcimo.", "link": "https://archive.org/details/commentariainscr02lapi", "original": "Jonathas, ait Serarius, jam a populo electus et constitutus erat Dux et Pontifex; sed Pontificatum hic ei confirmat Alexander, quasi rex Asiae et Syriae, ad quem proinde jure regnorum politico pertinere videbatur creatio Pontificis, sicut olim Romani Imperatores sibi arrogabant, et nominabant Romanum Pontificem; sed merito posteriores Pontifices hoc jus Imperatoribus ademerunt, ac in clerum, puta in Episcopos et Cardinales transtulerunt. Jam enim hoc officium usurparat Antiochus Epiphanes Alexandri pater, qui Jasonem, deinde Menelaum constituerat Pontificem, ac post eum Demetrius rex constituerat Alcimum Pontificem."},
+      {"id": "ruperto-victoria-verbi-ix-purpura-de-jonatas-e-cristo", "autor": "Ruperto de Deutz", "sobre": "abade beneditino (c. 1075–1129), teólogo", "obra": "Sobre a vitória do Verbo de Deus (De victoria Verbi Dei) IX", "passagem": "sobre 1 Mc 10,20.62-64.89 (PL 169, col. 1394B–1394C)", "texto": "Os irmãos Macabeus, depois de guerras enormes e de vitórias repetidas, foram honrados à maneira dos reis com a púrpura, o manto sagrado e a fivela de ouro, e os seus descendentes obtiveram, com não pequena glória, o reino e o sacerdócio reconquistados. Mas aquele […] que não é um defensor qualquer da palavra de Deus, mas o próprio Verbo de Deus, o Verbo Deus feito homem, não recebeu neste mundo coroa nem púrpura senão por zombaria: coroa de espinhos, manto escarlate e, na mão direita, um caniço em lugar de cetro. Contudo, o que lhe foi dado por escárnio neste mundo, ele o converteu em coisa séria, de modo que agora aparece aos anjos e aos santos na glória e na honra do Pai, tendo a púrpura da ressurreição, a coroa da glória e o cetro do império eterno.", "link": "https://mlat.uzh.ch/browser/cps_2.RupTui.DeViVeD", "original": "[...] Mardochaeus de palatio et de conspectu regis egrediens, fulgebat vestibus regiis, hiacinthinis videlicet et aerinis, coronam auream portans in capite, et amictus pallio serico atque purpureo. Qui caput quintum, caput nequissimum repercusserunt? Machabaei fratres post bella ingentia, crebasque victorias, purpura et stola sancta, fibulaque aurea regio more perornati sunt, et posteri eorum regnum et sacerdotium non parva gloria recuperatum obtinuerunt. Porro qui caput sextum vicit, septimumque vincet, quando Antichristum spiritu oris sui interficiet Christus Jesus, non qualiscunque propugnator verbi Dei, sed ipsum Verbum Dei, Verbum Deus, homo factus, coronam aut purpuram in hoc mundo non nisi irrisorie accepit, coronam spineam, clamydemque coccineam, et in dextera manu arundinem pro sceptro impositam. Verumtamen, quae pro irrisione in hoc mundo data sunt ei, sic in seria convertit, ut nunc appareat angelis et hominibus sanctis in gloria et honore Patris, habens purpuram resurrectionis, coronam gloriae, et aeterni sceptrum imperii"}
+     ]
+    }
+   ]
+  }
+ }
 }
