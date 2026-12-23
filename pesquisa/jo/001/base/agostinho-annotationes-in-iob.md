@@ -1,0 +1,14 @@
+# Santo Agostinho, Annotationes in Iob
+- Autor: Santo Agostinho (354–430)
+- Obra: Annotationes in Iob liber unus (Adnotationes)
+- Passagem: Jó 1 (nota 1, vv. 1-21; Agostinho segue a Vetus Latina / LXX)
+- Edição: PL 34, 825–886 (sem a coluna por capítulo; conferir na PL)
+- Fonte: https://www.augustinus.it/latino/annotazioni_giobbe/annotazioni_giobbe_libro.htm
+- Cobre: a nota do capítulo (vv. 1-21 da numeração dele)
+- Oriental: não
+- Língua: la
+- Baixado: 2026-12-23, por pesquisa/ferramentas/base/jo-lat-agostinho-adnotationes.py
+
+> Obra breve (notas esparsas) que Agostinho ditou em Hipona como fichas de leitura; cada «N. (cap, vv)» = o capítulo de Jó pela numeração da Vetus Latina; _x_ = lema de Jó. Os números entre [ ] são as remissões que o augustinus.it põe em nota. Jó 1–42: a nossa tradução segue o hebraico com a versificação da Nova Vulgata (a do hebraico); a Vulgata de São Jerônimo difere no fim (hebr. 40,25–41,26 = Vg 40,20–41,25); a LXX é mais curta e numera por vezes diferente. Latinos citam pela Vulgata; gregos, pela LXX. Conferir caso a caso, pelo conteúdo.
+
+1. (1, 1-21) _Et opera magna erant ei super terram_: quia operabatur de ipsis operibus. _Faciebant convivium quotidie_, donec eorum numerus impleretur. Signum est caritatis. _Et offerebat pro eis victimas, secundum eorum numerum. _Intellegendum, alias esse peculiares confessiones, quasi singulas victimas; aliud vero sacrificium pro omnium et pro omnibus peccatis, quod significat Dominum. _Ne forte peccaverint filii mei, et maledixerint Deo in cordibus suis_. Bene additum : _Ne forte_; quia in corde eos maledixisse suspicabatur._ Et ecce venerunt Angeli Dei, ut starent coram Deo_. Affectio animae ad veritatem non potuit aliter narrari, nisi temporaliter et localiter quodam modo diceretur. _Et venit equidem diabolus cum eis_. Utrum quia non potuit, nisi per eos audire, dictum est: _cum eis_. _Et dixit Dominus diabolo_: _Unde ades?_ Collatio praeteritae actionis cum eo, unde permittitur aliquid deinceps agere, responsio ad interrogationem est: ipsa vero interrogatio vis divina est, in qua non permittitur agere quod libet - _in cogitationibus enim impii interrogatio erit_ [] [1] - ad manifestandum eum nobis. _Sed mitte manum tuam, et tange omnia quae habet_: da potestatem. _Nisi in faciem tuam benedixerit tibi_. Pendens locutio, id est: Si non tibi in faciem benedicit tactis rebus suis, quasi subaudiretur, quid iubes? _Et_ _discessit diabolus a facie Domini_: a consultatione ad actionem. _Et_ _venerunt hostes et ceperunt eos._ Secundum illud: _Qui nunc operatur in filiis diffidentiae_ [] [2], etiam istos excitavit. Notandum autem quomodo in hominibus habuerit potestatem, et in elementis, sed tamen datam a Deo. _Nudus exii de utero matris meae_. Notandum quam consolatoria loquatur, quamvis secundum consuetudinem luctum fecerit.

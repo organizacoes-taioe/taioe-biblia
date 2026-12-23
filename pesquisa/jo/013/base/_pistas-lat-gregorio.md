@@ -1,0 +1,6 @@
+# Pistas (lat-gregorio)
+
+- Gregório, Moralia, livro 0 (comentando Jó 1), remissão de Migne «(Job. XIII, 26)» → Jó 13,26 (Vulgata; conferir): «… [col. 0514C] tibi, o custos hominum[11]? vel certe: Consumere me vis peccatis adolescentiae meae» — https://mlat.uzh.ch/browser/cps_2.GreI.Morali
+- Gregório, Moralia, livro 0 (comentando Jó 1), remissão de Migne «(Job XIII, 3 et 4)» → Jó 13,3 (Vulgata; conferir): «…ntur; quia videlicet omnes haeretici Deum, dum defendere 15 nituntur, offendunt. Unde eis aperte et ab eodem sancto viro dicitur: Disputare cum Deo cupio: prius vos ostendens fabricatores mendacii, et cultores perversorum dogmatum» — https://mlat.uzh.ch/browser/cps_2.GreI.Morali
+- Gregório, Moralia, livro 17 (comentando Jó 26), remissão de Migne «(Job. XIII, 3)» → Jó 13,3 (Vulgata; conferir): «…Disputare cum Deo cupio, prius vos ostendens fabricatores mendacii, et cultores perversorum dogmatum » — https://mlat.uzh.ch/browser/cps_2.GreI.Morali2
+- Gregório, Moralia, livro 23 (comentando Jó 32), remissão de Migne «(Job. XIII, 3, 4)» → Jó 13,3, 4 (Vulgata; conferir): «…Unde eis apte et ab eodem viro sancto dicitur: Disputare cum Deo cupio, prius vos ostendens fabricatores mendacii, et cultores perversorum dogmatum » — https://mlat.uzh.ch/browser/cps_2.GreI.Morali2

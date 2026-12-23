@@ -1,0 +1,5 @@
+# Pistas (lat-gregorio-outras)
+
+- Gregório Magno, Homiliae in Evangelia (PL 76), remissão de Migne «(Job I, 1)» → Jó 1,1 (Vulgata; conferir): «…as temperaret. Hinc Paulus ait: Nolite pueri effici sensibus[375]. Ecce prudentiam serpentis audivimus, nunc de simplicitate columbae moneamur: Sed malitia parvuli estote[376]. Hinc de beato Job dicitur: Erat vir simplex et rectus» — https://mlat.uzh.ch/browser/cps_2.GreI.HoInEv
+- Gregório Magno, Homiliae in Ezechielem (PL 76), remissão de Migne «(Job. I, 8)» → Jó 1,8 (Vulgata; conferir): «… [col. 0976C] signavit[733]. Job vero in conjugio positus, et curam domus propriae exercens, placuit Deo, per quem digne bonorum conjugum ordo figuratur» — https://mlat.uzh.ch/browser/cps_2.GreI.HoInEz
+- Gregório Magno, Homiliae in Ezechielem (PL 76), remissão de Migne «(Job. I, 2, seq.)» → Jó 1,2 (Vulgata; conferir): «…ustodiam disciplinae, inter acta justitiae, inter multa humilitatis obsequia, misericordiae operibus intentus, sacrificiis offerendis deditus holocausta Domino pro singulis filiis immolaret, ne quis eorum saltem in corde peccasset» — https://mlat.uzh.ch/browser/cps_2.GreI.HoInEz

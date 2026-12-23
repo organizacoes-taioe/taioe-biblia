@@ -1,0 +1,14 @@
+# Santo Agostinho, Annotationes in Iob
+- Autor: Santo Agostinho (354–430)
+- Obra: Annotationes in Iob liber unus (Adnotationes)
+- Passagem: Jó 18 (nota 18, vv. 5-19; Agostinho segue a Vetus Latina / LXX)
+- Edição: PL 34, 825–886 (sem a coluna por capítulo; conferir na PL)
+- Fonte: https://www.augustinus.it/latino/annotazioni_giobbe/annotazioni_giobbe_libro.htm
+- Cobre: a nota do capítulo (vv. 5-19 da numeração dele)
+- Oriental: não
+- Língua: la
+- Baixado: 2026-12-23, por pesquisa/ferramentas/base/jo-lat-agostinho-adnotationes.py
+
+> Obra breve (notas esparsas) que Agostinho ditou em Hipona como fichas de leitura; cada «N. (cap, vv)» = o capítulo de Jó pela numeração da Vetus Latina; _x_ = lema de Jó. Os números entre [ ] são as remissões que o augustinus.it põe em nota. Jó 1–42: a nossa tradução segue o hebraico com a versificação da Nova Vulgata (a do hebraico); a Vulgata de São Jerônimo difere no fim (hebr. 40,25–41,26 = Vg 40,20–41,25); a LXX é mais curta e numera por vezes diferente. Latinos citam pela Vulgata; gregos, pela LXX. Conferir caso a caso, pelo conteúdo.
+
+18. (18, 5-19) Verba Baldad Sauchitis. _Et lumen impiorum exstinguetur._ Noli ergo mirari si et tuum tamquam impii lumen exstinctum est. _Lux eius fuerunt tenebrae in domo_: claritas domus eius; id est fuerunt aut diabolus aut Antichristus. _Et lucerna super eum exstinguetur_: exiguum et terrenum lumen. _Capiant_ _infimi substantiam eius._ Quae habere ille voluit, habeant humiles. _Immissus est enim pes eius in laqueum._ Ipse enim captus est, Dominum persequendo. _Confortabit_ _super eum sitientes_: ut vincant eum esurientes et sitientes iustitiam. _Absconditus est super terram funiculus eius_: quo capiatur, hoc est, ea quae illi quasi conceduntur. _Et captio eius in semitis_ : qua transit. _Per circuitum perdant eum dolores_: undique. _Et multi circa pedes eius veniant in angustia famis_: multi qui eum sequuntur, vel qui ei obsequuntur. _Comedantur rami pedum eius_: doctrinarum eius, id est, qua it. _Rumpatur de habitaculo eius sanitas_: tranquillitas huius vitae. _Et teneat eum necessitas causae regalis_: opportunitas punitionis eius, quae valebit ad gloriam Dei, propter quod modo illi permittitur cupiditas sua. Causam regalem dicit, quia se Christum iactabit. _Habitet in tabernaculo eius in nocte eius._ Necessitas causae regalis cruciet conscientiam eius; appetitio tyrannidis: _in nocte,_ in supplicio caecitatis eius, quando damnatur. _Aspergentur speciosa eius sulphure_: quibus placebat, igne fetido concrementur. _Et de sursum irruet messio eius_: a Deo. _Et non sit nomen eius in facie platearum ubi erat_: tollatur de memoria populi. _Et non sit cognoscibilis_ _in populo suo._ Ad tantam deiectionem veniat, ut a suis non agnoscatur. _Nec resalvetur sub coelo domus eius._ Aliqui enim resalvabuntur. _Sed in populo eius vivant alteri._ Aliis subiugetur populus eius.

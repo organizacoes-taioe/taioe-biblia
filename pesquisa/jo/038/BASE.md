@@ -1,0 +1,61 @@
+# Pré-pesquisa: jo 38
+
+Gerado por `pesquisa/ferramentas/base-indice.py`; não editar à mão. Os textos estão em `base/`,
+na língua original, cortados para este capítulo. A pesquisa do capítulo parte daqui e procura o
+que não é óbvio (`CAPITULO.md`, etapa 6).
+
+28 fontes, 1 orientais.
+
+| autor e obra | passagem | cobre | oriental | arquivo |
+|---|---|---|---|---|
+| Santo Agostinho, Annotationes in Iob | Jó 38 (nota 38, vv. 1-41; Agostinho segue a Vetus Latina / LXX) | a nota do capítulo (vv. 1-41 da numeração dele) |  | [agostinho-annotationes-in-iob.md](base/agostinho-annotationes-in-iob.md) (1 KB) |
+| Santo Agostinho, passagens sobre Jó (outras obras) | Jó 38; 2 trecho(s) (colunas da PL no rótulo de cada um) | Jó 38: só os parágrafos de outras obras em que cita ou comenta este capítulo (corte por citação de Migne ou frase da Vulgata: aproximado) |  | [agostinho-passagens-sobre-iob.md](base/agostinho-passagens-sobre-iob.md) (5 KB) |
+| Santo Ambrósio, outras passagens sobre Jó | Jó 38; 4 trecho(s) (colunas da PL no rótulo de cada um) | Jó 38: só os parágrafos de outras obras em que cita ou comenta este capítulo (corte por citação de Migne ou frase da Vulgata: aproximado) |  | [ambrosio-passagens-sobre-iob.md](base/ambrosio-passagens-sobre-iob.md) (4 KB) |
+| São Basílio Magno (c. 330–379): passagens que citam Jó 38 | Jó 38 (LXX; citação reconhecida por 4-gramas) | só os trechos que citam Jó neste capítulo, com contexto (~700 caracteres) |  | [basilio-passagens.md](base/basilio-passagens.md) (3 KB) |
+| São Bernardo de Claraval, passagens sobre Jó | Jó 38; 2 trecho(s) (colunas da PL no rótulo de cada um) | Jó 38: só os parágrafos de outras obras em que cita ou comenta este capítulo (corte por citação de Migne ou frase da Vulgata: aproximado) |  | [bernardo-passagens-sobre-iob.md](base/bernardo-passagens-sobre-iob.md) (2 KB) |
+| São Bruno de Segni, Expositio in Iob | Jó 38 (Vulgata) | o capítulo inteiro, versículo a versículo (cita cada versículo entre « ») |  | [bruno-segni-expositio-in-iob.md](base/bruno-segni-expositio-in-iob.md) (24 KB) |
+| Cardeal Caetano, In librum Iob commentarii | Jó 38 (comentário literal sobre o hebraico, com tradução latina própria) | o comentário literal ao capítulo; APROXIMADO (conferir na fonte): corte por OCR ruim e pelo vocabulário da NV, que a tradução própria de Caetano pouco repete |  | [caetano-in-librum-iob.md](base/caetano-in-librum-iob.md) (35 KB) |
+| São Cirilo de Alexandria (c. 376–444): passagens que citam Jó 38 | Jó 38 (LXX; citação reconhecida por 4-gramas) | só os trechos que citam Jó neste capítulo, com contexto (~700 caracteres) |  | [cirilo-alex-passagens.md](base/cirilo-alex-passagens.md) (17 KB) |
+| São Cirilo de Jerusalém (c. 313–386): passagens que citam Jó 38 | Jó 38 (LXX; citação reconhecida por 4-gramas) | só os trechos que citam Jó neste capítulo, com contexto (~700 caracteres) |  | [cirilo-jer-passagens.md](base/cirilo-jer-passagens.md) (9 KB) |
+| Constituições Apostólicas: passagens que citam Jó 38 | Jó 38 (LXX; citação reconhecida por 4-gramas) | só os trechos que citam Jó neste capítulo, com contexto (~700 caracteres) |  | [const-apost-passagens.md](base/const-apost-passagens.md) (3 KB) |
+| São João Crisóstomo, Commentarius in Iob | Jó 38 (LXX, pelas marcas do texto) | o capítulo inteiro (comentário corrido: lemas e explicação) |  | [crisostomo-comm-iob.md](base/crisostomo-comm-iob.md) (31 KB) |
+| São João Crisóstomo (atribuído), Fragmenta in Iob | Jó 38 (LXX, por pontuação) | trechos de catena sobre o capítulo (aproximado) |  | [crisostomo-fragm-iob.md](base/crisostomo-fragm-iob.md) (14 KB) |
+| São João Crisóstomo (c. 349–407; obras atribuídas: conferir): passagens que citam Jó 38 | Jó 38 (LXX; citação reconhecida por 4-gramas) | só os trechos que citam Jó neste capítulo, com contexto (~700 caracteres) |  | [crisostomo-passagens.md](base/crisostomo-passagens.md) (4 KB) |
+| São João Damasceno (c. 675–749): passagens que citam Jó 38 | Jó 38 (LXX; citação reconhecida por 4-gramas) | só os trechos que citam Jó neste capítulo, com contexto (~700 caracteres) |  | [damasceno-passagens.md](base/damasceno-passagens.md) (8 KB) |
+| Dionísio Cartuxo, Enarratio in librum Iob | Jó 38 | o comentário (elucidação literal, depois alegórica e moral) ao capítulo; APROXIMADO (conferir na fonte): o corte por OCR ruim pode errar até 1–2 capítulos |  | [dionisio-cartuxo-enarratio-in-iob.md](base/dionisio-cartuxo-enarratio-in-iob.md) (32 KB) |
+| Santo Efrém (atribuído), In librum Iob Explanatio | Jó 38 (trecho dos caps. 34–42) | o trecho que começa neste capítulo e vai até o cap. 42 (fronteiras por lema da Vulgata; aproximado, ± algumas dezenas de linhas) | sim | [efrem-in-iob.md](base/efrem-in-iob.md) (11 KB) |
+| Eusébio de Cesareia (c. 260–339): passagens que citam Jó 38 | Jó 38 (LXX; citação reconhecida por 4-gramas) | só os trechos que citam Jó neste capítulo, com contexto (~700 caracteres) |  | [eusebio-passagens.md](base/eusebio-passagens.md) (27 KB) |
+| Filipe Presbítero, Commentarii in librum Iob | Jó 38 (Vulgata) | o capítulo inteiro (versículos citados em itálico seguidos da glosa, alegórica); corte por vocabulário da NV ajustado ao título «CAPUT» do OCR (±1 página) |  | [filipe-presbitero-commentarii-in-iob.md](base/filipe-presbitero-commentarii-in-iob.md) (62 KB) |
+| Glossa ordinária com a Postilla de Lira, in Iob | Jó 38 (Vulgata) | o capítulo inteiro: texto da Vulgata, Glossa marginal e interlinear e Postilla de Lira; corte aproximado (±1 página); caps. 2, 3, 25 e 38 com início fixado à mão |  | [glossa-ordinaria-com-lira-in-iob.md](base/glossa-ordinaria-com-lira-in-iob.md) (91 KB) |
+| São Gregório Magno, Moralia in Iob (Jó 38) | Jó 38 (Vulgata; aqui o capítulo da Moralia segue a numeração do hebraico/NV, conferido pelo lema); Moralia, livros 28–30 | o capítulo inteiro, versículo a versículo (lemas resolvidos: vv. 2–41; o corte começa no primeiro lema reconhecido (v. 2): os versículos anteriores, se Gregório os comenta, podem estar no fim do capítulo anterior; corte no primeiro lema do capítulo; as notas de Migne, com as remissões, ficam no texto) |  | [gregorio-magno-moralia-in-iob.md](base/gregorio-magno-moralia-in-iob.md) (307 KB) |
+| São Jerônimo, passagens sobre Jó | Jó 38; 4 trecho(s) (colunas da PL no rótulo de cada um) | Jó 38: só os parágrafos de outras obras em que cita ou comenta este capítulo (corte por citação de Migne ou frase da Vulgata: aproximado) |  | [jeronimo-passagens-sobre-iob.md](base/jeronimo-passagens-sobre-iob.md) (6 KB) |
+| Liturgia: onde Jó 38 é lido ou cantado (Missa e Ofício dos Defuntos) | Jó 38: 2 leitura(s) pelas tabelas e pelo Ofício; indicações marcadas «conferir» | Jó 38: só os versículos lidos em cada ocasião (sub-versículos lidos inteiros) |  | [liturgia.md](base/liturgia.md) (2 KB) |
+| Latinos medievais, passagens sobre Jó (Alcuíno a Pedro de Blois) | Jó 38; 58 trecho(s) (colunas da PL no rótulo de cada um) | Jó 38: só os parágrafos de outras obras em que cita ou comenta este capítulo (corte por citação de Migne ou frase da Vulgata: aproximado) |  | [medievais-passagens-sobre-iob.md](base/medievais-passagens-sobre-iob.md) (80 KB) |
+| Olimpiodoro de Alexandria, Commentarii in Iob | Jó 38 (LXX, por pontuação) | o capítulo inteiro (comentário corrido, aproximado) |  | [olimpiodoro-comm-iob.md](base/olimpiodoro-comm-iob.md) (43 KB) |
+| Orígenes (atribuído), Homiliae in Iob | Jó 38 (LXX, pelas marcas «Κεφ.») | fragmentos sobre o capítulo (catena) |  | [origenes-hom-iob.md](base/origenes-hom-iob.md) (5 KB) |
+| Padres latinos, passagens sobre Jó (Tertuliano a Isidoro) | Jó 38; 7 trecho(s) (colunas da PL no rótulo de cada um) | Jó 38: só os parágrafos de outras obras em que cita ou comenta este capítulo (corte por citação de Migne ou frase da Vulgata: aproximado) |  | [padres-passagens-sobre-iob.md](base/padres-passagens-sobre-iob.md) (7 KB) |
+| Juan de Pineda, Commentariorum in Iob | Jó 38 | o comentário (colóquios e «certamina») ao capítulo; APROXIMADO (conferir na fonte): OCR de duas colunas, corte por vocabulário da NV, ±1–2 capítulos |  | [pineda-commentarii-in-iob.md](base/pineda-commentarii-in-iob.md) (317 KB) |
+| Santo Tomás de Aquino, Expositio super Iob ad litteram | Jó 38 (cap. 38 da expositio, numeração da Vulgata) | o capítulo inteiro (exposição literal por lições, versículo a versículo) |  | [tomas-expositio-super-iob.md](base/tomas-expositio-super-iob.md) (34 KB) |
+
+## Confirmado que não comentam este capítulo
+
+- Pedro de Blois, Compendium in Iob: não comenta este capítulo (só os caps. 1–3 e 42 têm título)
+- Ambrósio: nenhuma passagem localizada sobre Jó 38 nas obras varridas (citação de Migne ou frase da Vulgata).
+- Catecismo da Igreja Católica: nenhum número cita Jó 38 no texto (só as notas, se houver pista).
+- São Josemaria Escrivá: nenhum ponto do índice bíblico do escriva.org cita este capítulo de Jó (o site inteiro não foi varrido).
+- Máximo: nenhuma passagem localizada sobre Jó 38 nas obras varridas (citação de Migne ou frase da Vulgata).
+- Papas (João Paulo II, Salvifici doloris 10–11): sem citação própria deste capítulo (só o livro todo, no cap. 1, e a sentença final, no cap. 42); outros papas não varridos.
+- Poetas: nenhuma passagem localizada sobre Jó 38 nas obras varridas (citação de Migne ou frase da Vulgata).
+- Zenão (Tractatus I, 15 (De Job)): nenhum bloco do tratado cai em Jó 38.
+- Zenão (Tractatus I, 6 (De Patientia)): nenhum bloco do tratado cai em Jó 38.
+
+## Pistas (citações em outras obras, a seguir na pesquisa do capítulo)
+
+- Gregório Magno, Regula pastoralis (PL 77), remissão de Migne «(Job. XXXVIII, 36)» → Jó 38,36 (Vulgata; conferir): «…ntiae fluenta perveniens, cum haec apud bruta audientium corda non contegit, poenae reus addicitur, si per verba ejus in scandalum, sive munda sive immunda mens capiatur. Hinc ad beatum Job dicitur? Quis dedit gallo intelligentiam» — https://mlat.uzh.ch/browser/cps_2.GreI.RegPas
+- Gregório, Moralia, livro 23 (comentando Jó 32), remissão de Migne «(Job. XXXVIII, 2)» → Jó 38,2 (Vulgata; conferir): «…nisi ea ex subsequenti dominica correptione pensemus. Ait namque de illo Dominus: Quis est iste involvens sententias sermonibus imperitis » — https://mlat.uzh.ch/browser/cps_2.GreI.Morali2
+- Gregório, Moralia, livro 23 (comentando Jó 32), remissão de Migne «(Job. XXXVIII, 2)» → Jó 38,2 (Vulgata; conferir): «…[col. 0254D] Unde hoc quoque caute pensandum est, quod divina voce de Eliu dicitur: Quis est iste » — https://mlat.uzh.ch/browser/cps_2.GreI.Morali2
+- Catecismo da Igreja Católica, nota 172 («172. Cf. Job 38, 7, onde os anjos são chamados «filhos de Deus».…»): remete a Jó 38,7 — https://www.vatican.va/archive/cathechism_po/index_new/p1s2c1_198-421_po.html
+- Santo Tomás de Aquino, *Suma teológica* I q. 33 a. 3 co.: cita Jó 38,? («…urae pater, propter similitudinem vestigii tantum, utpote irrationalium creaturarum; secundum illud Iob XXXVIII, quis est pluviae pater? Aut quis genuit stillas roris? Alicuius vero creaturae, scilicet rationalis, secundum similitu…»; Vulgata; conferir o versículo) — https://www.corpusthomisticum.org/sth1028.html
+- Santo Tomás de Aquino, *Suma teológica* I q. 69 a. 1 ad 4: cita Jó 38,? («…ccantis terram. Sed sacra Scriptura attribuit hoc potestati divinae, non solum in Genesi, sed etiam in Iob XXXVIII, ubi ex persona domini dicitur, circumdedi mare terminis meis; et Ierem. V, me ergo non timebitis, ait dominus, qui pos…»; Vulgata; conferir o versículo) — https://www.corpusthomisticum.org/sth1065.html
+- Santo Tomás de Aquino, *Suma teológica* I-II q. 102 a. 5 ad 10: cita Jó 38,? («…, quae dicebantur posita in rationali, quia in caelestibus sunt rationes terrenorum, secundum illud Iob XXXVIII, numquid nosti ordinem caeli, et ponis rationem eius in terra? Cidaris autem, vel tiara, significabat caelum Empyreum. …»; Vulgata; conferir o versículo) — https://www.corpusthomisticum.org/sth2098.html
+- Santo Tomás de Aquino, *Suma teológica* III q. 23 a. 3 arg. 1: cita Jó 38,? («…nalis dicitur nisi per adoptionem. Dicitur autem pater creaturae etiam irrationalis, secundum illud Iob XXXVIII, quis est pluviae pater? Aut quis genuit stillas roris? Ergo adoptari non est proprium rationalis naturae.…»; Vulgata; conferir o versículo) — https://www.corpusthomisticum.org/sth4016.html

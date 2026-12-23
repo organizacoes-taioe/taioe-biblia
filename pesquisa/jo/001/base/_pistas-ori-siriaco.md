@@ -1,0 +1,40 @@
+# Pistas (ori-siriaco)
+
+- Dionysius bar Salibi, Old Testament Commentaries of Dionysius bar Salibi (texto 233): nomeia Jó 41× (por nome, sem capítulo); https://syriaccorpus.org/233; SÓ PISTA (fora da comunhão com Roma; não vai ao site)
+- Narsai, The Homilies of Mar Narsai (texto 96): nomeia Jó 17× (por nome, sem capítulo); https://syriaccorpus.org/96; SÓ PISTA (fora da comunhão com Roma; não vai ao site)
+- Gregorius bar Hebraeus, Digital Syriac Corpus (texto 373): nomeia Jó 3× (por nome, sem capítulo); https://syriaccorpus.org/373; SÓ PISTA (fora da comunhão com Roma; não vai ao site)
+- Jacob of Serugh, The Memre of Jacob of Serugh (texto 349): nomeia Jó 3× (por nome, sem capítulo); https://syriaccorpus.org/349
+- Aphrahat, The Demonstrations (texto 23): nomeia Jó 3× (por nome, sem capítulo); https://syriaccorpus.org/23
+- Anonymous, The Book of Steps (texto 208): nomeia Jó 3× (por nome, sem capítulo); https://syriaccorpus.org/208
+- Anonymous, The Book of Steps (texto 194): nomeia Jó 3× (por nome, sem capítulo); https://syriaccorpus.org/194
+- Aphrahat, The Demonstrations (texto 9): nomeia Jó 2× (por nome, sem capítulo); https://syriaccorpus.org/9
+- Narsai, The Homilies of Mar Narsai (texto 68): nomeia Jó 2× (por nome, sem capítulo); https://syriaccorpus.org/68; SÓ PISTA (fora da comunhão com Roma; não vai ao site)
+- Aphrahat, The Demonstrations (texto 6): nomeia Jó 2× (por nome, sem capítulo); https://syriaccorpus.org/6
+- Anonymous, Chronicle of Zuqnin, Part 4 (texto 520): nomeia Jó 2× (por nome, sem capítulo); https://syriaccorpus.org/520; SÓ PISTA (fora da comunhão com Roma; não vai ao site)
+- Anonymous, Chronicle of Zuqnin, Part 1 (texto 517): nomeia Jó 2× (por nome, sem capítulo); https://syriaccorpus.org/517; SÓ PISTA (fora da comunhão com Roma; não vai ao site)
+- Anton of Tagrit, Digital Syriac Corpus (texto 502): nomeia Jó 2× (por nome, sem capítulo); https://syriaccorpus.org/502; SÓ PISTA (fora da comunhão com Roma; não vai ao site)
+- Eusebius of Caesarea, Ecclesiastical History (texto 484): nomeia Jó 2× (por nome, sem capítulo); https://syriaccorpus.org/484
+- Moshe bar Kepha, Digital Syriac Corpus (texto 474): nomeia Jó 2× (por nome, sem capítulo); https://syriaccorpus.org/474; SÓ PISTA (fora da comunhão com Roma; não vai ao site)
+- Narsai, The Homilies of Mar Narsai (texto 45): nomeia Jó 2× (por nome, sem capítulo); https://syriaccorpus.org/45; SÓ PISTA (fora da comunhão com Roma; não vai ao site)
+- Isaac of Nineveh, Discourse 36 (texto 427): nomeia Jó 2× (por nome, sem capítulo); https://syriaccorpus.org/427; SÓ PISTA (fora da comunhão com Roma; não vai ao site)
+- Philoxenos of Mabbug, The Discourses of Philoxenos (texto 382): nomeia Jó 2× (por nome, sem capítulo); https://syriaccorpus.org/382; SÓ PISTA (fora da comunhão com Roma; não vai ao site)
+- Dionysius bar Salibi, Old Testament Commentaries of Dionysius bar Salibi (texto 242): nomeia Jó 2× (por nome, sem capítulo); https://syriaccorpus.org/242; SÓ PISTA (fora da comunhão com Roma; não vai ao site)
+- Aphrahat, The Demonstrations (texto 22): nomeia Jó 2× (por nome, sem capítulo); https://syriaccorpus.org/22
+- Aphrahat, The Demonstrations (texto 13): nomeia Jó 2× (por nome, sem capítulo); https://syriaccorpus.org/13
+- Ephrem the Syrian, Nativity 18 (texto 566): nomeia Jó 1× (por nome, sem capítulo); https://syriaccorpus.org/566
+- Ephrem the Syrian, Prose Refutations of Mani, Marcion, and Bardaisan (texto 530): nomeia Jó 1× (por nome, sem capítulo); https://syriaccorpus.org/530
+- John Rufus, Digital Syriac Corpus (texto 522): nomeia Jó 1× (por nome, sem capítulo); https://syriaccorpus.org/522
+- Titus of Bostra, Digital Syriac Corpus (texto 388): nomeia Jó 1× (por nome, sem capítulo); https://syriaccorpus.org/388
+- Philoxenos of Mabbug, The Discourses of Philoxenos (texto 384): nomeia Jó 1× (por nome, sem capítulo); https://syriaccorpus.org/384; SÓ PISTA (fora da comunhão com Roma; não vai ao site)
+- Jacob of Serugh, The Memre of Jacob of Serugh (texto 352): nomeia Jó 1× (por nome, sem capítulo); https://syriaccorpus.org/352
+- Ephrem the Syrian, Nisibis 72 (texto 326): nomeia Jó 1× (por nome, sem capítulo); https://syriaccorpus.org/326
+- Ephrem the Syrian, Nisibis 53 (texto 307): nomeia Jó 1× (por nome, sem capítulo); https://syriaccorpus.org/307
+- Ephrem the Syrian, Nisibis 40 (texto 294): nomeia Jó 1× (por nome, sem capítulo); https://syriaccorpus.org/294
+- Narsai, The Homilies of Mar Narsai (texto 28): nomeia Jó 1× (por nome, sem capítulo); https://syriaccorpus.org/28; SÓ PISTA (fora da comunhão com Roma; não vai ao site)
+- Ephrem the Syrian, Nisibis 18 (texto 275): nomeia Jó 1× (por nome, sem capítulo); https://syriaccorpus.org/275
+- Dionysius bar Salibi, Old Testament Commentaries of Dionysius bar Salibi (texto 228): nomeia Jó 1× (por nome, sem capítulo); https://syriaccorpus.org/228; SÓ PISTA (fora da comunhão com Roma; não vai ao site)
+- Anonymous, The Book of Steps (texto 212): nomeia Jó 1× (por nome, sem capítulo); https://syriaccorpus.org/212
+- Aphrahat, The Demonstrations (texto 20): nomeia Jó 1× (por nome, sem capítulo); https://syriaccorpus.org/20
+- Anonymous, The Book of Steps (texto 195): nomeia Jó 1× (por nome, sem capítulo); https://syriaccorpus.org/195
+- Narsai, The Homilies of Mar Narsai (texto 102): nomeia Jó 1× (por nome, sem capítulo); https://syriaccorpus.org/102; SÓ PISTA (fora da comunhão com Roma; não vai ao site)
+- Aphrahat, The Demonstrations (texto 1): nomeia Jó 1× (por nome, sem capítulo); https://syriaccorpus.org/1

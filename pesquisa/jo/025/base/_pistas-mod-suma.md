@@ -1,0 +1,5 @@
+# Pistas (mod-suma)
+
+- Santo Tomás de Aquino, *Suma teológica* I q. 113 a. 8 arg. 1: cita Jó 25,? («…ctavum sic proceditur. Videtur quod inter Angelos non possit esse pugna seu discordia. Dicitur enim Iob XXV, qui facit concordiam in sublimibus. Sed pugna opponitur concordiae. Ergo in sublimibus Angelis non est pugna.…»; Vulgata; conferir o versículo) — https://www.corpusthomisticum.org/sth1103.html
+- Santo Tomás de Aquino, *Suma teológica* I-II q. 102 a. 4 ad 6: cita Jó 25,? («…er duos Cherubim; mutuo se respicientes, ad designandam concordiam eorum ad invicem, secundum illud Iob XXV, qui facit concordiam in sublimibus. Et propter hoc etiam non fuit unus tantum Cherubim, ut designaretur multitudo cael…»; Vulgata; conferir o versículo) — https://www.corpusthomisticum.org/sth2098.html
+- Santo Tomás de Aquino, *Suma teológica* III q. 31 a. 4 arg. 3: cita Jó 25,? («…Praeterea, illi qui concipiuntur ex femina, quandam immunditiam patiuntur, ut dicitur Iob XXV, nunquid iustificari potest homo comparatus Deo? Aut apparere mundus natus de muliere? Sed in Christo nulla immunditia …»; Vulgata; conferir o versículo) — https://www.corpusthomisticum.org/sth4027.html

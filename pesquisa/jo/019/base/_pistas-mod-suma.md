@@ -1,0 +1,5 @@
+# Pistas (mod-suma)
+
+- Santo Tomás de Aquino, *Suma teológica* I q. 12 a. 3 arg. 1: cita Jó 19,? («…Ad tertium sic proceditur. Videtur quod essentia Dei videri possit oculo corporali. Dicitur enim Iob XIX, in carne mea videbo Deum, etc.; et XLII, auditu auris audivi te, nunc autem oculus meus videt te.…»; Vulgata; conferir o versículo) — https://www.corpusthomisticum.org/sth1003.html
+- Santo Tomás de Aquino, *Suma teológica* II-II q. 2 a. 7 ad 3: cita Jó 19,? («…endum quod multis gentilium facta fuit revelatio de Christo, ut patet per ea quae praedixerunt. Nam Iob XIX dicitur, scio quod redemptor meus vivit. Sibylla etiam praenuntiavit quaedam de Christo, ut Augustinus dicit. Invenitur…»; Vulgata; conferir o versículo) — https://www.corpusthomisticum.org/sth3001.html
+- Santo Tomás de Aquino, *Suma teológica* III q. 53 a. 1 co.: cita Jó 19,? («…quod resurrexit a mortuis, quomodo quidam dicunt in vobis quoniam resurrectio mortuorum non est? Et Iob XIX dicitur, scio, scilicet per certitudinem fidei, quod redemptor meus, idest Christus, vivit, a mortuis resurgens, et ide…»; Vulgata; conferir o versículo) — https://www.corpusthomisticum.org/sth4053.html
