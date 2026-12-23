@@ -1,0 +1,39 @@
+{
+ "livro": "jo",
+ "cap": 12,
+ "estado": "em preparo",
+ "atualizado": "2026-12-23",
+ "trechos": [
+  {"id": "1", "titulo": "Jó: a sabedoria e o poder de Deus", "de": 1}
+ ],
+ "texto": [
+  {"s": "Jó: a sabedoria e o poder de Deus"},
+  {"v": 1, "t": "Jó tomou a palavra e disse:"},
+  {"v": 2, "l": ["Sem dúvida, vós sois o povo,", "e convosco morrerá a sabedoria!"], "np": 1},
+  {"v": 3, "l": ["Também eu tenho inteligência como vós,", "não sou inferior a vós;", "e quem não sabe coisas como essas?"]},
+  {"v": 4, "l": ["Tornei-me motivo de riso para os meus amigos,", "eu que invocava a Deus, e ele me respondia;", "o justo, o íntegro, é motivo de riso."]},
+  {"v": 5, "l": ["Para a desgraça, desprezo, pensa quem está tranquilo;", "um empurrão para os pés que vacilam."]},
+  {"v": 6, "l": ["As tendas dos ladrões estão tranquilas,", "e vivem seguros os que provocam a Deus,", "os que têm o seu deus na própria mão."]},
+  {"v": 7, "l": ["Mas pergunta aos animais, e eles te ensinarão;", "às aves do céu, e elas te informarão;"], "np": 1},
+  {"v": 8, "l": ["fala com a terra, e ela te instruirá;", "os peixes do mar te contarão."]},
+  {"v": 9, "l": ["Quem não sabe, entre todos eles,", "que foi a mão do Senhor que fez isso?"]},
+  {"v": 10, "l": ["Na sua mão está a vida de todo ser vivo", "e o sopro de todo homem."]},
+  {"v": 11, "l": ["Não é o ouvido que examina as palavras,", "como o paladar prova os alimentos?"]},
+  {"v": 12, "l": ["Nos anciãos está a sabedoria,", "e na vida longa, a inteligência."]},
+  {"v": 13, "l": ["Mas em Deus estão a sabedoria e a força;", "a ele pertencem o conselho e a inteligência."], "np": 1},
+  {"v": 14, "l": ["Se ele destrói, ninguém reconstrói;", "se prende alguém, ninguém o solta."]},
+  {"v": 15, "l": ["Se retém as águas, tudo seca;", "se as solta, elas devastam a terra."]},
+  {"v": 16, "l": ["Nele estão a força e a prudência;", "dele dependem o enganado e o enganador."]},
+  {"v": 17, "l": ["Faz os conselheiros andar descalços", "e torna insensatos os juízes."], "np": 1},
+  {"v": 18, "l": ["Desata o cinto dos reis", "e lhes amarra uma corda aos rins."]},
+  {"v": 19, "l": ["Faz os sacerdotes andar descalços", "e derruba os poderosos."]},
+  {"v": 20, "l": ["Tira a palavra aos que merecem confiança", "e priva os anciãos do discernimento."]},
+  {"v": 21, "l": ["Derrama o desprezo sobre os nobres", "e afrouxa o cinturão dos fortes."]},
+  {"v": 22, "l": ["Revela as profundezas das trevas", "e traz à luz a sombra da morte."]},
+  {"v": 23, "l": ["Engrandece as nações e as destrói;", "expande as nações e as deporta."]},
+  {"v": 24, "l": ["Tira o juízo dos chefes do povo da terra", "e os faz vagar por um deserto sem caminho."]},
+  {"v": 25, "l": ["Andam às apalpadelas na escuridão, sem luz,", "e ele os faz cambalear como bêbados."]}
+ ],
+ "notas": [],
+ "comentarios": {}
+}

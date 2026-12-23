@@ -1,0 +1,38 @@
+{
+ "livro": "jo",
+ "cap": 14,
+ "estado": "em preparo",
+ "atualizado": "2026-12-23",
+ "trechos": [
+  {"id": "1", "titulo": "Jó: a brevidade da vida humana", "de": 1}
+ ],
+ "texto": [
+  {"s": "Jó: a brevidade da vida humana"},
+  {"v": 1, "l": ["O homem, nascido de mulher,", "tem vida breve e cheia de inquietação."]},
+  {"v": 2, "l": ["Brota como a flor e murcha,", "foge como a sombra e não permanece."]},
+  {"v": 3, "l": ["E é sobre alguém assim que abres os olhos,", "e me chamas a juízo contigo?"]},
+  {"v": 4, "l": ["Quem pode tirar o puro do impuro?", "Ninguém!"]},
+  {"v": 5, "l": ["Se os seus dias estão contados,", "se tens contigo o número dos seus meses,", "se lhe fixaste um limite que não pode ultrapassar,"]},
+  {"v": 6, "l": ["desvia dele o olhar, para que descanse", "e desfrute, como o assalariado, o fim da sua jornada."]},
+  {"v": 7, "l": ["Para a árvore há esperança:", "se é cortada, torna a brotar,", "e os seus rebentos não deixam de crescer."], "np": 1},
+  {"v": 8, "l": ["Ainda que a sua raiz envelheça na terra", "e o seu tronco morra no pó,"]},
+  {"v": 9, "l": ["ao cheiro da água torna a brotar", "e cobre-se de ramos como uma planta nova."]},
+  {"v": 10, "l": ["Mas o homem morre e jaz inerte;", "o mortal expira, e onde está?"]},
+  {"v": 11, "l": ["As águas do lago se esgotam,", "o rio se esvazia e seca;"]},
+  {"v": 12, "l": ["assim o homem se deita e não se levanta;", "enquanto houver céus, não despertará,", "nem acordará do seu sono."]},
+  {"v": 13, "l": ["Quem me dera que me escondesses na morada dos mortos,", "que me ocultasses até passar a tua ira,", "que me marcasses um prazo e depois te lembrasses de mim!"], "np": 1},
+  {"v": 14, "l": ["Quando o homem morre, poderá reviver?", "Todos os dias do meu serviço eu esperaria,", "até que chegasse a minha troca."]},
+  {"v": 15, "l": ["Chamarias, e eu te responderia;", "terias saudade da obra das tuas mãos."]},
+  {"v": 16, "l": ["Então contarias os meus passos,", "mas não vigiarias o meu pecado;"]},
+  {"v": 17, "l": ["a minha transgressão estaria selada num saco,", "e cobririas a minha culpa."]},
+  {"v": 18, "l": ["Mas, como a montanha que cai se desfaz,", "e a rocha se desloca do seu lugar,"], "np": 1},
+  {"v": 19, "l": ["como as águas desgastam as pedras", "e as enxurradas arrastam o pó da terra,", "assim destróis a esperança do homem."]},
+  {"v": 20, "l": ["Tu o dominas para sempre, e ele se vai;", "desfiguras o seu rosto e o despedes."]},
+  {"v": 21, "l": ["Se os seus filhos são honrados, ele não o sabe;", "se são humilhados, não se dá conta."]},
+  {"v": 22, "l": ["Só sente as dores do próprio corpo,", "e só por si mesmo se lamenta."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 14, "apos": "troca", "texto": "É a imagem do soldado de guarda, que espera a troca, quando outro vem tomar o seu lugar.", "origem": "nova (contexto: o serviço militar por trás da imagem)"}
+ ],
+ "comentarios": {}
+}

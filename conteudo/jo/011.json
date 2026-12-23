@@ -1,0 +1,34 @@
+{
+ "livro": "jo",
+ "cap": 11,
+ "estado": "em preparo",
+ "atualizado": "2026-12-23",
+ "trechos": [
+  {"id": "1", "titulo": "Primeiro discurso de Sofar", "de": 1}
+ ],
+ "texto": [
+  {"s": "Primeiro discurso de Sofar"},
+  {"v": 1, "t": "Então Sofar, o naamatita, tomou a palavra e disse:"},
+  {"v": 2, "l": ["Ficará sem resposta tanto palavreado?", "Terá razão um homem falador?"], "np": 1},
+  {"v": 3, "l": ["Farão calar os homens as tuas bravatas?", "Zombarás sem que ninguém te confunda?"]},
+  {"v": 4, "l": ["Tu disseste: A minha doutrina é pura,", "e sou limpo aos teus olhos."]},
+  {"v": 5, "l": ["Mas quem dera que Deus falasse", "e abrisse os lábios para te responder,"]},
+  {"v": 6, "l": ["e te revelasse os segredos da sabedoria,", "que tem mais de um lado para a inteligência!", "Saberias então que Deus te cobra", "menos do que merece a tua culpa."]},
+  {"v": 7, "l": ["Podes sondar a profundeza de Deus?", "Podes chegar aos limites do Todo-Poderoso?"], "np": 1},
+  {"v": 8, "l": ["Ela é mais alta que o céu: que farás?", "Mais profunda que a morada dos mortos: que saberás?"]},
+  {"v": 9, "l": ["A sua medida é mais longa que a terra", "e mais larga que o mar."]},
+  {"v": 10, "l": ["Se ele passa, prende e convoca o tribunal,", "quem o impedirá?"]},
+  {"v": 11, "l": ["Pois ele conhece os homens falsos;", "vê a iniquidade, e não haveria de reparar nela?"]},
+  {"v": 12, "l": ["O homem sem juízo ganhará juízo", "quando um jumento selvagem nascer homem."]},
+  {"v": 13, "l": ["Se tornares firme o teu coração", "e estenderes para ele as mãos,"], "np": 1},
+  {"v": 14, "l": ["se afastares a iniquidade que está nas tuas mãos", "e não deixares a injustiça morar na tua tenda,"]},
+  {"v": 15, "l": ["então levantarás o rosto sem mancha,", "estarás firme e nada temerás."]},
+  {"v": 16, "l": ["Esquecerás o teu sofrimento;", "só te lembrarás dele como de águas que passaram."]},
+  {"v": 17, "l": ["A tua vida se erguerá mais brilhante que o meio-dia;", "a escuridão será como a manhã."]},
+  {"v": 18, "l": ["Terás confiança, porque haverá esperança;", "olharás em volta e deitarás em segurança."]},
+  {"v": 19, "l": ["Repousarás sem que ninguém te assuste,", "e muitos procurarão o teu favor."]},
+  {"v": 20, "l": ["Mas os olhos dos ímpios vão desfalecer;", "não haverá refúgio para eles,", "e a sua esperança é o último suspiro."], "np": 1}
+ ],
+ "notas": [],
+ "comentarios": {}
+}
