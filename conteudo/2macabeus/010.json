@@ -1,7 +1,7 @@
 {
   "livro": "2macabeus",
   "cap": 10,
-  "estado": "em preparo",
+  "estado": "em revisão",
   "atualizado": "2026-12-23",
   "trechos": [
     {
@@ -217,5 +217,136 @@
       "origem": "projeto antigo"
     }
   ],
-  "comentarios": {}
+  "comentarios": {
+    "1": {
+      "temas": [
+        {
+          "id": "corrigidos-com-bondade",
+          "titulo": "«Se alguma vez pecassem, os corrigisse com bondade»",
+          "versiculos": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "itens": [
+            {
+              "id": "dionisio-2mc10-4-corrigidos-por-deus-e-nao-pelos-homens",
+              "autor": "Dionísio, o Cartuxo",
+              "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia",
+              "obra": "Enarração ao Segundo Livro dos Macabeus (In secundum librum Machabaeorum enarratio)",
+              "passagem": "Enarração a 2 Mc 10,4 (Vg 10,4), art. 10 (Colônia (?), 1551 (OCR muito ruim, texto normalizado e abreviado: NÃO conferido na imagem); Dionísio numera pela Vulgata)",
+              "texto": "«Pediam ao Senhor que não caíssem mais em tais males», isto é, que não sofressem tão cruéis perseguições e desastres da parte dos pérfidos, «mas que, se alguma vez pecassem, fossem corrigidos por ele com mais brandura, e não entregues a homens bárbaros e blasfemos». Assim também disse Davi: «É melhor cair nas mãos do Senhor, porque grande é a sua misericórdia, do que nas mãos dos homens». E em Juízes 10 se lê que também os filhos de Israel ofereceram a Deus esta oração: «Faze tu de nós o que te agradar».",
+              "link": "https://archive.org/details/bub_gb_5Y9z9osxBkQC",
+              "original": "[Rogabant Dominum, ne amplius malis talibus inciderent] i. tam feroces persecutiones et clades a perfidis sustinerent, [sed ab ipso mitius corriperentur, et non barbaris et blasphemis hominibus traderentur]: ita et David ait: Melius est mihi incidere in manus Domini (multae enim misericordiae ejus) quam in manus hominum. In Judicum 10 filii Israel etiam leguntur Deo obtulisse dicentes: Redde tu nobis quidquid tibi placet."
+            },
+            {
+              "id": "alcuino-carta-9-lindisfarne-lembrai-judas-macabeu",
+              "autor": "Alcuíno",
+              "sobre": "monge e mestre da escola de Carlos Magno, abade de São Martinho de Tours (c. 735–804)",
+              "obra": "Cartas (Epistolae), carta 9, aos monges de Lindisfarne (anno 793)",
+              "passagem": "carta aos monges de Lindisfarne (PL 100, col. 150B–151A)",
+              "texto": "Como os pagãos profanaram o santuário de Deus, derramaram o sangue dos santos em volta do altar, devastaram a casa da nossa esperança e pisaram os corpos dos santos no templo de Deus, como esterco na praça! […] Mas agora, vós que restais, ficai firmes como homens, lutai com coragem, defendei o acampamento de Deus. Lembrai-vos de Judas Macabeu, que purificou o templo de Deus e livrou o povo dos estrangeiros. Se há algo a corrigir nos costumes da vossa mansidão, corrigi-o depressa.",
+              "link": "https://mlat.uzh.ch/browser/cps_2.Alcuin.Episto163",
+              "original": "Quomodo pagani contaminaverunt sanctuaria Dei, et fuderunt sanguinem sanctorum in circuitu altaris, vastaverunt domum spei nostrae, calcaverunt corpora sanctorum in templo Dei, quasi sterquilinium in platea. [...] Sed modo, qui residui estis, state viriliter, pugnate fortiter, defendite castra Dei. Mementote Judam Machabaeum, quia templum Dei purgavit, et populum eruit, ut eliberavit extranea. Si quid corrigendum sit in moribus mansuetudinis vestrae, citius corrigite."
+            }
+          ]
+        },
+        {
+          "id": "festa-da-dedicacao",
+          "titulo": "A purificação do templo: a festa da Dedicação, com ramos e palmas",
+          "versiculos": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "itens": [
+            {
+              "id": "alcuino-in-joao-10-22-encenias-tres-dedicacoes",
+              "autor": "Alcuíno",
+              "sobre": "monge e mestre da escola de Carlos Magno, abade de São Martinho de Tours (c. 735–804)",
+              "obra": "Comentário ao Evangelho de João (In Evangelium Ioannis), compilação de Agostinho e de Beda",
+              "passagem": "sobre Jo 10,22-23 (as Encênias) (PL 100, col. 891B–892A)",
+              "texto": "Encênias era o nome da solenidade da dedicação do templo, que o povo de Deus, por antiga tradição dos Pais, costumava celebrar todos os anos. Mas é preciso notar que estas Encênias, que aqui se leem, não se referem à primeira dedicação do templo, e sim à última; deduz-se facilmente, porque são referidas como feitas no inverno. A primeira dedicação do mesmo templo foi feita por Salomão, no outono; a segunda, por Zorobabel e pelo sacerdote Jesus, na primavera; a terceira, por Judas Macabeu, no inverno, quando se lê que foi estabelecido de modo especial que essa dedicação se renovasse todos os anos, em memória, com solenes ofícios. Foi observada até o tempo da encarnação do Senhor, como ouvimos há pouco, quando se lia o Evangelho. E sabe-se que essa dedicação se conserva até hoje, por salutar costume, nas Igrejas de Cristo. […] Se, pois, o Filho de Deus quis passear no templo, onde se ofereciam carne e sangue de animais, muito mais se alegrará de visitar a nossa casa de oração, onde se celebram os sacramentos da sua carne e do seu sangue.",
+              "link": "https://mlat.uzh.ch/browser/cps_2.Alcuin.InEvJo",
+              "original": "Encaenia autem vocabatur solemnitas dedicationis templi, quam populus Dei ex antiqua Patrum traditione per annos singulos celebrare consueverat. Sed notandum est quod haec encaenia, quae hic leguntur, non ad primam templi dedicationem, sed ad ultimam pertinent; quod ex eo facile colligitur, quia hieme facta referuntur. Prima siquidem ejusdem templi dedicatio a Salomone tempore autumni; secunda autem a Zorobabel et Jesu sacerdote tempore veris; tertia a Juda Machabaeo tempore hiemis est facta, quando specialiter constitutum esse legitur, ut eadem dedicatio per omnes annos in memoriam solemnibus renovaretur officiis. Quae etiam ad tempus usque Dominicae incarnationis observata fuisse, sicut modo, cum legeretur Evangelium, audivimus. Quae etiam dedicatio salubri consuetudine in Ecclesiis Christi servari moderno tempore dignoscitur. [...] Si ergo Dei Filius ambulare voluit in templo, in quo caro et sanguis brutorum animalium offerebatur, multo magis nostram orationis domum, ubi carnis ipsius ac sanguinis sacramenta celebrantur, visitare gaudebit."
+            },
+            {
+              "id": "garnerio-langres-sermao-10-nefar-festa-das-luzes",
+              "autor": "Garnerio de Langres",
+              "sobre": "abade cisterciense de Claraval e bispo de Langres (c. 1150–1225), pregador",
+              "obra": "Sermões (Sermones), sermão 10, na Purificação de Maria",
+              "passagem": "sermão 10 (PL 205, col. 633C–634A)",
+              "texto": "Pois, ao aproximar-se o exílio, Jeremias guardou no poço do vale de Josafá a lenha desse fogo, que ali ficou escondida durante os setenta anos do cativeiro. […] Para encontrar a lenha e as brasas, escavaram o poço referido; por isso deram ao dia o nome de Néfar, isto é, purificação, porque da lenha encontrada irrompeu o fogo, que depois, durante setenta anos, acendeu as vítimas do templo, até que por fim Antíoco Epífanes vendeu o pontificado a Jasão. Por isso o fogo sagrado se apagou de todo, e o templo de Deus ficou sem o fogo santo até que Judas Macabeu, purificado o templo, celebrou de novo o Néfar; e na solenidade dele o fogo irrompeu das pedras do antigo templo, donde se chamou festa das luzes, e só ela, por sua dignidade, foi celebrada em toda a Antiga Aliança com oitava. E porque hoje, irmãos caríssimos, celebramos o dia do Néfar e a festa das luzes",
+              "link": "https://mlat.uzh.ch/browser/cps_2.GarLin.Sermon49",
+              "original": "Imminente siquidem transmigratione stipites hujus ignis in puteo vallis Josaphat tutavit Jeremias, qui ibi per septuaginta annos captivitatis fuerunt absconditi [...] Ut ergo stipites et prunas invenirent, eruderaverunt puteum supradictum: unde et nomen diei Nephar, id est purificationem nuncupaverunt, quia ex inventis stipitibus erupit ignis, qui postea per annos septuaginta hostias templi inflammavit, donec tandem Jasoni pontificatum vendidit Antiochus Epiphanes: propter quod sacer ignis penitus exstinctus est, nec habuit sanctum ignem templum Dei, donec Judas Machabaeus purificato templo iterum celebravit Nephar; in cujus solemnitate de calculis templi veteris erupit ignis, unde festum luminum vocatum est, et solum pro sui dignitate in omni veteri testamento sub Ogdoade celebratum est. Et quoniam hodie, fratres charissimi, nos diem Nephar, et festum luminum celebramus"
+            },
+            {
+              "id": "ruperto-vitoria-do-verbo-x-14-oito-dias-como-as-tendas",
+              "autor": "Ruperto de Deutz",
+              "sobre": "abade beneditino (c. 1075–1129), teólogo",
+              "obra": "A vitória do Verbo de Deus (De victoria Verbi Dei), livro X",
+              "passagem": "livro X, cap. 14 (PL 169, col. 1433B–C)",
+              "texto": "«No dia em que o templo tinha sido profanado pelos estrangeiros, aconteceu que nesse mesmo dia se fez a purificação, a vinte e cinco do mês de Casleu. E com alegria celebraram oito dias à maneira das Tendas, lembrando que pouco antes tinham passado a festa das Tendas nos montes e nas cavernas, como animais. […]» O texto diz claramente que celebraram oito dias à maneira das Tendas, e dá a razão de não o terem feito à maneira da antiga dedicação, a que fez Salomão, mas à das Tendas, festa que se celebrava, como já foi dito, no mês sétimo, por outra razão. Qual é essa razão? Lembravam-se, diz ele, de que pouco antes tinham passado a festa das Tendas nos montes e nas cavernas, como animais.",
+              "link": "https://mlat.uzh.ch/browser/cps_2.RupTui.DeViVeD",
+              "original": "« Qua die autem, inquit, templum ab alienigenis pollutum fuerat, contigit eadem die purificationem fieri vicesimo et quinto mensis Casleu. Et cum laetitia diebus octo egerunt in modum tabernaculorum, recordantes quod ante modicum temporis diem solemnem tabernaculorum in montibus et speluncis more bestiarum egerant. [...] » Manifeste dicit, quia diebus octo egerunt in modum tabernaculorum, causamque reddit cur non in modum priscae dedicationis, quam fecit Salomon, sed in modum egerint tabernaculorum, quae festivitas agebatur, ut jam dictum est, mense septimo propter aliam rationem. Quae illa causa est? Recordantes, ait, quod ante temporis diem solemnem tabernaculorum in montibus et speluncis more bestiarum egerint."
+            },
+            {
+              "id": "rabano-macabeus-ii-10-peregrinos-flores-de-virtude",
+              "autor": "Rábano Mauro",
+              "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato",
+              "obra": "Comentário aos livros dos Macabeus (Commentaria in libros Machabaeorum), livro II",
+              "passagem": "cap. 10 (sobre 10,6-7) (PL 109, col. 1241B–D)",
+              "texto": "«No dia em que o templo tinha sido profanado pelos estrangeiros.» Esta festa, que se lê ter sido celebrada a vinte e cinco do mês de Casleu, que entre os latinos se chama dezembro, é lembrada de modo semelhante no livro anterior. Quanto ao que o texto conta, que antes tinham celebrado a festa das Tendas nos montes e nas cavernas, e por isso levavam tirsos, ramos verdes e palmas diante daquele que lhes concedeu purificar o seu lugar, isso mostra que nesta vida, que é lugar de tribulação e de dor, devemos reconhecer-nos peregrinos; e que aqui devemos lutar para oferecer a Deus, pela conquista da vida eterna, flores de virtude e ramos de boas obras sempre verdes, como paga da recompensa ao rei do céu.",
+              "link": "https://mlat.uzh.ch/browser/cps_2.RabMau.CoInLiM",
+              "original": "Qua die autem templum ab alienigenis pollutum fuerat, etc. Hanc festivitatem quae vicesimo quinto mensis Casleu, qui apud Latinos vocatur December, legitur celebrata, simili modo et in priori libro commemoratur; quod autem Tabernaculorum festivitatem eos ante in montibus et in speluncis egisse narrat, propter quod thyrsos, et ramos virides, et palmas praeferebant ei qui prosperavit mundari locum suum, ostendit nos in praesenti vita, ubi tribulationis et doloris locus est, peregrinos nosmetipsos agnoscere debere; et ut ibi certemus flores virtutum et ramos bonorum operum semper virentes Deo pro aeternae vitae adeptione et coelesti regi munerationis mercede offerre."
+            }
+          ]
+        }
+      ]
+    },
+    "4": {
+      "temas": [
+        {
+          "id": "cavaleiros-do-ceu",
+          "titulo": "Os cinco cavaleiros do céu: os anjos que combatem pelo povo de Deus",
+          "versiculos": [
+            29,
+            30
+          ],
+          "itens": [
+            {
+              "id": "catecismo-333-os-anjos-como-outrora-israel",
+              "autor": "Catecismo da Igreja Católica",
+              "obra": "Catecismo da Igreja Católica",
+              "passagem": "n. 333 e nota 187 (cita 2 Mc 10,29-30) (Santa Sé (vatican.va), texto em português de Portugal)",
+              "texto": "Eles protegem a infância de Jesus, servem-no no deserto e o confortam na agonia, no momento em que por eles poderia ter sido salvo das mãos dos inimigos, como outrora Israel.",
+              "link": "https://www.vatican.va/archive/cathechism_po/index_new/p1s2c1_198-421_po.html",
+              "original": "Eles protegem a infância de Jesus, servem-n'O no deserto e confortam-n'O na agonia no momento em que por eles poderia ter sido salvo das mãos dos inimigos como outrora Israel. [nota 187: Cf. 2 Mac 10, 29-30; 11, 8.]"
+            },
+            {
+              "id": "lapide-2mc10-29-os-cinco-cavaleiros-sao-anjos",
+              "autor": "Cornélio a Lápide",
+              "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado",
+              "obra": "Comentário ao Segundo Livro dos Macabeus (Commentaria in librum secundum Machabaeorum)",
+              "passagem": "Comentário a 2 Mc 10,29-30 (Vg 10,29-30) (Lyon, Pelagaud, t. II (OCR do archive.org, letras corrigidas nos erros evidentes e o texto da Vulgata abreviado; não conferido na imagem); Lápide numera pela Vulgata)",
+              "texto": "«Apareceram aos adversários, vindos do céu, cinco homens em cavalos de freios de ouro, que guiavam os judeus; dois deles, tendo Macabeu no meio, o guardavam ileso, cercado com as suas armas; contra os adversários, porém, lançavam dardos e raios.» […] Estes cinco eram anjos que combatiam, por ordem de Deus, pelo Judas e pelo povo fiel. Assim os anjos combateram por Teodósio contra Eugênio, devolvendo contra os próprios soldados os dardos que eles lançavam, segundo Teodoreto (livro 5, cap. 24). Assim, por são Venceslau, quando lutava contra Radislau, duque de Curimo, como diz a sua Vida, o anjo combateu e feriu o duque, para que, prostrado, pedisse perdão e a vida.",
+              "link": "https://archive.org/details/commentariainscr02lapi",
+              "original": "29. Apparuerunt adversariis de coelo viri quinque in equis, frenis aureis decori, ducatum Judaeis praestantes; 30. ex quibus duo Machabaeum medium habentes, armis suis circumseptum incolumem conservabant; in adversarios autem tela et fulmina jaciebant. [...] Erant hi quinque Angeli pro Juda et populo fideli jussu Dei dimicantes. Sic Angeli pugnarunt pro Theodosio contra Eugenium, dum militum ejus tela in ipsosmet jacientes retorserunt, teste Theodoreto, l. 5, c. 24. Sic pro S. Wenceslao, ut habet ejus Vita, dimicante cum Radislao Duce Curimense pugnavit Angelus Ducemque percussit, ut prostratus veniam vitamque peteret."
+            },
+            {
+              "id": "lira-2mc10-29-os-anjos-e-os-cinco-ordens-inferiores",
+              "autor": "Nicolau de Lira",
+              "obra": "Postilla litteralis sobre o Segundo Livro dos Macabeus (Postilla super II Machabaeorum)",
+              "passagem": "Comentário moral a 2 Mc 10,29-30 (Vg 10,29-30) (Biblia sacra cum glossa ordinaria et postilla Nicolai Lyrani, Veneza, 1603, t. 4 (OCR do archive.org; leitura reconstituída, não conferida na imagem))",
+              "texto": "Na batalha contra este Timóteo apareceram do céu cinco homens em cavalos de freios de ouro, dos quais dois guardavam ileso Judas Macabeu e lançavam dardos contra os adversários. Isso significa que os santos anjos guiam os que têm uma guerra justa, ajudam-nos e guardam de modo especial a pessoa do chefe, não só no campo de batalha, mas também no refúgio, destruindo os maus. E os cinco homens que apareceram em socorro do exército de Judas significam as cinco ordens inferiores dos anjos, a saber, Virtudes, Potestades, Principados, Arcanjos e Anjos, que, segundo os nossos Doutores, são enviados a executar, junto às criaturas, a vontade do Senhor.",
+              "link": "https://archive.org/details/bibliorumsacror04strauoft",
+              "original": "Et Timotheus. In pugna hujus Timothei contra Judaeos apparuerunt de caelo quinque viri in equis, frenis aureis decori, quorum duo Judam Machabaeum incolumem servabant, et in adversarios tela jaciebant. Per hoc significatur quod Angeli sancti dirigunt homines justum bellum habentes, et eos adjuvant, et personam principis specialiter conservant, non solum in campo, sed etiam in refugio, malos destruendo. Et per quinque viros in adjutorio exercitus Judae apparentes significantur quinque inferiores ordines Angelorum, scilicet Virtutes, Potestates, Principatus, Archangeli, Angeli, qui secundum Doctores nostros mittuntur ad exequendum circa creaturas Domini voluntatem."
+            }
+          ]
+        }
+      ]
+    }
+  }
 }

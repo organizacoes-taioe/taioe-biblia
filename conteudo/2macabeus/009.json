@@ -1,7 +1,7 @@
 {
   "livro": "2macabeus",
   "cap": 9,
-  "estado": "em preparo",
+  "estado": "em revisão",
   "atualizado": "2026-12-23",
   "trechos": [
     {
@@ -151,5 +151,126 @@
     }
   ],
   "notas": [],
-  "comentarios": {}
+  "comentarios": {
+    "1": {
+      "temas": [
+        {
+          "id": "castigo-do-perseguidor",
+          "titulo": "Antíoco ferido nas entranhas: o fim do perseguidor",
+          "versiculos": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "itens": [
+            {
+              "id": "beda-homilias-paralitico-antioco-e-herodes-gehena",
+              "autor": "São Beda, o Venerável",
+              "sobre": "monge (c. 673–735), Doutor da Igreja",
+              "obra": "Homilias (Homiliae), sobre o paralítico (Mc 2,1-12)",
+              "passagem": "cinco causas das moléstias do corpo (PL 94, col. 306B–D)",
+              "texto": "São cinco as causas pelas quais somos afligidos nesta vida com moléstias do corpo. […] A última é o começo da condenação eterna, que é própria dos réprobos: como Antíoco e Herodes, que, cada um no seu tempo, resistindo a Deus, mostravam a todos, pela miséria das aflições presentes, os tormentos que haveriam de sofrer para sempre na geena. A eles convém a palavra do profeta: «E esmaga-os com duplo quebrantamento.» […] Ora, serem açoitados os inocentes e justos, para aumento do prêmio, é dom especial dos homens perfeitos; mas ser levado por açoites temporais aos tormentos eternos é o castigo dos réprobos impenitentes.",
+              "link": "https://mlat.uzh.ch/browser/cps_2.Beda.Homili8",
+              "original": "Quinque siquidem sunt differentiae causarum, pro quibus in hac vita molestiis corporalibus affligimur. [...] Aut ad inchoationem damnationis aeternae, quod reproborum est et proprium: sicut Antiochus et Herodes, qui utrique suo tempore adversum Deum repugnantes, quod tormentorum in gehenna perpetuo passuri essent, praesentium afflictionum miseria cunctis ostendebant. Quibus congruit illud prophetae: Et duplici contritione contere eos [...] Caeterum innocentes et justos ob augmenta praemiorum flagellari, perfectorum est donum speciale virorum; verberibus autem temporalibus ad aeterna tormenta compelli, impoenitentium est poena reproborum."
+            },
+            {
+              "id": "rabano-macabeus-ii-9-perseguidor-e-penitencia-tardia",
+              "autor": "Rábano Mauro",
+              "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato",
+              "obra": "Comentário aos livros dos Macabeus (Commentaria in libros Machabaeorum), livro II",
+              "passagem": "cap. 9 (PL 109, col. 1240D–1241B)",
+              "texto": "«Naquele tempo Antíoco voltava sem honra da Pérsia.» O que no livro anterior foi anotado brevemente sobre o fim de Antíoco, neste se explica mais por extenso. O texto mostra, em sentido espiritual, que os perseguidores dos cristãos receberão do Senhor, no futuro, a justa retribuição das penas pelas suas más obras e pelas obras de injustiça que cometeram; e que aquele que aqui não temia perturbar o coração dos fiéis será atormentado, no castigo extremo, por dores interiores e por uma penitência tardia. Dele está escrito no livro da Sabedoria: «Então os justos estarão com grande segurança diante dos que os angustiaram e roubaram os seus trabalhos. Ao vê-los, ficarão perturbados de horrível temor e se espantarão com a salvação inesperada e repentina. Gemendo de angústia de espírito, dirão entre si, arrependidos: Estes são os que outrora tivemos por riso e por exemplo de ultraje.»",
+              "link": "https://mlat.uzh.ch/browser/cps_2.RabMau.CoInLiM",
+              "original": "Eodem tempore Antiochus inhoneste revertebatur de Perside, etc. Quae in superiori libro de fine Antiochi breviter adnotata sunt, in hoc plenius explicantur. Mystice autem ostendit quod persecutores Christianorum pro malefactis suis atque injustitiae operibus quae gesserant, in futuro justam a Domino poenarum recepturi sint retributionem; et qui hic conturbare fidelium corda non metuebat, in extrema ultione internis doloribus sera poenitentia cruciari. De quo in Sapientiae libro scriptum est: Tunc stabunt justi in magna constantia adversus eos qui se angustiaverunt et qui abstulerunt labores eorum. Videntes turbabuntur timore horribili, et mirabuntur in subitatione insperatae salutis. Gementes prae angustia spiritus, dicent intra se poenitentiam agentes: Hi sunt quos aliquando habuimus in derisum et in similitudinem improperii."
+            }
+          ]
+        },
+        {
+          "id": "submeter-se-a-deus",
+          "titulo": "«É justo submeter-se a Deus»: o soberbo aprende que é homem",
+          "versiculos": [
+            11,
+            12
+          ],
+          "itens": [
+            {
+              "id": "gerhoh-salmos-9-21-antioco-aprendeu-que-era-homem",
+              "autor": "Gerhoh de Reichersberg",
+              "sobre": "cônego regular, preboste de Reichersberg (1093–1169); escritor eclesiástico, não canonizado",
+              "obra": "Comentário de ouro aos Salmos (Commentarius aureus in Psalmos), sobre o Sl 9,21",
+              "passagem": "sobre Sl 9,21 («Constitui um legislador sobre eles») (PL 193, col. 767D–768A)",
+              "texto": "Assim o ímpio Antíoco, que se tinha erguido contra Deus, quando afinal, tocado pela chaga divina, apodrecia e se torcia nas entranhas, e o seu exército se afligia com o mau cheiro dele, crescendo as dores a cada instante, reconheceu por fim que era homem, inferior a Deus. Disse, com efeito, constrangido pela dor: «É justo que o homem se submeta a Deus, e que um mortal não se julgue igual a Deus.» Do mesmo modo, quando os judeus, negadores e matadores de Cristo, aclamaram Herodes, como se lê nos Atos dos Apóstolos, com certas aclamações felizes, […] ele não deu a honra a Deus, e o anjo de Deus o feriu, e ele expirou fervilhando de vermes […] porque aquele insensato, afinal instruído pelo sofrimento, soube bem que era homem, e não deus.",
+              "link": "https://mlat.uzh.ch/browser/cps_2.GerRei.CoAuInP",
+              "original": "Sic impius Antiochus contra Deum elatus, cum tandem plaga divina tactus in suis visceribus putrescens torqueretur, et foetore illius exercitus ejus gravaretur, per momenta singula doloribus ejus augmenta capientibus, ad extremum cognovit se hominem esse Deo inferiorem. Dixit enim dolore coarctus: « Justum est hominem Deo subdi, et mortalem non paria Deo sentire. » Similiter cum Judaei negatores et necatores Christi, sicut in Actibus apostolorum legitur, Herodi acclamassent fausta quaedam, [...] non dedit honorem Deo, percussit eum angelus Dei, et scaturiens vermibus exspiravit [...] quia videlicet ille fatuus vexatione tandem eruditus bene scivit se hominem esse, non deum."
+            },
+            {
+              "id": "dionisio-2mc9-11-a-aflicao-que-abre-os-olhos",
+              "autor": "Dionísio, o Cartuxo",
+              "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia",
+              "obra": "Enarração ao Segundo Livro dos Macabeus (In secundum librum Machabaeorum enarratio)",
+              "passagem": "Enarração a 2 Mc 9,11-12 (Vg 9,11-12), art. 9 (Colônia (?), 1551 (OCR muito ruim, texto normalizado e abreviado: NÃO conferido na imagem); Dionísio numera pela Vulgata)",
+              "texto": "Daí começou a chegar ao conhecimento de si mesmo, levado de uma soberba grave, de uma elevação detestável e insuportável, a uma extrema calamidade, segundo aquilo de Isaías 28: «Só a aflição dará entendimento ao ouvido». Por isso diz o Senhor por Jeremias: «Castigo-te, para que não te julgues inocente». «É justo submeter-se a Deus», cuja justa vingança experimento em mim, «e que um mortal não se julgue igual a Deus»: por onde se vê que ele havia pensado de si algo divino, e com impiedade.",
+              "link": "https://archive.org/details/bub_gb_5Y9z9osxBkQC",
+              "original": "Hinc ergo coepit ex gravi superbia deductus, ex detestabili et importabili elatione ad extremam calamitatem deductus, ad agnitionem sui venire, juxta illud Isaiae 28: Tantummodo sola vexatio dabit intellectum auditui. Unde per Jeremiam dicit: Castigo te, inquit, ne tibi innoxius videaris. [Justum est subditum esse Deo], cujus justam vindictam in meipso experior, [et mortalem non paria Deo sentire]: ex quo apparet quod divinum quid impie senserat de se."
+            },
+            {
+              "id": "lapide-2mc9-12-a-oracao-do-setimo-irmao-foi-ouvida",
+              "autor": "Cornélio a Lápide",
+              "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado",
+              "obra": "Comentário ao Segundo Livro dos Macabeus (Commentaria in librum secundum Machabaeorum)",
+              "passagem": "Comentário a 2 Mc 9,12 (Vg 9,12) (Lyon, Pelagaud, t. II (OCR do archive.org, letras corrigidas nos erros evidentes e o texto da Vulgata abreviado; não conferido na imagem); Lápide numera pela Vulgata)",
+              "texto": "«E, não suportando já o seu próprio mau cheiro, disse: “É justo submeter-se a Deus, e que um mortal não se julgue igual a Deus”.» […] Atormentado por essas doenças, o soberbo Antíoco voltou a si e se reconheceu: tolamente se tinha julgado Deus e quisera igualar-se ao Deus verdadeiro, ele, homem, mortal, fraco, passageiro, diante do Onipotente e Eterno. […] Assim Deus mostrou que ouvira a oração do sétimo irmão mártir, cuja última palavra, três anos antes, entre os tormentos, fora esta (7,37): «Invocando a Deus para que logo se tornasse propício à nossa gente, e para que tu, entre tormentos e açoites, confessasses que só ele é Deus».",
+              "link": "https://archive.org/details/commentariainscr02lapi",
+              "original": "12. Et cum nec ipse jam fetorem suum ferre posset, ita ait: Justum est subditum esse Deo, et mortalem non paria Deo sentire. [...] Morbis hisce excruciatus superbus Antiochus in se rediit, et seipsum agnovit, quod scilicet stulte se Deum aestimasset, ac Deo vero aequare voluisset, utpote homo Deo, mortalis immortali, infirmus omnipotenti, temporarius aeterno [...] Sic ostendit Deus se exaudisse orationem septimi Machabaei martyris, cujus haec ante triennium in cruciatibus ultima fuit vox, c. 7. v. 37: Invocans Deum maturius genti nostrae propitium fieri, teque cum tormentis et verberibus confiteri, quod ipse est Deus solus."
+            }
+          ]
+        },
+        {
+          "id": "penitencia-tardia",
+          "titulo": "«Suplicava ao Senhor, que já não havia de ter piedade dele»: a penitência tardia",
+          "versiculos": [
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "itens": [
+            {
+              "id": "tomas-suma-iii-q86a1-antioco-nao-se-arrependeu-de-verdade",
+              "autor": "São Tomás de Aquino",
+              "sobre": "dominicano (1225–1274), Doutor da Igreja",
+              "obra": "Suma teológica (Summa theologiae)",
+              "passagem": "III, q. 86, a. 1, obj. 1 e resposta 1 (cita 2 Mc 9,13) (Corpus Thomisticum (texto leonino))",
+              "texto": "Diz o Apóstolo, em Hebreus 12, que Esaú não encontrou lugar de penitência, embora a tivesse buscado com lágrimas; a Glosa explica: não encontrou lugar de perdão e de bênção pela penitência. E em 2 Macabeus 9 se diz de Antíoco: «Aquele celerado orava ao Senhor, de quem não havia de alcançar misericórdia». Logo, parece que nem todos os pecados são tirados pela penitência. […] Quanto ao primeiro, deve-se dizer que Esaú não se arrependeu de verdade, como se vê pelo que disse: «Virão os dias de luto por meu pai, e matarei meu irmão Jacó». Do mesmo modo, nem Antíoco se arrependeu de verdade: doía-lhe a culpa passada não por ofender a Deus, mas pela doença do corpo que sofria.",
+              "link": "https://www.corpusthomisticum.org/sth4084.html",
+              "original": "Dicit enim apostolus, Heb. XII, quod Esau non invenit locum poenitentiae, quamvis cum lacrimis inquisisset eam, Glossa, idest, non invenit locum veniae et benedictionis per poenitentiam. Et II Machab. IX dicitur de Antiocho, orabat scelestus ille dominum, a quo non erat misericordiam consecuturus. Non ergo videtur quod per poenitentiam omnia peccata tollantur. [...] Ad primum ergo dicendum quod Esau non vere poenituit. Quod patet ex hoc quod dixit, venient dies luctus patris mei, et occidam Iacob fratrem meum. Similiter etiam nec Antiochus vere poenituit. Dolebat enim de culpa praeterita non propter offensam Dei, sed propter infirmitatem corporalem quam patiebatur."
+            },
+            {
+              "id": "prudencio-troyes-predestinacao-antioco-penitencia-sem-fruto",
+              "autor": "Prudêncio de Troyes",
+              "sobre": "bispo de Troyes (†861), teólogo da Gália carolíngia, venerado como santo",
+              "obra": "Sobre a predestinação, contra João Escoto (De praedestinatione contra Ioannem Scotum)",
+              "passagem": "sobre a penitência dos pecadores sob coação (PL 115, col. 1085A–B)",
+              "texto": "Conta também o livro das Crônicas (Dabrejamin) que Manassés se ergueu contra Deus com muitas impiedades; humilhado por ele, entregue aos babilônios e acorrentado no cárcere, lembrou-se do Senhor Deus e fez penitência ainda preso no cárcere, e assim mereceu a libertação das cadeias e a restituição do seu antigo reino. Que direi do rei ímpio Antíoco? Para calar o resto que dele se refere, enfureceu-se tanto contra o povo de Deus, o seu culto e o seu templo, que proibiu a circuncisão, aboliu as leis do povo e pôs no templo de Jerusalém uma estátua sua e de Zeus Olímpico; por fim, ferido do céu por uma doença incurável, a ponto de o exército não poder de modo algum suportar o mau cheiro dele, confessou, numa penitência sem fruto, que era verdadeiro o Deus a quem até então combatera; e, constrangido sem dúvida pela dor excessiva, prometia em vão que se faria judeu, serviria a Deus e faria muitas outras coisas.",
+              "link": "https://mlat.uzh.ch/browser/cps_2.PruTre.DePra",
+              "original": "Refert quoque liber Dabrejamin quod Manasses multis impietatibus sese adversus Deum erexerit, a quo humiliatus et Babyloniis traditus, atque in carcere catenatus, recordatus Domini Dei egerit poenitentiam adhuc in carcere vinctus, sicque et a vinculis absolutionem et regni pristini meruerit restitutionem. Quid de Antiocho rege nefario replicem? qui cum, ut alia quae super eo referuntur taceam, contra Dei populum, cultum templumque ejus adeo fureret, et circumcisionem prohiberet, leges illius aboleret, atque in templo Hierosolymis suam Jovisque Olympii statuam constitueret, ad extremum percussus coelitus morbo insanabili, ita ut fetorem illius exercitus ferre nullatenus posset, infructuosa poenitentia confessus est Deum esse verum, quem eatenus impugnaverat; seseque Judaeum futurum, Deo serviturum, aliaque plura facturum compellente nimirum dolore nimio cassis pollicitationibus fatebatur."
+            },
+            {
+              "id": "lira-2mc9-13-dois-modos-de-entender-a-misericordia",
+              "autor": "Nicolau de Lira",
+              "obra": "Postilla litteralis sobre o Segundo Livro dos Macabeus (Postilla super II Machabaeorum)",
+              "passagem": "Comentário a 2 Mc 9,13 (Vg 9,13) (Biblia sacra cum glossa ordinaria et postilla Nicolai Lyrani, Veneza, 1603, t. 4 (OCR do archive.org; leitura reconstituída, não conferida na imagem))",
+              "texto": "«Aquele celerado orava ao Senhor, de quem não havia de alcançar misericórdia.» Isto pode entender-se de dois modos. Primeiro, quanto ao alívio da pena corporal, que nem sempre é perdoada aos que oram, mesmo aos que se arrependem de verdade, porque às vezes isso não lhes convém; assim, ainda que talvez ele tenha se arrependido de verdade, não alcançou misericórdia quanto a escapar da morte do corpo, mas só quanto ao perdão do pecado. Segundo, quanto à remissão dos pecados: diz-se comumente que a penitência dele não foi verdadeira, porque não foi por ter ofendido a Deus, mas só para escapar do flagelo do corpo; e assim não alcançou misericórdia quanto à remissão da culpa nem da pena.",
+              "link": "https://archive.org/details/bibliorumsacror04strauoft",
+              "original": "Orabat autem hic scelestus Dominum, a quo non esset misericordiam consecuturus. Hoc dupliciter potest intelligi. Uno modo quantum ad relaxationem poenae corporalis, quae non semper remittitur orantibus, etiam vere poenitentibus, quia aliquando non expedit eis: et sic, licet forsitan vere poenituerit, tamen quantum ad evasionem mortis corporalis non fuit misericordiam consecutus, sed tantum quantum ad veniam peccati. Alio modo quantum ad remissionem peccatorum, quod tenetur communiter dicendo, quod ejus poenitentia non fuit vera: quia non fuit propter offensam Dei, sed tantum propter evasionem corporalis flagelli: et sic non fuit misericordiam consecutus quantum ad remissionem culpae nec poenae."
+            }
+          ]
+        }
+      ]
+    }
+  }
 }

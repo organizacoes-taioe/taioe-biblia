@@ -1,7 +1,7 @@
 {
   "livro": "2macabeus",
   "cap": 8,
-  "estado": "em preparo",
+  "estado": "em revisão",
   "atualizado": "2026-12-23",
   "trechos": [
     {
@@ -195,5 +195,65 @@
       "origem": "projeto antigo"
     }
   ],
-  "comentarios": {}
+  "comentarios": {
+    "1": {
+      "temas": [
+        {
+          "id": "ira-mudada-em-misericordia",
+          "titulo": "«A ira do Senhor se tinha mudado em misericórdia»: o sangue dos mártires",
+          "versiculos": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "itens": [
+            {
+              "id": "ruperto-vitoria-do-verbo-ix-27-sangue-dos-martires-aplaca-ira",
+              "autor": "Ruperto de Deutz",
+              "sobre": "abade beneditino (c. 1075–1129), teólogo",
+              "obra": "A vitória do Verbo de Deus (De victoria Verbi Dei), livro IX",
+              "passagem": "livro IX, caps. 27-28 (PL 169, col. 1419B–C)",
+              "texto": "Com que vítimas, com que oferendas foi aplacada, ou afastada, aquela ira com que Deus ficara um pouco irado? Não com holocaustos de carneiros e de touros, nem com milhares de cordeiros gordos; mas, assim como os três jovens lançados na fornalha da Babilônia foram acolhidos num ânimo contrito e num espírito de humildade, assim os sete irmãos, com a sua mãe, ao padecerem mereceram ser recebidos como sacrifício agradável, pelo qual era digno que a ira do Senhor se aplacasse sobre o lugar e sobre todo o povo. Por isso, logo depois da paixão deles, acrescenta-se: Judas Macabeu e os que estavam com ele, convocando os parentes e tomando consigo os que tinham permanecido no judaísmo, e invocando o Senhor para que tivesse compaixão do templo e da cidade, e ouvisse a voz do sangue que clamava a ele, e se lembrasse também das mortes iníquas das crianças inocentes, começaram a servir-se das armas, com a força que, sem dúvida, Deus lhes dava, tornando eficaz o que faziam. «Pois a ira do Senhor, diz a Escritura, converteu-se em misericórdia.»",
+              "link": "https://mlat.uzh.ch/browser/cps_2.RupTui.DeViVeD",
+              "original": "Quibus ergo victimis, quibus muneribus illa ira, qua nunc Deus parum iratus fuerat, placata sive remota est? Non holocaustis arietum et taurorum, neque in millibus agnorum pinguium, sed sicut in fornacem Babylonicam tres pueri missi, in animo contrito et spiritu humilitatis suscepti sunt, ita septem fratres cum matre sua passi meruere suscipi sacrificium beneplacitum, per quod loco et omni populo iram Domini placari dignum fuit. Unde et statim post passiones illorum subjunctum est: Quia Judas Machabaeus, et qui cum illo erant convocantes cognatos, et eos qui permanserant in Judaismo assumentes, et invocantes Dominum, ut misereretur templo et civitati, et vocem sanguinis ad se clamantis audiret, memoraretur quoque iniquissimas mortes innocentium parvulorum, et armis uti coeperunt, Deo nimirum confortante, et effectum tribuente. « Ira enim Domini, inquit Scriptura, in misericordiam conversa est. »"
+            },
+            {
+              "id": "lapide-2mc8-5-o-sangue-dos-martires-muda-a-ira",
+              "autor": "Cornélio a Lápide",
+              "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado",
+              "obra": "Comentário ao Segundo Livro dos Macabeus (Commentaria in librum secundum Machabaeorum)",
+              "passagem": "Comentário a 2 Mc 8,5 (Vg 8,5) (Lyon, Pelagaud, t. II (OCR do archive.org, letras corrigidas nos erros evidentes e o texto da Vulgata abreviado; não conferido na imagem); Lápide numera pela Vulgata)",
+              "texto": "«Macabeu, reunida a multidão, tornou-se insuportável para as nações, porque a ira do Senhor se mudara em misericórdia.» […] É o que o último dos irmãos Macabeus, sob tortura, predissera como profeta a Antíoco no ano anterior (7,38): «Em mim e em meus irmãos terminará a ira do Onipotente». Para que isso acontecesse, ele e os irmãos, com a tolerância tão heroica do seu martírio, mereceram expiar diante de Deus os pecados dos judeus e mudar a ira dele em misericórdia e graça; por isso Deus suscitou Judas Macabeu e lhe deu ânimo e forças para pôr em fuga por toda parte as tropas de Antíoco.",
+              "link": "https://archive.org/details/commentariainscr02lapi",
+              "original": "5. At Machabaeus congregata multitudine intolerabilis gentibus efficiebatur; ira enim Domini in misericordiam conversa est. [...] Hoc est quod anno praecedenti ultimus Machabaeus excruciatus quasi vates praedixerat Antiocho, c. 7. v. 38: In me, inquit, et in fratribus meis desinet Omnipotentis ira. Hoc enim ut fieret, ipse cum fratribus sua tam heroica martyrii tolerantia meruere, qua et Judaeorum peccata apud Deum expiarunt, ejusque iram in misericordiam et gratiam converterunt; qua factum est ut Deus excitaret Judam Machabaeum, eique animos et vires adderet, quibus Antiochi copias ubique profligaret."
+            }
+          ]
+        }
+      ]
+    },
+    "3": {
+      "temas": [
+        {
+          "id": "confiamos-no-todo-poderoso",
+          "titulo": "«Eles confiam nas armas; nós confiamos no Deus todo-poderoso»",
+          "versiculos": [
+            18
+          ],
+          "itens": [
+            {
+              "id": "floro-lisao-contra-escoto-8-18-confiamos-no-onipotente",
+              "autor": "Floro de Lião",
+              "sobre": "diácono e mestre da escola da catedral de Lião (†c. 860), autor de uma *Exposição da Missa*",
+              "obra": "Livro contra João Escoto (Liber adversus Ioannem Scotum)",
+              "passagem": "sobre a onipotência do Criador (PL 119, col. 131A)",
+              "texto": "Não poderia ele, se quisesse, destruir com toda a facilidade, pela admirável potência do Criador, toda a natureza do mundo e das coisas mundanas ou celestes, como está claro nos livros dos Macabeus? Lê-se que alguns varões santos, prestes a combater os seus adversários, disseram: «Nós, porém, confiamos no Deus onipotente, que pode destruir com um só aceno esses que vêm contra nós e o mundo inteiro.»",
+              "link": "https://mlat.uzh.ch/browser/cps_2.FloLug.LiAdJoS",
+              "original": "nonne (si ita vellet) delere omnem naturam mundi, et mundalium sive coelestium rerum facillime hoc posset admiranda potentia Creatoris, sicut manifeste in libris Machabaeorum. Quidam sancti viri contra adversarios suos dimicaturi dixisse leguntur: Nos autem in omnipotenti Deo qui potest et istos contrarios venientes, et universum mundum uno nutu delere, confidimus."
+            }
+          ]
+        }
+      ]
+    }
+  }
 }
