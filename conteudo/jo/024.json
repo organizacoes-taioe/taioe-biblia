@@ -1,0 +1,43 @@
+{
+ "livro": "jo",
+ "cap": 24,
+ "estado": "em preparo",
+ "atualizado": "2026-12-23",
+ "trechos": [
+  {"id": "1", "titulo": "Jó: a sorte dos oprimidos", "de": 1},
+  {"id": "2", "titulo": "Jó: os que se rebelam contra a luz", "de": 13}
+ ],
+ "texto": [
+  {"s": "Jó: a sorte dos oprimidos"},
+  {"v": 1, "l": ["Por que o Todo-Poderoso não marca os tempos,", "e os que o conhecem não veem os seus dias?"]},
+  {"v": 2, "l": ["Há quem mude os marcos das divisas,", "quem roube rebanhos e os leve a pastar."], "np": 1},
+  {"v": 3, "l": ["Levam o jumento dos órfãos", "e tomam como penhor o boi da viúva."]},
+  {"v": 4, "l": ["Empurram os pobres para fora do caminho,", "e os humildes da terra têm de esconder-se todos."]},
+  {"v": 5, "l": ["Como jumentos selvagens no deserto,", "saem para o seu trabalho,", "à procura de comida;", "a estepe lhes dá o pão para os filhos."]},
+  {"v": 6, "l": ["Ceifam no campo que não é deles", "e rebuscam na vinha do ímpio."]},
+  {"v": 7, "l": ["Passam a noite nus, sem roupa,", "sem cobertor contra o frio."]},
+  {"v": 8, "l": ["A chuva das montanhas os encharca,", "e, sem abrigo, abraçam-se às rochas."]},
+  {"v": 9, "l": ["Arrancam o órfão do seio materno", "e tomam o pobre como penhor."]},
+  {"v": 10, "l": ["Andam nus, sem roupa,", "e carregam os feixes passando fome."]},
+  {"v": 11, "l": ["Entre os muros espremem o azeite,", "pisam as uvas nos lagares e passam sede."]},
+  {"v": 12, "l": ["Da cidade gemem os homens,", "e a alma dos feridos clama por socorro;", "mas Deus não leva em conta a infâmia."]},
+  {"s": "Jó: os que se rebelam contra a luz"},
+  {"v": 13, "l": ["Há os que se rebelam contra a luz;", "não conhecem os seus caminhos", "nem permanecem nas suas veredas."]},
+  {"v": 14, "l": ["De madrugada se levanta o assassino,", "mata o pobre e o necessitado;", "de noite age como ladrão."]},
+  {"v": 15, "l": ["O olho do adúltero espera o crepúsculo,", "dizendo: Nenhum olho me verá;", "e disfarça o rosto."]},
+  {"v": 16, "l": ["No escuro arrombam as casas;", "de dia se trancam e não conhecem a luz."]},
+  {"v": 17, "l": ["Para todos eles, a manhã é sombra da morte,", "pois estão acostumados aos terrores das trevas."]},
+  {"v": 18, "l": ["Ele é leve sobre a face das águas;", "maldita é a parte deles na terra;", "já não volta pelo caminho das vinhas."], "np": 1},
+  {"v": 19, "l": ["Como a seca e o calor consomem a água da neve,", "assim a morada dos mortos consome os que pecaram."]},
+  {"v": 20, "l": ["O seio materno o esquece,", "os vermes se deliciam com ele;", "ninguém mais se lembra dele,", "e a iniquidade é quebrada como uma árvore."]},
+  {"v": 21, "l": ["Ele maltratava a estéril que não dá à luz", "e não fazia bem à viúva."]},
+  {"v": 22, "l": ["Mas Deus, com a sua força, arrasta os poderosos;", "quando ele se levanta, o ímpio já não conta com a vida."]},
+  {"v": 23, "l": ["Deus lhe dá segurança, e ele se apoia nela;", "mas os olhos de Deus vigiam os seus caminhos."]},
+  {"v": 24, "l": ["Elevam-se por um momento, e já não existem;", "são abatidos, recolhidos como todos,", "e cortados como a ponta das espigas."]},
+  {"v": 25, "l": ["Se não é assim, quem me provará que minto", "e reduzirá a nada as minhas palavras?"], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 18, "texto": "Nos versículos 18–24, Jó parece dizer o contrário do que vinha dizendo; muitos entendem que ele repete aqui as palavras dos amigos, para responder no versículo 25.", "origem": "revista do projeto antigo (2026-12-23): sem as variantes; resolve o estranhamento do leitor"}
+ ],
+ "comentarios": {}
+}

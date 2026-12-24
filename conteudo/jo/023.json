@@ -1,0 +1,31 @@
+{
+ "livro": "jo",
+ "cap": 23,
+ "estado": "em preparo",
+ "atualizado": "2026-12-23",
+ "trechos": [
+  {"id": "1", "titulo": "Jó: quem me dera encontrar a Deus", "de": 1}
+ ],
+ "texto": [
+  {"s": "Jó: quem me dera encontrar a Deus"},
+  {"v": 1, "t": "Jó tomou a palavra e disse:"},
+  {"v": 2, "l": ["Ainda hoje a minha queixa é amarga;", "a minha mão pesa sobre os meus gemidos."], "np": 1},
+  {"v": 3, "l": ["Quem me dera saber onde encontrá-lo,", "e chegar até a sua morada!"]},
+  {"v": 4, "l": ["Exporia diante dele a minha causa", "e encheria a boca de argumentos;"]},
+  {"v": 5, "l": ["saberia as palavras com que me responderia", "e compreenderia o que me diria."]},
+  {"v": 6, "l": ["Discutiria comigo com toda a sua força?", "Não! Ele me daria atenção."]},
+  {"v": 7, "l": ["Ali um homem reto poderia argumentar com ele,", "e eu me livraria para sempre do meu juiz."]},
+  {"v": 8, "l": ["Mas, se vou para o oriente, ele não está lá;", "se vou para o ocidente, não o percebo;"], "np": 1},
+  {"v": 9, "l": ["se vou para o norte, não o alcanço;", "se me volto para o sul, não o vejo."]},
+  {"v": 10, "l": ["Mas ele conhece o meu caminho;", "se me puser à prova, sairei como o ouro."]},
+  {"v": 11, "l": ["O meu pé seguiu os seus passos;", "guardei o seu caminho sem me desviar."]},
+  {"v": 12, "l": ["Não me afastei dos mandamentos dos seus lábios;", "guardei as palavras da sua boca mais do que o meu sustento."]},
+  {"v": 13, "l": ["Mas ele é único, e quem o fará voltar atrás?", "O que ele deseja, isso faz."], "np": 1},
+  {"v": 14, "l": ["Ele cumprirá o que decidiu a meu respeito,", "e tem muitos outros planos como esse."]},
+  {"v": 15, "l": ["Por isso me apavoro diante dele;", "quando penso nisso, tenho medo dele."]},
+  {"v": 16, "l": ["Deus fez desfalecer o meu coração,", "o Todo-Poderoso me encheu de pavor."]},
+  {"v": 17, "l": ["Pois não foram as trevas que me aniquilaram,", "nem a escuridão que me cobre o rosto."]}
+ ],
+ "notas": [],
+ "comentarios": {}
+}

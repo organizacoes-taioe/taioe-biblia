@@ -1,0 +1,20 @@
+{
+ "livro": "jo",
+ "cap": 25,
+ "estado": "em preparo",
+ "atualizado": "2026-12-23",
+ "trechos": [
+  {"id": "1", "titulo": "Terceiro discurso de Baldad", "de": 1}
+ ],
+ "texto": [
+  {"s": "Terceiro discurso de Baldad"},
+  {"v": 1, "t": "Então Baldad, o suíta, tomou a palavra e disse:"},
+  {"v": 2, "l": ["A ele pertencem o domínio e o temor;", "ele estabelece a paz nas suas alturas."], "np": 1},
+  {"v": 3, "l": ["Quem pode contar as suas tropas?", "Sobre quem não se levanta a sua luz?"]},
+  {"v": 4, "l": ["Como pode o homem ser justo diante de Deus?", "Como pode ser puro o nascido de mulher?"]},
+  {"v": 5, "l": ["Se até a lua não tem brilho", "e as estrelas não são puras aos seus olhos,"]},
+  {"v": 6, "l": ["quanto menos o homem, essa larva,", "o filho do homem, esse verme!"]}
+ ],
+ "notas": [],
+ "comentarios": {}
+}

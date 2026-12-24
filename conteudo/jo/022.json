@@ -1,0 +1,48 @@
+{
+ "livro": "jo",
+ "cap": 22,
+ "estado": "em preparo",
+ "atualizado": "2026-12-23",
+ "trechos": [
+  {"id": "1", "titulo": "Terceiro discurso de Elifaz", "de": 1},
+  {"id": "2", "titulo": "Elifaz: reconcilia-te com Deus", "de": 21}
+ ],
+ "texto": [
+  {"s": "Terceiro discurso de Elifaz"},
+  {"v": 1, "t": "Então Elifaz, o temanita, tomou a palavra e disse:"},
+  {"v": 2, "l": ["Pode o homem ser útil a Deus?", "O sábio só é útil a si mesmo."], "np": 1},
+  {"v": 3, "l": ["Que interesse tem o Todo-Poderoso em que sejas justo?", "Que lucra ele se o teu caminho for íntegro?"]},
+  {"v": 4, "l": ["É pela tua piedade que ele te repreende", "e entra em juízo contigo?"]},
+  {"v": 5, "l": ["Não é antes pela tua grande maldade", "e pelas tuas culpas sem fim?"]},
+  {"v": 6, "l": ["Exigias penhores dos teus irmãos sem motivo", "e despojavas os nus das suas roupas."], "np": 1},
+  {"v": 7, "l": ["Não davas água ao cansado", "e recusavas pão ao faminto."]},
+  {"v": 8, "l": ["A terra era do homem de braço forte,", "e nela morava o privilegiado."]},
+  {"v": 9, "l": ["Despedias as viúvas de mãos vazias", "e os braços dos órfãos eram quebrados."]},
+  {"v": 10, "l": ["Por isso estás cercado de laços,", "e um terror repentino te apavora;"]},
+  {"v": 11, "l": ["ou as trevas te impedem de ver,", "e a enchente das águas te cobre."]},
+  {"v": 12, "l": ["Não está Deus no alto dos céus?", "Olha as estrelas mais altas: como estão elevadas!"], "np": 1},
+  {"v": 13, "l": ["E tu dizes: Que sabe Deus?", "Pode ele julgar através da nuvem escura?"]},
+  {"v": 14, "l": ["As nuvens o encobrem, e ele não vê;", "passeia pela abóbada do céu."]},
+  {"v": 15, "l": ["Queres seguir o caminho antigo", "que os homens perversos trilharam?"], "np": 1},
+  {"v": 16, "l": ["Foram arrebatados antes do tempo,", "e um rio levou os seus alicerces."]},
+  {"v": 17, "l": ["Eles diziam a Deus: Afasta-te de nós!", "E que lhes poderia fazer o Todo-Poderoso?"]},
+  {"v": 18, "l": ["E, no entanto, era ele que enchia de bens as suas casas.", "Longe de mim o conselho dos ímpios!"]},
+  {"v": 19, "l": ["Os justos veem isso e se alegram,", "e o inocente zomba deles:"]},
+  {"v": 20, "l": ["Certamente foram destruídos os nossos adversários,", "e o fogo devorou o que deles restava!"]},
+  {"s": "Elifaz: reconcilia-te com Deus"},
+  {"v": 21, "l": ["Reconcilia-te com Deus e fica em paz;", "assim te virá a felicidade."]},
+  {"v": 22, "l": ["Recebe da sua boca a instrução", "e guarda as suas palavras no teu coração."]},
+  {"v": 23, "l": ["Se voltares ao Todo-Poderoso, serás restaurado;", "afasta a injustiça da tua tenda."]},
+  {"v": 24, "l": ["Lança ao pó o teu ouro,", "e o ouro de Ofir às pedras das torrentes,"]},
+  {"v": 25, "l": ["e o Todo-Poderoso será o teu ouro,", "a tua prata amontoada."]},
+  {"v": 26, "l": ["Então te deleitarás no Todo-Poderoso", "e levantarás para Deus o teu rosto."], "np": 1},
+  {"v": 27, "l": ["Rezarás a ele, e ele te ouvirá,", "e cumprirás os teus votos."]},
+  {"v": 28, "l": ["O que decidires se realizará,", "e a luz brilhará nos teus caminhos."]},
+  {"v": 29, "l": ["Quando os outros forem abatidos, dirás: Levantai-vos!", "E ele salva quem tem os olhos baixos."]},
+  {"v": 30, "l": ["Ele livra até quem não é inocente;", "será livrado pela pureza das tuas mãos."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 24, "apos": "Ofir", "texto": "Região distante, de onde vinha o ouro mais fino.", "origem": "nova (2026-12-23): lugar pouco conhecido"}
+ ],
+ "comentarios": {}
+}
