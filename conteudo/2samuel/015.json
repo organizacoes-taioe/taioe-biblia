@@ -2,7 +2,7 @@
  "livro": "2samuel",
  "cap": 15,
  "estado": "em revisão",
- "atualizado": "2026-12-13",
+ "atualizado": "2026-12-24",
  "trechos": [
   {"id": "1", "titulo": "A conspiração de Absalão", "de": 1},
   {"id": "2", "titulo": "A fuga de Davi", "de": 13},
@@ -30,7 +30,7 @@
   {"v": 17, "t": "O rei saiu, e todo o povo atrás dele, e pararam na última casa da cidade."},
   {"v": 18, "t": "Todos os seus servos passavam ao seu lado; e todos os cereteus e feleteus, e todos os geteus, seiscentos homens que o tinham seguido desde Gat, desfilavam diante do rei."},
   {"v": 19, "t": "O rei disse a Etai, o geteu: Por que vens tu também conosco? Volta e fica com o rei, porque és estrangeiro e exilado da tua terra.", "np": 1},
-  {"v": 20, "t": "Chegaste ontem, e hoje te faria andar errante conosco, quando eu mesmo vou sem saber para onde? Volta e leva contigo os teus irmãos. Bondade e fidelidade sejam contigo!"},
+  {"v": 20, "t": "Chegaste ontem, e hoje te faria andar errante conosco, quando eu mesmo vou sem saber para onde? Volta e leva contigo os teus irmãos. Misericórdia e fidelidade sejam contigo!"},
   {"v": 21, "t": "Etai respondeu ao rei: Pela vida do Senhor e pela vida do rei, meu senhor: onde estiver o rei, meu senhor, para a morte ou para a vida, lá estará o teu servo."},
   {"v": 22, "t": "Davi disse a Etai: Então vem e passa. E Etai, o geteu, passou com todos os seus homens e todas as crianças que estavam com ele."},
   {"v": 23, "t": "Toda a terra chorava em alta voz, enquanto todo o povo passava. O rei atravessou a torrente do Cedron, e todo o povo seguia em direção ao deserto."},
@@ -128,19 +128,5 @@
     }
    ]
   }
- },
- "revisao": {
-  "escolhas": [
-   {
-    "id": "quarenta-anos",
-    "ref": "2Sm 15,7",
-    "titulo": "«Ao fim de quarenta anos» ou «Ao fim de quatro anos»?",
-    "contexto": "O hebraico diz «ao fim de quarenta anos», número que não cabe na história (Absalão voltara havia dois anos, 14,28, e Davi reinou quarenta anos ao todo). Alguns manuscritos gregos, a versão siríaca, Flávio Josefo e a Nova Vulgata leem «quatro anos». O nosso texto segue o hebraico, como em 1Sm 13,1.",
-    "opcoes": [
-     {"id": "a", "texto": "«Ao fim de quarenta anos»", "nota": "O hebraico como chegou até nós.", "recomendada": true},
-     {"id": "b", "texto": "«Ao fim de quatro anos»", "nota": "O número das versões antigas e da Nova Vulgata; o leitor não tropeça na conta."}
-    ]
-   }
-  ]
  }
 }

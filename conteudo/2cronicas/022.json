@@ -2,7 +2,7 @@
  "livro": "2cronicas",
  "cap": 22,
  "estado": "em revisão",
- "atualizado": "2026-12-18",
+ "atualizado": "2026-12-24",
  "trechos": [
   {"id": "1", "titulo": "Ocozias, rei de Judá", "de": 1},
   {"id": "2", "titulo": "A morte de Ocozias", "de": 7},
@@ -55,19 +55,5 @@
     }
    ]
   }
- },
- "revisao": {
-  "escolhas": [
-   {
-    "id": "quarenta-e-dois-anos",
-    "ref": "2Cr 22,2",
-    "titulo": "«Quarenta e dois anos» ou «vinte e dois anos»?",
-    "contexto": "O hebraico diz que Ocozias tinha «quarenta e dois anos» quando começou a reinar, número que não cabe na história (o seu pai Jorão morreu com quarenta, 21,20). 2Rs 8,26, parte da versão grega e a Nova Vulgata dizem «vinte e dois». O nosso texto segue o hebraico, como em 2Sm 15,7 e 24,13.",
-    "opcoes": [
-     {"id": "a", "texto": "«Quarenta e dois anos»", "nota": "O hebraico como chegou até nós.", "recomendada": true},
-     {"id": "b", "texto": "«Vinte e dois anos»", "nota": "O número de 2 Reis 8,26, de parte da versão grega e da Nova Vulgata; o leitor não tropeça na conta."}
-    ]
-   }
-  ]
  }
 }

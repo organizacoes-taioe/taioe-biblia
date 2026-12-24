@@ -448,13 +448,13 @@ Vale para pessoas, povos e lugares, também nos comentários dos Padres.
 | *heleq* / *hevel* (Dt 32,9) | a parte / o lote | | Dt 32 |
 | *merivvot qodesh* (Dt 33,2) | miríades de santos | o hebraico; a partida seguia a correção «Meriba de Cades» | Dt 33 |
 | *hofef alayv* (Dt 33,12) | ele o protege | o hebraico não traz «o Altíssimo», que a partida acrescentava | Dt 33 |
-| *mesharet Moshe* (Js 1,1) | o auxiliar de Moisés | o título de Josué; vale para Ex 24,13; 33,11 e Nm 11,28 | Js 1, a confirmar |
+| *mesharet Moshe* (Js 1,1) | o auxiliar de Moisés | o título de Josué; vale para Ex 24,13; 33,11 e Nm 11,28 | Js 1, aprovado |
 | *hiskil* / *hitsliah* (Js 1,7-8) | prosperar / ser bem-sucedido | «para que prosperes aonde quer que vás», como Dt 29,8; «serás bem-sucedido no teu caminho, e então prosperarás» | Js 1 |
 | *heniah* (Js 1,13.15) | dar descanso | como Dt 3,20 e 12,10 (a partida dizia «repouso») | Js 1 |
 | *ta'arots* / *tehat* (Js 1,9) | apavorar-se / assustar-se | «não te apavores nem te assustes», como Dt 1,21.29 | Js 1 |
 | *halo tsivitikha* (Js 1,9) | Não fui eu que te ordenei? | a partida dizia «Não te mandei eu?» | Js 1 |
 | *yerushá* (Js 1,15) | possessão | «a terra da vossa possessão», como Dt 3,20; *lerishtah* (1,11) «em possessão» | Js 1 |
-| *hesed* entre pessoas (Js 2,12.14) | bondade | «assim como eu vos tratei com bondade»; *hesed ve'emet* «bondade e fidelidade»; o *hesed* de Deus segue «misericórdia» | Js 2, a confirmar |
+| *hesed* entre pessoas (Js 2,12.14) | misericórdia | a mesma palavra do *hesed* de Deus, como a Vulgata, que os Padres comentam: «assim como eu usei de misericórdia convosco»; *hesed ve'emet* «misericórdia e fidelidade»; *'asah hesed 'im* «usar de misericórdia com». Aplicado em 24/12 a Gn 20,13; 21,23; 24,12.14.27.49; 39,21; 40,14; 47,29; Js 2,12.14; Jz 1,24; 8,35; Rt 1,8; 3,10; 1Sm 15,6; 20,8.14.15; 2Sm 2,5.6; 9,1.3.7; 10,2; 15,20; 1Rs 2,7; 20,31; 1Cr 19,2; 2Cr 24,22; Jó 6,14. Ficam como estão, pelo sentido: «leal», «lealdade» (2Sm 3,8; 16,17), «benevolência», «favor» (Est 2,9.17; Esd 7,28; 9,9), «obras de piedade» (2Cr 32,32; 35,26; Ne 13,14) | Js 2, aprovado (opção b, 24/12) |
 | *heheramtem* (Js 2,10) | votar ao anátema | «Seon e Og, que votastes ao anátema», como Dt 2,34 e 3,6 (a partida dizia «ao extermínio») | Js 2 |
 | *namog* / *nimmas levav* (Js 2,9.11.24) | desfalecer / o coração desfaleceu | o mesmo nos vv. 9 e 24, a fala de Raab e a dos espiões | Js 2 |
 | *elohim bashamayim mimma'al ve'al-ha'arets mittahat* (Js 2,11) | Deus em cima no céu e embaixo na terra | como Dt 4,39, de onde vem a fala | Js 2 |

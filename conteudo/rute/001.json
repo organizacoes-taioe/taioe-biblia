@@ -2,7 +2,7 @@
  "livro": "rute",
  "cap": 1,
  "estado": "em revisão",
- "atualizado": "2026-12-10",
+ "atualizado": "2026-12-24",
  "trechos": [
   {"id": "1", "titulo": "Noemi em Moab", "de": 1},
   {"id": "2", "titulo": "Rute fica com Noemi", "de": 6},
@@ -18,7 +18,7 @@
   {"s": "Rute fica com Noemi"},
   {"v": 6, "t": "Então ela se levantou com as suas noras para voltar dos campos de Moab, porque ouvira dizer nos campos de Moab que o Senhor visitara o seu povo, dando-lhe pão."},
   {"v": 7, "t": "Saiu, pois, do lugar onde estivera, com as suas duas noras, e puseram-se a caminho para voltar à terra de Judá."},
-  {"v": 8, "t": "Noemi disse às suas duas noras: Ide, voltai cada uma para a casa de sua mãe. Que o Senhor use de misericórdia para convosco, como vós usastes de bondade para com os que morreram e para comigo."},
+  {"v": 8, "t": "Noemi disse às suas duas noras: Ide, voltai cada uma para a casa de sua mãe. Que o Senhor use de misericórdia para convosco, como vós usastes de misericórdia para com os que morreram e para comigo."},
   {"v": 9, "t": "O Senhor vos conceda encontrar repouso, cada uma na casa de um marido. E beijou-as; mas elas levantaram a voz e choraram,"},
   {"v": 10, "t": "e disseram-lhe: Não, iremos contigo para o teu povo."},
   {"v": 11, "t": "Noemi respondeu: Voltai, minhas filhas; por que haveis de vir comigo? Tenho eu ainda filhos no ventre, que possam ser vossos maridos?"},
@@ -70,7 +70,7 @@
    "temas": [
     {
      "id": "mortos",
-     "titulo": "A bondade com os mortos: as noras fiéis aos maridos falecidos",
+     "titulo": "A misericórdia com os mortos: as noras fiéis aos maridos falecidos",
      "versiculos": [8, 14, 16, 17],
      "itens": [
       {"id": "lapide-rt-1-8-misericordia-com-os-mortos", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentários a toda a Sagrada Escritura, sobre o livro de Rute (Commentaria in Scripturam Sacram, In librum Ruth)", "passagem": "Rt 1, 8 (Lyon, Pelagaud, t. II (OCR do archive.org, conferido pelo texto, não pela imagem))", "texto": "«“Que o Senhor use de misericórdia convosco, como vós usastes com os mortos e comigo.” Enquanto viviam, tratastes os vossos maridos mortos (que eram meus filhos) com o respeito e o amor devidos; depois de mortos, sepultastes-os com decência, chorastes por eles, guardastes a sua memória, honrastes-os, e por causa deles permanecestes viúvas aqui comigo, sustentando-me, cuidando de mim, ajudando-me. […] Com muito mais razão os amigos fiéis mostram misericórdia aos defuntos quando rezam e oferecem o sacrifício pelas suas almas, como fez santo Ambrósio pelo imperador Teodósio, segundo ele mesmo narra no discurso sobre a morte dele.»", "link": "https://archive.org/details/commentariainscr02lapi", "original": "Faciat vobiscum Dominus misericordiam, sicut fecistis cum mortuis et mecum. [...] mortuos enim maritos vestros (qui mei erant filii), dum viverent, coluistis ea observantia et amore, qua par est; mortuos vero decenter sepelistis, luxistis, memoria conservastis, celebrastis, et in eorum gratiam viduae huc usque mecum permansistis, me alendo, fovendo, juvando. [...] Multo magis fideles amici defunctis exhibent misericordiam, cum pro animabus eorum orant et sacrificant, uti fecit S. Ambrosius Theodosio Imperatori, sicut ipse narrat Orat. de obitu ejus."},
