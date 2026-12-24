@@ -2,12 +2,12 @@
  "livro": "jo",
  "cap": 7,
  "estado": "em revisão",
- "atualizado": "2026-12-23",
+ "atualizado": "2026-12-24",
  "trechos": [
-  {"id": "1", "titulo": "Jó: a vida do homem é um serviço duro", "de": 1}
+  {"id": "1", "titulo": "Jó: a vida do homem é uma luta", "de": 1}
  ],
  "texto": [
-  {"s": "Jó: a vida do homem é um serviço duro"},
+  {"s": "Jó: a vida do homem é uma luta"},
   {"v": 1, "l": ["Não é uma luta a vida do homem sobre a terra?", "Não são os seus dias como os de um trabalhador assalariado?"]},
   {"v": 2, "l": ["Como o escravo suspira pela sombra,", "como o assalariado espera o seu salário,"]},
   {"v": 3, "l": ["assim me couberam meses de ilusão,", "e noites de sofrimento me foram destinadas."]},
@@ -88,20 +88,5 @@
     }
    ]
   }
- },
- "revisao": {
-  "escolhas": [
-   {
-    "id": "uma-luta",
-    "ref": "Jó 7,1",
-    "titulo": "«Não é uma luta a vida do homem» ou «um serviço duro»?",
-    "contexto": "O hebraico *tsava* é o serviço militar, a campanha do soldado, e por extensão um trabalho duro e imposto. A Vulgata traduz «militia» e o grego «provação»; os Padres e São Josemaria leem aqui a vida como combate. A tradução de partida dizia «um serviço duro»; o lecionário do 5.º domingo do Tempo Comum (ano B), «uma luta».",
-    "opcoes": [
-     {"id": "a", "texto": "«Não é uma luta a vida do homem sobre a terra?»", "nota": "Como o lecionário; guarda a ideia de combate que os comentários desenvolvem.", "recomendada": true},
-     {"id": "b", "texto": "«Não é um serviço duro a vida do homem sobre a terra?»", "nota": "A tradução de partida; guarda a ideia de trabalho imposto, que o versículo 2 continua (o escravo, o assalariado)."},
-     {"id": "c", "texto": "«Não é um serviço militar a vida do homem sobre a terra?»", "nota": "O sentido próprio da palavra hebraica."}
-    ]
-   }
-  ]
  }
 }
