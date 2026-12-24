@@ -2,7 +2,7 @@
  "livro": "2samuel",
  "cap": 21,
  "estado": "em revisão",
- "atualizado": "2026-12-13",
+ "atualizado": "2026-12-24",
  "trechos": [
   {"id": "1", "titulo": "A vingança dos gabaonitas", "de": 1},
   {"id": "2", "titulo": "A piedade de Resfa", "de": 10},
@@ -81,19 +81,5 @@
     }
    ]
   }
- },
- "revisao": {
-  "escolhas": [
-   {
-    "id": "merob-micol",
-    "ref": "2Sm 21,8",
-    "titulo": "«Merob» ou «Micol»?",
-    "contexto": "O hebraico diz «os cinco filhos que Micol, filha de Saul, tinha dado a Adriel». Mas foi Merob, a irmã mais velha, que Saul deu a Adriel (1Sm 18,19), e Micol não teve filhos (2Sm 6,23). Dois manuscritos hebraicos, parte da tradição grega e a Nova Vulgata leem «Merob». A regra é seguir o original; aqui o original parece ter trocado o nome.",
-    "opcoes": [
-     {"id": "a", "texto": "«Merob»", "nota": "O nome que a própria história de 1Sm 18,19 pede, com a Nova Vulgata.", "recomendada": true},
-     {"id": "b", "texto": "«Micol»", "nota": "O hebraico como chegou até nós; o leitor tropeça em 2Sm 6,23."}
-    ]
-   }
-  ]
  }
 }

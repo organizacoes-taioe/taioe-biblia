@@ -2,7 +2,7 @@
  "livro": "josue",
  "cap": 1,
  "estado": "em revisão",
- "atualizado": "2026-11-28",
+ "atualizado": "2026-12-24",
  "trechos": [
   {"id": "1", "titulo": "O Senhor encarrega Josué", "de": 1},
   {"id": "2", "titulo": "Josué manda preparar a travessia", "de": 10},
@@ -194,20 +194,5 @@
     }
    ]
   }
- },
- "revisao": {
-  "escolhas": [
-   {
-    "id": "mesharet",
-    "ref": "Js 1,1",
-    "titulo": "*Mesharet Moshe*: «o auxiliar de Moisés», «o servidor» ou «o ajudante»?",
-    "contexto": "O hebraico é quem serve de perto a um chefe, e é o título de Josué antes de suceder a Moisés. A Vulgata diz *minister Moysi*, e os Padres comentam a palavra (Teodoreto pergunta por que «ministro»; Ambrósio vê nele o discípulo). O projeto antigo dizia «auxiliar» aqui e «ajudante» em Ex 33,11. A escolha vale também para Ex 24,13; 33,11 e Nm 11,28.",
-    "opcoes": [
-     {"id": "a", "texto": "«o auxiliar de Moisés»", "nota": "Diz bem o encargo de quem ajuda o chefe, sem parecer criado.", "recomendada": true},
-     {"id": "b", "texto": "«o servidor de Moisés»", "nota": "Guarda o verbo «servir», mais perto do *minister* que os Padres comentam; fica perto de «servo» (Moisés, servo do Senhor), que é outra palavra."},
-     {"id": "c", "texto": "«o ajudante de Moisés»", "nota": "Como Ex 33,11 no projeto antigo; soa mais modesto."}
-    ]
-   }
-  ]
  }
 }

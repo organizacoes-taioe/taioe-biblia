@@ -2,7 +2,7 @@
  "livro": "1reis",
  "cap": 17,
  "estado": "em revisão",
- "atualizado": "2026-12-14",
+ "atualizado": "2026-12-24",
  "trechos": [
   {"id": "1", "titulo": "Elias anuncia a seca", "de": 1},
   {"id": "2", "titulo": "A viúva de Sarepta", "de": 7},
@@ -144,19 +144,5 @@
     }
    ]
   }
- },
- "revisao": {
-  "escolhas": [
-   {
-    "id": "diante-de-quem-estou",
-    "ref": "1Rs 17,1",
-    "titulo": "«Diante de quem estou» ou «a quem sirvo»?",
-    "contexto": "O hebraico diz, à letra, «diante de quem estou de pé» (também em 18,15, e Eliseu em 2Rs 3,14; 5,16): é a postura do servo diante do seu senhor. O projeto antigo dava «a quem sirvo»; a Vulgata, «in cuius conspectu sto», e os Padres comentam a presença de Deus diante de quem o profeta vive (é também o lema do Carmelo). O nosso texto leva a recomendada nos dois versículos.",
-    "opcoes": [
-     {"id": "a", "texto": "«Pela vida do Senhor, Deus de Israel, diante de quem estou»", "nota": "A letra do hebraico, que os comentários seguem.", "recomendada": true},
-     {"id": "b", "texto": "«Pela vida do Senhor, Deus de Israel, a quem sirvo»", "nota": "O sentido da expressão, em palavras de hoje."}
-    ]
-   }
-  ]
  }
 }

@@ -2,7 +2,7 @@
  "livro": "2samuel",
  "cap": 24,
  "estado": "em revisão",
- "atualizado": "2026-12-13",
+ "atualizado": "2026-12-24",
  "trechos": [
   {"id": "1", "titulo": "O recenseamento do povo", "de": 1},
   {"id": "2", "titulo": "A peste", "de": 10},
@@ -132,19 +132,5 @@
     }
    ]
   }
- },
- "revisao": {
-  "escolhas": [
-   {
-    "id": "sete-anos-fome",
-    "ref": "2Sm 24,13",
-    "titulo": "«Sete anos de fome» ou «três anos de fome»?",
-    "contexto": "O hebraico diz «sete anos de fome». A versão grega, 1Cr 21,12 e a Nova Vulgata dizem «três anos», que faz par com os três meses de fuga e os três dias de peste. O nosso texto segue o hebraico, como em 2Sm 15,7.",
-    "opcoes": [
-     {"id": "a", "texto": "«Sete anos de fome»", "nota": "O hebraico como chegou até nós.", "recomendada": true},
-     {"id": "b", "texto": "«Três anos de fome»", "nota": "O número da versão grega, das Crônicas e da Nova Vulgata, em paralelo com os três meses e os três dias."}
-    ]
-   }
-  ]
  }
 }

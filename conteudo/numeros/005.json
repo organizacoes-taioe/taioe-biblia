@@ -2,7 +2,7 @@
  "livro": "numeros",
  "cap": 5,
  "estado": "em revisão",
- "atualizado": "2026-11-30",
+ "atualizado": "2026-12-24",
  "trechos": [
   {"id": "1", "titulo": "Os impuros afastados do arraial", "de": 1},
   {"id": "2", "titulo": "A restituição pelo dano", "de": 5},
@@ -47,21 +47,6 @@
  "notas": [
   {"id": "n01", "v": 2, "apos": "impuro", "texto": "Impuro, na Lei, não quer dizer culpado de pecado: é o estado de quem não pode tomar parte no culto até se purificar.", "origem": "trazida de Nm 19,7, aprovada lá, a pedido do Gere (03/11: a nota vai para a primeira vez em que a palavra aparece nesse contexto no livro)", "revista": true}
  ],
- "revisao": {
-  "escolhas": [
-   {
-    "id": "coxa-ventre",
-    "ref": "Nm 5,21.22.27",
-    "titulo": "«Definhar a tua coxa» ou «apodrecer as tuas entranhas»?",
-    "contexto": "O hebraico diz, ao pé da letra, «a tua coxa cair e o teu ventre inchar»; «coxa» é um modo discreto de falar do sexo, e o v. 28 («terá filhos») mostra que a pena é perder a fecundidade. A Vulgata diz «apodrecer a coxa»; a tradução de partida dizia «apodrecer as entranhas», que não está no original.",
-    "opcoes": [
-     {"id": "a", "texto": "«fazendo definhar a tua coxa e inchar o teu ventre» (e o mesmo nos vv. 22 e 27)", "nota": "Fiel ao hebraico, com a mesma discrição.", "recomendada": true},
-     {"id": "b", "texto": "«fazendo apodrecer as tuas entranhas e inchar o teu ventre», como estava", "nota": "Soa mais claro, mas não é o que diz o original."},
-     {"id": "c", "texto": "«tornando-te estéril e fazendo inchar o teu ventre»", "nota": "Diz o sentido, mas perde a imagem do original."}
-    ]
-   }
-  ]
- },
  "comentarios": {
   "1": {
    "temas": [

@@ -2,7 +2,7 @@
  "livro": "2cronicas",
  "cap": 36,
  "estado": "em revisão",
- "atualizado": "2026-12-18",
+ "atualizado": "2026-12-24",
  "trechos": [
   {"id": "1", "titulo": "Os últimos reis de Judá", "de": 1},
   {"id": "2", "titulo": "Sedecias e a infidelidade do povo", "de": 11},
@@ -74,19 +74,5 @@
     }
    ]
   }
- },
- "revisao": {
-  "escolhas": [
-   {
-    "id": "oito-anos",
-    "ref": "2Cr 36,9",
-    "titulo": "«Oito anos» ou «dezoito anos»?",
-    "contexto": "O hebraico diz que Joaquin tinha «oito anos» quando começou a reinar. 2Rs 24,8, parte da versão grega e a Nova Vulgata dizem «dezoito», o que cabe melhor na história (ele já tinha mulheres, 2Rs 24,15). O nosso texto segue o hebraico, como em 2Cr 22,2.",
-    "opcoes": [
-     {"id": "a", "texto": "«Oito anos»", "nota": "O hebraico como chegou até nós.", "recomendada": true},
-     {"id": "b", "texto": "«Dezoito anos»", "nota": "O número de 2 Reis 24,8, de parte da versão grega e da Nova Vulgata."}
-    ]
-   }
-  ]
  }
 }

@@ -2,7 +2,7 @@
  "livro": "1samuel",
  "cap": 6,
  "estado": "em revisão",
- "atualizado": "2026-12-10",
+ "atualizado": "2026-12-24",
  "trechos": [
   {"id": "1", "titulo": "A arca devolvida pelos filisteus", "de": 1},
   {"id": "2", "titulo": "A arca em Bet-Sames", "de": 13}
@@ -85,19 +85,5 @@
     }
    ]
   }
- },
- "revisao": {
-  "escolhas": [
-   {
-    "id": "setenta-cinquenta-mil",
-    "ref": "1Sm 6,19",
-    "titulo": "«Setenta homens, cinquenta mil homens» ou só «setenta homens»?",
-    "contexto": "O hebraico diz, um número atrás do outro, «feriu do povo setenta homens, cinquenta mil homens». O «cinquenta mil» falta em alguns manuscritos hebraicos e na paráfrase de Flávio Josefo, e muitos o têm por um acréscimo antigo. A Bíblia grega, a Vulgata e a Nova Vulgata trazem os dois números (a grega e a Nova Vulgata põem a culpa nos «filhos de Jeconias»; o nosso texto segue o hebraico: «porque olharam para a arca do Senhor»).",
-    "opcoes": [
-     {"id": "a", "texto": "«feriu do povo setenta homens, cinquenta mil homens»", "nota": "O hebraico como chegou até nós, com os dois números.", "recomendada": true},
-     {"id": "b", "texto": "«feriu do povo setenta homens»", "nota": "Sem o número que parece acrescentado; o leitor não tropeça na conta."}
-    ]
-   }
-  ]
  }
 }

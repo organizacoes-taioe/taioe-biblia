@@ -2,7 +2,7 @@
  "livro": "josue",
  "cap": 2,
  "estado": "em revisão",
- "atualizado": "2026-11-28",
+ "atualizado": "2026-12-24",
  "trechos": [
   {"id": "1", "titulo": "Raab esconde os espiões", "de": 1},
   {"id": "2", "titulo": "A confissão de Raab e o juramento", "de": 8},
@@ -22,9 +22,9 @@
   {"v": 9, "t": "e disse aos homens: Sei que o Senhor vos deu esta terra, que o terror de vós caiu sobre nós, e que todos os habitantes da terra desfalecem diante de vós."},
   {"v": 10, "t": "Pois ouvimos como o Senhor secou as águas do mar Vermelho diante de vós, quando saístes do Egito, e o que fizestes aos dois reis dos amorreus do outro lado do Jordão, a Seon e a Og, que votastes ao anátema."},
   {"v": 11, "t": "Ao ouvirmos isso, o nosso coração desfaleceu, e ninguém mais tem ânimo diante de vós, porque o Senhor vosso Deus é Deus em cima no céu e embaixo na terra."},
-  {"v": 12, "t": "Agora, pois, jurai-me pelo Senhor que, assim como eu vos tratei com bondade, também vós tratareis com bondade a casa de meu pai; e dai-me um sinal seguro"},
+  {"v": 12, "t": "Agora, pois, jurai-me pelo Senhor que, assim como eu usei de misericórdia convosco, também vós usareis de misericórdia com a casa de meu pai; e dai-me um sinal seguro"},
   {"v": 13, "t": "de que deixareis com vida meu pai e minha mãe, meus irmãos e minhas irmãs, e tudo o que é deles, e nos livrareis da morte."},
-  {"v": 14, "t": "Os homens lhe responderam: A nossa vida responde pela vossa até a morte, contanto que não divulgueis este nosso assunto; e, quando o Senhor nos der a terra, usaremos contigo de bondade e de fidelidade."},
+  {"v": 14, "t": "Os homens lhe responderam: A nossa vida responde pela vossa até a morte, contanto que não divulgueis este nosso assunto; e, quando o Senhor nos der a terra, usaremos contigo de misericórdia e de fidelidade."},
   {"s": "O cordão escarlate"},
   {"v": 15, "t": "Então ela os desceu com uma corda pela janela, porque a sua casa ficava na parede da muralha, e ela morava na muralha."},
   {"v": 16, "t": "E disse-lhes: Ide para a montanha, para que os perseguidores não vos encontrem; escondei-vos ali três dias, até que eles voltem; depois seguireis o vosso caminho."},
@@ -126,12 +126,12 @@
     },
     {
      "id": "hospitalidade",
-     "titulo": "«Assim como eu vos tratei com bondade»: a hospitalidade que salva Raab e os seus",
+     "titulo": "«Assim como eu usei de misericórdia convosco»: a hospitalidade que salva Raab e os seus",
      "versiculos": [12, 13, 14],
      "itens": [
       {"id": "beda-tg2-25-raab-justificada-pela-hospitalidade", "autor": "São Beda, o Venerável", "sobre": "monge (c. 673–735), Doutor da Igreja", "obra": "Comentário à Carta de Tiago (Super epistolas catholicas, In Iacobi epistolam)", "passagem": "sobre Tg 2,25 (Raab de Js 2) (PL 93, 24B–C)", "texto": "«Do mesmo modo, Raab, a prostituta, não foi justificada pelas obras, ao acolher os mensageiros e fazê-los sair por outro caminho?» Para que ninguém alegasse não poder imitar as obras de Abraão, tão grande patriarca (sobretudo porque hoje ninguém é obrigado a oferecer filhos para serem mortos, e o próprio Deus o proíbe nas Escrituras), Tiago acrescenta o exemplo de uma mulher criminosa e estrangeira. Por obras de misericórdia, pelo dever da hospitalidade prestada aos servos de Deus mesmo com risco da própria vida, ela mereceu ser justificada de seus pecados, ser inscrita como cidadã do povo de Israel, ser contada no catálogo da sua estirpe real, ser incluída nas gerações do próprio Senhor e Salvador nosso, que descendem da fonte dos patriarcas, e ser arrancada da ruína da pátria que perecia, cuja infidelidade abandonara.", "link": "https://mlat.uzh.ch/browser/cps_2.Beda.SuEpCa", "original": "Similiter et Raab meretrix nonne ex operibus justificata est, suscipiens nuntios et alia via ejiciens? [...] Ne se causarentur opera tanti patris Abrahae imitari non valere, praesertim cum nullus eos modo cogeret Deo filios offerre perimendos, sed hoc potius ipse per Scripturas Deus fieri prohibeat, addit et mulieris criminosae, mulieris alienigenae, quae tamen per opera misericordiae, per officium hospitalitatis, etiam cum periculo vitae suae Dei famulis exhibitum, justificari a peccatis meruit, Israelitici populi civis ascribi, regalis eorum prosapiae catalogo annumerari, ipsius Domini ac Salvatoris nostri generationibus quae a patriarcharum fonte descendunt inseri, ab excidio patriae pereuntis, cujus perfidiam deseruit, erui."},
       {"id": "tomas-heb11-js2-12-raab-recebeu-em-paz-e-nao-pereceu", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário à Carta aos Hebreus (Super Epistolam ad Hebraeos)", "passagem": "cap. 11, lição 6 (sobre Hb 11,31) (Corpus Thomisticum (ed. Marietti), Super Heb., cap. 11 l. 6 (reportatio vulgata))", "texto": "Por isso diz: «Raab, a prostituta, pela fé, isto é, por meio da fé, tendo recebido os espiões em paz, não pereceu com os incrédulos», que pereceram no corpo; pois os espiões lhe haviam jurado livrá-la, e a toda a casa de seu pai, e assim fizeram. […] E o fato de ter sido livrada por tê-los recebido significa que os que recebem os pregadores do Evangelho são livrados da morte eterna. Mt 10,41: «Quem recebe um profeta, por ser profeta, receberá recompensa de profeta».", "link": "https://www.corpusthomisticum.org/che11.html", "original": "Unde dicit Rahab meretrix, fide , id est, per fidem, recipiens exploratores cum pace, non periit cum incredulis , qui corporaliter perierunt, quia exploratores iuraverant ei ipsam liberare, et omnem domum patris sui, quod et fecerunt. [...] In hoc autem quod ex ipsa receptione ipsorum liberata est designatur quod recipientes praedicatores Evangelii liberantur a morte aeterna. Matth. c. X, 41: qui recipit prophetam in nomine prophetae, mercedem prophetae accipiet ."},
-      {"id": "lapide-js2-14-a-lei-do-anatema-nao-a-alcanca", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Josué (Commentaria in Josue)", "passagem": "cap. 2, sobre o v. 14 (Commentaria in Scripturam Sacram, t. II (Josué a Macabeus), Lyon, Pelagaud, p. 13 (leitura na imagem do archive.org))", "texto": "«A nossa vida responda pela vossa até a morte»: isto é, pereça a nossa vida, pereçamos nós, Deus nos destrua ou a terra se abra sob nós, se os hebreus vos fizerem mal. Pois juram, como Raab havia pedido, com juramento de maldição. […] Sabiam também que a lei de Deus, que manda matar todos os cananeus, não se entende a respeito daquela que tão amigavelmente havia recebido os hebreus e lhes havia aberto o caminho para tantas vitórias em Canaã: assim lhes ditava a equidade. […] «Usaremos contigo de bondade e de fidelidade»: fidelidade, isto é, justiça e lealdade, retribuindo o favor com favor e cumprindo de fato a garantia de salvação que te demos.", "link": "https://archive.org/details/commentariainscr02lapi/page/n20/mode/2up", "original": "Anima nostra sit pro vobis in mortem, hoc est pereat anima nostra, id est, pereamus nos, Deus nos perdat, vel terra nobis dehiscat, si vobis Hebraei nocuerint. Jurant enim, uti petierat Rahab, juramento exsecratorio [...]. Sciebant pariter legem Dei jubentis omnes Chananaeos occidi, non intelligi de ea quae tam amice Hebraeos exceperat, eisque viam in Chananaeam ad tot victorias aperuerat. Hoc enim eis epiikia dictabat; [...] Faciemus in te misericordiam et veritatem, veritatem, id est aequitatem et fidelitatem, ut vertit Vatab. officium scilicet officio reddendo, et fidem salutis quam tibi dedimus reipsa praestando."}
+      {"id": "lapide-js2-14-a-lei-do-anatema-nao-a-alcanca", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Josué (Commentaria in Josue)", "passagem": "cap. 2, sobre o v. 14 (Commentaria in Scripturam Sacram, t. II (Josué a Macabeus), Lyon, Pelagaud, p. 13 (leitura na imagem do archive.org))", "texto": "«A nossa vida responda pela vossa até a morte»: isto é, pereça a nossa vida, pereçamos nós, Deus nos destrua ou a terra se abra sob nós, se os hebreus vos fizerem mal. Pois juram, como Raab havia pedido, com juramento de maldição. […] Sabiam também que a lei de Deus, que manda matar todos os cananeus, não se entende a respeito daquela que tão amigavelmente havia recebido os hebreus e lhes havia aberto o caminho para tantas vitórias em Canaã: assim lhes ditava a equidade. […] «Usaremos contigo de misericórdia e de fidelidade»: fidelidade, isto é, justiça e lealdade, retribuindo o favor com favor e cumprindo de fato a garantia de salvação que te demos.", "link": "https://archive.org/details/commentariainscr02lapi/page/n20/mode/2up", "original": "Anima nostra sit pro vobis in mortem, hoc est pereat anima nostra, id est, pereamus nos, Deus nos perdat, vel terra nobis dehiscat, si vobis Hebraei nocuerint. Jurant enim, uti petierat Rahab, juramento exsecratorio [...]. Sciebant pariter legem Dei jubentis omnes Chananaeos occidi, non intelligi de ea quae tam amice Hebraeos exceperat, eisque viam in Chananaeam ad tot victorias aperuerat. Hoc enim eis epiikia dictabat; [...] Faciemus in te misericordiam et veritatem, veritatem, id est aequitatem et fidelitatem, ut vertit Vatab. officium scilicet officio reddendo, et fidem salutis quam tibi dedimus reipsa praestando."}
      ]
     }
    ]
@@ -180,19 +180,5 @@
     }
    ]
   }
- },
- "revisao": {
-  "escolhas": [
-   {
-    "id": "hesed-entre-pessoas",
-    "ref": "Js 2,12.14",
-    "titulo": "*Hesed* entre pessoas: «bondade» ou «misericórdia»?",
-    "contexto": "Raab diz que tratou os espiões com *hesed* e pede o mesmo para a sua família; eles prometem *hesed ve'emet*. Quando é o *hesed* de Deus, fixamos «misericórdia» (Sl 33). Entre pessoas, o projeto antigo diz «bondade» (Gn 24,12; 40,14; 47,29). A Vulgata e os Padres leem *misericordia* aqui. A escolha vale para o *hesed* entre pessoas na Bíblia inteira (Gn 21,23; 24,49; Jz 1,24; Rt 1,8; 2Sm 9,1…).",
-    "opcoes": [
-     {"id": "a", "texto": "«assim como eu vos tratei com bondade… usaremos contigo de bondade e de fidelidade»", "nota": "O natural entre pessoas, como no Gênesis do projeto antigo.", "recomendada": true},
-     {"id": "b", "texto": "«assim como eu usei de misericórdia convosco… usaremos contigo de misericórdia e de fidelidade»", "nota": "A mesma palavra do *hesed* de Deus, como a Vulgata, que os Padres comentam."}
-    ]
-   }
-  ]
  }
 }
