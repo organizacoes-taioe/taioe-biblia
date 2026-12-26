@@ -1,0 +1,77 @@
+{
+ "livro": "proverbios",
+ "cap": 3,
+ "estado": "em preparo",
+ "atualizado": "2026-12-26",
+ "trechos": [
+  {"id": "1", "titulo": "Confiança no Senhor", "de": 1},
+  {"id": "2", "titulo": "Feliz quem encontra a sabedoria", "de": 13},
+  {"id": "3", "titulo": "Deveres para com o próximo", "de": 27}
+ ],
+ "texto": [
+  {"s": "Confiança no Senhor"},
+  {"v": 1, "l": ["Meu filho, não esqueças o meu ensinamento,", "e que o teu coração guarde os meus mandamentos,"]},
+  {"v": 2, "l": ["pois eles te darão longos dias,", "anos de vida e paz."], "np": 1},
+  {"v": 3, "l": ["Que a misericórdia e a fidelidade não te abandonem:", "ata-as ao teu pescoço,", "escreve-as na tábua do teu coração;"], "np": 1},
+  {"v": 4, "l": ["e encontrarás favor e bom êxito", "aos olhos de Deus e dos homens."], "np": 1},
+  {"v": 5, "l": ["Confia no Senhor de todo o coração", "e não te apoies na tua própria inteligência."], "np": 1},
+  {"v": 6, "l": ["Em todos os teus caminhos, reconhece-o,", "e ele endireitará as tuas veredas."], "np": 1},
+  {"v": 7, "l": ["Não sejas sábio aos teus próprios olhos;", "teme o Senhor e afasta-te do mal:"], "np": 1},
+  {"v": 8, "l": ["isso será saúde para o teu corpo", "e refrigério para os teus ossos."], "np": 1},
+  {"v": 9, "l": ["Honra o Senhor com os teus bens", "e com as primícias de todas as tuas colheitas;"], "np": 1},
+  {"v": 10, "l": ["e os teus celeiros se encherão com fartura,", "e os teus lagares transbordarão de vinho novo."], "np": 1},
+  {"v": 11, "l": ["Meu filho, não desprezes a disciplina do Senhor,", "nem te aborreças com a sua repreensão,"], "np": 1},
+  {"v": 12, "l": ["pois o Senhor repreende a quem ama,", "como um pai ao filho a quem quer bem."], "np": 1},
+  {"s": "Feliz quem encontra a sabedoria"},
+  {"v": 13, "l": ["Feliz o homem que encontrou a sabedoria,", "o homem que alcançou a inteligência!"]},
+  {"v": 14, "l": ["Pois ganhá-la vale mais que ganhar prata,", "e o seu lucro é melhor que o ouro fino."], "np": 1},
+  {"v": 15, "l": ["Ela é mais preciosa que as pérolas,", "e nada do que desejas se compara a ela."], "np": 1},
+  {"v": 16, "l": ["Na sua mão direita, longos dias;", "na esquerda, riqueza e honra."], "np": 1},
+  {"v": 17, "l": ["Os seus caminhos são caminhos de delícias,", "e todas as suas veredas são paz."], "np": 1},
+  {"v": 18, "l": ["Ela é árvore de vida para os que a abraçam,", "e felizes os que a retêm."], "np": 1},
+  {"v": 19, "l": ["O Senhor fundou a terra com sabedoria,", "firmou os céus com inteligência;"], "np": 1},
+  {"v": 20, "l": ["pelo seu conhecimento se abriram os abismos,", "e as nuvens destilam o orvalho."], "np": 1},
+  {"v": 21, "l": ["Meu filho, que elas não se afastem dos teus olhos:", "guarda o bom senso e a reflexão;"], "np": 1},
+  {"v": 22, "l": ["serão vida para a tua alma", "e adorno para o teu pescoço."], "np": 1},
+  {"v": 23, "l": ["Então andarás seguro pelo teu caminho,", "e o teu pé não tropeçará."], "np": 1},
+  {"v": 24, "l": ["Se te deitares, não terás medo;", "repousarás, e o teu sono será tranquilo."], "np": 1},
+  {"v": 25, "l": ["Não temas o terror repentino,", "nem a ruína dos ímpios, quando vier,"], "np": 1},
+  {"v": 26, "l": ["pois o Senhor será a tua confiança", "e guardará o teu pé da armadilha."], "np": 1},
+  {"s": "Deveres para com o próximo"},
+  {"v": 27, "l": ["Não negues o bem a quem tem direito a ele,", "quando está em teu poder fazê-lo."]},
+  {"v": 28, "l": ["Não digas ao teu próximo: Vai e volta,", "amanhã te darei, quando o tens contigo."], "np": 1},
+  {"v": 29, "l": ["Não trames o mal contra o teu próximo,", "quando ele vive confiante ao teu lado."], "np": 1},
+  {"v": 30, "l": ["Não brigues com ninguém sem motivo,", "se não te fez nenhum mal."], "np": 1},
+  {"v": 31, "l": ["Não invejes o homem violento,", "nem escolhas nenhum dos seus caminhos,"], "np": 1},
+  {"v": 32, "l": ["pois o perverso é abominação para o Senhor,", "mas ele tem intimidade com os retos."], "np": 1},
+  {"v": 33, "l": ["A maldição do Senhor está na casa do ímpio,", "mas ele abençoa a morada dos justos."], "np": 1},
+  {"v": 34, "l": ["Ele zomba dos zombadores,", "mas aos humildes concede a sua graça."], "np": 1},
+  {"v": 35, "l": ["Os sábios herdarão a honra,", "mas os insensatos só acumulam desonra."], "np": 1}
+ ],
+ "notas": [],
+ "comentarios": {},
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "pr-3-12-pai-ou-castiga",
+    "ref": "Pr 3,12",
+    "titulo": "Pr 3,12: «como um pai ao filho a quem quer bem» ou «e castiga todo filho que acolhe»?",
+    "contexto": "O hebraico diz «como um pai ao filho a quem quer bem» (*ukhe'av et-ben yirtse*). A Bíblia grega leu outras vogais: «e castiga todo filho que acolhe», e é assim que Hebreus 12,5-6 cita os vv. 11-12, e assim que os Padres os comentam. A Nova Vulgata segue o hebraico. Em Sl 8,3 ficou a forma citada no Novo Testamento; em Sl 8,6, o hebraico.",
+    "opcoes": [
+     {"id": "a", "texto": "«pois o Senhor repreende a quem ama, como um pai ao filho a quem quer bem»", "nota": "O hebraico, como a Nova Vulgata.", "recomendada": true},
+     {"id": "b", "texto": "«pois o Senhor repreende a quem ama, e castiga todo filho que acolhe»", "nota": "A Bíblia grega, como Hebreus 12,6 a cita."}
+    ]
+   },
+   {
+    "id": "pr-3-34-zomba-ou-resiste",
+    "ref": "Pr 3,34",
+    "titulo": "Pr 3,34: «Ele zomba dos zombadores» ou «Deus resiste aos soberbos»?",
+    "contexto": "O hebraico diz «Ele zomba dos zombadores, mas aos humildes concede a sua graça». A Bíblia grega diz «O Senhor resiste aos soberbos, mas dá a graça aos humildes», e é assim que Tiago 4,6 e 1 Pedro 5,5 o citam, e assim que os Padres o comentam, muitas vezes. A Nova Vulgata segue o hebraico (illusores ipse deludet).",
+    "opcoes": [
+     {"id": "a", "texto": "«Ele zomba dos zombadores, mas aos humildes concede a sua graça»", "nota": "O hebraico, como a Nova Vulgata.", "recomendada": true},
+     {"id": "b", "texto": "«O Senhor resiste aos soberbos, mas aos humildes concede a sua graça»", "nota": "A Bíblia grega, como Tiago 4,6 e 1 Pedro 5,5 a citam."}
+    ]
+   }
+  ]
+ }
+}

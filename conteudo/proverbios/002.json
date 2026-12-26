@@ -1,0 +1,38 @@
+{
+ "livro": "proverbios",
+ "cap": 2,
+ "estado": "em preparo",
+ "atualizado": "2026-12-26",
+ "trechos": [
+  {"id": "1", "titulo": "Os frutos da sabedoria", "de": 1}
+ ],
+ "texto": [
+  {"s": "Os frutos da sabedoria"},
+  {"v": 1, "l": ["Meu filho, se acolheres as minhas palavras", "e guardares contigo os meus mandamentos,"]},
+  {"v": 2, "l": ["prestando ouvido à sabedoria", "e inclinando o coração para a inteligência;"], "np": 1},
+  {"v": 3, "l": ["se invocares o discernimento", "e chamares em voz alta a inteligência;"], "np": 1},
+  {"v": 4, "l": ["se a procurares como a prata", "e a buscares como a um tesouro escondido,"], "np": 1},
+  {"v": 5, "l": ["então compreenderás o temor do Senhor", "e encontrarás o conhecimento de Deus."], "np": 1},
+  {"v": 6, "l": ["Pois é o Senhor quem dá a sabedoria;", "da sua boca procedem o conhecimento e a inteligência."], "np": 1},
+  {"v": 7, "l": ["Ele reserva o êxito para os retos,", "é um escudo para os que caminham na integridade,"], "np": 1},
+  {"v": 8, "l": ["guardando as veredas da justiça", "e protegendo o caminho dos seus fiéis."], "np": 1},
+  {"v": 9, "l": ["Então compreenderás a justiça, o direito", "e a retidão, todos os caminhos do bem."], "np": 1},
+  {"v": 10, "l": ["Pois a sabedoria entrará no teu coração,", "e o conhecimento será agradável à tua alma;"], "np": 1},
+  {"v": 11, "l": ["a reflexão velará sobre ti,", "e a inteligência te guardará,"], "np": 1},
+  {"v": 12, "l": ["para te livrar do mau caminho,", "do homem que fala coisas perversas,"], "np": 1},
+  {"v": 13, "l": ["dos que deixam as veredas retas", "para andar pelos caminhos das trevas,"], "np": 1},
+  {"v": 14, "l": ["que se alegram em fazer o mal", "e exultam com as perversidades do mal,"], "np": 1},
+  {"v": 15, "l": ["cujas veredas são tortuosas", "e cujos caminhos são desviados;"], "np": 1},
+  {"v": 16, "l": ["para te livrar da mulher estranha,", "da estrangeira de palavras sedutoras,"], "np": 1},
+  {"v": 17, "l": ["que abandona o companheiro da sua juventude", "e esquece a aliança do seu Deus;"], "np": 1},
+  {"v": 18, "l": ["pois a sua casa se inclina para a morte,", "e as suas veredas levam às sombras dos mortos;"], "np": 1},
+  {"v": 19, "l": ["nenhum dos que vão até ela volta,", "nem alcança de novo as veredas da vida."], "np": 1},
+  {"v": 20, "l": ["Assim andarás no caminho dos bons", "e seguirás as veredas dos justos."], "np": 1},
+  {"v": 21, "l": ["Pois os retos habitarão a terra,", "e os íntegros nela ficarão;"], "np": 1},
+  {"v": 22, "l": ["mas os ímpios serão exterminados da terra,", "e os traidores serão arrancados dela."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 16, "texto": "A mulher estranha, a estrangeira: a mulher de outro homem, que não pertence ao lar de quem a procura.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}

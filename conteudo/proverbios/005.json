@@ -1,0 +1,39 @@
+{
+ "livro": "proverbios",
+ "cap": 5,
+ "estado": "em preparo",
+ "atualizado": "2026-12-26",
+ "trechos": [
+  {"id": "1", "titulo": "Contra a mulher adúltera", "de": 1},
+  {"id": "2", "titulo": "Fidelidade à esposa", "de": 15}
+ ],
+ "texto": [
+  {"s": "Contra a mulher adúltera"},
+  {"v": 1, "l": ["Meu filho, presta atenção à minha sabedoria,", "inclina o ouvido à minha inteligência,"]},
+  {"v": 2, "l": ["para que conserves a reflexão,", "e os teus lábios guardem o conhecimento."], "np": 1},
+  {"v": 3, "l": ["Pois os lábios da mulher estranha destilam mel,", "e a sua boca é mais suave que o azeite;"], "np": 1},
+  {"v": 4, "l": ["mas no fim ela é amarga como o absinto,", "cortante como espada de dois gumes."], "np": 1},
+  {"v": 5, "l": ["Os seus pés descem para a morte,", "os seus passos vão direto à morada dos mortos."], "np": 1},
+  {"v": 6, "l": ["Para não seguir a vereda da vida,", "os seus caminhos se desviam, sem que ela o perceba."], "np": 1},
+  {"v": 7, "l": ["Agora, pois, filhos, escutai-me", "e não vos afasteis das palavras da minha boca."], "np": 1},
+  {"v": 8, "l": ["Afasta dela o teu caminho", "e não te aproximes da porta da sua casa,"], "np": 1},
+  {"v": 9, "l": ["para não entregares a outros a tua honra", "e os teus anos a um homem cruel;"], "np": 1},
+  {"v": 10, "l": ["para que estranhos não se fartem dos teus bens,", "e o fruto das tuas fadigas não vá para a casa de outro;"], "np": 1},
+  {"v": 11, "l": ["e tenhas de gemer no fim,", "quando se consumirem a tua carne e o teu corpo,"], "np": 1},
+  {"v": 12, "l": ["e digas: Como pude odiar a disciplina,", "e o meu coração desprezar a repreensão?"], "np": 1},
+  {"v": 13, "l": ["Não escutei a voz dos meus mestres,", "nem inclinei o ouvido aos que me ensinavam."], "np": 1},
+  {"v": 14, "l": ["Por pouco não caí em toda espécie de mal,", "no meio da assembleia e da comunidade."], "np": 1},
+  {"s": "Fidelidade à esposa"},
+  {"v": 15, "l": ["Bebe a água da tua cisterna,", "as águas que brotam do teu poço."]},
+  {"v": 16, "l": ["Deverão as tuas fontes derramar-se pela rua,", "e os teus regatos pelas praças?"], "np": 1},
+  {"v": 17, "l": ["Que sejam só para ti,", "e não para estranhos contigo."], "np": 1},
+  {"v": 18, "l": ["Bendita seja a tua fonte!", "Alegra-te com a mulher da tua juventude,"], "np": 1},
+  {"v": 19, "l": ["corça amável, gazela graciosa:", "que os seus seios te saciem em todo o tempo,", "e que o seu amor te embriague sempre."], "np": 1},
+  {"v": 20, "l": ["Por que, meu filho, te deixarias embriagar por uma estranha", "e abraçarias o seio de uma estrangeira?"], "np": 1},
+  {"v": 21, "l": ["Pois os caminhos do homem estão diante dos olhos do Senhor,", "que observa todas as suas veredas."], "np": 1},
+  {"v": 22, "l": ["O ímpio é preso pelas suas próprias iniquidades", "e fica amarrado pelas cordas do seu pecado."], "np": 1},
+  {"v": 23, "l": ["Morrerá por falta de disciplina,", "e, por tanta insensatez, se extraviará."], "np": 1}
+ ],
+ "notas": [],
+ "comentarios": {}
+}
