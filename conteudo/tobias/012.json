@@ -2,7 +2,7 @@
  "livro": "tobias",
  "cap": 12,
  "estado": "em revisão",
- "atualizado": "2026-12-20",
+ "atualizado": "2026-12-24",
  "trechos": [
   {"id": "1", "titulo": "O salário do companheiro", "de": 1},
   {"id": "2", "titulo": "Os conselhos de Rafael", "de": 6},
@@ -118,19 +118,5 @@
     }
    ]
   }
- },
- "revisao": {
-  "escolhas": [
-   {
-    "id": "oracao-com-jejum",
-    "ref": "Tb 12,8",
-    "titulo": "«A oração com o jejum» ou «a oração com a verdade»?",
-    "contexto": "O nosso Tobias segue o grego longo, do códice Sinaítico, que aqui diz «a oração com a verdade». Os outros manuscritos gregos, a antiga versão latina (que traduz o mesmo texto longo), a Vulgata, a Nova Vulgata e a liturgia dizem «a oração com o jejum», e é assim que os Padres citam o versículo (oração, jejum e esmola).",
-    "opcoes": [
-     {"id": "a", "texto": "«Boa coisa é a oração com o jejum»", "nota": "A leitura de quase todos os testemunhos; o Sinaítico estaria errado neste ponto, e as edições costumam corrigi-lo aqui.", "recomendada": true},
-     {"id": "b", "texto": "«Boa coisa é a oração com a verdade»", "nota": "O Sinaítico como chegou até nós, que é o texto seguido no resto do livro."}
-    ]
-   }
-  ]
  }
 }

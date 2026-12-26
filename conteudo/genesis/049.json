@@ -2,7 +2,7 @@
  "livro": "genesis",
  "cap": 49,
  "estado": "em revisão",
- "atualizado": "2026-12-03",
+ "atualizado": "2026-12-24",
  "trechos": [
   {"id": "1", "titulo": "As bênçãos de Jacó", "de": 1},
   {"id": "2", "titulo": "A morte de Jacó", "de": 29}
@@ -137,19 +137,5 @@
     }
    ]
   }
- },
- "revisao": {
-  "escolhas": [
-   {
-    "id": "silo",
-    "ref": "Gn 49,10",
-    "titulo": "«Até que venha aquele a quem pertence» ou «até que venha Siló»?",
-    "contexto": "O hebraico, com as vogais dos massoretas, diz «até que venha Siló», palavra de sentido incerto. As mesmas letras, quase sem mudança, se leem «aquele a quem pertence»: assim a Bíblia grega, a siríaca, o Targum judaico («até que venha o Messias, de quem é o reino») e o lecionário da Missa de 17 de dezembro; a Vulgata e a Nova Vulgata dizem «aquele que há de ser enviado». Os Padres comentam a leitura da grega ou da latina.",
-    "opcoes": [
-     {"id": "a", "texto": "«até que venha aquele a quem pertence»", "nota": "A leitura mais antiga das mesmas letras, a da liturgia e a que os Padres comentam.", "recomendada": true},
-     {"id": "b", "texto": "«até que venha Siló»", "nota": "Segue as vogais do texto massorético; o leitor encontra um nome obscuro."}
-    ]
-   }
-  ]
  }
 }

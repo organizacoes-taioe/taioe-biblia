@@ -2,7 +2,7 @@
  "livro": "numeros",
  "cap": 2,
  "estado": "em revisão",
- "atualizado": "2026-11-30",
+ "atualizado": "2026-12-24",
  "trechos": [
   {"id": "1", "titulo": "As tribos acampadas ao redor da tenda do encontro", "de": 1},
   {"id": "2", "titulo": "A soma e a conclusão", "de": 32}
@@ -46,20 +46,6 @@
   {"v": 34, "t": "E os filhos de Israel fizeram tudo o que o Senhor ordenara a Moisés: assim acampavam junto aos seus estandartes e assim marchavam, cada um segundo as suas famílias e as casas de seus pais."}
  ],
  "notas": [],
- "revisao": {
-  "escolhas": [
-   {
-    "id": "duel-reuel",
-    "ref": "Nm 2,14",
-    "titulo": "«Eliasaf, filho de Duel» ou «filho de Reuel»?",
-    "contexto": "O hebraico diz aqui Reuel, mas Deuel nos outros lugares em que o mesmo homem aparece (1,14; 7,42.47; 10,20); em hebraico, as letras do d e do r quase não se distinguem. A Bíblia grega diz Ragüel nos quatro lugares; a Vulgata, a Nova Vulgata e a tradução de partida dizem Duel nos quatro.",
-    "opcoes": [
-     {"id": "a", "texto": "«Eliasaf, filho de Duel», como em 1,14", "nota": "O mesmo nome para o mesmo homem em todo o livro.", "recomendada": true},
-     {"id": "b", "texto": "«Eliasaf, filho de Reuel», como o hebraico deste versículo", "nota": "Segue a letra do original; o leitor vê dois nomes para o mesmo pai."}
-    ]
-   }
-  ]
- },
  "comentarios": {
   "1": {
    "temas": [

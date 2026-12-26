@@ -2,14 +2,14 @@
  "livro": "salmos",
  "cap": 8,
  "estado": "em revisão",
- "atualizado": "2026-12-04",
+ "atualizado": "2026-12-24",
  "trechos": [
   {"id": "1", "titulo": null, "de": 1}
  ],
  "texto": [
   {"v": 1, "t": "Ao mestre do coro. Sobre a de Gat. Salmo de Davi."},
   {"v": 2, "l": ["Senhor, nosso Senhor,", "como é admirável o teu nome em toda a terra!", "Elevaste a tua majestade acima dos céus."], "np": 1},
-  {"v": 3, "l": ["Da boca das crianças e dos que ainda mamam", "firmaste uma fortaleza, por causa dos teus adversários,", "para reduzires ao silêncio o inimigo e o vingador."]},
+  {"v": 3, "l": ["Da boca das crianças e dos que ainda mamam", "fizeste sair o louvor, por causa dos teus adversários,", "para reduzires ao silêncio o inimigo e o vingador."]},
   {"v": 4, "l": ["Quando contemplo os teus céus, obra dos teus dedos,", "a lua e as estrelas que firmaste:"], "np": 1},
   {"v": 5, "l": ["que é o homem, para te lembrares dele,", "e o filho do homem, para dele cuidares?"]},
   {"v": 6, "l": ["Fizeste-o pouco menor que Deus", "e o coroaste de glória e honra."]},
@@ -67,30 +67,5 @@
     }
    ]
   }
- },
- "revisao": {
-  "escolhas": [
-   {
-    "id": "fortaleza",
-    "ref": "Sl 8,3",
-    "titulo": "«Firmaste uma fortaleza» ou «fizeste sair o louvor»?",
-    "contexto": "O hebraico diz «da boca das crianças e dos que mamam firmaste uma força (*oz*), por causa dos teus adversários». A Bíblia grega leu «preparaste o louvor», e é nessa forma que Jesus cita o verso no Templo (Mt 21,16) e que os Padres o comentam. Pela regra do projeto, fica o original; com «o louvor», o texto segue a citação de Jesus.",
-    "opcoes": [
-     {"id": "a", "texto": "«Da boca das crianças e dos que ainda mamam / firmaste uma fortaleza»", "nota": "O hebraico.", "recomendada": true},
-     {"id": "b", "texto": "«Da boca das crianças e dos que ainda mamam / fizeste sair o louvor»", "nota": "A Bíblia grega, como Jesus cita em Mt 21,16."}
-    ]
-   },
-   {
-    "id": "menor-que-deus",
-    "ref": "Sl 8,6",
-    "titulo": "«Pouco menor que Deus», «que um deus» ou «que os anjos»?",
-    "contexto": "O hebraico diz *me'elohim*, a palavra comum para «Deus», que às vezes designa os seres celestes. A Bíblia grega e a Vulgata leram «anjos», e é nessa forma que a Carta aos Hebreus (2,7) aplica o verso a Cristo, como fazem os Padres. Em Gn 3,5 a mesma palavra ficou «como Deus», e no Sl 97,7 e no 138,1, «deuses». Com «Deus» ou «um deus», os comentários que falam dos anjos continuam, porque comentam o texto que os Padres leram.",
-    "opcoes": [
-     {"id": "a", "texto": "«Fizeste-o pouco menor que Deus»", "nota": "O sentido corrente da palavra, como em Gn 3,5.", "recomendada": true},
-     {"id": "b", "texto": "«Fizeste-o pouco menor que um deus»", "nota": "Os seres celestes, como em muitas traduções de hoje."},
-     {"id": "c", "texto": "«Fizeste-o pouco menor que os anjos»", "nota": "Como a Bíblia grega, a Vulgata e Hebreus 2,7."}
-    ]
-   }
-  ]
  }
 }

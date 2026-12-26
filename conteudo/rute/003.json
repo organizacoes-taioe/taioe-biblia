@@ -2,7 +2,7 @@
  "livro": "rute",
  "cap": 3,
  "estado": "em revisão",
- "atualizado": "2026-12-10",
+ "atualizado": "2026-12-24",
  "trechos": [
   {"id": "1", "titulo": "Rute na eira de Booz", "de": 1}
  ],
@@ -17,7 +17,7 @@
   {"v": 7, "t": "Booz comeu e bebeu, e o seu coração ficou alegre; foi deitar-se junto ao monte de cevada. Ela veio em silêncio, descobriu-lhe os pés e deitou-se."},
   {"v": 8, "t": "À meia-noite, o homem estremeceu, voltou-se, e eis que uma mulher estava deitada a seus pés."},
   {"v": 9, "t": "Ele perguntou: Quem és tu? Ela respondeu: Sou Rute, a tua serva. Estende a orla do teu manto sobre a tua serva, porque tens o direito de resgate."},
-  {"v": 10, "t": "Ele disse: Bendita sejas do Senhor, minha filha! Esta tua última bondade é ainda maior do que a primeira, porque não foste atrás de jovens, pobres ou ricos."},
+  {"v": 10, "t": "Ele disse: Bendita sejas do Senhor, minha filha! Esta tua última misericórdia é ainda maior do que a primeira, porque não foste atrás de jovens, pobres ou ricos."},
   {"v": 11, "t": "Agora, minha filha, não temas; farei por ti tudo o que disseres, pois toda a cidade sabe que és uma mulher de valor."},
   {"v": 12, "t": "É verdade que sou teu parente com direito de resgate; mas há outro parente mais próximo do que eu."},
   {"v": 13, "t": "Passa aqui a noite; e amanhã, se ele quiser resgatar-te pelo direito de parentesco, que te resgate; mas, se não quiser, eu te resgatarei, pela vida do Senhor! Dorme até amanhã."},
@@ -30,7 +30,7 @@
  "notas": [
   {"id": "n01", "v": 2, "apos": "eira", "texto": "Joeirava-se ao entardecer, quando se levanta a brisa: lançava-se ao ar o grão debulhado, para que o vento levasse a palha.", "origem": "projeto antigo, revista"},
   {"id": "n02", "v": 9, "texto": "Estender a orla do manto sobre uma mulher era um gesto de casamento: tomá-la sob a própria proteção.", "origem": "projeto antigo, revista"},
-  {"id": "n03", "v": 10, "apos": "do que a primeira", "texto": "A primeira bondade de Rute foi para com Noemi; a última é procurar casamento com um parente do marido, para dar descendência ao morto, em vez de procurar um jovem.", "origem": "projeto antigo, revista"}
+  {"id": "n03", "v": 10, "apos": "do que a primeira", "texto": "A primeira misericórdia de Rute foi para com Noemi; a última é procurar casamento com um parente do marido, para dar descendência ao morto, em vez de procurar um jovem.", "origem": "projeto antigo, revista"}
  ],
  "comentarios": {
   "1": {
@@ -75,7 +75,7 @@
     },
     {
      "id": "bondade",
-     "titulo": "A última bondade maior que a primeira: Rute não buscou os jovens",
+     "titulo": "A última misericórdia maior que a primeira: Rute não buscou os jovens",
      "versiculos": [10, 11],
      "itens": [
       {"id": "ambrosio-exp-luc-iii-32-nao-foi-atras-de-um-jovem", "autor": "Santo Ambrósio", "sobre": "bispo de Milão (c. 340–397), Doutor da Igreja", "obra": "Exposição do Evangelho segundo Lucas (Expositio Evangelii secundum Lucam), III", "passagem": "III, 32 (PL 15, 1602)", "texto": "«Guardando para a sogra os frutos que colhia, Rute não foi atrás de um jovem, mas seguiu um homem perfeito; por isso mereceu ouvir: “Tu és mulher de valor”, e: “Fizeste a tua última misericórdia maior do que a primeira.” Pois a última misericórdia da Igreja reunida supera a primeira.»", "link": "https://mlat.uzh.ch/browser?text=6965", "original": "et socrui fructus reservans, et non post juvenem abiit, sed virum perfectum secuta est, unde et meruit audire: Quia mulier virtutis es tu; vel quia bene fecisti misericordiam tuam novissimam, plus quam primam. Novissima enim misericordia Ecclesiae congregatae praestat priori."},

@@ -2,7 +2,7 @@
  "livro": "exodo",
  "cap": 21,
  "estado": "em revisão",
- "atualizado": "2026-12-06",
+ "atualizado": "2026-12-24",
  "trechos": [
   {"id": "1", "titulo": "Leis sobre os escravos", "de": 1},
   {"id": "2", "titulo": "Leis sobre a violência", "de": 12},
@@ -149,19 +149,5 @@
     }
    ]
   }
- },
- "revisao": {
-  "escolhas": [
-   {
-    "id": "filho-sair",
-    "ref": "Êx 21,22",
-    "titulo": "«E o filho dela sair do ventre» ou «e ela abortar»?",
-    "contexto": "O hebraico diz, ao pé da letra, «e saírem os filhos dela»: não diz se a criança nasce viva ou morta; o «outro dano» do v. 23 pode ser da mãe ou da criança. A Vulgata e a Nova Vulgata dizem «abortivum fecerit» («abortar»), e a tradução de partida também; a Bíblia grega distingue a criança «ainda não formada» da «já formada», e é essa leitura que Agostinho e outros Padres comentam.",
-    "opcoes": [
-     {"id": "a", "texto": "«e o filho dela sair do ventre, sem que haja outro dano»", "nota": "Segue o hebraico e deixa aberto o que ele deixa aberto (parto antes do tempo ou aborto).", "recomendada": true},
-     {"id": "b", "texto": "«e ela abortar, sem que haja outro dano»", "nota": "Como a Vulgata e a tradução de partida; fecha o sentido no aborto."}
-    ]
-   }
-  ]
  }
 }
