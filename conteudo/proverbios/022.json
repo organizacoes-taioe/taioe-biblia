@@ -1,0 +1,118 @@
+{
+ "livro": "proverbios",
+ "cap": 22,
+ "estado": "em revisão",
+ "atualizado": "2026-12-26",
+ "trechos": [
+  {"id": "1", "titulo": "O bom nome", "de": 1},
+  {"id": "2", "titulo": "Palavras dos sábios", "de": 17}
+ ],
+ "texto": [
+  {"s": "O bom nome"},
+  {"v": 1, "l": ["Mais vale o bom nome que muitas riquezas,", "e a estima, mais que a prata e o ouro."]},
+  {"v": 2, "l": ["O rico e o pobre se encontram:", "o Senhor fez a ambos."], "np": 1},
+  {"v": 3, "l": ["O prudente vê o perigo e se esconde,", "mas os ingênuos seguem em frente e sofrem as consequências."], "np": 1},
+  {"v": 4, "l": ["O fruto da humildade e do temor do Senhor", "é riqueza, honra e vida."], "np": 1},
+  {"v": 5, "l": ["Espinhos e laços estão no caminho do perverso;", "quem guarda a própria vida se afasta deles."], "np": 1},
+  {"v": 6, "l": ["Educa o menino no caminho que deve seguir,", "e nem quando envelhecer se afastará dele."], "np": 1},
+  {"v": 7, "l": ["O rico domina os pobres,", "e quem toma emprestado é escravo de quem empresta."], "np": 1},
+  {"v": 8, "l": ["Quem semeia a injustiça colhe a desgraça,", "e a vara do seu furor se acabará."], "np": 1},
+  {"v": 9, "l": ["Quem tem olhar generoso será abençoado,", "porque deu do seu pão ao pobre."], "np": 1},
+  {"v": 10, "l": ["Expulsa o zombador, e a contenda sairá com ele;", "cessarão as brigas e as injúrias."], "np": 1},
+  {"v": 11, "l": ["Quem ama a pureza de coração", "e tem graça nos lábios terá o rei por amigo."], "np": 1},
+  {"v": 12, "l": ["Os olhos do Senhor guardam o conhecimento,", "mas ele confunde as palavras do traidor."], "np": 1},
+  {"v": 13, "l": ["O preguiçoso diz: Há um leão lá fora!", "Vou ser morto no meio da rua!"], "np": 1},
+  {"v": 14, "l": ["A boca das mulheres estranhas é uma cova profunda;", "nela cai aquele com quem o Senhor se irrita."], "np": 1},
+  {"v": 15, "l": ["A insensatez está presa ao coração do menino,", "mas a vara da disciplina a afastará dele."], "np": 1},
+  {"v": 16, "l": ["Quem oprime o pobre para enriquecer,", "quem dá ao rico, só acabará na pobreza."], "np": 1},
+  {"s": "Palavras dos sábios"},
+  {"v": 17, "l": ["Inclina o ouvido e escuta as palavras dos sábios,", "e aplica o coração ao meu conhecimento,"]},
+  {"v": 18, "l": ["pois será agradável guardá-las dentro de ti", "e tê-las todas prontas nos teus lábios."], "np": 1},
+  {"v": 19, "l": ["Para que a tua confiança esteja no Senhor,", "eu as ensino hoje também a ti."], "np": 1},
+  {"v": 20, "l": ["Não te escrevi já outrora", "conselhos e conhecimento,"], "np": 1},
+  {"v": 21, "l": ["para te ensinar a certeza das palavras verdadeiras,", "para que possas responder com verdade a quem te enviou?"], "np": 1},
+  {"v": 22, "l": ["Não roubes o pobre, porque é pobre,", "nem oprimas o aflito no tribunal da porta,"], "np": 1},
+  {"v": 23, "l": ["porque o Senhor defenderá a causa deles", "e tirará a vida dos que os despojam."], "np": 1},
+  {"v": 24, "l": ["Não te faças amigo do homem irascível,", "nem andes com o homem violento,"], "np": 1},
+  {"v": 25, "l": ["para não aprenderes os seus caminhos", "e armares uma armadilha para a tua vida."], "np": 1},
+  {"v": 26, "l": ["Não sejas dos que dão a mão,", "dos que ficam por fiadores de dívidas:"], "np": 1},
+  {"v": 27, "l": ["se não tiveres com que pagar,", "por que te tirariam a cama de debaixo de ti?"], "np": 1},
+  {"v": 28, "l": ["Não mudes os marcos antigos", "que os teus pais puseram."], "np": 1},
+  {"v": 29, "l": ["Vês um homem hábil no seu trabalho?", "Servirá diante dos reis, e não diante de gente obscura."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 22, "apos": "porta", "texto": "As causas eram julgadas pelos anciãos à porta da cidade, onde todos passavam.", "origem": "nova: o tribunal da porta aparece aqui pela primeira vez no livro"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "nome",
+     "titulo": "«Mais vale o bom nome»: o valor da boa fama e de quem ela vem",
+     "versiculos": [1],
+     "itens": [
+      {"id": "tomas-suma-ii-ii-73-3-pr22-1-a-fama", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Suma Teológica (Summa Theologiae)", "passagem": "II-II, q. 73, a. 3, resposta (Corpus Thomisticum (texto da edição Leonina))", "texto": "Depois vêm os bens exteriores. Entre eles, a fama está acima das riquezas, porque fica mais perto dos bens espirituais. Por isso se diz: «Mais vale o bom nome que muitas riquezas». E por isso a difamação, pela sua própria natureza, é pecado maior que o furto, menor, porém, que o homicídio ou o adultério.", "link": "https://www.corpusthomisticum.org/sth3061.html", "original": "Consequenter autem sunt exteriora bona. Inter quae, fama praeeminet divitiis, eo quod propinquior est spiritualibus bonis, unde dicitur Prov. XXII, melius est nomen bonum quam divitiae multae. Et ideo detractio, secundum suum genus, est maius peccatum quam furtum, minus tamen quam homicidium vel adulterium."},
+      {"id": "beda-parabolas-22-1-bom-nome-dos-fieis", "autor": "São Beda, o Venerável", "sobre": "monge (c. 673–735), Doutor da Igreja", "obra": "Sobre as Parábolas de Salomão (Super Parabolas Salomonis allegorica expositio)", "passagem": "Livro II, sobre Pr 22,1 (PL 91, 1001) (PL 91 (1850); conferido na imagem)", "texto": "Chama de bom nome não aquele que é louvado pelas multidões da gente sem instrução, mas o que é louvado pelo testemunho dos fiéis, ainda que sejam poucos. Pois não recusava ter um bom nome, mas queria ser louvado só pelos bons aquele que disse: «Se eu ainda agradasse aos homens, não seria servo de Cristo».", "link": "https://archive.org/details/bim_early-english-books-1641-1700_1850_91/page/n502/mode/1up", "original": "Nomen bonum dicit, non quod a turbis vulgi imperiti, sed quod fidelium, quamvis paucorum, testimonio laudetur. Neque enim bonum habere nomen refugit, sed a bonis solum quærebat laudari, qui ait: Si adhuc hominibus placerem, Christi servus non essem (Galat. I)."}
+     ]
+    },
+    {
+     "id": "rico-pobre",
+     "titulo": "«O rico e o pobre se encontram»: a mesma imagem de Deus no mesmo caminho",
+     "versiculos": [2],
+     "itens": [
+      {"id": "agostinho-sermao-85-22-2-rico-e-pobre-no-caminho", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Sermões (Sermones)", "passagem": "Sermão 85, 7 (PL 38, 523-524)", "texto": "«O rico e o pobre se encontraram». Em que caminho, senão nesta vida? Um nasceu rico, outro nasceu pobre. Vós vos encontrastes, andando juntos pelo mesmo caminho. Tu, não oprimas; tu, não defraudes. Este precisa, aquele possui. Ora, o Senhor fez a ambos. Por meio de quem tem, ajuda o necessitado; por meio de quem não tem, prova quem tem.", "link": "https://mlat.uzh.ch/browser/cps_2.AugHip.SeDeSc", "original": "Dives et pauper occurrerunt sibi. In qua via, nisi in ista vita? Natus est dives, natus est pauper. Occurristis vobis pariter ambulantes viam. Tu noli premere, tu noli fraudare. Iste eget, ille habet. Fecit autem ambos Dominus. Per eum qui habet, juvat egentem: per eum qui non habet, probat habentem."},
+      {"id": "lapide-proverbios-pr22-2-a-mesma-imagem-de-deus", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário aos Provérbios de Salomão (Commentaria in Proverbia Salomonis)", "passagem": "sobre Pr 22,2 (ed. Vivès, Paris, t. III, p. 495 (conferido na imagem))", "texto": "Que este seja pobre e aquele rico não é condição de naturezas desiguais, mas qualidade desigual numa natureza igual, como uma pintura diferente. O pobre é um homem pintado nu; o rico, um homem pintado vestido. Tira a pintura: fica a mesma e igual natureza humana, que em um e em outro deve ser igualmente venerada como imagem de Deus.", "link": "https://archive.org/details/bub_gb_c_zard4mK88C/page/n497", "original": "Quod hic sit pauper, ille dives, non disparis naturæ est conditio, sed paris naturæ dispar qualitas, sive pictura diversa [...] Igitur pauper est homo pictus, sed nudus; dives pictus, sed vestitus: tolle picturam, manet par eademque natura humana, quæ in utroque velut imago Dei pariter est veneranda."}
+     ]
+    },
+    {
+     "id": "educar",
+     "titulo": "«Educa o menino no caminho que deve seguir»: ensinar cedo e corrigir",
+     "versiculos": [6, 15],
+     "itens": [
+      {"id": "tomas-mandamentos-pr22-6-ensinar-cedo", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Exposição sobre os dez mandamentos (Collationes in decem praeceptis)", "passagem": "sobre o quarto mandamento, «Honra pai e mãe» (Corpus Thomisticum)", "texto": "Os pais devem dar aos filhos dois ensinamentos, e cedo, porque, como se diz: «Educa o menino no caminho que deve seguir, e nem quando envelhecer se afastará dele». São os que Tobias ensinou ao seu filho: o temor do Senhor e abster-se de todo pecado.", "link": "https://www.corpusthomisticum.org/cac.html", "original": "Et debent parentes dare duo documenta filiis, et cito: quia, ut dicitur Prov. XXII, 6, adolescens iuxta viam suam, etiam cum senuerit, non recedet ab ea; [...] Et sunt illa quae docuit Tobias filium suum Tobiae IV, scilicet timorem domini, et abstinere ab omni peccato."},
+      {"id": "beda-parabolas-22-6-habito-da-juventude", "autor": "São Beda, o Venerável", "sobre": "monge (c. 673–735), Doutor da Igreja", "obra": "Sobre as Parábolas de Salomão (Super Parabolas Salomonis allegorica expositio)", "passagem": "Livro II, sobre Pr 22,6 (PL 91, 1002) (PL 91 (1850); conferido na imagem)", "texto": "É sabido que muitos, na velhice, por dom do Senhor, deixam os vícios que tinham quando jovens; e que, pelo contrário, alguns, afastando-se dele, abandonam perto da velhice as virtudes com que na juventude pareciam brilhar. Mas, como é muito mais frequente que cada um siga pelo resto da vida os costumes em que foi formado desde a juventude, ele diz que há um provérbio segundo o qual aquilo que alguém começou quando jovem não mudará na velhice. Não afirma, porém, que sempre aconteça assim.", "link": "https://archive.org/details/bim_early-english-books-1641-1700_1850_91/page/n502/mode/1up", "original": "Constat plerosque in senectute, Domino donante, mutari a vitiis quæ adolescentes habuerant; et contra, nonnullos, illo deserente se, deserere circa senium virtutes quibus in adolescentia videbantur illustrati. Sed quia multo sæpius quisque mores quibus ab adolescentia imbutus est in reliquum vitæ tempus exsequi consuevit, proverbium esse dicit, quia quod adolescens quisque ceperit, in senecta non mutaverit. Non tamen ipse semper ita evenire confirmat."},
+      {"id": "peraldo-erudicao-principes-5-pr22-15-a-vara-de-moises", "autor": "Guilherme Peraldo", "sobre": "frade dominicano francês (c. 1190–1271), pregador e moralista; não canonizado", "obra": "A formação dos príncipes (De eruditione principum; transmitida entre as obras de Santo Tomás)", "passagem": "livro 5 (Corpus Thomisticum (texto de Parma, 1864))", "texto": "A vara da disciplina, como a vara de Moisés, tira água da pedra: os que têm o coração de pedra são feridos por Deus com a doença ou de outro modo, para que se desfaçam em lágrimas e se tornem devotos a Deus. A vara da disciplina afugenta a insensatez e introduz a sabedoria: «A insensatez está presa ao coração do menino, mas a vara da disciplina a afastará dele».", "link": "https://www.corpusthomisticum.org/xre5.html", "original": "Virga disciplinae, sicut virga Moysis, de petra aquam producit: habentes enim corda lapidea cum infirmitate vel aliter a Deo percutiuntur, ut in lacrymas resolvantur, Deo devoti efficiantur. Virga disciplinae stultitiam fugat, et sapientiam inducit. Prov. 22: stultitia colligata est in corde pueri, sed virga disciplinae fugabit eam."}
+     ]
+    },
+    {
+     "id": "pao",
+     "titulo": "«Deu do seu pão ao pobre»: dar de graça, e a quem precisa",
+     "versiculos": [9],
+     "itens": [
+      {"id": "hugo-postila-pr22-9-dar-ao-pobre", "autor": "Hugo de São Caro (atribuído)", "sobre": "dominicano e cardeal (c. 1195–1263), comentador de toda a Bíblia; comentário ao Apocalipse de atribuição incerta", "obra": "Postila sobre os Provérbios (Postilla in Proverbia Salomonis)", "passagem": "sobre Pr 22,9 (Opera omnia, t. III, Veneza, Pezzana, 1754 (conferido na imagem))", "texto": "«Do seu pão»: não só do pão do corpo, mas também do espiritual. «Deu»: não vendeu nem emprestou. «Ao pobre»: não ao rico, como fazem muitos que procuram ricos, mais ricos do que eles, para lhes dar as suas esmolas.", "link": "https://archive.org/details/bub_gb_7_vY32B4lvYC/page/n104", "original": "De panibus enim suis ] non solum carnalibus, sed etiam spiritualibus. Dedit ] non vendidit, non mutuavit. Pauperi ] non diviti. Sicut multi qui explorant divites quibus dent eleemosynas suas, qui sunt ditiores eis."}
+     ]
+    },
+    {
+     "id": "leao",
+     "titulo": "«Há um leão lá fora!»: o medo que impede de confessar a fé e fazer o bem",
+     "versiculos": [13],
+     "itens": [
+      {"id": "hugo-postila-pr22-13-o-leao-do-respeito-humano", "autor": "Hugo de São Caro (atribuído)", "sobre": "dominicano e cardeal (c. 1195–1263), comentador de toda a Bíblia; comentário ao Apocalipse de atribuição incerta", "obra": "Postila sobre os Provérbios (Postilla in Proverbia Salomonis)", "passagem": "sobre Pr 22,13 (Opera omnia, t. III, Veneza, Pezzana, 1754 (conferido na imagem))", "texto": "«Há um leão lá fora»: isto é, o perseguidor ou o diabo, que me matará se eu confessar a fé, ou me combaterá com mais fúria se eu fizer o bem abertamente.", "link": "https://archive.org/details/bub_gb_7_vY32B4lvYC/page/n105", "original": "Leo est foris, ] idest, persecutor, vel Diabolus, qui me occidet, si fidem confiteor, vel acrius impugnabit, si aperte benefacio."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "irascivel",
+     "titulo": "«Não te faças amigo do homem irascível»: a má companhia e os fracos",
+     "versiculos": [24, 25],
+     "itens": [
+      {"id": "peraldo-erudicao-principes-7-5-pr22-24-o-fogo-da-ira", "autor": "Guilherme Peraldo", "sobre": "frade dominicano francês (c. 1190–1271), pregador e moralista; não canonizado", "obra": "A formação dos príncipes (De eruditione principum; transmitida entre as obras de Santo Tomás)", "passagem": "livro 7, capítulo 5 (Corpus Thomisticum (texto de Parma, 1864))", "texto": "Como a ira é um fogo, não é seguro viver perto e na intimidade de um homem irascível: «Não te faças amigo do homem irascível».", "link": "https://www.corpusthomisticum.org/xre7.html", "original": "Cum ira ignis sit, non est tutum esse propinquum et familiarem homini iracundo. Prov. 22: noli esse amicus homini iracundo"},
+      {"id": "beda-parabolas-22-24-perfeitos-e-fracos", "autor": "São Beda, o Venerável", "sobre": "monge (c. 673–735), Doutor da Igreja", "obra": "Sobre as Parábolas de Salomão (Super Parabolas Salomonis allegorica expositio)", "passagem": "Livro II, sobre Pr 22,24 (PL 91, 1005) (PL 91 (1850); conferido na imagem)", "texto": "Em geral se deve dizer que, assim como os homens perfeitos não devem fugir do próximo perverso, porque muitas vezes o atraem à retidão e eles mesmos nunca são arrastados à perversidade, assim os fracos devem evitar a companhia dos maus, para que não venham a gostar de imitar o mal que veem com frequência e não conseguem corrigir.", "link": "https://archive.org/details/bim_early-english-books-1641-1700_1850_91/page/n504/mode/1up", "original": "Generaliter autem dicendum quod, sicut perfecti viri perversos proximos non debent fugere, quia illos sæpe ad rectitudinem pertrahunt, et ipsi ad perversitatem nunquam trahuntur; ita infirmi quique societatem debent declinare pravorum, ne mala, quæ frequenter aspiciunt et corrigere non valent, delectentur imitari."}
+     ]
+    },
+    {
+     "id": "marcos",
+     "titulo": "«Não mudes os marcos antigos»: não passar os limites da fé recebida",
+     "versiculos": [28],
+     "itens": [
+      {"id": "jeronimo-in-soph-22-28-limites-dos-pais", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Sofonias (Commentaria in Sophoniam)", "passagem": "Sobre Sf 2,8 (PL 25, 1365)", "texto": "Diz-se nos Provérbios: «Não mudes os limites antigos que os teus pais puseram». […] Vê como os hereges, aplaudindo a si mesmos com a dialética, a retórica e as doutrinas de todos os sofismas, desprezam a simplicidade da Igreja, menosprezam-na como indigna dos mistérios deles, que forjaram para si como ídolos, e não a têm em conta alguma.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInSo", "original": "de quibus in Proverbiis dicitur: Non transferas terminos sempiternos, quos posuerunt patres tui. Vide haereticos in dialectica sibi et rhetorica et omnium sophismatum dogmatibus applaudentes, contemnere Ecclesiae rusticitatem, et quasi indignam mysteriis suis, quae sibi quasi idola confinxerunt, despicere, et habere pro nihilo"},
+      {"id": "gorran-judas-pr22-28-os-limites-da-fe", "autor": "Nicolau de Gorran", "sobre": "frade dominicano francês (c. 1232–1295), comentador da Escritura; não canonizado", "obra": "Exposição sobre as Epístolas católicas (In VII epistolas canonicas expositio; transmitida entre as obras de Santo Tomás)", "passagem": "sobre Jd 17-18 e 2Pd 3,17, contra os falsos mestres (Corpus Thomisticum (texto de Parma, 1869))", "texto": "Guardai-vos a vós mesmos com cuidado atento, para que não sejais arrastados pelo erro dos insensatos, isto é, dos hereges, pelo qual eles erram e fazem os outros errar, ou seja, levados além da medida, além das balizas e dos limites da fé. «Não mudes os marcos antigos.»", "link": "https://www.corpusthomisticum.org/xec3.html", "original": "custodite, scilicet vosmetipsos diligenti solicitudine. Deuter. 4, custodi temetipsum et animam tuam solicite, ne insipientium, scilicet haereticorum, errore, quo errant et alios errare faciunt, traducti, idest ultra mensuram seu metas et terminos fidei ducti. Proverb. 22, ne transgrediaris terminos antiquos"}
+     ]
+    }
+   ]
+  }
+ }
+}
