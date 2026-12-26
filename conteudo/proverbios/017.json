@@ -1,0 +1,109 @@
+{
+ "livro": "proverbios",
+ "cap": 17,
+ "estado": "em revisão",
+ "atualizado": "2026-12-26",
+ "trechos": [
+  {"id": "1", "titulo": "A paz e a amizade", "de": 1}
+ ],
+ "texto": [
+  {"s": "A paz e a amizade"},
+  {"v": 1, "l": ["Mais vale um pedaço de pão seco com tranquilidade", "do que uma casa cheia de banquetes com brigas."]},
+  {"v": 2, "l": ["O servo sensato dominará o filho que envergonha", "e repartirá a herança com os irmãos."], "np": 1},
+  {"v": 3, "l": ["O crisol é para a prata, e o forno para o ouro,", "mas quem prova os corações é o Senhor."], "np": 1},
+  {"v": 4, "l": ["O malfeitor presta atenção aos lábios iníquos,", "e o mentiroso dá ouvidos à língua maldosa."], "np": 1},
+  {"v": 5, "l": ["Quem zomba do pobre ultraja o seu Criador;", "quem se alegra com a desgraça não ficará impune."], "np": 1},
+  {"v": 6, "l": ["Os netos são a coroa dos anciãos,", "e a glória dos filhos são os seus pais."], "np": 1},
+  {"v": 7, "l": ["Palavras elevadas não ficam bem ao insensato;", "muito menos palavras mentirosas ao nobre."], "np": 1},
+  {"v": 8, "l": ["O presente é uma pedra mágica aos olhos de quem o dá:", "para onde quer que se volte, tem êxito."], "np": 1},
+  {"v": 9, "l": ["Quem encobre a ofensa busca a amizade,", "mas quem a repete afasta o amigo íntimo."], "np": 1},
+  {"v": 10, "l": ["Uma repreensão impressiona mais o inteligente", "do que cem golpes o insensato."], "np": 1},
+  {"v": 11, "l": ["O mau só busca a rebelião,", "mas um mensageiro cruel será enviado contra ele."], "np": 1},
+  {"v": 12, "l": ["Mais vale encontrar uma ursa a quem roubaram os filhotes", "do que um insensato na sua insensatez."], "np": 1},
+  {"v": 13, "l": ["Quem paga o bem com o mal", "não verá o mal afastar-se da sua casa."], "np": 1},
+  {"v": 14, "l": ["Começar uma contenda é como abrir uma represa;", "antes que a disputa se acenda, desiste."], "np": 1},
+  {"v": 15, "l": ["Absolver o ímpio e condenar o justo", "são ambos uma abominação para o Senhor."], "np": 1},
+  {"v": 16, "l": ["De que serve o dinheiro na mão do insensato?", "Para comprar a sabedoria, se não tem juízo?"], "np": 1},
+  {"v": 17, "l": ["O amigo ama em todo o tempo,", "e o irmão nasce para a hora da angústia."], "np": 1},
+  {"v": 18, "l": ["O homem sem juízo dá a mão", "e fica por fiador diante do seu próximo."], "np": 1},
+  {"v": 19, "l": ["Quem ama a ofensa ama a contenda;", "quem levanta muito a sua porta procura a ruína."], "np": 1},
+  {"v": 20, "l": ["O de coração perverso não encontra o bem,", "e o de língua enganadora cai na desgraça."], "np": 1},
+  {"v": 21, "l": ["Quem gera um insensato gera para si tristeza,", "e o pai do tolo não terá alegria."], "np": 1},
+  {"v": 22, "l": ["O coração alegre é um bom remédio,", "mas o espírito abatido seca os ossos."], "np": 1},
+  {"v": 23, "l": ["O ímpio aceita presentes às escondidas", "para desviar as veredas da justiça."], "np": 1},
+  {"v": 24, "l": ["A sabedoria está diante do rosto do inteligente,", "mas os olhos do insensato vagueiam até os confins da terra."], "np": 1},
+  {"v": 25, "l": ["O filho insensato é o desgosto do pai", "e a amargura daquela que o gerou."], "np": 1},
+  {"v": 26, "l": ["Não é bom multar o justo,", "nem castigar os nobres pela sua retidão."], "np": 1},
+  {"v": 27, "l": ["Quem modera as suas palavras tem conhecimento,", "e o homem de espírito calmo é inteligente."], "np": 1},
+  {"v": 28, "l": ["Até o insensato, quando se cala, passa por sábio;", "quem fecha os lábios passa por inteligente."], "np": 1}
+ ],
+ "notas": [],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "pao",
+     "titulo": "«Um pedaço de pão seco com tranquilidade»: o pouco com paz",
+     "versiculos": [1],
+     "itens": [
+      {"id": "ambrosio-dos-deveres-2-21-generoso-nao-prodigo", "autor": "Santo Ambrósio", "sobre": "bispo de Milão (c. 340–397), Doutor da Igreja", "obra": "Os deveres dos ministros (De officiis ministrorum)", "passagem": "II, 21, 108–109 (PL 16, 132)", "texto": "Também nisto a venerável Escritura se precaveu contra a avareza, para que ela não pudesse pôr obstáculo à hospitalidade, ao dizer: «Melhor é uma acolhida com verduras». E mais adiante: «Melhor é o pão com doçura e paz». A Escritura não nos ensina a ser pródigos, mas generosos.", "link": "https://mlat.uzh.ch/browser/cps_2.AmbMed.DeOfMi", "original": "Sed etiam in hoc adversus avaritiam, ne quod afferre possit impedimentum, prospexit Scriptura venerabilis, dicens: Quia melior est hospitalitas cum oleribus. Et infra: Melior est panis in suavitate cum pace. Non enim prodigos nos docet esse Scriptura, sed liberales."},
+      {"id": "hugo-postilla-17-1-fartura-com-briga-na-alma", "autor": "Hugo de São Caro (atribuído)", "sobre": "dominicano e cardeal (c. 1195–1263), comentador de toda a Bíblia; comentário ao Apocalipse de atribuição incerta", "obra": "Postila sobre os Provérbios (Postilla in Proverbia Salomonis)", "passagem": "Postila sobre os Provérbios, sobre 17,1 (edição antiga digitalizada no archive.org)", "texto": "«Mais vale um pedaço de pão seco», isto é, poucos bens, com alegria, isto é, com paz e sossego de espírito, «do que uma casa cheia de banquetes com brigas», isto é, muitas riquezas com cuidados e preocupações, que são uma briga dentro da alma. Eclesiastes 5: Doce é o sono do trabalhador, coma pouco ou muito; mas a fartura do rico não o deixa dormir.", "link": "https://archive.org/details/bub_gb_7_vY32B4lvYC", "original": "Melior est buccella sicca, id est modica substantia. Cum gaudio, id est cum pace et quiete mentis. Quam domus plena victimis cum jurgio, id est quam multae divitiae cum cura et sollicitudine, quae est jurgium mentis. Eccl. 5: Dulcis est somnus operanti, sive parum sive multum comedat; saturitas autem divitis non sinit eum dormire."}
+     ]
+    },
+    {
+     "id": "crisol",
+     "titulo": "«O crisol é para a prata»: Deus prova os corações na tribulação",
+     "versiculos": [3],
+     "itens": [
+      {"id": "lapide-17-3-ourives-separa-a-escoria", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário aos Provérbios de Salomão (Commentaria in Proverbia Salomonis)", "passagem": "Comentário aos Provérbios, sobre 17,3 (Commentaria in Sacram Scripturam, t. III, ed. Vivès (Paris), 1854)", "texto": "Como o ourives, no forno, escolhe o ouro e joga fora a escória, derretida e separada dele pela força do fogo, assim Deus escolhe os corações dos santos, que no fogo da tribulação permaneceram sólidos e constantes; e rejeita os dos ímpios, que nele se derreteram e se desfizeram como escória.", "link": "https://archive.org/details/bub_gb_c_zard4mK88C", "original": "Sicut aurifex in camino seligit aurum, et reiicit scoriam vi ignis liquatam et separatam ab auro; sic Deus eligit corda Sanctorum, quae in igne tribulationis solida et constantia perstiterunt; impiorum vero, qui in ea instar scoriae liquati defecerunt, respuit."}
+     ]
+    },
+    {
+     "id": "pobre",
+     "titulo": "«Quem zomba do pobre ultraja o seu Criador»: o pobre desprezado, o mau adulado",
+     "versiculos": [5, 15],
+     "itens": [
+      {"id": "ambrosio-salmo-118-zombar-do-pobre-imagem-de-deus", "autor": "Santo Ambrósio", "sobre": "bispo de Milão (c. 340–397), Doutor da Igreja", "obra": "Exposição do Salmo 118 (Expositio in Psalmum David CXVIII)", "passagem": "Sermão 10, 25–26 (PL 15, 1340)", "texto": "Quem coroa a imagem do imperador honra, sem dúvida, aquele cuja imagem coroou; e quem despreza a estátua do imperador, cuspindo nela, é ao próprio imperador que parece injuriar. Vês, então, que caminhamos entre muitas imagens de Cristo? Cuidemos para não parecer que arrancamos a coroa que Cristo pôs sobre cada uma delas. Pois quem zomba do pobre irrita aquele que o fez.", "link": "https://mlat.uzh.ch/browser/cps_2.AmbMed.ExInPsD", "original": "Qui enim coronat imaginem imperatoris, utique illum honorat, cujus imaginem coronavit: et qui statuam contempserit imperatoris, imperatori utique cujus statuam consputaverit, fecisse videtur injuriam. [...] Vides ergo quia inter multas Christi imagines ambulamus? Caveamus ne coronam imagini detrahere videamur, quam unicuique Christus imposuit. [...] Qui enim irridet pauperem, exacerbat eum qui fecit illum."},
+      {"id": "hugo-postilla-17-5-nao-se-alegrar-com-a-ruina", "autor": "Hugo de São Caro (atribuído)", "sobre": "dominicano e cardeal (c. 1195–1263), comentador de toda a Bíblia; comentário ao Apocalipse de atribuição incerta", "obra": "Postila sobre os Provérbios (Postilla in Proverbia Salomonis)", "passagem": "Postila sobre os Provérbios, sobre 17,5 (edição antiga digitalizada no archive.org)", "texto": "«Quem se alegra com a ruína do outro não ficará impune», porque a própria alegria já é para ele uma ruína. Entende-se isso da queda no pecado, da morte ou da desgraça. De nenhuma ruína alheia, nem mesmo a do inimigo, devemos alegrar-nos; antes, devemos compadecer-nos e sentir pesar.", "link": "https://archive.org/details/bub_gb_7_vY32B4lvYC", "original": "Et qui in ruina laetatur alterius, non erit impunitus, quia ipsum gaudium est ei ruina. Et intelligitur hoc de ruina peccati, vel mortis, vel infortunii. De nulla enim ruina alterius, etiam inimici, gaudendum est, sed potius compatiendum, et dolendum."},
+      {"id": "jeronimo-isaias-5-20-justo-injusto-adular-poderosos", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Isaías (Commentaria in Isaiam)", "passagem": "II, sobre Is 5,20 (PL 24, 87)", "texto": "Para dizer o que penso: dificilmente alguém escapa da maldição contra os que chamam mal ao bem e bem ao mal, pois muitas vezes adulamos os maus por causa do seu poder e desprezamos os bons por causa da sua pobreza. Combina com isto o que Salomão diz nos Provérbios: «Quem julga injusto o justo e justo o injusto, ambos são abomináveis diante de Deus».", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Et ut loquar quod sentio: difficile hoc maledicto quis carere potest, cum et malis frequenter adulemur propter potentiam, et bonos despiciamus propter inopiam. [...] Et in hunc congruit sensum illud quod Salomon in Proverbiis loquitur: Qui judicat justum injustum, et injustum justum, abominabilis est uterque apud Deum."}
+     ]
+    },
+    {
+     "id": "ofensa",
+     "titulo": "Encobrir a ofensa e não amar a contenda",
+     "versiculos": [9, 19],
+     "itens": [
+      {"id": "hugo-postilla-17-9-encobrir-e-sepultar-um-morto", "autor": "Hugo de São Caro (atribuído)", "sobre": "dominicano e cardeal (c. 1195–1263), comentador de toda a Bíblia; comentário ao Apocalipse de atribuição incerta", "obra": "Postila sobre os Provérbios (Postilla in Proverbia Salomonis)", "passagem": "Postila sobre os Provérbios, sobre 17,9 (edição antiga digitalizada no archive.org)", "texto": "Encobrir a falta de outro é sepultar um morto, o que é obra de piedade. Ao contrário, revelá-la é desenterrar um morto, coisa das mais abomináveis.", "link": "https://archive.org/details/bub_gb_7_vY32B4lvYC", "original": "Celare delictum alterius, est sepelire mortuum, quod est opus pietatis. E converso, revelare est mortuum detumulare, quod est nefandissimum."},
+      {"id": "jeronimo-isaias-58-jejuar-e-amar-contendas", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Isaías (Commentaria in Isaiam)", "passagem": "XVI, sobre Is 58,3–4 (PL 24, 563)", "texto": "De que adianta empalidecer o rosto com jejuns, e jejuar para demandas e brigas, se a Escritura diz: «Quem ama o pecado se alegra com as contendas»? O servo do Senhor não deve brigar, mas ser manso e imitar aquele que diz: «Aprendei de mim, que sou manso e humilde de coração».", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Quid enim prodest jejuniis ora pallere, et ad lites et ad jurgia jejunare, dicente Scriptura, Qui amat peccata, gaudet jurgiis? Servum autem Domini non oportet litigare, sed esse mansuetum, et imitari eum qui dicit: Discite a me, quia mitis sum et humilis corde"}
+     ]
+    },
+    {
+     "id": "amigo",
+     "titulo": "«O amigo ama em todo o tempo»: a amizade que se prova na angústia",
+     "versiculos": [17],
+     "itens": [
+      {"id": "crisostomo-fragm-prov-17-17-amigo-na-tribulacao", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Fragmentos sobre os Provérbios (Fragmenta in Proverbia, catena; atribuição incerta)", "passagem": "Sobre 17,17 (PG 64, 713–716)", "texto": "«Tem um amigo para todo o tempo.» Isto é, que não sirva só na alegria, mas também na aflição, nas horas risonhas e nas difíceis, e nestas mais do que naquelas. Não se deve reconhecer o irmão só pela natureza, mas também pelos benefícios, pelo modo de viver e por estar ao nosso lado mil vezes. Para isso, diz a Escritura, é que nascem os irmãos: para partilhar contigo a desgraça; de modo que quem não faz isso nem merece o nome de irmão.", "link": "https://web.archive.org/web/2024id_/https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/Fragmenta%20in%20Proverbia.pdf", "original": "Εἰς πάντα καιρὸν φίλος ὑπαρχέτω σοι. Τουτέστιν οὐκ ἐν εὐφροσύνῃ μόνον ἐπιτήδειος, ἀλλὰ καὶ ἐν θλίψει, καὶ ἐν ἱλαροῖς, καὶ ἐν δυσχερέσι· καὶ τοῦτο μᾶλλον ἢ ἄλλο. [...] Οὐκ ἀπὸ τῆς φύσεως δεῖ μόνης τὸν ἀδελφὸν δοκιμάζειν, ἀλλὰ καὶ ἀπὸ τῆς εὐεργεσίας καὶ τῆς διαγωγῆς, καὶ τοῦ παρεστάναι μυριάκις. Διὰ τοῦτο γὰρ γεννῶνται, φησὶν, ἵνα κοινωνήσωσί σοι συμφορᾶς· ὥστε ὁ μὴ τοῦτο ποιῶν, οὐδὲ τῆς προσηγορίας ἐπάξιος."},
+      {"id": "tomas-collationes-17-17-amigo-se-prova-na-adversidade", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Conferências sobre os Dez Mandamentos (Collationes in decem praeceptis)", "passagem": "Conferências sobre os Dez Mandamentos, sobre o amor ao próximo (Corpus Thomisticum (texto leonino))", "texto": "Devemos amar o próximo com perseverança, assim como nos amamos a nós mesmos com perseverança. Provérbios 17: «O amigo ama em todo o tempo, e o irmão se prova na angústia», isto é, tanto no tempo da adversidade como no da prosperidade; e é sobretudo na adversidade que o amigo se prova. Saiba-se, porém, que duas coisas ajudam a conservar a amizade. A primeira é a paciência […]. A segunda é a humildade, que produz a primeira, a paciência.", "link": "https://www.corpusthomisticum.org/cac.html", "original": "Quartum, quod debemus eum diligere perseveranter, sicut et te perseveranter diligis. Prov. XVII, 17: omni tempore diligit qui amicus est, et frater in angustiis comprobatur: scilicet tam tempore adversitatis quam prosperitatis; immo tunc, scilicet tempore adversitatis, maxime probatur amicus, ut dicitur ibidem. Sed sciendum, quod duo sunt quae iuvant ad amicitiam conservandam. Primum est patientia [...]. Secundum est humilitas, quae causat primum, scilicet patientiam."}
+     ]
+    },
+    {
+     "id": "alegria",
+     "titulo": "«O coração alegre é um bom remédio»: a alegria e a tristeza no corpo",
+     "versiculos": [22],
+     "itens": [
+      {"id": "lapide-17-22-a-alegria-aparece-no-rosto", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário aos Provérbios de Salomão (Commentaria in Proverbia Salomonis)", "passagem": "Comentário aos Provérbios, sobre 17,22 (Commentaria in Sacram Scripturam, t. III, ed. Vivès (Paris), 1854)", "texto": "O coração alegre […] derrama a sua alegria no rosto e o torna corado, viçoso, vivo, risonho e luminoso. Por isso Santo Antão era reconhecido pelos peregrinos, no meio de muitos milhares de monges, só pelo brilho do rosto, que lhe vinha da alegria da alma.", "link": "https://archive.org/details/bub_gb_c_zard4mK88C", "original": "Cor laetum [...] suam laetitiam diffundit in vultum, cumque roseum, floridum, vivacem, ridentem et splendentem efficit. Unde S. Antonius inter multa millia monachorum a peregrinis agnoscebatur ex solo splendore vultus, quem illi suggerebat laetitia mentis."},
+      {"id": "tomas-sth-i-ii-q37-a4-tristeza-prejudica-o-corpo", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Suma Teológica (Summa Theologiae)", "passagem": "Suma Teológica I-II, q. 37, a. 4 (Corpus Thomisticum (texto leonino))", "texto": "Diz Provérbios 17: «O espírito triste seca os ossos». […] Entre todas as paixões da alma, a tristeza é a que mais prejudica o corpo. A razão é que ela contraria a vida humana pela própria direção do seu movimento. […] Pesa sobre a alma por um mal presente, cuja impressão é mais forte que a de um mal futuro.", "link": "https://www.corpusthomisticum.org/sth2026.html", "original": "Dicitur Prov. XVII, animus gaudens aetatem floridam facit, spiritus tristis exsiccat ossa. [...] Tristitia, inter omnes animae passiones, magis corpori nocet. Cuius ratio est, quia tristitia repugnat humanae vitae quantum ad speciem sui motus. [...] Aggravat animum ex malo praesenti, cuius est fortior impressio quam futuri."}
+     ]
+    },
+    {
+     "id": "moderacao",
+     "titulo": "«Quem modera as suas palavras»: falar pouco, devagar e sem ardor",
+     "versiculos": [27],
+     "itens": [
+      {"id": "hugo-postilla-17-27-machado-para-quebrar-um-ovo", "autor": "Hugo de São Caro (atribuído)", "sobre": "dominicano e cardeal (c. 1195–1263), comentador de toda a Bíblia; comentário ao Apocalipse de atribuição incerta", "obra": "Postila sobre os Provérbios (Postilla in Proverbia Salomonis)", "passagem": "Postila sobre os Provérbios, sobre 17,27 (edição antiga digitalizada no archive.org)", "texto": "A palavra deve ser moderada em cinco coisas. Primeiro, no falar demais […]. Segundo, na precipitação: Tiago 1: Todo homem seja pronto para ouvir e lento para falar. […] Terceiro, no ardor, para que ninguém cinja a espada a fim de matar uma pulga, como aquele que pediu emprestado um machado para quebrar um ovo.", "link": "https://archive.org/details/bub_gb_7_vY32B4lvYC", "original": "Moderari autem debet sermo a quinque. Primo, a multiloquio [...]. Secundo, a praecipitatione sermonis. Jacob 1. Sit omnis homo velox ad audiendum, tardus autem ad loquendum. [...] Tertio, a fervore, ut non pro occidendo pulice accingatur ensis. Sicut quidam, qui ad frangendum ovum mutuavit securim."}
+     ]
+    }
+   ]
+  }
+ }
+}

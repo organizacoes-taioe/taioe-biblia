@@ -1,0 +1,88 @@
+{
+ "livro": "proverbios",
+ "cap": 18,
+ "estado": "em revisão",
+ "atualizado": "2026-12-26",
+ "trechos": [
+  {"id": "1", "titulo": "O nome do Senhor, torre forte", "de": 1}
+ ],
+ "texto": [
+  {"s": "O nome do Senhor, torre forte"},
+  {"v": 1, "l": ["Quem se isola busca o seu próprio desejo", "e se irrita contra todo bom conselho."]},
+  {"v": 2, "l": ["O insensato não gosta da inteligência,", "mas só de exibir o que pensa."], "np": 1},
+  {"v": 3, "l": ["Quando vem o ímpio, vem também o desprezo,", "e com a desonra, o opróbrio."], "np": 1},
+  {"v": 4, "l": ["As palavras da boca do homem são águas profundas;", "a fonte da sabedoria é uma torrente que transborda."], "np": 1},
+  {"v": 5, "l": ["Não é bom favorecer o ímpio,", "para negar ao justo o seu direito."], "np": 1},
+  {"v": 6, "l": ["Os lábios do insensato entram em contendas,", "e a sua boca pede pancadas."], "np": 1},
+  {"v": 7, "l": ["A boca do insensato é a sua ruína,", "e os seus lábios, uma armadilha para a sua vida."], "np": 1},
+  {"v": 8, "l": ["As palavras do difamador são como guloseimas:", "descem até o fundo das entranhas."], "np": 1},
+  {"v": 9, "l": ["Quem é negligente no seu trabalho", "é irmão do que destrói."], "np": 1},
+  {"v": 10, "l": ["O nome do Senhor é uma torre forte;", "o justo corre para ela e fica em segurança."], "np": 1},
+  {"v": 11, "l": ["Os bens do rico são a sua cidade fortificada", "e, na sua imaginação, uma muralha alta."], "np": 1},
+  {"v": 12, "l": ["Antes da ruína, o coração do homem se exalta,", "mas a humildade precede a glória."], "np": 1},
+  {"v": 13, "l": ["Responder antes de ouvir", "é insensatez e vergonha."], "np": 1},
+  {"v": 14, "l": ["O espírito do homem o sustenta na doença;", "mas o espírito abatido, quem o levantará?"], "np": 1},
+  {"v": 15, "l": ["O coração inteligente adquire o conhecimento,", "e o ouvido dos sábios busca o conhecimento."], "np": 1},
+  {"v": 16, "l": ["O presente abre caminho ao homem", "e o leva à presença dos grandes."], "np": 1},
+  {"v": 17, "l": ["O primeiro a defender a sua causa parece ter razão,", "até que vem o outro e o examina."], "np": 1},
+  {"v": 18, "l": ["A sorte põe fim às contendas", "e decide entre os poderosos."], "np": 1},
+  {"v": 19, "l": ["O irmão ofendido é mais inacessível que uma cidade fortificada,", "e as contendas são como os ferrolhos de um palácio."], "np": 1},
+  {"v": 20, "l": ["O ventre do homem se farta do fruto da sua boca;", "ele se sacia com o produto dos seus lábios."], "np": 1},
+  {"v": 21, "l": ["A morte e a vida estão em poder da língua;", "quem gosta de usá-la comerá do seu fruto."], "np": 1},
+  {"v": 22, "l": ["Quem encontra uma esposa encontra um bem", "e alcança o favor do Senhor."], "np": 1},
+  {"v": 23, "l": ["O pobre fala com súplicas,", "mas o rico responde com dureza."], "np": 1},
+  {"v": 24, "l": ["Há companheiros que só servem para a ruína,", "mas há amigos mais chegados que um irmão."], "np": 1}
+ ],
+ "notas": [],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "negligente",
+     "titulo": "«Quem é negligente no seu trabalho»: a tibieza que desfaz o bem começado",
+     "versiculos": [9],
+     "itens": [
+      {"id": "gregorio-regra-pastoral-3-34-negligente-irmao-do-destruidor", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Regra pastoral (Regula pastoralis)", "passagem": "III, 34 (advertência aos que começam o bem e não o terminam) (PL 77)", "texto": "Salomão diz: «Quem é mole e desleixado no seu trabalho é irmão de quem destrói o que fez». Porque quem não leva a cabo com firmeza o bem começado imita, pela frouxidão da negligência, a mão de quem demole. Deve-se admoestar a esses que considerem que teria sido mais tolerável não tomar o caminho reto do que, depois de tomá-lo, voltar para trás.", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.RegPas", "original": "Hinc est enim quod per Salomonem dicitur: Qui mollis et dissolutus est in opere suo, frater est sua opera dissipantis. Quia videlicet qui coepta bona districte non exsequitur, dissolutione negligentiae manum destruentis imitatur. [...] Admonendi sunt ut perpendant quod tolerabilius esse potuisset recti viam non arripere, quam arrepta post tergum redire."},
+      {"id": "dionisio-enarratio-18-9-tibio-irmao-do-que-destroi", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Exposição dos Provérbios de Salomão (Enarratio in Proverbia Salomonis)", "passagem": "Exposição dos Provérbios, sobre 18,9 (edição antiga digitalizada no archive.org, p. 84)", "texto": "«Quem é mole e frouxo no seu trabalho», isto é, relaxado e negligente ao executá-lo, «é irmão do que destrói as próprias obras», isto é, do que as arruína em vez de levá-las adiante: porque se parecem no pecado aquele que serve a Deus com tibieza e aquele que deixa de lado a obra de Deus. Ambos devem temer o que diz Jeremias: Maldito o que faz a obra de Deus com negligência ou com fraude.", "link": "https://archive.org/details/ARes21116", "original": "Qui mollis et dissolutus est in opere suo, id est, remissus et negligens in exequutione operis sui, frater est sua opera dissipantis, id est, destruentis, non prosequentis: quia in peccato sunt similes, qui tepide servit Deo, et qui opus Dei postponit: estque utrisque timendum, quod loquitur Ieremias: Maledictus qui facit opus Dei negligenter aut fraudulenter."}
+     ]
+    },
+    {
+     "id": "torre",
+     "titulo": "«O nome do Senhor é uma torre forte»: refugiar-se na invocação de Deus",
+     "versiculos": [10],
+     "itens": [
+      {"id": "gerhoh-salmo-60-torre-forte-o-nome-do-senhor", "autor": "Gerhoh de Reichersberg", "sobre": "cônego regular, preboste de Reichersberg (1093–1169); escritor eclesiástico, não canonizado", "obra": "Comentário áureo aos Salmos (Commentarius aureus in Psalmos)", "passagem": "Sobre o Sl 60 (61), 4 (PL 193–194)", "texto": "Tu, Deus forte, és para mim uma torre de fortaleza, para onde fugirei da face do inimigo, do homem maligno ou do próprio diabo, que anda ao redor procurando a quem devorar. «O nome do Senhor é uma torre fortíssima», diz Salomão, «para ela corre o justo», isto é, invocando o nome do Senhor quando o seu coração está angustiado. Nesta torre não só evitamos os dardos do inimigo, mas também, em segurança, lançamos dela contra ele os dardos das orações e das boas obras, para que seja esmagado.", "link": "https://mlat.uzh.ch/browser/cps_2.GerRei.CoAuInP", "original": "qua tu, Deus fortis, mihi es turris fortitudinis, ad quam fugiam a facie inimici, hominis maligni, vel ipsius diaboli, qui circuit quaerens quem devoret. «Turris fortissima nomen Domini,» ait Salomon, «ad ipsam currit justus,» invocando videlicet nomen Domini, dum anxiatur cor ejus. In turre hac non solum tela inimici vitamus, sed in illum de ipsa securi mittimus tela precum vel operum, quibus conteratur."},
+      {"id": "lapide-18-10-sinal-da-cruz-torre-do-nome", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário aos Provérbios de Salomão (Commentaria in Proverbia Salomonis)", "passagem": "Comentário aos Provérbios, sobre 18,10 (Commentaria in Sacram Scripturam, t. III, ed. Vivès (Paris), 1854)", "texto": "Por «nome» pode-se entender a força e a onipotência de Deus, pois o nome de Deus é Onipotente, Poderosíssimo, Fortíssimo, Deus de Israel. No mesmo sentido, quando nos persignamos, dizemos: Em nome, isto é, pelo poder, do Pai e do Filho e do Espírito Santo, subentendendo: começo ou faço esta obra.", "link": "https://archive.org/details/bub_gb_c_zard4mK88C", "original": "Tertio, per nomen accipias robur et omnipotentiam Dei; Dei enim nomen est omnipotens, praepotens, fortissimus, Deus Israel, etc. unde Septuag. vertunt: Magnificentia fortitudinis est nomen Domini, uti paulo ante dixi. Simili sensu signantes nos cruce dicimus: In nomine (id est in virtute) Patris et Filii et Spiritus sancti, supple ordior vel facio hoc opus."}
+     ]
+    },
+    {
+     "id": "ruina",
+     "titulo": "«Antes da ruína, o coração se exalta»: a soberba já é uma queda",
+     "versiculos": [12],
+     "itens": [
+      {"id": "agostinho-cidade-de-deus-14-13-queda-escondida", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "A Cidade de Deus (De civitate Dei)", "passagem": "XIV, 13, 2 (PL 41, 421–422)", "texto": "É verdade o que está escrito: «Antes da ruína o coração se exalta, e antes da glória se humilha». A queda que acontece no escondido vem antes da queda que se vê, embora não seja tida por queda. Quem, com efeito, considera queda a exaltação, quando nela já há a falha de ter abandonado o Altíssimo? E ouso dizer que é útil aos soberbos cair em algum pecado claro e manifesto, para que desagradem a si mesmos, eles que, agradando a si mesmos, já tinham caído. Foi mais saudável para Pedro desagradar a si mesmo quando chorou do que agradar a si mesmo quando presumiu.", "link": "https://mlat.uzh.ch/browser/cps_2.AugHip.DeCiDe", "original": "Verum est enim quod scriptum est: Ante ruinam exaltatur cor, et ante gloriam humiliatur. Illa prorsus ruina quae fit in occulto, praecedit ruinam quae fit in manifesto, dum illa ruina esse non putatur. Quis enim exaltationem ruinam putat; cum jam ibi sit defectus, quo est relictus Excelsus? [...] Et audeo dicere, superbis esse utile cadere in aliquod apertum manifestumque peccatum, unde sibi displiceant, qui jam sibi placendo ceciderant. Salubrius enim Petrus sibi displicuit quando flevit, quam sibi placuit quando praesumpsit."},
+      {"id": "dionisio-enarratio-18-12-soberba-antes-da-queda", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Exposição dos Provérbios de Salomão (Enarratio in Proverbia Salomonis)", "passagem": "Exposição dos Provérbios, sobre 18,12 (edição antiga digitalizada no archive.org, p. 84)", "texto": "«Antes da ruína, o coração do homem se exalta»: isto é, incha de soberba antes de ser derrubado e condenado pelo castigo merecido. Pois a culpa vem antes da pena. Por isso diz o Juiz: Quem se exalta será humilhado.", "link": "https://archive.org/details/ARes21116", "original": "Antequam conteratur, exaltatur cor hominis: id est, per superbiam intumescit antequam per debitam poenam deiiciatur et condemnetur. Culpa enim poenam praecedit. Propter quod loquitur iudex: Qui se exaltat, humiliabitur."}
+     ]
+    },
+    {
+     "id": "lingua",
+     "titulo": "«A morte e a vida estão em poder da língua»",
+     "versiculos": [21],
+     "itens": [
+      {"id": "agostinho-salmo-120-as-maos-da-lingua", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Comentários aos Salmos (Enarrationes in Psalmos)", "passagem": "Salmo 120 (121) (PL 37, 1613–1614)", "texto": "Diz a Escritura num lugar: «A morte e a vida estão nas mãos da língua». Conhecemos as línguas, pedaços de carne que se movem na boca e, batendo no céu da boca e nos dentes, formam os sons com que falamos: que me mostrem as mãos da língua. A língua, portanto, não tem mãos, e tem mãos. Quais são as mãos da língua? O poder da língua. O que significa «A morte e a vida estão nas mãos da língua»? «Por tuas palavras serás justificado, e por tuas palavras serás condenado.»", "link": "https://mlat.uzh.ch/browser/cps_2.AugHip.EnInPs2", "original": "Ait quodam loco Scriptura: «Mors et vita in manibus linguae». Novimus linguas frustra quaedam carnis; in ore moventur, et percutiendo palatum et dentes, distinguunt sonos quibus loquimur: ostendantur mihi manus linguae. Lingua ergo non habet manus, et habet manus. Quae sunt manus linguae? Potestas linguae. Quid est, «Mors et vita in manibus linguae? Ex ore tuo justificaberis, et ex ore tuo condemnaberis»."},
+      {"id": "bernardo-diversos-17-morte-e-vida-na-lingua", "autor": "São Bernardo de Claraval", "sobre": "abade cisterciense (1090–1153), Doutor da Igreja", "obra": "Sermões sobre diversos assuntos (Sermones de diversis)", "passagem": "Sermão 17 (sobre a tríplice guarda: da mão, da língua e do coração) (PL 183)", "texto": "A palavra também é de grande utilidade, e muitas vezes se acha na língua um fruto preciosíssimo. Convém, pois, ter com ela maior cuidado e guardá-la com mais atenção, porque, como diz a Escritura, «a morte e a vida estão nas mãos da língua». Se nela houvesse apenas vida, não precisaria sequer ser circuncidada; se apenas morte, deveria até ser cortada.", "link": "https://mlat.uzh.ch/browser/cps_2.BerCla.SeDeDi2", "original": "Est quoque magna nihilominus sermonis utilitas, et frequenter in lingua fructus praetiosissimus reperitur. [...] Sane propterea majorem ei diligentiam, et diligentiorem custodiam convenit exhiberi, quod sit, juxta Scripturam, mors et vita in manibus linguae. Alioquin si sola inesset vita, nec circumcisio quidem ei, si sola mors, etiam abscissio deberetur."}
+     ]
+    },
+    {
+     "id": "esposa-amigo",
+     "titulo": "A boa esposa e o amigo mais chegado que um irmão",
+     "versiculos": [22, 24],
+     "itens": [
+      {"id": "lapide-18-22-boa-esposa-coisa-rara", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário aos Provérbios de Salomão (Commentaria in Proverbia Salomonis)", "passagem": "Comentário aos Provérbios, sobre 18,22 (Commentaria in Sacram Scripturam, t. III, ed. Vivès (Paris), 1854)", "texto": "A palavra «encontra» significa que a boa esposa, a mulher de valor, é coisa rara e, por isso, deve ser procurada com grande empenho e cuidado. Muitos procuram uma esposa bonita, outros uma nobre, outros uma rica; poucos uma que seja boa e forte, que é o que mais se deve procurar e que poucos alcançam.", "link": "https://archive.org/details/bub_gb_c_zard4mK88C", "original": "Verbum invenit significat rem raram esse mulierem bonam, puta viraginem, ac proinde magno studio et cura vestigandam. Multi enim quaerunt uxorem pulchram, alii nobilem, alii opulentam, pauci bonam et virilem, quod tamen praecipue quaerendum est, et paucis obtingit."},
+      {"id": "tomas-sth-ii-ii-q26-a8-amigos-escolhidos-e-parentes", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Suma Teológica (Summa Theologiae)", "passagem": "Suma Teológica II-II, q. 26, a. 8, resposta à 1ª objeção (Corpus Thomisticum (texto leonino))", "texto": "Como a amizade entre companheiros nasce da própria escolha, nas coisas que dependem da nossa escolha, como o modo de agir, ela pesa mais que o amor aos parentes: nelas concordamos mais com os amigos. A amizade entre parentes, porém, é mais estável, por ser mais natural, e prevalece no que toca à natureza. Por isso estamos mais obrigados a eles quando se trata de prover ao necessário.", "link": "https://www.corpusthomisticum.org/sth3025.html", "original": "Quia amicitia sociorum propria electione contrahitur in his quae sub nostra electione cadunt, puta in agendis, praeponderat haec dilectio dilectioni consanguineorum, ut scilicet magis cum illis consentiamus in agendis. Amicitia tamen consanguineorum est stabilior, utpote naturalior existens, et praevalet in his quae ad naturam spectant. Unde magis eis tenemur in provisione necessariorum."}
+     ]
+    }
+   ]
+  }
+ }
+}
