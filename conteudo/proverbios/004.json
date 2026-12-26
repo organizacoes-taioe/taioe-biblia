@@ -4,247 +4,112 @@
  "estado": "em preparo",
  "atualizado": "2026-12-26",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "Adquire a sabedoria",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "Os dois caminhos",
-   "de": 10
-  },
-  {
-   "id": "3",
-   "titulo": "Guarda o teu coração",
-   "de": 20
-  }
+  {"id": "1", "titulo": "Adquire a sabedoria", "de": 1},
+  {"id": "2", "titulo": "Os dois caminhos", "de": 10},
+  {"id": "3", "titulo": "Guarda o teu coração", "de": 20}
  ],
  "texto": [
-  {
-   "s": "Adquire a sabedoria"
-  },
-  {
-   "v": 1,
-   "l": [
-    "Escutai, filhos, a disciplina de um pai;",
-    "prestai atenção para conhecer a inteligência,"
-   ]
-  },
-  {
-   "v": 2,
-   "l": [
-    "pois eu vos dou uma boa doutrina:",
-    "não abandoneis o meu ensinamento."
-   ],
-   "np": 1
-  },
-  {
-   "v": 3,
-   "l": [
-    "Também eu fui filho para o meu pai,",
-    "terno e único aos olhos da minha mãe."
-   ],
-   "np": 1
-  },
-  {
-   "v": 4,
-   "l": [
-    "Ele me ensinava e me dizia:",
-    "Que o teu coração retenha as minhas palavras;",
-    "guarda os meus mandamentos e viverás."
-   ],
-   "np": 1
-  },
-  {
-   "v": 5,
-   "l": [
-    "Adquire a sabedoria, adquire a inteligência;",
-    "não esqueças as palavras da minha boca nem te desvies delas."
-   ],
-   "np": 1
-  },
-  {
-   "v": 6,
-   "l": [
-    "Não a abandones, e ela te guardará;",
-    "ama-a, e ela te protegerá."
-   ],
-   "np": 1
-  },
-  {
-   "v": 7,
-   "l": [
-    "O princípio da sabedoria é: adquire a sabedoria;",
-    "com tudo o que possuis, adquire a inteligência."
-   ],
-   "np": 1
-  },
-  {
-   "v": 8,
-   "l": [
-    "Estima-a, e ela te exaltará;",
-    "ela te honrará, se a abraçares."
-   ],
-   "np": 1
-  },
-  {
-   "v": 9,
-   "l": [
-    "Porá na tua cabeça uma coroa graciosa,",
-    "te dará um diadema de glória."
-   ],
-   "np": 1
-  },
-  {
-   "s": "Os dois caminhos"
-  },
-  {
-   "v": 10,
-   "l": [
-    "Escuta, meu filho, e acolhe as minhas palavras,",
-    "e se multiplicarão os anos da tua vida."
-   ]
-  },
-  {
-   "v": 11,
-   "l": [
-    "Eu te ensinei o caminho da sabedoria,",
-    "te conduzi pelas veredas da retidão."
-   ],
-   "np": 1
-  },
-  {
-   "v": 12,
-   "l": [
-    "Quando andares, os teus passos não serão estorvados;",
-    "se correres, não tropeçarás."
-   ],
-   "np": 1
-  },
-  {
-   "v": 13,
-   "l": [
-    "Agarra-te à disciplina, não a largues;",
-    "guarda-a, porque ela é a tua vida."
-   ],
-   "np": 1
-  },
-  {
-   "v": 14,
-   "l": [
-    "Não entres na vereda dos ímpios,",
-    "nem sigas pelo caminho dos maus."
-   ],
-   "np": 1
-  },
-  {
-   "v": 15,
-   "l": [
-    "Evita-o, não passes por ele;",
-    "desvia-te dele e segue adiante."
-   ],
-   "np": 1
-  },
-  {
-   "v": 16,
-   "l": [
-    "Pois eles não dormem se não fizerem o mal;",
-    "perdem o sono se não fizerem alguém cair."
-   ],
-   "np": 1
-  },
-  {
-   "v": 17,
-   "l": [
-    "Comem o pão da impiedade",
-    "e bebem o vinho da violência."
-   ],
-   "np": 1
-  },
-  {
-   "v": 18,
-   "l": [
-    "Mas a vereda dos justos é como a luz da aurora,",
-    "que vai brilhando mais e mais até o pleno dia."
-   ],
-   "np": 1
-  },
-  {
-   "v": 19,
-   "l": [
-    "O caminho dos ímpios é como a escuridão:",
-    "não sabem em que tropeçam."
-   ],
-   "np": 1
-  },
-  {
-   "s": "Guarda o teu coração"
-  },
-  {
-   "v": 20,
-   "l": [
-    "Meu filho, presta atenção às minhas palavras,",
-    "inclina o ouvido aos meus discursos;"
-   ]
-  },
-  {
-   "v": 21,
-   "l": [
-    "que não se afastem dos teus olhos;",
-    "guarda-os no fundo do coração,"
-   ],
-   "np": 1
-  },
-  {
-   "v": 22,
-   "l": [
-    "pois são vida para quem os encontra",
-    "e saúde para todo o seu corpo."
-   ],
-   "np": 1
-  },
-  {
-   "v": 23,
-   "l": [
-    "Acima de tudo o que se guarda, guarda o teu coração,",
-    "porque dele procedem as fontes da vida."
-   ],
-   "np": 1
-  },
-  {
-   "v": 24,
-   "l": [
-    "Afasta de ti a boca perversa,",
-    "e mantém longe de ti os lábios enganadores."
-   ],
-   "np": 1
-  },
-  {
-   "v": 25,
-   "l": [
-    "Que os teus olhos olhem para a frente,",
-    "e o teu olhar se dirija direto diante de ti."
-   ],
-   "np": 1
-  },
-  {
-   "v": 26,
-   "l": [
-    "Aplana a vereda dos teus pés,",
-    "e todos os teus caminhos serão firmes."
-   ],
-   "np": 1
-  },
-  {
-   "v": 27,
-   "l": [
-    "Não te desvies nem para a direita nem para a esquerda;",
-    "afasta o teu pé do mal."
-   ],
-   "np": 1
-  }
+  {"s": "Adquire a sabedoria"},
+  {"v": 1, "l": ["Escutai, filhos, a disciplina de um pai;", "prestai atenção para conhecer a inteligência,"]},
+  {"v": 2, "l": ["pois eu vos dou uma boa doutrina:", "não abandoneis o meu ensinamento."], "np": 1},
+  {"v": 3, "l": ["Também eu fui filho para o meu pai,", "terno e único aos olhos da minha mãe."], "np": 1},
+  {"v": 4, "l": ["Ele me ensinava e me dizia:", "Que o teu coração retenha as minhas palavras;", "guarda os meus mandamentos e viverás."], "np": 1},
+  {"v": 5, "l": ["Adquire a sabedoria, adquire a inteligência;", "não esqueças as palavras da minha boca nem te desvies delas."], "np": 1},
+  {"v": 6, "l": ["Não a abandones, e ela te guardará;", "ama-a, e ela te protegerá."], "np": 1},
+  {"v": 7, "l": ["O princípio da sabedoria é: adquire a sabedoria;", "com tudo o que possuis, adquire a inteligência."], "np": 1},
+  {"v": 8, "l": ["Estima-a, e ela te exaltará;", "ela te honrará, se a abraçares."], "np": 1},
+  {"v": 9, "l": ["Porá na tua cabeça uma coroa graciosa,", "te dará um diadema de glória."], "np": 1},
+  {"s": "Os dois caminhos"},
+  {"v": 10, "l": ["Escuta, meu filho, e acolhe as minhas palavras,", "e se multiplicarão os anos da tua vida."]},
+  {"v": 11, "l": ["Eu te ensinei o caminho da sabedoria,", "te conduzi pelas veredas da retidão."], "np": 1},
+  {"v": 12, "l": ["Quando andares, os teus passos não serão estorvados;", "se correres, não tropeçarás."], "np": 1},
+  {"v": 13, "l": ["Agarra-te à disciplina, não a largues;", "guarda-a, porque ela é a tua vida."], "np": 1},
+  {"v": 14, "l": ["Não entres na vereda dos ímpios,", "nem sigas pelo caminho dos maus."], "np": 1},
+  {"v": 15, "l": ["Evita-o, não passes por ele;", "desvia-te dele e segue adiante."], "np": 1},
+  {"v": 16, "l": ["Pois eles não dormem se não fizerem o mal;", "perdem o sono se não fizerem alguém cair."], "np": 1},
+  {"v": 17, "l": ["Comem o pão da impiedade", "e bebem o vinho da violência."], "np": 1},
+  {"v": 18, "l": ["Mas a vereda dos justos é como a luz da aurora,", "que vai brilhando mais e mais até o pleno dia."], "np": 1},
+  {"v": 19, "l": ["O caminho dos ímpios é como a escuridão:", "não sabem em que tropeçam."], "np": 1},
+  {"s": "Guarda o teu coração"},
+  {"v": 20, "l": ["Meu filho, presta atenção às minhas palavras,", "inclina o ouvido aos meus discursos;"]},
+  {"v": 21, "l": ["que não se afastem dos teus olhos;", "guarda-os no fundo do coração,"], "np": 1},
+  {"v": 22, "l": ["pois são vida para quem os encontra", "e saúde para todo o seu corpo."], "np": 1},
+  {"v": 23, "l": ["Acima de tudo o que se guarda, guarda o teu coração,", "porque dele procedem as fontes da vida."], "np": 1},
+  {"v": 24, "l": ["Afasta de ti a boca perversa,", "e mantém longe de ti os lábios enganadores."], "np": 1},
+  {"v": 25, "l": ["Que os teus olhos olhem para a frente,", "e o teu olhar se dirija direto diante de ti."], "np": 1},
+  {"v": 26, "l": ["Aplana a vereda dos teus pés,", "e todos os teus caminhos serão firmes."], "np": 1},
+  {"v": 27, "l": ["Não te desvies nem para a direita nem para a esquerda;", "afasta o teu pé do mal."], "np": 1}
  ],
  "notas": [],
- "comentarios": {}
+ "comentarios": {
+  "2": {
+   "temas": [
+    {
+     "id": "veredas-retas",
+     "titulo": "«Se correres, não tropeçarás»: o caminho da sabedoria",
+     "versiculos": [11, 12],
+     "itens": [
+      {"id": "aldobrandino-sermoes-137-pr-4-11-12-via-da-sabedoria", "autor": "Aldobrandino de Cavalcanti", "sobre": "frade dominicano, bispo de Orvieto (m. 1279); não canonizado", "obra": "Sermões (Sermones)", "passagem": "Sermão 137, parte 1 (sobre Pr 4,11-12) (Corpus Thomisticum (seção de autores dominicanos e outros; texto digital de R. Busa); o autor comenta o texto da Vulgata, e só entra o que vale também para o nosso texto do hebraico)", "texto": "Em segundo lugar, o caminho da sabedoria. Provérbios 4: «Eu te ensinei o caminho da sabedoria, te conduzi pelas veredas da retidão» (isto é, dos bons conselhos); «quando andares, os teus passos não serão estorvados; se correres, não tropeçarás. Agarra-te à disciplina, não a largues.» A interlinear: assim os maus, que tropeçam no meio da carreira. A Glosa: as ações da retidão, quando se começam, parecem estreitas; mas quando se avança, já pelo costume parecem espaçosas; e quem se esforça em ação perversa encontra tropeço no meio da corrida, porque, não prevendo, é arrebatado de repente para a pena.", "link": "https://www.corpusthomisticum.org/xaw1.html", "original": "Secundo viam sapientiae. Prov. 4: viam sapientiae monstrabo ibi; ducam te per semitas aequitatis, idest consilia: quas cum ingressus fueris, non arctabuntur gressus tui, et currens non habebis offendiculum. Tene disciplinam, ne dimittas eam. Interlinearis: ut mali, qui medio cursu offendunt. Glossa: actiones aequitatis cum inchoantur, arctae videntur; sed cum profectum capiunt, jam ex consuetudine spatiosae videntur: et qui in prava actione desudant, offendiculum in medio cursu reperiunt; quia extemplo dum non praevident, rapiuntur ad poenam."},
+      {"id": "tomas-hebreus-4-pr-4-11-12-correr-sem-tropecar", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário à Epístola aos Hebreus (Super Epistolam ad Hebraeos lectura)", "passagem": "Super Heb., cap. 4, lição 2 (sobre Hb 4,11, com Pr 4,11-12) (Corpus Thomisticum (texto digital de R. Busa sobre as edições Marietti); Tomás comenta o texto da Vulgata, e só entra o que vale também para o nosso texto do hebraico)", "texto": "Como se deve apressar, ensina o Apóstolo em 1 Coríntios 9,25: quem corre e luta abstém-se de tudo. Deve-se, pois, apressar-se, pondo de lado os impedimentos, não só para nos abstermos dos pecados, mas também para evitar as ocasiões de pecar. Provérbios 4,11: «Eu te conduzirei pelas veredas da retidão.» Mas há uma objeção em Provérbios 19,2: «Quem se apressa com os pés tropeça.» Respondo que há duas pressas: a da precipitação, que é reprovável, e a da prontidão e rapidez, que é louvável. Pois, como diz o Filósofo, é preciso deliberar por muito tempo, mas executar depressa o que foi deliberado; quando a pressa suprime a deliberação, então precipita e é viciosa, e a objeção vale para ela; mas a pressa que está na execução do que foi deliberado é virtuosa e louvada, e é a ela que o Apóstolo aqui exorta.", "link": "https://www.corpusthomisticum.org/che01.html", "original": "Quomodo autem festinandum sit, docet apostolus I Cor. IX, 25, quia qui currit, et qui certat ab omnibus se abstinet. Festinandum est ergo, deponendo impedimenta, non solum ut abstineamus a peccatis, sed etiam ut occasiones peccatorum vitemus. Prov. IV, 11: ducam te per semitas, et cetera. Sed contra Prov. XIX, 2: qui festinus est pedibus offendet. Respondeo. Duplex est festinantia, scilicet praecipitationis: et haec est reprehensibilis; alia tenuitatis et celeritatis; et haec est laudabilis. Nam, sicut dicit philosophus, omnes homines oportet consiliari diu, operari autem consiliata festinanter; quando ergo festinantia tollit consilium, tunc praecipitat, et est vitiosa, et secundum hanc verificatur obiectio, sed festinantia, quae est in executione consiliatorum, est virtuosa, et laudatur, et ad hanc hortatur hic apostolus."}
+     ]
+    },
+    {
+     "id": "caminho-dos-impios",
+     "titulo": "«Não dormem se não fizerem o mal»: o caminho dos ímpios na escuridão",
+     "versiculos": [16, 17, 19],
+     "itens": [
+      {"id": "dionisio-prov-4-16-o-habito-mau-e-o-sono-dos-impios", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário aos Provérbios de Salomão (Enarratio in Proverbia Salomonis)", "passagem": "Enarratio, Elucidatio cap. 4, sobre 4,16 (f. 24) (Enarratio in Proverbia Salomonis, em Quinque libri Sapientiales (Opera, Colônia 1555), Elucidatio cap. 4; texto lido na imagem da página, com as abreviaturas desfeitas (conferido na imagem))", "texto": "«Pois não dormem se não fizerem o mal»: os iníquos, habituados aos vícios, não sossegam se não passam a atos ilícitos, a que os inclina o hábito mau e o costume péssimo, que é como uma segunda natureza do malvado. Pois também o Filósofo atesta: «Cada um deseja, diz e faz o que é conforme ao que é.» […] Por isso Agostinho escreveu: «A pedra posta sobre o túmulo é a dura força do costume, que oprime a alma de modo que não a deixa ressurgir nem respirar.» Contudo, assim como ao costume se chega aos poucos, assim também, com o auxílio de Deus, ele é arrancado aos poucos, embora com dificuldade. Mas a alguns é infundida de repente tamanha abundância de graça que vencem logo e facilmente, e passam a abominar e a evitar tudo o que pouco antes lhes agradava por mau costume, como Agostinho confessa que lhe aconteceu.", "link": "https://archive.org/details/ARes21116", "original": "[Non enim dormiunt nisi malefecerint] id est, iniqui in vitiis assueti, non quiescunt, nisi procedant in actus illicitos, ad quos habitus pravus, consuetudoque pessima (quae est altera quaedam natura maligni) eos inclinant. Nam et Philosophus protestatur: Qualis quisque est, talia cupit, loquitur, operatur. [...] Hinc disseruit Aug.: Moles imposita monumento, ipsa est dura vis consuetudinis, qua premitur anima, ut nec resurgere nec respirare permittat. Verumtamen sicut ad consuetudinem paulatim pertingitur, sic ipsa paulatim Deo auxiliante eradicatur, quamvis difficulter id fiat. Attamen quibusdam repente tanta infunditur gratiae copia, ut celeriter atque faciliter vincant, abhorreant, vitent quicquid paulo ante ex prava consuetudine placuit, prout Augustinus sibi contigisse fatetur."},
+      {"id": "gorran-1-joao-2-pr-4-19-caminho-das-trevas", "autor": "Nicolau de Gorran", "sobre": "frade dominicano francês (c. 1232–1295), comentador da Escritura; não canonizado", "obra": "Comentário às Sete Epístolas Canônicas (In VII epistolas canonicas)", "passagem": "In VII epist. can., parte 4, cap. 2 (sobre 1Jo 2,11, com Pr 4,19) (Corpus Thomisticum (seção de autores dominicanos e outros; texto digital de R. Busa); o autor comenta o texto da Vulgata, e só entra o que vale também para o nosso texto do hebraico)", "texto": "Por isso se segue: «Quem odeia o seu irmão está nas trevas», isto é, na falta ou privação da luz da graça, «e anda nas trevas». A Glosa: pela própria ignorância ele vai de vício em vício; e a interlinear diz que progride para o pior. 2 Timóteo 3: «Os homens maus progredirão para o pior.» «E não sabe aonde vai», isto é, não considera o fim das suas obras. A Glosa: não prevê a que pena será entregue. Provérbios 4: «O caminho dos ímpios é como a escuridão: não sabem em que tropeçam.» Não sabem onde caem, porque as trevas, as do erro e do pecado, cegaram os seus olhos espirituais, isto é, a inteligência e o afeto; pois nem conhece a verdade, porque está nas trevas, nem deseja o bem, porque corre para o pecado. Eclesiastes 11: «Erro e trevas foram criados juntos para os pecadores.»", "link": "https://www.corpusthomisticum.org/xec4.html", "original": "Ideo sequitur, qui autem odit fratrem suum, in tenebris est, idest in carentia seu privatione lucis gratiae, et in tenebris ambulat. Glossa, per ipsam ignorantiam ambulat de vitio in vitium. Et interlinearis dicit, quod proficit in pejus. 2 Corinth. 3, mali homines proficient in pejus, et nescit quo eat, idest operum suorum finem non attendit, nec considerat. Glossa, non praevidet ad quam poenam recipiendus sit. Prov. 4, via impiorum tenebrosa. Nesciunt ubi corruunt, quia tenebrae, scilicet erroris et peccati, obcaecaverunt oculos ejus, spirituales, scilicet intellectum et affectum; quia nec veritatem cognoscit eo quod in tenebris est, nec bonum appetit, quia ad peccatum ruit. Eccles. 11, error et tenebrae peccatoribus concreata sunt."}
+     ]
+    },
+    {
+     "id": "luz-da-aurora",
+     "titulo": "«Como a luz da aurora, que vai brilhando até o pleno dia»",
+     "versiculos": [18],
+     "itens": [
+      {"id": "gregorio-hom-ez-i-5-5-4-18-a-vereda-que-cresce", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Homilias sobre Ezequiel (Homiliae in Ezechielem)", "passagem": "Homilias sobre Ezequiel I, 5, 5 (PL 76, 822D-823A) (PL 76 (Migne; texto do Corpus Corporum))", "texto": "Os eleitos todos tendem de tal modo ao bem que não voltam atrás para praticar o mal: «Quem perseverar até o fim, esse será salvo.» E, como se diz por Salomão: «A vereda dos justos é como a luz brilhante, que avança e cresce até o pleno dia.» Nos corações deles, com efeito, o desejo do bem e o entendimento da luz interior já são uma parte do dia; mas, porque progridem na virtude até o fim da vida, chegam ao dia pleno quando, conduzidos ao reino dos céus, nada mais lhes faltará na luz que desejam.", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.HoInEz", "original": "Quia electi quique sic ad bona tendunt, ut ad mala perpetranda non redeant: Qui enim perseveraverit usque in finem, hic salvus erit. Et sicut per Salomonem dicitur: Justorum semita quasi lux splendens procedit et crescit usque ad perfectum diem. In eorum namque animis bonum desiderium atque intellectus lucis intimae jam pars diei est, sed quia usque ad finem vitae in virtute proficiunt, ad perfectum diem tunc veniunt, quando, ad regna coelestia perducti, in ea luce quam desiderant jam minus aliquid non habebunt."},
+      {"id": "tomas-suma-1-2-q114-a8-pr-4-18-crescer-na-graca", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Suma teológica (Summa theologiae)", "passagem": "I-II, q. 114, a. 8, resp. (sobre Pr 4,18) (Corpus Thomisticum (ed. leonina, texto de R. Busa); Tomás cita a Vulgata, e só entra o que vale também para o nosso texto do hebraico)", "texto": "Respondo que, como foi dito acima, cai sob o mérito de condignidade aquilo a que se estende a moção da graça. Ora, a moção de quem move não se estende só ao termo último do movimento, mas a todo o seu progresso. O termo do movimento da graça é a vida eterna; o progresso nesse movimento é o aumento da caridade ou da graça, segundo Provérbios 4: «A vereda dos justos é como a luz que brilha, e vai crescendo até o dia pleno», que é o dia da glória. Assim, o aumento da graça cai sob o mérito de condignidade.", "link": "https://www.corpusthomisticum.org/sth2109.html", "original": "Respondeo dicendum quod, sicut supra dictum est, illud cadit sub merito condigni, ad quod motio gratiae se extendit. Motio autem alicuius moventis non solum se extendit ad ultimum terminum motus, sed etiam ad totum progressum in motu. Terminus autem motus gratiae est vita aeterna, progressus autem in hoc motu est secundum augmentum caritatis vel gratiae, secundum illud Prov. IV, iustorum semita quasi lux splendens procedit, et crescit usque ad perfectum diem, qui est dies gloriae. Sic igitur augmentum gratiae cadit sub merito condigni."},
+      {"id": "aelredo-serm-tempore-6-4-18-timor-estreita-caridade-alarga", "autor": "Santo Aelredo de Rievaulx", "sobre": "abade cisterciense (1110–1167)", "obra": "Sermões do tempo (Sermones de tempore)", "passagem": "Sermão 6, sobre São Bento (PL 195, 246D-247A) (PL 195 (Migne; texto do Corpus Corporum))", "texto": "São Bento sabia que, embora estreitíssima, a via conduz à vida, como diz o próprio Senhor: «Estreito é o caminho que conduz à vida, e poucos andam por ele.» A que vida conduz esse caminho, o Senhor o ensina em outro lugar: «Esta é a vida eterna: que te conheçam, a ti, o verdadeiro Deus, e a Jesus Cristo, que enviaste.» […] Dessa via se diz também no livro da Sabedoria: «A vereda dos justos é como a luz brilhante, que cresce até o pleno dia.» Esse caminho, o temor do inferno, que também se chama servil, o estreita; a caridade perfeita o alarga. Enquanto alguém teme no caminho de Deus, sofre a dificuldade e sente a aspereza. Quando, porém, chega à caridade, que lança fora o temor, então proclama com imensa alegria a palavra do Apóstolo: «Combati o bom combate, terminei a corrida, guardei a fé.» E a de Davi: «Corri pelo caminho dos teus mandamentos, quando dilataste o meu coração.»", "link": "https://mlat.uzh.ch/browser/cps_2.AelRie.SeDeTe2", "original": "Noverat enim quod quamvis arctissima foret, ad vitam tamen duceret, sicut ait ipse Dominus noster: Arcta est via, quae ducit ad vitam, et pauci sunt, qui ambulant per eam. Ad quam autem vitam ducit haec via, ipse Dominus in alio loco docet, dicens: Haec est vita aeterna, ut cognoscant te verum Deum, et quem misisti, Jesum Christum. [...] De hac etiam via dicitur in libro Sapientiae: Justorum semita quasi lux splendens crescit usque ad perfectum diem. Hanc viam timor gehennalis, qui et servilis dicitur, angustat, charitas perfecta dilatat. Quandiu enim quis timet in via Dei, difficultatem, patitur, et sentit asperitatem. Quando autem ad charitatem pervenit, quae perfecta foras mittit timorem, tunc cum ingenti gaudio illud Apostolicum proclamat: Bonum certamen certavi, cursum consummavi, fidem servavi. Et illud Davidicum: Viam mandatorum tuorum cucurri, cum dilatasti cor meum."},
+      {"id": "lapide-prov-4-18-os-justos-e-a-aurora", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário aos Provérbios de Salomão (Commentaria in Proverbia Salomonis)", "passagem": "Comentário a Pr 4,18, p. 83 (Commentaria in Sacram Scripturam, t. III (Commentaria in Proverbia Salomonis), ed. Viviès, Paris 1854 (Google Books; texto lido na imagem da página, sem os remissivos marginais))", "texto": "O sentido é este: a vereda, isto é, a vida e o modo de viver santo dos justos, é como a aurora, ou como a estrela da manhã, que brilha e ilumina o mundo. Assim como a luz da aurora aumenta aos poucos e cresce até o dia pleno, isto é, até o meio-dia, em que, dissipadas todas as névoas e trevas, uma luz dourada, clara e plena brilha em todo o hemisfério, assim também a justiça e a santidade dos justos crescem aos poucos, até que, dissipadas todas as névoas da ignorância e da concupiscência, brilhem puras e plenas; o que nesta vida só se inicia, no céu se realizará com perfeição, onde já não poderão crescer, porque nesta vida sempre crescem. […] Em sentido moral: nota que os justos se comparam com razão à aurora. Primeiro, porque a aurora toma a sua luz do sol; assim os justos tiram a sua justiça de Cristo, que por isso se chama sol de justiça, em Malaquias 4,2. Segundo, a aurora cresce aos poucos, mas de modo que em poucas horas chega ao meio-dia; assim o justo cresce aos poucos e, por atos heroicos, chega depressa à perfeição, de modo que lhe cabe o que se diz de Cristo: «Exultou como um gigante a percorrer o caminho.» […] Quarto, a aurora não é outra coisa que um ar obscuro e tenebroso que, depois da noite, é iluminado pela luz do sol nascente, lança fora as trevas e vai brilhando, ainda que pouco, e junto com a pouca luz se converte em sol; assim a alma do justo, ao converter-se das trevas dos vícios à virtude, é iluminada pela luz da graça, mas conserva ainda misturadas trevas de erros e de vícios, que se dissipam aos poucos, à medida que cresce a luz da graça. […] Sexto, a aurora parece avançar devagar e com gravidade, e primeiro brilhar só para si, depois, crescendo a luz, iluminar aos poucos uma coisa e outra, e banhá-las com a sua luz. […] assim o justo cresce na justiça aos poucos, sem que se perceba, de modo que ilumina os outros com a luz da sua doutrina, da sua vida e do seu espírito.", "link": "https://archive.org/details/bub_gb_c_zard4mK88C", "original": "Sensus est, q. d. Semita, id est, vita et conversatio sancta iustorum est quasi aurora, vel Lucifer lucens mundumque illuminans; sicut enim lux aurorae sensim intenditur et crescit usque ad perfectum diem, id est usque ad meridiem, in qua discussis omnibus nebulis et tenebris aurea, clara, plenaque lux toto hemisphaerio resplendet; sic pariter et iustorum iustitia et sanctitas sensim crescit, donec dissipatis omnibus ignorantiae et concupiscentiae nebulis, ipsa pura plenaque refulgeat: quod inchoate fit in hac vita, perfecte vero fiet in caelo, ubi amplius crescere non poterit, cum in hac vita semper crescat. [...] Moral. Nota iustos recte comparari aurorae: Primo, quia aurora lucem suam mutuatur a sole; sic iusti suam iustitiam hauriunt a Christo, qui proinde vocatur sol iustitiae, Malach. 4. 2. Secundo, aurora sensim crescit, sed ita ut paucis horis evadat in meridiem; sic et iustus sensim crescit, ac per heroicos actus cito enititur ad perfectionem, ut illi applicari possit illud Christi: Exultavit ut gigas ad currendam viam, etc. [...] Quarto, aurora nil est aliud nisi aer obscurus et tenebrosus, qui post noctem illucescentis solis lumine collustratus, et tenebras abiicit, et luce sensim effulget, licet exigua, simulque cum modica luce in solem resolvitur; ita anima iusti, dum e tenebris vitiorum se convertit ad virtutem, luce gratiae collustratur; sed ita ut admistas habeat tenebras errorum et vitiorum, quae sensim crescente luce gratiae dispelluntur. [...] Sexto, aurora pedetentim et graviter incedere videtur, ac primo sibi soli lucere, deinde crescente luce alia et alia sensim illustrare, suaque luce perfundere. [...] ita iustus sensim sine sensu crescit in iustitia, ut et alios luce suae doctrinae, vitae et spiritus illuminet"}
+     ]
+    }
+   ]
+  },
+  "3": {
+   "temas": [
+    {
+     "id": "guarda-o-coracao",
+     "titulo": "«Guarda o teu coração, porque dele procedem as fontes da vida»",
+     "versiculos": [23],
+     "itens": [
+      {"id": "cassiano-instit-vi-12-4-23-guarda-o-coracao-nao-so-os-olhos", "autor": "São João Cassiano", "sobre": "monge e abade em Marselha (c. 360–c. 435), mestre da vida monástica", "obra": "Instituições cenobíticas (De coenobiorum institutis)", "passagem": "Instituições cenobíticas VI, 12 (PL 49, 282A-283A) (PL 49 (Migne; texto do Corpus Corporum))", "texto": "O coração, com efeito, é que está doente e ferido pelo dardo da lascívia, quando vê para cobiçar: é ele que, por culpa sua, desvia para o serviço de obras más o benefício da vista, concedido com razão pelo Criador, e que, por ocasião do que contempla, faz sair a doença da concupiscência escondida nele. Por isso se lhe dá o mandamento salutar, pois é por culpa dele que o péssimo mal nasce da vista. Não se diz, com efeito: «Com toda a vigilância guarda os teus olhos», que seria o que primeiro se devia guardar, se da própria vista procedesse a concupiscência; pois os olhos não prestam à alma mais do que o simples serviço de ver. Diz-se, porém: «Com toda a vigilância guarda o teu coração», aplicando o remédio sobretudo àquilo que pode abusar do serviço dos olhos em toda parte.", "link": "https://mlat.uzh.ch/browser/cps_2.JoaCas.DeCoIn", "original": "Cor namque est aegrum et saucium libidinis telo quod ad concupiscendum videt: beneficium intuitus recte sibimet a creatore concessum, suo vitio ad operum pravorum ministeria contorquens, et in semetipso reconditum concupiscentiae morbum contemplationis occasione producens. Idcirco ergo huic praecipitur salutare mandatum, cujus vitio pessimus languor visus occasione procedit. Non enim dicitur, Omni custodia serva oculos tuos, quos utique oportuit principaliter custodiri, si ex ipsis concupiscentiae prodiret effectus; nihil enim amplius oculi quam simplex animae praebent visionis officium; sed dicit, Omni custodia serva cor tuum: illi potissimum imposita medicina, quod ubique abuti potest oculorum ministerio."},
+      {"id": "beda-hom-4-23-tres-modos-de-pensamentos-maus", "autor": "São Beda, o Venerável", "sobre": "monge (c. 673–735), Doutor da Igreja", "obra": "Homilias (Homiliae)", "passagem": "Homilias (PL 94, 167D-168A) (PL 94 (Migne; texto do Corpus Corporum))", "texto": "Deve-se saber que há três modos de pensamentos maus: o primeiro, dos que contaminam a mente com deliberação e propósito de pecar; o segundo, dos que perturbam a mente com o deleite do pecado, sem contudo arrastá-la ao consentimento de pecar; o terceiro, dos que a percorrem por movimento natural, sem a seduzir a cometer vícios, mas a impedem de pensar nos bens que devia pensar, como quando trazemos à memória imagens de coisas que um dia fizemos ou dissemos inutilmente: o seu retorno frequente, como a importuna insistência das moscas, costuma rodear os olhos do coração e inquietar-lhe a vista espiritual, mais do que cegá-la. Contra todos esses gêneros de pensamentos maus nos advertiu Salomão, quando diz: «Com toda a vigilância guarda o teu coração, porque dele procede a vida.» Seguindo o seu aviso, procuremos com cuidado que, se pelo consentimento de cometer um crime tivermos faltado no íntimo, o apaguemos logo pela confissão e pelos dignos frutos da penitência.", "link": "https://mlat.uzh.ch/browser/cps_2.Beda.Homili8", "original": "Sciendum autem quia triplex est modus cogitationum nequam: unus earum quae deliberatione, et proposito peccandi mentem contaminant; alius earum quae delectatione quidem peccati mentem perturbant, nec tamen hanc ad peccandi consensum pertrahunt; tertius earum quae naturali motu mentem percurrentes, non tamen hanc ad perpetranda vitia illiciunt, quam a bonis quae cogitare debuit impediunt, veluti est cum phantasmata rerum, quae aliquando supervacue gesta vel dicta novimus, ad memoriam reducimus: quarum crebra retractatio, quasi importuna muscarum improbitas, cordis oculos circumvolare ac spiritualem ejus aciem inquietare magis quam excaecare consuevit. A cunctis autem his cogitationum nequam generibus castigari, monuit Salomon cum dicit: Omni custodia serva cor tuum, quoniam ex ipso vita procedit. Cujus monita sequentes agamus solliciti, ut si quid consensu perpetrandi facinoris in animo deliquimus, cito hoc confessione et dignis poenitentiae fructibus abstergamus."},
+      {"id": "dionisio-prov-4-23-guarda-o-coracao-porteiro-do-temor", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário aos Provérbios de Salomão (Enarratio in Proverbia Salomonis)", "passagem": "Enarratio, Elucidatio cap. 4, sobre 4,23 (f. 24) (Enarratio in Proverbia Salomonis, em Quinque libri Sapientiales (Opera, Colônia 1555), Elucidatio cap. 4; texto lido na imagem da página, com as abreviaturas desfeitas (conferido na imagem))", "texto": "«Acima de tudo o que se guarda, guarda o teu coração», isto é, com suma e contínua diligência preserva a tua mente de todo pensamento impuro, de todo afeto iníquo, de toda omissão culpável; e, além disso, exercita-a assiduamente em meditações e afetos santos, e em palavras e atos de virtude. «Porque dele procede a vida», isto é: da pureza do coração deriva, em todo ato exterior, a vida da graça; e, se o coração não é guardado, os demais bens se fazem em vão. Antes, assim como do coração do corpo depende e nasce a vida natural, assim do coração espiritual, que é a mente, depende e brota a vida da graça e o seu progresso. Por isso diz o Salvador: «Bem-aventurados os puros de coração, porque verão a Deus.» […] Ponhamos, portanto (segundo a doutrina de Clímaco), à porta do coração um porteiro e guarda, o próprio temor de Deus, que não deixe entrar nem permanecer nada de ilícito, e que o nosso coração esteja sempre no Senhor. Pois aquilo que se ama, nisso costuma fixar-se.", "link": "https://archive.org/details/ARes21116", "original": "[Omni custodia custodi cor tuum] id est, cum summa et iugi diligentia praeserva mentem tuam ab omni cogitatione immunda, ab omni affectione iniqua, ab omni omissione culpabili: et insuper exerce eam assidue in meditationibus et affectionibus sanctis, et verbis actibusque virtutum. [quia ex ipso vita procedit] id est, ex cordis puritate vita gratiae derivatur in actu omni exteriori: et nisi cor custodiatur, reliqua bona fiunt inaniter. Immo quemadmodum ex corporeo corde dependet et oritur vita naturae, ita a corde spirituali, quod est mens, pendet ac pullulat vita gratiae, ac profectus in ea. Ideo ait Salvator: Beati mundo corde, quoniam ipsi Deum videbunt. [...] Itaque (iuxta doctrinam Climachi) ponamus in ianua cordis portarium et custodem, ipsum Dei timorem, qui nihil illicitum permittat intrare, aut intus manere, et sit cor nostrum semper in Domino. Nam quod amat, in eo se figere solet."}
+     ]
+    },
+    {
+     "id": "como-guardar",
+     "titulo": "Como guardar o coração: a vigilância e a graça",
+     "versiculos": [23],
+     "itens": [
+      {"id": "bernardo-serm-diversos-82-4-23-o-castelo-da-alma", "autor": "São Bernardo de Claraval", "sobre": "abade cisterciense (1090–1153), Doutor da Igreja", "obra": "Sermões diversos (Sermones de diversis)", "passagem": "Sermões diversos 82, «Sobre a vigilante guarda do coração», 2 (PL 183, 699D) (PL 183 (Migne; texto do Corpus Corporum))", "texto": "Mas é preciso considerar como diz: «Com toda a vigilância guarda o teu coração.» Costumam dizer os homens deste mundo: «Guarda bom castelo quem guarda o seu corpo.» Nós, porém, não assim: guarda um vil esterquilínio quem guarda o seu corpo, segundo o testemunho do Apóstolo: «Quem semeia na carne, da carne colherá a corrupção; quem semeia no espírito, do espírito colherá a vida eterna.» É como se dissesse: é o castelo da alma que se deve cultivar e guardar, porque dele procede a vida eterna. Mas esse castelo, situado em terra de inimigos, é atacado de todos os lados; por isso deve ser fortificado «com toda a vigilância», isto é, de toda parte, com atenta solicitude: embaixo, em cima, na frente e atrás, à direita e à esquerda. Embaixo, ataca a concupiscência da carne, que luta contra a alma; em cima, paira o juízo de Deus, pois é terrível cair nas mãos do Deus vivo. […] Atrás está o prazer mortífero que nasce da lembrança dos pecados passados; na frente, a insistência das tentações; à esquerda, a inquietação dos irmãos arrogantes e murmuradores; à direita, a devoção dos irmãos obedientes.", "link": "https://mlat.uzh.ch/browser/cps_2.BerCla.SeDeDi2", "original": "Sed considerandum est quomodo dicat, Omni custodia serva cor tuum. Solent dicere homines hujus saeculi: Bonum castellum custodit, qui corpus suum custodit. Nos autem non sic: sed sterquilinium vile custodit, qui custodit corpus suum, Apostolo teste, Quoniam qui seminat in carne, de carne metet corruptionem; qui vero, inquit, in spiritu, de spiritu metet vitam aeternam. Ac si dicat, colendum, custodiendum magis animae castrum, quoniam aeterna ex ipso vita procedit. Sed castrum istud in terra inimicorum situm undique impugnatur; et idcirco omni custodia, id est ex omni parte, vigilanti sollicitudine est muniendum, inferius, superius, ante et retro, a dextris et sinistris. Inferius impugnat concupiscentia carnis, quae militat adversus animam; quia caro concupiscit adversus spiritum. Superius imminet judicium Dei: horrendum est enim incidere in manus Dei viventis. [...] Retro mortifera delectatio est, quae oritur ex recordatione praeteritorum peccatorum: ante, instantia tentationum: a sinistris vero arrogantium fratrum et murmurantium inquietudo: a dextris obedientium fratrum devotio."},
+      {"id": "cassiano-conf-xiii-9-4-23-guarda-e-graca", "autor": "São João Cassiano", "sobre": "monge e abade em Marselha (c. 360–c. 435), mestre da vida monástica", "obra": "Conferências (Collationes)", "passagem": "Conferência XIII, 9-10 (PL 49, 920A-921B) (PL 49 (Migne; texto do Corpus Corporum))", "texto": "A Escritura divina confirma a liberdade do nosso arbítrio, dizendo: «Com toda a vigilância guarda o teu coração.» Mas o Apóstolo manifesta a fraqueza dele, dizendo: «Que o Senhor guarde os vossos corações e os vossos pensamentos em Cristo Jesus.» Davi anuncia a força do livre-arbítrio, dizendo: «Inclinei o meu coração a cumprir os teus preceitos.» Mas o mesmo, orando, ensina igualmente a sua fraqueza: «Inclina o meu coração para os teus testemunhos, e não para a avareza.»", "link": "https://mlat.uzh.ch/browser/cps_2.JoaCas.Collat", "original": "Nam libertatem Scriptura divina nostri confirmat arbitrii, dicens: Omni custodia serva cor tuum. Sed infirmitatem ejus Apostolus manifestat dicens: Dominus custodiat corda vestra et intelligentias vestras in Christo Jesu. Virtutem liberi arbitrii David enuntiat, dicens: Inclinavi cor meum ad faciendas justificationes tuas. Sed infirmitatem ejus idem orans similiter docet, Inclina, inquiens, cor meum in testimonia tua et non in avaritiam."},
+      {"id": "lapide-prov-4-23-guarda-o-coracao-como-sentinela", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário aos Provérbios de Salomão (Commentaria in Proverbia Salomonis)", "passagem": "Comentário a Pr 4,23, pp. 85-86 (Commentaria in Sacram Scripturam, t. III (Commentaria in Proverbia Salomonis), ed. Viviès, Paris 1854 (Google Books; texto lido na imagem da página, sem os remissivos marginais))", "texto": "Guarda o teu coração com mais cuidado e firmeza do que guardas a tua casa, os teus campos, os teus tesouros, a tua mulher, os teus filhos, as tuas fortalezas e cidades; pois nada é tão teu, nem tão caro e precioso para ti, como o coração, de que a tua vida procede e depende, segundo o verso: «Se perderes tudo, lembra-te de salvar a alma.» […] «Acima de tudo» quer dizer: toda a guarda que dás a qualquer outra coisa, dá-a ao teu coração. […] Com as guardas com que guardas os bens, a fama, os filhos, a mulher e os pais, com essas mesmas, e com mais e maiores, guarda o teu coração. […] Em terceiro lugar, a palavra hebraica significa guarda, isto é, vigília militar: os romanos dividiam o dia e a noite em quatro vigílias de três horas cada, e no começo de cada uma trocavam as sentinelas. Podes, então, entender assim: como os soldados, em toda guarda, isto é, em cada vigília do dia e da noite, guardam a cidade e o acampamento, assim tu, a cada hora, a cada instante do dia e da noite, guarda o teu coração, segundo o Salmo 129: «Desde a vigília da manhã até a noite.»", "link": "https://archive.org/details/bub_gb_c_zard4mK88C", "original": "Custodi cor tuum diligentius et fortius quam custodias tuam domum, tuos agros, tuos thesauros, tuam uxorem, tuos filios, tuas arces et urbes; quia nil tam tuum tibique tam carum et pretiosum quam cor, ex quo tua vita procedit et pendet, iuxta illud: Omnia si perdas, animam servare memento. [...] omni id est, maxima, vel proprie omni, q. d. Omnem omnino custodiam, quam aliis quibusvis rebus adhibes, adhibe cordi tuo. [...] Custodiis ergo, quibus custodis opes, famam, filios, uxorem, parentes tuos, iisdem, imo pluribus et maioribus, custodi cor tuum. [...] Tertio, Hebr. mismar et asmora significat custodiam, id est vigiliam militarem: Romani enim diem aeque ac noctem in quatuor vigilias distribuerant, ita ut quaelibet contineret tres horas, atque in initio cuiuslibet vigiliae mutabant excubitores. Unde sic exponas: Sicut milites omni custodia, id est, qualibet diei et noctis vigilia, custodiunt urbem et castra, sic tu qualibet hora, imo momento diei et noctis custodi cor tuum, iuxta illud Psal. 129. 6. A custodia matutina usque ad noctem."},
+      {"id": "peraldo-principes-7-2-pr-4-23-guardar-o-coracao", "autor": "Guilherme Peraldo", "sobre": "frade dominicano francês (c. 1190–1271), pregador e moralista; não canonizado", "obra": "A formação dos príncipes (De eruditione principum; atribuída)", "passagem": "De erud. princ., livro 7, cap. 2 (sobre Pr 4,23) (Corpus Thomisticum (seção de autores dominicanos e outros; texto digital de R. Busa); o autor comenta o texto da Vulgata, e só entra o que vale também para o nosso texto do hebraico)", "texto": "O soldado de Cristo deve estar armado sobretudo com armas espirituais, como quem se preocupa mais em guardar o coração que o corpo, segundo Provérbios 4: «Acima de tudo o que se guarda, guarda o teu coração.» Deve estar armado de três modos: com a palavra de Deus, segundo Provérbios 30: «Toda palavra de Deus é um escudo inflamado para os que nele esperam»; escudo, porque protege do mal; inflamado, porque acende o amor de Deus e das boas obras. Com os bons exemplos, e sobretudo o exemplo de Cristo: 1 Pedro 4: «Tendo Cristo padecido na carne, armai-vos também vós do mesmo pensamento»; Lamentações 3: «Dará a eles como escudo do coração o teu trabalho»; o trabalho de Cristo, considerado, é como um escudo para os soldados de Cristo. E com a boa obra, que muito vale para a guarda; Agostinho: «Não é facilmente pego pelo tentador quem se ocupa em bom exercício.»", "link": "https://www.corpusthomisticum.org/xre7.html", "original": "Spiritualibus armis specialiter oportet Christi militem esse armatum, tamquam illum qui custodiae cordis plus intendit quam corporis, secundum illud Proverb. 4: omni custodia serva cor tuum. Tripliciter armatus esse debet: scilicet Dei verbo: Proverb. 30: omnis sermo Dei clypeus ignitus est sperantibus in se; clypeus, quia a malo protegit; ignitus vero, quia ad amorem Dei et bonorum operum accendit. Exemplis bonis, et specialiter exemplo Christi: 1 Petr. 4: Christo in carne passo, et vos eadem cogitatione armamini; Thren. 3: dabit eis scutum cordis laborem tuum. Labor Christi consideratus quasi quoddam scutum est Christi militibus. Item operatione bona quae multum valet ad custodiam. Augustinus: non facile capitur a tentatore qui bono vacat exercitio."}
+     ]
+    },
+    {
+     "id": "nem-direita-nem-esquerda",
+     "titulo": "«Não te desvies nem para a direita nem para a esquerda»: o caminho do meio",
+     "versiculos": [25, 26, 27],
+     "itens": [
+      {"id": "agostinho-enarr-ps-31-ii-1-4-27-nem-direita-nem-esquerda", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Comentários aos Salmos (Enarrationes in Psalmos)", "passagem": "Comentário ao Salmo 31, enarração II (sermão ao povo), 1 (PL 36, 257-258) (PL 36 (Migne; texto do Corpus Corporum))", "texto": "Que acontece, então, se o homem se justifica e presume da sua justiça? Cai. E se, considerando a sua fraqueza e presumindo da misericórdia de Deus, descuida de limpar a vida dos pecados e se afunda em todo o abismo de crimes? Também cai. A presunção da justiça é como a direita; a ideia de que os pecados ficam impunes é como a esquerda. Ouçamos a voz de Deus que nos diz: «Não te desvies nem para a direita nem para a esquerda.» Não presumas do teu mérito para entrar no reino; não presumas da misericórdia de Deus para pecar. O preceito divino te chama de volta de uma e de outra: daquela altura e desta profundeza. Se subires para lá, serás precipitado; se por aqui escorregares, afundarás.", "link": "https://mlat.uzh.ch/browser/cps_2.AugHip.EnInPs", "original": "Quid igitur fit, si se homo justificaverit, et de justitia sua praesumpserit? Cadit. Si considerans et cogitans infirmitatem suam et praesumens de misericordia Dei, neglexerit vitam suam mundare a peccatis suis, et se omni gurgite flagitiorum demerserit; et ipse cadit. Praesumptio de justitia, quasi dextera est: cogitatio impunitatis peccatorum, quasi sinistra est. Audiamus vocem Dei dicentem nobis: Ne declines in dexteram aut sinistram. Ne praesumas ad regnum de justitia tua, ne praesumas ad peccandum de misericordia Dei. Ab utroque te revocat praeceptum divinum; et ab illa altitudine, et ab ista profunditate. Illuc si ascenderis, praecipitaberis; hac si lapsus fueris, demergeris."},
+      {"id": "gregorio-reg-past-iii-4-25-as-palpebras-antes-dos-passos", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Regra pastoral (Regula pastoralis)", "passagem": "Regra pastoral III, admoestação aos precipitados e aos lentos (PL 77, 75B-C) (PL 77 (Migne; texto do Corpus Corporum))", "texto": "Os precipitados, por sua vez, ao anteciparem o tempo das boas obras, perdem o mérito e muitas vezes caem em males, por não discernirem o bem. Não olham o que fazem nem quando, e só depois de agir reconhecem que não deviam ter agido assim. A eles, sob a figura do ouvinte, diz-se com razão em Salomão: «Filho, não faças nada sem conselho, e depois de feito não te arrependerás.» E ainda: «As tuas pálpebras precedam os teus passos.» As pálpebras, com efeito, precedem os passos quando o conselho reto antecipa a nossa ação. Quem descuida de prever, considerando, o que faz, move os passos de olhos fechados: avança caminhando, mas não se antecipa a si mesmo pela previsão, e por isso cai mais depressa, porque, pela pálpebra do conselho, não atenta para onde deve pôr o pé da ação.", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.RegPas", "original": "At contra, praecipites dum bonorum actuum praeveniunt tempus, meritum pervertunt, et saepe in malis corruunt, dum bona minime discernunt. Qui nequaquam quae quando agant inspiciunt, sed plerumque acta quia ita non debuerunt agere cognoscunt. Quibus sub auditoris specie recte apud Salomonem dicitur: Fili, sine consilio nihil facias, et post factum non poenitebis. Et rursum: Palbebrae tuae precedant gressus tuos. Palpebrae quippe gressus praecedunt, cum operationem nostram consilia recta praeveniunt. Qui enim negligit considerando praevidere quod facit, gressus tendit, oculos claudit, pergendo iter conficit, sed praevidendo sibimetipsi non antecedit, atque idcirco citius corruit, quia quo pedem operis ponere debeat, per palpebram consilii non attendit."},
+      {"id": "alcuino-ep-73-4-25-27-a-discricao-e-a-via-regia", "autor": "Alcuíno", "sobre": "monge e mestre da escola de Carlos Magno, abade de São Martinho de Tours (c. 735–804)", "obra": "Cartas (Epistolae)", "passagem": "Carta 73 (PL 100, 248D-249A) (PL 100 (Migne; texto do Corpus Corporum))", "texto": "Em toda parte vale muito a discrição, que entre os monges se diz ser a mãe das virtudes, no testemunho de Salomão: «As tuas pálpebras precedam os teus passos», isto é, a discrição preceda os teus atos. A essa sentença o Apóstolo também faz eco, quando diz: «Que tudo entre vós se faça com decência e ordem.» E um cômico disse: «Nada em excesso.» Em tudo se deve guardar a temperança, que é a via régia de toda a nossa vida, sem se desviar nem para a direita nem para a esquerda, mas avançando com cautela e sabedoria, como viajante previdente que se apressa para a fortaleza da cidade do alto, caminhando de virtude em virtude.", "link": "https://mlat.uzh.ch/browser/cps_2.Alcuin.Episto163", "original": "Ubique discretio optime valet, quae inter monachos mater virtutum esse dicitur, Salomone attestante: Palpebrae tuae praecedant gressus tuos, id est, discretio actus tuos. Cui sententiae et Apostolus consonat, ubi ait: Omnia vestra honeste cum ordine fiant. Et comicus quidam ait: Ne quid nimis. In omni re temperantia servanda est, quae est via regia totius vitae nostrae, nec ad dexteram, nec ad sinistram declinans, sed caute et sapienter incedens, quasi providus viator ad supernae civitatis arcem properans, ambulans de virtute in virtutem."},
+      {"id": "didimo-comm-zc-iv-218-4-26-27-excesso-e-falta", "autor": "Dídimo, o Cego", "sobre": "mestre da escola de Alexandria (c. 313–398), escritor eclesiástico", "obra": "Comentário a Zacarias (Commentarii in Zacchariam)", "passagem": "Comentário a Zacarias IV, 218-219, sobre Zc 12,6 (ed. Doutreleau, SC 83-85 (1962); texto digital)", "texto": "Os pecados que se mostram por si mesmos são os do lado esquerdo; os que dissimulam falsamente a virtude são tidos por do lado direito. Proibindo as duas coisas, a palavra divina diz: «Faze retas as trilhas dos teus pés, e endireita os teus caminhos. Não te desvies nem para a direita nem para a esquerda», isto é, nem para os excessos nem para as faltas; pois ambos são vícios. […] Sendo virtude a liberalidade, que é a disposição de repartir, o desvio à esquerda é a avareza; e à direita, tida por tal, a prodigalidade, que gasta dinheiro não nas coisas devidas nem como se deve, mas na caça de prazeres vergonhosos.", "link": "https://web.archive.org/web/2024/https://khazarzar.skeptik.net/pgm/PG_Migne/Didymus%20the%20Blind_PG%2039/Commentarii%20in%20Zacchariam.pdf", "original": "Τὰ αὐτόθεν γνώριμα τῶν ἀσεβημάτων καὶ ἁμαρτημάτων σκαιὰ καὶ εὐώνυμα τυγχάνει· τὰ δ' ὑποδυόμενα ψευδῶς τὴν ἀρετὴν δεξιὰ εἶναι νομίζονται. Ἀμφότερα γοῦν ἀπαγορεύων, ὁ θεῖος λόγος φησίν· «Ὀρθὰς τροχιὰς ποίει σοῖς ποσίν, καὶ τὰς ὁδούς σου κατεύθυνε. Μὴ ἐκκλίνῃς εἰς τὰ δεξιὰ ἢ εἰς τὰ ἀριστερά», μηδὲ εἰς τὰς ὑπερβολὰς μηδὲ ἐλλείψεις· ἀμφότεραι γάρ εἰσι κακίαι [...] Τῆς ἐλευθεριότητος–αὕτη δ' ἐστὶν ἡ κοινωνικὴ προαίρεσις–ἐναρέτου οὔσης, εὐώνυμος ἔκκλισίς ἐστιν ἡ φειδωλία, δεξιᾶς νομιζομένης τῆς ἀσωτίας ἀναλωτικῆς οὔσης χρημάτων οὐκ ἐφ' οἷς δεῖ καὶ ὡς χρή, ἀλλ' ἐπὶ θήρᾳ ἡδονῶν αἰσχρῶν"}
+     ]
+    }
+   ]
+  }
+ }
 }
