@@ -1,0 +1,34 @@
+{
+ "livro": "proverbios",
+ "cap": 9,
+ "estado": "em preparo",
+ "atualizado": "2026-12-26",
+ "trechos": [
+  {"id": "1", "titulo": "O banquete da Sabedoria", "de": 1},
+  {"id": "2", "titulo": "A mulher Insensatez", "de": 13}
+ ],
+ "texto": [
+  {"s": "O banquete da Sabedoria"},
+  {"v": 1, "l": ["A Sabedoria construiu a sua casa,", "talhou as suas sete colunas;"]},
+  {"v": 2, "l": ["abateu os seus animais, misturou o seu vinho", "e pôs a sua mesa."], "np": 1},
+  {"v": 3, "l": ["Enviou as suas servas; ela clama", "do alto da cidade:"], "np": 1},
+  {"v": 4, "l": ["Quem for ingênuo, venha para cá!", "E a quem não tem juízo, ela diz:"], "np": 1},
+  {"v": 5, "l": ["Vinde, comei do meu pão", "e bebei do vinho que misturei;"], "np": 1},
+  {"v": 6, "l": ["deixai a ingenuidade e vivereis,", "andai pelo caminho da inteligência."], "np": 1},
+  {"v": 7, "l": ["Quem corrige o zombador atrai sobre si o desprezo;", "quem repreende o ímpio recebe insultos."], "np": 1},
+  {"v": 8, "l": ["Não repreendas o zombador, para que ele não te odeie;", "repreende o sábio, e ele te amará."], "np": 1},
+  {"v": 9, "l": ["Dá ao sábio, e ele se tornará mais sábio;", "ensina o justo, e ele aumentará o seu saber."], "np": 1},
+  {"v": 10, "l": ["O princípio da sabedoria é o temor do Senhor,", "e o conhecimento do Santo é a inteligência."], "np": 1},
+  {"v": 11, "l": ["Pois por mim se multiplicarão os teus dias", "e se acrescentarão anos à tua vida."], "np": 1},
+  {"v": 12, "l": ["Se és sábio, és sábio para teu proveito;", "se és zombador, só tu sofrerás as consequências."], "np": 1},
+  {"s": "A mulher Insensatez"},
+  {"v": 13, "l": ["A mulher Insensatez é barulhenta,", "ingênua, e não sabe nada."]},
+  {"v": 14, "l": ["Senta-se à porta da sua casa,", "numa cadeira, no alto da cidade,"], "np": 1},
+  {"v": 15, "l": ["para chamar os que passam pelo caminho,", "os que seguem direito pelos seus caminhos:"], "np": 1},
+  {"v": 16, "l": ["Quem for ingênuo, venha para cá!", "E a quem não tem juízo, ela diz:"], "np": 1},
+  {"v": 17, "l": ["As águas roubadas são mais doces,", "e o pão comido às escondidas é mais saboroso."], "np": 1},
+  {"v": 18, "l": ["E ele não sabe que ali estão as sombras dos mortos,", "e que os convidados dela estão nas profundezas da morada dos mortos."], "np": 1}
+ ],
+ "notas": [],
+ "comentarios": {}
+}

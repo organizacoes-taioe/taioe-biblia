@@ -1,0 +1,48 @@
+{
+ "livro": "proverbios",
+ "cap": 10,
+ "estado": "em preparo",
+ "atualizado": "2026-12-26",
+ "trechos": [
+  {"id": "1", "titulo": "Primeira coleção de Salomão", "de": 1}
+ ],
+ "texto": [
+  {"s": "Primeira coleção de Salomão"},
+  {"v": 1, "l": ["Provérbios de Salomão.", "O filho sábio alegra o pai,", "mas o filho insensato é a tristeza da mãe."]},
+  {"v": 2, "l": ["Os tesouros mal adquiridos não trazem proveito,", "mas a justiça livra da morte."], "np": 1},
+  {"v": 3, "l": ["O Senhor não deixa o justo passar fome,", "mas repele a cobiça dos ímpios."], "np": 1},
+  {"v": 4, "l": ["A mão preguiçosa empobrece,", "mas a mão dos diligentes enriquece."], "np": 1},
+  {"v": 5, "l": ["Quem ajunta no verão é um filho sensato;", "quem dorme na colheita é um filho que envergonha."], "np": 1},
+  {"v": 6, "l": ["Bênçãos sobre a cabeça do justo,", "mas a boca dos ímpios esconde a violência."], "np": 1},
+  {"v": 7, "l": ["A memória do justo é abençoada,", "mas o nome dos ímpios apodrece."], "np": 1},
+  {"v": 8, "l": ["O sábio de coração acolhe os mandamentos,", "mas o tagarela insensato vai à ruína."], "np": 1},
+  {"v": 9, "l": ["Quem anda na integridade anda seguro,", "mas quem torce os seus caminhos será descoberto."], "np": 1},
+  {"v": 10, "l": ["Quem pisca o olho causa desgosto,", "e o tagarela insensato vai à ruína."], "np": 1},
+  {"v": 11, "l": ["A boca do justo é fonte de vida,", "mas a boca dos ímpios esconde a violência."], "np": 1},
+  {"v": 12, "l": ["O ódio provoca contendas,", "mas o amor cobre todas as faltas."], "np": 1},
+  {"v": 13, "l": ["Nos lábios do inteligente se encontra a sabedoria,", "mas a vara é para as costas de quem não tem juízo."], "np": 1},
+  {"v": 14, "l": ["Os sábios guardam o conhecimento,", "mas a boca do insensato é uma ruína iminente."], "np": 1},
+  {"v": 15, "l": ["Os bens do rico são a sua cidade fortificada;", "a ruína dos pobres é a sua pobreza."], "np": 1},
+  {"v": 16, "l": ["O salário do justo conduz à vida;", "o ganho do ímpio, ao pecado."], "np": 1},
+  {"v": 17, "l": ["Quem guarda a disciplina está no caminho da vida,", "mas quem despreza a repreensão se extravia."], "np": 1},
+  {"v": 18, "l": ["Quem dissimula o ódio tem lábios mentirosos,", "e quem espalha a calúnia é um insensato."], "np": 1},
+  {"v": 19, "l": ["No muito falar não falta o pecado,", "mas quem refreia os lábios é sensato."], "np": 1},
+  {"v": 20, "l": ["A língua do justo é prata escolhida,", "o coração dos ímpios vale pouco."], "np": 1},
+  {"v": 21, "l": ["Os lábios do justo apascentam a muitos,", "mas os insensatos morrem por falta de juízo."], "np": 1},
+  {"v": 22, "l": ["É a bênção do Senhor que enriquece,", "e nenhum desgosto vem com ela."], "np": 1},
+  {"v": 23, "l": ["Para o insensato, fazer o mal é um divertimento,", "como a sabedoria para o homem inteligente."], "np": 1},
+  {"v": 24, "l": ["O que o ímpio teme, isso lhe acontece,", "mas o desejo dos justos é atendido."], "np": 1},
+  {"v": 25, "l": ["Quando passa a tempestade, o ímpio já não existe,", "mas o justo é um fundamento eterno."], "np": 1},
+  {"v": 26, "l": ["Como o vinagre para os dentes e a fumaça para os olhos,", "assim é o preguiçoso para quem o envia."], "np": 1},
+  {"v": 27, "l": ["O temor do Senhor prolonga os dias,", "mas os anos dos ímpios serão abreviados."], "np": 1},
+  {"v": 28, "l": ["A esperança dos justos é alegria,", "mas a expectativa dos ímpios perecerá."], "np": 1},
+  {"v": 29, "l": ["O caminho do Senhor é fortaleza para o íntegro,", "mas ruína para os que praticam o mal."], "np": 1},
+  {"v": 30, "l": ["O justo jamais será abalado,", "mas os ímpios não habitarão a terra."], "np": 1},
+  {"v": 31, "l": ["A boca do justo produz sabedoria,", "mas a língua perversa será cortada."], "np": 1},
+  {"v": 32, "l": ["Os lábios do justo sabem o que agrada,", "mas a boca dos ímpios, só perversidades."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "Começa aqui a primeira grande coleção de sentenças de Salomão (10,1–22,16).", "origem": "projeto antigo"}
+ ],
+ "comentarios": {}
+}

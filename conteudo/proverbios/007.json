@@ -1,0 +1,43 @@
+{
+ "livro": "proverbios",
+ "cap": 7,
+ "estado": "em preparo",
+ "atualizado": "2026-12-26",
+ "trechos": [
+  {"id": "1", "titulo": "A sedução da adúltera", "de": 1}
+ ],
+ "texto": [
+  {"s": "A sedução da adúltera"},
+  {"v": 1, "l": ["Meu filho, guarda as minhas palavras", "e conserva contigo os meus mandamentos."]},
+  {"v": 2, "l": ["Guarda os meus mandamentos e viverás;", "guarda o meu ensinamento como a menina dos teus olhos."], "np": 1},
+  {"v": 3, "l": ["Ata-os aos teus dedos,", "escreve-os na tábua do teu coração."], "np": 1},
+  {"v": 4, "l": ["Dize à sabedoria: Tu és minha irmã;", "e chama a inteligência de amiga,"], "np": 1},
+  {"v": 5, "l": ["para que te guardem da mulher estranha,", "da estrangeira de palavras sedutoras."], "np": 1},
+  {"v": 6, "l": ["Da janela da minha casa,", "por trás da grade, eu olhava,"], "np": 1},
+  {"v": 7, "l": ["e vi entre os ingênuos,", "notei entre os rapazes um jovem sem juízo,"], "np": 1},
+  {"v": 8, "l": ["que passava pela rua, perto da esquina dela,", "e seguia o caminho da sua casa,"], "np": 1},
+  {"v": 9, "l": ["ao crepúsculo, ao cair da tarde,", "na escuridão da noite e nas trevas."], "np": 1},
+  {"v": 10, "l": ["E eis que uma mulher vem ao seu encontro,", "vestida como prostituta e de coração astuto."], "np": 1},
+  {"v": 11, "l": ["Ela é barulhenta e rebelde;", "os seus pés não param em casa:"], "np": 1},
+  {"v": 12, "l": ["ora na rua, ora nas praças,", "fica à espreita em cada esquina."], "np": 1},
+  {"v": 13, "l": ["Ela o agarra e o beija,", "e com o rosto descarado lhe diz:"], "np": 1},
+  {"v": 14, "l": ["Eu tinha de oferecer sacrifícios de comunhão;", "hoje cumpri os meus votos."], "np": 1},
+  {"v": 15, "l": ["Por isso saí ao teu encontro,", "à tua procura, e te encontrei."], "np": 1},
+  {"v": 16, "l": ["Cobri a minha cama de colchas,", "de tecidos coloridos do Egito;"], "np": 1},
+  {"v": 17, "l": ["perfumei o meu leito", "com mirra, aloés e canela."], "np": 1},
+  {"v": 18, "l": ["Vem, embriaguemo-nos de amor até a manhã,", "gozemos das carícias."], "np": 1},
+  {"v": 19, "l": ["Pois o meu marido não está em casa;", "partiu para uma viagem longa;"], "np": 1},
+  {"v": 20, "l": ["levou consigo a bolsa do dinheiro", "e só voltará para casa na lua cheia."], "np": 1},
+  {"v": 21, "l": ["Com muita persuasão ela o seduz,", "com a lisonja dos lábios o arrasta."], "np": 1},
+  {"v": 22, "l": ["Ele a segue imediatamente,", "como o boi que vai para o matadouro,", "como o insensato que vai preso ao castigo,"], "np": 1},
+  {"v": 23, "l": ["até que uma flecha lhe atravesse o fígado;", "como a ave que se lança na rede,", "sem saber que a sua vida está em jogo."], "np": 1},
+  {"v": 24, "l": ["Agora, pois, filhos, escutai-me,", "prestai atenção às palavras da minha boca."], "np": 1},
+  {"v": 25, "l": ["Que o teu coração não se desvie para os caminhos dela;", "não te extravies pelas suas veredas,"], "np": 1},
+  {"v": 26, "l": ["pois ela fez cair muitas vítimas,", "e são numerosos todos os que ela matou."], "np": 1},
+  {"v": 27, "l": ["A sua casa é o caminho da morada dos mortos,", "que desce para as câmaras da morte."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 14, "texto": "A carne dos sacrifícios de comunhão era comida pelo próprio ofertante, no mesmo dia ou no seguinte: ela tem em casa com que oferecer um banquete.", "origem": "revista do projeto antigo: sem a referência ao Levítico"}
+ ],
+ "comentarios": {}
+}
