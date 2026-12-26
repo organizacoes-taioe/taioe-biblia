@@ -22,8 +22,7 @@
    ],
    "itens": [
     "tomas-romanos-13-pr-8-15-poder-vem-de-deus",
-    "fulgencio-sermao-4-epifania-8-15-por-mim-reinam",
-    "escriva-cristo-que-passa-180-pr-8-15-por-ele-reinam"
+    "fulgencio-sermao-4-epifania-8-15-por-mim-reinam"
    ]
   },
   {
@@ -84,8 +83,14 @@
     31
    ],
    "itens": [
-    "tomas-boecio-hebdomadas-pr-8-30-sabedoria-brinca",
-    "escriva-amigos-de-deus-152-pr-8-31-deus-brinca"
+    {
+     "id": "tomas-boecio-hebdomadas-pr-8-30-sabedoria-brinca",
+     "texto": "A contemplação da sabedoria é comparada com razão ao jogo, por duas coisas que se acham no jogo. Primeiro, porque o jogo é deleitável, e a contemplação da sabedoria tem o máximo deleite; por isso se diz, da boca da sabedoria: «o meu espírito é mais doce que o mel». Segundo, porque as atividades do jogo não se ordenam a outra coisa, mas se buscam por si mesmas; e o mesmo acontece com os deleites da sabedoria. Pois às vezes alguém se deleita consigo mesmo ao considerar o que deseja ou o que se propõe fazer; mas esse deleite se ordena a algo exterior, que ele se esforça por alcançar, e se isso falta ou tarda, junta-se a tal deleite uma aflição não menor, segundo está escrito: «o riso se mistura com a dor». O deleite da contemplação da sabedoria, porém, tem em si mesmo a sua causa; por isso não sofre ansiedade, como quem espera algo que falte. Por isso se diz no livro da Sabedoria: «a sua convivência não tem amargura, nem a sua companhia tédio», isto é, a da sabedoria. E assim a própria sabedoria divina compara o seu deleite a um jogo, em Provérbios 8: «eu era as suas delícias dia após dia, brincando diante dele», de modo que pelos diversos dias se entendam as considerações de diversas verdades."
+    },
+    {
+     "id": "escriva-amigos-de-deus-152-pr-8-31-deus-brinca",
+     "texto": "O Senhor está brincando conosco, como um pai com os seus filhos. Lê-se na Escritura: «brincando sobre a face da sua terra», isto é, que ele brinca em toda a redondeza da terra. Mas Deus não nos abandona, porque logo acrescenta: «as minhas delícias eram estar com os filhos dos homens». O Senhor brinca conosco! E quando nos ocorrer que estamos representando uma comédia, porque nos sentimos gelados, apáticos; quando estivermos desgostosos e sem vontade; quando nos custar cumprir o nosso dever e alcançar as metas espirituais que nos propusemos, soou a hora de pensar que Deus brinca conosco, e espera que saibamos representar a nossa comédia com garbo."
+    }
    ]
   },
   {
@@ -97,7 +102,10 @@
    "itens": [
     "balduino-tratados-i-8-31-nao-suporta-estar-ausente",
     "ruperto-glorificacao-trindade-iii-20-delicias-verbo-encarnado",
-    "sales-amor-de-deus-viii-4-pr-8-31-delicias",
+    {
+     "id": "sales-amor-de-deus-viii-4-pr-8-31-delicias",
+     "texto": "Mas qual é a volúpia da Bondade soberana, senão difundir-se e comunicar as suas perfeições? Certamente as suas delícias são estar com os filhos dos homens, para derramar sobre eles as suas graças. Nada é tão agradável e deleitoso aos agentes livres como fazer a sua vontade. A nossa santificação é a vontade de Deus, e a nossa salvação o seu bom prazer: ora, não há nenhuma diferença entre o bom prazer e a boa volúpia, nem, por conseguinte, entre a boa volúpia e a boa vontade divina."
+    },
     "escriva-cristo-que-passa-44-pr-8-31-obras-do-amor"
    ]
   },

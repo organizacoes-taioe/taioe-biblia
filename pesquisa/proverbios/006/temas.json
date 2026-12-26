@@ -12,8 +12,7 @@
    ],
    "itens": [
     "gregorio-regra-pastoral-iii4-6-1-fianca-do-pastor",
-    "basilio-hom-attende-tibi-ipsi-6-5-gazela-e-ave",
-    "jeronimo-amos-iii-6-4-5-nao-dar-sono-aos-olhos"
+    "basilio-hom-attende-tibi-ipsi-6-5-gazela-e-ave"
    ]
   }
  ],
@@ -43,7 +42,10 @@
    ],
    "itens": [
     "hildeberto-sermao-24-6-9-11-o-sono-da-mente",
-    "aldobrandino-sermoes-31-pr-6-10-cinco-razoes-contra-o-ocio"
+    {
+     "id": "aldobrandino-sermoes-31-pr-6-10-cinco-razoes-contra-o-ocio",
+     "texto": "Por cinco razões é grande tolice viver na ociosidade nesta vida. Primeiro, porque o homem nasce para o trabalho. Segundo, porque da ociosidade, má mestra, se aprende má ciência: «A ociosidade ensinou muita malícia.» […] Quarto, porque por causa da ociosidade se incorre na pobreza do bem eterno: «Dormirás um pouco, cochilarás um pouco, cruzarás um pouco os braços para dormir, e a pobreza virá sobre ti como um viandante.» Quinto, porque por um breve ócio se adquire um trabalho eterno."
+    }
    ]
   }
  ],
@@ -90,7 +92,10 @@
     "ambrosio-penitencia-i-71-72-6-27-o-fogo-no-peito",
     "jeronimo-ep-22-14-6-27-28-sob-o-mesmo-teto",
     "tomas-decem-praeceptis-a12-pr-6-27-fugir-da-ocasiao",
-    "lapide-proverbios-6-26-preco-da-meretriz"
+    {
+     "id": "lapide-proverbios-6-26-preco-da-meretriz",
+     "texto": "Em sentido simbólico e moral: «o preço da meretriz é apenas um pão», isto é, a torpeza da fornicação se compra por um preço pequeno, de um prazer breve e módico. Assim diz Beda: «Lembra-te de que o prazer da fornicação é breve, e a pena do fornicador, perpétua. Pois, como um só pão afasta a fome só por um dia, e quem se foi saciado depois de comer o pão volta a ter fome, assim quem entra na casa da meretriz alivia por uma hora a sua paixão, mas dali a pouco ela volta mais ardente.» E Santo Agostinho (Sermão 250, sobre o Tempo): «O preço da meretriz é quase meio pão, mas a mulher toma a preciosa alma do homem. E quanta iniquidade, e que perversidade digna de lágrimas: que cada libertino venda ao demônio, por um momento de deleite da paixão, a alma que Cristo remiu com o seu sangue!"
+    }
    ]
   }
  ]
