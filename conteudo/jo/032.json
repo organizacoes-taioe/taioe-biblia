@@ -1,0 +1,38 @@
+{
+ "livro": "jo",
+ "cap": 32,
+ "estado": "em preparo",
+ "atualizado": "2026-12-26",
+ "trechos": [
+  {"id": "1", "titulo": "Eliú se inflama contra Jó e contra os amigos", "de": 1},
+  {"id": "2", "titulo": "Eliú: a inteligência vem do sopro de Deus", "de": 6}
+ ],
+ "texto": [
+  {"s": "Eliú se inflama contra Jó e contra os amigos"},
+  {"v": 1, "t": "Aqueles três homens deixaram de responder a Jó, porque ele se considerava justo."},
+  {"v": 2, "t": "Então se inflamou a ira de Eliú, filho de Baraquel, o buzita, da família de Ram. Inflamou-se a sua ira contra Jó, porque ele se dizia justo diante de Deus."},
+  {"v": 3, "t": "Inflamou-se também a sua ira contra os três amigos de Jó, porque não tinham encontrado resposta e, no entanto, haviam condenado Jó."},
+  {"v": 4, "t": "Eliú tinha esperado para falar a Jó, porque eles eram mais velhos do que ele."},
+  {"v": 5, "t": "Mas, quando viu que os três homens não tinham mais nada a responder, a sua ira se inflamou."},
+  {"s": "Eliú: a inteligência vem do sopro de Deus"},
+  {"v": 6, "l": ["Então Eliú, filho de Baraquel, o buzita, tomou a palavra e disse:", "Eu sou jovem,", "e vós sois anciãos;", "por isso tive receio e medo", "de vos expor o que penso."]},
+  {"v": 7, "l": ["Eu dizia: Os dias falarão,", "e os muitos anos ensinarão a sabedoria."]},
+  {"v": 8, "l": ["Mas é o espírito no homem,", "o sopro do Todo-Poderoso, que dá a inteligência."]},
+  {"v": 9, "l": ["Não são os de muitos anos que são sábios,", "nem os anciãos os que entendem o que é justo."]},
+  {"v": 10, "l": ["Por isso digo: Escuta-me;", "também eu vou expor o que sei."], "np": 1},
+  {"v": 11, "l": ["Eis que esperei as vossas palavras,", "prestei ouvido aos vossos raciocínios,", "enquanto procuráveis o que dizer."]},
+  {"v": 12, "l": ["Prestei-vos toda a atenção,", "e eis que nenhum de vós refutou Jó,", "nenhum respondeu às suas palavras."]},
+  {"v": 13, "l": ["Não digais: Encontramos a sabedoria;", "é Deus quem o derrota, não o homem."]},
+  {"v": 14, "l": ["Ele não dirigiu contra mim as suas palavras,", "e eu não lhe responderei com os vossos argumentos."]},
+  {"v": 15, "l": ["Estão desconcertados, já não respondem;", "faltam-lhes as palavras."], "np": 1},
+  {"v": 16, "l": ["Esperei, mas eles não falam;", "ficam parados e não respondem mais."]},
+  {"v": 17, "l": ["Também eu responderei a minha parte,", "também eu vou expor o que sei."]},
+  {"v": 18, "l": ["Pois estou cheio de palavras,", "o espírito dentro de mim me pressiona."], "np": 1},
+  {"v": 19, "l": ["O meu ventre é como vinho sem respiro,", "como odres novos prestes a rebentar."]},
+  {"v": 20, "l": ["Vou falar para desabafar;", "abrirei os lábios e responderei."]},
+  {"v": 21, "l": ["Não tomarei o partido de ninguém,", "nem bajularei homem algum."]},
+  {"v": 22, "l": ["Pois não sei bajular;", "se o fizesse, logo o meu Criador me levaria."]}
+ ],
+ "notas": [],
+ "comentarios": {}
+}

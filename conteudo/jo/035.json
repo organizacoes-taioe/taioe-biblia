@@ -1,0 +1,30 @@
+{
+ "livro": "jo",
+ "cap": 35,
+ "estado": "em preparo",
+ "atualizado": "2026-12-26",
+ "trechos": [
+  {"id": "1", "titulo": "Eliú: o que o homem dá a Deus?", "de": 1}
+ ],
+ "texto": [
+  {"s": "Eliú: o que o homem dá a Deus?"},
+  {"v": 1, "t": "Eliú tomou de novo a palavra e disse:"},
+  {"v": 2, "l": ["Achas que isto é justo,", "quando dizes: Eu tenho razão diante de Deus?"]},
+  {"v": 3, "l": ["Pois perguntas: Que vantagem isso te traz?", "Que ganho eu mais do que se tivesse pecado?"]},
+  {"v": 4, "l": ["Eu te responderei,", "a ti e aos teus amigos contigo."]},
+  {"v": 5, "l": ["Olha para o céu e vê;", "contempla as nuvens, que estão mais altas do que tu."], "np": 1},
+  {"v": 6, "l": ["Se pecas, que mal lhe fazes?", "Se multiplicas as tuas transgressões, que dano lhe causas?"]},
+  {"v": 7, "l": ["Se és justo, que lhe dás?", "Ou que recebe ele da tua mão?"]},
+  {"v": 8, "l": ["A tua maldade atinge um homem como tu,", "e a tua justiça, um filho de homem."]},
+  {"v": 9, "l": ["Por causa da multidão das opressões os homens gritam,", "clamam por socorro contra o braço dos poderosos,"], "np": 1},
+  {"v": 10, "l": ["mas ninguém diz: Onde está Deus, que me criou,", "que inspira cânticos durante a noite,"]},
+  {"v": 11, "l": ["que nos instrui mais do que aos animais da terra", "e nos torna mais sábios que as aves do céu?"]},
+  {"v": 12, "l": ["Ali gritam, e ele não responde,", "por causa do orgulho dos maus."]},
+  {"v": 13, "l": ["Certamente Deus não ouve o que é vão,", "o Todo-Poderoso não lhe dá atenção."]},
+  {"v": 14, "l": ["Quanto menos quando dizes que não o vês,", "que a tua causa está diante dele e que esperas por ele!"], "np": 1},
+  {"v": 15, "l": ["E agora, porque a sua ira não castiga", "e ele não se preocupa muito com a transgressão,"]},
+  {"v": 16, "l": ["Jó abre a boca para dizer coisas vãs", "e multiplica palavras sem conhecimento."]}
+ ],
+ "notas": [],
+ "comentarios": {}
+}
