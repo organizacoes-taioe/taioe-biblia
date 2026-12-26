@@ -1,0 +1,115 @@
+{
+ "livro": "proverbios",
+ "cap": 29,
+ "estado": "em revisão",
+ "atualizado": "2026-12-26",
+ "trechos": [
+  {"id": "1", "titulo": "O povo sem visão", "de": 1}
+ ],
+ "texto": [
+  {"s": "O povo sem visão"},
+  {"v": 1, "l": ["O homem que endurece a cerviz diante das repreensões", "será despedaçado de repente, sem remédio."]},
+  {"v": 2, "l": ["Quando os justos se multiplicam, o povo se alegra;", "quando o ímpio governa, o povo geme."], "np": 1},
+  {"v": 3, "l": ["Quem ama a sabedoria alegra o pai,", "mas quem frequenta prostitutas dissipa os bens."], "np": 1},
+  {"v": 4, "l": ["O rei firma a terra pelo direito,", "mas quem aceita subornos a arruína."], "np": 1},
+  {"v": 5, "l": ["O homem que lisonjeia o seu próximo", "estende uma rede diante dos seus passos."], "np": 1},
+  {"v": 6, "l": ["No pecado do homem mau há uma armadilha,", "mas o justo canta e se alegra."], "np": 1},
+  {"v": 7, "l": ["O justo conhece a causa dos pobres,", "mas o ímpio nada entende."], "np": 1},
+  {"v": 8, "l": ["Os zombadores incendeiam a cidade,", "mas os sábios acalmam a ira."], "np": 1},
+  {"v": 9, "l": ["Quando o sábio entra em litígio com o insensato,", "este se irrita ou ri, e não há sossego."], "np": 1},
+  {"v": 10, "l": ["Os homens sanguinários odeiam o íntegro,", "mas os retos cuidam da sua vida."], "np": 1},
+  {"v": 11, "l": ["O insensato dá vazão a toda a sua ira,", "mas o sábio a contém e a acalma."], "np": 1},
+  {"v": 12, "l": ["Se um governante dá ouvidos à mentira,", "todos os seus servidores serão ímpios."], "np": 1},
+  {"v": 13, "l": ["O pobre e o opressor se encontram:", "o Senhor dá a luz dos olhos a ambos."], "np": 1},
+  {"v": 14, "l": ["O rei que julga os pobres com fidelidade", "terá o seu trono firme para sempre."], "np": 1},
+  {"v": 15, "l": ["A vara e a repreensão dão sabedoria,", "mas o menino entregue a si mesmo envergonha a mãe."], "np": 1},
+  {"v": 16, "l": ["Quando os ímpios se multiplicam, multiplica-se o crime,", "mas os justos verão a sua queda."], "np": 1},
+  {"v": 17, "l": ["Corrige o teu filho, e ele te dará descanso", "e encherá de alegria a tua alma."], "np": 1},
+  {"v": 18, "l": ["Quando não há visão, o povo fica sem freio;", "mas feliz quem guarda a lei!"], "np": 1},
+  {"v": 19, "l": ["O escravo não se corrige só com palavras:", "ainda que entenda, não obedece."], "np": 1},
+  {"v": 20, "l": ["Vês um homem precipitado no falar?", "Há mais esperança para o insensato do que para ele."], "np": 1},
+  {"v": 21, "l": ["Quem mima o seu escravo desde a infância", "acabará por tê-lo como ingrato."], "np": 1},
+  {"v": 22, "l": ["O homem irascível provoca contendas,", "e o colérico multiplica as faltas."], "np": 1},
+  {"v": 23, "l": ["O orgulho do homem o rebaixa,", "mas o humilde de espírito alcançará a glória."], "np": 1},
+  {"v": 24, "l": ["Quem reparte com o ladrão odeia a si mesmo:", "ouve a maldição e não denuncia nada."], "np": 1},
+  {"v": 25, "l": ["O medo dos homens arma uma cilada,", "mas quem confia no Senhor está seguro."], "np": 1},
+  {"v": 26, "l": ["Muitos buscam o favor do governante,", "mas é do Senhor que vem o direito de cada um."], "np": 1},
+  {"v": 27, "l": ["O homem injusto é abominação para os justos,", "e o de conduta reta é abominação para o ímpio."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 18, "apos": "visão", "texto": "A visão é a palavra que Deus comunica pelos profetas.", "origem": "revista do projeto antigo"},
+  {"id": "n02", "v": 24, "apos": "maldição", "texto": "Era lançada em público contra quem soubesse de um crime e não o denunciasse.", "origem": "revista do projeto antigo"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "cerviz",
+     "titulo": "Endurecer a cerviz: ouvir quem corrige, e não quem lisonjeia",
+     "versiculos": [1],
+     "itens": [
+      {"id": "pedro-damiao-ep-29-1-ouvir-quem-corrige", "autor": "São Pedro Damião", "sobre": "cardeal bispo de Óstia (1007–1072), Doutor da Igreja", "obra": "Cartas (Epistolae)", "passagem": "Cartas, livro II, 12, a Desidério (PL 144, 281C) (PL 144, 281; Corpus Corporum)", "texto": "Se há quem te corrija como amigo, presta-lhe ouvidos com serenidade; mas desvia-os, com repugnância, daqueles que te lisonjeiam, para que não te caiba o que diz Salomão: «Ao homem que despreza com dura cerviz quem o corrige, sobrevirá de repente a ruína, e não haverá para ele cura.»", "link": "https://mlat.uzh.ch/browser/cps_2.PetDam.Episto243", "original": "Si quis est qui te amicabiliter corripit, huic aures aequanimiter adhibe; ab illis autem velut excreans et nauseatus averte, ne tibi congruat quod Salomon ait: « Viro, qui corripientem dura cervice contemnit, repentinus superveniet interitus, et eum sanitas non sequetur. »"}
+     ]
+    },
+    {
+     "id": "rede",
+     "titulo": "A lisonja, rede estendida diante dos passos",
+     "versiculos": [5],
+     "itens": [
+      {"id": "lapide-prov-29-5-lisonja-laco-de-mel", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentários a Provérbios (Commentaria in Proverbia Salomonis)", "passagem": "Comentário a Provérbios, sobre 29,5 (Commentaria in Sacram Scripturam, t. III, ed. Vivès, Paris, 1854)", "texto": "Por isso usa de palavras suaves e lisonjeia o próximo: para enganá-lo com essas lisonjas, ou para obter dele algo que é vantajoso para si e pesado e prejudicial para quem o dá. […] As lisonjas são, portanto, laços doces e melosos para os imprudentes.", "link": "https://archive.org/details/bub_gb_c_zard4mK88C", "original": "Ideo lenibus utitur verbis, et blanditur proximo suo, ut per has blanditias eum decipiat, vel aliquid ab eo impetret quod sibi commodum, danti grave est et incommodum. [...] Blanditiae ergo sunt dulces et melliti laquei imprudentium."}
+     ]
+    },
+    {
+     "id": "ira",
+     "titulo": "O insensato que solta tudo o que tem no ânimo e o sábio que o guarda",
+     "versiculos": [11],
+     "itens": [
+      {"id": "gregorio-pastoral-29-11-impaciente", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Regra pastoral (Regula pastoralis)", "passagem": "III, sobre os impacientes (PL 77, 60; Corpus Corporum)", "texto": "Conhecemos, pois, quão grande é a culpa da impaciência, pela qual perdemos até isto: a posse do que somos. Ouçam os impacientes o que de novo se diz por Salomão: «O insensato põe para fora todo o seu espírito; o sábio, porém, adia e reserva para depois.» Sob o impulso da impaciência, faz-se que o espírito saia todo para fora; e a perturbação o lança fora tanto mais depressa quanto nenhuma disciplina de sabedoria o fecha por dentro.", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.RegPas", "original": "Quanta ergo sit impatientiae culpa cognoscimus, per quam et hoc ipsum amittimus possidere quod sumus. Audiant impatientes quod per Salomonem rursum dicitur: Totum spiritum suum profert stultus, sapiens autem differt et reservat in posterum. Impatientia quippe impellente agitur ut totus foras spiritus proferatur; quem idcirco perturbatio citius ejicit, quia nulla interius disciplina sapientiae circumcludit."},
+      {"id": "bernardo-cantico-18-29-11-concha-e-canal", "autor": "São Bernardo de Claraval", "sobre": "abade cisterciense (1090–1153), Doutor da Igreja", "obra": "Sermões sobre o Cântico dos Cânticos (Sermones in Cantica)", "passagem": "Sermão 18, 3 (PL 183, 860; Corpus Corporum)", "texto": "Ouve alguém mais sábio do que eu: «O insensato», diz Salomão, «põe para fora todo o seu espírito de uma vez; o sábio o reserva para depois.» Hoje, porém, temos na Igreja muitos canais e pouquíssimas conchas. É tão grande a caridade daqueles por quem correm até nós as águas do céu, que querem derramar antes de receber, mais prontos para falar do que para ouvir.", "link": "https://mlat.uzh.ch/browser/cps_2.BerCla.SeInCaC", "original": "audi sapientiorem me: Stultus, ait Salomon, profert totum spiritum suum simul, sapiens reservat in posterum. Verum canales hodie in Ecclesia multos habemus, conchas vero perpaucas. Tantae charitatis sunt per quos nobis fluenta coelestia manant, ut ante effundere quam infundi velint, loqui quam audire paratiores"}
+     ]
+    },
+    {
+     "id": "menino",
+     "titulo": "O menino entregue a si mesmo: o ramo que precisa de estaca",
+     "versiculos": [15],
+     "itens": [
+      {"id": "peraldo-principum-29-15-menino-entregue", "autor": "Guilherme Peraldo", "sobre": "frade dominicano francês (c. 1190–1271), pregador e moralista; não canonizado", "obra": "A educação dos príncipes (De eruditione principum)", "passagem": "Livro 5 (sobre a obediência dos meninos; Pr 29,15) (Corpus Thomisticum (entre os opúsculos atribuídos a Tomás))", "texto": "De modo especial a vontade dos meninos, por ser volúvel e errante, deve ser regida pela obediência, sob a vontade de outro. Assim como um ramo muito flexível se amarra a uma estaca firme, para que o vento que o agita não o destrua, assim o menino: se os pais o entregam à própria vontade, ficam por isso envergonhados. «O menino entregue à própria vontade envergonha a sua mãe» (Pr 29).", "link": "https://www.corpusthomisticum.org/xre5.html", "original": "Specialiter puerorum voluntas, cum sit volatilis et vaga, obedientia regi debet sub voluntate aliena. Sicut virga multum flexibilis paxillo stabili alligatur, ne vento agitata destruatur: sic puer si a parentibus voluntati suae dimittatur, parentes inde confunduntur. Proverb. 29: puer qui dimittitur voluntati suae, confundit matrem suam."}
+     ]
+    },
+    {
+     "id": "visao",
+     "titulo": "«Quando não há visão»: o povo sem o ensino da fé",
+     "versiculos": [18],
+     "itens": [
+      {"id": "tomas-mateus-29-18-profecia-costumes", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário ao Evangelho de São Mateus (Super Matthaeum)", "passagem": "Sobre Mt 11,13 (citando Pr 29,18) (Corpus Thomisticum)", "texto": "O profeta é enviado para duas coisas: para confirmar a fé e para corrigir os costumes. «Quando faltar a profecia, o povo se dispersará» (Pr 29,18).", "link": "https://www.corpusthomisticum.org/cml0619.html", "original": "propheta ad duo mittitur: ad confirmandam fidem, et corrigendos mores; Prov. XXIX, 18: cum prophetia defecerit, dissipabitur populus."},
+      {"id": "beda-parabolas-29-18-sem-ensino-o-povo-se-perde", "autor": "São Beda, o Venerável", "sobre": "monge (c. 673–735), Doutor da Igreja", "obra": "Exposição alegórica sobre as Parábolas de Salomão (Super Parabolas Salomonis)", "passagem": "sobre Pr 29,18 (PL 91; texto do Wikisource)", "texto": "«Quando faltar a profecia, o povo se dispersará», etc. Porque, quando cessa o ensino dos sacerdotes, logo se desfaz a disciplina da lei divina, pela qual o povo devia chegar aos prêmios da bem-aventurança.", "link": "https://la.wikisource.org/wiki/Allegorica_expositio_in_Parabolas_Salomonis", "original": "Cum prophetia defecerit, dissipabitur populus, etc. Quia nimirum cum cessaverit sacerdotalis eruditio, solvetur continuo disciplina divinae legis, quia populus ad beatitudinis praemia pertingere debuerat."}
+     ]
+    },
+    {
+     "id": "mimado",
+     "titulo": "O escravo mimado desde a infância: o corpo que depois não obedece",
+     "versiculos": [21],
+     "itens": [
+      {"id": "beda-parabolas-29-21-corpo-mimado", "autor": "São Beda, o Venerável", "sobre": "monge (c. 673–735), Doutor da Igreja", "obra": "Exposição alegórica sobre as Parábolas de Salomão (Super Parabolas Salomonis)", "passagem": "sobre Pr 29,21 (PL 91; texto do Wikisource)", "texto": "Quem desde a infância cria com mimos o seu corpo, que devia ter sujeitado ao espírito, há de senti-lo, quando chegar aos anos da juventude, atrevido e indomável. […] Com efeito, arrepende-se tarde dos seus males aquele que se lembra de não ter querido, ainda na tenra idade, conter-se das suas vontades segundo a regra dos prudentes.", "link": "https://la.wikisource.org/wiki/Allegorica_expositio_in_Parabolas_Salomonis", "original": "Qui delicate a pueritia nutrit corpus suum, quod animo debuerat subjugare, is ubi ad annos adolescentiae pervenerit, lascivium hoc et indomabile sentiet. [...] Namque sero malorum poenitens in se, qui se meminit noluisse, in tenera adhuc aetate a suis voluptatibus ad regulam continere prudentium."}
+     ]
+    },
+    {
+     "id": "humilde",
+     "titulo": "A glória para o humilde de espírito, como para as crianças",
+     "versiculos": [23],
+     "itens": [
+      {"id": "tomas-mateus-29-23-humildade-de-crianca", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário ao Evangelho de São Mateus (Super Matthaeum)", "passagem": "Sobre Mt 18,3 (citando Pr 29,23) (Corpus Thomisticum)", "texto": "Por isso, se não vos tornardes como este menino, isto é, imitadores das qualidades das crianças, não entrareis no Reino dos Céus. Pois ninguém entrará, a não ser o humilde: «A glória acolherá os humildes de espírito» (Pr 29,23).", "link": "https://www.corpusthomisticum.org/cml17.html", "original": "Unde nisi efficiamini sicut parvulus iste, scilicet imitatores proprietatum parvulorum, non intrabitis in regnum caelorum. Nullus enim intrabit nisi humilis; humiles spiritu suscipiet gloria, Prov. XXIX, 23."}
+     ]
+    },
+    {
+     "id": "medo",
+     "titulo": "O medo dos homens, que arma uma cilada",
+     "versiculos": [25],
+     "itens": [
+      {"id": "peraldo-principum-29-25-medo-de-mascaras", "autor": "Guilherme Peraldo", "sobre": "frade dominicano francês (c. 1190–1271), pregador e moralista; não canonizado", "obra": "A educação dos príncipes (De eruditione principum)", "passagem": "Livro 5 (sobre o temor pueril; Pr 29,25) (Corpus Thomisticum (entre os opúsculos atribuídos a Tomás))", "texto": "Os meninos costumam temer coisas falsas, como os companheiros mascarados; também temem mais os perigos leves do que os graves, assim como temem mais a vara da mãe do que a espada do inimigo. […] Essa criancice existe em muitos velhos que são ricos, os quais temem tanto, como a homens mascarados, que não ousam contradizê-los em coisa alguma. […] É muito perigoso temer o homem, segundo Pr 29: «Quem teme o homem logo cairá.»", "link": "https://www.corpusthomisticum.org/xre5.html", "original": "Solent enim pueri timere falsa, ut socios suos larvatos: levia etiam magis timent quam gravia pericula, ut virgam matris magis timent quam gladium hostis. [...] Talis puerilitas in multis senibus est qui divites sunt; qui velut homines larvati adeo timent, ut non audeant eis in aliquo contradicere. [...] Periculosum est valde timere hominem: unde Prov. 29: qui timet hominem, cito corruet;"}
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,154 @@
+{
+ "livro": "proverbios",
+ "cap": 30,
+ "estado": "em revisão",
+ "atualizado": "2026-12-26",
+ "trechos": [
+  {"id": "1", "titulo": "Palavras de Agur", "de": 1},
+  {"id": "2", "titulo": "Provérbios numéricos", "de": 15}
+ ],
+ "texto": [
+  {"s": "Palavras de Agur"},
+  {"v": 1, "l": ["Palavras de Agur, filho de Jaqué, de Massa.", "Oráculo deste homem a Itiel,", "a Itiel e a Ucal."]},
+  {"v": 2, "l": ["Sou o mais estúpido dos homens,", "não tenho a inteligência de um homem;"], "np": 1},
+  {"v": 3, "l": ["não aprendi a sabedoria", "nem conheço a ciência do Santo."], "np": 1},
+  {"v": 4, "l": ["Quem subiu ao céu e desceu?", "Quem recolheu o vento nas mãos?", "Quem envolveu as águas num manto?", "Quem firmou todos os confins da terra?", "Qual é o seu nome, e o nome do seu filho, se é que o sabes?"], "np": 1},
+  {"v": 5, "l": ["Toda palavra de Deus é provada no fogo;", "ele é um escudo para os que nele se refugiam."], "np": 1},
+  {"v": 6, "l": ["Não acrescentes nada às suas palavras,", "para que ele não te repreenda e sejas achado mentiroso."], "np": 1},
+  {"v": 7, "l": ["Duas coisas te peço,", "não me recuses antes que eu morra:"], "np": 1},
+  {"v": 8, "l": ["afasta de mim a falsidade e a mentira;", "não me dês nem pobreza nem riqueza;", "dá-me o pão de que preciso,"], "np": 1},
+  {"v": 9, "l": ["para que, farto, eu não te renegue", "e diga: Quem é o Senhor?,", "nem, empobrecido, eu roube", "e profane o nome do meu Deus."], "np": 1},
+  {"v": 10, "l": ["Não calunies o escravo diante do seu senhor,", "para que ele não te amaldiçoe, e tenhas de pagar por isso."], "np": 1},
+  {"v": 11, "l": ["Há gente que amaldiçoa o pai", "e não abençoa a mãe;"], "np": 1},
+  {"v": 12, "l": ["gente que se julga pura", "e não está lavada da sua imundície;"], "np": 1},
+  {"v": 13, "l": ["gente de olhar tão altivo,", "de pálpebras tão levantadas!"], "np": 1},
+  {"v": 14, "l": ["gente cujos dentes são espadas", "e cujas mandíbulas são facas,", "para devorar os pobres da terra", "e os necessitados do meio dos homens."], "np": 1},
+  {"s": "Provérbios numéricos"},
+  {"v": 15, "l": ["A sanguessuga tem duas filhas:", "Dá! Dá!", "Há três coisas que nunca se fartam,", "e quatro que nunca dizem: Basta!"]},
+  {"v": 16, "l": ["a morada dos mortos, o ventre estéril,", "a terra que nunca se farta de água,", "e o fogo, que nunca diz: Basta!"], "np": 1},
+  {"v": 17, "l": ["O olho que zomba do pai", "e despreza a obediência à mãe,", "os corvos da torrente o arrancarão,", "e os filhotes da águia o comerão."], "np": 1},
+  {"v": 18, "l": ["Há três coisas que me ultrapassam,", "e quatro que não compreendo:"], "np": 1},
+  {"v": 19, "l": ["o caminho da águia no céu,", "o caminho da serpente sobre a rocha,", "o caminho do navio no meio do mar", "e o caminho do homem com a jovem."], "np": 1},
+  {"v": 20, "l": ["Assim é o caminho da mulher adúltera:", "come, limpa a boca", "e diz: Não fiz mal nenhum."], "np": 1},
+  {"v": 21, "l": ["Por três coisas a terra estremece,", "e há quatro que ela não pode suportar:"], "np": 1},
+  {"v": 22, "l": ["o escravo que chega a reinar,", "o insensato que se farta de pão,"], "np": 1},
+  {"v": 23, "l": ["a mulher desprezada que encontra marido,", "e a serva que toma o lugar da sua senhora."], "np": 1},
+  {"v": 24, "l": ["Há quatro seres pequenos na terra,", "mas são mais sábios que os sábios:"], "np": 1},
+  {"v": 25, "l": ["as formigas, povo sem força,", "que no verão preparam o seu alimento;"], "np": 1},
+  {"v": 26, "l": ["os damões, povo sem poder,", "que fazem a sua casa nos rochedos;"], "np": 1},
+  {"v": 27, "l": ["os gafanhotos, que não têm rei", "e, no entanto, avançam todos em bandos;"], "np": 1},
+  {"v": 28, "l": ["a lagartixa, que se pode pegar com as mãos,", "e, no entanto, vive nos palácios dos reis."], "np": 1},
+  {"v": 29, "l": ["Há três seres de passo imponente,", "e quatro de andar majestoso:"], "np": 1},
+  {"v": 30, "l": ["o leão, o mais forte dos animais,", "que não recua diante de nada;"], "np": 1},
+  {"v": 31, "l": ["o galo de passo firme, o bode,", "e o rei à frente do seu povo."], "np": 1},
+  {"v": 32, "l": ["Se foste insensato exaltando-te,", "ou se tramaste o mal, põe a mão sobre a boca."], "np": 1},
+  {"v": 33, "l": ["Pois espremendo o leite se tira a manteiga,", "espremendo o nariz se tira sangue,", "e espremendo a ira se tira a contenda."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Massa", "texto": "Tribo do norte da Arábia, descendente de Ismael.", "origem": "revista do projeto antigo: sem a variante"},
+  {"id": "n02", "v": 26, "apos": "damões", "texto": "Pequenos animais das pedras, parecidos com coelhos.", "origem": "nova: como Lv 11,5; primeira vez no livro"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "subiu",
+     "titulo": "«Quem subiu ao céu e desceu?»: o Pai e o nome do seu Filho",
+     "versiculos": [4],
+     "itens": [
+      {"id": "beda-parabolas-30-4-subiu-ao-ceu-e-o-filho", "autor": "São Beda, o Venerável", "sobre": "monge (c. 673–735), Doutor da Igreja", "obra": "Exposição alegórica sobre as Parábolas de Salomão (Super Parabolas Salomonis allegorica expositio)", "passagem": "sobre Pr 30,4 (PL 91; texto do Wikisource)", "texto": "«Quem subiu ao céu e desceu?» Esta é a ciência dos santos, que os sábios deste mundo têm por loucura: o Filho de Deus, na carne que assumiu, subiu ao céu depois da sua morte e ressurreição, e no tempo da nossa ressurreição descerá do céu para julgar os vivos e os mortos. […] «Qual é o seu nome, e qual é o nome do seu filho, se o sabes?» Fala do nome de Deus Pai e do Filho, cujo mistério a sabedoria do mundo não pode conhecer por suas forças naturais.", "link": "https://la.wikisource.org/wiki/Allegorica_expositio_in_Parabolas_Salomonis", "original": "Quis ascendit in coelum, atque descendit? Haec est sanctorum scientia, quae a sapientibus saeculi stultitia putatur, quia videlicet Dei Filius in assumpta carne post mortem et resurrectionem suam ascendit in coelum, ac nostrae resurrectionis tempore descensurus est de coelo ad judicandos vivos et mortuos. [...] Quod nomen ejus, et quod nomen filii ejus si nosti? De Dei Patris et Filii nomine dicit, cujus mysterium saecularis sapientia naturaliter scire non potest."},
+      {"id": "tomas-joao-5-nome-do-filho-30-4", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário ao Evangelho de São João (Super Ioannem)", "passagem": "Sobre Jo 5,43 (citando Pr 30,4) (Corpus Thomisticum)", "texto": "Embora o Pai, enquanto Deus, fosse conhecido, segundo aquilo do Sl 76,2: «Deus é conhecido na Judeia», todavia, enquanto é por natureza Pai do Filho, não era conhecido antes da vinda de Cristo; e por isso Salomão perguntava (Pr 30,4): «Qual é o seu nome, e sabes o nome do seu filho?»", "link": "https://www.corpusthomisticum.org/cih05.html", "original": "licet pater inquantum Deus, notus esset, secundum illud Ps. LXXV, v. 1: notus in Iudaea Deus, tamen inquantum est naturalis pater filii, non erat notus ante adventum Christi: et ideo Salomon quaerebat, Prov. XXX, 4: quod nomen eius, et quod nomen filii eius nosti?"}
+     ]
+    },
+    {
+     "id": "fogo",
+     "titulo": "A palavra de Deus, provada como o ouro no fogo",
+     "versiculos": [5],
+     "itens": [
+      {"id": "lapide-prov-30-5-palavra-ouro-no-fogo", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentários a Provérbios (Commentaria in Proverbia Salomonis)", "passagem": "Comentário a Provérbios, sobre 30,5 (Commentaria in Sacram Scripturam, t. III, ed. Vivès, Paris, 1854)", "texto": "«Provada no fogo», isto é, fundida, depurada e pura […]. Alude, com efeito, aos vasos dos ourives, nos quais, pela ação do fogo, o ouro e a prata são purificados da escória, para ficarem puros e brilhantes. […] As palavras de Deus, isto é, tanto os preceitos como as promessas de Deus, são tão verdadeiras, puras, sinceras e certas como se fossem ouro derretido no fogo, fundido e limpo de toda impureza.", "link": "https://archive.org/details/bub_gb_c_zard4mK88C", "original": "Ignitus, id est conflatus, defaecatus et purus [...] Alludit enim ad vasa chymica, quibus per ignem aurum et argentum a scoria excoquendo purgantur, ut fiant pura et nitida. [...] Verba Dei, puta tam praecepta quam promissa Dei, adeo sunt vera, pura, sincera, certa, perinde ac si essent aurum igne eliquatum, conflatum, et ab omni faece expurgatum."}
+     ]
+    },
+    {
+     "id": "nempobreza",
+     "titulo": "«Nem pobreza nem riqueza»: pedir a Deus só o necessário",
+     "versiculos": [8, 9],
+     "itens": [
+      {"id": "agostinho-ep-130-30-8-o-suficiente", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Carta 130, a Proba, sobre a oração (Epistola 130)", "passagem": "Carta 130, 6, 12 (PL 33, 498; texto de augustinus.it)", "texto": "Portanto, não é indecoroso que alguém queira o que basta, se o quer e não quer mais; do contrário, não é o que basta que ele quer, e por isso não o quer decorosamente. Isso desejava e por isso rezava aquele que dizia: «Não me dês riqueza nem pobreza; concede-me o que me é necessário em quantidade suficiente, para que, saciado, eu não me torne mentiroso e diga: “Quem me vê?”, ou, empobrecido, me torne ladrão e jure falso pelo nome do meu Deus.» […] Vês, certamente, que esse mesmo necessário não se deseja por si mesmo, mas pela saúde do corpo e por uma apresentação conveniente à condição da pessoa, com a qual não se destoe daqueles com quem é preciso viver com honestidade e deveres mútuos.", "link": "https://www.augustinus.it/latino/lettere/lettera_131_testo.htm", "original": "hanc ergo sufficientiam non indecenter vult, quisquis vult, nec amplius vult; alioquin non ipsam vult, et ideo nec decenter vult. Hanc optabat et pro hac orabat qui dicebat: Divitias et paupertatem ne dederis mihi; constitue autem mihi quae necessaria sunt sufficienter, ut ne satiatus mendax efficiar, et dicam, Quis me videt? aut pauper factus furer, et periurem nomen Dei mei [...] Vides certe et istam sufficientiam non appeti propter seipsam, sed propter salutem corporis, et congruentem habitum personae hominis, quo habitu non sit inconveniens eis cum quibus honeste officioseque vivendum est."},
+      {"id": "basilio-regras-30-8-suficiencia-conforme-cada-um", "autor": "São Basílio Magno", "sobre": "bispo de Cesareia da Capadócia (c. 330–379), Doutor da Igreja", "obra": "Regras longas (Asceticon)", "passagem": "Regras longas (PG 31, 973) (PG 31, 973; texto digital (Psifiaki Patrologia))", "texto": "E o que diz o sapientíssimo Salomão? «Não me dês riqueza nem pobreza; dispõe para mim o que é preciso e o suficiente, para que, farto, não me torne mentiroso e diga: “Quem me vê?”, ou, passando necessidade, roube e jure pelo nome do meu Deus.» Define como riqueza a saciedade, como pobreza a completa falta do necessário para viver; e pelo que é suficiente indica ao mesmo tempo que nada falte e nada sobre para a necessidade. Mas o suficiente é diferente para cada um, segundo a condição do corpo e a necessidade do momento. Um precisa de alimento mais abundante e mais forte por causa do trabalho; outro, de alimento mais leve e delicado e em tudo apropriado, por causa da fraqueza.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Basil%20the%20Great_PG%2029-32/Asceticon%20magnum.pdf", "original": "Τί δὲ ὁ σοφώτατος Σολομών; Πλοῦτον δὲ καὶ πενίαν, φησὶ, μή μοι δῷς· σύνταξον δέ μοι τὰ δέοντα, καὶ αὐτάρκη, ἵνα μὴ πλησθεὶς ψευδὴς γένωμαι, καὶ εἴπω· Τίς με ὁρᾷ; ἢ πενόμενος κλέψω, καὶ ὀμόσω τὸ ὄνομα τοῦ Θεοῦ μου· πλοῦτον μὲν εἶναι τὴν πλησμονὴν ὁριζόμενος, πενίαν δὲ τὴν παντελῆ ἀπορίαν τῶν πρὸς τὸ ζῇν ἀναγκαίων· διὰ δὲ τῆς αὐταρκείας τὸ ἀνενδεὲς ὁμοῦ καὶ ἀπέριττον τῶν πρὸς τὴν χρείαν δηλῶν. Αὐτάρκεια δὲ ἄλλη ἄλλῳ κατά τε τὴν τοῦ σώματος ἕξιν καὶ τὴν πρὸς τὸ προκείμενον χρείαν. Τῷ μὲν γὰρ πλείονος τροφῆς καὶ ἰσχυροτέρας χρεία διὰ τὸν κόπον, τῷ δὲ λεπτοτέρας καὶ κουφοτέρας, καὶ καταλλήλου τὰ πάντα διὰ τὴν ἀσθένειαν·"},
+      {"id": "tomas-pai-nosso-30-8-pao-necessario", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Exposição do Pai-nosso (Expositio in orationem dominicam)", "passagem": "Quarta petição (citando Pr 30,8) (Corpus Thomisticum)", "texto": "O terceiro vício é a preocupação supérflua. Há, com efeito, alguns que nunca estão contentes com o que têm, mas sempre querem mais; o que é desmedido, porque o desejo deve regular-se pela necessidade: «Não me dês riquezas nem pobreza, mas concede apenas o necessário ao meu sustento» (Pr 30,8). E o Senhor nos ensinou a evitar isso, dizendo: «o pão nosso de cada dia», isto é, de um só dia ou de um só tempo.", "link": "https://www.corpusthomisticum.org/csu02.html", "original": "Tertium est superflua sollicitudo. Aliqui enim sunt qui nunquam sunt contenti de eo quod habent, sed semper plus volunt; quod quidem immoderatum est, quia desiderium debet moderari secundum necessitatem. Prov. XXX, 8: divitias et paupertatem ne dederis mihi; sed tantum victui meo tribue necessaria. Et hoc monuit nos vitare, dicens: panem nostrum quotidianum, idest unius diei, vel unius temporis."}
+     ]
+    },
+    {
+     "id": "altivo",
+     "titulo": "O olhar altivo e quem abaixa os olhos",
+     "versiculos": [13],
+     "itens": [
+      {"id": "gregorio-moralia-30-13-olhos-altivos", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Moralia: comentário ao livro de Jó (Moralia in Iob)", "passagem": "Moralia XVI, sobre Jó 22,29 (PL 75–76; texto do Wikisource)", "texto": "«Há uma geração de olhos altivos e de pálpebras erguidas para o alto.» Abaixar os olhos é, portanto, não olhar ninguém com desprezo, mas julgar-se menor e desigual a todos os que se veem. Há de salvar-se quem abaixa os olhos, porque quem abandona o falso cume da soberba sobe à altura da verdade.", "link": "https://la.wikisource.org/wiki/Moralia/III", "original": "Generatio cujus excelsi sunt oculi, et palpebrae ejus in altum subrectae (Prov. XXX, 13). Oculos ergo inclinare est nullum respiciendo despicere, sed se minorem atque imparem cunctis quos aspicit aestimare. Salvabitur itaque qui oculos inclinat, quia qui falsum superbiae verticem deserit, veritatis altitudinem ascendit."}
+     ]
+    },
+    {
+     "id": "dentes",
+     "titulo": "Os dentes que devoram os pobres: tirar deles o necessário para viver",
+     "versiculos": [14],
+     "itens": [
+      {"id": "peraldo-principum-30-14-dentes-contra-pobres", "autor": "Guilherme Peraldo", "sobre": "frade dominicano francês (c. 1190–1271), pregador e moralista; não canonizado", "obra": "A educação dos príncipes (De eruditione principum)", "passagem": "Livro 6, cap. 2 (sobre Pr 30,14) (Corpus Thomisticum (entre os opúsculos atribuídos a Tomás))", "texto": "Diz-se que os saqueadores fazem isso aos pobres quando o fazem às coisas que são necessárias à vida deles. […] Quando o saqueador esfola o único boi que um homem pobre tem, isso é para o pobre como se esfolasse a ele mesmo.", "link": "https://www.corpusthomisticum.org/xre6.html", "original": "Raptores hoc pauperibus dicuntur facere quando ea faciunt rebus quae vitae eorum sunt necessariae. [...] Cum raptor excoriat unum bovem, quem habet pauper homo, tale est pauperi ac si eum excoriaret"}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "sanguessuga",
+     "titulo": "As duas filhas da sanguessuga: desejos que nunca se fartam",
+     "versiculos": [15],
+     "itens": [
+      {"id": "beda-parabolas-30-15-filhas-da-sanguessuga", "autor": "São Beda, o Venerável", "sobre": "monge (c. 673–735), Doutor da Igreja", "obra": "Exposição alegórica sobre as Parábolas de Salomão (Super Parabolas Salomonis allegorica expositio)", "passagem": "sobre Pr 30,15 (PL 91; texto do Wikisource)", "texto": "A sanguessuga é o diabo, que arde sem cessar na sede de pecar e de persuadir ao pecado. Ela tem duas filhas, porque há principalmente duas seduções do gênero humano que imitam o ardor do antigo inimigo, a saber, a luxúria e a avareza.", "link": "https://la.wikisource.org/wiki/Allegorica_expositio_in_Parabolas_Salomonis", "original": "Sanguisuga est diabolus, qui siti peccandi ac peccata suadendi incessanter accenditur. Huic duae sunt filiae, quia duae specialiter humani generis illecebrae; hunc antiqui hostis imitantur ardorem, luxuria videlicet et philargyria."}
+     ]
+    },
+    {
+     "id": "olho",
+     "titulo": "O olho que zomba do pai: a honra devida a quem nos deu a vida",
+     "versiculos": [17],
+     "itens": [
+      {"id": "tomas-decalogo-30-17-olho-que-zomba-do-pai", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Conferências sobre os dez mandamentos (Collationes in decem praeceptis)", "passagem": "Sobre o quarto mandamento (citando Pr 30,17) (Corpus Thomisticum)", "texto": "A recompensa, pois, é a vida do corpo. Mas o contrário, isto é, a morte, alcançam os que injuriam os pais. Deles temos a vida, como os soldados têm do rei o feudo; e por isso, assim como é justo que estes percam o feudo por traição, assim aqueles percam a vida pela injúria feita aos pais: «O olho que zomba do pai e despreza o parto de sua mãe, arranquem-no os corvos da torrente e comam-no os filhos da águia» (Pr 30,17). Pelos filhos da águia entendem-se os reis e príncipes; pelos corvos, os oficiais; e, se às vezes não são punidos no corpo, não podem, porém, escapar da morte espiritual.", "link": "https://www.corpusthomisticum.org/cac.html", "original": "Praemium ergo est vita corporalis. Sed contrarium, scilicet mortem, acquirunt illi qui iniuriantur parentibus. Habemus enim ab eis vitam, sicut milites a rege feudum; et ideo sicut dignum est quod illi amittant pro proditione feudum, ita isti propter iniuriam illatam parentibus vitam. Prov. XXX, 17: oculum qui subsannat patrem, et qui despicit partum matris suae, suffodiant eum corvi de torrentibus et comedant eum filii aquilae. Per filios aquilae intelliguntur reges et principes, per corvos officiales; et si aliquando non puniuntur corporaliter, mortem tamen spiritualem effugere non possunt."}
+     ]
+    },
+    {
+     "id": "caminhos",
+     "titulo": "A águia no céu e a serpente na rocha: caminhos que não deixam rastro",
+     "versiculos": [19],
+     "itens": [
+      {"id": "origenes-frag-30-19-aguia-sem-rastro", "autor": "Orígenes", "sobre": "mestre de Alexandria (c. 185–c. 254), escritor eclesiástico, não canonizado; texto da tradução latina de Rufino", "obra": "Fragmentos sobre os Provérbios (Fragmenta in Proverbia)", "passagem": "sobre Pr 30,19 (PG 13, 33) (PG 13, 33; texto digital (Psifiaki Patrologia))", "texto": "Como a águia, ao voar pelo ar, não deixa rastros semelhantes às pegadas que ficam na terra arenosa de quem caminha sobre ela, é impossível percebê-los. O mesmo se dá com a serpente: na terra mole é possível perceber os seus caminhos, mas na pedra, não.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Origen_PG%2011-17/Fragmenta%20in%20Proverbia.pdf", "original": "Μὴ καταλιπόντος γὰρ ἀετοῦ ἴχνη ἐν τῷ πέτεσθαι περὶ τὸν ἀέρα, ἀνάλογον τοῖς καταλειπομένοις ἴχνεσιν ἐν τῇ γῇ τῇ ψαμμώδει τῶν ἐπιβάντων αὐτῆς, ἀδύνατόν ἐστι νοηθῆναι· οὕτω καὶ ἐπὶ ὄφεως· ἐν μὲν εὐείκτῳ γῇ δυνατὸν νοεῖσθαι ὁδοὺς, ἐν δὲ τῇ πέτρᾳ μή."}
+     ]
+    },
+    {
+     "id": "pequenos",
+     "titulo": "Os pequenos animais sábios: o trabalho, a confiança em Deus e a concórdia",
+     "versiculos": [25, 26, 27],
+     "itens": [
+      {"id": "lapide-prov-30-25-formigas-pao-da-alma", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentários a Provérbios (Commentaria in Proverbia Salomonis)", "passagem": "Comentário a Provérbios, sobre 30,25 (Commentaria in Sacram Scripturam, t. III, ed. Vivès, Paris, 1854)", "texto": "Das formigas, que trabalham sem cessar para juntar alimento para o inverno, aprende, ó homem, a prudência de trabalhar e de adquirir para ti o sustento necessário tanto ao corpo como à alma.", "link": "https://archive.org/details/bub_gb_c_zard4mK88C", "original": "Ex formicis assidue laborantibus ut cibum in hiemem comparent, disce, o homo, prudentiam laborandi et comparandi tibi annonam, tum corpori, tum animae necessariam"},
+      {"id": "beda-parabolas-30-26-damao-na-rocha", "autor": "São Beda, o Venerável", "sobre": "monge (c. 673–735), Doutor da Igreja", "obra": "Exposição alegórica sobre as Parábolas de Salomão (Super Parabolas Salomonis allegorica expositio)", "passagem": "sobre Pr 30,26 (PL 91; texto do Wikisource)", "texto": "«O damão, povo sem força», etc. Também aqui se designa o povo da Igreja, que se diz sem força ou porque não procura vingar por si as injúrias sofridas, ou porque aprendeu a não confiar nada nas próprias forças, mas a esperar a salvação no auxílio do seu Redentor. E isto é pôr a sua toca na rocha: dizer ao Senhor, sob a sua proteção, contra os assaltos da vida, com o salmista: «Sê para mim uma rocha fortíssima e uma casa fortificada, para me salvares; porque és o meu rochedo e a minha fortaleza.»", "link": "https://la.wikisource.org/wiki/Allegorica_expositio_in_Parabolas_Salomonis", "original": "Lepusculus, plebs invalida, etc. Et hic plebem Ecclesiae designat, quae invalida dicitur; vel quia, ut supra diximus, suas injurias ulcisci ipsa non quaerit; vel quia in suis viribus nihil fidere, sed in auxilio Redemptoris sui salutem sperare didicit. Et hoc est illam cubile in petra collocare, ejus praesidio adversus vitae incursus Domino dicere cum Psalmista: Esto mihi in lapidem fortissimum et domum munitam, ut salves me; quia petra mea et munitio mea tu es"},
+      {"id": "lapide-prov-30-27-gafanhotos-concordia", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentários a Provérbios (Commentaria in Proverbia Salomonis)", "passagem": "Comentário a Provérbios, sobre 30,27 (Commentaria in Sacram Scripturam, t. III, ed. Vivès, Paris, 1854)", "texto": "Depois do cuidado do sustento e de uma morada segura, é preciso empenhar-se para vivermos em paz e concórdia com o próximo e nos ligarmos a ele pelo vínculo da caridade e da amizade. Isso ensina o terceiro animal, o gafanhoto, que, guiado pela natureza, avança em bandos de campo em campo com suma concórdia; e, embora não tenha chefe, observa o tempo de partir, a ordem da marcha, os pousos e acampamentos para descansar e o momento de se mover, não menos do que se seguisse um chefe ao sinal dado.", "link": "https://archive.org/details/bub_gb_c_zard4mK88C", "original": "Post curam annonae et securae habitationis, danda est opera ut in pace et concordia vivamus cum proximis, atque cum eis charitatis et amicitiae vinculo colligemur. Docet id tertium animal locusta, quae naturae ductu gregatim de agro in agrum summa concordia egreditur; et cum ducem non habeat, tamen proficiscendi tempus, incedendi ordinem, quiescendi stationes et castra, movendi opportunitatem non minus servat, quam si ducem signo dato sequeretur."}
+     ]
+    },
+    {
+     "id": "leao",
+     "titulo": "O leão que não recua diante de nada: Cristo, da tribo de Judá",
+     "versiculos": [30],
+     "itens": [
+      {"id": "gregorio-moralia-30-30-leao-cristo", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Moralia: comentário ao livro de Jó (Moralia in Iob)", "passagem": "Moralia XXX, sobre Jó 38,36 (PL 75–76; texto do Wikisource)", "texto": "Nesta passagem, o leão é aquele de quem está escrito: «Venceu o leão da tribo de Judá.» Diz-se que é o mais forte dos animais porque nele aquilo que em Deus é fraqueza é mais forte que os homens. Ele não se assusta com o encontro de ninguém, pois diz: «Vem o príncipe deste mundo, e em mim não tem coisa alguma.»", "link": "https://la.wikisource.org/wiki/Moralia/VI", "original": "Ipse quippe hoc loco leo ponitur de quo scriptum est: Vicit leo de tribu Juda (Apoc. V, 5). Qui fortissimus bestiarum dicitur, quia in illo hoc quod infirmum est Dei, fortius est hominibus (I Cor. I, 25). Qui ad nullius pavet occursum. Dicit enim: Venit princeps mundi hujus, et in me non habet quidquam (Joan. XIV, 30)."}
+     ]
+    },
+    {
+     "id": "leite",
+     "titulo": "Espremer o leite e espremer o nariz: ler a Escritura sem a forçar",
+     "versiculos": [33],
+     "itens": [
+      {"id": "gregorio-moralia-30-33-nao-espremer-a-escritura", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Moralia: comentário ao livro de Jó (Moralia in Iob)", "passagem": "Moralia XXI, sobre Jó 31 (PL 75–76; texto do Wikisource)", "texto": "Apertamos com força os úberes quando ponderamos com fina inteligência as palavras da Sagrada Escritura; com essa pressão, enquanto procuramos leite, achamos manteiga, porque, enquanto procuramos nutrir-nos ao menos com um pouco de entendimento, somos ungidos com a abundância da gordura interior. Isso, porém, não se deve fazer em excesso nem sempre, para que, ao procurar leite nos úberes, não venha sangue. Muitas vezes, de fato, alguns, ao esmiuçar as palavras da Sagrada Escritura mais do que devem, caem numa compreensão carnal. Arranca sangue quem espreme com violência, porque se torna carnal o que se percebe por uma investigação excessiva do espírito.", "link": "https://la.wikisource.org/wiki/Moralia/IV", "original": "Ubera quippe fortiter premimus, cum verba sacri eloquii subtili intellectu pensamus, qua pressione dum lac quaerimus, butyrum invenimus, quia dum nutriri vel tenui intellectu quaerimus, ubertate internae pinguedinis ungimur. Quod tamen nec nimie nec semper agendum est, ne dum lac quaeritur ab uberibus, sanguis sequatur. Plerumque etenim quidam dum verba sacri eloquii plus quam debent discutiunt, in carnalem intellectum cadunt. Sanguinem quippe elicit, qui vehementer emungit, quia carnale efficitur hoc quod ex nimia spiritus discussione sentitur."}
+     ]
+    }
+   ]
+  }
+ }
+}
