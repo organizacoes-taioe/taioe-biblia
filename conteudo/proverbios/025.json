@@ -1,0 +1,45 @@
+{
+ "livro": "proverbios",
+ "cap": 25,
+ "estado": "em revisão",
+ "atualizado": "2026-12-26",
+ "trechos": [
+  {"id": "1", "titulo": "Segunda coleção de Salomão", "de": 1}
+ ],
+ "texto": [
+  {"s": "Segunda coleção de Salomão"},
+  {"v": 1, "t": "Também estes são provérbios de Salomão, transcritos pelos homens de Ezequias, rei de Judá."},
+  {"v": 2, "l": ["A glória de Deus é ocultar as coisas,", "e a glória dos reis é investigá-las."], "np": 1},
+  {"v": 3, "l": ["Como a altura do céu e a profundidade da terra,", "assim o coração dos reis é insondável."], "np": 1},
+  {"v": 4, "l": ["Tira as escórias da prata,", "e o ourives fará dela um vaso;"], "np": 1},
+  {"v": 5, "l": ["tira o ímpio da presença do rei,", "e o seu trono se firmará na justiça."], "np": 1},
+  {"v": 6, "l": ["Não te vanglories diante do rei,", "nem te ponhas no lugar dos grandes,"], "np": 1},
+  {"v": 7, "l": ["pois é melhor que te digam: Sobe para cá,", "do que seres humilhado diante de um nobre."], "np": 1},
+  {"v": 8, "l": ["O que os teus olhos viram,", "não o leves logo a juízo,", "pois que farás no fim,", "quando o teu próximo te cobrir de vergonha?"], "np": 1},
+  {"v": 9, "l": ["Defende a tua causa com o teu próximo,", "mas não reveles o segredo de outro,"], "np": 1},
+  {"v": 10, "l": ["para que quem o ouvir não te difame,", "e a tua má fama não se apague."], "np": 1},
+  {"v": 11, "l": ["Como maçãs de ouro em engastes de prata", "é a palavra dita a seu tempo."], "np": 1},
+  {"v": 12, "l": ["Como brinco de ouro e colar de ouro fino", "é o sábio que repreende um ouvido atento."], "np": 1},
+  {"v": 13, "l": ["Como o frescor da neve no tempo da colheita", "é o mensageiro fiel para quem o envia:", "ele reanima a alma do seu senhor."], "np": 1},
+  {"v": 14, "l": ["Nuvens e vento sem chuva", "é o homem que se gaba de presentes que não dá."], "np": 1},
+  {"v": 15, "l": ["Com paciência se persuade um governante,", "e a língua branda quebra os ossos."], "np": 1},
+  {"v": 16, "l": ["Encontraste mel? Come o que te basta,", "para que não te fartes e o vomites."], "np": 1},
+  {"v": 17, "l": ["Põe raramente o pé na casa do teu próximo,", "para que ele não se canse de ti e te odeie."], "np": 1},
+  {"v": 18, "l": ["Maça, espada e flecha aguda", "é o homem que dá falso testemunho contra o seu próximo."], "np": 1},
+  {"v": 19, "l": ["Dente cariado e pé que vacila", "é a confiança num traidor no dia da angústia."], "np": 1},
+  {"v": 20, "l": ["Como quem tira a roupa num dia de frio,", "como vinagre sobre o salitre,", "é quem canta canções a um coração triste."], "np": 1},
+  {"v": 21, "l": ["Se o teu inimigo tiver fome, dá-lhe pão para comer;", "se tiver sede, dá-lhe água para beber:"], "np": 1},
+  {"v": 22, "l": ["assim amontoarás brasas sobre a sua cabeça,", "e o Senhor te recompensará."], "np": 1},
+  {"v": 23, "l": ["O vento do norte traz a chuva,", "e a língua que difama às escondidas, os rostos irritados."], "np": 1},
+  {"v": 24, "l": ["Mais vale morar num canto do terraço", "do que com uma mulher briguenta numa casa comum."], "np": 1},
+  {"v": 25, "l": ["Como água fresca para quem está exausto", "é a boa notícia de uma terra distante."], "np": 1},
+  {"v": 26, "l": ["Fonte turva e manancial poluído", "é o justo que se dobra diante do ímpio."], "np": 1},
+  {"v": 27, "l": ["Não é bom comer mel demais,", "nem buscar a própria glória é glorioso."], "np": 1},
+  {"v": 28, "l": ["Cidade arrombada e sem muralha", "é o homem que não sabe dominar-se."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Ezequias", "texto": "Ezequias reinou em Judá cerca de duzentos anos depois de Salomão.", "origem": "revista do projeto antigo: só o que situa a frase"},
+  {"id": "n02", "v": 20, "apos": "salitre", "texto": "O salitre era usado para lavar; com o vinagre, ferve e perde a força.", "origem": "nova: a imagem não se entende sem saber o que o vinagre faz ao salitre"}
+ ],
+ "comentarios": {}
+}

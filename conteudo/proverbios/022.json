@@ -1,0 +1,47 @@
+{
+ "livro": "proverbios",
+ "cap": 22,
+ "estado": "em revisão",
+ "atualizado": "2026-12-26",
+ "trechos": [
+  {"id": "1", "titulo": "O bom nome", "de": 1},
+  {"id": "2", "titulo": "Palavras dos sábios", "de": 17}
+ ],
+ "texto": [
+  {"s": "O bom nome"},
+  {"v": 1, "l": ["Mais vale o bom nome que muitas riquezas,", "e a estima, mais que a prata e o ouro."]},
+  {"v": 2, "l": ["O rico e o pobre se encontram:", "o Senhor fez a ambos."], "np": 1},
+  {"v": 3, "l": ["O prudente vê o perigo e se esconde,", "mas os ingênuos seguem em frente e sofrem as consequências."], "np": 1},
+  {"v": 4, "l": ["O fruto da humildade e do temor do Senhor", "é riqueza, honra e vida."], "np": 1},
+  {"v": 5, "l": ["Espinhos e laços estão no caminho do perverso;", "quem guarda a própria vida se afasta deles."], "np": 1},
+  {"v": 6, "l": ["Educa o menino no caminho que deve seguir,", "e nem quando envelhecer se afastará dele."], "np": 1},
+  {"v": 7, "l": ["O rico domina os pobres,", "e quem toma emprestado é escravo de quem empresta."], "np": 1},
+  {"v": 8, "l": ["Quem semeia a injustiça colhe a desgraça,", "e a vara do seu furor se acabará."], "np": 1},
+  {"v": 9, "l": ["Quem tem olhar generoso será abençoado,", "porque deu do seu pão ao pobre."], "np": 1},
+  {"v": 10, "l": ["Expulsa o zombador, e a contenda sairá com ele;", "cessarão as brigas e as injúrias."], "np": 1},
+  {"v": 11, "l": ["Quem ama a pureza de coração", "e tem graça nos lábios terá o rei por amigo."], "np": 1},
+  {"v": 12, "l": ["Os olhos do Senhor guardam o conhecimento,", "mas ele confunde as palavras do traidor."], "np": 1},
+  {"v": 13, "l": ["O preguiçoso diz: Há um leão lá fora!", "Vou ser morto no meio da rua!"], "np": 1},
+  {"v": 14, "l": ["A boca das mulheres estranhas é uma cova profunda;", "nela cai aquele com quem o Senhor se irrita."], "np": 1},
+  {"v": 15, "l": ["A insensatez está presa ao coração do menino,", "mas a vara da disciplina a afastará dele."], "np": 1},
+  {"v": 16, "l": ["Quem oprime o pobre para enriquecer,", "quem dá ao rico, só acabará na pobreza."], "np": 1},
+  {"s": "Palavras dos sábios"},
+  {"v": 17, "l": ["Inclina o ouvido e escuta as palavras dos sábios,", "e aplica o coração ao meu conhecimento,"]},
+  {"v": 18, "l": ["pois será agradável guardá-las dentro de ti", "e tê-las todas prontas nos teus lábios."], "np": 1},
+  {"v": 19, "l": ["Para que a tua confiança esteja no Senhor,", "eu as ensino hoje também a ti."], "np": 1},
+  {"v": 20, "l": ["Não te escrevi já outrora", "conselhos e conhecimento,"], "np": 1},
+  {"v": 21, "l": ["para te ensinar a certeza das palavras verdadeiras,", "para que possas responder com verdade a quem te enviou?"], "np": 1},
+  {"v": 22, "l": ["Não roubes o pobre, porque é pobre,", "nem oprimas o aflito no tribunal da porta,"], "np": 1},
+  {"v": 23, "l": ["porque o Senhor defenderá a causa deles", "e tirará a vida dos que os despojam."], "np": 1},
+  {"v": 24, "l": ["Não te faças amigo do homem irascível,", "nem andes com o homem violento,"], "np": 1},
+  {"v": 25, "l": ["para não aprenderes os seus caminhos", "e armares uma armadilha para a tua vida."], "np": 1},
+  {"v": 26, "l": ["Não sejas dos que dão a mão,", "dos que ficam por fiadores de dívidas:"], "np": 1},
+  {"v": 27, "l": ["se não tiveres com que pagar,", "por que te tirariam a cama de debaixo de ti?"], "np": 1},
+  {"v": 28, "l": ["Não mudes os marcos antigos", "que os teus pais puseram."], "np": 1},
+  {"v": 29, "l": ["Vês um homem hábil no seu trabalho?", "Servirá diante dos reis, e não diante de gente obscura."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 22, "apos": "porta", "texto": "As causas eram julgadas pelos anciãos à porta da cidade, onde todos passavam.", "origem": "nova: o tribunal da porta aparece aqui pela primeira vez no livro"}
+ ],
+ "comentarios": {}
+}
