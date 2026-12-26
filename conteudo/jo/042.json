@@ -1,0 +1,52 @@
+{
+ "livro": "jo",
+ "cap": 42,
+ "estado": "em preparo",
+ "atualizado": "2026-12-26",
+ "trechos": [
+  {"id": "1", "titulo": "Segunda resposta de Jó", "de": 1},
+  {"id": "2", "titulo": "Jó intercede pelos amigos", "de": 7},
+  {"id": "3", "titulo": "O Senhor restabelece Jó", "de": 10}
+ ],
+ "texto": [
+  {"s": "Segunda resposta de Jó"},
+  {"v": 1, "t": "Então Jó respondeu ao Senhor e disse:"},
+  {"v": 2, "l": ["Sei que tudo podes", "e que nenhum dos teus planos pode ser impedido."], "np": 1},
+  {"v": 3, "l": ["Quem é este que obscurece o desígnio", "sem conhecimento?", "Sim, falei de coisas que não entendia,", "de maravilhas que me ultrapassam e que eu não conhecia."], "np": 1},
+  {"v": 4, "l": ["Escuta, e eu falarei;", "eu te interrogarei, e tu me instruirás."], "np": 1},
+  {"v": 5, "l": ["Eu te conhecia só de ouvir falar;", "mas agora os meus olhos te veem."], "np": 1},
+  {"v": 6, "l": ["Por isso me retrato", "e me arrependo no pó e na cinza."], "np": 1},
+  {"s": "Jó intercede pelos amigos"},
+  {"v": 7, "t": "Depois que o Senhor disse estas palavras a Jó, o Senhor disse a Elifaz, o temanita: A minha ira se inflamou contra ti e contra os teus dois amigos, porque não falastes de mim com retidão, como o meu servo Jó."},
+  {"v": 8, "t": "Agora, pois, tomai sete novilhos e sete carneiros, ide ao meu servo Jó e oferecei um holocausto por vós; e o meu servo Jó rezará por vós. Só em atenção a ele não vos tratarei segundo a vossa insensatez, porque não falastes de mim com retidão, como o meu servo Jó."},
+  {"v": 9, "t": "Elifaz, o temanita, Baldad, o suíta, e Sofar, o naamatita, foram e fizeram como o Senhor lhes tinha dito; e o Senhor atendeu a Jó."},
+  {"s": "O Senhor restabelece Jó"},
+  {"v": 10, "t": "O Senhor mudou a sorte de Jó, quando ele rezou pelos seus amigos; e o Senhor lhe deu o dobro de tudo o que tinha possuído."},
+  {"v": 11, "t": "Vieram visitá-lo todos os seus irmãos, todas as suas irmãs e todos os que o tinham conhecido antes. Comeram com ele em sua casa, compadeceram-se dele e o consolaram de toda a desgraça que o Senhor tinha feito cair sobre ele; e cada um lhe deu uma peça de prata e um anel de ouro."},
+  {"v": 12, "t": "O Senhor abençoou os últimos anos de Jó mais do que os primeiros: ele teve catorze mil ovelhas, seis mil camelos, mil juntas de bois e mil jumentas.", "np": 1},
+  {"v": 13, "t": "Teve também sete filhos e três filhas."},
+  {"v": 14, "t": "À primeira deu o nome de Rola; à segunda, Cássia; e à terceira, Azeviche."},
+  {"v": 15, "t": "Em toda a terra não se encontravam mulheres tão belas como as filhas de Jó; e o seu pai lhes deu herança entre os seus irmãos."},
+  {"v": 16, "t": "Depois disso, Jó viveu ainda cento e quarenta anos e viu os seus filhos e os filhos dos seus filhos, até a quarta geração. E Jó morreu velho e cheio de dias.", "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 3, "texto": "Nos versículos 3 e 4, Jó repete as palavras do Senhor (38,2-3; 40,7) para responder a elas.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 14, "texto": "Em hebraico, os nomes das filhas querem dizer «pomba», «cássia» (uma planta perfumada) e «frasco de pintura para os olhos».", "origem": "projeto antigo, revista"},
+  {"id": "n03", "v": 16, "texto": "Em outras Bíblias, a última frase forma o versículo 17.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {},
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "nomes-das-filhas-de-jo",
+    "ref": "Jó 42,14",
+    "titulo": "As filhas de Jó: «Rola, Cássia e Azeviche» ou «Jemima, Quésia e Quéren-Hapuc»?",
+    "contexto": "O hebraico dá três nomes com sentido: *Yemimá* (pomba), *Qetsiá* (cássia, planta perfumada) e *Qéren-happúkh* (frasco de pintura para os olhos). O lecionário (sábado da 26ª semana, ano par) os traduz: «Rola», «Cássia» e «Azeviche»; a Nova Vulgata também traduz (Columba, Cassia, Cornustibii). O projeto antigo os transcrevia. A regra dos nomes é a da liturgia; aqui a liturgia traduz em vez de transcrever.",
+    "opcoes": [
+     {"id": "a", "texto": "«À primeira deu o nome de Rola; à segunda, Cássia; e à terceira, Azeviche»", "nota": "Como o lecionário; o leitor entende que são nomes de beleza.", "recomendada": true},
+     {"id": "b", "texto": "«À primeira deu o nome de Jemima; à segunda, Quésia; e à terceira, Quéren-Hapuc»", "nota": "Transcritos, como os outros nomes; o sentido fica para a nota."}
+    ]
+   }
+  ]
+ }
+}
