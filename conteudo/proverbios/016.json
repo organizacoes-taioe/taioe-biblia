@@ -1,0 +1,51 @@
+{
+ "livro": "proverbios",
+ "cap": 16,
+ "estado": "em preparo",
+ "atualizado": "2026-12-26",
+ "trechos": [
+  {"id": "1", "titulo": "O homem planeja, o Senhor decide", "de": 1}
+ ],
+ "texto": [
+  {"s": "O homem planeja, o Senhor decide"},
+  {"v": 1, "l": ["Ao homem cabem os projetos do coração,", "mas do Senhor vem a resposta da língua."]},
+  {"v": 2, "l": ["Todos os caminhos do homem são puros aos seus olhos,", "mas é o Senhor quem pesa os espíritos."], "np": 1},
+  {"v": 3, "l": ["Confia ao Senhor as tuas obras,", "e se firmarão os teus projetos."], "np": 1},
+  {"v": 4, "l": ["O Senhor fez tudo para um fim,", "até o ímpio, para o dia da desgraça."], "np": 1},
+  {"v": 5, "l": ["Todo coração altivo é abominação para o Senhor;", "com certeza não ficará impune."], "np": 1},
+  {"v": 6, "l": ["Com misericórdia e fidelidade se expia a culpa,", "e com o temor do Senhor se evita o mal."], "np": 1},
+  {"v": 7, "l": ["Quando os caminhos de um homem agradam ao Senhor,", "até com os seus inimigos ele o põe em paz."], "np": 1},
+  {"v": 8, "l": ["Mais vale pouco com justiça", "do que grandes rendimentos com injustiça."], "np": 1},
+  {"v": 9, "l": ["O coração do homem planeja o seu caminho,", "mas é o Senhor quem dirige os seus passos."], "np": 1},
+  {"v": 10, "l": ["Há um oráculo nos lábios do rei;", "no julgamento a sua boca não erra."], "np": 1},
+  {"v": 11, "l": ["A balança e os pratos justos pertencem ao Senhor;", "todos os pesos da bolsa são obra sua."], "np": 1},
+  {"v": 12, "l": ["Os reis detestam praticar o mal,", "pois o trono se firma pela justiça."], "np": 1},
+  {"v": 13, "l": ["Os lábios justos agradam aos reis,", "e eles amam quem fala com retidão."], "np": 1},
+  {"v": 14, "l": ["A ira do rei é mensageira de morte,", "mas o homem sábio a aplaca."], "np": 1},
+  {"v": 15, "l": ["Na luz do rosto do rei está a vida,", "e o seu favor é como nuvem de chuva tardia."], "np": 1},
+  {"v": 16, "l": ["Adquirir sabedoria é bem melhor que o ouro,", "e adquirir inteligência é preferível à prata."], "np": 1},
+  {"v": 17, "l": ["A estrada dos retos é afastar-se do mal;", "quem vigia o seu caminho guarda a própria vida."], "np": 1},
+  {"v": 18, "l": ["O orgulho precede a ruína,", "e o espírito altivo, a queda."], "np": 1},
+  {"v": 19, "l": ["Mais vale ser humilde com os pobres", "do que repartir despojos com os soberbos."], "np": 1},
+  {"v": 20, "l": ["Quem presta atenção à palavra encontra o bem,", "e feliz quem confia no Senhor!"], "np": 1},
+  {"v": 21, "l": ["O sábio de coração será chamado inteligente,", "e a doçura dos lábios aumenta o saber."], "np": 1},
+  {"v": 22, "l": ["O bom senso é fonte de vida para quem o possui,", "mas a insensatez é o castigo dos insensatos."], "np": 1},
+  {"v": 23, "l": ["O coração do sábio torna sensata a sua boca", "e acrescenta saber aos seus lábios."], "np": 1},
+  {"v": 24, "l": ["As palavras bondosas são favo de mel,", "doçura para a alma e saúde para os ossos."], "np": 1},
+  {"v": 25, "l": ["Há caminhos que ao homem parecem retos,", "mas no fim conduzem à morte."], "np": 1},
+  {"v": 26, "l": ["O apetite do trabalhador trabalha por ele,", "porque a sua boca o obriga."], "np": 1},
+  {"v": 27, "l": ["O homem sem valor cava a desgraça,", "e nos seus lábios há como um fogo que queima."], "np": 1},
+  {"v": 28, "l": ["O homem perverso semeia contendas,", "e o difamador separa os amigos íntimos."], "np": 1},
+  {"v": 29, "l": ["O homem violento seduz o seu próximo", "e o leva por um caminho que não é bom."], "np": 1},
+  {"v": 30, "l": ["Quem fecha os olhos para tramar perversidades,", "quem aperta os lábios, já consumou o mal."], "np": 1},
+  {"v": 31, "l": ["Os cabelos brancos são uma coroa de glória,", "que se encontra no caminho da justiça."], "np": 1},
+  {"v": 32, "l": ["Mais vale o homem paciente que o guerreiro,", "e quem domina a si mesmo, mais que o conquistador de uma cidade."], "np": 1},
+  {"v": 33, "l": ["Lançam-se as sortes no regaço,", "mas do Senhor vem toda decisão."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 11, "apos": "bolsa", "texto": "O comerciante levava numa bolsa as pedras com que pesava a mercadoria e a prata do pagamento.", "origem": "nova: costume ou lugar antigo que o leitor não tem"},
+  {"id": "n02", "v": 15, "apos": "tardia", "texto": "A chuva tardia, a da primavera, é a que faz o trigo amadurecer antes da colheita.", "origem": "nova: costume ou lugar antigo que o leitor não tem"},
+  {"id": "n03", "v": 33, "apos": "regaço", "texto": "Para tirar a sorte, punham-se pedrinhas na dobra da roupa, sobre o peito. Era um modo de deixar a decisão com Deus.", "origem": "nova: costume ou lugar antigo que o leitor não tem"}
+ ],
+ "comentarios": {}
+}

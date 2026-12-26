@@ -1,0 +1,46 @@
+{
+ "livro": "proverbios",
+ "cap": 20,
+ "estado": "em preparo",
+ "atualizado": "2026-12-26",
+ "trechos": [
+  {"id": "1", "titulo": "O vinho, o rei e a balança", "de": 1}
+ ],
+ "texto": [
+  {"s": "O vinho, o rei e a balança"},
+  {"v": 1, "l": ["O vinho é zombador, a bebida forte é turbulenta;", "quem se deixa embriagar por eles não é sábio."]},
+  {"v": 2, "l": ["O terror que o rei inspira é como o rugido do leão;", "quem o irrita peca contra a própria vida."], "np": 1},
+  {"v": 3, "l": ["É uma honra para o homem evitar as contendas,", "mas todo insensato se mete em brigas."], "np": 1},
+  {"v": 4, "l": ["Por causa do inverno o preguiçoso não lavra;", "na colheita procura, e não há nada."], "np": 1},
+  {"v": 5, "l": ["O conselho no coração do homem é água profunda,", "mas o homem inteligente sabe tirá-lo."], "np": 1},
+  {"v": 6, "l": ["Muitos proclamam a sua própria bondade,", "mas um homem fiel, quem o encontrará?"], "np": 1},
+  {"v": 7, "l": ["O justo anda na sua integridade;", "felizes os seus filhos depois dele!"], "np": 1},
+  {"v": 8, "l": ["O rei sentado no trono do julgamento", "dispersa todo o mal com o seu olhar."], "np": 1},
+  {"v": 9, "l": ["Quem pode dizer: Purifiquei o meu coração,", "estou limpo do meu pecado?"], "np": 1},
+  {"v": 10, "l": ["Dois pesos e duas medidas", "são ambos uma abominação para o Senhor."], "np": 1},
+  {"v": 11, "l": ["Até a criança se dá a conhecer pelos seus atos,", "se a sua conduta é pura e reta."], "np": 1},
+  {"v": 12, "l": ["O ouvido que ouve e o olho que vê,", "ambos foram feitos pelo Senhor."], "np": 1},
+  {"v": 13, "l": ["Não ames o sono, para não empobreceres;", "abre os olhos e te fartarás de pão."], "np": 1},
+  {"v": 14, "l": ["É ruim, é ruim, diz o comprador;", "mas, quando se vai, gaba-se da compra."], "np": 1},
+  {"v": 15, "l": ["Há ouro e muitas pérolas,", "mas a joia mais preciosa são os lábios que têm conhecimento."], "np": 1},
+  {"v": 16, "l": ["Toma a roupa de quem ficou por fiador de um estranho;", "exige dele um penhor por causa dos estrangeiros."], "np": 1},
+  {"v": 17, "l": ["O pão ganho com fraude é doce ao homem,", "mas depois a sua boca se enche de pedregulhos."], "np": 1},
+  {"v": 18, "l": ["Os projetos se firmam com o conselho;", "faze a guerra com sábia direção."], "np": 1},
+  {"v": 19, "l": ["Quem anda fazendo mexericos revela segredos;", "não te metas com o tagarela."], "np": 1},
+  {"v": 20, "l": ["Quem amaldiçoa o pai e a mãe", "verá a sua lâmpada apagar-se no meio das trevas."], "np": 1},
+  {"v": 21, "l": ["A herança adquirida às pressas no princípio", "não será abençoada no fim."], "np": 1},
+  {"v": 22, "l": ["Não digas: Vou pagar o mal com o mal;", "espera no Senhor, e ele te salvará."], "np": 1},
+  {"v": 23, "l": ["Dois pesos são abominação para o Senhor,", "e a balança falsa não é boa."], "np": 1},
+  {"v": 24, "l": ["É o Senhor quem dirige os passos do homem;", "como pode o homem entender o seu caminho?"], "np": 1},
+  {"v": 25, "l": ["É uma armadilha para o homem dizer às pressas: Consagrado!", "e só depois do voto refletir."], "np": 1},
+  {"v": 26, "l": ["O rei sábio joeira os ímpios", "e faz passar sobre eles a roda."], "np": 1},
+  {"v": 27, "l": ["O espírito do homem é a lâmpada do Senhor,", "que sonda todos os recessos das entranhas."], "np": 1},
+  {"v": 28, "l": ["A misericórdia e a fidelidade guardam o rei,", "e com a misericórdia ele sustenta o seu trono."], "np": 1},
+  {"v": 29, "l": ["A glória dos jovens é a sua força,", "e o ornamento dos anciãos, os cabelos brancos."], "np": 1},
+  {"v": 30, "l": ["As feridas das chicotadas purificam do mal,", "e as pancadas, os recessos das entranhas."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 26, "apos": "roda", "texto": "A roda é a do carro de debulhar, que separa o grão da palha.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}
