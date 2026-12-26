@@ -1,7 +1,7 @@
 {
  "livro": "proverbios",
  "cap": 13,
- "estado": "em preparo",
+ "estado": "em revisão",
  "atualizado": "2026-12-26",
  "trechos": [
   {"id": "1", "titulo": "A disciplina do pai", "de": 1}
@@ -81,7 +81,7 @@
      "versiculos": [10],
      "itens": [
       {"id": "radulfo-hom-36-soberba-e-contendas", "autor": "Radulfo Ardente", "sobre": "presbítero e pregador da diocese de Poitiers (m. c. 1200); não canonizado", "obra": "Homilias (Homiliae)", "passagem": "Parte II, homilia 36 (PL 155, 2068-2069)", "texto": "Que a soberba destrói a paz, mostra-o Salomão, dizendo: «Entre os soberbos há sempre brigas.» De fato, onde cada um quer, por soberba, mandar, não pode haver caridade nem paz. A humildade, ao contrário, alimenta a paz, porque o humilde não sabe brigar, mas procura sempre ceder e submeter-se.", "link": "https://mlat.uzh.ch/browser/cps_2.RadArd.Homili16", "original": "Quod superbia pacem dissipet, ostendit Salomon dicens: inter superbos semper jurgia sunt. Ubi enim unusquisque per superbiam vult dominari, charitas et pax esse non potest. Econtrario vero humilitas pacem nutrit, quia humilis contendere nequit, sed semper cedere et subdi quaerit."},
-      {"id": "tomas-dez-mandamentos-pr13-10-soberba", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Colações sobre os dez mandamentos (Collationes in decem praeceptis)", "passagem": "Sobre o amor ao próximo, a paciência (com Pr 13,10) (Corpus Thomisticum (texto digital de R. Busa sobre as edições impressas); comenta o texto da Vulgata)", "texto": "A segunda é a humildade, que gera a primeira, a paciência. Diz Pr 13,10: «Entre os soberbos há sempre contendas.» Pois quem pensa coisas grandes de si mesmo e despreza o outro não consegue suportar os defeitos dele.", "link": "https://www.corpusthomisticum.org/cac.html", "original": "Secundum est humilitas, quae causat primum, scilicet patientiam: Prov. XIII, 10: inter superbos semper iurgia sunt. Qui enim considerat magna de se, et despicit alium, non potest defectus illius pati."}
+      {"id": "tomas-dez-mandamentos-pr13-10-soberba", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Colações sobre os dez mandamentos (Collationes in decem praeceptis)", "passagem": "Sobre o amor ao próximo, a paciência (com Pr 13,10) (Corpus Thomisticum (texto digital de R. Busa sobre as edições impressas); comenta o texto da Vulgata)", "texto": "A humildade gera a paciência. Diz Pr 13,10: «Entre os soberbos há sempre contendas.» Pois quem pensa coisas grandes de si mesmo e despreza o outro não consegue suportar os defeitos dele.", "link": "https://www.corpusthomisticum.org/cac.html", "original": "Secundum est humilitas, quae causat primum, scilicet patientiam: Prov. XIII, 10: inter superbos semper iurgia sunt. Qui enim considerat magna de se, et despicit alium, non potest defectus illius pati."}
      ]
     },
     {
