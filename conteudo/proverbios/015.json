@@ -1,0 +1,50 @@
+{
+ "livro": "proverbios",
+ "cap": 15,
+ "estado": "em preparo",
+ "atualizado": "2026-12-26",
+ "trechos": [
+  {"id": "1", "titulo": "A resposta branda", "de": 1}
+ ],
+ "texto": [
+  {"s": "A resposta branda"},
+  {"v": 1, "l": ["A resposta branda desvia a ira,", "mas a palavra dura provoca a cólera."]},
+  {"v": 2, "l": ["A língua dos sábios torna agradável o conhecimento,", "mas a boca dos insensatos derrama insensatez."], "np": 1},
+  {"v": 3, "l": ["Os olhos do Senhor estão em todo lugar,", "observando os maus e os bons."], "np": 1},
+  {"v": 4, "l": ["A língua que cura é árvore de vida,", "mas a língua perversa despedaça o espírito."], "np": 1},
+  {"v": 5, "l": ["O insensato despreza a disciplina do pai,", "mas quem aceita a repreensão se torna prudente."], "np": 1},
+  {"v": 6, "l": ["Na casa do justo há grande abundância,", "mas nos lucros do ímpio há inquietação."], "np": 1},
+  {"v": 7, "l": ["Os lábios dos sábios espalham o conhecimento,", "mas o coração dos insensatos não é assim."], "np": 1},
+  {"v": 8, "l": ["O sacrifício dos ímpios é abominação para o Senhor,", "mas a oração dos retos lhe agrada."], "np": 1},
+  {"v": 9, "l": ["O caminho do ímpio é abominação para o Senhor,", "mas ele ama quem segue a justiça."], "np": 1},
+  {"v": 10, "l": ["Correção severa para quem abandona o caminho;", "quem odeia a repreensão morrerá."], "np": 1},
+  {"v": 11, "l": ["A morada dos mortos e a Perdição estão diante do Senhor;", "quanto mais os corações dos homens!"], "np": 1},
+  {"v": 12, "l": ["O zombador não gosta de quem o repreende;", "não vai ter com os sábios."], "np": 1},
+  {"v": 13, "l": ["O coração alegre alegra o rosto,", "mas a tristeza do coração abate o espírito."], "np": 1},
+  {"v": 14, "l": ["O coração inteligente busca o conhecimento,", "mas a boca dos insensatos se alimenta de insensatez."], "np": 1},
+  {"v": 15, "l": ["Todos os dias do aflito são maus,", "mas o coração contente é um banquete contínuo."], "np": 1},
+  {"v": 16, "l": ["Mais vale pouco com o temor do Senhor", "do que um grande tesouro com inquietação."], "np": 1},
+  {"v": 17, "l": ["Mais vale um prato de verduras onde há amor", "do que um boi cevado onde há ódio."], "np": 1},
+  {"v": 18, "l": ["O homem irascível provoca contendas,", "mas o paciente acalma as disputas."], "np": 1},
+  {"v": 19, "l": ["O caminho do preguiçoso é como uma sebe de espinhos,", "mas a vereda dos retos é uma estrada aplanada."], "np": 1},
+  {"v": 20, "l": ["O filho sábio alegra o pai,", "mas o homem insensato despreza a mãe."], "np": 1},
+  {"v": 21, "l": ["A insensatez é alegria para quem não tem juízo,", "mas o homem inteligente anda direito."], "np": 1},
+  {"v": 22, "l": ["Os projetos fracassam onde não há conselho,", "mas se realizam com muitos conselheiros."], "np": 1},
+  {"v": 23, "l": ["O homem se alegra com a resposta da sua boca;", "e como é boa a palavra dita a seu tempo!"], "np": 1},
+  {"v": 24, "l": ["Para o sensato, a vereda da vida sobe para o alto,", "para que se afaste da morada dos mortos, lá embaixo."], "np": 1},
+  {"v": 25, "l": ["O Senhor derruba a casa dos soberbos,", "mas mantém firmes os limites da viúva."], "np": 1},
+  {"v": 26, "l": ["Os maus pensamentos são abominação para o Senhor,", "mas as palavras bondosas são puras."], "np": 1},
+  {"v": 27, "l": ["Quem é ávido de lucro perturba a sua casa,", "mas quem odeia o suborno viverá."], "np": 1},
+  {"v": 28, "l": ["O coração do justo pondera antes de responder,", "mas a boca dos ímpios derrama maldades."], "np": 1},
+  {"v": 29, "l": ["O Senhor está longe dos ímpios,", "mas ouve a oração dos justos."], "np": 1},
+  {"v": 30, "l": ["O olhar luminoso alegra o coração,", "e a boa notícia fortalece os ossos."], "np": 1},
+  {"v": 31, "l": ["O ouvido que escuta a repreensão salutar", "habitará no meio dos sábios."], "np": 1},
+  {"v": 32, "l": ["Quem rejeita a disciplina despreza a si mesmo,", "mas quem escuta a repreensão adquire juízo."], "np": 1},
+  {"v": 33, "l": ["O temor do Senhor é escola de sabedoria,", "e a humildade precede a glória."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 11, "apos": "Perdição", "texto": "A Perdição: outro nome da morada dos mortos.", "origem": "nova: como em Jó 26,6, na primeira vez em que o nome aparece no livro"},
+  {"id": "n02", "v": 25, "apos": "viúva", "texto": "Os limites eram os marcos de pedra que dividiam os campos. A viúva, sem quem a defendesse, era a vítima mais fácil de quem os deslocava.", "origem": "nova: costume antigo que o leitor não tem"}
+ ],
+ "comentarios": {}
+}

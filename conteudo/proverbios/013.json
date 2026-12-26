@@ -1,0 +1,39 @@
+{
+ "livro": "proverbios",
+ "cap": 13,
+ "estado": "em preparo",
+ "atualizado": "2026-12-26",
+ "trechos": [
+  {"id": "1", "titulo": "A disciplina do pai", "de": 1}
+ ],
+ "texto": [
+  {"s": "A disciplina do pai"},
+  {"v": 1, "l": ["O filho sábio aceita a disciplina do pai,", "mas o zombador não escuta a repreensão."]},
+  {"v": 2, "l": ["Pelo fruto da sua boca o homem come o bem,", "mas o desejo dos traidores é a violência."], "np": 1},
+  {"v": 3, "l": ["Quem guarda a boca guarda a própria vida;", "quem abre demais os lábios corre para a ruína."], "np": 1},
+  {"v": 4, "l": ["O preguiçoso deseja e nada consegue,", "mas o desejo dos diligentes é saciado."], "np": 1},
+  {"v": 5, "l": ["O justo odeia a palavra mentirosa,", "mas o ímpio causa vergonha e desonra."], "np": 1},
+  {"v": 6, "l": ["A justiça guarda quem anda na integridade,", "mas a impiedade derruba o pecador."], "np": 1},
+  {"v": 7, "l": ["Há quem se faz de rico e nada tem,", "e há quem se faz de pobre e tem muitos bens."], "np": 1},
+  {"v": 8, "l": ["A riqueza do homem serve de resgate da sua vida,", "mas o pobre nem ouve ameaças."], "np": 1},
+  {"v": 9, "l": ["A luz dos justos brilha alegre,", "mas a lâmpada dos ímpios se apaga."], "np": 1},
+  {"v": 10, "l": ["O orgulho só produz contendas,", "mas a sabedoria está com os que aceitam conselhos."], "np": 1},
+  {"v": 11, "l": ["A riqueza ganha sem esforço diminui,", "mas quem ajunta aos poucos a aumenta."], "np": 1},
+  {"v": 12, "l": ["A esperança que tarda adoece o coração,", "mas o desejo realizado é árvore de vida."], "np": 1},
+  {"v": 13, "l": ["Quem despreza a palavra se arruína,", "mas quem teme o mandamento será recompensado."], "np": 1},
+  {"v": 14, "l": ["O ensinamento do sábio é fonte de vida,", "para evitar as armadilhas da morte."], "np": 1},
+  {"v": 15, "l": ["O bom senso atrai o favor,", "mas o caminho dos traidores é áspero."], "np": 1},
+  {"v": 16, "l": ["Todo homem prudente age com conhecimento,", "mas o insensato exibe a sua insensatez."], "np": 1},
+  {"v": 17, "l": ["O mensageiro ímpio cai na desgraça,", "mas o enviado fiel traz a cura."], "np": 1},
+  {"v": 18, "l": ["Pobreza e desonra para quem rejeita a disciplina,", "mas quem aceita a repreensão será honrado."], "np": 1},
+  {"v": 19, "l": ["O desejo realizado é doce para a alma,", "mas os insensatos detestam afastar-se do mal."], "np": 1},
+  {"v": 20, "l": ["Quem anda com os sábios se torna sábio,", "mas quem se junta aos insensatos se dá mal."], "np": 1},
+  {"v": 21, "l": ["A desgraça persegue os pecadores,", "mas os justos são recompensados com o bem."], "np": 1},
+  {"v": 22, "l": ["O homem bom deixa herança aos filhos dos filhos,", "mas a riqueza do pecador está reservada para o justo."], "np": 1},
+  {"v": 23, "l": ["O campo lavrado dos pobres dá muito alimento,", "mas há quem pereça por falta de justiça."], "np": 1},
+  {"v": 24, "l": ["Quem poupa a vara odeia o seu filho,", "mas quem o ama o corrige desde cedo."], "np": 1},
+  {"v": 25, "l": ["O justo come até se saciar,", "mas o ventre dos ímpios passa necessidade."], "np": 1}
+ ],
+ "notas": [],
+ "comentarios": {}
+}
