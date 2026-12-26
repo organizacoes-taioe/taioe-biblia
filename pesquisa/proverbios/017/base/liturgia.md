@@ -1,0 +1,17 @@
+# Liturgia: onde Pr 17 é lido ou cantado (Missa e Ofício das Leituras)
+- Autor: Liturgia da Igreja
+- Obra: Lecionário da Missa (1981) e Ofício das Leituras
+- Passagem: Pr 17: 1 leitura(s) pelas tabelas e pelo Ofício; indicações marcadas «conferir»
+- Edição: tabelas de Felix Just, S.J. (catholic-resources.org); texto latino: Nova Vulgata (vatican.va)
+- Fonte: https://catholic-resources.org/Lectionary/Index-Weekdays.htm ; https://catholic-resources.org/Lectionary/Index-Sundays.htm ; https://www.vatican.va/archive/bible/nova_vulgata/documents/nova-vulgata_vt_proverbiorum_lt.html
+- Cobre: Pr 17: só os versículos lidos em cada ocasião (sub-versículos lidos inteiros)
+- Oriental: não
+- Língua: la (texto) e pt (rótulos traduzidos do inglês)
+- Baixado: 2026-12-26, por pesquisa/ferramentas/base/pv-mod-liturgia.py
+- Uso: só base litúrgica (locais e datas de leitura; texto da Nova Vulgata)
+
+> Os dias são do Lecionário de 1981 (as tabelas de Felix Just). As linhas «indicação» (Imaculada, Comuns, antigo uso) vão como indicação da tradição (conferir no Breviário e no Lecionário do Brasil, CNBB); o texto da CNBB tem direitos autorais: não copiado.
+
+**Liturgia das Horas, Ofício das Leituras (tomo/página 3.213 da tabela de Felix Just), 6th Week in Ord. Time, Friday: Provérbios 15,8-9,16-17,25-26,29,33; 16,1-9; 17,5**
+
+17,5 Qui despicit pauperem, exprobrat Factori eius; et, qui in ruina laetatur alterius, non erit impunitus.
