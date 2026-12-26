@@ -1,0 +1,41 @@
+{
+ "livro": "jo",
+ "cap": 27,
+ "estado": "em preparo",
+ "atualizado": "2026-12-26",
+ "trechos": [
+  {"id": "1", "titulo": "O juramento de Jó", "de": 1},
+  {"id": "2", "titulo": "A herança do ímpio", "de": 13}
+ ],
+ "texto": [
+  {"s": "O juramento de Jó"},
+  {"v": 1, "t": "Jó retomou o seu discurso e disse:"},
+  {"v": 2, "l": ["Pela vida de Deus, que me negou justiça,", "e do Todo-Poderoso, que amargurou a minha alma:"], "np": 1},
+  {"v": 3, "l": ["enquanto houver em mim um sopro de vida", "e o espírito de Deus nas minhas narinas,"]},
+  {"v": 4, "l": ["os meus lábios não dirão injustiça,", "nem a minha língua pronunciará mentira."]},
+  {"v": 5, "l": ["Longe de mim dar-vos razão!", "Até o último suspiro não renunciarei à minha integridade."]},
+  {"v": 6, "l": ["Mantenho firme a minha justiça e não a largarei;", "o meu coração não me reprova nenhum dos meus dias."]},
+  {"v": 7, "l": ["Que o meu inimigo tenha a sorte do ímpio,", "e o meu adversário, a do injusto!"], "np": 1},
+  {"v": 8, "l": ["Pois que esperança resta ao ímpio quando Deus o corta,", "quando lhe arranca a vida?"]},
+  {"v": 9, "l": ["Ouvirá Deus o seu clamor", "quando a angústia vier sobre ele?"]},
+  {"v": 10, "l": ["Terá ele as suas delícias no Todo-Poderoso?", "Invocará a Deus em todo o tempo?"]},
+  {"v": 11, "l": ["Eu vos instruirei sobre a mão de Deus;", "não esconderei o que há no Todo-Poderoso."], "np": 1},
+  {"v": 12, "l": ["Vós todos o vistes;", "por que, então, vos perdeis em palavras vãs?"]},
+  {"s": "A herança do ímpio"},
+  {"v": 13, "l": ["Esta é a porção que Deus reserva ao homem ímpio,", "a herança que os violentos recebem do Todo-Poderoso."]},
+  {"v": 14, "l": ["Se os seus filhos se multiplicam, é para a espada,", "e os seus descendentes não se fartarão de pão."]},
+  {"v": 15, "l": ["Os que lhe sobreviverem serão sepultados pela peste,", "e as suas viúvas não os chorarão."]},
+  {"v": 16, "l": ["Ainda que amontoe prata como pó", "e junte roupas como barro,"], "np": 1},
+  {"v": 17, "l": ["ele as junta, mas é o justo que as vestirá,", "e o inocente repartirá a prata."]},
+  {"v": 18, "l": ["Constrói a sua casa como a traça,", "como a cabana que o vigia levanta."]},
+  {"v": 19, "l": ["Deita-se rico, mas não será recolhido;", "abre os olhos, e já não existe."]},
+  {"v": 20, "l": ["Os terrores o alcançam como uma enchente;", "de noite o furacão o arrebata."], "np": 1},
+  {"v": 21, "l": ["O vento do oriente o levanta, e ele se vai;", "arranca-o do seu lugar."]},
+  {"v": 22, "l": ["Lança-se contra ele sem piedade,", "e ele procura fugir da sua mão."]},
+  {"v": 23, "l": ["Batem palmas contra ele", "e assobiam contra ele do seu lugar."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 13, "texto": "Nos versículos 13–23, Jó retoma o que os amigos diziam sobre a sorte do ímpio (compare 20,29).", "origem": "revista do projeto antigo (2026-12-26): sem a hipótese do discurso de Sofar; resolve o estranhamento do leitor, como em 24,18"}
+ ],
+ "comentarios": {}
+}

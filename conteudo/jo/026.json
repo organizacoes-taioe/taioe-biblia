@@ -1,0 +1,30 @@
+{
+ "livro": "jo",
+ "cap": 26,
+ "estado": "em preparo",
+ "atualizado": "2026-12-26",
+ "trechos": [
+  {"id": "1", "titulo": "Jó: a grandeza de Deus", "de": 1}
+ ],
+ "texto": [
+  {"s": "Jó: a grandeza de Deus"},
+  {"v": 1, "t": "Jó tomou a palavra e disse:"},
+  {"v": 2, "l": ["Como ajudaste o fraco!", "Como socorreste o braço sem força!"], "np": 1},
+  {"v": 3, "l": ["Que bons conselhos deste a quem não tem sabedoria!", "Que abundância de saber mostraste!"]},
+  {"v": 4, "l": ["A quem dirigiste as tuas palavras?", "De quem é o espírito que sai de ti?"]},
+  {"v": 5, "l": ["As sombras dos mortos tremem", "debaixo das águas e dos seus habitantes."], "np": 1},
+  {"v": 6, "l": ["A morada dos mortos está nua diante dele,", "e a Perdição não tem véu que a cubra."]},
+  {"v": 7, "l": ["Ele estende o norte sobre o vazio", "e suspende a terra sobre o nada."], "np": 1},
+  {"v": 8, "l": ["Encerra as águas nas suas nuvens,", "e as nuvens não se rompem com o peso."]},
+  {"v": 9, "l": ["Encobre a face do seu trono,", "estendendo sobre ele a sua nuvem."]},
+  {"v": 10, "l": ["Traçou um círculo sobre a face das águas,", "no limite entre a luz e as trevas."]},
+  {"v": 11, "l": ["As colunas do céu estremecem", "e se espantam com a sua ameaça."], "np": 1},
+  {"v": 12, "l": ["Com o seu poder dominou o mar,", "com a sua inteligência abateu Raab."]},
+  {"v": 13, "l": ["Com o seu sopro clareou os céus,", "a sua mão trespassou a serpente fugidia."]},
+  {"v": 14, "l": ["Isto é apenas a orla dos seus caminhos;", "e que leve sussurro ouvimos dele!", "Mas o trovão do seu poder, quem poderá compreendê-lo?"], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 6, "apos": "Perdição", "texto": "A Perdição: outro nome da morada dos mortos.", "origem": "revista do projeto antigo (2026-12-26): sem a palavra hebraica; a nota dos refaim saiu (língua; «sombras dos mortos» basta)"}
+ ],
+ "comentarios": {}
+}

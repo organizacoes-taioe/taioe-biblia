@@ -1,0 +1,46 @@
+{
+ "livro": "jo",
+ "cap": 28,
+ "estado": "em preparo",
+ "atualizado": "2026-12-26",
+ "trechos": [
+  {"id": "1", "titulo": "Hino à sabedoria: o homem que explora a terra", "de": 1},
+  {"id": "2", "titulo": "Hino à sabedoria: onde se encontra a sabedoria?", "de": 12}
+ ],
+ "texto": [
+  {"s": "Hino à sabedoria: o homem que explora a terra"},
+  {"v": 1, "l": ["A prata tem as suas minas,", "e o ouro, um lugar onde é refinado."]},
+  {"v": 2, "l": ["O ferro é extraído da terra,", "e a pedra fundida se torna cobre."]},
+  {"v": 3, "l": ["O homem põe fim às trevas", "e explora até os últimos limites", "a pedra escondida na escuridão e na sombra da morte."]},
+  {"v": 4, "l": ["Abre galerias longe de onde se mora,", "em lugares esquecidos pelos pés;", "suspensos, balançam longe dos homens."]},
+  {"v": 5, "l": ["Da terra sai o pão,", "mas as suas entranhas são revolvidas como pelo fogo."]},
+  {"v": 6, "l": ["As suas pedras são o lugar da safira,", "e o seu pó contém ouro."]},
+  {"v": 7, "l": ["É um caminho que a ave de rapina não conhece,", "que o olho do falcão não viu;"], "np": 1},
+  {"v": 8, "l": ["as feras altivas não o pisaram,", "o leão não passou por ele."]},
+  {"v": 9, "l": ["O homem estende a mão contra a pederneira", "e revolve as montanhas pela raiz."]},
+  {"v": 10, "l": ["Abre canais nas rochas,", "e os seus olhos veem tudo o que é precioso."]},
+  {"v": 11, "l": ["Represa as nascentes dos rios", "e traz à luz o que estava escondido."]},
+  {"s": "Hino à sabedoria: onde se encontra a sabedoria?"},
+  {"v": 12, "l": ["Mas a sabedoria, onde se encontra?", "Onde está o lugar da inteligência?"]},
+  {"v": 13, "l": ["O homem não conhece o seu valor,", "e ela não se encontra na terra dos vivos."]},
+  {"v": 14, "l": ["O abismo diz: Não está em mim;", "e o mar diz: Não está comigo."]},
+  {"v": 15, "l": ["Não se dá por ela ouro fino,", "nem se pesa prata para pagá-la."], "np": 1},
+  {"v": 16, "l": ["Não se compara ao ouro de Ofir,", "ao ônix precioso nem à safira."]},
+  {"v": 17, "l": ["Não a igualam o ouro nem o vidro,", "nem se troca por vasos de ouro fino."]},
+  {"v": 18, "l": ["Nem se fala de corais e de cristal;", "possuir a sabedoria vale mais que as pérolas."]},
+  {"v": 19, "l": ["Não a iguala o topázio da Etiópia,", "nem se compara ao ouro puro."]},
+  {"v": 20, "l": ["De onde vem, então, a sabedoria?", "Onde está o lugar da inteligência?"], "np": 1},
+  {"v": 21, "l": ["Está escondida aos olhos de todo ser vivo,", "oculta até das aves do céu."]},
+  {"v": 22, "l": ["A Perdição e a Morte dizem:", "Com os nossos ouvidos ouvimos falar dela."]},
+  {"v": 23, "l": ["Deus conhece o caminho até ela,", "ele sabe onde ela está."], "np": 1},
+  {"v": 24, "l": ["Pois ele olha até os confins da terra", "e vê tudo o que há debaixo do céu."]},
+  {"v": 25, "l": ["Quando deu peso ao vento", "e fixou a medida das águas,"]},
+  {"v": 26, "l": ["quando impôs uma lei à chuva", "e um caminho ao relâmpago e ao trovão,"]},
+  {"v": 27, "l": ["então a viu e a avaliou,", "firmou-a e a sondou até o fundo."]},
+  {"v": 28, "l": ["E disse ao homem:", "O temor do Senhor, eis a sabedoria;", "afastar-se do mal, eis a inteligência."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 4, "texto": "Ao que parece, descreve os mineiros, que descem pendurados em cordas aos poços das minas.", "origem": "revista do projeto antigo (2026-12-26): sem «hebraico obscuro»; situa a cena"}
+ ],
+ "comentarios": {}
+}

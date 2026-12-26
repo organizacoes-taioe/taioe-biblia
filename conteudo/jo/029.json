@@ -1,0 +1,41 @@
+{
+ "livro": "jo",
+ "cap": 29,
+ "estado": "em preparo",
+ "atualizado": "2026-12-26",
+ "trechos": [
+  {"id": "1", "titulo": "Jó recorda a felicidade de outrora", "de": 1},
+  {"id": "2", "titulo": "Jó recorda a justiça que praticava", "de": 11}
+ ],
+ "texto": [
+  {"s": "Jó recorda a felicidade de outrora"},
+  {"v": 1, "t": "Jó retomou o seu discurso e disse:"},
+  {"v": 2, "l": ["Quem me dera voltar aos meses de outrora,", "aos dias em que Deus me guardava,"], "np": 1},
+  {"v": 3, "l": ["quando a sua lâmpada brilhava sobre a minha cabeça", "e à sua luz eu caminhava nas trevas;"]},
+  {"v": 4, "l": ["como eu era nos dias do meu vigor,", "quando a intimidade de Deus pairava sobre a minha tenda;"]},
+  {"v": 5, "l": ["quando o Todo-Poderoso ainda estava comigo,", "e os meus filhos ao meu redor;"]},
+  {"v": 6, "l": ["quando os meus passos se banhavam em nata", "e a rocha derramava para mim rios de azeite."]},
+  {"v": 7, "l": ["Quando eu saía à porta da cidade", "e preparava o meu assento na praça,"], "np": 1},
+  {"v": 8, "l": ["os jovens, ao me verem, se retiravam,", "e os anciãos se levantavam e ficavam de pé;"]},
+  {"v": 9, "l": ["os chefes paravam de falar", "e punham a mão sobre a boca;"]},
+  {"v": 10, "l": ["a voz dos nobres se calava,", "e a língua deles se colava ao paladar."]},
+  {"s": "Jó recorda a justiça que praticava"},
+  {"v": 11, "l": ["O ouvido que me ouvia me proclamava feliz,", "e o olho que me via dava testemunho a meu favor,"]},
+  {"v": 12, "l": ["porque eu livrava o pobre que clamava", "e o órfão que não tinha quem o ajudasse."]},
+  {"v": 13, "l": ["A bênção do que estava para morrer vinha sobre mim,", "e eu fazia cantar de alegria o coração da viúva."]},
+  {"v": 14, "l": ["Eu me vestia de justiça, e ela me vestia;", "o meu direito era o meu manto e o meu turbante."], "np": 1},
+  {"v": 15, "l": ["Eu era olhos para o cego", "e pés para o coxo;"]},
+  {"v": 16, "l": ["era pai para os pobres", "e examinava a causa do desconhecido."]},
+  {"v": 17, "l": ["Quebrava as mandíbulas do injusto", "e arrancava a presa dos seus dentes."]},
+  {"v": 18, "l": ["E eu dizia: Morrerei no meu ninho", "e multiplicarei os meus dias como a areia."], "np": 1},
+  {"v": 19, "l": ["A minha raiz se estende até as águas,", "e o orvalho passa a noite nos meus ramos."]},
+  {"v": 20, "l": ["A minha glória se renova sempre em mim,", "e o arco rejuvenesce na minha mão."]},
+  {"v": 21, "l": ["Escutavam-me e esperavam,", "e em silêncio aguardavam o meu conselho."], "np": 1},
+  {"v": 22, "l": ["Depois que eu falava, não replicavam,", "e a minha palavra caía sobre eles como gotas."]},
+  {"v": 23, "l": ["Esperavam por mim como pela chuva", "e abriam a boca como à chuva tardia."]},
+  {"v": 24, "l": ["Se eu lhes sorria, mal podiam acreditar,", "e não deixavam apagar-se a luz do meu rosto."]},
+  {"v": 25, "l": ["Eu escolhia o caminho deles e me sentava como chefe;", "morava como um rei no meio das suas tropas,", "como quem consola os aflitos."]}
+ ],
+ "notas": [],
+ "comentarios": {}
+}
