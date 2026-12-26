@@ -1,7 +1,7 @@
 {
  "livro": "proverbios",
  "cap": 26,
- "estado": "em preparo",
+ "estado": "em revisão",
  "atualizado": "2026-12-26",
  "trechos": [
   {"id": "1", "titulo": "O insensato e o preguiçoso", "de": 1}
@@ -38,5 +38,55 @@
   {"v": 28, "l": ["A língua mentirosa odeia as suas vítimas,", "e a boca lisonjeira provoca a ruína."], "np": 1}
  ],
  "notas": [],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "responder",
+     "titulo": "Quando responder ao insensato e quando calar",
+     "versiculos": [4, 5],
+     "itens": [
+      {"id": "ambrosio-deveres-nao-responder-ao-provocador", "autor": "Santo Ambrósio", "sobre": "bispo de Milão (c. 340–397), Doutor da Igreja", "obra": "Sobre os deveres dos ministros (De officiis ministrorum)", "passagem": "Livro I, 34 (Patrologia Latina 16 (Migne); texto do Corpus Corporum)", "texto": "Davi, portanto, não calava sempre, mas conforme o tempo; não de forma contínua, nem diante de todos; mas não respondia ao adversário que o irritava, ao pecador que o provocava. E, como diz em outro lugar, aos que falavam coisas vãs e tramavam enganos ele não ouvia, como um surdo, e, como um mudo, não lhes abria a boca; porque também em outro lugar tens: «Não respondas ao insensato segundo a sua insensatez, para que não te tornes igual a ele».", "link": "https://mlat.uzh.ch/browser/cps_2.AmbMed.DeOfMi", "original": "Ergo David tacebat non semper, sed pro tempore: non jugiter, neque omnibus; sed irritanti adversario, provocanti peccatori non respondebat. Et, sicut alibi ait, loquentes vanitatem, et cogitantes dolum, non audiebat quasi surdus, et quasi mutus non aperiebat illis os suum; quia et alibi habes: Noli respondere imprudenti ad imprudentiam ejus, ne similis illi fias."},
+      {"id": "tomas-suma-ii-ii-72-3-responder-ou-calar", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Suma teológica (Summa Theologiae)", "passagem": "Suma teológica II-II, q. 72, a. 3 (sobre Pr 26,4-5) (Corpus Thomisticum (ed. Leonina))", "texto": "Às vezes, porém, é preciso repelir a injúria recebida, sobretudo por duas razões. A primeira, para o bem daquele que injuria, a fim de reprimir a sua audácia e para que daí em diante não torne a tentar tais coisas, segundo aquilo de Pr 26: «Responde ao insensato segundo a sua insensatez, para que não se julgue sábio.» […] deve-se reprimir com moderação a audácia de quem injuria, isto é, por dever de caridade, e não por cobiça da própria honra. Por isso se diz em Pr 26: «Não respondas ao insensato segundo a sua insensatez, para que não te tornes semelhante a ele.»", "link": "https://www.corpusthomisticum.org/sth3061.html", "original": "Quandoque tamen oportet ut contumeliam illatam repellamus, maxime propter duo. Primo quidem, propter bonum eius qui contumeliam infert, ut videlicet eius audacia reprimatur, et de cetero talia non attentet; secundum illud Prov. XXVI, responde stulto iuxta stultitiam suam, ne sibi sapiens videatur. [...] audaciam conviciantis contumeliosi debet aliquis moderate reprimere, scilicet propter officium caritatis, non propter cupiditatem privati honoris. Unde dicitur Prov. XXVI, ne respondeas stulto iuxta stultitiam suam, ne ei similis efficiaris."},
+      {"id": "bernardo-batismo-responder-ao-insensato", "autor": "São Bernardo de Claraval", "sobre": "abade cisterciense (1090–1153), Doutor da Igreja", "obra": "Sobre o batismo (De baptismo, carta a Hugo de São Vítor)", "passagem": "Sobre o batismo, 4, 16 (Patrologia Latina 182 (Migne); texto do Corpus Corporum)", "texto": "É de temer que, se nem brevemente se responder ao insensato segundo a sua insensatez, ele, julgando talvez que isso é sabedoria, espalhe com mais segurança a semente da sua loucura nos ouvidos dos ignorantes, e assim já não tenha número a sua insensatez. Refute-se, portanto, com os testemunhos da verdade, poucos e claros, a mentira manifesta.", "link": "https://mlat.uzh.ch/browser/cps_2.BerCla.DeBap2", "original": "Verendum tamen, ne si vel breviter non respondetur stulto juxta stultitiam suam; putans forte sapientiam, securius spargat seminarium vecordiae in auribus insipientium, et ita jam insipientiae ejus non sit numerus. Veritatis proinde testimoniis, paucis et manifestis, manifestum mendacium confutetur."}
+     ]
+    },
+    {
+     "id": "vomito",
+     "titulo": "O cão que volta ao vômito: recair no pecado já confessado",
+     "versiculos": [11],
+     "itens": [
+      {"id": "gregorio-regra-pastoral-chorar-e-voltar-ao-vomito", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Regra pastoral (Regula pastoralis)", "passagem": "Parte III, capítulo 30 (Patrologia Latina 77 (Migne); texto do Corpus Corporum)", "texto": "Devem ser advertidos os que choram as faltas cometidas, mas não as abandonam, para que considerem com atenção que em vão se purificam chorando os que vivendo mal se mancham, pois se lavam com lágrimas para, limpos, voltarem à sujeira. Por isso está escrito: «O cão voltou ao seu vômito, e a porca lavada, a revolver-se na lama». O cão, quando vomita, expele o alimento que lhe oprimia o peito; mas, quando volta ao vômito, carrega-se de novo com aquilo de que se havia aliviado. Assim também os que choram as suas faltas, ao confessá-las, lançam fora a maldade de que se tinham saciado para seu mal e que lhes oprimia o íntimo da alma; e, quando depois da confissão a repetem, tornam a engoli-la.", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.RegPas", "original": "Admonendi sunt enim qui admissa plangunt, nec tamen deserunt, ut considerare sollicite sciant quia flendo inaniter se mundant, qui vivendo se nequiter inquinant, cum idcirco se lacrymis lavant, ut mundi ad sordes redeant. Hinc enim scriptum est: Canis reversus ad suum vomitum, et sus lota in volutabro luti. Canis quippe cum vomit, profecto cibum qui pectus deprimebat, projicit; sed cum ad vomitum revertitur, unde levigatus fuerat, rursus oneratur. Et qui admissa plangunt, profecto nequitiam, de qua male satiati fuerant, et quae mentis intima deprimebat, confitendo projiciunt, quam post confessionem dum repetunt, resumunt."},
+      {"id": "hugo-postila-26-11-vomito-quatro-graus", "autor": "Hugo de São Caro (atribuído)", "sobre": "dominicano e cardeal (c. 1195–1263), comentador de toda a Bíblia; comentário ao Apocalipse de atribuição incerta", "obra": "Postila sobre os Provérbios (Postilla in Proverbia Salomonis)", "passagem": "Postila sobre Provérbios, sobre 26,11 (Opera omnia, t. III, Veneza, Pezzana, 1754)", "texto": "É abominável comer o próprio vômito, como um cão, isto é, repetir o pecado depois da confissão. Quem pensa no pecado passado torna a pôr o seu vômito na boca; quem se deleita nele o mastiga; quem consente o engole; quem o pratica já o comeu.", "link": "https://archive.org/details/bub_gb_7_vY32B4lvYC", "original": "Abominabile est, et caninum vomitum suum manducare, hoc est, peccatum post confessionem iterare. Qui de peccato praeterito cogitat, vomitum suum in os resumit; qui in eo delectatur, masticat; qui consentit, transglutit; qui facit, iam comedit."}
+     ]
+    },
+    {
+     "id": "porta",
+     "titulo": "A porta nos gonzos: o preguiçoso que se move sem sair do lugar",
+     "versiculos": [14],
+     "itens": [
+      {"id": "beda-proverbios-preguicoso-porta-nos-gonzos", "autor": "São Beda, o Venerável", "sobre": "monge (c. 673–735), Doutor da Igreja", "obra": "Sobre os Provérbios de Salomão (Super Parabolas Salomonis)", "passagem": "Sobre Pr 26,13-14 (Patrologia Latina 91 (Migne, 1850))", "texto": "Muitos, quando ouvem palavras de exortação, põem a culpa no diabo, dizendo que bem queriam começar o caminho da justiça, mas que Satanás os impede de levá-lo a termo; e assim, com desculpas dessa espécie, viram sempre no leito da sua moleza, como a porta nos gonzos; e, ora decidindo sair para trabalhar, ora voltar a descansar, nunca deixam de jazer nos seus vícios.", "link": "https://archive.org/details/bim_early-english-books-1641-1700_1850_91", "original": "Multi cum verba exhortationis audiunt, causantur de diabolo, dicentes velle quidem se viam justitiæ incipere, sed impediri a Satana, ne hanc perficere possint; sicque hujusmodi excusationis sermonibus semper in lectulo sui torporis, sicut ostium in cardine vertuntur; et modo exire ad operandum, modo ad quiescendum redire proponentes, in suis jacere pravitatibus nunquam desistunt."},
+      {"id": "lapide-prov-26-14-porta-nos-gonzos", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentários a Provérbios (Commentaria in Proverbia Salomonis)", "passagem": "Comentário a Provérbios, sobre 26,14 (seguindo Jansênio de Gand) (Commentaria in Sacram Scripturam, t. III, ed. Vivès, Paris, 1854)", "texto": "Assim como a porta está presa ao gonzo, mas não sossega, porque gira muitas vezes, abre-se e fecha-se, assim o preguiçoso é de tal modo entregue à ociosidade que nem sequer a ociosidade consegue suportar ociosa e quieta, mas nela se revira, inquieto.", "link": "https://archive.org/details/bub_gb_c_zard4mK88C", "original": "sicut ostium in cardine haeret, sed non quiescit, quia crebro volvitur, aperitur et clauditur; sic piger ita deditus est otio, ut ne otium quidem otiose et quiete ferre possit, sed in eo inquietus volvatur"}
+     ]
+    },
+    {
+     "id": "orelhas",
+     "titulo": "O cão pelas orelhas: meter-se na briga dos outros",
+     "versiculos": [17],
+     "itens": [
+      {"id": "hugo-postila-26-17-cao-pelas-orelhas", "autor": "Hugo de São Caro (atribuído)", "sobre": "dominicano e cardeal (c. 1195–1263), comentador de toda a Bíblia; comentário ao Apocalipse de atribuição incerta", "obra": "Postila sobre os Provérbios (Postilla in Proverbia Salomonis)", "passagem": "Postila sobre Provérbios, sobre 26,17 (Opera omnia, t. III, Veneza, Pezzana, 1754)", "texto": "Assim como é insensato quem agarra um cão pelas orelhas, porque o provoca à ira e atrai para si os latidos, quando antes ele estava em paz, assim quem não suporta injúrias é insensato se quiser acalmar os que brigam: ouvirá palavras duras, que não poderá aguentar, e, como um cão, começará a latir com os outros.", "link": "https://archive.org/details/bub_gb_7_vY32B4lvYC", "original": "Sicut stultus est qui canem per aures capit, quia provocat ipsum ad iram, et latratus sibi excitat, cum prius esset in pace; ita qui impatiens est contumeliis, stultus est, si rixantes velit mitigare: audiet enim dura verba, quae non poterit sustinere, et sicut canis incipiet latrare cum aliis."}
+     ]
+    },
+    {
+     "id": "lenha",
+     "titulo": "Sem lenha o fogo se apaga: o difamador que separa os amigos",
+     "versiculos": [20],
+     "itens": [
+      {"id": "tomas-suma-ii-ii-74-1-mexeriqueiro", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Suma teológica (Summa Theologiae)", "passagem": "Suma teológica II-II, q. 74, a. 1 (sobre Pr 26,20) (Corpus Thomisticum (ed. Leonina))", "texto": "Diferem, porém, no fim. Porque o difamador pretende denegrir a fama do próximo, e por isso diz sobretudo aqueles males do próximo que possam desacreditá-lo, ou ao menos diminuir a sua boa fama. Já o mexeriqueiro pretende separar os amigos, como se vê pela Glosa citada e pelo que se diz em Pr 26: «Tirado o mexeriqueiro, as contendas se acalmam.» E por isso o mexeriqueiro diz do próximo males que possam indispor contra ele o ânimo de quem ouve", "link": "https://www.corpusthomisticum.org/sth3061.html", "original": "Differunt autem in fine. Quia detractor intendit denigrare famam proximi, unde illa mala de proximo praecipue profert ex quibus proximus infamari possit, vel saltem diminui eius fama. Susurro autem intendit amicitiam separare, ut patet per Glossam inductam, et per id quod dicitur Prov. XXVI, susurrone subtracto, iurgia conquiescunt. Et ideo susurro talia mala profert de proximo quae possunt contra ipsum commovere animum audientis"},
+      {"id": "rufino-bem-da-paz-sem-lenha-apaga-o-fogo", "autor": "Rufino de Sorrento", "sobre": "bispo italiano (séc. XII), autor do tratado Sobre o bem da paz; não canonizado", "obra": "Sobre o bem da paz (De bono pacis)", "passagem": "Sobre o bem da paz, 29 (texto do Corpus Corporum (PL), col. 1637)", "texto": "O melhor remédio contra esse mal será que um semeador de cizânia dessa espécie seja quanto antes afastado da companhia dos irmãos: «Pois, quando falta a lenha», diz Salomão, «o fogo se apaga, e, afastado o difamador, as brigas se acalmam».", "link": "https://mlat.uzh.ch/browser/cps_2.RufEpi.DeBoPa2", "original": "Remedium autem contra hoc malum illud erit potissimum, si a societate fratrum zizaniator hujusmodi maturius excludatur: « Cum enim defecerint ligna, ait Salomon, exstinguitur ignis, et susurrone detracto jurgia conquiescunt. »"}
+     ]
+    }
+   ]
+  }
+ }
 }
