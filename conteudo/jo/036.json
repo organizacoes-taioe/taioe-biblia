@@ -26,10 +26,10 @@
   {"v": 15, "l": ["Mas ele salva o aflito pela sua aflição", "e pela opressão lhe abre o ouvido."], "np": 1},
   {"v": 16, "l": ["Também a ti quer tirar da boca da angústia", "para um lugar espaçoso, onde não há aperto,", "e a tua mesa estará cheia de iguarias."], "np": 1},
   {"v": 17, "l": ["Mas estás cheio da causa do ímpio;", "o julgamento e a sentença te prendem."], "np": 1},
-  {"v": 18, "l": ["Cuida que a abundância não te seduza,", "e que a grandeza do resgate não te desvie."], "np": 1},
+  {"v": 18, "l": ["Cuida que a ira não te seduza à zombaria,", "e que a grandeza do resgate não te desvie."], "np": 1},
   {"v": 19, "l": ["Poderá o teu grito tirar-te da angústia,", "ou todos os esforços da tua força?"], "np": 1},
   {"v": 20, "l": ["Não suspires pela noite,", "em que os povos desaparecem do seu lugar."], "np": 1},
-  {"v": 21, "l": ["Guarda-te de te voltares para a iniquidade,", "pois é por isso que foste provado pela aflição."], "np": 1},
+  {"v": 21, "l": ["Guarda-te, não te voltes para o mal,", "pois foi isso que preferiste à aflição."], "np": 1},
   {"s": "Eliú: a grandeza de Deus nas chuvas"},
   {"v": 22, "l": ["Deus é sublime no seu poder;", "que mestre há como ele?"]},
   {"v": 23, "l": ["Quem lhe prescreveu o caminho?", "Quem pode dizer-lhe: Agiste mal?"], "np": 1},
@@ -42,13 +42,10 @@
   {"v": 30, "l": ["Eis que estende ao seu redor a sua luz", "e cobre as profundezas do mar."], "np": 1},
   {"v": 31, "l": ["Por meio delas governa os povos", "e dá alimento em abundância."], "np": 1},
   {"v": 32, "l": ["Envolve o relâmpago nas mãos", "e lhe ordena que atinja o alvo."], "np": 1},
-  {"v": 33, "l": ["O seu estrondo fala dele,", "ardendo de ira contra a iniquidade."], "np": 1}
+  {"v": 33, "l": ["O seu trovão anuncia que ele chega,", "e até o gado pressente que ele vem."], "np": 1}
  ],
  "notas": [
-  {"id": "n01", "v": 14, "texto": "Nota do tradutor: o hebraico fala dos prostitutos consagrados aos cultos pagãos, cuja vida era tida por infame e breve. A Nova Vulgata diz apenas: e a sua vida, na adolescência.", "origem": "projeto antigo"},
-  {"id": "n02", "v": 18, "texto": "Hebraico obscuro; outros entendem: cuida que a ira não te leve à zombaria.", "origem": "projeto antigo"},
-  {"id": "n03", "v": 21, "texto": "Assim a Nova Vulgata; o hebraico diz: pois a preferiste à aflição.", "origem": "projeto antigo"},
-  {"id": "n04", "v": 33, "texto": "Assim a Nova Vulgata; o hebraico é obscuro e parece dizer: até o gado pressente a sua chegada.", "origem": "projeto antigo"}
+  {"id": "n01", "v": 14, "apos": "sagrados", "texto": "Homens que se prostituíam nos santuários dos cultos pagãos.", "origem": "projeto antigo, revista: sem a variante da Nova Vulgata"}
  ],
  "comentarios": {}
 }

@@ -25,7 +25,7 @@
   {"s": "A aurora, o abismo, as portas da morte e a luz"},
   {"v": 12, "l": ["Alguma vez na tua vida deste ordens à manhã", "e mostraste à aurora o seu lugar,"]},
   {"v": 13, "l": ["para que ela agarrasse as bordas da terra", "e dela sacudisse os ímpios?"], "np": 1},
-  {"v": 14, "l": ["A terra se transforma como o barro sob o selo,", "e tudo aparece como uma veste colorida."], "np": 1},
+  {"v": 14, "l": ["A terra se transforma como o barro sob o selo,", "e tudo se destaca como uma veste."], "np": 1},
   {"v": 15, "l": ["Aos ímpios é negada a sua luz,", "e o braço erguido é quebrado."], "np": 1},
   {"v": 16, "l": ["Chegaste até as fontes do mar?", "Passeaste pelas profundezas do abismo?"]},
   {"v": 17, "l": ["Foram-te mostradas as portas da morte?", "Viste as portas da sombra da morte?"], "np": 1},
@@ -54,11 +54,11 @@
   {"s": "A leoa e o corvo"},
   {"v": 39, "l": ["És tu que caças a presa para a leoa", "e sacias a fome dos leõezinhos,"]},
   {"v": 40, "l": ["quando se agacham nas tocas", "e ficam de emboscada no matagal?"], "np": 1},
-  {"v": 41, "l": ["Quem prepara para o corvo o seu alimento,", "quando os seus filhotes gritam a Deus", "e vagueiam sem ter o que comer?"], "np": 1}
+  {"v": 41, "l": ["Quem prepara ao corvo o seu sustento,", "quando os seus filhotes gritam a Deus", "e vagueiam sem ter o que comer?"], "np": 1}
  ],
  "notas": [
-  {"id": "n01", "v": 32, "texto": "As constelações: em hebraico mazarot, talvez as constelações do zodíaco; a Nova Vulgata entende: a Coroa.", "origem": "projeto antigo"},
-  {"id": "n02", "v": 36, "texto": "Sentido incerto; outros entendem: quem pôs sabedoria no íntimo do homem, ou deu inteligência à mente?", "origem": "projeto antigo"}
+  {"id": "n01", "v": 11, "apos": "ondas", "texto": "Na Missa, este trecho é lido com o Evangelho em que Jesus acalma a tempestade (Mc 4,35-41): ele faz com o mar o que só Deus faz.", "origem": "nova: a leitura do 12º domingo do Tempo Comum, ano B (Jó 38,1.8-11)"},
+  {"id": "n02", "v": 36, "apos": "galo", "texto": "No Egito antigo, o íbis era tido como a ave que pressente a cheia do Nilo; o galo, como a que anuncia a aurora.", "origem": "nova, no lugar da nota de sentido incerto"}
  ],
  "comentarios": {}
 }

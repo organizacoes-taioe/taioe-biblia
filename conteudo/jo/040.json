@@ -11,8 +11,8 @@
  ],
  "texto": [
   {"s": "Jó põe a mão sobre a boca"},
-  {"v": 1, "t": "O Senhor disse ainda a Jó:"},
-  {"v": 2, "l": ["Quem discute com o Todo-poderoso ainda quer corrigi-lo?", "Quem acusa a Deus, que responda!"], "np": 1},
+  {"v": 1, "t": "O Senhor respondeu a Jó e disse:"},
+  {"v": 2, "l": ["Quem discute com o Todo-Poderoso ainda quer corrigi-lo?", "Quem acusa a Deus, que responda!"], "np": 1},
   {"v": 3, "t": "Então Jó respondeu ao Senhor e disse:", "np": 1},
   {"v": 4, "l": ["Sou tão pouca coisa: que te responderei?", "Ponho a mão sobre a boca."], "np": 1},
   {"v": 5, "l": ["Falei uma vez, e não responderei;", "duas vezes, e nada mais acrescentarei."], "np": 1},
@@ -28,7 +28,7 @@
   {"v": 14, "l": ["Então também eu te louvarei,", "porque a tua direita te terá salvado."], "np": 1},
   {"s": "O Beemot"},
   {"v": 15, "l": ["Eis o Beemot, que eu criei como a ti;", "come erva como o boi."]},
-  {"v": 16, "l": ["Vê a força que tem nos rins,", "o vigor nos músculos do ventre."], "np": 1},
+  {"v": 16, "l": ["Vê a força que tem nos lombos,", "o vigor nos músculos do ventre."], "np": 1},
   {"v": 17, "l": ["Enrijece a cauda como um cedro;", "os tendões das suas coxas são entrelaçados."], "np": 1},
   {"v": 18, "l": ["Os seus ossos são tubos de bronze,", "os seus membros, barras de ferro."], "np": 1},
   {"v": 19, "l": ["Ele é o primeiro dos caminhos de Deus;", "só o seu Criador pode aproximar dele a espada."], "np": 1},
@@ -48,9 +48,8 @@
   {"v": 32, "l": ["Põe a mão sobre ele:", "lembra-te da luta, e não o farás outra vez!"], "np": 1}
  ],
  "notas": [
-  {"id": "n01", "v": 15, "texto": "Beemot: em hebraico, plural de animal, isto é, o animal por excelência; talvez o hipopótamo, apresentado como uma força primordial que só Deus domina.", "origem": "projeto antigo"},
-  {"id": "n02", "v": 23, "texto": "Um Jordão: isto é, uma torrente impetuosa.", "origem": "projeto antigo"},
-  {"id": "n03", "v": 25, "texto": "Leviatã: o monstro marinho das antigas mitologias (3,8); aqui é descrito com traços do crocodilo.", "origem": "projeto antigo"}
+  {"id": "n01", "v": 15, "apos": "Beemot", "texto": "O Beemot é descrito com traços do hipopótamo, como uma força enorme que só Deus domina.", "origem": "projeto antigo, revista: sem a explicação da palavra"},
+  {"id": "n02", "v": 25, "apos": "Leviatã", "texto": "Monstro marinho das antigas mitologias, descrito aqui com traços do crocodilo.", "origem": "projeto antigo, revista"}
  ],
  "comentarios": {}
 }
