@@ -1,0 +1,102 @@
+{
+ "livro": "proverbios",
+ "cap": 12,
+ "estado": "em revisão",
+ "atualizado": "2026-12-26",
+ "trechos": [
+  {"id": "1", "titulo": "A disciplina e as palavras", "de": 1}
+ ],
+ "texto": [
+  {"s": "A disciplina e as palavras"},
+  {"v": 1, "l": ["Quem ama a disciplina ama o conhecimento,", "mas quem odeia a repreensão é estúpido."]},
+  {"v": 2, "l": ["O homem bom alcança o favor do Senhor,", "mas ele condena o homem de maus desígnios."], "np": 1},
+  {"v": 3, "l": ["O homem não se firma pela impiedade,", "mas a raiz dos justos não será abalada."], "np": 1},
+  {"v": 4, "l": ["A mulher virtuosa é a coroa do marido,", "mas a que o envergonha é como cárie nos seus ossos."], "np": 1},
+  {"v": 5, "l": ["Os pensamentos dos justos são retidão,", "os planos dos ímpios são engano."], "np": 1},
+  {"v": 6, "l": ["As palavras dos ímpios são emboscadas de sangue,", "mas a boca dos retos os livra."], "np": 1},
+  {"v": 7, "l": ["Os ímpios são derrubados e já não existem,", "mas a casa dos justos permanece."], "np": 1},
+  {"v": 8, "l": ["O homem é louvado segundo o seu bom senso,", "mas o de coração perverso será desprezado."], "np": 1},
+  {"v": 9, "l": ["Mais vale ser simples e ter um servo", "do que se dar importância e não ter pão."], "np": 1},
+  {"v": 10, "l": ["O justo cuida da vida dos seus animais,", "mas as entranhas dos ímpios são cruéis."], "np": 1},
+  {"v": 11, "l": ["Quem cultiva a sua terra se farta de pão,", "mas quem corre atrás de coisas vãs não tem juízo."], "np": 1},
+  {"v": 12, "l": ["O ímpio cobiça a presa dos maus,", "mas a raiz dos justos dá fruto."], "np": 1},
+  {"v": 13, "l": ["No pecado dos lábios há uma armadilha para o mau,", "mas o justo escapa da angústia."], "np": 1},
+  {"v": 14, "l": ["Cada um se farta de bens pelo fruto da sua boca,", "e cada um recebe a paga da obra das suas mãos."], "np": 1},
+  {"v": 15, "l": ["O caminho do insensato é reto aos seus olhos,", "mas o sábio escuta os conselhos."], "np": 1},
+  {"v": 16, "l": ["O insensato mostra logo a sua irritação,", "mas o prudente dissimula a afronta."], "np": 1},
+  {"v": 17, "l": ["Quem diz a verdade declara o que é justo,", "mas a testemunha falsa, o engano."], "np": 1},
+  {"v": 18, "l": ["Há quem fale à toa, ferindo como espada,", "mas a língua dos sábios traz a cura."], "np": 1},
+  {"v": 19, "l": ["O lábio sincero permanece para sempre,", "mas a língua mentirosa dura só um instante."], "np": 1},
+  {"v": 20, "l": ["Há engano no coração dos que tramam o mal,", "mas alegria para os que aconselham a paz."], "np": 1},
+  {"v": 21, "l": ["Nenhum mal acontece ao justo,", "mas os ímpios estão cheios de desgraças."], "np": 1},
+  {"v": 22, "l": ["Os lábios mentirosos são abominação para o Senhor,", "mas os que agem com fidelidade lhe agradam."], "np": 1},
+  {"v": 23, "l": ["O homem prudente esconde o que sabe,", "mas o coração dos insensatos proclama a insensatez."], "np": 1},
+  {"v": 24, "l": ["A mão dos diligentes dominará,", "mas a preguiçosa será submetida a trabalhos forçados."], "np": 1},
+  {"v": 25, "l": ["A ansiedade no coração do homem o abate,", "mas uma boa palavra o alegra."], "np": 1},
+  {"v": 26, "l": ["O justo guia o seu próximo,", "mas o caminho dos ímpios os extravia."], "np": 1},
+  {"v": 27, "l": ["O preguiçoso não assa a sua caça,", "mas a diligência é para o homem um bem precioso."], "np": 1},
+  {"v": 28, "l": ["No caminho da justiça está a vida,", "e no seu caminho não há morte."], "np": 1}
+ ],
+ "notas": [],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "conselho",
+     "titulo": "«O sábio escuta os conselhos»: amar a correção",
+     "versiculos": [1, 15],
+     "itens": [
+      {"id": "adao-escoto-sermo-29-correcao-remedio", "autor": "Adão Escoto", "sobre": "cônego premonstratense (c. 1140–c. 1212), depois monge cartuxo", "obra": "Sermões (Sermones)", "passagem": "Sermão 29, no dia de Santo Estêvão (PL 198, 268-269)", "texto": "Sabeis quantas sentenças há na Sagrada Escritura que vos exortam a ouvir com humildade as palavras de correção, porque a correção é para a culpa o que o remédio é para a ferida. Assim como o remédio traz saúde à ferida, a correção traz o perdão ao pecado. Diz Salomão: «Quem ama a disciplina ama a sabedoria; mas quem odeia as repreensões é insensato.»", "link": "https://mlat.uzh.ch/browser/cps_2.AdaSco.Sermon45", "original": "Scitis quam multae sunt in sacra Scriptura sententiae exhortantes vos ut verba correptionis humiliter audiatis, quia, sicut ad vulnus medicina, sic ad culpam correptio est. Etenim sicut illa vulneri sanitatem, sic et ista peccato confert remissionem. Ait Salomon: Qui diligit disciplinam, diligit sapientiam; qui autem odit increpationes, insipiens est"},
+      {"id": "crisostomo-fragm-prov-12-15-ouvir-conselho", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Fragmentos sobre os Provérbios (Fragmenta in Proverbia), atribuídos a Crisóstomo", "passagem": "sobre Pr 12,15 (PG 64, 693)", "texto": "«Os caminhos dos insensatos são retos aos seus olhos.» O que ele diz é isto: o tolo se julga irrepreensível. São dois males: ser tolo e, pecando, não achar que peca. […] «O sábio escuta o conselho», isto é, quem começou a ter sabedoria. Assim, aquilo que julgas prudência, não ouvir ninguém, é tolice; e aquilo que julgas tolice, precisar de outro, é sabedoria.", "link": "https://web.archive.org/web/2024id_/https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/Fragmenta%20in%20Proverbia.pdf", "original": "Ὁδοὶ ἀφρόνων ὀρθαὶ ἐνώπιον αὐτῶν. Ὃ λέγει, τοιοῦτόν ἐστιν· ὅτι ὁ μωρὸς νομίζεται ἄληπτος εἶναι· δύο κακὰ, καὶ τὸ μωρὸς εἶναι, καὶ τὸ ἁμαρτάνοντα μὴ νομίζειν ἁμαρτάνειν· [...] Εἰσακούει συμβουλίας σοφός. Τουτέστιν ὁ σοφίας ἀρξάμενος· ὥστε τοῦτο, ὃ νομίζεις φρονήσεως εἶναι τὸ μηδενὸς ἀκούειν, μωρίας ἐστίν· ὃ δὲ νομίζεις μωρίαν εἶναι, τοῦτο σοφίας, τὸ δεῖσθαι ἑτέρου."},
+      {"id": "peraldo-erud4-pr12-15-moises-ouve-jetro", "autor": "Guilherme Peraldo", "sobre": "frade dominicano francês (c. 1190–1271), pregador e moralista; não canonizado", "obra": "Sobre a educação dos príncipes (De eruditione principum; autoria atribuída)", "passagem": "De eruditione principum, livro 4 (sobre o conselho, com Pr 12,15) (Corpus Thomisticum (texto digital de R. Busa sobre as edições impressas); comenta o texto da Vulgata)", "texto": "É também louvável a graça de aceitar um conselho. Diz Pr 12: «O caminho do insensato é reto aos seus olhos, mas o sábio escuta os conselhos.» Moisés aceitou o conselho de Jetro, embora Jetro fosse menor do que ele (Ex 18).", "link": "https://www.corpusthomisticum.org/xre4.html", "original": "Item, commendabilis est gratia acquiescendi consilio. Prov. 12: via stulti recta in oculis ejus: qui autem sapiens est, audit consilium. Moyses acquievit consilio Jethro, licet minor esset Jethro. Exod. 18"}
+     ]
+    },
+    {
+     "id": "esposa",
+     "titulo": "«A mulher virtuosa é a coroa do marido»",
+     "versiculos": [4],
+     "itens": [
+      {"id": "crisostomo-fragm-prov-12-4-escolher-esposa", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Fragmentos sobre os Provérbios (Fragmenta in Proverbia), atribuídos a Crisóstomo", "passagem": "sobre Pr 12,4 (PG 64, 689)", "texto": "«A mulher virtuosa é a coroa do marido.» […] Quando, pois, estiveres para casar, não procures apenas uma companheira de vida, mas também de virtude, porque não há como uma mulher corrompida não arrastar consigo o marido à ruína. Procura, portanto, a virtude, e não o dinheiro: a boa, forte que é, será uma coroa de glória; a má, como um verme instalado no coração, o destrói devagar e aos poucos.", "link": "https://web.archive.org/web/2024id_/https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/Fragmenta%20in%20Proverbia.pdf", "original": "Γυνὴ ἀνδρεία, στέφανος τῷ ἀνδρὶ αὐτῆς [...]. Μέλλων οὖν ἄγεσθαι γυναῖκα, μὴ βίου κοινωνὸν ζήτει μόνον, ἀλλὰ καὶ ἀρετῆς· οὐκ ἔστι γὰρ γυναικὸς διεφθαρμένης, τὸν ἄνδρα μὴ συναπόλλυσθαι· ὥστε ἀρετὴν ζήτει, μὴ χρήματα· ἡ μὲν καλὴ, στέφανος δόξης γενήσεται ἀνδρικὴ οὖσα· ἡ δὲ φαύλη παραπλησίως σκώληκι ἐν αὐτῇ καθημένη τῇ καρδίᾳ, ἠρέμα καὶ κατὰ μικρὸν διαφθείρει"},
+      {"id": "lapide-pr12-4-forca-ou-carie", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário aos Provérbios de Salomão (Commentaria in Proverbia Salomonis)", "passagem": "Comentário a Pr 12,4, p. 242 (Commentaria in Sacram Scripturam, t. III, ed. Viviès (Paris, 1854), lido na imagem da página (archive.org, bub_gb_c_zard4mK88C); abreviaturas e ligaduras desfeitas)", "texto": "Alude ao que Adão disse de Eva: «Esta, sim, é osso dos meus ossos e carne da minha carne» (Gn 2,23). Sobre isso diz Anastásio, o Sinaíta: o osso se refere à força, a carne ao prazer, pois a boa esposa traz ao marido não só alegria, mas também a força para vencer todos os trabalhos e dificuldades da família. E acrescenta: ao contrário, a má esposa rói e consome o osso, isto é, a força do marido.", "link": "https://archive.org/details/bub_gb_c_zard4mK88C/page/n245/mode/1up", "original": "Alludit ad illud Adæ de Eva: Hoc nunc os ex ossibus meis, et caro de carne mea, Genes. 2. 23. Ubi Anastasius Sinaita: Os, ait, ad robur, caro ad voluptatem pertinet; quia uxor bona marito non tantum voluptatem, sed et robur ad superandos omnes labores et familiæ difficultates, affert. Additque: Vice versa uxor mala os, id est robur, mariti exedit et consumit."}
+     ]
+    },
+    {
+     "id": "animais",
+     "titulo": "«O justo cuida da vida dos seus animais»",
+     "versiculos": [10],
+     "itens": [
+      {"id": "crisostomo-rom-29-justo-e-os-animais", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Homilias sobre a Carta aos Romanos (In epistulam ad Romanos)", "passagem": "Homilia 29 (PG 60, 659-660)", "texto": "As almas dos santos são muito mansas e cheias de amor pelos homens, tanto pelos seus como pelos estranhos, e estendem essa mansidão até aos animais. Por isso um sábio dizia: «O justo tem compaixão da vida dos seus animais.» Ora, se tem compaixão dos animais, quanto mais dos homens! […] E, se há tanto cuidado com animais sem razão, que desculpa teríamos nós, a quem foram confiadas almas dotadas de razão, e que dormimos este sono profundo?", "link": "https://web.archive.org/web/2024id_/https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/In%20epistulam%20ad%20Romanos.pdf", "original": "Καὶ γὰρ σφόδρα εἰσὶν αἱ τῶν ἁγίων ψυχαὶ ἥμεροι καὶ φιλάνθρωποι, καὶ περὶ τοὺς οἰκείους καὶ περὶ τοὺς ἀλλοτρίους, καὶ μέχρι τῶν ἀλόγων αὐτῶν ταύτην ἐκτείνουσι τὴν ἡμερότητα. Διὰ τοῦτο καὶ σοφός τις ἔλεγε, Δίκαιος οἰκτείρει ψυχὰς κτηνῶν αὐτοῦ· εἰ δὲ καὶ κτηνῶν, πόσῳ μᾶλλον ἀνθρώπων. [...] Εἰ δὲ περὶ ἄλογα τοσαύτη σπουδὴ, τίνα ἂν ἔχοιμεν ἀπολογίαν οἱ ψυχὰς λογικὰς ἐμπιστευθέντες, καὶ τὸν βαθὺν τοῦτον καθεύδοντες ὕπνον;"},
+      {"id": "lapide-pr12-10-cuidar-dos-animais", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário aos Provérbios de Salomão (Commentaria in Proverbia Salomonis)", "passagem": "Comentário a Pr 12,10, p. 246 (Commentaria in Sacram Scripturam, t. III, ed. Viviès (Paris, 1854), lido na imagem da página (archive.org, bub_gb_c_zard4mK88C); abreviaturas e ligaduras desfeitas)", "texto": "O justo sabe quantos trabalhos e dores sofrem os seus animais de carga; por isso os modera, alivia, conforta e trata. Sabe também o que o animal deseja e dá isso a ele. Portanto, não sabe só em teoria, mas na prática: sabe, isto é, presta atenção e cuida dos seus animais.", "link": "https://archive.org/details/bub_gb_c_zard4mK88C/page/n249/mode/1up", "original": "Novit iustus quantos labores et dolores animæ iumentorum suorum patiantur: ideoque eos moderatur, mitigat, solatur et medetur. Rursum novit quid iumenti anima appetat, illudque ei exhibet. [...] Novit ergo non speculative tantum, sed et practice: novit, id est, attendit et curam gerit suorum iumentorum."}
+     ]
+    },
+    {
+     "id": "irritacao",
+     "titulo": "«O insensato mostra logo a sua irritação»: a ira que se cala enfraquece",
+     "versiculos": [16],
+     "itens": [
+      {"id": "cassiano-conf-16-27-ira-adiada", "autor": "São João Cassiano", "sobre": "monge e abade em Marselha (c. 360–c. 435), mestre da vida monástica", "obra": "Conferências (Collationes)", "passagem": "XVI, 27 (PL 49, 1041-1042)", "texto": "Do mesmo modo se deve entender este dito: «O insensato mostra na mesma hora a sua ira, mas o prudente esconde a afronta.» Salomão não manda que os sábios escondam a paixão vergonhosa da ira como se, censurando a ira rápida, não proibisse a ira demorada. Se ela irrompe, pela fraqueza humana, ele manda escondê-la para que, encoberta com sabedoria naquele momento, se apague para sempre. Pois a natureza da ira é esta: adiada, enfraquece e morre; posta para fora, inflama-se cada vez mais.", "link": "https://mlat.uzh.ch/browser/cps_2.JoaCas.Collat", "original": "Similiter et illud suscipiendum est: Stultus eadem ipsa hora pronuntiat iram suam, occultat autem ignominiam suam astutus. Non enim ignominiosam iracundiae passionem ita a sapientibus occultari debere decernit, ut iracundiae velocitatem culpans, non prohibeat tarditatem: quam utique, si per necessitatem humanae infirmitatis irruerit, ideo censuit occultandam, ut dum ad praesens sapienter obtegitur, in perpetuum deleatur. Haec enim natura est irae, ut dilata languescat et pereat, prolata vero magis magisque conflagret."},
+      {"id": "tomas-dez-mandamentos-pr12-16-ira-na-palavra", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Colações sobre os dez mandamentos (Collationes in decem praeceptis)", "passagem": "Sobre o mandamento «Não matarás» (a ira, com Pr 12,16) (Corpus Thomisticum (texto digital de R. Busa sobre as edições impressas); comenta o texto da Vulgata)", "texto": "Em quarto lugar, quem se irou deve cuidar para que a ira não passe à palavra. Diz Pr 12,16: «O insensato mostra logo a sua irritação.» E pode mostrá-la de dois modos: injuriando e falando com soberba. Sobre o primeiro diz o Senhor: «Quem disser a seu irmão: louco, será réu do fogo do inferno» (Mt 5,22).", "link": "https://www.corpusthomisticum.org/cac.html", "original": "Quarto cavere debet ne procedat in verbo. Prov. XII, 16: fatuus statim indicat iram suam. Et potest indicare duobus modis; iniuriando scilicet, et superbe loquendo. Quantum ad primum dicit dominus, Matth. V, 22: qui dixerit fratri suo, fatue, reus erit Gehennae ignis."}
+     ]
+    },
+    {
+     "id": "nenhum-mal",
+     "titulo": "«Nenhum mal acontece ao justo»: o que as penas não lhe tiram",
+     "versiculos": [21],
+     "itens": [
+      {"id": "bernardo-diversis-103-justo-nao-se-entristece", "autor": "São Bernardo de Claraval", "sobre": "abade cisterciense (1090–1153), Doutor da Igreja", "obra": "Sermões sobre diversos temas (Sermones de diversis)", "passagem": "Sermão 103 (PL 183, 729)", "texto": "Duas coisas a justiça dará ao homem: uma, fazer o que deve; outra, sofrer o que deve, de modo que, se não fez o bem que devia, sofra o mal que mereceu. […] Ora, o homem justo não só não tem horror a essa pena, mas até a recebe de boa vontade, porque crê firmemente que por ela são purificados os pecados da vida passada. Por isso está escrito: «Nada do que acontecer ao justo o entristecerá.»", "link": "https://mlat.uzh.ch/browser/cps_2.BerCla.SeDeDi2", "original": "Duo quippe praestabit ei justitia: unum, ut faciat quod debet; alterum, ut patiatur quod debet: scilicet, ut si bonum non fecerit quod debuit, malum quod meruit patiatur. [...] Hanc autem poenam non solum vir justus non horret, verum etiam libenter excipit, dum per eam praeteritae vitae peccata purgari fideliter credit. Hinc enim scriptum est: Non contristabit justum quidquid ei acciderit."},
+      {"id": "tomas-sl54-pr12-21-tristeza-do-justo", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário aos Salmos (Super Psalmos)", "passagem": "Super Psalmo 54, n. 3 (sobre Sl 54,3, com Pr 12,21) (Corpus Thomisticum (texto digital de R. Busa sobre as edições impressas); comenta o texto da Vulgata)", "texto": "Diz Pr 12 que nada do que acontece ao justo o entristece. […] O justo não se entristece com a tristeza do mundo, que leva à morte, mas com a tristeza da penitência, que é segundo Deus.", "link": "https://www.corpusthomisticum.org/cps52.html", "original": "Sed contra Prov. XII: non contristabit iustum quicquid ei acciderit. Dicendum quod non contristatur iustus tristitia saeculi quae mortem intentat, sed tristitia poenitentiae quae est secundum Deum."}
+     ]
+    },
+    {
+     "id": "boa-palavra",
+     "titulo": "«A ansiedade abate o coração, mas uma boa palavra o alegra»",
+     "versiculos": [25],
+     "itens": [
+      {"id": "beda-prov-12-25-palavra-da-reconciliacao", "autor": "São Beda, o Venerável", "sobre": "monge (c. 673–735), Doutor da Igreja", "obra": "Exposição alegórica sobre as Parábolas de Salomão (Super Parabolas Salomonis allegorica expositio)", "passagem": "Livro II, sobre Pr 12,25 (PL 91, 977)", "texto": "«A tristeza no coração do homem o abate.» É preciso, de fato, que primeiro a dor da penitência humilhe o pecador para o seu bem, e que depois, pelo juízo do sacerdote, o alegre a palavra da reconciliação concedida.", "link": "https://archive.org/details/bim_early-english-books-1641-1700_1850_91/page/n490", "original": "Moeror in corde viri humiliavit illum, etc. Quia nimirum necesse est ut prius peccatorem moeror poenitentiae salubriter humiliet, et ita postmodum per judicium sacerdotis, sermo datae reconciliationis laetificet."},
+      {"id": "lapide-pr12-25-boa-palavra", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário aos Provérbios de Salomão (Commentaria in Proverbia Salomonis)", "passagem": "Comentário a Pr 12,25, p. 256 (Commentaria in Sacram Scripturam, t. III, ed. Viviès (Paris, 1854), lido na imagem da página (archive.org, bub_gb_c_zard4mK88C); abreviaturas e ligaduras desfeitas)", "texto": "A preocupação, e a angústia e a tristeza que dela nascem, abatem o coração e o ânimo mesmo do homem forte e magnânimo, derrubam-no e como que o lançam numa cova de desânimo, desconfiança e desespero; mas a boa palavra, isto é, suave, amável e alegre, levanta-o para a esperança de dias melhores, anima-o, alegra-o e lhe dá vida.", "link": "https://archive.org/details/bub_gb_c_zard4mK88C/page/n258/mode/1up", "original": "Sollicitudo, indeque angor et mœror, viri, quantumvis fortis et magnanimi, cor animumque deiicit, sternit et quasi in foveam pusillanimitatis, diffidentiæ et desperationis præcipitat: at sermo bonus, id est suavis, iucundus, hilaris, illud in spem melioris fortunæ erigit, animat, lætificat, vivificat."}
+     ]
+    }
+   ]
+  }
+ }
+}
