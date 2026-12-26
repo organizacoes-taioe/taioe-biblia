@@ -1,0 +1,52 @@
+{
+ "livro": "proverbios",
+ "cap": 30,
+ "estado": "em preparo",
+ "atualizado": "2026-12-26",
+ "trechos": [
+  {"id": "1", "titulo": "Palavras de Agur", "de": 1},
+  {"id": "2", "titulo": "Provérbios numéricos", "de": 15}
+ ],
+ "texto": [
+  {"s": "Palavras de Agur"},
+  {"v": 1, "l": ["Palavras de Agur, filho de Jaqué, de Massa.", "Oráculo deste homem a Itiel,", "a Itiel e a Ucal."]},
+  {"v": 2, "l": ["Sou o mais estúpido dos homens,", "não tenho a inteligência de um homem;"], "np": 1},
+  {"v": 3, "l": ["não aprendi a sabedoria", "nem conheço a ciência do Santo."], "np": 1},
+  {"v": 4, "l": ["Quem subiu ao céu e desceu?", "Quem recolheu o vento nas mãos?", "Quem envolveu as águas num manto?", "Quem firmou todos os confins da terra?", "Qual é o seu nome, e o nome do seu filho, se é que o sabes?"], "np": 1},
+  {"v": 5, "l": ["Toda palavra de Deus é provada no fogo;", "ele é um escudo para os que nele se refugiam."], "np": 1},
+  {"v": 6, "l": ["Não acrescentes nada às suas palavras,", "para que ele não te repreenda e sejas achado mentiroso."], "np": 1},
+  {"v": 7, "l": ["Duas coisas te peço,", "não me recuses antes que eu morra:"], "np": 1},
+  {"v": 8, "l": ["afasta de mim a falsidade e a mentira;", "não me dês nem pobreza nem riqueza;", "dá-me o pão de que preciso,"], "np": 1},
+  {"v": 9, "l": ["para que, farto, eu não te renegue", "e diga: Quem é o Senhor?,", "nem, empobrecido, eu roube", "e profane o nome do meu Deus."], "np": 1},
+  {"v": 10, "l": ["Não calunies o escravo diante do seu senhor,", "para que ele não te amaldiçoe, e tenhas de pagar por isso."], "np": 1},
+  {"v": 11, "l": ["Há gente que amaldiçoa o pai", "e não abençoa a mãe;"], "np": 1},
+  {"v": 12, "l": ["gente que se julga pura", "e não está lavada da sua imundície;"], "np": 1},
+  {"v": 13, "l": ["gente de olhar tão altivo,", "de pálpebras tão levantadas!"], "np": 1},
+  {"v": 14, "l": ["gente cujos dentes são espadas", "e cujas mandíbulas são facas,", "para devorar os pobres da terra", "e os necessitados do meio dos homens."], "np": 1},
+  {"s": "Provérbios numéricos"},
+  {"v": 15, "l": ["A sanguessuga tem duas filhas:", "Dá! Dá!", "Há três coisas que nunca se fartam,", "e quatro que nunca dizem: Basta!"]},
+  {"v": 16, "l": ["a morada dos mortos, o ventre estéril,", "a terra que nunca se farta de água,", "e o fogo, que nunca diz: Basta!"], "np": 1},
+  {"v": 17, "l": ["O olho que zomba do pai", "e despreza a obediência à mãe,", "os corvos da torrente o arrancarão,", "e os filhotes da águia o comerão."], "np": 1},
+  {"v": 18, "l": ["Há três coisas que me ultrapassam,", "e quatro que não compreendo:"], "np": 1},
+  {"v": 19, "l": ["o caminho da águia no céu,", "o caminho da serpente sobre a rocha,", "o caminho do navio no meio do mar", "e o caminho do homem com a jovem."], "np": 1},
+  {"v": 20, "l": ["Assim é o caminho da mulher adúltera:", "come, limpa a boca", "e diz: Não fiz mal nenhum."], "np": 1},
+  {"v": 21, "l": ["Por três coisas a terra estremece,", "e há quatro que ela não pode suportar:"], "np": 1},
+  {"v": 22, "l": ["o escravo que chega a reinar,", "o insensato que se farta de pão,"], "np": 1},
+  {"v": 23, "l": ["a mulher desprezada que encontra marido,", "e a serva que toma o lugar da sua senhora."], "np": 1},
+  {"v": 24, "l": ["Há quatro seres pequenos na terra,", "mas são mais sábios que os sábios:"], "np": 1},
+  {"v": 25, "l": ["as formigas, povo sem força,", "que no verão preparam o seu alimento;"], "np": 1},
+  {"v": 26, "l": ["os damões, povo sem poder,", "que fazem a sua casa nos rochedos;"], "np": 1},
+  {"v": 27, "l": ["os gafanhotos, que não têm rei", "e, no entanto, avançam todos em bandos;"], "np": 1},
+  {"v": 28, "l": ["a lagartixa, que se pode pegar com as mãos,", "e, no entanto, vive nos palácios dos reis."], "np": 1},
+  {"v": 29, "l": ["Há três seres de passo imponente,", "e quatro de andar majestoso:"], "np": 1},
+  {"v": 30, "l": ["o leão, o mais forte dos animais,", "que não recua diante de nada;"], "np": 1},
+  {"v": 31, "l": ["o galo de passo firme, o bode,", "e o rei à frente do seu povo."], "np": 1},
+  {"v": 32, "l": ["Se foste insensato exaltando-te,", "ou se tramaste o mal, põe a mão sobre a boca."], "np": 1},
+  {"v": 33, "l": ["Pois espremendo o leite se tira a manteiga,", "espremendo o nariz se tira sangue,", "e espremendo a ira se tira a contenda."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Massa", "texto": "Tribo do norte da Arábia, descendente de Ismael.", "origem": "revista do projeto antigo: sem a variante"},
+  {"id": "n02", "v": 26, "apos": "damões", "texto": "Pequenos animais das pedras, parecidos com coelhos.", "origem": "nova: como Lv 11,5; primeira vez no livro"}
+ ],
+ "comentarios": {}
+}

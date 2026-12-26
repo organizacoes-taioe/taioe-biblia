@@ -1,0 +1,44 @@
+{
+ "livro": "proverbios",
+ "cap": 29,
+ "estado": "em preparo",
+ "atualizado": "2026-12-26",
+ "trechos": [
+  {"id": "1", "titulo": "O povo sem visão", "de": 1}
+ ],
+ "texto": [
+  {"s": "O povo sem visão"},
+  {"v": 1, "l": ["O homem que endurece a cerviz diante das repreensões", "será despedaçado de repente, sem remédio."]},
+  {"v": 2, "l": ["Quando os justos se multiplicam, o povo se alegra;", "quando o ímpio governa, o povo geme."], "np": 1},
+  {"v": 3, "l": ["Quem ama a sabedoria alegra o pai,", "mas quem frequenta prostitutas dissipa os bens."], "np": 1},
+  {"v": 4, "l": ["O rei firma a terra pelo direito,", "mas quem aceita subornos a arruína."], "np": 1},
+  {"v": 5, "l": ["O homem que lisonjeia o seu próximo", "estende uma rede diante dos seus passos."], "np": 1},
+  {"v": 6, "l": ["No pecado do homem mau há uma armadilha,", "mas o justo canta e se alegra."], "np": 1},
+  {"v": 7, "l": ["O justo conhece a causa dos pobres,", "mas o ímpio nada entende."], "np": 1},
+  {"v": 8, "l": ["Os zombadores incendeiam a cidade,", "mas os sábios acalmam a ira."], "np": 1},
+  {"v": 9, "l": ["Quando o sábio entra em litígio com o insensato,", "este se irrita ou ri, e não há sossego."], "np": 1},
+  {"v": 10, "l": ["Os homens sanguinários odeiam o íntegro,", "mas os retos cuidam da sua vida."], "np": 1},
+  {"v": 11, "l": ["O insensato dá vazão a toda a sua ira,", "mas o sábio a contém e a acalma."], "np": 1},
+  {"v": 12, "l": ["Se um governante dá ouvidos à mentira,", "todos os seus servidores serão ímpios."], "np": 1},
+  {"v": 13, "l": ["O pobre e o opressor se encontram:", "o Senhor dá a luz dos olhos a ambos."], "np": 1},
+  {"v": 14, "l": ["O rei que julga os pobres com fidelidade", "terá o seu trono firme para sempre."], "np": 1},
+  {"v": 15, "l": ["A vara e a repreensão dão sabedoria,", "mas o menino entregue a si mesmo envergonha a mãe."], "np": 1},
+  {"v": 16, "l": ["Quando os ímpios se multiplicam, multiplica-se o crime,", "mas os justos verão a sua queda."], "np": 1},
+  {"v": 17, "l": ["Corrige o teu filho, e ele te dará descanso", "e encherá de alegria a tua alma."], "np": 1},
+  {"v": 18, "l": ["Quando não há visão, o povo fica sem freio;", "mas feliz quem guarda a lei!"], "np": 1},
+  {"v": 19, "l": ["O escravo não se corrige só com palavras:", "ainda que entenda, não obedece."], "np": 1},
+  {"v": 20, "l": ["Vês um homem precipitado no falar?", "Há mais esperança para o insensato do que para ele."], "np": 1},
+  {"v": 21, "l": ["Quem mima o seu escravo desde a infância", "acabará por tê-lo como ingrato."], "np": 1},
+  {"v": 22, "l": ["O homem irascível provoca contendas,", "e o colérico multiplica as faltas."], "np": 1},
+  {"v": 23, "l": ["O orgulho do homem o rebaixa,", "mas o humilde de espírito alcançará a glória."], "np": 1},
+  {"v": 24, "l": ["Quem reparte com o ladrão odeia a si mesmo:", "ouve a maldição e não denuncia nada."], "np": 1},
+  {"v": 25, "l": ["O medo dos homens arma uma cilada,", "mas quem confia no Senhor está seguro."], "np": 1},
+  {"v": 26, "l": ["Muitos buscam o favor do governante,", "mas é do Senhor que vem o direito de cada um."], "np": 1},
+  {"v": 27, "l": ["O homem injusto é abominação para os justos,", "e o de conduta reta é abominação para o ímpio."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 18, "apos": "visão", "texto": "A visão é a palavra que Deus comunica pelos profetas.", "origem": "revista do projeto antigo"},
+  {"id": "n02", "v": 24, "apos": "maldição", "texto": "Era lançada em público contra quem soubesse de um crime e não o denunciasse.", "origem": "revista do projeto antigo"}
+ ],
+ "comentarios": {}
+}
