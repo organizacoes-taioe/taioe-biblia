@@ -9,7 +9,7 @@ quatro grupos (Gregório Magno; latinos corridos; gregos e orientais; passagens 
 - **Scripts**: `pesquisa/ferramentas/base/jo-{lat,gregos,ori,mod}-*.py`. Módulos: `_jo_comum.py` (Nova Vulgata «Liber Iob», LXX `Job`,
   gravação; sem `KW_LAT`: corta-se pelo lema), `jo-lat-comum.py`, `jo-lat-gregorio-comum.py`, `jo-gregos-comum.py`, `jo-mod-comum.py`.
   Refazer tudo: `jo-tudo.py` (não rodado inteiro; cada script rodou sozinho em 2026-12-23).
-- **Numeração**: nossa = NV = hebraico; Vg 40,20–41,25 = hebr. 40,25–41,26; a LXX é mais curta. Os cortes automáticos (lema da NV,
+- **Numeração**: nossa = NV = hebraico; Vg 40,20–41,25 = hebr. 40,25–41,26, e já antes nossos 40,1-5 = Vg 39,31-35 e 40,6-24 = Vg 40,1-19; a LXX é mais curta. Os cortes automáticos (lema da NV,
   pontuação na LXX) são quase todos **aproximados** (campo «Cobre»): conferir na fonte antes de citar.
 - **Principais**: Gregório, *Moralia* (os 42, por lema; o maior volume); Tomás, *Expositio*; Filipe Presbítero; Glosa com Lira;
   Dionísio; Caetano; Pineda; Bruno de Segni; Crisóstomo, *Commentarius* (sem o 41); Olimpiodoro (os 42); Dídimo (1–16); Efrém.

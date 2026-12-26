@@ -9,7 +9,10 @@
     7
    ],
    "itens": [
-    "olimpiodoro-comm-jo-36-5-7-deus-nao-abandona",
+    {
+     "id": "olimpiodoro-comm-jo-36-5-7-deus-nao-abandona",
+     "texto": "«Sabe que o Senhor de modo algum rejeitará o inocente.» Fica, pois, sabendo que Deus nunca abandona, fora do seu cuidado, quem vive na inocência. [...] Ao punir os ímpios segundo os seus justos juízos, Deus socorre os pobres que sofrem injustiça. [...] É semelhante ao que está nos Salmos: «Os olhos do Senhor estão sobre os justos, e os seus ouvidos atentos ao seu clamor.»"
+    },
     "antonio-sermao-paulo-job-36-5-6-justica-aos-pobres"
    ]
   },
@@ -25,7 +28,10 @@
    ],
    "itens": [
     "gregorio-moralia-26-31-jo-36-10-aflicao-que-corrige",
-    "tomas-iob-36-9-12-deus-fala-ao-aflito-na-pena"
+    {
+     "id": "tomas-iob-36-9-12-deus-fala-ao-aflito-na-pena",
+     "texto": "Em terceiro lugar, mesmo que tenham sido castigados por causa dos pecados, Deus tem misericórdia deles se quiserem arrepender-se; por isso acrescenta: «Mas, se estão presos com cadeias», isto é, postos no cárcere, «e amarrados pelas cordas da aflição», isto é, se, postos no cárcere, sofrem a pobreza, que é como um laço pelo qual os homens ficam atados, de modo que não podem cumprir as suas obras, e ainda são oprimidos por muitas misérias. E, estando eles assim na miséria, Deus lhes dá primeiro este benefício: faz que reconheçam os pecados passados pelos quais foram castigados; por isso diz: «ele lhes mostra o que fizeram», isto é, fará que conheçam como injustas as suas obras, e as suas transgressões, e em que pecaram. […] E não só os faz conhecer os pecados passados, mas lhes mostra também que são punidos por causa deles, e por isso diz: «Abre-lhes o ouvido», isto é, faz que entendam que Deus lhes fala ao puni-los, a saber, que são punidos pelos seus pecados; e acrescenta: «à correção», como quem diz: fará que reconheçam que Deus os castigou para corrigi-los. Além disso, persuade-os a arrepender-se: «e lhes diz», interiormente ou por um admoestador exterior, «que se convertam da iniquidade», arrependendo-se dos pecados antigos. E mostra o fruto do arrependimento: «Se ouvirem», propondo-o no coração, «e o servirem», cumprindo-o na obra, serão reconduzidos ao estado anterior e assim «terminarão os seus dias na felicidade e os seus anos nas delícias»; «mas, se não ouvirem», isto é, se não obedecerem à inspiração interior para se arrependerem, «atravessarão o canal da morte» e «perecerão», isto é, serão destruídos, «por falta de entendimento»."
+    }
    ]
   },
   {
@@ -37,8 +43,14 @@
    ],
    "itens": [
     "bruno-segni-expositio-in-iob-36-15-tribulacao-abre-ouvido",
-    "luis-leon-job-36-15-16-a-tribulacao-e-mestra",
-    "antonio-sermao-job-36-16-a-mesa-da-penitencia"
+    {
+     "id": "luis-leon-job-36-15-16-a-tribulacao-e-mestra",
+     "texto": "Estes são os que não dão ouvidos a Deus. Mas, dos que o ouvem, diz: «Ele salva o aflito da sua angústia e, na tribulação, lhe abre o ouvido.» Abrirá o ouvido porque os fará ouvir e entender, e isto na tribulação, que, como dissemos, é excelente mestra. [...] E, livrando-te dela, que mais? Fará que passes, diz, a uma largueza sem fundo debaixo dela, isto é, a um abismo de largueza, ou, como poderíamos dizer, a uma largueza sem chão nem limite. Porque a largueza que Deus faz, quando lhe apraz, na alma é um espaço infinito e uma plenitude que não se compara."
+    },
+    {
+     "id": "antonio-sermao-job-36-16-a-mesa-da-penitencia",
+     "texto": "Nota que a mesa é tríplice, e em cada uma há um alimento próprio. A primeira, a da doutrina, de que se diz: «Preparaste a mesa diante de mim, contra os que me atribulam» (Sl 22,5), isto é, os hereges. A segunda, a da penitência, de que diz Jó 36: «A tua mesa estará cheia de iguarias.» Feliz aquela penitência que tem a plenitude das iguarias, isto é, da caridade fraterna. A terceira, a da Eucaristia, da qual diz o Apóstolo: «Não podeis participar da mesa de Cristo e da mesa dos demônios» (cf. 1Cor 10,21). Na primeira há refeição, a saber, a palavra de vida; na segunda, gemidos e lágrimas; na terceira, a carne e o sangue de Cristo."
+    }
    ]
   }
  ],
@@ -66,7 +78,10 @@
    "itens": [
     "gregorio-moralia-27-6-9-jo-36-26-deus-excede-o-saber",
     "tomas-iob-36-26-deus-vence-o-nosso-saber",
-    "catecismo-223-job-36-26-deus-e-grande-demais"
+    {
+     "id": "catecismo-223-job-36-26-deus-e-grande-demais",
+     "texto": "Crer em Deus, o Único, e amá-lo com todo o nosso ser, tem consequências imensas para toda a nossa vida: […] é conhecer a grandeza e a majestade de Deus: «Deus é grande demais para que o possamos conhecer» (Jó 36,26). É por isso que Deus deve ser «o primeiro a ser servido»."
+    }
    ]
   },
   {
@@ -80,7 +95,10 @@
     31
    ],
    "itens": [
-    "luis-leon-job-36-26-29-a-grandeza-que-nao-se-alcanca",
+    {
+     "id": "luis-leon-job-36-26-29-a-grandeza-que-nao-se-alcanca",
+     "texto": "E se nisto que conhecemos ninguém entende os intentos de Deus, nem o artifício com que o compôs, nem as causas de ser e de não ser que lhe deu, que loucura é querer alcançar os seus segredos! Por isso diz: «Deus é grande, e não o conhecemos; o número dos seus anos é insondável.» É como se dissesse: daqui podes colher que Deus vence o nosso saber, e que ele não seria grande como é, mas limitado e pequeno, se pudesse ser entendido pelo nosso engenho estreito, e que seria pouco o seu saber, se, no que faz, alcançássemos sempre os fins que ele tem. [...] Porque, assim como Deus ora suspende a chuva, ora a envia em grande abundância, e não sabemos a razão que o move a uma coisa ou a outra; como ora cobre o céu de nuvens, ora o descobre puro e sereno, e não sabemos a causa nem da serenidade nem do nublado; e como ora troveja e lança raios, e não sabemos por quê; assim também os dias e a vida do homem os governa Deus com sucessos diferentes, uns prósperos, outros adversos, uns claros, outros turvos e tristes, e alguns mortais e de última calamidade, e não há que lhe pedir contas nem alcançar o que faz, como nas outras coisas não se alcança."
+    },
     "granada-simbolo-job-36-31-a-chuva-que-julga-os-povos"
    ]
   }
