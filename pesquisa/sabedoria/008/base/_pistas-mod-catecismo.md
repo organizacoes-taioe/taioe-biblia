@@ -1,0 +1,5 @@
+# Pistas (mod-catecismo)
+
+- Catecismo cita Sb 8, 1 (««Deus guarda e governa, pela sua Providência, tudo quanto criou, "atingindo com força dum extremo ao outro e dispondo tudo suavemente" (Sb 8, 1). Porque "tudo está nu e patente a seus olhos" (Heb 4, 13), mesmo aquilo que…») — https://www.vatican.va/archive/cathechism_po/index_new/p1s2c1_198-421_po.html
+- Catecismo n.º 1805 cita Sb 8, 7 («1805. Há quatro virtudes que desempenham um papel de charneira. Por isso, se chamam «cardeais»; todas as outras se agrupam em torno delas. São: a prudência, a justiça, a fortaleza e a temperança. «Se alguém ama a justiça…») — https://www.vatican.va/archive/cathechism_po/index_new/p3s1cap1_1699-1876_po.html
+- Catecismo cita Sb 8, 2 (««Com efeito, a Sabedoria é um sopro do poder de Deus, efusão pura da glória do Omnipotente; por isso, nenhum elemento impuro a pode atingir. Ela é o esplendor da luz eterna, límpido espelho da actividade de Deus, imagem …») — https://www.vatican.va/archive/cathechism_po/index_new/p3s2cap2_2196-2557_po.html

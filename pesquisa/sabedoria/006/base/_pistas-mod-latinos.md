@@ -1,0 +1,26 @@
+# Pistas (mod-latinos)
+
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0646C (cc 7170): frase «potentes autem potenter tormenta»
+- Hieronymus Stridonensis, Commentaria in Joelem, col. 0965B (cc 7177): frase «potentes potenter tormenta»
+- Hieronymus Stridonensis, Commentaria in Sophoniam, col. 1379A (cc 7180): frase «potentes autem potenter tormenta»
+- Hieronymus Stridonensis, Commentaria in Epistolam ad Titum, col. 0565D (cc 7189): frase «potentes potenter tormenta»
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0155C (cc 21347): frase «potentes potenter tormenta»
+- Hieronymus Stridonensis, Commentaria in Osee, col. 0920C (cc 21350): frase «potentes potenter tormenta»
+- Beda, Hexaemeron, col. 0064D (cc 8466): citação «Sap. VI, 15», SÓ pela abreviatura (texto não confere)
+- Innocentius III, De contemptu mundi, col. 0740B (cc 11822): citação «Sap. VI», confirmada pelo texto
+- Herveus Burgidolensis, Commentaria in epistolas Pauli, col. 1141D (cc 11182): citação «Sap. VI», confirmada pelo texto
+- Adamus Scotus, De ordine habitu et professione canonicorum ordinis Praemonstratensis, col. 0576C (cc 11568): citação «Sap. VI, 7», confirmada pelo texto
+- Philippus de Harveng, Epistolae, col. 0108D (cc 11637): citação «Sap. VI», confirmada pelo texto
+- Isaac de Stella, Sermones, col. 1836B (cc 11493): citação «Sap. VI», confirmada pelo texto
+- Philippus de Harveng, De institutione clericorum, col. 0714B (cc 11634): citação «Sap. VI» (nota de Migne), confirmada pelo texto
+- Hildebertus Cenomanensis, Sermones, col. 0353A (cc 10940): citação «Sap. VI, 13» (nota de Migne), confirmada pelo texto
+- Petrus Damianus, De sancta simplicitate scientiae inflanti anteponenda, col. 0701D (cc 10106): citação «Sap. VI», confirmada pelo texto
+- Auctor incertus, In feria II Paschatis, col. 0968B (cc 11296): citação «Sap. VI, 14», confirmada pelo texto
+- Guigo V prior Carthusiae, Epistola, col. 0339D (cc 11320): citação «Sap. VI, 14», confirmada pelo texto
+- Guigo II prior Carthusiae, De quadripertito exercitio cellae, col. 0846C (cc 10488): citação «Sap. VI, 17», confirmada pelo texto
+- Adamus Scotus, Sermones, col. 0165A (cc 11573): citação «Sap. VI, 17», confirmada pelo texto (+50 não listadas)
+- Lucifer Calaritanus, Pro S. Athanasio (cc 6935, col. 0862B): frase «exiguo enim conceditur misericordia» — só pista (fora da comunhão; não vai ao site)
+- Lucifer Calaritanus, Pro S. Athanasio (cc 6935, col. 0863A): citação «Sap. VI, 10», SÓ pela abreviatura (texto não confere) — só pista (fora da comunhão; não vai ao site)
+- Vigilius Tapsensis, Contra Marivadum Arianum (cc 7736, col. 0425C): texto da Sabedoria citado (6+ palavras) — só pista (fora da comunhão; não vai ao site)
+- Lucifer Calaritanus, De sancto Athanasio [CSEL] (cc 14926, col. 123): frase «exiguo enim conceditur misericordia» — só pista (fora da comunhão; não vai ao site)
+- Lucifer Calaritanus, De sancto Athanasio [CSEL] (cc 14926, col. 123): citação «Sap. 6, 1», SÓ pela abreviatura (texto não confere) — só pista (fora da comunhão; não vai ao site)

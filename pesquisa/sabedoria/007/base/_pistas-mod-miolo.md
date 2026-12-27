@@ -1,0 +1,31 @@
+# Pistas (mod-miolo)
+
+- Gregorius I, Homiliae in Evangelia, PL col. 1282D (cc 8053); Sb 7,27; achado por citação «Sap. VII, 27» (nota de Migne), confirmada pelo texto
+- Ambrosius Mediolanensis, De Spiritu Sancto, PL col. 0732C (cc 6967); Sb 7,23; achado por citação «Sap. VII, 23», confirmada pelo texto
+- Ambrosius Mediolanensis, De officiis ministrorum, PL col. 0120A (cc 6974); Sb 7,22; achado por citação «Sap. VII, 22», confirmada pelo texto
+- Ambrosius Mediolanensis, Epistolarum classis II, PL col. 1221C (cc 6979); Sb 7,22; achado por citação «Sap. VII, 22», confirmada pelo texto
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, PL col. 1324C (cc 6966); Sb 7,16; achado por citação «Sap. VII, 17», confirmada pelo texto
+- Alcuinus, Epistolae, PL col. 0235A (cc 8679); Sb 7,8; achado por citação «Sap. VII, 8», confirmada pelo texto
+- Auctor incertus, Sermones, PL col. 1151D (cc 11103); Sb 7,22; achado por citação «Sap. VII», confirmada pelo texto
+- Auctor incertus (Augustinus Hipponensis?), Breviarium in Psalmos, PL col. 0963C (cc 7183); Sb 7,15; achado por citação «Sap. VII», confirmada pelo texto
+- Guigo II prior Carthusiae, De quadripertito exercitio cellae, PL col. 0848A (cc 10488); Sb 7,17; achado por citação «Sap. VII, 17», confirmada pelo texto
+- Haymo Halberstatensis, Homiliae, PL col. 0020C (cc 9086); Sb 7,20; achado por citação «Sap. VII», confirmada pelo texto
+- Petrus Damianus, Epistolae, PL col. 0371D (cc 10045); Sb 7,12; achado por citação «Sap. VII» (nota de Migne), confirmada pelo texto
+- Petrus Lombardus, Commentaria in Psalmos, PL col. 1077B (cc 11455); Sb 7,17; achado por citação «Sap. VII», confirmada pelo texto
+- Petrus Lombardus, Commentaria in Psalmos, PL col. 1143B (cc 11455); Sb 7,15; achado por citação «Sap. VII», confirmada pelo texto
+- Rupertus Tuitiensis, De divinis officiis, PL col. 0299A (cc 10897); Sb 7,21; achado por citação «Sap. VII», confirmada pelo texto
+- Augustinus Hipponensis, Contra Julianum, PL col. 0821 (cc 7470); Sb 7,28; achado por citação «Sap. VII, 28», confirmada pelo texto
+- Augustinus Hipponensis, De bono viduitatis [CSEL], col. 332 (cc 14870); Sb 7,16; achado por citação «Sap. 7, 16», SÓ pela abreviatura (texto não confere)
+- Augustinus Hipponensis, De civitate Dei, PL col. 0327 (cc 21364); Sb 7,22; achado por citação «Sap. VII, 22», confirmada pelo texto
+- Augustinus Hipponensis, De dono perseverantiae, PL col. 1016 (cc 7494); Sb 7,15; achado por citação «Sap. VII, 16», confirmada pelo texto
+- Augustinus Hipponensis, Enarrationes in Psalmos, PL col. 0969 (cc 7329); Sb 7,23; achado por citação «Sap. VII, 24», confirmada pelo texto
+- Augustinus Hipponensis, Epistulae 185-270 [CSEL], col. 87 (cc 14954); Sb 7,24; achado por citação «Sap. 7, 24», SÓ pela abreviatura (texto não confere)
+- Augustinus Hipponensis, Opus imperfectum contra secundam responsionem Juliani, PL col. 1565 (cc 7495); Sb 7,23; achado por citação «Sap. VII, 22», confirmada pelo texto
+- Augustinus Hipponensis, Sermones de Scripturis, PL col. 0667 (cc 7334); Sb 7,26; achado por citação «Sap. VII, 26», confirmada pelo texto
+- Bernardus Claraevallensis, In capite jejunii, PL col. 0173D (cc 11226); Sb 7,23; achado por citação «Sap. VII, 22», confirmada pelo texto
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, PL col. 1180D (cc 11258); Sb 7,30; achado por citação «Sap. VII, 30», confirmada pelo texto
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, PL col. 1193D (cc 11258); Sb 7,26; achado por citação «Sap. VII, 26», confirmada pelo texto
+- Origenes, Translatio homiliarum in visiones Isaiae, PL col. 0925D (cc 7172); Sb 7,22; achado por citação «Sap. VII», confirmada pelo texto
+- Hieronymus Stridonensis, Commentaria in Epistolam ad Ephesios, PL col. 0480B (cc 7186); Sb 7,21; achado por citação «Sap. VII, 21», SÓ pela abreviatura (texto não confere)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, PL col. 0133C (cc 21347); Sb 7,22; achado por citação «Sap. VII» (nota de Migne), confirmada pelo texto
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 432 (cc 14951); Sb 7,9; achado por citação «Sap. 7, 9», SÓ pela abreviatura (texto não confere)

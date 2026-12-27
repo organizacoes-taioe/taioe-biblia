@@ -1,0 +1,33 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1846 (cc 21385): frase «erravimus a via veritatis»
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0284 (cc 7329): frase «quid nobis profuit superbia»
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0390 (cc 7329): frase «quid nobis profuit superbia»
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0617 (cc 7329): frase «quid nobis profuit superbia»
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0621 (cc 7329): frase «quid nobis profuit superbia»
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0946 (cc 7329): frase «quid nobis profuit superbia»
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1098 (cc 21385): frase «quid nobis profuit superbia»
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1302 (cc 21385): frase «quid nobis profuit superbia»
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1470 (cc 21385): frase «quid nobis profuit superbia»
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1751 (cc 21385): frase «quid nobis profuit superbia»
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0947 (cc 7329): citação «Sap. V, 3», SÓ pela abreviatura (texto não confere)
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0965 (cc 7329): citação «Sap. V, 3», SÓ pela abreviatura (texto não confere)
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0266B (cc 21404): citação «Sap. V, 8», confirmada pelo texto
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0659B (cc 21404): citação «Sap. V, 8», confirmada pelo texto
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0916B (cc 21404): frase «quid nobis profuit superbia»
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0917A (cc 21404): citação «Sap. V, 8», SÓ pela abreviatura (texto não confere)
+- Gerhohus Reicherspergensis, Commentarius aureus in Psalmos et cantica ferialia, col. 1801B (cc 11469): citação «Sap. V, 2», confirmada pelo texto
+- Rupertus Tuitiensis, Commentaria in Joannem, col. 0726D (cc 10883): citação «Sap. V», confirmada pelo texto
+- Innocentius III, De contemptu mundi, col. 0739A (cc 11822): citação «Sap. V», confirmada pelo texto
+- Innocentius III, Mysteria evangelicae legis et sacramenti eucharistiae, col. 0905A (cc 11831): citação «Sap. V», confirmada pelo texto
+- Bruno Carthusianorum, Expositio in Psalmos, col. 0930D (cc 10473): citação «Sap. V, 4», confirmada pelo texto
+- Radulfus Ardens, Homiliae, col. 1847B (cc 10558): citação «Sap. V», confirmada pelo texto
+- Herveus Burgidolensis, Commentaria in Isaiam, col. 0365C (cc 11181): citação «Sap. V, 6», confirmada pelo texto
+- Adamus Scotus, Sermones, col. 0204A (cc 11573): citação «Sap. V, 5», confirmada pelo texto
+- Haymo Halberstatensis, Homiliae, col. 0018A (cc 9086): citação «Sap. V», confirmada pelo texto
+- Haymo Halberstatensis, Homiliae, col. 0593D (cc 9086): citação «Sap. V», confirmada pelo texto
+- Paschasius Radbertus, In Lamentationes Jeremiae, col. 1076D (cc 9116): citação «Sap. V», confirmada pelo texto
+- Hildebertus Cenomanensis, Sermones, col. 0717C (cc 10940): citação «Sap. V, 6», confirmada pelo texto (+64 não listadas)
+- Lucifer Calaritanus, Pro S. Athanasio (cc 6935, col. 0862A): frase «erravimus a via veritatis» — só pista (fora da comunhão; não vai ao site)
+- Lucifer Calaritanus, De sancto Athanasio [CSEL] (cc 14926, col. 122): frase «errauimus a uia ueritatis» — só pista (fora da comunhão; não vai ao site)
+- Lucifer Calaritanus, De sancto Athanasio [CSEL] (cc 14926, col. 122): citação «Sap. 5, 1», SÓ pela abreviatura (texto não confere) — só pista (fora da comunhão; não vai ao site)

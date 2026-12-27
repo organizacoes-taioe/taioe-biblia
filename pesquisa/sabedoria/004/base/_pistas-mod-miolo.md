@@ -1,0 +1,31 @@
+# Pistas (mod-miolo)
+
+- Gregorius I, Dialogi, PL col. 0356B (cc 8063); Sb 4,8; achado por citação «Sap. IV, 7», confirmada pelo texto
+- Horologium Sapientiae (ed. J. Strange); achado por «Sapient. 4, 16»] — https://archive.org/details/HorologiumSapientiaeStrange
+- Ambrosius Mediolanensis, De Cain et Abel, PL col. 0321C (cc 6948); Sb 4,8; achado por citação «Sap. IV, 8», SÓ pela abreviatura (texto não confere)
+- Ambrosius Mediolanensis, De obitu Valentiniani consolatio, PL col. 1374C (cc 6973); Sb 4,7; achado por citação «Sapient. IV, 7», SÓ pela abreviatura (texto não confere)
+- Ambrosius Mediolanensis, Epistolarum classis I, PL col. 0960C (cc 21400); Sb 4,8; achado por citação «Sap. IV, 8», SÓ pela abreviatura (texto não confere)
+- Aelredus Rievallensis, Sermones de tempore, PL col. 0321B (cc 11501); Sb 4,1; achado por citação «Sap. IV», confirmada pelo texto
+- Alcuinus, Epistolae, PL col. 0322D (cc 8679); Sb 4,10; achado por citação «Sap. IV, 11», confirmada pelo texto
+- Gillebertus de Hoilandia, Epistolae, PL col. 0295D (cc 11315); Sb 4,12; achado por citação «Sap. IV, 12», confirmada pelo texto
+- Petrus Lombardus, Collectanea in epistolas Pauli 2, PL col. 0117C (cc 11467); Sb 4,12; achado por citação «Sap. IV», confirmada pelo texto
+- Augustinus Hipponensis, De anima et ejus origine, PL col. 0483 (cc 7472); Sb 4,10; achado por citação «Sap. IV, 11», confirmada pelo texto
+- Augustinus Hipponensis, De dono perseverantiae, PL col. 1007 (cc 7494); Sb 4,11; achado por citação «Sap. IV, 11», confirmada pelo texto
+- Augustinus Hipponensis, Enarrationes in Psalmos, PL col. 0233 (cc 7329); Sb 4,20; achado por citação «Sap. IV, 20», confirmada pelo texto
+- Augustinus Hipponensis, Epistolae, PL col. 0889 (cc 7300); Sb 4,12; achado por citação «Sap. IV, 11», confirmada pelo texto
+- Augustinus Hipponensis, Sermones de Scripturis, PL col. 0408 (cc 7334); Sb 4,19; achado por citação «Sap. IV, 20», confirmada pelo texto
+- Cyprianus Carthaginensis, De mortalitate, PL col. 0599A (cc 123); Sb 4,11; achado por citação «Sap. IV, 11», confirmada pelo texto
+- Cyprianus Carthaginensis, Testimonia ad Quirinum [CSEL], col. 158 (cc 15040); Sb 4,11; achado por citação «Sap. 4, 11», SÓ pela abreviatura (texto não confere)
+- Bernardus Claraevallensis, De moribus et officio episcoporum, PL col. 0817B (cc 11200); Sb 4,1; achado por citação «Sap. IV, 1», confirmada pelo texto
+- Bernardus Claraevallensis, De moribus et officio episcoporum, PL col. 0826D (cc 11200); Sb 4,8; achado por citação «Sap. IV, 8», SÓ pela abreviatura (texto não confere)
+- Bernardus Claraevallensis, In ascensione Domini, PL col. 0319D (cc 11224); Sb 4,11; achado por citação «Sap. IV, 11», SÓ pela abreviatura (texto não confere)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, PL col. 0917C (cc 11258); Sb 4,1; achado por citação «Sap. IV, 1», confirmada pelo texto
+- Hieronymus Stridonensis, Commentaria in Ezechielem, PL col. 0089B (cc 21347); Sb 4,8; achado por citação «Sap. IV, 8», SÓ pela abreviatura (texto não confere)
+- Hieronymus Stridonensis, Commentaria in Jeremiam, PL col. 0683C (cc 7171); Sb 4,9; achado por citação «Sap. IV, 9», SÓ pela abreviatura (texto não confere)
+- Hieronymus Stridonensis, Commentaria in Osee, PL col. 0899B (cc 21350); Sb 4,9; achado por citação «Sap. IV» (nota de Migne), confirmada pelo texto
+- Hieronymus Stridonensis, Commentaria in Zachariam, PL col. 1465D (cc 7181); Sb 4,16; achado por citação «Sap. IV», confirmada pelo texto
+- Hieronymus Stridonensis, Commentaria in Zachariam, PL col. 1531B (cc 7181); Sb 4,8; achado por citação «Sap. IV, 8», SÓ pela abreviatura (texto não confere)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 298 (cc 14951); Sb 4,11; achado por citação «Sap. 4, 11», SÓ pela abreviatura (texto não confere)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 528 (cc 14951); Sb 4,8; achado por citação «Sap. 4, 8», SÓ pela abreviatura (texto não confere)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 550 (cc 14951); Sb 4,10; achado por citação «Sap. 4, 11», confirmada pelo texto
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 560 (cc 14951); Sb 4,8; achado por citação «Sap. 4, 8», SÓ pela abreviatura (texto não confere)

@@ -1,0 +1,33 @@
+# Pistas (mod-miolo)
+
+- Gregorius I, Moralia, PL col. 0686A (cc 21427); Sb 9,17; achado por citação «Sap. IX, 16», confirmada pelo texto
+- Ambrosius Mediolanensis, Epistolarum classis I, PL col. 1058D (cc 21400); Sb 9,15; achado por citação «Sap. IX, 15», confirmada pelo texto
+- Auctor incertus, Vitis mystica, PL col. 0736A (cc 11311); Sb 9,14; achado por citação «Sap. IX, 15», confirmada pelo texto
+- Guibertus S. Mariae de Novigento, Moralia in Genesin, PL col. 0070B (cc 10576); Sb 9,14; achado por citação «Sap. IX, 15», confirmada pelo texto
+- Guibertus S. Mariae de Novigento, Moralia in Genesin, PL col. 0259C (cc 10576); Sb 9,14; achado por citação «Sap. IX, 15», confirmada pelo texto
+- Haymo Halberstatensis, Commentaria in Isaiam, PL col. 0911C (cc 9072); Sb 9,13; achado por citação «Sap. IX», confirmada pelo texto
+- Petrus Cantor, Verbum abbreviatum, PL col. 0438C (cc 11698); Sb 9,4; achado por citação «Sap. IX», confirmada pelo texto
+- Prudentius Trecensis, De praedestinatione, PL col. 1053A (cc 9051); Sb 9,15; achado por citação «Sap. IX, 15», confirmada pelo texto
+- Prudentius Trecensis, De praedestinatione, PL col. 1326C (cc 9051); Sb 9,15; achado por citação «Sap. IX, 15», confirmada pelo texto
+- Rabanus Maurus, De universo, PL col. 0142B (cc 8922); Sb 9,15; achado por citação «Sap. IX», confirmada pelo texto
+- Remigius Antissiodorensis, Enarrationes in Psalmos, PL col. 0192A (cc 9349); Sb 9,15; achado por citação «Sap. IX», confirmada pelo texto
+- Augustinus Hipponensis, Confessiones, PL col. 0745 (cc 7270); Sb 9,15; achado por citação «Sap. IX, 15», confirmada pelo texto
+- Augustinus Hipponensis, Contra Faustum Manichaeum, PL col. 0434 (cc 7432); Sb 9,15; achado por citação «Sap. IX, 15», confirmada pelo texto
+- Augustinus Hipponensis, Contra adversarium legis et prophetarum, PL col. 0650 (cc 7439); Sb 9,15; achado por citação «Sap. IX, 15», confirmada pelo texto
+- Augustinus Hipponensis, De Genesi ad litteram, PL col. 0301 (cc 7302); Sb 9,15; achado por citação «Sap. IX, 15», confirmada pelo texto
+- Augustinus Hipponensis, De baptismo contra Donatistas, PL col. 0225 (cc 7461); Sb 9,15; achado por citação «Sap. IX, 15», confirmada pelo texto
+- Augustinus Hipponensis, De civitate Dei, PL col. 0628 (cc 21364); Sb 9,14; achado por citação «Sap. IX, 15», confirmada pelo texto
+- Augustinus Hipponensis, De civitate Dei, PL col. 0645 (cc 21364); Sb 9,15; achado por citação «Sap. IX, 15», confirmada pelo texto
+- Augustinus Hipponensis, De vera religione, PL col. 0140 (cc 7309); Sb 9,15; achado por citação «Sap. IX, 15», confirmada pelo texto
+- Augustinus Hipponensis, Enarrationes in Psalmos, PL col. 0140 (cc 7329); Sb 9,15; achado por citação «Sap. IX, 15», confirmada pelo texto
+- Augustinus Hipponensis, Enarrationes in Psalmos, PL col. 0960 (cc 7329); Sb 9,14; achado por citação «Sap. IX, 15», confirmada pelo texto
+- Augustinus Hipponensis, Epistulae 185-270 [CSEL], col. 140 (cc 14954); Sb 9,15; achado por citação «Sap. 9, 15», confirmada pelo texto
+- Augustinus Hipponensis, In Joannis evangelium tractatus CXXIV, PL col. 1564 (cc 7323); Sb 9,15; achado por citação «Sap. IX, 15», confirmada pelo texto
+- Augustinus Hipponensis, Opus imperfectum contra secundam responsionem Juliani, PL col. 1381 (cc 7495); Sb 9,15; achado por citação «Sap. IX, 15», confirmada pelo texto
+- Augustinus Hipponensis, Sermones 1, PL col. 0985 (cc 7504); Sb 9,15; achado por citação «Sap. IX, 15», confirmada pelo texto
+- Augustinus Hipponensis, Sermones de tempore, PL col. 1137 (cc 7335); Sb 9,15; achado por citação «Sap. IX, 15», confirmada pelo texto
+- Bernardus Claraevallensis, Sermones de diversis, PL col. 0702D (cc 11257); Sb 9,21; achado por citação «Sap. IX, 21», confirmada pelo texto
+- Isidorus Hispalensis, De ecclesiasticis officiis, PL col. 0748C (cc 8205); Sb 9,7; achado por citação «Sap. IX, 7», SÓ pela abreviatura (texto não confere)
+- Beda, In Evangelium S. Joannis, PL col. 0932C (cc 8469); Sb 9,15; achado por citação «Sap. IX», confirmada pelo texto
+- Cassiodorus Vivariensis, Expositio in Psalterium, PL col. 1019A (cc 21404); Sb 9,7; achado por citação «Sap. IX, 7», confirmada pelo texto
+- Hieronymus Stridonensis, Commentaria in Epistolam ad Ephesios, PL col. 0493C (cc 7186); Sb 9,15; achado por citação «Sap. IX, 15», SÓ pela abreviatura (texto não confere)

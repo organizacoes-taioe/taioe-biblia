@@ -1,0 +1,44 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, De mendacio, col. 0509 (cc 7407): frase «os autem quod mentitur, occidit»
+- Augustinus Hipponensis, De mendacio, col. 0509 (cc 7407): frase «os autem quod mentitur, occidit»
+- Augustinus Hipponensis, Sermones inediti, col. 0878 (cc 7505): frase «os autem, quod mentitur, occidit»
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1045 (cc 21385): frase «os quod mentitur, occidit»
+- Augustinus Hipponensis, In Joannis evangelium tractatus CXXIV, col. 1489 (cc 7323): frase «deus mortem non fecit»
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0601 (cc 7329): frase «deus mortem non fecit»
+- Augustinus Hipponensis, Contra Faustum Manichaeum, col. 0394 (cc 7432): frase «deus mortem non fecit»
+- Augustinus Hipponensis, De Trinitate, col. 0898 (cc 7441): frase «deus mortem non fecit»
+- Augustinus Hipponensis, Contra Julianum, col. 0806 (cc 7470): frase «deus mortem non fecit»
+- Augustinus Hipponensis, Opus imperfectum contra secundam responsionem Juliani, col. 1354 (cc 7495): frase «deus mortem non fecit»
+- Augustinus Hipponensis, Opus imperfectum contra secundam responsionem Juliani, col. 1355 (cc 7495): frase «deus mortem non fecit»
+- Augustinus Hipponensis, Sermo II de symbolo, col. 0642 (cc 7414): texto da Sabedoria citado (6+ palavras) (+11 não listadas)
+- Beda, Allegorica expositio in Cantica canticorum, col. 1147C (cc 8455): citação «Sap. I» (nota de Migne), confirmada pelo texto
+- Beda, Homiliae, col. 0060A (cc 8509): citação «Sap. I», confirmada pelo texto
+- Fulgentius Ruspensis, Instrumenta fidei, col. 0798B (cc 7810): citação «Sap. I, 7», confirmada pelo texto
+- Fulgentius Ruspensis, Epistolae, col. 0395D (cc 7809): citação «Sap. I, 7», confirmada pelo texto
+- Beda, In Evangelium S. Joannis, col. 0747A (cc 8469): citação «Sapient. I», confirmada pelo texto
+- Beda, Homiliae, col. 0303D (cc 8509): citação «Sap. I», confirmada pelo texto
+- Fulgentius Ruspensis, Epistolae, col. 0375A (cc 7809): citação «Sap. I, 13», confirmada pelo texto
+- Fulgentius Ruspensis, Libri ad Monimum, col. 0170A (cc 7811): citação «Sap. I, 13», confirmada pelo texto
+- Benedictus Nursiae, Regula cum commentariis, col. 0296C (cc 21434): citação «Sap. I. 40», confirmada pelo texto
+- Fulgentius Ruspensis, Instrumenta fidei, col. 0761B (cc 7810): frase «spiritus domini replevit orbem»
+- Fulgentius Ruspensis, Libri ad Trasimundum, col. 0258B (cc 7812): frase «spiritus domini replevit orbem»
+- Caesarius Arelatensis, Appendix, col. 1153A (cc 7846): frase «os quod mentitur occidit» (+10 não listadas)
+- Guibertus S. Mariae de Novigento, Moralia in Genesin, col. 0166C (cc 10576): citação «Sap. I, 4», confirmada pelo texto
+- Bruno Astensis, Expositio in Job, col. None (cc 10805): citação «Sap. I, 4», confirmada pelo texto
+- Rupertus Tuitiensis, Commentaria in Joannem, col. 0599B (cc 10883): citação «Sap. I», confirmada pelo texto
+- Hildebertus Cenomanensis, Sermones, col. 0478C (cc 10940): citação «Sap. I, 4», confirmada pelo texto
+- Hildebertus Cenomanensis, Sermones, col. 0814C (cc 10940): citação «Sap. I, 4», confirmada pelo texto
+- Petrus Lombardus, Commentaria in Psalmos, col. 0743A (cc 11455): citação «Sap. I», confirmada pelo texto
+- Gerhohus Reicherspergensis, Commentarius aureus in Psalmos et cantica ferialia, col. 1404D (cc 11469): citação «Sap. I, 4», confirmada pelo texto
+- Isaac de Stella, Sermones, col. 1774A (cc 11493): citação «Sap. I», confirmada pelo texto
+- Philippus de Harveng, Epistolae, col. 0157A (cc 11637): citação «Sap. I», confirmada pelo texto
+- Petrus Pictaviensis, Sententiae, col. 1079C (cc 11777): citação «Sap. I», confirmada pelo texto
+- Bruno Astensis, Expositio in Pentateuchum, col. 0342C (cc 21403): citação «Sap. I», confirmada pelo texto
+- Rabanus Maurus, Commentaria in Exodum, col. 0091D (cc 8893): citação «Sap. I», confirmada pelo texto (+151 não listadas)
+- Lucifer Calaritanus, Pro S. Athanasio (cc 6935, col. 0860C): citação «Sap. I, 12», confirmada pelo texto — só pista (fora da comunhão; não vai ao site)
+- Vigilius Tapsensis, Contra Marivadum Arianum (cc 7736, col. 0408D): citação «Sap. I, 7» (nota de Migne), confirmada pelo texto — só pista (fora da comunhão; não vai ao site)
+- Vigilius Tapsensis, Contra Marivadum Arianum (cc 7736, col. 0413C): texto da Sabedoria citado (6+ palavras) — só pista (fora da comunhão; não vai ao site)
+- Vigilius Tapsensis, Contra Marivadum Arianum (cc 7736, col. 0429B): texto da Sabedoria citado (6+ palavras) — só pista (fora da comunhão; não vai ao site)
+- Lucifer Calaritanus, De sancto Athanasio [CSEL] (cc 14926, col. 120): frase «deus mortem non fecit» — só pista (fora da comunhão; não vai ao site)
+- Lucifer Calaritanus, De sancto Athanasio [CSEL] (cc 14926, col. 120): citação «Sap. 1, 12», SÓ pela abreviatura (texto não confere) — só pista (fora da comunhão; não vai ao site)

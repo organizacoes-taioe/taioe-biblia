@@ -1,0 +1,98 @@
+# Pré-pesquisa: sabedoria 14
+
+Gerado por `pesquisa/ferramentas/base-indice.py`; não editar à mão. Os textos estão em `base/`,
+na língua original, cortados para este capítulo. A pesquisa do capítulo parte daqui e procura o
+que não é óbvio (`CAPITULO.md`, etapa 6).
+
+22 fontes, 8 orientais.
+
+| autor e obra | passagem | cobre | oriental | arquivo |
+|---|---|---|---|---|
+| Santo Atanásio de Alexandria (c. 296–373; obras atribuídas: conferir): passagens que citam Sb 14 | Sb 14 (citação reconhecida na LXX) | só os trechos que citam a Sabedoria neste capítulo, com contexto (~600 caracteres de cada lado) | sim | [atanasio-passagens.md](base/atanasio-passagens.md) (4 KB) |
+| São Boaventura (atribuído), Commentarius in librum Sapientiae | Sb 14 (nossa numeração) | o capítulo (linhas 32460–33651 do OCR; fronteiras aproximadas) |  | [boaventura-commentarius-in-sapientiam.md](base/boaventura-commentarius-in-sapientiam.md) (51 KB) |
+| J.-B. Bossuet, Liber Sapientiae cum notis (Libri Salomonis) | Sb 14 (nossa numeração) | o capítulo (linhas 26285–26674 do OCR; fronteiras aproximadas) |  | [bossuet-liber-sapientiae.md](base/bossuet-liber-sapientiae.md) (9 KB) |
+| Jacques-Bénigne Bossuet (1627–1704; não é santo): passagens sobre Sabedoria 14 | Sb 14; 2 trecho(s) | só as janelas em volta das citações de Sb 14 (corte APROXIMADO) |  | [bossuet-passagens-sobre-sabedoria.md](base/bossuet-passagens-sobre-sabedoria.md) (5 KB) |
+| Rudolf Cornely SJ (1830–1908), Commentarius in librum Sapientiae (ed. F. Zorell) | Sb 14 (nossa numeração) | o capítulo (linhas 27925–29514 do OCR; fronteiras aproximadas) |  | [cornely-commentarius-in-sapientiam.md](base/cornely-commentarius-in-sapientiam.md) (79 KB) |
+| Crônica Pascal: passagens que citam Sb 14 | Sb 14 (citação reconhecida na LXX) | só os trechos que citam a Sabedoria neste capítulo, com contexto (~600 caracteres de cada lado) | sim | [cronica-pascal-passagens.md](base/cronica-pascal-passagens.md) (3 KB) |
+| São João Damasceno (atribuído): Sacra parallela (florilégio): passagens que citam Sb 14 | Sb 14 (citação reconhecida na LXX) | só os trechos que citam a Sabedoria neste capítulo, com contexto (~600 caracteres de cada lado) | sim | [damasceno-sacra-parallela-passagens.md](base/damasceno-sacra-parallela-passagens.md) (6 KB) |
+| Dídimo, o Cego: passagens que citam Sb 14 | Sb 14 (citação reconhecida na LXX) | só os trechos que citam a Sabedoria neste capítulo, com contexto (~600 caracteres de cada lado) | sim | [didimo-passagens.md](base/didimo-passagens.md) (5 KB) |
+| Dionísio Cartuxo (1402–1471), Enarratio in librum Sapientiae | Sb 14 (nossa numeração) | o capítulo (linhas 38134–38376 do OCR; fronteiras aproximadas) |  | [dionisio-cartuxo-enarratio.md](base/dionisio-cartuxo-enarratio.md) (14 KB) |
+| Eusébio de Cesareia (c. 260–339): passagens que citam Sb 14 | Sb 14 (citação reconhecida na LXX) | só os trechos que citam a Sabedoria neste capítulo, com contexto (~600 caracteres de cada lado) | sim | [eusebio-passagens.md](base/eusebio-passagens.md) (3 KB) |
+| Glosa ordinária e Nicolau de Lira, Biblia cum Glossa ordinaria et Postilla (Sapientia) | Sb 14 (nossa numeração) | o capítulo (linhas 286711–287903 do OCR; fronteiras aproximadas) |  | [glosa-ordinaria-lira.md](base/glosa-ordinaria-lira.md) (31 KB) |
+| Roberto Holcot OP (c. 1290–1349), Commentarius in librum Sapientiae | Sb 14 (nossa numeração) | o capítulo (linhas 49492–51574 do OCR; fronteiras aproximadas) |  | [holcot-in-librum-sapientiae.md](base/holcot-in-librum-sapientiae.md) (73 KB) |
+| Hugo de São Caro, Postilla super librum Sapientiae | Sb 14 (nossa numeração) | o capítulo (linhas 67077–67997 do OCR; fronteiras aproximadas) |  | [hugo-sao-caro-postilla.md](base/hugo-sao-caro-postilla.md) (35 KB) |
+| Cornélio a Lápide (1567–1637), Commentaria in librum Sapientiae | Sb 14 (nossa numeração) | o capítulo (linhas 93166–96323 do OCR; fronteiras aproximadas) |  | [lapide-commentaria-in-sapientiam.md](base/lapide-commentaria-in-sapientiam.md) (110 KB) |
+| Latinos que usam o texto de Sabedoria 14 (sem depender de «Sap.») | Sb 14; 11 parágrafo(s) | parágrafos com 5+ palavras seguidas ou frase de Sb 14 (corte APROXIMADO) |  | [latinos-frases-sobre-sabedoria.md](base/latinos-frases-sobre-sabedoria.md) (18 KB) |
+| Autores latinos medievais (vários): passagens sobre Sabedoria 14 | Sb 14; 9 trecho(s) | só os parágrafos que citam Sb 14 (corte APROXIMADO) |  | [medievais-passagens-sobre-sabedoria.md](base/medievais-passagens-sobre-sabedoria.md) (15 KB) |
+| Orígenes de Alexandria (c. 185–253): passagens que citam Sb 14 | Sb 14 (citação reconhecida na LXX) | só os trechos que citam a Sabedoria neste capítulo, com contexto (~600 caracteres de cada lado) | sim | [origenes-passagens.md](base/origenes-passagens.md) (4 KB) |
+| Papas e Magistério: parágrafos sobre Sabedoria 14 | Sb 14; 1 trecho(s) | só parágrafos que citam o livro (citação curta) |  | [papas-sobre-sabedoria.md](base/papas-sobre-sabedoria.md) (1 KB) |
+| Pseudo-Atanásio (séc. V–VI?), Synopsis Scripturae sacrae: Sabedoria 14 | resumo de Sb 14 | o resumo deste capítulo | sim | [ps-atanasio-sinopse.md](base/ps-atanasio-sinopse.md) (1 KB) |
+| Pseudo-Crisóstomo (séc. VI?), Synopsis Scripturae sacrae: Sabedoria 14 | resumo de Sb 14 | o resumo deste capítulo | sim | [ps-crisostomo-sinopse.md](base/ps-crisostomo-sinopse.md) (1 KB) |
+| Rabano Mauro (c. 780–856), Commentariorum in librum Sapientiae libri tres | Sb 14 (nossa numeração) | o capítulo (linhas 55324–55883 do OCR; fronteiras aproximadas) |  | [rabano-commentaria-in-sapientiam.md](base/rabano-commentaria-in-sapientiam.md) (24 KB) |
+| São Francisco de Sales (1567–1622): passagens sobre Sabedoria 14 | Sb 14; 3 trecho(s) | só as janelas em volta das citações de Sb 14 (corte APROXIMADO) |  | [sales-passagens-sobre-sabedoria.md](base/sales-passagens-sobre-sabedoria.md) (7 KB) |
+
+## Confirmado que não comentam este capítulo
+
+- Santo Ireneu, *Adversus haereses*: o índice bíblico de Harvey (vol. II) só registra Sb 6,19 (cap. 6); a ausência não foi conferida além do índice.
+- Paterius, Liber testimoniorum (cc 8106): não há seção do Liber Sapientiae (conferido pelos títulos do arquivo).
+- Santo Isidoro, Quaestiones in Vetus Testamentum, Allegoriae e De ortu et obitu: não têm seção sobre o livro da Sabedoria.
+- São Josemaria: nenhum ponto do índice bíblico (escriva.org) cita Sb 14.
+- Santo Agostinho (354–430): nenhuma passagem localizada sobre Sb 14 no cache do Corpus Corporum (citação ou frase).
+- São Jerônimo (c. 347–420), fora do comentário: nenhuma passagem localizada sobre Sb 14 no cache do Corpus Corporum (citação ou frase).
+- São Gregório Magno (c. 540–604): nenhuma passagem localizada sobre Sb 14 no cache do Corpus Corporum (citação ou frase).
+- São Cipriano de Cartago (m. 258): nenhuma passagem localizada sobre Sb 14 no cache do Corpus Corporum (citação ou frase).
+- Cassiano e Santo Isidoro: nenhuma passagem localizada sobre Sb 14 no cache do Corpus Corporum (citação ou frase).
+- São Bernardo de Claraval (1090–1153): nenhuma passagem localizada sobre Sb 14 no cache do Corpus Corporum (citação ou frase).
+- Padres latinos e escritores antigos (vários): nenhuma passagem localizada sobre Sb 14 no cache do Corpus Corporum (citação ou frase).
+- Poetas latinos cristãos (vários): nenhuma passagem localizada sobre Sb 14 no cache do Corpus Corporum (citação ou frase).
+- Liturgia: Sb 14 não aparece nas tabelas do Lecionário nem do Ofício (Felix Just, em cache).
+- Beato Henrique Suso (c. 1295–1366): nada sobre Sb 14 nos textos varridos (só parte das obras; citação ou frase célebre).
+- São João da Cruz (1542–1591): nada sobre Sb 14 nos textos varridos (só parte das obras; citação ou frase célebre).
+- Santa Teresa de Jesus (1515–1582): nada sobre Sb 14 nos textos varridos (só parte das obras; citação ou frase célebre).
+- Santa Teresa do Menino Jesus (1873–1897): nada sobre Sb 14 nos textos varridos (só parte das obras; citação ou frase célebre).
+- Santo Afonso Maria de Ligório (1696–1787): nada sobre Sb 14 nos textos varridos (só parte das obras; citação ou frase célebre).
+- Santo Efrém, Afraates, São Tiago de Sarug: não se conhece comentário seu à Sabedoria; no Digital Syriac Corpus não se achou citação identificável (busca só por «Grande Sabedoria», «Sabedoria de Salomão» e Sb 1,13; 2,24; 3,1; 4,8-9: alusões não foram conferidas).
+
+## Pistas (citações em outras obras, a seguir na pesquisa do capítulo)
+
+- Orígenes, Homilias sobre os Números, Josué e Juízes (Rufino), GCS 30 (Origenes Werke VII, Baehrens, 1921): a edição anota Sb 14,3, trecho não localizado no OCR; https://archive.org (OCR da GCS; origenes_gcs7_djvu.txt)
+- Cornélio Jansênio de Gand (comentário à Sabedoria), Calmet (versão latina) e João Lorino: não procurados nesta rodada.
+- Catecismo n.º 268 cita Sb 14, 12 («268. Cf. Sb 14, 12.…») — https://www.vatican.va/archive/cathechism_po/index_new/p3s2cap2_2196-2557_po.html
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, PL col. 1304A (cc 6966); Sb 14,7; achado por citação «Sap. XIV, 7», confirmada pelo texto
+- Ambrosius Mediolanensis, Hexameron [CSEL], col. 10 (cc 14987); Sb 14,12; achado por citação «Sap. 14, 12», SÓ pela abreviatura (texto não confere)
+- Adamus Scotus, De triplici genere contemplationis, PL col. 0830C (cc 11570); Sb 14,31; achado por citação «Sap. XV, 2», confirmada pelo texto
+- Auctor incertus, De promissionibus et praedictionibus Dei, PL col. 0778D (cc 7567); Sb 14,6; achado por citação «Sap. XIV, 6», confirmada pelo texto
+- Claudius Taurinensis, Praefatio, PL col. 0826B (cc 8804); Sb 14,15; achado por citação «Sap. 14. 15», confirmada pelo texto
+- Herveus Burgidolensis, Commentaria in epistolas Pauli, PL col. 0614B (cc 11182); Sb 14,21; achado por citação «Sap. XIV», confirmada pelo texto
+- Santo Tomás, Super Mt., cap. 26 l. 7: Sb 14,2 («…tatur homo. Tentatur a concupiscentia carnis; Iac. I, 14: unusquisque tentatur a concupiscentia sua. Item tentatur a cupiditate terrenorum; Sap. XIV, 2: illud enim cupiditas acquirendi excogitavit. Item a Daemonibus, et hoc signatur per illa…») — https://www.corpusthomisticum.org/cml26.html
+- Santo Tomás, Super Sent., lib. 1 d. 1 q. 3 a. 1 arg. 2: Sb 14,2 («…ib. 1 d. 1 q. 3 a. 1 arg. 2 Praeterea, illo utimur quo tendentes ad beatitudinem juvamur. Sed creaturis impedimur frequenter, sicut dicitur Sap. 14, 2: creaturae factae sunt in odium et in tentationem animabus hominum, et in muscipulam pedi…») — https://www.corpusthomisticum.org/snp1001.html
+- Santo Tomás, Super Heb., cap. 1 l. 1: Sb 14,3 («…gubernat. Sap. VIII, 1 dicitur de sapientia: attingit a fine usque ad finem, et cetera. Si ergo pater dicitur dominus ratione gubernationis Sap. XIV, 3: tu autem, pater, gubernas omnia, etc., et filio competit dominium. Item pater est dominu…») — https://www.corpusthomisticum.org/che01.html
+- Santo Tomás, Super Io., cap. 21 l. 2: Sb 14,3 («… Petrus autem misit se in mare, et tamen illaesus pervenit ad Christum: quia inter tribulationes securus et illaesus Christi servus evadit. Sap. XIV, 3: dedisti in mari viam, et inter fluctus semitam firmissimam. Et, ut Chrysostomus dicit, p…») — https://www.corpusthomisticum.org/cih20.html
+- Santo Tomás, Super Mt.*, cap. 6 v. 9: Sb 14,3 («…tur dispositio divina. Isti autem errores excluduntur per hoc quod dicit: pater noster qui es in caelis, quia si pater, providentiam habet, Sap. XIV 3: tu autem pater. Item secundus (error) excluditur: pater enim dicitur ad filium et dominu…») — https://www.corpusthomisticum.org/cma0609.html
+- Santo Tomás, Super Mt., cap. 16 l. 1: Sb 14,3 («…rba. Unde ponitur impedimentum quare non posset eum sequi. Unde ascendit in naviculam, idest in mentem quae agitatur fluctibus huius mundi, Sap. XIV, 3: quoniam dedisti in mari viam, et inter fluctus semitam, ostendens quod debet ibi intrare…») — https://www.corpusthomisticum.org/cml13.html
+- Santo Tomás, Super Mt., cap. 20 l. 1: Sb 14,3 («…ilias Deus est, cuius familia est totus orbis, sed specialiter creatura rationalis: et dicitur paterfamilias ex similitudine gubernationis; Sap. XIV, 3: tu autem, pater, gubernas omnia sapientia. Qui exiit primo mane conducere operarios in v…») — https://www.corpusthomisticum.org/cml17.html
+- Santo Tomás, In orationem dominicam, pr.: Sb 14,3 («…ter tuus, qui fecit et creavit te. Item ratione gubernationis: quanquam enim omnia gubernet, nos tamen gubernat ut dominos, alia ut servos. Sap. XIV, 3: tua, pater, providentia cuncta gubernat; et ibid. XII, 18: et cum magna reverentia dispo…») — https://www.corpusthomisticum.org/csu00.html
+- Santo Tomás, Super Mt., cap. 8 l. 3: Sb 14,5 («…s, ut ostendat se esse dominum terrae et maris. Per istam naviculam intelligitur Ecclesia, vel crux Christi; unde de ista potest dici illud Sap. XIV, 5: exiguo ligno committunt animas suas. Discipuli domini sequuntur eum in Ecclesia per obse…») — https://www.corpusthomisticum.org/cml0619.html
+- Santo Tomás, Super Io., cap. 21 l. 1: Sb 14,7 («…ficationem. Gal. ult., 14: mihi absit gloriari nisi in cruce domini nostri Iesu Christi, per quem mihi mundus crucifixus est, et ego mundo; Sap. XIV, 7: benedictum lignum per quod fit iustitia. Tertio totalis de adiutorio Christi fiducia; un…») — https://www.corpusthomisticum.org/cih20.html
+- Santo Tomás, Super Mt., cap. 27 l. 2: Sb 14,7 («…etebat redemptioni, quia ad satisfactionem pro peccato primi hominis: sed primus homo peccavit in ligno; ideo dominus in ligno pati voluit; Sap. XIV, 7: benedictum lignum, per quod fit iustitia. Item Christus exaltandus erat per passionem, i…») — https://www.corpusthomisticum.org/cml26.html
+- Santo Tomás, Super Mt., cap. 18 l. 3: Sb 14,9 («… ei frumentum, et vinum, et oleum, et argentum multiplicavi ei, et aurum et cetera. Punitur ergo pro uxore, et filiis, et donis sibi datis. Sap. XIV, 9: similiter autem odio sunt Deo impius et impietas eius. Ps. CVIII, v. 9: fiant filii eius…») — https://www.corpusthomisticum.org/cml17.html
+- Santo Tomás, Super Rom., cap. 5 l. 2: Sb 14,9 («…nihil odisti eorum quae fecisti, etc.; sed quantum ad hoc quod in homine inimicus homo, id est Diabolus, fecit, id est quantum ad peccatum. Sap. XIV, 9: similiter odio sunt Deo impius, et cetera. Et Eccli. XII, 7: altissimus odio habet pecca…») — https://www.corpusthomisticum.org/cro05.html
+- Santo Tomás, Super Iob, cap. 15: Sb 14,11 («…e dicitur quia bonorum terrenorum ipsi sunt domini, utentes eis ad suum bonum, insipientes autem utuntur eis ad suum damnum, secundum illud Sap. XIV 11 creaturae factae sunt in muscipulam pedibus insipientium. Et iterum ad eorundem dignitate…») — https://www.corpusthomisticum.org/cio15.html
+- Santo Tomás, Super Rom., cap. 1 l. 7: Sb 14,15 («…s Dei, est principium omnis speciei et formae; et sic dum Dei gloriam in similitudinem imaginis mutaverunt, converterunt primum in ultimum. Sap. XIV, 15: acerbo luctu dolens pater, cito sibi rapti filii fecit imaginem. Contra id quod dixerat …») — https://www.corpusthomisticum.org/cro016.html
+- Santo Tomás, Super Mt., cap. 22 l. 1: Sb 14,17 («…homini regi, hic autem dicitur rex, quia nomen hominis ad pietatem pertinere videtur, regis vero ad punitionem; ideo hic solum dicitur rex; Sap. XIV, 17: hos quos in palam homines honorare non poterant propter hoc quod longe essent, a longinq…») — https://www.corpusthomisticum.org/cml21.html
+- Santo Tomás, Super Io., cap. 5 l. 1: Sb 14,22 («…sta virtus mea. Sed sunt aliqui sic affecti languore peccati, qui non expectant aquae motum, in peccatis suis requiescentes, secundum illud Sap. XIV, 22: in magno viventes inscientiae bello, tot et tanta mala pacem appellant. De quibus dicitu…») — https://www.corpusthomisticum.org/cih05.html
+- Santo Tomás, Super Io., cap. 14 l. 7: Sb 14,22 («…ntentionem: nam pax mundi ordinatur ad quietam et pacificam fruitionem temporalium, quo fit ut quandoque cooperetur hominibus ad peccandum; Sap. XIV, 22: in magno viventes inscientiae bello tot et tam magna mala pacem appellant. Sed pax sanct…») — https://www.corpusthomisticum.org/cih13.html
+- Santo Tomás, Super Mt.*, cap. 5 l. 2: Sb 14,22 («…udo appropriatur dono scientiae, quia illi lugent qui miserias aliorum cognoscunt: unde de quibusdam talem scientiam non habentibus dicitur Sap. XIV, 22: in magno viventes inscientiae bello, et tot et tam magna mala pacem appellant; e convers…») — https://www.corpusthomisticum.org/cma0500.html
+- Santo Tomás, Super Mt., cap. 10 l. 2: Sb 14,22 («…ominus pacem? Ideo dicendum quod duplex est pax, videlicet bona, et mala. Nomine pacis concordia significatur. Est pax mala, de qua habetur Sap. XIV, 22: sed in magno viventes inscientiae bello, tot et tam magna mala pacem appellant. Ista pax…») — https://www.corpusthomisticum.org/cml0619.html
+- Santo Tomás, Super Heb., cap. 13 l. 1: Sb 14,24 («… maritalis, quando scilicet vir accedit ad alterius uxorem, vel mulier ad alterius virum. Et quantum ad hoc dicit et thorus immaculatus. Et Sap. XIV, 24: neque vitam, neque nuptias mundas iam custodiunt, sed alius alium per iniustitiam occidi…») — https://www.corpusthomisticum.org/che11.html
+- Santo Tomás, Super Rom., cap. 1 l. 8: Sb 14,27 («…s. XIII, 3: quorum os maledictione et amaritudine plenum est. Secundo extensive quia scilicet non tantum in uno peccaverunt sed in omnibus. Sap. XIV, 27: infandorum idolorum cultura omnis mali causa est. Consequenter cum dicit malitia, enumer…») — https://www.corpusthomisticum.org/cro016.html
+- Santo Tomás, Super Rom., cap. 1 l. 8: Sb 14,31 («…tra Dei notitiam peccaverunt, vel eum cognoscere nolentes, vel eum cognoscere non arbitrantes, in perversitatem sensus traderentur. Unde et Sap. XIV, 31 dicitur: peccantium poena perambulat semper in iustorum praevaricationem. Deinde cum dici…») — https://www.corpusthomisticum.org/cro016.html
+- Santo Tomás, I q. 13 a. 9 s. c.: Sb 14,? («…[28862] Iª q. 13 a. 9 s. c. Sed contra est quod dicitur Sap. XIV, incommunicabile nomen lignis et lapidibus imposuerunt; et loquitur de nomine deitatis. E…») — https://www.corpusthomisticum.org/sth1003.html
+- Santo Tomás, I q. 3 a. 4 arg. 1: Sb 14,? («… commune quod de omnibus praedicatur, sequitur ergo quod Deus sit ens commune praedicabile de omnibus. Hoc autem est falsum, secundum illud Sap. XIV, incommunicabile nomen lignis et lapidibus imposuerunt. Ergo esse Dei non est eius essent…») — https://www.corpusthomisticum.org/sth1003.html
+- Santo Tomás, I q. 22 a. 1 s. c.: Sb 14,? («…[29361] Iª q. 22 a. 1 s. c. Sed contra est quod dicitur Sap. XIV, tu autem, pater, gubernas omnia providentia.…») — https://www.corpusthomisticum.org/sth1015.html
+- Santo Tomás, I q. 65 a. 1 ad 3: Sb 14,? («…nt, intellecta, conspiciuntur, ut dicitur Rom. I. Sed quod avertant a Deo, hoc est ex culpa eorum qui insipienter eis utuntur. Unde dicitur Sap. XIV, quod creaturae factae sunt in muscipulam pedibus insipientium. Et hoc ipsum quod sic a D…») — https://www.corpusthomisticum.org/sth1065.html
+- Santo Tomás, I q. 103 a. 1 s. c.: Sb 14,? («…[32696] Iª q. 103 a. 1 s. c. Sed contra est quod dicitur Sap. XIV, tu autem, pater, gubernas omnia providentia. Et Boetius dicit, in libro de Consol., o qu…») — https://www.corpusthomisticum.org/sth1103.html
+- Santo Tomás, I-II q. 79 a. 1 arg. 2: Sb 14,? («…[36962] Iª-IIae q. 79 a. 1 arg. 2 Praeterea, Sap. XIV, dicitur, creaturae Dei in odium factae sunt, et in tentationem animae hominum. Sed tenta…») — https://www.corpusthomisticum.org/sth2075.html
+- Santo Tomás: mais 1 lugar(es) citam Sb 14,3 (teto de 6; rodar o script sem teto).
+- Santo Tomás: mais 23 lugar(es) citam Sb 14,? (teto de 6; rodar o script sem teto).
+- São Gregório de Narek, *Livro das Lamentações*: alusões sem índice por versículo (archive.org/details/narekaghtitsham00awetgoog, OCR armênio fraco); não varrido.

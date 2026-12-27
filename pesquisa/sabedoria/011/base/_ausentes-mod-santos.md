@@ -1,0 +1,4 @@
+# Ausentes (mod-santos)
+
+- Santa Teresa de Jesus (1515–1582): nada sobre Sb 11 nos textos varridos (só parte das obras; citação ou frase célebre).
+- Santo Afonso Maria de Ligório (1696–1787): nada sobre Sb 11 nos textos varridos (só parte das obras; citação ou frase célebre).

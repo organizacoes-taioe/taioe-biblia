@@ -1,0 +1,38 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1515 (cc 21385): citação «Sap. IX, 15», confirmada pelo texto
+- Augustinus Hipponensis, Sermones de tempore, col. 1050 (cc 7335): frase «cogitationes mortalium timidae»
+- Augustinus Hipponensis, De Trinitate, col. 0881 (cc 7441): frase «cogitationes enim mortalium timidae»
+- Augustinus Hipponensis, De civitate Dei, col. 0363 (cc 21364): frase «cogitationes enim mortalium timidae»
+- Augustinus Hipponensis, De civitate Dei, col. 0800 (cc 21364): frase «cogitationes mortalium timidae»
+- Augustinus Hipponensis, Confessiones, col. 0745 (cc 7270): frase «corpus quod corrumpitur, aggravat»
+- Augustinus Hipponensis, Epistolae, col. 0507 (cc 7300): frase «corpus enim quod corrumpitur aggravat»
+- Augustinus Hipponensis, Epistolae, col. 0588 (cc 7300): frase «corpus quod corrumpitur, aggravat»
+- Augustinus Hipponensis, Epistolae, col. 0810 (cc 7300): frase «corpus quod corrumpitur aggravat»
+- Augustinus Hipponensis, De Genesi contra Manichaeos, col. 0211 (cc 7303): frase «corpus quod corrumpitur aggravat»
+- Augustinus Hipponensis, De vera religione, col. 0140 (cc 7309): frase «corpus quod corrumpitur aggravat»
+- Augustinus Hipponensis, In Joannis evangelium tractatus CXXIV, col. 1584 (cc 7323): frase «corpus quod corrumpitur, aggravat» (+49 não listadas)
+- Bernardus Claraevallensis, De gratia et libero arbitrio, col. 1020D (cc 11198): frase «corpus quod corrumpitur, aggravat»
+- Bernardus Claraevallensis, In psalmum Qui habitat, col. 0249B (cc 11246): frase «corpus quod corrumpitur, aggravat»
+- Bernardus Claraevallensis, In rogationibus, col. 0299B (cc 11247): frase «corpus quod corrumpitur, aggravat»
+- Bernardus Claraevallensis, Sermones de diversis, col. 0549B (cc 11257): frase «corpus quod corrumpitur aggravat»
+- Bernardus Claraevallensis, De diligendo Deo, col. 0982A (cc 11196): citação «Sap. IX, 15», SÓ pela abreviatura (texto não confere)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0849A (cc 11258): citação «Sap. IX, 15», SÓ pela abreviatura (texto não confere)
+- Fulgentius Ruspensis, Libri ad Monimum, col. 0164B (cc 7811): frase «corpus enim quod corrumpitur, aggravat»
+- Beda, Allegorica expositio in Samuelem, col. 0539D (cc 8459): texto da Sabedoria citado (6+ palavras)
+- Fulgentius Ruspensis, Instrumenta fidei, col. 0761C (cc 7810): citação «Sap. IX, 16», SÓ pela abreviatura (texto não confere)
+- Remigius Antissiodorensis, Enarrationes in Psalmos, col. 0326A (cc 9349): citação «Sap. IX», confirmada pelo texto
+- Odo Cluniacensis, Collationes, col. 0524C (cc 9426): citação «Sap. IX, 15», confirmada pelo texto
+- Petrus Damianus, Collectanea in Vetus Testamentum, col. 1117A (cc 10066): citação «Sap. IX», confirmada pelo texto
+- Petrus Damianus, De brevitate vitae pontificum Romanorum et divina providentia, col. 0477B (cc 10078): citação «Sap. IX» (nota de Migne), confirmada pelo texto
+- Petrus Damianus, De fluxa gloria mundi et despectione saeculi, col. 0809D (cc 10089): citação «Sap. IX», confirmada pelo texto
+- Bruno Astensis, Expositio in Psalmos, col. 0853B (cc 10806): citação «Sap. IX, 16», confirmada pelo texto
+- Bruno Astensis, Commentaria in Matthaeum, col. 0137D (cc 10811): citação «Sap. IX, 15» (nota de Migne), confirmada pelo texto
+- Rupertus Tuitiensis, De divinis officiis, col. 0283D (cc 10897): citação «Sap. IX», confirmada pelo texto
+- Godefridus Admontensis, Homiliae dominicales, col. 0443C (cc 11042): citação «Sap. IX, 15» (nota de Migne), confirmada pelo texto
+- Godefridus Admontensis, Homiliae dominicales, col. 0464D (cc 11042): citação «Sap. IX, 15» (nota de Migne), confirmada pelo texto
+- Godefridus Admontensis, Homiliae festivales, col. 0671D (cc 11043): citação «Sap. IX, 15», confirmada pelo texto
+- Herveus Burgidolensis, Commentaria in epistolas Pauli, col. 1286B (cc 11182): citação «Sap. IX», confirmada pelo texto (+64 não listadas)
+- Vigilius Tapsensis, Contra Marivadum Arianum (cc 7736, col. 0366C): citação «Sap. IX, 9», confirmada pelo texto — só pista (fora da comunhão; não vai ao site)
+- Lucifer Calaritanus, De sancto Athanasio [CSEL] (cc 14926, col. 124): texto da Sabedoria citado (6+ palavras) — só pista (fora da comunhão; não vai ao site)
+- Lucifer Calaritanus, De sancto Athanasio [CSEL] (cc 14926, col. 124): citação «Sap. 9, 1», SÓ pela abreviatura (texto não confere) — só pista (fora da comunhão; não vai ao site)

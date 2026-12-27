@@ -1,0 +1,27 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, De anima et ejus origine, col. 0518 (cc 7472): frase «consummatus in brevi»
+- Augustinus Hipponensis, Epistulae 185-270 [CSEL], col. 425 (cc 14954): citação «Sap. 4, 8», SÓ pela abreviatura (texto não confere)
+- Augustinus Hipponensis, Epistolae, col. 0984 (cc 7300): citação «Sap. IV, 11», SÓ pela abreviatura (texto não confere)
+- Augustinus Hipponensis, De Genesi ad litteram, col. 0420 (cc 7302): citação «Sap. IV, 11», SÓ pela abreviatura (texto não confere)
+- Augustinus Hipponensis, Contra Julianum, col. 0809 (cc 7470): citação «Sap. IV, 11», SÓ pela abreviatura (texto não confere)
+- Augustinus Hipponensis, Contra duas epistolas Pelagianorum, col. 0583 (cc 7471): citação «Sap. IV, 11», SÓ pela abreviatura (texto não confere)
+- Augustinus Hipponensis, De peccatorum meritis et remissione, col. 0126 (cc 7479): citação «Sap. IV, 11», SÓ pela abreviatura (texto não confere)
+- Augustinus Hipponensis, Epistulae 185-270 [CSEL], col. 209 (cc 14954): citação «Sap. 4, 11», SÓ pela abreviatura (texto não confere)
+- Augustinus Hipponensis, Epistulae 185-270 [CSEL], col. 414 (cc 14954): citação «Sap. 4. 11», SÓ pela abreviatura (texto não confere)
+- Augustinus Hipponensis, Epistulae 185-270 [CSEL], col. 418 (cc 14954): citação «Sap. 4, 11», SÓ pela abreviatura (texto não confere)
+- Augustinus Hipponensis, Epistulae 185-270 [CSEL], col. 419 (cc 14954): citação «Sap. 4, 11», SÓ pela abreviatura (texto não confere)
+- Augustinus Hipponensis, Epistulae 185-270 [CSEL], col. 473 (cc 14954): citação «Sap. 4, 11», SÓ pela abreviatura (texto não confere)
+- Hincmarus Rhemensis, De praedestinatione, col. 0179B (cc 9234): citação «Sap. IV, 11», confirmada pelo texto
+- Hincmarus Rhemensis, De praedestinatione, col. 0293B (cc 9234): citação «Sap. IV, 11» (nota de Migne), confirmada pelo texto
+- Hincmarus Rhemensis, De praedestinatione, col. 0373A (cc 9234): citação «Sap. IV, 11», confirmada pelo texto
+- Hincmarus Rhemensis, De praedestinatione, col. 0421C (cc 9234): citação «Sap. IV, 11», confirmada pelo texto
+- Rupertus Tuitiensis, Commentarius in librum Ecclesiastes, col. 1262C (cc 10880): citação «Sap. IV», confirmada pelo texto
+- Guerricus Igniacensis, Sermones per annum, col. 0042A (cc 21443): citação «Sap. IV, 13», confirmada pelo texto
+- Rabanus Maurus, De universo, col. 0194C (cc 8922): citação «Sap. IV», confirmada pelo texto
+- Honorius Augustodunensis, Gemma animae, col. 0599C (cc 10990): citação «Sap. IV», confirmada pelo texto
+- Herveus Burgidolensis, Commentaria in Isaiam, col. 0325D (cc 11181): citação «Sap. V, 1», confirmada pelo texto
+- Gerhohus Reicherspergensis, Commentarius aureus in Psalmos et cantica ferialia, col. 1362A (cc 11469): citação «Sap. V, 8», confirmada pelo texto
+- Innocentius III, De contemptu mundi, col. 0737D (cc 11822): citação «Sap. IV», confirmada pelo texto
+- Auctor incertus, De promissionibus et praedictionibus Dei, col. 0792B (cc 7567): citação «Sap. IV, 20», confirmada pelo texto (+30 não listadas)
+- Lucifer Calaritanus, Pro S. Athanasio (cc 6935, col. 0860D): texto da Sabedoria citado (6+ palavras) — só pista (fora da comunhão; não vai ao site)
