@@ -1,0 +1,36 @@
+{
+ "livro": "cantico",
+ "cap": 5,
+ "estado": "em preparo",
+ "atualizado": "2026-12-27",
+ "trechos": [
+  {"id": "1", "titulo": "O banquete do amor", "de": 1},
+  {"id": "2", "titulo": "Ela: a segunda busca noturna", "de": 2},
+  {"id": "3", "titulo": "O retrato do amado", "de": 9}
+ ],
+ "texto": [
+  {"s": "O banquete do amor"},
+  {"v": 1, "l": ["Que o meu amado venha ao seu jardim", "e coma dos seus frutos mais finos.", "Vim ao meu jardim, minha irmã, minha esposa;", "colhi a minha mirra com o meu bálsamo,", "comi o meu favo com o meu mel,", "bebi o meu vinho com o meu leite.", "Comei, amigos, bebei,", "embriagai-vos, queridos!"]},
+  {"s": "Ela: a segunda busca noturna"},
+  {"v": 2, "l": ["Eu dormia, mas o meu coração velava.", "A voz do meu amado que bate!", "Abre-me, minha irmã, minha amada,", "minha pomba, minha perfeita,", "pois a minha cabeça está coberta de orvalho,", "e os meus cachos, das gotas da noite."]},
+  {"v": 3, "l": ["Já tirei a túnica:", "como vou vesti-la de novo?", "Já lavei os pés:", "como vou sujá-los?"], "np": 1},
+  {"v": 4, "l": ["O meu amado passou a mão pela abertura da porta,", "e as minhas entranhas estremeceram por ele."], "np": 1},
+  {"v": 5, "l": ["Levantei-me para abrir ao meu amado;", "as minhas mãos gotejavam mirra,", "e os meus dedos, mirra líquida,", "sobre a maçaneta da fechadura."], "np": 1},
+  {"v": 6, "l": ["Abri ao meu amado,", "mas o meu amado já se tinha ido, tinha desaparecido.", "A minha alma desfaleceu quando ele falou.", "Procurei-o e não o encontrei;", "chamei-o, e ele não me respondeu."], "np": 1},
+  {"v": 7, "l": ["Encontraram-me os guardas", "que fazem a ronda na cidade;", "bateram-me, feriram-me,", "tiraram-me o manto", "os guardas das muralhas."], "np": 1},
+  {"v": 8, "l": ["Eu vos conjuro, filhas de Jerusalém:", "se encontrardes o meu amado,", "que lhe direis?", "Que estou doente de amor."], "np": 1},
+  {"s": "O retrato do amado"},
+  {"v": 9, "l": ["Que tem o teu amado mais que os outros,", "ó mais bela das mulheres?", "Que tem o teu amado mais que os outros,", "para nos conjurares assim?"]},
+  {"v": 10, "l": ["O meu amado é alvo e rosado,", "distingue-se entre dez mil."], "np": 1},
+  {"v": 11, "l": ["A sua cabeça é ouro puro,", "os seus cachos são como cachos de tâmaras,", "negros como o corvo."], "np": 1},
+  {"v": 12, "l": ["Os seus olhos são como pombas", "junto aos regatos de água,", "banhadas em leite,", "pousadas à beira das águas."], "np": 1},
+  {"v": 13, "l": ["As suas faces são como canteiros de bálsamo,", "torres de perfumes;", "os seus lábios são lírios", "que gotejam mirra líquida."], "np": 1},
+  {"v": 14, "l": ["Os seus braços são cilindros de ouro", "engastados de pedras de Társis;", "o seu ventre é uma peça de marfim", "coberta de safiras."], "np": 1},
+  {"v": 15, "l": ["As suas pernas são colunas de mármore", "assentadas sobre bases de ouro puro;", "o seu aspecto é como o Líbano,", "imponente como os cedros."], "np": 1},
+  {"v": 16, "l": ["A sua boca é a própria doçura,", "e todo ele é encanto.", "Assim é o meu amado, assim é o meu amigo,", "ó filhas de Jerusalém."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "finos", "texto": "Estes dois primeiros versos são dela; em outras Bíblias, fecham o capítulo 4.", "origem": "projeto antigo, encurtada: numeração"}
+ ],
+ "comentarios": {}
+}

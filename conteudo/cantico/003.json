@@ -1,0 +1,27 @@
+{
+ "livro": "cantico",
+ "cap": 3,
+ "estado": "em preparo",
+ "atualizado": "2026-12-27",
+ "trechos": [
+  {"id": "1", "titulo": "Ela: a busca noturna", "de": 1},
+  {"id": "2", "titulo": "O coro: o cortejo de Salomão", "de": 6}
+ ],
+ "texto": [
+  {"s": "Ela: a busca noturna"},
+  {"v": 1, "l": ["No meu leito, durante a noite,", "procurei o amado da minha alma;", "procurei-o e não o encontrei."]},
+  {"v": 2, "l": ["Vou levantar-me e percorrer a cidade;", "pelas ruas e pelas praças", "procurarei o amado da minha alma.", "Procurei-o e não o encontrei."], "np": 1},
+  {"v": 3, "l": ["Encontraram-me os guardas", "que fazem a ronda na cidade:", "Vistes o amado da minha alma?"], "np": 1},
+  {"v": 4, "l": ["Mal passei por eles,", "encontrei o amado da minha alma.", "Agarrei-o e não o soltarei,", "até que o faça entrar na casa da minha mãe,", "no quarto daquela que me concebeu."], "np": 1},
+  {"v": 5, "l": ["Eu vos conjuro, filhas de Jerusalém,", "pelas gazelas e pelas corças do campo:", "não desperteis nem acordeis o amor,", "até que ele o queira."], "np": 1},
+  {"s": "O coro: o cortejo de Salomão"},
+  {"v": 6, "l": ["Quem é esta que sobe do deserto", "como uma coluna de fumaça,", "perfumada de mirra e de incenso", "e de todos os pós aromáticos do mercador?"]},
+  {"v": 7, "l": ["Eis a liteira de Salomão!", "Sessenta valentes a rodeiam,", "dos mais valentes de Israel,"], "np": 1},
+  {"v": 8, "l": ["todos armados de espada,", "peritos na guerra;", "cada um traz a espada à cinta,", "por causa dos perigos da noite."], "np": 1},
+  {"v": 9, "l": ["O rei Salomão fez para si um palanquim", "de madeira do Líbano;"], "np": 1},
+  {"v": 10, "l": ["fez as suas colunas de prata,", "o encosto de ouro,", "o assento de púrpura,", "o interior bordado com amor", "pelas filhas de Jerusalém."], "np": 1},
+  {"v": 11, "l": ["Saí e vede,", "filhas de Sião,", "o rei Salomão", "com a coroa com que a sua mãe o coroou", "no dia das suas núpcias,", "no dia da alegria do seu coração."], "np": 1}
+ ],
+ "notas": [],
+ "comentarios": {}
+}

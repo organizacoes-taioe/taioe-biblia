@@ -1,0 +1,44 @@
+{
+ "livro": "cantico",
+ "cap": 1,
+ "estado": "em preparo",
+ "atualizado": "2026-12-27",
+ "trechos": [
+  {"id": "1", "titulo": "O Cântico dos Cânticos", "de": 1},
+  {"id": "2", "titulo": "Ela: o desejo do amado", "de": 2},
+  {"id": "3", "titulo": "Ela: morena e formosa", "de": 5},
+  {"id": "4", "titulo": "Ele: a beleza da amada", "de": 8},
+  {"id": "5", "titulo": "Diálogo dos amados", "de": 12}
+ ],
+ "texto": [
+  {"s": "O Cântico dos Cânticos"},
+  {"v": 1, "t": "Cântico dos Cânticos, de Salomão."},
+  {"s": "Ela: o desejo do amado"},
+  {"v": 2, "l": ["Que ele me beije com os beijos da sua boca!", "Pois as tuas carícias são melhores que o vinho,"]},
+  {"v": 3, "l": ["e mais suave o aroma dos teus perfumes;", "o teu nome é como perfume derramado:", "por isso as jovens te amam."], "np": 1},
+  {"v": 4, "l": ["Arrasta-me atrás de ti: corramos!", "O rei me introduziu nos seus aposentos:", "exultemos e alegremo-nos em ti,", "celebremos as tuas carícias mais que o vinho.", "Com razão te amam!"], "np": 1},
+  {"s": "Ela: morena e formosa"},
+  {"v": 5, "l": ["Sou morena, mas formosa,", "ó filhas de Jerusalém,", "como as tendas de Quedar,", "como as cortinas de Salomão."]},
+  {"v": 6, "l": ["Não repareis que sou morena:", "foi o sol que me queimou.", "Os filhos da minha mãe se irritaram contra mim", "e me puseram a guardar as vinhas;", "a minha própria vinha eu não guardei."], "np": 1},
+  {"v": 7, "l": ["Dize-me, ó amado da minha alma,", "onde apascentas o rebanho,", "onde o fazes repousar ao meio-dia,", "por que haveria eu de andar como uma mulher velada", "junto aos rebanhos dos teus companheiros?"], "np": 1},
+  {"s": "Ele: a beleza da amada"},
+  {"v": 8, "l": ["Se não o sabes,", "ó mais bela das mulheres,", "segue as pegadas do rebanho", "e apascenta os teus cabritos", "junto às tendas dos pastores."]},
+  {"v": 9, "l": ["À égua dos carros do faraó", "eu te comparo, minha amada."], "np": 1},
+  {"v": 10, "l": ["As tuas faces são belas entre os brincos,", "o teu pescoço entre os colares."], "np": 1},
+  {"v": 11, "l": ["Faremos para ti brincos de ouro", "com incrustações de prata."], "np": 1},
+  {"s": "Diálogo dos amados"},
+  {"v": 12, "l": ["Enquanto o rei está no seu divã,", "o meu nardo exala o seu perfume."]},
+  {"v": 13, "l": ["O meu amado é para mim um saquinho de mirra", "que repousa entre os meus seios."], "np": 1},
+  {"v": 14, "l": ["O meu amado é para mim um cacho de hena", "nas vinhas de Engadi."], "np": 1},
+  {"v": 15, "l": ["Como és bela, minha amada,", "como és bela!", "Os teus olhos são pombas."], "np": 1},
+  {"v": 16, "l": ["Como és belo, meu amado,", "como és encantador!", "O nosso leito é verdejante;"], "np": 1},
+  {"v": 17, "l": ["as vigas da nossa casa são de cedro,", "e o nosso teto, de cipreste."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "Cântico dos Cânticos quer dizer o cântico por excelência, o maior dos cânticos. Israel e a Igreja sempre leram este poema de amor como imagem do amor entre Deus e o seu povo, entre Cristo e a Igreja, entre Deus e a alma.", "origem": "projeto antigo, encurtada"},
+  {"id": "n02", "v": 2, "texto": "Os subtítulos dizem quem fala (ela, ele, o coro) e não fazem parte do texto.", "origem": "projeto antigo, encurtada"},
+  {"id": "n03", "v": 5, "apos": "Quedar", "texto": "Quedar era uma tribo nômade do deserto; as suas tendas, de pelo de cabra, eram escuras.", "origem": "projeto antigo, sem a variante"},
+  {"id": "n04", "v": 14, "apos": "Engadi", "texto": "Engadi é um oásis na margem do mar Morto.", "origem": "nova: lugar"}
+ ],
+ "comentarios": {}
+}

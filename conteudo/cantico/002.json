@@ -1,0 +1,33 @@
+{
+ "livro": "cantico",
+ "cap": 2,
+ "estado": "em preparo",
+ "atualizado": "2026-12-27",
+ "trechos": [
+  {"id": "1", "titulo": "O lírio entre os espinhos", "de": 1},
+  {"id": "2", "titulo": "Ela: a visita do amado na primavera", "de": 8}
+ ],
+ "texto": [
+  {"s": "O lírio entre os espinhos"},
+  {"v": 1, "l": ["Eu sou o narciso de Saron,", "o lírio dos vales."]},
+  {"v": 2, "l": ["Como o lírio entre os espinhos,", "assim é a minha amada entre as jovens."], "np": 1},
+  {"v": 3, "l": ["Como a macieira entre as árvores do bosque,", "assim é o meu amado entre os jovens.", "À sua sombra desejada me sentei,", "e o seu fruto é doce ao meu paladar."], "np": 1},
+  {"v": 4, "l": ["Ele me levou à casa do vinho,", "e a sua bandeira sobre mim é o amor."], "np": 1},
+  {"v": 5, "l": ["Sustentai-me com bolos de passas,", "reanimai-me com maçãs,", "pois estou doente de amor."], "np": 1},
+  {"v": 6, "l": ["A sua mão esquerda está sob a minha cabeça,", "e a sua direita me abraça."], "np": 1},
+  {"v": 7, "l": ["Eu vos conjuro, filhas de Jerusalém,", "pelas gazelas e pelas corças do campo:", "não desperteis nem acordeis o amor,", "até que ele o queira."], "np": 1},
+  {"s": "Ela: a visita do amado na primavera"},
+  {"v": 8, "l": ["A voz do meu amado!", "Ei-lo que vem,", "saltando pelos montes,", "pulando pelas colinas."]},
+  {"v": 9, "l": ["O meu amado é como a gazela", "ou como o filhote do cervo.", "Ei-lo parado", "atrás do nosso muro,", "olhando pelas janelas,", "espreitando pelas grades."], "np": 1},
+  {"v": 10, "l": ["O meu amado fala e me diz:", "Levanta-te, minha amada,", "minha formosa, e vem!"], "np": 1},
+  {"v": 11, "l": ["Pois eis que o inverno passou,", "a chuva cessou e se foi."], "np": 1},
+  {"v": 12, "l": ["Aparecem as flores na terra,", "chegou o tempo da poda,", "e a voz da rola se ouve", "na nossa terra."], "np": 1},
+  {"v": 13, "l": ["A figueira já dá os seus figos verdes,", "e as vinhas em flor exalam o seu perfume.", "Levanta-te, minha amada,", "minha formosa, e vem!"], "np": 1},
+  {"v": 14, "l": ["Minha pomba, nas fendas do rochedo,", "no esconderijo dos penhascos,", "mostra-me o teu rosto,", "faze-me ouvir a tua voz,", "pois a tua voz é doce,", "e o teu rosto é encantador."], "np": 1},
+  {"v": 15, "l": ["Apanhai-nos as raposas, as pequenas raposas", "que devastam as vinhas,", "pois as nossas vinhas estão em flor."], "np": 1},
+  {"v": 16, "l": ["O meu amado é meu, e eu sou dele;", "ele apascenta entre os lírios."], "np": 1},
+  {"v": 17, "l": ["Antes que sopre a brisa do dia", "e fujam as sombras,", "volta, meu amado,", "sê como a gazela", "ou como o filhote do cervo", "sobre os montes de Beter."], "np": 1}
+ ],
+ "notas": [],
+ "comentarios": {}
+}

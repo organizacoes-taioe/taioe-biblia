@@ -1,0 +1,34 @@
+{
+ "livro": "cantico",
+ "cap": 4,
+ "estado": "em preparo",
+ "atualizado": "2026-12-27",
+ "trechos": [
+  {"id": "1", "titulo": "Ele: a beleza da amada", "de": 1},
+  {"id": "2", "titulo": "Ele: o jardim fechado", "de": 8}
+ ],
+ "texto": [
+  {"s": "Ele: a beleza da amada"},
+  {"v": 1, "l": ["Como és bela, minha amada,", "como és bela!", "Os teus olhos são pombas", "por trás do teu véu.", "Os teus cabelos são como um rebanho de cabras", "que descem do monte Galaad."]},
+  {"v": 2, "l": ["Os teus dentes são como um rebanho de ovelhas tosquiadas", "que sobem do banho:", "todas têm gêmeos,", "e nenhuma delas é estéril."], "np": 1},
+  {"v": 3, "l": ["Os teus lábios são como uma fita escarlate,", "e a tua fala é encantadora;", "as tuas faces são como metades de romã", "por trás do teu véu."], "np": 1},
+  {"v": 4, "l": ["O teu pescoço é como a torre de Davi,", "construída com ameias:", "mil escudos pendem dela,", "todas as armaduras dos valentes."], "np": 1},
+  {"v": 5, "l": ["Os teus dois seios são como dois filhotes,", "gêmeos de uma gazela,", "que pastam entre os lírios."], "np": 1},
+  {"v": 6, "l": ["Antes que sopre a brisa do dia", "e fujam as sombras,", "irei ao monte da mirra", "e à colina do incenso."], "np": 1},
+  {"v": 7, "l": ["Tu és toda bela, minha amada,", "e não há mancha em ti."], "np": 1},
+  {"s": "Ele: o jardim fechado"},
+  {"v": 8, "l": ["Comigo, do Líbano, ó esposa,", "comigo, do Líbano, vem!", "Contempla desde o cume do Amana,", "desde o cume do Sanir e do Hermon,", "das tocas dos leões,", "dos montes dos leopardos."]},
+  {"v": 9, "l": ["Tu me roubaste o coração, minha irmã, minha esposa,", "tu me roubaste o coração com um só dos teus olhares,", "com uma só pérola do teu colar."], "np": 1},
+  {"v": 10, "l": ["Como são belas as tuas carícias, minha irmã, minha esposa!", "As tuas carícias são melhores que o vinho,", "e o aroma dos teus perfumes, mais que todos os bálsamos."], "np": 1},
+  {"v": 11, "l": ["Os teus lábios, ó esposa, destilam o mel do favo;", "há mel e leite sob a tua língua,", "e o perfume das tuas vestes", "é como o perfume do Líbano."], "np": 1},
+  {"v": 12, "l": ["És um jardim fechado, minha irmã, minha esposa,", "uma nascente fechada, uma fonte selada."], "np": 1},
+  {"v": 13, "l": ["Os teus rebentos são um pomar de romãzeiras,", "com os frutos mais finos,", "hena com nardo,"], "np": 1},
+  {"v": 14, "l": ["nardo e açafrão,", "cálamo e canela,", "com todas as árvores de incenso,", "mirra e aloés,", "com todos os bálsamos mais finos."], "np": 1},
+  {"v": 15, "l": ["És a fonte dos jardins,", "o poço de águas vivas", "que descem do Líbano."], "np": 1},
+  {"v": 16, "l": ["Levanta-te, vento norte,", "vem, vento sul!", "Soprai sobre o meu jardim,", "para que se espalhem os seus perfumes."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 9, "apos": "irmã", "texto": "«Minha irmã» é expressão de ternura, comum na poesia de amor do antigo Oriente.", "origem": "projeto antigo"}
+ ],
+ "comentarios": {}
+}
