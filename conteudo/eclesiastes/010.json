@@ -1,0 +1,126 @@
+{
+ "livro": "eclesiastes",
+ "cap": 10,
+ "estado": "em revisão",
+ "atualizado": "2026-12-27",
+ "trechos": [
+  {"id": "1", "titulo": "Um pouco de insensatez", "de": 1},
+  {"id": "2", "titulo": "Os riscos de cada trabalho e as palavras do insensato", "de": 8},
+  {"id": "3", "titulo": "O rei e os príncipes", "de": 16}
+ ],
+ "texto": [
+  {"s": "Um pouco de insensatez"},
+  {"v": 1, "l": ["Moscas mortas fazem cheirar mal e fermentar o óleo do perfumista;", "um pouco de insensatez pesa mais que a sabedoria e a glória."]},
+  {"v": 2, "l": ["O coração do sábio o leva para a direita,", "e o coração do insensato, para a esquerda."], "np": 1},
+  {"v": 3, "t": "E, quando o insensato anda pelo caminho, falta-lhe o juízo, e ele diz a todos que é insensato.", "np": 1},
+  {"v": 4, "t": "Se a ira do governante se levantar contra ti, não deixes o teu lugar, pois a calma evita grandes faltas.", "np": 1},
+  {"v": 5, "t": "Há um mal que vi debaixo do sol, como um erro que procede de quem governa:", "np": 1},
+  {"v": 6, "t": "a insensatez é posta em lugares muito elevados, e os ricos ficam sentados em lugares baixos."},
+  {"v": 7, "t": "Vi escravos a cavalo e príncipes andando a pé como escravos."},
+  {"s": "Os riscos de cada trabalho e as palavras do insensato"},
+  {"v": 8, "l": ["Quem cava uma cova nela pode cair,", "e quem derruba um muro pode ser picado por uma serpente."]},
+  {"v": 9, "l": ["Quem extrai pedras pode ferir-se com elas,", "e quem racha lenha corre perigo."], "np": 1},
+  {"v": 10, "t": "Se o ferro está cego e não se afia o gume, é preciso redobrar a força; mas a vantagem de ter êxito está na sabedoria.", "np": 1},
+  {"v": 11, "t": "Se a serpente morde antes de ser encantada, de nada serve o encantador.", "np": 1},
+  {"v": 12, "l": ["As palavras da boca do sábio são cheias de graça,", "mas os lábios do insensato o devoram."], "np": 1},
+  {"v": 13, "l": ["O começo das suas palavras é insensatez,", "e o fim da sua fala, loucura perversa."], "np": 1},
+  {"v": 14, "l": ["O insensato multiplica as palavras;", "mas o homem não sabe o que acontecerá,", "e quem lhe dirá o que virá depois dele?"], "np": 1},
+  {"v": 15, "l": ["O trabalho do insensato o cansa,", "pois nem sabe o caminho da cidade."], "np": 1},
+  {"s": "O rei e os príncipes"},
+  {"v": 16, "l": ["Ai de ti, terra, cujo rei é um menino,", "e cujos príncipes banqueteiam desde a manhã!"]},
+  {"v": 17, "l": ["Feliz de ti, terra, cujo rei é de estirpe nobre,", "e cujos príncipes comem na hora certa,", "para ganhar forças, e não para beber!"], "np": 1},
+  {"v": 18, "l": ["Pela preguiça o madeiramento cede,", "e pelas mãos frouxas a casa goteja."], "np": 1},
+  {"v": 19, "l": ["Para rir se fazem banquetes,", "o vinho alegra a vida,", "e o dinheiro responde a tudo."], "np": 1},
+  {"v": 20, "l": ["Nem em pensamento maldigas o rei,", "nem no teu quarto de dormir maldigas o rico,", "pois uma ave do céu levaria a tua voz,", "e um ser alado contaria o que disseste."], "np": 1}
+ ],
+ "notas": [],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "moscas",
+     "titulo": "As moscas mortas que estragam o perfume",
+     "versiculos": [1],
+     "itens": [
+      {"id": "gregorio-magno-moralia-10-1-moscas-pensamentos", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Comentário moral ao livro de Jó (Moralia in Iob)", "passagem": "Moralia in Iob, livro XVIII, PL 76, col. 78", "texto": "Por isso se diz em outro lugar: As moscas que morrem estragam a suavidade do perfume, porque os pensamentos supérfluos, que sem cessar nascem e morrem numa alma ocupada com as coisas da carne, estragam aquela suavidade com que cada um foi ungido interiormente pelo Espírito, pois não deixam que ela seja saboreada por inteiro.", "link": "https://mlat.uzh.ch/php_modules/download.php?idno=8054&type=file-txt", "original": "Unde alias dicitur: Muscae morientes perdunt suavitatem unguenti, quia cogitationes superfluae, quae assidue in animo carnalia cogitante et nascuntur et deficiunt, eam suavitatem qua unusquisque intrinsecus per spiritum unctus est perdunt, quoniam integritate ejus perfrui non permittunt"},
+      {"id": "bernardo-diversis-10-1-lingua-mosca", "autor": "São Bernardo de Claraval", "sobre": "abade cisterciense (1090–1153), Doutor da Igreja", "obra": "Sermões sobre diversos assuntos (Sermones de diversis)", "passagem": "Sermones de diversis, PL 183, col. 585", "texto": "Coisa leve é a palavra; pequena carne, tenra e mole, é a língua do homem: que sábio lhe daria grande importância? Coisa leve é, sim, a palavra, porque voa com leveza, mas fere gravemente. Passa depressa, mas queima fundo; entra facilmente na alma, mas não sai com facilidade; é proferida sem esforço, mas não se chama de volta sem esforço; voa facilmente, e por isso facilmente viola a caridade. Coisa sem valor é uma mosca que morre, mas estraga o óleo perfumado. […] A língua é um membro tenro, e no entanto mal se consegue contê-la; […] é um pequeno membro, mas, se não tomares cuidado, um grande mal.", "link": "https://mlat.uzh.ch/php_modules/download.php?idno=11257&type=file-txt", "original": "Levis res est sermo; tenera, mollis, et exigua caro lingua hominis: quis sapiens magni pendat? Levis quidem res sermo, quia leviter volat, sed graviter vulnerat. Leviter transit sed graviter urit; leviter penetrat animum, sed non leviter exit; profertur leviter, sed non leviter revocatur; facile volat, atque ideo facile violat charitatem. Vilis res est musca moriens, sed exterminat oleum suavitatis [...] Tenerum membrum lingua, attamen vix teneri potest; substantia quidem infirmum atque exiguum, sed usu magnum et validum invenitur. Modicum membrum est; sed, nisi caveas, magnum malum"},
+      {"id": "sales-vida-devota-1-22-moscas-pecados-veniais", "autor": "São Francisco de Sales", "sobre": "bispo de Genebra (1567–1622), Doutor da Igreja", "obra": "Introdução à vida devota (Introduction à la vie dévote)", "passagem": "Introdução à vida devota I, 22 (Œuvres, edição de Annecy, t. 3)", "texto": "As moscas mortas, diz o sábio, estragam a suavidade do perfume. Ele quer dizer que as moscas que mal pousam no perfume e dele comem de passagem só estragam o que apanham, e o resto fica inteiro; mas, quando morrem dentro do perfume, tiram-lhe o valor e fazem que seja desprezado. Do mesmo modo, os pecados veniais que chegam a uma alma devota e não se demoram nela não lhe fazem muito dano; mas, se esses mesmos pecados permanecem na alma pelo apego que ela lhes tem, fazem-na perder sem dúvida a suavidade do perfume, isto é, a santa devoção.", "link": "https://archive.org/details/oeuvresdesaintfr03fran", "original": "Les mouches mourantes, dit le Sage, perdent et gastent la suavité de l'onguent : il veut dire que les mouches, ne s'arrestans gueres sur l'onguent, mais le mangeans en passant, ne gastent que ce qu'elles prennent, le reste demeurant en son entier ; mais quand elles meurent emmi l'onguent, elles luy ostent son prix et le mettent a desdain. Et de mesme, les péchés venielz, arrivans en une ame dévote et ne s'y arrestans pas long tems, ne l'endommagent pas beaucoup ; mais si ces mesmes péchés demeurent dans l'ame pour l'affection qu'elle y met, ilz luy font perdre sans doute la suavité de l'onguent, c'est a dire la sainte dévotion."}
+     ]
+    },
+    {
+     "id": "direita",
+     "titulo": "O coração do sábio o leva para a direita",
+     "versiculos": [2],
+     "itens": [
+      {"id": "jeronimo-comm-eccl-10-2-coracao-a-direita", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário ao Eclesiastes (Commentarius in Ecclesiasten)", "passagem": "Sobre Ecl 10,2 (PL 23)", "texto": "O justo não tem em si lado esquerdo: nele tudo é direito. […] Quem é sábio pensa sempre no mundo que há de vir, que leva para a direita. Mas quem é insensato pensa no presente, que está colocado à esquerda.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEc", "original": "Justus enim sinistram in se non habet, sed totum in eo dextrum est [...] Qui ergo sapiens est, semper de futuro saeculo cogitat, quod ducit ad dextram. Qui vero insipiens, de praesenti, quod positum est in sinistra"},
+      {"id": "lapide-eccl-10-2-coracao-mora-na-sabedoria", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao Eclesiastes (Commentaria in Ecclesiasten)", "passagem": "Comentário ao Eclesiastes, cap. X (Commentaria in Sacram Scripturam, t. IV, 1855)", "texto": "O coração do sábio está à direita, isto é, na sabedoria, na prudência e na virtude: a ela se aplica por dentro, nela como que se demora e habita. O coração do insensato, porém, está à esquerda, isto é, na insensatez, na imprudência e na cobiça: nela se instala e a ela se entrega por inteiro.", "link": "https://archive.org/details/bub_gb_5tfQDAkGsa4C", "original": "Cor sapientis est in dextera, id est in sapientia, hoc est in prudentia et virtute; illi enim intus intendit, et in ea quasi moratur et habitat: stulti vero cor in sinistro, id est in stultitia, puta in imprudentia et concupiscentia; illi enim totus insidet et incumbit."}
+     ]
+    },
+    {
+     "id": "lugar",
+     "titulo": "«Não deixes o teu lugar»: firmeza diante da ira e da tentação",
+     "versiculos": [4],
+     "itens": [
+      {"id": "olimpiodoro-comm-eccl-10-4-nao-dar-lugar-tentacao", "autor": "Olimpiodoro de Alexandria", "sobre": "diácono de Alexandria (séc. VI), comentador de Jó e do Eclesiastes", "obra": "Comentário ao Eclesiastes (Commentarii in Ecclesiasten)", "passagem": "Sobre Ecl 10,4 (PG 93, 477–628)", "texto": "Se, pois, diz ele, enquanto pensas nas coisas do alto e caminhas para elas, saltar sobre ti o espírito daquele que domina, querendo arrancar a tua mente do caminho para o alto, impede-o, fecha-lhe as subidas, não o recebas de lado nenhum, obstruindo-lhe todos os sentidos. […] E, se ele sugerir alguma coisa em pensamento, não abandones o teu lugar: fecha a porta à impureza pela castidade e repele o ódio pela caridade.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Olympiodus%20Deacon%20of%20Alexandria_PG%2093/Commentarii%20in%20Ecclesiasten.pdf", "original": "Ἐὰν οὖν, φησὶ, τὰ ἄνω σοῦ φρονοῦντος, καὶ πρὸς τὰ ἄνω ὁδεύοντος, ἀναπηδήσῃ ἐπὶ σὲ πνεῦμα τοῦ ἐξουσιάζοντος, κατασπάσαι σου τὴν διάνοιαν τῆς πρὸς τὰ ἄνω πορείας βουλόμενος, ἀποκώλυσον, ἀπόκλεισον αὐτῷ τὰς ἀναβάσεις, μηδαμόθεν αὐτὸν εἰσδεχόμενος, πάσας αὐτῷ τὰς αἰσθήσεις ἀποφράττων [...] Εἰ δὲ καὶ κατὰ διάνοιάν τι ὑποβάλλῃ, τόπον σου μὴ ἀφῇς, ἀποκλείων μὲν τὴν πορνείαν διὰ σωφροσύνης, διὰ δὲ ἀγάπης τὸ μῖσος ἀποκρουόμενος"},
+      {"id": "gregorio-magno-moralia-10-4-lugar-da-humildade", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Comentário moral ao livro de Jó (Moralia in Iob)", "passagem": "Moralia in Iob, PL 75, col. 621", "texto": "É como se dissesse claramente: Se vês que o espírito do tentador prevalece contra ti em alguma coisa, não abandones a humildade da penitência.", "link": "https://mlat.uzh.ch/php_modules/download.php?idno=21427&type=file-txt", "original": "Ac si aperte dicat: Si tentatoris spiritum contra te in aliquo praevalere consideras, humilitatem poenitentiae non relinquas"},
+      {"id": "boaventura-comm-eccl-10-4-nao-deixes-o-lugar-da-paciencia", "autor": "São Boaventura", "sobre": "ministro geral franciscano (1217/21–1274), bispo, Doutor da Igreja", "obra": "Comentário ao Eclesiastes (Commentarius in Ecclesiasten)", "passagem": "Comentário ao Eclesiastes 10, sobre o v. 4 (Opera omnia, t. VI, Quaracchi, 1893)", "texto": "Se o sopro daquele que tem o poder, isto é, a fúria do superior, pois aqui sopro quer dizer fúria, se levantar contra ti para te oprimir, não deixes o teu lugar, isto é, o lugar da paciência e da constância, no qual a alma descansa, conforme a palavra do Senhor em São Lucas: é pela vossa paciência que possuireis as vossas almas.", "link": "https://archive.org/details/doctorisseraphic06bona", "original": "Si spiritus potestatem habentis, id est furor praelati; spiritus enim furor dicitur [...] Ascenderit super te, ad opprimendum scilicet [...] Locum tuum ne dimiseris, id est locum patientiae et constantiae, in quo anima conquiescit, secundum illud Lucae vigesimo primo: « In patientia vestra possidebitis animas vestras »"}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "cova",
+     "titulo": "A cova, o muro derrubado e o ferro cego",
+     "versiculos": [8, 9, 10],
+     "itens": [
+      {"id": "olimpiodoro-comm-eccl-10-8-cova-o-pecado-castiga", "autor": "Olimpiodoro de Alexandria", "sobre": "diácono de Alexandria (séc. VI), comentador de Jó e do Eclesiastes", "obra": "Comentário ao Eclesiastes (Commentarii in Ecclesiasten)", "passagem": "Sobre Ecl 10,8 (PG 93, 477–628)", "texto": "Quem peca é o primeiro a castigar a própria alma. Pois quem ama a injustiça odeia a sua alma; por aquilo em que alguém peca, por isso mesmo é castigado.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Olympiodus%20Deacon%20of%20Alexandria_PG%2093/Commentarii%20in%20Ecclesiasten.pdf", "original": "Ὁ ἁμαρτάνων αὐτὸς πρῶτος τὴν ἑαυτοῦ ψυχὴν τιμωρεῖται· Ὁ γὰρ ἀγαπῶν τὴν ἀδικίαν, μισεῖ τὴν ἑαυτοῦ ψυχήν· δι' ὧν τις ἁμαρτάνει, διὰ τούτων κολάζεται"},
+      {"id": "olimpiodoro-comm-eccl-10-8-muro-lei-divina", "autor": "Olimpiodoro de Alexandria", "sobre": "diácono de Alexandria (séc. VI), comentador de Jó e do Eclesiastes", "obra": "Comentário ao Eclesiastes (Commentarii in Ecclesiasten)", "passagem": "Sobre Ecl 10,8 (PG 93, 477–628)", "texto": "O muro da alma é a lei divina, o temor de Deus e o verdadeiro conhecimento da doutrina. Quem, pois, despreza o temor de Deus e transgride os mandamentos, ou cai, pelo pecado, num falso conhecimento, sendo a serpente quem o provoca, fica desprotegido e despido da graça divina, e será mordido.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Olympiodus%20Deacon%20of%20Alexandria_PG%2093/Commentarii%20in%20Ecclesiasten.pdf", "original": "Φραγμὸς τῆς ψυχῆς ὁ θεῖος νόμος καὶ φόβος, καὶ ἡ τῶν δογμάτων ἀληθὴς γνῶσις. Ὁ τοίνυν καταφρονήσας τοῦ θείου φόβου, καὶ τὰς ἐντολὰς παραβαίνων, ἢ καὶ ψευδωνύμῳ γνώσει περιπίπτων ὑπὸ τῆς ἁμαρτίας, καὶ ταύτην ἐνεργοῦντος τοῦ ὄφεως, ἀφύλακτος ὢν καὶ γυμνὸς τῆς θείας χάριτος, δηχθήσεται"},
+      {"id": "jeronimo-comm-eccl-10-10-ferro-cego-estudo", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário ao Eclesiastes (Commentarius in Ecclesiasten)", "passagem": "Sobre Ecl 10,10 (PL 23)", "texto": "Acontece às vezes que alguém, tendo um pouco de saber e enchendo-se de soberba, deixa de aprender e de ler; e aos poucos, porque nada se lhe acrescenta, vai perdendo o que tinha, o peito fica vazio de ensinamentos, e o ferro que era afiado fica cego: pois o ócio e a preguiça são como uma ferrugem da sabedoria. Se, pois, alguém sofrer isto, não desespere do remédio para se curar, mas vá ao mestre, deixe-se instruir de novo por ele, e, depois de trabalho, esforço e muito suor, poderá recuperar a sabedoria que perdera.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEc", "original": "Evenit quippe interdum, ut cum modicum scientiae quis habuerit, elatus in superbiam, discere desistat et legere, et paulatim ex eo, quod nihil ei additur, subtrahatur, et vacuum disciplinis pectus remaneat, ferrumque, quod acutum fuerat, hebetetur: otium enim et desidia quasi quaedam rubigo sapientiae est [...] Si igitur quis hoc passus fuerit, non desperet remedium sanitatis, sed vadat ad magistrum, et rursum instruatur ab eo, et post laborem et industriam, sudoremque nimium, valebit sapientiam recipere quam amiserat"}
+     ]
+    },
+    {
+     "id": "fala",
+     "titulo": "As palavras do sábio e o insensato que não sabe o caminho da cidade",
+     "versiculos": [12, 13, 14, 15],
+     "itens": [
+      {"id": "olimpiodoro-comm-eccl-10-12-palavra-com-graca", "autor": "Olimpiodoro de Alexandria", "sobre": "diácono de Alexandria (séc. VI), comentador de Jó e do Eclesiastes", "obra": "Comentário ao Eclesiastes (Commentarii in Ecclesiasten)", "passagem": "Sobre Ecl 10,12 (PG 93, 477–628)", "texto": "A palavra do sábio não é áspera e inútil, nem mole e frouxa; ao contrário, é agradável e também corrige, e não deixa que os discípulos se percam. […] O insensato prejudica tanto a própria alma como a dos que lhe dão ouvidos.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Olympiodus%20Deacon%20of%20Alexandria_PG%2093/Commentarii%20in%20Ecclesiasten.pdf", "original": "Ὁ γὰρ τοῦ σοφοῦ λόγος οὔτε αὐστηρός ἐστι, καὶ ἄχρηστος, οὔτε χαῦνος, καὶ ἔκλυτος· ἀλλὰ καὶ χα ρίεις, καὶ ἐπιστύφων, καὶ οὐκ ἐῶν διαῤῥεῖν τοὺς παιδευομένους [...] Τήν τε γὰρ ἑαυτοῦ βλάπτει ψυχὴν, καὶ τῶν πειθομένων"},
+      {"id": "jeronimo-comm-eccl-10-15-caminho-da-cidade-sem-guia", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário ao Eclesiastes (Commentarius in Ecclesiasten)", "passagem": "Sobre Ecl 10,15 (PL 23)", "texto": "Eles procuraram a verdade com todo o empenho; mas, como não tiveram um guia que lhes mostrasse o caminho e julgaram poder alcançar a sabedoria com os sentidos humanos, não chegaram à cidade.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEc", "original": "Veritatem illi quidem omni studio quaesierunt; sed quia non habuerunt ducem, et praevium itineris, et humanis sensibus rati sunt se comprehendere posse sapientiam, ad civitatem minime pervenerunt"}
+     ]
+    }
+   ]
+  },
+  "3": {
+   "temas": [
+    {
+     "id": "rei",
+     "titulo": "«Ai de ti, terra, cujo rei é um menino»: quem governa a alma",
+     "versiculos": [16, 17],
+     "itens": [
+      {"id": "gregorio-magno-moralia-10-16-comer-de-manha", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Comentário moral ao livro de Jó (Moralia in Iob)", "passagem": "Moralia in Iob, PL 75, col. 1155", "texto": "Como a manhã é o primeiro tempo do dia, e a tarde o último, não devemos de modo nenhum saciar-nos com a prosperidade desta vida, que vem primeiro, mas com os bens que se seguem no fim do dia, isto é, no fim do mundo. Comem, pois, de manhã os que se exaltam com as prosperidades deste mundo e, cuidando com ardor das coisas presentes, não pensam nas futuras.", "link": "https://mlat.uzh.ch/php_modules/download.php?idno=21427&type=file-txt", "original": "Quia enim mane primum diei tempus est, et vespere extremum, nequaquam reficiendi sumus de hujus vitae prosperitatae quae praevenit, sed de his quae in fine diei, id est in mundi termino sequuntur. Mane ergo comedunt, qui de hujus mundi prosperitatibus extolluntur, et dum praesentia vehementer curant, futura non cogitant"},
+      {"id": "olimpiodoro-comm-eccl-10-16-17-alma-cidade-rei", "autor": "Olimpiodoro de Alexandria", "sobre": "diácono de Alexandria (séc. VI), comentador de Jó e do Eclesiastes", "obra": "Comentário ao Eclesiastes (Commentarii in Ecclesiasten)", "passagem": "Sobre Ecl 10,16-17 (PG 93, 477–628)", "texto": "Em sentido figurado, a cidade é a alma, e o seu rei é a mente; se o seu caráter for imaturo e ela tiver como príncipes os impulsos dos pensamentos, entregues à gula e aos prazeres, cairá sobre ela o ai. […] Mas, se a alma e a sua mente forem criadas nos ensinamentos divinos, ela é filha de homens livres e tem impulsos de pensamento que fazem tudo a seu tempo, tanto o que convém ao corpo como o que é próprio da alma.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Olympiodus%20Deacon%20of%20Alexandria_PG%2093/Commentarii%20in%20Ecclesiasten.pdf", "original": "πόλις τροπικῶς ἡ ψυχή· ἧς ὁ βασιλεὺς νοῦς· ἐὰν ᾖ τὸ ἦθος νεαρώτερον, καὶ τὰς ὁρμὰς τῶν λογισμῶν οἱονεὶ ἄρχοντας ἔχων, γαστριμαργίᾳ καὶ ἡδοναῖς σχολάζοντας, τὸ οὐαὶ προσκείμενον ἕξει [...] εἰ δὲ ἡ ψυχὴ, καὶ ὁ ταύτης νοῦς, τοῖς θείοις ἐντραφῇ μαθήμασιν, υἱός ἐστι ἐλευθέρων, καὶ ὁρμὰς ἔχει λογισμῶν κατὰ καιρὸν πάντα πραττούσας, τά τε σώματι καθήκοντα, καὶ ὅσα τῇ ψυχῇ κατάλληλα"}
+     ]
+    },
+    {
+     "id": "goteira",
+     "titulo": "Pela preguiça o madeiramento cede e a casa goteja",
+     "versiculos": [18],
+     "itens": [
+      {"id": "cassiano-collationes-10-18-goteira-descuido", "autor": "São João Cassiano", "sobre": "monge e abade em Marselha (c. 360–c. 435), mestre da vida monástica", "obra": "Conferências (Collationes)", "passagem": "Conferências, VI, 17, PL 49, col. 667–668", "texto": "Pois pela preguiça o madeiramento cede, e pela moleza das mãos a casa goteja. Isso acontece espiritualmente com a alma. […] Com acerto, pois, comparou o descuido da mente a um terraço e a um telhado abandonado: por ele penetram primeiro na alma como que pequeníssimas goteiras das paixões, que, se forem desprezadas como pequenas e leves, apodrecem as vigas das virtudes, e depois entra a chuva abundante dos vícios.", "link": "https://mlat.uzh.ch/php_modules/download.php?idno=7530&type=file-txt", "original": "In pigritiis enim humiliabitur contignatio, et in segnitie manuum stillabit domus. Quod animae spiritaliter evenire [...] Eleganter ergo mentis incuriam domati comparavit tectoque neglecto, per quam primo quidem velut minutissima quaedam penetrant ad animam stillicidia passionum, quae si velut parva ac levia negligantur, corrumpunt tigna virtutum, et post haec influunt imbre largissimo vitiorum"},
+      {"id": "boaventura-comm-eccl-10-18-edificio-espiritual-preguica", "autor": "São Boaventura", "sobre": "ministro geral franciscano (1217/21–1274), bispo, Doutor da Igreja", "obra": "Comentário ao Eclesiastes (Commentarius in Ecclesiasten)", "passagem": "Comentário ao Eclesiastes 10, sobre o v. 18 (Opera omnia, t. VI, Quaracchi, 1893)", "texto": "Chama-se madeiramento a união das vigas que cobrem a casa. Ele cede pela preguiça, porque a casa, quando se descuida de a reparar, desaba. Assim também o edifício espiritual é destruído pela preguiça, como dizem os Provérbios: quem é mole e frouxo no seu trabalho é irmão de quem destrói o que fez.", "link": "https://archive.org/details/doctorisseraphic06bona", "original": "Contignatio dicitur coniunctio lignorum ad cooperiendam domum. Ista humiliatur in pigritiis, quia, dum negligitur reparari, corruit; sic etiam destruitur aedificium spirituale per pigritiam; Proverbiorum decimo octavo: « Qui mollis et dissolutus est in opere suo frater est opera sua dissipantis »."}
+     ]
+    },
+    {
+     "id": "segredo",
+     "titulo": "Nem em pensamento maldigas o rei",
+     "versiculos": [20],
+     "itens": [
+      {"id": "jeronimo-comm-eccl-10-20-nem-no-coracao", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário ao Eclesiastes (Commentarius in Ecclesiasten)", "passagem": "Sobre Ecl 10,20 (PL 23)", "texto": "Mas é melhor ouvir o preceito de modo que saibamos que nos é mandado não somente nada dizer temerariamente contra Cristo, mas também, no segredo do coração, por mais que diversas tribulações nos apertem, não consentir em nada blasfemo, em nada ímpio.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEc", "original": "Sed melius est sic audire praeceptum, ut sciamus nobis esse mandatum, non solum contra Christum temere nihil loquendum, verum etiam in arcanis cordis, quamvis variis tribulationibus coarctemur, nihil blasphemum, nihil impium sentiendum"},
+      {"id": "lapide-eccl-10-20-as-aves-do-ceu-segredo", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao Eclesiastes (Commentaria in Ecclesiasten)", "passagem": "Comentário ao Eclesiastes, cap. X (Commentaria in Sacram Scripturam, t. IV, 1855)", "texto": "Do mesmo modo, dizemos em um ditado que os bosques e as sebes têm ouvidos, porque o que ali se diz, como em lugar deserto e escondido, muitas vezes é visto, ouvido e sabido por alguém que está ali oculto ou observa de longe. […] Por isso Santo Euquério, na carta a Valeriano, ensina com sabedoria: mesmo em segredo, o que não queres que os homens saibam, não faças; o que não queres que Deus saiba, não penses.", "link": "https://archive.org/details/bub_gb_5tfQDAkGsa4C", "original": "Simili modo et proverbio dicimus sylvas et sepes habere aures, quia quae ibidem quasi in loco deserto et secreto dicuntur, saepe ab aliquo ibidem latitante vel eminus spectante, videntur, audiuntur et cognoscuntur. [...] Quocirca sapienter S. Eucherius epist. ad Valerianum, ita praecipit: Etiam in secretis tuis, quod velis homines nescire, ne feceris; quod Deum, ne cogitaveris."}
+     ]
+    }
+   ]
+  }
+ }
+}

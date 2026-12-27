@@ -1,0 +1,74 @@
+{
+ "livro": "eclesiastes",
+ "cap": 6,
+ "estado": "em revisão",
+ "atualizado": "2026-12-27",
+ "trechos": [
+  {"id": "1", "titulo": "Bens de que não se goza", "de": 1},
+  {"id": "2", "titulo": "O desejo que nunca se sacia", "de": 7}
+ ],
+ "texto": [
+  {"s": "Bens de que não se goza"},
+  {"v": 1, "t": "Há um mal que vi debaixo do sol, e que pesa muito sobre os homens:"},
+  {"v": 2, "t": "um homem a quem Deus deu riquezas, bens e honra, e a quem nada falta de tudo o que deseja; mas Deus não lhe permite desfrutar deles, e um estranho os desfruta. Isto é vaidade e um mal doloroso."},
+  {"v": 3, "t": "Se um homem gerar cem filhos e viver muitos anos, por mais numerosos que sejam os dias dos seus anos, se a sua alma não se saciar de felicidade e ele nem sequer tiver sepultura, eu digo que um aborto é mais feliz do que ele."},
+  {"v": 4, "t": "Pois esse vem em vão e se vai nas trevas, e o seu nome fica coberto de trevas;"},
+  {"v": 5, "t": "nem sequer viu o sol, nem o conheceu; e, no entanto, tem mais descanso que o outro.", "np": 1},
+  {"v": 6, "t": "Ainda que vivesse duas vezes mil anos, sem gozar a felicidade, não vão todos para o mesmo lugar?"},
+  {"s": "O desejo que nunca se sacia"},
+  {"v": 7, "l": ["Todo o trabalho do homem é para a sua boca,", "e, no entanto, o seu apetite nunca se sacia."]},
+  {"v": 8, "t": "Que vantagem tem o sábio sobre o insensato? E que vantagem tem o pobre que sabe conduzir-se diante dos vivos?", "np": 1},
+  {"v": 9, "t": "Mais vale o que os olhos veem do que o vaguear do desejo. Também isto é vaidade e correr atrás do vento."},
+  {"v": 10, "t": "O que existe já recebeu o seu nome, e sabe-se o que é o homem: ele não pode disputar com quem é mais forte do que ele."},
+  {"v": 11, "t": "Quanto mais palavras, mais vaidade; e que proveito tem o homem?"},
+  {"v": 12, "t": "Pois quem sabe o que é bom para o homem na vida, durante os poucos dias da sua vida vã, que passam como uma sombra? E quem poderá dizer ao homem o que acontecerá depois dele debaixo do sol?"}
+ ],
+ "notas": [],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "rico",
+     "titulo": "O rico a quem Deus não deixa desfrutar dos seus bens",
+     "versiculos": [1, 2],
+     "itens": [
+      {"id": "olimpiodoro-ecl-6-2-deus-permite-avareza", "autor": "Olimpiodoro de Alexandria", "sobre": "diácono de Alexandria (séc. VI), comentador de Jó e do Eclesiastes", "obra": "Comentário ao Eclesiastes (Commentarii in Ecclesiasten)", "passagem": "sobre Ecl 6,1-2 (PG 93 (colunas a conferir))", "texto": "Segundo a letra, a palavra é contra os avarentos e os mesquinhos. E o que se diz, «Deus não lhe permite desfrutar deles», é semelhante a «Deus os entregou a paixões vergonhosas»: não é Deus que obriga à avareza ou à devassidão, mas é ele que as permite aos homens que as escolhem, porque a vontade é livre.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Olympiodus%20Deacon%20of%20Alexandria_PG%2093/Commentarii%20in%20Ecclesiasten.pdf", "original": "Πρὸς μὲν τὸ ῥητὸν, κατὰ τῶν φιλαργύρων καὶ φειδωλῶν ὁ λόγος. Τὸ δὲ, Καὶ οὐκ ἐξουσιάσει αὐτῷ ὁ Θεὸς τοῦ φαγεῖν ἀπ' αὐτοῦ, ὅμοιον τῷ, Παρέδωκεν αὐτοὺς ὁ Θεὸς εἰς πάθη ἀτιμίας· οὐ Θεοῦ τὴν φιλαργυρίαν ἢ τὴν ἀκολασίαν μετιέναι καταναγκάζοντος, ἀλλὰ τῶν ἀνθρώπων τοῦτο ἑλομένων συγχωροῦντος, διὰ τὸ τῶν προαιρέσεων αὐτεξούσιον."},
+      {"id": "tomas-pai-nosso-6-2-riquezas-sem-proveito", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Exposição sobre o Pai-Nosso (In orationem dominicam expositio)", "passagem": "Exposição sobre o Pai-Nosso, a. 4 (o pão nosso de cada dia) (Corpus Thomisticum)", "texto": "Temos sobre isto um ensinamento: acontece que alguém tem muitas riquezas e delas não tira proveito algum, e sim dano espiritual e temporal, pois houve quem se perdesse por causa das riquezas. Diz o Eclesiastes: há um mal que vi debaixo do sol. […] Devemos, portanto, pedir que os nossos bens nos sejam de proveito. E é isto que pedimos quando dizemos: o pão nosso nos dai; isto é, fazei que os bens nos sejam úteis.", "link": "https://www.corpusthomisticum.org/csu02.html", "original": "Sed de hoc habemus unum documentum: quia aliquando aliquis habet multas divitias, et ex eis nullam utilitatem consequitur, sed damnum spirituale et temporale. Nam aliqui propter divitias perierunt. Eccl. VI, 1: est et aliud malum quod vidi sub sole [...] Debemus ergo petere ut divitiae nostrae sint nobis ad utilitatem. Et hoc petimus cum dicimus: panem nostrum da nobis; idest, fac divitias nobis utiles."}
+     ]
+    },
+    {
+     "id": "aborto",
+     "titulo": "Cem filhos e muitos anos, sem se saciar de felicidade",
+     "versiculos": [3, 4, 5, 6],
+     "itens": [
+      {"id": "jeronimo-ecl-6-3-aborto-descansa-mais", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário ao Eclesiastes (Commentarius in Ecclesiasten)", "passagem": "sobre Ecl 6,3-6 (PL 23, 1058)", "texto": "E acrescenta ainda, de modo hiperbólico, que, mesmo que alguém gerasse cem filhos e vivesse não quase mil anos, como Adão, mas dois mil, se a sua alma se consumisse de cobiça e avareza, seria de condição muito pior que a do aborto, que perece mal nasce. Este não viu nem males nem bens; aquele, porém, embora possuísse bens, sempre se atormentou com tristezas e preocupações. Mais descanso tem o aborto que o avarento de longa vida; e, no entanto, ambos são arrebatados pelo mesmo fim, pois a morte os leva de modo igual.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEc", "original": "Necnon et illud hyperbolice adjicit, quod etiam si centum liberos procreaverit, et non, ut Adam, prope mille, sed duobus millibus vixerit annis, et anima ejus cupiditate et avaritia contabescat: multo deterioris conditionis sit abortivo, qui statim ut natus videtur, interiit. Ille enim nec mala vidit, nec bona: iste vero, cum bona possederit, semper tristitiis et cogitatione cruciatus est: magisque requiem habeat abortivus, quam avarus ille longaevus: et tamen ambo aequali fine rapiantur, dum et hic et ille morte simili subtrahuntur."},
+      {"id": "taumaturgo-ecl-6-3-vida-longa-sem-bondade", "autor": "São Gregório Taumaturgo", "sobre": "discípulo de Orígenes, bispo de Neocesareia, no Ponto (c. 213–c. 270)", "obra": "Paráfrase do Eclesiastes (Metaphrasis in Ecclesiasten)", "passagem": "sobre Ecl 6,3-6 (PG 10 (colunas a conferir))", "texto": "Aquele homem que foi chamado pai de muitíssimos filhos, todos sãos, e que viveu longo tempo, mas em todo esse tempo não encheu de bondade a sua alma, a esse eu não invejaria, nem pela multidão dos filhos, nem pela multidão dos dias.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Gregory%20Thaumaturgus_PG%2010/Metaphrasis%20in%20Ecclesiasten%20Salamonis.pdf", "original": "ἄνδρα τε ἐκεῖνον, ὃς πλείστων πατὴρ ὀνομασθεὶς τέκνων ἀσινῶς, βιοὺς δὲ χρόνον μακρὸν, οὐκ ἐπλήσθη χρηστότητος τὴν ψυχὴν ἐπὶ τοσοῦτον, θάνατον πεῖραν οὐ λαβών· τοῦτον ἔγωγε, οὔτε τῆς πολυπαιδίας, οὔτε τῆς πολυημερίας ζηλώσαιμ' ἄν·"}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "boca",
+     "titulo": "O trabalho é para a boca, e o apetite nunca se sacia",
+     "versiculos": [7],
+     "itens": [
+      {"id": "olimpiodoro-ecl-6-7-alma-vazia", "autor": "Olimpiodoro de Alexandria", "sobre": "diácono de Alexandria (séc. VI), comentador de Jó e do Eclesiastes", "obra": "Comentário ao Eclesiastes (Commentarii in Ecclesiasten)", "passagem": "sobre Ecl 6,7 (PG 93, 553-556)", "texto": "Ele diz que, embora os homens na maior parte das vezes se afadiguem por causa do ventre, de tudo o que lhe concedem a alma nada recebe, mas fica vazia e insaciada, por não tomar o alimento que lhe é próprio, o que vem da Palavra e das virtudes.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Olympiodus%20Deacon%20of%20Alexandria_PG%2093/Commentarii%20in%20Ecclesiasten.pdf", "original": "φησὶν, ὅτι εἰ καὶ ὡς τὰ πολλὰ διὰ γαστέρα μοχθοῦσιν οἱ ἄνθρωποι, ὅσα ἂν ταύτῃ χαρίσωνται, οὐδὲν ἡ ψυχὴ προσείληφε, ἀλλ' ἔστι διάκενος καὶ ἀπλήρωτος, τὴν κατάλληλον ἑαυτῇ τροφὴν, τὴν ἐκ τοῦ λόγου καὶ τῶν ἀρετῶν μὴ προσλαμβάνουσα."},
+      {"id": "jeronimo-ecl-6-7-fome-de-aprender", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário ao Eclesiastes (Commentarius in Ecclesiasten)", "passagem": "sobre Ecl 6,7 (PL 23, 1059)", "texto": "Tudo aquilo por que os homens se afadigam neste mundo consome-se na boca e, triturado pelos dentes, é entregue ao ventre para ser digerido. E, depois de ter agradado um pouco ao paladar, só parece dar prazer enquanto está na garganta. Melhor, porém, é entender isto do homem da Igreja que, instruído nas Escrituras celestes, tem todo o seu trabalho na boca, e a sua alma não se sacia, porque sempre deseja aprender.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEc", "original": "Omne quod laborant homines in hoc mundo, ore consumitur, et attritum dentibus ventri traditur digerendum. Cumque paululum gulam delectaverit, tamdiu videtur tribuere voluptatem, quamdiu gutture continetur. [...] Melius est autem hoc intelligi de Ecclesiastico viro, qui in Scripturis coelestibus eruditus, omnem laborem habet in ore suo, et anima ejus non impletur, dum semper cupit discere."},
+      {"id": "boaventura-comm-eccl-6-7-boca-do-desejo", "autor": "São Boaventura", "sobre": "ministro geral franciscano (1217/21–1274), bispo, Doutor da Igreja", "obra": "Comentário ao Eclesiastes (Commentarius in Ecclesiasten)", "passagem": "Comentário ao Eclesiastes 6, sobre o v. 7 (Opera omnia, t. VI, Quaracchi, 1893)", "texto": "Todo o trabalho do homem é para a sua boca. Chama-se boca a ânsia do desejo, pois quem deseja como que abre a boca; o trabalho ser para a boca quer dizer que se trabalha para saciar o desejo. […] E, ainda que o homem faça isso para saciar o desejo, este não se sacia; por isso se diz que a alma do rico avarento não se sacia de bens. […] Isto é verdade sobre os avarentos, quanto ao dinheiro, e é verdade também quanto ao saber, como se lê na segunda carta a Timóteo: sempre aprendendo e nunca chegando ao conhecimento da verdade.", "link": "https://archive.org/details/doctorisseraphic06bona", "original": "Omnis labor hominis in ore illius; os dicitur inhiatio desiderii; qui enim desiderat quasi os aperit; laborem igitur esse in ore, hoc est laborare ad desiderii completionem [...] Et licet hoc ad desiderium complendum faciat, non tamen completur; ideo dicit: Sed anima illius, scilicet divitis tenacis, non implebitur bonis [...] Ita verum est de avaris, de pecunia; ita etiam de scientia; secundae ad Timotheum tertio: « Semper discentes, et nunquam ad scientiam veritatis pervenientes »."}
+     ]
+    },
+    {
+     "id": "sombra",
+     "titulo": "O pobre que sabe conduzir-se, e os dias que passam como uma sombra",
+     "versiculos": [8, 9, 10, 11, 12],
+     "itens": [
+      {"id": "boaventura-comm-eccl-6-8-pobre-sabio-caminha-para-a-vida", "autor": "São Boaventura", "sobre": "ministro geral franciscano (1217/21–1274), bispo, Doutor da Igreja", "obra": "Comentário ao Eclesiastes (Commentarius in Ecclesiasten)", "passagem": "Comentário ao Eclesiastes 6, sobre o v. 8 (Opera omnia, t. VI, Quaracchi, 1893)", "texto": "O Eclesiastes faz bem em unir estas duas coisas: o pobre e o sábio. Chama-se pobre quem não se prende aos bens presentes, conforme São Mateus: bem-aventurados os pobres em espírito, porque deles é o Reino dos Céus. E sábio, quem saboreia os bens eternos e os estima como se deve. […] Que tem o sábio e pobre a mais que o insensato nesta vida? Pouco. A diferença é que ele caminha para onde está a vida, a vida eterna, à qual o homem deve aspirar, e não aos bens passageiros, que não se podem segurar.", "link": "https://archive.org/details/doctorisseraphic06bona", "original": "Bene coniungit ista duo: pauper et sapiens. Pauper enim dicitur per contemptum praesentium; unde Matthaei quinto: « Beati pauperes spiritu, quoniam ipsorum est regnum caelorum »; sapiens, per aeternorum saporem et rectam aestimationem [...] Quid stulto amplius habet sapiens et pauper in hac vita? supple: modicum. Nisi ut pergat illuc, ubi est vita, scilicet aeterna, ad quam debet aspirare homo, non ad temporalia, quae teneri non possunt."},
+      {"id": "lapide-eccl-6-12-sombra-nao-acumules", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao Eclesiastes (Commentaria in Ecclesiasten)", "passagem": "Comentário ao Eclesiastes, cap. VII (nosso 6,12) (Commentaria in Sacram Scripturam, t. IV, 1855)", "texto": "Basta-te ganhar durante a vida o necessário para comer e vestir; o cuidado do resto, deixa-o a Deus e aos que vierem depois de ti. […] Por que, infeliz, amontoas aqui riquezas, terras, posições, honras, benefícios e cargos, como se fosses viver aqui para sempre, quando em breve vais morrer e deixar tudo isso à terra? Por que esperas aqui grandes coisas? É pouco o que aqui enxergas. Por que esperas coisas duradouras? É breve tudo o que aqui vês: pensa nas eternas.", "link": "https://archive.org/details/bub_gb_5tfQDAkGsa4C", "original": "Sufficiat tibi per vitam comparare necessaria ad victum et vestitum, caeterorum curam Deo et posteris relinque [...] Quid hic, miser, opes, praedia, status, dignitates, beneficia, officia coacervas, quasi hic perpetuo victurus, cum brevi sis moriturus, et haec omnia terrae relicturus? Quid hic magna spectas? exiguum est quod hic cernis. Quid longa speras? breve est quidquid hic vides: aeterna cogita."}
+     ]
+    }
+   ]
+  }
+ }
+}
