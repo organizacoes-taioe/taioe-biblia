@@ -1,0 +1,32 @@
+{
+ "livro": "cantico",
+ "cap": 6,
+ "estado": "em preparo",
+ "atualizado": "2026-12-27",
+ "trechos": [
+  {"id": "1", "titulo": "O coro e ela: para onde foi o teu amado?", "de": 1},
+  {"id": "2", "titulo": "Ele: bela como a aurora", "de": 4},
+  {"id": "3", "titulo": "O jardim das nogueiras", "de": 11}
+ ],
+ "texto": [
+  {"s": "O coro e ela: para onde foi o teu amado?"},
+  {"v": 1, "l": ["Para onde foi o teu amado,", "ó mais bela das mulheres?", "Para onde se voltou o teu amado,", "para que o procuremos contigo?"]},
+  {"v": 2, "l": ["O meu amado desceu ao seu jardim,", "aos canteiros de bálsamo,", "para apascentar nos jardins", "e colher lírios."], "np": 1},
+  {"v": 3, "l": ["Eu sou do meu amado, e o meu amado é meu;", "ele apascenta entre os lírios."], "np": 1},
+  {"s": "Ele: bela como a aurora"},
+  {"v": 4, "l": ["Tu és bela, minha amada, como Tersa,", "encantadora como Jerusalém,", "terrível como um exército em ordem de batalha."]},
+  {"v": 5, "l": ["Desvia de mim os teus olhos,", "porque eles me perturbam.", "Os teus cabelos são como um rebanho de cabras", "que descem de Galaad."], "np": 1},
+  {"v": 6, "l": ["Os teus dentes são como um rebanho de ovelhas", "que sobem do banho:", "todas têm gêmeos,", "e nenhuma delas é estéril."], "np": 1},
+  {"v": 7, "l": ["As tuas faces são como metades de romã", "por trás do teu véu."], "np": 1},
+  {"v": 8, "l": ["Sessenta são as rainhas,", "oitenta as concubinas,", "e as jovens, sem número;"], "np": 1},
+  {"v": 9, "l": ["mas única é a minha pomba, a minha perfeita,", "a única da sua mãe,", "a preferida daquela que a deu à luz.", "As jovens a viram e a proclamaram feliz,", "as rainhas e as concubinas a louvaram:"], "np": 1},
+  {"v": 10, "l": ["Quem é esta que surge como a aurora,", "bela como a lua,", "brilhante como o sol,", "terrível como um exército em ordem de batalha?"], "np": 1},
+  {"s": "O jardim das nogueiras"},
+  {"v": 11, "l": ["Desci ao jardim das nogueiras,", "para ver os brotos do vale,", "para ver se a vinha já florescia,", "se as romãzeiras estavam em flor."]},
+  {"v": 12, "l": ["Sem que eu o percebesse, o meu desejo me pôs", "sobre os carros do meu nobre povo."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 4, "apos": "Tersa", "texto": "Tersa foi a capital do reino do norte antes de Samaria.", "origem": "projeto antigo, encurtada: lugar pouco conhecido"}
+ ],
+ "comentarios": {}
+}

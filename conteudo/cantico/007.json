@@ -1,0 +1,32 @@
+{
+ "livro": "cantico",
+ "cap": 7,
+ "estado": "em preparo",
+ "atualizado": "2026-12-27",
+ "trechos": [
+  {"id": "1", "titulo": "O coro e ele: a Sulamita", "de": 1},
+  {"id": "2", "titulo": "Ele e ela: o desejo mútuo", "de": 7}
+ ],
+ "texto": [
+  {"s": "O coro e ele: a Sulamita"},
+  {"v": 1, "l": ["Volta, volta, ó Sulamita,", "volta, volta, para que te contemplemos!", "Por que contemplais a Sulamita", "quando dança entre dois coros?"]},
+  {"v": 2, "l": ["Como são belos os teus pés nas sandálias,", "ó filha de príncipe!", "As curvas dos teus quadris são como joias,", "obra de mãos de artista."], "np": 1},
+  {"v": 3, "l": ["O teu umbigo é uma taça redonda,", "onde nunca falta o vinho temperado;", "o teu ventre é um monte de trigo", "cercado de lírios."], "np": 1},
+  {"v": 4, "l": ["Os teus dois seios são como dois filhotes,", "gêmeos de uma gazela;"], "np": 1},
+  {"v": 5, "l": ["o teu pescoço é como uma torre de marfim.", "Os teus olhos são como os açudes de Hesebon,", "junto à porta de Bat-Rabim;", "o teu nariz é como a torre do Líbano,", "que olha para Damasco."], "np": 1},
+  {"v": 6, "l": ["A tua cabeça se ergue como o Carmelo,", "e os cabelos da tua cabeça são como púrpura:", "um rei está preso nas tuas tranças."], "np": 1},
+  {"s": "Ele e ela: o desejo mútuo"},
+  {"v": 7, "l": ["Como és bela, como és encantadora,", "ó amor, com as tuas delícias!"]},
+  {"v": 8, "l": ["O teu porte é como o da palmeira,", "e os teus seios, como os cachos."], "np": 1},
+  {"v": 9, "l": ["Eu disse: Vou subir à palmeira", "e segurar os seus ramos.", "Sejam os teus seios como os cachos da videira,", "e o perfume do teu hálito, como o das maçãs;"], "np": 1},
+  {"v": 10, "l": ["a tua boca, como o melhor vinho,", "que corre direto para o meu amado", "e desliza pelos lábios dos que dormem."], "np": 1},
+  {"v": 11, "l": ["Eu sou do meu amado,", "e o seu desejo se volta para mim."], "np": 1},
+  {"v": 12, "l": ["Vem, meu amado, saiamos ao campo,", "passemos a noite nas aldeias;"], "np": 1},
+  {"v": 13, "l": ["de manhã iremos às vinhas;", "veremos se a vinha floresceu,", "se os botões se abriram,", "se as romãzeiras estão em flor:", "ali te darei as minhas carícias."], "np": 1},
+  {"v": 14, "l": ["As mandrágoras exalam o seu perfume,", "e às nossas portas há toda espécie de frutos finos,", "novos e velhos,", "que guardei para ti, meu amado."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Sulamita", "texto": "O nome lembra o de Salomão e quer dizer «a pacífica».", "origem": "projeto antigo, encurtada: quem é a pessoa"}
+ ],
+ "comentarios": {}
+}

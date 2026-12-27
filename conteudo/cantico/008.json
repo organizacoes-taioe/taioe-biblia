@@ -1,0 +1,51 @@
+{
+ "livro": "cantico",
+ "cap": 8,
+ "estado": "em preparo",
+ "atualizado": "2026-12-27",
+ "trechos": [
+  {"id": "1", "titulo": "Ela: o anseio pelo amado", "de": 1},
+  {"id": "2", "titulo": "O coro e ela: o amor é forte como a morte", "de": 5},
+  {"id": "3", "titulo": "Os irmãos e a irmã pequena", "de": 8},
+  {"id": "4", "titulo": "A vinha de Salomão e as últimas palavras", "de": 11}
+ ],
+ "texto": [
+  {"s": "Ela: o anseio pelo amado"},
+  {"v": 1, "l": ["Quem dera que fosses meu irmão,", "amamentado aos seios da minha mãe!", "Se te encontrasse lá fora, eu te beijaria,", "e ninguém me desprezaria."]},
+  {"v": 2, "l": ["Eu te levaria e te faria entrar na casa da minha mãe;", "tu me ensinarias,", "e eu te daria a beber vinho perfumado", "e o suco das minhas romãs."], "np": 1},
+  {"v": 3, "l": ["A sua mão esquerda está sob a minha cabeça,", "e a sua direita me abraça."], "np": 1},
+  {"v": 4, "l": ["Eu vos conjuro, filhas de Jerusalém:", "não desperteis nem acordeis o amor,", "até que ele o queira."], "np": 1},
+  {"s": "O coro e ela: o amor é forte como a morte"},
+  {"v": 5, "l": ["Quem é esta que sobe do deserto,", "apoiada no seu amado?", "Debaixo da macieira eu te despertei;", "ali a tua mãe te concebeu,", "ali te concebeu aquela que te deu à luz."]},
+  {"v": 6, "l": ["Põe-me como um selo sobre o teu coração,", "como um selo sobre o teu braço,", "pois o amor é forte como a morte,", "o ciúme é implacável como a morada dos mortos;", "as suas chamas são chamas de fogo,", "uma labareda do Senhor."], "np": 1},
+  {"v": 7, "l": ["As muitas águas não podem apagar o amor,", "nem os rios afogá-lo.", "Se alguém desse todos os bens da sua casa em troca do amor,", "seria tratado com desprezo."], "np": 1},
+  {"s": "Os irmãos e a irmã pequena"},
+  {"v": 8, "l": ["Temos uma irmã pequena,", "que ainda não tem seios.", "Que faremos à nossa irmã", "no dia em que a pedirem em casamento?"]},
+  {"v": 9, "l": ["Se ela for uma muralha,", "construiremos sobre ela ameias de prata;", "se for uma porta,", "nós a reforçaremos com tábuas de cedro."], "np": 1},
+  {"v": 10, "l": ["Eu sou uma muralha,", "e os meus seios são como torres;", "por isso sou aos olhos dele", "como quem encontrou a paz."], "np": 1},
+  {"s": "A vinha de Salomão e as últimas palavras"},
+  {"v": 11, "l": ["Salomão tinha uma vinha", "em Baal-Hamon.", "Confiou a vinha aos guardas;", "cada um devia pagar pelo seu fruto", "mil moedas de prata."]},
+  {"v": 12, "l": ["A minha vinha, a que é minha, está diante de mim:", "as mil moedas são para ti, Salomão,", "e duzentas para os que guardam o seu fruto."], "np": 1},
+  {"v": 13, "l": ["Tu que habitas nos jardins,", "os companheiros escutam a tua voz:", "faze-me ouvi-la!"], "np": 1},
+  {"v": 14, "l": ["Foge, meu amado,", "sê como a gazela", "ou como o filhote do cervo", "sobre os montes dos bálsamos."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 6, "apos": "selo", "texto": "O selo servia de assinatura; levava-se pendurado ao pescoço, sobre o peito, ou preso ao braço, e nunca se largava.", "origem": "nova: costume antigo que o leitor não tem"}
+ ],
+ "comentarios": {},
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "ct-8-6-ciume-ou-paixao",
+    "ref": "Ct 8,6",
+    "titulo": "Ct 8,6: «o ciúme» ou «a paixão», implacável como a morada dos mortos?",
+    "contexto": "O verso faz par com «o amor é forte como a morte». A palavra hebraica (*qin'á*) é a do ciúme e do zelo: a mesma do «Deus ciumento» e do «zelo da tua casa». A Vulgata diz *aemulatio*, e os Padres comentam o zelo ou o ciúme do amor. A tradução de partida dizia «a paixão».",
+    "opcoes": [
+     {"id": "a", "texto": "«o ciúme é implacável como a morada dos mortos»", "nota": "O sentido próprio da palavra: o amor que não aceita dividir o amado.", "recomendada": true},
+     {"id": "b", "texto": "«a paixão é implacável como a morada dos mortos»", "nota": "A tradução de partida; mais natural, mas perde o ciúme."},
+     {"id": "c", "texto": "«o zelo é implacável como a morada dos mortos»", "nota": "Como os Padres latinos (*aemulatio*, *zelus*); em português de hoje, «zelo» soa a cuidado."}
+    ]
+   }
+  ]
+ }
+}
