@@ -1,0 +1,21 @@
+# São Jerônimo (c. 347–420): Epistola 22 ad Eustochium (Ct 3)
+- Autor: São Jerônimo (c. 347–420)
+- Obra: Epistola 22 ad Eustochium
+- Passagem: Ct 3
+- Edição: PL 22
+- Fonte: https://mlat.uzh.ch/browser?text=7132
+- Cobre: os parágrafos da Ep. 22 que citam o capítulo
+- Oriental: não
+- Língua: la
+- Baixado: 2026-12-27, por pesquisa/ferramentas/base/ct-mod-inteiras.py
+
+> Parágrafos achados por máquina (citação, frase ou sequência da Vulgata).
+
+[col. 0405]
+et sermonibus ejus intenta, dic: « Nonne cor nostrum ardens erat in via, cum aperiret nobis Jesus Scripturas »[345]? Et illud: « Ignitum eloquium tuum vehementer, et servus tuus dilexit illud »[346]. Difficile est humanam animam aliquid non amare, et necesse est, ut in quoscumque mens nostra trahatur affectus. Carnis amor spiritus amore superatur. Desiderium desiderio 101 restinguitur. Quidquid inde minuitur, hinc crescit. Quin potius semper ingemina, et dicito super lectulum tuum: « In noctibus quaesivi quem dilexit anima mea[347]. Mortificate ergo, inquit Apostolus, membra vestra quae sunt super terram »[348]. Unde et ipse postea confidenter aiebat: « Vivo autem, jam non ego, vivit vero in me Christus »[349]. Qui mortificat membra sua, et in imagine perambulat, non timet dicere: « Factus sum sicut uter in pruina »[350]. Quidquid in me fuit humoris libidinis excoctum est; Et: « Infirmata sunt in jejunio genua mea; » Et: « oblitus sum manducare panem meum. A voce gemitus mei adhaesit os meum carni meae »[351].
+
+[col. 0411]
+25. In oratione ad Deum loquimur, etc.--Semper te cubiculi tui secreta custodiant, semper tecum sponsus ludat intrinsecus. Oras, loqueris ad Sponsum: legis, ille tibi loquitur: et cum te somnus oppresserit, veniet post parietem, et mittet manum suam per foramen, et tanget ventrem tuum: et expergefacta consurges, et dices: « Vulnerata caritate ego sum » : et rursus ab eo audies, « Hortus conclusus soror mea sponsa: hortus conclusus, fons signatus »[387]. Cave ne domum exeas, et velis videre filias regionis alienae, quamvis fratres habeas Patriarchas, et Israel parente laeteris: Dina egressa corrumpitur. Nolo te Sponsum quaerere per plateas. Nolo te circumire angulos civitatis, dicas licet: « Surgam, et circumibo civitatem, et in foro, et in plateis quaeram quem dilexit anima mea »[388]; et interroges: « Num quem dilexit anima mea, vidistis »[389]? nemo tibi respondere dignabitur. Sponsus in plateis non potest inveniri. « Arcta, et angusta via est, quae ducit ad vitam »[390]. Denique sequitur: « Quaesivi eum, et non inveni, vocavi eum, et non respondit mihi »[391]. Atque utinam non invenisse sufficiat! Vulneraberis, nudaberis, et gemebunda narrabis: « Invenerunt me custodes, qui circumeunt civitatem: percusserunt me, et vulneraverunt me, tulerunt theristrum 109 meum mihi »[392]. Si autem hoc exiens patitur illa, quae dixerat: « Ego dormio, et cor meum vigilat »[393]. Et, « fasciculus stactes fratruelis meus mihi, in medio uberum meorum commorabitur; » quid de nobis fiet, quae adhuc adolescentulae sumus; quae sponsa intrante cum sponso, remanemus extrinsecus? Zelotypus est Jesus, non vult ab aliis videri faciem tuam. Excuses licet, atque causeris, obducto velamine ora contexi, et quaesivi te ibi, et dixi: « Annuntia mihi, quem dilexit anima mea: ubi pascis, ubi cubas in meridie, ne quando efficiar sicut operta super greges sodalium tuorum »[394]: indignabitur, tumebit, et dicet: « Si non cognoveris teipsam, o pulchra inter mulieres, egredere tu in vestigiis gregum, et pasce haedos tuos in tabernaculis pastorum. » Sis licet pulchra, et inter omnes mulieres species tua diligatur a Sponso, nisi te cognoveris, et omni custodia servaveris cor tuum: nisi oculos juvenum fugeris, egredieris de thalamo meo, et pasces haedos, qui statuendi [al. staturi ] sunt a sinistris.
+
+[col. 0411]
+26. Itaque, mi Eustochium, filia, domina, conserva, germana (aliud enim aetatis, aliud meriti, aliud religionis, hoc caritatis est nomen) audi Isaiam loquentem: « Populus meus intra cubiculum tuum. Claude ostium tuum, abscondere pusillum aliquantulum, donec transeat ira Domini »[395]. Foris vagentur virgines stultae, tu intrinsecus esto cum Sponso; quia si ostium clauseris, et secundum Evangelii praeceptum ______________________________________________________________________ 385: (Cant. 3. 4)

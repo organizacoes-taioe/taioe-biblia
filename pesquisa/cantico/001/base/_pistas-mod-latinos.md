@@ -1,0 +1,24 @@
+# Pistas (mod-latinos)
+
+- Hieronymus Stridonensis, Epistolae (cc 7132, col. 0404): «Cant. 1. 6» = nosso 1,7
+- Hieronymus Stridonensis, Epistolae (cc 7132, col. 0425): «Cant. 1. 10» = nosso 1,11
+- Hieronymus Stridonensis, Epistolae (cc 7132, col. 0733): «Cant. 1. 3» = nosso 1,4
+- Hieronymus Stridonensis, Epistolae (cc 7132, col. 1039): «Cant. 1. 6» = nosso 1,7
+- Hieronymus Stridonensis, Epistolae (cc 7132, col. 1108): «Cant. 1. 3» = nosso 1,4
+- Hieronymus Stridonensis, Commentarius in Ecclesiasten (cc 7151, col. 1012C): «Cant. I, 1» = nosso 1,2
+- São Jerônimo (c. 347–420), outras obras: mais 19 parágrafo(s) sobre Ct 1 no cache, fora do teto.
+- Bernardus Claraevallensis, Sermones de diversis (cc 11257, col. 0571B): «Cant. I, 7» = nosso 1,8; 1 sequência(s) da Vulgata
+- Bernardus Claraevallensis, De gratia et libero arbitrio (cc 11198, col. 1020D): «Cantic. I, 3» = nosso 1,4
+- Bernardus Claraevallensis, Opuscula duo (cc 11202, col. 1135D): «Cant. I, 3» = nosso 1,4
+- Bernardus Claraevallensis, Opuscula duo (cc 11202, col. 1143D): «Cant. I, 11» = nosso 1,12
+- Bernardus Claraevallensis, In assumptione B. V. Mariae (cc 11225, col. 0415C): «Cant. I, 3» = nosso 1,4
+- Bernardus Claraevallensis, In circumcisione Domini (cc 11227, col. 0136C): «Cantic. I, 2» = nosso 1,3
+- São Bernardo de Claraval (1090–1153), fora dos Sermões sobre o Cântico: mais 12 parágrafo(s) sobre Ct 1 no cache, fora do teto.
+- Beda, Homiliae (cc 8509, col. 0489C): frase (1,3); 1 sequência(s) da Vulgata
+- Paterius notarius Gregorii I, Expositio Veteris ac Novi Testamenti (cc 8106, col. 0905B): «Cant. I, 3» = nosso 1,4; 8 sequência(s) da Vulgata
+- Alcuinus, In Evangelium Joannis (cc 8680, col. 0907D): «Cant. I, 2» = nosso 1,3; 8 sequência(s) da Vulgata
+- Rabanus Maurus, De universo (cc 8922, col. 0527C): «Cant. I»; 8 sequência(s) da Vulgata
+- Haymo Halberstatensis, Homiliae (cc 9086, col. 0394C): «Cant. I»; 8 sequência(s) da Vulgata
+- Paschasius Radbertus, Expositio in Matthaeum (cc 9114, col. 0371D): «Cant. I, 4» = nosso 1,5; frase (1,3); 3 sequência(s) da Vulgata
+- Odo Cluniacensis, Sermones (cc 9430, col. 0715D): «Cant. I, 11» = nosso 1,12; 8 sequência(s) da Vulgata
+- Autores latinos medievais (vários): mais 358 parágrafo(s) sobre Ct 1 no cache, fora do teto.

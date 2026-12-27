@@ -1,0 +1,36 @@
+# Pistas (mod-latinos)
+
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL] (cc 14951, col. 619): frase (2,1); 3 sequência(s) da Vulgata
+- Hieronymus Stridonensis, Epistulae 120-154 [CSEL] (cc 14952, col. 187): frase (2,1); 3 sequência(s) da Vulgata
+- Hieronymus Stridonensis, Commentaria in Osee (cc 21350, col. 0939C): frase (2,1); 3 sequência(s) da Vulgata
+- Hieronymus Stridonensis, Commentaria in Isaiam (cc 7170, col. 0044B): «Cant. II, 8» = nosso 2,8; 1 sequência(s) da Vulgata
+- Hieronymus Stridonensis, Commentaria in Zachariam (cc 7181, col. 1471B): «Cant. II, 13» = nosso 2,13; 1 sequência(s) da Vulgata
+- Hieronymus Stridonensis, Epistolae (cc 7132, col. 0644): «Cant. 2. 6» = nosso 2,6
+- São Jerônimo (c. 347–420), outras obras: mais 22 parágrafo(s) sobre Ct 2 no cache, fora do teto.
+- Gregorius I, Moralia II (cc 8054, col. 0084C): 3 sequência(s) da Vulgata
+- Gregorius I, Moralia II (cc 8054, col. 0671C): 3 sequência(s) da Vulgata
+- Bernardus Claraevallensis, Sermones de diversis (cc 11257, col. 0713A): «Cantic. II, 16» = nosso 2,16; 1 sequência(s) da Vulgata
+- Bernardus Claraevallensis, Apologia ad Guillelmum (cc 11189, col. 0903B): frase (2,4); 1 sequência(s) da Vulgata
+- Bernardus Claraevallensis, De conversione (cc 11194, col. 0847D): «Cantic. II, 3» = nosso 2,3
+- Bernardus Claraevallensis, De diligendo Deo (cc 11196, col. 0979B): «Cant. II, 11» = nosso 2,11
+- Bernardus Claraevallensis, De adventu Domini (cc 11210, col. 0042D): «Cant. II, 1» = nosso 2,1
+- Bernardus Claraevallensis, De adventu Domini (cc 11210, col. 0047D): «Cantic. II, 6» = nosso 2,6
+- São Bernardo de Claraval (1090–1153), fora dos Sermões sobre o Cântico: mais 17 parágrafo(s) sobre Ct 2 no cache, fora do teto.
+- Ambrosius Mediolanensis, Hexameron [CSEL] (cc 14987, col. 108): «Cant. 2, 3» = nosso 2,3
+- Ambrosius Mediolanensis, Hexameron [CSEL] (cc 14987, col. 129): «Cant. 2, 11» = nosso 2,11
+- Ambrosius Mediolanensis, Apologia altera prophetae David (cc 6946, col. 0905B): frase (2,5)
+- Ambrosius Mediolanensis, Expositio Evangelii secundum Lucam (cc 6965, col. 1651D): frase (2,4)
+- Beda, Homiliae (cc 8509, col. 0092A): frase (2,1); 3 sequência(s) da Vulgata
+- Beda, Homiliae (cc 8509, col. 0507A): frase (2,8); 2 sequência(s) da Vulgata
+- Beda, Allegorica expositio in Samuelem (cc 8459, col. 0538A): frase (2,5)
+- Beda, In Evangelium S. Lucae (cc 8470, col. 0411B): 5 sequência(s) da Vulgata
+- Beda, In Evangelium S. Marci (cc 8471, col. 0224D): frase (2,6)
+- Beda, Homiliae (cc 8509, col. 0283D): 5 sequência(s) da Vulgata
+- Padres latinos e escritores antigos (vários): mais 5 parágrafo(s) sobre Ct 2 no cache, fora do teto.
+- Richardus S. Victoris, De exterminatione mali et promotione boni (cc 11536, col. 1111A): «Cant. II»; 12 sequência(s) da Vulgata
+- Rabanus Maurus, De universo (cc 8922, col. 0529D): «Cant. II»; frase (2,5); 6 sequência(s) da Vulgata
+- Herveus Burgidolensis, Commentaria in Isaiam (cc 11181, col. 0128C): «Cant. II, 2» = nosso 2,2; frase (2,2); 6 sequência(s) da Vulgata
+- Auctor incertus, Vitis mystica (cc 11311, col. 0734D): «Cantic. II, 5» = nosso 2,5; frase (2,5); 6 sequência(s) da Vulgata
+- Richardus S. Victoris, Benjamin minor (cc 11528, col. 0017A): «Cant. II»; frase (2,5); 6 sequência(s) da Vulgata
+- Richardus S. Victoris, De quatuor gradibus violentae charitatis (cc 11541, col. 1221D): «Cant. II»; frase (2,5); 6 sequência(s) da Vulgata
+- Autores latinos medievais (vários): mais 382 parágrafo(s) sobre Ct 2 no cache, fora do teto.
