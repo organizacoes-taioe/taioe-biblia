@@ -1,0 +1,24 @@
+# Pistas (mod-latinos)
+
+- Bernardus Claraevallensis, Epistolae, col. 0577D (cc 21392): frase «funiculus triplex»
+- Bernardus Claraevallensis, In festo S. Michaelis, col. 0449B (cc 21414): frase «funiculus triplex»
+- Tertullianus, De virginibus velandis, col. 0907A (cc 76): frase «uae soli»
+- Beda, De tabernaculo et vestibus sacerdotum, col. 0461D (cc 8463): frase «funiculus triplex»
+- Beda, De templo Salomonis, col. 0787A (cc 8464): frase «funiculus triplex»
+- Joannes Cassianus, Collationes, col. 1047B (cc 7530): citação «Eccles. IV», SÓ pela abreviatura (texto não confere)
+- Rabanus Maurus, De universo, col. 0556C (cc 8922): citação «Eccle. IV», confirmada pelo texto
+- Anselmus Laudunensis et schola, Liber III Regum, col. 0594D (cc 8954): citação «Eccl. IV», confirmada pelo texto
+- Anselmus Laudunensis et schola, Liber Paralipomenon II, col. 0671B (cc 8965): citação «Eccle. IV», confirmada pelo texto
+- Ratherius Veronensis, Phrenesis, col. 0386B (cc 9500): citação «Eccle. IV, 12», confirmada pelo texto
+- Rupertus Tuitiensis, Commentarius in Job, col. 1183D (cc 10878): citação «Eccle. IV» (nota de Migne), confirmada pelo texto
+- Rupertus Tuitiensis, De glorificatione Trinitatis, col. 0137B (cc 10884): citação «Eccle. IV» (nota de Migne), confirmada pelo texto
+- Hildebertus Cenomanensis, Epistolae, col. 0269B (cc 10932): citação «Eccle. IV, 12», confirmada pelo texto
+- Auctor incertus, Sermones, col. 1008A (cc 11103): citação «Eccle. IV», confirmada pelo texto
+- Auctor incertus, De charitate, col. 0594C (cc 11281): citação «Eccle. IV, 12», confirmada pelo texto
+- Richardus S. Victoris, De gradibus charitatis, col. 1205B (cc 11538): citação «Eccle. IV» (nota de Migne), confirmada pelo texto
+- Rupertus Tuitiensis, De glorificatione Trinitatis, col. 0137A (cc 10884): citação «Eccle. IV», confirmada pelo texto
+- Rabanus Maurus, Enarratio super Deuteronomium, col. 0918B (cc 8897): citação «Eccle. IV», confirmada pelo texto (+94 não listadas)
+- Lucifer Calaritanus, Pro S. Athanasio (cc 6935, col. 0890C): frase «uae soli» — só pista (fora da comunhão; não vai ao site)
+- Lucifer Calaritanus, Pro S. Athanasio (cc 6935, col. 0904A): frase «uae soli» — só pista (fora da comunhão; não vai ao site)
+- Lucifer Calaritanus, De sancto Athanasio [CSEL] (cc 14926, col. 157): frase «uae soli» — só pista (fora da comunhão; não vai ao site)
+- Lucifer Calaritanus, De sancto Athanasio [CSEL] (cc 14926, col. 173): frase «uae soli» — só pista (fora da comunhão; não vai ao site)

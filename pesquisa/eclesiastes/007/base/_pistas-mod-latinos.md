@@ -1,0 +1,29 @@
+# Pistas (mod-latinos)
+
+- Hieronymus Stridonensis, Epistulae 120-154 [CSEL], col. 243 (cc 14952): texto do Eclesiastes citado (6+ palavras)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 352 (cc 14951): citação «Eccle. 7, 17», SÓ pela abreviatura (texto não confere)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 361 (cc 14951): citação «Eccle. 7, 17», SÓ pela abreviatura (texto não confere)
+- Hieronymus Stridonensis, Epistulae 120-154 [CSEL], col. 236 (cc 14952): citação «Eccle. 7, 21», SÓ pela abreviatura (texto não confere)
+- Hieronymus Stridonensis, Epistulae 120-154 [CSEL], col. 243 (cc 14952): citação «Eccle. 7, 21», SÓ pela abreviatura (texto não confere)
+- Hieronymus Stridonensis, Dialogus contra Pelagianos, col. 0527C (cc 7158): citação «Eccles. VII, 24», SÓ pela abreviatura (texto não confere)
+- Beda, Super epistolas Catholicas, col. 0071C (cc 8492): citação «Eccle. VII», confirmada pelo texto
+- Beda, Super epistolas Catholicas, col. 0088D (cc 8492): citação «Eccle. VII», confirmada pelo texto
+- Beda, Homiliae, col. 0173A (cc 8509): citação «Eccle. VII», confirmada pelo texto
+- Beda, Allegorica expositio in Cantica canticorum, col. 1158B (cc 8455): citação «Eccl. VII» (nota de Migne), confirmada pelo texto
+- Beda, De templo Salomonis, col. 0752C (cc 8464): frase «non est enim justus in terra»
+- Beda, Homiliae, col. 0092B (cc 8509): frase «non est enim homo justus in terra»
+- Beda, Homiliae, col. 0264D (cc 8509): frase «non est enim homo justus in terra»
+- Beda, Allegorica expositio in Cantica canticorum, col. 1161D (cc 8455): texto do Eclesiastes citado (6+ palavras)
+- Joannes Cassianus, Collationes, col. 0925B (cc 7530): citação «Eccle. VII», SÓ pela abreviatura (texto não confere)
+- Petrus Damianus, De sacramentis per improbos administratis, col. 0529C (cc 10105): citação «Eccle. VII» (nota de Migne), confirmada pelo texto
+- Petrus Abaelardus, Epistolae, col. 0293B (cc 11115): citação «Eccle. VII, 17» (nota de Migne), confirmada pelo texto
+- Herveus Burgidolensis, Commentaria in Isaiam, col. 0293C (cc 11181): citação «Eccle. VII, 17», confirmada pelo texto
+- Aelredus Rievallensis, Speculum charitatis, col. 0597A (cc 11502): citação «Eccle. VII», confirmada pelo texto
+- Joannes Saresberiensis, Polycraticus, col. 0531D (cc 11585): citação «Eccle. VII», confirmada pelo texto
+- Petrus Cantor, Verbum abbreviatum, col. 0305D (cc 11698): citação «Ecclesiaste, cap. VII», confirmada pelo texto
+- Facundus Hermianensis, Pro defensione trium capitulorum, col. 0723C (cc 7864): citação «Eccle. VII, 17», confirmada pelo texto
+- Bruno Astensis, Expositio in Job, col. None (cc 10805): citação «Eccle. VII, 19», confirmada pelo texto
+- Richardus S. Victoris, Adnotationes mysticae in Psalmos, col. 0314B (cc 11526): citação «Eccle. VII», confirmada pelo texto
+- Auctor incertus (Hieronymus Stridonensis?), Epistolae, col. 0117C (cc 7258): citação «Eccl. VII, 20» (nota de Migne), confirmada pelo texto
+- Odo Cluniacensis, Collationes, col. 0596B (cc 9426): citação «Eccle. VII, 19», confirmada pelo texto
+- Rabanus Maurus, Commentaria in Jeremiam, col. 1230D (cc 8921): citação «Eccl. VII», confirmada pelo texto (+69 não listadas)

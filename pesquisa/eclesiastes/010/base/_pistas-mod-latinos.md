@@ -1,0 +1,26 @@
+# Pistas (mod-latinos)
+
+- Hieronymus Stridonensis, Epistolae, col. 0412 (cc 7132): frase «si spiritus potestatem habentis»
+- Hieronymus Stridonensis, Epistolae, col. 1114 (cc 7132): frase «si spiritus potestatem habentis»
+- Hieronymus Stridonensis, Apologia adversus libros Rufini, col. 0429A (cc 7150): frase «si spiritus potestatem habentis»
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0574A (cc 7170): frase «si spiritus potestatem habentis»
+- Hieronymus Stridonensis, Commentaria in Epistolam ad Ephesios, col. 0511D (cc 7186): frase «si spiritus potestatem habentis»
+- Hieronymus Stridonensis, Commentaria in Epistolam ad Ephesios, col. 0544C (cc 7186): frase «si spiritus potestatem habentis»
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 182 (cc 14951): frase «si spiritus potestatem habentis»
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 629 (cc 14951): citação «Eccle. 10, 2», SÓ pela abreviatura (texto não confere)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 182 (cc 14951): citação «Eccle. 10, 4», SÓ pela abreviatura (texto não confere)
+- Hieronymus Stridonensis, Epistulae 120-154 [CSEL], col. 188 (cc 14952): citação «Eccle. 10, 4», SÓ pela abreviatura (texto não confere)
+- Hieronymus Stridonensis, Epistulae 120-154 [CSEL], col. 138 (cc 14952): citação «Eccle. 10, 11», SÓ pela abreviatura (texto não confere)
+- Joannes Cassianus, Collationes, col. 0540B (cc 7530): citação «Eccles. X», SÓ pela abreviatura (texto não confere)
+- Petrus Lombardus, Commentaria in Psalmos, col. 0801D (cc 11455): citação «Eccle. X», confirmada pelo texto
+- Innocentius III, Sermones de sanctis, col. 0568A (cc 11835): citação «Eccle. X», confirmada pelo texto
+- Bruno Astensis, Expositio in Psalmos, col. 0901D (cc 10806): citação «Eccle. X, 8», confirmada pelo texto
+- Gillebertus de Hoilandia, Sermones in Canticum Salomonis, col. 0183D (cc 11316): citação «Eccle. X, 8», confirmada pelo texto
+- Auctor incertus (Cyprianus Carthaginensis?), De XII abusionibus saeculi, col. 0877D (cc 104): citação «Eccle. X, 10», confirmada pelo texto
+- Hincmarus Rhemensis, De divortio Lotharii et Tetbergae, col. 0770B (cc 9231): citação «Eccle. X, 10», confirmada pelo texto
+- Petrus Damianus, Collectanea in Vetus Testamentum, col. 1095C (cc 10066): citação «Eccle. X», confirmada pelo texto
+- Richardus S. Victoris, De eruditione hominis interioris, col. 1286C (cc 11535): citação «Eccle. X», confirmada pelo texto
+- Petrus Damianus, Epistolae, col. 0277C (cc 10045): citação «Eccle. X» (nota de Migne), confirmada pelo texto
+- Aelredus Rievallensis, De spirituali amicitia, col. 0682D (cc 11498): citação «Eccle. X» (nota de Migne), confirmada pelo texto
+- Rabanus Maurus, Commentaria in Exodum, col. 0130D (cc 8893): citação «Eccl. X», confirmada pelo texto
+- Petrus Lombardus, Sententiae, col. 0753 (cc 11468): citação «Eccl. 10», confirmada pelo texto (+78 não listadas)
