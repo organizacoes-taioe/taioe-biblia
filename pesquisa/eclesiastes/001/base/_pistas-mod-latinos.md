@@ -1,0 +1,28 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, De Genesi ad litteram, col. 0253 (cc 7302): texto do Eclesiastes citado (6+ palavras)
+- Augustinus Hipponensis, De civitate Dei, col. 0661 (cc 21364): citação «Eccle. I, 2», SÓ pela abreviatura (texto não confere)
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0429 (cc 7329): citação «Eccle. I, 18», SÓ pela abreviatura (texto não confere)
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1635 (cc 21385): citação «Eccle. I, 18», SÓ pela abreviatura (texto não confere)
+- Hieronymus Stridonensis, Epistolae, col. 1149 (cc 7132): citação «Eccles. 1. 9», SÓ pela abreviatura (texto não confere)
+- Hieronymus Stridonensis, Epistulae 120-154 [CSEL], col. 107 (cc 14952): citação «Eccle. 1, 9», SÓ pela abreviatura (texto não confere)
+- Hieronymus Stridonensis, Epistulae 120-154 [CSEL], col. 243 (cc 14952): citação «Eccle. 1, 9», SÓ pela abreviatura (texto não confere)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0095A (cc 21347): citação «Eccles. I», SÓ pela abreviatura (texto não confere)
+- Beda, Explanatio Apocalypsis, col. 0151C (cc 8490): frase «addit scientiam, addit dolorem»
+- Beda, In Evangelium S. Marci, col. 0264D (cc 8471): texto do Eclesiastes citado (6+ palavras)
+- Beda, De ratione temporum, col. 0437A (cc 8446): texto do Eclesiastes citado (6+ palavras)
+- Beda, De ratione computi, col. 0582D (cc 8445): texto do Eclesiastes citado (6+ palavras)
+- Beda, De ratione temporum, col. 0326A (cc 8446): texto do Eclesiastes citado (6+ palavras)
+- Beda, Homiliae, col. 0322C (cc 8509): citação «Eccles. I», SÓ pela abreviatura (texto não confere)
+- Petrus Cellensis, De panibus, col. 1015A (cc 11621): citação «Eccle. I, 6», confirmada pelo texto
+- Auctor incertus (Augustinus Hipponensis?), Breviarium in Psalmos, col. 0864B (cc 7183): citação «Eccles. I», confirmada pelo texto
+- Rabanus Maurus, De universo, col. 0311D (cc 8922): citação «Eccle. I», confirmada pelo texto
+- Petrus Damianus, Collectanea in Vetus Testamentum, col. 1139C (cc 10066): citação «Eccle. I», confirmada pelo texto
+- Petrus Damianus, Liber gratissimus ad Henricum Ravennatem, col. 0101A (cc 10123): citação «Eccle. I», confirmada pelo texto
+- Rupertus Tuitiensis, Commentarius in Job, col. 1163B (cc 10878): citação «Eccle. I», confirmada pelo texto
+- Honorius Augustodunensis, Expositio in Cantica canticorum, col. 0347D (cc 10988): citação «Eccle. I, 7» (nota de Migne), confirmada pelo texto
+- Petrus Abaelardus, Epistolae, col. 0334A (cc 11115): citação «Eccle. I, 7» (nota de Migne), confirmada pelo texto
+- Herveus Burgidolensis, Commentaria in epistolas Pauli, col. 1109D (cc 11182): citação «Eccle. I», confirmada pelo texto
+- Auctor incertus, De charitate, col. 0601C (cc 11281): citação «Eccle. I, 7», confirmada pelo texto
+- Richardus S. Victoris, De statu interioris hominis, col. 1122D (cc 11544): citação «Eccle. I», confirmada pelo texto
+- Honorius Augustodunensis, De philosophia mundi, col. 0082C (cc 21376): citação «Eccle. I», confirmada pelo texto (+159 não listadas)
