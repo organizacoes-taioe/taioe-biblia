@@ -1,0 +1,122 @@
+{
+ "livro": "eclesiastes",
+ "cap": 2,
+ "estado": "em revisão",
+ "atualizado": "2026-12-27",
+ "trechos": [
+  {"id": "1", "titulo": "A experiência dos prazeres", "de": 1},
+  {"id": "2", "titulo": "O sábio e o insensato", "de": 12}
+ ],
+ "texto": [
+  {"s": "A experiência dos prazeres"},
+  {"v": 1, "t": "Eu disse no meu coração: Vamos, vou te pôr à prova com a alegria: goza do bem-estar! Mas também isto é vaidade."},
+  {"v": 2, "l": ["Do riso eu disse: É loucura;", "e da alegria: De que serve?"], "np": 1},
+  {"v": 3, "t": "Resolvi no meu coração entregar o corpo ao vinho, enquanto o coração se guiava pela sabedoria, e abraçar a insensatez, até ver o que é bom para os filhos dos homens fazerem debaixo do céu durante os poucos dias da sua vida.", "np": 1},
+  {"v": 4, "t": "Realizei grandes obras: construí para mim casas, plantei vinhas,"},
+  {"v": 5, "t": "fiz jardins e pomares e plantei neles árvores frutíferas de toda espécie;"},
+  {"v": 6, "t": "construí reservatórios de água para regar o bosque onde cresciam as árvores."},
+  {"v": 7, "t": "Adquiri escravos e escravas e tive servos nascidos em casa; tive também mais gado e rebanhos do que todos os que me precederam em Jerusalém."},
+  {"v": 8, "t": "Ajuntei também prata e ouro, os tesouros dos reis e das províncias; arranjei cantores e cantoras e as delícias dos filhos dos homens, e muitas concubinas."},
+  {"v": 9, "t": "Engrandeci-me e superei todos os que me precederam em Jerusalém; e a minha sabedoria permaneceu comigo."},
+  {"v": 10, "t": "Não recusei aos meus olhos nada do que desejaram, nem privei o coração de nenhuma alegria; o meu coração se alegrava com todo o meu trabalho, e essa foi a minha recompensa por todo o meu trabalho."},
+  {"v": 11, "t": "Então considerei todas as obras que as minhas mãos tinham feito e o trabalho que me custara realizá-las, e eis que tudo era vaidade e correr atrás do vento; não há proveito algum debaixo do sol."},
+  {"s": "O sábio e o insensato"},
+  {"v": 12, "t": "Voltei-me então para considerar a sabedoria, a loucura e a insensatez. Pois que fará o homem que vier depois do rei? O que já foi feito antes."},
+  {"v": 13, "t": "E vi que a sabedoria leva vantagem sobre a insensatez, como a luz leva vantagem sobre as trevas."},
+  {"v": 14, "l": ["O sábio tem os olhos na cabeça,", "e o insensato anda nas trevas;", "mas eu sei também que uma mesma sorte", "atinge a ambos."], "np": 1},
+  {"v": 15, "t": "E disse no meu coração: A sorte do insensato será também a minha; para que, então, me tornei mais sábio? E disse no meu coração que também isto é vaidade.", "np": 1},
+  {"v": 16, "t": "Pois não há lembrança duradoura do sábio, como não há do insensato; nos dias que virão, tudo será esquecido. E o sábio morre, tal como o insensato!"},
+  {"v": 17, "t": "Por isso detestei a vida, porque me pareceu mau o que se faz debaixo do sol: tudo é vaidade e correr atrás do vento.", "np": 1},
+  {"v": 18, "t": "Detestei todo o trabalho com que me afadiguei debaixo do sol, e que terei de deixar ao homem que vier depois de mim;"},
+  {"v": 19, "t": "e quem sabe se ele será sábio ou insensato? No entanto, será dono de todo o trabalho em que pus o meu esforço e a minha sabedoria debaixo do sol. Também isto é vaidade."},
+  {"v": 20, "t": "E cheguei a desesperar no meu coração de todo o trabalho com que me afadiguei debaixo do sol."},
+  {"v": 21, "t": "Pois há quem trabalhe com sabedoria, com conhecimento e com êxito, e tenha de deixar a sua parte a quem não trabalhou nela. Também isto é vaidade e um grande mal.", "np": 1},
+  {"v": 22, "t": "Pois que fica para o homem de todo o seu trabalho e da preocupação do seu coração, com que se afadiga debaixo do sol?", "np": 1},
+  {"v": 23, "t": "Todos os seus dias são dor, e a sua ocupação é aflição; nem de noite o seu coração descansa. Também isto é vaidade."},
+  {"v": 24, "t": "Não há nada melhor para o homem do que comer, beber e gozar o fruto do seu trabalho. E vi que também isto vem da mão de Deus."},
+  {"v": 25, "t": "Pois quem pode comer e quem pode gozar sem ele?"},
+  {"v": 26, "t": "Pois ao homem que lhe agrada Deus dá sabedoria, conhecimento e alegria; mas ao pecador dá a tarefa de ajuntar e acumular, para deixar tudo a quem agrada a Deus. Também isto é vaidade e correr atrás do vento.", "np": 1}
+ ],
+ "notas": [],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "riso",
+     "titulo": "O riso e os prazeres que não saciam o coração",
+     "versiculos": [1, 2],
+     "itens": [
+      {"id": "jeronimo-comm-eccl-2-1-prazer-passado-nao-sacia", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário ao Eclesiastes (Commentarius in Ecclesiasten)", "passagem": "Sobre Ecl 2,1 (PL 23 (texto do Corpus Corporum))", "texto": "Depois de descobrir que na abundância da sabedoria e no acréscimo da ciência havia cansaço e dor, e nada mais que uma luta vã e sem fim, passei à alegria: quis desmanchar-me no luxo, amontoar bens, nadar em riquezas e agarrar os prazeres que perecem, antes de morrer. Mas também nisso eu mesmo percebi a minha vaidade, pois o prazer que passou não ajuda a quem está no presente, e o que se esgotou não sacia.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEc", "original": "Postquam in multitudine sapientiae et adjectione scientiae, laborem et dolorem esse deprehendi, et nihil aliud, nisi cassum et sine fine certamen, transtuli me ad laetitiam, ut luxu fluerem, congregarem opes, divitiis abundarem, et perituras voluptates caperem, antequam morerer. Sed et in hoc vanitatem meam ipse perspexi, dum praeterita voluptas praesentem non juvat, et exhausta non satiat."},
+      {"id": "joao-da-cruz-subida-3-18-riso-alegria-que-cega", "autor": "São João da Cruz", "sobre": "carmelita descalço (1542–1591), Doutor da Igreja", "obra": "Subida do Monte Carmelo (Subida del Monte Carmelo)", "passagem": "Subida do Monte Carmelo III, 18, 5 (Obras completas (espanhol))", "texto": "Ainda que todas as coisas sorriam ao homem e tudo lhe corra bem, ele deve antes recear do que se alegrar, pois aí cresce a ocasião e o perigo de esquecer a Deus e de ofendê-lo. Por isso Salomão diz no Eclesiastes que se acautelava: julgou o riso um erro. […] Pois é sem dúvida grande erro e insensatez a do homem que se alegra com o que se lhe mostra alegre e risonho, sem saber ao certo que daí lhe venha algum bem eterno. […] A alegria cega o coração e não o deixa considerar nem ponderar as coisas, e a tristeza faz abrir os olhos e ver o proveito e o dano delas.", "link": "https://documentacatholicaomnia.eu/03d/1542-1591,_Ioannes_a_Cruce,_Opera_Omnia,_ES.doc", "original": "aunque todas las cosas se le rían al hombre y todas sucedan prósperamente, antes se debe recelar que gozarse, pues en aquello crece la ocasión y el peligro de olvidar a Dios (y ofenderle). Que, por eso, dice Salomón que se recataba él, diciendo en el Eclesiastés (2, 2): A la risa juzgué por error [...] porque grande error, sin duda, (e insipiencia) es la del hombre que se goza de lo que se le muestra alegre y risueño, no sabiendo de cierto que de allí se le sigue algún bien eterno. [...] porque la alegría ciega el corazón y no le deja considerar ni ponderar las cosas, y la tristeza hace abrir los ojos y mirar el provecho y daño de ellas."},
+      {"id": "bossuet-sermao-providencia-2-2-gota-de-alegria", "autor": "Jacques-Bénigne Bossuet", "sobre": "bispo de Meaux (1627–1704), pregador e escritor; não canonizado", "obra": "Sermão sobre a Providência (Sur la Providence)", "passagem": "Sermão sobre a Providência, exórdio (sobre Ecl 2,2) (Œuvres oratoires, ed. Lebarq, t. 2)", "texto": "Desde a desobediência do homem, Deus quis retomar para si todo o contentamento sólido que tinha derramado sobre a terra na inocência dos começos: quis retomá-lo para um dia o devolver aos seus bem-aventurados; e a pequena gota de alegria que nos ficou de tão grande ruína não é capaz de satisfazer uma alma cujos desejos não têm fim e que só em Deus pode repousar.", "link": "https://archive.org/details/uvresoratoiresd02boss", "original": "depuis la désobéissance de l'homme, Dieu a voulu retirer à lui tout ce qu'il avait répandu de solide contentement sur la terre dans l'innocence des commencements : il l'a, dis-je, voulu retirer à lui pour le rendre un jour à ses bienheureux ; et que la petite goutte de joie qui nous est restée d'un si grand débris n'est pas capable de satisfaire une âme dont les désirs ne sont point finis, et qui ne se peut jamais reposer qu'en Dieu."}
+     ]
+    },
+    {
+     "id": "escravos",
+     "titulo": "O luxo das grandes obras e o preço de um ser humano",
+     "versiculos": [4, 5, 6, 7],
+     "itens": [
+      {"id": "nissa-hom-eccl-3-2-4-o-prazer-entra-pela-necessidade", "autor": "São Gregório de Nissa", "sobre": "bispo de Nissa (c. 335–c. 395), irmão de São Basílio", "obra": "Homilias sobre o Eclesiastes (In Ecclesiasten homiliae)", "passagem": "Homilia 3, sobre Ecl 2,4-6 (PG 44, 615–754; texto da ed. P. Alexander, GNO V)", "texto": "A natureza torna a moradia necessária aos homens; mas, por meio dessa necessidade, o prazer, insinuando-se na harmonia da alma, desviou o necessário para um luxo desmedido de enfeites e mudou o alvo do nosso empenho. […] Depois a fera, o prazer, arrasta-se até vinhas, tanques, pomares e o embelezamento dos jardins.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Gregory%20of%20Nyssa_PG%2044-46/In%20Ecclesiasten.pdf", "original": "ἀναγκαίαν τοῖς ἀνθρώποις ποιεῖ ἡ φύσις τὴν οἴκησιν, ἀλλὰ διὰ τῆς χρείας ταύτης ἡ ἡδονὴ τῇ ἁρμονίᾳ τῆς ψυχῆς παραδυεῖσα εἰς ἄμετρόν τινα καλλωπισμοῦ πολυτέλειαν τὴν χρείαν παρέτρεψεν καὶ τὴν σπουδὴν μετεποίησεν. [...] εἶτα πρὸς ἀμπελῶνάς τινας καὶ κολυμβήθρας καὶ παραδείσους καὶ τὰ τῶν κήπων ἐγκαλλωπίσματα μεθέρπει τὸ θηρίον, ἡ ἡδονή."},
+      {"id": "nissa-hom-eccl-4-2-7-quanto-vale-a-imagem-de-deus", "autor": "São Gregório de Nissa", "sobre": "bispo de Nissa (c. 335–c. 395), irmão de São Basílio", "obra": "Homilias sobre o Eclesiastes (In Ecclesiasten homiliae)", "passagem": "Homilia 4, sobre Ecl 2,7 (PG 44, 615–754; texto da ed. P. Alexander, GNO V)", "texto": "«Adquiri escravos e escravas.» Que dizes? Condenas à escravidão o ser humano, cuja natureza é livre e senhora de si […]. Por quantos óbolos avaliaste a imagem de Deus? Por quantos estáteres vendeste a natureza modelada por Deus?", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Gregory%20of%20Nyssa_PG%2044-46/In%20Ecclesiasten.pdf", "original": "Ἐκτησάμην δούλους καὶ παιδίσκας. τί λέγεις; δουλείᾳ καταδικάζεις τὸν ἄνθρωπον, οὗ ἐλευθέρα ἡ φύσις καὶ αὐτεξούσιος, [...] πόσοις ὀβολοῖς τὴν εἰκόνα τοῦ θεοῦ ἀντεστάθμησας; πόσων στατήρων τὴν θεόπλαστον φύσιν ἀπενεπόλησας;"}
+     ]
+    },
+    {
+     "id": "maos",
+     "titulo": "As obras das próprias mãos, vistas no fim como vaidade",
+     "versiculos": [10, 11],
+     "itens": [
+      {"id": "jeronimo-comm-eccl-2-11-como-quem-acorda-do-sono", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário ao Eclesiastes (Commentarius in Ecclesiasten)", "passagem": "Sobre Ecl 2,4-11 (PL 23 (texto do Corpus Corporum))", "texto": "Para qualquer prazer que o desejo me arrastasse, eu me deixava levar sem freio, de cabeça, e julgava que o fruto dos meus trabalhos era consumir-me na devassidão e no luxo. Por fim, voltando a mim e como que despertando de um sono pesado, olhei para as minhas mãos e vi as minhas obras cheias de vaidade, cheias de imundície, cheias do espírito do erro. Nada do que no mundo se tinha por bom pude achar que fosse bom.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEc", "original": "Nam in quamcumque voluptatem me cupido traxisset, infrenis ferebar et praeceps, putabamque hunc esse fructum laborum meorum, si ipse in libidine luxuriaque consumerer. Tandem in memet reversus, et quasi de gravi somno evigilans, aspexi ad manus meas, et opera mea plena vanitatis, plena sordium, plena spiritu erroris intuitus sum. Nihil enim, quod in mundo putabatur bonum, bonum potui reperire."},
+      {"id": "crisostomo-hom-hb-15-2-4-chorar-para-alegrar-se", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Homilias sobre a Carta aos Hebreus (In epistulam ad Hebraeos homiliae)", "passagem": "Homilia 15 (PG 63, 123) (PG 63; texto digital)", "texto": "Não sou eu que o digo: quem o diz é aquele mesmo que fez a experiência de todas as coisas: Construí para mim casas, plantei para mim vinhas, fiz tanques de água, tive copeiros e copeiras. E o que diz depois de tudo isso? Vaidade das vaidades, tudo é vaidade. Choremos, pois, amados, choremos, para que de verdade riamos, para que de verdade nos alegremos no tempo da alegria sem mistura.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/In%20epistulam%20ad%20Hebraeos.pdf", "original": "οὐκ ἐγὼ λέγω, ἀλλ' αὐτὸς ὁ τὴν πεῖραν τῶν πραγμάτων πάντων λαβὼν, ταῦτά φησιν· Ὠκοδόμησά μοι οἰκίας, ἐφύτευσά μοι ἀμπελῶνας, ἐποίησά μοι κολυμβήθρας ὑδάτων, οἰνοχόους καὶ οἰνοχοούσας· καὶ τί δὴ μετὰ ταῦτα πάντα φησί; Ματαιότης ματαιοτήτων, τὰ πάντα ματαιότης. Πενθήσωμεν τοίνυν, ἀγαπητοὶ, πενθήσωμεν, ἵνα ὄντως γελάσωμεν, ἵνα ὄντως ἡσθῶμεν ἐν τῷ καιρῷ τῆς χαρᾶς τῆς εἰλικρινοῦς·"},
+      {"id": "escriva-amigos-de-deus-208-tudo-caduco-esperanca", "autor": "São Josemaria Escrivá", "sobre": "presbítero (1902–1975), fundador do Opus Dei", "obra": "Amigos de Deus (Amigos de Dios)", "passagem": "Amigos de Deus, 208 (escriva.org)", "texto": "Considero uma obrigação minha lembrar que tudo o que começamos aqui, se é empreendimento exclusivamente nosso, nasce com o selo da caducidade. […] Essa precariedade não sufoca a esperança. Ao contrário, quando reconhecemos a pequenez e a contingência, esse trabalho se abre à autêntica esperança.", "link": "https://escriva.org/es/amigos-de-dios/208/", "original": "considero una obligación mía recordar que todo lo que iniciamos aquí, si es empresa exclusivamente nuestra, nace con el sello de la caducidad. [...] Esta precariedad no sofoca la esperanza. Al contrario, cuando reconocemos las pequeñeces y la contingencia ese trabajo se abre a la auténtica esperanza"}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "olhos",
+     "titulo": "O sábio tem os olhos na cabeça, que é Cristo",
+     "versiculos": [14],
+     "itens": [
+      {"id": "nissa-hom-eccl-5-2-14-olhos-na-cabeca-que-e-cristo", "autor": "São Gregório de Nissa", "sobre": "bispo de Nissa (c. 335–c. 395), irmão de São Basílio", "obra": "Homilias sobre o Eclesiastes (In Ecclesiasten homiliae)", "passagem": "Homilia 5, sobre Ecl 2,14 (PG 44, 615–754; texto da ed. P. Alexander, GNO V)", "texto": "Assim como não é possível que quem está na luz veja trevas, também não é possível que quem tem os olhos em Cristo os fixe em alguma das coisas vãs. […] Quem tem, portanto, os olhos na cabeça (e por cabeça entendemos o princípio de tudo) tem os olhos em toda virtude (pois Cristo é a virtude perfeita), na verdade, na justiça, na incorruptibilidade, em todo bem.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Gregory%20of%20Nyssa_PG%2044-46/In%20Ecclesiasten.pdf", "original": "ὡς γὰρ οὐκ ἔστι τὸν ἐν φωτὶ ὄντα σκότος ἰδεῖν, οὕτως οὐκ ἔστι τὸν ἐν Χριστῷ τὸν ὀφθαλμὸν ἔχοντα πρός τι τῶν ματαίων ἐνατενίσαι. [...] ὁ οὖν ἐν τῇ κεφαλῇ τοὺς ὀφθαλμοὺς ἔχων (κεφαλὴν δὲ τὴν τοῦ παντὸς ἀρχὴν ἐνοήσαμεν) ἐν πάσῃ ἀρετῇ τοὺς ὀφθαλμοὺς ἔχει (Χριστὸς γάρ ἐστιν ἡ παντελὴς ἀρετή), ἐν ἀληθείᾳ, ἐν δικαιοσύνῃ, ἐν ἀφθαρσίᾳ, ἐν παντὶ ἀγαθῷ."},
+      {"id": "gregorio-ezequiel-1-2-19-2-14-olhar-a-vida-do-redentor", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Homilias sobre Ezequiel (Homiliae in Ezechielem)", "passagem": "Livro I, homilia 2, 19 (PL 76, 804D–805A) (PL 76 (texto do Corpus Corporum))", "texto": "A cabeça de todos nós é o nosso Redentor. E Salomão diz: Os olhos do sábio estão na sua cabeça, mas o insensato anda nas trevas. Temos os olhos na cabeça quando contemplamos em silencioso pensamento a vida do nosso Redentor, quando toda a nossa intenção se levanta para imitá-lo, para que o olho da alma, se deixar de fitar os caminhos da luz, não caia logo, fechado, nas trevas do erro.", "link": "https://mlat.uzh.ch/browser?text=21412", "original": "Caput quippe omnium nostrum Redemptor noster est. Et per Salomonem dicitur: Oculi sapientis in capite ejus, stultus autem in tenebris ambulat. Tunc enim in capite oculos habemus, cum vitam Redemptoris nostri tacita cogitatione conspicimus, cum [...] omnis nostra intentio in ejus imitationem se erigit, ne si vias lucis aspicere oculus mentis neglexerit, statim clausus in tenebris erroris cadat."}
+     ]
+    },
+    {
+     "id": "heranca",
+     "titulo": "Deixar tudo a quem não trabalhou: a herança da alma",
+     "versiculos": [18, 19, 20, 21],
+     "itens": [
+      {"id": "basilio-hom-ricos-2-18-primeiro-a-heranca-da-alma", "autor": "São Basílio Magno", "sobre": "bispo de Cesareia da Capadócia (c. 330–379), Doutor da Igreja", "obra": "Homilia contra os ricos (Homilia in divites)", "passagem": "Sobre a herança deixada aos filhos, com Ecl 5,12 e 2,18-19 (PG 31, 297–300) (PG 31; texto digital)", "texto": "Não ouves o Eclesiastes dizer: «Vi um mal grave: a riqueza guardada pelo seu dono para o mal dele»? E ainda: «Deixo-a ao homem que vem depois de mim. E quem sabe se será sábio ou insensato?» Cuida, pois, para que, depois de ajuntar a riqueza com mil trabalhos, não prepares para outros matéria de pecado e te vejas castigado duas vezes: pelas injustiças que tu mesmo fizeste e pelos meios que deste a outro. […] Entrega primeiro à tua alma a parte principal da herança, dá-lhe recursos abundantes para a vida, e então repartirás os bens entre os filhos.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Basilius%20Caesariensis_PG%2029-32/Homilia%20in%20divites.pdf", "original": "Ἢ οὐκ ἀκούεις τοῦ Ἐκκλησιαστοῦ λέγοντος· Εἶδον ἀῤῥωστίαν δεινὴν, πλοῦτον φυλασσόμενον τῷ παρ' αὐτοῦ εἰς κακίαν αὐτῷ; καὶ πάλιν, ὅτι· Ἀφίω ἐγὼ αὐτὸν τῷ ἀνθρώπῳ τῷ μετ' ἐμέ. Καὶ τίς οἶδεν εἰ σοφὸς ἔσται ἢ ἄφρων; [...] Ὅρα δὴ οὖν μὴ, μετὰ μυρίων πόνων τὸν πλοῦτον ἀθροίσας, ὕλην ἁμαρτημάτων ἑτέροις παρασκευάσῃς, εἶτα εὑρεθῇς διπλᾶ τιμωρούμενος, ὧν τε αὐτὸς ἠδίκησας, καὶ ὧν ἕτερον ἐφωδίασας. [...] Πρώτῃ αὐτῇ ἀπόδος τὰ πρεσβεῖα τῆς κληρονομίας, πλουσίας αὐτῇ παράσχου τὰς ἀφορμὰς τῆς ζωῆς· καὶ τότε τοῖς παισὶ διαιρήσεις τὸν βίον."},
+      {"id": "boaventura-comm-eccl-2-19-herdeiro-incerto-roboao", "autor": "São Boaventura", "sobre": "ministro geral franciscano (1217/21–1274), bispo, Doutor da Igreja", "obra": "Comentário ao Eclesiastes (Commentarius in Ecclesiasten)", "passagem": "Comentário ao Eclesiastes, sobre 2,18-21 (Opera omnia, t. VI, Quaracchi, 1893)", "texto": "«Terei depois de mim um herdeiro que não sei se será sábio ou tolo.» À letra, Salomão teve por herdeiro Roboão, filho insensato, que, seguindo o conselho dos jovens, fez o reino se dividir, como se lê em 1 Reis 12. «E ele será senhor dos meus trabalhos, em que suei», quanto ao corpo, «e me preocupei», quanto à alma.", "link": "https://archive.org/details/doctorisseraphic06bona", "original": "Habiturus heredem post me, quem ignoro, utrum sapiens, an stultus futurus sit. Ad litteram Salomon habuit heredem Roboam, stultum filium, qui secutus consilium iuvenum fecit dividi regnum, tertii Regum duodecimo. Et dominabitur in laboribus meis, quibus desudavi, quantum ad corpus; et sollicitus fui, quantum ad animam."}
+     ]
+    },
+    {
+     "id": "cansaco",
+     "titulo": "A vida que cansa de dia e não descansa de noite",
+     "versiculos": [17, 22, 23],
+     "itens": [
+      {"id": "olimpiodoro-comm-eccl-2-17-detestar-a-vida-que-passa", "autor": "Olimpiodoro de Alexandria", "sobre": "diácono de Alexandria (séc. VI), comentador de Jó e do Eclesiastes", "obra": "Comentário ao Eclesiastes (Commentarii in Ecclesiasten)", "passagem": "Sobre Ecl 2,17 (PG 93, 477–628)", "texto": "Aqui também o Sábio detesta a vida sujeita à morte e busca a que permanece para sempre.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Olympiodus%20Deacon%20of%20Alexandria_PG%2093/Commentarii%20in%20Ecclesiasten.pdf", "original": "Ἐνταῦθα δὲ καὶ ὁ Σοφὸς μισεῖ τὴν ἐπίκηρον ζωὴν, καὶ τὴν ἀεὶ μένουσαν ἐπιζητεῖ·"},
+      {"id": "olimpiodoro-comm-eccl-2-23-o-cansaco-que-vale", "autor": "Olimpiodoro de Alexandria", "sobre": "diácono de Alexandria (séc. VI), comentador de Jó e do Eclesiastes", "obra": "Comentário ao Eclesiastes (Commentarii in Ecclesiasten)", "passagem": "Sobre Ecl 2,23 (PG 93, 477–628)", "texto": "O trabalho com que o homem se afadiga por escolha própria é bom ou mau. Se o esforço se gasta com as virtudes, é digno de louvor; mas, para quem não se afadiga pelo bem, todos os dias são cheios de dores, de irritação, de inquietação e de noites sem sono.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Olympiodus%20Deacon%20of%20Alexandria_PG%2093/Commentarii%20in%20Ecclesiasten.pdf", "original": "Γίνεται, φησὶ, τῷ ἀνθρώπῳ ὁ μόχθος ὃν μοχθεῖ προαιρετικῶς, ἢ καλὸς, ἢ κακός. Εἰ μὲν γὰρ περὶ τὰς ἀρετὰς ὁ μόχθος καταβάλλεται, ἐπαινετός· τοῦ δὲ μὴ διὰ τὸ καλὸν μοχθοῦντος πᾶσαι αἱ ἡμέραι ὀδυνῶν, καὶ θυμοῦ, καὶ περισπασμοῦ, καὶ ἀγρυπνίας εἰσὶ μεσταί."},
+      {"id": "boaventura-comm-eccl-2-23-nem-de-noite-descansa", "autor": "São Boaventura", "sobre": "ministro geral franciscano (1217/21–1274), bispo, Doutor da Igreja", "obra": "Comentário ao Eclesiastes (Commentarius in Ecclesiasten)", "passagem": "Comentário ao Eclesiastes, sobre 2,22-23 (Opera omnia, t. VI, Quaracchi, 1893)", "texto": "Por isso não aproveita; donde se diz mais adiante, no capítulo 5: «Que proveito tira o dono, a não ser ver as riquezas com os seus olhos?» E não só não aproveita, mas até prejudica; por isso acrescenta: «Todos os seus dias são cheios de trabalhos e de desgostos», por fora; «nem de noite a sua mente descansa», por dentro. Por isso diz Jó, no capítulo 7: «Contei para mim meses vazios e noites penosas»; e os Provérbios, no capítulo 15: «Todos os dias do pobre são maus; o coração tranquilo é como um banquete sem fim.»", "link": "https://archive.org/details/doctorisseraphic06bona", "original": "Et ideo non prodest; unde infra quinto: Quid prodest possessori, nisi quod cernit divitias oculis suis? Nec tantum non prodest, immo obest; unde subdit: Cuncti dies eius laboribus et aerumnis pleni sunt, exterius; nec per noctem mente requiescit, interius. Ideo dicitur Iob septimo: Menses vacuos et noctes laboriosas enumeravi mihi; et Proverbiorum decimo quinto: Omnes dies pauperis, mali. Secura mens quasi iuge convivium."}
+     ]
+    }
+   ]
+  }
+ },
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "ecl-2-25-sem-ele-ou-senao-eu",
+    "ref": "Ecl 2,25",
+    "titulo": "Ecl 2,25: «sem ele» (sem Deus) ou «senão eu»?",
+    "contexto": "O versículo anterior diz que comer, beber e gozar o fruto do trabalho vem da mão de Deus. O texto hebraico comum continua: «quem pode comer e quem pode gozar, senão eu?» (*huts mimmenni*), e quem fala é o rei. Alguns manuscritos hebraicos, a Bíblia grega e a siríaca têm uma letra diferente, «sem ele» (*mimmennu*), isto é, sem Deus, e assim lê a Nova Vulgata (sine eo).",
+    "opcoes": [
+     {"id": "a", "texto": "«Pois quem pode comer e quem pode gozar sem ele?»", "nota": "Alguns manuscritos hebraicos, a Bíblia grega e a Nova Vulgata; continua o v. 24 e prepara o v. 26.", "recomendada": true},
+     {"id": "b", "texto": "«Pois quem pode comer e quem pode gozar, senão eu?»", "nota": "O texto hebraico comum."}
+    ]
+   }
+  ]
+ }
+}
