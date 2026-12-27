@@ -1,0 +1,28 @@
+# Pistas (mod-liturgia)
+
+- Lecionário atual (de memória do pedido e do uso corrente; conferir no Ordo lectionum): Ct 2,8-14: leitura (alternativa a Sf 3,14-18a) da Missa de 21 de dezembro
+- Lecionário atual (de memória do pedido e do uso corrente; conferir no Ordo lectionum): Ct 2,8-10.14.16a; 8,6-7a: leitura do Lecionário do matrimônio
+- Liturgia antiga (Divinum Officium): Vg 2,13-14 em web/www/horas/Latin/Sancti/02-11.txt — https://github.com/DivinumOfficium/divinum-officium
+- Liturgia antiga (Divinum Officium): Vg 2,1-7 em web/www/horas/Latin/Sancti/07-02.txt — https://github.com/DivinumOfficium/divinum-officium
+- Liturgia antiga (Divinum Officium): Vg 2,13-17 em web/www/horas/Latin/Sancti/07-02.txt — https://github.com/DivinumOfficium/divinum-officium
+- Liturgia antiga (Divinum Officium): Vg 2,8-13 em web/www/horas/Latin/Sancti/07-02.txt — https://github.com/DivinumOfficium/divinum-officium
+- Liturgia antiga (Divinum Officium): Vg 2,1-7 em web/www/horas/Latin/Sancti/08-16bmv.txt — https://github.com/DivinumOfficium/divinum-officium
+- Liturgia antiga (Divinum Officium): Vg 2,13-17 em web/www/horas/Latin/Sancti/08-16bmv.txt — https://github.com/DivinumOfficium/divinum-officium
+- Liturgia antiga (Divinum Officium): Vg 2,8-13 em web/www/horas/Latin/Sancti/08-16bmv.txt — https://github.com/DivinumOfficium/divinum-officium
+- Liturgia antiga (Divinum Officium): Vg 2,3 em web/www/horas/Latin/Sancti/Bavaria/05-SPr.txt — https://github.com/DivinumOfficium/divinum-officium
+- Liturgia antiga (Divinum Officium): Vg 2,16 em web/www/horas/Latin/Sancti/aliquibus locis/05-21-Felix.txt — https://github.com/DivinumOfficium/divinum-officium
+- Liturgia antiga (Divinum Officium): Vg 2,3 em web/www/horas/Latin/Sancti/aliquibus locis/08-22.txt — https://github.com/DivinumOfficium/divinum-officium
+- Liturgia antiga (Divinum Officium): Vg 2,14 em web/www/horas/Latin/Sancti/aliquibus locis/08-SpostStAug-BMVCons.txt — https://github.com/DivinumOfficium/divinum-officium
+- Liturgia antiga (Divinum Officium): Vg 2,2 em web/www/horas/Latin/Sancti/aliquibus locis/10-DT-PuritasBMV.txt — https://github.com/DivinumOfficium/divinum-officium
+- Liturgia antiga (Divinum Officium): Vg 2,10-12 em web/www/horas/Latin/SanctiCist/07-02.txt — https://github.com/DivinumOfficium/divinum-officium
+- Liturgia antiga (Divinum Officium): Vg 2,13 em web/www/horas/Latin/SanctiCist/07-02.txt — https://github.com/DivinumOfficium/divinum-officium
+- Liturgia antiga (Divinum Officium): Vg 2,8-9 em web/www/horas/Latin/SanctiCist/07-02.txt — https://github.com/DivinumOfficium/divinum-officium
+- Liturgia antiga (Divinum Officium): Vg 2,13-14 em web/www/horas/Latin/SanctiM/02-10.txt — https://github.com/DivinumOfficium/divinum-officium
+- Liturgia antiga (Divinum Officium): Vg 2,14 em web/www/horas/Latin/SanctiOP/07-02.txt — https://github.com/DivinumOfficium/divinum-officium
+- Liturgia antiga (Divinum Officium): Vg 2,8-9 em web/www/horas/Latin/SanctiOP/07-02.txt — https://github.com/DivinumOfficium/divinum-officium
+- Liturgia antiga (Divinum Officium): Vg 2,10 em web/www/missa/Latin/Sancti/02-11.txt — https://github.com/DivinumOfficium/divinum-officium
+- Liturgia antiga (Divinum Officium): Vg 2,12 em web/www/missa/Latin/Sancti/02-11.txt — https://github.com/DivinumOfficium/divinum-officium
+- Liturgia antiga (Divinum Officium): Vg 2,8-14 em web/www/missa/Latin/Sancti/07-02.txt — https://github.com/DivinumOfficium/divinum-officium
+- Liturgia antiga (Divinum Officium): Vg 2,11-12 em web/www/missa/Latin/Sancti/10-03.txt — https://github.com/DivinumOfficium/divinum-officium
+- Liturgia antiga (Divinum Officium): Vg 2,3 em web/www/missa/Latin/Sancti/10-17.txt — https://github.com/DivinumOfficium/divinum-officium
+- Liturgia antiga (Divinum Officium): Vg 2,12 em web/www/missa/Latin/Sancti/12-12n.txt — https://github.com/DivinumOfficium/divinum-officium
