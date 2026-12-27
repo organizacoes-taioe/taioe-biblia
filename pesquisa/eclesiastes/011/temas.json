@@ -1,0 +1,24 @@
+{
+ "1": [
+  {"id": "pao", "titulo": "«Lança o teu pão sobre as águas»: a esmola que parece perdida", "versiculos": [1, 2],
+   "itens": ["jeronimo-comm-eccl-11-1-esmola-a-todos-e-pao-da-palavra", "taumaturgo-metaphrasis-11-1-pao-que-parece-perdido", "boaventura-comm-eccl-11-1-pao-com-alegria", "gregorio-magno-hom-ez-11-2-sexta-sabado-domingo"]},
+  {"id": "arvore", "titulo": "As nuvens que derramam a chuva e a árvore que fica onde cai", "versiculos": [3],
+   "itens": ["olimpiodoro-comm-eccl-11-3-nuvens-esmola-e-pregadores", "bernardo-serm-div-85-11-3-arvore-cai-para-os-ramos"]},
+  {"id": "vento", "titulo": "«Quem fica observando o vento não semeia»: não adiar o bem por medo", "versiculos": [4],
+   "itens": ["jeronimo-comm-eccl-11-4-pregar-com-vento-contrario", "gregorio-magno-hom-ez-11-4-vento-queda-alheia", "tomas-suma-ii-ii-q88-a4-ecl-11-4-vento"]},
+  {"id": "obra", "titulo": "«Não conheces a obra de Deus»: o escondido que faz admirar", "versiculos": [5],
+   "itens": ["agostinho-c-jul-vi-11-5-obras-escondidas-de-deus",
+    {"id": "boaventura-comm-eccl-11-5-obra-de-deus", "texto": "Acima disse que não se devem ficar observando os tempos; aqui ensina, em segundo lugar, que não se devem perscrutar as obras divinas, porque não podemos. [...] Assim como ignoras estas coisas, que são da carne, assim ignoras as obras do Senhor, que é o artífice de todas as coisas."}]},
+  {"id": "manha", "titulo": "«De manhã semeia, e à tarde não deixes descansar a tua mão»", "versiculos": [6],
+   "itens": ["jeronimo-comm-eccl-11-6-manha-e-tarde-juventude-velhice", "tomas-super-ioannem-1-ecl-11-6-hora-decima"]}
+ ],
+ "2": [
+  {"id": "luz", "titulo": "A luz doce do sol e a lembrança dos dias de trevas", "versiculos": [7, 8],
+   "itens": ["olimpiodoro-comm-eccl-11-7-sol-de-justica-para-agir", "jeronimo-comm-eccl-11-8-lembrar-os-dias-de-trevas"]},
+  {"id": "jovem", "titulo": "«Alegra-te, jovem»: conselho, ironia e o juízo de Deus", "versiculos": [9],
+   "itens": ["gregorio-magno-dial-iv-4-11-9-alegra-te-e-juizo", "bernardo-epist-2-fulco-11-9-alegria-que-vira-tristeza", "francisco-christus-vivit-145-ecl-11-9-10"]},
+  {"id": "tristeza", "titulo": "Afastar do coração a tristeza e do corpo o mal", "versiculos": [10],
+   "itens": [{"id": "olimpiodoro-comm-eccl-11-10-mal-da-carne-memoria-de-deus", "texto": "Por «mal do corpo» ele entende todo pecado, pois o Apóstolo chama de «obras da carne» as obras do pecado. Mas o mal da carne é especialmente a impureza; e as paixões são movimentos de um espírito jovem e instável. A esse espírito jovem está unida também a falta de juízo, que não é outra coisa senão vaidade."},
+    "francisco-gaudete-et-exsultate-126-ecl-11-10"]}
+ ]
+}

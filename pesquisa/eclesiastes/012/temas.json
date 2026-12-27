@@ -1,0 +1,26 @@
+{
+ "1": [
+  {"id": "criador", "titulo": "«Lembra-te do teu Criador»: dar a Deus a juventude", "versiculos": [1],
+   "itens": ["bruno-segni-homilias-eccl-12-1-imitar-o-criador", "olimpiodoro-eccl-12-1-memoria-de-deus-freio-da-juventude", "bosco-giovane-provveduto-art3-criador-na-juventude", "catecismo-cic-1007-ecl-12-1-7-urgencia-da-vida"]},
+  {"id": "velhice", "titulo": "O poema da velhice: o fim de cada um e o fim do mundo", "versiculos": [2, 3, 4, 5],
+   "itens": ["jeronimo-carta-140-eccl-12-poema-miserias-da-velhice", "jeronimo-eccl-12-2-fim-do-mundo-e-fim-de-cada-um", "boaventura-comm-eccl-12-2-nuvens-depois-da-chuva",
+    {"id": "cirilo-jerusalem-catequese-15-20-eccl-12-5-amendoeira", "texto": "«E a amendoeira florescerá.» Como dizem os intérpretes, a amendoeira em flor mostra que o inverno passou. E os nossos corpos, depois do inverno, estão destinados a florescer então com uma flor celeste."}]},
+  {"id": "morada", "titulo": "«O homem vai para a sua morada eterna»: esta terra é passagem", "versiculos": [5],
+   "itens": ["afonso-apparecchio-14-ecl-12-5-casa-da-eternidade", "alcuino-carta-143-eccl-12-5-amizade-na-hora-da-morte"]},
+  {"id": "espirito", "titulo": "O pó volta à terra, e o espírito volta a Deus, que o deu", "versiculos": [6, 7],
+   "itens": ["jeronimo-eccl-12-7-deus-pai-das-almas", "taumaturgo-parafrase-eccl-12-7-voar-de-volta-ao-criador"]}
+ ],
+ "2": [
+  {"id": "aguilhoes", "titulo": "As palavras dos sábios: aguilhões e pregos, dados por um só pastor", "versiculos": [9, 10, 11],
+   "itens": ["jeronimo-eccl-12-9-10-proverbios-como-a-noz", "gregorio-magno-moralia-24-eccl-12-11-palavras-que-ferem", "origenes-filocalia-6-eccl-12-11-um-so-pastor-harmonia"]},
+  {"id": "livros", "titulo": "«Fazer muitos livros é coisa sem fim»: a curiosidade e a única Palavra", "versiculos": [12],
+   "itens": ["boaventura-comm-eccl-12-12-curiosidade-sem-fim", "origenes-joao-5-eccl-12-12-um-so-verbo-nao-muitos-livros"]},
+  {"id": "conclusao", "titulo": "A conclusão do livro: todas as vozes levadas a um só parecer", "versiculos": [13],
+   "itens": ["gregorio-magno-dialogos-4-4-eccl-12-13-o-pregador-acalma", "francisco-audiencia-2022-05-25-ecl-12-13-saida"]},
+  {"id": "homem-todo", "titulo": "«Teme a Deus e guarda os seus mandamentos: isto é o homem todo»", "versiculos": [13],
+   "itens": [{"id": "agostinho-civ-20-3-eccl-12-13-14-nada-e-o-homem-sem-isso", "texto": "Que se poderia dizer de mais breve, mais verdadeiro e mais salutar? «Teme a Deus», diz, «e guarda os seus mandamentos, porque isto é o homem todo.» Pois todo aquele que existe é isto: um guardião dos mandamentos de Deus; quem não é isto não é nada. Porque não se refaz à imagem da verdade, permanecendo na semelhança da vaidade."},
+    "crisostomo-comm-jo-eccl-12-13-homem-de-verdade", "boaventura-comm-eccl-12-13-todo-o-homem-inteiro", "olimpiodoro-eccl-12-13-temor-puro-por-amor"]},
+  {"id": "juizo", "titulo": "Deus levará a juízo toda obra: o oculto, a intenção e as omissões", "versiculos": [14],
+   "itens": ["dionisio-cartuxo-eccl-12-14-omissoes", "olimpiodoro-eccl-12-14-faltas-ocultas-e-omissoes"]}
+ ]
+}
