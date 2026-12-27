@@ -149,8 +149,6 @@ for aut, (nome, ling, teto) in AUT.items():
             C.pista(c, 'mod-santos', f'{nome}: mais {len(resto) - 8} trecho(s) sobre Ct {c} fora do teto (rodar o script com teto maior).')
     M.registrar(f'ct-mod-santos:{aut}', nome, caps, f'trechos por cap {caps}; janelas, corte aproximado')
     print(aut, caps)
-for c in C.CAPS:
-    C.pista(c, 'mod-santos', 'São Francisco de Sales, Déclaration mystique sur le Cantique des cantiques: não baixada nem localizada no cache (Annecy t. 26 não veio); a buscar.')
 C.gravar_extras('mod-santos')
 C.finalizar()
 print('falta', falta)

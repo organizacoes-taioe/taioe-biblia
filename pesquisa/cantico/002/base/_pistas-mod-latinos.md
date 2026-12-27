@@ -22,11 +22,11 @@
 - Ambrosius Mediolanensis, Expositio Evangelii secundum Lucam (cc 6965, col. 1651D): frase (2,4)
 - Beda, Homiliae (cc 8509, col. 0092A): frase (2,1); 3 sequência(s) da Vulgata
 - Beda, Homiliae (cc 8509, col. 0507A): frase (2,8); 2 sequência(s) da Vulgata
-- Beda, Allegorica expositio in Samuelem (cc 8459, col. 0538A): frase (2,5)
 - Beda, In Evangelium S. Lucae (cc 8470, col. 0411B): 5 sequência(s) da Vulgata
 - Beda, In Evangelium S. Marci (cc 8471, col. 0224D): frase (2,6)
 - Beda, Homiliae (cc 8509, col. 0283D): 5 sequência(s) da Vulgata
-- Padres latinos e escritores antigos (vários): mais 5 parágrafo(s) sobre Ct 2 no cache, fora do teto.
+- Beda, Homiliae (cc 8509, col. 0442A): frase (2,6)
+- Padres latinos e escritores antigos (vários): mais 3 parágrafo(s) sobre Ct 2 no cache, fora do teto.
 - Richardus S. Victoris, De exterminatione mali et promotione boni (cc 11536, col. 1111A): «Cant. II»; 12 sequência(s) da Vulgata
 - Rabanus Maurus, De universo (cc 8922, col. 0529D): «Cant. II»; frase (2,5); 6 sequência(s) da Vulgata
 - Herveus Burgidolensis, Commentaria in Isaiam (cc 11181, col. 0128C): «Cant. II, 2» = nosso 2,2; frase (2,2); 6 sequência(s) da Vulgata

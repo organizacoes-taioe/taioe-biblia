@@ -11,4 +11,3 @@
 - São Francisco de Sales (1567–1622): mais 46 trecho(s) sobre Ct 1 fora do teto (rodar o script com teto maior).
 - Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq), 04: «Qu'il me baise» — https://archive.org/details/uvresoratoiresd04boss
 - Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq), 07: «osculetur me osculo» — https://archive.org/details/uvresoratoiresd07boss
-- São Francisco de Sales, Déclaration mystique sur le Cantique des cantiques: não baixada nem localizada no cache (Annecy t. 26 não veio); a buscar.

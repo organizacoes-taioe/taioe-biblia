@@ -18,4 +18,3 @@
 - São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 7: «L'hiver est passé» — https://archive.org/details/oeuvresdesaintfr07fran
 - São Francisco de Sales (1567–1622): mais 10 trecho(s) sobre Ct 2 fora do teto (rodar o script com teto maior).
 - Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq), 07: «dilectus meus mihi et ego illi» — https://archive.org/details/uvresoratoiresd07boss
-- São Francisco de Sales, Déclaration mystique sur le Cantique des cantiques: não baixada nem localizada no cache (Annecy t. 26 não veio); a buscar.

@@ -13,7 +13,7 @@ import _cantico_comum as C
 _sp = importlib.util.spec_from_file_location('M', os.path.join(AQUI, 'ct-mod-comum.py'))
 M = importlib.util.module_from_spec(_sp); _sp.loader.exec_module(M)
 
-FORA = {7164, 8105, 8455, 21413, 6963, 10804, 10876, 10988, 10999, 11258, 11316, 11321, 11550, 11632, 11703, 9937, 7196, 6949}
+FORA = {7164, 8105, 8455, 21413, 6963, 10804, 10876, 10988, 10999, 11258, 11316, 11321, 11550, 11632, 11703, 9937, 7196, 6949, 21434}
 ARQ = {}
 for f in sorted(glob.glob(os.path.join(C.RAIZ, 'cache', '*', '**', 'cc_*.txt'), recursive=True)):
     m = re.search(r'cc_(\d+)\.txt$', f)
@@ -112,6 +112,10 @@ for idno, f in sorted(ARQ.items()):
     propria = PROPRIAS.get(idno)
     chave = propria[0] if propria else g
     L = C.cc_limpo(t).split('\n')
+    if idno == 7149:  # I, 30–31 já vai inteiro (ct-mod-inteiras.py)
+        a0 = next(k for k, x in enumerate(L) if k > 1900 and re.match(r'\s*30\.', x))
+        b0 = next(k for k, x in enumerate(L) if k > a0 and re.match(r'\s*32\.', x))
+        L = L[:a0] + L[b0:]
     n, i, col = len(L), 0, None
     while i < n:
         if not L[i].strip():
