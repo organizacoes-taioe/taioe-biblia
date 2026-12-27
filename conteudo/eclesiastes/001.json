@@ -1,0 +1,37 @@
+{
+ "livro": "eclesiastes",
+ "cap": 1,
+ "estado": "em preparo",
+ "atualizado": "2026-12-27",
+ "trechos": [
+  {"id": "1", "titulo": "Tudo é vaidade", "de": 1},
+  {"id": "2", "titulo": "A experiência da sabedoria", "de": 12}
+ ],
+ "texto": [
+  {"s": "Tudo é vaidade"},
+  {"v": 1, "t": "Palavras do Eclesiastes, filho de Davi, rei em Jerusalém."},
+  {"v": 2, "l": ["Vaidade das vaidades,", "diz o Eclesiastes,", "vaidade das vaidades, tudo é vaidade!"], "np": 1},
+  {"v": 3, "l": ["Que proveito tem o homem", "de todo o trabalho com que se afadiga debaixo do sol?"], "np": 1},
+  {"v": 4, "l": ["Uma geração vai, outra geração vem,", "e a terra permanece para sempre."], "np": 1},
+  {"v": 5, "l": ["O sol nasce, e o sol se põe,", "e se apressa a voltar ao seu lugar, de onde torna a nascer."]},
+  {"v": 6, "l": ["O vento sopra para o sul e gira para o norte;", "gira e gira, e vai girando o vento,", "e volta aos seus circuitos."]},
+  {"v": 7, "l": ["Todos os rios correm para o mar, e o mar não transborda;", "ao lugar para onde correm os rios, para lá continuam a correr."]},
+  {"v": 8, "l": ["Todas as coisas cansam;", "ninguém é capaz de dizê-las.", "O olho não se farta de ver,", "nem o ouvido se sacia de ouvir."], "np": 1},
+  {"v": 9, "l": ["O que foi", "é o que será;", "o que se fez", "é o que se fará;"], "np": 1},
+  {"v": 10, "l": ["nada há de novo debaixo do sol.", "Há alguma coisa de que se diga: Vê, isto é novo?", "Ela já existiu nos séculos que nos precederam."]},
+  {"v": 11, "l": ["Não há lembrança dos antigos,", "e também dos que virão depois", "não haverá lembrança", "entre os que vierem mais tarde."], "np": 1},
+  {"s": "A experiência da sabedoria"},
+  {"v": 12, "t": "Eu, o Eclesiastes, fui rei de Israel em Jerusalém,"},
+  {"v": 13, "t": "e apliquei o meu coração a investigar e a explorar com sabedoria tudo o que se faz debaixo do céu. É uma tarefa penosa que Deus deu aos filhos dos homens para que nela se ocupem."},
+  {"v": 14, "t": "Vi todas as obras que se fazem debaixo do sol, e eis que tudo é vaidade e correr atrás do vento."},
+  {"v": 15, "l": ["O que é torto não se pode endireitar,", "e o que falta não se pode contar."], "np": 1},
+  {"v": 16, "t": "Eu disse no meu coração: Eis que me engrandeci e acumulei sabedoria mais do que todos os que me precederam em Jerusalém, e o meu coração viu muita sabedoria e conhecimento.", "np": 1},
+  {"v": 17, "t": "Apliquei o coração a conhecer a sabedoria e a conhecer a loucura e a insensatez, e compreendi que também isto é correr atrás do vento."},
+  {"v": 18, "l": ["Pois muita sabedoria traz muito desgosto,", "e quem aumenta o saber aumenta a dor."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Eclesiastes", "texto": "Eclesiastes quer dizer «aquele que fala na assembleia». O livro fala com a voz de Salomão, o filho de Davi famoso pela sabedoria e pela riqueza, mas foi escrito séculos depois dele.", "origem": "revista do projeto antigo: sem a palavra hebraica; o nome como no lecionário"},
+  {"id": "n02", "v": 2, "apos": "vaidades", "texto": "Vaidade, neste livro, é o que passa e não tem consistência, como um sopro.", "origem": "revista do projeto antigo: sem a palavra hebraica; o sentido de hoje, gosto de aparecer, engana o leitor"}
+ ],
+ "comentarios": {}
+}

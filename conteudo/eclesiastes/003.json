@@ -1,0 +1,40 @@
+{
+ "livro": "eclesiastes",
+ "cap": 3,
+ "estado": "em preparo",
+ "atualizado": "2026-12-27",
+ "trechos": [
+  {"id": "1", "titulo": "Há um tempo para tudo", "de": 1},
+  {"id": "2", "titulo": "A eternidade no coração do homem", "de": 9},
+  {"id": "3", "titulo": "A injustiça e a morte", "de": 16}
+ ],
+ "texto": [
+  {"s": "Há um tempo para tudo"},
+  {"v": 1, "l": ["Para tudo há um momento,", "e um tempo para cada coisa debaixo do céu:"]},
+  {"v": 2, "l": ["tempo de nascer e tempo de morrer,", "tempo de plantar e tempo de arrancar o que se plantou;"], "np": 1},
+  {"v": 3, "l": ["tempo de matar e tempo de curar,", "tempo de destruir e tempo de construir;"]},
+  {"v": 4, "l": ["tempo de chorar e tempo de rir,", "tempo de lamentar e tempo de dançar;"]},
+  {"v": 5, "l": ["tempo de atirar pedras e tempo de ajuntar pedras,", "tempo de abraçar e tempo de se abster de abraços;"]},
+  {"v": 6, "l": ["tempo de procurar e tempo de perder,", "tempo de guardar e tempo de jogar fora;"]},
+  {"v": 7, "l": ["tempo de rasgar e tempo de costurar,", "tempo de calar e tempo de falar;"]},
+  {"v": 8, "l": ["tempo de amar e tempo de odiar,", "tempo de guerra e tempo de paz."]},
+  {"s": "A eternidade no coração do homem"},
+  {"v": 9, "t": "Que proveito tem o trabalhador daquilo com que se afadiga?"},
+  {"v": 10, "t": "Vi a tarefa que Deus deu aos filhos dos homens para que nela se ocupem.", "np": 1},
+  {"v": 11, "t": "Ele fez tudo belo a seu tempo; pôs também a eternidade no coração do homem, sem que o homem possa compreender a obra que Deus fez do princípio ao fim.", "np": 1},
+  {"v": 12, "t": "Compreendi que não há nada melhor para o homem do que alegrar-se e fazer o bem durante a sua vida;"},
+  {"v": 13, "t": "e que todo homem que come, bebe e goza o fruto do seu trabalho recebe um dom de Deus.", "np": 1},
+  {"v": 14, "t": "Compreendi que tudo o que Deus faz permanece para sempre: nada se lhe pode acrescentar, nada se lhe pode tirar; e Deus assim fez para que o temam."},
+  {"v": 15, "t": "O que existe já existia, e o que há de ser já foi; e Deus procura o que passou."},
+  {"s": "A injustiça e a morte"},
+  {"v": 16, "t": "Vi ainda debaixo do sol: no lugar do julgamento, ali estava a impiedade; no lugar da justiça, ali estava a impiedade."},
+  {"v": 17, "t": "E disse no meu coração: Deus julgará o justo e o ímpio, pois há um tempo para cada coisa e para cada ação."},
+  {"v": 18, "t": "Disse ainda no meu coração, a respeito dos filhos dos homens: Deus os põe à prova para mostrar-lhes que, por si mesmos, são como os animais.", "np": 1},
+  {"v": 19, "t": "Pois a sorte dos filhos dos homens e a sorte dos animais é uma só: como morre um, morre o outro; todos têm o mesmo sopro, e o homem não leva vantagem sobre o animal, pois tudo é vaidade."},
+  {"v": 20, "l": ["Todos vão para o mesmo lugar:", "todos vêm do pó,", "e todos voltam ao pó."], "np": 1},
+  {"v": 21, "t": "Quem sabe se o sopro dos filhos dos homens sobe para o alto, e se o sopro dos animais desce para a terra?", "np": 1},
+  {"v": 22, "t": "Vi, pois, que não há nada melhor para o homem do que alegrar-se com as suas obras, pois essa é a sua parte. Quem o fará ver o que acontecerá depois dele?"}
+ ],
+ "notas": [],
+ "comentarios": {}
+}

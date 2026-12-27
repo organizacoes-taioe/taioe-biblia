@@ -1,0 +1,37 @@
+{
+ "livro": "eclesiastes",
+ "cap": 5,
+ "estado": "em preparo",
+ "atualizado": "2026-12-27",
+ "trechos": [
+  {"id": "1", "titulo": "Palavras e votos diante de Deus", "de": 1},
+  {"id": "2", "titulo": "A ilusão das riquezas", "de": 7}
+ ],
+ "texto": [
+  {"s": "Palavras e votos diante de Deus"},
+  {"v": 1, "t": "Não te precipites com a boca, nem o teu coração se apresse a proferir palavras diante de Deus, porque Deus está no céu e tu estás na terra: por isso, sejam poucas as tuas palavras."},
+  {"v": 2, "l": ["Pois dos muitos cuidados vêm os sonhos,", "e das muitas palavras, a fala do insensato."], "np": 1},
+  {"v": 3, "t": "Quando fizeres um voto a Deus, não tardes a cumpri-lo, porque ele não se agrada dos insensatos; cumpre o voto que fizeres.", "np": 1},
+  {"v": 4, "t": "Mais vale não fazer votos do que fazê-los e não os cumprir."},
+  {"v": 5, "t": "Não deixes que a tua boca te faça pecar, e não digas diante do mensageiro: Foi um engano. Por que haveria Deus de se irritar com as tuas palavras e destruir a obra das tuas mãos?"},
+  {"v": 6, "t": "Pois nos muitos sonhos há muitas vaidades e muitas palavras; tu, porém, teme a Deus."},
+  {"s": "A ilusão das riquezas"},
+  {"v": 7, "t": "Se vires na província o pobre oprimido e o direito e a justiça violados, não te espantes com isso: acima de um alto funcionário vigia outro mais alto, e acima deles há outros ainda."},
+  {"v": 8, "t": "Mas uma vantagem para a terra, em tudo, é um rei que cuida do campo cultivado."},
+  {"v": 9, "t": "Quem ama o dinheiro nunca se farta de dinheiro, e quem ama a riqueza nunca tem lucro bastante. Também isto é vaidade."},
+  {"v": 10, "t": "Quando aumentam os bens, aumentam também os que os devoram; e que proveito tem o dono, a não ser vê-los com os olhos?"},
+  {"v": 11, "l": ["Doce é o sono do trabalhador,", "quer coma pouco, quer coma muito;", "mas a fartura do rico", "não o deixa dormir."], "np": 1},
+  {"v": 12, "t": "Há um mal doloroso que vi debaixo do sol: riquezas guardadas pelo dono para a sua própria desgraça.", "np": 1},
+  {"v": 13, "t": "Essas riquezas se perdem num mau negócio, e, se ele gerou um filho, este fica sem nada nas mãos."},
+  {"v": 14, "t": "Como saiu do ventre da sua mãe, assim voltará, nu como veio; e do seu trabalho nada levará que possa carregar na mão."},
+  {"v": 15, "t": "Também isto é um mal doloroso: ele se vai exatamente como veio. Que proveito tem de ter trabalhado para o vento?"},
+  {"v": 16, "t": "E todos os seus dias come nas trevas, no meio de muita aflição, de doença e de irritação."},
+  {"v": 17, "t": "Eis o que vi de bom e de belo: comer, beber e gozar o fruto de todo o trabalho com que o homem se afadiga debaixo do sol, durante os dias de vida que Deus lhe concede; pois essa é a sua parte.", "np": 1},
+  {"v": 18, "t": "E todo homem a quem Deus deu riquezas e bens, e a quem permitiu comer deles, tomar a sua parte e alegrar-se com o seu trabalho, isso é um dom de Deus."},
+  {"v": 19, "t": "Pois ele não pensará muito nos dias da sua vida, porque Deus o mantém ocupado com a alegria do seu coração."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 5, "apos": "mensageiro", "texto": "Provavelmente o sacerdote do templo, diante de quem se pedia dispensa de um voto feito sem pensar.", "origem": "revista do projeto antigo: sem a variante"}
+ ],
+ "comentarios": {}
+}

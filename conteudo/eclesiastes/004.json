@@ -1,0 +1,37 @@
+{
+ "livro": "eclesiastes",
+ "cap": 4,
+ "estado": "em preparo",
+ "atualizado": "2026-12-27",
+ "trechos": [
+  {"id": "1", "titulo": "A opressão e a solidão", "de": 1},
+  {"id": "2", "titulo": "O jovem sábio e o rei insensato", "de": 13},
+  {"id": "3", "titulo": "Ir à casa de Deus para escutar", "de": 17}
+ ],
+ "texto": [
+  {"s": "A opressão e a solidão"},
+  {"v": 1, "t": "Voltei a considerar todas as opressões que se cometem debaixo do sol: eis as lágrimas dos oprimidos, e não há quem os console; a força está do lado dos opressores, e não há quem os console."},
+  {"v": 2, "t": "E julguei mais felizes os mortos, que já morreram, do que os vivos, que ainda estão vivos;"},
+  {"v": 3, "t": "e mais feliz que uns e outros aquele que ainda não existe, que não viu as más obras que se fazem debaixo do sol."},
+  {"v": 4, "t": "Vi também que todo trabalho e todo êxito numa obra nascem da inveja de um contra o outro. Também isto é vaidade e correr atrás do vento.", "np": 1},
+  {"v": 5, "l": ["O insensato cruza os braços", "e devora a própria carne."], "np": 1},
+  {"v": 6, "l": ["Mais vale uma mão cheia com tranquilidade", "do que as duas mãos cheias com fadiga e correr atrás do vento."], "np": 1},
+  {"v": 7, "t": "Considerei ainda outra vaidade debaixo do sol:", "np": 1},
+  {"v": 8, "t": "um homem sozinho, sem companheiro, sem filho nem irmão; não há fim para todo o seu trabalho, e os seus olhos não se fartam de riquezas. Para quem trabalho eu e me privo de todo bem? Também isto é vaidade e uma tarefa penosa."},
+  {"v": 9, "t": "Mais valem dois do que um só, pois têm melhor recompensa pelo seu trabalho."},
+  {"v": 10, "t": "Se um cair, o outro levanta o companheiro. Mas ai de quem está sozinho e cai, sem ter quem o levante!"},
+  {"v": 11, "t": "Também, se dois dormem juntos, se aquecem; mas como pode um só se aquecer?"},
+  {"v": 12, "t": "E, se alguém atacar um deles, os dois lhe resistirão; e o cordão de três fios não se rompe facilmente.", "np": 1},
+  {"s": "O jovem sábio e o rei insensato"},
+  {"v": 13, "l": ["Mais vale um jovem pobre e sábio", "do que um rei velho e insensato,", "que já não sabe aceitar conselhos."]},
+  {"v": 14, "t": "Pois um saiu da prisão para reinar, embora tivesse nascido pobre no reino do outro.", "np": 1},
+  {"v": 15, "t": "Vi todos os viventes que andam debaixo do sol seguirem o jovem, o segundo, que ocuparia o lugar do rei."},
+  {"v": 16, "t": "Era sem fim a multidão de todos aqueles à frente dos quais ele estava; mas os que vierem depois não se alegrarão com ele. Também isto é vaidade e correr atrás do vento."},
+  {"s": "Ir à casa de Deus para escutar"},
+  {"v": 17, "t": "Vigia os teus passos quando fores à casa de Deus: aproximar-se para escutar vale mais do que o sacrifício oferecido pelos insensatos, que nem sabem que fazem o mal."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 17, "apos": "Deus", "texto": "Em algumas Bíblias, este versículo abre o capítulo 5, que ali tem um versículo a mais.", "origem": "nova: a numeração, como Nm 17,1"}
+ ],
+ "comentarios": {}
+}

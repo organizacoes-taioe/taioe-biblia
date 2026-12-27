@@ -1,0 +1,56 @@
+{
+ "livro": "eclesiastes",
+ "cap": 2,
+ "estado": "em preparo",
+ "atualizado": "2026-12-27",
+ "trechos": [
+  {"id": "1", "titulo": "A experiência dos prazeres", "de": 1},
+  {"id": "2", "titulo": "O sábio e o insensato", "de": 12}
+ ],
+ "texto": [
+  {"s": "A experiência dos prazeres"},
+  {"v": 1, "t": "Eu disse no meu coração: Vamos, vou te pôr à prova com a alegria: goza do bem-estar! Mas também isto é vaidade."},
+  {"v": 2, "l": ["Do riso eu disse: É loucura;", "e da alegria: De que serve?"], "np": 1},
+  {"v": 3, "t": "Resolvi no meu coração entregar o corpo ao vinho, enquanto o coração se guiava pela sabedoria, e abraçar a insensatez, até ver o que é bom para os filhos dos homens fazerem debaixo do céu durante os poucos dias da sua vida.", "np": 1},
+  {"v": 4, "t": "Realizei grandes obras: construí para mim casas, plantei vinhas,"},
+  {"v": 5, "t": "fiz jardins e pomares e plantei neles árvores frutíferas de toda espécie;"},
+  {"v": 6, "t": "construí reservatórios de água para regar o bosque onde cresciam as árvores."},
+  {"v": 7, "t": "Adquiri escravos e escravas e tive servos nascidos em casa; tive também mais gado e rebanhos do que todos os que me precederam em Jerusalém."},
+  {"v": 8, "t": "Ajuntei também prata e ouro, os tesouros dos reis e das províncias; arranjei cantores e cantoras e as delícias dos filhos dos homens, e muitas concubinas."},
+  {"v": 9, "t": "Engrandeci-me e superei todos os que me precederam em Jerusalém; e a minha sabedoria permaneceu comigo."},
+  {"v": 10, "t": "Não recusei aos meus olhos nada do que desejaram, nem privei o coração de nenhuma alegria; o meu coração se alegrava com todo o meu trabalho, e essa foi a minha recompensa por todo o meu trabalho."},
+  {"v": 11, "t": "Então considerei todas as obras que as minhas mãos tinham feito e o trabalho que me custara realizá-las, e eis que tudo era vaidade e correr atrás do vento; não há proveito algum debaixo do sol."},
+  {"s": "O sábio e o insensato"},
+  {"v": 12, "t": "Voltei-me então para considerar a sabedoria, a loucura e a insensatez. Pois que fará o homem que vier depois do rei? O que já foi feito antes."},
+  {"v": 13, "t": "E vi que a sabedoria leva vantagem sobre a insensatez, como a luz leva vantagem sobre as trevas."},
+  {"v": 14, "l": ["O sábio tem os olhos na cabeça,", "e o insensato anda nas trevas;", "mas eu sei também que uma mesma sorte", "atinge a ambos."], "np": 1},
+  {"v": 15, "t": "E disse no meu coração: A sorte do insensato será também a minha; para que, então, me tornei mais sábio? E disse no meu coração que também isto é vaidade.", "np": 1},
+  {"v": 16, "t": "Pois não há lembrança duradoura do sábio, como não há do insensato; nos dias que virão, tudo será esquecido. E o sábio morre, tal como o insensato!"},
+  {"v": 17, "t": "Por isso detestei a vida, porque me pareceu mau o que se faz debaixo do sol: tudo é vaidade e correr atrás do vento.", "np": 1},
+  {"v": 18, "t": "Detestei todo o trabalho com que me afadiguei debaixo do sol, e que terei de deixar ao homem que vier depois de mim;"},
+  {"v": 19, "t": "e quem sabe se ele será sábio ou insensato? No entanto, será dono de todo o trabalho em que pus o meu esforço e a minha sabedoria debaixo do sol. Também isto é vaidade."},
+  {"v": 20, "t": "E cheguei a desesperar no meu coração de todo o trabalho com que me afadiguei debaixo do sol."},
+  {"v": 21, "t": "Pois há quem trabalhe com sabedoria, com conhecimento e com êxito, e tenha de deixar a sua parte a quem não trabalhou nela. Também isto é vaidade e um grande mal.", "np": 1},
+  {"v": 22, "t": "Pois que fica para o homem de todo o seu trabalho e da preocupação do seu coração, com que se afadiga debaixo do sol?", "np": 1},
+  {"v": 23, "t": "Todos os seus dias são dor, e a sua ocupação é aflição; nem de noite o seu coração descansa. Também isto é vaidade."},
+  {"v": 24, "t": "Não há nada melhor para o homem do que comer, beber e gozar o fruto do seu trabalho. E vi que também isto vem da mão de Deus."},
+  {"v": 25, "t": "Pois quem pode comer e quem pode gozar sem ele?"},
+  {"v": 26, "t": "Pois ao homem que lhe agrada Deus dá sabedoria, conhecimento e alegria; mas ao pecador dá a tarefa de ajuntar e acumular, para deixar tudo a quem agrada a Deus. Também isto é vaidade e correr atrás do vento.", "np": 1}
+ ],
+ "notas": [],
+ "comentarios": {},
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "ecl-2-25-sem-ele-ou-senao-eu",
+    "ref": "Ecl 2,25",
+    "titulo": "Ecl 2,25: «sem ele» (sem Deus) ou «senão eu»?",
+    "contexto": "O versículo anterior diz que comer, beber e gozar o fruto do trabalho vem da mão de Deus. O texto hebraico comum continua: «quem pode comer e quem pode gozar, senão eu?» (*huts mimmenni*), e quem fala é o rei. Alguns manuscritos hebraicos, a Bíblia grega e a siríaca têm uma letra diferente, «sem ele» (*mimmennu*), isto é, sem Deus, e assim lê a Nova Vulgata (sine eo).",
+    "opcoes": [
+     {"id": "a", "texto": "«Pois quem pode comer e quem pode gozar sem ele?»", "nota": "Alguns manuscritos hebraicos, a Bíblia grega e a Nova Vulgata; continua o v. 24 e prepara o v. 26.", "recomendada": true},
+     {"id": "b", "texto": "«Pois quem pode comer e quem pode gozar, senão eu?»", "nota": "O texto hebraico comum."}
+    ]
+   }
+  ]
+ }
+}
