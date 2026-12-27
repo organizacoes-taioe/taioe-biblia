@@ -1,0 +1,43 @@
+{
+ "livro": "sabedoria",
+ "cap": 6,
+ "estado": "em preparo",
+ "atualizado": "2026-12-27",
+ "trechos": [
+  {"id": "1", "titulo": "Os reis devem buscar a sabedoria", "de": 1},
+  {"id": "2", "titulo": "A sabedoria se deixa encontrar", "de": 12},
+  {"id": "3", "titulo": "Salomão apresenta a sabedoria", "de": 22}
+ ],
+ "texto": [
+  {"s": "Os reis devem buscar a sabedoria"},
+  {"v": 1, "l": ["Escutai, pois, ó reis, e compreendei;", "aprendei, juízes dos confins da terra."]},
+  {"v": 2, "l": ["Prestai ouvido, vós que dominais as multidões", "e vos orgulhais das turbas de nações."]},
+  {"v": 3, "l": ["Pois é do Senhor que recebestes o poder,", "e do Altíssimo, a soberania;", "ele examinará as vossas obras", "e sondará os vossos desígnios."], "np": 1},
+  {"v": 4, "l": ["Pois, sendo ministros do seu reino,", "não julgastes com retidão,", "nem guardastes a lei,", "nem andastes segundo a vontade de Deus."]},
+  {"v": 5, "l": ["Terrível e repentino ele virá contra vós,", "pois um julgamento implacável espera os que estão no alto."], "np": 1},
+  {"v": 6, "l": ["O pequeno merece perdão, por misericórdia,", "mas os poderosos serão poderosamente examinados."]},
+  {"v": 7, "l": ["Pois o Senhor de todos não faz acepção de pessoas,", "nem se intimida diante da grandeza,", "porque ele fez o pequeno e o grande", "e cuida igualmente de todos;"]},
+  {"v": 8, "l": ["mas aos poderosos espera um exame rigoroso."]},
+  {"v": 9, "l": ["É a vós, pois, ó soberanos, que se dirigem as minhas palavras,", "para que aprendais a sabedoria e não caiais."], "np": 1},
+  {"v": 10, "l": ["Pois os que observam santamente as coisas santas serão santificados,", "e os que as aprenderam encontrarão defesa."]},
+  {"v": 11, "l": ["Desejai, pois, as minhas palavras;", "amai-as, e sereis instruídos."]},
+  {"s": "A sabedoria se deixa encontrar"},
+  {"v": 12, "l": ["A sabedoria é radiante e não murcha;", "facilmente é contemplada pelos que a amam", "e encontrada pelos que a procuram."]},
+  {"v": 13, "l": ["Ela se antecipa aos que a desejam,", "dando-se a conhecer primeiro."]},
+  {"v": 14, "l": ["Quem madruga por ela não se cansará,", "pois a encontrará sentada à sua porta."]},
+  {"v": 15, "l": ["Pensar nela é a perfeição da prudência,", "e quem vigia por causa dela logo estará livre de cuidados."], "np": 1},
+  {"v": 16, "l": ["Pois ela mesma anda à procura dos que são dignos dela;", "nos caminhos lhes aparece com benevolência", "e vem ao seu encontro em cada pensamento."]},
+  {"v": 17, "l": ["O seu princípio é o desejo sincero da instrução;", "o cuidado da instrução é o amor;"], "np": 1},
+  {"v": 18, "l": ["o amor é a observância das suas leis;", "a obediência às leis é garantia de incorruptibilidade;"]},
+  {"v": 19, "l": ["e a incorruptibilidade aproxima de Deus."]},
+  {"v": 20, "l": ["Assim, o desejo da sabedoria conduz ao reino."]},
+  {"v": 21, "l": ["Se vos comprazeis nos tronos e nos cetros, soberanos dos povos,", "honrai a sabedoria, para que reineis para sempre."], "np": 1},
+  {"s": "Salomão apresenta a sabedoria"},
+  {"v": 22, "l": ["Vou anunciar o que é a sabedoria e como ela nasceu;", "não vos esconderei os mistérios,", "mas a investigarei desde a sua origem,", "porei à luz o seu conhecimento", "e não passarei ao largo da verdade."]},
+  {"v": 23, "l": ["Não andarei com a inveja que corrói,", "pois ela nada tem em comum com a sabedoria."]},
+  {"v": 24, "l": ["Um grande número de sábios é a salvação do mundo,", "e um rei sensato é a estabilidade do povo."], "np": 1},
+  {"v": 25, "l": ["Recebei, pois, a instrução por meio das minhas palavras,", "e vos será de proveito."]}
+ ],
+ "notas": [],
+ "comentarios": {}
+}

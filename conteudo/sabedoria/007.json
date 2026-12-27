@@ -1,0 +1,50 @@
+{
+ "livro": "sabedoria",
+ "cap": 7,
+ "estado": "em preparo",
+ "atualizado": "2026-12-27",
+ "trechos": [
+  {"id": "1", "titulo": "Salomão, um homem como os outros", "de": 1},
+  {"id": "2", "titulo": "Salomão prefere a sabedoria a tudo", "de": 7},
+  {"id": "3", "titulo": "A natureza da sabedoria", "de": 22}
+ ],
+ "texto": [
+  {"s": "Salomão, um homem como os outros"},
+  {"v": 1, "l": ["Também eu sou um homem mortal, igual a todos,", "descendente do primeiro homem, formado da terra;", "no ventre de uma mãe fui modelado em carne,"]},
+  {"v": 2, "l": ["tomando forma no sangue durante dez meses,", "da semente do homem e do prazer que acompanha o sono."]},
+  {"v": 3, "l": ["Também eu, ao nascer, respirei o ar que é de todos", "e caí sobre a terra que a todos acolhe igualmente;", "o meu primeiro grito foi um choro, como o de todos."], "np": 1},
+  {"v": 4, "l": ["Fui criado entre fraldas e cuidados."]},
+  {"v": 5, "l": ["Nenhum rei teve outro começo de vida:"], "np": 1},
+  {"v": 6, "l": ["para todos há uma só entrada na vida,", "e uma saída igual."]},
+  {"s": "Salomão prefere a sabedoria a tudo"},
+  {"v": 7, "l": ["Por isso rezei, e me foi dada a prudência;", "invoquei, e veio sobre mim o espírito da sabedoria."]},
+  {"v": 8, "l": ["Preferi-a aos cetros e aos tronos,", "e em comparação com ela tive a riqueza por nada."]},
+  {"v": 9, "l": ["Não a comparei às pedras preciosas,", "pois todo o ouro, diante dela, é um pouco de areia,", "e a prata, ao seu lado, vale como lama."]},
+  {"v": 10, "l": ["Amei-a mais que a saúde e a beleza,", "e preferi possuí-la mais que a própria luz,", "pois o brilho que dela emana nunca se apaga."]},
+  {"v": 11, "l": ["Com ela me vieram todos os bens juntos,", "e nas suas mãos, riquezas incontáveis."], "np": 1},
+  {"v": 12, "l": ["Alegrei-me com todos eles, porque a sabedoria os guia,", "embora eu ignorasse que ela é a mãe de todos."]},
+  {"v": 13, "l": ["Aprendi-a sem malícia e a comunico sem inveja;", "não escondo as suas riquezas."], "np": 1},
+  {"v": 14, "l": ["Pois ela é para os homens um tesouro inesgotável;", "os que o adquirem alcançam a amizade de Deus,", "recomendados pelos dons da instrução."]},
+  {"v": 15, "l": ["Conceda-me Deus falar como convém", "e pensar de modo digno dos dons recebidos,", "pois ele mesmo é o guia da sabedoria", "e quem orienta os sábios."], "np": 1},
+  {"v": 16, "l": ["Na sua mão estamos nós e as nossas palavras,", "toda a prudência e a habilidade das obras."]},
+  {"v": 17, "l": ["Foi ele que me deu o conhecimento verdadeiro das coisas:", "conhecer a estrutura do mundo e a força dos elementos,"], "np": 1},
+  {"v": 18, "l": ["o começo, o fim e o meio dos tempos,", "a alternância dos solstícios e a mudança das estações,"]},
+  {"v": 19, "l": ["os ciclos do ano e as posições dos astros,"]},
+  {"v": 20, "l": ["a natureza dos animais e os instintos das feras,", "o poder dos ventos e os pensamentos dos homens,", "as variedades das plantas e as virtudes das raízes."]},
+  {"v": 21, "l": ["Conheci tudo o que está oculto e tudo o que é manifesto,", "pois me ensinou a sabedoria, artífice de todas as coisas."]},
+  {"s": "A natureza da sabedoria"},
+  {"v": 22, "l": ["Há nela um espírito inteligente, santo,", "único, múltiplo, sutil,", "ágil, penetrante, imaculado,", "claro, impassível, amigo do bem, perspicaz,"]},
+  {"v": 23, "l": ["livre, benfazejo, amigo dos homens,", "firme, seguro, sereno,", "que tudo pode e tudo vigia,", "e penetra todos os espíritos", "inteligentes, puros e os mais sutis."]},
+  {"v": 24, "l": ["Pois a sabedoria é mais ágil que todo movimento;", "pela sua pureza, atravessa e penetra todas as coisas."], "np": 1},
+  {"v": 25, "l": ["Ela é uma exalação do poder de Deus,", "uma emanação pura da glória do Todo-poderoso;", "por isso nada de impuro pode entrar nela."]},
+  {"v": 26, "l": ["Ela é o resplendor da luz eterna,", "o espelho sem mancha da atividade de Deus", "e a imagem da sua bondade."]},
+  {"v": 27, "l": ["Sendo única, tudo pode;", "permanecendo em si mesma, tudo renova;", "e, passando de geração em geração para as almas santas,", "forma amigos de Deus e profetas."], "np": 1},
+  {"v": 28, "l": ["Pois Deus só ama", "quem vive com a sabedoria."]},
+  {"v": 29, "l": ["Ela é mais bela que o sol", "e supera todas as constelações;", "comparada com a luz, é superior,"], "np": 1},
+  {"v": 30, "l": ["pois à luz sucede a noite,", "mas o mal não prevalece contra a sabedoria."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 2, "apos": "meses", "texto": "Dez meses lunares: era assim que os antigos contavam o tempo da gravidez.", "origem": "projeto antigo, revista: o leitor tropeça nos dez meses"}
+ ],
+ "comentarios": {}
+}

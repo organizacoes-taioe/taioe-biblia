@@ -1,0 +1,40 @@
+{
+ "livro": "sabedoria",
+ "cap": 10,
+ "estado": "em preparo",
+ "atualizado": "2026-12-27",
+ "trechos": [
+  {"id": "1", "titulo": "A sabedoria na história, de Adão a José", "de": 1},
+  {"id": "2", "titulo": "A sabedoria no Êxodo", "de": 15}
+ ],
+ "texto": [
+  {"s": "A sabedoria na história, de Adão a José"},
+  {"v": 1, "l": ["Foi ela que protegeu o primeiro homem modelado,", "pai do mundo, criado sozinho,", "e o levantou da sua queda,"]},
+  {"v": 2, "l": ["e lhe deu força para dominar todas as coisas."]},
+  {"v": 3, "l": ["Mas quando o injusto se afastou dela na sua ira,", "pereceu com o furor que o levou a matar o irmão."], "np": 1},
+  {"v": 4, "l": ["Por causa dele a terra foi submersa,", "e de novo a sabedoria a salvou,", "pilotando o justo num frágil lenho."]},
+  {"v": 5, "l": ["Quando as nações, unidas na maldade, foram confundidas,", "ela reconheceu o justo e o conservou irrepreensível diante de Deus,", "e o manteve forte apesar do seu amor pelo filho."], "np": 1},
+  {"v": 6, "l": ["Ela livrou o justo quando os ímpios pereciam,", "e ele fugiu do fogo que desceu sobre a Pentápole."], "np": 1},
+  {"v": 7, "l": ["Como testemunho da sua maldade,", "ainda existe uma terra deserta e fumegante,", "plantas que dão frutos que não amadurecem", "e, como lembrança de uma alma incrédula, uma coluna de sal."]},
+  {"v": 8, "l": ["Por terem desprezado a sabedoria,", "não só ficaram sem conhecer o bem,", "mas deixaram aos vivos uma lembrança da sua insensatez,", "de modo que as suas faltas não pudessem ficar ocultas."]},
+  {"v": 9, "l": ["Mas a sabedoria livrou das provações os que a serviam."]},
+  {"v": 10, "l": ["Ela guiou por caminhos retos o justo", "que fugia da ira do irmão;", "mostrou-lhe o reino de Deus", "e lhe deu o conhecimento das coisas santas;", "fez prosperar os seus trabalhos", "e multiplicou o fruto das suas fadigas."], "np": 1},
+  {"v": 11, "l": ["Assistiu-o contra a cobiça dos que o exploravam", "e o enriqueceu."]},
+  {"v": 12, "l": ["Guardou-o dos inimigos", "e o protegeu dos que lhe armavam ciladas;", "numa luta dura lhe deu a vitória,", "para que soubesse que a piedade é mais forte que tudo."]},
+  {"v": 13, "l": ["Ela não abandonou o justo que foi vendido,", "mas o livrou do pecado;"], "np": 1},
+  {"v": 14, "l": ["desceu com ele à cisterna", "e não o deixou nas correntes,", "até lhe trazer o cetro do reino", "e o poder sobre os que o oprimiam;", "mostrou que eram mentirosos os que o tinham acusado", "e lhe deu uma glória eterna."]},
+  {"s": "A sabedoria no Êxodo"},
+  {"v": 15, "l": ["Foi ela que livrou um povo santo, uma descendência irrepreensível,", "da nação que o oprimia."]},
+  {"v": 16, "l": ["Entrou na alma de um servo do Senhor", "e enfrentou reis temíveis com prodígios e sinais."]},
+  {"v": 17, "l": ["Deu aos santos a recompensa das suas fadigas,", "conduziu-os por um caminho maravilhoso;", "foi para eles abrigo durante o dia", "e luz de estrelas durante a noite."], "np": 1},
+  {"v": 18, "l": ["Fê-los atravessar o mar Vermelho", "e os conduziu através das águas profundas;"]},
+  {"v": 19, "l": ["mas afogou os seus inimigos", "e depois os lançou fora do fundo do abismo."]},
+  {"v": 20, "l": ["Por isso os justos despojaram os ímpios", "e celebraram, Senhor, o teu santo nome,", "e louvaram a uma só voz a tua mão protetora,"], "np": 1},
+  {"v": 21, "l": ["porque a sabedoria abriu a boca dos mudos", "e tornou eloquente a língua das crianças."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "O capítulo percorre a história sagrada sem dizer nenhum nome: Adão (versículos 1 e 2), Caim (3), Noé (4), Abraão (5), Ló (6 a 9), Jacó (10 a 12), José (13 e 14), Moisés e a saída do Egito (15 a 21).", "origem": "projeto antigo, revista: o texto não nomeia ninguém"},
+  {"id": "n02", "v": 6, "apos": "Pentápole", "texto": "A Pentápole são as cinco cidades da planície do Jordão, entre elas Sodoma e Gomorra.", "origem": "projeto antigo, revista: lugar pouco conhecido por esse nome"}
+ ],
+ "comentarios": {}
+}
