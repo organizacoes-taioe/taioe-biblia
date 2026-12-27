@@ -1,0 +1,105 @@
+{
+ "livro": "eclesiastes",
+ "cap": 11,
+ "estado": "em preparo",
+ "atualizado": "2026-12-27",
+ "trechos": [
+  {
+   "id": "1",
+   "titulo": "Lança o teu pão sobre as águas",
+   "de": 1
+  },
+  {
+   "id": "2",
+   "titulo": "A juventude e a velhice",
+   "de": 7
+  }
+ ],
+ "texto": [
+  {
+   "s": "Lança o teu pão sobre as águas"
+  },
+  {
+   "v": 1,
+   "t": "Lança o teu pão sobre as águas, pois depois de muitos dias o encontrarás."
+  },
+  {
+   "v": 2,
+   "t": "Reparte com sete e até com oito, pois não sabes que desgraça pode vir sobre a terra.",
+   "np": 1
+  },
+  {
+   "v": 3,
+   "l": [
+    "Quando as nuvens estão cheias,",
+    "derramam a chuva sobre a terra;",
+    "se uma árvore cai para o sul ou para o norte,",
+    "no lugar onde cair, ali ficará."
+   ],
+   "np": 1
+  },
+  {
+   "v": 4,
+   "t": "Quem fica observando o vento não semeia, e quem fica olhando as nuvens não colhe."
+  },
+  {
+   "v": 5,
+   "t": "Assim como não sabes qual é o caminho do sopro, nem como se formam os ossos no ventre da mulher grávida, assim também não conheces a obra de Deus, que faz todas as coisas.",
+   "np": 1
+  },
+  {
+   "v": 6,
+   "l": [
+    "De manhã semeia a tua semente,",
+    "e à tarde não deixes descansar a tua mão,",
+    "pois não sabes o que dará certo,",
+    "isto ou aquilo,",
+    "ou se ambos serão igualmente bons."
+   ],
+   "np": 1
+  },
+  {
+   "s": "A juventude e a velhice"
+  },
+  {
+   "v": 7,
+   "l": [
+    "Doce é a luz,",
+    "e é agradável aos olhos ver o sol."
+   ]
+  },
+  {
+   "v": 8,
+   "l": [
+    "Se o homem viver muitos anos,",
+    "que se alegre em todos eles,",
+    "mas lembre-se dos dias de trevas, que serão muitos:",
+    "tudo o que vem é vaidade."
+   ],
+   "np": 1
+  },
+  {
+   "v": 9,
+   "l": [
+    "Alegra-te, jovem, na tua juventude,",
+    "e que o teu coração seja feliz nos dias da tua mocidade;",
+    "segue os caminhos do teu coração",
+    "e o que veem os teus olhos;",
+    "mas sabe que por tudo isso",
+    "Deus te chamará a juízo."
+   ],
+   "np": 1
+  },
+  {
+   "v": 10,
+   "l": [
+    "Afasta do teu coração a tristeza",
+    "e desvia do teu corpo o mal,",
+    "pois a juventude e a aurora da vida são vaidade."
+   ],
+   "np": 1
+  }
+ ],
+ "notas": [],
+ "comentarios": {}
+}
