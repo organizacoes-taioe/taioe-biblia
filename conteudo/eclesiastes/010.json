@@ -1,7 +1,7 @@
 {
  "livro": "eclesiastes",
  "cap": 10,
- "estado": "em preparo",
+ "estado": "em revisão",
  "atualizado": "2026-12-27",
  "trechos": [
   {"id": "1", "titulo": "Um pouco de insensatez", "de": 1},
@@ -27,7 +27,7 @@
   {"v": 14, "l": ["O insensato multiplica as palavras;", "mas o homem não sabe o que acontecerá,", "e quem lhe dirá o que virá depois dele?"], "np": 1},
   {"v": 15, "l": ["O trabalho do insensato o cansa,", "pois nem sabe o caminho da cidade."], "np": 1},
   {"s": "O rei e os príncipes"},
-  {"v": 16, "l": ["Ai de ti, terra, cujo rei é um menino,", "e cujos príncipes banqueteiam desde a manhã!"], "np": 1},
+  {"v": 16, "l": ["Ai de ti, terra, cujo rei é um menino,", "e cujos príncipes banqueteiam desde a manhã!"]},
   {"v": 17, "l": ["Feliz de ti, terra, cujo rei é de estirpe nobre,", "e cujos príncipes comem na hora certa,", "para ganhar forças, e não para beber!"], "np": 1},
   {"v": 18, "l": ["Pela preguiça o madeiramento cede,", "e pelas mãos frouxas a casa goteja."], "np": 1},
   {"v": 19, "l": ["Para rir se fazem banquetes,", "o vinho alegra a vida,", "e o dinheiro responde a tudo."], "np": 1},
