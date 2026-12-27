@@ -1,0 +1,35 @@
+{
+ "livro": "sabedoria",
+ "cap": 3,
+ "estado": "em revisão",
+ "atualizado": "2026-12-27",
+ "trechos": [
+  {"id": "1", "titulo": "As almas dos justos na mão de Deus", "de": 1},
+  {"id": "2", "titulo": "A sorte dos ímpios", "de": 10}
+ ],
+ "texto": [
+  {"s": "As almas dos justos na mão de Deus"},
+  {"v": 1, "l": ["Mas as almas dos justos estão na mão de Deus,", "e nenhum tormento os atingirá."]},
+  {"v": 2, "l": ["Aos olhos dos insensatos pareceram morrer;", "a sua partida foi tida como uma desgraça,"]},
+  {"v": 3, "l": ["e o seu afastamento de nós, como uma ruína;", "mas eles estão em paz."]},
+  {"v": 4, "l": ["Ainda que, aos olhos dos homens, tenham sido castigados,", "a sua esperança está cheia de imortalidade;"], "np": 1},
+  {"v": 5, "l": ["depois de uma breve correção, receberão grandes benefícios,", "pois Deus os provou", "e os achou dignos de si."]},
+  {"v": 6, "l": ["Provou-os como o ouro no crisol", "e os aceitou como holocausto perfeito."]},
+  {"v": 7, "l": ["No tempo da sua visita, eles brilharão", "e correrão como centelhas no meio da palha."], "np": 1},
+  {"v": 8, "l": ["Julgarão as nações e dominarão os povos,", "e o Senhor reinará sobre eles para sempre."]},
+  {"v": 9, "l": ["Os que nele confiam compreenderão a verdade,", "e os que são fiéis permanecerão junto dele no amor,", "pois a graça e a misericórdia são para os seus eleitos."]},
+  {"s": "A sorte dos ímpios"},
+  {"v": 10, "l": ["Mas os ímpios receberão o castigo que merecem os seus pensamentos,", "eles que desprezaram o justo e se afastaram do Senhor."]},
+  {"v": 11, "l": ["Infeliz de quem despreza a sabedoria e a disciplina:", "a sua esperança é vã, os seus trabalhos, sem fruto,", "e as suas obras, inúteis."]},
+  {"v": 12, "l": ["As suas mulheres são insensatas,", "os seus filhos, perversos,", "e a sua descendência, maldita."]},
+  {"v": 13, "l": ["Feliz a estéril que é sem mancha,", "que não conheceu união culpável:", "terá o seu fruto quando Deus visitar as almas."], "np": 1},
+  {"v": 14, "l": ["Feliz também o eunuco que não cometeu a iniquidade com as mãos,", "nem tramou o mal contra o Senhor:", "ele receberá pela sua fidelidade uma graça escolhida", "e uma parte muito agradável no templo do Senhor."]},
+  {"v": 15, "l": ["Pois glorioso é o fruto dos bons trabalhos,", "e a raiz da prudência não falha."]},
+  {"v": 16, "l": ["Mas os filhos dos adúlteros não chegarão à maturidade,", "e a descendência de uma união ilegítima desaparecerá."], "np": 1},
+  {"v": 17, "l": ["Ainda que vivam muito, não serão tidos em conta,", "e no fim a sua velhice será sem honra;"]},
+  {"v": 18, "l": ["se morrerem cedo, não terão esperança,", "nem consolo no dia do julgamento."]},
+  {"v": 19, "l": ["Pois terrível é o fim de uma geração injusta."]}
+ ],
+ "notas": [],
+ "comentarios": {}
+}

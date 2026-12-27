@@ -1,0 +1,42 @@
+{
+ "livro": "sabedoria",
+ "cap": 2,
+ "estado": "em revisão",
+ "atualizado": "2026-12-27",
+ "trechos": [
+  {"id": "1", "titulo": "O raciocínio dos ímpios", "de": 1},
+  {"id": "2", "titulo": "«Armemos ciladas ao justo»", "de": 10},
+  {"id": "3", "titulo": "O erro dos ímpios", "de": 21}
+ ],
+ "texto": [
+  {"s": "O raciocínio dos ímpios"},
+  {"v": 1, "l": ["Pois dizem entre si, raciocinando mal:", "Breve e triste é a nossa vida,", "não há remédio quando chega o fim do homem,", "e não se conhece ninguém que tenha voltado da morada dos mortos."]},
+  {"v": 2, "l": ["Nascemos por acaso,", "e depois seremos como se nunca tivéssemos existido;", "o sopro das nossas narinas é fumaça,", "e o pensamento, uma centelha no bater do nosso coração;"]},
+  {"v": 3, "l": ["quando ela se apaga, o corpo se reduz a cinza,", "e o espírito se dissipa como ar leve."]},
+  {"v": 4, "l": ["Com o tempo o nosso nome será esquecido,", "e ninguém se lembrará das nossas obras;", "a nossa vida passará como o rastro de uma nuvem,", "e se dissipará como a névoa", "expulsa pelos raios do sol", "e desfeita pelo seu calor."]},
+  {"v": 5, "l": ["O nosso tempo é a passagem de uma sombra,", "e o nosso fim não tem volta,", "pois está selado, e ninguém retorna."]},
+  {"v": 6, "l": ["Vinde, pois, gozemos dos bens presentes,", "aproveitemos as criaturas com o ardor da juventude."], "np": 1},
+  {"v": 7, "l": ["Fartemo-nos de vinho precioso e de perfumes,", "e não deixemos passar a flor da primavera;"]},
+  {"v": 8, "l": ["coroemo-nos de botões de rosa antes que murchem."]},
+  {"v": 9, "l": ["Que nenhum de nós fique sem parte na nossa orgia;", "deixemos por toda parte sinais da nossa alegria,", "pois esta é a nossa parte, esta é a nossa sorte."]},
+  {"s": "«Armemos ciladas ao justo»"},
+  {"v": 10, "l": ["Oprimamos o justo que é pobre,", "não poupemos a viúva,", "nem respeitemos os cabelos brancos do ancião."]},
+  {"v": 11, "l": ["Que a nossa força seja a norma da justiça,", "pois o que é fraco se mostra inútil."]},
+  {"v": 12, "l": ["Armemos ciladas ao justo, porque nos incomoda,", "opõe-se às nossas obras,", "censura-nos as faltas contra a lei", "e nos acusa de faltas contra a educação que recebemos."], "np": 1},
+  {"v": 13, "l": ["Pretende ter o conhecimento de Deus", "e se chama filho do Senhor."]},
+  {"v": 14, "l": ["Tornou-se para nós uma censura dos nossos pensamentos;", "só de vê-lo nos é insuportável,"]},
+  {"v": 15, "l": ["pois a sua vida é diferente da dos outros,", "e os seus caminhos são estranhos."]},
+  {"v": 16, "l": ["Ele nos considera moeda falsa", "e se afasta dos nossos caminhos como de imundícies;", "proclama feliz o fim dos justos", "e se gaba de ter Deus por pai."]},
+  {"v": 17, "l": ["Vejamos se as suas palavras são verdadeiras", "e experimentemos o que acontecerá no seu fim."], "np": 1},
+  {"v": 18, "l": ["Pois, se o justo é filho de Deus, Deus o socorrerá", "e o livrará das mãos dos seus adversários."]},
+  {"v": 19, "l": ["Provemo-lo com ultrajes e torturas,", "para conhecermos a sua mansidão", "e pormos à prova a sua paciência."]},
+  {"v": 20, "l": ["Condenemo-lo a uma morte infame,", "pois, segundo as suas palavras, Deus o visitará."]},
+  {"s": "O erro dos ímpios"},
+  {"v": 21, "l": ["Assim pensam, mas se enganam:", "a sua maldade os cegou."]},
+  {"v": 22, "l": ["Não conhecem os segredos de Deus,", "não esperam a recompensa da santidade,", "nem acreditam no prêmio das almas irrepreensíveis."]},
+  {"v": 23, "l": ["Pois Deus criou o homem para a incorruptibilidade", "e o fez imagem da sua própria eternidade."]},
+  {"v": 24, "l": ["Mas pela inveja do diabo a morte entrou no mundo,", "e a experimentam os que são do seu partido."]}
+ ],
+ "notas": [],
+ "comentarios": {}
+}

@@ -1,0 +1,48 @@
+{
+ "livro": "sabedoria",
+ "cap": 1,
+ "estado": "em revisão",
+ "atualizado": "2026-12-27",
+ "trechos": [
+  {"id": "1", "titulo": "Amai a justiça", "de": 1},
+  {"id": "2", "titulo": "Deus não fez a morte", "de": 12}
+ ],
+ "texto": [
+  {"s": "Amai a justiça"},
+  {"v": 1, "l": ["Amai a justiça, vós que governais a terra;", "pensai no Senhor com retidão", "e procurai-o com simplicidade de coração,"]},
+  {"v": 2, "l": ["pois ele se deixa encontrar pelos que não o põem à prova", "e se manifesta aos que não lhe negam a confiança."]},
+  {"v": 3, "l": ["Os pensamentos tortuosos afastam de Deus,", "e o seu poder, posto à prova, confunde os insensatos."]},
+  {"v": 4, "l": ["A sabedoria não entra numa alma que trama o mal,", "nem habita num corpo escravo do pecado."]},
+  {"v": 5, "l": ["Pois o Espírito Santo, que educa, foge da falsidade,", "afasta-se dos pensamentos insensatos", "e se retira quando sobrevém a injustiça."]},
+  {"v": 6, "l": ["A sabedoria é um espírito que ama os homens,", "mas não deixa impune o blasfemo pelas suas palavras,", "pois Deus é testemunha dos seus rins,", "observador verdadeiro do seu coração", "e ouvinte da sua língua."], "np": 1},
+  {"v": 7, "l": ["Pois o Espírito do Senhor enche o universo,", "e ele, que mantém unidas todas as coisas, conhece toda palavra."]},
+  {"v": 8, "l": ["Por isso, quem diz coisas injustas não passará despercebido,", "e a justiça, que condena, não o deixará escapar."], "np": 1},
+  {"v": 9, "l": ["Os desígnios do ímpio serão examinados,", "e o eco das suas palavras chegará até o Senhor,", "para condenação das suas iniquidades."]},
+  {"v": 10, "l": ["Pois um ouvido zeloso tudo ouve,", "e nem o sussurro das murmurações lhe fica oculto."]},
+  {"v": 11, "l": ["Guardai-vos, pois, da murmuração inútil", "e poupai a língua da maledicência,", "pois nem a palavra dita em segredo fica sem efeito,", "e a boca mentirosa mata a alma."]},
+  {"s": "Deus não fez a morte"},
+  {"v": 12, "l": ["Não procureis a morte com os desvios da vossa vida,", "nem atraiais a ruína com as obras das vossas mãos,"]},
+  {"v": 13, "l": ["pois Deus não fez a morte,", "nem se alegra com a perdição dos vivos."]},
+  {"v": 14, "l": ["Ele criou todas as coisas para que existissem,", "e as criaturas do mundo são salutares;", "nelas não há veneno de morte,", "nem a morada dos mortos reina sobre a terra."]},
+  {"v": 15, "l": ["Pois a justiça é imortal."]},
+  {"v": 16, "l": ["Mas os ímpios chamam a morte com gestos e palavras;", "tendo-a por amiga, consomem-se por ela", "e fazem aliança com ela,", "pois merecem ser do seu partido."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "O livro foi escrito em grego, provavelmente em Alexandria, no último século antes de Cristo. O autor fala em nome de Salomão, sem dizer o nome dele.", "origem": "projeto antigo, revista: situa o livro"}
+ ],
+ "comentarios": {},
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "sb-1-7-espirito-maiuscula",
+    "ref": "Sb 1,5.7",
+    "titulo": "Sb 1,5.7: «o Espírito Santo» e «o Espírito do Senhor», com maiúscula?",
+    "contexto": "O grego diz «santo espírito da educação» (1,5) e «o espírito do Senhor enche o universo» (1,7), ao lado de «a sabedoria é um espírito que ama os homens» (1,6). Os Padres leem os dois versículos do Espírito Santo, e 1,7 é a antífona de entrada de Pentecostes. Em Gn 1,2 ficou «o Espírito de Deus», com maiúscula; em Nm 24,2, minúscula.",
+    "opcoes": [
+     {"id": "a", "texto": "«o Espírito Santo, que educa» e «o Espírito do Senhor enche o universo»", "nota": "Como em Gn 1,2, na liturgia de Pentecostes e na leitura dos Padres.", "recomendada": true},
+     {"id": "b", "texto": "«o espírito santo, que educa» e «o espírito do Senhor enche o universo»", "nota": "Como estava na tradução de partida: o autor ainda não fala da terceira Pessoa, e 1,6 chama a sabedoria de «um espírito»."}
+    ]
+   }
+  ]
+ }
+}
