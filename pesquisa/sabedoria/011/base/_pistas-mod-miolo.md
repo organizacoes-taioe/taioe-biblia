@@ -1,0 +1,27 @@
+# Pistas (mod-miolo)
+
+- Alcuinus, Enchiridion, PL col. 0572B (cc 21386); Sb 11,20; achado por citação «Sap. XI, 21», confirmada pelo texto
+- Auctor incertus (Augustinus Hipponensis?), Dialogus quaestionum, PL col. 0746 (cc 7354); Sb 11,22; achado por citação «Sap. XI, 21», confirmada pelo texto
+- Auctor incertus (Maximus Taurinensis?), Sermones, PL col. 0883C (cc 7648); Sb 11,20; achado por citação «Sap. XI» (nota de Migne), confirmada pelo texto
+- Hugo de S. Victore, De sacramentis, PL col. 0214B (cc 11082); Sb 11,20; achado por citação «Sap. XI», confirmada pelo texto
+- Othlonus S. Emmerammi Ratisponensis, Dialogus de tribus quaestionibus, PL col. 0103C (cc 10149); Sb 11,20; achado por citação «Sap. XI», confirmada pelo texto
+- Paschasius Radbertus, Expositio in Matthaeum, PL col. 0429B (cc 9114); Sb 11,20; achado por citação «Sap. XI, 21», confirmada pelo texto
+- Rabanus Maurus, Commentariorum in Genesim, PL col. 0446B (cc 8885); Sb 11,17; achado por citação «Sap. XI», confirmada pelo texto
+- Augustinus Hipponensis, Confessiones, PL col. 0709 (cc 7270); Sb 11,21; achado por citação «Sap. XI, 21», confirmada pelo texto
+- Augustinus Hipponensis, Contra Adimantum, PL col. 0159 (cc 21356); Sb 11,25; achado por citação «Sap. XI, 25», confirmada pelo texto
+- Augustinus Hipponensis, Contra adversarium legis et prophetarum, PL col. 0609 (cc 7439); Sb 11,17; achado por citação «Sap. XI, 18», confirmada pelo texto
+- Augustinus Hipponensis, De Genesi ad litteram, PL col. 0256 (cc 7302); Sb 11,17; achado por citação «Sap. XI, 18», confirmada pelo texto
+- Augustinus Hipponensis, De Genesi ad litteram, PL col. 0263 (cc 7302); Sb 11,20; achado por citação «Sap. XI, 21», confirmada pelo texto
+- Augustinus Hipponensis, De Genesi ad litteram, PL col. 0299 (cc 7302); Sb 11,20; achado por citação «Sap. XI, 21», confirmada pelo texto
+- Augustinus Hipponensis, De Genesi ad litteram, PL col. 0299 (cc 7302); Sb 11,20; achado por citação «Sap. XI, 21», confirmada pelo texto
+- Augustinus Hipponensis, De Genesi contra Manichaeos, PL col. 0178 (cc 7303); Sb 11,17; achado por citação «Sap. XI, 18», confirmada pelo texto
+- Augustinus Hipponensis, De Genesi contra Manichaeos, PL col. 0186 (cc 7303); Sb 11,21; achado por citação «Sap. XI, 21», confirmada pelo texto
+- Augustinus Hipponensis, De civitate Dei, PL col. 0344 (cc 21364); Sb 11,20; achado por citação «Sap. XI, 21», confirmada pelo texto
+- Augustinus Hipponensis, In Joannis evangelium tractatus CXXIV, PL col. 1386 (cc 7323); Sb 11,21; achado por citação «Sap. XI, 21», confirmada pelo texto
+- Bernardus Claraevallensis, In Dominica Palmarum, PL col. 0260A (cc 11218); Sb 11,20; achado por citação «Sap. XI, 21», confirmada pelo texto
+- Isidorus Hispalensis, De ordine creaturarum, PL col. 0936C (cc 8208); Sb 11,20; achado por citação «Sap. XI, 21», confirmada pelo texto
+- Ambrosiaster, Quaestiones veteris et novi testamenti [CSEL], col. 206 (cc 15029); Sb 11,23; achado por citação «Sap. 11, 23», SÓ pela abreviatura (texto não confere)
+- Ambrosiaster, Quaestiones veteris et novi testamenti [CSEL], col. 246 (cc 15029); Sb 11,17; achado por citação «Sap. 11, 17», confirmada pelo texto
+- Cassiodorus Vivariensis, Expositio in Psalterium, PL col. 0192D (cc 21404); Sb 11,20; achado por citação «Sap. XI, 21», confirmada pelo texto
+- Hieronymus Stridonensis, Commentaria in Epistolam ad Ephesios, PL col. 0449D (cc 7186); Sb 11,24; achado por citação «Sap. XI, 23», confirmada pelo texto
+- Hieronymus Stridonensis, Commentaria in Malachiam, PL col. 1546C (cc 7178); Sb 11,3; achado por citação «Sapient. XI», confirmada pelo texto

@@ -1,0 +1,34 @@
+# Pistas (mod-miolo)
+
+- Gregorius I, Commentarii in librum I Regum, PL col. 0313C (cc 21352); Sb 1,7; achado por citação «Sap. I, 7», confirmada pelo texto
+- Gregorius I, Expositio in psalmos poenitentiales, PL col. 0605B (cc 8104); Sb 1,5; achado por citação «Sap. I, 5», SÓ pela abreviatura (texto não confere)
+- Gregorius I, Moralia, PL col. 1085D (cc 21427); Sb 1,4; achado por citação «Sap. I, 4», confirmada pelo texto
+- Ambrosius Mediolanensis, Commentarius in Cantica canticorum, PL col. 1853B (cc 6963); Sb 1,4; achado por citação «Sap. I, 4», confirmada pelo texto
+- Ambrosius Mediolanensis, De Spiritu Sancto, PL col. 0725B (cc 6967); Sb 1,7; achado por citação «Sap. I, 7», SÓ pela abreviatura (texto não confere)
+- Ambrosius Mediolanensis, De excessu fratris sui Satyrus, PL col. 1327C (cc 6968); Sb 1,13; achado por citação «Sap. I, 13», SÓ pela abreviatura (texto não confere)
+- Ambrosius Mediolanensis, Expositio Evangelii secundum Lucam, PL col. 1756B (cc 6965); Sb 1,13; achado por citação «Sap. I, 13», SÓ pela abreviatura (texto não confere)
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, PL col. 1418C (cc 6966); Sb 1,4; achado por citação «Sap. I, 4», confirmada pelo texto
+- Alcuinus, De virtutibus et vitiis, PL col. 0626C (cc 8703); Sb 1,4; achado por citação «Sap. I, 5», confirmada pelo texto
+- Anselmus Laudunensis et schola, Liber Exodus, PL col. 0249B (cc 8949); Sb 1,4; achado por citação «Sap. I», confirmada pelo texto
+- Bruno Carthusianorum, Expositio in Psalmos, PL col. 0730D (cc 10473); Sb 1,4; achado por citação «Sap. I, 4», confirmada pelo texto
+- Carolus Magnus, De imaginibus, PL col. 1141A (cc 8629); Sb 1,1; achado por citação «Sap. I», confirmada pelo texto
+- Augustinus Hipponensis, Contra epistolam Parmeniani, PL col. 0065 (cc 7460); Sb 1,6; achado por citação «Sap. I, 5», confirmada pelo texto
+- Augustinus Hipponensis, De civitate Dei, PL col. 0702 (cc 21364); Sb 1,9; achado por citação «Sap. I, 9», confirmada pelo texto
+- Augustinus Hipponensis, De mendacio, PL col. 0509 (cc 7407); Sb 1,6; achado por citação «Sap. I, 6», confirmada pelo texto
+- Augustinus Hipponensis, De vera religione, PL col. 0132 (cc 7309); Sb 1,13; achado por citação «Sap. I, 13», confirmada pelo texto
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], PL col. 1749 (cc 21385); Sb 1,9; achado por citação «Sap. I, 9», confirmada pelo texto
+- Augustinus Hipponensis, In Joannis evangelium tractatus CXXIV, PL col. 1737 (cc 7323); Sb 1,12; achado por citação «Sap. I, 11», confirmada pelo texto
+- Cyprianus Carthaginensis, Testimonia ad Quirinum [CSEL], col. 155 (cc 15040); Sb 1,1; achado por citação «Sap. 1,1», SÓ pela abreviatura (texto não confere)
+- Bernardus Claraevallensis, De gratia et libero arbitrio, PL col. 1017D (cc 11198); Sb 1,4; achado por citação «Sap. I, 4», confirmada pelo texto
+- Bernardus Claraevallensis, In psalmum Qui habitat, PL col. 0249B (cc 11246); Sb 1,15; achado por citação «Sap. I, 15», confirmada pelo texto
+- Bernardus Claraevallensis, Sermones de diversis, PL col. 0651A (cc 11257); Sb 1,5; achado por citação «Sap. I, 5», confirmada pelo texto
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, PL col. 0918D (cc 11258); Sb 1,4; achado por citação «Sap. I, 4», confirmada pelo texto
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, PL col. 1192D (cc 11258); Sb 1,4; achado por citação «Sap. I, 4», SÓ pela abreviatura (texto não confere)
+- Ambrosiaster, Quaestiones veteris et novi testamenti [CSEL], col. 62 (cc 15029); Sb 1,13; achado por citação «Sap. 1, 13», confirmada pelo texto
+- Gregorius Turonensis, Historia Francorum, PL col. 0359D (cc 7940); Sb 1,5; achado por citação «Sap. I, 5», confirmada pelo texto
+- Hilarius Pictaviensis, Tractatus super psalmos, PL col. 0775A (cc 21450); Sb 1,7; achado por citação «Sap. I, 7», confirmada pelo texto
+- Tertullianus, Adversus Valentinianos, PL col. 0543B (cc 65); Sb 1,1; achado por citação «Sap. I» (nota de Migne), confirmada pelo texto
+- Tertullianus, De anima, PL col. 0670A (cc 66); Sb 1,6; achado por citação «Sap. I», confirmada pelo texto
+- Hieronymus Stridonensis, Apologia adversus libros Rufini, PL col. 0477A (cc 7150); Sb 1,11; achado por citação «Sap. I, 11», confirmada pelo texto
+- Hieronymus Stridonensis, Epistolae, PL col. 0802 (cc 7132); Sb 1,7; achado por citação «Sap. 1. 7», confirmada pelo texto
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 53 (cc 14951); Sb 1,11; achado por citação «Sap. 1, 11», SÓ pela abreviatura (texto não confere)

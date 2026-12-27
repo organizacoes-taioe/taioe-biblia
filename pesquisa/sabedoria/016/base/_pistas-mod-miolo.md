@@ -1,0 +1,30 @@
+# Pistas (mod-miolo)
+
+- Gregorius I, Commentarii in librum I Regum, PL col. 0071D (cc 21352); Sb 16,20; achado por citação «Sap. XVI», confirmada pelo texto
+- Ambrosius Mediolanensis, De excidio urbis Hierosolymitanae, PL col. 2185D (cc 6964); Sb 16; achado por «panem angelorum»
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, PL col. 0998A (cc 6956); Sb 16; achado por «panem angelorum»
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, PL col. 0998B (cc 6956); Sb 16; achado por «panem angelorum»
+- Ambrosius Mediolanensis, Expositio Evangelii secundum Lucam, PL col. 1617A (cc 6965); Sb 16; achado por «panem angelorum»
+- Auctor incertus (Augustinus Hipponensis?), Breviarium in Psalmos, PL col. 1050C (cc 7183); Sb 16; achado por «panem angelorum»
+- Auctor incertus (Augustinus Hipponensis?), De mirabilibus sacrae Scripturae, PL col. 2168 (cc 7315); Sb 16; achado por «panem angelorum»
+- Auctor incertus (Augustinus Hipponensis?), Quaestiones Veteris et Novi Testamenti, PL col. 2228 (cc 7317); Sb 16; achado por «panem angelorum»
+- Auctor incertus (Hieronymus Stridonensis?), Epistolae, PL col. 0273B (cc 7258); Sb 16; achado por «panem angelorum»
+- Auctor incertus (Maximus Taurinensis?), Sermones, PL col. 0849 (cc 7648); Sb 16; achado por «panem angelorum»
+- Augustinus Hipponensis, Enarrationes in Psalmos, PL col. 0303 (cc 7329); Sb 16; achado por «panem angelorum»
+- Augustinus Hipponensis, In Epistolam Joannis ad Parthos tractatus X, PL col. 1978 (cc 7322); Sb 16; achado por «panem angelorum»
+- Augustinus Hipponensis, In Joannis evangelium tractatus CXXIV, PL col. 1494 (cc 7323); Sb 16; achado por «panem angelorum»
+- Bernardus Claraevallensis, De conversione, PL col. 0847B (cc 11194); Sb 16; achado por «panem angelorum»
+- Hieronymus Stridonensis, Commentaria in Amos, PL col. 1028B (cc 21345); Sb 16; achado por «panem angelorum»
+- Hieronymus Stridonensis, Commentaria in Ezechielem, PL col. 0049D (cc 21347); Sb 16; achado por «panem angelorum»
+- Hieronymus Stridonensis, Epistolae, PL col. 0706 (cc 7132); Sb 16; achado por «panem angelorum»
+- Tertullianus, Adversus Marcionem, PL col. 0425B (cc 63); Sb 16; achado por «panem angelorum»
+- Thomas Cisterciensis, Commentaria in Cantica canticorum, PL col. 0024C (cc 11703); Sb 16; achado por «panem angelorum»
+- Thomas Cisterciensis, Commentaria in Cantica canticorum, PL col. 0043A (cc 11703); Sb 16; achado por «omne delectamentum»
+- Gerhohus Reicherspergensis, Commentarius aureus in Psalmos et cantica ferialia, PL col. 0952D (cc 11469); Sb 16,19; achado por citação «Sap. XVI, 20», confirmada pelo texto
+- Gerhohus Reicherspergensis, Commentarius aureus in Psalmos et cantica ferialia continuatio, PL col. 0458C (cc 11474); Sb 16,20; achado por citação «Sap. XVI», confirmada pelo texto
+- Honorius Augustodunensis, Speculum ecclesiae, PL col. 0921B (cc 11000); Sb 16,20; achado por citação «Sap. XVI», confirmada pelo texto
+- Innocentius III, Mysteria evangelicae legis et sacramenti eucharistiae, PL col. 0884B (cc 11831); Sb 16,20; achado por citação «Sap. XVI», confirmada pelo texto
+- Odo Cluniacensis, Collationes, PL col. 0575B (cc 9426); Sb 16,20; achado por citação «Sap. XVI, 20», confirmada pelo texto
+- Petrus Comestor, Historia scholastica, PL col. 1159D (cc 11575); Sb 16,2; achado por citação «Sap. XVI», confirmada pelo texto
+- Rabanus Maurus, Homiliae, PL col. 0015B (cc 8913); Sb 16,20; achado por citação «Sap. XVI», confirmada pelo texto
+- Augustinus Hipponensis, De Trinitate, PL col. 0871 (cc 7441); Sb 16,25; achado por citação «Sap. XVI, 24», confirmada pelo texto

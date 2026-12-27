@@ -1,0 +1,39 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, De civitate Dei, col. 0225 (cc 21364): citação «Sap. VII, 24», SÓ pela abreviatura (texto não confere)
+- Augustinus Hipponensis, In Joannis evangelium tractatus CXXIV, col. 1580 (cc 7323): citação «Sap. VII, 26», SÓ pela abreviatura (texto não confere)
+- Augustinus Hipponensis, Epistulae 185-270 [CSEL], col. 552 (cc 14954): citação «Sap. 7, 26», SÓ pela abreviatura (texto não confere)
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1765 (cc 21385): citação «Sap. VII, 27», SÓ pela abreviatura (texto não confere)
+- Ambrosius Mediolanensis, De fide, col. 0645A (cc 21369): frase «sapientiam autem non vincit malitia»
+- Ambrosius Mediolanensis, Hexaemeron, col. 0183C (cc 6958): texto da Sabedoria citado (6+ palavras)
+- Ambrosius Mediolanensis, Hexameron [CSEL], col. 104 (cc 14987): texto da Sabedoria citado (6+ palavras)
+- Ambrosius Mediolanensis, De incarnationis Dominicae sacramento, col. 0846B (cc 6969): texto da Sabedoria citado (6+ palavras)
+- Ambrosius Mediolanensis, Hexameron [CSEL], col. 104 (cc 14987): citação «Sap. 7, 20», SÓ pela abreviatura (texto não confere)
+- Ambrosius Mediolanensis, De Spiritu Sancto, col. 0808C (cc 6967): citação «Sap. VII, 22», SÓ pela abreviatura (texto não confere)
+- Ambrosius Mediolanensis, De paradiso, col. 0277A (cc 21375): citação «Sap. VII, 25», SÓ pela abreviatura (texto não confere)
+- Ambrosius Mediolanensis, De fide, col. 0566A (cc 21369): citação «Sap. VII, 26», SÓ pela abreviatura (texto não confere)
+- Ambrosius Mediolanensis, De fide, col. 0611B (cc 21369): citação «Sap. VII, 26», SÓ pela abreviatura (texto não confere)
+- Fulgentius Ruspensis, Epistolae, col. 0457B (cc 7809): citação «Sap. VII, 26», confirmada pelo texto
+- Fulgentius Ruspensis, Instrumenta fidei, col. 0777D (cc 7810): citação «Sap. VII, 25», confirmada pelo texto
+- Fulgentius Ruspensis, Instrumenta fidei, col. 0778A (cc 7810): citação «Sap. VII, 26», confirmada pelo texto
+- Fulgentius Ruspensis, Libri ad Trasimundum, col. 0255D (cc 7812): citação «Sap. VII, 26», confirmada pelo texto
+- Fulgentius Ruspensis, Libri ad Monimum, col. 0200B (cc 7811): citação «Sap. VII, 27» (nota de Migne), confirmada pelo texto
+- Fulgentius Ruspensis, Epistolae, col. 0353D (cc 7809): citação «Sap. VII, 30», confirmada pelo texto
+- Fulgentius Ruspensis, De incarnatione filii Dei, col. 0600A (cc 7806): frase «speculum sine macula»
+- Fulgentius Ruspensis, Epistolae, col. 0457A (cc 7809): frase «speculum sine macula»
+- Fulgentius Ruspensis, Instrumenta fidei, col. 0773D (cc 7810): citação «Sap. VII, 26», SÓ pela abreviatura (texto não confere)
+- Petrus Lombardus, Commentaria in Psalmos, col. 0184C (cc 11455): citação «Sap. VII», confirmada pelo texto
+- Philippus de Harveng, De institutione clericorum, col. 1200A (cc 11634): citação «Sap. VII», confirmada pelo texto
+- Rabanus Maurus, De clericorum institutione, col. 0382D (cc 8887): citação «Sap. VII», confirmada pelo texto
+- Rupertus Tuitiensis, Commentarius in librum Ecclesiastes, col. 1202A (cc 10880): citação «Sap. VII», confirmada pelo texto
+- Rupertus Tuitiensis, De divinis officiis, col. 0300B (cc 10897): citação «Sap. VII», confirmada pelo texto
+- Guigo V prior Carthusiae, Epistola, col. 0340A (cc 11320): citação «Sap. VII, 24», confirmada pelo texto
+- Gerhohus Reicherspergensis, De gloria et honore Filii hominis, col. 1153B (cc 11475): citação «Sap. VII, 23», confirmada pelo texto
+- Aelredus Rievallensis, Sermones de oneribus, col. 0371C (cc 11500): citação «Sap. VII», confirmada pelo texto
+- Hildebertus Cenomanensis, Sermones, col. 0377C (cc 10940): citação «Sap. VII, 24» (nota de Migne), confirmada pelo texto
+- Alcuinus, Commentaria in Apocalypsin, col. 1152D (cc 8677): citação «Sap. VII, 26» (nota de Migne), confirmada pelo texto
+- Gillebertus de Hoilandia, Sermones in Canticum Salomonis, col. 0251B (cc 11316): citação «Sap. VII, 26», confirmada pelo texto
+- Guillelmus abbas, De natura et dignitate amoris, col. 0405A (cc 11323): citação «Sap. VII, 26», confirmada pelo texto (+70 não listadas)
+- Vigilius Tapsensis, Contra Marivadum Arianum (cc 7736, col. 0395A): frase «speculum sine macula» — só pista (fora da comunhão; não vai ao site)
+- Vigilius Tapsensis, Contra Marivadum Arianum (cc 7736, col. 0407D): citação «Sap. VII, 23» (nota de Migne), SÓ pela abreviatura (texto não confere) — só pista (fora da comunhão; não vai ao site)
+- Vigilius Tapsensis, Contra Marivadum Arianum (cc 7736, col. 0423B): frase «sapientiam autem non vincet malitia» — só pista (fora da comunhão; não vai ao site)

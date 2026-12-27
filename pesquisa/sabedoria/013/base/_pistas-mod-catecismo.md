@@ -1,0 +1,10 @@
+# Pistas (mod-catecismo)
+
+- Catecismo n.º 41 cita Sb 13, 5 («41. Todas as criaturas são portadoras duma certa semelhança de Deus, muito especialmente o homem, criado à imagem e semelhança de Deus. As múltiplas perfeições das criaturas (a sua verdade, a sua bondade, a sua beleza) r…») — https://www.vatican.va/archive/cathechism_po/index_new/p1s1c1_26-49_po.html
+- Catecismo n.º 8 cita Sb 13, 1-9 («8. Cf. Act 14, 15, 17; 17. 27-28; Sb 13, 1-9.…») — https://www.vatican.va/archive/cathechism_po/index_new/p1s1c1_26-49_po.html
+- Catecismo n.º 15 cita Sb 13, 1-9 («15. Cf. Sb 13, 1-9.…») — https://www.vatican.va/archive/cathechism_po/index_new/p1s2c1_198-421_po.html
+- Catecismo n.º 20 cita Sb 13, 1 («20. Cf. Sb 13, 1: Rm 1, 19-20; Act 14, 17.…») — https://www.vatican.va/archive/cathechism_po/index_new/p2s1cap2_1135-1209_po.html
+- Catecismo n.º 2129 cita Sb 13, 3 («2129. Esta imposição divina comportava a interdição de qualquer representação de Deus feita pela mão do homem. O Deuteronómio explica: «Tomai muito cuidado convosco, pois não vistes imagem alguma no dia em que o Senhor v…») — https://www.vatican.va/archive/cathechism_po/index_new/p3s2cap1_2083-2195_po.html
+- Catecismo n.º 40 cita Sb 13, 1-15 («40. Cf. Is 44, 9-20; Jr 10, 1-16; Dn 14, 1-30; Br 6; Sb 13, 1-15.19…») — https://www.vatican.va/archive/cathechism_po/index_new/p3s2cap1_2083-2195_po.html
+- Catecismo n.º 2500 cita Sb 13, 5 («2500. A prática do bem é acompanhada por um prazer espiritual gratuito e pela beleza moral. Do mesmo modo, a verdade comporta a alegria e o esplendor da beleza espiritual. A verdade é bela por si mesma. A verdade da pala…») — https://www.vatican.va/archive/cathechism_po/index_new/p3s2cap2_2196-2557_po.html
+- Catecismo n.º 2500 cita Sb 13, 3 («2500. A prática do bem é acompanhada por um prazer espiritual gratuito e pela beleza moral. Do mesmo modo, a verdade comporta a alegria e o esplendor da beleza espiritual. A verdade é bela por si mesma. A verdade da pala…») — https://www.vatican.va/archive/cathechism_po/index_new/p3s2cap2_2196-2557_po.html

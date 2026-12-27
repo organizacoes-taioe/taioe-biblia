@@ -1,0 +1,7 @@
+# Pistas (mod-catecismo)
+
+- Catecismo n.º 269 cita Sb 11, 21 («269. As Sagradas Escrituras confessam, a cada passo, o poder universal de Deus. Ele é chamado «o Poderoso de Jacob» (Gn 49, 24; Is 1, 24: etc.) «o Senhor dos Exércitos», «o Forte, o Poderoso» (SI 24, 8-10). Se Deus é omn…») — https://www.vatican.va/archive/cathechism_po/index_new/p1s2c1_198-421_po.html
+- Catecismo cita Sb 11, 23 (««PORQUE PODEIS TUDO, DE TODOS VOS COMPADECEIS» (Sb 11, 23)…») — https://www.vatican.va/archive/cathechism_po/index_new/p1s2c1_198-421_po.html
+- Catecismo n.º 299 cita Sb 11, 20 («299. Uma vez que Deus cria com sabedoria, a criação possui ordem. «Dispusestes tudo com medida, número e peso» (Sb 11, 20). Criada no Verbo e pelo Verbo eterno, «que é a imagem do Deus invisível» (Cl 1, 15), a criação de…») — https://www.vatican.va/archive/cathechism_po/index_new/p1s2c1_198-421_po.html
+- Catecismo cita Sb 11, 24-26 (««Vós amais tudo quanto existe e não tendes aversão a coisa alguma que fizestes: se tivésseis detestado alguma criatura, não a teríeis formado. Como poderia manter-se qualquer coisa, se Vós não quisésseis? Como é que ela …») — https://www.vatican.va/archive/cathechism_po/index_new/p1s2c1_198-421_po.html
+- Catecismo n.º 373 cita Sb 11, 24 («373. Segundo o desígnio de Deus, o homem e a mulher são vocacionados para «dominarem a terra» (245) como «administradores» de Deus. Esta soberania não deve ser uma dominação arbitrária e destruidora. A imagem do Criador,…») — https://www.vatican.va/archive/cathechism_po/index_new/p1s2c1_198-421_po.html

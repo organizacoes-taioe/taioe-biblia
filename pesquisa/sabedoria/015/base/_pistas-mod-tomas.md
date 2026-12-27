@@ -1,0 +1,5 @@
+# Pistas (mod-tomas)
+
+- Santo Tomás, Super Io., cap. 15 l. 4: Sb 15,3 («…ente intellectum, et coniungente Deo affectum: de qua cognitione dicitur Ier. IX, v. 24: in hoc glorietur qui gloriatur, scire et nosse me; Sap. XV, 3: nosse te, sensus est consummatus et cetera.…») — https://www.corpusthomisticum.org/cih13.html
+- Santo Tomás, Super Rom., cap. 1 l. 7: Sb 15,17 («…ruptibilis. Ps. XXIX, 10: quae utilitas in sanguine meo dum descendo in corruptionem? Scilicet quod est amplius iam corruptum sive mortuum? Sap. XV, 17: cum sit mortalis, mortuum fingit, manibus iniquis. Contra id quod dixit Dei, ponit homin…») — https://www.corpusthomisticum.org/cro016.html
+- Santo Tomás, II-II q. 168 a. 2 ad 2: Sb 15,? («…elligendum de illis qui inordinate ludis utuntur, et praecipue eorum qui finem in delectatione ludi constituunt, sicut de quibusdam dicitur Sap. XV, aestimaverunt esse ludum vitam nostram. Contra quod dicit Tullius, in I de Offic., non i…») — https://www.corpusthomisticum.org/sth3155.html

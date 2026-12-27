@@ -1,0 +1,16 @@
+# São João Crisóstomo (c. 349–407; obras atribuídas: conferir): passagens que citam Sb 4
+- Autor: São João Crisóstomo (c. 349–407; obras atribuídas: conferir)
+- Obra: passagens de várias obras (ver cada bloco)
+- Passagem: Sb 4 (citação reconhecida na LXX)
+- Edição: PG e afins (edição moderna em alguns textos: citação curta); colunas aproximadas, a conferir
+- Fonte: https://khazarzar.skeptik.net/pgm/PG_Migne/ (PDFs da «Ψηφιακή Πατρολογία»; cada bloco traz o arquivo de origem)
+- Cobre: só os trechos que citam a Sabedoria neste capítulo, com contexto (~600 caracteres de cada lado)
+- Oriental: sim
+- Língua: grc
+- Baixado: 2026-12-27, por pesquisa/ferramentas/base/sb-gregos-citacoes.py
+
+> Varredura da LXX da Sabedoria em 1 obra(s): In epistulam ad Hebraeos (homiliae 1-34). Capítulo conferido por sequências de palavras da LXX; conferir o versículo e o contexto na PG antes de citar. Texto da «Ψηφιακή Πατρολογία», com acentos às vezes perdidos. O corpus do autor traz obras espúrias ou duvidosas: conferir a atribuição de cada uma.
+
+**[In epistulam ad Hebraeos (homiliae 1-34), ~col. 63.66 da PG; arquivo cris-heb]**
+
+Καὶ οὐκ ἐμὸς οὗτος ὁ λόγος, ἀλλὰ καὶ ἡ Γραφὴ ταύτην οἶδε τὴν διάκρισιν· Γῆρας γὰρ, φησὶ, τίμιον, οὐ τὸ πολυχρόνιον, καὶ ἡλικία γήρως βίος ἀκηλίδωτος. δʹ. Καὶ γὰρ τὴν πολιὰν τιμῶμεν, οὐκ ἐπειδὴ τὸ λευκὸν χρῶμα τοῦ μέλανος προτιμῶμεν, ἀλλ' ὅτι τεκμήριόν ἐστι τῆς ἐναρέτου ζωῆς, καὶ ὁρῶντες ἀπὸ τούτου στοχαζόμεθα τὴν ἔνδον πολιάν· ἂν δὲ τἀναντία τῇ πολιᾷ διαπράττωνται, καταγέλαστοι γενήσονται διὰ τοῦτο μᾶλλον. Ἐπεὶ καὶ τὸν βασιλέα τιμῶμεν, καὶ τὴν ἁλουργίδα καὶ τὸ διάδημα, ἐπειδὴ σύμβολά ἐστι τῆς ἀρχῆς· ἐὰν δὲ ἴδωμεν αὐτὸν μετὰ τῆς ἁλουργίδος ἐμπτυόμενον, ὑπὸ τῶν δορυφόρων καταπατούμενον, ἀγχόμενον, εἰς δεσμωτήριον ἐμβαλλόμενον, σπαραττόμενον, ἆρα αἰδεσθησόμεθα τὴν ἁλουργίδα, ἢ τὸ διάδημα, εἰπέ μοι, ἀλλ' οὐχὶ καὶ αὐτὸ τὸ σχῆμα δακρύσομεν; Μὴ ἀξίου τοίνυν διὰ τὴν πολιὰν τιμᾶσθαι, ὅταν αὐτὴν αὐτὸς ἀδικῇς· καὶ γὰρ καὶ αὐτὴ δίκην ὀφείλει παρὰ σοῦ λαβεῖν, ὅτι σχῆμα λαμπρὸν οὕτω καὶ τίμιον καταισχύνεις.

@@ -1,0 +1,28 @@
+# Pistas (mod-miolo)
+
+- Gregorius I, Commentarii in librum I Regum, PL col. 0391B (cc 21352); Sb 2,8; achado por citação «Sap. II, 8», confirmada pelo texto
+- Ambrosius Mediolanensis, De Tobia, PL col. 0765C (cc 6951); Sb 2,6; achado por citação «Sap. II, 6», SÓ pela abreviatura (texto não confere)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, PL col. 0954C (cc 6956); Sb 2,12; achado por citação «Sap. II, 12», confirmada pelo texto
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, PL col. 1299C (cc 6966); Sb 2,7; achado por citação «Sap. II, 7», SÓ pela abreviatura (texto não confere)
+- Ambrosius Mediolanensis, Hexameron [CSEL], col. 239 (cc 14987); Sb 2,12; achado por citação «Sap. 2, 12», SÓ pela abreviatura (texto não confere)
+- Aelredus Rievallensis, Speculum charitatis, PL col. 0612A (cc 11502); Sb 2,13; achado por citação «Sap. II», confirmada pelo texto
+- Alcuinus, Commentaria super Ecclesiasten, PL col. 0710C (cc 8678); Sb 2,6; achado por citação «Sap. II, 6», confirmada pelo texto
+- Gillebertus de Hoilandia, Sermones in Canticum Salomonis, PL col. 0107B (cc 11316); Sb 2,13; achado por citação «Sap. II, 12», confirmada pelo texto
+- Innocentius III, De contemptu mundi, PL col. 0741A (cc 11822); Sb 2,4; achado por citação «Sap. II», confirmada pelo texto
+- Petrus Damianus, De frenanda ira et simultatibus extirpandis, PL col. 0651A (cc 10090); Sb 2,2; achado por citação «Sap. II» (nota de Migne), confirmada pelo texto
+- Rabanus Maurus, De universo, PL col. 0189D (cc 8922); Sb 2,6; achado por citação «Sap. II» (nota de Migne), confirmada pelo texto
+- Remigius Antissiodorensis, Enarrationes in Psalmos, PL col. 0233C (cc 9349); Sb 2,2; achado por citação «Sap. I», confirmada pelo texto
+- Augustinus Hipponensis, Contra adversarium legis et prophetarum, PL col. 0633 (cc 7439); Sb 2,24; achado por citação «Sap. II, 23», confirmada pelo texto
+- Augustinus Hipponensis, De civitate Dei, PL col. 0555 (cc 21364); Sb 2,11; achado por citação «Sap. II, 12», confirmada pelo texto
+- Augustinus Hipponensis, De nuptiis et concupiscentia, PL col. 0462 (cc 7478); Sb 2,24; achado por citação «Sap. II, 25», confirmada pelo texto
+- Augustinus Hipponensis, Enarrationes in Psalmos, PL col. 0664 (cc 7329); Sb 2,20; achado por citação «Sap. II, 20», confirmada pelo texto
+- Augustinus Hipponensis, In Joannis evangelium tractatus CXXIV, PL col. 1801 (cc 7323); Sb 2,1; achado por citação «Sap. II, 1», SÓ pela abreviatura (texto não confere)
+- Augustinus Hipponensis, Opus imperfectum contra secundam responsionem Juliani, PL col. 1169 (cc 7495); Sb 2,25; achado por citação «Sap. II, 25», SÓ pela abreviatura (texto não confere)
+- Augustinus Hipponensis, Sermones de Sanctis, PL col. 1382 (cc 7333); Sb 2,1; achado por citação «Sap. II, 1», SÓ pela abreviatura (texto não confere)
+- Augustinus Hipponensis, Sermones de Scripturis, PL col. 0117 (cc 7334); Sb 2,15; achado por citação «Sap. II, 15», SÓ pela abreviatura (texto não confere)
+- Cyprianus Carthaginensis, Testimonia ad Quirinum [CSEL], col. 79 (cc 15040); Sb 2,12; achado por citação «Sap. 2, 12», SÓ pela abreviatura (texto não confere)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, PL col. 0708C (cc 21445); Sb 2,13; achado por citação «Sap. II, 12», confirmada pelo texto
+- Isidorus Hispalensis, De fide Catholica, PL col. 0479C (cc 8206); Sb 2,12; achado por citação «Sap. II, 12», confirmada pelo texto
+- Hilarius Pictaviensis, Epistola seu libellus, PL col. 0740A (cc 6873); Sb 2,3; achado por citação «Sap. II, 2», confirmada pelo texto
+- Hieronymus Stridonensis, Epistolae, PL col. 0525 (cc 7132); Sb 2,24; achado por citação «Sap. 2. 23», confirmada pelo texto
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 408 (cc 14951); Sb 2,23; achado por citação «Sap. 2, 23», confirmada pelo texto

@@ -1,0 +1,35 @@
+# Pistas (mod-miolo)
+
+- Ambrosius Mediolanensis, Epistolarum classis I, PL col. 1061C (cc 21400); Sb 8,8; achado por citação «Sap. VIII, 8», SÓ pela abreviatura (texto não confere)
+- Ambrosius Mediolanensis, Epistolarum classis I, PL col. 1068C (cc 21400); Sb 8,20; achado por citação «Sap. VIII, 19», confirmada pelo texto
+- Ambrosius Mediolanensis, Hexaemeron, PL col. 0128B (cc 6958); Sb 8,29; achado por citação «Sap. VIII, 29», SÓ pela abreviatura (texto não confere)
+- Alcuinus, Epistolae, PL col. 0367A (cc 8679); Sb 8,1; achado por citação «Sap. VIII, 1», confirmada pelo texto
+- Gillebertus de Hoilandia, Sermones in Canticum Salomonis, PL col. 0048A (cc 11316); Sb 8,1; achado por citação «Sap. VIII, 1», confirmada pelo texto
+- Herveus Burgidolensis, Commentaria in epistolas Pauli, PL col. 0760D (cc 11182); Sb 8,1; achado por citação «Sap. VIII», confirmada pelo texto
+- Petrus Cluniacensis, Adversus Petrobrusianos haereticos, PL col. 0816B (cc 11411); Sb 8,1; achado por citação «Sap. VIII», confirmada pelo texto
+- Augustinus Hipponensis, Confessiones, PL col. 0729 (cc 7270); Sb 8,21; achado por citação «Sap. VIII, 21», confirmada pelo texto
+- Augustinus Hipponensis, Confessiones, PL col. 0796 (cc 7270); Sb 8,21; achado por citação «Sap. VIII, 21», confirmada pelo texto
+- Augustinus Hipponensis, Contra Sermonem Arianorum, PL col. 0686 (cc 7438); Sb 8,2; achado por citação «Sap. VIII, 1», confirmada pelo texto
+- Augustinus Hipponensis, De Genesi ad litteram, PL col. 0287 (cc 7302); Sb 8,2; achado por citação «Sap. VIII, 1», confirmada pelo texto
+- Augustinus Hipponensis, De Genesi ad litteram, PL col. 0413 (cc 7302); Sb 8,19; achado por citação «Sap. VIII, 19», confirmada pelo texto
+- Augustinus Hipponensis, De Genesi ad litteram, PL col. 0421 (cc 7302); Sb 8,18; achado por citação «Sap. VIII, 19», confirmada pelo texto
+- Augustinus Hipponensis, De bono viduitatis, PL col. 0444 (cc 7393); Sb 8,20; achado por citação «Sap. VIII, 21», confirmada pelo texto
+- Augustinus Hipponensis, De civitate Dei, PL col. 0440 (cc 21364); Sb 8,2; achado por citação «Sap. VIII, 1», confirmada pelo texto
+- Augustinus Hipponensis, De dono perseverantiae, PL col. 1020 (cc 7494); Sb 8,21; achado por citação «Sap. VIII, 21», confirmada pelo texto
+- Augustinus Hipponensis, Enarrationes in Psalmos, PL col. 0342 (cc 7329); Sb 8,21; achado por citação «Sap. IX, 15», confirmada pelo texto
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], PL col. 1842 (cc 21385); Sb 8,1; achado por citação «Sap. VIII, 1», confirmada pelo texto
+- Augustinus Hipponensis, Epistolae, PL col. 0576 (cc 7300); Sb 8,20; achado por citação «Sap. VIII, 21», confirmada pelo texto
+- Augustinus Hipponensis, Epistolae, PL col. 0638 (cc 7300); Sb 8,1; achado por citação «Sap. VIII, 1», confirmada pelo texto
+- Augustinus Hipponensis, Epistolae, PL col. 0767 (cc 7300); Sb 8,20; achado por citação «Sap. VIII, 21», confirmada pelo texto
+- Augustinus Hipponensis, Epistolae, PL col. 0835 (cc 7300); Sb 8,2; achado por citação «Sap. VIII, 1», confirmada pelo texto
+- Augustinus Hipponensis, Epistolae, PL col. 0852 (cc 7300); Sb 8,21; achado por citação «Sap. VIII, 21», confirmada pelo texto
+- Augustinus Hipponensis, Liber imperfectus de Genesi ad litteram, PL col. 0240 (cc 7310); Sb 8,2; achado por citação «Sap. VIII, 1», confirmada pelo texto
+- Augustinus Hipponensis, Opus imperfectum contra secundam responsionem Juliani, PL col. 1449 (cc 7495); Sb 8,21; achado por citação «Sap. IX, 15», confirmada pelo texto
+- Augustinus Hipponensis, Sermones de Sanctis, PL col. 1265 (cc 7333); Sb 8,1; achado por citação «Sap. VIII, 1», confirmada pelo texto
+- Augustinus Hipponensis, Sermones de Scripturis, PL col. 0344 (cc 7334); Sb 8,1; achado por citação «Sap. VIII, 1», confirmada pelo texto
+- Bernardus Claraevallensis, Apologia ad Guillelmum, PL col. 0903A (cc 11189); Sb 8,1; achado por citação «Sap. VIII, 1», SÓ pela abreviatura (texto não confere)
+- Bernardus Claraevallensis, Sermones de diversis, PL col. 0683C (cc 11257); Sb 8,1; achado por citação «Sap. VIII, 1», confirmada pelo texto
+- Bernardus Claraevallensis, Sermones de diversis, PL col. 0747A (cc 11257); Sb 8,1; achado por citação «Sap. VIII, 1», confirmada pelo texto
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, PL col. 1159D (cc 11258); Sb 8,1; achado por citação «Sap. VIII, 1» (nota de Migne), confirmada pelo texto
+- Cassiodorus Vivariensis, Expositio in Psalterium, PL col. 0933B (cc 21404); Sb 8,2; achado por citação «Sap. VIII, 2», confirmada pelo texto
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 126 (cc 14951); Sb 8,8; achado por citação «Sap. 8, 8», SÓ pela abreviatura (texto não confere)

@@ -1,0 +1,24 @@
+# Pistas (mod-miolo)
+
+- Horologium Sapientiae (ed. J. Strange); achado por «Sapient. 3, 14»] — https://archive.org/details/HorologiumSapientiaeStrange
+- Alcuinus, Commentaria in Apocalypsin, PL col. 1099C (cc 8677); Sb 3,7; achado por citação «Sap. III, 7», confirmada pelo texto
+- Auctor incertus, De modo bene vivendi, PL col. 1264D (cc 11285); Sb 3,6; achado por citação «Sap. III. 6», confirmada pelo texto
+- Bruno Astensis, Expositio in Psalmos, PL col. 1091B (cc 10806); Sb 3,7; achado por citação «Sap. III, 7», confirmada pelo texto
+- Bruno Astensis, Expositio in Psalmos, PL col. 1126A (cc 10806); Sb 3,7; achado por citação «Sap. III, 7», confirmada pelo texto
+- Gerhohus Reicherspergensis, Commentarius aureus in Psalmos et cantica ferialia continuatio, PL col. 0795B (cc 11474); Sb 3,1; achado por citação «Sap. III, 1», confirmada pelo texto
+- Gerhohus Reicherspergensis, Commentarius aureus in Psalmos et cantica ferialia continuatio, PL col. 0989A (cc 11474); Sb 3,8; achado por citação «Sap. III, 8», confirmada pelo texto
+- Innocentius III, Mysteria evangelicae legis et sacramenti eucharistiae, PL col. 0819D (cc 11831); Sb 3,7; achado por citação «Sap. III», confirmada pelo texto
+- Innocentius III, Mysteria evangelicae legis et sacramenti eucharistiae, PL col. 0863C (cc 11831); Sb 3,7; achado por citação «Sap. III», confirmada pelo texto
+- Rabanus Maurus, Enarratio super Deuteronomium, PL col. 0993C (cc 8897); Sb 3,7; achado por citação «Sap. III», confirmada pelo texto
+- Augustinus Hipponensis, Epistolae, PL col. 0856 (cc 7300); Sb 3,5; achado por citação «Sap. III, 6», confirmada pelo texto
+- Augustinus Hipponensis, Sermones de Scripturis, PL col. 0111 (cc 7334); Sb 3,10; achado por citação «Sap. III, 11», confirmada pelo texto
+- Cyprianus Carthaginensis, Ad Fortunatum [CSEL], col. 343 (cc 14783); Sb 3,4; achado por citação «Sap. 3, 4», SÓ pela abreviatura (texto não confere)
+- Cyprianus Carthaginensis, De laude martyrii, PL col. 0796B (cc 122); Sb 3,4; achado por citação «Sap. III, 4», SÓ pela abreviatura (texto não confere)
+- Cyprianus Carthaginensis, Testimonia ad Quirinum [CSEL], col. 128 (cc 15040); Sb 3,4; achado por citação «Sap. 3, 4», SÓ pela abreviatura (texto não confere)
+- Cyprianus Carthaginensis, Testimonia ad Quirinum [CSEL], col. 168 (cc 15040); Sb 3,11; achado por citação «Sap. 3, 11», SÓ pela abreviatura (texto não confere)
+- Bernardus Claraevallensis, Epistolae, PL col. 0172A (cc 21392); Sb 3,1; achado por citação «Sap. III, 1», SÓ pela abreviatura (texto não confere)
+- Cassiodorus Vivariensis, Expositio in Psalterium, PL col. 0638D (cc 21404); Sb 3,7; achado por citação «Sap. III, 7», SÓ pela abreviatura (texto não confere)
+- Cassiodorus Vivariensis, Expositio in Psalterium, PL col. 1035B (cc 21404); Sb 3,7; achado por citação «Sap. III, 7» (nota de Migne), confirmada pelo texto
+- Maximus Taurinensis, Sermones, PL col. 0713C (cc 7653); Sb 3,9; achado por citação «Sap. III» (nota de Migne), confirmada pelo texto
+- Optatus Milevitanus, De schismate Donatistarum, PL col. 1040B (cc 6892); Sb 3,16; achado por citação «Sap. III, 16» (nota de Migne), confirmada pelo texto
+- Hieronymus Stridonensis, Commentaria in Osee, PL col. 0899B (cc 21350); Sb 3,13; achado por citação «Sap. III, 12», confirmada pelo texto

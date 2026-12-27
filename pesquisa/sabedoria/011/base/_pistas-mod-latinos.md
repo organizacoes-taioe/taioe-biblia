@@ -1,0 +1,30 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, De Genesi ad litteram, col. 0300 (cc 7302): frase «in mensura, et numero, et pondere»
+- Augustinus Hipponensis, De Genesi ad litteram, col. 0300 (cc 7302): frase «in mensura, et numero, et pondere»
+- Augustinus Hipponensis, De Genesi ad litteram, col. 0404 (cc 7302): frase «in mensura, et numero, et pondere»
+- Augustinus Hipponensis, Contra Faustum Manichaeum, col. 0392 (cc 7432): frase «in mensura, et numero, et pondere»
+- Augustinus Hipponensis, Contra Secundinum Manichaeum, col. 0582 (cc 7437): frase «in mensura et numero et pondere»
+- Augustinus Hipponensis, De Trinitate, col. 0878 (cc 7441): frase «in mensura et numero et pondere»
+- Augustinus Hipponensis, De Trinitate, col. 0998 (cc 7441): frase «in mensura et numero et pondere»
+- Augustinus Hipponensis, Opus imperfectum contra secundam responsionem Juliani, col. 1177 (cc 7495): frase «in mensura, et numero, et pondere»
+- Augustinus Hipponensis, Opus imperfectum contra secundam responsionem Juliani, col. 1277 (cc 7495): frase «in mensura et numero et pondere»
+- Augustinus Hipponensis, De civitate Dei, col. 0344 (cc 21364): frase «in mensura et numero et pondere»
+- Augustinus Hipponensis, De civitate Dei, col. 0368 (cc 21364): frase «in mensura, et numero, et pondere»
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1558 (cc 21385): frase «in mensura et numero et pondere» (+10 não listadas)
+- Beda, Homiliae, col. 0102A (cc 8509): frase «in mensura, et numero et pondere»
+- Beda, Homiliae, col. 0350C (cc 8509): frase «in mensura et numero et pondere»
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 1055B (cc 21404): frase «in mensura, et numero, et pondere»
+- Petrus Cellensis, De panibus, col. 0948C (cc 11621): citação «Sap. XI, 21», confirmada pelo texto
+- Rupertus Tuitiensis, De laesione virginitatis, col. 0558A (cc 10899): citação «Sap. XI» (nota de Migne), confirmada pelo texto
+- Honorius Augustodunensis, Gemma animae, col. 0693C (cc 10990): citação «Sap. XI, 24», confirmada pelo texto
+- Bruno Astensis, Commentaria in Matthaeum, col. 0255A (cc 10811): citação «Sap. XI, 24», confirmada pelo texto
+- Honorius Augustodunensis, Elucidarium, col. 1135B (cc 10986): citação «Sap. XI, 25», confirmada pelo texto
+- Petrus Lombardus, Collectanea in epistolas Pauli 1, col. 1383C (cc 11454): citação «Sap. XI» (nota de Migne), confirmada pelo texto
+- Petrus Lombardus, Sententiae, col. 0821 (cc 11468): citação «Sap. 11», confirmada pelo texto
+- Gerhohus Reicherspergensis, Commentarius aureus in Psalmos et cantica ferialia continuatio, col. 0426D (cc 11474): citação «Sap. XI, 24» (nota de Migne), confirmada pelo texto
+- Gerhohus Reicherspergensis, Commentarius aureus in Psalmos et cantica ferialia continuatio, col. 0762B (cc 11474): citação «Sap. XI, 24» (nota de Migne), confirmada pelo texto
+- Innocentius III, Sermones de sanctis, col. 0496C (cc 11835): citação «Sap. XI», confirmada pelo texto
+- Florus Lugdunensis, Liber adversus Joannem Scotum, col. 0190B (cc 21421): citação «Sap. XI, 25», confirmada pelo texto
+- Guigo V prior Carthusiae, Epistola, col. 0312B (cc 11320): citação «Sap. XI, 25», confirmada pelo texto (+31 não listadas)
+- Vigilius Tapsensis, Contra Marivadum Arianum (cc 7736, col. 0362B): texto da Sabedoria citado (6+ palavras) — só pista (fora da comunhão; não vai ao site)

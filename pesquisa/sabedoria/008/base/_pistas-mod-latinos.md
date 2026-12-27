@@ -1,0 +1,42 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, De bono viduitatis [CSEL], col. 330 (cc 14870): citação «Sap. 8, 21», confirmada pelo texto
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1063 (cc 21385): citação «Sap. IX, 15», confirmada pelo texto
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1320 (cc 21385): citação «Sap. IX, 15», confirmada pelo texto
+- Augustinus Hipponensis, Epistolae, col. 0837 (cc 7300): frase «attingit a fine usque ad finem»
+- Augustinus Hipponensis, De Genesi ad litteram, col. 0287 (cc 7302): frase «attingit a fine usque ad finem»
+- Augustinus Hipponensis, De Genesi ad litteram, col. 0305 (cc 7302): frase «pertendit a fine usque ad finem»
+- Augustinus Hipponensis, De Genesi ad litteram, col. 0318 (cc 7302): frase «attingit a fine usque ad finem»
+- Augustinus Hipponensis, De Genesi ad litteram, col. 0367 (cc 7302): frase «pertendit a fine usque ad finem»
+- Augustinus Hipponensis, De vera religione, col. 0154 (cc 7309): frase «pertendit a fine usque ad finem»
+- Augustinus Hipponensis, De vera religione, col. 0166 (cc 7309): frase «pertendit a fine usque ad finem»
+- Augustinus Hipponensis, In Joannis evangelium tractatus CXXIV, col. 1565 (cc 7323): frase «attingit a fine usque ad finem»
+- Augustinus Hipponensis, Quaestiones XVII in Matthaeum, col. 1375 (cc 7325): frase «pertendit a fine usque ad finem» (+55 não listadas)
+- Beda, In Evangelium S. Marci, col. 0146A (cc 8471): citação «Sap. VIII», confirmada pelo texto
+- Fulgentius Ruspensis, De veritate praedestinationis, col. 0625D (cc 7808): citação «Sap. VIII, 21», confirmada pelo texto
+- Fulgentius Ruspensis, De veritate praedestinationis, col. 0658C (cc 7808): frase «attingit a fine usque ad finem»
+- Fulgentius Ruspensis, Epistolae, col. 0395B (cc 7809): frase «attingit a fine usque ad finem»
+- Fulgentius Ruspensis, Libri ad Monimum, col. 0185C (cc 7811): frase «attingit a fine usque ad finem»
+- Fulgentius Ruspensis, Libri ad Trasimundum, col. 0254B (cc 7812): frase «attingit a fine usque ad finem»
+- Beda, Fragmenta in Proverbia Salomonis, col. 1064A (cc 8465): frase «attingit a fine usque ad finem»
+- Beda, Expositio super Acta Apostolorum, col. 0980A (cc 8468): frase «pertendit a fine usque ad finem»
+- Beda, Commentarii in Pentateuchum, col. 0352D (cc 8461): texto da Sabedoria citado (6+ palavras)
+- Fulgentius Ruspensis, De veritate praedestinationis, col. 0658D (cc 7808): citação «Sap. VIII, 1», SÓ pela abreviatura (texto não confere)
+- Petrus Lombardus, Collectanea in epistolas Pauli 2, col. 0146B (cc 11467): citação «Sap. VIII», confirmada pelo texto
+- Petrus Lombardus, Sententiae, col. 0642 (cc 11468): citação «Sapient. 8, 1», confirmada pelo texto
+- Gerhohus Reicherspergensis, Commentarius aureus in Psalmos et cantica ferialia, col. 0992D (cc 11469): citação «Sap. VIII, 1», confirmada pelo texto
+- Gerhohus Reicherspergensis, Commentarius aureus in Psalmos et cantica ferialia, col. 1405D (cc 11469): citação «Sap. VIII, 1», confirmada pelo texto
+- Isaac de Stella, Sermones, col. 1769A (cc 11493): citação «Sap. VII», confirmada pelo texto
+- Aelredus Rievallensis, Sermones de oneribus, col. 0441C (cc 11500): citação «Sap. VIII» (nota de Migne), confirmada pelo texto
+- Richardus S. Victoris, Benjamin major, col. 0064C (cc 11527): citação «Sap. VIII», confirmada pelo texto
+- Arnulfus Lexoviensis, Epistolae, col. 0018A (cc 11600): citação «Sap. VIII», confirmada pelo texto
+- Petrus Pictaviensis, Sententiae, col. 0862A (cc 11777): citação «Sap. VIII», confirmada pelo texto
+- Innocentius III, Mysteria evangelicae legis et sacramenti eucharistiae, col. 0826B (cc 11831): citação «Sap. VIII», confirmada pelo texto
+- Innocentius III, Sermones de sanctis, col. 0459A (cc 11835): citação «Sap. VIII», confirmada pelo texto
+- Innocentius III, Sermones de sanctis, col. 0463D (cc 11835): citação «Sap. VIII», confirmada pelo texto (+84 não listadas)
+- Vigilius Tapsensis, Contra Marivadum Arianum (cc 7736, col. 0368B): citação «Sap. VIII, 17», confirmada pelo texto — só pista (fora da comunhão; não vai ao site)
+- Vigilius Tapsensis, Contra Marivadum Arianum (cc 7736, col. 0380C): frase «sobrietatem enim et prudentiam docet» — só pista (fora da comunhão; não vai ao site)
+- Vigilius Tapsensis, Contra Marivadum Arianum (cc 7736, col. 0380D): citação «Sap. VIII, 5», confirmada pelo texto — só pista (fora da comunhão; não vai ao site)
+- Vigilius Tapsensis, Contra Marivadum Arianum (cc 7736, col. 0422B): texto da Sabedoria citado (6+ palavras) — só pista (fora da comunhão; não vai ao site)
+- Vigilius Tapsensis, Contra Marivadum Arianum (cc 7736, col. 0423B): texto da Sabedoria citado (6+ palavras) — só pista (fora da comunhão; não vai ao site)
+- Vigilius Tapsensis, Contra Marivadum Arianum (cc 7736, col. 0430B): frase «nemo esse potest continens» — só pista (fora da comunhão; não vai ao site)
