@@ -1,0 +1,36 @@
+{
+ "livro": "eclesiastes",
+ "cap": 9,
+ "estado": "em preparo",
+ "atualizado": "2026-12-27",
+ "trechos": [
+  {"id": "1", "titulo": "Uma mesma sorte para todos", "de": 1},
+  {"id": "2", "titulo": "Goza a vida", "de": 7},
+  {"id": "3", "titulo": "O tempo e o acaso", "de": 11}
+ ],
+ "texto": [
+  {"s": "Uma mesma sorte para todos"},
+  {"v": 1, "t": "Refleti sobre tudo isso e procurei esclarecê-lo: os justos e os sábios, com as suas obras, estão na mão de Deus. O homem não sabe se receberá amor ou ódio: tudo está diante dele."},
+  {"v": 2, "l": ["Tudo é igual para todos:", "uma mesma sorte para o justo e para o ímpio,", "para o bom, para o puro e para o impuro,", "para quem oferece sacrifícios e para quem não oferece.", "O bom é como o pecador,", "e quem jura, como quem tem medo de jurar."], "np": 1},
+  {"v": 3, "t": "Este é o mal que há em tudo o que se faz debaixo do sol: uma mesma sorte para todos. Por isso o coração dos filhos dos homens está cheio de maldade, e a loucura está no seu coração durante a vida; e depois, vão para os mortos.", "np": 1},
+  {"v": 4, "t": "Para quem está unido a todos os vivos há esperança: mais vale um cão vivo que um leão morto."},
+  {"v": 5, "t": "Pois os vivos sabem que vão morrer, mas os mortos não sabem mais nada; já não há para eles recompensa, porque a sua memória está esquecida."},
+  {"v": 6, "t": "O seu amor, o seu ódio e a sua inveja já pereceram, e nunca mais terão parte em nada do que se faz debaixo do sol."},
+  {"s": "Goza a vida"},
+  {"v": 7, "l": ["Vai, come com alegria o teu pão", "e bebe de bom coração o teu vinho,", "pois Deus já aprovou as tuas obras."]},
+  {"v": 8, "l": ["Que as tuas roupas sejam sempre brancas,", "e que não falte perfume na tua cabeça."], "np": 1},
+  {"v": 9, "t": "Goza a vida com a mulher que amas, todos os dias da tua vida vã que Deus te deu debaixo do sol, todos os teus dias de vaidade; pois essa é a tua parte na vida e no trabalho com que te afadigas debaixo do sol.", "np": 1},
+  {"v": 10, "t": "Tudo o que a tua mão encontrar para fazer, faze-o com todas as tuas forças, pois na morada dos mortos, para onde vais, não há obra, nem razão, nem conhecimento, nem sabedoria."},
+  {"s": "O tempo e o acaso"},
+  {"v": 11, "t": "Vi ainda debaixo do sol que a corrida não é dos mais velozes, nem a batalha dos mais valentes, nem o pão dos sábios, nem a riqueza dos inteligentes, nem o favor dos instruídos: o tempo e o acaso atingem a todos."},
+  {"v": 12, "t": "Pois o homem não conhece a sua hora: como os peixes apanhados na rede traiçoeira e como os pássaros presos no laço, assim os filhos dos homens são apanhados no tempo da desgraça, quando ela cai de repente sobre eles."},
+  {"v": 13, "t": "Vi também debaixo do sol este exemplo de sabedoria, que me pareceu grande:", "np": 1},
+  {"v": 14, "t": "havia uma pequena cidade, com poucos habitantes; um grande rei marchou contra ela, cercou-a e levantou contra ela grandes obras de assédio."},
+  {"v": 15, "t": "Encontrava-se nela um homem pobre e sábio, que salvou a cidade com a sua sabedoria; mas ninguém se lembrou daquele homem pobre."},
+  {"v": 16, "l": ["E eu disse: Mais vale a sabedoria que a força;", "mas a sabedoria do pobre é desprezada,", "e as suas palavras não são ouvidas."], "np": 1},
+  {"v": 17, "l": ["As palavras dos sábios, ditas com calma, são mais ouvidas", "do que os gritos de quem governa entre insensatos."], "np": 1},
+  {"v": 18, "l": ["Mais vale a sabedoria que as armas de guerra,", "mas um só pecador destrói muitos bens."], "np": 1}
+ ],
+ "notas": [],
+ "comentarios": {}
+}

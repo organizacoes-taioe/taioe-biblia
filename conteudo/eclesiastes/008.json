@@ -1,0 +1,33 @@
+{
+ "livro": "eclesiastes",
+ "cap": 8,
+ "estado": "em preparo",
+ "atualizado": "2026-12-27",
+ "trechos": [
+  {"id": "1", "titulo": "O sábio diante do rei", "de": 1},
+  {"id": "2", "titulo": "A retribuição incerta", "de": 9}
+ ],
+ "texto": [
+  {"s": "O sábio diante do rei"},
+  {"v": 1, "l": ["Quem é como o sábio?", "Quem conhece a explicação das coisas?", "A sabedoria do homem ilumina o seu rosto,", "e a dureza do seu semblante se transforma."]},
+  {"v": 2, "t": "Eu te digo: observa a ordem do rei, por causa do juramento feito diante de Deus;", "np": 1},
+  {"v": 3, "t": "não te apresses em te afastar da sua presença, nem persistas numa coisa má, porque ele faz tudo o que quer."},
+  {"v": 4, "t": "Pois a palavra do rei é soberana, e quem lhe dirá: Que fazes?"},
+  {"v": 5, "t": "Quem observa o mandamento não conhecerá o mal, e o coração do sábio conhece o tempo e o julgamento."},
+  {"v": 6, "t": "Pois para cada coisa há um tempo e um julgamento, e a desgraça do homem pesa muito sobre ele;"},
+  {"v": 7, "t": "pois ele não sabe o que acontecerá; e quem lhe dirá como acontecerá?"},
+  {"v": 8, "t": "Nenhum homem tem poder sobre o sopro, para reter o sopro, nem tem poder sobre o dia da morte; não há dispensa nesta guerra, e a impiedade não salva quem a pratica."},
+  {"s": "A retribuição incerta"},
+  {"v": 9, "t": "Vi tudo isso, aplicando o coração a todas as obras que se fazem debaixo do sol, num tempo em que um homem domina outro para lhe fazer mal."},
+  {"v": 10, "t": "Vi também ímpios serem sepultados; eles iam e vinham do lugar santo, e na cidade se esquecia como tinham agido. Também isto é vaidade."},
+  {"v": 11, "t": "Porque a sentença contra a má ação não é executada logo, o coração dos filhos dos homens se enche de vontade de fazer o mal."},
+  {"v": 12, "t": "Ainda que o pecador faça o mal cem vezes e prolongue os seus dias, eu sei que será bom para os que temem a Deus, porque o temem;"},
+  {"v": 13, "t": "mas não será bom para o ímpio, e ele não prolongará os seus dias, que são como a sombra, porque não teme a Deus."},
+  {"v": 14, "t": "Há uma vaidade que acontece sobre a terra: há justos que são tratados como se tivessem agido como ímpios, e há ímpios que são tratados como se tivessem agido como justos. Digo que também isto é vaidade."},
+  {"v": 15, "t": "Por isso louvei a alegria, pois não há nada melhor para o homem debaixo do sol do que comer, beber e alegrar-se; isso o acompanhará no seu trabalho durante os dias de vida que Deus lhe dá debaixo do sol."},
+  {"v": 16, "t": "Quando apliquei o coração a conhecer a sabedoria e a observar a tarefa que se realiza sobre a terra, pois nem de dia nem de noite os olhos do homem conhecem o sono,"},
+  {"v": 17, "t": "vi que o homem não pode compreender toda a obra de Deus, a obra que se faz debaixo do sol; por mais que o homem se afadigue em procurar, não a encontrará; e, ainda que o sábio diga que a conhece, não poderá compreendê-la."}
+ ],
+ "notas": [],
+ "comentarios": {}
+}

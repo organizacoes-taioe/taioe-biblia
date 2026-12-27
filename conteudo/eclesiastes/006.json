@@ -1,0 +1,28 @@
+{
+ "livro": "eclesiastes",
+ "cap": 6,
+ "estado": "em preparo",
+ "atualizado": "2026-12-27",
+ "trechos": [
+  {"id": "1", "titulo": "Bens de que não se goza", "de": 1},
+  {"id": "2", "titulo": "O desejo que nunca se sacia", "de": 7}
+ ],
+ "texto": [
+  {"s": "Bens de que não se goza"},
+  {"v": 1, "t": "Há um mal que vi debaixo do sol, e que pesa muito sobre os homens:"},
+  {"v": 2, "t": "um homem a quem Deus deu riquezas, bens e honra, e a quem nada falta de tudo o que deseja; mas Deus não lhe permite desfrutar deles, e um estranho os desfruta. Isto é vaidade e um mal doloroso."},
+  {"v": 3, "t": "Se um homem gerar cem filhos e viver muitos anos, por mais numerosos que sejam os dias dos seus anos, se a sua alma não se saciar de felicidade e ele nem sequer tiver sepultura, eu digo que um aborto é mais feliz do que ele."},
+  {"v": 4, "t": "Pois esse vem em vão e se vai nas trevas, e o seu nome fica coberto de trevas;"},
+  {"v": 5, "t": "nem sequer viu o sol, nem o conheceu; e, no entanto, tem mais descanso que o outro.", "np": 1},
+  {"v": 6, "t": "Ainda que vivesse duas vezes mil anos, sem gozar a felicidade, não vão todos para o mesmo lugar?"},
+  {"s": "O desejo que nunca se sacia"},
+  {"v": 7, "l": ["Todo o trabalho do homem é para a sua boca,", "e, no entanto, o seu apetite nunca se sacia."], "np": 1},
+  {"v": 8, "t": "Que vantagem tem o sábio sobre o insensato? E que vantagem tem o pobre que sabe conduzir-se diante dos vivos?", "np": 1},
+  {"v": 9, "t": "Mais vale o que os olhos veem do que o vaguear do desejo. Também isto é vaidade e correr atrás do vento."},
+  {"v": 10, "t": "O que existe já recebeu o seu nome, e sabe-se o que é o homem: ele não pode disputar com quem é mais forte do que ele."},
+  {"v": 11, "t": "Quanto mais palavras, mais vaidade; e que proveito tem o homem?"},
+  {"v": 12, "t": "Pois quem sabe o que é bom para o homem na vida, durante os poucos dias da sua vida vã, que passam como uma sombra? E quem poderá dizer ao homem o que acontecerá depois dele debaixo do sol?"}
+ ],
+ "notas": [],
+ "comentarios": {}
+}

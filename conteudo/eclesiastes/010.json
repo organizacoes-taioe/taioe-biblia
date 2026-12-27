@@ -1,0 +1,38 @@
+{
+ "livro": "eclesiastes",
+ "cap": 10,
+ "estado": "em preparo",
+ "atualizado": "2026-12-27",
+ "trechos": [
+  {"id": "1", "titulo": "Um pouco de insensatez", "de": 1},
+  {"id": "2", "titulo": "Os riscos de cada trabalho e as palavras do insensato", "de": 8},
+  {"id": "3", "titulo": "O rei e os príncipes", "de": 16}
+ ],
+ "texto": [
+  {"s": "Um pouco de insensatez"},
+  {"v": 1, "l": ["Moscas mortas fazem cheirar mal e fermentar o óleo do perfumista;", "um pouco de insensatez pesa mais que a sabedoria e a glória."]},
+  {"v": 2, "l": ["O coração do sábio o leva para a direita,", "e o coração do insensato, para a esquerda."], "np": 1},
+  {"v": 3, "t": "E, quando o insensato anda pelo caminho, falta-lhe o juízo, e ele diz a todos que é insensato.", "np": 1},
+  {"v": 4, "t": "Se a ira do governante se levantar contra ti, não deixes o teu lugar, pois a calma evita grandes faltas.", "np": 1},
+  {"v": 5, "t": "Há um mal que vi debaixo do sol, como um erro que procede de quem governa:", "np": 1},
+  {"v": 6, "t": "a insensatez é posta em lugares muito elevados, e os ricos ficam sentados em lugares baixos."},
+  {"v": 7, "t": "Vi escravos a cavalo e príncipes andando a pé como escravos."},
+  {"s": "Os riscos de cada trabalho e as palavras do insensato"},
+  {"v": 8, "l": ["Quem cava uma cova nela pode cair,", "e quem derruba um muro pode ser picado por uma serpente."]},
+  {"v": 9, "l": ["Quem extrai pedras pode ferir-se com elas,", "e quem racha lenha corre perigo."], "np": 1},
+  {"v": 10, "t": "Se o ferro está cego e não se afia o gume, é preciso redobrar a força; mas a vantagem de ter êxito está na sabedoria.", "np": 1},
+  {"v": 11, "t": "Se a serpente morde antes de ser encantada, de nada serve o encantador.", "np": 1},
+  {"v": 12, "l": ["As palavras da boca do sábio são cheias de graça,", "mas os lábios do insensato o devoram."], "np": 1},
+  {"v": 13, "l": ["O começo das suas palavras é insensatez,", "e o fim da sua fala, loucura perversa."], "np": 1},
+  {"v": 14, "l": ["O insensato multiplica as palavras;", "mas o homem não sabe o que acontecerá,", "e quem lhe dirá o que virá depois dele?"], "np": 1},
+  {"v": 15, "l": ["O trabalho do insensato o cansa,", "pois nem sabe o caminho da cidade."], "np": 1},
+  {"s": "O rei e os príncipes"},
+  {"v": 16, "l": ["Ai de ti, terra, cujo rei é um menino,", "e cujos príncipes banqueteiam desde a manhã!"], "np": 1},
+  {"v": 17, "l": ["Feliz de ti, terra, cujo rei é de estirpe nobre,", "e cujos príncipes comem na hora certa,", "para ganhar forças, e não para beber!"], "np": 1},
+  {"v": 18, "l": ["Pela preguiça o madeiramento cede,", "e pelas mãos frouxas a casa goteja."], "np": 1},
+  {"v": 19, "l": ["Para rir se fazem banquetes,", "o vinho alegra a vida,", "e o dinheiro responde a tudo."], "np": 1},
+  {"v": 20, "l": ["Nem em pensamento maldigas o rei,", "nem no teu quarto de dormir maldigas o rico,", "pois uma ave do céu levaria a tua voz,", "e um ser alado contaria o que disseste."], "np": 1}
+ ],
+ "notas": [],
+ "comentarios": {}
+}
