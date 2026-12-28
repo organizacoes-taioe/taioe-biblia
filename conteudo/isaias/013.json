@@ -1,0 +1,41 @@
+{
+ "livro": "isaias",
+ "cap": 13,
+ "estado": "em preparo",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Oráculo contra a Babilônia", "de": 1},
+  {"id": "2", "titulo": "A ruína da Babilônia", "de": 17}
+ ],
+ "texto": [
+  {"s": "Oráculo contra a Babilônia"},
+  {"v": 1, "t": "Oráculo contra a Babilônia, que Isaías, filho de Amós, recebeu em visão."},
+  {"v": 2, "l": ["Sobre um monte descalvado erguei um estandarte,", "levantai a voz para eles, acenai com a mão,", "para que entrem pelas portas dos nobres."]},
+  {"v": 3, "l": ["Eu dei ordens aos meus consagrados,", "chamei os meus valentes para executar a minha ira,", "os que exultam com a minha grandeza."]},
+  {"v": 4, "l": ["Ouvi o tumulto nos montes,", "como o de um povo numeroso;", "o estrondo dos reinos,", "das nações reunidas:", "o Senhor dos exércitos passa em revista", "o exército para a batalha."], "np": 1},
+  {"v": 5, "l": ["Eles vêm de uma terra distante,", "dos confins do céu,", "o Senhor e os instrumentos da sua ira,", "para devastar toda a terra."]},
+  {"v": 6, "l": ["Gemei, pois o dia do Senhor está próximo;", "ele vem como uma devastação do Todo-Poderoso."], "np": 1},
+  {"v": 7, "l": ["Por isso todas as mãos desfalecem,", "e todo coração humano se desfaz."]},
+  {"v": 8, "l": ["Ficam apavorados;", "convulsões e dores se apoderam deles,", "contorcem-se como a mulher em trabalho de parto;", "cada um olha espantado para o outro,", "com o rosto em chamas."]},
+  {"v": 9, "l": ["Eis que vem o dia do Senhor,", "implacável, com furor e ira ardente,", "para fazer da terra um deserto", "e exterminar dela os pecadores."], "np": 1},
+  {"v": 10, "l": ["Pois as estrelas do céu e as suas constelações", "não farão brilhar a sua luz;", "o sol se escurecerá ao nascer,", "e a lua não fará resplandecer a sua claridade."]},
+  {"v": 11, "l": ["Castigarei o mundo pela sua maldade", "e os ímpios pela sua iniquidade;", "porei fim ao orgulho dos insolentes", "e abaterei a arrogância dos tiranos."], "np": 1},
+  {"v": 12, "l": ["Tornarei o homem mais raro que o ouro fino,", "e o mortal, mais que o ouro de Ofir."]},
+  {"v": 13, "l": ["Por isso farei tremer os céus,", "e a terra será sacudida do seu lugar,", "diante do furor do Senhor dos exércitos,", "no dia da sua ira ardente."], "np": 1},
+  {"v": 14, "l": ["Então, como a gazela perseguida", "e como o rebanho que ninguém reúne,", "cada um voltará para o seu povo,", "cada um fugirá para a sua terra."]},
+  {"v": 15, "l": ["Todo aquele que for encontrado será traspassado,", "e todo aquele que for apanhado cairá pela espada;"], "np": 1},
+  {"v": 16, "l": ["as suas crianças serão esmagadas diante dos seus olhos,", "as suas casas serão saqueadas,", "e as suas mulheres, violentadas."]},
+  {"s": "A ruína da Babilônia"},
+  {"v": 17, "l": ["Eis que suscitarei contra eles os medos,", "que não fazem caso da prata", "nem se interessam pelo ouro;"]},
+  {"v": 18, "l": ["os seus arcos abaterão os jovens;", "não terão piedade do fruto do ventre,", "e os seus olhos não pouparão as crianças."]},
+  {"v": 19, "l": ["E a Babilônia, a joia dos reinos,", "o orgulho e o esplendor dos caldeus,", "será como Sodoma e Gomorra", "quando Deus as destruiu."], "np": 1},
+  {"v": 20, "l": ["Nunca mais será habitada,", "nem povoada de geração em geração;", "o árabe não armará ali a sua tenda,", "nem os pastores farão ali descansar os seus rebanhos."]},
+  {"v": 21, "l": ["Mas ali descansarão as feras do deserto,", "as suas casas se encherão de corujas,", "ali morarão os avestruzes,", "e os bodes selvagens ali dançarão."], "np": 1},
+  {"v": 22, "l": ["As hienas uivarão nas suas fortalezas,", "e os chacais, nos palácios de prazer.", "A sua hora está para chegar,", "e os seus dias não se prolongarão."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Babilônia", "texto": "Começam aqui os oráculos contra as nações vizinhas de Israel, que vão até o capítulo 23.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 17, "apos": "medos", "texto": "Povo do atual Irã. Unido aos persas, tomou a Babilônia em 539 antes de Cristo.", "origem": "nova"}
+ ],
+ "comentarios": {}
+}

@@ -1,0 +1,26 @@
+{
+ "livro": "isaias",
+ "cap": 15,
+ "estado": "em preparo",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Oráculo contra Moab", "de": 1}
+ ],
+ "texto": [
+  {"s": "Oráculo contra Moab"},
+  {"v": 1, "l": ["Oráculo contra Moab.", "Numa noite foi devastada Ar-Moab,", "está arruinada;", "numa noite foi devastada Quir-Moab,", "está arruinada."]},
+  {"v": 2, "l": ["Sobem ao templo, e Dibon, aos lugares altos,", "para chorar;", "sobre o Nebo e sobre Medaba, Moab geme;", "todas as cabeças estão raspadas,", "toda barba, cortada."]},
+  {"v": 3, "l": ["Nas suas ruas vestem-se de saco;", "sobre os seus terraços e nas suas praças", "todos gemem e se desfazem em lágrimas."]},
+  {"v": 4, "l": ["Hesbon e Eleale gritam,", "a sua voz se ouve até Jasa;", "por isso os guerreiros de Moab clamam,", "a sua alma estremece."]},
+  {"v": 5, "l": ["O meu coração grita por Moab;", "os seus fugitivos chegam até Segor,", "até Eglat-Selisia;", "pela subida de Luit sobem chorando,", "e no caminho de Horonaim", "soltam gritos de desespero."], "np": 1},
+  {"v": 6, "l": ["As águas de Nemrim se tornaram um deserto;", "a erva secou, a relva acabou,", "não há mais nada verde."], "np": 1},
+  {"v": 7, "l": ["Por isso levam as riquezas que ajuntaram", "e as suas provisões", "para além da torrente dos Salgueiros."]},
+  {"v": 8, "l": ["Os gritos rodeiam as fronteiras de Moab;", "os seus lamentos chegam até Eglaim,", "os seus lamentos chegam até Beer-Elim."], "np": 1},
+  {"v": 9, "l": ["As águas de Dimon estão cheias de sangue,", "e ainda mandarei mais males sobre Dimon:", "um leão contra os fugitivos de Moab", "e contra o resto da terra."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Quir-Moab", "texto": "Moab ficava a leste do mar Morto; Ar e Quir eram as suas cidades principais.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 2, "apos": "cortada", "texto": "Raspar a cabeça e cortar a barba eram sinais de luto.", "origem": "nova"}
+ ],
+ "comentarios": {}
+}

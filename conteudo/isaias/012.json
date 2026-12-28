@@ -1,0 +1,22 @@
+{
+ "livro": "isaias",
+ "cap": 12,
+ "estado": "em preparo",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Cântico de ação de graças", "de": 1}
+ ],
+ "texto": [
+  {"s": "Cântico de ação de graças"},
+  {"v": 1, "l": ["Naquele dia dirás:", "Eu te dou graças, Senhor,", "pois estavas irado contra mim,", "mas a tua ira se afastou, e tu me consolaste."]},
+  {"v": 2, "l": ["Eis o Deus da minha salvação:", "confiarei e não terei medo,", "pois a minha força e o meu canto é o Senhor;", "ele foi a minha salvação."]},
+  {"v": 3, "l": ["Com alegria tirareis água", "das fontes da salvação."]},
+  {"v": 4, "l": ["E naquele dia direis:", "Dai graças ao Senhor, invocai o seu nome,", "anunciai entre os povos as suas obras,", "proclamai que o seu nome é sublime."], "np": 1},
+  {"v": 5, "l": ["Cantai ao Senhor, pois fez maravilhas;", "que isto seja conhecido em toda a terra."]},
+  {"v": 6, "l": ["Grita de alegria e exulta, habitante de Sião,", "pois é grande no meio de ti o Santo de Israel."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 3, "apos": "salvação", "texto": "Na festa das Tendas, tirava-se água da fonte de Siloé, em Jerusalém, e ela era levada em procissão ao Templo, com muita alegria.", "origem": "nova"}
+ ],
+ "comentarios": {}
+}

@@ -1,0 +1,39 @@
+{
+ "livro": "isaias",
+ "cap": 11,
+ "estado": "em preparo",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "O rei messiânico", "de": 1},
+  {"id": "2", "titulo": "A paz no monte santo", "de": 6},
+  {"id": "3", "titulo": "A volta dos exilados", "de": 10}
+ ],
+ "texto": [
+  {"s": "O rei messiânico"},
+  {"v": 1, "l": ["Um ramo sairá do tronco de Jessé,", "e um rebento brotará das suas raízes."]},
+  {"v": 2, "l": ["Sobre ele repousará o espírito do Senhor:", "espírito de sabedoria e de inteligência,", "espírito de conselho e de fortaleza,", "espírito de conhecimento e de temor do Senhor."]},
+  {"v": 3, "l": ["O temor do Senhor será o seu prazer.", "Ele não julgará pelas aparências", "nem decidirá pelo que ouve dizer;"], "np": 1},
+  {"v": 4, "l": ["mas julgará os fracos com justiça", "e decidirá com retidão em favor dos humildes da terra;", "ferirá a terra com a vara da sua boca", "e com o sopro dos seus lábios matará o ímpio."]},
+  {"v": 5, "l": ["A justiça será o cinto da sua cintura,", "e a fidelidade, o cinturão dos seus rins."]},
+  {"s": "A paz no monte santo"},
+  {"v": 6, "l": ["O lobo morará com o cordeiro,", "e o leopardo se deitará com o cabrito;", "o bezerro, o leãozinho e o animal cevado", "andarão juntos,", "e um menino pequeno os conduzirá."]},
+  {"v": 7, "l": ["A vaca e a ursa pastarão juntas,", "as suas crias se deitarão juntas,", "e o leão comerá palha como o boi."]},
+  {"v": 8, "l": ["A criança de peito brincará", "sobre a toca da serpente,", "e o menino desmamado porá a mão", "no esconderijo da víbora."]},
+  {"v": 9, "l": ["Não se fará mal nem destruição", "em todo o meu monte santo,", "pois a terra estará cheia do conhecimento do Senhor,", "como as águas cobrem o mar."]},
+  {"s": "A volta dos exilados"},
+  {"v": 10, "l": ["Naquele dia, a raiz de Jessé", "se erguerá como estandarte para os povos;", "as nações a buscarão,", "e a sua morada será gloriosa."]},
+  {"v": 11, "l": ["Naquele dia, o Senhor estenderá de novo a mão", "para resgatar o resto do seu povo,", "o que tiver sobrado na Assíria e no Egito,", "em Patros e na Etiópia,", "em Elam e em Senaar,", "em Emat e nas ilhas do mar."], "np": 1},
+  {"v": 12, "l": ["Ele erguerá um estandarte para as nações,", "reunirá os dispersos de Israel", "e juntará os espalhados de Judá", "dos quatro cantos da terra."], "np": 1},
+  {"v": 13, "l": ["Então cessará a inveja de Efraim,", "e os adversários de Judá serão eliminados;", "Efraim não invejará Judá,", "e Judá não hostilizará Efraim."]},
+  {"v": 14, "l": ["Voarão para o ocidente,", "sobre as encostas dos filisteus,", "e juntos saquearão os filhos do Oriente;", "estenderão a mão sobre Edom e Moab,", "e os amonitas lhes obedecerão."]},
+  {"v": 15, "l": ["O Senhor destruirá o golfo do mar do Egito", "e agitará a mão contra o Rio", "com a força do seu sopro;", "ele o dividirá em sete riachos,", "para que se possa atravessá-lo de sandálias."], "np": 1},
+  {"v": 16, "l": ["Haverá uma estrada para o resto do seu povo,", "o que tiver sobrado na Assíria,", "como houve para Israel", "no dia em que subiu da terra do Egito."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Jessé", "texto": "Jessé é o pai do rei Davi. A dinastia de Davi, reduzida a um tronco cortado, voltará a brotar.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 2, "apos": "temor do Senhor", "texto": "Daqui vem a lista dos sete dons do Espírito Santo: a Bíblia grega e a latina contam também a piedade, no lugar do primeiro «temor do Senhor».", "origem": "projeto antigo, revista"},
+  {"id": "n03", "v": 11, "apos": "Emat", "texto": "Patros é o sul do Egito; Senaar, a Babilônia; Emat, uma cidade da Síria.", "origem": "projeto antigo, revista"},
+  {"id": "n04", "v": 15, "apos": "Rio", "texto": "O Eufrates.", "origem": "nova"}
+ ],
+ "comentarios": {}
+}
