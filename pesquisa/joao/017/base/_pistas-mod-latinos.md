@@ -1,0 +1,39 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Collatio cum Maximino episcopo Arianorum, col. 0737 (cc 7431): «Joan. XVII, 21» (v. 21)
+- Augustinus Hipponensis, Contra Maximinum episcopum Arianorum, col. 0753 (cc 7435): «Joan. XVII, 11» (v. 11)
+- Augustinus Hipponensis, Locutiones in Heptateuchum, col. 0527 (cc 7311): «Joan. XVII, 19» (v. 19)
+- Santo Agostinho (354–430): mais 14 lugar(es) que citam ou tratam Jo 17, fora do teto.
+- Ambrosius Mediolanensis, Commentarius in Cantica canticorum, col. 1943C (cc 6963): «Joan. XVII, 21» (v. 21)
+- Ambrosius Mediolanensis, De bono mortis, col. 0565A (cc 6953): «Joan. XVII, 12 (nota de Migne)» (v. 12)
+- Ambrosius Mediolanensis, De fuga saeculi, col. 0573B (cc 6954): «Joan. XVII, 3 (nota de Migne)» (v. 3)
+- Santo Ambrósio (c. 340–397): mais 19 lugar(es) que citam ou tratam Jo 17, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Michaeam, col. 1199D (cc 21349): «Joan. XVII, 11» (v. 11)
+- Hieronymus Stridonensis, Epistolae, col. 1033 (cc 7132): «Joan. 17. 16 (nota de Migne)» (v. 16)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0511C (cc 7170): «Joan. XVII, 12 (nota de Migne)» (v. 12)
+- São Jerônimo (c. 347–420), fora do comentário: mais 31 lugar(es) que citam ou tratam Jo 17, fora do teto.
+- Gregorius I, Epistolae, col. 0899B (cc 8064): «Joan. XVII, 21» (v. 21)
+- Gregorius I, Moralia II, col. 0479D (cc 8054): «Joan. XVII, 24 (nota de Migne)» (v. 24)
+- Gregorius I, Moralia II, col. 0416C (cc 8054): «Joan. XVII, 24 (nota de Migne)» (v. 24)
+- São Gregório Magno (c. 540–604): mais 1 lugar(es) que citam ou tratam Jo 17, fora do teto.
+- Hilarius Pictaviensis, De Trinitate, col. 0303A (cc 6871): «Joan. XVII, 3» (v. 3)
+- Hilarius Pictaviensis, De Trinitate, col. 0315B (cc 6871): «Joan. XVII, 3» (v. 3)
+- Hilarius Pictaviensis, De Trinitate, col. 0306C (cc 6871): «Joan. XVII, 3» (v. 3)
+- Santo Hilário de Poitiers (c. 310–367): mais 31 lugar(es) que citam ou tratam Jo 17, fora do teto.
+- Leo I, Sermones, col. 0141B (cc 7631): «Joan. XVII, 11» (v. 11)
+- Leo I, Sermones, col. 0208A (cc 7631): «Joan. XVII, 3» (v. 3)
+- Leo I, Sermones, col. 0335B (cc 7631): «Joan. XVII, 11» (v. 11)
+- São Leão Magno (m. 461): mais 1 lugar(es) que citam ou tratam Jo 17, fora do teto.
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0697B (cc 21445): «Joan. XVII, 3» (v. 3)
+- Cyprianus Carthaginensis, Epistolae de baptismate haereticorum, col. 1120A (cc 96): «Joan., XVII, 3» (v. 3)
+- Cyprianus Carthaginensis, De mortalitate, col. 0598A (cc 123): «Joan. XVII, 24» (v. 24)
+- São Cipriano de Cartago (m. 258): mais 1 lugar(es) que citam ou tratam Jo 17, fora do teto.
+- Tertullianus, Adversus Praxeam, col. 0176A (cc 64): «Joan. XVII, 6 (nota de Migne)» (v. 6)
+- Bernardus Claraevallensis, De conversione, col. 0851A (cc 11194): «Joan. XVII, 3 (nota de Migne)» (v. 3)
+- Bernardus Claraevallensis, In psalmum Qui habitat, col. 0254C (cc 11246): «Joan. XVII, 3 (nota de Migne)» (v. 3)
+- Bernardus Claraevallensis, In die sancto Paschae, col. 0275C (cc 11230): «Joan. XVII, 4 (nota de Migne)» (v. 4)
+- São Bernardo de Claraval (1090–1153): mais 9 lugar(es) que citam ou tratam Jo 17, fora do teto.
+- Fulgentius Ruspensis, Instrumenta fidei, col. 0790A (cc 7810): «Joan. XVII, 11 (nota de Migne)» (v. 11)
+- Beda, Super epistolas Catholicas, col. 0086D (cc 8492): «Joan. XVII» (v. 11)
+- Joannes Cassianus, Collationes, col. 0827C (cc 7530): «Joan. XVII (nota de Migne)» (v. 23)
+- Outros Padres latinos (vários): mais 37 lugar(es) que citam ou tratam Jo 17, fora do teto.

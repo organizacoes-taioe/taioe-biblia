@@ -1,0 +1,8 @@
+# Pistas (mod-tomas)
+
+- Santo Tomás, De veritate, q. 28 a. 2 ad 12: Jo 7,22 («…ra legis Mosaicae sacramenta non contineatur, eo quod non est ex Moyse, sed ex patribus, ut dicitur Ioan. VII, 22. Et si in circumcisione aliqua dabatur gratia, non est contra hoc quod dicitur: lex vetus non iusti…») — https://www.corpusthomisticum.org/qdv27.html
+- Santo Tomás, II-II q. 6 a. 2 arg. 3: Jo 7,? («…[39059] IIª-IIae q. 6 a. 2 arg. 3 Praeterea, quaecumque Deus sanat totaliter sanat, dicitur enim Ioan. VII, si circumcisionem accipit homo in sabbato ut non solvatur lex Moysi, mihi indignamini quia totum h…») — https://www.corpusthomisticum.org/sth3001.html
+- Santo Tomás, II-II q. 122 a. 4 ad 3: Jo 7,? («… in die sabbati, ut vacet operibus ad Dei servitutem pertinentibus. Et inde est quod, sicut dicitur Ioan. VII, circumcisionem accipit homo in sabbato, ut non solvatur lex Moysi. Inde etiam est quod, sicut dici…») — https://www.corpusthomisticum.org/sth3122.html
+- Santo Tomás, III q. 70 a. 3 ad 3: Jo 7,? («… ita scilicet quod octavum diem praetermittentes peccabant, etiam si esset sabbatum; secundum illud Ioan. VII, circumcisionem accipit homo in sabbato, ut non solvatur lex Moysi. Non tamen erat de necessitate s…») — https://www.corpusthomisticum.org/sth4066.html
+- Santo Tomás, III q. 9 a. 4 arg. 1: Jo 7,? («…cquisitam, non enim institit studio litterarum, quo perfectissime scientia acquiritur; dicitur enim Ioan. VII, mirabantur Iudaei, dicentes, quomodo hic litteras scit, cum non didicerit? Ergo videtur quod in Ch…») — https://www.corpusthomisticum.org/sth4002.html
+- Santo Tomás: mais 12 lugar(es) citam Jo 7,?.

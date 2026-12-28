@@ -1,0 +1,38 @@
+# Liturgia: João 15 nos comuns, santos, defuntos e rituais
+- Autor: Liturgia da Igreja
+- Obra: Lecionário (comuns, defuntos, santoral, rituais, votivas)
+- Passagem: Jo 15; 61 indicação(ões)
+- Edição: tabelas de Felix Just, S.J.
+- Fonte: https://catholic-resources.org/Lectionary/ (tabelas 2002USL)
+- Cobre: indicações de uso
+- Oriental: não
+- Língua: en
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/joao-mod-igreja.py
+- Uso: só base litúrgica
+
+- **2002USL-Masses-Baptism**: LM #756; OBC ##186-188: 1) Exod 17:3-7 2) Ezek 36:24-28 3) Ezek 47:1-9, 12 | LM #757; OBC ##189-194: 1) Rom 6:3-5 2) Rom 8:28-32 3) 1 Cor 12:12-13 4) Gal 3:26-28 5) Eph 4:1-6 6) 1 Pet 2:4-5, 9-10 | LM #758; OBC ##195-197: 1) Ps 23:1b-3a, 3b-4, 5, 6 2
+- **2002USL-Masses-Commons**: 713-718: Common of Martyrs | 713: Reading I from the OT 1) 2 Chron 24:18-22 2) 2 Macc 6:18, 21, 24-31 3) 2 Macc 7:1-2, 9-14 4) 2 Macc 7:1, 20-23, 27b-29 5) Wis 3:1-9 6) Sir 51:1-8 714: Reading I from the NT during Easter 1) Acts 7:55-60 2) Rev 7:9-17
+- **2002USL-Masses-Commons**: 719-724: Common of Pastors | 719: Reading from the OT 1) Exod 32:7-14 2) Deut 10:8-9 3) 1 Sam 16:1b, 6-13a 4) Isa 6:1-8 5) Isa 52:7-10 6) Isa 61:1-3a 7) Jer 1:4-9 8) Ezek 3:17-21 9) Ezek 34:11-16 720: Reading I from the NT during Easter 1) Acts 13:46
+- **2002USL-Masses-Commons**: 725-730: Common of Doctors of the Church | 725: Reading I from the OT 1) 1 Kgs 3:11-14 2) Wis 7:7-10, 15-16 3) Sir 15:1-6 4) Sir 39:6-10 726: Reading I from the NT during Easter 1) Acts 2:14a, 22-24, 32-36 2) Acts 13:26-33 | 727: 1) Ps 19:8, 9, 10, 1
+- **2002USL-Masses-Commons**: 737-742: Common of Holy Men and Women | 737: Reading I from the OT 1) Gen 12:1-4a 2) Lev 19:1-2, 17-18 3) Deut 6:3-9 4) Deut 10:8-9 5) 1 Kgs 19:4-9a, 11-15a 6) 1 Kgs 19:16b, 19-21 7) Tob 8:4b-8 (Vulg. 8:5-7) 8) Tob 12:6-14a (Vulg. 12:6-13) 9) Jdt 8:2
+- **2002USL-Masses-Marriage**: #801: 1) Gen 1:26-28, 31a 2) Gen 2:18-24 3) Gen 24:48-51, 58-67 4) Tob 7:6-14 5) Tob 8:4b-8 6) Prov 31:10-13, 19-20, 30-31 7) Cant 2:8-10, 14, 16a; 8:6-7a 8) Sir 26:1-4, 13-16 9) Jer 31:31-32a, 33-34a | #802: 1) Rom 8:31b-35, 37-39 2) Rom 12:1-2, 9-1
+- **2002USL-Masses-Rituals**: 751-755: Christian Initiation apart from the Easter Vigil | 751: The following readings from the OT may be used or the readings from the OT for the Easter Vigil may be chosen. 1) Gen 15:1-6, 18a 2) Gen 17:1-8 3) Gen 35:1-4, 6-7a 4) Deut 30:15-20 5) J
+- **2002USL-Masses-Rituals**: 756-760: 2. Conferral of Infant Baptism [See also the webpage on Baptism of Children ] | 756: 1) Exod 17:3-7 2) Ezek 36:24-28 3) Ezek 47:1-9, 12 | 757: 1) Rom 6:3-5 2) Rom 8:28-32 3) 1 Cor 12:12-13 4) Gal 3:26-28 5) Eph 4:1-6 6) 1 Pet 2:4-5, 9-10 | 7
+- **2002USL-Masses-Rituals**: x | 761: 1) Rom 8:28-39 2) 1 Cor 12:31—13:13 3) Eph 1:3-14 4) Eph 4:1-7, 11-13 5) Phil 4:4-8 6) 1 Thess 5:16-24 | 762: 1) Ps 27:1, 4, 8b-9abc, 13-14 2) Ps 42:2-3; 43:3, 4 or 41:3a 3) Ps 61:2-3b, 3c-4, 5-6, 9 4) Ps 63:2, 3-4, 5-6, 8-9 5) Ps 65:2, 3-4,
+- **2002USL-Masses-Rituals**: 764-768: 4. Confirmation | 764: 1) Isa 11:1-4ab 2) Isa 42:1-3 3) Isa 61:1-3abcd, 6ab, 8c-9 4) Ezek 36:24-28 5) Joel 2:23a, 26—3:1-3a | 765: 1) Acts 1:3-8 2) Acts 2:1-6, 14, 22b-23, 32-33 3) Acts 8:1bc, 4, 14-17 4) Acts 10:1, 33-34a, 37-44 5) Acts 19:
+- **2002USL-Masses-Rituals**: 770-774: II. For the Conferral of Holy Orders | 770: 1) Num 3:5-9 2) Num 11:11b-12, 14-17, 24-25a 3) Isa 61:1-3a 4) Jer 1:4-9 | 771: 1) Acts 6:1-7b 2) Acts 8:26-40 3) Acts 10:37-43 4) Acts 20:17-18a, 28-32, 36 5) Rom 12:4-8 6) 2 Cor 4:1-2, 5-7 7) 2 C
+- **2002USL-Masses-Rituals**: 801-805: VI. For the Conferral of the Sacrament of Marriage [See also the webpage with Readings for Weddings ] | 801: 1) Gen 1:26-28, 31a 2) Gen 2:18-24 3) Gen 24:48-51, 58-67 4) Tob 7:6-14 5) Tob 8:4b-8 6) Prov 31:10-13, 19-20, 30-31 7) Cant 2:8-10,
+- **2002USL-Masses-Rituals**: 811-815: VIII. For the Consecration of Virgins and Religious Profession | 811: 1) Gen 12:1-4a 2) 1 Sam 3:1-10 3) 1 Kgs 19:4-9a, 11-15a 4) 1 Kgs 19:16b, 19-21 5) Cant 2:8-14 6) Cant 8:6-7 7) Isa 44:1-5 8) Isa 61:9-11 9) Jer 31:31-37 10) Hos 2:16, 21-2
+- **2002USL-Masses-Various**: 827-831: 1. For the Church | 827: 1) Isa 56:1, 6-7 2) Isa 60:1-6 3) Ezek 34:11-16 4) Hos 2:16b, 17b, 21-22 5) Zeph 3:14-18a | 828: 1) Acts 2:42-47 2) 1 Cor 3:9c-11, 16-17 3) 1 Cor 12:3b-7, 12-13 4) Eph 1:3-14 5) Eph 2:19-22 6) 1 Pet 2:4-9 7) Rev 7:2-
+- **2002USL-Masses-Various**: 833-837: 3. For the Election of the Pope or a Bishop | 833: Isa 61:1-3a | 834: 1) Eph 4:11-16 2) Heb 5:1-10 | 835: Ps 89:4-5, 21-22, 25+27 | 836: John 10:11 | 837: 1) John 15:9-17 2) John 17:11b, 17-23
+- **2002USL-Masses-Various**: 843-847: 5. For Priests | 843: 1) Isa 61:1-3a 2) Jer 1:4-9 | 844: 1) 1 Cor 11:23-26 2) 2 Cor 4:1-2, 5-7 3) 2 Cor 5:14-20 4) Eph 4:1-7, 11-13 5) Col 1:24-29 6) 1 Thess 2:2b-8 | 845: 1) Ps 16:1-2a+5, 7-8, 11 2) Ps 19:2-3, 4-5, 6-7 3) Ps 27:1, 4, 5, 8-9
+- **2002USL-Masses-Various**: 848-851: 6. For Ministers of the Church | x | 848: 1) 1 Cor 9:16-19 2) 1 Cor 12:3b-7, 12-13 3) Eph 4:1-7, 11-13 4) Col 1:24-29 5) 2 Tim 4:1-5 | 849: 1) Ps 19:8, 9, 10, 11 2) Ps 34:2-3, 4-5, 6-7, 8-9, 10-11 3) Ps 96:1-2a, 2b-3, 7-8a, 10 | 850: 1) Matt
+- **2002USL-Masses-Various**: 852-856: 7. For Religious | 852: 1) 1 Kgs 19:4-9a, 11-15a 2) Cant 8:6-7 3) Isa 61:9-11 4) Hos 2:16, 21-22 | 853: 1) Acts 2:42-47 2) 1 Cor 1:22-31 3) 1 Cor 7:25-35 4) Phil 2:1-4 5) 1 Pet 1:3-9 6) Rev 3:14b, 20-22 | 854: 1) Ps 19:9, 10, 11 2) Ps 27:1, 
+- **2002USL-Masses-Various**: 857-861: 8. For Vocations to Holy Orders or Religious Life | 857: 1) Gen 12:1-4a 2) Exod 3:1-6, 9-12 3) 1 Sam 3:1-10 4) 1 Kgs 19:16b, 19-21 5) Isa 6:1, 6-8 6) Jer 1:4-9 7) Jer 20:7-9 | 858: 1) 2 Cor 5:14-20 2) Phil 3:8-14 3) Heb 5:1-10 | 859: 1) Ps 1
+- **2002USL-Masses-Various**: 862-866: 9. For the Laity | 862: 1) Ezek 36:24-28 2) Joel 3:1a-5 | 863: 1) Acts 2:1-11 2) Rom 6:2-4, 12-14 3) Rom 8:31b-39 4) Rom 12:1-13 5) 1 Cor 12:3b-7, 12-13 6) Eph 1:3-14 7) Eph 4:1-6 8) 1 Pet 2:4-10 | 864: 1) Ps 85:2-4 2) Ps 100:2, 3, 4, 5 3) P
+- **2002USL-Masses-Various**: 877-881: 12. For Persecuted Christians | 877: 1) Esth 4:17b-17e, 17i-17l 2) 1 Macc 2:49-52, 57-64 3) Isa 41:8-10, 13-14 4) Dan 3:25, 34-43 | 878: 1) Acts 4:1-5, 18-21 2) Acts 4:23-31 3) Acts 5:27b-32, 40b-42 4) Phil 1:27-30 5) Heb 12:2-13 6) 1 Pet 1:
+- **2002USL-Masses-Various**: 882-886: 13. For the Country or a City or For Those Who Serve in Public Office or For the Congress or For the President or For the Progress of Peoples | 882: 1) Gen 1:26—2:3 2) Gen 2:4b-9, 15 3) Gen 4:3-10 4) Num 6:22-27 5) 1 Kgs 3:11-14 6) Esth 4:17
+- **2002USL-Masses-Various**: 897-901: 16. In Time of War or Civil Disturbance | 897: 1) Gen 4:3-10 2) Mic 4:1-4 3) Zech 9:9-10 | 898: 1) Gal 5:17-26 2) Eph 4:30—5:2 3) Jas 4:1-10 | 899: 1) Ps 72:2, 3-4ab, 7-8, 12-13, 17 2) Ps 85:9ab+10, 11-12, 13-14 | 900: 1) Matt 5:9 2) 2 Cor 1
+- **2002USL-Masses-Various**: 933-937: 24. For the Sick | 933: 1) 2 Kgs 20:1-6 2) Isa 53:1-5, 10-11 | 934: 1) Acts 28:7-10 2) 2 Cor 4:10-18 3) 2 Cor 12:7b-10 4) Jas 5:13-16 | 935: 1) Isa 38:10, 11, 12abcd, 16 2) Ps 102:2-3, 24-25, 19-21 | 936: 1) Matt 8:17 2) 2 Cor 1:3b-4a 3) Col
+- **2002USL-Masses-Various**: 943-947: 26. In Thanksgiving to God | 943: 1) 1 Kgs 8:55-61 2) Sir 50:22-24 3) Isa 63:7-9 4) Zeph 3:14-15 | 944: 1) 1 Cor 1:3-9 2) Eph 1:3-14 3) Col 3:12-17 | 945: 1) 1 Chron 29:10bc, 11, 12 2) Ps 113:1-2, 3-4, 5-6, 7-8 3) Ps 138:1-2a, 2bc-3, 4-5 4) 
+- (mais 36)

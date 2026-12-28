@@ -1,0 +1,34 @@
+# Pistas (mod-santos)
+
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 8: «Joan., 1, 29» — https://archive.org/details/oeuvresdesaintfr08fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 2: «Joan., I, 27» — https://archive.org/details/oeuvresdesaintfr02fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 2: «Joan., i, 29» — https://archive.org/details/oeuvresdesaintfr02fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 2: «Joan., i, 14» — https://archive.org/details/oeuvresdesaintfr02fran
+- São Francisco de Sales (1567–1622): mais 24 trecho(s) sobre Jo 1 fora do teto.
+- São João da Cruz (1542–1591), Obras completas (ES): «Juan (1, 18» — https://documentacatholicaomnia.eu/03d/ (São João da Cruz, ES)
+- São João da Cruz (1542–1591), Obras completas (ES): «Juan (1, 13» — https://documentacatholicaomnia.eu/03d/ (São João da Cruz, ES)
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 7: «Joan. i» — https://archive.org/details/obrascue07luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 7: «Juan (i» — https://archive.org/details/obrascue07luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 9: «Juan (i» — https://archive.org/details/obrascue09luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 1: «Juan (i» — https://archive.org/details/obrascue01luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado): mais 12 trecho(s) sobre Jo 1 fora do teto.
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 2: «Joan., I, 11» — https://archive.org/details/uvresoratoiresd02boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 2: «Jean 1» — https://archive.org/details/uvresoratoiresd02boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 3: «Jean, i, 51» — https://archive.org/details/uvresoratoiresd03boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 3: «Joan., i. 11» — https://archive.org/details/uvresoratoiresd03boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo): mais 11 trecho(s) sobre Jo 1 fora do teto.
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Joann. I, 14» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Joan. I» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Joan, i» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Joan. i» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621): mais 18 trecho(s) sobre Jo 1 fora do teto.
+- São John Henry Newman (1801–1890), sub12: «John i. 13» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), www newmanreader org works meditations meditations6 html: «John i. 14» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), ox5: «John i. 5» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), parochial volume1 sermon19: «John i. 48» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890): mais 11 trecho(s) sobre Jo 1 fora do teto.
+- Santo Afonso Maria de Ligório (1696–1787), Novena del santo Natale (OCR): «Jo.i» — https://archive.org/details/bub_gb_MmLpQ4XkXdEC
+- Santo Afonso Maria de Ligório (1696–1787), Novena del santo Natale (OCR): «Jo. i» — https://archive.org/details/bub_gb_MmLpQ4XkXdEC
+- Santo Afonso Maria de Ligório (1696–1787), Novena del santo Natale (OCR): «Jo. 1 4» — https://archive.org/details/bub_gb_MmLpQ4XkXdEC
+- Santo Afonso Maria de Ligório (1696–1787), Novena del santo Natale (OCR): «Jo. I» — https://archive.org/details/bub_gb_MmLpQ4XkXdEC
+- Santo Afonso Maria de Ligório (1696–1787): mais 1 trecho(s) sobre Jo 1 fora do teto.

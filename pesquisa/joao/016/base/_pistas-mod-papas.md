@@ -1,0 +1,127 @@
+# Pistas (mod-papas)
+
+- Redemptor Hominis (4 de março de 1979) (Jo 16, 7 [nota]), só cita — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_04031979_redemptor-hominis.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Jo 16, 21), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Jo 16, 22), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Audiência Geral de 24 de agosto de 2022 - Catequese sobre a Velhice 18. As dores da criação. A história da criatura como mistério de gestação (Jo 16, 21-23), só cita — https://www.vatican.va/content/francesco/pt/audiences/2022/documents/20220824-udienza-generale.html
+- 26 aprile 1989 (Gv 16, 7), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890426.html
+- 17 maggio 1989 (Gv 16, 13), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890517.html
+- 27 settembre 1989 (Gv 16, 13), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890927.html
+- 28 novembre 1990 (Gv 16, 13), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19901128.html
+- 6 febbraio 1991 (Gv 16,13), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910206.html
+- 27 febbraio 1991 (Gv 16, 13), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910227.html
+- 24 aprile 1991 (Gv 16, 13), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910424.html
+- 24 aprile 1991 (Gv 16, 13), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910424.html
+- 3 luglio 1991 (Gv 16, 14), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910703.html
+- 18 de abril de 2001 (Jo 16, 23), só cita — http://www.vatican.va/content/john-paul-ii/pt/audiences/2001/documents/hf_jp-ii_aud_20010418.html
+- 7 gennaio 1987 (Gv 16, 13), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870107.html
+- 19 agosto 1987 (Gv 16, 28), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870819.html
+- 26 ottobre 1988 (Gv 16, 20), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881026.html
+- 19 aprile 1989 (Gv 16, 14), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890419.html
+- Tertio Millennio Adveniente (10 de novembro de 1994) (Jo 16, 28), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1994/documents/hf_jp-ii_apl_19941110_tertio-millennio-adveniente.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Gv 16,12-13), só cita — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Lumen gentium (Gv 16,13), só cita — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Io 16,13), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Redemptoris Missio (7 dicembre 1990) (Gv 16,13), só cita — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Spe salvi (30 novembre 2007) (Gv 16,33), só cita — http://www.vatican.va/content/benedict-xvi/it/encyclicals/documents/hf_ben-xvi_enc_20071130_spe-salvi.html
+- Messaggio di Benedetto XVI per la Quaresima 2011 (Gv 16,22), só cita — http://www.vatican.va/content/benedict-xvi/it/messages/lent/documents/hf_ben-xvi_mes_20101104_lent-2011.html
+- 13 febbraio 1991, Rito penitenziale per l'inizio della Quaresima nella Basilica di Santa Sabina (Gv 16, 8), só cita — http://www.vatican.va/content/john-paul-ii/it/homilies/1991/documents/hf_jp-ii_hom_19910213_ceneri.html
+- Udienza Generale del 24 agosto 2022 - Catechesi sulla Vecchiaia: 18. Le doglie della creazione. La storia della creatura come mistero di gestazione (Gv 16,21-23), só cita — https://www.vatican.va/content/francesco/it/audiences/2022/documents/20220824-udienza-generale.html
+- Santa Messa del Crisma (6 aprile 2023) (Gv 16,13), só cita — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230406-omelia-crisma.html
+- Udienza Generale del 6 novembre 2024 - Ciclo di Catechesi. Lo Spirito e la Sposa. Lo Spirito Santo guida il popolo di Dio incontro a Gesù nostra speranza. 12. “Lo Spirito intercede per noi”. Lo Spirito Santo e la preghiera cristiana (Gv 16,8), só cita — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20241106-udienza-generale.html
+- Udienza Generale dell'11 dicembre 2024 - Ciclo di Catechesi. Lo Spirito e la Sposa. Lo Spirito Santo guida il popolo di Dio incontro a Gesù nostra speranza. 17. Lo Spirito e la Sposa dicono: “Vieni!”. Lo Spirito Santo e la speranza cristiana (Gv 16,13), só cita — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20241211-udienza-generale.html
+- Udienza Generale del 10 aprile 2013 (Gv 16, 33), só cita — https://www.vatican.va/content/francesco/it/audiences/2013/documents/papa-francesco_20130410_udienza-generale.html
+- Santa Messa del Crisma (17 aprile 2014) (Gv 16,22), só cita — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20140417_omelia-crisma.html
+- Santa Messa del Crisma (2 aprile 2015) (Gv 16,33), só cita — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150402_omelia-crisma.html
+- Santa Messa nella Solennità di Pentecoste (24 maggio 2015) (Gv 16,13), só cita — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150524_omelia-pentecoste.html
+- Santa Messa del Crisma (13 aprile 2017) (Gv 16,13), só cita — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170413_omelia-crisma.html
+- Santa Messa per il Giubileo dello Sport (15 giugno 2025) (Gv 16,14-15), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250615-omelia-giubileo-sport.html
+- Presbyterorum ordinis (Io. 16,33), só cita — cache/2corintios/modernos67/vat/sel/vat-ii_decree_19651207_presbyterorum-ordinis_lt.html
+- Mulieris Dignitatem (15 agosto 1988) (Gv 16, 21), só cita — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Mulieris Dignitatem (15 agosto 1988) (Gv 16, 22-23), só cita — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Novo Millennio Ineunte (6 de janeiro de 2001) (Jo 16,13) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/2001/documents/hf_jp-ii_apl_20010106_novo-millennio-ineunte.html
+- 29 luglio 1987 (Gv 16, 28) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870729.html
+- 5 agosto 1987 (Gv 16, 28) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870805.html
+- 5 agosto 1987 (Gv 16, 28) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870805.html
+- 12 agosto 1987 (Gv 16, 7-8) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870812.html
+- 19 agosto 1987 (Gv 16, 7) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870819.html
+- 2 settembre 1987 (Gv 16, 28) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870902.html
+- 2 settembre 1987 (Gv 16, 28) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870902.html
+- 2 settembre 1987 (Gv 16, 28) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870902.html
+- 2 settembre 1987 (Gv 16, 28) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870902.html
+- 9 settembre 1987 (Gv 16, 28) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870909.html
+- 5 ottobre 1988 (Gv 16, 20) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881005.html
+- 30 novembre 1988 (Gv 16, 32) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881130.html
+- 14 dicembre 1988 (Gv 16, 32) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881214.html
+- 5 aprile 1989 (Gv 16, 5) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890405.html
+- 5 aprile 1989 (Gv 16, 28) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890405.html
+- 5 aprile 1989 (Gv 16, 28) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890405.html
+- 5 aprile 1989 (Gv 16, 7) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890405.html
+- 12 aprile 1989 (Gv 16, 28) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890412.html
+- 26 aprile 1989 (Gv 16, 7) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890426.html
+- 26 aprile 1989 (Gv 16, 10) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890426.html
+- 26 aprile 1989 (Gv 16, 8) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890426.html
+- 26 aprile 1989 (Gv 16, 13) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890426.html
+- 26 aprile 1989 (Gv 16, 7) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890426.html
+- 17 maggio 1989 (Gv 16, 13) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890517.html
+- 17 maggio 1989 (Gv 16, 12) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890517.html
+- 17 maggio 1989 (Gv 16, 13) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890517.html
+- 17 maggio 1989 (Gv 16, 13-14) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890517.html
+- 17 maggio 1989 (Gv 16, 13) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890517.html
+- 24 maggio 1989 (Gv 16, 7) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890524.html
+- 24 maggio 1989 (Gv 16, 7) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890524.html
+- 24 maggio 1989 (Gv 16, 8) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890524.html
+- 31 maggio 1989 (Gv 16, 7) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890531.html
+- 5 luglio 1989 (Gv 16, 7) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890705.html
+- 12 luglio 1989 (Gv 16, 7) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890712.html
+- 22 novembre 1989 (Gv 16, 14) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19891122.html
+- 22 novembre 1989 (Gv 16, 13-15) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19891122.html
+- 22 novembre 1989 (Gv 16, 13-14) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19891122.html
+- 13 dicembre 1989 (Gv 16, 14) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19891213.html
+- 21 febbraio 1990 (Gv 16, 8-11) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900221.html
+- 28 marzo 1990 (Gv 16, 13-14) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900328.html
+- 11 aprile 1990 (Gv 16, 20) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900411.html
+- 11 luglio 1990 (Gv 16, 14) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900711.html
+- 26 settembre 1990 (Gv 16, 13) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900926.html
+- 26 settembre 1990 (Gv 16, 8) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900926.html
+- 26 settembre 1990 (Gv 16, 7) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900926.html
+- 31 ottobre 1990 (Gv 16, 8) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19901031.html
+- 7 novembre 1990 (Gv 16, 17) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19901107.html
+- 7 novembre 1990 (Gv 16, 14-15) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19901107.html
+- 21 novembre 1990 (Gv 16, 7) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19901121.html
+- 12 dicembre 1990 (Gv 16, 14) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19901212.html
+- 16 gennaio 1991 (Gv 16, 12-13) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910116.html
+- 27 febbraio 1991 (Gv 16, 14) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910227.html
+- 13 marzo 1991 (Gv 16, 6-8) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910313.html
+- 13 marzo 1991 (Gv 16, 7) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910313.html
+- 13 marzo 1991 (Gv 16, 17) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910313.html
+- 17 aprile 1991 (Gv 16, 14) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910417.html
+- 24 aprile 1991 (Gv 16, 13-14) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910424.html
+- 8 maggio 1991 (Gv 16, 14) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910508.html
+- 19 giugno 1991 (Gv 16, 7) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910619.html
+- 19 giugno 1991 (Gv 16,1) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910619.html
+- 26 giugno 1991 (Gv 16, 5-15) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910626.html
+- 26 giugno 1991 (Gv 16, 8-11) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910626.html
+- Fides et Ratio (14 de setembro de 1998) (Jo 16, 13) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
+- Evangelium Vitae (25 de março de 1995) (Jo 16, 21) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Evangelium Vitae (25 de março de 1995) (Jo 16, 33) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Jo 16, 20) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Jo 16, 22) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Jo 16, 12-13) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Jo 16, 13) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- "Gaudete et exsultate": Exortação Apostólica sobre a chamada à santidade no mundo atual (19 de março de 2018) (Jo 16, 20) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html
+- Redemptor Hominis (4 de março de 1979) (Jo 16, 13 [nota]) — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_04031979_redemptor-hominis.html
+- Lumen gentium (Jo. 16,13) — cache/eclesiastico/modernos/papas/lumen.html
+- Dei verbum (Jo. 16,13) — cache/joao/modernos/papas/vat-ii-dei-verbum.html
+- Presbyterorum ordinis (Jo. 16,33) — cache/levitico/modernos/papas/vat2-po.html
+- 4 giugno 2006: Solennità di Pentecoste (Gv 16,12) — http://www.vatican.va/content/benedict-xvi/it/homilies/2006/documents/hf_ben-xvi_hom_20060604_pentecoste.html
+- 27 maggio 2012: Cappella Papale nella Solennità di Pentecoste (Gv 16,13) — http://www.vatican.va/content/benedict-xvi/it/homilies/2012/documents/hf_ben-xvi_hom_20120527_pentecoste.html
+- Redemptoris Missio (7 dicembre 1990) (Gv 16,13) — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Santa Messa con Ordinazioni sacerdotali (31 maggio 2025) (Gv 16,7) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250531-ordinazioni-presbiterali.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Gv 16,20) — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Gv 16,22) — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Udienza Generale del 15 maggio 2013 (Gv 16,13) — https://www.vatican.va/content/francesco/it/audiences/2013/documents/papa-francesco_20130515_udienza-generale.html
+- Udienza Generale del 15 maggio 2013 (Gv 16,13) — https://www.vatican.va/content/francesco/it/audiences/2013/documents/papa-francesco_20130515_udienza-generale.html
+- Udienza Generale del 12 aprile 2017: La Speranza cristiana - 18. Speranze del mondo e speranza della Croce (cfr Gv 12,24-25) (Gv 16,21) — https://www.vatican.va/content/francesco/it/audiences/2017/documents/papa-francesco_20170412_udienza-generale.html
+- Santa Messa nella Solennità di Pentecoste (24 maggio 2015) (Gv 16,13) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150524_omelia-pentecoste.html
+- Visita del Santo Padre alle zone terremotate della Diocesi di Camerino-Sanseverino Marche: Celebrazione della Santa Messa (Camerino, 16 giugno 2109) (Gv 16,12) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190616_omelia-visita-camerino.html

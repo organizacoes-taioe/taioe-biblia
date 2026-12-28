@@ -1,0 +1,35 @@
+# Liturgia: João 10 nos comuns, santos, defuntos e rituais
+- Autor: Liturgia da Igreja
+- Obra: Lecionário (comuns, defuntos, santoral, rituais, votivas)
+- Passagem: Jo 10; 23 indicação(ões)
+- Edição: tabelas de Felix Just, S.J.
+- Fonte: https://catholic-resources.org/Lectionary/ (tabelas 2002USL)
+- Cobre: indicações de uso
+- Oriental: não
+- Língua: en
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/joao-mod-igreja.py
+- Uso: só base litúrgica
+
+- **1998USL-Solemnities**: 6/23/28 | 172 | Sacred Heart - C | Ezek 34:11-16 | Ps 23:1-3a, 3b-4, 5, 6 | Rom 5:5b-11 | Matt 11:29ab or John 10:14 | Luke 15:3-7
+- **2002USL-Masses-Commons**: 719-724: Common of Pastors | 719: Reading from the OT 1) Exod 32:7-14 2) Deut 10:8-9 3) 1 Sam 16:1b, 6-13a 4) Isa 6:1-8 5) Isa 52:7-10 6) Isa 61:1-3a 7) Jer 1:4-9 8) Ezek 3:17-21 9) Ezek 34:11-16 720: Reading I from the NT during Easter 1) Acts 13:46
+- **2002USL-Masses-Rituals**: 770-774: II. For the Conferral of Holy Orders | 770: 1) Num 3:5-9 2) Num 11:11b-12, 14-17, 24-25a 3) Isa 61:1-3a 4) Jer 1:4-9 | 771: 1) Acts 6:1-7b 2) Acts 8:26-40 3) Acts 10:37-43 4) Acts 20:17-18a, 28-32, 36 5) Rom 12:4-8 6) 2 Cor 4:1-2, 5-7 7) 2 C
+- **2002USL-Masses-Rituals**: 790-795: V. For the Pastoral Care of the Sick and the Dying: 1. Anointing of the Sick | 790: 1) 1 Kgs 19:1-8 2) Job 3:1-3 3) Job 7:1-4, 6-11 4) Job 7:12-21 5) Job 19:23-27a 6) Wis 9:9-11, 13-18 7) Isa 35:1-10 8) Isa 52:13—53:12 9) Isa 61:1-3a | 791: 
+- **2002USL-Masses-Rituals**: 796-800: 2. Viaticum | 796: 1) 1 Kgs 19:4-8 2) Job 19:23-27a | 797: 1) 1 Cor 10:16-17 2) 1 Cor 11:23-26 3) Rev 3:14b, 20-22 4) Rev 22:17, 20-21 | 798: 1) Ps 23:1-3, 4, 5, 6 2) Ps 34:2-3, 4-5, 6-7, 10-11 3) Ps 42:2, 3, 5cde; 43:3, 4, 5 4) Ps 116:12-13
+- **2002USL-Masses-Various**: 827-831: 1. For the Church | 827: 1) Isa 56:1, 6-7 2) Isa 60:1-6 3) Ezek 34:11-16 4) Hos 2:16b, 17b, 21-22 5) Zeph 3:14-18a | 828: 1) Acts 2:42-47 2) 1 Cor 3:9c-11, 16-17 3) 1 Cor 12:3b-7, 12-13 4) Eph 1:3-14 5) Eph 2:19-22 6) 1 Pet 2:4-9 7) Rev 7:2-
+- **2002USL-Masses-Various**: 833-837: 3. For the Election of the Pope or a Bishop | 833: Isa 61:1-3a | 834: 1) Eph 4:11-16 2) Heb 5:1-10 | 835: Ps 89:4-5, 21-22, 25+27 | 836: John 10:11 | 837: 1) John 15:9-17 2) John 17:11b, 17-23
+- **2002USL-Masses-Various**: 843-847: 5. For Priests | 843: 1) Isa 61:1-3a 2) Jer 1:4-9 | 844: 1) 1 Cor 11:23-26 2) 2 Cor 4:1-2, 5-7 3) 2 Cor 5:14-20 4) Eph 4:1-7, 11-13 5) Col 1:24-29 6) 1 Thess 2:2b-8 | 845: 1) Ps 16:1-2a+5, 7-8, 11 2) Ps 19:2-3, 4-5, 6-7 3) Ps 27:1, 4, 5, 8-9
+- **2002USL-Masses-Various**: 867-871: 10. For the Unity of Christians | 867: 1) Deut 30:1-4 2) Ezek 36:24-28 3) Ezek 37:15-19, 21b-22, 26-28 4) Zeph 3:16-20 | 868: 1) 1 Cor 1:10-13 2) Eph 2:19-22 3) Eph 4:1-6 4) Eph 4:30—5:2 5) Phil 2:1-13 6) Col 3:9b-17 7) 1 Tim 2:5-8 8) 1 John
+- **2002USL-Masses-Votives**: 995-1000: The Most Sacred Heart of Jesus | 995: Reading I from the OT 1) Exod 34:4b-6, 8-9 2) Deut 7:6-11 3) Deut 10:12-22 4) Isa 49:13-15 5) Jer 31:1-4 6) Ezek 34:11-16 7) Hos 11:1, 3-4, 8c-9 996: Reading I from the NT during Easter 1) Rev 3:14b, 20
+- **2002USL-Sanctoral**: 514 | Jan. 20 | St. Fabian, pope and martyr | . | Common of Martyrs, or Common of Pastors: For a Pope | 1 Pet 5:1-4 (#722.13) | Ps 40:2+4ab, 7-8a, 8b-9, 10 (#721.3) | x | John 10:14 (#723.5) | John 21:15-17 (#724.12)
+- **2002USL-Sanctoral**: 544 | March 23 | St. Turibius of Mogrovejo, bishop | . | Common of Pastors | 2 Tim 1:13-14; 2:1-3 (#722.11) | Ps 96:1-2a, 2b-3, 7-8a, 10 (#721.5) | x | John 10:14 (#723.5) | Matt 9:35-38 (#724.1)
+- **2002USL-Sanctoral**: 553A | April 23 | St. Adalbert, bishop and martyr | . | Common of Martyrs, or Common of Pastors | 2 Cor 6:4-10 | Ps 31:3cd-4, 6+8ab, 16bc+17 | x | John 17:19 | John 10:11-16
+- **2002USL-Sanctoral**: 558 | April 30 | St. Pius V, pope, religious | . | Common of Pastors: For a Pope | 1 Cor 4:1-5 (#722.3) | Ps 110:1, 2, 3, 4 (#721.7) | x | John 10:14 (#723.5) | John 21:15-17 (#724.12)
+- **2002USL-Sanctoral**: 571 | May 27 | St. Augustine of Canterbury, bishop | . | Common of Pastors: For Missionaries | 1 Thess 2:2b-8 (#722.10) | Ps 96:1-2a, 2b-3, 7-8a, 10 (#721.5) | x | John 10:14 (#723.5) | Matt 9:35-38 (#724.1)
+- **2002USL-Sanctoral**: 577 | June 5 | St. Boniface, bishop and martyr | Mem. | Common of Martyrs, or Common of Pastors: For Missionaries | Acts 26:19-23 (#720.3) | Ps 117:1bc, 2 (#721.8) | x | John 10:14 (#723.5) | John 10:11-16 (#724.10)
+- **2002USL-Sanctoral**: 601B | July 20 | St. Apollinaris, bishop and martyr | . | Common of Martyrs, or Common of Pastors | Ezek 34:11-16 (#719.9) | Ps 23:1-3a, 4, 5, 6 (#721.2) | x | John 10:14 (#723.5) | John 10:11-16 (#724.10)
+- **2002USL-Sanctoral**: 626 | Aug. 21 | St. Pius X, pope | Mem. | Common of Pastors: For a Pope | 1 Thess 2:2b-8 (#722.10) | Ps 89:2-3, 4-5, 21-22, 25+27 (#721.4) | x | John 10:14 (#723.5) | John 21:15-17 (#724.12)
+- **2002USL-Sanctoral**: 645 | Sept. 27 | St. Vincent de Paul, priest | Mem. | Common of Pastors: For Missionaries, or Common of Holy Men and Women: For Those Who Work for the Underprivileged | 1 Cor 1:26-31 (#740.2) | Ps 112:1bc-2, 3-4, 5-7a, 7b-8, 9 (#739.7) | x | John 10:
+- **2002USL-Sanctoral**: 655A | Oct. 11 +Oct. 12 - SJ | St. John XXIII, pope | . | Common of Pastors: For a Pope | Ezek 34:11-16 (#719.9) | Ps 23:1-3a, 4, 5, 6 (#721.2) | x | John 10:14 (#723.5) | John 21:15-17 (#724.12)
+- **2002USL-Sanctoral**: 663A | Oct. 22 | St. John Paul II, pope | . | Common of Pastors: For a Pope | Isa 52:7-10 (#719.5) | Ps 96:1-2a, 2b-3, 7-8a, 10 (#721.5) | x | John 10:14 (#723.5) | John 21:15-17 (#724.12)
+- **2002USL-Sanctoral**: 670 | Nov. 4 +Nov. 5&6 - SJ | St. Charles Borromeo, bishop | Mem. | Common of Pastors | Rom 12:3-13 (#722.1) | Ps 89:2-3, 4-5, 21-22, 25+27 (#721.4) | x | John 10:14 (#723.5) | John 10:11-16 (#724.10)
+- **2002USL-Sanctoral**: 688 | Dec. 7 | St. Ambrose, bishop and doctor of the Church | Mem. | Common of Pastors, or Common of Doctors of the Church | Eph 3:8-12 (#728.4) | Ps 89:2-3, 4-5, 21-22, 25+27 (#721.4) | x | John 10:14 (#723.5) | John 10:11-16 (#724.10)

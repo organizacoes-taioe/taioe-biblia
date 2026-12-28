@@ -1,0 +1,39 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, De civitate Dei, col. 0552 (cc 21364): «Joan. XIII, 26 (nota de Migne)» (v. 26)
+- Augustinus Hipponensis, Epistolae, col. 0322 (cc 7300): «Joan. XIII» (v. 36)
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1875 (cc 21385): «Joan. XIII, 23» (v. 23)
+- Santo Agostinho (354–430): mais 26 lugar(es) que citam ou tratam Jo 13, fora do teto.
+- Ambrosius Mediolanensis, De fide, col. 0672B (cc 21369): «Joan. XIII, 31» (v. 31)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1078C (cc 6956): «Joan. XIII, 18» (v. 18)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1078D (cc 6956): «Joan. XIII, 10» (v. 10)
+- Santo Ambrósio (c. 340–397): mais 22 lugar(es) que citam ou tratam Jo 13, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0501A (cc 7170): «Joan. XIII (nota de Migne)» (v. 12)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0316C (cc 7170): «Joan. XIII (nota de Migne)» (v. 36)
+- Hieronymus Stridonensis, Commentaria in Epistolam ad Ephesios, col. 0490A (cc 7186): «Joan. XIII, 13 (nota de Migne)» (v. 13)
+- São Jerônimo (c. 347–420), fora do comentário: mais 18 lugar(es) que citam ou tratam Jo 13, fora do teto.
+- Gregorius I, Moralia, col. 0614C (cc 21427): «Joan. XIII, 3 (nota de Migne)» (v. 3)
+- Gregorius I, Moralia II, col. 0147B (cc 8054): «Joan. XIII, 35 (nota de Migne)» (v. 35)
+- Gregorius I, Moralia II, col. 0226B (cc 8054): «Joan. XIII, 35 (nota de Migne)» (v. 35)
+- São Gregório Magno (c. 540–604): mais 11 lugar(es) que citam ou tratam Jo 13, fora do teto.
+- Hilarius Pictaviensis, De Trinitate, col. 0427A (cc 6871): «Joan., XIII. 32» (v. 32)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0797B (cc 21450): «Joan. XIII, 4» (v. 4)
+- Hilarius Pictaviensis, De Trinitate, col. 0192B (cc 6871): «Joan. XIII, 23» (v. 23)
+- Santo Hilário de Poitiers (c. 310–367): mais 5 lugar(es) que citam ou tratam Jo 13, fora do teto.
+- Leo I, Epistolae, col. 0608A (cc 7630): «Joan. XIII, 1» (v. 1)
+- Leo I, Sermones, col. 0393C (cc 7631): «Joan. XIII, 1» (v. 1)
+- Leo I, Sermones, col. 0334B (cc 7631): «Joan. XIII, 26» (v. 26)
+- São Leão Magno (m. 461): mais 1 lugar(es) que citam ou tratam Jo 13, fora do teto.
+- Cyprianus Carthaginensis, Epistolae 2, col. 0238B (cc 130): «Joan. XIII, 15» (v. 15)
+- Tertullianus, De baptismo, col. 1213B (cc 44): «Joan., XIII, 6» (v. 6)
+- Tertullianus, Adversus Praxeam, col. 0185C (cc 64): «Joan. XIII, 1» (v. 1)
+- Tertullianus, De baptismo, col. 1214B (cc 44): «Joan., XIII» (v. 16)
+- Tertuliano (c. 160–c. 225): mais 2 lugar(es) que citam ou tratam Jo 13, fora do teto.
+- Bernardus Claraevallensis, In Coena Domini, col. 0273B (cc 11217): «Joan. XIII, 7» (v. 7)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0629A (cc 11257): «Joan. XIII, 34 (nota de Migne)» (v. 34)
+- Bernardus Claraevallensis, Epistolae, col. 0563A (cc 21392): «Joan. XIII, 7» (v. 7)
+- São Bernardo de Claraval (1090–1153): mais 12 lugar(es) que citam ou tratam Jo 13, fora do teto.
+- Joannes Cassianus, Collationes, col. 0509B (cc 7530): «Joan. XIII (nota de Migne)» (v. 27)
+- Joannes Cassianus, Collationes, col. 1004B (cc 7530): «Joan. XIII» (v. 35)
+- Eucherius Lugdunensis, Formulae spiritalis intelligentiae, col. 0758B (cc 7549): «Joan. XIII, 23 (nota de Migne)» (v. 23)
+- Outros Padres latinos (vários): mais 22 lugar(es) que citam ou tratam Jo 13, fora do teto.

@@ -1,0 +1,39 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, De dono perseverantiae, col. 1017 (cc 7494): «Joan. XVI, 12 (nota de Migne)» (v. 12)
+- Augustinus Hipponensis, Contra Maximinum episcopum Arianorum, col. 0764 (cc 7435): «Joan. XVI, 15» (v. 15)
+- Augustinus Hipponensis, De peccatorum meritis et remissione, col. 0182 (cc 7479): «Joan. XVI, 7» (v. 7)
+- Santo Agostinho (354–430): mais 25 lugar(es) que citam ou tratam Jo 16, fora do teto.
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1150B (cc 6956): «Joan. XVI, 21 (nota de Migne)» (v. 21)
+- Ambrosius Mediolanensis, De Spiritu Sancto, col. 0768B (cc 6967): «Joan. XVI, 14» (v. 14)
+- Ambrosius Mediolanensis, De fide, col. 0572A (cc 21369): «Joan. XVI, 28 (nota de Migne)» (v. 28)
+- Santo Ambrósio (c. 340–397): mais 28 lugar(es) que citam ou tratam Jo 16, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0558B (cc 7170): «Joan. XVI, 7 (nota de Migne)» (v. 7)
+- Hieronymus Stridonensis, Contra Joannem Hierosolymitanum, col. 0386A (cc 7152): «Joan. XVI (nota de Migne)» (v. 21)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0400B (cc 7170): «Joan. XVI, 7 (nota de Migne)» (v. 7)
+- São Jerônimo (c. 347–420), fora do comentário: mais 6 lugar(es) que citam ou tratam Jo 16, fora do teto.
+- Gregorius I, Moralia, col. 0855C (cc 21427): «Joan. XVI, 20» (v. 20)
+- Gregorius I, Epistolae, col. 0906C (cc 8064): «Joan. XVI, 33» (v. 33)
+- Gregorius I, Commentarii in librum I Regum, col. 0030D (cc 21352): «Joan. XVI, 20» (v. 20)
+- São Gregório Magno (c. 540–604): mais 14 lugar(es) que citam ou tratam Jo 16, fora do teto.
+- Hilarius Pictaviensis, De Trinitate, col. 0304D (cc 6871): «Joan. XVI, 15» (v. 15)
+- Hilarius Pictaviensis, De Trinitate, col. 0073A (cc 6871): «Joan. XVI, 12» (v. 12)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0708C (cc 21450): «Joan. XVI, 25» (v. 25)
+- Santo Hilário de Poitiers (c. 310–367): mais 14 lugar(es) que citam ou tratam Jo 16, fora do teto.
+- Leo I, Sermones, col. 0407A (cc 7631): «Joan. XVI, 12» (v. 12)
+- Leo I, Epistolae, col. 0699C (cc 7630): «Joan. XVI, 13 (nota de Migne)» (v. 13)
+- Leo I, Sermones, col. 0414C (cc 7631): «Joan. XVI, 15» (v. 15)
+- São Leão Magno (m. 461): mais 2 lugar(es) que citam ou tratam Jo 16, fora do teto.
+- Cyprianus Carthaginensis, De mortalitate, col. 0586A (cc 123): «Joan. XVI, 20» (v. 20)
+- Tertullianus, Adversus Praxeam, col. 0186A (cc 64): «Joan. XVI, 5» (v. 5)
+- Tertullianus, De baptismo, col. 1211B (cc 44): «Joan. XVI»
+- Tertullianus, De idololatria, col. 0679A (cc 46): «Joan., XVI, 20 (nota de Migne)» (v. 20)
+- Tertuliano (c. 160–c. 225): mais 2 lugar(es) que citam ou tratam Jo 16, fora do teto.
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 1140C (cc 11258): «Joan. XVI, 17 (nota de Migne)» (v. 17)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0588B (cc 11257): «Joan, XVI, 20» (v. 20)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0869C (cc 11258): «Joan. XVI, 7» (v. 7)
+- São Bernardo de Claraval (1090–1153): mais 14 lugar(es) que citam ou tratam Jo 16, fora do teto.
+- Beda, Explanatio Apocalypsis, col. 0166B (cc 8490): «Joan. XVI (nota de Migne)» (v. 21)
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0770D (cc 21404): «Joan. XVI, 7» (v. 7)
+- Beda, De templo Salomonis, col. 0762A (cc 8464): «Joan. XVI (nota de Migne)» (v. 25)
+- Outros Padres latinos (vários): mais 46 lugar(es) que citam ou tratam Jo 16, fora do teto.

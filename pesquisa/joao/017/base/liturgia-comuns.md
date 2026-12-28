@@ -1,0 +1,35 @@
+# Liturgia: João 17 nos comuns, santos, defuntos e rituais
+- Autor: Liturgia da Igreja
+- Obra: Lecionário (comuns, defuntos, santoral, rituais, votivas)
+- Passagem: Jo 17; 23 indicação(ões)
+- Edição: tabelas de Felix Just, S.J.
+- Fonte: https://catholic-resources.org/Lectionary/ (tabelas 2002USL)
+- Cobre: indicações de uso
+- Oriental: não
+- Língua: en
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/joao-mod-igreja.py
+- Uso: só base litúrgica
+
+- **2002USL-Masses-Commons**: 713-718: Common of Martyrs | 713: Reading I from the OT 1) 2 Chron 24:18-22 2) 2 Macc 6:18, 21, 24-31 3) 2 Macc 7:1-2, 9-14 4) 2 Macc 7:1, 20-23, 27b-29 5) Wis 3:1-9 6) Sir 51:1-8 714: Reading I from the NT during Easter 1) Acts 7:55-60 2) Rev 7:9-17
+- **2002USL-Masses-Commons**: 737-742: Common of Holy Men and Women | 737: Reading I from the OT 1) Gen 12:1-4a 2) Lev 19:1-2, 17-18 3) Deut 6:3-9 4) Deut 10:8-9 5) 1 Kgs 19:4-9a, 11-15a 6) 1 Kgs 19:16b, 19-21 7) Tob 8:4b-8 (Vulg. 8:5-7) 8) Tob 12:6-14a (Vulg. 12:6-13) 9) Jdt 8:2
+- **2002USL-Masses-Dead**: 1011: Reading I from the OT 1) 2 Macc 12:43-46 2) Job 19:1, 23-27a 3) Wis 3:1-9 or 3:1-6, 9 4) Wis 4:7-15* 5) Isa 25:6a, 7-9 6) Lam 3:17-26 7) Dan 12:1-3 1012: Reading I from the NT during the Season of Easter 1) Acts 10:34-43 or 10:34-36, 42-43 2) R
+- **2002USL-Masses-Marriage**: #801: 1) Gen 1:26-28, 31a 2) Gen 2:18-24 3) Gen 24:48-51, 58-67 4) Tob 7:6-14 5) Tob 8:4b-8 6) Prov 31:10-13, 19-20, 30-31 7) Cant 2:8-10, 14, 16a; 8:6-7a 8) Sir 26:1-4, 13-16 9) Jer 31:31-32a, 33-34a | #802: 1) Rom 8:31b-35, 37-39 2) Rom 12:1-2, 9-1
+- **2002USL-Masses-Rituals**: 770-774: II. For the Conferral of Holy Orders | 770: 1) Num 3:5-9 2) Num 11:11b-12, 14-17, 24-25a 3) Isa 61:1-3a 4) Jer 1:4-9 | 771: 1) Acts 6:1-7b 2) Acts 8:26-40 3) Acts 10:37-43 4) Acts 20:17-18a, 28-32, 36 5) Rom 12:4-8 6) 2 Cor 4:1-2, 5-7 7) 2 C
+- **2002USL-Masses-Rituals**: 801-805: VI. For the Conferral of the Sacrament of Marriage [See also the webpage with Readings for Weddings ] | 801: 1) Gen 1:26-28, 31a 2) Gen 2:18-24 3) Gen 24:48-51, 58-67 4) Tob 7:6-14 5) Tob 8:4b-8 6) Prov 31:10-13, 19-20, 30-31 7) Cant 2:8-10,
+- **2002USL-Masses-Rituals**: 811-815: VIII. For the Consecration of Virgins and Religious Profession | 811: 1) Gen 12:1-4a 2) 1 Sam 3:1-10 3) 1 Kgs 19:4-9a, 11-15a 4) 1 Kgs 19:16b, 19-21 5) Cant 2:8-14 6) Cant 8:6-7 7) Isa 44:1-5 8) Isa 61:9-11 9) Jer 31:31-37 10) Hos 2:16, 21-2
+- **2002USL-Masses-Various**: 827-831: 1. For the Church | 827: 1) Isa 56:1, 6-7 2) Isa 60:1-6 3) Ezek 34:11-16 4) Hos 2:16b, 17b, 21-22 5) Zeph 3:14-18a | 828: 1) Acts 2:42-47 2) 1 Cor 3:9c-11, 16-17 3) 1 Cor 12:3b-7, 12-13 4) Eph 1:3-14 5) Eph 2:19-22 6) 1 Pet 2:4-9 7) Rev 7:2-
+- **2002USL-Masses-Various**: 833-837: 3. For the Election of the Pope or a Bishop | 833: Isa 61:1-3a | 834: 1) Eph 4:11-16 2) Heb 5:1-10 | 835: Ps 89:4-5, 21-22, 25+27 | 836: John 10:11 | 837: 1) John 15:9-17 2) John 17:11b, 17-23
+- **2002USL-Masses-Various**: 867-871: 10. For the Unity of Christians | 867: 1) Deut 30:1-4 2) Ezek 36:24-28 3) Ezek 37:15-19, 21b-22, 26-28 4) Zeph 3:16-20 | 868: 1) 1 Cor 1:10-13 2) Eph 2:19-22 3) Eph 4:1-6 4) Eph 4:30—5:2 5) Phil 2:1-13 6) Col 3:9b-17 7) 1 Tim 2:5-8 8) 1 John
+- **2002USL-Masses-Various**: 872-876: 11. For the Evangelization of Peoples | 872: 1) Isa 2:1-5 2) Isa 56:1, 6-7 3) Isa 60:1-6 4) Jon 3:10—4:11 5) Zech 8:20-23 | 873: 1) Acts 1:3-8 2) Acts 11:19-26 3) Acts 13:46-49 4) Rom 10:9-18 5) Eph 3:2-12 6) 1 Tim 2:1-8 | 874: 1) Ps 19:2-3,
+- **2002USL-Masses-Various**: 877-881: 12. For Persecuted Christians | 877: 1) Esth 4:17b-17e, 17i-17l 2) 1 Macc 2:49-52, 57-64 3) Isa 41:8-10, 13-14 4) Dan 3:25, 34-43 | 878: 1) Acts 4:1-5, 18-21 2) Acts 4:23-31 3) Acts 5:27b-32, 40b-42 4) Phil 1:27-30 5) Heb 12:2-13 6) 1 Pet 1:
+- **2002USL-Masses-Various**: NEW: 947A-E: 26A. For Giving Thanks to God for the Gift of Human Life | 947A: 1) Gen 1:1—2:2 2) 2 Macc 7:1, 20-31 3) Isa 49:1-6 | 947B: 1) Rom 11:33-36 2) Eph 1:3-14 3) Eph 3:14-21 4) Col 1:12-20 5) 1 John 3:11-21 | 947C: 1) Ps 8:4-5, 6-7, 8-9 2) Ps 
+- **2002USL-Masses-Votives**: 995-1000: The Most Sacred Heart of Jesus | 995: Reading I from the OT 1) Exod 34:4b-6, 8-9 2) Deut 7:6-11 3) Deut 10:12-22 4) Isa 49:13-15 5) Jer 31:1-4 6) Ezek 34:11-16 7) Hos 11:1, 3-4, 8c-9 996: Reading I from the NT during Easter 1) Rev 3:14b, 20
+- **2002USL-Sanctoral**: 550 | April 11 | St. Stanislaus, bishop and martyr | Mem. | Common of Martyrs, or Common of Pastors | Rev 12:10-12a (#714.3) | Ps 34:2-3, 4-5, 6-7, 8-9 (#715.2) | x | 2 Cor 1:3b-4 (#717.3) | John 17:11b-19 (#718.7)
+- **2002USL-Sanctoral**: 553A | April 23 | St. Adalbert, bishop and martyr | . | Common of Martyrs, or Common of Pastors | 2 Cor 6:4-10 | Ps 31:3cd-4, 6+8ab, 16bc+17 | x | John 17:19 | John 10:11-16
+- **2002USL-Sanctoral**: 554 | April 24 | St. Fidelis of Sigmaringen, priest and martyr | . | Common of Martyrs, or Common of Pastors | Col 1:24-29 (#722.9) | Ps 34:2-3, 4-5, 6-7, 8-9 (#715.2) | x | John 13:34 (#741.10) | John 17:20-26 (#742.26)
+- **2002USL-Sanctoral**: 570 | May 26 | St. Philip Neri, priest | Mem. | Common of Pastors, or Common of Holy Men and Women: For Religious | Phil 4:4-9 (#740.10) | Ps 34:2-3, 4-5, 6-7, 8-9, 10-11 (#739.5) | x | John 15:9b, 5b (#741.13) | John 17:20-26 (#742.26)
+- **2002USL-Sanctoral**: 575 | June 2 | Sts. Marcellinus and Peter, martyrs | . | Common of Martyrs | 2 Cor 6:4-10 (#716.4) | Ps 124:2-3, 4-5, 7cd-8 (#715.3) | x | 2 Cor 1:3b-4a (#717.3) | John 17:11b-19 (#718.7)
+- **2002USL-Sanctoral**: 589 | June 28 | St. Irenaeus, bishop and martyr, and doctor of the Church ( as of 1/21/22 ) | Mem. | Common of Martyrs, or Common of Doctors of the Church | 2 Tim 2:22b-26 | Ps 37:3-4, 5-6, 30-31 (#727.2) | x | John 15:9b, 5b (#741.13) | John 17:20-2
+- **2002USL-Sanctoral**: 625 | Aug. 20 | St. Bernard, abbot and doctor of the Church | Mem. | Common of Doctors of the Church, or Common of Holy Men and Women: For Religious | Sir 15:1-6 (#725.3) | Ps 119:9, 10, 11, 12, 13, 14 (#727.3) | x | John 15:9b, 5b (#741.13) | John 1
+- **2002USL-Sanctoral**: 640 | Sept. 16 | St. Cornelius, pope and martyr, and St. Cyprian, bishop and martyr | Mem. | Common of Martyrs, or Common of Pastors | 2 Cor 4:7-15 (#716.3) | Ps 126:1bc-2ab, 2cd-3, 4-5, 6 (#715.4) | x | 2 Cor 1:3b-4a (#717.3) | John 17:11b-19 (#718.
+- **2002USL-Sanctoral**: 674 | Nov. 12 | St. Josaphat, bishop and martyr | Mem. | Common of Martyrs, or Common of Pastors | Eph 4:1-7, 11-13 (#722.8) | Ps 1:1-2, 3, 4+6 (#739.1) | x | John 15:9b, 5b (#741.13) | John 17:20-26 (#742.26)
