@@ -1,0 +1,35 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1056 (cc 21385): frase «accedens ad servitutem dei»
+- Augustinus Hipponensis, In Joannis evangelium tractatus CXXIV, col. 1441 (cc 7323): frase «vae duplici corde»
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0717 (cc 7329): texto do livro citado: «et prepara animam tuam ad»
+- Augustinus Hipponensis, Epistolae, col. 0941 (cc 7300): texto do livro citado: «omne quod tibi applicitum fuerit»
+- Augustinus Hipponensis, Epistulae 185-270 [CSEL], col. 321 (cc 14954): texto do livro citado: «omne quod tibi applicitum fuerit»
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1541 (cc 21385): texto do livro citado: «in dolore sustine et in»
+- Augustinus Hipponensis, De Genesi contra Manichaeos, col. 0214 (cc 7303): texto do livro citado: «quoniam in igne probatur aurum»
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 1023 (cc 7329): citação «Eccli. II, 1», SÓ pela sigla (texto não confere)
+- Augustinus Hipponensis, Epistulae 185-270 [CSEL], col. 590 (cc 14954): citação «Eccli. 2, 3», SÓ pela sigla (texto não confere)
+- Augustinus Hipponensis, Epistulae 185-270 [CSEL], col. 321 (cc 14954): citação «Eccli. 2. 4», SÓ pela sigla (texto não confere)
+- Santo Agostinho (354–430): mais 4 passagem(ns) sobre Eclo 2 fora do teto (rodar o script sem teto).
+- Caesarius Arelatensis, Epistolae, col. 1129C (cc 7847): frase «accedens ad servitutem dei»
+- Caesarius Arelatensis, Sermo ad sanctimoniales, col. 1122B (cc 7851): frase «accedens ad servitutem dei»
+- Caesarius Arelatensis, Appendix, col. 1154D (cc 7846): frase «accedens ad servitutem dei»
+- Caesarius Arelatensis, Regula ad monachos, col. 1103B (cc 7849): frase «accedens ad servitutem dei»
+- Beda, Homiliae, col. 0183B (cc 8509): frase «accedens ad servitutem dei»
+- Beda, Homiliae, col. 0358A (cc 8509): frase «accedens ad servitutem dei»
+- Fulgentius Ruspensis, Epistolae, col. 0308C (cc 7809): frase «vae duplici corde»
+- Fulgentius Ruspensis, Epistolae, col. 0323C (cc 7809): texto do livro citado: «quis sperauit in domino et»
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0875D (cc 21404): texto do livro citado: «quis sperauit in domino et»
+- Beda, Allegorica expositio in Parabolas Salomonis, col. 0977D (cc 8458): texto do livro citado: «peccatori terram ingredienti duabus uiis»
+- Padres latinos e escritores antigos (vários): mais 3 passagem(ns) sobre Eclo 2 fora do teto (rodar o script sem teto).
+- Godefridus Admontensis, Homiliae dominicales, col. 0212A (cc 11042): citação «Eccli. II, 1», confirmada pelo texto
+- Godefridus Admontensis, Homiliae festivales, col. 0948D (cc 11043): citação «Eccli. II, 1», confirmada pelo texto
+- Hugo de Folieto, De claustro animae, col. 1022A (cc 11070): citação «Eccli. II», confirmada pelo texto
+- Auctor incertus, De statu virtutum, col. 0808A (cc 11288): citação «Eccli. I, 11», confirmada pelo texto
+- Gerhohus Reicherspergensis, Commentarius aureus in Psalmos et cantica ferialia, col. 1753A (cc 11469): citação «Eccli. II, 1», confirmada pelo texto
+- Aelredus Rievallensis, Sermones de tempore, col. 0294D (cc 11501): citação «Eccli. II», confirmada pelo texto
+- Aelredus Rievallensis, Sermones de tempore, col. 0331D (cc 11501): citação «Eccli. II», confirmada pelo texto
+- Richardus S. Victoris, De eruditione hominis interioris, col. 1349A (cc 11535): citação «Eccle. II», confirmada pelo texto
+- Petrus Pictaviensis, Sententiae, col. 1047A (cc 11777): citação «Eccli. II», confirmada pelo texto
+- Bruno Astensis, Expositio in Apocalypsim, col. 0673C (cc 10813): citação «Eccli. II, 1», confirmada pelo texto
+- Autores latinos medievais (vários): mais 100 passagem(ns) sobre Eclo 2 fora do teto (rodar o script sem teto).

@@ -1,0 +1,3 @@
+# Pistas (gregos-citacoes)
+
+- São João Crisóstomo (c. 349–407; obras atribuídas: conferir): mais 6 passagem(ns) que citam Eclo 2, fora do teto de 12: Ad populum Antiochenum, ~col. 49.28 da PG; arquivo crisx-Ad-populum-Antiochenum; Ad populum Antiochenum, ~col. 49.184 da PG; arquivo crisx-Ad-populum-Antiochenum; Expositiones in Psalmos, ~col. 55.144 da PG; arquivo crisx-Expositiones-in-Psalmos; Expositiones in Psalmos, ~col. 55.331 da PG; arquivo crisx-Expositiones-in-Psalmos; In epistulam ad Ephesios (homiliae 124), ~col. 62.129 da PG; arquivo crisx-In-epistulam-ad-Ephesios; Expositiones in Psalmos, ~col. 27.476 da PG; arquivo g-expositiones-in-psalmos

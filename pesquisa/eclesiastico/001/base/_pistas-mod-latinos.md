@@ -1,0 +1,21 @@
+# Pistas (mod-latinos)
+
+- Beda, Homiliae, col. 0041C (cc 8509): frase «omnis sapientia a domino deo est»
+- Fulgentius Ruspensis, Instrumenta fidei, col. 0819B (cc 7810): citação «Eccli. I, 4», SÓ pela sigla (texto não confere)
+- Bruno Astensis, Sententiae, col. 0911D (cc 10815): citação «Eccli. I, 1», confirmada pelo texto
+- Bruno Astensis, Expositio in Pentateuchum, col. 0306D (cc 21403): citação «Eccli. I, 1», confirmada pelo texto
+- Rabanus Maurus, De magicis artibus, col. 1097A (cc 8912): citação «Eccli. I», confirmada pelo texto
+- Rabanus Maurus, De universo, col. 0425C (cc 8922): citação «Sir. I», confirmada pelo texto
+- Hildebertus Cenomanensis, Sermones, col. 0596D (cc 10940): citação «Eccli. I, 5», confirmada pelo texto
+- Gillebertus de Hoilandia, Sermones in Canticum Salomonis, col. 0195B (cc 11316): citação «Eccli. I, 5», confirmada pelo texto
+- Richardus S. Victoris, De eruditione hominis interioris, col. 1252C (cc 11535): citação «Eccle. I», confirmada pelo texto
+- Innocentius III, Sermones de sanctis, col. 0591B (cc 11835): citação «Eccle. I», confirmada pelo texto
+- Paschasius Radbertus, Expositio in Matthaeum, col. 0824C (cc 9114): citação «Eccle. I, 4», confirmada pelo texto
+- Carolus Magnus, De imaginibus, col. 1118C (cc 8629): citação «Eccli. I», confirmada pelo texto
+- Autores latinos medievais (vários): mais 84 passagem(ns) sobre Eclo 1 fora do teto (rodar o script sem teto).
+- Vigilius Tapsensis, Contra Marivadum Arianum (cc 7736, col. 0367C): texto do livro citado: «sapientiam dei precedentem omnia quis» — só pista (fora da comunhão; não vai ao site)
+- Vigilius Tapsensis, Contra Marivadum Arianum (cc 7736, col. 0412D): texto do livro citado: «altissimus creator omnipotens rex potens» — só pista (fora da comunhão; não vai ao site)
+- Vigilius Tapsensis, Contra Marivadum Arianum (cc 7736, col. 0416D): texto do livro citado: «fons sapientie uerbum dei in» — só pista (fora da comunhão; não vai ao site)
+- Vigilius Tapsensis, Contra Marivadum Arianum (cc 7736, col. 0426B): texto do livro citado: «et uidit et dinumerauit et» — só pista (fora da comunhão; não vai ao site)
+- Vigilius Tapsensis, Contra Marivadum Arianum (cc 7736, col. 0428A): texto do livro citado: «uidit et dinumerauit et mensus» — só pista (fora da comunhão; não vai ao site)
+- Vigilius Tapsensis, Dialogus contra Arianos (cc 7741, col. 0177A): citação «Eccli. I, 9», confirmada pelo texto — só pista (fora da comunhão; não vai ao site)

@@ -1,0 +1,25 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Epistolae, col. 0922 (cc 7300): texto do livro citado: «mare et a flumine usque»
+- Augustinus Hipponensis, Contra Cresconium grammaticum Donatistam, col. 0535 (cc 7457): texto do livro citado: «mare et a flumine usque»
+- Augustinus Hipponensis, Contra Gaudentium, col. 0717 (cc 7458): texto do livro citado: «mare et a flumine usque»
+- Augustinus Hipponensis, Contra Gaudentium, col. 0733 (cc 7458): texto do livro citado: «mare et a flumine usque»
+- Augustinus Hipponensis, Contra Litteras Petiliani, col. 0252 (cc 7459): texto do livro citado: «mare et a flumine usque»
+- Augustinus Hipponensis, Contra Litteras Petiliani, col. 0303 (cc 7459): texto do livro citado: «mare et a flumine usque»
+- Augustinus Hipponensis, Contra Litteras Petiliani, col. 0380 (cc 7459): texto do livro citado: «mare et a flumine usque»
+- Augustinus Hipponensis, Epistola ad Catholicos sive De unitate ecclesiae, col. 0406 (cc 7464): texto do livro citado: «mare et a flumine usque»
+- Augustinus Hipponensis, Sermones 1, col. 0959 (cc 7504): texto do livro citado: «mare et a flumine usque»
+- Augustinus Hipponensis, Epistulae 185-270 [CSEL], col. 4 (cc 14954): texto do livro citado: «mare et a flumine usque»
+- Santo Agostinho (354–430): mais 4 passagem(ns) sobre Eclo 44 fora do teto (rodar o script sem teto).
+- Auctor incertus (Hieronymus Stridonensis?), Liber comitis, col. 0521B (cc 7260): frase «laudemus viros gloriosos»
+- Alcuinus, Epistolae, col. 0447B (cc 8679): frase «ecce sacerdos magnus, qui in diebus suis placuit»
+- Rabanus Maurus, Homiliae, col. 0184B (cc 8913): frase «ecce sacerdos magnus qui in diebus suis placuit»
+- Ivo Carnotensis, Sermones, col. 0597D (cc 10744): frase «ecce sacerdos magnus qui in diebus suis placuit»
+- Auctor incertus, Instructio sacerdotis, col. 0776A (cc 11300): frase «ecce sacerdos magnus, qui in diebus suis placuit»
+- Rupertus Tuitiensis, De glorificatione Trinitatis, col. 0053C (cc 10884): texto do livro citado: «uiros gloriosos et parentes nostros»
+- Rupertus Tuitiensis, De Trinitate et operibus ejus, col. 1154B (cc 10873): texto do livro citado: «cum semine eorum permanent bona»
+- Innocentius III, Sermones de sanctis, col. 0513 (cc 11835): texto do livro citado: «iustus et in tempore iracundie»
+- Innocentius III, Sermones de sanctis, col. 0497 (cc 11835): texto do livro citado: «mare et a flumine usque»
+- Gerhohus Reicherspergensis, De gloria et honore Filii hominis, col. 1077D (cc 11475): texto do livro citado: «non est inuentus similis illi»
+- Autores latinos medievais (vários): mais 59 passagem(ns) sobre Eclo 44 fora do teto (rodar o script sem teto).
+- Vigilius Tapsensis, Contra Marivadum Arianum (cc 7736, col. 0376A): texto do livro citado: «mare et a flumine usque» — só pista (fora da comunhão; não vai ao site)

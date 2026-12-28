@@ -1,0 +1,27 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Sermones de Scripturis, col. 0241 (cc 7334): frase «ne tardes converti»
+- Augustinus Hipponensis, Sermones de Scripturis, col. 0245 (cc 7334): frase «ne tardes converti»
+- Augustinus Hipponensis, Sermones de Scripturis, col. 0246 (cc 7334): frase «ne tardes converti»
+- Augustinus Hipponensis, Sermones 1, col. 0969 (cc 7504): frase «ne tardes converti»
+- Augustinus Hipponensis, Sermones 1, col. 0969 (cc 7504): frase «ne tardes converti»
+- Augustinus Hipponensis, Epistulae 185-270 [CSEL], col. 434 (cc 14954): frase «ne tardes conuerti»
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1330 (cc 21385): frase «non tardes converti»
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1877 (cc 21385): frase «ne tardes converti»
+- Augustinus Hipponensis, Sermones de Scripturis, col. 0141 (cc 7334): texto do livro citado: «in diem subito enim ueniet»
+- Augustinus Hipponensis, In Joannis evangelium tractatus CXXIV, col. 1559 (cc 7323): texto do livro citado: «esto mansuetus ad audiendum uerbum»
+- Santo Agostinho (354–430): mais 7 passagem(ns) sobre Eclo 5 fora do teto (rodar o script sem teto).
+- Fulgentius Ruspensis, De remissione peccatorum, col. 0568D (cc 7807): texto do livro citado: «et in tempore uindicte disperdet»
+- Alcuinus, De virtutibus et vitiis, col. 0623B (cc 8703): citação «Eccli. V, 8», confirmada pelo texto
+- Alcuinus, Epistolae, col. 0262D (cc 8679): citação «Eccle. V, 1», confirmada pelo texto
+- Radulfus Ardens, Homiliae, col. 1811C (cc 10558): citação «Eccli. V» (nota de Migne), confirmada pelo texto
+- Garnerius Lingonensis, Sermones, col. 0694B (cc 11690): citação «Eccli. V» (nota de Migne), confirmada pelo texto
+- Rupertus Tuitiensis, De Trinitate et operibus ejus, col. 0345D (cc 10873): citação «Eccle. V» (nota de Migne), confirmada pelo texto
+- Bruno Astensis, Homiliae, col. 0836C (cc 21411): citação «Eccli. V, 8» (nota de Migne), confirmada pelo texto
+- Hildebertus Cenomanensis, Sermones, col. 0484C (cc 10940): citação «Eccli. V, 25» (nota de Migne), confirmada pelo texto
+- Auctor incertus, Breviarium, col. 0530C (cc 8228): frase «non tardes converti»
+- Jonas Aurelianus, De institutione laicali, col. 0136B (cc 8874): frase «ne tardes converti»
+- Rabanus Maurus, Homiliae, col. 0104A (cc 8913): frase «ne tardes converti»
+- Autores latinos medievais (vários): mais 26 passagem(ns) sobre Eclo 5 fora do teto (rodar o script sem teto).
+- Vigilius Tapsensis, Contra Marivadum Arianum (cc 7736, col. 0387D): texto do livro citado: «ne dixeris peccaui et quid» — só pista (fora da comunhão; não vai ao site)
+- Vigilius Tapsensis, Contra Marivadum Arianum (cc 7736, col. 0423A): citação «Eccli. V, 6», SÓ pela sigla (texto não confere) — só pista (fora da comunhão; não vai ao site)

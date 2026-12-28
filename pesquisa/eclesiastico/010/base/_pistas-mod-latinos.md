@@ -1,0 +1,30 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Liber imperfectus de Genesi ad litteram, col. 0223 (cc 7310): frase «quid superbit terra»
+- Augustinus Hipponensis, In Joannis evangelium tractatus CXXIV, col. 1604 (cc 7323): frase «quid superbit terra»
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0069 (cc 7329): frase «quid superbit terra»
+- Augustinus Hipponensis, Sermones de Scripturis, col. 0590 (cc 7334): frase «quid superbit terra»
+- Augustinus Hipponensis, De natura et gratia, col. 0275 (cc 7477): frase «quid superbit terra»
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1055 (cc 21385): frase «quid superbit terra»
+- Augustinus Hipponensis, Epistolae, col. 0568 (cc 7300): frase «initium superbiae hominis»
+- Augustinus Hipponensis, In Joannis evangelium tractatus CXXIV, col. 1603 (cc 7323): frase «initium superbiae hominis»
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0100 (cc 7329): frase «initium superbiae hominis»
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0156 (cc 7329): frase «initium superbiae hominis»
+- Santo Agostinho (354–430): mais 16 passagem(ns) sobre Eclo 10 fora do teto (rodar o script sem teto).
+- Fulgentius Ruspensis, Sermones, col. 0749C (cc 7816): frase «quid superbit terra»
+- Beda, Homiliae, col. 0019C (cc 8509): frase «initium omnis peccati superbia»
+- Rufinus episcopus, De bono pacis, col. 1617B (cc 10381): texto do livro citado: «regnum a gente in gentem»
+- Fulgentius Ruspensis, Epistolae, col. 0340B (cc 7809): texto do livro citado: «in uita sua proiecit intima»
+- Fulgentius Ruspensis, Epistolae, col. 0479B (cc 7809): texto do livro citado: «in uita sua proiecit intima»
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0256B (cc 21404): citação «Eccli. X, 15», SÓ pela sigla (texto não confere)
+- Remigius Antissiodorensis, Enarrationes in Psalmos, col. 0351D (cc 9349): citação «Eccli. X», confirmada pelo texto
+- Petrus Damianus, Contra philargyriam et cupiditatem munerum, col. 0533C (cc 10072): citação «Eccli. X», confirmada pelo texto
+- Petrus Damianus, De fluxa gloria mundi et despectione saeculi, col. 0818D (cc 10089): citação «Eccli. X», confirmada pelo texto
+- Rupertus Tuitiensis, Commentaria in duodecim prophetas minores, col. 0366B (cc 10877): citação «Eccli. X», confirmada pelo texto
+- Hildebertus Cenomanensis, Sermones, col. 0844C (cc 10940): citação «Eccli. X, 9», confirmada pelo texto
+- Adamus Scotus, De ordine habitu et professione canonicorum ordinis Praemonstratensis, col. 0522C (cc 11568): citação «Eccli. X, 9», confirmada pelo texto
+- Petrus Comestor, Sermones, col. 1753A (cc 11576): citação «Eccli. X», confirmada pelo texto
+- Petrus Cellensis, De panibus, col. 0958A (cc 11621): citação «Eccli. X, 9», confirmada pelo texto
+- Innocentius III, De contemptu mundi, col. 0717C (cc 11822): citação «Eccli. X», confirmada pelo texto
+- Guerricus Igniacensis, Sermones per annum, col. 0079B (cc 21443): citação «Eccli. X, 9», confirmada pelo texto
+- Autores latinos medievais (vários): mais 107 passagem(ns) sobre Eclo 10 fora do teto (rodar o script sem teto).
