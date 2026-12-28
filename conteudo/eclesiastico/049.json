@@ -1,0 +1,44 @@
+{
+ "livro": "eclesiastico",
+ "cap": 49,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Josias", "de": 1},
+  {"id": "2", "titulo": "A ruína de Judá e os profetas", "de": 5},
+  {"id": "3", "titulo": "Zorobabel, Jesua e Neemias", "de": 13},
+  {"id": "4", "titulo": "Os primeiros patriarcas", "de": 16}
+ ],
+ "texto": [
+  {"s": "Josias"},
+  {"v": 1, "l": ["A memória de Josias é como uma mistura de incenso", "preparada pela arte do perfumista;"]},
+  {"v": 2, "l": ["a sua lembrança é doce como o mel em toda boca", "e como a música num banquete com vinho."]},
+  {"v": 3, "l": ["Ele foi guiado por Deus na conversão do povo", "e eliminou as abominações da impiedade;"], "np": 1},
+  {"v": 4, "l": ["dirigiu o seu coração para o Senhor", "e nos dias dos pecadores fortaleceu a piedade."]},
+  {"s": "A ruína de Judá e os profetas"},
+  {"v": 5, "l": ["Exceto Davi, Ezequias e Josias,", "todos cometeram pecado;"]},
+  {"v": 6, "l": ["pois os reis de Judá abandonaram a lei do Altíssimo", "e desprezaram o temor de Deus;"], "np": 1},
+  {"v": 7, "l": ["entregaram o seu reino a outros", "e a sua glória a uma nação estrangeira;"]},
+  {"v": 8, "l": ["incendiaram a cidade escolhida do santuário", "e deixaram desertas as suas ruas, como anunciara Jeremias."]},
+  {"v": 9, "l": ["Pois o maltrataram,", "a ele que desde o ventre materno fora consagrado profeta", "para destruir, arrancar e arruinar,", "e depois construir, plantar e renovar."]},
+  {"v": 10, "l": ["Ezequiel teve a visão da glória", "que Deus lhe mostrou sobre o carro dos querubins."], "np": 1},
+  {"v": 11, "l": ["Também fez menção dos inimigos, na imagem da tempestade,", "e anunciou o bem para os que seguiram os caminhos retos."]},
+  {"v": 12, "l": ["E que os ossos dos doze profetas refloresçam do lugar onde estão,", "pois eles fortaleceram Jacó", "e o resgataram pela fé cheia de força."], "np": 1},
+  {"s": "Zorobabel, Jesua e Neemias"},
+  {"v": 13, "l": ["Como exaltaremos Zorobabel?", "Pois ele é como um sinete na mão direita;"]},
+  {"v": 14, "l": ["e também Jesua, filho de Josedec.", "Nos seus dias reconstruíram a casa", "e levantaram ao Senhor o templo santo,", "destinado a uma glória eterna."]},
+  {"v": 15, "l": ["E Neemias, cuja memória é duradoura,", "que reergueu para nós os muros derrubados", "e restabeleceu as portas e as trancas,", "e reconstruiu as nossas casas."], "np": 1},
+  {"s": "Os primeiros patriarcas"},
+  {"v": 16, "l": ["Ninguém foi criado na terra como Henoc,", "pois também ele foi arrebatado da terra."]},
+  {"v": 17, "l": ["Nem nasceu um homem como José,", "chefe dos irmãos e sustentáculo do povo;"], "np": 1},
+  {"v": 18, "l": ["os seus ossos foram visitados", "e depois da morte profetizaram."]},
+  {"v": 19, "l": ["Set e Sem foram glorificados entre os homens,", "mas acima de todo vivente, na origem, está Adão."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 12, "apos": "profetas", "texto": "Os autores dos doze livros proféticos mais breves, de Oseias a Malaquias.", "origem": "projeto antigo, revista: mais simples"},
+  {"id": "n02", "v": 13, "apos": "sinete", "texto": "O anel com que o rei selava os documentos. Deus chama assim a Zorobabel em Ageu 2,23.", "origem": "projeto antigo, revista: costume antigo"},
+  {"id": "n03", "v": 14, "apos": "casa", "texto": "O Templo, reconstruído depois do exílio por Zorobabel, o governador, e Jesua, o sumo sacerdote.", "origem": "nova: lembra quem são"},
+  {"id": "n04", "v": 18, "apos": "visitados", "texto": "Os ossos de José foram levados do Egito para a terra prometida (Gênesis 50,24-25; Êxodo 13,19).", "origem": "projeto antigo, revista: conta o episódio"}
+ ],
+ "comentarios": {}
+}

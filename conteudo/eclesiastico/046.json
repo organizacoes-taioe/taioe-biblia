@@ -1,0 +1,48 @@
+{
+ "livro": "eclesiastico",
+ "cap": 46,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Josué e Caleb", "de": 1},
+  {"id": "2", "titulo": "Os juízes", "de": 13},
+  {"id": "3", "titulo": "Samuel", "de": 16}
+ ],
+ "texto": [
+  {"s": "Josué e Caleb"},
+  {"v": 1, "l": ["Valente na guerra foi Josué, filho de Num,", "sucessor de Moisés no ofício profético;", "ele foi, conforme o seu nome,"]},
+  {"v": 2, "l": ["grande para a salvação dos eleitos de Deus,", "para castigar os inimigos que se levantavam", "e dar a Israel a sua herança."]},
+  {"v": 3, "l": ["Que glória alcançou quando levantou as mãos", "e estendeu a espada contra a cidade!"], "np": 1},
+  {"v": 4, "l": ["Quem pôde resistir diante dele?", "Pois ele conduziu as guerras do Senhor."]},
+  {"v": 5, "l": ["Não foi pela sua mão que o sol se deteve,", "e um dia se tornou como dois?"], "np": 1},
+  {"v": 6, "l": ["Invocou o Altíssimo poderoso", "quando os inimigos o atacavam de todos os lados,", "e o grande Senhor o atendeu", "com pedras de granizo de enorme força."]},
+  {"v": 7, "l": ["Lançou-se contra a nação inimiga", "e na descida destruiu os adversários,"], "np": 1},
+  {"v": 8, "l": ["para que as nações conhecessem a força das suas armas", "e soubessem que lutavam contra Deus;", "pois ele seguiu sempre o Poderoso."]},
+  {"v": 9, "l": ["E nos dias de Moisés mostrou a sua piedade,", "ele e Caleb, filho de Jefoné,", "ao resistir à assembleia,", "impedir o povo de pecar", "e fazer calar a murmuração maldosa."], "np": 1},
+  {"v": 10, "l": ["Por isso só eles dois foram poupados", "entre os seiscentos mil homens de infantaria,", "para introduzir o povo na herança,", "na terra que mana leite e mel."]},
+  {"v": 11, "l": ["O Senhor deu força a Caleb,", "e ela lhe durou até a velhice,", "para que subisse às alturas da terra;", "e a sua descendência obteve a herança,"], "np": 1},
+  {"v": 12, "l": ["para que todos os filhos de Israel vissem", "que é bom seguir o Senhor."]},
+  {"s": "Os juízes"},
+  {"v": 13, "l": ["E os juízes, cada um com o seu nome,", "cujo coração não se corrompeu", "e que não se afastaram do Senhor:"]},
+  {"v": 14, "l": ["que a sua memória seja abençoada,", "e os seus ossos refloresçam do lugar onde estão,"]},
+  {"v": 15, "l": ["e que o seu nome se renove", "nos filhos desses homens santos."]},
+  {"s": "Samuel"},
+  {"v": 16, "l": ["Amado pelo seu Senhor, Samuel,", "profeta do Senhor, instituiu a realeza", "e ungiu os chefes do seu povo."]},
+  {"v": 17, "l": ["Julgou a assembleia segundo a lei do Senhor,", "e Deus visitou Jacó;", "pela sua fidelidade se mostrou verdadeiro profeta,"]},
+  {"v": 18, "l": ["e pelas suas palavras foi reconhecido como vidente digno de fé."]},
+  {"v": 19, "l": ["Invocou o Senhor todo-poderoso", "quando os inimigos o atacavam de todos os lados,", "e ofereceu um cordeiro de leite."], "np": 1},
+  {"v": 20, "l": ["E o Senhor trovejou do céu", "e com grande estrondo fez ouvir a sua voz;"]},
+  {"v": 21, "l": ["esmagou os chefes dos tírios", "e todos os príncipes dos filisteus."]},
+  {"v": 22, "l": ["E, antes do tempo do seu sono eterno,", "deu testemunho diante do Senhor e do seu ungido:", "Não recebi de ninguém dinheiro,", "nem sequer um par de sandálias;", "e ninguém o acusou."], "np": 1},
+  {"v": 23, "l": ["E, depois de morto, ainda profetizou:", "anunciou ao rei o fim da sua vida", "e ergueu a voz da terra em profecia", "para apagar a impiedade do povo."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "nome", "texto": "Josué quer dizer «o Senhor salva»; é, em hebraico, o mesmo nome de Jesus.", "origem": "projeto antigo, revista: sem ela não se entende «conforme o seu nome»"},
+  {"id": "n02", "v": 3, "apos": "cidade", "texto": "A cidade de Hai (Josué 8,18-26).", "origem": "projeto antigo, revista: diz a cidade"},
+  {"id": "n03", "v": 5, "apos": "dois", "texto": "Na batalha de Gabaon (Josué 10,10-14).", "origem": "projeto antigo, revista: conta o episódio, junto com a da descida"},
+  {"id": "n04", "v": 9, "apos": "maldosa", "texto": "Quando os exploradores desanimaram o povo diante da terra prometida (Números 14,6-10).", "origem": "projeto antigo, revista: conta o episódio"},
+  {"id": "n05", "v": 22, "apos": "ungido", "texto": "O rei Saul (1 Samuel 12,3-5).", "origem": "projeto antigo, revista: só quem é"},
+  {"id": "n06", "v": 23, "apos": "profetizou", "texto": "Samuel, já morto, falou a Saul na casa da necromante de En-Dor (1 Samuel 28,7-19).", "origem": "projeto antigo, revista: conta o episódio"}
+ ],
+ "comentarios": {}
+}
