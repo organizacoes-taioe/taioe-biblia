@@ -1,0 +1,3 @@
+# Pistas (gregos-citacoes)
+
+- São João Damasceno (atribuído): Sacra parallela (florilégio): 4 trecho(s) que só encadeiam citações de Is 57, sem explicar: Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1349 (dam-Sacra-parallela); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1349 (dam-Sacra-parallela-recensiones-secundum-alphabeti); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1356 (dam-Sacra-parallela-recensiones-secundum-alphabeti); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 96.313 (dam-Sacra-parallela-recensiones-secundum-alphabeti)

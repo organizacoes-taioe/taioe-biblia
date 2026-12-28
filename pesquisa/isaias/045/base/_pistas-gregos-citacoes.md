@@ -1,0 +1,7 @@
+# Pistas (gregos-citacoes)
+
+- Clemente de Alexandria (c. 150–c. 215): 1 trecho(s) que só encadeiam citações de Is 45, sem explicar: Protrepticus, ~col. ? (clem-alex-Protrepticus)
+- Santo Epifânio de Salamina (c. 315–403): 2 trecho(s) que só encadeiam citações de Is 45, sem explicar: Testimonia ex divinis et sacris scripturis, ~col. ? (epif-Testimonia-ex-divinis-et-sacris-scripturis)
+- São Cirilo de Alexandria (c. 376–444): 3 trecho(s) que só encadeiam citações de Is 45, sem explicar: Commentarius in xii prophetas minores, ~col. ? (cir-Commentarius-in-xii-prophetas-minores); Glaphyra in Pentateuchum, ~col. 69.92 (cirilo-glaphyra); Glaphyra in Pentateuchum, ~col. 69.93 (cirilo-glaphyra)
+- São Gregório de Nissa (c. 335–395): 1 trecho(s) que só encadeiam citações de Is 45, sem explicar: Testimonia adversus Judaeos, ~col. 46.208 (nissa-Testimonia-adversus-Judaeos)
+- São João Damasceno (atribuído): Sacra parallela (florilégio): 4 trecho(s) que só encadeiam citações de Is 45, sem explicar: Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1076 (dam-Sacra-parallela-recensiones-secundum-alphabeti); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1093 (dam-Sacra-parallela-recensiones-secundum-alphabeti); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1349 (dam-Sacra-parallela); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1349 (dam-Sacra-parallela-recensiones-secundum-alphabeti)

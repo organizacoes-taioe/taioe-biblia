@@ -1,0 +1,6 @@
+# Pistas (gregos-citacoes)
+
+- Eusébio de Cesareia (c. 260–339): 2 trecho(s) que só encadeiam citações de Is 10, sem explicar: Commentaria in Psalmos, ~col. 23.816 (euseb-Commentaria-in-Psalmos); Demonstratio evangelica, ~col. ? (euseb-Demonstratio-evangelica)
+- Orígenes (c. 185–253): 1 trecho(s) que só encadeiam citações de Is 10, sem explicar: Jeremiam (homiliae 12-20), ~col. 16.10 (orig-In-Jeremiam_)
+- São Cirilo de Alexandria (c. 376–444): 2 trecho(s) que só encadeiam citações de Is 10, sem explicar: Commentarius in xii prophetas minores, ~col. ? (cir-Commentarius-in-xii-prophetas-minores); Epistulae paschales sive Homiliae paschales (epist. 1-30), ~col. 77.692 (cyr-Epistulae-paschales-sive-Homiliae-paschales)
+- São João Damasceno (atribuído): Sacra parallela (florilégio): 4 trecho(s) que só encadeiam citações de Is 10, sem explicar: Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1229 (dam-Sacra-parallela); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1229 (dam-Sacra-parallela-recensiones-secundum-alphabeti); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1397 (dam-Sacra-parallela); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 96.381 (dam-Sacra-parallela-recensiones-secundum-alphabeti)
