@@ -1,7 +1,7 @@
 {
  "livro": "isaias",
  "cap": 17,
- "estado": "em preparo",
+ "estado": "em revisão",
  "atualizado": "2026-12-28",
  "trechos": [
   {"id": "1", "titulo": "Oráculo contra Damasco e Israel", "de": 1},
@@ -32,5 +32,103 @@
   {"id": "n02", "v": 8, "apos": "sagrados", "texto": "Postes sagrados: símbolos da deusa cananeia Aserá.", "origem": "projeto antigo"},
   {"id": "n03", "v": 10, "apos": "agradáveis", "texto": "Talvez os jardins plantados em honra de um deus da vegetação, que brotavam em poucos dias e logo murchavam.", "origem": "projeto antigo, revista"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "monte-de-ruinas",
+     "titulo": "«Um monte de ruínas»: os templos pagãos e os rebanhos sem pastor",
+     "versiculos": [1, 2],
+     "itens": [
+      {"id": "jeronimo-is17-2-templos-pagaos-viram-igrejas", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Isaías (Commentaria in Isaiam)", "passagem": "livro VII, sobre Is 17,1-2 (PL 24)", "texto": "Também as cidades abandonadas de Aroer, isto é, os tamarizes, serão para os rebanhos da Igreja […] ou, destruída a idolatria, será edificado o Evangelho. Vimos isto cumprir-se também em nossos tempos: o Serapeu de Alexandria e o templo de Marnas em Gaza ergueram-se como igrejas do Senhor, e as cidades de Aroer foram preparadas para os rebanhos do Evangelho.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Derelictae quoque civitates AROER ( ), id est, myrice, Ecclesiasticis gregibus erunt [...] sive destructa idololatria exstruetur Evangelium. Hoc et nostris temporibus videmus esse completum: Serapium Alexandriae, et Marnae templum Gazae in ecclesias Domini surrexerunt, et civitates Aroer Evangelicis gregibus praeparatae sunt."},
+      {"id": "cirilo-is17-2-rebanhos-sem-dono", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário ao profeta Isaías (Commentarius in Isaiam)", "passagem": "sobre Is 17,1-2 (PG 70)", "texto": "Ao dizer que ela será leito de rebanhos, mostrou a solidão completa: pois os pastores não descansariam nem os rebanhos se recolheriam nela, se houvesse ainda alguém nas suas casas.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20Isaiam%20prophetam.pdf", "original": "Ἔσεσθαι δὲ λέγων αὐτὴν εἰς κοίτην ποιμνίων, τὴν παντελῆ δέδειχεν ἐρημίαν· οὐ γὰρ ἂν ἀνεπαύσαντο ποιμένες, καὶ ἐν αὐτῇ κατέδυσαν αἱ τῶν θρεμμάτων ἀγέλαι, εἴπερ τινὲς ἦσαν ἐν τοῖς οἴκοις αὐτῆς."}
+     ]
+    },
+    {
+     "id": "gloria-de-israel",
+     "titulo": "«Como a glória dos filhos de Israel»: a glória que se perde",
+     "versiculos": [3],
+     "itens": [
+      {"id": "jeronimo-is17-3-gloria-ironica", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Isaías (Commentaria in Isaiam)", "passagem": "livro V, sobre Is 17,3 (PL 24)", "texto": "Assim como, diz ele, as dez tribos foram destruídas pela devastação assíria e toda a sua glória foi levada ao cativeiro, assim os poucos que restarem em Damasco serão mudados e terão a glória da nação aliada. Entende «glória» como dita com ironia, no lugar de ignomínia.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Quomodo, inquit, decem tribus Assyrio populante deletae sunt, et omnis gloria earum in captivitatem ducta est: sic pauci, qui in Damasco resederint, immutabuntur, et habebunt gentis gloriam sociae. Gloriam per ironiam dictam accipe, pro ignominia."},
+      {"id": "teodoreto-is17-3-se-nao-poupei-israel", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário a Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 17,3 (ed. A. Möhle, 1932)", "texto": "Pois, se entreguei por causa da impiedade o povo consagrado a mim, o tão celebrado Israel, como poderia com justiça poupar aquela que me nega por completo?", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Εἰ γὰρ τὸν ἀφιερωμένον μοι λαόν, τὸν πολυθρύλητον Ἰσραήλ, διὰ τὴν ἀσέβειαν παρέδωκα, πῶς ἂν δικαίως ἐφεισάμην τῆς παντελῶς ἀρνουμένης με;"}
+     ]
+    },
+    {
+     "id": "espigas-e-azeitonas",
+     "titulo": "As espigas respigadas e as poucas azeitonas: o resto que fica",
+     "versiculos": [5, 6],
+     "itens": [
+      {"id": "jeronimo-is17-5-6-respiga-em-rafaim", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Isaías (Commentaria in Isaiam)", "passagem": "livro V, sobre Is 17,5-6 (PL 24)", "texto": "E o sentido é este: tão poucos ficarão em Damasco quanto as poucas espigas que costumam ficar depois dos ceifeiros, que os pobres costumam recolher no vale de Refaim, vastíssimo e fertilíssimo; ou como na oliveira as poucas azeitonas que escaparam à diligência de quem colhia.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Et est sensus: tam pauci remanebunt in Damasco, quam solent post messores paucae remanere spicae, quas in valle Raphaim latissima et potentissima solent pauperes legere: vel in olea paucae olivae, quae diligentiam legentis evaserint."},
+      {"id": "cirilo-is17-6-poucas-azeitonas-escondidas", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário ao profeta Isaías (Commentarius in Isaiam)", "passagem": "sobre Is 17,5-6 (PG 70)", "texto": "Os que costumam colher o fruto das oliveiras ora as batem com uma vara, ora também o apanham com as mãos, agarrando os ramos; mas é natural que fiquem nelas três, quatro ou talvez cinco azeitonas na ponta dos ramos, escapando aos olhos dos que colhem.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20Isaiam%20prophetam.pdf", "original": "Οἱ δέ γε τρυγᾷν εἰωθότες τὸν τῶν ἐλαιῶν καρπὸν, τοῦτο μὲν ῥάβδῳ καταπαίουσιν αὐτὰς, τοῦτο δὲ καὶ χερσὶν ἐπαφώμενοι καὶ τῶν ὀρπήκων ἁρπάζοντες συναγείρουσιν· ἀλλ' εἰκὸς ἀπομένειν αὐταῖς τρεῖς ἢ τέσσαρας, ἢ πέντε τυχὸν ἐπ' ἄκρῳ τῶν κλάδων, καὶ τοὺς τῶν τρυγώντων διαλαθεῖν ὀφθαλμούς."},
+      {"id": "lapide-is17-6-poucas-azeitonas-os-eleitos", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao profeta Isaías (Commentaria in Isaiam prophetam)", "passagem": "sobre Is 17,5-6 (alegoria) (Paris, Vivès, t. XI, 1866)", "texto": "Em sentido alegórico, os que hão de se salvar, os eleitos, serão tão poucos quanto as espigas, as uvas e as azeitonas que restam depois da colheita; e, como diz São Jerônimo seguindo outros, será salvo um resto de Israel.", "link": "https://archive.org/details/commentariainscr11lapi", "original": "Allegorice, tam pauci erunt salvandi et electi, quam paucae remanent post messem spicae, uvae et olivae, et, ut ex aliis ait S. Hieronymus, reliquiae Israel salvabuntur"},
+      {"id": "hermano-tournai-is17-5-respigar-depois-dos-padres", "autor": "Hermano de Tournai", "sobre": "abade beneditino de São Martinho de Tournai (c. 1095–depois de 1147)", "obra": "Sobre a Encarnação de Cristo (De incarnatione Christi)", "passagem": "citando Is 17,5 (col. 32)", "texto": "Assim também nós recolhemos as espigas que as mãos dos ceifeiros deixaram, imitando aquela palavra de Isaías: Será como quem recolhe espigas no vale de Refaim. […] Pois os ceifeiros foram os santos Padres e doutores da Igreja.", "link": "https://mlat.uzh.ch/browser/cps_2.HeSMaTo.DeInCh3", "original": "Sic ergo et nos colligimus spicas quae metentium manus reliquerunt, imitantes illud Isaiae: Et erit sicut colligens spicas in valle Raphaim. [...] Messores namque sancti Patres et doctores Ecclesiae fuerunt"}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "olhar-para-o-criador",
+     "titulo": "«O homem olhará para o seu Criador»: a volta do coração a Deus",
+     "versiculos": [7],
+     "itens": [
+      {"id": "teodoreto-is17-7-homem-confia-no-criador", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário a Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 17,7 (ed. A. Möhle, 1932)", "texto": "Tendo aprendido pela experiência a fraqueza dos ídolos, chamam em seu auxílio o Deus do universo.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Τῇ πείρᾳ γὰρ μεμαθηκότες τὴν τῶν εἰδώλων ἀσθένειαν τὸν τῶν ὅλων θεὸν εἰς συμμαχίαν καλοῦσιν."},
+      {"id": "eusebio-is17-7-nacoes-conhecem-so-o-santo", "autor": "Eusébio de Cesareia", "sobre": "bispo de Cesareia (c. 263–339), o primeiro historiador da Igreja; escritor eclesiástico, não canonizado", "obra": "Comentário a Isaías (Commentarius in Isaiam)", "passagem": "sobre Is 17,7-8 (J. Ziegler, GCS Eusebius IX, 1975)", "texto": "Pois já não darão atenção aos bosques sagrados nem às árvores altas, como antes faziam; mas reconhecerão somente o Santo de Israel os que outrora eram «alheios» ao conhecimento de Deus «e estranhos às alianças da promessa», naquele dia, isto é, no tempo determinado.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Eusebius%20Caesariensis_PG%2019-24/Commentarius%20in%20Isaiam.pdf", "original": "οὐκέτι γὰρ τοῖς ἄλσεσιν οὐδὲ τοῖς ὑψηλοῖς τῶν δένδρων προσέξουσιν ὡς τὸ πρὶν ἐποίουν, μόνον δὲ τὸν ἅγιον τοῦ Ἰσραὴλ ἐπιγνώσονται οἱ ποτὲ «ἀπηλλοτριωμένοι» τῆς γνώσεως τοῦ θεοῦ «καὶ ξένοι τῶν διαθηκῶν τῆς ἐπαγγελίας» τῇ ἡμέρᾳ ἐκείνῃ δηλαδὴ ἐν τῷ ἀποδοθέντι χρόνῳ."},
+      {"id": "cirilo-is17-9-10-deus-educa-como-filhos", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário ao profeta Isaías (Commentarius in Isaiam)", "passagem": "sobre Is 17,7-8 (PG 70)", "texto": "O sapientíssimo Paulo, sabendo que não é coisa inútil nem vã a correção para os chamados por ela ao conhecimento da verdade, escreve: «Se suportais a correção, é como filhos que Deus vos trata; pois qual é o filho que o pai não corrige?» E acrescenta logo o que está na Escritura inspirada: Filho, não desprezes a correção do Senhor nem desanimes quando ele te repreende; pois o Senhor corrige a quem ama e açoita todo filho que acolhe.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20Isaiam%20prophetam.pdf", "original": "Ὁ σοφώτατος Παῦλος, οὐκ ἀνόνητον εἰδὼς, οὐδὲ εἰκαῖον τὸ χρῆμα, τὸ παιδεύεσθαι παρὰ τοῖς δι' αὐτὸν κεκλημένοις εἰς ἐπίγνωσιν ἀληθείας, ἐπιστέλλει καί φησιν· \"Εἰ παιδείαν ὑπομένετε, ὡς υἱοῖς ὑμῖν προσφέρεται ὁ Θεός· τίς γάρ ἐστιν υἱὸς ὃν οὐ παιδεύει πατήρ;\" Παρατίθησι δὲ καὶ τὰ ἐκ τῆς θεοπνεύστου Γραφῆς· ἐπιφέρει γὰρ εὐθύς· \"Υἱὲ, μὴ ὀλιγώρει παιδείας Κυρίου, μηδὲ ἐκλύου ὑπ' αὐτοῦ ἐλεγχόμενος. Ὃν γὰρ ἀγαπᾷ Κύριος παιδεύει, μαστιγοῖ δὲ πάντα υἱὸν ὃν παραδέχεται."}
+     ]
+    },
+    {
+     "id": "obra-das-maos",
+     "titulo": "«Obra das suas mãos»: os ídolos e os bosques sagrados",
+     "versiculos": [8],
+     "itens": [
+      {"id": "teodoreto-is17-8-arvores-sem-alma-idolos-de-arte", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário a Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 17,8 (ed. A. Möhle, 1932)", "texto": "Aprenderão com exatidão que umas são plantas sem alma e os outros, ídolos feitos à mão, que tiraram da matéria a substância e da arte a forma.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Ἀκριβῶς μαθήσονται ὡς τὰ μέν ἐστιν ἄψυχα φυτά, τὰ δὲ χειροποίητα εἴδωλα ἐκ μὲν τῆς ὕλης τὴν οὐσίαν ἐκ δὲ τῆς τέχνης τὸ εἶδος ἠρανισμένα."},
+      {"id": "herveu-is17-7-8-lucos-onde-punham-idolos", "autor": "Herveu de Bourg-Dieu", "sobre": "monge beneditino da abadia de Déols, comentador da Escritura (c. 1080–1150)", "obra": "Comentário a Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 17,8 (PL 181)", "texto": "Chamam-se bosques sagrados os lugares arborizados e sombrios, nos quais, por causa da sua amenidade, punham os seus ídolos e satisfaziam todo prazer diante dos altares deles.", "link": "https://mlat.uzh.ch/browser/cps_2.HerBur.CoInIs3", "original": "Lucus nemorosa dicuntur et opaca loca, in quibus propter amoenitatem ponebant idola sua, et omnem voluptatem ante eorum aras explebant."}
+     ]
+    },
+    {
+     "id": "deus-esquecido",
+     "titulo": "«Esqueceste o Deus da tua salvação»: o Salvador esquecido",
+     "versiculos": [10],
+     "itens": [
+      {"id": "jeronimo-is17-10-esqueceste-o-libertador", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Isaías (Commentaria in Isaiam)", "passagem": "livro V, sobre Is 17,10 (PL 24)", "texto": "Sofrerás estas coisas, diz ele, ó Israel, porque abandonaste o Deus teu salvador, que te libertou do Egito, que submeteu a ti os povos inimigos; e do teu auxiliador não te lembraste.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Ista, inquit, perpetieris, o Israel, quia reliquisti Deum Salvatorem tuum, qui te liberavit ex Aegypto, qui tibi gentes subjecit inimicas: et adjutoris tui non es recordata."},
+      {"id": "eusebio-is17-10-salvador-nome-de-jesus", "autor": "Eusébio de Cesareia", "sobre": "bispo de Cesareia (c. 263–339), o primeiro historiador da Igreja; escritor eclesiástico, não canonizado", "obra": "Comentário a Isaías (Commentarius in Isaiam)", "passagem": "sobre Is 17,10 (J. Ziegler, GCS Eusebius IX, 1975)", "texto": "Aqui a palavra hebraica menciona o próprio Jesus, nosso Salvador; pois o nome «Jesus», traduzido para a língua grega, significa salvador.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Eusebius%20Caesariensis_PG%2019-24/Commentarius%20in%20Isaiam.pdf", "original": "ἔνθα δὴ καὶ αὐτοῦ Ἰησοῦ τοῦ σωτῆρος ἡμῶν μέμνηται ἡ Ἑβραϊκὴ φωνή· σωτῆρα γὰρ δηλοῖ τὸ «Ἰησοῦ» ὄνομα εἰς τὴν Ἑλλάδα γλῶτταν ἑρμηνευόμενον."}
+     ]
+    },
+    {
+     "id": "colheita-perdida",
+     "titulo": "A colheita que desaparece: o trabalho sem Deus não dá fruto",
+     "versiculos": [10, 11],
+     "itens": [
+      {"id": "tomas-exp-is17-10-plantacao-que-nao-da-fruto", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Exposição sobre Isaías (Expositio super Isaiam ad litteram)", "passagem": "sobre Is 17,10-11 (collatio) (ed. Leonina, t. 28, Roma 1974 (Corpus Thomisticum))", "texto": "Nota sobre aquela palavra, «plantação infiel», que ela é, primeiro, a do avarento (Eclesiastes 5: «Quem ama as riquezas não tirará delas fruto»). Segundo, a do luxurioso (Romanos 6: «Que fruto tivestes então naquelas coisas de que agora vos envergonhais?»). Terceiro, a do soberbo (Sabedoria 5: «De que nos serviu a nossa soberba?»).", "link": "https://www.corpusthomisticum.org/cis01b.html", "original": "Nota super illo verbo, plantatio infidelis, quod est primo avari. Eccl. 5: qui amat divitias, fructum non capiet ex eis. Secundo luxuriosi. Rom. 6: quem fructum habuistis tunc in quibus nunc erubescitis? Tertio superbi. Sap. 5: quid nobis profuit superbia nostra?"},
+      {"id": "lapide-is17-11-estudos-que-so-dao-flor", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao profeta Isaías (Commentaria in Isaiam prophetam)", "passagem": "sobre Is 17,11 (tropologia) (Paris, Vivès, t. XI, 1866)", "texto": "Em sentido moral, assim são os que se entregam por inteiro aos estudos, mas não os dirigem à glória de Deus nem à salvação própria e dos outros, nem os temperam com a virtude e a piedade. Esses dão flor, mas não fruto; o fruto se desvanece, e todo o trabalho se consome num conhecimento vazio e numa especulação inútil.", "link": "https://archive.org/details/commentariainscr11lapi", "original": "Tales tropologice sunt ii qui toti sunt in studiis, nec ea referunt ad Dei gloriam, ad suam et aliorum salutem, nec ea virtute et pietate condiunt; hi enim florem dant, sed non fructum; is enim evanescit, omnisque labor consumitur in vana quadam cognitione, et inani speculatione."}
+     ]
+    }
+   ]
+  },
+  "3": {
+   "temas": [
+    {
+     "id": "tumulto-dos-povos",
+     "titulo": "O tumulto dos povos como o mar: as perseguições contra a Igreja",
+     "versiculos": [12, 13],
+     "itens": [
+      {"id": "eusebio-is17-12-povos-como-mar-contra-a-igreja", "autor": "Eusébio de Cesareia", "sobre": "bispo de Cesareia (c. 263–339), o primeiro historiador da Igreja; escritor eclesiástico, não canonizado", "obra": "Comentário a Isaías (Commentarius in Isaiam)", "passagem": "sobre Is 17,12 (J. Ziegler, GCS Eusebius IX, 1975)", "texto": "Pois, assim como o dorso do mar, encurvado e erguido para o alto quando agitado e revolto pelos ventos, produz um enorme estrondo e medo nos que navegam, assim também as multidões dos povos que, em Damasco e nas demais regiões, permaneceram na incredulidade e na idolatria, movidas por espíritos invisíveis, hão de bramar como ondas do mar, levantando-se contra a Igreja de Deus.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Eusebius%20Caesariensis_PG%2019-24/Commentarius%20in%20Isaiam.pdf", "original": "ὡς γὰρ θαλάσσης τὰ νῶτα κυρτούμενα καὶ εἰς ὕψος αἰρόμενα ἐν τῷ χειμάζεσθαι καὶ ταράττεσθαι ὑπὸ ἀνέμων, ἦχον μέγιστον ἐμποιεῖ καὶ φόβον τοῖς ἐμπλέουσιν, οὕτως καὶ τὰ πλήθη τῶν ἐν αὐτῇ τε τῇ Δαμασκῷ καὶ ταῖς λοιπαῖς χώραις ἐν ἀπιστίᾳ καὶ εἰδωλολατρίᾳ μεινάντων ἐθνῶν ὑπὸ τῶν ἀοράτων πνευμάτων εὐεργούμενα δίκην κυμάτων θαλάσσης ἠχήσει κατὰ τῆς ἐκκλησίας τοῦ θεοῦ ἐπανιστάμενα."},
+      {"id": "jeronimo-is17-12-13-cristaos-aos-leoes", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Isaías (Commentaria in Isaiam)", "passagem": "livro VII, sobre Is 17,12-13 (PL 24)", "texto": "Pois os povos bramam nos espetáculos do luxo dos teatros, na crueldade do anfiteatro e nos furores do circo, como o estrondo de águas que inundam, quando numa só voz de impiedade blasfemam e dizem que os cristãos sejam lançados aos leões e às feras, e outras coisas semelhantes. Mas, enquanto eles se enfurecem como o mar, o Senhor repreenderá o autor da sua sedição e o afugentará do seu povo. E, assim como o pó levantado nos montes, quanto mais alto está, com tanto mais força é arrastado, e como o redemoinho que se levanta da terra é levado para o alto por uma súbita tempestade, assim também ele será arrebatado, separado do povo de Deus e posto em fuga, para não ser lançado nos abismos.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Sonabunt enim populi in spectaculis theatralis luxuriae, et amphiteatri crudelitate, et circi furoribus, sicut sonitus aquarum inundantium, quando consona impietatis voce blasphemant, et dicunt Christianos ad leones et bestias projici, et caetera hujuscemodi. Sed illis instar maris furentibus, increpabit Dominus auctorem seditionis eorum, et fugabit eum a suo populo. Et sicut pulvis motus in montibus, quanto excelsior est, tanto fortius rapitur; et sicut turbo, qui de terra consurgit, subita tempestate fertur in sublime: ita et ille raptus, a Dei populo separabitur ac fugiet, ne in abyssos relegetur."}
+     ]
+    },
+    {
+     "id": "terror-ao-entardecer",
+     "titulo": "«Ao entardecer, eis o terror»: a noite que passa e a manhã de Deus",
+     "versiculos": [14],
+     "itens": [
+      {"id": "jeronimo-is17-14-ao-entardecer-terror-senaquerib", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Isaías (Commentaria in Isaiam)", "passagem": "livro V, sobre Is 17,12-14 (PL 24)", "texto": "Mas, quando vierem enfurecidos e inundarem a minha terra, então o príncipe deles, Senaquerib, fugirá repreendido por Deus e, como o pó levado pelo vento se dispersa e o redemoinho se ergue na tempestade, assim ele se aproximará de Jerusalém, cercando-a; mas será ferido pelo Anjo; virá a manhã e verá destruído o exército do seu poder.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Sed cum venerint saevientes, et inundaverint terram meam, tunc princeps earum Sennacherib ab eo fugiet increpatus, et sicut pulvis vento raptante dispergitur, et turbo in sublime volvitur in tempestate: sic ille appropinquabit quidem Jerusalem, obsidens eam: sed percutietur ab Angelo; veniet mane, et deletum potentiae suae videbit exercitum."},
+      {"id": "cirilo-is17-14-o-choro-pela-noite-alegria-de-manha", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário ao profeta Isaías (Commentarius in Isaiam)", "passagem": "sobre Is 17,14 (PG 70)", "texto": "Haverá, pois, diz ele, luto ao entardecer, pois em Jerusalém esperavam que de manhã viesse o ataque da guerra; mas ela cessou antes do raiar do dia.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20Isaiam%20prophetam.pdf", "original": "Πένθος τοίνυν ἔσται, φησὶ, πρὸς ἑσπέραν, πάντως που προσδοκησάντων ἐν τοῖς Ἱεροσολύμοις ἔσεσθαι πρωῒ, καὶ τοῦ πολέμου τὴν προσβολὴν, ἀλλὰ πέπαυται πρὸ αὐγῆς."},
+      {"id": "eusebio-is17-14-entardecer-sem-manha", "autor": "Eusébio de Cesareia", "sobre": "bispo de Cesareia (c. 263–339), o primeiro historiador da Igreja; escritor eclesiástico, não canonizado", "obra": "Comentário a Isaías (Commentarius in Isaiam)", "passagem": "sobre Is 17,14 (J. Ziegler, GCS Eusebius IX, 1975)", "texto": "Pois para os que, como um mar encapelado, se ergueram contra a Igreja haverá luto no ocaso da vida e no próprio fim, quando já não existirão no século futuro, ao raiar então para os justos uma nova luz e uma nova manhã.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Eusebius%20Caesariensis_PG%2019-24/Commentarius%20in%20Isaiam.pdf", "original": "τοῖς γὰρ δίκην θαλάσσης κυμαινούσης κατεπαρθεῖσι τῆς ἐκκλησίας πρὸς τῇ δύσει τοῦ βίου καὶ πρὸς αὐτῷ τῷ τέλει πένθος ἔσται, ὅτε οὐκέτι ὑπάρξουσι κατὰ τὸν μέλλοντα αἰῶνα νέου φωτὸς ἀνατολῆς καὶ πρωΐας τὸ τηνικαῦτα τοῖς δικαίοις ἐπιλάμψαντος."}
+     ]
+    }
+   ]
+  }
+ }
 }

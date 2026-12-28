@@ -1,0 +1,121 @@
+{
+ "1": [
+  {
+   "id": "monte-de-ruinas",
+   "titulo": "«Um monte de ruínas»: os templos pagãos e os rebanhos sem pastor",
+   "versiculos": [
+    1,
+    2
+   ],
+   "itens": [
+    "jeronimo-is17-2-templos-pagaos-viram-igrejas",
+    "cirilo-is17-2-rebanhos-sem-dono"
+   ]
+  },
+  {
+   "id": "gloria-de-israel",
+   "titulo": "«Como a glória dos filhos de Israel»: a glória que se perde",
+   "versiculos": [
+    3
+   ],
+   "itens": [
+    "jeronimo-is17-3-gloria-ironica",
+    "teodoreto-is17-3-se-nao-poupei-israel"
+   ]
+  },
+  {
+   "id": "espigas-e-azeitonas",
+   "titulo": "As espigas respigadas e as poucas azeitonas: o resto que fica",
+   "versiculos": [
+    5,
+    6
+   ],
+   "itens": [
+    "jeronimo-is17-5-6-respiga-em-rafaim",
+    "cirilo-is17-6-poucas-azeitonas-escondidas",
+    {
+     "id": "lapide-is17-6-poucas-azeitonas-os-eleitos",
+     "texto": "Em sentido alegórico, os que hão de se salvar, os eleitos, serão tão poucos quanto as espigas, as uvas e as azeitonas que restam depois da colheita; e, como diz São Jerônimo seguindo outros, será salvo um resto de Israel."
+    },
+    "hermano-tournai-is17-5-respigar-depois-dos-padres"
+   ]
+  }
+ ],
+ "2": [
+  {
+   "id": "olhar-para-o-criador",
+   "titulo": "«O homem olhará para o seu Criador»: a volta do coração a Deus",
+   "versiculos": [
+    7
+   ],
+   "itens": [
+    "teodoreto-is17-7-homem-confia-no-criador",
+    "eusebio-is17-7-nacoes-conhecem-so-o-santo",
+    {
+     "id": "cirilo-is17-9-10-deus-educa-como-filhos",
+     "texto": "O sapientíssimo Paulo, sabendo que não é coisa inútil nem vã a correção para os chamados por ela ao conhecimento da verdade, escreve: «Se suportais a correção, é como filhos que Deus vos trata; pois qual é o filho que o pai não corrige?» E acrescenta logo o que está na Escritura inspirada: Filho, não desprezes a correção do Senhor nem desanimes quando ele te repreende; pois o Senhor corrige a quem ama e açoita todo filho que acolhe."
+    }
+   ]
+  },
+  {
+   "id": "obra-das-maos",
+   "titulo": "«Obra das suas mãos»: os ídolos e os bosques sagrados",
+   "versiculos": [
+    8
+   ],
+   "itens": [
+    "teodoreto-is17-8-arvores-sem-alma-idolos-de-arte",
+    "herveu-is17-7-8-lucos-onde-punham-idolos"
+   ]
+  },
+  {
+   "id": "deus-esquecido",
+   "titulo": "«Esqueceste o Deus da tua salvação»: o Salvador esquecido",
+   "versiculos": [
+    10
+   ],
+   "itens": [
+    "jeronimo-is17-10-esqueceste-o-libertador",
+    "eusebio-is17-10-salvador-nome-de-jesus"
+   ]
+  },
+  {
+   "id": "colheita-perdida",
+   "titulo": "A colheita que desaparece: o trabalho sem Deus não dá fruto",
+   "versiculos": [
+    10,
+    11
+   ],
+   "itens": [
+    "tomas-exp-is17-10-plantacao-que-nao-da-fruto",
+    "lapide-is17-11-estudos-que-so-dao-flor"
+   ]
+  }
+ ],
+ "3": [
+  {
+   "id": "tumulto-dos-povos",
+   "titulo": "O tumulto dos povos como o mar: as perseguições contra a Igreja",
+   "versiculos": [
+    12,
+    13
+   ],
+   "itens": [
+    "eusebio-is17-12-povos-como-mar-contra-a-igreja",
+    "jeronimo-is17-12-13-cristaos-aos-leoes"
+   ]
+  },
+  {
+   "id": "terror-ao-entardecer",
+   "titulo": "«Ao entardecer, eis o terror»: a noite que passa e a manhã de Deus",
+   "versiculos": [
+    14
+   ],
+   "itens": [
+    "jeronimo-is17-14-ao-entardecer-terror-senaquerib",
+    "cirilo-is17-14-o-choro-pela-noite-alegria-de-manha",
+    "eusebio-is17-14-entardecer-sem-manha"
+   ]
+  }
+ ]
+}
