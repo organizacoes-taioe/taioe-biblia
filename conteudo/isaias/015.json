@@ -1,7 +1,7 @@
 {
  "livro": "isaias",
  "cap": 15,
- "estado": "em preparo",
+ "estado": "em revisão",
  "atualizado": "2026-12-28",
  "trechos": [
   {"id": "1", "titulo": "Oráculo contra Moab", "de": 1}
@@ -22,5 +22,49 @@
   {"id": "n01", "v": 1, "apos": "Quir-Moab", "texto": "Moab ficava a leste do mar Morto; Ar e Quir eram as suas cidades principais.", "origem": "projeto antigo, revista"},
   {"id": "n02", "v": 2, "apos": "cortada", "texto": "Raspar a cabeça e cortar a barba eram sinais de luto.", "origem": "nova"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "noite",
+     "titulo": "A noite em que Moab foi devastada",
+     "versiculos": [1],
+     "itens": [
+      {"id": "basilio-is-15-1-a-noite-torna-o-castigo-mais-amargo", "autor": "São Basílio Magno (atribuído)", "sobre": "comentário grego do séc. IV sobre Isaías, transmitido sob o nome de São Basílio e de autoria discutida", "obra": "Comentário ao profeta Isaías (Enarratio in prophetam Isaiam)", "passagem": "sobre Is 15,1 (PG 30)", "texto": "Mais amargo é o castigo que chega de noite. Quem sofre de dia alguma das calamidades tem na própria luz um consolo para o que acontece; a noite, porém, já por si é coisa sombria, e, quando recebe também sofrimentos e desgraças, aumenta muito as dores.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Basilius%20Caesariensis_PG%2029-32/Enarratio%20in%20prophetam%20Isaiam.pdf", "original": "Πικροτέρα ἡ κόλασις ἡ ἐν νυκτὶ προσαγομένη. Ὁ μὲν γὰρ ἐν ἡμέρᾳ πάσχων τι τῶν περιστατικῶν, αὐτὸ τὸ φῶς ἔχει παραμυθίαν τῶν γινομένων· ἡ δὲ νὺξ καὶ καθ' ἑαυτὴν σκυθρωπόν τι πρᾶγμα· ἐὰν δὲ καὶ πάθη προσλάβῃ καὶ συμφορὰς, πολλὴν ποιεῖ τῶν ἀλγεινῶν τὴν ἐπίδοσιν."},
+      {"id": "jeronimo-is-15-1-noite-e-terremoto-de-areopolis", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Isaías, livro V, sentido histórico (Commentaria in Isaiam)", "passagem": "sobre Is 15,1 (PL 24)", "texto": "A não ser que entendamos a noite pela grandeza do terror: é de crer que, por confiar nos seus muros, tenha sido vencida por ciladas e minas. Ouvi um habitante de Areópolis, e a cidade inteira é testemunha, contar que, num grande terremoto na minha infância, quando os mares ultrapassaram as praias do mundo todo, na mesma noite desabaram os muros daquela cidade.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Nisi forte noctem pro magnitudine terroris accipimus: et credendum, quia sibi confidebat in muris, insidiis eam, et cuniculis fuisse superatam. Audivi quemdam Areapolitem, sed et omnis civitas testis est, motuterrae magno in mea infantia, quando totius orbis littus transgressa sunt maria, eadem nocte muros urbis istius corruisse."},
+      {"id": "cirilo-is-15-1-a-alma-murada-pelo-temor-de-deus", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário ao profeta Isaías (Commentarius in Isaiam prophetam)", "passagem": "sobre Is 15, aplicação espiritual da cidade tomada (PG 70)", "texto": "A alma murada pelo temor de Deus é forte e difícil de tomar, e prevalece sobre a mão dos que a combatem.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20Isaiam%20prophetam.pdf", "original": "ψυχὴ μὲν τῷ θείῳ φόβῳ τετειχισμένη, ἰσχυρά τέ ἐστι καὶ δυσάλωτος, καὶ τῆς τῶν μαχομένων αὐτῇ κατευμεγεθοῦσα χειρός."}
+     ]
+    },
+    {
+     "id": "luto",
+     "titulo": "O luto de Moab: chorar por si e pelos outros",
+     "versiculos": [2, 3],
+     "itens": [
+      {"id": "basilio-is-15-2-chorar-por-si-ou-pelos-outros", "autor": "São Basílio Magno (atribuído)", "sobre": "comentário grego do séc. IV sobre Isaías, transmitido sob o nome de São Basílio e de autoria discutida", "obra": "Comentário ao profeta Isaías (Enarratio in prophetam Isaiam)", "passagem": "sobre Is 15,2-3 (sentido moral) (PG 30)", "texto": "Feliz quem, tendo a alma pura, não tem motivo próprio de tristeza; mas, porque a caridade não busca o que é seu, quando um membro sofre, também ele sofre com ele, se entristece junto e chora com os que choram, segundo o Apóstolo, lamentando muitos dos que antes pecaram e não se converteram.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Basilius%20Caesariensis_PG%2029-32/Enarratio%20in%20prophetam%20Isaiam.pdf", "original": "Μακάριος μὲν ὅστις καθαρὰν ἔχων τὴν ψυχὴν ἑαυτοῦ, μὴ ἔχει οἰκείαν ὑπόθεσιν λύπης· διὰ δὲ τὸ τὴν ἀγάπην μὴ ζητεῖν τὸ ἑαυτῆς, πάσχοντος μέλους, συμπάσχων καὶ αὐτὸς καὶ συλλυπούμενος καὶ κλαίων μετὰ κλαιόντων, κατὰ τὸν Ἀπόστολον, τὸν πενθοῦντα πολλοὺς τῶν προημαρτηκότων καὶ μὴ μετανοησάντων."},
+      {"id": "jeronimo-is-15-3-luto-publico", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Isaías, livro V, sentido histórico (Commentaria in Isaiam)", "passagem": "sobre Is 15,3 (PL 24)", "texto": "Não haverá lágrimas particulares: os lamentos públicos farão ressoar um luto público; nem as matronas, nem as virgens, nem a tenra idade das crianças, nem os passos quebrados dos velhos ficarão retidos em casa; o cativeiro extremo não conhecerá pudor nem fraqueza.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Non erunt privatae lacrymae, publicum luctum publica lamenta resonabunt; nec matronae, nec virgines, nec aetas parva puerorum, nec fracti senum gressus tenebuntur domibus, pudorem et imbecillitatem extrema captivitas nesciet."},
+      {"id": "aelredo-oneribus-is-15-3-pecado-oculto-e-publico", "autor": "Santo Aelredo de Rievaulx", "sobre": "abade cisterciense (1110–1167)", "obra": "Sermões sobre os oráculos de Isaías, sermão 25 (Sermones de oneribus)", "passagem": "sobre Is 15,3 (sentido moral) (PL 195)", "texto": "Assim, pois, nas encruzilhadas estão os de Moab que pecam às ocultas; nas praças, os que se mancham publicamente com crimes; sobre os terraços, os que não só pecam, mas ainda desculpam e apregoam os pecados. Por isso, a quem peca às ocultas basta a simples contrição do coração e do corpo, que se entende, com acerto, pelo saco.", "link": "https://mlat.uzh.ch/browser/cps_2.AelRie.SeDeOn", "original": "Itaque in triviis Moab sunt, qui occulte peccant; in plateis, qui se manifeste sceleribus foedant; super tecta, qui non solum peccant, sed etiam peccata excusant et praedicant. Qui igitur occulte peccat; simplex ei sufficit cordis corporisque contritio, quae per saccum non inconvenienter accipitur."}
+     ]
+    },
+    {
+     "id": "coracao",
+     "titulo": "«O meu coração grita por Moab»: a compaixão pelos inimigos e pecadores",
+     "versiculos": [5],
+     "itens": [
+      {"id": "jeronimo-is-15-5-compaixao-do-profeta-pelos-inimigos", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Isaías, livro V, sentido histórico (Commentaria in Isaiam)", "passagem": "sobre Is 15,5 (PL 24)", "texto": "O profeta fala com o sentimento de quem sofre, ou porque também os inimigos são criaturas de Deus, sobre as quais vêm tantos males, ou porque hão de ser oprimidos por tamanhas desgraças que até aos inimigos se tornem dignos de pena.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Propheta loquitur dolentis affectu, vel quod hostes quoque creatura Dei sint, in quos tot mala superveniant: vel quod tantis calamitatibus opprimendi, ut etiam inimicis miserabiles fiant."},
+      {"id": "dionisio-isaias-15-5-compadecer-se-do-pecador", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário sobre o profeta Isaías (Enarratio in Isaiam prophetam)", "passagem": "sobre Is 15,5 (Opera omnia, t. 8, Montreuil, 1899)", "texto": "«O meu coração grita por Moab», compadecendo-se dos que se lamentam, dos miseráveis e aflitos, como o Apóstolo exorta: chorar com os que choram, orar pelos ímpios. E diz ainda: «Quem é fraco, que eu também não seja fraco?» Portanto, devemos antes compadecer-nos dos pecadores do que mostrar-nos cruéis com eles.", "link": "https://archive.org/details/operaomniainunum08deni", "original": "Cor meum ad Moab clamabit, compatiendo ejulantibus, miseris et afflictis : sicut Apostolus monet, Flere cum flentibus, orare pro impiis. Et iterum ait : Quis infirmatur, et ego non infirmor? Peccatoribus ergo potius compati, quam crudeliter affici debemus."},
+      {"id": "aelredo-oneribus-is-15-5-moab-geme-cristo-clama", "autor": "Santo Aelredo de Rievaulx", "sobre": "abade cisterciense (1110–1167)", "obra": "Sermões sobre os oráculos de Isaías, sermão 26 (Sermones de oneribus)", "passagem": "sobre Is 15,5 (PL 195)", "texto": "Moab geme na penitência; Cristo clama na misericórdia. Moab geme temendo; Cristo clama compadecendo-se. Moab geme confessando; Cristo clama perdoando. Moab, ao ver o vento forte que vinha, teme e geme; Cristo, estendendo a mão e clamando, repreende o que vacila e treme: «Homem de pouca fé, por que duvidaste?» Responde, pois, o clamor ao gemido, o afeto ao afeto; responde a misericórdia ao miserável, o médico ao doente, a compaixão a quem sofre e se aflige.", "link": "https://mlat.uzh.ch/browser/cps_2.AelRie.SeDeOn", "original": "Moab ululat in poenitentia; Christus clamat in misericordia. Moab ululat timendo; Christus clamat miserando. Moab ululat confitendo; Christus clamat remittendo. Moab, videns ventum validum venientem, timet, et ululat; Christus, manum porrigens et clamans, titubantem et trepidantem increpat: Modicae fidei, quare dubitasti? Respondet itaque clamor ululatui, affectus affectui; respondet misericordia misero, medicus aegroto, laboranti et dolenti compassio."}
+     ]
+    },
+    {
+     "id": "ervas",
+     "titulo": "A erva seca e as águas cheias de sangue",
+     "versiculos": [6, 9],
+     "itens": [
+      {"id": "teodoreto-is-15-6-erva-seca-e-a-prosperidade", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário a Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 15,6 (ed. A. Möhle, 1932 (texto digital de khazarzar))", "texto": "Pode-se também entender isto em sentido figurado e chamar erva verde e água que jorra à prosperidade; mas é provável que isto também tenha acontecido assim.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Δυνατὸν δὲ καὶ τροπικῶς ταῦτα νοῆσαι καὶ χόρτον χλωρὸν καὶ ὕδωρ ἀναβλύζον τὴν εὐημερίαν καλέσαι· εἰκὸς δὲ καὶ ταῦτα οὕτω συμβῆναι."},
+      {"id": "jeronimo-is-15-9-sangue-onde-havia-luxo", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Isaías, livro V, sentido histórico (Commentaria in Isaiam)", "passagem": "sobre Is 15,9 (PL 24)", "texto": "Onde antes havia luxúria, por causa dos campos regados e das fontes que manavam sem cessar, ali, pela multidão dos mortos, correrão rios de sangue.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Ubi prius erat luxuria propter irriguos agros, et fontes jugiter emanantes, ibi prae multitudine interfectorum rivi sanguinis fluent."}
+     ]
+    }
+   ]
+  }
+ }
 }
