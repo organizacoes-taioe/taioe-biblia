@@ -1,0 +1,49 @@
+{
+ "livro": "sabedoria",
+ "cap": 11,
+ "estado": "em preparo",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "A água no deserto", "de": 1},
+  {"id": "2", "titulo": "O castigo pela idolatria", "de": 15},
+  {"id": "3", "titulo": "A misericórdia de Deus para com todos", "de": 21}
+ ],
+ "texto": [
+  {"s": "A água no deserto"},
+  {"v": 1, "l": ["Ela fez prosperar as suas obras", "pela mão de um santo profeta."]},
+  {"v": 2, "l": ["Atravessaram um deserto inabitado", "e armaram as suas tendas em lugares sem caminho;"]},
+  {"v": 3, "l": ["resistiram aos adversários", "e repeliram os inimigos."]},
+  {"v": 4, "np": 1, "l": ["Tiveram sede e te invocaram,", "e lhes foi dada água de um rochedo escarpado,", "remédio para a sede, tirado da pedra dura."]},
+  {"v": 5, "l": ["Aquilo mesmo com que foram castigados os seus inimigos", "serviu-lhes de benefício na sua necessidade."]},
+  {"v": 6, "np": 1, "l": ["Em vez da fonte perene de um rio", "turvado por sangue impuro,"]},
+  {"v": 7, "l": ["em castigo do decreto que mandava matar as crianças,", "deste aos teus, contra toda a esperança, água em abundância,"]},
+  {"v": 8, "l": ["mostrando pela sede que então sofreram", "como castigaste os seus adversários."]},
+  {"v": 9, "np": 1, "l": ["Pois, quando foram provados,", "embora corrigidos com misericórdia,", "compreenderam como eram atormentados os ímpios", "julgados com ira."]},
+  {"v": 10, "l": ["A uns provaste como um pai que corrige;", "aos outros examinaste como um rei severo que condena."]},
+  {"v": 11, "np": 1, "l": ["Ausentes ou presentes, eram igualmente afligidos;"]},
+  {"v": 12, "l": ["pois uma dupla tristeza os tomou,", "e o gemido pela lembrança do passado."]},
+  {"v": 13, "l": ["Quando souberam que os seus próprios castigos", "tinham sido um benefício para os outros,", "reconheceram o Senhor."]},
+  {"v": 14, "l": ["Aquele que outrora tinham exposto e rejeitado com zombaria,", "no fim dos acontecimentos o admiraram,", "depois de terem sofrido uma sede diferente da dos justos."]},
+  {"s": "O castigo pela idolatria"},
+  {"v": 15, "l": ["Em castigo dos pensamentos insensatos da sua injustiça,", "que os desencaminharam a adorar répteis sem razão e animais desprezíveis,", "enviaste contra eles uma multidão de animais sem razão,"]},
+  {"v": 16, "l": ["para que soubessem que cada um é castigado por aquilo mesmo com que peca."]},
+  {"v": 17, "np": 1, "l": ["Pois a tua mão onipotente,", "que criou o mundo a partir de uma matéria informe,", "bem poderia enviar contra eles uma multidão de ursos ou leões ferozes,"]},
+  {"v": 18, "l": ["ou feras desconhecidas, recém-criadas, cheias de fúria,", "que soprassem um hálito de fogo,", "ou espalhassem uma fumaça fétida,", "ou lançassem dos olhos faíscas terríveis,"]},
+  {"v": 19, "l": ["capazes não só de exterminá-los com o seu ataque,", "mas de fazê-los morrer de medo só com a sua vista."]},
+  {"v": 20, "np": 1, "l": ["Mesmo sem isso, bastaria um sopro para fazê-los cair,", "perseguidos pela justiça", "e dispersos pelo sopro do teu poder.", "Mas tu dispuseste tudo com medida, número e peso."]},
+  {"s": "A misericórdia de Deus para com todos"},
+  {"v": 21, "l": ["Pois o grande poder está sempre à tua disposição,", "e quem pode resistir à força do teu braço?"]},
+  {"v": 22, "l": ["O mundo inteiro é diante de ti como um grão na balança,", "como uma gota de orvalho da manhã que cai sobre a terra."]},
+  {"v": 23, "np": 1, "l": ["Mas tens compaixão de todos, porque tudo podes,", "e não olhas os pecados dos homens, para que se arrependam."]},
+  {"v": 24, "l": ["Pois amas todos os seres", "e não detestas nada do que fizeste;", "se odiasses alguma coisa, não a terias criado."]},
+  {"v": 25, "l": ["Como poderia subsistir alguma coisa, se não a quisesses?", "Ou como se conservaria o que não tivesses chamado à existência?"]},
+  {"v": 26, "l": ["Tu poupas a todos, porque todos são teus,", "Senhor, amigo da vida."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Ela", "texto": "Ela é a sabedoria, que guiou Israel na saída do Egito (capítulo 10). O santo profeta é Moisés.", "origem": "nova: o capítulo abre com o pronome"},
+  {"id": "n02", "v": 4, "apos": "invocaram", "texto": "Daqui até o fim do livro, o autor fala diretamente a Deus e compara os egípcios, castigados pelas pragas, com Israel, socorrido no deserto.", "origem": "revista do projeto antigo: encurtada"},
+  {"id": "n03", "v": 14, "apos": "rejeitado", "texto": "Moisés, exposto no rio quando menino (Êxodo 2,3).", "origem": "projeto antigo"},
+  {"id": "n04", "v": 15, "apos": "desprezíveis", "texto": "Os egípcios veneravam animais, e as pragas lhes trouxeram rãs, mosquitos e gafanhotos.", "origem": "nova: contexto do castigo"}
+ ],
+ "comentarios": {}
+}

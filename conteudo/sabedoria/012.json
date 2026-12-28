@@ -1,0 +1,48 @@
+{
+ "livro": "sabedoria",
+ "cap": 12,
+ "estado": "em preparo",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "A paciência de Deus com os cananeus", "de": 1},
+  {"id": "2", "titulo": "A força e a clemência de Deus", "de": 12},
+  {"id": "3", "titulo": "O castigo dos que adoravam animais", "de": 23}
+ ],
+ "texto": [
+  {"s": "A paciência de Deus com os cananeus"},
+  {"v": 1, "l": ["Pois o teu Espírito incorruptível está em todas as coisas."]},
+  {"v": 2, "l": ["Por isso corriges pouco a pouco os que caem,", "e os advertes, lembrando-lhes em que pecam,", "para que, livres da maldade, creiam em ti, Senhor."]},
+  {"v": 3, "np": 1, "l": ["Os antigos habitantes da tua terra santa,", "tu os detestavas"]},
+  {"v": 4, "l": ["por causa das suas práticas odiosas:", "obras de feitiçaria e ritos ímpios;"]},
+  {"v": 5, "l": ["assassinos impiedosos de crianças,", "devoradores de entranhas", "em banquetes de carne humana e de sangue,", "iniciados em orgias sagradas,"]},
+  {"v": 6, "l": ["pais que matavam com as próprias mãos vidas indefesas:", "quiseste destruí-los pelas mãos dos nossos pais,"]},
+  {"v": 7, "l": ["para que a terra que te é mais preciosa que todas", "recebesse uma colônia digna de filhos de Deus."]},
+  {"v": 8, "np": 1, "l": ["Mas também a esses poupaste, porque eram homens,", "e enviaste vespas como vanguarda do teu exército,", "para que os exterminassem pouco a pouco."]},
+  {"v": 9, "l": ["Não que fosses incapaz de entregar os ímpios aos justos numa batalha,", "ou de exterminá-los de uma vez por meio de feras terríveis ou de uma palavra implacável;"]},
+  {"v": 10, "l": ["mas, julgando-os pouco a pouco, davas lugar ao arrependimento,", "embora não ignorasses que a sua origem era perversa,", "a sua maldade, inata,", "e que a sua mentalidade não mudaria nunca:"]},
+  {"v": 11, "l": ["pois era uma raça maldita desde o princípio.", "E não era por temor de ninguém que deixavas impunes os seus pecados."]},
+  {"s": "A força e a clemência de Deus"},
+  {"v": 12, "l": ["Pois quem te dirá: Que fizeste?", "Quem se oporá à tua sentença?", "Quem te acusará por teres destruído nações que tu criaste?", "Ou quem se levantará contra ti", "como defensor de homens injustos?"]},
+  {"v": 13, "l": ["Pois não há outro Deus além de ti, que cuidas de todos,", "a quem tenhas de provar que não julgaste injustamente."]},
+  {"v": 14, "l": ["Nem rei nem tirano poderá enfrentar-te", "por causa daqueles que castigaste."]},
+  {"v": 15, "np": 1, "l": ["Sendo justo, governas todas as coisas com justiça,", "e consideras alheio ao teu poder", "condenar quem não merece castigo."]},
+  {"v": 16, "l": ["Pois a tua força é o princípio da justiça,", "e o teu domínio sobre todas as coisas te faz poupar a todos."]},
+  {"v": 17, "l": ["Mostras a tua força quando não se crê na plenitude do teu poder,", "e confundes a audácia dos que o conhecem."]},
+  {"v": 18, "l": ["Mas tu, senhor da força, julgas com brandura", "e nos governas com grande indulgência,", "pois o poder está à tua disposição quando quiseres."]},
+  {"v": 19, "np": 1, "l": ["Com essas obras ensinaste ao teu povo", "que o justo deve ser humano,", "e deste aos teus filhos a boa esperança", "de que concedes o arrependimento depois dos pecados."]},
+  {"v": 20, "l": ["Pois, se castigaste com tanta consideração e indulgência", "os inimigos dos teus filhos, que mereciam a morte,", "dando-lhes tempo e ocasião para se livrarem da maldade,"]},
+  {"v": 21, "l": ["com que cuidado julgaste os teus filhos,", "a cujos pais deste juramentos e alianças", "cheios de boas promessas!"]},
+  {"v": 22, "l": ["Assim, quando nos corriges, castigas mil vezes mais os nossos inimigos,", "para que, ao julgar, pensemos na tua bondade", "e, ao sermos julgados, esperemos misericórdia."]},
+  {"s": "O castigo dos que adoravam animais"},
+  {"v": 23, "l": ["Por isso também os que viveram injustamente, numa vida insensata,", "tu os atormentaste por meio das suas próprias abominações."]},
+  {"v": 24, "l": ["Pois se tinham extraviado para muito longe pelos caminhos do erro,", "tomando por deuses os mais vis e desprezíveis dos animais,", "enganados como crianças sem juízo."]},
+  {"v": 25, "l": ["Por isso, como a crianças sem razão,", "enviaste-lhes um castigo que os expunha ao ridículo."]},
+  {"v": 26, "np": 1, "l": ["Mas os que não se deixaram corrigir por esse castigo irrisório", "experimentarão um julgamento digno de Deus."]},
+  {"v": 27, "l": ["Pois, sofrendo por causa dos que tinham por deuses,", "irritados ao se verem castigados por eles,", "reconheceram como Deus verdadeiro", "aquele que antes recusavam conhecer;", "por isso caiu sobre eles a condenação extrema."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 3, "apos": "santa", "texto": "São os cananeus, que viviam na terra prometida antes de Israel.", "origem": "nova: diz quem são"},
+  {"id": "n02", "v": 11, "apos": "maldita", "texto": "Os cananeus descendiam de Canaã, amaldiçoado por Noé (Gênesis 9,25).", "origem": "revista do projeto antigo: sem a explicação do tom"}
+ ],
+ "comentarios": {}
+}

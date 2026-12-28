@@ -1,0 +1,39 @@
+{
+ "livro": "sabedoria",
+ "cap": 15,
+ "estado": "em preparo",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Israel e o Deus verdadeiro", "de": 1},
+  {"id": "2", "titulo": "A loucura do oleiro", "de": 7},
+  {"id": "3", "titulo": "A loucura dos egípcios", "de": 14}
+ ],
+ "texto": [
+  {"s": "Israel e o Deus verdadeiro"},
+  {"v": 1, "l": ["Mas tu, nosso Deus, és bom e verdadeiro,", "paciente, e governas todas as coisas com misericórdia."]},
+  {"v": 2, "l": ["Ainda que pequemos, somos teus, pois conhecemos o teu poder;", "mas não pecaremos, sabendo que somos contados como teus."]},
+  {"v": 3, "l": ["Conhecer-te é a justiça perfeita,", "e conhecer o teu poder é a raiz da imortalidade."]},
+  {"v": 4, "np": 1, "l": ["Não nos seduziram as invenções da arte perversa dos homens,", "nem o trabalho estéril dos pintores,", "figuras manchadas de cores variadas,"]},
+  {"v": 5, "l": ["cuja visão desperta a paixão dos insensatos,", "que se enamoram da forma sem vida de uma imagem morta."]},
+  {"v": 6, "l": ["Amantes do mal, e dignos de tais esperanças,", "são os que os fazem, os que os desejam e os que os adoram."]},
+  {"s": "A loucura do oleiro"},
+  {"v": 7, "l": ["O oleiro, amassando com esforço a argila mole,", "modela cada objeto para o nosso uso;", "do mesmo barro faz os vasos", "que servem para usos nobres", "e os que servem para o contrário;", "mas qual será o uso de cada um,", "quem decide é o oleiro."]},
+  {"v": 8, "l": ["E, com um trabalho perverso, do mesmo barro modela um deus vão", "ele, que pouco antes foi feito da terra", "e em breve voltará para aquela de onde foi tirado,", "quando lhe for reclamada a alma que lhe foi emprestada."]},
+  {"v": 9, "l": ["Mas ele não se preocupa com a morte que o espera,", "nem com a brevidade da sua vida;", "rivaliza com os ourives e os prateiros,", "imita os que trabalham o bronze", "e se vangloria de fabricar falsificações."]},
+  {"v": 10, "np": 1, "l": ["O seu coração é cinza,", "a sua esperança, mais vil que a terra,", "e a sua vida, mais desprezível que o barro,"]},
+  {"v": 11, "l": ["porque ignorou aquele que o modelou,", "que lhe inspirou uma alma ativa", "e soprou nele um espírito vital."]},
+  {"v": 12, "l": ["Considera a nossa vida um brinquedo,", "e a existência, uma feira lucrativa:", "é preciso, diz ele, ganhar de todo jeito, até com o mal."]},
+  {"v": 13, "l": ["Esse, mais que todos, sabe que peca,", "ele que, da matéria terrena,", "fabrica vasos frágeis e ídolos."]},
+  {"s": "A loucura dos egípcios"},
+  {"v": 14, "l": ["Mas os mais insensatos de todos,", "mais infelizes que a alma de uma criança,", "são os inimigos do teu povo, que o oprimiram,"]},
+  {"v": 15, "l": ["porque tomaram por deuses todos os ídolos das nações,", "que não têm olhos para ver,", "nem narinas para respirar,", "nem ouvidos para ouvir,", "nem dedos nas mãos para apalpar,", "e cujos pés são incapazes de andar."]},
+  {"v": 16, "np": 1, "l": ["Pois foi um homem que os fez,", "foi alguém que recebeu o espírito emprestado que os modelou;", "nenhum homem pode modelar um deus semelhante a si mesmo."]},
+  {"v": 17, "l": ["Sendo mortal, com mãos iníquas faz uma coisa morta;", "ele vale mais do que os objetos que adora,", "pois ele ao menos viveu, e eles nunca."]},
+  {"v": 18, "np": 1, "l": ["Adoram também os animais mais repugnantes,", "que, comparados com os outros, são os piores em estupidez;"]},
+  {"v": 19, "l": ["nem sequer têm a beleza que torna os animais desejáveis à vista,", "e ficaram excluídos do louvor de Deus e da sua bênção."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 19, "apos": "bênção", "texto": "Alusão à serpente, amaldiçoada por Deus (Gênesis 3,14).", "origem": "revista do projeto antigo"}
+ ],
+ "comentarios": {}
+}

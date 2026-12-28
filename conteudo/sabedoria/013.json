@@ -1,0 +1,37 @@
+{
+ "livro": "sabedoria",
+ "cap": 13,
+ "estado": "em preparo",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Os que não reconheceram o Criador", "de": 1},
+  {"id": "2", "titulo": "A loucura da idolatria", "de": 10}
+ ],
+ "texto": [
+  {"s": "Os que não reconheceram o Criador"},
+  {"v": 1, "l": ["Insensatos por natureza são todos os homens", "que ignoraram a Deus", "e, a partir dos bens visíveis,", "não foram capazes de conhecer aquele que é,", "nem, considerando as obras, reconheceram o artífice."]},
+  {"v": 2, "l": ["Mas tomaram por deuses, governadores do mundo,", "o fogo, o vento, o ar veloz,", "o círculo dos astros, a água impetuosa", "ou os luzeiros do céu."]},
+  {"v": 3, "np": 1, "l": ["Se, encantados com a sua beleza, os tomaram por deuses,", "saibam quanto o seu Senhor é superior a eles,", "pois foi o próprio autor da beleza que os criou."]},
+  {"v": 4, "l": ["Se ficaram impressionados com o seu poder e a sua atividade,", "compreendam por meio deles", "quanto é mais poderoso aquele que os formou;"]},
+  {"v": 5, "l": ["pois a partir da grandeza e da beleza das criaturas", "se contempla, por analogia, o seu Criador."]},
+  {"v": 6, "np": 1, "l": ["Mas estes merecem uma censura menor,", "pois talvez se extraviem", "procurando a Deus e querendo encontrá-lo."]},
+  {"v": 7, "l": ["Vivendo no meio das suas obras, investigam-nas", "e se deixam levar pelas aparências,", "porque é belo o que veem."]},
+  {"v": 8, "l": ["Mas nem mesmo eles são desculpáveis:"]},
+  {"v": 9, "l": ["se foram capazes de saber tanto", "a ponto de poderem investigar o universo,", "como não encontraram mais depressa o seu Senhor?"]},
+  {"s": "A loucura da idolatria"},
+  {"v": 10, "l": ["Infelizes, porém, e com a esperança posta em coisas mortas,", "são os que chamaram de deuses as obras das mãos dos homens:", "o ouro e a prata trabalhados com arte,", "imagens de animais,", "ou uma pedra inútil, obra de uma mão antiga."]},
+  {"v": 11, "np": 1, "l": ["Um lenhador corta uma árvore fácil de manejar,", "raspa com habilidade toda a casca", "e, trabalhando-a com arte,", "faz dela um objeto útil para os serviços da vida;"]},
+  {"v": 12, "l": ["com as sobras do trabalho", "prepara a comida e se farta;"]},
+  {"v": 13, "l": ["e o resto, que não serve para nada,", "um pedaço de pau torto e cheio de nós,", "ele o toma e o esculpe com cuidado nas horas vagas,", "dá-lhe forma com perícia e entendimento", "e o faz à imagem de um homem,"]},
+  {"v": 14, "l": ["ou o torna semelhante a algum animal desprezível;", "pinta-o de vermelho e de zarcão,", "avermelhando-lhe a superfície", "e cobrindo com tinta todas as manchas;"]},
+  {"v": 15, "l": ["depois lhe prepara um nicho digno dele,", "põe-no na parede e o prende com um prego."]},
+  {"v": 16, "l": ["Toma cuidado para que não caia,", "sabendo que ele não é capaz de se ajudar:", "é uma imagem e precisa de ajuda."]},
+  {"v": 17, "np": 1, "l": ["E, rezando pelos seus bens, pelo casamento e pelos filhos,", "não se envergonha de falar a um ser sem vida;", "pela saúde invoca o que é fraco,"]},
+  {"v": 18, "l": ["pela vida suplica ao que está morto,", "pede auxílio ao que é totalmente incapaz,", "por uma boa viagem, ao que nem pode dar um passo;"]},
+  {"v": 19, "l": ["para ganhar, trabalhar e ter êxito nos negócios,", "pede força ao que tem as mãos mais inertes."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "é", "texto": "«Aquele que é» é o nome que Deus revela a Moisés na sarça ardente (Êxodo 3,14).", "origem": "revista do projeto antigo: sem a comparação com Romanos"}
+ ],
+ "comentarios": {}
+}
