@@ -56,5 +56,118 @@
   {"id": "n02", "v": 17, "apos": "mulher", "texto": "Nota do tradutor: o sábio fala do ponto de vista do marido, como era costume na época.", "origem": "projeto antigo, revista: mais curta"},
   {"id": "n03", "v": 36, "apos": "casa", "texto": "A Lei permitia ao marido mandar embora a mulher (Deuteronômio 24,1). Jesus excluiu o divórcio (Mateus 19,3-9).", "origem": "projeto antigo, revista"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "irmaos",
+     "titulo": "A concórdia dos irmãos e o amor ao próximo, que é todo homem",
+     "versiculos": [1, 2],
+     "itens": [
+      {"id": "agostinho-sermao-359-2-irmaos-que-brigam-por-terra", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Sermão 359 (Sermones)", "passagem": "Sermo 359, 2 (PL 39, 1591)", "texto": "Portanto, se os irmãos querem ser unidos, não amem a terra. Mas, se querem não amar a terra, não sejam terra. Procurem uma posse que não se possa dividir, e sempre serão unidos. De onde vem a discórdia entre irmãos? De onde a perturbação do afeto? De onde um só ventre e não um só coração, senão quando a alma deles se curva, e cada um olha para a sua parte, e se ocupa em engordar e aumentar a sua parte, e quer ter unidade na sua posse, ele que com o irmão possui a divisão?", "link": "https://www.augustinus.it/latino/discorsi/discorso_523_testo.htm", "original": "Fratres ergo si volunt esse concordes, non ament terram. Sed si volunt non amare terram, non sint terra. Quaerant possessionem quae dividi non potest, et semper concordes erunt. Unde inter fratres discordia? unde perturbatio pietatis? unde unus uterus, et non unus animus, nisi dum curvatur anima eorum, et partem suam quisque respicit, et parti suae opimandae et exaggerandae operam impendit, et in possessione sua vult habere unitatem, qui cum fratre suo possidet divisionem?"},
+      {"id": "agostinho-sermao-359-9-proximo-porque-e-homem", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Sermão 359 (Sermones)", "passagem": "Sermo 359, 9 (PL 39, 1596-1597)", "texto": "Coisa boa é a concórdia dos irmãos; mas vede onde: em Cristo, a dos cristãos. E o amor ao próximo. E se ele ainda não é irmão em Cristo? Porque é homem, é teu próximo; ama-o também, para ganhá-lo. Se, pois, tens concórdia com o irmão cristão e amas o próximo, também aquele com quem ainda não há concórdia, porque ainda não é irmão em Cristo, porque ainda não renasceu em Cristo, ainda não conhece os sacramentos de Cristo: é pagão, é judeu; contudo é próximo, porque é homem. Se o amas também, chegaste a outro amor com outro dom, e assim há em ti duas coisas: a concórdia dos irmãos e o amor ao próximo.", "link": "https://www.augustinus.it/latino/discorsi/discorso_523_testo.htm", "original": "Bona res concordia fratrum; sed videte ubi: in Christo, Christianorum. Et amor proximorum. Quid, si adhuc nondum est frater in Christo? Quia homo, proximus est; ames et ipsum, ut lucreris et ipsum. Si ergo concordes cum fratre christiano, ames autem proximum, etiam cum quo modo concordia non est, quia nondum in Christo frater est, quia nondum in Christo renatus est, nondum Christi sacramenta novit; paganus est, Iudaeus est; est tamen proximus, quia homo est: si amas et ipsum, accessisti et ad aliam dilectionem alio dono, et sic sunt in te duo: Concordia fratrum, et amor proximorum."},
+      {"id": "boaventura-lourenco-concordia-amor-ao-proximo", "autor": "São Boaventura", "sobre": "ministro geral franciscano (1217/21–1274), bispo, Doutor da Igreja", "obra": "Sermões (Sermones, Opera omnia IX)", "passagem": "Sermões dos santos, São Lourenço (Quaracchi, Opera omnia IX (OCR do archive.org))", "texto": "«Três coisas agradam ao meu espírito e são aprovadas diante de Deus e dos homens: a concórdia entre os irmãos, o amor ao próximo, e o marido e a mulher que vivem em bom entendimento». O primeiro e o terceiro vínculo ainda são de algum modo estimados; mas o do meio é quase inteiramente desprezado, pois poucos são os que se unem ao próximo por ter ele sido feito à imagem de Deus.", "link": "https://archive.org/details/operaomnia09bona", "original": "In tribus beneplacitum est spiritui meo, quae sunt probata coram Deo et hominibus: concordia fratrum, et amor proximorum, et vir et mulier bene sibi consentientes. Primum vinculum et tertium aliquo modo reputatur; sed medium fere omnino despicitur; nam pauci sunt, qui proximis copulentur, quia facti sunt ad imaginem Dei,"}
+     ]
+    },
+    {
+     "id": "esposos",
+     "titulo": "«O marido e a mulher que vivem em bom entendimento»: a paz da casa",
+     "versiculos": [2],
+     "itens": [
+      {"id": "hugo-concordia-marido-mulher-razao", "autor": "Hugo de São Caro (atribuído)", "sobre": "dominicano e cardeal (c. 1195–1263), comentador de toda a Bíblia; comentário ao Apocalipse de atribuição incerta", "obra": "Postila sobre o Eclesiástico (Postilla super Ecclesiasticum)", "passagem": "Sobre Eclo 25,2, sentido místico (ed. 1754, t. 3 (OCR do archive.org, grafia normalizada))", "texto": "Se o marido e a mulher estiverem de acordo no temor de Deus e no amor, tudo o que pedirem lhes será feito. Por isso diz Mt 18: «Eu vos digo que, se dois de vós concordarem em qualquer coisa que pedirem, ela lhes será concedida por meu Pai, que está nos céus».", "link": "https://archive.org/details/bub_gb_7_vY32B4lvYC", "original": "Si vir, et uxor, in timore Dei, et dilectione sibi consenserint, quidquid petierint fiet eis. Unde Matth. 18. Dico vobis, quod si duo ex vobis consenserint [...] de omni re, quamcumque petierint, fiet eis a Patre meo, qui in coelis est."},
+      {"id": "rufino-sorrento-paz-da-casa-parte-da-cidade", "autor": "Rufino de Sorrento", "sobre": "arcebispo de Sorrento (séc. XII), autor do tratado Sobre o bem da paz; não canonizado", "obra": "Sobre o bem da paz (De bono pacis)", "passagem": "De bono pacis, 16 (PL 150, 1621)", "texto": "Como toda casa é uma pequena parte da cidade, e toda parte se refere à integridade do todo de que é parte, a paz da casa deve formar-se segundo a paz da cidade: assim como a paz civil se conserva pelas leis públicas, a paz doméstica seja governada legitimamente pelos ensinamentos dados em casa. Por isso, como se chama pai da pátria a quem protege a paz pública, assim quem rege a paz da casa mereceu ser chamado pai de família.", "link": "https://mlat.uzh.ch/browser?text=10381", "original": "Quia vero omnis domus particula quaedam civitatis est, omnis autem pars ad universi cujus pars est, integritatem refertur, debet ad normam civilis pacis pax formari domestica, ut sicut civilis pax publicis conservatur legibus, sic et pax domestica privatis traditionibus legitime gubernetur. Unde sicut ille qui pacem publicam tuetur, pater patriae dicitur; sic et qui pacem domesticam regit, paterfamilias meruit nuncupari."}
+     ]
+    },
+    {
+     "id": "pobre-soberbo",
+     "titulo": "O pobre soberbo e o rico mentiroso",
+     "versiculos": [3, 4],
+     "itens": [
+      {"id": "regra-quatro-padres-o-pobre-tambem-tem-riquezas", "autor": "Regra dos Quatro Padres", "sobre": "regra monástica do séc. V, sob os nomes de Serapião, Macário e Pafnúcio", "obra": "Regra dos santos Padres Serapião, Macário, Pafnúcio e outro Macário (Regula quatuor Patrum), citada nos comentários à Regra de São Bento", "passagem": "Citada no comentário à Regra de São Bento (PL 66, 831)", "texto": "Aos que se convertem é preciso cortar primeiro as riquezas do mundo. E, se um pobre parece converter-se, também ele tem riquezas com que deve ajustar contas, as que o Espírito Santo mostra por Salomão, ao dizer: «A minha alma detesta o pobre soberbo e o rico mentiroso».", "link": "https://mlat.uzh.ch/browser?text=21434", "original": "Amputandae sunt, inquit, primo ab hujusmodi divitiae saeculi. Et si quis pauper converti videatur, habet et ipse divitias, quas computare debeat, quas Spiritus sanctus ostendit per Salomonem dicens: Odit anima pauperem superbum, et divitem mendacem"},
+      {"id": "hugo-pobre-soberbo-rico-mentiroso", "autor": "Hugo de São Caro (atribuído)", "sobre": "dominicano e cardeal (c. 1195–1263), comentador de toda a Bíblia; comentário ao Apocalipse de atribuição incerta", "obra": "Postila sobre o Eclesiástico (Postilla super Ecclesiasticum)", "passagem": "Sobre Eclo 25,4 (ed. 1754, t. 3 (OCR do archive.org, grafia normalizada))", "texto": "O pobre soberbo, à letra, porque não há nada mais intolerável que ele. E o rico mentiroso é o que não cumpre o que prometeu, podendo, e o que abusa dos dons que Deus lhe concedeu.", "link": "https://archive.org/details/bub_gb_7_vY32B4lvYC", "original": "Pauperem superbum, ad litteram quia eo nihil intolerabilius. Et divitem mendacem, qui non solvit promissa cum possit, et qui donis sibi a Deo concessis abutitur."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "juventude",
+     "titulo": "«Se não ajuntaste na juventude»: não deixar o bem para a velhice",
+     "versiculos": [5],
+     "itens": [
+      {"id": "ambrosio-valentiniano-jugo-desde-a-juventude", "autor": "Santo Ambrósio", "sobre": "bispo de Milão (c. 340–397), Doutor da Igreja", "obra": "Consolação pela morte de Valentiniano (De obitu Valentiniani)", "passagem": "De obitu Valentiniani, 12 (PL 16, 1362)", "texto": "Quem, pois, carregar o jugo desde a juventude há de sentar-se à parte e ficará em silêncio, alegrando-se com os mistérios eternos da recompensa divina que lhe são revelados. Ou então ficará em silêncio por não precisar desculpar-se do pecado, que preveniu com a confissão feita a tempo e deixou com a pronta correção. A esse não se diz: «O que não ajuntaste na juventude, como o encontrarás na velhice?»", "link": "https://mlat.uzh.ch/browser?text=6973", "original": "Qui ergo tulerit a juventute jugum, singulariter sedebit, et silebit, revelata sibi gaudens divinae remunerationis aeterna mysteria. Aut certe silebit, non opus habens excusatione peccati, quod matura confessione praevenit, et propera correctione deposuit. Non enim dicitur huic: Quae in juventute non congregasti, quomodo invenies in senectute?"},
+      {"id": "granada-guia-velhice-como-a-mocidade", "autor": "Frei Luís de Granada", "sobre": "dominicano espanhol (1504–1588), pregador e escritor espiritual; venerável", "obra": "Guia de pecadores (Guía de pecadores)", "passagem": "Livro I, cap. 24 (Obras, ed. Cuervo)", "texto": "Não deixes a penitência para os anos tão carregados da velhice, quando já desfalece a própria natureza e o vigor de todos os sentidos, e o homem está mais para suprir com cuidados e expedientes o que falta à natureza do que para abraçar os trabalhos da penitência; embora o mais comum seja a velhice ser tal qual foi a mocidade, segundo aquele dito do Eclesiástico: «O que não ajuntaste na mocidade, como o encontrarás na velhice?»", "link": "https://archive.org/details/obrascue01luisuoft", "original": "donde ya desfallece la misma naturaleza, y el vigor de todos los sentidos: donde el hombre más está para suplir con regalos y industria lo que falta de virtud á la naturaleza, que para abrazar los trabajos de la penitencia: [...] aunque lo más común es ser tal la vejez, cual fué la mocedad, según aquello del Eclesiástico que dice (i): Lo que no allegaste en la mocedad, ^cómo lo hallarás en la vejez?"},
+      {"id": "raterio-jugo-suave-que-enfeita-o-pescoco", "autor": "Ratério de Verona", "sobre": "c. 887–974, monge de Lobbes e bispo de Verona", "obra": "Prelóquios (Praeloquia)", "passagem": "Praeloquia (PL 136, 209)", "texto": "Este jugo, pois, é suave, e este fardo tão leve, que pode erguer-te tão alto, pode elevar-te tanto, que mereças ter como parte o próprio Deus; não esmaga a nuca, mas a enfeita; honra o pescoço, não o atormenta. Não hesites, não demores, peço-te, em tomá-lo na juventude, para que, se quiseres tomá-lo tarde, não te falte talvez lugar, e não te digam: «O que não ajuntaste na juventude, como o encontrarás na velhice?»", "link": "https://mlat.uzh.ch/browser?text=9501", "original": "Hoc itaque jugum suave, hoc onus tam leve, quod te tantum elevare, tantum valet attollere, ut partem ipsum merearis Deum habere, quod non conterit cervicem, sed ornat, honestat collum, non cruciat; ne cuncteris, ne moreris, quaeso, in juventute tollere, ne si sero velis tollere, desit forte locus, dicaturque tibi: Quae in juventute non collegisti, quomodo invenies in senectute?"}
+     ]
+    },
+    {
+     "id": "coroa",
+     "titulo": "A coroa dos velhos: juízo, conselho e temor de Deus",
+     "versiculos": [6, 7, 8],
+     "itens": [
+      {"id": "rabano-cabelos-brancos-prudencia-e-exemplo", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentário ao Eclesiástico (Commentaria in Ecclesiasticum)", "passagem": "Commentaria in Ecclesiasticum VI, sobre 25,6-8 (PL 109, 947-948)", "texto": "Convém que os que têm a cabeça branca tenham juízo prudente e que a idade avançada conheça o proveito do conselho, para que saibam e possam, segundo o temor de Deus, julgar com justiça e governar e avaliar o próximo conforme a equidade; pois grande glória lhes vem daí, se eles mesmos vivem retamente segundo os preceitos da lei de Deus e procuram formar bem os outros, tanto com palavras como com exemplos.", "link": "https://archive.org/details/patrologiaecur109mign", "original": "Decet enim canos capite prudentiam habere sensus, et aetatem longaevam utilitatem noscere consilii, ut secundum timorem Dei sciant et possint judicium justum facere, et proximos suos secundum aequitatem justitiae regere ac dijudicare, quia inde illis magna excrescit gloria, si secundum praecepta divina legis Dei ipsi recte vivant, et alios tam verbis quam etiam exemplis bene informare studeant."}
+     ]
+    }
+   ]
+  },
+  "3": {
+   "temas": [
+    {
+     "id": "amigo",
+     "titulo": "O amigo verdadeiro que chama os seus de amigos",
+     "versiculos": [12],
+     "itens": [
+      {"id": "rabano-amigo-verdadeiro-e-o-senhor", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentário ao Eclesiástico (Commentaria in Ecclesiasticum)", "passagem": "Commentaria in Ecclesiasticum VI, sobre 25,12 (PL 109, 947-948)", "texto": "«Feliz quem encontrou um amigo verdadeiro», a saber, aquele amigo que no Evangelho diz aos seus discípulos: «Chamei-vos amigos, porque vos dei a conhecer tudo o que ouvi de meu Pai».", "link": "https://archive.org/details/patrologiaecur109mign", "original": "Beatus qui invenit amicum verum, illum nimirum amicum qui in Evangelio discipulis suis ait: « Vos autem dixi amicos, quia omnia quaecunque audivi a Patre meo, nota feci vobis (Joan. xv). »"}
+     ]
+    },
+    {
+     "id": "temor",
+     "titulo": "O temor de Deus, acima da sabedoria e da ciência",
+     "versiculos": [13, 14, 15],
+     "itens": [
+      {"id": "ernaldo-temor-que-nunca-se-da-por-seguro", "autor": "Ernaldo de Bonneval", "sobre": "abade beneditino de Bonneval († depois de 1156), amigo de São Bernardo", "obra": "Sobre os dons do Espírito Santo (De donis Spiritus Sancti)", "passagem": "De donis Spiritus Sancti (PL 189, 1602)", "texto": "«Feliz o homem que está sempre temeroso». Põe-se «sempre» para que nunca, enquanto vive, presumindo da própria justiça, caia, por não temer nem se precaver. Sobre este tempo, diz a Escritura no Eclesiástico: «Como é grande quem encontrou a sabedoria e a ciência! Mas não está acima de quem teme a Deus».", "link": "https://mlat.uzh.ch/browser?text=11406", "original": "Beatus homo qui semper est pavidus. Ideo namque ponitur, semper, ne unquam, quoad vivit, de justitia praesumens, dum non timet neque cavet, cadat. De hoc tempore in Ecclesiastico Scriptura est: Magnus qui invenit sapientiam et scientiam; sed non est super timentem Deum"}
+     ]
+    }
+   ]
+  },
+  "4": {
+   "temas": [
+    {
+     "id": "tristeza",
+     "titulo": "A tristeza do coração, a pior das feridas",
+     "versiculos": [17, 18],
+     "itens": [
+      {"id": "tomas-suma-i-ii-35-dor-do-coracao", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Suma de Teologia (Summa theologiae)", "passagem": "I-II, q. 35, a. 7, corpo (Corpus Thomisticum (texto de E. Alarcón))", "texto": "Por isso, falando em sentido absoluto e próprio, a dor interior é mais forte que a dor exterior. Sinal disso é que alguém aceita voluntariamente até dores exteriores, para evitar uma dor interior.", "link": "https://www.corpusthomisticum.org/sth2026.html", "original": "Unde simpliciter et per se loquendo, dolor interior potior est quam dolor exterior. Cuius signum est, quod etiam dolores exteriores aliquis voluntarie suscipit, ut evitet interiorem dolorem."}
+     ]
+    },
+    {
+     "id": "eva",
+     "titulo": "«Pela mulher começou o pecado»: Adão e Eva, uma só carne",
+     "versiculos": [33],
+     "itens": [
+      {"id": "agostinho-pecado-pela-mulher-ou-por-adao-uma-carne", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Sobre os méritos e a remissão dos pecados (De peccatorum meritis et remissione)", "passagem": "De peccatorum meritis et remissione I (PL 44, 121)", "texto": "Como está escrito no Eclesiástico: «Pela mulher começou o pecado, e por causa dela todos morremos». Quer se diga «pela mulher», quer «por Adão», um e outro se referem ao primeiro homem, porque, como sabemos, a mulher vem do homem, e os dois são uma só carne. Daí também o que está escrito: «E serão dois numa só carne. Portanto, já não são dois», diz o Senhor, «mas uma só carne».", "link": "https://mlat.uzh.ch/browser?text=7479", "original": "sicut et in Ecclesiastico scriptum est, A muliere initium factum est peccati, et per illam omnes morimur. Sive autem a muliere, sive ab Adam dicatur, utrumque ad primum hominem pertinet: quoniam, sicut novimus, mulier ex viro est, et utriusque una caro est. Unde et illud quod scriptum est, Et erunt duo in carne una. Igitur jam non duo, inquit Dominus, sed una caro"},
+      {"id": "crisostomo-ana-nao-por-natureza-mas-por-escolha", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Homilias sobre Ana (De Anna sermones)", "passagem": "De Anna, sermão 4 (PG 54, 663)", "texto": "«Pela mulher começou o pecado, e por causa dela todos morremos.» […] Por isso é que admiro Ana sobretudo: porque ela repeliu essas acusações, desfez a queixa e, sendo do sexo caluniado e acusado, apagou todas as injúrias, ensinando pelas obras que também as outras não se tornaram assim por natureza, mas por escolha e por descuido próprio, e que neste sexo é possível alcançar a mais alta virtude.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/De%20Anna%20i.pdf", "original": "Ἀπὸ γὰρ γυναικὸς, φησὶν, ἀρχὴ ἁμαρτίας, καὶ δι' αὐτὴν ἀποθνήσκομεν πάντες [...] Διὰ τοῦτο μάλιστα αὐτὴν θαυμάζω, ὅτι τὰ ἐγκλήματα ταῦτα διεκρούσατο, ὅτι τὴν κατηγορίαν ἀπέθετο, ὅτι τοῦ διαβαλλομένου γένους οὖσα καὶ κατηγορουμένου, τὰ ὀνείδη πάντα ἀπετρίψατο, διὰ τῶν ἔργων παιδεύουσα, ὅτι κἀκεῖναι οὐ παρὰ τὴν φύσιν τοιαῦται γεγόνασιν, ἀλλὰ παρὰ τὴν προαίρεσιν καὶ τὴν οἰκείαν ὀλιγωρίαν, καὶ ὅτι ἐν τῷ γένει τούτῳ δυνατὸν ἄκρας ἀρετῆς ἐπιλαβέσθαι"}
+     ]
+    },
+    {
+     "id": "eva-e-maria",
+     "titulo": "Pela mulher veio a morte, pela mulher a boa notícia da vida",
+     "versiculos": [33],
+     "itens": [
+      {"id": "sermao-natal-pela-mulher-nasce-e-se-arranca", "autor": "Sermão antigo atribuído a Santo Agostinho", "sobre": "sermão do Apêndice dos sermões de Agostinho (séc. V–VI), de autor desconhecido", "obra": "Sermão do Natal entre os atribuídos a Agostinho (Sermones suppositii de tempore)", "passagem": "Sermão do Natal, 1 (PL 39, 1984)", "texto": "Pela mulher nasce o pecado. Pela mulher ele é arrancado. Hoje nos nasceu um menino, hoje um filho nos foi dado. Um menino, digo, não fraco pela delicadeza dos membros, mas ilustre por um nascimento sem culpa. […] Se, pois, o mundo, desgastado pela sujeira dos vícios, jazia horrivelmente cativo desde a origem, já no paraíso, a causa foi a mulher. Pois assim está escrito: «Pela mulher começou o pecado, e por causa dela todos morremos».", "link": "https://mlat.uzh.ch/browser?text=7340", "original": "Per feminam peccatum oritur. Per feminam eradicatur. Hodie puer natus est nobis, hodie filius datus est nobis. Puer, inquam, non teneritudine membrorum invalidus, sed inculpabili generatione praeclarus. [...] Ut igitur vitiorum sordibus obsoletus horribiliter squalesceret mundus ab origine jam in paradiso captivus, femina causa fuit. Sic enim scriptum est: A muliere initium factum est peccati, et per illam omnes morimur"},
+      {"id": "tomas-mt28-mulheres-primeiras-na-ressurreicao", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário ao Evangelho de Mateus (Super Matthaeum)", "passagem": "Cap. 28 (Corpus Thomisticum (texto de E. Alarcón))", "texto": "Quis aparecer primeiro a uma mulher, porque nisto, de certo modo, o sexo feminino é reabilitado: assim como no lugar da vida a mulher foi a primeira a ouvir a morte, assim no lugar da morte, por disposição divina, foi a primeira a ver a vida. Eclo 25,33: «Pela mulher começou o pecado».", "link": "https://www.corpusthomisticum.org/cml26.html", "original": "mulieri primo voluit apparere, quia in hoc quodammodo reparatur sexus muliebris: quia sicut mulier primo in loco vitae prius audivit mortem, sic in loco mortis per ordinationem divinam primo vidit vitam; Eccli. XXV, 33: a muliere initium peccati factum est."}
+     ]
+    },
+    {
+     "id": "agua",
+     "titulo": "«Não dês saída à água»: o pequeno descuido",
+     "versiculos": [34],
+     "itens": [
+      {"id": "hugo-cisterna-furo-pequeno", "autor": "Hugo de São Caro (atribuído)", "sobre": "dominicano e cardeal (c. 1195–1263), comentador de toda a Bíblia; comentário ao Apocalipse de atribuição incerta", "obra": "Postila sobre o Eclesiástico (Postilla super Ecclesiasticum)", "passagem": "Sobre Eclo 25,34 (ed. 1754, t. 3 (OCR do archive.org, grafia normalizada))", "texto": "Não dês à tua água, à que queres guardar, como é a água da cisterna, nem mesmo uma pequena saída, porque por um furo pequeno a cisterna inteira se esvaziaria.", "link": "https://archive.org/details/bub_gb_7_vY32B4lvYC", "original": "Non des aquae tuae, quam tibi vis servare, ut est aqua cisternae. Exitum nec modicum: quia per modicum foramen tota evacuaretur cisterna."}
+     ]
+    }
+   ]
+  }
+ }
 }
