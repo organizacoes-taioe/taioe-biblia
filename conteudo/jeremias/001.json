@@ -1,0 +1,40 @@
+{
+ "livro": "jeremias",
+ "cap": 1,
+ "estado": "em preparo",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Título do livro", "de": 1},
+  {"id": "2", "titulo": "A vocação de Jeremias", "de": 4},
+  {"id": "3", "titulo": "As duas visões e a missão do profeta", "de": 11}
+ ],
+ "texto": [
+  {"s": "Título do livro"},
+  {"v": 1, "t": "Palavras de Jeremias, filho de Helcias, um dos sacerdotes que viviam em Anatot, na terra de Benjamim."},
+  {"v": 2, "t": "A ele foi dirigida a palavra do Senhor nos dias de Josias, filho de Amon, rei de Judá, no décimo terceiro ano do seu reinado,"},
+  {"v": 3, "t": "e depois nos dias de Joaquim, filho de Josias, rei de Judá, até o fim do décimo primeiro ano de Sedecias, filho de Josias, rei de Judá, até a deportação de Jerusalém, no quinto mês."},
+  {"s": "A vocação de Jeremias"},
+  {"v": 4, "t": "A palavra do Senhor me foi dirigida nestes termos:"},
+  {"v": 5, "l": ["Antes de te formar no ventre materno, eu te conheci;", "antes que saísses do seio, eu te consagrei", "e te constituí profeta das nações."], "np": 1},
+  {"v": 6, "t": "Eu disse: Ah, Senhor Deus! Eis que não sei falar, porque sou jovem.", "np": 1},
+  {"v": 7, "l": ["Mas o Senhor me respondeu: Não digas: Sou jovem,", "pois irás a todos aqueles a quem eu te enviar", "e dirás tudo o que eu te ordenar."], "np": 1},
+  {"v": 8, "l": ["Não tenhas medo deles,", "pois estou contigo para te livrar,", "oráculo do Senhor."]},
+  {"v": 9, "l": ["Então o Senhor estendeu a mão e tocou a minha boca, e o Senhor me disse:", "Eis que ponho as minhas palavras na tua boca;"], "np": 1},
+  {"v": 10, "l": ["vê: hoje te constituo sobre as nações e sobre os reinos,", "para arrancar e para derrubar,", "para destruir e para demolir,", "para construir e para plantar."]},
+  {"s": "As duas visões e a missão do profeta"},
+  {"v": 11, "t": "A palavra do Senhor me foi dirigida nestes termos: Que vês, Jeremias? Eu respondi: Vejo um ramo de amendoeira."},
+  {"v": 12, "t": "E o Senhor me disse: Viste bem, pois eu vigio sobre a minha palavra, para realizá-la."},
+  {"v": 13, "t": "A palavra do Senhor me foi dirigida uma segunda vez: Que vês? Eu respondi: Vejo uma panela fervendo, que se inclina do lado do norte.", "np": 1},
+  {"v": 14, "l": ["E o Senhor me disse:", "Do norte irromperá a desgraça", "sobre todos os habitantes da terra."]},
+  {"v": 15, "l": ["Pois eis que vou chamar", "todas as famílias dos reinos do norte,", "oráculo do Senhor;", "eles virão, e cada um porá o seu trono", "à entrada das portas de Jerusalém,", "contra todas as suas muralhas ao redor", "e contra todas as cidades de Judá."]},
+  {"v": 16, "l": ["Pronunciarei contra eles as minhas sentenças", "por toda a sua maldade,", "porque me abandonaram,", "queimaram incenso a outros deuses", "e adoraram a obra das suas mãos."]},
+  {"v": 17, "l": ["Mas tu, cinge os teus rins,", "levanta-te e dize-lhes", "tudo o que eu te ordenar;", "não te assustes diante deles,", "senão eu te assustarei diante deles."], "np": 1},
+  {"v": 18, "l": ["Eis que hoje faço de ti", "uma cidade fortificada,", "uma coluna de ferro", "e muralhas de bronze", "contra toda a terra,", "contra os reis de Judá, contra os seus chefes,", "contra os seus sacerdotes e contra o povo da terra."]},
+  {"v": 19, "l": ["Eles lutarão contra ti, mas não te vencerão,", "pois estou contigo,", "oráculo do Senhor,", "para te livrar."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Jeremias", "texto": "Jeremias foi profeta em Jerusalém desde 627 antes de Cristo até depois da destruição da cidade pelos babilônios, em 587.", "origem": "projeto antigo, revista (sem a frase sobre a tradução grega; as datas dos vv. 2 e 3 vieram para cá)"},
+  {"id": "n02", "v": 11, "apos": "amendoeira", "texto": "Em hebraico, «amendoeira» (shaqed) soa como «o que vigia» (shoqed). A amendoeira é a primeira árvore a florir depois do inverno.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}
