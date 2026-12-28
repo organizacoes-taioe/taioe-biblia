@@ -1,0 +1,34 @@
+{
+ "livro": "oseias",
+ "cap": 5,
+ "estado": "em preparo",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Contra os sacerdotes, o povo e a casa do rei", "de": 1},
+  {"id": "2", "titulo": "A guerra entre irmãos", "de": 8}
+ ],
+ "texto": [
+  {"s": "Contra os sacerdotes, o povo e a casa do rei"},
+  {"v": 1, "l": ["Ouvi isto, sacerdotes,", "prestai atenção, casa de Israel,", "escutai, casa do rei,", "pois é contra vós o julgamento:", "fostes um laço em Masfa", "e uma rede estendida sobre o Tabor."]},
+  {"v": 2, "l": ["Os transviados foram fundo na matança;", "mas eu corrigirei a todos eles."]},
+  {"v": 3, "l": ["Eu conheço Efraim,", "e Israel não se esconde de mim;", "agora te prostituíste, Efraim,", "e Israel se contaminou."], "np": 1},
+  {"v": 4, "l": ["As suas obras não os deixam", "voltar para o seu Deus,", "porque um espírito de prostituição", "está no meio deles,", "e não conhecem o Senhor."]},
+  {"v": 5, "l": ["O orgulho de Israel testemunha contra ele;", "Israel e Efraim tropeçarão", "na sua iniquidade,", "e Judá também tropeça com eles."], "np": 1},
+  {"v": 6, "l": ["Com as suas ovelhas e os seus bois", "irão procurar o Senhor,", "mas não o encontrarão:", "ele se retirou deles."]},
+  {"v": 7, "l": ["Traíram o Senhor,", "porque geraram filhos estranhos;", "agora um mês os devorará, com as suas terras."]},
+  {"s": "A guerra entre irmãos"},
+  {"v": 8, "l": ["Tocai a corneta em Gabaá,", "a trombeta em Ramá;", "dai o alarme em Bet-Áven:", "atrás de ti, Benjamim!"]},
+  {"v": 9, "l": ["Efraim será devastado", "no dia do castigo;", "entre as tribos de Israel", "anuncio uma coisa certa."]},
+  {"v": 10, "l": ["Os chefes de Judá se tornaram", "como os que deslocam os marcos;", "sobre eles derramarei", "como água o meu furor."], "np": 1},
+  {"v": 11, "l": ["Efraim está oprimido,", "esmagado pelo julgamento,", "porque quis ir atrás de preceitos."]},
+  {"v": 12, "l": ["Eu sou como a traça para Efraim", "e como a cárie para a casa de Judá."]},
+  {"v": 13, "l": ["Efraim viu a sua doença,", "e Judá, a sua ferida;", "Efraim foi à Assíria", "e mandou mensageiros ao rei Jareb;", "mas ele não poderá curar-vos", "nem sarar a vossa ferida."], "np": 1},
+  {"v": 14, "l": ["Pois eu sou como um leão para Efraim", "e como um leão jovem para a casa de Judá;", "eu, eu mesmo, despedaço e vou embora,", "levo a presa, e ninguém a livra."]},
+  {"v": 15, "l": ["Irei, voltarei ao meu lugar,", "até que reconheçam a sua culpa", "e procurem a minha face;", "na sua angústia hão de buscar-me."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 8, "apos": "Ramá", "texto": "Gabaá, Ramá e Betel ficam no território de Benjamim, na fronteira entre os dois reinos, pouco ao norte de Jerusalém: o alarme anuncia a invasão.", "origem": "projeto antigo, revista: o lugar, sem o «talvez» da guerra siro-efraimita"},
+  {"id": "n02", "v": 13, "apos": "Assíria", "texto": "Os reis de Israel compraram com tributo a proteção da Assíria (2 Reis 15,19-20; 17,3), a potência que pouco depois destruiria o reino.", "origem": "nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}

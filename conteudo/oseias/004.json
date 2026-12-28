@@ -1,0 +1,42 @@
+{
+ "livro": "oseias",
+ "cap": 4,
+ "estado": "em preparo",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "A contenda do Senhor com os habitantes da terra", "de": 1},
+  {"id": "2", "titulo": "Contra os sacerdotes", "de": 4},
+  {"id": "3", "titulo": "Um espírito de prostituição", "de": 11}
+ ],
+ "texto": [
+  {"s": "A contenda do Senhor com os habitantes da terra"},
+  {"v": 1, "l": ["Ouvi a palavra do Senhor,", "filhos de Israel,", "pois o Senhor tem uma contenda", "com os habitantes da terra:", "não há fidelidade, nem misericórdia,", "nem conhecimento de Deus na terra."]},
+  {"v": 2, "l": ["Perjúrio e mentira,", "assassínio, roubo e adultério transbordam,", "e sangue derramado se junta a sangue derramado."]},
+  {"v": 3, "l": ["Por isso a terra está de luto,", "e desfalece todo aquele que nela habita,", "com os animais do campo e as aves do céu;", "até os peixes do mar desaparecem."]},
+  {"s": "Contra os sacerdotes"},
+  {"v": 4, "l": ["Mas que ninguém contenda,", "que ninguém repreenda:", "o teu povo é como os que contendem com o sacerdote."]},
+  {"v": 5, "l": ["Tropeçarás de dia,", "e também o profeta tropeçará contigo, de noite;", "e destruirei a tua mãe."]},
+  {"v": 6, "l": ["O meu povo perece", "por falta de conhecimento.", "Porque tu rejeitaste o conhecimento,", "eu te rejeitarei do meu sacerdócio;", "e, porque esqueceste a lei do teu Deus,", "também eu me esquecerei dos teus filhos."]},
+  {"v": 7, "l": ["Quanto mais se multiplicaram, mais pecaram contra mim;", "trocarei a sua glória em ignomínia."], "np": 1},
+  {"v": 8, "l": ["Alimentam-se do pecado do meu povo", "e anseiam pela sua iniquidade."]},
+  {"v": 9, "l": ["Como o povo, assim será o sacerdote:", "eu o castigarei pelos seus caminhos", "e lhe retribuirei as suas obras."]},
+  {"v": 10, "l": ["Comerão, mas não se saciarão;", "vão se prostituir, mas não crescerão,", "porque deixaram de atender ao Senhor."]},
+  {"s": "Um espírito de prostituição"},
+  {"v": 11, "l": ["A prostituição, o vinho e o vinho novo", "tiram o juízo."]},
+  {"v": 12, "l": ["O meu povo consulta o seu pedaço de madeira,", "e o seu cajado lhe dá respostas;", "pois um espírito de prostituição", "os fez errar,", "e eles se prostituem, deixando o seu Deus."]},
+  {"v": 13, "l": ["Oferecem sacrifícios no alto dos montes", "e queimam incenso nas colinas,", "debaixo do carvalho, do álamo e do terebinto,", "porque é boa a sua sombra;", "por isso as vossas filhas se prostituem,", "e as vossas noras cometem adultério."], "np": 1},
+  {"v": 14, "l": ["Não castigarei as vossas filhas", "por se prostituírem,", "nem as vossas noras", "por cometerem adultério,", "pois eles mesmos se retiram com as prostitutas", "e oferecem sacrifícios com as prostitutas sagradas;", "e o povo que não entende vai à ruína."]},
+  {"v": 15, "l": ["Se tu te prostituis, Israel,", "que Judá não se torne culpado;", "não vades a Guilgal,", "não subais a Bet-Áven", "e não jureis: Pela vida do Senhor!"], "np": 1},
+  {"v": 16, "l": ["Como uma novilha rebelde,", "rebelou-se Israel;", "agora o Senhor os apascentará", "como a um cordeiro em campo aberto."]},
+  {"v": 17, "l": ["Efraim se aliou aos ídolos:", "deixa-o!"], "np": 1},
+  {"v": 18, "l": ["Acabada a bebedeira,", "entregam-se à prostituição;", "os seus protetores amam com paixão a ignomínia."]},
+  {"v": 19, "l": ["O vento a prendeu nas suas asas,", "e terão vergonha dos seus sacrifícios."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 8, "apos": "povo", "texto": "Os sacerdotes comiam parte das vítimas oferecidas pelo pecado (Levítico 6,19).", "origem": "projeto antigo, revista: só o costume"},
+  {"id": "n02", "v": 14, "apos": "sagradas", "texto": "Mulheres ligadas aos santuários cananeus, onde a união com elas fazia parte do culto da fertilidade.", "origem": "projeto antigo, revista"},
+  {"id": "n03", "v": 15, "apos": "Bet-Áven", "texto": "«Casa da iniquidade»: nome de desprezo que o profeta dá a Betel («casa de Deus»), o santuário do reino do norte onde Jeroboão I tinha posto um bezerro de ouro (1 Reis 12,28-29).", "origem": "projeto antigo, revista"},
+  {"id": "n04", "v": 17, "apos": "Efraim", "texto": "Efraim, a tribo principal do reino do norte, dá nome ao reino inteiro.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}

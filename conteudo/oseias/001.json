@@ -1,0 +1,29 @@
+{
+ "livro": "oseias",
+ "cap": 1,
+ "estado": "em preparo",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "O profeta e o seu tempo", "de": 1},
+  {"id": "2", "titulo": "A mulher e os filhos do profeta", "de": 2}
+ ],
+ "texto": [
+  {"s": "O profeta e o seu tempo"},
+  {"v": 1, "t": "Palavra do Senhor dirigida a Oseias, filho de Beeri, nos dias de Ozias, Joatão, Acaz e Ezequias, reis de Judá, e nos dias de Jeroboão, filho de Joás, rei de Israel."},
+  {"s": "A mulher e os filhos do profeta"},
+  {"v": 2, "t": "Começo da palavra do Senhor por meio de Oseias. O Senhor disse a Oseias: Vai, toma para ti uma mulher de prostituição e filhos de prostituição, porque a terra não faz senão prostituir-se, afastando-se do Senhor."},
+  {"v": 3, "t": "Ele foi e tomou Gomer, filha de Diblaim; ela concebeu e lhe deu à luz um filho.", "np": 1},
+  {"v": 4, "t": "O Senhor lhe disse: Dá-lhe o nome de Jezrael, porque daqui a pouco castigarei a casa de Jeú pelo sangue de Jezrael e porei fim ao reino da casa de Israel."},
+  {"v": 5, "t": "Naquele dia, quebrarei o arco de Israel no vale de Jezrael."},
+  {"v": 6, "t": "Ela concebeu de novo e deu à luz uma filha. O Senhor lhe disse: Dá-lhe o nome de Não-Compadecida, porque não terei mais compaixão da casa de Israel, para lhe perdoar.", "np": 1},
+  {"v": 7, "t": "Mas terei compaixão da casa de Judá e os salvarei pelo Senhor, seu Deus; não os salvarei pelo arco, nem pela espada, nem pela guerra, nem pelos cavalos, nem pelos cavaleiros."},
+  {"v": 8, "t": "Depois de desmamar Não-Compadecida, ela concebeu e deu à luz um filho.", "np": 1},
+  {"v": 9, "t": "E o Senhor disse: Dá-lhe o nome de Não-Meu-Povo, porque vós não sois o meu povo, e eu não serei vosso."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Beeri", "texto": "Oseias pregou no reino do norte, Israel, nos últimos trinta anos antes da queda de Samaria, a capital, tomada pelos assírios em 722 antes de Cristo: primeiro na prosperidade do reinado de Jeroboão II, depois em anos de golpes e de reis assassinados. O seu livro abre a coleção dos doze Profetas Menores.", "origem": "projeto antigo, revista: a situação do livro (primeira nota do livro)"},
+  {"id": "n02", "v": 2, "apos": "afastando-se do Senhor", "texto": "A prostituição da terra é o culto dos baals, os deuses cananeus de quem se esperava a chuva e a colheita. A partir de Oseias, os profetas falam da aliança do Senhor com Israel como de um casamento, e da idolatria como de um adultério.", "origem": "nova, no lugar da «nota do tradutor» da partida, que interpretava o casamento do profeta"},
+  {"id": "n03", "v": 4, "apos": "Jezrael", "texto": "Em Jezrael, Jeú matou o rei Jorão e a rainha Jezabel e mandou matar toda a família de Acab, para tomar o trono (2 Reis 9–10); Jeroboão II era seu bisneto. O nome quer dizer «Deus semeia».", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}

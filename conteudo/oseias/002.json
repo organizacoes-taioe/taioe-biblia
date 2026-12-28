@@ -1,0 +1,49 @@
+{
+ "livro": "oseias",
+ "cap": 2,
+ "estado": "em preparo",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Os filhos do Deus vivo", "de": 1},
+  {"id": "2", "titulo": "A esposa infiel", "de": 4},
+  {"id": "3", "titulo": "O deserto e a porta de esperança", "de": 16},
+  {"id": "4", "titulo": "Eu te desposarei para sempre", "de": 20}
+ ],
+ "texto": [
+  {"s": "Os filhos do Deus vivo"},
+  {"v": 1, "l": ["O número dos filhos de Israel", "será como a areia do mar,", "que não se mede nem se conta.", "E, no lugar onde lhes diziam:", "«Vós não sois o meu povo»,", "lhes dirão: Filhos do Deus vivo."]},
+  {"v": 2, "l": ["Os filhos de Judá e os filhos de Israel", "se reunirão, todos juntos,", "estabelecerão para si um só chefe", "e subirão da terra,", "pois grande será o dia de Jezrael."], "np": 1},
+  {"v": 3, "l": ["Dizei aos vossos irmãos: Meu-Povo,", "e às vossas irmãs: Compadecida."]},
+  {"s": "A esposa infiel"},
+  {"v": 4, "l": ["Contendei com a vossa mãe, contendei,", "pois ela não é minha mulher,", "e eu não sou o seu marido;", "que ela afaste do rosto as suas prostituições", "e dentre os seios os seus adultérios,"]},
+  {"v": 5, "l": ["para que eu não a despoje e a deixe nua,", "exposta como no dia em que nasceu,", "não a torne como um deserto,", "não a deixe como uma terra árida", "e não a faça morrer de sede."]},
+  {"v": 6, "l": ["Não terei compaixão dos seus filhos,", "porque são filhos de prostituição,"], "np": 1},
+  {"v": 7, "l": ["pois a mãe deles se prostituiu,", "cobriu-se de vergonha aquela que os concebeu;", "ela disse: Irei atrás dos meus amantes,", "que me dão o meu pão e a minha água,", "a minha lã e o meu linho,", "o meu azeite e a minha bebida."]},
+  {"v": 8, "l": ["Por isso, eis que vou fechar", "o teu caminho com espinhos", "e levantar diante dela um muro,", "e ela não achará as suas veredas;"], "np": 1},
+  {"v": 9, "l": ["correrá atrás dos seus amantes,", "mas não os alcançará;", "irá procurá-los, mas não os achará.", "Então dirá: Vou voltar", "para o meu primeiro marido,", "pois eu estava melhor então do que agora."]},
+  {"v": 10, "l": ["Ela não reconheceu que era eu", "quem lhe dava o trigo, o vinho novo e o azeite,", "quem lhe multiplicava a prata", "e o ouro, que usaram para Baal."], "np": 1},
+  {"v": 11, "l": ["Por isso voltarei e tomarei", "o meu trigo no seu tempo", "e o meu vinho novo na sua estação;", "arrancarei a minha lã e o meu linho,", "que cobriam a sua nudez."]},
+  {"v": 12, "l": ["Agora vou descobrir a sua vergonha", "aos olhos dos seus amantes,", "e ninguém a livrará da minha mão."]},
+  {"v": 13, "l": ["Farei cessar toda a sua alegria,", "as suas festas, as suas luas novas,", "os seus sábados e todas as suas solenidades."], "np": 1},
+  {"v": 14, "l": ["Devastarei a sua videira e a sua figueira,", "das quais dizia: São a paga", "que me deram os meus amantes.", "Farei delas um matagal,", "e os animais do campo as devorarão."]},
+  {"v": 15, "l": ["Eu a castigarei pelos dias dos baals,", "em que lhes queimava incenso,", "se enfeitava com o seu anel e as suas joias", "e ia atrás dos seus amantes,", "e de mim se esquecia,", "oráculo do Senhor."]},
+  {"s": "O deserto e a porta de esperança"},
+  {"v": 16, "l": ["Por isso, eis que vou seduzi-la,", "levá-la ao deserto", "e falar-lhe ao coração."]},
+  {"v": 17, "l": ["Dali lhe darei as suas vinhas,", "e o vale de Acor como porta de esperança;", "ali ela responderá", "como nos dias da sua juventude,", "como no dia em que subiu da terra do Egito."]},
+  {"v": 18, "l": ["Naquele dia,", "oráculo do Senhor,", "tu me chamarás: Meu marido,", "e não me chamarás mais: Meu Baal."], "np": 1},
+  {"v": 19, "l": ["Tirarei da sua boca os nomes dos baals,", "e eles não serão mais lembrados pelo nome."]},
+  {"s": "Eu te desposarei para sempre"},
+  {"v": 20, "l": ["Naquele dia farei em favor deles uma aliança", "com os animais do campo, com as aves do céu", "e com os répteis da terra;", "o arco, a espada e a guerra,", "eu os quebrarei e banirei da terra,", "e farei que se deitem seguros."]},
+  {"v": 21, "l": ["Eu te desposarei para sempre;", "eu te desposarei na justiça e no direito,", "na misericórdia e na compaixão."], "np": 1},
+  {"v": 22, "l": ["Eu te desposarei na fidelidade,", "e conhecerás o Senhor."]},
+  {"v": 23, "l": ["Naquele dia, eu responderei,", "oráculo do Senhor,", "responderei aos céus,", "e eles responderão à terra;"], "np": 1},
+  {"v": 24, "l": ["a terra responderá", "ao trigo, ao vinho novo e ao azeite,", "e eles responderão a Jezrael."]},
+  {"v": 25, "l": ["Eu a semearei para mim na terra", "e terei compaixão de Não-Compadecida;", "direi a Não-Meu-Povo: «Tu és o meu povo»,", "e ele dirá: Meu Deus."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "Em muitas Bíblias, os dois primeiros versículos deste capítulo fecham o capítulo 1 (1,10-11), e o versículo 3 daqui é o 2,1 de lá.", "origem": "projeto antigo, revista: só a numeração"},
+  {"id": "n02", "v": 17, "apos": "Acor", "texto": "Acor quer dizer «desgraça». Nesse vale, à entrada da terra prometida, Acã foi apedrejado por ter roubado do que estava consagrado ao Senhor (Josué 7,24-26).", "origem": "projeto antigo, revista"},
+  {"id": "n03", "v": 18, "apos": "Baal", "texto": "Baal quer dizer «senhor» e «dono», e assim a esposa chamava o marido; era também o nome do deus cananeu da chuva e da fertilidade.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}

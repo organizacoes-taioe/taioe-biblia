@@ -1,0 +1,22 @@
+{
+ "livro": "oseias",
+ "cap": 3,
+ "estado": "em preparo",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "O profeta ama de novo a mulher adúltera", "de": 1}
+ ],
+ "texto": [
+  {"s": "O profeta ama de novo a mulher adúltera"},
+  {"v": 1, "t": "O Senhor me disse: Vai de novo, ama uma mulher amada por outro e adúltera, como o Senhor ama os filhos de Israel, embora eles se voltem para outros deuses e gostem dos bolos de passas."},
+  {"v": 2, "t": "Eu a comprei para mim por quinze siclos de prata e um hômer e meio de cevada."},
+  {"v": 3, "t": "E lhe disse: Por muitos dias ficarás à minha espera; não te prostituirás nem serás de homem algum, e eu também serei assim para contigo."},
+  {"v": 4, "t": "Pois por muitos dias os filhos de Israel ficarão sem rei e sem chefe, sem sacrifício e sem estela, sem efod e sem terafins.", "np": 1},
+  {"v": 5, "t": "Depois os filhos de Israel voltarão e procurarão o Senhor, seu Deus, e Davi, seu rei; e acorrerão, tremendo, ao Senhor e à sua bondade, nos últimos dias."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "passas", "texto": "Os bolos de passas eram oferecidos nas festas dos deuses cananeus.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 4, "apos": "terafins", "texto": "A estela era uma pedra erguida nos lugares de culto; o efod e os terafins serviam para consultar a divindade.", "origem": "nova: objetos de culto que o leitor não conhece"}
+ ],
+ "comentarios": {}
+}
