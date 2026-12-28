@@ -1,0 +1,45 @@
+{
+ "livro": "jeremias",
+ "cap": 18,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Na casa do oleiro", "de": 1},
+  {"id": "2", "titulo": "O povo que esqueceu o Senhor", "de": 13},
+  {"id": "3", "titulo": "Nova conspiração e súplica do profeta", "de": 18}
+ ],
+ "texto": [
+  {"s": "Na casa do oleiro"},
+  {"v": 1, "t": "Palavra que o Senhor dirigiu a Jeremias:"},
+  {"v": 2, "t": "Levanta-te e desce à casa do oleiro; lá te farei ouvir as minhas palavras."},
+  {"v": 3, "t": "Desci à casa do oleiro, e eis que ele trabalhava no torno."},
+  {"v": 4, "t": "E, quando o vaso que ele fazia com o barro se estragava nas suas mãos, ele fazia outro vaso, como lhe parecia bem."},
+  {"v": 5, "t": "Então a palavra do Senhor me foi dirigida:"},
+  {"v": 6, "t": "Não posso eu fazer convosco como fez este oleiro, casa de Israel?, oráculo do Senhor. Eis que, como o barro na mão do oleiro, assim sois vós na minha mão, casa de Israel."},
+  {"v": 7, "t": "Num momento falo contra uma nação ou contra um reino, para arrancá-lo, derrubá-lo e destruí-lo;"},
+  {"v": 8, "t": "mas, se essa nação contra a qual falei se converter da sua maldade, eu também me arrependerei do mal que tinha pensado fazer-lhe."},
+  {"v": 9, "t": "E num momento falo de uma nação ou de um reino, para edificá-lo e plantá-lo;"},
+  {"v": 10, "t": "mas, se ele fizer o que é mau aos meus olhos, sem escutar a minha voz, eu também me arrependerei do bem que tinha prometido fazer-lhe."},
+  {"v": 11, "t": "Agora, pois, fala aos homens de Judá e aos habitantes de Jerusalém: Assim diz o Senhor: Eis que estou preparando contra vós uma desgraça e tramando contra vós um plano; convertei-vos cada um do seu mau caminho, endireitai os vossos caminhos e as vossas ações."},
+  {"v": 12, "t": "Mas eles responderam: É inútil! Seguiremos os nossos próprios planos, e cada um agirá segundo a obstinação do seu coração perverso."},
+  {"s": "O povo que esqueceu o Senhor"},
+  {"v": 13, "l": ["Por isso assim diz o Senhor:", "Perguntai entre as nações:", "quem ouviu coisa semelhante?", "A virgem de Israel cometeu", "uma coisa horrível."]},
+  {"v": 14, "l": ["Acaso a neve do Líbano", "abandona os rochedos do campo?", "Ou secam as águas que brotam de longe,", "frescas e correntes?"], "np": 1},
+  {"v": 15, "l": ["Mas o meu povo se esqueceu de mim:", "queimam incenso ao nada;", "tropeçaram nos seus caminhos,", "nas veredas antigas,", "para andar por atalhos,", "por um caminho não aterrado,"], "np": 1},
+  {"v": 16, "l": ["fazendo da sua terra uma desolação,", "motivo de assobios para sempre:", "todo aquele que passar por ela ficará espantado", "e sacudirá a cabeça."], "np": 1},
+  {"v": 17, "l": ["Como o vento leste, eu os dispersarei", "diante do inimigo;", "mostrarei a eles as costas, e não o rosto,", "no dia da sua desgraça."], "np": 1},
+  {"s": "Nova conspiração e súplica do profeta"},
+  {"v": 18, "t": "Eles disseram: Vinde, tramemos um plano contra Jeremias, pois não faltará a lei ao sacerdote, nem o conselho ao sábio, nem a palavra ao profeta. Vinde, vamos feri-lo com a língua e não prestemos atenção a nenhuma das suas palavras."},
+  {"v": 19, "l": ["Presta atenção a mim, Senhor,", "e ouve a voz dos meus adversários."], "np": 1},
+  {"v": 20, "l": ["Acaso se paga o bem com o mal?", "Pois cavaram uma cova para a minha vida.", "Lembra-te de que estive diante de ti", "para falar em favor deles", "e afastar deles a tua ira."], "np": 1},
+  {"v": 21, "l": ["Por isso entrega os seus filhos à fome", "e deixa-os à mercê da espada;", "que as suas mulheres fiquem sem filhos e viúvas,", "que os seus homens sejam mortos pela peste,", "e os seus jovens, feridos pela espada na batalha."], "np": 1},
+  {"v": 22, "l": ["Que se ouçam gritos nas suas casas,", "quando de repente fizeres cair sobre eles os saqueadores;", "pois cavaram uma cova para me apanhar", "e esconderam laços para os meus pés."], "np": 1},
+  {"v": 23, "l": ["Mas tu, Senhor, conheces todos os planos deles", "contra mim, para me matar;", "não perdoes a sua iniquidade,", "não apagues da tua presença o seu pecado.", "Que eles tropecem diante de ti;", "age contra eles no tempo da tua ira."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 3, "apos": "torno", "texto": "O torno tinha dois discos no mesmo eixo: o oleiro girava com os pés o de baixo e moldava o barro no de cima.", "origem": "nova"},
+  {"id": "n02", "v": 16, "apos": "assobios", "texto": "Assobiar diante de uma ruína era sinal de espanto e de zombaria.", "origem": "nova"},
+  {"id": "n03", "v": 17, "apos": "leste", "texto": "O vento leste vem do deserto, quente e seco, e queima as plantações.", "origem": "nova"}
+ ],
+ "comentarios": {}
+}

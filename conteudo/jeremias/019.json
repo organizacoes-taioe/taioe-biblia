@@ -1,0 +1,33 @@
+{
+ "livro": "jeremias",
+ "cap": 19,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "O jarro do oleiro e o vale da Matança", "de": 1},
+  {"id": "2", "titulo": "O jarro quebrado", "de": 10}
+ ],
+ "texto": [
+  {"s": "O jarro do oleiro e o vale da Matança"},
+  {"v": 1, "t": "Assim diz o Senhor: Vai comprar um jarro de barro de um oleiro e leva contigo alguns anciãos do povo e alguns anciãos dos sacerdotes;"},
+  {"v": 2, "t": "sai para o vale de Ben-Enom, que fica à entrada da porta dos Cacos, e proclama ali as palavras que eu te disser."},
+  {"v": 3, "t": "Tu dirás: Ouvi a palavra do Senhor, reis de Judá e habitantes de Jerusalém: Assim diz o Senhor dos exércitos, o Deus de Israel: Eis que vou fazer vir sobre este lugar uma desgraça tal, que retinirão os ouvidos de todo aquele que dela ouvir falar,"},
+  {"v": 4, "t": "porque me abandonaram, profanaram este lugar e nele queimaram incenso a outros deuses, que nem eles, nem os seus pais, nem os reis de Judá conheciam, e encheram este lugar com o sangue de inocentes;"},
+  {"v": 5, "t": "construíram os lugares altos de Baal, para queimar no fogo os seus filhos em holocausto a Baal: coisa que eu não ordenei, nem disse, nem me veio ao coração."},
+  {"v": 6, "t": "Por isso eis que virão dias, oráculo do Senhor, em que este lugar não se chamará mais Tofet nem vale de Ben-Enom, mas vale da Matança."},
+  {"v": 7, "t": "Neste lugar frustrarei os planos de Judá e de Jerusalém; eu os farei cair pela espada diante dos seus inimigos e pela mão dos que procuram a sua vida, e darei os seus cadáveres como alimento às aves do céu e aos animais da terra."},
+  {"v": 8, "t": "Farei desta cidade um motivo de espanto e de assobios; todo aquele que passar por ela ficará espantado e assobiará diante de todas as suas feridas."},
+  {"v": 9, "t": "Eu os farei comer a carne dos seus filhos e a carne das suas filhas, e cada um comerá a carne do seu próximo, durante o cerco e na angústia a que os reduzirão os seus inimigos e os que procuram a sua vida."},
+  {"s": "O jarro quebrado"},
+  {"v": 10, "t": "Depois quebrarás o jarro diante dos homens que forem contigo,"},
+  {"v": 11, "t": "e lhes dirás: Assim diz o Senhor dos exércitos: Assim vou quebrar este povo e esta cidade, como se quebra um vaso de oleiro, que não pode mais ser consertado; e serão sepultados em Tofet, por falta de outro lugar para sepultar."},
+  {"v": 12, "t": "É assim que farei a este lugar, oráculo do Senhor, e aos seus habitantes, tornando esta cidade semelhante a Tofet;"},
+  {"v": 13, "t": "as casas de Jerusalém e as casas dos reis de Judá ficarão impuras como o lugar de Tofet: todas as casas sobre cujos terraços queimaram incenso a todo o exército do céu e ofereceram libações a outros deuses."},
+  {"v": 14, "t": "Jeremias voltou de Tofet, para onde o Senhor o tinha enviado a profetizar, e se pôs no átrio da casa do Senhor e disse a todo o povo:", "np": 1},
+  {"v": 15, "t": "Assim diz o Senhor dos exércitos, o Deus de Israel: Eis que vou fazer vir sobre esta cidade e sobre todas as cidades vizinhas todas as desgraças que anunciei contra ela, porque endureceram a cabeça para não escutar as minhas palavras."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 13, "apos": "terraços", "texto": "As casas tinham o teto plano, e nele se prestava culto aos astros.", "origem": "nova"}
+ ],
+ "comentarios": {}
+}

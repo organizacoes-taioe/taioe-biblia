@@ -1,0 +1,43 @@
+{
+ "livro": "jeremias",
+ "cap": 16,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "A vida do profeta como sinal", "de": 1},
+  {"id": "2", "titulo": "O novo êxodo, os pescadores e os caçadores", "de": 14},
+  {"id": "3", "titulo": "As nações virão ao Senhor", "de": 19}
+ ],
+ "texto": [
+  {"s": "A vida do profeta como sinal"},
+  {"v": 1, "t": "A palavra do Senhor me foi dirigida nestes termos:"},
+  {"v": 2, "t": "Não tomarás mulher, e não terás filhos nem filhas neste lugar."},
+  {"v": 3, "t": "Pois assim diz o Senhor a respeito dos filhos e das filhas que nascerem neste lugar, das mães que os derem à luz e dos pais que os gerarem nesta terra:"},
+  {"v": 4, "t": "Morrerão de doenças mortais, não serão lamentados nem sepultados; serão como esterco sobre a face da terra; acabarão pela espada e pela fome, e os seus cadáveres servirão de alimento às aves do céu e aos animais da terra."},
+  {"v": 5, "t": "Pois assim diz o Senhor: Não entres numa casa de luto, não vás lamentar nem te compadeças deles, pois retirei deste povo a minha paz, oráculo do Senhor, a bondade e a compaixão."},
+  {"v": 6, "t": "Grandes e pequenos morrerão nesta terra, e não serão sepultados nem lamentados; ninguém fará incisões nem raspará a cabeça por eles."},
+  {"v": 7, "t": "Não se partirá o pão para quem estiver de luto, para consolá-lo pela morte de alguém, nem lhe darão a beber o cálice da consolação pelo pai ou pela mãe.", "np": 1},
+  {"v": 8, "t": "Também não entres numa casa em festa, para te sentares com eles a comer e a beber."},
+  {"v": 9, "t": "Pois assim diz o Senhor dos exércitos, o Deus de Israel: Eis que vou fazer cessar neste lugar, diante dos vossos olhos e nos vossos dias, a voz da alegria e a voz do júbilo, a voz do noivo e a voz da noiva."},
+  {"v": 10, "t": "E, quando anunciares a este povo todas estas palavras e eles te perguntarem: Por que o Senhor decretou contra nós toda esta grande desgraça? Qual é a nossa culpa, qual é o pecado que cometemos contra o Senhor, nosso Deus?,", "np": 1},
+  {"v": 11, "t": "tu lhes responderás: É porque os vossos pais me abandonaram, oráculo do Senhor, correram atrás de outros deuses, serviram-nos e os adoraram; abandonaram-me e não guardaram a minha lei."},
+  {"v": 12, "t": "E vós agistes pior que os vossos pais: eis que cada um segue a obstinação do seu coração perverso, sem me escutar."},
+  {"v": 13, "t": "Por isso vos lançarei para fora desta terra para uma terra que nem vós nem os vossos pais conhecestes; e lá servireis a outros deuses dia e noite, pois não vos concederei a minha graça.", "np": 1},
+  {"s": "O novo êxodo, os pescadores e os caçadores"},
+  {"v": 14, "t": "Por isso eis que virão dias, oráculo do Senhor, em que não se dirá mais: Pela vida do Senhor, que tirou os filhos de Israel da terra do Egito!,"},
+  {"v": 15, "t": "mas: Pela vida do Senhor, que tirou os filhos de Israel da terra do norte e de todos os países para onde os tinha expulsado! E eu os farei voltar para a sua terra, que dei aos seus pais."},
+  {"v": 16, "t": "Eis que vou mandar muitos pescadores, oráculo do Senhor, e eles os pescarão; depois mandarei muitos caçadores, e eles os caçarão em todo monte, em toda colina e nas fendas das rochas."},
+  {"v": 17, "t": "Pois os meus olhos estão sobre todos os seus caminhos: eles não estão escondidos de mim, e a sua iniquidade não está oculta aos meus olhos."},
+  {"v": 18, "t": "Primeiro lhes retribuirei em dobro a sua iniquidade e o seu pecado, pois profanaram a minha terra com os cadáveres dos seus ídolos e encheram a minha herança com as suas abominações."},
+  {"s": "As nações virão ao Senhor"},
+  {"v": 19, "l": ["Senhor, minha força e minha fortaleza,", "meu refúgio no dia da angústia,", "a ti virão as nações desde os confins da terra e dirão:", "Os nossos pais só herdaram mentira,", "vaidade, que não serve para nada."]},
+  {"v": 20, "l": ["Pode um homem fazer para si deuses?", "Esses não são deuses!"], "np": 1},
+  {"v": 21, "l": ["Por isso eis que lhes farei conhecer,", "desta vez lhes farei conhecer", "a minha mão e o meu poder,", "e saberão que o meu nome é Senhor."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 2, "texto": "Em Israel, não ter mulher nem filhos era coisa quase desconhecida, e morrer sem descendência era tido como desgraça.", "origem": "nova"},
+  {"id": "n02", "v": 6, "apos": "cabeça", "texto": "Cortar a pele e raspar a cabeça eram gestos de luto dos povos vizinhos, proibidos pela Lei (Dt 14,1), mas praticados também em Israel.", "origem": "nova"},
+  {"id": "n03", "v": 7, "apos": "consolação", "texto": "Os parentes do morto jejuavam; depois do enterro, os amigos lhes levavam pão e vinho.", "origem": "nova"}
+ ],
+ "comentarios": {}
+}

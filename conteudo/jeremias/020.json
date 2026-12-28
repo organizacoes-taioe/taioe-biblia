@@ -1,0 +1,39 @@
+{
+ "livro": "jeremias",
+ "cap": 20,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Jeremias e o sacerdote Fassur", "de": 1},
+  {"id": "2", "titulo": "Seduziste-me, Senhor", "de": 7},
+  {"id": "3", "titulo": "Maldito o dia em que nasci", "de": 14}
+ ],
+ "texto": [
+  {"s": "Jeremias e o sacerdote Fassur"},
+  {"v": 1, "t": "O sacerdote Fassur, filho de Emer, que era o chefe da guarda da casa do Senhor, ouviu Jeremias profetizar estas palavras."},
+  {"v": 2, "t": "Então Fassur mandou açoitar o profeta Jeremias e o pôs no tronco que ficava na porta superior de Benjamim, na casa do Senhor."},
+  {"v": 3, "t": "No dia seguinte, Fassur tirou Jeremias do tronco, e Jeremias lhe disse: O Senhor já não te chama Fassur, mas Terror-por-todos-os-lados."},
+  {"v": 4, "t": "Pois assim diz o Senhor: Eis que farei de ti um terror para ti mesmo e para todos os teus amigos; eles cairão pela espada dos seus inimigos, e os teus olhos o verão; entregarei todo Judá nas mãos do rei da Babilônia, que os deportará para a Babilônia e os ferirá à espada."},
+  {"v": 5, "t": "Entregarei todas as riquezas desta cidade, todo o fruto do seu trabalho, tudo o que ela tem de precioso e todos os tesouros dos reis de Judá nas mãos dos seus inimigos, que os saquearão, os tomarão e os levarão para a Babilônia."},
+  {"v": 6, "t": "E tu, Fassur, com todos os que moram na tua casa, irás para o cativeiro; irás para a Babilônia, e lá morrerás e lá serás sepultado, tu e todos os teus amigos, a quem profetizaste mentiras."},
+  {"s": "Seduziste-me, Senhor"},
+  {"v": 7, "l": ["Seduziste-me, Senhor, e eu me deixei seduzir;", "foste mais forte do que eu e venceste.", "Tornei-me objeto de zombaria o dia inteiro,", "todos caçoam de mim."]},
+  {"v": 8, "l": ["Pois, cada vez que falo, tenho de gritar,", "de proclamar: Violência e destruição!", "A palavra do Senhor se tornou para mim", "motivo de insulto e de zombaria o dia inteiro."], "np": 1},
+  {"v": 9, "l": ["Eu dizia: Não pensarei mais nele,", "não falarei mais em seu nome.", "Mas era no meu coração como um fogo ardente,", "encerrado nos meus ossos:", "esforcei-me para contê-lo, e não pude."], "np": 1},
+  {"v": 10, "l": ["Ouvi as calúnias de muitos,", "terror por todos os lados:", "Denunciai-o! Vamos denunciá-lo!", "Todos os meus amigos espreitavam a minha queda:", "Talvez ele se deixe enganar, e o venceremos", "e nos vingaremos dele."], "np": 1},
+  {"v": 11, "l": ["Mas o Senhor está comigo como um guerreiro poderoso;", "por isso os meus perseguidores", "tropeçarão e não prevalecerão.", "Ficarão muito envergonhados, porque fracassaram;", "uma vergonha eterna, que nunca será esquecida."], "np": 1},
+  {"v": 12, "l": ["Senhor dos exércitos,", "que provas o justo e vês os rins e o coração,", "que eu veja a tua vingança contra eles,", "pois a ti confiei a minha causa."], "np": 1},
+  {"v": 13, "l": ["Cantai ao Senhor, louvai o Senhor,", "pois ele livrou a vida do pobre", "da mão dos malfeitores."], "np": 1},
+  {"s": "Maldito o dia em que nasci"},
+  {"v": 14, "l": ["Maldito o dia em que nasci!", "O dia em que minha mãe me deu à luz", "não seja bendito!"]},
+  {"v": 15, "l": ["Maldito o homem que levou a notícia a meu pai,", "dizendo: Nasceu-te um filho homem!,", "e o encheu de alegria!"], "np": 1},
+  {"v": 16, "l": ["Que esse homem seja como as cidades", "que o Senhor destruiu sem piedade;", "que ouça gritos de manhã", "e o alarido de guerra ao meio-dia,"], "np": 1},
+  {"v": 17, "l": ["porque não me fez morrer no seio materno,", "para que minha mãe fosse o meu sepulcro,", "e o seu seio ficasse grávido para sempre."]},
+  {"v": 18, "l": ["Por que saí do seio materno", "para ver sofrimento e aflição,", "e para que os meus dias se consumam na vergonha?"], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 2, "apos": "tronco", "texto": "Armação de madeira que prendia os pés e as mãos e mantinha o corpo curvado.", "origem": "nova"},
+  {"id": "n02", "v": 16, "apos": "cidades", "texto": "Sodoma e Gomorra (Gn 19,24-25).", "origem": "nova"}
+ ],
+ "comentarios": {}
+}
