@@ -1,0 +1,23 @@
+# Pistas (mod-catecismo)
+
+- Catecismo n.º 116 cita Jo 15, 5. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 140 cita Jo 15, 1-5. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 148 cita Jo 15, 5 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p1s2c1_198-421_po.html
+- Catecismo n.º 196 cita Jo 15, 3. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 243 cita Jo 15, 20. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 248 cita Jo 15, 26 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p1s2c1_198-421_po.html
+- Catecismo n.º 263 cita Jo 15, 26 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p1s2c1_198-421_po.html
+- Catecismo n.º 376 cita Jo 15, 5. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 382 cita Jo 15, 5. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 459 cita Jo 15, 12 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 492 cita Jo 15, 13. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 609 cita Jo 15, 13 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 640 cita Jo 15, 19-20. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 787 cita Jo 15, 4-5 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 1823 cita Jo 15, 9 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p3s1cap1_1699-1876_po.html
+- Catecismo n.º 1824 cita Jo 15, 9-10 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p3s1cap1_1699-1876_po.html
+- Catecismo n.º 1972 cita Jo 15, 15 — https://www.vatican.va/archive/cathechism_po/index_new/p3s1cap3_1949-2051_po.html
+- Catecismo n.º 2074 cita Jo 15, 5 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p3s2-intr_2052-2082_po.html
+- Catecismo n.º 2732 cita Jo 15, 5 — https://www.vatican.va/archive/cathechism_po/index_new/p4s1cap3_2697-2758_po.html
+- Catecismo n.º 2745 cita Jo 15, 16-17 — https://www.vatican.va/archive/cathechism_po/index_new/p4s1cap3_2697-2758_po.html
+- Catecismo cita Jo 15, 20. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html

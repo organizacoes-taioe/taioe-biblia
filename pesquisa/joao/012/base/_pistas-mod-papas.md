@@ -1,0 +1,68 @@
+# Pistas (mod-papas)
+
+- 12 luglio 1989 (Gv 12, 32), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890712.html
+- 13 de março de 2002 (Jo 12, 24), só cita — http://www.vatican.va/content/john-paul-ii/pt/audiences/2002/documents/hf_jp-ii_aud_20020313.html
+- Veritatis Splendor (6 de agosto de 1993) (Jo 12, 32), só cita — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html
+- 1° luglio 1987 (Gv 12, 27), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870701.html
+- 30 marzo 1988 (Gv 12, 27), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880330.html
+- 15 giugno 1988 (Gv 12, 32), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880615.html
+- 27 luglio 1988 (Gv 12, 31), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880727.html
+- 8 marzo 1989 (Gv 12, 32), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890308.html
+- Gaudium et spes (Gv12,31), só cita — cache/2corintios/modernos5/vat/gs.html
+- Gaudium et spes (Io 12,31), só cita — cache/2corintios/modernos5/vat/gsla.html
+- Lumen fidei (29 giugno 2013) (Gv 12,44-45), só cita — https://www.vatican.va/content/francesco/it/encyclicals/documents/papa-francesco_20130629_enciclica-lumen-fidei.html
+- Lumen gentium (Gv 12,32), só cita — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Io 12,32), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Lumen gentium (Io 12,32), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Udienza Generale del 18 febbraio 2026 - I Documenti del Concilio Vaticano II. II. Costituzione dogmatica Lumen gentium. 1. Il mistero della Chiesa, sacramento dell’unione con Dio e dell’unità di tutto il genere umano (Gv 12,32), só cita — http://www.vatican.va/content/leo-xiv/it/audiences/2026/documents/20260218-udienza-generale.html
+- Udienza Generale del 25 settembre 2024 - Ciclo di Catechesi. Lo Spirito e la Sposa. Lo Spirito Santo guida il popolo di Dio incontro a Gesù nostra speranza. 7. Gesù fu condotto dallo Spirito nel deserto. Lo Spirito Santo nostro alleato nella lotta contro lo spirito del male (Gv 12,31), só cita — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20240925-udienza-generale.html
+- Viaggio Apostolico in Georgia e Azerbaijan: Santa Messa nella chiesa dell’Immacolata nel Centro salesiano (Baku, 2 ottobre 2016) (Gv 12,26), só cita — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20161002_omelia-azerbaijan.html
+- Udienza Generale del 12 aprile 2017: La Speranza cristiana - 18. Speranze del mondo e speranza della Croce (cfr Gv 12,24-25) (Gv 12,24-25), só cita — https://www.vatican.va/content/francesco/it/audiences/2017/documents/papa-francesco_20170412_udienza-generale.html
+- Pellegrinaggio a Fátima: Santa Messa con il Rito della Canonizzazione dei Beati Francisco Marto e Jacinta Marto (Sagrato del Santuario di Nostra Signora di Fátima, 13 maggio 2017) (Gv 12,24), só cita — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170513_omelia-pellegrinaggio-fatima.html
+- Udienza Generale del 25 aprile 2018: Catechesi sul Battesimo: 3. La forza di vincere il male (Gv 12,31), só cita — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20180425_udienza-generale.html
+- Udienza Generale del 16 maggio 2018: Catechesi sul Battesimo. 6: Rivestiti di Cristo (Gv 12,36), só cita — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20180516_udienza-generale.html
+- Udienza Generale del 9 settembre 2026 - I Documenti del Concilio Vaticano II. IV. Costituzione pastorale Gaudium et spes (GS 12-22) 2. La dignità umana: dono e responsabilità (Gv 12,31), só cita — http://www.vatican.va/content/leo-xiv/it/audiences/2026/documents/20260909-udienza-generale.html
+- 28 de maio de 2003 (Jo 12, 32) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2003/documents/hf_jp-ii_aud_20030528.html
+- 11 febbraio 1987 (Gv 12, 15) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870211.html
+- 29 aprile 1987 (Gv 12, 34) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870429.html
+- 27 maggio 1987 (Gv 12,20-28) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870527.html
+- 30 settembre 1987 (Gv 12, 47) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870930.html
+- 21 ottobre 1987 (Gv 12, 37) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871021.html
+- 30 marzo 1988 (Gv 12, 27) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880330.html
+- 8 giugno 1988 (Gv 12, 49-50) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880608.html
+- 8 giugno 1988 (Gv 12, 32) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880608.html
+- 17 agosto 1988 (Gv 12, 26) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880817.html
+- 9 novembre 1988 (Gv 12, 23-24) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881109.html
+- 5 aprile 1989 (Gv 12, 32) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890405.html
+- 26 aprile 1989 (Gv 12, 32) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890426.html
+- 26 aprile 1989 (Gv 12, 32) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890426.html
+- 11 aprile 1990 (Gv 12, 24) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900411.html
+- 11 aprile 1990 (Gv 12, 32) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900411.html
+- Evangelium Vitae (25 de março de 1995) (Jo 12, 32) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Carta Encíclica Lumen fidei (29 de junho de 2013) (Jo 12, 46) — https://www.vatican.va/content/francesco/pt/encyclicals/documents/papa-francesco_20130629_enciclica-lumen-fidei.html
+- Lumen gentium (Gv 12,32) — cache/2corintios/modernos5/vat/lg.html
+- Dignitatis Humanae (Io. 12, 32 [nota]) — cache/2corintios/modernos67/vat/sel/vat-ii_decl_19651207_dignitatis-humanae_lt.html
+- Lumen gentium (Jo. 12,32) — cache/eclesiastico/modernos/papas/lumen.html
+- Lumen gentium (Jo. 12,32) — cache/eclesiastico/modernos/papas/lumen.html
+- Dei verbum (Jo. 12,32) — cache/joao/modernos/papas/vat-ii-dei-verbum.html
+- Gaudium et spes (Jo. 12,31) — cache/levitico/modernos/papas/vat2-gs.html
+- Deus caritas est (25 dicembre 2005) (Gv 12, 25) — http://www.vatican.va/content/benedict-xvi/it/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html
+- 3 novembre 2011: Cappella Papale in suffragio dei Cardinali e Vescovi defunti nel corso dell'anno (Gv 12,24) — http://www.vatican.va/content/benedict-xvi/it/homilies/2011/documents/hf_ben-xvi_hom_20111103_suffragio.html
+- 13 febbraio 2013: Processione Penitenziale - Santa Messa, benedizione e imposizione delle Ceneri (Gv 12,32) — http://www.vatican.va/content/benedict-xvi/it/homilies/2013/documents/hf_ben-xvi_hom_20130213_ceneri.html
+- Messaggio di Benedetto XVI per la Quaresima 2007 (Gv 12,32) — http://www.vatican.va/content/benedict-xvi/it/messages/lent/documents/hf_ben-xvi_mes_20061121_lent-2007.html
+- Salvifici Doloris (11 febbraio 1984) (Io. 12, 25 [nota]) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- Udienza Generale del 16 dicembre 2015: 2. I Segni del Giubileo (Gv 12,47) — https://www.vatican.va/content/francesco/it/audiences/2015/documents/papa-francesco_20151216_udienza-generale.html
+- Udienza Generale del 12 aprile 2017: La Speranza cristiana - 18. Speranze del mondo e speranza della Croce (cfr Gv 12,24-25) (Gv 12,24) — https://www.vatican.va/content/francesco/it/audiences/2017/documents/papa-francesco_20170412_udienza-generale.html
+- Udienza Generale del 12 aprile 2017: La Speranza cristiana - 18. Speranze del mondo e speranza della Croce (cfr Gv 12,24-25) (Gv 12,25) — https://www.vatican.va/content/francesco/it/audiences/2017/documents/papa-francesco_20170412_udienza-generale.html
+- Udienza Generale del 4 ottobre 2017: La Speranza cristiana - 35. Missionari di speranza oggi (Gv 12,24) — https://www.vatican.va/content/francesco/it/audiences/2017/documents/papa-francesco_20171004_udienza-generale.html
+- Udienza Generale del 6 marzo 2019 - Catechesi sul “Padre nostro”: 9. Venga il tuo regno (Gv 12,24) — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190306_udienza-generale.html
+- Udienza Generale del 17 aprile 2019, Catechesi - Pasqua: la preghiera al Padre nella prova (Gv 12,23-33) — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190417_udienza-generale.html
+- Lumen fidei (29 giugno 2013) (Gv 12,46) — https://www.vatican.va/content/francesco/it/encyclicals/documents/papa-francesco_20130629_enciclica-lumen-fidei.html
+- Lumen fidei (29 giugno 2013) (Gv 12,32) — https://www.vatican.va/content/francesco/it/encyclicals/documents/papa-francesco_20130629_enciclica-lumen-fidei.html
+- Domenica delle Palme - XXX Giornata Mondiale della Gioventù (29 marzo 2015) (Gv 12,26) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150329_omelia-palme.html
+- Viaggio Apostolico in Georgia e Azerbaijan: Santa Messa nello stadio M. Meskhi (Tbilisi, 1 ottobre 2016) (Gv 12,24) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20161001_omelia-georgia.html
+- Concelebrazione Eucaristica con i Missionari della Misericordia (10 aprile 2018) (Gv 12,32) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180410_omelia-missionari-divinamisericordia.html
+- Santa Messa e benedizione dei Palli per i nuovi Arcivescovi Metropoliti nella Solennità dei Santi Apostoli Pietro e Paolo (29 giugno 2018) (Gv 12,28) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180629_omelia-pallio.html
+- Visita Pastorale di Papa Francesco alla Diocesi di Palermo: Celebrazione della Santa Messa nella Memoria liturgica del Beato Pino Puglisi al Foro Italico (15 settembre 2018) (Gv 12,25) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180915_omelia-visitapastorale-palermo.html
+- Santa Messa del Crisma (18 aprile 2019) (Gv 12,32) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190418_omelia-crisma.html
+- Quaresima 2022: «Non stanchiamoci di fare il bene; se infatti non desistiamo a suo tempo mieteremo. Poiché dunque ne abbiamo l’occasione, operiamo il bene verso tutti» (Gal 6,9-10a) (Gv 12,24) — https://www.vatican.va/content/francesco/it/messages/lent/documents/20211111-messaggio-quaresima2022.html

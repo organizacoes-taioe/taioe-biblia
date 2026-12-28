@@ -1,0 +1,32 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, In Epistolam Joannis ad Parthos tractatus X, col. 2026 (cc 7322): «Joan. VII, 37» (v. 37)
+- Augustinus Hipponensis, Sermones de Scripturis, col. 0873 (cc 7334): «Joan. VII, 37» (v. 37)
+- Augustinus Hipponensis, Contra epistolam Manichaei, col. 0180 (cc 7440): «Joan. VII, 39 (nota de Migne)» (v. 39)
+- Santo Agostinho (354–430): mais 8 lugar(es) que citam ou tratam Jo 7, fora do teto.
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1157A (cc 6956): «Joan. VII, 38 (nota de Migne)» (v. 38)
+- Ambrosius Mediolanensis, De paradiso, col. 0280B (cc 21375): «Joan. VII, 37 (nota de Migne)» (v. 37)
+- Ambrosius Mediolanensis, Epistolarum classis I, col. 1043A (cc 21400): «Joan. VII, 16 (nota de Migne)» (v. 16)
+- Santo Ambrósio (c. 340–397): mais 16 lugar(es) que citam ou tratam Jo 7, fora do teto.
+- Hieronymus Stridonensis, De virginitate B. Mariae, col. 0194A (cc 7155): «Joan. VII, 3 (nota de Migne)» (v. 3)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0153A (cc 7170): «Joan. VII, 8 (nota de Migne)» (v. 8)
+- Hieronymus Stridonensis, Commentaria in Aggaeum, col. 1391B (cc 7176): «Joan. VII, 37» (v. 37)
+- São Jerônimo (c. 347–420), fora do comentário: mais 16 lugar(es) que citam ou tratam Jo 7, fora do teto.
+- Gregorius I, Moralia, col. 0579D (cc 21427): «Joan. VII, 48» (v. 48)
+- Gregorius I, Moralia II, col. 0100D (cc 8054): «Joan. VII, 38 (nota de Migne)» (v. 38)
+- Gregorius I, Homiliae in Ezechielem, col. 0888B (cc 21412): «Joan. VII, 38» (v. 38)
+- São Gregório Magno (c. 540–604): mais 8 lugar(es) que citam ou tratam Jo 7, fora do teto.
+- Hilarius Pictaviensis, De Trinitate, col. 0179A (cc 6871): «Joan. VII, 28» (v. 28)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0670B (cc 21450): «Joan. VII, 34» (v. 34)
+- Hilarius Pictaviensis, De Trinitate, col. 0361A (cc 6871): «Joan. VII, 38 (nota de Migne)» (v. 38)
+- Leo I, Sermones, col. 0410B (cc 7631): «Joan. VII, 39» (v. 39)
+- Cyprianus Carthaginensis, Epistolae 2, col. 0379C (cc 130): «Joan. VII, 37» (v. 37)
+- Cyprianus Carthaginensis, Epistolae de baptismate haereticorum, col. 1116A (cc 96): «Joan. VII, 37» (v. 37)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0722D (cc 11257): «Joan. VII, 37» (v. 37)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 1057D (cc 11258): «Joan. VII, 1» (v. 1)
+- Bernardus Claraevallensis, De baptismo, col. 1043D (cc 11192): «Joan. VII, 52 (nota de Migne)» (v. 52)
+- São Bernardo de Claraval (1090–1153): mais 10 lugar(es) que citam ou tratam Jo 7, fora do teto.
+- Joannes Cassianus, Collationes, col. 0789B (cc 7530): «Joan. VII (nota de Migne)» (v. 18)
+- Maximus Taurinensis, Expositiones de capitulis evangeliorum, col. 0808A (cc 7651): «Joan. VII, 28» (v. 28)
+- Beda, Allegorica expositio in Canticum Habacuc, col. 1245B (cc 8456): «Joan. VII, 38» (v. 38)
+- Outros Padres latinos (vários): mais 27 lugar(es) que citam ou tratam Jo 7, fora do teto.

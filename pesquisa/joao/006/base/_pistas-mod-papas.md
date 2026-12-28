@@ -1,0 +1,130 @@
+# Pistas (mod-papas)
+
+- Lumen gentium (Io. 6,69), só cita — cache/eclesiastico/modernos/papas/lumen.html
+- 12 luglio 1989 (Gv 6, 68), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890712.html
+- 6 giugno 1990 (Gv 6, 69), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900606.html
+- 25 de abril de 2001 (Jo 6, 55-56), só cita — http://www.vatican.va/content/john-paul-ii/pt/audiences/2001/documents/hf_jp-ii_aud_20010425.html
+- 4 de julho de 2001 (Jo 6, 68), só cita — http://www.vatican.va/content/john-paul-ii/pt/audiences/2001/documents/hf_jp-ii_aud_20010704.html
+- 13 de março de 2002 (Jo 6, 16-20), só cita — http://www.vatican.va/content/john-paul-ii/pt/audiences/2002/documents/hf_jp-ii_aud_20020313.html
+- 23 marzo 1988 (Gv 6, 38), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880323.html
+- Sacramentum Caritatis: Exortação Apostólica Pós-Sinodal sobre a Eucaristia fonte e ápice da vida e da missão da Igreja (22 de fevereiro de 2007) (Jo 6, 54), só cita — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20070222_sacramentum-caritatis.html
+- Sacramentum Caritatis: Exortação Apostólica Pós-Sinodal sobre a Eucaristia fonte e ápice da vida e da missão da Igreja (22 de fevereiro de 2007) (Jo 6, 57), só cita — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20070222_sacramentum-caritatis.html
+- Solennità di Maria SS.ma Madre di Dio – Santa Messa (1° gennaio 2026) (Gv 6,35), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260101-madre-di-dio.html
+- Lumen gentium (Gv 6,69 [nota]), só cita — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Io 6,69 [nota]), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Udienza Generale del 18 dicembre 2024 - Ciclo – Giubileo 2025. Gesù Cristo nostra speranza. I. L’infanzia di Gesù. 1. Genealogia di Gesù (Mt 1,1-17). L’ingresso del Figlio di Dio nella storia (Gv 6,42), só cita — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20241218-udienza-generale.html
+- Viaggio Apostolico in Irlanda: Santa Messa nel Phoenix Park (Dublino, 26 agosto 2018) (Gv 6,67), só cita — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180826_omelia-dublino.html
+- Viaggio Apostolico in Irlanda: Santa Messa nel Phoenix Park (Dublino, 26 agosto 2018) (Gv 6,68), só cita — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180826_omelia-dublino.html
+- Viaggio Apostolico in Macedonia del Nord: Santa Messa nella Piazza Macedonia (Skopje, 7 maggio 2019) (Gv 6,35), só cita — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190507_omelia-macedoniadelnord.html
+- Viaggio Apostolico in Macedonia del Nord: Santa Messa nella Piazza Macedonia (Skopje, 7 maggio 2019) (Gv 6,35), só cita — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190507_omelia-macedoniadelnord.html
+- Santa Messa in suffragio del defunto Romano Pontefice Francesco e dei Cardinali e Vescovi defunti nel corso dell’anno (3 novembre 2025) (Gv 6,68), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20251103-messa-cardinali-defunti.html
+- Santa Messa per il Giubileo dei Detenuti (14 dicembre 2025) (Gv 6,39), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20251214-giubileo-detenuti.html
+- Viaggio Apostolico in Angola: Santa Messa nella spianata di Saurimo (20 aprile 2026) (Gv 6,27), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260420-angola-messa-saurimo.html
+- Dignitatis Humanae (Io. 6, 44 [nota]), só cita — cache/2corintios/modernos67/vat/sel/vat-ii_decl_19651207_dignitatis-humanae_lt.html
+- Dignitatis Humanae (Io. 6, 67-68 [nota]), só cita — cache/2corintios/modernos67/vat/sel/vat-ii_decl_19651207_dignitatis-humanae_lt.html
+- Verbum Domini: Exortação Apostólica Pós-Sinodal sobre a Palavra de Deus na vida e na missão da Igreja (30 de setembro de 2010) (Jo 6, 53) — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20100930_verbum-domini.html
+- Verbum Domini: Exortação Apostólica Pós-Sinodal sobre a Palavra de Deus na vida e na missão da Igreja (30 de setembro de 2010) (Jo 6, 68) — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20100930_verbum-domini.html
+- Veritatis Splendor (6 de agosto de 1993) (Jo 6, 51-58) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html
+- Sacramentum Caritatis: Exortação Apostólica Pós-Sinodal sobre a Eucaristia fonte e ápice da vida e da missão da Igreja (22 de fevereiro de 2007) (Jo 6, 51) — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20070222_sacramentum-caritatis.html
+- Sacramentum Caritatis: Exortação Apostólica Pós-Sinodal sobre a Eucaristia fonte e ápice da vida e da missão da Igreja (22 de fevereiro de 2007) (Jo 6, 51) — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20070222_sacramentum-caritatis.html
+- Audiência Geral de 30 de janeiro de 2013: «Creio em Deus Pai Todo-Poderoso» (Jo 6, 32) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2013/documents/hf_ben-xvi_aud_20130130.html
+- 5 de junho de 2002 (Jo 6, 53) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2002/documents/hf_jp-ii_aud_20020605.html
+- 25 de junho de 2003 (Jo 6, 68) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2003/documents/hf_jp-ii_aud_20030625.html
+- 7 gennaio 1987 (Gv 6, 66-69) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870107.html
+- 22 aprile 1987 (Gv 6, 48) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870422.html
+- 15 luglio 1987 (Gv 6, 57) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870715.html
+- 15 luglio 1987 (Gv 6, 57) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870715.html
+- 22 luglio 1987 (Gv 6,57) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870722.html
+- 29 luglio 1987 (Gv 6, 11) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870729.html
+- 12 agosto 1987 (Gv 6, 63) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870812.html
+- 12 agosto 1987 (Gv 6, 63) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870812.html
+- 2 settembre 1987 (Gv 6, 62) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870902.html
+- 2 settembre 1987 (Gv 6, 20) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870902.html
+- 9 settembre 1987 (Gv 6, 35) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870909.html
+- 28 ottobre 1987 (Gv 6, 63) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871028.html
+- 2 dicembre 1987 (Gv 6, 29) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871202.html
+- 2 dicembre 1987 (Gv 6, 16-21) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871202.html
+- 16 dicembre 1987 (Gv 6, 66-69) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871216.html
+- 2 marzo 1988 (Gv 6, 69) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880302.html
+- 20 aprile 1988 (Gv 6, 68) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880420.html
+- 27 aprile 1988 (Gv 6, 15) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880427.html
+- 4 maggio 1988 (Gv 6, 66) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880504.html
+- 13 luglio 1988 (Gv 6, 51) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880713.html
+- 13 luglio 1988 (Gv 6, 57) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880713.html
+- 15 marzo 1989 (Gv 6, 54) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890315.html
+- 5 aprile 1989 (Gv 6, 61) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890405.html
+- 17 maggio 1989 (Gv 6, 68) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890517.html
+- 6 settembre 1989 (Gv 6, 63) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890906.html
+- 13 settembre 1989 (Gv 6, 27) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890913.html
+- 25 ottobre 1989 (Gv 6, 67) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19891025.html
+- 8 agosto 1990 (Gv 6, 63) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900808.html
+- 31 ottobre 1990 (Gv 6, 63) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19901031.html
+- 30 gennaio 1991 (Gv 6, 63) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910130.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Jo 6, 68) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- 29 de Março de 2000 (Jo 6, 26-58) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2000/documents/hf_jp-ii_aud_20000329.html
+- Evangelium Vitae (25 de março de 1995) (Jo 6, 56) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Evangelium Vitae (25 de março de 1995) (Jo 6, 33) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Evangelium Vitae (25 de março de 1995) (Jo 6, 68-69) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Audiência Geral de 28 de novembro de 2018 (Jo 6, 63) — https://www.vatican.va/content/francesco/pt/audiences/2018/documents/papa-francesco_20181128_udienza-generale.html
+- Redemptor Hominis (4 de março de 1979) (Jo 6, 68 [nota]) — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_04031979_redemptor-hominis.html
+- Mysterium Fidei (3 de setembro 1965) (Jo 6,55 [nota]) — https://www.vatican.va/content/paul-vi/pt/encyclicals/documents/hf_p-vi_enc_03091965_mysterium.html
+- Mysterium Fidei (3 de setembro 1965) (Jo 6,61-69 [nota]) — https://www.vatican.va/content/paul-vi/pt/encyclicals/documents/hf_p-vi_enc_03091965_mysterium.html
+- Mysterium Fidei (3 de setembro 1965) (Jo 6,48 [nota]) — https://www.vatican.va/content/paul-vi/pt/encyclicals/documents/hf_p-vi_enc_03091965_mysterium.html
+- Lumen gentium (Io. 6,69 [nota]) — cache/eclesiastico/modernos/papas/lumen.html
+- Dei verbum (Jo. 6,68) — cache/joao/modernos/papas/vat-ii-dei-verbum.html
+- Angelus, 20 agosto 2006 - Castel Gandolfo (Gv 6, 51) — http://www.vatican.va/content/benedict-xvi/it/angelus/2006/documents/hf_ben-xvi_ang_20060820.html
+- Angelus, 23 agosto 2009 (Gv. 6,51) — http://www.vatican.va/content/benedict-xvi/it/angelus/2009/documents/hf_ben-xvi_ang_20090823.html
+- Angelus, 23 agosto 2009 (Gv 6, 64) — http://www.vatican.va/content/benedict-xvi/it/angelus/2009/documents/hf_ben-xvi_ang_20090823.html
+- Angelus, 26 agosto 2012 (Gv 6,66) — http://www.vatican.va/content/benedict-xvi/it/angelus/2012/documents/hf_ben-xvi_ang_20120826.html
+- Angelus, 26 agosto 2012 (Gv 6,67) — http://www.vatican.va/content/benedict-xvi/it/angelus/2012/documents/hf_ben-xvi_ang_20120826.html
+- Angelus, 26 agosto 2012 (Gv 6,70) — http://www.vatican.va/content/benedict-xvi/it/angelus/2012/documents/hf_ben-xvi_ang_20120826.html
+- Deus caritas est (25 dicembre 2005) (Gv 6, 31-33) — http://www.vatican.va/content/benedict-xvi/it/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html
+- Mulieris Dignitatem (15 agosto 1988) (Gv 6, 68) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Redemptoris Missio (7 dicembre 1990) (Gv 6,44) — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Udienza Generale del 30 settembre 2026 - Catechesi. Il Viaggio apostolico in Francia e all’UNESCO (Gv 6,51) — http://www.vatican.va/content/leo-xiv/it/audiences/2026/documents/20260930-udienza-generale.html
+- Santa Messa con Ordinazioni Sacerdotali (27 giugno 2025) (Gv 6,39) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250627-omelia-giubileo-sacerdoti.html
+- Concelebrazione Eucaristica per il Giubileo dei Giovani (3 agosto 2025) (Gv 6,1-13) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250803-omelia-giubileo-giovani.html
+- Viaggio Apostolico in Camerun: Santa Messa nel “Japoma Stadium” (Douala, 17 aprile 2026) (Gv 6,1-15) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260417-camerun-messa-japoma-stadium.html
+- Viaggio Apostolico in Camerun: Santa Messa all’Aeroporto di Yaoundé-Ville (18 aprile 2026) (Gv 6,16-21) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260418-camerun-messa-yaounde.html
+- Viaggio Apostolico in Angola: Santa Messa nella spianata di Saurimo (20 aprile 2026) (Gv 6,26) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260420-angola-messa-saurimo.html
+- Viaggio Apostolico in Angola: Santa Messa nella spianata di Saurimo (20 aprile 2026) (Gv 6,29) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260420-angola-messa-saurimo.html
+- Viaggio Apostolico in Guinea Equatoriale: Santa Messa nella Basilica dell’Immacolata Concezione (Mongomo, 22 aprile 2026) (Gv 6,35) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260422-guinea-equatoriale-messa-mongomo.html
+- Viaggio Apostolico in Guinea Equatoriale: Santa Messa nello Stadio di Malabo (23 aprile 2026) (Gv 6,46) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260423-guinea-equatoriale-messa-malabo.html
+- Santi Pietro e Paolo, apostoli – Santa Messa con la benedizione e l’imposizione dei Palli ai nuovi Arcivescovi Metropoliti (29 giugno 2026) (Gv 6,68) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260629-pietro-e-paolo.html
+- Angelus, 22 agosto 2021 (Gv 6,60-69) — https://www.vatican.va/content/francesco/it/angelus/2021/documents/papa-francesco_angelus_20210822.html
+- Udienza Generale del 12 febbraio 2014 (Gv 6,54) — https://www.vatican.va/content/francesco/it/audiences/2014/documents/papa-francesco_20140212_udienza-generale.html
+- Udienza Generale del 12 febbraio 2014 (Gv 6,54) — https://www.vatican.va/content/francesco/it/audiences/2014/documents/papa-francesco_20140212_udienza-generale.html
+- Udienza Giubilare del 14 maggio 2016: Misericordia come Impietosirsi (Gv 6,48-55) — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20160514_udienza-giubilare.html
+- Udienza Generale del 19 ottobre 2016: 33. Dar da Mangiare agli affamati. Dar da bere agli assetati (Gv 6,5) — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20161019_udienza-generale.html
+- Udienza Generale del 19 ottobre 2016: 33. Dar da Mangiare agli affamati. Dar da bere agli assetati (Gv 6,35) — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20161019_udienza-generale.html
+- Udienza Generale dell'8 novembre 2017: La Santa Messa - 1. Introduzione (Gv 6,53-54) — https://www.vatican.va/content/francesco/it/audiences/2017/documents/papa-francesco_20171108_udienza-generale.html
+- Udienza Generale del 21 marzo 2018: La Santa Messa - 14. Liturgia eucaristica. IV. La Comunione (Gv 6,56) — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20180321_udienza-generale.html
+- Udienza Generale del 28 novembre 2018: Catechesi sui Comandamenti, 14-B: La legge nuova in Cristo e i desideri secondo lo Spirito (Gv 6,63) — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20181128_udienza-generale.html
+- Udienza Generale del 27 marzo 2019 - Catechesi sul “Padre nostro”: 11. Dacci il nostro pane quotidiano (Gv 6,9) — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190327_udienza-generale.html
+- Udienza Generale del 18 dicembre 2019 - Catechesi: Il presepe, Vangelo domestico (Gv 6,34) — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20191218_udienza-generale.html
+- Udienza Generale dell'8 aprile 2020 (Gv 6,15) — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200408_udienza-generale.html
+- Udienza Generale del 17 novembre 2021: Catechesi su San Giuseppe - 1. San Giuseppe e l’ambiente in cui è vissuto (Gv 6,51) — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20211117_udienza-generale.html
+- Udienza Generale del 5 aprile 2023 - Catechesi. “Il Crocifisso, sorgente di speranza” (Gv 6,15) — https://www.vatican.va/content/francesco/it/audiences/2023/documents/20230405-udienza-generale.html
+- Udienza Generale del 12 febbraio 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. I. L’infanzia di Gesù. 5. «È nato per voi un Salvatore, che è Cristo Signore» (Lc 2,11). La nascita di Gesù e la visita dei pastori (Gv 6,51) — https://www.vatican.va/content/francesco/it/audiences/2025/documents/20250212-udienza-generale.html
+- Lumen fidei (29 giugno 2013) (Gv 6,30) — https://www.vatican.va/content/francesco/it/encyclicals/documents/papa-francesco_20130629_enciclica-lumen-fidei.html
+- Santa Messa nella Solennità del Santissimo Corpo e Sangue di Cristo (19 giugno 2014) (Gv 6,51) — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20140619_omelia-corpus-domini.html
+- Santa Messa nella Piana di Sibari (21 giugno 2014) (Gv 6,51) — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20140621_cassano-omelia.html
+- Visita Pastorale: Concelebrazione Eucaristica in Piazza Plebiscito (Napoli, 21 marzo 2015) (Gv 6,68) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150321_omelia-pompei-napoli.html
+- Liturgia della Parola per la Giornata Mondiale di Preghiera per la Cura del Creato (1° settembre 2015) (Gv 6, 12) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150901_omelia-giornata-cura-creato.html
+- Santa Messa nella Solennità del Santissimo Corpo e Sangue di Cristo (26 maggio 2016) (Gv 6,48-58) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160526_omelia-corpus-domini.html
+- Santa Messa in Commemorazione di tutti i fedeli defunti (Cimitero di Prima Porta, 2 novembre 2016) (Gv 6,40) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20161102_omelia-fedeli-defunti.html
+- Santa Messa nella Solennità del Santissimo Corpo e Sangue di Cristo (18 giugno 2017) (Gv 6,51) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170618_omelia-corpus-domini.html
+- Cappella papale in suffragio dei Cardinali e Vescovi defunti nel corso dell'anno (3 novembre 2017) (Gv 6,51) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20171103_omelia-suffragio-defunti.html
+- Visita Pastorale a Molfetta (Bari): Concelebrazione eucaristica (Porto di Molfetta, 20 aprile 2018) (Gv 6,53) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180420_omelia-molfetta.html
+- Viaggio Apostolico in Irlanda: Santa Messa nel Phoenix Park (Dublino, 26 agosto 2018) (Gv 6,63) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180826_omelia-dublino.html
+- Viaggio Apostolico in Bulgaria: Santa Messa con le prime Comunioni nella Chiesa del Sacro Cuore di Rakovsky (6 maggio 2019) (Gv 6,1-15) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190506_omelia-rakovsky-bulgaria.html
+- Viaggio Apostolico in Macedonia del Nord: Santa Messa nella Piazza Macedonia (Skopje, 7 maggio 2019) (Gv 6,35) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190507_omelia-macedoniadelnord.html
+- Santa Messa nella Solennità del Santissimo Corpo e Sangue di Cristo (23 giugno 2019) (Gv 6,33) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190623_omelia-corpusdomini.html
+- Santa Messa in suffragio dei Cardinali e Vescovi defunti nel corso dell'anno (4 novembre 2019) (Gv 6,40) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20191104_omelia-suffragio-defunti.html
+- Santa Messa in suffragio dei Cardinali e Vescovi defunti nel corso dell'anno (4 novembre 2019) (Gv 6,37) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20191104_omelia-suffragio-defunti.html
+- Santa Messa in suffragio dei Cardinali e Vescovi defunti nel corso dell'anno (4 novembre 2019) (Gv 6,39) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20191104_omelia-suffragio-defunti.html
+- Santa Messa per i defunti e preghiera alle tombe del cimitero (Chiesa del Pontificio Collegio Teutonico di Santa Maria in Camposanto, 2 novembre 2020) (Gv 6,37) — https://www.vatican.va/content/francesco/it/homilies/2020/documents/papa-francesco_20201102_omelia-defunti.html
+- Santa Messa - Giornata mondiale dei nonni e degli anziani (25 luglio 2021) (Gv 6,5) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/20210725-omelia-giornatanonni-anziani.html
+- Santa Messa - Giornata mondiale dei nonni e degli anziani (25 luglio 2021) (Gv 6,12) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/20210725-omelia-giornatanonni-anziani.html
+- Santa Messa del Crisma (6 aprile 2023) (Gv 6,63) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230406-omelia-crisma.html
+- Concistoro Ordinario Pubblico per la creazione di nuovi Cardinali (7 dicembre 2024) (Gv 6,39) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20241207-omelia-concistoro.html

@@ -1,0 +1,33 @@
+# Pistas (mod-catecismo)
+
+- Catecismo 456–483: o Verbo fez-se carne (Jo 1,14) — https://www.vatican.va/archive/cathechism_po/index_new/ (números de memória: conferir)
+- Catecismo n.º 94 cita Jo 1, 33-34. — https://www.vatican.va/archive/cathechism_po/index_new/p2s2cap1_1210-1419_po.html
+- Catecismo n.º 127 cita Jo 1, 31-34. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 151 cita Jo 1, 18 — https://www.vatican.va/archive/cathechism_po/index_new/p1s1c3_142-184_po.html
+- Catecismo n.º 155 cita Jo 1, 13. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 218 cita Jo 1, 14. — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p3s2cap2_2196-2557_po.html
+- Catecismo n.º 224 cita Jo 1, 13. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 225 cita Jo 1, 12. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 241 cita Jo 1, 1 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p1s2c1_198-421_po.html
+- Catecismo n.º 260 cita Jo 1 , 32-33 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 291 cita Jo 1, 1-3 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p1s2c1_198-421_po.html
+- Catecismo n.º 349 cita Jo 1, 19 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 402 cita Jo 1, 43. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 408 cita Jo 1, 29 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p1s2c1_198-421_po.html
+- Catecismo n.º 419 cita Jo 1, 14. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 423 cita Jo 1, 14 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 438 cita Jo 1, 31 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 445 cita Jo 1, 14 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 461 cita Jo 1, 14 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 465 cita Jo 1, 29.36. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 483 cita Jo 1, 4 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 486 cita Jo 1, 29 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 504 cita Jo 1, 16 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 505 cita Jo 1, 13 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 523 cita Jo 1, 29 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 530 cita Jo 1, 11 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 536 cita Jo 1, 29 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 717 cita Jo 1, 6 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 719 cita Jo 1, 7 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 1216 cita Jo 1, 9 — https://www.vatican.va/archive/cathechism_po/index_new/p2s2cap1_1210-1419_po.html
+- Catecismo n.º 1505 cita Jo 1, 29 — https://www.vatican.va/archive/cathechism_po/index_new/p2s2cap1_1420-1532_po.html

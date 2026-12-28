@@ -1,0 +1,68 @@
+# Pistas (mod-papas)
+
+- Redemptor Hominis (4 de março de 1979) (Jo 11:25 [nota]), só cita — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_04031979_redemptor-hominis.html
+- Lumen gentium (Jo. 11,52), só cita — cache/eclesiastico/modernos/papas/lumen.html
+- Evangelium Vitae (25 de março de 1995) (Jo 11, 26), só cita — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- 30 agosto 1989 (Gv 11, 52), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890830.html
+- 31 luglio 1991 (Gv 11, 52), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910731.html
+- 9 settembre 1987 (Gv 11,25), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870909.html
+- 8 marzo 1989 (Gv 11, 46-54), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890308.html
+- Sacramentum Caritatis: Exortação Apostólica Pós-Sinodal sobre a Eucaristia fonte e ápice da vida e da missão da Igreja (22 de fevereiro de 2007) (Jo 11, 52), só cita — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20070222_sacramentum-caritatis.html
+- Lumen gentium (Gv 11,52), só cita — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Io 11,52), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Udienza Generale del 9 marzo 2011: Mercoledì delle Ceneri (Gv 11,1-45), só cita — http://www.vatican.va/content/benedict-xvi/it/audiences/2011/documents/hf_ben-xvi_aud_20110309.html
+- 4 marzo 1992 (Gv 11, 52), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1992/documents/hf_jp-ii_aud_19920304.html
+- Santa Messa con i Nuovi Cardinali e il Collegio Cardinalizio (15 febbraio 2015) (Gv 11, 50), só cita — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150215_omelia-nuovi-cardinali.html
+- Udienza Generale del 17 giugno 2015: La Famiglia - 19. Lutto (Gv 11,25), só cita — https://www.vatican.va/content/francesco/it/audiences/2015/documents/papa-francesco_20150617_udienza-generale.html
+- Veglia Pasquale nella Notte Santa (31 marzo 2018) (Gv 11,50), só cita — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180331_omelia-veglia-pasquale.html
+- Santa Messa in suffragio dei Cardinali e dei Vescovi defunti nel corso dell'anno (5 novembre 2020) (Gv 11,25-26), só cita — https://www.vatican.va/content/francesco/it/homilies/2020/documents/papa-francesco_20201105_omelia-suffragio.html
+- Audiência Geral de 14 de dezembro de 2011: A oração diante da acção benéfica e curadora de Deus (Jo 11, 42) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2011/documents/hf_ben-xvi_aud_20111214.html
+- 25 novembre 1987 (Gv 11, 38-43) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871125.html
+- 25 novembre 1987 (Gv 11, 53) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871125.html
+- 16 dicembre 1987 (Gv 11, 25-27) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871216.html
+- 3 febbraio 1988 (Gv 11, 33-35) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880203.html
+- 3 febbraio 1988 (Gv 11, 5) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880203.html
+- 28 settembre 1988 (Gv 11, 47-50) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880928.html
+- 19 ottobre 1988 (Gv 11, 52) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881019.html
+- 1º febbraio 1989 (Gv 11, 42-44) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890201.html
+- 8 marzo 1989 (Gv 11, 4) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890308.html
+- 24 gennaio 1990 (Gv 11, 52) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900124.html
+- 11 luglio 1990 (Gv 11, 42) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900711.html
+- 31 luglio 1991 (Gv 11, 51-52) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910731.html
+- Reconciliatio et Paenitentia (2 de dezembro de 1984) (Jo 11, 52 [nota]) — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Jo 11, 5) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Evangelium Vitae (25 de março de 1995) (Jo 11, 25-26) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Evangelium Vitae (25 de março de 1995) (Jo 11, 25) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Jo 11, 1-44) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Jo 11, 33) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Jo 11, 33) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- Carta Encíclica Lumen fidei (29 de junho de 2013) (Jo 11, 40) — https://www.vatican.va/content/francesco/pt/encyclicals/documents/papa-francesco_20130629_enciclica-lumen-fidei.html
+- Sacrosanctum Concilium (Io 11,52 [nota]) — cache/2corintios/modernos67/vat/sel/vat-ii_const_19631204_sacrosanctum-concilium_lt.html
+- Sacrosanctum Concilium (Jo. 11,52 [nota]) — cache/levitico/modernos/papas/vat2-sc.html
+- Udienza Generale del 27 settembre 2006: Tommaso (Gv 11, 16) — http://www.vatican.va/content/benedict-xvi/it/audiences/2006/documents/hf_ben-xvi_aud_20060927.html
+- Udienza Generale del 27 settembre 2006: Tommaso (Gv 11, 16) — http://www.vatican.va/content/benedict-xvi/it/audiences/2006/documents/hf_ben-xvi_aud_20060927.html
+- Udienza Generale del 2 novembre 2011: La Commemorazione di tutti i fedeli defunti (Gv 11,25-26) — http://www.vatican.va/content/benedict-xvi/it/audiences/2011/documents/hf_ben-xvi_aud_20111102.html
+- 13 febbraio 2013: Processione Penitenziale - Santa Messa, benedizione e imposizione delle Ceneri (Gv 11,52) — http://www.vatican.va/content/benedict-xvi/it/homilies/2013/documents/hf_ben-xvi_hom_20130213_ceneri.html
+- Messaggio di Benedetto XVI per la Quaresima 2011 (Gv 11,25-26) — http://www.vatican.va/content/benedict-xvi/it/messages/lent/documents/hf_ben-xvi_mes_20101104_lent-2011.html
+- Reconciliatio et Paenitentia (2 dicembre 1984) (Gv 11,52) — http://www.vatican.va/content/john-paul-ii/it/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html
+- Mulieris Dignitatem (15 agosto 1988) (Gv 11, 5) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Redemptoris Missio (7 dicembre 1990) (Gv 11,52) — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Viaggio Apostolico nel Principato di Monaco: Santa Messa nello Stadio Louis II (28 marzo 2026) (Gv 11,45-57) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260328-principato-dimonaco-messa.html
+- Cappella Papale per le esequie del Cardinale Paul Emil Tscherrig (15 maggio 2026) (Gv 11,23) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260515-esequie-tscherrig.html
+- Ecclesiam Suam (6 agosto 1964) (Gv 11,27 [nota]) — http://www.vatican.va/content/paul-vi/it/encyclicals/documents/hf_p-vi_enc_06081964_ecclesiam.html
+- Udienza Generale del 4 dicembre 2013 (Gv 11,25) — https://www.vatican.va/content/francesco/it/audiences/2013/documents/papa-francesco_20131204_udienza-generale.html
+- Udienza Generale del 17 giugno 2015: La Famiglia - 19. Lutto (Gv 11,33-37) — https://www.vatican.va/content/francesco/it/audiences/2015/documents/papa-francesco_20150617_udienza-generale.html
+- Udienza Generale del 18 ottobre 2017: La Speranza cristiana - 37. Beati i morti che muoiono nel Signore (Gv 11,35) — https://www.vatican.va/content/francesco/it/audiences/2017/documents/papa-francesco_20171018_udienza-generale.html
+- Udienza Generale del 18 ottobre 2017: La Speranza cristiana - 37. Beati i morti che muoiono nel Signore (Gv 11,25-26) — https://www.vatican.va/content/francesco/it/audiences/2017/documents/papa-francesco_20171018_udienza-generale.html
+- Udienza Generale del 25 aprile 2018: Catechesi sul Battesimo: 3. La forza di vincere il male (Gv 11,25) — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20180425_udienza-generale.html
+- Lumen fidei (29 giugno 2013) (Gv 11,40) — https://www.vatican.va/content/francesco/it/encyclicals/documents/papa-francesco_20130629_enciclica-lumen-fidei.html
+- Lumen fidei (29 giugno 2013) (Gv 11,45) — https://www.vatican.va/content/francesco/it/encyclicals/documents/papa-francesco_20130629_enciclica-lumen-fidei.html
+- Santa Messa per la Giornata "Evangelium Vitae" (16 giugno 2013) (Gv 11,25) — https://www.vatican.va/content/francesco/it/homilies/2013/documents/papa-francesco_20130616_omelia-evangelium-vitae.html
+- Visita pastorale alla parrocchia romana «San Gregorio Magno» (6 aprile 2014) (Gv 11,39) — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20140406_omelia-parrocchia-san-gregorio-magno.html
+- Santa Messa in suffragio dei Cardinali e Vescovi defunti nel corso dell’anno (3 novembre 2014) (Gv 11,25) — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20141103_omelia-suffragio-defunti.html
+- Visita Pastorale a Carpi e Mirandola: Santa Messa in Piazza Martiri (Carpi, 2 aprile 2017) (Gv 11,33) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170402_omelia-visitapastorale-carpi.html
+- Santa Messa e benedizione dei Palli per i nuovi Arcivescovi Metropoliti nella Solennità dei Santi Apostoli Pietro e Paolo (29 giugno 2018) (Gv 11,2) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180629_omelia-pallio.html
+- Viaggio Apostolico a Panama: Liturgia penitenziale con i giovani privati della libertà nel Centro de Cumplimiento de Menores Las Garzas de Pacora (25 gennaio 2019) (Gv 11,50) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190125_omelia-penitenziale-panama.html
+- Santa Messa in suffragio dei Cardinali e dei Vescovi defunti nel corso dell'anno (5 novembre 2020) (Gv 11,17-27) — https://www.vatican.va/content/francesco/it/homilies/2020/documents/papa-francesco_20201105_omelia-suffragio.html
+- Santa Messa in suffragio dei Cardinali e dei Vescovi defunti nel corso dell'anno (5 novembre 2020) (Gv 11,35) — https://www.vatican.va/content/francesco/it/homilies/2020/documents/papa-francesco_20201105_omelia-suffragio.html
+- Solennità della Conversione di San Paolo Apostolo - Celebrazione dei Secondi Vespri (25 gennaio 2025) (Gv 11,21) — https://www.vatican.va/content/francesco/it/homilies/2025/documents/20250125-vespri-unita-cristiani.html

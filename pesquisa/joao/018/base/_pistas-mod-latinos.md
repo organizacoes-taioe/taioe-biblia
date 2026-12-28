@@ -1,0 +1,36 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0336 (cc 7329): «Joan. XVIII, 4» (v. 4)
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0621 (cc 7329): «Joan. XVIII, 36» (v. 36)
+- Augustinus Hipponensis, Sermones de Sanctis, col. 1354 (cc 7333): «Joan. XVIII, 15» (v. 15)
+- Santo Agostinho (354–430): mais 3 lugar(es) que citam ou tratam Jo 18, fora do teto.
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1175B (cc 6956): «Joan. XVIII, 8 (nota de Migne)» (v. 8)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1032C (cc 6956): «Joan. XVIII, 23 (nota de Migne)» (v. 23)
+- Ambrosius Mediolanensis, De Joseph Patriarcha, col. 0667B (cc 21359): «Joan. XVIII, 5» (v. 5)
+- Santo Ambrósio (c. 340–397): mais 8 lugar(es) que citam ou tratam Jo 18, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0505A (cc 7170): «Joan. XVIII» (v. 23)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0532C (cc 7170): «Joan. XVIII, 37 (nota de Migne)» (v. 37)
+- Hieronymus Stridonensis, Apologia adversus libros Rufini, col. 0458B (cc 7150): «Joan. XVIII, 13» (v. 13)
+- São Jerônimo (c. 347–420), fora do comentário: mais 4 lugar(es) que citam ou tratam Jo 18, fora do teto.
+- Gregorius I, Moralia II, col. 0237A (cc 8054): «Joan. XVIII, 6 (nota de Migne)» (v. 6)
+- Gregorius I, Moralia, col. 0808A (cc 21427): «Joan. XVIII, 36» (v. 36)
+- Gregorius I, Moralia II, col. 0038B (cc 8054): «Joan. XVIII, 4 (nota de Migne)» (v. 4)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0730C (cc 21450): «Joan, XVIII, 11» (v. 11)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0821B (cc 21450): «Joan. XVIII, 11 (nota de Migne)» (v. 11)
+- Hilarius Pictaviensis, De Trinitate, col. 0045B (cc 6871): «Joan. XVIII, 11 (nota de Migne)» (v. 11)
+- Santo Hilário de Poitiers (c. 310–367): mais 4 lugar(es) que citam ou tratam Jo 18, fora do teto.
+- Leo I, Sermones, col. 0315A (cc 7631): «Joan. XVIII, 4» (v. 4)
+- Leo I, Sermones, col. 0315C (cc 7631): «Joan. XVIII, 10» (v. 10)
+- Leo I, Sermones, col. 0320B (cc 7631): «Joan. XVIII, 5» (v. 5)
+- São Leão Magno (m. 461): mais 2 lugar(es) que citam ou tratam Jo 18, fora do teto.
+- Cyprianus Carthaginensis, Epistolae 2, col. 0396A (cc 130): «Joan. XVIII, 23 (nota de Migne)» (v. 23)
+- Cyprianus Carthaginensis, Epistolae 2, col. 0402B (cc 130): «Joan. XVIII (nota de Migne)» (v. 23)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0722A (cc 21445): «Joan. XVIII, 36» (v. 36)
+- Bernardus Claraevallensis, De baptismo, col. 1033B (cc 11192): «Joan. XVIII, 20 (nota de Migne)» (v. 20)
+- Bernardus Claraevallensis, De laudibus Virginis Matris, col. 0078D (cc 11211): «Joan. XVIII, 36 (nota de Migne)» (v. 36)
+- Bernardus Claraevallensis, Opuscula duo, col. 1136D (cc 11202): «Joan. XVIII, 11» (v. 11)
+- São Bernardo de Claraval (1090–1153): mais 4 lugar(es) que citam ou tratam Jo 18, fora do teto.
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0530C (cc 21404): «Joan. XVIII, 37» (v. 37)
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0947C (cc 21404): «Joan. XVIII, 11» (v. 11)
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0389D (cc 21404): «Joan. XVIII, 33» (v. 33)
+- Outros Padres latinos (vários): mais 6 lugar(es) que citam ou tratam Jo 18, fora do teto.

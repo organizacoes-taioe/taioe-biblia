@@ -1,0 +1,111 @@
+# Pistas (mod-papas)
+
+- Evangelium Vitae (25 de março de 1995) (Jo 19, 34), só cita — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Evangelium Vitae (25 de março de 1995) (Jo 19, 37), só cita — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Evangelium Vitae (25 de março de 1995) (Jo 19, 30 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- 24 ottobre 1990 (Gv 19, 34), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19901024.html
+- 13 maggio 1987 (Gv 19, 7), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870513.html
+- 10 febbraio 1988 (Gv 19, 5), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880210.html
+- 11 gennaio 1989 (Gv 19, 40-42), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890111.html
+- Redemptoris Mater (25 de março de 1987) (Jo 19, 25), só cita — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html
+- Salvifici Doloris (11 de fevereiro de 1984) (Io. 19, 30 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- Lumen gentium (Io 19,34), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Salvifici Doloris (11 febbraio 1984) (Io. 19, 30 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- Santa Messa in occasione della Festa della traslazione dell'icona della Salus Populi Romani (28 gennaio 2018) (Gv 19,27), só cita — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180128_omelia-traslazione-icona.html
+- Veglia Pasquale nella Notte Santa (31 marzo 2018) (Gv 19,37), só cita — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180331_omelia-veglia-pasquale.html
+- Santa Messa in occasione della Festa della Beata Vergine Maria di Guadalupe (12 dicembre 2025) (Gv 19, 26-27), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20251212-messa-guadalupe.html
+- Deus caritas est (25 de dezembro de 2005) (Jo 19, 25-27) — http://www.vatican.va/content/benedict-xvi/pt/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html
+- Deus caritas est (25 de dezembro de 2005) (Jo 19, 27) — http://www.vatican.va/content/benedict-xvi/pt/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html
+- Angelus, 4 de janeiro de 2009 (Jo 19, 27) — http://www.vatican.va/content/benedict-xvi/pt/angelus/2009/documents/hf_ben-xvi_ang_20090104.html
+- Sacramentum Caritatis: Exortação Apostólica Pós-Sinodal sobre a Eucaristia fonte e ápice da vida e da missão da Igreja (22 de fevereiro de 2007) (Jo 19, 30) — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20070222_sacramentum-caritatis.html
+- Sacramentum Caritatis: Exortação Apostólica Pós-Sinodal sobre a Eucaristia fonte e ápice da vida e da missão da Igreja (22 de fevereiro de 2007) (Jo 19, 34) — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20070222_sacramentum-caritatis.html
+- Sacramentum Caritatis: Exortação Apostólica Pós-Sinodal sobre a Eucaristia fonte e ápice da vida e da missão da Igreja (22 de fevereiro de 2007) (Jo 19, 25) — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20070222_sacramentum-caritatis.html
+- Audiência Geral de 6 de dezembro de 2006: Viagem Apostólica à Turquia (Jo 19, 26-27) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2006/documents/hf_ben-xvi_aud_20061206.html
+- Audiência Geral de 2 de janeiro de 2013: Foi concebido por obra do Espírito Santo (Jo 19, 9) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2013/documents/hf_ben-xvi_aud_20130102.html
+- 25 de abril de 2001 (Jo 19, 34) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2001/documents/hf_jp-ii_aud_20010425.html
+- 14 gennaio 1987 (Gv 19, 19) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870114.html
+- 11 febbraio 1987 (Gv 19, 15) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870211.html
+- 2 settembre 1987 (Gv 19, 9) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870902.html
+- 27 gennaio 1988 (Gv 19, 28) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880127.html
+- 27 gennaio 1988 (Gv 19, 33-34) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880127.html
+- 17 febbraio 1988 (Gv 19, 5) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880217.html
+- 10 agosto 1988 (Gv 19, 34) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880810.html
+- 28 settembre 1988 (Gv 19, 11) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880928.html
+- 23 novembre 1988 (Gv 19, 25) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881123.html
+- 23 novembre 1988 (Gv 19, 26) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881123.html
+- 23 novembre 1988 (Gv 19, 28) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881123.html
+- 23 novembre 1988 (Gv 19, 27) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881123.html
+- 23 novembre 1988 (Gv 19, 27) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881123.html
+- 30 novembre 1988 (Gv 19, 28) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881130.html
+- 30 novembre 1988 (Gv 19, 28) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881130.html
+- 7 dicembre 1988 (Gv 19, 30) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881207.html
+- 7 dicembre 1988 (Gv 19, 30) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881207.html
+- 14 dicembre 1988 (Gv 19, 8) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881214.html
+- 14 dicembre 1988 (Gv 19, 34) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881214.html
+- 22 febbraio 1989 (Gv 19, 16) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890222.html
+- 8 marzo 1989 (Gv 19, 7) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890308.html
+- 5 luglio 1989 (Gv 19, 34) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890705.html
+- 5 luglio 1989 (Gv 19, 34) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890705.html
+- 1° agosto 1990 (Gv 19, 30) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900801.html
+- Familiaris Consortio (22 de novembro de 1981) (Jo. 19, 34 [nota]) — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_19811122_familiaris-consortio.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Jo 19, 25) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- 29 de Março de 2000 (Jo 19, 30) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2000/documents/hf_jp-ii_aud_20000329.html
+- Evangelium Vitae (25 de março de 1995) (Jo 19, 37) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Evangelium Vitae (25 de março de 1995) (Jo 19, 30) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Evangelium Vitae (25 de março de 1995) (Jo 19, 37 [nota]) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Evangelium Vitae (25 de março de 1995) (Jo 19, 25) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Jo 19, 26-27) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Audiência Geral de 8 de agosto de 2018 - Os Mandamentos 5 (Jo 19, 37) — https://www.vatican.va/content/francesco/pt/audiences/2018/documents/papa-francesco_20180808_udienza-generale.html
+- Carta Encíclica Lumen fidei (29 de junho de 2013) (Jo 19, 37) — https://www.vatican.va/content/francesco/pt/encyclicals/documents/papa-francesco_20130629_enciclica-lumen-fidei.html
+- Fratelli tutti (3 de outubro de 2020) (Jo 19, 26) — https://www.vatican.va/content/francesco/pt/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html
+- Redemptor Hominis (4 de março de 1979) (Jo 19, 26 [nota]) — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_04031979_redemptor-hominis.html
+- Redemptor Hominis (4 de março de 1979) (Jo 19, 27 [nota]) — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_04031979_redemptor-hominis.html
+- Lumen gentium (Gv 19,34) — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Gv 19,25) — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Io 19,25) — cache/2corintios/modernos5/vat/lgla.html
+- Lumen gentium (Jo. 19,34) — cache/eclesiastico/modernos/papas/lumen.html
+- Lumen gentium (Jo.19,25) — cache/eclesiastico/modernos/papas/lumen.html
+- Udienza Generale del 21 febbraio 2007: Mercoledì delle Ceneri (Gv 19,25) — http://www.vatican.va/content/benedict-xvi/it/audiences/2007/documents/hf_ben-xvi_aud_20070221.html
+- Udienza Generale del 9 marzo 2011: Mercoledì delle Ceneri (Gv 19,17) — http://www.vatican.va/content/benedict-xvi/it/audiences/2011/documents/hf_ben-xvi_aud_20110309.html
+- Deus caritas est (25 dicembre 2005) (Gv 19, 34) — http://www.vatican.va/content/benedict-xvi/it/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html
+- Deus caritas est (25 dicembre 2005) (Gv 19, 37) — http://www.vatican.va/content/benedict-xvi/it/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html
+- Deus caritas est (25 dicembre 2005) (Gv 19, 25-27) — http://www.vatican.va/content/benedict-xvi/it/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html
+- Deus caritas est (25 dicembre 2005) (Gv 19, 27) — http://www.vatican.va/content/benedict-xvi/it/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html
+- Spe salvi (30 novembre 2007) (Gv 19,26) — http://www.vatican.va/content/benedict-xvi/it/encyclicals/documents/hf_ben-xvi_enc_20071130_spe-salvi.html
+- 11 aprile 2009: Veglia Pasquale nella Notte Santa (Gv 19, 34) — http://www.vatican.va/content/benedict-xvi/it/homilies/2009/documents/hf_ben-xvi_hom_20090411_veglia-pasquale.html
+- Messaggio di Benedetto XVI per la Quaresima 2007 (Gv 19,37) — http://www.vatican.va/content/benedict-xvi/it/messages/lent/documents/hf_ben-xvi_mes_20061121_lent-2007.html
+- Messaggio di Benedetto XVI per la Quaresima 2007 (Gv 19,34) — http://www.vatican.va/content/benedict-xvi/it/messages/lent/documents/hf_ben-xvi_mes_20061121_lent-2007.html
+- Mulieris Dignitatem (15 agosto 1988) (Gv 19, 25) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Quaresima 1993 (Gv 19,28) — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_19091992_lent-1993.html
+- Quaresima 2000 (Gv 19, 30) — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_20000127_lent-2000.html
+- Udienza Generale del 3 settembre 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. III. La Pasqua di Gesù. 5. La crocifissione. «Ho sete» (Gv 19,28) (Gv 19,28) — http://www.vatican.va/content/leo-xiv/it/audiences/2025/documents/20250903-udienza-generale.html
+- Udienza Generale del 17 settembre 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. III. La Pasqua di Gesù. 7. La morte. «Un sepolcro nuovo, nel quale nessuno era stato ancora posto» (Gv 19,40-41) (Gv 19,40-41) — http://www.vatican.va/content/leo-xiv/it/audiences/2025/documents/20250917-udienza-generale.html
+- Udienza Generale del 17 settembre 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. III. La Pasqua di Gesù. 7. La morte. «Un sepolcro nuovo, nel quale nessuno era stato ancora posto» (Gv 19,40-41) (Gv 19,41) — http://www.vatican.va/content/leo-xiv/it/audiences/2025/documents/20250917-udienza-generale.html
+- Udienza Generale del 19 novembre 2025 – Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. IV. La Risurrezione di Cristo e le sfide del mondo attuale. 5. Spiritualità pasquale ed ecologia integrale (Gv 19,40-41) — http://www.vatican.va/content/leo-xiv/it/audiences/2025/documents/20251119-udienza-generale.html
+- Udienza Generale del 19 novembre 2025 – Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. IV. La Risurrezione di Cristo e le sfide del mondo attuale. 5. Spiritualità pasquale ed ecologia integrale (Gv 19,30) — http://www.vatican.va/content/leo-xiv/it/audiences/2025/documents/20251119-udienza-generale.html
+- Santa Messa per il Giubileo della Santa Sede (9 giugno 2025) (Gv 19,30) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250609-omelia-giubileo-santa-sede.html
+- Compagnia dei Carabinieri di Castel Gandolfo: Celebrazione della Santa Messa (15 luglio 2025) (Gv 19,27) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250715-omelia-carabinieri.html
+- Viaggio Apostolico in Francia: Santa Messa in “Place de la Concorde” (Parigi, 26 settembre 2026) (Gv 19,30-34) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260926-francia-messa-parigi.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Gv 19,26-27) — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Udienza Generale del 1° aprile 2015: Il Triduo Pasquale (Gv 19,30) — https://www.vatican.va/content/francesco/it/audiences/2015/documents/papa-francesco_20150401_udienza-generale.html
+- Udienza Generale del 10 maggio 2017: La Speranza cristiana - 21. La Madre della Speranza (Gv 19,25) — https://www.vatican.va/content/francesco/it/audiences/2017/documents/papa-francesco_20170510_udienza-generale.html
+- Udienza Generale del 2 maggio 2018: Catechesi sul Battesimo: 4. Sorgente di vita (Gv 19,31-37) — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20180502_udienza-generale.html
+- Udienza Generale dell' 8 agosto 2018: Catechesi sui Comandamenti: 5. L’idolatria (Gv 19,37) — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20180808_udienza-generale.html
+- Udienza Generale del 27 ottobre 2021 - Catechesi sulla Lettera ai Galati: 13. Il frutto dello Spirito (Gv 19,30) — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20211027_udienza-generale.html
+- Catechesi del Santo Padre preparata per l'Udienza Generale del 19 marzo 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. II. La vita di Gesù. Gli incontri. 1. Nicodemo. «Dovete nascere dall’alto» (Gv 3,7b) (Gv 19,39) — https://www.vatican.va/content/francesco/it/audiences/2025/documents/20250319-udienza-generale.html
+- Lumen fidei (29 giugno 2013) (Gv 19,37) — https://www.vatican.va/content/francesco/it/encyclicals/documents/papa-francesco_20130629_enciclica-lumen-fidei.html
+- Lumen fidei (29 giugno 2013) (Gv 19,25) — https://www.vatican.va/content/francesco/it/encyclicals/documents/papa-francesco_20130629_enciclica-lumen-fidei.html
+- Visita Pastorale a Cagliari - Santa Messa nel Piazzale antistante il Santuario di Nostra Signora di Bonaria (22 settembre 2013) (Gv 19,25-27) — https://www.vatican.va/content/francesco/it/homilies/2013/documents/papa-francesco_20130922_bonaria-cagliari.html
+- Solennità di Maria SS.ma Madre di Dio (1° gennaio 2014) (Gv 19,27) — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20140101_omelia-giornata-mondiale-pace.html
+- Solennità della Conversione di San Paolo Apostolo - Celebrazione dei Vespri (25 gennaio 2015) (Gv 19,34) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150125_vespri-conversione-san-paolo.html
+- Pellegrinaggio a Fátima: Santa Messa con il Rito della Canonizzazione dei Beati Francisco Marto e Jacinta Marto (Sagrato del Santuario di Nostra Signora di Fátima, 13 maggio 2017) (Gv 19,26-27) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170513_omelia-pellegrinaggio-fatima.html
+- Santa Messa in occasione della Festa della traslazione dell'icona della Salus Populi Romani (28 gennaio 2018) (Gv 19,27) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180128_omelia-traslazione-icona.html
+- Solennità di Maria SS.ma Madre di Dio (1° gennaio 2019) (Gv 19,27) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190101_omelia-giornatamondiale-pace.html
+- Solennità dell'Epifania del Signore (6 gennaio 2019) (Gv 19,39) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190106_omelia-epifania.html
+- Santa Messa Vespertina nella Vigilia della Solennità di Pentecoste (8 giugno 2019) (Gv 19,36) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190608_omelia-veglia-pentecoste.html
+- Santa Messa per l’apertura del Sinodo dei Vescovi per l’Amazzonia (6 ottobre 2019) (Gv 19,30) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20191006_omelia-sinodo-amazzonia.html
+- Viaggio Apostolico in Slovacchia: Divina Liturgia Bizantina di San Giovanni Crisostomo presieduta dal Santo Padre nel piazzale del Mestská športová hala a Prešov (14 settembre 2021) (Gv 19,35) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/20210914-omelia-presov.html
+- Santa Messa in occasione del 60° anniversario di inaugurazione della Facoltà di Medicina e Chirurgia dell’Università Cattolica del Sacro Cuore (Policlinico "Agostino Gemelli", 5 novembre 2021) (Gv 19,34) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/20211105-omelia-univ-cattolica.html
+- Solennità della Conversione di San Paolo Apostolo - Celebrazione dei Secondi Vespri (25 gennaio 2022) (Gv 19,39) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220125_vespri-unitacristiani.html
+- Viaggio Apostolico a Malta: Incontro di Preghiera presso il Santuario Nazionale di "Ta' Pinu" a Gozo (2 aprile 2022) (Gv 19,27) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220402-malta-preghiera.html
+- Santa Messa con i nuovi Cardinali e il Collegio Cardinalizio (8 dicembre 2024) (Gv 19,25-27) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20241208-omelia-nuovi-cardinali.html

@@ -1,0 +1,9 @@
+# Pistas (mod-tomas)
+
+- Santo Tomás, De malo, q. 16 a. 6 arg. 6: Jo 17,3 («…ludit a beatitudine. Sed beatitudo magis pertinet ad intellectum quam ad voluntatem, secundum illud Ioan. XVII, 3: haec est vita aeterna, ut cognoscat te Deum verum, et quem misisti Iesum Christum. Cum ergo per pe…») — https://www.corpusthomisticum.org/qdm16.html
+- Santo Tomás, De veritate, q. 14 a. 2 co.: Jo 17,3 («…ipsius fiat in eo cui repromittitur. Vita autem aeterna consistit in plena Dei cognitione, ut patet Ioan. XVII, 3: haec est vita etc.; unde oportet huius cognitionis supernaturalis aliquam inchoationem in nobis fi…») — https://www.corpusthomisticum.org/qdv14.html
+- Santo Tomás, Contra Gentiles, lib. 4 cap. 6 n. 13: Jo 17,? («…[27245] Contra Gentiles, lib. 4 cap. 6 n. 13 Amplius. Filius dicit, Ioan. 17-22, pro discipulis ad patrem orans: ego claritatem quam dedisti mihi, dedi eis, ut sint unum, sicut…») — https://www.corpusthomisticum.org/scg4001.html
+- Santo Tomás, I q. 18 a. 2 arg. 3: Jo 17,? («…. 2 arg. 3 Praeterea, cognoscere Deum est operatio quaedam. Haec autem est vita, ut patet per illud Ioan. XVII, haec est autem vita aeterna, ut cognoscant te solum verum Deum. Ergo vita est operatio.…») — https://www.corpusthomisticum.org/sth1015.html
+- Santo Tomás, II-II q. 1 a. 8 co.: Jo 17,? («…atis Christi, per quem in gloriam filiorum Dei accessum habemus, ut dicitur ad Rom. V. Unde dicitur Ioan. XVII, haec est vita aeterna, ut cognoscant te, Deum verum, et quem misisti Iesum Christum. Et ideo prima…») — https://www.corpusthomisticum.org/sth3001.html
+- Santo Tomás, II-II q. 24 a. 12 s. c.: Jo 17,? («…eum, et manifestabo ei meipsum; in qua quidem manifestatione vita aeterna consistit, secundum illud Ioan. XVII, haec est vita aeterna, ut cognoscant te, verum Deum, et quem misisti, Iesum Christum. Nullus autem…») — https://www.corpusthomisticum.org/sth3023.html
+- Santo Tomás: mais 27 lugar(es) citam Jo 17,?.

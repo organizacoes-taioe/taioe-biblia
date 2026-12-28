@@ -1,0 +1,22 @@
+# Pistas (mod-santos)
+
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 8: «Joan., v, 39» — https://archive.org/details/oeuvresdesaintfr08fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 4: «Joan., v, 35» — https://archive.org/details/oeuvresdesaintfr04fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 7: «Jo. 5» — https://archive.org/details/oeuvresdesaintfr07fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 8: «Jean., V, 14» — https://archive.org/details/oeuvresdesaintfr08fran
+- São Francisco de Sales (1567–1622): mais 1 trecho(s) sobre Jo 5 fora do teto.
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 1: «Joan., V, 26» — https://archive.org/details/uvresoratoiresd01boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 1: «Joan., v, 7» — https://archive.org/details/uvresoratoiresd01boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 2: «Joan., V, 14» — https://archive.org/details/uvresoratoiresd02boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 4: «Jean, v, 30» — https://archive.org/details/uvresoratoiresd04boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo): mais 3 trecho(s) sobre Jo 5 fora do teto.
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Joan. v» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Joan. V, 8» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Joan. V, 3» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Joan. v» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621): mais 3 trecho(s) sobre Jo 5 fora do teto.
+- São John Henry Newman (1801–1890), parochial volume2 sermon8: «John v. 24» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), www newmanreader org works meditations meditations6 html: «John v. 26» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), parochial volume1 sermon25: «John v. 2» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), parochial volume3 sermon25: «John v. 25» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890): mais 3 trecho(s) sobre Jo 5 fora do teto.

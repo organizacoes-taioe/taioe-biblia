@@ -1,0 +1,52 @@
+# Pistas (mod-papas)
+
+- Lumen gentium (Jo. 21,17), só cita — cache/eclesiastico/modernos/papas/lumen.html
+- 20 dicembre 1989 (Gv 21, 11), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19891220.html
+- Pastores Dabo Vobis (25 de março de 1992) (Jo 21, 22), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_25031992_pastores-dabo-vobis.html
+- 28 ottobre 1987 (Gv 21, 19), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871028.html
+- Presbyterorum ordinis (Jo. 21,17 [nota]), só cita — cache/levitico/modernos/papas/vat2-po.html
+- Lumen gentium (Gv 21,17), só cita — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Io 21,17), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Lumen gentium (Io 21,15-17), só cita — cache/2corintios/modernos5/vat/lgla.html
+- 24 febbraio 1993 (Gv 21, 15), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1993/documents/hf_jp-ii_aud_19930224.html
+- Memoria di San Giovanni XXIII, papa – Santa Messa, 60° anniversario dell’inizio del Concilio Ecumenico Vaticano II (11 ottobre 2022) (Gv 21,17), só cita — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20221011-omelia-60concilio.html
+- Professione di Fede con i Vescovi della Conferenza Episcopale Italiana (23 maggio 2013) (Gv 21,17), só cita — https://www.vatican.va/content/francesco/it/homilies/2013/documents/papa-francesco_20130523_omelia-professio-fidei-cei.html
+- Santa Messa del Crisma (17 aprile 2014) (Gv 21,16), só cita — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20140417_omelia-crisma.html
+- Udienza Generale del 28 agosto 2019 - Catechesi sugli Atti degli Apostoli: 7. «Quando Pietro passava…» (At 5,15). Pietro, principale testimone del Risorto (Gv 21,15-17), só cita — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190828_udienza-generale.html
+- Udienza Generale dell'8 ottobre 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. III. La Pasqua di Gesù. 10. Riaccendere. «Non ci ardeva forse il cuore nel petto?» (Lc 24,32) (Gv 21,4), só cita — http://www.vatican.va/content/leo-xiv/it/audiences/2025/documents/20251008-udienza-generale.html
+- Pastores Dabo Vobis (25 de março de 1992) (Jo 21, 17) — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_25031992_pastores-dabo-vobis.html
+- Pastores Dabo Vobis (25 de março de 1992) (Jo 21, 15) — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_25031992_pastores-dabo-vobis.html
+- 22 giugno 1988 (Gv 21, 15-17) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880622.html
+- 22 febbraio 1989 (Gv 21, 1-23) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890222.html
+- 22 febbraio 1989 (Gv 21, 14) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890222.html
+- 24 luglio 1991 (Gv 21, 15-17) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910724.html
+- Audiência Geral de 22 de junho de 2022 - Catequese sobre a Velhice 15. Pedro e João (Jo 21, 24) — https://www.vatican.va/content/francesco/pt/audiences/2022/documents/20220622-udienza-generale.html
+- Audiência Geral de 24 de agosto de 2022 - Catequese sobre a Velhice 18. As dores da criação. A história da criatura como mistério de gestação (Jo 21, 9) — https://www.vatican.va/content/francesco/pt/audiences/2022/documents/20220824-udienza-generale.html
+- Redemptor Hominis (4 de março de 1979) (Jo 21, 15 [nota]) — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_04031979_redemptor-hominis.html
+- Lumen gentium (Gv 21,15) — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Io 21,15) — cache/2corintios/modernos5/vat/lgla.html
+- Lumen gentium (Jo. 21, 15-17) — cache/eclesiastico/modernos/papas/lumen.html
+- Lumen gentium (Jo. 21, 15) — cache/eclesiastico/modernos/papas/lumen.html
+- Presbyterorum ordinis (Jo. 21,17 [nota]) — cache/levitico/modernos/papas/vat2-po.html
+- Presbyterorum ordinis (Jo. 21,17) — cache/levitico/modernos/papas/vat2-po.html
+- Udienza Generale del 27 settembre 2006: Tommaso (Gv 21, 2) — http://www.vatican.va/content/benedict-xvi/it/audiences/2006/documents/hf_ben-xvi_aud_20060927.html
+- V domenica di Pasqua – Celebrazione Eucaristica per l’Inizio del Ministero Petrino del Vescovo di Roma Leone XIV (18 maggio 2025) (Gv 21,16) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250518-inizio-pontificato.html
+- Santi Pietro e Paolo, apostoli – Santa Messa con la benedizione e l’imposizione dei Palli ai nuovi Arcivescovi Metropoliti (29 giugno 2026) (Gv 21,1-17) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260629-pietro-e-paolo.html
+- Udienza Generale del 22 giugno 2022 - Catechesi sulla Vecchiaia: 15. Pietro e Giovanni (Gv 21,24) — https://www.vatican.va/content/francesco/it/audiences/2022/documents/20220622-udienza-generale.html
+- Udienza Generale del 24 agosto 2022 - Catechesi sulla Vecchiaia: 18. Le doglie della creazione. La storia della creatura come mistero di gestazione (Gv 21,9) — https://www.vatican.va/content/francesco/it/audiences/2022/documents/20220824-udienza-generale.html
+- Visita alla Basilica Papale di San Paolo Fuori le Mura e Santa Messa (14 aprile 2013) (Gv 21,18) — https://www.vatican.va/content/francesco/it/homilies/2013/documents/papa-francesco_20130414_omelia-basilica-san-paolo.html
+- Visita alla Basilica Papale di San Paolo Fuori le Mura e Santa Messa (14 aprile 2013) (Gv 21,12) — https://www.vatican.va/content/francesco/it/homilies/2013/documents/papa-francesco_20130414_omelia-basilica-san-paolo.html
+- Solennità dei Santi Apostoli Pietro e Paolo - Santa Messa e imposizione del Pallio ai nuovi Metropoliti (29 giugno 2014) (Gv 21,15) — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20140629_omelia-pallio.html
+- Solennità dei Santi Apostoli Pietro e Paolo - Santa Messa e imposizione del Pallio ai nuovi Metropoliti (29 giugno 2014) (Gv 21,21) — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20140629_omelia-pallio.html
+- Sri Lanka - Filippine: Santa Messa con Vescovi, Sacerdoti, Religiose e Religiosi nella Cattedrale dell’Immacolata Concezione (Manila, 16 gennaio 2015) (Gv 21,15) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150116_srilanka-filippine-omelia-cattedrale-manila.html
+- Santa Messa nella Solennità del Santissimo Corpo e Sangue di Cristo (Ostia, 3 giugno 2018) (Gv 21,6) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180603_omelia-corpusdomini-ostia.html
+- Santa Messa nella Solennità del Natale del Signore (24 dicembre 2018) (Gv 21,15) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20181224_omelia-natale.html
+- Santa Messa nella Solennità del Natale del Signore (24 dicembre 2018) (Gv 21,17) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20181224_omelia-natale.html
+- Viaggio Apostolico in Bulgaria: Santa Messa nella Piazza Knyaz Alexander I (Sofia, 5 maggio 2019) (Gv 21,3) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190505_omelia-bulgaria.html
+- Viaggio Apostolico in Bulgaria: Santa Messa nella Piazza Knyaz Alexander I (Sofia, 5 maggio 2019) (Gv 21,18) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190505_omelia-bulgaria.html
+- Santa Messa e benedizione dei Palli per i nuovi Arcivescovi Metropoliti nella Solennità dei Santi Apostoli Pietro e Paolo (29 giugno 2019) (Gv 21,15) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190629_omelia-pallio.html
+- Santa Messa e benedizione dei Palli per i nuovi Arcivescovi Metropoliti nella Solennità dei Santi Apostoli Pietro e Paolo (29 giugno 2021) (Gv 21,5) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/papa-francesco_20210629_omelia-pallio.html
+- Memoria di San Giovanni XXIII, papa – Santa Messa, 60° anniversario dell’inizio del Concilio Ecumenico Vaticano II (11 ottobre 2022) (Gv 21,15) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20221011-omelia-60concilio.html
+- Messa esequiale per il Sommo Pontefice Emerito Benedetto XVI (5 gennaio 2023) (Gv 21,17) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230105_omelia-esequie-benedetto-xvi.html
+- Santa Messa e benedizione dei Palli per i nuovi Arcivescovi Metropoliti nella Solennità dei Santi Apostoli Pietro e Paolo (29 giugno 2023) (Gv 21,22) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230629-omelia-pallio.html
+- Santa Messa del Crisma (28 marzo 2024) (Gv 21,17) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20240328-omelia-crisma.html

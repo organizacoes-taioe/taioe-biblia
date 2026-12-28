@@ -1,0 +1,36 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, De Genesi contra Manichaeos, col. 0178 (cc 7303): «Joan. XV, 15 (nota de Migne)» (v. 15)
+- Augustinus Hipponensis, Epistolae, col. 0814 (cc 7300): «Joan. XV, 22 (nota de Migne)» (v. 22)
+- Augustinus Hipponensis, Contra Gaudentium, col. 0723 (cc 7458): «Joan. XV, 18 (nota de Migne)» (v. 18)
+- Santo Agostinho (354–430): mais 37 lugar(es) que citam ou tratam Jo 15, fora do teto.
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1065C (cc 6956): «Joan. XV, 7» (v. 7)
+- Ambrosius Mediolanensis, Anacephalaeosis Historiae de excidio Hierosolymitanae urbis, col. 2218A (cc 6962): «Joan. XV, 22» (v. 22)
+- Ambrosius Mediolanensis, De officiis ministrorum, col. 0182C (cc 6974): «Joan. XV, 14 (nota de Migne)» (v. 14)
+- Santo Ambrósio (c. 340–397): mais 22 lugar(es) que citam ou tratam Jo 15, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0248C (cc 7170): «Joan. XV, 2 (nota de Migne)» (v. 2)
+- Hieronymus Stridonensis, Commentaria in Zachariam, col. 1495A (cc 7181): «Joan. XV, 16 (nota de Migne)» (v. 16)
+- Hieronymus Stridonensis, Commentaria in Zachariam, col. 1516D (cc 7181): «Joan. XV, 2» (v. 2)
+- São Jerônimo (c. 347–420), fora do comentário: mais 14 lugar(es) que citam ou tratam Jo 15, fora do teto.
+- Gregorius I, Epistolae, col. 1119B (cc 8064): «Joan. XV, 19 (nota de Migne)» (v. 19)
+- Gregorius I, Commentarii in librum I Regum, col. 0067A (cc 21352): «Joan. XV, 24» (v. 24)
+- Gregorius I, Expositio in psalmos poenitentiales, col. 0648B (cc 8104): «Joan, XV, 16» (v. 16)
+- São Gregório Magno (c. 540–604): mais 15 lugar(es) que citam ou tratam Jo 15, fora do teto.
+- Hilarius Pictaviensis, De Trinitate, col. 0181C (cc 6871): «Joan. XV, 23» (v. 23)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0812B (cc 21450): «Joan. XV, 15» (v. 15)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0755C (cc 21450): «Joan. XV, 16 (nota de Migne)» (v. 16)
+- Santo Hilário de Poitiers (c. 310–367): mais 2 lugar(es) que citam ou tratam Jo 15, fora do teto.
+- Leo I, Epistolae, col. 1202A (cc 7630): «Joan. XV, 5» (v. 5)
+- Leo I, Sermones, col. 0321B (cc 7631): «Joan. XV, 20» (v. 20)
+- Cyprianus Carthaginensis, De unitate ecclesiae, col. 0510B (cc 127): «Joan. XV, 12 (nota de Migne)» (v. 12)
+- Cyprianus Carthaginensis, Epistola de exhortatione martyrii, col. 0665A (cc 129): «Joan. XV, 18» (v. 18)
+- Cyprianus Carthaginensis, De unitate ecclesiae, col. 0496B (cc 127): «Joan. XV, 14» (v. 14)
+- São Cipriano de Cartago (m. 258): mais 3 lugar(es) que citam ou tratam Jo 15, fora do teto.
+- Bernardus Claraevallensis, Sermones de diversis, col. 0743C (cc 11257): «Joan. XV, 12» (v. 12)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0878D (cc 11258): «Joan. XV, 3» (v. 3)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0930C (cc 11258): «Joan. XV, 12 (nota de Migne)» (v. 12)
+- São Bernardo de Claraval (1090–1153): mais 25 lugar(es) que citam ou tratam Jo 15, fora do teto.
+- Beda, Allegorica expositio in Cantica canticorum, col. 1110D (cc 8455): «Joan. XV» (v. 2)
+- Fulgentius Ruspensis, De incarnatione filii Dei, col. 0578B (cc 7806): «Joan. XV, 22 (nota de Migne)» (v. 22)
+- Fulgentius Ruspensis, Instrumenta fidei, col. 0801D (cc 7810): «Joan. XV, 7» (v. 7)
+- Outros Padres latinos (vários): mais 65 lugar(es) que citam ou tratam Jo 15, fora do teto.

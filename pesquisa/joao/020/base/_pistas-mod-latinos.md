@@ -1,0 +1,37 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, De Trinitate, col. 1093 (cc 7441): «Joan. XX, 22» (v. 22)
+- Augustinus Hipponensis, Collatio cum Maximino episcopo Arianorum, col. 0721 (cc 7431): «Joan. XX, 17 (nota de Migne)» (v. 17)
+- Augustinus Hipponensis, Collatio cum Maximino episcopo Arianorum, col. 0718 (cc 7431): «Joan. XX, 17 (nota de Migne)» (v. 17)
+- Santo Agostinho (354–430): mais 20 lugar(es) que citam ou tratam Jo 20, fora do teto.
+- Ambrosius Mediolanensis, De bono mortis, col. 0567A (cc 6953): «Joan. XX, 17 (nota de Migne)» (v. 17)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1146C (cc 6956): «Joan. XX, 25 (nota de Migne)» (v. 25)
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1515C (cc 6966): «Joan. XX, 27 (nota de Migne)» (v. 27)
+- Santo Ambrósio (c. 340–397): mais 19 lugar(es) que citam ou tratam Jo 20, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0628B (cc 7170): «Joan. XX, 27 (nota de Migne)» (v. 27)
+- Hieronymus Stridonensis, Contra Joannem Hierosolymitanum, col. 0380C (cc 7152): «Joan. XX, 27 (nota de Migne)» (v. 27)
+- Hieronymus Stridonensis, Commentaria in Zachariam, col. 1481A (cc 7181): «Joan. XX, 29» (v. 29)
+- São Jerônimo (c. 347–420), fora do comentário: mais 12 lugar(es) que citam ou tratam Jo 20, fora do teto.
+- Gregorius I, Commentarii in librum I Regum, col. 0284C (cc 21352): «Joan. XX, 19» (v. 19)
+- Gregorius I, Commentarii in librum I Regum, col. 0279B (cc 21352): «Joan. XX, 23 (nota de Migne)» (v. 23)
+- Gregorius I, Expositio in psalmos poenitentiales, col. 0627C (cc 8104): «Joan. XX (nota de Migne)» (v. 22)
+- São Gregório Magno (c. 540–604): mais 4 lugar(es) que citam ou tratam Jo 20, fora do teto.
+- Hilarius Pictaviensis, De Trinitate, col. 0087A (cc 6871): «Joan., XX, 25» (v. 25)
+- Hilarius Pictaviensis, De Trinitate, col. 0209B (cc 6871): «Joan. XX, 29» (v. 29)
+- Hilarius Pictaviensis, De Trinitate, col. 0190B (cc 6871): «Joan. XX, 31» (v. 31)
+- Santo Hilário de Poitiers (c. 310–367): mais 5 lugar(es) que citam ou tratam Jo 20, fora do teto.
+- Leo I, Epistolae, col. 1165B (cc 7630): «Joan. XX, 27 (nota de Migne)» (v. 27)
+- Leo I, Sermones, col. 0406C (cc 7631): «Joan. XX, 22» (v. 22)
+- Leo I, Epistolae, col. 0773B (cc 7630): «Joan. XX, 22» (v. 22)
+- São Leão Magno (m. 461): mais 6 lugar(es) que citam ou tratam Jo 20, fora do teto.
+- Cyprianus Carthaginensis, Epistolae de baptismate haereticorum, col. 1146A (cc 96): «Joan., XX» (v. 23)
+- Cyprianus Carthaginensis, Epistolae de baptismate haereticorum, col. 1168C (cc 96): «Joan. XX, 22» (v. 22)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0702A (cc 21445): «Joan. XX, 27» (v. 27)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0642D (cc 11257): «Joan. XX, 29» (v. 29)
+- Bernardus Claraevallensis, In ascensione Domini, col. 0322C (cc 11224): «Joan. XX, 22» (v. 22)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 1119D (cc 11258): «Joan. XX, 29» (v. 29)
+- São Bernardo de Claraval (1090–1153): mais 9 lugar(es) que citam ou tratam Jo 20, fora do teto.
+- Beda, Expositio super Acta Apostolorum, col. 0939C (cc 8468): «Joan. XX» (v. 30)
+- Isidorus Hispalensis, De ecclesiasticis officiis, col. 0822B (cc 8205): «Joan. XX» (v. 23)
+- Isidorus Hispalensis, Quaestiones in Veterum Testamentum, col. 0330A (cc 21433): «Joan. XX, 17» (v. 17)
+- Outros Padres latinos (vários): mais 31 lugar(es) que citam ou tratam Jo 20, fora do teto.

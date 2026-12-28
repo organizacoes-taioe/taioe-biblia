@@ -1,0 +1,169 @@
+# Pistas (mod-papas)
+
+- Redemptor Hominis (4 de março de 1979) (Jo 15, 5 [nota]), só cita — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_04031979_redemptor-hominis.html
+- Lumen gentium (Jo. 15,15), só cita — cache/eclesiastico/modernos/papas/lumen.html
+- Audiência Geral de 24 de outubro de 2018 - Os Mandamentos 11/A (Jo 15, 5), só cita — https://www.vatican.va/content/francesco/pt/audiences/2018/documents/papa-francesco_20181024_udienza-generale.html
+- 17 maggio 1989 (Gv 15, 26), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890517.html
+- 20 settembre 1989 (Gv 15, 26), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890920.html
+- 22 novembre 1989 (Gv 15, 26), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19891122.html
+- 26 settembre 1990 (Gv 15, 26), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900926.html
+- 12 agosto 1987 (Gv 15, 26), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870812.html
+- 9 settembre 1987 (Gv 15, 1), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870909.html
+- 15 giugno 1988 (Gv 15, 12), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880615.html
+- 13 luglio 1988 (Gv 15, 1), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880713.html
+- 17 agosto 1988 (Gv 15, 2), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880817.html
+- 26 ottobre 1988 (Gv 15, 20), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881026.html
+- Novo Millennio Ineunte (6 de janeiro de 2001) (Jo 15,5), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/2001/documents/hf_jp-ii_apl_20010106_novo-millennio-ineunte.html
+- Gaudium et spes (Io 15,13), só cita — cache/2corintios/modernos5/vat/gsla.html
+- Haerent animo (die 4 Augusti anno 1908) (Gv 15, 16), só cita — http://www.vatican.va/content/pius-x/la/apost_exhortations/documents/hf_p-x_exh_19080804_haerent-animo.html
+- Lumen gentium (Gv 15,1-5), só cita — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Io 15,1-5), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Redemptoris Missio (7 dicembre 1990) (Gv 15,26), só cita — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Redemptoris Missio (7 dicembre 1990) (Gv 15,5), só cita — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Salvifici Doloris (11 febbraio 1984) (Io. 15, 18-21 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- Messaggio di Benedetto XVI per la Quaresima 2013 (Gv 15,14), só cita — http://www.vatican.va/content/benedict-xvi/it/messages/lent/documents/hf_ben-xvi_mes_20121015_lent-2013.html
+- Viaggio Apostolico in Svezia: Preghiera Ecumenica comune nella Cattedrale Luterana di Lund (31 ottobre 2016) (Gv 15,4), só cita — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20161031_omelia-svezia-lund.html
+- Visita Pastorale a San Giovanni Rotondo: Concelebrazione Eucaristica (Sagrato della Chiesa di San Pio da Pietrelcina, 17 marzo 2018) (Gv 15,5), só cita — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180317_omelia-sangiovannirotondo.html
+- Udienza Generale del 24 ottobre 2018: Catechesi sui Comandamenti, 11/A: Non commettere adulterio (Gv 15, 5), só cita — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20181024_udienza-generale.html
+- Udienza Generale del 13 maggio 2020 - Catechesi: 2. La preghiera del cristiano (Gv 15,15-16), só cita — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200513_udienza-generale.html
+- Verbum Domini: Exortação Apostólica Pós-Sinodal sobre a Palavra de Deus na vida e na missão da Igreja (30 de setembro de 2010) (Jo 15, 20) — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20100930_verbum-domini.html
+- Pastores Dabo Vobis (25 de março de 1992) (Jo 15, 1) — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_25031992_pastores-dabo-vobis.html
+- Pastores Dabo Vobis (25 de março de 1992) (Jo 15,15) — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_25031992_pastores-dabo-vobis.html
+- Pastores Dabo Vobis (25 de março de 1992) (Jo 15, 14-15) — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_25031992_pastores-dabo-vobis.html
+- Pastores Dabo Vobis (25 de março de 1992) (Jo 15, 12) — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_25031992_pastores-dabo-vobis.html
+- Pastores Dabo Vobis (25 de março de 1992) (Jo 15, 13) — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_25031992_pastores-dabo-vobis.html
+- Veritatis Splendor (6 de agosto de 1993) (Jo 15, 9) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html
+- Veritatis Splendor (6 de agosto de 1993) (Jo 15, 10) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html
+- Veritatis Splendor (6 de agosto de 1993) (Jo 15, 13) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html
+- Veritatis Splendor (6 de agosto de 1993) (Jo 15, 13) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html
+- Sacramentum Caritatis: Exortação Apostólica Pós-Sinodal sobre a Eucaristia fonte e ápice da vida e da missão da Igreja (22 de fevereiro de 2007) (Jo 15, 13) — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20070222_sacramentum-caritatis.html
+- Sacramentum Caritatis: Exortação Apostólica Pós-Sinodal sobre a Eucaristia fonte e ápice da vida e da missão da Igreja (22 de fevereiro de 2007) (Jo 15, 26) — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20070222_sacramentum-caritatis.html
+- Audiência Geral de 19 de janeiro de 2011: Semana de Oração pela Unidade dos Cristãos (Jo 15, 5) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2011/documents/hf_ben-xvi_aud_20110119.html
+- Audiência Geral de 5 de dezembro de 2012: O Ano da Fé. Deus revela o seu "desígnio de benevolência" (Jo 15, 14-15) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2012/documents/hf_ben-xvi_aud_20121205.html
+- 8 de janeiro de 2012: Celebração do Batismo do Senhor (Jo 15, 26-27) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2012/documents/hf_ben-xvi_hom_20120108_battesimo.html
+- 16 de dezembro de 2012: Visita pastoral à Paróquia romana "São Patrício no Colle Prenestino" (Jo 15, 11) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2012/documents/hf_ben-xvi_hom_20121216_parrocchia.html
+- Novo Millennio Ineunte (6 de janeiro de 2001) (Jo 15,26) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/2001/documents/hf_jp-ii_apl_20010106_novo-millennio-ineunte.html
+- Novo Millennio Ineunte (6 de janeiro de 2001) (Jo 15,4) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/2001/documents/hf_jp-ii_apl_20010106_novo-millennio-ineunte.html
+- 6 de março de 2002 (Jo 15, 1) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2002/documents/hf_jp-ii_aud_20020306.html
+- 10 de abril de 2002 (Jo 15, 1) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2002/documents/hf_jp-ii_aud_20020410.html
+- 6 maggio 1987 (Gv 15, 16) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870506.html
+- 12 agosto 1987 (Gv 15, 26) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870812.html
+- 12 agosto 1987 (Gv 15, 26) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870812.html
+- 19 agosto 1987 (Gv 15, 26) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870819.html
+- 28 ottobre 1987 (Gv 15, 16) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871028.html
+- 3 febbraio 1988 (Gv 15, 12) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880203.html
+- 3 febbraio 1988 (Gv 15, 13) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880203.html
+- 2 marzo 1988 (Gv 15, 26) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880302.html
+- 1° giugno 1988 (Gv 15, 26) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880601.html
+- 22 giugno 1988 (Gv 15, 16) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880622.html
+- 22 giugno 1988 (Gv 15, 16) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880622.html
+- 13 luglio 1988 (Gv 15, 5) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880713.html
+- 13 luglio 1988 (Gv 15, 1) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880713.html
+- 17 agosto 1988 (Gv 15, 2) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880817.html
+- 31 agosto 1988 (Gv 15, 13) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880831.html
+- 31 agosto 1988 (Gv 15, 26) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880831.html
+- 31 agosto 1988 (Gv 15, 13) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880831.html
+- 19 ottobre 1988 (Gv 15, 13) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881019.html
+- 29 marzo 1989 (Gv 15, 18) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890329.html
+- 26 aprile 1989 (Gv 15, 26) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890426.html
+- 26 aprile 1989 (Gv 15, 26) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890426.html
+- 26 aprile 1989 (Gv 15, 26) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890426.html
+- 17 maggio 1989 (Gv 15, 26) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890517.html
+- 24 maggio 1989 (Gv 15, 26) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890524.html
+- 24 maggio 1989 (Gv 15, 26) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890524.html
+- 24 maggio 1989 (Gv 15, 26-27) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890524.html
+- 31 maggio 1989 (Gv 15, 27) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890531.html
+- 9 agosto 1989 (Gv 15, 13) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890809.html
+- 8 novembre 1989 (Gv 15, 26-27) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19891108.html
+- 11 aprile 1990 (Gv 15, 13) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900411.html
+- 7 novembre 1990 (Gv 15, 26) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19901107.html
+- 7 novembre 1990 (Gv 15, 19) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19901107.html
+- 9 gennaio 1991 (Gv 15, 26-27) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910109.html
+- 19 giugno 1991 (Gv 15, 11) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910619.html
+- 26 giugno 1991 (Gv 15, 13) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910626.html
+- 24 luglio 1991 (Gv 15, 1-5) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910724.html
+- Caritas in veritate (29 de junho de 2009) (Jo 15, 5) — http://www.vatican.va/content/benedict-xvi/pt/encyclicals/documents/hf_ben-xvi_enc_20090629_caritas-in-veritate.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Jo 15, 13) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Laborem Exercens (14 de setembro de 1981) (Jo 15, 1 [nota]) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_14091981_laborem-exercens.html
+- Fides et Ratio (14 de setembro de 1998) (Jo 15, 14-15) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
+- Evangelium Vitae (25 de março de 1995) (Jo 15, 13) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Evangelium Vitae (25 de março de 1995) (Jo 15, 13) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Evangelium Vitae (25 de março de 1995) (Jo 15, 5) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Evangelium Vitae (25 de março de 1995) (Jo 15, 19) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Evangelium Vitae (25 de março de 1995) (Jo 15, 13) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Exortação Apostólica Dilexi Te do Santo Padre Leão XIV sobre o amor para com os pobres (4 de outubro de 2025) (Jo 15, 13) — http://www.vatican.va/content/leo-xiv/pt/apost_exhortations/documents/20251004-dilexi-te.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Jo 15, 11) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Jo 15, 12) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Jo 15, 8) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Jo 15, 5) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Jo 15, 13) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Jo 15, 13) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Jo 15, 12) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- "Gaudete et exsultate": Exortação Apostólica sobre a chamada à santidade no mundo atual (19 de março de 2018) (Jo 15, 11) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html
+- Audiência Geral de 27 de junho de 2018 - Os Mandamentos 3 (Jo 15, 9) — https://www.vatican.va/content/francesco/pt/audiences/2018/documents/papa-francesco_20180627_udienza-generale.html
+- Carta Encíclica Lumen fidei (29 de junho de 2013) (Jo 15, 13) — https://www.vatican.va/content/francesco/pt/encyclicals/documents/papa-francesco_20130629_enciclica-lumen-fidei.html
+- Redemptor Hominis (4 de março de 1979) (Jo 15, 26 [nota]) — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_04031979_redemptor-hominis.html
+- Gaudium et spes (Gv15,13) — cache/2corintios/modernos5/vat/gs.html
+- Lumen gentium (Gv 15,15) — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Gv 15,13) — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Io 15,15) — cache/2corintios/modernos5/vat/lgla.html
+- Lumen gentium (Io 15,13) — cache/2corintios/modernos5/vat/lgla.html
+- Sacrosanctum Concilium (Io 15,5) — cache/2corintios/modernos67/vat/sel/vat-ii_const_19631204_sacrosanctum-concilium_lt.html
+- Lumen gentium (Jo. 15, 1-5) — cache/eclesiastico/modernos/papas/lumen.html
+- Lumen gentium (Jo. 15,13) — cache/eclesiastico/modernos/papas/lumen.html
+- Dei verbum (Jo. 15,14) — cache/joao/modernos/papas/vat-ii-dei-verbum.html
+- Gaudium et spes (Jo. 15, 13) — cache/levitico/modernos/papas/vat2-gs.html
+- Sacrosanctum Concilium (Jo. 15, 5) — cache/levitico/modernos/papas/vat2-sc.html
+- Udienza Generale del 21 febbraio 2007: Mercoledì delle Ceneri (Gv 15,3) — http://www.vatican.va/content/benedict-xvi/it/audiences/2007/documents/hf_ben-xvi_aud_20070221.html
+- Mulieris Dignitatem (15 agosto 1988) (Gv 15, 13) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Redemptoris Missio (7 dicembre 1990) (Gv 15,12) — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Quaresima 2002 (Gv 15, 13) — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_20020205_lent-2002.html
+- Udienza Generale del 12 novembre 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. IV. La Risurrezione di Cristo e le sfide del mondo attuale. 4. La spiritualità pasquale anima la fraternità. “Amatevi gli uni gli altri come io ho amato voi” (cfr Gv 15,12) (Gv 15,12) — http://www.vatican.va/content/leo-xiv/it/audiences/2025/documents/20251112-udienza-generale.html
+- Udienza Generale del 12 novembre 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. IV. La Risurrezione di Cristo e le sfide del mondo attuale. 4. La spiritualità pasquale anima la fraternità. “Amatevi gli uni gli altri come io ho amato voi” (cfr Gv 15,12) (Gv 15,12) — http://www.vatican.va/content/leo-xiv/it/audiences/2025/documents/20251112-udienza-generale.html
+- Udienza Generale del 14 gennaio 2026 - Catechesi. I Documenti del Concilio Vaticano II. Costituzione dogmatica Dei Verbum. 1. Dio parla agli uomini come ad amici (Gv 15,15) — http://www.vatican.va/content/leo-xiv/it/audiences/2026/documents/20260114-udienza-generale.html
+- Udienza Generale del 14 gennaio 2026 - Catechesi. I Documenti del Concilio Vaticano II. Costituzione dogmatica Dei Verbum. 1. Dio parla agli uomini come ad amici (Gv 15,14-15) — http://www.vatican.va/content/leo-xiv/it/audiences/2026/documents/20260114-udienza-generale.html
+- Concistoro straordinario: Messa con i Cardinali (26 giugno 2026) (Gv 15,1) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260626-messa-concistoro.html
+- Santa Messa alla conclusione dell’incontro in occasione del 10° anniversario della pubblicazione dell’Esortazione Apostolica Amoris lætitia (14 ottobre 2026) (Gv 15,16) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20261014-messa-amoris-laetitia.html
+- Santa Messa alla conclusione dell’incontro in occasione del 10° anniversario della pubblicazione dell’Esortazione Apostolica Amoris lætitia (14 ottobre 2026) (Gv 15,12) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20261014-messa-amoris-laetitia.html
+- Santa Messa alla conclusione dell’incontro in occasione del 10° anniversario della pubblicazione dell’Esortazione Apostolica Amoris lætitia (14 ottobre 2026) (Gv 15,16) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20261014-messa-amoris-laetitia.html
+- Ecclesiam Suam (6 agosto 1964) (Gv 15,1 [nota]) — http://www.vatican.va/content/paul-vi/it/encyclicals/documents/hf_p-vi_enc_06081964_ecclesiam.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Gv 15,11) — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Gv 15,12) — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Gv 15,8) — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Gv 15,5) — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Udienza Generale del 4 settembre 2013 (Gv 15,5) — https://www.vatican.va/content/francesco/it/audiences/2013/documents/papa-francesco_20130904_udienza-generale.html
+- Udienza Generale del 14 febbraio 2018: La Santa Messa - 10. Liturgia della Parola. III. Credo e Preghiera universale (Gv 15,7) — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20180214_udienza-generale.html
+- Udienza Generale dell'11 aprile 2018: Catechesi sul Battesimo. 1. Il fondamento della vita cristiana (Gv 15,5) — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20180411_udienza-generale.html
+- Udienza Generale del 23 maggio 2018: Catechesi sulla Confermazione. 1. La testimonianza cristiana (Gv 15,26) — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20180523_udienza-generale.html
+- Udienza Generale del 27 giugno 2018: Catechesi sui Comandamenti. 3: L’amore di Dio precede la legge e le dà senso (Gv 15,9) — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20180627_udienza-generale.html
+- Udienza Generale del 2 ottobre 2019 - Catechesi sugli Atti degli Apostoli - 10. «Annunciò a lui Gesù» (At 8,35). Filippo e la “corsa” del Vangelo su nuove strade (Gv 15,20) — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20191002_udienza-generale.html
+- Udienza Generale del 30 settembre 2020 - Catechesi “Guarire il mondo”: 9. Preparare il futuro insieme a Gesù che salva e guarisce (Gv 15,9-17) — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200930_udienza-generale.html
+- Udienza Generale del 20 gennaio 2021: Catechesi - La preghiera per l’unità dei cristiani (Gv 15,7) — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20210120_udienza-generale.html
+- Udienza Generale del 20 gennaio 2021: Catechesi - La preghiera per l’unità dei cristiani (Gv 15,5-9) — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20210120_udienza-generale.html
+- Udienza Generale del 18 gennaio 2023 - Catechesi. La passione per l’evangelizzazione: lo zelo apostolico del credente. 2. Gesù modello dell’annuncio (Gv 15,5) — https://www.vatican.va/content/francesco/it/audiences/2023/documents/20230118-udienza-generale.html
+- Lumen fidei (29 giugno 2013) (Gv 15,13) — https://www.vatican.va/content/francesco/it/encyclicals/documents/papa-francesco_20130629_enciclica-lumen-fidei.html
+- Santa Messa con i Vescovi della XXVIII GMG e con i Sacerdoti, i Religiosi e i Seminaristi nella Cattedrale di San Sebastiano - Rio de Janeiro (27 luglio 2013) (Gv 15,16) — https://www.vatican.va/content/francesco/it/homilies/2013/documents/papa-francesco_20130727_gmg-omelia-rio-clero.html
+- Santa Messa del Crisma (17 aprile 2014) (Gv 15,11) — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20140417_omelia-crisma.html
+- Santa Messa con gli Ordinari di Terra Santa e con il Seguito Papale nella sala del Cenacolo a Jerusalem (26 maggio 2014) (Gv 15,15) — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20140526_terra-santa-omelia-jerusalem.html
+- Santa Messa nella Solennità di Pentecoste (8 giugno 2014) (Gv 15,26) — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20140608_omelia-pentecoste.html
+- Visita pastorale alla Parrocchia romana «Santa Maria Regina Pacis» a Ostia (3 maggio 2015) (Gv 15,1) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150503_santa-maria-regina-pacis-ostia.html
+- Visita pastorale alla Parrocchia romana «Santa Maria Regina Pacis» a Ostia (3 maggio 2015) (Gv 15,7) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150503_santa-maria-regina-pacis-ostia.html
+- Santa Messa e Canonizzazioni di 4 Beate (17 maggio 2015) (Gv 15,4) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150517_omelia-canonizzazioni.html
+- Viaggio Apostolico - Paraguay: Santa Messa nel campo grande di Ñu Guazú (Asunción, 12 luglio 2015) (Gv 15,15) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150712_paraguay-omelia-nu-guazu.html
+- Viaggio Apostolico - Cuba: Celebrazione dei Vespri con Sacerdoti, Consacrati e Seminaristi nella Cattedrale a La Habana (20 settembre 2015) (Gv 15,11) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150920_cuba-omelia-vespri.html
+- Giubileo Straordinario della Misericordia: Giubileo dei Diaconi (29 maggio 2016) (Gv 15,15) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160529_omelia-giubileo-diaconi.html
+- Giubileo Straordinario della Misericordia: Giubileo dei Catechisti (25 settembre 2016) (Gv 15,12) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160925_omelia-giubileo-catechisti.html
+- Viaggio Apostolico in Svezia: Preghiera Ecumenica comune nella Cattedrale Luterana di Lund (31 ottobre 2016) (Gv 15,4) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20161031_omelia-svezia-lund.html
+- Viaggio Apostolico in Svezia: Preghiera Ecumenica comune nella Cattedrale Luterana di Lund (31 ottobre 2016) (Gv 15,5) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20161031_omelia-svezia-lund.html
+- Liturgia della Parola con la Comunità di Sant’Egidio, in memoria dei “Nuovi Martiri” del XX e XXI secolo (22 aprile 2017) (Gv 15,12-19) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170422_omelia-nuovi-martiri.html
+- Viaggio Apostolico in Cile: Santa Messa nel Campus Lobito (Iquique, 18 gennaio 2018) (Gv 15,11) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180118_omelia-cile-iquique.html
+- Santa Messa nella Solennità di Pentecoste (20 maggio 2018) (Gv 15,27) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180520_omelia-pentecoste.html
+- Pellegrinaggio Ecumenico a Ginevra: Santa Messa nel Palexpo (21 giugno 2018) (Gv 15,5) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180621_omelia-pellegrinaggio-ginevra.html
+- Visita Pastorale di Papa Francesco alla Diocesi di Palermo: Celebrazione della Santa Messa nella Memoria liturgica del Beato Pino Puglisi al Foro Italico (15 settembre 2018) (Gv 15,13) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180915_omelia-visitapastorale-palermo.html
+- Santa Messa per l’apertura dell’Assemblea Generale della Caritas Internationalis (23 maggio 2019) (Gv 15,9) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190523_omelia-messa-caritas.html
+- Solennità della Conversione di San Paolo Apostolo – Celebrazione dei Secondi Vespri (25 gennaio 2021) (Gv 15,9) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/papa-francesco_20210125_vespri-unitacristiani.html
+- Solennità della Conversione di San Paolo Apostolo – Celebrazione dei Secondi Vespri (25 gennaio 2021) (Gv 15,1) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/papa-francesco_20210125_vespri-unitacristiani.html
+- Santa Messa nella Solennità di Pentecoste (23 maggio 2021) (Gv 15,26) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/papa-francesco_20210523_omelia-pentecoste.html
+- Santa Messa nella Solennità di Pentecoste (23 maggio 2021) (Gv 15,26-27) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/papa-francesco_20210523_omelia-pentecoste.html
+- Visita a Venezia: Celebrazione della Santa Messa (Piazza San Marco, 28 aprile 2024) (Gv 15,4) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20240428-venezia-omelia.html
+- Santa Messa nella Solennità di Cristo Re dell’universo (24 novembre 2024) (Gv 15,12) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20241124-omelia-cristore-delluniverso.html

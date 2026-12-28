@@ -1,0 +1,73 @@
+# Pistas (mod-papas)
+
+- Dei verbum (Jo. 2,22 [nota]), só cita — cache/joao/modernos/papas/vat-ii-dei-verbum.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Jo 2, 1-10), só cita — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Jo 2, 4), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Jo 2, 25), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Jo 2, 25), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Lumen gentium (Jo. 2, 20), só cita — cache/eclesiastico/modernos/papas/lumen.html
+- 31 maggio 1989 (Gv 2, 19), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890531.html
+- 25 marzo 1987 (Gv 2, 5), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870325.html
+- Lumen gentium (Io 2,1-11), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Viaggio Apostolico in Slovacchia: Santa Messa nella spianata del Santuario Nazionale di Šaštin (15 settembre 2021) (Gv 2,1-12), só cita — https://www.vatican.va/content/francesco/it/homilies/2021/documents/20210915-omelia-sastin.html
+- Santa Messa del Crisma (2 aprile 2015) (Gv 2,3), só cita — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150402_omelia-crisma.html
+- Viaggio Apostolico - Ecuador: Santa Messa al Parco de los Samanes (Guayaquil, 6 luglio 2015) (Gv 2,5), só cita — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150706_ecuador-omelia-guayaquil.html
+- Viaggio Apostolico - Paraguay: Santa Messa sul piazzale del Santuario mariano di Caacupé (11 luglio 2015) (Gv 2,3), só cita — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150711_paraguay-omelia-caacupe.html
+- Viaggio Apostolico - Paraguay: Santa Messa sul piazzale del Santuario mariano di Caacupé (11 luglio 2015) (Gv 2,5), só cita — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150711_paraguay-omelia-caacupe.html
+- Viaggio Apostolico in Cile: Santa Messa nel Campus Lobito (Iquique, 18 gennaio 2018) (Gv 2,3), só cita — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180118_omelia-cile-iquique.html
+- Viaggio Apostolico in Cile: Santa Messa nel Campus Lobito (Iquique, 18 gennaio 2018) (Gv 2,5), só cita — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180118_omelia-cile-iquique.html
+- Santa Messa del Crisma (29 marzo 2018) (Gv 2,5), só cita — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180329_omelia-crisma.html
+- Viaggio Apostolico in Iraq: Santa Messa nello Stadio “Franso Hariri” a Erbil (7 marzo 2021) (Gv 2,19), só cita — https://www.vatican.va/content/francesco/it/homilies/2021/documents/papa-francesco_20210307_omelia-iraq-erbil.html
+- Udienza Generale del 24 marzo 2021: Catechesi sulla preghiera - 27. Pregare in comunione con Maria (Gv 2,1-12), só cita — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20210324_udienza-generale.html
+- Santa Messa in occasione della Festa della Beata Vergine Maria di Guadalupe (12 dicembre 2025) (Gv 2, 3), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20251212-messa-guadalupe.html
+- Santa Messa in occasione della Festa della Beata Vergine Maria di Guadalupe (12 dicembre 2025) (Gv 2, 5), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20251212-messa-guadalupe.html
+- Mulieris Dignitatem (15 agosto 1988) (Gv 2, 4), só cita — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Mulieris Dignitatem (15 agosto 1988) (Gv 2, 25), só cita — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Mulieris Dignitatem (15 agosto 1988) (Gv 2, 25), só cita — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Redemptoris Mater (25 de março de 1987) (Jo 2, 4) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html
+- Redemptoris Mater (25 de março de 1987) (Jo 2, 5) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html
+- Audiência Geral de 7 de janeiro de 2009: São Paulo (17). O culto espiritual (Jo 2, 19) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2009/documents/hf_ben-xvi_aud_20090107.html
+- 6 de janeiro de 2009: Solenidade da Epifania do Senhor (Jo 2, 11) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2009/documents/hf_ben-xvi_hom_20090106_epifania.html
+- Tertio Millennio Adveniente (10 de novembro de 1994) (Jo 2, 5) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1994/documents/hf_jp-ii_apl_19941110_tertio-millennio-adveniente.html
+- 18 novembre 1987 (Gv 2, 7-9) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871118.html
+- 2 dicembre 1987 (Gv 2, 11) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871202.html
+- 16 dicembre 1987 (Gv 2, 11) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871216.html
+- 16 dicembre 1987 (Gv 2, 11) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871216.html
+- 10 febbraio 1988 (Gv 2, 1-12) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880210.html
+- 13 luglio 1988 (Gv 2, 23) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880713.html
+- 1º febbraio 1989 (Gv 2, 19) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890201.html
+- 8 marzo 1989 (Gv 2, 19-22) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890308.html
+- Audiência Geral de 2 de maio de 2012 (Jo 2, 19) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2012/documents/hf_ben-xvi_aud_20120502.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Jo 2, 1-11) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- "Gaudete et exsultate": Exortação Apostólica sobre a chamada à santidade no mundo atual (19 de março de 2018) (Jo 2, 25) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html
+- Dei verbum (Jo. 2,22 [nota]) — cache/joao/modernos/papas/vat-ii-dei-verbum.html
+- Dei verbum (Jo. 2,22 [nota]) — cache/joao/modernos/papas/vat-ii-dei-verbum.html
+- Dei verbum (Jo. 2,22 [nota]) — cache/joao/modernos/papas/vat-ii-dei-verbum.html
+- Dei verbum (Jo. 2,22 [nota]) — cache/joao/modernos/papas/vat-ii-dei-verbum.html
+- Dei verbum (Jo. 2,22 [nota]) — cache/joao/modernos/papas/vat-ii-dei-verbum.html
+- Angelus, 26 agosto 2012 (Gv 2, 5) — http://www.vatican.va/content/benedict-xvi/it/angelus/2012/documents/hf_ben-xvi_ang_20120826.html
+- Udienza Generale del 13 dicembre 2006: Timoteo e Tito, i più vicini collaboratori di Paolo (Gv 2, 5) — http://www.vatican.va/content/benedict-xvi/it/audiences/2006/documents/hf_ben-xvi_aud_20061213.html
+- Udienza Generale del 2 maggio 2012: La preghiera del primo martire cristiano (At 7, 53-60) (Gv 2,19) — http://www.vatican.va/content/benedict-xvi/it/audiences/2012/documents/hf_ben-xvi_aud_20120502.html
+- Deus caritas est (25 dicembre 2005) (Gv 2, 4) — http://www.vatican.va/content/benedict-xvi/it/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html
+- Redemptoris Missio (7 dicembre 1990) (Gv 2,25) — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Udienza Generale del 29 aprile 2015: La Famiglia - 12. Matrimonio (I) (Gv 2,1-11) — https://www.vatican.va/content/francesco/it/audiences/2015/documents/papa-francesco_20150429_udienza-generale.html
+- Udienza Generale del 9 settembre 2015: La Famiglia - 26. Comunità (Gv 2,5) — https://www.vatican.va/content/francesco/it/audiences/2015/documents/papa-francesco_20150909_udienza-generale.html
+- Udienza Generale del 10 febbraio 2016: 7. Il Giubileo nella Bibbia. Giustizia e condivisione (Gv 2,5) — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20160210_udienza-generale.html
+- Udienza Generale del 23 agosto 2017: La Speranza cristiana - 31. "Ecco, io faccio nuove tutte le cose" (Ap 21,5). La novità della speranza cristiana. (Gv 2, 5) — https://www.vatican.va/content/francesco/it/audiences/2017/documents/papa-francesco_20170823_udienza-generale.html
+- Udienza Generale del 28 aprile 2021: Catechesi sulla preghiera: 31. La meditazione (Gv 2, 5) — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20210428_udienza-generale.html
+- Udienza Generale del 23 ottobre 2024 - Ciclo di Catechesi. Lo Spirito e la Sposa. Lo Spirito Santo guida il popolo di Dio incontro a Gesù nostra speranza. 10. “Lo Spirito dono di Dio”. Lo Spirito Santo e il sacramento del matrimonio (Gv 2,3) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20241023-udienza-generale.html
+- Lumen fidei (29 giugno 2013) (Gv 2,11) — https://www.vatican.va/content/francesco/it/encyclicals/documents/papa-francesco_20130629_enciclica-lumen-fidei.html
+- Santa Messa nella Basilica del Santuario di Nostra Signora di Aparecida (24 luglio 2013) (Gv 2, 5) — https://www.vatican.va/content/francesco/it/homilies/2013/documents/papa-francesco_20130724_gmg-omelia-aparecida.html
+- Santa Messa nella Parrocchia romana di Ognissanti a Via Appia Nuova (7 marzo 2015) (Gv 2,16) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150307_omelia-parrocchia-ognissanti.html
+- Visita pastorale alla Parrocchia romana «Santa Maria Madre del Redentore a Tor Bella Monaca» (8 marzo 2015) (Gv 2,24-25) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150308_omelia-santa-maria-madre-redentore.html
+- Viaggio Apostolico - Ecuador: Santa Messa al Parco de los Samanes (Guayaquil, 6 luglio 2015) (Gv 2,1-11) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150706_ecuador-omelia-guayaquil.html
+- Viaggio Apostolico in Polonia: Santa Messa in occasione del 1050° anniversario del Battesimo della Polonia, nell’area del Santuario a Częstochowa (28 luglio 2016) (Gv 2,1) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160728_omelia-polonia-czestochowa.html
+- Santa Messa del Crisma (13 aprile 2017) (Gv 2,6) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170413_omelia-crisma.html
+- Viaggio Apostolico in Perù: Santa Messa sulla spianata costiera di Huanchaco (Trujillo, 20 gennaio 2018) (Gv 2,5) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180120_omelia-peru-trujillo.html
+- Santa Messa in occasione della Festa della traslazione dell'icona della Salus Populi Romani (28 gennaio 2018) (Gv 2,3) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180128_omelia-traslazione-icona.html
+- Viaggio Apostolico in Lettonia: Santa Messa nell’area del Santuario della Madre di Dio di Aglona (24 settembre 2018) (Gv 2,5) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180924_omelia-lettonia-aglona.html
+- Santa Messa in occasione della XXIII Giornata Mondiale della Vita Consacrata (2 febbraio 2019) (Gv 2,5) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190202_omelia-vitaconsacrata.html
+- Santa Messa in occasione dell'anniversario della Dedicazione della Basilica di San Giovanni in Laterano (9 novembre 2019) (Gv 2,13-22) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20191109_omelia-laterano.html
+- Viaggio Apostolico in Iraq: Santa Messa nello Stadio “Franso Hariri” a Erbil (7 marzo 2021) (Gv 2,13-25) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/papa-francesco_20210307_omelia-iraq-erbil.html
+- Solennità di Maria SS.ma Madre di Dio (1° gennaio 2024) (Gv 2,3) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20240101_omelia-madredidio-pace.html
+- Santa Messa con i nuovi Cardinali e il Collegio Cardinalizio (8 dicembre 2024) (Gv 2,3-5) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20241208-omelia-nuovi-cardinali.html

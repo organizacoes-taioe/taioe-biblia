@@ -1,0 +1,42 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Contra Julianum, col. 0827 (cc 7470): «Joan. III, 5» (v. 5)
+- Augustinus Hipponensis, Sermones de Sanctis, col. 1343 (cc 7333): «Joan. III, 9» (v. 9)
+- Augustinus Hipponensis, Sermones de Sanctis, col. 1340 (cc 7333): «Joan. III, 5 (nota de Migne)» (v. 5)
+- Santo Agostinho (354–430): mais 55 lugar(es) que citam ou tratam Jo 3, fora do teto.
+- Ambrosius Mediolanensis, De Spiritu Sancto, col. 0791A (cc 6967): «Joan. III, 5» (v. 5)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1084D (cc 6956): «Joan. III, 5» (v. 5)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 0984D (cc 6956): «Joan. III, 21» (v. 21)
+- Santo Ambrósio (c. 340–397): mais 17 lugar(es) que citam ou tratam Jo 3, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Epistolam ad Galatas, col. 0376B (cc 7187): «Joan. III, 30 (nota de Migne)» (v. 30)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0035D (cc 7170): «Joan. III, 5» (v. 5)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0122B (cc 7170): «Joan. III, 31» (v. 31)
+- São Jerônimo (c. 347–420), fora do comentário: mais 18 lugar(es) que citam ou tratam Jo 3, fora do teto.
+- Gregorius I, Homiliae in Ezechielem, col. 0868B (cc 21412): «Joan. III, 5» (v. 5)
+- Gregorius I, Commentarii in librum I Regum, col. 0292C (cc 21352): «Joan. III, 14 (nota de Migne)» (v. 14)
+- Gregorius I, Moralia, col. 0876D (cc 21427): «Joan. III, 5 (nota de Migne)» (v. 5)
+- São Gregório Magno (c. 540–604): mais 13 lugar(es) que citam ou tratam Jo 3, fora do teto.
+- Hilarius Pictaviensis, De Trinitate, col. 0469B (cc 6871): «Joan. III, 7» (v. 7)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0237C (cc 21450): «Joann. III, 31» (v. 31)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0803C (cc 21450): «Joan. III, 3» (v. 3)
+- Santo Hilário de Poitiers (c. 310–367): mais 10 lugar(es) que citam ou tratam Jo 3, fora do teto.
+- Leo I, Sermones, col. 0335C (cc 7631): «Joan. III, 16» (v. 16)
+- Leo I, Epistolae, col. 1178C (cc 7630): «Joan. III, 13» (v. 13)
+- Leo I, Epistolae, col. 0997C (cc 7630): «Joan. III, 19» (v. 19)
+- São Leão Magno (m. 461): mais 1 lugar(es) que citam ou tratam Jo 3, fora do teto.
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0713B (cc 21445): «Joan. III, 28 (nota de Migne)» (v. 28)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0718C (cc 21445): «Joan. III, 36 (nota de Migne)» (v. 36)
+- Cyprianus Carthaginensis, Epistolae 2, col. 0285A (cc 130): «Joan. III, 5 (nota de Migne)» (v. 5)
+- São Cipriano de Cartago (m. 258): mais 4 lugar(es) que citam ou tratam Jo 3, fora do teto.
+- Tertullianus, Adversus Praxeam, col. 0180C (cc 64): «Joan. III, 16» (v. 16)
+- Tertullianus, De baptismo, col. 1212A (cc 44): «Joann., III, 31» (v. 31)
+- Tertullianus, De baptismo, col. 1216A (cc 44): «Joan., III (nota de Migne)»
+- Tertuliano (c. 160–c. 225): mais 6 lugar(es) que citam ou tratam Jo 3, fora do teto.
+- Bernardus Claraevallensis, Sermones de diversis, col. 0627C (cc 11257): «Joan. III, 13 (nota de Migne)» (v. 13)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0659D (cc 11257): «Joan. III, 8 (nota de Migne)» (v. 8)
+- Bernardus Claraevallensis, Dominica VI post Pentecosten, col. 0338A (cc 11214): «Joan. III, 20» (v. 20)
+- São Bernardo de Claraval (1090–1153): mais 23 lugar(es) que citam ou tratam Jo 3, fora do teto.
+- Fulgentius Ruspensis, Instrumenta fidei, col. 0806A (cc 7810): «Joan. III, 13 (nota de Migne)» (v. 13)
+- Fulgentius Ruspensis, Epistolae, col. 0417A (cc 7809): «Joan. III, 34» (v. 34)
+- Beda, Expositio super Acta Apostolorum, col. 0985D (cc 8468): «Joan. III» (v. 36)
+- Outros Padres latinos (vários): mais 74 lugar(es) que citam ou tratam Jo 3, fora do teto.

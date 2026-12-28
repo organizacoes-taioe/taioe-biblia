@@ -1,0 +1,60 @@
+# Pistas (gregos-citacoes)
+
+- Santo Atanásio de Alexandria (há obras atribuídas), ath De decretis Nicaenae synodi: cita o capítulo (passou do teto).
+- Santo Atanásio de Alexandria (há obras atribuídas), ath Epistula ad Adelphium: cita o capítulo (passou do teto).
+- Santo Atanásio de Alexandria (há obras atribuídas), ath Epistula ad episcopos Aegypti et Libyae: cita o capítulo (passou do teto).
+- Santo Atanásio de Alexandria (há obras atribuídas), ath Epistulae quattuor ad Serapionem: cita o capítulo (passou do teto).
+- Santo Atanásio de Alexandria (há obras atribuídas), ath De decretis Nicaenae synodi: cita o capítulo (passou do teto).
+- Santo Atanásio de Alexandria (há obras atribuídas), ath Epistulae quattuor ad Serapionem: cita o capítulo (passou do teto).
+- Santo Atanásio de Alexandria (há obras atribuídas), ath Epistulae quattuor ad Serapionem: cita o capítulo (passou do teto).
+- Santo Atanásio de Alexandria (há obras atribuídas), ath Testimonia e scriptura: cita o capítulo (passou do teto).
+- Santo Atanásio de Alexandria (há obras atribuídas), ath Testimonia e scriptura: cita o capítulo (passou do teto).
+- Santo Epifânio de Salamina, epif Panarion: cita o capítulo (passou do teto).
+- Santo Epifânio de Salamina, epif Panarion: cita o capítulo (passou do teto).
+- Santo Epifânio de Salamina, epif Panarion: cita o capítulo (passou do teto).
+- Santo Epifânio de Salamina, epif Panarion: cita o capítulo (passou do teto).
+- Santo Epifânio de Salamina, epif Panarion: cita o capítulo (passou do teto).
+- Santo Epifânio de Salamina, epif Panarion: cita o capítulo (passou do teto).
+- Santo Epifânio de Salamina, epif Panarion: cita o capítulo (passou do teto).
+- Santo Epifânio de Salamina, epif Panarion: cita o capítulo (passou do teto).
+- Santo Epifânio de Salamina, epif Panarion: cita o capítulo (passou do teto).
+- Santo Epifânio de Salamina, epif Panarion: cita o capítulo (passou do teto).
+- Santo Epifânio de Salamina, epif Panarion: cita o capítulo (passou do teto).
+- Santo Epifânio de Salamina, epif Panarion: cita o capítulo (passou do teto).
+- Santo Epifânio de Salamina, epif Panarion: cita o capítulo (passou do teto).
+- Santo Epifânio de Salamina, epif Panarion: cita o capítulo (passou do teto).
+- Santo Epifânio de Salamina, epif Panarion: cita o capítulo (passou do teto).
+- Santo Epifânio de Salamina, epif Ancoratus: cita o capítulo (passou do teto).
+- Santo Epifânio de Salamina, epif Panarion: cita o capítulo (passou do teto).
+- Santo Epifânio de Salamina, epif Panarion: cita o capítulo (passou do teto).
+- Santo Epifânio de Salamina, epif Panarion: cita o capítulo (passou do teto).
+- Santo Epifânio de Salamina, epif Panarion: cita o capítulo (passou do teto).
+- Santo Epifânio de Salamina, epif Panarion: cita o capítulo (passou do teto).
+- Santo Epifânio de Salamina, epif Panarion: cita o capítulo (passou do teto).
+- Santo Epifânio de Salamina, epif Panarion: cita o capítulo (passou do teto).
+- Santo Epifânio de Salamina, epif Panarion: cita o capítulo (passou do teto).
+- Santo Epifânio de Salamina, epif Panarion: cita o capítulo (passou do teto).
+- Santo Epifânio de Salamina, epif Panarion: cita o capítulo (passou do teto).
+- Santo Epifânio de Salamina, epif Panarion: cita o capítulo (passou do teto).
+- Santo Epifânio de Salamina, epif Panarion: cita o capítulo (passou do teto).
+- Santo Epifânio de Salamina, epif Panarion: cita o capítulo (passou do teto).
+- Santo Epifânio de Salamina, epif Panarion: cita o capítulo (passou do teto).
+- Santo Epifânio de Salamina, epif Panarion: cita o capítulo (passou do teto).
+- Santo Epifânio de Salamina, epif Panarion: cita o capítulo (passou do teto).
+- Santo Epifânio de Salamina, epif Panarion: cita o capítulo (passou do teto).
+- Santo Epifânio de Salamina, epif Panarion: cita o capítulo (passou do teto).
+- Santo Epifânio de Salamina, epif Panarion: cita o capítulo (passou do teto).
+- Santo Epifânio de Salamina, epif Panarion: cita o capítulo (passou do teto).
+- Santo Epifânio de Salamina, epif Ancoratus: cita o capítulo (passou do teto).
+- Santo Epifânio de Salamina, epif Ancoratus: cita o capítulo (passou do teto).
+- Santo Epifânio de Salamina, epif Panarion: cita o capítulo (passou do teto).
+- Santo Epifânio de Salamina, epif Panarion: cita o capítulo (passou do teto).
+- Santo Epifânio de Salamina, epif Panarion: cita o capítulo (passou do teto).
+- Santo Epifânio de Salamina, epif Ancoratus: cita o capítulo (passou do teto).
+- Santo Epifânio de Salamina, epif Ancoratus: cita o capítulo (passou do teto).
+- Santo Epifânio de Salamina, epif Panarion: cita o capítulo (passou do teto).
+- Santo Epifânio de Salamina, epif Panarion: cita o capítulo (passou do teto).
+- Teodoro de Mopsuéstia, Apolinário, Heracleão (dentro de Orígenes), Nono de Panópolis: só pista (não vão ao site).
+- Cramer, Catenae t. II (Lc e Jo; archive.org catenaegraecorum02cramuoft) e Amônio: o OCR grego do Cramer t. I saiu ilegível; o t. II não foi baixado.
+- São Romano, o Melodista (hinos sobre João): não há texto no cache; não varrido. Santo Inácio: cartas não estão no cache.
+- Pseudo-Atanásio, Synopsis scripturae sacrae (PG 28): resumo de João; não cortada.

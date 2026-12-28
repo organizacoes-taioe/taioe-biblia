@@ -1,0 +1,9 @@
+# Pistas (mod-tomas)
+
+- Santo Tomás, De veritate, q. 27 a. 2 arg. 4: Jo 14,21 («… reddimur ad vitam aeternam habendam. Sed per caritatem redditur quis dignus vita aeterna, ut patet Ioan. XIV, 21: si quis diligit me diligetur a patre meo; et ego diligam eum, et manifestabo ei meipsum; in qua ma…») — https://www.corpusthomisticum.org/qdv27.html
+- Santo Tomás, De veritate, q. 12 a. 5 arg. 1: Jo 14,23 («…amicos Dei et prophetas constituit. Sed amici Dei non sunt nisi illi in quibus bonitas morum viget; Ioann. XIV, 23: si quis diligit me, sermones meos servabit. Ergo et ille qui non est bonorum morum, propheta non c…») — https://www.corpusthomisticum.org/qdv12.html
+- Santo Tomás, III q. 47 a. 2 ad 1: Jo 14,? («…aeceptis caritatis fundantur, implevit inquantum passus est et ex dilectione patris, secundum illud Ioan. XIV, ut cognoscat mundus quia diligo patrem, et sicut mandatum dedit mihi pater sic facio, surgite, eam…») — https://www.corpusthomisticum.org/sth4046.html
+- Santo Tomás, Contra Gentiles, lib. 4 cap. 8 n. 9: Jo 14,? («…nam. Sed quod etiam haec praeparatio ad potestatem filii pertineat, ipse dominus confitetur dicens, Ioan. 14-2: in domo patris mei mansiones multae sunt. Si quo minus, dixissem vobis: quia vado parare vobis l…») — https://www.corpusthomisticum.org/scg4001.html
+- Santo Tomás, III q. 57 a. 1 ad 3: Jo 14,? («…itur, quoniam in me, quem non videbitis, credetis. Secundo, ad spei sublevationem. Unde ipse dicit, Ioan. XIV, si abiero et praeparavero vobis locum, iterum veniam, et accipiam vos ad meipsum, ut ubi ego sum, …») — https://www.corpusthomisticum.org/sth4053.html
+- Santo Tomás, I-II q. 114 a. 4 s. c.: Jo 14,? («…[38682] Iª-IIae q. 114 a. 4 s. c. Sed contra est quod dominus, Ioan. XIV, dicit, si quis diligit me, diligetur a patre meo, et ego diligam eum, et manifestabo ei meipsum. S…») — https://www.corpusthomisticum.org/sth2109.html
+- Santo Tomás: mais 50 lugar(es) citam Jo 14,?.
