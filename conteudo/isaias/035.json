@@ -1,0 +1,24 @@
+{
+ "livro": "isaias",
+ "cap": 35,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "O deserto florescerá", "de": 1}
+ ],
+ "texto": [
+  {"s": "O deserto florescerá"},
+  {"v": 1, "l": ["Alegrem-se o deserto e a terra seca,", "exulte a estepe e floresça como o lírio."]},
+  {"v": 2, "l": ["Que se cubra de flores e exulte", "com alegria e cantos de júbilo.", "Foi-lhe dada a glória do Líbano,", "o esplendor do Carmelo e do Saron;", "eles verão a glória do Senhor,", "a majestade do nosso Deus."]},
+  {"v": 3, "l": ["Fortalecei as mãos cansadas", "e firmai os joelhos vacilantes."], "np": 1},
+  {"v": 4, "l": ["Dizei aos que têm o coração perturbado:", "Coragem, não tenhais medo!", "Eis o vosso Deus:", "vem a vingança, a retribuição de Deus;", "ele mesmo vem salvar-vos."]},
+  {"v": 5, "l": ["Então se abrirão os olhos dos cegos,", "e os ouvidos dos surdos se desimpedirão."], "np": 1},
+  {"v": 6, "l": ["Então o coxo saltará como o cervo,", "e a língua do mudo gritará de alegria;", "pois brotarão águas no deserto,", "e torrentes na estepe."]},
+  {"v": 7, "l": ["A terra ressequida se tornará um lago,", "e o solo sedento, fontes de água;", "na toca onde repousavam os chacais", "crescerão a cana e o junco."]},
+  {"v": 8, "l": ["Haverá ali uma estrada, um caminho,", "que será chamado Caminho Santo;", "nenhum impuro passará por ele;", "ele será para os que andam no caminho,", "e nem os insensatos se perderão."], "np": 1},
+  {"v": 9, "l": ["Ali não haverá leão,", "nenhuma fera subirá por ele", "nem se encontrará ali;", "por ele caminharão os resgatados,"]},
+  {"v": 10, "l": ["e os libertados pelo Senhor voltarão.", "Entrarão em Sião com gritos de alegria,", "uma alegria eterna coroará a sua cabeça;", "alcançarão o júbilo e a alegria,", "e fugirão a tristeza e o gemido."]}
+ ],
+ "notas": [],
+ "comentarios": {}
+}

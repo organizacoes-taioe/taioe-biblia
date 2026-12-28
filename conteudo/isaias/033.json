@@ -1,0 +1,46 @@
+{
+ "livro": "isaias",
+ "cap": 33,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Súplica e promessa de salvação", "de": 1},
+  {"id": "2", "titulo": "O Senhor se levanta", "de": 7},
+  {"id": "3", "titulo": "Jerusalém, morada tranquila", "de": 17}
+ ],
+ "texto": [
+  {"s": "Súplica e promessa de salvação"},
+  {"v": 1, "l": ["Ai de ti, devastador, que não foste devastado;", "traidor, a quem ninguém traiu!", "Quando acabares de devastar, serás devastado;", "quando terminares de trair, te trairão."]},
+  {"v": 2, "l": ["Senhor, tem piedade de nós,", "pois esperamos em ti;", "sê o braço deles todas as manhãs,", "e também a nossa salvação no tempo da angústia."], "np": 1},
+  {"v": 3, "l": ["Ao ruído do tumulto, os povos fogem;", "quando te levantas, as nações se dispersam."]},
+  {"v": 4, "l": ["Os vossos despojos se recolhem como recolhem os gafanhotos;", "como se lançam os gafanhotos, assim se lançam sobre eles."]},
+  {"v": 5, "l": ["O Senhor é sublime, pois habita nas alturas;", "ele enche Sião de direito e de justiça."], "np": 1},
+  {"v": 6, "l": ["Ele será a segurança dos teus dias;", "riqueza de salvação são a sabedoria e o conhecimento;", "o temor do Senhor é o seu tesouro."]},
+  {"s": "O Senhor se levanta"},
+  {"v": 7, "l": ["Eis que os seus valentes gritam nas ruas,", "os mensageiros da paz choram amargamente."]},
+  {"v": 8, "l": ["As estradas estão desertas,", "ninguém passa pelos caminhos;", "ele rompeu a aliança,", "desprezou as cidades,", "não fez caso de ninguém."]},
+  {"v": 9, "l": ["A terra está de luto e definha,", "o Líbano está envergonhado e murcha,", "o Saron se tornou como um deserto,", "Basã e o Carmelo perdem as folhas."]},
+  {"v": 10, "l": ["Agora me levantarei, diz o Senhor,", "agora me exaltarei, agora me erguerei."], "np": 1},
+  {"v": 11, "l": ["Concebeis palha e dais à luz restolho;", "o vosso sopro é fogo que vos devorará."]},
+  {"v": 12, "l": ["Os povos serão como fornos de cal,", "como espinhos cortados que se queimam no fogo."]},
+  {"v": 13, "l": ["Ouvi, vós que estais longe, o que eu fiz;", "e vós que estais perto, reconhecei o meu poder."], "np": 1},
+  {"v": 14, "l": ["Os pecadores tremem em Sião,", "o terror se apodera dos ímpios:", "Quem de nós poderá morar com o fogo devorador?", "Quem de nós poderá morar com as chamas eternas?"]},
+  {"v": 15, "l": ["Aquele que anda na justiça e fala com retidão,", "que rejeita o lucro da extorsão,", "que sacode as mãos para não aceitar suborno,", "que tapa os ouvidos para não ouvir falar de sangue", "e fecha os olhos para não ver o mal:"]},
+  {"v": 16, "l": ["esse habitará nas alturas,", "as fortalezas de rocha serão o seu refúgio;", "o seu pão lhe será dado, e a sua água não faltará."]},
+  {"s": "Jerusalém, morada tranquila"},
+  {"v": 17, "l": ["Os teus olhos verão o rei na sua beleza,", "contemplarão uma terra que se estende ao longe."]},
+  {"v": 18, "l": ["O teu coração se lembrará do terror:", "Onde está o escrivão? Onde está o que pesava o tributo?", "Onde está o que contava as torres?"]},
+  {"v": 19, "l": ["Não verás mais o povo insolente,", "o povo de fala obscura, incompreensível,", "de língua bárbara, que ninguém entende."]},
+  {"v": 20, "l": ["Contempla Sião, a cidade das nossas festas!", "Os teus olhos verão Jerusalém,", "morada tranquila,", "tenda que não será removida,", "cujas estacas nunca serão arrancadas", "e cujas cordas nunca se romperão."], "np": 1},
+  {"v": 21, "l": ["Pois ali o Senhor é poderoso para nós,", "lugar de rios e de largos canais,", "onde não passarão barcos a remo,", "nem os atravessarão navios poderosos."]},
+  {"v": 22, "l": ["Pois o Senhor é o nosso juiz,", "o Senhor é o nosso legislador,", "o Senhor é o nosso rei: ele nos salvará."]},
+  {"v": 23, "l": ["As tuas cordas se afrouxaram,", "não seguram firme o mastro", "nem mantêm a vela estendida.", "Então se repartirá a presa de um grande despojo,", "e até os coxos saquearão."], "np": 1},
+  {"v": 24, "l": ["Nenhum habitante dirá: Estou doente;", "o povo que ali mora", "terá a sua culpa perdoada."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "devastador", "texto": "O devastador é, provavelmente, a Assíria, que invadiu Judá em 701 antes de Cristo.", "origem": "nova"},
+  {"id": "n02", "v": 9, "apos": "Carmelo", "texto": "O Líbano, o Saron, Basã e o Carmelo eram as regiões mais verdes e férteis daquelas terras.", "origem": "nova"},
+  {"id": "n03", "v": 18, "apos": "torres", "texto": "São os funcionários do invasor, que registravam e pesavam o tributo e examinavam as defesas da cidade.", "origem": "nova"}
+ ],
+ "comentarios": {}
+}

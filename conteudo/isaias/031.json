@@ -1,0 +1,25 @@
+{
+ "livro": "isaias",
+ "cap": 31,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Não confieis no Egito", "de": 1},
+  {"id": "2", "titulo": "O Senhor protegerá Jerusalém", "de": 4}
+ ],
+ "texto": [
+  {"s": "Não confieis no Egito"},
+  {"v": 1, "l": ["Ai dos que descem ao Egito em busca de socorro", "e se apoiam em cavalos,", "que põem a sua confiança nos carros, porque são muitos,", "e nos cavaleiros, porque são muito fortes,", "mas não olham para o Santo de Israel", "nem buscam o Senhor!"]},
+  {"v": 2, "l": ["Mas também ele é sábio e faz vir a desgraça,", "e não volta atrás nas suas palavras;", "ele se levanta contra a casa dos malfeitores", "e contra o socorro dos que praticam a iniquidade."]},
+  {"v": 3, "l": ["Os egípcios são homens, e não Deus;", "os seus cavalos são carne, e não espírito.", "Quando o Senhor estender a mão,", "tropeçará quem ajuda", "e cairá quem é ajudado,", "e todos juntos perecerão."], "np": 1},
+  {"s": "O Senhor protegerá Jerusalém"},
+  {"v": 4, "l": ["Pois assim me disse o Senhor:", "Como o leão, o leãozinho que ruge sobre a presa,", "e, quando se reúne contra ele o bando dos pastores,", "não se assusta com os seus gritos", "nem se intimida com o seu barulho,", "assim o Senhor dos exércitos", "descerá para combater", "sobre o monte Sião e sobre a sua colina."]},
+  {"v": 5, "l": ["Como aves que pairam em voo,", "assim o Senhor dos exércitos", "protegerá Jerusalém:", "ele a protegerá e a livrará,", "a poupará e a salvará."]},
+  {"v": 6, "l": ["Voltai para aquele de quem tanto vos afastastes,", "filhos de Israel!"], "np": 1},
+  {"v": 7, "l": ["Pois naquele dia cada um rejeitará", "os seus ídolos de prata e os seus ídolos de ouro,", "que fizestes com as vossas mãos, para o vosso pecado."]},
+  {"v": 8, "l": ["A Assíria cairá pela espada, mas não de homem;", "uma espada, não de mortal, a devorará;", "ela fugirá diante da espada,", "e os seus jovens serão submetidos a trabalhos forçados."], "np": 1},
+  {"v": 9, "l": ["A sua rocha fugirá de terror,", "e os seus chefes abandonarão em pânico o estandarte,", "oráculo do Senhor, que tem o seu fogo em Sião", "e a sua fornalha em Jerusalém."]}
+ ],
+ "notas": [],
+ "comentarios": {}
+}

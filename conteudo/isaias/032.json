@@ -1,0 +1,41 @@
+{
+ "livro": "isaias",
+ "cap": 32,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "O rei justo", "de": 1},
+  {"id": "2", "titulo": "Contra as mulheres despreocupadas", "de": 9},
+  {"id": "3", "titulo": "O espírito do alto", "de": 15}
+ ],
+ "texto": [
+  {"s": "O rei justo"},
+  {"v": 1, "l": ["Eis que um rei reinará com justiça,", "e os príncipes governarão com retidão."]},
+  {"v": 2, "l": ["Cada um será como um abrigo contra o vento,", "um refúgio contra a tempestade,", "como canais de água em terra seca,", "como a sombra de um grande rochedo numa terra árida."]},
+  {"v": 3, "l": ["Os olhos dos que veem não estarão mais fechados,", "e os ouvidos dos que ouvem estarão atentos;"], "np": 1},
+  {"v": 4, "l": ["o coração dos precipitados compreenderá o saber,", "e a língua dos gagos falará depressa e com clareza."]},
+  {"v": 5, "l": ["O insensato não será mais chamado nobre,", "nem o velhaco será tido por generoso;"], "np": 1},
+  {"v": 6, "l": ["pois o insensato diz insensatezes,", "e o seu coração trama a iniquidade,", "para praticar a impiedade", "e dizer contra o Senhor coisas falsas,", "para deixar vazio o estômago do faminto", "e privar de bebida o sedento."]},
+  {"v": 7, "l": ["As armas do velhaco são perversas;", "ele trama planos criminosos", "para arruinar os humildes com palavras mentirosas,", "mesmo quando o pobre defende o seu direito."]},
+  {"v": 8, "l": ["Mas o nobre concebe coisas nobres", "e se mantém firme no que é nobre."], "np": 1},
+  {"s": "Contra as mulheres despreocupadas"},
+  {"v": 9, "l": ["Mulheres despreocupadas,", "levantai-vos, ouvi a minha voz;", "filhas confiantes, escutai as minhas palavras."]},
+  {"v": 10, "l": ["Dentro de um ano e alguns dias", "tremereis, vós que estais tão confiantes;", "pois a vindima acabará,", "e não haverá colheita."]},
+  {"v": 11, "l": ["Tremei, despreocupadas;", "estremecei, confiantes;", "despi-vos, ficai nuas", "e cingi os rins com pano de saco."], "np": 1},
+  {"v": 12, "l": ["Batei no peito", "pelos campos agradáveis,", "pela vinha fértil,"]},
+  {"v": 13, "l": ["pela terra do meu povo,", "onde crescem espinhos e sarças,", "por todas as casas alegres,", "pela cidade em festa."]},
+  {"v": 14, "l": ["Pois o palácio está abandonado,", "a cidade barulhenta ficou deserta;", "o Ofel e a torre de vigia", "se tornaram cavernas para sempre,", "alegria dos jumentos selvagens,", "pastagem dos rebanhos,"], "np": 1},
+  {"s": "O espírito do alto"},
+  {"v": 15, "l": ["até que seja derramado sobre nós", "o espírito do alto.", "Então o deserto se tornará pomar,", "e o pomar será tido por floresta;"]},
+  {"v": 16, "l": ["o direito habitará no deserto,", "e a justiça morará no pomar;"]},
+  {"v": 17, "l": ["a obra da justiça será a paz,", "e o fruto da justiça, a tranquilidade", "e a segurança para sempre."], "np": 1},
+  {"v": 18, "l": ["O meu povo habitará numa morada de paz,", "em moradas seguras,", "em lugares tranquilos de repouso."]},
+  {"v": 19, "l": ["Mas a floresta cairá sob o granizo,", "e a cidade será abatida por completo."], "np": 1},
+  {"v": 20, "l": ["Felizes vós, que semeais junto a todas as águas", "e deixais soltos o boi e o jumento."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 11, "apos": "saco", "texto": "Despir-se, vestir pano de saco e bater no peito eram gestos de luto.", "origem": "nova"},
+  {"id": "n02", "v": 14, "apos": "Ofel", "texto": "O Ofel era o bairro fortificado de Jerusalém, entre a cidade de Davi e o templo.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}

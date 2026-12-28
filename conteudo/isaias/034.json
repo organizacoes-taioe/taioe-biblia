@@ -1,0 +1,38 @@
+{
+ "livro": "isaias",
+ "cap": 34,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "O julgamento das nações", "de": 1},
+  {"id": "2", "titulo": "O julgamento de Edom", "de": 5}
+ ],
+ "texto": [
+  {"s": "O julgamento das nações"},
+  {"v": 1, "l": ["Aproximai-vos, nações, para ouvir;", "povos, prestai atenção!", "Que a terra ouça, e tudo o que ela contém,", "o mundo e tudo o que nele brota."]},
+  {"v": 2, "l": ["Pois o Senhor está irado contra todas as nações,", "enfurecido contra todo o seu exército:", "ele as votou ao anátema, entregou-as à matança."], "np": 1},
+  {"v": 3, "l": ["Os seus mortos serão lançados fora,", "dos seus cadáveres subirá o mau cheiro,", "e os montes se desfarão com o seu sangue."]},
+  {"v": 4, "l": ["Todo o exército do céu se desfará,", "os céus se enrolarão como um livro,", "e todo o seu exército cairá,", "como caem as folhas da videira", "e os frutos secos da figueira."], "np": 1},
+  {"s": "O julgamento de Edom"},
+  {"v": 5, "l": ["Pois a minha espada se embriagou no céu:", "eis que ela desce sobre Edom,", "sobre o povo que votei ao anátema, para julgá-lo."]},
+  {"v": 6, "l": ["A espada do Senhor está cheia de sangue,", "está coberta de gordura,", "do sangue de cordeiros e de bodes,", "da gordura dos rins de carneiros;", "pois o Senhor faz um sacrifício em Bosra,", "uma grande matança na terra de Edom."]},
+  {"v": 7, "l": ["Com eles cairão os touros selvagens,", "e os novilhos com os touros robustos;", "a sua terra se embriagará de sangue,", "e o seu pó ficará coberto de gordura."]},
+  {"v": 8, "l": ["Pois é o dia da vingança do Senhor,", "o ano da retribuição,", "para defender a causa de Sião."], "np": 1},
+  {"v": 9, "l": ["As torrentes de Edom se transformarão em piche,", "o seu pó, em enxofre,", "e a sua terra se tornará piche ardente."]},
+  {"v": 10, "l": ["Não se apagará nem de noite nem de dia,", "a sua fumaça subirá para sempre;", "de geração em geração ficará deserta,", "pelos séculos dos séculos ninguém passará por ela."]},
+  {"v": 11, "l": ["O pelicano e o ouriço a possuirão,", "a coruja e o corvo habitarão nela;", "ele estenderá sobre ela o cordel do deserto", "e o prumo do vazio."], "np": 1},
+  {"v": 12, "l": ["Os seus nobres não terão ali um reino para proclamar,", "e todos os seus chefes se reduzirão a nada."]},
+  {"v": 13, "l": ["Nos seus palácios crescerão espinhos,", "urtigas e cardos nas suas fortalezas;", "será a toca dos chacais", "e o pasto dos avestruzes."], "np": 1},
+  {"v": 14, "l": ["As feras do deserto se encontrarão com as hienas,", "e o bode selvagem chamará o seu companheiro;", "ali também Lilit repousará", "e encontrará para si um lugar de descanso."]},
+  {"v": 15, "l": ["Ali a serpente fará o ninho e porá os ovos,", "os chocará e reunirá os filhotes à sua sombra;", "ali também se reunirão os abutres,", "cada um com o seu par."]},
+  {"v": 16, "l": ["Procurai no livro do Senhor e lede:", "nenhum deles falta,", "nenhum sente falta do seu par;", "pois foi a sua boca que o ordenou,", "e o seu espírito os reuniu."], "np": 1},
+  {"v": 17, "l": ["Ele mesmo lançou a sorte para eles,", "e a sua mão lhes repartiu a terra com o cordel;", "eles a possuirão para sempre", "e nela habitarão de geração em geração."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 2, "apos": "anátema", "texto": "Votar ao anátema era, na guerra antiga, entregar o inimigo à destruição, como coisa consagrada a Deus.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 5, "apos": "Edom", "texto": "Edom, ao sul do mar Morto, era o povo descendente de Esaú, irmão de Jacó, e inimigo antigo de Israel. Bosra era a sua capital.", "origem": "projeto antigo, revista"},
+  {"id": "n03", "v": 11, "apos": "vazio", "texto": "O cordel e o prumo são instrumentos de quem constrói; aqui medem a ruína: a terra de Edom volta a ser deserta e vazia, como no começo da criação (Gn 1,2).", "origem": "projeto antigo, revista"},
+  {"id": "n04", "v": 14, "apos": "Lilit", "texto": "Na crença popular, um demônio feminino da noite.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}
