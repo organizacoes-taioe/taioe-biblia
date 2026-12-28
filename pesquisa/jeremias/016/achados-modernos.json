@@ -31,9 +31,9 @@
   "autor_id": "Dionísio, o Cartuxo",
   "datas": "1402–1471",
   "titulo_autor": "monge cartuxo, exegeta",
-  "obra": "Exposição sobre Jeremias (Enarratio in Ieremiam prophetam)",
+  "obra": "Exposição sobre o profeta Jeremias (Enarratio in Ieremiam prophetam)",
   "passagem": "sobre Jr 16,5",
-  "edicao": "Opera omnia, t. 9, Montreuil, 1899–1900 (OCR)",
+  "edicao": "Opera omnia, t. 9, Montreuil, 1899–1900",
   "capitulo": 16,
   "trecho": 1,
   "versiculos": [
@@ -48,7 +48,8 @@
   ],
   "resumo": "Mesmo quando Deus diz retirar a compaixão, a sua justiça não vem sem misericórdia.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Opera omnia, t. 9, Montreuil, 1899–1900 (OCR)"
  },
  {
   "id": "tomas-jr16-7-pao-do-luto-banquete-dos-parentes",
@@ -188,9 +189,9 @@
   "autor_id": "Cornélio a Lápide",
   "datas": "1567–1637",
   "titulo_autor": "padre jesuíta, exegeta",
-  "obra": "Comentário a Jeremias (Commentaria in Ieremiam)",
+  "obra": "Comentário a Jeremias (Commentaria in Ieremiam prophetam)",
   "passagem": "sobre Jr 16,16",
-  "edicao": "Vivès (OCR)",
+  "edicao": "Vivès",
   "capitulo": 16,
   "trecho": 2,
   "versiculos": [
@@ -205,7 +206,8 @@
   ],
   "resumo": "Os caçadores são os missionários que vão atrás dos povos onde quer que vivam.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Vivès (OCR)"
  },
  {
   "id": "lapide-jr16-17-olhos-sobre-todos-os-caminhos",
@@ -213,9 +215,9 @@
   "autor_id": "Cornélio a Lápide",
   "datas": "1567–1637",
   "titulo_autor": "padre jesuíta, exegeta",
-  "obra": "Comentário a Jeremias (Commentaria in Ieremiam)",
+  "obra": "Comentário a Jeremias (Commentaria in Ieremiam prophetam)",
   "passagem": "sobre Jr 16,17",
-  "edicao": "Vivès (OCR)",
+  "edicao": "Vivès",
   "capitulo": 16,
   "trecho": 2,
   "versiculos": [
@@ -231,7 +233,8 @@
   ],
   "resumo": "Nenhum esconderijo serve, porque Deus conhece tanto a fuga como o pecado.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Vivès (OCR)"
  },
  {
   "id": "tomas-jr16-18-paga-em-dobro-antes-da-consolacao",
@@ -290,9 +293,9 @@
   "autor_id": "Cornélio a Lápide",
   "datas": "1567–1637",
   "titulo_autor": "padre jesuíta, exegeta",
-  "obra": "Comentário a Jeremias (Commentaria in Ieremiam)",
+  "obra": "Comentário a Jeremias (Commentaria in Ieremiam prophetam)",
   "passagem": "sobre Jr 16,21",
-  "edicao": "Vivès (OCR)",
+  "edicao": "Vivès",
   "capitulo": 16,
   "trecho": 3,
   "versiculos": [
@@ -308,7 +311,8 @@
   ],
   "resumo": "A mão que Deus mostrará é o poder visto na conversão das nações.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Vivès (OCR)"
  },
  {
   "id": "lapide-jr16-4-mortos-sem-pranto-nem-sepultura",
@@ -316,9 +320,9 @@
   "autor_id": "Cornélio a Lápide",
   "datas": "1567–1637",
   "titulo_autor": "padre jesuíta, exegeta",
-  "obra": "Comentário a Jeremias (Commentaria in Ieremiam)",
+  "obra": "Comentário a Jeremias (Commentaria in Ieremiam prophetam)",
   "passagem": "sobre Jr 16,4",
-  "edicao": "Vivès (OCR)",
+  "edicao": "Vivès",
   "capitulo": 16,
   "trecho": 1,
   "versiculos": [
@@ -333,6 +337,7 @@
   ],
   "resumo": "A mortandade será tanta que os vivos perderão até a capacidade de chorar.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Vivès (OCR)"
  }
 ]
