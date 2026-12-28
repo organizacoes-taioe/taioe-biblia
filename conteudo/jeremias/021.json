@@ -1,0 +1,33 @@
+{
+ "livro": "jeremias",
+ "cap": 21,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Resposta ao rei Sedecias", "de": 1},
+  {"id": "2", "titulo": "À casa real de Judá", "de": 11}
+ ],
+ "texto": [
+  {"s": "Resposta ao rei Sedecias"},
+  {"v": 1, "t": "Palavra que o Senhor dirigiu a Jeremias, quando o rei Sedecias lhe enviou Fassur, filho de Melquias, e o sacerdote Sofonias, filho de Maasias, para lhe dizer:"},
+  {"v": 2, "t": "Consulta o Senhor por nós, pois Nabucodonosor, rei da Babilônia, nos faz guerra; talvez o Senhor faça por nós algum dos seus prodígios, e ele se retire."},
+  {"v": 3, "t": "Jeremias lhes respondeu: Assim direis a Sedecias:"},
+  {"v": 4, "t": "Assim diz o Senhor, o Deus de Israel: Eis que vou fazer voltar para trás as armas de guerra que tendes nas mãos, com as quais combateis o rei da Babilônia e os caldeus que vos cercam fora das muralhas, e as reunirei no meio desta cidade."},
+  {"v": 5, "t": "Eu mesmo combaterei contra vós, com mão estendida e braço forte, com ira, com furor e com grande indignação."},
+  {"v": 6, "t": "Ferirei os habitantes desta cidade, homens e animais: morrerão de uma grande peste."},
+  {"v": 7, "t": "Depois disso, oráculo do Senhor, entregarei Sedecias, rei de Judá, os seus servos, o povo e os que nesta cidade tiverem escapado da peste, da espada e da fome, nas mãos de Nabucodonosor, rei da Babilônia, nas mãos dos seus inimigos e nas mãos dos que procuram a sua vida; ele os passará ao fio da espada, sem piedade, sem poupar ninguém, sem compaixão."},
+  {"v": 8, "t": "E a este povo dirás: Assim diz o Senhor: Eis que ponho diante de vós o caminho da vida e o caminho da morte:", "np": 1},
+  {"v": 9, "t": "quem ficar nesta cidade morrerá pela espada, pela fome e pela peste; mas quem sair e se entregar aos caldeus que vos cercam viverá, e salvará a vida como um despojo."},
+  {"v": 10, "t": "Pois voltei o meu rosto contra esta cidade, para o mal e não para o bem, oráculo do Senhor: ela será entregue nas mãos do rei da Babilônia, que a incendiará."},
+  {"s": "À casa real de Judá"},
+  {"v": 11, "l": ["E à casa do rei de Judá:", "Ouvi a palavra do Senhor,"]},
+  {"v": 12, "l": ["casa de Davi! Assim diz o Senhor:", "Fazei justiça cada manhã", "e livrai o oprimido da mão do opressor,", "para que a minha ira não irrompa como fogo", "e arda sem que ninguém a possa apagar,", "por causa da maldade das vossas ações."]},
+  {"v": 13, "l": ["Eis que estou contra ti, que habitas no vale,", "rocha da planície,", "oráculo do Senhor;", "contra vós, que dizeis: Quem descerá contra nós?", "Quem entrará nas nossas moradas?"], "np": 1},
+  {"v": 14, "l": ["Eu vos castigarei segundo o fruto das vossas ações,", "oráculo do Senhor;", "porei fogo à sua floresta,", "e ele devorará tudo ao seu redor."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Fassur", "texto": "Não é o sacerdote Fassur do capítulo anterior, que era filho de Emer. A cena é do tempo do último cerco de Jerusalém pelos babilônios, que terminou com a queda da cidade em 587 antes de Cristo.", "origem": "nova"},
+  {"id": "n02", "v": 13, "apos": "vale", "texto": "Quem habita no vale é Jerusalém, cercada de encostas.", "origem": "nova"}
+ ],
+ "comentarios": {}
+}
