@@ -1,0 +1,5 @@
+# Pistas (mod-tomas)
+
+- Santo Tomás, II-II q. 20 a. 3 s. c.: Jr 30,12 («…[39663] IIª-IIae q. 20 a. 3 s. c. Sed contra, peccatum insanabile videtur esse gravissimum, secundum illud Ierem. XXX, insanabilis fractura tua, pessima plaga tua. Sed peccatum desperationis est insanabile, secundum illud Ierem…») — https://www.corpusthomisticum.org/sth3017.html
+- Santo Tomás, Super Psalmo 38 n. 7: Jr 30,14 («…flagellis: et haec sunt exteriora, sicut flagella ceteraeque adversitates, quibus homo ponitur pro peccatis suis a Deo. Jerem. 30: plaga inimici percussi te. Ergo haec flagella amove a me. Item sunt plagae spirituales, idest interiores, si…») — https://www.corpusthomisticum.org/cps31.html
+- Santo Tomás, Super Psalmo 37 n. 2: Jr 30,17 («…ccandum, est quasi cicatrix ex vulnere. Quandoque autem Deus sanat eam per satisfactionem et exercitium bonorum operum. Hier. 30: obducam cicatricem tibi, et a vulneribus tuis sanabo te. Quandoque autem non bene custodimus nos; et sicut p…») — https://www.corpusthomisticum.org/cps31.html

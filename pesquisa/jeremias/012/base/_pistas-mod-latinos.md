@@ -1,0 +1,27 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, De sermone Domini in monte, col. 1306 (cc 7307): citação «Jerem. XII, 13» (v. 13)
+- Augustinus Hipponensis, Epistulae 185-270 [CSEL], col. 358 (cc 14954): citação «Hier. 12, 13» (v. 13)
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1454B (cc 6966): citação «Jerem. XII, 1» (v. 1)
+- Hieronymus Stridonensis, Commentaria in Matthaeum, col. 0175A (cc 7191): texto do livro: «reliqui domum meam dimisi hereditatem» (v. 7)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0182C (cc 7170): citação «Jerem. XII» (nota de Migne) (v. 4)
+- Hieronymus Stridonensis, Commentaria in Matthaeum, col. 0207A (cc 7191): citação «Jerem. XII, 8» (nota de Migne) (v. 8)
+- Hieronymus Stridonensis, Epistolae, col. 0531 (cc 7132): citação «Jerem. 12. 13» (nota de Migne) (v. 13)
+- Hieronymus Stridonensis, Commentaria in Sophoniam, col. 1345B (cc 7180): citação «Jerem. XII, 3» (v. 3)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0633B (cc 7170): citação «Jerem. XII, 8» (v. 8)
+- São Jerônimo (c. 347–420), fora do comentário: mais 7 lugar(es) que citam ou tratam Jr 12, fora do teto.
+- Gregorius I, Moralia, col. 0698B (cc 21427): frase «quare via impiorum prosperatur» (v. 1)
+- Isidorus Hispalensis, De fide Catholica, col. 0517B (cc 8206): citação «Jerem. XII, 7» (nota de Migne) (v. 7)
+- Isidorus Hispalensis, Sententiae, col. 0730A (cc 8218): frase «quare via impiorum prosperatur» (v. 1)
+- Isidorus Hispalensis, De fide Catholica, col. 0481A (cc 8206): texto do livro: «facta est mihi hereditas mea» (v. 8)
+- Isidorus Hispalensis, De fide Catholica, col. 0515A (cc 8206): citação «Jerem. XII. 8» (v. 8)
+- Beda, In Evangelium S. Marci, col. 0284C (cc 8471): citação «Jerem. XII»
+- Joannes Cassianus, Collationes, col. 0712A (cc 7530): citação «Jerem. XII» (v. 14)
+- Padres latinos e escritores antigos (vários): mais 3 lugar(es) que citam ou tratam Jr 12, fora do teto.
+- Rupertus Tuitiensis, Commentarius in Matthaeum, col. 1552D (cc 10879): citação «Jer. XII» (nota de Migne) (v. 8)
+- Odo Cluniacensis, Collationes, col. 0621A (cc 9426): citação «Jer. XII, 1» (nota de Migne) (v. 1)
+- Odo Cluniacensis, Sermones, col. 0740A (cc 9430): citação «Jer. XII, 1» (v. 1)
+- Atto Vercellensis, De pressuris ecclesiasticis, col. 0090A (cc 9438): citação «Jerem. XII, 14» (nota de Migne) (v. 14)
+- Rabanus Maurus, De universo, col. 0204C (cc 8922): citação «Jer. XII» (nota de Migne) (v. 3)
+- Haymo Halberstatensis, Homiliae, col. 0069D (cc 9086): texto do livro: «reliqui domum meam dimisi hereditatem» (v. 1)
+- Autores latinos medievais (vários): mais 28 lugar(es) que citam ou tratam Jr 12, fora do teto.

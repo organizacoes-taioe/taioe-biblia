@@ -1,0 +1,51 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Contra Cresconium grammaticum Donatistam, col. 0563 (cc 7457): citação «Jerem. III, 15» (nota de Migne) (v. 15)
+- Augustinus Hipponensis, Quaestiones in Heptateuchum, col. 0625 (cc 7312): citação «Jerem. III, 20» (v. 20)
+- Augustinus Hipponensis, Sermones de Sanctis, col. 1423 (cc 7333): frase «dabo vobis pastores secundum cor meum» (v. 15)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0515D (cc 7170): citação «Jerem. III, 4» (nota de Migne) (v. 4)
+- Hieronymus Stridonensis, Commentaria in Naum, col. 1249B (cc 7179): citação «Jerem. III, 22» (v. 22)
+- Hieronymus Stridonensis, Commentaria in Osee, col. 0831C (cc 21350): citação «Jerem. III, 3» (nota de Migne) (v. 3)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0155D (cc 21347): citação «Jerem. III, 3» (v. 3)
+- Hieronymus Stridonensis, Epistolae, col. 0959 (cc 7132): citação «Jerem. 3»
+- Hieronymus Stridonensis, Epistolae, col. 1052 (cc 7132): citação «Jerem. 3. 3» (v. 3)
+- São Jerônimo (c. 347–420), fora do comentário: mais 12 lugar(es) que citam ou tratam Jr 3, fora do teto.
+- Gregorius I, Regula pastoralis, col. 0104D (cc 21435): frase «fornicata es cum amatoribus multis» (v. 1)
+- Gregorius I, Expositio in psalmos poenitentiales, col. 0603C (cc 8104): citação «Jerem. III, 1» (nota de Migne) (v. 1)
+- Gregorius I, Homiliae in Ezechielem, col. 0926A (cc 21412): texto do livro: «uidisti que fecerit auersatrix isrel» (v. 6)
+- Gregorius I, Homiliae in Ezechielem, col. 0892A (cc 21412): citação «Jerem. III, 5» (v. 5)
+- Gregorius I, Moralia II, col. 0143A (cc 8054): citação «Jerem. III, 1» (nota de Migne) (v. 1)
+- Gregorius I, Moralia II, col. 0406A (cc 8054): citação «Jerem. III, 3» (nota de Migne) (v. 3)
+- São Gregório Magno (c. 540–604): mais 6 lugar(es) que citam ou tratam Jr 3, fora do teto.
+- Cyprianus Carthaginensis, De habitu virginum, col. 0441B (cc 119): frase «dabo vobis pastores secundum cor meum» (v. 15)
+- Cyprianus Carthaginensis, Testimonia ad Quirinum [CSEL], col. 168 (cc 15040): frase «dabo uobis pastores secundum cor meum» (v. 15)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0686B (cc 21445): frase «dabo vobis pastores secundum cor meum» (v. 15)
+- Cyprianus Carthaginensis, Epistolae 2, col. 0364B (cc 130): frase «dabo vobis pastores secundum cor meum» (v. 15)
+- Cyprianus Carthaginensis, Epistolae 2, col. 0365A (cc 130): citação «Hier. III, 15» (v. 15)
+- Cyprianus Carthaginensis, Testimonia ad Quirinum [CSEL], col. 48 (cc 15040): citação «Hier. 3,15» (v. 15)
+- São Cipriano de Cartago (m. 258): mais 3 lugar(es) que citam ou tratam Jr 3, fora do teto.
+- Tertullianus, De pudicitia, col. 0987C (cc 74): citação «Jer. III, 1» (v. 1)
+- Joannes Cassianus, Collationes, col. 0910C (cc 7530): citação «Jerem. III» (v. 20)
+- Beda, Allegorica expositio in Cantica canticorum, col. 1188C (cc 8455): citação «Jerem. III» (nota de Migne) (v. 19)
+- Isidorus Hispalensis, De fide Catholica, col. 0501B (cc 8206): citação «Jerem. III, 17» (nota de Migne) (v. 17)
+- Primasius Adrumetanensis, Commentaria in epistolas S. Pauli, col. 0526B (cc 7897): frase «dabo vobis pastores secundum cor meum» (v. 15)
+- Hildefonsus Toletanus, De perpetua virginitate S. Mariae, col. 0068A (cc 8580): citação «Jerem. III» (v. 22)
+- Isidorus Hispalensis, Quaestiones in Veterum Testamentum, col. 0250A (cc 21433): citação «Jerem. III, 6» (v. 6)
+- Padres latinos e escritores antigos (vários): mais 3 lugar(es) que citam ou tratam Jr 3, fora do teto.
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 1187A (cc 11258): frase «fornicata es cum amatoribus multis» (v. 1)
+- Bernardus Claraevallensis, In nativitate S. Joannis Baptistae, col. 0403C (cc 11240): frase «fornicata es cum amatoribus multis» (v. 1)
+- Bernardus Claraevallensis, In nativitate S. Joannis Baptistae, col. 0404A (cc 11240): citação «Jerem. III, 1» (v. 1)
+- Rupertus Tuitiensis, Commentaria in duodecim prophetas minores, col. 0053B (cc 10877): citação «Jer. III» (v. 1)
+- Auctor incertus, Breviarium, col. 0481A (cc 8228): frase «fornicata es cum amatoribus multis» (v. 1)
+- Franco Affligemensis, De gratia Dei, col. 0737 (cc 10847): frase «fornicata es cum amatoribus multis» (v. 1)
+- Auctor incertus, Breviarium, col. 0363A (cc 8228): texto do livro: «conuertimini filii reuertentes et sanabo» (v. 25)
+- Auctor incertus, Breviarium, col. 0556B (cc 8228): texto do livro: «isrel abiit sibimet super omnem» (v. 8)
+- Petrus Damianus, De divina omnipotentia in reparatione corruptae et factis infectis reddendis, col. 0600B (cc 10084): citação «Jer. III» (nota de Migne) (v. 1)
+- Autores latinos medievais (vários): mais 58 lugar(es) que citam ou tratam Jr 3, fora do teto.
+- Lucifer Calaritanus, De non parcendo in Deum delinquentibus, col. 0982A (cc 6931): citação «Jer. III, 15» (nota de Migne) (v. 15) — fora da comunhão; não vai ao site
+- Lucifer Calaritanus, De sancto Athanasio [CSEL], col. 150 (cc 14926): frase «dabo uobis pastores secundum cor meum» (v. 15) — fora da comunhão; não vai ao site
+- Lucifer Calaritanus, De sancto Athanasio [CSEL], col. 68 (cc 14926): frase «dabo uobis pastores secundum cor meum» (v. 15) — fora da comunhão; não vai ao site
+- Lucifer Calaritanus, Pro S. Athanasio, col. 0885A (cc 6935): frase «dabo vobis pastores secundum cor meum» (v. 15) — fora da comunhão; não vai ao site
+- Lucifer Calaritanus, De non parcendo in Deum delinquentibus, col. 0958B (cc 6931): citação «Jer. III, 15» (v. 15) — fora da comunhão; não vai ao site
+- Lucifer Calaritanus, Pro S. Athanasio, col. 0820B (cc 6935): citação «Jer. III, 15» (v. 15) — fora da comunhão; não vai ao site
+- Autores fora da comunhão (só pista): mais 2 lugar(es) que citam ou tratam Jr 3, fora do teto.

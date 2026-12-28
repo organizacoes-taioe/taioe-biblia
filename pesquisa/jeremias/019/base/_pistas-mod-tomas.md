@@ -1,0 +1,5 @@
+# Pistas (mod-tomas)
+
+- Santo Tomás, Super Mt., cap. 10 l. 2: Jr 19,6 («…perdere. Et notandum quod nomen Gehennae, ut dicit Hieronymus, non habetur in Scriptura, tamen assumitur a salvatore ab Ier. XIX, 6, ubi dicitur: ecce dies veniunt, et non vocabitur locus iste amplius vallis filiorum Ennon, sed vallis occisi…») — https://www.corpusthomisticum.org/cml0619.html
+- Santo Tomás, Super Mt.*, cap. 5 v. 22: Jr 19,6 («… 30. Reus erit Gehennae. Iste est primus locus ubi fit mentio de Gehenna, ut aliquis numquam prius usus sit isto verbo. Ier. XIX: circa Ierusalem erat quaedam vallis delectata quae vocatur vallis Topheth sive filiorum Ennon; in illa autem…») — https://www.corpusthomisticum.org/cma0510.html
+- Santo Tomás, Super Mt., cap. 26 l. 6: Jr 19,7 («…lex est gladius: materialis, de quo in Ps. XXXVI, 14: gladium evaginaverunt peccatores. Item divinae sententiae, de quo Ier. XIX, 7: subvertam eos gladio. Item divini verbi; Eph. VI, 17: et gladium spiritus accipite, quod est verbum Dei. Pot…») — https://www.corpusthomisticum.org/cml26.html

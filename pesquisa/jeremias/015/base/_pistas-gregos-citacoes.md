@@ -1,0 +1,6 @@
+# Pistas (gregos-citacoes)
+
+- São Cirilo de Alexandria (c. 376–444): mais 1 passagem(ns) que citam Jr 15, fora do teto de 8: Commentarius in xii prophetas minores, ~col. ? da PG; arquivo cir-Commentarius-in-xii-prophetas-minores
+- Eusébio de Cesareia (c. 260–339): 1 trecho(s) que só encadeiam citações de Jr 15, sem explicar: Demonstratio evangelica, ~col. ? (euseb-Demonstratio-evangelica)
+- Santo Epifânio de Salamina (c. 315–403): 1 trecho(s) que só encadeiam citações de Jr 15, sem explicar: Testimonia ex divinis et sacris scripturis, ~col. ? (epif-Testimonia-ex-divinis-et-sacris-scripturis)
+- São João Damasceno (atribuído): Sacra parallela (florilégio): 5 trecho(s) que só encadeiam citações de Jr 15, sem explicar: Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1156 (dam-Sacra-parallela); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1156 (dam-Sacra-parallela-recensiones-secundum-alphabeti); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1373 (dam-Sacra-parallela); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1373 (dam-Sacra-parallela-recensiones-secundum-alphabeti); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 96.21 (dam-Sacra-parallela-recensiones-secundum-alphabeti)

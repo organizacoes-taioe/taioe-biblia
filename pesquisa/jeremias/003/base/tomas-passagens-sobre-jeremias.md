@@ -1,0 +1,20 @@
+# Santo Tomás de Aquino: passagens que explicam Jeremias 3
+- Autor: Santo Tomás de Aquino (c. 1225–1274)
+- Obra: II-II q. 151 a. 2 co.; III q. 85 a. 3 co.
+- Passagem: Jr 3; 2 trecho(s)
+- Edição: Corpus Thomisticum (texto latino)
+- Fonte: https://www.corpusthomisticum.org/sth3146.html ; https://www.corpusthomisticum.org/sth4084.html
+- Cobre: parágrafos do artigo que citam e explicam o versículo (escolha por máquina)
+- Oriental: não
+- Língua: la
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/jr-mod-tomas.py
+
+> Escolha por máquina (resposta ou corpo com fórmula de explicação e texto do versículo): conferir se comenta ou só cita.
+
+**[II-II q. 151 a. 2 co.; Jr 3,1]**
+
+[45020] IIª-IIae, q. 151 a. 2 co. Respondeo dicendum quod nomen castitatis dupliciter accipitur. Uno modo, proprie. Et sic est quaedam specialis virtus, habens specialem materiam, scilicet concupiscentias delectabilium quae sunt in venereis. Alio modo nomen castitatis accipitur metaphorice. Sicut enim in corporis commixtione consistit delectatio venereorum, circa quam proprie est castitas et oppositum vitium, scilicet luxuria; ita etiam in quadam spirituali coniunctione mentis ad res aliquas consistit quaedam delectatio, circa quam est quaedam spiritualis castitas metaphorice dicta, vel etiam spiritualis fornicatio, similiter metaphorice dicta. Si enim mens hominis delectetur in spirituali coniunctione ad id cui debet coniungi, scilicet ad Deum; et abstinet se ne delectabiliter aliis coniungatur, contra debitum divini ordinis, dicetur castitas spiritualis, secundum illud II ad Cor. XI, despondi vos uni viro, virginem castam exhibere Christo. Si autem delectabiliter, contra debitum divini ordinis, coniungatur mens quibuscumque aliis rebus, dicetur fornicatio spiritualis, secundum illud Ierem. III, tu autem fornicata es cum amatoribus multis. Et hoc modo accipiendo castitatem, castitas est generalis virtus, quia per quamlibet virtutem retrahitur mens humana ne rebus illicitis delectabiliter coniungatur. Principaliter tamen ratio huius castitatis consistit in caritate et in aliis virtutibus theologicis, quibus mens hominis coniungitur Deo.
+
+**[III q. 85 a. 3 co.; Jr 3,1]**
+
+[51319] IIIª q. 85 a. 3 co. Respondeo dicendum quod, sicut supra dictum est, poenitentia non habet quod sit virtus specialis ex hoc solo quod dolet de malo perpetrato, ad hoc enim sufficeret caritas, sed ex eo quod poenitens dolet de peccato commisso inquantum est offensa Dei, cum emendationis proposito. Emendatio autem offensae contra aliquem commissae fit non per solam cessationem offensae, sed exigitur ulterius quaedam recompensatio, quae habet locum in offensis in alterum commissis sicut et retributio, nisi quod recompensatio est ex parte eius qui offendit, ut puta cum satisfactione; retributio autem est ex parte eius in quem fuit offensa commissa. Utrumque autem ad materiam iustitiae pertinet, quia utrumque est commutatio quaedam. Unde manifestum est quod poenitentia, secundum quod est virtus, est pars iustitiae. Sciendum tamen quod, secundum philosophum, in V Ethic., dupliciter dicitur iustum, scilicet simpliciter, et secundum quid. Simpliciter quidem iustum est inter aequales, eo quod iustitia est aequalitas quaedam. Quod ipse vocat iustum politicum vel civile, eo quod omnes cives aequales sunt, quantum ad hoc quod immediate sunt sub principe, sicut liberi existentes. Iustum autem secundum quid dicitur quod est inter illos quorum unus est sub potestate alterius, sicut servus sub domino, filius sub patre, uxor sub viro. Et tale iustum consideratur in poenitentia. Unde poenitens recurrit ad Deum, cum emendationis proposito, sicut servus ad dominum, secundum illud Psalmi, sicut oculi servorum in manibus dominorum suorum, ita oculi nostri ad dominum Deum nostrum, donec misereatur nostri; et sicut filius ad patrem, secundum illud Luc. XV, pater, peccavi in caelum et coram te; et sicut uxor ad virum, secundum illud Ierem. III, fornicata es cum amatoribus multis, tamen revertere ad me, dicit dominus.

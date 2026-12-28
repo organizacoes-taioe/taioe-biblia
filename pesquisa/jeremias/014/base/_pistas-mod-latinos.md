@@ -1,0 +1,21 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Contra adversarium legis et prophetarum, col. 0647 (cc 7439): texto do livro: «hec dicit dominus de prophetis» (v. 15)
+- Hieronymus Stridonensis, Epistolae, col. 1093 (cc 7132): texto do livro: «ieiunauerint non exaudiam preces eorum» (v. 12)
+- Hieronymus Stridonensis, Epistulae 120-154 [CSEL], col. 153 (cc 14952): texto do livro: «ieiunauerint non exaudiam preces eorum» (v. 12)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0062B (cc 7170): citação «Jerem. XIV»
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 644 (cc 14951): citação «Hier. 14, 22» (v. 22)
+- Hieronymus Stridonensis, Epistulae 120-154 [CSEL], col. 153 (cc 14952): citação «Hier. 14, 11» (v. 11)
+- Gregorius I, Moralia II, col. 0183A (cc 8054): citação «Jerem. XIV, 6» (nota de Migne) (v. 6)
+- Isidorus Hispalensis, De fide Catholica, col. 0473C (cc 8206): citação «Jerem. XIV, 7» (nota de Migne) (v. 7)
+- Fulgentius Ruspensis, Instrumenta fidei, col. 0800C (cc 7810): citação «Jer. XIV, 9» (nota de Migne) (v. 9)
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0036A (cc 21404): citação «Jer. XIV, 22» (nota de Migne) (v. 22)
+- Joannes Cassianus, Collationes, col. 1190C (cc 7530): citação «Jer. XIV» (v. 12)
+- Isidorus Hispalensis, De fide Catholica, col. 0512C (cc 8206): citação «Jerem. XIV, 8» (v. 8)
+- Gildas, De excidio Britanniae, col. 0377C (cc 7906): citação «Jer. XIV, 10» (nota de Migne) (v. 10)
+- Gildas, De excidio Britanniae, col. 0362A (cc 7906): citação «Jer. XIV, 10» (nota de Migne) (v. 10)
+- Rabanus Maurus, De universo, col. 0213C (cc 8922): citação «Jer. XIV» (nota de Migne) (v. 6)
+- Herveus Burgidolensis, Commentaria in epistolas Pauli, col. 1130A (cc 11182): citação «Jer. XIV» (v. 14)
+- Alcuinus, De usu Psalmorum, col. 0486B (cc 8702): texto do livro: «si egressus fuero ad agros» (v. 18)
+- Hildebertus Cenomanensis, Sermones, col. 0802C (cc 10940): citação «Jer. XIV, 8» (nota de Migne) (v. 8)
+- Autores latinos medievais (vários): mais 15 lugar(es) que citam ou tratam Jr 14, fora do teto.

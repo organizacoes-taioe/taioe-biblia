@@ -1,0 +1,11 @@
+# Pistas (mod-latinos)
+
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0338B (cc 7170): citação «Jerem. XLII, 2» (v. 2)
+- Hieronymus Stridonensis, Epistolae, col. 0482 (cc 7132): citação «Jer. 42» (v. 5)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0354D (cc 7170): citação «Jerem. XLII» (v. 18)
+- Ambrosiaster, Commentaria in Epistolam ad Romanos, col. 0072C (cc 6990): citação «Hieremias 42» (v. 4)
+- Herveus Burgidolensis, Commentaria in Isaiam, col. 0284A (cc 11181): citação «Jer. XLII, 5» (nota de Migne) (v. 5)
+- Haymo Halberstatensis, Commentaria in Isaiam, col. 0873A (cc 9072): citação «Jerem. XLII» (v. 2)
+- Odo Cluniacensis, Sermones, col. 0739D (cc 9430): citação «Jer. XLII, 10» (nota de Migne) (v. 10)
+- Petrus Comestor, Historia scholastica, col. 1439C (cc 11575): citação «Jer. XLII» (v. 1)
+- Haymo Halberstatensis, Commentaria in Isaiam, col. 0865A (cc 9072): citação «Jerem. XLII» (v. 2)

@@ -1,0 +1,13 @@
+# Pistas (mod-latinos)
+
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0181C (cc 7170): citação «Jerem. XLVI, 20» (nota de Migne) (v. 20)
+- Hieronymus Stridonensis, Commentaria in Naum, col. 1259C (cc 7179): citação «Jerem. XLVI, 20» (v. 20)
+- Hieronymus Stridonensis, Commentaria in Matthaeum, col. 0030A (cc 7191): citação «Jerem. XLVI» (nota de Migne) (v. 22)
+- Hieronymus Stridonensis, Commentaria in Osee, col. 0857B (cc 21350): citação «Jer. XLVI» (v. 18)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0345B (cc 7170): citação «Jerem. XLVI» (v. 18)
+- Marulus Spalatensis, Marcus, De institutione bene vivendi per exempla sanctorum, col. None (cc 13242): texto do livro: «dies autem ille domini dei» (v. 10)
+- Haymo Halberstatensis, Homiliae, col. 0504A (cc 9086): citação «Jer. XLVI» (nota de Migne) (v. 21)
+- Marulus Spalatensis, Marcus, De institutione bene vivendi per exempla sanctorum, col. None (cc 13242): texto do livro: «terror undique ait dominus non» (v. 6)
+- Rabanus Maurus, Expositio in librum Judith, col. 0577A (cc 8908): texto do livro: «uelox nec saluari se putet» (v. 10)
+- Rabanus Maurus, Expositio in librum Judith, col. 0577C (cc 8908): citação «Jer. XLVI» (v. 10)
+- Rabanus Maurus, De universo, col. 0249A (cc 8922): citação «Jer. XLVI» (v. 21)

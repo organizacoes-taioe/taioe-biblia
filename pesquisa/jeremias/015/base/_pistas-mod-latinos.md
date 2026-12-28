@@ -1,0 +1,31 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Contra Litteras Petiliani, col. 0367 (cc 7459): citação «Jerem. XV, 18» (nota de Migne) (v. 18)
+- Augustinus Hipponensis, De baptismo contra Donatistas, col. 0148 (cc 7461): citação «Jerem. XV, 18» (nota de Migne) (v. 18)
+- Ambrosius Mediolanensis, De excessu fratris sui Satyrus, col. 1324B (cc 6968): citação «Jerem. XV, 10» (v. 10)
+- Ambrosius Mediolanensis, De mysteriis, col. 0395B (cc 6971): citação «Jerem. XV, 18» (v. 18)
+- Hieronymus Stridonensis, Commentaria in Sophoniam, col. 1372B (cc 7180): citação «Jer. XV»
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0515C (cc 7170): citação «Jerem. XV, 9» (nota de Migne) (v. 9)
+- Hieronymus Stridonensis, Commentaria in Matthaeum, col. 0211D (cc 7191): citação «Jerem. XV, 9» (v. 9)
+- Hieronymus Stridonensis, Commentaria in Epistolam ad Ephesios, col. 0516B (cc 7186): citação «Jerem. XV, 17» (nota de Migne) (v. 17)
+- Hieronymus Stridonensis, Epistolae, col. 1169 (cc 7132): citação «Jer. 15. 1» (v. 1)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 296 (cc 14951): citação «Hier. 15, 10» (v. 10)
+- São Jerônimo (c. 347–420), fora do comentário: mais 2 lugar(es) que citam ou tratam Jr 15, fora do teto.
+- Gregorius I, Moralia, col. 0748A (cc 21427): citação «Jerem. XV, 9» (nota de Migne) (v. 9)
+- Gregorius I, Moralia, col. 0873B (cc 21427): texto do livro: «moyses et samuel coram me» (v. 1)
+- Cyprianus Carthaginensis, Epistolae de baptismate haereticorum, col. 1113B (cc 96): citação «Hier. XV, 18» (v. 18)
+- Cyprianus Carthaginensis, Testimonia ad Quirinum [CSEL], col. 91 (cc 15040): citação «Hier. 15, 9» (v. 9)
+- Isidorus Hispalensis, Sententiae, col. 0661C (cc 8218): frase «si separaveris pretiosum a vili» (v. 19)
+- Isidorus Hispalensis, Quaestiones in Veterum Testamentum, col. 0373C (cc 21433): frase «si separaveris pretiosum a vili» (v. 19)
+- Beda, Allegorica expositio in Parabolas Salomonis, col. 1039A (cc 8458): citação «Jerem. XV» (nota de Migne) (v. 17)
+- Beda, De muliere forti, col. 1051A (cc 8462): citação «Jer. XV, 17» (nota de Migne) (v. 17)
+- Joannes Cassianus, Collationes, col. 0661C (cc 7530): texto do livro: «interfeci et perdidi populum meum» (v. 16)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0234C (cc 21450): citação «Jerem. XV, 1» (v. 1)
+- Padres latinos e escritores antigos (vários): mais 4 lugar(es) que citam ou tratam Jr 15, fora do teto.
+- Auctor incertus, Breviarium, col. 0548A (cc 8228): frase «si separaveris pretiosum a vili» (v. 19)
+- Auctor incertus, Breviarium, col. 0546D (cc 8228): texto do livro: «tu scis domine recordare mei» (v. 15)
+- Petrus Damianus, Epistolae, col. 0239B (cc 10045): frase «vae mihi, mater mea» (v. 10)
+- Auctor incertus (Beda?), Quaestiones super librum Jesu Nave, col. 0418C (cc 8486): frase «si separaveris pretiosum a vili» (v. 19)
+- Rupertus Tuitiensis, De divinis officiis, col. 0231A (cc 10897): citação «Jer. XV» (nota de Migne) (v. 19)
+- Adamus Scotus, Sermones, col. 0103B (cc 11573): citação «Jer. XV, 17» (v. 17)
+- Autores latinos medievais (vários): mais 25 lugar(es) que citam ou tratam Jr 15, fora do teto.

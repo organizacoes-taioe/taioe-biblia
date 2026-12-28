@@ -1,0 +1,10 @@
+# Pistas (mod-latinos)
+
+- Hieronymus Stridonensis, Adversus Jovinianum, col. 0296B (cc 7149): citação «Jer. XXI» (v. 4)
+- Beda, Allegorica expositio in Esdram et Nehemiam, col. 0895A (cc 8457): citação «Jer. XXI» (v. 4)
+- Rabanus Maurus, Commentaria in Paralipomena, col. 0387A (cc 8903): texto do livro: «hec dicit dominus iudicate mane» (v. 12)
+- Hildebertus Cenomanensis, Sermones, col. 0498A (cc 10940): citação «Jer. XXI, 9» (nota de Migne) (v. 9)
+- Hincmarus Rhemensis, De divortio Lotharii et Tetbergae, col. 0684C (cc 9231): citação «Jer. XXI, 14» (nota de Migne) (v. 14)
+- Hildebertus Cenomanensis, Sermones, col. 0436B (cc 10940): citação «Jer. XXI, 8» (nota de Migne) (v. 8)
+- Herveus Burgidolensis, Commentaria in Isaiam, col. 0040C (cc 11181): citação «Jerem. XXI, 9» (v. 9)
+- Petrus Comestor, Historia scholastica, col. 1424B (cc 11575): citação «Jer. XXI» (v. 9)

@@ -1,0 +1,6 @@
+# Pistas (mod-tomas)
+
+- Santo Tomás, Super Mt.*, cap. 1 l. 3: Jr 22,24 («…st Iechonias, cum nomen eius fuerit Ioachim? Et dicendum, quod istud nomen impositum fuit a propheta, scilicet Ieremia; Ier. XXII, 24: haec dicit dominus: si fuerit Iechonias filius Ioakim regis Iuda, annulus in manu dextera mea, inde evellam …») — https://www.corpusthomisticum.org/cma01.html
+- Santo Tomás, III q. 31 a. 2 arg. 3: Jr 22,30 («…[48168] IIIª q. 31 a. 2 arg. 3 Praeterea, Ierem. XXII dicitur de Iechonia, scribe virum istum sterilem, nec enim erit de semine eius vir qui sedeat super solium Da…») — https://www.corpusthomisticum.org/sth4027.html
+- Santo Tomás, Super Mt.*, cap. 1 l. 4: Jr 22,30 («… gentium; Ps. CXVII, v. 22: lapidem quem reprobaverunt aedificantes, hic factus est in caput anguli. Sed hic quaeritur, Ier. XXII, 30 dicitur: scribe virum istum, Sedeciam, virum sterilem, qui in diebus suis non prosperabitur; nec enim erit qu…») — https://www.corpusthomisticum.org/cma01.html
+- Santo Tomás, Contra Gentiles, lib. 3 cap. 92 n. 2: Jr 22,30 («… contrario male fortunatus, quando ex superioribus causis ad contraria eius electio inclinatur; sicut de quodam dicitur Ierem. 22-30: scribe virum istum sterilem, qui in diebus suis non prosperabitur.…») — https://www.corpusthomisticum.org/scg3064.html
