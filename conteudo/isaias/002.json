@@ -1,0 +1,40 @@
+{
+ "livro": "isaias",
+ "cap": 2,
+ "estado": "em preparo",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "O monte da casa do Senhor", "de": 1},
+  {"id": "2", "titulo": "O dia do Senhor", "de": 6}
+ ],
+ "texto": [
+  {"s": "O monte da casa do Senhor"},
+  {"v": 1, "t": "Palavra que Isaías, filho de Amós, recebeu em visão a respeito de Judá e de Jerusalém."},
+  {"v": 2, "l": ["Nos últimos dias acontecerá", "que o monte da casa do Senhor", "estará firme no cume dos montes", "e se elevará acima das colinas;", "e todas as nações afluirão para ele."], "np": 1},
+  {"v": 3, "l": ["Muitos povos virão e dirão:", "Vinde, subamos ao monte do Senhor,", "à casa do Deus de Jacó,", "para que ele nos ensine os seus caminhos", "e andemos pelas suas veredas.", "Pois de Sião sairá a lei,", "e de Jerusalém, a palavra do Senhor."]},
+  {"v": 4, "l": ["Ele julgará entre as nações", "e será o árbitro de povos numerosos.", "Das suas espadas forjarão arados,", "e das suas lanças, foices.", "Uma nação não levantará a espada contra outra,", "e não se prepararão mais para a guerra."], "np": 1},
+  {"v": 5, "l": ["Casa de Jacó, vinde,", "andemos na luz do Senhor!"], "np": 1},
+  {"s": "O dia do Senhor"},
+  {"v": 6, "l": ["Abandonaste o teu povo, a casa de Jacó,", "porque estão cheios dos costumes do Oriente", "e de adivinhos, como os filisteus,", "e fazem acordos com estrangeiros."]},
+  {"v": 7, "l": ["A sua terra está cheia de prata e de ouro,", "e os seus tesouros não têm fim;"]},
+  {"v": 8, "l": ["a sua terra está cheia de cavalos,", "e os seus carros são inumeráveis;", "a sua terra está cheia de ídolos:", "adoram a obra das suas mãos,", "aquilo que os seus dedos fizeram."]},
+  {"v": 9, "l": ["O homem se curva,", "o mortal se humilha:", "não os perdoes!"], "np": 1},
+  {"v": 10, "l": ["Entra na rocha, esconde-te no pó,", "diante do terror do Senhor", "e do esplendor da sua majestade."]},
+  {"v": 11, "l": ["Os olhos altivos do homem serão abaixados,", "e a arrogância dos mortais será humilhada;", "só o Senhor será exaltado naquele dia."]},
+  {"v": 12, "l": ["Pois o Senhor dos exércitos tem um dia", "contra todo soberbo e altivo,", "contra todo arrogante, para que seja abatido;"], "np": 1},
+  {"v": 13, "l": ["contra todos os cedros do Líbano, altos e elevados,", "e contra todos os carvalhos de Basã;"]},
+  {"v": 14, "l": ["contra todos os montes altos", "e contra todas as colinas elevadas;"]},
+  {"v": 15, "l": ["contra toda torre alta", "e contra toda muralha fortificada;"]},
+  {"v": 16, "l": ["contra todos os navios de Társis", "e contra todas as embarcações preciosas."]},
+  {"v": 17, "l": ["A altivez do homem será abatida,", "e a arrogância dos mortais será humilhada;", "só o Senhor será exaltado naquele dia,"], "np": 1},
+  {"v": 18, "l": ["e os ídolos desaparecerão por completo."]},
+  {"v": 19, "l": ["Os homens entrarão nas cavernas das rochas", "e nos buracos da terra,", "diante do terror do Senhor", "e do esplendor da sua majestade,", "quando ele se levantar para fazer tremer a terra."], "np": 1},
+  {"v": 20, "t": "Naquele dia, o homem lançará às toupeiras e aos morcegos os ídolos de prata e os ídolos de ouro que tinha feito para adorar,", "np": 1},
+  {"v": 21, "t": "e entrará nas fendas das rochas e nas cavidades dos penhascos, diante do terror do Senhor e do esplendor da sua majestade, quando ele se levantar para fazer tremer a terra."},
+  {"v": 22, "t": "Deixai, pois, de confiar no homem, que tem apenas um sopro nas narinas: que valor tem ele?", "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 16, "apos": "Társis", "texto": "Os grandes navios que faziam as viagens mais longas do comércio.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}

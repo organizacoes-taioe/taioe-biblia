@@ -1,0 +1,53 @@
+{
+ "livro": "isaias",
+ "cap": 1,
+ "estado": "em preparo",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "O processo do Senhor contra o seu povo", "de": 1},
+  {"id": "2", "titulo": "O culto que Deus rejeita", "de": 10},
+  {"id": "3", "titulo": "Lamento e promessa sobre Jerusalém", "de": 21}
+ ],
+ "texto": [
+  {"s": "O processo do Senhor contra o seu povo"},
+  {"v": 1, "t": "Visão de Isaías, filho de Amós, que ele teve a respeito de Judá e de Jerusalém, nos dias de Ozias, Joatão, Acaz e Ezequias, reis de Judá."},
+  {"v": 2, "l": ["Ouvi, ó céus, e escuta, ó terra,", "pois o Senhor falou:", "Criei filhos e os fiz crescer,", "mas eles se revoltaram contra mim."], "np": 1},
+  {"v": 3, "l": ["O boi conhece o seu dono,", "e o jumento, a manjedoura do seu senhor;", "mas Israel não conhece,", "o meu povo não entende."]},
+  {"v": 4, "l": ["Ai da nação pecadora,", "do povo carregado de culpa,", "da raça de malfeitores, dos filhos corruptos!", "Abandonaram o Senhor,", "desprezaram o Santo de Israel,", "voltaram-lhe as costas."], "np": 1},
+  {"v": 5, "l": ["Por que ainda quereis ser feridos,", "persistindo na revolta?", "A cabeça inteira está doente,", "e o coração inteiro, abatido."], "np": 1},
+  {"v": 6, "l": ["Da planta do pé até a cabeça", "não há nele nada são:", "ferimentos, contusões e chagas abertas,", "que não foram limpas nem enfaixadas", "nem aliviadas com óleo."]},
+  {"v": 7, "l": ["A vossa terra está devastada,", "as vossas cidades, queimadas pelo fogo;", "o vosso solo, diante dos vossos olhos,", "estrangeiros o devoram;", "é uma desolação,", "como a destruição feita por estrangeiros."], "np": 1},
+  {"v": 8, "l": ["A filha de Sião ficou", "como uma cabana numa vinha,", "como uma choupana num pepinal,", "como uma cidade sitiada."], "np": 1},
+  {"v": 9, "l": ["Se o Senhor dos exércitos", "não nos tivesse deixado uns poucos sobreviventes,", "seríamos como Sodoma,", "semelhantes a Gomorra."]},
+  {"s": "O culto que Deus rejeita"},
+  {"v": 10, "l": ["Ouvi a palavra do Senhor,", "chefes de Sodoma;", "escutai a lei do nosso Deus,", "povo de Gomorra."]},
+  {"v": 11, "l": ["De que me serve a multidão dos vossos sacrifícios?", "— diz o Senhor.", "Estou farto de holocaustos de carneiros", "e da gordura de novilhos cevados;", "o sangue de touros,", "de cordeiros e de bodes não me agrada."], "np": 1},
+  {"v": 12, "l": ["Quando vindes apresentar-vos diante de mim,", "quem vos pediu isso,", "que pisásseis os meus átrios?"]},
+  {"v": 13, "l": ["Não continueis a trazer ofertas vãs:", "o incenso é para mim uma abominação.", "Lua nova, sábado, convocação de assembleias:", "não suporto a iniquidade unida à festa."], "np": 1},
+  {"v": 14, "l": ["As vossas luas novas e as vossas festas,", "a minha alma as detesta;", "tornaram-se um peso para mim,", "estou cansado de suportá-las."]},
+  {"v": 15, "l": ["Quando estendeis as mãos,", "desvio de vós os meus olhos;", "ainda que multipliqueis as orações,", "não escuto:", "as vossas mãos estão cheias de sangue."], "np": 1},
+  {"v": 16, "l": ["Lavai-vos, purificai-vos,", "tirai da minha vista", "a maldade das vossas ações,", "deixai de fazer o mal,"], "np": 1},
+  {"v": 17, "l": ["aprendei a fazer o bem:", "buscai o direito, socorrei o oprimido,", "fazei justiça ao órfão, defendei a causa da viúva."]},
+  {"v": 18, "l": ["Vinde, pois, e discutamos,", "diz o Senhor.", "Ainda que os vossos pecados sejam como o escarlate,", "ficarão brancos como a neve;", "ainda que sejam vermelhos como o carmesim,", "ficarão como a lã."], "np": 1},
+  {"v": 19, "l": ["Se quiserdes obedecer,", "comereis os bens da terra;"]},
+  {"v": 20, "l": ["mas, se recusardes e vos rebelardes,", "sereis devorados pela espada,", "pois a boca do Senhor falou."]},
+  {"s": "Lamento e promessa sobre Jerusalém"},
+  {"v": 21, "l": ["Como se tornou prostituta", "a cidade fiel!", "Ela, que era cheia de direito,", "onde habitava a justiça,", "agora está cheia de assassinos."]},
+  {"v": 22, "l": ["A tua prata se tornou escória,", "o teu vinho está misturado com água."]},
+  {"v": 23, "l": ["Os teus chefes são rebeldes", "e companheiros de ladrões;", "todos amam o suborno", "e correm atrás de presentes;", "não fazem justiça ao órfão,", "e a causa da viúva não chega até eles."]},
+  {"v": 24, "l": ["Por isso, oráculo do Senhor, o Senhor dos exércitos,", "o Poderoso de Israel:", "Ai! Vou desafogar-me dos meus adversários", "e vingar-me dos meus inimigos."], "np": 1},
+  {"v": 25, "l": ["Voltarei a minha mão contra ti,", "limparei a tua escória como com potassa", "e removerei todas as tuas impurezas."]},
+  {"v": 26, "l": ["Restituirei os teus juízes como eram antes", "e os teus conselheiros como no princípio;", "depois disso serás chamada Cidade da Justiça, Cidade Fiel."]},
+  {"v": 27, "l": ["Sião será resgatada pelo direito,", "e os que nela se converterem, pela justiça."], "np": 1},
+  {"v": 28, "l": ["Mas os rebeldes e os pecadores serão destruídos juntos,", "e os que abandonam o Senhor perecerão."]},
+  {"v": 29, "l": ["Sim, sereis envergonhados por causa dos terebintos que amastes", "e corareis por causa dos jardins que escolhestes."], "np": 1},
+  {"v": 30, "l": ["Pois sereis como o terebinto de folhas murchas", "e como um jardim sem água."]},
+  {"v": 31, "l": ["O poderoso se tornará estopa,", "e a sua obra, uma faísca;", "os dois arderão juntos,", "e não haverá quem apague o fogo."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Judá", "texto": "Isaías pregou em Jerusalém entre 740 e 700 antes de Cristo, mais ou menos, quando a Assíria dominava a região. A segunda parte do livro (a partir do capítulo 40) fala aos exilados na Babilônia e aos que voltaram a Jerusalém.", "origem": "projeto antigo, revista: só a situação do livro"},
+  {"id": "n02", "v": 8, "apos": "Sião", "texto": "A filha de Sião é a cidade de Jerusalém. A cabana e a choupana abrigavam quem vigiava a colheita e, depois dela, ficavam abandonadas no campo.", "origem": "projeto antigo, revista: explica a imagem"},
+  {"id": "n03", "v": 29, "apos": "terebintos", "texto": "As árvores e os jardins onde se prestava culto aos deuses da fertilidade.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}

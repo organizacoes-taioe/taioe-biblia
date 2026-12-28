@@ -1,0 +1,44 @@
+{
+ "livro": "isaias",
+ "cap": 3,
+ "estado": "em preparo",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "A anarquia em Jerusalém", "de": 1},
+  {"id": "2", "titulo": "As mulheres de Sião", "de": 16}
+ ],
+ "texto": [
+  {"s": "A anarquia em Jerusalém"},
+  {"v": 1, "l": ["Eis que o Senhor, o Senhor dos exércitos,", "tira de Jerusalém e de Judá o apoio e o sustento,", "todo sustento de pão e todo sustento de água:"]},
+  {"v": 2, "l": ["o valente e o guerreiro,", "o juiz e o profeta, o adivinho e o ancião,"]},
+  {"v": 3, "l": ["o chefe de cinquenta e o homem de prestígio,", "o conselheiro, o mago hábil", "e o perito em encantamentos."]},
+  {"v": 4, "l": ["Eu lhes darei meninos por chefes,", "e crianças os governarão."], "np": 1},
+  {"v": 5, "l": ["O povo se oprimirá uns aos outros,", "cada um ao seu próximo;", "o jovem se levantará contra o ancião,", "e o desprezível, contra o nobre."]},
+  {"v": 6, "l": ["Quando alguém agarrar o seu irmão", "na casa do seu pai, dizendo:", "Tu tens um manto,", "sê o nosso chefe", "e toma conta destas ruínas,"], "np": 1},
+  {"v": 7, "l": ["naquele dia ele protestará:", "Não sou médico,", "e na minha casa não há pão nem manto;", "não me façais chefe do povo."]},
+  {"v": 8, "l": ["Jerusalém tropeçou, e Judá caiu,", "porque as suas palavras e as suas obras", "são contra o Senhor,", "afrontando os olhos da sua glória."], "np": 1},
+  {"v": 9, "l": ["A expressão do seu rosto testemunha contra eles;", "como Sodoma, eles proclamam o seu pecado", "e não o escondem.", "Ai deles,", "pois fazem mal a si mesmos!"]},
+  {"v": 10, "l": ["Dizei ao justo que tudo lhe irá bem,", "pois comerá o fruto das suas obras."], "np": 1},
+  {"v": 11, "l": ["Ai do ímpio! Tudo lhe irá mal,", "pois receberá o que as suas mãos fizeram."]},
+  {"v": 12, "l": ["O meu povo é oprimido por uma criança,", "e mulheres o governam.", "Povo meu, os teus guias te enganam", "e confundem o caminho que deves seguir."], "np": 1},
+  {"v": 13, "l": ["O Senhor se levanta para acusar,", "está de pé para julgar os povos."], "np": 1},
+  {"v": 14, "l": ["O Senhor entra em julgamento", "com os anciãos do seu povo e os seus chefes:", "Fostes vós que devorastes a vinha;", "o despojo do pobre está nas vossas casas."]},
+  {"v": 15, "l": ["Com que direito esmagais o meu povo", "e moeis o rosto dos pobres?", "— oráculo do Senhor Deus dos exércitos."]},
+  {"s": "As mulheres de Sião"},
+  {"v": 16, "l": ["O Senhor disse:", "Porque as filhas de Sião são altivas", "e andam de pescoço esticado,", "lançando olhares provocantes,", "caminham a passos miúdos", "e fazem tilintar os enfeites dos pés,"]},
+  {"v": 17, "l": ["o Senhor cobrirá de sarna o alto da cabeça das filhas de Sião,", "e o Senhor lhes desnudará as partes íntimas."]},
+  {"v": 18, "l": ["Naquele dia, o Senhor tirará o luxo", "das tornozeleiras, das tiaras e das luazinhas,"], "np": 1},
+  {"v": 19, "l": ["dos brincos, das pulseiras e dos véus,"]},
+  {"v": 20, "l": ["dos enfeites de cabeça e das correntinhas dos pés,", "das faixas, dos frascos de perfume e dos amuletos,"]},
+  {"v": 21, "l": ["dos anéis e das argolas do nariz,"]},
+  {"v": 22, "l": ["dos vestidos de festa e dos mantos,", "dos xales e das bolsas,"]},
+  {"v": 23, "l": ["dos espelhos e das roupas de linho,", "dos turbantes e das mantilhas."]},
+  {"v": 24, "l": ["Em vez de perfume haverá mau cheiro;", "em vez de cinto, uma corda;", "em vez de cabelos bem penteados, a calvície;", "em vez de vestido rico, um saco apertado;", "e uma marca de fogo em vez de beleza."], "np": 1},
+  {"v": 25, "l": ["Os teus homens cairão pela espada,", "e os teus valentes, na guerra."], "np": 1},
+  {"v": 26, "l": ["As portas da cidade gemerão e ficarão de luto;", "devastada, ela se sentará no chão."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 17, "apos": "íntimas", "texto": "Nota do tradutor: era a humilhação imposta às prisioneiras de guerra.", "origem": "projeto antigo, revista: sem as variantes"}
+ ],
+ "comentarios": {}
+}

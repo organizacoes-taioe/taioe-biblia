@@ -1,0 +1,26 @@
+{
+ "livro": "isaias",
+ "cap": 4,
+ "estado": "em preparo",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Sete mulheres por um homem", "de": 1},
+  {"id": "2", "titulo": "O rebento do Senhor", "de": 2}
+ ],
+ "texto": [
+  {"s": "Sete mulheres por um homem"},
+  {"v": 1, "l": ["Naquele dia, sete mulheres", "agarrarão um só homem, dizendo:", "Comeremos o nosso próprio pão", "e vestiremos as nossas próprias roupas;", "basta que sejamos chamadas pelo teu nome:", "tira de nós a nossa vergonha."]},
+  {"s": "O rebento do Senhor"},
+  {"v": 2, "l": ["Naquele dia, o rebento do Senhor", "será esplendor e glória,", "e o fruto da terra será orgulho e ornamento", "para os sobreviventes de Israel."]},
+  {"v": 3, "l": ["Então, o que restar em Sião", "e o que sobrar em Jerusalém será chamado santo:", "todos os que estão inscritos para a vida em Jerusalém,"], "np": 1},
+  {"v": 4, "l": ["quando o Senhor tiver lavado a imundície das filhas de Sião", "e limpado de Jerusalém o sangue derramado", "com o espírito de julgamento", "e o espírito de fogo."]},
+  {"v": 5, "l": ["Então o Senhor criará, sobre todo o espaço do monte Sião", "e sobre as suas assembleias,", "uma nuvem de dia", "e, de noite, fumaça e o brilho de um fogo flamejante.", "Pois sobre toda a glória haverá uma cobertura,"], "np": 1},
+  {"v": 6, "l": ["e uma tenda servirá de sombra durante o dia contra o calor,", "e de refúgio e abrigo contra a tempestade e a chuva."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "homem", "texto": "A guerra terá matado tantos homens (3,25) que muitas mulheres ficarão sem marido e sem filhos, o que se considerava uma desonra.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 2, "apos": "rebento", "texto": "Aqui, o que o Senhor fará brotar na terra renovada. Os profetas darão depois esse nome ao Messias, descendente de Davi (Jeremias 23,5; Zacarias 3,8).", "origem": "projeto antigo, revista"},
+  {"id": "n03", "v": 5, "apos": "flamejante", "texto": "Como a coluna de nuvem e de fogo que guiava Israel no deserto (Êxodo 13,21-22).", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}
