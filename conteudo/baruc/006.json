@@ -1,0 +1,138 @@
+{
+ "livro": "baruc",
+ "cap": 6,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "A carta de Jeremias aos cativos", "de": 1},
+  {"id": "2", "titulo": "Ídolos enfeitados, sem vida e sem força", "de": 8},
+  {"id": "3", "titulo": "Não ajudam nem os que os servem", "de": 29},
+  {"id": "4", "titulo": "Obra de mãos humanas, que não salva ninguém", "de": 45},
+  {"id": "5", "titulo": "Melhor é o justo que não tem ídolos", "de": 65}
+ ],
+ "texto": [
+  {"s": "A carta de Jeremias aos cativos"},
+  {"v": 1, "t": "Cópia da carta que Jeremias enviou aos que iam ser levados cativos para a Babilônia pelo rei dos babilônios, para lhes comunicar o que Deus lhe tinha ordenado. Por causa dos pecados que cometestes diante de Deus, sereis levados cativos para a Babilônia por Nabucodonosor, rei dos babilônios."},
+  {"v": 2, "t": "Chegando à Babilônia, ficareis lá muitos anos, por um longo tempo, até sete gerações; depois disso eu vos farei sair de lá em paz."},
+  {"v": 3, "t": "Pois bem, vereis na Babilônia deuses de prata, de ouro e de madeira, carregados aos ombros, que infundem temor às nações.", "np": 1},
+  {"v": 4, "t": "Tomai cuidado, portanto, para não vos tornardes semelhantes aos estrangeiros e para que o temor desses deuses não se apodere de vós."},
+  {"v": 5, "t": "Quando virdes a multidão que se prostra diante deles e atrás deles, dizei no vosso coração: É a ti, Senhor, que se deve adorar."},
+  {"v": 6, "t": "Pois o meu anjo está convosco, e ele cuida das vossas vidas."},
+  {"v": 7, "t": "A língua deles foi polida por um artesão; eles mesmos são dourados e prateados, mas são falsos e não podem falar."},
+  {"s": "Ídolos enfeitados, sem vida e sem força"},
+  {"v": 8, "t": "Como para uma moça que gosta de enfeites, tomam ouro e fazem"},
+  {"v": 9, "t": "coroas para a cabeça dos seus deuses. Às vezes até acontece que os sacerdotes tiram dos deuses ouro e prata e os gastam consigo mesmos,"},
+  {"v": 10, "t": "e dão parte disso até às prostitutas do prostíbulo. Enfeitam com roupas, como se fossem homens, esses deuses de prata, de ouro e de madeira;"},
+  {"v": 11, "t": "mas eles não se livram da ferrugem nem da traça."},
+  {"v": 12, "t": "Depois de vesti-los com um manto de púrpura, limpam o rosto deles, por causa da poeira do templo, que se acumula muito sobre eles."},
+  {"v": 13, "t": "Um tem cetro como um homem, como o juiz de uma região, mas não pode fazer morrer quem o ofende."},
+  {"v": 14, "t": "Outro tem na mão direita um punhal e um machado, mas não se livrará da guerra nem dos ladrões. Por aí se vê que não são deuses;"},
+  {"v": 15, "t": "portanto, não os temais. Como um vaso de um homem, quando se quebra, se torna inútil, assim são os deuses deles."},
+  {"v": 16, "t": "Colocados nos templos, os seus olhos se enchem da poeira levantada pelos pés dos que entram.", "np": 1},
+  {"v": 17, "t": "Assim como se fecham de todos os lados os pátios de quem ofendeu o rei e vai ser levado à morte, assim os sacerdotes reforçam os templos deles com portas, fechaduras e trancas, para que não sejam saqueados pelos ladrões."},
+  {"v": 18, "t": "Acendem para eles lâmpadas, e mais do que para si mesmos, mas eles não podem ver nenhuma."},
+  {"v": 19, "t": "São como as vigas do templo; dizem que o seu interior é roído pelos bichos que saem da terra, que os devoram, a eles e às suas roupas, sem que eles o sintam."},
+  {"v": 20, "t": "O rosto deles fica preto com a fumaça do templo."},
+  {"v": 21, "t": "Sobre o corpo e a cabeça deles pousam morcegos, andorinhas e outras aves, e também os gatos."},
+  {"v": 22, "t": "Por aí sabereis que não são deuses; portanto, não os temais."},
+  {"v": 23, "t": "O ouro que os cobre para enfeitá-los não brilha se alguém não lhes tira a ferrugem; nem quando eram fundidos sentiam alguma coisa.", "np": 1},
+  {"v": 24, "t": "Foram comprados a qualquer preço, e não há sopro de vida neles."},
+  {"v": 25, "t": "Sem pés, são carregados aos ombros, mostrando aos homens a sua vergonha; e ficam envergonhados também os que os servem,"},
+  {"v": 26, "t": "pois, se um deles cai por terra, precisa deles para ser levantado. Se alguém o põe de pé, ele não se move por si mesmo; se fica inclinado, não se endireita; põem-se diante deles as ofertas como diante de mortos."},
+  {"v": 27, "t": "Os sacerdotes vendem as vítimas oferecidas a eles e tiram proveito delas; também as suas mulheres salgam uma parte, e não dão nada ao pobre nem ao doente. Mulheres menstruadas e mulheres de parto tocam nos seus sacrifícios."},
+  {"v": 28, "t": "Sabendo por tudo isso que não são deuses, não os temais."},
+  {"s": "Não ajudam nem os que os servem"},
+  {"v": 29, "t": "Como então podem ser chamados deuses? Pois são mulheres que servem as ofertas a esses deuses de prata, de ouro e de madeira;"},
+  {"v": 30, "t": "e nos seus templos os sacerdotes se sentam com as túnicas rasgadas, a cabeça e a barba raspadas e a cabeça descoberta."},
+  {"v": 31, "t": "Gritam e urram diante dos seus deuses, como num banquete fúnebre."},
+  {"v": 32, "t": "Os sacerdotes tiram das vestes deles para vestir as suas mulheres e os seus filhos."},
+  {"v": 33, "t": "Se alguém lhes faz mal ou bem, não podem retribuir; não podem estabelecer um rei nem destituí-lo."},
+  {"v": 34, "t": "Do mesmo modo, não podem dar riquezas nem dinheiro. Se alguém lhes faz um voto e não o cumpre, eles não o cobram."},
+  {"v": 35, "t": "Não livram um homem da morte, nem arrancam o fraco das mãos do mais forte."},
+  {"v": 36, "t": "Não devolvem a vista ao cego, não livram o homem da necessidade."},
+  {"v": 37, "t": "Não têm compaixão da viúva, nem fazem o bem ao órfão."},
+  {"v": 38, "t": "São semelhantes às pedras da montanha esses objetos de madeira, dourados e prateados; e os que os servem serão envergonhados."},
+  {"v": 39, "t": "Como, então, se pode pensar ou dizer que são deuses?"},
+  {"v": 40, "t": "Além disso, os próprios caldeus os desonram: quando veem um mudo que não pode falar, levam-no a Bel e pedem que ele fale,", "np": 1},
+  {"v": 41, "t": "como se Bel pudesse entender. E eles mesmos, embora o compreendam, não são capazes de abandonar os ídolos, pois não têm entendimento."},
+  {"v": 42, "t": "As mulheres, cingidas com cordas, sentam-se nos caminhos, queimando farelo como incenso;"},
+  {"v": 43, "t": "e quando uma delas, atraída por algum passante, se deita com ele, zomba da vizinha, porque não foi considerada digna como ela, nem teve a sua corda rompida."},
+  {"v": 44, "t": "Tudo o que se faz por eles é falso. Como, então, se pode pensar ou dizer que são deuses?"},
+  {"s": "Obra de mãos humanas, que não salva ninguém"},
+  {"v": 45, "t": "Foram feitos por artesãos e ourives; não serão outra coisa senão o que os artesãos quiserem que sejam."},
+  {"v": 46, "t": "Os próprios que os fazem não vivem muito tempo; como, então, poderiam ser deuses as coisas que eles fabricaram?"},
+  {"v": 47, "t": "Deixaram mentira e vergonha para os que vierem depois."},
+  {"v": 48, "t": "Pois, quando vem sobre eles a guerra ou a desgraça, os sacerdotes pensam entre si onde se esconderão com eles."},
+  {"v": 49, "t": "Como, então, não perceber que não são deuses, se não se livram nem da guerra nem das desgraças?"},
+  {"v": 50, "t": "Sendo de madeira, dourados e prateados, depois se saberá que são falsos; ficará claro para todas as nações e para os reis que não são deuses, mas obras de mãos humanas, e que não há neles nenhuma obra de Deus."},
+  {"v": 51, "t": "A quem, pois, não é evidente que não são deuses?"},
+  {"v": 52, "t": "Não estabelecem um rei para o país, nem dão chuva aos homens.", "np": 1},
+  {"v": 53, "t": "Não julgam a sua própria causa, nem livram quem sofre injustiça, pois não têm poder algum; são como gralhas entre o céu e a terra."},
+  {"v": 54, "t": "Quando o fogo cai sobre o templo desses deuses de madeira, dourados ou prateados, os seus sacerdotes fogem e se salvam, mas eles queimam no meio, como vigas."},
+  {"v": 55, "t": "Não resistem a um rei nem aos inimigos. Como, então, se pode pensar ou admitir que sejam deuses?"},
+  {"v": 56, "t": "Os deuses de madeira, dourados e prateados, não se livram dos ladrões nem dos salteadores;", "np": 1},
+  {"v": 57, "t": "os mais fortes lhes tiram o ouro, a prata e a veste que os cobre, e vão embora com tudo, e eles não conseguem ajudar-se a si mesmos."},
+  {"v": 58, "t": "Por isso é melhor ser um rei que mostra a sua força, ou um utensílio útil numa casa, de que o dono pode se servir, do que esses falsos deuses; ou ainda a porta de uma casa, que guarda o que há dentro, do que esses falsos deuses; ou uma coluna de madeira num palácio, do que esses falsos deuses.", "np": 1},
+  {"v": 59, "t": "O sol, a lua e as estrelas, que são brilhantes e enviados para servir, obedecem;"},
+  {"v": 60, "t": "do mesmo modo o relâmpago, quando aparece, é bem visível; e também o vento sopra em toda a região;"},
+  {"v": 61, "t": "e as nuvens, quando Deus lhes ordena percorrer o mundo inteiro, cumprem o que lhes foi ordenado;"},
+  {"v": 62, "t": "também o fogo, enviado do alto para consumir montes e florestas, faz o que lhe foi mandado. Mas esses ídolos não se comparam a nenhuma dessas coisas, nem na forma nem no poder."},
+  {"v": 63, "t": "Por isso não se deve pensar nem dizer que são deuses, pois não podem fazer justiça nem fazer o bem aos homens."},
+  {"v": 64, "t": "Sabendo, pois, que não são deuses, não os temais."},
+  {"s": "Melhor é o justo que não tem ídolos"},
+  {"v": 65, "t": "Não podem amaldiçoar nem abençoar os reis."},
+  {"v": 66, "t": "Não mostram às nações sinais no céu, não brilham como o sol, nem iluminam como a lua."},
+  {"v": 67, "t": "Os animais são melhores do que eles, pois podem fugir para um abrigo e se proteger."},
+  {"v": 68, "t": "De modo algum, portanto, é evidente para nós que sejam deuses; por isso, não os temais."},
+  {"v": 69, "t": "Como um espantalho num pepinal, que nada guarda, assim são os seus deuses de madeira, dourados e prateados.", "np": 1},
+  {"v": 70, "t": "São também como um espinheiro num jardim, onde pousam todas as aves, ou como um cadáver jogado nas trevas: assim são os seus deuses de madeira, dourados e prateados."},
+  {"v": 71, "t": "Pela púrpura e pelo mármore que se estragam sobre eles, sabereis que não são deuses; eles mesmos acabarão sendo devorados e serão uma vergonha para o país."},
+  {"v": 72, "t": "Melhor é, portanto, o homem justo que não tem ídolos, pois estará longe da vergonha."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "ordenado", "texto": "A Carta de Jeremias é um escrito à parte, que a Vulgata juntou ao livro de Baruc como capítulo 6. O título não tem número na Nova Vulgata; em outras Bíblias ele é o versículo 1, e todos os números avançam um (6,2-73).", "origem": "projeto antigo, revista: situa o escrito e a numeração (como Nm 17,1)"},
+  {"id": "n02", "v": 27, "apos": "parto", "texto": "Pela Lei de Moisés, a mulher nesses dias ficava impura e não podia tocar em nada sagrado.", "origem": "projeto antigo, revista"},
+  {"id": "n03", "v": 30, "texto": "Roupa rasgada e cabeça raspada eram sinais de luto, proibidos aos sacerdotes de Israel.", "origem": "projeto antigo, revista"},
+  {"id": "n04", "v": 40, "apos": "Bel", "texto": "Bel é Marduc, o deus principal da Babilônia.", "origem": "projeto antigo"},
+  {"id": "n05", "v": 43, "texto": "Alusão a um costume da Babilônia: mulheres se ofereciam aos passantes em honra de uma deusa, e a corda rompida era o sinal de ter sido escolhida.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "adorar-no-coracao",
+     "titulo": "«É a ti, Senhor, que se deve adorar»: a adoração no coração, entre os ídolos",
+     "versiculos": [3, 4, 5],
+     "itens": [
+      {"id": "promessas-de-deus-baruc-6-3-idolos-sem-poder", "autor": "Quodvultdeus (atribuído)", "sobre": "bispo de Cartago (m. c. 453), discípulo de Agostinho; a autoria da obra é discutida", "obra": "As promessas e predições de Deus (De promissionibus et praedictionibus Dei)", "passagem": "citando Br 6,3-5 (PL 51, col. 778C)", "texto": "Tudo isso, pela ruína dos ídolos, ressoa também para o povo cristão, para que não se afastem de Deus os homens que temem os demônios, dos quais já foram libertados pela graça de Deus. Jeremias, descrevendo o vão cortejo deles, diz entre outras coisas: «Entrando na Babilônia, vereis ali deuses de ouro e de prata carregados aos ombros». Eles são obra de mãos e coisas vãs: não podem nem beneficiar nem prejudicar, porque nada são; portanto, não os temais.", "link": "https://mlat.uzh.ch/browser/cps_2.AucInc.DePrEtP", "original": "Quae omnia subversione idolorum etiam populo resonant Christiano, ne sint homines apostatae a Deo, qui daemones metuunt, a quibus jam per Dei gratiam liberati sunt. Quorum pompam inanem describens Jeremias, ait: Inter caetera, ingressi in Babyloniam, videbitis ibi deos aureos et argenteos portari in humeris. Ipsi autem sunt manufacta et inania: sed neque praestare, neque nocere possunt, ideo quod nihil sint: ne ergo timueritis eos."},
+      {"id": "cipriano-oracao-baruc-6-5-adorar-no-coracao", "autor": "São Cipriano de Cartago", "sobre": "bispo de Cartago (c. 200–258), mártir", "obra": "A oração do Senhor (De oratione dominica)", "passagem": "5 (PL 4, col. 522B)", "texto": "Lemos nos Salmos: «Falai em vossos corações e compungi-vos nos vossos leitos». Por meio de Jeremias o Espírito Santo sugere e ensina o mesmo, quando diz: «É no íntimo que deves ser adorado, ó Deus».", "link": "https://mlat.uzh.ch/browser/cps_2.CypCar.DeOrDo", "original": "Item legimus in Psalmis: Dicite in cordibus et in stratis vestris, et transpungimini. Per Hieremiam quoque haec eadem Spiritus sanctus suggerit et docet dicens: In sensu autem tibi debet adorari Deus."},
+      {"id": "dionisio-cartuxo-br6-5-so-a-deus-se-adora", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Exposição sobre Baruc (Enarratio in Baruch)", "passagem": "cap. 6, sobre Br 6,5 (Opera omnia, t. 9, Montreuil, 1900)", "texto": "Dizei no vosso coração: «É a ti, Senhor, que se deve adorar». […] Pois, como o verdadeiro Deus é único, incomparável e de excelência infinita, assim só a ele se deve este culto digníssimo, que se chama latria.", "link": "https://archive.org/details/operaomniainunum09deni", "original": "dicite in cordibus vestris: Te oportet adorari, Domine [...]. Quemadmodum enim verus Deus est singularis, incomparabilis et infinitae excellentiae, sic ei soli debetur cultus iste dignissimus, qui latria appellatur."}
+     ]
+    },
+    {
+     "id": "meu-anjo",
+     "titulo": "«O meu anjo está convosco»: o anjo que guarda os cativos",
+     "versiculos": [6],
+     "itens": [
+      {"id": "olimpiodoro-baruc-6-6-anjo-no-cativeiro", "autor": "Olimpiodoro de Alexandria", "sobre": "diácono de Alexandria (séc. VI), comentador de Jó e do Eclesiastes", "obra": "Fragmentos sobre Baruc (Fragmenta in Baruch)", "passagem": "sobre Br 6,6 (PG 93)", "texto": "É claro que um anjo socorre também os que estão no cativeiro, para que não sejam totalmente destruídos pelos inimigos.", "link": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20093_djvu.txt", "original": "Δηλονότι καὶ τοῖς ἐν αἰχμαλωσίᾳ ἄγγελος ἐπαμύνει, ἐφ᾽ ᾧ μὴ πανωλεθρίᾳ διαφθαρῆναι ὑπὸ τῶν ἐχθρῶν."},
+      {"id": "dionisio-cartuxo-br6-6-anjo-da-guarda", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Exposição sobre Baruc (Enarratio in Baruch)", "passagem": "cap. 6, sobre Br 6,6 (Opera omnia, t. 9, Montreuil, 1900)", "texto": "«O meu anjo está convosco.» Isto é dito em nome de Deus, e pode entender-se de Miguel, então príncipe da sinagoga. Ou por «anjo» se entende a multidão dos anjos. Pois junto de cada homem há um anjo bom, que é o guia e o guarda daquele que lhe foi confiado.", "link": "https://archive.org/details/operaomniainunum09deni", "original": "Angelus autem meus vobiscum est. Hoc in Dei persona est dictum, et potest intelligi de Michaele tunc principe Synagogae. Vel per angelum intelligitur multitudo angelorum. Nam cuilibet homini adest angelus unus bonus, qui est director et custos hominis sibi commissi"}
+     ]
+    }
+   ]
+  },
+  "5": {
+   "temas": [
+    {
+     "id": "espantalho-e-justo",
+     "titulo": "O espantalho no pepinal e o justo que não tem ídolos",
+     "versiculos": [69, 72],
+     "itens": [
+      {"id": "lapide-br6-69-espantalho", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Baruc (Commentaria in Baruch)", "passagem": "sobre Br 6,69 (Paris, Vivès, t. XII, 1866)", "texto": "O espantalho é um menino de palha com um arco, posto na horta para assustar e afugentar as aves, as quais, quando veem que o menino não se mexe, perdem o medo e voam à vontade sobre os pepinos. […] Ele compara os ídolos a esses espantalhos, que não guardam de verdade os frutos, a não ser pela impressão e imaginação das aves, que os tomam por homens verdadeiros, quando são só figuras de homens; assim também os ídolos não são deuses, mas figuras.", "link": "https://archive.org/details/commentariainscr12lapi", "original": "Puer stramineus cum arcu, positus in horto ut aves terreat et fuget, quae cum vident puerum non moveri, pulso timore libere in cucumeres involant. [...] Comparat idola hisce terriculis avium, quae fructus vere non custodiunt, sed tantum ex opinione et phantasia avium, quae putant ea esse veros homines, cum tantum sint simulacra hominum: sic enim et idola non sunt dii, sed simulacra."},
+      {"id": "olimpiodoro-baruc-6-72-idolos-na-alma", "autor": "Olimpiodoro de Alexandria", "sobre": "diácono de Alexandria (séc. VI), comentador de Jó e do Eclesiastes", "obra": "Fragmentos sobre Baruc (Fragmenta in Baruch)", "passagem": "sobre Br 6,72 (PG 93)", "texto": "«Melhor» não se diz aqui por comparação: quer dizer louvável diante de Deus aquele que não tem ídolos, não só os que se veem, mas também, na alma, os ídolos do pecado.", "link": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20093_djvu.txt", "original": "Τὸ κρεῖσσον, οὐ κατὰ σύγκρισιν, ἀλλ᾽ ἀντὶ τοῦ, ἐπαινετὸς παρὰ Θεῷ, οὐκ ἔχων δὲ εἴδωλα, οὐ μόνον αἰσθητὰ, ἀλλ᾽ οὐδὲ κατὰ ψυχὴν τὰ τῆς ἁμαρτίας εἴδωλα [...]"},
+      {"id": "hugo-br6-72-idolo-e-amor", "autor": "Hugo de São Caro (atribuído)", "sobre": "dominicano e cardeal (c. 1195–1263), comentador de toda a Bíblia; comentário ao Apocalipse de atribuição incerta", "obra": "Postila sobre Baruc (Postilla in Baruch)", "passagem": "sobre Br 6,72 (Opera, t. IV)", "texto": "«Melhor é o homem justo que não tem ídolos», isto é, alguma coisa temporal cujo amor anteponha ao amor de Deus. Por isso diz Agostinho: cada um faz para si um ídolo daquilo que ama muito.", "link": "https://archive.org/details/bub_gb_78lz_oucS0QC", "original": "Melior est homo justus, qui non habet simulacra, id est aliquam rem temporalem, cujus amorem amori Dei praeponat. Unde Augustinus: Illud quis sibi idolum constituit, quod valde diligit."}
+     ]
+    }
+   ]
+  }
+ }
+}

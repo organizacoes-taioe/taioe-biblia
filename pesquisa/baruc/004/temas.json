@@ -1,0 +1,159 @@
+{
+ "1": [
+  {
+   "id": "livro-dos-mandamentos",
+   "titulo": "«Ela é o livro dos mandamentos de Deus»: a Lei que faz viver",
+   "versiculos": [
+    1
+   ],
+   "itens": [
+    "teodoreto-baruc-4-1-mandamentos-do-filho",
+    "jpii-evangelium-vitae-48-br4-1-lei-da-vida"
+   ]
+  },
+  {
+   "id": "caminha-para-o-esplendor",
+   "titulo": "«Caminha para o esplendor, à sua luz»: a luz que guia para a vida",
+   "versiculos": [
+    2
+   ],
+   "itens": [
+    "teodoreto-baruc-4-2-raio-que-guia",
+    "olimpiodoro-br-4-3-vinde-a-mim",
+    {
+     "id": "atanasio-decretos-br-4-2-luz-da-verdade",
+     "passagem": "17, citando Br 4,2"
+    }
+   ]
+  },
+  {
+   "id": "felizes-somos-nos",
+   "titulo": "«Felizes somos nós»: conhecer o que agrada a Deus e praticá-lo",
+   "versiculos": [
+    4
+   ],
+   "itens": [
+    {
+     "id": "constituicoes-apostolicas-br-4-4-felizes-se-fizerdes",
+     "passagem": "citando Br 4,4"
+    },
+    {
+     "id": "teodoreto-baruc-4-4-sem-desculpa",
+     "texto": "Não temos, diz ele, o pretexto da ignorância, porque Deus nos manifestou o que lhe agrada. Depois o profeta os encoraja e ensina que foram entregues à escravidão sem que o Deus do universo se afastasse deles de todo: ele procurava fazer-lhes o bem por meio da correção."
+    }
+   ]
+  }
+ ],
+ "2": [
+  {
+   "id": "vendidos-nao-para-destruicao",
+   "titulo": "«Vendidos, não para a destruição»: o castigo que corrige e purifica",
+   "versiculos": [
+    5,
+    6
+   ],
+   "itens": [
+    "dionisio-cartuxo-br4-5-coragem-castigo",
+    "olimpiodoro-br-4-6-vendidos-resgatados"
+   ]
+  },
+  {
+   "id": "mae-que-criou",
+   "titulo": "Jerusalém, a mãe que criou os filhos e não pode salvá-los sem Deus",
+   "versiculos": [
+    8,
+    17
+   ],
+   "itens": [
+    "olimpiodoro-br-4-8-alimentados-pela-palavra",
+    {
+     "id": "lapide-br4-8-mae-que-nutriu",
+     "texto": "O profeta chama Jerusalém não a cidade e os cidadãos, pois estes tinham pecado e entristecido Jerusalém, mas a Igreja que os tinha criado na fé, na lei e no culto de Deus."
+    },
+    "olimpiodoro-br-4-17-sem-misericordia"
+   ]
+  },
+  {
+   "id": "veste-da-paz",
+   "titulo": "«Tirei a veste da paz e vesti o pano de saco»: a mãe que consola e suplica",
+   "versiculos": [
+    19,
+    20
+   ],
+   "itens": [
+    {
+     "id": "ambrosio-salmo-118-br-4-19-23-consolar",
+     "texto": "Que devemos consolar os que estão na dor, ensina-o aquela que no livro de Jeremias clama chorando aos judeus cativos e exilados: «Ide, parti, filhos; pois eu fiquei abandonada, deserta. Tirei a veste da paz, vesti a veste da minha súplica, e clamarei ao Altíssimo nos meus dias. Tende ânimo, filhos, clamai ao Senhor.»",
+     "passagem": "sermão 18, 2"
+    },
+    "olimpiodoro-br-4-20-veste-da-paz",
+    "dionisio-cartuxo-br4-20-saco-da-suplica"
+   ]
+  }
+ ],
+ "3": [
+  {
+   "id": "coragem-filhos",
+   "titulo": "«Coragem, filhos, clamai a Deus»: a esperança no meio da tribulação",
+   "versiculos": [
+    21,
+    22,
+    23,
+    25,
+    27
+   ],
+   "itens": [
+    {
+     "id": "teodoreto-baruc-4-21-espero-a-volta",
+     "texto": "Depois Jerusalém exorta os filhos a confiar no amor de Deus pelos homens e a pedir misericórdia: «Pois também eu», diz, «espero a vossa volta.»"
+    },
+    {
+     "id": "olimpiodoro-br-4-25-pisar-o-inimigo",
+     "texto": "«E sobre o pescoço deles.» Pois o Senhor diz: «Eis que vos dei o poder de pisar sobre serpentes e escorpiões e sobre toda a força do inimigo.»"
+    },
+    "hugo-br4-27-penitencia-e-oracao"
+   ]
+  },
+  {
+   "id": "dez-vezes-mais",
+   "titulo": "«Buscai-o com dez vezes mais ardor»: a volta para Deus depois do erro",
+   "versiculos": [
+    28,
+    29
+   ],
+   "itens": [
+    {
+     "id": "ambrosiaster-quaestiones-br-4-28-pai-bondoso",
+     "passagem": "citando Br 4,28-29"
+    },
+    {
+     "id": "tomas-romanos-6-br4-28-dez-vezes-mais",
+     "passagem": "cap. 6, lição 4"
+    }
+   ]
+  }
+ ],
+ "4": [
+  {
+   "id": "olha-para-o-oriente",
+   "titulo": "«Olha para o oriente, Jerusalém»: a alegria que vem de Deus",
+   "versiculos": [
+    30,
+    36,
+    37
+   ],
+   "itens": [
+    "teodoreto-baruc-4-30-nome-consola",
+    {
+     "id": "filipe-harveng-br-4-36-voltar-se-ao-oriente",
+     "texto": "Devemos dar as costas, como a um prejuízo, às trevas do poente, que são os pecados, e esperar com o desejo voltado para ele o nascer do sol da justiça, para que, ao vir, isto é, ao nascer, ele nos encontre não de costas, mas voltados, e volte para nós o rosto da graça que ilumina. Conforme está escrito: «Voltai-vos para mim, e eu me voltarei para vós.» E Jeremias diz: «Olha para o oriente, Jerusalém, e vê a alegria que virá para ti.»",
+     "passagem": "citando Br 4,36"
+    },
+    {
+     "id": "teodoreto-baruc-4-36-volta-so-por-deus",
+     "texto": "Não foi por força própria que venceram os inimigos: o Deus que os tinha entregado foi quem lhes devolveu a liberdade."
+    }
+   ]
+  }
+ ]
+}
