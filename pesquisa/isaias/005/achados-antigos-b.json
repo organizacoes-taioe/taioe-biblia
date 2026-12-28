@@ -1,5 +1,32 @@
 [
  {
+  "id": "ambrosio-hex-is-5-2-muro-dos-preceitos-e-a-torre",
+  "autor": "Santo Ambrósio",
+  "autor_id": "Santo Ambrósio",
+  "datas": "c. 340–397",
+  "titulo_autor": "bispo de Milão e doutor da Igreja",
+  "obra": "Os seis dias da criação (Hexaemeron)",
+  "passagem": "III, 12, 50, sobre Is 5,1-2",
+  "edicao": "PL 14, col. 176",
+  "capitulo": 5,
+  "trecho": 1,
+  "versiculos": [
+   1,
+   2
+  ],
+  "lingua": "la",
+  "original": "Circumdedit enim eam velut vallo quodam coelestium praeceptorum, et angelorum custodia. Immittet enim angelus Domini in circuitu timentium eum. Posuit in Ecclesia velut turrim apostolorum et prophetarum atque doctorum, qui solent pro Ecclesiae pace praetendere. [...] Circumfodit eam, quando exoneravit terrenarum mole curarum.",
+  "fonte_url": "https://mlat.uzh.ch/browser?text=6958",
+  "traducao_pt": "Cercou-a, pois, como que com uma paliçada de preceitos celestes e com a guarda dos anjos. [...] Pôs na Igreja, como uma torre, os apóstolos, os profetas e os doutores, que costumam vigiar pela paz da Igreja. [...] Cavou em volta dela quando a aliviou do peso das preocupações terrenas.",
+  "temas": [
+   "Igreja",
+   "mandamentos"
+  ],
+  "resumo": "A cerca são os preceitos e os anjos, a torre são os apóstolos e profetas, e o cavar é tirar o peso das preocupações do mundo.",
+  "relevancia": 3,
+  "direitos": "domínio público"
+ },
+ {
   "id": "crisostomo-is-5-1-cantico-para-nao-esquecer",
   "autor": "São João Crisóstomo",
   "autor_id": "São João Crisóstomo",
@@ -14,9 +41,9 @@
    1
   ],
   "lingua": "grc",
-  "original": "ἵνα μὴ διὰ τὴν ὑπερβολὴν τῶν κατηγοριῶν ὀκνοῦντες καὶ ἀναδυόμενοι φεύγωσι τὸ συνεχῶς μεμνῆσθαι τῶν οἰκείων ἁμαρτημάτων, τῷ μέλει τῆς ᾠδῆς ὑποκλέπτων τὴν ἀπὸ τῆς μνήμης αἰσχύνην καὶ τὴν ἀφόρητον ἀθυμίαν παραμυθούμενος, ᾄσματα αὐτὰ πεποίηκεν,",
+  "original": "ἵνα μὴ διὰ τὴν ὑπερβολὴν τῶν κατηγοριῶν ὀκνοῦντες καὶ ἀναδυόμενοι φεύγωσι τὸ συνεχῶς μεμνῆσθαι τῶν οἰκείων ἁμαρτημάτων, τῷ μέλει τῆς ᾠδῆς ὑποκλέπτων τὴν ἀπὸ τῆς μνήμης αἰσχύνην καὶ τὴν ἀφόρητον ἀθυμίαν παραμυθούμενος, ᾄσματα αὐτὰ πεποίηκεν",
   "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/In%20Isaiam.pdf",
-  "traducao_pt": "Para que eles, pelo excesso das acusações, não se acanhassem e recuassem, fugindo de recordar continuamente os próprios pecados, ele, disfarçando sob a melodia do cântico a vergonha da lembrança e consolando o desânimo insuportável, fez disso um cântico,",
+  "traducao_pt": "Para que eles, pelo excesso das acusações, não se acanhassem e recuassem, fugindo de recordar continuamente os próprios pecados, ele, disfarçando sob a melodia do cântico a vergonha da lembrança e consolando o desânimo insuportável, fez disso um cântico.",
   "temas": [
    "cântico",
    "memória dos pecados"
@@ -51,6 +78,84 @@
   "resumo": "O lagar da vinha prefigura o altar, onde se colhe o vinho da verdadeira videira.",
   "relevancia": 3,
   "direitos": "citação curta"
+ },
+ {
+  "id": "ambrosio-hex-is-5-2-torre-no-meio-igualdade",
+  "autor": "Santo Ambrósio",
+  "autor_id": "Santo Ambrósio",
+  "datas": "c. 340–397",
+  "titulo_autor": "bispo de Milão e doutor da Igreja",
+  "obra": "Os seis dias da criação (Hexaemeron)",
+  "passagem": "III, 12, 51, sobre Is 5,2",
+  "edicao": "PL 14, col. 177",
+  "capitulo": 5,
+  "trecho": 1,
+  "versiculos": [
+   2
+  ],
+  "lingua": "la",
+  "original": "Ideo turris in medio est, quae exemplum de illis rusticanis, de illis circumferat piscatoribus, qui virtutum arcem tenere meruerunt",
+  "fonte_url": "https://mlat.uzh.ch/browser?text=6958",
+  "traducao_pt": "Por isso a torre está no meio, para apresentar em redor o exemplo daqueles camponeses, daqueles pescadores, que mereceram ocupar a cidadela das virtudes.",
+  "temas": [
+   "Apóstolos",
+   "exemplo"
+  ],
+  "resumo": "A torre no meio da vinha é o exemplo dos pescadores e camponeses que foram os Apóstolos.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "ambrosio-lucam-is-5-2-lagar-os-salmos",
+  "autor": "Santo Ambrósio",
+  "autor_id": "Santo Ambrósio",
+  "datas": "c. 340–397",
+  "titulo_autor": "bispo de Milão e doutor da Igreja",
+  "obra": "Exposição do Evangelho segundo Lucas (Expositio Evangelii secundum Lucam)",
+  "passagem": "IX, 24, sobre Lc 20,9 e Mt 21,33",
+  "edicao": "PL 15, col. 1799",
+  "capitulo": 5,
+  "trecho": 1,
+  "versiculos": [
+   2
+  ],
+  "lingua": "la",
+  "original": "Quomodo intelligimus quid sit torcular, nisi forte quia psalmi pro torcularibus inscribuntur; eo quod in his mysteria Dominicae passionis, modo musti sancto fervente Spiritu prophetarum redundantius aestuaverint?",
+  "fonte_url": "https://mlat.uzh.ch/browser?text=6965",
+  "traducao_pt": "Como entendemos o que seja o lagar, senão talvez porque os salmos são intitulados «para os lagares», já que neles os mistérios da Paixão do Senhor, como mosto, ferveram com mais abundância pelo santo ardor do Espírito dos profetas?",
+  "temas": [
+   "Paixão",
+   "Salmos"
+  ],
+  "resumo": "O lagar da vinha são os Salmos, onde fermenta o mistério da Paixão.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "jeronimo-is-5-2-vinha-alma-de-cada-um",
+  "autor": "São Jerônimo",
+  "autor_id": "São Jerônimo",
+  "datas": "c. 347–420",
+  "titulo_autor": "presbítero e doutor da Igreja",
+  "obra": "Comentário sobre Isaías (Commentaria in Isaiam)",
+  "passagem": "livro 2, sobre Is 5,1-2",
+  "edicao": "PL 24",
+  "capitulo": 5,
+  "trecho": 1,
+  "versiculos": [
+   2
+  ],
+  "lingua": "la",
+  "original": "Cuncta quae dicuntur de vinea, possunt et ad animae humanae referri statum, quae a Deo plantata in bonum, non uvas attulerit, sed labruscas",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs",
+  "traducao_pt": "Tudo o que se diz da vinha pode também referir-se ao estado da alma humana, que, plantada por Deus para o bem, não deu uvas, mas uvas bravas.",
+  "temas": [
+   "alma",
+   "graça"
+  ],
+  "resumo": "A parábola da vinha vale para cada alma plantada por Deus para o bem.",
+  "relevancia": 3,
+  "direitos": "domínio público"
  },
  {
   "id": "crisostomo-mt-is-5-4-julgam-se-a-si-mesmos",
@@ -95,13 +200,67 @@
   ],
   "lingua": "la",
   "original": "Quando dicit: Quid faciam tibi, Ephraim? quid faciam tibi, Juda? parentis in perditos filios monstrat affectum, juxta illud quod in Isaia legimus: Quid est quod ultra debui facere vineae meae et non feci ei",
-  "fonte_url": "https://mlat.uzh.ch/",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInOs2",
   "traducao_pt": "Quando diz: «Que te farei, Efraim? Que te farei, Judá?», mostra o afeto de um pai pelos filhos perdidos, conforme o que lemos em Isaías: «Que mais poderia eu ter feito pela minha vinha que não tenha feito?»",
   "temas": [
    "amor de Deus"
   ],
   "resumo": "A pergunta de Deus é a de um pai aflito por filhos perdidos.",
   "relevancia": 3,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "maximo-turim-is-5-7-nao-dar-uvas-amargas",
+  "autor": "São Máximo de Turim",
+  "autor_id": "São Máximo de Turim",
+  "datas": "séc. IV–V",
+  "titulo_autor": "bispo de Turim",
+  "obra": "Homilias (Homiliae)",
+  "passagem": "sobre Is 5,7",
+  "edicao": "PL 57, col. 424",
+  "capitulo": 5,
+  "trecho": 1,
+  "versiculos": [
+   4,
+   7
+  ],
+  "lingua": "la",
+  "original": "Vinea autem Domini Sabaoth, sicut dicit propheta, est Israel; quae domus nos sumus; secundum enim fidem Israelitae nos sumus. [...] Videamus diligenter ne ex palmite operis nostri nascatur dulcedinis uva, sed fellis",
+  "fonte_url": "https://mlat.uzh.ch/browser?text=7652",
+  "traducao_pt": "«A vinha do Senhor dos exércitos», como diz o profeta, é Israel; essa casa somos nós, pois segundo a fé somos israelitas. [...] Vejamos com cuidado que do sarmento das nossas obras não nasça uva de doçura, mas de fel.",
+  "temas": [
+   "boas obras",
+   "Igreja"
+  ],
+  "resumo": "Somos nós a vinha pela fé: cuidemos de que as nossas obras não deem fruto amargo.",
+  "relevancia": 3,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "jeronimo-is-5-5-sebe-auxilio-dos-anjos",
+  "autor": "São Jerônimo",
+  "autor_id": "São Jerônimo",
+  "datas": "c. 347–420",
+  "titulo_autor": "presbítero e doutor da Igreja",
+  "obra": "Comentário sobre Isaías (Commentaria in Isaiam)",
+  "passagem": "livro 2, sobre Is 5,5",
+  "edicao": "PL 24",
+  "capitulo": 5,
+  "trecho": 1,
+  "versiculos": [
+   5,
+   6
+  ],
+  "lingua": "la",
+  "original": "Tollam angelorum auxilia, de quibus in psalmis scriptum est: Circumdat Angelus Domini in circuitu timentium eum, et liberabit eos",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs",
+  "traducao_pt": "Tirarei o auxílio dos anjos, dos quais está escrito nos Salmos: «O anjo do Senhor acampa em volta dos que o temem e os livrará».",
+  "temas": [
+   "anjos",
+   "proteção divina"
+  ],
+  "resumo": "A sebe arrancada é a proteção dos anjos que se retira.",
+  "relevancia": 2,
   "direitos": "domínio público"
  },
  {
@@ -122,13 +281,64 @@
   "lingua": "grc",
   "original": "Ὁ γὰρ μὴ σωφρονισθεὶς τῷ πρώτῳ εἴδει τῆς ὀργῆς, ἤγουν ἐγκαταλείψεως, ἐλθεῖν πρὸς ταπείνωσιν, τὴν ἄλλην δέχεται σαφῶς ἐπ᾽ αὐτὸν ἐρχομένην ὀργήν, ἀφαιρουμένην αὐτοῦ τὴν τῶν χαρισμάτων ἐνέργειαν, καὶ ἔρημον αὐτὸν καθιστῶσαν τῆς τέως φρουρούσης δυνάμεως",
   "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/",
-  "traducao_pt": "Pois quem não se emendou com a primeira forma da ira, isto é, o abandono, para chegar à humildade, recebe claramente a outra ira que vem sobre ele, a qual lhe tira a ação dos dons e o deixa privado do poder que até então o guardava",
+  "traducao_pt": "Pois quem não se emendou com a primeira forma da ira, isto é, o abandono, para chegar à humildade, recebe claramente a outra ira que vem sobre ele, a qual lhe tira a ação dos dons e o deixa privado do poder que até então o guardava.",
   "temas": [
    "graça perdida",
    "humildade"
   ],
   "resumo": "A sebe arrancada é a proteção da graça que se retira de quem não se humilha.",
   "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "agostinho-salmo-is-5-6-nuvens-os-pregadores",
+  "autor": "Santo Agostinho",
+  "autor_id": "Santo Agostinho",
+  "datas": "354–430",
+  "titulo_autor": "bispo de Hipona e doutor da Igreja",
+  "obra": "Comentários aos Salmos (Enarrationes in Psalmos)",
+  "passagem": "sobre Is 5,6",
+  "edicao": "PL 36-37, col. 1124",
+  "capitulo": 5,
+  "trecho": 1,
+  "versiculos": [
+   6
+  ],
+  "lingua": "la",
+  "original": "Nam ista omnia genera praedicatorum nubes esse dictas, ex illa prophetia intelligimus, ubi Deus iratus vineae suae dixit, «Mandabo nubibus meis ne pluant super eam imbrem",
+  "fonte_url": "https://mlat.uzh.ch/browser?text=21385",
+  "traducao_pt": "Pois entendemos que todos estes gêneros de pregadores são chamados nuvens por aquela profecia em que Deus, irado com a sua vinha, disse: «Mandarei às minhas nuvens que não chovam sobre ela».",
+  "temas": [
+   "pregação",
+   "Palavra de Deus"
+  ],
+  "resumo": "As nuvens que regam a vinha são os pregadores da Palavra.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "agostinho-salmo-is-5-7-e-nos-nao-somos-vinha",
+  "autor": "Santo Agostinho",
+  "autor_id": "Santo Agostinho",
+  "datas": "354–430",
+  "titulo_autor": "bispo de Hipona e doutor da Igreja",
+  "obra": "Comentários aos Salmos (Enarrationes in Psalmos)",
+  "passagem": "sobre Is 5,7",
+  "edicao": "PL 36-37",
+  "capitulo": 5,
+  "trecho": 1,
+  "versiculos": [
+   7
+  ],
+  "lingua": "la",
+  "original": "Ergo, fratres, forte vinea fuit domus Israel, et nos non sumus vinea? Cum timore audiamus quod Judaeis dictum videmus.",
+  "fonte_url": "https://mlat.uzh.ch/browser?text=21385",
+  "traducao_pt": "Então, irmãos, será que a casa de Israel foi vinha e nós não somos vinha? Ouçamos com temor o que vemos dito aos judeus.",
+  "temas": [
+   "exame de consciência"
+  ],
+  "resumo": "O que se diz da vinha de Israel é aviso também para os cristãos.",
+  "relevancia": 3,
   "direitos": "domínio público"
  },
  {
@@ -157,14 +367,40 @@
   "direitos": "domínio público"
  },
  {
+  "id": "ambrosio-nabot-is-5-8-so-tu-excluis-o-companheiro",
+  "autor": "Santo Ambrósio",
+  "autor_id": "Santo Ambrósio",
+  "datas": "c. 340–397",
+  "titulo_autor": "bispo de Milão e doutor da Igreja",
+  "obra": "Sobre Nabot (De Nabuthae)",
+  "passagem": "3, 12, sobre Is 5,8",
+  "edicao": "PL 14, col. 734",
+  "capitulo": 5,
+  "trecho": 2,
+  "versiculos": [
+   8
+  ],
+  "lingua": "la",
+  "original": "Soli enim super terram habitare non possunt. Aves avibus se associant, denique ingentis plerumque agminis volatu coelum obtexitur: pecus pecori adjungitur, pisces piscibus: nec damnum ducunt, sed commercium vivendi, cum plurimum comitatum capessunt, et quoddam munimentum solatio frequentioris societatis affectant. Solus tu, homo, consortem excludis: includis feras; struis habitacula bestiarum, destruis hominum.",
+  "fonte_url": "https://mlat.uzh.ch/browser?text=21360",
+  "traducao_pt": "Pois sozinhos não podem habitar a terra. As aves se juntam às aves, e tantas vezes o céu se cobre com o voo de um bando enorme; o gado se une ao gado, os peixes aos peixes; e não julgam isso perda, mas convívio de vida, quando procuram numerosa companhia e buscam como que uma defesa no conforto de uma sociedade mais frequentada. Só tu, homem, excluis o companheiro: cercas as feras, constróis moradas para os animais e destróis as dos homens.",
+  "temas": [
+   "avareza",
+   "vida comum"
+  ],
+  "resumo": "Até os animais vivem juntos; só o avarento expulsa o seu semelhante.",
+  "relevancia": 3,
+  "direitos": "domínio público"
+ },
+ {
   "id": "gregorio-regra-is-5-8-habitar-sozinhos",
   "autor": "São Gregório Magno",
   "autor_id": "São Gregório Magno",
   "datas": "c. 540–604",
   "titulo_autor": "papa e doutor da Igreja",
-  "obra": "Exposição do Antigo e do Novo Testamento, extraída de São Gregório por Patério (Regra pastoral III, 20)",
-  "passagem": "Patério, Sobre Isaías",
-  "edicao": "PL 79, col. 943-944",
+  "obra": "Regra pastoral (Regula pastoralis)",
+  "passagem": "III, 20 (admoestação 21), sobre Is 5,8",
+  "edicao": "texto em Patério, PL 79, col. 943-944",
   "capitulo": 5,
   "trecho": 2,
   "versiculos": [
@@ -328,9 +564,9 @@
    12
   ],
   "lingua": "grc",
-  "original": "Ὅταν ἴδῃς χορεύοντας, καὶ παίζοντας, καὶ τὰ ᾄσματα τῶν δαιμόνων καταλέγοντας, στέναξον, καὶ δακρύσας ὑπομνήσθητι",
+  "original": "Ὅταν ἴδῃς χορεύοντας, καὶ παίζοντας, καὶ τὰ ᾄσματα τῶν δαιμόνων καταλέγοντας, στέναξον, καὶ δακρύσας ὑπομνήσθητι τοῦ Δαυῒδ λέγοντος· Οὐκ ἔγνωσαν οὐδὲ συνῆκαν, ἐν σκότει διαπορεύονται·",
   "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/",
-  "traducao_pt": "Quando vires gente dançando, divertindo-se e recitando os cantos dos demônios, geme e, chorando, lembra-te",
+  "traducao_pt": "Quando vires gente dançando, divertindo-se e recitando os cantos dos demônios, geme e, chorando, lembra-te de Davi, que diz: «Não souberam nem entenderam, andam nas trevas.»",
   "temas": [
    "festas",
    "compaixão"
@@ -345,9 +581,9 @@
   "autor_id": "São Gregório Magno",
   "datas": "c. 540–604",
   "titulo_autor": "papa e doutor da Igreja",
-  "obra": "Exposição do Antigo e do Novo Testamento, extraída de São Gregório por Patério (Moralia I, 21)",
-  "passagem": "Patério, Sobre Isaías",
-  "edicao": "PL 79, col. 943-944",
+  "obra": "Moralia sobre Jó (Moralia in Iob)",
+  "passagem": "I, 21, 29, sobre Is 5,13",
+  "edicao": "texto em Patério, PL 79, col. 943-944",
   "capitulo": 5,
   "trecho": 2,
   "versiculos": [
@@ -421,9 +657,9 @@
   "autor_id": "São Gregório Magno",
   "datas": "c. 540–604",
   "titulo_autor": "papa e doutor da Igreja",
-  "obra": "Exposição do Antigo e do Novo Testamento, extraída de São Gregório por Patério (Moralia)",
-  "passagem": "Patério, Sobre Isaías",
-  "edicao": "PL 79, col. 943-944",
+  "obra": "Moralia sobre Jó (Moralia in Iob)",
+  "passagem": "XXXIII, sobre Is 5,18",
+  "edicao": "texto em Patério, PL 79, col. 943-944",
   "capitulo": 5,
   "trecho": 2,
   "versiculos": [
@@ -459,7 +695,7 @@
   "lingua": "grc",
   "original": "ἔνδον ἐν τῷ κεκρυμμένῳ τῶν λογισμῶν κριτηρίῳ σπουδάζειν χρὴ τὰς περὶ τοῦ πράγματος κρίσεις ἀπαρατρέπτους ποιεῖσθαι, καὶ τὸν νοῦν τρυτάνῃ ἔχειν προσεοικότα, ἀκλινῶς ἕκαστον τῶν πρακτέων ζυγοστατοῦντα.",
   "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Basilius%20Caesariensis_PG%2029-32/",
-  "traducao_pt": "no tribunal escondido dos pensamentos, é preciso empenhar-se em tornar inflexíveis os julgamentos sobre cada caso, e ter a mente semelhante a uma balança, que pesa sem pender cada coisa a fazer.",
+  "traducao_pt": "No tribunal escondido dos pensamentos, é preciso empenhar-se em tornar inflexíveis os julgamentos sobre cada caso, e ter a mente semelhante a uma balança, que pesa sem pender cada coisa a fazer.",
   "temas": [
    "consciência",
    "juízo reto"
@@ -510,7 +746,7 @@
   "lingua": "la",
   "original": "Qui vobis, inquit, ipsi videmini sapientes esse, qui prudentiam sequimini, non Dei, sed hominum",
   "fonte_url": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs",
-  "traducao_pt": "Vós, diz ele, que a vós mesmos pareceis sábios, que seguis uma prudência que não é a de Deus, mas a dos homens",
+  "traducao_pt": "Vós, diz ele, que a vós mesmos pareceis sábios, que seguis uma prudência que não é a de Deus, mas a dos homens.",
   "temas": [
    "soberba",
    "sabedoria"
@@ -535,9 +771,9 @@
    23
   ],
   "lingua": "grc",
-  "original": "Εἴ τις οὖν τῶν δικαστῶν καὶ κριτῶν εὕροι ἑαυτὸν ἔνοχον ἐν τούτοις, σπουδάσῃ διὰ μετανοίας ἑαυτὸν ἀνέγκλητον ποιῆσαι·",
+  "original": "Εἴ τις οὖν τῶν δικαστῶν καὶ κριτῶν εὕροι ἑαυτὸν ἔνοχον ἐν τούτοις, σπουδάσῃ διὰ μετανοίας ἑαυτὸν ἀνέγκλητον ποιῆσαι",
   "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/",
-  "traducao_pt": "Se, pois, algum dos magistrados e juízes se achar culpado nestas coisas, apresse-se em tornar-se irrepreensível pela penitência;",
+  "traducao_pt": "Se, pois, algum dos magistrados e juízes se achar culpado nestas coisas, apresse-se em tornar-se irrepreensível pela penitência.",
   "temas": [
    "suborno",
    "penitência"
@@ -588,14 +824,40 @@
    26
   ],
   "lingua": "grc",
-  "original": "Μὴ θαυμάσῃς δέ, εἰ περὶ Θεοῦ διαλεγόμενος, οὕτω παχυτάταις κέχρηται λέξεσι· πρὸς γὰρ τὴν ἄνοιαν τῶν ἀκουόντων σχηματίζει τὰ ῥήματα, ἓν βουλόμενος δεῖξαι διὰ πάντων, ὅτι καὶ τῷ Θεῷ ῥᾴδιον τοῦτο",
+  "original": "Μὴ θαυμάσῃς δέ, εἰ περὶ Θεοῦ διαλεγόμενος, οὕτω παχυτάταις κέχρηται λέξεσι· πρὸς γὰρ τὴν ἄνοιαν τῶν ἀκουόντων σχηματίζει τὰ ῥήματα, ἓν βουλόμενος δεῖξαι διὰ πάντων, ὅτι καὶ τῷ Θεῷ ῥᾴδιον τοῦτο καὶ ὅτι πάντως ἀπαντήσονται·",
   "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/In%20Isaiam.pdf",
-  "traducao_pt": "Não te admires se, falando de Deus, ele usa expressões tão grosseiras; pois molda as palavras à pouca compreensão dos ouvintes, querendo mostrar por todas elas uma só coisa: que também para Deus isto é fácil",
+  "traducao_pt": "Não te admires se, falando de Deus, ele usa expressões tão grosseiras; pois molda as palavras à pouca compreensão dos ouvintes, querendo mostrar por todas elas uma só coisa: que também para Deus isto é fácil e que eles virão sem falta.",
   "temas": [
    "linguagem sobre Deus"
   ],
   "resumo": "Deus que assobia aos povos é modo de falar adaptado aos ouvintes, para dizer que tudo lhe é fácil.",
   "relevancia": 3,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "jeronimo-is-5-26-estandarte-da-cruz-nacoes",
+  "autor": "São Jerônimo",
+  "autor_id": "São Jerônimo",
+  "datas": "c. 347–420",
+  "titulo_autor": "presbítero e doutor da Igreja",
+  "obra": "Comentário sobre Isaías (Commentaria in Isaiam)",
+  "passagem": "livro 2, sobre Is 5,26",
+  "edicao": "PL 24, col. 90-91",
+  "capitulo": 5,
+  "trecho": 3,
+  "versiculos": [
+   26
+  ],
+  "lingua": "la",
+  "original": "Legi in cujusdam Commentariis, hoc quod dicitur: Levabit signum in nationibus procul, et sibilabit ad eum de finibus terrae, de vocatione gentium debere intelligi, quod elevato signo Crucis, et depositis oneribus peccatorum, velociter venerint atque crediderint.",
+  "fonte_url": "https://mlat.uzh.ch/browser?text=7170",
+  "traducao_pt": "Li nos comentários de certo autor que aquilo que se diz: «Erguerá um estandarte para as nações ao longe e assobiará para chamá-las dos confins da terra», deve entender-se da vocação dos gentios, os quais, erguido o estandarte da Cruz e depostos os fardos dos pecados, vieram depressa e creram.",
+  "temas": [
+   "Cruz",
+   "vocação das nações"
+  ],
+  "resumo": "Uma leitura antiga, que Jerônimo refere com reserva, vê no estandarte a Cruz que chama as nações.",
+  "relevancia": 2,
   "direitos": "domínio público"
  },
  {

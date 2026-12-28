@@ -1,6 +1,6 @@
 # Isaías 5: antigos-b
 
-24 achados. Versículos sem achado: 9, 10, 17, 19, 25.
+34 achados (com a 2ª leva; a lista abaixo é a da 1ª). Ver FIM2.
 
 - São João Crisóstomo (5,1): A acusação vem em forma de cântico para que o povo a repita e não esqueça os seus pecados.
 - Teodoreto de Ciro (5,1-2): O lagar da vinha prefigura o altar, onde se colhe o vinho da verdadeira videira.

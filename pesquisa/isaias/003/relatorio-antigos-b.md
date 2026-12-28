@@ -1,6 +1,6 @@
 # Isaías 3: antigos-b
 
-18 achados. Versículos sem achado: 2, 3, 5, 12, 13, 20, 21, 22, 25, 26.
+21 achados (com a 2ª leva; a lista abaixo é a da 1ª). Ver FIM2.
 
 - São Jerônimo (3,1): O pão e a água que faltam são, no fundo, o próprio Cristo, pão vivo e fonte de água viva.
 - Teodoreto de Ciro (3,4): «Eu lhes darei meninos por chefes» significa que Deus permite o mau governo, não que o quer.

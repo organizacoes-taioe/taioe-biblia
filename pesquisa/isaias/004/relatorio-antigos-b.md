@@ -1,6 +1,6 @@
 # Isaías 4: antigos-b
 
-16 achados. Versículos sem achado: nenhum.
+18 achados (com a 2ª leva; a lista abaixo é a da 1ª). Ver FIM2.
 
 - São Jerônimo (4,1): No sentido literal, a guerra deixa tão poucos homens que muitas mulheres disputam um só.
 - Orígenes (4,1): As sete mulheres são os sete dons do Espírito, que só em Cristo acham quem lhes tire a vergonha.
