@@ -1,0 +1,49 @@
+{
+ "livro": "isaias",
+ "cap": 7,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Isaías e o rei Acaz", "de": 1},
+  {"id": "2", "titulo": "O sinal do Emanuel", "de": 10},
+  {"id": "3", "titulo": "Naquele dia", "de": 18}
+ ],
+ "texto": [
+  {"s": "Isaías e o rei Acaz"},
+  {"v": 1, "t": "Nos dias de Acaz, filho de Joatão, filho de Ozias, rei de Judá, Rasin, rei da Síria, e Faceia, filho de Romelias, rei de Israel, subiram contra Jerusalém para atacá-la, mas não conseguiram conquistá-la."},
+  {"v": 2, "t": "Anunciaram à casa de Davi: Os arameus acamparam em Efraim. Então o coração do rei e o coração do seu povo se agitaram, como as árvores da floresta se agitam com o vento."},
+  {"v": 3, "t": "O Senhor disse a Isaías: Sai ao encontro de Acaz, tu e o teu filho Sear-Iasub, na extremidade do aqueduto do tanque superior, no caminho do campo do lavandeiro,", "np": 1},
+  {"v": 4, "t": "e dize-lhe: Toma cuidado e fica tranquilo; não tenhas medo, e que o teu coração não desanime por causa destes dois tocos de tições fumegantes, por causa da ira ardente de Rasin, da Síria e do filho de Romelias,"},
+  {"v": 5, "t": "porque a Síria, Efraim e o filho de Romelias tramaram o mal contra ti, dizendo:"},
+  {"v": 6, "t": "Subamos contra Judá, aterrorizemo-lo, conquistemo-lo para nós e ponhamos nele como rei o filho de Tabeel."},
+  {"v": 7, "l": ["Assim diz o Senhor Deus:", "Isso não se realizará,", "não acontecerá!"], "np": 1},
+  {"v": 8, "l": ["Pois a cabeça da Síria é Damasco,", "e a cabeça de Damasco é Rasin;", "dentro de sessenta e cinco anos", "Efraim será destruído e deixará de ser um povo;"]},
+  {"v": 9, "l": ["a cabeça de Efraim é Samaria,", "e a cabeça de Samaria é o filho de Romelias.", "Se não crerdes,", "não vos mantereis firmes."]},
+  {"s": "O sinal do Emanuel"},
+  {"v": 10, "t": "O Senhor falou ainda a Acaz:"},
+  {"v": 11, "t": "Pede um sinal ao Senhor teu Deus, seja nas profundezas da morada dos mortos, seja nas alturas lá em cima."},
+  {"v": 12, "t": "Acaz respondeu: Não pedirei, não quero tentar o Senhor."},
+  {"v": 13, "t": "Então Isaías disse: Ouvi, pois, casa de Davi: não vos basta cansar a paciência dos homens, e quereis cansar também a do meu Deus?", "np": 1},
+  {"v": 14, "t": "Por isso o próprio Senhor vos dará um sinal: Eis que a virgem conceberá e dará à luz um filho, e lhe porá o nome de Emanuel."},
+  {"v": 15, "t": "Ele comerá coalhada e mel, até que saiba rejeitar o mal e escolher o bem.", "np": 1},
+  {"v": 16, "t": "Pois, antes que o menino saiba rejeitar o mal e escolher o bem, ficará abandonada a terra dos dois reis que tu temes."},
+  {"v": 17, "t": "O Senhor fará vir sobre ti, sobre o teu povo e sobre a casa do teu pai dias como não houve desde que Efraim se separou de Judá: o rei da Assíria.", "np": 1},
+  {"s": "Naquele dia"},
+  {"v": 18, "l": ["Naquele dia,", "o Senhor assobiará para as moscas", "que estão nos confins dos rios do Egito", "e para as abelhas que estão na terra da Assíria;"]},
+  {"v": 19, "l": ["elas virão e pousarão todas", "nos vales escarpados", "e nas fendas das rochas,", "em todos os espinheiros", "e em todas as pastagens."]},
+  {"v": 20, "l": ["Naquele dia, o Senhor raspará,", "com uma navalha alugada do outro lado do Rio", "— com o rei da Assíria —,", "a cabeça e os pelos dos pés,", "e cortará também a barba."], "np": 1},
+  {"v": 21, "l": ["Naquele dia,", "cada um criará uma novilha e duas ovelhas;"], "np": 1},
+  {"v": 22, "l": ["e, pela abundância de leite que darão,", "comerá coalhada;", "sim, comerão coalhada e mel", "todos os que ficarem no meio da terra."]},
+  {"v": 23, "l": ["Naquele dia,", "todo lugar onde havia mil videiras,", "que valiam mil moedas de prata,", "ficará coberto de espinhos e sarças."], "np": 1},
+  {"v": 24, "l": ["Ali se entrará com flechas e arco,", "pois toda a terra será espinhos e sarças."]},
+  {"v": 25, "l": ["E em todos os montes que se cultivavam com a enxada", "ninguém entrará,", "por medo dos espinhos e das sarças;", "serão pasto para os bois", "e terreno pisado pelas ovelhas."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "conquistá-la", "texto": "Por volta de 734 antes de Cristo, a Síria e o reino do norte, Israel, quiseram forçar Judá a entrar na sua aliança contra a Assíria.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 3, "apos": "Sear-Iasub", "texto": "O nome significa: um resto voltará.", "origem": "projeto antigo, revista"},
+  {"id": "n03", "v": 8, "apos": "povo", "texto": "Samaria foi tomada pelos assírios em 722 antes de Cristo, e o reino do norte desapareceu.", "origem": "projeto antigo, revista"},
+  {"id": "n04", "v": 14, "apos": "Emanuel", "texto": "Emanuel significa: Deus conosco. O Evangelho de Mateus (1,22-23) vê este sinal cumprido em Jesus, nascido da Virgem Maria.", "origem": "projeto antigo, revista: sem a parte de língua"},
+  {"id": "n05", "v": 20, "apos": "barba", "texto": "Raspar a cabeça, a barba e os pelos do corpo era a humilhação dos prisioneiros de guerra; «os pelos dos pés» é um modo discreto de dizer os do púbis. O Rio é o Eufrates.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}

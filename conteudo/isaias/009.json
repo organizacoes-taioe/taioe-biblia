@@ -1,0 +1,39 @@
+{
+ "livro": "isaias",
+ "cap": 9,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Um menino nasceu para nós", "de": 1},
+  {"id": "2", "titulo": "A mão estendida do Senhor", "de": 7}
+ ],
+ "texto": [
+  {"s": "Um menino nasceu para nós"},
+  {"v": 1, "l": ["O povo que andava nas trevas", "viu uma grande luz;", "sobre os que habitavam na terra da sombra da morte", "uma luz resplandeceu."]},
+  {"v": 2, "l": ["Multiplicaste a nação,", "aumentaste a sua alegria;", "eles se alegram diante de ti", "como se alegram na colheita,", "como exultam quando repartem os despojos."], "np": 1},
+  {"v": 3, "l": ["Pois o jugo que pesava sobre ele,", "a vara sobre os seus ombros", "e o bastão do seu opressor,", "tu os quebraste, como no dia de Madiã."], "np": 1},
+  {"v": 4, "l": ["Pois toda bota que pisava com estrondo", "e todo manto revolvido no sangue", "serão queimados, pasto do fogo."]},
+  {"v": 5, "l": ["Pois um menino nasceu para nós,", "um filho nos foi dado;", "o poder repousa sobre os seus ombros,", "e ele será chamado", "Maravilhoso Conselheiro, Deus forte,", "Pai para sempre, Príncipe da paz."], "np": 1},
+  {"v": 6, "l": ["Grande será o seu domínio,", "e a paz não terá fim", "sobre o trono de Davi e sobre o seu reino,", "para firmá-lo e consolidá-lo", "com o direito e a justiça,", "desde agora e para sempre:", "o zelo do Senhor dos exércitos fará isso."]},
+  {"s": "A mão estendida do Senhor"},
+  {"v": 7, "l": ["O Senhor enviou uma palavra contra Jacó,", "e ela caiu sobre Israel."]},
+  {"v": 8, "l": ["Todo o povo a conhecerá,", "Efraim e os habitantes de Samaria,", "que dizem com orgulho e arrogância no coração:"], "np": 1},
+  {"v": 9, "l": ["Os tijolos caíram,", "mas construiremos com pedras lavradas;", "os sicômoros foram cortados,", "mas os substituiremos por cedros."]},
+  {"v": 10, "l": ["Mas o Senhor levantou contra ele", "os adversários de Rasin", "e incitou os seus inimigos:"], "np": 1},
+  {"v": 11, "l": ["os arameus a oriente", "e os filisteus a ocidente,", "que devoraram Israel a boca cheia.", "Com tudo isso, a sua ira não se aplacou,", "e a sua mão continua estendida."]},
+  {"v": 12, "l": ["Mas o povo não voltou para aquele que o feria,", "e não buscou o Senhor dos exércitos."], "np": 1},
+  {"v": 13, "l": ["Por isso o Senhor cortou de Israel", "a cabeça e a cauda, a palmeira e o junco,", "num só dia:"], "np": 1},
+  {"v": 14, "l": ["o ancião e o homem de prestígio são a cabeça,", "e o profeta que ensina a mentira é a cauda."]},
+  {"v": 15, "l": ["Os que guiam este povo o extraviam,", "e os que são guiados se perdem."]},
+  {"v": 16, "l": ["Por isso o Senhor não se alegrará com os seus jovens", "nem terá compaixão dos seus órfãos", "e das suas viúvas,", "pois todos são ímpios e malvados,", "e toda boca fala insensatez.", "Com tudo isso, a sua ira não se aplacou,", "e a sua mão continua estendida."], "np": 1},
+  {"v": 17, "l": ["Pois a impiedade arde como fogo,", "devora espinhos e sarças,", "incendeia os matagais da floresta,", "e eles sobem em colunas de fumaça."], "np": 1},
+  {"v": 18, "l": ["Pela ira do Senhor dos exércitos", "a terra está em chamas,", "e o povo é como pasto do fogo:", "ninguém poupa o seu irmão."]},
+  {"v": 19, "l": ["Corta-se à direita, e ainda se tem fome;", "come-se à esquerda, e não se fica saciado;", "cada um devora a carne do seu próprio braço:"], "np": 1},
+  {"v": 20, "l": ["Manassés devora Efraim, e Efraim, Manassés,", "e os dois juntos se voltam contra Judá.", "Com tudo isso, a sua ira não se aplacou,", "e a sua mão continua estendida."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "resplandeceu", "texto": "Em outras Bíblias, este versículo é 9,2. A primeira leitura da Missa da noite de Natal é este anúncio (9,1-6).", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 3, "apos": "Madiã", "texto": "A vitória de Gedeão, com trezentos homens, sobre os madianitas (Juízes 7).", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}

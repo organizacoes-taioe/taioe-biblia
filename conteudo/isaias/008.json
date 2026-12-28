@@ -1,0 +1,47 @@
+{
+ "livro": "isaias",
+ "cap": 8,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "O filho do profeta, sinal para o povo", "de": 1},
+  {"id": "2", "titulo": "O Senhor, santuário e pedra de tropeço", "de": 11},
+  {"id": "3", "titulo": "Das trevas à glória", "de": 21}
+ ],
+ "texto": [
+  {"s": "O filho do profeta, sinal para o povo"},
+  {"v": 1, "t": "O Senhor me disse: Toma uma tábua grande e escreve nela com letras comuns: Maher-Salal-Has-Baz."},
+  {"v": 2, "t": "Tomei como testemunhas fiéis o sacerdote Urias e Zacarias, filho de Jeberequias."},
+  {"v": 3, "t": "Depois me uni à profetisa, e ela concebeu e deu à luz um filho. O Senhor me disse: Dá-lhe o nome de Maher-Salal-Has-Baz,", "np": 1},
+  {"v": 4, "t": "pois, antes que o menino saiba dizer meu pai e minha mãe, as riquezas de Damasco e os despojos de Samaria serão levados diante do rei da Assíria."},
+  {"v": 5, "t": "O Senhor me falou ainda:", "np": 1},
+  {"v": 6, "l": ["Porque este povo rejeitou", "as águas de Siloé, que correm mansamente,", "e se alegra por causa de Rasin", "e do filho de Romelias,"], "np": 1},
+  {"v": 7, "l": ["por isso o Senhor fará subir contra eles", "as águas do Rio, poderosas e abundantes", "— o rei da Assíria com toda a sua glória —;", "ele transbordará por todos os seus canais", "e inundará todas as suas margens;"]},
+  {"v": 8, "l": ["invadirá Judá, transbordando e passando,", "e chegará até o pescoço;", "e as suas asas abertas", "cobrirão toda a largura da tua terra, ó Emanuel."]},
+  {"v": 9, "l": ["Enfurecei-vos, povos, e sereis despedaçados;", "escutai, vós todas, terras distantes:", "armai-vos, e sereis despedaçados;", "armai-vos, e sereis despedaçados."], "np": 1},
+  {"v": 10, "l": ["Fazei planos, e eles fracassarão;", "dai ordens, e elas não se cumprirão,", "pois Deus está conosco."]},
+  {"s": "O Senhor, santuário e pedra de tropeço"},
+  {"v": 11, "t": "Pois assim me falou o Senhor, quando a sua mão me dominou e me advertiu para não seguir o caminho deste povo:"},
+  {"v": 12, "l": ["Não chameis conspiração", "a tudo o que este povo chama conspiração;", "não temais o que ele teme", "nem vos assusteis."]},
+  {"v": 13, "l": ["É ao Senhor dos exércitos", "que deveis reconhecer como santo:", "é ele que deveis temer,", "é diante dele que deveis tremer."]},
+  {"v": 14, "l": ["Ele será um santuário,", "mas também uma pedra de tropeço", "e uma rocha de escândalo", "para as duas casas de Israel,", "um laço e uma armadilha", "para os habitantes de Jerusalém."], "np": 1},
+  {"v": 15, "l": ["Muitos tropeçarão neles,", "cairão e se despedaçarão,", "ficarão presos no laço e serão apanhados."]},
+  {"v": 16, "t": "Guarda o testemunho, sela a lei entre os meus discípulos.", "np": 1},
+  {"v": 17, "t": "Esperarei no Senhor, que esconde o seu rosto da casa de Jacó; nele porei a minha esperança."},
+  {"v": 18, "t": "Eis que eu e os filhos que o Senhor me deu somos sinais e presságios em Israel, da parte do Senhor dos exércitos, que habita no monte Sião."},
+  {"v": 19, "t": "E, se vos disserem: Consultai os necromantes e os adivinhos, que sussurram e murmuram; acaso um povo não deve consultar os seus deuses, consultar os mortos em favor dos vivos?", "np": 1},
+  {"v": 20, "t": "À lei e ao testemunho! Se não falarem conforme esta palavra, não haverá aurora para eles."},
+  {"s": "Das trevas à glória"},
+  {"v": 21, "l": ["Ele passará pela terra, oprimido e faminto;", "e, quando tiver fome, se enfurecerá", "e amaldiçoará o seu rei e o seu Deus;", "olhará para o alto"]},
+  {"v": 22, "l": ["e olhará para a terra:", "eis angústia e trevas,", "escuridão opressiva e noite espessa."]},
+  {"v": 23, "l": ["Mas não haverá mais escuridão", "para a terra que estava em angústia.", "No passado, ele humilhou", "a terra de Zabulon e a terra de Neftali;", "no futuro, cobrirá de glória", "o caminho do mar, o outro lado do Jordão,", "a Galileia das nações."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Maher-Salal-Has-Baz", "texto": "O nome significa: rápido saque, pronta pilhagem.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 3, "apos": "profetisa", "texto": "A mulher de Isaías.", "origem": "projeto antigo, revista"},
+  {"id": "n03", "v": 6, "apos": "Siloé", "texto": "O canal que levava a Jerusalém as águas da fonte de Gion, sem força nem ruído, ao contrário do grande rio da Assíria, o Eufrates.", "origem": "projeto antigo, revista: sem a variante"},
+  {"id": "n04", "v": 18, "apos": "presságios", "texto": "Os nomes são mensagens para o povo: Isaías significa «o Senhor salva», e os dos filhos estão em 7,3 e 8,3.", "origem": "projeto antigo, revista"},
+  {"id": "n05", "v": 23, "apos": "nações", "texto": "Em outras Bíblias, este versículo é 9,1. Zabulon e Neftali, no norte, foram as primeiras terras de Israel tomadas pela Assíria, por volta de 732 antes de Cristo.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}

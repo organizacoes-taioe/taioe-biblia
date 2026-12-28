@@ -1,0 +1,33 @@
+{
+ "livro": "isaias",
+ "cap": 6,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "A visão do Senhor no templo", "de": 1},
+  {"id": "2", "titulo": "O envio do profeta", "de": 8}
+ ],
+ "texto": [
+  {"s": "A visão do Senhor no templo"},
+  {"v": 1, "t": "No ano da morte do rei Ozias, vi o Senhor sentado num trono alto e elevado; a orla do seu manto enchia o templo."},
+  {"v": 2, "t": "Serafins estavam de pé acima dele; cada um tinha seis asas: com duas cobria o rosto, com duas cobria os pés e com duas voava."},
+  {"v": 3, "l": ["E clamavam um para o outro:", "Santo, santo, santo é o Senhor dos exércitos;", "toda a terra está cheia da sua glória."]},
+  {"v": 4, "t": "Os batentes das portas estremeceram com a voz dos que clamavam, e o templo se encheu de fumaça.", "np": 1},
+  {"v": 5, "l": ["Então eu disse:", "Ai de mim, estou perdido!", "Pois sou um homem de lábios impuros", "e habito no meio de um povo de lábios impuros,", "e os meus olhos viram o Rei, o Senhor dos exércitos."], "np": 1},
+  {"v": 6, "t": "Um dos serafins voou até mim, trazendo na mão uma brasa que tinha tirado do altar com uma tenaz;", "np": 1},
+  {"v": 7, "l": ["tocou com ela a minha boca e disse:", "Eis que isto tocou os teus lábios:", "a tua culpa foi tirada,", "e o teu pecado, perdoado."]},
+  {"s": "O envio do profeta"},
+  {"v": 8, "t": "Então ouvi a voz do Senhor, que dizia: Quem enviarei? Quem irá por nós? Eu respondi: Eis-me aqui, envia-me."},
+  {"v": 9, "l": ["Ele disse: Vai e dize a este povo:", "Ouvi, ouvi, e não entendais;", "vede, vede, e não compreendais."], "np": 1},
+  {"v": 10, "l": ["Torna insensível o coração deste povo,", "endurece-lhe os ouvidos", "e fecha-lhe os olhos,", "para que não veja com os olhos", "nem ouça com os ouvidos,", "nem entenda com o coração,", "e não se converta e seja curado."]},
+  {"v": 11, "l": ["Eu perguntei: Até quando, Senhor?", "Ele respondeu:", "Até que as cidades fiquem arruinadas,", "sem habitantes,", "as casas sem ninguém,", "e a terra, reduzida a um deserto."], "np": 1},
+  {"v": 12, "l": ["O Senhor levará para longe os homens,", "e será grande o abandono no meio da terra."]},
+  {"v": 13, "l": ["E, se ainda restar nela um décimo,", "também ele será destruído,", "como o terebinto e o carvalho,", "dos quais, depois de cortados, fica o toco.", "O toco é uma semente santa."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Ozias", "texto": "O rei Ozias morreu por volta de 740 antes de Cristo, depois de um longo reinado.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 3, "apos": "exércitos", "texto": "A Missa retoma esta aclamação no «Santo», no começo da Oração Eucarística.", "origem": "projeto antigo, revista"},
+  {"id": "n03", "v": 10, "apos": "povo", "texto": "Nota do tradutor: a ordem exprime o resultado da pregação do profeta: quanto mais ele fala, mais o povo se endurece.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}
