@@ -4,275 +4,201 @@
  "estado": "em revisão",
  "atualizado": "2026-12-28",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "O primeiro cântico do Servo",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "Luz das nações",
-   "de": 5
-  },
-  {
-   "id": "3",
-   "titulo": "Cântico novo",
-   "de": 10
-  },
-  {
-   "id": "4",
-   "titulo": "A cegueira do servo",
-   "de": 18
-  }
+  {"id": "1", "titulo": "O primeiro cântico do Servo", "de": 1},
+  {"id": "2", "titulo": "Luz das nações", "de": 5},
+  {"id": "3", "titulo": "Cântico novo", "de": 10},
+  {"id": "4", "titulo": "A cegueira do servo", "de": 18}
  ],
  "texto": [
-  {
-   "s": "O primeiro cântico do Servo"
-  },
-  {
-   "v": 1,
-   "l": [
-    "Eis o meu servo, que eu sustento,",
-    "o meu escolhido, em quem a minha alma se compraz;",
-    "pus sobre ele o meu espírito:",
-    "ele levará o direito às nações."
-   ]
-  },
-  {
-   "v": 2,
-   "l": [
-    "Não gritará, não levantará a voz,",
-    "não fará ouvir a sua voz nas ruas."
-   ]
-  },
-  {
-   "v": 3,
-   "l": [
-    "Não quebrará a cana rachada",
-    "nem apagará a mecha que ainda fumega;",
-    "com fidelidade levará o direito."
-   ]
-  },
-  {
-   "v": 4,
-   "l": [
-    "Não desanimará nem se deixará abater,",
-    "até estabelecer o direito na terra;",
-    "e as ilhas esperam a sua lei."
-   ]
-  },
-  {
-   "s": "Luz das nações"
-  },
-  {
-   "v": 5,
-   "l": [
-    "Assim diz Deus, o Senhor,",
-    "que criou os céus e os estendeu,",
-    "que firmou a terra e o que ela produz,",
-    "que dá o fôlego ao povo que a habita",
-    "e o espírito aos que andam sobre ela:"
-   ]
-  },
-  {
-   "v": 6,
-   "l": [
-    "Eu, o Senhor, te chamei na justiça",
-    "e te tomei pela mão;",
-    "eu te formei e te constituí",
-    "aliança do povo e luz das nações,"
-   ]
-  },
-  {
-   "v": 7,
-   "l": [
-    "para abrir os olhos dos cegos,",
-    "tirar da prisão os cativos",
-    "e do cárcere os que habitam nas trevas."
-   ]
-  },
-  {
-   "v": 8,
-   "l": [
-    "Eu sou o Senhor, este é o meu nome;",
-    "não darei a outro a minha glória,",
-    "nem aos ídolos o meu louvor."
-   ],
-   "np": 1
-  },
-  {
-   "v": 9,
-   "l": [
-    "As coisas antigas, eis que já aconteceram,",
-    "e agora anuncio coisas novas;",
-    "antes que despontem, eu vos faço ouvi-las."
-   ]
-  },
-  {
-   "s": "Cântico novo"
-  },
-  {
-   "v": 10,
-   "l": [
-    "Cantai ao Senhor um cântico novo,",
-    "o seu louvor desde os confins da terra,",
-    "vós que desceis ao mar e tudo o que ele contém,",
-    "ilhas e seus habitantes."
-   ]
-  },
-  {
-   "v": 11,
-   "l": [
-    "Levantem a voz o deserto e as suas cidades,",
-    "os povoados onde habita Cedar;",
-    "exultem os habitantes de Sela,",
-    "gritem do alto dos montes."
-   ]
-  },
-  {
-   "v": 12,
-   "l": [
-    "Deem glória ao Senhor",
-    "e anunciem o seu louvor nas ilhas."
-   ]
-  },
-  {
-   "v": 13,
-   "l": [
-    "O Senhor sai como um herói,",
-    "como um guerreiro desperta o seu ardor;",
-    "lança o grito de guerra, dá o brado,",
-    "mostra a sua força contra os inimigos."
-   ],
-   "np": 1
-  },
-  {
-   "v": 14,
-   "l": [
-    "Por muito tempo me calei,",
-    "fiquei em silêncio, me contive;",
-    "agora grito como a mulher que dá à luz,",
-    "ofegante e sufocado ao mesmo tempo."
-   ],
-   "np": 1
-  },
-  {
-   "v": 15,
-   "l": [
-    "Devastarei montes e colinas",
-    "e secarei toda a sua vegetação;",
-    "transformarei os rios em ilhas",
-    "e secarei os lagos."
-   ]
-  },
-  {
-   "v": 16,
-   "l": [
-    "Conduzirei os cegos por um caminho que não conhecem",
-    "e os farei andar por veredas que ignoram;",
-    "diante deles transformarei as trevas em luz",
-    "e os terrenos acidentados em planície.",
-    "Estas são as coisas que farei,",
-    "e não os abandonarei."
-   ]
-  },
-  {
-   "v": 17,
-   "l": [
-    "Recuarão, cobertos de vergonha,",
-    "os que confiam nos ídolos,",
-    "os que dizem às imagens de metal fundido:",
-    "Vós sois os nossos deuses."
-   ],
-   "np": 1
-  },
-  {
-   "s": "A cegueira do servo"
-  },
-  {
-   "v": 18,
-   "l": [
-    "Surdos, ouvi!",
-    "Cegos, olhai e vede!"
-   ]
-  },
-  {
-   "v": 19,
-   "l": [
-    "Quem é cego, senão o meu servo?",
-    "Quem é surdo como o mensageiro que envio?",
-    "Quem é cego como o meu aliado,",
-    "cego como o servo do Senhor?"
-   ]
-  },
-  {
-   "v": 20,
-   "l": [
-    "Viste muitas coisas, mas não as guardas;",
-    "tens os ouvidos abertos, mas não ouves."
-   ]
-  },
-  {
-   "v": 21,
-   "l": [
-    "O Senhor quis, por causa da sua justiça,",
-    "engrandecer e glorificar a sua lei."
-   ],
-   "np": 1
-  },
-  {
-   "v": 22,
-   "l": [
-    "Mas este é um povo saqueado e despojado;",
-    "todos estão presos em buracos",
-    "e escondidos em prisões.",
-    "Tornaram-se presa, e não há quem os livre;",
-    "despojo, e ninguém diz: Devolve!"
-   ]
-  },
-  {
-   "v": 23,
-   "l": [
-    "Quem de vós dará ouvidos a isto,",
-    "quem prestará atenção e escutará daqui em diante?"
-   ]
-  },
-  {
-   "v": 24,
-   "l": [
-    "Quem entregou Jacó ao saque",
-    "e Israel aos saqueadores?",
-    "Não foi o Senhor, contra quem pecamos?",
-    "Eles não quiseram andar pelos seus caminhos",
-    "nem ouviram a sua lei."
-   ],
-   "np": 1
-  },
-  {
-   "v": 25,
-   "l": [
-    "Por isso derramou sobre ele o ardor da sua ira",
-    "e a violência da guerra;",
-    "ela o incendiou por todos os lados, mas ele não compreendeu;",
-    "o queimou, mas ele não levou isso a sério."
-   ]
-  }
+  {"s": "O primeiro cântico do Servo"},
+  {"v": 1, "l": ["Eis o meu servo, que eu sustento,", "o meu escolhido, em quem a minha alma se compraz;", "pus sobre ele o meu espírito:", "ele levará o direito às nações."]},
+  {"v": 2, "l": ["Não gritará, não levantará a voz,", "não fará ouvir a sua voz nas ruas."]},
+  {"v": 3, "l": ["Não quebrará a cana rachada", "nem apagará a mecha que ainda fumega;", "com fidelidade levará o direito."]},
+  {"v": 4, "l": ["Não desanimará nem se deixará abater,", "até estabelecer o direito na terra;", "e as ilhas esperam a sua lei."]},
+  {"s": "Luz das nações"},
+  {"v": 5, "l": ["Assim diz Deus, o Senhor,", "que criou os céus e os estendeu,", "que firmou a terra e o que ela produz,", "que dá o fôlego ao povo que a habita", "e o espírito aos que andam sobre ela:"]},
+  {"v": 6, "l": ["Eu, o Senhor, te chamei na justiça", "e te tomei pela mão;", "eu te formei e te constituí", "aliança do povo e luz das nações,"]},
+  {"v": 7, "l": ["para abrir os olhos dos cegos,", "tirar da prisão os cativos", "e do cárcere os que habitam nas trevas."]},
+  {"v": 8, "l": ["Eu sou o Senhor, este é o meu nome;", "não darei a outro a minha glória,", "nem aos ídolos o meu louvor."], "np": 1},
+  {"v": 9, "l": ["As coisas antigas, eis que já aconteceram,", "e agora anuncio coisas novas;", "antes que despontem, eu vos faço ouvi-las."]},
+  {"s": "Cântico novo"},
+  {"v": 10, "l": ["Cantai ao Senhor um cântico novo,", "o seu louvor desde os confins da terra,", "vós que desceis ao mar e tudo o que ele contém,", "ilhas e seus habitantes."]},
+  {"v": 11, "l": ["Levantem a voz o deserto e as suas cidades,", "os povoados onde habita Cedar;", "exultem os habitantes de Sela,", "gritem do alto dos montes."]},
+  {"v": 12, "l": ["Deem glória ao Senhor", "e anunciem o seu louvor nas ilhas."]},
+  {"v": 13, "l": ["O Senhor sai como um herói,", "como um guerreiro desperta o seu ardor;", "lança o grito de guerra, dá o brado,", "mostra a sua força contra os inimigos."], "np": 1},
+  {"v": 14, "l": ["Por muito tempo me calei,", "fiquei em silêncio, me contive;", "agora grito como a mulher que dá à luz,", "ofegante e sufocado ao mesmo tempo."], "np": 1},
+  {"v": 15, "l": ["Devastarei montes e colinas", "e secarei toda a sua vegetação;", "transformarei os rios em ilhas", "e secarei os lagos."]},
+  {"v": 16, "l": ["Conduzirei os cegos por um caminho que não conhecem", "e os farei andar por veredas que ignoram;", "diante deles transformarei as trevas em luz", "e os terrenos acidentados em planície.", "Estas são as coisas que farei,", "e não os abandonarei."]},
+  {"v": 17, "l": ["Recuarão, cobertos de vergonha,", "os que confiam nos ídolos,", "os que dizem às imagens de metal fundido:", "Vós sois os nossos deuses."], "np": 1},
+  {"s": "A cegueira do servo"},
+  {"v": 18, "l": ["Surdos, ouvi!", "Cegos, olhai e vede!"]},
+  {"v": 19, "l": ["Quem é cego, senão o meu servo?", "Quem é surdo como o mensageiro que envio?", "Quem é cego como o meu aliado,", "cego como o servo do Senhor?"]},
+  {"v": 20, "l": ["Viste muitas coisas, mas não as guardas;", "tens os ouvidos abertos, mas não ouves."]},
+  {"v": 21, "l": ["O Senhor quis, por causa da sua justiça,", "engrandecer e glorificar a sua lei."], "np": 1},
+  {"v": 22, "l": ["Mas este é um povo saqueado e despojado;", "todos estão presos em buracos", "e escondidos em prisões.", "Tornaram-se presa, e não há quem os livre;", "despojo, e ninguém diz: Devolve!"]},
+  {"v": 23, "l": ["Quem de vós dará ouvidos a isto,", "quem prestará atenção e escutará daqui em diante?"]},
+  {"v": 24, "l": ["Quem entregou Jacó ao saque", "e Israel aos saqueadores?", "Não foi o Senhor, contra quem pecamos?", "Eles não quiseram andar pelos seus caminhos", "nem ouviram a sua lei."], "np": 1},
+  {"v": 25, "l": ["Por isso derramou sobre ele o ardor da sua ira", "e a violência da guerra;", "ela o incendiou por todos os lados, mas ele não compreendeu;", "o queimou, mas ele não levou isso a sério."]}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "apos": "o meu servo",
-   "texto": "É o primeiro dos quatro cânticos do Servo do Senhor (42,1-4; 49,1-6; 50,4-9; 52,13–53,12). O Evangelho de Mateus aplica este a Jesus (12,18-21).",
-   "origem": "projeto antigo, revista"
-  },
-  {
-   "id": "n02",
-   "v": 19,
-   "apos": "o meu servo",
-   "texto": "O servo é aqui o povo de Israel, cego e surdo diante da ação de Deus.",
-   "origem": "projeto antigo, revista"
-  }
+  {"id": "n01", "v": 1, "apos": "o meu servo", "texto": "É o primeiro dos quatro cânticos do Servo do Senhor (42,1-4; 49,1-6; 50,4-9; 52,13–53,12). O Evangelho de Mateus aplica este a Jesus (12,18-21).", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 19, "apos": "o meu servo", "texto": "O servo é aqui o povo de Israel, cego e surdo diante da ação de Deus.", "origem": "projeto antigo, revista"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "meu-servo",
+     "titulo": "«Eis o meu servo»: o Filho amado que recebe o Espírito como homem",
+     "versiculos": [1],
+     "itens": [
+      {"id": "teodoreto-isaias-42-1-espirito-dado-ao-homem", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 42,1 (ed. A. Möhle, 1932 (texto digital))", "texto": "Ele o chama «servo» (ou «escravo», segundo os outros tradutores) quanto à natureza humana […]. Assim também recebe o Espírito Santíssimo, não enquanto Deus, pois de nada carece, mas enquanto homem, para se tornar modelo dos que creem nele.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Παῖδα δὲ αὐτὸν καλεῖ ἢ «δοῦλον» κατὰ τοὺς Ἄλλους Ἑρμηνευτὰς κατὰ τὸ ἀνθρώπειον· κατὰ τοῦτο γὰρ αὐτὸν καὶ Ἰακὼβ καὶ Ἰσραὴλ ὀνομάζει ὡς ἐξ Ἰακὼβ τοῦ καὶ Ἰσραὴλ κατὰ σάρκα βλαστήσαντα. Οὕτω καὶ τὸ πανάγιον δέχεται πνεῦμα οὐχ ὡς θεός, ἀνενδεὴς γάρ, ἀλλ' ὡς ἄνθρωπος, ἵνα τύπος γένηται τῶν εἰς αὐτὸν πεπιστευκότων."},
+      {"id": "jeronimo-carta-121-alma-que-se-compraz", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Carta a Algásia (Epistula 121)", "passagem": "Ep. 121, 2 (PL 22)", "texto": "Este é o Filho muito amado, no qual a alma de Deus se compraz: não que Deus tenha alma, mas porque na alma se mostra todo o afeto de Deus.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.Episto32", "original": "Hic est filius amantissimus, in quo sibi complacuit anima Dei: non quod Deus animam habeat; sed quod in anima omnis Dei monstretur affectus."},
+      {"id": "cassiodoro-salmo-35-42-1-forma-de-servo", "autor": "Cassiodoro", "sobre": "senador romano e monge (c. 485–c. 580), fundador do mosteiro de Vivário", "obra": "Exposição dos Salmos (Expositio Psalmorum)", "passagem": "sobre o Sl 35, título; Is 42,1 (PL 70)", "texto": "E «ao servo do Senhor» se diz dele, que, tomando a forma de servo, se fez obediente até a morte, como diz dele o profeta Isaías: «Eis o meu servo, eu o sustentarei».", "link": "https://mlat.uzh.ch/browser/cps_2.CasViv.ExInPs", "original": "Et servo Domini de ipso dicitur qui formam servi accipiens, factus est obediens usque ad mortem; sicut Isaias propheta de ipso dicit: Ecce servus meus, suscipiam eum"},
+      {"id": "francisco-ramos-2020-is-42-1-servo-sustentado", "autor": "Papa Francisco", "sobre": "papa (1936–2025)", "obra": "Homilia do Domingo de Ramos, 5 de abril de 2020", "passagem": "sobre Is 42,1 (vatican.va (português))", "texto": "E o Pai sustentou o serviço de Jesus: não desbaratou o mal que se abatia sobre ele, mas amparou o seu sofrimento, para que o nosso mal fosse vencido só com o bem, para que fosse atravessado até o fim pelo amor.", "link": "https://www.vatican.va/content/francesco/it/homilies/2020/documents/papa-francesco_20200405_omelia-palme.html", "original": "E il Padre ha sostenuto il servizio di Gesù: non ha sbaragliato il male che si abbatteva su di Lui, ma ha sorretto la sua sofferenza, perché il nostro male fosse vinto solo con il bene, perché fosse attraversato fino in fondo dall’amore."}
+     ]
+    },
+    {
+     "id": "mansidao",
+     "titulo": "«Não gritará»: a vinda sem ruído e a mansidão de Cristo",
+     "versiculos": [2],
+     "itens": [
+      {"id": "cirilo-isaias-42-2-veio-sem-ruido", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentarius in Isaiam prophetam)", "passagem": "sobre Is 42,2-3 (PG 70, col. 852–853)", "texto": "Pois o Salvador e Senhor de todos veio ao mundo com grande abaixamento e sem ostentação, como que sem ruído e sem fazer mal a ninguém; mas no silêncio e na serenidade, a ponto de não quebrar a cana rachada nem apagar a mecha que fumega, isto é, de não pôr um pé que fira nem sequer nos mais insignificantes e nos que estão muito habituados a suportar tudo.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20Isaiam%20prophetam.pdf", "original": "Ἐπεδήμησε γὰρ ὁ τῶν ὅλων Σωτὴρ καὶ Κύριος ἐν ὑφέσει πολλῇ καὶ ἀφιλοκομπίᾳ, καὶ οἷον ἀψοφητὶ, καὶ ἀδικῶν οὐδένα· ἀλλ' ἐν σιγῇ τε, καὶ ἠρεμίᾳ, ὥστε καὶ συντεθλασμένον μὴ συντρῖψαι κάλαμον, μήτε μὴν λῖνον τυφόμενον σβέσειν, τοῦτ' ἔστι, μήτε τοῖς ἄγαν εὐτελεστάτοις καὶ εὐτολμότατα λίαν ὑπομένειν εἰωθόσι τὸ βλάβος ἐπαφεῖναι πόδα."},
+      {"id": "ambrosio-salmo-118-silencio-dos-prazeres", "autor": "Santo Ambrósio", "sobre": "bispo de Milão (c. 340–397), Doutor da Igreja", "obra": "Exposição do Salmo 118 (Expositio in psalmum David CXVIII)", "passagem": "sobre o Sl 118,9 (PL 15, col. 1475)", "texto": "Por isso, talvez também aquela palavra sobre o Senhor: «Não gritará, nem contenderá, nem alguém ouvirá a sua voz nas praças», possamos entendê-la não só do silêncio na própria defesa, do desprezo pela absolvição e da paciência na Paixão, mas também do refreamento de todos os prazeres do corpo.", "link": "https://mlat.uzh.ch/browser/cps_2.AmbMed.ExInPsD1", "original": "Unde fortasse et illud Dominicum: Non clamabit, neque contendet, neque audiet quisquam in plateis vocem ejus, non solum ad defensionis silentium, absolutionisque contemptum, et tolerantiam passionis, sed etiam ad compressiones omnium accipere possumus corporalium voluptatum."},
+      {"id": "granada-simbolo-is-42-2-mansidao-adultera", "autor": "Frei Luís de Granada", "sobre": "dominicano espanhol (1504–1588), pregador e escritor espiritual; venerável", "obra": "Introdução do Símbolo da Fé (Introducción del Símbolo de la Fe)", "passagem": "sobre Is 42,1-3 (Obras, ed. Cuervo, t. 9)", "texto": "Qual não foi aquela mansidão que ele guardou em toda a vida, da qual disse o mesmo Senhor por Isaías: «Eis aqui o meu servo, o escolhido que escolhi, em quem pus o meu espírito». […] O que ele mostrou bem às claras com a mulher adúltera, pois não quis condenar aquela que todos condenavam.", "link": "https://archive.org/details/obrascue09luisuoft", "original": "¡Cuál fué aquella mansedumbre que guardó en toda la vida, de la cual dijo el mismo Señor por Esaías (4): Veis aquí mi siervo, el escogido que yo escogí, en quien puse mi espíritu. [...] Lo cual mostró él muy á la clara con la mujer adúltera, pues no quiso condenar á la que todos condenaban"},
+      {"id": "francisco-angelus-2020-01-12-is-42-2-mansidao", "autor": "Papa Francisco", "sobre": "papa (1936–2025)", "obra": "Angelus na festa do Batismo do Senhor, 12 de janeiro de 2020", "passagem": "sobre Is 42,2-3 (vatican.va)", "texto": "Também o profeta Isaías anuncia a justiça do Servo de Deus, que realiza a sua missão no mundo com um estilo contrário ao espírito mundano: «Não gritará nem levantará o tom, não fará ouvir na praça a sua voz, não quebrará uma cana rachada, não apagará um pavio de chama fraca». É a atitude da mansidão (é isto que Jesus nos ensina com a sua humildade, a mansidão), a atitude da simplicidade, do respeito, da moderação e do escondimento, pedida ainda hoje aos discípulos do Senhor.", "link": "https://www.vatican.va/content/francesco/it/angelus/2020/documents/papa-francesco_angelus_20200112.html", "original": "Anche il profeta Isaia annuncia la giustizia del Servo di Dio, che realizza la sua missione nel mondo con uno stile contrario allo spirito mondano: «Non griderà né alzerà il tono, non farà udire in piazza la sua voce, non spezzerà una canna incrinata, non spegnerà uno stoppino dalla fiamma smorta» (42,2-3). È l’atteggiamento della mitezza – è questo che ci insegna Gesù con la sua umiltà, la mitezza –, l’atteggiamento della semplicità, del rispetto, della moderazione e del nascondimento, richiesto anche oggi ai discepoli del Signore."}
+     ]
+    },
+    {
+     "id": "cana-e-mecha",
+     "titulo": "A cana rachada e a mecha que fumega: a paciência com os fracos",
+     "versiculos": [3],
+     "itens": [
+      {"id": "jeronimo-isaias-42-3-cana-rachada-perdao", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 42,3 (PL 24, livro XII)", "texto": "«Não quebrará a cana rachada», ou esmagada. Pois ele será brando para com todos e dará o perdão aos pecadores, dizendo à mulher: «Tem confiança, filha, os teus pecados te são perdoados».", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Calamum quassatum, sive confractum non conteret. Cunctis enim placabilis erit, et veniam dabit peccatoribus, dicens ad mulierem: Confide, filia, dimittuntur tibi peccata."},
+      {"id": "teodoreto-isaias-42-3-podia-quebrar-e-suportou", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 42,2-3 (ed. A. Möhle, 1932 (texto digital))", "texto": "Assim, ao receber a bofetada, disse ao que lhe batera: «Se falei mal, dá testemunho do mal; mas, se falei bem, por que me bates?». E, podendo consumir com raios os que se enfureciam contra ele, quebrá-los como uma cana já rachada e apagá-los como uma mecha que fumega, suportou o seu furor.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Οὕτω δεξάμενος τὴν ἐπὶ κόρρης πληγὴν ἔφη τῷ παίσαντι· «Ἑταῖρε, εἰ μὲν κακῶς ἐλάλησα, μαρτύρησον περὶ τοῦ κακοῦ· εἰ δὲ καλῶς, τί με δέρεις;» Καὶ δυνάμενος σκηπτοῖς ἀναλῶσαι τοὺς κατ' αὐτοῦ λυττῶντας καὶ οἷόν τινα κάλαμον συντεθλασμένον συντρῖψαι καὶ καθάπερ λίνον καπνιζόμενον σβέσαι, τῆς ἐκείνων μανίας ἠνέσχετο·"},
+      {"id": "bernardo-cantico-25-cana-nao-irritar", "autor": "São Bernardo de Claraval", "sobre": "abade cisterciense (1090–1153), Doutor da Igreja", "obra": "Sermões sobre o Cântico dos Cânticos (Sermones in Cantica canticorum)", "passagem": "sermão 25 (PL 183)", "texto": "Na verdade, a esposa aprendera do profeta, ou antes, da própria unção que ensina a suavidade, que não se deve quebrar a cana rachada nem apagar a mecha que fumega. Por isso julgou que não devia irritar mais as que já estavam bastante agitadas, nem acrescentar nada ao aguilhão da inveja que as atormentava. Antes, procurou ser pacífica com os que odeiam a paz.", "link": "https://mlat.uzh.ch/browser/cps_2.BerCla.SeInCaC", "original": "Sane didicerat a propheta, imo ab ipsa unctione quae docet suavitatem, calamum quassatum non conterendum, et linum fumigans non exstinguendum. Propterea non putavit amplius irritandas satis commotas per sed nec quidquam addendum stimulis invidiae, qua torquebantur. Magis autem cum his qui oderunt pacem, studuit esse pacifica"},
+      {"id": "montfort-sagesse-eternelle-is-42-3-cana", "autor": "São Luís Maria Grignion de Montfort", "sobre": "presbítero (1673–1716), missionário na França, fundador da Companhia de Maria", "obra": "O amor da Sabedoria eterna (L’Amour de la Sagesse éternelle)", "passagem": "n. 119, sobre Is 42,3 (montfort.org (Œuvres))", "texto": "Os Profetas, a quem de antemão foi mostrada esta Sabedoria encarnada, chamam-na uma ovelha e um cordeiro em doçura: «Agnus mansuetus». Predizem que, por causa da sua doçura, ela não acabará de quebrar um caniço meio partido, nem apagará de todo uma mecha que ainda fumega: «Calamum quassatum non conteret, et linum fumigans non extinguet», Isaías 42. Quer dizer que ela terá tanta doçura que, quando um pobre pecador estiver meio despedaçado, cego e perdido pelos seus pecados, e como que com um pé no inferno, ela não o perderá de todo, a não ser que ele a obrigue a isso.", "link": "https://www.montfort.org/content/uploads/pdf/PDF_FR_25_1.pdf", "original": "Les Prophètes, à qui par avance cette Sagesse incarnée a été montrée, la nomment une brebis et un agneau en douceur: Agnus mansuetus. [...] Ils prédisent qu'à cause de sa douceur, elle n'achèvera pas de rompre un roseau à demi rompu, ni d'éteindre tout à fait une mèche encore fumante: Calamum quassatum non conteret, et linum fumigans non extinguet, Isai. 42. C'est-à-dire qu'elle aura tant de douceur, que, quand un pauvre pécheur serait à demi brisé, aveuglé et perdu par ses péchés, et comme un pied dans l'enfer, elle ne le perdra pas tout à fait, à moins qu'il ne l'y contraigne."}
+     ]
+    },
+    {
+     "id": "nao-desanimara",
+     "titulo": "«Não desanimará»: a serenidade e a vitória do Servo",
+     "versiculos": [4],
+     "itens": [
+      {"id": "cirilo-isaias-42-4-nao-quebrado-pela-morte", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentarius in Isaiam prophetam)", "passagem": "sobre Is 42,4 (PG 70, col. 853)", "texto": "Contudo, ele resplandeceu como luz e não se quebrou, isto é, não foi vencido pela corrupção, nem prevaleceu a loucura dos que o traíram. Pois a morte foi desfeita, ele reviveu como convém a Deus, calcou os inimigos, e o seu padecimento tornou-se fonte de salvação para os que vivem em toda a terra debaixo do céu.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20Isaiam%20prophetam.pdf", "original": "Πλὴν ἀνέλαμψεν ὡς φῶς, καὶ οὐ συνεθραύσθη, τοῦτ' ἔστιν, οὐ νενίκηται τῇ φθορᾷ, οὐ κεκράτηκεν ἡ τῶν ἐπιβουλευθέντων ἀπόνοια. Λέλυται γὰρ ὁ θάνατος, καὶ ἀνεβίω θεοπρεπῶς, καὶ πεπάτηκεν ἐχθροὺς, καὶ γέγονε τοῖς κατὰ πᾶσαν τὴν ὑπ' οὐρανὸν σωτηρίας ἀφορμὴ τὸ παθεῖν αὐτόν."},
+      {"id": "tomas-exp-is-42-4-alegria-cristo", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Exposição sobre Isaías (Expositio super Isaiam ad litteram)", "passagem": "sobre Is 42,4 (ed. Leonina, t. 28 (texto do Corpus Thomisticum))", "texto": "«Não será triste» no coração, nem «turbulento» no rosto: foi sempre alegre e prazenteiro, guardando a igualdade de ânimo, embora na parte sensível houvesse um começo de tristeza, não por necessidade, mas por vontade.", "link": "https://www.corpusthomisticum.org/cis40.html", "original": "non erit tristis, in corde; turbulentus, in facie: semper hilaris jucundusque fuit, aequalitatem mentis servans, etsi quantum ad partem sensibilem fuerit propassio tristitiae, non quidem necessitatis, sed voluntatis"}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "folego-e-espirito",
+     "titulo": "O fôlego dado a todos e o Espírito dado aos que se elevam",
+     "versiculos": [5],
+     "itens": [
+      {"id": "ireneu-heresias-5-12-folego-e-espirito", "autor": "Santo Ireneu de Lião", "sobre": "bispo de Lyon (c. 130–c. 202), mártir, Doutor da Igreja", "obra": "Contra as heresias (Adversus haereses)", "passagem": "livro V, 12,2 (PG 7)", "texto": "E por isso Isaías diz: «Assim diz o Senhor, que fez o céu e o firmou, que consolidou a terra e o que nela há, que dá o sopro ao povo que está sobre ela e o Espírito aos que a pisam». Diz que o sopro foi dado em comum a todo o povo que está sobre a terra, mas o Espírito, de modo próprio, aos que calcam aos pés os desejos terrenos.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Irenaeus_PG%2007/Adversus%20haereses%20(liber%205).pdf", "original": "Καὶ διὰ τοῦτο Ἠσαΐας φησίν· «Οὕτω λέγει Κύριος ὁ ποιήσας τὸν οὐρανὸν καὶ στερεώσας αὐτόν, ὁ πήξας τὴν γῆν καὶ τὰ ἐν αὐτῇ, καὶ διδοὺς πνοὴν τῷ λαῷ τῷ ἐπ' αὐτῆς καὶ Πνεῦμα τοῖς πατοῦσιν αὐτήν», τὴν μὲν πνοὴν κοινῶς παντὶ τῷ ἐπὶ τῆς γῆς λαῷ φήσας δεδόσθαι, τὸ δὲ Πνεῦμα ἰδίως τοῖς καταπατοῦσι τὰς γεώδεις ἐπιθυμίας."},
+      {"id": "granada-simbolo-is-42-5-folego-por-um-fio", "autor": "Frei Luís de Granada", "sobre": "dominicano espanhol (1504–1588), pregador e escritor espiritual; venerável", "obra": "Introdução do Símbolo da Fé (Introducción del Símbolo de la Fe)", "passagem": "sobre Is 42,5 (Obras, ed. Cuervo, t. 5)", "texto": "Nele vivemos, nos movemos e somos, e a nossa vida está suspensa como que por um fiozinho da sua só vontade. Isso significou ele por Isaías, quando disse que era ele quem dava força para respirar aos homens que moram na terra, significando com isso que é ele quem está sempre a sustentar-nos e conservar-nos, o que é como estar sempre a criar-nos, fazendo sempre o que uma vez fez, e provendo-nos, para essa conservação, de todos os regalos e benefícios da sua providência.", "link": "https://archive.org/details/obrascue05luisuoft", "original": "en él vivimos, y nos movemos, y somos, y que nuestra vida está colgada como de un hilico de sola su voluntad. Lo cual significó él por Esaías, cuando dijo (2) que él era el que daba virtud para respirar á los hombres que moran en la tierra, significando por esto que él es el que nos está siempre sosteniendo y conservando, que es como estar siempre criándonos, haciendo siempre lo que una vez hizo, y proveyéndonos para esta conservación de todos los regalos y beneficios de su providencia"}
+     ]
+    },
+    {
+     "id": "luz-das-nacoes",
+     "titulo": "«Luz das nações»: a nova aliança que chega a todos os povos",
+     "versiculos": [6],
+     "itens": [
+      {"id": "cirilo-isaias-42-6-luz-de-luz", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentarius in Isaiam prophetam)", "passagem": "sobre Is 42,6-7 (PG 70, col. 856)", "texto": "Pois o Verbo unigênito de Deus veio a este mundo com a carne, e aos da raça, isto é, do sangue de Israel (pois deles apareceu, nascido segundo a carne de uma mulher), deu a nova aliança, há muito anunciada pela voz dos profetas. E tornou-se também luz para as nações.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20Isaiam%20prophetam.pdf", "original": "Ἀφίκετο γὰρ ὁ μονογενὴς τοῦ Θεοῦ Λόγος εἰς τόνδε τὸν κόσμον μετὰ σαρκὸς, καὶ τοῖς ἐκ γένους, τοῦτ' ἔστι, ἐξ αἵματος Ἰσραήλ· ἐξ αὐτῶν γὰρ πέφηνεν τὸ κατὰ σάρκα γεννηθεὶς ἐκ γυναικός· τὴν καινὴν δέδωκε διαθήκην, τὴν πάλαι προηγγελμένην διὰ φωνῆς προφητῶν. Γέγονε δὲ καὶ τοῖς ἔθνεσι φῶς."},
+      {"id": "barnabe-14-luz-das-nacoes-resgatados", "autor": "Epístola de Barnabé", "sobre": "escrito cristão antigo (c. 130), entre os Padres Apostólicos", "obra": "Epístola de Barnabé", "passagem": "14,7 (PG 2)", "texto": "Diz, pois, o profeta: «Eu, o Senhor, teu Deus, te chamei na justiça, e te tomarei pela mão e te fortalecerei; e te constituí aliança da raça, luz das nações, para abrir os olhos dos cegos, tirar das cadeias os presos e do cárcere os que estão sentados nas trevas». Reconhecei, pois, de onde fomos resgatados.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Barnabas_PG%2002/Barnabae%20epistula.pdf", "original": "Λέγει οὖν ὁ προφήτης· «Ἐγὼ κύριος ὁ θεός σου ἐκάλεσά σε ἐν δικαιοσύνῃ καὶ κρατήσω τῆς χειρός σου καὶ ἰσχύσω σε, καὶ ἔδωκά σε εἰς διαθήκην γένους, εἰς φῶς ἐθνῶν, ἀνοῖξαι ὀφθαλμοὺς τυφλῶν καὶ ἐξαγαγεῖν ἐκ δεσμῶν πεπεδημένους καὶ ἐξ οἴκου φυλακῆς καθημένους ἐν σκότει.» Γινώσκετε οὖν πόθεν ἐλυτρώθημεν."}
+     ]
+    },
+    {
+     "id": "cativos",
+     "titulo": "«Tirar da prisão os cativos»: Cristo que solta do pecado e da morte",
+     "versiculos": [7],
+     "itens": [
+      {"id": "jeronimo-isaias-42-7-cordas-dos-pecados", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 42,6-7 (PL 24, livro XII)", "texto": "«Para que tirasses o preso da sua cela»: pois cada um está amarrado pelas cordas dos seus pecados. E no Evangelho o Senhor soltou aquele que Satanás tinha amarrado. «Do cárcere os que estavam sentados nas trevas»: os que viviam na noite e na névoa do erro.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Et educeres de conclusione vinctum; funibus enim peccatorum suorum unusquisque constringitur. Et in Evangelio quem Satanas vinxerat, solvit Dominus. De domo carceris sedentes in tenebris, qui in erroris nocte et caligine versabantur."},
+      {"id": "cirilo-isaias-42-7-pregou-aos-mortos", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentarius in Isaiam prophetam)", "passagem": "sobre Is 42,7 (PG 70, col. 856)", "texto": "E que Cristo foi também pregar aos espíritos que estavam na mansão dos mortos, apareceu aos encarcerados na prisão e libertou a todos das cadeias, da coação, do castigo e da condenação, ele o anunciou de antemão ao dizer: «para tirar da prisão».", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20Isaiam%20prophetam.pdf", "original": "Ὅτι δὲ καὶ τοῖς ἐν ᾅδου πνεύμασι πορευθεὶς ἐκήρυξε, καὶ τοῖς καθειργμένοις ἐν οἴκῳ φυλακῆς ἐπεφάνη Χριστὸς, καὶ πάντας ἀνῆκε δεσμῶν, καὶ ἀνάγκης, καὶ ποινῆς, καὶ δίκης, προαπέφηνεν εἰπὼν, ἐξαγαγεῖν ἐκ δεσμῶν"}
+     ]
+    },
+    {
+     "id": "minha-gloria",
+     "titulo": "«Não darei a outro a minha glória»: a glória que é só de Deus",
+     "versiculos": [8],
+     "itens": [
+      {"id": "jeronimo-isaias-42-8-nao-darei-a-outro-nao-exclui-filho", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 42,8 (PL 24, livro XII)", "texto": "Pois ele não disse: «A ninguém darei a minha glória», o que excluiria também o Filho; mas: «Não darei a outro a minha glória», a outro que não a ti, a quem a dei e a quem a hei de dar.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Neque enim dixit: Gloriam meam nulli dabo, quod si dixisset, exclusisset et Filium, sed gloriam meam alteri non dabo, praeter te, cui dedi, cui daturus sum."},
+      {"id": "tomas-super-rom-11-is-42-8-gloria", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário à Carta aos Romanos (Super Romanos)", "passagem": "cap. 11, lição 5, sobre Is 42,8 (texto do Corpus Thomisticum)", "texto": "Diz-se ao homem em 1Cor 4,7: «Se o recebeste, por que te glorias como se não o tivesses recebido?» E, porque isso é próprio de Deus, diz-se em Isaías 42,8: «Não darei a outro a minha glória.»", "link": "https://www.corpusthomisticum.org/cro05.html", "original": "dicitur homini I Cor. IV, 7: si accepisti, quid gloriaris, quasi non acceperis? Et quia hoc est proprium Dei dicitur Is. XLII, 8: gloriam meam alteri non dabo."},
+      {"id": "granada-simbolo-is-42-8-gloria-do-redentor", "autor": "Frei Luís de Granada", "sobre": "dominicano espanhol (1504–1588), pregador e escritor espiritual; venerável", "obra": "Introdução do Símbolo da Fé (Introducción del Símbolo de la Fe)", "passagem": "sobre Is 42,8 (Obras, ed. Cuervo, t. 7)", "texto": "Pois não era razoável que o Senhor de todos tirasse de si essa glória e a desse à sua criatura, já que ele diz pelo seu Profeta que só ele é Deus e que a ninguém há de dar a sua honra. Portanto, aquele que foi o nosso criador quis também ser o nosso redentor, para que toda essa glória fosse sua, e assim fosse seu todo o nosso amor.", "link": "https://archive.org/details/obrascue07luisuoft", "original": "Pues no era razón que el común Señor quitase esta gloria de sí, y la diese á su criatura, pues él dice por su Profeta que él solo es Dios, y que á nadie ha de dar su honra (2). Por tanto el que fué nuestro criador, quiso también ser nuestro redemptor, para que toda esta gloria fuese suya, y así lo fuese todo nuestro amor."}
+     ]
+    }
+   ]
+  },
+  "3": {
+   "temas": [
+    {
+     "id": "cantico-novo",
+     "titulo": "O cântico novo que vem dos confins da terra",
+     "versiculos": [10, 11],
+     "itens": [
+      {"id": "cirilo-isaias-42-10-canto-novo-nova-criacao", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentarius in Isaiam prophetam)", "passagem": "sobre Is 42,10 (PG 70, col. 857–860)", "texto": "Novo é o hino, e condiz com a novidade dos acontecimentos. Pois «se alguém está em Cristo, é uma nova criatura», como está escrito, e «as coisas antigas passaram; todas se tornaram novas».", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20Isaiam%20prophetam.pdf", "original": "Καινὸς ὁ ὕμνος, καὶ τῇ τῶν πραγμάτων καινότητι πρέπων. Εἴ τις γὰρ ἐν Χριστῷ, καινὴ κτίσις, κατὰ τὸ γεγραμμένον, καὶ τὰ ἀρχαῖα παρῆλθε, γέγονε δὲ τὰ πάντα καινά."},
+      {"id": "agostinho-questoes-evangelhos-42-10-canto-do-filho", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Questões sobre os Evangelhos (Quaestiones Evangeliorum)", "passagem": "livro II, 33, sobre Lc 15; Is 42,10 (PL 35)", "texto": "O teu irmão estava nos confins da terra. Mas daí vem maior a exultação dos que cantam ao Senhor um cântico novo, porque o seu louvor vem dos confins da terra.", "link": "https://mlat.uzh.ch/browser/cps_2.AugHip.QuaEva", "original": "In extremis enim terrae fuit frater tuus. Sed inde major exsultatio cantantium Domino canticum novum, quia laus ejus ab extremis terrae"},
+      {"id": "eusebio-isaias-42-11-igrejas-em-petra", "autor": "Eusébio de Cesareia", "sobre": "bispo de Cesareia (c. 263–339), o primeiro historiador da Igreja; escritor eclesiástico, não canonizado", "obra": "Comentário sobre Isaías (Commentarius in Isaiam)", "passagem": "sobre Is 42,11 (ed. J. Ziegler, GCS, 1975 (texto digital))", "texto": "A verdade destas palavras foi confirmada pelo que de fato aconteceu: há Igrejas de Cristo estabelecidas, em nossos próprios dias, até na cidade de Petra, no seu território e nos desertos dos sarracenos.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Eusebius%20Caesariensis_PG%2019-24/Commentarius%20in%20Isaiam.pdf", "original": "τούτων δὲ τῶν λόγων τὴν ἀλήθειαν ἡ διὰ τῶν πραγμάτων ἔκβασις ἐπιστώσατο ἐκκλησιῶν Χριστοῦ καὶ ἐπ' αὐτῆς τῆς Πετραίων πόλεως, κατά τε τὴν χώραν αὐτῆς καὶ ἐν ταῖς ἐρήμοις τῶν Σαρακηνῶν καθ' ἡμᾶς αὐτοὺς ἱδρυμένων."},
+      {"id": "joao-paulo-ii-audiencia-2003-04-02-is-42-10-cantico-novo", "autor": "São João Paulo II", "sobre": "papa (1920–2005)", "obra": "Audiência geral de 2 de abril de 2003", "passagem": "sobre Is 42,10 (vatican.va (texto português))", "texto": "A «novidade» tem muitas vezes, na Bíblia, o sabor de uma realidade perfeita e definitiva. É quase o sinal do surgir de uma era de plenitude da salvação, que sela a história atribulada da humanidade.", "link": "https://www.vatican.va/content/john-paul-ii/it/audiences/2003/documents/hf_jp-ii_aud_20030402.html", "original": "La «novità» ha spesso nella Bibbia il sapore di una realtà perfetta e definitiva. È quasi il segno del sorgere di un’èra di pienezza salvifica che sigilla la storia travagliata dell’umanità."}
+     ]
+    },
+    {
+     "id": "guerreiro",
+     "titulo": "O Senhor que sai como guerreiro contra a morte e a opressão",
+     "versiculos": [13],
+     "itens": [
+      {"id": "teodoreto-isaias-42-13-guerreiro-vence-morte", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 42,13 (ed. A. Möhle, 1932 (texto digital))", "texto": "«O Senhor, o Deus dos exércitos, sairá para esmagar a guerra, despertará o zelo, dará o sinal e bradará com força contra os seus inimigos». Pois foi ele que desfez o poder da morte, ele que cortou o curso do pecado, ele que pôs fim à tirania do diabo, ele que extinguiu o erro dos ídolos.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Κύριος ὁ θεὸς τῶν δυνάμεων ἐξελεύσεται συντρῖψαι πόλεμον, ἐπεγερεῖ ζῆλον, σημανεῖ καὶ βοήσεται ἐπὶ τοὺς ἐχθροὺς αὐτοῦ μετὰ ἰσχύος. Αὐτὸς γὰρ κατέλυσε τοῦ θανάτου τὸ κράτος, αὐτὸς τὸν δρόμον τῆς ἁμαρτίας ἀνέκοψεν, αὐτὸς ἔπαυσε τοῦ διαβόλου τὴν τυραννίδα, αὐτὸς τῶν εἰδώλων τὴν πλάνην κατέσβεσεν."},
+      {"id": "joao-paulo-ii-audiencia-2003-04-02-is-42-13-novo-exodo", "autor": "São João Paulo II", "sobre": "papa (1920–2005)", "obra": "Audiência geral de 2 de abril de 2003", "passagem": "sobre Is 42,13 (vatican.va (texto português))", "texto": "O profeta faz entrar em cena o Senhor, representado como o Deus do Êxodo, que libertou o seu povo da escravidão do Egito. […] Com a volta dos hebreus da deportação da Babilônia, está para se cumprir um novo êxodo, e os fiéis devem ter a certeza de que a história não está nas mãos do destino, do caos ou das potências opressoras: a última palavra cabe ao Deus justo e forte.", "link": "https://www.vatican.va/content/john-paul-ii/it/audiences/2003/documents/hf_jp-ii_aud_20030402.html", "original": "il profeta fa entrare in scena il Signore, rappresentato come il Dio dell’Esodo, che ha liberato il suo popolo dalla schiavitù egiziana [...] Col ritorno degli Ebrei dalla deportazione di Babilonia si sta per compiere un nuovo esodo e i fedeli devono essere certi che la storia non è in mano al fato, al caos, o alle potenze oppressive: l’ultima parola spetta al Dio giusto e forte"}
+     ]
+    },
+    {
+     "id": "calei-me",
+     "titulo": "«Por muito tempo me calei»: o silêncio de Deus e o juízo",
+     "versiculos": [14],
+     "itens": [
+      {"id": "cipriano-paciencia-23-calou-na-paixao", "autor": "São Cipriano de Cartago", "sobre": "bispo de Cartago (c. 200–258), mártir", "obra": "O bem da paciência (De bono patientiae)", "passagem": "23 (PL 4)", "texto": "Quem é este que diz ter antes calado e que não calará para sempre? Aquele que como ovelha foi levado ao matadouro e, como cordeiro diante do tosquiador, sem voz, não abriu a boca; aquele que não gritou, nem se ouviu a sua voz nas praças; aquele que não foi rebelde nem contradisse, quando oferecia as costas aos açoites e as faces às bofetadas, e não desviou o rosto da imundície dos escarros; aquele que, acusado pelos sacerdotes e anciãos, nada respondeu e, para espanto de Pilatos, guardou um silêncio pacientíssimo. Este é o que, tendo calado na Paixão, depois não calará no juízo.", "link": "https://mlat.uzh.ch/browser/cps_2.CypCar.DeBoPa", "original": "Quis autem est hic qui tacuisse se prius dicit et non semper tacebit? Utique ille qui sicut ovis ad victimam ductus est, et sicut agnus coram tondente se, sine voce non aperuit os suum; utique ille qui non clamavit, neque in plateis vox ejus audita est; utique ille qui non fuit contumax, neque contradixit, cum dorsum suum poneret ad flagella et maxillas ad palmas, faciem autem suam non avertit a foeditate sputorum; utique ille qui, cum accusaretur a sacerdotibus et senioribus, nihil respondit et, admirante Pilato, patientissimum silentium tenuit. Hic est qui, cum in passione tacuerit, in ultione postmodum non tacebit."},
+      {"id": "agostinho-salmo-34-42-14-cala-no-juizo-nao-na-lei", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Comentários aos Salmos (Enarrationes in Psalmos)", "passagem": "sobre o Sl 34, sermão 2; Is 42,14 (PL 36)", "texto": "Que quer dizer «não te cales»? Julga. Pois sobre o juízo se diz em certo lugar: «Calei-me; acaso sempre me calarei?». E sobre o adiamento do juízo se diz ao pecador: «Fizeste isto, e eu me calei; imaginaste, na tua maldade, que eu seria semelhante a ti». Como se cala quem fala pelos profetas, quem fala com a própria boca no Evangelho, quem fala pelos evangelistas, quem fala por nós quando dizemos a verdade? Que se conclui? Cala no juízo, não no mandamento, não no ensinamento.", "link": "https://mlat.uzh.ch/browser/cps_2.AugHip.EnInPs", "original": "Quid est, ne sileas? Judica. De judicio etenim dicitur quodam loco: Tacui, numquid semper tacebo? Et de dilatione judicii dicitur peccatori: Haec fecisti, et tacui; suspicatus es iniquitatem, quod ero tibi similis. Quomodo tacet qui loquitur per Prophetas, qui loquitur ore suo in Evangelio, qui loquitur per Evangelistas, qui loquitur per nos quando verum dicimus? Quid ergo? Silet a judicio, non a praecepto, non a doctrina."},
+      {"id": "gregorio-magno-moralia-10-parturiente", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Comentários morais sobre Jó (Moralia in Iob)", "passagem": "livro X, 31 (PL 75)", "texto": "Pois quem por muito tempo espera os que hão de converter-se castiga sem revogação os que não se converteram. É o que o profeta insinua em poucas palavras, ao dizer: «Calei-me, sempre guardei silêncio, fui paciente; falarei como a mulher em trabalho de parto». Como já dissemos, a parturiente lança fora com dor o que por longo tempo trouxe nas entranhas. Assim, quem sempre guardou silêncio fala como a parturiente, porque o juiz que há de vir, tendo por muito tempo suportado sem castigo as obras dos homens, um dia, no fervor do exame, como que com dor da alma, mostrará quão severa sentença guardou dentro de si.", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.Moralia", "original": "Qui enim diu convertendos exspectat, non conversos sine retractatione cruciat. Quod per prophetam scilicet breviter insinuat, dicens: Tacui, semper silui, patiens fui, sicut parturiens loquar. Ut enim jam praediximus, parturiens cum dolore ejicit hoc quod in intimis tempore longo gestavit. Qui ergo semper siluit sicut parturiens loquitur, quia venturus judex, qui sine ultione diu facta hominum pertulit, quandoque cum fervore examinis, quasi cum dolore mentis, quantae animadversionis sententiam intus servaverit ostendit."},
+      {"id": "joao-paulo-ii-audiencia-2003-04-02-is-42-14-silencio", "autor": "São João Paulo II", "sobre": "papa (1920–2005)", "obra": "Audiência geral de 2 de abril de 2003", "passagem": "sobre Is 42,14 (vatican.va (texto português))", "texto": "O silêncio de Deus é muitas vezes motivo de perplexidade para o justo, e até de escândalo, como atesta o longo grito de Jó. Não se trata, porém, de um silêncio que indique ausência, como se a história fosse deixada nas mãos dos perversos e o Senhor ficasse indiferente e impassível.", "link": "https://www.vatican.va/content/john-paul-ii/it/audiences/2003/documents/hf_jp-ii_aud_20030402.html", "original": "Il silenzio divino è spesso motivo di perplessità per il giusto e persino di scandalo, come attesta il lungo grido di Giobbe (cfr Gb 3,1-26). Tuttavia non si tratta di un silenzio che indica un’assenza, quasi che la storia sia lasciata in mano ai perversi e il Signore rimanga indifferente e impassibile."}
+     ]
+    },
+    {
+     "id": "caminho-dos-cegos",
+     "titulo": "Os cegos conduzidos por um caminho que não conheciam",
+     "versiculos": [16],
+     "itens": [
+      {"id": "leao-magno-sermao-12-caminho-que-ignoravam", "autor": "São Leão Magno", "sobre": "papa (c. 400–461), Doutor da Igreja", "obra": "Sermões (Sermones)", "passagem": "sermão 12, sobre o jejum do décimo mês (PL 54)", "texto": "A esta semelhança nos restaura cada dia a graça do Salvador, erguendo no segundo Adão o que caiu no primeiro. E a causa da nossa restauração não é senão a misericórdia de Deus, a quem não amaríamos, se ele não nos amasse primeiro e não dissipasse as trevas da nossa ignorância com a luz da sua verdade. Anunciando-o pelo santo Isaías, diz o Senhor: «Conduzirei os cegos por um caminho que ignoravam, e os farei andar por veredas que não conheciam. Farei das trevas luz para eles, e endireitarei o que é torto. Estas coisas farei por eles, e não os abandonarei».", "link": "https://mlat.uzh.ch/browser/cps_2.LeoI.Sermon", "original": "Ad quam utique nos quotidie reparat gratia Salvatoris, dum quod cecidit in Adam primo, erigitur in secundo. Causa autem reparationis nostrae non est nisi misericordia Dei: quem non diligeremus, nisi nos prior ipse diligeret, et tenebras ignorantiae nostrae, suae veritatis luce discuteret. Quod per sanctum Isaiam Dominus praenuntians, ait: Adducam caecos in viam quam ignorabant, et semitas quas nesciebant faciam illos calcare. Faciam illis tenebras in lucem, et prava in directa. Haec verba faciam illis, et non relinquam eos"},
+      {"id": "teodoreto-isaias-42-16-estrada-da-virtude-facil", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 42,16 (ed. A. Möhle, 1932 (texto digital))", "texto": "«E o que é tortuoso se tornará reto». O caminho difícil da temperança, da continência e da justiça, ele o fez fácil de percorrer, unindo aos trabalhos da virtude a esperança dos bens futuros.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Καὶ τὰ σκολιὰ εἰς εὐθεῖαν. Τὴν γὰρ δύσπορον τῆς σωφροσύνης καὶ τῆς ἐγκρατείας καὶ τῆς δικαιοσύνης ὁδὸν πεποίηκεν εὔπορον, τοῖς πόνοις τῆς ἀρετῆς τὴν τῶν μελλόντων ἀγαθῶν συνάψας ἐλπίδα."},
+      {"id": "joao-paulo-ii-2003-04-02-is-42-16-olhos-abertos", "autor": "São João Paulo II", "sobre": "papa (1920–2005)", "obra": "Audiência geral de 2 de abril de 2003", "passagem": "sobre Is 42,16 (vatican.va)", "texto": "Quem era cego tem os olhos abertos para gozar da luz que resplandece. O caminho se torna ágil e a esperança floresce (cf. v. 16), tornando possível continuar a confiar em Deus e no seu futuro de paz e de felicidade.", "link": "https://www.vatican.va/content/john-paul-ii/it/audiences/2003/documents/hf_jp-ii_aud_20030402.html", "original": "A chi era cieco vengono aperti gli occhi perché goda della luce che sfolgora. Il cammino si fa agile e la speranza fiorisce (cfr v. 16), rendendo possibile continuare a confidare in Dio e nel suo futuro di pace e di felicità."}
+     ]
+    }
+   ]
+  },
+  "4": {
+   "temas": [
+    {
+     "id": "surdos-e-cegos",
+     "titulo": "«Surdos, ouvi! Cegos, olhai»: ver e ouvir a Deus nas suas obras",
+     "versiculos": [18, 19, 20],
+     "itens": [
+      {"id": "basilio-hexaemeron-3-surdo-ao-espirito", "autor": "São Basílio Magno", "sobre": "bispo de Cesareia da Capadócia (c. 330–379), Doutor da Igreja", "obra": "Homilias sobre os seis dias da criação (In Hexaemeron)", "passagem": "homilia 3, 4 (PG 29)", "texto": "E quem é surdo senão o que não ouve o Espírito, que clama com tão alta voz? E quem é cego? O que não enxerga as provas tão claras a respeito do Unigênito.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Basilius%20Caesariensis_PG%2029-32/Homiliae%20in%20hexaemeron.pdf", "original": "Καὶ τίς κωφὸς, ἀλλ' ἢ ὁ μὴ ἀκούων οὕτω μεγαλοφώνως ἐμβοῶντος τοῦ Πνεύματος; Καὶ τίς τυφλός; Ὁ μὴ ἐνορῶν ταῖς οὕτως ἐναργέσι περὶ τοῦ Μονογενοῦς ἀποδείξεσι."},
+      {"id": "origenes-mateus-cegos-que-veem-o-criador", "autor": "Orígenes", "sobre": "mestre de Alexandria (c. 185–c. 254), escritor eclesiástico, não canonizado; texto da tradução latina de Rufino", "obra": "Comentário sobre Mateus (Commentarium in evangelium Matthaei)", "passagem": "livro XI, 18, sobre Mt 15,31 (PG 13)", "texto": "E os cegos veem, segundo a profecia que, depois de «Surdos, ouvi», diz: «E vós, cegos, levantai os olhos para ver». Os cegos veem quando, olhando o mundo, «pela grandeza da beleza das criaturas» contemplam, por comparação, o seu autor.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Origenes_PG%2011-17/Commentarium%20in%20evangelium%20Matthaei.pdf", "original": "Καὶ οἱ τυφλοὶ δὲ βλέπουσι κατὰ τὴν λέγουσαν προφητείαν ἑξῆς τῷ «οἱ κωφοὶ ἀκούσατε» καὶ «οἱ τυφλοὶ ἀναβλέψατε ἰδεῖν». Οἱ τυφλοὶ δὲ βλέπουσιν, ὅτε βλέποντες τὸν κόσμον «ἐκ μεγέθους τοῦ κάλλους τῶν κτισμάτων ἀναλόγως» αὐτοῖς τὸν γενεσιουργὸν θεωροῦσι"},
+      {"id": "teodoreto-isaias-42-20-viam-e-nao-aplicavam", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 42,20 (ed. A. Möhle, 1932 (texto digital))", "texto": "«Vistes muitas vezes e não guardastes; tendes os ouvidos abertos e não ouvistes». Viam os prodígios e gozavam do ensinamento divino, mas não aplicavam nem os ouvidos às palavras nem os olhos às obras.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Εἴδετε πλεονάκις καὶ οὐκ ἐφυλάξασθε· ἠνεῳγμένα τὰ ὦτα, καὶ οὐκ ἠκούσατε. Τὰ γὰρ θαύματα ἑώρων καὶ διδασκαλίας θείας ἀπέλαυον καὶ οὔτε τὰ ὦτα τοῖς λόγοις οὔτε τοὺς ὀφθαλμοὺς τοῖς ἔργοις προσέφερον."}
+     ]
+    },
+    {
+     "id": "ao-saque",
+     "titulo": "«Quem entregou Jacó ao saque?»: o castigo permitido e a liberdade",
+     "versiculos": [24, 25],
+     "itens": [
+      {"id": "cipriano-lapsos-21-quem-entregou-ao-saque", "autor": "São Cipriano de Cartago", "sobre": "bispo de Cartago (c. 200–258), mártir", "obra": "Sobre os que caíram (De lapsis)", "passagem": "21 (PL 4)", "texto": "A não ser que estas coisas se tenham feito sem que Deus o soubesse, ou que tudo isto tenha sobrevindo sem a sua permissão; quando a Escritura divina ensina os indóceis e adverte os esquecidos, dizendo: «Quem entregou Jacó ao saque, e Israel aos que o saqueavam? Não foi Deus, contra quem pecaram? E não quiseram andar pelos seus caminhos nem ouvir a sua lei; e derramou sobre eles o ardor da sua ira».", "link": "https://mlat.uzh.ch/browser/cps_2.CypCar.DeLa", "original": "Nisi si haec ignaro Deo gesta sunt, aut non permittente illo omnia ista venerunt, cum doceat indociles et admoneat immemores Scriptura divina, quae loquitur dicens: Quis dedit in direptionem Jacob et Israel iis qui praedabantur illum? Nonne Deus, cui peccaverunt? Et noluerunt in viis ejus ambulare neque audire legem ejus: et superduxit super eos iram animationis suae"},
+      {"id": "teodoreto-isaias-42-24-deus-quis-e-o-livre-arbitrio", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 42,21-25 (ed. A. Möhle, 1932 (texto digital))", "texto": "Ensinou-nos o desígnio de Deus e a liberdade com que o homem foi criado. Ele queria, diz, que fôsseis justificados, escolhendo a piedade; mas vós, tomando o caminho contrário, colhestes a ruína.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Καὶ τὸν θεῖον ἡμᾶς ἐδίδαξε σκοπὸν καὶ τὸ τῆς ἀνθρωπίνης κτίσεως αὐτεξούσιον. Αὐτὸς μὲν ὑμᾶς φησιν ἐβούλετο δικαιωθῆναι τὴν εὐσέβειαν αἱρουμένους, ὑμεῖς δὲ τὴν ἐναντίαν ὁδεύσαντες τὸν ὄλεθρον ἐτρυγήσατε."}
+     ]
+    }
+   ]
+  }
+ }
 }
