@@ -1,0 +1,12 @@
+# Pistas (mod-latinos)
+
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0200B (cc 7170): citação «Ezech. XXVI, 2» (v. 2)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0453D (cc 7170): citação «Ezech. XXVI» (v. 12)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0201A (cc 7170): citação «Ezech. XXVI» (nota de Migne) (v. 20)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 640 (cc 14951): citação «Ez. 26, 2» (v. 2)
+- Tertullianus, Adversus Judaeos, col. 0637C (cc 62): citação «Ezech. XXVI, 2» (v. 2)
+- Auctor incertus (Augustinus Hipponensis?), Breviarium in Psalmos, col. 1016A (cc 7183): citação «Ezech. XXVI» (nota de Migne) (v. 19)
+- Rabanus Maurus, Commentaria in Jeremiam, col. 1157 (cc 8921): citação «Ezech. XXVI» (nota de Migne) (v. 20)
+- Hildebertus Cenomanensis, Sermones, col. 0813D (cc 10940): citação «Ezech. XXVI, 25» (nota de Migne) (v. 25)
+- Herveus Burgidolensis, Commentaria in Isaiam, col. 0313D (cc 11181): citação «Ezech. XXVI, 47» (nota de Migne) (v. 47)
+- Rupertus Tuitiensis, Commentaria in duodecim prophetas minores, col. 0272D (cc 10877): citação «Ezech. XXVI» (v. 8)

@@ -1,0 +1,11 @@
+# Pistas (mod-latinos)
+
+- Ambrosius Mediolanensis, De fide, col. 0588A (cc 21369): citação «Ezech. XXXVIII, 14» (v. 14)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0353C (cc 7170): citação «Ezech. XXXVIII» (v. 22)
+- Ambrosiaster, Quaestiones veteris et novi testamenti [CSEL], col. 215 (cc 15029): citação «Ezech. 38, 12» (v. 12)
+- Marulus Spalatensis, Marcus, De institutione bene vivendi per exempla sanctorum, col. None (cc 13242): texto do livro: «die illa erit commotio magna» (v. 20)
+- Hugo de S. Victore, Adnotatiunculae in Threnos, col. 0269A (cc 11058): citação «Ezech. XXXVIII» (v. 11)
+- Rabanus Maurus, De universo, col. 0544A (cc 8922): citação «Ezech. XXXVIII» (v. 10)
+- Prudentius Trecensis, De praedestinatione, col. 1244C (cc 9051): citação «Ezech. XXXVIII, 31» (v. 31)
+- Petrus Comestor, Historia scholastica, col. 1445C (cc 11575): citação «Ezech. XXXVIII» (v. 8)
+- Honorius Augustodunensis, Gemma animae, col. 0630C (cc 10990): citação «Ezech. XXXVIII» (v. 21)

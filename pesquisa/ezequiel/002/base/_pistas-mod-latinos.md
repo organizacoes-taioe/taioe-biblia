@@ -1,0 +1,26 @@
+# Pistas (mod-latinos)
+
+- Ambrosius Mediolanensis, De poenitentia, col. 0505A (cc 6975): citação «Ezech. II, 4» (v. 4)
+- Hieronymus Stridonensis, Commentaria in Amos, col. 1036B (cc 21345): citação «Ezech. II» (v. 9)
+- Hieronymus Stridonensis, Commentarius in Ecclesiasten, col. 1059A (cc 7151): citação «Ezech. II, 21» (v. 21)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0331D (cc 7170): citação «Ezech. II» (nota de Migne) (v. 9)
+- Hieronymus Stridonensis, Epistulae 120-154 [CSEL], col. 317 (cc 14952): citação «Ezech. 2, 8» (v. 8)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0365C (cc 7170): citação «Ezech. II, 3» (nota de Migne) (v. 3)
+- Hieronymus Stridonensis, Epistolae, col. 1198 (cc 7132): citação «Ezech. 2. 8» (v. 8)
+- São Jerônimo (c. 347–420), fora do comentário: mais 4 lugar(es) que citam ou tratam Ez 2, fora do teto.
+- Gregorius I, Homiliae in Evangelia, col. 1286C (cc 8053): citação «Ezech. II, 6» (nota de Migne) (v. 6)
+- Gregorius I, Epistolae, col. 1093B (cc 8064): citação «Ezech. II, 6» (v. 6)
+- Gregorius I, Moralia II, col. 0184A (cc 8054): texto do livro: «increduli et subuersores sunt tecum» (v. 6)
+- Gregorius I, Epistolae, col. 1158A (cc 8064): texto do livro: «increduli et subuersores sunt tecum» (v. 3)
+- Gregorius I, Commentarii in librum I Regum, col. 0263C (cc 21352): texto do livro: «mitto ego te ad filios» (v. 3)
+- Beda, Explanatio Apocalypsis, col. 0145B (cc 8490): frase «liber involutus» (v. 9)
+- Ambrosiaster, Quaestiones veteris et novi testamenti [CSEL], col. 235 (cc 15029): citação «Ez. 2, 10» (v. 10)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0430D (cc 21450): citação «Ezech. II, 3» (v. 3)
+- Rupertus Tuitiensis, Commentaria in Apocalypsim, col. 0924C (cc 10882): citação «Ezech. II» (nota de Migne) (v. 9)
+- Odo Cluniacensis, Collationes, col. 0602D (cc 9426): citação «Ezech. II, 3» (nota de Migne) (v. 3)
+- Marulus Spalatensis, Marcus, De institutione bene vivendi per exempla sanctorum, col. None (cc 13242): texto do livro: «ergo fili hominis ne timeas» (v. 6)
+- Hildebertus Cenomanensis, Epistolae, col. 0302A (cc 10932): frase «involutus liber» (v. 9)
+- Odo Cluniacensis, Collationes, col. 0601D (cc 9426): citação «Ezech. II, 7» (v. 7)
+- Odo Cluniacensis, Collationes, col. 0600A (cc 9426): citação «Ezech. II, 6» (v. 6)
+- Autores latinos medievais (vários): mais 35 lugar(es) que citam ou tratam Ez 2, fora do teto.
+- Lucifer Calaritanus, De non parcendo in Deum delinquentibus, col. 0952B (cc 6931): citação «Ezech. II, 3» (v. 3) — fora da comunhão; não vai ao site
