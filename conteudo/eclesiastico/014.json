@@ -1,0 +1,43 @@
+{
+ "livro": "eclesiastico",
+ "cap": 14,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "A avareza e o bom uso dos bens", "de": 1},
+  {"id": "2", "titulo": "Feliz quem busca a sabedoria", "de": 22}
+ ],
+ "texto": [
+  {"s": "A avareza e o bom uso dos bens"},
+  {"v": 1, "l": ["Feliz o homem que não falhou com as palavras da sua boca", "e não é atormentado pelo remorso do pecado."]},
+  {"v": 2, "l": ["Feliz aquele a quem a consciência não condena", "e que não perdeu a esperança."]},
+  {"v": 3, "l": ["Ao homem mesquinho não convém a riqueza;", "e para que serve o ouro ao invejoso?"], "np": 1},
+  {"v": 4, "l": ["Quem priva injustamente a si mesmo ajunta para outros,", "e com os seus bens outro viverá no luxo."]},
+  {"v": 5, "l": ["Quem é mau para si mesmo, para quem será bom?", "Não desfrutará dos seus próprios bens."]},
+  {"v": 6, "l": ["Ninguém é pior do que quem tem inveja de si mesmo;", "esse é o castigo da sua maldade."], "np": 1},
+  {"v": 7, "l": ["Se faz algum bem, o faz sem querer e sem perceber,", "e no fim mostra a sua maldade."]},
+  {"v": 8, "l": ["Mau é o olho do invejoso,", "que desvia o rosto e despreza os outros."], "np": 1},
+  {"v": 9, "l": ["O olho do cobiçoso é insaciável", "e nunca se contenta com a sua parte,", "até que acabe por secar a própria alma."]},
+  {"v": 10, "l": ["O olho mau e invejoso se lança sobre o pão,", "mas na sua própria mesa é mesquinho."]},
+  {"v": 11, "l": ["Filho, se tens posses, trata-te bem", "e oferece a Deus ofertas dignas."], "np": 1},
+  {"v": 12, "l": ["Lembra-te de que a morte não tarda,", "e de que não te foi revelado o decreto da morada dos mortos;", "pois é lei deste mundo: certamente morrerás."], "np": 1},
+  {"v": 13, "l": ["Antes de morrer, faze o bem ao teu amigo", "e, conforme as tuas forças, dá-lhe com generosidade."]},
+  {"v": 14, "l": ["Não te prives de um dia feliz,", "e não deixes passar a tua parte de um desejo legítimo."], "np": 1},
+  {"v": 15, "l": ["Não deixarás a outros o fruto das tuas fadigas,", "e o dos teus trabalhos à partilha da herança?"]},
+  {"v": 16, "l": ["Dá e recebe, e alegra a tua alma;"], "np": 1},
+  {"v": 17, "l": ["antes da tua morte, pratica a justiça,", "pois na morada dos mortos não se pode buscar o prazer."]},
+  {"v": 18, "l": ["Toda carne envelhece como uma roupa,", "e como as folhas de uma árvore verdejante:", "umas nascem, outras caem;"], "np": 1},
+  {"v": 19, "l": ["assim é a geração de carne e sangue:", "uma acaba, outra nasce."]},
+  {"v": 20, "l": ["Toda obra corruptível acabará por perecer,", "e quem a fez irá com ela;"], "np": 1},
+  {"v": 21, "l": ["mas toda obra escolhida será aprovada,", "e quem a fez será honrado por ela."]},
+  {"s": "Feliz quem busca a sabedoria"},
+  {"v": 22, "l": ["Feliz o homem que permanece na sabedoria,", "que medita na sua justiça", "e no seu coração reflete sobre a providência de Deus;"]},
+  {"v": 23, "l": ["que considera no coração os caminhos dela", "e compreende os seus segredos,", "que a segue como quem segue uma pista", "e se detém nos seus caminhos;"]},
+  {"v": 24, "l": ["que olha pelas suas janelas", "e escuta às suas portas;"], "np": 1},
+  {"v": 25, "l": ["que se instala junto da sua casa", "e crava uma estaca nas suas paredes;", "armará a sua tenda ao lado dela", "e habitará para sempre na morada dos bons."]},
+  {"v": 26, "l": ["Porá os seus filhos ao abrigo dela", "e habitará debaixo dos seus ramos;"], "np": 1},
+  {"v": 27, "l": ["debaixo da sua proteção estará abrigado do calor", "e repousará na sua glória."]}
+ ],
+ "notas": [],
+ "comentarios": {}
+}

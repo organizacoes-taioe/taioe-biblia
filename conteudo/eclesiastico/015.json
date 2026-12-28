@@ -1,0 +1,40 @@
+{
+ "livro": "eclesiastico",
+ "cap": 15,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Os frutos da sabedoria", "de": 1},
+  {"id": "2", "titulo": "A liberdade do homem", "de": 11}
+ ],
+ "texto": [
+  {"s": "Os frutos da sabedoria"},
+  {"v": 1, "l": ["Quem teme a Deus fará isto,", "e quem é fiel à lei alcançará a sabedoria;"]},
+  {"v": 2, "l": ["ela virá ao seu encontro como uma mãe venerável", "e o acolherá como uma esposa virgem."]},
+  {"v": 3, "l": ["Ela o alimentará com o pão da vida e da inteligência", "e lhe dará a beber a água da sabedoria que salva;", "ele se apoiará nela e não vacilará,"], "np": 1},
+  {"v": 4, "l": ["confiará nela e não será confundido;", "ela o exaltará acima dos seus companheiros"]},
+  {"v": 5, "l": ["e lhe abrirá a boca no meio da assembleia;", "o encherá do espírito de sabedoria e de inteligência", "e o revestirá de uma veste de glória;"]},
+  {"v": 6, "l": ["acumulará sobre ele alegria e júbilo", "e lhe dará como herança um nome eterno."]},
+  {"v": 7, "l": ["Os homens insensatos não a alcançarão,", "mas os sensatos virão ao seu encontro;", "os pecadores não a verão,", "pois ela está longe do orgulho e da mentira."], "np": 1},
+  {"v": 8, "l": ["Os mentirosos não se lembrarão dela,", "mas os homens verazes se encontrarão nela", "e terão êxito até a visita de Deus."]},
+  {"v": 9, "l": ["O louvor não fica bem na boca do pecador,"], "np": 1},
+  {"v": 10, "l": ["pois não lhe foi concedido por Deus;", "é à sabedoria de Deus que cabe o louvor,", "e na boca do sábio se proclamará o louvor,", "e o Senhor o ensinará."]},
+  {"s": "A liberdade do homem"},
+  {"v": 11, "l": ["Não digas: O meu pecado vem de Deus;", "pois ele não faz o que detesta."]},
+  {"v": 12, "l": ["Não digas: Foi ele que me fez tropeçar;", "pois ele não tem necessidade do homem ímpio."]},
+  {"v": 13, "l": ["O Senhor detesta toda abominação do erro,", "e ela não é amável para os que o temem."]},
+  {"v": 14, "l": ["Deus criou o homem no princípio", "e o deixou nas mãos da sua própria decisão;", "entregou-o ao poder do seu desejo."], "np": 1},
+  {"v": 15, "l": ["Acrescentou os seus mandamentos e os seus preceitos,", "e a inteligência para fazer o que lhe agrada."]},
+  {"v": 16, "l": ["Se quiseres guardar os mandamentos, eles te guardarão;", "se confiares nele, também tu viverás."], "np": 1},
+  {"v": 17, "l": ["Ele pôs diante de ti a água e o fogo:", "estende a mão para o que quiseres."], "np": 1},
+  {"v": 18, "l": ["Diante do homem estão a vida e a morte, o bem e o mal:", "o que ele escolher lhe será dado."]},
+  {"v": 19, "l": ["Pois grande é a sabedoria de Deus,", "forte é o seu poder, e ele vê todas as coisas sem cessar."], "np": 1},
+  {"v": 20, "l": ["Os olhos do Senhor estão sobre os que o temem,", "e ele conhece todas as obras do homem."]},
+  {"v": 21, "l": ["A ninguém mandou ser ímpio,", "e a ninguém deu licença para pecar."], "np": 1},
+  {"v": 22, "l": ["Não desejes uma multidão de filhos infiéis e iníquos."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 5, "apos": "assembleia", "texto": "Com este versículo começa a Missa dos santos Doutores da Igreja: «No meio da Igreja o Senhor abriu os seus lábios».", "origem": "nova: a antífona de entrada do comum dos Doutores"}
+ ],
+ "comentarios": {}
+}

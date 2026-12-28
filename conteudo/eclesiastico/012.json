@@ -1,0 +1,37 @@
+{
+ "livro": "eclesiastico",
+ "cap": 12,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "A quem fazer o bem", "de": 1},
+  {"id": "2", "titulo": "O falso amigo e o inimigo", "de": 8}
+ ],
+ "texto": [
+  {"s": "A quem fazer o bem"},
+  {"v": 1, "l": ["Se fizeres o bem, sabe a quem o fazes,", "e os teus benefícios serão muito agradecidos."]},
+  {"v": 2, "l": ["Faze o bem ao justo, e encontrarás uma grande recompensa,", "se não dele, certamente do Senhor."]},
+  {"v": 3, "l": ["Não há bem para quem persiste no mal", "e não dá esmola,", "pois o Altíssimo odeia os pecadores", "e tem compaixão dos arrependidos."], "np": 1},
+  {"v": 4, "l": ["Dá ao misericordioso e não acolhas o pecador;", "Deus castigará os ímpios e os pecadores,", "guardando-os para o dia do castigo."], "np": 1},
+  {"v": 5, "l": ["Dá ao homem bom e não acolhas o pecador."]},
+  {"v": 6, "l": ["Faze o bem ao humilde e não dês ao ímpio;", "não lhe dês armas,", "para que não se torne mais forte do que tu."], "np": 1},
+  {"v": 7, "l": ["Pois receberás um mal dobrado", "por todo o bem que lhe fizeres;", "o Altíssimo odeia os pecadores", "e castigará os ímpios."]},
+  {"s": "O falso amigo e o inimigo"},
+  {"v": 8, "l": ["Na prosperidade não se reconhece o amigo,", "e na adversidade não se esconde o inimigo."]},
+  {"v": 9, "l": ["Quando o homem prospera, até os seus inimigos são amigos;", "na adversidade, até o amigo se afasta."]},
+  {"v": 10, "l": ["Nunca confies no teu inimigo,", "pois a sua maldade é como o bronze que cria azinhavre;"], "np": 1},
+  {"v": 11, "l": ["ainda que ele se humilhe e ande curvado,", "presta atenção e guarda-te dele;", "sê para ele como quem limpa um espelho,", "e verás que a ferrugem o corroeu até o fim."]},
+  {"v": 12, "l": ["Não o coloques ao teu lado,", "nem o faças sentar à tua direita,", "para que não tente ocupar o teu lugar", "e disputar a tua cadeira;", "e por fim reconhecerás as minhas palavras", "e te arrependerás ao lembrá-las."], "np": 1},
+  {"v": 13, "l": ["Quem terá pena do encantador mordido por uma serpente,", "ou de quem se aproxima das feras?", "Assim acontece a quem anda com o homem iníquo", "e se envolve nos seus pecados:", "não escapará até que o fogo o consuma."], "np": 1},
+  {"v": 14, "l": ["Ele ficará contigo por uma hora;", "mas, se vacilares, não te suportará."]},
+  {"v": 15, "l": ["O inimigo tem mel nos lábios,", "mas no coração trama lançar-te na cova."], "np": 1},
+  {"v": 16, "l": ["O inimigo derrama lágrimas,", "mas, se encontrar a ocasião, não se saciará de sangue."]},
+  {"v": 17, "l": ["Se te acontecerem desgraças,", "o encontrarás ali antes de todos,"], "np": 1},
+  {"v": 18, "l": ["e, fingindo ajudar-te, te fará tropeçar."]},
+  {"v": 19, "l": ["Sacudirá a cabeça, baterá palmas,", "cochichará muito e mudará de semblante."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 11, "apos": "espelho", "texto": "Os espelhos antigos eram de bronze polido e, sem limpeza constante, ficavam cobertos de azinhavre.", "origem": "nova: sem ela não se entende a ferrugem no espelho"}
+ ],
+ "comentarios": {}
+}
