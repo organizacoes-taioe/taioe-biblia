@@ -1,0 +1,56 @@
+{
+ "1": [
+  {
+   "id": "noite",
+   "titulo": "A noite em que Moab foi devastada",
+   "versiculos": [
+    1
+   ],
+   "itens": [
+    "basilio-is-15-1-a-noite-torna-o-castigo-mais-amargo",
+    "jeronimo-is-15-1-noite-e-terremoto-de-areopolis",
+    "cirilo-is-15-1-a-alma-murada-pelo-temor-de-deus"
+   ]
+  },
+  {
+   "id": "luto",
+   "titulo": "O luto de Moab: chorar por si e pelos outros",
+   "versiculos": [
+    2,
+    3
+   ],
+   "itens": [
+    "basilio-is-15-2-chorar-por-si-ou-pelos-outros",
+    "jeronimo-is-15-3-luto-publico",
+    "aelredo-oneribus-is-15-3-pecado-oculto-e-publico"
+   ]
+  },
+  {
+   "id": "coracao",
+   "titulo": "«O meu coração grita por Moab»: a compaixão pelos inimigos e pecadores",
+   "versiculos": [
+    5
+   ],
+   "itens": [
+    "jeronimo-is-15-5-compaixao-do-profeta-pelos-inimigos",
+    "dionisio-isaias-15-5-compadecer-se-do-pecador",
+    {
+     "id": "aelredo-oneribus-is-15-5-moab-geme-cristo-clama",
+     "texto": "Moab geme na penitência; Cristo clama na misericórdia. Moab geme temendo; Cristo clama compadecendo-se. Moab geme confessando; Cristo clama perdoando. Moab, ao ver o vento forte que vinha, teme e geme; Cristo, estendendo a mão e clamando, repreende o que vacila e treme: «Homem de pouca fé, por que duvidaste?» Responde, pois, o clamor ao gemido, o afeto ao afeto; responde a misericórdia ao miserável, o médico ao doente, a compaixão a quem sofre e se aflige."
+    }
+   ]
+  },
+  {
+   "id": "ervas",
+   "titulo": "A erva seca e as águas cheias de sangue",
+   "versiculos": [
+    6,
+    9
+   ],
+   "itens": [
+    "teodoreto-is-15-6-erva-seca-e-a-prosperidade",
+    "jeronimo-is-15-9-sangue-onde-havia-luxo"
+   ]
+  }
+ ]
+}
