@@ -1,0 +1,33 @@
+{
+ "livro": "eclesiastico",
+ "cap": 5,
+ "estado": "em preparo",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Contra a presunção", "de": 1},
+  {"id": "2", "titulo": "A firmeza e o domínio da língua", "de": 11}
+ ],
+ "texto": [
+  {"s": "Contra a presunção"},
+  {"v": 1, "l": ["Não te apoies nas tuas riquezas", "e não digas: Tenho o bastante para viver."]},
+  {"v": 2, "l": ["Não sigas a tua força", "para andar segundo os desejos do teu coração,"]},
+  {"v": 3, "l": ["e não digas: Quem me dominará?", "ou: Quem me submeterá por causa dos meus atos?", "Pois Deus certamente fará justiça."]},
+  {"v": 4, "l": ["Não digas: Pequei, e que mal me aconteceu?", "Pois o Altíssimo é paciente para retribuir."], "np": 1},
+  {"v": 5, "l": ["Não fiques sem temor quanto ao perdão do pecado,", "nem acrescentes pecado a pecado,"]},
+  {"v": 6, "l": ["e não digas: A misericórdia do Senhor é grande,", "ele terá piedade da multidão dos meus pecados;"]},
+  {"v": 7, "l": ["pois misericórdia e ira estão junto dele,", "e a sua ira repousa sobre os pecadores."]},
+  {"v": 8, "l": ["Não tardes em converter-te ao Senhor", "e não adies de um dia para o outro,"], "np": 1},
+  {"v": 9, "l": ["pois a sua ira virá de repente,", "e no tempo do castigo serás arrebatado."]},
+  {"v": 10, "l": ["Não te apoies em riquezas injustas,", "pois de nada te servirão no dia da desgraça."], "np": 1},
+  {"s": "A firmeza e o domínio da língua"},
+  {"v": 11, "l": ["Não te deixes levar por qualquer vento,", "nem andes por qualquer caminho:", "assim faz o pecador de língua dobre."]},
+  {"v": 12, "l": ["Sê firme no teu pensamento,", "na verdade do teu juízo e no teu conhecimento,", "e que te acompanhe uma palavra de paz e de justiça."]},
+  {"v": 13, "l": ["Sê pronto para ouvir, a fim de compreender,", "e lento para dar a resposta."], "np": 1},
+  {"v": 14, "l": ["Se tens entendimento, responde ao teu próximo;", "se não, põe a mão sobre a boca,", "para não seres apanhado numa palavra imprudente e ficares envergonhado."]},
+  {"v": 15, "l": ["Na palavra está a honra e a desonra,", "e a língua do homem é a sua ruína."]},
+  {"v": 16, "l": ["Que não te chamem de difamador,", "e não armes ciladas com a tua língua;"], "np": 1},
+  {"v": 17, "l": ["pois sobre o ladrão cai a vergonha,", "e a pior condenação sobre o homem de língua dobre;", "e para o difamador, ódio, inimizade e desonra."]}
+ ],
+ "notas": [],
+ "comentarios": {}
+}
