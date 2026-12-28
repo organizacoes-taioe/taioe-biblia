@@ -1,0 +1,45 @@
+{
+ "livro": "eclesiastico",
+ "cap": 30,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "A educação dos filhos", "de": 1},
+  {"id": "2", "titulo": "A saúde e a alegria", "de": 14}
+ ],
+ "texto": [
+  {"s": "A educação dos filhos"},
+  {"v": 1, "l": ["Quem ama o seu filho usa com frequência a vara,", "para se alegrar com ele no fim."]},
+  {"v": 2, "l": ["Quem educa o seu filho terá nele satisfação", "e entre os seus familiares se orgulhará dele."]},
+  {"v": 3, "l": ["Quem educa o seu filho causa inveja ao inimigo", "e no meio dos amigos se gloria dele."]},
+  {"v": 4, "l": ["Morreu o pai, e é como se não tivesse morrido,", "pois deixou depois de si um semelhante a ele."], "np": 1},
+  {"v": 5, "l": ["Durante a vida o viu e se alegrou nele,", "na morte não se entristeceu", "nem ficou envergonhado diante dos inimigos:"]},
+  {"v": 6, "l": ["pois deixou um defensor da casa contra os inimigos", "e alguém que retribui o favor aos amigos."]},
+  {"v": 7, "l": ["Quem mima o filho terá de lhe enfaixar as feridas,", "e a cada grito as suas entranhas se perturbarão."], "np": 1},
+  {"v": 8, "l": ["O cavalo não domado se torna intratável,", "e o filho deixado à vontade se torna temerário."]},
+  {"v": 9, "l": ["Mima o teu filho, e ele te fará tremer;", "brinca com ele, e ele te entristecerá."], "np": 1},
+  {"v": 10, "l": ["Não rias com ele, para não teres de sofrer", "e no fim ficar com os dentes embotados."]},
+  {"v": 11, "l": ["Não lhe dês liberdade na juventude", "e não feches os olhos aos seus erros."]},
+  {"v": 12, "l": ["Dobra-lhe a cerviz na juventude", "e bate-lhe nas costelas enquanto é criança,", "para que não se endureça e não te obedeça,", "e ele venha a ser para ti um desgosto."], "np": 1},
+  {"v": 13, "l": ["Educa o teu filho e trabalha nele,", "para que a sua conduta vergonhosa não te fira."]},
+  {"s": "A saúde e a alegria"},
+  {"v": 14, "l": ["Mais vale um pobre sadio e cheio de forças", "do que um rico fraco e atormentado no corpo."]},
+  {"v": 15, "l": ["A saúde do corpo vale mais que todo o ouro e a prata,", "e um espírito vigoroso, mais que uma fortuna imensa."]},
+  {"v": 16, "l": ["Não há riqueza maior que a saúde do corpo,", "nem prazer maior que a alegria do coração."]},
+  {"v": 17, "l": ["Mais vale a morte do que uma vida amarga,", "e o descanso eterno do que uma doença sem fim."], "np": 1},
+  {"v": 18, "l": ["Coisas boas oferecidas a uma boca fechada", "são como iguarias postas sobre um túmulo."], "np": 1},
+  {"v": 19, "l": ["De que serve a oferenda a um ídolo?", "Ele não come nem sente o cheiro:"]},
+  {"v": 20, "l": ["assim é aquele que o Senhor persegue", "e que carrega o salário da iniquidade:"]},
+  {"v": 21, "l": ["vê com os olhos e geme,", "como o eunuco que abraça uma virgem e suspira."]},
+  {"v": 22, "l": ["Não entregues a tua alma à tristeza", "e não te atormentes com os teus pensamentos."], "np": 1},
+  {"v": 23, "l": ["A alegria do coração é a vida do homem", "e um tesouro inesgotável de santidade;", "o júbilo do homem prolonga os seus dias."]},
+  {"v": 24, "l": ["Sê indulgente contigo mesmo, consola o teu coração", "e afasta para longe de ti a tristeza."]},
+  {"v": 25, "l": ["Pois a tristeza matou muitos,", "e não há proveito nela;"]},
+  {"v": 26, "l": ["a inveja e a ira encurtam os dias,", "e a preocupação traz a velhice antes do tempo."]},
+  {"v": 27, "l": ["O coração alegre e bom se revela nos banquetes,", "pois prepara com cuidado a sua mesa."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 12, "apos": "costelas", "texto": "Nota do tradutor: o castigo físico fazia parte da educação na época.", "origem": "projeto antigo, revista: mais curta"}
+ ],
+ "comentarios": {}
+}

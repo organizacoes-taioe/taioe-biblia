@@ -1,0 +1,50 @@
+{
+ "livro": "eclesiastico",
+ "cap": 28,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Perdoa ao teu próximo", "de": 1},
+  {"id": "2", "titulo": "As brigas", "de": 10},
+  {"id": "3", "titulo": "A língua maldizente", "de": 15}
+ ],
+ "texto": [
+  {"s": "Perdoa ao teu próximo"},
+  {"v": 1, "l": ["Quem quer se vingar encontrará a vingança do Senhor,", "que levará em conta rigorosa os seus pecados."]},
+  {"v": 2, "l": ["Perdoa ao teu próximo o mal que te fez,", "e então, quando pedires, os teus pecados serão perdoados."]},
+  {"v": 3, "l": ["Um homem guarda rancor contra outro homem", "e pede a Deus a cura?"], "np": 1},
+  {"v": 4, "l": ["Não tem misericórdia de um homem semelhante a ele", "e pede perdão pelos seus próprios pecados?"]},
+  {"v": 5, "l": ["Ele, que é carne, guarda rancor", "e pede a Deus o perdão?", "Quem intercederá pelos seus pecados?"]},
+  {"v": 6, "l": ["Lembra-te do teu fim e deixa de odiar,"], "np": 1},
+  {"v": 7, "l": ["lembra-te da corrupção e da morte, e permanece nos mandamentos."]},
+  {"v": 8, "l": ["Lembra-te dos mandamentos e não guardes ira contra o próximo;"]},
+  {"v": 9, "l": ["lembra-te da aliança do Altíssimo", "e não leves em conta a falta do próximo."]},
+  {"s": "As brigas"},
+  {"v": 10, "l": ["Afasta-te das brigas, e diminuirás os pecados;"]},
+  {"v": 11, "l": ["pois o homem colérico acende a briga,", "o pecador semeia a discórdia entre amigos", "e lança a inimizade no meio dos que vivem em paz."]},
+  {"v": 12, "l": ["O fogo arde conforme a lenha da floresta,", "a cólera do homem é conforme a sua força,", "e ele faz crescer a sua ira conforme a sua riqueza."]},
+  {"v": 13, "l": ["A disputa precipitada acende o fogo,", "a briga precipitada derrama sangue,", "e a língua que dá testemunho traz a morte."], "np": 1},
+  {"v": 14, "l": ["Se soprares uma faísca, ela se acenderá em fogo;", "se cuspires nela, ela se apagará:", "as duas coisas saem da tua boca."]},
+  {"s": "A língua maldizente"},
+  {"v": 15, "l": ["Maldito o intrigante e o de língua dupla,", "pois arruinou muitos que viviam em paz."]},
+  {"v": 16, "l": ["A língua de um terceiro abalou muitos", "e os dispersou de nação em nação;"]},
+  {"v": 17, "l": ["destruiu cidades fortificadas dos ricos", "e derrubou as casas dos grandes;"]},
+  {"v": 18, "l": ["abateu o poder dos povos", "e desfez nações fortes."]},
+  {"v": 19, "l": ["A língua de um terceiro fez repudiar mulheres corajosas", "e as privou do fruto dos seus trabalhos."], "np": 1},
+  {"v": 20, "l": ["Quem lhe dá atenção não terá descanso", "nem terá um amigo em quem descansar."]},
+  {"v": 21, "l": ["O golpe do chicote deixa uma marca roxa,", "mas o golpe da língua quebra os ossos;"], "np": 1},
+  {"v": 22, "l": ["muitos caíram ao fio da espada,", "mas não tantos quantos morreram por causa da língua."]},
+  {"v": 23, "l": ["Feliz quem está protegido dela,", "quem não passou pela sua fúria,", "quem não carregou o seu jugo", "e não foi preso nas suas correntes."], "np": 1},
+  {"v": 24, "l": ["Pois o seu jugo é um jugo de ferro,", "e as suas correntes são correntes de bronze;"]},
+  {"v": 25, "l": ["a morte que ela causa é uma morte terrível,", "e a morada dos mortos é preferível a ela."]},
+  {"v": 26, "l": ["Ela não terá domínio sobre os justos,", "e eles não serão queimados na sua chama;"], "np": 1},
+  {"v": 27, "l": ["os que abandonam a Deus cairão nela;", "ela arderá neles e não se apagará,", "será lançada contra eles como um leão", "e como um leopardo os despedaçará."]},
+  {"v": 28, "l": ["Cerca de espinhos os teus ouvidos,", "não escutes a língua maldosa,", "e põe portas e trancas na tua boca."], "np": 1},
+  {"v": 29, "l": ["Guarda sob selo o teu ouro e a tua prata,", "faze uma balança para as tuas palavras", "e um freio bem ajustado para a tua boca."]},
+  {"v": 30, "l": ["E toma cuidado para não escorregares com a língua,", "para não caíres diante dos inimigos que te espreitam", "e a tua queda ser incurável e mortal."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 16, "apos": "terceiro", "texto": "A língua do caluniador, que se mete entre duas pessoas.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}
