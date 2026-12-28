@@ -1,0 +1,76 @@
+{
+ "livro": "isaias",
+ "cap": 39,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "A embaixada da Babilônia", "de": 1}
+ ],
+ "texto": [
+  {"s": "A embaixada da Babilônia"},
+  {"v": 1, "t": "Naquele tempo, Merodac-Baladã, filho de Baladã, rei da Babilônia, enviou cartas e um presente a Ezequias, porque soubera que ele estivera doente e se restabelecera."},
+  {"v": 2, "t": "Ezequias alegrou-se com a chegada deles e mostrou-lhes a sua casa do tesouro: a prata, o ouro, os perfumes e o azeite fino, todo o seu arsenal e tudo o que havia nos seus tesouros. Não houve nada em sua casa e em todo o seu domínio que Ezequias não lhes mostrasse."},
+  {"v": 3, "t": "Então o profeta Isaías veio ter com o rei Ezequias e lhe perguntou: Que disseram esses homens, e de onde vieram a ti? Ezequias respondeu: Vieram de uma terra distante, da Babilônia.", "np": 1},
+  {"v": 4, "t": "Isaías perguntou: Que viram em tua casa? Ezequias respondeu: Viram tudo o que há em minha casa; não há nada nos meus tesouros que eu não lhes tenha mostrado."},
+  {"v": 5, "t": "Então Isaías disse a Ezequias: Ouve a palavra do Senhor dos exércitos:", "np": 1},
+  {"v": 6, "t": "Eis que virão dias em que tudo o que há em tua casa, e o que os teus pais acumularam até hoje, será levado para a Babilônia; não ficará nada, diz o Senhor."},
+  {"v": 7, "t": "E dos filhos que sairão de ti, que tu gerarás, tomarão alguns para serem eunucos no palácio do rei da Babilônia."},
+  {"v": 8, "t": "Ezequias disse a Isaías: É boa a palavra do Senhor que disseste. E disse: Sim, haverá paz e segurança nos meus dias."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Merodac-Baladã", "texto": "Merodac-Baladã, revoltado contra a Assíria, procurava aliados: a visita tinha fins políticos.", "origem": "como em 2 Rs 20,12"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "embaixada",
+     "titulo": "A embaixada da Babilônia: o rei combatido que agora recebe presentes",
+     "versiculos": [1],
+     "itens": [
+      {"id": "teodoreto-isaias-39-1-inimigos-viram-amigos", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário a Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 39,1-3 (texto digital de khazarzar (ed. A. Möhle, 1932))", "texto": "Por isso Deus lhe envia o profeta e pergunta de onde eram os que chegaram e qual o motivo que os trouxe, quase como se dissesse: «Eu sou o autor disso; pois quem há pouco era combatido por eles e lhes prometia tributo, agora recebe deles presentes e tributo e é convidado a ser amigo.»", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Διὰ τοῦτο πέμπει μὲν πρὸς αὐτὸν τὸν προφήτην, πυνθάνεται δὲ καὶ πόθεν οἱ ἀφιγμένοι καὶ τίς αὐτοὺς ἤγαγε πρόφασις μονονουχὶ λέγων ὡς· Ἐγὼ τούτων αἴτιος, ὁ γὰρ πρὸ βραχέος ὑπ' αὐτῶν πολεμούμενος καὶ φόρον αὐτοῖς ὑπισχνούμενος νῦν παρ' αὐτῶν δέχῃ δῶρα καὶ φόρον καὶ φίλος γενέσθαι παρακαλεῖ."},
+      {"id": "tomas-isaiam-39-1-embaixada-e-sinal-do-sol", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Exposição sobre Isaías (Expositio super Isaiam ad litteram)", "passagem": "Expositio super Isaiam, cap. 39 (ed. Leonina, t. 28 (Corpus Thomisticum))", "texto": "Primeiro apresenta o envio dos mensageiros: «o rei da Babilônia», que então estava sujeito aos assírios. «Livros», isto é, cartas. «Soubera», mas sobretudo por causa do sinal que tinham visto no retorno do sol.", "link": "https://www.corpusthomisticum.org/cis34.html", "original": "Primo ponit nuntiorum missionem: rex Babylonis qui tunc suberat Assyriis. Libros, epistolas. Audierat, sed maxime propter signum quod in solis reversione viderant."}
+     ]
+    },
+    {
+     "id": "tesouros-mostrados",
+     "titulo": "Ezequias mostra os tesouros: a vanglória depois das grandes graças",
+     "versiculos": [2],
+     "itens": [
+      {"id": "dionisio-isaiam-39-2-vangloria-apos-gracas", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário a Isaías (Enarratio in Isaiam prophetam)", "passagem": "art. 67, sobre Is 39,2 (Opera omnia, t. 8, Montreuil, 1899)", "texto": "Querendo, pois, o Senhor que ele lançasse fora o que trazia no coração, permitiu que fosse tentado e vencido. Com isso aprendemos a nunca nos apoiar nos próprios méritos e a não nos julgar seguros contra a vanglória, que costuma atacar com mais força mesmo depois de extirpados os outros vícios e alcançadas grandes graças.", "link": "https://archive.org/details/operaomniainunum08deni", "original": "Volens ergo Dominus ut evomeret quod corde gerebat, permisit eum tentari et vinci. Ex quo docemur, ut nunquam propriis meritis innitamur, nec de vana gloria securi simus, quae etiam ceteris vitiis exstirpatis, et magnis gratiis acquisitis, gravius solet instare."},
+      {"id": "teodoreto-isaias-39-2-ocasiao-de-ensinar", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário a Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 39,2 (texto digital de khazarzar (ed. A. Möhle, 1932))", "texto": "O rei piedoso não devia ensoberbecer-se por essas coisas, nem mostrá-las aos que chegaram, mas ensinar o poder de Deus, anunciar os seus grandíssimos prodígios, guiá-los até a verdade e fazer da embaixada uma ocasião de ensino.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "οὐ γὰρ ἐπὶ τούτοις ἔδει μέγα φρονῆσαι τὸν εὐσεβῆ βασιλέα οὐδὲ ταῦτα τοῖς ἀφιγμένοις ἐπιδεῖξαι ἀλλὰ τοῦ θεοῦ διδάξαι τὴν δύναμιν καὶ κηρύξαι τὰ μέγιστα θαύματα καὶ πρὸς τὴν ἀλήθειαν ποδηγῆσαι καὶ πρόφασιν διδασκαλίας τὴν πρεσβείαν ποιήσασθαι."}
+     ]
+    },
+    {
+     "id": "perguntas-do-profeta",
+     "titulo": "«Que viram em tua casa?»: as perguntas do profeta e a resposta pela metade",
+     "versiculos": [3, 4],
+     "itens": [
+      {"id": "jeronimo-isaias-39-3-vieram-a-mim", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Isaías (Commentaria in Isaiam), livro XI", "passagem": "sobre Is 39,3 (PL 24, col. 0399A)", "texto": "Quanto mais distante é a terra de onde vieram, tanto mais glorioso se torna aquele por cuja causa vieram. «Vieram», diz ele, «a mim», quando deveria ter dito: vieram para glorificar a Deus pela grandeza do sinal, vieram da Babilônia, a cidade mais poderosa do mundo inteiro.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "De terra longinqua venerunt ad me, de Babylone: quod quanto terra longior sit unde venerunt, tanto iste gloriosior propter quem venerint. Et venerunt, inquit, ad me; qui debuerat dicere, venerunt ad glorificandum Deum pro signi magnitudine, de Babylone, quae urbs in toto orbe potentissima est."},
+      {"id": "dionisio-isaiam-39-3-4-resposta-pela-metade", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário a Isaías (Enarratio in Isaiam prophetam)", "passagem": "art. 67, sobre Is 39,3-4 (Opera omnia, t. 8, Montreuil, 1899)", "texto": "Isaías perguntou duas coisas, mas Ezequias só respondeu a uma, isto é, de onde tinham vindo; não disse o que lhe tinham falado. E as palavras «Vieram a mim de uma terra distante, da Babilônia», ele as proferiu com certa altivez de coração, mostrando-se tanto mais glorioso quanto mais distante era a terra e mais ilustre a cidade de onde eles tinham vindo.", "link": "https://archive.org/details/operaomniainunum08deni", "original": "Isaias duo quaesivit, sed Ezechias non respondit nisi ad unum, videlicet unde venissent : non autem dixit quid sibi locuti fuerint. Et quod ait, De terra longinqua venerunt ad me, de Babylone, cum quadam cordis magnitudine protulit, ostendens se tanto gloriosiorem, quanto illi de terra longinquiori et urbe eminentiori venerunt."},
+      {"id": "jeronimo-isaias-39-4-cala-o-resto", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Isaías (Commentaria in Isaiam), livro XI", "passagem": "sobre Is 39,4 (PL 24, col. 0399B)", "texto": "E ele respondeu em parte a verdade: que viram tudo o que havia na sua casa, e que não houve coisa que não lhes tivesse mostrado nos seus tesouros. Mas cala outra coisa, pela qual temia ofender: que lhes mostrou tudo o que tinha em seu poder; sem dúvida, também os objetos do Templo.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Et ille respondit ex parte verum, quod omnia viderint in domo illius, nec fuerit res quam non ostenderit eis in thesauris suis. Sed alterum tacet, de quo verebatur offensam, quod ostenderit eis cuncta quae haberet in potestate sua; haud dubium quin et Templi supellectilem."}
+     ]
+    },
+    {
+     "id": "riqueza-que-passa",
+     "titulo": "«Não ficará nada»: a riqueza que passa e o castigo de quem a ostenta",
+     "versiculos": [5, 6, 7],
+     "itens": [
+      {"id": "teodoreto-isaias-39-7-riqueza-passa-piedade-fica", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário a Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 39,6-7 (texto digital de khazarzar (ed. A. Möhle, 1932))", "texto": "Com isso mostra que a piedade, a justiça e a instrução ninguém poderá arrebatar, mas a riqueza não é um bem duradouro: é por natureza passageira, e ora dá brilho a este, ora àquele.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Δηλοῖ δὲ διὰ τούτων ὡς εὐσέβειαν μὲν καὶ δικαιοσύνην καὶ παιδείαν οὐδεὶς ἀφελέσθαι δυνήσεται, ὁ δὲ πλοῦτος οὐκ ἔστι μόνιμον ἀγαθόν· μεταβατικὴν γὰρ ἔχει τὴν φύσιν καὶ νῦν μὲν τοῦτον νῦν δὲ ἐκεῖνον λαμπρύνει."},
+      {"id": "lapide-isaiam-39-6-quem-ostenta-perde", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Isaías (Commentaria in Isaiam prophetam)", "passagem": "sobre Is 39,6 (Paris, Vivès, t. XI, 1866)", "texto": "Por este castigo vê-se que Ezequias pecou aqui por alguma vaidade e soberba, isto é, pela ostentação das suas riquezas, a que o levou uma embaixada tão honrosa dos babilônios: com isso se agradou de si mesmo e se envaideceu (embora talvez essa soberba tenha sido apenas venial). […] Note a justiça do castigo: quem ostenta as suas riquezas merece ser despojado delas.", "link": "https://archive.org/details/commentariainscr11lapi", "original": "Ex hac poena videtur, quod Ezechias hic peccarit aliqua vanitate et superbia, scilicet ostentatione divitiarum suarum, ad quam eum impulit tam honorifica legatio Babyloniorum : inde enim sibi placuit et intumuit (licet forte haec ejus superbia tantum fuerit venialis). [...] Nota justam poenam : qui opes suas ostentat meretur iis spoliari."}
+     ]
+    },
+    {
+     "id": "boa-palavra",
+     "titulo": "«É boa a palavra do Senhor»: a sentença aceita e o rei que esquece os outros",
+     "versiculos": [8],
+     "itens": [
+      {"id": "lapide-isaiam-39-8-e-boa-a-palavra", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Isaías (Commentaria in Isaiam prophetam)", "passagem": "sobre Is 39,8 (Paris, Vivès, t. XI, 1866)", "texto": "«É boa a palavra do Senhor.» Isto é: agrada-me a sentença do Senhor que castiga a minha vaidade; eu a aceito e a ela me submeto. Assim Semei, ao ouvir de Salomão: «No dia em que atravessares a torrente do Cedron, fica sabendo que serás morto», aceitou a sentença e respondeu: «Boa palavra. Como falou o rei, meu senhor, assim fará o teu servo».", "link": "https://archive.org/details/commentariainscr11lapi", "original": "Bonum verbum Domini. — Id est, placuit mihi Sententia Domini punientis meam vanitatem, accepto eam, illi me submitto. Sic Semei audiens a Salomone : « Quacumque die transieris torrentem Cedron, scito te interficiendum ; » acceptans sententiam respondit : « Bonus sermo, sicut locutus est dominus meus rex, sic faciet servus tuus »"},
+      {"id": "jeronimo-isaias-39-8-moises-paulo", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Isaías (Commentaria in Isaiam), livro XI", "passagem": "sobre Is 39,8 (PL 24, col. 0399B-0399C)", "texto": "Nisso ele é censurado pelos hebreus, por não ter imitado a bondade de Moisés, que disse ao Senhor: «Ou perdoa-lhes esta culpa, ou, se não o fizeres, risca-me do teu livro que escreveste.» Por isso também o apóstolo Paulo quer ser anátema, separado de Cristo, em favor dos seus irmãos, os israelitas; e por isso Ezequias não foi aprovado pelas palavras de Deus, que diz em seguida: «Consolai, consolai o meu povo, diz o vosso Deus», para que aqueles por quem ele não tinha rogado fossem consolados pela clemência do Senhor.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "In quo ab Hebraeis reprehenditur, cur non sit imitatus bonitatem Moysi, qui locutus ad Dominum est: Aut dimitte eis hanc noxam: aut si non facis, dele me de libro tuo, quem scripsisti. Unde et apostolus Paulus anathema vult esse a Christo pro fratribus suis qui sunt Israelitae; et propterea Ezechiam Dei sermonibus non probatum, qui in consequentibus loquitur: Consolamini, consolamini, populus meus, dicit Deus vester, ut pro quibus ille non rogaverat, Domini clementia consolentur"},
+      {"id": "teodoreto-isaias-39-8-rei-cuidar-dos-outros", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário a Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 39,8 (texto digital de khazarzar (ed. A. Möhle, 1932))", "texto": "É, pois, louvável que o rei tenha pedido a justiça junto com a paz, mas o pedido não é digno de um rei: quem cuida dos súditos deve ocupar-se inteiramente deles.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Ἐπαινετὸς μὲν οὖν ὁ βασιλεὺς τὴν δικαιοσύνην μετὰ τῆς εἰρήνης αἰτήσας, οὐ βασιλικὴ δὲ ὅμως ἡ αἴτησις· τὸν γὰρ τῶν ὑπηκόων κηδεμόνα πᾶσαν ἐκείνων προσήκει ποιεῖσθαι κηδεμονίαν·"}
+     ]
+    }
+   ]
+  }
+ }
+}
