@@ -42,7 +42,7 @@
   "lingua": "la",
   "original": "Nota super illud, nolite flere super mortuum, quod non multum plorandum est super mortuum propter planctus inutilitatem. Eccli. 38: ne dederis in tristitia cor tuum, sed repelle eam a te. Propter mortis communitatem. 2 Reg. 14: omnes morimur, et quasi aquae dilabimur in terram, quae non revertuntur. Propter culpae immunitatem. Sapien. 4: raptus est ne malitia mutaret intellectum illius, aut ne fictio deciperet animam illius. Propter laboris quietem. Apocalyp. 14: amodo jam dicit spiritus ut requiescant a laboribus suis. Propter gloriae consecutionem. 2 Corinth. 5: scimus enim, quod si terrestris domus nostra hujus habitationis dissolvatur, quod aedificationem ex Deo habemus, domum non manu factam, sed aeternam in caelis",
   "fonte_url": "https://www.corpusthomisticum.org/cph.html",
-  "traducao_pt": "Note-se, sobre as palavras «não choreis pelo morto», que não se deve chorar muito pelo morto, porque o pranto é inútil. Eclo 38: «Não entregues o teu coração à tristeza, mas afasta-a de ti». Porque a morte é comum a todos. 2Rs 14: «Todos morremos, e como água escorremos pela terra, e não voltamos». Porque o morto está livre de pecar. Sb 4: «Foi arrebatado, para que a malícia não lhe mudasse o entendimento, nem o engano seduzisse a sua alma». Pelo descanso dos trabalhos. Ap 14: «Desde agora, diz o Espírito, descansem dos seus trabalhos». Porque alcança a glória. 2Cor 5: «Sabemos que, se a nossa casa terrestre, esta morada, se desfizer, temos de Deus um edifício, uma casa não feita por mãos, mas eterna nos céus»",
+  "traducao_pt": "Note-se, sobre as palavras «não choreis pelo morto», que não se deve chorar muito pelo morto, porque o pranto é inútil. Eclo 38: «Não entregues o teu coração à tristeza, mas afasta-a de ti». Porque a morte é comum a todos. 2Rs 14: «Todos morremos, e como água escorremos pela terra, e não voltamos». Porque o morto está livre de pecar. Sb 4: «Foi arrebatado, para que a malícia não lhe mudasse o entendimento, nem o engano seduzisse a sua alma». Pelo descanso dos trabalhos. Ap 14: «Desde agora, diz o Espírito, descansem dos seus trabalhos». Porque alcança a glória. 2Cor 5: «Sabemos que, se a nossa casa terrestre, esta morada, se desfizer, temos de Deus um edifício, uma casa não feita por mãos, mas eterna nos céus».",
   "temas": [
    "luto",
    "morte"
@@ -156,13 +156,13 @@
  },
  {
   "id": "dionisio-jr22-22-pastores-vento",
-  "autor": "Dionísio Cartuxo",
+  "autor": "Dionísio, o Cartuxo",
   "autor_id": "Dionísio, o Cartuxo",
   "datas": "1402–1471",
   "titulo_autor": "monge cartuxo",
-  "obra": "Exposição sobre Jeremias (Enarratio in Ieremiam prophetam)",
+  "obra": "Exposição sobre o profeta Jeremias (Enarratio in Ieremiam prophetam)",
   "passagem": "sobre Jr 22,22",
-  "edicao": "Opera omnia, t. 9 (OCR)",
+  "edicao": "Opera omnia, t. 9",
   "capitulo": 22,
   "trecho": 3,
   "versiculos": [
@@ -171,13 +171,14 @@
   "lingua": "la",
   "original": "Omnes pastores tuos, id est sacerdotes ac principes, pascet ventus, id est, sua vanitate fallentur, atque inani spe quam in Ægyptiis habent, ad tempus recreabuntur, sed cito labentur",
   "fonte_url": "https://archive.org/details/operaomniainunum09deni",
-  "traducao_pt": "«Todos os teus pastores», isto é, os sacerdotes e os príncipes, «o vento os apascentará», isto é, serão enganados pela própria vaidade, e a vã esperança que põem nos egípcios os reanimará por um tempo, mas logo cairão",
+  "traducao_pt": "«Todos os teus pastores», isto é, os sacerdotes e os príncipes, «o vento os apascentará», isto é, serão enganados pela própria vaidade, e a vã esperança que põem nos egípcios os reanimará por um tempo, mas logo cairão.",
   "temas": [
    "falsa esperança"
   ],
   "resumo": "Alimentar-se de vento é confiar numa esperança que dura pouco.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Opera omnia, t. 9 (OCR)"
  },
  {
   "id": "tomas-jr22-13-salario",
@@ -239,7 +240,7 @@
   "titulo_autor": "jesuíta, exegeta",
   "obra": "Comentário a Jeremias (Commentaria in Ieremiam prophetam)",
   "passagem": "sobre Jr 22,16",
-  "edicao": "Commentaria, éd. Vivès, t. XII (OCR)",
+  "edicao": "Commentaria, éd. Vivès, t. XII",
   "capitulo": 22,
   "trecho": 2,
   "versiculos": [
@@ -255,7 +256,8 @@
   ],
   "resumo": "Conhecer a Deus é amá-lo na prática, e isso se vê no cuidado dos pobres.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Commentaria, éd. Vivès, t. XII (OCR)"
  },
  {
   "id": "lapide-jr22-2-liberdade-do-profeta",
@@ -265,7 +267,7 @@
   "titulo_autor": "jesuíta, exegeta",
   "obra": "Comentário a Jeremias (Commentaria in Ieremiam prophetam)",
   "passagem": "nota moral sobre Jr 22",
-  "edicao": "Commentaria, éd. Vivès, t. XII (OCR)",
+  "edicao": "Commentaria, éd. Vivès, t. XII",
   "capitulo": 22,
   "trecho": 1,
   "versiculos": [
@@ -275,14 +277,15 @@
   "lingua": "la",
   "original": "Moraliter nota hic, insignem libertatem Prophetæ ad increpandum etiam reges et principes. Ita Nathan libere increpavit David ob homicidium Uriæ, II Reg. xii, 4, et Elias Achab regem",
   "fonte_url": "https://archive.org/details/commentariainscr12lapi",
-  "traducao_pt": "Na ordem moral, note-se aqui a notável liberdade do profeta para repreender até os reis e os príncipes. Assim Natã repreendeu livremente Davi pelo homicídio de Urias (2Sm 12), e Elias, o rei Acab",
+  "traducao_pt": "Na ordem moral, note-se aqui a notável liberdade do profeta para repreender até os reis e os príncipes. Assim Natã repreendeu livremente Davi pelo homicídio de Urias (2Sm 12), e Elias, o rei Acab.",
   "temas": [
    "profeta",
    "coragem"
   ],
   "resumo": "O profeta desce ao palácio e repreende o rei sem medo.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Commentaria, éd. Vivès, t. XII (OCR)"
  },
  {
   "id": "tomas-jr22-8-9-pergunta-das-nacoes",
@@ -312,13 +315,13 @@
  },
  {
   "id": "dionisio-jr22-19-sepultura-dos-mundanos",
-  "autor": "Dionísio Cartuxo",
+  "autor": "Dionísio, o Cartuxo",
   "autor_id": "Dionísio, o Cartuxo",
   "datas": "1402–1471",
   "titulo_autor": "monge cartuxo",
-  "obra": "Exposição sobre Jeremias (Enarratio in Ieremiam prophetam)",
+  "obra": "Exposição sobre o profeta Jeremias (Enarratio in Ieremiam prophetam)",
   "passagem": "sobre Jr 22,19 (sentido moral)",
-  "edicao": "Opera omnia, t. 9 (OCR)",
+  "edicao": "Opera omnia, t. 9",
   "capitulo": 22,
   "trecho": 2,
   "versiculos": [
@@ -334,7 +337,8 @@
   ],
   "resumo": "A sepultura do jumento figura o fim de quem só amou o mundo.",
   "relevancia": 1,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Opera omnia, t. 9 (OCR)"
  },
  {
   "id": "lapide-jr22-15-cedro-nao-eterniza",
@@ -344,7 +348,7 @@
   "titulo_autor": "jesuíta, exegeta",
   "obra": "Comentário a Jeremias (Commentaria in Ieremiam prophetam)",
   "passagem": "sobre Jr 22,15",
-  "edicao": "Commentaria, éd. Vivès, t. XII (OCR)",
+  "edicao": "Commentaria, éd. Vivès, t. XII",
   "capitulo": 22,
   "trecho": 2,
   "versiculos": [
@@ -360,17 +364,18 @@
   ],
   "resumo": "O rei quer tornar-se eterno cercando-se de madeira que não apodrece.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Commentaria, éd. Vivès, t. XII (OCR)"
  },
  {
   "id": "dionisio-jr22-6-casa-real",
-  "autor": "Dionísio Cartuxo",
+  "autor": "Dionísio, o Cartuxo",
   "autor_id": "Dionísio, o Cartuxo",
   "datas": "1402–1471",
   "titulo_autor": "monge cartuxo",
-  "obra": "Exposição sobre Jeremias (Enarratio in Ieremiam prophetam)",
+  "obra": "Exposição sobre o profeta Jeremias (Enarratio in Ieremiam prophetam)",
   "passagem": "sobre Jr 22,6",
-  "edicao": "Opera omnia, t. 9 (OCR)",
+  "edicao": "Opera omnia, t. 9",
   "capitulo": 22,
   "trecho": 1,
   "versiculos": [
@@ -379,13 +384,14 @@
   "lingua": "la",
   "original": "certum est hoc loco per Galaad intelligi regiam dignitatem ac stirpem, quæ dicitur caput esse Libani, id est Judaici regni, instar montis Libani in excelso locati",
   "fonte_url": "https://archive.org/details/operaomniainunum09deni",
-  "traducao_pt": "é certo que neste lugar se entende por Galaad a dignidade e a estirpe real, que se diz ser o cume do Líbano, isto é, do reino de Judá, colocada no alto como o monte Líbano",
+  "traducao_pt": "É certo que neste lugar se entende por Galaad a dignidade e a estirpe real, que se diz ser o cume do Líbano, isto é, do reino de Judá, colocada no alto como o monte Líbano.",
   "temas": [
    "casa real"
   ],
   "resumo": "Galaad e o Líbano são a própria casa real, posta no alto.",
   "relevancia": 1,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Opera omnia, t. 9 (OCR)"
  },
  {
   "id": "antonio-jr22-19-sepultura-do-jumento",
@@ -395,7 +401,7 @@
   "titulo_autor": "presbítero e doutor da Igreja",
   "obra": "Sermões (Sermones dominicales et festivi)",
   "passagem": "sermão do 1º domingo depois de Pentecostes, sobre Jr 22,18-19",
-  "edicao": "texto de documentacatholicaomnia.eu (ed. crítica, Pádua, 1979); trecho curto",
+  "edicao": "ed. crítica, Pádua, 1979",
   "capitulo": 22,
   "trecho": 2,
   "versiculos": [
@@ -411,7 +417,8 @@
   ],
   "resumo": "Do avarento sobra a herança para os outros, o corpo para os vermes e a alma perdida.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "texto de documentacatholicaomnia.eu (ed. crítica, Pádua, 1979); trecho curto"
  },
  {
   "id": "belarmino-jr22-30-reino-nao-temporal",
@@ -421,7 +428,7 @@
   "titulo_autor": "bispo e doutor da Igreja",
   "obra": "Controvérsias: O Romano Pontífice (De Romano Pontifice)",
   "passagem": "sobre Jr 22,30",
-  "edicao": "Opera omnia, Vivès, t. 2 (OCR)",
+  "edicao": "Opera omnia, Vivès, t. 2",
   "capitulo": 22,
   "trecho": 3,
   "versiculos": [
@@ -437,7 +444,8 @@
   ],
   "resumo": "Descendendo de Jeconias, Cristo não reina por herança temporal.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Opera omnia, Vivès, t. 2 (OCR)"
  },
  {
   "id": "tomas-mt-jr22-30-reino-espiritual",

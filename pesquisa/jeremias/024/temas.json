@@ -46,7 +46,10 @@
    ],
    "itens": [
     "ambrosiaster-quaest-jr24-6-replantar",
-    "lapide-jr24-6-tres-edificios"
+    {
+     "id": "lapide-jr24-6-tres-edificios",
+     "texto": "«Eu os edificarei», isto é, eu lhes darei morada estável, primeiro em Jerusalém, depois na Igreja de Cristo, em terceiro lugar na Jerusalém celeste. Pois o texto se eleva até a Igreja.."
+    }
    ]
   },
   {
@@ -59,7 +62,10 @@
     "jeronimo-jr24-7-coracao-vontade-e-obra",
     "crisostomo-jr24-7-por-que-nao-antes",
     "tomas-jr24-7-coracao-obediencia",
-    "joao-paulo-ii-jr24-7-coracao-em-cristo"
+    {
+     "id": "joao-paulo-ii-jr24-7-coracao-em-cristo",
+     "texto": "Em Cristo, o Onipotente nos concede um coração capaz de conhecê-lo e de voltar a ele (cf. Jr 24,7) pelo caminho indicado pela «boa nova» de um Deus feito homem para que o homem pudesse tornar-se Deus.."
+    }
    ]
   },
   {
@@ -73,7 +79,10 @@
    "itens": [
     "crisostomo-jr24-8-patria-sem-virtude",
     "teodoreto-jr24-8-10-os-que-fugiram-para-o-egito",
-    "tomas-jr24-9-proverbio-instrucao"
+    {
+     "id": "tomas-jr24-9-proverbio-instrucao",
+     "texto": "«como parábola», numa fala por comparação: o vosso castigo será contado como exemplo; «como provérbio», porque do que vos acontecer se tirará um provérbio para instrução dos outros."
+    }
    ]
   }
  ]

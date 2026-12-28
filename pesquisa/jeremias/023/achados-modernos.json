@@ -174,7 +174,7 @@
   "lingua": "la",
   "original": "verba mea sunt triticum ad reficiendum. Supra 14: inventi sunt sermones tui, et comedi eos; et factum est mihi verbum tuum in gaudium et laetitiam cordis mei. Psal. 118: quam dulcia faucibus meis eloquia tua, super mel ori meo. Et ignis, ad accendendum. Psal. 118: ignitum eloquium tuum vehementer. Et iterum 104: eloquium domini inflammavit eum. Malleus, ad emolliendum dura corda. Oseae 6: propter hoc dolavi in prophetis, et occidi eos in verbis oris mei. Et ideo non sunt miscenda spinis.",
   "fonte_url": "https://www.corpusthomisticum.org/cph.html",
-  "traducao_pt": "as minhas palavras são trigo para alimentar. [...] E «fogo», para acender. Sl 118: «A tua palavra é toda em brasa». E ainda o Sl 104: «A palavra do Senhor o abrasou». «Martelo», para amolecer os corações duros. Os 6: «Por isso os talhei pelos profetas e os matei com as palavras da minha boca». E por isso não se devem misturar com espinhos.",
+  "traducao_pt": "As minhas palavras são trigo para alimentar. [...] E «fogo», para acender. Sl 118: «A tua palavra é toda em brasa». E ainda o Sl 104: «A palavra do Senhor o abrasou». «Martelo», para amolecer os corações duros. Os 6: «Por isso os talhei pelos profetas e os matei com as palavras da minha boca». E por isso não se devem misturar com espinhos.",
   "temas": [
    "Palavra de Deus",
    "pregação"
@@ -226,7 +226,7 @@
   "lingua": "la",
   "original": "sicut enim Isaiae temporibus irridebant: manda, remanda, expecta, reexpecta, et cetera. Isa. 28, ita modo verbum quod Isaias adinvenerat quasi ad designandum poenae gravitatem, scilicet onus domini, irridebant.",
   "fonte_url": "https://www.corpusthomisticum.org/cph.html",
-  "traducao_pt": "pois assim como no tempo de Isaías zombavam: «manda, torna a mandar, espera, torna a esperar», etc. (Is 28), assim agora zombavam da palavra que Isaías tinha criado como que para designar a gravidade do castigo, isto é, o «fardo do Senhor».",
+  "traducao_pt": "Pois assim como no tempo de Isaías zombavam: «manda, torna a mandar, espera, torna a esperar», etc. (Is 28), assim agora zombavam da palavra que Isaías tinha criado como que para designar a gravidade do castigo, isto é, o «fardo do Senhor».",
   "temas": [
    "o fardo do Senhor",
    "zombaria"
@@ -241,9 +241,9 @@
   "autor_id": "Santo Afonso Maria de Ligório",
   "datas": "1696–1787",
   "titulo_autor": "bispo e doutor da Igreja",
-  "obra": "A verdadeira esposa de Jesus Cristo (La vera Sposa di Gesù Cristo)",
+  "obra": "A verdadeira esposa de Jesus Cristo (La vera sposa di Gesù Cristo)",
   "passagem": "sobre Jr 23,24",
-  "edicao": "IntraText",
+  "edicao": "",
   "capitulo": 23,
   "trecho": 3,
   "versiculos": [
@@ -258,7 +258,8 @@
   ],
   "resumo": "Estamos em Deus como a esponja no mar.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "IntraText"
  },
  {
   "id": "afonso-jr23-22-pregar-as-palavras-de-deus",
@@ -268,7 +269,7 @@
   "titulo_autor": "bispo e doutor da Igreja",
   "obra": "Carta a um religioso amigo (Lettera a un religioso amico)",
   "passagem": "sobre Jr 23,22",
-  "edicao": "IntraText",
+  "edicao": "",
   "capitulo": 23,
   "trecho": 2,
   "versiculos": [
@@ -283,7 +284,8 @@
   ],
   "resumo": "Quem prega a própria palavra em estilo rebuscado não converte.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "IntraText"
  },
  {
   "id": "afonso-jr23-19-tempestade-morte",
@@ -293,7 +295,7 @@
   "titulo_autor": "bispo e doutor da Igreja",
   "obra": "Sermões compendiados (Sermoni compendiati)",
   "passagem": "sobre Jr 23,19",
-  "edicao": "IntraText",
+  "edicao": "",
   "capitulo": 23,
   "trecho": 2,
   "versiculos": [
@@ -309,7 +311,8 @@
   ],
   "resumo": "A tempestade anunciada surpreende quem se iludiu até o fim.",
   "relevancia": 1,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "IntraText"
  },
  {
   "id": "afonso-jr23-11-caminho-escorregadio",
@@ -319,7 +322,7 @@
   "titulo_autor": "bispo e doutor da Igreja",
   "obra": "Selva de matérias pregáveis (Selva di materie predicabili)",
   "passagem": "sobre Jr 23,11-12",
-  "edicao": "IntraText",
+  "edicao": "",
   "capitulo": 23,
   "trecho": 2,
   "versiculos": [
@@ -336,7 +339,8 @@
   ],
   "resumo": "O mau hábito torna escorregadio o caminho do sacerdote infiel.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "IntraText"
  },
  {
   "id": "sales-jr23-21-missao-legitima",
@@ -346,7 +350,7 @@
   "titulo_autor": "bispo e doutor da Igreja",
   "obra": "As Controvérsias (Les Controverses)",
   "passagem": "parte I, cap. 1 (éd. d’Annecy, t. 1), sobre Jr 23,21",
-  "edicao": "éd. d’Annecy, t. 1 (OCR)",
+  "edicao": "éd. d’Annecy, t. 1",
   "capitulo": 23,
   "trecho": 2,
   "versiculos": [
@@ -362,7 +366,8 @@
   ],
   "resumo": "Ninguém se envia a si mesmo: a missão vem de Deus pela ordem da Igreja.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "éd. d’Annecy, t. 1 (OCR)"
  },
  {
   "id": "newman-jr23-6-nome-na-igreja",
@@ -525,13 +530,13 @@
  },
  {
   "id": "dionisio-jr23-15-mestres-da-igreja",
-  "autor": "Dionísio Cartuxo",
+  "autor": "Dionísio, o Cartuxo",
   "autor_id": "Dionísio, o Cartuxo",
   "datas": "1402–1471",
   "titulo_autor": "monge cartuxo",
-  "obra": "Exposição sobre Jeremias (Enarratio in Ieremiam prophetam)",
+  "obra": "Exposição sobre o profeta Jeremias (Enarratio in Ieremiam prophetam)",
   "passagem": "sobre Jr 23,15",
-  "edicao": "Opera omnia, t. 9 (OCR)",
+  "edicao": "Opera omnia, t. 9",
   "capitulo": 23,
   "trecho": 2,
   "versiculos": [
@@ -547,17 +552,18 @@
   ],
   "resumo": "A queda dos fiéis nasce muitas vezes do erro e da má vida dos mestres.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Opera omnia, t. 9 (OCR)"
  },
  {
   "id": "dionisio-jr23-24-escondidos-nas-trevas",
-  "autor": "Dionísio Cartuxo",
+  "autor": "Dionísio, o Cartuxo",
   "autor_id": "Dionísio, o Cartuxo",
   "datas": "1402–1471",
   "titulo_autor": "monge cartuxo",
-  "obra": "Exposição sobre Jeremias (Enarratio in Ieremiam prophetam)",
+  "obra": "Exposição sobre o profeta Jeremias (Enarratio in Ieremiam prophetam)",
   "passagem": "sobre Jr 23,24",
-  "edicao": "Opera omnia, t. 9 (OCR)",
+  "edicao": "Opera omnia, t. 9",
   "capitulo": 23,
   "trecho": 3,
   "versiculos": [
@@ -566,13 +572,14 @@
   "lingua": "la",
   "original": "non utique loca tenebrosa ac abdita aliquid possunt ab intuitu meo abscondere. Quidam nempe putabant ea quæ in tenebris ac abditis fiunt, non videri a Deo.",
   "fonte_url": "https://archive.org/details/operaomniainunum09deni",
-  "traducao_pt": "nem os lugares escuros e ocultos podem esconder coisa alguma do meu olhar. De fato, alguns pensavam que o que se faz nas trevas e nos esconderijos não é visto por Deus.",
+  "traducao_pt": "Nem os lugares escuros e ocultos podem esconder coisa alguma do meu olhar. De fato, alguns pensavam que o que se faz nas trevas e nos esconderijos não é visto por Deus.",
   "temas": [
    "onisciência"
   ],
   "resumo": "Não há escuridão que esconda o pecado do olhar de Deus.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Opera omnia, t. 9 (OCR)"
  },
  {
   "id": "antonio-jr23-29-martelo-pregador",
@@ -582,7 +589,7 @@
   "titulo_autor": "presbítero e doutor da Igreja",
   "obra": "Sermões (Sermones dominicales et festivi)",
   "passagem": "sermão do 12º domingo depois de Pentecostes",
-  "edicao": "texto de documentacatholicaomnia.eu (ed. crítica, Pádua, 1979); trecho curto",
+  "edicao": "ed. crítica, Pádua, 1979",
   "capitulo": 23,
   "trecho": 3,
   "versiculos": [
@@ -598,7 +605,8 @@
   ],
   "resumo": "O pregador que martela os outros não pode ficar insensível.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "texto de documentacatholicaomnia.eu (ed. crítica, Pádua, 1979); trecho curto"
  },
  {
   "id": "antonio-jr23-29-graca-martelo",
@@ -608,7 +616,7 @@
   "titulo_autor": "presbítero e doutor da Igreja",
   "obra": "Sermões (Sermones dominicales et festivi)",
   "passagem": "sermão do 1º domingo (n. 20), sobre Jr 23,29",
-  "edicao": "texto de documentacatholicaomnia.eu (ed. crítica, Pádua, 1979); trecho curto",
+  "edicao": "ed. crítica, Pádua, 1979",
   "capitulo": 23,
   "trecho": 3,
   "versiculos": [
@@ -624,7 +632,8 @@
   ],
   "resumo": "A graça quebra como martelo o coração endurecido.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "texto de documentacatholicaomnia.eu (ed. crítica, Pádua, 1979); trecho curto"
  },
  {
   "id": "antonio-jr23-30-32-palavras-alheias",
@@ -634,7 +643,7 @@
   "titulo_autor": "presbítero e doutor da Igreja",
   "obra": "Sermões (Sermones dominicales et festivi)",
   "passagem": "sermão de Pentecostes, sobre Jr 23,30-32",
-  "edicao": "texto de documentacatholicaomnia.eu (ed. crítica, Pádua, 1979); trecho curto",
+  "edicao": "ed. crítica, Pádua, 1979",
   "capitulo": 23,
   "trecho": 3,
   "versiculos": [
@@ -651,7 +660,8 @@
   ],
   "resumo": "Roubar as palavras é pregar o alheio como próprio, para a própria glória.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "texto de documentacatholicaomnia.eu (ed. crítica, Pádua, 1979); trecho curto"
  },
  {
   "id": "antonio-jr23-28-palha-mau-prelado",
@@ -661,7 +671,7 @@
   "titulo_autor": "presbítero e doutor da Igreja",
   "obra": "Sermões (Sermones dominicales et festivi)",
   "passagem": "sermão sobre os santos apóstolos Pedro e Paulo",
-  "edicao": "texto de documentacatholicaomnia.eu (ed. crítica, Pádua, 1979); trecho curto",
+  "edicao": "ed. crítica, Pádua, 1979",
   "capitulo": 23,
   "trecho": 3,
   "versiculos": [
@@ -676,7 +686,8 @@
   ],
   "resumo": "O prelado que só tem aparência é palha diante do trigo da Igreja.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "texto de documentacatholicaomnia.eu (ed. crítica, Pádua, 1979); trecho curto"
  },
  {
   "id": "antonio-jr23-15-falsos-profetas-hipocritas",
@@ -686,7 +697,7 @@
   "titulo_autor": "presbítero e doutor da Igreja",
   "obra": "Sermões (Sermones dominicales et festivi)",
   "passagem": "sermão do 8º domingo depois de Pentecostes",
-  "edicao": "texto de documentacatholicaomnia.eu (ed. crítica, Pádua, 1979); trecho curto",
+  "edicao": "ed. crítica, Pádua, 1979",
   "capitulo": 23,
   "trecho": 2,
   "versiculos": [
@@ -701,7 +712,8 @@
   ],
   "resumo": "O falso profeta de hoje é o hipócrita que contamina os outros.",
   "relevancia": 1,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "texto de documentacatholicaomnia.eu (ed. crítica, Pádua, 1979); trecho curto"
  },
  {
   "id": "tomas-suma-jr23-24-enche-todo-lugar",
@@ -736,7 +748,7 @@
   "titulo_autor": "bispo e doutor da Igreja",
   "obra": "Sermões (Conciones)",
   "passagem": "sermão sobre o salmo «Com ele estou na tribulação», sobre Jr 23,24",
-  "edicao": "Opera omnia, Vivès, t. 9 (OCR)",
+  "edicao": "Opera omnia, Vivès, t. 9",
   "capitulo": 23,
   "trecho": 3,
   "versiculos": [
@@ -752,7 +764,8 @@
   ],
   "resumo": "Deus está em toda parte, mas habita de modo próprio nos justos.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Opera omnia, Vivès, t. 9 (OCR)"
  },
  {
   "id": "belarmino-jr23-29-palavras-de-fogo",
@@ -762,7 +775,7 @@
   "titulo_autor": "bispo e doutor da Igreja",
   "obra": "Sermões (Conciones)",
   "passagem": "sermão sobre São Bartolomeu, sobre Jr 23,28-29",
-  "edicao": "Opera omnia, Vivès, t. 9 (OCR)",
+  "edicao": "Opera omnia, Vivès, t. 9",
   "capitulo": 23,
   "trecho": 3,
   "versiculos": [
@@ -778,7 +791,8 @@
   ],
   "resumo": "Palavras inflamadas, e não polidas, mudariam a face da Igreja.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Opera omnia, Vivès, t. 9 (OCR)"
  },
  {
   "id": "belarmino-jr23-21-quatro-modos-missao",
@@ -788,7 +802,7 @@
   "titulo_autor": "bispo e doutor da Igreja",
   "obra": "Controvérsias (Disputationes de controversiis)",
   "passagem": "controvérsia sobre os ministros, sobre Jr 23,21",
-  "edicao": "Opera omnia, Vivès, t. 7 (OCR)",
+  "edicao": "Opera omnia, Vivès, t. 7",
   "capitulo": 23,
   "trecho": 2,
   "versiculos": [
@@ -797,14 +811,15 @@
   "lingua": "la",
   "original": "quadruplex est missio. 1. Est a Deo solo, uti fuit Moysis, Christi, Apostolorum etc. 2. A Deo per homines, ut Josue. 3. Per homines tantum, ut cum per amicos ex carnali affectu quis ad Prælaturam intruditur. 4. A seipso, uti de Pseudo-Prophetis dicitur : Non mittebam eos, et ipsi currebant.",
   "fonte_url": "https://archive.org/details/operaomnia07bell",
-  "traducao_pt": "há quatro modos de ser enviado. 1. Só por Deus, como foram Moisés, Cristo, os Apóstolos etc. 2. Por Deus por meio de homens, como Josué. 3. Só por homens, como quando alguém é introduzido numa prelazia por amigos, por afeto carnal. 4. Por si mesmo, como se diz dos falsos profetas: «Eu não os enviei, e eles correram».",
+  "traducao_pt": "Há quatro modos de ser enviado. 1. Só por Deus, como foram Moisés, Cristo, os Apóstolos etc. 2. Por Deus por meio de homens, como Josué. 3. Só por homens, como quando alguém é introduzido numa prelazia por amigos, por afeto carnal. 4. Por si mesmo, como se diz dos falsos profetas: «Eu não os enviei, e eles correram».",
   "temas": [
    "vocação",
    "missão"
   ],
   "resumo": "Há quem corra enviado só por amigos ou por si mesmo.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Opera omnia, Vivès, t. 7 (OCR)"
  },
  {
   "id": "belarmino-jr23-16-21-falsos-profetas-hoje",
@@ -814,7 +829,7 @@
   "titulo_autor": "bispo e doutor da Igreja",
   "obra": "Sermões (Conciones)",
   "passagem": "sermão, sobre Jr 23,16-22",
-  "edicao": "Opera omnia, Vivès, t. 9 (OCR)",
+  "edicao": "Opera omnia, Vivès, t. 9",
   "capitulo": 23,
   "trecho": 2,
   "versiculos": [
@@ -832,7 +847,8 @@
   ],
   "resumo": "Um apelo a que os que enganam leiam a sério o oráculo.",
   "relevancia": 1,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Opera omnia, Vivès, t. 9 (OCR)"
  },
  {
   "id": "lourenco-jr23-28-29-trigo-e-palha",
@@ -842,7 +858,7 @@
   "titulo_autor": "presbítero e doutor da Igreja",
   "obra": "Sermões da Quaresma (Quadragesimale secundum)",
   "passagem": "sobre a semente que é a palavra de Deus, com Jr 23,28-29",
-  "edicao": "Opera omnia, vol. V, parte I (Pádua 1938; OCR)",
+  "edicao": "Opera omnia, vol. V, parte I (Pádua 1938)",
   "capitulo": 23,
   "trecho": 3,
   "versiculos": [
@@ -858,7 +874,8 @@
   ],
   "resumo": "Diante da palavra de Deus, os outros saberes são palha.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Opera omnia, vol. V, parte I (Pádua 1938; OCR)"
  },
  {
   "id": "belarmino-jr23-5-6-senhor-nossa-justica",
@@ -868,7 +885,7 @@
   "titulo_autor": "bispo e doutor da Igreja",
   "obra": "Controvérsias: Sobre Cristo (De Christo)",
   "passagem": "sobre Jr 23,5-6",
-  "edicao": "Opera omnia, Vivès, t. 1 (OCR)",
+  "edicao": "Opera omnia, Vivès, t. 1",
   "capitulo": 23,
   "trecho": 1,
   "versiculos": [
@@ -884,7 +901,8 @@
   ],
   "resumo": "O nome próprio do Deus verdadeiro é dado ao rebento de Davi: Cristo é Deus.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Opera omnia, Vivès, t. 1 (OCR)"
  },
  {
   "id": "lourenco-jr23-23-24-tome-e-o-ressuscitado",
@@ -894,7 +912,7 @@
   "titulo_autor": "presbítero e doutor da Igreja",
   "obra": "Sermões (Opera omnia)",
   "passagem": "sermão sobre São Tomé, com Jr 23,23-24",
-  "edicao": "Opera omnia, vol. IX, Sanctorale (Pádua 1944; OCR)",
+  "edicao": "Opera omnia, vol. IX, Sanctorale (Pádua 1944)",
   "capitulo": 23,
   "trecho": 3,
   "versiculos": [
@@ -911,7 +929,8 @@
   ],
   "resumo": "O Ressuscitado sabe o que Tomé disse na sua ausência: é o Deus que enche o céu e a terra.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Opera omnia, vol. IX, Sanctorale (Pádua 1944; OCR)"
  },
  {
   "id": "antonio-jr23-10-11-clerigos-acorrentados",
@@ -921,7 +940,7 @@
   "titulo_autor": "presbítero e doutor da Igreja",
   "obra": "Sermões (Sermones dominicales et festivi)",
   "passagem": "sermão do Domingo de Ramos, sobre Jr 23,10-15",
-  "edicao": "texto de documentacatholicaomnia.eu (ed. crítica, Pádua, 1979); trecho curto",
+  "edicao": "ed. crítica, Pádua, 1979",
   "capitulo": 23,
   "trecho": 2,
   "versiculos": [
@@ -939,6 +958,7 @@
   ],
   "resumo": "Riquezas, honras e prazeres acorrentam os maus clérigos.",
   "relevancia": 1,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "texto de documentacatholicaomnia.eu (ed. crítica, Pádua, 1979); trecho curto"
  }
 ]
