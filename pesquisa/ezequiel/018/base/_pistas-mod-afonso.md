@@ -1,0 +1,44 @@
+# Pistas (mod-afonso)
+
+- Santo Afonso, Apologia della Teologia Morale [078]: «domus Israel?» (Ez. 18. 31).~» — https://www.intratext.com/IXT/ITASA0000/_P3C.HTM#8F
+- Santo Afonso, Apologia della Teologia Morale [078]: «non recordabor» (Ez. 18. 21). Giunge» — https://www.intratext.com/IXT/ITASA0000/_P3D.HTM#79
+- Santo Afonso, Apologia della Teologia Morale [078]: «recordabuntur» (Ez. 18).8 Ed ecco» — https://www.intratext.com/IXT/ITASA0000/_P3P.HTM#AQ
+- Santo Afonso, Apologia della Teologia Morale [078]: «Ez. 18.~» — https://www.intratext.com/IXT/ITASA0000/_P7K.HTM#2OQKE
+- Santo Afonso, Virtù e pregi di S. Teresa [004]: «Ez. 18. 31. et 32.» — https://www.intratext.com/IXT/ITASA0000/_PG2.HTM#2P6S4
+- Santo Afonso, Degli abusi nel prender le messe [077]: «revertimini, et vivite. Ez. 18. 31. Quid» — https://www.intratext.com/IXT/ITASA0000/_PHB.HTM#27L
+- Santo Afonso, Degli abusi nel prender le messe [077]: «Revertimini, et vivite. Ez. 18. 32. Convertimini,» — https://www.intratext.com/IXT/ITASA0000/_PHE.HTM#6DR
+- Santo Afonso, Degli abusi nel prender le messe [077]: «poenitentiam, Ez. 18. 30. Solve» — https://www.intratext.com/IXT/ITASA0000/_PHE.HTM#6DY
+- Santo Afonso, Novena in onore di S. Michele [124]: «Ez. 18. 21. et 22.~» — https://www.intratext.com/IXT/ITASA0000/_P2W6.HTM#2YZ14
+- Santo Afonso, Novena in onore di S. Michele [124]: «Ez. 18. 21. et 22.~» — https://www.intratext.com/IXT/ITASA0000/_P2WC.HTM#2YZ54
+- Santo Afonso, Stimoli ad una religiosa [100]: «Ez. 18. 31.~» — https://www.intratext.com/IXT/ITASA0000/_P35S.HTM#308TU
+- Santo Afonso, Verità della Fede [069]: «revertimini, et vivite" (Ez. 18. 31 e 32).4» — https://www.intratext.com/IXT/ITASA0000/_P3CP.HTM#7V
+- Santo Afonso, Verità della Fede [069]: «non recordabor" (Ez. 18. 22)../.» — https://www.intratext.com/IXT/ITASA0000/_P3CR.HTM#3X
+- Santo Afonso, Verità della Fede [069]: «non recordabor" (Ez. 18. 21 et 22).~» — https://www.intratext.com/IXT/ITASA0000/_P3DH.HTM#6N
+- Santo Afonso, Verità della Fede [069]: «non recordabor" (Ez. 18. 21 et 22).~» — https://www.intratext.com/IXT/ITASA0000/_P3FS.HTM#3C
+- Santo Afonso, Affetti al sacro Cuore di Gesù [114]: «non recordabor (Ezech. XVIII, 22). Tutto» — https://www.intratext.com/IXT/ITASA0000/_P9.HTM#7F
+- Santo Afonso, Apologia della Teologia Morale [078]: «Revertimini, et vivite (Ezech. 18. 32)». Avete» — https://www.intratext.com/IXT/ITASA0000/_P29.HTM#OQ
+- Santo Afonso, Apologia della Teologia Morale [078]: «non recordabor» (Ezech. 18).12 Ma, dirà» — https://www.intratext.com/IXT/ITASA0000/_P2J.HTM#G2
+- Santo Afonso, Apologia della Teologia Morale [078]: «peccato morietur» (Ezech. 18. 24).~» — https://www.intratext.com/IXT/ITASA0000/_P50.HTM#ML
+- Santo Afonso, Consacrazione a S. Teresa [112]: «non recordabor (Ezech. XVIII, 21 et» — https://www.intratext.com/IXT/ITASA0000/_PE7.HTM#69
+- Santo Afonso, Formola della rinnovaz. dei voti [120]: «Ezech. 18. 20. ~ ~» — https://www.intratext.com/IXT/ITASA0000/_PUX.HTM#2TVN7
+- Santo Afonso, Istruzione al popolo [072]: «Ezech. 18. ~» — https://www.intratext.com/IXT/ITASA0000/_PXS.HTM#2U6A8
+- Santo Afonso, Messa e officio strapazzati [046]: «Revertimini et vivite (Ezech. XVIII, 31, 32).» — https://www.intratext.com/IXT/ITASA0000/_P2LI.HTM#2QF
+- Santo Afonso, Messa e officio strapazzati [046]: «non recordabor (Ezech. XVIII, 22). Subito» — https://www.intratext.com/IXT/ITASA0000/_P2LI.HTM#2WH
+- Santo Afonso, Messa e officio strapazzati [046]: «Ezech. 18. 31.~ ~» — https://www.intratext.com/IXT/ITASA0000/_P2LR.HTM#2WQAB
+- Santo Afonso, Messa e officio strapazzati [046]: «Ezech. 18. 22.~ ~» — https://www.intratext.com/IXT/ITASA0000/_P2LR.HTM#2WQAM
+- Santo Afonso, Novena in onore di S. Michele [124]: «Ezech. 18. 21. et 22.» — https://www.intratext.com/IXT/ITASA0000/_P2PI.HTM#2X84E
+- Santo Afonso, Pii riflessi…al santo amor di Dio [113]: «sarà ricordata) (Ezech. 18, 21 - 22).» — https://www.intratext.com/IXT/ITASA0000/_P2S5.HTM#FF
+- Santo Afonso, Pratica della virtù del mese [119]: «non recordabor (Ezech. XVIII, 21 et» — https://www.intratext.com/IXT/ITASA0000/_P2TA.HTM#DJ
+- Santo Afonso, Riflessioni utili a' Vescovi [006]: «non recordabor (Ezech. XVIII, 21, 22).» — https://www.intratext.com/IXT/ITASA0000/_P2Y8.HTM#UJ
+- Santo Afonso, Riflessioni utili a' Vescovi [006]: «non recordabor (Ezech. XVIII, 21, 22).» — https://www.intratext.com/IXT/ITASA0000/_P2YY.HTM#60W
+- Santo Afonso, Sermon marial inédit [121]: «Ezech. 18. 22.» — https://www.intratext.com/IXT/ITASA0000/_P31E.HTM#2ZQEZ
+- Santo Afonso, Sermon marial inédit [121]: «Ezech. 18. 32.» — https://www.intratext.com/IXT/ITASA0000/_P31L.HTM#2ZQV5
+- Santo Afonso, Sermon marial inédit [121]: «Ezech. 18. 32.» — https://www.intratext.com/IXT/ITASA0000/_P31Z.HTM#2ZRVB
+- Santo Afonso, Sermon marial inédit [121]: «Ezech. 18. 31.» — https://www.intratext.com/IXT/ITASA0000/_P31Z.HTM#2ZRVE
+- Santo Afonso, Sermon marial inédit [121]: «Ezech. 18. 21. et 22.» — https://www.intratext.com/IXT/ITASA0000/_P31Z.HTM#2ZRWR
+- Santo Afonso, Stimoli ad una religiosa [100]: «Ezech. 18. 23.~» — https://www.intratext.com/IXT/ITASA0000/_P35X.HTM#309CS
+- Santo Afonso, Stimoli ad una religiosa [100]: «Ezech. 18. 32.~» — https://www.intratext.com/IXT/ITASA0000/_P35Y.HTM#309FZ
+- Santo Afonso, Stimoli ad una religiosa [100]: «Ezech. 18. 32.~» — https://www.intratext.com/IXT/ITASA0000/_P35Y.HTM#309G5
+- Santo Afonso, Stimoli ad una religiosa [100]: «Ezech. 18. 25.~» — https://www.intratext.com/IXT/ITASA0000/_P35Y.HTM#309N0
+- Santo Afonso, Uniformità alla volontà di Dio [022]: «non recordabor (Ezech. XVIII, 21).30» — https://www.intratext.com/IXT/ITASA0000/_P38G.HTM#266
+- Santo Afonso, None: «Ezechiel. 18. 31.~» — https://www.intratext.com/IXT/ITASA0000/_P30G.HTM#2ZN64

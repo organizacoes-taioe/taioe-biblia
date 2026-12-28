@@ -1,0 +1,16 @@
+# Santo Tomás de Aquino: passagens que explicam Ezequiel 34
+- Autor: Santo Tomás de Aquino (c. 1225–1274)
+- Obra: I-II q. 102 a. 3 ad 8
+- Passagem: Ez 34; 1 trecho(s)
+- Edição: Corpus Thomisticum (texto latino)
+- Fonte: https://www.corpusthomisticum.org/sth2098.html
+- Cobre: parágrafos do artigo que citam e explicam o versículo (escolha por máquina)
+- Oriental: não
+- Língua: la
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/ez-mod-tomas.py
+
+> Escolha por máquina (resposta ou corpo com fórmula de explicação e texto do versículo): conferir se comenta ou só cita.
+
+**[I-II q. 102 a. 3 ad 8; Ez 34,3]**
+
+[38032] Iª-IIae q. 102 a. 3 ad 8 Ad octavum dicendum quod triplex erat sacrificiorum genus. Quoddam erat quod totum comburebatur, et hoc dicebatur holocaustum, quasi totum incensum. Huiusmodi enim sacrificium offerebatur Deo specialiter ad reverentiam maiestatis ipsius, et amorem bonitatis eius, et conveniebat perfectionis statui in impletione consiliorum. Et ideo totum comburebatur, ut sicut totum animal, resolutum in vaporem, sursum ascendebat, ita etiam significaretur totum hominem, et omnia quae ipsius sunt, Dei dominio esse subiecta, et ei esse offerenda. Aliud autem erat sacrificium pro peccato, quod offerebatur Deo ex necessitate remissionis peccati, et conveniebat statui poenitentium in satisfactione peccatorum. Quod dividebatur in duas partes, nam una pars eius comburebatur, alia vero cedebat in usum sacerdotum; ad significandum quod expiatio peccatorum fit a Deo per ministerium sacerdotum. Nisi quando offerebatur sacrificium pro peccato totius populi, vel specialiter pro peccato sacerdotis, tunc enim totum comburebatur. Non enim debebant in usum sacerdotum venire ea quae pro peccato eorum offerebantur, ut nihil peccati in eis remaneret. Et quia hoc non esset satisfactio pro peccato, si enim cederet in usum eorum pro quorum peccatis offerebatur, idem esse videretur ac si non offerrent. Tertium vero sacrificium vocabatur hostia pacifica, quae offerebatur Deo vel pro gratiarum actione, vel pro salute et prosperitate offerentium, ex debito beneficii vel accepti vel accipiendi, et convenit statui proficientium in impletione mandatorum. Et ista dividebantur in tres partes, nam una pars incendebatur ad honorem Dei, alia pars cedebat in usum sacerdotum, tertia vero pars in usum offerentium; ad significandum quod salus hominis procedit a Deo, dirigentibus ministris Dei, et cooperantibus ipsis hominibus qui salvantur. Hoc autem generaliter observabatur, quod sanguis et adeps non veniebant neque in usum sacerdotum, neque in usum offerentium, sed sanguis effundebatur ad crepidinem altaris, in honorem Dei; adeps vero adurebatur in igne. Cuius ratio una quidem fuit ad excludendam idololatriam. Idololatrae enim bibebant de sanguine victimarum, et comedebant adipes; secundum illud Deut. XXXII, de quorum victimis comedebant adipes, et bibebant vinum libaminum. Secunda ratio est ad informationem humanae vitae. Prohibebatur enim eis usus sanguinis, ad hoc quod horrerent humani sanguinis effusionem, unde dicitur Gen. IX, carnem cum sanguine non comedetis, sanguinem enim animarum vestrarum requiram. Esus vero adipum prohibebatur eis ad vitandam lasciviam, unde dici
