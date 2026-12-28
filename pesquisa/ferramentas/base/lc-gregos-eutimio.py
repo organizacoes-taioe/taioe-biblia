@@ -8,7 +8,7 @@ G = importlib.import_module('lc-gregos-comum')
 
 L = C.ler(os.path.join(C.RAIZ, 'cache', 'mateus', 'commentariusinqu02euth.txt')).split('\n')
 # primeira linha do primeiro título corrente «CAPVT n» de cada capítulo de Lucas (lidos à mão no OCR)
-INI = [15500, 16532, 18742, 20087, 21117, 21844, 22916, 23845, 25234, 26549, 28230, 29726, 31380, 32631, 33749, 35306, 36691, 37581, 38365, 39742, 40400, 40809, 42626, 43136]
+INI = [12500, 16532, 18742, 20087, 21117, 21844, 22916, 23845, 25234, 26549, 28230, 29726, 31380, 32631, 33749, 35306, 36691, 37581, 38365, 39742, 40400, 40809, 42626, 43136]
 fim = 44500
 
 

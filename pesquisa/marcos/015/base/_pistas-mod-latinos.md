@@ -1,0 +1,22 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Sermones de Sanctis, col. 1411 (cc 7333): «Marc. XV, 17» (v. 17)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1117A (cc 6956): «Marc. XV, 29 (nota de Migne)» (v. 29)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 0942B (cc 6956): «Marc. XV, 32» (v. 32)
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1384D (cc 6966): «Marc. XV, 1» (v. 1)
+- Santo Ambrósio (c. 340–397): mais 1 lugar(es) que citam ou tratam Mc 15, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Abacuc, col. 1309D (cc 7174): «Marc. XV (nota de Migne)» (v. 27)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 545 (cc 14951): «Marc. 15, 27» (v. 27)
+- Hieronymus Stridonensis, Epistulae 120-154 [CSEL], col. 15 (cc 14952): «Marc. 15, 21» (v. 21)
+- Gregorius I, Moralia, col. 0846A (cc 21427): «Marc. XV, 21» (v. 21)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0379B (cc 21450): «Marci XV, 39» (v. 39)
+- Hilarius Pictaviensis, De Trinitate, col. 0369A (cc 6871): «Marc. XV, 34» (v. 34)
+- Hilarius Pictaviensis, De Trinitate, col. 0397C (cc 6871): «Marc. XV, 34» (v. 34)
+- Santo Hilário de Poitiers (c. 310–367): mais 1 lugar(es) que citam ou tratam Mc 15, fora do teto.
+- Leo I, Sermones, col. 0317D (cc 7631): «Marc. XV, 38» (v. 38)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0923B (cc 11258): «Marc. XV, 39» (v. 39)
+- Bernardus Claraevallensis, In Epiphania Domini, col. 0149A (cc 11219): «Marc. XV, 39» (v. 39)
+- Beda, Allegorica expositio in Samuelem, col. 0632D (cc 8459): «Marc. XV (nota de Migne)» (v. 39)
+- Eucherius Lugdunensis, Instructiones, col. 0798D (cc 7551): «Marc. XV, 25» (v. 25)
+- Beda, Allegorica expositio in Esdram et Nehemiam, col. 0816D (cc 8457): «Marc. XV» (v. 36)
+- Outros Padres latinos (vários): mais 3 lugar(es) que citam ou tratam Mc 15, fora do teto.

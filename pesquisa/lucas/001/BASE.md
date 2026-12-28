@@ -37,7 +37,7 @@ que não é óbvio (`CAPITULO.md`, etapa 6).
 | Santo Epifânio de Salamina: passagens com o texto de Lc 1 | Lc 1 | trechos de ~150 palavras em torno da citação | sim | [epifanio-passagens.md](base/epifanio-passagens.md) (15 KB) |
 | São Josemaria: pontos que citam Lucas 1 | Lc 1; 8 de 34 ponto(s) | pontos inteiros que citam o capítulo (direitos autorais: citação curta) |  | [escriva-pontos-que-citam-lucas.md](base/escriva-pontos-que-citam-lucas.md) (5 KB) |
 | Eusébio de Cesareia, Fragmenta in Lucam | Lc 1 | os fragmentos do capítulo | sim | [eusebio-fragmenta-in-lucam.md](base/eusebio-fragmenta-in-lucam.md) (8 KB) |
-| Eutímio Zigabeno, Commentarius in Lucam (versão latina) | Lc 1 | as páginas latinas do capítulo | sim | [eutimio-in-lucam.md](base/eutimio-in-lucam.md) (11 KB) |
+| Eutímio Zigabeno, Commentarius in Lucam (versão latina) | Lc 1 | as páginas latinas do capítulo | sim | [eutimio-in-lucam.md](base/eutimio-in-lucam.md) (29 KB) |
 | Glosa ordinaria com Nicolau de Lira († 1349), Biblia sacra cum Glossa ordinaria et Postilla, t. V, In Lucam | Lc 1 | o capítulo (fronteiras aproximadas, com folga) |  | [glosa-lira-1603.md](base/glosa-lira-1603.md) (147 KB) |
 | Glosa ordinaria (escola de Anselmo de Laon, séc. XII; na PL sob Valafrido Estrabão), Glossa ordinaria, Evangelium secundum Lucam | Lc 1 | o capítulo (fronteiras aproximadas, com folga) |  | [glosa-ordinaria-lucam.md](base/glosa-ordinaria-lucam.md) (15 KB) |
 | Frei Luís de Granada (1504–1588; venerável, não canonizado): passagens sobre Lucas 1 | Lc 1; 8 trecho(s) | só as janelas em volta das citações de Lc 1 (corte APROXIMADO) |  | [granada-passagens.md](base/granada-passagens.md) (18 KB) |

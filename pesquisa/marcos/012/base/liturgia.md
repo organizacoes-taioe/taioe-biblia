@@ -1,0 +1,21 @@
+# Liturgia: onde Mc 12 é lido
+- Autor: Liturgia da Igreja
+- Obra: Lecionário da Missa (1981) e Ofício das Leituras
+- Passagem: Mc 12: 9 indicação(ões)
+- Edição: tabelas de Felix Just, S.J.
+- Fonte: https://catholic-resources.org/Lectionary/ (tabelas em cache)
+- Cobre: indicações de uso (domingos e férias; o texto é o do próprio Evangelho)
+- Oriental: não
+- Língua: en
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/mc-mod-igreja.py
+- Uso: só base litúrgica
+
+- Lecionário (Index-Sundays.htm): 152-B | 31st Sunday in Ordinary Time: Mark 12:28b-34
+- Lecionário (Index-Sundays.htm): 155-B | 32nd Sunday in Ordinary Time: Mark 12:38-44 or 12:41-44
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 9, Mon | 1+2 | 353: Mark 12:1-12
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 9, Tues | 1+2 | 354: Mark 12:13-17
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 9, Wed | 1+2 | 355: Mark 12:18-27
+- Lecionário (Index-Weekdays.htm): Lent, Week 3, Fri | 1+2 | 241: Mark 12:28b-34
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 9, Thurs | 1+2 | 356: Mark 12:28b-34
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 9, Fri | 1+2 | 357: Mark 12:35-37
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 9, Sat | 1+2 | 358: Mark 12:38-44

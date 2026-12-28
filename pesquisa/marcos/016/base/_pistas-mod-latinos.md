@@ -1,0 +1,27 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1960 (cc 21385): «Marc. XVI, 2 (nota de Migne)» (v. 2)
+- Augustinus Hipponensis, Epistolae, col. 0789 (cc 7300): «Marc. XVI, 16 (nota de Migne)» (v. 16)
+- Augustinus Hipponensis, De peccatorum meritis et remissione, col. 0187 (cc 7479): «Marc. XVI, 16 (nota de Migne)» (v. 16)
+- Santo Agostinho (354–430): mais 11 lugar(es) que citam ou tratam Mc 16, fora do teto.
+- Ambrosius Mediolanensis, De interpellatione Job et David, col. 0813B (cc 6955): «Marc. XVI, 17» (v. 17)
+- Ambrosius Mediolanensis, Apologia altera prophetae David, col. 0896D (cc 6946): «Marc. XVI, 20» (v. 20)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 0988B (cc 6956): «Marc. XVI, 15» (v. 15)
+- Santo Ambrósio (c. 340–397): mais 3 lugar(es) que citam ou tratam Mc 16, fora do teto.
+- Hieronymus Stridonensis, Epistolae, col. 0991 (cc 7132): «Marc. 16» (v. 8)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 41 (cc 14951): «Marc. 16, 9» (v. 9)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 545 (cc 14951): «Marc. 16, 9» (v. 9)
+- São Jerônimo (c. 347–420), fora do comentário: mais 2 lugar(es) que citam ou tratam Mc 16, fora do teto.
+- Gregorius I, Commentarii in librum I Regum, col. 0165B (cc 21352): «Marc. XVI, 16 (nota de Migne)» (v. 16)
+- Gregorius I, Expositio super Cantica canticorum, col. 0524D (cc 8105): «Marc. XVI, 15» (v. 15)
+- Gregorius I, Commentarii in librum I Regum, col. 0397B (cc 21352): «Marci XVI, 15» (v. 15)
+- São Gregório Magno (c. 540–604): mais 3 lugar(es) que citam ou tratam Mc 16, fora do teto.
+- Leo I, Epistolae, col. 1049A (cc 7630): «Marc. XVI, 16» (v. 16)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0710B (cc 11257): «Marc. XVI, 1 (nota de Migne)» (v. 1)
+- Bernardus Claraevallensis, De baptismo, col. 1036C (cc 11192): «Marc. XVI, 16» (v. 16)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 1099C (cc 11258): «Marc. XVI, 16 (nota de Migne)» (v. 16)
+- São Bernardo de Claraval (1090–1153): mais 11 lugar(es) que citam ou tratam Mc 16, fora do teto.
+- Beda, Allegorica expositio in Cantica canticorum, col. 1119C (cc 8455): «Marc. XVI (nota de Migne)» (v. 16)
+- Beda, De tabernaculo et vestibus sacerdotum, col. 0470A (cc 8463): «Marc. XVI (nota de Migne)» (v. 18)
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0205C (cc 21404): «Marc. XVI, 14 (nota de Migne)» (v. 14)
+- Outros Padres latinos (vários): mais 6 lugar(es) que citam ou tratam Mc 16, fora do teto.

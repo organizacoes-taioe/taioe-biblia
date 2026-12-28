@@ -1,0 +1,23 @@
+# Pistas (mod-papas)
+
+- Reconciliatio et Paenitentia (2 de dezembro de 1984) (Mc 15, 34 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html
+- 2 marzo 1988 (Mc 15, 39), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880302.html
+- 1° marzo 1989 (Mc 15, 46), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890301.html
+- Reconciliatio et Paenitentia (2 dicembre 1984) (Mc 15,34), só cita — http://www.vatican.va/content/john-paul-ii/it/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html
+- 6 febbraio 2008: Statio e processione penitenziale dalla Basilica di Sant'Anselmo alla Basilica di Santa Sabina - Santa Messa, benedizione e imposizione delle Ceneri (Mc 15,34), só cita — http://www.vatican.va/content/benedict-xvi/it/homilies/2008/documents/hf_ben-xvi_hom_20080206_ash-wednesday.html
+- Santa Messa con il Rito della Canonizzazione (20 ottobre 2024) (Mc 15,39), só cita — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20241020-omelia-canonizzazione.html
+- Udienza Generale del 10 settembre 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. III. La Pasqua di Gesù. 6. La morte. «Gesù, dando un forte grido, spirò» (Mc 15,37) (Mc 15,33), só cita — http://www.vatican.va/content/leo-xiv/it/audiences/2025/documents/20250910-udienza-generale.html
+- 7 dicembre 1988 (Mc 15, 37) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881207.html
+- 14 dicembre 1988 (Mc 15, 39) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881214.html
+- 11 gennaio 1989 (Mc 15, 37) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890111.html
+- Evangelium Vitae (25 de março de 1995) (Mc 15, 24-36) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Exortação Apostólica Dilexi Te do Santo Padre Leão XIV sobre o amor para com os pobres (4 de outubro de 2025) (Mc 15, 22) — http://www.vatican.va/content/leo-xiv/pt/apost_exhortations/documents/20251004-dilexi-te.html
+- Redemptoris Missio (7 dicembre 1990) (Mc 15,39) — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Udienza Generale del 10 settembre 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. III. La Pasqua di Gesù. 6. La morte. «Gesù, dando un forte grido, spirò» (Mc 15,37) (Mc 15,37) — http://www.vatican.va/content/leo-xiv/it/audiences/2025/documents/20250910-udienza-generale.html
+- Udienza Generale del 10 settembre 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. III. La Pasqua di Gesù. 6. La morte. «Gesù, dando un forte grido, spirò» (Mc 15,37) (Mc 15,37) — http://www.vatican.va/content/leo-xiv/it/audiences/2025/documents/20250910-udienza-generale.html
+- Udienza Generale del 10 settembre 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. III. La Pasqua di Gesù. 6. La morte. «Gesù, dando un forte grido, spirò» (Mc 15,37) (Mc 15,39) — http://www.vatican.va/content/leo-xiv/it/audiences/2025/documents/20250910-udienza-generale.html
+- Udienza Generale dell'8 aprile 2020 (Mc 15,39) — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200408_udienza-generale.html
+- Lumen fidei (29 giugno 2013) (Mc 15,34) — https://www.vatican.va/content/francesco/it/encyclicals/documents/papa-francesco_20130629_enciclica-lumen-fidei.html
+- Incontro internazionale di Preghiera per la Pace (20 ottobre 2020) (Mc 15,30) — https://www.vatican.va/content/francesco/it/homilies/2020/documents/papa-francesco_20201020_omelia-pace.html
+- Domenica delle Palme (28 marzo 2021) (Mc 15,39) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/papa-francesco_20210328_omelia-palme.html
+- Viaggio Apostolico a Malta: Incontro di Preghiera presso il Santuario Nazionale di "Ta' Pinu" a Gozo (2 aprile 2022) (Mc 15,34) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220402-malta-preghiera.html

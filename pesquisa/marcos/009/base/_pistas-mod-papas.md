@@ -1,0 +1,33 @@
+# Pistas (mod-papas)
+
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Mc 9, 17-27), só cita — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- Audiência Geral de 18 de janeiro de 2012: Semana de Oração pela Unidade dos Cristãos (Mc 9, 35), só cita — http://www.vatican.va/content/benedict-xvi/pt/audiences/2012/documents/hf_ben-xvi_aud_20120118.html
+- 18 marzo 1987 (Mc 9, 1), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870318.html
+- 7 settembre 1988 (Mc 9, 12), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880907.html
+- Visita Pastorale a L’Aquila: Santa Messa (28 agosto 2022) (Mc 9,23), só cita — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220828-omelia-laquila.html
+- Celebrazione eucaristica per l’inaugurazione della XVI Assemblea Generale Ordinaria del Sinodo (2 ottobre 2024) (Mc 9,38-39), só cita — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20241002-omelia-angeli-custodi.html
+- Dignitatis Humanae (Mc. 9, 23-24 [nota]), só cita — cache/2corintios/modernos67/vat/sel/vat-ii_decl_19651207_dignitatis-humanae_lt.html
+- Angelus, 8 marzo 2009 (Mc 9,7), só cita — http://www.vatican.va/content/benedict-xvi/it/angelus/2009/documents/hf_ben-xvi_ang_20090308.html
+- 3 novembre 2011: Cappella Papale in suffragio dei Cardinali e Vescovi defunti nel corso dell'anno (Mc 9,31), só cita — http://www.vatican.va/content/benedict-xvi/it/homilies/2011/documents/hf_ben-xvi_hom_20111103_suffragio.html
+- 1º febbraio 1989 (Mc 9,9) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890201.html
+- 21 giugno 1989 (Mc 9, 34) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890621.html
+- Evangelium Vitae (25 de março de 1995) (Mc 9, 29) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Angelus, 8 marzo 2009 (Mc 9,2-10) — http://www.vatican.va/content/benedict-xvi/it/angelus/2009/documents/hf_ben-xvi_ang_20090308.html
+- Angelus, 4 marzo 2012 (Mc 9,2) — http://www.vatican.va/content/benedict-xvi/it/angelus/2012/documents/hf_ben-xvi_ang_20120304.html
+- Angelus, 30 settembre 2012 (Mc 9,38-41) — http://www.vatican.va/content/benedict-xvi/it/angelus/2012/documents/hf_ben-xvi_ang_20120930.html
+- 15 aprile 2006: Veglia Pasquale nella Notte Santa (Mc 9, 10) — http://www.vatican.va/content/benedict-xvi/it/homilies/2006/documents/hf_ben-xvi_hom_20060415_veglia-pasquale.html
+- 11 aprile 2009: Veglia Pasquale nella Notte Santa (Mc 9, 10) — http://www.vatican.va/content/benedict-xvi/it/homilies/2009/documents/hf_ben-xvi_hom_20090411_veglia-pasquale.html
+- Angelus, 1° marzo 2015 (Mc 9,7) — https://www.vatican.va/content/francesco/it/angelus/2015/documents/papa-francesco_angelus_20150301.html
+- Angelus, 25 febbraio 2018, II Domenica di Quaresima (Mc 9,2-10) — https://www.vatican.va/content/francesco/it/angelus/2018/documents/papa-francesco_angelus_20180225.html
+- Angelus, 25 febbraio 2018, II Domenica di Quaresima (Mc 9,2) — https://www.vatican.va/content/francesco/it/angelus/2018/documents/papa-francesco_angelus_20180225.html
+- Angelus, 30 settembre 2018 (Mc 9,38-43) — https://www.vatican.va/content/francesco/it/angelus/2018/documents/papa-francesco_angelus_20180930.html
+- Angelus, 28 febbraio 2021 (Mc 9,2-10) — https://www.vatican.va/content/francesco/it/angelus/2021/documents/papa-francesco_angelus_20210228.html
+- Angelus, 26 settembre 2021 (Mc 9,38-41) — https://www.vatican.va/content/francesco/it/angelus/2021/documents/papa-francesco_angelus_20210926.html
+- Viaggio Apostolico - Cuba: Santa Messa nella Plaza de la Revolución a La Habana (20 settembre 2015) (Mc 9,33) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150920_cuba-omelia-la-habana.html
+- Viaggio Apostolico - Cuba: Santa Messa nella Plaza de la Revolución a La Habana (20 settembre 2015) (Mc 9,35) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150920_cuba-omelia-la-habana.html
+- Viaggio Apostolico - Cuba: Santa Messa nella Plaza de la Revolución a La Habana (20 settembre 2015) (Mc 9,35) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150920_cuba-omelia-la-habana.html
+- Viaggio Apostolico - Stati Uniti d'America: Santa Messa conclusiva dell’VIII Incontro Mondiale delle Famiglie nel B. Franklin Parkway (Philadelphia, 27 settembre 2015) (Mc 9,41) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150927_usa-omelia-famiglie.html
+- Visita del Santo Padre alla parrocchia romana «Santa Maria a Setteville» (15 gennaio 2017) (Mc 9,23-24) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170115_omelia-visita-pastorale.html
+- Viaggio Apostolico in Lituania: Santa Messa nel Parco Santakos a Kaunas (23 settembre 2018) (Mc 9,30-37) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180923_omelia-lituania-kaunas.html
+- Viaggio Apostolico in Lussemburgo e Belgio: Santa Messa e Beatificazione della Venerabile Serva di Dio Anne De Jésus nello Stadio “Re Baldovino” (Bruxelles, 29 settembre 2024) (Mc 9,42) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20240929-belgio-messa.html
+- Viaggio Apostolico in Lussemburgo e Belgio: Santa Messa e Beatificazione della Venerabile Serva di Dio Anne De Jésus nello Stadio “Re Baldovino” (Bruxelles, 29 settembre 2024) (Mc 9,38-43) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20240929-belgio-messa.html

@@ -1,0 +1,51 @@
+# Pistas (mod-papas)
+
+- 13 settembre 1989 (Mc 14, 24), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890913.html
+- 25 luglio 1990 (Mc 14, 36), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900725.html
+- 6 de junho de 2001 (Mc 14, 36), só cita — http://www.vatican.va/content/john-paul-ii/pt/audiences/2001/documents/hf_jp-ii_aud_20010606.html
+- 29 luglio 1987 (Mc 14, 23-24), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870729.html
+- 22 giugno 1988 (Mc 14, 22-24), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880622.html
+- 24 agosto 1988 (Mc 14, 36), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880824.html
+- 19 ottobre 1988 (Mc 14, 36), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881019.html
+- 19 ottobre 1988 (Mc 14, 36), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881019.html
+- Mysterium Fidei (3 de setembro 1965) (Mc 14,22-24 [nota]), só cita — http://www.vatican.va/content/paul-vi/pt/encyclicals/documents/hf_p-vi_enc_03091965_mysterium.html
+- 24 febbraio 1982, Mercoledì delle Ceneri (Mc 14,36), só cita — http://www.vatican.va/content/john-paul-ii/it/homilies/1982/documents/hf_jp-ii_hom_19820224_ceneri.html
+- Santa Messa del Crisma (6 aprile 2023) (Mc 14,71), só cita — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230406-omelia-crisma.html
+- Santa Messa e benedizione dei Palli per i nuovi Arcivescovi Metropoliti nella Solennità dei Santi Apostoli Pietro e Paolo (29 giugno 2021) (Mc 14,66-72), só cita — https://www.vatican.va/content/francesco/it/homilies/2021/documents/papa-francesco_20210629_omelia-pallio.html
+- 1° luglio 1987 (Mc 14, 36) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870701.html
+- 22 luglio 1987 (Mc 14, 34) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870722.html
+- 29 luglio 1987 (Mc 14, 23) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870729.html
+- 26 agosto 1987 (Mc 14, 61-62) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870826.html
+- 3 febbraio 1988 (Mc 14, 33-34) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880203.html
+- 23 marzo 1988 (Mc 14, 36) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880323.html
+- 30 marzo 1988 (Mc 14, 34) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880330.html
+- 13 luglio 1988 (Mc 14, 22-24) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880713.html
+- 28 settembre 1988 (Mc 14, 62) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880928.html
+- 28 settembre 1988 (Mc 14, 21) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880928.html
+- 26 ottobre 1988 (Mc 14, 22-24) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881026.html
+- 30 novembre 1988 (Mc 14, 36) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881130.html
+- 14 dicembre 1988 (Mc 14, 50) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881214.html
+- 12 aprile 1989 (Mc 14, 62) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890412.html
+- 3 ottobre 1990 (Mc 14, 36) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19901003.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Mc 14, 36) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Udienza Generale del 8 ottobre 2008: San Paolo (7). La relazione con il Gesù storico (Mc 14,36) — http://www.vatican.va/content/benedict-xvi/it/audiences/2008/documents/hf_ben-xvi_aud_20081008.html
+- Mulieris Dignitatem (15 agosto 1988) (Mc 14, 36) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Redemptoris Missio (7 dicembre 1990) (Mc 14,36) — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Udienza Generale del 6 agosto 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. III. La Pasqua di Gesù. 1. La preparazione della cena. «Là preparate per noi» (Mc 14,15) (Mc 14,15) — http://www.vatican.va/content/leo-xiv/it/audiences/2025/documents/20250806-udienza-generale.html
+- Udienza Generale del 6 agosto 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. III. La Pasqua di Gesù. 1. La preparazione della cena. «Là preparate per noi» (Mc 14,15) (Mc 14,12) — http://www.vatican.va/content/leo-xiv/it/audiences/2025/documents/20250806-udienza-generale.html
+- Udienza Generale del 13 agosto 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. III. La Pasqua di Gesù. 2. Il tradimento. «Sono forse io?» (Mc 14,19) (Mc 14,19) — http://www.vatican.va/content/leo-xiv/it/audiences/2025/documents/20250813-udienza-generale.html
+- Udienza Generale del 13 agosto 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. III. La Pasqua di Gesù. 2. Il tradimento. «Sono forse io?» (Mc 14,19) (Mc 14,18) — http://www.vatican.va/content/leo-xiv/it/audiences/2025/documents/20250813-udienza-generale.html
+- Udienza Generale del 13 agosto 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. III. La Pasqua di Gesù. 2. Il tradimento. «Sono forse io?» (Mc 14,19) (Mc 14,19) — http://www.vatican.va/content/leo-xiv/it/audiences/2025/documents/20250813-udienza-generale.html
+- Udienza Generale del 13 agosto 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. III. La Pasqua di Gesù. 2. Il tradimento. «Sono forse io?» (Mc 14,19) (Mc 14,21) — http://www.vatican.va/content/leo-xiv/it/audiences/2025/documents/20250813-udienza-generale.html
+- Udienza Generale del 27 agosto 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. III. La Pasqua di Gesù. 4. La consegna. «Chi cercate?» (Gv 18,4) (Mc 14,51) — http://www.vatican.va/content/leo-xiv/it/audiences/2025/documents/20250827-udienza-generale.html
+- Udienza Generale del 19 ottobre 2016: 33. Dar da Mangiare agli affamati. Dar da bere agli assetati (Mc 14,16) — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20161019_udienza-generale.html
+- Udienza Generale del 7 marzo 2018: La Santa Messa - 12. Liturgia eucaristica: II. Preghiera eucaristica (Mc 14,23) — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20180307_udienza-generale.html
+- Udienza Generale del 17 aprile 2019, Catechesi - Pasqua: la preghiera al Padre nella prova (Mc 14,33-36) — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190417_udienza-generale.html
+- Udienza Generale del 15 maggio 2019 - Catechesi sul “Padre nostro” - 15. Ma liberaci dal male (Mc 14,36) — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190515_udienza-generale.html
+- Udienza Generale del 22 maggio 2019 - Catechesi sul “Padre nostro”: 16. Ovunque tu sia, invoca il Padre (Mc 14,36) — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190522_udienza-generale.html
+- Udienza Generale del 16 giugno 2021: Catechesi sulla preghiera - 38. La preghiera pasquale di Gesù per noi (Mc 14,36) — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20210616_udienza-generale.html
+- Santa Messa nella Solennità del Santissimo Corpo e Sangue di Cristo (Ostia, 3 giugno 2018) (Mc 14,12) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180603_omelia-corpusdomini-ostia.html
+- Santa Messa nella Solennità del Santissimo Corpo e Sangue di Cristo (Ostia, 3 giugno 2018) (Mc 14,22) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180603_omelia-corpusdomini-ostia.html
+- Santa Messa nella Solennità del Santissimo Corpo e Sangue di Cristo (6 giugno 2021) (Mc 14,12) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/papa-francesco_20210606_omelia-corpusdomini.html
+- Santa Messa del Crisma (28 marzo 2024) (Mc 14,30) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20240328-omelia-crisma.html
+- Santissimo Corpo e Sangue di Cristo – Santa Messa, Processione e Benedizione Eucaristica (2 giugno 2024) (Mc 14,22) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20240602-corpus-domini.html
