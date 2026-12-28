@@ -6,8 +6,8 @@
   "datas": "1696–1787",
   "titulo_autor": "bispo e doutor da Igreja",
   "obra": "Obra dogmática contra os reformadores (Opera dogmatica contro gli eretici pretesi riformati)",
-  "passagem": "Opera dogmatica, sessão XXV, § 2 (invocação dos santos), n. 12",
-  "edicao": "Opera omnia italiane, IntraText (cópia do web.archive.org)",
+  "passagem": "sessão XXV, § 2 (invocação dos santos), n. 12",
+  "edicao": "IntraText, italiano",
   "capitulo": 15,
   "trecho": 1,
   "versiculos": [
@@ -30,9 +30,9 @@
   "autor_id": "Frei Luís de Granada",
   "datas": "1504–1588",
   "titulo_autor": "frade dominicano, venerável",
-  "obra": "Obras (tomo XIV)",
-  "passagem": "Obras, t. 14, p. 177-178",
-  "edicao": "Obras, ed. J. Cuervo, t. 14 (OCR do archive.org)",
+  "obra": "Discurso do mistério da Encarnação do Filho de Deus (Discurso del misterio de la Encarnación del Hijo de Dios)",
+  "passagem": "t. 14, p. 177-178",
+  "edicao": "Obras, ed. J. Cuervo, t. 14",
   "capitulo": 15,
   "trecho": 1,
   "versiculos": [
@@ -41,14 +41,15 @@
   "lingua": "es",
   "original": "Y para mostrar la determinación que tiene de hacer justicia, cierra las puertas á las oraciones de los justos: y así manda al profeta Hieremías que no haga oración por su pueblo, porque no lo ha de oir, y no sólo á él, sino á otros santos no menores. Y así dice: Si se presentaren Moisén y Samuel delante de mí, no serán parte para reconciliarlos comigo.",
   "fonte_url": "https://archive.org/details/obrascue14luisuoft",
-  "traducao_pt": "E, para mostrar a determinação que tem de fazer justiça, fecha as portas às orações dos justos: e assim manda ao profeta Jeremias que não faça oração pelo seu povo, porque não o há de ouvir, e não só a ele, mas a outros santos não menores. E assim diz: Se Moisés e Samuel se apresentarem diante de mim, não conseguirão reconciliá-los comigo.",
+  "traducao_pt": "E, para mostrar a determinação que tem de fazer justiça, fecha as portas às orações dos justos: e assim manda ao profeta Jeremias que não faça oração pelo seu povo, porque não o há de ouvir, e não só a ele, mas a outros santos não menores. E assim diz: «Se Moisés e Samuel se apresentarem diante de mim, não conseguirão reconciliá-los comigo».",
   "temas": [
    "intercessão",
    "justiça"
   ],
   "resumo": "Há um ponto em que nem a oração dos maiores santos detém o castigo.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "OCR do archive.org"
  },
  {
   "id": "lapide-jr15-ajudar-a-quem-reza-por-nos",
@@ -56,9 +57,9 @@
   "autor_id": "Cornélio a Lápide",
   "datas": "1567–1637",
   "titulo_autor": "padre jesuíta, exegeta",
-  "obra": "Comentário ao profeta Jeremias (Commentaria in Ieremiam prophetam)",
+  "obra": "Comentário a Jeremias (Commentaria in Ieremiam prophetam)",
   "passagem": "capítulo 15, sobre o versículo 1",
-  "edicao": "Paris, Vivès, t. XII, 1866 (OCR do archive.org)",
+  "edicao": "Paris, Vivès, t. XII, 1866",
   "capitulo": 15,
   "trecho": 1,
   "versiculos": [
@@ -74,7 +75,8 @@
   ],
   "resumo": "A intercessão dos santos pede a cooperação de quem a recebe.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "OCR do archive.org"
  },
  {
   "id": "tomas-jr15-nao-por-falta-de-quem-ora",
@@ -91,9 +93,9 @@
    1
   ],
   "lingua": "la",
-  "original": "Primo ponitur repulsio orationis: si steterint Moyses et Samuel, qui efficaces fuerunt in orando, eo quod de populo soliciti et pro inimicis exoraverunt. De Moyse habetur Exod. 22: de Samuele 1 Reg. 12. Anima, affectus; ac si dicat: non est ex defectu orantis quod oratio non exauditur, sed ex defectu populi pro quo oratur.",
+  "original": "Primo ponitur repulsio orationis: si steterint Moyses et Samuel, qui efficaces fuerunt in orando, eo quod de populo soliciti et pro inimicis exoraverunt. [...] Anima, affectus; ac si dicat: non est ex defectu orantis quod oratio non exauditur, sed ex defectu populi pro quo oratur.",
   "fonte_url": "https://www.corpusthomisticum.org/cph.html",
-  "traducao_pt": "Primeiro, põe-se a recusa da oração: «se Moisés e Samuel se apresentassem», eles que foram eficazes em orar, porque rogaram solícitos pelo povo e pelos inimigos. De Moisés fala Ex 22; de Samuel, 1Rs 12. «A alma», o afeto; como se dissesse: não é por defeito de quem ora que a oração não é ouvida, mas por defeito do povo pelo qual se ora.",
+  "traducao_pt": "Primeiro, põe-se a recusa da oração: «se Moisés e Samuel se apresentassem», eles que foram eficazes em orar, porque rogaram solícitos pelo povo e pelos inimigos. [...] «A alma», o afeto; como se dissesse: não é por defeito de quem ora que a oração não é ouvida, mas por defeito do povo pelo qual se ora.",
   "temas": [
    "intercessão"
   ],
@@ -107,9 +109,9 @@
   "autor_id": "Dionísio, o Cartuxo",
   "datas": "1402–1471",
   "titulo_autor": "monge cartuxo",
-  "obra": "Comentário a Jeremias (Enarratio in Ieremiam prophetam)",
+  "obra": "Exposição sobre o profeta Jeremias (Enarratio in Ieremiam prophetam)",
   "passagem": "capítulo 15, sobre o versículo 5 (art. XXVIII)",
-  "edicao": "Opera omnia, t. 9, Montreuil, 1899–1900 (OCR do archive.org)",
+  "edicao": "Opera omnia, t. 9, Montreuil, 1899–1900",
   "capitulo": 15,
   "trecho": 2,
   "versiculos": [
@@ -125,7 +127,8 @@
   ],
   "resumo": "Quem pede orações deve também deixar de pecar.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "OCR do archive.org"
  },
  {
   "id": "afonso-jr15-virar-as-costas-a-deus",
@@ -134,8 +137,8 @@
   "datas": "1696–1787",
   "titulo_autor": "bispo e doutor da Igreja",
   "obra": "Preparação para a morte (Apparecchio alla morte)",
-  "passagem": "Preparação para a morte, consideração XV, ponto I",
-  "edicao": "Opera omnia italiane, IntraText (cópia do web.archive.org)",
+  "passagem": "consideração XV, ponto I",
+  "edicao": "IntraText, italiano",
   "capitulo": 15,
   "trecho": 2,
   "versiculos": [
@@ -159,9 +162,9 @@
   "autor_id": "Dionísio, o Cartuxo",
   "datas": "1402–1471",
   "titulo_autor": "monge cartuxo",
-  "obra": "Comentário a Jeremias (Enarratio in Ieremiam prophetam)",
+  "obra": "Exposição sobre o profeta Jeremias (Enarratio in Ieremiam prophetam)",
   "passagem": "capítulo 15, sobre o versículo 7 (art. XXVIII)",
-  "edicao": "Opera omnia, t. 9, Montreuil, 1899–1900 (OCR do archive.org)",
+  "edicao": "Opera omnia, t. 9, Montreuil, 1899–1900",
   "capitulo": 15,
   "trecho": 2,
   "versiculos": [
@@ -177,7 +180,8 @@
   ],
   "resumo": "A pá que joeira Judá é o juízo que Cristo trará.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "OCR do archive.org"
  },
  {
   "id": "dionisio-jr15-sol-que-se-poe-em-pleno-dia",
@@ -185,9 +189,9 @@
   "autor_id": "Dionísio, o Cartuxo",
   "datas": "1402–1471",
   "titulo_autor": "monge cartuxo",
-  "obra": "Comentário a Jeremias (Enarratio in Ieremiam prophetam)",
+  "obra": "Exposição sobre o profeta Jeremias (Enarratio in Ieremiam prophetam)",
   "passagem": "capítulo 15, sobre o versículo 9 (art. XXVIII)",
-  "edicao": "Opera omnia, t. 9, Montreuil, 1899–1900 (OCR do archive.org)",
+  "edicao": "Opera omnia, t. 9, Montreuil, 1899–1900",
   "capitulo": 15,
   "trecho": 2,
   "versiculos": [
@@ -202,7 +206,8 @@
   ],
   "resumo": "A desgraça escurece o dia enquanto para os outros ainda há luz.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "OCR do archive.org"
  },
  {
   "id": "lapide-jr15-homem-de-rixa-pelo-bem-comum",
@@ -210,16 +215,16 @@
   "autor_id": "Cornélio a Lápide",
   "datas": "1567–1637",
   "titulo_autor": "padre jesuíta, exegeta",
-  "obra": "Comentário ao profeta Jeremias (Commentaria in Ieremiam prophetam)",
+  "obra": "Comentário a Jeremias (Commentaria in Ieremiam prophetam)",
   "passagem": "capítulo 15, sobre o versículo 10",
-  "edicao": "Paris, Vivès, t. XII, 1866 (OCR do archive.org)",
+  "edicao": "Paris, Vivès, t. XII, 1866",
   "capitulo": 15,
   "trecho": 3,
   "versiculos": [
    10
   ],
   "lingua": "la",
-  "original": "Qui ergo reipublicæ commodis student, sunt viri rixæ. Talis vir rixe fuit S. Paulus;unde ipse aiebat : «Si adhuc hominibus placerem, Christi servus non essem",
+  "original": "Qui ergo reipublicæ commodis student, sunt viri rixæ. Talis vir rixe fuit S. Paulus;unde ipse aiebat : «Si adhuc hominibus placerem, Christi servus non essem ».",
   "fonte_url": "https://archive.org/details/commentariainscr12lapi",
   "traducao_pt": "Quem, portanto, se empenha no bem comum é homem de rixa. Homem de rixa desse tipo foi São Paulo; por isso ele mesmo dizia: «Se eu ainda agradasse aos homens, não seria servo de Cristo».",
   "temas": [
@@ -228,7 +233,8 @@
   ],
   "resumo": "Quem trabalha pelo bem de todos acaba homem de contenda, como São Paulo.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "OCR do archive.org"
  },
  {
   "id": "newman-jr15-alma-mansa-lancada-ao-combate",
@@ -265,7 +271,7 @@
   "titulo_autor": "cardeal dominicano, exegeta",
   "obra": "Postila sobre Jeremias (Postilla super Ieremiam)",
   "passagem": "capítulo 15, sobre o versículo 16",
-  "edicao": "Opera omnia, t. IV, 1669 (OCR do archive.org)",
+  "edicao": "Opera omnia, t. IV, 1669",
   "capitulo": 15,
   "trecho": 3,
   "versiculos": [
@@ -281,7 +287,8 @@
   ],
   "resumo": "A mesma palavra é alegria para quem a come e vergonha para os maus.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "OCR do archive.org"
  },
  {
   "id": "lapide-jr15-palavras-doces-depois-amargas",
@@ -289,9 +296,9 @@
   "autor_id": "Cornélio a Lápide",
   "datas": "1567–1637",
   "titulo_autor": "padre jesuíta, exegeta",
-  "obra": "Comentário ao profeta Jeremias (Commentaria in Ieremiam prophetam)",
+  "obra": "Comentário a Jeremias (Commentaria in Ieremiam prophetam)",
   "passagem": "capítulo 15, sobre o versículo 16",
-  "edicao": "Paris, Vivès, t. XII, 1866 (OCR do archive.org)",
+  "edicao": "Paris, Vivès, t. XII, 1866",
   "capitulo": 15,
   "trecho": 3,
   "versiculos": [
@@ -307,7 +314,8 @@
   ],
   "resumo": "A palavra devorada é doce, mas anunciá-la custa amargura.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "OCR do archive.org"
  },
  {
   "id": "tomas-jr15-comer-a-palavra-com-alegria",
@@ -343,8 +351,8 @@
   "datas": "1696–1787",
   "titulo_autor": "bispo e doutor da Igreja",
   "obra": "Preparação para a morte (Apparecchio alla morte)",
-  "passagem": "Preparação para a morte, consideração XIX, ponto I",
-  "edicao": "Opera omnia italiane, IntraText (cópia do web.archive.org)",
+  "passagem": "consideração XIX, ponto I",
+  "edicao": "IntraText, italiano",
   "capitulo": 15,
   "trecho": 3,
   "versiculos": [
@@ -368,9 +376,9 @@
   "autor_id": "Dionísio, o Cartuxo",
   "datas": "1402–1471",
   "titulo_autor": "monge cartuxo",
-  "obra": "Comentário a Jeremias (Enarratio in Ieremiam prophetam)",
+  "obra": "Exposição sobre o profeta Jeremias (Enarratio in Ieremiam prophetam)",
   "passagem": "capítulo 15, sobre o versículo 20 (art. XXVIII)",
-  "edicao": "Opera omnia, t. 9, Montreuil, 1899–1900 (OCR do archive.org)",
+  "edicao": "Opera omnia, t. 9, Montreuil, 1899–1900",
   "capitulo": 15,
   "trecho": 3,
   "versiculos": [
@@ -386,7 +394,8 @@
   ],
   "resumo": "Buscar a verdade traz adversários, mas Deus está com quem o faz.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "OCR do archive.org"
  },
  {
   "id": "tomas-jr15-pregador-boca-de-deus",

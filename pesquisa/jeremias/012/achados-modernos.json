@@ -5,9 +5,9 @@
   "autor_id": "Santo Afonso Maria de Ligório",
   "datas": "1696–1787",
   "titulo_autor": "bispo e doutor da Igreja",
-  "obra": "Sermões abreviados (Sermoni compendiati)",
-  "passagem": "Sermões abreviados, sermão XLI",
-  "edicao": "Opera omnia italiane, IntraText (cópia do web.archive.org)",
+  "obra": "Sermões compendiados (Sermoni compendiati)",
+  "passagem": "sermão XLI",
+  "edicao": "IntraText, italiano",
   "capitulo": 12,
   "trecho": 1,
   "versiculos": [
@@ -59,9 +59,9 @@
   "autor_id": "Dionísio, o Cartuxo",
   "datas": "1402–1471",
   "titulo_autor": "monge cartuxo",
-  "obra": "Comentário a Jeremias (Enarratio in Ieremiam prophetam)",
+  "obra": "Exposição sobre o profeta Jeremias (Enarratio in Ieremiam prophetam)",
   "passagem": "capítulo 12, sobre o versículo 2 (art. XXIV)",
-  "edicao": "Opera omnia, t. 9, Montreuil, 1899–1900 (OCR do archive.org)",
+  "edicao": "Opera omnia, t. 9, Montreuil, 1899–1900",
   "capitulo": 12,
   "trecho": 1,
   "versiculos": [
@@ -77,7 +77,8 @@
   ],
   "resumo": "Rezar, louvar e até pregar com a mente longe de Deus é honrá-lo só com os lábios.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "OCR do archive.org"
  },
  {
   "id": "afonso-jr12-engordados-para-o-matadouro",
@@ -85,9 +86,9 @@
   "autor_id": "Santo Afonso Maria de Ligório",
   "datas": "1696–1787",
   "titulo_autor": "bispo e doutor da Igreja",
-  "obra": "Nove discursos para os tempos de calamidades (Nove discorsi per li tempi di calamità)",
-  "passagem": "Nove discursos, discurso VII",
-  "edicao": "Opera omnia italiane, IntraText (cópia do web.archive.org)",
+  "obra": "Nove discursos para tempos de flagelos (Nove discorsi)",
+  "passagem": "discurso VII",
+  "edicao": "IntraText, italiano",
   "capitulo": 12,
   "trecho": 1,
   "versiculos": [
@@ -111,9 +112,9 @@
   "autor_id": "Dionísio, o Cartuxo",
   "datas": "1402–1471",
   "titulo_autor": "monge cartuxo",
-  "obra": "Comentário a Jeremias (Enarratio in Ieremiam prophetam)",
+  "obra": "Exposição sobre o profeta Jeremias (Enarratio in Ieremiam prophetam)",
   "passagem": "capítulo 12, sobre o versículo 4 (art. XXIV)",
-  "edicao": "Opera omnia, t. 9, Montreuil, 1899–1900 (OCR do archive.org)",
+  "edicao": "Opera omnia, t. 9, Montreuil, 1899–1900",
   "capitulo": 12,
   "trecho": 1,
   "versiculos": [
@@ -129,7 +130,8 @@
   ],
   "resumo": "Quem diz que Deus não verá o seu fim nega a providência.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "OCR do archive.org"
  },
  {
   "id": "lapide-jr12-com-os-pedestres-e-os-cavalos",
@@ -137,16 +139,16 @@
   "autor_id": "Cornélio a Lápide",
   "datas": "1567–1637",
   "titulo_autor": "padre jesuíta, exegeta",
-  "obra": "Comentário ao profeta Jeremias (Commentaria in Ieremiam prophetam)",
+  "obra": "Comentário a Jeremias (Commentaria in Ieremiam prophetam)",
   "passagem": "capítulo 12, sobre o versículo 5",
-  "edicao": "Paris, Vivès, t. XII, 1866 (OCR do archive.org)",
+  "edicao": "Paris, Vivès, t. XII, 1866",
   "capitulo": 12,
   "trecho": 1,
   "versiculos": [
    5
   ],
   "lingua": "la",
-  "original": "si cum peditibus, » etc., id est, sí Tropolo» visibilibus hostibus, scilicet mundo et carni, cum difficultate restitisti, quomodo equitibus, id est daemonibus invisibilibus, fortissimis et velocissimis, resistes? Rursum, si inferiorum contradictiones ferre non vales, quomodo prelatorum et principum infestationes sustinebis; disce ergo superare minora, ut assuescas superare majora.",
+  "original": "« Si cum peditibus, » etc., id est, si visibilibus hostibus, scilicet mundo et carni, cum difficultate restitisti, quomodo equitibus, id est daemonibus invisibilibus, fortissimis et velocissimis, resistes? Rursum, si inferiorum contradictiones ferre non vales, quomodo prelatorum et principum infestationes sustinebis; disce ergo superare minora, ut assuescas superare majora.",
   "fonte_url": "https://archive.org/details/commentariainscr12lapi",
   "traducao_pt": "«Se correndo com os que vão a pé», etc., isto é: se com dificuldade resististe aos inimigos visíveis, a saber, o mundo e a carne, como resistirás aos cavaleiros, isto é, aos demônios invisíveis, fortíssimos e velocíssimos? Do mesmo modo, se não consegues suportar as contradições dos inferiores, como sustentarás os ataques dos prelados e dos príncipes? Aprende, portanto, a vencer as coisas menores, para te habituares a vencer as maiores.",
   "temas": [
@@ -155,7 +157,8 @@
   ],
   "resumo": "Vencer as lutas pequenas prepara para as grandes.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "OCR do archive.org"
  },
  {
   "id": "tomas-jr12-vida-amada-entregue-por-caridade",
@@ -163,7 +166,7 @@
   "autor_id": "São Tomás de Aquino",
   "datas": "1225–1274",
   "titulo_autor": "presbítero e doutor da Igreja",
-  "obra": "Suma de Teologia (Summa theologiae)",
+  "obra": "Suma Teológica (Summa Theologiae)",
   "passagem": "III, q. 46, a. 6, ad 4",
   "edicao": "Corpus Thomisticum",
   "capitulo": 12,
@@ -174,7 +177,7 @@
   "lingua": "la",
   "original": "Christus vitam suam maxime dilectam exposuit propter bonum caritatis, secundum illud Ierem. XII, dedi dilectam animam meam in manibus inimicorum eius.",
   "fonte_url": "https://www.corpusthomisticum.org/sth4046.html",
-  "traducao_pt": "Cristo expôs a sua vida, sumamente amada, pelo bem da caridade, conforme aquilo de Jr 12: «entreguei a amada da minha alma nas mãos dos seus inimigos».",
+  "traducao_pt": "Cristo expôs a sua vida, sumamente amada, pelo bem da caridade, conforme aquilo de Jr 12: «entreguei a minha alma amada nas mãos dos seus inimigos».",
   "temas": [
    "Paixão",
    "caridade"
@@ -189,9 +192,9 @@
   "autor_id": "Cornélio a Lápide",
   "datas": "1567–1637",
   "titulo_autor": "padre jesuíta, exegeta",
-  "obra": "Comentário ao profeta Jeremias (Commentaria in Ieremiam prophetam)",
+  "obra": "Comentário a Jeremias (Commentaria in Ieremiam prophetam)",
   "passagem": "capítulo 12, sobre o versículo 9",
-  "edicao": "Paris, Vivès, t. XII, 1866 (OCR do archive.org)",
+  "edicao": "Paris, Vivès, t. XII, 1866",
   "capitulo": 12,
   "trecho": 2,
   "versiculos": [
@@ -207,7 +210,8 @@
   ],
   "resumo": "A ave de muitas cores é atacada pelas outras por ser diferente.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "OCR do archive.org"
  },
  {
   "id": "lapide-jr12-alma-porcao-desejavel",
@@ -215,9 +219,9 @@
   "autor_id": "Cornélio a Lápide",
   "datas": "1567–1637",
   "titulo_autor": "padre jesuíta, exegeta",
-  "obra": "Comentário ao profeta Jeremias (Commentaria in Ieremiam prophetam)",
+  "obra": "Comentário a Jeremias (Commentaria in Ieremiam prophetam)",
   "passagem": "capítulo 12, sobre o versículo 10",
-  "edicao": "Paris, Vivès, t. XII, 1866 (OCR do archive.org)",
+  "edicao": "Paris, Vivès, t. XII, 1866",
   "capitulo": 12,
   "trecho": 2,
   "versiculos": [
@@ -233,7 +237,8 @@
   ],
   "resumo": "A alma fiel é a porção desejável que Deus ama.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "OCR do archive.org"
  },
  {
   "id": "afonso-jr12-ninguem-medita-no-coracao",
@@ -242,8 +247,8 @@
   "datas": "1696–1787",
   "titulo_autor": "bispo e doutor da Igreja",
   "obra": "A verdadeira esposa de Jesus Cristo (La vera sposa di Gesù Cristo)",
-  "passagem": "A verdadeira esposa de Jesus Cristo, cap. XV, § 1",
-  "edicao": "Opera omnia italiane, IntraText (cópia do web.archive.org)",
+  "passagem": "cap. XV, § 1",
+  "edicao": "IntraText, italiano",
   "capitulo": 12,
   "trecho": 2,
   "versiculos": [
@@ -269,7 +274,7 @@
   "titulo_autor": "frade dominicano, venerável",
   "obra": "Livro da oração e meditação (Libro de la oración y meditación)",
   "passagem": "prólogo e argumento do livro",
-  "edicao": "Obras, ed. J. Cuervo, t. 2 (OCR do archive.org)",
+  "edicao": "Obras, ed. J. Cuervo, t. 2",
   "capitulo": 12,
   "trecho": 2,
   "versiculos": [
@@ -278,14 +283,15 @@
   "lingua": "es",
   "original": "Lo que me movió á tratar esta materia, fué tener entendido que la principal causa de todos los males que hay en el mundo, es falta de consideración, como lo significó el profeta Hieremías cuando dijo: Asolada y destruida está toda la tierra, porque no hay quien se pare á pensar con atención las cosas de Dios.",
   "fonte_url": "https://archive.org/details/obrascue02luisuoft",
-  "traducao_pt": "O que me moveu a tratar desta matéria foi ter entendido que a principal causa de todos os males que há no mundo é a falta de consideração, como o deu a entender o profeta Jeremias quando disse: Assolada e destruída está toda a terra, porque não há quem se detenha a pensar com atenção nas coisas de Deus.",
+  "traducao_pt": "O que me moveu a tratar desta matéria foi ter entendido que a principal causa de todos os males que há no mundo é a falta de consideração, como o deu a entender o profeta Jeremias quando disse: «Assolada e destruída está toda a terra, porque não há quem se detenha a pensar com atenção nas coisas de Deus».",
   "temas": [
    "meditação",
    "consideração"
   ],
   "resumo": "A raiz dos males é não parar para pensar nas coisas de Deus.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "OCR do archive.org"
  },
  {
   "id": "dionisio-jr12-semearam-trigo-colheram-espinhos",
@@ -293,25 +299,26 @@
   "autor_id": "Dionísio, o Cartuxo",
   "datas": "1402–1471",
   "titulo_autor": "monge cartuxo",
-  "obra": "Comentário a Jeremias (Enarratio in Ieremiam prophetam)",
+  "obra": "Exposição sobre o profeta Jeremias (Enarratio in Ieremiam prophetam)",
   "passagem": "capítulo 12, sobre o versículo 13 (art. XXIV)",
-  "edicao": "Opera omnia, t. 9, Montreuil, 1899–1900 (OCR do archive.org)",
+  "edicao": "Opera omnia, t. 9, Montreuil, 1899–1900",
   "capitulo": 12,
   "trecho": 2,
   "versiculos": [
    13
   ],
   "lingua": "la",
-  "original": "his qui bona incipiunt, sed non perseverantes, spinas æternæ mortis acquirunt; his quoque qui aliis bona impendunt, sed pro eis mala recipiunt; his item qui in aliorum cordibus cœlestis seminis verbum spargunt, sed alii postea subvertunt.",
+  "original": "Seminaverunt triticum, et messuerunt spinas. Hoc competit his qui bona incipiunt, sed non perseverantes, spinas æternæ mortis acquirunt; his quoque qui aliis bona impendunt, sed pro eis mala recipiunt; his item qui in aliorum cordibus cœlestis seminis verbum spargunt, sed alii postea subvertunt.",
   "fonte_url": "https://archive.org/details/operaomniainunum09deni",
-  "traducao_pt": "[Semearam trigo e colheram espinhos] os que começam o bem, mas, não perseverando, alcançam os espinhos da morte eterna; também os que fazem o bem a outros, mas deles recebem o mal; e ainda os que espalham nos corações alheios a palavra da semente celeste, que outros depois arrancam.",
+  "traducao_pt": "«Semearam trigo e colheram espinhos»: isto se aplica aos que começam o bem, mas, não perseverando, alcançam os espinhos da morte eterna; também aos que fazem o bem a outros, mas deles recebem o mal; e ainda aos que espalham nos corações alheios a palavra da semente celeste, que outros depois arrancam.",
   "temas": [
    "perseverança",
    "semeadura"
   ],
   "resumo": "Três modos de semear trigo e colher espinhos.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "OCR do archive.org"
  },
  {
   "id": "tomas-jr12-quem-toca-a-heranca",
