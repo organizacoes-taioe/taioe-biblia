@@ -1,0 +1,66 @@
+# Pistas (mod-papas)
+
+- "Gaudete et exsultate": Exortação Apostólica sobre a chamada à santidade no mundo atual (19 de março de 2018) (Lc 9, 54), só cita — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html
+- 31 maggio 1989 (Lc 9, 51), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890531.html
+- 25 luglio 1990 (Lc 9, 29), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900725.html
+- Pastores Dabo Vobis (25 de março de 1992) (Lc 9, 57-62), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_25031992_pastores-dabo-vobis.html
+- Pastores Dabo Vobis (25 de março de 1992) (Lc 9, 57-62), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_25031992_pastores-dabo-vobis.html
+- Reconciliatio et Paenitentia (2 de dezembro de 1984) (Lc 9, 23-25 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html
+- 22 luglio 1987 (Lc 9, 18-20), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870722.html
+- 30 settembre 1987 (Lc 9, 26), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870930.html
+- 17 febbraio 1988 (Lc 9, 58), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880217.html
+- 2 marzo 1988 (Lc 9, 20), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880302.html
+- 5 ottobre 1988 (Lc 9, 22), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881005.html
+- Salvifici Doloris (11 de fevereiro de 1984) (Luc. 9, 24 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- Salvifici Doloris (11 de fevereiro de 1984) (Luc. 9, 23 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- Gaudium et spes (Lc. 9,25 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Lc. 9,25 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Lc. 9,25 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Laborem Exercens (14 de setembro de 1981) (Lc. 9, 25), só cita — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_14091981_laborem-exercens.html
+- Gaudium et spes (Lc 9,25 [nota]), só cita — cache/2corintios/modernos5/vat/gs.html
+- Gaudium et spes (Lc. 9, 25 [nota]), só cita — cache/2corintios/modernos5/vat/gsla.html
+- Salvifici Doloris (11 febbraio 1984) (Luc. 9, 24 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- Salvifici Doloris (11 febbraio 1984) (Luc. 9, 23 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- 25 febbraio 2004: Mercoledì delle Ceneri - Basilica Vaticana (Lc 9,23), só cita — http://www.vatican.va/content/john-paul-ii/it/homilies/2004/documents/hf_jp-ii_hom_20040225_ash-wednesday.html
+- Santa Messa nella Solennità del Santissimo Corpo e Sangue di Cristo (23 giugno 2019) (Lc 9,13), só cita — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190623_omelia-corpusdomini.html
+- Laborem Exercens (14 settembre 1981) (Lc 9, 25), só cita — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_14091981_laborem-exercens.html
+- 27 maggio 1987 (Lc 9, 21) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870527.html
+- 22 luglio 1987 (Lc 9, 28-29) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870722.html
+- 28 ottobre 1987 (Lc 9, 60) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871028.html
+- 9 dicembre 1987 (Lc 9, 55) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871209.html
+- 17 febbraio 1988 (Lc 9, 22) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880217.html
+- 7 settembre 1988 (Lc 9, 22) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880907.html
+- 21 giugno 1989 (Lc 9, 46) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890621.html
+- Redemptor Hominis (4 de março de 1979) (Lc 9, 49-50 [nota]) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_04031979_redemptor-hominis.html
+- Laborem Exercens (14 de setembro de 1981) (Lc 9, 23 [nota]) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_14091981_laborem-exercens.html
+- Exortação Apostólica Dilexi Te do Santo Padre Leão XIV sobre o amor para com os pobres (4 de outubro de 2025) (Lc 9, 58) — http://www.vatican.va/content/leo-xiv/pt/apost_exhortations/documents/20251004-dilexi-te.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Lc 9, 59-62) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- Angelus, 8 marzo 2009 (Lc 9,28-29) — http://www.vatican.va/content/benedict-xvi/it/angelus/2009/documents/hf_ben-xvi_ang_20090308.html
+- Udienza Generale del 9 marzo 2011: Mercoledì delle Ceneri (Lc 9,23) — http://www.vatican.va/content/benedict-xvi/it/audiences/2011/documents/hf_ben-xvi_aud_20110309.html
+- Deus caritas est (25 dicembre 2005) (Lc 9, 24) — http://www.vatican.va/content/benedict-xvi/it/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html
+- 1° marzo 2006: Benedizione e imposizione delle Ceneri nella Basilica di Santa Sabina all'Aventino (Lc 9, 23) — http://www.vatican.va/content/benedict-xvi/it/homilies/2006/documents/hf_ben-xvi_hom_20060301_ash-wednesday.html
+- Santa Messa della Solennità del Santissimo Corpo e Sangue di Cristo, e Processione eucaristica verso la Basilica di Santa Maria Maggiore (22 giugno 2025) (Lc 9,11) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250622-omelia-corpus-domini.html
+- Visita pastorale alla Parrocchia “Ascensione di Nostro Signore Gesù Cristo” (1° marzo 2026) (Lc 9,51) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260301-visita-pastorale-settore-est.html
+- Angelus, 23 giugno 2019 (Lc 9,11-17) — https://www.vatican.va/content/francesco/it/angelus/2019/documents/papa-francesco_angelus_20190623.html
+- Udienza Generale del 17 aprile 2013, È salito al cielo, siede alla destra del Padre (Lc 9,51) — https://www.vatican.va/content/francesco/it/audiences/2013/documents/papa-francesco_20130417_udienza-generale.html
+- Udienza Generale del 5 giugno 2013 (Lc 9,17) — https://www.vatican.va/content/francesco/it/audiences/2013/documents/papa-francesco_20130605_udienza-generale.html
+- Udienza Generale dell'8 ottobre 2014: La Chiesa - 8. I cristiani non cattolici (Lc 9,46) — https://www.vatican.va/content/francesco/it/audiences/2014/documents/papa-francesco_20141008_udienza-generale.html
+- Udienza Generale del 12 giugno 2019 - Catechesi sugli Atti degli Apostoli: 2. «Fu associato agli undici apostoli» (At 1,26) (Lc 9,24) — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190612_udienza-generale.html
+- Udienza Generale del 21 ottobre 2020 - Catechesi: 11. La preghiera dei Salmi. 2 (Lc 9,14) — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20201021_udienza-generale.html
+- Udienza Generale del 2 giugno 2021: Catechesi sulla preghiera - 36. Gesù modello e anima di ogni preghiera (Lc 9,28-31) — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20210602_udienza-generale.html
+- Udienza Generale del 22 dicembre 2021 - Catechesi: La nascita di Gesù (Lc 9,58) — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20211222_udienza-generale.html
+- Catechesi del Santo Padre preparata per l'Udienza Generale del 26 febbraio 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. I. L’infanzia di Gesù. 7. «I miei occhi hanno visto la tua salvezza» (Lc 2,30). La presentazione di Gesù al Tempio (Lc 9,51) — https://www.vatican.va/content/francesco/it/audiences/2025/documents/20250226-udienza-generale.html
+- Solennità del Santissimo Corpo e Sangue di Cristo (30 maggio 2013) (Lc 9,13) — https://www.vatican.va/content/francesco/it/homilies/2013/documents/papa-francesco_20130530_omelia-corpus-domini.html
+- Solennità del Santissimo Corpo e Sangue di Cristo (30 maggio 2013) (Lc 9,12) — https://www.vatican.va/content/francesco/it/homilies/2013/documents/papa-francesco_20130530_omelia-corpus-domini.html
+- Santa Messa nella Chiesa del Gesù a Roma in occasione della Festa di Sant'Ignazio di Loyola (31 luglio 2013) (Lc 9, 23) — https://www.vatican.va/content/francesco/it/homilies/2013/documents/papa-francesco_20130731_omelia-sant-ignazio.html
+- Santa Messa nella Solennità del Santissimo Corpo e Sangue di Cristo (26 maggio 2016) (Lc 9,13) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160526_omelia-corpus-domini.html
+- Solennità della Conversione di San Paolo Apostolo - Celebrazione dei Secondi Vespri (25 gennaio 2017) (Lc 9,24) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170125_vespri-conversione-san-paolo.html
+- Santa Messa del Crisma (18 aprile 2019) (Lc 9,11) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190418_omelia-crisma.html
+- Santa Messa nella Solennità del Santissimo Corpo e Sangue di Cristo (23 giugno 2019) (Lc 9,16) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190623_omelia-corpusdomini.html
+- Santa Messa nella Solennità del Santissimo Corpo e Sangue di Cristo (23 giugno 2019) (Lc 9,16) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190623_omelia-corpusdomini.html
+- Concelebrazione Eucaristica con i partecipanti all'Assemblea plenaria del Consiglio delle Conferenze Episcopali d'Europa (C.C.E.E.) (23 settembre 2021) (Lc 9,9) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/20210923-omelia-ccee.html
+- S. Messa nell’Anno Ignaziano e in occasione del IV centenario della canonizzazione di S. Ignazio di Loyola, S. Francesco Saverio, S. Teresa di Gesù, S. Isidoro Labrador e S. Filippo Neri (Chiesa del Gesù in Roma, 12 marzo 2022) (Lc 9,28) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220312-omelia-400-ignazio-loyola.html
+- Santa Messa - X Incontro Mondiale delle Famiglie (25 giugno 2022) (Lc 9,51) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220625-omelia-famiglie.html
+- Santa Messa - X Incontro Mondiale delle Famiglie (25 giugno 2022) (Lc 9,58) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220625-omelia-famiglie.html
+- Viaggio Apostolico nella Repubblica Democratica del Congo: Santa Messa presso l'Aeroporto "Ndolo" (Kinshasa, 1° febbraio 2023) (Lc 9,46) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230201-omelia-repdem-congo.html
+- Domenica delle Palme (13 aprile 2025) (Lc 9,23) — https://www.vatican.va/content/francesco/it/homilies/2025/documents/20250413-omelia-palme.html

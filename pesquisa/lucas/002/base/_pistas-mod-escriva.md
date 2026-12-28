@@ -1,0 +1,29 @@
+# Pistas (mod-escriva)
+
+- 101 (Lc 2,12) — https://escriva.org/es/en-dialogo-con-el-se%C3%B1or/101/
+- 759 (Lc 2,14) — https://escriva.org/es/camino/759/
+- 13 (Lc 2,14) — https://escriva.org/es/es-cristo-que-pasa/13/
+- 22 (Lc 2,14) — https://escriva.org/es/es-cristo-que-pasa/22/
+- 103 (Lc 2,15) — https://escriva.org/es/en-dialogo-con-el-se%C3%B1or/103/
+- 104 (Lc 2,15,16) — https://escriva.org/es/en-dialogo-con-el-se%C3%B1or/104/
+- 102 (Lc 2,16) — https://escriva.org/es/en-dialogo-con-el-se%C3%B1or/102/
+- 108 (Lc 2,16) — https://escriva.org/es/en-dialogo-con-el-se%C3%B1or/108/
+- 415 (Lc 2,19) — https://escriva.org/es/surco/415/
+- 126 (Lc 2,19) — https://escriva.org/es/amigos-de-dios/126/
+- 285 (Lc 2,19) — https://escriva.org/es/amigos-de-dios/285/
+- 17 (Lc 2,31,51) — https://escriva.org/es/es-cristo-que-pasa/17/
+- 54 (Lc 2,33,48,49) — https://escriva.org/es/es-cristo-que-pasa/54/
+- 287 (Lc 2,34,35) — https://escriva.org/es/amigos-de-dios/287/
+- 171 (Lc 2,35) — https://escriva.org/es/es-cristo-que-pasa/171/
+- IV Estación: Jesús encuentra a María, su Santísima Madre (Lc 2,35) — https://escriva.org/es/via-crucis/4/
+- 701 (Lc 2,41,42,43,44,45,46,47,48,49,50) — https://escriva.org/es/surco/701/
+- 794 (Lc 2,41,42,43,44,45,46,47,48,49,50) — https://escriva.org/es/surco/794/
+- 278 (Lc 2,44,45) — https://escriva.org/es/amigos-de-dios/278/
+- 40 (Lc 2,48,49) — https://escriva.org/es/es-cristo-que-pasa/40/
+- 907 (Lc 2,49) — https://escriva.org/es/camino/907/
+- 53 (Lc 2,49) — https://escriva.org/es/amigos-de-dios/53/
+- 708 (Lc 2,51,52) — https://escriva.org/es/forja/708/
+- 810 (Lc 2,51) — https://escriva.org/es/forja/810/
+- 174 (Lc 2,51) — https://escriva.org/es/es-cristo-que-pasa/174/
+- 116 (Lc 2,51) — https://escriva.org/es/en-dialogo-con-el-se%C3%B1or/116/
+- 55 (Lc 2,52) — https://escriva.org/es/es-cristo-que-pasa/55/

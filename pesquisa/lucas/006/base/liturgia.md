@@ -1,0 +1,24 @@
+# Liturgia: onde Lc 6 é lido
+- Autor: Liturgia da Igreja
+- Obra: Lecionário da Missa (1981) e Ofício das Leituras
+- Passagem: Lc 6: 12 indicação(ões)
+- Edição: tabelas de Felix Just, S.J.
+- Fonte: https://catholic-resources.org/Lectionary/ (tabelas em cache)
+- Cobre: indicações de uso (domingos e férias; o texto é o do próprio Evangelho)
+- Oriental: não
+- Língua: en
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/lc-mod-igreja.py
+- Uso: só base litúrgica
+
+- Lecionário (Index-Sundays.htm): 78-C | 6th Sunday in Ordinary Time: Luke 6:17, 20-26
+- Lecionário (Index-Sundays.htm): 81-C | 7th Sunday in Ordinary Time: Luke 6:27-38
+- Lecionário (Index-Sundays.htm): 84-C | 8th Sunday in Ordinary Time: Luke 6:39-45
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 22, Sat | 1+2 | 436: Luke 6:1-5
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 23, Mon | 1+2 | 437: Luke 6:6-11
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 23, Tues | 1+2 | 438: Luke 6:12-19
+- Lecionário (Index-Weekdays.htm): Oct 28: Sts. Simon and Jude, Apostles | 1+2 | 666: Luke 6:12-19
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 23, Wed | 1+2 | 439: Luke 6:20-26
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 23, Thurs | 1+2 | 440: Luke 6:27-38
+- Lecionário (Index-Weekdays.htm): Lent, Week 2, Mon | 1+2 | 230: Luke 6:36-38
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 23, Fri | 1+2 | 441: Luke 6:39-42
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 23, Sat | 1+2 | 442: Luke 6:43-49

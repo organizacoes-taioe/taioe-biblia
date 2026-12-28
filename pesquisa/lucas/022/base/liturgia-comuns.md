@@ -1,0 +1,24 @@
+# Liturgia: Lucas 22 nos comuns, santos, defuntos e rituais
+- Autor: Liturgia da Igreja
+- Obra: Lecionário (comuns, defuntos, santoral, rituais, votivas)
+- Passagem: Lc 22; 12 indicação(ões)
+- Edição: tabelas de Felix Just, S.J.
+- Fonte: https://catholic-resources.org/Lectionary/ (tabelas 2002USL)
+- Cobre: indicações de uso
+- Oriental: não
+- Língua: en
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/lc-mod-igreja.py
+- Uso: só base litúrgica
+
+- **2002USL-Masses-Commons**: 719-724: Common of Pastors | 719: Reading from the OT 1) Exod 32:7-14 2) Deut 10:8-9 3) 1 Sam 16:1b, 6-13a 4) Isa 6:1-8 5) Isa 52:7-10 6) Isa 61:1-3a 7) Jer 1:4-9 8) Ezek 3:17-21 9) Ezek 34:11-16 720: Reading I from the NT during Easter 1) Acts 13:46
+- **2002USL-Masses-Rituals**: 770-774: II. For the Conferral of Holy Orders | 770: 1) Num 3:5-9 2) Num 11:11b-12, 14-17, 24-25a 3) Isa 61:1-3a 4) Jer 1:4-9 | 771: 1) Acts 6:1-7b 2) Acts 8:26-40 3) Acts 10:37-43 4) Acts 20:17-18a, 28-32, 36 5) Rom 12:4-8 6) 2 Cor 4:1-2, 5-7 7) 2 C
+- **2002USL-Masses-Rituals**: 806-810: VII. For the Blessing of Abbots and Abbesses | 806: 1) Prov 2:1-9 2) Prov 4:7-13 | 807: 1) Acts 2:42-47 2) Eph 4:1-6 3) Col 3:12-17 4) Heb 13:1-2, 7-8, 17-18 5) 1 Pet 5:1-4 | 808: 1) Ps 1:1-2, 3, 4+6 2) Ps 34:2-3, 4-5, 10-11, 12-13 3) Ps 92:
+- **2002USL-Masses-Various**: 843-847: 5. For Priests | 843: 1) Isa 61:1-3a 2) Jer 1:4-9 | 844: 1) 1 Cor 11:23-26 2) 2 Cor 4:1-2, 5-7 3) 2 Cor 5:14-20 4) Eph 4:1-7, 11-13 5) Col 1:24-29 6) 1 Thess 2:2b-8 | 845: 1) Ps 16:1-2a+5, 7-8, 11 2) Ps 19:2-3, 4-5, 6-7 3) Ps 27:1, 4, 5, 8-9
+- **2002USL-Masses-Various**: 882-886: 13. For the Country or a City or For Those Who Serve in Public Office or For the Congress or For the President or For the Progress of Peoples | 882: 1) Gen 1:26—2:3 2) Gen 2:4b-9, 15 3) Gen 4:3-10 4) Num 6:22-27 5) 1 Kgs 3:11-14 6) Esth 4:17
+- **2002USL-Masses-Various**: 933-937: 24. For the Sick | 933: 1) 2 Kgs 20:1-6 2) Isa 53:1-5, 10-11 | 934: 1) Acts 28:7-10 2) 2 Cor 4:10-18 3) 2 Cor 12:7b-10 4) Jas 5:13-16 | 935: 1) Isa 38:10, 11, 12abcd, 16 2) Ps 102:2-3, 24-25, 19-21 | 936: 1) Matt 8:17 2) 2 Cor 1:3b-4a 3) Col
+- **2002USL-Masses-Votives**: 976-981: The Most Holy Eucharist | 976: Reading I from the OT 1) Gen 14:18-20 2) Exod 12:21-27 3) Exod 16:2-4, 12-15 4) Exod 24:3-8 5) Deut 8:2-3, 14b-16a 6) 1 Kgs 19:4-8 7) Prov 9:1-6 977: Reading I from the NT during Easter 1) Acts 2:42-47 2) Acts 
+- **2002USL-Masses-Votives**: 982: Jesus Christ, the Eternal High Priest | 1) Isa 52:13—53:12 2) Heb 10:12-23 ( during Easter ) | Ps 40:6ab, 9bc, 10, 11ab | x | Isa 42:1 | Luke 22:14-20
+- **2002USL-Masses-Votives**: 989-994: The Most Precious Blood of our Lord Jesus Christ | 989: Reading I from the OT 1) Exod 12:21-27 2) Exod 24:3-8 990: Reading I from the NT during Easter 1) Rev 1:5-8 2) Rev 7:9-14 | 991: 1) Ps 40:2+4ab, 7-8a, 8b-9, 10 2) Ps 116:12-13, 15+16bc,
+- **2002USL-Sanctoral**: 565 | May 18 | St. John I, pope and martyr | . | Common of Martyrs, or Common of Pastors: For a Pope | Rev 3:14b, 20-22 (#738.2) | Ps 23:1-3a, 4, 5, 6 (#721.2) | x | John 15:15 (#723.7) | Luke 22:24-30 (#724.9)
+- **2002USL-Sanctoral**: 635 | Sept. 3 +Sept. 2 - SJ | St. Gregory the Great, pope and doctor of the Church | Mem. | Common of Pastors: For a Pope, or Common of Doctors of the Church | 2 Cor 4:1-2, 5-7 (#722.6) | Ps 96:1-2a, 2b-3, 7-8a, 10 (#721.5) | x | John 15:15b (#723.7)
+- **2002USL-Sanctoral**: 656 | Oct. 14 | St. Callistus I, pope and martyr | . | Common of Martyrs, or Common of Pastors: For a Pope | 1 Pet 5:1-4 (#722.13) | Ps 40:2+4ab, 7-8a, 8b-9, 10 (#721.3) | x | John 15:15b (#723.7) | Luke 22:24-30 (#724.9)

@@ -1,0 +1,39 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Sermones de Scripturis, col. 0342 (cc 7334): «Luc. II, 42» (v. 42)
+- Augustinus Hipponensis, Sermones de Scripturis, col. 0662 (cc 7334): «Luc. II, 14» (v. 14)
+- Augustinus Hipponensis, Quaestiones in Heptateuchum, col. 0696 (cc 7312): «Luc. II, 27» (v. 27)
+- Santo Agostinho (354–430): mais 24 lugar(es) que citam ou tratam Lc 2, fora do teto.
+- Ambrosius Mediolanensis, De bono mortis, col. 0541C (cc 6953): «Luc. II, 29» (v. 29)
+- Ambrosius Mediolanensis, De Abraham, col. 0479C (cc 6947): «Luc. II, 22» (v. 22)
+- Ambrosius Mediolanensis, Commentarius in Cantica canticorum, col. 1928B (cc 6963): «Luc. II, 35» (v. 35)
+- Santo Ambrósio (c. 340–397): mais 28 lugar(es) que citam ou tratam Lc 2, fora do teto.
+- Hieronymus Stridonensis, De virginitate B. Mariae, col. 0190D (cc 7155): «Luc. II, 10» (v. 10)
+- Hieronymus Stridonensis, De virginitate B. Mariae, col. 0187C (cc 7155): «Luc. II, 27» (v. 27)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0100B (cc 7170): «Luc. II, 34» (v. 34)
+- São Jerônimo (c. 347–420), fora do comentário: mais 39 lugar(es) que citam ou tratam Lc 2, fora do teto.
+- Gregorius I, Regula pastoralis, col. 0098C (cc 21435): «Luc. II, 42 (nota de Migne)» (v. 42)
+- Gregorius I, Moralia, col. 1143A (cc 21427): «Luc. II, 19» (v. 19)
+- Gregorius I, Moralia, col. 0758B (cc 21427): «Luc. II, 29 (nota de Migne)» (v. 29)
+- São Gregório Magno (c. 540–604): mais 10 lugar(es) que citam ou tratam Lc 2, fora do teto.
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0236A (cc 21450): «Luc II, 52» (v. 52)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0301B (cc 21450): «Luc. II, 37» (v. 37)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0502C (cc 21450): «Luc. II, 21 (nota de Migne)» (v. 21)
+- Santo Hilário de Poitiers (c. 310–367): mais 1 lugar(es) que citam ou tratam Lc 2, fora do teto.
+- Leo I, Sermones, col. 0226C (cc 7631): «Luc. II, 10 (nota de Migne)» (v. 10)
+- Leo I, Sermones, col. 0286B (cc 7631): «Luc. II, 14» (v. 14)
+- Leo I, Epistolae, col. 0767C (cc 7630): «Luc. II, 7» (v. 7)
+- São Leão Magno (m. 461): mais 7 lugar(es) que citam ou tratam Lc 2, fora do teto.
+- Cyprianus Carthaginensis, De oratione dominica, col. 0542C (cc 125): «Luc. II, 37» (v. 37)
+- Tertullianus, Adversus Judaeos, col. 0624A (cc 62): «Luc., II, 1» (v. 1)
+- Tertullianus, Adversus Judaeos, col. 0608C (cc 62): «Luc. II, 78» (v. 78)
+- Tertullianus, Adversus Marcionem, col. 0405A (cc 63): «Luc. II»
+- Tertuliano (c. 160–c. 225): mais 2 lugar(es) que citam ou tratam Lc 2, fora do teto.
+- Bernardus Claraevallensis, In tempore resurrectionis, col. 0291A (cc 11248): «Luc. II, 46 (nota de Migne)» (v. 46)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 1118C (cc 11258): «Luc. II, 31 (nota de Migne)» (v. 31)
+- Bernardus Claraevallensis, Dominica infra octavam assumptionis B. V. Mariae, col. 0435C (cc 11215): «Luc. II, 16» (v. 16)
+- São Bernardo de Claraval (1090–1153): mais 20 lugar(es) que citam ou tratam Lc 2, fora do teto.
+- Fulgentius Ruspensis, Epistolae, col. 0320A (cc 7809): «Luc. II, 37» (v. 37)
+- Fulgentius Ruspensis, Sermones inediti, col. 0842D (cc 7815): «Luc. II, 27 (nota de Migne)» (v. 27)
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0756A (cc 21404): «Luc. II, 29» (v. 29)
+- Outros Padres latinos (vários): mais 36 lugar(es) que citam ou tratam Lc 2, fora do teto.

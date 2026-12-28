@@ -1,0 +1,77 @@
+# Pistas (mod-papas)
+
+- Lumen gentium (Lc. 22,32), só cita — https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_po.html
+- Lumen gentium (Luc. 22, 26-27), só cita — https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_po.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Lc 22, 19-20), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- 13 dicembre 1989 (Lc 22, 20), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19891213.html
+- 28 novembre 1990 (Lc 22, 19), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19901128.html
+- 18 marzo 1987 (Lc 22, 18), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870318.html
+- 29 luglio 1987 (Lc 22, 17), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870729.html
+- 4 novembre 1987 (Lc 22, 29), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871104.html
+- 13 luglio 1988 (Lc 22, 29), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880713.html
+- 24 agosto 1988 (Lc 22, 42), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880824.html
+- 25 gennaio 1989 (Lc 22, 31-32), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890125.html
+- 8 marzo 1989 (Lc 22, 70), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890308.html
+- Mysterium Fidei (3 de setembro 1965) (Lc 22,19-20 [nota]), só cita — http://www.vatican.va/content/paul-vi/pt/encyclicals/documents/hf_p-vi_enc_03091965_mysterium.html
+- Dei verbum (Lc. 22,20), só cita — cache/joao/modernos/papas/vat-ii-dei-verbum.html
+- Sacramentum Caritatis: Exortação Apostólica Pós-Sinodal sobre a Eucaristia fonte e ápice da vida e da missão da Igreja (22 de fevereiro de 2007) (Lc 22, 14-20), só cita — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20070222_sacramentum-caritatis.html
+- Lumen fidei (29 giugno 2013) (Lc 22,32), só cita — https://www.vatican.va/content/francesco/it/encyclicals/documents/papa-francesco_20130629_enciclica-lumen-fidei.html
+- Lumen gentium (Lc 22,32), só cita — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Lc 22,26-27), só cita — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Lc 22,32), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Lumen gentium (Lc 22,26-27), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Messaggio di Benedetto XVI per la Quaresima 2012 (Lc 22,61), só cita — http://www.vatican.va/content/benedict-xvi/it/messages/lent/documents/hf_ben-xvi_mes_20111103_lent-2012.html
+- Santa Messa con Ordinazioni Episcopali (17 ottobre 2021) (Lc 22,26), só cita — https://www.vatican.va/content/francesco/it/homilies/2021/documents/20211017-omelia-ordinazione-episcopale.html
+- Messa esequiale per il Sommo Pontefice Emerito Benedetto XVI (5 gennaio 2023) (Lc 22,19), só cita — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230105_omelia-esequie-benedetto-xvi.html
+- Viaggio Apostolico - Bolivia: Santa Messa nella piazza del Cristo Redentore (Santa Cruz de la Sierra, 9 luglio 2015) (Lc 22,19), só cita — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150709_bolivia-omelia-santa-cruz.html
+- Giubileo Straordinario della Misericordia: Giubileo della Curia Romana (22 febbraio 2016) (Lc 22,32), só cita — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160222_giubileo-omelia-curia-romana.html
+- Giubileo Straordinario della Misericordia: Giubileo dei Diaconi (29 maggio 2016) (Lc 22,26), só cita — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160529_omelia-giubileo-diaconi.html
+- Santa Messa della Divina Misericordia (11 aprile 2021) (Lc 22,24), só cita — https://www.vatican.va/content/francesco/it/homilies/2021/documents/papa-francesco_20210411_omelia-divinamisericordia.html
+- Viaggio Apostolico in Spagna: Santa Messa nello Stadio di Gran Canaria (11 giugno 2026) (Lc 22,39-46), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260611-spagna-messa-gran-canaria.html
+- Santi Pietro e Paolo, apostoli – Santa Messa con la benedizione e l’imposizione dei Palli ai nuovi Arcivescovi Metropoliti (29 giugno 2026) (Lc 22,54-62), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260629-pietro-e-paolo.html
+- Mulieris Dignitatem (15 agosto 1988) (Lc 22, 19-20), só cita — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- 3 giugno 2010: Solennità del Santissimo Corpo e Sangue di Cristo (Lc 22,53), só cita — http://www.vatican.va/content/benedict-xvi/it/homilies/2010/documents/hf_ben-xvi_hom_20100603_corpus-domini.html
+- Sacramentum Caritatis: Exortação Apostólica Pós-Sinodal sobre a Eucaristia fonte e ápice da vida e da missão da Igreja (22 de fevereiro de 2007) (Lc 22, 19) — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20070222_sacramentum-caritatis.html
+- Audiência Geral de 11 de janeiro de 2012: Natal do Senhor: A oração de Jesus na Última Ceia (Lc 22, 19) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2012/documents/hf_ben-xvi_aud_20120111.html
+- 16 de abril de 2003 (Lc 22, 19) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2003/documents/hf_jp-ii_aud_20030416.html
+- 1° luglio 1987 (Lc 22, 42) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870701.html
+- 29 luglio 1987 (Lc 22, 17) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870729.html
+- 26 agosto 1987 (Lc 22, 70) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870826.html
+- 9 dicembre 1987 (Lc 22, 51) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871209.html
+- 3 febbraio 1988 (Lc 22, 44) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880203.html
+- 23 marzo 1988 (Lc 22, 42) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880323.html
+- 22 giugno 1988 (Lc 22, 29) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880622.html
+- 22 giugno 1988 (Lc 22, 32) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880622.html
+- 13 luglio 1988 (Lc 22, 19-20) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880713.html
+- 28 settembre 1988 (Lc 22, 70) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880928.html
+- 28 settembre 1988 (Lc 22, 22) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880928.html
+- 26 ottobre 1988 (Lc 22, 19-20) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881026.html
+- 12 aprile 1989 (Lc 22, 69) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890412.html
+- 30 agosto 1989 (Lc 22, 29) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890830.html
+- 13 settembre 1989 (Lc 22, 20) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890913.html
+- 29 novembre 1989 (Lc 22, 19) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19891129.html
+- 24 luglio 1991 (Lc 22, 32) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910724.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Lc 22, 19) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Lc 22, 19) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Lc 22, 20) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- Carta Encíclica Lumen fidei (29 de junho de 2013) (Lc 22, 32) — https://www.vatican.va/content/francesco/pt/encyclicals/documents/papa-francesco_20130629_enciclica-lumen-fidei.html
+- Udienza Generale del 8 ottobre 2008: San Paolo (7). La relazione con il Gesù storico (Lc 22,19-20) — http://www.vatican.va/content/benedict-xvi/it/audiences/2008/documents/hf_ben-xvi_aud_20081008.html
+- Mulieris Dignitatem (15 agosto 1988) (Lc 22, 19) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Cappella Papale per la Canonizzazione dei Beati: Ignazio Choukrallah Maloyan, Peter To Rot, Vincenza Maria Poloni, Maria del Monte Carmelo Rendiles Martínez, Maria Troncatti, José Gregorio Hernández Cisneros, Bartolo Longo (19 ottobre 2025) (Lc 22,42) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20251019-canonizzazioni.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Lc 22,19) — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Udienza Giubilare del 12 marzo 2016: Misericordia e Servizio (Lc 22, 27) — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20160312_udienza-giubilare.html
+- Udienza Generale del 25 gennaio 2017: La Speranza cristiana - 8. Giuditta: il coraggio di una donna dà speranza al popolo (Lc 22,42) — https://www.vatican.va/content/francesco/it/audiences/2017/documents/papa-francesco_20170125_udienza-generale.html
+- Udienza Generale del 25 ottobre 2017: La Speranza cristiana - 38. Il paradiso, meta della nostra speranza (Lc 22,37) — https://www.vatican.va/content/francesco/it/audiences/2017/documents/papa-francesco_20171025_udienza-generale.html
+- Udienza Generale del 9 gennaio 2019 - Catechesi sul “Padre nostro”: 4. Bussate e vi sarà aperto (Lc 22,31-32) — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190109_udienza-generale.html
+- Udienza Generale del 20 marzo 2019 - Catechesi sul “Padre nostro”: 10. Sia fatta la tua volontà (Lc 22,42) — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190320_udienza-generale.html
+- Udienza Generale del 13 maggio 2020 - Catechesi: 2. La preghiera del cristiano (Lc 22,20) — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200513_udienza-generale.html
+- Udienza Generale del 2 giugno 2021: Catechesi sulla preghiera - 36. Gesù modello e anima di ogni preghiera (Lc 22,31-32) — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20210602_udienza-generale.html
+- Santa Messa e benedizione dei Palli per i nuovi Metropoliti nella Solennità dei Santi Apostoli Pietro e Paolo (29 giugno 2016) (Lc 22,32) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160629_omelia-pallio.html
+- Incontro internazionale di Preghiera per la Pace (20 ottobre 2020) (Lc 22,38) — https://www.vatican.va/content/francesco/it/homilies/2020/documents/papa-francesco_20201020_omelia-pace.html
+- Santa Messa e benedizione dei Palli per i nuovi Arcivescovi Metropoliti nella Solennità dei Santi Apostoli Pietro e Paolo (29 giugno 2021) (Lc 22,32) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/papa-francesco_20210629_omelia-pallio.html
+- Santa Messa e benedizione dei Palli per i nuovi Arcivescovi Metropoliti nella Solennità dei Santi Apostoli Pietro e Paolo (29 giugno 2021) (Lc 22,32) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/papa-francesco_20210629_omelia-pallio.html
+- Santa Messa del Crisma (28 marzo 2024) (Lc 22,61-62) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20240328-omelia-crisma.html
+- Santa Messa del Crisma (28 marzo 2024) (Lc 22,57) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20240328-omelia-crisma.html
+- Giubileo dei Diaconi - Santa Messa con Ordinazioni diaconali (23 febbraio 2025) (Lc 22,27) — https://www.vatican.va/content/francesco/it/homilies/2025/documents/20250223-omelia-giubileo-diaconi.html
+- Domenica delle Palme (13 aprile 2025) (Lc 22,33) — https://www.vatican.va/content/francesco/it/homilies/2025/documents/20250413-omelia-palme.html
+- Domenica delle Palme (13 aprile 2025) (Lc 22,42) — https://www.vatican.va/content/francesco/it/homilies/2025/documents/20250413-omelia-palme.html

@@ -1,0 +1,122 @@
+# Pistas (mod-papas)
+
+- Redemptoris Mater (25 de março de 1987) (Lc 4, 18), só cita — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html
+- Lumen gentium (Lc. 4,34), só cita — https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_po.html
+- 13 marzo 1991 (Lc 4, 18), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910313.html
+- 5 agosto 1987 (Lc 4, 17-19), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870805.html
+- 28 settembre 1988 (Lc 4, 29-30), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880928.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Lc 4, 43), só cita — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Novo Millennio Ineunte (6 de janeiro de 2001) (Lc 4,16), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/2001/documents/hf_jp-ii_apl_20010106_novo-millennio-ineunte.html
+- Presbyterorum ordinis (Lc. 4,18 [nota]), só cita — cache/levitico/modernos/papas/vat2-po.html
+- Presbyterorum ordinis (Lc. 4,18 [nota]), só cita — cache/levitico/modernos/papas/vat2-po.html
+- Presbyterorum ordinis (Lc. 4,18 [nota]), só cita — cache/levitico/modernos/papas/vat2-po.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Lc 4,43), só cita — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Lc 4,18), só cita — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Lumen gentium (Lc 4,18), só cita — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Lc 4,34 [nota]), só cita — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Lc 4,18), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Lumen gentium (Lc 4,34 [nota]), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Salvifici Doloris (11 febbraio 1984) (Luc. 4, 18-19 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- Quaresima 1995 (Lc 4,18), só cita — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_07091994_lent-1995.html
+- Santa Messa del Crisma (6 aprile 2023) (Lc 4,18-19), só cita — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230406-omelia-crisma.html
+- Santa Messa del Crisma (17 aprile 2025) (Lc 4,17-20), só cita — https://www.vatican.va/content/francesco/it/homilies/2025/documents/20250417-omelia-crisma.html
+- Giubileo Straordinario della Misericordia: Giubileo dei Diaconi (29 maggio 2016) (Lc 4,18), só cita — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160529_omelia-giubileo-diaconi.html
+- Concistoro Ordinario Pubblico per la Creazione di nuovi Cardinali (28 giugno 2018) (Lc 4,18-19), só cita — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180628_omelia-concistoro-nuovicardinali.html
+- Viaggio Apostolico a Panama: Santa Messa per la Giornata Mondiale della Gioventù (Campo San Juan Pablo II – Metro Park, 27 gennaio 2019) (Lc 4,20-21), só cita — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190127_omelia-gmg-panama.html
+- Viaggio Apostolico a Panama: Santa Messa per la Giornata Mondiale della Gioventù (Campo San Juan Pablo II – Metro Park, 27 gennaio 2019) (Lc 4,22), só cita — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190127_omelia-gmg-panama.html
+- Viaggio Apostolico a Panama: Santa Messa per la Giornata Mondiale della Gioventù (Campo San Juan Pablo II – Metro Park, 27 gennaio 2019) (Lc 4,21), só cita — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190127_omelia-gmg-panama.html
+- Santa Messa del Crisma (1 aprile 2021) (Lc 4,23), só cita — https://www.vatican.va/content/francesco/it/homilies/2021/documents/papa-francesco_20210401_omelia-crisma.html
+- Giubileo dei Movimenti – Veglia di Pentecoste (7 giugno 2025) (Lc 4,18-19), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250607-veglia-pentecoste.html
+- Giovedì Santo - Messa del Crisma (2 aprile 2026) (Lc 4,18), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260402-crisma.html
+- Sacrosanctum Concilium (Lc 4,18 [nota]), só cita — cache/2corintios/modernos67/vat/sel/vat-ii_const_19631204_sacrosanctum-concilium_lt.html
+- Pastores Dabo Vobis (25 de março de 1992) (Lc 4, 18-19) — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_25031992_pastores-dabo-vobis.html
+- Pastores Dabo Vobis (25 de março de 1992) (Lc 4, 21) — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_25031992_pastores-dabo-vobis.html
+- Pastores Dabo Vobis (25 de março de 1992) (Lc 4, 18) — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_25031992_pastores-dabo-vobis.html
+- Pastores Dabo Vobis (25 de março de 1992) (Lc 4, 18) — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_25031992_pastores-dabo-vobis.html
+- Pastores Dabo Vobis (25 de março de 1992) (Lc 4, 18) — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_25031992_pastores-dabo-vobis.html
+- Pastores Dabo Vobis (25 de março de 1992) (Lc 4, 18) — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_25031992_pastores-dabo-vobis.html
+- Pastores Dabo Vobis (25 de março de 1992) (Lc 4, 18) — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_25031992_pastores-dabo-vobis.html
+- Novo Millennio Ineunte (6 de janeiro de 2001) (Lc 4,21) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/2001/documents/hf_jp-ii_apl_20010106_novo-millennio-ineunte.html
+- 10 de outubro de 2001 (Lc 4, 16-21) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2001/documents/hf_jp-ii_aud_20011010.html
+- 2 de outubro de 2002 (Lc 4, 17-19) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2002/documents/hf_jp-ii_aud_20021002.html
+- 4 febbraio 1987 (Lc 4, 16-18) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870204.html
+- 25 febbraio 1987 (Lc 4, 17-19) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870225.html
+- 4 marzo 1987 (Lc 4, 1-13) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870304.html
+- 24 giugno 1987 (Lc 4, 43) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870624.html
+- 22 luglio 1987 (Lc 4, 16) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870722.html
+- 5 agosto 1987 (Lc 4, 21) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870805.html
+- 5 agosto 1987 (Lc 4, 1-14) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870805.html
+- 19 agosto 1987 (Lc 4, 18) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870819.html
+- 14 ottobre 1987 (Lc 4, 32) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871014.html
+- 10 febbraio 1988 (Lc 4, 1-13) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880210.html
+- 20 aprile 1988 (Lc 4, 18) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880420.html
+- 27 aprile 1988 (Lc 4, 18) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880427.html
+- 4 maggio 1988 (Lc 4, 32) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880504.html
+- 5 ottobre 1988 (Lc 4, 16-21) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881005.html
+- 5 ottobre 1988 (Lc 4, 5-12) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881005.html
+- 21 giugno 1989 (Lc 4, 1) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890621.html
+- 25 ottobre 1989 (Lc 4, 32) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19891025.html
+- 6 giugno 1990 (Lc 4, 18) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900606.html
+- 11 luglio 1990 (Lc 4, 18) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900711.html
+- 25 luglio 1990 (Lc 4, 18) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900725.html
+- 19 settembre 1990 (Lc 4, 1-8) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900919.html
+- 24 ottobre 1990 (Lc 4, 18) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19901024.html
+- 3 aprile 1991 (Lc 4, 18) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910403.html
+- 26 giugno 1991 (Lc 4, 1) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910626.html
+- Laborem Exercens (14 de setembro de 1981) (Lc 4, 23 [nota]) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_14091981_laborem-exercens.html
+- Evangelium Vitae (25 de março de 1995) (Lc 4, 18) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Evangelium Vitae (25 de março de 1995) (Lc 4, 18) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Exortação Apostólica Dilexi Te do Santo Padre Leão XIV sobre o amor para com os pobres (4 de outubro de 2025) (Lc 4, 14-30) — http://www.vatican.va/content/leo-xiv/pt/apost_exhortations/documents/20251004-dilexi-te.html
+- Exortação Apostólica Dilexi Te do Santo Padre Leão XIV sobre o amor para com os pobres (4 de outubro de 2025) (Lc 4, 18) — http://www.vatican.va/content/leo-xiv/pt/apost_exhortations/documents/20251004-dilexi-te.html
+- Exortação Apostólica Dilexi Te do Santo Padre Leão XIV sobre o amor para com os pobres (4 de outubro de 2025) (Lc 4, 18) — http://www.vatican.va/content/leo-xiv/pt/apost_exhortations/documents/20251004-dilexi-te.html
+- Exortação Apostólica Dilexi Te do Santo Padre Leão XIV sobre o amor para com os pobres (4 de outubro de 2025) (Lc 4, 43) — http://www.vatican.va/content/leo-xiv/pt/apost_exhortations/documents/20251004-dilexi-te.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Lc 4, 18) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Presbyterorum ordinis (Lc. 4,18 [nota]) — cache/levitico/modernos/papas/vat2-po.html
+- Presbyterorum ordinis (Lc. 4,18 [nota]) — cache/levitico/modernos/papas/vat2-po.html
+- Sacrosanctum Concilium (Lc. 4,18 [nota]) — cache/levitico/modernos/papas/vat2-sc.html
+- Udienza Generale del 8 ottobre 2008: San Paolo (7). La relazione con il Gesù storico (Lc 4,43) — http://www.vatican.va/content/benedict-xvi/it/audiences/2008/documents/hf_ben-xvi_aud_20081008.html
+- Udienza Generale del 13 febbraio 2013: Le tentazioni di Gesù e la conversione per il Regno dei Cieli (Lc 4,1-13) — http://www.vatican.va/content/benedict-xvi/it/audiences/2013/documents/hf_ben-xvi_aud_20130213.html
+- Spe salvi (30 novembre 2007) (Lc 4,28) — http://www.vatican.va/content/benedict-xvi/it/encyclicals/documents/hf_ben-xvi_enc_20071130_spe-salvi.html
+- Redemptoris Missio (7 dicembre 1990) (Lc 4,43) — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Redemptoris Missio (7 dicembre 1990) (Lc 4,18) — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Dives in Misericordia (30 novembre 1980) (Lc 4, 18) — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_30111980_dives-in-misericordia.html
+- Quaresima 1998 (Lc 4, 1) — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_09091997_lent-1998.html
+- Giubileo dei Movimenti – Veglia di Pentecoste (7 giugno 2025) (Lc 4,18) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250607-veglia-pentecoste.html
+- Santa Messa - Giubileo della Spiritualità Mariana (12 ottobre 2025) (Lc 4,27) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20251012-giubileo-spiritualita-mariana.html
+- Santa Messa per il Giubileo dei Poveri (16 novembre 2025) (Lc 4,18-19) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20251116-messa-giornata-poveri.html
+- Giovedì Santo - Messa del Crisma (2 aprile 2026) (Lc 4,21) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260402-crisma.html
+- Giovedì Santo - Messa del Crisma (2 aprile 2026) (Lc 4,14) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260402-crisma.html
+- Giovedì Santo - Messa del Crisma (2 aprile 2026) (Lc 4,28-29) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260402-crisma.html
+- Lumen gentium (Luc. 4,18) — https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_po.html
+- Lumen gentium (Lc. 4,34 [nota]) — https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_po.html
+- Udienza Generale del 6 aprile 2016: 13. Il Vangelo della Misericordia (Lc 4,18-19) — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20160406_udienza-generale.html
+- Udienza Generale del 28 settembre 2016: 31. Il Perdono sulla croce (cfr Lc 23,39-43) (Lc 4,18) — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20160928_udienza-generale.html
+- Udienza Generale del 23 maggio 2018: Catechesi sulla Confermazione. 1. La testimonianza cristiana (Lc 4,18) — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20180523_udienza-generale.html
+- Udienza Generale del 18 gennaio 2023 - Catechesi. La passione per l’evangelizzazione: lo zelo apostolico del credente. 2. Gesù modello dell’annuncio (Lc 4,42) — https://www.vatican.va/content/francesco/it/audiences/2023/documents/20230118-udienza-generale.html
+- Udienza Generale del 25 gennaio 2023 - Catechesi. La passione per l’evangelizzazione: lo zelo apostolico del credente. 3. Gesù maestro dell’annuncio (Lc 4,21) — https://www.vatican.va/content/francesco/it/audiences/2023/documents/20230125-udienza-generale.html
+- Udienza Generale del 25 gennaio 2023 - Catechesi. La passione per l’evangelizzazione: lo zelo apostolico del credente. 3. Gesù maestro dell’annuncio (Lc 4,19) — https://www.vatican.va/content/francesco/it/audiences/2023/documents/20230125-udienza-generale.html
+- Udienza Generale del 21 agosto 2024 - Ciclo di Catechesi. Lo Spirito e la Sposa. Lo Spirito Santo guida il popolo di Dio incontro a Gesù nostra speranza. 6. “Lo Spirito del Signore è su di me”. Lo Spirito Santo nel Battesimo di Gesù (Lc 4,18) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20240821-udienza-generale.html
+- Udienza Generale del 25 settembre 2024 - Ciclo di Catechesi. Lo Spirito e la Sposa. Lo Spirito Santo guida il popolo di Dio incontro a Gesù nostra speranza. 7. Gesù fu condotto dallo Spirito nel deserto. Lo Spirito Santo nostro alleato nella lotta contro lo spirito del male (Lc 4,14) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20240925-udienza-generale.html
+- Udienza Generale del 4 dicembre 2024 - Ciclo di Catechesi. Lo Spirito e la Sposa. Lo Spirito Santo guida il popolo di Dio incontro a Gesù nostra speranza. 16. Annunciare il Vangelo nello Spirito Santo. Lo Spirito Santo e l’evangelizzazione (Lc 4,18) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20241204-udienza-generale.html
+- Santa Messa del Crisma (24 marzo 2016) (Lc 4,21) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160324_omelia-crisma.html
+- Santa Messa del Crisma (24 marzo 2016) (Lc 4,30) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160324_omelia-crisma.html
+- Viaggio Apostolico in Polonia: Santa Messa con Sacerdoti, Religiose, Religiosi, Consacrati e Seminaristi polacchi nel Santuario di S. Giovanni Paolo II a Kraków (30 luglio 2016) (Lc 4,18) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160730_omelia-polonia-santuario-gpii.html
+- Santa Messa per la chiusura del Giubileo della Misericordia (20 novembre 2016) (Lc 4,1-13) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20161120_omelia-chiusura-giubileo.html
+- Santa Messa in occasione della Giornata per la Vita Consacrata (2 febbraio 2017) (Lc 4,18-19) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170202_omelia-vita-consacrata.html
+- Santa Messa del Crisma (13 aprile 2017) (Lc 4,18) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170413_omelia-crisma.html
+- Santa Messa del Crisma (29 marzo 2018) (Lc 4,20) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180329_omelia-crisma.html
+- Viaggio Apostolico a Panama: Santa Messa per la Giornata Mondiale della Gioventù (Campo San Juan Pablo II – Metro Park, 27 gennaio 2019) (Lc 4,18-19) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190127_omelia-gmg-panama.html
+- Santa Messa del Crisma (18 aprile 2019) (Lc 4,42) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190418_omelia-crisma.html
+- Santa Messa in occasione della Giornata Mondiale dei Poveri (14 novembre 2021) (Lc 4,18) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/20211114-omelia-giornatamondiale-poveri.html
+- Santa Messa del Crisma (1 aprile 2021) (Lc 4,22) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/papa-francesco_20210401_omelia-crisma.html
+- Santa Messa del Crisma (1 aprile 2021) (Lc 4,30) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/papa-francesco_20210401_omelia-crisma.html
+- Domenica della Parola di Dio (23 gennaio 2022) (Lc 4,21) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220123_omelia-domenicadellaparoladidio.html
+- Domenica della Parola di Dio (23 gennaio 2022) (Lc 4,21) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220123_omelia-domenicadellaparoladidio.html
+- Santa Messa del Crisma (6 aprile 2023) (Lc 4,18) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230406-omelia-crisma.html
+- Viaggio Apostolico in Portogallo: Vespri con i Vescovi, i Sacerdoti, i Diaconi, i Consacrati, le Consacrate, i Seminaristi e gli Operatori Pastorali nel “Mosteiro dos Jerónimos” (2 agosto 2023) (Lc 4,28-30) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230802-portogallo-omelia.html
+- Santa Messa del Crisma (28 marzo 2024) (Lc 4,20) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20240328-omelia-crisma.html
+- Santa Messa del Crisma (28 marzo 2024) (Lc 4,18) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20240328-omelia-crisma.html
+- Domenica della Parola di Dio - Giubileo del Mondo della Comunicazione (26 gennaio 2025) (Lc 4,14) — https://www.vatican.va/content/francesco/it/homilies/2025/documents/20250126-domenica-parola-didio.html
+- Domenica della Parola di Dio - Giubileo del Mondo della Comunicazione (26 gennaio 2025) (Lc 4,21) — https://www.vatican.va/content/francesco/it/homilies/2025/documents/20250126-domenica-parola-didio.html
+- Giubileo del Mondo del Volontariato – Santa Messa (9 marzo 2025) (Lc 4,1) — https://www.vatican.va/content/francesco/it/homilies/2025/documents/20250309-omelia-giubileo-volontariato.html
+- Santa Messa del Crisma (17 aprile 2025) (Lc 4,16) — https://www.vatican.va/content/francesco/it/homilies/2025/documents/20250417-omelia-crisma.html

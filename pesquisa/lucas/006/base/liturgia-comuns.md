@@ -1,0 +1,22 @@
+# Liturgia: Lucas 6 nos comuns, santos, defuntos e rituais
+- Autor: Liturgia da Igreja
+- Obra: Lecionário (comuns, defuntos, santoral, rituais, votivas)
+- Passagem: Lc 6; 10 indicação(ões)
+- Edição: tabelas de Felix Just, S.J.
+- Fonte: https://catholic-resources.org/Lectionary/ (tabelas 2002USL)
+- Cobre: indicações de uso
+- Oriental: não
+- Língua: en
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/lc-mod-igreja.py
+- Uso: só base litúrgica
+
+- **2002USL-Masses-Commons**: 725-730: Common of Doctors of the Church | 725: Reading I from the OT 1) 1 Kgs 3:11-14 2) Wis 7:7-10, 15-16 3) Sir 15:1-6 4) Sir 39:6-10 726: Reading I from the NT during Easter 1) Acts 2:14a, 22-24, 32-36 2) Acts 13:26-33 | 727: 1) Ps 19:8, 9, 10, 1
+- **2002USL-Masses-Commons**: 737-742: Common of Holy Men and Women | 737: Reading I from the OT 1) Gen 12:1-4a 2) Lev 19:1-2, 17-18 3) Deut 6:3-9 4) Deut 10:8-9 5) 1 Kgs 19:4-9a, 11-15a 6) 1 Kgs 19:16b, 19-21 7) Tob 8:4b-8 (Vulg. 8:5-7) 8) Tob 12:6-14a (Vulg. 12:6-13) 9) Jdt 8:2
+- **2002USL-Masses-Various**: 958-962: 30. For our Oppressors | 958: 1) 1 Sam 26:2, 7-9, 12-13, 22-23 2) Isa 50:4-9a | 959: 1) Acts 7:55-60 2) Col 3:12-15 | 960: 1) Ps 86:1-2, 3-4, 5-6, 14, 17 2) Ps 103:1-2, 3-4, 8-9, 11-12 | 961: 1) Matt 5:9 2) John 13:34 | 962: 1) Matt 5:38-48 
+- **2002USL-Sanctoral**: 547 | April 4 | St. Isidore, bishop and doctor of the Church | . | Common of Pastors, or Common of Doctors of the Church | 2 Cor 4:1-2, 5-7 (#722.6) | Ps 37:3-4, 5-6, 30-31 (#727.2) | x | John 15:5 (#729.4) | Luke 6:43-45 (#730.6)
+- **2002USL-Sanctoral**: 566B | May 22 +May 24 - SJ | St. Rita of Cascia, religious | . | Common of Holy Men and Women | Phil 4:4-9 (#740.10) | Ps 1:1-2, 3, 4+6 (#739.1) | x | Matt 11:28 (#741.5) | Luke 6:27-38 (#742.18)
+- **2002USL-Sanctoral**: 579 | June 9 +June 9 - SJ | St. Ephrem, deacon and doctor of the Church | . | Common of Doctors of the Church | Col 3:12-17 (#740.11) | Ps 37:3-4, 5-6, 30-31 (#727.2) | x | John 15:5 (#729.4) | Luke 6:43-45 (#730.6)
+- **2002USL-Sanctoral**: 608 | July 30 | St. Peter Chrysologus, bishop and doctor of the Church | . | Common of Pastors, or Common of Doctors of the Church | Eph 3:8-12 (#728.4) | Ps 119:9, 10, 11, 12, 13, 14 (#727.3) | x | John 15:5 (#729.4) | Luke 6:43-45 (#730.6)
+- **2002USL-Sanctoral**: 666 | Oct. 28 +Oct. 30&31 - SJ | Sts. Simon and Jude, Apostles | Feast | PROPER | Eph 2:19-22 | Ps 19:2-3, 4-5 | x | (non-biblical verse) | Luke 6:12-19
+- **2002USL-Sanctoral**: 678 | Nov. 17 | St. Elizabeth of Hungary, religious | Mem. | Common of Holy Men and Women: For Those Who Work for the Underprivileged, or For Religious | 1 John 3:14-18 (#740.16) | Ps 34:2-3, 4-5, 6-7, 8-9, 10-11 (#739.5) | x | John 13:34 (#741.10) |
+- **2002USL-Sanctoral**: 695 | Dec. 23 | St. John of Kanty, priest | . | Common of Pastors, or Common of Holy Men and Women: For Those Who Work for the Underprivileged | Jas 2:14-17 (#740.13) | Ps 112:1bc-2, 3-4, 5-6, 7-8, 9 (#739.7) | x | John 13:34 (#741.10) | Luke 6:27-38

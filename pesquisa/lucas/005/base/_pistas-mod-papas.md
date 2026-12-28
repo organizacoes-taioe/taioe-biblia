@@ -1,0 +1,56 @@
+# Pistas (mod-papas)
+
+- 20 dicembre 1989 (Lc 5, 10), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19891220.html
+- 6 giugno 1990 (Lc 5, 8), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900606.html
+- 17 aprile 1991 (Lc 5, 16), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910417.html
+- Reconciliatio et Paenitentia (2 de dezembro de 1984) (Lc 5, 18-25 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html
+- Gaudium et spes (Lc. 5, 34-35 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Lc. 5, 34-35 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Lc. 5, 34-35 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Lc. 5, 34-35 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Lc. 5, 34-35 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Lc. 5, 34-35 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Lc. 5, 34-35 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Lc. 5, 34-35), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Lc 5,34-35 [nota]), só cita — cache/2corintios/modernos5/vat/gs.html
+- Gaudium et spes (Lc. 5, 34-35 [nota]), só cita — cache/2corintios/modernos5/vat/gsla.html
+- Redemptoris Missio (7 dicembre 1990) (Lc 5,30), só cita — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Viaggio Apostolico in Portogallo: Vespri con i Vescovi, i Sacerdoti, i Diaconi, i Consacrati, le Consacrate, i Seminaristi e gli Operatori Pastorali nel “Mosteiro dos Jerónimos” (2 agosto 2023) (Lc 5,5), só cita — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230802-portogallo-omelia.html
+- Santa Messa con i Nuovi Cardinali e il Collegio Cardinalizio (15 febbraio 2015) (Lc 5,31-32), só cita — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150215_omelia-nuovi-cardinali.html
+- Giubileo Straordinario della Misericordia: Giubileo dei Sacerdoti (3 giugno 2016) (Lc 5,5), só cita — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160603_omelia-giubileo-sacerdoti.html
+- Viaggio Apostolico in Polonia: Santa Messa con Sacerdoti, Religiose, Religiosi, Consacrati e Seminaristi polacchi nel Santuario di S. Giovanni Paolo II a Kraków (30 luglio 2016) (Lc 5,11), só cita — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160730_omelia-polonia-santuario-gpii.html
+- Santi Pietro e Paolo, apostoli – Santa Messa con la benedizione e l’imposizione dei Palli ai nuovi Arcivescovi Metropoliti (29 giugno 2026) (Lc 5,5), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260629-pietro-e-paolo.html
+- Ecclesiam Suam (6 agosto 1964) (Lc 5,31 [nota]), só cita — http://www.vatican.va/content/paul-vi/it/encyclicals/documents/hf_p-vi_enc_06081964_ecclesiam.html
+- 16 dicembre 1987 (Lc 5, 20) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871216.html
+- 22 giugno 1988 (Lc 5, 10) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880622.html
+- 22 giugno 1988 (Lc 5, 10) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880622.html
+- 15 novembre 1989 (Lc 5, 4-8) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19891115.html
+- 25 luglio 1990 (Lc 5, 15) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900725.html
+- 25 luglio 1990 (Lc 5, 16) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900725.html
+- Reconciliatio et Paenitentia (2 de dezembro de 1984) (Lc 5, 31 [nota]) — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html
+- Evangelium Vitae (25 de março de 1995) (Lc 5, 31-32) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Lc 5, 10) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- "Gaudete et exsultate": Exortação Apostólica sobre a chamada à santidade no mundo atual (19 de março de 2018) (Lc 5, 4) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html
+- Gaudium et spes (Lc. 5, 34-35 [nota]) — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Lc. 5, 34-35 [nota]) — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Lc. 5, 34-35 [nota]) — cache/levitico/modernos/papas/vat2-gs.html
+- Angelus, 10 febbraio 2013 (Lc 5,1-6) — http://www.vatican.va/content/benedict-xvi/it/angelus/2013/documents/hf_ben-xvi_ang_20130210.html
+- Redemptoris Missio (7 dicembre 1990) (Lc 5,24) — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Udienza Generale del 19 febbraio 2014 (Lc 5,17-26) — https://www.vatican.va/content/francesco/it/audiences/2014/documents/papa-francesco_20140219_udienza-generale.html
+- Udienza Generale del 22 giugno 2016: 24. La Misericordia purifica il cuore (cfr Lc 5,12-16) (Lc 5,12) — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20160622_udienza-generale.html
+- Udienza Generale del 13 febbraio 2019 - Catechesi sul “Padre nostro”: 6. Padre di tutti noi (Lc 5,31) — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190213_udienza-generale.html
+- Udienza Generale del 26 febbraio 2020, Catechesi - Quaresima: entrare nel deserto (Lc 5,16) — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200226_udienza-generale.html
+- Udienza Generale dell'11 gennaio 2023 - Catechesi. La passione per l’evangelizzazione: lo zelo apostolico del credente. La chiamata all’apostolato (Mt 9,9-13) (Lc 5,29) — https://www.vatican.va/content/francesco/it/audiences/2023/documents/20230111-udienza-generale.html
+- Visita del Santo Padre alla parrocchia romana «Santa Maria a Setteville» (15 gennaio 2017) (Lc 5,8) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170115_omelia-visita-pastorale.html
+- Viaggio Apostolico in Colombia: Santa Messa (Parco Simón Bolívar, Bogotá - 7 settembre 2017) (Lc 5,4) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170907_omelia-viaggioapostolico-colombiabogota.html
+- Santa Messa del Crisma (18 aprile 2019) (Lc 5,15) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190418_omelia-crisma.html
+- Santa Messa del Crisma (18 aprile 2019) (Lc 5,26) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190418_omelia-crisma.html
+- Viaggio Apostolico in Bulgaria: Santa Messa nella Piazza Knyaz Alexander I (Sofia, 5 maggio 2019) (Lc 5,4-11) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190505_omelia-bulgaria.html
+- Santa Messa e benedizione dei Palli per i nuovi Arcivescovi Metropoliti nella Solennità dei Santi Apostoli Pietro e Paolo (29 giugno 2019) (Lc 5,8) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190629_omelia-pallio.html
+- Santa Messa e benedizione dei Palli per i nuovi Arcivescovi Metropoliti nella Solennità dei Santi Apostoli Pietro e Paolo (29 giugno 2021) (Lc 5,5) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/papa-francesco_20210629_omelia-pallio.html
+- Memoria di San Giovanni XXIII, papa – Santa Messa, 60° anniversario dell’inizio del Concilio Ecumenico Vaticano II (11 ottobre 2022) (Lc 5,10) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20221011-omelia-60concilio.html
+- Viaggio Apostolico in Portogallo: Vespri con i Vescovi, i Sacerdoti, i Diaconi, i Consacrati, le Consacrate, i Seminaristi e gli Operatori Pastorali nel “Mosteiro dos Jerónimos” (2 agosto 2023) (Lc 5,2) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230802-portogallo-omelia.html
+- Viaggio Apostolico in Portogallo: Vespri con i Vescovi, i Sacerdoti, i Diaconi, i Consacrati, le Consacrate, i Seminaristi e gli Operatori Pastorali nel “Mosteiro dos Jerónimos” (2 agosto 2023) (Lc 5,4) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230802-portogallo-omelia.html
+- Viaggio Apostolico in Portogallo: Vespri con i Vescovi, i Sacerdoti, i Diaconi, i Consacrati, le Consacrate, i Seminaristi e gli Operatori Pastorali nel “Mosteiro dos Jerónimos” (2 agosto 2023) (Lc 5,4) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230802-portogallo-omelia.html
+- Viaggio Apostolico in Indonesia: Santa Messa nello Stadio “Gelora Bung Karno” (Giacarta, 5 settembre 2024) (Lc 5,1) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20240905-indonesia-messa.html
+- Viaggio Apostolico in Indonesia: Santa Messa nello Stadio “Gelora Bung Karno” (Giacarta, 5 settembre 2024) (Lc 5,3) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20240905-indonesia-messa.html

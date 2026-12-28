@@ -1,0 +1,22 @@
+# Liturgia: onde Lc 12 é lido
+- Autor: Liturgia da Igreja
+- Obra: Lecionário da Missa (1981) e Ofício das Leituras
+- Passagem: Lc 12: 10 indicação(ões)
+- Edição: tabelas de Felix Just, S.J.
+- Fonte: https://catholic-resources.org/Lectionary/ (tabelas em cache)
+- Cobre: indicações de uso (domingos e férias; o texto é o do próprio Evangelho)
+- Oriental: não
+- Língua: en
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/lc-mod-igreja.py
+- Uso: só base litúrgica
+
+- Lecionário (Index-Sundays.htm): 114-C | 18th Sunday in Ordinary Time: Luke 12:13-21
+- Lecionário (Index-Sundays.htm): 117-C | 19th Sunday in Ordinary Time: Luke 12:32-48 or 12:35-40
+- Lecionário (Index-Sundays.htm): 120-C | 20th Sunday in Ordinary Time: Luke 12:49-53
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 28, Fri | 1+2 | 471: Luke 12:1-7
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 28, Sat | 1+2 | 472: Luke 12:8-12
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 29, Mon | 1+2 | 473: Luke 12:13-21
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 29, Tues | 1+2 | 474: Luke 12:35-38
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 29, Wed | 1+2 | 475: Luke 12:39-48
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 29, Thurs | 1+2 | 476: Luke 12:49-53
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 29, Fri | 1+2 | 477: Luke 12:54-59

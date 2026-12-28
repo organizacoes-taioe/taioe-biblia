@@ -1,0 +1,35 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Epistulae 185-270 [CSEL], col. 50 (cc 14954): «Luc. 19, 10» (v. 10)
+- Augustinus Hipponensis, Epistolae, col. 0908 (cc 7300): «Luc. XIX, 42 (nota de Migne)» (v. 42)
+- Augustinus Hipponensis, Sermones de Scripturis, col. 0138 (cc 7334): «Luc. XIX, 10» (v. 10)
+- Santo Agostinho (354–430): mais 18 lugar(es) que citam ou tratam Lc 19, fora do teto.
+- Ambrosius Mediolanensis, De Cain et Abel, col. 0349B (cc 6948): «Luc. XIX, 5» (v. 5)
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1492B (cc 6966): «Luc. XIX, 10 (nota de Migne)» (v. 10)
+- Ambrosius Mediolanensis, De fide, col. 0677C (cc 21369): «Luc. XIX, 12» (v. 12)
+- Santo Ambrósio (c. 340–397): mais 8 lugar(es) que citam ou tratam Lc 19, fora do teto.
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 105 (cc 14951): «Luc. 19, 38» (v. 38)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0210A (cc 7170): «Luc. XIX, 27» (v. 27)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0579C (cc 7170): «Luc. XIX, 42 (nota de Migne)» (v. 42)
+- São Jerônimo (c. 347–420), fora do comentário: mais 20 lugar(es) que citam ou tratam Lc 19, fora do teto.
+- Gregorius I, Commentarii in librum I Regum, col. 0195B (cc 21352): «Luc. XIX, 10 (nota de Migne)» (v. 10)
+- Gregorius I, Commentarii in librum I Regum, col. 0249D (cc 21352): «Luc. XIX, 10» (v. 10)
+- Gregorius I, Epistolae, col. 0586B (cc 8064): «Luc. XIX, 13» (v. 13)
+- São Gregório Magno (c. 540–604): mais 9 lugar(es) que citam ou tratam Lc 19, fora do teto.
+- Hilarius Pictaviensis, De Trinitate, col. 0387A (cc 6871): «Luc. XIX, 41» (v. 41)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0634D (cc 21450): «Luc. XIX, 41» (v. 41)
+- Leo I, Epistolae, col. 0870A (cc 7630): «Luc. XIX, 10» (v. 10)
+- Leo I, Sermones, col. 0314B (cc 7631): «Luc. XIX, 10» (v. 10)
+- Leo I, Sermones, col. 0438A (cc 7631): «Luc. XIX, 26» (v. 26)
+- Cyprianus Carthaginensis, De opere et eleemosynis, col. 0608A (cc 124): «Luc. XIX, 8 (nota de Migne)» (v. 8)
+- Tertullianus, De praescriptionibus adversus haereticos, col. 0038B (cc 73): «Luc., XIX, 20 (nota de Migne)» (v. 20)
+- Tertullianus, Adversus Marcionem, col. 0451C (cc 63): «Luc. XIX» (v. 46)
+- Tertullianus, De fuga in persecutione, col. 0110B (cc 70): «Luc. XIX, 26 (nota de Migne)» (v. 26)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 1133C (cc 11258): «Luc. XIX, 26» (v. 26)
+- Bernardus Claraevallensis, In die sancto Paschae, col. 0278D (cc 11230): «Luc. XIX, 14 (nota de Migne)» (v. 14)
+- Bernardus Claraevallensis, Vita S. Malachiae, col. 1111A (cc 11206): «Luc. XIX, 2» (v. 2)
+- São Bernardo de Claraval (1090–1153): mais 8 lugar(es) que citam ou tratam Lc 19, fora do teto.
+- Fulgentius Ruspensis, De remissione peccatorum, col. 0560D (cc 7807): «Luc. XIX, 10» (v. 10)
+- Beda, Allegorica expositio in Parabolas Salomonis, col. 0973D (cc 8458): «Luc. XIX (nota de Migne)» (v. 17)
+- Beda, Allegorica expositio in Samuelem, col. 0561C (cc 8459): «Luc. XIX» (v. 10)
+- Outros Padres latinos (vários): mais 22 lugar(es) que citam ou tratam Lc 19, fora do teto.

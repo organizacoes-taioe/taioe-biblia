@@ -1,0 +1,48 @@
+# Pistas (mod-papas)
+
+- 6 settembre 1989 (Lc 3, 10-14), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890906.html
+- 6 settembre 1989 (Lc 3, 22), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890906.html
+- 6 settembre 1989 (Lc 3, 16), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890906.html
+- Reconciliatio et Paenitentia (2 de dezembro de 1984) (Lc 3, 8 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html
+- Reconciliatio et Paenitentia (2 de dezembro de 1984) (Lc 3, 8 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html
+- Reconciliatio et Paenitentia (2 de dezembro de 1984) (Lc 3, 1-6 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html
+- Reconciliatio et Paenitentia (2 de dezembro de 1984) (Lc 3, 16 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html
+- Angelus de 7 de janeiro de 2007 (Lc 3, 21), só cita — http://www.vatican.va/content/benedict-xvi/pt/angelus/2007/documents/hf_ben-xvi_ang_20070107_battesimo.html
+- Novo Millennio Ineunte (6 de janeiro de 2001) (Lc 3,22), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/2001/documents/hf_jp-ii_apl_20010106_novo-millennio-ineunte.html
+- Tertio Millennio Adveniente (10 de novembro de 1994) (Lc 3, 1-17), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1994/documents/hf_jp-ii_apl_19941110_tertio-millennio-adveniente.html
+- Gaudium et spes (Lc. 3,11 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Lc. 3,11 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Lc. 3,11 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Lc. 3,11 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Lc. 3,11 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Lc. 3,11), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Lc 3,11 [nota]), só cita — cache/2corintios/modernos5/vat/gs.html
+- Gaudium et spes (Lc. 3, 11 [nota]), só cita — cache/2corintios/modernos5/vat/gsla.html
+- Viaggio Apostolico a Cipro e in Grecia: Santa Messa nella “Megaron Concert Hall” ad Atene (5 dicembre 2021) (Lc 3,7), só cita — https://www.vatican.va/content/francesco/it/homilies/2021/documents/20211205-grecia-messa.html
+- Solennità dell'Epifania del Signore (6 gennaio 2024) (Lc 3,6), só cita — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20240106_omelia-epifania.html
+- Viaggio Apostolico ad Ajaccio: Santa Messa nella “Place d’Austerlitz” (“U Casone”) (15 dicembre 2024) (Lc 3,10), só cita — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20241215-ajaccio-messa.html
+- Giubileo Straordinario della Misericordia: Santa Messa e Apertura della Porta Santa nella Basilica di San Giovanni in Laterano (13 dicembre 2015) (Lc 3,10), só cita — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20151213_giubileo-omelia-portasanta-laterano.html
+- Santa Messa per il Giubileo dei Detenuti (14 dicembre 2025) (Lc 3,10-14), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20251214-giubileo-detenuti.html
+- 16 de dezembro de 2012: Visita pastoral à Paróquia romana "São Patrício no Colle Prenestino" (Lc 3, 10) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2012/documents/hf_ben-xvi_hom_20121216_parrocchia.html
+- Novo Millennio Ineunte (6 de janeiro de 2001) (Lc 3,23) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/2001/documents/hf_jp-ii_apl_20010106_novo-millennio-ineunte.html
+- 14 gennaio 1987 (Lc 3, 28-29) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870114.html
+- 28 gennaio 1987 (Lc 3, 23-38) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870128.html
+- 4 febbraio 1987 (Lc 3, 23-38) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870204.html
+- 4 marzo 1987 (Lc 3, 7) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870304.html
+- 13 maggio 1987 (Lc 3, 22) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870513.html
+- 27 maggio 1987 (Lc 3, 22) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870527.html
+- 22 luglio 1987 (Lc 3, 21) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870722.html
+- 5 agosto 1987 (Lc 3, 22) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870805.html
+- 24 agosto 1988 (Lc 3, 21) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880824.html
+- 21 giugno 1989 (Lc 3, 21-22) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890621.html
+- 11 luglio 1990 (Lc 3, 21-22) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900711.html
+- 11 luglio 1990 (Lc 3, 21-22) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900711.html
+- 11 luglio 1990 (Lc 3, 21) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900711.html
+- 29 agosto 1990 (Lc 3, 21-22) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900829.html
+- 17 ottobre 1990 (Lc 3, 21-22) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19901017.html
+- Udienza Generale del 6 aprile 2016: 13. Il Vangelo della Misericordia (Lc 3,21-22) — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20160406_udienza-generale.html
+- Udienza Generale del 24 novembre 2021: Catechesi su San Giuseppe - 2. San Giuseppe nella storia della salvezza (Lc 3,23) — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20211124_udienza-generale.html
+- Udienza Generale del 6 novembre 2024 - Ciclo di Catechesi. Lo Spirito e la Sposa. Lo Spirito Santo guida il popolo di Dio incontro a Gesù nostra speranza. 12. “Lo Spirito intercede per noi”. Lo Spirito Santo e la preghiera cristiana (Lc 3,21) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20241106-udienza-generale.html
+- Solennità dell'Epifania del Signore (6 gennaio 2019) (Lc 3,2) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190106_omelia-epifania.html
+- Viaggio Apostolico a Cipro e in Grecia: Santa Messa nella “Megaron Concert Hall” ad Atene (5 dicembre 2021) (Lc 3,1-2) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/20211205-grecia-messa.html
+- Viaggio Apostolico ad Ajaccio: Santa Messa nella “Place d’Austerlitz” (“U Casone”) (15 dicembre 2024) (Lc 3,12) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20241215-ajaccio-messa.html
