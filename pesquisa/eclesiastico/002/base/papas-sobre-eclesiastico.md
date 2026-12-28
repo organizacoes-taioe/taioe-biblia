@@ -1,0 +1,32 @@
+# Papas e Magistério: parágrafos sobre Eclesiástico 2
+- Autor: Papas e Magistério (ver cada trecho)
+- Obra: constituições, encíclicas, exortações, audiências
+- Passagem: Eclo 2; 5 trecho(s)
+- Edição: vatican.va
+- Fonte: http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_30111980_dives-in-misericordia.html ; http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_30111980_dives-in-misericordia.html ; https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20180502_udienza-generale.html ; https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200520_udienza-generale.html ; https://www.vatican.va/content/francesco/it/audiences/2022/documents/20221026-udienza-generale.html
+- Cobre: só parágrafos que citam o livro (citação curta)
+- Oriental: não
+- Língua: pt / outras
+- Baixado: 2026-12-27, por pesquisa/ferramentas/base/eo-mod-igreja.py
+
+> Direitos autorais (LEV): só citação curta.
+
+**Dives in Misericordia (30 de novembro de 1980) (Sir 2,11)** — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_30111980_dives-in-misericordia.html
+
+«1 Ef 2,4. 2 Cf. Jo 1,18; Hebr 1,1 s. 3 Jo 14,8 s. 4 Ef 2,4 s. 5 2 Cor 1,3 6 Const. past. sobre a Igreja no Mundo Contemporâneo Gaudium et Spes, 22: AAS, 58 (1966), p. 1042. 7 Cf. ibid. 8 1 Tim 6,16. 9 Rom 1,20. 10 Jo 1,18. 11 Tim 6,16. 12 Cf. Tit 3,4 13 Ef 2,4. 14 Cf. Gén 1,28. 15 Const. past. sobre a Igreja no Mundo Contemporâneo Gaudium et Spes, 9: AAS, 58 (1966), p. 1032. 16 2 Cor 1,3. 17 Mt 6,4.6.18. 18 Cf. Ef 3,18; e também Lc 11,5-13. 19 Lc 4,18 s. 20 Lc 7,19. 21 Lc 7,22s. 22 1 Jo 4.8.16. 23 Cf, Ef 2,4. 24 Lc 15,11-32. 25 Lc 10,30-37. 26 Mt 18,23-35. 27 Mt 18,12-14; Lc 15,3-7. 28 Lc 15,8-10. 29 Mt 22,38. 30 Mt 5,7. 31 Cf. Jz 3,7-9 32 32 Cf. 1 Sam 8,22-53. 33 Cf. Miq 7,18-20. 34 Cf. Is 1,18; 51,4-16. 35 Cf. Bar 2,11-3,8 36 Cf. Ne 9 37 Cf. por ex. Os 2,21-25 e 15; Is 54,6-8. 38 Cf. Jer 31,20- Ex 39,25-29. 39 Cf. 2 Sam 11; 12; 24,10. 40 Job passim. 41 Est 4,17k ss. 42 Cf. por ex. Ne 9,30-32- Tob 3,2-3, 11-12; 8,16s.; 1 Mac 4,24. 43 Cf. Ex 3,7s 44 Cf. Is 63,9. 45 Ex 34 6. 46 Cf. Núm 14,18; 2 Crón 30,9; Ne 9,17; Sl 86(85), 15; Sab 15,1; Sir 2,11; Jl 2,13. 47 Cf. Is 63,16. 48 Cf. Ex 4.22. 49 Cf Os 2,3. 50 Cf Os11,7-9; Jer 31,20; Is 54,7s. 51 Cf. Sl 103(102) e 145(144). 52 Ao definirem a misericórdia, os Livros do Antigo Testamento servem-se sobretudo de duas expressões, cada uma das quais tem um matiz semântico diverso. Antes de mais, o termo hesed, que indica uma profunda atitude de «bondade». Quando esta disposição se estabelece entre duas pessoas, estas passam a ser, não apenas benévolas uma para com a outra, mas também reciprocamente fiéis por força de um compromisso in»
+
+**Dives in Misericordia (30 novembre 1980) (Sir 2, 11)** — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_30111980_dives-in-misericordia.html
+
+«A ciò si aggiunge il fatto che la miseria dell'uomo è anche il suo peccato. Il popolo dell'antica Alleanza conobbe questa miseria fin dai tempi dell'esodo, allorché innalzò il vitello d'oro. Su tale gesto di rottura dell'Alleanza il Signore stesso trionfò, quando si dichiarò solennemente a Mosè come «Dio di tenerezza e di grazia, lento all'ira e ricco di misericordia e di fedeltà» (Cfr. Es 34, 6). È in questa rivelazione centrale che il popolo eletto e ciascuno dei suoi componenti troveranno, dopo ogni colpa, la forza e la ragione per rivolgersi al Signore, per ricordargli ciò che egli aveva esattamente rivelato di se stesso (Cfr. Nm 14, 18; 2 Cr 30,9; Ne 9, 17; Sal 86 (85), 15; Sap 15, 1; Sir 2, 11; Gl 2, 13) e per implorarne il perdono.»
+
+**Udienza Generale del 2 maggio 2018: Catechesi sul Battesimo: 4. Sorgente di vita (Sir 2,1)** — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20180502_udienza-generale.html
+
+«La risposta alle domande – «Rinunciate a Satana, a tutte le sue opere, e a tutte le sue seduzioni?» – è formulata alla prima persona singolare: «Rinuncio». E allo stesso modo viene professata la fede della Chiesa, dicendo: «Credo». Io rinuncio e io credo: questo è alla base del Battesimo. E’ una scelta responsabile, che esige di essere tradotta in gesti concreti di fiducia in Dio. L’atto di fede suppone un impegno che lo stesso Battesimo aiuterà a mantenere con perseveranza nelle diverse situazioni e prove della vita. Ricordiamo l’antica sapienza di Israele: «Figlio, se ti presenti per servire il Signore, preparati alla tentazione» (Sir 2,1), cioè preparati alla lotta. E la presenza dello Spirito Santo ci dà la forza per lottare bene.»
+
+**Udienza Generale del 20 maggio 2020 - Catechesi: 3. Il mistero della Creazione (Sir 2, 10)** — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200520_udienza-generale.html
+
+«[Saluto i fedeli di lingua araba che seguono questo incontro attraverso i mezzi di comunicazione sociale. La preghiera è il dialogo dell’uomo con Dio. Mediante la preghiera lodiamo e ringraziamo il Signore per il suo amore verso di noi e affidiamo a Lui le nostre preoccupazioni e i nostri problemi. Teniamo presente quanto leggiamo nel Libro del Siracide: “Considerate le generazioni passate e riflettete: chi ha confidato nel Signore ed è rimasto deluso?” (Sir 2, 10). Il Signore vi benedica tutti e vi protegga ‎sempre da ogni male‎‎‎‏!]»
+
+**Udienza Generale del 26 ottobre 2022 - Catechesi sul Discernimento. 7. La materia del discernimento. La desolazione (Sir 2,1)** — https://www.vatican.va/content/francesco/it/audiences/2022/documents/20221026-udienza-generale.html
+
+«È interessante notare, nel Vangelo, che Gesù respinge le tentazioni con un atteggiamento di ferma risolutezza (cfr Mt 3,14-15; 4,1-11; 16,21-23). Le situazioni di prova gli giungono da varie parti, ma sempre, trovando in Lui questa fermezza, decisa a compiere la volontà del Padre, vengono meno e cessano di ostacolare il cammino. Nella vita spirituale la prova è un momento importante, la Bibbia lo ricorda esplicitamente e dice così: «Se ti presenti per servire il Signore, preparati alla tentazione» (Sir 2,1). Se tu vuoi andare sulla strada buona, preparati: ci saranno ostacoli, ci saranno tentazioni, ci saranno momenti di tristezza. È come quando un professore esamina lo studente: se vede che conosce i punti essenziali della materia, non insiste: ha superato la prova. Ma deve superare la prova.»

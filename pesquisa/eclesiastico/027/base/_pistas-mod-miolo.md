@@ -1,0 +1,15 @@
+# Pistas (mod-miolo)
+
+- Ambrosius Mediolanensis, Hexameron [CSEL], col. 136 (cc 14987); Eclo 27,12; achado por citação «Sir. 27,12», SÓ pela sigla (texto não confere)
+- Ambrosius Mediolanensis, Hexameron [CSEL], col. 61 (cc 14987); Eclo 27,26; achado por citação «Sir. 27, 26», SÓ pela sigla (texto não confere)
+- Hieronymus Stridonensis, Epistulae 120-154 [CSEL], col. 139 (cc 14952); Eclo 27,28; achado por citação «Eccli. 27,28», SÓ pela sigla (texto não confere)
+- Bernardus Claraevallensis, Dominica infra octavam assumptionis B. V. Mariae, PL col. 0430D (cc 11215); Eclo 27,12; achado por citação «Eccli. XXVII, 12», SÓ pela sigla (texto não confere)
+- Bernardus Claraevallensis, Epistolae, PL col. 0137B (cc 21392); Eclo 27,6; achado por citação «Eccli. XXVII, 6», SÓ pela sigla (texto não confere)
+- Bernardus Claraevallensis, In nativitate S. Joannis Baptistae, PL col. 0399B (cc 11240); Eclo 27,12; achado por citação «Eccli. XXVII, 12», SÓ pela sigla (texto não confere)
+- Bernardus Claraevallensis, Pro Dominica I Novembris, PL col. 0351A (cc 11255); Eclo 27,12; achado por citação «Eccli. XXVII, 12», SÓ pela sigla (texto não confere)
+- Bernardus Claraevallensis, Sermones de diversis, PL col. 0748A (cc 11257); Eclo 27,12; achado por citação «Eccli. XXVII, 12», SÓ pela sigla (texto não confere)
+- Augustinus Hipponensis, Epistolae, PL col. 0554 (cc 7300); Eclo 27,6; achado por citação «Eccli. XXVII, 6», SÓ pela sigla (texto não confere)
+- Cyprianus Carthaginensis, De mortalitate, PL col. 0591B (cc 123); Eclo 27,5; achado por citação «Eccli. XXVII, 5», SÓ pela sigla (texto não confere)
+- Cyprianus Carthaginensis, Testimonia ad Quirinum [CSEL], col. 118 (cc 15040); Eclo 27,5; achado por citação «Sir. 27, 5», SÓ pela sigla (texto não confere)
+- Primasius Adrumetanensis, Commentaria in epistolas S. Pauli, PL col. 0437C (cc 7897); Eclo 27,6; achado por texto do livro citado: «figuli probat fornax et homines»
+- Paulinus Nolanus, Carmina [CSEL], col. 221 (cc 14815); Eclo 27,10; achado por citação «Eccli. 27,10», SÓ pela sigla (texto não confere)

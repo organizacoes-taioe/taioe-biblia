@@ -1,0 +1,36 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Contra Maximinum episcopum Arianorum, col. 0766 (cc 7435): frase «altiora te ne quaesieris»
+- Augustinus Hipponensis, Contra Cresconium grammaticum Donatistam, col. 0452 (cc 7457): frase «altiora te ne quaesieris»
+- Augustinus Hipponensis, De anima et ejus origine, col. 0528 (cc 7472): frase «altiora te ne quaesieris»
+- Augustinus Hipponensis, De anima et ejus origine, col. 0529 (cc 7472): frase «altiora te ne quaesieris»
+- Augustinus Hipponensis, De dono perseverantiae, col. 1011 (cc 7494): frase «altiora te ne quaesieris»
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1566 (cc 21385): frase «altiora te ne quaesieris»
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1580 (cc 21385): frase «altiora te ne quaesieris»
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1714 (cc 21385): frase «altiora te ne quaesieris»
+- Augustinus Hipponensis, Confessiones, col. 0730 (cc 7270): frase «qui amat periculum, incidet»
+- Augustinus Hipponensis, Confessiones, col. 0858 (cc 7270): texto do livro citado: «in mansuetudine opera tua perfice»
+- Santo Agostinho (354–430): mais 11 passagem(ns) sobre Eclo 3 fora do teto (rodar o script sem teto).
+- Beda, In Evangelium S. Lucae, col. 0512B (cc 8470): citação «Eccli. III» (nota de Migne), confirmada pelo texto
+- Beda, In Evangelium S. Marci, col. 0233A (cc 8471): citação «Eccli. III» (nota de Migne), confirmada pelo texto
+- Beda, Homiliae, col. 0301C (cc 8509): citação «Eccl. III» (nota de Migne), confirmada pelo texto
+- Fulgentius Ruspensis, De veritate praedestinationis, col. 0618B (cc 7808): citação «Eccli. III, 22» (nota de Migne), confirmada pelo texto
+- Beda, In Evangelium S. Joannis, col. 0796C (cc 8469): citação «Eccli. III» (nota de Migne), confirmada pelo texto
+- Fulgentius Ruspensis, De remissione peccatorum, col. 0548C (cc 7807): frase «qui amat periculum in illo peribit»
+- Primasius Adrumetanensis, Commentaria in epistolas S. Pauli, col. 0493C (cc 7897): frase «altiora te ne quaesieris»
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0881B (cc 21404): frase «altiora te ne quaesieris»
+- Maximus Taurinensis, Homiliae, col. 0477D (cc 7652): frase «sicut aqua exstinguit ignem, ita eleemosyna»
+- Beda, Allegorica expositio in Samuelem, col. 0666C (cc 8459): texto do livro citado: «quanto magnus es humilia te»
+- Padres latinos e escritores antigos (vários): mais 8 passagem(ns) sobre Eclo 3 fora do teto (rodar o script sem teto).
+- Rabanus Maurus, Commentaria in Exodum, col. 0161D (cc 8893): citação «Eccli. III», confirmada pelo texto
+- Rabanus Maurus, Homiliae, col. 0100A (cc 8913): citação «Eccli. III», confirmada pelo texto
+- Hildebertus Cenomanensis, Sermones, col. 0902D (cc 10940): citação «Eccli. III, 20», confirmada pelo texto
+- Hugo de S. Victore, Expositio in regulam S. Augustini, col. 0890B (cc 11088): citação «Eccli. III», confirmada pelo texto
+- Herveus Burgidolensis, Commentaria in epistolas Pauli, col. 1115D (cc 11182): citação «Eccli. III», confirmada pelo texto
+- Auctor incertus, In feria II Paschatis, col. 0978D (cc 11296): citação «Eccli. III, 21», confirmada pelo texto
+- Auctor incertus, Vitis mystica, col. 0684D (cc 11311): citação «Eccli. III, 20», confirmada pelo texto
+- Innocentius III, Sermones communes, col. 0599A (cc 11833): citação «Eccli. III», confirmada pelo texto
+- Alcuinus, De usu Psalmorum, col. 0476B (cc 8702): citação «Eccli. III, 20», confirmada pelo texto
+- Bruno Carthusianorum, Expositio in Psalmos, col. 1306C (cc 10473): citação «Eccli. III, 20», confirmada pelo texto
+- Autores latinos medievais (vários): mais 108 passagem(ns) sobre Eclo 3 fora do teto (rodar o script sem teto).
+- Lucifer Calaritanus, De sancto Athanasio [CSEL] (cc 14926, col. 127): citação «Eccli. 3, 15», SÓ pela sigla (texto não confere) — só pista (fora da comunhão; não vai ao site)

@@ -1,0 +1,24 @@
+# Pistas (mod-afonso)
+
+- Santo Afonso, La fedeltà de' Vassalli [109]: «aeternam habebunt (Eccli. XXIV, [30, 31]);» — https://www.intratext.com/IXT/ITASA0000/_PQ1.HTM#5D (página não baixada)
+- Santo Afonso, La fedeltà de' Vassalli [109]: «exaltata sum (Eccli. XXIV, [19]).» — https://www.intratext.com/IXT/ITASA0000/_PQ4.HTM#14F (página não baixada)
+- Santo Afonso, La fedeltà de' Vassalli [109]: «sum in Cades (Eccli. XXIV, 18). Scilicet» — https://www.intratext.com/IXT/ITASA0000/_PQ6.HTM#H8 (página não baixada)
+- Santo Afonso, La fedeltà de' Vassalli [109]: «aquam in plateis (Eccli. XXIV, 19). Spiega» — https://www.intratext.com/IXT/ITASA0000/_PQ1.HTM#BG
+- Santo Afonso, La fedeltà de' Vassalli [109]: «detentio mea (Eccli. XXIV, 16), dice» — https://www.intratext.com/IXT/ITASA0000/_PQ1.HTM#V1
+- Santo Afonso, La fedeltà de' Vassalli [109]: «suavitatem odoris (Eccli. XXIV, 23). Io» — https://www.intratext.com/IXT/ITASA0000/_PQ6.HTM#LX
+- Santo Afonso, La fedeltà de' Vassalli [109]: «sum in Libano (Eccli. XXIV, 17). Non» — https://www.intratext.com/IXT/ITASA0000/_PQ6.HTM#NZ
+- Santo Afonso, La fedeltà de' Vassalli [109]: «circuivi sola (Eccli. XXIV, 8), che» — https://www.intratext.com/IXT/ITASA0000/_PQ8.HTM#1PH
+- Santo Afonso, La fedeltà de' Vassalli [109]: «non confundetur (Eccli. XXIV, 30): Chi» — https://www.intratext.com/IXT/ITASA0000/_PQE.HTM#M0
+- Santo Afonso, La fedeltà de' Vassalli [109]: «aeternam habebunt (Eccli. XXIV, [30], 31).» — https://www.intratext.com/IXT/ITASA0000/_PQG.HTM#1JR
+- Santo Afonso, La fedeltà de' Vassalli [109]: «speciosa in campis (Eccli. XXIV, [19]),» — https://www.intratext.com/IXT/ITASA0000/_PQH.HTM#8O
+- Santo Afonso, La fedeltà de' Vassalli [109]: «ipso ministravi (Eccli. XXIV, [14]).» — https://www.intratext.com/IXT/ITASA0000/_PQH.HTM#T8
+- Santo Afonso, La fedeltà de' Vassalli [109]: «omnem creaturam (Eccli. XXIV, [5]); siccome» — https://www.intratext.com/IXT/ITASA0000/_PQX.HTM#5K
+- Santo Afonso, La fedeltà de' Vassalli [109]: «sum iuxta aquam (Eccli. XXIV, 19); mentr'» — https://www.intratext.com/IXT/ITASA0000/_PQY.HTM#2I1
+- Santo Afonso, La fedeltà de' Vassalli [109]: «suavitatem odoris (Eccli. XXIV, 23); non» — https://www.intratext.com/IXT/ITASA0000/_PQY.HTM#2IW
+- Santo Afonso, La fedeltà de' Vassalli [109]: «et veritatis (Eccli. XXIV, [25]):» — https://www.intratext.com/IXT/ITASA0000/_PR1.HTM#SF
+- Santo Afonso, La fedeltà de' Vassalli [109]: «sanctae spei (Eccli. XXIV, 24). E» — https://www.intratext.com/IXT/ITASA0000/_PRH.HTM#Y
+- Santo Afonso, La fedeltà de' Vassalli [109]: «meis implemini (Eccli. XXIV, 26). Le» — https://www.intratext.com/IXT/ITASA0000/_PRN.HTM#JS
+- Santo Afonso, Riflessioni utili a' Vescovi [006]: «Eccli. 24. 31.~» — https://www.intratext.com/IXT/ITASA0000/_P2ZT.HTM#2ZMZQ
+- Santo Afonso, Verità della Fede [069]: «aeternam habebunt" (Eccli. 24. 31).1 Ella» — https://www.intratext.com/IXT/ITASA0000/_P3F9.HTM#2I
+- Santo Afonso, Verità della Fede [069]: «ad me omnes" (Eccli. 24).2 S. Lorenzo» — https://www.intratext.com/IXT/ITASA0000/_P3F9.HTM#3H
+- Santo Afonso, Verità della Fede [069]: «viarum suarum" (Eccli. 24).2 Per onore» — https://www.intratext.com/IXT/ITASA0000/_P3GP.HTM#2C

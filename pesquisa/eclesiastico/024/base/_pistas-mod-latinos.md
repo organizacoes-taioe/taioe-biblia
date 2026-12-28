@@ -1,0 +1,35 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, De Trinitate, col. 1058 (cc 7441): citação «Eccli. XXIV, 29», SÓ pela sigla (texto não confere)
+- Bernardus Claraevallensis, De gratia et libero arbitrio, col. 1001A (cc 11198): frase «qui elucidant me»
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0978C (cc 11258): frase «qui elucidant me»
+- Bernardus Claraevallensis, In festo S. Andreae apostoli, col. 0511B (cc 11233): texto do livro citado: «me adhuc esurient et qui»
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 1014C (cc 11258): citação «Eccli. XXIV, 23», SÓ pela sigla (texto não confere)
+- Bernardus Claraevallensis, De laudibus Virginis Matris, col. 0074A (cc 11211): citação «Eccli. XXIV, 29», SÓ pela sigla (texto não confere)
+- Bernardus Claraevallensis, Dominica VI post Pentecosten, col. 0344C (cc 11214): citação «Eccli. XXIV, 29», SÓ pela sigla (texto não confere)
+- Bernardus Claraevallensis, In psalmum Qui habitat, col. 0187B (cc 11246): citação «Eccli. XXIV, 29», SÓ pela sigla (texto não confere)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 1025B (cc 11258): citação «Eccli. XXIV, 29», SÓ pela sigla (texto não confere)
+- Bernardus Claraevallensis, Epistolae, col. 0085D (cc 21392): citação «Eccli. XXIV, 29», SÓ pela sigla (texto não confere)
+- Bernardus Claraevallensis, De gratia et libero arbitrio, col. 1001B (cc 11198): citação «Eccli. XXIV, 31», SÓ pela sigla (texto não confere)
+- São Bernardo de Claraval (1090–1153): mais 1 passagem(ns) sobre Eclo 24 fora do teto (rodar o script sem teto).
+- Beda, Homiliae, col. 0034A (cc 8509): frase «ex ore altissimi prodi»
+- Beda, Allegorica expositio in Parabolas Salomonis, col. 0946C (cc 8458): frase «ex ore altissimi prodi»
+- Beda, Allegorica expositio in Cantica canticorum, col. 1098A (cc 8455): texto do livro citado: «et quasi balsamum non mixtum»
+- Beda, Homiliae, col. 0480D (cc 8509): texto do livro citado: «et thronus meus in columna»
+- Anselmus Cantuariensis, Homiliae et exhortationes, col. 0585B (cc 10622): citação «Eccli. XXIV, 9», confirmada pelo texto
+- Isaac de Stella, Sermones, col. 1865D (cc 11493): citação «Eccli. XXIV», confirmada pelo texto
+- Isaac de Stella, Sermones, col. 1866A (cc 11493): citação «Eccli. XXIV», confirmada pelo texto
+- Innocentius III, Sermones de sanctis, col. 0500B (cc 11835): citação «Eccli. XXIV», confirmada pelo texto
+- Petrus Lombardus, Commentaria in Psalmos, col. 0935B (cc 11455): citação «Eccli. XXIV», confirmada pelo texto
+- Auctor incertus, Sermones, col. 1026C (cc 11103): citação «Eccli. XXIV», confirmada pelo texto
+- Petrus Cellensis, Sermones, col. 0851A (cc 11625): citação «Eccli. XXIV, 18», confirmada pelo texto
+- Garnerius Lingonensis, Sermones, col. 0753A (cc 11690): citação «Eccli. XXIV», confirmada pelo texto
+- Gillebertus de Hoilandia, Sermones in Canticum Salomonis, col. 0036A (cc 11316): citação «Eccli. XXIV, 19», confirmada pelo texto
+- Innocentius III, Sermones de sanctis, col. 0504A (cc 11835): citação «Eccli. XXIV», confirmada pelo texto
+- Autores latinos medievais (vários): mais 239 passagem(ns) sobre Eclo 24 fora do teto (rodar o script sem teto).
+- Vigilius Tapsensis, Contra Marivadum Arianum (cc 7736, col. 0359C): texto do livro citado: «me requieuit in tabernaculo meo» — só pista (fora da comunhão; não vai ao site)
+- Vigilius Tapsensis, Contra Marivadum Arianum (cc 7736, col. 0363A): citação «Eccli. XXIV, 5» (nota de Migne), confirmada pelo texto — só pista (fora da comunhão; não vai ao site)
+- Vigilius Tapsensis, Contra Marivadum Arianum (cc 7736, col. 0371D): texto do livro citado: «penetrabo inferiores partes terre et» — só pista (fora da comunhão; não vai ao site)
+- Vigilius Tapsensis, Contra Marivadum Arianum (cc 7736, col. 0387D): citação «Eccli. XXIV, 7», confirmada pelo texto — só pista (fora da comunhão; não vai ao site)
+- Vigilius Tapsensis, Contra Marivadum Arianum (cc 7736, col. 0388D): citação «Eccli. XXIV, 12», SÓ pela sigla (texto não confere) — só pista (fora da comunhão; não vai ao site)
+- Vigilius Tapsensis, Contra Marivadum Arianum (cc 7736, col. 0395A): citação «Eccli. 24, 12», confirmada pelo texto — só pista (fora da comunhão; não vai ao site)

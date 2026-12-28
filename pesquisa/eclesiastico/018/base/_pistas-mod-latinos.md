@@ -1,0 +1,30 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Sermones de tempore, col. 1052 (cc 7335): frase «post concupiscentias tuas non eas»
+- Augustinus Hipponensis, De natura et gratia, col. 0283 (cc 7477): frase «post concupiscentias tuas non eas»
+- Augustinus Hipponensis, De nuptiis et concupiscentia, col. 0428 (cc 7478): frase «post concupiscentias tuas non eas»
+- Augustinus Hipponensis, De nuptiis et concupiscentia, col. 0432 (cc 7478): frase «post concupiscentias tuas non eas»
+- Augustinus Hipponensis, De peccatorum meritis et remissione, col. 0154 (cc 7479): frase «post concupiscentias tuas non eas»
+- Augustinus Hipponensis, De spiritu et littera, col. 0244 (cc 7482): frase «post concupiscentias tuas non eas»
+- Augustinus Hipponensis, Opus imperfectum contra secundam responsionem Juliani, col. 1373 (cc 7495): frase «post concupiscentias tuas non eas»
+- Augustinus Hipponensis, De Genesi ad litteram, col. 0323 (cc 7302): citação «Eccli. XVIII, 1», SÓ pela sigla (texto não confere)
+- Augustinus Hipponensis, Epistolae, col. 0517 (cc 7300): citação «Eccli. XVIII, 6», SÓ pela sigla (texto não confere)
+- Augustinus Hipponensis, De nuptiis et concupiscentia, col. 0432 (cc 7478): citação «Eccli. XVIII, 30», SÓ pela sigla (texto não confere)
+- Santo Agostinho (354–430): mais 1 passagem(ns) sobre Eclo 18 fora do teto (rodar o script sem teto).
+- Leo I, Sermones, col. 0421B (cc 7631): citação «Eccli. XVIII, 30» (nota de Migne), confirmada pelo texto
+- Leo I, Epistolae, col. 1001C (cc 7630): frase «post concupiscentias tuas non eas»
+- Leo I, Sermones, col. 0383C (cc 7631): frase «post concupiscentias tuas non eas»
+- Leo I, Sermones, col. 0456B (cc 7631): frase «post concupiscentias tuas non eas»
+- Beda, Commentarii in Pentateuchum, col. 0189D (cc 8461): texto do livro citado: «uiuit in eternum creauit omnia»
+- Leo I, Sermones, col. 0384B (cc 7631): citação «Eccli. XVIII, 30», SÓ pela sigla (texto não confere)
+- Guigo II prior Carthusiae, De quadripertito exercitio cellae, col. 0822B (cc 10488): citação «Eccli. XVIII, 6», confirmada pelo texto
+- Radulfus Ardens, Homiliae, col. 1711D (cc 10558): citação «Eccli. XVIII», confirmada pelo texto
+- Petrus Damianus, De frenanda ira et simultatibus extirpandis, col. 0657B (cc 10090): citação «Eccli. XVIII», confirmada pelo texto
+- Herveus Burgidolensis, Commentaria in epistolas Pauli, col. 0692D (cc 11182): citação «Eccli. XVIII», confirmada pelo texto
+- Adamus Scotus, De ordine habitu et professione canonicorum ordinis Praemonstratensis, col. 0489D (cc 11568): citação «Eccli. XVIII, 17», confirmada pelo texto
+- Guerricus Igniacensis, Sermones per annum, col. 0019B (cc 21443): citação «Eccli. XVIII, 19», confirmada pelo texto
+- Petrus Damianus, De fide Deo obstricta, col. 0675B (cc 10087): citação «Eccli. XVIII», confirmada pelo texto
+- Innocentius III, De contemptu mundi, col. 0713B (cc 11822): citação «Eccli. XVIII», confirmada pelo texto
+- Alcuinus, De virtutibus et vitiis, col. 0626D (cc 8703): citação «Eccli. XVIII, 30», confirmada pelo texto
+- Paschasius Radbertus, Expositio in Matthaeum, col. 0287A (cc 9114): citação «Eccli. XVIII, 30», confirmada pelo texto
+- Autores latinos medievais (vários): mais 59 passagem(ns) sobre Eclo 18 fora do teto (rodar o script sem teto).

@@ -1,0 +1,6 @@
+# Pistas (mod-tomas)
+
+- Santo Tomás, Super Heb., cap. 11 l. 7: Eclo 46,1 («…secutionem boni, et ponit tria. Primum pertinet ad hoc, quod fortiter egerunt. Unde dicit fortes facti sunt in bello, sicut patet de Iosue. Eccli. XLVI, 1: fortis in bello Iesus Nave, successor Moysi in prophetis, et cetera. Sic patet etiam de …») — https://www.corpusthomisticum.org/che11.html
+- Santo Tomás, Super Mt.*, cap. 1 l. 1: Eclo 46,1 («…o ab origine, cum dicitur filii David, filii Abraham. Quamvis autem fuerint et alii, qui vocati sunt Iesus, sicut Iesus filius Nave, de quo Eccli. XLVI, 1: fortis in bello Iesus Nave successor Moysi in prophetis, et alius circa aedificationem t…») — https://www.corpusthomisticum.org/cma01.html
+- Santo Tomás, I q. 89 a. 8 ad 2: Eclo 46,? («… Augustinus dicit in libro praedicto. Unde et de Samuele dici potest quod ipse apparuit per revelationem divinam; secundum hoc quod dicitur Eccli. XLVI, quod dormivit, et notum fecit regi finem vitae suae. Vel illa apparitio fuit procurata p…») — https://www.corpusthomisticum.org/sth1084.html
+- Santo Tomás, II-II q. 174 a. 5 arg. 4: Eclo 46,? («…[45957] IIª-IIae, q. 174 a. 5 arg. 4 Praeterea, de Samuele dicitur, Eccli. XLVI, exaltavit vocem eius de terra in prophetia, delere impietatem gentis. Ergo, eadem ration…») — https://www.corpusthomisticum.org/sth3171.html

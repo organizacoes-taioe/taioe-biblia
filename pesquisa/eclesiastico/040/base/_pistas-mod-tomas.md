@@ -1,0 +1,5 @@
+# Pistas (mod-tomas)
+
+- Santo Tomás, Super Iob, cap. 1: Eclo 40,1 («…de utero matris meae, scilicet terrae quae est communis mater omnium, nudus revertar illuc, idest in terram; et secundum hunc modum dicitur Eccli. XL 1 occupatio magna creata est hominibus, et iugum grave super filios Adam a die exitus de ve…») — https://www.corpusthomisticum.org/cio01.html
+- Santo Tomás, Super Mt., cap. 11 l. 2: Eclo 40,20 («…cit mutari cantum, et ille quievit; unde omnes exercebantur in musica. Ideo notandum, quod quidam cantus est propter gaudium, sicut habetur Eccli. XL, 20: vinum et musica laetificant cor; ideo dicitur cecinimus, idest cantum gaudii diximus, et…») — https://www.corpusthomisticum.org/cml0619.html
+- Santo Tomás, I q. 78 a. 1 arg. 3: Eclo 40,? («…putari aliquod speciale animae genus. Sed appetere convenit cuilibet potentiae animae. Visus enim appetit visibile conveniens, unde dicitur Eccli. XL, gratiam et speciem desiderabit oculus, et super hoc virides sationes. Et eadem ratione, …») — https://www.corpusthomisticum.org/sth1077.html

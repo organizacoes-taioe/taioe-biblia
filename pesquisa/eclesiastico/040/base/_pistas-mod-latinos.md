@@ -1,0 +1,24 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Opus imperfectum contra secundam responsionem Juliani, col. 1507 (cc 7495): citação «Eccli. XL, 1» (nota de Migne), confirmada pelo texto
+- Augustinus Hipponensis, Contra Julianum, col. 0721 (cc 7470): texto do livro citado: «iugum graue super filios adam»
+- Augustinus Hipponensis, Contra Julianum, col. 0733 (cc 7470): texto do livro citado: «et iugum graue super filios»
+- Augustinus Hipponensis, Contra Julianum, col. 0767 (cc 7470): texto do livro citado: «super filios adam a die»
+- Augustinus Hipponensis, Contra Julianum, col. 0782 (cc 7470): texto do livro citado: «super filios adam a die»
+- Augustinus Hipponensis, Contra Julianum, col. 0829 (cc 7470): texto do livro citado: «super filios adam a die»
+- Augustinus Hipponensis, Contra Julianum, col. 0839 (cc 7470): texto do livro citado: «super filios adam a die»
+- Augustinus Hipponensis, Contra Julianum, col. 0840 (cc 7470): texto do livro citado: «super filios adam a die»
+- Augustinus Hipponensis, Opus imperfectum contra secundam responsionem Juliani, col. 1061 (cc 7495): texto do livro citado: «super filios adam a die»
+- Augustinus Hipponensis, Opus imperfectum contra secundam responsionem Juliani, col. 1072 (cc 7495): texto do livro citado: «super filios adam a die»
+- Santo Agostinho (354–430): mais 31 passagem(ns) sobre Eclo 40 fora do teto (rodar o script sem teto).
+- Innocentius III, De contemptu mundi, col. 0708D (cc 11822): citação «Eccli. XL», confirmada pelo texto
+- Prudentius Trecensis, De praedestinatione, col. 1079A (cc 9051): texto do livro citado: «oppressiones famis et contritio et»
+- Marulus Spalatensis, Marcus, De institutione bene vivendi per exempla sanctorum, col. None (cc 13242): texto do livro citado: «uita sibi sufficientis operarii condulcabitur»
+- Auctor incertus (Augustinus Hipponensis?), Hypomnesticon, col. 1644 (cc 7490): texto do livro citado: «super filios adam a die»
+- Auctor incertus (Augustinus Hipponensis?), Hypomnesticon, col. 1651 (cc 7490): texto do livro citado: «super filios adam a die»
+- Auctores varii, Scripta et monumenta historiae Pelagianorum, col. 1744 (cc 7493): texto do livro citado: «super filios adam a die»
+- Auctores varii, Scripta et monumenta historiae Pelagianorum, col. 1748 (cc 7493): texto do livro citado: «super filios adam a die»
+- Auctores varii, Scripta et monumenta historiae Pelagianorum, col. 1769 (cc 7493): texto do livro citado: «super filios adam a die»
+- Paschasius Radbertus, In Lamentationes Jeremiae, col. 1168A (cc 9116): texto do livro citado: «et iugum graue super filios»
+- Hincmarus Rhemensis, De divortio Lotharii et Tetbergae, col. 0707D (cc 9231): texto do livro citado: «de uentre matris eorum usque»
+- Autores latinos medievais (vários): mais 19 passagem(ns) sobre Eclo 40 fora do teto (rodar o script sem teto).

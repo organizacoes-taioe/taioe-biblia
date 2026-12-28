@@ -1,0 +1,6 @@
+# Pistas (mod-tomas)
+
+- Santo Tomás, Super Heb., cap. 1 l. 2: Eclo 47,13 («…r quod et Deus exaltavit illum. Purgare ergo peccata, etsi conveniat ei ex natura divina, tamen convenit ei etiam ex merito passionis. Unde Eccli. XLVII, v. 13: Christus purgavit peccata eius, et exaltavit in aeternum cornu eius, et cetera. Matth. I…») — https://www.corpusthomisticum.org/che01.html
+- Santo Tomás, I-II q. 86 a. 1 s. c.: Eclo 47,? («…[37241] Iª-IIae q. 86 a. 1 s. c. Sed contra est quod dicitur, Eccli. XLVII, Salomoni, dedisti maculam in gloria tua. Et Ephes. V, ut exhiberet sibi gloriosam Eccles…») — https://www.corpusthomisticum.org/sth2085.html
+- Santo Tomás, Super Is., cap. 64: Eclo 47,? («…eo. Item nota super illo quasi pannus menstruatae universae justitiae, quod opus justitiae immundatur inquinamento, primo mortalis maculae. Eccli. 47: dedisti maculam in gloria tua. Secundo commissae negligentiae. Jerem. 48: maledictus hom…») — https://www.corpusthomisticum.org/cis50.html
+- Santo Tomás, Super Psalmos, pr.: Eclo 47,? («…[86785] Super Psalmos, pr. In omni opere suo dedit confessionem sancto, et excelso in verbo gloriae. Eccli. 47. Verba haec dicuntur de David ad litteram; et satis convenienter assumuntur ad ostendendu…») — https://www.corpusthomisticum.org/cps00.html
