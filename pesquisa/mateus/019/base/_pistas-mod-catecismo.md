@@ -1,0 +1,23 @@
+# Pistas (mod-catecismo)
+
+- Catecismo 2052–2055: o jovem rico (Mt 19,16-21) e os mandamentos — https://www.vatican.va/archive/cathechism_po/index_new/
+- Catecismo n.º 119 cita Mt 19, 8. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p2s2cap3_1533-1666_po.html
+- Catecismo n.º 120 cita Mt 19, 10 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p2s2cap3_1533-1666_po.html
+- Catecismo n.º 123 cita Mt 19, 11. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p2s2cap3_1533-1666_po.html
+- Catecismo n.º 131 cita Mt 19, 3-12. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p2s2cap3_1533-1666_po.html
+- Catecismo n.º 135 cita Mt 19, 7-9. — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p3s2cap2_2196-2557_po.html
+- Catecismo n.º 148 cita Mt 19, 26 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p1s2c1_198-421_po.html
+- Catecismo n.º 172 cita Mt 19, 28 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 922 cita Mt 19, 12 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 1058 cita Mt 19, 26 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 1579 cita Mt 19, 12 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p2s2cap3_1533-1666_po.html
+- Catecismo n.º 1605 cita Mt 19, 6 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p2s2cap3_1533-1666_po.html
+- Catecismo n.º 1614 cita Mt 19, 6 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p2s2cap3_1533-1666_po.html
+- Catecismo n.º 1644 cita Mt 19, 6 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p2s2cap3_1533-1666_po.html
+- Catecismo n.º 2052 cita Mt 19, 16-19 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p3s2-intr_2052-2082_po.html
+- Catecismo n.º 2053 cita Mt 19, 21 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p3s2-intr_2052-2082_po.html
+- Catecismo n.º 2841 cita Mt 19, 26 — https://www.vatican.va/archive/cathechism_po/index_new/p4s2_2759-2865_po.html
+- Catecismo cita Mt 19, 18 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p3s2cap2_2196-2557_po.html
+- Catecismo cita Mt 19, 6 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo cita Mt 19, 12 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p2s2cap3_1533-1666_po.html
+- Catecismo cita Mt 19, 4 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p2s2cap3_1533-1666_po.html

@@ -1,0 +1,71 @@
+# Pistas (mod-papas)
+
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Mt 2, 11), só cita — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- Angelus, 6 de janeiro de 2008, Solenidade da Epifania do Senhor (Mt 2, 1-12), só cita — http://www.vatican.va/content/benedict-xvi/pt/angelus/2008/documents/hf_ben-xvi_ang_20080106_epifania.html
+- Angelus, 6 de janeiro de 2010, Solenidade da Epifania do Senhor (Mt 2, 12), só cita — http://www.vatican.va/content/benedict-xvi/pt/angelus/2010/documents/hf_ben-xvi_ang_20100106_epifania.html
+- 6 de janeiro de 2009: Solenidade da Epifania do Senhor (Mt 2, 1-12), só cita — http://www.vatican.va/content/benedict-xvi/pt/homilies/2009/documents/hf_ben-xvi_hom_20090106_epifania.html
+- 6 de janeiro de 2010: Solenidade da Epifania do Senhor (Mt 2, 13-18), só cita — http://www.vatican.va/content/benedict-xvi/pt/homilies/2010/documents/hf_ben-xvi_hom_20100106_epifania.html
+- Lumen fidei (29 giugno 2013) (Mt 2,1-12), só cita — https://www.vatican.va/content/francesco/it/encyclicals/documents/papa-francesco_20130629_enciclica-lumen-fidei.html
+- Solennità dell'Epifania del Signore (6 gennaio 2022) (Mt 2,2), só cita — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220106_omelia-epifania.html
+- Solennità della Conversione di San Paolo Apostolo - Celebrazione dei Secondi Vespri (25 gennaio 2022) (Mt 2,1), só cita — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220125_vespri-unitacristiani.html
+- Solennità della Conversione di San Paolo Apostolo - Celebrazione dei Secondi Vespri (25 gennaio 2022) (Mt 2,10), só cita — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220125_vespri-unitacristiani.html
+- Solennità della Conversione di San Paolo Apostolo - Celebrazione dei Secondi Vespri (25 gennaio 2022) (Mt 2,12), só cita — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220125_vespri-unitacristiani.html
+- Solennità dell'Epifania del Signore (6 gennaio 2024) (Mt 2,2), só cita — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20240106_omelia-epifania.html
+- Solennità dell'Epifania del Signore (6 gennaio 2024) (Mt 2,11), só cita — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20240106_omelia-epifania.html
+- Solennità dell'Epifania del Signore (6 gennaio 2025) (Mt 2,2), só cita — https://www.vatican.va/content/francesco/it/homilies/2025/documents/20250106-omelia-epifania.html
+- Santa Messa nella Piazza della Mangiatoia a Bethlehem (25 maggio 2014) (Mt 2,18), só cita — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20140525_terra-santa-omelia-bethlehem.html
+- Santa Messa con i Nuovi Cardinali e il Collegio Cardinalizio (15 febbraio 2015) (Mt 2,13-23), só cita — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150215_omelia-nuovi-cardinali.html
+- Solennità dell'Epifania del Signore (6 gennaio 2016) (Mt 2,2), só cita — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160106_omelia-epifania.html
+- Solennità dell'Epifania del Signore (6 gennaio 2017) (Mt 2,2), só cita — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170106_omelia-epifania.html
+- Solennità dell'Epifania del Signore (6 gennaio 2020) (Mt 2,10), só cita — https://www.vatican.va/content/francesco/it/homilies/2020/documents/papa-francesco_20200106_omelia-epifania.html
+- Udienza Generale del 29 dicembre 2021 - Catechesi su San Giuseppe: 5. San Giuseppe, migrante perseguitato e coraggioso (Mt 2,13), só cita — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20211229_udienza-generale.html
+- Udienza Generale del 5 novembre 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. IV. La Risurrezione di Cristo e le sfide del mondo attuale. 3. La Pasqua dà speranza alla vita quotidiana (Mt 2,1-2), só cita — http://www.vatican.va/content/leo-xiv/it/audiences/2025/documents/20251105-udienza-generale.html
+- Solennità dell'Epifania del Signore – Chiusura della Porta Santa e Santa Messa (6 gennaio 2026) (Mt 2,2), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260106-epifania.html
+- Solennità dell'Epifania del Signore – Chiusura della Porta Santa e Santa Messa (6 gennaio 2026) (Mt 2,6), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260106-epifania.html
+- Carta Encíclica Lumen fidei (29 de junho de 2013) (Mt 2, 1-12), só cita — https://www.vatican.va/content/francesco/pt/encyclicals/documents/papa-francesco_20130629_enciclica-lumen-fidei.html
+- Angelus, 6 de janeiro de 2009, Solenidade da Epifania do Senhor (Mt 2, 3) — http://www.vatican.va/content/benedict-xvi/pt/angelus/2009/documents/hf_ben-xvi_ang_20090106_epifania.html
+- Angelus, 6 de janeiro de 2010, Solenidade da Epifania do Senhor (Mt 2, 1-2) — http://www.vatican.va/content/benedict-xvi/pt/angelus/2010/documents/hf_ben-xvi_ang_20100106_epifania.html
+- Angelus, 6 de janeiro de 2010, Solenidade da Epifania do Senhor (Mt 2, 10) — http://www.vatican.va/content/benedict-xvi/pt/angelus/2010/documents/hf_ben-xvi_ang_20100106_epifania.html
+- Angelus, 6 de janeiro de 2011, Solenidade da Epifania do Senhor (Mt 2, 1-12) — http://www.vatican.va/content/benedict-xvi/pt/angelus/2011/documents/hf_ben-xvi_ang_20110106_epifania.html
+- 6 de janeiro de 2007: Solenidade da Epifania do Senhor (Mt 2, 2) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2007/documents/hf_ben-xvi_hom_20070106_epifania.html
+- 6 de janeiro de 2008, Solenidade da Epifania do Senhor (Mt 2, 1-2) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2008/documents/hf_ben-xvi_hom_20080106_epifania.html
+- 6 de janeiro de 2011: Solenidade da Epifania do Senhor (Mt 2, 1-12) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2011/documents/hf_ben-xvi_hom_20110106_epifania.html
+- 6 de janeiro de 2013: Solenidade da Epifania do Senhor (Mt 2, 11) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2013/documents/hf_ben-xvi_hom_20130106_epifania.html
+- 19 de março de 2003 (Mt 2, 13-15) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2003/documents/hf_jp-ii_aud_20030319.html
+- 14 gennaio 1987 (Mt 2, 23) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870114.html
+- 14 gennaio 1987 (Mt 2, 6) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870114.html
+- 14 gennaio 1987 (Mt 2, 1) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870114.html
+- 17 febbraio 1988 (Mt 2,13-15) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880217.html
+- 4 gennaio 1989 (Mt 2, 11) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890104.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Mt 2, 13) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Evangelium Vitae (25 de março de 1995) (Mt 2, 13) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Evangelium Vitae (25 de março de 1995) (Mt 2, 13-15) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Exortação Apostólica Dilexi Te do Santo Padre Leão XIV sobre o amor para com os pobres (4 de outubro de 2025) (Mt 2, 13-15) — http://www.vatican.va/content/leo-xiv/pt/apost_exhortations/documents/20251004-dilexi-te.html
+- Mulieris Dignitatem (15 agosto 1988) (Mt 2, 13) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Solennità dell'Epifania del Signore – Chiusura della Porta Santa e Santa Messa (6 gennaio 2026) (Mt 2,1-12) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260106-epifania.html
+- Udienza Generale del 7 gennaio 2015: La Famiglia - 2. Madre (Mt 2,11) — https://www.vatican.va/content/francesco/it/audiences/2015/documents/papa-francesco_20150107_udienza-generale.html
+- Udienza Generale del 30 dicembre 2015: Il Natale del Giubileo della Misericordia (Mt 2,1-23) — https://www.vatican.va/content/francesco/it/audiences/2015/documents/papa-francesco_20151230_udienza-generale.html
+- Udienza Generale del 26 ottobre 2016: 34. Accogliere lo straniero e Vestire chi è nudo (Mt 2,14-15) — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20161026_udienza-generale.html
+- Udienza Generale del 22 dicembre 2021 - Catechesi: La nascita di Gesù (Mt 2,1) — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20211222_udienza-generale.html
+- Udienza Generale del 22 dicembre 2021 - Catechesi: La nascita di Gesù (Mt 2,1-12) — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20211222_udienza-generale.html
+- Udienza Generale del 29 dicembre 2021 - Catechesi su San Giuseppe: 5. San Giuseppe, migrante perseguitato e coraggioso (Mt 2,13-23) — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20211229_udienza-generale.html
+- Udienza Generale del 29 dicembre 2021 - Catechesi su San Giuseppe: 5. San Giuseppe, migrante perseguitato e coraggioso (Mt 2,19-23) — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20211229_udienza-generale.html
+- Udienza Generale del 26 gennaio 2022 - Catechesi su San Giuseppe: 9. San Giuseppe, uomo che “sogna” (Mt 2,13) — https://www.vatican.va/content/francesco/it/audiences/2022/documents/20220126-udienza-generale.html
+- Udienza Generale del 26 gennaio 2022 - Catechesi su San Giuseppe: 9. San Giuseppe, uomo che “sogna” (Mt 2,19-20) — https://www.vatican.va/content/francesco/it/audiences/2022/documents/20220126-udienza-generale.html
+- Udienza Generale del 31 agosto 2022 - Catechesi sul Discernimento: 1. Che cosa significa discernere? (Mt 2,10) — https://www.vatican.va/content/francesco/it/audiences/2022/documents/20220831-udienza-generale.html
+- Udienza Generale del 20 dicembre 2023 - Catechesi. Il presepe di Greccio, scuola di sobrietà e di gioia (Mt 2,10) — https://www.vatican.va/content/francesco/it/audiences/2023/documents/20231220-udienza-generale.html
+- Udienza Generale dell'8 gennaio 2025 - Catechesi. I più amati dal Padre. 1 (Mt 2,13-18) — https://www.vatican.va/content/francesco/it/audiences/2025/documents/20250108-udienza-generale.html
+- Catechesi del Santo Padre preparata per l'Udienza Generale del 19 febbraio 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. I. L’infanzia di Gesù. 6. «Videro il bambino … si prostrarono e lo adorarono» (Mt 2,11). La visita dei Magi al Re neonato (Mt 2,11) — https://www.vatican.va/content/francesco/it/audiences/2025/documents/20250219-udienza-generale.html
+- Solennità dell'Epifania del Signore (6 gennaio 2014) (Mt 2,10) — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20140106_omelia-epifania.html
+- Solennità dell'Epifania del Signore (6 gennaio 2015) (Mt 2,10) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150106_omelia-epifania.html
+- Solennità dell'Epifania del Signore (6 gennaio 2018) (Mt 2,2) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180106_omelia-epifania.html
+- Solennità dell'Epifania del Signore (6 gennaio 2019) (Mt 2,2) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190106_omelia-epifania.html
+- Solennità dell'Epifania del Signore (6 gennaio 2019) (Mt 2,12) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190106_omelia-epifania.html
+- Solennità dell'Epifania del Signore (6 gennaio 2020) (Mt 2,1-12) — https://www.vatican.va/content/francesco/it/homilies/2020/documents/papa-francesco_20200106_omelia-epifania.html
+- Solennità dell'Epifania del Signore (6 gennaio 2021) (Mt 2,11) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/papa-francesco_20210106_omelia-epifania.html
+- Solennità dell'Epifania del Signore (6 gennaio 2021) (Mt 2,1-2) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/papa-francesco_20210106_omelia-epifania.html
+- Solennità dell'Epifania del Signore (6 gennaio 2021) (Mt 2,10-11) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/papa-francesco_20210106_omelia-epifania.html
+- Solennità dell'Epifania del Signore (6 gennaio 2022) (Mt 2,12) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220106_omelia-epifania.html
+- Solennità della Conversione di San Paolo Apostolo - Celebrazione dei Secondi Vespri (25 gennaio 2022) (Mt 2,4) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220125_vespri-unitacristiani.html
+- Solennità della Conversione di San Paolo Apostolo - Celebrazione dei Secondi Vespri (25 gennaio 2022) (Mt 2,11) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220125_vespri-unitacristiani.html
+- Solennità dell'Epifania del Signore (6 gennaio 2023) (Mt 2,2) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230106_omelia-epifania.html

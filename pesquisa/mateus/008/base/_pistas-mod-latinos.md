@@ -1,0 +1,34 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Contra Faustum Manichaeum, col. 0231 (cc 7432): «Matth. VIII, 32 (nota de Migne)» (v. 32)
+- Augustinus Hipponensis, Contra Faustum Manichaeum, col. 0509 (cc 7432): «Matth. VIII, 11» (v. 11)
+- Augustinus Hipponensis, Quaestiones in Heptateuchum, col. 0633 (cc 7312): «Matth. VIII, 11» (v. 11)
+- Santo Agostinho (354–430): mais 24 lugar(es) que citam ou tratam Mt 8, fora do teto.
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1129B (cc 6956): «Matth. VIII, 25» (v. 25)
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1404B (cc 6966): «Matth. VIII, 20» (v. 20)
+- Ambrosius Mediolanensis, Epistolarum classis II, col. 1242B (cc 6979): «Matth. VIII, 26» (v. 26)
+- Santo Ambrósio (c. 340–397): mais 23 lugar(es) que citam ou tratam Mt 8, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0423B (cc 21347): «Matth. VIII, 11 (nota de Migne)» (v. 11)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 173 (cc 14951): «Matth. 8, 21» (v. 21)
+- Hieronymus Stridonensis, Commentaria in Michaeam, col. 1218D (cc 21349): «Matt. VIII (nota de Migne)» (v. 12)
+- São Jerônimo (c. 347–420), fora do comentário: mais 32 lugar(es) que citam ou tratam Mt 8, fora do teto.
+- Gregorius I, Homiliae in Ezechielem, col. 0944D (cc 21412): «Matth. VIII, 19» (v. 19)
+- Gregorius I, Commentarii in librum I Regum, col. 0344A (cc 21352): «Matth. VIII, 20 (nota de Migne)» (v. 20)
+- Gregorius I, Moralia II, col. 0096C (cc 8054): «Matth. VIII, 20 (nota de Migne)» (v. 20)
+- São Gregório Magno (c. 540–604): mais 5 lugar(es) que citam ou tratam Mt 8, fora do teto.
+- Cyprianus Carthaginensis, Testimonia ad Quirinum [CSEL], col. 58 (cc 15040): «Matth. 8, 11» (v. 11)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0739B (cc 21445): «Matth. VIII, 20» (v. 20)
+- Cyprianus Carthaginensis, Epistolae 2, col. 0396A (cc 130): «Matth. VIII, 4» (v. 4)
+- São Cipriano de Cartago (m. 258): mais 2 lugar(es) que citam ou tratam Mt 8, fora do teto.
+- Tertullianus, De baptismo, col. 1213C (cc 44): «Matth., VIII (nota de Migne)» (v. 26)
+- Tertullianus, De carne Christi, col. 0769A (cc 67): «Matth. VIII»
+- Tertullianus, Adversus Marcionem, col. 0248A (cc 63): «Matth. VIII, 18» (v. 18)
+- Tertuliano (c. 160–c. 225): mais 4 lugar(es) que citam ou tratam Mt 8, fora do teto.
+- Bernardus Claraevallensis, De laudibus Virginis Matris, col. 0068C (cc 11211): «Matth. VIII, 8 (nota de Migne)» (v. 8)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0604C (cc 11257): «Matth. VIII, 8 (nota de Migne)» (v. 8)
+- Bernardus Claraevallensis, In nativitate S. Joannis Baptistae, col. 0404B (cc 11240): «Matth. VIII, 8 (nota de Migne)» (v. 8)
+- São Bernardo de Claraval (1090–1153): mais 5 lugar(es) que citam ou tratam Mt 8, fora do teto.
+- Beda, Hexaemeron, col. 0155A (cc 8466): «Matth. VIII, 11» (v. 11)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0797A (cc 21450): «Matth. VIII, 1 (nota de Migne)» (v. 1)
+- Joannes Cassianus, Collationes, col. 0935B (cc 7530): «Matth. VIII» (v. 8)
+- Outros Padres latinos (vários): mais 25 lugar(es) que citam ou tratam Mt 8, fora do teto.

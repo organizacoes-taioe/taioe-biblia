@@ -1,0 +1,34 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Sermones dubii, col. 1652 (cc 21440): «Matth. XVI, 26» (v. 26)
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0758 (cc 7329): «Matth. XVI, 22 (nota de Migne)» (v. 22)
+- Augustinus Hipponensis, Epistolae, col. 0178 (cc 7300): «Matth. XVI, 20 (nota de Migne)» (v. 20)
+- Santo Agostinho (354–430): mais 41 lugar(es) que citam ou tratam Mt 16, fora do teto.
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1081D (cc 6956): «Matth. XVI, 18 (nota de Migne)» (v. 18)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1057C (cc 6956): «Matth. XVI, 19» (v. 19)
+- Ambrosius Mediolanensis, De Abraham, col. 0433C (cc 6947): «Matth. XVI, 24 (nota de Migne)» (v. 24)
+- Santo Ambrósio (c. 340–397): mais 24 lugar(es) que citam ou tratam Mt 16, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0605A (cc 7170): «Matth. XVI, 18 (nota de Migne)» (v. 18)
+- Hieronymus Stridonensis, Commentaria in Amos, col. 1066C (cc 21345): «Mat. XVI, 18 (nota de Migne)» (v. 18)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0630A (cc 7170): «Matth. XVI, 17 (nota de Migne)» (v. 17)
+- São Jerônimo (c. 347–420), fora do comentário: mais 28 lugar(es) que citam ou tratam Mt 16, fora do teto.
+- Gregorius I, Epistolae, col. 1289B (cc 8064): «Matth. XVI, 18» (v. 18)
+- Gregorius I, Commentarii in librum I Regum, col. 0244B (cc 21352): «Matth. XVI, 19 (nota de Migne)» (v. 19)
+- Gregorius I, Moralia II, col. 0400C (cc 8054): «Matth. XVI, 13 (nota de Migne)» (v. 13)
+- São Gregório Magno (c. 540–604): mais 15 lugar(es) que citam ou tratam Mt 16, fora do teto.
+- Cyprianus Carthaginensis, Epistolae 2, col. 0297D (cc 130): «Matth. XVI, 18» (v. 18)
+- Cyprianus Carthaginensis, Epistolae de baptismate haereticorum, col. 1168B (cc 96): «Matth. XVI, 19» (v. 19)
+- Cyprianus Carthaginensis, De laude martyrii, col. 0796C (cc 122): «Matth. XVI, 26» (v. 26)
+- São Cipriano de Cartago (m. 258): mais 2 lugar(es) que citam ou tratam Mt 16, fora do teto.
+- Tertullianus, De pudicitia, col. 1024B (cc 74): «Matth., XVI, 18» (v. 18)
+- Tertullianus, Adversus Marcionem, col. 0380C (cc 63): «Matth. XVI, 17» (v. 17)
+- Tertullianus, Adversus Praxeam, col. 0180A (cc 64): «Matt. XVI, 16» (v. 16)
+- Tertuliano (c. 160–c. 225): mais 3 lugar(es) que citam ou tratam Mt 16, fora do teto.
+- Bernardus Claraevallensis, In festo SS. Petri et Pauli, col. 0406D (cc 11235): «Matth. XVI, 19 (nota de Migne)» (v. 19)
+- Bernardus Claraevallensis, Epistolae, col. 0160B (cc 21392): «Matth. XVI, 26» (v. 26)
+- Bernardus Claraevallensis, De gradibus humilitatis et superbiae, col. 0947D (cc 11197): «Matth. XVI, 13» (v. 13)
+- São Bernardo de Claraval (1090–1153): mais 18 lugar(es) que citam ou tratam Mt 16, fora do teto.
+- Gaudentius Brixiensis, Sermones, col. 0994B (cc 7088): «Matth. XVI» (v. 18)
+- Joannes Cassianus, Collationes, col. 1238A (cc 7530): «Matth. XVI» (v. 23)
+- Isidorus Hispalensis, Quaestiones in Veterum Testamentum, col. 0384B (cc 21433): «Matth. XVI» (v. 24)
+- Outros Padres latinos (vários): mais 57 lugar(es) que citam ou tratam Mt 16, fora do teto.

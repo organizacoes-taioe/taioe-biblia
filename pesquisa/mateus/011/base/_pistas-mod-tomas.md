@@ -1,0 +1,10 @@
+# Pistas (mod-tomas)
+
+- Santo Tomás, De veritate, q. 12 a. 12 arg. 3: Mt 11,9 («…[54601] De veritate, q. 12 a. 12 arg. 3 Praeterea, de Ioanne Baptista dicitur Matth. XI, 9, quod ipse est propheta, et plus quam propheta. Hoc autem dicitur inquantum Christum non solum inte…») — https://www.corpusthomisticum.org/qdv12.html
+- Santo Tomás, De veritate, q. 12 a. 14 arg. 5: Mt 11,11 («…[54661] De veritate, q. 12 a. 14 arg. 5 Praeterea, Matth. XI, 11, dicitur de Ioanne Baptista: inter natos mulierum non surrexit maior Ioanne Baptista. Ergo nec fuit…») — https://www.corpusthomisticum.org/qdv12.html
+- Santo Tomás, De veritate, q. 12 a. 14 ad 5: Mt 11,13 («…nis prophetia ordinabatur, expectabatur venturus. Ioannes autem ad novum pertinet testamentum; unde Matth. XI, 13: lex et prophetae usque ad Ioannem. In novo tamen testamento facta est manifestior revelatio: unde …») — https://www.corpusthomisticum.org/qdv12.html
+- Santo Tomás, I-II q. 68 a. 1 co.: Mt 11,? («…Quia ipse dominus praecipue nos inducit ad sui conformitatem secundum humilitatem et mansuetudinem, Matth. XI, discite a me, quia mitis sum et humilis corde; et secundum caritatem, ut Ioan. XV, diligatis invic…») — https://www.corpusthomisticum.org/sth2055.html
+- Santo Tomás, I-II q. 107 a. 4 s. c.: Mt 11,? («…[38313] Iª-IIae q. 107 a. 4 s. c. Sed contra est quod dicitur Matth. XI, venite ad me omnes qui laboratis et onerati estis. Quod exponens Hilarius dicit, legis difficultat…») — https://www.corpusthomisticum.org/sth2106.html
+- Santo Tomás, I q. 117 a. 2 co.: Mt 11,? («…subduntur, supremi homines subduntur etiam infimis Angelorum. Quod patet per id quod dominus dicit, Matth. XI, inter natos mulierum non surrexit maior Ioanne Baptista; sed qui minor est in regno caelorum, maio…») — https://www.corpusthomisticum.org/sth1103.html
+- Santo Tomás, I q. 108 a. 2 ad 3: Mt 11,? («…tium dicendum quod inferior Angelus est superior supremo homine nostrae hierarchiae; secundum illud Matth. XI, qui minor est in regno caelorum, maior est illo, scilicet Ioanne Baptista, quo nullus maior inter …») — https://www.corpusthomisticum.org/sth1103.html
+- Santo Tomás: mais 28 lugar(es) citam Mt 11,?.

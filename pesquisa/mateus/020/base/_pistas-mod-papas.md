@@ -1,0 +1,46 @@
+# Pistas (mod-papas)
+
+- Lumen gentium (Mt. 20,28), só cita — cache/eclesiastico/modernos/papas/lumen.html
+- Veritatis Splendor (6 de agosto de 1993) (Mt 20, 28), só cita — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html
+- 2 settembre 1987 (Mt 20, 28), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870902.html
+- 10 febbraio 1988 (Mt 20, 28), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880210.html
+- Salvifici Doloris (11 de fevereiro de 1984) (Matth. 20, 16 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- Gaudium et spes (Mt 20,28 [nota]), só cita — cache/2corintios/modernos5/vat/gs.html
+- Gaudium et spes (Mt. 20, 28 [nota]), só cita — cache/2corintios/modernos5/vat/gsla.html
+- Haerent animo (die 4 Augusti anno 1908) (Mt 20, 1), só cita — http://www.vatican.va/content/pius-x/la/apost_exhortations/documents/hf_p-x_exh_19080804_haerent-animo.html
+- Lumen gentium (Mt 20,28), só cita — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Mt 20,28), só cita — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Mt 20,28), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Lumen gentium (Mt 20,28), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Salvifici Doloris (11 febbraio 1984) (Matth. 20, 16 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- Quaresima 2021: “Ecco, noi saliamo a Gerusalemme…” (Mt 20,18). Quaresima: tempo per rinnovare fede, speranza e carità (Mt 20,18), só cita — https://www.vatican.va/content/francesco/it/messages/lent/documents/papa-francesco_20201111_messaggio-quaresima2021.html
+- Udienza Generale del 26 marzo 2014 (Mt 20,25-28), só cita — https://www.vatican.va/content/francesco/it/audiences/2014/documents/papa-francesco_20140326_udienza-generale.html
+- Santa Messa del Crisma (1 aprile 2021) (Mt 20,1-16), só cita — https://www.vatican.va/content/francesco/it/homilies/2021/documents/papa-francesco_20210401_omelia-crisma.html
+- Visita al Seminario Mayor de Guadalajara, República de México (30 de enero de 1979) (Mt 20, 1-16), só cita — http://www.vatican.va/content/john-paul-ii/es/speeches/1979/january/documents/hf_jp-ii_spe_19790130_messico-guadalajara-seminaristi.html
+- Visita al Seminario Mayor de Guadalajara, República de México (30 de enero de 1979) (Mt 20, 28), só cita — http://www.vatican.va/content/john-paul-ii/es/speeches/1979/january/documents/hf_jp-ii_spe_19790130_messico-guadalajara-seminaristi.html
+- Presbyterorum ordinis (Mt. 20, 8), só cita — cache/2corintios/modernos67/vat/sel/vat-ii_decree_19651207_presbyterorum-ordinis_lt.html
+- 27 luglio 1988 (Mt 20, 28) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880727.html
+- 17 agosto 1988 (Mt 20, 28) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880817.html
+- Laborem Exercens (14 de setembro de 1981) (Mt 20, 1-16 [nota]) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_14091981_laborem-exercens.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Mt 20, 1-16) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Mt 20, 26) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- Laudato si' (24 de maio de 2015) (Mt 20, 25-26) — https://www.vatican.va/content/francesco/pt/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html
+- Fratelli tutti (3 de outubro de 2020) (Mt 20, 25-26) — https://www.vatican.va/content/francesco/pt/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html
+- Lumen gentium (Mt. 20,28) — cache/eclesiastico/modernos/papas/lumen.html
+- Presbyterorum ordinis (Mt. 20,28) — cache/levitico/modernos/papas/vat2-po.html
+- Udienza Generale del 8 ottobre 2008: San Paolo (7). La relazione con il Gesù storico (Mt 20,28) — http://www.vatican.va/content/benedict-xvi/it/audiences/2008/documents/hf_ben-xvi_aud_20081008.html
+- 24 febbraio 1993 (Mt 20, 25-28) — http://www.vatican.va/content/john-paul-ii/it/audiences/1993/documents/hf_jp-ii_aud_19930224.html
+- Redemptoris Missio (7 dicembre 1990) (Mt 20,1) — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Udienza Generale del 4 giugno 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. II. La vita di Gesù. Le parabole. 8. Gli operai nella vigna. «E disse loro: “Andate anche voi nella vigna”» (Mt 20,4) (Mt 20,4) — http://www.vatican.va/content/leo-xiv/it/audiences/2025/documents/20250604-udienza-generale.html
+- Visita Pastorale a Rimini: Santa Messa con i Fedeli della Diocesi (22 agosto 2026) (Mt 20,28) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260822-visita-rimini-messa.html
+- Angelus, 8 marzo 2020 (Mt 20,20-23) — https://www.vatican.va/content/francesco/it/angelus/2020/documents/papa-francesco_angelus_20200308.html
+- Udienza Generale del 5 novembre 2014: La Chiesa - 12. Santa Madre Chiesa Gerarchica (Mt 20,28) — https://www.vatican.va/content/francesco/it/audiences/2014/documents/papa-francesco_20141105_udienza-generale.html
+- Udienza Generale del 24 febbraio 2016: 8. Misericordia e Potere (Mt 20,25-27) — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20160224_udienza-generale.html
+- Udienza Generale del 16 novembre 2016: 36. Sopportare pazientemente le persone moleste (Mt 20,21) — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20161116_udienza-generale.html
+- Udienza Generale del 9 maggio 2018: Catechesi sul Battesimo. 5: La rigenerazione (Mt 20,25-28) — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20180509_udienza-generale.html
+- Udienza Generale del 12 agosto 2020 - Catechesi “Guarire il mondo”: 2. Fede e dignità umana (Mt 20,20-28) — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200812_udienza-generale.html
+- Udienza Generale del 28 febbraio 2024 - Catechesi. I vizi e le virtù. 9. L’invidia e la vanagloria (Mt 20,15) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20240228-udienza-generale.html
+- Santa Messa con i Nuovi Cardinali e il Collegio Cardinalizio (15 febbraio 2015) (Mt 20,1-16) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150215_omelia-nuovi-cardinali.html
+- Viaggio Apostolico in Georgia e Azerbaijan: Santa Messa nella chiesa dell’Immacolata nel Centro salesiano (Baku, 2 ottobre 2016) (Mt 20,26) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20161002_omelia-azerbaijan.html
+- Viaggio Apostolico in Mozambico: Santa Messa nello Stadio di Zimpeto (Maputo, 6 settembre 2019) (Mt 20,26) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190906_omelia-mozambico.html
+- Quaresima 2021: “Ecco, noi saliamo a Gerusalemme…” (Mt 20,18). Quaresima: tempo per rinnovare fede, speranza e carità (Mt 20,19) — https://www.vatican.va/content/francesco/it/messages/lent/documents/papa-francesco_20201111_messaggio-quaresima2021.html

@@ -1,0 +1,23 @@
+# Liturgia: onde Mt 9 é lido
+- Autor: Liturgia da Igreja
+- Obra: Lecionário da Missa (1981) e Ofício das Leituras
+- Passagem: Mt 9: 11 indicação(ões)
+- Edição: tabelas de Felix Just, S.J.
+- Fonte: https://catholic-resources.org/Lectionary/ (tabelas em cache)
+- Cobre: indicações de uso (domingos e férias; o texto é o do próprio Evangelho)
+- Oriental: não
+- Língua: en
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/mt-mod-igreja.py
+- Uso: só base litúrgica
+
+- Lecionário (Index-Sundays.htm): 88-A | 10th Sunday in Ordinary Time: Matt 9:9-13
+- Lecionário (Index-Sundays.htm): 91-A | 11th Sunday in Ordinary Time: Matt 9:36—10:8
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 13, Thurs | 1+2 | 380: Matt 9:1-8
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 13, Fri | 1+2 | 381: Matt 9:9-13
+- Lecionário (Index-Weekdays.htm): Sept 21: St. Matthew, Apostle and Evangelist | 1+2 | 643: Matt 9:9-13
+- Lecionário (Index-Weekdays.htm): Friday after Ash Wed. | 1+2 | 221: Matt 9:14-15
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 13, Sat | 1+2 | 382: Matt 9:14-17
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 14, Mon | 1+2 | 383: Matt 9:18-26
+- Lecionário (Index-Weekdays.htm): Advent, Week 1, Fri | 1+2 | 179: Matt 9:27-31
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 14, Tues | 1+2 | 384: Matt 9:32-38
+- Lecionário (Index-Weekdays.htm): Advent, Week 1, Sat | 1+2 | 180: Matt 9:35—10:1, 5a, 6-8

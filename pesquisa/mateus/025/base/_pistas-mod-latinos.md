@@ -1,0 +1,33 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Contra adversarium legis et prophetarum, col. 0628 (cc 7439): «Matth. XXV, 12 (nota de Migne)» (v. 12)
+- Augustinus Hipponensis, De civitate Dei, col. 0672 (cc 21364): «Matth. XXV, 34 (nota de Migne)» (v. 34)
+- Augustinus Hipponensis, Sermones de diversis, col. 1523 (cc 7342): «Matth. XXV, 34» (v. 34)
+- Santo Agostinho (354–430): mais 87 lugar(es) que citam ou tratam Mt 25, fora do teto.
+- Ambrosius Mediolanensis, De officiis ministrorum, col. 0141B (cc 6974): «Matt. XXV, 35 (nota de Migne)» (v. 35)
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1340B (cc 6966): «Matth. XXV, 42» (v. 42)
+- Ambrosius Mediolanensis, De fide, col. 0684B (cc 21369): «Matth. XXV, 36 (nota de Migne)» (v. 36)
+- Santo Ambrósio (c. 340–397): mais 32 lugar(es) que citam ou tratam Mt 25, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0354A (cc 7170): «Matth. XXV, 41» (v. 41)
+- Hieronymus Stridonensis, Adversus Jovinianum, col. 0312C (cc 7149): «Mat. XXV, 34» (v. 34)
+- Hieronymus Stridonensis, Commentaria in Epistolam ad Galatas, col. 0427D (cc 7187): «Matth. XXV, 34 (nota de Migne)» (v. 34)
+- São Jerônimo (c. 347–420), fora do comentário: mais 34 lugar(es) que citam ou tratam Mt 25, fora do teto.
+- Gregorius I, Moralia II, col. 0378D (cc 8054): «Matth. XXV, 42 (nota de Migne)» (v. 42)
+- Gregorius I, Moralia, col. 0755C (cc 21427): «Matth. XXV, 41» (v. 41)
+- Gregorius I, Moralia, col. 1093B (cc 21427): «Matth. XXV, 42» (v. 42)
+- São Gregório Magno (c. 540–604): mais 31 lugar(es) que citam ou tratam Mt 25, fora do teto.
+- Cyprianus Carthaginensis, De opere et eleemosynis, col. 0618A (cc 124): «Matth. XXV, 31» (v. 31)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0730C (cc 21445): «Matth. XXV, 31» (v. 31)
+- Cyprianus Carthaginensis, Epistolae 2, col. 0361A (cc 130): «Matth. XXV, 36» (v. 36)
+- Tertullianus, De oratione, col. 1161A (cc 47): «Matth., XXV, 26 (nota de Migne)» (v. 26)
+- Tertullianus, De monogamia, col. 0949D (cc 72): «Matth., XXV, 1» (v. 1)
+- Tertullianus, Adversus Hermogenem, col. 0206C (cc 61): «Matth., XXV» (v. 41)
+- Tertuliano (c. 160–c. 225): mais 1 lugar(es) que citam ou tratam Mt 25, fora do teto.
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0860C (cc 11258): «Matth. XXV, 9» (v. 9)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0594C (cc 11257): «Matth. XXV, 34 (nota de Migne)» (v. 34)
+- Bernardus Claraevallensis, In vigilia nativitatis Domini, col. 0113D (cc 11252): «Matth. XXV, 35» (v. 35)
+- São Bernardo de Claraval (1090–1153): mais 29 lugar(es) que citam ou tratam Mt 25, fora do teto.
+- Beda, Super epistolas Catholicas, col. 0075A (cc 8492): «Matth. XXV» (v. 41)
+- Beda, Allegorica expositio in Parabolas Salomonis, col. 1031B (cc 8458): «Matth. XXV (nota de Migne)» (v. 36)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0826B (cc 21450): «Matth. XXV, 34» (v. 34)
+- Outros Padres latinos (vários): mais 127 lugar(es) que citam ou tratam Mt 25, fora do teto.

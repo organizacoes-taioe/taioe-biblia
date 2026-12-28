@@ -1,0 +1,70 @@
+# Pistas (mod-papas)
+
+- Deus caritas est (25 de dezembro de 2005) (Mt 4, 4), só cita — http://www.vatican.va/content/benedict-xvi/pt/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html
+- 27 settembre 1989 (Mt 4, 15), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890927.html
+- Reconciliatio et Paenitentia (2 de dezembro de 1984) (Mt 4, 17 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html
+- Verbum Domini: Exortação Apostólica Pós-Sinodal sobre a Palavra de Deus na vida e na missão da Igreja (30 de setembro de 2010) (Mt 4, 4), só cita — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20100930_verbum-domini.html
+- Verbum Domini: Exortação Apostólica Pós-Sinodal sobre a Palavra de Deus na vida e na missão da Igreja (30 de setembro de 2010) (Mt 4, 4), só cita — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20100930_verbum-domini.html
+- 9 dicembre 1987 (Mt 4, 3-4), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871209.html
+- Gaudium et spes (Mt. 4, 4), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Solennità di Maria SS.ma Madre di Dio – Santa Messa (1° gennaio 2026) (Mt 4,2), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260101-madre-di-dio.html
+- Laborem Exercens (14 de setembro de 1981) (Mt 4, 19 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_14091981_laborem-exercens.html
+- Deus caritas est (25 dicembre 2005) (Mt 4, 4), só cita — http://www.vatican.va/content/benedict-xvi/it/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html
+- Depuis le Jour (8 septembre 1899) (Mt 4, 19), só cita — http://www.vatican.va/content/leo-xiii/fr/encyclicals/documents/hf_l-xiii_enc_08091899_depuis-le-jour.html
+- Gaudium et spes (Mt 4,4), só cita — cache/2corintios/modernos5/vat/gs.html
+- Gaudium et spes (Mt 4,4), só cita — cache/2corintios/modernos5/vat/gsla.html
+- Lumen gentium (Mt 4,17), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Redemptoris Missio (7 dicembre 1990) (Mt 4,19), só cita — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Messaggio di Benedetto XVI per la Quaresima 2009 (Mt 4,4), só cita — http://www.vatican.va/content/benedict-xvi/it/messages/lent/documents/hf_ben-xvi_mes_20081211_lent-2009.html
+- 1° marzo 1995 (Mt 4, 4), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1995/documents/hf_jp-ii_aud_19950301.html
+- Quaresima 1998 (Mt 4, 4), só cita — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_09091997_lent-1998.html
+- Veglia Pasquale nella Notte Santa (8 aprile 2023) (Mt 4,15), só cita — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230408-omelia-veglia-pasquale.html
+- Veglia Pasquale nella Notte Santa (19 aprile 2014) (Mt 4,15), só cita — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20140419_omelia-veglia-pasquale.html
+- Udienza Generale del 31 gennaio 2018: La Santa Messa - 8. Liturgia della Parola: I. Dialogo tra Dio e il suo popolo (Mt 4,4), só cita — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20180131_udienza-generale.html
+- Solennità dell'Epifania del Signore (6 gennaio 2020) (Mt 4,10), só cita — https://www.vatican.va/content/francesco/it/homilies/2020/documents/papa-francesco_20200106_omelia-epifania.html
+- Dignitatis Humanae (Mt. 4, 8-10 [nota]), só cita — cache/2corintios/modernos67/vat/sel/vat-ii_decl_19651207_dignitatis-humanae_lt.html
+- Presbyterorum ordinis (Mt. 4,17), só cita — cache/2corintios/modernos67/vat/sel/vat-ii_decree_19651207_presbyterorum-ordinis_lt.html
+- 22 luglio 1987 (Mt 4, 1-11) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870722.html
+- 11 novembre 1987 (Mt 4,23) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871111.html
+- 2 dicembre 1987 (Mt 4, 23) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871202.html
+- 27 gennaio 1988 (Mt 4, 2) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880127.html
+- 10 febbraio 1988 (Mt 4, 1-11) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880210.html
+- 20 aprile 1988 (Mt 4, 23) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880420.html
+- 20 aprile 1988 (Mt 4, 12-15) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880420.html
+- 5 ottobre 1988 (Mt 4, 5-10) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881005.html
+- 21 giugno 1989 (Mt 4, 1) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890621.html
+- 22 novembre 1989 (Mt 4, 17) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19891122.html
+- 19 settembre 1990 (Mt 4, 1) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900919.html
+- Evangelium Vitae (25 de março de 1995) (Mt 4, 23-25) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Evangelium Vitae (25 de março de 1995) (Mt 4, 4) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Evangelium Vitae (25 de março de 1995) (Mt 4, 1-11) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Lumen gentium (Mt 4,17) — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Mt. 4,17) — cache/eclesiastico/modernos/papas/lumen.html
+- Presbyterorum ordinis (Mt. 4,17) — cache/levitico/modernos/papas/vat2-po.html
+- Angelus, 10 febbraio 2013 (Mt 4,18-22) — http://www.vatican.va/content/benedict-xvi/it/angelus/2013/documents/hf_ben-xvi_ang_20130210.html
+- Udienza Generale del 22 febbraio 2012: Mercoledì delle Ceneri (Mt 4,2) — http://www.vatican.va/content/benedict-xvi/it/audiences/2012/documents/hf_ben-xvi_aud_20120222.html
+- 25 febbraio 2009: Statio e processione penitenziale dalla Chiesa di Sant'Anselmo alla Basilica di Santa Sabina - Santa Messa, benedizione e imposizione delle Ceneri (Mt 4,4) — http://www.vatican.va/content/benedict-xvi/it/homilies/2009/documents/hf_ben-xvi_hom_20090225_ash-wednesday.html
+- Messaggio di Benedetto XVI per la Quaresima 2009 (Mt 4,2) — http://www.vatican.va/content/benedict-xvi/it/messages/lent/documents/hf_ben-xvi_mes_20081211_lent-2009.html
+- Messaggio di Benedetto XVI per la Quaresima 2009 (Mt 4,1-2) — http://www.vatican.va/content/benedict-xvi/it/messages/lent/documents/hf_ben-xvi_mes_20081211_lent-2009.html
+- 28 febbraio 1979 (Mt 4,2) — http://www.vatican.va/content/john-paul-ii/it/audiences/1979/documents/hf_jp-ii_aud_19790228.html
+- Redemptoris Missio (7 dicembre 1990) (Mt 4,17) — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Quaresima 1995 (Mt 4,12-17) — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_07091994_lent-1995.html
+- Quaresima 1989 (Mt 4, 4) — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_31011989_lent-1989.html
+- Udienza Generale del 26 febbraio 2020, Catechesi - Quaresima: entrare nel deserto (Mt 4,4) — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200226_udienza-generale.html
+- Udienza Generale del 5 agosto 2020 - Catechesi “Guarire il mondo”: 1. Introduzione (Mt 4,17) — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200805_udienza-generale.html
+- Udienza Generale del 25 settembre 2024 - Ciclo di Catechesi. Lo Spirito e la Sposa. Lo Spirito Santo guida il popolo di Dio incontro a Gesù nostra speranza. 7. Gesù fu condotto dallo Spirito nel deserto. Lo Spirito Santo nostro alleato nella lotta contro lo spirito del male (Mt 4,1) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20240925-udienza-generale.html
+- Veglia Pasquale nella Notte Santa (19 aprile 2014) (Mt 4,18-22) — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20140419_omelia-veglia-pasquale.html
+- Viaggio Apostolico - Repubblica Centrafricana: Santa Messa nello Stadio del Complesso sportivo Barthélémy Boganda (Bangui, 30 novembre 2015) (Mt 4,20) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20151130_repcentrafricana-omelia-stadio-bangui.html
+- Viaggio Apostolico in Myanmar: Santa Messa con i giovani nella Cattedrale di Saint Mary (Yangon, 30 novembre 2017) (Mt 4,19) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20171130_omelia-viaggioapostolico-myanmaryangon-giovani.html
+- Santa Messa per la Giornata Mondiale Missionaria (20 ottobre 2019) (Mt 4,15) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20191020_omelia-giornatamissionaria.html
+- Domenica della Parola di Dio (26 gennaio 2020) (Mt 4,17) — https://www.vatican.va/content/francesco/it/homilies/2020/documents/papa-francesco_20200126_omelia-domenicadellaparoladidio.html
+- Domenica della Parola di Dio (26 gennaio 2020) (Mt 4,15-16) — https://www.vatican.va/content/francesco/it/homilies/2020/documents/papa-francesco_20200126_omelia-domenicadellaparoladidio.html
+- Domenica della Parola di Dio (26 gennaio 2020) (Mt 4,18-19) — https://www.vatican.va/content/francesco/it/homilies/2020/documents/papa-francesco_20200126_omelia-domenicadellaparoladidio.html
+- Veglia Pasquale nella Notte Santa (11 aprile 2020) (Mt 4,15) — https://www.vatican.va/content/francesco/it/homilies/2020/documents/papa-francesco_20200411_omelia-vegliapasquale.html
+- Viaggio Apostolico in Canada: Partecipazione al “Lac Ste. Anne Pilgrimage” e Liturgia della Parola presso il "Lac Ste. Anne" (26 luglio 2022) (Mt 4,15) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220726-omelia-lacsteanne-canada.html
+- Domenica della Parola di Dio (22 gennaio 2023) (Mt 4,12-23) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230122-domenicadella-paroladidio.html
+- Domenica della Parola di Dio (22 gennaio 2023) (Mt 4,15-16) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230122-domenicadella-paroladidio.html
+- Domenica della Parola di Dio (22 gennaio 2023) (Mt 4,17) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230122-domenicadella-paroladidio.html
+- Domenica della Parola di Dio (22 gennaio 2023) (Mt 4,19) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230122-domenicadella-paroladidio.html
+- Santa Messa e benedizione dei Palli per i nuovi Arcivescovi Metropoliti nella Solennità dei Santi Apostoli Pietro e Paolo (29 giugno 2023) (Mt 4,20) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230629-omelia-pallio.html
+- Celebrazione Eucaristica nella Solennità di Pentecoste (19 maggio 2024) (Mt 4,1-11) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20240519-omelia-pentecoste.html

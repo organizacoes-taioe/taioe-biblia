@@ -1,0 +1,31 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Contra epistolam Parmeniani, col. 0065 (cc 7460): «Matth. XXIII, 3 (nota de Migne)» (v. 3)
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0731 (cc 7329): «Matth. XXIII, 35 (nota de Migne)» (v. 35)
+- Augustinus Hipponensis, Sermones de tempore, col. 1213 (cc 7335): «Matth. XXIII, 37» (v. 37)
+- Santo Agostinho (354–430): mais 52 lugar(es) que citam ou tratam Mt 23, fora do teto.
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1202A (cc 6966): «Matth. XXIII, 26 (nota de Migne)» (v. 26)
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1369B (cc 6966): «Matth. XXIII, 37 (nota de Migne)» (v. 37)
+- Ambrosius Mediolanensis, De Abraham, col. 0439A (cc 6947): «Matt. XXIII, 32» (v. 32)
+- Santo Ambrósio (c. 340–397): mais 11 lugar(es) que citam ou tratam Mt 23, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0356A (cc 7170): «Matt. XXIII, 37» (v. 37)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0341A (cc 21347): «Matth. XXIII, 37» (v. 37)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0665B (cc 7170): «Matth. XXIII, 25 (nota de Migne)» (v. 25)
+- São Jerônimo (c. 347–420), fora do comentário: mais 52 lugar(es) que citam ou tratam Mt 23, fora do teto.
+- Gregorius I, Moralia, col. 1083B (cc 21427): «Matth. XXIII, 5» (v. 5)
+- Gregorius I, Moralia, col. 0538B (cc 21427): «Matth. XXIII, 15» (v. 15)
+- Gregorius I, Moralia II, col. 0149C (cc 8054): «Matth. XXIII, 23 (nota de Migne)» (v. 23)
+- São Gregório Magno (c. 540–604): mais 27 lugar(es) que citam ou tratam Mt 23, fora do teto.
+- Cyprianus Carthaginensis, Ad Fortunatum [CSEL], col. 338 (cc 14783): «Matth. 23» (v. 9)
+- Cyprianus Carthaginensis, Epistola de exhortatione martyrii, col. 0668C (cc 129): «Matth. XXIII, 9» (v. 9)
+- Cyprianus Carthaginensis, Epistolae 2, col. 0388B (cc 130): «Matth. XXIII, 18 (nota de Migne)» (v. 18)
+- São Cipriano de Cartago (m. 258): mais 1 lugar(es) que citam ou tratam Mt 23, fora do teto.
+- Tertullianus, De oratione, col. 1153B (cc 47): «Matth., XXIII, 9 (nota de Migne)» (v. 9)
+- Bernardus Claraevallensis, Epistolae, col. 0081C (cc 21392): «Matth. XXIII, 37» (v. 37)
+- Bernardus Claraevallensis, De moribus et officio episcoporum, col. 0831B (cc 11200): «Matth. XXIII, 4» (v. 4)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 1063A (cc 11258): «Matth. XXIII, 4» (v. 4)
+- São Bernardo de Claraval (1090–1153): mais 12 lugar(es) que citam ou tratam Mt 23, fora do teto.
+- Beda, Allegorica expositio in Samuelem, col. 0647C (cc 8459): «Matth. XXIII» (v. 37)
+- Gaudentius Brixiensis, Sermones, col. 0895C (cc 7088): «Matth. XXIII (nota de Migne)» (v. 37)
+- Beda, Allegorica expositio in Samuelem, col. 0682A (cc 8459): «Matth. XXIII (nota de Migne)» (v. 2)
+- Outros Padres latinos (vários): mais 29 lugar(es) que citam ou tratam Mt 23, fora do teto.

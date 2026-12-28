@@ -1,0 +1,21 @@
+# Pistas (mod-santos)
+
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 1: «Mat. xvi» — https://archive.org/details/oeuvresdesaintfr01fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 1: «Mat. xvi» — https://archive.org/details/oeuvresdesaintfr01fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 6: «Matt., XVI, 24» — https://archive.org/details/oeuvresdesaintfr06fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 7: «Matt.,xvi, 18» — https://archive.org/details/oeuvresdesaintfr07fran
+- São Francisco de Sales (1567–1622): mais 40 trecho(s) sobre Mt 16 fora do teto.
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 3: «Matth., xvi, 19» — https://archive.org/details/uvresoratoiresd03boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 4: «Matth., xvi, 18» — https://archive.org/details/uvresoratoiresd04boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 6: «Matth., XVI, 16» — https://archive.org/details/uvresoratoiresd06boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 6: «Matth., xvi, 22» — https://archive.org/details/uvresoratoiresd06boss
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Matth.xvi» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Matth. xvi» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Matth. xvi» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Matth. XVI, 17» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621): mais 1 trecho(s) sobre Mt 16 fora do teto.
+- São John Henry Newman (1801–1890), parochial volume7 sermon8: «Matt. xvi. 23» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), sub16: «Matt. xvi. 18» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), occ15: «Matt. xvi. 18» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), parochial volume1 sermon2: «Matt. xvi. 26» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890): mais 4 trecho(s) sobre Mt 16 fora do teto.

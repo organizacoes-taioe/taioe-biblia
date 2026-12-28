@@ -1,0 +1,34 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Contra adversarium legis et prophetarum, col. 0606 (cc 7439): «Matth. VI, 30 (nota de Migne)» (v. 30)
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1337 (cc 21385): «Matth. VI, 9 (nota de Migne)» (v. 9)
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0103 (cc 7329): «Matth. VI, 21 (nota de Migne)» (v. 21)
+- Santo Agostinho (354–430): mais 112 lugar(es) que citam ou tratam Mt 6, fora do teto.
+- Ambrosius Mediolanensis, De sacramentis, col. 0460A (cc 6976): «Matth. VI, 9» (v. 9)
+- Ambrosius Mediolanensis, Commentarius in Cantica canticorum, col. 1860B (cc 6963): «Matth. VI, 6 (nota de Migne)» (v. 6)
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1207A (cc 6966): «Matth. VI, 6 (nota de Migne)» (v. 6)
+- Santo Ambrósio (c. 340–397): mais 33 lugar(es) que citam ou tratam Mt 6, fora do teto.
+- Hieronymus Stridonensis, Adversus Jovinianum, col. 0285A (cc 7149): «Matth. VI, 12 (nota de Migne)» (v. 12)
+- Hieronymus Stridonensis, Dialogus contra Luciferianos, col. 0159D (cc 7157): «Matth. VI, 22» (v. 22)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0149D (cc 21347): «Mat. VI, 6 (nota de Migne)» (v. 6)
+- São Jerônimo (c. 347–420), fora do comentário: mais 50 lugar(es) que citam ou tratam Mt 6, fora do teto.
+- Gregorius I, Moralia, col. 0852D (cc 21427): «Matth. VI, 3» (v. 3)
+- Gregorius I, Moralia II, col. 0465C (cc 8054): «Matth. VI, 22 (nota de Migne)» (v. 22)
+- Gregorius I, Commentarii in librum I Regum, col. 0231B (cc 21352): «Matth. VI, 5 (nota de Migne)» (v. 5)
+- São Gregório Magno (c. 540–604): mais 26 lugar(es) que citam ou tratam Mt 6, fora do teto.
+- Cyprianus Carthaginensis, De opere et eleemosynis, col. 0607B (cc 124): «Matth. VI, 19 (nota de Migne)» (v. 19)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0739A (cc 21445): «Matth. VI, 31» (v. 31)
+- Cyprianus Carthaginensis, De opere et eleemosynis, col. 0608D (cc 124): «Matth. VI, 31 (nota de Migne)» (v. 31)
+- São Cipriano de Cartago (m. 258): mais 4 lugar(es) que citam ou tratam Mt 6, fora do teto.
+- Tertullianus, De oratione, col. 1160A (cc 47): «Matth., VI, 33» (v. 33)
+- Tertullianus, Adversus Praxeam, col. 0184D (cc 64): «Matth. VI, 19» (v. 19)
+- Tertullianus, De oratione, col. 1157A (cc 47): «Matth., VI, 9» (v. 9)
+- Tertuliano (c. 160–c. 225): mais 4 lugar(es) que citam ou tratam Mt 6, fora do teto.
+- Bernardus Claraevallensis, Pro Dominica I Novembris, col. 0355C (cc 11255): «Matth. VI, 10 (nota de Migne)» (v. 10)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 1012D (cc 11258): «Matth. VI, 28 (nota de Migne)» (v. 28)
+- Bernardus Claraevallensis, De conversione, col. 0850C (cc 11194): «Matth. VI, 12 (nota de Migne)» (v. 12)
+- São Bernardo de Claraval (1090–1153): mais 35 lugar(es) que citam ou tratam Mt 6, fora do teto.
+- Joannes Cassianus, Collationes, col. 1075B (cc 7530): «Matth. VI» (v. 3)
+- Beda, De schematibus et tropis sacrae Scripturae, col. 0186B (cc 8447): «Matth. VI» (v. 26)
+- Joannes Cassianus, Collationes, col. 0519A (cc 7530): «Matth. VI» (v. 19)
+- Outros Padres latinos (vários): mais 68 lugar(es) que citam ou tratam Mt 6, fora do teto.

@@ -1,0 +1,32 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0171 (cc 7329): «Matth. XXVI, 8» (v. 8)
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1831 (cc 21385): «Matth. XXVI, 31» (v. 31)
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1797 (cc 21385): «Matth. XXVI, 34» (v. 34)
+- Santo Agostinho (354–430): mais 49 lugar(es) que citam ou tratam Mt 26, fora do teto.
+- Ambrosius Mediolanensis, De incarnationis Dominicae sacramento, col. 0834B (cc 6969): «Matth. XXVI, 38» (v. 38)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1062C (cc 6956): «Matth. XXVI, 39» (v. 39)
+- Ambrosius Mediolanensis, Apologia altera prophetae David, col. 0896D (cc 6946): «Matth. XXVI, 64 (nota de Migne)» (v. 64)
+- Santo Ambrósio (c. 340–397): mais 25 lugar(es) que citam ou tratam Mt 26, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Osee, col. 0817D (cc 21350): «Matth. XXVI, 10» (v. 10)
+- Hieronymus Stridonensis, Commentaria in Zachariam, col. 1520A (cc 7181): «Matt. XXVI, 31» (v. 31)
+- Hieronymus Stridonensis, Dialogus contra Pelagianos, col. 0549C (cc 7158): «Matth. XXVI, 39» (v. 39)
+- São Jerônimo (c. 347–420), fora do comentário: mais 37 lugar(es) que citam ou tratam Mt 26, fora do teto.
+- Gregorius I, Moralia, col. 0586C (cc 21427): «Matth. XXVI, 65» (v. 65)
+- Gregorius I, Expositio in psalmos poenitentiales, col. 0575D (cc 8104): «Matth. XXVI» (v. 56)
+- Gregorius I, Expositio in psalmos poenitentiales, col. 0576B (cc 8104): «Matt. XXVI, 61 (nota de Migne)» (v. 61)
+- São Gregório Magno (c. 540–604): mais 5 lugar(es) que citam ou tratam Mt 26, fora do teto.
+- Cyprianus Carthaginensis, Epistolae 2, col. 0380B (cc 130): «Matth. XXVI, 28» (v. 28)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0746C (cc 21445): «Matth. XXVI, 39 (nota de Migne)» (v. 39)
+- Tertullianus, Adversus Judaeos, col. 0630B (cc 62): «Matth., XXVI (nota de Migne)» (v. 17)
+- Tertullianus, De carne Christi, col. 0776B (cc 67): «Matt. XXVI, 38» (v. 38)
+- Tertullianus, De fuga in persecutione, col. 0111B (cc 70): «Matth. XXVI, 41» (v. 41)
+- Tertuliano (c. 160–c. 225): mais 7 lugar(es) que citam ou tratam Mt 26, fora do teto.
+- Bernardus Claraevallensis, Epistolae, col. 0207A (cc 21392): «Matth. XXVI, 35 (nota de Migne)» (v. 35)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0831D (cc 11258): «Matth. XXVI, 8» (v. 8)
+- Bernardus Claraevallensis, De gratia et libero arbitrio, col. 1022A (cc 11198): «Matth. XXVI, 34 (nota de Migne)» (v. 34)
+- São Bernardo de Claraval (1090–1153): mais 16 lugar(es) que citam ou tratam Mt 26, fora do teto.
+- Eucherius Lugdunensis, Instructiones, col. 0798B (cc 7551): «Matth. XXVI, 64» (v. 64)
+- Hilarius Pictaviensis, De Trinitate, col. 0045B (cc 6871): «Matth. XXVI, 38» (v. 38)
+- Beda, Fragmenta in Proverbia Salomonis, col. 1061D (cc 8465): «Matth. XXVI, 39 (nota de Migne)» (v. 39)
+- Outros Padres latinos (vários): mais 81 lugar(es) que citam ou tratam Mt 26, fora do teto.

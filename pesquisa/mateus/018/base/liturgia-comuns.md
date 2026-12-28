@@ -1,0 +1,23 @@
+# Liturgia: Mateus 18 nos comuns, santos, defuntos e rituais
+- Autor: Liturgia da Igreja
+- Obra: Lecionário (comuns, defuntos, santoral, rituais, votivas)
+- Passagem: Mt 18; 11 indicação(ões)
+- Edição: tabelas de Felix Just, S.J.
+- Fonte: https://catholic-resources.org/Lectionary/ (tabelas 2002USL)
+- Cobre: indicações de uso
+- Oriental: não
+- Língua: en
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/mt-mod-igreja.py
+- Uso: só base litúrgica
+
+- **2002USL-Masses-Commons**: 737-742: Common of Holy Men and Women | 737: Reading I from the OT 1) Gen 12:1-4a 2) Lev 19:1-2, 17-18 3) Deut 6:3-9 4) Deut 10:8-9 5) 1 Kgs 19:4-9a, 11-15a 6) 1 Kgs 19:16b, 19-21 7) Tob 8:4b-8 (Vulg. 8:5-7) 8) Tob 12:6-14a (Vulg. 12:6-13) 9) Jdt 8:2
+- **2002USL-Masses-Various**: 827-831: 1. For the Church | 827: 1) Isa 56:1, 6-7 2) Isa 60:1-6 3) Ezek 34:11-16 4) Hos 2:16b, 17b, 21-22 5) Zeph 3:14-18a | 828: 1) Acts 2:42-47 2) 1 Cor 3:9c-11, 16-17 3) 1 Cor 12:3b-7, 12-13 4) Eph 1:3-14 5) Eph 2:19-22 6) 1 Pet 2:4-9 7) Rev 7:2-
+- **2002USL-Masses-Various**: 838-842: 4. For a Council or Synod or a Spiritual or Pastoral Meeting | 838: Deut 30:10-14 | 839: Phil 2:1-4 | 840: Ps 19:8, 9, 10, 11 | 841: 1) Ps 133:1 2) John 16:13a; 14:26d | 842: 1) Matt 18:15-20 2) Mark 6:30-34 3) John 14:23-29
+- **2002USL-Masses-Various**: 867-871: 10. For the Unity of Christians | 867: 1) Deut 30:1-4 2) Ezek 36:24-28 3) Ezek 37:15-19, 21b-22, 26-28 4) Zeph 3:16-20 | 868: 1) 1 Cor 1:10-13 2) Eph 2:19-22 3) Eph 4:1-6 4) Eph 4:30—5:2 5) Phil 2:1-13 6) Col 3:9b-17 7) 1 Tim 2:5-8 8) 1 John
+- **2002USL-Masses-Various**: NEW: 947A-E: 26A. For Giving Thanks to God for the Gift of Human Life | 947A: 1) Gen 1:1—2:2 2) 2 Macc 7:1, 20-31 3) Isa 49:1-6 | 947B: 1) Rom 11:33-36 2) Eph 1:3-14 3) Eph 3:14-21 4) Col 1:12-20 5) 1 John 3:11-21 | 947C: 1) Ps 8:4-5, 6-7, 8-9 2) Ps 
+- **2002USL-Masses-Various**: 953-956: 28. For the Promotion of Charity, or To Foster Harmony, or For Family and Friends | x | 953: 1) Rom 12:3-13 2) 1 Cor 12:31—13:13 3) 1 John 3:14-18 | 954: 1) Ps 85:7-8, 9, 11-12 2) Ps 100:2, 3, 4, 5 | x | 956: 1) Matt 18:15-20 2) John 15:12-1
+- **2002USL-Sanctoral**: 523 | Jan. 31 | St. John Bosco, priest | Mem. | Common of Pastors, or Common of Holy Men and Women: For Teachers | Phil 4:4-9 (#740.10) | Ps 103:1bc-2, 3-4, 8-9, 13-14, 17-18a (#739.6) | x | Matt 23:11, 12b (#741.6) | Matt 18:1-5 (#742.7)
+- **2002USL-Sanctoral**: 549 | April 7 | St. John Baptist de la Salle, priest | Mem. | Common of Pastors, or Common of Holy Men and Women: For Teachers | 2 Tim 1:13-14; 2:1-3 (#722.11) | Ps 1:1-2, 3, 4+6 (#739.1) | x | Matt 23:11, 12b (#741.6) | Matt 18:1-5 (#742.7)
+- **2002USL-Sanctoral**: 631 | Aug. 25 | St. Joseph Calasanz, priest | . | Common of Pastors, or Common of Holy Men and Women: For Teachers | 1 Cor 12:31—13:13 or 13:4-13 (#740.3) | Ps 34:2-3, 4-5, 6-7, 8-9, 10-11 (#739.5) | x | John 15:9b, 5b (#741.13) | Matt 18:1-5 (#742.7
+- **2002USL-Sanctoral**: 649 | Oct. 1 | St. Thérèse of the Child Jesus, (...of Lisieux) virgin and doctor of the Church | Mem. | Common of Virgins, or Common of Holy Men and Women: For Religious | Isa 66:10-14c (#531) | Ps 131:1bcde, 2, 3 (#739.9) | x | cf. Matt 11:25 (#741.
+- **2002USL-Sanctoral**: 650 | Oct. 2 +Oct. 3 - SJ | The Holy Guardian Angels | Mem. | PROPER Gospel | Exod 23:20-23 | Ps 91:1-2, 3-4ab, 4c-6, 10-11 | x | Ps 103:21 | Matt 18:1-5, 10

@@ -1,0 +1,10 @@
+# Pistas (mod-tomas)
+
+- Santo Tomás, De malo, q. 9 a. 1 co.: Mt 5,16 («…ifestatur, glorificatur Deus, cuius est principaliter illud bonum, sicut primi actoris unde dicitur Matth. V, 16: sic luceat lux vestra coram hominibus, ut videant opera vestra bona, et glorificent patrem vestrum…») — https://www.corpusthomisticum.org/qdm08.html
+- Santo Tomás, De malo, q. 12 a. 3 arg. 2: Mt 5,21 («…[63129] De malo, q. 12 a. 3 arg. 2 Praeterea, Matth. V, 21-22, dominus dicit: audistis quia dictum est antiquis: non occides; qui autem occiderit, reus erit i…») — https://www.corpusthomisticum.org/qdm08.html
+- Santo Tomás, De malo, q. 15 a. 2 s. c. 2: Mt 5,28 («…[63426] De malo, q. 15 a. 2 s. c. 2 Praeterea, Matth. V, 28, dicitur: qui viderit mulierem ad concupiscendum eam iam moechatus est eam in corde suo; et ita pec…») — https://www.corpusthomisticum.org/qdm08.html
+- Santo Tomás, II-II q. 103 a. 1 ad 2: Mt 5,? («…monstrativa excellentis virtutis. Est autem debitum bono et pulchro ut manifestetur, secundum illud Matth. V, neque accendunt lucernam et ponunt eam sub modio, sed super candelabrum, ut luceat omnibus qui in …») — https://www.corpusthomisticum.org/sth3102.html
+- Santo Tomás, I-II q. 91 a. 5 co.: Mt 5,? («…e. In quo etiam superabundat lex nova legi veteri, interiores actus animi ordinando; secundum illud Matth. V, nisi abundaverit iustitia vestra plus quam Scribarum et Pharisaeorum, non intrabitis in regnum cae…») — https://www.corpusthomisticum.org/sth2090.html
+- Santo Tomás, II-II q. 87 a. 1 co.: Mt 5,? («…ris veteris testamenti exhibebat; cum tamen populus novae legis ad maiora obligetur, secundum illud Matth. V, nisi abundaverit iustitia vestra plus quam Scribarum et Pharisaeorum, non intrabitis in regnum cae…») — https://www.corpusthomisticum.org/sth3082.html
+- Santo Tomás, II-II q. 89 a. 2 arg. 2: Mt 5,? («…tur Matth. VII, non potest arbor mala fructus bonos facere. Sed iuramentum est a malo, dicitur enim Matth. V, sit autem sermo vester, est, est; non, non. Quod autem his abundantius est a malo est. Ergo iurame…») — https://www.corpusthomisticum.org/sth3082.html
+- Santo Tomás: mais 76 lugar(es) citam Mt 5,?.

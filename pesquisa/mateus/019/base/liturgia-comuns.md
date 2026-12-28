@@ -1,0 +1,23 @@
+# Liturgia: Mateus 19 nos comuns, santos, defuntos e rituais
+- Autor: Liturgia da Igreja
+- Obra: Lecionário (comuns, defuntos, santoral, rituais, votivas)
+- Passagem: Mt 19; 11 indicação(ões)
+- Edição: tabelas de Felix Just, S.J.
+- Fonte: https://catholic-resources.org/Lectionary/ (tabelas 2002USL)
+- Cobre: indicações de uso
+- Oriental: não
+- Língua: en
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/mt-mod-igreja.py
+- Uso: só base litúrgica
+
+- **2002USL-Masses-Commons**: 731-736: Common of Virgins | 731: Reading I from the OT 1) Cant 8:6-7 2) Hos 2:16b, 17b, 21-22 732: Reading I from the NT during Easter 1) Rev 19:1, 5-9a 2) Rev 21:1-5a | 733: 1) Ps 45:11-12, 14-15, 16-17 2) Ps 148:1bc-2, 11-13a, 13c-14 | 734: 1) 1 C
+- **2002USL-Masses-Commons**: 737-742: Common of Holy Men and Women | 737: Reading I from the OT 1) Gen 12:1-4a 2) Lev 19:1-2, 17-18 3) Deut 6:3-9 4) Deut 10:8-9 5) 1 Kgs 19:4-9a, 11-15a 6) 1 Kgs 19:16b, 19-21 7) Tob 8:4b-8 (Vulg. 8:5-7) 8) Tob 12:6-14a (Vulg. 12:6-13) 9) Jdt 8:2
+- **2002USL-Masses-Marriage**: #801: 1) Gen 1:26-28, 31a 2) Gen 2:18-24 3) Gen 24:48-51, 58-67 4) Tob 7:6-14 5) Tob 8:4b-8 6) Prov 31:10-13, 19-20, 30-31 7) Cant 2:8-10, 14, 16a; 8:6-7a 8) Sir 26:1-4, 13-16 9) Jer 31:31-32a, 33-34a | #802: 1) Rom 8:31b-35, 37-39 2) Rom 12:1-2, 9-1
+- **2002USL-Masses-Rituals**: 801-805: VI. For the Conferral of the Sacrament of Marriage [See also the webpage with Readings for Weddings ] | 801: 1) Gen 1:26-28, 31a 2) Gen 2:18-24 3) Gen 24:48-51, 58-67 4) Tob 7:6-14 5) Tob 8:4b-8 6) Prov 31:10-13, 19-20, 30-31 7) Cant 2:8-10,
+- **2002USL-Masses-Rituals**: 811-815: VIII. For the Consecration of Virgins and Religious Profession | 811: 1) Gen 12:1-4a 2) 1 Sam 3:1-10 3) 1 Kgs 19:4-9a, 11-15a 4) 1 Kgs 19:16b, 19-21 5) Cant 2:8-14 6) Cant 8:6-7 7) Isa 44:1-5 8) Isa 61:9-11 9) Jer 31:31-37 10) Hos 2:16, 21-2
+- **2002USL-Masses-Various**: 852-856: 7. For Religious | 852: 1) 1 Kgs 19:4-9a, 11-15a 2) Cant 8:6-7 3) Isa 61:9-11 4) Hos 2:16, 21-22 | 853: 1) Acts 2:42-47 2) 1 Cor 1:22-31 3) 1 Cor 7:25-35 4) Phil 2:1-4 5) 1 Pet 1:3-9 6) Rev 3:14b, 20-22 | 854: 1) Ps 19:9, 10, 11 2) Ps 27:1, 
+- **2002USL-Sanctoral**: 513 | Jan. 17 +Jan. 19 - SJ | St. Anthony, abbot | Mem. | Common of Holy Men and Women: For Religious | Eph 6:10-13, 18 (#740.8) | Ps 16:1-2a+5, 7-8, 11 (#739.3) | x | John 8:31b-32 (#741.9) | Matt 19:16-26
+- **2002USL-Sanctoral**: 533 | Feb. 17 | Seven Founders of the Order of Servites | . | Common of Holy Men and Women: For Religious | Rom 8:26-30 (#740.1) | Ps 34:2-3, 4-5, 6-7, 8-9, 10-11 (#739.5) | x | Matt 5:3 (#741.1) | Matt 19:27-29 (#742.9)
+- **2002USL-Sanctoral**: 597 | July 11 | St. Benedict, abbot | Mem. | Common of Holy Men and Women: For Religious | Prov 2:1-9 | Ps 34:2-3, 4-5, 6-7, 8-9, 10-11 (#739.5) | x | Matt 5:3 (#741.1) | Matt 19:27-29 (#742.9)
+- **2002USL-Sanctoral**: 604A | July 24 | St. Sharbel Makhluf, priest | . | Common of Pastors, or Common of Holy Men and Women | Sir 3:17-24 (#737.13) | Ps 15:2-3ab, 3cd-4ab, 5 (#739.2) | x | Matt 5:3 (#741.1) | Matt 19:27-29 (#742.9)
+- **2002USL-Sanctoral**: 619 | Aug. 11 | St. Clare, virgin | Mem. | Common of Holy Men and Women: For Religious | Phil 3:8-14 (#740.9) | Ps 16:1b-2a, 5, 7-8, 11 (#739.3) | x | Matt 5:3 (#741.1) | Matt 19:27-29 (#742.9)

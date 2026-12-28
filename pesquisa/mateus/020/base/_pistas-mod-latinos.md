@@ -1,0 +1,26 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0997 (cc 7329): «Matth. XX, 16» (v. 16)
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0406 (cc 7329): «Matth. XX, 22» (v. 22)
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0412 (cc 7329): «Matth. XX, 9» (v. 9)
+- Santo Agostinho (354–430): mais 11 lugar(es) que citam ou tratam Mt 20, fora do teto.
+- Ambrosius Mediolanensis, De paradiso, col. 0311B (cc 21375): «Matth. XX, 27 (nota de Migne)» (v. 27)
+- Ambrosius Mediolanensis, Epistolarum classis I, col. 1046A (cc 21400): «Matth. XX, 23 (nota de Migne)» (v. 23)
+- Ambrosius Mediolanensis, De excessu fratris sui Satyrus, col. 1333A (cc 6968): «Matth. XX, 6» (v. 6)
+- Santo Ambrósio (c. 340–397): mais 8 lugar(es) que citam ou tratam Mt 20, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0448B (cc 21347): «Matth. XX, 25 (nota de Migne)» (v. 25)
+- Hieronymus Stridonensis, Commentaria in Epistolam ad Galatas, col. 0406C (cc 7187): «Matth. XX» (v. 6)
+- Hieronymus Stridonensis, Adversus Jovinianum, col. 0324D (cc 7149): «Matth. XX, 23» (v. 23)
+- São Jerônimo (c. 347–420), fora do comentário: mais 24 lugar(es) que citam ou tratam Mt 20, fora do teto.
+- Gregorius I, Regula pastoralis, col. 0037B (cc 21435): «Matth. XX, 25 (nota de Migne)» (v. 25)
+- Gregorius I, Dialogi, col. 0280C (cc 8063): «Matth. XX, 22» (v. 22)
+- Gregorius I, Commentarii in librum I Regum, col. 0437A (cc 21352): «Matth. XX»
+- São Gregório Magno (c. 540–604): mais 6 lugar(es) que citam ou tratam Mt 20, fora do teto.
+- Bernardus Claraevallensis, In festo omnium sanctorum, col. 0457A (cc 11236): «Matth. XX, 15» (v. 15)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0840D (cc 11258): «Matth. XX, 14 (nota de Migne)» (v. 14)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 1022C (cc 11258): «Matth. XX, 16 (nota de Migne)» (v. 16)
+- São Bernardo de Claraval (1090–1153): mais 12 lugar(es) que citam ou tratam Mt 20, fora do teto.
+- Leo I, Epistolae, col. 0999A (cc 7630): «Matth. XX, 26» (v. 26)
+- Beda, Allegorica expositio in Cantica canticorum, col. 1217C (cc 8455): «Matth. XX (nota de Migne)» (v. 1)
+- Eucherius Lugdunensis, Instructiones, col. 0787D (cc 7551): «Matth. XX, 16 (nota de Migne)» (v. 16)
+- Outros Padres latinos (vários): mais 17 lugar(es) que citam ou tratam Mt 20, fora do teto.

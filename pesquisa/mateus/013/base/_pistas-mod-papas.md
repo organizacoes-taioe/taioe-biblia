@@ -1,0 +1,71 @@
+# Pistas (mod-papas)
+
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Mt 13, 31-32), só cita — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- "Gaudete et exsultate": Exortação Apostólica sobre a chamada à santidade no mundo atual (19 de março de 2018) (Mt 13, 29), só cita — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html
+- Laudato si' (24 de maio de 2015) (Mt 13, 31-32), só cita — https://www.vatican.va/content/francesco/pt/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html
+- 25 ottobre 1989 (Mt 13, 52), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19891025.html
+- Pastores Dabo Vobis (25 de março de 1992) (Mt 13,24-30), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_25031992_pastores-dabo-vobis.html
+- 25 de janeiro de 2007: Festa da Conversão de São Paulo Apóstolo e conclusão da Semana de Oração pela Unidade dos Cristãos (Mt 13, 22), só cita — http://www.vatican.va/content/benedict-xvi/pt/homilies/2007/documents/hf_ben-xvi_hom_20070125_conversion-st-paul.html
+- 25 de janeiro de 2009: Solenidade da Conversão de São Paulo Apóstolo e conclusão da Semana de Oração pela Unidade dos Cristãos (Mt 13, 33), só cita — http://www.vatican.va/content/benedict-xvi/pt/homilies/2009/documents/hf_ben-xvi_hom_20090125_week-prayer.html
+- Sacramentum Caritatis: Exortação Apostólica Pós-Sinodal sobre a Eucaristia fonte e ápice da vida e da missão da Igreja (22 de fevereiro de 2007) (Mt 13, 38), só cita — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20070222_sacramentum-caritatis.html
+- Centesimus Annus (1º de maio de 1991) (Mt 13, 24-30), só cita — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_01051991_centesimus-annus.html
+- Tertio Millennio Adveniente (10 de novembro de 1994) (Mt 13, 33), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1994/documents/hf_jp-ii_apl_19941110_tertio-millennio-adveniente.html
+- Depuis le Jour (8 septembre 1899) (Mt 13, 33), só cita — http://www.vatican.va/content/leo-xiii/fr/encyclicals/documents/hf_l-xiii_enc_08091899_depuis-le-jour.html
+- Depuis le Jour (8 septembre 1899) (Mt 13, 52), só cita — http://www.vatican.va/content/leo-xiii/fr/encyclicals/documents/hf_l-xiii_enc_08091899_depuis-le-jour.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Mt 13, 24-30), só cita — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Lumen gentium (Mt 13,52), só cita — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Mt 13,52), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Quaresima 2022: «Non stanchiamoci di fare il bene; se infatti non desistiamo a suo tempo mieteremo. Poiché dunque ne abbiamo l’occasione, operiamo il bene verso tutti» (Gal 6,9-10a) (Mt 13,43), só cita — https://www.vatican.va/content/francesco/it/messages/lent/documents/20211111-messaggio-quaresima2022.html
+- Udienza Generale del 6 marzo 2019 - Catechesi sul “Padre nostro”: 9. Venga il tuo regno (Mt 13,24-30), só cita — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190306_udienza-generale.html
+- 24 febbraio 1982 (Mt 13, 52), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1982/documents/hf_jp-ii_aud_19820224.html
+- Santa Messa - Giornata mondiale dei nonni e degli anziani (23 luglio 2023) (Mt 13,24-30), só cita — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230723-omelia-giornatanonni-anziani.html
+- Santa Messa - Giornata mondiale dei nonni e degli anziani (23 luglio 2023) (Mt 13,32), só cita — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230723-omelia-giornatanonni-anziani.html
+- Udienza Generale del 27 marzo 2024 - Catechesi. I vizi e le virtù. La pazienza (Mt 13,29-30), só cita — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20240327-udienza-generale.html
+- Udienza Generale del 18 dicembre 2024 - Ciclo – Giubileo 2025. Gesù Cristo nostra speranza. I. L’infanzia di Gesù. 1. Genealogia di Gesù (Mt 1,1-17). L’ingresso del Figlio di Dio nella storia (Mt 13,55), só cita — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20241218-udienza-generale.html
+- Udienza Generale del 13 gennaio 2016: 4. Il Nome di Dio è il Misericordioso (Mt 13,24-30), só cita — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20160113_udienza-generale.html
+- Viaggio Apostolico in Madagascar: Santa Messa nel Campo Diocesano di Soamandrakizay (Antananarivo, 8 settembre 2019) (Mt 13,24-30), só cita — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190908_omelia-madagascar.html
+- Santa Messa del Crisma (1 aprile 2021) (Mt 13,24-30), só cita — https://www.vatican.va/content/francesco/it/homilies/2021/documents/papa-francesco_20210401_omelia-crisma.html
+- Ecclesiam Suam (6 agosto 1964) (Mt 13,52 [nota]), só cita — http://www.vatican.va/content/paul-vi/it/encyclicals/documents/hf_p-vi_enc_06081964_ecclesiam.html
+- Ecclesiam Suam (6 agosto 1964) (Mt 13,13 [nota]), só cita — http://www.vatican.va/content/paul-vi/it/encyclicals/documents/hf_p-vi_enc_06081964_ecclesiam.html
+- Ecclesiam Suam (6 agosto 1964) (Mt 13,31 [nota]), só cita — http://www.vatican.va/content/paul-vi/it/encyclicals/documents/hf_p-vi_enc_06081964_ecclesiam.html
+- Dignitatis Humanae (Mt. 13, 30 [nota]), só cita — cache/2corintios/modernos67/vat/sel/vat-ii_decl_19651207_dignitatis-humanae_lt.html
+- Centesimus Annus (1º de maio de 1991) (Mt 13, 52) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_01051991_centesimus-annus.html
+- 4 febbraio 1987 (Mt 13, 55) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870204.html
+- 18 marzo 1987 (Mt 13, 3-8) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870318.html
+- 30 settembre 1987 (Mt 13, 43) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870930.html
+- 4 novembre 1987 (Mt 13, 33) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871104.html
+- 17 febbraio 1988 (Mt 13, 55) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880217.html
+- 20 aprile 1988 (Mt 13, 34-35) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880420.html
+- 27 aprile 1988 (Mt 13, 3-9) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880427.html
+- 27 aprile 1988 (Mt 13, 31-32) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880427.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Mt 13, 33) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Laborem Exercens (14 de setembro de 1981) (Mt 13, 52 [nota]) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_14091981_laborem-exercens.html
+- Laborem Exercens (14 de setembro de 1981) (Mt 13, 55 [nota]) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_14091981_laborem-exercens.html
+- Laborem Exercens (14 de setembro de 1981) (Mt 13, 52 [nota]) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_14091981_laborem-exercens.html
+- Evangelium Vitae (25 de março de 1995) (Mt 13, 33) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Mt 13, 24-30) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Mt 13, 31-32) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Mt 13, 55) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Mt 13, 3-9) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- Lumen gentium (Mt. 13,52) — cache/eclesiastico/modernos/papas/lumen.html
+- Mulieris Dignitatem (15 agosto 1988) (Mt 13, 33) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Udienza Generale del 21 maggio 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. II. La vita di Gesù. Le parabole. 6. Il seminatore. Egli parlò loro di molte cose con parabole (Mt 13,3a) (Mt 13,3) — http://www.vatican.va/content/leo-xiv/it/audiences/2025/documents/20250521-udienza-generale.html
+- Udienza Generale del 21 maggio 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. II. La vita di Gesù. Le parabole. 6. Il seminatore. Egli parlò loro di molte cose con parabole (Mt 13,3a) (Mt 13,1-17) — http://www.vatican.va/content/leo-xiv/it/audiences/2025/documents/20250521-udienza-generale.html
+- Udienza Generale del 21 maggio 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. II. La vita di Gesù. Le parabole. 6. Il seminatore. Egli parlò loro di molte cose con parabole (Mt 13,3a) (Mt 13,1) — http://www.vatican.va/content/leo-xiv/it/audiences/2025/documents/20250521-udienza-generale.html
+- Udienza Giubilare. Catechesi. 4. Sperare è scavare. Elena imperatrice (6 settembre 2025) (Mt 13,44) — http://www.vatican.va/content/leo-xiv/it/audiences/2025/documents/20250906-udienza-giubilare.html
+- Visita pastorale alla Parrocchia “Ascensione di Nostro Signore Gesù Cristo” (1° marzo 2026) (Mt 13,44) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260301-visita-pastorale-settore-est.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Mt 13,31-32) — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Udienza Generale del 14 maggio 2014: I doni dello Spirito Santo - 4. La Fortezza (Mt 13,3-9) — https://www.vatican.va/content/francesco/it/audiences/2014/documents/papa-francesco_20140514_udienza-generale.html
+- Udienza generale del 19 agosto 2015: La Famiglia - 23. Lavoro (Mt 13,55) — https://www.vatican.va/content/francesco/it/audiences/2015/documents/papa-francesco_20150819_udienza-generale.html
+- Udienza Generale del 6 marzo 2019 - Catechesi sul “Padre nostro”: 9. Venga il tuo regno (Mt 13,33) — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190306_udienza-generale.html
+- Udienza Generale del 27 gennaio 2021: Catechesi sulla preghiera - 22. La preghiera con le Sacre Scritture (Mt 13,52) — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20210127_udienza-generale.html
+- Udienza Generale del 24 novembre 2021: Catechesi su San Giuseppe - 2. San Giuseppe nella storia della salvezza (Mt 13,55) — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20211124_udienza-generale.html
+- Udienza Generale del 12 gennaio 2022 - Catechesi su San Giuseppe: 7. San Giuseppe il falegname (Mt 13,54) — https://www.vatican.va/content/francesco/it/audiences/2022/documents/20220112-udienza-generale.html
+- Udienza Generale del 31 agosto 2022 - Catechesi sul Discernimento: 1. Che cosa significa discernere? (Mt 13,44-48) — https://www.vatican.va/content/francesco/it/audiences/2022/documents/20220831-udienza-generale.html
+- Udienza Generale del 31 agosto 2022 - Catechesi sul Discernimento: 1. Che cosa significa discernere? (Mt 13,44) — https://www.vatican.va/content/francesco/it/audiences/2022/documents/20220831-udienza-generale.html
+- Udienza Generale del 29 novembre 2023 - Catechesi. La passione per l’evangelizzazione: lo zelo apostolico del credente. 28. L’annuncio è per l’oggi (Mt 13,52) — https://www.vatican.va/content/francesco/it/audiences/2023/documents/20231129-udienza-generale.html
+- Udienza Generale dell'8 gennaio 2025 - Catechesi. I più amati dal Padre. 1 (Mt 13,55) — https://www.vatican.va/content/francesco/it/audiences/2025/documents/20250108-udienza-generale.html
+- Santa Messa - X Incontro Mondiale delle Famiglie (25 giugno 2022) (Mt 13,53-58) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220625-omelia-famiglie.html
+- Viaggio Apostolico in Canada: Santa Messa presso il "Commonwealth Stadium" a Edmonton (26 luglio 2022) (Mt 13,16-17) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220726-omelia-edmonton-canada.html
+- Santa Messa - Giornata mondiale dei nonni e degli anziani (23 luglio 2023) (Mt 13,30) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230723-omelia-giornatanonni-anziani.html
+- Santa Messa - Giornata mondiale dei nonni e degli anziani (23 luglio 2023) (Mt 13,33) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230723-omelia-giornatanonni-anziani.html

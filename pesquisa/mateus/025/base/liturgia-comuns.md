@@ -1,0 +1,38 @@
+# Liturgia: Mateus 25 nos comuns, santos, defuntos e rituais
+- Autor: Liturgia da Igreja
+- Obra: Lecionário (comuns, defuntos, santoral, rituais, votivas)
+- Passagem: Mt 25; 26 indicação(ões)
+- Edição: tabelas de Felix Just, S.J.
+- Fonte: https://catholic-resources.org/Lectionary/ (tabelas 2002USL)
+- Cobre: indicações de uso
+- Oriental: não
+- Língua: en
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/mt-mod-igreja.py
+- Uso: só base litúrgica
+
+- **1998USL-Solemnities**: 668 | Nov 2: The Commemoration of All the Faithful Departed (All Souls) - [ new on the list of feasts with special readings; previously any readings for Masses for the Dead were recommended ] | S | Wis 3:1-9 or Wis 4:7-15* or Isa 25:6-9 | Ps 23:1-3a,
+- **2002USL-Masses-Commons**: 731-736: Common of Virgins | 731: Reading I from the OT 1) Cant 8:6-7 2) Hos 2:16b, 17b, 21-22 732: Reading I from the NT during Easter 1) Rev 19:1, 5-9a 2) Rev 21:1-5a | 733: 1) Ps 45:11-12, 14-15, 16-17 2) Ps 148:1bc-2, 11-13a, 13c-14 | 734: 1) 1 C
+- **2002USL-Masses-Commons**: 737-742: Common of Holy Men and Women | 737: Reading I from the OT 1) Gen 12:1-4a 2) Lev 19:1-2, 17-18 3) Deut 6:3-9 4) Deut 10:8-9 5) 1 Kgs 19:4-9a, 11-15a 6) 1 Kgs 19:16b, 19-21 7) Tob 8:4b-8 (Vulg. 8:5-7) 8) Tob 12:6-14a (Vulg. 12:6-13) 9) Jdt 8:2
+- **2002USL-Masses-Dead**: 1011: Reading I from the OT 1) 2 Macc 12:43-46 2) Job 19:1, 23-27a 3) Wis 3:1-9 or 3:1-6, 9 4) Wis 4:7-15* 5) Isa 25:6a, 7-9 6) Lam 3:17-26 7) Dan 12:1-3 1012: Reading I from the NT during the Season of Easter 1) Acts 10:34-43 or 10:34-36, 42-43 2) R
+- **2002USL-Masses-Rituals**: 764-768: 4. Confirmation | 764: 1) Isa 11:1-4ab 2) Isa 42:1-3 3) Isa 61:1-3abcd, 6ab, 8c-9 4) Ezek 36:24-28 5) Joel 2:23a, 26—3:1-3a | 765: 1) Acts 1:3-8 2) Acts 2:1-6, 14, 22b-23, 32-33 3) Acts 8:1bc, 4, 14-17 4) Acts 10:1, 33-34a, 37-44 5) Acts 19:
+- **2002USL-Masses-Rituals**: 790-795: V. For the Pastoral Care of the Sick and the Dying: 1. Anointing of the Sick | 790: 1) 1 Kgs 19:1-8 2) Job 3:1-3 3) Job 7:1-4, 6-11 4) Job 7:12-21 5) Job 19:23-27a 6) Wis 9:9-11, 13-18 7) Isa 35:1-10 8) Isa 52:13—53:12 9) Isa 61:1-3a | 791: 
+- **2002USL-Masses-Rituals**: 811-815: VIII. For the Consecration of Virgins and Religious Profession | 811: 1) Gen 12:1-4a 2) 1 Sam 3:1-10 3) 1 Kgs 19:4-9a, 11-15a 4) 1 Kgs 19:16b, 19-21 5) Cant 2:8-14 6) Cant 8:6-7 7) Isa 44:1-5 8) Isa 61:9-11 9) Jer 31:31-37 10) Hos 2:16, 21-2
+- **2002USL-Masses-Various**: 862-866: 9. For the Laity | 862: 1) Ezek 36:24-28 2) Joel 3:1a-5 | 863: 1) Acts 2:1-11 2) Rom 6:2-4, 12-14 3) Rom 8:31b-39 4) Rom 12:1-13 5) 1 Cor 12:3b-7, 12-13 6) Eph 1:3-14 7) Eph 4:1-6 8) 1 Pet 2:4-10 | 864: 1) Ps 85:2-4 2) Ps 100:2, 3, 4, 5 3) P
+- **2002USL-Masses-Various**: 882-886: 13. For the Country or a City or For Those Who Serve in Public Office or For the Congress or For the President or For the Progress of Peoples | 882: 1) Gen 1:26—2:3 2) Gen 2:4b-9, 15 3) Gen 4:3-10 4) Num 6:22-27 5) 1 Kgs 3:11-14 6) Esth 4:17
+- **2002USL-Masses-Various**: 907-911: 18. For the Blessing of Human Labor | 907: 1) Gen 1:26—2:3 2) Gen 2:4b-9, 15 | 908: 1) 1 Thess 4:1b-2, 9-12 2) 2 Thess 3:6-12, 16 | 909: 1) Ps 90:2, 3-4, 12-13, 14+16 2) Ps 127:1, 2 | 910: 1) Ps 68:20 2) Matt 11:28 | 911: 1) Matt 6:31-34 2) 
+- **2002USL-Masses-Various**: 922-926: 21. In Time of Famine, or For Those Who Suffer from Famine | 922: 1) Deut 24:17-22 2) Job 31:16-20, 24-25, 31-32 3) Isa 58:6-11 | 923: 1) Acts 11:27-30 2) 2 Cor 8:1-5, 9-15 3) 2 Cor 9:6-15 | 924: 1) Ps 22:23-24, 26-27, 28+31-32 2) Ps 107:2-3
+- **2002USL-Masses-Various**: 927-931: 22. For Refugees and Exiles | 927: 1) Deut 10:17-19 2) Deut 24:17-22 | 928: 1) Rom 12:9-16b 2) Heb 11:13-16 3) Heb 13:1-3, 14-16 | 929: 1) Tob 13:1-2, 3-4, 6c, 6d, 6e 2) Ps 107:33-34, 35-36, 41-42 3) Ps 121:1-2, 3-4, 5-6, 7-8 | 930: 1) 2 Cor
+- **2002USL-Masses-Various**: 932: 23. For Those Held Captive | x | x | x | x | 932: 1) Matt 25:31-46
+- **2002USL-Masses-Various**: 963-967: 31. For the Grace of a Happy Death | 963: Isa 25:6-10a | 964: Rom 14:7-9, 10c-12 | 965: Ps 31:2+6, 8bc-9, 15-16, 17+25 | 966: 1) Matt 24:42a, 44 2) Luke 21:36 3) John 13:1 4) Rev 2:10c | 967: 1) Matt 25:1-13 2) Luke 12:35-40 3) Luke 21:34-36
+- **2002USL-Sanctoral**: 529A | Feb. 8 | St. Josephine Bakhita, virgin (also “International Day of Prayer and Awareness Against Human Trafficking”) | . | Common of Virgins | 1 Cor 7:25-35 (#734.1) | Ps 45:11-12, 14-15, 16-17 (#733.1) | x | (non-biblical, #735.2) | Matt 25:1-
+- **2002USL-Sanctoral**: 539 | March 8 | St. John of God, religious | . | Common of Holy Men and Women: For Religious, or For Those Who Work for the Underprivileged | 1 John 3:14-18 (#740.16) | Ps 112:1bc-2, 3-4, 5-7a, 7b-8, 9 (#739.7) | x | John 13:34 (#741.10) | Matt 25:31
+- **2002USL-Sanctoral**: 594 | July 4 ( USA July 5 ) | St. Elizabeth of Portugal | . | Common of Holy Men and Women: For Those Who Work for the Underprivileged | 1 John 3:14-18 (#740.16) | Ps 112:1-2, 3-4, 5-6, 7-8, 9 (#739.7) | x | John 13:34 (#741.10) | Matt 25:31-46 or 25
+- **2002USL-Sanctoral**: 617A | Aug. 9 | St. Teresa Benedicta of the Cross, virgin and martyr | . | Common of Martyrs, or Common of Virgins | Hos 2:16b, 17b, 21-22 (#731.2) | Ps 45:11-12, 14-15, 16-17 (#733.1) | x | (non-biblical, #735.3) | Matt 25:1-13 (#736.2)
+- **2002USL-Sanctoral**: 623 | Aug. 16 +Aug. 18 - SJ | St. Stephen of Hungary | . | Common of Holy Men and Women | Deut 6:3-9 (#737.3) | Ps 112:1bc-2, 3-4, 5-6, 7-8, 9 (#739.7) | x | John 14:23 (#741.11) | Matt 25:14-30 or 25:14-23 (#742.12)
+- **2002USL-Sanctoral**: 635A | Sept. 5 (new, as of 12/24/2024) | St. Teresa of Calcutta, virgin | . | Common of Virgins, or Common of Holy Men and Women: For Those Who Work for the Underprivileged | Isa 58:6-11 (#737.15) | Ps 34:2-3, 4-5, 6-7, 8-9, 10-11 (#739.5) | x | cf. 
+- **2002USL-Sanctoral**: 636A | Sept. 9 +Sept. 10 - SJ | St. Peter Claver, priest and religious | Univ. Opt. / USA Mem. | Common of Pastors: For Missionaries | Isa 58:6-11 (#737.15) | Ps 1:1-2, 3, 4+6 (#739.1) | x | John 13:34 (#741.10) | Matt 25:31-40 (#742.13)
+- **2002USL-Sanctoral**: 641A | Sept. 17 | St. Hildegard of Bingen, virgin and doctor of the Church | . | Common of Virgins, or Common of Holy Men and Women: For Religious | Cant 8:6-7 (#731.1) | Ps 45:11-12, 14-15, 16-17 (#733.1) | x | Matt 5:8 (#741.3) | Matt 25:1-13 (#742
+- **2002USL-Sanctoral**: 673 | Nov. 11 | St. Martin of Tours, bishop | Mem. | Common of Pastors, or Common of Holy Men and Women: For Religious | Isa 61:1-3a (#719.6) | Ps 89:2-3, 4-5, 21-22, 25+27 (#721.4) | x | John 13:34 (#741.10) | Matt 25:31-40 (#742.13)
+- **2002USL-Sanctoral**: 681 | Nov. 22 | St. Cecilia, virgin and martyr | Mem. | Common of Martyrs, or Common of Virgins | Hos 2:16b, 17b, 21-22 (#731.2) | Ps 45:11-12, 14-15, 16-17 (#733.1) | x | (non-biblical, #735.2) | Matt 25:1-13 (#736.2)
+- **2002USL-Sanctoral**: 686 | Dec. 4 | St. John of Damascus, priest, religious, doctor of the Church | . | Common of Pastors, or Common of Doctors of the Church | 2 Tim 1:13-14; 2:1-3 (#722.11) | Ps 19:8, 9, 10, 11 (#727.1) | x | John 14:23 (#741.11) | Matt 25:14-30 (#742.1
+- (mais 1)

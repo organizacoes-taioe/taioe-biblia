@@ -1,0 +1,64 @@
+# Pistas (mod-papas)
+
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Mt 18, 3-4), só cita — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- Evangelium Vitae (25 de março de 1995) (Mt 18, 5), só cita — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- 6 settembre 1989 (Mt 18, 8-9), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890906.html
+- Pastores Dabo Vobis (25 de março de 1992) (Mt 18, 12-14), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_25031992_pastores-dabo-vobis.html
+- Reconciliatio et Paenitentia (2 de dezembro de 1984) (Mt 18, 21 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html
+- Reconciliatio et Paenitentia (2 de dezembro de 1984) (Mt 18, 12 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html
+- Audiência Geral de 30 de janeiro de 2013: «Creio em Deus Pai Todo-Poderoso» (Mt 18, 19), só cita — http://www.vatican.va/content/benedict-xvi/pt/audiences/2013/documents/hf_ben-xvi_aud_20130130.html
+- Verbum Domini: Exortação Apostólica Pós-Sinodal sobre a Palavra de Deus na vida e na missão da Igreja (30 de setembro de 2010) (Mt 18, 20), só cita — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20100930_verbum-domini.html
+- Verbum Domini: Exortação Apostólica Pós-Sinodal sobre a Palavra de Deus na vida e na missão da Igreja (30 de setembro de 2010) (Mt 18, 20), só cita — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20100930_verbum-domini.html
+- 18 marzo 1987 (Mt 18, 3), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870318.html
+- 20 gennaio 1988 (Mt 18, 20), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880120.html
+- Sacrosanctum Concilium (Mt. 18,20), só cita — cache/levitico/modernos/papas/vat2-sc.html
+- Familiaris Consortio (22 de novembro de 1981) (Mt. 18, 19 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_19811122_familiaris-consortio.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Mt 18,22), só cita — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Lumen gentium (Mt 18,18), só cita — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Mt 18,18), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Messaggio di Benedetto XVI per la Quaresima 2012 (Mt 18,15), só cita — http://www.vatican.va/content/benedict-xvi/it/messages/lent/documents/hf_ben-xvi_mes_20111103_lent-2012.html
+- 25 febbraio 2004: Mercoledì delle Ceneri - Basilica Vaticana (Mt 18,5), só cita — http://www.vatican.va/content/john-paul-ii/it/homilies/2004/documents/hf_jp-ii_hom_20040225_ash-wednesday.html
+- Santa Messa del Crisma (28 marzo 2024) (Mt 18,3), só cita — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20240328-omelia-crisma.html
+- Udienza Generale dell'8 aprile 2015: La Famiglia - 9. I Bambini (II) (Mt 18,10), só cita — https://www.vatican.va/content/francesco/it/audiences/2015/documents/papa-francesco_20150408_udienza-generale.html
+- Viaggio Apostolico in Georgia e Azerbaijan: Santa Messa nello stadio M. Meskhi (Tbilisi, 1 ottobre 2016) (Mt 18,3-4), só cita — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20161001_omelia-georgia.html
+- Pellegrinaggio Ecumenico a Ginevra: Santa Messa nel Palexpo (21 giugno 2018) (Mt 18,35), só cita — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180621_omelia-pellegrinaggio-ginevra.html
+- Udienza Generale del 20 maggio 2026 - I Documenti del Concilio Vaticano II. III. Costituzione Sacrosanctum Concilium. 1. La liturgia nel mistero della Chiesa (Mt 18,20), só cita — http://www.vatican.va/content/leo-xiv/it/audiences/2026/documents/20260520-udienza-generale.html
+- Santa Messa e Processione mariana sul Lago (Castel Gandolfo, 29 agosto 2026) (Mt 18,21-22), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260829-processione-castelgandolfo.html
+- Sacrosanctum Concilium (Mt 18,20), só cita — cache/2corintios/modernos67/vat/sel/vat-ii_const_19631204_sacrosanctum-concilium_lt.html
+- 25 de janeiro de 2006, Conclusão da Semana de Oração pela Unidade dos Cristãos (Mt 18, 20) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2006/documents/hf_ben-xvi_hom_20060125_conversion-st-paul.html
+- 25 de janeiro de 2008, Festa da Conversão de São Paulo Apóstolo e conclusão da Semana de Oração pela Unidade dos Cristãos (Mt 18, 20) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2008/documents/hf_ben-xvi_hom_20080125_week-prayer.html
+- Novo Millennio Ineunte (6 de janeiro de 2001) (Mt 18,2-4) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/2001/documents/hf_jp-ii_apl_20010106_novo-millennio-ineunte.html
+- 15 giugno 1988 (Mt 18, 12) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880615.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Mt 18, 22) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Mt 18, 15) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Mt 18, 17) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- "Gaudete et exsultate": Exortação Apostólica sobre a chamada à santidade no mundo atual (19 de março de 2018) (Mt 18, 22) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html
+- Misericordiae Vultus - Bula de proclamação do Jubileu Extraordinário da Misericórdia (11 de abril de 2015) (Mt 18, 22) — https://www.vatican.va/content/francesco/pt/bulls/documents/papa-francesco_bolla_20150411_misericordiae-vultus.html
+- Fratelli tutti (3 de outubro de 2020) (Mt 18, 22) — https://www.vatican.va/content/francesco/pt/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html
+- Lumen gentium (Mt. 18,18) — cache/eclesiastico/modernos/papas/lumen.html
+- Reconciliatio et Paenitentia (2 dicembre 1984) (Mt 18,18) — http://www.vatican.va/content/john-paul-ii/it/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html
+- Dives in Misericordia (30 novembre 1980) (Mt 18, 23-35) — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_30111980_dives-in-misericordia.html
+- Quaresima 1988 (Mt 18,2) — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_09021988_lent-1988.html
+- Quaresima 2004 (Mt 18,5) — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_20040129_lent-2004.html
+- Quaresima 2004 (Mt 18,5) — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_20040129_lent-2004.html
+- Quaresima 2004 (Mt 18,3) — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_20040129_lent-2004.html
+- Quaresima 2004 (Mt 18,5) — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_20040129_lent-2004.html
+- Presentazione del Signore – Santa Messa - XXX Giornata mondiale della Vita Consacrata (2 febbraio 2026) (Mt 18,10) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260202-presentazione-delsignore.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Mt 18,15) — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Udienza Generale del 22 gennaio 2014 (Mt 18,20) — https://www.vatican.va/content/francesco/it/audiences/2014/documents/papa-francesco_20140122_udienza-generale.html
+- Udienza Generale del 22 gennaio 2014 (Mt 18,20) — https://www.vatican.va/content/francesco/it/audiences/2014/documents/papa-francesco_20140122_udienza-generale.html
+- Udienza Generale del 18 marzo 2015: La Famiglia - 8. I Bambini (I) (Mt 18,10) — https://www.vatican.va/content/francesco/it/audiences/2015/documents/papa-francesco_20150318_udienza-generale.html
+- Udienza Generale del 18 marzo 2015: La Famiglia - 8. I Bambini (I) (Mt 18,3) — https://www.vatican.va/content/francesco/it/audiences/2015/documents/papa-francesco_20150318_udienza-generale.html
+- Udienza Generale del 24 giugno 2015: La Famiglia - 20. Ferite (I) (Mt 18,6) — https://www.vatican.va/content/francesco/it/audiences/2015/documents/papa-francesco_20150624_udienza-generale.html
+- Udienza Generale del 14 ottobre 2015: La Famiglia 29. - Promesse ai Bambini (Mt 18,10) — https://www.vatican.va/content/francesco/it/audiences/2015/documents/papa-francesco_20151014_udienza-generale.html
+- Udienza Generale del 14 settembre 2016: 29. Imparate da me (cfr Mt 11,28-30) (Mt 18,6) — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20160914_udienza-generale.html
+- Udienza Generale del 19 febbraio 2020 - Catechesi sulle Beatitudini: 4. Beati i miti (Mt 18,15) — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200219_udienza-generale.html
+- Udienza Generale dell'8 gennaio 2025 - Catechesi. I più amati dal Padre. 1 (Mt 18,3) — https://www.vatican.va/content/francesco/it/audiences/2025/documents/20250108-udienza-generale.html
+- Santa Messa nella Cappella della Casa Santa Marta con alcune vittime di abusi sessuali da parte di esponenti del clero (7 luglio 2014) (Mt 18,6) — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20140707_omelia-vittime-abusi.html
+- Santa Messa per la Pace e la Riconciliazione nella Cattedrale di Myeong-dong (Seoul, 18 agosto 2014) (Mt 18,19-20) — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20140818_corea-omelia-pace-riconciliazione.html
+- Santa Messa per la Pace e la Riconciliazione nella Cattedrale di Myeong-dong (Seoul, 18 agosto 2014) (Mt 18,21-22) — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20140818_corea-omelia-pace-riconciliazione.html
+- Viaggio Apostolico in Georgia e Azerbaijan: Santa Messa nello stadio M. Meskhi (Tbilisi, 1 ottobre 2016) (Mt 18,4) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20161001_omelia-georgia.html
+- Incontro con la comunità Anglicana nella Chiesa “All Saints'” in via del Babuino (26 febbraio 2017) (Mt 18,20) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170226_omelia-visita-allsaints.html
+- Viaggio Apostolico in Colombia: Santa Messa (Area portuale del Contecar, Cartagena de Indias - 10 settembre 2017) (Mt 18,16) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170910_omelia-viaggioapostolico-colombiacartagena.html
+- Celebrazione eucaristica per l’inaugurazione della XVI Assemblea Generale Ordinaria del Sinodo (2 ottobre 2024) (Mt 18,1-5) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20241002-omelia-angeli-custodi.html
+- Celebrazione eucaristica per l’inaugurazione della XVI Assemblea Generale Ordinaria del Sinodo (2 ottobre 2024) (Mt 18,10) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20241002-omelia-angeli-custodi.html

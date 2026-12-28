@@ -1,0 +1,25 @@
+# Pistas (mod-catecismo)
+
+- Catecismo n.º 90 cita Mt 28, 1. — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p3s2cap1_2083-2195_po.html
+- Catecismo n.º 108 cita Mt 28, 19 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 182 cita Mt 28, 19-20 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 189 cita Mt 28, 19 — https://www.vatican.va/archive/cathechism_po/index_new/p1s2_185-197_po.html
+- Catecismo n.º 227 cita Mt 28, 20. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 232 cita Mt 28, 19 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p1s2c1_198-421_po.html
+- Catecismo n.º 265 cita Mt 28, 19 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p1s2c1_198-421_po.html
+- Catecismo n.º 316 cita Mt 28, 19. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 369 cita Mt 28, 16-20 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 377 cita Mt 28, 20. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 500 cita Mt 28, 1 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 544 cita Mt 28, 11-15. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 552 cita Mt 28, 9-10 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 568 cita Mt 28, 9.16-17 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 579 cita Mt 28, 6 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 644 cita Mt 28, 17 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 654 cita Mt 28, 10 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 849 cita Mt 28, 19-20 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 1122 cita Mt 28, 19 — https://www.vatican.va/archive/cathechism_po/index_new/p2s1cap1_1076-1134_po.html
+- Catecismo n.º 1223 cita Mt 28, 19-20 — https://www.vatican.va/archive/cathechism_po/index_new/p2s2cap1_1210-1419_po.html
+- Catecismo n.º 1276 cita Mt 28, 19-20 — https://www.vatican.va/archive/cathechism_po/index_new/p2s2cap1_1210-1419_po.html
+- Catecismo n.º 2156 cita Mt 28, 19 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p3s2cap1_2083-2195_po.html
+- Catecismo n.º 2743 cita Mt 28, 20 — https://www.vatican.va/archive/cathechism_po/index_new/p4s1cap3_2697-2758_po.html

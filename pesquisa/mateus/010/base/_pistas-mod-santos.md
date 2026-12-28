@@ -1,0 +1,27 @@
+# Pistas (mod-santos)
+
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 9: «Matt.,x, 22» — https://archive.org/details/oeuvresdesaintfr09fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 1: «Mat. X. 5» — https://archive.org/details/oeuvresdesaintfr01fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 1: «Mat. X» — https://archive.org/details/oeuvresdesaintfr01fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 10: «Matt., x» — https://archive.org/details/oeuvresdesaintfr10fran
+- São Francisco de Sales (1567–1622): mais 28 trecho(s) sobre Mt 10 fora do teto.
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 1: «Matth. X» — https://archive.org/details/obrascue01luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 13: «Matth. 10» — https://archive.org/details/obrascue13luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 13: «Mat. 10» — https://archive.org/details/obrascue13luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 7: «Matth. 10» — https://archive.org/details/obrascue07luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado): mais 1 trecho(s) sobre Mt 10 fora do teto.
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 6: «Matt., x, 6» — https://archive.org/details/uvresoratoiresd06boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 6: «Matth., x, 37» — https://archive.org/details/uvresoratoiresd06boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 1: «Matth., x. 35» — https://archive.org/details/uvresoratoiresd01boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 1: «Matt., x. 34» — https://archive.org/details/uvresoratoiresd01boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo): mais 5 trecho(s) sobre Mt 10 fora do teto.
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Matth. x» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Mat. X, 41» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Matth. x» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Mat. X, 13» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621): mais 6 trecho(s) sobre Mt 10 fora do teto.
+- São John Henry Newman (1801–1890), parochial volume2 sermon8: «Matt. x. 34» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), parochial volume3 sermon17: «Matt. x. 16» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), parochial volume4 sermon10: «Matt. x. 41» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), parochial volume5 sermon18: «Matt. x. 16» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890): mais 4 trecho(s) sobre Mt 10 fora do teto.

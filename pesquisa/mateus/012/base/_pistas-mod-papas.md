@@ -1,0 +1,40 @@
+# Pistas (mod-papas)
+
+- Reconciliatio et Paenitentia (2 de dezembro de 1984) (Mt 12, 49 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html
+- Reconciliatio et Paenitentia (2 de dezembro de 1984) (Mt 12, 20 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html
+- 25 febbraio 1987 (Mt 12, 15-21), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870225.html
+- 4 marzo 1987 (Mt 12, 23), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870304.html
+- 1° giugno 1988 (Mt 12, 41), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880601.html
+- 24 agosto 1988 (Mt 12, 50), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880824.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Mt 12, 34), só cita — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Mt 12,34), só cita — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Lumen gentium (Mt 12,28), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Udienza Generale del 14 dicembre 2022 - Catechesi sul Discernimento. 12. La vigilanza (Mt 12,44), só cita — https://www.vatican.va/content/francesco/it/audiences/2022/documents/20221214-udienza-generale.html
+- Santa Messa con i Nuovi Cardinali e il Collegio Cardinalizio (15 febbraio 2015) (Mt 12,7), só cita — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150215_omelia-nuovi-cardinali.html
+- Ecclesiam Suam (6 agosto 1964) (Mt 12,38 [nota]), só cita — http://www.vatican.va/content/paul-vi/it/encyclicals/documents/hf_p-vi_enc_06081964_ecclesiam.html
+- Dignitatis Humanae (Mt 12,20), só cita — cache/2corintios/modernos67/vat/sel/vat-ii_decl_19651207_dignitatis-humanae_lt.html
+- 5 agosto 1987 (Mt 12, 18) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870805.html
+- 14 ottobre 1987 (Mt 12, 6) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871014.html
+- 2 dicembre 1987 (Mt 12, 28) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871202.html
+- 13 gennaio 1988 (Mt 12, 40) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880113.html
+- 4 maggio 1988 (Mt 12, 42) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880504.html
+- 3 agosto 1988 (Mt 12, 28) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880803.html
+- 28 settembre 1988 (Mt 12, 8) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880928.html
+- 11 gennaio 1989 (Mt 12, 40) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890111.html
+- 1º febbraio 1989 (Mt 12, 40) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890201.html
+- 21 febbraio 1990 (Mt 12, 28) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900221.html
+- 25 luglio 1990 (Mt 12, 32) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900725.html
+- 19 settembre 1990 (Mt 12, 28) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900919.html
+- 31 ottobre 1990 (Mt 12, 28) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19901031.html
+- 31 ottobre 1990 (Mt 12, 31) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19901031.html
+- 22 maggio 1991 (Mt 12, 30) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910522.html
+- Angelus, 8 de junho de 2008 (Mt 12, 1-8) — http://www.vatican.va/content/benedict-xvi/pt/angelus/2008/documents/hf_ben-xvi_ang_20080608.html
+- Reconciliatio et Paenitentia (2 de dezembro de 1984) (Mt 12, 31 [nota]) — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html
+- Lumen gentium (Mt 12,28) — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Mt. 12,28) — cache/eclesiastico/modernos/papas/lumen.html
+- Reconciliatio et Paenitentia (2 dicembre 1984) (Mt 12,31) — http://www.vatican.va/content/john-paul-ii/it/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html
+- Redemptoris Missio (7 dicembre 1990) (Mt 12,28) — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Compagnia dei Carabinieri di Castel Gandolfo: Celebrazione della Santa Messa (15 luglio 2025) (Mt 12,50) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250715-omelia-carabinieri.html
+- Udienza Generale del 25 aprile 2018: Catechesi sul Battesimo: 3. La forza di vincere il male (Mt 12,28) — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20180425_udienza-generale.html
+- Udienza Generale del 25 settembre 2024 - Ciclo di Catechesi. Lo Spirito e la Sposa. Lo Spirito Santo guida il popolo di Dio incontro a Gesù nostra speranza. 7. Gesù fu condotto dallo Spirito nel deserto. Lo Spirito Santo nostro alleato nella lotta contro lo spirito del male (Mt 12,27) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20240925-udienza-generale.html
+- Viaggio Apostolico in Thailandia: Santa Messa nello Stadio Nazionale (Bangkok, 21 novembre 2019) (Mt 12,48) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20191121_messa-thailandia-omelia.html

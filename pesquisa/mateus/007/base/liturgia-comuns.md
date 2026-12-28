@@ -1,0 +1,24 @@
+# Liturgia: Mateus 7 nos comuns, santos, defuntos e rituais
+- Autor: Liturgia da Igreja
+- Obra: Lecionário (comuns, defuntos, santoral, rituais, votivas)
+- Passagem: Mt 7; 12 indicação(ões)
+- Edição: tabelas de Felix Just, S.J.
+- Fonte: https://catholic-resources.org/Lectionary/ (tabelas 2002USL)
+- Cobre: indicações de uso
+- Oriental: não
+- Língua: en
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/mt-mod-igreja.py
+- Uso: só base litúrgica
+
+- **2002USL-Masses-Commons**: 701-706: Common of the Anniversary of the Dedication of a Church | 701: Reading I from the OT 1) 1 Kgs 8:22-23, 27-30 2) 2 Chron 5:6-10, 13—6:2 3) Isa 56:1, 6-7 4) Ezek 43:1-2, 4-7a 5) Ezek 47:1-2, 8-9, 12 702: Reading I from the NT during Easter 1) 
+- **2002USL-Masses-Commons**: 725-730: Common of Doctors of the Church | 725: Reading I from the OT 1) 1 Kgs 3:11-14 2) Wis 7:7-10, 15-16 3) Sir 15:1-6 4) Sir 39:6-10 726: Reading I from the NT during Easter 1) Acts 2:14a, 22-24, 32-36 2) Acts 13:26-33 | 727: 1) Ps 19:8, 9, 10, 1
+- **2002USL-Masses-Commons**: 737-742: Common of Holy Men and Women | 737: Reading I from the OT 1) Gen 12:1-4a 2) Lev 19:1-2, 17-18 3) Deut 6:3-9 4) Deut 10:8-9 5) 1 Kgs 19:4-9a, 11-15a 6) 1 Kgs 19:16b, 19-21 7) Tob 8:4b-8 (Vulg. 8:5-7) 8) Tob 12:6-14a (Vulg. 12:6-13) 9) Jdt 8:2
+- **2002USL-Masses-Marriage**: #801: 1) Gen 1:26-28, 31a 2) Gen 2:18-24 3) Gen 24:48-51, 58-67 4) Tob 7:6-14 5) Tob 8:4b-8 6) Prov 31:10-13, 19-20, 30-31 7) Cant 2:8-10, 14, 16a; 8:6-7a 8) Sir 26:1-4, 13-16 9) Jer 31:31-32a, 33-34a | #802: 1) Rom 8:31b-35, 37-39 2) Rom 12:1-2, 9-1
+- **2002USL-Masses-Rituals**: 801-805: VI. For the Conferral of the Sacrament of Marriage [See also the webpage with Readings for Weddings ] | 801: 1) Gen 1:26-28, 31a 2) Gen 2:18-24 3) Gen 24:48-51, 58-67 4) Tob 7:6-14 5) Tob 8:4b-8 6) Prov 31:10-13, 19-20, 30-31 7) Cant 2:8-10,
+- **2002USL-Masses-Various**: 938-942: 25. In Time of Earthquake, or For Rain, or For Good Weather, or To Avert Storms, or For Any Need | 938: 1) Esth 4:17b-17e, 17i-17l 2) Lam 3:17-26 3) Dan 3:25, 34-43 | 939: 1) Rom 8:18-30 2) Rom 8:31b-39 3) Jas 1:2-4, 12 4) Rev 21:1-5a, 6b-7 
+- **2002USL-Masses-Various**: 943-947: 26. In Thanksgiving to God | 943: 1) 1 Kgs 8:55-61 2) Sir 50:22-24 3) Isa 63:7-9 4) Zeph 3:14-15 | 944: 1) 1 Cor 1:3-9 2) Eph 1:3-14 3) Col 3:12-17 | 945: 1) 1 Chron 29:10bc, 11, 12 2) Ps 113:1-2, 3-4, 5-6, 7-8 3) Ps 138:1-2a, 2bc-3, 4-5 4) 
+- **2002USL-Sanctoral**: 536B | Feb. 27 | St. Gregory of Narek, abbot and doctor of the Church | . | Common of Doctors of the Church, or Common of Holy Men and Women: For Religious | Wis 7:7-10, 15-16 (#725.2) | Ps 37:3-4, 5-6, 30-31 (#727.2) | x | John 6:63c, 68c (#729.3) |
+- **2002USL-Sanctoral**: 552 | April 21 +April 22 - SJ | St. Anselm, bishop and doctor of the Church | . | Common of Pastors, or Common of Doctors of the Church | Eph 3:14-19 (#740.7) | Ps 34:2-3, 4-5, 6-7, 8-9, 10-11 (#739.5) | x | John 6:63c, 68c (#729.3) | Matt 7:21-29 (#
+- **2002USL-Sanctoral**: 567 | May 25 | St. Bede the Venerable, priest and doctor of the Church | . | Common of Pastors, or Common of Doctors of the Church | 1 Cor 2:10b-16 (#728.3) | Ps 119:9, 10, 11, 12, 13, 14 (#727.3) | x | John 6:63c, 68c (#729.3) | Matt 7:21-29 (#730.2
+- **2002USL-Sanctoral**: 598 | July 13 | St. Henry | . | Common of Holy Men and Women | Mic 6:6-8 (#737.17) | Ps 1:1-2, 3, 4+6 (#739.1) | x | John 14:23 (#741.11) | Matt 7:21-27 (#742.3)
+- **2002USL-Sanctoral**: 641 | Sept. 17 | St. Robert Bellarmine, bishop and doctor of the Church | . | Common of Pastors, or Common of Doctors of the Church | Wis 7:7-10, 15-16 (#725.2) | Ps 19:8, 9, 10, 11 (#727.1) | x | John 6:63c, 68c (#729.3) | Matt 7:21-29 (#730.2)

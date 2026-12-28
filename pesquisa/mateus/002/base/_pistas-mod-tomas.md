@@ -1,0 +1,6 @@
+# Pistas (mod-tomas)
+
+- Santo Tomás, De malo, q. 4 a. 8 ad 1: Mt 2,20 («…tuor. Primo quidem secundum consuetudinem Scripturae in qua ponitur plurale pro singulari, ut patet Matth. II, 20: mortui sunt qui quaerebant animam pueri; quod dicitur pro solo Herode. Secundo, quia peccatum orig…») — https://www.corpusthomisticum.org/qdm04.html
+- Santo Tomás, I-II q. 82 a. 2 ad 1: Mt 2,? («…ecundum illum morem divinae Scripturae quo frequenter ponitur pluralis numerus pro singulari, sicut Matth. II, defuncti sunt qui quaerebant animam pueri. Vel quia in peccato originali virtualiter praeexistunt …») — https://www.corpusthomisticum.org/sth2075.html
+- Santo Tomás, III q. 35 a. 8 arg. 2: Mt 2,? («…X, quorum sunt promissa. Sed Christus natus est tempore quo rex alienigena dominabatur, sicut patet Matth. II, cum natus esset Iesus in diebus Herodis regis. Ergo videtur quod non fuerit congruo tempore natus.…») — https://www.corpusthomisticum.org/sth4027.html
+- Santo Tomás, III q. 35 a. 7 arg. 2: Mt 2,? («…[48381] IIIª q. 35 a. 7 arg. 2 Praeterea, Matth. II dicitur scriptum esse de Christo quod Nazaraeus vocabitur, quod sumitur ex eo quod scribitur Isaiae…») — https://www.corpusthomisticum.org/sth4027.html

@@ -1,0 +1,26 @@
+# Pistas (mod-papas)
+
+- Giubileo della Misericordia: Giubileo dei carcerati (6 novembre 2016) (Mt 17,20), só cita — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20161106_giubileo-omelia-carcerati.html
+- Udienza Generale del 5 agosto 2020 - Catechesi “Guarire il mondo”: 1. Introduzione (Mt 17, 5), só cita — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200805_udienza-generale.html
+- Udienza Generale del 5 agosto 2020 - Catechesi “Guarire il mondo”: 1. Introduzione (Mt 17, 5), só cita — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200805_udienza-generale.html
+- Visita Pastorale ad Assisi: Santa Messa per i partecipanti all'incontro "Go! Franciscan Youth Meeting" (Basilica di Santa Maria degli Angeli, 6 agosto 2026) (Mt 17,2), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260806-visita-assisi-messa.html
+- Angelus, 20 marzo 2011 (Mt 17,3) — http://www.vatican.va/content/benedict-xvi/it/angelus/2011/documents/hf_ben-xvi_ang_20110320.html
+- Messaggio di Benedetto XVI per la Quaresima 2011 (Mt 17,1) — http://www.vatican.va/content/benedict-xvi/it/messages/lent/documents/hf_ben-xvi_mes_20101104_lent-2011.html
+- Visita pastorale alla Parrocchia “Ascensione di Nostro Signore Gesù Cristo” (1° marzo 2026) (Mt 17,1-9) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260301-visita-pastorale-settore-est.html
+- Visita pastorale alla Parrocchia “Ascensione di Nostro Signore Gesù Cristo” (1° marzo 2026) (Mt 17,2-3) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260301-visita-pastorale-settore-est.html
+- Preghiera del Santo Rosario per invocare il dono della pace (11 aprile 2026) (Mt 17,20) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260411-rosario-pace.html
+- Angelus, 16 marzo 2014 (Mt 17,1) — https://www.vatican.va/content/francesco/it/angelus/2014/documents/papa-francesco_angelus_20140316.html
+- Angelus, 12 marzo 2017 (Mt 17,1-9) — https://www.vatican.va/content/francesco/it/angelus/2017/documents/papa-francesco_angelus_20170312.html
+- Angelus, 8 marzo 2020 (Mt 17,1-9) — https://www.vatican.va/content/francesco/it/angelus/2020/documents/papa-francesco_angelus_20200308.html
+- Angelus, 8 marzo 2020 (Mt 17,7) — https://www.vatican.va/content/francesco/it/angelus/2020/documents/papa-francesco_angelus_20200308.html
+- Udienza Generale del 7 ottobre 2020: Catechesi - 9. La preghiera di Elia (Mt 17,3) — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20201007_udienza-generale.html
+- Visita Pastorale alla Parrocchia romana di Santa Maddalena di Canossa nella Borgata Ottavia (12 marzo 2017) (Mt 17,1-9) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170312_omelia-visita-pastorale-maddalenadicanossa.html
+- Viaggio Apostolico in Portogallo: Santa Messa per la Giornata Mondiale della Gioventù nel “Parque Tejo” (6 agosto 2023) (Mt 17,4) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230806-portogallo-omelia-gmg.html
+- Viaggio Apostolico in Portogallo: Santa Messa per la Giornata Mondiale della Gioventù nel “Parque Tejo” (6 agosto 2023) (Mt 17,2) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230806-portogallo-omelia-gmg.html
+- Viaggio Apostolico in Portogallo: Santa Messa per la Giornata Mondiale della Gioventù nel “Parque Tejo” (6 agosto 2023) (Mt 17,5) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230806-portogallo-omelia-gmg.html
+- Viaggio Apostolico in Portogallo: Santa Messa per la Giornata Mondiale della Gioventù nel “Parque Tejo” (6 agosto 2023) (Mt 17,7) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230806-portogallo-omelia-gmg.html
+- Quaresima 2023: Ascesi quaresimale, itinerario sinodale (Mt 17,1) — https://www.vatican.va/content/francesco/it/messages/lent/documents/20230125-messaggio-quaresima.html
+- Quaresima 2023: Ascesi quaresimale, itinerario sinodale (Mt 17,2) — https://www.vatican.va/content/francesco/it/messages/lent/documents/20230125-messaggio-quaresima.html
+- Quaresima 2023: Ascesi quaresimale, itinerario sinodale (Mt 17,3) — https://www.vatican.va/content/francesco/it/messages/lent/documents/20230125-messaggio-quaresima.html
+- Quaresima 2023: Ascesi quaresimale, itinerario sinodale (Mt 17,5) — https://www.vatican.va/content/francesco/it/messages/lent/documents/20230125-messaggio-quaresima.html
+- Quaresima 2023: Ascesi quaresimale, itinerario sinodale (Mt 17,6-8) — https://www.vatican.va/content/francesco/it/messages/lent/documents/20230125-messaggio-quaresima.html

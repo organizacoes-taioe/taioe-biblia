@@ -1,0 +1,34 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1820 (cc 21385): «Matth. X, 41 (nota de Migne)» (v. 41)
+- Augustinus Hipponensis, Sermones de Sanctis, col. 1452 (cc 7333): «Matth. X, 19» (v. 19)
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1095 (cc 21385): «Matth. X, 25 (nota de Migne)» (v. 25)
+- Santo Agostinho (354–430): mais 67 lugar(es) que citam ou tratam Mt 10, fora do teto.
+- Ambrosius Mediolanensis, De poenitentia, col. 0471B (cc 6975): «Matth. X, 28» (v. 28)
+- Ambrosius Mediolanensis, Epistolarum classis I, col. 1102D (cc 21400): «Matth. X, 19» (v. 19)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1122C (cc 6956): «Matth. X, 33» (v. 33)
+- Santo Ambrósio (c. 340–397): mais 40 lugar(es) que citam ou tratam Mt 10, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0487A (cc 7170): «Matth. X, 28 (nota de Migne)» (v. 28)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0251A (cc 7170): «Matth. X, 34 (nota de Migne)» (v. 34)
+- Hieronymus Stridonensis, Dialogus contra Pelagianos, col. 0548A (cc 7158): «Matth. X, 22» (v. 22)
+- São Jerônimo (c. 347–420), fora do comentário: mais 59 lugar(es) que citam ou tratam Mt 10, fora do teto.
+- Gregorius I, Epistolae, col. 0596D (cc 8064): «Matth. X, 19» (v. 19)
+- Gregorius I, Expositio in psalmos poenitentiales, col. 0575A (cc 8104): «Matth. X, 20» (v. 20)
+- Gregorius I, Homiliae in Ezechielem, col. 0798D (cc 21412): «Matth. X, 20» (v. 20)
+- São Gregório Magno (c. 540–604): mais 25 lugar(es) que citam ou tratam Mt 10, fora do teto.
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0744A (cc 21445): «Matth. X, 19 (nota de Migne)» (v. 19)
+- Cyprianus Carthaginensis, Epistolae 2, col. 0353C (cc 130): «Matth. X, 19» (v. 19)
+- Cyprianus Carthaginensis, Epistolae 2, col. 0247B (cc 130): «Matth. X, 19» (v. 19)
+- São Cipriano de Cartago (m. 258): mais 23 lugar(es) que citam ou tratam Mt 10, fora do teto.
+- Tertullianus, Scorpiace adversus Gnosticos, col. 0139A (cc 77): «Matth., X, 16» (v. 16)
+- Tertullianus, Scorpiace adversus Gnosticos, col. 0142C (cc 77): «Matt., X, 34» (v. 34)
+- Tertullianus, De fuga in persecutione, col. 0110D (cc 70): «Matth. X, 28» (v. 28)
+- Tertuliano (c. 160–c. 225): mais 20 lugar(es) que citam ou tratam Mt 10, fora do teto.
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0871A (cc 11258): «Matth. X, 37» (v. 37)
+- Bernardus Claraevallensis, Epistolae, col. 0191A (cc 21392): «Matth. X, 27 (nota de Migne)» (v. 27)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 1090C (cc 11258): «Matth. X, 27 (nota de Migne)» (v. 27)
+- São Bernardo de Claraval (1090–1153): mais 23 lugar(es) que citam ou tratam Mt 10, fora do teto.
+- Fulgentius Ruspensis, De remissione peccatorum, col. 0545C (cc 7807): «Matth. X, 32» (v. 32)
+- Fulgentius Ruspensis, Libri ad Trasimundum, col. 0225B (cc 7812): «Matth. X, 32» (v. 32)
+- Beda, Super epistolas Catholicas, col. 0123C (cc 8492): «Matth. X (nota de Migne)» (v. 41)
+- Outros Padres latinos (vários): mais 78 lugar(es) que citam ou tratam Mt 10, fora do teto.

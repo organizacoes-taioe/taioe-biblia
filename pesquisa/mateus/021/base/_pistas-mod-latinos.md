@@ -1,0 +1,31 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Sermones de Scripturis, col. 0056 (cc 7334): «Matth. XXI, 43» (v. 43)
+- Augustinus Hipponensis, Epistolae, col. 0597 (cc 7300): «Matth. XXI, 29» (v. 29)
+- Augustinus Hipponensis, Epistolae, col. 0716 (cc 7300): «Matth. XXI, 44» (v. 44)
+- Santo Agostinho (354–430): mais 19 lugar(es) que citam ou tratam Mt 21, fora do teto.
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1137B (cc 6956): «Matth. XXI, 21» (v. 21)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 0963C (cc 6956): «Matth. XXI, 31 (nota de Migne)» (v. 31)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 0944A (cc 6956): «Matth. XXI, 19» (v. 19)
+- Santo Ambrósio (c. 340–397): mais 2 lugar(es) que citam ou tratam Mt 21, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0601A (cc 7170): «Matth. XXI, 41 (nota de Migne)» (v. 41)
+- Hieronymus Stridonensis, Commentaria in Zachariam, col. 1483C (cc 7181): «Mat. XXI» (v. 16)
+- Hieronymus Stridonensis, Commentarius in Ecclesiasten, col. 1058B (cc 7151): «Matt. XXI, 43» (v. 43)
+- São Jerônimo (c. 347–420), fora do comentário: mais 30 lugar(es) que citam ou tratam Mt 21, fora do teto.
+- Gregorius I, Commentarii in librum I Regum, col. 0051A (cc 21352): «Matth. XXI, 34» (v. 34)
+- Gregorius I, Commentarii in librum I Regum, col. 0170C (cc 21352): «Matth. XXI, 44» (v. 44)
+- Gregorius I, Moralia, col. 0538A (cc 21427): «Matth. XXI, 5» (v. 5)
+- São Gregório Magno (c. 540–604): mais 10 lugar(es) que citam ou tratam Mt 21, fora do teto.
+- Cyprianus Carthaginensis, Testimonia ad Quirinum [CSEL], col. 178 (cc 15040): «Matth. 21, 13» (v. 13)
+- Tertullianus, De pudicitia, col. 0992B (cc 74): «Matth., XXI, 43» (v. 43)
+- Tertullianus, De baptismo, col. 1210B (cc 44): «Matth. XXI» (v. 32)
+- Tertullianus, De pudicitia, col. 0980A (cc 74): «Matth. XXI, 13» (v. 13)
+- Tertuliano (c. 160–c. 225): mais 1 lugar(es) que citam ou tratam Mt 21, fora do teto.
+- Bernardus Claraevallensis, In Dominica Palmarum, col. 0258A (cc 11218): «Matth. XXI, 9 (nota de Migne)» (v. 9)
+- Bernardus Claraevallensis, In Dominica Palmarum, col. 0260C (cc 11218): «Matth. XXI, 31 (nota de Migne)» (v. 31)
+- Bernardus Claraevallensis, In circumcisione Domini, col. 0138B (cc 11227): «Matth. XXI, 38 (nota de Migne)» (v. 38)
+- São Bernardo de Claraval (1090–1153): mais 8 lugar(es) que citam ou tratam Mt 21, fora do teto.
+- Gaudentius Brixiensis, Sermones, col. 0884B (cc 7088): «Matth. XXI, 43» (v. 43)
+- Fulgentius Ruspensis, Instrumenta fidei, col. 0763C (cc 7810): «Matth. XXI, 13 (nota de Migne)» (v. 13)
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0136B (cc 21404): «Matth. XXI, 10» (v. 10)
+- Outros Padres latinos (vários): mais 26 lugar(es) que citam ou tratam Mt 21, fora do teto.

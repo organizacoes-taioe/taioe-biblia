@@ -1,0 +1,32 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Contra Faustum Manichaeum, col. 0331 (cc 7432): «Matth. XXII, 31 (nota de Migne)» (v. 31)
+- Augustinus Hipponensis, De civitate Dei, col. 0034 (cc 21364): «Matth. XXII, 39 (nota de Migne)» (v. 39)
+- Augustinus Hipponensis, De civitate Dei, col. 0547 (cc 21364): «Matth. XXII, 43» (v. 43)
+- Santo Agostinho (354–430): mais 67 lugar(es) que citam ou tratam Mt 22, fora do teto.
+- Ambrosius Mediolanensis, Apologia Prophetae David, col. 0879A (cc 6945): «Matth. XXII, 13» (v. 13)
+- Ambrosius Mediolanensis, De Abraham, col. 0490B (cc 6947): «Matth. XXII, 37» (v. 37)
+- Ambrosius Mediolanensis, De benedictionibus patriarcharum, col. 0685C (cc 6952): «Matth. XXII, 17 (nota de Migne)» (v. 17)
+- Santo Ambrósio (c. 340–397): mais 14 lugar(es) que citam ou tratam Mt 22, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0146B (cc 7170): «Matth. XXII, 16 (nota de Migne)» (v. 16)
+- Hieronymus Stridonensis, Apologia adversus libros Rufini, col. 0420B (cc 7150): «Matth. XXII, 29» (v. 29)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0264C (cc 7170): «Matth. XXII» (v. 4)
+- São Jerônimo (c. 347–420), fora do comentário: mais 26 lugar(es) que citam ou tratam Mt 22, fora do teto.
+- Gregorius I, Moralia II, col. 0773C (cc 8054): «Matth. XXII, 37 (nota de Migne)» (v. 37)
+- Gregorius I, Homiliae in Ezechielem, col. 0968D (cc 21412): «Matth. XXII, 37» (v. 37)
+- Gregorius I, Homiliae in Ezechielem, col. 1030C (cc 21412): «Matth. XXII, 30» (v. 30)
+- São Gregório Magno (c. 540–604): mais 8 lugar(es) que citam ou tratam Mt 22, fora do teto.
+- Cyprianus Carthaginensis, Epistola de exhortatione martyrii, col. 0657B (cc 129): «Matth. XXII, 39» (v. 39)
+- Cyprianus Carthaginensis, Epistolae 2, col. 0298C (cc 130): «Matth. XXII, 32» (v. 32)
+- Tertullianus, De idololatria, col. 0683B (cc 46): «Matth., XXII» (v. 17)
+- Tertullianus, Scorpiace adversus Gnosticos, col. 0150B (cc 77): «Matt. XXII, 21» (v. 21)
+- Tertullianus, De idololatria, col. 0690A (cc 46): «Matth., XXII» (v. 37)
+- Tertuliano (c. 160–c. 225): mais 5 lugar(es) que citam ou tratam Mt 22, fora do teto.
+- Bernardus Claraevallensis, De diligendo Deo, col. 0992A (cc 11196): «Matth. XXII, 37 (nota de Migne)» (v. 37)
+- Bernardus Claraevallensis, In vigilia S. Andreae apostoli, col. 0501C (cc 11250): «Matth. XXII, 12 (nota de Migne)» (v. 12)
+- Bernardus Claraevallensis, Parabolae, col. 0767A (cc 11254): «Matth. XXII, 2 (nota de Migne)» (v. 2)
+- São Bernardo de Claraval (1090–1153): mais 10 lugar(es) que citam ou tratam Mt 22, fora do teto.
+- Beda, Allegorica expositio in Parabolas Salomonis, col. 1008B (cc 8458): «Matth. XXII» (v. 21)
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0957D (cc 21404): «Matth. XXII, 37» (v. 37)
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0247D (cc 21404): «Matth. XXII, 16» (v. 16)
+- Outros Padres latinos (vários): mais 45 lugar(es) que citam ou tratam Mt 22, fora do teto.

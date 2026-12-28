@@ -1,0 +1,22 @@
+# Liturgia: Mateus 9 nos comuns, santos, defuntos e rituais
+- Autor: Liturgia da Igreja
+- Obra: Lecionário (comuns, defuntos, santoral, rituais, votivas)
+- Passagem: Mt 9; 10 indicação(ões)
+- Edição: tabelas de Felix Just, S.J.
+- Fonte: https://catholic-resources.org/Lectionary/ (tabelas 2002USL)
+- Cobre: indicações de uso
+- Oriental: não
+- Língua: en
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/mt-mod-igreja.py
+- Uso: só base litúrgica
+
+- **2002USL-Masses-Commons**: 719-724: Common of Pastors | 719: Reading from the OT 1) Exod 32:7-14 2) Deut 10:8-9 3) 1 Sam 16:1b, 6-13a 4) Isa 6:1-8 5) Isa 52:7-10 6) Isa 61:1-3a 7) Jer 1:4-9 8) Ezek 3:17-21 9) Ezek 34:11-16 720: Reading I from the NT during Easter 1) Acts 13:46
+- **2002USL-Masses-Rituals**: 770-774: II. For the Conferral of Holy Orders | 770: 1) Num 3:5-9 2) Num 11:11b-12, 14-17, 24-25a 3) Isa 61:1-3a 4) Jer 1:4-9 | 771: 1) Acts 6:1-7b 2) Acts 8:26-40 3) Acts 10:37-43 4) Acts 20:17-18a, 28-32, 36 5) Rom 12:4-8 6) 2 Cor 4:1-2, 5-7 7) 2 C
+- **2002USL-Masses-Rituals**: 775-779: III. For Admission to Candidacy for the Diaconate and the Priesthood | 775: 1) Deut 1:9-14 2) Sir 39:1b, 5-8 3) Isa 6:1-2a, 3-8 4) Jer 1:4-9 | 776: 1) Acts 14:21-23 2) 1 Cor 9:16-19, 22-23 3) 1 Cor 12:4-11 4) 2 Tim 3:10-12, 14-15 | 777: 1) P
+- **2002USL-Masses-Various**: 857-861: 8. For Vocations to Holy Orders or Religious Life | 857: 1) Gen 12:1-4a 2) Exod 3:1-6, 9-12 3) 1 Sam 3:1-10 4) 1 Kgs 19:16b, 19-21 5) Isa 6:1, 6-8 6) Jer 1:4-9 7) Jer 20:7-9 | 858: 1) 2 Cor 5:14-20 2) Phil 3:8-14 3) Heb 5:1-10 | 859: 1) Ps 1
+- **2002USL-Masses-Various**: 948-952: 27. For the Remission of Sins | 948: 1) Isa 55:6-9 2) Ezek 18:21-23, 30-32 3) Joel 2:12-18 4) Jon 3:1-10 | 949: 1) Rom 6:2-14 2) 1 John 1:5—2:2 | 950: 1) Ps 51:3-4, 5-6a, 12-13, 14+17 2) Ps 103:1-2, 3-4, 8-9, 11-12 3) Ps 130:1-2, 3-4, 5-6a, 
+- **2002USL-Sanctoral**: 544 | March 23 | St. Turibius of Mogrovejo, bishop | . | Common of Pastors | 2 Tim 1:13-14; 2:1-3 (#722.11) | Ps 96:1-2a, 2b-3, 7-8a, 10 (#721.5) | x | John 10:14 (#723.5) | Matt 9:35-38 (#724.1)
+- **2002USL-Sanctoral**: 571 | May 27 | St. Augustine of Canterbury, bishop | . | Common of Pastors: For Missionaries | 1 Thess 2:2b-8 (#722.10) | Ps 96:1-2a, 2b-3, 7-8a, 10 (#721.5) | x | John 10:14 (#723.5) | Matt 9:35-38 (#724.1)
+- **2002USL-Sanctoral**: 612 | Aug. 4 | St. John Mary Vianney, priest | Mem. | Common of Pastors | Ezek 3:17-21 (#719.8) | Ps 117:1bc, 2 (#721.8) | x | Luke 4:18 (#723.4) | Matt 9:35—10:1
+- **2002USL-Sanctoral**: 643 | Sept. 21 | St. Matthew, Apostle and evangelist | Feast | PROPER | Eph 4:1-7, 11-13 | Ps 19:2-3, 4-5 | x | (non-biblical verse) | Matt 9:9-13
+- **2002USL-Sanctoral**: 645 | Sept. 27 | St. Vincent de Paul, priest | Mem. | Common of Pastors: For Missionaries, or Common of Holy Men and Women: For Those Who Work for the Underprivileged | 1 Cor 1:26-31 (#740.2) | Ps 112:1bc-2, 3-4, 5-7a, 7b-8, 9 (#739.7) | x | John 10:

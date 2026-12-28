@@ -1,0 +1,31 @@
+# Pistas (mod-escriva)
+
+- 170 (Mt 11,15) — https://escriva.org/es/amigos-de-dios/170/
+- 67 (Mt 11,18,19) — https://escriva.org/es/es-cristo-que-pasa/67/
+- 176 (Mt 11,18) — https://escriva.org/es/amigos-de-dios/176/
+- 87 (Mt 11,25) — https://escriva.org/es/amigos-de-dios/87/
+- 94 (Mt 11,25) — https://escriva.org/es/en-dialogo-con-el-se%C3%B1or/94/
+- 48 (Mt 11,25) — https://escriva.org/es/cartas-2/79/
+- 56 (Mt 11,27) — https://escriva.org/es/en-dialogo-con-el-se%C3%B1or/56/
+- 867 (Mt 11,28) — https://escriva.org/es/forja/867/
+- 18 (Mt 11,28,29,30) — https://escriva.org/es/es-cristo-que-pasa/18/
+- 176 (Mt 11,28,29,30) — https://escriva.org/es/es-cristo-que-pasa/176/
+- 184 (Mt 11,28,29,30) — https://escriva.org/es/es-cristo-que-pasa/184/
+- 131 (Mt 11,28) — https://escriva.org/es/amigos-de-dios/131/
+- 607 (Mt 11,29) — https://escriva.org/es/camino/607/
+- 261 (Mt 11,29) — https://escriva.org/es/surco/261/
+- Presentación (Mt 11,29) — https://escriva.org/es/amigos-de-dios/intro/presentacion/
+- 28 (Mt 11,29,30) — https://escriva.org/es/amigos-de-dios/28/
+- 31 (Mt 11,29,30) — https://escriva.org/es/amigos-de-dios/31/
+- 97 (Mt 11,29,30) — https://escriva.org/es/amigos-de-dios/97/
+- 128 (Mt 11,29,30) — https://escriva.org/es/amigos-de-dios/128/
+- 175 (Mt 11,29,30) — https://escriva.org/es/amigos-de-dios/175/
+- 224 (Mt 11,29,30) — https://escriva.org/es/amigos-de-dios/224/
+- 247 (Mt 11,29,30) — https://escriva.org/es/amigos-de-dios/247/
+- 9 (Mt 11,29) — https://escriva.org/es/en-dialogo-con-el-se%C3%B1or/9/
+- 71 (Mt 11,29) — https://escriva.org/es/cartas-1/157/
+- 758 (Mt 11,30) — https://escriva.org/es/camino/758/
+- 198 (Mt 11,30) — https://escriva.org/es/surco/198/
+- 26 (Mt 11,30) — https://escriva.org/es/amigos-de-dios/26/
+- 97 (Mt 11,30) — https://escriva.org/es/conversaciones/97/
+- II Estación: Jesús carga con la cruz (Mt 11,30) — https://escriva.org/es/via-crucis/2/

@@ -1,0 +1,8 @@
+# Pistas (mod-tomas)
+
+- Santo Tomás, De malo, q. 2 a. 9 ad 3: Mt 13,30 («…t est aliquid in quo differunt, secundum quod quidam magis torquentur quam alii; et quantum ad hoc, Matth. XIII, 30, dicuntur colligari sicut zizaniorum fasciculi ad comburendum.…») — https://www.corpusthomisticum.org/qdm02.html
+- Santo Tomás, II-II q. 188 a. 7 co.: Mt 13,? («…nt praecipue tria. Quorum primum est sollicitudo, quam secum divitiae afferunt. Unde dominus dicit, Matth. XIII, qui autem est seminatus in spinis, hic est qui verbum audit, et sollicitudo saeculi istius et fall…») — https://www.corpusthomisticum.org/sth3183.html
+- Santo Tomás, Contra Gentiles, lib. 3 cap. 130 n. 4: Mt 13,? («… dederit homo omnem substantiam domus suae ad mercandam dilectionem, quasi nihil computabit eam. Et Matth. 13-45 simile est regnum caelorum homini negotiatori quaerenti bonas margaritas: inventa autem una pret…») — https://www.corpusthomisticum.org/scg3111.html
+- Santo Tomás, II-II q. 10 a. 8 arg. 1: Mt 13,? («…d octavum sic proceditur. Videtur quod infideles nullo modo compellendi sint ad fidem. Dicitur enim Matth. XIII quod servi patrisfamilias in cuius agro erant zizania seminata quaesierunt ab eo, vis imus et colli…») — https://www.corpusthomisticum.org/sth3001.html
+- Santo Tomás, II-II q. 186 a. 3 ad 4: Mt 13,? («… sunt perfectionem caritatis impedire, principaliter alliciendo animum et distrahendo unde dicitur, Matth. XIII, quod sollicitudo saeculi et fallacia divitiarum suffocat verbum Dei; quia, ut Gregorius dicit, dum…») — https://www.corpusthomisticum.org/sth3183.html
+- Santo Tomás: mais 18 lugar(es) citam Mt 13,?.

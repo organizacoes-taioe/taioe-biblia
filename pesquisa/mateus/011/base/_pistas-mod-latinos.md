@@ -1,0 +1,32 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1479 (cc 21385): «Matth. XI, 28» (v. 28)
+- Augustinus Hipponensis, Quaestiones in Heptateuchum, col. 0802 (cc 7312): «Matth. XI, 10 (nota de Migne)» (v. 10)
+- Augustinus Hipponensis, Expositio Epistolae ad Galatas, col. 2114 (cc 7319): «Matth. XI, 29 (nota de Migne)» (v. 29)
+- Santo Agostinho (354–430): mais 47 lugar(es) que citam ou tratam Mt 11, fora do teto.
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1155C (cc 6956): «Matth. XI, 28» (v. 28)
+- Ambrosius Mediolanensis, De obitu Valentiniani consolatio, col. 1361D (cc 6973): «Matth. XI, 28» (v. 28)
+- Ambrosius Mediolanensis, Epistolarum classis I, col. 1009B (cc 21400): «Matth. XI, 28 (nota de Migne)» (v. 28)
+- Santo Ambrósio (c. 340–397): mais 43 lugar(es) que citam ou tratam Mt 11, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Osee, col. 0934D (cc 21350): «Matth. XI, 28» (v. 28)
+- Hieronymus Stridonensis, Commentaria in Sophoniam, col. 1358B (cc 7180): «Matth. XI, 29» (v. 29)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0574B (cc 7170): «Matth. XI, 28» (v. 28)
+- São Jerônimo (c. 347–420), fora do comentário: mais 42 lugar(es) que citam ou tratam Mt 11, fora do teto.
+- Gregorius I, Moralia, col. 0673A (cc 21427): «Matth. XI, 28 (nota de Migne)» (v. 28)
+- Gregorius I, Moralia II, col. 0342B (cc 8054): «Matth. XI, 25 (nota de Migne)» (v. 25)
+- Gregorius I, Epistolae, col. 1157A (cc 8064): «Matth XI, 7 (nota de Migne)» (v. 7)
+- São Gregório Magno (c. 540–604): mais 19 lugar(es) que citam ou tratam Mt 11, fora do teto.
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0780A (cc 21445): «Matth. XI, 8 (nota de Migne)» (v. 8)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0686B (cc 21445): «Matth. XI, 28» (v. 28)
+- Tertullianus, De anima, col. 0711A (cc 66): «Matt. XI (nota de Migne)» (v. 14)
+- Tertullianus, Adversus Judaeos, col. 0612A (cc 62): «Matth, XI, 13» (v. 13)
+- Tertullianus, De idololatria, col. 0689A (cc 46): «Matth. XI, 8 (nota de Migne)» (v. 8)
+- Tertuliano (c. 160–c. 225): mais 8 lugar(es) que citam ou tratam Mt 11, fora do teto.
+- Bernardus Claraevallensis, Sermones de diversis, col. 0737B (cc 11257): «Matth. XI, 28 (nota de Migne)» (v. 28)
+- Bernardus Claraevallensis, Epistolae, col. 0303C (cc 21392): «Matth. XI, 25» (v. 25)
+- Bernardus Claraevallensis, Epistolae, col. 0244A (cc 21392): «Matth. XI, 25 (nota de Migne)» (v. 25)
+- São Bernardo de Claraval (1090–1153): mais 43 lugar(es) que citam ou tratam Mt 11, fora do teto.
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0420C (cc 21404): «Matth. XI, 30» (v. 30)
+- Beda, Explanatio Apocalypsis, col. 0189D (cc 8490): «Matth. XI (nota de Migne)» (v. 27)
+- Eucherius Lugdunensis, Formulae spiritalis intelligentiae, col. 0731B (cc 7549): «Matth. XI, 27 (nota de Migne)» (v. 27)
+- Outros Padres latinos (vários): mais 70 lugar(es) que citam ou tratam Mt 11, fora do teto.

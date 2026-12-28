@@ -1,0 +1,31 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, De vera religione, col. 0153 (cc 7309): «Matth. IV, 1 (nota de Migne)» (v. 1)
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0724 (cc 7329): «Matth. IV, 1 (nota de Migne)» (v. 1)
+- Augustinus Hipponensis, Sermones de Scripturis, col. 0948 (cc 7334): «Matth. IV, 18» (v. 18)
+- Santo Agostinho (354–430): mais 24 lugar(es) que citam ou tratam Mt 4, fora do teto.
+- Ambrosius Mediolanensis, Epistolarum classis I, col. 1193B (cc 21400): «Matth. IV, 2» (v. 2)
+- Ambrosius Mediolanensis, De Cain et Abel, col. 0325A (cc 6948): «Matth. IV, 3 (nota de Migne)» (v. 3)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 0984A (cc 6956): «Matth. IV, 4 (nota de Migne)» (v. 4)
+- Santo Ambrósio (c. 340–397): mais 20 lugar(es) que citam ou tratam Mt 4, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0124B (cc 7170): «Matth. IV, 13» (v. 13)
+- Hieronymus Stridonensis, Dialogus contra Pelagianos, col. 0525B (cc 7158): «Matth. IV, 17 (nota de Migne)» (v. 17)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0058A (cc 7170): «Matth. IV, 4 (nota de Migne)» (v. 4)
+- São Jerônimo (c. 347–420), fora do comentário: mais 32 lugar(es) que citam ou tratam Mt 4, fora do teto.
+- Gregorius I, Commentarii in librum I Regum, col. 0266B (cc 21352): «Matth. IV, 4» (v. 4)
+- Gregorius I, Commentarii in librum I Regum, col. 0058C (cc 21352): «Matt. IV, 4 (nota de Migne)» (v. 4)
+- Gregorius I, Homiliae in Ezechielem, col. 0865A (cc 21412): «Matth. IV, 11» (v. 11)
+- São Gregório Magno (c. 540–604): mais 8 lugar(es) que citam ou tratam Mt 4, fora do teto.
+- Cyprianus Carthaginensis, De lapsis, col. 0471B (cc 121): «Matth. IV, 10» (v. 10)
+- Tertullianus, Adversus Praxeam, col. 0154D (cc 64): «Matth. IV, 3» (v. 3)
+- Tertullianus, Adversus Hermogenem, col. 0232A (cc 61): «Matth., IV»
+- Tertullianus, Adversus Marcionem, col. 0483B (cc 63): «Matth., IV» (v. 10)
+- Tertuliano (c. 160–c. 225): mais 1 lugar(es) que citam ou tratam Mt 4, fora do teto.
+- Bernardus Claraevallensis, In natali S. Benedicti, col. 0382B (cc 11237): «Matth. IV, 4 (nota de Migne)» (v. 4)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 1057C (cc 11258): «Matth. IV, 37 (nota de Migne)» (v. 37)
+- Bernardus Claraevallensis, In psalmum Qui habitat, col. 0194B (cc 11246): «Matth. IV, 3» (v. 3)
+- São Bernardo de Claraval (1090–1153): mais 10 lugar(es) que citam ou tratam Mt 4, fora do teto.
+- Gaudentius Brixiensis, Sermones, col. 0893C (cc 7088): «Matth. IV» (v. 16)
+- Joannes Cassianus, Collationes, col. 1233A (cc 7530): «Matth. IV» (v. 8)
+- Isidorus Hispalensis, De fide Catholica, col. 0493B (cc 8206): «Matth. IV, 18 (nota de Migne)» (v. 18)
+- Outros Padres latinos (vários): mais 32 lugar(es) que citam ou tratam Mt 4, fora do teto.
