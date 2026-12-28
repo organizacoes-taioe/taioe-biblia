@@ -1,0 +1,22 @@
+# Pistas (mod-escriva)
+
+- 3 (Mt 13,24,25,26,27,28,29,30) — https://escriva.org/es/carta-29/3/
+- 695 (Mt 13,31,32,33,36) — https://escriva.org/es/camino/695/
+- 120 (Mt 13,33) — https://escriva.org/es/es-cristo-que-pasa/120/
+- 5 (Mt 13,33) — https://escriva.org/es/cartas-1/5/
+- 36 (Mt 13,34) — https://escriva.org/es/cartas-1/122/
+- 579 (Mt 13,36) — https://escriva.org/es/forja/579/
+- 2 (Mt 13,36) — https://escriva.org/es/es-cristo-que-pasa/2/
+- 1 (Mt 13,36) — https://escriva.org/es/en-dialogo-con-el-se%C3%B1or/1/
+- 993 (Mt 13,44,45) — https://escriva.org/es/forja/993/
+- 9 (Mt 13,44,45) — https://escriva.org/es/cartas-1/95/
+- 10 (Mt 13,44) — https://escriva.org/es/cartas-1/96/
+- 7 (Mt 13,47) — https://escriva.org/es/amar-a-la-iglesia/7/
+- 14 (Mt 13,47) — https://escriva.org/es/en-dialogo-con-el-se%C3%B1or/14/
+- 12 (Mt 13,47) — https://escriva.org/es/cartas-1/98/
+- 30 (Mt 13,52) — https://escriva.org/es/cartas-2/61/
+- 491 (Mt 13,55) — https://escriva.org/es/camino/491/
+- 14 (Mt 13,55) — https://escriva.org/es/es-cristo-que-pasa/14/
+- 55 (Mt 13,55) — https://escriva.org/es/es-cristo-que-pasa/55/
+- 176 (Mt 13,55) — https://escriva.org/es/amigos-de-dios/176/
+- 20 (Mt 13,55) — https://escriva.org/es/cartas-1/20/

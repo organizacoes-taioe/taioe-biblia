@@ -1,0 +1,9 @@
+# Pistas (mod-tomas)
+
+- Santo Tomás, De veritate, q. 11 a. 1 s. c. 3: Mt 23,8 («…[54194] De veritate, q. 11 a. 1 s. c. 3 Praeterea, Matth. XXIII, 8 et 9, simul dicitur: unus est magister vester, et unus est pater vester. Sed hoc quod Deus est pate…») — https://www.corpusthomisticum.org/qdv11.html
+- Santo Tomás, De veritate, q. 11 a. 3 arg. 5: Mt 23,8 («…aeterea, illius est docere qui illuminat omnem hominem venientem in hunc mundum, ut patet in Glossa Matth. XXIII, 8: unus est magister vester Christus. Sed hoc non competit Angelo, sed soli luci increatae, ut patet …») — https://www.corpusthomisticum.org/qdv11.html
+- Santo Tomás, II-II q. 185 a. 1 co.: Mt 23,? («…uod est illicitum, et pertinet ad cupiditatem vel ambitionem. Unde contra Pharisaeos dominus dicit, Matth. XXIII, amant primos accubitus in cenis et primas cathedras in synagogis, salutationes in foro, et vocari …») — https://www.corpusthomisticum.org/sth3183.html
+- Santo Tomás, II-II q. 189 a. 9 arg. 2: Mt 23,? («…[46716] IIª-IIae, q. 189 a. 9 arg. 2 Praeterea, Matth. XXIII, dominus dicit, vae vobis. Qui circuitis mare et aridam ut faciatis unum proselytum, et, cum factus…») — https://www.corpusthomisticum.org/sth3183.html
+- Santo Tomás, I-II q. 87 a. 8 arg. 1: Mt 23,? («…s, visitans iniquitatem patrum in filios in tertiam et quartam generationem, his qui oderunt me. Et Matth. XXIII dicitur, ut veniat super vos omnis sanguis iustus qui effusus est super terram.…») — https://www.corpusthomisticum.org/sth2085.html
+- Santo Tomás, III q. 47 a. 6 s. c.: Mt 23,? («…[48997] IIIª q. 47 a. 6 s. c. Sed contra est quod super illud Matth. XXIII, et vos implete mensuram patrum vestrorum, dicit Chrysostomus, quantum ad veritatem, excesserunt me…») — https://www.corpusthomisticum.org/sth4046.html
+- Santo Tomás: mais 5 lugar(es) citam Mt 23,?.

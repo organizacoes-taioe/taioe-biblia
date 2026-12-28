@@ -1,0 +1,30 @@
+# Liturgia: onde Mt 5 é lido
+- Autor: Liturgia da Igreja
+- Obra: Lecionário da Missa (1981) e Ofício das Leituras
+- Passagem: Mt 5: 18 indicação(ões)
+- Edição: tabelas de Felix Just, S.J.
+- Fonte: https://catholic-resources.org/Lectionary/ (tabelas em cache)
+- Cobre: indicações de uso (domingos e férias; o texto é o do próprio Evangelho)
+- Oriental: não
+- Língua: en
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/mt-mod-igreja.py
+- Uso: só base litúrgica
+
+- Lecionário (Index-Sundays.htm): 70-A | 4th Sunday in Ordinary Time: Matt 5:1-12a
+- Lecionário (Index-Sundays.htm): 667 | Nov 1: All Saints: Matt 5:1-12a
+- Lecionário (Index-Sundays.htm): 668 | Nov 2: Commemoration of All Souls (Option 1): Matt 5:1-12a
+- Lecionário (Index-Sundays.htm): 73-A | 5th Sunday in Ordinary Time: Matt 5:13-16
+- Lecionário (Index-Sundays.htm): 76-A | 6th Sunday in Ordinary Time: Matt 5:17-37 or 5:20-22a, 27-28, 33-34a, 37
+- Lecionário (Index-Sundays.htm): 79-A | 7th Sunday in Ordinary Time: Matt 5:38-48
+- Lecionário (Index-Weekdays.htm): Nov 1: Solemnity: All Saints | 1+2 | 667: Matt 5:1-12a
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 10, Mon | 1+2 | 359: Matt 5:1-12
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 10, Tues | 1+2 | 360: Matt 5:13-16
+- Lecionário (Index-Weekdays.htm): Lent, Week 3, Wed | 1+2 | 239: Matt 5:17-19
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 10, Wed | 1+2 | 361: Matt 5:17-19
+- Lecionário (Index-Weekdays.htm): Lent, Week 1, Fri | 1+2 | 228: Matt 5:20-26
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 10, Thurs | 1+2 | 362: Matt 5:20-26
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 10, Fri | 1+2 | 363: Matt 5:27-32
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 10, Sat | 1+2 | 364: Matt 5:33-37
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 11, Mon | 1+2 | 365: Matt 5:38-42
+- Lecionário (Index-Weekdays.htm): Lent, Week 1, Sat | 1+2 | 229: Matt 5:43-48
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 11, Tues | 1+2 | 366: Matt 5:43-48

@@ -1,0 +1,23 @@
+# Pistas (mod-santos)
+
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 7: «Matt., XXVI, 26» — https://archive.org/details/oeuvresdesaintfr07fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 7: «Matthieu, 26» — https://archive.org/details/oeuvresdesaintfr07fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 8: «Matt., XXVI, 33» — https://archive.org/details/oeuvresdesaintfr08fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 5: «Matt., xxvi, 51» — https://archive.org/details/oeuvresdesaintfr05fran
+- São Francisco de Sales (1567–1622): mais 33 trecho(s) sobre Mt 26 fora do teto.
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 7: «Matth. 26» — https://archive.org/details/obrascue07luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 9: «Matth. 26» — https://archive.org/details/obrascue09luisuoft
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 3: «Matth., XXVI, 53» — https://archive.org/details/uvresoratoiresd03boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 3: «Matth., XXVI, 7» — https://archive.org/details/uvresoratoiresd03boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 4: «Matth., xxvi, 39» — https://archive.org/details/uvresoratoiresd04boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 4: «Matth., XXVI, 38» — https://archive.org/details/uvresoratoiresd04boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo): mais 2 trecho(s) sobre Mt 26 fora do teto.
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Matth. XXVI, 24» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Matth. xxvi» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Mat. XXVI, 42» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Mat. XXVI, 30» — https://archive.org/details/operaomnia06bell_0
+- São John Henry Newman (1801–1890), sub3: «Matt. xxvi. 18» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), parochial volume1 sermon19: «Matt. xxvi. 39» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), parochial volume2 sermon31: «Matt. xxvi. 51» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), parochial volume3 sermon9: «Matt. xxvi. 24» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890): mais 4 trecho(s) sobre Mt 26 fora do teto.

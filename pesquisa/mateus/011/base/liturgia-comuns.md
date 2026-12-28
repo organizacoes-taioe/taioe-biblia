@@ -1,0 +1,38 @@
+# Liturgia: Mateus 11 nos comuns, santos, defuntos e rituais
+- Autor: Liturgia da Igreja
+- Obra: Lecionário (comuns, defuntos, santoral, rituais, votivas)
+- Passagem: Mt 11; 28 indicação(ões)
+- Edição: tabelas de Felix Just, S.J.
+- Fonte: https://catholic-resources.org/Lectionary/ (tabelas 2002USL)
+- Cobre: indicações de uso
+- Oriental: não
+- Língua: en
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/mt-mod-igreja.py
+- Uso: só base litúrgica
+
+- **1998USL-Solemnities**: 6/12/26 | 170 | Friday after the Second Sunday after Pentecost : Solemnity of the Most Sacred Heart of Jesus - A | Deut 7:6-11 | Ps 103:1-2, 3-4, [6-7,] 8+10 | 1 John 4:7-16 | Matt 11:29ab | Matt 11:25-30
+- **1998USL-Solemnities**: 6/4/27 | 171 | Sacred Heart - B | Hos 11:1, 3-4, 8c-9 | Isa 12:2-3, 4bcd, 5-6 | Eph 3:8-12, 14-19 | Matt 11:29ab or 1 John 4:10b | John 19:31-37
+- **1998USL-Solemnities**: 6/23/28 | 172 | Sacred Heart - C | Ezek 34:11-16 | Ps 23:1-3a, 3b-4, 5, 6 | Rom 5:5b-11 | Matt 11:29ab or John 10:14 | Luke 15:3-7
+- **1998USL-Solemnities**: 668 | Nov 2: The Commemoration of All the Faithful Departed (All Souls) - [ new on the list of feasts with special readings; previously any readings for Masses for the Dead were recommended ] | S | Wis 3:1-9 or Wis 4:7-15* or Isa 25:6-9 | Ps 23:1-3a,
+- **2002USL-Masses-Commons**: 737-742: Common of Holy Men and Women | 737: Reading I from the OT 1) Gen 12:1-4a 2) Lev 19:1-2, 17-18 3) Deut 6:3-9 4) Deut 10:8-9 5) 1 Kgs 19:4-9a, 11-15a 6) 1 Kgs 19:16b, 19-21 7) Tob 8:4b-8 (Vulg. 8:5-7) 8) Tob 12:6-14a (Vulg. 12:6-13) 9) Jdt 8:2
+- **2002USL-Masses-Dead**: 1011: Reading I from the OT 1) 2 Macc 12:43-46 2) Job 19:1, 23-27a 3) Wis 3:1-9 or 3:1-6, 9 4) Wis 4:7-15* 5) Isa 25:6a, 7-9 6) Lam 3:17-26 7) Dan 12:1-3 1012: Reading I from the NT during the Season of Easter 1) Acts 10:34-43 or 10:34-36, 42-43 2) R
+- **2002USL-Masses-Dead**: 1017: Reading I from the OT 1) Isa 25:6a, 7-9 2) Lam 3:22-26 1018: Reading I from the NT during the Season of Easter 1) Rev 7:9-10, 15-17 2) Rev 21:1a, 3-5a | 1019: Responsorial Psalm 1) Ps 23:1-3, 4, 5, 6 ( Vigils ) 2) Ps 25:4-5ab, 6+7bc, 20-21 3) P
+- **2002USL-Masses-Dead**: 1023: Reading I from the OT 1) Isa 25:6a, 7-8b 2) Lam 3:22-26 | 1024: Responsorial Psalm Ps 25:4-5ab, 6+7bc, 17+20 | x | 1025: Alleluia Verse 1) 2 Cor 1:3b-4a 2) Rev 1:5a, 6b | 1026: Gospel 1) Matt 11:25-30 2) Mark 15:33-46 3) John 19:25-30
+- **2002USL-Masses-Rituals**: x | 761: 1) Rom 8:28-39 2) 1 Cor 12:31—13:13 3) Eph 1:3-14 4) Eph 4:1-7, 11-13 5) Phil 4:4-8 6) 1 Thess 5:16-24 | 762: 1) Ps 27:1, 4, 8b-9abc, 13-14 2) Ps 42:2-3; 43:3, 4 or 41:3a 3) Ps 61:2-3b, 3c-4, 5-6, 9 4) Ps 63:2, 3-4, 5-6, 8-9 5) Ps 65:2, 3-4,
+- **2002USL-Masses-Rituals**: 790-795: V. For the Pastoral Care of the Sick and the Dying: 1. Anointing of the Sick | 790: 1) 1 Kgs 19:1-8 2) Job 3:1-3 3) Job 7:1-4, 6-11 4) Job 7:12-21 5) Job 19:23-27a 6) Wis 9:9-11, 13-18 7) Isa 35:1-10 8) Isa 52:13—53:12 9) Isa 61:1-3a | 791: 
+- **2002USL-Masses-Rituals**: 811-815: VIII. For the Consecration of Virgins and Religious Profession | 811: 1) Gen 12:1-4a 2) 1 Sam 3:1-10 3) 1 Kgs 19:4-9a, 11-15a 4) 1 Kgs 19:16b, 19-21 5) Cant 2:8-14 6) Cant 8:6-7 7) Isa 44:1-5 8) Isa 61:9-11 9) Jer 31:31-37 10) Hos 2:16, 21-2
+- **2002USL-Masses-Various**: 852-856: 7. For Religious | 852: 1) 1 Kgs 19:4-9a, 11-15a 2) Cant 8:6-7 3) Isa 61:9-11 4) Hos 2:16, 21-22 | 853: 1) Acts 2:42-47 2) 1 Cor 1:22-31 3) 1 Cor 7:25-35 4) Phil 2:1-4 5) 1 Pet 1:3-9 6) Rev 3:14b, 20-22 | 854: 1) Ps 19:9, 10, 11 2) Ps 27:1, 
+- **2002USL-Masses-Various**: 907-911: 18. For the Blessing of Human Labor | 907: 1) Gen 1:26—2:3 2) Gen 2:4b-9, 15 | 908: 1) 1 Thess 4:1b-2, 9-12 2) 2 Thess 3:6-12, 16 | 909: 1) Ps 90:2, 3-4, 12-13, 14+16 2) Ps 127:1, 2 | 910: 1) Ps 68:20 2) Matt 11:28 | 911: 1) Matt 6:31-34 2) 
+- **2002USL-Masses-Various**: 943-947: 26. In Thanksgiving to God | 943: 1) 1 Kgs 8:55-61 2) Sir 50:22-24 3) Isa 63:7-9 4) Zeph 3:14-15 | 944: 1) 1 Cor 1:3-9 2) Eph 1:3-14 3) Col 3:12-17 | 945: 1) 1 Chron 29:10bc, 11, 12 2) Ps 113:1-2, 3-4, 5-6, 7-8 3) Ps 138:1-2a, 2bc-3, 4-5 4) 
+- **2002USL-Masses-Votives**: 995-1000: The Most Sacred Heart of Jesus | 995: Reading I from the OT 1) Exod 34:4b-6, 8-9 2) Deut 7:6-11 3) Deut 10:12-22 4) Isa 49:13-15 5) Jer 31:1-4 6) Ezek 34:11-16 7) Hos 11:1, 3-4, 8c-9 996: Reading I from the NT during Easter 1) Rev 3:14b, 20
+- **2002USL-Sanctoral**: 521 | Jan. 27 | St. Angela Merici, virgin | . | Common of Virgins, or Common of Holy Men and Women: For Teachers | 1 Pet 4:7b-11 (#740.15) | Ps 148:1bc-2, 11-13a, 13c-14 (#733.2) | x | Matt 11:25 (#741.4) | Mark 9:34b-37 (#742.15)
+- **2002USL-Sanctoral**: 557 | April 29 | St. Catherine of Siena, virgin and doctor of the Church | Mem. | Common of Virgins | 1 John 1:5—2:2 | Ps 103:1bc-2, 3-4, 8-9, 13-14, 17-18a (#739.6) | x | cf. Matt 11:25 (#741.4) | Matt 11:25-30 (#742.4)
+- **2002USL-Sanctoral**: 563 | May 12 | St. Pancras, martyr | . | Common of Martyrs | Rev 19:1, 5-9a (#738.3) | Ps 103:1bc-2, 3-4, 8-9, 13-14, 17-18a (#739.6) | x | cf. Matt 11:25 (#741.4) | Matt 11:25-30 (#742.4)
+- **2002USL-Sanctoral**: 566B | May 22 +May 24 - SJ | St. Rita of Cascia, religious | . | Common of Holy Men and Women | Phil 4:4-9 (#740.10) | Ps 1:1-2, 3, 4+6 (#739.1) | x | Matt 11:28 (#741.5) | Luke 6:27-38 (#742.18)
+- **2002USL-Sanctoral**: 595 | July 5 | St. Anthony Mary Zaccaria, priest | . | Common of Pastors, or Common of Holy Men and Women: For Teachers or For Religious | 2 Tim 1:13-14; 2:1-3 (#722.11) | Ps 1:1-2, 3, 4+6 (#739.1) | x | cf. Matt 11:25 (#741.4) | Mark 10:13-16 (#742.
+- **2002USL-Sanctoral**: 624 | Aug. 19 | St. John Eudes, priest | . | Common of Pastors, or Common of Holy Men and Women | Eph 3:14-19 (#740.7) | Ps 131:1bcde, 2, 3 (#739.9) | x | cf. Matt 11:25 (#741.4) | Matt 11:25-30 (#742.4)
+- **2002USL-Sanctoral**: 635A | Sept. 5 (new, as of 12/24/2024) | St. Teresa of Calcutta, virgin | . | Common of Virgins, or Common of Holy Men and Women: For Those Who Work for the Underprivileged | Isa 58:6-11 (#737.15) | Ps 34:2-3, 4-5, 6-7, 8-9, 10-11 (#739.5) | x | cf. 
+- **2002USL-Sanctoral**: 649 | Oct. 1 | St. Thérèse of the Child Jesus, (...of Lisieux) virgin and doctor of the Church | Mem. | Common of Virgins, or Common of Holy Men and Women: For Religious | Isa 66:10-14c (#531) | Ps 131:1bcde, 2, 3 (#739.9) | x | cf. Matt 11:25 (#741.
+- **2002USL-Sanctoral**: 651 | Oct. 4 | St. Francis of Assisi, religious | Mem. | Common of Holy Men and Women: For Religious | Gal 6:14-18 | Ps 16:1b-2a+5, 7-8, 11 (#739.3) | x | cf. Matt 11:25 (#741.4) | Matt 11:25-30 (#742.4)
+- **2002USL-Sanctoral**: 651B | Oct. 5 | St. Maria Faustina (Helena) Kowalska, virgin | . | Common of Virgins, or Common of Holy Men and Women: For Religious | Eph 3:14-19 (#740.7) | Ps 103:1bc-2, 3-4, 8-9, 13-14, 17-18a (#739.6) | x | Matt 11:28 (#741.5) | Matt 11:25-30 (#7
+- (mais 3)

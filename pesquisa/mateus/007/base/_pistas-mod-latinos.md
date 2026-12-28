@@ -1,0 +1,34 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1288 (cc 21385): «Matth. VII, 22» (v. 22)
+- Augustinus Hipponensis, Opus imperfectum contra secundam responsionem Juliani, col. 1229 (cc 7495): «Matth. VII, 13» (v. 13)
+- Augustinus Hipponensis, De baptismo contra Donatistas, col. 0212 (cc 7461): «Matth. VII, 24 (nota de Migne)» (v. 24)
+- Santo Agostinho (354–430): mais 72 lugar(es) que citam ou tratam Mt 7, fora do teto.
+- Ambrosius Mediolanensis, Epistolarum classis I, col. 1122A (cc 21400): «Matth. VII, 15» (v. 15)
+- Ambrosius Mediolanensis, Sermones, col. 0124A (cc 7019): «Matth. VII, 22» (v. 22)
+- Ambrosius Mediolanensis, Hexaemeron, col. 0261D (cc 6958): «Matth. VII, 15» (v. 15)
+- Santo Ambrósio (c. 340–397): mais 18 lugar(es) que citam ou tratam Mt 7, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0656A (cc 7170): «Matth. VII» (v. 22)
+- Hieronymus Stridonensis, Commentaria in Naum, col. 1267A (cc 7179): «Matt. VII» (v. 13)
+- Hieronymus Stridonensis, Commentaria in Aggaeum, col. 1391B (cc 7176): «Matth. VII, 6 (nota de Migne)» (v. 6)
+- São Jerônimo (c. 347–420), fora do comentário: mais 66 lugar(es) que citam ou tratam Mt 7, fora do teto.
+- Gregorius I, Moralia, col. 0841C (cc 21427): «Matth. VII, 2» (v. 2)
+- Gregorius I, Moralia II, col. 0677C (cc 8054): «Matth. VII, 21 (nota de Migne)» (v. 21)
+- Gregorius I, Concordia testimoniorum S. Scripturae, col. 0662B (cc 8103): «Matthaeum VII» (v. 21)
+- São Gregório Magno (c. 540–604): mais 34 lugar(es) que citam ou tratam Mt 7, fora do teto.
+- Cyprianus Carthaginensis, De unitate ecclesiae, col. 0511B (cc 127): «Matth, VII, 22» (v. 22)
+- Cyprianus Carthaginensis, De unitate ecclesiae, col. 0496B (cc 127): «Matth. VII, 24 (nota de Migne)» (v. 24)
+- Cyprianus Carthaginensis, Epistolae de baptismate haereticorum, col. 1119B (cc 96): «Matt. VII, 21» (v. 21)
+- São Cipriano de Cartago (m. 258): mais 4 lugar(es) que citam ou tratam Mt 7, fora do teto.
+- Tertullianus, Adversus Marcionem, col. 0312C (cc 63): «Matth. VII, 48» (v. 48)
+- Tertullianus, De idololatria, col. 0695A (cc 46): «Matth., VII»
+- Tertullianus, De oratione, col. 1153B (cc 47): «Matth., VII, 9» (v. 9)
+- Tertuliano (c. 160–c. 225): mais 7 lugar(es) que citam ou tratam Mt 7, fora do teto.
+- Bernardus Claraevallensis, Sermones de diversis, col. 0707C (cc 11257): «Matth. VII, 11 (nota de Migne)» (v. 11)
+- Bernardus Claraevallensis, De gradibus humilitatis et superbiae, col. 0949B (cc 11197): «Matth. VII, 5 (nota de Migne)» (v. 5)
+- Bernardus Claraevallensis, In festo omnium sanctorum, col. 0453D (cc 11236): «Matth. VII, 7» (v. 7)
+- São Bernardo de Claraval (1090–1153): mais 20 lugar(es) que citam ou tratam Mt 7, fora do teto.
+- Maximus Taurinensis, Tractatus, col. 0773C (cc 7654): «Matth. VII (nota de Migne)» (v. 25)
+- Joannes Cassianus, Collationes, col. 0989A (cc 7530): «Matth. VII (nota de Migne)» (v. 22)
+- Gaudentius Brixiensis, Sermones, col. 0834A (cc 7088): «Matth. VII» (v. 13)
+- Outros Padres latinos (vários): mais 66 lugar(es) que citam ou tratam Mt 7, fora do teto.

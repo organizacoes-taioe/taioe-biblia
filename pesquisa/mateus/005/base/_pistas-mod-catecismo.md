@@ -1,0 +1,59 @@
+# Pistas (mod-catecismo)
+
+- Catecismo 1716–1729: as bem-aventuranças (Mt 5,3-12) — https://www.vatican.va/archive/cathechism_po/index_new/
+- Catecismo n.º 28 cita Mt 5, 29-30 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p1s2c1_198-421_po.html
+- Catecismo n.º 36 cita Mt 5, 22-26.38-39. — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p3s2cap2_2196-2557_po.html
+- Catecismo n.º 37 cita Mt 5, 44. — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p3s2cap2_2196-2557_po.html
+- Catecismo n.º 41 cita Mt 5, 43-44. — https://www.vatican.va/archive/cathechism_po/index_new/p3s1cap2_1877-1948_po.html
+- Catecismo n.º 41 cita Mt 5, 23-24 — https://www.vatican.va/archive/cathechism_po/index_new/p4s2_2759-2865_po.html
+- Catecismo n.º 47 cita Mt 5, 28. — https://www.vatican.va/archive/cathechism_po/index_new/p2s2cap1_1420-1532_po.html
+- Catecismo n.º 59 cita Mt 5, 23-24. — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p4s1cap1_2566-2649_po.html
+- Catecismo n.º 59 cita Mt 5, 48 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 60 cita Mt 5, 44-45. — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p4s1cap1_2566-2649_po.html
+- Catecismo n.º 77 cita Mt 5, 44. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p3s1cap1_1699-1876_po.html
+- Catecismo n.º 84 cita Mt 5, 13-16 — https://www.vatican.va/archive/cathechism_po/index_new/p4s2_2759-2865_po.html
+- Catecismo n.º 88 cita Mt 5, 37. — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p3s2cap2_2196-2557_po.html
+- Catecismo n.º 122 cita Mt 5, 23-34 — https://www.vatican.va/archive/cathechism_po/index_new/p4s2_2759-2865_po.html
+- Catecismo n.º 126 cita Mt 5, 43-44. — https://www.vatican.va/archive/cathechism_po/index_new/p4s2_2759-2865_po.html
+- Catecismo n.º 131 cita Mt 5, 27-28. — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p3s2cap2_2196-2557_po.html
+- Catecismo n.º 131 cita Mt 5, 23-24. — https://www.vatican.va/archive/cathechism_po/index_new/p4s2_2759-2865_po.html
+- Catecismo n.º 132 cita Mt 5, 32 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p3s2cap2_2196-2557_po.html
+- Catecismo n.º 134 cita Mt 5, 31-32 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p3s2cap2_2196-2557_po.html
+- Catecismo n.º 207 cita Mt 5, 11-12. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 212 cita Mt 5, 13-16. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 326 cita Mt 5, 16 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p1s2c1_198-421_po.html
+- Catecismo n.º 367 cita Mt 5, 1. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 414 cita Mt 5, 17-19. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 416 cita Mt 5, 33. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 544 cita Mt 5, 3 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 581 cita Mt 5, 33-34 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 630 cita Mt 5, 22.29 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 655 cita Mt 5, 22 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 1243 cita Mt 5, 14 — https://www.vatican.va/archive/cathechism_po/index_new/p2s2cap1_1210-1419_po.html
+- Catecismo n.º 1693 cita Mt 5, 47 — https://www.vatican.va/archive/cathechism_po/index_new/p3-intr_1691-1698_po.html
+- Catecismo n.º 1720 cita Mt 5, 8 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p3s1cap1_1699-1876_po.html
+- Catecismo n.º 2013 cita Mt 5, 48 — https://www.vatican.va/archive/cathechism_po/index_new/p3s1cap3_1949-2051_po.html
+- Catecismo n.º 2054 cita Mt 5, 21-22 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p3s2-intr_2052-2082_po.html
+- Catecismo n.º 2153 cita Mt 5, 33-34. — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p3s2cap1_2083-2195_po.html
+- Catecismo n.º 2262 cita Mt 5, 21 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p3s2cap2_2196-2557_po.html
+- Catecismo n.º 2302 cita Mt 5, 21 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p3s2cap2_2196-2557_po.html
+- Catecismo n.º 2303 cita Mt 5, 44-45 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p3s2cap2_2196-2557_po.html
+- Catecismo n.º 2305 cita Mt 5, 9 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p3s2cap2_2196-2557_po.html
+- Catecismo n.º 2330 cita Mt 5, 9 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p3s2cap2_2196-2557_po.html
+- Catecismo n.º 2443 cita Mt 5, 42 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p3s2cap2_2196-2557_po.html
+- Catecismo n.º 2466 cita Mt 5, 37 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p3s2cap2_2196-2557_po.html
+- Catecismo n.º 2518 cita Mt 5, 8 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p3s2cap2_2196-2557_po.html
+- Catecismo n.º 2528 cita Mt 5, 28 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p3s2cap2_2196-2557_po.html
+- Catecismo n.º 2546 cita Mt 5, 3 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p3s2cap2_2196-2557_po.html
+- Catecismo n.º 2556 cita Mt 5, 3 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p3s2cap2_2196-2557_po.html
+- Catecismo n.º 2828 cita Mt 5, 45 — https://www.vatican.va/archive/cathechism_po/index_new/p4s2_2759-2865_po.html
+- Catecismo n.º 2842 cita Mt 5, 48 — https://www.vatican.va/archive/cathechism_po/index_new/p4s2_2759-2865_po.html
+- Catecismo cita Mt 5, 33-34 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p3s2cap1_2083-2195_po.html
+- Catecismo cita Mt 5, 21-22 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p3s2cap2_2196-2557_po.html
+- Catecismo cita Mt 5, 22 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p3s2cap2_2196-2557_po.html
+- Catecismo cita Mt 5, 27-28 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p3s2cap2_2196-2557_po.html
+- Catecismo cita Mt 5, 33 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p3s2cap2_2196-2557_po.html
+- Catecismo cita Mt 5, 28 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p3s2cap2_2196-2557_po.html
+- Catecismo cita Mt 5, 17-19 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo cita Mt 5, 3-12 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p3s1cap1_1699-1876_po.html
+- Catecismo cita Mt 5, 24 — https://www.vatican.va/archive/cathechism_po/index_new/p2s2cap1_1420-1532_po.html

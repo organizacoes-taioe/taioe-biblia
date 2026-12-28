@@ -1,0 +1,26 @@
+# Liturgia: onde Mt 13 é lido
+- Autor: Liturgia da Igreja
+- Obra: Lecionário da Missa (1981) e Ofício das Leituras
+- Passagem: Mt 13: 14 indicação(ões)
+- Edição: tabelas de Felix Just, S.J.
+- Fonte: https://catholic-resources.org/Lectionary/ (tabelas em cache)
+- Cobre: indicações de uso (domingos e férias; o texto é o do próprio Evangelho)
+- Oriental: não
+- Língua: en
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/mt-mod-igreja.py
+- Uso: só base litúrgica
+
+- Lecionário (Index-Sundays.htm): 103-A | 15th Sunday in Ordinary Time: Matt 13:1-23 or 13:1-9
+- Lecionário (Index-Sundays.htm): 106-A | 16th Sunday in Ordinary Time: Matt 13:24-43 or 13:24-30
+- Lecionário (Index-Sundays.htm): 109-A | 17th Sunday in Ordinary Time: Matt 13:44-52 or 13:44-46
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 16, Wed | 1+2 | 397: Matt 13:1-9
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 16, Thurs | 1+2 | 398: Matt 13:10-17
+- Lecionário (Index-Weekdays.htm): July 26: Sts. Joachim and Anne, parents of BVMary | 1+2 | 606: Matt 13:16-17
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 16, Fri | 1+2 | 399: Matt 13:18-23
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 16, Sat | 1+2 | 400: Matt 13:24-30
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 17, Mon | 1+2 | 401: Matt 13:31-35
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 17, Tues | 1+2 | 402: Matt 13:36-43
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 17, Wed | 1+2 | 403: Matt 13:44-46
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 17, Thurs | 1+2 | 404: Matt 13:47-53
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 17, Fri | 1+2 | 405: Matt 13:54-58
+- Lecionário (Index-Weekdays.htm): May 1: St. Joseph the Worker (Proper Gospel only) | 1+2 | 559: Matt 13:54-58

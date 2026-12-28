@@ -1,0 +1,28 @@
+# Liturgia: Mateus 10 nos comuns, santos, defuntos e rituais
+- Autor: Liturgia da Igreja
+- Obra: Lecionário (comuns, defuntos, santoral, rituais, votivas)
+- Passagem: Mt 10; 16 indicação(ões)
+- Edição: tabelas de Felix Just, S.J.
+- Fonte: https://catholic-resources.org/Lectionary/ (tabelas 2002USL)
+- Cobre: indicações de uso
+- Oriental: não
+- Língua: en
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/mt-mod-igreja.py
+- Uso: só base litúrgica
+
+- **2002USL-Masses-Commons**: 713-718: Common of Martyrs | 713: Reading I from the OT 1) 2 Chron 24:18-22 2) 2 Macc 6:18, 21, 24-31 3) 2 Macc 7:1-2, 9-14 4) 2 Macc 7:1, 20-23, 27b-29 5) Wis 3:1-9 6) Sir 51:1-8 714: Reading I from the NT during Easter 1) Acts 7:55-60 2) Rev 7:9-17
+- **2002USL-Masses-Rituals**: 770-774: II. For the Conferral of Holy Orders | 770: 1) Num 3:5-9 2) Num 11:11b-12, 14-17, 24-25a 3) Isa 61:1-3a 4) Jer 1:4-9 | 771: 1) Acts 6:1-7b 2) Acts 8:26-40 3) Acts 10:37-43 4) Acts 20:17-18a, 28-32, 36 5) Rom 12:4-8 6) 2 Cor 4:1-2, 5-7 7) 2 C
+- **2002USL-Masses-Various**: 877-881: 12. For Persecuted Christians | 877: 1) Esth 4:17b-17e, 17i-17l 2) 1 Macc 2:49-52, 57-64 3) Isa 41:8-10, 13-14 4) Dan 3:25, 34-43 | 878: 1) Acts 4:1-5, 18-21 2) Acts 4:23-31 3) Acts 5:27b-32, 40b-42 4) Phil 1:27-30 5) Heb 12:2-13 6) 1 Pet 1:
+- **2002USL-Sanctoral**: 515 | Jan. 20 | St. Sebastian, martyr | . | Common of Martyrs | 1 Pet 3:14-17 (#716.8) | Ps 34:2-3, 4-5, 6-7, 8-9 (#715.2) | x | Jas 1:12 (#717.4) | Matt 10:28-33 (#718.2)
+- **2002USL-Sanctoral**: 517 | Jan. 22 ( USA Jan. 23 ) | St. Vincent, deacon and martyr | . | Common of Martyrs | 2 Cor 4:7-15 (#716.3) | Ps 34:2-3, 4-5, 6-7, 8-9 (#715.2) | x | Matt 5:10 (#717.1) | Matt 10:17-22 (#718.1)
+- **2002USL-Sanctoral**: 538 | March 7 | Sts. Perpetua and Felicity, martyrs | Mem. | Common of Martyrs | Rom 8:31b-39 (#716.2) | Ps 124:2-3, 4-5, 7cd-8 (#715.3) | x | Matt 5:10 (#717.1) | Matt 10:34-39 (#718.3)
+- **2002USL-Sanctoral**: 560 | May 2 | St. Athanasius, bishop and doctor of the Church | Mem. | Common of Pastors, or Common of Doctors of the Church | 1 John 5:1-5 (#716.10) | Ps 37:3-4, 5-6, 30-31 (#727.2) | x | Matt 5:10 (#717.1) | Matt 10:22-25
+- **2002USL-Sanctoral**: 562 | May 12 | Sts. Nereus and Achilleus, martyrs | . | Common of Martyrs | Rev 7:9-17 (#714.2) | Ps 124:2-3, 4-5, 7cd-8 (#715.3) | x | Matt 5:10 (#717.1) | Matt 10:17-22 (#718.1)
+- **2002USL-Sanctoral**: 580 | June 11 | St. Barnabas, Apostle | Mem. | PROPER First Reading | Acts 11:21b-26; 13:1-3 | Ps 98:1, 2-3ab, 3cd-4, 5-6 | x | Matt 28:19a+20b | Matt 10:7-13
+- **2002USL-Sanctoral**: 585 | June 22 | St. John Fisher, bishop and martyr, and St. Thomas More, martyr | . | Common of Martyrs | 1 Pet 4:12-19 (#716.9) | Ps 126:1bc-2ab, 2cd-3, 4-5, 6 (#715.4) | x | Matt 5:10 (#717.1) | Matt 10:34-39 (#718.3)
+- **2002USL-Sanctoral**: 615 | Aug. 7 | St. Sixtus II, pope and martyr, and his companions, martyrs | . | Common of Martyrs | Wis 3:1-9 (#713.5) | Ps 126:1bc-2ab, 2cd-3, 4-5, 6 (#715.4) | x | Jas 1:12 (#717.4) | Matt 10:28-33 (#718.2)
+- **2002USL-Sanctoral**: 644 | Sept. 26 | Sts. Cosmas and Damian, martyrs | . | Common of Martyrs | Wis 3:1-9 (#713.5) | Ps 126:1bc-2ab, 2cd-3, 4-5, 6 (#715.4) | x | Jas 1:12 (#717.4) | Matt 10:28-33 (#718.2)
+- **2002USL-Sanctoral**: 646 | Sept. 28 | St. Wenceslaus, martyr | . | Common of Martyrs | 1 Pet 3:14-17 (#716.8) | Ps 126:1bc-2ab, 2cd-3, 4-5, 6 (#715.4) | x | Matt 5:10 (#717.1) | Matt 10:34-39 (#718.3)
+- **2002USL-Sanctoral**: 683B | Nov. 24 | St. Andrew Dung-Lac, priest and martyr, and Companions, martyrs | Mem. | Common of Martyrs | Wis 3:1-9 (#713.5) | Ps 126:1bc-2ab, 2cd-3, 4-5, 6 (#715.4) | x | 1 Pet 4:14 (#717.5) | Matt 10:17-22 (#718.1)
+- **2002USL-Sanctoral**: 683C | Nov. 25 +Nov. 26&29 - SJ | St. Catherine of Alexandria, virgin and martyr | . | Common of Martyrs, or Common of Virgins | Rev 21:5-7 (#714.4) | Ps 124:2-3, 4-5, 7cd-8 (#715.3) | x | (see Te Deum ) (#717.6) | Matt 10:28-33 (#718.2)
+- **2002USL-Sanctoral**: 696 | Dec. 26 | St. Stephen, the first martyr | Feast | PROPER | Acts 6:8-10; 7:54-59 | Ps 31:3cd-4, 6+8ab, 16bc+17 | x | Ps 118:26a+27a | Matt 10:17-22

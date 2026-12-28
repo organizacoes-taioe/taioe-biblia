@@ -1,0 +1,24 @@
+# Santo Tomás de Aquino: passagens que explicam Mateus 7
+- Autor: Santo Tomás de Aquino (c. 1225–1274)
+- Obra: De veritate, q.12; I-II q.73; II-II q.79
+- Passagem: Mt 7; 3 trecho(s)
+- Edição: Corpus Thomisticum (texto latino)
+- Fonte: https://www.corpusthomisticum.org/qdv12.html ; https://www.corpusthomisticum.org/sth2073.html ; https://www.corpusthomisticum.org/sth3079.html
+- Cobre: parágrafos do artigo que citam e explicam o versículo (escolha por máquina)
+- Oriental: não
+- Língua: latim
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/mt-mod-tomas.py
+
+> Escolha por máquina (resposta ou corpo com o texto do versículo): conferir se comenta ou só cita.
+
+**[De veritate, q. 12 a. 5 co.; Mt 7,15]**
+
+[54433] De veritate, q. 12 a. 5 co. Responsio. Dicendum, quod bonitas hominis in caritate consistit, per quam homo Deo unitur. Quaecumque ergo sine caritate esse possunt, communiter inveniri possunt in bonis et malis. In hoc enim praecipue divina bonitas commendatur, quod tam bonis quam malis utitur ad suum propositum implendum; et ideo utrisque, tam bonis quam malis, illa dona largitur quae ad caritatem, necessariam dependentiam non habent. Prophetia autem non habet aliquam necessariam colligantiam cum caritate, propter duo. Primo, quia prophetia est in intellectu, caritas autem in affectu. Intellectus autem est prior affectu; et sic prophetia et aliae intellectus perfectiones non dependent a caritate. Et hac ratione fides et prophetia et scientia et omnia huiusmodi in bonis et malis esse possunt. Secundo, quia prophetia datur alicui ad utilitatem Ecclesiae, et non propter seipsum. Contingit autem aliquem utiliter quantum ad aliquid Ecclesiae deservire qui in se ipso bonus non est, quasi Deo per caritatem coniunctus; unde prophetia et operatio miraculorum et ecclesiastica ministeria et omnia huiusmodi, quae ad utilitatem Ecclesiae conferuntur, inveniuntur quandoque sine caritate, quae sola homines bonos facit. Sciendum tamen est, quod inter peccata quibus caritas amittitur, quaedam sunt quae usum prophetiae impediunt, quaedam quae non. Quia enim carnalia peccata mentem a spiritualitate omnino retrahunt; ex hoc ipso quod aliquis carnalibus peccatis est subditus, ineptus ad prophetiam redditur, ad cuius revelationem summa spiritualitas mentis requiritur. Peccata vero spiritualia spiritualitatem mentis non ita impediunt. Et ideo contingit esse aliquem prophetam spiritualibus vitiis subditum, non autem carnalibus; vel etiam immensis saeculi sollicitudinibus, quibus mens a sua spiritualitate retrahatur. Et ideo dicit Rabbi Moyses, quod hoc est signum quod aliquis sit falsus propheta, quando voluptatibus et sollicitudinibus saeculi detinetur. Et hoc consonat ei quod habetur Matth. VII, 15: attendite a falsis prophetis; et infra: a fructibus eorum cognoscetis eos; quod de manifestis oportet intelligi, ut ibidem dicit Glossa, quae maxime sunt peccata carnalia; spiritualia enim vitia interius latent.
+
+**[I-II q. 73 a. 6 co.; Mt 7,?]**
+
+[36656] Iª-IIae q. 73 a. 6 co. Respondeo dicendum quod in genere peccati, sicut et in quolibet alio genere, potest accipi duplex causa. Una quae est propria et per se causa peccati, quae est ipsa voluntas peccandi, comparatur enim ad actum peccati sicut arbor ad fructum, ut dicitur in Glossa, super illud Matth. VII, non potest arbor bona fructus malos facere. Et huiusmodi causa quanto fuerit maior, tanto peccatum erit gravius, quanto enim voluntas fuerit maior ad peccandum, tanto homo gravius peccat. Aliae vero causae peccati accipiuntur quasi extrinsecae et remotae, ex quibus scilicet voluntas inclinatur ad peccandum. Et in his causis est distinguendum. Quaedam enim harum inducunt voluntatem ad peccandum, secundum ipsam naturam voluntatis, sicut finis, quod est proprium obiectum voluntatis. Et ex tali causa augetur peccatum, gravius enim peccat cuius voluntas ex intentione peioris finis inclinatur ad peccandum. Aliae vero causae sunt quae inclinant voluntatem ad peccandum, praeter naturam et ordinem ipsius voluntatis, quae nata est moveri libere ex seipsa secundum iudicium rationis. Unde causae quae diminuunt iudicium rationis, sicut ignorantia; vel quae diminuunt liberum motum voluntatis, sicut infirmitas vel violentia aut metus, aut aliquid huiusmodi, diminuunt peccatum, sicut et diminuunt voluntarium, intantum quod si actus sit omnino involuntarius, non habet rationem peccati.
+
+**[II-II q. 79 a. 4 ad 4; Mt 7,?]**
+
+[42346] IIª-IIae q. 79 a. 4 ad 4 Ad quartum dicendum quod peccato transgressionis respondet et poena damni, propter aversionem a Deo; et poena sensus, propter inordinatam conversionem ad bonum commutabile. Similiter etiam omissioni non solum debetur poena damni, sed etiam poena sensus, secundum illud Matth. VII, omnis arbor quae non facit fructum bonum, excidetur et in ignem mittetur. Et hoc propter radicem ex qua procedit, licet non habeat ex necessitate actualem conversionem ad aliquod bonum commutabile.

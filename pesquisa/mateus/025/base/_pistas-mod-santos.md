@@ -1,0 +1,27 @@
+# Pistas (mod-santos)
+
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 8: «Matt., XXV, 51» — https://archive.org/details/oeuvresdesaintfr08fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 8: «Matt., XXV, 34» — https://archive.org/details/oeuvresdesaintfr08fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 7: «Matth., 25» — https://archive.org/details/oeuvresdesaintfr07fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 9: «Matt., XXV, 14» — https://archive.org/details/oeuvresdesaintfr09fran
+- São Francisco de Sales (1567–1622): mais 25 trecho(s) sobre Mt 25 fora do teto.
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 1: «Matth. XXV» — https://archive.org/details/obrascue01luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 2: «Matth. 25» — https://archive.org/details/obrascue02luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 9: «Matth. 25. 8» — https://archive.org/details/obrascue09luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 9: «Matth. 25» — https://archive.org/details/obrascue09luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado): mais 4 trecho(s) sobre Mt 25 fora do teto.
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 3: «Matth., XXV, 29» — https://archive.org/details/uvresoratoiresd03boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 3: «Matth., xxv. 8» — https://archive.org/details/uvresoratoiresd03boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 4: «Matth., xxv, 21» — https://archive.org/details/uvresoratoiresd04boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 6: «Matth., xxv 11» — https://archive.org/details/uvresoratoiresd06boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo): mais 1 trecho(s) sobre Mt 25 fora do teto.
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Matth. xxv» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Matth. xxv» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Matt. xxv» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Matth. XXV, 46» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621): mais 12 trecho(s) sobre Mt 25 fora do teto.
+- São John Henry Newman (1801–1890), sub16: «Matt. xxv. 14» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), parochial volume1 sermon24: «Matt. xxv. 44» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), parochial volume2 sermon26: «Matt. xxv. 21» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), parochial volume4 sermon22: «Matt. xxv. 13» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890): mais 2 trecho(s) sobre Mt 25 fora do teto.

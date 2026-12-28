@@ -1,0 +1,34 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Quaestiones in Heptateuchum, col. 0635 (cc 7312): «Matth. XVIII, 22» (v. 22)
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0488 (cc 7329): «Matth. XVIII, 10 (nota de Migne)» (v. 10)
+- Augustinus Hipponensis, Epistulae 185-270 [CSEL], col. 50 (cc 14954): «Matth. 18. 11» (v. 11)
+- Santo Agostinho (354–430): mais 16 lugar(es) que citam ou tratam Mt 18, fora do teto.
+- Ambrosius Mediolanensis, Epistolarum classis I, col. 1190A (cc 21400): «Matth. XVIII, 20» (v. 20)
+- Ambrosius Mediolanensis, De institutione virginis, col. 0309A (cc 21372): «Matth. XVIII, 20 (nota de Migne)» (v. 20)
+- Ambrosius Mediolanensis, De Jacob et vita beata, col. 0624D (cc 6950): «Matth. XVIII, 21» (v. 21)
+- Santo Ambrósio (c. 340–397): mais 14 lugar(es) que citam ou tratam Mt 18, fora do teto.
+- Hieronymus Stridonensis, Apologia adversus libros Rufini, col. 0457B (cc 7150): «Matth. XVIII, 7 (nota de Migne)» (v. 7)
+- Hieronymus Stridonensis, Commentaria in Naum, col. 1245B (cc 7179): «Matth. XVIII, 10 (nota de Migne)» (v. 10)
+- Hieronymus Stridonensis, Apologia adversus libros Rufini, col. 0447C (cc 7150): «Matth. XVIII, 16» (v. 16)
+- São Jerônimo (c. 347–420), fora do comentário: mais 22 lugar(es) que citam ou tratam Mt 18, fora do teto.
+- Gregorius I, Epistolae, col. 1326D (cc 8064): «Matth. XVIII, 15» (v. 15)
+- Gregorius I, Epistolae, col. 0742C (cc 8064): «Matth. XVIII, 7 (nota de Migne)» (v. 7)
+- Gregorius I, Moralia, col. 0762B (cc 21427): «Matth. XVIII, 6» (v. 6)
+- São Gregório Magno (c. 540–604): mais 9 lugar(es) que citam ou tratam Mt 18, fora do teto.
+- Cyprianus Carthaginensis, De unitate ecclesiae, col. 0493D (cc 127): «Matth. XVIII» (v. 33)
+- Cyprianus Carthaginensis, De unitate ecclesiae, col. 0508B (cc 127): «Matth. XVIII, 19» (v. 19)
+- Cyprianus Carthaginensis, Epistolae de baptismate haereticorum, col. 1139A (cc 96): «Matth. XVIII, 17» (v. 17)
+- São Cipriano de Cartago (m. 258): mais 1 lugar(es) que citam ou tratam Mt 18, fora do teto.
+- Tertullianus, De praescriptionibus adversus haereticos, col. 0033C (cc 73): «Matth., XVIII, 16 (nota de Migne)» (v. 16)
+- Tertullianus, De pudicitia, col. 1026A (cc 74): «Matth., XVIII, 22 (nota de Migne)» (v. 22)
+- Tertullianus, De patientia, col. 1267B (cc 48): «Matth., XVIII»
+- Tertuliano (c. 160–c. 225): mais 2 lugar(es) que citam ou tratam Mt 18, fora do teto.
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0816D (cc 11258): «Matth. XVIII, 20 (nota de Migne)» (v. 20)
+- Bernardus Claraevallensis, In dedicatione ecclesiae, col. 0530C (cc 11229): «Matth. XVIII, 3» (v. 3)
+- Bernardus Claraevallensis, Epistolae, col. 0303A (cc 21392): «Matth. XVIII, 3» (v. 3)
+- São Bernardo de Claraval (1090–1153): mais 25 lugar(es) que citam ou tratam Mt 18, fora do teto.
+- Joannes Cassianus, Collationes, col. 0809A (cc 7530): «Matth. XVIII» (v. 19)
+- Beda, Allegorica expositio in Parabolas Salomonis, col. 0971D (cc 8458): «Matth. XVIII» (v. 15)
+- Beda, Allegorica expositio in Samuelem, col. 0523C (cc 8459): «Matth. XVIII» (v. 4)
+- Outros Padres latinos (vários): mais 34 lugar(es) que citam ou tratam Mt 18, fora do teto.

@@ -1,0 +1,22 @@
+# Liturgia: Mateus 13 nos comuns, santos, defuntos e rituais
+- Autor: Liturgia da Igreja
+- Obra: Lecionário (comuns, defuntos, santoral, rituais, votivas)
+- Passagem: Mt 13; 10 indicação(ões)
+- Edição: tabelas de Felix Just, S.J.
+- Fonte: https://catholic-resources.org/Lectionary/ (tabelas 2002USL)
+- Cobre: indicações de uso
+- Oriental: não
+- Língua: en
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/mt-mod-igreja.py
+- Uso: só base litúrgica
+
+- **2002USL-Masses-Commons**: 725-730: Common of Doctors of the Church | 725: Reading I from the OT 1) 1 Kgs 3:11-14 2) Wis 7:7-10, 15-16 3) Sir 15:1-6 4) Sir 39:6-10 726: Reading I from the NT during Easter 1) Acts 2:14a, 22-24, 32-36 2) Acts 13:26-33 | 727: 1) Ps 19:8, 9, 10, 1
+- **2002USL-Masses-Commons**: 737-742: Common of Holy Men and Women | 737: Reading I from the OT 1) Gen 12:1-4a 2) Lev 19:1-2, 17-18 3) Deut 6:3-9 4) Deut 10:8-9 5) 1 Kgs 19:4-9a, 11-15a 6) 1 Kgs 19:16b, 19-21 7) Tob 8:4b-8 (Vulg. 8:5-7) 8) Tob 12:6-14a (Vulg. 12:6-13) 9) Jdt 8:2
+- **2002USL-Masses-Various**: 912-916: 19. For Productive Land | 912: 1) Gen 1:11-12 2) Isa 55:6-13 | 913: 1) 2 Cor 9:8-11 2) Jas 5:7-8, 16c-18 | 914: 1) Ps 65:10, 11-12, 13-14 2) Ps 104:1-2a, 14-15, 24, 27-28 3) Ps 107:35-36, 37-38, 41-42 | 915: 1) Ps 85:13 2) Ps 126:5 | 916: 1)
+- **2002USL-Sanctoral**: 516 | Jan. 21 | St. Agnes, virgin and martyr | Mem. | Common of Martyrs, or Common of Virgins | 1 Cor 1:26-31 (#740.2) | Ps 23:1b-3a, 4, 5, 6 (#739.4) | x | John 15:9b, 5b (#741.13) | Matt 13:44-46 (#742.5)
+- **2002USL-Sanctoral**: 559 | May 1 | St. Joseph the Worker | . | PROPER | Gen 1:26—2:3 or Col 3:14-15, 17, 23-24 | Ps 90:2, 3-4, 12-13, 14+16 | x | Ps 68:20 | Matt 13:54-58
+- **2002USL-Sanctoral**: 606 | July 26 | Sts. Joachim and Anne, parents of the Blessed Virgin Mary | Mem. | (Specially chosen readings, but not “proper”, i.e. not mandatory) | Sir 44:1, 10-15 | Ps 132:11, 13-14, 17-18 | x | cf. Luke 2:25c | Matt 13:16-17
+- **2002USL-Sanctoral**: 628 | Aug. 23 | St. Rose of Lima, virgin | . | Common of Virgins, or Common of Holy Men and Women: For Religious | 2 Cor 10:17—11:2 (#734.2) | Ps 148:1bc-2, 11-13a, 13c-14 (#733.2) | x | John 15:9b, 5b (#741.13) | Matt 13:44-46 (#742.5)
+- **2002USL-Sanctoral**: 648 | Sept. 30 | St. Jerome, priest and doctor of the Church | Mem. | Common of Doctors of the Church, or Common of Pastors | 2 Tim 3:14-17 | Ps 119:9, 10, 11, 12, 13, 14 (#727.3) | x | cf. Acts 16:14b (#729.5) | Matt 13:47-52 (#730.3)
+- **2002USL-Sanctoral**: 655B | Oct. 9 | St. John Henry Newman, priest and doctor of the Church | . | Common of Doctors of the Church | Sir 39:6-10 (#725.4) | Ps 40:2+4ab, 7-8a, 8b-9, 10 (#721.3) | x | Matt 23:9b, 10b (#723.1) | Matt 13:47-52 (#730.3)
+- **2002USL-Sanctoral**: 675 | Nov. 15 | St. Albert the Great, bishop and doctor of the Church | . | Common of Pastors, or Common of Doctors of the Church | Sir 15:1-6 (#725.3) | Ps 119:9, 10, 11, 12, 13, 14 (#727.3) | x | cf. Acts 16:14b (#729.5) | Matt 13:47-52 (#730.3)

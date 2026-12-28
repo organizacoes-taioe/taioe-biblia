@@ -1,0 +1,32 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Sermones inediti, col. 0932 (cc 7505): «Matth. XII, 41» (v. 41)
+- Augustinus Hipponensis, Epistolae, col. 0814 (cc 7300): «Matth. XII, 32» (v. 32)
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0846 (cc 7329): «Matth. XII, 40» (v. 40)
+- Santo Agostinho (354–430): mais 35 lugar(es) que citam ou tratam Mt 12, fora do teto.
+- Ambrosius Mediolanensis, De fuga saeculi, col. 0579C (cc 6954): «Matth. XII, 40» (v. 40)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1120B (cc 6956): «Matth. XII, 28 (nota de Migne)» (v. 28)
+- Ambrosius Mediolanensis, De fuga saeculi, col. 0572C (cc 6954): «Matth. XII, 48» (v. 48)
+- Santo Ambrósio (c. 340–397): mais 18 lugar(es) que citam ou tratam Mt 12, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Abacuc, col. 1314C (cc 7174): «Matth. XII» (v. 24)
+- Hieronymus Stridonensis, Epistolae, col. 0477 (cc 7132): «Matth. 12. 32» (v. 32)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0319B (cc 7170): «Matth. XII, 15» (v. 15)
+- São Jerônimo (c. 347–420), fora do comentário: mais 38 lugar(es) que citam ou tratam Mt 12, fora do teto.
+- Gregorius I, Expositio in psalmos poenitentiales, col. 0590D (cc 8104): «Matth. XII, 35» (v. 35)
+- Gregorius I, Expositio in psalmos poenitentiales, col. 0591B (cc 8104): «Matth. XII, 32 (nota de Migne)» (v. 32)
+- Gregorius I, Homiliae in Ezechielem, col. 0894A (cc 21412): «Matth. XII, 28 (nota de Migne)» (v. 28)
+- São Gregório Magno (c. 540–604): mais 10 lugar(es) que citam ou tratam Mt 12, fora do teto.
+- Cyprianus Carthaginensis, De unitate ecclesiae, col. 0502A (cc 127): «Matth. XII, 30» (v. 30)
+- Cyprianus Carthaginensis, Testimonia ad Quirinum [CSEL], col. 174 (cc 15040): «Matth. 12, 30» (v. 30)
+- Tertullianus, De anima, col. 0742B (cc 66): «Matt. XII» (v. 40)
+- Tertullianus, Adversus Marcionem, col. 0314B (cc 63): «Matth. XII, 37» (v. 37)
+- Tertullianus, De idololatria, col. 0691A (cc 46): «Matth., XII, 37» (v. 37)
+- Tertuliano (c. 160–c. 225): mais 2 lugar(es) que citam ou tratam Mt 12, fora do teto.
+- Bernardus Claraevallensis, In dedicatione ecclesiae, col. 0523A (cc 11229): «Matth. XII, 25» (v. 25)
+- Bernardus Claraevallensis, Epistolae, col. 0462A (cc 21392): «Matth. XII, 35 (nota de Migne)» (v. 35)
+- Bernardus Claraevallensis, Epistolae, col. 0495C (cc 21392): «Matt. XII, 42» (v. 42)
+- São Bernardo de Claraval (1090–1153): mais 13 lugar(es) que citam ou tratam Mt 12, fora do teto.
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0797C (cc 21450): «Matth. XII, 18» (v. 18)
+- Beda, Explanatio Apocalypsis, col. 0205C (cc 8490): «Matth. XII» (v. 33)
+- Beda, Allegorica expositio in Cantica canticorum, col. 1093B (cc 8455): «Matth. XII» (v. 33)
+- Outros Padres latinos (vários): mais 35 lugar(es) que citam ou tratam Mt 12, fora do teto.

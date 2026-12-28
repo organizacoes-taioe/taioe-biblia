@@ -1,0 +1,66 @@
+# Pistas (mod-papas)
+
+- 10 maggio 1989 (Mt 9, 38), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890510.html
+- 15 maggio 1991 (Mt 9, 38), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910515.html
+- Reconciliatio et Paenitentia (2 de dezembro de 1984) (Mt 9, 2-7 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html
+- 31 de dezembro de 2006, Te Deum (Mt 9, 23), só cita — http://www.vatican.va/content/benedict-xvi/pt/homilies/2006/documents/hf_ben-xvi_hom_20061231_te-deum.html
+- 25 novembre 1987 (Mt 9, 1-8), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871125.html
+- 13 gennaio 1988 (Mt 9, 37), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880113.html
+- 13 luglio 1988 (Mt 9, 6), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880713.html
+- Gaudium et spes (Mt. 9,15 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 9,15 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 9,15 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 9,15 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 9,15 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 9,15 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 9,15 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 9,15), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Presbyterorum ordinis (Mt. 9,36 [nota]), só cita — cache/levitico/modernos/papas/vat2-po.html
+- Laborem Exercens (14 de setembro de 1981) (Mt 9, 37 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_14091981_laborem-exercens.html
+- Gaudium et spes (Mt 9,15 [nota]), só cita — cache/2corintios/modernos5/vat/gs.html
+- Gaudium et spes (Mt. 9, 15 [nota]), só cita — cache/2corintios/modernos5/vat/gsla.html
+- Quaresima 2016: "Misericordia io voglio e non sacrifici" (Mt 9,13). Le opere di misericordia nel cammino giubilare (Mt 9,13), só cita — https://www.vatican.va/content/francesco/it/messages/lent/documents/papa-francesco_20151004_messaggio-quaresima2016.html
+- 16 febbraio 1994 (Mt 9, 12-13), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1994/documents/hf_jp-ii_aud_19940216.html
+- Udienza Generale dell'11 gennaio 2023 - Catechesi. La passione per l’evangelizzazione: lo zelo apostolico del credente. La chiamata all’apostolato (Mt 9,9-13) (Mt 9,9-13), só cita — https://www.vatican.va/content/francesco/it/audiences/2023/documents/20230111-udienza-generale.html
+- Udienza Generale del 25 marzo 2015: Preghiera per il Sinodo sulla famiglia (Mt 9,36), só cita — https://www.vatican.va/content/francesco/it/audiences/2015/documents/papa-francesco_20150325_udienza-generale.html
+- Santa Messa e Canonizzazione della Beata Teresa di Calcutta (4 settembre 2016) (Mt 9,13), só cita — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160904_omelia-canonizzazione-madre-teresa.html
+- Dignitatis Humanae (Mt. 9, 28-29 [nota]), só cita — cache/2corintios/modernos67/vat/sel/vat-ii_decl_19651207_dignitatis-humanae_lt.html
+- Pastores Dabo Vobis (25 de março de 1992) (Mt 9,38) — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_25031992_pastores-dabo-vobis.html
+- 16 dicembre 1987 (Mt 9, 20-22) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871216.html
+- 16 dicembre 1987 (Mt 9, 28-29) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871216.html
+- 16 dicembre 1987 (Mt 9, 2) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871216.html
+- 21 settembre 1988 (Mt 9, 37-38) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880921.html
+- 9 novembre 1988 (Mt 9, 35) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881109.html
+- 16 novembre 1988 (Mt 9, 13) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881116.html
+- 22 febbraio 1989 (Mt 9,3-8) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890222.html
+- 4 aprile 1990 (Mt 9, 12) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900404.html
+- Angelus, 8 de junho de 2008 (Mt 9, 12-13) — http://www.vatican.va/content/benedict-xvi/pt/angelus/2008/documents/hf_ben-xvi_ang_20080608.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Mt 9, 6) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Mt 9, 9-13) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Mt 9, 2) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- Misericordiae Vultus - Bula de proclamação do Jubileu Extraordinário da Misericórdia (11 de abril de 2015) (Mt 9, 36) — https://www.vatican.va/content/francesco/pt/bulls/documents/papa-francesco_bolla_20150411_misericordiae-vultus.html
+- Misericordiae Vultus - Bula de proclamação do Jubileu Extraordinário da Misericórdia (11 de abril de 2015) (Mt 9, 13) — https://www.vatican.va/content/francesco/pt/bulls/documents/papa-francesco_bolla_20150411_misericordiae-vultus.html
+- Gaudium et spes (Mt. 9,15 [nota]) — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 9,15 [nota]) — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 9,15 [nota]) — cache/levitico/modernos/papas/vat2-gs.html
+- Presbyterorum ordinis (Mt. 9,36 [nota]) — cache/levitico/modernos/papas/vat2-po.html
+- Udienza Generale del 1° marzo 2006: Mercoledì delle Ceneri - La Quaresima: un itinerario di riflessione e di intensa preghiera (Mt 9,36) — http://www.vatican.va/content/benedict-xvi/it/audiences/2006/documents/hf_ben-xvi_aud_20060301.html
+- Udienza Generale del 8 ottobre 2008: San Paolo (7). La relazione con il Gesù storico (Mt 9,10-13) — http://www.vatican.va/content/benedict-xvi/it/audiences/2008/documents/hf_ben-xvi_aud_20081008.html
+- Messaggio di Benedetto XVI per la Quaresima 2006 (Mt 9,36) — http://www.vatican.va/content/benedict-xvi/it/messages/lent/documents/hf_ben-xvi_mes_20050929_lent-2006.html
+- Quaresima 2000 (Mt 9, 35) — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_20000127_lent-2000.html
+- V domenica di Pasqua – Celebrazione Eucaristica per l’Inizio del Ministero Petrino del Vescovo di Roma Leone XIV (18 maggio 2025) (Mt 9,36) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250518-inizio-pontificato.html
+- Udienza Generale del 19 febbraio 2014 (Mt 9,1-8) — https://www.vatican.va/content/francesco/it/audiences/2014/documents/papa-francesco_20140219_udienza-generale.html
+- Udienza Generale del 13 aprile 2016: 14. Misericordia io voglio e non sacrifici (Mt 9,13) (Mt 9,13) — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20160413_udienza-generale.html
+- Udienza Giubilare del 18 giugno 2016: Misericordia e conversione (cfr. Lc 24,45-48) (Mt 9,9-13) — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20160618_udienza-giubilare.html
+- Udienza Generale del 31 agosto 2016: 27. La misericordia offre dignità (cfr Mt 9,20-22) (Mt 9,20-22) — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20160831_udienza-generale.html
+- Udienza Generale del 30 settembre 2020 - Catechesi “Guarire il mondo”: 9. Preparare il futuro insieme a Gesù che salva e guarisce (Mt 9,35) — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200930_udienza-generale.html
+- Visita Pastorale a Torino: Concelebrazione eucaristica (Piazza Vittorio, 21 giugno 2015) (Mt 9,12-13) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150621_omelia-torino.html
+- Santa Messa celebrata per gli operai del centro industriale del Vaticano (7 luglio 2017) (Mt 9,9) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170707_omelia-operai-centroindustriale-vaticano.html
+- Santa Messa celebrata per gli operai del centro industriale del Vaticano (7 luglio 2017) (Mt 9,11-13) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170707_omelia-operai-centroindustriale-vaticano.html
+- Santa Messa celebrata per gli operai del centro industriale del Vaticano (7 luglio 2017) (Mt 9,12-13) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170707_omelia-operai-centroindustriale-vaticano.html
+- Celebrazione Eucaristica in occasione dell'anniversario della visita a Lampedusa (8 luglio 2019) (Mt 9,18-26) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190708_omelia-migranti.html
+- Viaggio Apostolico a Cipro e in Grecia: Santa Messa presso il “GSP Stadium” a Nicosia (3 dicembre 2021) (Mt 9,27) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/20211203-cipro-messa.html
+- Viaggio Apostolico a Cipro e in Grecia: Santa Messa presso il “GSP Stadium” a Nicosia (3 dicembre 2021) (Mt 9,30-31) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/20211203-cipro-messa.html
+- Viaggio Apostolico a Cipro e in Grecia: Santa Messa presso il “GSP Stadium” a Nicosia (3 dicembre 2021) (Mt 9,28) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/20211203-cipro-messa.html
+- Viaggio Apostolico a Malta: Santa Messa (Floriana, 3 aprile 2022) (Mt 9,12) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220403-malta-messa-floriana.html
+- Viaggio Apostolico nella Repubblica Democratica del Congo: Santa Messa presso l'Aeroporto "Ndolo" (Kinshasa, 1° febbraio 2023) (Mt 9,13) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230201-omelia-repdem-congo.html

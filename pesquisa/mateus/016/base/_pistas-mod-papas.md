@@ -1,0 +1,122 @@
+# Pistas (mod-papas)
+
+- Lumen gentium (Mt. 16,18), só cita — cache/eclesiastico/modernos/papas/lumen.html
+- Lumen gentium (Mt. 16, 21), só cita — cache/eclesiastico/modernos/papas/lumen.html
+- 17 maggio 1989 (Mt 16, 6-11), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890517.html
+- 21 febbraio 1990 (Mt 16, 18), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900221.html
+- Reconciliatio et Paenitentia (2 de dezembro de 1984) (Mt 16, 24-26 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html
+- Veritatis Splendor (6 de agosto de 1993) (Mt 16, 16), só cita — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html
+- Verbum Domini: Exortação Apostólica Pós-Sinodal sobre a Palavra de Deus na vida e na missão da Igreja (30 de setembro de 2010) (Mt 16, 17 [nota]), só cita — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20100930_verbum-domini.html
+- Verbum Domini: Exortação Apostólica Pós-Sinodal sobre a Palavra de Deus na vida e na missão da Igreja (30 de setembro de 2010) (Mt 16, 17), só cita — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20100930_verbum-domini.html
+- 27 maggio 1987 (Mt 16, 16), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870527.html
+- 26 agosto 1987 (Mt 16, 16), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870826.html
+- 30 settembre 1987 (Mt 16, 27), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870930.html
+- 4 novembre 1987 (Mt 16, 18-19), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871104.html
+- 22 giugno 1988 (Mt 16, 18-19), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880622.html
+- Salvifici Doloris (11 de fevereiro de 1984) (Matth. 16, 23 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- Gaudium et spes (Mt. 16,26 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 16,26 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 16,24 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 16,26 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 16,26 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 16,26 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 16,26 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 16,26 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 16,26 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 16,26 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt 16,24 [nota]), só cita — cache/2corintios/modernos5/vat/gs.html
+- Gaudium et spes (Mt 16,26 [nota]), só cita — cache/2corintios/modernos5/vat/gs.html
+- Gaudium et spes (Mt. 16, 24 [nota]), só cita — cache/2corintios/modernos5/vat/gsla.html
+- Gaudium et spes (Mt. 16, 26 [nota]), só cita — cache/2corintios/modernos5/vat/gsla.html
+- Haerent animo (die 4 Augusti anno 1908) (Mt 16, 24), só cita — http://www.vatican.va/content/pius-x/la/apost_exhortations/documents/hf_p-x_exh_19080804_haerent-animo.html
+- Lumen gentium (Mt 16,18), só cita — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Mt 16,18), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Lumen gentium (Mt 16,18), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Salvifici Doloris (11 febbraio 1984) (Matth. 16, 23 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- 16 febbraio 1983 (Mt 16, 24), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1983/documents/hf_jp-ii_aud_19830216.html
+- 24 febbraio 1993 (Mt 16, 16), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1993/documents/hf_jp-ii_aud_19930224.html
+- 12 febbraio 1986, Prima stazione quaresimale a Santa Sabina nel Mercoledì delle Ceneri (Mt 16, 26), só cita — http://www.vatican.va/content/john-paul-ii/it/homilies/1986/documents/hf_jp-ii_hom_19860212_santa-sabina.html
+- Viaggio Apostolico in Mongolia: Santa Messa all’interno della “Steppe Arena” (Ulaanbaatar, 3 settembre 2023) (Mt 16,23), só cita — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230903-mongolia-omelia.html
+- Domenica delle Palme - XXXII Giornata Mondiale della Gioventù (9 aprile 2017) (Mt 16,24), só cita — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170409_omelia-palme.html
+- Santa Messa e benedizione dei Palli per i nuovi Arcivescovi Metropoliti nella Solennità dei Santi Apostoli Pietro e Paolo (29 giugno 2018) (Mt 16,22), só cita — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180629_omelia-pallio.html
+- Udienza Generale del 28 agosto 2019 - Catechesi sugli Atti degli Apostoli: 7. «Quando Pietro passava…» (At 5,15). Pietro, principale testimone del Risorto (Mt 16,18), só cita — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190828_udienza-generale.html
+- Santa Messa e benedizione dei Palli per i nuovi Arcivescovi Metropoliti nella Solennità dei Santi Apostoli Pietro e Paolo (29 giugno 2021) (Mt 16,22), só cita — https://www.vatican.va/content/francesco/it/homilies/2021/documents/papa-francesco_20210629_omelia-pallio.html
+- Santa Messa pro Ecclesia celebrata dal Romano Pontefice Leone XIV con i Cardinali (9 maggio 2025) (Mt 16,16), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250509-messa-cardinali.html
+- Santa Messa pro Ecclesia celebrata dal Romano Pontefice Leone XIV con i Cardinali (9 maggio 2025) (Mt 16,13), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250509-messa-cardinali.html
+- Santa Messa pro Ecclesia celebrata dal Romano Pontefice Leone XIV con i Cardinali (9 maggio 2025) (Mt 16,16), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250509-messa-cardinali.html
+- Viaggio Apostolico in Spagna: Preghiera dell'Ora Media nella Cattedrale della Santa Croce e Sant'Eulalia (Barcellona, 9 giugno 2026) (Mt 16,24-26), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260609-spagna-preghiera-ora-media.html
+- Santi Pietro e Paolo, apostoli – Santa Messa con la benedizione e l’imposizione dei Palli ai nuovi Arcivescovi Metropoliti (29 giugno 2026) (Mt 16,19), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260629-pietro-e-paolo.html
+- Santa Messa e Processione mariana sul Lago (Castel Gandolfo, 29 agosto 2026) (Mt 16,21), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260829-processione-castelgandolfo.html
+- Ecclesiam Suam (6 agosto 1964) (Mt 16,18 [nota]), só cita — http://www.vatican.va/content/paul-vi/it/encyclicals/documents/hf_p-vi_enc_06081964_ecclesiam.html
+- Novo Millennio Ineunte (6 de janeiro de 2001) (Mt 16,17) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/2001/documents/hf_jp-ii_apl_20010106_novo-millennio-ineunte.html
+- 25 de junho de 2003 (Mt 16, 17-18) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2003/documents/hf_jp-ii_aud_20030625.html
+- Centesimus Annus (1º de maio de 1991) (Mt 16, 19) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_01051991_centesimus-annus.html
+- 7 gennaio 1987 (Mt 16, 13-15) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870107.html
+- 7 gennaio 1987 (Mt 16, 16) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870107.html
+- 4 marzo 1987 (Mt 16, 13-16) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870304.html
+- 4 marzo 1987 (Mt 16, 18) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870304.html
+- 4 marzo 1987 (Mt 16, 2) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870304.html
+- 13 maggio 1987 (Mt 16, 16) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870513.html
+- 27 maggio 1987 (Mt 16, 16) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870527.html
+- 3 giugno 1987 (Mt 16, 17) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870603.html
+- 26 agosto 1987 (Mt 16, 28) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870826.html
+- 21 ottobre 1987 (Mt 16, 16) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871021.html
+- 28 ottobre 1987 (Mt 16, 24-25) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871028.html
+- 4 novembre 1987 (Mt 16, 18-19) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871104.html
+- 2 marzo 1988 (Mt 16, 13) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880302.html
+- 2 marzo 1988 (Mt 16, 17) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880302.html
+- 1° giugno 1988 (Mt 16, 16) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880601.html
+- 15 giugno 1988 (Mt 16, 18) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880615.html
+- 17 agosto 1988 (Mt 16, 24) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880817.html
+- 7 settembre 1988 (Mt 16, 22) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880907.html
+- 5 ottobre 1988 (Mt 16, 16) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881005.html
+- 5 ottobre 1988 (Mt 16, 22) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881005.html
+- 1° marzo 1989 (Mt 16, 21) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890301.html
+- 30 agosto 1989 (Mt 16, 18) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890830.html
+- 25 ottobre 1989 (Mt 16, 15-16) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19891025.html
+- 11 aprile 1990 (Mt 16, 22) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900411.html
+- 24 luglio 1991 (Mt 16, 18) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910724.html
+- "Gaudete et exsultate": Exortação Apostólica sobre a chamada à santidade no mundo atual (19 de março de 2018) (Mt 16, 25) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html
+- Lumen gentium (Mt 16,18) — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Mt 16,18-19) — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Mt 16,18-19) — cache/2corintios/modernos5/vat/lgla.html
+- Lumen gentium (Mt. 16,18) — cache/eclesiastico/modernos/papas/lumen.html
+- Lumen gentium (Mt. 16, 18-19) — cache/eclesiastico/modernos/papas/lumen.html
+- Gaudium et spes (Mt. 16,26 [nota]) — cache/levitico/modernos/papas/vat2-gs.html
+- Angelus, 4 marzo 2012 (Mt 16,23) — http://www.vatican.va/content/benedict-xvi/it/angelus/2012/documents/hf_ben-xvi_ang_20120304.html
+- Redemptoris Missio (7 dicembre 1990) (Mt 16,16) — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Redemptoris Missio (7 dicembre 1990) (Mt 16,18) — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Santa Messa pro Ecclesia celebrata dal Romano Pontefice Leone XIV con i Cardinali (9 maggio 2025) (Mt 16,13) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250509-messa-cardinali.html
+- Celebrazione Eucaristica con l’imposizione del Pallio ad Arcivescovi Metropoliti (29 giugno 2025) (Mt 16,15) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250629-omelia-pallio.html
+- Chiesa Sant'Anselmo all'Aventino: Santa Messa (11 novembre 2025) (Mt 16,18) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20251111-messa-san-martino.html
+- Chiesa Sant'Anselmo all'Aventino: Santa Messa (11 novembre 2025) (Mt 16,17) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20251111-messa-san-martino.html
+- Maria santissima Madre di Dio – Primi Vespri e Te Deum in ringraziamento per l’anno trascorso (31 dicembre 2025) (Mt 16,18) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20251231-te-deum.html
+- Visita pastorale alla Parrocchia “Ascensione di Nostro Signore Gesù Cristo” (1° marzo 2026) (Mt 16,23) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260301-visita-pastorale-settore-est.html
+- Santi Pietro e Paolo, apostoli – Santa Messa con la benedizione e l’imposizione dei Palli ai nuovi Arcivescovi Metropoliti (29 giugno 2026) (Mt 16,13-19) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260629-pietro-e-paolo.html
+- Visita Pastorale ad Assisi: Santa Messa per i partecipanti all'incontro "Go! Franciscan Youth Meeting" (Basilica di Santa Maria degli Angeli, 6 agosto 2026) (Mt 16, 21-26) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260806-visita-assisi-messa.html
+- Visita Pastorale a Rimini: Santa Messa con i Fedeli della Diocesi (22 agosto 2026) (Mt 16,13-20) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260822-visita-rimini-messa.html
+- Visita Pastorale a Rimini: Santa Messa con i Fedeli della Diocesi (22 agosto 2026) (Mt 16,19-20) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260822-visita-rimini-messa.html
+- Santa Messa e Processione mariana sul Lago (Castel Gandolfo, 29 agosto 2026) (Mt 16,22) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260829-processione-castelgandolfo.html
+- Santa Messa e Processione mariana sul Lago (Castel Gandolfo, 29 agosto 2026) (Mt 16,25) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260829-processione-castelgandolfo.html
+- Ecclesiam Suam (6 agosto 1964) (Mt 16,16 [nota]) — http://www.vatican.va/content/paul-vi/it/encyclicals/documents/hf_p-vi_enc_06081964_ecclesiam.html
+- Udienza Generale del 2 ottobre 2013 (Mt 16,18) — https://www.vatican.va/content/francesco/it/audiences/2013/documents/papa-francesco_20131002_udienza-generale.html
+- Solennità dei Santi Apostoli Pietro e Paolo - Santa Messa e imposizione del Pallio ai nuovi Metropoliti (29 giugno 2013) (Mt 16,16) — https://www.vatican.va/content/francesco/it/homilies/2013/documents/papa-francesco_20130629_omelia-pallio.html
+- Santa Messa e benedizione dei Palli per i nuovi Metropoliti nella Solennità dei Santi Apostoli Pietro e Paolo (29 giugno 2015) (Mt 16,13-18) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150629_omelia-pallio.html
+- Visita Pastorale - Firenze: Santa Messa nello Stadio Comunale “Artemio Franchi” (10 novembre 2015) (Mt 16,13) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20151110_omelia-firenze.html
+- Visita Pastorale - Firenze: Santa Messa nello Stadio Comunale “Artemio Franchi” (10 novembre 2015) (Mt 16,15) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20151110_omelia-firenze.html
+- Giubileo Straordinario della Misericordia: Giubileo della Curia Romana (22 febbraio 2016) (Mt 16,15) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160222_giubileo-omelia-curia-romana.html
+- Giubileo Straordinario della Misericordia: Giubileo della Curia Romana (22 febbraio 2016) (Mt 16,16) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160222_giubileo-omelia-curia-romana.html
+- Santa Messa e benedizione dei Palli per i nuovi Metropoliti nella Solennità dei Santi Apostoli Pietro e Paolo (29 giugno 2016) (Mt 16,13-19) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160629_omelia-pallio.html
+- Santa Messa e benedizione dei Palli per i nuovi Metropoliti nella Solennità dei Santi Apostoli Pietro e Paolo (29 giugno 2017) (Mt 16,13) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170629_omelia-pallio.html
+- Santa Messa e benedizione dei Palli per i nuovi Arcivescovi Metropoliti nella Solennità dei Santi Apostoli Pietro e Paolo (29 giugno 2018) (Mt 16,19) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180629_omelia-pallio.html
+- Santa Messa e benedizione dei Palli per i nuovi Arcivescovi Metropoliti nella Solennità dei Santi Apostoli Pietro e Paolo (29 giugno 2018) (Mt 16,15) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180629_omelia-pallio.html
+- Santa Messa e benedizione dei Palli per i nuovi Arcivescovi Metropoliti nella Solennità dei Santi Apostoli Pietro e Paolo (29 giugno 2018) (Mt 16,16) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180629_omelia-pallio.html
+- Santa Messa e benedizione dei Palli per i nuovi Arcivescovi Metropoliti nella Solennità dei Santi Apostoli Pietro e Paolo (29 giugno 2018) (Mt 16,21) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180629_omelia-pallio.html
+- Santa Messa e benedizione dei Palli per i nuovi Arcivescovi Metropoliti nella Solennità dei Santi Apostoli Pietro e Paolo (29 giugno 2019) (Mt 16,13) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190629_omelia-pallio.html
+- Santa Messa e benedizione dei Palli per i nuovi Arcivescovi Metropoliti nella Solennità dei Santi Apostoli Pietro e Paolo (29 giugno 2020) (Mt 16,15) — https://www.vatican.va/content/francesco/it/homilies/2020/documents/papa-francesco_20200629_omelia-pallio.html
+- Santa Messa e benedizione dei Palli per i nuovi Arcivescovi Metropoliti nella Solennità dei Santi Apostoli Pietro e Paolo (29 giugno 2021) (Mt 16,19) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/papa-francesco_20210629_omelia-pallio.html
+- Santa Messa e benedizione dei Palli per i nuovi Arcivescovi Metropoliti nella Solennità dei Santi Apostoli Pietro e Paolo (29 giugno 2023) (Mt 16,15) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230629-omelia-pallio.html
+- Santa Messa e benedizione dei Palli per i nuovi Arcivescovi Metropoliti nella Solennità dei Santi Apostoli Pietro e Paolo (29 giugno 2023) (Mt 16,16) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230629-omelia-pallio.html
+- Viaggio Apostolico in Mongolia: Santa Messa all’interno della “Steppe Arena” (Ulaanbaatar, 3 settembre 2023) (Mt 16,24-25) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230903-mongolia-omelia.html
+- Viaggio Apostolico in Mongolia: Santa Messa all’interno della “Steppe Arena” (Ulaanbaatar, 3 settembre 2023) (Mt 16,21-23) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230903-mongolia-omelia.html
+- Quaresima 2023: Ascesi quaresimale, itinerario sinodale (Mt 16,23) — https://www.vatican.va/content/francesco/it/messages/lent/documents/20230125-messaggio-quaresima.html

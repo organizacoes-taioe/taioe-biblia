@@ -1,0 +1,26 @@
+# Pistas (gregos-citacoes)
+
+- Santo Atanásio de Alexandria (há obras atribuídas), ath De synodis Arimini in Italia et Seleuciae in Isauria: cita o capítulo (passou do teto).
+- Santo Atanásio de Alexandria (há obras atribuídas), ath Syntagma ad quendam politicum: cita o capítulo (passou do teto).
+- Santo Atanásio de Alexandria (há obras atribuídas), ath Epistulae quattuor ad Serapionem: cita o capítulo (passou do teto).
+- Santo Atanásio de Alexandria (há obras atribuídas), ath De synodis Arimini in Italia et Seleuciae in Isauria: cita o capítulo (passou do teto).
+- São Basílio Magno, bas Adversus Eunomium: cita o capítulo (passou do teto).
+- São Basílio Magno, bas Adversus Eunomium: cita o capítulo (passou do teto).
+- São Basílio Magno, bas Adversus Eunomium: cita o capítulo (passou do teto).
+- São Basílio Magno, bas Epistulae: cita o capítulo (passou do teto).
+- São Basílio Magno, bas Epistulae: cita o capítulo (passou do teto).
+- São Basílio Magno, bas Epistulae: cita o capítulo (passou do teto).
+- São Basílio Magno, bas Adversus Eunomium: cita o capítulo (passou do teto).
+- São Basílio Magno, bas Epistulae: cita o capítulo (passou do teto).
+- São Basílio Magno, bas Epistulae: cita o capítulo (passou do teto).
+- São Basílio Magno, bas Adversus Eunomium: cita o capítulo (passou do teto).
+- São João Damasceno, dam Expositio fidei: cita o capítulo (passou do teto).
+- São João Damasceno, dam Vita Barlaam et Joasaph: cita o capítulo (passou do teto).
+- São João Damasceno, dam Vita Barlaam et Joasaph: cita o capítulo (passou do teto).
+- São João Damasceno, dam Passio sancti Artemii: cita o capítulo (passou do teto).
+- São João Damasceno, dam Vita Barlaam et Joasaph: cita o capítulo (passou do teto).
+- São João Damasceno, dam Expositio fidei: cita o capítulo (passou do teto).
+- São João Damasceno, dam Institutio elementaris: cita o capítulo (passou do teto).
+- São João Damasceno, dam Passio sancti Artemii: cita o capítulo (passou do teto).
+- São João Damasceno, dam Vita Barlaam et Joasaph: cita o capítulo (passou do teto).
+- São João Damasceno, dam Vita Barlaam et Joasaph: cita o capítulo (passou do teto).

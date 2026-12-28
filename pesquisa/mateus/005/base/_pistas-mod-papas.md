@@ -1,0 +1,248 @@
+# Pistas (mod-papas)
+
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Mt 5, 28), só cita — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- Lumen gentium (Mt. 5, 13-16), só cita — cache/eclesiastico/modernos/papas/lumen.html
+- Lumen gentium (Mt. 5, 19-20 [nota]), só cita — cache/eclesiastico/modernos/papas/lumen.html
+- Lumen gentium (Mt. 5,0), só cita — cache/eclesiastico/modernos/papas/lumen.html
+- Lumen gentium (Mt. 5,3 [nota]), só cita — cache/eclesiastico/modernos/papas/lumen.html
+- Lumen gentium (Mt. 5, 19-20), só cita — cache/eclesiastico/modernos/papas/lumen.html
+- Lumen gentium (Mt. 5,3), só cita — cache/eclesiastico/modernos/papas/lumen.html
+- Audiência Geral de 21 de novembro de 2018 - Os Mandamentos 14 (Mt 5, 3), só cita — https://www.vatican.va/content/francesco/pt/audiences/2018/documents/papa-francesco_20181121_udienza-generale.html
+- Evangelium Vitae (25 de março de 1995) (Mt 5, 48), só cita — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- 22 maggio 1991 (Mt 5, 5), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910522.html
+- 19 giugno 1991 (Mt 5, 4), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910619.html
+- 29 de maio de 2002 (Mt 5, 13-14), só cita — http://www.vatican.va/content/john-paul-ii/pt/audiences/2002/documents/hf_jp-ii_aud_20020529.html
+- 5 de março de 2003 (Mt 5, 9), só cita — http://www.vatican.va/content/john-paul-ii/pt/audiences/2003/documents/hf_jp-ii_aud_20030305.html
+- Veritatis Splendor (6 de agosto de 1993) (Mt 5, 48), só cita — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html
+- 25 de janeiro de 2006, Conclusão da Semana de Oração pela Unidade dos Cristãos (Mt 5, 14), só cita — http://www.vatican.va/content/benedict-xvi/pt/homilies/2006/documents/hf_ben-xvi_hom_20060125_conversion-st-paul.html
+- 4 febbraio 1987 (Mt 5, 17), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870204.html
+- 18 marzo 1987 (Mt 5, 20), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870318.html
+- 27 gennaio 1988 (Mt 5, 22), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880127.html
+- 20 aprile 1988 (Mt 5, 3-11), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880420.html
+- 8 giugno 1988 (Mt 5, 19), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880608.html
+- 7 settembre 1988 (Mt 5, 7), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880907.html
+- 8 febbraio 1989 (Mt 5, 16), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890208.html
+- Dei verbum (Mt. 5,17), só cita — cache/lamentacoes/modernos/papas/dei-verbum.html
+- Sacramentum Caritatis: Exortação Apostólica Pós-Sinodal sobre a Eucaristia fonte e ápice da vida e da missão da Igreja (22 de fevereiro de 2007) (Mt 5, 23-24), só cita — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20070222_sacramentum-caritatis.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Mt 5, 9), só cita — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Fratelli tutti (3 de outubro de 2020) (Mt 5, 45), só cita — https://www.vatican.va/content/francesco/pt/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html
+- Fratelli tutti (3 de outubro de 2020) (Mt 5, 44-46), só cita — https://www.vatican.va/content/francesco/pt/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html
+- Misericordiae Vultus - Bula de proclamação do Jubileu Extraordinário da Misericórdia (11 de abril de 2015) (Mt 5, 48), só cita — https://www.vatican.va/content/francesco/pt/bulls/documents/papa-francesco_bolla_20150411_misericordiae-vultus.html
+- Novo Millennio Ineunte (6 de janeiro de 2001) (Mt 5,48), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/2001/documents/hf_jp-ii_apl_20010106_novo-millennio-ineunte.html
+- Novo Millennio Ineunte (6 de janeiro de 2001) (Mt 5,14), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/2001/documents/hf_jp-ii_apl_20010106_novo-millennio-ineunte.html
+- Tertio Millennio Adveniente (10 de novembro de 1994) (Mt 5, 45), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1994/documents/hf_jp-ii_apl_19941110_tertio-millennio-adveniente.html
+- Gaudium et spes (Mt. 5, 45-47 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 5, 45-47 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 5, 45-47 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 5, 45-47 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 5, 45-47 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 5,9), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Presbyterorum ordinis (Mt. 5,10 [nota]), só cita — cache/levitico/modernos/papas/vat2-po.html
+- Visita Pastorale alla Parrocchia romana di Santa Maria Josefa del Cuore di Gesù a Castelverde (Castelverde di Lunghezza, 19 febbraio 2017) (Mt 5,38-39), só cita — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170219_omelia-visita-pastorale-castelverde.html
+- Depuis le Jour (8 septembre 1899) (Mt 5, 13), só cita — http://www.vatican.va/content/leo-xiii/fr/encyclicals/documents/hf_l-xiii_enc_08091899_depuis-le-jour.html
+- Depuis le Jour (8 septembre 1899) (Mt 5, 13), só cita — http://www.vatican.va/content/leo-xiii/fr/encyclicals/documents/hf_l-xiii_enc_08091899_depuis-le-jour.html
+- Dives in Misericordia (30 novembre 1980) (Mt 5, 7), só cita — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_30111980_dives-in-misericordia.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Mt 5,13-16), só cita — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Mt 5,9), só cita — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Quaresima 2020: «Vi supplichiamo in nome di Cristo: lasciatevi riconciliare con Dio» (2Cor 5,20) (Mt 5,13-14), só cita — https://www.vatican.va/content/francesco/it/messages/lent/documents/papa-francesco_20191007_messaggio-quaresima2020.html
+- Gaudium et spes (Mt 5,9), só cita — cache/2corintios/modernos5/vat/gs.html
+- Gaudium et spes (Mt 5,9), só cita — cache/2corintios/modernos5/vat/gsla.html
+- Haerent animo (die 4 Augusti anno 1908) (Mt 5, 13), só cita — http://www.vatican.va/content/pius-x/la/apost_exhortations/documents/hf_p-x_exh_19080804_haerent-animo.html
+- Lumen gentium (Mt 5,13-16), só cita — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Mt 5,19-20 [nota]), só cita — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Mt 5,10), só cita — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Mt 5,3 [nota]), só cita — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Mt 5,13-16), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Lumen gentium (Mt 5,19-20 [nota]), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Lumen gentium (Mt 5,10), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Lumen gentium (Mt 5,3-9), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Lumen gentium (Mt 5,48), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Lumen gentium (Mt 5,3 [nota]), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Messaggio di Benedetto XVI per la Quaresima 2012 (Mt 5,4), só cita — http://www.vatican.va/content/benedict-xvi/it/messages/lent/documents/hf_ben-xvi_mes_20111103_lent-2012.html
+- Messaggio di Benedetto XVI per la Quaresima 2012 (Mt 5,16), só cita — http://www.vatican.va/content/benedict-xvi/it/messages/lent/documents/hf_ben-xvi_mes_20111103_lent-2012.html
+- Quaresima 2022: «Non stanchiamoci di fare il bene; se infatti non desistiamo a suo tempo mieteremo. Poiché dunque ne abbiamo l’occasione, operiamo il bene verso tutti» (Gal 6,9-10a) (Mt 5,14-16), só cita — https://www.vatican.va/content/francesco/it/messages/lent/documents/20211111-messaggio-quaresima2022.html
+- 5 Marzo 2003, Mercoledì delle Ceneri (Mt 5, 9), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/2003/documents/hf_jp-ii_aud_20030305.html
+- Quaresima 1987 (Mt 5, 3), só cita — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_03031987_lent-1987.html
+- Quaresima 1988 (Mt 5,16), só cita — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_09021988_lent-1988.html
+- Quaresima 2001 (Mt 5, 44-45), só cita — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_20010206_lent-2001.html
+- Udienza Generale del 2 febbraio 2022 - Catechesi su San Giuseppe: 10. San Giuseppe e la comunione dei santi (Mt 5,9), só cita — https://www.vatican.va/content/francesco/it/audiences/2022/documents/20220202-udienza-generale.html
+- Viaggio Apostolico in Canada: Partecipazione al “Lac Ste. Anne Pilgrimage” e Liturgia della Parola presso il "Lac Ste. Anne" (26 luglio 2022) (Mt 5,38-48), só cita — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220726-omelia-lacsteanne-canada.html
+- Viaggio Apostolico del Santo Padre nel Regno del Bahrein: Santa Messa presso il "Bahrain National Stadium" (Awali, 5 novembre 2022) (Mt 5,9), só cita — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20221105-omelia-bahrain.html
+- Udienza Generale del 3 aprile 2024 - Catechesi. I vizi e le virtù. 13. La giustizia (Mt 5,6), só cita — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20240403-udienza-generale.html
+- Solennità dell'Epifania del Signore (6 gennaio 2025) (Mt 5,14-16), só cita — https://www.vatican.va/content/francesco/it/homilies/2025/documents/20250106-omelia-epifania.html
+- Santa Messa con i nuovi Cardinali (23 febbraio 2014) (Mt 5,38-39), só cita — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20140223_omelia-nuovi-cardinali.html
+- Celebrazione Eucaristica nella Festività di Nostra Signora di Guadalupe (12 dicembre 2014) (Mt 5,1-11), só cita — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20141212_nostra-signora-guadalupe.html
+- Sri Lanka - Filippine: Santa Messa (Tacloban International Airport, 17 gennaio 2015) (Mt 5,4), só cita — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150117_srilanka-filippine-omelia-tacloban.html
+- Udienza Generale del 9 settembre 2015: La Famiglia - 26. Comunità (Mt 5, 13-14), só cita — https://www.vatican.va/content/francesco/it/audiences/2015/documents/papa-francesco_20150909_udienza-generale.html
+- Udienza Generale del 9 dicembre 2015: Perché un Giubileo della Misericordia (Mt 5,14), só cita — https://www.vatican.va/content/francesco/it/audiences/2015/documents/papa-francesco_20151209_udienza-generale.html
+- Viaggio Apostolico in Cile: Santa Messa nel Parque O’Higgins (Santiago del Cile, 16 gennaio 2018) (Mt 5,9), só cita — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180116_omelia-cile-santiago.html
+- Udienza Generale del 24 gennaio 2018: Viaggio Apostolico in Cile e Perù (Mt 5,9), só cita — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20180124_udienza-generale.html
+- Udienza Generale del 21 novembre 2018: Catechesi sui Comandamenti, 14-A: Non desiderare il coniuge altrui; non desiderare i beni altrui. (Mt 5,3), só cita — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20181121_udienza-generale.html
+- Udienza Generale del 3 aprile 2019: Catechesi sul Viaggio Apostolico in Marocco (Mt 5,13-16), só cita — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190403_udienza-generale.html
+- Udienza Generale del 12 febbraio 2020 - Catechesi sulle Beatitudini: 3. Beati quelli che sono nel pianto, perché saranno consolati (Mt 5,4) (Mt 5,4), só cita — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200212_udienza-generale.html
+- Udienza Generale dell'11 marzo 2020 - Catechesi sulle Beatitudini: 5. «Beati quelli che hanno fame e sete della giustizia perché saranno saziati» (Mt 5,6) (Mt 5,6), só cita — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200311_udienza-generale.html
+- Udienza Generale dell'11 marzo 2020 - Catechesi sulle Beatitudini: 5. «Beati quelli che hanno fame e sete della giustizia perché saranno saziati» (Mt 5,6) (Mt 5,6), só cita — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200311_udienza-generale.html
+- Udienza Generale del 18 marzo 2020 - «Beati i misericordiosi, perché troveranno misericordia» (Mt 5,7) (Mt 5,7), só cita — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200318_udienza-generale.html
+- Udienza Generale del 18 marzo 2020 - «Beati i misericordiosi, perché troveranno misericordia» (Mt 5,7) (Mt 5,7), só cita — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200318_udienza-generale.html
+- Udienza Generale del 15 aprile 2020 - Catechesi sulle Beatitudini: 8. «Beati gli operatori di pace, perché saranno chiamati figli di Dio» (Mt 5,9) (Mt 5,9), só cita — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200415_udienza-generale.html
+- Udienza Generale del 29 aprile 2020 - Catechesi sulle Beatitudini: 9. «Beati i perseguitati per la giustizia, perché di essi è il regno dei cieli» (Mt 5,10) (Mt 5,10), só cita — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200429_udienza-generale.html
+- Udienza Generale del 19 agosto 2020 - Catechesi “Guarire il mondo”: 3. L’opzione preferenziale per i poveri e la virtù della carità (Mt 5,3), só cita — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200819_udienza-generale.html
+- Udienza Generale del 7 aprile 2021: Catechesi sulla preghiera - 28. Pregare in comunione con i santi (Mt 5, 7), só cita — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20210407_udienza-generale.html
+- Udienza Generale del 7 aprile 2021: Catechesi sulla preghiera - 28. Pregare in comunione con i santi (Mt 5, 7), só cita — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20210407_udienza-generale.html
+- Concelebrazione Eucaristica per il Giubileo dei Giovani (3 agosto 2025) (Mt 5,6), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250803-omelia-giubileo-giovani.html
+- Viaggio Apostolico in Türkiye: Santa Messa nella "Volkswagen Arena" (Istanbul, 29 novembre 2025) (Mt 5,14-16), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20251129-messa-istanbul.html
+- Viaggio Apostolico in Türkiye: Santa Messa nella "Volkswagen Arena" (Istanbul, 29 novembre 2025) (Mt 5,9), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20251129-messa-istanbul.html
+- Santa Messa e Processione mariana sul Lago (Castel Gandolfo, 29 agosto 2026) (Mt 5,39), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260829-processione-castelgandolfo.html
+- Viaggio Apostolico in Francia: Santa Messa presso la Cattedrale di Santo Stefano (Metz, 28 settembre 2026) (Mt 5,42), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260928-francia-messa-metz.html
+- 4 agosto 1999 (Mt 5,48), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1999/documents/hf_jp-ii_aud_04081999.html
+- Presbyterorum ordinis (Mt. 5,48), só cita — cache/2corintios/modernos67/vat/sel/vat-ii_decree_19651207_presbyterorum-ordinis_lt.html
+- 3 novembre 2012: Santa Messa in suffragio dei Cardinali e Vescovi defunti nel corso dell'anno (Mt 5,1-12), só cita — http://www.vatican.va/content/benedict-xvi/it/homilies/2012/documents/hf_ben-xvi_hom_20121103_suffragio.html
+- Veritatis Splendor (6 de agosto de 1993) (Mt 5, 3-12) — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html
+- Veritatis Splendor (6 de agosto de 1993) (Mt 5, 20-48) — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html
+- Veritatis Splendor (6 de agosto de 1993) (Mt 5, 48) — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html
+- Veritatis Splendor (6 de agosto de 1993) (Mt 5, 14-16) — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html
+- Angelus, 18 de Dezembro de 2005 (Mt 5, 20) — http://www.vatican.va/content/benedict-xvi/pt/angelus/2005/documents/hf_ben-xvi_ang_20051218.html
+- Angelus, 14 de fevereiro de 2010 (Mt 5, 1-12) — http://www.vatican.va/content/benedict-xvi/pt/angelus/2010/documents/hf_ben-xvi_ang_20100214.html
+- Angelus, 30 de janeiro de 2011 (Mt 5, 1-2) — http://www.vatican.va/content/benedict-xvi/pt/angelus/2011/documents/hf_ben-xvi_ang_20110130.html
+- Angelus, 1° de janeiro de 2013, Solenidade de Maria Santíssima Mãe de Deus (Mt 5, 9) — http://www.vatican.va/content/benedict-xvi/pt/angelus/2013/documents/hf_ben-xvi_ang_20130101_world-day-peace.html
+- Sacramentum Caritatis: Exortação Apostólica Pós-Sinodal sobre a Eucaristia fonte e ápice da vida e da missão da Igreja (22 de fevereiro de 2007) (Mt 5, 23) — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20070222_sacramentum-caritatis.html
+- Audiência de 27 de janeiro de 2010: São Francisco de Assis (Mt 5, 3) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2010/documents/hf_ben-xvi_aud_20100127.html
+- Audiência Geral de 7 de dezembro de 2011: A jóia do Hino de júbilo (Mt 5, 8) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2011/documents/hf_ben-xvi_aud_20111207.html
+- Audiência Geral de 7 de dezembro de 2011: A jóia do Hino de júbilo (Mt 5, 3) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2011/documents/hf_ben-xvi_aud_20111207.html
+- Audiência Geral de 30 de janeiro de 2013: «Creio em Deus Pai Todo-Poderoso» (Mt 5, 45) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2013/documents/hf_ben-xvi_aud_20130130.html
+- 6 de janeiro de 2006, Solenidade da Epifania (Mt 5, 16) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2006/documents/hf_ben-xvi_hom_20060106_epifania.html
+- 10 de dezembro de 2006, Paróquia romana de Santa Maria Estrela da Evangelização, Dedicação da Nova Igreja (Mt 5, 14) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2006/documents/hf_ben-xvi_hom_20061210_star-evangelization.html
+- 14 de dezembro de 2007: Santa Missa de sufrágio pelo Cardeal Alfons Maria Stickler (Mt 5, 11-12) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2007/documents/hf_ben-xvi_hom_20071214_card-stickler.html
+- 1° de janeiro de 2013: Solenidade da Santa Mãe de Deus (Mt 5, 9) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2013/documents/hf_ben-xvi_hom_20130101_world-day-peace.html
+- 11 de abril de 2001 (Mt 5, 11-12) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2001/documents/hf_jp-ii_aud_20010411.html
+- 23 de maio de 2001 (Mt 5, 3) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2001/documents/hf_jp-ii_aud_20010523.html
+- 30 de maio de 2001 (Mt 5, 5) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2001/documents/hf_jp-ii_aud_20010530.html
+- 1° de agosto de 2001 (Mt 5, 14) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2001/documents/hf_jp-ii_aud_20010801.html
+- 28 de novembro de 2001 (Mt 5, 16) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2001/documents/hf_jp-ii_aud_20011128.html
+- 14 gennaio 1987 (Mt 5, 1) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870114.html
+- 4 febbraio 1987 (Mt 5, 21-22) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870204.html
+- 4 febbraio 1987 (Mt 5, 17) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870204.html
+- 18 marzo 1987 (Mt 5, 3-12) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870318.html
+- 14 ottobre 1987 (Mt 5, 17) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871014.html
+- 14 ottobre 1987 (Mt 5, 20) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871014.html
+- 14 ottobre 1987 (Mt 5, 18) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871014.html
+- 14 ottobre 1987 (Mt 5, 18-19) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871014.html
+- 14 ottobre 1987 (Mt 5, 21-22) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871014.html
+- 14 ottobre 1987 (Mt 5, 27) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871014.html
+- 14 ottobre 1987 (Mt 5, 33-38) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871014.html
+- 14 ottobre 1987 (Mt 5, 38-39) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871014.html
+- 14 ottobre 1987 (Mt 5, 43-45) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871014.html
+- 14 ottobre 1987 (Mt 5, 48) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871014.html
+- 28 ottobre 1987 (Mt 5, 12) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871028.html
+- 23 dicembre 1987 (Mt 5, 3) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871223.html
+- 10 febbraio 1988 (Mt 5, 46) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880210.html
+- 20 aprile 1988 (Mt 5, 3) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880420.html
+- 27 aprile 1988 (Mt 5, 17) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880427.html
+- 16 novembre 1988 (Mt 5, 44) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881116.html
+- 9 agosto 1989 (Mt 5, 17) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890809.html
+- Reconciliatio et Paenitentia (2 de dezembro de 1984) (Mt 5, 23 [nota]) — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html
+- Reconciliatio et Paenitentia (2 de dezembro de 1984) (Mt 5, 28 [nota]) — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html
+- Reconciliatio et Paenitentia (2 de dezembro de 1984) (Mt 5, 23 [nota]) — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Mt 5, 28) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Evangelium Vitae (25 de março de 1995) (Mt 5, 21-22) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Evangelium Vitae (25 de março de 1995) (Mt 5, 38-48) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Evangelium Vitae (25 de março de 1995) (Mt 5, 17) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Evangelium Vitae (25 de março de 1995) (Mt 5, 38- 48) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Exortação Apostólica Dilexi Te do Santo Padre Leão XIV sobre o amor para com os pobres (4 de outubro de 2025) (Mt 5, 45) — http://www.vatican.va/content/leo-xiv/pt/apost_exhortations/documents/20251004-dilexi-te.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Mt 5, 13-16) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Mt 5, 7) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Mt 5, 9) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Gaudete et exsultate": Exortação Apostólica sobre a chamada à santidade no mundo atual (19 de março de 2018) (Mt 5, 12) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html
+- "Gaudete et exsultate": Exortação Apostólica sobre a chamada à santidade no mundo atual (19 de março de 2018) (Mt 5, 3-12) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html
+- "Gaudete et exsultate": Exortação Apostólica sobre a chamada à santidade no mundo atual (19 de março de 2018) (Mt 5, 48) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html
+- "Gaudete et exsultate": Exortação Apostólica sobre a chamada à santidade no mundo atual (19 de março de 2018) (Mt 5, 9) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html
+- "Gaudete et exsultate": Exortação Apostólica sobre a chamada à santidade no mundo atual (19 de março de 2018) (Mt 5, 11) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html
+- Audiência Geral de 13 de junho de 2018 - Os Mandamentos 1 (Mt 5, 17) — https://www.vatican.va/content/francesco/pt/audiences/2018/documents/papa-francesco_20180613_udienza-generale.html
+- Audiência Geral de 28 de novembro de 2018 (Mt 5, 17-48) — https://www.vatican.va/content/francesco/pt/audiences/2018/documents/papa-francesco_20181128_udienza-generale.html
+- Audiência Geral de 25 de maio de 2022 - Catequese sobre a Velhice 11. Qohélet: a noite incerta do sentido e das coisas da vida (Mt 5, 6) — https://www.vatican.va/content/francesco/pt/audiences/2022/documents/20220525-udienza-generale.html
+- Misericordiae Vultus - Bula de proclamação do Jubileu Extraordinário da Misericórdia (11 de abril de 2015) (Mt 5, 7) — https://www.vatican.va/content/francesco/pt/bulls/documents/papa-francesco_bolla_20150411_misericordiae-vultus.html
+- Laudato si' (24 de maio de 2015) (Mt 5, 45) — https://www.vatican.va/content/francesco/pt/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html
+- Fratelli tutti (3 de outubro de 2020) (Mt 5, 45) — https://www.vatican.va/content/francesco/pt/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html
+- Gaudium et spes (Mt5,43) — cache/2corintios/modernos5/vat/gs.html
+- Gaudium et spes (Mt 5,43-44) — cache/2corintios/modernos5/vat/gsla.html
+- Lumen gentium (Mt 5,3-9) — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Mt 5,48) — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Mt. 5, 3-9) — cache/eclesiastico/modernos/papas/lumen.html
+- Lumen gentium (Mt. 5,48) — cache/eclesiastico/modernos/papas/lumen.html
+- Gaudium et spes (Mt. 5, 43-44) — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 5, 45-47 [nota]) — cache/levitico/modernos/papas/vat2-gs.html
+- Presbyterorum ordinis (Mt. 5,10 [nota]) — cache/levitico/modernos/papas/vat2-po.html
+- Presbyterorum ordinis (Mt. 5, 48) — cache/levitico/modernos/papas/vat2-po.html
+- Udienza Generale del 8 ottobre 2008: San Paolo (7). La relazione con il Gesù storico (Mt 5,3) — http://www.vatican.va/content/benedict-xvi/it/audiences/2008/documents/hf_ben-xvi_aud_20081008.html
+- 1° marzo 2006: Benedizione e imposizione delle Ceneri nella Basilica di Santa Sabina all'Aventino (Mt 5, 16) — http://www.vatican.va/content/benedict-xvi/it/homilies/2006/documents/hf_ben-xvi_hom_20060301_ash-wednesday.html
+- 1° gennaio 2013: Solennità di Maria SS.ma Madre di Dio (Mt 5,9) — http://www.vatican.va/content/benedict-xvi/it/homilies/2013/documents/hf_ben-xvi_hom_20130101_world-day-peace.html
+- Messaggio di Benedetto XVI per la Quaresima 2008 (Mt 5,16) — http://www.vatican.va/content/benedict-xvi/it/messages/lent/documents/hf_ben-xvi_mes_20071030_lent-2008.html
+- Salvifici Doloris (11 febbraio 1984) (Matth. 5, 3-11 [nota]) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- Mulieris Dignitatem (15 agosto 1988) (Mt 5, 28) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- 12 febbraio 1986 (Mt 5, 4) — http://www.vatican.va/content/john-paul-ii/it/audiences/1986/documents/hf_jp-ii_aud_19860212.html
+- Redemptoris Missio (7 dicembre 1990) (Mt 5,1) — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Quaresima 1998 (Mt 5, 3) — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_09091997_lent-1998.html
+- Quaresima 2001 (Mt 5, 23-24) — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_20010206_lent-2001.html
+- Quaresima 2002 (Mt 5, 46) — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_20020205_lent-2002.html
+- Udienza Generale del 29 aprile 2026 - Il Viaggio Apostolico in Algeria, Camerun, Angola e Guinea Equatoriale (Mt 5,1-16) — http://www.vatican.va/content/leo-xiv/it/audiences/2026/documents/20260429-udienza-generale.html
+- Basilica di San Paolo Fuori le Mura: Commemorazione dei Martiri e Testimoni della Fede del XXI Secolo (14 settembre 2025) (Mt 5,10-11) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250914-omelia-martiri.html
+- Santa Messa per il Giubileo dei Poveri (16 novembre 2025) (Mt 5,3) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20251116-messa-giornata-poveri.html
+- Visita Pastorale alla Parrocchia Santa Maria Regina Pacis a Ostia Lido: Celebrazione della Santa Messa (15 febbraio 2026) (Mt 5,17-37) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260215-visita-pastorale-settore-sud.html
+- Visita Pastorale alla Parrocchia Santa Maria Regina Pacis a Ostia Lido: Celebrazione della Santa Messa (15 febbraio 2026) (Mt 5,1-12) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260215-visita-pastorale-settore-sud.html
+- Visita Pastorale alla Parrocchia Santa Maria Regina Pacis a Ostia Lido: Celebrazione della Santa Messa (15 febbraio 2026) (Mt 5,23-24) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260215-visita-pastorale-settore-sud.html
+- Cappella Papale nella Solennità di Pentecoste (24 maggio 2026) (Mt 5,13-14) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260524-pentecoste.html
+- Viaggio Apostolico in Francia: Santa Messa presso la Cattedrale di Santo Stefano (Metz, 28 settembre 2026) (Mt 5,38-48) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260928-francia-messa-metz.html
+- Celebrazione eucaristica - Commemorazione di tutti i fedeli defunti (2 novembre 2026) (Mt 5,1-12) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20261102-messa-fedeli-defunti.html
+- Celebrazione eucaristica - Commemorazione di tutti i fedeli defunti (2 novembre 2026) (Mt 5,4) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20261102-messa-fedeli-defunti.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Mt 5,7) — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Mt 5,9) — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Udienza Generale del 27 agosto 2014: La Chiesa - 4. Una e Santa (Mt 5,9) — https://www.vatican.va/content/francesco/it/audiences/2014/documents/papa-francesco_20140827_udienza-generale.html
+- Udienza Generale del 9 settembre 2015: La Famiglia - 26. Comunità (Mt 5, 13-14) — https://www.vatican.va/content/francesco/it/audiences/2015/documents/papa-francesco_20150909_udienza-generale.html
+- Udienza Generale del 7 settembre 2016: 28. È la misericordia che salva (cfr Mt 11,2-6) (Mt 5,7) — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20160907_udienza-generale.html
+- Udienza Generale del 23 maggio 2018: Catechesi sulla Confermazione. 1. La testimonianza cristiana (Mt 5,13-16) — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20180523_udienza-generale.html
+- Udienza Generale del 13 giugno 2018: Catechesi sui Comandamenti. 1. Introduzione: Il desiderio di una vita piena (Mt 5,17) — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20180613_udienza-generale.html
+- Udienza Generale del 28 novembre 2018: Catechesi sui Comandamenti, 14-B: La legge nuova in Cristo e i desideri secondo lo Spirito (Mt 5,17-48) — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20181128_udienza-generale.html
+- Udienza Generale del 2 gennaio 2019 - Catechesi sul “Padre nostro”: 3. Al centro del discorso della montagna (Mt 5,1-7) — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190102_udienza-generale.html
+- Udienza Generale del 2 gennaio 2019 - Catechesi sul “Padre nostro”: 3. Al centro del discorso della montagna (Mt 5,44-45) — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190102_udienza-generale.html
+- Udienza Generale del 13 febbraio 2019 - Catechesi sul “Padre nostro”: 6. Padre di tutti noi (Mt 5,45) — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190213_udienza-generale.html
+- Udienza Generale del 19 febbraio 2020 - Catechesi sulle Beatitudini: 4. Beati i miti (Mt 5,5) — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200219_udienza-generale.html
+- Udienza Generale dell'11 marzo 2020 - Catechesi sulle Beatitudini: 5. «Beati quelli che hanno fame e sete della giustizia perché saranno saziati» (Mt 5,6) (Mt 5,20) — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200311_udienza-generale.html
+- Udienza Generale del 29 aprile 2020 - Catechesi sulle Beatitudini: 9. «Beati i perseguitati per la giustizia, perché di essi è il regno dei cieli» (Mt 5,10) (Mt 5,13) — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200429_udienza-generale.html
+- Udienza Generale del 9 settembre 2020 - Catechesi “Guarire il mondo”: 6. Amore e bene comune (Mt 5,44) — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200909_udienza-generale.html
+- Udienza Generale del 25 agosto 2021: Catechesi sulla Lettera ai Galati - 6. I pericoli della Legge (Mt 5,37) — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20210825_udienza-generale.html
+- Udienza Generale del 15 dicembre 2021 - Catechesi su San Giuseppe: 4. San Giuseppe uomo del silenzio (Mt 5,21-22) — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20211215_udienza-generale.html
+- Udienza Generale del 25 maggio 2022 - Catechesi sulla Vecchiaia: 11. Qoelet: la notte incerta del senso e delle cose della vita (Mt 5,6) — https://www.vatican.va/content/francesco/it/audiences/2022/documents/20220525-udienza-generale.html
+- Udienza Generale del 13 settembre 2023 - Catechesi. La passione per l’evangelizzazione: lo zelo apostolico del credente. 20. Il Beato José Gregorio Hernández Cisneros, medico dei poveri e apostolo di pace (Mt 5,9) — https://www.vatican.va/content/francesco/it/audiences/2023/documents/20230913-udienza-generale.html
+- Udienza Generale del 3 aprile 2024 - Catechesi. I vizi e le virtù. 13. La giustizia (Mt 5,37) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20240403-udienza-generale.html
+- Udienza Generale del 22 maggio 2024 - Catechesi. I vizi e le virtù. 20. L'umiltà (Mt 5,3) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20240522-udienza-generale.html
+- Udienza Generale del 5 febbraio 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. I. L’infanzia di Gesù. 4. «E beata colei che ha creduto» (Lc 1,45). La Visitazione e il Magnificat (Mt 5,1-12) — https://www.vatican.va/content/francesco/it/audiences/2025/documents/20250205-udienza-generale.html
+- Catechesi del Santo Padre preparata per l'Udienza Generale del 19 febbraio 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. I. L’infanzia di Gesù. 6. «Videro il bambino … si prostrarono e lo adorarono» (Mt 2,11). La visita dei Magi al Re neonato (Matteo 5,1) — https://www.vatican.va/content/francesco/it/audiences/2025/documents/20250219-udienza-generale.html
+- Santa Messa con i nuovi Cardinali (23 febbraio 2014) (Mt 5,48) — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20140223_omelia-nuovi-cardinali.html
+- Santa Messa con i Nuovi Cardinali e il Collegio Cardinalizio (15 febbraio 2015) (Mt 5,17) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150215_omelia-nuovi-cardinali.html
+- Viaggio Apostolico a Sarajevo: Santa Messa nello Stadio Koševo (6 giugno 2015) (Mt 5,9) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150606_omelia-sarajevo.html
+- Viaggio Apostolico - Stati Uniti d'America: Santa Messa conclusiva dell’VIII Incontro Mondiale delle Famiglie nel B. Franklin Parkway (Philadelphia, 27 settembre 2015) (Mt 5,45) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150927_usa-omelia-famiglie.html
+- Santa Messa nella Solennità di Tutti i Santi (1° novembre 2015) (Mt 5,1-12) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20151101_omelia-ognissanti.html
+- Viaggio Apostolico - Repubblica Centrafricana: Apertura della Porta Santa della Cattedrale di Bangui - Santa Messa con Sacerdoti, Religiosi, Religiose, Catechisti e giovani (29 novembre 2015) (Mt 5,45) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20151129_repcentrafricana-omelia-cattedrale-bangui.html
+- Giubileo Straordinario della Misericordia: Giubileo dei Sacerdoti (3 giugno 2016) (Mt 5,11) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160603_omelia-giubileo-sacerdoti.html
+- Viaggio Apostolico in Polonia: Santa Messa per la Giornata Mondiale della Gioventù nel Campus Misericordiae (Kraków, 31 luglio 2016) (Mt 5,45) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160731_omelia-polonia-gmg.html
+- Giubileo Straordinario della Misericordia: Giubileo delle persone socialmente escluse (13 novembre 2016) (Mt 5,3) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20161113_giubileo-omelia-senza-fissa-dimora.html
+- Santa Messa a conclusione del Giubileo per gli 800 anni della conferma dell'Ordine dei Predicatori (21 gennaio 2017) (Mt 5,16) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170121_omelia-domenicani.html
+- Santa Messa a conclusione del Giubileo per gli 800 anni della conferma dell'Ordine dei Predicatori (21 gennaio 2017) (Mt 5,13-15) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170121_omelia-domenicani.html
+- Visita Pastorale alla Parrocchia romana di Santa Maria Josefa del Cuore di Gesù a Castelverde (Castelverde di Lunghezza, 19 febbraio 2017) (Mt 5,48) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170219_omelia-visita-pastorale-castelverde.html
+- Visita Pastorale alla Parrocchia romana di Santa Maria Josefa del Cuore di Gesù a Castelverde (Castelverde di Lunghezza, 19 febbraio 2017) (Mt 5,45) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170219_omelia-visita-pastorale-castelverde.html
+- Viaggio Apostolico in Colombia: Santa Messa (Aeroporto Enrique Olaya Herrera di Medellín - 9 settembre 2017) (Mt 5,17) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170909_omelia-viaggioapostolico-colombiamedellin.html
+- Solennità dell'Epifania del Signore (6 gennaio 2018) (Mt 5,46-47) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180106_omelia-epifania.html
+- Viaggio Apostolico in Cile: Santa Messa nel Parque O’Higgins (Santiago del Cile, 16 gennaio 2018) (Mt 5,1) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180116_omelia-cile-santiago.html
+- Viaggio Apostolico in Cile: Santa Messa nel Parque O’Higgins (Santiago del Cile, 16 gennaio 2018) (Mt 5,9) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180116_omelia-cile-santiago.html
+- Giornata Mondiale dei Poveri: Santa Messa (18 novembre 2018) (Mt 5,46) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20181118_omelia-gionatamondiale-poveri.html
+- Viaggio Apostolico negli Emirati Arabi Uniti: Santa Messa nello Zayed Sports City (Abu Dhabi, 5 febbraio 2018) (Mt 5,5) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190205_omelia-emiratiarabi.html
+- Giornata Mondiale dei Poveri - Santa Messa (17 novembre 2019) (Mt 5,3) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20191117_omelia-giornatamondiale-poveri.html
+- Visita a Bari: Incontro di riflessione e spiritualità “Mediterraneo frontiera di pace” (23 febbraio 2020) (Mt 5,38) — https://www.vatican.va/content/francesco/it/homilies/2020/documents/papa-francesco_20200223_omelia-bari-mediterraneo-pace.html
+- Visita a Bari: Incontro di riflessione e spiritualità “Mediterraneo frontiera di pace” (23 febbraio 2020) (Mt 5,44) — https://www.vatican.va/content/francesco/it/homilies/2020/documents/papa-francesco_20200223_omelia-bari-mediterraneo-pace.html
+- Viaggio Apostolico in Iraq: Santa Messa nella Cattedrale Caldea di “San Giuseppe” a Baghdad (6 marzo 2021) (Mt 5,3-12) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/papa-francesco_20210306_omelia-iraq-baghdad.html
+- Viaggio Apostolico del Santo Padre nel Regno del Bahrein: Santa Messa presso il "Bahrain National Stadium" (Awali, 5 novembre 2022) (Mt 5,38-48) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20221105-omelia-bahrain.html
+- Viaggio Apostolico del Santo Padre nel Regno del Bahrein: Santa Messa presso il "Bahrain National Stadium" (Awali, 5 novembre 2022) (Mt 5,46) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20221105-omelia-bahrain.html
+- Viaggio Apostolico in Sud Sudan: Santa Messa presso il Mausoleo "John Garang" (Giuba, 5 febbraio 2023) (Mt 5,13) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230205-omelia-sudsudan.html
+- Viaggio Apostolico in Sud Sudan: Santa Messa presso il Mausoleo "John Garang" (Giuba, 5 febbraio 2023) (Mt 5,15) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230205-omelia-sudsudan.html
+- Celebrazione penitenziale e Confessioni (Parrocchia di San Pio V all'Aurelio, 8 marzo 2024) (Mt 5,8) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20240308-omelia-penitenza.html
+- Quaresima 2020: «Vi supplichiamo in nome di Cristo: lasciatevi riconciliare con Dio» (2Cor 5,20) (Mt 5,43-48) — https://www.vatican.va/content/francesco/it/messages/lent/documents/papa-francesco_20191007_messaggio-quaresima2020.html
