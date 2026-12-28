@@ -5,9 +5,9 @@
   "autor_id": "tomas",
   "datas": "1225–1274",
   "titulo_autor": "presbítero e doutor da Igreja",
-  "obra": "Exposição sobre o profeta Jeremias (In Jeremiam prophetam expositio)",
+  "obra": "Comentário a Jeremias (In Jeremiam prophetam expositio)",
   "passagem": "Cap. 7, lectio 1",
-  "edicao": "Corpus Thomisticum (cph.html)",
+  "edicao": "Corpus Thomisticum",
   "capitulo": 7,
   "trecho": 1,
   "versiculos": [
@@ -24,7 +24,8 @@
   ],
   "resumo": "Entrar no templo não basta: é preciso entrar nele com a vida emendada.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Corpus Thomisticum (cph.html)"
  },
  {
   "id": "tomas-in-jerem-7-oracao-dos-santos-detem",
@@ -32,9 +33,9 @@
   "autor_id": "tomas",
   "datas": "1225–1274",
   "titulo_autor": "presbítero e doutor da Igreja",
-  "obra": "Exposição sobre o profeta Jeremias (In Jeremiam prophetam expositio)",
+  "obra": "Comentário a Jeremias (In Jeremiam prophetam expositio)",
   "passagem": "Cap. 7, lectio 2",
-  "edicao": "Corpus Thomisticum (cph.html)",
+  "edicao": "Corpus Thomisticum",
   "capitulo": 7,
   "trecho": 2,
   "versiculos": [
@@ -50,7 +51,8 @@
   ],
   "resumo": "A ordem de não interceder mostra quanto pode a oração dos santos.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Corpus Thomisticum (cph.html)"
  },
  {
   "id": "afonso-flagelli-escutai-a-minha-voz",
@@ -58,9 +60,9 @@
   "autor_id": "afonso",
   "datas": "1696–1787",
   "titulo_autor": "Doutor da Igreja",
-  "obra": "Nove discursos sobre os flagelos (Nove discorsi sui flagelli)",
+  "obra": "Nove discursos para tempos de flagelos (Nove discorsi)",
   "passagem": "Discursos, sobre Jr 7,22-23",
-  "edicao": "Opera omnia italiane (IntraText)",
+  "edicao": "",
   "capitulo": 7,
   "trecho": 3,
   "versiculos": [
@@ -69,7 +71,7 @@
    23
   ],
   "lingua": "it",
-  "original": "Io non vi ho già comandato, egli dice, di fare queste processioni e penitenze: Non sum locutus cum patribus vestris de verbo victimae etc. sed hoc praecepi eis: Audite vocem meam, et ero vobis Deus6. Quel che voglio da voi, dice Dio, è che udiate la mia voce, che mutiate vita, che facciate una buona confessione con vero dolore, perché le confessioni passate con tante ricadute subito dopo esservi confessati già voi stessi conoscete che sono state nulle: voglio che vi facciate forza a spezzare quell'attacco, quella compagnia: voglio che procuriate di restituir quella roba, di risarcire quel danno:",
+  "original": "Io non vi ho già comandato, egli dice, di fare queste processioni e penitenze: Non sum locutus cum patribus vestris de verbo victimae etc. sed hoc praecepi eis: Audite vocem meam, et ero vobis Deus. Quel che voglio da voi, dice Dio, è che udiate la mia voce, che mutiate vita, che facciate una buona confessione con vero dolore, perché le confessioni passate con tante ricadute subito dopo esservi confessati già voi stessi conoscete che sono state nulle: voglio che vi facciate forza a spezzare quell'attacco, quella compagnia: voglio che procuriate di restituir quella roba, di risarcire quel danno:",
   "fonte_url": "https://www.intratext.com/IXT/ITASA0000/_P2LV.HTM",
   "traducao_pt": "Eu não vos mandei, diz ele, fazer estas procissões e penitências: «Não falei a vossos pais a respeito de vítimas etc., mas isto lhes ordenei: Escutai a minha voz, e eu serei o vosso Deus». O que quero de vós, diz Deus, é que escuteis a minha voz, que mudeis de vida, que façais uma boa confissão com verdadeira dor, porque as confissões passadas, com tantas recaídas logo depois de vos confessardes, vós mesmos já reconheceis que foram nulas: quero que façais força para romper aquele apego, aquela companhia: quero que procureis restituir aqueles bens, reparar aquele dano.",
   "temas": [
@@ -245,8 +247,8 @@
   "datas": "1504–1588",
   "titulo_autor": "dominicano, venerável",
   "obra": "Cartas",
-  "passagem": "Obras, t. 14, p. 450-451, carta com Jr 7,4",
-  "edicao": "Obras, ed. Cuervo, t. 14 (OCR, hifenização e erros evidentes corrigidos)",
+  "passagem": "carta com Jr 7,4, p. 450-451",
+  "edicao": "Obras, ed. Cuervo, t. 14",
   "capitulo": 7,
   "trecho": 1,
   "versiculos": [
@@ -264,7 +266,8 @@
   ],
   "resumo": "Quem não teme por se julgar melhor já merece o castigo pela falsa segurança.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Obras, ed. Cuervo, t. 14 (OCR, hifenização e erros evidentes corrigidos)"
  },
  {
   "id": "lapide-jr7-tofet-tambor",
@@ -272,9 +275,9 @@
   "autor_id": "Cornélio a Lápide",
   "datas": "1567–1637",
   "titulo_autor": "jesuíta, exegeta",
-  "obra": "Comentário sobre o profeta Jeremias (Commentaria in Ieremiam prophetam)",
-  "passagem": "Sobre Jr 7,31 (etimologia de Tofet)",
-  "edicao": "ed. Vivès (OCR de archive.org, erros evidentes corrigidos; não conferido na imagem)",
+  "obra": "Comentário a Jeremias (Commentaria in Ieremiam prophetam)",
+  "passagem": "sobre Jr 7,31",
+  "edicao": "ed. Vivès",
   "capitulo": 7,
   "trecho": 4,
   "versiculos": [
@@ -291,7 +294,8 @@
   ],
   "resumo": "O nome Tofet lembraria os tambores que abafavam o choro das crianças sacrificadas.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "ed. Vivès (OCR de archive.org, erros evidentes corrigidos; não conferido na imagem)"
  },
  {
   "id": "dionisio-jr7-pecando-ferimos-a-nos",
@@ -300,8 +304,8 @@
   "datas": "1402–1471",
   "titulo_autor": "cartuxo, teólogo",
   "obra": "Exposição sobre o profeta Jeremias (Enarratio in Ieremiam prophetam)",
-  "passagem": "Sobre Jr 7,19",
-  "edicao": "Opera omnia, t. 9 (OCR de duas colunas, separadas à mão e com erros evidentes corrigidos; não conferido na imagem)",
+  "passagem": "sobre Jr 7,19",
+  "edicao": "Opera omnia, t. 9",
   "capitulo": 7,
   "trecho": 2,
   "versiculos": [
@@ -316,6 +320,7 @@
   ],
   "resumo": "O pecado não atinge Deus: fere quem o comete.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Opera omnia, t. 9 (OCR de duas colunas, separadas à mão e com erros evidentes corrigidos; não conferido na imagem)"
  }
 ]

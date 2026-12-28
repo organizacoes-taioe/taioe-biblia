@@ -95,7 +95,7 @@
   "lingua": "la",
   "original": "Quanta idolorum potentia, quae stare per se nequeunt, nisi clavis et malleis compingantur! [...] Fortior ille qui portat, quam illa quae portantur; immo in illo sensus est, in hoc figura sine sensu.",
   "fonte_url": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInJe",
-  "traducao_pt": "Quão grande é o poder dos ídolos, que não conseguem ficar de pé sozinhos, se não forem presos com pregos e martelos! [...] Mais forte é quem carrega do que aquelas coisas que são carregadas; ou antes, nele há sentido, nesta, figura sem sentido.",
+  "traducao_pt": "Quão grande é o poder dos ídolos, que não conseguem ficar de pé sozinhos, se não forem presos com pregos e martelos! [...] Mais forte é quem carrega do que aquelas coisas que são carregadas; ou antes, naquele há sentido; nestas, só figura sem sentido.",
   "temas": [
    "ídolos"
   ],
@@ -109,7 +109,7 @@
   "autor_id": "São João Crisóstomo",
   "datas": "c. 349–407",
   "titulo_autor": "bispo de Constantinopla e doutor da Igreja",
-  "obra": "Fragmentos sobre Jeremias (Fragmenta in Jeremiam, de catenas)",
+  "obra": "Fragmentos sobre Jeremias, das cadeias (Fragmenta in Jeremiam)",
   "passagem": "sobre Jr 10,5",
   "edicao": "PG 64",
   "capitulo": 10,
@@ -289,7 +289,7 @@
   "autor_id": "São João Crisóstomo",
   "datas": "c. 349–407",
   "titulo_autor": "bispo de Constantinopla e doutor da Igreja",
-  "obra": "Fragmentos sobre Jeremias (Fragmenta in Jeremiam, de catenas)",
+  "obra": "Fragmentos sobre Jeremias, das cadeias (Fragmenta in Jeremiam)",
   "passagem": "sobre Jr 10,11-12",
   "edicao": "PG 64",
   "capitulo": 10,
@@ -318,14 +318,14 @@
   "titulo_autor": "presbítero e escritor eclesiástico",
   "obra": "Homilias sobre Jeremias (Homiliae in Jeremiam)",
   "passagem": "homilia 8, 1, sobre Jr 10,12",
-  "edicao": "edição não indicada no arquivo da base (conferir)",
+  "edicao": "",
   "capitulo": 10,
   "trecho": 1,
   "versiculos": [
    12
   ],
   "lingua": "grc",
-  "original": "Οἶδα ψυχὴν οἰκουμένην, οἶδα ψυχὴν ἔρημον· εἰ γὰρ οὐκ ἔχει τὸν θεόν, <εἰ> οὐκ ἔχει τὸν Χριστὸν τὸν εἰπόντα· «Ἐγὼ καὶ ὁ πατήρ μου ἐλευσόμεθα πρὸς αὐτὸν καὶ μονὴν παρ' αὐτῷ ποιησό μεθα», εἰ οὐκ ἔχει τὸ πνεῦμα τὸ ἅγιον ψυχή, ἔρημός ἐστιν·",
+  "original": "Οἶδα ψυχὴν οἰκουμένην, οἶδα ψυχὴν ἔρημον· εἰ γὰρ οὐκ ἔχει τὸν θεόν, <εἰ> οὐκ ἔχει τὸν Χριστὸν τὸν εἰπόντα· «Ἐγὼ καὶ ὁ πατήρ μου ἐλευσόμεθα πρὸς αὐτὸν καὶ μονὴν παρ' αὐτῷ ποιησόμεθα», εἰ οὐκ ἔχει τὸ πνεῦμα τὸ ἅγιον ψυχή, ἔρημός ἐστιν·",
   "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/",
   "traducao_pt": "Sei de uma alma habitada e sei de uma alma deserta; pois, se não tem a Deus, se não tem a Cristo, que disse: «Eu e meu Pai viremos a ele e faremos nele morada», se a alma não tem o Espírito Santo, é um deserto.",
   "temas": [
@@ -334,7 +334,8 @@
   ],
   "resumo": "O mundo que Deus firma é também a alma habitada por ele.",
   "relevancia": 3,
-  "direitos": "citação curta"
+  "direitos": "citação curta",
+  "nota_edicao": "edição não indicada no arquivo da base (conferir)"
  },
  {
   "id": "clemente-alex-jr10-12-a-sabedoria-nos-levanta",
@@ -344,7 +345,7 @@
   "titulo_autor": "mestre da escola de Alexandria",
   "obra": "Protréptico (Protrepticus)",
   "passagem": "VIII, 80, 3-4",
-  "edicao": "edição não indicada no arquivo da base (conferir)",
+  "edicao": "",
   "capitulo": 10,
   "trecho": 1,
   "versiculos": [
@@ -360,7 +361,8 @@
   ],
   "resumo": "A sabedoria que firmou o mundo é o Verbo que nos levanta dos ídolos.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "edição não indicada no arquivo da base (conferir)"
  },
  {
   "id": "teofilo-jr10-12-os-profetas-concordam",
@@ -550,7 +552,7 @@
   "titulo_autor": "bispo de Constantinopla e doutor da Igreja",
   "obra": "Homilia sobre «Senhor, o caminho do homem não lhe pertence» (In illud: Domine, non est in homine via eius)",
   "passagem": "PG 56, 155",
-  "edicao": "PG 56, 153-162",
+  "edicao": "",
   "capitulo": 10,
   "trecho": 3,
   "versiculos": [
@@ -576,7 +578,7 @@
   "titulo_autor": "bispo de Constantinopla e doutor da Igreja",
   "obra": "Homilia sobre «Senhor, o caminho do homem não lhe pertence» (In illud: Domine, non est in homine via eius)",
   "passagem": "PG 56, 162",
-  "edicao": "PG 56, 153-162",
+  "edicao": "",
   "capitulo": 10,
   "trecho": 3,
   "versiculos": [
@@ -601,7 +603,7 @@
   "datas": "354–430",
   "titulo_autor": "bispo de Hipona e doutor da Igreja",
   "obra": "Sobre os méritos e a remissão dos pecados (De peccatorum meritis et remissione)",
-  "passagem": "II, sobre Jr 10,23 (PL 44)",
+  "passagem": "II, 6, 7, sobre Jr 10,23",
   "edicao": "PL 44",
   "capitulo": 10,
   "trecho": 3,
@@ -627,7 +629,7 @@
   "datas": "c. 560–636",
   "titulo_autor": "bispo de Sevilha e doutor da Igreja",
   "obra": "Sentenças (Sententiae)",
-  "passagem": "II, sobre a graça (PL 83, 604)",
+  "passagem": "II, 5, 3 (PL 83, 604)",
   "edicao": "PL 83",
   "capitulo": 10,
   "trecho": 3,
@@ -736,9 +738,9 @@
    24
   ],
   "lingua": "grc",
-  "original": "Ὥσπερ γὰρ τῶν παίδων οἱ νήπιοι, κατολιγωροῦντες τῶν μαθημάτων, μετὰ τὰς μάστιγας ἃς οἱ διδάσκαλοι αὐτοῖς ἢ παιδαγωγοὶ προσάγουσι, προσεχέστεροι γενόμενοι, δέχονται τὰ διδάγματα,",
+  "original": "Ὥσπερ γὰρ τῶν παίδων οἱ νήπιοι, κατολιγωροῦντες τῶν μαθημάτων, μετὰ τὰς μάστιγας ἃς οἱ διδάσκαλοι αὐτοῖς ἢ παιδαγωγοὶ προσάγουσι, προσεχέστεροι γενόμενοι, δέχονται τὰ διδάγματα, καὶ ὁ αὐτὸς λόγος πρὸ μὲν τῶν πληγῶν οὐκ ἠκούετο, μετὰ δὲ τὰς ἐκ τῶν μαστίγων ὀδύνας, ὡς ἄρτι τῶν ὤτων διανοιγέντων, καὶ παρεδέχθη τῇ ἀκοῇ, καὶ διεφυλάχθη τῇ μνήμῃ· οὕτω καὶ ἐπὶ τῶν παρακουόντων τῆς θείας διδασκαλίας καὶ καταφρονητικῶς πρὸς τὰς ἐντολὰς διακειμένων συμβαίνει.",
   "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/",
-  "traducao_pt": "Pois assim como as crianças pequenas, que desprezam as lições, depois dos açoites que os mestres ou os pedagogos lhes aplicam se tornam mais atentas e recebem os ensinamentos.",
+  "traducao_pt": "Pois assim como as crianças pequenas, que desprezam as lições, depois dos açoites que os mestres ou os pedagogos lhes aplicam se tornam mais atentas e recebem os ensinamentos, e a mesma palavra, que antes dos golpes não era ouvida, depois das dores dos açoites, como se os ouvidos acabassem de se abrir, é acolhida pelo ouvido e guardada pela memória, assim também acontece com os que não escutam o ensinamento divino e tratam com desprezo os mandamentos.",
   "temas": [
    "correção",
    "aprendizado"
@@ -764,7 +766,7 @@
   "lingua": "grc",
   "original": "Ὅτι γὰρ παιδεύει ἡ καλουμένη ὀργὴ τοῦ θεοῦ καὶ ὁ ὀνομαζόμενος θυμὸς αὐτοῦ, καὶ τοῦτ' ἀρέσκει τῷ λόγῳ, δῆλον ἐκ τοῦ ἐν μὲν ἕκτῳ ψαλμῷ εἰρήσθαι· \"Κύριε, μὴ τῷ θυμῷ σου ἐλέγξῃς με, μηδὲ τῇ ὀργῇ σου παιδεύσῃς με\" ἐν δὲ τῷ Ἱερεμίᾳ· \"Παίδευσον ἡμᾶς, κύριε, πλὴν ἐν κρίσει καὶ μὴ ἐν θυμῷ, ἵνα μὴ ὀλίγους ἡμᾶς ποιήσῃς.\"",
   "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/",
-  "traducao_pt": "Que a chamada ira de Deus e o que se diz o seu furor servem para educar, e que isso agrada ao Verbo, é claro pelo que se diz no salmo sexto: «Senhor, não me repreendas no teu furor, nem me castigues na tua ira», e em Jeremias: «Corrige-nos, Senhor, mas com justiça, e não com furor, para que não nos reduzas a poucos.»",
+  "traducao_pt": "Que a chamada ira de Deus e o que se diz o seu furor servem para educar, e que isso é conforme à palavra divina, é claro pelo que se diz no salmo sexto: «Senhor, não me repreendas no teu furor, nem me castigues na tua ira», e em Jeremias: «Corrige-nos, Senhor, mas com justiça, e não com furor, para que não nos reduzas a poucos.»",
   "temas": [
    "ira de Deus",
    "correção"

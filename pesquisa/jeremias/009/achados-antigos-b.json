@@ -30,7 +30,7 @@
   "autor_id": "São João Crisóstomo",
   "datas": "c. 349–407",
   "titulo_autor": "bispo de Constantinopla e doutor da Igreja",
-  "obra": "Fragmentos sobre Jeremias (Fragmenta in Jeremiam, de catenas)",
+  "obra": "Fragmentos sobre Jeremias, das cadeias (Fragmenta in Jeremiam)",
   "passagem": "sobre Jr 9,2 (nosso 9,1)",
   "edicao": "PG 64",
   "capitulo": 9,
@@ -133,8 +133,8 @@
   "datas": "c. 347–420",
   "titulo_autor": "presbítero e doutor da Igreja",
   "obra": "Comentário a Zacarias (Commentaria in Zachariam)",
-  "passagem": "PL 25, 1469",
-  "edicao": "PL 25 (Corpus Corporum)",
+  "passagem": "livro II, sobre Zc 8",
+  "edicao": "PL 25",
   "capitulo": 9,
   "trecho": 1,
   "versiculos": [
@@ -170,7 +170,7 @@
   "lingua": "la",
   "original": "Nihil ad defendendum puritate tutius; nihil ad dicendum veritate facilius. Nam dum fallaciam suam tueri cogitur, duro cor labore fatigatur. Hinc per Jeremiam dicitur: Docuerunt linguam suam loqui mendacium; ut inique agerent, laboraverunt. Ac si aperte diceretur: Qui amici veritatis esse sine labore potuerunt, ut peccarent laboraverunt, cumque vivere simpliciter renuunt, laboribus exigunt ut moriantur.",
   "fonte_url": "https://mlat.uzh.ch/browser/cps_2.PaNoGrI.ExVeAcN",
-  "traducao_pt": "Nada há mais seguro para se defender do que a pureza de coração; nada mais fácil de dizer do que a verdade. Pois o coração, quando é obrigado a sustentar o seu engano, cansa-se com duro trabalho. Por isso se diz por Jeremias: «Ensinaram a sua língua a falar mentira; fatigaram-se para agir iniquamente.» Como se dissesse claramente: os que podiam ser amigos da verdade sem trabalho, trabalharam para pecar; e, recusando viver com simplicidade, exigem com fadigas o seu caminho para a morte.",
+  "traducao_pt": "Nada há mais seguro para se defender do que a pureza; nada mais fácil de dizer do que a verdade. Pois o coração, quando é obrigado a sustentar o seu engano, cansa-se com duro trabalho. Por isso se diz por Jeremias: «Ensinaram a sua língua a falar mentira; fatigaram-se para agir iniquamente.» Como se dissesse claramente: os que podiam ser amigos da verdade sem trabalho, trabalharam para pecar; e, recusando viver com simplicidade, exigem com fadigas o seu caminho para a morte.",
   "temas": [
    "mentira",
    "simplicidade"
@@ -211,7 +211,7 @@
   "autor_id": "São Gregório Magno",
   "datas": "c. 540–604",
   "titulo_autor": "papa e doutor da Igreja",
-  "obra": "Moralia sobre Jó (Moralia in Iob)",
+  "obra": "Comentário moral a Jó (Moralia in Job)",
   "passagem": "sobre Jó 15,24 (PL 75, 1008)",
   "edicao": "PL 75",
   "capitulo": 9,
@@ -237,7 +237,7 @@
   "autor_id": "São João Crisóstomo",
   "datas": "c. 349–407",
   "titulo_autor": "bispo de Constantinopla e doutor da Igreja",
-  "obra": "Fragmentos sobre Jeremias (Fragmenta in Jeremiam, de catenas)",
+  "obra": "Fragmentos sobre Jeremias, das cadeias (Fragmenta in Jeremiam)",
   "passagem": "sobre Jr 9,7 (nosso 9,6)",
   "edicao": "PG 64",
   "capitulo": 9,
@@ -264,8 +264,8 @@
   "datas": "c. 313–398",
   "titulo_autor": "mestre da escola de Alexandria",
   "obra": "Comentários aos Salmos (Commentarii in Psalmos)",
-  "passagem": "citando Jr 9,8",
-  "edicao": "edição moderna (colunas não indicadas)",
+  "passagem": "sobre um salmo, citando Jr 9,8",
+  "edicao": "",
   "capitulo": 9,
   "trecho": 1,
   "versiculos": [
@@ -281,7 +281,8 @@
   ],
   "resumo": "A paz de boca com cilada no coração não é paz.",
   "relevancia": 2,
-  "direitos": "citação curta"
+  "direitos": "citação curta",
+  "nota_edicao": "edição moderna (colunas não indicadas)"
  },
  {
   "id": "teodoreto-jr9-9-lamentar-montes-sem-aves",
@@ -377,7 +378,7 @@
    13
   ],
   "lingua": "la",
-  "original": "Ergo nec parentum nec majorumerror sequendus est: sed auctoritas Scripturarum, et Dei docentis imperium.",
+  "original": "Ergo nec parentum nec majorum error sequendus est: sed auctoritas Scripturarum, et Dei docentis imperium.",
   "fonte_url": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInJe",
   "traducao_pt": "Portanto, não se deve seguir o erro nem dos pais nem dos antepassados, mas a autoridade das Escrituras e o mandamento de Deus que ensina.",
   "temas": [
@@ -394,7 +395,7 @@
   "autor_id": "São João Crisóstomo",
   "datas": "c. 349–407",
   "titulo_autor": "bispo de Constantinopla e doutor da Igreja",
-  "obra": "Fragmentos sobre Jeremias (Fragmenta in Jeremiam, de catenas)",
+  "obra": "Fragmentos sobre Jeremias, das cadeias (Fragmenta in Jeremiam)",
   "passagem": "sobre Jr 9,15 (nosso 9,14)",
   "edicao": "PG 64",
   "capitulo": 9,
@@ -420,7 +421,7 @@
   "autor_id": "São João Crisóstomo",
   "datas": "c. 349–407",
   "titulo_autor": "bispo de Constantinopla e doutor da Igreja",
-  "obra": "Fragmentos sobre Jeremias (Fragmenta in Jeremiam, de catenas)",
+  "obra": "Fragmentos sobre Jeremias, das cadeias (Fragmenta in Jeremiam)",
   "passagem": "sobre Jr 9,16 (nosso 9,15)",
   "edicao": "PG 64",
   "capitulo": 9,
@@ -473,7 +474,7 @@
   "autor_id": "São João Crisóstomo",
   "datas": "c. 349–407",
   "titulo_autor": "bispo de Constantinopla e doutor da Igreja",
-  "obra": "Fragmentos sobre Jeremias (Fragmenta in Jeremiam, de catenas)",
+  "obra": "Fragmentos sobre Jeremias, das cadeias (Fragmenta in Jeremiam)",
   "passagem": "sobre Jr 9,20 (nosso 9,19)",
   "edicao": "PG 64",
   "capitulo": 9,
@@ -499,7 +500,7 @@
   "autor_id": "São Gregório Magno",
   "datas": "c. 540–604",
   "titulo_autor": "papa e doutor da Igreja",
-  "obra": "Moralia sobre Jó, nos excertos de Patério",
+  "obra": "Comentário moral a Jó (Moralia in Job), nos excertos de Patério",
   "passagem": "XXI, 2, 4",
   "edicao": "PL 79, 970",
   "capitulo": 9,
@@ -656,7 +657,7 @@
   "titulo_autor": "mestre da escola de Alexandria",
   "obra": "O Pedagogo (Paedagogus)",
   "passagem": "I, 6, 37",
-  "edicao": "edição não indicada no arquivo da base (conferir)",
+  "edicao": "",
   "capitulo": 9,
   "trecho": 3,
   "versiculos": [
@@ -673,7 +674,8 @@
   ],
   "resumo": "O cristão, ensinado por Deus, gloria-se no nome de Cristo.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "edição não indicada no arquivo da base (conferir)"
  },
  {
   "id": "jeronimo-jr9-23-nada-do-homem-se-gloria",

@@ -36,7 +36,10 @@
    ],
    "itens": [
     "gregorio-jr8-6-deus-espera-que-repensemos",
-    "crisostomo-jr8-6-ninguem-diz-que-fiz",
+    {
+     "id": "crisostomo-jr8-6-ninguem-diz-que-fiz",
+     "texto": "Não diz: «Não se arrependeram»; mas: «Não há um homem». É mais um exagero. Não se levantar é grave, mas não tanto. Que todos estejam caídos, isso é muito mais grave. Não só não muda, como nem sequer se acusa das faltas cometidas, dizendo: «Que fiz eu?»"
+    },
     "teodoreto-jr8-5-vontade-nao-natureza",
     "lapide-jr8-cavalo-desenfreado"
    ]
@@ -50,7 +53,10 @@
    "itens": [
     "teodoreto-jr8-7-aves-acham-o-que-precisam",
     "teodoreto-jr8-7-meu-povo",
-    "escriva-amigos-52-cegonha-tempo-de-deus"
+    {
+     "id": "escriva-amigos-52-cegonha-tempo-de-deus",
+     "texto": "Que o nosso Pai Deus não tenha de nos dirigir a censura que já manifestou pela boca de Jeremias: «no céu, a cegonha conhece a sua estação; a rola, a andorinha e o grou conhecem os prazos das suas migrações: mas o meu povo ignora voluntariamente os juízos de Javé». [...] Não existem datas ruins ou inoportunas: todos os dias são bons para servir a Deus."
+    }
    ]
   },
   {
@@ -130,7 +136,10 @@
     23
    ],
    "itens": [
-    "bernardo-jr8-23-chorar-antes-do-juizo",
+    {
+     "id": "bernardo-jr8-23-chorar-antes-do-juizo",
+     "texto": "Tenho horror ao verme que rói, e ao fogo que abrasa, à fumaça, ao vapor, ao enxofre e ao vento das tempestades; tenho horror às trevas exteriores. «Quem dará água à minha cabeça, e aos meus olhos uma fonte de lágrimas», para que eu me antecipe com o meu pranto ao pranto, ao ranger de dentes, aos duros grilhões das mãos e dos pés, e ao peso das cadeias que oprimem, apertam, queimam e não consomem? Ai de mim, minha mãe! Para que me geraste, filho da dor, filho da amargura, da indignação e do choro eterno?"
+    },
     "agostinho-jr9-nosso-8-23-chorar-o-escarnio",
     "agostinho-jr8-23-lagrimas-quando-esfria-a-caridade"
    ]
