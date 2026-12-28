@@ -1,0 +1,24 @@
+# Pistas (mod-papas)
+
+- Dominum et Vivificantem (18 de maio de 1986) (Ez 36, 26), só cita — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_18051986_dominum-et-vivificantem.html
+- Evangelium Vitae (25 de março de 1995) (Ez 36, 25-26), só cita — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- 2 agosto 1989 (Ez 36, 26-28), só cita — https://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890802.html
+- 3 gennaio 1990 (Ez 36, 26), só cita — https://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900103.html
+- 21 febbraio 1990 (Ez 36, 27), só cita — https://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900221.html
+- 10 aprile 1991 (Ez 36, 27), só cita — https://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910410.html
+- "Gaudete et exsultate": Exortação Apostólica sobre a chamada à santidade no mundo atual (19 de março de 2018) (Ez 36, 26), só cita — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html
+- Audiência Geral de 20 de junho de 2018 - Os Mandamentos 2 (Ez 36, 24-28 [nota]), só cita — https://www.vatican.va/content/francesco/pt/audiences/2018/documents/papa-francesco_20180620_udienza-generale.html
+- 10 agosto 1988 (Ez 36, 26), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880810.html
+- Caritas in veritate (29 de junho de 2009) (Ez 36, 26), só cita — http://www.vatican.va/content/benedict-xvi/pt/encyclicals/documents/hf_ben-xvi_enc_20090629_caritas-in-veritate.html
+- Santa Messa, benedizione e imposizione delle Ceneri (14 febbraio 2018) (Ez 36,26), só cita — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180214_omelia-ceneri.html
+- Udienza Generale del 18 marzo 2015: La Famiglia - 8. I Bambini (I) (Ez 36,26), só cita — https://www.vatican.va/content/francesco/it/audiences/2015/documents/papa-francesco_20150318_udienza-generale.html
+- Udienza Generale del 27 maggio 2020 - Catechesi: 4. La preghiera dei giusti (Ez 36,26), só cita — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200527_udienza-generale.html
+- Veglia Pasquale (4 aprile 2026) (Ez 36,26), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260404-veglia-pasquale.html
+- 28 febbraio 1990 (Ez 36, 33) — https://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900228.html
+- 22 agosto 1990 (Ez 36, 27) — https://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900822.html
+- 24 ottobre 1990 (Ez 36, 25) — https://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19901024.html
+- 20 marzo 1991 (Ez 36, 26-27) — https://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910320.html
+- 26 giugno 1991 (Ez 36, 27) — https://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910626.html
+- Dives in Misericordia (30 de novembro de 1980) (Ez 36,22) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_30111980_dives-in-misericordia.html
+- Udienza Generale del 4 novembre 2020: Catechesi sulla preghiera - 13. Gesù maestro di preghiera (Ez 36, 26-27) — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20201104_udienza-generale.html
+- Udienza Generale del 29 maggio 2024 - Ciclo di Catechesi. Lo Spirito e la Sposa. Lo Spirito Santo guida il popolo di Dio incontro a Gesù nostra speranza. 1. Lo Spirito di Dio aleggiava sulle acque (Ez 36,26-27) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20240529-udienza-generale.html

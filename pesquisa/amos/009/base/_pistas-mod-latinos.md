@@ -1,0 +1,20 @@
+# Pistas (mod-latinos)
+
+- Hieronymus Stridonensis, Commentaria in Jeremiam, col. 0825C (cc 7171): texto do livro: «si descenderint usque ad infernum» (v. 3)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0334B (cc 7170): texto do livro: «ab oculis meis in profundo» (v. 3)
+- Hieronymus Stridonensis, Commentarius in Ecclesiasten, col. 1094B (cc 7151): citação «Amos IX, 3» (nota de Migne) (v. 3)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0664D (cc 7170): citação «Amos IX, 10» (v. 10)
+- Hieronymus Stridonensis, Commentaria in Jeremiam, col. 0826A (cc 7171): citação «Amos IX, 2» (v. 2)
+- Tertullianus, Adversus Marcionem, col. 0357B (cc 63): citação «Amos, IX, 6» (v. 6)
+- Tertullianus, Adversus Marcionem, col. 0444A (cc 63): citação «Amos, IX, 6» (v. 6)
+- Tertullianus, Adversus Marcionem, col. 0445B (cc 63): citação «Am. IX, 6» (v. 6)
+- Tertullianus, Adversus Marcionem, col. 0509C (cc 63): citação «Am. IX, 6» (v. 6)
+- Beda, Homiliae, col. 0179A (cc 8509): citação «Amos IX» (v. 2)
+- Beda, In Evangelium S. Joannis, col. 0919A (cc 8469): citação «Amos IX»
+- Auctor incertus, Breviarium, col. 0513A (cc 8228): texto do livro: «uidi dominum stantem super altare» (v. 3)
+- Rabanus Maurus, Commentaria in Jeremiam, col. 0984C (cc 8921): texto do livro: «si descenderint usque ad infernum» (v. 3)
+- Petrus Damianus, Institutio monialis, col. 0740C (cc 10119): citação «Amos, IX» (v. 10)
+- Petrus Cantor, Verbum abbreviatum, col. 0087B (cc 11698): texto do livro: «uidi dominum stantem super altare» (v. 1)
+- Aelredus Rievallensis, Sermones de oneribus, col. 0377C (cc 11500): citação «Amos IX» (nota de Migne) (v. 13)
+- Jonas Aurelianus, De institutione regia, col. 0295B (cc 8875): citação «Amos. IX, 8» (nota de Migne) (v. 8)
+- Autores latinos medievais (vários): mais 6 lugar(es) que citam ou tratam Am 9, fora do teto.

@@ -1,0 +1,48 @@
+# Pistas (mod-papas)
+
+- 19 giugno 1991 (Gl 2, 21-27), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910619.html
+- 9 de julho de 2003 (Gl 2, 16), só cita — https://www.vatican.va/content/john-paul-ii/pt/audiences/2003/documents/hf_jp-ii_aud_20030709.html
+- Angelus, 25 de janeiro de 2009, Celebração da Conversão de São Paulo (Gl 2, 20), só cita — http://www.vatican.va/content/benedict-xvi/pt/angelus/2009/documents/hf_ben-xvi_ang_20090125.html
+- Audiência Geral de 13 de dezembro de 2006: Timóteo e Tito os colaboradores mais estreitos de Paulo (Gl 2, 3), só cita — http://www.vatican.va/content/benedict-xvi/pt/audiences/2006/documents/hf_ben-xvi_aud_20061213.html
+- Audiência Geral de 19 de dezembro de 2012: Virgem Maria. Ícone da fé obediente (Gl 2, 21), só cita — http://www.vatican.va/content/benedict-xvi/pt/audiences/2012/documents/hf_ben-xvi_aud_20121219.html
+- 25 de janeiro de 2009: Solenidade da Conversão de São Paulo Apóstolo e conclusão da Semana de Oração pela Unidade dos Cristãos (Gl 2, 19), só cita — http://www.vatican.va/content/benedict-xvi/pt/homilies/2009/documents/hf_ben-xvi_hom_20090125_week-prayer.html
+- 25 de janeiro de 2012: Festa da Conversão de São Paulo Apóstolo - Celebração das Vésperas (Gl 2, 20), só cita — http://www.vatican.va/content/benedict-xvi/pt/homilies/2012/documents/hf_ben-xvi_hom_20120125_week-prayer.html
+- Verbum Domini: Exortação Apostólica Pós-Sinodal sobre a Palavra de Deus na vida e na missão da Igreja (30 de setembro de 2010) (Gl 2, 20), só cita — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20100930_verbum-domini.html
+- Dives in Misericordia (30 de novembro de 1980) (Jl 2,13), só cita — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_30111980_dives-in-misericordia.html
+- 17 febbraio 2010: Statio e Processione Penitenziale - Santa Messa, benedizione e imposizione delle Ceneri (Gl 2,12), só cita — http://www.vatican.va/content/benedict-xvi/it/homilies/2010/documents/hf_ben-xvi_hom_20100217_ceneri.html
+- Dives in Misericordia (30 novembre 1980) (Gl 2, 13), só cita — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_30111980_dives-in-misericordia.html
+- Santa Messa, benedizione e imposizione delle Ceneri (22 febbraio 2023) (Gl 2,12), só cita — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230222-omelia-ceneri.html
+- Udienza Generale del 21 febbraio 2007: Mercoledì delle Ceneri (Gl 2,12-13), só cita — http://www.vatican.va/content/benedict-xvi/it/audiences/2007/documents/hf_ben-xvi_aud_20070221.html
+- 1° marzo 2006: Benedizione e imposizione delle Ceneri nella Basilica di Santa Sabina all'Aventino (Gl 2, 12-18), só cita — http://www.vatican.va/content/benedict-xvi/it/homilies/2006/documents/hf_ben-xvi_hom_20060301_ash-wednesday.html
+- Santa Messa, benedizione e imposizione delle Ceneri (5 marzo 2025) (Gl 2,12), só cita — https://www.vatican.va/content/francesco/it/homilies/2025/documents/20250305-omelia-ceneri.html
+- Quaresima 2017: La Parola è un dono. L’altro è un dono (Gl 2,12), só cita — https://www.vatican.va/content/francesco/it/messages/lent/documents/papa-francesco_20161018_messaggio-quaresima2017.html
+- 1° marzo 1995 (Gl 2, 12), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1995/documents/hf_jp-ii_aud_19950301.html
+- 4 marzo 1981, Mercoledì delle Ceneri (Gl 2,18), só cita — http://www.vatican.va/content/john-paul-ii/it/homilies/1981/documents/hf_jp-ii_hom_19810304_ceneri.html
+- 4 marzo 1981, Mercoledì delle Ceneri (Gl 2,12), só cita — http://www.vatican.va/content/john-paul-ii/it/homilies/1981/documents/hf_jp-ii_hom_19810304_ceneri.html
+- 4 marzo 1981, Mercoledì delle Ceneri (Gl 2,13), só cita — http://www.vatican.va/content/john-paul-ii/it/homilies/1981/documents/hf_jp-ii_hom_19810304_ceneri.html
+- 20 febbraio 1985, Mercoledì delle Ceneri nella Basilica di Santa Sabina all'Aventino (Gl 2, 18), só cita — http://www.vatican.va/content/john-paul-ii/it/homilies/1985/documents/hf_jp-ii_hom_19850220_ceneri.html
+- 12 febbraio 1986, Prima stazione quaresimale a Santa Sabina nel Mercoledì delle Ceneri (Gl 2, 18), só cita — http://www.vatican.va/content/john-paul-ii/it/homilies/1986/documents/hf_jp-ii_hom_19860212_santa-sabina.html
+- 13 febbraio 1991, Rito penitenziale per l'inizio della Quaresima nella Basilica di Santa Sabina (Gl 2, 13), só cita — http://www.vatican.va/content/john-paul-ii/it/homilies/1991/documents/hf_jp-ii_hom_19910213_ceneri.html
+- 13 febbraio 2002: Mercoledì delle Ceneri (Gl 2,13), só cita — http://www.vatican.va/content/john-paul-ii/it/homilies/2002/documents/hf_jp-ii_hom_20020213_ceneri.html
+- 13 febbraio 2002: Mercoledì delle Ceneri (Gl 2,12), só cita — http://www.vatican.va/content/john-paul-ii/it/homilies/2002/documents/hf_jp-ii_hom_20020213_ceneri.html
+- 5 marzo 2003: Mercoledì delle Ceneri - Basilica di Santa Sabina (Gl 2, 15-16), só cita — http://www.vatican.va/content/john-paul-ii/it/homilies/2003/documents/hf_jp-ii_hom_20030305_ash-wednesday.html
+- 5 marzo 2003: Mercoledì delle Ceneri - Basilica di Santa Sabina (Gl 2, 16-18), só cita — http://www.vatican.va/content/john-paul-ii/it/homilies/2003/documents/hf_jp-ii_hom_20030305_ash-wednesday.html
+- 5 marzo 2003: Mercoledì delle Ceneri - Basilica di Santa Sabina (Gl 2, 12), só cita — http://www.vatican.va/content/john-paul-ii/it/homilies/2003/documents/hf_jp-ii_hom_20030305_ash-wednesday.html
+- Santa Messa, benedizione e imposizione delle Ceneri (18 febbraio 2026) (Gl 2,16), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260218-ceneri.html
+- Udienza Generale del 22 gennaio 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. I. L’infanzia di Gesù. 2. L’annuncio a Maria. L’ascolto e la disponibilità (cfr Lc 1,26-38) (Gl 2,21-23), só cita — https://www.vatican.va/content/francesco/it/audiences/2025/documents/20250122-udienza-generale.html
+- Udienza Generale del 13 gennaio 2016: 4. Il Nome di Dio è il Misericordioso (Gl 2,13), só cita — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20160113_udienza-generale.html
+- Udienza Generale dell'8 giugno 2016: 22. Il primo segno della Misericordia: Cana (Gv 2,1-11) (Gl 2,24), só cita — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20160608_udienza-generale.html
+- Momento straordinario di preghiera presieduto dal Santo Padre (27 marzo 2020) (Gl 2,12), só cita — https://www.vatican.va/content/francesco/it/homilies/2020/documents/papa-francesco_20200327_omelia-epidemia.html
+- Carta Encíclica Lumen fidei (29 de junho de 2013) (Gl 2, 20), só cita — https://www.vatican.va/content/francesco/pt/encyclicals/documents/papa-francesco_20130629_enciclica-lumen-fidei.html
+- Visita pastorale alla basilica di Santa Sabina, 4 marzo 1987 (Gl 2, 12) — http://www.vatican.va/content/john-paul-ii/it/homilies/1987/documents/hf_jp-ii_hom_19870304_santa-sabina.html
+- 13 febbraio 1991, Rito penitenziale per l'inizio della Quaresima nella Basilica di Santa Sabina (Gl 2, 12) — http://www.vatican.va/content/john-paul-ii/it/homilies/1991/documents/hf_jp-ii_hom_19910213_ceneri.html
+- 4 marzo 1992, Mercoledì delle Ceneri nella Basilica Romana di Santa Sabina (Gl 2, 13) — http://www.vatican.va/content/john-paul-ii/it/homilies/1992/documents/hf_jp-ii_hom_19920304_ceneri.html
+- 4 marzo 1992, Mercoledì delle Ceneri nella Basilica Romana di Santa Sabina (Gl 2, 16) — http://www.vatican.va/content/john-paul-ii/it/homilies/1992/documents/hf_jp-ii_hom_19920304_ceneri.html
+- 12 febbraio 1997, Mercoledì delle Ceneri (Gl 2, 12) — http://www.vatican.va/content/john-paul-ii/it/homilies/1997/documents/hf_jp-ii_hom_19970212.html
+- Santa Messa, benedizione e imposizione delle Ceneri (18 febbraio 2026) (Gl 2,16) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260218-ceneri.html
+- Santa Messa, benedizione e imposizione delle Ceneri (18 febbraio 2026) (Gl 2,17) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260218-ceneri.html
+- Santa Messa, benedizione e imposizione delle Ceneri (5 marzo 2014) (Gl 2,12) — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20140305_omelia-ceneri.html
+- Santa Messa, benedizione e imposizione delle Ceneri (1° marzo 2017) (Gl 2,12) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170301_omelia-ceneri.html
+- Santa Messa, benedizione e imposizione delle Ceneri (26 marzo 2019) (Gl 2,15) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190306_omelia-ceneri.html
+- Santa Messa, benedizione e imposizione delle Ceneri (17 febbraio 2021) (Gl 2,12) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/papa-francesco_20210217_omelia-ceneri.html
+- Santa Messa, benedizione e imposizione delle Ceneri (14 febbraio 2024) (Gl 2,12) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20240214-omelia-ceneri.html

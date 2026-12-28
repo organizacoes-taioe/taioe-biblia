@@ -1,0 +1,25 @@
+# Pistas (mod-latinos)
+
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1252A (cc 6966): citação «Zach., I, 29» (v. 12)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0483D (cc 7170): citação «Zach. II, 11» (v. 15)
+- Hieronymus Stridonensis, Epistolae, col. 0807 (cc 7132): citação «Zach. 2» (nota de Migne) (v. 10)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0373A (cc 21347): citação «Zach. II» (nota de Migne) (v. 6)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0400C (cc 7170): citação «Zach. II, 10» (v. 14)
+- Gregorius I, Moralia, col. 0665C (cc 21427): texto do livro: «ecce angelus qui loquebatur in» (v. 8)
+- Gregorius I, Moralia II, col. 0451C (cc 8054): texto do livro: «et ecce angelus qui loquebatur» (v. 8)
+- Gregorius I, Moralia II, col. 0638B (cc 8054): citação «Zach. II, 8» (nota de Migne) (v. 12)
+- Gregorius I, Homiliae in Evangelia, col. 1254D (cc 8053): citação «Zach. II, 3» (v. 7)
+- Gregorius I, Moralia, col. 0665D (cc 21427): citação «Zach. II, 3» (v. 7)
+- Tertullianus, Adversus Marcionem, col. 0445D (cc 63): citação «Zach., II, 8» (v. 12)
+- Isidorus Hispalensis, Etymologiae, col. 0272C (cc 8178): citação «Zac. II, 3» (nota de Migne) (v. 7)
+- Salvianus Massiliensis, De gubernatione Dei, col. 0155D (cc 7622): citação «Zach. II, 8» (v. 12)
+- Origenes, Translatio Homiliarum in Jeremiam et Ezechielem, col. 0678C (cc 7182): citação «Zach. II, 3» (v. 7)
+- Rupertus Tuitiensis, De victoria Verbi Dei, col. 1370B (cc 10885): texto do livro: «in manu eius funiculus mensorum» (v. 6)
+- Petrus Damianus, De bono status religiosi et tropologia variarum animantium, col. 0765C (cc 10076): citação «Zach. II» (nota de Migne) (v. 10)
+- Herveus Burgidolensis, Commentaria in Isaiam, col. 0073C (cc 11181): texto do livro: «ero ei ait dominus murus» (v. 9)
+- Hildebertus Cenomanensis, Sermones, col. 0696C (cc 10940): citação «Zach. II, 6» (v. 10)
+- Rupertus Tuitiensis, De glorificatione Trinitatis, col. 0040D (cc 10884): texto do livro: «et ecce angelus qui loquebatur» (v. 7)
+- Auctor incertus, De promissionibus et praedictionibus Dei, col. 0754B (cc 7567): citação «Zach. II, 12» (v. 16)
+- Autores latinos medievais (vários): mais 14 lugar(es) que citam ou tratam Zc 2, fora do teto.
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0392A (cc 7736): citação «Zach. II, 8» (nota de Migne) (v. 12) — fora da comunhão; não vai ao site
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0358A (cc 7736): citação «Zach. II, 10» (v. 14) — fora da comunhão; não vai ao site

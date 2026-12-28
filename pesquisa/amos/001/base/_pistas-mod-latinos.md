@@ -1,0 +1,23 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, De civitate Dei, col. 0583 (cc 21364): citação «Amos I, 1» (nota de Migne) (v. 1)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0192D (cc 7170): texto do livro: «super tribus sceleribus edom et» (v. 11)
+- Hieronymus Stridonensis, Excerpta de aliquot Palestinae locis, col. 0931B (cc 7159): citação «Amos. I» (v. 5)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0200D (cc 7170): citação «Amos. I»
+- Hieronymus Stridonensis, Epistulae 120-154 [CSEL], col. 317 (cc 14952): citação «Am. 1, 3» (v. 3)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 343 (cc 14951): citação «Am. 1, 1» (v. 1)
+- Hieronymus Stridonensis, Epistulae 120-154 [CSEL], col. 188 (cc 14952): citação «Am. 1, 3» (v. 3)
+- São Jerônimo (c. 347–420), fora do comentário: mais 1 lugar(es) que citam ou tratam Am 1, fora do teto.
+- Gregorius I, Regula pastoralis, col. 0094A (cc 21435): citação «Amos I, 13» (v. 13)
+- Benedictus Nursiae, Regula cum commentariis, col. 0282A (cc 21434): citação «Amos I» (v. 13)
+- Beda, De schematibus et tropis sacrae Scripturae, col. 0179D (cc 8447): citação «Amos I» (v. 2)
+- Joannes Cassianus, Collationes, col. 0643A (cc 7530): citação «Amos I»
+- Bernardus Claraevallensis, De moribus et officio episcoporum, col. 0828A (cc 11200): citação «Amos I, 13» (v. 13)
+- Bernardus Claraevallensis, Vita S. Malachiae, col. 1092C (cc 11206): citação «Amos I, 13» (v. 13)
+- Rupertus Tuitiensis, Commentarius in Matthaeum, col. 1614D (cc 10879): citação «Amos I» (v. 2)
+- Herveus Burgidolensis, Commentaria in epistolas Pauli, col. 1617B (cc 11182): citação «Amos I»
+- Petrus Cluniacensis, Adversus Judaeos, col. 0623B (cc 11410): citação «Amos I» (v. 3)
+- Rupertus Tuitiensis, Commentaria in Apocalypsim, col. 1210D (cc 10882): citação «Amos. I» (v. 6)
+- Philippus de Harveng, Commentaria in Cantica canticorum, col. 0232C (cc 11632): citação «Amos I» (v. 9)
+- Rabanus Maurus, Commentaria in Paralipomena, col. 0512C (cc 8903): citação «Amos I» (v. 11)
+- Autores latinos medievais (vários): mais 5 lugar(es) que citam ou tratam Am 1, fora do teto.

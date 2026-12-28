@@ -1,0 +1,55 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Sermones de diversis, col. 1506 (cc 7342): citação «Dan. III» (nota de Migne) (v. 21)
+- Augustinus Hipponensis, Opus imperfectum contra secundam responsionem Juliani, col. 1435 (cc 7495): citação «Dan. III, 17» (v. 17)
+- Augustinus Hipponensis, Epistulae 185-270 [CSEL], col. 483 (cc 14954): citação «Dan. 3, 57» (v. 57)
+- Augustinus Hipponensis, Epistolae, col. 0427 (cc 7300): citação «Dan. III, 38» (v. 38)
+- Augustinus Hipponensis, Epistolae, col. 0796 (cc 7300): citação «Dan. III, 5» (v. 5)
+- Augustinus Hipponensis, In Epistolam Joannis ad Parthos tractatus X, col. 2040 (cc 7322): citação «Dan. III, 50» (v. 50)
+- Santo Agostinho (354–430): mais 10 lugar(es) que citam ou tratam Dn 3, fora do teto.
+- Ambrosius Mediolanensis, De interpellatione Job et David, col. 0822C (cc 6955): citação «Dan. III, 18» (v. 18)
+- Ambrosius Mediolanensis, De virginibus, col. 0214B (cc 21380): citação «Dan. III, 50» (v. 50)
+- Ambrosius Mediolanensis, De interpellatione Job et David, col. 0823A (cc 6955): citação «Dan. III, 18» (v. 18)
+- Ambrosius Mediolanensis, De officiis ministrorum, col. 0182A (cc 6974): citação «Dan. III, 16» (v. 16)
+- Ambrosius Mediolanensis, Hexameron [CSEL], col. 54 (cc 14987): citação «Dan. 3, 56» (v. 56)
+- Ambrosius Mediolanensis, Hexameron [CSEL], col. 56 (cc 14987): citação «Dan. 3, 63» (v. 63)
+- Santo Ambrósio (c. 340–397): mais 1 lugar(es) que citam ou tratam Dn 3, fora do teto.
+- Hieronymus Stridonensis, Epistolae, col. 1027 (cc 7132): citação «Dan. 3. 29» (nota de Migne) (v. 29)
+- Hieronymus Stridonensis, Dialogus contra Pelagianos, col. 0568B (cc 7158): citação «Dan. III, 29» (v. 29)
+- Hieronymus Stridonensis, Commentaria in Abacuc, col. 1275B (cc 7174): citação «Dan. III» (v. 32)
+- Hieronymus Stridonensis, Commentaria in Abacuc, col. 1276D (cc 7174): citação «Dan. III» (nota de Migne) (v. 88)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0099A (cc 21347): citação «Dan. III» (v. 94)
+- Hieronymus Stridonensis, Epistolae, col. 0329 (cc 7132): citação «Dan. 3» (v. 7)
+- São Jerônimo (c. 347–420), fora do comentário: mais 8 lugar(es) que citam ou tratam Dn 3, fora do teto.
+- Gregorius I, Dialogi, col. 0265D (cc 8063): citação «Daniel. III» (v. 23)
+- Gregorius I, Moralia, col. 0925C (cc 21427): citação «Dan. III, 50» (v. 50)
+- Cyprianus Carthaginensis, Epistolae 2, col. 0353A (cc 130): citação «Dan. III, 16» (v. 16)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0748D (cc 21445): citação «Dan. III, 37» (v. 37)
+- Cyprianus Carthaginensis, Testimonia ad Quirinum [CSEL], col. 121 (cc 15040): texto do livro: «eripere nos de camino ignis» (v. 17)
+- Cyprianus Carthaginensis, Epistola, col. 0973A (cc 94): citação «Dan. III» (v. 96)
+- Cyprianus Carthaginensis, De lapsis, col. 0490B (cc 121): citação «Dan. III, 25» (v. 25)
+- Cyprianus Carthaginensis, Epistolae 2, col. 0427B (cc 130): texto do livro: «eripere nos de camino ignis» (v. 17)
+- São Cipriano de Cartago (m. 258): mais 6 lugar(es) que citam ou tratam Dn 3, fora do teto.
+- Tertullianus, Adversus Marcionem, col. 0497D (cc 63): citação «Dan., III» (nota de Migne) (v. 3)
+- Tertullianus, De idololatria, col. 0683C (cc 46): citação «Dan., III, 12» (nota de Migne) (v. 12)
+- Tertullianus, Adversus Hermogenem, col. 0236B (cc 61): citação «Dan., III»
+- Tertullianus, Adversus Marcionem, col. 0379A (cc 63): citação «Dan. III» (v. 21)
+- Tertullianus, Scorpiace adversus Gnosticos, col. 0137B (cc 77): citação «Dan., III, 16» (v. 16)
+- Cassiodorus Vivariensis, Praefatio, col. 0015B (cc 7923): citação «Dan. III, 5» (nota de Migne) (v. 5)
+- Fulgentius Ruspensis, Instrumenta fidei, col. 0820B (cc 7810): citação «Dan. III, 53» (v. 53)
+- Fulgentius Ruspensis, Instrumenta fidei, col. 0821C (cc 7810): citação «Dan. III, 57» (v. 57)
+- Isidorus Hispalensis, De ecclesiasticis officiis, col. 0743A (cc 8205): citação «Dan. III» (v. 79)
+- Zeno Veronensis, Tractatus, col. 0524A (cc 6894): citação «Daniele III» (v. 2)
+- Pacianus Barcilonensis, Paraenesis, col. 1087C (cc 6940): citação «Dan. III, 25» (nota de Migne) (v. 25)
+- Padres latinos e escritores antigos (vários): mais 12 lugar(es) que citam ou tratam Dn 3, fora do teto.
+- Bernardus Claraevallensis, In psalmum Qui habitat, col. 0252C (cc 11246): citação «Dan. III, 92» (nota de Migne) (v. 92)
+- Bernardus Claraevallensis, In nativitate SS. Innocentium, col. 0129D (cc 11241): citação «Dan. III, 52» (v. 52)
+- Rupertus Tuitiensis, De glorificatione Trinitatis, col. 0165C (cc 10884): frase «ventum roris flantem» (v. 50)
+- Rabanus Maurus, Expositio in librum Judith, col. 0560A (cc 8908): frase «quod si noluerit, notum sit tibi» (v. 18)
+- Rupertus Tuitiensis, Commentaria in duodecim prophetas minores, col. 0609B (cc 10877): citação «Dan. III» (v. 15)
+- Rupertus Tuitiensis, De glorificatione Trinitatis, col. 0046C (cc 10884): frase «quod si noluerit, notum sit tibi» (v. 18)
+- Rupertus Tuitiensis, De glorificatione Trinitatis, col. 0161C (cc 10884): citação «Daniel. III» (v. 15)
+- Rupertus Tuitiensis, De victoria Verbi Dei, col. 1348A (cc 10885): citação «Dan. III» (v. 2)
+- Autores latinos medievais (vários): mais 147 lugar(es) que citam ou tratam Dn 3, fora do teto.
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0386A (cc 7736): texto do livro: «inuenire misericordiam sed in anima» (v. 39) — fora da comunhão; não vai ao site
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0386C (cc 7736): citação «Dan. III, 38» (v. 38) — fora da comunhão; não vai ao site

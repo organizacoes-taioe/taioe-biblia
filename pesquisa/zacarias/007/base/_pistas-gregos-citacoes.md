@@ -1,0 +1,5 @@
+# Pistas (gregos-citacoes)
+
+- Jorge Sincelo: cita Zc 7 em Ecloga chronographica (não cortado).
+- Dídimo, o Cego: 4 trecho(s) que só encadeiam citações de Zc 7, sem explicar: Commentarii in Zacchariam, ~col. ? (didimo-Commentarii-in-Zacchariam)
+- São João Damasceno (atribuído): Sacra parallela (florilégio): 6 trecho(s) que só encadeiam citações de Zc 7, sem explicar: Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1137 (dam-Sacra-parallela); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1137 (dam-Sacra-parallela-recensiones-secundum-alphabeti); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1389 (dam-Sacra-parallela); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1389 (dam-Sacra-parallela-recensiones-secundum-alphabeti); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1424 (dam-Sacra-parallela-recensiones-secundum-alphabeti); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 96.209 (dam-Sacra-parallela-recensiones-secundum-alphabeti)

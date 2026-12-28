@@ -1,0 +1,26 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, De quaestionibus Dulcitii, col. 0168 (cc 7410): texto do livro: «unus erit omnibus imperans et» (v. 23)
+- Augustinus Hipponensis, De Genesi ad litteram, col. 0412 (cc 7302): citação «Ezech. XXXVII, 9» (v. 9)
+- Ambrosius Mediolanensis, De excessu fratris sui Satyrus, col. 1335C (cc 6968): citação «Ezech. XXXVII, 1» (v. 1)
+- Ambrosius Mediolanensis, De excessu fratris sui Satyrus, col. 1336B (cc 6968): citação «Ezech. XXXVII, 7» (v. 7)
+- Hieronymus Stridonensis, Commentaria in Jeremiam, col. 0820D (cc 7171): citação «Ezech. XXXVII» (v. 12)
+- Hieronymus Stridonensis, Commentaria in Jeremiam, col. 0867A (cc 7171): citação «Ezech. XXXVII, 24» (v. 24)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0127 (cc 7170): citação «Ezech. XXXVII, 9» (v. 9)
+- Cyprianus Carthaginensis, Testimonia ad Quirinum [CSEL], col. 158 (cc 15040): citação «Ez. 37,11» (v. 11)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0763A (cc 21445): citação «Ezech. XXXVII, 11» (v. 11)
+- Beda, Allegorica expositio in Cantica canticorum, col. 1186B (cc 8455): citação «Ezech. XXXVII» (nota de Migne) (v. 24)
+- Rufinus episcopus, De bono pacis, col. 1599B (cc 10381): texto do livro: «princeps eorum in perpetuum et» (v. 26)
+- Hilarius Pictaviensis, De Trinitate, col. 0463C (cc 6871): citação «Ezech. XXXVII» (nota de Migne) (v. 25)
+- Gregorius Turonensis, Historia Francorum, col. 0540D (cc 7940): citação «Ezech. 37» (nota de Migne) (v. 8)
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0715A (cc 21404): citação «Ezech. XXXVII, 21» (v. 21)
+- Ambrosiaster, Quaestiones veteris et novi testamenti [CSEL], col. 68 (cc 15029): citação «Ezech. 37, 5» (v. 5)
+- Petrus Cluniacensis, Adversus Judaeos, col. 0539C (cc 11410): citação «Ezech. XXXVII» (nota de Migne) (v. 21)
+- Petrus Comestor, Historia scholastica, col. 1445B (cc 11575): citação «Ezech. XXXVII» (v. 9)
+- Rabanus Maurus, Commentaria in Jeremiam, col. 1140A (cc 8921): citação «Ezech. XXXVII» (v. 28)
+- Petrus Cluniacensis, Adversus Judaeos, col. 0552B (cc 11410): citação «Ezech. XXXVII» (v. 25)
+- Claudius Taurinensis, Praefatio, col. 0814D (cc 8804): texto do livro: «unus erit omnibus imperans et» (v. 23)
+- Jonas Aurelianus, De institutione laicali, col. 0265B (cc 8874): texto do livro: «arida audite uerbum domini hec» (v. 6)
+- Autores latinos medievais (vários): mais 20 lugar(es) que citam ou tratam Ez 37, fora do teto.
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0431B (cc 7736): texto do livro: «de uniuersis sedibus suis in» (v. 23) — fora da comunhão; não vai ao site
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0430A (cc 7736): frase «a quatuor ventis veni» (v. 9) — fora da comunhão; não vai ao site

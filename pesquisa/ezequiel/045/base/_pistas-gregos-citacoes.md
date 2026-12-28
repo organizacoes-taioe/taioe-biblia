@@ -1,0 +1,3 @@
+# Pistas (gregos-citacoes)
+
+- São João Damasceno (atribuído): Sacra parallela (florilégio): 4 trecho(s) que só encadeiam citações de Ez 45, sem explicar: Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1193 (dam-Sacra-parallela); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1193 (dam-Sacra-parallela-recensiones-secundum-alphabeti); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1389 (dam-Sacra-parallela-recensiones-secundum-alphabeti); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1584 (dam-Sacra-parallela-recensiones-secundum-alphabeti)

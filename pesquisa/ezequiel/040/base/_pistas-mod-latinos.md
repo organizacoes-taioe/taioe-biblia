@@ -1,0 +1,17 @@
+# Pistas (mod-latinos)
+
+- Ambrosius Mediolanensis, De fide, col. 0696C (cc 21369): citação «Ezech. XL, 3» (v. 3)
+- Hieronymus Stridonensis, Commentaria in Michaeam, col. 1201B (cc 21349): citação «Ezech. XL» (nota de Migne) (v. 29)
+- Hieronymus Stridonensis, Commentarius in Ecclesiasten, col. 1101C (cc 7151): citação «Ezech. XL, 26» (v. 26)
+- Gregorius I, Moralia II, col. 0553D (cc 8054): citação «Ezech. XL, 5» (nota de Migne) (v. 5)
+- Gregorius I, Commentarii in librum I Regum, col. 0219D (cc 21352): citação «Ezec. XL, 4» (v. 4)
+- Gregorius I, Homiliae in Evangelia, col. 1288B (cc 8053): citação «Ezech. XL, 9» (v. 9)
+- Beda, Super epistolas Catholicas, col. 0071D (cc 8492): texto do livro: «et in octo gradibus ascensus» (v. 29)
+- Eucherius Lugdunensis, Formulae spiritalis intelligentiae, col. 0727C (cc 7549): citação «Ezech. XL» (v. 1)
+- Hildebertus Cenomanensis, Sermones, col. 0623C (cc 10940): citação «Ezech. XL, 2» (v. 2)
+- Hildebertus Cenomanensis, Sermones, col. 0623D (cc 10940): texto do livro: «excelsum nimis super quem erat» (v. 2)
+- Petrus Blesensis, Epistolae, col. 0326C (cc 11717): texto do livro: «species quasi species eris et» (v. 3)
+- Hugo de Folieto, De claustro animae, col. 1168D (cc 11070): citação «Ezech. XL» (v. 47)
+- Rabanus Maurus, De universo, col. 0403C (cc 8922): citação «Ezech. XL» (v. 17)
+- Rabanus Maurus, De universo, col. 0492B (cc 8922): citação «Ezech. XL» (nota de Migne) (v. 11)
+- Autores latinos medievais (vários): mais 8 lugar(es) que citam ou tratam Ez 40, fora do teto.

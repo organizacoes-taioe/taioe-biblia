@@ -1,0 +1,5 @@
+# Pistas (mod-tomas)
+
+- Santo Tomás, Super Heb.*, pr.: Am 1,2 («…fectius receperit donum spiritus sancti secundum modum propriae linguae in qua nutritus fuerat. Unde Glossa super illud Amos I: dominus de excelsis rugiet, dicitur quod prophetae similitudines illarum rerum videbant circa quas versabant…») — https://www.corpusthomisticum.org/ch200.html
+- Santo Tomás, II-II q. 172 a. 3 arg. 1: Am 1,3 («…uiratur dispositio naturalis. Prophetia enim recipitur in propheta secundum dispositionem recipientis. Quia super illud Amos I, dominus de Sion rugiet, dicit Glossa Hieronymi, naturale est ut omnes qui volunt rem rei comparare, ex eis r…») — https://www.corpusthomisticum.org/sth3171.html
+- Santo Tomás, II-II q. 173 a. 2 arg. 1: Am 1,? («…on imprimantur divinitus menti prophetae novae rerum species, sed solum novum lumen. Quia sicut dicit Glossa Hieronymi, Amos I, prophetae utuntur similitudinibus rerum in quibus conversati sunt. Sed si visio prophetica fieret per aliqua…») — https://www.corpusthomisticum.org/sth3171.html

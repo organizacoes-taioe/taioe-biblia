@@ -1,0 +1,30 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Epistolae, col. 0382 (cc 7300): citação «Jonae II, 1» (v. 2)
+- Augustinus Hipponensis, De Trinitate, col. 0894 (cc 7441): frase «in ventre ceti tribus diebus» (v. 1)
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1696 (cc 21385): citação «Jonae. II, 2» (nota de Migne) (v. 3)
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1098 (cc 21385): frase «in ventre ceti tribus diebus» (v. 1)
+- Augustinus Hipponensis, De Genesi ad litteram, col. 0403 (cc 7302): citação «Jonae II, 1» (v. 2)
+- Augustinus Hipponensis, De civitate Dei, col. 0028 (cc 21364): citação «Jonae II»
+- Ambrosius Mediolanensis, Hexameron [CSEL], col. 203 (cc 14987): citação «Ion. 2, 11» (v. 12)
+- Hieronymus Stridonensis, Libri XII Prophetarum, col. 1042A (cc 7216): frase «in ventre piscis tribus diebus» (v. 1)
+- Hieronymus Stridonensis, Evangelium secundum Matthaeum, col. 0554D (cc 7248): frase «in ventre ceti tribus diebus» (v. 1)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 17 (cc 14951): citação «Ion. cap. 2 19» (v. 20)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0717B (cc 21445): frase «in ventre ceti tribus diebus» (v. 1)
+- Maximus Taurinensis, Sermones, col. 0601 (cc 7653): frase «in ventre ceti tribus diebus» (v. 1)
+- Maximus Taurinensis, Homiliae, col. 0358A (cc 7652): citação «Jon. II» (v. 11)
+- Caesarius Arelatensis, Sermones, col. 1047A (cc 7852): citação «Jonae II»
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0617A (cc 21404): citação «Jonae II, 1» (v. 2)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0473A (cc 21450): citação «Jonae II, 3» (v. 4)
+- Chromatius Aquileiensis, Tractatus in evangelium S. Matthaei, col. 0358C (cc 7084): citação «Jon. II» (v. 8)
+- Petrus Damianus, De frenanda ira et simultatibus extirpandis, col. 0649C (cc 10090): citação «Jon. II» (nota de Migne) (v. 10)
+- Gerhohus Reicherspergensis, Commentarius aureus in Psalmos et cantica ferialia continuatio, col. 0201D (cc 11474): texto do livro: «fluctus tui super me transierunt» (v. 7)
+- Bruno Astensis, Expositio in Psalmos, col. 0829C (cc 10806): frase «in ventre ceti tribus diebus» (v. 1)
+- Bruno Astensis, Expositio in Psalmos, col. 0955B (cc 10806): frase «in ventre ceti tribus diebus» (v. 1)
+- Bruno Astensis, Commentaria in Matthaeum, col. 0182A (cc 10811): frase «in ventre ceti tribus diebus» (v. 1)
+- Bruno Astensis, Tractatus, col. 1084B (cc 10816): frase «in ventre ceti tribus diebus» (v. 1)
+- Autores latinos medievais (vários): mais 38 lugar(es) que citam ou tratam Jn 2, fora do teto.
+- Paulinus Nolanus, Carmina [CSEL], col. 213 (cc 14815): citação «Ion. 2,1» (v. 2)
+- Lucifer Calaritanus, Pro S. Athanasio, col. 0931C (cc 6935): citação «Jon. II, 11» (v. 12) — fora da comunhão; não vai ao site
+- Lucifer Calaritanus, Pro S. Athanasio, col. 0933A (cc 6935): citação «Jon. II, 9» (v. 10) — fora da comunhão; não vai ao site
+- Lucifer Calaritanus, De sancto Athanasio [CSEL], col. 205 (cc 14926): citação «Ion. 2, 11» (v. 12) — fora da comunhão; não vai ao site

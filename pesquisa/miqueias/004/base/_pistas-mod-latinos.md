@@ -1,0 +1,24 @@
+# Pistas (mod-latinos)
+
+- Ambrosius Mediolanensis, Epistolarum classis II, col. 1235D (cc 6979): citação «Mich. IV, 13» (v. 13)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0197D (cc 21347): citação «Mich. IV, 1» (v. 1)
+- Hieronymus Stridonensis, Epistolae, col. 0712 (cc 7132): texto do livro: «montem domini et ad domum» (v. 2)
+- Hieronymus Stridonensis, Commentaria in Jeremiam, col. 0728A (cc 7171): citação «Mich. IV» (nota de Migne) (v. 13)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 458 (cc 14951): citação «Mich. 5, 1» (v. 14)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0330C (cc 21347): citação «Mich. IV» (nota de Migne) (v. 1)
+- Hieronymus Stridonensis, Quaestiones Hebraicae in Genesim, col. 0992B (cc 7160): citação «Mich. IV, 8» (v. 8)
+- São Jerônimo (c. 347–420), fora do comentário: mais 3 lugar(es) que citam ou tratam Mq 4, fora do teto.
+- Gregorius I, Homiliae in Ezechielem, col. 0894D (cc 21412): citação «Mich. IV, 10» (nota de Migne) (v. 10)
+- Cyprianus Carthaginensis, Testimonia ad Quirinum [CSEL], col. 46 (cc 15040): citação «Mich. 4, 2» (v. 2)
+- Cyprianus Carthaginensis, Testimonia ad Quirinum [CSEL], col. 77 (cc 15040): citação «Mich. 5, 1» (v. 14)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0685A (cc 21445): citação «Mich. IV, 23» (v. 23)
+- Beda, In Evangelium S. Lucae, col. 0328A (cc 8470): citação «Mich. IV» (v. 1)
+- Beda, In Evangelium S. Matthaei, col. 0094C (cc 8472): citação «Mich. IV»
+- Bernardus Claraevallensis, In psalmum Qui habitat, col. 0228B (cc 11246): citação «Mich. IV, 2» (v. 2)
+- Auctor incertus, De B. Virgine Maria, col. 1018C (cc 11280): citação «Mich. IV, 10» (nota de Migne) (v. 10)
+- Bruno Carthusianorum, Expositio in Psalmos, col. 0840C (cc 10473): citação «Mich. IV, 7» (v. 7)
+- Petrus Lombardus, Commentaria in Psalmos, col. 0785D (cc 11455): citação «Mich. IV» (v. 5)
+- Auctor incertus (Augustinus Hipponensis?), Breviarium in Psalmos, col. 1114A (cc 7183): citação «Mich. IV» (nota de Migne) (v. 2)
+- Rabanus Maurus, De universo, col. 0379D (cc 8922): citação «Mich. IV» (v. 14)
+- Petrus Cantor, Verbum abbreviatum, col. 0244B (cc 11698): citação «Mich. IV» (v. 10)
+- Autores latinos medievais (vários): mais 6 lugar(es) que citam ou tratam Mq 4, fora do teto.

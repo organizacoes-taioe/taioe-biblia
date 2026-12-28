@@ -1,0 +1,42 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, De civitate Dei, col. 0588 (cc 21364): citação «Habacuc, II, 2» (v. 2)
+- Augustinus Hipponensis, Epistulae 185-270 [CSEL], col. 50 (cc 14954): citação «Hab. 2, 4» (v. 4)
+- Augustinus Hipponensis, De civitate Dei, col. 0127 (cc 21364): citação «Habac. II, 4» (v. 4)
+- Augustinus Hipponensis, Sermones de Scripturis, col. 0321 (cc 7334): citação «Habacuc II, 4» (v. 4)
+- Augustinus Hipponensis, De civitate Dei, col. 0627 (cc 21364): citação «Habacuc II, 4» (v. 4)
+- Augustinus Hipponensis, De civitate Dei, col. 0646 (cc 21364): citação «Habacuc II, 4» (v. 4)
+- Santo Agostinho (354–430): mais 7 lugar(es) que citam ou tratam Hab 2, fora do teto.
+- Ambrosius Mediolanensis, Epistolarum classis I, col. 0881D (cc 21400): citação «Hab. II, 6» (v. 6)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0074B (cc 7170): citação «Abac. II, 3» (nota de Migne) (v. 3)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0633C (cc 7170): citação «Abac. II, 15» (v. 15)
+- Hieronymus Stridonensis, Commentaria in Epistolam ad Philemonem, col. 0609B (cc 7188): citação «Abac. II» (v. 4)
+- Hieronymus Stridonensis, Commentaria in Epistolam ad Titum, col. 0578C (cc 7189): citação «Abac. II, 3» (nota de Migne) (v. 3)
+- Hieronymus Stridonensis, Dialogus contra Pelagianos, col. 0533D (cc 7158): citação «Abac. II, 2» (v. 2)
+- Hieronymus Stridonensis, Commentaria in Epistolam ad Galatas, col. 0359A (cc 7187): citação «Abac. II, 4» (v. 4)
+- São Jerônimo (c. 347–420), fora do comentário: mais 2 lugar(es) que citam ou tratam Hab 2, fora do teto.
+- Gregorius I, Moralia II, col. 0139C (cc 8054): citação «Hab. II, 1» (nota de Migne) (v. 1)
+- Gregorius I, Regula pastoralis, col. 0086A (cc 21435): citação «Habac. II, 6» (v. 6)
+- Cyprianus Carthaginensis, Epistolae 1, col. 0996B (cc 95): citação «Habacuc II» (v. 5)
+- Tertullianus, Adversus Marcionem, col. 0401C (cc 63): frase «justus ex fide sua vivet» (v. 4)
+- Tertullianus, Adversus Marcionem, col. 0403C (cc 63): citação «Habac., II, 4» (v. 4)
+- Gregorius Turonensis, Historia Francorum, col. 0208B (cc 7940): citação «Habac. II, 18» (nota de Migne) (v. 18)
+- Joannes Cassianus, Collationes, col. 1032B (cc 7530): citação «Abacuc. II» (v. 15)
+- Joannes Cassianus, Collationes, col. 1288A (cc 7530): citação «Habacuc II» (v. 1)
+- Beda, Allegorica expositio in Samuelem, col. 0549B (cc 8459): citação «Habac. II»
+- Ambrosiaster, Commentaria in Epistolam ad Romanos, col. 0056C (cc 6990): citação «Habac. II, 4» (v. 4)
+- Leo I, Sermones, col. 0207D (cc 7631): citação «Habac. II, 4» (v. 4)
+- Padres latinos e escritores antigos (vários): mais 3 lugar(es) que citam ou tratam Hab 2, fora do teto.
+- Bernardus Claraevallensis, Sermones de diversis, col. 0665C (cc 11257): citação «Habac. II, 3» (v. 3)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0554A (cc 11257): citação «Habacuc, II, 1» (v. 1)
+- Bernardus Claraevallensis, In ascensione Domini, col. 0322A (cc 11224): citação «Habac. II, 3» (v. 3)
+- Bernardus Claraevallensis, In vigilia nativitatis Domini, col. 0114B (cc 11252): citação «Habac. II, 4» (v. 4)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 1140D (cc 11258): citação «Habac. II, 3» (v. 3)
+- Marulus Spalatensis, Marcus, De institutione bene vivendi per exempla sanctorum, col. None (cc 13242): texto do livro: «non repente consurgent qui mordeant» (v. 15)
+- Petrus Comestor, Historia scholastica, col. 1469D (cc 11575): citação «Habac. II» (v. 15)
+- Philippus de Harveng, De institutione clericorum, col. 0853A (cc 11634): citação «Habac. II» (nota de Migne) (v. 2)
+- Hildebertus Cenomanensis, Sermones, col. 0872A (cc 10940): citação «Habac. II, 1» (v. 1)
+- Innocentius III, Mysteria evangelicae legis et sacramenti eucharistiae, col. 0808C (cc 11831): citação «Habac. II» (v. 3)
+- Innocentius III, Sermones de sanctis, col. 0505A (cc 11835): citação «Habac. II» (v. 3)
+- Autores latinos medievais (vários): mais 55 lugar(es) que citam ou tratam Hab 2, fora do teto.
+- Lucifer Calaritanus, De sancto Athanasio [CSEL], col. 130 (cc 14926): citação «Hab. 2, 9» (v. 9) — fora da comunhão; não vai ao site

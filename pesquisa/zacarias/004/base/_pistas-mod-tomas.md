@@ -1,0 +1,5 @@
+# Pistas (mod-tomas)
+
+- Santo Tomás, Super Sent., lib. 2 d. 11 q. 1 a. 4 arg. 4: Zc 4,1 («…[4418] Super Sent., lib. 2 d. 11 q. 1 a. 4 arg. 4 Praeterea, Zachariae 4 dicitur, quod reversus est Angelus qui loquebatur ad eum: et similiter etiam Danielis 10. Sed non revertitur …») — https://www.corpusthomisticum.org/snp2009.html
+- Santo Tomás, Super Heb., cap. 4 l. 3: Zc 4,7 («…. Est alius thronus gratiae, de quo hic. Ideo additur gratiae eius, scilicet in praesenti, quando est tempus miserendi. Zach. IV, 7: exaequabit gratiam gratiae. Per gratiam autem Christi liberamur ab omni miseria, quia liberamur a peccato, q…») — https://www.corpusthomisticum.org/che01.html
+- Santo Tomás, Super Heb., cap. 12 l. 1: Zc 4,9 («…in ipsius cognitionis perfectione. Io. XIV, 21: ego diligam eum, et manifestabo ei meipsum. Hoc autem significatum fuit Zach. IV, 9, ubi dicitur: manus Zorobabel fundaverunt domum istam, scilicet Ecclesiam, cuius fundamentum est fides, et ma…») — https://www.corpusthomisticum.org/che11.html

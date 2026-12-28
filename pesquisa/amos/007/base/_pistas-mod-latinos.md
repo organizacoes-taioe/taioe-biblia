@@ -1,0 +1,21 @@
+# Pistas (mod-latinos)
+
+- Ambrosius Mediolanensis, Expositio Evangelii secundum Lucam, col. 1773D (cc 6965): citação «Amos VII, 14» (v. 14)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0109C (cc 21347): citação «Amos VII, 12» (v. 12)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 457 (cc 14951): citação «Am. 7, 14» (v. 14)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 458 (cc 14951): citação «Am. 7, 1» (v. 1)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 58 (cc 14951): citação «Am. 7, 14» (v. 14)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 289 (cc 14951): citação «Am. 7, 10» (v. 10)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 309 (cc 14951): citação «Am. 7, 12» (v. 12)
+- Gregorius I, Moralia, col. 0597C (cc 21427): texto do livro: «filius prophete sed armentarius ego» (v. 14)
+- Gregorius I, Homiliae in Evangelia, col. 1225D (cc 8053): citação «Amos. VII, 14» (nota de Migne) (v. 14)
+- Origenes, Translatio Homiliarum in Jeremiam et Ezechielem, col. 0710C (cc 7182): citação «Amos VII» (v. 9)
+- Guibertus S. Mariae de Novigento, Tropologiae in prophetas Osee et Amos ac Lamentationes Jeremiae, col. 0441C (cc 10578): texto do livro: «regis est et domus regni» (v. 14)
+- Gildas, De excidio Britanniae, col. 0363B (cc 7906): citação «Amos VII, 14» (v. 14)
+- Rupertus Tuitiensis, De victoria Verbi Dei, col. 1330B (cc 10885): texto do livro: «et misit amasias sacerdos bethel» (v. 10)
+- Petrus Cluniacensis, Adversus sectam Saracenorum, col. 0710C (cc 11412): texto do livro: «propheta et non sum filius» (v. 14)
+- Petrus Blesensis, Epistolae, col. 0367B (cc 11717): texto do livro: «uxor tua in ciuitate fornicabitur» (v. 17)
+- Petrus Blesensis, Epistolae, col. 0499A (cc 11717): texto do livro: «uxor tua in ciuitate fornicabitur» (v. 17)
+- Autores latinos medievais (vários): mais 9 lugar(es) que citam ou tratam Am 7, fora do teto.
+- Lucifer Calaritanus, De non parcendo in Deum delinquentibus, col. 0950C (cc 6931): texto do livro: «regis est et domus regni» (v. 14) — fora da comunhão; não vai ao site
+- Lucifer Calaritanus, De non parcendo in Deum delinquentibus, col. 0949B (cc 6931): citação «Amos. VII, 10» (v. 10) — fora da comunhão; não vai ao site

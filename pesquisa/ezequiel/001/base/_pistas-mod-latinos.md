@@ -1,0 +1,42 @@
+# Pistas (mod-latinos)
+
+- Ambrosius Mediolanensis, De virginitate, col. 0294D (cc 6978): texto do livro: «manus domini et uidi et» (v. 4)
+- Ambrosius Mediolanensis, De virginitate, col. 0290D (cc 6978): citação «Ezech. I, 20» (v. 20)
+- Ambrosius Mediolanensis, De Abraham, col. 0480B (cc 6947): citação «Ezech. I, 20» (v. 20)
+- Ambrosius Mediolanensis, Commentarius in Cantica canticorum, col. 1945C (cc 6963): frase «spiritus vitae erat in rotis» (v. 20)
+- Ambrosius Mediolanensis, Commentarius in Cantica canticorum, col. 1956C (cc 6963): citação «Ezech. I, 15» (v. 15)
+- Ambrosius Mediolanensis, De virginitate, col. 0296C (cc 6978): citação «Ezech. I, 15» (v. 15)
+- Santo Ambrósio (c. 340–397): mais 7 lugar(es) que citam ou tratam Ez 1, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Abdiam, col. 1099D (cc 7175): citação «Ezech. I, 1» (nota de Migne) (v. 1)
+- Hieronymus Stridonensis, Epistolae, col. 0659 (cc 7132): citação «Ezech. 1» (nota de Migne) (v. 22)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0621A (cc 7170): citação «Ezech. I» (nota de Migne) (v. 4)
+- Hieronymus Stridonensis, Commentaria in Naum, col. 1255C (cc 7179): citação «Ezech. I» (nota de Migne) (v. 3)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 450 (cc 14951): citação «Ezech. 1, 1» (v. 1)
+- Hieronymus Stridonensis, Commentaria in Danielem, col. 0532B (cc 21346): citação «Ezech. I» (v. 13)
+- São Jerônimo (c. 347–420), fora do comentário: mais 4 lugar(es) que citam ou tratam Ez 1, fora do teto.
+- Gregorius I, Moralia II, col. 0751C (cc 8054): texto do livro: «cum fieret uox supra firmamentum» (v. 25)
+- Gregorius I, Commentarii in librum I Regum, col. 0192D (cc 21352): citação «Ezech. I, 12» (v. 12)
+- Gregorius I, Moralia II, col. 0449B (cc 8054): citação «Ezech. I, 4» (nota de Migne) (v. 4)
+- Gregorius I, Commentarii in librum I Regum, col. 0459A (cc 21352): citação «Ezech. I» (v. 5)
+- Gregorius I, Moralia, col. 0938B (cc 21427): citação «Ezech. I, 9» (v. 9)
+- Gregorius I, Regula pastoralis, col. 0055B (cc 21435): citação «Ezech. I, 18» (v. 18)
+- Beda, In Evangelium S. Lucae, col. 0552B (cc 8470): texto do livro: «et totum corpus plenum oculis» (v. 11)
+- Beda, Homiliae, col. 0290A (cc 8509): citação «Ezech. I» (v. 11)
+- Eucherius Lugdunensis, Formulae spiritalis intelligentiae, col. 0749B (cc 7549): citação «Ezech. I, 23» (nota de Migne) (v. 23)
+- Eucherius Lugdunensis, Instructiones, col. 0796B (cc 7551): citação «Ezech. I, 5» (nota de Migne) (v. 5)
+- Isidorus Hispalensis, Sententiae, col. 0690C (cc 8218): citação «Ezech. I» (v. 14)
+- Beda, Homiliae, col. 0413D (cc 8509): citação «Ezech. I» (v. 5)
+- Padres latinos e escritores antigos (vários): mais 2 lugar(es) que citam ou tratam Ez 1, fora do teto.
+- Bernardus Claraevallensis, De praecepto et dispensatione, col. 0885A (cc 11201): citação «Ezech. I, 12» (nota de Migne) (v. 12)
+- Bernardus Claraevallensis, Parabolae, col. 0760B (cc 11254): frase «ventus turbinis» (v. 4)
+- Thomas Cisterciensis, Commentaria in Cantica canticorum, col. 0701D (cc 11703): frase «rota in medio rot» (v. 16)
+- Thomas Cisterciensis, Commentaria in Cantica canticorum, col. 0607C (cc 11703): texto do livro: «illuc gradiebantur nec reuertebantur cum» (v. 13)
+- Rabanus Maurus, Commentaria in Paralipomena, col. 0408C (cc 8903): citação «Ezech. I» (v. 10)
+- Thomas Cisterciensis, Commentaria in Cantica canticorum, col. 0520B (cc 11703): texto do livro: «et scintille quasi aspectus eris» (v. 13)
+- Rupertus Tuitiensis, Commentarius in Matthaeum, col. 1585 (cc 10879): citação «Ezech. I» (v. 15)
+- Thomas Cisterciensis, Commentaria in Cantica canticorum, col. 0658B (cc 11703): frase «ventus turbinis» (v. 4)
+- Autores latinos medievais (vários): mais 128 lugar(es) que citam ou tratam Ez 1, fora do teto.
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0408B (cc 7736): citação «Ezech. I, 4» (v. 4) — fora da comunhão; não vai ao site
+- Novatianus, De trinitate, col. 0899C (cc 100): citação «Ezech. I, 10» (v. 10) — fora da comunhão; não vai ao site
+- Novatianus, De trinitate, col. 0899D (cc 100): citação «Ezech. I, 18» (v. 18) — fora da comunhão; não vai ao site
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0407B (cc 7736): citação «Ezech. I, 19» (v. 19) — fora da comunhão; não vai ao site

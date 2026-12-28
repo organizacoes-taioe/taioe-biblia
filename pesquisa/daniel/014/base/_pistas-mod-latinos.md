@@ -1,0 +1,22 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Epistulae 185-270 [CSEL], col. 18 (cc 14954): citação «Dan. 14. 21» (v. 21)
+- Ambrosius Mediolanensis, De virginibus, col. 0214A (cc 21380): citação «Dan. XIV, 39» (v. 39)
+- Ambrosius Mediolanensis, De officiis ministrorum, col. 0075C (cc 6974): citação «Dan. XIV, 38» (v. 38)
+- Ambrosius Mediolanensis, De officiis ministrorum, col. 0106D (cc 6974): citação «Dan. XIV»
+- Ambrosius Mediolanensis, De officiis ministrorum, col. 0118B (cc 6974): citação «Dan. XIV, 39» (v. 39)
+- Hieronymus Stridonensis, Adversus Jovinianum, col. 0308C (cc 7149): citação «Dan. XIV» (nota de Migne) (v. 37)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 13 (cc 14951): citação «Dan. 14»
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 157 (cc 14951): citação «Dan. 14, 32» (v. 32)
+- Gregorius I, Prolegomena, col. 0176C (cc 7835): frase «habacuc potuit sub momento corporaliter ire et prandium» (v. 35)
+- Cyprianus Carthaginensis, Epistola de exhortatione martyrii, col. 0667B (cc 129): citação «Dan. XIV, 4» (v. 4)
+- Cyprianus Carthaginensis, Epistolae 2, col. 0354A (cc 130): citação «Dan. XIV, 4» (v. 4)
+- Zeno Veronensis, Tractatus, col. 0324A (cc 6894): citação «Dan. XIV» (nota de Migne) (v. 34)
+- Ambrosiaster, Commentaria in Epistolam ad Romanos, col. 0059A (cc 6990): citação «Dan. XIV, 26» (v. 26)
+- Godefridus Admontensis, Homiliae dominicales, col. 0254C (cc 11042): citação «Daniel XIV» (v. 29)
+- Rabanus Maurus, Homiliae, col. 0159A (cc 8913): frase «habacuc portante prandium» (v. 35)
+- Rupertus Tuitiensis, De divinis officiis, col. 0126B (cc 10897): citação «Dan. XIV» (v. 41)
+- Auctor incertus, De promissionibus et praedictionibus Dei, col. 0812A (cc 7567): citação «Dan. XIV, 2» (v. 2)
+- Petrus Cellensis, Sermones, col. 0780D (cc 11625): citação «Dan. XIV, 36» (v. 36)
+- Henricus de Castro Marsiaco, De peregrinante civitate Dei, col. 0395B (cc 11664): citação «Daniel XIV» (v. 34)
+- Autores latinos medievais (vários): mais 11 lugar(es) que citam ou tratam Dn 14, fora do teto.

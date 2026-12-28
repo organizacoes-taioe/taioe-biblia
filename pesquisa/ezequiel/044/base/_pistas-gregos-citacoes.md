@@ -1,0 +1,5 @@
+# Pistas (gregos-citacoes)
+
+- Santo Epifânio de Salamina (c. 315–403): 1 trecho(s) que só encadeiam citações de Ez 44, sem explicar: Testimonia ex divinis et sacris scripturis, ~col. ? (epif-Testimonia-ex-divinis-et-sacris-scripturis)
+- São Gregório de Nissa (c. 335–395): 1 trecho(s) que só encadeiam citações de Ez 44, sem explicar: Testimonia adversus Judaeos, ~col. 46.209 (nissa-Testimonia-adversus-Judaeos)
+- São João Damasceno (atribuído): Sacra parallela (florilégio): 4 trecho(s) que só encadeiam citações de Ez 44, sem explicar: Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1241 (dam-Sacra-parallela); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1241 (dam-Sacra-parallela-recensiones-secundum-alphabeti); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1537 (dam-Sacra-parallela); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1537 (dam-Sacra-parallela-recensiones-secundum-alphabeti)

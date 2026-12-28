@@ -1,0 +1,16 @@
+# Pistas (mod-latinos)
+
+- Hieronymus Stridonensis, Epistolae, col. 0820 (cc 7132): citação «Dan. 1. 12» (v. 12)
+- Hieronymus Stridonensis, Adversus Jovinianum, col. 0308B (cc 7149): citação «Dan. I» (v. 12)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0120A (cc 21347): citação «Dan. I» (nota de Migne) (v. 8)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 477 (cc 14951): citação «Dan. 1, 12» (v. 12)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 618 (cc 14951): citação «Dan. 1, 6» (v. 6)
+- Origenes, Translatio Homiliarum in Jeremiam et Ezechielem, col. 0725C (cc 7182): citação «Dan. I» (v. 11)
+- Benedictus Nursiae, Regula cum commentariis, col. 0295C (cc 21434): citação «Dan. I. 14» (v. 14)
+- Rupertus Tuitiensis, Commentarius in Matthaeum, col. 1392B (cc 10879): citação «Dan. I» (nota de Migne) (v. 8)
+- Marulus Spalatensis, Marcus, De institutione bene vivendi per exempla sanctorum, col. None (cc 13242): texto do livro: «et intellectus quod sciscitatus est» (v. 20)
+- Agobardus Lugdunensis, Epistola de Judaicis superstitionibus, col. 0097D (cc 8768): texto do livro: «proposuit autem daniel in corde» (v. 8)
+- Rupertus Tuitiensis, Commentarius in Matthaeum, col. 1392C (cc 10879): texto do livro: «his dedit deus scientiam et» (v. 17)
+- Rupertus Tuitiensis, Commentaria in Joannem, col. 0289B (cc 10883): texto do livro: «dedit deus scientiam et disciplinam» (v. 17)
+- Rupertus Tuitiensis, Commentaria in Apocalypsim, col. 1092B (cc 10882): texto do livro: «his dedit deus scientiam et» (v. 17)
+- Autores latinos medievais (vários): mais 12 lugar(es) que citam ou tratam Dn 1, fora do teto.
