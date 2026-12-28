@@ -1,0 +1,28 @@
+{
+ "livro": "ezequiel",
+ "cap": 2,
+ "estado": "em preparo",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "A missão do profeta", "de": 1},
+  {"id": "2", "titulo": "O rolo escrito por dentro e por fora", "de": 8}
+ ],
+ "texto": [
+  {"s": "A missão do profeta"},
+  {"v": 1, "t": "Ele me disse: Filho do homem, põe-te de pé, e eu falarei contigo."},
+  {"v": 2, "t": "Enquanto ele me falava, o espírito entrou em mim e me pôs de pé, e ouvi aquele que me falava."},
+  {"v": 3, "t": "Ele me disse: Filho do homem, eu te envio aos filhos de Israel, a nações rebeldes, que se rebelaram contra mim; eles e os seus pais se revoltaram contra mim até o dia de hoje.", "np": 1},
+  {"v": 4, "t": "São filhos de rosto duro e de coração obstinado aqueles a quem eu te envio; e tu lhes dirás: Assim diz o Senhor Deus."},
+  {"v": 5, "t": "Quer escutem, quer não escutem — pois são uma casa rebelde —, saberão que houve um profeta no meio deles."},
+  {"v": 6, "t": "E tu, filho do homem, não tenhas medo deles nem das suas palavras, ainda que estejas entre urtigas e espinhos e mores entre escorpiões; não tenhas medo das suas palavras nem te assustes diante deles, pois são uma casa rebelde.", "np": 1},
+  {"v": 7, "t": "Tu lhes dirás as minhas palavras, quer escutem, quer não escutem, pois são rebeldes."},
+  {"s": "O rolo escrito por dentro e por fora"},
+  {"v": 8, "t": "E tu, filho do homem, escuta o que te digo: não sejas rebelde como essa casa rebelde; abre a boca e come o que te dou."},
+  {"v": 9, "t": "Olhei, e eis que uma mão estava estendida para mim, e nela havia o rolo de um livro."},
+  {"v": 10, "t": "Ele o desenrolou diante de mim: estava escrito por dentro e por fora, e nele estavam escritos lamentações, gemidos e ais."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "homem", "texto": "«Filho do homem» quer dizer aqui ser humano, mortal; é assim que Deus chama Ezequiel em todo o livro.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}

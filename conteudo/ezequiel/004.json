@@ -1,0 +1,37 @@
+{
+ "livro": "ezequiel",
+ "cap": 4,
+ "estado": "em preparo",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "O cerco de Jerusalém encenado", "de": 1},
+  {"id": "2", "titulo": "O pão do cerco", "de": 9}
+ ],
+ "texto": [
+  {"s": "O cerco de Jerusalém encenado"},
+  {"v": 1, "t": "E tu, filho do homem, toma um tijolo, põe-no diante de ti e desenha nele uma cidade, Jerusalém."},
+  {"v": 2, "t": "Monta contra ela um cerco: constrói trincheiras, levanta uma rampa, põe acampamentos contra ela e coloca aríetes ao redor."},
+  {"v": 3, "t": "Toma também uma assadeira de ferro e põe-na como um muro de ferro entre ti e a cidade; volta o rosto para ela, e ela ficará sitiada, e tu a cercarás: é um sinal para a casa de Israel."},
+  {"v": 4, "t": "Depois deita-te sobre o lado esquerdo e põe sobre ele a iniquidade da casa de Israel; carregarás a iniquidade deles pelo número de dias em que ficares deitado sobre esse lado.", "np": 1},
+  {"v": 5, "t": "Eu te fixo os anos da iniquidade deles num número de dias: trezentos e noventa dias; e carregarás a iniquidade da casa de Israel."},
+  {"v": 6, "t": "Quando os tiveres completado, tu te deitarás de novo, agora sobre o lado direito, e carregarás a iniquidade da casa de Judá durante quarenta dias; um dia por ano, eu te fixo um dia por ano."},
+  {"v": 7, "t": "Voltarás o rosto para o cerco de Jerusalém, com o braço descoberto, e profetizarás contra ela."},
+  {"v": 8, "t": "Eis que te amarrei com cordas, e não te virarás de um lado para o outro, até completares os dias do teu cerco."},
+  {"s": "O pão do cerco"},
+  {"v": 9, "t": "Toma também trigo, cevada, favas, lentilhas, milhete e espelta, põe tudo numa só vasilha e faze com isso o teu pão; tu o comerás durante os trezentos e noventa dias em que ficares deitado sobre o teu lado."},
+  {"v": 10, "t": "A comida que comerás será pesada: vinte siclos por dia; tu a comerás de tempos em tempos."},
+  {"v": 11, "t": "Beberás também a água medida: a sexta parte de um hin; tu a beberás de tempos em tempos."},
+  {"v": 12, "t": "Tu o comerás como um bolo de cevada; e o cozerás à vista deles sobre excrementos humanos.", "np": 1},
+  {"v": 13, "t": "E o Senhor disse: Assim os filhos de Israel comerão o seu pão impuro entre as nações para onde eu os expulsarei."},
+  {"v": 14, "t": "Eu disse: Ah, Senhor Deus! Eis que eu nunca me contaminei; desde a minha juventude até agora nunca comi animal morto ou despedaçado por feras, e nunca entrou na minha boca carne impura."},
+  {"v": 15, "t": "Ele me respondeu: Pois bem, eu te permito usar esterco de boi em vez de excrementos humanos; sobre ele cozerás o teu pão."},
+  {"v": 16, "t": "E me disse: Filho do homem, eis que vou quebrar o sustento do pão em Jerusalém; eles comerão o pão pesado e com ansiedade, e beberão a água medida e com angústia,", "np": 1},
+  {"v": 17, "t": "para que, faltando o pão e a água, fiquem consternados uns com os outros e definhem na sua iniquidade."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Jerusalém", "texto": "Ezequiel está na Babilônia e encena o cerco de Jerusalém alguns anos antes de ele acontecer (588–587 antes de Cristo).", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 10, "apos": "dia", "texto": "Vinte siclos são cerca de duzentos e trinta gramas.", "origem": "projeto antigo, revista"},
+  {"id": "n03", "v": 11, "apos": "hin", "texto": "A sexta parte de um hin é pouco mais de meio litro.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}

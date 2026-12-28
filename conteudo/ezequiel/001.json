@@ -1,0 +1,52 @@
+{
+ "livro": "ezequiel",
+ "cap": 1,
+ "estado": "em preparo",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Ezequiel entre os deportados, junto ao rio Cobar", "de": 1},
+  {"id": "2", "titulo": "Os quatro seres vivos", "de": 4},
+  {"id": "3", "titulo": "As rodas", "de": 15},
+  {"id": "4", "titulo": "O trono e a glória do Senhor", "de": 22}
+ ],
+ "texto": [
+  {"s": "Ezequiel entre os deportados, junto ao rio Cobar"},
+  {"v": 1, "t": "No trigésimo ano, no quarto mês, no dia cinco do mês, quando eu estava entre os deportados, junto ao rio Cobar, os céus se abriram, e tive visões de Deus."},
+  {"v": 2, "t": "No dia cinco do mês — era o quinto ano da deportação do rei Joaquin —,"},
+  {"v": 3, "t": "a palavra do Senhor foi dirigida a Ezequiel, filho de Buzi, sacerdote, na terra dos caldeus, junto ao rio Cobar; e ali a mão do Senhor esteve sobre ele."},
+  {"s": "Os quatro seres vivos"},
+  {"v": 4, "t": "Olhei, e eis que um vento tempestuoso vinha do norte, uma grande nuvem e um fogo que se revolvia, com um esplendor ao redor; e no meio dele havia como que o brilho do electro, no meio do fogo."},
+  {"v": 5, "t": "E no meio havia a forma de quatro seres vivos, e esta era a sua aparência: tinham forma humana."},
+  {"v": 6, "t": "Cada um tinha quatro faces, e cada um tinha quatro asas."},
+  {"v": 7, "t": "As suas pernas eram retas, e a planta dos seus pés era como a planta do pé de um bezerro; e brilhavam como o bronze polido."},
+  {"v": 8, "t": "Debaixo das asas, nos quatro lados, tinham mãos humanas. Os quatro tinham faces e asas;"},
+  {"v": 9, "t": "as suas asas tocavam uma na outra; ao andar, não se voltavam: cada um andava para a frente."},
+  {"v": 10, "t": "Quanto à forma das suas faces: tinham face de homem; os quatro tinham face de leão à direita, os quatro tinham face de touro à esquerda, e os quatro tinham face de águia.", "np": 1},
+  {"v": 11, "t": "Assim eram as suas faces. As suas asas se estendiam para o alto; cada um tinha duas asas que se tocavam e duas que lhe cobriam o corpo."},
+  {"v": 12, "t": "Cada um andava para a frente: iam para onde o espírito os impelia, e não se voltavam ao andar."},
+  {"v": 13, "t": "Quanto à forma dos seres vivos, a sua aparência era como a de brasas de fogo acesas, como a aparência de tochas; o fogo se movia entre os seres vivos; o fogo tinha um esplendor, e do fogo saíam relâmpagos.", "np": 1},
+  {"v": 14, "t": "E os seres vivos iam e vinham como o clarão do relâmpago."},
+  {"s": "As rodas"},
+  {"v": 15, "t": "Enquanto eu olhava os seres vivos, vi uma roda na terra, ao lado de cada um dos quatro seres vivos."},
+  {"v": 16, "t": "O aspecto das rodas e a sua estrutura eram como o brilho do crisólito, e as quatro tinham a mesma forma; o seu aspecto e a sua estrutura eram como se uma roda estivesse dentro da outra."},
+  {"v": 17, "t": "Quando se moviam, iam nas quatro direções, sem se voltarem ao andar."},
+  {"v": 18, "t": "Os seus aros eram altos e terríveis de ver; e os aros das quatro rodas estavam cheios de olhos ao redor."},
+  {"v": 19, "t": "Quando os seres vivos andavam, as rodas andavam ao lado deles; e quando os seres vivos se elevavam da terra, as rodas também se elevavam.", "np": 1},
+  {"v": 20, "t": "Iam para onde o espírito os impelia, e as rodas se elevavam junto com eles, pois o espírito dos seres vivos estava nas rodas."},
+  {"v": 21, "t": "Quando eles andavam, elas andavam; quando eles paravam, elas paravam; e quando se elevavam da terra, as rodas se elevavam junto com eles, pois o espírito dos seres vivos estava nas rodas."},
+  {"s": "O trono e a glória do Senhor"},
+  {"v": 22, "t": "Acima das cabeças dos seres vivos havia algo semelhante a um firmamento, com o brilho terrível do cristal, estendido sobre as suas cabeças."},
+  {"v": 23, "t": "Debaixo do firmamento, as suas asas estavam estendidas, uma em direção à outra; cada um tinha duas asas que lhe cobriam o corpo."},
+  {"v": 24, "t": "Ouvi o ruído das suas asas, como o ruído de muitas águas, como a voz do Todo-Poderoso; quando andavam, era um estrondo como o de um exército; quando paravam, baixavam as asas.", "np": 1},
+  {"v": 25, "t": "E veio uma voz de cima do firmamento que estava sobre as suas cabeças; quando paravam, baixavam as asas."},
+  {"v": 26, "t": "Acima do firmamento que estava sobre as suas cabeças, havia algo semelhante a um trono, com o aspecto de pedra de safira; e sobre essa forma de trono, no alto, havia uma figura com aparência humana.", "np": 1},
+  {"v": 27, "t": "Vi também algo como o brilho do electro, com aspecto de fogo ao redor, desde o que parecia ser a sua cintura para cima; e desde o que parecia ser a sua cintura para baixo, vi algo como fogo, e um esplendor ao seu redor."},
+  {"v": 28, "t": "Como o aspecto do arco que aparece nas nuvens em dia de chuva, assim era o aspecto do esplendor ao redor. Era esta a aparência da semelhança da glória do Senhor. Ao vê-la, caí com o rosto por terra e ouvi a voz de alguém que falava."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Cobar", "texto": "O Cobar era um canal do rio Eufrates, perto da cidade de Nipur, na Babilônia.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 2, "texto": "O rei Joaquin foi levado para a Babilônia em 597 antes de Cristo, com a primeira leva de deportados (2 Reis 24,10-16); o quinto ano é 593.", "origem": "projeto antigo, revista"},
+  {"id": "n03", "v": 4, "apos": "electro", "texto": "O electro é uma liga brilhante de ouro e prata.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}
