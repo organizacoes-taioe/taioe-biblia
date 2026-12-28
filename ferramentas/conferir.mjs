@@ -11,7 +11,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 // Números que a Nova Vulgata salta (o Eclesiástico segue a numeração dela).
-const SALTOS = { 'eclesiastico/001.json': [19], 'eclesiastico/009.json': [10, 11], 'eclesiastico/019.json': [6] };
+const SALTOS = { 'eclesiastico/001.json': [19], 'eclesiastico/009.json': [10, 11], 'eclesiastico/019.json': [6], 'eclesiastico/022.json': [23] };
 
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const C = path.join(RAIZ, 'conteudo');
