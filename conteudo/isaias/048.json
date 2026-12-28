@@ -1,0 +1,199 @@
+{
+ "livro": "isaias",
+ "cap": 48,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Israel, povo obstinado", "de": 1},
+  {"id": "2", "titulo": "O Senhor chamou Ciro", "de": 12},
+  {"id": "3", "titulo": "Se tivesses sido atento", "de": 17},
+  {"id": "4", "titulo": "Saí da Babilônia", "de": 20}
+ ],
+ "texto": [
+  {"s": "Israel, povo obstinado"},
+  {"v": 1, "l": ["Ouvi isto, casa de Jacó,", "vós que sois chamados pelo nome de Israel", "e saístes das águas de Judá,", "que jurais pelo nome do Senhor", "e invocais o Deus de Israel,", "mas não com verdade nem com justiça."]},
+  {"v": 2, "l": ["Pois tomam o nome da cidade santa", "e se apoiam no Deus de Israel,", "cujo nome é Senhor dos exércitos."]},
+  {"v": 3, "l": ["Anunciei há muito tempo as coisas passadas;", "elas saíram da minha boca,", "e eu as fiz ouvir;", "de repente agi, e elas aconteceram."], "np": 1},
+  {"v": 4, "l": ["Pois eu sabia que és obstinado,", "que a tua nuca é um nervo de ferro", "e a tua testa é de bronze."]},
+  {"v": 5, "l": ["Por isso te anunciei há muito tempo,", "antes que acontecessem eu te fiz ouvir,", "para que não dissesses: O meu ídolo fez isto,", "a minha imagem esculpida", "e a minha estátua de metal o ordenaram."]},
+  {"v": 6, "l": ["Ouviste; olha tudo isto:", "não o anunciareis vós?", "Agora te faço ouvir coisas novas,", "coisas escondidas que não conhecias."], "np": 1},
+  {"v": 7, "l": ["Foram criadas agora, e não há muito tempo;", "antes de hoje não as tinhas ouvido,", "para que não dissesses: Eu já sabia."]},
+  {"v": 8, "l": ["Não as ouviste nem as conheceste,", "nem há muito tempo os teus ouvidos se abriram;", "pois eu sabia que és completamente traidor", "e que desde o ventre te chamam rebelde."]},
+  {"v": 9, "l": ["Por causa do meu nome contenho a minha ira,", "por causa da minha honra", "me refreio para contigo,", "para não te exterminar."], "np": 1},
+  {"v": 10, "l": ["Eis que te purifiquei, mas não como a prata;", "eu te escolhi no crisol da aflição."]},
+  {"v": 11, "l": ["Por causa de mim, por causa de mim o faço,", "pois como deixaria", "que o meu nome fosse profanado?", "Não darei a outro a minha glória."]},
+  {"s": "O Senhor chamou Ciro"},
+  {"v": 12, "l": ["Escuta-me, Jacó,", "Israel, a quem chamei:", "sou eu, eu sou o primeiro,", "e eu sou também o último."]},
+  {"v": 13, "l": ["A minha mão fundou a terra,", "e a minha direita estendeu os céus;", "quando eu os chamo, apresentam-se todos juntos."]},
+  {"v": 14, "l": ["Reuni-vos todos e escutai:", "quem dentre eles anunciou estas coisas?", "Aquele a quem o Senhor ama", "cumprirá a sua vontade contra a Babilônia,", "e o seu braço, contra os caldeus."], "np": 1},
+  {"v": 15, "l": ["Eu, eu falei e o chamei;", "eu o fiz vir, e o seu caminho será bem-sucedido."]},
+  {"v": 16, "l": ["Aproximai-vos de mim e escutai isto:", "desde o princípio não falei às escondidas;", "desde o momento em que isto acontecia, eu estava lá.", "E agora o Senhor Deus me enviou, e o seu espírito."], "np": 1},
+  {"s": "Se tivesses sido atento"},
+  {"v": 17, "l": ["Assim diz o Senhor,", "o teu redentor, o Santo de Israel:", "Eu sou o Senhor, teu Deus,", "que te ensino o que é proveitoso,", "que te guio pelo caminho em que deves andar."]},
+  {"v": 18, "l": ["Se tivesses sido atento aos meus mandamentos,", "a tua paz seria como um rio,", "e a tua justiça, como as ondas do mar;"], "np": 1},
+  {"v": 19, "l": ["a tua descendência seria como a areia,", "e os frutos do teu ventre, como os seus grãos;", "o seu nome nunca seria eliminado", "nem apagado da minha presença."]},
+  {"s": "Saí da Babilônia"},
+  {"v": 20, "l": ["Saí da Babilônia, fugi dos caldeus!", "Com gritos de alegria anunciai,", "fazei ouvir isto, levai-o até os confins da terra;", "dizei: O Senhor resgatou o seu servo Jacó!"]},
+  {"v": 21, "l": ["Não passaram sede quando ele os conduzia pelos desertos;", "fez brotar para eles água da rocha,", "fendeu a rocha, e as águas jorraram."]},
+  {"v": 22, "l": ["Não há paz para os ímpios,", "diz o Senhor."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 14, "apos": "ama", "texto": "É Ciro, rei da Pérsia.", "origem": "nova"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "nome-em-vao",
+     "titulo": "Jurar pelo nome de Deus sem verdade: a aparência de piedade",
+     "versiculos": [1, 2],
+     "itens": [
+      {"id": "jeronimo-isaias-48-1-jurar-para-mentir", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 48,1 (PL 24)", "texto": "Vós que jurastes em nome do Senhor, diz, não para honrar o Senhor, mas para ofendê-lo tomando o seu nome, ao querer fazer dele testemunha da vossa mentira.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Qui, inquit, jurastis in nomine Domini, non ut honoretis Dominum; sed ut assumpto nomine faciatis injuriam, dum eum testem vestri vultis esse mendacii"},
+      {"id": "teodoreto-isaias-48-1-2-aparencia-de-piedade", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 48,1-2 (ed. A. Möhle, 1932 (cf. SC 276, 295, 315))", "texto": "A estes se assemelha o que o Apóstolo disse de alguns: «Têm a aparência da piedade, mas negam a sua força.»", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Τούτοις ἔοικε τὰ ὑπὸ τοῦ ἀποστόλου περί τινων εἰρημένα· «Ἔχοντες μόρφωσιν εὐσεβείας, τὴν δὲ δύναμιν αὐτῆς ἠρνημένοι.»"}
+     ]
+    },
+    {
+     "id": "anuncio-que-desperta",
+     "titulo": "As coisas anunciadas antes, para despertar e não para ferir",
+     "versiculos": [3, 5],
+     "itens": [
+      {"id": "teodoreto-isaias-48-3-ameacar-para-poupar", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 48,3 (ed. A. Möhle, 1932 (cf. SC 276, 295, 315))", "texto": "Predisse antes as desgraças que te sobrevieram, para que, assustando-te com as ameaças, eu te despertasse para o arrependimento e não viesses a provar as dores.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Τὰς ἐπενεχθείσας σοι συμφορὰς προηγόρευσα πρότερον, ἵνα σε φοβήσας ταῖς ἀπειλαῖς εἰς μεταμέλειαν διεγείρω, καὶ μὴ λάβῃς πεῖραν τῶν ἀλγεινῶν"},
+      {"id": "cirilo-alex-isaias-48-5-medo-que-desperta", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário sobre o profeta Isaías (Commentarius in Isaiam prophetam)", "passagem": "sobre Is 48,3-5 (PG 70)", "texto": "Aqueles que a palavra não afasta das más ações, o temor, às vezes, os arranca delas, mesmo contra a vontade.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20Isaiam%20prophetam.pdf", "original": "Οὓς γὰρ οὐ μεθίστησι λόγος ἐκ τῶν ἀτόπων ἐγχειρημάτων, τούτους ἔσθ' ὅτε καὶ οὐχ ἑκόντας ἐξίστησι φόβος"}
+     ]
+    },
+    {
+     "id": "nuca-de-ferro",
+     "titulo": "A nuca de ferro e a testa de bronze: o pecador que não cora",
+     "versiculos": [4, 8],
+     "itens": [
+      {"id": "teodoreto-isaias-48-4-testa-de-bronze", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 48,4 (ed. A. Möhle, 1932 (cf. SC 276, 295, 315))", "texto": "Pois, assim como a testa de uma estátua de bronze não se envergonha, assim também vós não coráveis ao transgredir, nem quando repreendidos, nem quando castigados.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "ὥσπερ γὰρ τὸ τοῦ χαλκοῦ ἀνδριάντος οὐκ αἰσχύνεται μέτωπον, οὕτως οὐδὲ ὑμεῖς ἐρυθριᾶτε παρανομοῦντες, οὔτε ἐλεγχόμενοι οὔτε κολαζόμενοι."},
+      {"id": "tomas-expositio-is48-4-nuca-de-ferro", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Exposição sobre Isaías (Expositio super Isaiam ad litteram)", "passagem": "cap. 48 (ed. Leonina, t. 28 (Corpus Thomisticum))", "texto": "Obstinado em não se arrepender do mal; a nuca é a teimosia no próprio parecer; o nervo de ferro, o que não se pode dobrar; a testa de bronze, pela falta de vergonha. […] Como eras inclinado à idolatria, anunciei-te de antemão, para não atribuíres aos ídolos os meus benefícios.", "link": "https://www.corpusthomisticum.org/cis40.html", "original": "Durus ad resipiscendum a malis; cervix, idest cervicositas proprii sensus; nervus ferreus, qui non potest flecti, frons tua, propter inverecundiam. [...] quia pronus eras ad idolatriam, praedixi tibi, ne beneficia mea idolis ascriberes."},
+      {"id": "jeronimo-ezequiel-isaias-48-4-clemencia-com-duros", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "sobre Ez 2,4 (PL 25)", "texto": "É grande clemência de Deus enviar alguém a tais homens e não desesperar da salvação deles; e é confiança própria do profeta não temer ir também a eles. O coração indomável e o rosto duro devemos entendê-los como o que se diz ao pecador: «O teu pescoço é um nervo de ferro, e a tua testa é de bronze.»", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Magnaeque clementiae est ad tales Deum mittere, nec desperare eorum salutem; et confidentiae prophetalis, quod ad tales quoque ire non timeat. Indomabili autem corde, et dura facie, juxta illud debemus accipere quod peccatori dicitur: Nervus ferreus collum tuum, et frons tua aenea."}
+     ]
+    },
+    {
+     "id": "coisas-escondidas",
+     "titulo": "As coisas novas e escondidas que só Deus conhece",
+     "versiculos": [6, 7],
+     "itens": [
+      {"id": "tomas-expositio-is48-6-coisas-escondidas", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Exposição sobre Isaías (Expositio super Isaiam ad litteram)", "passagem": "cap. 48 (ed. Leonina, t. 28 (Corpus Thomisticum))", "texto": "«Foram criadas agora», isto é, no tempo, realizadas de fato, e não há muito tempo, quando eu já as conhecia de antemão […]. Por isso não as revelei: para que sentisses a tua limitação e a dos teus deuses, pois do futuro não podes saber senão o que eu te revelo.", "link": "https://www.corpusthomisticum.org/cis40.html", "original": "Nunc, idest in tempore, creata sunt, idest in effectu producta, et non ex tunc, quando praescivi ea [...] ideo non revelavi ut sentires defectum tuum, et deorum tuorum, in hoc quod de futuris non potes praescire, nisi quae tibi revelo."},
+      {"id": "cirilo-alex-isaias-48-6-7-sabido-so-de-deus", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário sobre o profeta Isaías (Commentarius in Isaiam prophetam)", "passagem": "sobre Is 48,6-7 (PG 70)", "texto": "Os anúncios vieram de Deus quando as coisas ainda não tinham acontecido nem se dado. Não digas, portanto, que não as ouviste antes nem em dias passados, pois eu as predisse desde o princípio.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20Isaiam%20prophetam.pdf", "original": "Οὔπω γὰρ γενομένων οὔτε μὲν συμβεβηκότων αἱ προαγορεύσεις ἐγένοντο παρὰ Θεοῦ. Μὴ τοίνυν εἴπῃς, ὅτι οὐ πάλαι καὶ οὐ προτέραις ἡμέραις ἤκουσας αὐτὰ, προηγόρευσα γὰρ ἐξ ἀρχῆς."}
+     ]
+    },
+    {
+     "id": "por-causa-do-nome",
+     "titulo": "«Por causa do meu nome»: a paciência de Deus e a sua glória",
+     "versiculos": [9, 11],
+     "itens": [
+      {"id": "jeronimo-isaias-48-9-freio-do-cavalo", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 48,9 (PL 24)", "texto": "Portanto, não por mérito teu, mas por minha misericórdia adiei a minha ira, para que não perecesses de todo; e, para louvor do meu nome, hei de refrear-te, para que me sigas, ainda contra a vontade, como um animal de carga e um cavalo com freio.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Non igitur tuo merito, sed mea misericordia furorem meum distuli, ne penitus interires, et ob laudem nominis mei infrenabo te, ut me quasi jumentum et in frenis equus sequaris invitus."},
+      {"id": "bernardo-assuncao-isaias-48-9-lazaro-vem-para-fora", "autor": "São Bernardo de Claraval", "sobre": "abade cisterciense (1090–1153), Doutor da Igreja", "obra": "Sermões na Assunção (In assumptione B. V. Mariae)", "passagem": "sermão 4, sobre os quatro dias de Lázaro (PL 183)", "texto": "É como se dissesse mais claramente: Até quando a escuridão da tua consciência te prende? Até quando ficarás no teu leito, de coração pesado, remoendo a culpa? Vem para fora, avança, respira na luz das minhas misericórdias. É isto que leste no profeta: «Com o meu louvor porei freio à tua boca, para que não pereças.»", "link": "https://mlat.uzh.ch/browser/cps_2.BerCla.InAsBVM", "original": "Ac si manifestius dicat: Quousque conscientiae tuae caligo te detinet? quandiu in cubili tuo gravi corde compungeris? Veni foras, procede, respira in lucem miserationum mearum. Hoc enim est quod in propheta legisti: Infrenabo os tuum laude mea, ne pereas."},
+      {"id": "bernardo-isaias-48-11-gloria-e-paz", "autor": "São Bernardo de Claraval", "sobre": "abade cisterciense (1090–1153), Doutor da Igreja", "obra": "Sermões sobre o Cântico dos Cânticos (Sermones in Cantica)", "passagem": "13 (PL 183)", "texto": "O homem zela pela sua glória, e ousa querer roubar a Deus a dele, como se Deus não zelasse por ela? Ouve, porém, o que ele diz: «Não darei a minha glória a outro.» Que nos darás então, Senhor? «Dou-vos a paz», diz ele, «deixo-vos a paz.» Basta-me: recebo com gratidão o que deixas, e deixo o que reservas para ti.", "link": "https://mlat.uzh.ch/browser/cps_2.BerCla.SeInCaC", "original": "Homo zelat gloriam suam, et Deum audet velle fraudare de sua quasi non zelantem? Sed audi quid dicat: Gloriam, inquit, meam alteri non dabo. Quid ergo dabis, Domine, quid dabis nobis? Pacem, inquit, do vobis, pacem relinquo vobis. Sufficit mihi: gratanter suscipio quod relinquis, et relinquo quod retines."},
+      {"id": "teodoreto-isaias-48-11-para-que-conhecam", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 48,11 (ed. A. Möhle, 1932 (cf. SC 276, 295, 315))", "texto": "Como os inimigos pensam ter vencido não só a vós, mas também a mim, e ter-vos dominado por fraqueza minha, eu vos libertarei daquela amarga escravidão.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Ἐπειδὴ γὰρ νομίζουσιν οἱ πολέμιοι μὴ μόνον ὑμῶν ἀλλὰ καὶ ἐμοῦ περιγενέσθαι καὶ διὰ τὴν ἐμὴν ἀσθένειαν κεκρατηκέναι ὑμῶν, τῆς πικρᾶς ὑμᾶς ἐκείνης ἐλευθερώσω δουλείας"}
+     ]
+    },
+    {
+     "id": "crisol",
+     "titulo": "«Eu te escolhi no crisol da aflição»: a pobreza e a dor que purificam",
+     "versiculos": [10],
+     "itens": [
+      {"id": "teodoreto-isaias-48-10-forno-gemido", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 48,10 (ed. A. Möhle, 1932 (cf. SC 276, 295, 315))", "texto": "Assim como numa fornalha o fogo fica escondido e só a fumaça aparece em cima, assim os cativos não ousam lamentar-se abertamente, mas, ardendo por dentro na chama do desânimo, soltam como fumaça os seus gemidos.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "καθάπερ γὰρ ἐν καμίνῳ τὸ μὲν πῦρ ἐστι κεκρυμμένον, ὁ δὲ καπνὸς ἄνωθεν φαίνεται μόνος, οὕτως οἱ δορυάλωτοι θρηνεῖν μὲν προφανῶς οὐ τολμῶσιν, ἔνδοθεν δὲ <τῇ> τῆς ἀθυμίας φλογὶ πυρπολούμενοι οἷόν τινα καπνὸν τὸν στεναγμὸν ἀναπέμπουσιν."},
+      {"id": "gregorio-isaias-48-10-consolo-aos-pobres", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Regra pastoral (Regula pastoralis)", "passagem": "III, 2, como admoestar os pobres e os ricos (PL 77)", "texto": "Ao pobre diz o Senhor por meio do profeta: «Não temas, porque não serás confundido.» E, pouco depois, acariciando-o, diz: «Pobrezinha, sacudida pela tempestade.» E de novo o consola, dizendo: «Eu te escolhi no crisol da pobreza.»", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.RegPas", "original": "Inopi quippe a Domino per prophetam dicitur: Noli timere, quia non confunderis. Cui non longe post blandiens, dicit: Paupercula tempestate convulsa. Rursumque hanc consolatur, dicens: Elegi te in camino paupertatis."},
+      {"id": "guerrico-isaias-48-10-pobre-humilde", "autor": "Bem-aventurado Guerrico de Igny", "sobre": "monge cisterciense (c. 1080–1157), discípulo de São Bernardo, abade de Igny", "obra": "Sermões litúrgicos (Sermones per annum)", "passagem": "sermão sobre a pobreza e a humildade (PL 185)", "texto": "O pobre humilde, embora seja queimado e purificado no crisol da pobreza, exulta com o refrigério de uma consciência rica; consola-se com a promessa da santa esperança, sabendo e sentindo que o reino de Deus é dele.", "link": "https://mlat.uzh.ch/browser/cps_2.GueIgn.SePeAn", "original": "Pauper autem humilis, etsi uritur et purgatur in camino paupertatis, exsultat refrigerio conscientiae divitis: consolatur se promissione sanctae spei, sciens et sentiens quoniam ipsius est regnum Dei"},
+      {"id": "jeronimo-isaias-48-10-riqueza-e-pobreza-tentam", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 48,10 (PL 24)", "texto": "Com isso se mostra que muitos são tentados tanto pelas riquezas como pela pobreza, se abusam mal daquelas ou não suportam a penúria com virtude.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Ex quo ostenditur et divitiis et paupertate plerosque tentari, si aut illis male abutantur, aut penuriam nequaquam virtute sustineant."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "primeiro-e-ultimo",
+     "titulo": "«Sou o primeiro, e sou também o último»: Cristo, o Adão sem fim",
+     "versiculos": [12],
+     "itens": [
+      {"id": "crisologo-isaias-48-12-primeiro-e-ultimo-adao", "autor": "São Pedro Crisólogo", "sobre": "bispo de Ravena (c. 380–450), Doutor da Igreja", "obra": "Sermões (Sermones)", "passagem": "Sermão 117 (PL 52)", "texto": "Este é o Adão que, quando modelou o outro, nele pôs a sua imagem. Por isso assumiu a sua condição e recebeu o seu nome, para que não se perdesse para si o que tinha feito à sua imagem. O primeiro Adão, o último Adão: aquele primeiro tem começo; este último não tem fim. Porque este último é verdadeiramente o primeiro, como ele mesmo diz: «Eu sou o primeiro e eu sou o último.»", "link": "https://mlat.uzh.ch/browser/cps_2.PetChr.Sermon7", "original": "Hic est Adam, qui suam tunc in illo cum fingeret imaginem collocavit. Hinc est quod ejus et personam suscipit, et nomen recepit, ne sibi, quod ad suam imaginem fecerat deperiret. Primus Adam, novissimus Adam; ille primus habet initium, hic novissimus non habet finem. Quia hic novissimus vere ipse est primus, ipso dicente: Ego primus, et ego novissimus."},
+      {"id": "jeronimo-isaias-48-12-primeiro-pela-vida-ultimo-pela-morte", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 48,12 (PL 24)", "texto": "Eu sou, diz, o Alfa e o Ômega, o primeiro e o último, que vivo e estive morto: de modo que refiras a vida ao princípio e o «último» àquele que morreu, que se esvaziou tomando a forma de servo.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Ego sum, inquit α et ω, primus et novissimus, qui vivo, et fui mortuus; ut vitam ad principium referas, novissimum ad eum, qui mortuus est. Qui se exinanivit formam servi accipiens"}
+     ]
+    },
+    {
+     "id": "ceus-obedecem",
+     "titulo": "A mão que fez a terra e os céus que obedecem",
+     "versiculos": [13],
+     "itens": [
+      {"id": "jeronimo-isaias-48-13-ceus-obedecem", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 48,13 (PL 24)", "texto": "Ora, se os céus obedecem à vontade do Senhor e correm na sua ordem, por que se gloria a terra e a cinza, ignorando a sua fragilidade?", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Si autem coeli obediunt voluntati Domini, et suo currunt ordine: quid gloriatur terra et cinis, et ignorat fragilitatem suam?"},
+      {"id": "teodoreto-isaias-48-13-14-chamar-a-criacao", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 48,13-14 (ed. A. Möhle, 1932 (cf. SC 276, 295, 315))", "texto": "Sou o criador e senhor de tudo, e é-me muito fácil chamar também a criação sem vida e fazê-la apresentar-se diante de mim.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Καὶ δημιουργός εἰμι πάντων καὶ δεσπότης καὶ μάλα μοι ῥᾴδιον καὶ τὴν ἄψυχον καλέσαι καὶ παραστῆσαί μοι κτίσιν."}
+     ]
+    },
+    {
+     "id": "enviado",
+     "titulo": "«O Senhor Deus me enviou, e o seu espírito»: o mistério da Trindade",
+     "versiculos": [16],
+     "itens": [
+      {"id": "jeronimo-isaias-48-16-sacramento-da-trindade", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 48,16 (PL 24)", "texto": "Eu, que sempre estive com o Pai e no Pai, e nunca estive sem o Pai, agora também falo; e, segundo a fraqueza da carne assumida, digo que o Senhor Deus me enviou, e o seu Espírito. E num breve versículo nos é mostrado o mistério da Trindade.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Ego qui semper eram cum Patre, et in Patre, et sine Patre numquam eram, etiam nunc loquor: et juxta fragilitatem carnis assumptae dico, quod Dominus Deus miserit me, et spiritus ejus: brevique versiculo, Trinitatis nobis ostenditur sacramentum."},
+      {"id": "ambrosio-fide-isaias-48-16-filho-enviado-pelo-espirito", "autor": "Santo Ambrósio", "sobre": "bispo de Milão (c. 340–397), Doutor da Igreja", "obra": "A fé (De fide)", "passagem": "II, 9 (PL 16)", "texto": "É claro que aquele que fez o céu e a terra diz ter sido enviado pelo Senhor e pelo seu Espírito. Vedes, pois, que é uma expressão simples, e não um rebaixamento por ser enviado. Ele, portanto, é enviado pelo Pai e é enviado pelo Espírito.", "link": "https://mlat.uzh.ch/browser/cps_2.AmbMed.DeFid", "original": "Utique qui coelum fecit et terram, ipse dicit a Domino et a Spiritu ejus esse se missum. Videtis ergo quod simplicitas sermonis, non injuria missionis sit. Ipse igitur missus a Patre, ipse est missus ab Spiritu."},
+      {"id": "agostinho-maximino-isaias-48-16-enviado-pelo-espirito", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Contra Maximino, bispo ariano (Contra Maximinum)", "passagem": "cap. 20 (PL 42)", "texto": "Não pensemos que o Filho foi enviado pelo Pai de tal modo que não tenha sido enviado pelo Espírito Santo, pois é dele a voz no profeta: «E agora o Senhor me enviou, e o seu Espírito.» Que foi o Filho quem o disse, mostram-no as palavras ditas antes.", "link": "https://mlat.uzh.ch/browser/cps_2.AugHip.CoMaEpA", "original": "Nec sic arbitremur a Patre missum esse Filium, ut non sit missus ab Spiritu sancto; cum vox ipsius sit per prophetam, Et nunc Dominus misit me, et Spiritus ejus. Hoc enim Filium dixisse, indicant ea quae sunt dicta superius."},
+      {"id": "agostinho-civ-isaias-48-16-forma-de-servo", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "A cidade de Deus (De civitate Dei)", "passagem": "XX, 30 (PL 41)", "texto": "É certamente ele mesmo que falava como Senhor Deus; mas não se entenderia que era Jesus Cristo se não tivesse acrescentado: «E agora o Senhor Deus me enviou, e o seu Espírito.» Disse isso segundo a forma de servo, usando o verbo no passado para uma coisa futura.", "link": "https://mlat.uzh.ch/browser/cps_2.AugHip.DeCiDe", "original": "Nempe ipse est, qui loquebatur sicut Dominus Deus: nec tamen intelligeretur Jesus Christus, nisi addidisset, Et nunc Dominus Deus misit me, et Spiritus ejus. Hoc enim dixit secundum formam servi, de re futura utens praeteriti temporis verbo"}
+     ]
+    }
+   ]
+  },
+  "3": {
+   "temas": [
+    {
+     "id": "ensino-proveitoso",
+     "titulo": "«Que te ensino o que é proveitoso»: a lei que guia e a vontade boa",
+     "versiculos": [17],
+     "itens": [
+      {"id": "cirilo-alex-isaias-48-17-lei-que-guia", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário sobre o profeta Isaías (Commentarius in Isaiam prophetam)", "passagem": "sobre Is 48,17 (PG 70)", "texto": "Dei-te, diz, a lei, que marca o que se deve fazer, que sabe dirigir a tudo o que me é mais agradável, guia para a justiça, mestra da piedade.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20Isaiam%20prophetam.pdf", "original": "Νόμον σοι τέθεικα, φησὶ, τῶν πρακτέων τὸν ὁριστὴν, τὸν ἀπευθύνειν εἰδότα πρὸς πᾶν ὁτιοῦν τῶν ἡδίστων ἐμοὶ, ποδηγὸν εἰς δικαιοσύνην, διδάσκαλον εὐσεβείας"},
+      {"id": "tomas-pater-is48-17-vontade-proveitosa", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Exposição sobre o Pai-nosso (In orationem dominicam)", "passagem": "In orationem dominicam, a. 3 (Corpus Thomisticum)", "texto": "«Para que experimenteis qual é a vontade de Deus, boa, agradável e perfeita». Boa porque é proveitosa: «Eu sou o Senhor, que te ensino o que é proveitoso» (Is 48,17).", "link": "https://www.corpusthomisticum.org/csu02.html", "original": "ut probetis quae sit voluntas Dei bona, beneplacens et perfecta. Bona, quia utilis: Isai. XLVIII, 17: ego dominus docens te utilia."}
+     ]
+    },
+    {
+     "id": "rio-de-paz",
+     "titulo": "«A tua paz seria como um rio»: o desejo de Deus e a paz da alma",
+     "versiculos": [18, 19],
+     "itens": [
+      {"id": "ruperto-isaias-48-18-desejo-de-deus", "autor": "Ruperto de Deutz", "sobre": "abade beneditino (c. 1075–1129), teólogo", "obra": "Comentário ao Cântico dos Cânticos (Commentaria in Cantica canticorum)", "passagem": "livro 2, cap. 2 (PL 168)", "texto": "Há muitas palavras escritas como estas, que atestam o desejo sereno do Amado, a caridade do impassível, não uma paixão, mas o prazer com que sempre quis, sempre desejou o que fosse útil à sua criatura, o gênero humano.", "link": "https://mlat.uzh.ch/browser/cps_2.RupTui.CoInCaC5", "original": "Haec et his similia multa scripta sunt, testantia quietum dilecti desiderium, charitatem impassibilis, non passionem, sed delectationem qua semper optavit, semper concupivit id quod utile esset creaturae suae humano generi."},
+      {"id": "joao-da-cruz-subida-is48-18-rio-de-paz", "autor": "São João da Cruz", "sobre": "carmelita descalço (1542–1591), Doutor da Igreja", "obra": "Subida do Monte Carmelo (Subida del Monte Carmelo)", "passagem": "livro 3, cap. 3 (Obras completas (documentacatholicaomnia.eu))", "texto": "Ele entrará espiritualmente na alma sem que ela saiba nem faça o como, tendo ela as portas das potências, memória, entendimento e vontade, fechadas a todas as apreensões, e as encherá de paz, fazendo descer sobre ela, como diz o profeta, como que um rio de paz, no qual lhe tirará todos os receios e suspeitas, a perturbação e a treva que a faziam temer que estava ou que ia perdida.", "link": "https://documentacatholicaomnia.eu/03d/", "original": "entrará espiritualmente en el alma sin que ella sepa ni obre el cómo, teniendo ella las puertas de las potencias, memoria, entendimiento y voluntad, cerradas a todas las aprehensiones, y se las llenará de paz, declinando sobre ella, como el profeta dice (Is. 48, 18), como un río de paz, en que la quitará todos los recelos y sospechas, turbación y tiniebla que le hacían temer que estaba o que iba perdida."},
+      {"id": "escriva-cristo-que-passa-187-rio-de-paz", "autor": "São Josemaria Escrivá", "sobre": "presbítero (1902–1975), fundador do Opus Dei", "obra": "É Cristo que passa (Es Cristo que pasa)", "passagem": "n. 187 (escriva.org)", "texto": "Pedimos-te que saibamos compor na nossa vida e na vida dos que nos cercam, verso a verso, o poema simples da caridade, «quasi fluvium pacis», como um rio de paz.", "link": "https://escriva.org/es/es-cristo-que-pasa/187/", "original": "te pedimos que sepamos componer en nuestra vida y en la vida de los que nos rodean, verso a verso, el poema sencillo de la caridad, quasi fluvium pacis, como un río de paz."},
+      {"id": "teodoreto-isaias-48-19-nome-nao-apagado", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 48,19 (ed. A. Möhle, 1932 (cf. SC 276, 295, 315))", "texto": "Contudo, mesmo tendo tu desprezado as minhas leis, hei de poupar-te, e de novo serás chamado meu povo.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Ἀλλ' ὅμως καὶ τῶν ἐμῶν καταφρονήσαντας νόμων φειδοῦς ἀξιώσω, καὶ πάλιν ἐμὸς χρηματίσεις λαός."}
+     ]
+    }
+   ]
+  },
+  "4": {
+   "temas": [
+    {
+     "id": "sai-da-babilonia",
+     "titulo": "«Saí da Babilônia»: deixar a confusão do mundo e o pecado",
+     "versiculos": [20],
+     "itens": [
+      {"id": "agostinho-civ-18-isaias-48-20-fugir-pela-fe", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "A cidade de Deus (De civitate Dei)", "passagem": "XVIII, 18 (PL 41)", "texto": "Este preceito do profeta se entende espiritualmente assim: que fujamos da cidade deste mundo, que é a sociedade dos anjos e dos homens ímpios, com os passos da fé que age pelo amor, avançando para o Deus vivo.", "link": "https://mlat.uzh.ch/browser/cps_2.AugHip.DeCiDe", "original": "Quod praeceptum propheticum ita spiritualiter intelligitur, ut de hujus saeculi civitate, quae profecto et angelorum et hominum societas impiorum est, fidei passibus, quae per dilectionem operatur, in Deum vivum proficiendo fugiamus."},
+      {"id": "jeronimo-isaias-48-20-sair-da-confusao", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 48,20 (PL 24)", "texto": "Entendem que é uma exortação dos que anunciam o Evangelho do Senhor Salvador a que saiamos da Babilônia, isto é, da confusão deste mundo, e fujamos dos caldeus.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "cohortationem esse intelligunt eorum qui Evangelium annuntiant ipsius Domini Salvatoris, ut egrediamur de Babylone, id est, confusione istius mundi; et fugiamus Chaldaeos"},
+      {"id": "cirilo-alex-isaias-48-20-grito-de-louvor", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário sobre o profeta Isaías (Commentarius in Isaiam prophetam)", "passagem": "sobre Is 48,20 (PG 70)", "texto": "Dizemos que a voz de alegria é o louvor com que alguém o canta por tão grandes e esplêndidos feitos.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20Isaiam%20prophetam.pdf", "original": "Εὐφροσύνης δὲ φωνὴν εἶναί φαμεν τὴν δοξολογίαν, ἣν ἂν ποιήσαιτό τις ὑμνῶν αὐτὸν ἐπὶ τοῖς οὕτω μεγάλοις καὶ λαμπροῖς κατορθώμασιν."}
+     ]
+    },
+    {
+     "id": "agua-da-rocha",
+     "titulo": "A água da rocha: o Deus do êxodo e o lado aberto de Cristo",
+     "versiculos": [21],
+     "itens": [
+      {"id": "jeronimo-isaias-48-21-lado-aberto", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 48,21 (PL 24)", "texto": "E o lado dele, para dizê-lo de modo novo, ferido pela lança, fez correr água e sangue, consagrando para nós o batismo e o martírio.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Cujus ut nove loquar, latus lancea vulneratum, aquis fluxit et sanguine, baptismum nobis et martyrium dedicans."},
+      {"id": "cirilo-alex-isaias-48-21-mesmo-deus-do-exodo", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário sobre o profeta Isaías (Commentarius in Isaiam prophetam)", "passagem": "sobre Is 48,21 (PG 70)", "texto": "Mas ele é sempre o mesmo e do mesmo modo, e pode fazer prodígios iguais aos de outrora.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20Isaiam%20prophetam.pdf", "original": "ἀλλ' ὁ αὐτὸς ἀεὶ κατὰ αὐτὰ, καὶ ὡσαύτως ἔχων, καὶ τὰ ἴσα τοῖς πάλαι τερατουργεῖν δυνάμενος."}
+     ]
+    },
+    {
+     "id": "sem-paz",
+     "titulo": "«Não há paz para os ímpios»: a inquietação da consciência",
+     "versiculos": [22],
+     "itens": [
+      {"id": "cirilo-alex-isaias-48-22-consciencia-pesada", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário sobre o profeta Isaías (Commentarius in Isaiam prophetam)", "passagem": "sobre Is 48,22 (PG 70)", "texto": "Pois o rosto dos ímpios é sempre, de algum modo, abatido, porque o coração é ferido, como é natural, e a mente carrega o peso das acusações da consciência.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20Isaiam%20prophetam.pdf", "original": "Κατηφὲς γάρ πως ἀεὶ τῶν δυσσεβῶν τὸ πρόσωπον πληττομένης κατὰ τὸ εἰκὸς τῆς καρδίας, καὶ τοῖς τοῦ συνειδότος ἐλέγχοις ἀχθοφοροῦντος τοῦ νοῦ."},
+      {"id": "bernardo-isaias-48-22-nem-alegria", "autor": "São Bernardo de Claraval", "sobre": "abade cisterciense (1090–1153), Doutor da Igreja", "obra": "Sermões sobre diversos assuntos (Sermones de diversis)", "passagem": "sermão 19, n. 2 (PL 183)", "texto": "Não há ninguém que não queira alegrar-se. Mas isso não ficará nem se dará, porque, assim como não há paz para os ímpios, também não há para eles alegria, diz o Senhor. Não é assim, ímpios, não é assim. Primeiro é preciso praticar a justiça, procurar a paz e persegui-la; só então se alcança a alegria.", "link": "https://mlat.uzh.ch/browser/cps_2.BerCla.SeDeDi2", "original": "Nemo enim est qui gaudere non velit. Non stabit et non erit istud; quia sicut non est pax impiis, sic nec gaudere impiis, dicit Dominus. Non sic impii, non sic. Prius est justitiam facere, inquirere pacem, et persequi eam: et sic demum apprehendere gaudium"},
+      {"id": "bernardo-anunciacao-isaias-48-22-adao-sem-paz", "autor": "São Bernardo de Claraval", "sobre": "abade cisterciense (1090–1153), Doutor da Igreja", "obra": "Sermões na Anunciação (In annuntiatione B. V. Mariae)", "passagem": "sermão 1, n. 8 (PL 183)", "texto": "Também a paz perderam logo, porque não há paz para os ímpios, diz o Senhor. Pois não tinham encontrado nos seus membros uma lei contrária, eles que começaram de repente a envergonhar-se da nudez?", "link": "https://mlat.uzh.ch/browser/cps_2.BerCla.InAnBVM", "original": "Pacem quoque protinus amiserunt, quia non est pax impiis, dicit Dominus. Nonne enim contrariam legem invenerant in membris suis, quos de novo pudere coeperat nuditatis?"},
+      {"id": "afonso-via-da-salvacao-is48-22-sem-paz", "autor": "Santo Afonso Maria de Ligório", "sobre": "bispo de Sant'Agata dei Goti (1696–1787), fundador dos Redentoristas, Doutor da Igreja", "obra": "Caminho da salvação (Via della salute)", "passagem": "Via della salute (IntraText)", "texto": "O demônio engana os pobres pecadores, fazendo-os crer que, se chegarem a ter aquela satisfação, aquela vingança, aqueles bens alheios, ficarão contentes e acharão paz; mas não, porque lhes acontece tudo ao contrário: depois do pecado a alma fica mais inquieta e aflita que antes.", "link": "https://www.intratext.com/IXT/ITASA0000/_P3CS.HTM", "original": "Il demonio inganna i poveri peccatori, facendo lor credere che se giungono a prendersi quella soddisfazione, quella vendetta, quella roba d'altri, saran contenti, e troveranno pace; ma no, perché avviene loro tutto il contrario; dopo il peccato resta l'anima più inquieta ed afflitta di prima."}
+     ]
+    }
+   ]
+  }
+ }
+}
