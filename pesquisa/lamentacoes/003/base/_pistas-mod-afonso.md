@@ -1,0 +1,36 @@
+# Pistas (mod-afonso)
+
+- Santo Afonso, Avvertim. per la lingua toscana [015]: «quaerenti illum (Thren. III, 25), ma» — https://www.intratext.com/IXT/ITASA0000/_P19.HTM#WY
+- Santo Afonso, Apologia della Teologia Morale [078]: «quaerenti illum» (Thren. 3. 25). Se per» — https://www.intratext.com/IXT/ITASA0000/_P2W.HTM#LK
+- Santo Afonso, Apologia della Teologia Morale [078]: «lapidem super me» (Thren. 3. 53). Or dice» — https://www.intratext.com/IXT/ITASA0000/_P41.HTM#CR
+- Santo Afonso, Apologia della Teologia Morale [078]: «sumus consumti» (Thren. 3. 22). Signore,» — https://www.intratext.com/IXT/ITASA0000/_P44.HTM#B7
+- Santo Afonso, Apologia della Teologia Morale [078]: «illum (Ierem., Thren., III, 25). Oh» — https://www.intratext.com/IXT/ITASA0000/_P6C.HTM#LS
+- Santo Afonso, Compendio della vita...P.G.M. Sarnelli [019]: «Thren. 3. 30.~» — https://www.intratext.com/IXT/ITASA0000/_PBB.HTM#2P0Q8
+- Santo Afonso, Consacrazione a S. Teresa [112]: «saturabitur opprobriis (Thren. III, 30).~» — https://www.intratext.com/IXT/ITASA0000/_PE2.HTM#CI
+- Santo Afonso, La legge incerta non...obbligazione certa [066]: «quaerenti illum (Thren. III, 25).~» — https://www.intratext.com/IXT/ITASA0000/_P2IH.HTM#AX
+- Santo Afonso, Messa e officio strapazzati [046]: «quaerenti illum./. Thren. III, 25). Se» — https://www.intratext.com/IXT/ITASA0000/_P2LI.HTM#5DG
+- Santo Afonso, Messa e officio strapazzati [046]: «Thren. 3. 25.~ ~» — https://www.intratext.com/IXT/ITASA0000/_P2LV.HTM#2WQN7
+- Santo Afonso, Orazioni alla divina Madre [003]: «saturabitur opprobriis (Thren. III, 30). Quindi» — https://www.intratext.com/IXT/ITASA0000/_P2R1.HTM#A5
+- Santo Afonso, Pratica della virtù del mese [119]: «quarenti illum (Thren. III, 25). Dio» — https://www.intratext.com/IXT/ITASA0000/_P2T8.HTM#198
+- Santo Afonso, Pratica della virtù del mese [119]: «Thren. 3. 22. ~» — https://www.intratext.com/IXT/ITASA0000/_P2VX.HTM#2YYV1
+- Santo Afonso, Pratica della virtù del mese [119]: «Thren. 3. 28.~» — https://www.intratext.com/IXT/ITASA0000/_P2WA.HTM#2YZ33
+- Santo Afonso, Pratica della virtù del mese [119]: «Thren. 3. 25.~» — https://www.intratext.com/IXT/ITASA0000/_P2WS.HTM#2YZCP
+- Santo Afonso, Pratica della virtù del mese [119]: «Thren. 3. 25.~» — https://www.intratext.com/IXT/ITASA0000/_P2X1.HTM#2YZEG
+- Santo Afonso, Riflessioni utili a' Vescovi [006]: «satiabitur opprobriis (Thren. III, 30). Tutte» — https://www.intratext.com/IXT/ITASA0000/_P2Y1.HTM#2SF
+- Santo Afonso, Riflessioni utili a' Vescovi [006]: «Thren. 3. 51.~» — https://www.intratext.com/IXT/ITASA0000/_P2ZR.HTM#2ZMD1
+- Santo Afonso, Sermon marial inédit [121]: «Thren. 3. 22.» — https://www.intratext.com/IXT/ITASA0000/_P31H.HTM#2ZQMB
+- Santo Afonso, Sermon marial inédit [121]: «Thren. 3. 44.» — https://www.intratext.com/IXT/ITASA0000/_P31T.HTM#2ZREE
+- Santo Afonso, Sermon marial inédit [121]: «Thren. 3. 44.» — https://www.intratext.com/IXT/ITASA0000/_P326.HTM#2ZSJ4
+- Santo Afonso, Sermon marial inédit [121]: «Thren. 3. 22.» — https://www.intratext.com/IXT/ITASA0000/_P328.HTM#2ZSM3
+- Santo Afonso, Sermon marial inédit [121]: «Thren. 3. 52.» — https://www.intratext.com/IXT/ITASA0000/_P329.HTM#2ZSPG
+- Santo Afonso, Sermon marial inédit [121]: «Thren. 3. 25.» — https://www.intratext.com/IXT/ITASA0000/_P32D.HTM#2ZT10
+- Santo Afonso, Sermon marial inédit [121]: «Thren. 3. 18.» — https://www.intratext.com/IXT/ITASA0000/_P32F.HTM#2ZT5L
+- Santo Afonso, Sermon marial inédit [121]: «Thren. 3. 18.» — https://www.intratext.com/IXT/ITASA0000/_P32H.HTM#2ZTBO
+- Santo Afonso, Storia delle Eresie [088]: «Thren. 3. 28.~ ~» — https://www.intratext.com/IXT/ITASA0000/_P36C.HTM#30B2L
+- Santo Afonso, Uniformità alla volontà di Dio [022]: «est animam meam (Thren. III, 51): Gli» — https://www.intratext.com/IXT/ITASA0000/_P388.HTM#AP
+- Santo Afonso, Uniformità alla volontà di Dio [022]: «levavit se super se (Thren. III, 28). L'anima» — https://www.intratext.com/IXT/ITASA0000/_P38V.HTM#217
+- Santo Afonso, Uniformità alla volontà di Dio [022]: «quarenti illum (Thren. III, 25). Disse» — https://www.intratext.com/IXT/ITASA0000/_P390.HTM#42Q
+- Santo Afonso, Uniformità alla volontà di Dio [022]: «quaerenti illum (Thren. III, 25). Egli» — https://www.intratext.com/IXT/ITASA0000/_P399.HTM#FW
+- Santo Afonso, Verità della Fede [069]: «sumus consumti" (Thren. 3).4 Così dee» — https://www.intratext.com/IXT/ITASA0000/_P3CC.HTM#6T
+- Santo Afonso, Verità della Fede [069]: «satiabitur opprobriis" (Thren. 3. 30).4 Gesù» — https://www.intratext.com/IXT/ITASA0000/_P3FM.HTM#8C
+- Santo Afonso, Verità della Fede [069]: «dice Geremia (Thren. 3. 25): "Bonus» — https://www.intratext.com/IXT/ITASA0000/_P3G8.HTM#AH

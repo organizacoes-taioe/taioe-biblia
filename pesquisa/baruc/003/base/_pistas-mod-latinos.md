@@ -1,0 +1,44 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Contra Faustum Manichaeum, col. 0277 (cc 7432): frase «in terris visus est» (v. 38)
+- Augustinus Hipponensis, Contra Maximinum episcopum Arianorum, col. 0813 (cc 7435): frase «hic deus noster, non aestimabitur alius» (v. 36)
+- Augustinus Hipponensis, De civitate Dei, col. 0592 (cc 21364): frase «in terra visus est» (v. 38)
+- Augustinus Hipponensis, Sermones de Sanctis, col. 1266 (cc 7333): frase «in terris visus est» (v. 38)
+- Augustinus Hipponensis, Sermones de tempore, col. 1074 (cc 7335): frase «in terris visus est» (v. 38)
+- Augustinus Hipponensis, Epistolae, col. 0716 (cc 7300): frase «in terra visus est» (v. 38)
+- Santo Agostinho (354–430): mais 3 lugar(es) que citam ou tratam Br 3, fora do teto.
+- Ambrosius Mediolanensis, De Cain et Abel, col. 0327A (cc 6948): citação «Baruch. III, 24» (v. 24)
+- Ambrosius Mediolanensis, De fide, col. 0577B (cc 21369): citação «Baruc. III, 36» (nota de Migne) (v. 36)
+- Ambrosius Mediolanensis, De poenitentia, col. 0480A (cc 6975): citação «Baruch. III, 1» (nota de Migne) (v. 1)
+- Ambrosius Mediolanensis, Hexaemeron, col. 0263C (cc 6958): citação «Baruc. III, 24» (nota de Migne) (v. 24)
+- Ambrosius Mediolanensis, De fide, col. 0534D (cc 21369): frase «in terris visus est» (v. 38)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1105C (cc 6956): citação «Baruc. III, 9» (v. 9)
+- Santo Ambrósio (c. 340–397): mais 8 lugar(es) que citam ou tratam Br 3, fora do teto.
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0701A (cc 21445): citação «Baruc. III, 35» (nota de Migne) (v. 35)
+- Cyprianus Carthaginensis, Testimonia ad Quirinum [CSEL], col. 69 (cc 15040): frase «hic deus noster, etnon deputabitur alius» (v. 36)
+- Fulgentius Ruspensis, Libri ad Trasimundum, col. 0265C (cc 7812): citação «Baruch III, 36» (nota de Migne) (v. 36)
+- Fulgentius Ruspensis, Epistolae, col. 0463A (cc 7809): citação «Baruch, III, 36» (v. 36)
+- Petrus Chrysologus, Sermones, col. 0449A (cc 7597): citação «Baruc. III» (v. 37)
+- Isidorus Hispalensis, De fide Catholica, col. 0475D (cc 8206): frase «hic est deus noster, et non aestimabitur alius» (v. 36)
+- Rufinus Aquileiensis, Commentarius in Symbolum apostolorum, col. 0344B (cc 7119): frase «in terris visus est» (v. 38)
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0592D (cc 21404): citação «Baruch III, 38» (nota de Migne) (v. 38)
+- Padres latinos e escritores antigos (vários): mais 32 lugar(es) que citam ou tratam Br 3, fora do teto.
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 1036C (cc 11258): frase «in terris visus est» (v. 38)
+- Bernardus Claraevallensis, In ascensione Domini, col. 0302A (cc 11224): frase «in terris visus est» (v. 38)
+- Bernardus Claraevallensis, In assumptione B. V. Mariae, col. 0417B (cc 11225): citação «Baruch III, 24» (nota de Migne) (v. 24)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0630D (cc 11257): citação «Baruch. III, 38» (nota de Migne) (v. 38)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0805D (cc 11258): citação «Baruch III, 38» (nota de Migne) (v. 38)
+- Bernardus Claraevallensis, De conversione, col. 0850A (cc 11194): frase «in terris visus est» (v. 38)
+- São Bernardo de Claraval (1090–1153): mais 13 lugar(es) que citam ou tratam Br 3, fora do teto.
+- Rupertus Tuitiensis, De victoria Verbi Dei, col. 1229B (cc 10885): citação «Baruch. III» (nota de Migne) (v. 26)
+- Auctor incertus (Augustinus Hipponensis?), Sermones suppositii de tempore, col. 1982 (cc 7340): frase «hic est deus noster, et non aestimabitur alius» (v. 36)
+- Bruno Astensis, Commentaria in Joannem, col. 0454C (cc 10808): citação «Baruch III, 37» (v. 37)
+- Auctor incertus, Sermones, col. 1164C (cc 11103): citação «Baruch. III» (nota de Migne) (v. 24)
+- Bruno Astensis, Sententiae, col. 0943A (cc 10815): citação «Baruch. III, 37» (nota de Migne) (v. 37)
+- Garnerius Lingonensis, Sermones, col. 0578D (cc 11690): frase «in terris visus est» (v. 38)
+- Autores latinos medievais (vários): mais 81 lugar(es) que citam ou tratam Br 3, fora do teto.
+- Venantius Fortunatus, Miscellanea, col. 0347C (cc 8325): frase «in terris visus est» (v. 38)
+- Paulinus Nolanus, Epistolae, col. 0297A (cc 7718): frase «in terris visus est» (v. 38)
+- Paulinus Nolanus, Epistolae, col. 0380A (cc 7718): frase «in terris visus est» (v. 38)
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0356D (cc 7736): citação «Baruch. III, 37» (v. 37) — fora da comunhão; não vai ao site
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0399C (cc 7736): citação «Baruch. III, 36» (v. 36) — fora da comunhão; não vai ao site

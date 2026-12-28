@@ -1,0 +1,3 @@
+# Ausentes (mod-liturgia)
+
+- Liturgia: Br 6 não aparece nas tabelas do Lecionário nem do Ofício (Felix Just, em cache).

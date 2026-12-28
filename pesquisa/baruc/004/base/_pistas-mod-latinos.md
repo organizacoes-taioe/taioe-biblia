@@ -1,0 +1,11 @@
+# Pistas (mod-latinos)
+
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1452C (cc 6966): citação «Baruc. IV, 19» (v. 19)
+- Ambrosius Mediolanensis, Hexaemeron, col. 0181B (cc 6958): citação «Baruc., IV, 26» (nota de Migne) (v. 26)
+- Ambrosius Mediolanensis, Hexameron [CSEL], col. 101 (cc 14987): citação «Baruch 4, 26» (v. 26)
+- Gregorius I, Commentarii in librum I Regum, col. 0059B (cc 21352): citação «Baruch. IV, 36» (v. 36)
+- Ambrosiaster, Quaestiones veteris et novi testamenti [CSEL], col. 205 (cc 15029): citação «Bar. 4, 26» (v. 26)
+- Auctor incertus (Augustinus Hipponensis?), Quaestiones Veteris et Novi Testamenti, col. 2305 (cc 7317): texto do livro: «delicati mei ambulauerunt uias asperas» (v. 26)
+- Petrus Lombardus, Commentaria in Psalmos, col. 1112D (cc 11455): citação «Baruch IV» (v. 14)
+- Philippus de Harveng, De institutione clericorum, col. 0950B (cc 11634): citação «Baruc IV» (v. 36)
+- Auctor incertus, De promissionibus et praedictionibus Dei, col. 0807C (cc 7567): citação «Baruch. IV, 1» (v. 1)
