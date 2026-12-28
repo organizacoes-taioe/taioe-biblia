@@ -1,0 +1,22 @@
+# Pistas (mod-santos)
+
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 7: «Hier. 31» — https://archive.org/details/oeuvresdesaintfr07fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 7: «Jerem., xxxi, 29» — https://archive.org/details/oeuvresdesaintfr07fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 7: «Hierem., 31» — https://archive.org/details/oeuvresdesaintfr07fran
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 1: «Jerem, XXXI» — https://archive.org/details/obrascue01luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 1: «Jerem. XXXI» — https://archive.org/details/obrascue01luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 1: «Jerem XXXI» — https://archive.org/details/obrascue01luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 13: «Hier. 31» — https://archive.org/details/obrascue13luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 13: «Hierem. 31» — https://archive.org/details/obrascue13luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 13: «Hier. 31. 43» — https://archive.org/details/obrascue13luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 13: «Hier. 31» — https://archive.org/details/obrascue13luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 2: «Hier. 31» — https://archive.org/details/obrascue02luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado): mais 5 trecho(s) sobre Jr 31 fora do teto.
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 1: «Jerem., xxxi. 31» — https://archive.org/details/uvresoratoiresd01boss
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Hier. XXXI, 33» — https://archive.org/details/operaomnia06bell_0
+- São John Henry Newman (1801–1890), parochial volume5 sermon11: «Jer. xxxi. 31» (só cita, ou janela que não presta) — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), sub14: «Jer. xxxi. 31» (só cita, ou janela que não presta) — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), parochial volume5 sermon12: «Jer. xxxi. 31» (só cita, ou janela que não presta) — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), parochial volume5 sermon22: «Jer. xxxi. 14» (só cita, ou janela que não presta) — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), parochial volume6 sermon13: «Jer. xxxi. 33» (só cita, ou janela que não presta) — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), parochial volume7 sermon12: «Jer. xxxi. 12» (só cita, ou janela que não presta) — https://www.newmanreader.org/works/

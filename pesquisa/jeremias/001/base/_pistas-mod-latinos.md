@@ -1,0 +1,61 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, De doctrina Christiana, col. 0072 (cc 7305): frase «constitui te hodie super gentes» (v. 10)
+- Augustinus Hipponensis, De Genesi ad litteram, col. 0344 (cc 7302): frase «priusquam te formarem» (v. 5)
+- Augustinus Hipponensis, Sermones de Sanctis, col. 1421 (cc 7333): frase «constitui te hodie super gentes» (v. 10)
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1552 (cc 21385): frase «priusquam te formarem» (v. 5)
+- Augustinus Hipponensis, Epistolae, col. 0948 (cc 7300): frase «priusquam te formarem» (v. 5)
+- Augustinus Hipponensis, De Genesi ad litteram, col. 0348 (cc 7302): frase «priusquam te formarem» (v. 5)
+- Santo Agostinho (354–430): mais 12 lugar(es) que citam ou tratam Jr 1, fora do teto.
+- Ambrosius Mediolanensis, De benedictionibus patriarcharum, col. 0690A (cc 6952): citação «Jer. I, 5» (v. 5)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1093D (cc 6956): citação «Jerem. I, 9» (nota de Migne) (v. 9)
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1464C (cc 6966): citação «Jerem. I, 6» (v. 6)
+- Ambrosius Mediolanensis, Expositio Evangelii secundum Lucam, col. 1547B (cc 6965): citação «Jerem. I, 3» (nota de Migne) (v. 3)
+- Ambrosius Mediolanensis, De fide, col. 0638D (cc 21369): frase «priusquam te formarem» (v. 5)
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1401B (cc 6966): citação «Jerem. I, 6» (v. 6)
+- Santo Ambrósio (c. 340–397): mais 10 lugar(es) que citam ou tratam Jr 1, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Amos, col. 1035A (cc 21345): citação «Jerem. I, 5» (nota de Migne) (v. 5)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0197A (cc 7170): citação «Jerem. I, 15» (v. 15)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0063B (cc 7170): frase «antequam exires de vulva» (v. 5)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0020A (cc 21347): citação «Jerem. I» (nota de Migne) (v. 15)
+- Hieronymus Stridonensis, Epistolae, col. 0756 (cc 7132): frase «constitui te hodie super gentes» (v. 10)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0419D (cc 7170): citação «Jer. I, 13» (v. 13)
+- São Jerônimo (c. 347–420), fora do comentário: mais 34 lugar(es) que citam ou tratam Jr 1, fora do teto.
+- Gregorius I, Regula pastoralis, col. 0117B (cc 21435): citação «Jer. I, 10» (v. 10)
+- Gregorius I, Moralia II, col. 0047C (cc 8054): citação «Jerem, I, 10» (v. 10)
+- Gregorius I, Regula pastoralis, col. 0020A (cc 21435): citação «Jerem. I, 6» (nota de Migne) (v. 6)
+- Gregorius I, Moralia II, col. 0054C (cc 8054): citação «Jerem. I, 13» (nota de Migne) (v. 13)
+- Gregorius I, Moralia II, col. 0715C (cc 8054): citação «Jerem. I, 13» (nota de Migne) (v. 13)
+- Gregorius I, Moralia II, col. 0751C (cc 8054): frase «nescio loqui, quia puer» (v. 6)
+- São Gregório Magno (c. 540–604): mais 5 lugar(es) que citam ou tratam Jr 1, fora do teto.
+- Cyprianus Carthaginensis, De lapsis, col. 0481B (cc 121): citação «Hier. I, 5» (nota de Migne) (v. 5)
+- Cyprianus Carthaginensis, Testimonia ad Quirinum [CSEL], col. 55 (cc 15040): frase «priusquam te formarem» (v. 5)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0690C (cc 21445): frase «priusquam te formarem» (v. 5)
+- Cyprianus Carthaginensis, Testimonia ad Quirinum [CSEL], col. 144 (cc 15040): citação «Hierem i»
+- Cyprianus Carthaginensis, Testimonia ad Quirinum [CSEL], col. 55 (cc 15040): citação «Hier, 1,5» (v. 5)
+- Tertullianus, De anima, col. 0694B (cc 66): citação «Jerem., I» (v. 5)
+- Tertullianus, Adversus Praxeam, col. 0182B (cc 64): citação «Jerem. I, 9» (v. 9)
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0988B (cc 21404): citação «Jer. I, 5» (nota de Migne) (v. 5)
+- Leo I, Sermones, col. 0232A (cc 7631): frase «priusquam te formarem» (v. 5)
+- Beda, Homiliae, col. 0088A (cc 8509): citação «Jerem. I» (v. 5)
+- Isidorus Hispalensis, Sententiae, col. 0628C (cc 8218): citação «Jerem. I, 15» (nota de Migne) (v. 15)
+- Ambrosiaster, Quaestiones veteris et novi testamenti [CSEL], col. 78 (cc 15029): texto do livro: «te formarem in utero noui» (v. 5)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0651B (cc 21450): frase «priusquam te formarem» (v. 5)
+- Padres latinos e escritores antigos (vários): mais 16 lugar(es) que citam ou tratam Jr 1, fora do teto.
+- Bernardus Claraevallensis, Epistolae, col. 0333C (cc 21392): frase «priusquam te formarem» (v. 5)
+- Bernardus Claraevallensis, Epistolae, col. 0430C (cc 21392): frase «ut evellas, et destruas» (v. 10)
+- Bernardus Claraevallensis, De consideratione, col. 0747A (cc 21366): frase «ut evellas et destruas» (v. 10)
+- Bernardus Claraevallensis, Epistolae, col. 0356B (cc 21392): frase «ut evellas, et destruas» (v. 10)
+- Bernardus Claraevallensis, De consideratione, col. 0747B (cc 21366): citação «Jerem. I, 10» (v. 10)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0702B (cc 11257): citação «Jerem. I, 14» (v. 14)
+- Smaragdus S. Michaelis, Collectiones in epistolas et evangelia, col. 0377A (cc 8732): frase «priusquam te formarem» (v. 5)
+- Marulus Spalatensis, Marcus, De institutione bene vivendi per exempla sanctorum, col. None (cc 13242): frase «nescio loqui, quia puer» (v. 6)
+- Petrus Cantor, Verbum abbreviatum, col. 0172D (cc 11698): frase «constitui te super gentes» (v. 10)
+- Rupertus Tuitiensis, Commentaria in Cantica canticorum, col. 0913C (cc 10876): citação «Jer. I» (v. 9)
+- Marulus Spalatensis, Marcus, De institutione bene vivendi per exempla sanctorum, col. None (cc 13242): frase «nescio loqui, quia puer» (v. 6)
+- Rabanus Maurus, De universo, col. 0047D (cc 8922): citação «Jerem. I» (nota de Migne) (v. 5)
+- Autores latinos medievais (vários): mais 144 lugar(es) que citam ou tratam Jr 1, fora do teto.
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0427B (cc 7736): frase «constitui te hodie super gentes» (v. 10) — fora da comunhão; não vai ao site
+- Lucifer Calaritanus, De non parcendo in Deum delinquentibus, col. 0962A (cc 6931): citação «Jer. I, 17» (v. 17) — fora da comunhão; não vai ao site
+- Lucifer Calaritanus, De non parcendo in Deum delinquentibus, col. 0963B (cc 6931): texto do livro: «ne timeas a facie eorum» (v. 18) — fora da comunhão; não vai ao site
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0427B (cc 7736): citação «Jer. I, 10» (v. 10) — fora da comunhão; não vai ao site

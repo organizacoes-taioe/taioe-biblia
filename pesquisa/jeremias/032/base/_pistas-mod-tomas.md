@@ -1,0 +1,6 @@
+# Pistas (mod-tomas)
+
+- Santo Tomás, Super Mt., cap. 27 l. 1: Jr 32,6 («…unt. Alia solutio quam innuit, est, quod licet non sint verba Ieremiae, tamen est ibi quoddam factum simile, ut habetur Ier. XXXII, 6 ss. quod recepit mandatum quod emeret agrum. Vel spiritus sanctus sic movit Matthaeum ad idem factum, sicut m…») — https://www.corpusthomisticum.org/cml26.html
+- Santo Tomás, I q. 12 a. 7 s. c.: Jr 32,18 («…[28735] Iª q. 12 a. 7 s. c. Sed contra est quod dicitur Ierem. XXXII, fortissime, magne, potens, dominus exercituum nomen tibi; magnus consilio, et incomprehensibilis cogitatu. E…») — https://www.corpusthomisticum.org/sth1003.html
+- Santo Tomás, Super Psalmo 17 n. 8: Jr 32,18 («…onem et cetera. Et omnia subjecit sub pedibus ejus, et ipsum dedit caput super omnem Ecclesiam, quae est corpus ipsius: Hier. 32: fortissime, magne, potens, dominus exercituum nomen tibi, magnus consilio et incomprehensibilis cogitatu. Et…») — https://www.corpusthomisticum.org/cps11.html
+- Santo Tomás, I q. 13 a. 4 s. c.: Jr 32,18 («…mina dicta de Deo sunt synonyma, non posset convenienter dici Deus bonus, vel aliquid huiusmodi; cum tamen scriptum sit Ierem. XXXII, fortissime, magne, potens, dominus exercituum nomen tibi.…») — https://www.corpusthomisticum.org/sth1003.html

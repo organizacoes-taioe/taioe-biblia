@@ -1,0 +1,55 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Speculum de Scriptura sacra, col. 0937 (cc 7313): frase «non glorietur sapiens in sapientia sua» (v. 23)
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0171 (cc 7329): frase «quis dabit capiti meo aquam» (v. 1)
+- Augustinus Hipponensis, Contra Julianum, col. 0798 (cc 7470): frase «quis dabit capiti meo aquam» (v. 1)
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0429 (cc 7329): frase «quis dabit capiti meo aquam» (v. 1)
+- Augustinus Hipponensis, Epistolae, col. 0207 (cc 7300): citação «Jer. IX, 24» (v. 23)
+- Augustinus Hipponensis, In Joannis evangelium tractatus CXXIV, col. 1505 (cc 7323): citação «Jerem. IX, 23» (v. 22)
+- Santo Agostinho (354–430): mais 2 lugar(es) que citam ou tratam Jr 9, fora do teto.
+- Ambrosius Mediolanensis, De lapsu virginis consecratae, col. 0381A (cc 6970): frase «quis dabit capiti meo aquam» (v. 1)
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1274B (cc 6966): citação «Jerem. IX, 21» (nota de Migne) (v. 20)
+- Ambrosius Mediolanensis, De fuga saeculi, col. 0570B (cc 6954): citação «Jer. IX, 21» (v. 20)
+- Ambrosius Mediolanensis, Commentarius in Cantica canticorum, col. 1882D (cc 6963): citação «Jerem. IX, 21» (v. 20)
+- Ambrosius Mediolanensis, De lapsu virginis consecratae, col. 0381B (cc 6970): citação «Jerem. IX, 1»
+- Ambrosius Mediolanensis, De fide, col. 0613A (cc 21369): citação «Jerem. IX, 10» (v. 9)
+- Hieronymus Stridonensis, Commentaria in Zachariam, col. 1498B (cc 7181): frase «non glorietur sapiens in sapientia sua» (v. 23)
+- Hieronymus Stridonensis, Epistolae, col. 0810 (cc 7132): citação «Jerem. 9» (nota de Migne) (v. 1)
+- Hieronymus Stridonensis, Epistolae, col. 0465 (cc 7132): citação «Jer. 9. 1» (nota de Migne) (v. 1)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 293 (cc 14951): frase «quis dabit capiti meo aquam» (v. 1)
+- Hieronymus Stridonensis, Epistulae 120-154 [CSEL], col. 60 (cc 14952): frase «quis dabit capiti meo aquam» (v. 1)
+- Hieronymus Stridonensis, Commentaria in Naum, col. 1266C (cc 7179): citação «Jer. IX, 21» (v. 20)
+- São Jerônimo (c. 347–420), fora do comentário: mais 7 lugar(es) que citam ou tratam Jr 9, fora do teto.
+- Gregorius I, Moralia II, col. 0189C (cc 8054): frase «ascendit mors per fenestras» (v. 21)
+- Gregorius I, Moralia, col. 0605B (cc 21427): citação «Jer. IX, 4» (nota de Migne) (v. 3)
+- Gregorius I, Moralia, col. 1008B (cc 21427): citação «Jerem. IX, 5» (v. 4)
+- Gregorius I, Regula pastoralis, col. 0064D (cc 21435): citação «Jerem. IX, 5» (nota de Migne) (v. 4)
+- Gregorius I, Expositio in psalmos poenitentiales, col. 0608B (cc 8104): citação «Jerem. IX, 21» (v. 20)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0737B (cc 21445): citação «Hier. IX, 22» (nota de Migne) (v. 21)
+- Cyprianus Carthaginensis, Testimonia ad Quirinum [CSEL], col. 121 (cc 15040): frase «non glorietur sapiens in sapientia sua» (v. 23)
+- Cyprianus Carthaginensis, Epistolae 2, col. 0388A (cc 130): citação «Hier. IX, 10» (nota de Migne) (v. 9)
+- Cyprianus Carthaginensis, Testimonia ad Quirinum [CSEL], col. 121 (cc 15040): citação «Hier. 9,22» (v. 21)
+- Tertullianus, Adversus Marcionem, col. 0393B (cc 63): citação «Jerem. IX, 22» (nota de Migne) (v. 21)
+- Salvianus Massiliensis, De gubernatione Dei, col. 0138B (cc 7622): citação «Jerem. IX, 23» (nota de Migne) (v. 22)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0675B (cc 21450): citação «Jerem. IX, 23» (v. 22)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0311B (cc 21450): citação «Jerem. IX, 23» (v. 22)
+- Isidorus Hispalensis, De fide Catholica, col. 0512D (cc 8206): citação «Jerem. IX, 2» (v. 1)
+- Primasius Adrumetanensis, Commentaria in epistolas S. Pauli, col. 0507A (cc 7897): frase «non glorietur sapiens in sapientia sua» (v. 23)
+- Isidorus Hispalensis, De fide Catholica, col. 0519B (cc 8206): citação «Jerem. IX, 2» (nota de Migne) (v. 1)
+- Padres latinos e escritores antigos (vários): mais 20 lugar(es) que citam ou tratam Jr 9, fora do teto.
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0852B (cc 11258): frase «quis dabit capiti meo aquam» (v. 1)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0852B (cc 11258): citação «Jerem. IX, 1»
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0895D (cc 11258): citação «Jerem. IX, 21» (v. 20)
+- Gildas, De excidio Britanniae, col. 0361C (cc 7906): citação «Jer. IX, 1» (v. 14)
+- Petrus Damianus, Epistulae, col. 281 (cc 15523): frase «ascendit mors per fenestras» (v. 21)
+- Marulus Spalatensis, Marcus, De institutione bene vivendi per exempla sanctorum, col. None (cc 13242): texto do livro: «unusquisque se a proximo suo» (v. 3)
+- Auctor incertus, Breviarium, col. 0130C (cc 8228): frase «non glorietur sapiens in sapientia sua» (v. 23)
+- Ivo Carnotensis, Sermones, col. 0558B (cc 10744): citação «Jer. IX» (nota de Migne) (v. 14)
+- Gildas, De excidio Britanniae, col. 0361B (cc 7906): frase «quis dabit capiti meo aquam» (v. 1)
+- Autores latinos medievais (vários): mais 73 lugar(es) que citam ou tratam Jr 9, fora do teto.
+- Ennodius Ticinensis, Epistolae, col. 0031B (cc 7755): citação «Jerem. IX, 1» (v. 21)
+- Paulinus Nolanus, Carmina [CSEL], col. 322 (cc 14815): citação «Hier. 9,15» (v. 14)
+- Lucifer Calaritanus, Pro S. Athanasio, col. 0831A (cc 6935): citação «Jer. IX, 23» (v. 22) — fora da comunhão; não vai ao site
+- Lucifer Calaritanus, De sancto Athanasio [CSEL], col. 82 (cc 14926): frase «non glorietur sapiens in sapientia sua» (v. 23) — fora da comunhão; não vai ao site
+- Lucifer Calaritanus, Pro S. Athanasio, col. 0884B (cc 6935): citação «Jer. IX, 26» (v. 25) — fora da comunhão; não vai ao site
+- Lucifer Calaritanus, De sancto Athanasio [CSEL], col. 148 (cc 14926): citação «Hier. 9, 23» (v. 22) — fora da comunhão; não vai ao site

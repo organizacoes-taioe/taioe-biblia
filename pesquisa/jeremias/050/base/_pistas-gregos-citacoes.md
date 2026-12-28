@@ -1,0 +1,4 @@
+# Pistas (gregos-citacoes)
+
+- São Cirilo de Alexandria (c. 376–444): 2 trecho(s) que só encadeiam citações de Jr 50, sem explicar: Commentarius in Isaiam prophetam, ~col. 70.349 (cir-Commentarius-in-Isaiam-prophetam); Epistulae paschales sive Homiliae paschales (epist. 1-30), ~col. 77.661 (cyr-Epistulae-paschales-sive-Homiliae-paschales)
+- São João Damasceno (atribuído): Sacra parallela (florilégio): 3 trecho(s) que só encadeiam citações de Jr 50, sem explicar: Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1248 (dam-Sacra-parallela); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1248 (dam-Sacra-parallela-recensiones-secundum-alphabeti); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1549 (dam-Sacra-parallela-recensiones-secundum-alphabeti)

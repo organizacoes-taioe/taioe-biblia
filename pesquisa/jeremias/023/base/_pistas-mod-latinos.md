@@ -1,0 +1,51 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, De civitate Dei, col. 0592 (cc 21364): frase «suscitabo david germen justum» (v. 5)
+- Augustinus Hipponensis, Speculum de Scriptura sacra, col. 0937 (cc 7313): frase «verba mea sunt quasi ignis» (v. 29)
+- Augustinus Hipponensis, In Joannis evangelium tractatus CXXIV, col. 1667 (cc 7323): citação «Jerem. XXIII, 24» (nota de Migne) (v. 24)
+- Augustinus Hipponensis, Epistulae 185-270 [CSEL], col. 92 (cc 14954): frase «caelum et terram ego impleo» (v. 24)
+- Augustinus Hipponensis, Contra epistolam Parmeniani, col. 0096 (cc 7460): citação «Jerem. XXIII, 28» (v. 28)
+- Augustinus Hipponensis, Post collationem ad Donatistas, col. 0659 (cc 7467): citação «Jerem. XXIII, 28» (nota de Migne) (v. 28)
+- Santo Agostinho (354–430): mais 8 lugar(es) que citam ou tratam Jr 23, fora do teto.
+- Ambrosius Mediolanensis, De fide, col. 0668C (cc 21369): citação «Jerem. XXIII, 24» (v. 24)
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1204A (cc 6966): citação «Jerem. XXIII, 24» (nota de Migne) (v. 24)
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1480C (cc 6966): citação «Jerem. XXIII, 23» (v. 23)
+- Ambrosius Mediolanensis, De interpellatione Job et David, col. 0818B (cc 6955): citação «Jerem. XXIII, 24» (v. 24)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1102D (cc 6956): citação «Jerem. XXIII, 23» (v. 23)
+- Ambrosius Mediolanensis, De Spiritu Sancto, col. 0725A (cc 6967): citação «Jerem. XXIII, 24» (v. 24)
+- Hieronymus Stridonensis, Commentaria in Epistolam ad Ephesios, col. 0512B (cc 7186): citação «Jerem. XXIII, 30» (v. 30)
+- Hieronymus Stridonensis, Commentaria in Zachariam, col. 1445A (cc 7181): citação «Jer. XXIII, 28» (nota de Migne) (v. 28)
+- Hieronymus Stridonensis, Commentaria in Sophoniam, col. 1373A (cc 7180): citação «Jer. XXIII, 23» (v. 23)
+- Hieronymus Stridonensis, Epistolae, col. 0383 (cc 7132): citação «Jerem. 23»
+- Hieronymus Stridonensis, Dialogus contra Pelagianos, col. 0566A (cc 7158): citação «Jerem. XXIII, 23» (v. 23)
+- Hieronymus Stridonensis, Commentaria in Epistolam ad Galatas, col. 0386C (cc 7187): citação «Jerem. XXIII, 23» (v. 23)
+- São Jerônimo (c. 347–420), fora do comentário: mais 9 lugar(es) que citam ou tratam Jr 23, fora do teto.
+- Gregorius I, Commentarii in librum I Regum, col. 0215B (cc 21352): citação «Jerem. XXIII, 30» (nota de Migne) (v. 30)
+- Gregorius I, Commentarii in librum I Regum, col. 0320B (cc 21352): citação «Jerem. XXIII, 23» (v. 23)
+- Gregorius I, Moralia, col. 0565B (cc 21427): citação «Jer. XXIII, 24» (v. 24)
+- Gregorius I, Homiliae in Ezechielem, col. 0891B (cc 21412): citação «Jerem. XXIII, 16» (v. 16)
+- Cyprianus Carthaginensis, Epistolae 2, col. 0388A (cc 130): citação «Hier. XXIII, 28» (v. 28)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0761C (cc 21445): texto do livro: «celum et terram ego impleo» (v. 24)
+- Cyprianus Carthaginensis, Epistolae 2, col. 0336A (cc 130): citação «Hier. XXIII, 16» (nota de Migne) (v. 16)
+- Cyprianus Carthaginensis, Testimonia ad Quirinum [CSEL], col. 157 (cc 15040): frase «caelum et terram ego impleo» (v. 24)
+- Cyprianus Carthaginensis, De oratione dominica, col. 0521C (cc 125): citação «Hierem. XXIII, 23» (v. 23)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0682B (cc 21445): citação «Hier. XXIII, 20» (nota de Migne) (v. 20)
+- São Cipriano de Cartago (m. 258): mais 3 lugar(es) que citam ou tratam Jr 23, fora do teto.
+- Isidorus Hispalensis, De fide Catholica, col. 0506B (cc 8206): citação «Jerem. XXIII, 5» (nota de Migne) (v. 5)
+- Isidorus Hispalensis, De fide Catholica, col. 0466B (cc 8206): frase «suscitabo david germen justum» (v. 5)
+- Isidorus Hispalensis, De fide Catholica, col. 0508C (cc 8206): frase «suscitabo david germen justum» (v. 5)
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0986D (cc 21404): citação «Jer. XXIII, 23» (nota de Migne) (v. 23)
+- Fulgentius Ruspensis, Libri ad Monimum, col. 0185C (cc 7811): citação «Jer. XXIII, 24» (v. 24)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0728A (cc 21450): citação «Jer. XXIII, 5» (nota de Migne) (v. 5)
+- Padres latinos e escritores antigos (vários): mais 15 lugar(es) que citam ou tratam Jr 23, fora do teto.
+- Bernardus Claraevallensis, In nativitate Domini., col. 0115B (cc 11239): citação «Jerem. XXIII, 24» (v. 24)
+- Bernardus Claraevallensis, In dedicatione ecclesiae, col. 0522C (cc 11229): citação «Jerem. XXIII, 24» (v. 24)
+- Godefridus Admontensis, Homiliae dominicales, col. 0042C (cc 11042): citação «Jer. XXIII» (nota de Migne) (v. 5)
+- Gildas, De excidio Britanniae, col. 0377D (cc 7906): citação «Jer. XXIII, 1» (nota de Migne) (v. 1)
+- Symphosius Amalarius, De ecclesiasticis officiis, col. 1158A (cc 8847): frase «suscitabo david germen justum» (v. 5)
+- Paschasius Radbertus, Expositio in Matthaeum, col. 0049C (cc 9114): citação «Jer. XXIII, 5» (v. 5)
+- Petrus Damianus, Epistolae, col. 0240A (cc 10045): citação «Jer. XXIII» (v. 12)
+- Petrus Damianus, Epistolae, col. 0242D (cc 10045): citação «Jer. XXIII» (v. 19)
+- Autores latinos medievais (vários): mais 74 lugar(es) que citam ou tratam Jr 23, fora do teto.
+- Vigilius Tapsensis, Dialogus contra Arianos, col. 0173B (cc 7741): citação «Jerem. XXIII, 22» (v. 22) — fora da comunhão; não vai ao site
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0423B (cc 7736): citação «Jer. XXIII, 24» (nota de Migne) (v. 24) — fora da comunhão; não vai ao site

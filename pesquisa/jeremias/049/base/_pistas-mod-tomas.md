@@ -1,0 +1,5 @@
+# Pistas (mod-tomas)
+
+- Santo Tomás, Super Mt., cap. 18 l. 1: Jr 49,15 («…e contemnatis: parvitas enim cito facit ad contemptum. Ecce parvulum in gentibus dedi te, contemptibilem inter homines, Ier. XLIX, 15. Sed quaeritur de quibus pusillis hic loquitur. Dicendum de pusillis qui pusilli sunt reputatione hominum, se…») — https://www.corpusthomisticum.org/cml17.html
+- Santo Tomás, Super Psalmo 44 n. 4: Jr 49,19 («…prospere procede, et regna, in Psalmo Hieronymi habetur unum tantum, prospere ascende. In ascensu designatur processus: Jerem. 49: leo ascendit, et superbia Jordanis ad pulchritudinem robustam. Unde manifestum est quod haec pertinent ad qu…») — https://www.corpusthomisticum.org/cps41.html
+- Santo Tomás, Super Sent., lib. 4 d. 24 q. 3 a. 1 qc. 1 arg. 1: Jr 49,32 («…mminatur et dispersionem his qui sic attenduntur, ut patet Deuter. 32, 42: de captivitate nudati inimicorum capitis; et Hierem. 49, 32: dispergam in omnem ventum eos qui in comam attonsi sunt. Sed ministris Christi non debetur captivitas, sed l…») — https://www.corpusthomisticum.org/snp4024.html

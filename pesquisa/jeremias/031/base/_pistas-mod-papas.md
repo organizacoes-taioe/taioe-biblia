@@ -1,0 +1,23 @@
+# Pistas (mod-papas)
+
+- 18 marzo 1987 (Ger 31 ,31-34), só cita — https://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870318.html
+- 2 agosto 1989 (Ger 31, 33), só cita — https://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890802.html
+- 28 febbraio 1990 (Ger 31, 21-22), só cita — https://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900228.html
+- Veritatis Splendor (6 de agosto de 1993) (Jer 31, 31-33), só cita — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html
+- "Gaudete et exsultate": Exortação Apostólica sobre a chamada à santidade no mundo atual (19 de março de 2018) (Jer 31, 33), só cita — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html
+- Audiência Geral de 20 de junho de 2018 - Os Mandamentos 2 (Jr 31, 31-34 [nota]), só cita — https://www.vatican.va/content/francesco/pt/audiences/2018/documents/papa-francesco_20180620_udienza-generale.html
+- Evangelium Vitae (25 de março de 1995) (Jr 31, 31-34), só cita — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Dives in Misericordia (30 novembre 1980) (Ger 31, 20), só cita — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_30111980_dives-in-misericordia.html
+- Dives in Misericordia (30 novembre 1980) (Ger 31, 20), só cita — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_30111980_dives-in-misericordia.html
+- Lumen gentium (Ger 31,31-34), só cita — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Ier 31,31-34), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Udienza Generale del 4 gennaio 2017: La Speranza cristiana - 5. Rachele “piange i suoi figli”, ma...“c’è una speranza per la tua discendenza” (Ger 31) (Ger 31,15), só cita — https://www.vatican.va/content/francesco/it/audiences/2017/documents/papa-francesco_20170104_udienza-generale.html
+- Udienza Generale del 4 gennaio 2017: La Speranza cristiana - 5. Rachele “piange i suoi figli”, ma...“c’è una speranza per la tua discendenza” (Ger 31) (Ger 31,16-17), só cita — https://www.vatican.va/content/francesco/it/audiences/2017/documents/papa-francesco_20170104_udienza-generale.html
+- Celebrazione penitenziale (29 marzo 2019) (Ger 31,33), só cita — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190329_omelia-penitenza.html
+- V domenica di Pasqua – Celebrazione Eucaristica per l’Inizio del Ministero Petrino del Vescovo di Roma Leone XIV (18 maggio 2025) (Ger 31,10), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250518-inizio-pontificato.html
+- Celebrazione Eucaristica e insediamento sulla Cathedra Romana del Vescovo di Roma Leone XIV (25 maggio 2025) (Ger 31,33), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250525-possesso-cattedra-laterano.html
+- 9 agosto 1989 (Ger 31, 33) — https://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890809.html
+- 2 maggio 1990 (Ger 31, 3-4) — https://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900502.html
+- Dives in Misericordia (30 de novembro de 1980) (Jer 31,20) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_30111980_dives-in-misericordia.html
+- Lumen gentium (Jer. 31, 31-34) — cache/eclesiastico/modernos/papas/lumen.html
+- Viaggio Apostolico nel Principato di Monaco: Santa Messa nello Stadio Louis II (28 marzo 2026) (Ger 31,13) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260328-principato-dimonaco-messa.html

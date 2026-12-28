@@ -1,0 +1,28 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, De civitate Dei, col. 0657 (cc 21364): citação «Jerem. XXIX, 7» (v. 7)
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1659 (cc 21385): citação «Jerem. XXIX, 10» (v. 10)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 327 (cc 14951): citação «Hier. 29, 1» (v. 1)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 619 (cc 14951): citação «Hier. 29, 22» (v. 22)
+- Hieronymus Stridonensis, Commentaria in Amos, col. 1031B (cc 21345): citação «Jerem. XXIX» (v. 14)
+- Hieronymus Stridonensis, Commentaria in Danielem, col. 0580C (cc 21346): citação «Jerem. XXIX»
+- Hieronymus Stridonensis, Commentaria in Danielem, col. 0583A (cc 21346): citação «Jerem. XXIX»
+- Gregorius I, Moralia, col. 0878A (cc 21427): citação «Jerem. XXIX, 23» (v. 23)
+- Beda, Allegorica expositio in Esdram et Nehemiam, col. 0810A (cc 8457): texto do livro: «dominus exercituum deus isrel omni» (v. 10)
+- Rufinus episcopus, De bono pacis, col. 1614D (cc 10381): texto do livro: «querite pacem ciuitatis ad quam» (v. 7)
+- Beda, De ratione temporum, col. 0535C (cc 8446): texto do livro: «transduxerat nabuchodonosor de hierusalem in» (v. 10)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0869B (cc 21450): citação «Jerem. XXIX, 10» (nota de Migne) (v. 10)
+- Isidorus Hispalensis, Sententiae, col. 0653A (cc 8218): citação «Jerem. XXIX, 23» (nota de Migne) (v. 23)
+- Bernardus Claraevallensis, In Epiphania Domini, col. 0142C (cc 11219): citação «Jerem. XXIX, 11» (nota de Migne) (v. 11)
+- Bernardus Claraevallensis, In navitate B. V. Mariae, col. 0443C (cc 11242): citação «Jerem. XXIX, 11» (nota de Migne) (v. 11)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0791B (cc 11258): citação «Jerem. XXIX, 11» (v. 11)
+- Bernardus Claraevallensis, In festo Pentecostes, col. 0326D (cc 11232): citação «Jerem. XXIX, 11» (v. 11)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 1186D (cc 11258): frase «cogitationes pacis, et non afflictionis» (v. 11)
+- Bernardus Claraevallensis, Epistolae, col. 0563A (cc 21392): frase «cogitationes pacis, et non afflictionis» (v. 11)
+- Herveus Burgidolensis, Commentaria in epistolas Pauli, col. 1414A (cc 11182): citação «Jer. XXIX» (v. 7)
+- Auctor incertus, Breviarium, col. 0209C (cc 8228): frase «cogitationes pacis, et non afflictionis» (v. 11)
+- Rabanus Maurus, Commentaria in Paralipomena, col. 0535B (cc 8903): citação «Jerem. XXIX» (v. 10)
+- Petrus Damianus, Epistolae, col. 0343B (cc 10045): citação «Jer. XXIX» (v. 19)
+- Petrus Comestor, Historia scholastica, col. 1423B (cc 11575): citação «Jer. XXIX» (v. 17)
+- Thomas Cisterciensis, Commentaria in Cantica canticorum, col. 0351 (cc 11703): frase «cogitationes pacis et non afflictionis» (v. 11)
+- Autores latinos medievais (vários): mais 26 lugar(es) que citam ou tratam Jr 29, fora do teto.

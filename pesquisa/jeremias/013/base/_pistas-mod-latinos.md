@@ -1,0 +1,25 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Opus imperfectum contra secundam responsionem Juliani, col. 1361 (cc 7495): citação «Jerem. XIII, 23» (v. 23)
+- Augustinus Hipponensis, Epistulae 185-270 [CSEL], col. 509 (cc 14954): citação «Hier. 13, 17» (v. 17)
+- Ambrosius Mediolanensis, De Abraham, col. 0474C (cc 6947): citação «Jerem. XIII, 25» (v. 25)
+- Ambrosius Mediolanensis, Hexaemeron, col. 0247B (cc 6958): citação «Hier. XIII, 23» (v. 23)
+- Ambrosius Mediolanensis, Hexameron [CSEL], col. 212 (cc 14987): citação «Hier. 13, 23» (v. 23)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0155D (cc 7170): citação «Jerem. XIII, 16» (v. 16)
+- Hieronymus Stridonensis, Commentaria in Sophoniam, col. 1368A (cc 7180): citação «Jer. XIII, 23» (v. 23)
+- Hieronymus Stridonensis, Commentarius in Ecclesiasten, col. 1034C (cc 7151): citação «Jerem. XIII, 1» (nota de Migne) (v. 1)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 460 (cc 14951): citação «Hier. 13, 23» (v. 23)
+- Hieronymus Stridonensis, Commentaria in Osee, col. 0818C (cc 21350): citação «Jerem. XIII» (nota de Migne) (v. 7)
+- Hieronymus Stridonensis, Dialogus contra Pelagianos, col. 0565C (cc 7158): citação «Jerem. XIII, 23» (v. 23)
+- São Jerônimo (c. 347–420), fora do comentário: mais 5 lugar(es) que citam ou tratam Jr 13, fora do teto.
+- Isidorus Hispalensis, De fide Catholica, col. 0477B (cc 8206): citação «Jerem, XIII, 23» (v. 23)
+- Beda, Allegorica expositio in Parabolas Salomonis, col. 1013D (cc 8458): citação «Jerem. XIII» (v. 11)
+- Isidorus Hispalensis, De fide Catholica, col. 0519A (cc 8206): citação «Jerem. XIII, 19» (v. 19)
+- Rufinus Aquileiensis, De benedictionibus patriarcharum, col. 0306A (cc 21363): citação «Jer. 13»
+- Petrus Damianus, Contra intemperantes clericos, col. 0411C (cc 10071): citação «Jer. XIII» (nota de Migne) (v. 27)
+- Petrus Damianus, Epistolae, col. 0244B (cc 10045): citação «Jer. XIII» (v. 25)
+- Petrus Damianus, Collectanea in Vetus Testamentum, col. 1163B (cc 10066): citação «Jer. XIII» (v. 4)
+- Petrus Cantor, Verbum abbreviatum, col. 0356A (cc 11698): citação «Jerem., cap. XIII» (v. 23)
+- Petrus Damianus, Epistulae, col. 281 (cc 15523): texto do livro: «oblita es mei et confisa» (v. 27)
+- Petrus Damianus, Contra intemperantes clericos, col. 0394C (cc 10071): citação «Jer. XIII» (v. 4)
+- Autores latinos medievais (vários): mais 28 lugar(es) que citam ou tratam Jr 13, fora do teto.

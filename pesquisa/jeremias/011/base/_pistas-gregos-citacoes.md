@@ -1,0 +1,6 @@
+# Pistas (gregos-citacoes)
+
+- São Cirilo de Alexandria (c. 376–444): mais 6 passagem(ns) que citam Jr 11, fora do teto de 8: Commentarius in Isaiam prophetam, ~col. 70.916 da PG; arquivo cir-Commentarius-in-Isaiam-prophetam; Commentarius in xii prophetas minores, ~col. ? da PG; arquivo cir-Commentarius-in-xii-prophetas-minores; De adoratione et cultu in spiritu et veritate, ~col. 68.1113 da PG; arquivo cirilo-deadoratione; De adoratione et cultu in spiritu et veritate, ~col. 68.197 da PG; arquivo cirilo-deadoratione; De adoratione et cultu in spiritu et veritate, ~col. 68.780 da PG; arquivo cirilo-deadoratione
+- Santo Atanásio de Alexandria (c. 296–373; há obras atribuídas): 1 trecho(s) que só encadeiam citações de Jr 11, sem explicar: De incarnatione verbi, ~col. ? (ath-De-incarnatione-verbi)
+- Santo Epifânio de Salamina (c. 315–403): 1 trecho(s) que só encadeiam citações de Jr 11, sem explicar: Testimonia ex divinis et sacris scripturis, ~col. ? (epif-Testimonia-ex-divinis-et-sacris-scripturis)
+- São Cirilo de Alexandria (c. 376–444): 2 trecho(s) que só encadeiam citações de Jr 11, sem explicar: Commentarius in Isaiam prophetam, ~col. 70.285 (cir-Commentarius-in-Isaiam-prophetam); De adoratione et cultu in spiritu et veritate, ~col. 68.813 (cirilo-deadoratione)
