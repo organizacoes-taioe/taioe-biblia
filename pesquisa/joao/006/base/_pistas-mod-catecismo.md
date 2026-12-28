@@ -1,0 +1,23 @@
+# Pistas (mod-catecismo)
+
+- Trento, sess. XIII (Eucaristia) e XXI, cap. 1: Jo 6 (números de sessão e capítulo de memória: conferir; texto não cortado)
+- Catecismo n.º 117 cita Jo 6, 27. — https://www.vatican.va/archive/cathechism_po/index_new/p2s2cap1_1210-1419_po.html
+- Catecismo n.º 117 cita Jo 6, 54.58. — https://www.vatican.va/archive/cathechism_po/index_new/p2s2cap1_1420-1532_po.html
+- Catecismo n.º 151 cita Jo 6, 46 — https://www.vatican.va/archive/cathechism_po/index_new/p1s1c3_142-184_po.html
+- Catecismo n.º 172 cita Jo 6, 13 — https://www.vatican.va/archive/cathechism_po/index_new/p2s2cap1_1210-1419_po.html
+- Catecismo n.º 297 cita Jo 6, 5-15. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 325 cita Jo 6, 15. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 408 cita Jo 6, 44. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 558 cita Jo 6, 39-40. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 566 cita Jo 6, 54. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 698 cita Jo 6, 27 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 787 cita Jo 6, 56 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 1001 cita Jo 6, 39-40.44.54 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 1094 cita Jo 6, 48 — https://www.vatican.va/archive/cathechism_po/index_new/p2s1cap1_1076-1134_po.html
+- Catecismo n.º 1336 cita Jo 6, 60 — https://www.vatican.va/archive/cathechism_po/index_new/p2s2cap1_1210-1419_po.html
+- Catecismo n.º 1355 cita Jo 6, 51 — https://www.vatican.va/archive/cathechism_po/index_new/p2s2cap1_1210-1419_po.html
+- Catecismo n.º 1384 cita Jo 6, 53 — https://www.vatican.va/archive/cathechism_po/index_new/p2s2cap1_1210-1419_po.html
+- Catecismo n.º 1391 cita Jo 6, 56 — https://www.vatican.va/archive/cathechism_po/index_new/p2s2cap1_1210-1419_po.html
+- Catecismo n.º 1406 cita Jo 6, 51.54.56 — https://www.vatican.va/archive/cathechism_po/index_new/p2s2cap1_1210-1419_po.html
+- Catecismo n.º 1524 cita Jo 6, 54 — https://www.vatican.va/archive/cathechism_po/index_new/p2s2cap1_1420-1532_po.html
+- Catecismo n.º 2766 cita Jo 6, 63 — https://www.vatican.va/archive/cathechism_po/index_new/p4s2_2759-2865_po.html

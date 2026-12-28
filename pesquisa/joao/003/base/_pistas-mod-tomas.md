@@ -1,0 +1,9 @@
+# Pistas (mod-tomas)
+
+- Santo Tomás, De veritate, q. 29 a. 3 co.: Jo 3,34 («…9 a. 3 co. Respondeo. Dicendum, quod quaestio introducitur occasione illorum verborum quae habentur Ioann. III, 34: non ad mensuram dat Deus spiritum; et ideo horum verborum intellectum accipere oportet, ad veritat…») — https://www.corpusthomisticum.org/qdv27.html
+- Santo Tomás, De veritate, q. 29 a. 3 arg. 1: Jo 3,34 («…. Sed gratia Christi non est mensurata, quia spiritus datus est Christo non ad mensuram, ut dicitur Ioan. III, 34. Ergo gratia Christi est infinita.…») — https://www.corpusthomisticum.org/qdv27.html
+- Santo Tomás, III q. 44 a. 3 co.: Jo 3,? («…nata. Christus autem ad hoc in mundum venerat et docebat, ut homines salvos faceret, secundum illud Ioan. III, non enim misit Deus filium suum in mundum ut iudicet mundum, sed ut salvetur mundus per ipsum. Et …») — https://www.corpusthomisticum.org/sth4040.html
+- Santo Tomás, III q. 66 a. 9 co.: Jo 3,? («…egeneratio, prout scilicet aliquis moritur veteri vitae, et incipit novam vitam agere. Unde dicitur Ioan. III, nisi quis renatus fuerit ex aqua et spiritu sancto, non potest videre regnum Dei. Unius autem non …») — https://www.corpusthomisticum.org/sth4066.html
+- Santo Tomás, III q. 5 a. 2 ad 1: Jo 3,? («…rit; sed quia in infimis novo modo esse coepit, scilicet secundum naturam assumptam; secundum illud Ioan. III, nemo ascendit in caelum nisi qui descendit de caelo, filius hominis, qui est in caelo. Alio modo, …») — https://www.corpusthomisticum.org/sth4002.html
+- Santo Tomás, III q. 55 a. 6 co.: Jo 3,? («… piscibus capiendis; et ulterius per hoc quod, eis videntibus, ascendit in caelum; quia, ut dicitur Ioan. III, nemo ascendit in caelum nisi qui descendit de caelo, filius hominis, qui est in caelo. Gloriam eti…») — https://www.corpusthomisticum.org/sth4053.html
+- Santo Tomás: mais 50 lugar(es) citam Jo 3,?.

@@ -1,0 +1,29 @@
+# Pistas (mod-catecismo)
+
+- Trento, sess. XIV (Penitência), cap. 1 e cân. 3: Jo 20,22-23 (números de sessão e capítulo de memória: conferir; texto não cortado)
+- Catecismo n.º 190 cita Jo 20, 7. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 228 cita Jo 20, 22 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 443 cita Jo 20, 17 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 448 cita Jo 20, 28 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 514 cita Jo 20, 31 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 547 cita Jo 20, 8. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 548 cita Jo 20, 5-7. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 552 cita Jo 20, 11-18. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 559 cita Jo 20, 19. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 563 cita Jo 20, 24-27. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 564 cita Jo 20, 27. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 567 cita Jo 20, 20.27. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 568 cita Jo 20, 14.19-26 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 569 cita Jo 20, 17. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 570 cita Jo 20, 14-15. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 571 cita Jo 20, 14.16 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 584 cita Jo 20, 17. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 588 cita Jo 20, 19.26. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 591 cita Jo 20, 14-15 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 640 cita Jo 20, 2 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 660 cita Jo 20, 17 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 730 cita Jo 20, 21 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 858 cita Jo 20, 21 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 976 cita Jo 20, 22-23 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 1485 cita Jo 20, 22-23 — https://www.vatican.va/archive/cathechism_po/index_new/p2s2cap1_1420-1532_po.html
+- Catecismo cita Jo 20, 22. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html

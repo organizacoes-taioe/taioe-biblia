@@ -1,0 +1,22 @@
+# Liturgia: onde Lc 7 é lido
+- Autor: Liturgia da Igreja
+- Obra: Lecionário da Missa (1981) e Ofício das Leituras
+- Passagem: Lc 7: 10 indicação(ões)
+- Edição: tabelas de Felix Just, S.J.
+- Fonte: https://catholic-resources.org/Lectionary/ (tabelas em cache)
+- Cobre: indicações de uso (domingos e férias; o texto é o do próprio Evangelho)
+- Oriental: não
+- Língua: en
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/lc-mod-igreja.py
+- Uso: só base litúrgica
+
+- Lecionário (Index-Sundays.htm): 87-C | 9th Sunday in Ordinary Time: Luke 7:1-10
+- Lecionário (Index-Sundays.htm): 90-C | 10th Sunday in Ordinary Time: Luke 7:11-17
+- Lecionário (Index-Sundays.htm): 668 | Nov 2: Commemoration of All Souls (Option 4): Luke 7:11-17
+- Lecionário (Index-Sundays.htm): 93-C | 11th Sunday in Ordinary Time: Luke 7:36—8:3 or 7:36-50
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 24, Mon | 1+2 | 443: Luke 7:1-10
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 24, Tues | 1+2 | 444: Luke 7:11-17
+- Lecionário (Index-Weekdays.htm): Advent, Week 3, Wed | 1+2 | 189: Luke 7:18b-23
+- Lecionário (Index-Weekdays.htm): Advent, Week 3, Thurs | 1+2 | 190: Luke 7:24-30
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 24, Wed | 1+2 | 445: Luke 7:31-35
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 24, Thurs | 1+2 | 446: Luke 7:36-50

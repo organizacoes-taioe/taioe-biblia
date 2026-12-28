@@ -1,0 +1,37 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Sermones 2, col. 1144A (cc 7513): «Joan. cap. II» (v. 1)
+- Augustinus Hipponensis, Epistolae, col. 0212 (cc 7300): «Joan. II, 4» (v. 4)
+- Augustinus Hipponensis, De doctrina Christiana, col. 0049 (cc 7305): «Joan. II, 20» (v. 20)
+- Santo Agostinho (354–430): mais 6 lugar(es) que citam ou tratam Jo 2, fora do teto.
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1437A (cc 6966): «Joan. II, 3» (v. 3)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1152B (cc 6956): «Joan. II, 19 (nota de Migne)» (v. 19)
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1233A (cc 6966): «Joan. II, 19» (v. 19)
+- Santo Ambrósio (c. 340–397): mais 18 lugar(es) que citam ou tratam Jo 2, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Danielem, col. 0543B (cc 21346): «Joan. II, 20» (v. 20)
+- Hieronymus Stridonensis, Commentaria in Danielem, col. 0548B (cc 21346): «Joan. II (nota de Migne)» (v. 20)
+- Hieronymus Stridonensis, Epistolae, col. 0989 (cc 7132): «Joan. 2. 4 (nota de Migne)» (v. 4)
+- São Jerônimo (c. 347–420), fora do comentário: mais 17 lugar(es) que citam ou tratam Jo 2, fora do teto.
+- Gregorius I, Epistolae, col. 1097C (cc 8064): «Joan. II, 4» (v. 4)
+- Gregorius I, Epistolae, col. 1097D (cc 8064): «Joan. II, 4 (nota de Migne)» (v. 4)
+- Gregorius I, Homiliae in Ezechielem, col. 0804C (cc 21412): «Joan. II, 15 (nota de Migne)» (v. 15)
+- Hilarius Pictaviensis, De Trinitate, col. 0078A (cc 6871): «Joan. II, 9» (v. 9)
+- Hilarius Pictaviensis, De Trinitate, col. 0184A (cc 6871): «Joan. II (nota de Migne)» (v. 10)
+- Hilarius Pictaviensis, De Trinitate, col. 0390A (cc 6871): «Joan. II, 19» (v. 19)
+- Santo Hilário de Poitiers (c. 310–367): mais 3 lugar(es) que citam ou tratam Jo 2, fora do teto.
+- Leo I, Epistolae, col. 0690A (cc 7630): «Joan. II, 19» (v. 19)
+- Leo I, Sermones, col. 0293A (cc 7631): «Joan. II, 9» (v. 9)
+- Leo I, Epistolae, col. 0585 (cc 7630): «Joannem II»
+- São Leão Magno (m. 461): mais 2 lugar(es) que citam ou tratam Jo 2, fora do teto.
+- Cyprianus Carthaginensis, Epistolae 2, col. 0383A (cc 130): «Joan. II, 7» (v. 7)
+- Tertullianus, De patientia, col. 1270C (cc 48): «Joh, II»
+- Tertullianus, Adversus Marcionem, col. 0331C (cc 63): «Joan. II, 4» (v. 4)
+- Tertullianus, Adversus Praxeam, col. 0180A (cc 64): «Joan. II, 50 (nota de Migne)» (v. 50)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0680B (cc 11257): «Joan. II, 6» (v. 6)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0743B (cc 11257): «Joan. II, 7» (v. 7)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0999A (cc 11258): «Joan. II, 17 (nota de Migne)» (v. 17)
+- São Bernardo de Claraval (1090–1153): mais 9 lugar(es) que citam ou tratam Jo 2, fora do teto.
+- Gaudentius Brixiensis, Sermones, col. 0908A (cc 7088): «Joan. II» (v. 10)
+- Fulgentius Ruspensis, Libri ad Trasimundum, col. 0281C (cc 7812): «Joan. II, 18» (v. 18)
+- Beda, De schematibus et tropis sacrae Scripturae, col. 0184A (cc 8447): «Joan. II» (v. 20)
+- Outros Padres latinos (vários): mais 45 lugar(es) que citam ou tratam Jo 2, fora do teto.

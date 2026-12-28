@@ -1,0 +1,33 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Sermones de Sanctis, col. 1427 (cc 7333): «Marc. XIV, 58» (v. 58)
+- Augustinus Hipponensis, Collatio cum Maximino episcopo Arianorum, col. 0736 (cc 7431): «Marc. XIV, 36» (v. 36)
+- Augustinus Hipponensis, Epistulae 185-270 [CSEL], col. 39 (cc 14954): «Marc. 14, 66» (v. 66)
+- Santo Agostinho (354–430): mais 2 lugar(es) que citam ou tratam Mc 14, fora do teto.
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1069C (cc 6956): «Marc. XIV, 5» (v. 5)
+- Ambrosius Mediolanensis, De Joseph Patriarcha, col. 0646D (cc 21359): «Marc. XIV, 5 (nota de Migne)» (v. 5)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1064C (cc 6956): «Marc. XIV, 37» (v. 37)
+- Santo Ambrósio (c. 340–397): mais 4 lugar(es) que citam ou tratam Mc 14, fora do teto.
+- Hieronymus Stridonensis, Epistolae, col. 0986 (cc 7132): «Marc. 14. 22 (nota de Migne)» (v. 22)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0410A (cc 21347): «Marc. XIV (nota de Migne)» (v. 12)
+- Hieronymus Stridonensis, Commentaria in Epistolam ad Ephesios, col. 0528B (cc 7186): «Marc. XIV» (v. 68)
+- São Jerônimo (c. 347–420), fora do comentário: mais 6 lugar(es) que citam ou tratam Mc 14, fora do teto.
+- Gregorius I, Moralia II, col. 0142C (cc 8054): «Marc. XIV, 38 (nota de Migne)» (v. 38)
+- Gregorius I, Expositio in psalmos poenitentiales, col. 0576B (cc 8104): «Marc. XIV, 59» (v. 59)
+- Gregorius I, Commentarii in librum I Regum, col. 0437B (cc 21352): «Marc. XIV» (v. 13)
+- Hilarius Pictaviensis, De Trinitate, col. 0338C (cc 6871): «Marc. XIV, 36» (v. 36)
+- Hilarius Pictaviensis, Commentarius in psalmos XV XXXI XLI, col. 0905A (cc 6864): «Marc. XIV, 34 (nota de Migne)» (v. 34)
+- Hilarius Pictaviensis, De Trinitate, col. 0196C (cc 6871): «Marc., XIV, 61» (v. 61)
+- Santo Hilário de Poitiers (c. 310–367): mais 2 lugar(es) que citam ou tratam Mc 14, fora do teto.
+- Leo I, Sermones, col. 0315C (cc 7631): «Marc. XIV, 47» (v. 47)
+- Cyprianus Carthaginensis, De oratione dominica, col. 0537B (cc 125): «Marc. XIV, 38 (nota de Migne)» (v. 38)
+- Tertullianus, De baptismo, col. 1222A (cc 44): «Marc., XIV, 13» (v. 13)
+- Tertullianus, De praescriptionibus adversus haereticos, col. 0042A (cc 73): «Marc., XIV, 21 (nota de Migne)» (v. 21)
+- Bernardus Claraevallensis, In psalmum Qui habitat, col. 0195D (cc 11246): «Marc. XIV, 38» (v. 38)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0678B (cc 11257): «Marc. XIV, 38 (nota de Migne)» (v. 38)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0965D (cc 11258): «Marc. XIV, 21» (v. 21)
+- São Bernardo de Claraval (1090–1153): mais 3 lugar(es) que citam ou tratam Mc 14, fora do teto.
+- Beda, Allegorica expositio in Cantica canticorum, col. 1096D (cc 8455): «Marc. XIV» (v. 3)
+- Fulgentius Ruspensis, Epistolae, col. 0429C (cc 7809): «Marc. XIV, 35» (v. 35)
+- Beda, De tabernaculo et vestibus sacerdotum, col. 0439B (cc 8463): «Marc. XIV (nota de Migne)» (v. 49)
+- Outros Padres latinos (vários): mais 4 lugar(es) que citam ou tratam Mc 14, fora do teto.

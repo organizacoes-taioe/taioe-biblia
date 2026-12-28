@@ -1,0 +1,32 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Sermones de Scripturis, col. 0416 (cc 7334): «Luc. VIII, 43 (nota de Migne)» (v. 43)
+- Augustinus Hipponensis, In Epistolam Joannis ad Parthos tractatus X, col. 2024 (cc 7322): «Luc. VIII, 32» (v. 32)
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0490 (cc 7329): «Luc. VIII, 13» (v. 13)
+- Santo Agostinho (354–430): mais 11 lugar(es) que citam ou tratam Lc 8, fora do teto.
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 0971C (cc 6956): «Luc. VIII, 5» (v. 5)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1069A (cc 6956): «Luc. VIII, 8 (nota de Migne)» (v. 8)
+- Ambrosius Mediolanensis, De Elia et jejunio, col. 0724B (cc 21358): «Luc. VIII, 28 (nota de Migne)» (v. 28)
+- Santo Ambrósio (c. 340–397): mais 21 lugar(es) que citam ou tratam Lc 8, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0386B (cc 21347): «Luc. VIII, 8 (nota de Migne)» (v. 8)
+- Hieronymus Stridonensis, Commentarius in Ecclesiasten, col. 1069A (cc 7151): «Luc. VIII (nota de Migne)» (v. 43)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0305B (cc 7170): «Luc. VIII, 17 (nota de Migne)» (v. 17)
+- São Jerônimo (c. 347–420), fora do comentário: mais 31 lugar(es) que citam ou tratam Lc 8, fora do teto.
+- Gregorius I, Moralia, col. 0618A (cc 21427): «Luc. VIII, 44 (nota de Migne)» (v. 44)
+- Gregorius I, Commentarii in librum I Regum, col. 0353D (cc 21352): «Luc. VIII, 15» (v. 15)
+- Gregorius I, Moralia II, col. 0095D (cc 8054): «Luc. VIII, 5 (nota de Migne)» (v. 5)
+- São Gregório Magno (c. 540–604): mais 11 lugar(es) que citam ou tratam Lc 8, fora do teto.
+- Hilarius Pictaviensis, De Trinitate, col. 0196B (cc 6871): «Luc., VIII, 28» (v. 28)
+- Leo I, Epistolae, col. 0769B (cc 7630): «Luc. VIII, 24 (nota de Migne)» (v. 24)
+- Tertullianus, Adversus Marcionem, col. 0406A (cc 63): «Luc, VIII» (v. 23)
+- Tertullianus, De poenitentia, col. 1236B (cc 49): «Luc, VIII. 17» (v. 17)
+- Tertullianus, Adversus Marcionem, col. 0403C (cc 63): «Luc. VIII (nota de Migne)» (v. 3)
+- Tertuliano (c. 160–c. 225): mais 2 lugar(es) que citam ou tratam Lc 8, fora do teto.
+- Bernardus Claraevallensis, De moribus et officio episcoporum, col. 0819D (cc 11200): «Luc. VIII, 13» (v. 13)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0548C (cc 11257): «Luc. VIII, 13 (nota de Migne)» (v. 13)
+- Bernardus Claraevallensis, Epistolae, col. 0244C (cc 21392): «Luc. VIII, 8» (v. 8)
+- São Bernardo de Claraval (1090–1153): mais 2 lugar(es) que citam ou tratam Lc 8, fora do teto.
+- Beda, Allegorica expositio in Parabolas Salomonis, col. 1033D (cc 8458): «Luc. VIII» (v. 13)
+- Eucherius Lugdunensis, Formulae spiritalis intelligentiae, col. 0747A (cc 7549): «Luc. VIII, 6 (nota de Migne)» (v. 6)
+- Maximus Taurinensis, Homiliae, col. 0424D (cc 7652): «Luc. VIII (nota de Migne)» (v. 7)
+- Outros Padres latinos (vários): mais 12 lugar(es) que citam ou tratam Lc 8, fora do teto.

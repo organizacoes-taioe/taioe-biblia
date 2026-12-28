@@ -1,0 +1,32 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Sermones de tempore, col. 1240 (cc 7335): «Luc. XIII, 29 (nota de Migne)» (v. 29)
+- Augustinus Hipponensis, Contra Julianum, col. 0859 (cc 7470): «Luc. XIII, 32» (v. 32)
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0570 (cc 7329): «Luc. XIII, 8» (v. 8)
+- Santo Agostinho (354–430): mais 9 lugar(es) que citam ou tratam Lc 13, fora do teto.
+- Ambrosius Mediolanensis, De Jacob et vita beata, col. 0599B (cc 6950): «Luc. XIII, 7» (v. 7)
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1333B (cc 6966): «Luc. XIII, 32 (nota de Migne)» (v. 32)
+- Ambrosius Mediolanensis, De poenitentia, col. 0491A (cc 6975): «Luc. XIII, 21» (v. 21)
+- Santo Ambrósio (c. 340–397): mais 15 lugar(es) que citam ou tratam Lc 13, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0049C (cc 7170): «Luc. XIII (nota de Migne)» (v. 16)
+- Hieronymus Stridonensis, Commentaria in Joelem, col. 0978C (cc 7177): «Luc. XIII, 33 (nota de Migne)» (v. 33)
+- Hieronymus Stridonensis, Commentaria in Michaeam, col. 1167D (cc 21349): «Luc. XIII, 16» (v. 16)
+- São Jerônimo (c. 347–420), fora do comentário: mais 30 lugar(es) que citam ou tratam Lc 13, fora do teto.
+- Gregorius I, Moralia, col. 0557D (cc 21427): «Luc. XIII, 27» (v. 27)
+- Gregorius I, Epistolae, col. 1141A (cc 8064): «Luc. XIII, 27» (v. 27)
+- Gregorius I, Regula pastoralis, col. 0014C (cc 21435): «Luc. XIII, 27» (v. 27)
+- São Gregório Magno (c. 540–604): mais 4 lugar(es) que citam ou tratam Lc 13, fora do teto.
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0406C (cc 21450): «Luc. XIII, 32» (v. 32)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0447B (cc 21450): «Luc. XIII, 16 (nota de Migne)» (v. 16)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0557D (cc 21450): «Luc. XIII, 16» (v. 16)
+- Santo Hilário de Poitiers (c. 310–367): mais 1 lugar(es) que citam ou tratam Lc 13, fora do teto.
+- Cyprianus Carthaginensis, Epistolae 2, col. 0299B (cc 130): «Luc. XIII, 10» (v. 10)
+- Tertullianus, De pudicitia, col. 0999C (cc 74): «Luc. XIII, 29» (v. 29)
+- Bernardus Claraevallensis, Epistolae, col. 0521C (cc 21392): «Luc. XIII, 7» (v. 7)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 1165C (cc 11258): «Luc. XIII, 35 (nota de Migne)» (v. 35)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0615C (cc 11257): «Luc. XIII, 27 (nota de Migne)» (v. 27)
+- São Bernardo de Claraval (1090–1153): mais 1 lugar(es) que citam ou tratam Lc 13, fora do teto.
+- Maximus Taurinensis, Homiliae, col. 0511C (cc 7652): «Luc. XIII (nota de Migne)» (v. 21)
+- Beda, Expositio super Acta Apostolorum, col. 0966B (cc 8468): «Luc. XIII (nota de Migne)» (v. 32)
+- Beda, Allegorica expositio in Cantica canticorum, col. 1174B (cc 8455): «Luc. XIII» (v. 19)
+- Outros Padres latinos (vários): mais 13 lugar(es) que citam ou tratam Lc 13, fora do teto.

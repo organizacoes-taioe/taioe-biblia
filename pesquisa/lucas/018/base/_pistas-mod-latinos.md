@@ -1,0 +1,36 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Sermones de diversis, col. 1535 (cc 7342): «Luc. XVIII, 10 (nota de Migne)» (v. 10)
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1203 (cc 21385): «Luc. XVIII, 10» (v. 10)
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0831 (cc 7329): «Luc. XVIII, 13 (nota de Migne)» (v. 13)
+- Santo Agostinho (354–430): mais 24 lugar(es) que citam ou tratam Lc 18, fora do teto.
+- Ambrosius Mediolanensis, De Cain et Abel, col. 0333D (cc 6948): «Luc. XVIII, 13» (v. 13)
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1297C (cc 6966): «Luc. XVIII, 18 (nota de Migne)» (v. 18)
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1236A (cc 6966): «Luc., XVIII, 10» (v. 10)
+- Santo Ambrósio (c. 340–397): mais 7 lugar(es) que citam ou tratam Lc 18, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Amos, col. 1051D (cc 21345): «Luc. XVIII, 11 (nota de Migne)» (v. 11)
+- Hieronymus Stridonensis, Dialogus contra Pelagianos, col. 0552A (cc 7158): «Luc. XVIII, 1» (v. 1)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0172C (cc 21347): «Luc. XVIII, 12» (v. 12)
+- São Jerônimo (c. 347–420), fora do comentário: mais 24 lugar(es) que citam ou tratam Lc 18, fora do teto.
+- Gregorius I, Homiliae in Ezechielem, col. 0842C (cc 21412): «Luc. XVIII, 11» (v. 11)
+- Gregorius I, Moralia II, col. 0119A (cc 8054): «Luc. XVIII, 12 (nota de Migne)» (v. 12)
+- Gregorius I, Moralia, col. 1002D (cc 21427): «Luc. XVIII, 12» (v. 12)
+- São Gregório Magno (c. 540–604): mais 11 lugar(es) que citam ou tratam Lc 18, fora do teto.
+- Hilarius Pictaviensis, De Trinitate, col. 0042D (cc 6871): «Luc. XVIII, 19» (v. 19)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0304B (cc 21450): «Luc. XVIII, 8» (v. 8)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0305B (cc 21450): «Luc. XVIII, 11» (v. 11)
+- Santo Hilário de Poitiers (c. 310–367): mais 3 lugar(es) que citam ou tratam Lc 18, fora do teto.
+- Cyprianus Carthaginensis, Epistola de exhortatione martyrii, col. 0674B (cc 129): «Luc. XVIII, 29 (nota de Migne)» (v. 29)
+- Cyprianus Carthaginensis, De unitate ecclesiae, col. 0518C (cc 127): «Luc. XVIII» (v. 8)
+- Cyprianus Carthaginensis, Epistolae de baptismate haereticorum, col. 1134A (cc 96): «Luc. XVIII, 3» (v. 3)
+- São Cipriano de Cartago (m. 258): mais 2 lugar(es) que citam ou tratam Lc 18, fora do teto.
+- Tertullianus, Adversus Marcionem, col. 0449B (cc 63): «Luc. XVIII» (v. 14)
+- Tertullianus, De praescriptionibus adversus haereticos, col. 0027A (cc 73): «Luc., XVIII, 42» (v. 42)
+- Bernardus Claraevallensis, In Quadragesima, col. 0177B (cc 11221): «Luc. XVIII, 11 (nota de Migne)» (v. 11)
+- Bernardus Claraevallensis, Apologia ad Guillelmum, col. 0905C (cc 11189): «Luc. XVIII, 21 (nota de Migne)» (v. 21)
+- Bernardus Claraevallensis, De gradibus humilitatis et superbiae, col. 0970D (cc 11197): «Luc. XVIII, 35» (v. 35)
+- São Bernardo de Claraval (1090–1153): mais 10 lugar(es) que citam ou tratam Lc 18, fora do teto.
+- Fulgentius Ruspensis, Epistolae, col. 0335B (cc 7809): «Luc. XVIII, 9» (v. 9)
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0177B (cc 21404): «Luc. XVIII, 19» (v. 19)
+- Beda, Allegorica expositio in Samuelem, col. 0667C (cc 8459): «Luc. XVIII (nota de Migne)» (v. 8)
+- Outros Padres latinos (vários): mais 18 lugar(es) que citam ou tratam Lc 18, fora do teto.

@@ -1,0 +1,28 @@
+# Pistas (mod-catecismo)
+
+- Catecismo n.º 78 cita Jo 14, 23-26 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p4s1cap1_2566-2649_po.html
+- Catecismo n.º 84 cita Jo 14, 26. — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p1s2c1_198-421_po.html
+- Catecismo n.º 92 cita Jo 14, 26. — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p4s1cap1_2566-2649_po.html
+- Catecismo n.º 92 cita Jo 14, 30. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p3s1cap1_1699-1876_po.html
+- Catecismo n.º 104 cita Jo 14, 13. — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p4s1cap1_2566-2649_po.html
+- Catecismo n.º 104 cita Jo 14, 16-17.26 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 146 cita Jo 14, 30. — https://www.vatican.va/archive/cathechism_po/index_new/p4s2_2759-2865_po.html
+- Catecismo n.º 151 cita Jo 14, 1 — https://www.vatican.va/archive/cathechism_po/index_new/p1s1c3_142-184_po.html
+- Catecismo n.º 219 cita Jo 14, 6. — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p3s2cap2_2196-2557_po.html
+- Catecismo n.º 223 cita Jo 14, 17. — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p3s2cap2_2196-2557_po.html
+- Catecismo n.º 224 cita Jo 14, 26. — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p3s2cap2_2196-2557_po.html
+- Catecismo n.º 226 cita Jo 14, 18. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 260 cita Jo 14, 23 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p1s2c1_198-421_po.html
+- Catecismo n.º 459 cita Jo 14, 6 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 516 cita Jo 14, 9 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 574 cita Jo 14, 22. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 598 cita Jo 14, 2. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 606 cita Jo 14, 31 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 617 cita Jo 14, 3 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 687 cita Jo 14, 17 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 692 cita Jo 14, 16. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 1698 cita Jo 14, 6 — https://www.vatican.va/archive/cathechism_po/index_new/p3-intr_1691-1698_po.html
+- Catecismo n.º 2466 cita Jo 14, 17 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p3s2cap2_2196-2557_po.html
+- Catecismo n.º 2614 cita Jo 14, 6 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p4s1cap1_2566-2649_po.html
+- Catecismo n.º 2615 cita Jo14, 16-17 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p4s1cap1_2566-2649_po.html
+- Catecismo cita Jo 14, 26. — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p1s2c1_198-421_po.html

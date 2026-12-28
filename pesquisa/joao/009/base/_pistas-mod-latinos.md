@@ -1,0 +1,32 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, De doctrina Christiana, col. 0047 (cc 7305): «Joan. IX, 7» (v. 7)
+- Augustinus Hipponensis, Contra Faustum Manichaeum, col. 0270 (cc 7432): «Joan. IX, 39» (v. 39)
+- Augustinus Hipponensis, Epistolae, col. 0464 (cc 7300): «Joan. IX, 16» (v. 16)
+- Santo Agostinho (354–430): mais 8 lugar(es) que citam ou tratam Jo 9, fora do teto.
+- Ambrosius Mediolanensis, Epistolarum classis II, col. 1272B (cc 6979): «Joan. IX, 6 (nota de Migne)» (v. 6)
+- Ambrosius Mediolanensis, De sacramentis, col. 0435A (cc 6976): «Joan. IX, 6» (v. 6)
+- Ambrosius Mediolanensis, De Joseph Patriarcha, col. 0672A (cc 21359): «Joan. IX, 6» (v. 6)
+- Santo Ambrósio (c. 340–397): mais 3 lugar(es) que citam ou tratam Jo 9, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Jeremiam, col. 0874D (cc 7171): «Joan. IX, 41 (nota de Migne)» (v. 41)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0116A (cc 7170): «Joan. IX» (v. 7)
+- Hieronymus Stridonensis, Commentaria in Jeremiam, col. 0777A (cc 7171): «Joan. IX, 39» (v. 39)
+- São Jerônimo (c. 347–420), fora do comentário: mais 13 lugar(es) que citam ou tratam Jo 9, fora do teto.
+- Gregorius I, Moralia II, col. 0401C (cc 8054): «Joan. IX, 39 (nota de Migne)» (v. 39)
+- Gregorius I, Commentarii in librum I Regum, col. 0094A (cc 21352): «Joan. IX, 24» (v. 24)
+- Gregorius I, Moralia, col. 0523C (cc 21427): «Joan. IX, 2 (nota de Migne)» (v. 2)
+- São Gregório Magno (c. 540–604): mais 6 lugar(es) que citam ou tratam Jo 9, fora do teto.
+- Hilarius Pictaviensis, De Trinitate, col. 0195C (cc 6871): «Joan. IX, 35» (v. 35)
+- Hilarius Pictaviensis, De Trinitate, col. 0194B (cc 6871): «Joan. IX, 37 (nota de Migne)» (v. 37)
+- Hilarius Pictaviensis, De Trinitate, col. 0176C (cc 6871): «Joan., IX, 35 (nota de Migne)» (v. 35)
+- Santo Hilário de Poitiers (c. 310–367): mais 1 lugar(es) que citam ou tratam Jo 9, fora do teto.
+- Leo I, Sermones, col. 0293C (cc 7631): «Joan. IX, 6 (nota de Migne)» (v. 6)
+- Cyprianus Carthaginensis, Epistolae 2, col. 0391A (cc 130): «Joan. IX, 31» (v. 31)
+- Tertullianus, Adversus Praxeam, col. 0182D (cc 64): «Joan. IX, 35» (v. 35)
+- Bernardus Claraevallensis, De laude novae militiae, col. 0930D (cc 11199): «Joan. IX, 39» (v. 39)
+- Bernardus Claraevallensis, De gradibus humilitatis et superbiae, col. 0970D (cc 11197): «Joan. IX» (v. 19)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0721A (cc 11257): «Joan. IX, 39» (v. 39)
+- Fulgentius Ruspensis, De incarnatione filii Dei, col. 0582C (cc 7806): «Joan. IX, 35» (v. 35)
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0683C (cc 21404): «Joan. IX, 40» (v. 40)
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0787C (cc 21404): «Joan. IX, 27 (nota de Migne)» (v. 27)
+- Outros Padres latinos (vários): mais 12 lugar(es) que citam ou tratam Jo 9, fora do teto.

@@ -1,0 +1,6 @@
+# Pistas (mod-tomas)
+
+- Santo Tomás, III q. 40 a. 3 ad 2: Lc 8,? («…do, sed etiam a divitibus necessaria accipiendo. Quod etiam circa Christum factum est, dicitur enim Lucae VIII, quod mulieres quaedam sequebantur Christum, quae ministrabant ei de facultatibus suis. Ut enim Hie…») — https://www.corpusthomisticum.org/sth4040.html
+- Santo Tomás, I q. 64 a. 4 ad 3: Lc 8,? («…mque vadant. Nec est contra hoc, quod rogaverunt dominum ut non mitteret eos in abyssum, ut dicitur Lucae VIII, quia hoc petierunt reputantes sibi poenam, si excluderentur a loco in quo possunt hominibus nocere…») — https://www.corpusthomisticum.org/sth1050.html
+- Santo Tomás, II-II q. 95 a. 4 ad 1: Lc 8,? («…[43075] IIª-IIae q. 95 a. 4 ad 1 Ad primum ergo dicendum quod, sicut Beda dicit, Luc. VIII, non velut inscius dominus inquirit, sed ut, confessa peste quam tolerabat, virtus curantis gratior…») — https://www.corpusthomisticum.org/sth3092.html
+- Santo Tomás, Contra Gentiles, lib. 3 cap. 132 n. 17: Lc 8,? («…unt divitias retinentes. Et hunc modum videtur dominus cum suis discipulis observasse: legitur enim Lucae 8, quod mulieres quaedam sequebantur Christum, et ministrabant illi de facultatibus suis. Sed iste et…») — https://www.corpusthomisticum.org/scg3111.html

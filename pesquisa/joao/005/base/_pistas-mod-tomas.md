@@ -1,0 +1,9 @@
+# Pistas (mod-tomas)
+
+- Santo Tomás, De malo, q. 16 a. 3 arg. 5: Jo 5,19 («…a. 3 arg. 5 Si dicatur, quod appetiit praeesse multitudini Angelorum similiter sicut Deus.- Contra, Ioan. V, 19, dicitur: quaecumque facit pater, et filius similiter facit. Sed per hoc quod filius similiter faci…») — https://www.corpusthomisticum.org/qdm16.html
+- Santo Tomás, De malo, q. 9 a. 1 s. c.: Jo 5,44 («…r quam acceditur ad Deum, est peccatum. Huiusmodi autem est appetitus humanae gloriae; dicitur enim Ioan. V, 44: quomodo potestis credere qui gloriam (quae est) ab invicem accipitis, et gloriam quae a solo Deo e…») — https://www.corpusthomisticum.org/qdm08.html
+- Santo Tomás, Contra Gentiles, lib. 4 cap. 79 n. 8: Jo 5,? («…[28053] Contra Gentiles, lib. 4 cap. 79 n. 8 Adhuc. Dominus, Ioan. 5-25, utramque resurrectionem promittit. Dicit enim: amen, amen dico vobis, quia venit hora, et nunc …») — https://www.corpusthomisticum.org/scg4079.html
+- Santo Tomás, Contra Gentiles, lib. 4 cap. 6 n. 7: Jo 5,? («…7 Amplius. Doceri et adiuvari indigentis est. Filius autem a patre docetur et iuvatur. Dicitur enim Ioan. 5-19: non potest filius a se facere quicquam, nisi quod viderit patrem facientem; et infra: 20 pater …») — https://www.corpusthomisticum.org/scg4001.html
+- Santo Tomás, III q. 43 a. 4 co.: Jo 5,? («…lorum inducentes. Et ex hoc ostendebatur quod haberet virtutem coaequalem Deo patri, secundum illud Ioan. V, quaecumque pater facit, haec et filius similiter facit; et ibidem, sicut pater suscitat mortuos et…») — https://www.corpusthomisticum.org/sth4040.html
+- Santo Tomás, III q. 51 a. 1 co.: Jo 5,? («…us de sepulcro resurrexit, datur spes resurgendi per ipsum his qui sunt in sepulcro, secundum illud Ioan. V, omnes qui in monumentis sunt, audient vocem filii Dei, et qui audierint, vivent. Tertio, ad exempl…») — https://www.corpusthomisticum.org/sth4046.html
+- Santo Tomás: mais 35 lugar(es) citam Jo 5,?.

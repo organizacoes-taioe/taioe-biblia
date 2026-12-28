@@ -1,0 +1,30 @@
+# Liturgia: João 14 nos comuns, santos, defuntos e rituais
+- Autor: Liturgia da Igreja
+- Obra: Lecionário (comuns, defuntos, santoral, rituais, votivas)
+- Passagem: Jo 14; 18 indicação(ões)
+- Edição: tabelas de Felix Just, S.J.
+- Fonte: https://catholic-resources.org/Lectionary/ (tabelas 2002USL)
+- Cobre: indicações de uso
+- Oriental: não
+- Língua: en
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/joao-mod-igreja.py
+- Uso: só base litúrgica
+
+- **1998USL-Solemnities**: 668 | Nov 2: The Commemoration of All the Faithful Departed (All Souls) - [ new on the list of feasts with special readings; previously any readings for Masses for the Dead were recommended ] | S | Wis 3:1-9 or Wis 4:7-15* or Isa 25:6-9 | Ps 23:1-3a,
+- **2002USL-Masses-Baptism**: LM #756; OBC ##186-188: 1) Exod 17:3-7 2) Ezek 36:24-28 3) Ezek 47:1-9, 12 | LM #757; OBC ##189-194: 1) Rom 6:3-5 2) Rom 8:28-32 3) 1 Cor 12:12-13 4) Gal 3:26-28 5) Eph 4:1-6 6) 1 Pet 2:4-5, 9-10 | LM #758; OBC ##195-197: 1) Ps 23:1b-3a, 3b-4, 5, 6 2
+- **2002USL-Masses-Commons**: 731-736: Common of Virgins | 731: Reading I from the OT 1) Cant 8:6-7 2) Hos 2:16b, 17b, 21-22 732: Reading I from the NT during Easter 1) Rev 19:1, 5-9a 2) Rev 21:1-5a | 733: 1) Ps 45:11-12, 14-15, 16-17 2) Ps 148:1bc-2, 11-13a, 13c-14 | 734: 1) 1 C
+- **2002USL-Masses-Commons**: 737-742: Common of Holy Men and Women | 737: Reading I from the OT 1) Gen 12:1-4a 2) Lev 19:1-2, 17-18 3) Deut 6:3-9 4) Deut 10:8-9 5) 1 Kgs 19:4-9a, 11-15a 6) 1 Kgs 19:16b, 19-21 7) Tob 8:4b-8 (Vulg. 8:5-7) 8) Tob 12:6-14a (Vulg. 12:6-13) 9) Jdt 8:2
+- **2002USL-Masses-Dead**: 1011: Reading I from the OT 1) 2 Macc 12:43-46 2) Job 19:1, 23-27a 3) Wis 3:1-9 or 3:1-6, 9 4) Wis 4:7-15* 5) Isa 25:6a, 7-9 6) Lam 3:17-26 7) Dan 12:1-3 1012: Reading I from the NT during the Season of Easter 1) Acts 10:34-43 or 10:34-36, 42-43 2) R
+- **2002USL-Masses-Rituals**: 751-755: Christian Initiation apart from the Easter Vigil | 751: The following readings from the OT may be used or the readings from the OT for the Easter Vigil may be chosen. 1) Gen 15:1-6, 18a 2) Gen 17:1-8 3) Gen 35:1-4, 6-7a 4) Deut 30:15-20 5) J
+- **2002USL-Masses-Rituals**: 756-760: 2. Conferral of Infant Baptism [See also the webpage on Baptism of Children ] | 756: 1) Exod 17:3-7 2) Ezek 36:24-28 3) Ezek 47:1-9, 12 | 757: 1) Rom 6:3-5 2) Rom 8:28-32 3) 1 Cor 12:12-13 4) Gal 3:26-28 5) Eph 4:1-6 6) 1 Pet 2:4-5, 9-10 | 7
+- **2002USL-Masses-Rituals**: x | 761: 1) Rom 8:28-39 2) 1 Cor 12:31—13:13 3) Eph 1:3-14 4) Eph 4:1-7, 11-13 5) Phil 4:4-8 6) 1 Thess 5:16-24 | 762: 1) Ps 27:1, 4, 8b-9abc, 13-14 2) Ps 42:2-3; 43:3, 4 or 41:3a 3) Ps 61:2-3b, 3c-4, 5-6, 9 4) Ps 63:2, 3-4, 5-6, 8-9 5) Ps 65:2, 3-4,
+- **2002USL-Masses-Rituals**: 764-768: 4. Confirmation | 764: 1) Isa 11:1-4ab 2) Isa 42:1-3 3) Isa 61:1-3abcd, 6ab, 8c-9 4) Ezek 36:24-28 5) Joel 2:23a, 26—3:1-3a | 765: 1) Acts 1:3-8 2) Acts 2:1-6, 14, 22b-23, 32-33 3) Acts 8:1bc, 4, 14-17 4) Acts 10:1, 33-34a, 37-44 5) Acts 19:
+- **2002USL-Masses-Various**: 838-842: 4. For a Council or Synod or a Spiritual or Pastoral Meeting | 838: Deut 30:10-14 | 839: Phil 2:1-4 | 840: Ps 19:8, 9, 10, 11 | 841: 1) Ps 133:1 2) John 16:13a; 14:26d | 842: 1) Matt 18:15-20 2) Mark 6:30-34 3) John 14:23-29
+- **2002USL-Masses-Various**: 852-856: 7. For Religious | 852: 1) 1 Kgs 19:4-9a, 11-15a 2) Cant 8:6-7 3) Isa 61:9-11 4) Hos 2:16, 21-22 | 853: 1) Acts 2:42-47 2) 1 Cor 1:22-31 3) 1 Cor 7:25-35 4) Phil 2:1-4 5) 1 Pet 1:3-9 6) Rev 3:14b, 20-22 | 854: 1) Ps 19:9, 10, 11 2) Ps 27:1, 
+- **2002USL-Masses-Various**: 887-891: 14. For Peace and Justice | 887: 1) Isa 9:1-3, 5-6 2) Isa 32:15-18 3) Isa 57:15-19 | 888: 1) Phil 4:6-9 2) Col 3:12-15 3) Jas 3:13-18 | 889: 1) Ps 72:2, 3-4ab, 7-8, 12-13, 17 2) Ps 85:9ab+10, 11-12, 13-14 3) Ps 122:1-2, 3-4a, 4b-5, 6-7, 8-9 
+- **2002USL-Masses-Votives**: 983-988: The Most Holy Name of Jesus | 983: Reading I from the OT 1) Exod 3:11-15 2) Sir 51:11-17 (Gr. 51:8-12) 984: Reading I from the NT during Easter 1) Acts 3:1-10 2) Acts 4:8-12 3) Acts 5:27b-32, 40b-42 | 985: 1) Isa 12:2-3, 4bcd, 5-6 2) Ps 113:
+- **2002USL-Sanctoral**: 530 | Feb. 10 | St. Scholastica, virgin | Mem. | Common of Virgins, or Common of Holy Men and Women: For Religious | Cant 8:6-7 (#731.1) | Ps 148:1bc-2, 11-13a, 13c-14 (#733.2) | x | John 14:23 (#735.1) | Luke 10:38-42 (#736.3)
+- **2002USL-Sanctoral**: 561 | May 3 +May 4&8 - SJ | Sts. Philip and James, Apostles | Feast | PROPER | 1 Cor 15:1-8 | Ps 19:2-3, 4-5 | x | John 14:6b+9c | John 14:6-14
+- **2002USL-Sanctoral**: 598 | July 13 | St. Henry | . | Common of Holy Men and Women | Mic 6:6-8 (#737.17) | Ps 1:1-2, 3, 4+6 (#739.1) | x | John 14:23 (#741.11) | Matt 7:21-27 (#742.3)
+- **2002USL-Sanctoral**: 623 | Aug. 16 +Aug. 18 - SJ | St. Stephen of Hungary | . | Common of Holy Men and Women | Deut 6:3-9 (#737.3) | Ps 112:1bc-2, 3-4, 5-6, 7-8, 9 (#739.7) | x | John 14:23 (#741.11) | Matt 25:14-30 or 25:14-23 (#742.12)
+- **2002USL-Sanctoral**: 686 | Dec. 4 | St. John of Damascus, priest, religious, doctor of the Church | . | Common of Pastors, or Common of Doctors of the Church | 2 Tim 1:13-14; 2:1-3 (#722.11) | Ps 19:8, 9, 10, 11 (#727.1) | x | John 14:23 (#741.11) | Matt 25:14-30 (#742.1

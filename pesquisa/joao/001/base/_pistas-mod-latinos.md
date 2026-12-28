@@ -1,0 +1,42 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, De Trinitate, col. 1013 (cc 7441): «Joan. I, 1» (v. 1)
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1081 (cc 21385): «Joan. I, 1 (nota de Migne)» (v. 1)
+- Augustinus Hipponensis, Epistolae, col. 0311 (cc 7300): «Joan. I, 33 (nota de Migne)» (v. 33)
+- Santo Agostinho (354–430): mais 163 lugar(es) que citam ou tratam Jo 1, fora do teto.
+- Ambrosius Mediolanensis, De fide, col. 0556C (cc 21369): «Joan. I, 1» (v. 1)
+- Ambrosius Mediolanensis, De mysteriis, col. 0396A (cc 6971): «Joan. I, 33 (nota de Migne)» (v. 33)
+- Ambrosius Mediolanensis, De Spiritu Sancto, col. 0799D (cc 6967): «Joan. I, 33 (nota de Migne)» (v. 33)
+- Santo Ambrósio (c. 340–397): mais 68 lugar(es) que citam ou tratam Jo 1, fora do teto.
+- Hieronymus Stridonensis, Dialogus contra Pelagianos, col. 0542C (cc 7158): «Joan. I, 7 (nota de Migne)» (v. 7)
+- Hieronymus Stridonensis, Adversus Jovinianum, col. 0325D (cc 7149): «Joan. I, 12» (v. 12)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0430C (cc 7170): «Joan. I, 1 (nota de Migne)» (v. 1)
+- São Jerônimo (c. 347–420), fora do comentário: mais 64 lugar(es) que citam ou tratam Jo 1, fora do teto.
+- Gregorius I, Expositio in psalmos poenitentiales, col. 0620D (cc 8104): «Joan. I, 12 (nota de Migne)» (v. 12)
+- Gregorius I, Dialogi, col. 0293B (cc 8063): «Joan. I, 1» (v. 1)
+- Gregorius I, Epistolae, col. 1098A (cc 8064): «Joan. I, 1» (v. 1)
+- São Gregório Magno (c. 540–604): mais 33 lugar(es) que citam ou tratam Jo 1, fora do teto.
+- Hilarius Pictaviensis, De Trinitate, col. 0447C (cc 6871): «Joan. I, 1» (v. 1)
+- Hilarius Pictaviensis, De Trinitate, col. 0189B (cc 6871): «Joan. I, 18» (v. 18)
+- Hilarius Pictaviensis, De Trinitate, col. 0109A (cc 6871): «Joan. I, 3 (nota de Migne)» (v. 3)
+- Santo Hilário de Poitiers (c. 310–367): mais 25 lugar(es) que citam ou tratam Jo 1, fora do teto.
+- Leo I, Epistolae, col. 0765C (cc 7630): «Joan. I, 1» (v. 1)
+- Leo I, Epistolae, col. 1066C (cc 7630): «Joan. I, 1 (nota de Migne)» (v. 1)
+- Leo I, Sermones, col. 0216C (cc 7631): «Joan. I, 1» (v. 1)
+- São Leão Magno (m. 461): mais 42 lugar(es) que citam ou tratam Jo 1, fora do teto.
+- Cyprianus Carthaginensis, De oratione dominica, col. 0525A (cc 125): «Joan. I, 11» (v. 11)
+- Cyprianus Carthaginensis, Epistolae 2, col. 0433C (cc 130): «Joan. I, 1» (v. 1)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0714A (cc 21445): «Joan. I» (v. 27)
+- São Cipriano de Cartago (m. 258): mais 2 lugar(es) que citam ou tratam Jo 1, fora do teto.
+- Tertullianus, Adversus Praxeam, col. 0179C (cc 64): «Joan. I, 1» (v. 1)
+- Tertullianus, Adversus Praxeam, col. 0168C (cc 64): «Joan. I, 1 (nota de Migne)» (v. 1)
+- Tertullianus, Adversus Praxeam, col. 0161D (cc 64): «Joan. I, 3 (nota de Migne)» (v. 3)
+- Tertuliano (c. 160–c. 225): mais 12 lugar(es) que citam ou tratam Jo 1, fora do teto.
+- Bernardus Claraevallensis, De laude novae militiae, col. 0935B (cc 11199): «Joan. I, 13 (nota de Migne)» (v. 13)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 1076D (cc 11258): «Joan. I, 1» (v. 1)
+- Bernardus Claraevallensis, In vigilia nativitatis Domini, col. 0112B (cc 11252): «Joan, I, 14» (v. 14)
+- São Bernardo de Claraval (1090–1153): mais 41 lugar(es) que citam ou tratam Jo 1, fora do teto.
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0685C (cc 21404): «Joan. I, 14» (v. 14)
+- Fulgentius Ruspensis, Epistolae, col. 0419A (cc 7809): «Joan. I, 16» (v. 16)
+- Beda, Retractatio in Acta Apostolorum, col. 1007B (cc 8474): «Joan. I» (v. 9)
+- Outros Padres latinos (vários): mais 175 lugar(es) que citam ou tratam Jo 1, fora do teto.

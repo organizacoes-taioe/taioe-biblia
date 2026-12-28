@@ -1,0 +1,42 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1756 (cc 21385): «Joan. X, 34» (v. 34)
+- Augustinus Hipponensis, De fide spe et charitate, col. 0250 (cc 7406): «Joan. X, 30» (v. 30)
+- Augustinus Hipponensis, Sermones de Scripturis, col. 0487 (cc 7334): «Joan. X, 16» (v. 16)
+- Santo Agostinho (354–430): mais 38 lugar(es) que citam ou tratam Jo 10, fora do teto.
+- Ambrosius Mediolanensis, De Spiritu Sancto, col. 0803C (cc 6967): «Joan. X, 29» (v. 29)
+- Ambrosius Mediolanensis, De bono mortis, col. 0559C (cc 6953): «Joan. X, 18» (v. 18)
+- Ambrosius Mediolanensis, Commentarius in Cantica canticorum, col. 1957D (cc 6963): «Joan. X, 9» (v. 9)
+- Santo Ambrósio (c. 340–397): mais 27 lugar(es) que citam ou tratam Jo 10, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0441C (cc 7170): «Joan. X, 30» (v. 30)
+- Hieronymus Stridonensis, Commentaria in Michaeam, col. 1177C (cc 21349): «Joan. X, 9» (v. 9)
+- Hieronymus Stridonensis, Commentaria in Epistolam ad Galatas, col. 0377A (cc 7187): «Joan. X, 14 (nota de Migne)» (v. 14)
+- São Jerônimo (c. 347–420), fora do comentário: mais 32 lugar(es) que citam ou tratam Jo 10, fora do teto.
+- Gregorius I, Moralia, col. 0703C (cc 21427): «Joan. X, 1 (nota de Migne)» (v. 1)
+- Gregorius I, Moralia II, col. 0288B (cc 8054): «Joan. X, 18 (nota de Migne)» (v. 18)
+- Gregorius I, Homiliae in Ezechielem, col. 0946B (cc 21412): «Joan. X, 9» (v. 9)
+- São Gregório Magno (c. 540–604): mais 21 lugar(es) que citam ou tratam Jo 10, fora do teto.
+- Hilarius Pictaviensis, De Trinitate, col. 0218B (cc 6871): «Joan. X, 30» (v. 30)
+- Hilarius Pictaviensis, De Trinitate, col. 0203B (cc 6871): «Joan. X, 30» (v. 30)
+- Hilarius Pictaviensis, De Trinitate, col. 0240B (cc 6871): «Joan. X, 30» (v. 30)
+- Santo Hilário de Poitiers (c. 310–367): mais 43 lugar(es) que citam ou tratam Jo 10, fora do teto.
+- Leo I, Sermones, col. 0413C (cc 7631): «Joan. X, 30 (nota de Migne)» (v. 30)
+- Leo I, Epistolae, col. 0871B (cc 7630): «Joan. X, 30» (v. 30)
+- Leo I, Epistolae, col. 1167B (cc 7630): «Joan. X, 30» (v. 30)
+- São Leão Magno (m. 461): mais 6 lugar(es) que citam ou tratam Jo 10, fora do teto.
+- Cyprianus Carthaginensis, Epistolae de baptismate haereticorum, col. 1141B (cc 96): «Joan. X, 30 (nota de Migne)» (v. 30)
+- Cyprianus Carthaginensis, De unitate ecclesiae, col. 0504A (cc 127): «Joan. X, 30» (v. 30)
+- Cyprianus Carthaginensis, De unitate ecclesiae, col. 0505C (cc 127): «Joan. X, 16» (v. 16)
+- São Cipriano de Cartago (m. 258): mais 1 lugar(es) que citam ou tratam Jo 10, fora do teto.
+- Tertullianus, Adversus Praxeam, col. 0187A (cc 64): «Joan. X, 30» (v. 30)
+- Tertullianus, Adversus Hermogenem, col. 0213C (cc 61): «Joan., X» (v. 30)
+- Tertullianus, Adversus Praxeam, col. 0187C (cc 64): «Joan. X, 30 (nota de Migne)» (v. 30)
+- Tertuliano (c. 160–c. 225): mais 1 lugar(es) que citam ou tratam Jo 10, fora do teto.
+- Bernardus Claraevallensis, Epistolae, col. 0413A (cc 21392): «Joan. X, 27» (v. 27)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 1068A (cc 11258): «Joan. X, 38 (nota de Migne)» (v. 38)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0627B (cc 11257): «Joan. X, 10 (nota de Migne)» (v. 10)
+- São Bernardo de Claraval (1090–1153): mais 10 lugar(es) que citam ou tratam Jo 10, fora do teto.
+- Beda, Allegorica expositio in Samuelem, col. 0605C (cc 8459): «Joan. X (nota de Migne)» (v. 14)
+- Beda, De tabernaculo et vestibus sacerdotum, col. 0451D (cc 8463): «Joan. X (nota de Migne)» (v. 9)
+- Beda, Allegorica expositio in Samuelem, col. 0543B (cc 8459): «Joan. X (nota de Migne)» (v. 3)
+- Outros Padres latinos (vários): mais 55 lugar(es) que citam ou tratam Jo 10, fora do teto.

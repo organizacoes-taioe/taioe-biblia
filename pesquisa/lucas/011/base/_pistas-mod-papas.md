@@ -1,0 +1,60 @@
+# Pistas (mod-papas)
+
+- 20 dicembre 1989 (Lc 11, 9), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19891220.html
+- Dives in Misericordia (30 novembre 1980) (Lc 11, 5-13), só cita — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_30111980_dives-in-misericordia.html
+- Haerent animo (die 4 Augusti anno 1908) (Lc 11, 1), só cita — http://www.vatican.va/content/pius-x/la/apost_exhortations/documents/hf_p-x_exh_19080804_haerent-animo.html
+- Lumen gentium (Lc 11,20), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Lumen gentium (Lc 11,27-28), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Redemptoris Missio (7 dicembre 1990) (Lc 11,2), só cita — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Udienza Generale del 7 ottobre 2015: La Famiglia - 28. Spirito famigliare (Lc 11,9-13), só cita — https://www.vatican.va/content/francesco/it/audiences/2015/documents/papa-francesco_20151007_udienza-generale.html
+- Viaggio Apostolico in Egitto: Santa Messa (Air Defense Stadium, Il Cairo - 29 aprile 2017) (Lc 11,37-54), só cita — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170429_omelia-viaggioapostolico-egitto.html
+- Santa Messa in occasione del Centenario della Congregazione per le Chiese Orientali e del Pontificio Istituto Orientale (12 ottobre 2017) (Lc 11,5-13), só cita — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20171012_omelia-centenario-congregazione-chieseorientali.html
+- Udienza Generale dell'11 novembre 2020: Catechesi sulla preghiera - 14. La preghiera perseverante (Lc 11,5-8), só cita — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20201111_udienza-generale.html
+- Udienza Generale del 3 marzo 2021: Catechesi sulla preghiera - 25. La preghiera e la Trinità. 1 (Lc 11,1), só cita — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20210303_udienza-generale.html
+- Celebrazione eucaristica per l’inaugurazione dell’Anno Accademico delle Università Pontificie (8 ottobre 2026) (Lc 11,5-13), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20261008-messa-univ-pontificie.html
+- Celebrazione eucaristica per l’inaugurazione dell’Anno Accademico delle Università Pontificie (8 ottobre 2026) (Lc 11,9-10), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20261008-messa-univ-pontificie.html
+- Redemptoris Mater (25 de março de 1987) (Lc 11, 27-28) — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html
+- Redemptoris Mater (25 de março de 1987) (Lc 11, 28) — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html
+- Novo Millennio Ineunte (6 de janeiro de 2001) (Lc 11,1) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/2001/documents/hf_jp-ii_apl_20010106_novo-millennio-ineunte.html
+- 29 aprile 1987 (Lc 11, 30) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870429.html
+- 1° luglio 1987 (Lc 11, 1) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870701.html
+- 29 luglio 1987 (Lc 11, 2) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870729.html
+- 7 ottobre 1987 (Lc 11, 4) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871007.html
+- 4 novembre 1987 (Lc 11, 20) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871104.html
+- 11 novembre 1987 (Lc 11, 14-15) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871111.html
+- 13 gennaio 1988 (Lc 11, 20) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880113.html
+- 20 aprile 1988 (Lc 11, 28) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880420.html
+- 27 aprile 1988 (Lc 11, 2) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880427.html
+- 15 giugno 1988 (Lc 11, 20) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880615.html
+- 3 agosto 1988 (Lc 11, 20) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880803.html
+- 24 agosto 1988 (Lc 11, 1-2) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880824.html
+- 11 luglio 1990 (Lc 11, 13) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900711.html
+- 25 luglio 1990 (Lc 11, 13) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900725.html
+- 21 novembre 1990 (Lc 11, 13) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19901121.html
+- Audiência Geral de 22 de Junho de 2011: O homem em oração (7) (Lc 11, 1) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2011/documents/hf_ben-xvi_aud_20110622.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Lc 11, 27-28) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- "Gaudete et exsultate": Exortação Apostólica sobre a chamada à santidade no mundo atual (19 de março de 2018) (Lc 11, 24-26) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html
+- Audiência Geral de 5 de dezembro de 2018 - Catequese sobre o "Pai Nosso" - 1 (Lc 11, 1) — https://www.vatican.va/content/francesco/pt/audiences/2018/documents/papa-francesco_20181205_udienza-generale.html
+- Marialis Cultus (2 de fevereiro de 1974) (Lc 11,27) — https://www.vatican.va/content/paul-vi/pt/apost_exhortations/documents/hf_p-vi_exh_19740202_marialis-cultus.html
+- Lumen gentium (Lc 11,20) — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Lc 11,27-28) — cache/2corintios/modernos5/vat/lg.html
+- Spe salvi (30 novembre 2007) (Lc 11,27) — http://www.vatican.va/content/benedict-xvi/it/encyclicals/documents/hf_ben-xvi_enc_20071130_spe-salvi.html
+- Mulieris Dignitatem (15 agosto 1988) (Lc 11, 27-28) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Santa Messa - Giubileo della Vita Consacrata (9 ottobre 2025) (Lc 11,9) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20251009-giubileo-vita-consacrata.html
+- Santa Messa con Ordinazioni presbiterali (26 aprile 2026) (Lc 11,52) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260426-ordinazioni-presbiterali.html
+- Lumen gentium (Luc. 11,20) — https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_po.html
+- Lumen gentium (Luc. 11, 27-28) — https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_po.html
+- Udienza Generale del 7 giugno 2017: La Speranza cristiana - 25. La paternità di Dio sorgente della nostra Speranza (Lc 11,1) — https://www.vatican.va/content/francesco/it/audiences/2017/documents/papa-francesco_20170607_udienza-generale.html
+- Udienza Generale del 15 novembre 2017: La Santa Messa - 2. La Messa è preghiera (Lc 11,1) — https://www.vatican.va/content/francesco/it/audiences/2017/documents/papa-francesco_20171115_udienza-generale.html
+- Udienza Generale del 5 dicembre 2018: Catechesi sul “Padre nostro”: 1. Insegnaci a pregare (Lc 11,1) — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20181205_udienza-generale.html
+- Udienza Generale del 9 gennaio 2019 - Catechesi sul “Padre nostro”: 4. Bussate e vi sarà aperto (Lc 11,1) — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190109_udienza-generale.html
+- Udienza Generale del 9 gennaio 2019 - Catechesi sul “Padre nostro”: 4. Bussate e vi sarà aperto (Lc 11,9) — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190109_udienza-generale.html
+- Udienza Generale del 1 maggio 2019 - Catechesi sul “Padre nostro”: 14. Non abbandonarci alla tentazione (Lc 11,11) — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190501_udienza-generale.html
+- Udienza Generale del 21 dicembre 2022 - Catechesi sul Discernimento (Lc 11,13) — https://www.vatican.va/content/francesco/it/audiences/2022/documents/20221221-udienza-generale.html
+- Udienza Generale del 22 maggio 2024 - Catechesi. I vizi e le virtù. 20. L'umiltà (Lc 11,27) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20240522-udienza-generale.html
+- Udienza Generale del 6 novembre 2024 - Ciclo di Catechesi. Lo Spirito e la Sposa. Lo Spirito Santo guida il popolo di Dio incontro a Gesù nostra speranza. 12. “Lo Spirito intercede per noi”. Lo Spirito Santo e la preghiera cristiana (Lc 11,13) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20241106-udienza-generale.html
+- Udienza Generale del 4 dicembre 2024 - Ciclo di Catechesi. Lo Spirito e la Sposa. Lo Spirito Santo guida il popolo di Dio incontro a Gesù nostra speranza. 16. Annunciare il Vangelo nello Spirito Santo. Lo Spirito Santo e l’evangelizzazione (Lc 11,13) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20241204-udienza-generale.html
+- Viaggio Apostolico - Stati Uniti d'America: Santa Messa conclusiva dell’VIII Incontro Mondiale delle Famiglie nel B. Franklin Parkway (Philadelphia, 27 settembre 2015) (Lc 11,13) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150927_usa-omelia-famiglie.html
+- Visita Pastorale a San Giovanni Rotondo: Concelebrazione Eucaristica (Sagrato della Chiesa di San Pio da Pietrelcina, 17 marzo 2018) (Lc 11,1) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180317_omelia-sangiovannirotondo.html
+- Santa Messa del Crisma (18 aprile 2019) (Lc 11,14) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190418_omelia-crisma.html
+- Santa Messa con i nuovi Cardinali e il Collegio Cardinalizio (8 dicembre 2024) (Lc 11,27-28) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20241208-omelia-nuovi-cardinali.html

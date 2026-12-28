@@ -1,0 +1,30 @@
+# Liturgia: João 12 nos comuns, santos, defuntos e rituais
+- Autor: Liturgia da Igreja
+- Obra: Lecionário (comuns, defuntos, santoral, rituais, votivas)
+- Passagem: Jo 12; 18 indicação(ões)
+- Edição: tabelas de Felix Just, S.J.
+- Fonte: https://catholic-resources.org/Lectionary/ (tabelas 2002USL)
+- Cobre: indicações de uso
+- Oriental: não
+- Língua: en
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/joao-mod-igreja.py
+- Uso: só base litúrgica
+
+- **2002USL-Masses-Commons**: 713-718: Common of Martyrs | 713: Reading I from the OT 1) 2 Chron 24:18-22 2) 2 Macc 6:18, 21, 24-31 3) 2 Macc 7:1-2, 9-14 4) 2 Macc 7:1, 20-23, 27b-29 5) Wis 3:1-9 6) Sir 51:1-8 714: Reading I from the NT during Easter 1) Acts 7:55-60 2) Rev 7:9-17
+- **2002USL-Masses-Dead**: 1011: Reading I from the OT 1) 2 Macc 12:43-46 2) Job 19:1, 23-27a 3) Wis 3:1-9 or 3:1-6, 9 4) Wis 4:7-15* 5) Isa 25:6a, 7-9 6) Lam 3:17-26 7) Dan 12:1-3 1012: Reading I from the NT during the Season of Easter 1) Acts 10:34-43 or 10:34-36, 42-43 2) R
+- **2002USL-Masses-Rituals**: 748: Presentation of the Creed The following texts may be used or other appropriate texts may be chosen | Deut 6:1-7 | Ps 19:8, 9, 10, 11 | 1) Rom 10:8-13 2) 1 Cor 15:1-8a or 15:1-4 | John 3:16 | 1) Matt 16:13-18 2) John 12:44-50
+- **2002USL-Masses-Rituals**: 751-755: Christian Initiation apart from the Easter Vigil | 751: The following readings from the OT may be used or the readings from the OT for the Easter Vigil may be chosen. 1) Gen 15:1-6, 18a 2) Gen 17:1-8 3) Gen 35:1-4, 6-7a 4) Deut 30:15-20 5) J
+- **2002USL-Masses-Rituals**: 770-774: II. For the Conferral of Holy Orders | 770: 1) Num 3:5-9 2) Num 11:11b-12, 14-17, 24-25a 3) Isa 61:1-3a 4) Jer 1:4-9 | 771: 1) Acts 6:1-7b 2) Acts 8:26-40 3) Acts 10:37-43 4) Acts 20:17-18a, 28-32, 36 5) Rom 12:4-8 6) 2 Cor 4:1-2, 5-7 7) 2 C
+- **2002USL-Masses-Rituals**: 775-779: III. For Admission to Candidacy for the Diaconate and the Priesthood | 775: 1) Deut 1:9-14 2) Sir 39:1b, 5-8 3) Isa 6:1-2a, 3-8 4) Jer 1:4-9 | 776: 1) Acts 14:21-23 2) 1 Cor 9:16-19, 22-23 3) 1 Cor 12:4-11 4) 2 Tim 3:10-12, 14-15 | 777: 1) P
+- **2002USL-Masses-Rituals**: 811-815: VIII. For the Consecration of Virgins and Religious Profession | 811: 1) Gen 12:1-4a 2) 1 Sam 3:1-10 3) 1 Kgs 19:4-9a, 11-15a 4) 1 Kgs 19:16b, 19-21 5) Cant 2:8-14 6) Cant 8:6-7 7) Isa 44:1-5 8) Isa 61:9-11 9) Jer 31:31-37 10) Hos 2:16, 21-2
+- **2002USL-Masses-Rituals**: 817-822: 2. Dedication of an Altar | 817: 1) Gen 28:11-18 2) Josh 8:30-35 3) 1 Macc 4:52-59 | 818: during Easter Season 1) Acts 2:42-47 2) Rev 8:3-4 820: at other times of the Year 1) 1 Cor 10:16-21 2) Heb 13:8-15 | 819: 1) Ps 84:3, 4, 5+10, 11 2) Ps
+- **2002USL-Masses-Various**: 843-847: 5. For Priests | 843: 1) Isa 61:1-3a 2) Jer 1:4-9 | 844: 1) 1 Cor 11:23-26 2) 2 Cor 4:1-2, 5-7 3) 2 Cor 5:14-20 4) Eph 4:1-7, 11-13 5) Col 1:24-29 6) 1 Thess 2:2b-8 | 845: 1) Ps 16:1-2a+5, 7-8, 11 2) Ps 19:2-3, 4-5, 6-7 3) Ps 27:1, 4, 5, 8-9
+- **2002USL-Masses-Various**: 882-886: 13. For the Country or a City or For Those Who Serve in Public Office or For the Congress or For the President or For the Progress of Peoples | 882: 1) Gen 1:26—2:3 2) Gen 2:4b-9, 15 3) Gen 4:3-10 4) Num 6:22-27 5) 1 Kgs 3:11-14 6) Esth 4:17
+- **2002USL-Masses-Votives**: 969-975: The Mystery of the Holy Cross | 969: Reading I from the OT 1) Exod 12:1-8, 11-14 2) Wis 2:1a, 12-22 3) Isa 50:4-9a 4) Isa 52:13—53:12 5) Zech 12:10-11; 13:6-7 970: Reading I from the NT during Easter 1) Acts 10:34-43 2) Acts 13:26-33 3) Rev 
+- **2002USL-Sanctoral**: 566A | May 21 | St. Christopher Magallanes, priest, and Companions, martyrs | . | Common of Martyrs | Rev 7:9-17 (#714.2) | Ps 34:2-3, 4-5, 6-7, 8-9 (#715.2) | x | Matt 5:10 (#717.1) | John 12:24-26 (#718.5)
+- **2002USL-Sanctoral**: 596 | July 6 | St. Maria Goretti, virgin and martyr | . | Common of Martyrs, or Common of Virgins | 1 Cor 6:13c-15a, 17-20 | Ps 31:3cd-4, 6+8ab, 16bc+17 (#715.1) | x | Jas 1:12 (#717.4) | John 12:24-26 (#718.5)
+- **2002USL-Sanctoral**: 596A | July 9 +July 9 - SJ | St. Augustine Zhao Rong, priest, and Companions, Chinese martyrs | . | Common of Martyrs | 1 John 5:1-5 (#716.10) | Ps 126:1bc-2ab, 2cd-3, 4-5, 6 (#715.4) | x | 2 Cor 1:3b-4a (#717.3) | John 12:24-26 (#718.5)
+- **2002USL-Sanctoral**: 618 | Aug. 10 | St. Lawrence, deacon and martyr | Feast | PROPER | 2 Cor 9:6-10 | Ps 112:1-2, 5-6, 7-8, 9 | x | John 8:12bc | John 12:24-26
+- **2002USL-Sanctoral**: 620A | Aug. 14 | St. Maximilian Mary Kolbe, priest and martyr | Mem. | Common of Martyrs, or Common of Pastors | Wis 3:1-9, or 1 John 3:14-18 | Ps 116:10-11, 12-13, 16ac-17 | x | John 12:25 | John 15:12-16
+- **2002USL-Sanctoral**: 642 | Sept. 19 | St. Januarius, bishop and martyr | . | Common of Martyrs, or Common of Pastors | Heb 10:32-36 (#716.6) | Ps 126:1bc-2ab, 2cd-3, 4-5, 6 (#715.4) | x | Jas 1:12 (#717.4) | John 12:24-26 (#718.5)
+- **2002USL-Sanctoral**: 660 | Oct. 17 | St. Ignatius of Antioch, bishop and martyr | Mem. | Common of Martyrs, or Common of Pastors | Phil 3:17—4:1 | Ps 34:2-3, 4-5, 6-7, 8-9 (#715.2) | x | Jas 1:12 (#717.4) | John 12:24-26 (#718.5)

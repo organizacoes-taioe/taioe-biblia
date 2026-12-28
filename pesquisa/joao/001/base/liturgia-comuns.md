@@ -1,0 +1,21 @@
+# Liturgia: João 1 nos comuns, santos, defuntos e rituais
+- Autor: Liturgia da Igreja
+- Obra: Lecionário (comuns, defuntos, santoral, rituais, votivas)
+- Passagem: Jo 1; 9 indicação(ões)
+- Edição: tabelas de Felix Just, S.J.
+- Fonte: https://catholic-resources.org/Lectionary/ (tabelas 2002USL)
+- Cobre: indicações de uso
+- Oriental: não
+- Língua: en
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/joao-mod-igreja.py
+- Uso: só base litúrgica
+
+- **2002USL-Masses-Rituals**: 743-755: 1. Catechumenate and Christian Initiation of Adults 743: Entrance into the Order of Catechumens The following texts may be used or other appropriate texts may be chosen | Gen 12:1-4a | Ps 33:4-5, 12-13, 18-19, 20+22 | x | John 1:41+17b | Joh
+- **2002USL-Masses-Rituals**: 751-755: Christian Initiation apart from the Easter Vigil | 751: The following readings from the OT may be used or the readings from the OT for the Easter Vigil may be chosen. 1) Gen 15:1-6, 18a 2) Gen 17:1-8 3) Gen 35:1-4, 6-7a 4) Deut 30:15-20 5) J
+- **2002USL-Masses-Rituals**: 775-779: III. For Admission to Candidacy for the Diaconate and the Priesthood | 775: 1) Deut 1:9-14 2) Sir 39:1b, 5-8 3) Isa 6:1-2a, 3-8 4) Jer 1:4-9 | 776: 1) Acts 14:21-23 2) 1 Cor 9:16-19, 22-23 3) 1 Cor 12:4-11 4) 2 Tim 3:10-12, 14-15 | 777: 1) P
+- **2002USL-Masses-Various**: 857-861: 8. For Vocations to Holy Orders or Religious Life | 857: 1) Gen 12:1-4a 2) Exod 3:1-6, 9-12 3) 1 Sam 3:1-10 4) 1 Kgs 19:16b, 19-21 5) Isa 6:1, 6-8 6) Jer 1:4-9 7) Jer 20:7-9 | 858: 1) 2 Cor 5:14-20 2) Phil 3:8-14 3) Heb 5:1-10 | 859: 1) Ps 1
+- **2002USL-Masses-Various**: NEW: 947A-E: 26A. For Giving Thanks to God for the Gift of Human Life | 947A: 1) Gen 1:1—2:2 2) 2 Macc 7:1, 20-31 3) Isa 49:1-6 | 947B: 1) Rom 11:33-36 2) Eph 1:3-14 3) Eph 3:14-21 4) Col 1:12-20 5) 1 John 3:11-21 | 947C: 1) Ps 8:4-5, 6-7, 8-9 2) Ps 
+- **2002USL-Sanctoral**: 545 | March 25* | The Annunciation of the Lord | Solemnity | PROPER | Isa 7:10-14; 8:10c | Ps 40:7-8a, 8b-9, 10, 11 | Heb 10:4-10 | John 1:14ab | Luke 1:26-38
+- **2002USL-Sanctoral**: 586 | June 24 | The Nativity of St. John the Baptist, Vigil | Solemnity | PROPER | Jer 1:4-10 | Ps 71:1-2, 3-4a, 5-6ab, 15ab+17 | 1 Pet 1:8-12 | cf. John 1:7; Luke 1:17 | Luke 1:5-17
+- **2002USL-Sanctoral**: 629 | Aug. 24 | St. Bartholomew, Apostle | Feast | PROPER | Rev 21:9b-14 | Ps 145:10-11, 12-13, 17-18 | x | John 1:49b | John 1:45-51
+- **2002USL-Sanctoral**: 647 | Sept. 29 | Sts. Michael, Gabriel, and Raphael, archangels | Feast | PROPER | Dan 7:9-10, 13-14 or Rev 12:7-12a | Ps 138:1-2ab, 2cde-3, 4-5 | x | Ps 103:21 | John 1:47-51

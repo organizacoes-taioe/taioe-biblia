@@ -1,0 +1,181 @@
+# Pistas (mod-papas)
+
+- Mysterium Fidei (3 de setembro 1965) (Jo 17,23 [nota]), só cita — https://www.vatican.va/content/paul-vi/pt/encyclicals/documents/hf_p-vi_enc_03091965_mysterium.html
+- Mysterium Fidei (3 de setembro 1965) (Jo 17,20-21 [nota]), só cita — https://www.vatican.va/content/paul-vi/pt/encyclicals/documents/hf_p-vi_enc_03091965_mysterium.html
+- 10 maggio 1989 (Gv 17, 21), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890510.html
+- 14 giugno 1989 (Gv 17, 21), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890614.html
+- 30 agosto 1989 (Gv 17, 21), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890830.html
+- 27 settembre 1989 (Gv 17, 4), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890927.html
+- 24 gennaio 1990 (Gv 17, 1), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900124.html
+- 24 gennaio 1990 (Gv 17, 21), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900124.html
+- 4 aprile 1990 (Gv 17, 21), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900404.html
+- 9 gennaio 1991 (Gv 17, 18), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910109.html
+- 19 de fevereiro de 2003 (Jo 17, 3), só cita — http://www.vatican.va/content/john-paul-ii/pt/audiences/2003/documents/hf_jp-ii_aud_20030219.html
+- Audiência Geral de 23 de janeiro de 2008: Semana de Oração pela Unidade dos Cristãos (Jo 17, 20-21), só cita — http://www.vatican.va/content/benedict-xvi/pt/audiences/2008/documents/hf_ben-xvi_aud_20080123.html
+- 25 de janeiro de 2010: Conclusão da Semana de Oração pela Unidade dos Cristãos, Festa da Conversão de São Paulo Apóstolo - Celebração das Vésperas (Jo 17, 21), só cita — http://www.vatican.va/content/benedict-xvi/pt/homilies/2010/documents/hf_ben-xvi_hom_20100125_week-prayer.html
+- 8 luglio 1987 (Gv 17, 4), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870708.html
+- 2 settembre 1987 (Gv 17, 4-5), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870902.html
+- 20 gennaio 1988 (Gv 17, 21), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880120.html
+- 31 agosto 1988 (Gv 17, 6), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880831.html
+- 21 settembre 1988 (Gv 17, 21), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880921.html
+- Redemptoris Mater (25 de março de 1987) (Jo 17, 21), só cita — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html
+- Sacramentum Caritatis: Exortação Apostólica Pós-Sinodal sobre a Eucaristia fonte e ápice da vida e da missão da Igreja (22 de fevereiro de 2007) (Jo 17, 21), só cita — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20070222_sacramentum-caritatis.html
+- Tertio Millennio Adveniente (10 de novembro de 1994) (Jo 17, 21), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1994/documents/hf_jp-ii_apl_19941110_tertio-millennio-adveniente.html
+- Presbyterorum ordinis (Jo. 17,23 [nota]), só cita — cache/levitico/modernos/papas/vat2-po.html
+- Presbyterorum ordinis (Jo. 17,23 [nota]), só cita — cache/levitico/modernos/papas/vat2-po.html
+- Presbyterorum ordinis (Jo. 17, 15-16), só cita — cache/levitico/modernos/papas/vat2-po.html
+- Caritas in veritate (29 de junho de 2009) (Jo 17, 22), só cita — http://www.vatican.va/content/benedict-xvi/pt/encyclicals/documents/hf_ben-xvi_enc_20090629_caritas-in-veritate.html
+- Fides et Ratio (14 de setembro de 1998) (Jo 17, 17), só cita — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
+- Gaudium et spes (Io 17,21-22), só cita — cache/2corintios/modernos5/vat/gsla.html
+- Haerent animo (die 4 Augusti anno 1908) (Gv 17, 11-17), só cita — http://www.vatican.va/content/pius-x/la/apost_exhortations/documents/hf_p-x_exh_19080804_haerent-animo.html
+- Lumen gentium (Gv 17,4), só cita — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Io 17,4), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Redemptoris Missio (7 dicembre 1990) (Gv 17,21), só cita — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Salvifici Doloris (11 febbraio 1984) (Io. 17, 11 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- Solennità della Conversione di San Paolo Apostolo - Celebrazione dei Secondi Vespri (25 gennaio 2023) (Gv 17,21), só cita — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230125-vespri-unitacristiani.html
+- Veglia ecumenica di preghiera (30 settembre 2023) (Gv 17,21), só cita — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230930-vegliaecumenica.html
+- Solennità della Conversione di San Paolo Apostolo - Celebrazione dei Secondi Vespri (25 gennaio 2024) (Gv 17,21), só cita — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20240125-vespri-unita-cristiani.html
+- Preghiera Ecumenica con i Partecipanti al Sinodo (11 ottobre 2024) (Gv 17,21), só cita — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20241011-omelia-veglia-ecumenica.html
+- Udienza Generale del 22 gennaio 2014 (Gv 17,21), só cita — https://www.vatican.va/content/francesco/it/audiences/2014/documents/papa-francesco_20140122_udienza-generale.html
+- Viaggio Apostolico - Cuba: Celebrazione dei Vespri con Sacerdoti, Consacrati e Seminaristi nella Cattedrale a La Habana (20 settembre 2015) (Gv 17,13), só cita — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150920_cuba-omelia-vespri.html
+- Udienza Generale del 16 gennaio 2019 - Catechesi sul “Padre nostro”: 5. “Abbà, Padre!” (Gv 17, 21), só cita — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190116_udienza-generale.html
+- Santi Pietro e Paolo, apostoli – Santa Messa con la benedizione e l’imposizione dei Palli ai nuovi Arcivescovi Metropoliti (29 giugno 2026) (Gv 17,21-23), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260629-pietro-e-paolo.html
+- Ecclesiam Suam (6 agosto 1964) (Gv 17,15 [nota]), só cita — http://www.vatican.va/content/paul-vi/it/encyclicals/documents/hf_p-vi_enc_06081964_ecclesiam.html
+- Sacrosanctum Concilium (Io 17,3 [nota]), só cita — cache/2corintios/modernos67/vat/sel/vat-ii_const_19631204_sacrosanctum-concilium_lt.html
+- Verbum Domini: Exortação Apostólica Pós-Sinodal sobre a Palavra de Deus na vida e na missão da Igreja (30 de setembro de 2010) (Jo 17, 17-18) — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20100930_verbum-domini.html
+- Pastores Dabo Vobis (25 de março de 1992) (Jo 17, 19) — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_25031992_pastores-dabo-vobis.html
+- Pastores Dabo Vobis (25 de março de 1992) (Jo 17, 1-26) — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_25031992_pastores-dabo-vobis.html
+- Pastores Dabo Vobis (25 de março de 1992) (Jo 17, 21) — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_25031992_pastores-dabo-vobis.html
+- Angelus, 22 de Janeiro de 2006 (Jo 17, 11) — http://www.vatican.va/content/benedict-xvi/pt/angelus/2006/documents/hf_ben-xvi_ang_20060122.html
+- Angelus, 20 de janeiro de 2008 (Jo 17, 21) — http://www.vatican.va/content/benedict-xvi/pt/angelus/2008/documents/hf_ben-xvi_ang_20080120.html
+- Angelus, 24 de janeiro de 2010 (Jo 17, 21) — http://www.vatican.va/content/benedict-xvi/pt/angelus/2010/documents/hf_ben-xvi_ang_20100124.html
+- Angelus, 22 de janeiro de 2012 (Jo 17, 21) — http://www.vatican.va/content/benedict-xvi/pt/angelus/2012/documents/hf_ben-xvi_ang_20120122.html
+- Audiência Geral de 18 de Janeiro de 2006: Semana de Oração pela Unidade dos Cristãos (Jo 17, 21) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2006/documents/hf_ben-xvi_aud_20060118.html
+- Audiência Geral de 25 de Janeiro de 2006: Salmo 143, 9-15: Oração do Rei (Jo 17, 11) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2006/documents/hf_ben-xvi_aud_20060125.html
+- Audiência Geral de 23 de janeiro de 2008: Semana de Oração pela Unidade dos Cristãos (Jo 17, 21) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2008/documents/hf_ben-xvi_aud_20080123.html
+- Audiência Geral de 21 de janeiro de 2009: Semana de Oração pela Unidade dos Cristãos (Jo 17, 21) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2009/documents/hf_ben-xvi_aud_20090121.html
+- Audiência de 20 de janeiro de 2010: Semana de Oração pela Unidade dos Cristãos (Jo 17, 21) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2010/documents/hf_ben-xvi_aud_20100120.html
+- Audiência Geral de 18 de janeiro de 2012: Semana de Oração pela Unidade dos Cristãos (Jo 17, 21) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2012/documents/hf_ben-xvi_aud_20120118.html
+- Audiência Geral de 25 de janeiro de 2012 (Jo 17, 1-26) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2012/documents/hf_ben-xvi_aud_20120125.html
+- Audiência Geral de 25 de janeiro de 2012 (Jo 17, 20) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2012/documents/hf_ben-xvi_aud_20120125.html
+- Audiência Geral de 25 de janeiro de 2012 (Jo 17, 1) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2012/documents/hf_ben-xvi_aud_20120125.html
+- Audiência Geral de 25 de janeiro de 2012 (Jo 17, 6) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2012/documents/hf_ben-xvi_aud_20120125.html
+- Audiência Geral de 25 de janeiro de 2012 (Jo 17, 16-19) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2012/documents/hf_ben-xvi_aud_20120125.html
+- Audiência Geral de 25 de janeiro de 2012 (Jo 17, 20) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2012/documents/hf_ben-xvi_aud_20120125.html
+- Audiência Geral de 25 de janeiro de 2012 (Jo 17, 21) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2012/documents/hf_ben-xvi_aud_20120125.html
+- Audiência Geral de 25 de janeiro de 2012 (Jo 17, 16) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2012/documents/hf_ben-xvi_aud_20120125.html
+- Audiência Geral de 16 de janeiro de 2013: Jesus Cristo "mediador e plenitude de toda a Revelação" (Jo 17, 6) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2013/documents/hf_ben-xvi_aud_20130116.html
+- 25 de janeiro de 2006, Conclusão da Semana de Oração pela Unidade dos Cristãos (Jo 17, 21) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2006/documents/hf_ben-xvi_hom_20060125_conversion-st-paul.html
+- 25 de janeiro de 2007: Festa da Conversão de São Paulo Apóstolo e conclusão da Semana de Oração pela Unidade dos Cristãos (Jo 17, 21) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2007/documents/hf_ben-xvi_hom_20070125_conversion-st-paul.html
+- 25 de janeiro de 2008, Festa da Conversão de São Paulo Apóstolo e conclusão da Semana de Oração pela Unidade dos Cristãos (Jo 17, 21) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2008/documents/hf_ben-xvi_hom_20080125_week-prayer.html
+- 25 de janeiro de 2009: Solenidade da Conversão de São Paulo Apóstolo e conclusão da Semana de Oração pela Unidade dos Cristãos (Jo 17, 21) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2009/documents/hf_ben-xvi_hom_20090125_week-prayer.html
+- 25 de janeiro de 2010: Conclusão da Semana de Oração pela Unidade dos Cristãos, Festa da Conversão de São Paulo Apóstolo - Celebração das Vésperas (Jo 17, 21) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2010/documents/hf_ben-xvi_hom_20100125_week-prayer.html
+- 25 de janeiro de 2011: Conclusão da Semana de Oração pela Unidade dos Cristãos, Festa da Conversão de São Paulo Apóstolo - Celebração das Vésperas (Jo 17, 21) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2011/documents/hf_ben-xvi_hom_20110125_week-prayer.html
+- 25 de janeiro de 2012: Festa da Conversão de São Paulo Apóstolo - Celebração das Vésperas (Jo 17, 21) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2012/documents/hf_ben-xvi_hom_20120125_week-prayer.html
+- 1° de janeiro de 2013: Solenidade da Santa Mãe de Deus (Jo 17, 6) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2013/documents/hf_ben-xvi_hom_20130101_world-day-peace.html
+- 25 de janeiro de 2013: Solenidade da Conversão de São Paulo Apóstolo - Celebração das Vésperas (Jo 17, 21) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2013/documents/hf_ben-xvi_hom_20130125_vespri.html
+- Tertio Millennio Adveniente (10 de novembro de 1994) (Jo 17, 3) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1994/documents/hf_jp-ii_apl_19941110_tertio-millennio-adveniente.html
+- Novo Millennio Ineunte (6 de janeiro de 2001) (Jo 17,21) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/2001/documents/hf_jp-ii_apl_20010106_novo-millennio-ineunte.html
+- 22 de janeiro de 2003 (Jo 17, 20-21) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2003/documents/hf_jp-ii_aud_20030122.html
+- 24 giugno 1987 (Gv 17, 8) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870624.html
+- 1° luglio 1987 (Gv 17,1) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870701.html
+- 1° luglio 1987 (Gv 17, 6) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870701.html
+- 8 luglio 1987 (Gv 17, 10) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870708.html
+- 8 luglio 1987 (Gv 17, 10) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870708.html
+- 22 luglio 1987 (Gv 17, 1-2) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870722.html
+- 22 luglio 1987 (Gv 17, 6-7) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870722.html
+- 22 luglio 1987 (Gv 17, 17-19) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870722.html
+- 22 luglio 1987 (Gv 17, 21) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870722.html
+- 26 agosto 1987 (Gv 17, 10) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870826.html
+- 2 settembre 1987 (Gv 17, 5) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870902.html
+- 2 settembre 1987 (Gv 17, 5) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870902.html
+- 4 novembre 1987 (Gv 17, 18) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871104.html
+- 27 aprile 1988 (Gv 17, 15-16) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880427.html
+- 8 giugno 1988 (Gv 17, 8) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880608.html
+- 22 giugno 1988 (Gv 17, 18) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880622.html
+- 13 luglio 1988 (Gv 17, 21) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880713.html
+- 24 agosto 1988 (Gv 17, 1-2) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880824.html
+- 26 ottobre 1988 (Gv 17, 19) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881026.html
+- 7 dicembre 1988 (Gv 17, 4) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881207.html
+- 18 gennaio 1989 (Gv 17, 21) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890118.html
+- 8 marzo 1989 (Gv 17, 1) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890308.html
+- 8 marzo 1989 (Gv 17, 5) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890308.html
+- 15 marzo 1989 (Gv 17, 1-2) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890315.html
+- 15 marzo 1989 (Gv 17, 20) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890315.html
+- 14 giugno 1989 (Gv 17, 21) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890614.html
+- 21 giugno 1989 (Gv 17, 21) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890621.html
+- 28 giugno 1989 (Gv 17, 18) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890628.html
+- 12 luglio 1989 (Gv 17, 11) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890712.html
+- 30 agosto 1989 (Gv 17, 17) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890830.html
+- 17 gennaio 1990 (Gv 17, 21) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900117.html
+- 24 gennaio 1990 (Gv 17, 21) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900124.html
+- 24 gennaio 1990 (Gv 17, 11) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900124.html
+- 24 gennaio 1990 (Gv 17, 22-23) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900124.html
+- 26 settembre 1990 (Gv 17, 12) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900926.html
+- 14 novembre 1990 (Gv 17, 26) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19901114.html
+- 14 novembre 1990 (Gv 17, 21) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19901114.html
+- 23 gennaio 1991 (Gv 17, 22) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910123.html
+- 19 giugno 1991 (Gv 17, 13) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910619.html
+- Reconciliatio et Paenitentia (2 de dezembro de 1984) (Jo 17, 3 [nota]) — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html
+- Familiaris Consortio (22 de novembro de 1981) (Jo. 17, 21 [nota]) — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_19811122_familiaris-consortio.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Jo 17, 21-22) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Laborem Exercens (14 de setembro de 1981) (Jo 17, 4 [nota]) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_14091981_laborem-exercens.html
+- Evangelium Vitae (25 de março de 1995) (Jo 17, 3) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Jo 17, 21) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Jo 17, 21) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Gaudete et exsultate": Exortação Apostólica sobre a chamada à santidade no mundo atual (19 de março de 2018) (Jo 17, 21) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html
+- "Gaudete et exsultate": Exortação Apostólica sobre a chamada à santidade no mundo atual (19 de março de 2018) (Jo 17, 3) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html
+- Fratelli tutti (3 de outubro de 2020) (Jo 17, 21) — https://www.vatican.va/content/francesco/pt/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html
+- Redemptor Hominis (4 de março de 1979) (Jo 17, 21 [nota]) — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_04031979_redemptor-hominis.html
+- Gaudium et spes (Gv17,21) — cache/2corintios/modernos5/vat/gs.html
+- Lumen gentium (Jo. 17,4) — cache/eclesiastico/modernos/papas/lumen.html
+- Gaudium et spes (Jo. 17, 21-22) — cache/levitico/modernos/papas/vat2-gs.html
+- Presbyterorum ordinis (Jo. 17, 14-16 [nota]) — cache/levitico/modernos/papas/vat2-po.html
+- Presbyterorum ordinis (Jo. 17, 14-16 [nota]) — cache/levitico/modernos/papas/vat2-po.html
+- Sacrosanctum Concilium (Jo. 17,3 [nota]) — cache/levitico/modernos/papas/vat2-sc.html
+- Spe salvi (30 novembre 2007) (Gv 17,3) — http://www.vatican.va/content/benedict-xvi/it/encyclicals/documents/hf_ben-xvi_enc_20071130_spe-salvi.html
+- 4 novembre 2006: Cappella Papale in suffragio dei Cardinali e dei Vescovi defunti nel corso dell'anno (Gv 17,2) — http://www.vatican.va/content/benedict-xvi/it/homilies/2006/documents/hf_ben-xvi_hom_20061104_defunti-2006.html
+- 4 novembre 2006: Cappella Papale in suffragio dei Cardinali e dei Vescovi defunti nel corso dell'anno (Gv 17,6) — http://www.vatican.va/content/benedict-xvi/it/homilies/2006/documents/hf_ben-xvi_hom_20061104_defunti-2006.html
+- 3 novembre 2011: Cappella Papale in suffragio dei Cardinali e Vescovi defunti nel corso dell'anno (Gv 17,24) — http://www.vatican.va/content/benedict-xvi/it/homilies/2011/documents/hf_ben-xvi_hom_20111103_suffragio.html
+- 1° gennaio 2013: Solennità di Maria SS.ma Madre di Dio (Gv 17,6) — http://www.vatican.va/content/benedict-xvi/it/homilies/2013/documents/hf_ben-xvi_hom_20130101_world-day-peace.html
+- Mulieris Dignitatem (15 agosto 1988) (Gv 17, 21-22) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- 4 marzo 1992 (Gv 17, 21) — http://www.vatican.va/content/john-paul-ii/it/audiences/1992/documents/hf_jp-ii_aud_19920304.html
+- Redemptoris Missio (7 dicembre 1990) (Gv 17,18) — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Redemptoris Missio (7 dicembre 1990) (Gv 17,21) — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Quaresima 2002 (Gv 17, 3) — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_20020205_lent-2002.html
+- Santa Messa per il Giubileo delle Famiglie, dei Bambini, dei Nonni e degli Anziani (1° giugno 2025) (Gv 17,20) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250601-omelia-giubileo-famiglie.html
+- Viaggio Apostolico in Türkiye: Santa Messa nella "Volkswagen Arena" (Istanbul, 29 novembre 2025) (Gv 17,21) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20251129-messa-istanbul.html
+- Santa Messa in occasione della Festa della Beata Vergine Maria di Guadalupe (12 dicembre 2025) (Gv 17,21) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20251212-messa-guadalupe.html
+- Viaggio Apostolico in Spagna: Preghiera dell'Ora Media nella Cattedrale della Santa Croce e Sant'Eulalia (Barcellona, 9 giugno 2026) (Gv 17,23) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260609-spagna-preghiera-ora-media.html
+- Cappella Papale per le Esequie del Signor Cardinale Camillo Ruini (18 giugno 2026) (Gv 17,24) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260618-esequie-cardinale-ruini.html
+- Ecclesiam Suam (6 agosto 1964) (Gv 17,15-16 [nota]) — http://www.vatican.va/content/paul-vi/it/encyclicals/documents/hf_p-vi_enc_06081964_ecclesiam.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Gv 17,21) — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Gv 17,21) — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Udienza Generale del 27 agosto 2014: La Chiesa - 4. Una e Santa (Gv 17,21) — https://www.vatican.va/content/francesco/it/audiences/2014/documents/papa-francesco_20140827_udienza-generale.html
+- Udienza Generale dell'8 ottobre 2014: La Chiesa - 8. I cristiani non cattolici (Gv 17,11) — https://www.vatican.va/content/francesco/it/audiences/2014/documents/papa-francesco_20141008_udienza-generale.html
+- Udienza Generale del 17 aprile 2019, Catechesi - Pasqua: la preghiera al Padre nella prova (Gv 17,1) — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190417_udienza-generale.html
+- Udienza Generale del 20 gennaio 2021: Catechesi - La preghiera per l’unità dei cristiani (Gv 17,21) — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20210120_udienza-generale.html
+- Udienza Generale del 20 gennaio 2021: Catechesi - La preghiera per l’unità dei cristiani (Gv 17,21) — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20210120_udienza-generale.html
+- Udienza Generale dell'8 febbraio 2023 - Catechesi. Il viaggio apostolico nella Repubblica Democratica del Congo e in Sud Sudan (Gv 17,21) — https://www.vatican.va/content/francesco/it/audiences/2023/documents/20230208-udienza-generale.html
+- Udienza Generale del 10 maggio 2023 (Gv 17,11) — https://www.vatican.va/content/francesco/it/audiences/2023/documents/20230510-udienza-generale.html
+- Santa Messa e Canonizzazione dei Beati Antonio Primaldo e Compagni, Laura di Santa Caterina da Siena e Maria Guadalupe García Zavala (12 maggio 2013) (Gv 17,20) — https://www.vatican.va/content/francesco/it/homilies/2013/documents/papa-francesco_20130512_omelia-canonizzazioni.html
+- Santa Messa e Canonizzazione dei Beati Antonio Primaldo e Compagni, Laura di Santa Caterina da Siena e Maria Guadalupe García Zavala (12 maggio 2013) (Gv 17,26) — https://www.vatican.va/content/francesco/it/homilies/2013/documents/papa-francesco_20130512_omelia-canonizzazioni.html
+- Santa Messa di Beatificazione di Paul Yun Ji-Chung e 123 compagni martiri alla Porta di Gwanghwamun (Seoul, 16 agosto 2014) (Gv 17,14) — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20140816_corea-omelia-beatificazione.html
+- Santa Messa e Canonizzazioni di 4 Beate (17 maggio 2015) (Gv 17,11) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150517_omelia-canonizzazioni.html
+- Viaggio Apostolico - Ecuador: Santa Messa nel Parco del Bicentenario (Quito, 7 luglio 2015) (Gv 17,21) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150707_ecuador-omelia-bicentenario.html
+- Viaggio Apostolico - Ecuador: Santa Messa nel Parco del Bicentenario (Quito, 7 luglio 2015) (Gv 17,19) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150707_ecuador-omelia-bicentenario.html
+- Viaggio Apostolico - Cuba: Celebrazione dei Vespri con Sacerdoti, Consacrati e Seminaristi nella Cattedrale a La Habana (20 settembre 2015) (Gv 17,20) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150920_cuba-omelia-vespri.html
+- Solennità della Conversione di San Paolo Apostolo - Celebrazione dei Vespri (25 gennaio 2016) (Gv 17,21) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160125_vespri-conversione-san-paolo.html
+- Viaggio Apostolico in Svezia: Preghiera Ecumenica comune nella Cattedrale Luterana di Lund (31 ottobre 2016) (Gv 17,21) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20161031_omelia-svezia-lund.html
+- Viaggio Apostolico in Svezia: Preghiera Ecumenica comune nella Cattedrale Luterana di Lund (31 ottobre 2016) (Gv 17,21) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20161031_omelia-svezia-lund.html
+- Solennità della Conversione di San Paolo Apostolo - Celebrazione dei Secondi Vespri (25 gennaio 2017) (Gv 17,21) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170125_vespri-conversione-san-paolo.html
+- Viaggio Apostolico in Cile: Santa Messa nell’aeroporto di Maquehue (Temuco, 17 gennaio 2018) (Gv 17,21) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180117_omelia-cile-temuco.html
+- Viaggio Apostolico in Perù: Preghiera dell'Ora Media con Religiose di vita contemplativa nel Santuario del Señor de los Milagros (Lima, 21 gennaio 2018) (Gv 17,21) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180121_omelia-peru-lima-preghiera.html
+- Momento straordinario di preghiera presieduto dal Santo Padre (27 marzo 2020) (Gv 17,21) — https://www.vatican.va/content/francesco/it/homilies/2020/documents/papa-francesco_20200327_omelia-epidemia.html
+- Santa Messa per i Fedeli del Myanmar residenti a Roma (16 maggio 2021) (Gv 17,1) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/papa-francesco_20210516_omelia-fedeli-myanmar.html
+- Santa Messa per i Fedeli del Myanmar residenti a Roma (16 maggio 2021) (Gv 17,21) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/papa-francesco_20210516_omelia-fedeli-myanmar.html
+- Solennità della Conversione di San Paolo Apostolo - Celebrazione dei Secondi Vespri (25 gennaio 2022) (Gv 17,21) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220125_vespri-unitacristiani.html
+- Memoria di San Giovanni XXIII, papa – Santa Messa, 60° anniversario dell’inizio del Concilio Ecumenico Vaticano II (11 ottobre 2022) (Gv 17,21) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20221011-omelia-60concilio.html
+- Veglia ecumenica di preghiera (30 settembre 2023) (Gv 17,21) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230930-vegliaecumenica.html
+- Solennità della Conversione di San Paolo Apostolo - Celebrazione dei Secondi Vespri (25 gennaio 2024) (Gv 17,21) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20240125-vespri-unita-cristiani.html
+- Preghiera Ecumenica con i Partecipanti al Sinodo (11 ottobre 2024) (Gv 17,22) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20241011-omelia-veglia-ecumenica.html

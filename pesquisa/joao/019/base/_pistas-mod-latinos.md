@@ -1,0 +1,39 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Epistolae, col. 0096 (cc 7300): «Joan. XIX, 24» (v. 24)
+- Augustinus Hipponensis, De Genesi ad litteram, col. 0304 (cc 7302): «Joan. XIX, 30» (v. 30)
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0110 (cc 7329): «Joan. XIX, 29» (v. 29)
+- Santo Agostinho (354–430): mais 23 lugar(es) que citam ou tratam Jo 19, fora do teto.
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1172C (cc 6956): «Joan. XIX, 28» (v. 28)
+- Ambrosius Mediolanensis, De Abraham, col. 0437C (cc 6947): «Joan. XIX, 36 (nota de Migne)» (v. 36)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1176B (cc 6956): «Joan. XIX, 28» (v. 28)
+- Santo Ambrósio (c. 340–397): mais 14 lugar(es) que citam ou tratam Jo 19, fora do teto.
+- Hieronymus Stridonensis, De virginitate B. Mariae, col. 0195B (cc 7155): «Joan. XIX, 25» (v. 25)
+- Hieronymus Stridonensis, Commentaria in Abacuc, col. 1294B (cc 7174): «Joan. XIX, 6» (v. 6)
+- Hieronymus Stridonensis, Commentaria in Zachariam, col. 1514C (cc 7181): «Joan. XIX» (v. 20)
+- São Jerônimo (c. 347–420), fora do comentário: mais 28 lugar(es) que citam ou tratam Jo 19, fora do teto.
+- Gregorius I, Expositio in psalmos poenitentiales, col. 0551B (cc 8104): «Joan. XIX, 30 (nota de Migne)» (v. 30)
+- Gregorius I, Moralia, col. 0956C (cc 21427): «Joan. XIX, 30» (v. 30)
+- Gregorius I, Moralia II, col. 0506A (cc 8054): «Joan. XIX, 15 (nota de Migne)» (v. 15)
+- São Gregório Magno (c. 540–604): mais 10 lugar(es) que citam ou tratam Jo 19, fora do teto.
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0481B (cc 21450): «Joan. XIX, 28 (nota de Migne)» (v. 28)
+- Hilarius Pictaviensis, De Trinitate, col. 0192B (cc 6871): «Joan. XIX, 27 (nota de Migne)» (v. 27)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0730C (cc 21450): «Joan. XIX, 30» (v. 30)
+- Santo Hilário de Poitiers (c. 310–367): mais 7 lugar(es) que citam ou tratam Jo 19, fora do teto.
+- Leo I, Sermones, col. 0346A (cc 7631): «Joan. XIX, 12» (v. 12)
+- Leo I, Sermones, col. 0324B (cc 7631): «Joan. XIX, 30» (v. 30)
+- Leo I, Epistolae, col. 0701C (cc 7630): «Joan. XIX, 34» (v. 34)
+- São Leão Magno (m. 461): mais 2 lugar(es) que citam ou tratam Jo 19, fora do teto.
+- Cyprianus Carthaginensis, De unitate ecclesiae, col. 0505A (cc 127): «Joan. XIX, 23» (v. 23)
+- Cyprianus Carthaginensis, De oratione dominica, col. 0537B (cc 125): «Joan. XIX, 11» (v. 11)
+- Tertullianus, De carne Christi, col. 0792A (cc 67): «Joan., XIX»
+- Tertullianus, De corona militis, col. 0092B (cc 68): «Joann. XIX, 34» (v. 34)
+- Tertullianus, De pudicitia, col. 1028B (cc 74): «Joan. XIX, 34» (v. 34)
+- Bernardus Claraevallensis, In Dominica Palmarum, col. 0258A (cc 11218): «Joan. XIX, 15» (v. 15)
+- Bernardus Claraevallensis, De laudibus Virginis Matris, col. 0079C (cc 11211): «Joan. XIX, 15» (v. 15)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0558B (cc 11257): «Joan. XIX, 36» (v. 36)
+- São Bernardo de Claraval (1090–1153): mais 17 lugar(es) que citam ou tratam Jo 19, fora do teto.
+- Fulgentius Ruspensis, Libri ad Trasimundum, col. 0289D (cc 7812): «Joan. XIX, 38 (nota de Migne)» (v. 38)
+- Eucherius Lugdunensis, Instructiones, col. 0810D (cc 7551): «Joan. XIX, 34 (nota de Migne)» (v. 34)
+- Beda, Hexaemeron, col. 0035C (cc 8466): «Joan. XIX, 30» (v. 30)
+- Outros Padres latinos (vários): mais 39 lugar(es) que citam ou tratam Jo 19, fora do teto.

@@ -1,0 +1,32 @@
+# Liturgia: João 8 nos comuns, santos, defuntos e rituais
+- Autor: Liturgia da Igreja
+- Obra: Lecionário (comuns, defuntos, santoral, rituais, votivas)
+- Passagem: Jo 8; 20 indicação(ões)
+- Edição: tabelas de Felix Just, S.J.
+- Fonte: https://catholic-resources.org/Lectionary/ (tabelas 2002USL)
+- Cobre: indicações de uso
+- Oriental: não
+- Língua: en
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/joao-mod-igreja.py
+- Uso: só base litúrgica
+
+- **2002USL-Masses-Baptism**: LM #756; OBC ##186-188: 1) Exod 17:3-7 2) Ezek 36:24-28 3) Ezek 47:1-9, 12 | LM #757; OBC ##189-194: 1) Rom 6:3-5 2) Rom 8:28-32 3) 1 Cor 12:12-13 4) Gal 3:26-28 5) Eph 4:1-6 6) 1 Pet 2:4-5, 9-10 | LM #758; OBC ##195-197: 1) Ps 23:1b-3a, 3b-4, 5, 6 2
+- **2002USL-Masses-Commons**: 737-742: Common of Holy Men and Women | 737: Reading I from the OT 1) Gen 12:1-4a 2) Lev 19:1-2, 17-18 3) Deut 6:3-9 4) Deut 10:8-9 5) 1 Kgs 19:4-9a, 11-15a 6) 1 Kgs 19:16b, 19-21 7) Tob 8:4b-8 (Vulg. 8:5-7) 8) Tob 12:6-14a (Vulg. 12:6-13) 9) Jdt 8:2
+- **2002USL-Masses-Rituals**: 751-755: Christian Initiation apart from the Easter Vigil | 751: The following readings from the OT may be used or the readings from the OT for the Easter Vigil may be chosen. 1) Gen 15:1-6, 18a 2) Gen 17:1-8 3) Gen 35:1-4, 6-7a 4) Deut 30:15-20 5) J
+- **2002USL-Masses-Rituals**: 756-760: 2. Conferral of Infant Baptism [See also the webpage on Baptism of Children ] | 756: 1) Exod 17:3-7 2) Ezek 36:24-28 3) Ezek 47:1-9, 12 | 757: 1) Rom 6:3-5 2) Rom 8:28-32 3) 1 Cor 12:12-13 4) Gal 3:26-28 5) Eph 4:1-6 6) 1 Pet 2:4-5, 9-10 | 7
+- **2002USL-Masses-Various**: 852-856: 7. For Religious | 852: 1) 1 Kgs 19:4-9a, 11-15a 2) Cant 8:6-7 3) Isa 61:9-11 4) Hos 2:16, 21-22 | 853: 1) Acts 2:42-47 2) 1 Cor 1:22-31 3) 1 Cor 7:25-35 4) Phil 2:1-4 5) 1 Pet 1:3-9 6) Rev 3:14b, 20-22 | 854: 1) Ps 19:9, 10, 11 2) Ps 27:1, 
+- **2002USL-Masses-Various**: 862-866: 9. For the Laity | 862: 1) Ezek 36:24-28 2) Joel 3:1a-5 | 863: 1) Acts 2:1-11 2) Rom 6:2-4, 12-14 3) Rom 8:31b-39 4) Rom 12:1-13 5) 1 Cor 12:3b-7, 12-13 6) Eph 1:3-14 7) Eph 4:1-6 8) 1 Pet 2:4-10 | 864: 1) Ps 85:2-4 2) Ps 100:2, 3, 4, 5 3) P
+- **2002USL-Masses-Various**: 882-886: 13. For the Country or a City or For Those Who Serve in Public Office or For the Congress or For the President or For the Progress of Peoples | 882: 1) Gen 1:26—2:3 2) Gen 2:4b-9, 15 3) Gen 4:3-10 4) Num 6:22-27 5) 1 Kgs 3:11-14 6) Esth 4:17
+- **2002USL-Sanctoral**: 513 | Jan. 17 +Jan. 19 - SJ | St. Anthony, abbot | Mem. | Common of Holy Men and Women: For Religious | Eph 6:10-13, 18 (#740.8) | Ps 16:1-2a+5, 7-8, 11 (#739.3) | x | John 8:31b-32 (#741.9) | Matt 19:16-26
+- **2002USL-Sanctoral**: 566 | May 20 | St. Bernardine of Siena, priest | . | Common of Pastors: For Missionaries | Acts 4:8-12 | Ps 40:2+4ab, 7-8a, 8b-9, 10, 11 (#721.3) | x | John 8:12 (#741.8) | Luke 9:57-62 (#742.19)
+- **2002USL-Sanctoral**: 569 | May 25 | St. Mary Magdalene de’ Pazzi, virgin | . | Common of Virgins, or Common of Holy Men and Women: For Religious | 1 Cor 7:25-35 (#734.1) | Ps 148:1bc-2, 11-13a, 13c-14 (#733.2) | x | John 8:31b-32 (#741.9) | Mark 3:31-35 (#742.14)
+- **2002USL-Sanctoral**: 607 | July 29 | Sts. Martha, Mary, and Lazarus* | Mem. | Common of Holy Men and Women, except PROPER Gospel: | 1 John 4:7-16 (#740.17) | Ps 34:2-3, 4-5, 6-7, 8-9, 10-11 (#739.5) | x | John 8:12 (#741.8) | John 11:19-27 or Luke 10:38-42
+- **2002USL-Sanctoral**: 617 | Aug. 8 | St. Dominic, priest | Mem. | Common of Pastors: For Missionaries, or Common of Holy Men and Women: For Religious | 1 Cor 2:1-10a (#728.2) | Ps 96:1-2a, 2b-3, 7-8a, 10 (#721.5) | x | John 8:12 (#741.8) | Luke 9:57-62 (#742.19)
+- **2002USL-Sanctoral**: 618 | Aug. 10 | St. Lawrence, deacon and martyr | Feast | PROPER | 2 Cor 9:6-10 | Ps 112:1-2, 5-6, 7-8, 9 | x | John 8:12bc | John 12:24-26
+- **2002USL-Sanctoral**: 623A | Aug. 12 | St. Jane Frances de Chantal, religious [ previously Dec. 12 or Aug. 18 ] | . | Common of Holy Men and Women: For Religious | Prov 31:10-13, 19-20, 30-31 (#737.11) | Ps 131:1bcde, 2, 3 (#739.9) | x | John 8:31b-32 (#741.9) | Mark 3:31
+- **2002USL-Sanctoral**: 632 | Aug. 27 | St. Monica | Mem. | Common of Holy Men and Women | Sir 26:1-4, 13-16 (#737.14) | Ps 131:1bcde, 2, 3 (#739.9) | x | John 8:12 (#741.8) | Luke 7:11-17
+- **2002USL-Sanctoral**: 652 | Oct. 6 | St. Bruno, priest | . | Common of Pastors, or Common of Holy Men and Women: For Religious | Phil 3:8-14 (#740.9) | Ps 1:1-2, 3, 4+6 (#739.1) | x | John 8:12 (#741.8) | Luke 9:57-62 (#742.19)
+- **2002USL-Sanctoral**: 654 | Oct. 9 | St. Denis, bishop and martyr, and his companions, martyrs | . | Common of Martyrs | 2 Cor 6:4-10 (#716.4) | Ps 126:1bc-2ab, 2cd-3, 4-5, 6 (#715.4) | x | John 8:12 (#741.8) | Matt 5:13-16 (#742.2)
+- **2002USL-Sanctoral**: 658 | Oct. 16 | St. Hedwig, religious | . | Common of Holy Men and Women: For Religious | Sir 26:1-4, 13-16 (#737.14) | Ps 128:1-2, 3, 4-5 (#739.8) | x | John 8:31b-32 (#741.9) | Mark 3:31-35 (#742.14)
+- **2002USL-Sanctoral**: 664 | Oct. 23 | St. John of Capistrano, priest | . | Common of Pastors: For Missionaries | 2 Cor 5:14-20 (#722.7) | Ps 16:1b-2a+5, 7-8, 11 (#721.1) | x | John 8:12 (#741.8) | Luke 9:57-62 (#742.19)
+- **2002USL-Sanctoral**: 683 | Nov. 23 | St. Columban, abbot | . | Common of Pastors: For Missionaries, or Common of Holy Men and Women: For Religious | Isa 52:7-10 (#719.5) | Ps 96:1-2a, 2b-3, 7-8a, 10 (#721.5) | x | John 8:12 (#741.8) | Luke 9:57-62 (#742.19)

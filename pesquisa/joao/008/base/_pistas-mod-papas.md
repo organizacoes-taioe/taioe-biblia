@@ -1,0 +1,96 @@
+# Pistas (mod-papas)
+
+- Redemptor Hominis (4 de março de 1979) (Jo 8, 11 [nota]), só cita — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_04031979_redemptor-hominis.html
+- Audiência Geral de 12 de setembro de 2018 - Os Mandamentos 8 (Jo 8, 34), só cita — https://www.vatican.va/content/francesco/pt/audiences/2018/documents/papa-francesco_20180912_udienza-generale.html
+- Evangelium Vitae (25 de março de 1995) (Jo 8, 34), só cita — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Evangelium Vitae (25 de março de 1995) (Jo 8, 44), só cita — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- 19 settembre 1990 (Gv 8, 44), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900919.html
+- 8 de outubro de 2003 (Jo 8, 12), só cita — http://www.vatican.va/content/john-paul-ii/pt/audiences/2003/documents/hf_jp-ii_aud_20031008.html
+- Pastores Dabo Vobis (25 de março de 1992) (Jo 8, 34-36), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_25031992_pastores-dabo-vobis.html
+- Veritatis Splendor (6 de agosto de 1993) (Jo 8, 44), só cita — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html
+- Veritatis Splendor (6 de agosto de 1993) (Jo 8, 32), só cita — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html
+- 24 giugno 1987 (Gv 8, 29), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870624.html
+- 26 agosto 1987 (Gv 8, 30), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870826.html
+- 30 settembre 1987 (Gv 8, 15), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870930.html
+- 4 novembre 1987 (Gv 8,11), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871104.html
+- 3 agosto 1988 (Gv 8, 34-36), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880803.html
+- 3 agosto 1988 (Gv 8, 42-44), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880803.html
+- Centesimus Annus (1º de maio de 1991) (Jo 8, 31-32), só cita — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_01051991_centesimus-annus.html
+- Novo Millennio Ineunte (6 de janeiro de 2001) (Jo 8,12), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/2001/documents/hf_jp-ii_apl_20010106_novo-millennio-ineunte.html
+- Caritas in veritate (29 de junho de 2009) (Jo 8, 32), só cita — http://www.vatican.va/content/benedict-xvi/pt/encyclicals/documents/hf_ben-xvi_enc_20090629_caritas-in-veritate.html
+- Gaudium et spes (Gv 8,34 [nota]), só cita — cache/2corintios/modernos5/vat/gs.html
+- Gaudium et spes (Io. 8, 34 [nota]), só cita — cache/2corintios/modernos5/vat/gsla.html
+- Reconciliatio et Paenitentia (2 dicembre 1984) (Gv 8,11), só cita — http://www.vatican.va/content/john-paul-ii/it/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html
+- Quaresima 2018: "Per il dilagare dell’iniquità, si raffredderà l’amore di molti" (Mt 24,12) (Gv 8,44), só cita — https://www.vatican.va/content/francesco/it/messages/lent/documents/papa-francesco_20171101_messaggio-quaresima2018.html
+- 24 febbraio 1993, Celebrazione Eucaristica nella Basilica di Santa Sabina all'Aventino nel Mercoledì delle Ceneri (Gv 8, 44), só cita — http://www.vatican.va/content/john-paul-ii/it/homilies/1993/documents/hf_jp-ii_hom_19930224_ceneri.html
+- Quaresima 1987 (Gv 8, 32), só cita — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_03031987_lent-1987.html
+- Santa Messa con i Nuovi Cardinali e il Collegio Cardinalizio (15 febbraio 2015) (Gv 8,41), só cita — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150215_omelia-nuovi-cardinali.html
+- Udienza Generale del 12 settembre 2018: Catechesi sui Comandamenti: 8. Il giorno del riposo, profezia di liberazione (Gv 8,34), só cita — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20180912_udienza-generale.html
+- 4 febbraio 1987 (Gv 8, 56-58) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870204.html
+- 29 aprile 1987 (Gv 8, 28) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870429.html
+- 13 maggio 1987 (Gv 8, 58) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870513.html
+- 24 giugno 1987 (Gv 8, 42) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870624.html
+- 15 luglio 1987 (Gv 8, 28-29) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870715.html
+- 26 agosto 1987 (Gv 8, 58) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870826.html
+- 26 agosto 1987 (Gv 8, 24) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870826.html
+- 2 settembre 1987 (Gv 8, 58) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870902.html
+- 2 settembre 1987 (Gv 8, 14) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870902.html
+- 9 settembre 1987 (Gv 8, 12) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870909.html
+- 7 ottobre 1987 (Gv 8, 7) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871007.html
+- 14 ottobre 1987 (Gv 8, 58) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871014.html
+- 27 gennaio 1988 (Gv 8, 58) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880127.html
+- 3 febbraio 1988 (Gv 8, 46) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880203.html
+- 10 febbraio 1988 (Gv 8, 46) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880210.html
+- 10 febbraio 1988 (Gv 8, 1-11) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880210.html
+- 23 marzo 1988 (Gv 8, 58) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880323.html
+- 1° giugno 1988 (Gv 8, 12) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880601.html
+- 8 giugno 1988 (Gv 8, 28) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880608.html
+- 27 luglio 1988 (Gv 8, 44) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880727.html
+- 3 agosto 1988 (Gv 8, 32) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880803.html
+- 3 agosto 1988 (Gv 8, 36) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880803.html
+- 10 agosto 1988 (Gv 8, 44) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880810.html
+- 24 agosto 1988 (Gv 8, 36) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880824.html
+- 28 settembre 1988 (Gv 8, 58) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880928.html
+- 8 marzo 1989 (Gv 8, 28) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890308.html
+- 7 novembre 1990 (Gv 8, 2) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19901107.html
+- 10 aprile 1991 (Gv 8, 36) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910410.html
+- Caritas in veritate (29 de junho de 2009) (Jo 8, 32) — http://www.vatican.va/content/benedict-xvi/pt/encyclicals/documents/hf_ben-xvi_enc_20090629_caritas-in-veritate.html
+- Reconciliatio et Paenitentia (2 de dezembro de 1984) (Jo 8, 16 [nota]) — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html
+- Reconciliatio et Paenitentia (2 de dezembro de 1984) (Jo 8, 11 [nota]) — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Jo 8, 44) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Jo 8, 3-11) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Jo 8, 3-11) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Mulieris Dignitatem (15 de agosto de 1988) (João 8, 3-11) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Jo 8, 44) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Fides et Ratio (14 de setembro de 1998) (Jo 8, 32) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
+- Evangelium Vitae (25 de março de 1995) (Jo 8, 44) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Evangelium Vitae (25 de março de 1995) (Jo 8, 12) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Jo 8, 1-11) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Jo 8, 1-11) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- Fratelli tutti (3 de outubro de 2020) (Jo 8, 48) — https://www.vatican.va/content/francesco/pt/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html
+- Redemptor Hominis (4 de março de 1979) (Jo 8, 32 [nota]) — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_04031979_redemptor-hominis.html
+- Mulieris Dignitatem (15 agosto 1988) (Gv 8, 44) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Mulieris Dignitatem (15 agosto 1988) (Gv 8, 3-11) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Mulieris Dignitatem (15 agosto 1988) (Gv 8, 3-11) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Mulieris Dignitatem (15 agosto 1988) (Giovanni 8, 3-11) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Mulieris Dignitatem (15 agosto 1988) (Gv 8, 44) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- 2 giugno 1999 (Gv 8, 44) — http://www.vatican.va/content/john-paul-ii/it/audiences/1999/documents/hf_jp-ii_aud_02061999.html
+- 16 febbraio 1994, Mercoledì delle Ceneri - Basilica di Santa Sabina (Gv 8, 44) — http://www.vatican.va/content/john-paul-ii/it/homilies/1994/documents/hf_jp-ii_hom_19940216_santa-sabina.html
+- Santa Messa per il Giubileo dei Detenuti (14 dicembre 2025) (Gv 8,1-11) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20251214-giubileo-detenuti.html
+- Viaggio Apostolico in Spagna: Santa Messa nella Basilica della Sagrada Família (Barcellona, 10 giugno 2026) (Gv 8,24) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260610-spagna-messa-sagrada-familia.html
+- Viaggio Apostolico in Spagna: Santa Messa nella Basilica della Sagrada Família (Barcellona, 10 giugno 2026) (Gv 8,28) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260610-spagna-messa-sagrada-familia.html
+- Cappella Papale per le Esequie del Signor Cardinale Camillo Ruini (18 giugno 2026) (Gv 8,32) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260618-esequie-cardinale-ruini.html
+- Udienza Generale del 22 dicembre 2021 - Catechesi: La nascita di Gesù (Gv 8,12) — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20211222_udienza-generale.html
+- Udienza Generale del 25 ottobre 2023 - Catechesi. La passione per l’evangelizzazione: lo zelo apostolico del credente. 24. I Santi Cirillo e Metodio, apostoli degli Slavi (Gv 8,12) — https://www.vatican.va/content/francesco/it/audiences/2023/documents/20231025-udienza-generale.html
+- Udienza Generale del 5 giugno 2024 - Ciclo di Catechesi. Lo Spirito e la Sposa. Lo Spirito Santo guida il popolo di Dio incontro a Gesù nostra speranza. 2. “Il vento soffia dove vuole”. Dove c’è lo Spirito di Dio c’è libertà (Gv 8,36) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20240605-udienza-generale.html
+- Per superare il deserto (20 marzo 2018) (Giovanni 8, 21-30) — https://www.vatican.va/content/francesco/it/cotidie/2018/documents/papa-francesco-cotidie_20180320_per-superare-il-deserto.html
+- Lumen fidei (29 giugno 2013) (Gv 8,56) — https://www.vatican.va/content/francesco/it/encyclicals/documents/papa-francesco_20130629_enciclica-lumen-fidei.html
+- Santa Messa nella Parrocchia di Sant'Anna in Vaticano (17 marzo 2013) (Gv 8,1) — https://www.vatican.va/content/francesco/it/homilies/2013/documents/papa-francesco_20130317_omelia-santa-anna.html
+- Santa Messa per la Giornata "Evangelium Vitae" (16 giugno 2013) (Gv 8,32) — https://www.vatican.va/content/francesco/it/homilies/2013/documents/papa-francesco_20130616_omelia-evangelium-vitae.html
+- Santa Messa del Crisma (29 marzo 2018) (Gv 8,11) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180329_omelia-crisma.html
+- Celebrazione penitenziale (29 marzo 2019) (Gv 8,6) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190329_omelia-penitenza.html
+- Viaggio Apostolico a Malta: Santa Messa (Floriana, 3 aprile 2022) (Gv 8,2) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220403-malta-messa-floriana.html
+- Viaggio Apostolico in Sud Sudan: Santa Messa presso il Mausoleo "John Garang" (Giuba, 5 febbraio 2023) (Gv 8,12) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230205-omelia-sudsudan.html
+- Giubileo del Mondo del Volontariato – Santa Messa (9 marzo 2025) (Gv 8,44) — https://www.vatican.va/content/francesco/it/homilies/2025/documents/20250309-omelia-giubileo-volontariato.html
+- Giubileo degli Ammalati e del Mondo della Sanità - Santa Messa (6 aprile 2025) (Gv 8,1-11) — https://www.vatican.va/content/francesco/it/homilies/2025/documents/20250406-omelia-giubileo-ammalati.html
+- Quaresima 2020: «Vi supplichiamo in nome di Cristo: lasciatevi riconciliare con Dio» (2Cor 5,20) (Gv 8,45) — https://www.vatican.va/content/francesco/it/messages/lent/documents/papa-francesco_20191007_messaggio-quaresima2020.html

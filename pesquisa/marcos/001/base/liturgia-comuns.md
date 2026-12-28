@@ -1,0 +1,32 @@
+# Liturgia: Marcos 1 nos comuns, santos, defuntos e rituais
+- Autor: Liturgia da Igreja
+- Obra: Lecionário (comuns, defuntos, santoral, rituais, votivas)
+- Passagem: Mc 1; 20 indicação(ões)
+- Edição: tabelas de Felix Just, S.J.
+- Fonte: https://catholic-resources.org/Lectionary/ (tabelas 2002USL)
+- Cobre: indicações de uso
+- Oriental: não
+- Língua: en
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/mc-mod-igreja.py
+- Uso: só base litúrgica
+
+- **2002USL-Masses-Baptism**: LM #756; OBC ##186-188: 1) Exod 17:3-7 2) Ezek 36:24-28 3) Ezek 47:1-9, 12 | LM #757; OBC ##189-194: 1) Rom 6:3-5 2) Rom 8:28-32 3) 1 Cor 12:12-13 4) Gal 3:26-28 5) Eph 4:1-6 6) 1 Pet 2:4-5, 9-10 | LM #758; OBC ##195-197: 1) Ps 23:1b-3a, 3b-4, 5, 6 2
+- **2002USL-Masses-Commons**: 719-724: Common of Pastors | 719: Reading from the OT 1) Exod 32:7-14 2) Deut 10:8-9 3) 1 Sam 16:1b, 6-13a 4) Isa 6:1-8 5) Isa 52:7-10 6) Isa 61:1-3a 7) Jer 1:4-9 8) Ezek 3:17-21 9) Ezek 34:11-16 720: Reading I from the NT during Easter 1) Acts 13:46
+- **2002USL-Masses-Rituals**: 751-755: Christian Initiation apart from the Easter Vigil | 751: The following readings from the OT may be used or the readings from the OT for the Easter Vigil may be chosen. 1) Gen 15:1-6, 18a 2) Gen 17:1-8 3) Gen 35:1-4, 6-7a 4) Deut 30:15-20 5) J
+- **2002USL-Masses-Rituals**: 756-760: 2. Conferral of Infant Baptism [See also the webpage on Baptism of Children ] | 756: 1) Exod 17:3-7 2) Ezek 36:24-28 3) Ezek 47:1-9, 12 | 757: 1) Rom 6:3-5 2) Rom 8:28-32 3) 1 Cor 12:12-13 4) Gal 3:26-28 5) Eph 4:1-6 6) 1 Pet 2:4-5, 9-10 | 7
+- **2002USL-Masses-Rituals**: 764-768: 4. Confirmation | 764: 1) Isa 11:1-4ab 2) Isa 42:1-3 3) Isa 61:1-3abcd, 6ab, 8c-9 4) Ezek 36:24-28 5) Joel 2:23a, 26—3:1-3a | 765: 1) Acts 1:3-8 2) Acts 2:1-6, 14, 22b-23, 32-33 3) Acts 8:1bc, 4, 14-17 4) Acts 10:1, 33-34a, 37-44 5) Acts 19:
+- **2002USL-Masses-Rituals**: 775-779: III. For Admission to Candidacy for the Diaconate and the Priesthood | 775: 1) Deut 1:9-14 2) Sir 39:1b, 5-8 3) Isa 6:1-2a, 3-8 4) Jer 1:4-9 | 776: 1) Acts 14:21-23 2) 1 Cor 9:16-19, 22-23 3) 1 Cor 12:4-11 4) 2 Tim 3:10-12, 14-15 | 777: 1) P
+- **2002USL-Masses-Rituals**: 780-784: IV. For the Conferral of Ministries: 1. Institution of Readers | 780: 1) Deut 6:3-9 2) Deut 30:10-14 3) Neh 8:2-4a, 5-6, 8-10 4) Isa 55:10-11 | 781: 1) 1 Cor 2:1-5 2) 2 Tim 3:14-17 3) 2 Tim 4:1-5 4) Heb 4:12-13 5) 1 John 1:1-4 | 782: 1) Ps 1
+- **2002USL-Masses-Various**: 857-861: 8. For Vocations to Holy Orders or Religious Life | 857: 1) Gen 12:1-4a 2) Exod 3:1-6, 9-12 3) 1 Sam 3:1-10 4) 1 Kgs 19:16b, 19-21 5) Isa 6:1, 6-8 6) Jer 1:4-9 7) Jer 20:7-9 | 858: 1) 2 Cor 5:14-20 2) Phil 3:8-14 3) Heb 5:1-10 | 859: 1) Ps 1
+- **2002USL-Masses-Various**: 892-896: 15. For Reconciliation | 892: 1) Isa 55:1-3, 6-9 2) Jer 31:31-34 3) Amos 5:4, 14-15, 21-24 | 893: 1) Acts 3:13-15, 17-19 2) 2 Cor 5:17—6:2 3) 1 John 2:1-5 | 894: 1) Ps 51:3-4, 12-13, 14-15 2) Ps 130:1-2, 3-4ab, 4c-6, 7-8 | 895: 1) Ezek 33:11
+- **2002USL-Masses-Various**: 948-952: 27. For the Remission of Sins | 948: 1) Isa 55:6-9 2) Ezek 18:21-23, 30-32 3) Joel 2:12-18 4) Jon 3:1-10 | 949: 1) Rom 6:2-14 2) 1 John 1:5—2:2 | 950: 1) Ps 51:3-4, 5-6a, 12-13, 14+17 2) Ps 103:1-2, 3-4, 8-9, 11-12 3) Ps 130:1-2, 3-4, 5-6a, 
+- **2002USL-Sanctoral**: 526 | Feb. 3 +Feb. 4 - SJ | St. Ansgar, bishop | . | Common of Pastors: For Missionaries | Isa 52:7-10 (#719.5) | Ps 96:1-2a, 2b-3, 7-8a, 10 (#721.5) | x | Mark 1:17 (#723.3) | Mark 1:14-20 (#724.5)
+- **2002USL-Sanctoral**: 541 | March 17 | St. Patrick, bishop | . | Common of Pastors: For Missionaries | 1 Pet 4:7b-11 (#740.15) | Ps 96:1-2a, 2b-3, 7-8a, 10 (#721.5) | x | Mark 1:17 (#723.3) | Luke 5:1-11 (#724.7)
+- **2002USL-Sanctoral**: 556 | April 28 | St. Peter Chanel, priest and martyr | . | Common of Martyrs, or Common of Pastors: For Missionaries | 1 Cor 1:18-25 (#722.2) | Ps 117:1bc, 2 (#721.8) | x | Mark 1:17 (#723.3) | Mark 1:14-20 (#724.5)
+- **2002USL-Sanctoral**: 568 | May 25 | St. Gregory VII, pope, religious | . | Common of Pastors: For a Pope | Acts 20:17-18a, 28-32, 36 (#720.2) | Ps 110:1, 2, 3, 4 (#721.7) | x | Mark 1:17 (#723.3) | Matt 16:13-19 (#724.2)
+- **2002USL-Sanctoral**: 571A | May 29 | St. Paul VI, pope | . | Common of Pastors: For a Pope | 1 Cor 9:16-19, 22-23 (#722.4) | Ps 96:1-2a, 2b-3, 7-8a, 10 (#721.5) | x | Mark 1:17 (#723.3) | Matt 16:13-19 (#724.2)
+- **2002USL-Sanctoral**: 655 | Oct. 9 | St. John Leonardi, priest | . | Common of Pastors, or Common of Holy Men and Women: For Those Who Work for the Underprivileged | 2 Cor 4:1-2, 5-7 (#722.6) | Ps 96:1-2a, 2b-3, 7-8a, 10 (#721.5) | x | Mark 1:17 (#723.3) | Luke 5:1-11 (#7
+- **2002USL-Sanctoral**: 665 | Oct. 24 | St. Anthony Mary Claret, bishop | . | Common of Pastors: For Missionaries | Isa 52:7-10 (#719.5) | Ps 96:1-2a, 2b-3, 7-8a, 10 (#721.5) | x | Mark 1:17 (#723.3) | Mark 1:14-20 (#724.5)
+- **2002USL-Sanctoral**: 672 | Nov. 10 | St. Leo the Great, pope and doctor of the Church | Mem. | Common of Pastors: For a Pope, or Common of Doctors of the Church | Sir 39:6-10 (#725.4) | Ps 37:3-4, 5-6, 30-31 (#727.2) | x | Mark 1:17 (#723.3) | Matt 16:13-19 (#724.2)
+- **2002USL-Sanctoral**: 682 | Nov. 23 | St. Clement I, pope and martyr | . | Common of Martyrs, or Common of Pastors: For a Pope | 1 Pet 5:1-4 (#722.13) | Ps 89:2-3, 4-5, 21-22, 25+27 (#721.4) | x | Mark 1:17 (#723.3) | Matt 16:13-19 (#724.2)
+- **2002USL-Sanctoral**: 700 | Dec. 31 | St. Sylvester I, pope | . | Common of Pastors: For a Pope | Ezek 34:11-16 (#719.9) | Ps 23:1-3a, 4, 5, 6 (#721.2) | x | Mark 1:17 (#723.3) | Matt 16:13-19 (#724.2)

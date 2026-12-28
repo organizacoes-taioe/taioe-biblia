@@ -1,0 +1,42 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Sermones de diversis, col. 1629 (cc 7342): «Joan. V, 24» (v. 24)
+- Augustinus Hipponensis, Sermones de tempore, col. 1119 (cc 7335): «Joan. V, 28» (v. 28)
+- Augustinus Hipponensis, Epistolae, col. 0283 (cc 7300): «Joan. V, 18 (nota de Migne)» (v. 18)
+- Santo Agostinho (354–430): mais 51 lugar(es) que citam ou tratam Jo 5, fora do teto.
+- Ambrosius Mediolanensis, De Spiritu Sancto, col. 0735C (cc 6967): «Joan. V, 43 (nota de Migne)» (v. 43)
+- Ambrosius Mediolanensis, Epistolarum classis I, col. 0926D (cc 21400): «Joan. V, 18» (v. 18)
+- Ambrosius Mediolanensis, De Cain et Abel, col. 0332C (cc 6948): «Joan. V, 17 (nota de Migne)» (v. 17)
+- Santo Ambrósio (c. 340–397): mais 40 lugar(es) que citam ou tratam Jo 5, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0303C (cc 7170): «Joann. V, 28 (nota de Migne)» (v. 28)
+- Hieronymus Stridonensis, Dialogus contra Pelagianos, col. 0522A (cc 7158): «Joan. V, 5 (nota de Migne)» (v. 5)
+- Hieronymus Stridonensis, Epistolae, col. 0944 (cc 7132): «Joan. 5, 18 (nota de Migne)» (v. 18)
+- São Jerônimo (c. 347–420), fora do comentário: mais 35 lugar(es) que citam ou tratam Jo 5, fora do teto.
+- Gregorius I, Homiliae in Ezechielem, col. 1031D (cc 21412): «Joan. V, 28» (v. 28)
+- Gregorius I, Moralia, col. 0626B (cc 21427): «Joan. V, 46» (v. 46)
+- Gregorius I, Homiliae in Ezechielem, col. 0922C (cc 21412): «Joan. V, 8» (v. 8)
+- São Gregório Magno (c. 540–604): mais 19 lugar(es) que citam ou tratam Jo 5, fora do teto.
+- Hilarius Pictaviensis, De Trinitate, col. 0320C (cc 6871): «Joan. V, 21» (v. 21)
+- Hilarius Pictaviensis, De Trinitate, col. 0211B (cc 6871): «Joan. V, 18» (v. 18)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0267B (cc 21450): «Joan. V, 21» (v. 21)
+- Santo Hilário de Poitiers (c. 310–367): mais 37 lugar(es) que citam ou tratam Jo 5, fora do teto.
+- Leo I, Epistolae, col. 1167B (cc 7630): «Joan. V, 30 (nota de Migne)» (v. 30)
+- Leo I, Sermones, col. 0349A (cc 7631): «Joan. V, 46» (v. 46)
+- Leo I, Sermones, col. 0214D (cc 7631): «Joan. V, 19 (nota de Migne)» (v. 19)
+- São Leão Magno (m. 461): mais 1 lugar(es) que citam ou tratam Jo 5, fora do teto.
+- Cyprianus Carthaginensis, Epistolae 2, col. 0401B (cc 130): «Joan. V, 31» (v. 31)
+- Cyprianus Carthaginensis, De habitu virginum, col. 0442B (cc 119): «Joan. V, 14» (v. 14)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0688B (cc 21445): «Joan. V, 39» (v. 39)
+- São Cipriano de Cartago (m. 258): mais 1 lugar(es) que citam ou tratam Jo 5, fora do teto.
+- Tertullianus, Adversus Praxeam, col. 0181B (cc 64): «Joan. V, 36» (v. 36)
+- Tertullianus, Adversus Praxeam, col. 0181A (cc 64): «Joan. V, 17» (v. 17)
+- Tertullianus, De resurrectione carnis, col. 0847A (cc 75): «Joan., V» (v. 24)
+- Tertuliano (c. 160–c. 225): mais 10 lugar(es) que citam ou tratam Jo 5, fora do teto.
+- Bernardus Claraevallensis, De conversione, col. 0834B (cc 11194): «Joan. V. 25 (nota de Migne)» (v. 25)
+- Bernardus Claraevallensis, De diligendo Deo, col. 0982C (cc 11196): «Joan. V, 23» (v. 23)
+- Bernardus Claraevallensis, In tempore resurrectionis, col. 0283C (cc 11248): «Joan. V, 36 (nota de Migne)» (v. 36)
+- São Bernardo de Claraval (1090–1153): mais 18 lugar(es) que citam ou tratam Jo 5, fora do teto.
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0131C (cc 21404): «Joan. V, 35» (v. 35)
+- Fulgentius Ruspensis, De incarnatione filii Dei, col. 0585A (cc 7806): «Joan. V, 32» (v. 32)
+- Fulgentius Ruspensis, De veritate praedestinationis, col. 0667B (cc 7808): «Joan. V, 28» (v. 28)
+- Outros Padres latinos (vários): mais 78 lugar(es) que citam ou tratam Jo 5, fora do teto.

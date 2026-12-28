@@ -1,0 +1,21 @@
+# Pistas (mod-escriva)
+
+- 26 (Jo 14,6) — https://escriva.org/es/amigos-de-dios/26/
+- 127 (Jo 14,6) — https://escriva.org/es/amigos-de-dios/127/
+- 306 (Jo 14,6,23) — https://escriva.org/es/amigos-de-dios/306/
+- 110 (Jo 14,6) — https://escriva.org/es/en-dialogo-con-el-se%C3%B1or/110/
+- 1 (Jo 14,6) — https://escriva.org/es/cartas-2/32/
+- 21 (Jo 14,6) — https://escriva.org/es/cartas-2/52/
+- 115 (Jo 14,9) — https://escriva.org/es/es-cristo-que-pasa/115/
+- 52 (Jo 14,9) — https://escriva.org/es/amigos-de-dios/52/
+- 64 (Jo 14,9) — https://escriva.org/es/en-dialogo-con-el-se%C3%B1or/64/
+- 93 (Jo 14,13) — https://escriva.org/es/cartas-1/179/
+- 128 (Jo 14,16,17) — https://escriva.org/es/es-cristo-que-pasa/128/
+- 149 (Jo 14,18) — https://escriva.org/es/surco/149/
+- 118 (Jo 14,21) — https://escriva.org/es/es-cristo-que-pasa/118/
+- 170 (Jo 14,21,23) — https://escriva.org/es/es-cristo-que-pasa/170/
+- 19 (Jo 14,21) — https://escriva.org/es/cartas-1/42/
+- 84 (Jo 14,23) — https://escriva.org/es/es-cristo-que-pasa/84/
+- 103 (Jo 14,23) — https://escriva.org/es/es-cristo-que-pasa/103/
+- 258 (Jo 14,27) — https://escriva.org/es/camino/258/
+- 117 (Jo 14,27) — https://escriva.org/es/amigos-de-dios/117/

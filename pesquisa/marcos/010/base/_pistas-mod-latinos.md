@@ -1,0 +1,25 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0496 (cc 7329): «Marc. X, 18» (v. 18)
+- Augustinus Hipponensis, De conjugiis adulterinis, col. 0457 (cc 7396): «Marc. X, 11» (v. 11)
+- Augustinus Hipponensis, Contra Adimantum, col. 0147 (cc 21356): «Marc. X, 17» (v. 17)
+- Santo Agostinho (354–430): mais 5 lugar(es) que citam ou tratam Mc 10, fora do teto.
+- Ambrosius Mediolanensis, De fide, col. 0562C (cc 21369): «Marc. X, 18» (v. 18)
+- Ambrosius Mediolanensis, De virginibus, col. 0213D (cc 21380): «Marc. X, 39» (v. 39)
+- Hieronymus Stridonensis, Commentaria in Epistolam ad Galatas, col. 0406C (cc 7187): «Marc. X» (v. 24)
+- Hieronymus Stridonensis, Dialogus contra Pelagianos, col. 0552A (cc 7158): «Marc. X, 26 (nota de Migne)» (v. 26)
+- Hieronymus Stridonensis, Commentaria in Jonam, col. 1150C (cc 21348): «Marc. X, 18 (nota de Migne)» (v. 18)
+- São Jerônimo (c. 347–420), fora do comentário: mais 7 lugar(es) que citam ou tratam Mc 10, fora do teto.
+- Gregorius I, Expositio super Cantica canticorum, col. 0546B (cc 8105): «Marc. X, 29 (nota de Migne)» (v. 29)
+- Hilarius Pictaviensis, De Trinitate, col. 0293B (cc 6871): «Marci X, 18» (v. 18)
+- Hilarius Pictaviensis, De Trinitate, col. 0294A (cc 6871): «Marci X, 17» (v. 17)
+- Hilarius Pictaviensis, De Trinitate, col. 0101B (cc 6871): «Marci X, 18» (v. 18)
+- Santo Hilário de Poitiers (c. 310–367): mais 4 lugar(es) que citam ou tratam Mc 10, fora do teto.
+- Leo I, Epistolae, col. 0999A (cc 7630): «Marc. X, 43» (v. 43)
+- Cyprianus Carthaginensis, De lapsis, col. 0475B (cc 121): «Marc. X, 29» (v. 29)
+- Tertullianus, De baptismo, col. 1214B (cc 44): «Marc., X (nota de Migne)» (v. 52)
+- Bernardus Claraevallensis, De gratia et libero arbitrio, col. 1024D (cc 11198): «Marc. X, 18 (nota de Migne)» (v. 18)
+- Joannes Cassianus, Collationes, col. 1324B (cc 7530): «Marc. X» (v. 30)
+- Isidorus Hispalensis, De ecclesiasticis officiis, col. 0820C (cc 8205): «Marc. X (nota de Migne)» (v. 38)
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0319B (cc 21404): «Marc. X, 18 (nota de Migne)» (v. 18)
+- Outros Padres latinos (vários): mais 12 lugar(es) que citam ou tratam Mc 10, fora do teto.

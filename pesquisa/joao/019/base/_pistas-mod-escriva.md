@@ -1,0 +1,23 @@
+# Pistas (mod-escriva)
+
+- 508 (Jo 19,25) — https://escriva.org/es/camino/508/
+- 982 (Jo 19,25) — https://escriva.org/es/camino/982/
+- 51 (Jo 19,25) — https://escriva.org/es/surco/51/
+- 248 (Jo 19,25) — https://escriva.org/es/surco/248/
+- 977 (Jo 19,25) — https://escriva.org/es/surco/977/
+- 758 (Jo 19,25) — https://escriva.org/es/forja/758/
+- 140 (Jo 19,25,26,27) — https://escriva.org/es/es-cristo-que-pasa/140/
+- 171 (Jo 19,25,26,27) — https://escriva.org/es/es-cristo-que-pasa/171/
+- 287 (Jo 19,25) — https://escriva.org/es/amigos-de-dios/287/
+- 506 (Jo 19,26,27) — https://escriva.org/es/camino/506/
+- 589 (Jo 19,26) — https://escriva.org/es/forja/589/
+- 288 (Jo 19,26,27) — https://escriva.org/es/amigos-de-dios/288/
+- 87 (Jo 19,27) — https://escriva.org/es/en-dialogo-con-el-se%C3%B1or/87/
+- 202 (Jo 19,28) — https://escriva.org/es/amigos-de-dios/202/
+- 95 (Jo 19,30) — https://escriva.org/es/es-cristo-que-pasa/95/
+- 162 (Jo 19,30,34) — https://escriva.org/es/es-cristo-que-pasa/162/
+- 311 (Jo 19,34) — https://escriva.org/es/amigos-de-dios/311/
+- 841 (Jo 19,38,39,40,41,42) — https://escriva.org/es/camino/841/
+- 37 (Jo 19,39) — https://escriva.org/es/es-cristo-que-pasa/37/
+- XIII Estación: Desclavan a Jesús y lo entregan a su Madre (Jo 19,39) — https://escriva.org/es/via-crucis/13/
+- 11 (Jo 19,39) — https://escriva.org/es/carta-29/11/

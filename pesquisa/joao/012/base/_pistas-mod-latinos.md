@@ -1,0 +1,39 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Sermones de Sanctis, col. 1456 (cc 7333): «Joan. XII, 25 (nota de Migne)» (v. 25)
+- Augustinus Hipponensis, Contra Cresconium grammaticum Donatistam, col. 0566 (cc 7457): «Joan. XII, 4 (nota de Migne)» (v. 4)
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1911 (cc 21385): «Joan. XII, 6» (v. 6)
+- Santo Agostinho (354–430): mais 15 lugar(es) que citam ou tratam Jo 12, fora do teto.
+- Ambrosius Mediolanensis, De poenitentia, col. 0483B (cc 6975): «Joan. XII, 46» (v. 46)
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1368B (cc 6966): «Joan. XII, 32 (nota de Migne)» (v. 32)
+- Ambrosius Mediolanensis, De fide, col. 0673C (cc 21369): «Joan. XII, 44» (v. 44)
+- Santo Ambrósio (c. 340–397): mais 21 lugar(es) que citam ou tratam Jo 12, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Joelem, col. 0971A (cc 7177): «Joan. XII» (v. 24)
+- Hieronymus Stridonensis, Commentaria in Jeremiam, col. 0822C (cc 7171): «Joan. XII, 46 (nota de Migne)» (v. 46)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0465A (cc 7170): «Joan. XII, 28 (nota de Migne)» (v. 28)
+- São Jerônimo (c. 347–420), fora do comentário: mais 15 lugar(es) que citam ou tratam Jo 12, fora do teto.
+- Gregorius I, Dialogi, col. 0292B (cc 8063): «Joan. XII, 24» (v. 24)
+- Gregorius I, Moralia, col. 0993D (cc 21427): «Joan. XII, 32 (nota de Migne)» (v. 32)
+- Gregorius I, Moralia, col. 0746D (cc 21427): «Joan. XII, 19» (v. 19)
+- São Gregório Magno (c. 540–604): mais 11 lugar(es) que citam ou tratam Jo 12, fora do teto.
+- Hilarius Pictaviensis, De Trinitate, col. 0081B (cc 6871): «Joan. XII, 23» (v. 23)
+- Hilarius Pictaviensis, De Trinitate, col. 0338B (cc 6871): «Joan. XII, 30» (v. 30)
+- Hilarius Pictaviensis, De Trinitate, col. 0398B (cc 6871): «Joan. XII, 30» (v. 30)
+- Santo Hilário de Poitiers (c. 310–367): mais 5 lugar(es) que citam ou tratam Jo 12, fora do teto.
+- Leo I, Epistolae, col. 1163A (cc 7630): «Joan. XII, 32 (nota de Migne)» (v. 32)
+- Leo I, Sermones, col. 0365B (cc 7631): «Joan. XII, 32 (nota de Migne)» (v. 32)
+- Leo I, Sermones, col. 0340C (cc 7631): «Joan. XII, 23 (nota de Migne)» (v. 23)
+- São Leão Magno (m. 461): mais 4 lugar(es) que citam ou tratam Jo 12, fora do teto.
+- Cyprianus Carthaginensis, Epistolae 2, col. 0355B (cc 130): «Joan. XII, 25 (nota de Migne)» (v. 25)
+- Cyprianus Carthaginensis, De laude martyrii, col. 0801C (cc 122): «Joan. XII, 35» (v. 35)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0744A (cc 21445): «Joan. XII, 25» (v. 25)
+- Tertullianus, Adversus Praxeam, col. 0185B (cc 64): «Joan. XII, 30» (v. 30)
+- Tertullianus, Adversus Praxeam, col. 0184C (cc 64): «Joan. XII, 27» (v. 27)
+- Bernardus Claraevallensis, De laude novae militiae, col. 0931C (cc 11199): «Joan. 12, 31 (nota de Migne)» (v. 31)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0821C (cc 11258): «Joan. XII, 3» (v. 3)
+- Bernardus Claraevallensis, In ascensione Domini, col. 0315B (cc 11224): «Joan. XII, 32 (nota de Migne)» (v. 32)
+- São Bernardo de Claraval (1090–1153): mais 15 lugar(es) que citam ou tratam Jo 12, fora do teto.
+- Gaudentius Brixiensis, Sermones, col. 0930C (cc 7088): «Joan. XII» (v. 32)
+- Beda, Allegorica expositio in Cantica canticorum, col. 1169D (cc 8455): «Joan. XII, 49 (nota de Migne)» (v. 49)
+- Fulgentius Ruspensis, Libri ad Trasimundum, col. 0271A (cc 7812): «Joan. XII, 44 (nota de Migne)» (v. 44)
+- Outros Padres latinos (vários): mais 38 lugar(es) que citam ou tratam Jo 12, fora do teto.

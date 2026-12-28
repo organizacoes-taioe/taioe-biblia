@@ -1,0 +1,41 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, De civitate Dei, col. 0501 (cc 21364): «Luc. I, 34 (nota de Migne)» (v. 34)
+- Augustinus Hipponensis, Quaestiones in Heptateuchum, col. 0726 (cc 7312): «Luc. I, 34» (v. 34)
+- Augustinus Hipponensis, De natura et gratia, col. 0284 (cc 7477): «Lucae caput 1» (v. 2)
+- Santo Agostinho (354–430): mais 24 lugar(es) que citam ou tratam Lc 1, fora do teto.
+- Ambrosius Mediolanensis, De fide, col. 0591C (cc 21369): «Luc. I, 76 (nota de Migne)» (v. 76)
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1206D (cc 6966): «Luc. I, 35» (v. 35)
+- Ambrosius Mediolanensis, Commentarius in Cantica canticorum, col. 1859D (cc 6963): «Luc. I, 35» (v. 35)
+- Santo Ambrósio (c. 340–397): mais 25 lugar(es) que citam ou tratam Lc 1, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Jeremiam, col. 0818C (cc 7171): «Luc. I, 31» (v. 31)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0464C (cc 7170): «Luc. I, 35 (nota de Migne)» (v. 35)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0443D (cc 7170): «Luc. I, 35 (nota de Migne)» (v. 35)
+- São Jerônimo (c. 347–420), fora do comentário: mais 36 lugar(es) que citam ou tratam Lc 1, fora do teto.
+- Gregorius I, Moralia II, col. 0090A (cc 8054): «Luc. I, 43 (nota de Migne)» (v. 43)
+- Gregorius I, Expositio super Cantica canticorum, col. 0517B (cc 8105): «Luc. I, 6 (nota de Migne)» (v. 6)
+- Gregorius I, Commentarii in librum I Regum, col. 0109B (cc 21352): «Luc. I, 76 (nota de Migne)» (v. 76)
+- São Gregório Magno (c. 540–604): mais 18 lugar(es) que citam ou tratam Lc 1, fora do teto.
+- Hilarius Pictaviensis, Epistola seu libellus, col. 0735B (cc 6873): «Luc. I, 35» (v. 35)
+- Hilarius Pictaviensis, De Trinitate, col. 0067A (cc 6871): «Luc. I, 35» (v. 35)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0456A (cc 21450): «Luc. I, 35» (v. 35)
+- Santo Hilário de Poitiers (c. 310–367): mais 4 lugar(es) que citam ou tratam Lc 1, fora do teto.
+- Leo I, Epistolae, col. 0761B (cc 7630): «Luc. I, 35 (nota de Migne)» (v. 35)
+- Leo I, Sermones, col. 0195A (cc 7631): «Luc. I, 35» (v. 35)
+- Leo I, Epistolae, col. 1063A (cc 7630): «Luc. I, 43» (v. 43)
+- São Leão Magno (m. 461): mais 7 lugar(es) que citam ou tratam Lc 1, fora do teto.
+- Cyprianus Carthaginensis, Epistolae de baptismate haereticorum, col. 1146A (cc 96): «Luc. I (nota de Migne)» (v. 15)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0704A (cc 21445): «Luc. I, 41» (v. 41)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0705B (cc 21445): «Luc. I, 35» (v. 35)
+- Tertullianus, De carne Christi, col. 0777B (cc 67): «Luc, I (nota de Migne)» (v. 35)
+- Tertullianus, Adversus Praxeam, col. 0188C (cc 64): «Luc. 1,3» (v. 3)
+- Tertullianus, Adversus Marcionem, col. 0371C (cc 63): «Luc. I, 35» (v. 35)
+- Tertuliano (c. 160–c. 225): mais 4 lugar(es) que citam ou tratam Lc 1, fora do teto.
+- Bernardus Claraevallensis, Sermones de diversis, col. 0704C (cc 11257): «Luc. I, 28» (v. 28)
+- Bernardus Claraevallensis, In navitate B. V. Mariae, col. 0443A (cc 11242): «Luc. I, 34 (nota de Migne)» (v. 34)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0675A (cc 11257): «Luc. I, 28» (v. 28)
+- São Bernardo de Claraval (1090–1153): mais 45 lugar(es) que citam ou tratam Lc 1, fora do teto.
+- Fulgentius Ruspensis, Libri ad Trasimundum, col. 0277C (cc 7812): «Luc. I, 35» (v. 35)
+- Maximus Taurinensis, Sermones, col. 0649 (cc 7653): «Luc. I» (v. 44)
+- Fulgentius Ruspensis, Instrumenta fidei, col. 0749D (cc 7810): «Luc. I, 31 (nota de Migne)» (v. 31)
+- Outros Padres latinos (vários): mais 51 lugar(es) que citam ou tratam Lc 1, fora do teto.

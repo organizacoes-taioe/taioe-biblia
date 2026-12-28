@@ -1,0 +1,36 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0618 (cc 7329): «Joan. XI, 48 (nota de Migne)» (v. 48)
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0861 (cc 7329): «Joan. XI, 48» (v. 48)
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0893 (cc 7329): «Joan. XI, 41 (nota de Migne)» (v. 41)
+- Santo Agostinho (354–430): mais 17 lugar(es) que citam ou tratam Jo 11, fora do teto.
+- Ambrosius Mediolanensis, Epistolarum classis II, col. 1242B (cc 6979): «Joan. XI, 17 (nota de Migne)» (v. 17)
+- Ambrosius Mediolanensis, De fide, col. 0630C (cc 21369): «Joan. XI, 41» (v. 41)
+- Ambrosius Mediolanensis, De fide, col. 0643B (cc 21369): «Joan XI, 4 (nota de Migne)» (v. 4)
+- Santo Ambrósio (c. 340–397): mais 20 lugar(es) que citam ou tratam Jo 11, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0543B (cc 7170): «Joan. XI, 7» (v. 7)
+- Hieronymus Stridonensis, Prologus, col. 0069A (cc 10819): «Joannes. XI» (v. 54)
+- Hieronymus Stridonensis, Epistolae, col. 0466 (cc 7132): «Joan. 11 (nota de Migne)» (v. 2)
+- São Jerônimo (c. 347–420), fora do comentário: mais 7 lugar(es) que citam ou tratam Jo 11, fora do teto.
+- Gregorius I, Commentarii in librum I Regum, col. 0104A (cc 21352): «Joan. XI, 47» (v. 47)
+- Gregorius I, Moralia, col. 0746D (cc 21427): «Joan. XI, 50 (nota de Migne)» (v. 50)
+- Gregorius I, Commentarii in librum I Regum, col. 0250B (cc 21352): «Joan. XI, 34 (nota de Migne)» (v. 34)
+- São Gregório Magno (c. 540–604): mais 7 lugar(es) que citam ou tratam Jo 11, fora do teto.
+- Hilarius Pictaviensis, De Trinitate, col. 0397C (cc 6871): «Joan. XI, 41 (nota de Migne)» (v. 41)
+- Hilarius Pictaviensis, De Trinitate, col. 0195A (cc 6871): «Joan. XI, 17» (v. 17)
+- Hilarius Pictaviensis, De Trinitate, col. 0184B (cc 6871): «Joan. XI, 44 (nota de Migne)» (v. 44)
+- Santo Hilário de Poitiers (c. 310–367): mais 4 lugar(es) que citam ou tratam Jo 11, fora do teto.
+- Leo I, Sermones, col. 0293C (cc 7631): «Joan. XI, 39» (v. 39)
+- Cyprianus Carthaginensis, Epistolae 2, col. 0435B (cc 130): «Joan. XI, 43» (v. 43)
+- Cyprianus Carthaginensis, De mortalitate, col. 0597A (cc 123): «Joan. XI, 25» (v. 25)
+- Cyprianus Carthaginensis, Epistolae 2, col. 0435D (cc 130): «Joan., XI, 25» (v. 25)
+- Tertullianus, De resurrectione carnis, col. 0818A (cc 75): «Joan. 11» (v. 2)
+- Tertullianus, Adversus Praxeam, col. 0184B (cc 64): «Joan. XI, 42 (nota de Migne)» (v. 42)
+- Bernardus Claraevallensis, In die sancto Paschae, col. 0274D (cc 11230): «Joan. XI, 50» (v. 50)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0733D (cc 11257): «Joan. XI, 41 (nota de Migne)» (v. 41)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0608C (cc 11257): «Joan. XI, 41 (nota de Migne)» (v. 41)
+- São Bernardo de Claraval (1090–1153): mais 14 lugar(es) que citam ou tratam Jo 11, fora do teto.
+- Maximus Taurinensis, Expositiones de capitulis evangeliorum, col. 0819B (cc 7651): «Joan. XI, 1» (v. 1)
+- Joannes Cassianus, Collationes, col. 0788A (cc 7530): «Joan. XI (nota de Migne)» (v. 41)
+- Joannes Cassianus, Collationes, col. 0661B (cc 7530): «Joan. XI (nota de Migne)» (v. 4)
+- Outros Padres latinos (vários): mais 21 lugar(es) que citam ou tratam Jo 11, fora do teto.

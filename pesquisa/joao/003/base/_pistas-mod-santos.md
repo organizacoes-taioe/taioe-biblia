@@ -1,0 +1,22 @@
+# Pistas (mod-santos)
+
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 2: «Jean, chap. 3» — https://archive.org/details/oeuvresdesaintfr02fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 2: «Joan. 3» — https://archive.org/details/oeuvresdesaintfr02fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 7: «Jo. 3» — https://archive.org/details/oeuvresdesaintfr07fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 8: «Jo. 3» — https://archive.org/details/oeuvresdesaintfr08fran
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 13: «Joan. 3» — https://archive.org/details/obrascue13luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 1: «Juan (3» — https://archive.org/details/obrascue01luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 1: «Joan. III» — https://archive.org/details/obrascue01luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 1: «Juan (3» — https://archive.org/details/obrascue01luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado): mais 11 trecho(s) sobre Jo 3 fora do teto.
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Joan. III, 7» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Joan. iii» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Joan iii» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Joan. III, 21» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621): mais 9 trecho(s) sobre Jo 3 fora do teto.
+- São John Henry Newman (1801–1890), parochial volume7 sermon7: «John iii. 16» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), parochial volume8 sermon14: «John iii. 21» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), www newmanreader org works meditations meditations6 html: «John iii. 35» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), parochial volume2 sermon17: «John iii. 3» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890): mais 9 trecho(s) sobre Jo 3 fora do teto.
+- Santo Afonso Maria de Ligório (1696–1787), Novena del santo Natale (OCR): «Joan. 3. 16» — https://archive.org/details/bub_gb_MmLpQ4XkXdEC

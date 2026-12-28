@@ -1,0 +1,22 @@
+# Liturgia: João 3 nos comuns, santos, defuntos e rituais
+- Autor: Liturgia da Igreja
+- Obra: Lecionário (comuns, defuntos, santoral, rituais, votivas)
+- Passagem: Jo 3; 10 indicação(ões)
+- Edição: tabelas de Felix Just, S.J.
+- Fonte: https://catholic-resources.org/Lectionary/ (tabelas 2002USL)
+- Cobre: indicações de uso
+- Oriental: não
+- Língua: en
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/joao-mod-igreja.py
+- Uso: só base litúrgica
+
+- **1998USL-Solemnities**: 5/31/26 | 164 | Sunday after Pentecost : Solemnity of the Most Holy Trinity - A | Exod 34:4b-6, 8-9 | Dan 3:52, 53, 54, 55 ( diff ) | 2 Cor 13:11-13 | cf. Rev 1:8 | John 3:16-18
+- **1998USL-Solemnities**: 638 | Sept. 14: The Exaltation of the Cross | f | Num 21:4b-9 | Ps 78:1-2, 34-35, 36-37, 38 | Phil 2:6-11 | John 3:13-17 | 2003, 2008, 2014, 2025, 2031, 2036, 2042
+- **2002USL-Masses-Baptism**: LM #756; OBC ##186-188: 1) Exod 17:3-7 2) Ezek 36:24-28 3) Ezek 47:1-9, 12 | LM #757; OBC ##189-194: 1) Rom 6:3-5 2) Rom 8:28-32 3) 1 Cor 12:12-13 4) Gal 3:26-28 5) Eph 4:1-6 6) 1 Pet 2:4-5, 9-10 | LM #758; OBC ##195-197: 1) Ps 23:1b-3a, 3b-4, 5, 6 2
+- **2002USL-Masses-Dead**: 1011: Reading I from the OT 1) 2 Macc 12:43-46 2) Job 19:1, 23-27a 3) Wis 3:1-9 or 3:1-6, 9 4) Wis 4:7-15* 5) Isa 25:6a, 7-9 6) Lam 3:17-26 7) Dan 12:1-3 1012: Reading I from the NT during the Season of Easter 1) Acts 10:34-43 or 10:34-36, 42-43 2) R
+- **2002USL-Masses-Rituals**: 748: Presentation of the Creed The following texts may be used or other appropriate texts may be chosen | Deut 6:1-7 | Ps 19:8, 9, 10, 11 | 1) Rom 10:8-13 2) 1 Cor 15:1-8a or 15:1-4 | John 3:16 | 1) Matt 16:13-18 2) John 12:44-50
+- **2002USL-Masses-Rituals**: 751-755: Christian Initiation apart from the Easter Vigil | 751: The following readings from the OT may be used or the readings from the OT for the Easter Vigil may be chosen. 1) Gen 15:1-6, 18a 2) Gen 17:1-8 3) Gen 35:1-4, 6-7a 4) Deut 30:15-20 5) J
+- **2002USL-Masses-Rituals**: 756-760: 2. Conferral of Infant Baptism [See also the webpage on Baptism of Children ] | 756: 1) Exod 17:3-7 2) Ezek 36:24-28 3) Ezek 47:1-9, 12 | 757: 1) Rom 6:3-5 2) Rom 8:28-32 3) 1 Cor 12:12-13 4) Gal 3:26-28 5) Eph 4:1-6 6) 1 Pet 2:4-5, 9-10 | 7
+- **2002USL-Masses-Rituals**: x | 761: 1) Rom 8:28-39 2) 1 Cor 12:31—13:13 3) Eph 1:3-14 4) Eph 4:1-7, 11-13 5) Phil 4:4-8 6) 1 Thess 5:16-24 | 762: 1) Ps 27:1, 4, 8b-9abc, 13-14 2) Ps 42:2-3; 43:3, 4 or 41:3a 3) Ps 61:2-3b, 3c-4, 5-6, 9 4) Ps 63:2, 3-4, 5-6, 8-9 5) Ps 65:2, 3-4,
+- **2002USL-Masses-Various**: 872-876: 11. For the Evangelization of Peoples | 872: 1) Isa 2:1-5 2) Isa 56:1, 6-7 3) Isa 60:1-6 4) Jon 3:10—4:11 5) Zech 8:20-23 | 873: 1) Acts 1:3-8 2) Acts 11:19-26 3) Acts 13:46-49 4) Rom 10:9-18 5) Eph 3:2-12 6) 1 Tim 2:1-8 | 874: 1) Ps 19:2-3,
+- **2002USL-Sanctoral**: 638 | Sept. 14 | The Exaltation of the Holy Cross | Feast | PROPER | Num 21:4b-9 | Ps 78:1bc-2, 34-35, 36-37, 38 | Phil 2:6-11 | (non-biblical verse) | John 3:13-17

@@ -1,0 +1,30 @@
+# Pistas (mod-papas)
+
+- 2 dicembre 1987 (Mc 4, 41), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871202.html
+- 20 aprile 1988 (Mc 4, 11-12), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880420.html
+- Novo Millennio Ineunte (6 de janeiro de 2001) (Mc 4,30-32), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/2001/documents/hf_jp-ii_apl_20010106_novo-millennio-ineunte.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Mc 4,26-29 [nota]), só cita — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Udienza Generale del 4 gennaio 2023 - Catechesi sul Discernimento. 14. L’accompagnamento spirituale (Mc 4,3-9), só cita — https://www.vatican.va/content/francesco/it/audiences/2023/documents/20230104-udienza-generale.html
+- Domenica della Parola di Dio (22 gennaio 2023) (Mc 4,26-28), só cita — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230122-domenicadella-paroladidio.html
+- Udienza Generale del 6 dicembre 2023 - Catechesi. La passione per l’evangelizzazione: lo zelo apostolico del credente. 29. L’annuncio è nello Spirito Santo (Mc 4,26-27), só cita — https://www.vatican.va/content/francesco/it/audiences/2023/documents/20231206-udienza-generale.html
+- Viaggio Apostolico in Polonia: Santa Messa in occasione del 1050° anniversario del Battesimo della Polonia, nell’area del Santuario a Częstochowa (28 luglio 2016) (Mc 4,31-32), só cita — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160728_omelia-polonia-czestochowa.html
+- Udienza Generale del 31 gennaio 2018: La Santa Messa - 8. Liturgia della Parola: I. Dialogo tra Dio e il suo popolo (Mc 4,14-20), só cita — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20180131_udienza-generale.html
+- Domenica delle Palme - XXXIV Giornata Mondiale della Gioventù (14 aprile 2019) (Mc 4,37-41), só cita — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190414_omelia-palme.html
+- Udienza Generale del 27 gennaio 2021: Catechesi sulla preghiera - 22. La preghiera con le Sacre Scritture (Mc 4,3-9), só cita — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20210127_udienza-generale.html
+- Presbyterorum ordinis (Mc. 4,27), só cita — cache/2corintios/modernos67/vat/sel/vat-ii_decree_19651207_presbyterorum-ordinis_lt.html
+- Laborem Exercens (14 de setembro de 1981) (Mc 4, 1-9 [nota]) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_14091981_laborem-exercens.html
+- Evangelium Vitae (25 de março de 1995) (Mc 4, 26-29) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Mc 4, 26-29) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Lumen gentium (Mc 4,14) — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Mc 4,14) — cache/2corintios/modernos5/vat/lgla.html
+- Lumen gentium (Mc. 4,14) — cache/eclesiastico/modernos/papas/lumen.html
+- Presbyterorum ordinis (Mc. 4,27) — cache/levitico/modernos/papas/vat2-po.html
+- Udienza Generale del 28 gennaio 2026 - Catechesi. I Documenti del Concilio Vaticano II. Costituzione dogmatica Dei Verbum. 3. Un solo sacro deposito. Il rapporto tra Scrittura e Tradizione (Mc 4,26-29) — http://www.vatican.va/content/leo-xiv/it/audiences/2026/documents/20260128-udienza-generale.html
+- Visita Pastorale a Pavia: Celebrazione della Parola e venerazione delle Reliquie di S. Agostino (Basilica di San Pietro in Ciel d’Oro, 20 giugno 2026) (Mc 4,30-33) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260620-pavia-chiesa.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Mc 4,26-29) — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Udienza Generale del 14 maggio 2014: I doni dello Spirito Santo - 4. La Fortezza (Mc 4,3-9) — https://www.vatican.va/content/francesco/it/audiences/2014/documents/papa-francesco_20140514_udienza-generale.html
+- Udienza Generale del 6 marzo 2019 - Catechesi sul “Padre nostro”: 9. Venga il tuo regno (Mc 4,27) — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190306_udienza-generale.html
+- Udienza Generale del 1° maggio 2024 - Catechesi. I vizi e le virtù. 17. La fede (Mc 4,35-41) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20240501-udienza-generale.html
+- Visita Pastorale a Torino: Concelebrazione eucaristica (Piazza Vittorio, 21 giugno 2015) (Mc 4,41) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150621_omelia-torino.html
+- Viaggio Apostolico in Georgia e Azerbaijan: Santa Messa nello stadio M. Meskhi (Tbilisi, 1 ottobre 2016) (Mc 4,30-32) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20161001_omelia-georgia.html
+- Momento straordinario di preghiera presieduto dal Santo Padre (27 marzo 2020) (Mc 4,35) — https://www.vatican.va/content/francesco/it/homilies/2020/documents/papa-francesco_20200327_omelia-epidemia.html
