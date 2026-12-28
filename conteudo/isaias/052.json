@@ -1,0 +1,36 @@
+{
+ "livro": "isaias",
+ "cap": 52,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Desperta, Sião", "de": 1},
+  {"id": "2", "titulo": "O mensageiro da paz", "de": 7},
+  {"id": "3", "titulo": "O quarto cântico do Servo", "de": 13}
+ ],
+ "texto": [
+  {"s": "Desperta, Sião"},
+  {"v": 1, "l": ["Desperta, desperta,", "reveste-te da tua força, Sião;", "veste as tuas roupas de festa,", "Jerusalém, cidade santa,", "pois não entrarão mais em ti", "o incircunciso e o impuro."]},
+  {"v": 2, "l": ["Sacode o pó, levanta-te,", "toma assento, Jerusalém;", "solta as correntes do teu pescoço,", "filha de Sião cativa."]},
+  {"v": 3, "t": "Pois assim diz o Senhor: Fostes vendidos por nada e sereis resgatados sem dinheiro.", "np": 1},
+  {"v": 4, "t": "Pois assim diz o Senhor Deus: No princípio, o meu povo desceu ao Egito para morar ali como estrangeiro; depois a Assíria o oprimiu sem motivo."},
+  {"v": 5, "t": "E agora, que faço eu aqui? Oráculo do Senhor. Pois o meu povo foi levado por nada; os seus dominadores uivam, oráculo do Senhor, e o meu nome é continuamente desprezado, o dia inteiro."},
+  {"v": 6, "t": "Por isso o meu povo conhecerá o meu nome; por isso, naquele dia, saberá que sou eu que digo: Eis-me aqui!"},
+  {"s": "O mensageiro da paz"},
+  {"v": 7, "l": ["Como são belos sobre os montes", "os pés do mensageiro que anuncia a paz,", "que traz boas notícias, que anuncia a salvação,", "que diz a Sião: O teu Deus reina!"]},
+  {"v": 8, "l": ["Ouve! As tuas sentinelas levantam a voz,", "gritam de alegria todas juntas,", "pois veem, olho no olho,", "o Senhor voltar a Sião."]},
+  {"v": 9, "l": ["Irrompei juntas em gritos de alegria,", "ruínas de Jerusalém,", "pois o Senhor consolou o seu povo,", "resgatou Jerusalém."], "np": 1},
+  {"v": 10, "l": ["O Senhor desnudou o seu santo braço", "aos olhos de todas as nações,", "e todos os confins da terra verão", "a salvação do nosso Deus."]},
+  {"v": 11, "l": ["Afastai-vos, afastai-vos, saí de lá,", "não toqueis em nada impuro;", "saí do meio dela, purificai-vos,", "vós que levais os utensílios do Senhor."], "np": 1},
+  {"v": 12, "l": ["Pois não saireis às pressas", "nem partireis em fuga;", "o Senhor irá à vossa frente,", "e o Deus de Israel fechará a vossa retaguarda."]},
+  {"s": "O quarto cântico do Servo"},
+  {"v": 13, "l": ["Eis que o meu servo terá êxito;", "será exaltado, elevado e engrandecido ao extremo."]},
+  {"v": 14, "l": ["Assim como muitos ficaram horrorizados diante de ti,", "tão desfigurado estava o seu aspecto,", "que não parecia um homem,", "e a sua aparência não era a de um ser humano,"]},
+  {"v": 15, "l": ["assim ele aspergirá muitas nações;", "diante dele os reis fecharão a boca,", "pois verão o que nunca lhes foi contado", "e compreenderão o que nunca ouviram."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 11, "apos": "utensílios do Senhor", "texto": "São os vasos do Templo, que Nabucodonosor tinha levado para a Babilônia e que os exilados trouxeram de volta.", "origem": "nova"},
+  {"id": "n02", "v": 13, "apos": "o meu servo", "texto": "A Igreja lê este cântico (52,13–53,12) na Sexta-feira Santa: desde o começo, os cristãos reconheceram nele a paixão de Jesus.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}

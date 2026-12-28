@@ -1,0 +1,33 @@
+{
+ "livro": "isaias",
+ "cap": 55,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Vinde às águas", "de": 1},
+  {"id": "2", "titulo": "Os meus pensamentos não são os vossos", "de": 6},
+  {"id": "3", "titulo": "A palavra que não volta vazia", "de": 10}
+ ],
+ "texto": [
+  {"s": "Vinde às águas"},
+  {"v": 1, "l": ["Ah! Todos vós que tendes sede, vinde às águas;", "e vós que não tendes dinheiro, vinde,", "comprai e comei; vinde, comprai sem dinheiro", "e sem pagar, vinho e leite."]},
+  {"v": 2, "l": ["Por que gastais dinheiro com o que não é pão,", "e o fruto do vosso trabalho com o que não sacia?", "Escutai-me com atenção, e comereis o que é bom,", "e a vossa alma se deleitará com alimentos saborosos."]},
+  {"v": 3, "l": ["Inclinai os ouvidos e vinde a mim;", "escutai, e a vossa alma viverá;", "farei convosco uma aliança eterna,", "as graças prometidas a Davi, que são fiéis."], "np": 1},
+  {"v": 4, "l": ["Eis que o fiz testemunha para os povos,", "chefe e mestre das nações."]},
+  {"v": 5, "l": ["Eis que chamarás uma nação que não conhecias,", "e nações que não te conheciam correrão para ti,", "por causa do Senhor, teu Deus,", "e do Santo de Israel, que te glorificou."]},
+  {"s": "Os meus pensamentos não são os vossos"},
+  {"v": 6, "l": ["Buscai o Senhor enquanto ele se deixa encontrar;", "invocai-o enquanto ele está perto."]},
+  {"v": 7, "l": ["Que o ímpio abandone o seu caminho,", "e o homem mau, os seus pensamentos;", "que volte para o Senhor, que terá compaixão dele,", "para o nosso Deus, que é generoso no perdão."]},
+  {"v": 8, "l": ["Pois os meus pensamentos não são os vossos pensamentos,", "e os vossos caminhos não são os meus caminhos,", "oráculo do Senhor."], "np": 1},
+  {"v": 9, "l": ["Quanto os céus estão acima da terra,", "tanto os meus caminhos estão acima dos vossos caminhos,", "e os meus pensamentos, acima dos vossos pensamentos."]},
+  {"s": "A palavra que não volta vazia"},
+  {"v": 10, "l": ["Assim como a chuva e a neve descem do céu", "e para lá não voltam", "sem ter regado a terra,", "sem a ter fecundado e feito germinar,", "para dar a semente ao semeador", "e o pão a quem come,"]},
+  {"v": 11, "l": ["assim será a palavra que sai da minha boca:", "não voltará para mim vazia,", "sem ter realizado o que eu quero", "e cumprido a missão para a qual a enviei."]},
+  {"v": 12, "l": ["Sim, saireis com alegria", "e sereis conduzidos em paz;", "os montes e as colinas irromperão diante de vós em gritos de alegria,", "e todas as árvores do campo baterão palmas."], "np": 1},
+  {"v": 13, "l": ["Em lugar do espinheiro crescerá o cipreste,", "em lugar da urtiga crescerá a murta;", "isso será para o Senhor um nome,", "um sinal eterno, que não será apagado."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 3, "apos": "prometidas a Davi", "texto": "Deus tinha prometido a Davi um reino que não teria fim (2 Sm 7,12-16).", "origem": "nova"}
+ ],
+ "comentarios": {}
+}

@@ -1,0 +1,56 @@
+{
+ "livro": "isaias",
+ "cap": 53,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "O homem das dores", "de": 1},
+  {"id": "2", "titulo": "Ferido por causa das nossas transgressões", "de": 4},
+  {"id": "3", "titulo": "Como um cordeiro levado ao matadouro", "de": 7},
+  {"id": "4", "titulo": "O fruto do sofrimento do Servo", "de": 10}
+ ],
+ "texto": [
+  {"s": "O homem das dores"},
+  {"v": 1, "l": ["Quem acreditou no que ouvimos?", "A quem foi revelado o braço do Senhor?"]},
+  {"v": 2, "l": ["Ele cresceu diante dele como um rebento,", "como uma raiz em terra seca;", "não tinha beleza nem esplendor", "que atraísse os nossos olhares,", "nem aparência que nos agradasse."], "np": 1},
+  {"v": 3, "l": ["Era desprezado e rejeitado pelos homens,", "homem das dores,", "familiarizado com o sofrimento,", "como alguém diante de quem se esconde o rosto;", "desprezado, não fazíamos caso dele."], "np": 1},
+  {"s": "Ferido por causa das nossas transgressões"},
+  {"v": 4, "l": ["No entanto, eram as nossas doenças que ele carregava,", "eram as nossas dores que ele levava;", "e nós o considerávamos um castigado,", "ferido por Deus e humilhado."]},
+  {"v": 5, "l": ["Mas ele foi traspassado", "por causa das nossas transgressões,", "esmagado", "por causa das nossas iniquidades;", "o castigo que nos traz a paz caiu sobre ele,", "e pelas suas feridas fomos curados."], "np": 1},
+  {"v": 6, "l": ["Todos nós, como ovelhas, andávamos errantes,", "cada um seguia o seu próprio caminho;", "e o Senhor fez cair sobre ele", "a iniquidade de todos nós."], "np": 1},
+  {"s": "Como um cordeiro levado ao matadouro"},
+  {"v": 7, "l": ["Foi maltratado, mas se humilhou", "e não abriu a boca;", "como um cordeiro levado ao matadouro,", "como a ovelha muda diante dos tosquiadores,", "ele não abriu a boca."]},
+  {"v": 8, "l": ["Pela opressão e pelo julgamento foi levado;", "e a sua geração, quem a contará?", "Pois foi arrancado da terra dos vivos;", "pela transgressão do meu povo ele foi ferido."], "np": 1},
+  {"v": 9, "l": ["Deram-lhe a sepultura com os ímpios,", "e com um rico esteve na sua morte,", "embora ele não tivesse cometido violência", "nem houvesse engano na sua boca."], "np": 1},
+  {"s": "O fruto do sofrimento do Servo"},
+  {"v": 10, "l": ["Mas o Senhor quis esmagá-lo com o sofrimento.", "Se ele oferecer a sua vida em sacrifício de expiação,", "verá uma descendência,", "prolongará os seus dias,", "e a vontade do Senhor terá êxito por meio dele."]},
+  {"v": 11, "l": ["Depois das angústias da sua alma,", "verá a luz e se saciará.", "Pelo seu conhecimento,", "o justo, meu servo, justificará a muitos", "e carregará as iniquidades deles."], "np": 1},
+  {"v": 12, "l": ["Por isso lhe darei a multidão como herança,", "e com os poderosos repartirá os despojos,", "porque entregou a sua vida à morte", "e foi contado entre os malfeitores;", "ele carregou o pecado de muitos", "e intercedeu pelos transgressores."], "np": 1}
+ ],
+ "notas": [],
+ "comentarios": {},
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "is-53-8-geracao",
+    "ref": "Is 53,8",
+    "titulo": "Is 53,8: «a sua geração, quem a contará?» ou «quem se preocupou com a sua sorte?»",
+    "contexto": "A palavra hebraica (*dor*) é «geração», e o verbo pode ser «falar de» ou «refletir sobre». Os Atos dos Apóstolos citam o versículo pela Bíblia grega («quem narrará a sua geração?», At 8,33), e quase todos os Padres o comentam assim, sobre a geração eterna do Filho e o seu nascimento. Muitas traduções de hoje entendem «geração» como a sorte ou os contemporâneos do Servo.",
+    "opcoes": [
+     {"id": "a", "texto": "«e a sua geração, quem a contará?»", "nota": "Ao pé da letra; a forma citada nos Atos e comentada pelos Padres.", "recomendada": true},
+     {"id": "b", "texto": "«e quem se preocupou com a sua sorte?»", "nota": "Mais clara na cena; os comentários sobre a geração do Filho sairiam."}
+    ]
+   },
+   {
+    "id": "is-53-11-luz",
+    "ref": "Is 53,11",
+    "titulo": "Is 53,11: «verá a luz e se saciará» ou «verá e se saciará»?",
+    "contexto": "O texto hebraico tradicional diz só «verá e se saciará». Os rolos hebraicos de Isaías achados em Qumran, bem mais antigos, e a Bíblia grega trazem «verá a luz», e a Nova Vulgata os segue.",
+    "opcoes": [
+     {"id": "a", "texto": "«verá a luz e se saciará»", "nota": "Os manuscritos hebraicos mais antigos, a Bíblia grega e a Nova Vulgata.", "recomendada": true},
+     {"id": "b", "texto": "«verá e se saciará»", "nota": "O hebraico tradicional, que a nossa tradução costuma seguir, e a Vulgata."}
+    ]
+   }
+  ]
+ }
+}
