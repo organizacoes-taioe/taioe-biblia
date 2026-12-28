@@ -1,0 +1,110 @@
+{
+ "livro": "sabedoria",
+ "cap": 19,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "O mar Vermelho e a criação renovada", "de": 1},
+  {"id": "2", "titulo": "O castigo do Egito e o de Sodoma", "de": 13},
+  {"id": "3", "titulo": "A criação a serviço do povo de Deus", "de": 18}
+ ],
+ "texto": [
+  {"s": "O mar Vermelho e a criação renovada"},
+  {"v": 1, "l": ["Mas sobre os ímpios caiu até o fim uma ira sem piedade,", "pois Deus sabia de antemão o que eles iam fazer:"]},
+  {"v": 2, "l": ["que, depois de os terem deixado partir", "e de os terem despedido com pressa,", "haveriam de persegui-los, arrependidos."]},
+  {"v": 3, "np": 1, "l": ["Ainda estavam de luto", "e choravam junto aos túmulos dos mortos,", "quando tomaram outra decisão insensata", "e perseguiram como fugitivos", "aqueles que tinham suplicado que partissem."]},
+  {"v": 4, "l": ["Um destino merecido os arrastava para esse fim", "e os fazia esquecer o que tinha acontecido,", "para que completassem o castigo que ainda faltava aos seus tormentos,"]},
+  {"v": 5, "l": ["e para que o teu povo fizesse uma viagem extraordinária,", "e eles encontrassem uma morte estranha."]},
+  {"v": 6, "np": 1, "l": ["Pois toda a criação, na sua própria natureza,", "era de novo remodelada,", "obedecendo às tuas ordens,", "para que os teus filhos fossem guardados ilesos."]},
+  {"v": 7, "l": ["Viu-se a nuvem cobrir o acampamento com a sua sombra,", "a terra seca surgir onde antes havia água,", "um caminho livre no mar Vermelho", "e uma planície verdejante no meio das ondas furiosas."]},
+  {"v": 8, "l": ["Por ali passou todo o povo, protegido pela tua mão,", "contemplando prodígios admiráveis."]},
+  {"v": 9, "l": ["Pastavam como cavalos,", "e como cordeiros saltavam de alegria,", "louvando-te, Senhor, que os tinhas libertado."]},
+  {"v": 10, "np": 1, "l": ["Pois ainda se lembravam do que acontecera durante o seu exílio:", "como a terra, em vez de animais, produzira mosquitos,", "e o rio, em vez de peixes,", "vomitara uma multidão de rãs."]},
+  {"v": 11, "l": ["Mais tarde viram também uma nova espécie de aves,", "quando, levados pelo apetite, pediram alimentos refinados;"]},
+  {"v": 12, "l": ["pois, para satisfazê-los, subiram do mar as codornizes."]},
+  {"s": "O castigo do Egito e o de Sodoma"},
+  {"v": 13, "l": ["Os castigos caíram sobre os pecadores", "não sem sinais prévios, pela violência dos raios;", "sofriam justamente pelas suas próprias maldades,", "pois tinham praticado uma hostilidade mais cruel contra os estrangeiros."]},
+  {"v": 14, "l": ["Outros não acolheram desconhecidos que chegavam;", "estes escravizaram estrangeiros que eram seus benfeitores."]},
+  {"v": 15, "np": 1, "l": ["E não só isso: aqueles serão visitados de algum modo,", "porque receberam os estrangeiros com hostilidade;"]},
+  {"v": 16, "l": ["mas estes, depois de terem acolhido com festas", "os que já partilhavam os mesmos direitos,", "os oprimiram com trabalhos terríveis."]},
+  {"v": 17, "np": 1, "l": ["Foram feridos também de cegueira,", "como aqueles à porta do justo,", "quando, envoltos em trevas profundas,", "cada um procurava a entrada da própria porta."]},
+  {"s": "A criação a serviço do povo de Deus"},
+  {"v": 18, "l": ["Os elementos trocavam entre si as suas propriedades,", "como numa harpa as notas mudam o caráter do ritmo,", "conservando sempre o mesmo som;", "é o que se pode deduzir com exatidão", "ao observar o que aconteceu."]},
+  {"v": 19, "np": 1, "l": ["Os animais terrestres se tornavam aquáticos,", "e os que nadavam passavam para a terra;"]},
+  {"v": 20, "l": ["o fogo tinha na água ainda mais força,", "e a água esquecia a sua natureza de apagar;"]},
+  {"v": 21, "l": ["as chamas, ao contrário, não queimavam a carne", "dos animais frágeis que passavam por elas,", "nem derretiam o alimento celeste,", "semelhante ao gelo e tão fácil de derreter."]},
+  {"v": 22, "np": 1, "l": ["Em tudo, Senhor, engrandeceste e glorificaste o teu povo;", "não o desprezaste,", "mas o assististe em todo tempo e em todo lugar."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 14, "apos": "Outros", "texto": "Os habitantes de Sodoma, que quiseram maltratar os hóspedes de Ló e foram feridos de cegueira (Gênesis 19). Ló é o justo do versículo 17.", "origem": "revista do projeto antigo: diz o que fizeram e quem é o justo"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "arrependimento-fingido",
+     "titulo": "O arrependimento fingido do faraó e a ira sem piedade",
+     "versiculos": [1, 2, 3, 4],
+     "itens": [
+      {"id": "rabano-in-sap-19-1-arrependimento-fingido-do-farao", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentário ao livro da Sabedoria (Commentariorum in librum Sapientiae libri tres)", "passagem": "Livro III, sobre Sb 19,1–4 (PL 109 (Migne); texto de duas leituras ópticas do volume, com os erros de leitura corrigidos)", "texto": "Fingiam, pois, o arrependimento com falsos argumentos, e por isso não receberam o perdão completo daquele que vê os corações. Lê-se no Êxodo que o Faraó, quando Deus o feria com o seu povo por alguma praga, logo prometia deixar partir o povo de Deus, se escapasse do perigo presente; mas, mal respirava um pouco, voltava à antiga crueldade, até que por fim, quando perseguia o povo que saía, morreu afogado nas ondas do mar Vermelho.", "link": "https://archive.org/details/patrologiaecursu0109mign", "original": "Fictis ergo argumentis simulabant poenitentiam, et ideo ab inspectore cordium perfectam non acceperunt indulgentiam. Unde legitur in Exodo quod Pharao, quando plaga aliqua cum populo suo divinitus percussus, statim promiserit, populum Dei se dimittere si praesens discrimen evaderet, sed paululum respirans iterum ad crudelitatem pristinam reversus est, donec in extremo quando exeuntem populum persequebatur, maris Rubri fluctibus demersus interiit (Exod. XIV)."},
+      {"id": "boaventura-atrib-sap-19-1-ira-sem-misericordia", "autor": "São Boaventura (atribuído)", "sobre": "comentário ao livro da Sabedoria impresso entre as obras de São Boaventura (séc. XIII), de autoria discutida", "obra": "Comentário ao livro da Sabedoria (Commentarius in librum Sapientiae)", "passagem": "sobre Sb 19,1 (Quaracchi, Opera omnia, t. VI)", "texto": "«Até o fim», isto é, até o último momento, como diz o capítulo 5 dos Provérbios: «O seu fim é amargo como o absinto». «Caiu uma ira sem piedade», isto é, não sem a misericórdia que alivia, mas sem a misericórdia que livra; e isto porque eram ímpios e sem misericórdia, conforme o capítulo 2 da carta de Tiago: «O julgamento será sem misericórdia para quem não usou de misericórdia».", "link": "https://archive.org/details/doctorisseraphic06bona", "original": "usque in novissimum, id est finaliter; Proverbiorum quinto: « Novissima illius amara quasi absinthium »; sine misericordia ira supervenit. Sine misericordia, scilicet non relaxante, sed sine misericordia liberante, et hoc, quia impii et sine misericordia erant; Iacobi secundo: « Iudicium sine misericordia illi qui non fecerit misericordiam »"}
+     ]
+    },
+    {
+     "id": "criacao-remodelada",
+     "titulo": "A criação remodelada como no princípio, a serviço dos filhos de Deus",
+     "versiculos": [6],
+     "itens": [
+      {"id": "boaventura-atrib-sap-19-6-criacao-renovada", "autor": "São Boaventura (atribuído)", "sobre": "comentário ao livro da Sabedoria impresso entre as obras de São Boaventura (séc. XIII), de autoria discutida", "obra": "Comentário ao livro da Sabedoria (Commentarius in librum Sapientiae)", "passagem": "sobre Sb 19,6 (Quaracchi, Opera omnia, t. VI)", "texto": "«Pois toda a criação», isto é, todos os elementos, «era de novo remodelada» segundo a sua natureza, como no princípio, ou seja, voltava a parecer-se com o estado primeiro, porque não fazia mal aos bons, como não fazia no estado de inocência. Por isso diz Isidoro: «Se o homem não tivesse pecado, a água não afogaria, o fogo não queimaria e as pontas dos espinhos não feririam».", "link": "https://archive.org/details/doctorisseraphic06bona", "original": "omnis enim creatura, id est omnia elementa, ad suum genus ab initio, scilicet habitum, refigurabatur, id est, iterum assimilabatur, in hoc scilicet, quod non nocebat bonis, sicut nec in statu innocentiae; unde Isidorus: « Si homo non peccasset, aqua non submergeret, ignis non combureret, nec spinarum aculei vulnerarent »."},
+      {"id": "rabano-in-sap-19-6-criatura-obedece-ao-criador", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentário ao livro da Sabedoria (Commentariorum in librum Sapientiae libri tres)", "passagem": "Livro III, sobre Sb 19,6 (PL 109 (Migne); texto de duas leituras ópticas do volume, com os erros de leitura corrigidos)", "texto": "Toda criatura é remodelada na sua natureza, como no princípio, quando obedece às ordens do seu Autor e serve em tudo à sua vontade. Pois para isto existe a criatura: para estar sujeita e obediente ao seu Criador.", "link": "https://archive.org/details/patrologiaecursu0109mign", "original": "Omnis creatura ab initio ad suum genus refiguratur dum praeceptis obedit sui conditoris, et ejus in omnibus deservit voluntati. Ad hoc enim creatura est, ut subjecta et obediens fieret suo creatori."}
+     ]
+    },
+    {
+     "id": "mar-vermelho",
+     "titulo": "A nuvem, o mar Vermelho e a alegria dos libertados",
+     "versiculos": [7, 8, 9],
+     "itens": [
+      {"id": "rabano-in-sap-19-7-nuvem-e-mar-cristo-e-batismo", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentário ao livro da Sabedoria (Commentariorum in librum Sapientiae libri tres)", "passagem": "Livro III, sobre Sb 19,7–8 (PL 109 (Migne); texto de duas leituras ópticas do volume, com os erros de leitura corrigidos)", "texto": "A nuvem que guiava o povo de Deus significa a encarnação de Cristo, que neste mundo ilumina os que creem com a luz do Evangelho e, com a sua graça, os protege e guarda dos perseguidores. Já o mar Vermelho é figura do sacramento do batismo, no qual os fiéis são salvos e os poderes inimigos, afogados.", "link": "https://archive.org/details/patrologiaecursu0109mign", "original": "[...] nubes quae ducatum populo Dei praebebat, Christi significet incarnationem, quae credentes in hoc mundo lumine Evangelii illustrat, et gratia sua a persecutoribus suis protegit atque custodit. Mare autem Rubrum baptismi gerit sacramentum, ubi salvantur fideles, et suffocantur contrariae potestates"},
+      {"id": "rabano-in-sap-19-9-gratidao-pela-libertacao", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentário ao livro da Sabedoria (Commentariorum in librum Sapientiae libri tres)", "passagem": "Livro III, sobre Sb 19,9–10 (PL 109 (Migne); texto de duas leituras ópticas do volume, com os erros de leitura corrigidos)", "texto": "Assim também nós devemos dar graças em todo tempo ao nosso Criador por nos ter libertado, dizendo com alegria, como o Profeta: «Bendize, ó minha alma, o Senhor, e tudo o que há em mim, o seu santo nome.» É o que o Apóstolo parece ensinar-nos quando diz: «Orai sem cessar; em tudo dai graças.»", "link": "https://archive.org/details/patrologiaecursu0109mign", "original": "Ita et nos oportet omni tempore creatori nostro pro ereptione nostra gratias agere, exsultantes dicendo cum Propheta: Benedic, anima mea, Domino, et omnia interiora mea nomen sanctum ejus. [...] Quod et Apostolus docere nos videtur dicens: Sine intermissione orate, in omnibus gratias agite"}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "hospitalidade-negada",
+     "titulo": "A hospitalidade negada e a cegueira de quem não acha a porta",
+     "versiculos": [13, 14, 17],
+     "itens": [
+      {"id": "lapide-sap-19-13-17-hospitalidade-agrada-deus", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário à Sabedoria (Commentaria in librum Sapientiae)", "passagem": "sobre Sb 19,13-17 (moralmente) (Paris, Vivès, 1868, t. VIII)", "texto": "No sentido moral, aprenda aqui como a falta de misericórdia e de hospitalidade desagrada a Deus: foi por causa dela, entre outros crimes, que ele queimou com fogo do céu Sodoma e toda a Pentápole, como se lê no capítulo 16 de Ezequiel, e fulminou o faraó com todo o seu exército e o afundou no Mar Vermelho. Pelo contrário, a misericórdia e a hospitalidade de Abraão agradaram tanto a Deus que ele mereceu hospedar anjos, que prometeram a ele e à estéril Sara o filho Isaac.", "link": "https://archive.org/details/commentariainscr08lapi/page/n647/mode/1up", "original": "Moraliter, disce hic quam immisericordia et inhospitalitas Deo displiceat, utpote propter quam inter alia scelera Sodomam, totamque Pentapolim igne coelesti combussit, Ezech. XVI, 49; ac Pharaonem cum totis castris fulminavit, mersitque in Mari Rubro. Ex adverso misericordia et hospitalitas Abrahae ita placuit Deo, ut meruerit angelos hospitio recipere, qui ei et Sarae sterili filium Isaac promiserunt"},
+      {"id": "rabano-in-sap-19-17-cegueira-a-porta-do-justo", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentário ao livro da Sabedoria (Commentariorum in librum Sapientiae libri tres)", "passagem": "Livro III, sobre Sb 19,17 (PL 109 (Migne); texto de duas leituras ópticas do volume, com os erros de leitura corrigidos)", "texto": "E com razão se diz que foram feridos de cegueira, como ficaram cegos nas trevas os que vagavam à porta do justo, isto é, de Ló, procurando a entrada da porta sem a encontrar. Pois quem sofre por dentro as trevas do erro fica preso por todos os lados em males gravíssimos, já que ignora o caminho da vida. E, andando errante, não poderá encontrar aquela porta de que fala o Evangelho: «Eu sou a porta; se alguém entrar por mim, será salvo; entrará, sairá e encontrará pastagem.»", "link": "https://archive.org/details/patrologiaecursu0109mign", "original": "Et bene dicitur quod percussi sunt caecitate sicut illi tenebris excaecati erant, qui in foribus justi, hoc est, Lot, oberraverunt, ostii sui transitum quaerentes et non invenientes, quia quicunque tenebras erroris intus patitur, gravissimis damnis undique constringitur, cum viam vitae ignoraverit. Et ostium illud quod in Evangelio ait: Ego sum ostium; per me si quis introierit salvabitur et ingredietur, et egredietur, et pascua inveniet, ipse oberrans invenire non poterit (Joan. X)."}
+     ]
+    }
+   ]
+  },
+  "3": {
+   "temas": [
+    {
+     "id": "harpa-dos-elementos",
+     "titulo": "Os elementos como as cordas de uma harpa nas mãos de Deus",
+     "versiculos": [18],
+     "itens": [
+      {"id": "bossuet-sap-19-18-harpa-nas-maos-de-deus", "autor": "Jacques-Bénigne Bossuet", "sobre": "bispo de Meaux (1627–1704), pregador e escritor; não canonizado", "obra": "Notas ao livro da Sabedoria (Liber Sapientiae cum notis)", "passagem": "nota sobre Sb 19,18 (Vg 19,17) (Libri Salomonis, notas latinas)", "texto": "Com a mesma facilidade com que, num instrumento musical, apertando ou afrouxando as cordas, o som continua o mesmo e no entanto muda a sua modulação, Deus, tocando de vários modos os elementos como com os dedos, tira das mesmas naturezas efeitos diversos, como sons diversos.", "link": "https://archive.org/details/bub_gb_nboTmYFdmqkC", "original": "quam facile in organo musico intensis remissisve fidibus, permanente sono, soni tamen modulus inflectitur ac mutatur; tam facile, Deo varie velut digitis elementa pulsante, ab iisdem naturis tamquam diversos sonos ita diversos effectus elici"},
+      {"id": "hildegarda-solutiones-27-elementos-como-citara", "autor": "Santa Hildegarda de Bingen", "sobre": "abadessa beneditina (1098–1179), Doutora da Igreja", "obra": "Soluções de trinta e oito questões (Solutiones quaestionum XXXVIII)", "passagem": "questão 27 (PL 197, 1049) (Patrologia Latina (texto do Corpus Corporum))", "texto": "Qual é e como é aquela harmonia dos elementos de que se diz: «Quando os elementos se transformam entre si, é como em um instrumento em que o som da qualidade muda, e todos conservam o seu som»? […] Do curso impetuoso do éter superior, pelo qual o firmamento gira, nasce o som alegre e glorioso dos elementos, assim como a voz harmoniosa do espírito do homem é doce enquanto ele vive; porque cada elemento, conforme Deus o constituiu, tem um som, e todos soam unidos em um só, como o som das cordas e da cítara.", "link": "https://mlat.uzh.ch/browser?text=11564", "original": "Quae, et qualis est harmonia illa elementorum, de qua dicitur: « In se elementa dum convertuntur, sicut in organo qualitatis sonus immutatur, et omnia suum sonum custodiunt? » [...] De torrente itinere superioris aetheris, per quem firmamentum evolvitur, sonus elementorum jucundus et gloriosus existit, ut etiam symphonialis vox spiritus hominis, dulcis est in vita sua; quia unumquodque elementum, secundum quod constitutum est a Deo, sonum habet, qui omnes sicut sonus chordarum et citharae in unum conjuncti sonant."}
+     ]
+    },
+    {
+     "id": "em-todo-tempo",
+     "titulo": "«O assististe em todo tempo e em todo lugar»: a conclusão do livro",
+     "versiculos": [22],
+     "itens": [
+      {"id": "bossuet-sap-19-22-fim-de-todo-o-livro", "autor": "Jacques-Bénigne Bossuet", "sobre": "bispo de Meaux (1627–1704), pregador e escritor; não canonizado", "obra": "Notas ao livro da Sabedoria (Liber Sapientiae cum notis)", "passagem": "nota sobre Sb 19,22 (Vg 19,20) (Libri Salomonis, notas latinas)", "texto": "É o resumo do que se disse desde o capítulo 16 até o fim: com inumeráveis prodígios e milagres, Deus fez com que o povo de Israel fosse tido por ilustre acima de todos os povos, amado por Deus e que nenhuma nação podia ofender com injustiça. A isto apontava o livro inteiro.", "link": "https://archive.org/details/bub_gb_nboTmYFdmqkC", "original": "summa dictorum a cap. XVI. ad finem: Deum innumerabilibus ostentis ac miraculis effecisse, ut populus Israeliticus supra omnes populos clarus, et a Deo dilectus, neque ulla injuria violandus a gentibus habeatur: quo totus collimabat liber"},
+      {"id": "rabano-in-sap-19-22-deus-nunca-abandona", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentário ao livro da Sabedoria (Commentariorum in librum Sapientiae libri tres)", "passagem": "Livro III, sobre Sb 19,22 (PL 109 (Migne); texto de duas leituras ópticas do volume, com os erros de leitura corrigidos)", "texto": "Esta conclusão do livro fala ao mesmo tempo não só dos antigos Pais, mas também dos fiéis de agora e dos que hão de vir, porque o nosso Criador, piedoso, misericordioso e onipotente, isto é, Deus, nunca abandonou os que nele esperam, nem os há de abandonar, mas os anima, protege e governa com auxílio benigno. E ninguém nos deve objetar que os corpos dos santos mártires são entregues nas mãos dos seus perseguidores, porque isso é permitido não para a condenação deles, mas para a sua provação.", "link": "https://archive.org/details/patrologiaecursu0109mign", "original": "Haec clausula libri non solum priorum Patrum, sed et praesentium atque futurorum simul facit mentionem fidelium, quia nunquam pius et misericors conditor noster omnipotens, videlicet Deus, sperantes in se deseruit, aut deserturus erit, sed benigno auxilio fovet, protegit atque regit. Nec hoc quisque nobis opponere debet, quod sanctorum martyrum corpora in persecutorum suorum manus traduntur, quia non ad eorum condemnationem, sed ad probationem hoc fieri permittitur"},
+      {"id": "lapide-sap-19-22-providencia-ainda-maior", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário à Sabedoria (Commentaria in librum Sapientiae)", "passagem": "sobre Sb 19,22 (Paris, Vivès, 1868, t. VIII)", "texto": "É a conclusão em que o Sábio confessa a providência paternal de Deus com Israel, o seu cuidado, a sua proteção, a exaltação, o alimento com o maná e os demais benefícios que celebra, e por eles dá graças a Deus […]. Muito maiores são os benefícios, os milagres e os sacramentos que Deus concede aos cristãos na Igreja militante, e máximos serão os que concederá na Igreja triunfante. A ele a honra, a beleza e a glória por todas as eternidades. Amém.", "link": "https://archive.org/details/commentariainscr08lapi/page/n650/mode/1up", "original": "est conclusio, qua confitetur Sapiens paternam Dei in Israelem providentiam, curam, patrocinium, exaltationem, cibationem per manna, ceteraque beneficia quae celebrat, pro iisque Deo gratias agit [...]. Multo majora beneficia, miracula, sacramenta sunt, quae Deus praestat christianis in Ecclesia militante, ac maxima erunt, quae praestabit in triumphante; ipsi sit honor, decus, et gloria in omnes aeternitates. Amen"}
+     ]
+    }
+   ]
+  }
+ }
+}
