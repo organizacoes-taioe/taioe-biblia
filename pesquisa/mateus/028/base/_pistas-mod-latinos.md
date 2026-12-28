@@ -1,0 +1,34 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Contra Litteras Petiliani, col. 0286 (cc 7459): «Matth. XXVIII, 19» (v. 19)
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1800 (cc 21385): «Matth. XXVIII, 17» (v. 17)
+- Augustinus Hipponensis, Sermones de tempore, col. 1149 (cc 7335): «Matth. XXVIII, 9» (v. 9)
+- Santo Agostinho (354–430): mais 21 lugar(es) que citam ou tratam Mt 28, fora do teto.
+- Ambrosius Mediolanensis, De fide, col. 0672C (cc 21369): «Matth. XXVIII, 19» (v. 19)
+- Ambrosius Mediolanensis, Exhortatio virginitatis, col. 0350B (cc 6980): «Matth. XXVIII, 5 (nota de Migne)» (v. 5)
+- Ambrosius Mediolanensis, De Isaac et Anima, col. 0516B (cc 6949): «Matth. XXVIII, 5» (v. 5)
+- Santo Ambrósio (c. 340–397): mais 16 lugar(es) que citam ou tratam Mt 28, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Abacuc, col. 1331B (cc 7174): «Matth. XXVIII (nota de Migne)» (v. 20)
+- Hieronymus Stridonensis, Commentaria in Zachariam, col. 1434B (cc 7181): «Mat. XXVIII, 20 (nota de Migne)» (v. 20)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0032B (cc 7170): «Matth. XXVIII, 18 (nota de Migne)» (v. 18)
+- São Jerônimo (c. 347–420), fora do comentário: mais 18 lugar(es) que citam ou tratam Mt 28, fora do teto.
+- Gregorius I, Commentarii in librum I Regum, col. 0159A (cc 21352): «Matth. XXVIII, 20 (nota de Migne)» (v. 20)
+- Gregorius I, Commentarii in librum I Regum, col. 0289D (cc 21352): «Matth. XXVIII, 20» (v. 20)
+- Gregorius I, Concordia testimoniorum S. Scripturae, col. 0674B (cc 8103): «Matth. XXVIII, 20» (v. 20)
+- São Gregório Magno (c. 540–604): mais 8 lugar(es) que citam ou tratam Mt 28, fora do teto.
+- Cyprianus Carthaginensis, Epistolae de baptismate haereticorum, col. 1112C (cc 96): «Matth. XXVIII, 18» (v. 18)
+- Cyprianus Carthaginensis, Epistolae 2, col. 0285A (cc 130): «Matth. XXVIII, 19» (v. 19)
+- Cyprianus Carthaginensis, Epistolae 2, col. 0424C (cc 130): «Matth., XXVIII, 20» (v. 20)
+- São Cipriano de Cartago (m. 258): mais 1 lugar(es) que citam ou tratam Mt 28, fora do teto.
+- Tertullianus, De fuga in persecutione, col. 0104D (cc 70): «Matth. XXVIII, 18 (nota de Migne)» (v. 18)
+- Tertullianus, De baptismo, col. 1215A (cc 44): «Matth., XXVIII, 19 (nota de Migne)» (v. 19)
+- Tertullianus, De baptismo, col. 1206B (cc 44): «Matth., XXVIII (nota de Migne)» (v. 19)
+- Tertuliano (c. 160–c. 225): mais 2 lugar(es) que citam ou tratam Mt 28, fora do teto.
+- Bernardus Claraevallensis, De baptismo, col. 1034D (cc 11192): «Matth. XXVIII, 19 (nota de Migne)» (v. 19)
+- Bernardus Claraevallensis, In vigilia nativitatis Domini, col. 0105B (cc 11252): «Matth. XXVIII, 20 (nota de Migne)» (v. 20)
+- Bernardus Claraevallensis, Sententiae, col. 0753C (cc 11256): «Matth. XXVIII, 9» (v. 9)
+- São Bernardo de Claraval (1090–1153): mais 9 lugar(es) que citam ou tratam Mt 28, fora do teto.
+- Leo I, Epistolae, col. 0951 (cc 7630): «Matth. XXVIII, 19 (nota de Migne)» (v. 19)
+- Fulgentius Ruspensis, Instrumenta fidei, col. 0768B (cc 7810): «Matth. XXVIII, 19 (nota de Migne)» (v. 19)
+- Beda, De tabernaculo et vestibus sacerdotum, col. 0395B (cc 8463): «Matth. XXVIII (nota de Migne)» (v. 19)
+- Outros Padres latinos (vários): mais 60 lugar(es) que citam ou tratam Mt 28, fora do teto.

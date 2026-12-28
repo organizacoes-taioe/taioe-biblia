@@ -1,0 +1,32 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Epistulae 185-270 [CSEL], col. 268 (cc 14954): «Matth. 24, 15» (v. 15)
+- Augustinus Hipponensis, Epistulae 185-270 [CSEL], col. 239 (cc 14954): «Matth. 24, 36» (v. 36)
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1927 (cc 21385): «Matth. XXIV, 23» (v. 23)
+- Santo Agostinho (354–430): mais 44 lugar(es) que citam ou tratam Mt 24, fora do teto.
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1091C (cc 6956): «Matth. XXIV, 22» (v. 22)
+- Ambrosius Mediolanensis, Epistolarum classis I, col. 1064D (cc 21400): «Matth. XXIV, 35 (nota de Migne)» (v. 35)
+- Ambrosius Mediolanensis, Commentarius in Cantica canticorum, col. 1884D (cc 6963): «Matth. XXIV, 20» (v. 20)
+- Santo Ambrósio (c. 340–397): mais 20 lugar(es) que citam ou tratam Mt 24, fora do teto.
+- Hieronymus Stridonensis, Epistolae, col. 1014 (cc 7132): «Matth. 24. 19 (nota de Migne)» (v. 19)
+- Hieronymus Stridonensis, Epistolae, col. 1036 (cc 7132): «Matth. 24. 15» (v. 15)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0288C (cc 7170): «Matth. XXIV, 29» (v. 29)
+- São Jerônimo (c. 347–420), fora do comentário: mais 55 lugar(es) que citam ou tratam Mt 24, fora do teto.
+- Gregorius I, Moralia II, col. 0151C (cc 8054): «Matth. XXIV, 23 (nota de Migne)» (v. 23)
+- Gregorius I, Homiliae in Ezechielem, col. 0873B (cc 21412): «Matth. XXIV, 24» (v. 24)
+- Gregorius I, Concordia testimoniorum S. Scripturae, col. 0674C (cc 8103): «Matth. XXIV, 31 (nota de Migne)» (v. 31)
+- São Gregório Magno (c. 540–604): mais 15 lugar(es) que citam ou tratam Mt 24, fora do teto.
+- Cyprianus Carthaginensis, Epistola de exhortatione martyrii, col. 0665C (cc 129): «Matth. XXIV, 4» (v. 4)
+- Cyprianus Carthaginensis, Epistola de exhortatione martyrii, col. 0666B (cc 129): «Matth. XXIV» (v. 31)
+- Tertullianus, Adversus Marcionem, col. 0323C (cc 63): «Matth. XXIV, 24» (v. 24)
+- Tertullianus, De anima, col. 0677B (cc 66): «Matt. XXIV» (v. 47)
+- Tertullianus, Adversus Hermogenem, col. 0228C (cc 61): «Matth. XXIV, 21» (v. 21)
+- Tertuliano (c. 160–c. 225): mais 1 lugar(es) que citam ou tratam Mt 24, fora do teto.
+- Bernardus Claraevallensis, In festo omnium sanctorum, col. 0470B (cc 11236): «Matth. XXIV, 46» (v. 46)
+- Bernardus Claraevallensis, De consideratione, col. 0759A (cc 21366): «Matth. XXIV, 45 (nota de Migne)» (v. 45)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0738C (cc 11257): «Matth. XXIV, 20 (nota de Migne)» (v. 20)
+- São Bernardo de Claraval (1090–1153): mais 6 lugar(es) que citam ou tratam Mt 24, fora do teto.
+- Beda, De schematibus et tropis sacrae Scripturae, col. 0184A (cc 8447): «Matth. XXIV» (v. 28)
+- Beda, Allegorica expositio in Samuelem, col. 0551A (cc 8459): «Matth. XXIV (nota de Migne)» (v. 51)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0760B (cc 21450): «Matth. XXIV, 27 (nota de Migne)» (v. 27)
+- Outros Padres latinos (vários): mais 58 lugar(es) que citam ou tratam Mt 24, fora do teto.

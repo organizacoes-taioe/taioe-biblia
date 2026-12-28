@@ -1,0 +1,27 @@
+# Pistas (mod-papas)
+
+- Lumen gentium (Mt. 23, 6 [nota]), só cita — cache/eclesiastico/modernos/papas/lumen.html
+- Lumen gentium (Mt. 23, 6), só cita — cache/eclesiastico/modernos/papas/lumen.html
+- Audiência Geral de 19 de setembro de 2018 - Os Mandamentos 9 (Mt 23, 9), só cita — https://www.vatican.va/content/francesco/pt/audiences/2018/documents/papa-francesco_20180919_udienza-generale.html
+- 24 aprile 1991 (Mt 23, 8), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910424.html
+- Fratelli tutti (3 de outubro de 2020) (Mt 23, 8 [nota]), só cita — https://www.vatican.va/content/francesco/pt/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html
+- Centesimus Annus (1º de maio de 1991) (Mt 23, 8), só cita — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_01051991_centesimus-annus.html
+- Gaudium et spes (Mt. 23, 3-33 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 23, 3-33 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 23, 3-33 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 23, 3-33 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Presbyterorum ordinis (Mt. 23,8 [nota]), só cita — cache/levitico/modernos/papas/vat2-po.html
+- Presbyterorum ordinis (Mt. 23,8), só cita — cache/levitico/modernos/papas/vat2-po.html
+- Gaudium et spes (Mt. 23, 3-33 [nota]), só cita — cache/2corintios/modernos5/vat/gsla.html
+- Lumen gentium (Mt. 23,6 [nota]), só cita — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Mt 23,6 [nota]), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Redemptoris Missio (7 dicembre 1990) (Mt 23,9), só cita — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Santa Messa per l'apertura del Sinodo straordinario sulla famiglia (5 ottobre 2014) (Mt 23,4), só cita — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20141005_omelia-apertura-sinodo-vescovi.html
+- Udienza Generale del 19 settembre 2018: Catechesi sui Comandamenti, 9: Onora tuo padre e tua madre (Mt 23,9), só cita — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20180919_udienza-generale.html
+- Gaudium et spes (Mt. 23, 3-33 [nota]) — cache/levitico/modernos/papas/vat2-gs.html
+- Presbyterorum ordinis (Mt. 23,8 [nota]) — cache/levitico/modernos/papas/vat2-po.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Mt 23,4) — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Udienza Generale del 10 marzo 2021: Catechesi sul Viaggio apostolico in Iraq (Mt 23,8) — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20210310_udienza-generale.html
+- Udienza Generale del 25 agosto 2021: Catechesi sulla Lettera ai Galati - 6. I pericoli della Legge (Mt 23,13-29) — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20210825_udienza-generale.html
+- Liturgia della Parola per la Giornata Mondiale di Preghiera per la Cura del Creato (1° settembre 2015) (Mt 23, 8-9) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150901_omelia-giornata-cura-creato.html
+- Santa Messa e benedizione dei Palli per i nuovi Metropoliti nella Solennità dei Santi Apostoli Pietro e Paolo (29 giugno 2016) (Mt 23,13) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160629_omelia-pallio.html

@@ -1,0 +1,23 @@
+# Liturgia: onde Mt 10 é lido
+- Autor: Liturgia da Igreja
+- Obra: Lecionário da Missa (1981) e Ofício das Leituras
+- Passagem: Mt 10: 11 indicação(ões)
+- Edição: tabelas de Felix Just, S.J.
+- Fonte: https://catholic-resources.org/Lectionary/ (tabelas em cache)
+- Cobre: indicações de uso (domingos e férias; o texto é o do próprio Evangelho)
+- Oriental: não
+- Língua: en
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/mt-mod-igreja.py
+- Uso: só base litúrgica
+
+- Lecionário (Index-Sundays.htm): 91-A | 11th Sunday in Ordinary Time: Matt 9:36—10:8
+- Lecionário (Index-Sundays.htm): 94-A | 12th Sunday in Ordinary Time: Matt 10:26-33
+- Lecionário (Index-Sundays.htm): 97-A | 13th Sunday in Ordinary Time: Matt 10:37-42
+- Lecionário (Index-Weekdays.htm): Advent, Week 1, Sat | 1+2 | 180: Matt 9:35—10:1, 5a, 6-8
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 14, Wed | 1+2 | 385: Matt 10:1-7
+- Lecionário (Index-Weekdays.htm): June 11: St. Barnabas, Apostle | 1+2 | 580: Matt 10:7-13
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 14, Thurs | 1+2 | 386: Matt 10:7-15
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 14, Fri | 1+2 | 387: Matt 10:16-23
+- Lecionário (Index-Weekdays.htm): Dec 26: St. Stephen, the first martyr | 1+2 | 696: Matt 10:17-22
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 14, Sat | 1+2 | 388: Matt 10:24-33
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 15, Mon | 1+2 | 389: Matt 10:34—11:1

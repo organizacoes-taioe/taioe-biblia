@@ -1,0 +1,23 @@
+# Liturgia: Mateus 23 nos comuns, santos, defuntos e rituais
+- Autor: Liturgia da Igreja
+- Obra: Lecionário (comuns, defuntos, santoral, rituais, votivas)
+- Passagem: Mt 23; 11 indicação(ões)
+- Edição: tabelas de Felix Just, S.J.
+- Fonte: https://catholic-resources.org/Lectionary/ (tabelas 2002USL)
+- Cobre: indicações de uso
+- Oriental: não
+- Língua: en
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/mt-mod-igreja.py
+- Uso: só base litúrgica
+
+- **2002USL-Masses-Commons**: 719-724: Common of Pastors | 719: Reading from the OT 1) Exod 32:7-14 2) Deut 10:8-9 3) 1 Sam 16:1b, 6-13a 4) Isa 6:1-8 5) Isa 52:7-10 6) Isa 61:1-3a 7) Jer 1:4-9 8) Ezek 3:17-21 9) Ezek 34:11-16 720: Reading I from the NT during Easter 1) Acts 13:46
+- **2002USL-Masses-Commons**: 725-730: Common of Doctors of the Church | 725: Reading I from the OT 1) 1 Kgs 3:11-14 2) Wis 7:7-10, 15-16 3) Sir 15:1-6 4) Sir 39:6-10 726: Reading I from the NT during Easter 1) Acts 2:14a, 22-24, 32-36 2) Acts 13:26-33 | 727: 1) Ps 19:8, 9, 10, 1
+- **2002USL-Masses-Commons**: 737-742: Common of Holy Men and Women | 737: Reading I from the OT 1) Gen 12:1-4a 2) Lev 19:1-2, 17-18 3) Deut 6:3-9 4) Deut 10:8-9 5) 1 Kgs 19:4-9a, 11-15a 6) 1 Kgs 19:16b, 19-21 7) Tob 8:4b-8 (Vulg. 8:5-7) 8) Tob 12:6-14a (Vulg. 12:6-13) 9) Jdt 8:2
+- **2002USL-Masses-Rituals**: 806-810: VII. For the Blessing of Abbots and Abbesses | 806: 1) Prov 2:1-9 2) Prov 4:7-13 | 807: 1) Acts 2:42-47 2) Eph 4:1-6 3) Col 3:12-17 4) Heb 13:1-2, 7-8, 17-18 5) 1 Pet 5:1-4 | 808: 1) Ps 1:1-2, 3, 4+6 2) Ps 34:2-3, 4-5, 10-11, 12-13 3) Ps 92:
+- **2002USL-Sanctoral**: 510 | Jan. 2 | Sts. Basil the Great & Gregory Nazianzen, bishops and doctors of the Church | Mem. | Common of Pastors, or Common of Doctors of the Church | Eph 4:1-7, 11-13 (#722.8) | Ps 23:1b-3a, 4, 5, 6 (#721.2) | x | Matt 23:9b, 10b (#723.1) | Mat
+- **2002USL-Sanctoral**: 522 | Jan. 28 | St. Thomas Aquinas, priest and doctor of the Church | Mem. | Common of Doctors of the Church, or Common of Pastors | Wis 7:7-10, 15-16 (#725.2) | Ps 119:9, 10, 11, 12, 13, 14 (#727.3) | x | Matt 23:9b, 10b (#729.2) | Matt 23:8-12 (#73
+- **2002USL-Sanctoral**: 523 | Jan. 31 | St. John Bosco, priest | Mem. | Common of Pastors, or Common of Holy Men and Women: For Teachers | Phil 4:4-9 (#740.10) | Ps 103:1bc-2, 3-4, 8-9, 13-14, 17-18a (#739.6) | x | Matt 23:11, 12b (#741.6) | Matt 18:1-5 (#742.7)
+- **2002USL-Sanctoral**: 549 | April 7 | St. John Baptist de la Salle, priest | Mem. | Common of Pastors, or Common of Holy Men and Women: For Teachers | 2 Tim 1:13-14; 2:1-3 (#722.11) | Ps 1:1-2, 3, 4+6 (#739.1) | x | Matt 23:11, 12b (#741.6) | Matt 18:1-5 (#742.7)
+- **2002USL-Sanctoral**: 600 | July 15 | St. Bonaventure, bishop and doctor of the Church | Mem. | Common of Pastors, or Common of Doctors of the Church | Eph 3:14-19 (#740.7) | Ps 119:9, 10, 11, 12, 13, 14 (#727.3) | x | Matt 23:9b, 10b (#723.1) | Matt 23:8-12 (#724.3)
+- **2002USL-Sanctoral**: 633 | Aug. 28 | St. Augustine, bishop and doctor of the Church | Mem. | Common of Pastors, or Common of Doctors of the Church | 1 John 4:7-16 (#740.17) | Ps 119:9, 10, 11, 12, 13, 14 (#727.3) | x | Matt 23:9b, 10b (#729.2) | Matt 23:8-12 (#730.4)
+- **2002USL-Sanctoral**: 655B | Oct. 9 | St. John Henry Newman, priest and doctor of the Church | . | Common of Doctors of the Church | Sir 39:6-10 (#725.4) | Ps 40:2+4ab, 7-8a, 8b-9, 10 (#721.3) | x | Matt 23:9b, 10b (#723.1) | Matt 13:47-52 (#730.3)

@@ -1,0 +1,27 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Quaestiones in Heptateuchum, col. 0629 (cc 7312): «Matth. II, 13» (v. 13)
+- Augustinus Hipponensis, Sermones de tempore, col. 1030 (cc 7335): «Matth. II, 1» (v. 1)
+- Augustinus Hipponensis, Sermones de tempore, col. 1028 (cc 7335): «Matth. II, 1» (v. 1)
+- Santo Agostinho (354–430): mais 9 lugar(es) que citam ou tratam Mt 2, fora do teto.
+- Ambrosius Mediolanensis, De institutione virginis, col. 0328B (cc 21372): «Matth. II, 16» (v. 16)
+- Ambrosius Mediolanensis, De viduis, col. 0243C (cc 6977): «Matth. II, 11» (v. 11)
+- Ambrosius Mediolanensis, Epistolarum classis II, col. 1236C (cc 6979): «Matth. II, 18» (v. 18)
+- Santo Ambrósio (c. 340–397): mais 2 lugar(es) que citam ou tratam Mt 2, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Jeremiam, col. 0877A (cc 7171): «Matth. II, 17» (v. 17)
+- Hieronymus Stridonensis, Epistolae, col. 0376 (cc 7132): «Matth. 2. 23 (nota de Migne)» (v. 23)
+- Hieronymus Stridonensis, Apologia adversus libros Rufini, col. 0448C (cc 7150): «Matth. II, 23 (nota de Migne)» (v. 23)
+- São Jerônimo (c. 347–420), fora do comentário: mais 22 lugar(es) que citam ou tratam Mt 2, fora do teto.
+- Gregorius I, Moralia II, col. 0763C (cc 8054): «Matth. II, 5 (nota de Migne)» (v. 5)
+- Gregorius I, Commentarii in librum I Regum, col. 0028C (cc 21352): «Matth. II, 13» (v. 13)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0721C (cc 21445): «Matth. II, 1» (v. 1)
+- Tertullianus, De baptismo, col. 1213C (cc 44): «Matth., II, 11» (v. 11)
+- Tertullianus, De idololatria, col. 0671C (cc 46): «Matth., II» (v. 11)
+- Bernardus Claraevallensis, In octava Paschae, col. 0294C (cc 11245): «Matth. II, 16» (v. 16)
+- Bernardus Claraevallensis, De laudibus Virginis Matris, col. 0069D (cc 11211): «Matth. II, 14» (v. 14)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0793B (cc 11258): «Matth. II, 3 (nota de Migne)» (v. 3)
+- São Bernardo de Claraval (1090–1153): mais 4 lugar(es) que citam ou tratam Mt 2, fora do teto.
+- Fulgentius Ruspensis, Sermones, col. 0733C (cc 7816): «Matth. II, 1» (v. 1)
+- Hilarius Pictaviensis, De Trinitate, col. 0388B (cc 6871): «Matth. II, 20 (nota de Migne)» (v. 20)
+- Fulgentius Ruspensis, Sermones, col. 0734D (cc 7816): «Matth. II, 8» (v. 8)
+- Outros Padres latinos (vários): mais 17 lugar(es) que citam ou tratam Mt 2, fora do teto.

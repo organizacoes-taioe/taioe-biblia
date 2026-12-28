@@ -1,0 +1,31 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Sermones de diversis, col. 1546 (cc 7342): «Matth. IX, 12 (nota de Migne)» (v. 12)
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0788 (cc 7329): «Matth. IX, 9 (nota de Migne)» (v. 9)
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1070 (cc 21385): «Matth. IX, 15» (v. 15)
+- Santo Agostinho (354–430): mais 18 lugar(es) que citam ou tratam Mt 9, fora do teto.
+- Ambrosius Mediolanensis, Apologia altera prophetae David, col. 0915A (cc 6946): «Matth. IX, 4 (nota de Migne)» (v. 4)
+- Ambrosius Mediolanensis, De paradiso, col. 0309A (cc 21375): «Matth. IX, 4 (nota de Migne)» (v. 4)
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1353C (cc 6966): «Matth. IX, 17 (nota de Migne)» (v. 17)
+- Santo Ambrósio (c. 340–397): mais 11 lugar(es) que citam ou tratam Mt 9, fora do teto.
+- Hieronymus Stridonensis, Epistolae, col. 0380 (cc 7132): «Matth. 9. 20 (nota de Migne)» (v. 20)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0126B (cc 7170): «Matth. IX, 37» (v. 37)
+- Hieronymus Stridonensis, Commentaria in Michaeam, col. 1216D (cc 21349): «Mat. IX, 35 (nota de Migne)» (v. 35)
+- São Jerônimo (c. 347–420), fora do comentário: mais 20 lugar(es) que citam ou tratam Mt 9, fora do teto.
+- Gregorius I, Commentarii in librum I Regum, col. 0175C (cc 21352): «Matth. IX, 38» (v. 38)
+- Gregorius I, Expositio in psalmos poenitentiales, col. 0611C (cc 8104): «Matth. IX, 11 (nota de Migne)» (v. 11)
+- Gregorius I, Expositio super Cantica canticorum, col. 0476C (cc 8105): «Matth. IX, 15 (nota de Migne)» (v. 15)
+- São Gregório Magno (c. 540–604): mais 9 lugar(es) que citam ou tratam Mt 9, fora do teto.
+- Cyprianus Carthaginensis, Epistolae 1, col. 0995B (cc 95): «Matth. IX, 12 (nota de Migne)» (v. 12)
+- Tertullianus, De pudicitia, col. 0991C (cc 74): «Matth., IX, 11» (v. 11)
+- Tertullianus, De pudicitia, col. 1027C (cc 74): «Matth. IX, 4» (v. 4)
+- Tertullianus, De resurrectione carnis, col. 0813B (cc 75): «Matth. IX» (v. 4)
+- Tertuliano (c. 160–c. 225): mais 3 lugar(es) que citam ou tratam Mt 9, fora do teto.
+- Bernardus Claraevallensis, In ascensione Domini, col. 0299D (cc 11224): «Matth. IX, 15» (v. 15)
+- Bernardus Claraevallensis, De consideratione, col. 0736A (cc 21366): «Matth. IX, 6» (v. 6)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0722C (cc 11257): «Matth. IX, 2» (v. 2)
+- São Bernardo de Claraval (1090–1153): mais 12 lugar(es) que citam ou tratam Mt 9, fora do teto.
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0863D (cc 21404): «Matth. IX, 17» (v. 17)
+- Beda, Hexaemeron, col. 0106D (cc 8466): «Matth. IX, 15» (v. 15)
+- Beda, Allegorica expositio in Parabolas Salomonis, col. 1005B (cc 8458): «Matth. IX» (v. 37)
+- Outros Padres latinos (vários): mais 21 lugar(es) que citam ou tratam Mt 9, fora do teto.

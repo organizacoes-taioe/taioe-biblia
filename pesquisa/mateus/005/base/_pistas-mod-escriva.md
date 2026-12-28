@@ -1,0 +1,36 @@
+# Pistas (mod-escriva)
+
+- 342 (Mt 5,13) — https://escriva.org/es/surco/342/
+- 22 (Mt 5,13,14,15,16) — https://escriva.org/es/forja/22/
+- 96 (Mt 5,13,14) — https://escriva.org/es/es-cristo-que-pasa/96/
+- 147 (Mt 5,13,14,15,16) — https://escriva.org/es/es-cristo-que-pasa/147/
+- 22 (Mt 5,13,14) — https://escriva.org/es/cartas-1/22/
+- 35 (Mt 5,13,14,16) — https://escriva.org/es/cartas-1/121/
+- 61 (Mt 5,14,15,16) — https://escriva.org/es/amigos-de-dios/61/
+- 31 (Mt 5,14,15,16) — https://escriva.org/es/cartas-2/31/
+- 9 (Mt 5,14,15,16) — https://escriva.org/es/cartas-2/40/
+- 930 (Mt 5,15,16) — https://escriva.org/es/surco/930/
+- 44 (Mt 5,15) — https://escriva.org/es/forja/44/
+- 10 (Mt 5,15,16) — https://escriva.org/es/es-cristo-que-pasa/10/
+- 72 (Mt 5,15,16) — https://escriva.org/es/es-cristo-que-pasa/72/
+- 842 (Mt 5,16) — https://escriva.org/es/camino/842/
+- 718 (Mt 5,16) — https://escriva.org/es/surco/718/
+- 21 (Mt 5,16) — https://escriva.org/es/cartas-1/21/
+- 16 (Mt 5,19) — https://escriva.org/es/cartas-2/16/
+- 67 (Mt 5,22) — https://escriva.org/es/es-cristo-que-pasa/67/
+- 163 (Mt 5,29) — https://escriva.org/es/camino/163/
+- 92 (Mt 5,37) — https://escriva.org/es/en-dialogo-con-el-se%C3%B1or/92/
+- 223 (Mt 5,43,44) — https://escriva.org/es/amigos-de-dios/223/
+- 231 (Mt 5,43,44) — https://escriva.org/es/amigos-de-dios/231/
+- 291 (Mt 5,48) — https://escriva.org/es/camino/291/
+- 125 (Mt 5,48) — https://escriva.org/es/surco/125/
+- 314 (Mt 5,48) — https://escriva.org/es/surco/314/
+- 33 (Mt 5,48) — https://escriva.org/es/es-cristo-que-pasa/33/
+- 177 (Mt 5,48) — https://escriva.org/es/amigos-de-dios/177/
+- 11 (Mt 5,48) — https://escriva.org/es/conversaciones/11/
+- 55 (Mt 5,48) — https://escriva.org/es/conversaciones/55/
+- 62 (Mt 5,48) — https://escriva.org/es/conversaciones/62/
+- 2 (Mt 5,48) — https://escriva.org/es/cartas-1/2/
+- 19 (Mt 5,48) — https://escriva.org/es/cartas-1/19/
+- 6 (Mt 5,48) — https://escriva.org/es/cartas-1/92/
+- 14 (Mt 5,48) — https://escriva.org/es/cartas-2/45/

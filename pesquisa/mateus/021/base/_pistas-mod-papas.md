@@ -1,0 +1,27 @@
+# Pistas (mod-papas)
+
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Mt 21, 28-31), só cita — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Mt 21, 31), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Lumen gentium (Mt. 21, 33-43), só cita — cache/eclesiastico/modernos/papas/lumen.html
+- 12 de fevereiro de 2003 (Mt 21, 42), só cita — http://www.vatican.va/content/john-paul-ii/pt/audiences/2003/documents/hf_jp-ii_aud_20030212.html
+- Verbum Domini: Exortação Apostólica Pós-Sinodal sobre a Palavra de Deus na vida e na missão da Igreja (30 de setembro de 2010) (Mt 21, 43), só cita — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20100930_verbum-domini.html
+- 24 giugno 1987 (Mt 21, 33-46), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870624.html
+- Lumen gentium (Mt 21,33-43), só cita — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Mt 21,42), só cita — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Mt 21,33-43), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Lumen gentium (Mt 21,42), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Udienza Generale del 13 aprile 2022 - La pace di Pasqua (Mt 21,8), só cita — https://www.vatican.va/content/francesco/it/audiences/2022/documents/20220413-udienza-generale.html
+- Santa Messa del Crisma (1 aprile 2021) (Mt 21,33-46), só cita — https://www.vatican.va/content/francesco/it/homilies/2021/documents/papa-francesco_20210401_omelia-crisma.html
+- 5 de dezembro de 2001 (Mt 21, 9) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2001/documents/hf_jp-ii_aud_20011205.html
+- Lumen gentium (Mt. 21,42) — cache/eclesiastico/modernos/papas/lumen.html
+- Udienza Generale del 8 ottobre 2008: San Paolo (7). La relazione con il Gesù storico (Mt 21,31) — http://www.vatican.va/content/benedict-xvi/it/audiences/2008/documents/hf_ben-xvi_aud_20081008.html
+- Mulieris Dignitatem (15 agosto 1988) (Mt 21, 31) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Visita pastorale a Pompei: Santa Messa e Supplica alla Madonna di Pompei in Piazza Bartolo Longo (8 maggio 2026) (Mt 21,22) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260508-pompei-messa.html
+- Viaggio Apostolico in Francia: Santa Messa nella Prairie del Santuario di Nostra Signora di Lourdes (27 settembre 2026) (Mt 21,32) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260927-francia-messa-lourdes.html
+- Santa Messa per il Corpo della Gendarmeria (3 ottobre 2026) (Mt 21,33-43) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20261003-messa-gendarmeria.html
+- Udienza Generale del 31 gennaio 2024 - Catechesi. I vizi e le virtù. 6. L'ira (Mt 21,12-13) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20240131-udienza-generale.html
+- Udienza Generale del 10 aprile 2024 - Catechesi. I vizi e le virtù. 14. La fortezza (Mt 21,12-13) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20240410-udienza-generale.html
+- Santa Messa per l'apertura del Sinodo straordinario sulla famiglia (5 ottobre 2014) (Mt 21,43) — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20141005_omelia-apertura-sinodo-vescovi.html
+- Domenica delle Palme - XXXII Giornata Mondiale della Gioventù (9 aprile 2017) (Mt 21,1-11) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170409_omelia-palme.html
+- Santa Messa per il Corpo della Gendarmeria Vaticana (7 ottobre 2023) (Mt 21,33-43) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20231007-omelia-gendarmeria.html
+- Visita a Venezia: Celebrazione della Santa Messa (Piazza San Marco, 28 aprile 2024) (Mt 21,33-44) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20240428-venezia-omelia.html

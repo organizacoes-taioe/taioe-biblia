@@ -1,0 +1,26 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0981 (cc 7329): «Matth. XIV, 25 (nota de Migne)» (v. 25)
+- Augustinus Hipponensis, Contra Sermonem Arianorum, col. 0695 (cc 7438): «Matth. XIV, 25» (v. 25)
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1210 (cc 21385): «Matth. XIV, 25» (v. 25)
+- Santo Agostinho (354–430): mais 6 lugar(es) que citam ou tratam Mt 14, fora do teto.
+- Ambrosius Mediolanensis, De incarnationis Dominicae sacramento, col. 0826C (cc 6969): «Matth. XIV, 29» (v. 29)
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1419D (cc 6966): «Matth. XIV, 16» (v. 16)
+- Ambrosius Mediolanensis, De fide, col. 0554C (cc 21369): «Matth. XIV, 25» (v. 25)
+- Santo Ambrósio (c. 340–397): mais 9 lugar(es) que citam ou tratam Mt 14, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0146C (cc 7170): «Mat. XIV, 31 (nota de Migne)» (v. 31)
+- Hieronymus Stridonensis, Commentaria in Danielem, col. 0524C (cc 21346): «Matth. XIV» (v. 29)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0271B (cc 21347): «Matth. XIV (nota de Migne)»
+- São Jerônimo (c. 347–420), fora do comentário: mais 14 lugar(es) que citam ou tratam Mt 14, fora do teto.
+- Gregorius I, Moralia, col. 0539D (cc 21427): «Matth. XIV, 17» (v. 17)
+- Gregorius I, Dialogi, col. 0213D (cc 8063): «Matth. 14» (v. 29)
+- Gregorius I, Homiliae in Ezechielem, col. 1002D (cc 21412): «Matth. XIV, 29 (nota de Migne)» (v. 29)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0757C (cc 21445): «Matth. XIV, 31 (nota de Migne)» (v. 31)
+- Bernardus Claraevallensis, Sententiae, col. 0756D (cc 11256): «Matth. XIV, 25» (v. 25)
+- Bernardus Claraevallensis, In festo SS. Petri et Pauli, col. 0406D (cc 11235): «Matth. XIV, 29» (v. 29)
+- Bernardus Claraevallensis, Dominica IV post Pentecosten, col. 0335C (cc 11213): «Matth. XIV, 28 (nota de Migne)» (v. 28)
+- São Bernardo de Claraval (1090–1153): mais 1 lugar(es) que citam ou tratam Mt 14, fora do teto.
+- Gaudentius Brixiensis, Sermones, col. 0984B (cc 7088): «Matth. XIV, 28 (nota de Migne)» (v. 28)
+- Beda, Allegorica expositio in Cantica canticorum, col. 1131D (cc 8455): «Matth. XIV (nota de Migne)» (v. 19)
+- Eucherius Lugdunensis, Formulae spiritalis intelligentiae, col. 0762B (cc 7549): «Mat. XIV, 20 (nota de Migne)» (v. 20)
+- Outros Padres latinos (vários): mais 18 lugar(es) que citam ou tratam Mt 14, fora do teto.

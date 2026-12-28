@@ -1,0 +1,29 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Contra Faustum Manichaeum, col. 0345 (cc 7432): «Matth. XV, 11» (v. 11)
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1078 (cc 21385): «Matth. XV, 24» (v. 24)
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 1010 (cc 7329): «Matth. XV, 24» (v. 24)
+- Santo Agostinho (354–430): mais 19 lugar(es) que citam ou tratam Mt 15, fora do teto.
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1112C (cc 6956): «Matth. XV, 24» (v. 24)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1113A (cc 6956): «Matth. XV, 26» (v. 26)
+- Ambrosius Mediolanensis, Apologia altera prophetae David, col. 0913D (cc 6946): «Matth. XV» (v. 18)
+- Santo Ambrósio (c. 340–397): mais 9 lugar(es) que citam ou tratam Mt 15, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0545C (cc 7170): «Matth. XV, 27 (nota de Migne)» (v. 27)
+- Hieronymus Stridonensis, Commentaria in Epistolam ad Titum, col. 0575B (cc 7189): «Matth. XV, 3 (nota de Migne)» (v. 3)
+- Hieronymus Stridonensis, Apologia adversus libros Rufini, col. 0428C (cc 7150): «Matth. XV, 19» (v. 19)
+- São Jerônimo (c. 347–420), fora do comentário: mais 35 lugar(es) que citam ou tratam Mt 15, fora do teto.
+- Gregorius I, Epistolae, col. 1159B (cc 8064): «Matth. XV, 11» (v. 11)
+- Gregorius I, Expositio super Cantica canticorum, col. 0530A (cc 8105): «Matt. XV» (v. 8)
+- Gregorius I, Epistolae, col. 0647C (cc 8064): «Matth. XV, 11 (nota de Migne)» (v. 11)
+- São Gregório Magno (c. 540–604): mais 7 lugar(es) que citam ou tratam Mt 15, fora do teto.
+- Cyprianus Carthaginensis, Epistolae 2, col. 0336B (cc 130): «Matth. XV, 14» (v. 14)
+- Tertullianus, Adversus Marcionem, col. 0370B (cc 63): «Matt., XV, 24» (v. 24)
+- Tertullianus, De praescriptionibus adversus haereticos, col. 0027C (cc 73): «Matth., XV, 14» (v. 14)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 1104C (cc 11258): «Matth. XV, 27 (nota de Migne)» (v. 27)
+- Bernardus Claraevallensis, De laudibus Virginis Matris, col. 0076D (cc 11211): «Matth. XV, 8» (v. 8)
+- Bernardus Claraevallensis, In die sancto Paschae, col. 0276B (cc 11230): «Matth. XV, 24 (nota de Migne)» (v. 24)
+- São Bernardo de Claraval (1090–1153): mais 12 lugar(es) que citam ou tratam Mt 15, fora do teto.
+- Beda, Allegorica expositio in Samuelem, col. 0632C (cc 8459): «Matth. XV (nota de Migne)» (v. 28)
+- Beda, Historia ecclesiastica, col. 0063D (cc 8527): «Matth. XV, 11» (v. 11)
+- Beda, Allegorica expositio in Samuelem, col. 0619B (cc 8459): «Matth. XV (nota de Migne)» (v. 26)
+- Outros Padres latinos (vários): mais 32 lugar(es) que citam ou tratam Mt 15, fora do teto.

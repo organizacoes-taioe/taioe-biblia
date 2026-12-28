@@ -1,0 +1,59 @@
+# Pistas (mod-papas)
+
+- 28 giugno 1989 (Mt 1, 18), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890628.html
+- 6 giugno 1990 (Mt 1, 20), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900606.html
+- 19 de março de 2003 (Mt 1, 19), só cita — http://www.vatican.va/content/john-paul-ii/pt/audiences/2003/documents/hf_jp-ii_aud_20030319.html
+- Angelus, 18 de Dezembro de 2005 (Mt 1, 19), só cita — http://www.vatican.va/content/benedict-xvi/pt/angelus/2005/documents/hf_ben-xvi_ang_20051218.html
+- Angelus, 30 de dezembro de 2012, Festa da Santa Família de Nazaré (Mt 1, 19), só cita — http://www.vatican.va/content/benedict-xvi/pt/angelus/2012/documents/hf_ben-xvi_ang_20121230.html
+- 28 gennaio 1987 (Mt 1, 22-23), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870128.html
+- Dei verbum (Mt. 1,22 [nota]), só cita — cache/lamentacoes/modernos/papas/dei-verbum.html
+- Dei verbum (Mt. 1,22 [nota]), só cita — cache/lamentacoes/modernos/papas/dei-verbum.html
+- Dei verbum (Mt. 1,22 [nota]), só cita — cache/lamentacoes/modernos/papas/dei-verbum.html
+- Dei verbum (Mt. 1,22), só cita — cache/lamentacoes/modernos/papas/dei-verbum.html
+- Lumen gentium (Mt 1,22-23), só cita — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Mt 1,22-23), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Udienza Generale del 26 gennaio 2022 - Catechesi su San Giuseppe: 9. San Giuseppe, uomo che “sogna” (Mt 1,18-25), só cita — https://www.vatican.va/content/francesco/it/audiences/2022/documents/20220126-udienza-generale.html
+- Celebrazione della Penitenza e Atto di consacrazione al Cuore Immacolato di Maria (25 marzo 2022) (Mt 1,20), só cita — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220325_omelia-penitenza.html
+- Udienza Generale del 29 gennaio 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. I. L’infanzia di Gesù. 3. «Lo chiamerai Gesù» (Mt 1,21). L’annuncio a Giuseppe (Mt 1,19), só cita — https://www.vatican.va/content/francesco/it/audiences/2025/documents/20250129-udienza-generale.html
+- Udienza Generale del 4 febbraio 2015: La Famiglia - 3Bis Padre (II) (Mt 1,24), só cita — https://www.vatican.va/content/francesco/it/audiences/2015/documents/papa-francesco_20150204_udienza-generale.html
+- Giubileo Straordinario della Misericordia: Apertura della “Porta Santa della Carità” e Santa Messa (Ostello della Caritas in Via Marsala, 18 dicembre 2015) (Mt 1,18-25), só cita — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20151218_giubileo-omelia-porta-carita.html
+- Udienza Generale del 29 dicembre 2021 - Catechesi su San Giuseppe: 5. San Giuseppe, migrante perseguitato e coraggioso (Mt 1,19), só cita — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20211229_udienza-generale.html
+- 17 de dezembro de 2009: Celebração Eucarística com a Comunidade do Centro "Aletti" de Roma, por ocasião do 90º aniversário do Cardeal Tomáš Špidlík, S.J. (Mt 1, 1) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2009/documents/hf_ben-xvi_hom_20091217_90-spidlik.html
+- 1° de janeiro de 2013: Solenidade da Santa Mãe de Deus (Mt 1, 21) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2013/documents/hf_ben-xvi_hom_20130101_world-day-peace.html
+- 19 de março de 2003 (Mt 1, 24) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2003/documents/hf_jp-ii_aud_20030319.html
+- 19 de março de 2003 (Mt 1, 18-25) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2003/documents/hf_jp-ii_aud_20030319.html
+- 14 gennaio 1987 (Mt 1, 21) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870114.html
+- 14 gennaio 1987 (Mt 1, 21) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870114.html
+- 14 gennaio 1987 (Mt 1, 21) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870114.html
+- 28 gennaio 1987 (Mt 1,18) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870128.html
+- 28 gennaio 1987 (Mt 1, 18-21) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870128.html
+- 28 gennaio 1987 (Mt 1, 2-17) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870128.html
+- 4 febbraio 1987 (Mt 1, 1-17) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870204.html
+- 11 febbraio 1987 (Mt 1,16) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870211.html
+- 2 settembre 1987 (Mt 1, 23) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870902.html
+- 2 marzo 1988 (Mt 1, 21) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880302.html
+- 27 luglio 1988 (Mt 1, 21) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880727.html
+- 27 luglio 1988 (Mt 1, 21) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880727.html
+- 4 aprile 1990 (Mt 1, 18) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900404.html
+- 23 maggio 1990 (Mt 1, 22-23) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900523.html
+- Audiência Geral de 26 de abril de 2017 (Mt 1, 23) — https://www.vatican.va/content/francesco/pt/audiences/2017/documents/papa-francesco_20170426_udienza-generale.html
+- Lumen gentium (Mt. 1, 22-23) — cache/eclesiastico/modernos/papas/lumen.html
+- Dei verbum (Mt. 1,22 [nota]) — cache/lamentacoes/modernos/papas/dei-verbum.html
+- Dei verbum (Mt. 1,22 [nota]) — cache/lamentacoes/modernos/papas/dei-verbum.html
+- Dei verbum (Mt. 1,22 [nota]) — cache/lamentacoes/modernos/papas/dei-verbum.html
+- 1° gennaio 2008: Solennità di Maria SS.ma Madre di Dio (Mt 1,20-21) — http://www.vatican.va/content/benedict-xvi/it/homilies/2008/documents/hf_ben-xvi_hom_20080101_world-day-peace.html
+- 1° gennaio 2013: Solennità di Maria SS.ma Madre di Dio (Mt 1,21) — http://www.vatican.va/content/benedict-xvi/it/homilies/2013/documents/hf_ben-xvi_hom_20130101_world-day-peace.html
+- Udienza Generale del 26 aprile 2017: La Speranza cristiana - 20. “Io sono con voi tutti i giorni, fino alla fine del mondo” (Mt 28,20): la promessa che dà speranza (Mt 1,23) — https://www.vatican.va/content/francesco/it/audiences/2017/documents/papa-francesco_20170426_udienza-generale.html
+- Udienza Generale del 1 dicembre 2021: Catechesi su San Giuseppe - 3. Giuseppe, uomo giusto e sposo di Maria (Mt 1,24-25) — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20211201_udienza-generale.html
+- Udienza Generale del 5 gennaio 2022 - Catechesi su San Giuseppe: 6. San Giuseppe, il padre putativo di Gesù (Mt 1,21) — https://www.vatican.va/content/francesco/it/audiences/2022/documents/20220105-udienza-generale.html
+- Udienza Generale del 16 febbraio 2022 - Catechesi su San Giuseppe: 12. San Giuseppe patrono della Chiesa universale (Mt 1,24) — https://www.vatican.va/content/francesco/it/audiences/2022/documents/20220216-udienza-generale.html
+- Udienza Generale del 18 dicembre 2024 - Ciclo – Giubileo 2025. Gesù Cristo nostra speranza. I. L’infanzia di Gesù. 1. Genealogia di Gesù (Mt 1,1-17). L’ingresso del Figlio di Dio nella storia (Mt 1,1-17) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20241218-udienza-generale.html
+- Udienza Generale del 18 dicembre 2024 - Ciclo – Giubileo 2025. Gesù Cristo nostra speranza. I. L’infanzia di Gesù. 1. Genealogia di Gesù (Mt 1,1-17). L’ingresso del Figlio di Dio nella storia (Mt 1,1) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20241218-udienza-generale.html
+- Udienza Generale del 18 dicembre 2024 - Ciclo – Giubileo 2025. Gesù Cristo nostra speranza. I. L’infanzia di Gesù. 1. Genealogia di Gesù (Mt 1,1-17). L’ingresso del Figlio di Dio nella storia (Mt 1,16) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20241218-udienza-generale.html
+- Udienza Generale del 22 gennaio 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. I. L’infanzia di Gesù. 2. L’annuncio a Maria. L’ascolto e la disponibilità (cfr Lc 1,26-38) (Mt 1,21) — https://www.vatican.va/content/francesco/it/audiences/2025/documents/20250122-udienza-generale.html
+- Udienza Generale del 29 gennaio 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. I. L’infanzia di Gesù. 3. «Lo chiamerai Gesù» (Mt 1,21). L’annuncio a Giuseppe (Mt 1,21) — https://www.vatican.va/content/francesco/it/audiences/2025/documents/20250129-udienza-generale.html
+- Udienza Generale del 29 gennaio 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. I. L’infanzia di Gesù. 3. «Lo chiamerai Gesù» (Mt 1,21). L’annuncio a Giuseppe (Mt 1,20-21) — https://www.vatican.va/content/francesco/it/audiences/2025/documents/20250129-udienza-generale.html
+- Santa Messa per l'inizio del Ministero del Sommo Pontefice Francesco (19 marzo 2013) (Mt 1,24) — https://www.vatican.va/content/francesco/it/homilies/2013/documents/papa-francesco_20130319_omelia-inizio-pontificato.html
+- Concelebrazione eucaristica con i Cardinali (17 dicembre 2016) (Mt 1,1) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20161217_omelia-cardinali.html
+- Concelebrazione eucaristica con i Cardinali (17 dicembre 2016) (Mt 1,1-17) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20161217_omelia-cardinali.html
+- Viaggio Apostolico in Colombia: Santa Messa (Terreno Catama, Villavicencio - 8 settembre 2017) (Mt 1,1-17) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170908_omelia-viaggioapostolico-colombiavillavicencio.html

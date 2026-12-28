@@ -1,0 +1,38 @@
+# Liturgia: Mateus 5 nos comuns, santos, defuntos e rituais
+- Autor: Liturgia da Igreja
+- Obra: Lecionário (comuns, defuntos, santoral, rituais, votivas)
+- Passagem: Mt 5; 58 indicação(ões)
+- Edição: tabelas de Felix Just, S.J.
+- Fonte: https://catholic-resources.org/Lectionary/ (tabelas 2002USL)
+- Cobre: indicações de uso
+- Oriental: não
+- Língua: en
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/mt-mod-igreja.py
+- Uso: só base litúrgica
+
+- **1998USL-Solemnities**: 667 | Nov 1: All Saints | S | Rev 7:2-4, 9-14 | Ps 24:1-2, 3-4, 5-6 | 1 John 3:1-3 | Matt 5:1-12a | 1998, 2009, 2015, 2020, 2026, 2037, 2043, 2048
+- **1998USL-Solemnities**: 668 | Nov 2: The Commemoration of All the Faithful Departed (All Souls) - [ new on the list of feasts with special readings; previously any readings for Masses for the Dead were recommended ] | S | Wis 3:1-9 or Wis 4:7-15* or Isa 25:6-9 | Ps 23:1-3a,
+- **2002USL-Masses-Commons**: 713-718: Common of Martyrs | 713: Reading I from the OT 1) 2 Chron 24:18-22 2) 2 Macc 6:18, 21, 24-31 3) 2 Macc 7:1-2, 9-14 4) 2 Macc 7:1, 20-23, 27b-29 5) Wis 3:1-9 6) Sir 51:1-8 714: Reading I from the NT during Easter 1) Acts 7:55-60 2) Rev 7:9-17
+- **2002USL-Masses-Commons**: 725-730: Common of Doctors of the Church | 725: Reading I from the OT 1) 1 Kgs 3:11-14 2) Wis 7:7-10, 15-16 3) Sir 15:1-6 4) Sir 39:6-10 726: Reading I from the NT during Easter 1) Acts 2:14a, 22-24, 32-36 2) Acts 13:26-33 | 727: 1) Ps 19:8, 9, 10, 1
+- **2002USL-Masses-Commons**: 737-742: Common of Holy Men and Women | 737: Reading I from the OT 1) Gen 12:1-4a 2) Lev 19:1-2, 17-18 3) Deut 6:3-9 4) Deut 10:8-9 5) 1 Kgs 19:4-9a, 11-15a 6) 1 Kgs 19:16b, 19-21 7) Tob 8:4b-8 (Vulg. 8:5-7) 8) Tob 12:6-14a (Vulg. 12:6-13) 9) Jdt 8:2
+- **2002USL-Masses-Dead**: 1011: Reading I from the OT 1) 2 Macc 12:43-46 2) Job 19:1, 23-27a 3) Wis 3:1-9 or 3:1-6, 9 4) Wis 4:7-15* 5) Isa 25:6a, 7-9 6) Lam 3:17-26 7) Dan 12:1-3 1012: Reading I from the NT during the Season of Easter 1) Acts 10:34-43 or 10:34-36, 42-43 2) R
+- **2002USL-Masses-Marriage**: #801: 1) Gen 1:26-28, 31a 2) Gen 2:18-24 3) Gen 24:48-51, 58-67 4) Tob 7:6-14 5) Tob 8:4b-8 6) Prov 31:10-13, 19-20, 30-31 7) Cant 2:8-10, 14, 16a; 8:6-7a 8) Sir 26:1-4, 13-16 9) Jer 31:31-32a, 33-34a | #802: 1) Rom 8:31b-35, 37-39 2) Rom 12:1-2, 9-1
+- **2002USL-Masses-Rituals**: x | 761: 1) Rom 8:28-39 2) 1 Cor 12:31—13:13 3) Eph 1:3-14 4) Eph 4:1-7, 11-13 5) Phil 4:4-8 6) 1 Thess 5:16-24 | 762: 1) Ps 27:1, 4, 8b-9abc, 13-14 2) Ps 42:2-3; 43:3, 4 or 41:3a 3) Ps 61:2-3b, 3c-4, 5-6, 9 4) Ps 63:2, 3-4, 5-6, 8-9 5) Ps 65:2, 3-4,
+- **2002USL-Masses-Rituals**: 764-768: 4. Confirmation | 764: 1) Isa 11:1-4ab 2) Isa 42:1-3 3) Isa 61:1-3abcd, 6ab, 8c-9 4) Ezek 36:24-28 5) Joel 2:23a, 26—3:1-3a | 765: 1) Acts 1:3-8 2) Acts 2:1-6, 14, 22b-23, 32-33 3) Acts 8:1bc, 4, 14-17 4) Acts 10:1, 33-34a, 37-44 5) Acts 19:
+- **2002USL-Masses-Rituals**: 770-774: II. For the Conferral of Holy Orders | 770: 1) Num 3:5-9 2) Num 11:11b-12, 14-17, 24-25a 3) Isa 61:1-3a 4) Jer 1:4-9 | 771: 1) Acts 6:1-7b 2) Acts 8:26-40 3) Acts 10:37-43 4) Acts 20:17-18a, 28-32, 36 5) Rom 12:4-8 6) 2 Cor 4:1-2, 5-7 7) 2 C
+- **2002USL-Masses-Rituals**: 780-784: IV. For the Conferral of Ministries: 1. Institution of Readers | 780: 1) Deut 6:3-9 2) Deut 30:10-14 3) Neh 8:2-4a, 5-6, 8-10 4) Isa 55:10-11 | 781: 1) 1 Cor 2:1-5 2) 2 Tim 3:14-17 3) 2 Tim 4:1-5 4) Heb 4:12-13 5) 1 John 1:1-4 | 782: 1) Ps 1
+- **2002USL-Masses-Rituals**: 790-795: V. For the Pastoral Care of the Sick and the Dying: 1. Anointing of the Sick | 790: 1) 1 Kgs 19:1-8 2) Job 3:1-3 3) Job 7:1-4, 6-11 4) Job 7:12-21 5) Job 19:23-27a 6) Wis 9:9-11, 13-18 7) Isa 35:1-10 8) Isa 52:13—53:12 9) Isa 61:1-3a | 791: 
+- **2002USL-Masses-Rituals**: 801-805: VI. For the Conferral of the Sacrament of Marriage [See also the webpage with Readings for Weddings ] | 801: 1) Gen 1:26-28, 31a 2) Gen 2:18-24 3) Gen 24:48-51, 58-67 4) Tob 7:6-14 5) Tob 8:4b-8 6) Prov 31:10-13, 19-20, 30-31 7) Cant 2:8-10,
+- **2002USL-Masses-Rituals**: 811-815: VIII. For the Consecration of Virgins and Religious Profession | 811: 1) Gen 12:1-4a 2) 1 Sam 3:1-10 3) 1 Kgs 19:4-9a, 11-15a 4) 1 Kgs 19:16b, 19-21 5) Cant 2:8-14 6) Cant 8:6-7 7) Isa 44:1-5 8) Isa 61:9-11 9) Jer 31:31-37 10) Hos 2:16, 21-2
+- **2002USL-Masses-Rituals**: 817-822: 2. Dedication of an Altar | 817: 1) Gen 28:11-18 2) Josh 8:30-35 3) 1 Macc 4:52-59 | 818: during Easter Season 1) Acts 2:42-47 2) Rev 8:3-4 820: at other times of the Year 1) 1 Cor 10:16-21 2) Heb 13:8-15 | 819: 1) Ps 84:3, 4, 5+10, 11 2) Ps
+- **2002USL-Masses-Various**: 852-856: 7. For Religious | 852: 1) 1 Kgs 19:4-9a, 11-15a 2) Cant 8:6-7 3) Isa 61:9-11 4) Hos 2:16, 21-22 | 853: 1) Acts 2:42-47 2) 1 Cor 1:22-31 3) 1 Cor 7:25-35 4) Phil 2:1-4 5) 1 Pet 1:3-9 6) Rev 3:14b, 20-22 | 854: 1) Ps 19:9, 10, 11 2) Ps 27:1, 
+- **2002USL-Masses-Various**: 862-866: 9. For the Laity | 862: 1) Ezek 36:24-28 2) Joel 3:1a-5 | 863: 1) Acts 2:1-11 2) Rom 6:2-4, 12-14 3) Rom 8:31b-39 4) Rom 12:1-13 5) 1 Cor 12:3b-7, 12-13 6) Eph 1:3-14 7) Eph 4:1-6 8) 1 Pet 2:4-10 | 864: 1) Ps 85:2-4 2) Ps 100:2, 3, 4, 5 3) P
+- **2002USL-Masses-Various**: 877-881: 12. For Persecuted Christians | 877: 1) Esth 4:17b-17e, 17i-17l 2) 1 Macc 2:49-52, 57-64 3) Isa 41:8-10, 13-14 4) Dan 3:25, 34-43 | 878: 1) Acts 4:1-5, 18-21 2) Acts 4:23-31 3) Acts 5:27b-32, 40b-42 4) Phil 1:27-30 5) Heb 12:2-13 6) 1 Pet 1:
+- **2002USL-Masses-Various**: 882-886: 13. For the Country or a City or For Those Who Serve in Public Office or For the Congress or For the President or For the Progress of Peoples | 882: 1) Gen 1:26—2:3 2) Gen 2:4b-9, 15 3) Gen 4:3-10 4) Num 6:22-27 5) 1 Kgs 3:11-14 6) Esth 4:17
+- **2002USL-Masses-Various**: 887-891: 14. For Peace and Justice | 887: 1) Isa 9:1-3, 5-6 2) Isa 32:15-18 3) Isa 57:15-19 | 888: 1) Phil 4:6-9 2) Col 3:12-15 3) Jas 3:13-18 | 889: 1) Ps 72:2, 3-4ab, 7-8, 12-13, 17 2) Ps 85:9ab+10, 11-12, 13-14 3) Ps 122:1-2, 3-4a, 4b-5, 6-7, 8-9 
+- **2002USL-Masses-Various**: 892-896: 15. For Reconciliation | 892: 1) Isa 55:1-3, 6-9 2) Jer 31:31-34 3) Amos 5:4, 14-15, 21-24 | 893: 1) Acts 3:13-15, 17-19 2) 2 Cor 5:17—6:2 3) 1 John 2:1-5 | 894: 1) Ps 51:3-4, 12-13, 14-15 2) Ps 130:1-2, 3-4ab, 4c-6, 7-8 | 895: 1) Ezek 33:11
+- **2002USL-Masses-Various**: 897-901: 16. In Time of War or Civil Disturbance | 897: 1) Gen 4:3-10 2) Mic 4:1-4 3) Zech 9:9-10 | 898: 1) Gal 5:17-26 2) Eph 4:30—5:2 3) Jas 4:1-10 | 899: 1) Ps 72:2, 3-4ab, 7-8, 12-13, 17 2) Ps 85:9ab+10, 11-12, 13-14 | 900: 1) Matt 5:9 2) 2 Cor 1
+- **2002USL-Masses-Various**: 958-962: 30. For our Oppressors | 958: 1) 1 Sam 26:2, 7-9, 12-13, 22-23 2) Isa 50:4-9a | 959: 1) Acts 7:55-60 2) Col 3:12-15 | 960: 1) Ps 86:1-2, 3-4, 5-6, 14, 17 2) Ps 103:1-2, 3-4, 8-9, 11-12 | 961: 1) Matt 5:9 2) John 13:34 | 962: 1) Matt 5:38-48 
+- **2002USL-Sanctoral**: 512 | Jan. 13 | St. Hilary, bishop and doctor of the Church | . | Common of Pastors, or Common of Doctors of the Church | 1 John 2:18-25 | Ps 110:1, 2, 3, 4 (#721.7) | x | Matt 5:16 (#729.1) | Matt 5:13-19 (#730.1)
+- **2002USL-Sanctoral**: 517 | Jan. 22 ( USA Jan. 23 ) | St. Vincent, deacon and martyr | . | Common of Martyrs | 2 Cor 4:7-15 (#716.3) | Ps 34:2-3, 4-5, 6-7, 8-9 (#715.2) | x | Matt 5:10 (#717.1) | Matt 10:17-22 (#718.1)
+- (mais 33)

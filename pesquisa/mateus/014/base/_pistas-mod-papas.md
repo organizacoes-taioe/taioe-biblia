@@ -1,0 +1,15 @@
+# Pistas (mod-papas)
+
+- Giornata Mondiale dei Poveri: Santa Messa (18 novembre 2018) (Mt 14,22-23), só cita — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20181118_omelia-gionatamondiale-poveri.html
+- Celebrazione della Santa Messa per i Partecipanti al Meeting “Liberi dalla paura” (Fraterna Domus - Sacrofano, 15 febbraio 2019) (Mt 14,27), só cita — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190215_omelia-sacrofano.html
+- 16 dicembre 1987 (Mt 14, 29-31) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871216.html
+- 24 agosto 1988 (Mt 14, 23) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880824.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Mt 14, 27) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- Misericordiae Vultus - Bula de proclamação do Jubileu Extraordinário da Misericórdia (11 de abril de 2015) (Mt 14, 14) — https://www.vatican.va/content/francesco/pt/bulls/documents/papa-francesco_bolla_20150411_misericordiae-vultus.html
+- Santa Messa e Processione mariana sul Lago (Castel Gandolfo, 29 agosto 2026) (Mt 14,15-21) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260829-processione-castelgandolfo.html
+- Udienza Generale del 30 settembre 2020 - Catechesi “Guarire il mondo”: 9. Preparare il futuro insieme a Gesù che salva e guarisce (Mt 14,13-21) — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200930_udienza-generale.html
+- Udienza Generale del 15 dicembre 2021 - Catechesi su San Giuseppe: 4. San Giuseppe uomo del silenzio (Mt 14,23) — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20211215_udienza-generale.html
+- Viaggio Apostolico in Georgia e Azerbaijan: Santa Messa nello stadio M. Meskhi (Tbilisi, 1 ottobre 2016) (Mt 14,15-20) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20161001_omelia-georgia.html
+- Viaggio Apostolico in Colombia: Santa Messa (Aeroporto Enrique Olaya Herrera di Medellín - 9 settembre 2017) (Mt 14,16) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170909_omelia-viaggioapostolico-colombiamedellin.html
+- Santa Messa e benedizione dei Palli per i nuovi Arcivescovi Metropoliti nella Solennità dei Santi Apostoli Pietro e Paolo (29 giugno 2021) (Mt 14,30) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/papa-francesco_20210629_omelia-pallio.html
+- Viaggio Apostolico in Portogallo: Vespri con i Vescovi, i Sacerdoti, i Diaconi, i Consacrati, le Consacrate, i Seminaristi e gli Operatori Pastorali nel “Mosteiro dos Jerónimos” (2 agosto 2023) (Mt 14,27) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230802-portogallo-omelia.html

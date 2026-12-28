@@ -1,0 +1,64 @@
+# Pistas (mod-papas)
+
+- 20 dicembre 1989 (Mt 10, 5-6), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19891220.html
+- 13 marzo 1991 (Mt 10, 20), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910313.html
+- 3 luglio 1991 (Mt 10, 22), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910703.html
+- 13 de fevereiro de 2002 (Mt 10, 8), só cita — http://www.vatican.va/content/john-paul-ii/pt/audiences/2002/documents/hf_jp-ii_aud_20020213.html
+- Verbum Domini: Exortação Apostólica Pós-Sinodal sobre a Palavra de Deus na vida e na missão da Igreja (30 de setembro de 2010) (Mt 10, 27), só cita — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20100930_verbum-domini.html
+- 29 aprile 1987 (Mt 10, 23), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870429.html
+- 28 ottobre 1987 (Mt 10, 37-38), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871028.html
+- 20 aprile 1988 (Mt 10, 5-6), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880420.html
+- Salvifici Doloris (11 de fevereiro de 1984) (Matth. 10, 28 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- Presbyterorum ordinis (Mt. 10,10 [nota]), só cita — cache/levitico/modernos/papas/vat2-po.html
+- Familiaris Consortio (22 de novembro de 1981) (Mt. 10, 42 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_19811122_familiaris-consortio.html
+- Lumen gentium (Mt 10,1-42), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Redemptoris Missio (7 dicembre 1990) (Mt 10,17), só cita — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Salvifici Doloris (11 febbraio 1984) (Matth. 10, 28 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- 13 Febbraio 2002 (Mt 10, 8), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/2002/documents/hf_jp-ii_aud_20020213.html
+- Quaresima 1993 (Mt 10,42), só cita — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_19091992_lent-1993.html
+- Quaresima 2002 (Mt 10, 8), só cita — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_20020205_lent-2002.html
+- Celebrazione eucaristica per l’inaugurazione della XVI Assemblea Generale Ordinaria del Sinodo (2 ottobre 2024) (Mt 10,7-8), só cita — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20241002-omelia-angeli-custodi.html
+- Viaggio Apostolico in Polonia: Santa Messa per la Giornata Mondiale della Gioventù nel Campus Misericordiae (Kraków, 31 luglio 2016) (Mt 10,8), só cita — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160731_omelia-polonia-gmg.html
+- Santa Messa del Crisma (13 aprile 2017) (Mt 10,19), só cita — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170413_omelia-crisma.html
+- Chiesa Sant'Anselmo all'Aventino: Santa Messa (11 novembre 2025) (Mt 10,8), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20251111-messa-san-martino.html
+- 13 de fevereiro de 2002 (Mt 10, 8) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2002/documents/hf_jp-ii_aud_20020213.html
+- 4 novembre 1987 (Mt 10, 16) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871104.html
+- 4 novembre 1987 (Mt 10, 17-25) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871104.html
+- 8 giugno 1988 (Mt 10, 38-39) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880608.html
+- 30 novembre 1988 (Mt 10, 42) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881130.html
+- 24 maggio 1989 (Mt 10, 17-20) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890524.html
+- 19 settembre 1990 (Mt 10, 19-20) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900919.html
+- 7 novembre 1990 (Mt 10, 19-20) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19901107.html
+- 26 giugno 1991 (Mt 10, 20) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910626.html
+- Evangelium Vitae (25 de março de 1995) (Mt 10, 7-8) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Mt 10, 7) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Mt 10, 34-37) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Mt 10, 8) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- Fratelli tutti (3 de outubro de 2020) (Mt 10, 8) — https://www.vatican.va/content/francesco/pt/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html
+- Fratelli tutti (3 de outubro de 2020) (Mt 10, 34-36) — https://www.vatican.va/content/francesco/pt/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html
+- Lumen gentium (Mt 10,1-42) — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Mt. 10,45) — cache/eclesiastico/modernos/papas/lumen.html
+- Lumen gentium (Mt. 10, 1-42) — cache/eclesiastico/modernos/papas/lumen.html
+- Presbyterorum ordinis (Mt. 10,10 [nota]) — cache/levitico/modernos/papas/vat2-po.html
+- Udienza Generale del 27 settembre 2006: Tommaso (Mt 10, 3) — http://www.vatican.va/content/benedict-xvi/it/audiences/2006/documents/hf_ben-xvi_aud_20060927.html
+- Deus caritas est (25 dicembre 2005) (Mt 10, 39) — http://www.vatican.va/content/benedict-xvi/it/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html
+- 13 Febbraio 2002 (Mt 10, 8) — http://www.vatican.va/content/john-paul-ii/it/audiences/2002/documents/hf_jp-ii_aud_20020213.html
+- Redemptoris Missio (7 dicembre 1990) (Mt 10,6) — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Quaresima 2002 (Mt 10, 5) — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_20020205_lent-2002.html
+- Concelebrazione Eucaristica per il Giubileo dei Giovani (3 agosto 2025) (Mt 10,8-10) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250803-omelia-giubileo-giovani.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Mt 10,7) — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Udienza Generale del 7 maggio 2014: I doni dello Spirito Santo - 3. Il Consiglio (Mt 10,19-20) — https://www.vatican.va/content/francesco/it/audiences/2014/documents/papa-francesco_20140507_udienza-generale.html
+- Udienza Generale del 10 giugno 2015: La Famiglia - 18. Famiglia e malattia (Mt 10,1) — https://www.vatican.va/content/francesco/it/audiences/2015/documents/papa-francesco_20150610_udienza-generale.html
+- Udienza Generale del 2 settembre 2015: La Famiglia - 25. Evangelizzazione (Mt 10,37-38) — https://www.vatican.va/content/francesco/it/audiences/2015/documents/papa-francesco_20150902_udienza-generale.html
+- Udienza Generale del 28 giugno 2017: La Speranza cristiana - 28. La Speranza, forza dei martiri (Mt 10,22) — https://www.vatican.va/content/francesco/it/audiences/2017/documents/papa-francesco_20170628_udienza-generale.html
+- Udienza Generale del 28 giugno 2017: La Speranza cristiana - 28. La Speranza, forza dei martiri (Mt 10,16) — https://www.vatican.va/content/francesco/it/audiences/2017/documents/papa-francesco_20170628_udienza-generale.html
+- Udienza Generale del 28 giugno 2017: La Speranza cristiana - 28. La Speranza, forza dei martiri (Mt 10,30) — https://www.vatican.va/content/francesco/it/audiences/2017/documents/papa-francesco_20170628_udienza-generale.html
+- Udienza Generale del 15 febbraio 2023 - Catechesi. 4. Il primo apostolato (Mt 10,1) — https://www.vatican.va/content/francesco/it/audiences/2023/documents/20230215-udienza-generale.html
+- Udienza Generale del 15 marzo 2023 - Catechesi. La passione per l’evangelizzazione: lo zelo apostolico del credente. 7. Il Concilio Vaticano II. 2. Essere apostoli in una Chiesa apostolica (Mt 10,1-42) — https://www.vatican.va/content/francesco/it/audiences/2023/documents/20230315-udienza-generale.html
+- Udienza Generale del 20 marzo 2024 - Catechesi. I vizi e le virtù. 12. La prudenza (Mt 10,16) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20240320-udienza-generale.html
+- Solennità dell'Epifania del Signore (6 gennaio 2014) (Mt 10,16) — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20140106_omelia-epifania.html
+- Viaggio Apostolico in Georgia e Azerbaijan: Santa Messa nello stadio M. Meskhi (Tbilisi, 1 ottobre 2016) (Mt 10,42) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20161001_omelia-georgia.html
+- Solennità dell'Epifania del Signore (6 gennaio 2018) (Mt 10,8) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180106_omelia-epifania.html
+- Santa Messa per l’apertura del Sinodo dei Vescovi per l’Amazzonia (6 ottobre 2019) (Mt 10,8) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20191006_omelia-sinodo-amazzonia.html
+- Santa Messa celebrata da Papa Francesco nell’anniversario della sua visita a Lampedusa nel 2013 (8 luglio 2020) (Mt 10,1-7) — https://www.vatican.va/content/francesco/it/homilies/2020/documents/papa-francesco_20200708_omelia-anniversariovisita-lampedusa.html
+- Viaggio Apostolico in Slovacchia: Santa Messa nella spianata del Santuario Nazionale di Šaštin (15 settembre 2021) (Mt 10,34) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/20210915-omelia-sastin.html

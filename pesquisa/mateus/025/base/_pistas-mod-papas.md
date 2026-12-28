@@ -1,0 +1,157 @@
+# Pistas (mod-papas)
+
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Mt 25, 35), só cita — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Mt 25, 40), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Audiência Geral de 10 de outubro de 2018 - Os Mandamentos 10 (Mt 25, 34-46), só cita — https://www.vatican.va/content/francesco/pt/audiences/2018/documents/papa-francesco_20181010_udienza-generale.html
+- Evangelium Vitae (25 de março de 1995) (Mt 25, 31-46), só cita — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Evangelium Vitae (25 de março de 1995) (Mt 25, 40), só cita — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- 20 settembre 1989 (Mt 25, 14), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890920.html
+- Veritatis Splendor (6 de agosto de 1993) (Mt 25, 31-46), só cita — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html
+- Verbum Domini: Exortação Apostólica Pós-Sinodal sobre a Palavra de Deus na vida e na missão da Igreja (30 de setembro de 2010) (Mt 25, 31-32), só cita — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20100930_verbum-domini.html
+- Verbum Domini: Exortação Apostólica Pós-Sinodal sobre a Palavra de Deus na vida e na missão da Igreja (30 de setembro de 2010) (Mt 25, 31-46), só cita — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20100930_verbum-domini.html
+- 1° luglio 1987 (Mt 25,34), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870701.html
+- 30 settembre 1987 (Mt 25, 14-30), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870930.html
+- 4 novembre 1987 (Mt 25,31-46), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871104.html
+- 9 novembre 1988 (Mt 25, 35-36), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881109.html
+- Angelus, 10 febbraio 2013 (Mt 25,36), só cita — http://www.vatican.va/content/benedict-xvi/it/angelus/2013/documents/hf_ben-xvi_ang_20130210.html
+- Sacramentum Caritatis: Exortação Apostólica Pós-Sinodal sobre a Eucaristia fonte e ápice da vida e da missão da Igreja (22 de fevereiro de 2007) (Mt 25, 36), só cita — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20070222_sacramentum-caritatis.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Mt 25, 34-40), só cita — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Mt 25, 40 [nota]), só cita — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Centesimus Annus (1º de maio de 1991) (Mt 25, 31-46), só cita — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_01051991_centesimus-annus.html
+- Centesimus Annus (1º de maio de 1991) (Mt 25, 40), só cita — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_01051991_centesimus-annus.html
+- Novo Millennio Ineunte (6 de janeiro de 2001) (Mt 25,35-36), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/2001/documents/hf_jp-ii_apl_20010106_novo-millennio-ineunte.html
+- Exortação Apostólica Dilexi Te do Santo Padre Leão XIV sobre o amor para com os pobres (4 de outubro de 2025) (Mt 25, 36), só cita — http://www.vatican.va/content/leo-xiv/pt/apost_exhortations/documents/20251004-dilexi-te.html
+- Presbyterorum ordinis (Mt. 25, 34-35 [nota]), só cita — cache/levitico/modernos/papas/vat2-po.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Mt 25,35), só cita — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Gaudium et spes (Mt25,40), só cita — cache/2corintios/modernos5/vat/gs.html
+- Gaudium et spes (Mt 25,40), só cita — cache/2corintios/modernos5/vat/gsla.html
+- Lumen gentium (Mt 25,31), só cita — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Mt 25,31), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Messaggio di Benedetto XVI per la Quaresima 2012 (Mt 25,25), só cita — http://www.vatican.va/content/benedict-xvi/it/messages/lent/documents/hf_ben-xvi_mes_20111103_lent-2012.html
+- Messaggio di Benedetto XVI per la Quaresima 2013 (Mt 25,14-30), só cita — http://www.vatican.va/content/benedict-xvi/it/messages/lent/documents/hf_ben-xvi_mes_20121015_lent-2013.html
+- Quaresima 1984 (Mt 25, 35-36), só cita — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_07031984_lent-1984.html
+- Quaresima 1998 (Mt 25, 40), só cita — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_09091997_lent-1998.html
+- Quaresima 1993 (Mt 25,34-35), só cita — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_19091992_lent-1993.html
+- Quaresima 1990 (Mt 25, 40), só cita — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_19890908_lent-1990.html
+- Quaresima 2003 (Mt 25,40), só cita — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_20030206_lent-2003.html
+- Quaresima 1982 (Mt 25,40), só cita — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_24021982_lent-1982.html
+- Cappella Papale per i Cardinali e Vescovi defunti nel corso dell’anno (4 novembre 2021) (Mt 25,34), só cita — https://www.vatican.va/content/francesco/it/homilies/2021/documents/20211104-messa-suffragio.html
+- Udienza Generale del 16 febbraio 2022 - Catechesi su San Giuseppe: 12. San Giuseppe patrono della Chiesa universale (Mt 25,40), só cita — https://www.vatican.va/content/francesco/it/audiences/2022/documents/20220216-udienza-generale.html
+- Udienza Generale del 24 aprile 2013 (Mt 25,1-13), só cita — https://www.vatican.va/content/francesco/it/audiences/2013/documents/papa-francesco_20130424_udienza-generale.html
+- Udienza Generale del 24 aprile 2013 (Mt 25,14-30), só cita — https://www.vatican.va/content/francesco/it/audiences/2013/documents/papa-francesco_20130424_udienza-generale.html
+- Udienza Generale del 24 aprile 2013 (Mt 25,31-46), só cita — https://www.vatican.va/content/francesco/it/audiences/2013/documents/papa-francesco_20130424_udienza-generale.html
+- Udienza Generale del 27 novembre 2013 (Mt 25,35-36), só cita — https://www.vatican.va/content/francesco/it/audiences/2013/documents/papa-francesco_20131127_udienza-generale.html
+- Cerimonia di Canonizzazione di sei Beati (23 novembre 2014) (Mt 25,40), só cita — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20141123_omelia-canonizzazione.html
+- Cerimonia di Canonizzazione di sei Beati (23 novembre 2014) (Mt 25,34), só cita — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20141123_omelia-canonizzazione.html
+- Sri Lanka - Filippine: Santa Messa (Tacloban International Airport, 17 gennaio 2015) (Mt 25,41), só cita — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150117_srilanka-filippine-omelia-tacloban.html
+- Santa Messa in occasione dell'apertura della 20ª Assemblea Generale di Caritas Internationalis (12 maggio 2015) (Mt 25,35), só cita — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150512_omelia-assemblea-generale-caritas-internationalis.html
+- Udienza Generale del 3 giugno 2015: La Famiglia - 17. Famiglia e povertà (Mt 25,31-46), só cita — https://www.vatican.va/content/francesco/it/audiences/2015/documents/papa-francesco_20150603_udienza-generale.html
+- Viaggio Apostolico - Paraguay: Santa Messa nel campo grande di Ñu Guazú (Asunción, 12 luglio 2015) (Mt 25,34-37), só cita — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150712_paraguay-omelia-nu-guazu.html
+- Cappella Papale in suffragio di Cardinali e Vescovi defunti nel corso dell’anno (3 novembre 2015) (Mt 25,14-30), só cita — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20151103_omelia-suffragio-defunti.html
+- Udienza Generale del 18 maggio 2016: 19. Povertà e Misericordia (cfr Lc 16,19-31) (Mt 25,42-43), só cita — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20160518_udienza-generale.html
+- Giubileo Straordinario della Misericordia: Giubileo dei Diaconi (29 maggio 2016) (Mt 25,21), só cita — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160529_omelia-giubileo-diaconi.html
+- Viaggio Apostolico in Egitto: Santa Messa (Air Defense Stadium, Il Cairo - 29 aprile 2017) (Mt 25,31-45), só cita — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170429_omelia-viaggioapostolico-egitto.html
+- Santa Messa nella Solennità del Natale del Signore (24 dicembre 2017) (Mt 25,35-36), só cita — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20171224_omelia-natale.html
+- Udienza Generale del 6 giugno 2018: Catechesi sulla Confermazione. 3: Per la crescita della Chiesa (Mt 25,14-30), só cita — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20180606_udienza-generale.html
+- Udienza Generale del 10 ottobre 2018: Catechesi sui Comandamenti, 10/A: Non uccidere (Mt 25,34-46), só cita — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20181010_udienza-generale.html
+- Giornata Mondiale dei Poveri: Santa Messa (18 novembre 2018) (Mt 25,35-36), só cita — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20181118_omelia-gionatamondiale-poveri.html
+- Udienza Generale del 13 febbraio 2019 - Catechesi sul “Padre nostro”: 6. Padre di tutti noi (Mt 25,40), só cita — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190213_udienza-generale.html
+- Celebrazione della Santa Messa per i Partecipanti al Meeting “Liberi dalla paura” (Fraterna Domus - Sacrofano, 15 febbraio 2019) (Mt 25,40), só cita — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190215_omelia-sacrofano.html
+- Udienza Generale del 3 aprile 2019: Catechesi sul Viaggio Apostolico in Marocco (Mt 25,35), só cita — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190403_udienza-generale.html
+- Celebrazione dei Vespri per l’inizio del Mese Missionario (1 ottobre 2019) (Mt 25,14), só cita — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20191001_omelia-vespri-mesemissionario.html
+- Viaggio Apostolico in Giappone: Santa Messa allo Stadio di Baseball (Nagasaki, 24 novembre 2019) (Mt 25,31-46), só cita — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20191124_messa-nagasaki-omelia.html
+- Santa Messa celebrata da Papa Francesco nell’anniversario della sua visita a Lampedusa nel 2013 (8 luglio 2020) (Mt 25,40), só cita — https://www.vatican.va/content/francesco/it/homilies/2020/documents/papa-francesco_20200708_omelia-anniversariovisita-lampedusa.html
+- Giornata Mondiale dei Poveri - Santa Messa (15 novembre 2020) (Mt 25,15), só cita — https://www.vatican.va/content/francesco/it/homilies/2020/documents/papa-francesco_20201115_omelia-giornatamondiale-poveri.html
+- Solennità della Conversione di San Paolo Apostolo – Celebrazione dei Secondi Vespri (25 gennaio 2021) (Mt 25,31-45), só cita — https://www.vatican.va/content/francesco/it/homilies/2021/documents/papa-francesco_20210125_vespri-unitacristiani.html
+- Udienza Generale del 31 dicembre 2025. Catechesi del Santo Padre Leone XIV nell’Udienza generale (Mt 25,14-30), só cita — http://www.vatican.va/content/leo-xiv/it/audiences/2025/documents/20251231-udienza-generale.html
+- Feria del Tempo di Natale: Concistoro Straordinario – Santa Messa (8 gennaio 2026) (Mt 25,14-30), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260108-messa-concistoro.html
+- Lettera agli Artisti (4 aprile 1999) (Mt 25, 14-30), só cita — http://www.vatican.va/content/john-paul-ii/it/letters/1999/documents/hf_jp-ii_let_23041999_artists.html
+- Mulieris Dignitatem (15 agosto 1988) (Mt 25, 40), só cita — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- 2 giugno 1999 (Mt 25, 34), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1999/documents/hf_jp-ii_aud_02061999.html
+- Veritatis Splendor (6 de agosto de 1993) (Mt 25, 31-46) — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html
+- Sacramentum Caritatis: Exortação Apostólica Pós-Sinodal sobre a Eucaristia fonte e ápice da vida e da missão da Igreja (22 de fevereiro de 2007) (Mt 25, 40) — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20070222_sacramentum-caritatis.html
+- Novo Millennio Ineunte (6 de janeiro de 2001) (Mt 25,15) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/2001/documents/hf_jp-ii_apl_20010106_novo-millennio-ineunte.html
+- 2 de julho de 2003 (Mt 25, 40) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2003/documents/hf_jp-ii_aud_20030702.html
+- 9 de julho de 2003 (Mt 25, 34) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2003/documents/hf_jp-ii_aud_20030709.html
+- Centesimus Annus (1º de maio de 1991) (Mt 25, 31) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_01051991_centesimus-annus.html
+- 9 settembre 1987 (Mt 25, 1-12) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870909.html
+- 30 settembre 1987 (Mt 25, 31-33) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870930.html
+- 30 settembre 1987 (Mt 25, 31-46) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870930.html
+- 27 aprile 1988 (Mt 25, 31-32) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880427.html
+- 19 aprile 1989 (Mt 25, 31) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890419.html
+- Caritas in veritate (29 de junho de 2009) (Mt 25, 35) — http://www.vatican.va/content/benedict-xvi/pt/encyclicals/documents/hf_ben-xvi_enc_20090629_caritas-in-veritate.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Mt 25, 1-13) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Laborem Exercens (14 de setembro de 1981) (Mt 25, 21 [nota]) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_14091981_laborem-exercens.html
+- Evangelium Vitae (25 de março de 1995) (Mt 25, 14-30) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Evangelium Vitae (25 de março de 1995) (Mt 25, 40) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Exortação Apostólica Dilexi Te do Santo Padre Leão XIV sobre o amor para com os pobres (4 de outubro de 2025) (Mt 25, 40) — http://www.vatican.va/content/leo-xiv/pt/apost_exhortations/documents/20251004-dilexi-te.html
+- Exortação Apostólica Dilexi Te do Santo Padre Leão XIV sobre o amor para com os pobres (4 de outubro de 2025) (Mt 25, 40) — http://www.vatican.va/content/leo-xiv/pt/apost_exhortations/documents/20251004-dilexi-te.html
+- Exortação Apostólica Dilexi Te do Santo Padre Leão XIV sobre o amor para com os pobres (4 de outubro de 2025) (Mt 25, 31-46) — http://www.vatican.va/content/leo-xiv/pt/apost_exhortations/documents/20251004-dilexi-te.html
+- Exortação Apostólica Dilexi Te do Santo Padre Leão XIV sobre o amor para com os pobres (4 de outubro de 2025) (Mt 25, 35) — http://www.vatican.va/content/leo-xiv/pt/apost_exhortations/documents/20251004-dilexi-te.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Mt 25, 40) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Mt 25, 40) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Mt 25, 40) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- "Gaudete et exsultate": Exortação Apostólica sobre a chamada à santidade no mundo atual (19 de março de 2018) (Mateus 25, 35-36) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html
+- "Gaudete et exsultate": Exortação Apostólica sobre a chamada à santidade no mundo atual (19 de março de 2018) (Mt 25, 35) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html
+- "Gaudete et exsultate": Exortação Apostólica sobre a chamada à santidade no mundo atual (19 de março de 2018) (Mateus 25, 31-46) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html
+- Misericordiae Vultus - Bula de proclamação do Jubileu Extraordinário da Misericórdia (11 de abril de 2015) (Mt 25, 31-45) — https://www.vatican.va/content/francesco/pt/bulls/documents/papa-francesco_bolla_20150411_misericordiae-vultus.html
+- Fratelli tutti (3 de outubro de 2020) (Mt 25, 35) — https://www.vatican.va/content/francesco/pt/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html
+- Fratelli tutti (3 de outubro de 2020) (Mt 25, 40) — https://www.vatican.va/content/francesco/pt/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html
+- Lumen gentium (Mt 25,31-46) — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Mt 25,31-46) — cache/2corintios/modernos5/vat/lgla.html
+- Lumen gentium (Mt. 25, 51-46) — cache/eclesiastico/modernos/papas/lumen.html
+- Lumen gentium (Mt. 25,31) — cache/eclesiastico/modernos/papas/lumen.html
+- Gaudium et spes (Mt. 25,40) — cache/levitico/modernos/papas/vat2-gs.html
+- Presbyterorum ordinis (Mt. 25, 34-35 [nota]) — cache/levitico/modernos/papas/vat2-po.html
+- Deus caritas est (25 dicembre 2005) (Mt 25, 31-46) — http://www.vatican.va/content/benedict-xvi/it/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html
+- Deus caritas est (25 dicembre 2005) (Mt 25, 36) — http://www.vatican.va/content/benedict-xvi/it/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html
+- Salvifici Doloris (11 febbraio 1984) (Matth. 25, 34-36 [nota]) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- Mulieris Dignitatem (15 agosto 1988) (Mt 25, 1-13) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- 28 Febbraio 2001 (Mt 25,40) — http://www.vatican.va/content/john-paul-ii/it/audiences/2001/documents/hf_jp-ii_aud_20010228.html
+- Quaresima 1998 (Mt 25, 34-36) — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_09091997_lent-1998.html
+- Quaresima 1990 (Mt 25, 35) — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_19890908_lent-1990.html
+- Quaresima 1991 (Mt 25, 40) — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_19900908_lent-1991.html
+- Quaresima 1997 (Mt 25, 34-35) — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_25101996_lent-1997.html
+- Quaresima 1997 (Mt 25, 35) — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_25101996_lent-1997.html
+- Quaresima 1992 (Mt 25,34) — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_29021992_lent-1992.html
+- Commemorazione di tutti i fedeli defunti – Santa Messa (2 novembre 2025) (Mt 25,35-36) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20251102-messa-fedeli-defunti.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Mt 25,40) — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Mt 25,40) — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Udienza Generale dell' 11 dicembre 2013 (Mt 25,31-33) — https://www.vatican.va/content/francesco/it/audiences/2013/documents/papa-francesco_20131211_udienza-generale.html
+- Udienza Generale del 18 maggio 2016: 19. Povertà e Misericordia (cfr Lc 16,19-31) (Mt 25,40) — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20160518_udienza-generale.html
+- Udienza Giubilare del 30 giugno 2016: Opere di Misericordia (cfr Mt 25,31-46) (Mt 25,35-36) — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20160630_udienza-giubilare.html
+- Udienza Generale del 12 ottobre 2016: 32. Le Opere di Misericordia corporali e spirituali (Mt 25,31-46) — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20161012_udienza-generale.html
+- Udienza Generale del 12 ottobre 2016: 32. Le Opere di Misericordia corporali e spirituali (Mt 25,40) — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20161012_udienza-generale.html
+- Udienza Generale del 26 ottobre 2016: 34. Accogliere lo straniero e Vestire chi è nudo (Mt 25,35-36) — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20161026_udienza-generale.html
+- Udienza Generale del 28 agosto 2019 - Catechesi sugli Atti degli Apostoli: 7. «Quando Pietro passava…» (At 5,15). Pietro, principale testimone del Risorto (Mt 25,36) — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190828_udienza-generale.html
+- Udienza Generale del 19 agosto 2020 - Catechesi “Guarire il mondo”: 3. L’opzione preferenziale per i poveri e la virtù della carità (Mt 25,31-36) — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200819_udienza-generale.html
+- Udienza Generale del 2 dicembre 2020: Catechesi sulla preghiera - 17. La benedizione (Mt 25,31-46) — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20201202_udienza-generale.html
+- Udienza Generale del 22 dicembre 2021 - Catechesi: La nascita di Gesù (Mt 25,40) — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20211222_udienza-generale.html
+- Udienza Generale del 20 marzo 2024 - Catechesi. I vizi e le virtù. 12. La prudenza (Mt 25,1-13) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20240320-udienza-generale.html
+- Udienza Generale del 15 maggio 2024 - Catechesi. I vizi e le virtù. 19. La carità (Mt 25,40) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20240515-udienza-generale.html
+- Udienza Generale del 15 gennaio 2025 - Catechesi. I più amati dal Padre. 2 (Mt 25,40) — https://www.vatican.va/content/francesco/it/audiences/2025/documents/20250115-udienza-generale.html
+- Santa Messa per l'inizio del Ministero del Sommo Pontefice Francesco (19 marzo 2013) (Mt 25,31-46) — https://www.vatican.va/content/francesco/it/homilies/2013/documents/papa-francesco_20130319_omelia-inizio-pontificato.html
+- Celebrazione penitenziale (28 marzo 2014) (Mt 25,40) — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20140328_omelia-liturgia-penitenziale.html
+- Solennità dell'Epifania del Signore (6 gennaio 2015) (Mt 25,40) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150106_omelia-epifania.html
+- Santa Messa del Crisma (2 aprile 2015) (Mt 25,34) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150402_omelia-crisma.html
+- Giubileo Straordinario della Misericordia: Apertura della “Porta Santa della Carità” e Santa Messa (Ostello della Caritas in Via Marsala, 18 dicembre 2015) (Mt 25,35-36) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20151218_giubileo-omelia-porta-carita.html
+- Santa Messa e Canonizzazione della Beata Teresa di Calcutta (4 settembre 2016) (Mt 25,40) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160904_omelia-canonizzazione-madre-teresa.html
+- Visita del Santo Padre alla parrocchia romana «Santa Maria a Setteville» (15 gennaio 2017) (Mt 25,36) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170115_omelia-visita-pastorale.html
+- Giornata Mondiale dei Poveri: Santa Messa (19 novembre 2017) (Mt 25,15) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20171119_omelia-giornata-mondiale-poveri.html
+- Giornata Mondiale dei Poveri: Santa Messa (19 novembre 2017) (Mt 25,40) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20171119_omelia-giornata-mondiale-poveri.html
+- Solennità dell'Epifania del Signore (6 gennaio 2018) (Mt 25,31-46) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180106_omelia-epifania.html
+- Giornata Mondiale del Migrante e del Rifugiato - Concelebrazione Eucaristica presieduta dal Santo Padre (14 gennaio 2018) (Mt 25,35) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180114_omelia-giornata-migrante.html
+- Giornata Mondiale del Migrante e del Rifugiato - Concelebrazione Eucaristica presieduta dal Santo Padre (14 gennaio 2018) (Mt 25,31-46) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180114_omelia-giornata-migrante.html
+- Viaggio Apostolico in Perù: Santa Messa sulla spianata costiera di Huanchaco (Trujillo, 20 gennaio 2018) (Mt 25,1-13) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180120_omelia-peru-trujillo.html
+- Cappella papale in suffragio dei Cardinali e dei Vescovi defunti nel corso dell'anno (3 novembre 2018) (Mt 25,1) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20181103_omelia-suffragio-defunti.html
+- Santa Messa nella Solennità del Natale del Signore (24 dicembre 2018) (Mt 25,13) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20181224_omelia-natale.html
+- Viaggio Apostolico in Mozambico: Santa Messa nello Stadio di Zimpeto (Maputo, 6 settembre 2019) (Mt 25,35-45) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190906_omelia-mozambico.html
+- Santa Messa con la consegna della Croce della Giornata Mondiale della Gioventù (22 novembre 2020) (Mt 25,37-40) — https://www.vatican.va/content/francesco/it/homilies/2020/documents/papa-francesco_20201122_omelia-passaggiocroce-gmg.html
+- Concelebrazione Eucaristica con i partecipanti all'Assemblea plenaria del Consiglio delle Conferenze Episcopali d'Europa (C.C.E.E.) (23 settembre 2021) (Mt 25,42-43) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/20210923-omelia-ccee.html
+- Solennità della Conversione di San Paolo Apostolo - Celebrazione dei Secondi Vespri (25 gennaio 2022) (Mt 25,34-40) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220125_vespri-unitacristiani.html
+- Commemorazione di tutti i fedeli defunti – Santa Messa in suffragio dei Cardinali e Vescovi defunti nel corso dell’anno (2 novembre 2022) (Mt 25,34) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20221102-omelia-defunti.html
+- Messa esequiale per il Sommo Pontefice Emerito Benedetto XVI (5 gennaio 2023) (Mt 25,6-7) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230105_omelia-esequie-benedetto-xvi.html
+- Solennità della Conversione di San Paolo Apostolo - Celebrazione dei Secondi Vespri (25 gennaio 2023) (Mt 25,35-36) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230125-vespri-unitacristiani.html
+- Santa Messa in occasione della Giornata Mondiale dei Poveri (19 novembre 2023) (Mt 25,14-30) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20231119-omelia-giornatamondiale-poveri.html
+- Santa Messa in occasione della Giornata Mondiale dei Poveri (19 novembre 2023) (Mt 25,19) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20231119-omelia-giornatamondiale-poveri.html
+- Santa Messa in occasione della Giornata Mondiale dei Poveri (19 novembre 2023) (Mt 25,40) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20231119-omelia-giornatamondiale-poveri.html

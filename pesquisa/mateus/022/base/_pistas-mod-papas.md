@@ -1,0 +1,64 @@
+# Pistas (mod-papas)
+
+- Deus caritas est (25 de dezembro de 2005) (Mt 22, 21), só cita — http://www.vatican.va/content/benedict-xvi/pt/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Mt 22, 1-10), só cita — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Mt 22, 39), só cita — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Mt 22, 30), só cita — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Mt 22, 36-40), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- "Gaudete et exsultate": Exortação Apostólica sobre a chamada à santidade no mundo atual (19 de março de 2018) (Mt 22, 36-40), só cita — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html
+- Lumen gentium (Mt. 22,13), só cita — cache/eclesiastico/modernos/papas/lumen.html
+- 30 agosto 1989 (Mt 22, 29-32), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890830.html
+- 28 marzo 1990 (Mt 22, 40), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900328.html
+- Reconciliatio et Paenitentia (2 de dezembro de 1984) (Mt 22, 39 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html
+- Reconciliatio et Paenitentia (2 de dezembro de 1984) (Mt 22, 16 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html
+- 11 febbraio 1987 (Mt 22, 42-45), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870211.html
+- 8 marzo 1989 (Mt 22, 41), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890308.html
+- Gaudium et spes (Mt. 22,39 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 22,39 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 22,39 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 22,39 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 22,39 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Familiaris Consortio (22 de novembro de 1981) (Mt. 22, 30 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_19811122_familiaris-consortio.html
+- Deus caritas est (25 dicembre 2005) (Mt 22, 21), só cita — http://www.vatican.va/content/benedict-xvi/it/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html
+- Dives in Misericordia (30 novembre 1980) (Mt 22, 38), só cita — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_30111980_dives-in-misericordia.html
+- Gaudium et spes (Mt 22,37-40 [nota]), só cita — cache/2corintios/modernos5/vat/gs.html
+- Gaudium et spes (Mt 22,39 [nota]), só cita — cache/2corintios/modernos5/vat/gs.html
+- Gaudium et spes (Mt. 22, 37-40 [nota]), só cita — cache/2corintios/modernos5/vat/gsla.html
+- Gaudium et spes (Mt. 22, 39 [nota]), só cita — cache/2corintios/modernos5/vat/gsla.html
+- Lumen gentium (Mt 22,13), só cita — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Mt 22,13), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Quaresima 1982 (Mt 22,39), só cita — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_24021982_lent-1982.html
+- Celebrazione Eucaristica nella Solennità di Pentecoste (19 maggio 2024) (Mt 22,9-10), só cita — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20240519-omelia-pentecoste.html
+- Santa Messa nella Solennità di Cristo Re dell’universo (24 novembre 2024) (Mt 22,34-40), só cita — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20241124-omelia-cristore-delluniverso.html
+- Viaggio Apostolico a Sarajevo: Santa Messa nello Stadio Koševo (6 giugno 2015) (Mt 22,39), só cita — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150606_omelia-sarajevo.html
+- Udienza generale del 26 agosto 2015: La Famiglia - 24. Preghiera (Mt 22,37), só cita — https://www.vatican.va/content/francesco/it/audiences/2015/documents/papa-francesco_20150826_udienza-generale.html
+- Veglia Pasquale nella Notte Santa (20 aprile 2019) (Mt 22,32), só cita — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190420_omelia-vegliapasquale.html
+- Santa Messa per la conclusione del Sinodo dei Vescovi (27 ottobre 2019) (Mt 22,36-40), só cita — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20191027_omelia-sinodovescovi-conclusione.html
+- 4 agosto 1999 (Mt 22, 13), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1999/documents/hf_jp-ii_aud_04081999.html
+- Dignitatis Humanae (Mt 22,21), só cita — cache/2corintios/modernos67/vat/sel/vat-ii_decl_19651207_dignitatis-humanae_lt.html
+- Mulieris Dignitatem (15 agosto 1988) (Mt 22, 36), só cita — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- 27 aprile 1988 (Mt 22, 38) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880427.html
+- 27 aprile 1988 (Mt 22, 2) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880427.html
+- 31 agosto 1988 (Mt 22, 37) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880831.html
+- 9 agosto 1989 (Mt 22, 40) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890809.html
+- 13 settembre 1989 (Mt 22, 2) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890913.html
+- Caritas in veritate (29 de junho de 2009) (Mt 22, 36-40) — http://www.vatican.va/content/benedict-xvi/pt/encyclicals/documents/hf_ben-xvi_enc_20090629_caritas-in-veritate.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Mt 22, 16) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Evangelium Vitae (25 de março de 1995) (Mt 22, 36-40) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Mt 22, 30) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- Fratelli tutti (3 de outubro de 2020) (Mt 22, 36-40) — https://www.vatican.va/content/francesco/pt/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html
+- Gaudium et spes (Mt. 22,39 [nota]) — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 22,39 [nota]) — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 22,39 [nota]) — cache/levitico/modernos/papas/vat2-gs.html
+- Messaggio di Benedetto XVI per la Quaresima 2009 (Mt 22,34-40) — http://www.vatican.va/content/benedict-xvi/it/messages/lent/documents/hf_ben-xvi_mes_20081211_lent-2009.html
+- Mulieris Dignitatem (15 agosto 1988) (Mt 22, 16) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Redemptoris Missio (7 dicembre 1990) (Mt 22,34) — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Udienza Generale del 28 settembre 2016: 31. Il Perdono sulla croce (cfr Lc 23,39-43) (Mt 22,9) — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20160928_udienza-generale.html
+- Udienza Generale del 15 marzo 2017: La Speranza cristiana - 14. Lieti nella speranza (cfr Rm 12,9-13) (Mt 22,37-39) — https://www.vatican.va/content/francesco/it/audiences/2017/documents/papa-francesco_20170315_udienza-generale.html
+- Santa Messa di ringraziamento per la canonizzazione equipollente di due Santi Canadesi (12 ottobre 2014) (Mt 22,9) — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20141012_omelia-canadesi.html
+- Santa Messa per la conclusione del Sinodo straordinario sulla famiglia e per la Beatificazione del Servo di Dio il Sommo Pontefice Paolo VI (19 ottobre 2014) (Mt 22,21) — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20141019_omelia-chiusura-sinodo-beatificazione-paolo-vi.html
+- Santa Messa con il Rito della Canonizzazione (15 ottobre 2017) (Mt 22,1-14) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20171015_omelia-ritodicanonizzazione.html
+- Santa Messa con il Rito della Canonizzazione (15 ottobre 2017) (Mt 22,5) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20171015_omelia-ritodicanonizzazione.html
+- Viaggio Apostolico in Thailandia: Santa Messa nello Stadio Nazionale (Bangkok, 21 novembre 2019) (Mt 22,4) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20191121_messa-thailandia-omelia.html
+- Domenica delle Palme (10 aprile 2022) (Mt 22,9-10) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220410-omelia-palme.html
+- Concelebrazione eucaristica per la conclusione dell’Assemblea Generale Ordinaria del Sinodo (29 ottobre 2023) (Mt 22,36) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20231029-omelia-conclusione-sinodo.html

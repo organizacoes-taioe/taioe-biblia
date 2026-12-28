@@ -1,0 +1,21 @@
+# Pistas (mod-papas)
+
+- "Gaudete et exsultate": Exortação Apostólica sobre a chamada à santidade no mundo atual (19 de março de 2018) (Mt 24, 42), só cita — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html
+- 8 marzo 1989 (Mt 24, 35), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890308.html
+- Gaudium et spes (Mt. 24,13 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 24,13 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 24,13 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 24,13 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 24,13 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt 24,13 [nota]), só cita — cache/2corintios/modernos5/vat/gs.html
+- Gaudium et spes (Mt. 24, 13 [nota]), só cita — cache/2corintios/modernos5/vat/gsla.html
+- Laborem Exercens (14 de setembro de 1981) (Mt 24, 45 [nota]) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_14091981_laborem-exercens.html
+- Gaudium et spes (Mt. 24,13 [nota]) — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 24,13 [nota]) — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 24,13 [nota]) — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 24,13 [nota]) — cache/levitico/modernos/papas/vat2-gs.html
+- Viaggio Apostolico in Türkiye: Santa Messa nella "Volkswagen Arena" (Istanbul, 29 novembre 2025) (Mt 24,42) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20251129-messa-istanbul.html
+- Santa Messa nella Solennità del Santissimo Corpo e Sangue di Cristo (Ostia, 3 giugno 2018) (Mt 24,44) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180603_omelia-corpusdomini-ostia.html
+- Celebrazione eucaristica in rito zairese presieduta dal Santo Padre Francesco in occasione del 25.mo anniversario della nascita della Cappellania cattolica congolese di Roma (1 dicembre 2019) (Mt 24,44) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20191201_omelia-comunitacattolica-congolese.html
+- Celebrazione eucaristica in rito zairese presieduta dal Santo Padre Francesco in occasione del 25.mo anniversario della nascita della Cappellania cattolica congolese di Roma (1 dicembre 2019) (Mt 24,37) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20191201_omelia-comunitacattolica-congolese.html
+- Celebrazione eucaristica in rito zairese presieduta dal Santo Padre Francesco in occasione del 25.mo anniversario della nascita della Cappellania cattolica congolese di Roma (1 dicembre 2019) (Mt 24,42) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20191201_omelia-comunitacattolica-congolese.html

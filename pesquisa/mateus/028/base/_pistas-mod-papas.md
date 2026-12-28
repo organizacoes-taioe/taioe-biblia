@@ -1,0 +1,175 @@
+# Pistas (mod-papas)
+
+- Lumen gentium (Mt. 28,18), só cita — cache/eclesiastico/modernos/papas/lumen.html
+- Lumen gentium (Mt. 28,20 [nota]), só cita — cache/eclesiastico/modernos/papas/lumen.html
+- Lumen gentium (Mt. 28, 19-20), só cita — cache/eclesiastico/modernos/papas/lumen.html
+- 6 settembre 1989 (Mt 28, 20), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890906.html
+- 15 novembre 1989 (Mt 28, 19), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19891115.html
+- 6 dicembre 1989 (Mt 28, 19), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19891206.html
+- Preghiera a Dio creatore dell'universo (6 marzo 1991) (Mt 28, 19-20), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910306.html
+- Pastores Dabo Vobis (25 de março de 1992) (Mt 28, 20), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_25031992_pastores-dabo-vobis.html
+- Audiência Geral de 17 de janeiro de 2007: Semana de Oração pela Unidade dos Cristãos (1) (Mt 28, 20), só cita — http://www.vatican.va/content/benedict-xvi/pt/audiences/2007/documents/hf_ben-xvi_aud_20070117.html
+- Verbum Domini: Exortação Apostólica Pós-Sinodal sobre a Palavra de Deus na vida e na missão da Igreja (30 de setembro de 2010) (Mt 28, 20), só cita — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20100930_verbum-domini.html
+- 26 agosto 1987 (Mt 28,20), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870826.html
+- 4 novembre 1987 (Mt 28, 18-20), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871104.html
+- 4 novembre 1987 (Mt 28, 18-20), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871104.html
+- 20 aprile 1988 (Mt 28, 19), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880420.html
+- 22 giugno 1988 (Mt 28, 18-20), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880622.html
+- 22 giugno 1988 (Mt 28, 18-20), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880622.html
+- 8 marzo 1989 (Mt 28, 6), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890308.html
+- Redemptoris Mater (25 de março de 1987) (Mt 28, 20 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html
+- Dei verbum (Mt. 28, 19-20 [nota]), só cita — cache/lamentacoes/modernos/papas/dei-verbum.html
+- Dei verbum (Mt. 28, 19-20 [nota]), só cita — cache/lamentacoes/modernos/papas/dei-verbum.html
+- Dei verbum (Mt. 28, 19-20 [nota]), só cita — cache/lamentacoes/modernos/papas/dei-verbum.html
+- Dei verbum (Mt. 28, 19-20), só cita — cache/lamentacoes/modernos/papas/dei-verbum.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Mt 28, 19), só cita — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Novo Millennio Ineunte (6 de janeiro de 2001) (Mt 28,20), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/2001/documents/hf_jp-ii_apl_20010106_novo-millennio-ineunte.html
+- Novo Millennio Ineunte (6 de janeiro de 2001) (Mt 28,19), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/2001/documents/hf_jp-ii_apl_20010106_novo-millennio-ineunte.html
+- Gaudium et spes (Mt. 28,18 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 28,18 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 28,18 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 28,18 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 28,18 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Presbyterorum ordinis (Mt. 28,19), só cita — cache/levitico/modernos/papas/vat2-po.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Mt 28,19), só cita — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Mt 28,20), só cita — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Mt 28,19), só cita — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Gaudium et spes (Mt 28,18 [nota]), só cita — cache/2corintios/modernos5/vat/gs.html
+- Gaudium et spes (Mt 28, 18 [nota]), só cita — cache/2corintios/modernos5/vat/gsla.html
+- Lumen gentium (Mt 28,18), só cita — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Mt 28,20 [nota]), só cita — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Mt 28,19-20), só cita — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Mt 28,18), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Lumen gentium (Mt 28,20 [nota]), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Lumen gentium (Mt 28,19-20), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Lumen gentium (Mt 28,20), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Lumen gentium (Mt 28,18-20), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Redemptoris Missio (7 dicembre 1990) (Mt 28,18), só cita — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Solennità della Conversione di San Paolo Apostolo - Celebrazione dei Secondi Vespri (25 gennaio 2022) (Mt 28,5), só cita — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220125_vespri-unitacristiani.html
+- Santa Messa con i nuovi Cardinali e il Collegio Cardinalizio (30 agosto 2022) (Mt 28,19-20), só cita — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220830-omelia-nuovi-cardinali.html
+- Veglia Pasquale nella Notte Santa (15 aprile 2017) (Mt 28,1), só cita — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170415_omelia-veglia-pasquale.html
+- Veglia Pasquale nella Notte Santa (15 aprile 2017) (Mt 28,8), só cita — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170415_omelia-veglia-pasquale.html
+- Udienza Generale del 26 aprile 2017: La Speranza cristiana - 20. “Io sono con voi tutti i giorni, fino alla fine del mondo” (Mt 28,20): la promessa che dà speranza (Mt 28, 20), só cita — https://www.vatican.va/content/francesco/it/audiences/2017/documents/papa-francesco_20170426_udienza-generale.html
+- Santa Messa in occasione della XXII Giornata Mondiale della Vita Consacrata (2 febbraio 2018) (Mt 28,9), só cita — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180202_omelia-vita-consacrata.html
+- Veglia Pasquale nella Notte Santa (31 marzo 2018) (Mt 28,6), só cita — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180331_omelia-veglia-pasquale.html
+- Veglia Pasquale nella Notte Santa (31 marzo 2018) (Mt 28,5-6), só cita — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180331_omelia-veglia-pasquale.html
+- Udienza Generale dell'11 aprile 2018: Catechesi sul Battesimo. 1. Il fondamento della vita cristiana (Mt 28,19), só cita — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20180411_udienza-generale.html
+- Momento straordinario di preghiera presieduto dal Santo Padre (27 marzo 2020) (Mt 28,5), só cita — https://www.vatican.va/content/francesco/it/homilies/2020/documents/papa-francesco_20200327_omelia-epidemia.html
+- Santa Messa in suffragio dei Cardinali e dei Vescovi defunti nel corso dell'anno (5 novembre 2020) (Mt 28,20), só cita — https://www.vatican.va/content/francesco/it/homilies/2020/documents/papa-francesco_20201105_omelia-suffragio.html
+- Solennità dell'Epifania del Signore (6 gennaio 2021) (Mt 28,20), só cita — https://www.vatican.va/content/francesco/it/homilies/2021/documents/papa-francesco_20210106_omelia-epifania.html
+- Udienza Generale del 5 novembre 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. IV. La Risurrezione di Cristo e le sfide del mondo attuale. 3. La Pasqua dà speranza alla vita quotidiana (Mt 28,20), só cita — http://www.vatican.va/content/leo-xiv/it/audiences/2025/documents/20251105-udienza-generale.html
+- Visita Pastorale ad Assisi: Santa Messa per i partecipanti all'incontro "Go! Franciscan Youth Meeting" (Basilica di Santa Maria degli Angeli, 6 agosto 2026) (Mt 28,3), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260806-visita-assisi-messa.html
+- Ecclesiam Suam (6 agosto 1964) (Mt 28,19 [nota]), só cita — http://www.vatican.va/content/paul-vi/it/encyclicals/documents/hf_p-vi_enc_06081964_ecclesiam.html
+- Sacrosanctum Concilium (Mt 28,20 [nota]), só cita — cache/2corintios/modernos67/vat/sel/vat-ii_const_19631204_sacrosanctum-concilium_lt.html
+- Dignitatis Humanae (Mt 28,19-20), só cita — cache/2corintios/modernos67/vat/sel/vat-ii_decl_19651207_dignitatis-humanae_lt.html
+- Dignitatis Humanae (Mt. 28, 18-20 [nota]), só cita — cache/2corintios/modernos67/vat/sel/vat-ii_decl_19651207_dignitatis-humanae_lt.html
+- Dignitatis Humanae (Mt 28,19), só cita — cache/2corintios/modernos67/vat/sel/vat-ii_decl_19651207_dignitatis-humanae_lt.html
+- 3 aprile 2010: Veglia Pasquale nella Notte Santa (Mt 28,18), só cita — http://www.vatican.va/content/benedict-xvi/it/homilies/2010/documents/hf_ben-xvi_hom_20100403_veglia-pasquale.html
+- Redemptoris Mater (25 de março de 1987) (Mt 28, 19) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html
+- Veritatis Splendor (6 de agosto de 1993) (Mt 28, 19-20) — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html
+- Sacramentum Caritatis: Exortação Apostólica Pós-Sinodal sobre a Eucaristia fonte e ápice da vida e da missão da Igreja (22 de fevereiro de 2007) (Mt 28, 20) — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20070222_sacramentum-caritatis.html
+- Audiência Geral de 18 de Janeiro de 2006: Semana de Oração pela Unidade dos Cristãos (Mt 28, 20) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2006/documents/hf_ben-xvi_aud_20060118.html
+- 1° de dezembro de 2006, Celebração Eucarística na Catedral do Espírito Santo em Istambul (Mt 28, 19) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2006/documents/hf_ben-xvi_hom_20061201_istanbul.html
+- 6 de janeiro de 2009: Solenidade da Epifania do Senhor (Mt 28, 18) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2009/documents/hf_ben-xvi_hom_20090106_epifania.html
+- 24 de dezembro de 2009: Santa Missa da Noite de Natal (Mt 28, 20) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2009/documents/hf_ben-xvi_hom_20091224_christmas.html
+- 6 de janeiro de 2012: Solenidade da Epifania do Senhor (Mt 28, 20) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2012/documents/hf_ben-xvi_hom_20120106_epifania.html
+- Novo Millennio Ineunte (6 de janeiro de 2001) (Mt 28,19) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/2001/documents/hf_jp-ii_apl_20010106_novo-millennio-ineunte.html
+- 5 de setembro de 2001 (Mt 28, 18) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2001/documents/hf_jp-ii_aud_20010905.html
+- 23 de outubro de 2002 (Mt 28, 19) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2002/documents/hf_jp-ii_aud_20021023.html
+- 7 gennaio 1987 (Mt 28, 20) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870107.html
+- 19 agosto 1987 (Mt 28, 19) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870819.html
+- 2 settembre 1987 (Mt 28, 20) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870902.html
+- 9 settembre 1987 (Mt 28, 20) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870909.html
+- 4 novembre 1987 (Mt 28, 19-20) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871104.html
+- 27 gennaio 1988 (Mt 28, 18) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880127.html
+- 13 luglio 1988 (Mt 28, 20) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880713.html
+- 13 luglio 1988 (Mt 28, 19) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880713.html
+- 13 luglio 1988 (Mt 28,19) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880713.html
+- 1º febbraio 1989 (Mt 28, 12-15) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890201.html
+- 1º febbraio 1989 (Mt 28, 8-10) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890201.html
+- 1º febbraio 1989 (Mt 28, 9) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890201.html
+- 22 febbraio 1989 (Mt 28, 9-10) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890222.html
+- 1° marzo 1989 (Mt 28, 5-6) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890301.html
+- 15 marzo 1989 (Mt 28, 10) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890315.html
+- 19 aprile 1989 (Mt 28, 20) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890419.html
+- 24 maggio 1989 (Mt 28, 20) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890524.html
+- 5 luglio 1989 (Mt 28, 20) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890705.html
+- 22 novembre 1989 (Mt 28, 19) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19891122.html
+- 29 agosto 1990 (Mt 28, 19) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900829.html
+- 29 agosto 1990 (Matteo 28, 19) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900829.html
+- 29 agosto 1990 (Mt 28, 19) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900829.html
+- 3 ottobre 1990 (Mt 28, 19) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19901003.html
+- 31 ottobre 1990 (Mt 28, 19) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19901031.html
+- 2 gennaio 1991 (Mt 28, 19) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910102.html
+- 9 gennaio 1991 (Mt 28, 20) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910109.html
+- 16 gennaio 1991 (Mt 28, 19) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910116.html
+- 24 aprile 1991 (Mt 28, 19-20) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910424.html
+- 10 luglio 1991 (Mt 28,18) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910710.html
+- Caritas in veritate (29 de junho de 2009) (Mt 28, 20) — http://www.vatican.va/content/benedict-xvi/pt/encyclicals/documents/hf_ben-xvi_enc_20090629_caritas-in-veritate.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Mt 28, 6) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Evangelium Vitae (25 de março de 1995) (Mt 28, 19-20) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Exortação Apostólica Dilexi Te do Santo Padre Leão XIV sobre o amor para com os pobres (4 de outubro de 2025) (Mt 28, 20) — http://www.vatican.va/content/leo-xiv/pt/apost_exhortations/documents/20251004-dilexi-te.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Mt 28, 19-20) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Mt 28, 19) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Mt 28, 20) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Mt 28, 19) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Mt 28, 20) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- "Gaudete et exsultate": Exortação Apostólica sobre a chamada à santidade no mundo atual (19 de março de 2018) (Mt 28, 20) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html
+- Audiência Geral de 26 de abril de 2017 (Mt 28, 20) — https://www.vatican.va/content/francesco/pt/audiences/2017/documents/papa-francesco_20170426_udienza-generale.html
+- Lumen gentium (Mt 28,16-20) — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Mt 28,20) — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Mt 28,18-20) — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Mt 28,16-20) — cache/2corintios/modernos5/vat/lgla.html
+- Lumen gentium (Mt. 28, 16-20) — cache/eclesiastico/modernos/papas/lumen.html
+- Lumen gentium (Mt. 28,20) — cache/eclesiastico/modernos/papas/lumen.html
+- Lumen gentium (Mt 28,18) — cache/eclesiastico/modernos/papas/lumen.html
+- Dei verbum (Mt. 28, 19-20 [nota]) — cache/lamentacoes/modernos/papas/dei-verbum.html
+- Dei verbum (Mt. 28, 19-20 [nota]) — cache/lamentacoes/modernos/papas/dei-verbum.html
+- Dei verbum (Mt. 28, 19-20 [nota]) — cache/lamentacoes/modernos/papas/dei-verbum.html
+- Dei verbum (Mt. 28,20) — cache/lamentacoes/modernos/papas/dei-verbum.html
+- Gaudium et spes (Mt. 28,18 [nota]) — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 28,18 [nota]) — cache/levitico/modernos/papas/vat2-gs.html
+- Sacrosanctum Concilium (Mt. 28,20 [nota]) — cache/levitico/modernos/papas/vat2-sc.html
+- Udienza Generale del 5 novembre 2008: San Paolo (11). L'importanza della cristologia: la decisività della risurrezione (Mt 28, 18) — http://www.vatican.va/content/benedict-xvi/it/audiences/2008/documents/hf_ben-xvi_aud_20081105.html
+- 11 maggio 2008: Cappella Papale nella Solennità di Pentecoste (Mt 28,19) — http://www.vatican.va/content/benedict-xvi/it/homilies/2008/documents/hf_ben-xvi_hom_20080511_pentecoste.html
+- Mulieris Dignitatem (15 agosto 1988) (Mt 28, 6) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Redemptoris Missio (7 dicembre 1990) (Mt 28,18) — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Redemptoris Missio (7 dicembre 1990) (Mt 28,19) — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Redemptoris Missio (7 dicembre 1990) (Mt 28,19) — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Udienza Generale del 28 gennaio 2026 - Catechesi. I Documenti del Concilio Vaticano II. Costituzione dogmatica Dei Verbum. 3. Un solo sacro deposito. Il rapporto tra Scrittura e Tradizione (Mt 28,19-20) — http://www.vatican.va/content/leo-xiv/it/audiences/2026/documents/20260128-udienza-generale.html
+- Udienza Generale del 25 marzo 2026 - I Documenti del Concilio Vaticano II. II. Costituzione dogmatica Lumen gentium. 5. Sul fondamento degli Apostoli. La Chiesa nella sua dimensione gerarchica (Mt 28,19) — http://www.vatican.va/content/leo-xiv/it/audiences/2026/documents/20260325-udienza-generale.html
+- Veglia Pasquale (4 aprile 2026) (Mt 28,9) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260404-veglia-pasquale.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Mt 28,19-20) — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Mt 28,19) — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Udienza Generale del 22 maggio 2013 (Mt 28,18) — https://www.vatican.va/content/francesco/it/audiences/2013/documents/papa-francesco_20130522_udienza-generale.html
+- Udienza Generale del 12 giugno 2013 (Mt 28,19) — https://www.vatican.va/content/francesco/it/audiences/2013/documents/papa-francesco_20130612_udienza-generale.html
+- Udienza Generale del 2 ottobre 2013 (Mt 28,20) — https://www.vatican.va/content/francesco/it/audiences/2013/documents/papa-francesco_20131002_udienza-generale.html
+- Udienza Generale del 16 ottobre 2013 (Mt 28,19-20) — https://www.vatican.va/content/francesco/it/audiences/2013/documents/papa-francesco_20131016_udienza-generale.html
+- Udienza Generale del 14 settembre 2016: 29. Imparate da me (cfr Mt 11,28-30) (Mt 28,19) — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20160914_udienza-generale.html
+- Udienza Generale del 26 aprile 2017: La Speranza cristiana - 20. “Io sono con voi tutti i giorni, fino alla fine del mondo” (Mt 28,20): la promessa che dà speranza (Mt 28,20) — https://www.vatican.va/content/francesco/it/audiences/2017/documents/papa-francesco_20170426_udienza-generale.html
+- Udienza Generale del 13 dicembre 2017: La Santa Messa - 4. Perché andare a Messa la domenica? (Mt 28,1) — https://www.vatican.va/content/francesco/it/audiences/2017/documents/papa-francesco_20171213_udienza-generale.html
+- Udienza Generale del 2 maggio 2018: Catechesi sul Battesimo: 4. Sorgente di vita (Mt 28,19) — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20180502_udienza-generale.html
+- Udienza Generale dell'8 aprile 2020 (Mt 28,5) — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200408_udienza-generale.html
+- Udienza Generale del 20 maggio 2020 - Catechesi: 3. Il mistero della Creazione (Mt 28, 19-20) — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200520_udienza-generale.html
+- Udienza Generale del 25 maggio 2022 - Catechesi sulla Vecchiaia: 11. Qoelet: la notte incerta del senso e delle cose della vita (Mt 28, 19-20) — https://www.vatican.va/content/francesco/it/audiences/2022/documents/20220525-udienza-generale.html
+- Udienza Generale del 31 agosto 2022 - Catechesi sul Discernimento: 1. Che cosa significa discernere? (Mt 28,8) — https://www.vatican.va/content/francesco/it/audiences/2022/documents/20220831-udienza-generale.html
+- Udienza Generale del 22 febbraio 2023 - Catechesi. La passione per l’evangelizzazione: lo zelo apostolico del credente 5. Il protagonista dell’annuncio: lo Spirito Santo (Mt 28,19) — https://www.vatican.va/content/francesco/it/audiences/2023/documents/20230222-udienza-generale.html
+- Domenica delle Palme - XXVIII Giornata Mondiale della Gioventù (24 marzo 2013) (Mt 28,19) — https://www.vatican.va/content/francesco/it/homilies/2013/documents/papa-francesco_20130324_palme.html
+- Santa Messa con i Vescovi della XXVIII GMG e con i Sacerdoti, i Religiosi e i Seminaristi nella Cattedrale di San Sebastiano - Rio de Janeiro (27 luglio 2013) (Mt 28,19) — https://www.vatican.va/content/francesco/it/homilies/2013/documents/papa-francesco_20130727_gmg-omelia-rio-clero.html
+- Santa Messa per la XXVIII Giornata Mondiale della Gioventù - Rio de Janeiro (28 luglio 2013) (Mt 28,20) — https://www.vatican.va/content/francesco/it/homilies/2013/documents/papa-francesco_20130728_celebrazione-xxviii-gmg.html
+- Veglia Pasquale nella Notte Santa (19 aprile 2014) (Mt 28,5) — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20140419_omelia-veglia-pasquale.html
+- Sri Lanka - Filippine: Santa Messa e Canonizzazione del Beato Giuseppe Vaz nel Galle Face Green (Colombo, 14 gennaio 2015) (Mt 28,19) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150114_srilanka-filippine-omelia-canonizzazione.html
+- Santa Messa con i Nuovi Cardinali e il Collegio Cardinalizio (15 febbraio 2015) (Mt 28,19) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150215_omelia-nuovi-cardinali.html
+- Visita Pastorale a Torino: Concelebrazione eucaristica (Piazza Vittorio, 21 giugno 2015) (Mt 28,20) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150621_omelia-torino.html
+- Viaggio Apostolico - Kenya: Santa Messa nel Campus dell’Università di Nairobi (26 novembre 2015) (Mt 28,18) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20151126_kenya-omelia-nairobi.html
+- Veglia Pasquale nella Notte Santa (15 aprile 2017) (Mt 28,2) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170415_omelia-veglia-pasquale.html
+- Visita Pastorale a Genova: Concelebrazione Eucaristica (Piazzale Kennedy, 27 maggio 2017) (Mt 28,18) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170527_omelia-visitapastorale-genova.html
+- Visita Pastorale a Genova: Concelebrazione Eucaristica (Piazzale Kennedy, 27 maggio 2017) (Mt 28,20) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170527_omelia-visitapastorale-genova.html
+- Visita Pastorale a Genova: Concelebrazione Eucaristica (Piazzale Kennedy, 27 maggio 2017) (Mt 28,19) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170527_omelia-visitapastorale-genova.html
+- Santa Messa per la Giornata Mondiale Missionaria (20 ottobre 2019) (Mt 28,19) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20191020_omelia-giornatamissionaria.html
+- Veglia Pasquale nella Notte Santa (11 aprile 2020) (Mt 28,1) — https://www.vatican.va/content/francesco/it/homilies/2020/documents/papa-francesco_20200411_omelia-vegliapasquale.html
+- Veglia Pasquale nella Notte Santa (11 aprile 2020) (Mt 28,10) — https://www.vatican.va/content/francesco/it/homilies/2020/documents/papa-francesco_20200411_omelia-vegliapasquale.html
+- Veglia Pasquale nella Notte Santa (11 aprile 2020) (Mt 28,9) — https://www.vatican.va/content/francesco/it/homilies/2020/documents/papa-francesco_20200411_omelia-vegliapasquale.html
+- Solennità della Conversione di San Paolo Apostolo - Celebrazione dei Secondi Vespri (25 gennaio 2022) (Mt 28,17) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220125_vespri-unitacristiani.html
+- Santa Messa con i nuovi Cardinali e il Collegio Cardinalizio (30 agosto 2022) (Mt 28,16-20) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220830-omelia-nuovi-cardinali.html
+- Veglia Pasquale nella Notte Santa (8 aprile 2023) (Mt 28,1) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230408-omelia-veglia-pasquale.html

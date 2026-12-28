@@ -1,0 +1,31 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Opus imperfectum contra secundam responsionem Juliani, col. 1426 (cc 7495): «Matth. III, 7 (nota de Migne)» (v. 7)
+- Augustinus Hipponensis, Contra epistolam Parmeniani, col. 0097 (cc 7460): «Matth. III, 12» (v. 12)
+- Augustinus Hipponensis, Sermones de Sanctis, col. 1323 (cc 7333): «Matth. III, 14» (v. 14)
+- Santo Agostinho (354–430): mais 50 lugar(es) que citam ou tratam Mt 3, fora do teto.
+- Ambrosius Mediolanensis, Apologia altera prophetae David, col. 0903C (cc 6946): «Matth. III, 11 (nota de Migne)» (v. 11)
+- Ambrosius Mediolanensis, Apologia Prophetae David, col. 0867D (cc 6945): «Matth. III, 14» (v. 14)
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1207B (cc 6966): «Matth. III, 14» (v. 14)
+- Santo Ambrósio (c. 340–397): mais 26 lugar(es) que citam ou tratam Mt 3, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0608C (cc 7170): «Matth. III, 9 (nota de Migne)» (v. 9)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0385B (cc 21347): «Matth. III, 3» (v. 3)
+- Hieronymus Stridonensis, Commentarius in Ecclesiasten, col. 1013A (cc 7151): «Matth. III, 17 (nota de Migne)» (v. 17)
+- São Jerônimo (c. 347–420), fora do comentário: mais 48 lugar(es) que citam ou tratam Mt 3, fora do teto.
+- Gregorius I, Moralia II, col. 0577A (cc 8054): «Matth. III, 12 (nota de Migne)» (v. 12)
+- Gregorius I, Concordia testimoniorum S. Scripturae, col. 0674D (cc 8103): «Matth. III, 17» (v. 17)
+- Gregorius I, Commentarii in librum I Regum, col. 0023D (cc 21352): «Matth. III, 17» (v. 17)
+- São Gregório Magno (c. 540–604): mais 9 lugar(es) que citam ou tratam Mt 3, fora do teto.
+- Cyprianus Carthaginensis, Testimonia ad Quirinum [CSEL], col. 47 (cc 15040): «Matth. 3, 11» (v. 11)
+- Tertullianus, De baptismo, col. 1208A (cc 44): «Matth., III, 16 (nota de Migne)» (v. 16)
+- Tertullianus, De anima, col. 0674B (cc 66): «Matth, III, 17» (v. 17)
+- Tertullianus, De baptismo, col. 1206B (cc 44): «Matth., III» (v. 9)
+- Tertuliano (c. 160–c. 225): mais 7 lugar(es) que citam ou tratam Mt 3, fora do teto.
+- Bernardus Claraevallensis, In Epiphania Domini, col. 0146C (cc 11219): «Matth. III, 17 (nota de Migne)» (v. 17)
+- Bernardus Claraevallensis, In Epiphania Domini, col. 0152A (cc 11219): «Matth. III, 17» (v. 17)
+- Bernardus Claraevallensis, In Purificatione B. Mariae, col. 0370B (cc 11220): «Matth. III, 17» (v. 17)
+- São Bernardo de Claraval (1090–1153): mais 22 lugar(es) que citam ou tratam Mt 3, fora do teto.
+- Joannes Cassianus, De incarnatione Christi, col. 0073B (cc 7557): «Matth. III» (v. 16)
+- Isidorus Hispalensis, De ordine creaturarum, col. 0948C (cc 8208): «Matth. III, 11» (v. 11)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0795D (cc 21450): «Matth. III, 16» (v. 16)
+- Outros Padres latinos (vários): mais 64 lugar(es) que citam ou tratam Mt 3, fora do teto.

@@ -1,0 +1,28 @@
+# Pistas (mod-papas)
+
+- Reconciliatio et Paenitentia (2 de dezembro de 1984) (Mt 27, 46 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html
+- 2 marzo 1988 (Mt 27, 54), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880302.html
+- 11 gennaio 1989 (Mt 27, 59), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890111.html
+- Reconciliatio et Paenitentia (2 dicembre 1984) (Mt 27,46), só cita — http://www.vatican.va/content/john-paul-ii/it/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html
+- 6 febbraio 2008: Statio e processione penitenziale dalla Basilica di Sant'Anselmo alla Basilica di Santa Sabina - Santa Messa, benedizione e imposizione delle Ceneri (Mt 27,46), só cita — http://www.vatican.va/content/benedict-xvi/it/homilies/2008/documents/hf_ben-xvi_hom_20080206_ash-wednesday.html
+- Viaggio Apostolico in Slovacchia: Divina Liturgia Bizantina di San Giovanni Crisostomo presieduta dal Santo Padre nel piazzale del Mestská športová hala a Prešov (14 settembre 2021) (Mt 27,46), só cita — https://www.vatican.va/content/francesco/it/homilies/2021/documents/20210914-omelia-presov.html
+- Domenica delle Palme (2 aprile 2023) (Mt 27,46), só cita — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230402-omelia-palme.html
+- Viaggio Apostolico a Panama: Santa Messa con la dedicazione dell’altare della Cattedrale Basilica di Santa Maria la Antigua con Sacerdoti, Consacrati e Movimenti Laicali (26 gennaio 2019) (Mt 27,46), só cita — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190126_omelia-cattedrale-panama.html
+- 7 dicembre 1988 (Mt 27, 50) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881207.html
+- 7 dicembre 1988 (Mt 27, 50) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881207.html
+- 1° marzo 1989 (Mt 27, 63-64) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890301.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Mt 27, 55) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Evangelium Vitae (25 de março de 1995) (Mt 27, 52) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Deus caritas est (25 dicembre 2005) (Mt 27, 46) — http://www.vatican.va/content/benedict-xvi/it/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html
+- Mulieris Dignitatem (15 agosto 1988) (Mt 27, 55) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- 13 febbraio 1991, Rito penitenziale per l'inizio della Quaresima nella Basilica di Santa Sabina (Mt 27, 46) — http://www.vatican.va/content/john-paul-ii/it/homilies/1991/documents/hf_jp-ii_hom_19910213_ceneri.html
+- Udienza Generale del 30 novembre 2016: 38. Pregare Dio per i vivi e per i morti (Mt 27,57-60) — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20161130_udienza-generale.html
+- Udienza Generale del 22 maggio 2019 - Catechesi sul “Padre nostro”: 16. Ovunque tu sia, invoca il Padre (Mt 27,46) — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190522_udienza-generale.html
+- Udienza Generale dell'8 aprile 2020 (Mt 27,23) — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200408_udienza-generale.html
+- Udienza Generale del 5 aprile 2023 - Catechesi. “Il Crocifisso, sorgente di speranza” (Mt 27,66) — https://www.vatican.va/content/francesco/it/audiences/2023/documents/20230405-udienza-generale.html
+- Udienza Generale del 5 aprile 2023 - Catechesi. “Il Crocifisso, sorgente di speranza” (Mt 27,15-21) — https://www.vatican.va/content/francesco/it/audiences/2023/documents/20230405-udienza-generale.html
+- Liturgia della Parola per la Giornata Mondiale di Preghiera per la Cura del Creato (1° settembre 2015) (Mt 27, 57) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150901_omelia-giornata-cura-creato.html
+- Domenica delle Palme - XXXV Giornata Mondiale della Gioventù (5 aprile 2020) (Mt 27,22) — https://www.vatican.va/content/francesco/it/homilies/2020/documents/papa-francesco_20200405_omelia-palme.html
+- Domenica delle Palme - XXXV Giornata Mondiale della Gioventù (5 aprile 2020) (Mt 27,46) — https://www.vatican.va/content/francesco/it/homilies/2020/documents/papa-francesco_20200405_omelia-palme.html
+- Viaggio Apostolico a Malta: Incontro di Preghiera presso il Santuario Nazionale di "Ta' Pinu" a Gozo (2 aprile 2022) (Mt 27,46) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220402-malta-preghiera.html
+- Giubileo del Mondo del Volontariato – Santa Messa (9 marzo 2025) (Mt 27,40) — https://www.vatican.va/content/francesco/it/homilies/2025/documents/20250309-omelia-giubileo-volontariato.html

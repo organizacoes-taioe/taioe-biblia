@@ -1,0 +1,23 @@
+# Liturgia: onde Mt 11 é lido
+- Autor: Liturgia da Igreja
+- Obra: Lecionário da Missa (1981) e Ofício das Leituras
+- Passagem: Mt 11: 11 indicação(ões)
+- Edição: tabelas de Felix Just, S.J.
+- Fonte: https://catholic-resources.org/Lectionary/ (tabelas em cache)
+- Cobre: indicações de uso (domingos e férias; o texto é o do próprio Evangelho)
+- Oriental: não
+- Língua: en
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/mt-mod-igreja.py
+- Uso: só base litúrgica
+
+- Lecionário (Index-Sundays.htm): 7-A | 3rd Sunday of Advent: Matt 11:2-11
+- Lecionário (Index-Sundays.htm): 100-A | 14th Sunday in Ordinary Time: Matt 11:25-30
+- Lecionário (Index-Sundays.htm): 170-A | Friday after 2nd Sun after Pentecost: Sacred Heart: Matt 11:25-30
+- Lecionário (Index-Sundays.htm): 668 | Nov 2: Commemoration of All Souls (Option 2): Matt 11:25-30
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 15, Mon | 1+2 | 389: Matt 10:34—11:1
+- Lecionário (Index-Weekdays.htm): Advent, Week 2, Thurs | 1+2 | 184: Matt 11:11-15
+- Lecionário (Index-Weekdays.htm): Advent, Week 2, Fri | 1+2 | 185: Matt 11:16-19
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 15, Tues | 1+2 | 390: Matt 11:20-24
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 15, Wed | 1+2 | 391: Matt 11:25-27
+- Lecionário (Index-Weekdays.htm): Advent, Week 2, Wed | 1+2 | 183: Matt 11:28-30
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 15, Thurs | 1+2 | 392: Matt 11:28-30

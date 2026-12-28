@@ -1,0 +1,34 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, De nuptiis et concupiscentia, col. 0441 (cc 7478): «Matth. XIX, 4 (nota de Migne)» (v. 4)
+- Augustinus Hipponensis, De conjugiis adulterinis, col. 0484 (cc 7396): «Matth. XIX, 10 (nota de Migne)» (v. 10)
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0609 (cc 7329): «Matth. XIX, 21 (nota de Migne)» (v. 21)
+- Santo Agostinho (354–430): mais 49 lugar(es) que citam ou tratam Mt 19, fora do teto.
+- Ambrosius Mediolanensis, De officiis ministrorum, col. 0034A (cc 6974): «Matth. XIX, 17» (v. 17)
+- Ambrosius Mediolanensis, De viduis, col. 0257C (cc 6977): «Matth. XIX, 11» (v. 11)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 0929D (cc 6956): «Matth. XIX, 18» (v. 18)
+- Santo Ambrósio (c. 340–397): mais 27 lugar(es) que citam ou tratam Mt 19, fora do teto.
+- Hieronymus Stridonensis, Adversus Jovinianum, col. 0215C (cc 7149): «Matt. XIX, 5» (v. 5)
+- Hieronymus Stridonensis, Adversus Jovinianum, col. 0294A (cc 7149): «Matth. XIX, 21 (nota de Migne)» (v. 21)
+- Hieronymus Stridonensis, Adversus Jovinianum, col. 0256B (cc 7149): «Matth. XIX, 21» (v. 21)
+- São Jerônimo (c. 347–420), fora do comentário: mais 24 lugar(es) que citam ou tratam Mt 19, fora do teto.
+- Gregorius I, Homiliae in Ezechielem, col. 1007A (cc 21412): «Matth. XIX, 29» (v. 29)
+- Gregorius I, Homiliae in Ezechielem, col. 1029D (cc 21412): «Matth. XIX, 20» (v. 20)
+- Gregorius I, Moralia, col. 0969B (cc 21427): «Matth. XIX, 28» (v. 28)
+- São Gregório Magno (c. 540–604): mais 20 lugar(es) que citam ou tratam Mt 19, fora do teto.
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0753B (cc 21445): «Matth. XIX, 11 (nota de Migne)» (v. 11)
+- Cyprianus Carthaginensis, De lapsis, col. 0474B (cc 121): «Matth., XIX, 21» (v. 21)
+- Cyprianus Carthaginensis, De habitu virginum, col. 0443B (cc 119): «Matth. XIX, 11» (v. 11)
+- São Cipriano de Cartago (m. 258): mais 1 lugar(es) que citam ou tratam Mt 19, fora do teto.
+- Tertullianus, De monogamia, col. 0949D (cc 72): «Matth., XIX, 12 (nota de Migne)» (v. 12)
+- Tertullianus, De baptismo, col. 1201A (cc 44): «Matth., XIX, 26 (nota de Migne)» (v. 26)
+- Tertullianus, Adversus Marcionem, col. 0291A (cc 63): «Matth., XIX, 17» (v. 17)
+- Tertuliano (c. 160–c. 225): mais 8 lugar(es) que citam ou tratam Mt 19, fora do teto.
+- Bernardus Claraevallensis, Sermones de diversis, col. 0628B (cc 11257): «Matth. XIX, 6» (v. 6)
+- Bernardus Claraevallensis, In Epiphania Domini, col. 0151C (cc 11219): «Matth. XIX, 21 (nota de Migne)» (v. 21)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0870B (cc 11258): «Matth. XIX, 27» (v. 27)
+- São Bernardo de Claraval (1090–1153): mais 23 lugar(es) que citam ou tratam Mt 19, fora do teto.
+- Beda, Allegorica expositio in Cantica canticorum, col. 1139B (cc 8455): «Matth. XIX» (v. 18)
+- Beda, Allegorica expositio in Esdram et Nehemiam, col. 0822A (cc 8457): «Matth. XIX» (v. 18)
+- Beda, De tabernaculo et vestibus sacerdotum, col. 0409C (cc 8463): «Matth. XIX» (v. 18)
+- Outros Padres latinos (vários): mais 74 lugar(es) que citam ou tratam Mt 19, fora do teto.

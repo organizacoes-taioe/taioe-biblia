@@ -1,0 +1,38 @@
+# Pistas (mod-catecismo)
+
+- Catecismo 2759–2865: o Pai-Nosso, petição por petição (Mt 6,9-13) — https://www.vatican.va/archive/cathechism_po/index_new/
+- Catecismo n.º 26 cita Mt 6, 9-13. — https://www.vatican.va/archive/cathechism_po/index_new/p3s1cap3_1949-2051_po.html
+- Catecismo n.º 39 cita Mt 6, 1. — https://www.vatican.va/archive/cathechism_po/index_new/p2s1cap2_1135-1209_po.html
+- Catecismo n.º 40 cita Mt 6, 6. — https://www.vatican.va/archive/cathechism_po/index_new/p4s1cap2_2650-2696_po.html
+- Catecismo n.º 41 cita Mt 6, 2-4. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p3s1cap1_1699-1876_po.html
+- Catecismo n.º 54 cita Mt 6, 21.33. — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p4s1cap1_2566-2649_po.html
+- Catecismo n.º 62 cita Mt 6, 14-15. — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p4s1cap1_2566-2649_po.html
+- Catecismo n.º 63 cita Mt 6, 21.25.33. — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p4s1cap1_2566-2649_po.html
+- Catecismo n.º 90 cita Mt 6, 9. — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p1s2c1_198-421_po.html
+- Catecismo n.º 95 cita Mt 6, 32. — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p1s2c1_198-421_po.html
+- Catecismo n.º 97 cita Mt 6, 25-34. — https://www.vatican.va/archive/cathechism_po/index_new/p4s2_2759-2865_po.html
+- Catecismo n.º 101 cita Mt 6, 10.33 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p4s1cap1_2566-2649_po.html
+- Catecismo n.º 108 cita Mt 6, 34 — https://www.vatican.va/archive/cathechism_po/index_new/p4s2_2759-2865_po.html
+- Catecismo n.º 157 cita Mt 6, 26. — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p3s2cap2_2196-2557_po.html
+- Catecismo n.º 160 cita Mt 6, 26-34. — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p1s2c1_198-421_po.html
+- Catecismo n.º 207 cita Mt 6, 2-4. — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p3s2cap2_2196-2557_po.html
+- Catecismo n.º 238 cita Mt 6, 21 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p1s2c1_198-421_po.html
+- Catecismo n.º 289 cita Mt 6, 25-34. — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p3s2cap2_2196-2557_po.html
+- Catecismo n.º 305 cita Mt 6, 31-33 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p1s2c1_198-421_po.html
+- Catecismo n.º 354 cita Mt 6, 2-18. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 443 cita Mt 6,9 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 656 cita Mt 6, 2.5.16. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 1693 cita Mt 6, 6 — https://www.vatican.va/archive/cathechism_po/index_new/p3-intr_1691-1698_po.html
+- Catecismo n.º 1942 cita Mt 6, 33 — https://www.vatican.va/archive/cathechism_po/index_new/p3s1cap2_1877-1948_po.html
+- Catecismo n.º 2113 cita Mt 6, 24 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p3s2cap1_2083-2195_po.html
+- Catecismo n.º 2551 cita Mt 6, 21 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p3s2cap2_2196-2557_po.html
+- Catecismo n.º 2608 cita Mt 6, 6 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p4s1cap1_2566-2649_po.html
+- Catecismo n.º 2655 cita Mt 6, 6 — https://www.vatican.va/archive/cathechism_po/index_new/p4s1cap2_2650-2696_po.html
+- Catecismo n.º 2668 cita Mt 6, 7 — https://www.vatican.va/archive/cathechism_po/index_new/p4s1cap2_2650-2696_po.html
+- Catecismo n.º 2845 cita Mt 6, 12 — https://www.vatican.va/archive/cathechism_po/index_new/p4s2_2759-2865_po.html
+- Catecismo n.º 2848 cita Mt 6, 21 — https://www.vatican.va/archive/cathechism_po/index_new/p4s2_2759-2865_po.html
+- Catecismo cita Mt 6, 24 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p3s2cap2_2196-2557_po.html
+- Catecismo cita Mt 6, 21 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p3s2cap2_2196-2557_po.html
+- Catecismo cita Mt 6, 7. — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p4s1cap1_2566-2649_po.html
+- Catecismo cita Mt 6, 9-13. — https://www.vatican.va/archive/cathechism_po/index_new/p4s2_2759-2865_po.html
+- Catecismo cita Mt 6, 7 — https://www.vatican.va/archive/cathechism_po/index_new/p4s2_2759-2865_po.html

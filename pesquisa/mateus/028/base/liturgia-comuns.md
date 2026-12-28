@@ -1,0 +1,28 @@
+# Liturgia: Mateus 28 nos comuns, santos, defuntos e rituais
+- Autor: Liturgia da Igreja
+- Obra: Lecionário (comuns, defuntos, santoral, rituais, votivas)
+- Passagem: Mt 28; 16 indicação(ões)
+- Edição: tabelas de Felix Just, S.J.
+- Fonte: https://catholic-resources.org/Lectionary/ (tabelas 2002USL)
+- Cobre: indicações de uso
+- Oriental: não
+- Língua: en
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/mt-mod-igreja.py
+- Uso: só base litúrgica
+
+- **1998USL-Solemnities**: 5/23/27 | 165 | Trinity Sunday - B | Deut 4:32-34, 39-40 | Ps 33:4-5, 6+9, 18-19, 20+22 | Rom 8:14-17 | cf. Rev 1:8 | Matt 28:16-20
+- **2002USL-Masses-Baptism**: LM #756; OBC ##186-188: 1) Exod 17:3-7 2) Ezek 36:24-28 3) Ezek 47:1-9, 12 | LM #757; OBC ##189-194: 1) Rom 6:3-5 2) Rom 8:28-32 3) 1 Cor 12:12-13 4) Gal 3:26-28 5) Eph 4:1-6 6) 1 Pet 2:4-5, 9-10 | LM #758; OBC ##195-197: 1) Ps 23:1b-3a, 3b-4, 5, 6 2
+- **2002USL-Masses-Commons**: 719-724: Common of Pastors | 719: Reading from the OT 1) Exod 32:7-14 2) Deut 10:8-9 3) 1 Sam 16:1b, 6-13a 4) Isa 6:1-8 5) Isa 52:7-10 6) Isa 61:1-3a 7) Jer 1:4-9 8) Ezek 3:17-21 9) Ezek 34:11-16 720: Reading I from the NT during Easter 1) Acts 13:46
+- **2002USL-Masses-Rituals**: 751-755: Christian Initiation apart from the Easter Vigil | 751: The following readings from the OT may be used or the readings from the OT for the Easter Vigil may be chosen. 1) Gen 15:1-6, 18a 2) Gen 17:1-8 3) Gen 35:1-4, 6-7a 4) Deut 30:15-20 5) J
+- **2002USL-Masses-Rituals**: 756-760: 2. Conferral of Infant Baptism [See also the webpage on Baptism of Children ] | 756: 1) Exod 17:3-7 2) Ezek 36:24-28 3) Ezek 47:1-9, 12 | 757: 1) Rom 6:3-5 2) Rom 8:28-32 3) 1 Cor 12:12-13 4) Gal 3:26-28 5) Eph 4:1-6 6) 1 Pet 2:4-5, 9-10 | 7
+- **2002USL-Masses-Rituals**: 770-774: II. For the Conferral of Holy Orders | 770: 1) Num 3:5-9 2) Num 11:11b-12, 14-17, 24-25a 3) Isa 61:1-3a 4) Jer 1:4-9 | 771: 1) Acts 6:1-7b 2) Acts 8:26-40 3) Acts 10:37-43 4) Acts 20:17-18a, 28-32, 36 5) Rom 12:4-8 6) 2 Cor 4:1-2, 5-7 7) 2 C
+- **2002USL-Masses-Various**: 827-831: 1. For the Church | 827: 1) Isa 56:1, 6-7 2) Isa 60:1-6 3) Ezek 34:11-16 4) Hos 2:16b, 17b, 21-22 5) Zeph 3:14-18a | 828: 1) Acts 2:42-47 2) 1 Cor 3:9c-11, 16-17 3) 1 Cor 12:3b-7, 12-13 4) Eph 1:3-14 5) Eph 2:19-22 6) 1 Pet 2:4-9 7) Rev 7:2-
+- **2002USL-Masses-Various**: 843-847: 5. For Priests | 843: 1) Isa 61:1-3a 2) Jer 1:4-9 | 844: 1) 1 Cor 11:23-26 2) 2 Cor 4:1-2, 5-7 3) 2 Cor 5:14-20 4) Eph 4:1-7, 11-13 5) Col 1:24-29 6) 1 Thess 2:2b-8 | 845: 1) Ps 16:1-2a+5, 7-8, 11 2) Ps 19:2-3, 4-5, 6-7 3) Ps 27:1, 4, 5, 8-9
+- **2002USL-Masses-Various**: 848-851: 6. For Ministers of the Church | x | 848: 1) 1 Cor 9:16-19 2) 1 Cor 12:3b-7, 12-13 3) Eph 4:1-7, 11-13 4) Col 1:24-29 5) 2 Tim 4:1-5 | 849: 1) Ps 19:8, 9, 10, 11 2) Ps 34:2-3, 4-5, 6-7, 8-9, 10-11 3) Ps 96:1-2a, 2b-3, 7-8a, 10 | 850: 1) Matt
+- **2002USL-Masses-Various**: 872-876: 11. For the Evangelization of Peoples | 872: 1) Isa 2:1-5 2) Isa 56:1, 6-7 3) Isa 60:1-6 4) Jon 3:10—4:11 5) Zech 8:20-23 | 873: 1) Acts 1:3-8 2) Acts 11:19-26 3) Acts 13:46-49 4) Rom 10:9-18 5) Eph 3:2-12 6) 1 Tim 2:1-8 | 874: 1) Ps 19:2-3,
+- **2002USL-Sanctoral**: 525 | Feb. 3 | St. Blaise, bishop and martyr | . | Common of Martyrs, or Common of Pastors | Rom 5:1-5 (#716.1) | Ps 117:1bc, 2 (#721.8) | x | Matt 28:19a, 20b (#723.2) | Mark 16:15-20 (#724.6)
+- **2002USL-Sanctoral**: 528 | Feb. 6 | St. Paul Miki, priest and martyr, and Companions, martyrs | Mem. | Common of Martyrs | Gal 2:19-20 (#740.5) | Ps 126:1bc-2ab, 2cd-3, 4-5, 6 (#715.4) | x | Matt 28:19a, 20b (#723.2) | Matt 28:16-20 (#724.4)
+- **2002USL-Sanctoral**: 556A | April 28 | St. Louis Grignion de Montfort, priest | . | Common of Pastors: For Missionaries | 1 Cor 1:18-25 | Ps 40:2+4ab, 7-8a, 8b-9, 10 | x | Luke 4:18 | Matt 28:16-20
+- **2002USL-Sanctoral**: 580 | June 11 | St. Barnabas, Apostle | Mem. | PROPER First Reading | Acts 11:21b-26; 13:1-3 | Ps 98:1, 2-3ab, 3cd-4, 5-6 | x | Matt 28:19a+20b | Matt 10:7-13
+- **2002USL-Sanctoral**: 662 | Oct. 19 | Sts. Jean de Brébeuf and Isaac Jogues, priests and martyrs, and Companions, martyrs | USA Mem. | Common of Martyrs, or Common of Pastors: For Missionaries | 2 Cor 4:7-15 (#716.3) | Ps 126:1bc-2ab, 2cd-3, 4-5, 6 (#715.4) | x | Matt 28:
+- **2002USL-Sanctoral**: 685 | Dec. 3 +Dec. 1 - SJ | St. Francis Xavier, priest | Mem. | Common of Pastors: For Missionaries | 1 Cor 9:16-19, 22-23 (#722.4) | Ps 117:1bc, 2 (#721.8) | x | Matt 28:19a, 20b (#723.2) | Mark 16:15-20 (#724.6)

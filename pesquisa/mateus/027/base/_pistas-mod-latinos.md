@@ -1,0 +1,29 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Epistolae, col. 0552 (cc 7300): «Matth. XXVII, 35 (nota de Migne)» (v. 35)
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0551 (cc 7329): «Matth. XXVII, 42» (v. 42)
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1184 (cc 21385): «Matth. XXVII, 40 (nota de Migne)» (v. 40)
+- Santo Agostinho (354–430): mais 26 lugar(es) que citam ou tratam Mt 27, fora do teto.
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1411C (cc 6966): «Matth. XXVII, 39 (nota de Migne)» (v. 39)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1121D (cc 6956): «Matth. XXVII, 42» (v. 42)
+- Ambrosius Mediolanensis, De Joseph Patriarcha, col. 0648D (cc 21359): «Matth. XXVII, 51» (v. 51)
+- Santo Ambrósio (c. 340–397): mais 21 lugar(es) que citam ou tratam Mt 27, fora do teto.
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 512 (cc 14951): «Matth. 27, 9» (v. 9)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0576D (cc 7170): «Matth. XXVII, 25 (nota de Migne)» (v. 25)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0620C (cc 7170): «Matth. XXVII, 25 (nota de Migne)» (v. 25)
+- São Jerônimo (c. 347–420), fora do comentário: mais 43 lugar(es) que citam ou tratam Mt 27, fora do teto.
+- Gregorius I, Epistolae, col. 1158D (cc 8064): «Matth. XXVII, 63» (v. 63)
+- Gregorius I, Expositio in psalmos poenitentiales, col. 0637C (cc 8104): «Matth. XXVII» (v. 17)
+- Gregorius I, Moralia, col. 0882C (cc 21427): «Matth. XXVII, 45 (nota de Migne)» (v. 45)
+- São Gregório Magno (c. 540–604): mais 1 lugar(es) que citam ou tratam Mt 27, fora do teto.
+- Tertullianus, Adversus Judaeos, col. 0635C (cc 62): «Matth. XXVII, 51» (v. 51)
+- Tertullianus, Adversus Marcionem, col. 0302C (cc 63): «Matth., XXVII, 25» (v. 25)
+- Tertullianus, De corona militis, col. 0095A (cc 68): «Matth., XXVII (nota de Migne)» (v. 29)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0926D (cc 11258): «Matth. XXVII, 42 (nota de Migne)» (v. 42)
+- Bernardus Claraevallensis, In die sancto Paschae, col. 0275B (cc 11230): «Matth. XXVII, 42 (nota de Migne)» (v. 42)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 1059B (cc 11258): «Matth. XXVII, 42» (v. 42)
+- São Bernardo de Claraval (1090–1153): mais 7 lugar(es) que citam ou tratam Mt 27, fora do teto.
+- Beda, Allegorica expositio in Cantica canticorum, col. 1153B (cc 8455): «Matth. XXVII» (v. 52)
+- Beda, De schematibus et tropis sacrae Scripturae, col. 0184A (cc 8447): «Matth. XXVII» (v. 42)
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0156B (cc 21404): «Matth. XXVII, 42 (nota de Migne)» (v. 42)
+- Outros Padres latinos (vários): mais 49 lugar(es) que citam ou tratam Mt 27, fora do teto.

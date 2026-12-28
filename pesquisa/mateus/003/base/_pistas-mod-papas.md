@@ -1,0 +1,54 @@
+# Pistas (mod-papas)
+
+- 6 settembre 1989 (Mt 3, 11), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890906.html
+- 11 luglio 1990 (Mt 3, 11), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900711.html
+- 1° agosto 1990 (Mt 3, 11), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900801.html
+- 29 agosto 1990 (Mt 3,11), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900829.html
+- 30 gennaio 1991 (Mt 3, 11), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910130.html
+- Reconciliatio et Paenitentia (2 de dezembro de 1984) (Mt 3, 2 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html
+- Reconciliatio et Paenitentia (2 de dezembro de 1984) (Mt 3, 2 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html
+- Reconciliatio et Paenitentia (2 de dezembro de 1984) (Mt 3, 11 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html
+- Presbyterorum ordinis (Mt. 3,16 [nota]), só cita — cache/levitico/modernos/papas/vat2-po.html
+- Presbyterorum ordinis (Mt. 3,16 [nota]), só cita — cache/levitico/modernos/papas/vat2-po.html
+- 16 febbraio 1983 (Mt 3, 2), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1983/documents/hf_jp-ii_aud_19830216.html
+- 20 febbraio 1980, Mercoledì delle Ceneri (Mt 3,10), só cita — http://www.vatican.va/content/john-paul-ii/it/homilies/1980/documents/hf_jp-ii_hom_19800220_ceneri.html
+- Udienza Generale del 7 dicembre 2016: La Speranza cristiana - 1. Isaia 40: “Consolate, consolate il mio popolo…” (Mt 3,3), só cita — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20161207_udienza-generale.html
+- Audiência Geral de 7 de dezembro de 2011: A jóia do Hino de júbilo (Mt 3, 6) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2011/documents/hf_ben-xvi_aud_20111207.html
+- 13 de janeiro de 2008, Festa do Batismo do Senhor (Mt 3, 13-15) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2008/documents/hf_ben-xvi_hom_20080113_battesimo.html
+- 13 de janeiro de 2008, Festa do Batismo do Senhor (Mt 3, 17) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2008/documents/hf_ben-xvi_hom_20080113_battesimo.html
+- 9 de janeiro de 2011: Celebração do Batismo do Senhor (Mt 3, 17) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2011/documents/hf_ben-xvi_hom_20110109_battesimo.html
+- 25 febbraio 1987 (Mt 3, 16) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870225.html
+- 13 maggio 1987 (Mt 3, 17) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870513.html
+- 27 maggio 1987 (Mt 3, 17) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870527.html
+- 5 agosto 1987 (Mt 3, 16) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870805.html
+- 19 agosto 1987 (Mt 3, 16) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870819.html
+- 15 giugno 1988 (Mt 3, 2) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880615.html
+- 13 luglio 1988 (Mt 3,11) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880713.html
+- 6 settembre 1989 (Mt 3, 11) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890906.html
+- 6 settembre 1989 (Mt 3, 14-15) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890906.html
+- 11 luglio 1990 (Mt 3, 13-17) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900711.html
+- 29 agosto 1990 (Mt 3, 17) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900829.html
+- 29 agosto 1990 (Mt 3, 16-17) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900829.html
+- 17 ottobre 1990 (Mt 3, 16) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19901017.html
+- 17 ottobre 1990 (Mt 3, 11) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19901017.html
+- 10 aprile 1991 (Mt 3, 11) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910410.html
+- Santa Missa no Estádio Internacional de Amã (24 de maio de 2014) (Mt 3, 16) — https://www.vatican.va/content/francesco/pt/homilies/2014/documents/papa-francesco_20140524_terra-santa-omelia-amman.html
+- Presbyterorum ordinis (Mt. 3,16 [nota]) — cache/levitico/modernos/papas/vat2-po.html
+- Udienza Generale del 8 ottobre 2008: San Paolo (7). La relazione con il Gesù storico (Mt 3,2) — http://www.vatican.va/content/benedict-xvi/it/audiences/2008/documents/hf_ben-xvi_aud_20081008.html
+- 28 febbraio 1979 (Mt 3,2) — http://www.vatican.va/content/john-paul-ii/it/audiences/1979/documents/hf_jp-ii_aud_19790228.html
+- Redemptoris Missio (7 dicembre 1990) (Mt 3,13) — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Battesimo del Signore – Santa Messa e Battesimo di alcuni bambini (11 gennaio 2026) (Mt 3,14) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260111-battesimo.html
+- Udienza Generale del 6 aprile 2016: 13. Il Vangelo della Misericordia (Mt 3,13-17) — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20160406_udienza-generale.html
+- Udienza Generale del 6 aprile 2016: 13. Il Vangelo della Misericordia (Mt 3,14) — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20160406_udienza-generale.html
+- Udienza Generale del 17 agosto 2016: 26. La Misericordia strumento di Comunione (cfr Mt 14,13-21) (Mt 3,11) — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20160817_udienza-generale.html
+- Udienza Generale del 7 settembre 2016: 28. È la misericordia che salva (cfr Mt 11,2-6) (Mt 3,10) — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20160907_udienza-generale.html
+- Udienza Generale del 2 maggio 2018: Catechesi sul Battesimo: 4. Sorgente di vita (Mt 3,13-17) — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20180502_udienza-generale.html
+- Udienza Generale del 9 maggio 2018: Catechesi sul Battesimo. 5: La rigenerazione (Mt 3,17) — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20180509_udienza-generale.html
+- Udienza Generale del 28 ottobre 2020 - Catechesi sulla preghiera - 12. Gesù uomo di preghiera (Mt 3,8) — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20201028_udienza-generale.html
+- Udienza Generale del 28 ottobre 2020 - Catechesi sulla preghiera - 12. Gesù uomo di preghiera (Mt 3,14) — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20201028_udienza-generale.html
+- Udienza Generale del 15 dicembre 2021 - Catechesi su San Giuseppe: 4. San Giuseppe uomo del silenzio (Mt 3,1) — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20211215_udienza-generale.html
+- Udienza Generale del 26 ottobre 2022 - Catechesi sul Discernimento. 7. La materia del discernimento. La desolazione (Mt 3,14-15) — https://www.vatican.va/content/francesco/it/audiences/2022/documents/20221026-udienza-generale.html
+- Udienza Generale del 3 gennaio 2024 - Catechesi. I vizi e le virtù. 2. Il Combattimento spirituale (Mt 3,15) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20240103-udienza-generale.html
+- Udienza Generale del 29 maggio 2024 - Ciclo di Catechesi. Lo Spirito e la Sposa. Lo Spirito Santo guida il popolo di Dio incontro a Gesù nostra speranza. 1. Lo Spirito di Dio aleggiava sulle acque (Mt 3,16) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20240529-udienza-generale.html
+- Santa Messa all'International Stadium ad Amman (24 maggio 2014) (Mt 3,16) — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20140524_terra-santa-omelia-amman.html
+- Festa del Battesimo del Signore (12 gennaio 2020) (Mt 3,15) — https://www.vatican.va/content/francesco/it/homilies/2020/documents/papa-francesco_20200112_omelia-battesimo.html

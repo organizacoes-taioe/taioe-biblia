@@ -1,0 +1,29 @@
+# Pistas (mod-santos)
+
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 10: «Matt., V, 3» — https://archive.org/details/oeuvresdesaintfr10fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 19: «Matt., V, 6» — https://archive.org/details/oeuvresdesaintfr19fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 8: «Mat. 5» — https://archive.org/details/oeuvresdesaintfr08fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 8: «Matt., V, 13» — https://archive.org/details/oeuvresdesaintfr08fran
+- São Francisco de Sales (1567–1622): mais 54 trecho(s) sobre Mt 5 fora do teto.
+- São Luís Maria Grignion de Montfort (1673–1716), L’Amour de la Sagesse éternelle: «Matt. 5» — https://www.montfort.org/content/uploads/pdf/PDF_FR_25_1.pdf
+- São Luís Maria Grignion de Montfort (1673–1716), L’Amour de la Sagesse éternelle: «Matt. 5» — https://www.montfort.org/content/uploads/pdf/PDF_FR_25_1.pdf
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 6: «Matth. 5» — https://archive.org/details/obrascue06luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 1: «Matth.V» — https://archive.org/details/obrascue01luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 2: «Matth. 5» — https://archive.org/details/obrascue02luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 4: «Matth. 5» — https://archive.org/details/obrascue04luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado): mais 10 trecho(s) sobre Mt 5 fora do teto.
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 1: «Matth., v, 23» — https://archive.org/details/uvresoratoiresd01boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 1: «Matth., v, 14» — https://archive.org/details/uvresoratoiresd01boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 2: «Matth., V, 7» — https://archive.org/details/uvresoratoiresd02boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 3: «Matth., 5» — https://archive.org/details/uvresoratoiresd03boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo): mais 22 trecho(s) sobre Mt 5 fora do teto.
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Matth. v» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Matth. v» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Matth. v» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Mat. V, 20» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621): mais 34 trecho(s) sobre Mt 5 fora do teto.
+- São John Henry Newman (1801–1890), ox3: «Matt. v. 46» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), parochial volume1 sermon18: «Matt. v. 19» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), parochial volume2 sermon17: «Matt. v. 3» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), parochial volume2 sermon22: «Matt. v. 19» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890): mais 15 trecho(s) sobre Mt 5 fora do teto.

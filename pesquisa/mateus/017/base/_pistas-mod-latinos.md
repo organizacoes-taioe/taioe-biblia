@@ -1,0 +1,29 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1463 (cc 21385): «Matth. XVII, 3» (v. 3)
+- Augustinus Hipponensis, De doctrina Christiana, col. 0086 (cc 7305): «Matth. XVII, 1» (v. 1)
+- Augustinus Hipponensis, Sermones de Scripturis, col. 0845 (cc 7334): «Matth. XVII, 23» (v. 23)
+- Santo Agostinho (354–430): mais 10 lugar(es) que citam ou tratam Mt 17, fora do teto.
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1006B (cc 6956): «Matth. XVII, 19 (nota de Migne)» (v. 19)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1137C (cc 6956): «Matth. XVII, 20» (v. 20)
+- Ambrosius Mediolanensis, De fide, col. 0612B (cc 21369): «Matth. XVII, 19 (nota de Migne)» (v. 19)
+- Santo Ambrósio (c. 340–397): mais 18 lugar(es) que citam ou tratam Mt 17, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Zachariam, col. 1443B (cc 7181): «Matt. XVII» (v. 20)
+- Hieronymus Stridonensis, Contra Joannem Hierosolymitanum, col. 0380D (cc 7152): «Matth. XVII (nota de Migne)» (v. 20)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0243A (cc 7170): «Matth. XVII (nota de Migne)» (v. 1)
+- São Jerônimo (c. 347–420), fora do comentário: mais 10 lugar(es) que citam ou tratam Mt 17, fora do teto.
+- Gregorius I, Homiliae in Ezechielem, col. 0842A (cc 21412): «Matth. XVII, 24» (v. 24)
+- Gregorius I, Commentarii in librum I Regum, col. 0033A (cc 21352): «Matth. XVII, 3» (v. 3)
+- Gregorius I, Commentarii in librum I Regum, col. 0135D (cc 21352): «Matth. XVII, 4» (v. 4)
+- São Gregório Magno (c. 540–604): mais 13 lugar(es) que citam ou tratam Mt 17, fora do teto.
+- Cyprianus Carthaginensis, Epistolae 2, col. 0384B (cc 130): «Matth. XVII, 5 (nota de Migne)» (v. 5)
+- Tertullianus, De patientia, col. 1271A (cc 48): «Matth., XVII»
+- Tertullianus, De anima, col. 0677A (cc 66): «Matth., XVII»
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 1065D (cc 11258): «Matth. XVII, 2 (nota de Migne)» (v. 2)
+- Bernardus Claraevallensis, De gradibus humilitatis et superbiae, col. 0942A (cc 11197): «Matth. XVII, 3» (v. 3)
+- Bernardus Claraevallensis, In ascensione Domini, col. 0313B (cc 11224): «Matth. XVII, 4» (v. 4)
+- São Bernardo de Claraval (1090–1153): mais 7 lugar(es) que citam ou tratam Mt 17, fora do teto.
+- Joannes Cassianus, Collationes, col. 0809A (cc 7530): «Matth. XVII (nota de Migne)» (v. 20)
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0661D (cc 21404): «Matth. XVII, 2» (v. 2)
+- Beda, Allegorica expositio in Canticum Habacuc, col. 1238B (cc 8456): «Matth. XVII, 5» (v. 5)
+- Outros Padres latinos (vários): mais 20 lugar(es) que citam ou tratam Mt 17, fora do teto.

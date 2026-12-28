@@ -1,0 +1,124 @@
+# Pistas (mod-papas)
+
+- "Gaudete et exsultate": Exortação Apostólica sobre a chamada à santidade no mundo atual (19 de março de 2018) (Mt 6, 33), só cita — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html
+- Laudato si' (24 de maio de 2015) (Mt 6, 26), só cita — https://www.vatican.va/content/francesco/pt/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html
+- Laudato si' (24 de maio de 2015) (Mt 6, 3-4), só cita — https://www.vatican.va/content/francesco/pt/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html
+- Lumen gentium (Mt. 6,12), só cita — cache/eclesiastico/modernos/papas/lumen.html
+- Evangelium Vitae (25 de março de 1995) (Mt 6, 22-23), só cita — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Evangelium Vitae (25 de março de 1995) (Mt 6, 4), só cita — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- 5 de março de 2003 (Mt 6, 4), só cita — http://www.vatican.va/content/john-paul-ii/pt/audiences/2003/documents/hf_jp-ii_aud_20030305.html
+- Audiência Geral de 3 de janeiro de 2007: Mistério do Natal (Mt 6, 33), só cita — http://www.vatican.va/content/benedict-xvi/pt/audiences/2007/documents/hf_ben-xvi_aud_20070103.html
+- 18 marzo 1987 (Mt 6, 10), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870318.html
+- 1° luglio 1987 (Mt 6, 9-13), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870701.html
+- 8 febbraio 1989 (Mt 6, 24), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890208.html
+- Sacrosanctum Concilium (Mt. 6,6 [nota]), só cita — cache/levitico/modernos/papas/vat2-sc.html
+- 13 febbraio 2013: Processione Penitenziale - Santa Messa, benedizione e imposizione delle Ceneri (Mt 6,4), só cita — http://www.vatican.va/content/benedict-xvi/it/homilies/2013/documents/hf_ben-xvi_hom_20130213_ceneri.html
+- Dives in Misericordia (30 novembre 1980) (Mt 6, 4), só cita — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_30111980_dives-in-misericordia.html
+- Santa Messa, benedizione e imposizione delle Ceneri (18 febbraio 2015) (Mt 6,1), só cita — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150218_omelia-ceneri.html
+- Lumen gentium (Mt 6,12), só cita — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Mt 6,12), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Udienza Generale del 21 febbraio 2007: Mercoledì delle Ceneri (Mt 6,16-18), só cita — http://www.vatican.va/content/benedict-xvi/it/audiences/2007/documents/hf_ben-xvi_aud_20070221.html
+- Messaggio di Benedetto XVI per la Quaresima 2009 (Mt 6,18), só cita — http://www.vatican.va/content/benedict-xvi/it/messages/lent/documents/hf_ben-xvi_mes_20081211_lent-2009.html
+- Santa Messa, benedizione e imposizione delle Ceneri (2 marzo 2022) (Mt 6,6), só cita — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220302_omelia-ceneri.html
+- Udienza Generale del 6 marzo 2019 - Catechesi sul “Padre nostro”: 9. Venga il tuo regno (Mt 6,10), só cita — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190306_udienza-generale.html
+- Quaresima 2021: “Ecco, noi saliamo a Gerusalemme…” (Mt 20,18). Quaresima: tempo per rinnovare fede, speranza e carità (Mt 6,6), só cita — https://www.vatican.va/content/francesco/it/messages/lent/documents/papa-francesco_20201111_messaggio-quaresima2021.html
+- 28 febbraio 1979 (Mt 6,2-6), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1979/documents/hf_jp-ii_aud_19790228.html
+- 5 Marzo 2003, Mercoledì delle Ceneri (Mt 6, 4), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/2003/documents/hf_jp-ii_aud_20030305.html
+- 4 marzo 1981, Mercoledì delle Ceneri (Mt 6,6), só cita — http://www.vatican.va/content/john-paul-ii/it/homilies/1981/documents/hf_jp-ii_hom_19810304_ceneri.html
+- 4 marzo 1981, Mercoledì delle Ceneri (Mt 6,3), só cita — http://www.vatican.va/content/john-paul-ii/it/homilies/1981/documents/hf_jp-ii_hom_19810304_ceneri.html
+- 16 febbraio 1983, Prima stazione quaresimale nella Basilica di Santa Sabina all'Aventino (Mt 6, 1), só cita — http://www.vatican.va/content/john-paul-ii/it/homilies/1983/documents/hf_jp-ii_hom_19830216_santa-sabina.html
+- 16 febbraio 1983, Prima stazione quaresimale nella Basilica di Santa Sabina all'Aventino (Mt 6, 4), só cita — http://www.vatican.va/content/john-paul-ii/it/homilies/1983/documents/hf_jp-ii_hom_19830216_santa-sabina.html
+- 7 marzo 1984, Celebrazione del Mercoledì delle Ceneri con i giovani di Roma alle Catacombe di San Callisto (Mt 6, 1), só cita — http://www.vatican.va/content/john-paul-ii/it/homilies/1984/documents/hf_jp-ii_hom_19840307_ceneri.html
+- 20 febbraio 1985, Mercoledì delle Ceneri nella Basilica di Santa Sabina all'Aventino (Mt 6, 1), só cita — http://www.vatican.va/content/john-paul-ii/it/homilies/1985/documents/hf_jp-ii_hom_19850220_ceneri.html
+- 12 febbraio 1986, Prima stazione quaresimale a Santa Sabina nel Mercoledì delle Ceneri (Mt 6, 6), só cita — http://www.vatican.va/content/john-paul-ii/it/homilies/1986/documents/hf_jp-ii_hom_19860212_santa-sabina.html
+- Visita pastorale alla basilica di Santa Sabina, 4 marzo 1987 (Mt 6, 4), só cita — http://www.vatican.va/content/john-paul-ii/it/homilies/1987/documents/hf_jp-ii_hom_19870304_santa-sabina.html
+- 8 febbraio 1989, Rito penitenziale per l'inizio della Quaresima nella Basilica di Santa Sabina - Mercoledì delle Ceneri (Mt 6, 4), só cita — http://www.vatican.va/content/john-paul-ii/it/homilies/1989/documents/hf_jp-ii_hom_19890208_ceneri.html
+- 8 febbraio 1989, Rito penitenziale per l'inizio della Quaresima nella Basilica di Santa Sabina - Mercoledì delle Ceneri (Mt 6, 6), só cita — http://www.vatican.va/content/john-paul-ii/it/homilies/1989/documents/hf_jp-ii_hom_19890208_ceneri.html
+- 8 febbraio 1989, Rito penitenziale per l'inizio della Quaresima nella Basilica di Santa Sabina - Mercoledì delle Ceneri (Mt 6, 4), só cita — http://www.vatican.va/content/john-paul-ii/it/homilies/1989/documents/hf_jp-ii_hom_19890208_ceneri.html
+- 28 febbraio 1990, Celebrazione del Mercoledì delle Ceneri nella Basilica di Santa Sabina (Mt 6, 6), só cita — http://www.vatican.va/content/john-paul-ii/it/homilies/1990/documents/hf_jp-ii_hom_19900228_ceneri.html
+- 16 febbraio 1994, Mercoledì delle Ceneri - Basilica di Santa Sabina (Mt 6, 6), só cita — http://www.vatican.va/content/john-paul-ii/it/homilies/1994/documents/hf_jp-ii_hom_19940216_santa-sabina.html
+- Quaresima 1980 (Mt 6,21), só cita — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_19021980_lent-1980.html
+- Solennità dell'Epifania del Signore (6 gennaio 2022) (Mt 6,25), só cita — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220106_omelia-epifania.html
+- Celebrazione della Penitenza e Atto di consacrazione al Cuore Immacolato di Maria (25 marzo 2022) (Mt 6,33), só cita — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220325_omelia-penitenza.html
+- Liturgia della Parola per la Giornata Mondiale di Preghiera per la Cura del Creato (1° settembre 2015) (Mt 6, 25-34), só cita — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150901_omelia-giornata-cura-creato.html
+- Udienza Generale del 15 novembre 2017: La Santa Messa - 2. La Messa è preghiera (Mt 6,25-32), só cita — https://www.vatican.va/content/francesco/it/audiences/2017/documents/papa-francesco_20171115_udienza-generale.html
+- Santa Messa con il Rito della Canonizzazione (14 ottobre 2018) (Mt 6,24), só cita — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20181014_omelia-canonizzazione.html
+- Cappella papale in suffragio dei Cardinali e dei Vescovi defunti nel corso dell'anno (3 novembre 2018) (Mt 6,19-21), só cita — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20181103_omelia-suffragio-defunti.html
+- Viaggio Apostolico a Panama: Santa Messa per la Giornata Mondiale della Gioventù (Campo San Juan Pablo II – Metro Park, 27 gennaio 2019) (Mt 6,21), só cita — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190127_omelia-gmg-panama.html
+- Udienza Generale del 24 aprile 2019 - Catechesi sul “Padre nostro”: 13. Come noi li rimettiamo ai nostri debitori (Mt 6,12), só cita — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190424_udienza-generale.html
+- Udienza Generale del 24 aprile 2019 - Catechesi sul “Padre nostro”: 13. Come noi li rimettiamo ai nostri debitori (Mt 6,14-15), só cita — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190424_udienza-generale.html
+- Udienza Generale del 1 maggio 2019 - Catechesi sul “Padre nostro”: 14. Non abbandonarci alla tentazione (Mt 6,13), só cita — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190501_udienza-generale.html
+- Udienza Generale del 15 maggio 2019 - Catechesi sul “Padre nostro” - 15. Ma liberaci dal male (Mt 6,13), só cita — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190515_udienza-generale.html
+- Udienza Generale del 26 maggio 2021: Catechesi sulla preghiera - 35. La certezza di essere ascoltati (Mt 6,9-10), só cita — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20210526_udienza-generale.html
+- Cattedrale di Albano: Celebrazione della Santa Messa (20 luglio 2025) (Mt 6,6), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250720-omelia-albano.html
+- Sacrosanctum Concilium (Mt 6,6 [nota]), só cita — cache/2corintios/modernos67/vat/sel/vat-ii_const_19631204_sacrosanctum-concilium_lt.html
+- 29 luglio 1987 (Mt 6, 9) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870729.html
+- 7 ottobre 1987 (Mt 6, 12) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871007.html
+- 27 aprile 1988 (Mt 6, 10) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880427.html
+- 27 aprile 1988 (Mt 6, 10) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880427.html
+- 24 agosto 1988 (Mt 6, 9) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880824.html
+- Audiência Geral de 15 de Junho de 2011: O homem em oração (6) (Mt 6, 24) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2011/documents/hf_ben-xvi_aud_20110615.html
+- Caritas in veritate (29 de junho de 2009) (Mt 6, 9-13) — http://www.vatican.va/content/benedict-xvi/pt/encyclicals/documents/hf_ben-xvi_enc_20090629_caritas-in-veritate.html
+- Reconciliatio et Paenitentia (2 de dezembro de 1984) (Mt 6, 12 [nota]) — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html
+- Laborem Exercens (14 de setembro de 1981) (Mt 6, 25-34 [nota]) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_14091981_laborem-exercens.html
+- Evangelium Vitae (25 de março de 1995) (Mt 6, 25-34) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Mt 6, 33) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Gaudete et exsultate": Exortação Apostólica sobre a chamada à santidade no mundo atual (19 de março de 2018) (Mt 6, 6) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html
+- Audiência Geral de 8 de agosto de 2018 - Os Mandamentos 5 (Mt 6, 31) — https://www.vatican.va/content/francesco/pt/audiences/2018/documents/papa-francesco_20180808_udienza-generale.html
+- Fratelli tutti (3 de outubro de 2020) (Mt 6, 3-4) — https://www.vatican.va/content/francesco/pt/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html
+- 1° marzo 2006: Benedizione e imposizione delle Ceneri nella Basilica di Santa Sabina all'Aventino (Mt 6, 1) — http://www.vatican.va/content/benedict-xvi/it/homilies/2006/documents/hf_ben-xvi_hom_20060301_ash-wednesday.html
+- 21 febbraio 2007: Benedizione e imposizione delle Ceneri nella Basilica di Santa Sabina all'Aventino (Mt 6,1-6) — http://www.vatican.va/content/benedict-xvi/it/homilies/2007/documents/hf_ben-xvi_hom_20070221_ash-wednesday.html
+- 6 febbraio 2008: Statio e processione penitenziale dalla Basilica di Sant'Anselmo alla Basilica di Santa Sabina - Santa Messa, benedizione e imposizione delle Ceneri (Mt 6,4) — http://www.vatican.va/content/benedict-xvi/it/homilies/2008/documents/hf_ben-xvi_hom_20080206_ash-wednesday.html
+- 17 febbraio 2010: Statio e Processione Penitenziale - Santa Messa, benedizione e imposizione delle Ceneri (Mt 6,1-6) — http://www.vatican.va/content/benedict-xvi/it/homilies/2010/documents/hf_ben-xvi_hom_20100217_ceneri.html
+- 9 marzo 2011: Statio e Processione Penitenziale - Santa Messa, benedizione e imposizione delle Ceneri (Mt 6,1) — http://www.vatican.va/content/benedict-xvi/it/homilies/2011/documents/hf_ben-xvi_hom_20110309_ceneri.html
+- Messaggio di Benedetto XVI per la Quaresima 2008 (Mt 6,3-4) — http://www.vatican.va/content/benedict-xvi/it/messages/lent/documents/hf_ben-xvi_mes_20071030_lent-2008.html
+- 7 marzo 1984 (Mt 6, 1) — http://www.vatican.va/content/john-paul-ii/it/audiences/1984/documents/hf_jp-ii_aud_19840307.html
+- Redemptoris Missio (7 dicembre 1990) (Mt 6,10) — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Redemptoris Missio (7 dicembre 1990) (Mt 6,10) — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- 13 febbraio 1991, Rito penitenziale per l'inizio della Quaresima nella Basilica di Santa Sabina (Mt 6, 3-4) — http://www.vatican.va/content/john-paul-ii/it/homilies/1991/documents/hf_jp-ii_hom_19910213_ceneri.html
+- 1° marzo 1995, Celebrazione Eucaristica del Mercoledì delle Ceneri nella Basilica di Santa Sabina all'Aventino (Mt 6, 1-8) — http://www.vatican.va/content/john-paul-ii/it/homilies/1995/documents/hf_jp-ii_hom_19950301_ceneri.html
+- 25 febbraio 2004: Mercoledì delle Ceneri - Basilica Vaticana (Mt 6,4) — http://www.vatican.va/content/john-paul-ii/it/homilies/2004/documents/hf_jp-ii_hom_20040225_ash-wednesday.html
+- Quaresima 1989 (Mt 6, 11) — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_31011989_lent-1989.html
+- Udienza Generale del 17 dicembre 2025 - Udienza Generale del 17 dicembre 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. IV. La Risurrezione di Cristo e le sfide del mondo attuale. 8. La Pasqua come approdo del cuore inquieto (Mt 6,21) — http://www.vatican.va/content/leo-xiv/it/audiences/2025/documents/20251217-udienza-generale.html
+- Udienza Generale del 21 gennaio 2026 - Catechesi. I Documenti del Concilio Vaticano II. Costituzione dogmatica Dei Verbum. 2. Gesù Cristo rivelatore del Padre (Mt 6,4) — http://www.vatican.va/content/leo-xiv/it/audiences/2026/documents/20260121-udienza-generale.html
+- Udienza Generale del 21 gennaio 2026 - Catechesi. I Documenti del Concilio Vaticano II. Costituzione dogmatica Dei Verbum. 2. Gesù Cristo rivelatore del Padre (Mt 6,26) — http://www.vatican.va/content/leo-xiv/it/audiences/2026/documents/20260121-udienza-generale.html
+- Inaugurazione del “Borgo Laudato si’” (Ville Pontificie di Castel Gandolfo, 5 settembre 2025) (Mt 6,26) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250905-inaugurazione-borgo-laudatosi.html
+- Inaugurazione del “Borgo Laudato si’” (Ville Pontificie di Castel Gandolfo, 5 settembre 2025) (Mt 6,30) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250905-inaugurazione-borgo-laudatosi.html
+- Santa Messa, benedizione e imposizione delle Ceneri (18 febbraio 2026) (Mt 6, 2) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260218-ceneri.html
+- Visita Pastorale a Pavia: Celebrazione della Parola e venerazione delle Reliquie di S. Agostino (Basilica di San Pietro in Ciel d’Oro, 20 giugno 2026) (Mt 6,28-29) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260620-pavia-chiesa.html
+- Borgo Laudato Si’: Celebrazione della Santa Messa (1° settembre 2026) (Mt 6,24-34) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260901-messa-custodia-creazione.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Mt 6,33) — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Udienza Generale del 13 maggio 2015: La Famiglia - 14. Le tre parole (Mt 6,12) — https://www.vatican.va/content/francesco/it/audiences/2015/documents/papa-francesco_20150513_udienza-generale.html
+- Udienza generale del 26 agosto 2015: La Famiglia - 24. Preghiera (Mt 6,5) — https://www.vatican.va/content/francesco/it/audiences/2015/documents/papa-francesco_20150826_udienza-generale.html
+- Udienza Generale del 4 novembre 2015: La Famiglia - 31. Rimetti i debiti (Mt 6,12) — https://www.vatican.va/content/francesco/it/audiences/2015/documents/papa-francesco_20151104_udienza-generale.html
+- Udienza Giubilare del 12 marzo 2016: Misericordia e Servizio (Mt 6,3) — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20160312_udienza-giubilare.html
+- Udienza Giubilare del 9 aprile 2016: Misericordia e Elemosina (Mt 6,3) — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20160409_udienza-giubilare.html
+- Udienza Generale dell' 8 agosto 2018: Catechesi sui Comandamenti: 5. L’idolatria (Mt 6,31) — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20180808_udienza-generale.html
+- Udienza Generale del 2 gennaio 2019 - Catechesi sul “Padre nostro”: 3. Al centro del discorso della montagna (Mt 6,5) — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190102_udienza-generale.html
+- Udienza Generale del 2 gennaio 2019 - Catechesi sul “Padre nostro”: 3. Al centro del discorso della montagna (Mt 6,7) — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190102_udienza-generale.html
+- Udienza Generale del 13 febbraio 2019 - Catechesi sul “Padre nostro”: 6. Padre di tutti noi (Mt 6,5) — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190213_udienza-generale.html
+- Udienza Generale del 27 febbraio 2019 - Catechesi sul “Padre nostro”: 8. Sia santificato il tuo nome (Mt 6,8) — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190227_udienza-generale.html
+- Udienza Generale del 27 febbraio 2019 - Catechesi sul “Padre nostro”: 8. Sia santificato il tuo nome (Mt 6,31) — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190227_udienza-generale.html
+- Udienza Generale del 10 aprile 2019: Catechesi sul “Padre nostro” - 12. Rimetti a noi i nostri debiti (Mt 6,12) — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190410_udienza-generale.html
+- Udienza Generale del 18 marzo 2020 - «Beati i misericordiosi, perché troveranno misericordia» (Mt 5,7) (Mt 6,12) — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200318_udienza-generale.html
+- Udienza Generale del 21 ottobre 2020 - Catechesi: 11. La preghiera dei Salmi. 2 (Mt 6,5-6) — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20201021_udienza-generale.html
+- Udienza Generale del 16 dicembre 2020: Catechesi sulla preghiera - 19. La preghiera di intercessione (Mt 6,6) — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20201216_udienza-generale.html
+- Udienza Generale del 21 aprile 2021: Catechesi sulla preghiera - 30. La preghiera vocale (Mt 6,9) — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20210421_udienza-generale.html
+- Udienza Generale del 24 gennaio 2024 - Catechesi. I vizi e le virtù. 5. L’avarizia (Mt 6,19-20) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20240124-udienza-generale.html
+- Udienza Generale del 6 novembre 2024 - Ciclo di Catechesi. Lo Spirito e la Sposa. Lo Spirito Santo guida il popolo di Dio incontro a Gesù nostra speranza. 12. “Lo Spirito intercede per noi”. Lo Spirito Santo e la preghiera cristiana (Mt 6,33) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20241106-udienza-generale.html
+- Santa Messa, benedizione e imposizione delle Ceneri (5 marzo 2014) (Mt 6,1-6) — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20140305_omelia-ceneri.html
+- Santa Messa, benedizione e imposizione delle Ceneri (18 febbraio 2015) (Mt 6,4) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150218_omelia-ceneri.html
+- Giubileo Straordinario della Misericordia: Santa Messa con il rito dell'imposizione delle Ceneri e l'invio dei Missionari della Misericordia (10 febbraio 2016) (Mt 6,1-6) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160210_giubileo-omelia-invio-missionari-misericordia.html
+- Giubileo Straordinario della Misericordia: Giubileo dei Sacerdoti (3 giugno 2016) (Mt 6,21) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160603_omelia-giubileo-sacerdoti.html
+- Pellegrinaggio Ecumenico a Ginevra: Santa Messa nel Palexpo (21 giugno 2018) (Mt 6,14-15) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180621_omelia-pellegrinaggio-ginevra.html
+- Santa Messa e benedizione dei Palli per i nuovi Arcivescovi Metropoliti nella Solennità dei Santi Apostoli Pietro e Paolo (29 giugno 2018) (Mt 6,17) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180629_omelia-pallio.html
+- Solennità di Maria SS.ma Madre di Dio (1° gennaio 2019) (Mt 6,22) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190101_omelia-giornatamondiale-pace.html
+- Santa Messa, benedizione e imposizione delle Ceneri (26 marzo 2019) (Mt 6,21) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190306_omelia-ceneri.html
+- Viaggio Apostolico in Giappone: Santa Messa nel Tokyo Dome (25 novembre 2019) (Mt 6,25) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20191125_messa-tokyo-omelia.html
+- Santa Messa, benedizione e imposizione delle Ceneri (26 febbraio 2020) (Mt 6,2) — https://www.vatican.va/content/francesco/it/homilies/2020/documents/papa-francesco_20200226_omelia-ceneri.html
+- Santa Messa, benedizione e imposizione delle Ceneri (2 marzo 2022) (Mt 6,1) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220302_omelia-ceneri.html
+- Santa Messa, benedizione e imposizione delle Ceneri (14 febbraio 2024) (Mt 6,4) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20240214-omelia-ceneri.html
+- Giubileo del Mondo del Volontariato – Santa Messa (9 marzo 2025) (Mt 6,13) — https://www.vatican.va/content/francesco/it/homilies/2025/documents/20250309-omelia-giubileo-volontariato.html
+- Quaresima 2024: Attraverso il deserto Dio ci guida alla libertà (Mt 6,16) — https://www.vatican.va/content/francesco/it/messages/lent/documents/20231203-messaggio-quaresima2024.html
+- Quaresima 2017: La Parola è un dono. L’altro è un dono (Mt 6,24) — https://www.vatican.va/content/francesco/it/messages/lent/documents/papa-francesco_20161018_messaggio-quaresima2017.html
+- Quaresima 2021: “Ecco, noi saliamo a Gerusalemme…” (Mt 20,18). Quaresima: tempo per rinnovare fede, speranza e carità (Mt 6,1-18) — https://www.vatican.va/content/francesco/it/messages/lent/documents/papa-francesco_20201111_messaggio-quaresima2021.html

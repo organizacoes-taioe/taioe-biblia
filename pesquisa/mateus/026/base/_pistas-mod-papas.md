@@ -1,0 +1,48 @@
+# Pistas (mod-papas)
+
+- Mulieris Dignitatem (15 de agosto de 1988) (Mt 26, 6-13), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Evangelium Vitae (25 de março de 1995) (Mt 26, 28), só cita — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- 17 aprile 1991 (Mt 26, 41), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910417.html
+- 13 de março de 2002 (Mt 26, 39), só cita — http://www.vatican.va/content/john-paul-ii/pt/audiences/2002/documents/hf_jp-ii_aud_20020313.html
+- 29 luglio 1987 (Mt 26, 27), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870729.html
+- 26 agosto 1987 (Mt 26, 65-66), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870826.html
+- 31 agosto 1988 (Mt 26, 28), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880831.html
+- 30 novembre 1988 (Mt 26, 53), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881130.html
+- 8 marzo 1989 (Mt 26, 63-65), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890308.html
+- Salvifici Doloris (11 de fevereiro de 1984) (Matth. 26, 39 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- Salvifici Doloris (11 febbraio 1984) (Matth. 26, 39 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- 28 Febbraio 2001 (Mt 26,41), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/2001/documents/hf_jp-ii_aud_20010228.html
+- Udienza Generale del 17 novembre 2021: Catechesi su San Giuseppe - 1. San Giuseppe e l’ambiente in cui è vissuto (Mt 26,3), só cita — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20211117_udienza-generale.html
+- Domenica delle Palme: Passione del Signore – Commemorazione dell’ingresso del Signore in Gerusalemme e Santa Messa (29 marzo 2026) (Mt 26,52), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260329-palme.html
+- Dignitatis Humanae (Mt. 26, 51-53 [nota]), só cita — cache/2corintios/modernos67/vat/sel/vat-ii_decl_19651207_dignitatis-humanae_lt.html
+- 13 maggio 1987 (Mt 26, 63-64) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870513.html
+- 1° luglio 1987 (Mt 26, 39-42) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870701.html
+- 29 luglio 1987 (Mt 26, 27) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870729.html
+- 9 dicembre 1987 (Mt 26, 53) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871209.html
+- 3 febbraio 1988 (Mt 26, 37) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880203.html
+- 17 febbraio 1988 (Mt 26, 64) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880217.html
+- 30 marzo 1988 (Mt 26, 38) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880330.html
+- 13 luglio 1988 (Mt 26, 26-30) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880713.html
+- 28 settembre 1988 (Mt 26, 63-64) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880928.html
+- 28 settembre 1988 (Mt 26, 24) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880928.html
+- 26 ottobre 1988 (Mt 26, 26-28) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881026.html
+- 22 febbraio 1989 (Mt 26, 63-66) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890222.html
+- 13 settembre 1989 (Mt 26, 28) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890913.html
+- Exortação Apostólica Dilexi Te do Santo Padre Leão XIV sobre o amor para com os pobres (4 de outubro de 2025) (Mt 26, 8-9) — http://www.vatican.va/content/leo-xiv/pt/apost_exhortations/documents/20251004-dilexi-te.html
+- Exortação Apostólica Dilexi Te do Santo Padre Leão XIV sobre o amor para com os pobres (4 de outubro de 2025) (Mt 26, 11) — http://www.vatican.va/content/leo-xiv/pt/apost_exhortations/documents/20251004-dilexi-te.html
+- Audiência Geral de 10 de agosto de 2022 - Catequese sobre a Velhice 16. «Vou preparar-vos um lugar» (cf. Jo 14, 2). A velhice, um tempo projetado para o cumprimento (Mt 26, 29) — https://www.vatican.va/content/francesco/pt/audiences/2022/documents/20220810-udienza-generale.html
+- Fratelli tutti (3 de outubro de 2020) (Mt 26, 52) — https://www.vatican.va/content/francesco/pt/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html
+- Angelus, 8 marzo 2009 (Mt 26,38) — http://www.vatican.va/content/benedict-xvi/it/angelus/2009/documents/hf_ben-xvi_ang_20090308.html
+- Mulieris Dignitatem (15 agosto 1988) (Mt 26, 6-13) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Ecclesiam Suam (6 agosto 1964) (Mt 26,41 [nota]) — http://www.vatican.va/content/paul-vi/it/encyclicals/documents/hf_p-vi_enc_06081964_ecclesiam.html
+- Udienza Generale del 16 aprile 2014 (Mt 26,31) — https://www.vatican.va/content/francesco/it/audiences/2014/documents/papa-francesco_20140416_udienza-generale.html
+- Udienza Generale del 25 maggio 2016: 20. La preghiera fonte di Misericordia (cfr Lc 18,1-8) (Mt 26,39) — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20160525_udienza-generale.html
+- Udienza Generale del 7 marzo 2018: La Santa Messa - 12. Liturgia eucaristica: II. Preghiera eucaristica (Mt 26,27) — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20180307_udienza-generale.html
+- Udienza Generale del 1 maggio 2019 - Catechesi sul “Padre nostro”: 14. Non abbandonarci alla tentazione (Mt 26,38) — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190501_udienza-generale.html
+- Udienza Generale del 12 giugno 2019 - Catechesi sugli Atti degli Apostoli: 2. «Fu associato agli undici apostoli» (At 1,26) (Mt 26,50) — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190612_udienza-generale.html
+- Udienza Generale del 10 agosto 2022 - Catechesi sulla Vecchiaia: 16. “Vado a prepararvi un posto” (cfr Gv 14,2). La vecchiaia, tempo proiettato al compimento. (Mt 26,29) — https://www.vatican.va/content/francesco/it/audiences/2022/documents/20220810-udienza-generale.html
+- Udienza Generale del 6 marzo 2024 - Catechesi. I vizi e le virtù. 10. La superbia (Mt 26,33) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20240306-udienza-generale.html
+- Giornata Mondiale dei Poveri: Santa Messa (19 novembre 2017) (Mt 26,26) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20171119_omelia-giornata-mondiale-poveri.html
+- Celebrazione della penitenza (9 marzo 2018) (Mt 26,74-75) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180309_celebrazione-penitenziale.html
+- Santa Messa nella Solennità del Natale del Signore (24 dicembre 2018) (Mt 26,26) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20181224_omelia-natale.html
+- Incontro internazionale di Preghiera per la Pace (20 ottobre 2020) (Mt 26,52) — https://www.vatican.va/content/francesco/it/homilies/2020/documents/papa-francesco_20201020_omelia-pace.html

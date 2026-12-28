@@ -1,0 +1,108 @@
+# Pistas (mod-papas)
+
+- "Gaudete et exsultate": Exortação Apostólica sobre a chamada à santidade no mundo atual (19 de março de 2018) (Mt 11, 29), só cita — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html
+- Laudato si' (24 de maio de 2015) (Mt 11, 19), só cita — https://www.vatican.va/content/francesco/pt/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html
+- 22 maggio 1991 (Mt 11, 29), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910522.html
+- Veritatis Splendor (6 de agosto de 1993) (Mt 11, 30), só cita — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html
+- 12 de dezembro de 2011: Santa Missa para a América Latina (Mt 11,25), só cita — http://www.vatican.va/content/benedict-xvi/pt/homilies/2011/documents/hf_ben-xvi_hom_20111212_america-latina.html
+- 12 de dezembro de 2011: Santa Missa para a América Latina (Mt 11, 25), só cita — http://www.vatican.va/content/benedict-xvi/pt/homilies/2011/documents/hf_ben-xvi_hom_20111212_america-latina.html
+- 22 aprile 1987 (Mt 11, 27), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870422.html
+- 13 maggio 1987 (Mt 11, 27), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870513.html
+- 8 luglio 1987 (Mt 11, 27), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870708.html
+- 5 agosto 1987 (Mt 11, 27), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870805.html
+- 19 agosto 1987 (Mt 11, 25-27), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870819.html
+- 27 luglio 1988 (Mt 11, 19), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880727.html
+- 24 agosto 1988 (Mt 11, 27), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880824.html
+- Dei verbum (Mt. 11,27 [nota]), só cita — cache/lamentacoes/modernos/papas/dei-verbum.html
+- Dei verbum (Mt. 11,27 [nota]), só cita — cache/lamentacoes/modernos/papas/dei-verbum.html
+- Dei verbum (Mt. 11,27 [nota]), só cita — cache/lamentacoes/modernos/papas/dei-verbum.html
+- Dei verbum (Mt. 11,27 [nota]), só cita — cache/lamentacoes/modernos/papas/dei-verbum.html
+- Dei verbum (Mt. 11,27 [nota]), só cita — cache/lamentacoes/modernos/papas/dei-verbum.html
+- Dei verbum (Mt. 11,27), só cita — cache/lamentacoes/modernos/papas/dei-verbum.html
+- Santa Messa con i nuovi Cardinali e il Collegio Cardinalizio - Apertura dell’Assemblea generale ordinaria del Sinodo dei Vescovi (4 ottobre 2023) (Mt 11,28), só cita — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20231004-omelia-nuovi-cardinali.html
+- Santa Messa con i nuovi Cardinali e il Collegio Cardinalizio - Apertura dell’Assemblea generale ordinaria del Sinodo dei Vescovi (4 ottobre 2023) (Mt 11,30), só cita — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20231004-omelia-nuovi-cardinali.html
+- Familiaris Consortio (22 de novembro de 1981) (Mt. 11, 28 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_19811122_familiaris-consortio.html
+- Haerent animo (die 4 Augusti anno 1908) (Mt 11, 29), só cita — http://www.vatican.va/content/pius-x/la/apost_exhortations/documents/hf_p-x_exh_19080804_haerent-animo.html
+- Santa Messa nella Piazza San Francesco di Assisi (4 ottobre 2013) (Mt 11,25), só cita — https://www.vatican.va/content/francesco/it/homilies/2013/documents/papa-francesco_20131004_omelia-visita-assisi.html
+- Celebrazione Eucaristica nella Festività di Nostra Signora di Guadalupe (12 dicembre 2014) (Mt 11,21), só cita — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20141212_nostra-signora-guadalupe.html
+- Udienza Generale del 23 novembre 2016: 37. Consigliare e Insegnare (Mt 11,25-26), só cita — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20161123_udienza-generale.html
+- Viaggio Apostolico in Estonia: Santa Messa in Piazza della Libertà a Tallinn (25 settembre 2018) (Mt 11,28), só cita — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180925_omelia-estonia-tallin.html
+- Viaggio Apostolico a Panama: Santa Messa con la dedicazione dell’altare della Cattedrale Basilica di Santa Maria la Antigua con Sacerdoti, Consacrati e Movimenti Laicali (26 gennaio 2019) (Mt 11,28), só cita — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190126_omelia-cattedrale-panama.html
+- Udienza Generale del 19 febbraio 2020 - Catechesi sulle Beatitudini: 4. Beati i miti (Mt 11, 29), só cita — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200219_udienza-generale.html
+- Santa Messa per il Giubileo dei Detenuti (14 dicembre 2025) (Mt 11,7), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20251214-giubileo-detenuti.html
+- Viaggio Apostolico in Spagna: Santa Messa nel porto di Santa Cruz de Tenerife (12 giugno 2026) (Mt 11,28), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260612-spagna-messa-tenerife.html
+- Ecclesiam Suam (6 agosto 1964) (Mt 11,21 [nota]), só cita — http://www.vatican.va/content/paul-vi/it/encyclicals/documents/hf_p-vi_enc_06081964_ecclesiam.html
+- Ecclesiam Suam (6 agosto 1964) (Mt 11,29 [nota]), só cita — http://www.vatican.va/content/paul-vi/it/encyclicals/documents/hf_p-vi_enc_06081964_ecclesiam.html
+- Dignitatis Humanae (Mt. 11, 29 [nota]), só cita — cache/2corintios/modernos67/vat/sel/vat-ii_decl_19651207_dignitatis-humanae_lt.html
+- 3 novembre 2008: Cappella Papale in suffragio dei Cardinali e Vescovi defunti nel corso dell'anno (Mt 11,25-30), só cita — http://www.vatican.va/content/benedict-xvi/it/homilies/2008/documents/hf_ben-xvi_hom_20081103_suffragio.html
+- 3 novembre 2008: Cappella Papale in suffragio dei Cardinali e Vescovi defunti nel corso dell'anno (Mt 11,29), só cita — http://www.vatican.va/content/benedict-xvi/it/homilies/2008/documents/hf_ben-xvi_hom_20081103_suffragio.html
+- Audiência Geral de 7 de dezembro de 2011: A jóia do Hino de júbilo (Mt 11, 28) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2011/documents/hf_ben-xvi_aud_20111207.html
+- Tertio Millennio Adveniente (10 de novembro de 1994) (Mt 11, 4-5) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1994/documents/hf_jp-ii_apl_19941110_tertio-millennio-adveniente.html
+- Tertio Millennio Adveniente (10 de novembro de 1994) (Mt 11, 5) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1994/documents/hf_jp-ii_apl_19941110_tertio-millennio-adveniente.html
+- Novo Millennio Ineunte (6 de janeiro de 2001) (Mt 11,27) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/2001/documents/hf_jp-ii_apl_20010106_novo-millennio-ineunte.html
+- 4 marzo 1987 (Mt 11, 3) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870304.html
+- 29 aprile 1987 (Mt 11, 19) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870429.html
+- 20 maggio 1987 (Mt 11, 27) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870520.html
+- 27 maggio 1987 (Mt 11, 27) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870527.html
+- 27 maggio 1987 (Mt 11, 27) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870527.html
+- 1° luglio 1987 (Mt 11, 25) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870701.html
+- 29 luglio 1987 (Mt 11, 25) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870729.html
+- 26 agosto 1987 (Mt 11, 27) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870826.html
+- 11 novembre 1987 (Mt 11, 3) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871111.html
+- 25 novembre 1987 (Mt 11, 5) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871125.html
+- 10 febbraio 1988 (Mt 11, 18-19) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880210.html
+- 2 marzo 1988 (Mt 11,27) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880302.html
+- 1° giugno 1988 (Mt 11, 27) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880601.html
+- 8 giugno 1988 (Mt 11, 27) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880608.html
+- 8 giugno 1988 (Mt 11, 28) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880608.html
+- 8 giugno 1988 (Mt 11, 29) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880608.html
+- 31 agosto 1988 (Mt 11, 29) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880831.html
+- 28 dicembre 1988 (Mt 11, 28-29) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881228.html
+- 25 luglio 1990 (Mt 11, 29) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900725.html
+- 19 settembre 1990 (Mt 11, 25-26) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900919.html
+- 22 maggio 1991 (Mt 11, 19) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910522.html
+- 12 giugno 1991 (Mt 11, 29) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910612.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Mt 11, 19) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Mt 11, 19) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- "Gaudete et exsultate": Exortação Apostólica sobre a chamada à santidade no mundo atual (19 de março de 2018) (Mt 11, 25) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html
+- Audiência Geral de 12 de dezembro de 2018- Catequese sobre o "Pai Nosso" - 2 (Mt 11, 25-27) — https://www.vatican.va/content/francesco/pt/audiences/2018/documents/papa-francesco_20181212_udienza-generale.html
+- Laudato si' (24 de maio de 2015) (Mt 11, 25) — https://www.vatican.va/content/francesco/pt/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html
+- Dei verbum (Mt. 11,27 [nota]) — cache/lamentacoes/modernos/papas/dei-verbum.html
+- 16 febbraio 1994 (Mt 11, 28) — http://www.vatican.va/content/john-paul-ii/it/audiences/1994/documents/hf_jp-ii_aud_19940216.html
+- Redemptoris Missio (7 dicembre 1990) (Mt 11,27) — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Redemptoris Missio (7 dicembre 1990) (Mt 11,4) — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Santa Messa per il Giubileo dei Detenuti (14 dicembre 2025) (Mt 11,5) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20251214-giubileo-detenuti.html
+- Solennità dell'Epifania del Signore – Chiusura della Porta Santa e Santa Messa (6 gennaio 2026) (Mt 11,12) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260106-epifania.html
+- Viaggio Apostolico in Spagna: Santa Messa nello Stadio di Gran Canaria (11 giugno 2026) (Mt 11,29) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260611-spagna-messa-gran-canaria.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Mt 11,19) — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Udienza Generale del 25 giugno 2014: La Chiesa - 2. L'appartenenza al popolo di Dio (Mt 11,28) — https://www.vatican.va/content/francesco/it/audiences/2014/documents/papa-francesco_20140625_udienza-generale.html
+- Udienza Generale del 18 marzo 2015: La Famiglia - 8. I Bambini (I) (Mt 11,25) — https://www.vatican.va/content/francesco/it/audiences/2015/documents/papa-francesco_20150318_udienza-generale.html
+- Udienza Generale del 14 settembre 2016: 29. Imparate da me (cfr Mt 11,28-30) (Mt 11,28-30) — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20160914_udienza-generale.html
+- Udienza Generale del 14 settembre 2016: 29. Imparate da me (cfr Mt 11,28-30) (Mt 11,5) — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20160914_udienza-generale.html
+- Udienza Generale del 12 dicembre 2018 - Catechesi sul “Padre nostro”: 2. Una preghiera che chiede con fiducia (Mt 11,25-27) — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20181212_udienza-generale.html
+- Udienza Generale del 6 marzo 2019 - Catechesi sul “Padre nostro”: 9. Venga il tuo regno (Mt 11,5) — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190306_udienza-generale.html
+- Udienza Generale del 19 febbraio 2020 - Catechesi sulle Beatitudini: 4. Beati i miti (Mt 11, 29) — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200219_udienza-generale.html
+- Udienza Generale del 30 settembre 2020 - Catechesi “Guarire il mondo”: 9. Preparare il futuro insieme a Gesù che salva e guarisce (Mt 11,5) — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200930_udienza-generale.html
+- Udienza Generale del 13 gennaio 2021: Catechesi - 21. La preghiera di lode (Mt 11,3) — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20210113_udienza-generale.html
+- Udienza Generale del 9 giugno 2021 - Catechesi sulla preghiera - 37. Perseverare nell’amore (Mt 11, 29) — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20210609_udienza-generale.html
+- Udienza Generale del 25 gennaio 2023 - Catechesi. La passione per l’evangelizzazione: lo zelo apostolico del credente. 3. Gesù maestro dell’annuncio (Mt 11,28) — https://www.vatican.va/content/francesco/it/audiences/2023/documents/20230125-udienza-generale.html
+- Udienza Generale del 13 novembre 2024 - Ciclo di Catechesi. Lo Spirito e la Sposa. Lo Spirito Santo guida il popolo di Dio incontro a Gesù nostra speranza. 13. Una lettera scritta con lo Spirito del Dio vivente: Maria e lo Spirito Santo (Mt 11,25) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20241113-udienza-generale.html
+- Santa Messa nella Piazza San Francesco di Assisi (4 ottobre 2013) (Mt 11,28-29) — https://www.vatican.va/content/francesco/it/homilies/2013/documents/papa-francesco_20131004_omelia-visita-assisi.html
+- Omelia preparata da Papa Francesco per la visita al Policlinico Gemelli e letta dal Cardinale Angelo Scola nella Solennità del Sacratissimo Cuore di Gesù (27 giugno 2014) (Mt 11,29) — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20140627_omelia-ospedale-gemelli.html
+- Santa Messa del Crisma (2 aprile 2015) (Mt 11,28) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150402_omelia-crisma.html
+- Giubileo Straordinario della Misericordia: Santa Messa con il rito dell'imposizione delle Ceneri e l'invio dei Missionari della Misericordia (10 febbraio 2016) (Mt 11,28) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160210_giubileo-omelia-invio-missionari-misericordia.html
+- Giubileo Straordinario della Misericordia: Giubileo dei Diaconi (29 maggio 2016) (Mt 11,29) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160529_omelia-giubileo-diaconi.html
+- Viaggio Apostolico in Polonia: Santa Messa in occasione del 1050° anniversario del Battesimo della Polonia, nell’area del Santuario a Częstochowa (28 luglio 2016) (Mt 11,29) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160728_omelia-polonia-czestochowa.html
+- Viaggio Apostolico in Svezia: Santa Messa nello Swedbank Stadion a Malmö (1 novembre 2016) (Mt 11,29) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20161101_omelia-svezia-malmo.html
+- Visita Pastorale a Carpi e Mirandola: Santa Messa in Piazza Martiri (Carpi, 2 aprile 2017) (Mt 11,28) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170402_omelia-visitapastorale-carpi.html
+- Visita Pastorale a San Giovanni Rotondo: Concelebrazione Eucaristica (Sagrato della Chiesa di San Pio da Pietrelcina, 17 marzo 2018) (Mt 11,25) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180317_omelia-sangiovannirotondo.html
+- Visita Pastorale a San Giovanni Rotondo: Concelebrazione Eucaristica (Sagrato della Chiesa di San Pio da Pietrelcina, 17 marzo 2018) (Mt 11,26) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180317_omelia-sangiovannirotondo.html
+- Visita Pastorale a San Giovanni Rotondo: Concelebrazione Eucaristica (Sagrato della Chiesa di San Pio da Pietrelcina, 17 marzo 2018) (Mt 11,28) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180317_omelia-sangiovannirotondo.html
+- Santa Messa e benedizione dei Palli per i nuovi Arcivescovi Metropoliti nella Solennità dei Santi Apostoli Pietro e Paolo (29 giugno 2018) (Mt 11,3) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180629_omelia-pallio.html
+- Santa Messa e benedizione dei Palli per i nuovi Arcivescovi Metropoliti nella Solennità dei Santi Apostoli Pietro e Paolo (29 giugno 2018) (Mt 11,3) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180629_omelia-pallio.html
+- Santa Messa per i Migranti (6 luglio 2018) (Mt 11,28) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180706_omelia-migranti.html
+- Santa Messa in suffragio dei Cardinali e Vescovi defunti nel corso dell'anno (4 novembre 2019) (Mt 11,28) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20191104_omelia-suffragio-defunti.html
+- Santa Messa per la Comunità Filippina a Roma (15 dicembre 2019) (Mt 11,5) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20191215_omelia-comunitacattolica-filippina.html
+- Viaggio Apostolico a Cipro e in Grecia: Santa Messa presso il “GSP Stadium” a Nicosia (3 dicembre 2021) (Mt 11,28) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/20211203-cipro-messa.html
+- Viaggio Apostolico in Canada: Partecipazione al “Lac Ste. Anne Pilgrimage” e Liturgia della Parola presso il "Lac Ste. Anne" (26 luglio 2022) (Mt 11,28) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220726-omelia-lacsteanne-canada.html
+- Santa Messa con i nuovi Cardinali e il Collegio Cardinalizio - Apertura dell’Assemblea generale ordinaria del Sinodo dei Vescovi (4 ottobre 2023) (Mt 11,2-24) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20231004-omelia-nuovi-cardinali.html

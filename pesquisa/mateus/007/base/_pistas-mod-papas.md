@@ -1,0 +1,64 @@
+# Pistas (mod-papas)
+
+- 18 marzo 1987 (Mt 7, 21), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870318.html
+- Salvifici Doloris (11 de fevereiro de 1984) (Matth. 7, 13-14 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Mt 7, 2), só cita — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Fratelli tutti (3 de outubro de 2020) (Mt 7, 12), só cita — https://www.vatican.va/content/francesco/pt/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html
+- Gaudium et spes (Mt. 7, 21 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 7, 1-2 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 7, 21 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 7, 1-2 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 7, 21 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 7, 1-2 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 7, 21 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 7, 1-2 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 7, 21 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 7, 21 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 7, 1-2 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 7, 21 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 7, 1-2 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 7, 21 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 7, 21 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Mt 7,2), só cita — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Gaudium et spes (Mt 7,1-2 [nota]), só cita — cache/2corintios/modernos5/vat/gs.html
+- Gaudium et spes (Mt 7,21 [nota]), só cita — cache/2corintios/modernos5/vat/gs.html
+- Gaudium et spes (Mt. 7, 1-2 [nota]), só cita — cache/2corintios/modernos5/vat/gsla.html
+- Gaudium et spes (Mt. 7, 21 [nota]), só cita — cache/2corintios/modernos5/vat/gsla.html
+- Redemptoris Missio (7 dicembre 1990) (Mt 7,21), só cita — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Salvifici Doloris (11 febbraio 1984) (Matth. 7, 13-14 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- Quaresima 2022: «Non stanchiamoci di fare il bene; se infatti non desistiamo a suo tempo mieteremo. Poiché dunque ne abbiamo l’occasione, operiamo il bene verso tutti» (Gal 6,9-10a) (Mt 7,16), só cita — https://www.vatican.va/content/francesco/it/messages/lent/documents/20211111-messaggio-quaresima2022.html
+- Quaresima 2000 (Mt 7, 11), só cita — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_20000127_lent-2000.html
+- Viaggio Apostolico a Sarajevo: Santa Messa nello Stadio Koševo (6 giugno 2015) (Mt 7,12), só cita — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150606_omelia-sarajevo.html
+- Udienza Generale del 4 novembre 2015: La Famiglia - 31. Rimetti i debiti (Mt 7,21-23), só cita — https://www.vatican.va/content/francesco/it/audiences/2015/documents/papa-francesco_20151104_udienza-generale.html
+- Visita Pastorale a Genova: Concelebrazione Eucaristica (Piazzale Kennedy, 27 maggio 2017) (Mt 7,7), só cita — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170527_omelia-visitapastorale-genova.html
+- Udienza Generale del 9 settembre 2020 - Catechesi “Guarire il mondo”: 6. Amore e bene comune (Mt 7,21-27), só cita — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200909_udienza-generale.html
+- Udienza Generale del 26 maggio 2021: Catechesi sulla preghiera - 35. La certezza di essere ascoltati (Mt 7,10), só cita — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20210526_udienza-generale.html
+- Udienza Generale del 2 giugno 2021: Catechesi sulla preghiera - 36. Gesù modello e anima di ogni preghiera (Mt 7,7), só cita — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20210602_udienza-generale.html
+- Basilica di San Giovanni in Laterano: Santa Messa (9 novembre 2025) (Mt 7,24-27), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20251109-dedicazione-basilica-lateranense.html
+- Viaggio Apostolico in Algeria: Santa Messa nella Basilica di Sant’Agostino (Annaba, 14 aprile 2026) (Mt 7,12), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260414-algeria-messa-annaba.html
+- Ecclesiam Suam (6 agosto 1964) (Mt 7,13 [nota]), só cita — http://www.vatican.va/content/paul-vi/it/encyclicals/documents/hf_p-vi_enc_06081964_ecclesiam.html
+- Ecclesiam Suam (6 agosto 1964) (Mt 7,6 [nota]), só cita — http://www.vatican.va/content/paul-vi/it/encyclicals/documents/hf_p-vi_enc_06081964_ecclesiam.html
+- 14 ottobre 1987 (Mt 7, 29) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871014.html
+- 16 novembre 1988 (Mt 7, 11) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881116.html
+- 25 ottobre 1989 (Mt 7, 29) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19891025.html
+- 21 novembre 1990 (Mt 7, 11) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19901121.html
+- Evangelium Vitae (25 de março de 1995) (Mt 7, 12) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Mt 7, 1) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Mt 7, 24-27) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Mt 7, 5) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Mt 7, 1) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- Gaudium et spes (Mt. 7, 21 [nota]) — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 7, 1-2 [nota]) — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mt. 7, 21 [nota]) — cache/levitico/modernos/papas/vat2-gs.html
+- 16 febbraio 1994 (Mt 7, 13) — http://www.vatican.va/content/john-paul-ii/it/audiences/1994/documents/hf_jp-ii_aud_19940216.html
+- 16 febbraio 1994 (Mt 7, 14) — http://www.vatican.va/content/john-paul-ii/it/audiences/1994/documents/hf_jp-ii_aud_19940216.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Mt 7,1) — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Udienza Generale del 18 settembre 2019 - Catechesi sugli Atti degli Apostoli: 8. «Non vi accada di trovarvi addirittura a combattere contro Dio!» (At 5,39). I criteri di discernimento proposti dal saggio Gamaliele (Mt 7,16) — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190918_udienza-generale.html
+- Udienza Generale del 25 novembre 2020 - Catechesi sulla preghiera: 16. La preghiera della Chiesa nascente (Mt 7,24-27) — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20201125_udienza-generale.html
+- Udienza Generale del 9 dicembre 2020: Catechesi sulla preghiera - 18. La preghiera di domanda (Mt 7, 7) — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20201209_udienza-generale.html
+- Udienza Generale del 15 dicembre 2021 - Catechesi su San Giuseppe: 4. San Giuseppe uomo del silenzio (Mt 7,21) — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20211215_udienza-generale.html
+- Udienza Generale del 20 marzo 2024 - Catechesi. I vizi e le virtù. 12. La prudenza (Mt 7,24-27) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20240320-udienza-generale.html
+- Udienza Generale del 23 ottobre 2024 - Ciclo di Catechesi. Lo Spirito e la Sposa. Lo Spirito Santo guida il popolo di Dio incontro a Gesù nostra speranza. 10. “Lo Spirito dono di Dio”. Lo Spirito Santo e il sacramento del matrimonio (Mt 7,24-27) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20241023-udienza-generale.html
+- Viaggio Apostolico - Kenya: Santa Messa nel Campus dell’Università di Nairobi (26 novembre 2015) (Mt 7,24-27) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20151126_kenya-omelia-nairobi.html
+- Santa Messa con il Rito della Canonizzazione (15 ottobre 2017) (Mt 7,21) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20171015_omelia-ritodicanonizzazione.html
+- Santa Messa del Crisma (18 aprile 2019) (Mt 7,28-29) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190418_omelia-crisma.html

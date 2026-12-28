@@ -1,0 +1,22 @@
+# Pistas (mod-santos)
+
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 1: «Matt.,xx, 11» — https://archive.org/details/oeuvresdesaintfr01fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 10: «Matt.,xx» — https://archive.org/details/oeuvresdesaintfr10fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 18: «Matt, 20» — https://archive.org/details/oeuvresdesaintfr18fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 5: «Matt., XX, 22» — https://archive.org/details/oeuvresdesaintfr05fran
+- São Francisco de Sales (1567–1622): mais 11 trecho(s) sobre Mt 20 fora do teto.
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 2: «Matth., xx» — https://archive.org/details/uvresoratoiresd02boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 3: «Matth., xx, 16» — https://archive.org/details/uvresoratoiresd03boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 3: «Matth., XX. 28» — https://archive.org/details/uvresoratoiresd03boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 4: «Matth , xx» — https://archive.org/details/uvresoratoiresd04boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo): mais 4 trecho(s) sobre Mt 20 fora do teto.
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Matth. xx» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Matth. XX, 8» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Matth. xx» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Matth. xx» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621): mais 6 trecho(s) sobre Mt 20 fora do teto.
+- São John Henry Newman (1801–1890), parochial volume6 sermon22: «Matt. xx. 26» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), parochial volume7 sermon5: «Matt. xx. 27» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), parochial volume4 sermon18: «Matt. xx. 26» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), parochial volume8 sermon2: «Matt. xx. 6» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890): mais 5 trecho(s) sobre Mt 20 fora do teto.

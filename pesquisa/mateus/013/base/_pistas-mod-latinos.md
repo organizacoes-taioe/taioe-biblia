@@ -1,0 +1,34 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Epistolae, col. 0267 (cc 7300): «Matth. XIII, 43 (nota de Migne)» (v. 43)
+- Augustinus Hipponensis, De Genesi ad litteram, col. 0442 (cc 7302): «Matth. XIII, 28» (v. 28)
+- Augustinus Hipponensis, De fide et operibus, col. 0220 (cc 7403): «Matth. XIII, 25» (v. 25)
+- Santo Agostinho (354–430): mais 47 lugar(es) que citam ou tratam Mt 13, fora do teto.
+- Ambrosius Mediolanensis, Hexaemeron, col. 0173D (cc 6958): «Matth., XIII, 24» (v. 24)
+- Ambrosius Mediolanensis, Hexaemeron, col. 0211D (cc 6958): «Matt. XIII, 47» (v. 47)
+- Ambrosius Mediolanensis, De Abraham, col. 0479C (cc 6947): «Matth. XIII, 32 (nota de Migne)» (v. 32)
+- Santo Ambrósio (c. 340–397): mais 9 lugar(es) que citam ou tratam Mt 13, fora do teto.
+- Hieronymus Stridonensis, De virginitate B. Mariae, col. 0200A (cc 7155): «Matth. XIII, 55» (v. 55)
+- Hieronymus Stridonensis, Epistolae, col. 0625 (cc 7132): «Matth. 13 (nota de Migne)» (v. 15)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0209B (cc 7170): «Matth. XIII (nota de Migne)» (v. 49)
+- São Jerônimo (c. 347–420), fora do comentário: mais 47 lugar(es) que citam ou tratam Mt 13, fora do teto.
+- Gregorius I, Homiliae in Ezechielem, col. 0882D (cc 21412): «Matth. XIII, 24» (v. 24)
+- Gregorius I, Moralia II, col. 0695C (cc 8054): «Matth. XIII, 47 (nota de Migne)» (v. 47)
+- Gregorius I, Commentarii in librum I Regum, col. 0071D (cc 21352): «Matth. XIII, 16» (v. 16)
+- São Gregório Magno (c. 540–604): mais 27 lugar(es) que citam ou tratam Mt 13, fora do teto.
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0730B (cc 21445): «Matth. XIII, 45 (nota de Migne)» (v. 45)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0718C (cc 21445): «Matth. XIII, 17» (v. 17)
+- Cyprianus Carthaginensis, De opere et eleemosynis, col. 0608A (cc 124): «Matth. XIII, 45» (v. 45)
+- São Cipriano de Cartago (m. 258): mais 2 lugar(es) que citam ou tratam Mt 13, fora do teto.
+- Tertullianus, De praescriptionibus adversus haereticos, col. 0044A (cc 73): «Matt., XIII, 37» (v. 37)
+- Tertullianus, De fuga in persecutione, col. 0113C (cc 70): «Matth. XIII, 12» (v. 12)
+- Tertullianus, Adversus Marcionem, col. 0286B (cc 63): «Matth., XIII, 12 (nota de Migne)» (v. 12)
+- Tertuliano (c. 160–c. 225): mais 1 lugar(es) que citam ou tratam Mt 13, fora do teto.
+- Bernardus Claraevallensis, In psalmum Qui habitat, col. 0194D (cc 11246): «Matth. XIII, 44 (nota de Migne)» (v. 44)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0712A (cc 11257): «Matth. XIII, 43» (v. 43)
+- Bernardus Claraevallensis, De diligendo Deo, col. 0999B (cc 11196): «Matth. XIII, 47» (v. 47)
+- São Bernardo de Claraval (1090–1153): mais 10 lugar(es) que citam ou tratam Mt 13, fora do teto.
+- Beda, Allegorica expositio in Cantica canticorum, col. 1214C (cc 8455): «Matth. XIII» (v. 44)
+- Gaudentius Brixiensis, Sermones, col. 0848B (cc 7088): «Matth. XIII (nota de Migne)» (v. 17)
+- Eucherius Lugdunensis, Formulae spiritalis intelligentiae, col. 0764A (cc 7549): «Matth. XIII, 46 (nota de Migne)» (v. 46)
+- Outros Padres latinos (vários): mais 59 lugar(es) que citam ou tratam Mt 13, fora do teto.

@@ -1,0 +1,27 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, De civitate Dei, col. 0608 (cc 21364): «Matth. I, 23 (nota de Migne)» (v. 23)
+- Augustinus Hipponensis, Epistolae, col. 0706 (cc 7300): «Matth. I, 20 (nota de Migne)» (v. 20)
+- Augustinus Hipponensis, Contra Faustum Manichaeum, col. 0489 (cc 7432): «Matth. I, 25 (nota de Migne)» (v. 25)
+- Santo Agostinho (354–430): mais 25 lugar(es) que citam ou tratam Mt 1, fora do teto.
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1269A (cc 6966): «Matth. I, 21» (v. 21)
+- Ambrosius Mediolanensis, De Spiritu Sancto, col. 0750C (cc 6967): «Matth. I, 20» (v. 20)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 0954D (cc 6956): «Matth. I, 23 (nota de Migne)» (v. 23)
+- Santo Ambrósio (c. 340–397): mais 13 lugar(es) que citam ou tratam Mt 1, fora do teto.
+- Hieronymus Stridonensis, De virginitate B. Mariae, col. 0185A (cc 7155): «Matth. I, 18» (v. 18)
+- Hieronymus Stridonensis, De virginitate B. Mariae, col. 0188B (cc 7155): «Matth. I, 24» (v. 24)
+- Hieronymus Stridonensis, De virginitate B. Mariae, col. 0190C (cc 7155): «Matth. I, 20» (v. 20)
+- São Jerônimo (c. 347–420), fora do comentário: mais 17 lugar(es) que citam ou tratam Mt 1, fora do teto.
+- Gregorius I, Moralia II, col. 0497A (cc 8054): «Matth. I, 20 (nota de Migne)» (v. 20)
+- Gregorius I, Homiliae in Ezechielem, col. 0790A (cc 21412): «Matth. I, 20 (nota de Migne)» (v. 20)
+- Gregorius I, Commentarii in librum I Regum, col. 0026B (cc 21352): «Matth. I, 1 (nota de Migne)» (v. 1)
+- São Gregório Magno (c. 540–604): mais 4 lugar(es) que citam ou tratam Mt 1, fora do teto.
+- Tertullianus, De carne Christi, col. 0785B (cc 67): «Matth., I» (v. 20)
+- Bernardus Claraevallensis, In Epiphania Domini, col. 0143C (cc 11219): «Matth. I, 21 (nota de Migne)» (v. 21)
+- Bernardus Claraevallensis, De laudibus Virginis Matris, col. 0076C (cc 11211): «Matth. I, 21» (v. 21)
+- Bernardus Claraevallensis, Dominica infra octavam assumptionis B. V. Mariae, col. 0434D (cc 11215): «Matth. I, 20» (v. 20)
+- São Bernardo de Claraval (1090–1153): mais 9 lugar(es) que citam ou tratam Mt 1, fora do teto.
+- Fulgentius Ruspensis, De remissione peccatorum, col. 0530C (cc 7807): «Matth. I, 18» (v. 18)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0323C (cc 21450): «Matth. I, 21 (nota de Migne)» (v. 21)
+- Gaudentius Brixiensis, Sermones, col. 0922C (cc 7088): «Matth. I» (v. 21)
+- Outros Padres latinos (vários): mais 20 lugar(es) que citam ou tratam Mt 1, fora do teto.

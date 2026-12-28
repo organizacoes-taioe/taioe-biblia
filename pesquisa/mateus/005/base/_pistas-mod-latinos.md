@@ -1,0 +1,34 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Contra Faustum Manichaeum, col. 0363 (cc 7432): «Matth. V, 39 (nota de Migne)» (v. 39)
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0895 (cc 7329): «Matth. V, 44 (nota de Migne)» (v. 44)
+- Augustinus Hipponensis, Sermones dubii, col. 1695 (cc 21440): «Matth. V, 44 (nota de Migne)» (v. 44)
+- Santo Agostinho (354–430): mais 153 lugar(es) que citam ou tratam Mt 5, fora do teto.
+- Ambrosius Mediolanensis, De officiis ministrorum, col. 0041A (cc 6974): «Matth. V, 3» (v. 3)
+- Ambrosius Mediolanensis, Epistolarum classis II, col. 1255C (cc 6979): «Matth. V, 30» (v. 30)
+- Ambrosius Mediolanensis, De fuga saeculi, col. 0580B (cc 6954): «Matth. V, 28» (v. 28)
+- Santo Ambrósio (c. 340–397): mais 54 lugar(es) que citam ou tratam Mt 5, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0655B (cc 7170): «Matth. V, 16 (nota de Migne)» (v. 16)
+- Hieronymus Stridonensis, Epistolae, col. 0689 (cc 7132): «Matth. 5» (v. 28)
+- Hieronymus Stridonensis, Dialogus contra Pelagianos, col. 0526C (cc 7158): «Matth. V, 28» (v. 28)
+- São Jerônimo (c. 347–420), fora do comentário: mais 111 lugar(es) que citam ou tratam Mt 5, fora do teto.
+- Gregorius I, Regula pastoralis, col. 0090A (cc 21435): «Matth. V, 28» (v. 28)
+- Gregorius I, Homiliae in Ezechielem, col. 0858B (cc 21412): «Matth. V, 23 (nota de Migne)» (v. 23)
+- Gregorius I, Epistolae, col. 0857C (cc 8064): «Matth. V, 23 (nota de Migne)» (v. 23)
+- São Gregório Magno (c. 540–604): mais 59 lugar(es) que citam ou tratam Mt 5, fora do teto.
+- Cyprianus Carthaginensis, De bono patientiae, col. 0625B (cc 118): «Matth. V, 43» (v. 43)
+- Cyprianus Carthaginensis, De zelo et livore, col. 0648B (cc 128): «Matth. V, 43 (nota de Migne)» (v. 43)
+- Cyprianus Carthaginensis, Epistolae 2, col. 0385B (cc 130): «Matth. V, 19 (nota de Migne)» (v. 19)
+- São Cipriano de Cartago (m. 258): mais 15 lugar(es) que citam ou tratam Mt 5, fora do teto.
+- Tertullianus, De patientia, col. 1260A (cc 48): «Matth., V, 44 (nota de Migne)» (v. 44)
+- Tertullianus, De resurrectione carnis, col. 0852B (cc 75): «Matth. V (nota de Migne)» (v. 10)
+- Tertullianus, De cultu feminarum, col. 1331B (cc 45): «Matth., V, 14 (nota de Migne)» (v. 14)
+- Tertuliano (c. 160–c. 225): mais 31 lugar(es) que citam ou tratam Mt 5, fora do teto.
+- Bernardus Claraevallensis, In dedicatione ecclesiae, col. 0523B (cc 11229): «Matth. V, 25 (nota de Migne)» (v. 25)
+- Bernardus Claraevallensis, In festo omnium sanctorum, col. 0474A (cc 11236): «Matth. v, 6» (v. 6)
+- Bernardus Claraevallensis, De baptismo, col. 1037B (cc 11192): «Matth. V. 28 (nota de Migne)» (v. 28)
+- São Bernardo de Claraval (1090–1153): mais 67 lugar(es) que citam ou tratam Mt 5, fora do teto.
+- Beda, Allegorica expositio in Samuelem, col. 0609C (cc 8459): «Matth. V (nota de Migne)» (v. 8)
+- Beda, De tabernaculo et vestibus sacerdotum, col. 0462D (cc 8463): «Matth. V» (v. 15)
+- Hilarius Pictaviensis, Fragmenta ex opere historico, col. 0629C (cc 6874): «Matth. V, 10» (v. 10)
+- Outros Padres latinos (vários): mais 196 lugar(es) que citam ou tratam Mt 5, fora do teto.
