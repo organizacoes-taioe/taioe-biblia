@@ -4,164 +4,175 @@
  "estado": "em revisão",
  "atualizado": "2026-12-28",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "Casa de oração para todos os povos",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "As sentinelas cegas",
-   "de": 9
-  }
+  {"id": "1", "titulo": "Casa de oração para todos os povos", "de": 1},
+  {"id": "2", "titulo": "As sentinelas cegas", "de": 9}
  ],
  "texto": [
-  {
-   "s": "Casa de oração para todos os povos"
-  },
-  {
-   "v": 1,
-   "l": [
-    "Assim diz o Senhor:",
-    "Observai o direito e praticai a justiça,",
-    "pois a minha salvação está para chegar,",
-    "e a minha justiça, para se revelar."
-   ]
-  },
-  {
-   "v": 2,
-   "l": [
-    "Feliz o homem que assim procede,",
-    "o filho do homem que nisso persevera,",
-    "que guarda o sábado sem o profanar",
-    "e guarda a sua mão de fazer qualquer mal."
-   ]
-  },
-  {
-   "v": 3,
-   "l": [
-    "Que o estrangeiro que se uniu ao Senhor não diga:",
-    "O Senhor certamente me separará do seu povo.",
-    "E que o eunuco não diga:",
-    "Eis que sou uma árvore seca."
-   ],
-   "np": 1
-  },
-  {
-   "v": 4,
-   "l": [
-    "Pois assim diz o Senhor aos eunucos",
-    "que guardam os meus sábados,",
-    "que escolhem o que me agrada",
-    "e se mantêm firmes na minha aliança:"
-   ],
-   "np": 1
-  },
-  {
-   "v": 5,
-   "l": [
-    "Eu lhes darei, na minha casa",
-    "e dentro das minhas muralhas,",
-    "um monumento e um nome",
-    "melhor do que filhos e filhas;",
-    "eu lhes darei um nome eterno,",
-    "que não será apagado."
-   ]
-  },
-  {
-   "v": 6,
-   "l": [
-    "E os estrangeiros que se unem ao Senhor",
-    "para o servir,",
-    "para amar o nome do Senhor",
-    "e ser os seus servos,",
-    "todos os que guardam o sábado sem o profanar",
-    "e se mantêm firmes na minha aliança,"
-   ],
-   "np": 1
-  },
-  {
-   "v": 7,
-   "l": [
-    "eu os conduzirei ao meu monte santo",
-    "e os alegrarei na minha casa de oração;",
-    "os seus holocaustos e os seus sacrifícios",
-    "serão aceitos sobre o meu altar,",
-    "pois a minha casa será chamada",
-    "casa de oração para todos os povos."
-   ]
-  },
-  {
-   "v": 8,
-   "l": [
-    "Oráculo do Senhor Deus, que reúne os dispersos de Israel:",
-    "Ainda reunirei outros a ele,",
-    "além dos que já foram reunidos."
-   ],
-   "np": 1
-  },
-  {
-   "s": "As sentinelas cegas"
-  },
-  {
-   "v": 9,
-   "l": [
-    "Vós todos, animais do campo, vinde devorar,",
-    "vós todos, animais da floresta!"
-   ]
-  },
-  {
-   "v": 10,
-   "l": [
-    "As suas sentinelas são cegas, nada sabem;",
-    "são todos cães mudos, que não sabem latir;",
-    "sonham, deitados, gostam de dormir;"
-   ],
-   "np": 1
-  },
-  {
-   "v": 11,
-   "l": [
-    "são cães vorazes, que nunca se saciam;",
-    "são pastores que não entendem nada;",
-    "cada um segue o seu próprio caminho,",
-    "cada um busca o seu lucro,",
-    "do primeiro ao último."
-   ]
-  },
-  {
-   "v": 12,
-   "l": [
-    "Vinde, vou buscar vinho,",
-    "embriaguemo-nos de bebida;",
-    "amanhã será como hoje,",
-    "e ainda muito melhor!"
-   ],
-   "np": 1
-  }
+  {"s": "Casa de oração para todos os povos"},
+  {"v": 1, "l": ["Assim diz o Senhor:", "Observai o direito e praticai a justiça,", "pois a minha salvação está para chegar,", "e a minha justiça, para se revelar."]},
+  {"v": 2, "l": ["Feliz o homem que assim procede,", "o filho do homem que nisso persevera,", "que guarda o sábado sem o profanar", "e guarda a sua mão de fazer qualquer mal."]},
+  {"v": 3, "l": ["Que o estrangeiro que se uniu ao Senhor não diga:", "O Senhor certamente me separará do seu povo.", "E que o eunuco não diga:", "Eis que sou uma árvore seca."], "np": 1},
+  {"v": 4, "l": ["Pois assim diz o Senhor aos eunucos", "que guardam os meus sábados,", "que escolhem o que me agrada", "e se mantêm firmes na minha aliança:"], "np": 1},
+  {"v": 5, "l": ["Eu lhes darei, na minha casa", "e dentro das minhas muralhas,", "um monumento e um nome", "melhor do que filhos e filhas;", "eu lhes darei um nome eterno,", "que não será apagado."]},
+  {"v": 6, "l": ["E os estrangeiros que se unem ao Senhor", "para o servir,", "para amar o nome do Senhor", "e ser os seus servos,", "todos os que guardam o sábado sem o profanar", "e se mantêm firmes na minha aliança,"], "np": 1},
+  {"v": 7, "l": ["eu os conduzirei ao meu monte santo", "e os alegrarei na minha casa de oração;", "os seus holocaustos e os seus sacrifícios", "serão aceitos sobre o meu altar,", "pois a minha casa será chamada", "casa de oração para todos os povos."]},
+  {"v": 8, "l": ["Oráculo do Senhor Deus, que reúne os dispersos de Israel:", "Ainda reunirei outros a ele,", "além dos que já foram reunidos."], "np": 1},
+  {"s": "As sentinelas cegas"},
+  {"v": 9, "l": ["Vós todos, animais do campo, vinde devorar,", "vós todos, animais da floresta!"]},
+  {"v": 10, "l": ["As suas sentinelas são cegas, nada sabem;", "são todos cães mudos, que não sabem latir;", "sonham, deitados, gostam de dormir;"], "np": 1},
+  {"v": 11, "l": ["são cães vorazes, que nunca se saciam;", "são pastores que não entendem nada;", "cada um segue o seu próprio caminho,", "cada um busca o seu lucro,", "do primeiro ao último."]},
+  {"v": 12, "l": ["Vinde, vou buscar vinho,", "embriaguemo-nos de bebida;", "amanhã será como hoje,", "e ainda muito melhor!"], "np": 1}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "apos": "Observai o direito",
-   "texto": "Começa aqui a última parte do livro (capítulos 56 a 66), que fala ao povo já de volta do exílio.",
-   "origem": "projeto antigo, revista"
-  },
-  {
-   "id": "n02",
-   "v": 3,
-   "apos": "eunuco",
-   "texto": "A Lei deixava os eunucos fora da assembleia do Senhor (Dt 23,2).",
-   "origem": "projeto antigo, revista"
-  },
-  {
-   "id": "n03",
-   "v": 7,
-   "apos": "casa de oração para todos os povos",
-   "texto": "Jesus repete estas palavras ao expulsar os vendedores do Templo (Mc 11,17).",
-   "origem": "projeto antigo, revista"
-  }
+  {"id": "n01", "v": 1, "apos": "Observai o direito", "texto": "Começa aqui a última parte do livro (capítulos 56 a 66), que fala ao povo já de volta do exílio.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 3, "apos": "eunuco", "texto": "A Lei deixava os eunucos fora da assembleia do Senhor (Dt 23,2).", "origem": "projeto antigo, revista"},
+  {"id": "n03", "v": 7, "apos": "casa de oração para todos os povos", "texto": "Jesus repete estas palavras ao expulsar os vendedores do Templo (Mc 11,17).", "origem": "projeto antigo, revista"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "salvacao-perto",
+     "titulo": "«A minha salvação está para chegar»: preparar-se para a vinda do Salvador",
+     "versiculos": [1],
+     "itens": [
+      {"id": "jeronimo-isaias-56-1-preparar-a-vinda", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 56,1 (PL 24)", "texto": "Terminada a profecia sobre os povos, que à chegada da Palavra de Deus hão de mudar-se de moita e urtiga em cipreste e murta, Isaías fala aos ouvintes daquele tempo, para que façam tudo o que é reto e se preparem para a vinda do Salvador, porque ele mesmo é a justiça e a misericórdia de Deus.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Gentium vaticinio terminato, quae in adventu sermonis Dei de saliuncula et urtica in cyparissum myrtumque mutandae sunt, loquitur Isaias ad illius temporis auditores, ut faciant cuncta, quae recta sunt, et parent se adventui Salvatoris, quia ipse est justitia et misericordia Dei."},
+      {"id": "lapide-isaias-56-1-como-joao-batista", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário sobre Isaías (Commentaria in Isaiam prophetam)", "passagem": "sobre Is 56,1 (ed. Vivès, Paris)", "texto": "Agora o Profeta, à maneira de João Batista, vai adiante dele e adverte todos os que então viverem a que se preparem para a sua chegada e salvação, já próximas, guardando o juízo, isto é, praticando a justiça, ou o que é reto e justo em todas as coisas. Daqui tomou o seu sermão São João Batista, dizendo: «Fazei penitência, pois está próximo o Reino dos Céus».", "link": "https://archive.org/details/commentariainscr11lapi", "original": "nunc Propheta, instar Joannis Baptiste, eum præcurrit, omnesque tum victuros admonet , ut ad ejus jam vicini adventum et salutem se comparent, custodiendo judicium, hoc est faciendo justitiam, sive id quod æquum et justum est in omni re. Unde hinc suam concionem sumpsit S. Joannes Baptista dicens : « Pœnitentiam agite : appropinquavit enim regnum cœlorum."}
+     ]
+    },
+    {
+     "id": "guardar-o-sabado",
+     "titulo": "Guardar o sábado: descansar em Deus e repousar do mal",
+     "versiculos": [2],
+     "itens": [
+      {"id": "jeronimo-isaias-56-2-sabado-nao-e-dormir", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 56,2 (PL 24)", "texto": "Qual é o sábado que ele mandou observar, o verso seguinte mostra: guardando as suas mãos, para não fazer mal algum. Pois de nada aproveita ficar sentado no sábado, ou dormir e entregar-se aos banquetes; mas sim que, fazendo o bem, descanse dos males, tenha um sábado, isto é, um repouso contínuo da iniquidade, faça somente o que pertence à salvação da alma e não se mova para nenhuma obra servil.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Quod sit autem sabbatum, quod praecepit observandum, sequens versus ostendit: Custodiens manus suas, ne faciat omne malum. Neque enim prodest sedere in sabbato, sive dormire, et epulis inhiare. Sed si bona faciens, quiescat in malis, et juge iniquitatis habeat sabbatum, id est, otium, eaque tantum faciat, quae ad animae salutem pertinent, et ad omne opus servile non moveat."},
+      {"id": "tomas-isaias-56-2-sabado-moral-e-dia-do-senhor", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Exposição sobre Isaías (Expositio super Isaiam ad litteram)", "passagem": "sobre Is 56,2 (Leonina, t. 28 (texto do Corpus Thomisticum))", "texto": "A observância do sábado era moral quanto a isto: que o repouso se pusesse em Deus, e que às vezes se deixassem as outras coisas para atender às divinas; mas era cerimonial quanto à determinação do tempo. O dia que lhes foi fixado era o sétimo, por causa da obra da criação, antes da qual nenhuma mais digna havia precedido. Para nós é o primeiro dia, ou oitavo, por causa do mistério da ressurreição, pelo qual a natureza criada é restaurada em melhor estado.", "link": "https://www.corpusthomisticum.org/cis50.html", "original": "sabbati namque observatio erat moralis quantum ad hoc quod quies in Deo ponetur, et quod aliquando divinis rebus vacetur ab aliis abstinendo; sed caeremonialis quantum ad temporis determinationem. Fuit autem determinatus eis dies septimus, propter opus creationis, quo adhuc nullum dignius praecesserat. Nobis dies primus, sive octavus, propter mysterium resurrectionis, quo natura condita in melius reparatur."}
+     ]
+    },
+    {
+     "id": "arvore-seca",
+     "titulo": "O estrangeiro e o eunuco: Deus procura a virtude, e não a estirpe",
+     "versiculos": [3, 4, 5],
+     "itens": [
+      {"id": "teodoreto-isaias-56-3-virtude-e-nao-estirpe", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 56,3 (ed. A. Möhle (1932); SC 276, 295, 315)", "texto": "O Deus do universo ensina que procura a virtude, e não a estirpe.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "διδάσκει ὁ τῶν ὅλων θεὸς ὡς ἀρετὴν ἀλλ' οὐ γένος ζητεῖ."},
+      {"id": "lapide-isaias-56-5-dos-eunucos-aos-virgens", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário sobre Isaías (Commentaria in Isaiam prophetam)", "passagem": "sobre Is 56,3-5 (ed. Vivès, Paris)", "texto": "Segundo o seu costume, o Profeta se eleva dos eunucos segundo a natureza aos espirituais, isto é, aos celibatários, continentes e virgens. A estes, portanto, se viverem santamente, se guardarem a aliança e os votos, se guardarem o sábado, isto é, o culto do Senhor, Deus promete dar um nome melhor do que aquele que poderiam ter por filhos e filhas, se os tivessem gerado.", "link": "https://archive.org/details/commentariainscr11lapi", "original": "Suo ergo more Propheta assurgit a naturalibus eunuchis ad spiritales, id est cœlibes, continentes et virgines. Hisce ergo, si sancte vixerint, si fœdus et vota servarint, si sabbatum; id est cultum Domini, custodierint, promitti Deus se daturum nomen melius, quam habere possent a filiis et filiabus, si eos generassent."}
+     ]
+    },
+    {
+     "id": "melhor-do-que-filhos",
+     "titulo": "«Um nome melhor do que filhos e filhas»: a virgindade consagrada",
+     "versiculos": [4, 5],
+     "itens": [
+      {"id": "agostinho-santa-virgindade-24-is56-5-cegueira-carnal", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "A santa virgindade (De sancta virginitate)", "passagem": "24-25 (PL 40, 409)", "texto": "Depois de dizer sobre os eunucos: «Eu lhes darei na minha casa e dentro das minhas muralhas um lugar de renome, muito melhor do que o de filhos e filhas», para que ninguém, demasiado carnal, julgasse que nestas palavras se devia esperar algo temporal, logo acrescentou: «Eu lhes darei um nome eterno, que jamais faltará.»", "link": "https://mlat.uzh.ch/browser/cps_2.AugHip.DeSaVi", "original": "Cum enim dixisset de spadonibus, Dabo eis in domo mea et in muro meo locum nominatum, meliorem multo quam filiorum atque filiarum; ne quis nimium carnalis existimaret aliquid in his verbis temporale sperandum, continuo subjecit, Nomen aeternum dabo eis, nec unquam deerit"},
+      {"id": "gregorio-regra-pastoral-is56-4-5-castos-nome-melhor", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Regra pastoral (Regula pastoralis)", "passagem": "III, 28 (PL 77, 106)", "texto": "Os eunucos são os que, reprimidos os movimentos da carne, cortam em si o apego à obra má. E o lugar que têm junto do Pai se mostra nisto: na casa do Pai, isto é, na morada eterna, são preferidos até aos filhos.", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.RegPas", "original": "Eunuchi quippe sunt, qui compressis motibus carnis, affectum in se pravi operis abscidunt. Quo autem apud Patrem loco habeantur, ostenditur; quia in domo Patris videlicet aeterna mansione etiam filiis praeferuntur."},
+      {"id": "jeronimo-isaias-56-5-joao-o-eunuco-amado", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 56,4-5 (PL 24)", "texto": "As histórias eclesiásticas contam que um eunuco assim, a quem Jesus amou muitíssimo, foi o evangelista João, que se reclinou sobre o peito de Jesus; […] que, mergulhando nos segredos do nascimento divino, ousou dizer o que todos os séculos ignoravam: «No princípio era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus. Ele estava no princípio com Deus.»", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Talem fuisse eunuchum, quem Jesus amavit plurimum, Evangelistam Joannem, Ecclesiasticae tradunt historiae, qui recubuit super pectus Jesu; [...] qui in secreta divinae se nativitatis immergens, ausus est dicere, quod cuncta saecula nesciebant: In principio erat Verbum, et Verbum erat apud Deum, et Deus erat Verbum: hoc erat in principio apud Deum."},
+      {"id": "eusebio-isaias-56-5-eunucos-pelo-reino", "autor": "Eusébio de Cesareia", "sobre": "bispo de Cesareia (c. 263–339), o primeiro historiador da Igreja; escritor eclesiástico, não canonizado", "obra": "Comentário sobre Isaías (Commentarius in Isaiam)", "passagem": "sobre Is 56,3-5 (ed. J. Ziegler, GCS Eusebius IX (1975))", "texto": "Se, segundo o ensinamento do Salvador, «há eunucos que se fizeram eunucos por causa do reino dos céus», é coerente entender com muito mais razão a respeito deles o que foi dito: «Eu lhes darei na minha casa e dentro das minhas muralhas um lugar de renome.»", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Eusebius%20Caesariensis_PG%2019-24/Commentarius%20in%20Isaiam.pdf", "original": "εἰ δὲ καὶ κατὰ τὴν σωτήριον διδασκαλίαν «εἰσὶν εὐνοῦχοι οἵτινες εὐνουχίασαν ἑαυτοὺς διὰ τὴν βασιλείαν τῶν οὐρανῶν», ἀκόλουθον ἂν εἴη καὶ περὶ τούτων ἔτι μᾶλλον νοῆσαι, ὅπως εἴρηται τό· δώσω αὐτοῖς ἐν τῷ οἴκῳ μου καὶ ἐν τῷ τείχει μου τόπον ὀνομαστόν·"}
+     ]
+    },
+    {
+     "id": "nome-eterno",
+     "titulo": "O nome eterno que não será apagado: a glória própria de cada santo",
+     "versiculos": [5],
+     "itens": [
+      {"id": "agostinho-santa-virgindade-25-is56-5-nome-proprio", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "A santa virgindade (De sancta virginitate)", "passagem": "25 (PL 40, 409-410)", "texto": "Este nome eterno, seja qual for, dado aos eunucos de Deus, que certamente significa uma glória própria e excelente, não será comum a muitos, ainda que estabelecidos no mesmo reino e na mesma casa. Talvez por isso se tenha falado de nome: porque distingue dos demais aqueles a quem é dado.", "link": "https://mlat.uzh.ch/browser/cps_2.AugHip.DeSaVi", "original": "Aeternum hoc nomen, quidquid illud est, spadonibus Dei, quod utique gloriam quamdam propriam excellentemque significat, non erit commune cum multis, quamvis in eodem regno et in eadem domo constitutis. Nam ideo fortassis et nomen dictum est, quod eos quibus datur, distinguit a caeteris."},
+      {"id": "teodoreto-isaias-56-5-daniel-e-companheiros", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 56,4-5 (ed. A. Möhle (1932); SC 276, 295, 315)", "texto": "Privados pelos inimigos de se tornarem pais, ficaram mais célebres que os pais de muitos filhos, e a sua glória permanece inextinguível.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "ἀφαιρεθέντες γὰρ ὑπὸ τῶν πολεμίων τὸ γενέσθαι πατέρες, πολυθρύλητοι μᾶλλον ἢ οἱ πολλῶν παίδων πατέρες ἐγένοντο, καὶ ἄσβεστον αὐτῶν διαμένει τὸ κλέος."},
+      {"id": "tomas-isaias-56-5-nome-melhor-dos-santos", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Exposição sobre Isaías (Expositio super Isaiam ad litteram)", "passagem": "nota sobre Is 56,5 (Leonina, t. 28 (texto do Corpus Thomisticum))", "texto": "Os santos têm um nome, primeiro, pela predestinação. Acima, 49: «O Senhor me chamou desde o seio». Segundo, pela adoção divina. 1 João 3: «Vede que amor, ou caridade, Deus Pai nos deu: sermos chamados filhos de Deus, e o somos». Terceiro, pela infusão da graça. Apocalipse 2: «Tens o nome e conservas o meu nome». Quarto, pela renovação da mente.", "link": "https://www.corpusthomisticum.org/cis50.html", "original": "quod sancti habent nomen primo ex praedestinatione. Supra 49: dominus ab utero vocavit me; secundo ex divina adeptione. 1 Joan. 3: videte qualem dilectionem vel caritatem dedit nobis Deus pater, ut filii Dei nominemur et simus. Tertio ex gratiae infusione. Apoc. 2: nomen habes et tenes nomen meum. Quarto ex mentis renovatione."}
+     ]
+    },
+    {
+     "id": "estrangeiros",
+     "titulo": "Os estrangeiros no monte santo: amar o nome do Senhor",
+     "versiculos": [6, 7],
+     "itens": [
+      {"id": "cirilo-alex-isaias-56-6-igreja-monte-santo", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentarius in Isaiam prophetam)", "passagem": "sobre Is 56,6-7 (PG 70, 1248)", "texto": "Pois diz que o monte santo não é outra coisa senão a sua própria Igreja, na qual, entrando, se alegram com os dons que vêm dele, deliciando-se, é claro, e enriquecidos com a esperança dos santos.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20Isaiam.pdf", "original": "Ὄρος γὰρ ἅγιον οὐδὲν ἕτερον εἶναί φησι, πλὴν ὅτι τὴν ἑαυτοῦ Ἐκκλησίαν, εἰς ἢν εἰσελάσαντες κατευφραίνονται τοῖς παρ' αὐτοῦ χαρίσμασιν, ἐντρυφῶντες δηλονότι, καὶ τὴν τῶν ἁγίων πλουτοῦντες ἐλπίδα·"},
+      {"id": "tomas-isaias-56-6-amar-o-nome-sete-razoes", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Exposição sobre Isaías (Expositio super Isaiam ad litteram)", "passagem": "nota sobre Is 56,6 (Leonina, t. 28 (texto do Corpus Thomisticum))", "texto": "Note-se ainda que o nome de Deus deve ser amado, primeiro, porque é grande, para ser temido. Malaquias 1: «Grande é o meu nome entre as nações, diz o Senhor». Segundo, porque é santo, para ser venerado. Lucas 1: «Fez em mim grandes coisas aquele que é poderoso, e santo é o seu nome». Terceiro, porque é doce, para ser meditado. Acima, 26: «O teu nome e a tua lembrança são o desejo da alma». Quarto, porque é abundante em misericórdia. Cântico 1: «Óleo derramado é o teu nome».", "link": "https://www.corpusthomisticum.org/cis50.html", "original": "Item nota, quod nomen Dei est diligendum, primo quia magnum ad timendum. Malach. 1: magnum est nomen meum in gentibus, dicit dominus. Secundo quia sanctum ad venerandum. Lucae 1: fecit mihi magna qui potens est, et sanctum nomen ejus. Tertio quia dulce ad meditandum. Supra 26: nomen tuum et memoriale tuum in desiderio animae. Quarto quia copiosum ad miserendum. Cant. 1: oleum effusum nomen tuum."},
+      {"id": "francisco-epifania-2024-is-56-6-estrangeiros-magos", "autor": "Papa Francisco", "sobre": "papa (1936–2025)", "obra": "Homilia na solenidade da Epifania (6 de janeiro de 2024)", "passagem": "sobre Mt 2,1-12, citando Is 56,6-7 (vatican.va)", "texto": "Eles são imagem dos povos a caminho, à procura de Deus, dos estrangeiros que agora são conduzidos ao monte do Senhor (cf. Is 56,6-7), dos distantes que agora podem ouvir o anúncio da salvação (cf. Is 33,13), de todos os desgarrados que escutam o chamado de uma voz amiga.", "link": "https://www.vatican.va/content/francesco/it/homilies/2024/documents/20240106_omelia-epifania.html", "original": "Essi sono immagine dei popoli in cammino alla ricerca di Dio, degli stranieri che ora sono condotti sul monte del Signore (cfr Is 56,6-7), dei lontani che adesso possono udire l’annuncio della salvezza (cfr Is 33,13), di tutti gli smarriti che sentono il richiamo di una voce amica."}
+     ]
+    },
+    {
+     "id": "sacrificios-aceitos",
+     "titulo": "Os holocaustos aceitos: oferecer-se a si mesmo a Deus",
+     "versiculos": [7],
+     "itens": [
+      {"id": "cirilo-alex-isaias-56-7-oferecem-a-si-mesmos", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentarius in Isaiam prophetam)", "passagem": "sobre Is 56,7 (PG 70, 1248-1249)", "texto": "Outrora os de Israel costumavam oferecer em holocausto carneiros e touros e apresentar sacrifícios. Mas, como eu disse, passada a sombra, os chamados dentre as nações não se aproximam por meio de sangue, mas como que se sacrificam a si mesmos a Deus, morrendo para o mundo e vivendo para a justiça, como está escrito.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20Isaiam.pdf", "original": "Πάλαι μὲν γὰρ κριοὺς καὶ ταύρους ὁλοκαυτοῦν ἔθος ἦν τοῖς ἐξ Ἰσραὴλ, θυσίας τε προσάγειν. Ἐπειδὴ δὲ, ὡς ἔφην, παρελήλακεν ἡ σκιὰ, οὐ τὴν δι' αἱμάτων ποιοῦνται πρόσοδον οἱ ἐξ ἐθνῶν κεκλημένοι, ἀλλ' οἷον ἑαυτοὺς ἱερουργοῦσι τῷ Θεῷ, κόσμῳ μὲν ἀποθνήσκοντες, ζῶντες δὲ τῇ δικαιοσύνῃ, καθὰ γέγραπται."},
+      {"id": "jeronimo-isaias-56-7-holocaustos-dos-consagrados", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 56,7 (PL 24)", "texto": "Devemos saber que os eunucos, que se consagram inteiramente a Deus, oferecem holocaustos; e os estrangeiros, que se dedicam por algum tempo à oração, oferecem vítimas.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Sed hoc scire debemus, quod holocausta eunuchi offerant, qui totos se consecrant Deo; victimas autem alienigenae, qui ad tempus vacant orationi,"}
+     ]
+    },
+    {
+     "id": "casa-de-oracao",
+     "titulo": "A casa de oração: o corpo de Cristo e o coração dos fiéis",
+     "versiculos": [7],
+     "itens": [
+      {"id": "agostinho-salmo-130-is56-7-corpo-de-cristo", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Comentários aos Salmos (Enarrationes in Psalmos)", "passagem": "Sobre o Salmo 130, 3 (PL 37, 1705)", "texto": "Caiu, então, a nossa casa de oração? De modo algum. Pois não é aquele templo que caiu o que se pôde chamar casa de oração, do qual foi dito: «A minha casa será chamada casa de oração para todos os povos.» […] Este templo de Deus, este corpo de Cristo, esta assembleia dos fiéis tem uma só voz e canta no Salmo como um só homem.", "link": "https://mlat.uzh.ch/browser/cps_2.AugHip.EnInPs2", "original": "Cecidit ergo domus orationis nostrae? Absit. Non enim illud templum quod cecidit, hoc potuit dici domus orationis, de qua dictum est: «Domus mea domus orationis vocabitur omnibus gentibus. [...] Hoc autem templum Dei, hoc corpus Christi, haec congregatio fidelium unam vocem habet, et tanquam unus homo cantat in Psalmo."},
+      {"id": "beda-homilia-is56-7-coracao-casa-de-oracao", "autor": "São Beda, o Venerável", "sobre": "monge (c. 673–735), Doutor da Igreja", "obra": "Homilias sobre os Evangelhos (Homiliae)", "passagem": "homilia sobre a expulsão dos vendedores (PL 94, 364)", "texto": "«Para todos os povos», diz, e não só para o povo judeu, nem num só lugar da cidade de Jerusalém, mas no mundo inteiro; e casa não de touros, bodes e carneiros, mas de oração. […] Também a mente e a consciência dos fiéis são templo e casa de Deus.", "link": "https://mlat.uzh.ch/browser/cps_2.Bed.Hom", "original": "Omnibus, inquit, gentibus, non uni genti Judaicae, nec in uno Hierosolymae urbis loco, sed in toto orbe terrarum, et nequaquam taurorum et hircorum et arietum, sed orationis. [...] Templum quoque et domus Dei, est ipsa mens atque conscientia fidelium,"},
+      {"id": "belarmino-oficio-is-56-7-igreja-casa-de-oracao", "autor": "São Roberto Belarmino", "sobre": "jesuíta (1542–1621), cardeal, Doutor da Igreja", "obra": "Controvérsias, Das boas obras em particular, livro I, sobre o ofício divino (Controversiae, De bonis operibus in particulari)", "passagem": "citando Is 56,7 (Opera omnia, Vivès, t. 6)", "texto": "Pois o Senhor diz por Isaías, no capítulo 56: «A minha casa será chamada casa de oração para todos os povos». Isto parece que se deve entender não só da casa material, isto é, dos templos e oratórios, mas também da casa mística de Deus, que somos nós. […] Há esta diferença entre os cristãos e todas as outras nações: enquanto elas confiam na sua indústria e nas suas forças, porque ignoram o pecado original e a corrupção e fraqueza da natureza humana, os cristãos contam em todas as coisas com o auxílio de Deus; por isso em todas as coisas se refugiam em Deus pela oração e imploram o seu socorro e a sua misericórdia; de modo que a Igreja não poderia ser definida em menos palavras do que como casa de oração.", "link": "https://archive.org/details/operaomnia06bell_0", "original": "Hinc enim Dominus per Isai. cap. lvi. Domus mea, domus orationis vocabitur cunctis gentibus [...] Quod non solum de materiali domo, id est, de templis et oratoriis, sed etiam de mystica domo Dei, quæ sumus nos, intelligendum esse videtur. Hoc enim interest inter Christianos, et alias omnes gentes, quod cum illæ in industria et viribus suis confidant, quippe quae peccatum originis, et naturæ humanæ corruptionem et infirmitatem ignorant, Christiani de auxilio Dei in rebus omnibus præsumunt, atque ideo in rebus omnibus ad Deum per orationem confugiunt, atque opem et misericordiam ipsius implorant; ut non potuerit brevius Ecclesia definiri, quam domus orationis."},
+      {"id": "lapide-isaias-56-7-casa-onde-se-trata-da-alma", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário sobre Isaías (Commentaria in Isaiam prophetam)", "passagem": "sobre Is 56,7 (ed. Vivès, Paris)", "texto": "A Igreja é «casa de oração» porque nela não se devem tratar outras coisas senão a causa e os negócios da alma com Deus: por exemplo, pedir a Deus o perdão dos pecados, a vitória sobre os vícios, a força e o crescimento das virtudes, a constância nas tentações, o progresso e a perseverança na graça e na virtude, uma morte feliz, a salvação e a bem-aventurança.", "link": "https://archive.org/details/commentariainscr11lapi", "original": "Ecclesia est « domus orationis , » quia in ea non alia tractare oportet, quam causam et negotia animæ cum Deo, puta a Deo petere peccatorum veniam, vitiorum victoriam , virtutum robur et incrementa , constantiam in tentationibus, in gratia et virtutibus progressum ac perseverantiam, felicem mortem, salutem et beatitudinem."}
+     ]
+    },
+    {
+     "id": "negocio-no-templo",
+     "titulo": "Os vendedores no Templo: fazer da religião um negócio",
+     "versiculos": [7],
+     "itens": [
+      {"id": "jeronimo-mateus-21-is56-7-jesus-entra-cada-dia", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Mateus (Commentaria in Matthaeum)", "passagem": "III, sobre Mt 21,13 (PL 26, 151)", "texto": "É ladrão, e converte o templo de Deus em covil de ladrões, quem busca lucro na religião, e cujo culto é menos culto de Deus que ocasião de negócio. […] Cada dia Jesus entra no templo do Pai e expulsa da sua Igreja todos, tanto bispos, presbíteros e diáconos como leigos, e toda a turba.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInMa", "original": "Latro enim est, et templum Dei in latronum convertit specum, qui lucra de religione sectatur, cultusque ejus non tam cultus Dei quam negotiationis occasio est. [...] quotidie Jesus ingreditur templum Patris, et ejicit omnes tam episcopos et presbyteros et diaconos, quam laicos, et universam turbam de Ecclesia sua,"},
+      {"id": "agostinho-questoes-evangelhos-48-is56-7-negocios-no-templo", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Questões sobre os Evangelhos (Quaestiones Evangeliorum)", "passagem": "II, 48 (PL 35, 1361)", "texto": "No Evangelio, entende por templo o próprio homem, ou também unido ao seu corpo, que é a Igreja. […] Com isso quis indicar que haveria na Igreja pessoas que antes tratariam dos próprios negócios, ou ali teriam esconderijo para ocultar os seus crimes, em vez de seguirem a caridade de Cristo e, confessados os pecados e recebido o perdão, se corrigirem.", "link": "https://mlat.uzh.ch/browser/cps_2.AugHip.QuaEva", "original": "Templum in Evangelio ipsum hominem intelliges, vel etiam adjuncto corpore ejus, quod est Ecclesia. [...] Significavit enim futuros in Ecclesia, qui sua negotia potius agerent, vel receptaculum ibi haberent ad occultanda scelera sua, quam ut charitatem Christi sequerentur, et peccatorum confessione accepta venia corrigerentur."},
+      {"id": "catarina-dialogo-is-56-7-casa-de-oracao-riquezas", "autor": "Santa Catarina de Sena", "sobre": "virgem (1347–1380), terciária dominicana, Doutora da Igreja", "obra": "O Diálogo (Il Dialogo della divina provvidenza)", "passagem": "Is 56,7, nas palavras de Deus sobre os maus ministros (texto italiano da Documenta Catholica Omnia)", "texto": "Assim, vês que na minha casa, que deveria ser casa de oração, e onde deve reluzir a pérola da justiça e a luz da ciência, com vida honesta e santa, e onde deve haver o perfume da verdade, o que sobra é a mentira.", "link": "https://documentacatholicaomnia.eu/03d/1347-1380,_Catharina_Sienensis_Sancta,_Il_Dialogo,_IT.pdf", "original": "Sì che vedi che nella casa mia, che dovarebbe essere casa d'orazione, (Is 56, 7 Jr 7, 11) e dove debba rilucere la margarita della giustizia, e il lume della scienzia con onesta e santa vita, e debbavi essere l'odore della verità, ed egli v'abonda la menzogna. Debbono possedere povertà volontaria,"},
+      {"id": "francisco-laterano-2019-casa-para-todos-os-povos", "autor": "Papa Francisco", "sobre": "papa (1936–2025)", "obra": "Homilia na Dedicação da Basílica do Latrão (9 de novembro de 2019)", "passagem": "sobre Jo 2,13-22, citando Is 56,7 (vatican.va)", "texto": "Os vendedores estavam no pátio dos pagãos, o lugar acessível aos não judeus. Justamente esse pátio tinha sido transformado em mercado. Mas Deus quer que o seu templo seja casa de oração para todos os povos (cf. Is 56,7).", "link": "https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20191109_omelia-laterano.html", "original": "I venditori si trovavano nel cortile dei pagani, il luogo accessibile ai non ebrei. Proprio questo cortile era stato trasformato in un mercato. Ma Dio vuole che il suo tempio sia casa di preghiera per tutti i popoli (cfr Is 56,7)."}
+     ]
+    },
+    {
+     "id": "dispersos",
+     "titulo": "Reunir os dispersos: um só povo de judeus e de estrangeiros",
+     "versiculos": [8],
+     "itens": [
+      {"id": "jeronimo-isaias-56-8-reunir-os-dispersos", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 56,8 (PL 24)", "texto": "Deles fala o Evangelista: «Não disse isto por si mesmo, mas, sendo sumo pontífice naquele ano, profetizou que Jesus devia morrer pelo povo, e não somente pelo povo, mas para reunir na unidade os filhos de Deus que estavam dispersos.»", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "de quibus Evangelista loquitur: Hoc autem a semetipso non dixit, sed cum esset pontifex anni illius, prophetavit, quia Jesus moriturus erat pro gente, et non tantum pro gente, sed ut filios Dei, qui erant dispersi, congregaret in unum,"},
+      {"id": "bento-xvi-angelus-2008-is-56-6-7-casa-para-todos", "autor": "Bento XVI", "sobre": "papa (1927–2022)", "obra": "Angelus (17 de agosto de 2008)", "passagem": "sobre Is 56,6-7 (vatican.va)", "texto": "Neste XX Domingo do Tempo Comum, a liturgia propõe à nossa reflexão as palavras do profeta Isaías: «Os estrangeiros que aderiram ao Senhor para o servir... eu os conduzirei ao meu monte santo e os cumularei de alegria na minha casa de oração... porque o meu templo se chamará casa de oração para todos os povos» (Is 56,6-7).", "link": "https://www.vatican.va/content/benedict-xvi/it/angelus/2008/documents/hf_ben-xvi_ang_20080817.html", "original": "Nell’odierna XX Domenica del tempo ordinario, la liturgia propone alla nostra riflessione le parole del profeta Isaia: \"Gli stranieri, che hanno aderito al Signore per servirlo / … li condurrò sul mio monte santo / e li colmerò di gioia nella mia casa di preghiera. / … perché il mio tempio si chiamerà / casa di preghiera per tutti i popoli\" (Is 56,6-7)."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "caes-mudos",
+     "titulo": "«Cães mudos, que não sabem latir»: os pastores que se calam",
+     "versiculos": [10],
+     "itens": [
+      {"id": "gregorio-regra-pastoral-is56-10-silencio-do-pastor", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Regra pastoral (Regula pastoralis)", "passagem": "II, 4 (PL 77, 30)", "texto": "Muitas vezes os pastores imprudentes, temendo perder o favor dos homens, receiam dizer com liberdade o que é reto; e, segundo a voz da Verdade, já não guardam o rebanho com o cuidado de pastores, mas servem como mercenários, porque, vindo o lobo, fogem, escondendo-se sob o silêncio. Por isso o Senhor os repreende pelo profeta, dizendo: «Cães mudos, que não sabem latir.»", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.RegPas", "original": "Saepe namque rectores improvidi humanam amittere gratiam formidantes, loqui libere recta pertimescunt; et juxta Veritatis vocem, nequaquam jam gregis costodiae Pastorum studio, sed mercenariorum vice deserviunt, quia veniente lupo fugiunt, dum se sub silentio abscondunt. Hinc namque eos per prophetam Dominus increpat, dicens: Canes muti non valentes latrare"},
+      {"id": "alcuino-carta-is56-10-pregadores-calados", "autor": "Alcuíno", "sobre": "monge e mestre da escola de Carlos Magno, abade de São Martinho de Tours (c. 735–804)", "obra": "Cartas (Epistolae)", "passagem": "carta a um bispo (PL 100, 450)", "texto": "Quem são os cães mudos, senão os pastores que se calam, incapazes de latir, pela pregação, contra as ciladas do diabo? Por isso, caríssimo irmão, peço-te com mais empenho que faças ouvir as palavras de vida a todos os que pertencem à tua diocese, […] para que a salvação dos que te estão sujeitos seja a tua glória junto de Deus.", "link": "https://mlat.uzh.ch/browser/cps_2.Alc.Ep", "original": "Qui sunt canes muti, nisi pastores tacentes, contra diabolicas insidias per praedicationem latrare non valentes? Idcirco, dilectissime frater, te diligentius obsecro ut omnes ad tuam pertinentes dioecesim verba vitae audire facias, [...] ut subjectorum tibi salus, tua sit gloria apud Deum."},
+      {"id": "catarina-dialogo-is-56-10-cao-da-consciencia", "autor": "Santa Catarina de Sena", "sobre": "virgem (1347–1380), terciária dominicana, Doutora da Igreja", "obra": "O Diálogo (Il Dialogo della divina provvidenza)", "passagem": "Is 56,10, sobre os maus pastores (texto italiano da Documenta Catholica Omnia)", "texto": "E as ovelhas que não têm pastor que cuide delas, nem que as saiba guiar, facilmente se desgarram e muitas vezes são devoradas e despedaçadas pelos lobos. E, porque é mau pastor, não se preocupa em ter um cão que lata ao ver o lobo chegar, mas o tem tal como ele mesmo é. E assim esses ministros e pastores que não têm solicitude, nem têm o cão da consciência, nem o bastão da santa justiça e a vara para corrigir; e que a consciência lata, repreendendo a si mesma; porque, se ela repreendesse, vendo as ovelhas perdidas, que não seguem pelo caminho da verdade, isto é, não observam os meus mandamentos, e o lobo infernal que as devora, latindo esse cão, pondo sobre si as faltas delas com a vara da santa justiça, como se disse, salvaria as suas ovelhas, e elas voltariam ao redil.", "link": "https://documentacatholicaomnia.eu/03d/1347-1380,_Catharina_Sienensis_Sancta,_Il_Dialogo,_IT.pdf", "original": "E le pecorelle che non hanno pastore che curi di loro, né che le sappi guidare, agevolmente si smarriscono e spesse volte sono divorate e sbradate da' lupi. (Jr 23, 1 Jn 10, 12) E perché è gattivo pastore non si cura di tenere il cane che abbai vedendo venire il lupo, ma tale il tiene quale è egli. (Is 56, 10) E cosí questi ministri e pastori che non hanno sollicitudine, né hanno il cane della coscienza né il bastone della santa giustizia, e con la verga correggere, e la coscienza abbai riprendendo se medesimo; ché non riprendendo, vedendo le pecorelle smarrite non tenendo per la via della verità cioè non osservando i comandamenti miei, il lupo infernale che le divora, abbaiando questo cane, ponendo i difetti loro sopra di sé con la verga della santa giustizia, come detto è, camparebbe le pecorelle sue e tornarebbero a l'ovile."},
+      {"id": "jeronimo-isaias-56-10-pastores-caes-mudos", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 56,10 (PL 24)", "texto": "Aqueles que deviam guardar o rebanho do Senhor, afugentar os lobos e latir pelo Senhor amam o sono e deleitam-se com visões dos demônios.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Qui enim gregem Domini custodire debebant, et lupos abigere, et latrare pro Domino, diligunt somnia, et daemoniacis visionibus delectantur."}
+     ]
+    },
+    {
+     "id": "bons-caes",
+     "titulo": "Os bons cães: vigiar, latir pelo Senhor e curar as feridas",
+     "versiculos": [10],
+     "itens": [
+      {"id": "ambrosio-hexameron-6-is56-10-latir-por-cristo", "autor": "Santo Ambrósio", "sobre": "bispo de Milão (c. 340–397), Doutor da Igreja", "obra": "Os seis dias da criação (Hexaemeron)", "passagem": "VI, 4, 17 (PL 14, 248)", "texto": "Há, portanto, cães que sabem latir pelos donos e sabem defender a sua casa. Aprende também tu a empregar a tua voz por Cristo, quando lobos ferozes atacam o redil da Igreja. Aprende a ter a palavra na boca, para que não pareças um cão mudo que abandonou, por um silêncio traidor, a guarda da fé que te foi confiada.", "link": "https://mlat.uzh.ch/browser/cps_2.AmbMed.Hex", "original": "Sunt ergo canes qui noverint latrare pro dominis, noverint sua tecta defendere. Unde et tu disce vocem tuam exercere pro Christo, quando ovile Ecclesiae incursant lupi graves. Disce in ore tuo verbum tenere; ne quasi mutus canis commissam tibi fidei custodiam quodam praevaricationis silentio deseruisse videaris."},
+      {"id": "agostinho-carta-149-is56-10-bons-caes", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Cartas (Epistolae)", "passagem": "Carta 149 (PL 33, 634-635)", "texto": "Os cães nem sempre se hão de entender em mau sentido. Do contrário, não seriam repreendidos no profeta os cães mudos, que não sabem latir e gostam de dormitar: seriam, com certeza, cães dignos de louvor, se soubessem latir e amassem vigiar. […] Pois os bons cães vigiam e latem pela casa e pelo senhor, pelo rebanho e pelo pastor.", "link": "https://mlat.uzh.ch/browser/cps_2.AugHip.Ep", "original": "non semper in malo accipiendi sunt canes. Alioquin non reprehenderentur apud prophetam canes muti nescientes latrare, et amantes dormitare: profecto enim laudabiles canes essent, si et latrare scirent, et vigilare [...] Vigilant enim et latrant boni canes, et pro domo et pro domino, et pro grege et pro pastore."},
+      {"id": "gregorio-homilia-evangelho-40-is56-10-latido", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Homilias sobre os Evangelhos (Homiliae in Evangelia)", "passagem": "II, 40 (PL 76, 1302-1303)", "texto": "Na Sagrada Escritura, às vezes os pregadores costumam ser figurados pelos cães. A língua dos cães, ao lamber a ferida, cura; assim também os santos doutores, quando nos instruem na confissão do nosso pecado, como que tocam com a língua a ferida da alma; e porque, falando, nos arrancam dos pecados, como que, tocando as feridas, as reconduzem à saúde.", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.HomEva", "original": "Nonnunquam solent in sacro eloquio per canes praedicatores intelligi. Canum etenim lingua vulnus dum lingit, curat, quia et doctores sancti dum in confessione peccati nostri nos instruunt, quasi vulnus mentis per linguam tangunt; et quia nos loquendo a peccatis eripiunt, quasi tangendo vulnera ad salutem reducunt."}
+     ]
+    },
+    {
+     "id": "caes-vorazes",
+     "titulo": "Pastores que não entendem nada e buscam só o seu lucro",
+     "versiculos": [11],
+     "itens": [
+      {"id": "cirilo-alex-isaias-56-11-guardas-avidos", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentarius in Isaiam prophetam)", "passagem": "sobre Is 56,11 (PG 70, 1253)", "texto": "Deviam ensinar o que é útil ao povo que tinham nas mãos e rechaçar os ataques dos que costumam ensinar outra doutrina; isso não faziam, antes eles mesmos o lançavam nas fossas da perdição. […] Assim, não queriam, como os cães, latir contra os que maltratavam os rebanhos, mas imitavam a falta de vergonha dos cães e o não saber saciar-se.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20Isaiam.pdf", "original": "Καίτοι γὰρ δέον τοῖς ὑπὸ χεῖρα λαοῖς εἰσηγεῖσθαι τὰ χρήσιμα, καὶ τῶν ἑτεροδιδασκαλεῖν εἰωθότων τὰς ἐφόδους ἀποσοβεῖν, τοῦτο μὲν οὐκ ἔδρων, αὐτοὶ δὲ μᾶλλον αὐτοὺς τοῖς τῆς ἀπωλείας ἐνίεσαν βόθροις. [...] Οὐκοῦν ὥσπερ κύνες καθυλακτεῖν μὲν τῶν ταῖς ποίμναις ἐπηρεαζόντων οὐκ ἤθελον, ἐμιμοῦντο δὲ τῶν κυνῶν τὴν ἀναισχυντίαν, καὶ τὸ μὴ εἰδέναι πλησμονήν."},
+      {"id": "gregorio-regra-pastoral-is56-11-pastores-ignorantes", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Regra pastoral (Regula pastoralis)", "passagem": "I, 1 (PL 77, 15)", "texto": "A ignorância dos pastores é repreendida pela voz da Verdade, quando se diz pelo profeta: «Os próprios pastores não souberam entender.» E o Senhor os rejeita de novo, dizendo: «Os depositários da Lei não me conheceram.» A Verdade se queixa, pois, de não ser conhecida por eles e declara não conhecer o governo dos que não sabem, porque, com certeza, os que ignoram as coisas do Senhor são ignorados pelo Senhor.", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.RegPas", "original": "Pastorum imperitia voce Veritatis increpatur, cum per Prophetam dicitur: Ipsi pastores ignoraverunt intelligentiam. Quos rursum Dominus detestatur, dicens: Et tenentes legem nescierunt me. Et nesciri ergo se ab eis Veritas queritur, et nescire se principatum nescientium protestatur, quia profecto hi qui ea quae sunt Domini nesciunt, a Domino nesciuntur,"}
+     ]
+    },
+    {
+     "id": "amanha-como-hoje",
+     "titulo": "«Amanhã será como hoje»: a embriaguez de quem não vê o perigo",
+     "versiculos": [12],
+     "itens": [
+      {"id": "newman-is-56-12-amanha-sera-como-hoje", "autor": "São John Henry Newman", "sobre": "cardeal (1801–1890), Doutor da Igreja", "obra": "Sermões paroquiais, vol. 2, sermão 10 (Parochial and Plain Sermons)", "passagem": "Is 56,12 (newmanreader.org)", "texto": "Os homens não conseguem crer que o seu tempo seja um tempo especialmente mau; pois, sem estudar a Escritura e com o coração sem exercício na santidade, não têm um padrão com que o comparar. […] Assim o mundo vai seguindo até que a ira cai sobre ele e já não há escapatória. «Amanhã», dizem, «será como hoje, e muito mais farto».", "link": "https://www.newmanreader.org/works/parochial/volume2/sermon10.html", "original": "Men cannot believe their own time is an especially wicked time; for, with Scripture unstudied and hearts untrained in holiness, they have no standard to compare it with. [...] Thus the world proceeds till wrath comes upon it and there is no escape. \"Tomorrow,\" they say, \"shall be as this day, and much more abundant.\""},
+      {"id": "lapide-isaias-56-12-pastores-que-arrastam-consigo", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário sobre Isaías (Commentaria in Isaiam prophetam)", "passagem": "sobre Is 56,10-12 (ed. Vivès, Paris)", "texto": "Cuidem os bispos, os pastores e os sacerdotes, tal como os príncipes e magistrados, para que isto não tenha lugar nem tome conta do clero de Cristo ou da república. Pois, se estas coisas os dominarem, que se há de esperar do rebanho deles? Por isso a embriaguez ou a luxúria num homem do povo é um pecado simples; no sacerdote e no magistrado, é múltiplo, porque escandaliza a muitos e os arrasta consigo à mesma cova e à ruína.", "link": "https://archive.org/details/commentariainscr11lapi", "original": "Videant Episcopi, Pastores ac Sacerdotes, æque ac principes ac magistratus, ne in Clero Christi, aut republica hæc locum habeant aut capiant. Si enim hæc eos occupent, quid de grege eorum sperandum? Quocirca ebrietas aut libido in plebeio, simplex est peccatum ; in sacerdote et magistratu multiplex, quia multos offendit, et secum in eamdem foveam ac ruinam trahit."}
+     ]
+    }
+   ]
+  }
+ }
 }
