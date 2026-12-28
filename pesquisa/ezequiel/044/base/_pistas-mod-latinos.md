@@ -1,0 +1,25 @@
+# Pistas (mod-latinos)
+
+- Ambrosius Mediolanensis, Epistolarum classis I, col. 1126A (cc 21400): citação «Ezech. XLIV, 2» (v. 2)
+- Ambrosius Mediolanensis, De institutione virginis, col. 0324C (cc 21372): citação «Ezech. XLIV»
+- Hieronymus Stridonensis, Commentaria in Epistolam ad Galatas, col. 0395C (cc 7187): citação «Ezech. XLIV, 9» (nota de Migne) (v. 9)
+- Hieronymus Stridonensis, Dialogus contra Pelagianos, col. 0565A (cc 7158): citação «Ezech. XLIV» (v. 27)
+- Hieronymus Stridonensis, Epistolae, col. 1051 (cc 7132): citação «Ezech. 44»
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 386 (cc 14951): citação «Ezech. 44, 1» (v. 1)
+- Gregorius I, Epistolae, col. 0476D (cc 8064): citação «Ezech. XLIV, 20» (v. 20)
+- Gregorius I, Epistolae, col. 0856B (cc 8064): citação «Ezech. XLIV, 20» (v. 20)
+- Gregorius I, Regula pastoralis, col. 0041D (cc 21435): citação «Ezech. XLIV, 20» (v. 20)
+- Beda, Homiliae, col. 0482A (cc 8509): frase «porta haec clausa erit» (v. 2)
+- Beda, Retractatio in Acta Apostolorum, col. 1024B (cc 8474): citação «Ezech. XLIV» (nota de Migne) (v. 31)
+- Hildefonsus Toletanus, De perpetua virginitate S. Mariae, col. 0067A (cc 8580): citação «Ezech. XLIV» (nota de Migne) (v. 2)
+- Beda, In Evangelium S. Lucae, col. 0342A (cc 8470): citação «Ezech. XLIV» (v. 27)
+- Joannes Cassianus, De incarnatione Christi, col. 0252A (cc 7557): citação «Ezech. XLIV» (nota de Migne) (v. 2)
+- Joannes Cassianus, De incarnatione Christi, col. 0256A (cc 7557): citação «Ezech. XLIV» (v. 2)
+- Padres latinos e escritores antigos (vários): mais 2 lugar(es) que citam ou tratam Ez 44, fora do teto.
+- Petrus Comestor, Sermones, col. 1725D (cc 11576): citação «Ezech. XLIV» (nota de Migne) (v. 1)
+- Symphosius Amalarius, De ecclesiasticis officiis, col. 1093B (cc 8847): texto do livro: «portas atrii interioris uestibus lineis» (v. 17)
+- Rabanus Maurus, Commentarium in librum Ruth, col. 1216B (cc 8896): citação «Ezech. XLIV» (v. 2)
+- Hildebertus Cenomanensis, Sermones, col. 0607D (cc 10940): citação «Ezech. XLIV, 1» (v. 1)
+- Hildebertus Cenomanensis, Sermones, col. 0631B (cc 10940): citação «Ezech. XLIV, 1» (v. 1)
+- Godefridus Admontensis, Homiliae festivales, col. 0964C (cc 11043): citação «Ezech. XLIV, 2» (v. 2)
+- Autores latinos medievais (vários): mais 40 lugar(es) que citam ou tratam Ez 44, fora do teto.

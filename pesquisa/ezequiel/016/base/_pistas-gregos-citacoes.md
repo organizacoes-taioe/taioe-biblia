@@ -1,0 +1,7 @@
+# Pistas (gregos-citacoes)
+
+- Teodoreto de Cirro (c. 393–458): mais 3 passagem(ns) que citam Ez 16, fora do teto de 8: Graecarum affectionum curatio, ~col. ? da PG; arquivo theod-Graecarum-affectionum-curatio; Interpretatio in Psalmos, ~col. 80.1420 da PG; arquivo teodoreto-Interpretatio-in-Psalmos; Quaestiones in Octateuchum, ~col. ? da PG; arquivo teodoreto-qoct
+- Santo Epifânio de Salamina (c. 315–403): 1 trecho(s) que só encadeiam citações de Ez 16, sem explicar: Testimonia ex divinis et sacris scripturis, ~col. ? (epif-Testimonia-ex-divinis-et-sacris-scripturis)
+- São Cirilo de Alexandria (c. 376–444): 1 trecho(s) que só encadeiam citações de Ez 16, sem explicar: Commentarius in Isaiam prophetam, ~col. 70.121 (cir-Commentarius-in-Isaiam-prophetam)
+- São João Damasceno (atribuído): Sacra parallela (florilégio): 4 trecho(s) que só encadeiam citações de Ez 16, sem explicar: Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1477 (dam-Sacra-parallela); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1477 (dam-Sacra-parallela-recensiones-secundum-alphabeti); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1529 (dam-Sacra-parallela); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1529 (dam-Sacra-parallela-recensiones-secundum-alphabeti)
+- Teodoreto de Cirro (c. 393–458): 1 trecho(s) que só encadeiam citações de Ez 16, sem explicar: Explanatio in Canticum canticorum, ~col. 81.33 (theod-Explanatio-in-Canticum-canticorum)

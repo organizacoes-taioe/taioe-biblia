@@ -1,0 +1,15 @@
+# Pistas (mod-latinos)
+
+- Hieronymus Stridonensis, Commentaria in Abdiam, col. 1111C (cc 7175): citação «Eze. XVII» (v. 15)
+- Hieronymus Stridonensis, Commentaria in Danielem, col. 0527C (cc 21346): citação «Ezech. XVII» (nota de Migne) (v. 20)
+- Hieronymus Stridonensis, Commentaria in Osee, col. 0927D (cc 21350): citação «Ezech. XVII» (nota de Migne) (v. 9)
+- Hieronymus Stridonensis, Commentaria in Osee, col. 0882C (cc 21350): citação «Ezech. XVII» (v. 12)
+- Gregorius I, Moralia II, col. 0624D (cc 8054): texto do livro: «aquila grandis magnarum alarum longo» (v. 3)
+- Gregorius I, Moralia, col. 0988C (cc 21427): citação «Ezech. XVII, 24» (v. 24)
+- Hincmarus Rhemensis, De divortio Lotharii et Tetbergae, col. 0662A (cc 9231): citação «Ezech. XVII, 16» (nota de Migne) (v. 16)
+- Thomas Cisterciensis, Commentaria in Cantica canticorum, col. 0165A (cc 11703): texto do livro: «magnarum alarum longo membrorum ductu» (v. 3)
+- Rabanus Maurus, De universo, col. 0243C (cc 8922): texto do livro: «aquila grandis magnarum alarum longo» (v. 3)
+- Rupertus Tuitiensis, Commentaria in duodecim prophetas minores, col. 0119C (cc 10877): citação «Ezech. XVII» (v. 16)
+- Thomas Cisterciensis, Commentaria in Cantica canticorum, col. 0234C (cc 11703): texto do livro: «magnarum alarum longo membrorum ductu» (v. 3)
+- Petrus Cluniacensis, Adversus sectam Saracenorum, col. 0704C (cc 11412): texto do livro: «effugiet uiuo ego dicit dominus» (v. 16)
+- Autores latinos medievais (vários): mais 8 lugar(es) que citam ou tratam Ez 17, fora do teto.

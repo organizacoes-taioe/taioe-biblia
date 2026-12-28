@@ -1,0 +1,15 @@
+# Pistas (mod-latinos)
+
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0182D (cc 7170): citação «Ezech. XXIX, 3» (v. 3)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0200C (cc 7170): citação «Ezech. XXIX» (v. 18)
+- Hieronymus Stridonensis, Commentaria in Abacuc, col. 1278D (cc 7174): citação «Ezech. XXIX, 19» (v. 19)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0202B (cc 7170): citação «Ezech. XXIX» (nota de Migne) (v. 18)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0180B (cc 7170): citação «Ezech. XXIX» (v. 2)
+- Hieronymus Stridonensis, Commentaria in Amos, col. 1000A (cc 21345): citação «Ezech. XXIX, 6» (v. 6)
+- Gerhohus Reicherspergensis, Expositio in canticum Moysis I, col. 1023D (cc 11482): citação «Ezech. XXIX, 3» (v. 3)
+- Auctor incertus, Breviarium, col. 0472D (cc 8228): texto do livro: «pone faciem tuam contra pharaonem» (v. 3)
+- Gerhohus Reicherspergensis, Expositio in canticum Habacuc, col. 1036C (cc 11480): citação «Ezech. XXIX, 3» (nota de Migne) (v. 3)
+- Herveus Burgidolensis, Commentaria in Isaiam, col. 0194B (cc 11181): texto do livro: «ad te pharao rex egypti» (v. 3)
+- Rupertus Tuitiensis, Commentaria in duodecim prophetas minores, col. 0272D (cc 10877): citação «Ezech. XXIX» (nota de Migne) (v. 18)
+- Haymo Halberstatensis, Commentaria in Isaiam, col. 0824A (cc 9072): citação «Ezech. XXIX» (v. 18)
+- Autores latinos medievais (vários): mais 21 lugar(es) que citam ou tratam Ez 29, fora do teto.

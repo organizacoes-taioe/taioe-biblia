@@ -1,0 +1,50 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Opus imperfectum contra secundam responsionem Juliani, col. 1426 (cc 7495): frase «semen chanaan, et non juda» (v. 56)
+- Augustinus Hipponensis, De sancta virginitate, col. 0406 (cc 7411): texto do livro: «incidere in manus uestras quam» (v. 23)
+- Augustinus Hipponensis, Sermones de diversis, col. 1506 (cc 7342): citação «Dan. XIII» (v. 27)
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0074 (cc 7329): citação «Dan. XIII, 44» (v. 44)
+- Augustinus Hipponensis, Contra Cresconium grammaticum Donatistam, col. 0584 (cc 7457): citação «Dan. XIII» (v. 14)
+- Augustinus Hipponensis, Opus imperfectum contra secundam responsionem Juliani, col. 1357 (cc 7495): citação «Dan. XIII, 32» (v. 32)
+- Santo Agostinho (354–430): mais 1 lugar(es) que citam ou tratam Dn 13, fora do teto.
+- Ambrosius Mediolanensis, De viduis, col. 0242A (cc 6977): citação «Dan. XIII, 7» (v. 7)
+- Ambrosius Mediolanensis, De Spiritu Sancto, col. 0785B (cc 6967): citação «Dan. XIII, 44» (v. 44)
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1216B (cc 6966): citação «Dan. XIII, 45» (v. 45)
+- Ambrosius Mediolanensis, De lapsu virginis consecratae, col. 0370B (cc 6970): citação «Dan. XIII, 20» (nota de Migne) (v. 20)
+- Ambrosius Mediolanensis, De obitu Valentiniani consolatio, col. 1365A (cc 6973): citação «Dan. XIII, 45» (v. 45)
+- Ambrosius Mediolanensis, De officiis ministrorum, col. 0026B (cc 6974): citação «Dan. XIII, 3» (nota de Migne) (v. 3)
+- Santo Ambrósio (c. 340–397): mais 9 lugar(es) que citam ou tratam Dn 13, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Sophoniam, col. 1378D (cc 7180): citação «Dan. XIII» (v. 21)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0060B (cc 21347): citação «Dan. XIII» (nota de Migne) (v. 14)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0059B (cc 7170): citação «Dan. XIII» (v. 28)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0063B (cc 7170): citação «Dan. XIII» (nota de Migne) (v. 18)
+- Hieronymus Stridonensis, Commentaria in Jeremiam, col. 0862D (cc 7171): citação «Dan. XIII, 56» (v. 56)
+- Hieronymus Stridonensis, Commentaria in Zachariam, col. 1504C (cc 7181): citação «Dan. XIII, 56» (v. 56)
+- São Jerônimo (c. 347–420), fora do comentário: mais 6 lugar(es) que citam ou tratam Dn 13, fora do teto.
+- Cyprianus Carthaginensis, Testimonia ad Quirinum [CSEL], col. 136 (cc 15040): texto do livro: «ioachim et accepit uxorem nomine» (v. 2)
+- Cyprianus Carthaginensis, Epistolae 2, col. 0336A (cc 130): citação «Dan. XIII» (v. 35)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0748C (cc 21445): citação «Dan. XIII, 1» (v. 1)
+- Hilarius Pictaviensis, De Trinitate, col. 0101C (cc 6871): citação «Dan. XIII, 42» (nota de Migne) (v. 42)
+- Leo I, Sermones, col. 0370C (cc 7631): citação «Dan. XIII, 56» (v. 56)
+- Maximus Taurinensis, Homiliae, col. 0333B (cc 7652): citação «Daniel. XIII, 46» (v. 46)
+- Zeno Veronensis, Tractatus, col. 0443A (cc 6894): citação «Daniel. XIII, 49» (v. 49)
+- Maximus Taurinensis, Homiliae, col. 0332D (cc 7652): citação «Daniel. XIII» (v. 4)
+- Fulgentius Ruspensis, Epistolae, col. 0396A (cc 7809): citação «Dan. XIII, 42» (v. 42)
+- Padres latinos e escritores antigos (vários): mais 2 lugar(es) que citam ou tratam Dn 13, fora do teto.
+- Bernardus Claraevallensis, Epistolae, col. 0438B (cc 21392): citação «Dan. XIII» (v. 62)
+- Bernardus Claraevallensis, In annuntiatione B. V. Mariae, col. 0394C (cc 11223): frase «semen chanaan, et non juda» (v. 56)
+- Bernardus Claraevallensis, De moribus et officio episcoporum, col. 0827A (cc 11200): citação «Dan. XIII, 45» (v. 45)
+- Petrus Abaelardus, Epistolae, col. 0150A (cc 11115): citação «Dan. XIII, 48» (v. 48)
+- Thomas Cisterciensis, Commentaria in Cantica canticorum, col. 0330D (cc 11703): texto do livro: «undique si enim hoc egero» (v. 22)
+- Petrus Damianus, Epistolae, col. 0242C (cc 10045): texto do livro: «de quibus locutus est dominus» (v. 5)
+- Hincmarus Rhemensis, De divortio Lotharii et Tetbergae, col. 0686D (cc 9231): citação «Dan. XIII, 29» (v. 29)
+- Haymo Halberstatensis, Enarratio in duodecim prophetas minores, col. 0085C (cc 9077): frase «semen chanaan, et non juda» (v. 56)
+- Thomas Cisterciensis, Commentaria in Cantica canticorum, col. 0300D (cc 11703): texto do livro: «que isti malitiose composuerunt aduersum» (v. 43)
+- Autores latinos medievais (vários): mais 50 lugar(es) que citam ou tratam Dn 13, fora do teto.
+- Lucifer Calaritanus, Pro S. Athanasio, col. 0897A (cc 6935): frase «inveterate dierum malorum» (v. 52) — fora da comunhão; não vai ao site
+- Lucifer Calaritanus, De sancto Athanasio [CSEL], col. 166 (cc 14926): frase «semen chanaan et non iuda» (v. 56) — fora da comunhão; não vai ao site
+- Lucifer Calaritanus, Pro S. Athanasio, col. 0895C (cc 6935): texto do livro: «ad uirum eius ioachim uenerunt» (v. 28) — fora da comunhão; não vai ao site
+- Lucifer Calaritanus, De sancto Athanasio [CSEL], col. 163 (cc 14926): texto do livro: «ad uirum eius ioachim uenerunt» (v. 28) — fora da comunhão; não vai ao site
+- Lucifer Calaritanus, Pro S. Athanasio, col. 0896B (cc 6935): texto do livro: «daniel et exclamauit uoce magna» (v. 43) — fora da comunhão; não vai ao site
+- Lucifer Calaritanus, Pro S. Athanasio, col. 0894C (cc 6935): texto do livro: «undique si enim hoc egero» (v. 22) — fora da comunhão; não vai ao site
+- Autores fora da comunhão (só pista): mais 6 lugar(es) que citam ou tratam Dn 13, fora do teto.
