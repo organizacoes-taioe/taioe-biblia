@@ -1,0 +1,36 @@
+{
+ "livro": "lamentacoes",
+ "cap": 5,
+ "estado": "em preparo",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Lembra-te, Senhor", "de": 1}
+ ],
+ "texto": [
+  {"s": "Lembra-te, Senhor"},
+  {"v": 1, "l": ["Lembra-te, Senhor, do que nos aconteceu;", "olha e vê a nossa humilhação."]},
+  {"v": 2, "l": ["A nossa herança passou para estrangeiros,", "as nossas casas, para gente estranha."]},
+  {"v": 3, "l": ["Ficamos órfãos, sem pai,", "as nossas mães são como viúvas."]},
+  {"v": 4, "l": ["Bebemos a nossa água a dinheiro,", "compramos a nossa lenha."]},
+  {"v": 5, "l": ["Temos no pescoço quem nos persegue;", "estamos exaustos, e não nos dão descanso."]},
+  {"v": 6, "l": ["Estendemos a mão ao Egito e à Assíria,", "para nos fartarmos de pão."]},
+  {"v": 7, "l": ["Os nossos pais pecaram e já não existem,", "e nós carregamos as suas iniquidades."]},
+  {"v": 8, "l": ["Escravos dominam sobre nós,", "e não há quem nos livre das suas mãos."]},
+  {"v": 9, "l": ["Com risco da vida buscamos o nosso pão,", "diante da espada do deserto."]},
+  {"v": 10, "l": ["A nossa pele queima como um forno,", "pelo ardor da fome."]},
+  {"v": 11, "l": ["Violentaram as mulheres em Sião,", "as virgens nas cidades de Judá."], "np": 1},
+  {"v": 12, "l": ["Os chefes foram enforcados pelas mãos deles;", "não respeitaram a face dos anciãos."]},
+  {"v": 13, "l": ["Os jovens carregaram a mó,", "e os meninos tropeçaram sob a lenha."]},
+  {"v": 14, "l": ["Os anciãos deixaram de se reunir à porta,", "os jovens, as suas canções."]},
+  {"v": 15, "l": ["Cessou a alegria do nosso coração,", "a nossa dança se transformou em luto."], "np": 1},
+  {"v": 16, "l": ["Caiu a coroa da nossa cabeça;", "ai de nós, porque pecamos!"]},
+  {"v": 17, "l": ["Por isso o nosso coração está doente,", "por isso se escureceram os nossos olhos:"]},
+  {"v": 18, "l": ["por causa do monte Sião, que está desolado:", "as raposas passeiam por ele."]},
+  {"v": 19, "l": ["Mas tu, Senhor, permaneces para sempre,", "o teu trono, de geração em geração."], "np": 1},
+  {"v": 20, "l": ["Por que nos esqueces para sempre", "e nos abandonas por tanto tempo?"]},
+  {"v": 21, "l": ["Faze-nos voltar a ti, Senhor, e voltaremos;", "renova os nossos dias como antigamente."]},
+  {"v": 22, "l": ["Ou será que nos rejeitaste de todo,", "e estás irado contra nós sem medida?"]}
+ ],
+ "notas": [],
+ "comentarios": {}
+}

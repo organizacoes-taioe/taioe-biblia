@@ -1,0 +1,55 @@
+{
+ "livro": "lamentacoes",
+ "cap": 1,
+ "estado": "em preparo",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "A cidade solitária", "de": 1},
+  {"id": "2", "titulo": "O lamento da cidade", "de": 12}
+ ],
+ "texto": [
+  {"s": "A cidade solitária"},
+  {"v": 1, "l": ["Como está sentada solitária", "a cidade antes cheia de gente!", "Tornou-se como uma viúva", "a grande entre as nações;", "a princesa entre as províncias", "foi submetida a tributo."]},
+  {"v": 2, "l": ["Chora amargamente durante a noite,", "e as lágrimas correm pelo seu rosto;", "não há quem a console", "entre todos os que a amavam;", "todos os seus amigos a traíram", "e se tornaram seus inimigos."], "np": 1},
+  {"v": 3, "l": ["Judá foi para o exílio, na miséria", "e na dura servidão;", "habita entre as nações", "e não encontra descanso;", "todos os seus perseguidores a alcançaram", "no meio das suas angústias."], "np": 1},
+  {"v": 4, "l": ["Os caminhos de Sião estão de luto,", "porque ninguém vem às festas;", "todas as suas portas estão desertas,", "os seus sacerdotes gemem,", "as suas virgens estão aflitas,", "e ela está cheia de amargura."], "np": 1},
+  {"v": 5, "l": ["Os seus adversários se tornaram os seus senhores,", "os seus inimigos prosperam,", "pois o Senhor a afligiu", "por causa das suas muitas transgressões;", "os seus pequeninos foram levados cativos", "diante do opressor."], "np": 1},
+  {"v": 6, "l": ["Da filha de Sião se foi", "todo o seu esplendor;", "os seus chefes se tornaram como cervos", "que não encontram pastagem", "e caminham sem forças", "diante do perseguidor."], "np": 1},
+  {"v": 7, "l": ["Jerusalém se lembra,", "nos seus dias de aflição e de vida errante,", "de todos os bens preciosos", "que possuía desde os tempos antigos;", "quando o seu povo caiu nas mãos do adversário,", "e não havia quem a socorresse,", "os adversários a viram", "e riram da sua ruína."], "np": 1},
+  {"v": 8, "l": ["Jerusalém pecou gravemente,", "por isso se tornou impura;", "todos os que a honravam a desprezam,", "porque viram a sua nudez;", "e ela mesma geme", "e volta o rosto para trás."], "np": 1},
+  {"v": 9, "l": ["A sua impureza está na barra das suas vestes;", "não pensou no seu fim;", "caiu de modo espantoso,", "e não há quem a console.", "Olha, Senhor, a minha aflição,", "pois o inimigo triunfa!"], "np": 1},
+  {"v": 10, "l": ["O adversário estendeu a mão", "sobre todos os seus bens preciosos;", "ela viu as nações", "entrarem no seu santuário,", "aquelas a respeito das quais tinhas ordenado", "que não entrassem na tua assembleia."], "np": 1},
+  {"v": 11, "l": ["Todo o seu povo geme", "à procura de pão;", "deram as suas coisas preciosas em troca de comida,", "para recobrar a vida.", "Olha, Senhor, e vê", "como estou desprezada!"], "np": 1},
+  {"s": "O lamento da cidade"},
+  {"v": 12, "l": ["Ó vós todos que passais pelo caminho,", "olhai e vede", "se há dor semelhante à minha dor,", "à dor que me atormenta,", "com que o Senhor me afligiu", "no dia da sua ira ardente."]},
+  {"v": 13, "l": ["Do alto mandou um fogo", "aos meus ossos, e ele os venceu;", "estendeu uma rede aos meus pés", "e me fez voltar para trás;", "deixou-me desolada,", "enferma o dia todo."], "np": 1},
+  {"v": 14, "l": ["O jugo das minhas transgressões foi atado,", "pela sua mão foram entrelaçadas;", "subiram sobre o meu pescoço,", "ele fez vacilar a minha força;", "o Senhor me entregou nas mãos", "daqueles a quem não posso resistir."], "np": 1},
+  {"v": 15, "l": ["O Senhor rejeitou todos os meus valentes", "no meio de mim;", "convocou contra mim uma assembleia", "para esmagar os meus jovens;", "o Senhor pisou como num lagar", "a virgem, filha de Judá."], "np": 1},
+  {"v": 16, "l": ["Por estas coisas eu choro;", "os meus olhos, os meus olhos se desfazem em água,", "pois está longe de mim o consolador", "que me restituiria a vida;", "os meus filhos estão desolados,", "porque o inimigo prevaleceu."], "np": 1},
+  {"v": 17, "l": ["Sião estende as mãos,", "e não há quem a console;", "o Senhor ordenou contra Jacó", "que os vizinhos lhe fossem inimigos;", "Jerusalém se tornou no meio deles", "como uma mulher impura."], "np": 1},
+  {"v": 18, "l": ["O Senhor é justo,", "pois fui rebelde à sua palavra.", "Ouvi, todos os povos,", "e vede a minha dor:", "as minhas virgens e os meus jovens", "foram para o cativeiro."], "np": 1},
+  {"v": 19, "l": ["Chamei os que me amavam,", "mas eles me enganaram;", "os meus sacerdotes e os meus anciãos", "morreram na cidade,", "enquanto procuravam alimento", "para recobrar a vida."], "np": 1},
+  {"v": 20, "l": ["Olha, Senhor, como estou angustiada!", "As minhas entranhas fervem,", "o meu coração se revolve dentro de mim,", "porque fui muito rebelde;", "lá fora a espada me deixa sem filhos,", "e em casa é como a morte."], "np": 1},
+  {"v": 21, "l": ["Ouviram que eu gemo,", "e não há quem me console;", "os meus inimigos todos souberam do meu mal", "e se alegraram porque tu o fizeste.", "Fizeste vir o dia que anunciaste:", "que eles se tornem semelhantes a mim!"], "np": 1},
+  {"v": 22, "l": ["Chegue diante de ti", "toda a maldade deles;", "trata-os como me trataste", "por todas as minhas transgressões;", "pois são muitos os meus gemidos,", "e o meu coração desfalece."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "As Lamentações são cinco poemas que choram a destruição de Jerusalém pelos babilônios, em 587 antes de Cristo; a tradição os atribui ao profeta Jeremias. Nos quatro primeiros, cada estrofe começa por uma letra do alfabeto hebraico, em ordem.", "origem": "projeto antigo, revista: situa o livro"},
+  {"id": "n02", "v": 12, "apos": "caminho", "texto": "No Ofício de Trevas da Semana Santa, a Igreja canta este versículo como palavra de Cristo na paixão.", "origem": "projeto antigo, revista: diz onde e como a liturgia usa o versículo"}
+ ],
+ "comentarios": {},
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "lm-1-12-o-vos-todos",
+    "ref": "Lm 1,12",
+    "titulo": "Lm 1,12: «Ó vós todos que passais» ou «Nada disso vos toca»?",
+    "contexto": "O versículo começa, em hebraico, com duas palavras de sentido incerto, ao pé da letra «não a vós» (*lo alekhem*). A Vulgata e a Nova Vulgata as leem como um chamado, «O vos omnes», e assim a Igreja canta o versículo na Semana Santa, como palavra de Cristo na paixão; os Padres e os santos o comentam nessa forma. Várias traduções modernas leem uma pergunta.",
+    "opcoes": [
+     {"id": "a", "texto": "«Ó vós todos que passais pelo caminho, olhai e vede»", "nota": "A forma da liturgia e dos comentários; o hebraico admite o chamado.", "recomendada": true},
+     {"id": "b", "texto": "«Nada disso vos toca, a vós todos que passais pelo caminho? Olhai e vede»", "nota": "Mais perto das palavras hebraicas como estão escritas; a nota da liturgia mudaria."}
+    ]
+   }
+  ]
+ }
+}

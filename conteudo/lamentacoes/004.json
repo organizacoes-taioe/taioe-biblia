@@ -1,0 +1,46 @@
+{
+ "livro": "lamentacoes",
+ "cap": 4,
+ "estado": "em preparo",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "O ouro escurecido", "de": 1},
+  {"id": "2", "titulo": "O pecado dos profetas e dos sacerdotes", "de": 13},
+  {"id": "3", "titulo": "Edom e Sião", "de": 21}
+ ],
+ "texto": [
+  {"s": "O ouro escurecido"},
+  {"v": 1, "l": ["Como escureceu o ouro,", "como se alterou o ouro mais fino!", "As pedras sagradas estão espalhadas", "pelas esquinas de todas as ruas."]},
+  {"v": 2, "l": ["Os preciosos filhos de Sião,", "que valiam o seu peso em ouro fino,", "como são tidos agora por vasos de barro,", "obra das mãos do oleiro!"], "np": 1},
+  {"v": 3, "l": ["Até os chacais oferecem o peito", "e amamentam os seus filhotes;", "mas a filha do meu povo se tornou cruel", "como os avestruzes do deserto."], "np": 1},
+  {"v": 4, "l": ["A língua do recém-nascido se colou", "ao seu palato, de sede;", "os pequeninos pediram pão,", "e não havia quem o repartisse com eles."], "np": 1},
+  {"v": 5, "l": ["Os que comiam iguarias", "desfalecem nas ruas;", "os que foram criados na púrpura", "abraçam os monturos."], "np": 1},
+  {"v": 6, "l": ["A iniquidade da filha do meu povo foi maior", "que o pecado de Sodoma,", "que foi destruída num instante", "sem que mãos humanas a tocassem."], "np": 1},
+  {"v": 7, "l": ["Os seus nazireus eram mais puros que a neve,", "mais brancos que o leite;", "o seu corpo era mais rosado que o coral,", "a sua aparência era de safira."], "np": 1},
+  {"v": 8, "l": ["Agora o seu rosto está mais escuro que o carvão,", "não são reconhecidos nas ruas;", "a pele se colou aos seus ossos,", "secou, tornou-se como lenha."], "np": 1},
+  {"v": 9, "l": ["Mais felizes foram os mortos pela espada", "do que os mortos pela fome,", "que definharam, consumidos", "pela falta dos frutos do campo."], "np": 1},
+  {"v": 10, "l": ["As mãos de mulheres compassivas", "cozinharam os próprios filhos,", "que lhes serviram de alimento", "na ruína da filha do meu povo."], "np": 1},
+  {"v": 11, "l": ["O Senhor esgotou o seu furor,", "derramou o ardor da sua ira;", "ateou em Sião um fogo", "que devorou os seus alicerces."], "np": 1},
+  {"v": 12, "l": ["Os reis da terra não acreditavam,", "nem todos os habitantes do mundo,", "que o adversário e o inimigo entrariam", "pelas portas de Jerusalém."], "np": 1},
+  {"s": "O pecado dos profetas e dos sacerdotes"},
+  {"v": 13, "l": ["Foi por causa dos pecados dos seus profetas", "e das iniquidades dos seus sacerdotes,", "que derramaram no meio dela", "o sangue dos justos."]},
+  {"v": 14, "l": ["Vagueavam como cegos pelas ruas,", "manchados de sangue,", "de modo que ninguém podia tocar", "nas suas vestes."], "np": 1},
+  {"v": 15, "l": ["Gritavam-lhes: Afastai-vos! É impuro!", "Afastai-vos, afastai-vos, não toqueis!", "Fugiam, errantes; diziam as nações:", "Não ficarão mais aqui."], "np": 1},
+  {"v": 16, "l": ["A face do Senhor os dispersou,", "ele não olhará mais para eles;", "não respeitaram a pessoa dos sacerdotes,", "nem tiveram piedade dos anciãos."], "np": 1},
+  {"v": 17, "l": ["Os nossos olhos ainda se consumiam", "à espera de um socorro vão;", "da nossa torre de vigia aguardávamos", "uma nação que não podia salvar."], "np": 1},
+  {"v": 18, "l": ["Espreitavam os nossos passos,", "não podíamos andar pelas nossas praças.", "Chegou perto o nosso fim, cumpriram-se os dias;", "sim, chegou o nosso fim."], "np": 1},
+  {"v": 19, "l": ["Os nossos perseguidores foram mais velozes", "que as águias do céu;", "perseguiram-nos pelos montes,", "armaram-nos emboscadas no deserto."], "np": 1},
+  {"v": 20, "l": ["O sopro das nossas narinas, o ungido do Senhor,", "foi apanhado nas suas covas,", "ele, de quem dizíamos: À sua sombra", "viveremos entre as nações."], "np": 1},
+  {"s": "Edom e Sião"},
+  {"v": 21, "l": ["Alegra-te e exulta, filha de Edom,", "que habitas na terra de Us!", "Também a ti chegará a taça:", "ficarás embriagada e te desnudarás."]},
+  {"v": 22, "l": ["Terminou o castigo da tua iniquidade, filha de Sião;", "ele não voltará a te deportar;", "mas castigará a tua iniquidade, filha de Edom,", "e descobrirá os teus pecados."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 3, "apos": "avestruzes", "texto": "O avestruz tinha fama de abandonar os ovos na areia.", "origem": "projeto antigo, revista: sem a remissão"},
+  {"id": "n02", "v": 15, "apos": "impuro", "texto": "Era o grito que o leproso devia dar para que ninguém se aproximasse dele.", "origem": "projeto antigo, revista"},
+  {"id": "n03", "v": 17, "apos": "nação", "texto": "A nação é o Egito, de quem Jerusalém esperou ajuda contra a Babilônia.", "origem": "projeto antigo, revista"},
+  {"id": "n04", "v": 20, "apos": "Senhor", "texto": "O ungido do Senhor é o rei Sedecias, preso pelos babilônios quando fugia da cidade.", "origem": "projeto antigo, revista"},
+  {"id": "n05", "v": 21, "apos": "Edom", "texto": "Os edomitas, povo vizinho e aparentado de Israel, alegraram-se com a queda de Jerusalém e se aproveitaram dela.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}
