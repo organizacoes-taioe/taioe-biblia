@@ -1,0 +1,43 @@
+{
+ "livro": "jeremias",
+ "cap": 15,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Nem Moisés nem Samuel", "de": 1},
+  {"id": "2", "titulo": "Lamento sobre Jerusalém", "de": 5},
+  {"id": "3", "titulo": "Queixa do profeta e resposta do Senhor", "de": 10}
+ ],
+ "texto": [
+  {"s": "Nem Moisés nem Samuel"},
+  {"v": 1, "t": "O Senhor me disse: Ainda que Moisés e Samuel se apresentassem diante de mim, o meu coração não se voltaria para este povo; expulsa-os da minha presença, que se vão!"},
+  {"v": 2, "l": ["E, se te perguntarem: Para onde iremos?, tu lhes responderás: Assim diz o Senhor:", "Quem é para a morte, para a morte;", "quem é para a espada, para a espada;", "quem é para a fome, para a fome;", "quem é para o cativeiro, para o cativeiro."]},
+  {"v": 3, "t": "Mandarei contra eles quatro espécies de flagelos, oráculo do Senhor: a espada para matar, os cães para despedaçar, as aves do céu e os animais da terra para devorar e destruir.", "np": 1},
+  {"v": 4, "t": "Farei deles um motivo de espanto para todos os reinos da terra, por causa de Manassés, filho de Ezequias, rei de Judá, por tudo o que ele fez em Jerusalém."},
+  {"s": "Lamento sobre Jerusalém"},
+  {"v": 5, "l": ["Quem terá compaixão de ti, Jerusalém?", "Quem lamentará a tua sorte?", "Quem se desviará do caminho", "para perguntar como estás?"]},
+  {"v": 6, "l": ["Tu me rejeitaste,", "oráculo do Senhor,", "voltaste-me as costas;", "por isso estendi a mão contra ti e te destruí:", "estou cansado de ter compaixão."], "np": 1},
+  {"v": 7, "l": ["Eu os joeirei com a pá", "às portas da terra;", "privei de filhos e fiz perecer o meu povo,", "pois não se converteram dos seus caminhos."], "np": 1},
+  {"v": 8, "l": ["As suas viúvas se tornaram, diante de mim,", "mais numerosas que a areia do mar;", "trouxe contra as mães dos jovens", "o devastador em pleno meio-dia;", "fiz cair de repente sobre ela", "a angústia e o terror."], "np": 1},
+  {"v": 9, "l": ["A mãe de sete filhos desfalece,", "exala o último suspiro;", "o seu sol se põe quando ainda é dia;", "ela fica envergonhada e confusa.", "E o que deles restar, eu o entregarei à espada", "diante dos seus inimigos,", "oráculo do Senhor."], "np": 1},
+  {"s": "Queixa do profeta e resposta do Senhor"},
+  {"v": 10, "l": ["Ai de mim, minha mãe, por me teres dado à luz,", "homem de briga e de discórdia para toda a terra!", "Não emprestei dinheiro, nem ninguém me emprestou,", "e todos me amaldiçoam."]},
+  {"v": 11, "l": ["O Senhor disse:", "Na verdade, eu te livrarei para o teu bem;", "na verdade, farei que o inimigo te suplique", "no tempo da desgraça e no tempo da angústia."], "np": 1},
+  {"v": 12, "l": ["Pode alguém quebrar o ferro,", "o ferro do norte, e o bronze?"], "np": 1},
+  {"v": 13, "l": ["Os teus bens e os teus tesouros", "entregarei ao saque, sem preço,", "por causa de todos os teus pecados,", "em todo o teu território."], "np": 1},
+  {"v": 14, "l": ["Eu os farei passar, com os teus inimigos,", "para uma terra que não conheces;", "pois um fogo se acendeu na minha ira,", "e arderá contra vós."], "np": 1},
+  {"v": 15, "l": ["Tu sabes, Senhor;", "lembra-te de mim, visita-me", "e vinga-me dos meus perseguidores;", "não me deixes perecer", "por causa da tua paciência com eles;", "sabe que é por ti que suporto os insultos."], "np": 1},
+  {"v": 16, "l": ["Quando encontrei as tuas palavras, eu as devorei;", "a tua palavra foi para mim o gozo", "e a alegria do coração,", "pois sobre mim é invocado o teu nome,", "Senhor, Deus dos exércitos."], "np": 1},
+  {"v": 17, "l": ["Não me sentei na roda dos que se divertem", "para me alegrar com eles;", "por causa da tua mão eu me sentava sozinho,", "pois me encheste de indignação."], "np": 1},
+  {"v": 18, "l": ["Por que a minha dor não tem fim,", "e a minha ferida, incurável,", "recusa ser curada?", "Serás para mim como um riacho enganador,", "de águas com que não se pode contar?"], "np": 1},
+  {"v": 19, "l": ["Por isso assim diz o Senhor:", "Se voltares, eu te farei voltar,", "e estarás diante de mim;", "se separares o que é precioso do que é vil,", "serás como a minha boca.", "Eles é que voltarão a ti,", "e não tu a eles."], "np": 1},
+  {"v": 20, "l": ["Eu farei de ti para este povo", "uma muralha de bronze inexpugnável;", "eles lutarão contra ti,", "mas não te vencerão,", "pois estou contigo", "para te salvar e te livrar,", "oráculo do Senhor."], "np": 1},
+  {"v": 21, "l": ["Eu te livrarei da mão dos maus", "e te resgatarei da mão dos violentos."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Samuel", "texto": "Moisés e Samuel foram os grandes intercessores de Israel: Deus atendeu as orações deles pelo povo.", "origem": "nova"},
+  {"id": "n02", "v": 4, "apos": "Manassés", "texto": "Manassés reinou mais de cinquenta anos, encheu Jerusalém de altares aos ídolos e derramou muito sangue inocente.", "origem": "projeto antigo, refeita"},
+  {"id": "n03", "v": 18, "apos": "riacho enganador", "texto": "Riacho que corre no tempo das chuvas e seca no verão, quando o viajante mais precisa de água.", "origem": "nova"}
+ ],
+ "comentarios": {}
+}

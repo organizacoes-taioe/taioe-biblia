@@ -1,0 +1,44 @@
+{
+ "livro": "jeremias",
+ "cap": 14,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "A grande seca", "de": 1},
+  {"id": "2", "titulo": "Súplica do povo", "de": 7},
+  {"id": "3", "titulo": "A resposta do Senhor", "de": 10},
+  {"id": "4", "titulo": "Lamento e nova súplica", "de": 17}
+ ],
+ "texto": [
+  {"s": "A grande seca"},
+  {"v": 1, "t": "Palavra do Senhor que foi dirigida a Jeremias a respeito da seca."},
+  {"v": 2, "l": ["Judá está de luto,", "as suas portas definham,", "jazem por terra, tristes,", "e sobe o grito de Jerusalém."], "np": 1},
+  {"v": 3, "l": ["Os nobres mandam os seus servos buscar água:", "vão às cisternas,", "não encontram água;", "voltam com os jarros vazios,", "envergonhados e confusos,", "e cobrem a cabeça."], "np": 1},
+  {"v": 4, "l": ["Por causa do solo rachado,", "pois não há chuva na terra,", "os lavradores ficam envergonhados", "e cobrem a cabeça."], "np": 1},
+  {"v": 5, "l": ["Até a corça no campo dá à luz e abandona a cria,", "porque não há erva."], "np": 1},
+  {"v": 6, "l": ["Os jumentos selvagens ficam de pé sobre as colinas nuas,", "aspiram o ar como chacais;", "os seus olhos se apagam,", "porque não há pasto."], "np": 1},
+  {"s": "Súplica do povo"},
+  {"v": 7, "l": ["Ainda que as nossas iniquidades", "testemunhem contra nós,", "age, Senhor, por amor do teu nome;", "sim, as nossas infidelidades são muitas,", "pecamos contra ti."]},
+  {"v": 8, "l": ["Esperança de Israel,", "seu salvador no tempo da angústia,", "por que és como um estrangeiro na terra,", "como um viajante que só se detém para passar a noite?"], "np": 1},
+  {"v": 9, "l": ["Por que és como um homem desnorteado,", "como um guerreiro incapaz de salvar?", "Mas tu estás no meio de nós, Senhor,", "e o teu nome é invocado sobre nós:", "não nos abandones!"], "np": 1},
+  {"s": "A resposta do Senhor"},
+  {"v": 10, "t": "Assim diz o Senhor a este povo: Gostam tanto de andar errantes que não poupam os pés; por isso o Senhor não se agrada deles. Agora ele se lembra das suas iniquidades e castiga os seus pecados."},
+  {"v": 11, "t": "O Senhor me disse: Não intercedas por este povo, para o seu bem.", "np": 1},
+  {"v": 12, "t": "Ainda que jejuem, não escutarei a sua súplica; ainda que ofereçam holocaustos e oblações, não os aceitarei; ao contrário, vou exterminá-los pela espada, pela fome e pela peste."},
+  {"v": 13, "t": "Então eu disse: Ah, Senhor Deus! Eis que os profetas lhes dizem: Não vereis a espada, e a fome não chegará até vós; ao contrário, eu vos darei uma paz verdadeira neste lugar."},
+  {"v": 14, "t": "O Senhor me respondeu: Os profetas profetizam mentiras em meu nome; eu não os enviei, não lhes dei ordens nem lhes falei. Visões mentirosas, adivinhações vazias e as fantasias do seu coração: é isto que eles vos profetizam."},
+  {"v": 15, "t": "Por isso assim diz o Senhor a respeito dos profetas que profetizam em meu nome, sem que eu os tenha enviado, e que dizem: Não haverá espada nem fome nesta terra: pela espada e pela fome acabarão esses profetas;"},
+  {"v": 16, "t": "e as pessoas a quem eles profetizam serão lançadas nas ruas de Jerusalém, vítimas da fome e da espada, e não haverá quem as sepulte, nem a elas, nem às suas mulheres, nem aos seus filhos e filhas; farei cair sobre eles a sua própria maldade."},
+  {"s": "Lamento e nova súplica"},
+  {"v": 17, "l": ["Tu lhes dirás esta palavra:", "Os meus olhos derramam lágrimas", "noite e dia, sem cessar,", "pois a virgem, filha do meu povo,", "foi ferida com uma grande ferida,", "com um golpe mortal."]},
+  {"v": 18, "l": ["Se saio para o campo,", "eis os mortos pela espada;", "se entro na cidade,", "eis os que definham de fome;", "até o profeta e o sacerdote", "andam por uma terra que não conhecem."], "np": 1},
+  {"v": 19, "l": ["Acaso rejeitaste de vez Judá?", "Tens aversão a Sião?", "Por que nos feriste", "sem que haja cura para nós?", "Esperávamos a paz, e nada de bom;", "o tempo da cura, e eis o terror."], "np": 1},
+  {"v": 20, "l": ["Reconhecemos, Senhor, a nossa maldade,", "a iniquidade dos nossos pais:", "pecamos contra ti."], "np": 1},
+  {"v": 21, "l": ["Por amor do teu nome, não nos desprezes,", "não desonres o trono da tua glória;", "lembra-te, não rompas a tua aliança conosco."], "np": 1},
+  {"v": 22, "l": ["Há entre as vaidades das nações quem faça chover?", "Ou podem os céus dar os aguaceiros?", "Não és tu, Senhor, nosso Deus?", "Em ti esperamos,", "pois foste tu que fizeste todas estas coisas."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 3, "apos": "cobrem a cabeça", "texto": "Cobrir a cabeça era sinal de luto e de vergonha.", "origem": "nova"}
+ ],
+ "comentarios": {}
+}

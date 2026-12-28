@@ -1,0 +1,37 @@
+{
+ "livro": "jeremias",
+ "cap": 12,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Por que prospera o caminho dos ímpios?", "de": 1},
+  {"id": "2", "titulo": "O lamento do Senhor pela sua herança", "de": 7},
+  {"id": "3", "titulo": "Os vizinhos de Israel", "de": 14}
+ ],
+ "texto": [
+  {"s": "Por que prospera o caminho dos ímpios?"},
+  {"v": 1, "l": ["Tu és justo, Senhor, quando eu contendo contigo;", "contudo, quero falar contigo sobre a justiça:", "por que prospera o caminho dos ímpios?", "Por que vivem tranquilos todos os traidores?"]},
+  {"v": 2, "l": ["Tu os plantas, e eles lançam raízes,", "crescem e dão fruto;", "tu estás perto da sua boca,", "mas longe do seu íntimo."], "np": 1},
+  {"v": 3, "l": ["Mas tu, Senhor, me conheces, tu me vês", "e provas que o meu coração está contigo.", "Separa-os como ovelhas para o matadouro,", "consagra-os para o dia da matança."], "np": 1},
+  {"v": 4, "l": ["Até quando a terra estará de luto,", "e a erva de todo o campo secará?", "Pela maldade dos seus habitantes", "morrem os animais e as aves,", "pois dizem: Ele não verá o nosso fim."], "np": 1},
+  {"v": 5, "l": ["Se, correndo com os de a pé, te cansas,", "como poderás competir com os cavalos?", "Se só numa terra tranquila te sentes seguro,", "que farás na mata do Jordão?"], "np": 1},
+  {"v": 6, "l": ["Pois até os teus irmãos e a casa do teu pai,", "até eles te traíram,", "também eles gritam atrás de ti a plenos pulmões;", "não confies neles,", "mesmo quando te dizem coisas agradáveis."], "np": 1},
+  {"s": "O lamento do Senhor pela sua herança"},
+  {"v": 7, "l": ["Abandonei a minha casa,", "rejeitei a minha herança;", "entreguei a amada da minha alma", "nas mãos dos seus inimigos."]},
+  {"v": 8, "l": ["A minha herança se tornou para mim", "como um leão na floresta;", "rugiu contra mim,", "por isso eu a odeio."], "np": 1},
+  {"v": 9, "l": ["Acaso a minha herança é para mim", "uma ave de rapina de muitas cores,", "com outras aves de rapina ao seu redor?", "Ide, reuni todos os animais do campo,", "trazei-os para devorar!"], "np": 1},
+  {"v": 10, "l": ["Muitos pastores devastaram a minha vinha,", "pisaram a minha porção;", "fizeram da minha porção preciosa", "um deserto desolado."], "np": 1},
+  {"v": 11, "l": ["Fizeram dela uma desolação;", "desolada, ela está de luto diante de mim;", "toda a terra está devastada,", "e ninguém se importa com isso."], "np": 1},
+  {"v": 12, "l": ["Sobre todas as colinas nuas do deserto", "chegaram os devastadores,", "pois a espada do Senhor devora", "de um extremo ao outro da terra;", "não há paz para ninguém."], "np": 1},
+  {"v": 13, "l": ["Semearam trigo e colheram espinhos,", "cansaram-se sem proveito;", "envergonhai-vos das vossas colheitas,", "por causa do ardor da ira do Senhor."], "np": 1},
+  {"s": "Os vizinhos de Israel"},
+  {"v": 14, "t": "Assim diz o Senhor contra todos os meus maus vizinhos, que atacam a herança que dei ao meu povo Israel: Eis que vou arrancá-los da sua terra e arrancarei do meio deles a casa de Judá."},
+  {"v": 15, "t": "Mas, depois de arrancá-los, voltarei a ter compaixão deles e os farei voltar, cada um à sua herança e cada um à sua terra."},
+  {"v": 16, "t": "E, se aprenderem bem os caminhos do meu povo e jurarem pelo meu nome, dizendo: Pela vida do Senhor!, assim como ensinaram o meu povo a jurar por Baal, então serão edificados no meio do meu povo."},
+  {"v": 17, "t": "Mas, se não escutarem, arrancarei essa nação, a arrancarei e a destruirei, oráculo do Senhor."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 5, "apos": "mata do Jordão", "texto": "As margens do Jordão eram cobertas de mato fechado, onde viviam leões.", "origem": "nova"}
+ ],
+ "comentarios": {}
+}
