@@ -352,6 +352,8 @@ def lxx(codigos=('Joel',), de=1, ate=4):
             continue
         c -= de - 1
         j = marcas[k + 1][0] if k + 1 < len(marcas) else i + 1
+        if k + 1 < len(marcas) and marcas[k + 1][1] != liv:
+            j = min(j, i + 60)  # último versículo do livro: não levar o que vem antes do livro seguinte
         t = _norm_gr(' '.join(palavras[x] for x in range(i, j) if x in palavras))
         _LXX[(c, v)] = (_LXX[(c, v)] + t) if (c, v) in _LXX else t
     return _LXX
