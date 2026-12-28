@@ -1,0 +1,41 @@
+{
+ "livro": "daniel",
+ "cap": 1,
+ "estado": "em preparo",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Os jovens judeus na corte da Babilônia", "de": 1},
+  {"id": "2", "titulo": "A fidelidade de Daniel e dos companheiros", "de": 8}
+ ],
+ "texto": [
+  {"s": "Os jovens judeus na corte da Babilônia"},
+  {"v": 1, "t": "No terceiro ano do reinado de Joaquim, rei de Judá, Nabucodonosor, rei da Babilônia, veio a Jerusalém e a sitiou;"},
+  {"v": 2, "t": "e o Senhor entregou nas suas mãos Joaquim, rei de Judá, e parte dos utensílios da casa de Deus; ele os levou para a terra de Senaar, para a casa do seu deus, e pôs os utensílios na casa do tesouro do seu deus."},
+  {"v": 3, "t": "O rei disse a Asfenez, chefe dos seus eunucos, que trouxesse alguns dos filhos de Israel, de linhagem real e de famílias nobres,", "np": 1},
+  {"v": 4, "t": "jovens sem nenhum defeito, de boa aparência, instruídos em toda a sabedoria, cultos e inteligentes, capazes de servir no palácio do rei, e que lhes ensinasse a literatura e a língua dos caldeus."},
+  {"v": 5, "t": "O rei lhes destinou uma ração diária das iguarias da sua mesa e do vinho que ele mesmo bebia; deviam ser educados durante três anos e, depois, servir diante do rei."},
+  {"v": 6, "t": "Entre eles estavam, dos filhos de Judá, Daniel, Ananias, Misael e Azarias.", "np": 1},
+  {"v": 7, "t": "O chefe dos eunucos lhes deu outros nomes: a Daniel, Baltassar; a Ananias, Sidrac; a Misael, Misac; e a Azarias, Abdênago."},
+  {"s": "A fidelidade de Daniel e dos companheiros"},
+  {"v": 8, "t": "Daniel decidiu no seu coração não se contaminar com as iguarias da mesa do rei nem com o vinho que ele bebia, e pediu ao chefe dos eunucos que lhe permitisse não se contaminar."},
+  {"v": 9, "t": "Deus concedeu a Daniel encontrar favor e simpatia diante do chefe dos eunucos;"},
+  {"v": 10, "t": "mas o chefe dos eunucos disse a Daniel: Tenho medo do meu senhor, o rei, que determinou a vossa comida e a vossa bebida; se ele vir os vossos rostos mais abatidos que os dos outros jovens da vossa idade, poreis em perigo a minha cabeça diante do rei."},
+  {"v": 11, "t": "Daniel disse então ao guarda que o chefe dos eunucos tinha posto sobre Daniel, Ananias, Misael e Azarias:", "np": 1},
+  {"v": 12, "t": "Põe à prova os teus servos, por favor, durante dez dias: que nos deem legumes para comer e água para beber;"},
+  {"v": 13, "t": "depois compara os nossos rostos com os dos jovens que comem as iguarias do rei, e faze com os teus servos conforme o que vires."},
+  {"v": 14, "t": "Ele aceitou a proposta e os pôs à prova durante dez dias.", "np": 1},
+  {"v": 15, "t": "Ao fim dos dez dias, tinham melhor aparência e estavam mais robustos que todos os jovens que comiam as iguarias do rei."},
+  {"v": 16, "t": "Desde então, o guarda retirava as iguarias e o vinho que deviam beber e lhes dava legumes."},
+  {"v": 17, "t": "A estes quatro jovens Deus deu conhecimento e compreensão de toda a literatura e sabedoria; e Daniel entendia toda espécie de visões e de sonhos.", "np": 1},
+  {"v": 18, "t": "Ao fim do tempo que o rei tinha marcado para que fossem apresentados, o chefe dos eunucos os levou à presença de Nabucodonosor."},
+  {"v": 19, "t": "O rei conversou com eles, e entre todos não se encontrou ninguém como Daniel, Ananias, Misael e Azarias; e ficaram ao serviço do rei."},
+  {"v": 20, "t": "Em todas as questões de sabedoria e de inteligência sobre as quais o rei os interrogou, achou-os dez vezes superiores a todos os magos e adivinhos que havia em todo o seu reino."},
+  {"v": 21, "t": "E Daniel ficou ali até o primeiro ano do rei Ciro."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Nabucodonosor", "texto": "Nabucodonosor reinou na Babilônia de 605 a 562 antes de Cristo; foi ele quem tomou Jerusalém e levou o povo de Judá para o exílio.", "origem": "nova: situa o leitor no começo do livro; a do projeto antigo discutia a data e a composição do livro"},
+  {"id": "n02", "v": 8, "apos": "contaminar", "texto": "A comida do rei não seguia as leis de pureza dos judeus e podia vir de sacrifícios aos ídolos.", "origem": "revista do projeto antigo: mais curta"},
+  {"id": "n03", "v": 21, "apos": "Ciro", "texto": "Ciro, rei da Pérsia, tomou a Babilônia em 539 antes de Cristo e deixou os judeus voltarem para a sua terra.", "origem": "revista do projeto antigo: diz quem é Ciro"}
+ ],
+ "comentarios": {}
+}

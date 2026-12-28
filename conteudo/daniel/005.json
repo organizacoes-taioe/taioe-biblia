@@ -1,0 +1,49 @@
+{
+ "livro": "daniel",
+ "cap": 5,
+ "estado": "em preparo",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "O banquete de Baltasar", "de": 1},
+  {"id": "2", "titulo": "Daniel lê a escrita", "de": 13}
+ ],
+ "texto": [
+  {"s": "O banquete de Baltasar"},
+  {"v": 1, "t": "O rei Baltasar deu um grande banquete aos seus mil nobres e bebia vinho diante deles."},
+  {"v": 2, "t": "Sob o efeito do vinho, Baltasar mandou trazer os vasos de ouro e de prata que Nabucodonosor, seu pai, tinha levado do templo de Jerusalém, para que bebessem neles o rei e os seus nobres, as suas mulheres e as suas concubinas."},
+  {"v": 3, "t": "Trouxeram então os vasos de ouro que tinham sido levados do templo, a casa de Deus em Jerusalém, e beberam neles o rei e os seus nobres, as suas mulheres e as suas concubinas:"},
+  {"v": 4, "t": "bebiam vinho e louvavam os seus deuses de ouro e de prata, de bronze, de ferro, de madeira e de pedra."},
+  {"v": 5, "t": "Naquele mesmo instante apareceram dedos de mão humana, que escreviam, diante do candelabro, sobre o reboco da parede do palácio real; e o rei via a mão que escrevia.", "np": 1},
+  {"v": 6, "t": "Então o rosto do rei mudou de cor, os seus pensamentos o perturbaram, as articulações dos seus rins se afrouxaram, e os seus joelhos batiam um no outro."},
+  {"v": 7, "t": "O rei gritou com força que trouxessem os adivinhos, os caldeus e os astrólogos; e disse aos sábios da Babilônia: Quem ler esta escrita e me der a sua interpretação será vestido de púrpura, terá um colar de ouro no pescoço e será o terceiro no governo do meu reino."},
+  {"v": 8, "t": "Entraram então todos os sábios do rei, mas não puderam ler a escrita nem dar ao rei a sua interpretação;"},
+  {"v": 9, "t": "por isso o rei Baltasar ficou muito perturbado, o seu rosto mudou de cor, e os seus nobres ficaram consternados."},
+  {"v": 10, "t": "A rainha, por causa das palavras do rei e dos seus nobres, entrou na sala do banquete e disse: Ó rei, vive para sempre! Não te perturbem os teus pensamentos, e não mude de cor o teu rosto.", "np": 1},
+  {"v": 11, "t": "Há no teu reino um homem em quem está o espírito dos deuses santos; no tempo do teu pai, encontraram-se nele luz, inteligência e sabedoria como a sabedoria dos deuses; e o rei Nabucodonosor, teu pai, o nomeou chefe dos magos, dos adivinhos, dos caldeus e dos astrólogos; sim, o teu pai, ó rei,"},
+  {"v": 12, "t": "porque se encontrou nele, em Daniel, a quem o rei deu o nome de Baltassar, um espírito extraordinário, conhecimento e inteligência para interpretar sonhos, explicar enigmas e resolver problemas. Chame-se, pois, Daniel, e ele dará a interpretação."},
+  {"s": "Daniel lê a escrita"},
+  {"v": 13, "t": "Daniel foi levado à presença do rei, e o rei lhe disse: És tu Daniel, um dos deportados de Judá, que o rei, meu pai, trouxe de Judá?"},
+  {"v": 14, "t": "Ouvi dizer de ti que tens o espírito dos deuses e que se encontraram em ti luz, inteligência e sabedoria extraordinária."},
+  {"v": 15, "t": "Os sábios e os adivinhos foram trazidos à minha presença para ler esta escrita e dar-me a sua interpretação, mas não puderam explicar o sentido destas palavras."},
+  {"v": 16, "t": "Ouvi dizer de ti que podes dar interpretações e resolver problemas; se puderes, pois, ler esta escrita e dar-me a sua interpretação, serás vestido de púrpura, terás um colar de ouro no pescoço e serás o terceiro no governo do meu reino."},
+  {"v": 17, "t": "Daniel respondeu diante do rei: Fica com os teus presentes e dá as tuas recompensas a outro; contudo lerei ao rei a escrita e lhe darei a sua interpretação.", "np": 1},
+  {"v": 18, "t": "Ó rei, o Deus altíssimo deu a Nabucodonosor, teu pai, o reino, a grandeza, a glória e a honra."},
+  {"v": 19, "t": "Por causa da grandeza que lhe deu, todos os povos, nações e línguas tremiam e tinham medo dele: matava a quem queria, deixava viver a quem queria, exaltava a quem queria e humilhava a quem queria."},
+  {"v": 20, "t": "Mas, quando o seu coração se exaltou e o seu espírito se endureceu na soberba, foi deposto do seu trono real, e a sua glória lhe foi tirada;"},
+  {"v": 21, "t": "foi expulso do meio dos filhos dos homens, o seu coração se tornou semelhante ao dos animais, e a sua morada foi com os jumentos selvagens; comia erva como os bois, e o seu corpo foi molhado pelo orvalho do céu, até que reconheceu que o Deus altíssimo domina sobre o reino dos homens e põe sobre ele a quem quer."},
+  {"v": 22, "t": "E tu, Baltasar, seu filho, não humilhaste o teu coração, embora soubesses tudo isso,"},
+  {"v": 23, "t": "mas te levantaste contra o Senhor do céu: trouxeram diante de ti os vasos da sua casa, e tu, os teus nobres, as tuas mulheres e as tuas concubinas bebestes vinho neles; louvaste os deuses de prata e de ouro, de bronze, de ferro, de madeira e de pedra, que não veem, nem ouvem, nem entendem; mas não glorificaste o Deus que tem na mão o teu sopro de vida e todos os teus caminhos."},
+  {"v": 24, "t": "Por isso ele enviou a mão que traçou esta escrita."},
+  {"v": 25, "t": "Esta é a escrita que foi traçada: Mene, Mene, Tequel e Parsin.", "np": 1},
+  {"v": 26, "t": "E esta é a interpretação das palavras: Mene: Deus contou o teu reino e lhe pôs fim;"},
+  {"v": 27, "t": "Tequel: foste pesado na balança e achado em falta;"},
+  {"v": 28, "t": "Peres: o teu reino foi dividido e entregue aos medos e aos persas."},
+  {"v": 29, "t": "Então, por ordem de Baltasar, Daniel foi vestido de púrpura, puseram-lhe no pescoço um colar de ouro, e proclamou-se que ele seria o terceiro no governo do reino.", "np": 1},
+  {"v": 30, "t": "Naquela mesma noite, Baltasar, rei dos caldeus, foi morto."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Baltasar", "texto": "Baltasar governou a Babilônia nos últimos anos antes da conquista persa. O nome não é o mesmo de Baltassar, dado a Daniel.", "origem": "revista do projeto antigo: mais curta"},
+  {"id": "n02", "v": 25, "apos": "Parsin", "texto": "São nomes de pesos: a mina, o siclo e a meia mina (parsin é o plural de peres). Daniel os lê como «contado», «pesado» e «dividido».", "origem": "revista do projeto antigo; saíram a da rainha-mãe («provavelmente»), a da variante da Nova Vulgata em 5,19 e a da queda da Babilônia (já dita em 1,21)"}
+ ],
+ "comentarios": {}
+}
