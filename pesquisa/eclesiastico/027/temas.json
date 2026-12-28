@@ -1,0 +1,111 @@
+{
+ "1": [
+  {
+   "id": "comercio",
+   "titulo": "A estaca entre as pedras: o pecado entre a venda e a compra",
+   "versiculos": [
+    1,
+    2
+   ],
+   "itens": [
+    "lapide-eclo-27-2-estaca-entre-pedras",
+    "rabano-27-2-angustia-do-avarento"
+   ]
+  }
+ ],
+ "2": [
+  {
+   "id": "forno",
+   "titulo": "O forno e a tribulação: a prova que endurece o barro bom",
+   "versiculos": [
+    6
+   ],
+   "itens": [
+    "cipriano-mortalitate-27-6-peste",
+    "agostinho-sermao-monte-27-6-nao-cair",
+    "fulgencio-sermao-27-6-vicente-no-fogo",
+    "bernardo-graus-humildade-27-6-penitente",
+    "granada-27-6-barro-mal-amassado"
+   ]
+  },
+  {
+   "id": "elogiar",
+   "titulo": "«Não elogies ninguém antes de ouvi-lo falar»",
+   "versiculos": [
+    7,
+    8
+   ],
+   "itens": [
+    "tomas-st-2-2-q115-a1-27-8-elogiar",
+    "rabano-27-8-nao-elogiar-antes"
+   ]
+  }
+ ],
+ "3": [
+  {
+   "id": "justica",
+   "titulo": "O manto da justiça e o leão do pecado",
+   "versiculos": [
+    9,
+    11
+   ],
+   "itens": [
+    "rabano-27-9-manto-da-justica",
+    "bossuet-eclo-27-11-leao-do-habito"
+   ]
+  }
+ ],
+ "4": [
+  {
+   "id": "lua",
+   "titulo": "«O tolo muda como a lua»: a inconstância e a firmeza do sábio",
+   "versiculos": [
+    12
+   ],
+   "itens": [
+    "basilio-hexaemeron-27-12-lua-da-alma",
+    "ambrosio-epistolas-27-12-sabio-constante",
+    "cassiano-colacoes-27-12-estrada-real",
+    "afonso-uniformidade-27-12-lua-e-sol"
+   ]
+  }
+ ],
+ "5": [
+  {
+   "id": "segredos",
+   "titulo": "Os segredos do amigo: a confiança que se perde e não volta",
+   "versiculos": [
+    17,
+    20,
+    21,
+    22,
+    24
+   ],
+   "itens": [
+    {
+     "id": "aelredo-amizade-espiritual-27-17-segredos",
+     "texto": "A revelação dos segredos, mais torpe e detestável que tudo, não deixa entre os amigos nenhum amor, nenhuma suavidade, mas enche tudo com a amargura da indignação e salpica tudo com o fel do ódio e da dor. Por isso está escrito: «Quem revela os segredos do amigo perde a confiança»."
+    },
+    "rabano-27-22-amizade-nao-volta",
+    "catecismo-2489-27-17-discricao"
+   ]
+  }
+ ],
+ "6": [
+  {
+   "id": "volta",
+   "titulo": "A pedra, a cova e o laço: o mal que volta para quem o faz",
+   "versiculos": [
+    26,
+    28,
+    29
+   ],
+   "itens": [
+    "lapide-eclo-27-26-adula-pela-frente",
+    "lapide-eclo-27-28-pedra-para-o-alto",
+    "eusebio-salmos-27-28-pedra-para-o-alto",
+    "quodvultdeus-promissoes-27-29-daniel"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "livro": "eclesiastico",
+ "cap": 27,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Os perigos do comércio", "de": 1},
+  {"id": "2", "titulo": "A palavra revela o homem", "de": 5},
+  {"id": "3", "titulo": "A busca da justiça", "de": 9},
+  {"id": "4", "titulo": "A conversa dos tolos", "de": 12},
+  {"id": "5", "titulo": "Os segredos do amigo", "de": 17},
+  {"id": "6", "titulo": "O fingido e o seu castigo", "de": 25},
+  {"id": "7", "titulo": "A ira", "de": 33}
+ ],
+ "texto": [
+  {"s": "Os perigos do comércio"},
+  {"v": 1, "l": ["Por causa do lucro muitos pecaram,", "e quem procura enriquecer desvia o olhar."]},
+  {"v": 2, "l": ["Como a estaca se crava entre as junturas das pedras,", "assim o pecado se aperta entre a venda e a compra."]},
+  {"v": 4, "l": ["Se não te mantiveres com firmeza no temor do Senhor,", "a tua casa depressa será derrubada."], "np": 1},
+  {"s": "A palavra revela o homem"},
+  {"v": 5, "l": ["Como, ao sacudir a peneira, ficam os resíduos,", "assim aparece o refugo do homem nos seus pensamentos."]},
+  {"v": 6, "l": ["O forno prova os vasos do oleiro,", "e a tribulação põe à prova os homens justos."]},
+  {"v": 7, "l": ["Como o fruto mostra o cultivo da árvore,", "assim a palavra mostra o pensamento do coração do homem."]},
+  {"v": 8, "l": ["Não elogies ninguém antes de ouvi-lo falar,", "pois é nisso que se provam os homens."], "np": 1},
+  {"s": "A busca da justiça"},
+  {"v": 9, "l": ["Se buscares a justiça, a alcançarás", "e a vestirás como um manto de glória;", "habitarás com ela, e ela te protegerá para sempre,", "e no dia do julgamento encontrarás apoio."]},
+  {"v": 10, "l": ["As aves se juntam com as da sua espécie,", "e a verdade volta para os que a praticam."], "np": 1},
+  {"v": 11, "l": ["O leão está sempre à espreita da presa;", "assim o pecado, dos que praticam a iniquidade."]},
+  {"s": "A conversa dos tolos"},
+  {"v": 12, "l": ["A conversa do homem piedoso permanece sempre na sabedoria,", "mas o tolo muda como a lua."]},
+  {"v": 13, "l": ["No meio dos insensatos, mede o teu tempo;", "mas no meio dos que refletem, sê assíduo."]},
+  {"v": 14, "l": ["A conversa dos tolos é detestável,", "e o seu riso se deleita no pecado."], "np": 1},
+  {"v": 15, "l": ["A tagarelice de quem jura muito arrepia os cabelos,", "e as suas brigas fazem tapar os ouvidos."]},
+  {"v": 16, "l": ["A briga dos soberbos acaba em sangue,", "e os seus insultos são penosos de ouvir."]},
+  {"s": "Os segredos do amigo"},
+  {"v": 17, "l": ["Quem revela segredos perde a confiança do amigo", "e não encontrará um amigo do seu agrado:"]},
+  {"v": 18, "l": ["ama o teu amigo e une-te a ele com fidelidade;"]},
+  {"v": 19, "l": ["mas, se revelares os seus segredos,", "não corras mais atrás dele."]},
+  {"v": 20, "l": ["Pois, como quem levou o seu morto à sepultura,", "assim é quem perde a amizade do seu próximo;"], "np": 1},
+  {"v": 21, "l": ["e, como quem deixa escapar um pássaro da mão,", "assim deixaste o teu próximo, e não o apanharás mais."]},
+  {"v": 22, "l": ["Não o sigas, pois está longe;", "fugiu como a gazela do laço,", "porque a sua alma está ferida;"]},
+  {"v": 23, "l": ["não poderás mais atá-lo a ti.", "Para o insulto há reconciliação,"]},
+  {"v": 24, "l": ["mas revelar os segredos de um amigo", "é cortar toda esperança."]},
+  {"s": "O fingido e o seu castigo"},
+  {"v": 25, "l": ["Quem pisca o olho trama maldades,", "e quem o conhece se afasta dele."]},
+  {"v": 26, "l": ["Diante de ti ele adoça a boca", "e se admira das tuas palavras;", "mas depois muda de linguagem", "e torce as tuas palavras para te fazer cair."]},
+  {"v": 27, "l": ["Muitas coisas detestei, mas nada como ele,", "e também o Senhor o detestará."]},
+  {"v": 28, "l": ["Quem atira uma pedra para o alto, ela lhe cai sobre a cabeça,", "e o golpe traiçoeiro abre feridas no próprio traidor."], "np": 1},
+  {"v": 29, "l": ["Quem cava uma cova nela cairá;", "quem põe uma pedra no caminho do próximo nela tropeçará;", "quem arma um laço para o outro nele será apanhado."]},
+  {"v": 30, "l": ["Sobre quem trama um plano perverso, este recairá,", "e ele não saberá de onde lhe vem."]},
+  {"v": 31, "l": ["Zombaria e insulto são a sorte do soberbo,", "e o castigo o espreitará como um leão."], "np": 1},
+  {"v": 32, "l": ["Os que se alegram com a queda dos justos", "serão apanhados no laço,", "e a dor os consumirá antes que morram."]},
+  {"s": "A ira"},
+  {"v": 33, "l": ["A ira e o furor são ambos detestáveis,", "e o pecador se agarra a eles."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 2, "apos": "compra", "texto": "O versículo 3 só existe na antiga versão latina e não entra na numeração de hoje.", "origem": "projeto antigo, revista: explica o salto na numeração"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "comercio",
+     "titulo": "A estaca entre as pedras: o pecado entre a venda e a compra",
+     "versiculos": [1, 2],
+     "itens": [
+      {"id": "lapide-eclo-27-2-estaca-entre-pedras", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao Eclesiástico (Commentaria in Ecclesiasticum)", "passagem": "cap. XXVII, vers. 2 (Paris, Vivès, t. X, 1868)", "texto": "Como uma estaca cravada entre pedras unidas e bem ajustadas fica apertada por todos os lados, assim o pecado fica como que espremido entre quem vende e quem compra, quando um quer enganar o outro: o vendedor procura vender mais caro, o comprador, pagar menos; por isso um avalia e elogia a coisa além do justo, e o outro a rebaixa e desdenha.", "link": "https://archive.org/details/commentariainscr10lapi_0", "original": "Sicut palus, id est stipes vel baculus, inter medios lapides invicem conjunctos et compaginatos infixus, ab iis circumquaque quasi premitur et angustiatur, sic et peccatum quasi premitur et angustiatur inter vendentem et ementem, dum uterque alterum vult decipere, ac vendens mercem suam pluris vendere, emens vero minoris emere satagit; ideoque ille rem plus justo aestimat et laudat, hic deprimit et vituperat."},
+      {"id": "rabano-27-2-angustia-do-avarento", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentário ao Eclesiástico (Commentariorum in Ecclesiasticum libri decem)", "passagem": "sobre Eclo 27,2 (PL 109 (coluna não conferida))", "texto": "«Como a estaca se crava entre as junturas das pedras, assim o pecado se aperta entre a venda e a compra». Com a comparação da estaca cravada entre as pedras, ele exprime bem o aperto do avarento entre a compra e a venda: parece-lhe faltar tanto o que tem como o que não tem, pois, temendo perder o que possui e arder por arrebatar o alheio, arde sem cessar no espírito, e sempre o atormenta uma preocupação nociva.", "link": "https://archive.org/details/patrologiaecursu0109mign", "original": "Sicut in medio compaginis lapidum palus figitur, sic et inter medium venditionis et emptionis angustiabitur peccatis. [...] Apte per comparationem pali in medio lapidum fixi, exprimit inter emptionem et venditionem angustiam avari : cui tam deesse videtur quod habet, quam quod non habet : quia dum timet amittere quod possidet, et aliena rapere, animo incessanter ardet, semper illum sollicitudo noxia torquet."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "forno",
+     "titulo": "O forno e a tribulação: a prova que endurece o barro bom",
+     "versiculos": [6],
+     "itens": [
+      {"id": "cipriano-mortalitate-27-6-peste", "autor": "São Cipriano de Cartago", "sobre": "bispo de Cartago (c. 200–258), mártir", "obra": "Sobre a mortalidade (De mortalitate)", "passagem": "Cap. sobre as provações em tempo de peste (PL 4, col. 591)", "texto": "Quando grassa alguma devastação, então a nossa força se aperfeiçoa, então a fé, se provada permanece firme, é coroada, como está escrito: «O forno prova os vasos do oleiro, e a tribulação põe à prova os homens justos». É isto, enfim, o que distingue a nós dos outros que não conhecem a Deus: eles se queixam e murmuram na adversidade, mas a nós a adversidade não nos afasta da verdade da virtude e da fé, antes nos fortalece na dor.", "link": "https://mlat.uzh.ch/browser/cps_2.CypCar.DeMor", "original": "vastitas aliqua grassatur, tunc virtus nostra perficitur, tunc fides, si tentata perstiterit, coronatur, sicut scriptum est: Vasa figuli probat fornax, et homines justos tentatio tribulationis. Hoc denique inter nos et caeteros interest, qui Deum nesciunt, quod illi in adversis queruntur et murmurant, nos adversa non avocant a virtutis et fidei veritate, sed corroborant in dolore."},
+      {"id": "agostinho-sermao-monte-27-6-nao-cair", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "O sermão do Senhor na montanha (De sermone Domini in monte)", "passagem": "2, 9, 32 (PL 34, col. 1283)", "texto": "Aqui não se reza para não sermos tentados, mas para não sermos lançados dentro da tentação: como se alguém que deve necessariamente ser examinado pelo fogo não pedisse para não ser tocado pelo fogo, mas para não se queimar. Pois «o forno prova os vasos do oleiro, e a tribulação põe à prova os homens justos». José, portanto, foi tentado pela sedução do pecado impuro, mas não foi lançado dentro da tentação.", "link": "https://mlat.uzh.ch/browser/cps_2.AugHip.DeSeDoI", "original": "Non ergo hic oratur, ut non tentemur, sed ut non inferamur in tentationem: tanquam si quispiam cui necesse est igne examinari, non oret ut igne non contingatur, sed ut non exuratur. Vasa enim figuli probat fornax, et homines justos tentatio tribulationis. Joseph ergo tentatus est illecebra stupri, sed non est illatus in tentationem:"},
+      {"id": "fulgencio-sermao-27-6-vicente-no-fogo", "autor": "São Fulgêncio de Ruspe", "sobre": "bispo de Ruspe (467–533)", "obra": "Sermões (Sermones)", "passagem": "Sermão sobre São Vicente, mártir (PL 65, col. 745)", "texto": "Ferido de muitas maneiras, o mártir Vicente não abandonava o combate, mas o recomeçava com mais ardor. Dirias que a chama o endurecia e não o queimava, como o forno do oleiro que recebe o barro mole e o devolve duro. Ele podia dizer a Daciano, o governador que o torturava: a minha carne já não se importa com o teu fogo, porque a minha força secou como um caco de louça. Pois com verdade está escrito: «O forno prova os vasos do oleiro, e a tribulação põe à prova os homens justos». Vicente foi provado e cozido naquele fogo; Daciano, porém, ardeu e rachou.", "link": "https://mlat.uzh.ch/browser/cps_2.FulRus.Sermon15", "original": "Multiplici vulnerum varietate confossus, non deserebat pugnam, sed acrius iterabat. Putes quod cum duraret flamma, non ureret; et tanquam figuli fornax lutum molle suscipiens duram redderet terram. Poterat martyr noster dicere Datiano: Jam non curat ignes tuos caro mea: quia exaruit velut testa virtus mea. Quia veraciter scriptum est: Vasa figuli probat fornax, et homines justos tentatio tribulationis. Probatus atque decoctus est illo igne Vincentius. Datianus vero arsit et crepuit. Si enim non ardebat, unde fumabat? Quid erant verba irascentis, nisi fumus ardentis? Ergo martyri nostro refrigerium in corde habenti flammas extrinsecus admovebat; sed ipse facibus furoris accensus, tanquam clibanus intus ardebat, et habitatorem suum diabolum concremabat. Per furiosas enim quas audistis Datiani voces, per truces oculos et minaces vultus, per turbulentos totius corporis motus, ille habitator ejus interior se movebat, per haec signa visibilia, tanquam per sui vasculi quod impleverat crepantes rimulas prodebatur. Non tantum cruciabat martyrem flamma, quantum illum vastabat insania."},
+      {"id": "bernardo-graus-humildade-27-6-penitente", "autor": "São Bernardo de Claraval", "sobre": "abade cisterciense (1090–1153), Doutor da Igreja", "obra": "Os graus da humildade e da soberba (De gradibus humilitatis et superbiae)", "passagem": "18, 47 (PL 182, col. 967)", "texto": "«O forno prova os vasos do oleiro», e a tribulação distingue os verdadeiros penitentes. Quem se arrepende de verdade não tem horror ao trabalho da penitência, mas abraça com paciência, na consciência silenciosa, tudo o que lhe é imposto pela culpa que odeia.", "link": "https://mlat.uzh.ch/browser/cps_2.BerCla.DeGrHuE", "original": "Vasa figuli probat fornax, et tribulatio vere poenitentes discernit. Qui enim veraciter poenitet, laborem poenitentiae non abhorret: sed quidquid sibi pro culpa quam odit injungitur, tacita conscientia patienter amplectitur."},
+      {"id": "granada-27-6-barro-mal-amassado", "autor": "Frei Luís de Granada", "sobre": "dominicano espanhol (1504–1588), pregador e escritor espiritual; venerável", "obra": "Vida do Venerável Mestre João de Ávila e sermões (Obras, t. XIV)", "passagem": "Obras, ed. Cuervo, t. XIV (Madri, ed. Fr. Justo Cuervo)", "texto": "Os fracos na virtude são como barro mal amassado, que estoura no forno; como cana oca, que se dobra a qualquer sopro de vento; como o insensato que constrói a casa sobre a areia, e qualquer tempestade a derruba. Só isto deve bastar para que os fracos e desanimados reconheçam, envergonhados, a pouca firmeza que têm na virtude.", "link": "https://archive.org/details/obrascue14luisuoft", "original": "son como barro mal amasado que revienta en el horno, son como caña vana que con cualquier soplo de viento se muda, y finalmente son como el loco que funda su casa sobre arena, y así cualquiera tempestad la derriba. Esto solo debe bastar para que se conozcan y avergüencen los flacos y pusilánimes de la poca firmeza y constancia que tienen en la virtud."}
+     ]
+    },
+    {
+     "id": "elogiar",
+     "titulo": "«Não elogies ninguém antes de ouvi-lo falar»",
+     "versiculos": [7, 8],
+     "itens": [
+      {"id": "tomas-st-2-2-q115-a1-27-8-elogiar", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Suma Teológica (Summa Theologiae)", "passagem": "II-II, q. 115, a. 1, ad 1 (Leonina, Corpus Thomisticum)", "texto": "É adulação querer elogiar alguém por aquilo em que não merece elogio: ou porque é mau, como diz o salmo que o pecador é louvado nos desejos da sua alma; ou porque ainda não é certo, como diz o Eclesiástico: «Não elogies ninguém antes de ouvi-lo falar», e ainda: «Não elogies um homem pela sua aparência»; ou também quando se pode temer que o louvor humano o leve à vanglória.", "link": "https://www.corpusthomisticum.org/sth3109.html", "original": "Pertinet autem ad adulationem si aliquis velit aliquem laudare in quibus non est laudandus, quia forte mala sunt, secundum illud, laudatur peccator in desideriis animae suae; vel quia non sunt certa, secundum illud Eccli. XXVII, ante sermonem ne laudes virum, et iterum Eccli. XI, non laudes virum in specie sua; vel etiam si timeri possit ne humana laude ad inanem gloriam provocetur"},
+      {"id": "rabano-27-8-nao-elogiar-antes", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentário ao Eclesiástico (Commentariorum in Ecclesiasticum libri decem)", "passagem": "sobre Eclo 27,8 (PL 109 (coluna não conferida))", "texto": "«Não elogies ninguém antes de ouvi-lo falar, pois é nisso que se provam os homens». Se a palavra do homem anuncia o seu pensamento, convém que ninguém elogie o outro antes de o ter comprovado digno de elogio por sinais claros; e como a Escritura muitas vezes põe a palavra pelas obras, pode-se aqui entender a palavra como ação: que não elogiemos ninguém antes de provadas as suas boas ações.", "link": "https://archive.org/details/patrologiaecursu0109mign", "original": "Ante sermonem non laudes virum: haec enim tentatio est hominum. [...] Si sermo viri enuntiat cogitatum illius, decet ergo ut nemo alterum laudet, antequam eum dignum laude manifestis indiciis probet; et quia sermo saepe in Scripturis pro operibus ponitur, potest hic sermo pro actione accipi, ut neminem ante probationem bonorum actuum laudemus."}
+     ]
+    }
+   ]
+  },
+  "3": {
+   "temas": [
+    {
+     "id": "justica",
+     "titulo": "O manto da justiça e o leão do pecado",
+     "versiculos": [9, 11],
+     "itens": [
+      {"id": "rabano-27-9-manto-da-justica", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentário ao Eclesiástico (Commentariorum in Ecclesiasticum libri decem)", "passagem": "sobre Eclo 27,9 (PL 109 (coluna não conferida))", "texto": "«Se buscares a justiça, a alcançarás e a vestirás como um manto de glória». Quem segue a justiça, ensinando com retidão e vivendo bem, há de alcançá-la quando for recompensado com a vida eterna. Vestirá, pois, como um manto de glória e habitará com ela. O manto é a túnica que desce até os calcanhares. E que é essa túnica até os calcanhares, senão a obra levada ao fim? Como a túnica comprida cobre o corpo até o calcanhar, assim a boa ação nos cobre, diante dos olhos de Deus, até o termo da vida. Por isso se manda por Moisés oferecer no altar também a cauda da vítima: para que todo bem que começamos o completemos perseverando até o fim.", "link": "https://archive.org/details/patrologiaecursu0109mign", "original": "Si sequaris justitiam, apprehendes illam, et indues quasi poderem honoris. [...] Qui ergo sequitur justitiam recte docendo et bene conversando, hic apprehendet eam, quando pro illa vita remunerabitur aeterna. Induet ergo quasi poderem honoris, et inhabitabit cum ea. Poderis est tunica usque ad talos pertingens. Quid est ergo talaris tunica, nisi actio consummata? Quasi enim protensa tunica talum corporis cooperit, cum bona actio ante Dei oculos usque ad vitae nos terminum tegit. Unde et per Moysen cauda hostiae in altare offerri praecipitur, ut videlicet omne bonum quod incipimus, etiam perseveranti fine compleamus."},
+      {"id": "bossuet-eclo-27-11-leao-do-habito", "autor": "Jacques-Bénigne Bossuet", "sobre": "bispo de Meaux (1627–1704), pregador e escritor; não canonizado", "obra": "Notas ao Eclesiástico (Libri Salomonis, Ecclesiasticus cum notis)", "passagem": "cap. XXVII, nota ao vers. 11 (Paris, 1732 (digitalização da base))", "texto": "Como o leão à espreita da presa, assim os pecados, quando já criaram o costume de pecar, atacam de repente, como de um esconderijo, e arrebatam os desprevenidos.", "link": "https://archive.org/details/bub_gb_nboTmYFdmqkC", "original": "Leo venationi: sic peccata, ubi consuetudinem peccandi fecerunt, repente ac tamquam ex occulto irruunt et imparatos rapiunt."}
+     ]
+    }
+   ]
+  },
+  "4": {
+   "temas": [
+    {
+     "id": "lua",
+     "titulo": "«O tolo muda como a lua»: a inconstância e a firmeza do sábio",
+     "versiculos": [12],
+     "itens": [
+      {"id": "basilio-hexaemeron-27-12-lua-da-alma", "autor": "São Basílio Magno", "sobre": "bispo de Cesareia da Capadócia (c. 330–379), Doutor da Igreja", "obra": "Homilias sobre os seis dias da criação (Hexaemeron)", "passagem": "Homilia 6, 10 (PG 29, col. 141-144)", "texto": "Que te entristeça mais uma alma que adquiriu a virtude, depois faz o bem desaparecer por falta de atenção e nunca permanece na mesma disposição, mas muda e se transforma sem cessar pela inconstância do propósito. Verdadeiramente, segundo o que foi dito, «o insensato muda como a lua».", "link": "https://www.phys.uoa.gr/~nektar/orthodoxy/paterikon/basil_the_great_six_days_of_creation.htm", "original": "λυπείτω σε πλέον ψυχὴ ἀρετὴν\nκτησαμένη, καὶ διὰ ἀπροσεξίας τὸ καλὸν ἀφανίζουσα, καὶ μηδέποτε ἐπὶ τῆς αὐτῆς διαθέσεως\nμένουσα, ἀλλὰ πυκνὰ τρεπομένη καὶ μεταβαλλομένη διὰ τὸ τῆς γνώμης ἀνίδρυτον. Τῷ ὄντι γὰρ,\nκατὰ τὸ εἰρημένον, Ὁ ἄφρων ὡς σελήνη ἀλλοιοῦται."},
+      {"id": "ambrosio-epistolas-27-12-sabio-constante", "autor": "Santo Ambrósio", "sobre": "bispo de Milão (c. 340–397), Doutor da Igreja", "obra": "Cartas (Epistolae)", "passagem": "Carta a Simpliciano sobre a liberdade do sábio (PL 16, col. 1085)", "texto": "Muito antes disso o filho de Davi disse: «O tolo muda como a lua». O sábio, ao contrário, não se deixa quebrar pelo medo, não muda diante do poder, não se exalta na prosperidade, não se afunda na tristeza, porque onde há sabedoria há força de ânimo, constância e fortaleza. O sábio é, pois, sempre o mesmo no seu ânimo; não diminui nem aumenta com as mudanças das coisas, nem flutua como criança, levado por todo vento de doutrina, mas permanece perfeito em Cristo, fundado na caridade, enraizado na fé.", "link": "https://mlat.uzh.ch/browser/cps_2.AmbMed.EpClI", "original": "Sed multo hoc prius David filius dixit, qui ait: Stultus sicut luna mutatur. Sapiens enim non metu frangitur, non potestate mutatur, non attollitur prosperis, non tristibus mergitur; ubi enim sapientia, ibi virtus animi, ibi constantia et fortitudo. Sapiens ergo idem est animo, non minuitur, non augetur rerum mutationibus: nec ut parvulus fluctuat, ut circumferatur omni vento doctrinae, sed manet perfectus in Christo, fundatus charitate, radicatus fide."},
+      {"id": "cassiano-colacoes-27-12-estrada-real", "autor": "São João Cassiano", "sobre": "monge e abade em Marselha (c. 360–c. 435), mestre da vida monástica", "obra": "Conferências (Collationes)", "passagem": "6, sobre os perfeitos e os fracos (PL 49, col. 656)", "texto": "Daqueles que mudam a cada acontecimento que sobrevém, conforme a sua qualidade e variedade, se diz: «O tolo muda como a lua». Pois assim como dos sábios perfeitos se diz: «Para os que amam a Deus, todas as coisas concorrem para o bem», assim dos fracos e tolos se declara: «Para o homem insensato tudo é adverso»; nem aproveita com a prosperidade nem se corrige com a adversidade.", "link": "https://mlat.uzh.ch/browser/cps_2.JoaCas.Collat", "original": "De illis vero qui per singulos incurrentes casus pro eorum qualitate ac varietate mutantur, ita dicitur: Stultus autem sicut luna mutatur. Ut enim de perfectis sapientibus dicitur: Diligentibus Deum omnia cooperantur ad bonum, ita de infirmis pronuntiatur ac stultis, Omnia adversa viro insipienti; nec enim prosperis rebus proficit, nec emendatur adversis."},
+      {"id": "afonso-uniformidade-27-12-lua-e-sol", "autor": "Santo Afonso Maria de Ligório", "sobre": "bispo de Sant'Agata dei Goti (1696–1787), fundador dos Redentoristas, Doutor da Igreja", "obra": "Conformidade com a vontade de Deus (Uniformità alla volontà di Dio)", "passagem": "cap. sobre os frutos da conformidade (Opere ascetiche, IntraText)", "texto": "O tolo, isto é, o pecador, muda como a lua, que hoje cresce e amanhã mingua: hoje o verás rir, amanhã chorar; hoje manso, amanhã furioso como um tigre. E por quê? Porque o seu contentamento depende da prosperidade ou da adversidade que encontra, e por isso muda como mudam as coisas que lhe acontecem.", "link": "https://web.archive.org/web/2024id_/https://www.intratext.com/IXT/ITASA0000/_P37L.HTM", "original": "Lo stolto, cioè il peccatore, si muta come la luna, ch'oggi cresce, domani manca: oggi lo vedrai ridere, domani piangere: oggi mansueto, domani stizzato come una tigre; e perché? Perché la sua contentezza dipende dalle prosperità o avversità che incontra, e perciò si muta come si mutano le cose che gli accadono."}
+     ]
+    }
+   ]
+  },
+  "5": {
+   "temas": [
+    {
+     "id": "segredos",
+     "titulo": "Os segredos do amigo: a confiança que se perde e não volta",
+     "versiculos": [17, 20, 21, 22, 24],
+     "itens": [
+      {"id": "aelredo-amizade-espiritual-27-17-segredos", "autor": "Santo Aelredo de Rievaulx", "sobre": "abade cisterciense (1110–1167)", "obra": "A amizade espiritual (De spirituali amicitia)", "passagem": "3, sobre o que desfaz a amizade (PL 195, col. 682)", "texto": "A revelação dos segredos, mais torpe e detestável que tudo, não deixa entre os amigos nenhum amor, nenhuma suavidade, mas enche tudo com a amargura da indignação e salpica tudo com o fel do ódio e da dor. Por isso está escrito: «Quem revela os segredos do amigo perde a confiança».", "link": "https://mlat.uzh.ch/browser/cps_2.AelRie.DeSpAm", "original": "Secretorum revelatio, qua nihil est turpius, nihil exsecrabilius, nihil amoris, nihil suavitatis relinquens inter amicos, sed omnia replens amaritudine indignationis, et odii atque doloris felle cuncta conspergens. Hinc scriptum est. Qui denudat arcana amici perdit fidem. Et paulo post. Denudare amici mysteria, desperatio est animae infelicis Quid enim infelicius illo, qui perdit fidem, et desperatione languescit?"},
+      {"id": "rabano-27-22-amizade-nao-volta", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentário ao Eclesiástico (Commentariorum in Ecclesiasticum libri decem)", "passagem": "sobre Eclo 27,20 (PL 109 (coluna não conferida))", "texto": "«Fugiu como a gazela do laço, porque a sua alma está ferida». Neste ponto a sabedoria mostra em que a amizade é mais ferida: no mal da traição e da maldade, porque com isso se perde a confiança, não se guarda a justiça da amizade, desfaz-se toda a caridade e se faz fugir o afeto do amigo. E acrescenta uma bela comparação: assim como a ave que escapa do caçador e a gazela que foge do laço já não voltam por vontade própria, assim a amizade ferida pela infidelidade não terá mais nenhuma recuperação com o infiel.", "link": "https://archive.org/details/patrologiaecursu0109mign", "original": "Effugit enim quasi caprea de laqueo, quoniam vulnerata est anima ejus. [...] Hoc ergo capitulo ostendit sapientia in quo maxime laeditur amicitia : in malo utique proditionis et nequitiae, quia per ipsam perdit fidem, et non conservat amicitiae aequitatem , et idcirco omnem dissipat charitatem , et effugere a se facit amici dilectionem. Cui pulchram adhibet comparationem , quoniam sicut avis de aucupio et caprea effugiet de laqueo spontaneam ultra non habet reversionem , sic amicitia laesa per infidelitatem , nullam deinceps cum infideli habebit recuperationem"},
+      {"id": "catecismo-2489-27-17-discricao", "autor": "Catecismo da Igreja Católica", "obra": "Catecismo da Igreja Católica", "passagem": "n. 2489 (vatican.va (edição portuguesa))", "texto": "O bem e a segurança dos outros, o respeito pela vida privada e o bem comum são razões suficientes para calar o que não deve ser conhecido ou para falar com discrição. Muitas vezes, o dever de evitar o escândalo exige rigorosa discrição. Ninguém é obrigado a revelar a verdade a quem não tem o direito de conhecê-la.", "link": "https://www.vatican.va/archive/cathechism_po/index_new/p3s2cap2_2196-2557_po.html", "original": "O bem e a segurança de outrem, o respeito pela vida privada e pelo bem comum, são razões suficientes para calar o que não deve ser conhecido ou para usar uma linguagem discreta. Muitas vezes, o dever de evitar o escândalo impõe uma estrita discrição. Ninguém é obrigado a revelar a verdade a quem não tem o direito de a conhecer."}
+     ]
+    }
+   ]
+  },
+  "6": {
+   "temas": [
+    {
+     "id": "volta",
+     "titulo": "A pedra, a cova e o laço: o mal que volta para quem o faz",
+     "versiculos": [26, 28, 29],
+     "itens": [
+      {"id": "lapide-eclo-27-26-adula-pela-frente", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao Eclesiástico (Commentaria in Ecclesiasticum)", "passagem": "cap. XXVII, vers. 26 (Paris, Vivès, t. X, 1868)", "texto": "Na tua presença, diante dos teus olhos, ele compõe a boca e o rosto para os agrados e arranja palavras doces, que te servem de isca para conquistar a tua afeição; finge até admirar e venerar o que dizes, como coisa sábia e prudente; mas depois, na tua ausência, muda de linguagem.", "link": "https://archive.org/details/commentariainscr10lapi_0", "original": "In tua praesentia tuisque oculis componet os vultumque ad blanditias, et verba dulcia concinnabit, quibus te inescet et in sui amorem rapiat, ideoque et finget se tuos sermones, quasi doctos et prudentes, suspicere et admirari; at tandem, in tua absentia, pervertet os suum"},
+      {"id": "lapide-eclo-27-28-pedra-para-o-alto", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao Eclesiástico (Commentaria in Ecclesiasticum)", "passagem": "cap. XXVII, vers. 28 (Paris, Vivès, t. X, 1868)", "texto": "Como a pedra atirada para o alto muitas vezes torna a cair sobre a cabeça de quem a atirou, que está perto, bem debaixo dela, assim o golpe traiçoeiro fere o próprio traidor: o mal que tramas contra o outro volta-se contra ti.", "link": "https://archive.org/details/commentariainscr10lapi_0", "original": "Sicut lapis jactus in altum saepe supra jacientis, utpote vicini, imo suppositi, caput recidit, ita plaga dolosa ipsum dolosum dividet et vulnerabit, hoc est, malum quod alteri machinaris in te revolvetur."},
+      {"id": "eusebio-salmos-27-28-pedra-para-o-alto", "autor": "Eusébio de Cesareia", "sobre": "bispo de Cesareia (c. 263–339), o primeiro historiador da Igreja; escritor eclesiástico, não canonizado", "obra": "Comentário aos salmos (Commentaria in Psalmos)", "passagem": "Salmo 36 (37), 22 (PG 23, col. 332)", "texto": "Assim como quem atira uma pedra para o alto a atira sobre a própria cabeça, assim quem lança maldições contra o justo, como a maldição não pode manter-se contra ele, há de recebê-la de volta sobre si mesmo.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/", "original": "Ὥσπερ\nγὰρ ὁ βάλλων λίθον εἰς ὕψος ἐπὶ τὴν κεφαλὴν ἑαυτοῦ βάλλει, οὕτως ὁ κατάραις\nβάλλων τὸν δίκαιον, διὰ τὸ μὴ δύνασθαι κατάραν ἵστασθαι κατ' αὐτοῦ, ἀντιστρέφουσαν\nαὐτὴν εἰς ἑαυτὸν λήψεται."},
+      {"id": "quodvultdeus-promissoes-27-29-daniel", "autor": "Quodvultdeus (atribuído)", "sobre": "bispo de Cartago (m. c. 453), discípulo de Agostinho; a autoria da obra é discutida", "obra": "O livro das promessas e predições de Deus (De promissionibus et praedictionibus Dei)", "passagem": "Sobre Daniel na cova dos leões (PL 51, col. 810)", "texto": "Vendo Daniel vivo e ileso, o rei deu glória ao verdadeiro Deus, mandou tirá-lo da cova e lançou nela os que o tinham acusado, e logo foram devorados à vista dele. Nisto se cumpriu também a profecia que diz: «Quem cava uma cova para o próximo nela cairá; quem arma um laço para o próximo nele perecerá».", "link": "https://mlat.uzh.ch/browser/cps_2.AucInc.DePrEtP", "original": "Quem vivum illaesumque respiciens, Deo vero dans gloriam, educi de lacu praecepit, eosque qui Danielem criminati erant, in lacum misit; et devorati sunt continuo in conspectu ejus. In his etiam suppleta est prophetia, dicens: Qui foveam fodit proximo, incidet in eam. Et qui statuet laqueum proximo, peribit in illo."}
+     ]
+    }
+   ]
+  }
+ }
+}
