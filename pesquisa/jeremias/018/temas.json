@@ -8,7 +8,10 @@
    ],
    "itens": [
     "tomas-jr18-2-descer-a-casa-do-oleiro",
-    "crisostomo-jr18-2-a-vista-torna-clara"
+    {
+     "id": "crisostomo-jr18-2-a-vista-torna-clara",
+     "texto": "A vista tornava a palavra mais digna de fé e mais clara."
+    }
    ]
   },
   {
@@ -19,9 +22,11 @@
     4
    ],
    "itens": [
-    "2clemente-8-jr18-4-barro-nas-maos-do-artifice",
-    "origenes-hom18-jr18-1-ainda-nas-maos-do-oleiro",
-    "origenes-hom18-jr18-4-cair-das-maos-do-oleiro"
+    {
+     "id": "2clemente-8-jr18-4-barro-nas-maos-do-artifice",
+     "texto": "Enquanto estamos na terra, façamos penitência. Porque somos barro na mão do artífice: assim como o oleiro, quando faz um vaso e este se deforma ou se quebra em suas mãos, torna a modelá-lo, mas, se já o lançou no forno, não pode mais socorrê-lo, assim também nós, enquanto estamos neste mundo, arrependamo-nos de todo o coração do mal que fizemos na carne, para sermos salvos pelo Senhor enquanto temos tempo de penitência."
+    },
+    "origenes-hom18-jr18-1-ainda-nas-maos-do-oleiro"
    ]
   },
   {
@@ -34,8 +39,14 @@
    ],
    "itens": [
     "metodio-epifanio-jr18-3-oleiro-refaz-o-homem",
-    "hilario-salmos-jr18-4-vaso-refeito-ressurreicao",
-    "cirilo-isaias-jr18-6-remodelados-para-vida-santa"
+    {
+     "id": "hilario-salmos-jr18-4-vaso-refeito-ressurreicao",
+     "texto": "Quando diz do mesmo oleiro: «E ele fez outro vaso, como agradou aos seus olhos», entende-se que significa também aquela restauração dos corpos ressuscitados que há de acontecer segundo a vontade de Deus."
+    },
+    {
+     "id": "cirilo-isaias-jr18-6-remodelados-para-vida-santa",
+     "texto": "Convém saber que também o profeta Jeremias foi enviado à casa do oleiro, para vê-lo trabalhar; e, como o barro se desfez e foi remodelado em outro vaso, Deus lhe disse: «Porventura não posso fazer convosco como este oleiro, casa de Israel? Eis que, como o barro do oleiro, assim sois vós nas minhas mãos». [...] E que também nós somos remodelados espiritualmente para uma vida santa e belíssima."
+    }
    ]
   },
   {
@@ -46,7 +57,10 @@
    ],
    "itens": [
     "ruperto-trindade-jr18-6-nao-censurar-os-dedos",
-    "bernardo-diversis40-jr18-6-lembra-te-que-es-barro",
+    {
+     "id": "bernardo-diversis40-jr18-6-lembra-te-que-es-barro",
+     "texto": "«Porventura, como o barro na mão do oleiro, não estais vós também na minha mão?», diz o Senhor. Se ele fez de ti um vaso para a honra, por que ousaste fazer-te vaso para a desonra?"
+    },
     "escriva-forja-875-barro-nas-maos-do-oleiro",
     "cirilo-romanos-jr18-4-vasos-para-honra"
    ]
@@ -61,8 +75,10 @@
     10
    ],
    "itens": [
-    "crisostomo-mateus-jr18-9-ameaca-e-promessa",
-    "teodoreto-jr18-7-nao-desespereis",
+    {
+     "id": "crisostomo-mateus-jr18-9-ameaca-e-promessa",
+     "texto": "Para que uns, desesperados pelas sentenças de castigo, não se tornem mais endurecidos, nem outros, pelas promessas de bens, fiquem mais relaxados, Deus cura as duas coisas com essas palavras, como se dissesse: «Ainda que eu ameace, não desesperes, pois podes fazer penitência e desfazer a minha sentença, como os ninivitas»."
+    },
     "jeronimo-carta-jr18-7-deus-julga-o-presente",
     "cassiano-coll17-jr18-7-ameaca-que-se-abranda"
    ]
@@ -91,8 +107,7 @@
    ],
    "itens": [
     "dionisio-jr18-11-endireitar-atos-afetos-esforcos",
-    "jeronimo-jr18-12-desesperamos",
-    "dionisio-jr18-12-desesperamos-da-salvacao"
+    "jeronimo-jr18-12-desesperamos"
    ]
   }
  ],
@@ -107,7 +122,6 @@
    ],
    "itens": [
     "jeronimo-jr18-14-neve-do-libano-nome-estavel",
-    "teodoreto-jr18-14-fontes-que-nao-falham",
     "teodoreto-jr18-13-virgem-orgulhosa-da-beleza"
    ]
   },
@@ -118,8 +132,14 @@
     15
    ],
    "itens": [
-    "jeronimo-jr18-15-veredas-pisadas-dos-santos",
-    "cassiano-coll24-jr18-15-fora-da-estrada-real"
+    {
+     "id": "jeronimo-jr18-15-veredas-pisadas-dos-santos",
+     "texto": "O povo abandona as veredas antigas e eternas, que são as pisadas pelas pegadas de todos os santos que honram a Deus. Estes, porém, andaram por um caminho não batido e, abandonado o culto de Deus, veneraram os ídolos."
+    },
+    {
+     "id": "cassiano-coll24-jr18-15-fora-da-estrada-real",
+     "texto": "De tais pessoas diz o Senhor também em outro lugar, pelo profeta: «O meu povo se esqueceu de mim, oferecendo libações em vão e tropeçando nos seus caminhos, nas veredas antigas, para andar por elas num caminho não batido». Pois os caminhos dos que nada fazem, segundo a sentença de Salomão, estão cobertos de espinhos, mas os dos fortes são batidos; e assim, desviando-se da estrada real, não poderão chegar àquela cidade-mãe, para onde o nosso curso deve sempre dirigir-se sem se desviar."
+    }
    ]
   },
   {
@@ -129,8 +149,14 @@
     17
    ],
    "itens": [
-    "teodoreto-jr18-17-a-nuca-e-nao-o-rosto",
-    "tomas-jr18-17-costas-e-nao-o-rosto"
+    {
+     "id": "teodoreto-jr18-17-a-nuca-e-nao-o-rosto",
+     "texto": "Pode-se entender também assim: de quem se desvia de nós não vemos o rosto, mas a nuca; a palavra de Deus indica, pois, que ele se desvia deles."
+    },
+    {
+     "id": "tomas-jr18-17-costas-e-nao-o-rosto",
+     "texto": "Anuncia, em terceiro lugar, a retirada do auxílio divino. «As costas», à maneira de um homem irado. Dt 32: «Esconderei deles a minha face e verei o fim que terão»."
+    }
    ]
   }
  ],
@@ -144,7 +170,10 @@
    "itens": [
     "crisostomo-jr18-18-curar-a-acao-nao-calar-o-profeta",
     "teodoreto-jr18-18-tres-dons-do-profeta",
-    "tomas-jr18-18-feri-lo-com-a-lingua"
+    {
+     "id": "tomas-jr18-18-feri-lo-com-a-lingua",
+     "texto": "Mostra também o modo de perseguir: «com a língua», difamando e acusando. «Não prestemos atenção», como se temessem as ameaças dele. Sl 63: «Afiaram como espada as suas línguas, firmaram-se numa palavra maligna». Eclo 28: «O golpe do açoite faz um vergão, mas o golpe da língua quebra os ossos»."
+    }
    ]
   },
   {
@@ -154,10 +183,15 @@
     20
    ],
    "itens": [
-    "bernardo-feria4-jr18-20-cova-e-mansidao-de-cristo",
+    {
+     "id": "bernardo-feria4-jr18-20-cova-e-mansidao-de-cristo",
+     "texto": "Grande é a iniquidade deles; mas não é maior a tua bondade, Senhor? Muito maior, de todo modo. «Acaso se paga o mal pelo bem», diz ele, «pois cavaram uma cova para a minha alma?» Cavaram, sem dúvida, a cova da impaciência, oferecendo muitíssimas e enormes ocasiões de indignação. Mas que é a cova deles diante do abismo da tua mansidão? Pagando o bem com o mal, cavaram uma cova; mas a caridade não se irrita, não se precipita, jamais acaba, não cai na cova, e, pelos males que recebe, acumula bens."
+    },
     "cirilo-thesaurus-jr18-20-jeremias-mediador",
-    "tomas-jr18-20-cristo-fala-o-bem-por-nos",
-    "bernardo-carta224-jr18-20-intercedi-e-fui-enganado"
+    {
+     "id": "tomas-jr18-20-cristo-fala-o-bem-por-nos",
+     "texto": "Sobre aquela palavra, «para falar em favor deles», note-se que Cristo fala o bem em nosso favor para alcançar o perdão. Lc 23: «Pai, perdoa-lhes, porque não sabem o que fazem»."
+    }
    ]
   },
   {
@@ -170,7 +204,10 @@
    ],
    "itens": [
     "dionisio-jr18-21-23-tres-modos-de-entender-imprecacao",
-    "crisostomo-jr18-21-imprecacoes-para-nao-danar"
+    {
+     "id": "crisostomo-jr18-21-imprecacoes-para-nao-danar",
+     "texto": "Pede a completa eliminação de alguns, para que não persistam e façam mal aos demais."
+    }
    ]
   }
  ]

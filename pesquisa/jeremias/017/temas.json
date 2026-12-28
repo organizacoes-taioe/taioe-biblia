@@ -9,8 +9,14 @@
    "itens": [
     "origenes-jr17-1-pecado-gravado-no-coracao",
     "jeronimo-jr17-1-estilete-e-diamante",
-    "teodoreto-jr17-1-consciencia-incorruptivel",
-    "ambrosio-jr17-1-fe-e-culpa-escritas",
+    {
+     "id": "teodoreto-jr17-1-consciencia-incorruptivel",
+     "texto": "Nada é mais forte que a consciência; pois são firmes as letras nela gravadas: ainda que todos os homens deem bom testemunho, a consciência não suporta a maldade dos que mentem, mas é picada, é aguilhoada, e pronuncia uma sentença que ninguém suborna."
+    },
+    {
+     "id": "ambrosio-jr17-1-fe-e-culpa-escritas",
+     "texto": "Escrita está a tua fé, escrita está também a tua culpa, como disse Jeremias: «Escrita está, Judá, a tua culpa com estilete de ferro e unha de diamante». E está escrita, diz, no teu peito e no teu coração. [...] A culpa está, pois, onde está a graça; mas a culpa se escreve com o estilete, a graça se traça pelo Espírito."
+    },
     "tomas-jr17-1-escrito-em-diamante-ate-o-perdao"
    ]
   },
@@ -36,10 +42,22 @@
     5
    ],
    "itens": [
-    "agostinho-jr17-5-nem-em-si-mesmo",
-    "agostinho-jr17-5-nem-no-justo-ministro",
-    "basilio-jr17-5-nem-no-proprio-trabalho",
-    "cipriano-jr17-5-nao-confiar-em-homem"
+    {
+     "id": "agostinho-jr17-5-nem-em-si-mesmo",
+     "texto": "Maldito é todo aquele, como atestam as palavras divinas, que põe a esperança no homem; e por isso quem a põe em si mesmo fica preso no laço dessa maldição. [...] Por isso não devemos pedir senão ao Senhor Deus tudo o que esperamos, seja fazer o bem, seja alcançar a recompensa das boas obras."
+    },
+    {
+     "id": "agostinho-jr17-5-nem-no-justo-ministro",
+     "texto": "Quem põe a esperança num homem, mesmo num que saiba ser justo e inocente, é maldito. Por isso o apóstolo Paulo repreende os que diziam ser de Paulo, e diz: «Acaso Paulo foi crucificado por vós? Ou foi em nome de Paulo que fostes batizados?»"
+    },
+    {
+     "id": "basilio-jr17-5-nem-no-proprio-trabalho",
+     "texto": "Quem põe a esperança em si mesmo, ou naquele que se encarregou de prover às necessidades, e considera o próprio trabalho ou o do companheiro como recurso suficiente para viver, corre o perigo de cair, por ter posto a esperança no homem, na maldição que diz: «Maldito o homem que põe a esperança no homem»."
+    },
+    {
+     "id": "cipriano-jr17-5-nao-confiar-em-homem",
+     "texto": "«Maldito o homem que põe a esperança no homem». É ao Senhor que se deve suplicar, é o Senhor que se deve aplacar com a nossa satisfação, ele que disse que há de negar quem o negar, e que sozinho recebeu do Pai todo o julgamento."
+    }
    ]
   },
   {
@@ -49,7 +67,6 @@
     5
    ],
    "itens": [
-    "agostinho-jr17-5-braco-de-carne",
     "jeronimo-jr17-5-carne-por-braco",
     "crisostomo-jr17-5-deus-quer-que-dependamos",
     "catecismo-150-jr17-5-so-em-deus-fe-absoluta"
@@ -74,10 +91,19 @@
     8
    ],
    "itens": [
-    "crisostomo-jr17-6-arbusto-sem-fruto",
-    "teodoreto-jr17-8-arvore-regada-nao-em-egito",
+    {
+     "id": "crisostomo-jr17-6-arbusto-sem-fruto",
+     "texto": "Aqui alude a Sedecias, que recorreu ao faraó contra o rei da Babilônia. Essa árvore é sem fruto e vive sempre nos desertos, sem ser cultivada para nada e sem se cobrir de frutos."
+    },
+    {
+     "id": "teodoreto-jr17-8-arvore-regada-nao-em-egito",
+     "texto": "Compara o que confia em Deus a uma planta continuamente regada, que o calor mais forte não prejudica e que dá sempre o fruto na estação. E não disse isso em vão, mas para exortar a não confiar no socorro dos egípcios, e sim a atrair, pela mudança de vida, o auxílio divino."
+    },
     "crisostomo-jr17-7-esperanca-que-basta",
-    "granada-jr17-5-8-duas-esperancas-areia-e-rocha"
+    {
+     "id": "granada-jr17-5-8-duas-esperancas-areia-e-rocha",
+     "texto": "Por isso com muita razão se comparam uns àquele homem do Evangelho que edificou a sua casa sobre a areia, a qual à primeira tempestade que se levantou veio ao chão; e os outros ao que a edificou sobre rocha viva, e por isso ficou firme e segura contra todas as águas [...]. E não menos elegantemente o profeta Jeremias declara esta mesma diferença com outra formosíssima comparação."
+    }
    ]
   },
   {
@@ -87,7 +113,10 @@
     9
    ],
    "itens": [
-    "bernardo-jr17-9-coracao-opaco-a-si-mesmo",
+    {
+     "id": "bernardo-jr17-9-coracao-opaco-a-si-mesmo",
+     "texto": "Se ao menos o próprio espírito que está no homem pudesse conhecer tudo o que é do homem, o seu testemunho sem dúvida bastaria. Mas, na verdade, o coração do homem é mau e impenetrável até para si mesmo, a ponto de ignorar em grande parte o presente e de não poder de modo nenhum conhecer o próprio futuro."
+    },
     "tomas-jr17-9-nem-o-homem-conhece-o-proprio-coracao",
     "bernardo-jr17-9-buscar-ajuda-no-alto"
    ]
@@ -111,10 +140,14 @@
     11
    ],
    "itens": [
-    "ambrosio-jr17-11-perdiz-e-a-voz-de-cristo",
-    "origenes-jr17-11-perdiz-voz-de-jesus",
-    "jeronimo-jr17-11-perdiz-ricos-insensatos",
-    "tomas-jr17-11-perdiz-abandonada-riquezas-injustas"
+    {
+     "id": "ambrosio-jr17-11-perdiz-e-a-voz-de-cristo",
+     "texto": "Imitador da perdiz é o diabo, que se esforça por roubar o que o Criador eterno gerou; e, se consegue reunir alguns insensatos e sem o vigor do próprio juízo, aquecendo-os com os atrativos do corpo, logo que a voz de Cristo penetra nesses pequenos, eles se vão e se dirigem àquela mãe que, como a ave, abraça os seus filhotes com amor materno."
+    },
+    {
+     "id": "jeronimo-jr17-11-perdiz-ricos-insensatos",
+     "texto": "Os que escreveram a história natural, tanto dos animais e das aves como das árvores e das ervas (os principais dos quais são, entre os gregos, Aristóteles e Teofrasto, e entre nós, Plínio Segundo), dizem que a natureza da perdiz é esta: rouba os ovos de outra perdiz, isto é, alheios, deita-se sobre eles e os aquece; e quando a ninhada cresce, voa para longe dela e abandona a mãe estranha. [...] Assim são os ricos que arrebatam o alheio e, sem pensar no juízo de Deus, fazem riquezas sem justiça, as quais deixam no meio do tempo, arrebatados por morte súbita, quando se lhes diz: «Insensato, nesta noite reclamarão de ti a tua alma; e as coisas que preparaste, de quem serão?» E nada é mais insensato que não prever o fim e julgar eterno o que é breve."
+    }
    ]
   }
  ],
@@ -127,9 +160,11 @@
     13
    ],
    "itens": [
-    "crisostomo-jr17-12-trono-que-nada-derruba",
-    "atanasio-jr17-13-fonte-nunca-seca",
-    "agostinho-jr17-13-perdiz-e-terra"
+    {
+     "id": "crisostomo-jr17-12-trono-que-nada-derruba",
+     "texto": "«Trono de glória». Fala do reino de Deus, que ninguém pode tomar nem vencer, e que subsiste por si mesmo, ainda que não houvesse ninguém. «Santuário». Não o templo nem coisa alguma desse gênero, mas só Deus."
+    },
+    "atanasio-jr17-13-fonte-nunca-seca"
    ]
   },
   {
@@ -139,8 +174,14 @@
     13
    ],
    "itens": [
-    "jeronimo-jr17-13-jesus-escreve-no-chao",
-    "ambrosio-jr17-13-na-terra-ou-no-ceu"
+    {
+     "id": "jeronimo-jr17-13-jesus-escreve-no-chao",
+     "texto": "Mas Jesus, inclinando-se, escrevia com o dedo na terra: isto é, os pecados dos que acusavam e os de todos os mortais, segundo o que está escrito no profeta: «Os que te abandonam serão escritos na terra»."
+    },
+    {
+     "id": "ambrosio-jr17-13-na-terra-ou-no-ceu",
+     "texto": "Escrevia na terra com o dedo com que escrevera a Lei. Os pecadores são escritos na terra, os justos no céu, como lês que foi dito aos discípulos: «Alegrai-vos porque os vossos nomes estão escritos nos céus»."
+    }
    ]
   },
   {
@@ -151,8 +192,14 @@
    ],
    "itens": [
     "origenes-jr17-14-o-medico-que-basta-tocar",
-    "agostinho-jr17-14-sana-me-contra-pelagio",
-    "ambrosio-jr17-14-igreja-confessa-as-feridas",
+    {
+     "id": "agostinho-jr17-14-sana-me-contra-pelagio",
+     "texto": "Cura-me, Senhor, diz, e ficarei curado; salva-me, e serei salvo. Que me dizem os vãos com as suas vaidades: «Tu te salvas, se quiseres?» «Cura-me, Senhor, e ficarei curado»."
+    },
+    {
+     "id": "ambrosio-jr17-14-igreja-confessa-as-feridas",
+     "texto": "A tua família não diz: «Estou sã, não preciso de médico»; mas diz: «Cura-me, Senhor, e ficarei curado; salva-me, e serei salvo». Aliás, a figura da tua Igreja está naquela mulher que se aproximou por trás e tocou a franja da tua veste, dizendo consigo: «Se tocar a sua veste, ficarei salva». Esta Igreja, pois, confessa as suas feridas e deseja que sejam curadas."
+    },
     "bernardo-jr17-14-clamar-antes-de-consentir"
    ]
   },
@@ -164,19 +211,11 @@
     16
    ],
    "itens": [
-    "teodoreto-jr17-16-paciencia-do-profeta",
+    {
+     "id": "teodoreto-jr17-16-paciencia-do-profeta",
+     "texto": "Censuram a demora do castigo e julgam falsa a profecia, porque tu adias o castigo; mas eu, mesmo vendo essa insensibilidade deles, não quis que caíssem nos males."
+    },
     "lapide-jr17-15-onde-esta-a-palavra-do-senhor"
-   ]
-  },
-  {
-   "id": "seguir",
-   "titulo": "Seguir o Senhor sem desejar a glória dos homens",
-   "versiculos": [
-    16
-   ],
-   "itens": [
-    "ambrosio-jr17-16-seguir-jesus-sem-cansaco",
-    "bernardo-jr17-16-gloria-dos-homens-dura-pouco"
    ]
   },
   {
@@ -189,7 +228,10 @@
    "itens": [
     "afonso-jr17-17-nao-me-sejas-terror-na-hora-da-morte",
     "teodoreto-jr17-17-18-amparo-contra-a-trama",
-    "isidoro-jr17-18-dupla-ruina"
+    {
+     "id": "isidoro-jr17-18-dupla-ruina",
+     "texto": "A capa dobrada é uma veste de duas voltas, com a qual são figuradamente vestidos os que são condenados com pena temporal e com condenação eterna. Por isso diz Jeremias: «Ruína sobre ruína», isto é, dupla condenação, aqui e no século futuro. E o mesmo em outro lugar: «Esmaga-os com dupla ruína», isto é, com dupla pena, a presente e a futura."
+    }
    ]
   }
  ],

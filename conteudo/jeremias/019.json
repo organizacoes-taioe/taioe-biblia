@@ -29,5 +29,80 @@
  "notas": [
   {"id": "n01", "v": 13, "apos": "terraços", "texto": "As casas tinham o teto plano, e nele se prestava culto aos astros.", "origem": "nova"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "olhos",
+     "titulo": "O jarro diante dos anciãos: ensinar também pelos olhos",
+     "versiculos": [1, 2],
+     "itens": [
+      {"id": "jeronimo-jr19-1-ensinar-pelos-olhos", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Jeremias (Commentaria in Jeremiam)", "passagem": "livro IV, sobre Jr 19,1-2 (PL 24)", "texto": "A divina Escritura quer que o povo seja ensinado não só pelos ouvidos, mas também pelos olhos. Pois (como já dissemos) o que chega ao espírito pela vista se grava mais na mente do que o que chega pelo ouvido.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInJe", "original": "Vult autem Scriptura divina, non solum auribus doceri populum, sed et oculis. Magis enim (ut jam diximus) mente retinetur quod visu, quam quod auditu ad animum pervenit"},
+      {"id": "lapide-jr19-2-pregacao-que-se-ve-no-vale", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Jeremias (Commentaria in Ieremiam prophetam)", "passagem": "sobre Jr 19,2 (Vivès)", "texto": "Deus via que os judeus, duros e obstinados, não se moviam com palavras; por isso lhes fez um sermão de coisas, isto é, uma representação viva, ou melhor, pôs diante dos olhos deles a sua própria morte e sepultura.", "link": "https://archive.org/details/lapide_commentariainscr12lapi", "original": "Videbat enim Judcos duros et pervicaces verbis non moveri; itaque realem eis dedit concionem, scilicet vivam representationem, imo inspectionem suc mortis et sepuleri."},
+      {"id": "dionisio-jr19-1-anciaos-primeiros-a-ouvir", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Exposição sobre o profeta Jeremias (Enarratio in Ieremiam prophetam)", "passagem": "sobre Jr 19 (Opera omnia, t. 9, Montreuil, 1899–1900)", "texto": "O sentido é que leve um jarro de barro e, consigo, alguns daqueles anciãos. Pois eles especialmente deviam ouvir a palavra de Deus e levar o povo a fazê-lo.", "link": "https://archive.org/details/operaomniainunum09deni", "original": "Vel sensus est, quod accipiat lagunculam luteam, et quosdam de senioribus istis secum. Isti namque specialiter debuerunt audire verbum Dei, 2 atque ad hoc vulgum inducere."}
+     ]
+    },
+    {
+     "id": "ben-enom",
+     "titulo": "O vale de Ben-Enom: a pregação no lugar do pecado",
+     "versiculos": [2, 6],
+     "itens": [
+      {"id": "crisostomo-jr19-2-no-lugar-do-pecado", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Fragmentos sobre Jeremias, das cadeias (Fragmenta in Jeremiam)", "passagem": "sobre Jr 19,2 (PG 64)", "texto": "Para lhes recordar aquele lugar, o benefício de outrora e o afastamento de Deus que veio depois, mandou o profeta dizer naquele mesmo lugar o que ia dizer.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/Fragmenta%20in%20Jeremiam.pdf", "original": "Ὡς οὖν τόπου ὑπομνῆσαι αὐτοὺς, καὶ τῆς προτέρας εὐεργεσίας, καὶ τῆς μετὰ ταῦτα τοῦ Θεοῦ ἀποστροφῆς, ἐπὶ τοῦ τόπου ἐκείνου προσέταξεν εἰπεῖν, ἅπερ ἔμελλε λέγειν ὁ προφήτης."},
+      {"id": "jeronimo-mateus-jr19-6-nome-da-geena", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Mateus (Commentaria in Matthaeum)", "passagem": "livro I, sobre Mt 10,28 (PL 26)", "texto": "O nome de geena não se encontra nos livros antigos, mas é o Salvador o primeiro a empregá-lo. Procuremos, pois, qual seja a origem desta expressão. Lemos mais de uma vez que houve um ídolo de Baal junto de Jerusalém, ao pé do monte Moriá, onde corre Siloé. Este vale e a planície de um pequeno campo eram regados, cobertos de bosques e cheios de delícias, e nele havia um bosque consagrado ao ídolo. A tal loucura chegara o povo de Israel que, abandonando a vizinhança do templo, ali imolava vítimas, e as delícias venciam o rigor da religião, e queimavam os filhos aos demônios, ou a eles os consagravam. E aquele lugar chamava-se geennom, isto é, vale dos filhos de Enom. Isto escrevem com toda a amplitude o livro dos Reis, o dos Paralipômenos e Jeremias. E Deus ameaça encher o próprio lugar de cadáveres dos mortos, de modo que já não se chame Tofet e Baal, mas se chame Poliândrio, isto é, túmulo dos mortos.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInMa3", "original": "Nomen gehennae, in veteribus libris non invenitur, sed primum a Salvatore ponitur. Quaeramus ergo quae sit sermonis hujus occasio. Idolum Baal fuisse juxta Jerusalem ad radices montis Moria, in quibus Siloe fluit, non semel legimus . Haec vallis et parvi campi planities, irrigua erat et nemorosa, plenaque deliciis, et lucus in ea idolo consecratus. In tantam autem dementiam populus Israel venerat, ut deserta templi vicinia ibi hostias immolaret, et rigorem religionis deliciae vincerent, filiosque suos daemoniis incenderent vel initiarent. Et appellabatur locus ille gehennom, id est, vallis filiorum [ Al. filii] Hennom. Hoc Regum volumen , et Paralipomenon , et Jeremias scribunt plenissime. Et comminatur Deus se locum ipsum impleturum cadaveribus 63 mortuorum, ut nequaquam vocetur Tophet et Baal; sed vocetur Polyandrium, id est, tumulus mortuorum."},
+      {"id": "lapide-jr19-6-do-vale-ameno-ao-vale-da-matanca", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Jeremias (Commentaria in Ieremiam prophetam)", "passagem": "sobre Jr 19,6 (Vivès)", "texto": "Como se dissesse: este vale já não se chamará, como antes, Tofet, isto é, ameno, ou ainda tof, isto é, do tamborim e das danças, mas «vale da Matança».", "link": "https://archive.org/details/lapide_commentariainscr12lapi", "original": "g: d. Hzc vallis non voeabitur, uti ante, Topheth, id est amoena; vel etiam toph, id est tympani et chorearum ; sed « Vallis occisionis, »"}
+     ]
+    },
+    {
+     "id": "retinirao",
+     "titulo": "«Retinirão os ouvidos»: o espanto diante do castigo",
+     "versiculos": [3, 7],
+     "itens": [
+      {"id": "tomas-jr19-3-retinirao-os-ouvidos", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário a Jeremias (In Jeremiam prophetam expositio)", "passagem": "cap. 19, lição 1 (Corpus Thomisticum)", "texto": "Anunciando a pena: «assim diz o Senhor», […] «retinirão», como por um abalo do coração causado pelo espanto, assim como pelo abalo de um grande estrondo.", "link": "https://www.corpusthomisticum.org/cph.html", "original": "Praedicens poenam: haec dicit dominus (...) tinnient, quasi ex commotione cordis prae stupore, sicut ex commotione magni soni."},
+      {"id": "tomas-jr19-7-frustrarei-os-planos", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário a Jeremias (In Jeremiam prophetam expositio)", "passagem": "cap. 19, lição 1 (Corpus Thomisticum)", "texto": "A dissipação do conselho: «e dissiparei o conselho de Judá», isto é, o que tinha planejado, combater Nabucodonosor, «neste lugar», porque ali foram mortos. Jó 5: «Apanha os sábios na sua própria astúcia e dissipa o conselho dos perversos».", "link": "https://www.corpusthomisticum.org/cph.html", "original": "Consilii dissipationem: et dissipabo consilium Juda, quod debellare Nabuchodonosor cogitaverat, in loco isto, quia ibi occisi sunt: Job 5: apprehendit sapientes in astutia sua, et consilium pravorum dissipat."}
+     ]
+    },
+    {
+     "id": "inocentes",
+     "titulo": "O sangue dos inocentes, «coisa que eu não ordenei»",
+     "versiculos": [4, 5],
+     "itens": [
+      {"id": "dionisio-jr19-4-sangue-de-inocentes", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Exposição sobre o profeta Jeremias (Enarratio in Ieremiam prophetam)", "passagem": "sobre Jr 19,4 (Opera omnia, t. 9, Montreuil, 1899–1900)", "texto": "«E encheram este lugar com o sangue de inocentes», isto é, das crianças que sacrificaram aos ídolos e dos justos que mataram, sobretudo nos dias de Manassés, rei de Judá.", "link": "https://archive.org/details/operaomniainunum09deni", "original": "et repleverunt locum istum sanguine innocentium, id est pueB rorum quos idolis sacrificaverunt, et justoruin quos occiderunt, potissime in diebus Manassa^ regis Juda"},
+      {"id": "dionisio-jr19-5-coisa-que-nao-ordenei-antes-proibi", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Exposição sobre o profeta Jeremias (Enarratio in Ieremiam prophetam)", "passagem": "sobre Jr 19 (Opera omnia, t. 9, Montreuil, 1899–1900)", "texto": "«Coisa que eu não ordenei», antes a proibi, «nem disse» que fizessem tais coisas, «nem me veio ao coração», por complacência ou consentimento.", "link": "https://archive.org/details/operaomniainunum09deni", "original": "Qucv non prcvcepi, imo prohibui, neque locutus sum, ut facerent talia, nec ascenderunt in cor meum per complacenG tiam vel consensum."},
+      {"id": "jeronimo-jr19-5-nem-me-veio-ao-coracao", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Jeremias (Commentaria in Jeremiam)", "passagem": "livro IV, sobre Jr 19,5 (PL 24)", "texto": "Coisas que o Senhor nem pensou, nem disse, nem lhe vieram ao coração. Não que Deus ignorasse o futuro, mas diz que desconhece o que é indigno de ser conhecido por ele, segundo aquela palavra do Evangelho: «Apartai-vos de mim, vós que praticais a iniquidade, não vos conheço».", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInJe", "original": "Quae Dominus nec cogitavit, nec locutus est, nec ascenderunt in cor ejus. Non quo Deus futura nescierit, sed quod indigna sua notitia ignorare se dicat, juxta illud Evangelicum: Discedite a me, operarii iniquitatis, nescio vos"}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "jarro-quebrado",
+     "titulo": "O barro mole e o vaso cozido, que já não se conserta",
+     "versiculos": [10, 11],
+     "itens": [
+      {"id": "origenes-hom18-jr19-11-barro-mole-e-barro-cozido", "autor": "Orígenes", "sobre": "mestre de Alexandria (c. 185–c. 254), escritor eclesiástico, não canonizado; texto da tradução latina de Rufino", "obra": "Homilias sobre Jeremias (Homiliae in Jeremiam)", "passagem": "homilia XVIII, 1 (GCS 6 (= PG 13))", "texto": "Enquanto era de barro cru, se se quebrava, mesmo já tendo recebido forma, por ser ainda barro podia voltar a ser massa e ser feito uma segunda vez; mas, quando depois de barro já se tornou louça cozida e foi endurecido pelo fogo, então não era possível que, uma vez quebrada, se consertasse.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Origenes_PG%2011-17/In%20Jeremiam.pdf", "original": "ὅτε μὲν γὰρ πήλινον ἦν, εἰ κατεάχθη, κἂν ἤδη μεμορφωμένον ᾖ, ἐπεὶ πήλινον ἦν, ἐνεδέχετο πάλιν εἶναι φύραμα δεύτερον καὶ κτισθῆναι δεύτερον· ὅτε δὲ μετὰ τὸ πήλινον γέγονεν ἤδη ὀστράκινον καὶ ὑπὸ τοῦ πυρὸς ἐστόμωται, τότε οὐχ οἷόν <τε> ἦν μετὰ τὴν συντριβὴν τοῦ ὀστρακίνου θεραπείαν γενέσθαι αὐτῷ."},
+      {"id": "lapide-jr19-11-so-deus-pode-restaurar", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Jeremias (Commentaria in Ieremiam prophetam)", "passagem": "sobre Jr 19 (Vivès)", "texto": "Em segundo lugar, e melhor: «assim quebrarei», isto é, cumprirei inteiramente o castigo da ruína com que os ameacei, de modo que no presente sejam de todo esmagados e não possam restaurar-se por si mesmos; mas só por mim, depois de setenta anos, como em outra era, numa nova comunidade.", "link": "https://archive.org/details/lapide_commentariainscr12lapi", "original": "Secundo et, melius, « sic conteram,» id est, sic vindictam excidii, quam eis minatus sum, plene explebo, ut in presenti prorsus conterantur, nec per se instaurari possint; sed a me solo post septuaginta annos, quasi alio seculo, in aliam rempublicam"},
+      {"id": "crisostomo-jr19-11-sem-esperanca-desprezada", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Fragmentos sobre Jeremias, das cadeias (Fragmenta in Jeremiam)", "passagem": "sobre Jr 19,11 (PG 64)", "texto": "Dei-vos esperança de salvação; disse: «Farei voltar a nação, os cativos e o reino»; não destes atenção. Retiro também este consolo, corto também estas esperanças.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/Fragmenta%20in%20Jeremiam.pdf", "original": "ἔδωκα ὑμῖν σωτηρίας ἐλπίδα· εἶπον· Ἀποστρέψω τὸ ἔθνος, καὶ τὴν αἰχμαλωσίαν, καὶ τὴν βασιλείαν οὐ προσέσχετε. Ἀναιρῶ καὶ ταύτην τὴν παραμυθίαν, ἐκκόπτω καὶ ταύτας τὰς ἐλπίδας."}
+     ]
+    },
+    {
+     "id": "terracos",
+     "titulo": "Os ídolos nos terraços das casas",
+     "versiculos": [12, 13],
+     "itens": [
+      {"id": "teodoreto-jr19-13-nas-proprias-casas", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Interpretação de Jeremias (Interpretatio in Jeremiam)", "passagem": "sobre Jr 19,12-13 (PG 81)", "texto": "Ameaça também a casa real de ruína e toda a cidade de desolação, porque não só em público, mas também nas próprias casas ofereciam libações e sacrifícios aos ídolos.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Jeremiam.pdf", "original": "Ἀπειλεῖ δὲ καὶ τῇ βασιλικῇ οἰκίᾳ τὴν κατάλυσιν, καὶ πάσῃ τῇ πόλει τὴν ἐρημίαν· ἐπειδήπερ οὐ μόνον δημοσίᾳ, ἀλλὰ καὶ ἐν αὐταῖς ταῖς οἰκίαις, σπονδὰς τοῖς εἰδώλοις καὶ θυσίας προσέφερον."}
+     ]
+    },
+    {
+     "id": "atrio",
+     "titulo": "No átrio da casa do Senhor: a cabeça dura para não escutar",
+     "versiculos": [14, 15],
+     "itens": [
+      {"id": "jeronimo-jr19-14-15-no-atrio-as-causas", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Jeremias (Commentaria in Jeremiam)", "passagem": "livro IV, sobre Jr 19,14-15 (PL 24)", "texto": "Volta, põe-se no átrio da casa do Senhor e fala a toda a multidão, que não quisera ir ao lugar de Tofet […] E, para que não julguemos cruel a sentença, apresenta as razões pelas quais há de trazer os males. Porque, diz, endureceram a cerviz para não escutar as minhas palavras: nem mesmo depois de muitas impiedades quiseram fazer penitência.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInJe", "original": "revertitur et stat in atrio domus Domini, et universae loquitur multitudini, quae ad locum Thopheth ire noluerat, [...] Et ne putemus crudelem esse sententiam, reddit causas, cur inducturus sit mala. Quoniam, inquit, induraverunt cervicem suam, ut non audirent sermones meos: ne post multas quidem impietates, volentes agere poenitentiam"},
+      {"id": "tomas-jr19-14-15-do-vale-ao-templo", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário a Jeremias (In Jeremiam prophetam expositio)", "passagem": "cap. 19, lição 3 (Corpus Thomisticum)", "texto": "Depois de ter dito ao povo o que precede no vale de Tofet, volta ao templo, para anunciá-lo ao povo que não quis segui-lo. […] At 7: «Homens de cerviz dura, incircuncisos de coração e de ouvidos, vós sempre resististes ao Espírito Santo».", "link": "https://www.corpusthomisticum.org/cph.html", "original": "Postquam dixerat praedicta in valle Tophet ad populum, revertitur ad templum, ut annuntiaret ea populo qui ipsum sequi noluit. Et planum est. Act. 7: dura cervice, et incircumcisis cordibus, et auribus, vos semper spiritui sancto restitistis"}
+     ]
+    }
+   ]
+  }
+ }
 }

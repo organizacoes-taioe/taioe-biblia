@@ -9,8 +9,14 @@
    ],
    "itens": [
     "jeronimo-jr19-1-ensinar-pelos-olhos",
-    "lapide-jr19-2-pregacao-que-se-ve-no-vale",
-    "dionisio-jr19-1-anciaos-primeiros-a-ouvir"
+    {
+     "id": "lapide-jr19-2-pregacao-que-se-ve-no-vale",
+     "texto": "Deus via que os judeus, duros e obstinados, não se moviam com palavras; por isso lhes fez um sermão de coisas, isto é, uma representação viva, ou melhor, pôs diante dos olhos deles a sua própria morte e sepultura."
+    },
+    {
+     "id": "dionisio-jr19-1-anciaos-primeiros-a-ouvir",
+     "texto": "O sentido é que leve um jarro de barro e, consigo, alguns daqueles anciãos. Pois eles especialmente deviam ouvir a palavra de Deus e levar o povo a fazê-lo."
+    }
    ]
   },
   {
@@ -21,7 +27,10 @@
     6
    ],
    "itens": [
-    "crisostomo-jr19-2-no-lugar-do-pecado",
+    {
+     "id": "crisostomo-jr19-2-no-lugar-do-pecado",
+     "texto": "Para lhes recordar aquele lugar, o benefício de outrora e o afastamento de Deus que veio depois, mandou o profeta dizer naquele mesmo lugar o que ia dizer."
+    },
     "jeronimo-mateus-jr19-6-nome-da-geena",
     "lapide-jr19-6-do-vale-ameno-ao-vale-da-matanca"
    ]
@@ -48,7 +57,10 @@
    "itens": [
     "dionisio-jr19-4-sangue-de-inocentes",
     "dionisio-jr19-5-coisa-que-nao-ordenei-antes-proibi",
-    "jeronimo-jr19-5-nem-me-veio-ao-coracao"
+    {
+     "id": "jeronimo-jr19-5-nem-me-veio-ao-coracao",
+     "texto": "Coisas que o Senhor nem pensou, nem disse, nem lhe vieram ao coração. Não que Deus ignorasse o futuro, mas diz que desconhece o que é indigno de ser conhecido por ele, segundo aquela palavra do Evangelho: «Apartai-vos de mim, vós que praticais a iniquidade, não vos conheço»."
+    }
    ]
   }
  ],
@@ -62,9 +74,11 @@
    ],
    "itens": [
     "origenes-hom18-jr19-11-barro-mole-e-barro-cozido",
-    "herveu-isaias-jr19-11-cacos-que-nada-levam",
     "lapide-jr19-11-so-deus-pode-restaurar",
-    "crisostomo-jr19-11-sem-esperanca-desprezada"
+    {
+     "id": "crisostomo-jr19-11-sem-esperanca-desprezada",
+     "texto": "Dei-vos esperança de salvação; disse: «Farei voltar a nação, os cativos e o reino»; não destes atenção. Retiro também este consolo, corto também estas esperanças."
+    }
    ]
   },
   {
@@ -87,7 +101,10 @@
    ],
    "itens": [
     "jeronimo-jr19-14-15-no-atrio-as-causas",
-    "tomas-jr19-14-15-do-vale-ao-templo"
+    {
+     "id": "tomas-jr19-14-15-do-vale-ao-templo",
+     "texto": "Depois de ter dito ao povo o que precede no vale de Tofet, volta ao templo, para anunciá-lo ao povo que não quis segui-lo. [...] At 7: «Homens de cerviz dura, incircuncisos de coração e de ouvidos, vós sempre resististes ao Espírito Santo»."
+    }
    ]
   }
  ]
