@@ -1,7 +1,7 @@
 {
  "livro": "baruc",
  "cap": 4,
- "estado": "em preparo",
+ "estado": "em revisão",
  "atualizado": "2026-12-28",
  "trechos": [
   {"id": "1", "titulo": "A sabedoria é a Lei de Deus", "de": 1},
@@ -55,5 +55,108 @@
  "notas": [
   {"id": "n01", "v": 9, "apos": "disse", "texto": "Quem fala agora é Jerusalém, como mãe: primeiro às cidades vizinhas, depois aos filhos levados para o exílio (até o versículo 29).", "origem": "projeto antigo, revista"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "livro-dos-mandamentos",
+     "titulo": "«Ela é o livro dos mandamentos de Deus»: a Lei que faz viver",
+     "versiculos": [1],
+     "itens": [
+      {"id": "teodoreto-baruc-4-1-mandamentos-do-filho", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Interpretação de Baruc (Interpretatio in Baruch)", "passagem": "sobre Br 4,1 (PG 81)", "texto": "«Este é o livro dos mandamentos de Deus.» Isto é, aquele que foi dado pela encarnação do Filho único de Deus.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Jeremiam.pdf", "original": "Αὕτη ἡ βίβλος τῶν προσταγμάτων τοῦ Θεοῦ. Τουτέστιν, ἡ διὰ τῆς ἐνανθρωπήσεως τοῦ μονογενοῦς Υἱοῦ τοῦ Θεοῦ δεδομένη."},
+      {"id": "jpii-evangelium-vitae-48-br4-1-lei-da-vida", "autor": "São João Paulo II", "sobre": "papa (1920–2005)", "obra": "Encíclica Evangelium Vitae", "passagem": "n. 48", "texto": "A palavra do Senhor indica concretamente que rumo a vida deve seguir para respeitar a própria verdade e salvaguardar a própria dignidade. Não é só o mandamento específico «não matarás» que assegura a proteção da vida: toda a Lei do Senhor está a serviço dessa proteção, porque revela a verdade na qual a vida encontra o seu pleno significado.", "link": "https://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html", "original": "La parola del Signore indica concretamente quale indirizzo la vita debba seguire per poter rispettare la propria verità e salvaguardare la propria dignità. Non è soltanto lo specifico comandamento «non uccidere» (Es 20, 13; Dt 5, 17) ad assicurare la protezione della vita: tutta intera la Legge del Signore è a servizio di tale protezione, perché rivela quella verità nella quale la vita trova il suo pieno significato."}
+     ]
+    },
+    {
+     "id": "caminha-para-o-esplendor",
+     "titulo": "«Caminha para o esplendor, à sua luz»: a luz que guia para a vida",
+     "versiculos": [2],
+     "itens": [
+      {"id": "teodoreto-baruc-4-2-raio-que-guia", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Interpretação de Baruc (Interpretatio in Baruch)", "passagem": "sobre Br 4,2 (PG 81)", "texto": "«Volta, Jacó, e agarra-te a ela; caminha para o esplendor, à sua luz.» Segue o clarão do raio, pois ele te ilumina e te guia para a vida.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Jeremiam.pdf", "original": "Ἐπιστρέφου, Ἰακὼβ, καὶ ἐπιλαβοῦ αὐτῆς· διόδευσον πρὸς τὴν λάμψιν κατέναντι τοῦ φωτὸς αὐτῆς. Ἀκολούθησον τῇ αὐγῇ τῆς ἀκτῖνος· φωτ αγωγεῖ γάρ σε, καὶ ποδηγεῖ πρὸς ζωήν."},
+      {"id": "olimpiodoro-br-4-3-vinde-a-mim", "autor": "Olimpiodoro de Alexandria", "sobre": "diácono de Alexandria (séc. VI), comentador de Jó e do Eclesiastes", "obra": "Fragmentos sobre Baruc (Fragmenta in Baruch)", "passagem": "sobre Br 4,2 (PG 93)", "texto": "«Caminha.» Pois é ele mesmo quem chama, dizendo: «Vinde a mim, vós todos que estais cansados e sobrecarregados, e eu vos darei descanso.»", "link": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20093_djvu.txt", "original": "«Διόδευσον.» Αὐτὸς γὰρ καλεῖ λέγων· Δεῦτε πρός με πάντες οἱ κοπιῶντες καὶ πεφορτισμένοι, κἀγὼ ἀναπαύσω ὑμᾶς."},
+      {"id": "atanasio-decretos-br-4-2-luz-da-verdade", "autor": "Santo Atanásio", "sobre": "bispo de Alexandria (c. 296–373), Doutor da Igreja", "obra": "Sobre os decretos do Concílio de Niceia (De decretis Nicaenae synodi)", "passagem": "17, citando Br 4,2 (PG 25)", "texto": "Quem assim pensa sobre o Senhor não tropeçará na pedra de tropeço, mas caminhará para o esplendor, à luz da verdade.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/", "original": "οὕτως δέ τις περὶ τοῦ κυρίου διανοούμενος οὐ προσκόψει τῷ λίθῳ τοῦ προσκόμματος, ἀλλὰ μᾶλλον πορεύσεται πρὸς τὴν λάμψιν κατέναντι τοῦ φωτὸς τῆς ἀληθείας."}
+     ]
+    },
+    {
+     "id": "felizes-somos-nos",
+     "titulo": "«Felizes somos nós»: conhecer o que agrada a Deus e praticá-lo",
+     "versiculos": [4],
+     "itens": [
+      {"id": "constituicoes-apostolicas-br-4-4-felizes-se-fizerdes", "autor": "Constituições Apostólicas", "sobre": "compilação anônima de leis e liturgias da Síria (c. 380), posta sob o nome dos apóstolos", "obra": "Constituições Apostólicas", "passagem": "citando Br 4,4 (PG 1)", "texto": "«Felizes somos nós, Israel, porque conhecemos o que agrada a Deus.» E o Senhor diz: «Já que sabeis estas coisas, sereis felizes se as praticardes.»", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/", "original": "«Μακάριοί ἐσμεν, Ἰσραήλ, ὅτι τὰ ἀρεστὰ τῷ Θεῷ γνωστὰ ἡμῖν ἐστιν.» Καὶ ὁ Κύριός φησιν· «Eἰ ταῦτα οἴδατε, μακάριοί ἐστε, ἐὰν ποιῆτε αὐτά.»"},
+      {"id": "teodoreto-baruc-4-4-sem-desculpa", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Interpretação de Baruc (Interpretatio in Baruch)", "passagem": "sobre Br 4,4-6 (PG 81)", "texto": "Não temos, diz ele, o pretexto da ignorância, porque Deus nos manifestou o que lhe agrada. Depois o profeta os encoraja e ensina que foram entregues à escravidão sem que o Deus do universo se afastasse deles de todo: ele procurava fazer-lhes o bem por meio da correção.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Jeremiam.pdf", "original": "Οὐκ ἔχομεν, φησὶ, πρόφασιν ἀγνοίας, δεδήλωκε γὰρ ἡμῖν τὰ ἀρέσκοντα. Εἶτα παραθαῤῥύνει, καὶ διδάσκει, ὡς παρεδόθησαν εἰς δουλείαν τηνικαῦτα, οὐ παντελῶς αὐτοὺς ἀποστρα φέντος τοῦ τῶν ὅλων Θεοῦ, ἀλλὰ διὰ τῆς παιδείας αὐ τοὺς εὐεργετῆσαι πειραθέντος·"}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "vendidos-nao-para-destruicao",
+     "titulo": "«Vendidos, não para a destruição»: o castigo que corrige e purifica",
+     "versiculos": [5, 6],
+     "itens": [
+      {"id": "dionisio-cartuxo-br4-5-coragem-castigo", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Exposição sobre Baruc (Enarratio in Baruch)", "passagem": "cap. 4, sobre Br 4,5-6 (Opera omnia, t. 9, Montreuil, 1900)", "texto": "Tem mais ânimo, isto é, tem o coração mais sereno, tu, povo de Deus, ainda que sejas castigado por adversidades, porque isso mesmo é a tua purificação.", "link": "https://archive.org/details/operaomniainunum09deni", "original": "Animaequior, id est pacatioris animi, esto tu, populus Dei, quamvis adversitatibus castigeris, quia hoc ipsum est tua purgatio"},
+      {"id": "olimpiodoro-br-4-6-vendidos-resgatados", "autor": "Olimpiodoro de Alexandria", "sobre": "diácono de Alexandria (séc. VI), comentador de Jó e do Eclesiastes", "obra": "Fragmentos sobre Baruc (Fragmenta in Baruch)", "passagem": "sobre Br 4,6 (PG 93)", "texto": "«Fostes vendidos.» Pois, se por causa do pecado o diabo teve em mãos o documento da nossa dívida, Cristo nos resgatou com o próprio sangue.", "link": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20093_djvu.txt", "original": "«Ἐπράθητε.» Εἰ γὰρ διὰ τὴν ἁμαρτίαν ἔσχε τὸ καθ᾽ ἡμῶν χειρόγραφον ὁ διάβολος, ἀλλ᾽ ὁ Χριστὸς ἡμᾶς τῷ ἰδίῳ αἵματι ἐξηγοράσατο."}
+     ]
+    },
+    {
+     "id": "mae-que-criou",
+     "titulo": "Jerusalém, a mãe que criou os filhos e não pode salvá-los sem Deus",
+     "versiculos": [8, 17],
+     "itens": [
+      {"id": "olimpiodoro-br-4-8-alimentados-pela-palavra", "autor": "Olimpiodoro de Alexandria", "sobre": "diácono de Alexandria (séc. VI), comentador de Jó e do Eclesiastes", "obra": "Fragmentos sobre Baruc (Fragmenta in Baruch)", "passagem": "sobre Br 4,8 (PG 93)", "texto": "«Esquecestes.» Porque, alimentados com a palavra de Deus como seres dotados de razão, caímos na insensatez.", "link": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20093_djvu.txt", "original": "«Ἐπελάθεσθε δέ.» Ὅτι λόγῳ θείῳ τραφέντες ὡς λογικοὶ, εἰς ἀλογίαν καταπεπτώκαμεν."},
+      {"id": "lapide-br4-8-mae-que-nutriu", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Baruc (Commentaria in Baruch)", "passagem": "sobre Br 4,8 (Paris, Vivès, t. XII, 1866)", "texto": "O profeta chama Jerusalém não a cidade e os cidadãos, pois estes tinham pecado e entristecido Jerusalém, mas a Igreja que os tinha criado na fé, na lei e no culto de Deus.", "link": "https://archive.org/details/commentariainscr12lapi", "original": "Jerusalem vocat, non civitatem et cives, hi enim peccaverant, et contristaverant Jerusalem; sed Ecclesiam quae eos in fide, lege et cultu Dei nutriverat."},
+      {"id": "olimpiodoro-br-4-17-sem-misericordia", "autor": "Olimpiodoro de Alexandria", "sobre": "diácono de Alexandria (séc. VI), comentador de Jó e do Eclesiastes", "obra": "Fragmentos sobre Baruc (Fragmenta in Baruch)", "passagem": "sobre Br 4,17 (PG 93)", "texto": "«E eu, em que posso ajudar-vos?» Porque sem a compaixão de Deus é impossível que uma alma se salve.", "link": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20093_djvu.txt", "original": "«Ἐγὼ δὲ τί δυνατὴ βοηθῆσαι ὑμῖν;» Ὅτι ἄνευ οἰκτιρμῶν Θεοῦ ψυχὴν σωθῆναι ἀδύνατον."}
+     ]
+    },
+    {
+     "id": "veste-da-paz",
+     "titulo": "«Tirei a veste da paz e vesti o pano de saco»: a mãe que consola e suplica",
+     "versiculos": [19, 20],
+     "itens": [
+      {"id": "ambrosio-salmo-118-br-4-19-23-consolar", "autor": "Santo Ambrósio", "sobre": "bispo de Milão (c. 340–397), Doutor da Igreja", "obra": "Exposição sobre o Salmo 118 (Expositio in psalmum David CXVIII)", "passagem": "sermão 18, 2 (PL 15, col. 1452C)", "texto": "Que devemos consolar os que estão na dor, ensina-o aquela que no livro de Jeremias clama chorando aos judeus cativos e exilados: «Ide, parti, filhos; pois eu fiquei abandonada, deserta. Tirei a veste da paz, vesti a veste da minha súplica, e clamarei ao Altíssimo nos meus dias. Tende ânimo, filhos, clamai ao Senhor.»", "link": "https://mlat.uzh.ch/browser/cps_2.AmbMed.ExInPsD", "original": "Haec omnia in Scripturis divinis qui quaerit, invenit. Nam primum illud ut in dolore positos consolemur, docet illa quae in libro Hieremiae flebiliter clamat ad captivos et exsules Judaeorum: Ite, proficiscimini, filii; ego enim derelicta sum deserta. Exui me stolam pacis: indui autem stolam precationis meae, et clamabo ad Excelsum in diebus meis. Animo aequo estote, filii, clamate ad Dominum"},
+      {"id": "olimpiodoro-br-4-20-veste-da-paz", "autor": "Olimpiodoro de Alexandria", "sobre": "diácono de Alexandria (séc. VI), comentador de Jó e do Eclesiastes", "obra": "Fragmentos sobre Baruc (Fragmenta in Baruch)", "passagem": "sobre Br 4,20 (PG 93)", "texto": "«Tirei a veste da paz.» A mansidão que tinha quando estava em paz com Deus. «O pano de saco da minha súplica.» Chorando pelos nossos pecados e suplicando a Deus.", "link": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20093_djvu.txt", "original": "«Ἐξεδυσάμην τὴν στολὴν τῆς εἰρήνης.» Τὴν πραότητα, ἣν εἶχεν εἰρηνεύουσα πρὸς τὸν Θεόν. «Σάκκον τῆς δεήσεώς μου.» Πενθοῦσα ἐπὶ τοῖς ἡμῶν ἁμαρτήμασιν, καὶ δεομένη Θεοῦ."},
+      {"id": "dionisio-cartuxo-br4-20-saco-da-suplica", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Exposição sobre Baruc (Enarratio in Baruch)", "passagem": "cap. 4, sobre Br 4,20 (Opera omnia, t. 9, Montreuil, 1900)", "texto": "«Despi a veste», isto é, a veste da paz, porque fui despojada da paz dos tempos e da paz do coração; «e vesti o pano de saco da súplica», isto é, a veste áspera, penosa e humilde, com que convém rezar.", "link": "https://archive.org/details/operaomniainunum09deni", "original": "Exui me stola, id est veste pacis: quia spoliata sum pace temporis et pectoris; et indui me sacco obsecrationis, id est veste cilicina, afflictiva ac humili, in qua decet orare."}
+     ]
+    }
+   ]
+  },
+  "3": {
+   "temas": [
+    {
+     "id": "coragem-filhos",
+     "titulo": "«Coragem, filhos, clamai a Deus»: a esperança no meio da tribulação",
+     "versiculos": [21, 22, 23, 25, 27],
+     "itens": [
+      {"id": "teodoreto-baruc-4-21-espero-a-volta", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Interpretação de Baruc (Interpretatio in Baruch)", "passagem": "sobre Br 4,20-23 (PG 81)", "texto": "Depois Jerusalém exorta os filhos a confiar no amor de Deus pelos homens e a pedir misericórdia: «Pois também eu», diz, «espero a vossa volta.»", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Jeremiam.pdf", "original": "Εἶτα παρακελεύεται αὐτοῖς τῇ τοῦ Θεοῦ θαῤῥῆσαι φιλανθρωπίᾳ, καὶ αἰτῆσαι τὸν ἔλεον· Καὶ γὰρ ἐγὼ, φησὶν, ἀναμένω τὴν ὑμετέραν ἐπάνοδον."},
+      {"id": "olimpiodoro-br-4-25-pisar-o-inimigo", "autor": "Olimpiodoro de Alexandria", "sobre": "diácono de Alexandria (séc. VI), comentador de Jó e do Eclesiastes", "obra": "Fragmentos sobre Baruc (Fragmenta in Baruch)", "passagem": "sobre Br 4,25 (PG 93)", "texto": "«E sobre o pescoço deles.» Pois o Senhor diz: «Eis que vos dei o poder de pisar sobre serpentes e escorpiões e sobre toda a força do inimigo.»", "link": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20093_djvu.txt", "original": "«Καὶ ἐπὶ τραχήλους.» Ἰδοὺ γάρ φησι· Δέδωκα ὑμῖν ἐξουσίαν τοῦ πατεῖν ἐπάνω ὄφεων καὶ σκορπίων, καὶ ἐπὶ πᾶσαν τὴν δύναμιν τοῦ ἐχθροῦ."},
+      {"id": "hugo-br4-27-penitencia-e-oracao", "autor": "Hugo de São Caro (atribuído)", "sobre": "dominicano e cardeal (c. 1195–1263), comentador de toda a Bíblia; comentário ao Apocalipse de atribuição incerta", "obra": "Postila sobre Baruc (Postilla in Baruch)", "passagem": "sobre Br 4,27 (Opera, t. IV)", "texto": "«Tende mais ânimo, filhos, e clamai ao Senhor», com a boca e com o coração. E assim os convida a fazer penitência e a rezar, duas coisas sumamente necessárias na tribulação.", "link": "https://archive.org/details/bub_gb_78lz_oucS0QC", "original": "Animaequiores estote filii, et proclamate ad Dominum, ore et corde. Et sic invitat eos ad poenitentiam habendam, et ad orationem faciendam, quae duo maxime sunt necessaria in tribulatione."}
+     ]
+    },
+    {
+     "id": "dez-vezes-mais",
+     "titulo": "«Buscai-o com dez vezes mais ardor»: a volta para Deus depois do erro",
+     "versiculos": [28, 29],
+     "itens": [
+      {"id": "ambrosiaster-quaestiones-br-4-28-pai-bondoso", "autor": "Ambrosiaster", "sobre": "escritor eclesiástico (séc. IV), autor do comentário às cartas de Paulo que a tradição atribuiu a Santo Ambrósio", "obra": "Questões sobre o Antigo e o Novo Testamento (Quaestiones Veteris et Novi Testamenti)", "passagem": "citando Br 4,28-29 (CSEL 50)", "texto": "Ó clemência de Deus! Como ele incita os caídos a se levantarem! Como os exorta a voltar para ele depois do erro dos ídolos! Como um pai bondoso, promete aos filhos a alegria eterna da salvação, se se corrigirem.", "link": "https://mlat.uzh.ch/browser/cps_19.Ambros.QVNTeCSEL", "original": "o clementia dei! quem ad modum lapsos prouocat ut se erigant! quo modo hortatur ut post errorem idolorum reuertantur ad eum! quasi pater beniuolus filiis suis iucunditatem perennem promittit salutis, si se corrigant."},
+      {"id": "tomas-romanos-6-br4-28-dez-vezes-mais", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário à Carta aos Romanos (Super Romanos)", "passagem": "cap. 6, lição 4 (Corpus Thomisticum)", "texto": "O Apóstolo diz que isto é humano, porque um juízo reto exigiria que o homem servisse à justiça muito mais do que antes servira ao pecado: «como o vosso pensamento foi de vos afastar de Deus, convertidos, buscai-o com dez vezes mais ardor».", "link": "https://www.corpusthomisticum.org/cro05.html", "original": "Dicit autem hoc esse humanum, quia secundum rectum iudicium exigeretur ut homo multo plus serviret iustitiae, quam ante servierit peccato. Bar. IV, 28: sicut fuit sensus vester, ut erraretis a Deo decies tantum, iterum convertentes requiretis eum."}
+     ]
+    }
+   ]
+  },
+  "4": {
+   "temas": [
+    {
+     "id": "olha-para-o-oriente",
+     "titulo": "«Olha para o oriente, Jerusalém»: a alegria que vem de Deus",
+     "versiculos": [30, 36, 37],
+     "itens": [
+      {"id": "teodoreto-baruc-4-30-nome-consola", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Interpretação de Baruc (Interpretatio in Baruch)", "passagem": "sobre Br 4,30 (PG 81)", "texto": "Aceita, diz ele, a tua mudança para melhor. Aquele que te deu o nome mudará a tua desgraça, isto é, o teu criador, que te preferiu a todas as cidades.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Jeremiam.pdf", "original": "Δέδεκταί σου, φησὶ, τὴν ἐπὶ τὰ κρείτ τω μεταβολήν. Μεταβαλεῖ σοι τὴν συμφορὰν ὁ τὴν προσηγορίαν σοι τεθεικώς· τουτέστιν, ὁ δημιουργός σου, ὁ πάσης σε πόλεως προτιμήσας."},
+      {"id": "filipe-harveng-br-4-36-voltar-se-ao-oriente", "autor": "Filipe de Harvengt", "sobre": "abade premonstratense de Bonne-Espérance (c. 1100–1183)", "obra": "A formação dos clérigos (De institutione clericorum)", "passagem": "citando Br 4,36 (PL 203, col. 950)", "texto": "Devemos dar as costas, como a um prejuízo, às trevas do poente, que são os pecados, e esperar com o desejo voltado para ele o nascer do sol da justiça, para que, ao vir, isto é, ao nascer, ele nos encontre não de costas, mas voltados, e volte para nós o rosto da graça que ilumina. Conforme está escrito: «Voltai-vos para mim, e eu me voltarei para vós.» E Jeremias diz: «Olha para o oriente, Jerusalém, e vê a alegria que virá para ti.»", "link": "https://mlat.uzh.ch/browser/cps_2.PhDeHa.DeInCl", "original": "Debemus enim velut detrimenta, occiduas peccatorum tenebras adversari, et ortum solis justitiae, converso ad eum desiderio praestolam, ut ille adveniens, id est exoriens, nos conveniat non aversos, sed illustrantis gratiae convertat faciem ad conversos. Juxta quod scriptum est: « Convertimini ad me, et ego convertar ad vos. » Et Jeremias: « Circumspice, ait, Jerusalem ad orientem, et vide jucunditatem quae veniet tibi"},
+      {"id": "teodoreto-baruc-4-36-volta-so-por-deus", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Interpretação de Baruc (Interpretatio in Baruch)", "passagem": "sobre Br 4,36-37 (PG 81)", "texto": "Não foi por força própria que venceram os inimigos: o Deus que os tinha entregado foi quem lhes devolveu a liberdade.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Jeremiam.pdf", "original": "Οὐ γὰρ τῇ οἰκείᾳ δυνάμει περιεγένοντο τῶν ἐχθρῶν, ἀλλ' ὁ παραδοὺς Θεὸς τὴν ἐλευθερίαν ἀπέδωκε."}
+     ]
+    }
+   ]
+  }
+ }
 }

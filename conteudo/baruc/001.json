@@ -1,7 +1,7 @@
 {
  "livro": "baruc",
  "cap": 1,
- "estado": "em preparo",
+ "estado": "em revisão",
  "atualizado": "2026-12-28",
  "trechos": [
   {"id": "1", "titulo": "O livro lido na Babilônia", "de": 1},
@@ -37,5 +37,54 @@
   {"id": "n01", "v": 1, "apos": "Baruc", "texto": "Baruc foi o secretário do profeta Jeremias. O livro que leva o seu nome chegou até nós em grego e reúne uma oração de penitência dos exilados na Babilônia, um poema sobre a sabedoria e uma palavra de consolo a Jerusalém.", "origem": "projeto antigo, refeita: situa o livro (livro novo)"},
   {"id": "n02", "v": 3, "apos": "Jeconias", "texto": "Jeconias é o rei Joaquin, levado cativo para a Babilônia com os primeiros exilados.", "origem": "nova: lembra quem é a pessoa"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "baruc-le-aos-cativos",
+     "titulo": "Baruc lê aos cativos da Babilônia as palavras que os consolam",
+     "versiculos": [1, 2, 3, 4],
+     "itens": [
+      {"id": "ps-atanasio-sinopse-baruc-consolo", "autor": "Autor antigo (pseudo-Atanásio)", "sobre": "obra grega transmitida entre as de Santo Atanásio, de autor desconhecido", "obra": "Sinopse da Sagrada Escritura (Synopsis scripturae sacrae)", "passagem": "sobre o livro de Baruc (PG 28)", "texto": "O livro se intitula Baruc porque foi ele que, tendo escrito da boca de Jeremias as palavras que estão no livro, as leu aos que tinham sido levados cativos para a Babilônia, consolando-os e anunciando-lhes a esperança que vem de Deus.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Athanasius%20the%20Great%20of%20Alexandria_%20PG%2025-28/Synopsis%20scripturae%20sacrae.pdf", "original": "Βαροὺχ δὲ ἐπιγράφει τὸ βιβλίον, ἐπειδὴ οὗτος, γράψας ἀπὸ στόματος Ἱερεμίου τοὺς ἐν τῷ βιβλίῳ λόγους, ἀνέγνω τοῖς ἐν τῇ Βαβυλῶνι αἰχμαλωτισθεῖσι, παραμυθούμενος αὐτοὺς, καὶ ἐπαγγελλόμενος τούτοις τὴν παρὰ Θεοῦ ἐλπίδα."},
+      {"id": "teodoreto-baruc-1-3-leitura-penitencia", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Interpretação de Baruc (Interpretatio in Baruch)", "passagem": "sobre Br 1,3-7 (PG 81)", "texto": "Chegando, pois, à Babilônia, Baruc leu a profecia do divino Jeremias a todos os cativos, e também a Jeconias, que, depois de reinar pouco tempo, foi feito prisioneiro; e não errou o alvo. Pois os levou a perceber os pecados passados, de modo que reconhecessem a causa da desgraça, derramassem muitas lágrimas, cada um contribuísse com dinheiro e o enviassem aos sacerdotes que tinham ficado em Jerusalém.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Jeremiam.pdf", "original": "Ἀφικόμενος τοίνυν εἰς τὴν Βαβυλῶνα, τοῦ θείου Ἱερεμίου τὴν προφητείαν ὑπανέγνω πᾶσι τοῖς αἰχμαλώτοις, καὶ μέντοι καὶ τῷ Ἰεχονίᾳ, ὃς ὀλίγον βασιλεύσας χρόνον ἐγένετο δορυάλωτος· καὶ οὐ διήμαρτε τοῦ σκοποῦ. Εἰς αἴσθησιν γὰρ αὐτοὺς ἤνεγκε τῶν προτέρων ἁμαρτημάτων, ὡς καὶ γνῶναι τῆς συμφορᾶς τὴν αἰτίαν, καὶ δάκρυα προχέαι πολλὰ, καὶ χρήματα εἰσενεγκεῖν ἕκαστον, καὶ ταῦτα ἀποστεῖλαι τοῖς ὑπολειφθεῖσιν ἱερεῦσιν εἰς Ἱερουσαλὴμ,"}
+     ]
+    },
+    {
+     "id": "leitura-que-converte",
+     "titulo": "A leitura que faz chorar, jejuar, rezar e mandar esmolas a Jerusalém",
+     "versiculos": [5, 6, 7, 10],
+     "itens": [
+      {"id": "granada-br1-3-5-leitura-que-converte", "autor": "Frei Luís de Granada", "sobre": "dominicano espanhol (1504–1588), pregador e escritor espiritual; venerável", "obra": "Obras, t. 6", "passagem": "preâmbulo sobre a leitura dos livros de boa doutrina (ed. Cuervo)", "texto": "Quando o profeta Baruc quis levar à penitência o povo que fora conduzido cativo para a Babilônia, serviu-se deste mesmo meio, reunindo num lugar todos os cativos e lendo-lhes um pedaço desta doutrina. Essa leitura, diz a divina Escritura, fê-los chorar, e rezar, e jejuar, e fazer penitência dos seus pecados, e juntar todos em comum as suas esmolas, e enviá-las a Jerusalém.", "link": "https://archive.org/details/obrascue06luisuoft", "original": "Porque cuando el profeta Baruch quiso provocar á penitencia al pueblo que fuera llevado cautivo á Babilonia, deste mesmo medio se aprovechó, juntando en un lugar todos los cautivos, y leyéndoles un pedazo desta doctrina. La cual leción, dice la Escritura divina que les hizo llorar, y orar, y ayunar, y hacer penitencia de sus pecados, y juntar todos en común sus limosnas, y enviarlas á Jerusalem"},
+      {"id": "hugo-br1-5-choro-jejum-oracao", "autor": "Hugo de São Caro (atribuído)", "sobre": "dominicano e cardeal (c. 1195–1263), comentador de toda a Bíblia; comentário ao Apocalipse de atribuição incerta", "obra": "Postila sobre Baruc (Postilla in Baruch)", "passagem": "sobre Br 1,5 (Opera, t. IV)", "texto": "Choravam pelos pecados cometidos; jejuavam para evitar novos; rezavam para alcançar os bens.", "link": "https://archive.org/details/bub_gb_78lz_oucS0QC", "original": "Plorabant propter commissa; jejunabant propter cavenda; orabant propter bona adipiscenda."},
+      {"id": "olimpiodoro-baruc-1-10-altar-ruinas", "autor": "Olimpiodoro de Alexandria", "sobre": "diácono de Alexandria (séc. VI), comentador de Jó e do Eclesiastes", "obra": "Fragmentos sobre Baruc (Fragmenta in Baruch)", "passagem": "sobre Br 1,10 (PG 93)", "texto": "Embora o templo estivesse arrasado, sacrificavam naquele lugar, pois não era permitido realizar os sacrifícios em outra parte, senão em Jerusalém.", "link": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20093_djvu.txt", "original": "Εἰ καὶ κατασκαφεὶς ἦν ὁ ναὸς, ἀλλ᾽ ἐν τῷ τόπῳ ἔθυον· οὐ γὰρ ἦν ἐξὸν ἀλλαχοῦ, εἰ μὴ ἐν Ἱερουσαλὴμ τὰς θυσίας ἐπιτελεῖν."}
+     ]
+    },
+    {
+     "id": "rezar-pelos-reis",
+     "titulo": "«Rezai pela vida de Nabucodonosor»: a oração pelos reis pagãos",
+     "versiculos": [11, 12],
+     "itens": [
+      {"id": "teodoreto-baruc-1-11-rezar-pelos-reis", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Interpretação de Baruc (Interpretatio in Baruch)", "passagem": "sobre Br 1,11 (PG 81)", "texto": "Os cativos pedem vida também para Nabucodonosor e para Baltasar, seu filho. Do mesmo modo o divino Apóstolo ordenou rezar pelos reis que ainda combatiam a piedade, e por todos os que estão em posição de mando e autoridade. Tão grande é o acordo entre as coisas antigas e as novas.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Jeremiam.pdf", "original": "Αἰτοῦσι δὲ ζωὴν, καὶ τῷ Ναβουχοδονόσορ, καὶ τῷ Βαλτάσαρ τῷ υἱῷ αὐτοῦ. Οὕτω καὶ ὁ θεῖος Ἀπόστολος ὑπὲρ τῶν ἔτι πολεμούντων τῇ εὐσεβείᾳ βασιλέων, καὶ τῶν ἐν ὑπεροχῇ καὶ ἐξουσίᾳ ὄντων, ἐνομοθέτησεν εὔχεσθαι. Τοσαύτη συμφωνία τῶν παλαιῶν πρὸς τὰ νέα."},
+      {"id": "olimpiodoro-baruc-1-11-paz-babilonia", "autor": "Olimpiodoro de Alexandria", "sobre": "diácono de Alexandria (séc. VI), comentador de Jó e do Eclesiastes", "obra": "Fragmentos sobre Baruc (Fragmenta in Baruch)", "passagem": "sobre Br 1,11 (PG 93)", "texto": "Deus tinha ordenado aos cativos que rezassem pela paz dos babilônios, para que também eles vivessem em paz.", "link": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20093_djvu.txt", "original": "Ὁ θεὸς ἦν προστάξας αὐτοῖς εὔχεσθαι περὶ τῆς εἰρήνης τῶν Βαβυλωνίων, ἵνα καὶ αὐτοὶ εἰρηνεύωσιν."},
+      {"id": "tomas-mateus-22-br1-paz-da-babilonia", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário a São Mateus (Super Matthaeum)", "passagem": "cap. 22, lição 2 (Corpus Thomisticum)", "texto": "Também os homens santos, já aqui elevados acima do mundo, como vivem no mundo com os outros, devem buscar a paz da Babilônia, como está em Baruc 1. E isto significa que tudo o que é da carne, do mundo ou dos homens com quem convivem, o deem a Deus.", "link": "https://www.corpusthomisticum.org/cml21.html", "original": "Etiam sancti viri hic elevati a mundo, quia tamen in mundo cum aliis conversantur, debent pacem requirere Babylonis, ut habetur Baruch I, 10 ss. Et hoc est quod omnia quae sunt carnis, quae sunt mundi, vel hominum cum quibus conversantur, reddant Deo."},
+      {"id": "hypomnesticon-baruc-1-12-graca-no-exilio", "autor": "Autor antigo (pseudo-Agostinho, Hypomnesticon)", "sobre": "autor desconhecido (séc. V) de uma obra contra os pelagianos transmitida entre as de Santo Agostinho", "obra": "Memorial contra os pelagianos e celestianos (Hypomnesticon)", "passagem": "livro III, citando Br 1,12 (PL 45, col. 1635)", "texto": "Também em Jeremias se diz: «Que o Senhor nos dê força e ilumine os nossos olhos, e vivamos à sombra de Nabucodonosor, rei da Babilônia, e à sombra de Baltasar, seu filho, e os sirvamos por muitos dias, e encontremos graça diante deles». É que, por causa dos nossos pecados, pelos quais fomos entregues nas mãos deles, não merecemos encontrar descanso: que ele nos dê a graça pela qual o possamos.", "link": "https://mlat.uzh.ch/browser/cps_2.AuInAuH.Hypomn", "original": "Item in Jeremia: Et det, ait, Dominus virtutem nobis, et illuminet oculos nostros, et vivamus sub umbra Nabuchodonosor regis Babylonis, et sub umbra Balthasar filii ejus, et serviamus eis multis diebus, et inveniamus gratiam in conspectu eorum. Quia peccatis scilicet nostris, quibus traditi sumus in manus eorum, requiem invenire non meremur, donet gratiam per quam possimus."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "a-nos-a-vergonha",
+     "titulo": "«Ao Senhor, a justiça; a nós, a vergonha»: a confissão que dá razão a Deus",
+     "versiculos": [15, 19],
+     "itens": [
+      {"id": "cassiodoro-salmo-50-baruc-1-15-justica", "autor": "Cassiodoro", "sobre": "senador romano e monge (c. 485–c. 580), fundador do mosteiro de Vivário", "obra": "Exposição dos Salmos (Expositio in Psalterium)", "passagem": "sobre o Salmo 50,6 (PL 70, col. 361)", "texto": "Por isso o profeta Davi agora confessa que o Senhor tem contra ele uma justiça tal que vence por inteiro quando é julgado. Assim também diz Baruc: «Direis ao Senhor, nosso Deus: A ti a justiça, a nós a vergonha no rosto». Davi tinha no espírito que de pastor fora feito rei, que recebera povos para governar, e pecara sem levar em conta a própria dignidade.", "link": "https://mlat.uzh.ch/browser/cps_2.CasViv.ExInPs", "original": "Unde nunc propheta confitetur talem contra se Dominum habere justitiam, ut absolute superet, cum fuerit judicatum. Sic et Baruch ait: Dicetis Domino Deo nostro: Tibi justitia, nobis autem confusio vultus nostri. Erat quippe in animo ejus quod ex pastore rex fuisset effectus, quod regendos populos acceperat, et sine honoris sui consideratione deliquerat."},
+      {"id": "dionisio-cartuxo-br1-15-justica-de-deus", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Exposição sobre Baruc (Enarratio in Baruch)", "passagem": "cap. 1, sobre Br 1,15 (Opera omnia, t. 9, Montreuil, 1900)", "texto": "«E direis», acusando humildemente a vós mesmos e louvando a equidade do juízo divino: «Ao Senhor, nosso Deus», convém e deve ser atribuída «a justiça», porque nos castigou justamente, e ele é a fonte, a causa, a medida e a regra de toda justiça.", "link": "https://archive.org/details/operaomniainunum09deni", "original": "Et dicetis, vos ipsos humiliter accusando, ac divini aequitatem judicii collaudando: Domino Deo nostro justitia convenit, et adscribenda est, quoniam juste punivit nos, et ipse est fons, causa, mensura, et regula totius justitiae"},
+      {"id": "teodoreto-baruc-1-19-inventar-pecados", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Interpretação de Baruc (Interpretatio in Baruch)", "passagem": "sobre Br 1,19 (PG 81)", "texto": "A expressão «agimos com leviandade» quer dizer: «e inventávamos espécies de pecados». Aos que são assim também o bem-aventurado Paulo chama de inventores de males.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Jeremiam.pdf", "original": "Τὸ δὲ \"ἐσχεδιάζομεν,\" ἀντὶ τοῦ, \"καὶ ἐπενοοῦμεν ἁμαρτημάτων εἴδη·\" τοὺς τοιούτους καὶ ὁ μακάριος Παῦλος ἐφευρετὰς καλεῖ κακῶν·"}
+     ]
+    }
+   ]
+  }
+ }
 }

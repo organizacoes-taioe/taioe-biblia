@@ -1,7 +1,7 @@
 {
  "livro": "baruc",
  "cap": 6,
- "estado": "em preparo",
+ "estado": "em revisão",
  "atualizado": "2026-12-28",
  "trechos": [
   {"id": "1", "titulo": "A carta de Jeremias aos cativos", "de": 1},
@@ -96,5 +96,43 @@
   {"id": "n04", "v": 40, "apos": "Bel", "texto": "Bel é Marduc, o deus principal da Babilônia.", "origem": "projeto antigo"},
   {"id": "n05", "v": 43, "texto": "Alusão a um costume da Babilônia: mulheres se ofereciam aos passantes em honra de uma deusa, e a corda rompida era o sinal de ter sido escolhida.", "origem": "projeto antigo, revista"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "adorar-no-coracao",
+     "titulo": "«É a ti, Senhor, que se deve adorar»: a adoração no coração, entre os ídolos",
+     "versiculos": [3, 4, 5],
+     "itens": [
+      {"id": "promessas-de-deus-baruc-6-3-idolos-sem-poder", "autor": "Quodvultdeus (atribuído)", "sobre": "bispo de Cartago (m. c. 453), discípulo de Agostinho; a autoria da obra é discutida", "obra": "As promessas e predições de Deus (De promissionibus et praedictionibus Dei)", "passagem": "citando Br 6,3-5 (PL 51, col. 778C)", "texto": "Tudo isso, pela ruína dos ídolos, ressoa também para o povo cristão, para que não se afastem de Deus os homens que temem os demônios, dos quais já foram libertados pela graça de Deus. Jeremias, descrevendo o vão cortejo deles, diz entre outras coisas: «Entrando na Babilônia, vereis ali deuses de ouro e de prata carregados aos ombros». Eles são obra de mãos e coisas vãs: não podem nem beneficiar nem prejudicar, porque nada são; portanto, não os temais.", "link": "https://mlat.uzh.ch/browser/cps_2.AucInc.DePrEtP", "original": "Quae omnia subversione idolorum etiam populo resonant Christiano, ne sint homines apostatae a Deo, qui daemones metuunt, a quibus jam per Dei gratiam liberati sunt. Quorum pompam inanem describens Jeremias, ait: Inter caetera, ingressi in Babyloniam, videbitis ibi deos aureos et argenteos portari in humeris. Ipsi autem sunt manufacta et inania: sed neque praestare, neque nocere possunt, ideo quod nihil sint: ne ergo timueritis eos."},
+      {"id": "cipriano-oracao-baruc-6-5-adorar-no-coracao", "autor": "São Cipriano de Cartago", "sobre": "bispo de Cartago (c. 200–258), mártir", "obra": "A oração do Senhor (De oratione dominica)", "passagem": "5 (PL 4, col. 522B)", "texto": "Lemos nos Salmos: «Falai em vossos corações e compungi-vos nos vossos leitos». Por meio de Jeremias o Espírito Santo sugere e ensina o mesmo, quando diz: «É no íntimo que deves ser adorado, ó Deus».", "link": "https://mlat.uzh.ch/browser/cps_2.CypCar.DeOrDo", "original": "Item legimus in Psalmis: Dicite in cordibus et in stratis vestris, et transpungimini. Per Hieremiam quoque haec eadem Spiritus sanctus suggerit et docet dicens: In sensu autem tibi debet adorari Deus."},
+      {"id": "dionisio-cartuxo-br6-5-so-a-deus-se-adora", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Exposição sobre Baruc (Enarratio in Baruch)", "passagem": "cap. 6, sobre Br 6,5 (Opera omnia, t. 9, Montreuil, 1900)", "texto": "Dizei no vosso coração: «É a ti, Senhor, que se deve adorar». […] Pois, como o verdadeiro Deus é único, incomparável e de excelência infinita, assim só a ele se deve este culto digníssimo, que se chama latria.", "link": "https://archive.org/details/operaomniainunum09deni", "original": "dicite in cordibus vestris: Te oportet adorari, Domine [...]. Quemadmodum enim verus Deus est singularis, incomparabilis et infinitae excellentiae, sic ei soli debetur cultus iste dignissimus, qui latria appellatur."}
+     ]
+    },
+    {
+     "id": "meu-anjo",
+     "titulo": "«O meu anjo está convosco»: o anjo que guarda os cativos",
+     "versiculos": [6],
+     "itens": [
+      {"id": "olimpiodoro-baruc-6-6-anjo-no-cativeiro", "autor": "Olimpiodoro de Alexandria", "sobre": "diácono de Alexandria (séc. VI), comentador de Jó e do Eclesiastes", "obra": "Fragmentos sobre Baruc (Fragmenta in Baruch)", "passagem": "sobre Br 6,6 (PG 93)", "texto": "É claro que um anjo socorre também os que estão no cativeiro, para que não sejam totalmente destruídos pelos inimigos.", "link": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20093_djvu.txt", "original": "Δηλονότι καὶ τοῖς ἐν αἰχμαλωσίᾳ ἄγγελος ἐπαμύνει, ἐφ᾽ ᾧ μὴ πανωλεθρίᾳ διαφθαρῆναι ὑπὸ τῶν ἐχθρῶν."},
+      {"id": "dionisio-cartuxo-br6-6-anjo-da-guarda", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Exposição sobre Baruc (Enarratio in Baruch)", "passagem": "cap. 6, sobre Br 6,6 (Opera omnia, t. 9, Montreuil, 1900)", "texto": "«O meu anjo está convosco.» Isto é dito em nome de Deus, e pode entender-se de Miguel, então príncipe da sinagoga. Ou por «anjo» se entende a multidão dos anjos. Pois junto de cada homem há um anjo bom, que é o guia e o guarda daquele que lhe foi confiado.", "link": "https://archive.org/details/operaomniainunum09deni", "original": "Angelus autem meus vobiscum est. Hoc in Dei persona est dictum, et potest intelligi de Michaele tunc principe Synagogae. Vel per angelum intelligitur multitudo angelorum. Nam cuilibet homini adest angelus unus bonus, qui est director et custos hominis sibi commissi"}
+     ]
+    }
+   ]
+  },
+  "5": {
+   "temas": [
+    {
+     "id": "espantalho-e-justo",
+     "titulo": "O espantalho no pepinal e o justo que não tem ídolos",
+     "versiculos": [69, 72],
+     "itens": [
+      {"id": "lapide-br6-69-espantalho", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Baruc (Commentaria in Baruch)", "passagem": "sobre Br 6,69 (Paris, Vivès, t. XII, 1866)", "texto": "O espantalho é um menino de palha com um arco, posto na horta para assustar e afugentar as aves, as quais, quando veem que o menino não se mexe, perdem o medo e voam à vontade sobre os pepinos. […] Ele compara os ídolos a esses espantalhos, que não guardam de verdade os frutos, a não ser pela impressão e imaginação das aves, que os tomam por homens verdadeiros, quando são só figuras de homens; assim também os ídolos não são deuses, mas figuras.", "link": "https://archive.org/details/commentariainscr12lapi", "original": "Puer stramineus cum arcu, positus in horto ut aves terreat et fuget, quae cum vident puerum non moveri, pulso timore libere in cucumeres involant. [...] Comparat idola hisce terriculis avium, quae fructus vere non custodiunt, sed tantum ex opinione et phantasia avium, quae putant ea esse veros homines, cum tantum sint simulacra hominum: sic enim et idola non sunt dii, sed simulacra."},
+      {"id": "olimpiodoro-baruc-6-72-idolos-na-alma", "autor": "Olimpiodoro de Alexandria", "sobre": "diácono de Alexandria (séc. VI), comentador de Jó e do Eclesiastes", "obra": "Fragmentos sobre Baruc (Fragmenta in Baruch)", "passagem": "sobre Br 6,72 (PG 93)", "texto": "«Melhor» não se diz aqui por comparação: quer dizer louvável diante de Deus aquele que não tem ídolos, não só os que se veem, mas também, na alma, os ídolos do pecado.", "link": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20093_djvu.txt", "original": "Τὸ κρεῖσσον, οὐ κατὰ σύγκρισιν, ἀλλ᾽ ἀντὶ τοῦ, ἐπαινετὸς παρὰ Θεῷ, οὐκ ἔχων δὲ εἴδωλα, οὐ μόνον αἰσθητὰ, ἀλλ᾽ οὐδὲ κατὰ ψυχὴν τὰ τῆς ἁμαρτίας εἴδωλα [...]"},
+      {"id": "hugo-br6-72-idolo-e-amor", "autor": "Hugo de São Caro (atribuído)", "sobre": "dominicano e cardeal (c. 1195–1263), comentador de toda a Bíblia; comentário ao Apocalipse de atribuição incerta", "obra": "Postila sobre Baruc (Postilla in Baruch)", "passagem": "sobre Br 6,72 (Opera, t. IV)", "texto": "«Melhor é o homem justo que não tem ídolos», isto é, alguma coisa temporal cujo amor anteponha ao amor de Deus. Por isso diz Agostinho: cada um faz para si um ídolo daquilo que ama muito.", "link": "https://archive.org/details/bub_gb_78lz_oucS0QC", "original": "Melior est homo justus, qui non habet simulacra, id est aliquam rem temporalem, cujus amorem amori Dei praeponat. Unde Augustinus: Illud quis sibi idolum constituit, quod valde diligit."}
+     ]
+    }
+   ]
+  }
+ }
 }
