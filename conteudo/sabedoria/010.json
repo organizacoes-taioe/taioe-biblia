@@ -1,0 +1,98 @@
+{
+ "livro": "sabedoria",
+ "cap": 10,
+ "estado": "em revisão",
+ "atualizado": "2026-12-27",
+ "trechos": [
+  {"id": "1", "titulo": "A sabedoria na história, de Adão a José", "de": 1},
+  {"id": "2", "titulo": "A sabedoria no Êxodo", "de": 15}
+ ],
+ "texto": [
+  {"s": "A sabedoria na história, de Adão a José"},
+  {"v": 1, "l": ["Foi ela que protegeu o primeiro homem modelado,", "pai do mundo, criado sozinho,", "e o levantou da sua queda,"]},
+  {"v": 2, "l": ["e lhe deu força para dominar todas as coisas."]},
+  {"v": 3, "l": ["Mas quando o injusto se afastou dela na sua ira,", "pereceu com o furor que o levou a matar o irmão."], "np": 1},
+  {"v": 4, "l": ["Por causa dele a terra foi submersa,", "e de novo a sabedoria a salvou,", "pilotando o justo num frágil lenho."]},
+  {"v": 5, "l": ["Quando as nações, unidas na maldade, foram confundidas,", "ela reconheceu o justo e o conservou irrepreensível diante de Deus,", "e o manteve forte apesar do seu amor pelo filho."], "np": 1},
+  {"v": 6, "l": ["Ela livrou o justo quando os ímpios pereciam,", "e ele fugiu do fogo que desceu sobre a Pentápole."], "np": 1},
+  {"v": 7, "l": ["Como testemunho da sua maldade,", "ainda existe uma terra deserta e fumegante,", "plantas que dão frutos que não amadurecem", "e, como lembrança de uma alma incrédula, uma coluna de sal."]},
+  {"v": 8, "l": ["Por terem desprezado a sabedoria,", "não só ficaram sem conhecer o bem,", "mas deixaram aos vivos uma lembrança da sua insensatez,", "de modo que as suas faltas não pudessem ficar ocultas."]},
+  {"v": 9, "l": ["Mas a sabedoria livrou das provações os que a serviam."]},
+  {"v": 10, "l": ["Ela guiou por caminhos retos o justo", "que fugia da ira do irmão;", "mostrou-lhe o reino de Deus", "e lhe deu o conhecimento das coisas santas;", "fez prosperar os seus trabalhos", "e multiplicou o fruto das suas fadigas."], "np": 1},
+  {"v": 11, "l": ["Assistiu-o contra a cobiça dos que o exploravam", "e o enriqueceu."]},
+  {"v": 12, "l": ["Guardou-o dos inimigos", "e o protegeu dos que lhe armavam ciladas;", "numa luta dura lhe deu a vitória,", "para que soubesse que a piedade é mais forte que tudo."]},
+  {"v": 13, "l": ["Ela não abandonou o justo que foi vendido,", "mas o livrou do pecado;"], "np": 1},
+  {"v": 14, "l": ["desceu com ele à cisterna", "e não o deixou nas correntes,", "até lhe trazer o cetro do reino", "e o poder sobre os que o oprimiam;", "mostrou que eram mentirosos os que o tinham acusado", "e lhe deu uma glória eterna."]},
+  {"s": "A sabedoria no Êxodo"},
+  {"v": 15, "l": ["Foi ela que livrou um povo santo, uma descendência irrepreensível,", "da nação que o oprimia."]},
+  {"v": 16, "l": ["Entrou na alma de um servo do Senhor", "e enfrentou reis temíveis com prodígios e sinais."]},
+  {"v": 17, "l": ["Deu aos santos a recompensa das suas fadigas,", "conduziu-os por um caminho maravilhoso;", "foi para eles abrigo durante o dia", "e luz de estrelas durante a noite."], "np": 1},
+  {"v": 18, "l": ["Fê-los atravessar o mar Vermelho", "e os conduziu através das águas profundas;"]},
+  {"v": 19, "l": ["mas afogou os seus inimigos", "e depois os lançou fora do fundo do abismo."]},
+  {"v": 20, "l": ["Por isso os justos despojaram os ímpios", "e celebraram, Senhor, o teu santo nome,", "e louvaram a uma só voz a tua mão protetora,"], "np": 1},
+  {"v": 21, "l": ["porque a sabedoria abriu a boca dos mudos", "e tornou eloquente a língua das crianças."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "O capítulo percorre a história sagrada sem dizer nenhum nome: Adão (versículos 1 e 2), Caim (3), Noé (4), Abraão (5), Ló (6 a 9), Jacó (10 a 12), José (13 e 14), Moisés e a saída do Egito (15 a 21).", "origem": "projeto antigo, revista: o texto não nomeia ninguém"},
+  {"id": "n02", "v": 6, "apos": "Pentápole", "texto": "A Pentápole são as cinco cidades da planície do Jordão, entre elas Sodoma e Gomorra.", "origem": "projeto antigo, revista: lugar pouco conhecido por esse nome"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "adao-levantado",
+     "titulo": "«E o levantou da sua queda»: Adão, o primeiro salvo pela sabedoria",
+     "versiculos": [1, 2],
+     "itens": [
+      {"id": "agostinho-carta-164-adao-libertado-por-cristo", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Cartas (Epistolae)", "passagem": "Carta 164, 3, 6 (PL 33)", "texto": "Quanto àquele primeiro homem, pai do gênero humano, quase toda a Igreja concorda que Cristo o libertou de lá; e é de crer que não foi em vão que ela assim acreditou, de onde quer que venha essa tradição, ainda que não se apresente uma autoridade expressa das Escrituras canônicas. Contudo, o que está escrito no livro da Sabedoria, «Foi ela que protegeu o primeiro homem, o pai do mundo, quando só ele tinha sido criado, e o levantou da sua queda, e lhe deu o poder de dominar todas as coisas», parece favorecer mais este parecer do que qualquer outra interpretação.", "link": "https://mlat.uzh.ch/browser?text=7300", "original": "Et de illo quidem primo homine patre generis humani, quod eum inde solverit, Ecclesia fere tota consentit; quod eam non inaniter credidisse credendum est, undecumque hoc traditum sit, etiamsi canonicarum Scripturarum hinc expressa non proferatur auctoritas: quanquam illud quod in libro Sapientiae scriptum est, Haec illum, qui primus factus est, patrem orbis terrarum, cum solus esset creatus, custodivit, et eduxit illum a delicto suo, et dedit ei virtutem continendi omnia, magis pro hac sententia quam pro ullo alio intellectu facere videatur."},
+      {"id": "tomas-super-rom-5-lect-3-sb10-2-penitencia-de-adao", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário à Carta aos Romanos (Super Epistolam ad Romanos)", "passagem": "cap. 5, lição 3 (Corpus Thomisticum)", "texto": "Daí também que, embora o pecado de Adão tenha sido apagado pela sua penitência, conforme Sabedoria 10,2: «levantou-o da sua queda», a sua penitência não pôde apagar o pecado dos descendentes, porque se fez por um ato pessoal, que não ia além da sua pessoa.", "link": "https://www.corpusthomisticum.org/cro05.html", "original": "Et inde etiam est quod quamvis peccatum Adae deletum fuerit per suam poenitentiam, iuxta illud Sap. X, 2: eduxit illum a delicto suo, non tamen eius poenitentia delere potuit peccatum posterorum, quia eius poenitentia fuit per actum personalem, quia ultra eius personam non se extendebat."}
+     ]
+    },
+    {
+     "id": "lenho-e-sal",
+     "titulo": "O frágil lenho de Noé e a terra fumegante de Sodoma: a história que salva e que avisa",
+     "versiculos": [4, 6, 7, 8],
+     "itens": [
+      {"id": "ruperto-vitoria-noe-lenho-desprezivel", "autor": "Ruperto de Deutz", "sobre": "abade beneditino (c. 1075–1129), teólogo", "obra": "A vitória do Verbo de Deus (De victoria Verbi Dei)", "passagem": "Livro II, sobre Noé e a arca (PL 169)", "texto": "E assim como é fácil secar o feno e cair a sua flor quando sopra o vento, assim foi fácil ao Verbo de Deus destruir tão grande multidão. Mas o próprio Verbo do Senhor, que permanece para sempre, fez permanecer o único homem que lhe obedecia, pilotando-o num frágil lenho.", "link": "https://mlat.uzh.ch/browser?text=16770", "original": "Et sicut facile est fęnum exsiccari et florem eius cadere vento flante, sic facile fuit verbo dei tantam multitudinem delere. Porro ipsum verbum domini manens in ęternum obędientem sibi manere fecit hominem unum gubernans eum per contemptibile lignum."},
+      {"id": "crisostomo-perfeita-caridade-fumaca-de-sodoma", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "A caridade perfeita (De perfecta caritate)", "passagem": "7 (PG 56, col. 288–289)", "texto": "Uma só foi a queda deles, grave e maldita, é verdade, mas uma só. Ardiam de paixão por rapazes, e por isso foram queimados por uma chuva de fogo; agora se cometem inúmeros pecados iguais e piores, e não acontece um incêndio assim. Por quê? Porque está preparado outro fogo, que nunca se apaga.", "link": "https://web.archive.org/web/2024id_/https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/De%20perfecta%20caritate.pdf", "original": "Ἓν ἦν τὸ πταῖσμα αὐτῶν, χαλεπὸν μὲν καὶ ἐπάρατον· πλὴν ἕν. Παισὶν ἐπεμαίνοντο, καὶ διὰ τοῦτο πυρίνῳ κατεκαύθησαν ὑετῷ· νῦν δὲ μυρία καὶ ἴσα καὶ χαλεπώτερα γίνεται, καὶ τοιοῦτος ἐμπρησμὸς οὐ γίνεται. Τίνος ἕνεκεν; Ὅτι πῦρ ἕτερον ἡτοίμασται, μηδέποτε σβεννύμενον."},
+      {"id": "montfort-ase-72-sb10-8-desprezar-a-sabedoria", "autor": "São Luís Maria Grignion de Montfort", "sobre": "presbítero (1673–1716), missionário na França, fundador da Companhia de Maria", "obra": "O amor da Sabedoria eterna (L’Amour de la Sagesse éternelle)", "passagem": "Cap. VI, n. 72 (Œuvres complètes, PDF de montfort.org)", "texto": "Os que não se preocuparam em adquirir a Sabedoria, diz o Espírito Santo, não só caíram na ignorância do bem, mas também deixaram aos homens sinais da sua insensatez, sem que as suas faltas pudessem ficar ocultas. São três desgraças, já nesta vida, para os que não se preocupam em adquirir a Sabedoria: caem na ignorância e na cegueira, na insensatez, e no escândalo e no pecado.", "link": "https://www.montfort.org/content/uploads/pdf/PDF_FR_25_1.pdf", "original": "«Ceux, dit le Saint-Esprit, qui ne se sont pas mis en peine d'acquérir la Sagesse non seulement sont tombés dans l'ignorance du bien mais ils ont encore laissé aux hommes des marques de leur folie, sans que leurs fautes aient pu demeurer cachées [...]» Trois malheurs, pendant la vie, à ceux qui ne se mettent pas en peine d'acquérir la Sagesse; ils tombent: 1° dans l'ignorance et l'aveuglement; 2° dans la folie; 3° dans le scandale et le péché."}
+     ]
+    },
+    {
+     "id": "jaco",
+     "titulo": "«Guiou por caminhos retos o justo… numa luta dura lhe deu a vitória»: Jacó conduzido e provado",
+     "versiculos": [10, 12],
+     "itens": [
+      {"id": "bernardo-diversis-21-caminhos-retos", "autor": "São Bernardo de Claraval", "sobre": "abade cisterciense (1090–1153), Doutor da Igreja", "obra": "Sermões sobre diversos assuntos (Sermones de diversis)", "passagem": "Sermão 21, 1 (PL 183)", "texto": "A este foi o Senhor que conduziu, e não outro, porque só a ele cabe trazer alguém do caminho do mal para o caminho da verdade, conduzi-lo e guiá-lo por ele. «Por caminhos retos», diz. Os caminhos do Senhor são caminhos retos, belos, cheios e planos: retos, sem erro, porque levam à vida; belos, sem mancha, porque ensinam a pureza; cheios de gente, porque o mundo inteiro já está dentro da rede de Cristo; planos, sem dificuldade, porque dão suavidade.", "link": "https://mlat.uzh.ch/browser?text=11257", "original": "Hunc deduxit Dominus, et non alius; quia ipsius est de via iniquitatis ad viam veritatis reducere, et deducere, et ducere per eam. Per vias, inquit, rectas. Viae Domini viae rectae, viae pulchrae; viae plenae, viae planae. Rectae sine errore, quia ducunt ad vitam; pulchrae sine sorde, quia docent munditiam; plenae multitudine, quia totus jam mundus est intra Christi sagenam; planae sine difficultate, quia donant suavitatem."},
+      {"id": "sales-entretiens-sb10-10-fruto-do-trabalho-e-graca", "autor": "São Francisco de Sales", "sobre": "bispo de Genebra (1567–1622), Doutor da Igreja", "obra": "Os verdadeiros entretenimentos espirituais (Les vrays Entretiens spirituels)", "passagem": "Œuvres, t. 6, p. 108 (Édition d’Annecy, t. 6)", "texto": "A santa Igreja o canta em cada festa dos santos confessores: Deus honrou os vossos trabalhos, fazendo que tirásseis deles fruto; para mostrar que por nós mesmos nada podemos sem a graça de Deus, na qual devemos pôr toda a nossa confiança, sem esperar nada de nós mesmos.", "link": "https://archive.org/details/oeuvresdesaintfr06fran", "original": "La sainte Eglise le chante en chaque feste des saints Confesseurs : Dieu a honnoré vos travaux en faisant que vous en tirassiez du fruict ; pour monstrer que de nous mesmes nous ne pouvons rien sans la grâce de Dieu, en laquelle nous devons mettre toute nostre confiance, n'attendant rien de nous mesmes."},
+      {"id": "boaventura-atrib-in-sap-10-12-luta-com-o-anjo", "autor": "São Boaventura (atribuído)", "sobre": "comentário ao livro da Sabedoria impresso entre as obras de São Boaventura (séc. XIII), de autoria discutida", "obra": "Comentário ao livro da Sabedoria (Commentarius in librum Sapientiae), atribuído", "passagem": "sobre 10,12 (Quaracchi, t. VI (1893))", "texto": "«Numa luta dura lhe deu a vitória»: a Glosa explica isso da luta contra Labão e seus filhos (Gn 31), ou contra Esaú; mas entende-se com mais verdade da luta em que Jacó se bateu com o anjo (Gn 32).", "link": "https://archive.org/details/doctorisseraphic06bona", "original": "Et certamen forte dedit illi; Glossa exponit hoc de certamine contra Laban et filios eius, Genesis trigesimo primo, vel contra Esau; vel verius potest intelligi de certamine, quo luctatus est cum Angelo, Genesis trigesimo secundo"},
+      {"id": "bernardo-sao-clemente-combate-de-cada-dia", "autor": "São Bernardo de Claraval", "sobre": "abade cisterciense (1090–1153), Doutor da Igreja", "obra": "Sermão na festa de São Clemente (In festo sancti Clementis)", "passagem": "3–4 (PL 183)", "texto": "Vede que ninguém vos diz: «Sacrificai aos ídolos e vivereis; ou, se não quiserdes, tereis de morrer em vários suplícios.» O Senhor conhece o barro de que somos feitos e não nos dá uma luta tão dura. Ao bem-aventurado Clemente deu uma luta dura, para que vencesse e aprendesse que a sabedoria é mais forte que tudo.", "link": "https://mlat.uzh.ch/browser?text=11209", "original": "Ecce enim vobis non dicitur: Sacrificate idolis, et vivite; aut si hoc non vultis, oportet vos diversis suppliciis interire. Novit Dominus figmentum nostrum, nec dat nobis tam forte certamen. Beato Clementi certamen forte dedit ut vinceret, et disceret quoniam omnium potentior est sapientia."}
+     ]
+    },
+    {
+     "id": "jose",
+     "titulo": "«Desceu com ele à cisterna»: a sabedoria não abandona o justo vendido",
+     "versiculos": [13, 14],
+     "itens": [
+      {"id": "ruperto-vitoria-jose-desceu-a-cisterna", "autor": "Ruperto de Deutz", "sobre": "abade beneditino (c. 1075–1129), teólogo", "obra": "A vitória do Verbo de Deus (De victoria Verbi Dei)", "passagem": "Livro IV, 8 (PL 169)", "texto": "Por isso, no louvor da Sabedoria vitoriosa, que não é outra senão Deus, o Verbo de Deus, foi dito com verdade, e muitas vezes se deve repetir, que ela não abandonou o justo que foi vendido, mas o livrou dos pecadores, desceu com ele à cisterna e não o deixou nas correntes, até lhe trazer o cetro do reino e o poder sobre os que o oprimiam, e mostrou mentirosos os que o tinham difamado.", "link": "https://mlat.uzh.ch/browser?text=10885", "original": "Igitur in laude Sapientiae victricis, quae non est alia quam Deus Verbum Dei, veraciter est dictum, et saepe dicendum, quia venditum justum istum non dereliquit, sed a peccatoribus liberavit eum, descenditque cum eo in foveam, et in vinculis non dereliquit eum, donec afferret illi sceptrum regni, et potentiam adversus eos, qui eum deprimebant, et mendaces ostendit qui maculaverunt illum."},
+      {"id": "quodvultdeus-jose-figura-de-cristo-no-carcere", "autor": "Quodvultdeus (atribuído)", "sobre": "bispo de Cartago (m. c. 453), discípulo de Agostinho; a autoria da obra é discutida", "obra": "O livro das promessas e predições de Deus (De promissionibus)", "passagem": "Parte I, 28, 40 (PL 51)", "texto": "José é entregue à prisão. O nosso José, Cristo, como diz Isaías, foi contado entre os malfeitores. A sabedoria de Deus guia o inocente entre os culpados; ela desceu com ele à cisterna, como está escrito, e não o deixou nas correntes. E exclama este nosso José, Cristo: «Tornei-me como um homem sem socorro, livre entre os mortos.»", "link": "https://mlat.uzh.ch/browser?text=7567", "original": "Traditur Joseph in carcerem. Noster Joseph Christus, ut Isaias dicit, inter iniquos deputatus est. Inter sontes insontem Dei sapientia dum gubernat, quae descendit cum illo, ut scriptum est, in foveam, in vinculis non dereliquit illum. Exclamat hic noster Joseph Christus: Factus sum sicut sine adjutorio, inter mortuos liber."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "lingua-das-criancas",
+     "titulo": "«Tornou eloquente a língua das crianças»: é Deus quem dá a palavra aos pequenos",
+     "versiculos": [21],
+     "itens": [
+      {"id": "gregorio-ezequiel-prefacio-nao-seremos-mudos", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Homilias sobre Ezequiel (Homiliae in Ezechielem)", "passagem": "Livro I, homilia 1 (PL 76) (PL 76; texto do Corpus Corporum)", "texto": "Não presumimos, porém, de fazê-lo pelas nossas forças, mas confiando naquele que torna eloquente a língua das crianças, porque o Espírito do Senhor encheu o mundo, e aquele que tudo abrange tem conhecimento de toda palavra. Pois o Verbo do Pai onipotente é Deus onipotente, e nós, que desejamos falar dele, de modo nenhum ficaremos mudos nele.", "link": "https://mlat.uzh.ch/browser?text=21412", "original": "Quod tamen non in nostra virtute praesumimus, sed in eo qui linguas infantium facit disertas, quia spiritus Domini replevit orbem terrarum, et hoc quod continet omnia scientiam habet vocis. Omnipotens enim Deus, sermo Patris omnipotentis est, et qui de illo loqui concupiscimus, muti in illo nullo modo erimus."},
+      {"id": "tomas-super-mt-21-lect-1-sb10-21-criancas-que-louvam", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário ao Evangelho de São Mateus (Super Evangelium Matthaei)", "passagem": "cap. 21, lição 1 (Corpus Thomisticum)", "texto": "Que tais meninos louvem a Deus vem da inspiração divina, porque as obras de Deus são perfeitas (Dt 32,4). Portanto, não vem da habilidade deles, mas do Espírito Santo; diz Sabedoria 10,21: «tornou eloquente a língua das crianças». Mas como se diz crianças pequenas, se estas não podem falar e, portanto, nem louvar? Respondo que não se chamam crianças pela idade, mas pela simplicidade, por estarem livres da malícia.", "link": "https://www.corpusthomisticum.org/cml21.html", "original": "quod tales pueri laudant Deum, hoc est ex divina inspiratione, quia Dei perfecta sunt opera, Deut. XXXII, 4. Unde non ex industria, sed a spiritu sancto. Sap. X, 21: qui linguas infantium facit disertas. Sed quomodo dicit infantes, quia tales non possunt loqui: ergo nec laudare? Dico quod non dicuntur infantes propter aetatem, sed propter simplicitatem, quia a malitia immunes."},
+      {"id": "montfort-ase-95-sb10-21-dom-de-falar", "autor": "São Luís Maria Grignion de Montfort", "sobre": "presbítero (1673–1716), missionário na França, fundador da Companhia de Maria", "obra": "O amor da Sabedoria eterna (L’Amour de la Sagesse éternelle)", "passagem": "Cap. VIII, n. 95 (Œuvres complètes, PDF de montfort.org)", "texto": "A Sabedoria não dá ao homem apenas as suas luzes para conhecer a verdade, mas também uma capacidade admirável de fazê-la conhecida aos outros, porque foi ela que abriu a boca dos mudos e tornou eloquente a língua das crianças.", "link": "https://www.montfort.org/content/uploads/pdf/PDF_FR_25_1.pdf", "original": "La Sagesse ne donne pas seulement à l'homme ses lumières pour connaître la vérité, mais encore une capacité merveilleuse pour la faire connaître aux autres [...] parce que c'est elle qui a ouvert la bouche à des muets et a rendu éloquentes les langues des enfants"}
+     ]
+    }
+   ]
+  }
+ }
+}
