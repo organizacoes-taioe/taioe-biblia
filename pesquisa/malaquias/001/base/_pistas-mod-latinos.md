@@ -1,0 +1,29 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Epistulae 185-270 [CSEL], col. 4 (cc 14954): citação «Mal. 1, 11» (v. 11)
+- Augustinus Hipponensis, Epistulae 185-270 [CSEL], col. 57 (cc 14954): citação «Mal. 1, 2» (v. 2)
+- Augustinus Hipponensis, Epistulae 185-270 [CSEL], col. 203 (cc 14954): citação «Mal. 1, 2» (v. 2)
+- Augustinus Hipponensis, Epistulae 185-270 [CSEL], col. 207 (cc 14954): citação «Mal. 1, 2» (v. 2)
+- Augustinus Hipponensis, Epistulae 185-270 [CSEL], col. 208 (cc 14954): citação «Mal. 1, 2» (v. 2)
+- Augustinus Hipponensis, Epistulae 185-270 [CSEL], col. 226 (cc 14954): citação «Mal. 1, 2» (v. 2)
+- Hieronymus Stridonensis, Synopsis Bibliothecae divinae, col. 0143 (cc 7219): frase «ab ortu enim solis usque ad occasum magnum est nomen meum» (v. 11)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 460 (cc 14951): frase «ab ortu enim solis usque ad occasum magnum est nomen meum» (v. 11)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0251B (cc 21347): citação «Mal. I, 2» (nota de Migne) (v. 2)
+- Hieronymus Stridonensis, Adversus Jovinianum, col. 0321D (cc 7149): citação «Malac. I» (v. 12)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 460 (cc 14951): citação «Mal. 1, 10» (v. 10)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 427 (cc 14951): citação «Mal. 1, 6» (v. 6)
+- São Jerônimo (c. 347–420), fora do comentário: mais 4 lugar(es) que citam ou tratam Ml 1, fora do teto.
+- Tertullianus, Adversus Marcionem, col. 0362C (cc 63): citação «Mal. I, 10» (v. 10)
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0380D (cc 21404): citação «Mal. I, 2» (v. 2)
+- Ambrosiaster, Quaestiones veteris et novi testamenti [CSEL], col. 27 (cc 15029): citação «Mal. 1, 8» (v. 8)
+- Ambrosiaster, Quaestiones veteris et novi testamenti [CSEL], col. 226 (cc 15029): citação «Mal. 1, 8» (v. 8)
+- Petrus Cluniacensis, Adversus Petrobrusianos haereticos, col. 0795D (cc 11411): frase «ab ortu solis usque ad occasum, magnum est nomen meum» (v. 11)
+- Carolus Magnus, De imaginibus, col. 1128B (cc 8629): frase «ab ortu solis usque ad occasum magnum est nomen meum» (v. 11)
+- Rupertus Tuitiensis, Commentaria in Joannem, col. 0722C (cc 10883): texto do livro: «dilexi uos dicit dominus et» (v. 2)
+- Petrus Cluniacensis, Adversus Judaeos, col. 0558A (cc 11410): frase «oblatio munda» (v. 11)
+- Agobardus Lugdunensis, De privilegio et jure sacerdotii, col. 0140A (cc 8778): texto do livro: «si offeratis cecum ad immolandum» (v. 8)
+- Marulus Spalatensis, Marcus, De institutione bene vivendi per exempla sanctorum, col. None (cc 13242): texto do livro: «est in uobis qui claudat» (v. 10)
+- Autores latinos medievais (vários): mais 45 lugar(es) que citam ou tratam Ml 1, fora do teto.
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0386C (cc 7736): frase «ab ortu solis usque ad occasum sacrificium offertur nomini meo, et oblatio munda, quia magnum est nomen meum» (v. 11) — fora da comunhão; não vai ao site
+- Lucifer Calaritanus, Pro S. Athanasio, col. 0871A (cc 6935): citação «Mal. I, 6» (nota de Migne) (v. 6) — fora da comunhão; não vai ao site
+- Lucifer Calaritanus, De sancto Athanasio [CSEL], col. 132 (cc 14926): citação «Mal. 1, 6» (v. 6) — fora da comunhão; não vai ao site

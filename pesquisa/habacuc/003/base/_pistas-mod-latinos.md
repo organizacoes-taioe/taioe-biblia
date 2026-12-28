@@ -1,0 +1,45 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1580 (cc 21385): citação «Habac. III, 1» (v. 1)
+- Ambrosius Mediolanensis, Commentarius in Cantica canticorum, col. 1867B (cc 6963): citação «Habac. III» (nota de Migne) (v. 7)
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1250A (cc 6966): citação «Habac., III, 15» (v. 15)
+- Ambrosius Mediolanensis, Sermones, col. 0117A (cc 7019): citação «Hab. III, 17» (v. 17)
+- Ambrosius Mediolanensis, De Nabuthe Jezraelita, col. 0752B (cc 21360): citação «Habac. III, 8» (v. 8)
+- Ambrosius Mediolanensis, De Noe et Arca, col. 0385B (cc 21361): citação «Hab. III, 3» (v. 3)
+- Ambrosius Mediolanensis, Epistolarum classis I, col. 1182D (cc 21400): citação «Habac. III, 7» (v. 7)
+- Hieronymus Stridonensis, Synopsis Bibliothecae divinae, col. 0143 (cc 7219): texto do livro: «celos gloria eius et laudis» (v. 3)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0166B (cc 21347): citação «Abac. III» (nota de Migne) (v. 4)
+- Hieronymus Stridonensis, Libri XII Prophetarum, col. 1055A (cc 7216): frase «domine, audivi auditionem tuam» (v. 2)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 229 (cc 14951): citação «Hab. 3, 3» (v. 3)
+- Hieronymus Stridonensis, Epistolae, col. 0434 (cc 7132): citação «Abac. 3»
+- Hieronymus Stridonensis, Epistolae, col. 0547 (cc 7132): citação «Abac. 3» (v. 13)
+- São Jerônimo (c. 347–420), fora do comentário: mais 7 lugar(es) que citam ou tratam Hab 3, fora do teto.
+- Gregorius I, Moralia II, col. 0733C (cc 8054): texto do livro: «uiam fecisti in mari equis» (v. 15)
+- Gregorius I, Homiliae in Ezechielem, col. 0902C (cc 21412): citação «Habac. III, 14» (v. 14)
+- Gregorius I, Homiliae in Evangelia, col. 1218D (cc 8053): citação «Habac. III, 11» (nota de Migne) (v. 11)
+- Gregorius I, Moralia II, col. 0234C (cc 8054): citação «Habac. III, 16» (nota de Migne) (v. 16)
+- Gregorius I, Moralia II, col. 0418A (cc 8054): citação «Habac. III, 1» (nota de Migne) (v. 1)
+- Gregorius I, Expositio super Cantica canticorum, col. 0483A (cc 8105): citação «Habac. III, 5» (v. 5)
+- São Gregório Magno (c. 540–604): mais 4 lugar(es) que citam ou tratam Hab 3, fora do teto.
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0715B (cc 21445): texto do livro: «eius et laudis eius plena» (v. 3)
+- Cyprianus Carthaginensis, Testimonia ad Quirinum [CSEL], col. 137 (cc 15040): citação «Hab. 3,2» (v. 2)
+- Cyprianus Carthaginensis, Ad Demetrianum, col. 0559A (cc 117): citação «Abac. III, 17» (v. 17)
+- Beda, Homiliae, col. 0259A (cc 8509): citação «Habac. III» (nota de Migne) (v. 13)
+- Beda, Homiliae, col. 0263C (cc 8509): citação «Habac. III» (v. 18)
+- Joannes Cassianus, Collationes, col. 1040A (cc 7530): citação «Abacuc. III» (v. 14)
+- Maximus Taurinensis, Homiliae, col. 0242B (cc 7652): frase «domine, audivi auditionem tuam» (v. 2)
+- Maximus Taurinensis, Sermones, col. 0552C (cc 7653): citação «Habac. III»
+- Beda, Allegorica expositio in Canticum Habacuc, col. 1238A (cc 8456): frase «in medio duorum animalium» (v. 2)
+- Padres latinos e escritores antigos (vários): mais 12 lugar(es) que citam ou tratam Hab 3, fora do teto.
+- Bernardus Claraevallensis, In psalmum Qui habitat, col. 0229A (cc 11246): citação «Habac. III, 6» (v. 6)
+- Bernardus Claraevallensis, Contra quaedam Capitula errorum Abaelardi, col. 1069A (cc 11191): citação «Habac. III, 2» (v. 2)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0621C (cc 11257): citação «Habac. III, 4» (v. 4)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0804D (cc 11258): citação «Habac. III, 5» (v. 5)
+- Auctor incertus, Instructio sacerdotis, col. 0783B (cc 11300): citação «Habac. III, 4» (nota de Migne) (v. 4)
+- Marulus Spalatensis, Marcus, De institutione bene vivendi per exempla sanctorum, col. None (cc 13242): texto do livro: «ego autem in domino gaudebo» (v. 19)
+- Henricus de Castro Marsiaco, De peregrinante civitate Dei, col. 0353B (cc 11664): texto do livro: «manibus eius ibi abscondita est» (v. 4)
+- Bruno Herbipolensis, Commentarius in Cantica, col. 0541A (cc 9937): frase «domine, audivi auditionem tuam» (v. 2)
+- Aelredus Rievallensis, In adventu Domini, col. 0824D (cc 11261): citação «Habac. III, 15» (nota de Migne) (v. 15)
+- Auctor incertus, Breviarium, col. 0080D (cc 8228): citação «Habacuc III» (v. 3)
+- Autores latinos medievais (vários): mais 135 lugar(es) que citam ou tratam Hab 3, fora do teto.
+- Novatianus, De trinitate, col. 0906B (cc 100): citação «Abac., III, 3» (v. 3) — fora da comunhão; não vai ao site

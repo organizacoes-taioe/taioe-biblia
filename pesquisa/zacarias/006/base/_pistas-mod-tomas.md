@@ -1,0 +1,5 @@
+# Pistas (mod-tomas)
+
+- Santo Tomás, III q. 36 a. 3 ad 3: Zc 6,12 («…sit, quia fides lumen est animarum. Vel, quia omnes qui ad Christum veniunt, ab ipso et per ipsum veniunt, unde dicitur Zach. VI, ecce vir, oriens nomen eius. Dicuntur autem ab oriente, ad litteram, venisse, vel quia de ultimis orientis p…») — https://www.corpusthomisticum.org/sth4027.html
+- Santo Tomás, II-II q. 84 a. 3 ad 3: Zc 6,? («…eram Septuaginta, quasi quaeramus ad Paradisum redire. Tertio, propter Christum, qui est lux mundi et oriens nominatur, Zach. VI; et qui ascendit super caelum caeli ad orientem; et ab oriente etiam expectatur venturus, secundum illud Matt…») — https://www.corpusthomisticum.org/sth3082.html
+- Santo Tomás, III q. 37 a. 2 arg. 1: Zc 6,? («…raedari; et IX, vocabitur nomen eius, admirabilis, consiliarius, Deus, fortis, pater futuri saeculi, princeps pacis; et Zach. VI dicitur, ecce vir, oriens nomen eius. Ergo inconvenienter vocatum est nomen eius Iesus.…») — https://www.corpusthomisticum.org/sth4027.html

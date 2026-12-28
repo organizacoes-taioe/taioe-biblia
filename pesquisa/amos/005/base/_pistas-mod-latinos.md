@@ -1,0 +1,24 @@
+# Pistas (mod-latinos)
+
+- Ambrosius Mediolanensis, De fuga saeculi, col. 0586A (cc 6954): citação «Amos V, 14» (nota de Migne) (v. 14)
+- Ambrosius Mediolanensis, Hexameron [CSEL], col. 39 (cc 14987): citação «Amos 5, 18» (v. 18)
+- Hieronymus Stridonensis, Commentaria in Jeremiam, col. 0807C (cc 7171): citação «Amos, V» (v. 8)
+- Hieronymus Stridonensis, Epistulae 120-154 [CSEL], col. 46 (cc 14952): citação «Am. 5, 26» (v. 26)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 150 (cc 14951): citação «Am. 5, 2» (v. 2)
+- Hieronymus Stridonensis, Epistulae 120-154 [CSEL], col. 45 (cc 14952): citação «Am. 5, 25» (v. 25)
+- Origenes, Translatio Homiliarum in Jeremiam et Ezechielem, col. 0625B (cc 7182): citação «Amos V, 18» (v. 18)
+- Origenes, Translatio Homiliarum in Jeremiam et Ezechielem, col. 0656B (cc 7182): citação «Amos V, 18» (v. 18)
+- Zeno Veronensis, Tractatus, col. 0515B (cc 6894): citação «Amos V»
+- Zeno Veronensis, Tractatus, col. 0517A (cc 6894): citação «Amos V, 23» (v. 23)
+- Zeno Veronensis, Tractatus, col. 0517B (cc 6894): citação «Amos, V, 21» (v. 21)
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0059C (cc 21404): citação «Amos V, 18» (v. 18)
+- Bernardus Claraevallensis, Epistolae, col. 0371C (cc 21392): citação «Amos V, 2» (v. 2)
+- Auctor incertus, Breviarium, col. 0542A (cc 8228): texto do livro: «querite dominum et uiuite ne» (v. 8)
+- Philippus de Harveng, De institutione clericorum, col. 1203B (cc 11634): citação «Amos V» (nota de Migne) (v. 16)
+- Rupertus Tuitiensis, De victoria Verbi Dei, col. 176 (cc 16770): texto do livro: «domus isrel cecidit non adiciet» (v. 2)
+- Petrus Cantor, Verbum abbreviatum, col. 0087B (cc 11698): citação «Amos V» (v. 15)
+- Rupertus Tuitiensis, De victoria Verbi Dei, col. 1322C (cc 10885): citação «Amos V» (nota de Migne) (v. 26)
+- Herveus Burgidolensis, Commentaria in Isaiam, col. 0075B (cc 11181): citação «Amos V, 19» (nota de Migne) (v. 19)
+- Autores latinos medievais (vários): mais 15 lugar(es) que citam ou tratam Am 5, fora do teto.
+- Lucifer Calaritanus, Pro S. Athanasio, col. 0867A (cc 6935): citação «Am. V, 7» (v. 7) — fora da comunhão; não vai ao site
+- Lucifer Calaritanus, De sancto Athanasio [CSEL], col. 128 (cc 14926): citação «Am. 5, 7» (v. 7) — fora da comunhão; não vai ao site

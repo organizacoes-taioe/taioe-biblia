@@ -1,0 +1,5 @@
+# Pistas (mod-tomas)
+
+- Santo Tomás, Super Mt., cap. 27 l. 2: Am 8,9 («…t quod nubes multae interpositae fuerunt inter nos et solem; aliqui autem dixerunt, quod sol retraxit radios suos; unde Amos VIII, 9: occidit eis sol in meridie. Sed est quaestio, quia hic dicitur quod crucifixus est hora sexta, Marcus vero d…») — https://www.corpusthomisticum.org/cml26.html
+- Santo Tomás, Super Mt.*, cap. 5 l. 2: Am 8,11 («…LIII, 8: voluntarie sacrificabo tibi et cetera. Et alibi, Ps. XLI, 3: sitivit anima mea ad Deum fontem vivum et cetera. Amos VIII, 11: mittam famem in terram istam, non famem panis, neque sitim aquae, sed audiendi verbum Dei. Ergo est esuries …») — https://www.corpusthomisticum.org/cma0500.html
+- Santo Tomás, Super Mt., cap. 14 l. 2: Am 8,11 («…bus docens in templo, noctibus autem morabatur in monte. Item alia occasio, quia iam vespere erat. De ista fame habetur Amos VIII, 11: mittam famem in terra, non famem panis, neque sitis, sed audiendi verbum domini. Et in hoc significatur devo…») — https://www.corpusthomisticum.org/cml13.html

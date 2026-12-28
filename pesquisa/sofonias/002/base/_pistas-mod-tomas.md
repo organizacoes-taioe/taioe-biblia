@@ -1,0 +1,5 @@
+# Pistas (mod-tomas)
+
+- Santo Tomás, Super Psalmo 21 n. 23: Sf 2,11 («…scilicet spirituali cultu: Joan. 4: veri adoratores adorabunt patrem in spiritu et veritate. Et omnes familiae gentium: Soph. 2: adorabunt eum viri de loco suo, omnes insulae gentium; quasi, ut intelligatur quod gentiles coluerunt Deum I…») — https://www.corpusthomisticum.org/cps21.html
+- Santo Tomás, Super Psalmo 44 n. 8: Sf 2,11 («…remoti, et omnes populi totius mundi. Psal. 85: omnes gentes quascumque fecisti, venient, et adorabunt coram te domine. Soph. 2: adorabunt eum omnes viri de loco suo, omnes insulae gentium. Item adorabunt eum propinqui, quia filiae Tyri …») — https://www.corpusthomisticum.org/cps41.html
+- Santo Tomás, Super Rom., cap. 9 l. 5: Sf 2,11 («…r gratiam suam, non solum ex Iudaeis, sed etiam ex gentibus. Supra III, 29: an Iudaeorum Deus tantum? Nonne et gentium? Soph. II, 11: adorabunt eum viri de loco suo omnes insulae gentium. Deinde cum dicit sicut in Osea dicit, etc., probat pro…») — https://www.corpusthomisticum.org/cro05.html

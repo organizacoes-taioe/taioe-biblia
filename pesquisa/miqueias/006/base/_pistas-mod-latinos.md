@@ -1,0 +1,26 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, De civitate Dei, col. 0282 (cc 21364): citação «Michaeae VI, 6» (v. 6)
+- Ambrosius Mediolanensis, De interpellatione Job et David, col. 0845C (cc 6955): citação «Mich. VI, 3» (nota de Migne) (v. 3)
+- Ambrosius Mediolanensis, Expositio Evangelii secundum Lucam, col. 1688C (cc 6965): citação «Mich. VI, 3» (nota de Migne) (v. 3)
+- Ambrosius Mediolanensis, De interpellatione Job et David, col. 0824C (cc 6955): citação «Mich. VI, 3» (v. 3)
+- Ambrosius Mediolanensis, Apologia Prophetae David, col. 0872B (cc 6945): citação «Mich. VI, 3» (v. 3)
+- Ambrosius Mediolanensis, Epistolarum classis II, col. 1239A (cc 6979): citação «Mich. VI, 8» (v. 8)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0433C (cc 7170): texto do livro: «quid molestus fui tibi responde» (v. 4)
+- Hieronymus Stridonensis, Commentaria in Jeremiam, col. 0688D (cc 7171): citação «Mich. VI, 34» (v. 34)
+- Cyprianus Carthaginensis, Testimonia ad Quirinum [CSEL], col. 137 (cc 15040): citação «Mich. 6,5» (v. 5)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0749B (cc 21445): citação «Mich. VI, 6» (v. 6)
+- Tertullianus, Adversus Marcionem, col. 0449C (cc 63): citação «Mich. VI, 8» (nota de Migne) (v. 8)
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0361D (cc 21404): citação «Mich. VI, 3» (nota de Migne) (v. 3)
+- Fulgentius Ruspensis, Sermones, col. 0747A (cc 7816): citação «Mich. VI, 8» (v. 8)
+- Beda, De tabernaculo et vestibus sacerdotum, col. 0475D (cc 8463): citação «Mich. VI»
+- Beda, Hexaemeron, col. 0079C (cc 8466): citação «Mich. VI, 8» (v. 8)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0728B (cc 11257): citação «Mich. VI, 8» (v. 8)
+- Petrus Cantor, Verbum abbreviatum, col. 0089D (cc 11698): texto do livro: «iustificabo stateram impiam et saccelli» (v. 11)
+- Rabanus Maurus, Expositiones in Leviticum, col. 0557B (cc 8900): citação «Mich. VI» (nota de Migne) (v. 8)
+- Thomas Cisterciensis, Commentaria in Cantica canticorum, col. 0268B (cc 11703): frase «indicabo tibi, o homo, quid sit bonum» (v. 8)
+- Rabanus Maurus, Commentaria in Jeremiam, col. 0811B (cc 8921): citação «Mich. VI» (v. 4)
+- Innocentius III, Mysteria evangelicae legis et sacramenti eucharistiae, col. 0842C (cc 11831): citação «Mich. VI» (v. 8)
+- Hildebertus Cenomanensis, Sermones, col. 0828D (cc 10940): citação «Mich. VI, 3» (v. 3)
+- Autores latinos medievais (vários): mais 9 lugar(es) que citam ou tratam Mq 6, fora do teto.
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0372B (cc 7736): texto do livro: «eduxi te de terra egypti» (v. 4) — fora da comunhão; não vai ao site

@@ -1,0 +1,18 @@
+# Pistas (mod-latinos)
+
+- Ambrosius Mediolanensis, Epistolarum classis I, col. 1060C (cc 21400): citação «Joel III, 9» (v. 9)
+- Ambrosius Mediolanensis, Epistolarum classis I, col. 1060C (cc 21400): citação «Joel III, 18» (v. 18)
+- Ambrosius Mediolanensis, Epistolarum classis I, col. 1060B (cc 21400): citação «Joel III, 13» (v. 13)
+- Hieronymus Stridonensis, De situ et nominibus locorum Hebraicorum, col. 0887D (cc 7154): citação «Joel III, 2» (v. 2)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 77 (cc 14951): citação «Ioel 3, 12» (v. 12)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 386 (cc 14951): citação «Ioel 3, 18» (v. 18)
+- Tertullianus, Adversus Marcionem, col. 0498B (cc 63): citação «Joel. III, 28» (v. 28)
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0692A (cc 21404): citação «Joel III, 2» (v. 2)
+- Bernardus Claraevallensis, De laudibus Virginis Matris, col. 0056D (cc 11211): citação «Joel III, 18» (v. 18)
+- Marulus Spalatensis, Marcus, De institutione bene vivendi per exempla sanctorum, col. None (cc 13242): texto do livro: «congregabo omnes gentes et deducam» (v. 2)
+- Rabanus Maurus, De universo, col. 0318A (cc 8922): texto do livro: «fons de domo domini egredietur» (v. 18)
+- Rabanus Maurus, De universo, col. 0379C (cc 8922): texto do livro: «sion rugiet et de ierusalem» (v. 16)
+- Rupertus Tuitiensis, Commentaria in Apocalypsim, col. 1008B (cc 10882): texto do livro: «dominus de sion rugiet et» (v. 16)
+- Gerhohus Reicherspergensis, Commentarius aureus in Psalmos et cantica ferialia continuatio, col. 0112D (cc 11474): texto do livro: «dominus de sion rugiet et» (v. 16)
+- Petrus Cantor, Verbum abbreviatum, col. 0087C (cc 11698): citação «Joel cap. III» (v. 3)
+- Autores latinos medievais (vários): mais 16 lugar(es) que citam ou tratam Jl 4, fora do teto.

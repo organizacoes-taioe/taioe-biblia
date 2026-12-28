@@ -1,0 +1,5 @@
+# Pistas (mod-tomas)
+
+- Santo Tomás, II-II q. 66 a. 6 s. c.: Zc 5,3 («…nullus damnatur secundum divinum iudicium nisi pro peccato mortali. Condemnatur autem aliquis pro furto, secundum illud Zach. V, haec est maledictio quae egreditur super faciem omnis terrae, quia omnis fur sicut ibi scriptum est condemna…») — https://www.corpusthomisticum.org/sth3061.html
+- Santo Tomás, Super Rom., cap. 13 l. 2: Zc 5,3 («… cum dicitur non furaberis. In quo etiam prohibetur omnis iniusta subtractio rei alienae, sive per vim, sive per dolum. Zach. V, 3: omnis fur, sicut ibi scriptum est, iudicabitur. Nocumentum autem, quod quis proximo infert verbo, prohibetur…») — https://www.corpusthomisticum.org/cro12.html
+- Santo Tomás, Super Mt., cap. 18 l. 3: Zc 5,7 («… numerus perfectus, quia est cubicus. Item per decem intelligitur numerus Decalogi. Item per talentum gravitas peccati. Zach. V, 7: et ecce talentum plumbi portabatur et cetera. Unde significatur homo habens multitudinem maximorum criminum;…») — https://www.corpusthomisticum.org/cml17.html

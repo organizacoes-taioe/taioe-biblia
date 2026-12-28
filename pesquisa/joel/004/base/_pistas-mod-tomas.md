@@ -1,0 +1,6 @@
+# Pistas (mod-tomas)
+
+- Santo Tomás, Super Sent., lib. 4 d. 48 q. 1 a. 4 qc. 4 s. c. 1: Jl 4,2 («…[22383] Super Sent., lib. 4 d. 48 q. 1 a. 4 qc. 4 s. c. 1 Sed contra est quod dicitur Joelis 3, 2: congregabo omnes gentes, et deducam eas in vallem Josaphat, et disceptabo ibi cum eis.…») — https://www.corpusthomisticum.org/snp4047.html
+- Santo Tomás, Super Mt., cap. 25 l. 3: Jl 4,2 («…nt in peccato. Istam congregationem possumus intelligere congregationem localem, quia omnes congregabuntur in uno loco; Ioel III, 2: congregabo omnes gentes, et deducam eas in vallem Iosaphat; quia qui salvantur, per passionem Christi salvan…») — https://www.corpusthomisticum.org/cml21.html
+- Santo Tomás, Super Psalmo 49 n. 3: Jl 4,2 («… ad hoc, quasi judices. Matth. 19: vos qui reliquistis omnia etc. usque tribus Israel. Terreni vocantur, ut judicentur. Joel. 3: congregabo omnes gentes, et deducam eas in vallem Josaphat. Vel, vocavit caelum, idest caelestes, idest just…») — https://www.corpusthomisticum.org/cps41.html
+- Santo Tomás, Contra Gentiles, lib. 4 cap. 1 n. 11: Jl 4,18 («…seipsa videtur, dum a Deo nobis mediantibus Angelis revelatur, qui vident faciem patris, recte nominat stillam. Unde et Ioel 3-18 dicitur: in die illa stillabunt montes dulcedinem. Sed quia non omnia mysteria quae in prima veritate visa…») — https://www.corpusthomisticum.org/scg4001.html

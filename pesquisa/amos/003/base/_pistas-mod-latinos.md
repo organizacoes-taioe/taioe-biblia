@@ -1,0 +1,17 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Epistulae 185-270 [CSEL], col. 113 (cc 14954): citação «Am. 3, 7» (v. 7)
+- Hieronymus Stridonensis, Commentaria in Jeremiam, col. 0840D (cc 7171): citação «Amos III, 8» (v. 8)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0064B (cc 21347): citação «Amos III, 2» (v. 2)
+- Gregorius I, Moralia II, col. 0644A (cc 8054): citação «Amos III, 8» (nota de Migne) (v. 8)
+- Isidorus Hispalensis, Sententiae, col. 0654A (cc 8218): texto do livro: «tantummodo uos cognoui ex omnibus» (v. 2)
+- Origenes, Translatio Homiliarum in Jeremiam et Ezechielem, col. 0727C (cc 7182): citação «Amos III» (v. 12)
+- Isidorus Hispalensis, Etymologiae, col. 0284D (cc 8178): citação «Amos, III, 7» (v. 7)
+- Beda, Explanatio Apocalypsis, col. 0161A (cc 8490): citação «Amos. III» (v. 8)
+- Rupertus Tuitiensis, De victoria Verbi Dei, col. 1333C (cc 10885): citação «Amos III» (nota de Migne) (v. 14)
+- Petrus Damianus, De bono status religiosi et tropologia variarum animantium, col. 0765D (cc 10076): citação «Amos III» (nota de Migne) (v. 12)
+- Philippus de Harveng, De institutione clericorum, col. 1181D (cc 11634): citação «Amos. III» (nota de Migne) (v. 2)
+- Rupertus Tuitiensis, De voluntate Dei, col. 0452C (cc 10903): citação «Amos III» (nota de Migne) (v. 9)
+- Petrus Lombardus, Sententiae, col. 0742 (cc 11468): citação «Amos 3» (v. 6)
+- Petrus Comestor, Sermones, col. 1801D (cc 11576): citação «Amos. III» (v. 6)
+- Autores latinos medievais (vários): mais 29 lugar(es) que citam ou tratam Am 3, fora do teto.

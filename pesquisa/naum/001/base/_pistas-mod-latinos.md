@@ -1,0 +1,21 @@
+# Pistas (mod-latinos)
+
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0020A (cc 21347): citação «Naum I, 3» (v. 3)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0520D (cc 7170): citação «Nahum I, 7» (v. 7)
+- Hieronymus Stridonensis, Commentaria in Jeremiam, col. 0827C (cc 7171): citação «Nahum, I, 6» (v. 6)
+- Hieronymus Stridonensis, Commentaria in Matthaeum, col. 0129B (cc 7191): citação «Naum. I» (v. 2)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 677 (cc 14951): citação «Nah. 1, 9» (v. 9)
+- Gregorius I, Moralia, col. 0876C (cc 21427): citação «Nah. I, 3» (nota de Migne) (v. 3)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0749C (cc 21445): citação «Nah. I, 5» (nota de Migne) (v. 5)
+- Cyprianus Carthaginensis, Testimonia ad Quirinum [CSEL], col. 138 (cc 15040): citação «Nah. 1, 5» (v. 5)
+- Tertullianus, Adversus Marcionem, col. 0406C (cc 63): citação «Nah., I, 4» (v. 4)
+- Eucherius Lugdunensis, Formulae spiritalis intelligentiae, col. 0740A (cc 7549): citação «Nahum. I, 3» (nota de Migne) (v. 3)
+- Isidorus Hispalensis, De natura rerum, col. 1009A (cc 8207): citação «Nahum. I, 3» (v. 3)
+- Isidorus Hispalensis, Sententiae, col. 0618C (cc 8218): citação «Nahum. I, 8» (v. 8)
+- Marulus Spalatensis, Marcus, De institutione bene vivendi per exempla sanctorum, col. None (cc 13242): texto do livro: «montes commoti sunt ab eo» (v. 6)
+- Petrus Damianus, Epistolae, col. 0247B (cc 10045): citação «Nah. I» (v. 2)
+- Carolus Magnus, De imaginibus, col. 1151D (cc 8629): citação «Nahum. I» (nota de Migne) (v. 5)
+- Hugo de S. Victore, Summa sententiarum, col. 0150D (cc 11091): citação «Nahum. I» (nota de Migne) (v. 9)
+- Rabanus Maurus, Enarratio super Deuteronomium, col. 0978A (cc 8897): citação «Nahum. I» (v. 10)
+- Rabanus Maurus, Expositiones in Leviticum, col. 0559C (cc 8900): citação «Nahum. I»
+- Autores latinos medievais (vários): mais 14 lugar(es) que citam ou tratam Na 1, fora do teto.

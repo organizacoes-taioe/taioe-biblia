@@ -1,0 +1,37 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, De civitate Dei, col. 0699 (cc 21364): texto do livro: «et sedebit conflans et emundans» (v. 5)
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1947 (cc 21385): texto do livro: «sol iustitie et sanitas in» (v. 20)
+- Augustinus Hipponensis, Epistulae 185-270 [CSEL], col. 400 (cc 14954): citação «Mal. 4, 1» (v. 19)
+- Augustinus Hipponensis, Epistulae 185-270 [CSEL], col. 400 (cc 14954): citação «Mal. 4. 1» (v. 19)
+- Ambrosius Mediolanensis, De incarnationis Dominicae sacramento, col. 0832B (cc 6969): citação «Malac. III, 6» (v. 6)
+- Ambrosius Mediolanensis, De fide, col. 0558A (cc 21369): citação «Malac. III, 6» (v. 6)
+- Ambrosius Mediolanensis, De benedictionibus patriarcharum, col. 0687C (cc 6952): citação «Malac. IV, 2» (v. 20)
+- Ambrosius Mediolanensis, Epistolarum classis I, col. 1066B (cc 21400): citação «Malac. IV, 2» (v. 20)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0040C (cc 7170): texto do livro: «et quasi herba fullonum et» (v. 3)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0211B (cc 21347): citação «Mal. III, 1» (v. 1)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 386 (cc 14951): citação «Mal. 4, 2» (v. 20)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 518 (cc 14951): citação «Mal. 3, 1» (v. 1)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 621 (cc 14951): citação «Mal. 3, 6» (v. 6)
+- Hieronymus Stridonensis, Epistulae 120-154 [CSEL], col. 7 (cc 14952): citação «Mal. 4, 5» (v. 23)
+- São Jerônimo (c. 347–420), fora do comentário: mais 3 lugar(es) que citam ou tratam Ml 3, fora do teto.
+- Gregorius I, Homiliae in Ezechielem, col. 0937B (cc 21412): citação «Malac. IV, 2» (v. 20)
+- Gregorius I, Homiliae in Ezechielem, col. 1009A (cc 21412): citação «Malac. IV, 2» (v. 20)
+- Cyprianus Carthaginensis, Testimonia ad Quirinum [CSEL], col. 157 (cc 15040): citação «Mal. 3, 3» (v. 3)
+- Beda, In Evangelium S. Lucae, col. 0375C (cc 8470): texto do livro: «mittam angelum meum et preparabit» (v. 3)
+- Beda, Homiliae, col. 0383A (cc 8509): texto do livro: «mittam angelum meum et preparabit» (v. 1)
+- Fulgentius Ruspensis, De remissione peccatorum, col. 0544D (cc 7807): citação «Malac. IV, 2» (v. 20)
+- Hildefonsus Toletanus, De perpetua virginitate S. Mariae, col. 0071A (cc 8580): texto do livro: «suum dominator quem uos queritis» (v. 1)
+- Hildefonsus Toletanus, De perpetua virginitate S. Mariae, col. 0080D (cc 8580): texto do livro: «suum dominator quem uos queritis» (v. 1)
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0942B (cc 21404): texto do livro: «ego mittam uobis eliam prophetam» (v. 23)
+- Padres latinos e escritores antigos (vários): mais 7 lugar(es) que citam ou tratam Ml 3, fora do teto.
+- Marulus Spalatensis, Marcus, De institutione bene vivendi per exempla sanctorum, col. None (cc 13242): texto do livro: «accedam ad uos in iudicio» (v. 5)
+- Rabanus Maurus, Commentarium in Hieremiam et Lamentationes, col. 246 (cc 21961): texto do livro: «prophetam antequam ueniat dies domini» (v. 24)
+- Petrus Damianus, Institutio monialis, col. 0739C (cc 10119): citação «Mal. III» (nota de Migne) (v. 19)
+- Marulus Spalatensis, Marcus, De institutione bene vivendi per exempla sanctorum, col. None (cc 13242): texto do livro: «prophetam antequam ueniat dies domini» (v. 23)
+- Marulus Spalatensis, Marcus, De institutione bene vivendi per exempla sanctorum, col. None (cc 13242): frase «orietur uobis timentibus nomen meum sol iustitię» (v. 20)
+- Marulus Spalatensis, Marcus, De institutione bene vivendi per exempla sanctorum, col. None (cc 13242): texto do livro: «accedam ad uos in iudicio» (v. 5)
+- Autores latinos medievais (vários): mais 90 lugar(es) que citam ou tratam Ml 3, fora do teto.
+- Venantius Fortunatus, Miscellanea, col. 0350C (cc 8325): citação «Mal. III, 1» (v. 1)
+- Lucifer Calaritanus, Pro S. Athanasio, col. 0872A (cc 6935): citação «Mal. III, 13» (v. 13) — fora da comunhão; não vai ao site
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0358A (cc 7736): texto do livro: «quem uos queritis et angelus» (v. 1) — fora da comunhão; não vai ao site

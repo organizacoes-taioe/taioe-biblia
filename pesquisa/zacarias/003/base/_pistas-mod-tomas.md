@@ -1,0 +1,6 @@
+# Pistas (mod-tomas)
+
+- Santo Tomás, III q. 22 a. 1 arg. 1: Zc 3,1 («…primum sic proceditur. Videtur quod Christo non conveniat esse sacerdotem. Sacerdos enim est minor Angelo, unde dicitur Zach. III, ostendit mihi Deus sacerdotem magnum stantem coram Angelo domini. Sed Christus est maior Angelis, secundum i…») — https://www.corpusthomisticum.org/sth4016.html
+- Santo Tomás, Super Heb., cap. 4 l. 3: Zc 3,1 («…o habentes pontificem magnum. Ps. CIX, 5: tu es sacerdos in aeternum, et cetera. Nec tantum pontifex, sed etiam magnus. Zach. III, 1: et ostendit mihi dominus Iesum sacerdotem magnum, stantem coram Angelo, et cetera. Hic autem dicitur magnus,…») — https://www.corpusthomisticum.org/che01.html
+- Santo Tomás, Super Mt.*, cap. 1 l. 1: Zc 3,1 («…ccli. XLVI, 1: fortis in bello Iesus Nave successor Moysi in prophetis, et alius circa aedificationem templi, de quo in Zach. III, 1, isti tamen fuerunt Iesus nominales et figurales, inquantum scilicet figurabant istum. Ille Iesus introduxit …») — https://www.corpusthomisticum.org/cma01.html
+- Santo Tomás, III q. 11 a. 6 s. c.: Zc 3,9 («…[47362] IIIª q. 11 a. 6 s. c. Sed contra est quod Zach. III dicitur quod super lapidem unum, idest Christum, sunt septem oculi. Per oculum autem scientia intelligitur. E…») — https://www.corpusthomisticum.org/sth4002.html

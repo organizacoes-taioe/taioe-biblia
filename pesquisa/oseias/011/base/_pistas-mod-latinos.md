@@ -1,0 +1,20 @@
+# Pistas (mod-latinos)
+
+- Ambrosius Mediolanensis, De Joseph Patriarcha, col. 0660B (cc 21359): frase «ex aegypto vocavi filium meum» (v. 1)
+- Hieronymus Stridonensis, Epistolae, col. 0573 (cc 7132): frase «ex aegypto vocavi filium meum» (v. 1)
+- Hieronymus Stridonensis, Evangelium secundum Matthaeum, col. 0542B (cc 7248): frase «ex aegypto vocavi filium meum» (v. 1)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 515 (cc 14951): frase «ex aegypto uocaui filium meum» (v. 1)
+- Hieronymus Stridonensis, De viris illustribus, col. 0613 (cc 7156): frase «ex aegypto vocavi filium meum» (v. 1)
+- Hieronymus Stridonensis, Dialogus contra Pelagianos, col. 0561A (cc 7158): texto do livro: «homo in medio tui sanctus» (v. 9)
+- Hieronymus Stridonensis, Epistulae 120-154 [CSEL], col. 9 (cc 14952): frase «ex aegypto uocaui filium meum» (v. 1)
+- São Jerônimo (c. 347–420), fora do comentário: mais 3 lugar(es) que citam ou tratam Os 11, fora do teto.
+- Beda, Hexaemeron, col. 0072C (cc 8466): texto do livro: «homo in medio tui sanctus» (v. 9)
+- Beda, In Evangelium S. Matthaei, col. 0013B (cc 8472): frase «ex aegypto vocavi filium meum» (v. 1)
+- Isidorus Hispalensis, Quaestiones in Veterum Testamentum, col. 0271B (cc 21433): frase «ex aegypto vocavi filium meum» (v. 1)
+- Rupertus Tuitiensis, Commentarius in Matthaeum, col. 1343B (cc 10879): frase «ex aegypto vocavi filium meum» (v. 1)
+- Herveus Burgidolensis, Commentaria in Isaiam, col. 0234B (cc 11181): texto do livro: «homo in medio tui sanctus» (v. 9)
+- Paschasius Radbertus, Expositio in Matthaeum, col. 0141A (cc 9114): frase «ex aegypto vocavi filium meum» (v. 1)
+- Bruno Astensis, Commentaria in Matthaeum, col. 0083A (cc 10811): frase «ex aegypto vocavi filium meum» (v. 1)
+- Rupertus Tuitiensis, Commentarius in Matthaeum, col. 1340D (cc 10879): frase «ex aegypto vocavi filium meum» (v. 1)
+- Rupertus Tuitiensis, Commentarius in Matthaeum, col. 1341C (cc 10879): frase «ex aegypto vocavi filium meum» (v. 1)
+- Autores latinos medievais (vários): mais 18 lugar(es) que citam ou tratam Os 11, fora do teto.

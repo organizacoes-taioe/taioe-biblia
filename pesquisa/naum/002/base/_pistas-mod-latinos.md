@@ -1,0 +1,16 @@
+# Pistas (mod-latinos)
+
+- Ambrosius Mediolanensis, De fide, col. 0612B (cc 21369): citação «Nahum. II, 6» (v. 7)
+- Hieronymus Stridonensis, Epistolae, col. 0546 (cc 7132): frase «ecce super montes pedes evangelizantis» (v. 1)
+- Hieronymus Stridonensis, Synopsis Bibliothecae divinae, col. 0143 (cc 7219): frase «ecce super montes pedes evangelizantis» (v. 1)
+- Hieronymus Stridonensis, Libri XII Prophetarum, col. 1050C (cc 7216): frase «ecce super montes pedes evangelizantis» (v. 1)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 458 (cc 14951): citação «Nah. 1, 15» (v. 1)
+- Gregorius I, Homiliae in Ezechielem, col. 1011A (cc 21412): citação «Nahum. II, 11» (v. 12)
+- Ambrosiaster, Commentaria in Epistolam ad Romanos, col. 0145C (cc 6990): citação «Nahum. I, 15» (v. 1)
+- Auctor incertus, Sermones, col. 1049A (cc 11103): frase «ecce super montes pedes evangelizantis» (v. 1)
+- Hildebertus Cenomanensis, Sermones, col. 0645D (cc 10940): citação «Nahum. II, 12» (nota de Migne) (v. 13)
+- Sedulius Scotus, De rectoribus Christianis, col. 0326D (cc 8762): citação «Nah. I, 15» (nota de Migne) (v. 1)
+- Marulus Spalatensis, Marcus, De institutione bene vivendi per exempla sanctorum, col. None (cc 13242): texto do livro: «aspectus eorum quasi lampades quasi» (v. 5)
+- Rabanus Maurus, De universo, col. 0456A (cc 8922): citação «Nah. II» (nota de Migne) (v. 3)
+- Gillebertus de Hoilandia, Sermones in Canticum Salomonis, col. 0198C (cc 11316): citação «Nahum II, 8» (v. 9)
+- Autores latinos medievais (vários): mais 1 lugar(es) que citam ou tratam Na 2, fora do teto.

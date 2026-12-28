@@ -1,0 +1,5 @@
+# Pistas (mod-tomas)
+
+- Santo Tomás, Super Psalmo 36 n. 7: Ag 2,6 («…si etiam toto tempore vitae suae sint in prosperitate, adhuc illud tempus comparatum aeternitati nihil est et pusillum: Aggaei 2: adhuc unum modicum est, et ego movebo caelum et terram. Quantum ad locum vero dicit, et quaeres locum ejus, …») — https://www.corpusthomisticum.org/cps31.html
+- Santo Tomás, Super Heb., cap. 12 l. 5: Ag 2,6 («…estamenti, et probat eam per auctoritatem prophetae, et post exponit eam, ibi quod autem dixit. Auctoritas illa ponitur Aggaei II, non tamen secundum litteram nostram. Nos enim sic habemus: adhuc unum modicum est, et ego movebo, et cetera.…») — https://www.corpusthomisticum.org/che11.html
+- Santo Tomás, Super Mt., cap. 27 l. 2: Ag 2,7 («…V, 14: surge qui dormis, et exurge ex mortuis. Item convenit venienti ad iudicium, quia ipso veniente, terra movebitur; Agg. II, 7: adhuc unum modicum est, et ego movebo caelum et terram. Item petrae scinduntur, quia omnis altitudo virorum …») — https://www.corpusthomisticum.org/cml26.html

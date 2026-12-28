@@ -1,0 +1,5 @@
+# Pistas (mod-tomas)
+
+- Santo Tomás, Super Rom., cap. 1 l. 8: Mq 1,7 («…ic sumitur pro quacumque retributione, etiam in malis, secundum modum quo dicitur infra VI, 23: stipendia peccati mors. Mich. I, 7: mercedes eorum igni comburentur. Est autem notandum quod satis rationabiliter apostolus vitia contra naturam…») — https://www.corpusthomisticum.org/cro016.html
+- Santo Tomás, Super Heb., cap. 1 l. 1: Mq 1,15 («… dicit quem constituit haeredem, id est, dominum, universorum. Matth. XXI, 38: hic est haeres, venite et occidamus eum. Mich. I, 15: adhuc haeredem adducam tibi, qui habitas in Maresa, usque ad Odollam, veniet gloria Israel. Et quidem secund…») — https://www.corpusthomisticum.org/che01.html
+- Santo Tomás, Super Rom., cap. 8 l. 3: Mq 1,15 («…em participamus, ita est principalis haeres, cui in haereditate coniungimur. Matth. XXI, 38: hic est haeres, et cetera. Mich. I, 15: adhuc haeredem adducam tibi. Deinde cum dicit si tamen compatimur, etc., ostendit causam dilationis huius vi…») — https://www.corpusthomisticum.org/cro05.html

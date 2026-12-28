@@ -1,0 +1,32 @@
+# Pistas (mod-latinos)
+
+- Ambrosius Mediolanensis, De interpellatione Job et David, col. 0848A (cc 6955): citação «Zach. III, 1» (nota de Migne) (v. 1)
+- Ambrosius Mediolanensis, De mysteriis, col. 0401A (cc 6971): citação «Zach. III, 3» (v. 3)
+- Ambrosius Mediolanensis, De fide, col. 0600B (cc 21369): citação «Zach. III, 7» (v. 7)
+- Ambrosius Mediolanensis, De fide, col. 0670D (cc 21369): citação «Zach. III, 8» (v. 8)
+- Hieronymus Stridonensis, Commentaria in Job, col. 0745C (cc 7190): texto do livro: «ad eos qui stabant coram» (v. 4)
+- Hieronymus Stridonensis, Apologia adversus libros Rufini, col. 0441C (cc 7150): citação «Zach. III, 2» (nota de Migne) (v. 2)
+- Hieronymus Stridonensis, Libri XII Prophetarum, col. 1064C (cc 7216): frase «jesum sacerdotem magnum» (v. 1)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0049B (cc 21347): citação «Zach. III»
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0438C (cc 21347): citação «Zach. III, 4» (v. 4)
+- Hieronymus Stridonensis, Dialogus contra Pelagianos, col. 0562B (cc 7158): citação «Zach. III» (v. 3)
+- São Jerônimo (c. 347–420), fora do comentário: mais 4 lugar(es) que citam ou tratam Zc 3, fora do teto.
+- Cyprianus Carthaginensis, Testimonia ad Quirinum [CSEL], col. 78 (cc 15040): citação «Zach. 3, 1» (v. 1)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0707C (cc 21445): texto do livro: «dicens auferte uestimenta sordida ab» (v. 4)
+- Cyprianus Carthaginensis, Testimonia ad Quirinum [CSEL], col. 82 (cc 15040): citação «Zach. 3, 8» (v. 8)
+- Beda, Allegorica expositio in Esdram et Nehemiam, col. 0879C (cc 8457): citação «Zach. III» (v. 1)
+- Beda, Homiliae, col. 0263C (cc 8509): citação «Zach. III» (nota de Migne) (v. 1)
+- Beda, Homiliae, col. 0069D (cc 8509): citação «Zach. III» (v. 9)
+- Beda, In Evangelium S. Joannis, col. 0660B (cc 8469): frase «jesum sacerdotem magnum» (v. 1)
+- Beda, Homiliae, col. 0071D (cc 8509): frase «jesum sacerdotem magnum» (v. 1)
+- Origenes, Translatio XXXIX Homiliarum, col. 0248A (cc 7192): citação «Zach. III» (nota de Migne) (v. 3)
+- Padres latinos e escritores antigos (vários): mais 1 lugar(es) que citam ou tratam Zc 3, fora do teto.
+- Bernardus Claraevallensis, In nativitate Domini., col. 0126D (cc 11239): citação «Zach. III»
+- Bernardus Claraevallensis, Sermones de diversis, col. 0632D (cc 11257): citação «Zach. III, 3» (v. 3)
+- Petrus Damianus, Epistulae, col. 117 (cc 15523): texto do livro: «indutus uestibus sordidis et stabat» (v. 4)
+- Petrus Damianus, Epistolae, col. 0296B (cc 10045): texto do livro: «indutus uestibus sordidis et stabat» (v. 4)
+- Petrus Damianus, Antilogus contra Judaeos ad Honestum, col. 0051D (cc 10061): citação «Zach. III» (nota de Migne) (v. 9)
+- Auctores varii, Scripta et monumenta historiae Pelagianorum, col. 1706 (cc 7493): citação «Zach. III, 3» (nota de Migne) (v. 3)
+- Alcuinus, In Evangelium Joannis, col. 0767C (cc 8680): citação «Zach. III, 9» (nota de Migne) (v. 9)
+- Rabanus Maurus, De universo, col. 0280D (cc 8922): citação «Zach. III» (nota de Migne) (v. 2)
+- Autores latinos medievais (vários): mais 31 lugar(es) que citam ou tratam Zc 3, fora do teto.

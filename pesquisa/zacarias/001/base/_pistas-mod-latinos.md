@@ -1,0 +1,27 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, De fide spe et charitate, col. 0260 (cc 7406): citação «Zach. I, 9» (v. 9)
+- Augustinus Hipponensis, De peccatorum meritis et remissione, col. 0154 (cc 7479): citação «Zach. I, 3» (v. 3)
+- Hieronymus Stridonensis, Libri XII Prophetarum, col. 1063A (cc 7216): texto do livro: «uerbum domini ad zachariam filium» (v. 1)
+- Hieronymus Stridonensis, Commentaria in Danielem, col. 0528D (cc 21346): citação «Zach. I» (nota de Migne) (v. 1)
+- Hieronymus Stridonensis, Commentarius in Ecclesiasten, col. 1100C (cc 7151): citação «Zach. I, 11» (v. 11)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0671A (cc 7170): citação «Zach. I, 8» (v. 8)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 282 (cc 14951): citação «Zach. 1, 9» (v. 9)
+- Hieronymus Stridonensis, Epistulae 120-154 [CSEL], col. 324 (cc 14952): citação «Zach. 1, 3» (v. 3)
+- Gregorius I, Moralia II, col. 0451A (cc 8054): citação «Zach. I, 14» (nota de Migne) (v. 14)
+- Gregorius I, Moralia II, col. 0451A (cc 8054): texto do livro: «et dixit ad me angelus» (v. 1)
+- Gregorius I, Expositio in psalmos poenitentiales, col. 0649B (cc 8104): citação «Zach. I, 3» (v. 3)
+- Tertullianus, De carne Christi, col. 0778C (cc 67): citação «Zach. I» (v. 1)
+- Beda, Allegorica expositio in Esdram et Nehemiam, col. 0844C (cc 8457): citação «Zach. I» (nota de Migne) (v. 1)
+- Beda, De ratione temporum, col. 0535C (cc 8446): texto do livro: «domine exercituum usquequo tu non» (v. 12)
+- Beda, In Evangelium S. Matthaei, col. 0049B (cc 8472): citação «Zach. I, 3» (v. 3)
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0062B (cc 21404): citação «Zach. I, 3» (v. 3)
+- Petrus Damianus, Dialogus inter Judaeum et Christianum ad Honestum, col. 0066A (cc 10114): citação «Zach. I» (v. 12)
+- Rupertus Tuitiensis, De glorificatione Trinitatis, col. 0040D (cc 10884): citação «Zach. I» (nota de Migne) (v. 17)
+- Rabanus Maurus, De universo, col. 0214B (cc 8922): texto do livro: «ego irascor super gentes opulentas» (v. 15)
+- Rupertus Tuitiensis, De victoria Verbi Dei, col. 1370D (cc 10885): citação «Zach. I» (v. 15)
+- Petrus Comestor, Historia scholastica, col. 1473B (cc 11575): citação «Zach. I» (v. 12)
+- Rupertus Tuitiensis, De victoria Verbi Dei, col. 1369D (cc 10885): texto do livro: «non misereberis ierusalem et urbium» (v. 12)
+- Autores latinos medievais (vários): mais 25 lugar(es) que citam ou tratam Zc 1, fora do teto.
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0406C (cc 7736): citação «Zach. I, 6» (nota de Migne) (v. 6) — fora da comunhão; não vai ao site
+- Lucifer Calaritanus, Pro S. Athanasio, col. 0870A (cc 6935): citação «Zach. I, 14» (v. 14) — fora da comunhão; não vai ao site

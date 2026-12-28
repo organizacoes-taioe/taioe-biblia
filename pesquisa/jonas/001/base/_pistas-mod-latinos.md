@@ -1,0 +1,22 @@
+# Pistas (mod-latinos)
+
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1129B (cc 6956): citação «Jonae, I, 5» (v. 5)
+- Ambrosius Mediolanensis, Hexameron [CSEL], col. 119 (cc 14987): citação «Ion. 1, 2» (v. 2)
+- Hieronymus Stridonensis, Dialogus contra Pelagianos, col. 0561B (cc 7158): citação «Jon. I, 14» (nota de Migne) (v. 14)
+- Hieronymus Stridonensis, Excerpta de aliquot Palestinae locis, col. 0933A (cc 7159): citação «Jonae I» (nota de Migne) (v. 3)
+- Hieronymus Stridonensis, Epistulae 120-154 [CSEL], col. 259 (cc 14952): citação «Jon. 1, 12» (v. 12)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 361 (cc 14951): citação «Ion. I 14» (v. 14)
+- Gregorius I, Commentarii in librum I Regum, col. 0391A (cc 21352): citação «Jon. I» (nota de Migne) (v. 3)
+- Gregorius I, Moralia, col. 0746C (cc 21427): citação «Jonae I, 2» (v. 2)
+- Beda, Homiliae, col. 0500B (cc 8509): texto do livro: «est tempestas magna in mari» (v. 7)
+- Hilarius Pictaviensis, Fragmenta ex opere historico, col. 0672D (cc 6874): citação «Jonae I, 12» (v. 12)
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0161D (cc 21404): citação «Jon. I, 7» (v. 7)
+- Petrus Comestor, Sermones, col. 1838B (cc 11576): citação «Jon. I» (nota de Migne) (v. 5)
+- Ratherius Veronensis, Praeloquia, col. 0312C (cc 9501): frase «tollite me et mittite in mare» (v. 12)
+- Philippus de Harveng, De institutione clericorum, col. 1108A (cc 11634): citação «Jon. I» (v. 3)
+- Prudentius Trecensis, De praedestinatione, col. 1316D (cc 9051): citação «Jon. I, 2» (v. 2)
+- Rabanus Maurus, Commentaria in librum Josue, col. 1084A (cc 8894): citação «Jonae I» (v. 12)
+- Auctor incertus (Hieronymus Stridonensis?), Epistolae, col. 0219A (cc 7258): citação «Jon. I, 14» (v. 14)
+- Autores latinos medievais (vários): mais 6 lugar(es) que citam ou tratam Jn 1, fora do teto.
+- Paulinus Nolanus, Carmina [CSEL], col. 213 (cc 14815): citação «Ion. 1»
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0401B (cc 7736): citação «Jon. I, 4» (nota de Migne) (v. 4) — fora da comunhão; não vai ao site

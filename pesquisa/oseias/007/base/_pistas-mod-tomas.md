@@ -1,0 +1,5 @@
+# Pistas (mod-tomas)
+
+- Santo Tomás, Super Psalmo 20 n. 7: Os 7,4 («…est malus ignis. Ps. 57: supercecidit ignis, et non viderunt solem, idest semper ardent in conscientia impietatis suae. Oseae 7: omnes adulterantes quasi clibanus succensus a coquente. Adulterantes omnes sunt, quicumque alii quam Deo se …») — https://www.corpusthomisticum.org/cps11.html
+- Santo Tomás, Super Rom., cap. 2 l. 4: Os 7,4 («…tum ad personam coniunctam, quae per adulterium polluitur. Et quantum ad hoc dicit qui doces non moechandum, moecharis? Os. VII, 4: omnes adulterantes quasi clibanus. Ier. V, 8: unusquisque ad uxorem proximi sui. Tertio autem ostendit eorum…») — https://www.corpusthomisticum.org/cro016.html
+- Santo Tomás, Super Psalmo 11 n. 3: Os 7,16 («…vult in aliquo gloriari prae ceteris; unde dicit, quis noster dominus est? Job 21: quis est omnipotens ut serviamus ei? Oseae 7: reversi sunt ut essent absque jugo, et facti sunt quasi arcus dolosus. Job 11: vir vanus in superbiam erigit…») — https://www.corpusthomisticum.org/cps11.html
