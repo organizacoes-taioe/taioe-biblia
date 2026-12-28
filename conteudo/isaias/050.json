@@ -4,162 +4,162 @@
  "estado": "em revisão",
  "atualizado": "2026-12-28",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "A culpa de Israel",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "O terceiro cântico do Servo",
-   "de": 4
-  },
-  {
-   "id": "3",
-   "titulo": "Quem anda nas trevas confie no Senhor",
-   "de": 10
-  }
+  {"id": "1", "titulo": "A culpa de Israel", "de": 1},
+  {"id": "2", "titulo": "O terceiro cântico do Servo", "de": 4},
+  {"id": "3", "titulo": "Quem anda nas trevas confie no Senhor", "de": 10}
  ],
  "texto": [
-  {
-   "s": "A culpa de Israel"
-  },
-  {
-   "v": 1,
-   "l": [
-    "Assim diz o Senhor:",
-    "Onde está a carta de repúdio da vossa mãe,",
-    "com a qual eu a teria despedido?",
-    "Ou a qual dos meus credores",
-    "eu vos vendi?",
-    "Eis que foi por causa das vossas iniquidades",
-    "que fostes vendidos,",
-    "e por causa das vossas transgressões",
-    "a vossa mãe foi despedida."
-   ]
-  },
-  {
-   "v": 2,
-   "l": [
-    "Por que, quando vim, não havia ninguém?",
-    "Por que, quando chamei, ninguém respondeu?",
-    "Acaso a minha mão ficou curta demais",
-    "para resgatar,",
-    "ou não tenho força para libertar?",
-    "Eis que com a minha ameaça seco o mar",
-    "e transformo os rios em deserto;",
-    "os seus peixes apodrecem por falta de água",
-    "e morrem de sede."
-   ],
-   "np": 1
-  },
-  {
-   "v": 3,
-   "l": [
-    "Visto os céus de escuridão",
-    "e os cubro com um pano de saco."
-   ]
-  },
-  {
-   "s": "O terceiro cântico do Servo"
-  },
-  {
-   "v": 4,
-   "l": [
-    "O Senhor Deus me deu uma língua de discípulo,",
-    "para que eu saiba sustentar com uma palavra o cansado;",
-    "todas as manhãs ele desperta,",
-    "desperta o meu ouvido,",
-    "para que eu escute como um discípulo."
-   ]
-  },
-  {
-   "v": 5,
-   "l": [
-    "O Senhor Deus abriu o meu ouvido,",
-    "e eu não resisti,",
-    "não recuei."
-   ],
-   "np": 1
-  },
-  {
-   "v": 6,
-   "l": [
-    "Ofereci as costas aos que me batiam",
-    "e as faces aos que me arrancavam a barba;",
-    "não escondi o rosto",
-    "dos insultos e das cusparadas."
-   ]
-  },
-  {
-   "v": 7,
-   "l": [
-    "O Senhor Deus me ajuda,",
-    "por isso não me sinto humilhado;",
-    "por isso tornei o meu rosto duro como pedra,",
-    "e sei que não ficarei envergonhado."
-   ],
-   "np": 1
-  },
-  {
-   "v": 8,
-   "l": [
-    "Está perto aquele que me faz justiça;",
-    "quem vai discutir comigo? Compareçamos juntos!",
-    "Quem é o meu adversário? Que se aproxime de mim!"
-   ]
-  },
-  {
-   "v": 9,
-   "l": [
-    "Eis que o Senhor Deus me ajuda:",
-    "quem me condenará?",
-    "Eis que todos eles se desgastarão como uma roupa,",
-    "a traça os comerá."
-   ]
-  },
-  {
-   "s": "Quem anda nas trevas confie no Senhor"
-  },
-  {
-   "v": 10,
-   "l": [
-    "Quem de vós teme o Senhor",
-    "e escuta a voz do seu servo?",
-    "Quem anda nas trevas",
-    "e não tem luz,",
-    "confie no nome do Senhor",
-    "e se apoie no seu Deus."
-   ]
-  },
-  {
-   "v": 11,
-   "l": [
-    "Mas vós todos, que acendeis o fogo",
-    "e vos armais de flechas incendiárias,",
-    "andai no clarão do vosso fogo",
-    "e entre as flechas que acendestes!",
-    "É da minha mão que isto vos vem:",
-    "jazereis em tormentos."
-   ],
-   "np": 1
-  }
+  {"s": "A culpa de Israel"},
+  {"v": 1, "l": ["Assim diz o Senhor:", "Onde está a carta de repúdio da vossa mãe,", "com a qual eu a teria despedido?", "Ou a qual dos meus credores", "eu vos vendi?", "Eis que foi por causa das vossas iniquidades", "que fostes vendidos,", "e por causa das vossas transgressões", "a vossa mãe foi despedida."]},
+  {"v": 2, "l": ["Por que, quando vim, não havia ninguém?", "Por que, quando chamei, ninguém respondeu?", "Acaso a minha mão ficou curta demais", "para resgatar,", "ou não tenho força para libertar?", "Eis que com a minha ameaça seco o mar", "e transformo os rios em deserto;", "os seus peixes apodrecem por falta de água", "e morrem de sede."], "np": 1},
+  {"v": 3, "l": ["Visto os céus de escuridão", "e os cubro com um pano de saco."]},
+  {"s": "O terceiro cântico do Servo"},
+  {"v": 4, "l": ["O Senhor Deus me deu uma língua de discípulo,", "para que eu saiba sustentar com uma palavra o cansado;", "todas as manhãs ele desperta,", "desperta o meu ouvido,", "para que eu escute como um discípulo."]},
+  {"v": 5, "l": ["O Senhor Deus abriu o meu ouvido,", "e eu não resisti,", "não recuei."], "np": 1},
+  {"v": 6, "l": ["Ofereci as costas aos que me batiam", "e as faces aos que me arrancavam a barba;", "não escondi o rosto", "dos insultos e das cusparadas."]},
+  {"v": 7, "l": ["O Senhor Deus me ajuda,", "por isso não me sinto humilhado;", "por isso tornei o meu rosto duro como pedra,", "e sei que não ficarei envergonhado."], "np": 1},
+  {"v": 8, "l": ["Está perto aquele que me faz justiça;", "quem vai discutir comigo? Compareçamos juntos!", "Quem é o meu adversário? Que se aproxime de mim!"]},
+  {"v": 9, "l": ["Eis que o Senhor Deus me ajuda:", "quem me condenará?", "Eis que todos eles se desgastarão como uma roupa,", "a traça os comerá."]},
+  {"s": "Quem anda nas trevas confie no Senhor"},
+  {"v": 10, "l": ["Quem de vós teme o Senhor", "e escuta a voz do seu servo?", "Quem anda nas trevas", "e não tem luz,", "confie no nome do Senhor", "e se apoie no seu Deus."]},
+  {"v": 11, "l": ["Mas vós todos, que acendeis o fogo", "e vos armais de flechas incendiárias,", "andai no clarão do vosso fogo", "e entre as flechas que acendestes!", "É da minha mão que isto vos vem:", "jazereis em tormentos."], "np": 1}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "apos": "vossa mãe",
-   "texto": "A mãe é Jerusalém. O marido que se divorciava entregava à mulher uma carta; sem a carta, ela continuava a ser sua esposa.",
-   "origem": "projeto antigo, revista"
-  },
-  {
-   "id": "n02",
-   "v": 6,
-   "apos": "a barba",
-   "texto": "Arrancar a barba de um homem era uma das maiores humilhações.",
-   "origem": "nova"
-  }
+  {"id": "n01", "v": 1, "apos": "vossa mãe", "texto": "A mãe é Jerusalém. O marido que se divorciava entregava à mulher uma carta; sem a carta, ela continuava a ser sua esposa.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 6, "apos": "a barba", "texto": "Arrancar a barba de um homem era uma das maiores humilhações.", "origem": "nova"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "vendidos",
+     "titulo": "«Por causa das vossas iniquidades fostes vendidos»: o pecado que escraviza",
+     "versiculos": [1],
+     "itens": [
+      {"id": "tomas-expositio-is50-1-ele-nao-repudiou", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Exposição sobre Isaías (Expositio super Isaiam ad litteram)", "passagem": "cap. 50 (ed. Leonina, t. 28 (Corpus Thomisticum))", "texto": "O Senhor, quanto dependia dele, não os repudiou; foram eles que, pelos seus pecados, deixaram a Deus. […] É como se dissesse: vós sois a minha herança. […] Já que não vos tirei do meu domínio, estou pronto a fazer-vos o bem, quanto depende de mim.", "link": "https://www.corpusthomisticum.org/cis50.html", "original": "dominus, quantum est in se non repudiavit eos; sed ipsi per peccata sua Deum dimiserunt. [...] quasi: vos qui estis mea hereditas. [...] ex quo non alienavi vos a meo dominio, quod paratus sum benefacere quantum ex me est."},
+      {"id": "jeronimo-isaias-50-1-ela-se-afastou", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 50,1 (PL 24)", "texto": "Que cada um é vendido pelos seus pecados, quando, entregues ao nosso próprio arbítrio, somos levados pela nossa vontade para o bem ou para o mal, também o apóstolo Paulo o ensina: «Eu, porém, sou carnal, vendido ao pecado.» Pois quem comete o pecado é escravo do pecado. E assim como os avarentos e os ladrões são escravos do dinheiro, assim todo pecado domina os pecadores.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Quod autem peccatis suis unusquisque venundatur, dum proprio arbitrio derelicti, nostra voluntate, vel ad bonum, vel ad malum ducimur, et Paulus apostolus docet: Ego autem carnalis sum, venundatus sub peccato. Qui enim facit peccatum, servus est peccati. Et quomodo avari atque raptores servi sunt mammonae; sic omne peccatum dominatur peccatoribus."},
+      {"id": "ambrosio-salmos-50-1-vendidos-sem-vendedor", "autor": "Santo Ambrósio", "sobre": "bispo de Milão (c. 340–397), Doutor da Igreja", "obra": "Comentários a doze salmos (Enarrationes in XII psalmos Davidicos)", "passagem": "Comentário sobre o salmo 37 (Patrologia Latina (texto do Corpus Corporum))", "texto": "A nossa culpa é o adversário mais pesado: inquieta os ociosos, aflige os sãos, entristece os alegres, perturba os tranquilos, agita os mansos, desperta os que dormem. Somos réus sem acusador, somos atormentados sem carrasco, somos presos sem correntes, somos vendidos sem vendedor. Por isso também a Escritura diz: «Pelos vossos pecados fostes vendidos.»", "link": "https://mlat.uzh.ch/browser/cps_2.AmbMed.EnInXiP", "original": "Gravior adversarius nobis culpa est nostra, quae sollicitat otiosos, affligit sanos, contristat laetos, inquietat placidos, exagitat mites, excitat dormientes. Rei sumus sine accusante, sine tortore cruciamur, sine vinculis astringimur, sine venditore vendimur. Unde et Scriptura dicit: Peccatis vestris venditi estis"},
+      {"id": "ambrosio-jose-50-1-remidos-pelo-sangue", "autor": "Santo Ambrósio", "sobre": "bispo de Milão (c. 340–397), Doutor da Igreja", "obra": "O patriarca José (De Joseph patriarcha)", "passagem": "O patriarca José, cap. 4 (Patrologia Latina (texto do Corpus Corporum))", "texto": "José foi vendido para o Egito porque Cristo havia de vir àqueles a quem foi dito: «Pelos vossos pecados fostes vendidos.» E por isso remiu com o seu sangue os que os próprios pecados tinham vendido.", "link": "https://mlat.uzh.ch/browser/cps_2.AmbMed.DeJoPa", "original": "Venditus est autem Joseph in Aegypto, quia Christus venturus erat ad eos quibus dictum est: Peccatis vestris venditi estis. Et ideo suo sanguine redemit, quos propria peccata vendiderant."}
+     ]
+    },
+    {
+     "id": "ninguem-respondeu",
+     "titulo": "«Quando vim, não havia ninguém»: Deus que vem e não é ouvido",
+     "versiculos": [2],
+     "itens": [
+      {"id": "jeronimo-isaias-50-2-veio-nao-havia-homem", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 50,2 (PL 24)", "texto": "Depois de muitos benefícios, assumi um corpo humano, e falei já não pelos profetas, mas presente. «Vim, e não havia homem.» Pois todos, abandonando a imagem de varão e de homem, tomaram as imagens das feras e das serpentes.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "post multa beneficia humanum corpus assumpsi, et nequaquam per Prophetas, sed praesens locutus sum. Veni, et non erat vir, sive homo. Omnes enim viri et hominis imaginem relinquentes, bestiarum et serpentium sumpsere imagines."},
+      {"id": "crisostomo-nomes-50-2-nao-havia-homem", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Sobre a mudança dos nomes (De mutatione nominum)", "passagem": "Homilias sobre a mudança dos nomes (PG 51)", "texto": "Querendo mostrar que quem não escuta as palavras dos profetas não é homem […] De modo que estavam presentes, mas não eram tidos por presentes, porque não escutavam o profeta.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/", "original": "βουλόμενος δεῖξαι, ὅτι ὁ μὴ ἀκούων τῶν λόγων τῶν προφητικῶν, οὐκ ἔστιν ἄνθρωπος, [...] Ὥστε παρῆσαν μὲν, οὐκ ἐνομίζοντο δὲ παρεῖναι, ἐπειδὴ τοῦ προφήτου οὐκ ἤκουον·"}
+     ]
+    },
+    {
+     "id": "mao-curta",
+     "titulo": "A mão de Deus não ficou curta demais para salvar",
+     "versiculos": [2],
+     "itens": [
+      {"id": "bernardo-diversos-50-2-oracao-nao-ouvida", "autor": "São Bernardo de Claraval", "sobre": "abade cisterciense (1090–1153), Doutor da Igreja", "obra": "Sermões sobre temas diversos (Sermones de diversis)", "passagem": "Sermões diversos 27 (Patrologia Latina (texto do Corpus Corporum))", "texto": "Que pensamos, caríssimos? A mão do Senhor ficou curta, ou será que se esgotaram os tesouros da graça? Que pensamos, digo: a vontade mudou ou o poder diminuiu? Nem uma coisa nem outra se pode julgar dele, nenhuma é lícito crer da majestade onipotente e imutável.", "link": "https://mlat.uzh.ch/browser/cps_2.BerCla.SeDeDi2", "original": "Quid enim putamus, charissimi? abbreviata est manus Domini, an forte thesauri gratiae defecerunt? Quid, inquam, putamus, utrum voluntas mutata sit, an imminuta [ alias, immutata] facultas? Neutrum sane de eo aestimare licet, neutrum fas est credere de omnipotenti et immutabili majestate."},
+      {"id": "escriva-amigos-de-deus-190-is50-2-braco", "autor": "São Josemaria Escrivá", "sobre": "presbítero (1902–1975), fundador do Opus Dei", "obra": "Amigos de Deus (Amigos de Dios)", "passagem": "Amigos de Deus, n. 190 (escriva.org)", "texto": "Quando as criaturas desconfiam, quando tremem por falta de fé, ouvimos de novo Isaías, que anuncia em nome do Senhor: acaso o meu braço ficou curto demais para salvar, ou já não tenho força para libertar?", "link": "https://escriva.org/es/amigos-de-dios/190/", "original": "Cuando las criaturas desconfían, cuando tiemblan por falta de fe, oímos de nuevo a Isaías que anuncia en nombre del Señor: ¿acaso se ha acortado mi brazo para salvar o no me queda ya fuerza para librar?"}
+     ]
+    },
+    {
+     "id": "ceus-de-escuridao",
+     "titulo": "Os céus vestidos de escuridão: o poder daquele que aceitou a cruz",
+     "versiculos": [3],
+     "itens": [
+      {"id": "teodoreto-isaias-50-3-trevas-duas-vezes", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 50,3 (ed. A. Möhle, 1932 (cf. SC 276, 295, 315))", "texto": "Isto ele já fez e ainda fará. Fez quando foi crucificado: «Desde a hora sexta até a hora nona houve trevas sobre toda a terra»; e o fará de novo no tempo da consumação.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Τοῦτο καὶ πεποίηκε καὶ ποιήσει. Πεποίηκε μὲν ἡνίκα ἐσταυρώθη· «Ἀπὸ γὰρ ἕκτης ὥρας ἕως ἐνάτης σκότος ἐγένετο ἐφ' ὅλην τὴν οἰκουμένην», ποιήσει δὲ τοῦτο πάλιν κατὰ τὸν τῆς συντελείας καιρόν·"},
+      {"id": "jeronimo-isaias-50-2-podia-evitar-a-cruz", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 50,2-3 (PL 24)", "texto": "Podemos dizer que aquele que é autor de tão grandes sinais e faz o céu, a terra e os mares obedecerem ao seu aceno, também ele poderia ter escapado da cruz.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "illud possumus dicere, quod qui tantorum signorum patrator est, et coelum terrasque, et maria suo facit servire nutui, etiam ipse crucem evadere potuerit,"}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "lingua-de-discipulo",
+     "titulo": "A língua de discípulo: saber quando falar e quando calar",
+     "versiculos": [4],
+     "itens": [
+      {"id": "jeronimo-isaias-50-4-falar-e-calar", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 50,4 (PL 24)", "texto": "Também estas palavras devem ser referidas à pessoa do Senhor: segundo a economia do corpo assumido, ele foi instruído e recebeu uma língua de discípulo, para saber quando devia falar e quando calar. […] É de grande ciência dar no tempo certo o alimento aos companheiros de serviço e considerar as pessoas dos ouvintes.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Ad personam igitur Domini, in qua et superior finitus est liber, etiam ista referenda sunt: quod juxta dispensationem assumpti corporis eruditus sit, et linguam acceperit disciplinae, ut sciret quando deberet loqui, quando reticere. [...] Magnaeque scientiae est, dare in tempore conservis cibaria, et audientium considerare personas."},
+      {"id": "gregorio-salmos-penitenciais-50-4-quando-falar", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Exposição dos salmos penitenciais (In psalmos poenitentiales; atribuída)", "passagem": "Sobre o salmo 50 (Patrologia Latina (texto do Corpus Corporum))", "texto": "Deus abre os lábios daquele que presta atenção não só ao que diz, mas também quando, onde e a quem o diz. Pois a Sabedoria de Deus diz: «O Senhor me deu uma língua de discípulo», isto é, para saber quando se deve dizer a palavra. Com razão, portanto, é sábio, porque recebeu do Senhor o tempo em que deve falar.", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.ExInPsP", "original": "Illius labia Deus aperit, qui non solum quid loquitur, sed etiam quando, et ubi, et cui loquatur attendit. Sapientia namque Dei dicit: Dominus dedit mihi linguam eruditam, quando scilicet oporteat sermonem dicere. Merito ergo sapiens est, quia accepit a Domino quo tempore sibi loquendum sit."},
+      {"id": "beda-marcos-50-4-ouvido-e-lingua", "autor": "São Beda, o Venerável", "sobre": "monge (c. 673–735), Doutor da Igreja", "obra": "Exposição do Evangelho de Marcos (In Marcum)", "passagem": "Sobre o Evangelho de Marcos, livro 2, cap. 7 (Patrologia Latina (texto do Corpus Corporum))", "texto": "Só fala retamente, seja confessando a Deus, seja anunciando-o aos outros, aquele a quem a graça divina abre o ouvido para que possa escutar os mandamentos do céu e obedecer-lhes, e cuja língua o Senhor, tocando-a com a sabedoria, que é ele mesmo, ensinou a falar.", "link": "https://mlat.uzh.ch/browser/cps_2.Beda.InEvSMa2", "original": "Ille etenim solus recte loquitur, sive Deum confitendo, seu aliis praedicando, cujus auditum ut coelestibus possit auscultare et obsecundare mandatis, divina gratia reserat, cujus linguam Dominus tactu sapientiae, quae ipse est, ad loquendum instituit."},
+      {"id": "ambrosio-virgindade-50-4-hora-de-falar", "autor": "Santo Ambrósio", "sobre": "bispo de Milão (c. 340–397), Doutor da Igreja", "obra": "A virgindade (De virginitate)", "passagem": "A virgindade, cap. 11 (Patrologia Latina (texto do Corpus Corporum))", "texto": "O próprio Filho de Deus, primeiro, guardava no corpo o seu perfume como em um vaso, esperando o seu tempo, como diz: «O Senhor me dá uma língua de instrução, para que eu saiba quando se deve dizer a palavra.» Chegou a hora, ele abriu a boca e derramou o perfume.", "link": "https://mlat.uzh.ch/browser/cps_2.AmbMed.DeVir2", "original": "Ipse Dei Filius in corpore tamquam in vase odorem primo cohibebat, suum opperiens tempus, sicut ait: Dominus dat mihi linguam eruditionis, ut sciam quando oporteat dicere sermonem. Venit hora, et aperuit os, exinanivit unguentum"}
+     ]
+    },
+    {
+     "id": "sustentar-o-cansado",
+     "titulo": "Sustentar o cansado com uma palavra",
+     "versiculos": [4],
+     "itens": [
+      {"id": "cassiano-conferencias-50-4-sustentar-o-caido", "autor": "São João Cassiano", "sobre": "monge e abade em Marselha (c. 360–c. 435), mestre da vida monástica", "obra": "Conferências (Collationes)", "passagem": "Conferências 2, cap. 13 (Patrologia Latina (texto do Corpus Corporum))", "texto": "E pede ao Senhor aquela graça com que também tu possas cantar, com confiança, por obras e em verdade: «O Senhor me deu uma língua de discípulo, para que eu saiba sustentar com a palavra aquele que caiu.» Ninguém poderia suportar as ciladas do inimigo, nem apagar ou reprimir os ardores da carne, que queimam como por um fogo natural, se a graça de Deus não ajudasse a nossa fragilidade, ou não a protegesse e defendesse.", "link": "https://mlat.uzh.ch/browser/cps_2.JoaCas.Collat", "original": "illamque a Domino gratiam postulare, qua ipse quoque fiducialiter valeas opere ac veritate cantare: Dominus dedit mihi linguam eruditam, ut sciam sustentare eum qui lapsus est verbo. Nullus enim posset insidias inimici sufferre, seu carnales aestus naturali quodammodo igne flagrantes vel exstinguere, vel reprimere, nisi gratia Dei vel juvaret fragilitatem nostram, vel protegeret ac muniret"},
+      {"id": "lapide-is50-4-sustentar-o-cansado", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao profeta Isaías (Commentaria in Isaiam)", "passagem": "Is 50,4 (o cansado) (ed. Vivès (archive.org)", "texto": "Para que eu levante à esperança, console e sustente os pobres pecadores abatidos, exaustos sob o jugo do pecado e do demônio, ofegantes e gemendo; para que eu reanime e cure todos os oprimidos pelo diabo.", "link": "https://archive.org/details/commentariainscr11lapi", "original": "ut peccatores miseros et languidos, sub peccati et dæmonis jugo fessos, anhelantes et gementes, in spem erigam, consoler, sustentem, ut recreem et sanem omnes oppressos a diabolo."},
+      {"id": "lapide-is50-4-mane-como-mestre-de-escola", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao profeta Isaías (Commentaria in Isaiam)", "passagem": "Is 50,4 (ed. Vivès (archive.org)", "texto": "Alude aos mestres de escola, que abrem a escola bem cedo e ensinam os alunos. A repetição, «de manhã, de manhã», quer dizer: cada dia, todos os dias, bem cedo. Ela indica a continuidade, a prontidão e a diligência de um mestre muito atento.", "link": "https://archive.org/details/commentariainscr11lapi", "original": "Alludit ad ludi magistros, qui summo mane scholas aperiunt, et discipulos docent. Geminat autem « mane, mane, » q. d. Singulis diebus, sive quotidie summo mane. Hæc enim geminatio tum continuationem, tum festinationem et diligentiam significat vigilantissimi magistri."}
+     ]
+    },
+    {
+     "id": "abriu-o-ouvido",
+     "titulo": "«Abriu o meu ouvido, e eu não resisti»: a obediência e a fé que ouve",
+     "versiculos": [5],
+     "itens": [
+      {"id": "bernardo-cantico-41-50-5-ouvir-antes-de-ver", "autor": "São Bernardo de Claraval", "sobre": "abade cisterciense (1090–1153), Doutor da Igreja", "obra": "Sermões sobre o Cântico dos Cânticos (Sermones in Cantica canticorum)", "passagem": "Sermões sobre o Cântico 28 (Patrologia Latina (texto do Corpus Corporum))", "texto": "Quão feliz é quem diz: «O Senhor Deus abriu o meu ouvido, e eu não resisto, não recuei»! Aqui tens a forma da obediência voluntária e o exemplo da perseverança. Pois quem não resiste age de livre vontade, e quem não recua persevera. Ambas as coisas são necessárias, porque Deus ama quem dá com alegria, e quem perseverar até o fim, esse será salvo.", "link": "https://mlat.uzh.ch/browser/cps_2.BerCla.SeInCaC", "original": "Quam beatus qui ait: Dominus Deus aperuit mihi aurem, et ego non contradico, retrorsum non abii. Ubi et voluntariae habes obedientiae formam, et longanimitatis exemplum. Qui enim non contradicit, spontaneus est; et qui retro non abiit, perseverat. Utrumque necessarium; quoniam hilarem datorem diligit Deus, et qui perseveraverit usque in finem, hic salvus erit"},
+      {"id": "bernardo-salmo-90-50-5-agora-o-ouvido", "autor": "São Bernardo de Claraval", "sobre": "abade cisterciense (1090–1153), Doutor da Igreja", "obra": "Sermões sobre o salmo 90 (In psalmum Qui habitat)", "passagem": "Sermão 8 sobre o salmo «Qui habitat» (Patrologia Latina (texto do Corpus Corporum))", "texto": "Na verdade, a fé vem do ouvir, não do ver. Ela é o fundamento do que se espera, a prova do que não se vê. Na fé, portanto, como na esperança, o olho desfalece, e só o ouvido aproveita. «O Senhor Deus abriu o meu ouvido», diz o profeta; mas um dia há de abrir também os olhos.", "link": "https://mlat.uzh.ch/browser/cps_2.BerCla.InPsQuH", "original": "Sane fides ex auditu, non ex visu. Denique substantia est sperandarum rerum, argumentum non apparentium. Et in fide ergo, sicut et in spe, deficit oculus, auris proficit sola. Dominus Deus aperuit mihi aurem, ait propheta: sed quandoque etiam oculum revelabit"},
+      {"id": "joao-paulo-ii-audiencia-1988-is50-5-nao-recua", "autor": "São João Paulo II", "sobre": "papa (1920–2005)", "obra": "Audiências gerais", "passagem": "Audiência geral de 30 de março de 1988 (vatican.va)", "texto": "Jesus escutou o Pai, confiou nele, penetrou profundamente o sentido da sua vontade, compreendeu a sua sabedoria e a fez sua com total convicção, apesar da terrível prova que o esperava.", "link": "https://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880330.html", "original": "Ha ascoltato il Padre, si è fidato di lui, ha penetrato profondamente il senso della sua volontà, ne ha compreso la sapienza, e l’ha fatta propria con totale convinzione nonostante la prova terribile che l’attendeva."},
+      {"id": "afonso-novena-natal-is50-6-desde-o-ventre", "autor": "Santo Afonso Maria de Ligório", "sobre": "bispo de Sant'Agata dei Goti (1696–1787), fundador dos Redentoristas, Doutor da Igreja", "obra": "Novena do santo Natal (Novena del santo Natale)", "passagem": "Novena do santo Natal, meditação II (archive.org)", "texto": "Assim falou Jesus pela boca do Profeta: «De manhã desperta o meu ouvido», isto é, desde o primeiro instante da minha concepção meu Pai me fez conhecer a sua vontade, que eu levasse uma vida de sofrimentos, para ser enfim sacrificado na cruz: «E eu não resisto; entreguei o meu corpo aos que me batiam». E eu aceitei tudo pela vossa salvação, ó almas.", "link": "https://archive.org/details/bub_gb_MmLpQ4XkXdEC", "original": "Così parlò Gesù per bocca del Profeta. Mane erigit mihi aurem, cioè dal primo punto di mia concezione il Padre mio mi fe’ sentire la sua volontà, ch’io menassi una vita di pene, per essere in fine sacrificato sulla croce: Ego autem non contradico; corpus meum dedi percutientibus. Ed io tutto accettai per la vostra salute, o anime"}
+     ]
+    },
+    {
+     "id": "ofereci-as-costas",
+     "titulo": "«Ofereci as costas aos que me batiam»: a paciência de Cristo na Paixão",
+     "versiculos": [6],
+     "itens": [
+      {"id": "cipriano-carta-50-6-humildade-do-senhor", "autor": "São Cipriano de Cartago", "sobre": "bispo de Cartago (c. 200–258), mártir", "obra": "Cartas (Epistolae)", "passagem": "Carta 6, ao presbítero Rogaciano e aos demais confessores (13 na CSEL) (Patrologia Latina (texto do Corpus Corporum))", "texto": "Nosso Senhor foi levado como ovelha ao matadouro, e, como cordeiro mudo diante de quem o tosquia, assim não abriu a boca. «Não sou rebelde», diz ele, «nem contradigo. Ofereci as costas aos açoites e as faces às bofetadas. Não desviei o rosto da imundície das cusparadas.» […] E há quem, vivendo agora por ele e nele, ouse exaltar-se e ensoberbecer-se, esquecido do que ele fez.", "link": "https://mlat.uzh.ch/browser/cps_2.CypCar.Episto5", "original": "Dominus noster sicut ovis ad victimam ductus est, et sicut agnus coram tondente se sine voce sic non aperuit os suum. Non sum, inquit, contumax, neque contradico. Dorsum meum posui ad flagella et maxillas meas ad palmas. Faciem autem meam non averti a foeditate sputorum [...] Et quisquam per ipsum nunc atque in ipso vivens extollere se audet et superbire, immemor et factorum quae ille gessit,"},
+      {"id": "cirilo-jerusalem-catequese-13-50-6-para-nao-nos-envergonhar", "autor": "São Cirilo de Jerusalém", "sobre": "bispo de Jerusalém (c. 313–386), Doutor da Igreja", "obra": "Catequeses aos iluminandos (Catecheses ad illuminandos)", "passagem": "Catequeses 13, 13 (texto grego digital do khazarzar (Patrologia Graeca))", "texto": "Primeiro, pois, ele mesmo, sendo Deus, suportou padecer essas coisas da parte de homens, para que nós, homens, padecendo depois coisas semelhantes da parte de homens por causa dele, não nos envergonhemos.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyrillus%20Hierosolymitanus_PG%2033/Catecheses%20ad%20illuminandos.pdf", "original": "πρῶτον οὖν αὐτὸς θεὸς ὢν ὑπὸ ἀνθρώπων ταῦτα πάσχων ἠνείχετο, ἵνα ἄνθρωποι ὑπὸ ἀνθρώπων μετὰ ταῦτα δι' αὐτὸν τοιαῦτα πάσχοντες μὴ αἰσχυνθῶμεν."},
+      {"id": "pseudo-macario-homilias-50-6-humilha-te", "autor": "Pseudo-Macário", "sobre": "monge anônimo da Síria (séc. IV–V), cujas homilias correm sob o nome de São Macário do Egito", "obra": "Homilias espirituais (Homiliae spirituales)", "passagem": "Homilias espirituais (coleção H) (texto grego digital do khazarzar (Patrologia Graeca))", "texto": "Se Deus desceu a tantos ultrajes, sofrimentos e humilhação, tu, que por natureza és lama e de natureza mortal, por mais que te humilhes, nada farás de semelhante ao teu Senhor. Deus por tua causa se humilhou, e tu não te humilhas nem por tua própria causa, mas te exaltas e te enches de orgulho?", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/", "original": "εἰ δὲ ὁ θεὸς εἰς τοσαύτας ὕβρεις καὶ πάθη καὶ ταπείνωσιν κατῆλθε, σὺ ὁ φύσει βόρβορος καὶ φύσεως θνητῆς, ὅσα ἂν ταπεινωθῇς, οὐδὲν ὅμοιον τῷ δεσπότῃ σου ποιήσεις; ὁ θεὸς διὰ σὲ ἑαυτὸν ἐταπείνωσε, καὶ σὺ διὰ σεαυτὸν οὐ ταπεινοῦσαι, ἀλλ' ἐπαίρῃ καὶ τυφοῦσαι;"},
+      {"id": "agostinho-salmo-91-50-6-para-consolar", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Exposições sobre os Salmos (Enarrationes in Psalmos)", "passagem": "Exposição sobre o salmo 91 (Patrologia Latina (texto do Corpus Corporum))", "texto": "Por isso ele quis sofrer na terra. Ouvistes, quando se lia o profeta, que ele não afastou as costas dos açoites, não afastou o rosto das cusparadas dos homens, não afastou a face das bofetadas. Por que quis sofrer tudo isso, senão para consolar os que padecem?", "link": "https://mlat.uzh.ch/browser/cps_2.AugHip.EnInPs2", "original": "Ideo voluit ipse in terra laborare. Audistis, cum propheta legeretur, non avertisse eum scapulas a flagellis, non avertisse eum faciem a sputis hominum, non avertisse maxillam a psalmis eorum: quare omnia ista pati voluit, nisi ut consoletur patientes?"}
+     ]
+    },
+    {
+     "id": "rosto-como-pedra",
+     "titulo": "O rosto duro como pedra: a confiança de quem é julgado",
+     "versiculos": [7, 8],
+     "itens": [
+      {"id": "tomas-expositio-is50-7-8-confianca", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Exposição sobre Isaías (Expositio super Isaiam ad litteram)", "passagem": "cap. 50 (ed. Leonina, t. 28 (Corpus Thomisticum))", "texto": "Depois vem a firmeza da confiança: tornei duro o rosto, para que nem o medo nem a vergonha me abalassem. […] «Está perto aquele que me faz justiça», isto é, Deus. Quem vai contradizer, com palavras? «Compareçamos juntos». […] O «adversário» ataca com atos; o que «condena», com julgamentos falsos.", "link": "https://www.corpusthomisticum.org/cis50.html", "original": "Secundo fiduciae securitatem: et posuit, ut timore vel rubore non moverer. [...] juxta est qui justificat, scilicet Deus. Quis contradicet? Verbis. Stemus simul. [...] Adversarius, factis. Condemnet, falsis judiciis."},
+      {"id": "jeronimo-isaias-50-8-julgamento-pela-razao", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 50,8-9 (PL 24)", "texto": "Se alguém, diz ele, julga que fui justamente pregado na cruz e que cometi algum pecado, que se levante contra mim. Quem vai disputar comigo, para ser vencido não pelo poder da minha majestade, mas pela razão? Alguém é julgado junto com o Senhor não pela autoridade de quem reina, mas pela comparação das virtudes.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Si quis, inquit, me putat juste addictum cruci et aliquod fecisse peccatum, resistat mihi. Quis est qui judicetur mecum, ut non potentia majestatis meae, sed ratione superetur? Judicatur autem quis cum Domino, non auctoritate regnantis, sed comparatione virtutum:"},
+      {"id": "cirilo-alex-isaias-50-7-o-pai-socorreu", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário sobre o profeta Isaías (Commentarius in Isaiam prophetam)", "passagem": "sobre Is 50,7-8 (PG 70)", "texto": "É como se dissesse: tendo eu entregado as costas aos açoites e as faces às bofetadas, e tendo sofrido os tormentos da cruz, o Pai veio em meu socorro.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20Isaiam%20prophetam.pdf", "original": "Ὅμοιον, ὡς εἰ λέγοι Δόντος μου τὸν νῶτον εἰς μάστιγας, τὰς δὲ σιαγόνας μου εἰς ῥαπίσματα, πεπονθότος δὲ καὶ τὰ ἐπὶ τῷ σταυρῷ πάθη, γέγονε βοηθὸς ὁ Πατήρ."}
+     ]
+    },
+    {
+     "id": "traca",
+     "titulo": "A roupa e a traça: o pecado que destrói quem o gerou",
+     "versiculos": [9],
+     "itens": [
+      {"id": "teodoreto-isaias-50-9-traca-do-pecado", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 50,9 (ed. A. Möhle, 1932 (cf. SC 276, 295, 315))", "texto": "A comparação é muito apropriada: a traça, que nasce das roupas, é a que as consome, e o pecado, que nasce de nós, destrói os que o geraram.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Λίαν πρόςφορος ἡ παραβολή· ὁ γὰρ σὴς ἐκ τῶν ἱματίων τικτόμενος ἀναλίσκει ταῦτα, καὶ ἡ ἁμαρτία ἐξ ἡμῶν τικτομένη διαφθείρει τοὺς φύσαντας."},
+      {"id": "jeronimo-isaias-50-9-traca-da-consciencia", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 50,9 (PL 24)", "texto": "O que envelhece está perto de perecer. «E a traça», diz ele, «os comerá»: isto é, a consciência dos pecados.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Quod autem inveterascit, perditioni proximum est. Et quasi tinea, ait, comedet eos. Conscientia videlicet peccatorum;"}
+     ]
+    }
+   ]
+  },
+  "3": {
+   "temas": [
+    {
+     "id": "quem-anda-nas-trevas",
+     "titulo": "«Quem anda nas trevas confie no nome do Senhor»",
+     "versiculos": [10],
+     "itens": [
+      {"id": "newman-pps-8-7-is50-10-josias", "autor": "São John Henry Newman", "sobre": "cardeal (1801–1890), Doutor da Igreja", "obra": "Sermões paroquiais (Parochial and Plain Sermons)", "passagem": "Parochial and Plain Sermons, vol. 8, sermão 7 (sobre Josias) (newmanreader.org, vol. 8)", "texto": "Assim Josias foi conduzido no caminho certo. No seu caso cumpriu-se a promessa: «Quem de vós teme o Senhor, escuta a voz do seu servo, anda nas trevas e não tem luz? Confie no nome do Senhor e apoie-se no seu Deus».", "link": "https://www.newmanreader.org/works/parochial/volume8/sermon7.html", "original": "Thus he was led right. In his case was fulfilled the promise, \"Who is among you that feareth the Lord, that obeyeth the voice of His servant, that walketh in darkness, and hath no light? Let him trust in the name of the Lord, and stay upon his God.\""},
+      {"id": "teodoreto-isaias-50-10-esperanca-sincera", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 50,10 (ed. A. Möhle, 1932 (cf. SC 276, 295, 315))", "texto": "Se de fato, diz ele, tendes em Deus uma esperança sincera e verdadeira, que ele mesmo vos sustente e vos firme.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Εἰ τῷ ὄντι φησὶν εἰλικρινῆ καὶ γνησίαν ἔχετε πρὸς τὸν θεὸν τὴν ἐλπίδα, αὐτὸς ἐρειδέτω καὶ στηριζέτω."}
+     ]
+    },
+    {
+     "id": "vosso-fogo",
+     "titulo": "«Andai no clarão do vosso fogo»: as chamas que o pecador acende para si",
+     "versiculos": [11],
+     "itens": [
+      {"id": "jeronimo-isaias-50-11-cada-um-acende-seu-fogo", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 50,11 (PL 24)", "texto": "Por este capítulo aprendemos que cada um acende para si o fogo, conforme a qualidade do pecado. […] Assim o fogo que os pecadores acendem tem por combustível os pecados e a iniquidade.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Hoc capitulo discimus, pro qualitate peccati, ignem sibi unumquemque succendere. [...] sic ignis qui a peccatoribus succenditur, materiam in peccatis habet, et in iniquitate,"},
+      {"id": "cirilo-alex-isaias-50-11-fogo-contra-si", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário sobre o profeta Isaías (Commentarius in Isaiam prophetam)", "passagem": "sobre Is 50,11 (PG 70)", "texto": "Diz, portanto, que acendem um fogo contra si mesmos os que alimentam a chama. Pois, ofendendo a Deus com uma longa desobediência e querendo ter um coração assim refratário a toda advertência, levantam contra si a chama que não se apaga, a saber, a do castigo.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20Isaiam%20prophetam.pdf", "original": "Φησὶ τοιγαροῦν, ὅτι πῦρ ἀνακαίουσι καθ' ἑαυτῶν οἳ κατισχύουσι φλόγα. Προσκρούοντες γὰρ διὰ μακρᾶς ἀπειθείας, καὶ ἀνουθέτητον οὕτω καρδίαν ἐθέλοντες ἔχειν, ἐγείρουσι καθ' ἑαυτῶν τὴν ἄσβεστον φλόγα, τὴν τῆς κολάσεως δηλονότι."},
+      {"id": "pedro-damiao-cartas-50-11-fogo-no-sabado", "autor": "São Pedro Damião", "sobre": "cardeal bispo de Óstia (1007–1072), Doutor da Igreja", "obra": "Cartas (Epistolae)", "passagem": "Cartas IV, 16 (Patrologia Latina (texto do Corpus Corporum))", "texto": "Este não acende fogo em sua casa, porque apaga da morada do seu espírito tudo o que alimenta os vícios e as fagulhas da ira e da discórdia, guardando-se daquele fogo de que está escrito: «Andai no clarão do vosso fogo e nas chamas que acendestes.»", "link": "https://mlat.uzh.ch/browser/cps_2.PetDam.Episto243", "original": "Iste non in domo sua ignem accendit, quia omnes vitiorum fomites, et irae, et simultatis igniculos ex domicilio suae mentis exstinguit, ab illo cavens igne, de quo scriptum est: « Ite in lumine ignis vestri, et in flamma, quam accendistis"},
+      {"id": "ambrosio-lucas-50-11-fogo-da-tristeza", "autor": "Santo Ambrósio", "sobre": "bispo de Milão (c. 340–397), Doutor da Igreja", "obra": "Exposição do Evangelho segundo Lucas (Expositio Evangelii secundum Lucam)", "passagem": "Exposição sobre Lucas, livro 7 (Patrologia Latina (texto do Corpus Corporum))", "texto": "Por isso diz Isaías: «Andai no clarão do vosso fogo e da chama que acendestes para vós.» O fogo é o que a tristeza pelos pecados gera; o verme existe porque os pecados da alma desarrazoada pungem a mente e o sentimento do réu e roem como que as entranhas da consciência.", "link": "https://mlat.uzh.ch/browser/cps_2.AmbMed.ExEvSeL", "original": "Unde et Esaias ait: Ambulate in lumine ignis vestri, et flamma quam accendistis vobis. Ignis est quem generat moestitia delictorum: vermis est, eo quod irrationabilis animae peccata mentem rei sensumque compungant, et quaedam exedant viscera conscientiae"}
+     ]
+    }
+   ]
+  }
+ }
 }

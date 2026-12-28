@@ -4,155 +4,127 @@
  "estado": "em revisão",
  "atualizado": "2026-12-28",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "Os ídolos carregados e o Deus que carrega o seu povo",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "O plano do Senhor",
-   "de": 8
-  }
+  {"id": "1", "titulo": "Os ídolos carregados e o Deus que carrega o seu povo", "de": 1},
+  {"id": "2", "titulo": "O plano do Senhor", "de": 8}
  ],
  "texto": [
-  {
-   "s": "Os ídolos carregados e o Deus que carrega o seu povo"
-  },
-  {
-   "v": 1,
-   "l": [
-    "Bel se curva, Nebo se inclina;",
-    "os seus ídolos são postos sobre animais e bestas de carga;",
-    "as imagens que carregáveis são um fardo",
-    "para os animais cansados."
-   ]
-  },
-  {
-   "v": 2,
-   "l": [
-    "Eles se inclinam e se curvam juntos;",
-    "não conseguem salvar a carga,",
-    "e eles mesmos vão para o cativeiro."
-   ]
-  },
-  {
-   "v": 3,
-   "l": [
-    "Escutai-me, casa de Jacó,",
-    "e todo o resto da casa de Israel,",
-    "vós que fostes carregados por mim desde o seio materno,",
-    "levados desde o ventre."
-   ],
-   "np": 1
-  },
-  {
-   "v": 4,
-   "l": [
-    "Até a vossa velhice eu sou o mesmo,",
-    "até os cabelos brancos eu vos carregarei;",
-    "eu vos fiz e eu vos levarei,",
-    "eu vos carregarei e vos salvarei."
-   ]
-  },
-  {
-   "v": 5,
-   "l": [
-    "A quem me comparareis, a quem me igualareis?",
-    "Com quem me confrontareis,",
-    "como se fôssemos semelhantes?"
-   ],
-   "np": 1
-  },
-  {
-   "v": 6,
-   "l": [
-    "Tiram o ouro da bolsa",
-    "e pesam a prata na balança;",
-    "contratam um ourives para fazer dele um deus,",
-    "e depois se prostram e o adoram."
-   ]
-  },
-  {
-   "v": 7,
-   "l": [
-    "Carregam-no nos ombros,",
-    "levam-no e o põem no seu lugar;",
-    "ali fica, sem se mover do lugar;",
-    "se alguém clama a ele, não responde,",
-    "não o salva da sua angústia."
-   ]
-  },
-  {
-   "s": "O plano do Senhor"
-  },
-  {
-   "v": 8,
-   "l": [
-    "Lembrai-vos disto e sede firmes;",
-    "voltai ao vosso coração, rebeldes."
-   ]
-  },
-  {
-   "v": 9,
-   "l": [
-    "Lembrai-vos das coisas passadas, dos tempos antigos:",
-    "eu sou Deus, e não há outro,",
-    "eu sou Deus, e não há ninguém como eu."
-   ]
-  },
-  {
-   "v": 10,
-   "l": [
-    "Desde o princípio anuncio o fim,",
-    "e desde os tempos antigos o que ainda não aconteceu;",
-    "eu digo: O meu plano se cumprirá,",
-    "e realizarei toda a minha vontade."
-   ],
-   "np": 1
-  },
-  {
-   "v": 11,
-   "l": [
-    "Chamo do Oriente uma ave de rapina,",
-    "de uma terra distante o homem do meu plano.",
-    "Eu o disse, e o farei acontecer;",
-    "eu o decidi, e o realizarei."
-   ]
-  },
-  {
-   "v": 12,
-   "l": [
-    "Escutai-me, vós que tendes o coração obstinado,",
-    "que estais longe da justiça."
-   ],
-   "np": 1
-  },
-  {
-   "v": 13,
-   "l": [
-    "Faço aproximar a minha justiça, ela não está longe,",
-    "e a minha salvação não tardará;",
-    "porei em Sião a salvação",
-    "e em Israel a minha glória."
-   ]
-  }
+  {"s": "Os ídolos carregados e o Deus que carrega o seu povo"},
+  {"v": 1, "l": ["Bel se curva, Nebo se inclina;", "os seus ídolos são postos sobre animais e bestas de carga;", "as imagens que carregáveis são um fardo", "para os animais cansados."]},
+  {"v": 2, "l": ["Eles se inclinam e se curvam juntos;", "não conseguem salvar a carga,", "e eles mesmos vão para o cativeiro."]},
+  {"v": 3, "l": ["Escutai-me, casa de Jacó,", "e todo o resto da casa de Israel,", "vós que fostes carregados por mim desde o seio materno,", "levados desde o ventre."], "np": 1},
+  {"v": 4, "l": ["Até a vossa velhice eu sou o mesmo,", "até os cabelos brancos eu vos carregarei;", "eu vos fiz e eu vos levarei,", "eu vos carregarei e vos salvarei."]},
+  {"v": 5, "l": ["A quem me comparareis, a quem me igualareis?", "Com quem me confrontareis,", "como se fôssemos semelhantes?"], "np": 1},
+  {"v": 6, "l": ["Tiram o ouro da bolsa", "e pesam a prata na balança;", "contratam um ourives para fazer dele um deus,", "e depois se prostram e o adoram."]},
+  {"v": 7, "l": ["Carregam-no nos ombros,", "levam-no e o põem no seu lugar;", "ali fica, sem se mover do lugar;", "se alguém clama a ele, não responde,", "não o salva da sua angústia."]},
+  {"s": "O plano do Senhor"},
+  {"v": 8, "l": ["Lembrai-vos disto e sede firmes;", "voltai ao vosso coração, rebeldes."]},
+  {"v": 9, "l": ["Lembrai-vos das coisas passadas, dos tempos antigos:", "eu sou Deus, e não há outro,", "eu sou Deus, e não há ninguém como eu."]},
+  {"v": 10, "l": ["Desde o princípio anuncio o fim,", "e desde os tempos antigos o que ainda não aconteceu;", "eu digo: O meu plano se cumprirá,", "e realizarei toda a minha vontade."], "np": 1},
+  {"v": 11, "l": ["Chamo do Oriente uma ave de rapina,", "de uma terra distante o homem do meu plano.", "Eu o disse, e o farei acontecer;", "eu o decidi, e o realizarei."]},
+  {"v": 12, "l": ["Escutai-me, vós que tendes o coração obstinado,", "que estais longe da justiça."], "np": 1},
+  {"v": 13, "l": ["Faço aproximar a minha justiça, ela não está longe,", "e a minha salvação não tardará;", "porei em Sião a salvação", "e em Israel a minha glória."]}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "apos": "Nebo",
-   "texto": "Bel, também chamado Marduc, e Nebo eram os principais deuses da Babilônia. As suas imagens, levadas em procissão nas festas, aqui são carregadas como bagagem na fuga.",
-   "origem": "projeto antigo, revista"
-  },
-  {
-   "id": "n02",
-   "v": 11,
-   "apos": "ave de rapina",
-   "texto": "É Ciro, rei da Pérsia, que conquistou a Babilônia em 539 antes de Cristo.",
-   "origem": "projeto antigo, revista"
-  }
+  {"id": "n01", "v": 1, "apos": "Nebo", "texto": "Bel, também chamado Marduc, e Nebo eram os principais deuses da Babilônia. As suas imagens, levadas em procissão nas festas, aqui são carregadas como bagagem na fuga.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 11, "apos": "ave de rapina", "texto": "É Ciro, rei da Pérsia, que conquistou a Babilônia em 539 antes de Cristo.", "origem": "projeto antigo, revista"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "fardo-dos-idolos",
+     "titulo": "Bel e Nebo: os ídolos que pesam sobre quem os carrega",
+     "versiculos": [1, 2],
+     "itens": [
+      {"id": "teodoreto-isaias-46-1-2-idolos-peso-para-quem-leva", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 46,1-2 (ed. A. Möhle, 1932 (cf. SC 276, 295, 315))", "texto": "Assim como os outros fardos, diz, não podem andar, mas são carregados, assim também estes, sendo imóveis, obrigam os que os levam a penar. E é tamanha a sua fraqueza, que nem sequer podem, como os homens, fugir em tempo de guerra.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Ὥσπερ φησὶ τἆλλα φορτία βαδίζειν οὐ δύναται ἀλλὰ φέρεται, οὕτω καὶ ταῦτα ἀκίνητα ὄντα πονεῖν ἀναγκάζει τοὺς φέροντας. Τοσαύτη δὲ αὐτῶν ἡ ἀσθένεια ὡς μηδὲ τοῖς ἀνθρώποις παραπλησίως δύνασθαι φεύγειν ἐν πολέμου καιρῷ."},
+      {"id": "eusebio-isaias-46-1-2-fardo-pesado-nas-almas", "autor": "Eusébio de Cesareia", "sobre": "bispo de Cesareia (c. 263–339), o primeiro historiador da Igreja; escritor eclesiástico, não canonizado", "obra": "Comentário sobre Isaías (Commentarius in Isaiam)", "passagem": "sobre Is 46,1-2 (J. Ziegler, GCS Eusebius IX, 1975)", "texto": "Isto se cumpriu também de fato, ao pé da letra, nos nossos dias; e, quanto ao sentido, o erro da idolatria pesava outrora sobre as almas dos homens como um fardo pesado, difícil de carregar e diabólico.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Eusebius%20Caesariensis_PG%2019-24/Commentarius%20in%20Isaiam.pdf", "original": "ταῦτα δὲ καὶ αὐτοῖς ἔργοις καθ' ἡμᾶς ἐπληροῦτο πρὸς λέξιν, καὶ κατὰ διάνοιαν δὲ βαρὺ καὶ δυσβάστακτον καὶ διαβολικὸν φορτίον ταῖς τῶν ἀνθρώπων ψυχαῖς τῆς εἰδωλολάτρου πλάνης ἐπέκειτο πάλαι."}
+     ]
+    },
+    {
+     "id": "desde-o-seio",
+     "titulo": "«Carregados por mim desde o seio»: Deus como a mãe que leva o filho",
+     "versiculos": [3],
+     "itens": [
+      {"id": "jeronimo-isaias-46-3-ventre-de-deus-afeto", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 46,3 (PL 24)", "texto": "Não que a majestade inefável e incompreensível de Deus tenha útero ou ventre, pés, mãos e os demais membros do corpo; mas é para que aprendamos o afeto de Deus por meio das nossas palavras.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Non quo ineffabilis Dei incomprehensibilisque majestas, aut uterum habeat, aut vulvam, pedesque, et manus, et caetera corporis membra; sed quo nos affectum Dei per nostra verba discamus."},
+      {"id": "tomas-expositio-is46-3-como-mae-ao-filho", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Exposição sobre Isaías (Expositio super Isaiam ad litteram)", "passagem": "cap. 46 (ed. Leonina, t. 28 (Corpus Thomisticum))", "texto": "Primeiro Deus lhes mostra o seu amor pelo modo afetuoso como os suportou. «Desde o seio materno», isto é: eu vos suportei afetuosamente na minha misericórdia, no deserto e nos outros lugares em que pecastes contra mim, como a mãe ao filho. […] E dá a razão por que os suporta: «eu vos fiz»; é justo que quem fez conserve.", "link": "https://www.corpusthomisticum.org/cis40.html", "original": "Primo ostendit eis suam dilectionem ex affectuosa supportatione. A meo utero; idest, ita supportavi vos in mea misericordia affectuose, in deserto, et in aliis locis in quibus contra me peccastis, sicut mater filium. [...] ex supportationis ratione, ego feci etc., dignum est ut qui fecit conservet."},
+      {"id": "dionisio-is46-3-como-mulher-leva-a-crianca", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Exposição sobre Isaías (Enarratio in Isaiam)", "passagem": "Is 46,3 (Opera omnia (archive.org)", "texto": "O ventre e o seio são atribuídos a Deus em sentido figurado, como os outros membros do nosso corpo, de modo que o sentido é: «carregados desde o meu seio», isto é, assim vos carreguei para fora do Egito, e ainda cada dia vos carrego, sustento e alimento, como a mulher leva a sua criança. […] Isto se pode aplicar à Igreja e a cada um dos eleitos, como também diz Paulo: «Vivo na fé no Filho de Deus, que me amou e se entregou por mim».", "link": "https://archive.org/details/operaomniainunum08deni", "original": "ut venter et vulva Deo metaphorice adscribantur, sicut et cetera membra corporis nostri, ut sit sensus: Qui portamini a meo utero, id est, ita vos ex Ægypto portavi, imo quotidie porto, sustento et alo, quemadmodum mulier suum portat infantem. [...] Hæc autem moraliter de Ecclesia et unoquoque electo accipi possunt, sicut et Paulus ait: In fide vivo Filii Dei, qui dilexit me, et tradidit semetipsum pro me."}
+     ]
+    },
+    {
+     "id": "ate-a-velhice",
+     "titulo": "«Até a vossa velhice»: Deus que não muda e carrega até o fim",
+     "versiculos": [4],
+     "itens": [
+      {"id": "agostinho-isaias-46-4-conf-4-ate-as-cas-tu-levaras", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Confissões (Confessiones)", "passagem": "IV, 16, 31 (ed. J. J. O'Donnell)", "texto": "Ó Senhor nosso Deus, esperemos à sombra das tuas asas, e protege-nos e carrega-nos. Tu nos carregarás quando pequeninos, e até os cabelos brancos nos carregarás, pois a nossa firmeza, quando és tu, então é firmeza; mas, quando é nossa, é fraqueza.", "link": "https://www.thelatinlibrary.com/augustine/conf4.shtml", "original": "o domine deus noster, in velamento alarum tuarum speremus, et protege nos et porta nos. tu portabis et parvulos et usque ad canos tu portabis, quoniam firmitas nostra quando tu es, tunc est firmitas, cum autem nostra est, infirmitas est."},
+      {"id": "lapide-is46-4-as-maes-desmamam-deus-nao", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao profeta Isaías (Commentaria in Isaiam)", "passagem": "Is 46,4 (ed. Vivès (archive.org)", "texto": "As mães amamentam e carregam as crianças só até o terceiro ano; depois as tiram do colo e do leite, para que aprendam a andar por si e a comer a comida de todos. […] Deus, porém, acompanha os seus não só no ventre e na infância, mas também já grandes, por toda a vida até a velhice, com o mesmo cuidado e a mesma indulgência, mesmo quando pecam e o provocam à ira.", "link": "https://archive.org/details/commentariainscr11lapi", "original": "Matres infantes usque ad tertium annum tantum lactant et gestant; mox ab ulnis et lacte eos depellunt, ut per se ambulare, et communes cibos comedere discant. [...] At Deus suos non tantum in utero, et infantes, sed et grandes per omnem vitam usque ad senectam, eadem cura et indulgentia prosequitur, etiam cum peccant Deumque ad iram concitant."},
+      {"id": "teodoreto-isaias-46-4-eu-nao-mudo", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 46,4 (ed. A. Möhle, 1932 (cf. SC 276, 295, 315))", "texto": "Vós, diz ele, passais por muitas mudanças, mas eu tenho uma natureza que não muda; vós recebeis a velhice e a morte, mas eu sou incorruptível e imortal.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Ὑμεῖς φησι πολλὰς ἔχετε μεταβολάς, ἐγὼ δὲ ἀναλλοίωτον ἔχω τὴν φύσιν· ὑμεῖς καὶ γῆρας καὶ θάνατον δέχεσθε, ἐγὼ δὲ ἄφθαρτός εἰμι καὶ ἀθάνατος."},
+      {"id": "agostinho-isaias-46-4-conf-6-correi-eu-vos-levarei", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Confissões (Confessiones)", "passagem": "VI, 16, 26 (ed. J. J. O'Donnell)", "texto": "E eis que estás presente, e nos libertas dos nossos pobres erros, e nos pões no teu caminho, e nos consolas, e dizes: «Correi, eu vos carregarei, e eu vos conduzirei até o fim, e lá também vos carregarei.»", "link": "https://www.thelatinlibrary.com/augustine/conf6.shtml", "original": "et ecce ades et liberas a miserabilibus erroribus et constituis nos in via tua et consolaris et dicis, 'currite, ego feram et ego perducam et ibi ego feram.'"}
+     ]
+    },
+    {
+     "id": "sem-comparacao",
+     "titulo": "O Deus sem comparação e os deuses levados nos ombros",
+     "versiculos": [5, 6, 7],
+     "itens": [
+      {"id": "cirilo-alex-isaias-46-5-a-quem-me-comparastes", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário sobre o profeta Isaías (Commentarius in Isaiam prophetam)", "passagem": "sobre Is 46,5 (PG 70)", "texto": "A quem, pois, me comparastes, diz, a mim que por natureza estou à parte de tudo, elevado nas alturas por uma excelência sem comparação, para além de todo ser criado, o artífice do universo, ao mesmo tempo Rei e Senhor?", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20Isaiam%20prophetam.pdf", "original": "Τίνι δὴ οὖν ὡμοιώσατέ με, φησὶ, τὸν τῇ φύσει τῶν ὅλων διεστηκότα, καὶ ἀσυγκρίτοις ὑπεροχαῖς ὑψοῦ τε ἡρμένον, καὶ παντὸς ἐπέκεινα γενητοῦ, τὸν τῶν ὅλων δημιουργὸν, βασιλέα τε ὁμοῦ καὶ Κύριον;"},
+      {"id": "cirilo-alex-isaias-46-5-7-deus-que-nao-se-move", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário sobre o profeta Isaías (Commentarius in Isaiam prophetam)", "passagem": "sobre Is 46,6-7 (PG 70)", "texto": "Carregam os deuses como fardos, erguendo-os nos ombros; veem que são imóveis e levados para onde alguém quiser, e é a eles que dirigem as suas súplicas.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20Isaiam%20prophetam.pdf", "original": "Ἀχθοφορούσει τοὺς θεοὺς ἐπ' ὤμων αἴροντες αὐτούς· ἀκινήτους ὄντας ὁρῶσι, καὶ οἷπερ ἂν ἕλοιτό τις ἀποφερομένους, καὶ αὐτοῖς προσάγουσι τὰς λιτάς."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "voltai-ao-coracao",
+     "titulo": "«Voltai ao vosso coração»: quem volta a si encontra a Deus",
+     "versiculos": [8],
+     "itens": [
+      {"id": "agostinho-isaias-46-8-conf-4-descansai-nele", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Confissões (Confessiones)", "passagem": "IV, 12, 18 (ed. J. J. O'Donnell)", "texto": "Eis onde ele está: onde se saboreia a verdade. Está no mais íntimo do coração, mas o coração andou longe dele. Voltai, rebeldes, ao coração e uni-vos àquele que vos fez. Ficai com ele e ficareis firmes; descansai nele e tereis sossego.", "link": "https://www.thelatinlibrary.com/augustine/conf4.shtml", "original": "ecce ubi est, ubi sapit veritas: intimus cordi est, sed cor erravit ab eo. redite, praevaricatores, ad cor et inhaerete illi qui fecit vos. state cum eo et stabitis, requiescite in eo et quieti eritis."},
+      {"id": "agostinho-isaias-46-8-jo-18-voltar-ao-coracao", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Tratados sobre o Evangelho de João (In Ioannis evangelium tractatus)", "passagem": "18, 10 (PL 35)", "texto": "Voltai ao coração: por que vos afastais de vós mesmos e vos perdeis fora de vós? Por que seguis caminhos de solidão? Andais errando; voltai. Para onde? Para o Senhor. Sem demora: primeiro volta ao teu coração; exilado de ti, vagueias por fora; não te conheces a ti mesmo, e procuras aquele que te fez!", "link": "https://mlat.uzh.ch/browser/cps_2.AugHip.InJoEvT", "original": "Redite ad cor: quid itis a vobis, et peritis ex vobis? quid itis solitudinis vias? Erratis vagando; redite. Quo? Ad Dominum. Cito est: primo redi ad cor tuum, exsul a te vagaris foris; teipsum non nosti, et quaeris a quo factus es!"},
+      {"id": "bernardo-isaias-46-8-conversao-voz-ressoa", "autor": "São Bernardo de Claraval", "sobre": "abade cisterciense (1090–1153), Doutor da Igreja", "obra": "Sermão aos clérigos sobre a conversão (De conversione ad clericos)", "passagem": "2, 3 (PL 182)", "texto": "Ele ainda está perto de nós, ainda fala, e talvez não haja quem ouça. Ainda diz: «Estes erram de coração»; ainda a Sabedoria clama nas praças: «Voltai, rebeldes, ao coração.» Este é o começo da fala do Senhor, e esta palavra parece ter precedido todos os que se convertem ao coração.", "link": "https://mlat.uzh.ch/browser/cps_2.BerCla.DeCon4", "original": "Adhuc nobis proximus est, adhuc loquitur, et non est forte qui audiat. Adhuc dicit: hi errant corde; adhuc Sapientia clamitat in plateis: Redite, praevaricatores, ad cor. Hoc nempe initium loquendi Domino: et hoc verbum ad omnes qui convertuntur ad cor, praecessisse videtur"},
+      {"id": "fulgencio-isaias-46-8-pastor-vai-buscar", "autor": "São Fulgêncio de Ruspe", "sobre": "bispo de Ruspe (467–533)", "obra": "Cartas (Epistulae)", "passagem": "carta sobre a graça (PL 65)", "texto": "Para que os homens voltem ao seu íntimo, a palavra divina não cessa de clamar: «Voltai, rebeldes, ao coração.» Mas, como são carne, um sopro que vai e não volta, a ovelha errante não pode jamais querer voltar se a busca do bom Pastor não se antecipar a ela e não a trouxer nos ombros.", "link": "https://mlat.uzh.ch/browser/cps_2.FulRus.Episto74", "original": "Ad ipsa intima ut homines redeant, divinus non desinit sermo ciamare, dicens: Redite, praevaricatores, ad cor. Verum, quia illi caro sunt, spiritus vadens, et non rediens; nec unquam redire velle potest ovis errans, nisi fuerit boni Pastoris inquisitione praeventa et humeris reportata"}
+     ]
+    },
+    {
+     "id": "dispersos",
+     "titulo": "Os que vivem fora de si: as preocupações, os elogios, as coisas do mundo",
+     "versiculos": [8],
+     "itens": [
+      {"id": "gregorio-isaias-46-8-moralia-louvor-alheio", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Moralia sobre Jó (Moralia in Iob)", "passagem": "XXVI, 33, 61 (PL 76)", "texto": "A esses bem diz o profeta: «Voltai, rebeldes, ao coração.» Pois, se voltassem ao coração, não se derramariam nas palavras com que os outros os elogiam. Que há, com efeito, mais perto de nós que o nosso coração? Que há mais perto de nós do que aquilo que está dentro de nós? E, no entanto, quando se dispersa em maus pensamentos, o nosso coração vagueia para muito longe de nós.", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.Morali2", "original": "Quibus bene per prophetam dicitur: Redite, praevaricatores, ad cor. Si enim ad cor redirent, per exterioris attestationis se verba non funderent. Nam quid vicinius nobis est corde nostro? quid vicinius nobis est ea re quae intra nos est? Et tamen cum per pravas cogitationes spargitur, a nobis cor nostrum longius evagatur."},
+      {"id": "gregorio-isaias-46-8-epistola-ocupacoes", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Registro das cartas (Registrum epistolarum)", "passagem": "I, 5, à princesa Teoctista (PL 77)", "texto": "Depois dos negócios, desejo voltar ao coração, mas, barrado pelo tumulto vão das preocupações, não consigo voltar. Por isso ficou longe de mim o que está dentro de mim, a ponto de eu não poder obedecer à voz do profeta que diz: «Voltai, rebeldes, ao coração.»", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.Episto93", "original": "Redire post causas ad cor desidero, sed, vanis ab eo cogitationum tumultibus exclusus, redire non possum. Ex hoc ergo mihi longe factum est quod intra me est, ita ut obedire nequeam propheticae voci, qua dicitur: Redite, praevaricatores, ad cor."},
+      {"id": "tomas-collationes-is46-8-voltar-ao-coracao", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Exposição sobre Isaías (Expositio super Isaiam ad litteram)", "passagem": "collationes do cap. 46 (ed. Leonina, t. 28 (Corpus Thomisticum))", "texto": "Voltai ao coração: como a um tribunal, para te examinares (Sl 77: «de noite meditei»); como à fonte da vida, para a guardares (Pr 4: «guarda o teu coração com todo o cuidado»); como à sala onde Deus fala, para ouvires com atenção (Os 2: «eu a levarei à solidão»).", "link": "https://www.corpusthomisticum.org/cis40.html", "original": "Redite ad cor: quasi ad iudicii solium, ut te discutias, Ps.: meditatus sum nocte etc., quasi ad vitae principium, ut custodias, Prov. 4: omni custodia etc., quasi ad divinae locutionis auditorium, ut diligenter attendas, Os. 2: ducam eam in solitudinem etc."},
+      {"id": "lapide-is46-8-voltar-ao-coracao-beneficios", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao profeta Isaías (Commentaria in Isaiam)", "passagem": "Is 46,8 (moraliter) (ed. Vivès (archive.org)", "texto": "No sentido moral, esta passagem ensina que se devem muitas vezes trazer à memória e meditar os benefícios de Deus: essa meditação vale muito para sacudir o torpor, para inflamar a alma no conhecimento, na estima e no amor de Deus e para ordenar bem a vida. Isto é voltar ao coração: estar consigo, meditar o que é de Deus e da salvação, e não vagar e derramar-se pelas coisas do mundo, que afastam a alma de Deus e de si mesma.", "link": "https://archive.org/details/commentariainscr11lapi", "original": "Moraliter, hic locus docet sæpe in memoriam reducenda et revocanda ac meditanda esse Dei beneficia: horum enim meditatio mire valet ad torporem excitandum, mentem Dei cognitione, æstimatione et amore inflammandam, vitamque recte instituendam, hoc est redire ad cor, scilicet secum versari, meditari ea quæ Dei et salutis sunt, non ad res mundi vagari et diffluere, quæ a Deo, et seipsa mentem abducunt."}
+     ]
+    },
+    {
+     "id": "meu-plano",
+     "titulo": "«O meu plano se cumprirá»: a vontade de Deus que nada desfaz",
+     "versiculos": [9, 10],
+     "itens": [
+      {"id": "teodoreto-isaias-46-9-10-pelo-que-ja-fiz", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 46,9-10 (ed. A. Möhle, 1932 (cf. SC 276, 295, 315))", "texto": "Pelo que já foi feito por mim, aprendei que só eu sou Deus; pois eu predigo, muitas gerações antes, o que há de acontecer, e cumpro o que predigo.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Διὰ τῶν ἤδη παρ' ἐμοῦ γεγενημένων μάθετε ὡς μόνος εἰμὶ θεός· ἐγὼ γὰρ καὶ πρὸ πολλῶν γενεῶν τὰ ἐσόμενα προλέγω καὶ πληρῶ ἃ προλέγω."},
+      {"id": "cassiodoro-isaias-46-10-desigsnio-encarnacao", "autor": "Cassiodoro", "sobre": "senador romano e monge (c. 485–c. 580), fundador do mosteiro de Vivário", "obra": "Exposição dos Salmos (Expositio Psalterii)", "passagem": "sobre o Sl 32(33),11 (PL 70)", "texto": "Como diz Isaías: «Todo o meu plano ficará firme, e realizarei tudo quanto pensei.» O mesmo diz também Jeremias: «Se a minha aliança não se mantivesse dia e noite, eu não teria dado leis ao céu e à terra.» E o seu plano, bem o entendemos, é o mistério da encarnação, que foi concedido para socorrer o gênero humano. Ele não se desfaz em época nenhuma.", "link": "https://mlat.uzh.ch/browser/cps_2.CasViv.ExInPs", "original": "sicut Isaias dicit: Omne consilium meum stabile erit, et omnia quaecunque cogitavi efficiam. Idem et Jeremias dicit: Si non esset testamentum meum in custodia die ac nocte, praecepta coeli et terrae non dedissem. Consilium vero ipsius bene intelligimus incarnationis arcanum, quod ad consulendum humano generi constat esse concessum. Hoc nulla aetate dissolvitur"},
+      {"id": "bossuet-oracao-is46-10-vontade-de-deus", "autor": "Jacques-Bénigne Bossuet", "sobre": "bispo de Meaux (1627–1704), pregador e escritor; não canonizado", "obra": "Sermões (Œuvres oratoires)", "passagem": "Sermão da Quaresma de Saint-Germain, sobre a oração (Lebarq, t. 5)", "texto": "Portanto, para adorar a Deus em verdade, é preciso reconhecer que ele é soberano. […] Vindes a Deus cheios dos vossos pensamentos, não para entrar humildemente na ordem dos seus desígnios, mas para fazer que ele entre nos vossos sentimentos.", "link": "https://archive.org/details/uvresoratoiresd05boss", "original": "Donc, pour adorer Dieu en vérité, il faut connaître qu'il est souverain. [...] Vous venez à Dieu plein de vos pensées, non pour entrer humblement dans l'ordre de ses conseils, mais pour le faire entrer dans vos sentiments."}
+     ]
+    },
+    {
+     "id": "ave-do-oriente",
+     "titulo": "A ave de rapina que vem do Oriente: Ciro e o Salvador",
+     "versiculos": [11],
+     "itens": [
+      {"id": "jeronimo-isaias-46-11-ave-do-oriente-ciro-e-cristo", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 46,11 (PL 24)", "texto": "Sou eu que chamo do Oriente uma ave: como pensam os hebreus, Ciro, rei dos persas, ou Dario, príncipe dos medos; e de terra distante o homem da minha vontade, que há de cumprir toda a minha vontade contra a Babilônia e os caldeus. Ou, como nós demonstramos ser verdadeiro, o Senhor Salvador.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Ego sum qui ab Oriente voco avem, ut putant Hebraei, Cyrum regem Persarum, sive Darium Medorum principem; et de terra longinqua virum voluntatis meae, qui expleat omnem voluntatem meam contra Babylonem atque Chaldaeos. Sive ut nos verum esse convincimus, Dominum Salvatorem"},
+      {"id": "teodoreto-isaias-46-11-ave-tudo-obedece", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 46,11 (ed. A. Möhle, 1932 (cf. SC 276, 295, 315))", "texto": "Tudo é fácil para o Deus do universo, pois não só os seres racionais, mas também os irracionais obedecem ao aceno divino. E com a ave mostrou a rapidez do regresso.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Πάντα ῥᾴδια τῷ τῶν ὅλων θεῷ· οὐ γὰρ μόνον τὰ λογικὰ ἀλλὰ καὶ τὰ ἄλογα τῷ θείῳ νεύματι εἴκει. Διὰ μέντοι τοῦ πετεινοῦ τὸ ταχὺ τῆς ἐπανόδου δεδήλωκεν."}
+     ]
+    },
+    {
+     "id": "perto-e-longe",
+     "titulo": "Os que estão longe da justiça, e a justiça que se aproxima",
+     "versiculos": [12, 13],
+     "itens": [
+      {"id": "cirilo-alex-isaias-46-12-13-nao-deixa-desesperar", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário sobre o profeta Isaías (Commentarius in Isaiam prophetam)", "passagem": "sobre Is 46,12-13 (PG 70)", "texto": "Eis que de novo lhes promete a salvação e não os deixa desesperar, para que, vencidos por um desânimo sem medida, não se afastem da esperança de serem salvos, se escolherem arrepender-se.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20Isaiam%20prophetam.pdf", "original": "Ἰδοὺ δὴ πάλιν σωτηρίαν αὐτοῖς ἐπαγγέλλεται, καὶ ἀπογινώσκειν οὐκ ἐᾷ, μὴ ἄρα πως ταῖς ἐπέκεινα μέτρου δυσθυμίαις κεκρατημένοι, μακρὰν γένοιντο τῆς ἐλπίδος τοῦ ὅτι σωθήσονται, μετανοεῖν ᾑρημένοι."},
+      {"id": "gilberto-isaias-46-13-justica-proxima-cristo", "autor": "Gilberto de Hoyland", "sobre": "abade cisterciense de Swineshead (†1172), continuador dos sermões de São Bernardo sobre o Cântico", "obra": "Sermões sobre o Cântico dos Cânticos (Sermones in Canticum Salomonis)", "passagem": "sermão 7 (PL 184)", "texto": "Por isso ele diz: «Fiz chegar perto a minha justiça, e a minha salvação não ficará longe.» Ficou perto porque se encarnou; mais perto porque se revelou; e mais perto ainda porque se deu. A justiça de Deus Pai, Cristo Jesus, ficou perto ao assumir a nossa carne.", "link": "https://mlat.uzh.ch/browser/cps_2.GiDeHo.SeInCaS", "original": "Propter quod dicit: Prope feci justitiam meam, et salus mea non elongabitur. Prope facta est, quia incarnata: proximior, quia revelata: magis autem proxime facta, quia donata. Prope facta est justitia Dei Patris Christus Jesus carnis nostrae susceptione"}
+     ]
+    }
+   ]
+  }
+ }
 }
