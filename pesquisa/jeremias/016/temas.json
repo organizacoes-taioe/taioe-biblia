@@ -11,7 +11,10 @@
    "itens": [
     "crisostomo-jr16-2-celibato-que-convence",
     "jeronimo-jr16-4-profeta-sem-mulher-cerco",
-    "jeronimo-jr16-2-carta22-uxorem",
+    {
+     "id": "jeronimo-jr16-2-carta22-uxorem",
+     "texto": "A Jeremias se diz: «E tu não tomes mulher». Santificado no ventre materno, é proibido de tomar mulher porque o cativeiro se aproxima. [...] Que necessidade é essa, que tira as alegrias das núpcias? «O tempo se fez curto; resta que os que têm mulher sejam como se não a tivessem». Nabucodonosor está às portas."
+    },
     "jeronimo-jr16-2-profeta-virgem-templo"
    ]
   },
@@ -27,7 +30,10 @@
    ],
    "itens": [
     "lapide-jr16-4-mortos-sem-pranto-nem-sepultura",
-    "jeronimo-jr16-5-nao-consolar-paz-retirada",
+    {
+     "id": "jeronimo-jr16-5-nao-consolar-paz-retirada",
+     "texto": "É costume levar alimentos aos que estão de luto e preparar um banquete, que os gregos chamam de refeições fúnebres e a nossa gente chama vulgarmente de parentais, porque se celebram as exéquias pelos pais. Diz a Escritura divina em outro lugar: «Dai vinho aos que estão de luto», isto é, para que esqueçam a dor. [...] Ordena-se, pois, ao profeta que não console ninguém do povo, não se misture aos banquetes dos inimigos de Deus nem celebre as honras fúnebres dos mortos. [...] Uma coisa é morrer pela lei comum da natureza, outra é cair pela sentença de Deus."
+    },
     "dionisio-jr16-5-justica-com-misericordia",
     "crisostomo-jr16-6-o-corpo-nao-se-mutila"
    ]
@@ -41,19 +47,15 @@
     12
    ],
    "itens": [
-    "teodoreto-jr16-10-12-vida-fora-da-lei",
+    {
+     "id": "teodoreto-jr16-10-12-vida-fora-da-lei",
+     "texto": "Quando eles perguntarem, diz, e disserem: «Por que motivo caímos nesses males?», lembra-lhes a impiedade dos pais, ensina-lhes o que eles próprios ousaram fazer, e que pecaram mais gravemente que os pais, não vivendo segundo a minha lei, mas seguindo os próprios raciocínios."
+    },
     "tomas-jr16-11-12-culpa-dos-pais-imitada-pelos-filhos",
-    "crisostomo-jr16-12-demora-nao-e-impunidade"
-   ]
-  },
-  {
-   "id": "sem-descanso",
-   "titulo": "Os falsos deuses que não dão descanso",
-   "versiculos": [
-    13
-   ],
-   "itens": [
-    "jeronimo-jr16-13-sem-descanso-idolos"
+    {
+     "id": "crisostomo-jr16-12-demora-nao-e-impunidade",
+     "texto": "Assim como, quando um homem peca e depois Deus não o castiga, nem por isso se deve ser mais descuidado, assim também nos outros pecados. Aquele pecou e não foi punido: não te descuides como se não fosses prestar contas, pois, se Deus não fizesse o mesmo com todos, há muito teríamos todos perecido. Teve paciência com ele, levando-o à penitência e tornando-te melhor."
+    }
    ]
   }
  ],
@@ -68,7 +70,10 @@
    "itens": [
     "crisostomo-jr16-14-promessa-para-crer",
     "teodoreto-jr16-14-nova-libertacao",
-    "jeronimo-jr16-14-15-novo-exodo-cristo",
+    {
+     "id": "jeronimo-jr16-14-15-novo-exodo-cristo",
+     "texto": "Aqui se prediz claramente a futura restauração do povo de Israel e a misericórdia depois do cativeiro, que se cumpriu em parte, ao pé da letra, sob Zorobabel, o sumo sacerdote Jesus e Esdras, e que, no sentido espiritual, se descreve como coisa a cumprir-se de modo mais verdadeiro e perfeito em Cristo. [...] Virá, diz, o tempo em que já não se dirá que o povo foi trazido do Egito por Moisés e Aarão, mas que foi trazido da terra do norte, quando Ciro, rei dos persas, soltou os cativos. «E de todas as terras», diz: o que de modo nenhum se cumprirá no tempo de Ciro, mas no fim último, como diz o Apóstolo: «Depois que tiver entrado a plenitude das nações, então todo Israel será salvo»."
+    },
     "tomas-jr16-14-15-juramento-novo-maior-que-o-do-egito"
    ]
   },
@@ -79,9 +84,15 @@
     16
    ],
    "itens": [
-    "cirilo-alex-jr16-16-pescadores-e-guias",
+    {
+     "id": "cirilo-alex-jr16-16-pescadores-e-guias",
+     "texto": "E assim disse ele em certo lugar por um dos santos profetas: «Eis que envio muitos pescadores, diz o Senhor, e eles os pescarão; e depois disso enviarei muitos caçadores, e eles os caçarão». E chama pescadores aos santos Apóstolos, e caçadores aos que, em cada época, governam as santas Igrejas e iniciam nos mistérios."
+    },
     "origenes-jr16-16-peixe-que-morre-e-vive",
-    "pascasio-jr16-16-pescadores-ate-o-fim",
+    {
+     "id": "pascasio-jr16-16-pescadores-ate-o-fim",
+     "texto": "Esses pescadores hão de trabalhar, desde o começo do Evangelho até o fim do mundo, nesta pesca da salvação dos homens; os primeiros deles foram aqueles a quem se disse: [...] «Vinde após mim, e farei de vós pescadores de homens»."
+    },
     "escriva-amigos-de-deus-259-pescadores"
    ]
   },
@@ -92,10 +103,18 @@
     16
    ],
    "itens": [
-    "basilio-jr16-16-cacador-da-palavra",
-    "ambrosio-jr16-16-cacador-da-graca",
-    "jeronimo-jr16-16-apostolos-depois-cacadores",
-    "lapide-jr16-16-cacadores-missionarios-xavier"
+    {
+     "id": "basilio-jr16-16-cacador-da-palavra",
+     "texto": "És um caçador enviado pelo Senhor, que disse: «Eis que envio muitos caçadores, e eles os caçarão em todo monte». Presta atenção com cuidado, para que a caça não te escape, a fim de apanhares, com a palavra da verdade, os que a maldade tornou selvagens e os levares àquele que salva."
+    },
+    {
+     "id": "ambrosio-jr16-16-cacador-da-graca",
+     "texto": "Deus te fez caçador, e não assaltante, ele que disse: «Eis que envio muitos caçadores»; caçadores não do crime, mas do perdão; caçadores não da culpa, certamente, mas da graça."
+    },
+    {
+     "id": "jeronimo-jr16-16-apostolos-depois-cacadores",
+     "texto": "Como tinha dito acima: «Eu os farei voltar para a terra que dei aos seus pais», mostra agora de que modo hão de ser reconduzidos: primeiro envia os Apóstolos, aos quais o Salvador disse: «Vinde após mim, e farei de vós pescadores de homens». [...] E depois os caçadores, que podemos entender como os homens da Igreja ou os anjos, os quais, chegado o tempo da consumação, caçam todos os santos nos montes das doutrinas elevadas, nas colinas das boas obras e nas fendas das rochas, que são os Apóstolos e os homens apostólicos."
+    }
    ]
   },
   {
@@ -119,7 +138,10 @@
    ],
    "itens": [
     "teodoreto-jr16-18-dobro-ainda-misericordia",
-    "origenes-jr16-18-dobro-primeiro-males-depois-bens",
+    {
+     "id": "origenes-jr16-18-dobro-primeiro-males-depois-bens",
+     "texto": "Havia promessas, e depois das promessas ele diz: «E primeiro retribuirei em dobro as suas iniquidades». O «primeiro» foi acrescentado por necessidade: primeiro se retribui o que se deve à injustiça, depois o que se deve à justiça, pois Deus não retribui na ordem inversa."
+    },
     "tomas-jr16-18-paga-em-dobro-antes-da-consolacao"
    ]
   }
@@ -132,32 +154,32 @@
     19
    ],
    "itens": [
-    "agostinho-jr16-19-cidade-de-deus-vocacao",
+    {
+     "id": "agostinho-jr16-19-cidade-de-deus-vocacao",
+     "texto": "Sobre a vocação das nações, que estava por vir (e agora a vemos cumprida), assim falou ele: «Senhor, meu Deus e meu refúgio no dia da desgraça, a ti virão as nações desde os confins da terra e dirão: De fato, os nossos pais adoraram imagens mentirosas, e não há nelas proveito»."
+    },
     "agostinho-jr16-19-idolos-quebrados-hoje",
     "origenes-jr16-19-nacoes-dos-confins-os-ultimos",
-    "tomas-jr16-19-nacoes-confessam-mentira-dos-idolos"
+    {
+     "id": "tomas-jr16-19-nacoes-confessam-mentira-dos-idolos",
+     "texto": "Em segundo lugar, põe-se a conversão dos povos: «a ti virão as nações». Is 42: «Cantai ao Senhor um cântico novo, o seu louvor desde os confins da terra». A vergonha do pecado: «na verdade, mentira», isto é, o ídolo, que finge ter a divindade e o poder de socorrer."
+    }
    ]
   },
   {
    "id": "heranca-mentira",
-   "titulo": "«Os nossos pais só herdaram mentira»: o erro que se aprende em casa",
+   "titulo": "«Os nossos pais só herdaram mentira»: os deuses que o homem fabrica",
    "versiculos": [
-    19
-   ],
-   "itens": [
-    "agostinho-jr16-19-sl64-leite-dos-pais",
-    "agostinho-jr16-19-sl136-nascidos-na-babilonia"
-   ]
-  },
-  {
-   "id": "fazer-deuses",
-   "titulo": "«Pode um homem fazer para si deuses?»",
-   "versiculos": [
+    19,
     20
    ],
    "itens": [
-    "origenes-jr16-20-deuses-fabricados-pelas-ideias",
-    "agostinho-jr16-20-profetas-exultam"
+    {
+     "id": "agostinho-jr16-19-sl64-leite-dos-pais",
+     "texto": "Todo homem, onde quer que nasça, aprende a língua dessa terra, região ou cidade; impregna-se dos seus costumes e do seu modo de viver. Que faria um menino nascido entre pagãos para não adorar uma pedra, quando os pais lhe incutiram esse culto? Dali ouviu as primeiras palavras; sugou esse erro com o leite; e, como os que falavam eram adultos e o menino que aprendia a falar era uma criança, como podia o pequeno senão seguir a autoridade dos mais velhos [...]? Por isso as nações depois convertidas a Cristo, lembrando as impiedades dos pais e dizendo já o que disse o próprio profeta Jeremias: «De fato, os nossos pais adoraram a mentira, a vaidade que não lhes foi de proveito»; quando dizem isso, renunciam às opiniões e aos sacrilégios dos seus pais injustos."
+    },
+    "agostinho-jr16-19-sl136-nascidos-na-babilonia",
+    "origenes-jr16-20-deuses-fabricados-pelas-ideias"
    ]
   },
   {
@@ -167,8 +189,14 @@
     21
    ],
    "itens": [
-    "jeronimo-jr16-21-mao-manifestada-cruz",
-    "lapide-jr16-21-minha-mao-conversao-das-nacoes"
+    {
+     "id": "jeronimo-jr16-21-mao-manifestada-cruz",
+     "texto": "A mão de Deus, por meio da qual fez todas as coisas, e o seu poder, do qual disse o Apóstolo: «Cristo, poder de Deus e sabedoria de Deus», mostra-se às nações, cumprida a paixão do Filho. E disse muito bem: «Eu lhes mostrarei desta vez»; mostrarei claramente, e não como antes, em sombra, em figura e no anúncio das coisas futuras, para que, depois de o conhecerem, saibam o meu nome e ouçam do Filho: «Pai, manifestei o teu nome aos homens»."
+    },
+    {
+     "id": "lapide-jr16-21-minha-mao-conversao-das-nacoes",
+     "texto": "«Eu lhes mostrarei a minha mão», isto é, o meu poder, na sua conversão tão admirável e eficaz, em tantos milagres, graças, virtudes e dons do Espírito Santo."
+    }
    ]
   }
  ]
