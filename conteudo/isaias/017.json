@@ -1,0 +1,36 @@
+{
+ "livro": "isaias",
+ "cap": 17,
+ "estado": "em preparo",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Oráculo contra Damasco e Israel", "de": 1},
+  {"id": "2", "titulo": "Contra os cultos estrangeiros", "de": 7},
+  {"id": "3", "titulo": "O tumulto dos povos", "de": 12}
+ ],
+ "texto": [
+  {"s": "Oráculo contra Damasco e Israel"},
+  {"v": 1, "l": ["Oráculo contra Damasco.", "Eis que Damasco deixará de ser uma cidade", "e será um monte de ruínas."]},
+  {"v": 2, "l": ["As cidades de Aroer ficarão abandonadas,", "entregues aos rebanhos;", "eles repousarão ali, e ninguém os espantará."]},
+  {"v": 3, "l": ["Efraim perderá a sua fortaleza,", "e Damasco, o seu reino;", "o resto da Síria será", "como a glória dos filhos de Israel,", "oráculo do Senhor dos exércitos."]},
+  {"v": 4, "l": ["Naquele dia, a glória de Jacó diminuirá,", "e a gordura do seu corpo emagrecerá;"], "np": 1},
+  {"v": 5, "l": ["será como quando o ceifeiro junta o trigo", "e o seu braço colhe as espigas,", "como quando se respigam as espigas", "no vale de Refaim."]},
+  {"v": 6, "l": ["Ficarão nele apenas alguns restos,", "como quando se sacode a oliveira:", "duas ou três azeitonas no alto da copa,", "quatro ou cinco nos ramos da árvore frutífera,", "oráculo do Senhor, Deus de Israel."]},
+  {"s": "Contra os cultos estrangeiros"},
+  {"v": 7, "l": ["Naquele dia, o homem olhará para o seu Criador,", "e os seus olhos se voltarão para o Santo de Israel;"]},
+  {"v": 8, "l": ["não olhará mais para os altares,", "obra das suas mãos,", "nem para o que os seus dedos fizeram,", "os postes sagrados e os altares de incenso."]},
+  {"v": 9, "l": ["Naquele dia, as suas cidades fortificadas", "serão como os bosques e os cumes abandonados,", "que foram deixados diante dos filhos de Israel;", "e haverá desolação."], "np": 1},
+  {"v": 10, "l": ["Pois esqueceste o Deus da tua salvação", "e não te lembraste da rocha do teu refúgio;", "por isso plantas jardins agradáveis", "e semeias mudas estrangeiras."]},
+  {"v": 11, "l": ["No dia em que os plantas, os cercas,", "e de manhã fazes florescer a tua semente;", "mas a colheita desaparece no dia da doença", "e da dor incurável."]},
+  {"s": "O tumulto dos povos"},
+  {"v": 12, "l": ["Ai! Tumulto de povos numerosos,", "que rugem como o rugido do mar;", "estrondo de nações,", "que estrondeiam como o estrondo de águas poderosas!"]},
+  {"v": 13, "l": ["As nações estrondeiam como o estrondo de muitas águas,", "mas ele as ameaça, e fogem para longe,", "levadas como a palha dos montes pelo vento", "e como o turbilhão de pó diante da tempestade."]},
+  {"v": 14, "l": ["Ao entardecer, eis o terror;", "antes do amanhecer, já não existe.", "Esta é a sorte dos que nos saqueiam,", "a parte dos que nos pilham."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 3, "apos": "Damasco", "texto": "Damasco, capital da Síria, e Efraim, o reino de Israel, no norte, tinham-se aliado contra Judá.", "origem": "nova"},
+  {"id": "n02", "v": 8, "apos": "sagrados", "texto": "Postes sagrados: símbolos da deusa cananeia Aserá.", "origem": "projeto antigo"},
+  {"id": "n03", "v": 10, "apos": "agradáveis", "texto": "Talvez os jardins plantados em honra de um deus da vegetação, que brotavam em poucos dias e logo murchavam.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}

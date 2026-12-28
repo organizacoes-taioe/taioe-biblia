@@ -1,0 +1,23 @@
+{
+ "livro": "isaias",
+ "cap": 18,
+ "estado": "em preparo",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Oráculo contra a Etiópia", "de": 1}
+ ],
+ "texto": [
+  {"s": "Oráculo contra a Etiópia"},
+  {"v": 1, "l": ["Ai da terra do zumbido de asas,", "que está além dos rios da Etiópia,"]},
+  {"v": 2, "l": ["que envia mensageiros pelo mar,", "em barcos de papiro sobre as águas!", "Ide, mensageiros velozes,", "a uma nação de gente alta e de pele lisa,", "a um povo temido por perto e por longe,", "nação poderosa e dominadora,", "cuja terra os rios dividem."]},
+  {"v": 3, "l": ["Vós todos, habitantes do mundo,", "moradores da terra,", "quando se erguer um estandarte nos montes, olhai;", "quando soar a trombeta, escutai!"], "np": 1},
+  {"v": 4, "l": ["Pois assim me disse o Senhor:", "Ficarei tranquilo e observarei do meu lugar,", "como o calor ardente à luz do dia,", "como a nuvem de orvalho no calor da colheita."], "np": 1},
+  {"v": 5, "l": ["Pois, antes da vindima,", "quando a floração tiver acabado", "e a flor se tornar uva que amadurece,", "ele cortará os ramos com a podadeira", "e arrancará e lançará fora os sarmentos;"]},
+  {"v": 6, "l": ["serão deixados juntos às aves de rapina dos montes", "e aos animais da terra;", "as aves de rapina passarão ali o verão,", "e todos os animais da terra, o inverno."]},
+  {"v": 7, "t": "Naquele tempo serão trazidas ofertas ao Senhor dos exércitos, da parte de um povo de gente alta e de pele lisa, de um povo temido por perto e por longe, de uma nação poderosa e dominadora, cuja terra os rios dividem, ao lugar do nome do Senhor dos exércitos, o monte Sião.", "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Etiópia", "texto": "O reino de Cuche, no alto Nilo, que no fim do século VIII antes de Cristo dominava também o Egito.", "origem": "projeto antigo"}
+ ],
+ "comentarios": {}
+}

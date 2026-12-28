@@ -1,0 +1,33 @@
+{
+ "livro": "isaias",
+ "cap": 16,
+ "estado": "em preparo",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "O refúgio e o trono de Davi", "de": 1},
+  {"id": "2", "titulo": "O orgulho e o pranto de Moab", "de": 6}
+ ],
+ "texto": [
+  {"s": "O refúgio e o trono de Davi"},
+  {"v": 1, "l": ["Enviai o cordeiro do soberano da terra,", "de Sela, pelo deserto,", "ao monte da filha de Sião."]},
+  {"v": 2, "l": ["Como aves que fogem,", "como filhotes espantados do ninho,", "assim são as filhas de Moab", "nos vaus do Arnon."]},
+  {"v": 3, "l": ["Dá conselho, faze justiça;", "estende a tua sombra como a noite,", "em pleno meio-dia;", "esconde os dispersos,", "não denuncies o fugitivo."], "np": 1},
+  {"v": 4, "l": ["Que os meus dispersos morem contigo;", "Moab, sê para eles um refúgio", "diante do devastador.", "Quando o opressor tiver acabado,", "quando a devastação tiver cessado,", "quando os que pisoteiam", "tiverem desaparecido da terra,"]},
+  {"v": 5, "l": ["um trono será firmado na misericórdia,", "e sobre ele se sentará com fidelidade,", "na tenda de Davi,", "um juiz que busca o direito", "e é pronto para a justiça."]},
+  {"s": "O orgulho e o pranto de Moab"},
+  {"v": 6, "l": ["Ouvimos falar do orgulho de Moab", "— é muito orgulhoso —,", "da sua altivez, da sua arrogância, da sua insolência", "e da vaidade das suas palavras."]},
+  {"v": 7, "l": ["Por isso Moab geme por Moab,", "todos gemem;", "pelos bolos de passas de Quir-Haréset", "suspiram, completamente abatidos."]},
+  {"v": 8, "l": ["Pois os campos de Hesbon murcharam,", "e a vinha de Sabama;", "os senhores das nações quebraram os seus ramos,", "que chegavam até Jazer", "e se perdiam no deserto;", "os seus brotos se estendiam", "e atravessavam o mar."], "np": 1},
+  {"v": 9, "l": ["Por isso choro, como chora Jazer,", "pela vinha de Sabama;", "eu te rego com as minhas lágrimas,", "Hesbon e Eleale,", "pois sobre as tuas frutas e a tua colheita", "caiu o grito de guerra."], "np": 1},
+  {"v": 10, "l": ["A alegria e o júbilo foram tirados dos pomares,", "e nas vinhas não se canta nem se grita de alegria;", "ninguém mais pisa o vinho nos lagares:", "fiz cessar o grito de alegria."]},
+  {"v": 11, "l": ["Por isso as minhas entranhas", "vibram como uma cítara por Moab,", "e o meu íntimo, por Quir-Hares."]},
+  {"v": 12, "l": ["E, quando Moab se apresentar", "e se cansar sobre o lugar alto,", "quando entrar no seu santuário para rezar,", "nada conseguirá."], "np": 1},
+  {"v": 13, "t": "Esta é a palavra que o Senhor pronunciou outrora sobre Moab.", "np": 1},
+  {"v": 14, "t": "Mas agora o Senhor diz: Dentro de três anos, contados como os anos de um assalariado, a glória de Moab será desprezada com toda a sua grande multidão, e o que restar será pouco, pequeno e sem força."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "terra", "texto": "O cordeiro é o tributo: Moab, terra de rebanhos, pagava em ovelhas o que devia aos reis de Israel. Sela era uma fortaleza de Edom.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 14, "apos": "assalariado", "texto": "Contados com exatidão, como o trabalhador conta o tempo do seu contrato.", "origem": "nova"}
+ ],
+ "comentarios": {}
+}

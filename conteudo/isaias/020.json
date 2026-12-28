@@ -1,0 +1,23 @@
+{
+ "livro": "isaias",
+ "cap": 20,
+ "estado": "em preparo",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "O profeta, sinal contra o Egito e a Etiópia", "de": 1}
+ ],
+ "texto": [
+  {"s": "O profeta, sinal contra o Egito e a Etiópia"},
+  {"v": 1, "t": "No ano em que o comandante em chefe, enviado por Sargão, rei da Assíria, chegou a Azoto, atacou-a e a tomou,"},
+  {"v": 2, "t": "naquele tempo o Senhor falou por meio de Isaías, filho de Amós, dizendo: Vai, tira o pano de saco da tua cintura e as sandálias dos teus pés. Ele assim fez, andando nu e descalço."},
+  {"v": 3, "t": "E o Senhor disse: Assim como o meu servo Isaías andou nu e descalço durante três anos, como sinal e presságio contra o Egito e contra a Etiópia,", "np": 1},
+  {"v": 4, "t": "assim o rei da Assíria levará os prisioneiros do Egito e os deportados da Etiópia, jovens e velhos, nus e descalços, com as nádegas descobertas, para vergonha do Egito."},
+  {"v": 5, "t": "Ficarão aterrados e envergonhados por causa da Etiópia, na qual esperavam, e do Egito, do qual se gloriavam."},
+  {"v": 6, "t": "E os habitantes deste litoral dirão naquele dia: Vede o que aconteceu àqueles em quem esperávamos, a quem recorremos em busca de socorro para nos livrarmos do rei da Assíria! E nós, como escaparemos?"}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "tomou", "texto": "Azoto, cidade dos filisteus, revoltou-se contra a Assíria contando com a ajuda do Egito, e foi tomada em 711 antes de Cristo.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 2, "apos": "nu", "texto": "Sem a roupa de cima, como os prisioneiros de guerra.", "origem": "projeto antigo"}
+ ],
+ "comentarios": {}
+}
