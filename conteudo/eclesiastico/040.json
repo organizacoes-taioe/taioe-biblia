@@ -1,0 +1,180 @@
+{
+ "livro": "eclesiastico",
+ "cap": 40,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "A miséria do homem", "de": 1},
+  {"id": "2", "titulo": "O que permanece", "de": 12},
+  {"id": "3", "titulo": "O que vale mais", "de": 18},
+  {"id": "4", "titulo": "Viver de esmolas", "de": 29}
+ ],
+ "texto": [
+  {"s": "A miséria do homem"},
+  {"v": 1, "l": ["Uma grande fadiga foi criada para todos os homens,", "e um jugo pesado oprime os filhos de Adão,", "desde o dia em que saem do ventre da mãe", "até o dia em que voltam à mãe de todos:"]},
+  {"v": 2, "l": ["as suas preocupações, os temores do coração,", "a inquietação da espera e o dia do fim."]},
+  {"v": 3, "l": ["Desde quem se senta num trono glorioso", "até o humilhado na terra e na cinza,"]},
+  {"v": 4, "l": ["desde quem veste púrpura e usa coroa", "até quem se cobre de linho grosseiro:", "furor, ciúme, inquietação, incerteza,", "medo da morte, ira persistente e discórdia."]},
+  {"v": 5, "l": ["E no tempo do repouso, no leito,", "o sono da noite perturba o seu pensamento."], "np": 1},
+  {"v": 6, "l": ["Descansa pouco, quase nada,", "e depois, nos sonhos, se fatiga como de dia,"]},
+  {"v": 7, "l": ["perturbado pelas visões do seu coração,", "como quem fugiu de uma batalha;", "no momento em que precisava dormir, acorda", "e se espanta por não haver motivo de medo."]},
+  {"v": 8, "l": ["Isso acontece a toda carne, do homem até o animal,", "e aos pecadores, sete vezes mais:"], "np": 1},
+  {"v": 9, "l": ["além disso, a morte, o sangue, a discórdia e a espada,", "as calamidades, a fome, a ruína e os flagelos."]},
+  {"v": 10, "l": ["Todas essas coisas foram criadas para os injustos,", "e por causa deles veio o dilúvio."]},
+  {"v": 11, "l": ["Tudo o que vem da terra à terra voltará,", "e tudo o que vem das águas voltará ao mar."], "np": 1},
+  {"s": "O que permanece"},
+  {"v": 12, "l": ["Todo suborno e toda injustiça serão apagados,", "mas a fidelidade permanecerá para sempre."]},
+  {"v": 13, "l": ["Os bens dos injustos secarão como uma torrente", "e passarão como o grande trovão na chuva."]},
+  {"v": 14, "l": ["O generoso, ao abrir as mãos, se alegrará,", "mas os transgressores acabarão por perecer."], "np": 1},
+  {"v": 15, "l": ["Os descendentes dos ímpios não multiplicarão os ramos:", "são raízes impuras sobre o cume de um rochedo."]},
+  {"v": 16, "l": ["Como o junco junto a toda água e à beira do rio,", "serão arrancados antes de qualquer erva."]},
+  {"v": 17, "l": ["A bondade é como um jardim cheio de bênçãos,", "e a esmola permanece para sempre."], "np": 1},
+  {"s": "O que vale mais"},
+  {"v": 18, "l": ["A vida de quem se basta a si mesmo e do trabalhador é doce,", "mas acima dos dois está quem encontra um tesouro."]},
+  {"v": 19, "l": ["Os filhos e a fundação de uma cidade perpetuam o nome,", "mas acima disso vale uma mulher irrepreensível."]},
+  {"v": 20, "l": ["O vinho e a música alegram o coração,", "mas acima dos dois está o amor à sabedoria."], "np": 1},
+  {"v": 21, "l": ["A flauta e a harpa fazem uma melodia suave,", "mas acima das duas está uma língua amável."]},
+  {"v": 22, "l": ["O olho deseja a graça e a beleza,", "mas acima delas, os campos verdes."], "np": 1},
+  {"v": 23, "l": ["O amigo e o companheiro se encontram no momento oportuno,", "mas acima dos dois, a mulher unida ao marido."]},
+  {"v": 24, "l": ["Os irmãos e o socorro valem no tempo da tribulação,", "mas acima dos dois a esmola livra."], "np": 1},
+  {"v": 25, "l": ["O ouro e a prata dão firmeza ao pé,", "mas acima dos dois é estimado um bom conselho."]},
+  {"v": 26, "l": ["A riqueza e a força elevam o coração,", "mas acima delas está o temor do Senhor."], "np": 1},
+  {"v": 27, "l": ["Com o temor do Senhor nada falta,", "e com ele não é preciso buscar outro socorro."]},
+  {"v": 28, "l": ["O temor do Senhor é como um jardim de bênção,", "e a sua proteção está acima de toda glória."]},
+  {"s": "Viver de esmolas"},
+  {"v": 29, "l": ["Filho, durante a tua vida não vivas de esmolas;", "é melhor morrer do que mendigar."]},
+  {"v": 30, "l": ["O homem que vive de olho na mesa dos outros", "leva uma vida que não se pode chamar vida.", "Ele contamina a alma com alimentos alheios;"]},
+  {"v": 31, "l": ["mas o homem disciplinado e instruído se guardará disso."]},
+  {"v": 32, "l": ["Na boca do desavergonhado a mendicância parece doce,", "mas no seu ventre arderá um fogo."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "todos", "texto": "A mãe de todos é a terra.", "origem": "projeto antigo"},
+  {"id": "n02", "v": 29, "apos": "esmolas", "texto": "Nota do tradutor: o autor fala da humilhação de depender da mesa alheia; ao pobre ele manda socorrer (4,1-10).", "origem": "projeto antigo, revista: mais curta"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "jugo",
+     "titulo": "«Um jugo pesado oprime os filhos de Adão»: as penas da vida mortal",
+     "versiculos": [1],
+     "itens": [
+      {"id": "agostinho-enchiridion-66-eclo-40-1-batizados-sofrem", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Enquirídio a Lourenço (De fide, spe et caritate)", "passagem": "Cap. 66 (PL 40, col. 263)", "texto": "Nesta vida, porém, vale a tal ponto o que está escrito: «Um jugo pesado sobre os filhos de Adão, desde o dia em que saem do ventre da mãe até o dia da sepultura na mãe de todos», que vemos até as crianças, depois do banho da regeneração, atormentadas pela aflição de diversos males: para que entendamos que tudo o que se faz pelos sacramentos da salvação diz respeito mais à esperança dos bens futuros do que à conservação ou à posse dos presentes.", "link": "https://mlat.uzh.ch/browser/cps_2.AugHip.DeFiSpE", "original": "In hac autem vita usque adeo valet quod scriptum est, Grave jugum super filios Adam, a die exitus de ventre matris eorum usque in diem sepulturae in matrem omnium; ut etiam parvulos videamus post lavacrum regenerationis diversorum malorum afflictione cruciari: ut intelligamus, totum quod salutaribus agitur Sacramentis, magis ad spem venturorum bonorum, quam ad retentionem vel adeptionem praesentium pertinere."},
+      {"id": "agostinho-civ-21-14-eclo-40-1-a-vida-toda-pena", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "A Cidade de Deus (De civitate Dei)", "passagem": "Livro XXI, cap. 14 (PL 41, col. 728)", "texto": "Se bem que a própria vida dos mortais é toda ela uma pena, porque é toda uma provação, como ressoam as Sagradas Letras, onde está escrito: «Não é uma provação a vida do homem sobre a terra?» […] Quem não se horrorizaria, e não escolheria morrer, se lhe propusessem ter de sofrer a morte ou voltar à infância? A infância, que começa a ver esta luz não rindo, mas chorando, de certo modo profetiza, sem o saber, em que males entrou.", "link": "https://mlat.uzh.ch/browser/cps_2.AugHip.DeCiDe", "original": "quanquam vita ipsa mortalium tota poena sit, quia tota tentatio est, sicut sacrae Litterae personant, ubi scriptum est, Numquid non tentatio est vita humana super terram? [...] Quis autem non exhorreat, et mori eligat, si ei proponatur, aut mors perpetienda, aut rursus infantia? Quae quidem quod non a risu, sed a fletu orditur hanc lucem, quid malorum ingressa sit, nesciens prophetat quodammodo."},
+      {"id": "bernardo-septuagesima-2-eclo-40-1-viver-e-trabalho", "autor": "São Bernardo de Claraval", "sobre": "abade cisterciense (1090–1153), Doutor da Igreja", "obra": "Sermão 2 na Septuagésima", "passagem": "n. 2 (PL 183, col. 167)", "texto": "Há, com efeito, um jugo pesado sobre os filhos de Adão; no princípio não pesava sobre Adão, mas agora pesa sobre os seus filhos. O que não é pesado para os infelizes, para quem até viver é trabalho? Para quem (coisa que poucos parecem notar, e ninguém sente a fundo) o próprio uso dos sentidos se revela um ônus, a ponto de não se poder sustentar se não nos refizermos com o descanso, que vem alternar com ele?", "link": "https://mlat.uzh.ch/browser/cps_2.BerCla.InSep", "original": "Grave siquidem jugum super filios Adam; non autem in principio super Adam, sed nunc jam super filios ejus. Quid non grave miseris, quibus et vivere labor est? quibus et (quod pauci videntur advertere, sentire penitus nemo) ipse quoque sensualitatis usus invenitur oneri, adeo ut nequeat sustineri, nisi alterna requie foveamur?"},
+      {"id": "gregorio-moralia-8-eclo-40-1-peso-de-si-mesmo", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Comentário moral ao livro de Jó (Moralia in Iob)", "passagem": "Livro VIII, 32, 55 (PL 75, col. 835)", "texto": "O homem, quando, deixando a Deus, julgou que bastava a si mesmo, não encontrou em si senão o tumulto da perturbação. Jó, oprimido por isso, pede a misericórdia de Deus. Por isso se diz bem: «Puseste-me contrário a ti, e tornei-me pesado a mim mesmo», porque o homem, expulso, enquanto suporta da carne os incômodos e da mente as inquietações, carrega sem dúvida em si mesmo um peso grave. De todos os lados o apertam os desfalecimentos, de todos os lados o acossam as fraquezas, de modo que ele, que, deixando a Deus, julgou bastar a si mesmo para o seu descanso, não encontrava em si senão o tumulto da perturbação, procurava fugir de si, uma vez encontrado, mas, desprezado o Criador, não tinha para onde fugir de si. Um sábio, contemplando bem o peso dessa fraqueza, disse: «Um jugo pesado sobre os filhos de Adão, desde o dia em que saem do ventre da mãe até o dia da sepultura na mãe de todos.»", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.Morali", "original": "Homo dum relicto Deo, se sibi sufficere credidit, nihil in se nisi tumultum perturbationis invenit. Hoc pressus Job misericordiam Dei postulat. --Bene ergo dicitur: Posuisti me contrarium tibi, et factus sum mihimetipsi gravis, quia dum repulsus homo, et a carne molestias, et a mente quaestiones tolerat, grave nimirum pondus semetipsum portat. Undique languoribus premitur, undique infirmitatibus urgetur, ut qui, relicto Deo, se sibi ad requiem sufficere credidit, nihil in se nisi tumultum perturbationis inveniret, inventumque se fugere quaereret, sed, auctore contempto, quo se fugeret non haberet. Cujus infirmitatis pondera bene quidam sapiens contemplatus, ait: Grave jugum super filios Adam, a die exitus de ventre matris eorum usque ad diem sepulturae in matrem omnium."}
+     ]
+    },
+    {
+     "id": "jugo-de-cristo",
+     "titulo": "O jugo de Adão e o jugo suave de Cristo",
+     "versiculos": [1],
+     "itens": [
+      {"id": "fulgencio-praedestinatione-3-eclo-40-1-adao-sem-jugo", "autor": "São Fulgêncio de Ruspe", "sobre": "bispo de Ruspe (467–533)", "obra": "Da verdade da predestinação e da graça de Deus (De veritate praedestinationis)", "passagem": "Livro III, cap. 17 (PL 65, col. 665)", "texto": "Adão, antes do pecado, não teve sobre si o jugo pesado que está sobre os seus filhos desde o dia em que saem do ventre da mãe até o dia da sepultura na mãe de todos. Em Adão, antes do pecado, a carne não tinha nenhuma concupiscência que se opusesse ao espírito.", "link": "https://mlat.uzh.ch/browser/cps_2.FulRus.DeVePr", "original": "Adam ante peccatum non habuit super se grave jugum, quod est super filios ejus a die exitus de ventre matris eorum, usque in diem sepulturae in matrem omnium. In Adam ante peccatum nullam habuit caro concupiscentiam, quae spiritui repugnaret."},
+      {"id": "godofredo-colloquio-eclo-40-1-jugo-pesado-e-suave", "autor": "Godofredo de Claraval", "sobre": "monge cisterciense (c. 1115–depois de 1188), secretário de São Bernardo e depois abade de Claraval; não canonizado", "obra": "Colóquio de Simão com Jesus, tirado dos sermões de São Bernardo", "passagem": "Cap. III (PL 184, col. 439)", "texto": "Pois sem jugo, por agora, não podes estar, tu que és homem, nascido para o trabalho. Mas o jugo é pesado sobre todos os filhos de Adão, isto é, sobre os que o seguem. Porque sobre os que seguem a Cristo ele é leve e suave.", "link": "https://mlat.uzh.ch/browser/cps_2.GauCla.DeCoSiC", "original": "Nam sine jugo interim esse non potes, homo nimirum, qui natus es ad laborem. Sed grave jugum super omnes filios Adam, utique qui sequuntur eum. Nam super eos qui Christum sequuntur, leve est et suave."},
+      {"id": "ivo-sermao-eclo-40-1-jugo-do-exilio", "autor": "Santo Ivo de Chartres", "sobre": "bispo de Chartres (c. 1040–1115), canonista", "obra": "Sermões", "passagem": "Sermão sobre o cativeiro da Babilônia e a pátria do alto (PL 162, col. 578)", "texto": "«Um jugo pesado sobre os filhos de Adão, desde o dia em que saem do ventre da mãe até o dia em que voltam à mãe de todos.» […] Nós, pois, detidos nesta servidão, estamos como sentados junto aos rios da Babilônia, enquanto não mergulhamos a mente nas concupiscências passageiras deste mundo; e contudo choramos, porque somos infelizes, e com o desejo frequente da visão do alto e eterna suspiramos.", "link": "https://mlat.uzh.ch/browser/cps_2.IvoCar.Sermon32", "original": "Grave jugum super filios Adam, a die exitus a ventre matris eorum, usque in diem reversionis in matrem omnium. [...] Nos ergo in hac servitute detenti, quasi super flumina Babylonis sedemus, dum transitoriis hujus mundi concupiscentiis mentem non immergimus, et tamen flemus, quia miseri sumus, et frequenti desiderio visionis supernae et aeternae suspiramus."}
+     ]
+    },
+    {
+     "id": "do-ventre-ao-fim",
+     "titulo": "O choro do recém-nascido: nascer para o trabalho e a dor",
+     "versiculos": [1],
+     "itens": [
+      {"id": "hildeberto-sermao-eclo-40-1-choro-do-recem-nascido", "autor": "Hildeberto de Lavardin", "sobre": "bispo de Le Mans e arcebispo de Tours (c. 1056–1133), poeta e pregador", "obra": "Sermões", "passagem": "Sermão sobre os laços do mundo (PL 171, col. 469)", "texto": "Quando nasce um menino, o que faz? Chora. E por que chora? Porque confessa ter nascido para a miséria; pois os filhos de Adão nascem para a dor e para o trabalho, conforme está escrito: «Um jugo pesado sobre os filhos de Adão, desde o dia em que saem do ventre da mãe até o dia da sepultura deles na mãe de todos.»", "link": "https://mlat.uzh.ch/browser/cps_2.HilCen.Sermon36", "original": "Cum nascitur puer, quid facit? Plorat. Et quare plorat? Quia confitetur se in miseriam natum esse; nascuntur enim filii Adam ad dolorem et ad laborem, juxta quod scriptum est: « Jugum grave supra filios Adam a die exitus de ventre matris eorum, usque in diem sepulturae eorum in matrem omnium."},
+      {"id": "inocencio-contemptu-eclo-40-1-labor-de-todos", "autor": "Inocêncio III", "sobre": "papa (c. 1160–1216, papa desde 1198)", "obra": "Do desprezo do mundo (De contemptu mundi)", "passagem": "Livro I, cap. 12 (PL 217, col. 707)", "texto": "«Todos os seus dias estão cheios de trabalhos e tribulações, e nem de noite a sua mente descansa.» E o que é isso senão vaidade? […] Um só, porém, é o fim de todos, e o mesmo o resultado: trabalho e aflição de espírito. «Uma grande ocupação foi criada para todos os homens, e um jugo pesado sobre os filhos de Adão, desde o dia em que saem do ventre da mãe até o dia da sepultura na mãe de todos.»", "link": "https://mlat.uzh.ch/browser/cps_2.InnIii.DeCoMu3", "original": "Cuncti dies ejus laboribus et aerumnis pleni sunt, nec per noctem requiescit mens ejus. Et quid hoc est nisi vanitas? [...] Unus est tamen omnium finis, et idem effectus, labor et afflictio spiritus. « Occupatio magna creata est omnibus hominibus, et jugum grave super filios Adam, a die exitus de ventre matris eorum, usque in diem sepulturae in matrem omnium"}
+     ]
+    },
+    {
+     "id": "do-trono-a-cinza",
+     "titulo": "Do trono à cinza: os mesmos temores e o mesmo sono inquieto",
+     "versiculos": [2, 3, 4, 5, 6, 7],
+     "itens": [
+      {"id": "rabano-eclo-40-2-temores-e-dia-do-juizo", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentário ao Eclesiástico (Commentariorum in Ecclesiasticum)", "passagem": "Livro IX (PL 109, col. 1050 (OCR, colunas aproximadas))", "texto": "Enumera os males que os mortais sofrem por causa dos seus pecados, isto é, várias inquietações da mente e temores do coração, invenções de diversas ações, com que se afligem nos dias da espera (porque esperam a morte), e por fim, no dia do termo, recebem a sentença certa do juiz segundo os seus méritos.", "link": "https://archive.org/details/patrologiaecursu0109mign", "original": "enumerare quae mortales mala propter peccata sua sustineant, hoc est, sollicitudines varias mentis, et timores cordis, adinventiones diversae operationis, quibus in diebus exspectationis (quia mortem exspectant) affligantur, et ad ultimum in die definitionis sententiam certam judicis pro meritis suis"},
+      {"id": "bossuet-notas-eclo-40-3-4-todos-por-igual", "autor": "Jacques-Bénigne Bossuet", "sobre": "bispo de Meaux (1627–1704), pregador e escritor; não canonizado", "obra": "Notas ao Eclesiástico", "passagem": "Sobre Eclo 40,3-4 (Veneza, 1732)", "texto": "Pesa igualmente sobre todos: os mais altos, os mais baixos, os do meio, os homens de qualquer condição.", "link": "https://archive.org/details/bub_gb_nboTmYFdmqkC", "original": "aeque omnes premat: summos : infimos : medios : cujuscumque status homines;"},
+      {"id": "bossuet-notas-eclo-40-7-desperta-sem-motivo", "autor": "Jacques-Bénigne Bossuet", "sobre": "bispo de Meaux (1627–1704), pregador e escritor; não canonizado", "obra": "Notas ao Eclesiástico", "passagem": "Sobre Eclo 40,7 (Veneza, 1732)", "texto": "Mal se sente a salvo do inimigo, quando tudo está em segurança; e, ao despertar, espanta-se de ter sido tão agitado sem nenhum motivo de temor.", "link": "https://archive.org/details/bub_gb_nboTmYFdmqkC", "original": "vix ab hoste securus : cum omnia in tuto sint, miraturque experrectus tantopere exagitatum se nulla timendi causa"}
+     ]
+    },
+    {
+     "id": "flagelos",
+     "titulo": "Os flagelos e a morte, pena do pecado",
+     "versiculos": [8, 9, 10],
+     "itens": [
+      {"id": "floro-contra-escoto-eclo-40-9-10-penas-da-justica", "autor": "Floro de Lião", "sobre": "diácono e mestre da escola da catedral de Lião (†c. 860), autor de uma *Exposição da Missa*", "obra": "Livro contra João Escoto (Liber adversus Joannem Scotum)", "passagem": "Sobre a morte como pena do pecado (PL 119, col. 122)", "texto": "E de novo a mesma Escritura diz: «A morte, o sangue, a discórdia e a espada, a fome que sobrevém, a ruína e os flagelos: tudo isto foi criado para os injustos, e por causa deles veio o dilúvio.» […] Portanto, assim como a morte, que é certamente pena do pecado, assim também toda a miséria de trabalhos, tribulações e calamidades que se seguiram ao homem depois do pecado, porque foram e são infligidas por disposição e juízo divino, com razão a Escritura diz que vêm de Deus.", "link": "https://mlat.uzh.ch/browser/cps_2.FloLug.LiAdJoS", "original": "Et iterum eadem Scriptura dicit: Mors, sanguis, contentio, et rhomphaea, superveniens fames, contritio, et verbera: super iniquos creata sunt haec omnia, et propter illos factus est cataclysmus. [...] Sicut ergo mors, quae est utique poena peccati, ita etiam omnis miseria laborum, tribulationum et calamitatum, quae consecuta sunt hominem post peccatum, quia divina dispositione et judicio et illata sunt et inferuntur, recte Scriptura dicit esse a Deo,"}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "bens-injustos",
+     "titulo": "«Os bens dos injustos secarão como uma torrente»",
+     "versiculos": [13],
+     "itens": [
+      {"id": "inocencio-contemptu-eclo-40-13-o-mal-ajuntado-se-dispersa", "autor": "Inocêncio III", "sobre": "papa (c. 1160–1216, papa desde 1198)", "obra": "Do desprezo do mundo (De contemptu mundi)", "passagem": "Livro II, cap. 13 (PL 217, col. 722)", "texto": "Mas «os bens dos injustos secarão como um rio», porque quem mal ajunta depressa dispersa. Justo juízo: que o que provém do mal chegue ao mal, e não alcance o bem aquilo que não procede do bem.", "link": "https://mlat.uzh.ch/browser/cps_2.InnIii.DeCoMu3", "original": "Porro « substantiae injustorum sicut fluvius siccabuntur Eccli. XL, » quia qui male congregat, cito dispergit. Justum judicium, ut quae de malo proveniunt, ad malum perveniant: nec accedat ad bonum, quod non procedit ex bono."},
+      {"id": "lapide-ecclus-40-13-torrente-e-trovao", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao Eclesiástico (Commentaria in Ecclesiasticum)", "passagem": "Sobre Eclo 40,13 (Paris, Vivès, t. X)", "texto": "As riquezas dos injustos correm como uma torrente que cresce de repente; mas, assim como a torrente, logo que a chuva cessa, baixa e seca, assim também as riquezas dos injustos logo diminuem e desaparecem.", "link": "https://archive.org/details/commentariainscr10lapi_0", "original": "Opes iniquorum affluunt instar torrentis subito excrescentis; sed sicut torrens, mox ut cessat pluvia, detumescit et siccatur : sic pariter et opes iniquorum mox decrescunt et evanescunt."}
+     ]
+    },
+    {
+     "id": "raizes",
+     "titulo": "Raízes sobre o rochedo: a devoção sem perseverança",
+     "versiculos": [15, 16],
+     "itens": [
+      {"id": "rabano-eclo-40-15-16-raizes-sem-perseveranca", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentário ao Eclesiástico (Commentariorum in Ecclesiasticum)", "passagem": "Livro IX (PL 109, col. 1052 (OCR, colunas aproximadas))", "texto": "Portanto, num lugar pedregoso, isto é, na dureza do seu coração, onde não têm muita terra de boa devoção e perseverança em que possam produzir o fruto aceitável das boas obras, arrependidos por um tempo, mostram, no começo, alguma semelhança de virtudes, mas não têm a raiz firme da perseverança, porque «creem por um tempo e na hora da tentação recuam». Começam, com efeito, a germinar, como se estivessem plantados junto à água, mas, agitados pela tempestade da tentação e surgido o ardor da perseguição, secam de repente, e serão arrancados antes de qualquer erva.", "link": "https://archive.org/details/patrologiaecursu0109mign", "original": "In petroso ergo loco, hoc est, in duritia cordis sui, ubi multam terram bonae devotionis et perseverantiae non habent, quo possint bonorum operum acceptabilem ferre fructum, compuncti temporaliter aliquam similitudinem virtutum incipiendo ostendunt, sed radicem firmam perseverantiae non habent, quia ad tempus credunt, et in tempore tentationis recedunt (Luc. VIII). Inchoant enim germinare, quasi juxta aquam plantata sint, sed fluctuante tentationis tempestate, atque exorto persecutionis aestu, subito arescunt, atque ante omne fenum evellentur :"}
+     ]
+    }
+   ]
+  },
+  "3": {
+   "temas": [
+    {
+     "id": "sabedoria-e-lingua",
+     "titulo": "Acima do vinho e da música, o amor à sabedoria e a língua amável",
+     "versiculos": [20, 21],
+     "itens": [
+      {"id": "rabano-eclo-40-20-21-sabedoria-acima-do-vinho", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentário ao Eclesiástico (Commentariorum in Ecclesiasticum)", "passagem": "Livro IX (PL 109, col. 1053 (OCR, colunas aproximadas))", "texto": "O vinho e a arte da música, com os instrumentos, pela sonoridade da voz, naturalmente acariciam e movem o ânimo humano; mas o amor da sabedoria e a língua que ensina com suavidade confortam muito mais a inteligência do coração.", "link": "https://archive.org/details/patrologiaecursu0109mign", "original": "Vinum et ars musica cum instrumentis suis per vocis sonoritatem naturaliter demulcent et movent humanum animum; sed dilectio sapientiae, et lingua suaviter docens multo plus confortat cordis intellectum."},
+      {"id": "guerrico-anuais-eclo-40-21-a-lingua-suave", "autor": "Bem-aventurado Guerrico de Igny", "sobre": "monge cisterciense (c. 1080–1157), discípulo de São Bernardo, abade de Igny", "obra": "Sermões ao longo do ano", "passagem": "PL 185, col. 212", "texto": "Se a língua suave não tivesse a força de um canto, não estaria escrito: «A flauta e o saltério fazem uma melodia suave, mas acima das duas está a língua suave.» […] Ao contrário, porém, «não é belo o louvor na boca do pecador», que mora nos sepulcros. Pois aquele cuja vida irrita a Deus, a sua língua não agrada.", "link": "https://mlat.uzh.ch/browser/cps_2.GueIgn.SePeAn", "original": "Si enim lingua suavis vim carminis non haberet, scriptum non 1046 esset: Tibiae et psalterium faciunt suavem melodiam, et super utraque lingua suavis. [...] E contra vero, Non est speciosa laus in ore peccatoris, qui habitat in sepulcris. Cujus enim vita Deum exasperat, lingua non delectat,"}
+     ]
+    },
+    {
+     "id": "campos-e-esposa",
+     "titulo": "Os campos verdes e a mulher unida ao marido: os bens simples da vida",
+     "versiculos": [22, 23],
+     "itens": [
+      {"id": "lapide-ecclus-40-22-campos-verdes", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao Eclesiástico (Commentaria in Ecclesiasticum)", "passagem": "Sobre Eclo 40,22 (Paris, Vivès, t. X)", "texto": "Aquela graça das coisas e a formosura dos corpos muitas vezes é feita pela arte e disfarçada […] o verde das plantas, porém, é sincero e simples, pois lhes foi dado pela natureza.", "link": "https://archive.org/details/commentariainscr10lapi_0", "original": "illa rerum venustas, et corporum formositas saepe sit arte facta et fucata [...] viriditas autem plantarum sit sincera et simplex, utpote a natura illis indita."},
+      {"id": "lapide-ecclus-40-23-marido-e-mulher", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao Eclesiástico (Commentaria in Ecclesiasticum)", "passagem": "Sobre Eclo 40,23 (Paris, Vivès, t. X)", "texto": "Muito mais grata é a união contínua, perpétua e indissolúvel da esposa com o marido. Pois por ela não só no tempo da necessidade, mas em qualquer outro, um vai ao encontro do outro e o socorre, aconselha, consola, e assim como que carrega metade do jugo e do peso do outro.", "link": "https://archive.org/details/commentariainscr10lapi_0", "original": "longe gratior est uxoris cum viro continua, perpetua et indissolubilis unio. Per hanc enim non tantum tempore necessitatis, sed et quovis alia alter alteri occurrit et succurrit, consulit, solatur, adeoque quasi dimidium jugi et oneris alterius portat ;"}
+     ]
+    },
+    {
+     "id": "misericordia-livra",
+     "titulo": "«Acima dos dois a esmola livra»: a misericórdia da redenção",
+     "versiculos": [24],
+     "itens": [
+      {"id": "rabano-eclo-40-24-misericordia-que-liberta", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentário ao Eclesiástico (Commentariorum in Ecclesiasticum)", "passagem": "Livro IX (PL 109, col. 1054 (OCR, colunas aproximadas))", "texto": "O auxílio do irmão no tempo da tribulação é vencido pela misericórdia da libertação, pois é maior a misericórdia da nossa redenção, concedida pela graça do Senhor nosso Jesus Cristo, com a qual ele socorreu o gênero humano por sua paixão, do que todos os consolos dos pais, que, vendo a queda humana, puderam condoer-se, mas não conseguiram ajudar.", "link": "https://archive.org/details/patrologiaecursu0109mign", "original": "Fratris adjutorium in tempore tribulationis vincit misericordia liberationis, cum major sit misericordia redemptionis nostr: ner gratiam Domini nostri Jesu. Christi collata, qua humano generi per. passionem suam consuluit, quam tota solatia parentum, qui humanuün casum videntes condolere powerunt, sed adjuvare non provaluerunt."}
+     ]
+    },
+    {
+     "id": "temor",
+     "titulo": "O temor do Senhor, jardim de bênção em que nada falta",
+     "versiculos": [26, 27, 28],
+     "itens": [
+      {"id": "rabano-eclo-40-27-28-temor-jardim-que-cobre", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentário ao Eclesiástico (Commentariorum in Ecclesiasticum)", "passagem": "Livro IX (PL 109, col. 1055 (OCR, colunas aproximadas))", "texto": "Não há, pois, no temor do Senhor diminuição das virtudes, nem há nele que procurar socorro terreno, porque o temor do Senhor é como um paraíso de bênção para os que temem a Deus, e a glória celeste os cobre acima de toda pompa terrena.", "link": "https://archive.org/details/patrologiaecursu0109mign", "original": "Non est ergo in timore Domini minoratio virtutum, nec est in eo inquirere adjutorium terrenum, quia timor Domini sicut paradisus benedictionis est timentibus Deum, et super omnem pompam terrenam operit illos gloria coelestis."}
+     ]
+    }
+   ]
+  },
+  "4": {
+   "temas": [
+    {
+     "id": "mendigar",
+     "titulo": "«Não vivas de esmolas»: a indigência do preguiçoso e a dureza com o pobre",
+     "versiculos": [29],
+     "itens": [
+      {"id": "lapide-ecclus-40-29-nao-viver-de-esmolas", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao Eclesiástico (Commentaria in Ecclesiasticum)", "passagem": "Sobre Eclo 40,29 (Paris, Vivès, t. X)", "texto": "Filho, cuida de não te lançares, pelo ócio e pela preguiça, na extrema pobreza e na necessidade de mendigar sem parar; pois a indigência e a necessidade aqui entendidas não são quaisquer, mas as graves e contínuas, que obrigam o homem a viver de esmolas.", "link": "https://archive.org/details/commentariainscr10lapi_0", "original": "Fili, ne otio et desidia te in summam egestatem et necessitatem assidue mendicandi conjicias ; indigentia enim et egestas hic non quaelibet, sed gravis et continua, quae hominem cogat vivere mendicato, intelligitur"},
+      {"id": "crisostomo-hebreus-11-eclo-40-29-morrer-ou-mendigar", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Homilias sobre a Carta aos Hebreus", "passagem": "Homilia 11 (PG 63, col. 95)", "texto": "Alguém empresta e, vivendo na abundância, pede esmola? Por que motivo, dize-me? Que há de mais vergonhoso do que mendigar? «É melhor morrer do que mendigar». Até quando seremos cruéis? Como? Todos emprestam? Todos são impostores? Ninguém é pobre de verdade?", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/", "original": "∆ανείζει τις, καὶ ἐν ἀφθονίᾳ ὢν προσαιτεῖ; τίνος ἕνεκεν, εἰπέ μοι; τί δὲ ἀσχημονέστερον τοῦ ἐπαιτεῖν; κρεῖσσον ἀποθανεῖν, ἢ ἐπαιτεῖν. Μέχρι τίνος ἀπηνεῖς ἐσμεν; Τί οὖν; πάντες δανείζουσι; πάντες ἐπιθέται εἰσίν; οὐδεὶς πένης ὄντως;"}
+     ]
+    }
+   ]
+  }
+ }
+}
