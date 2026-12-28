@@ -1,0 +1,147 @@
+{
+ "livro": "eclesiastico",
+ "cap": 22,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "O preguiçoso e os filhos mal-educados", "de": 1},
+  {"id": "2", "titulo": "O insensato", "de": 7},
+  {"id": "3", "titulo": "A firmeza do coração", "de": 19},
+  {"id": "4", "titulo": "A amizade", "de": 24},
+  {"id": "5", "titulo": "Oração para não pecar com a língua", "de": 33}
+ ],
+ "texto": [
+  {"s": "O preguiçoso e os filhos mal-educados"},
+  {"v": 1, "l": ["O preguiçoso é comparado a uma pedra suja de lama,", "e todos assobiam diante da sua desonra;"]},
+  {"v": 2, "l": ["o preguiçoso é comparado ao esterco dos bois:", "quem o toca sacode as mãos."]},
+  {"v": 3, "l": ["O filho mal-educado é a vergonha do pai,", "e uma filha assim nasce para o seu prejuízo."], "np": 1},
+  {"v": 4, "l": ["A filha prudente é uma riqueza para o seu marido,", "mas a que envergonha é a desonra de quem a gerou."]},
+  {"v": 5, "l": ["A filha atrevida envergonha o pai e o marido,", "e será desprezada por ambos."]},
+  {"v": 6, "l": ["Um discurso fora de hora é como música num luto;", "mas a disciplina e a instrução são sabedoria em todo tempo."], "np": 1},
+  {"s": "O insensato"},
+  {"v": 7, "l": ["Quem ensina o insensato é como quem cola os cacos de um vaso;"]},
+  {"v": 8, "l": ["quem fala a quem não escuta", "é como quem desperta alguém de um sono profundo."]},
+  {"v": 9, "l": ["Conversa com quem dorme quem explica a sabedoria ao estulto;", "no fim da explicação ele pergunta: Que foi?"]},
+  {"v": 10, "l": ["Chora sobre o morto, pois lhe faltou a luz;", "chora sobre o insensato, pois lhe faltou o juízo."], "np": 1},
+  {"v": 11, "l": ["Chora pouco sobre o morto, pois ele descansa;"]},
+  {"v": 12, "l": ["mas a vida do insensato é pior que a morte."]},
+  {"v": 13, "l": ["O luto por um morto dura sete dias;", "pelo insensato e pelo ímpio, todos os dias da sua vida."]},
+  {"v": 14, "l": ["Não fales muito com o estulto,", "nem andes com o insensato."], "np": 1},
+  {"v": 15, "l": ["Guarda-te dele, para não teres aborrecimentos,", "e não te sujarás com os seus respingos."]},
+  {"v": 16, "l": ["Afasta-te dele, e encontrarás repouso,", "e não te cansarás com a sua insensatez."]},
+  {"v": 17, "l": ["Que há de mais pesado que o chumbo?", "E que outro nome se lhe pode dar senão insensato?"], "np": 1},
+  {"v": 18, "l": ["É mais fácil carregar areia, sal e uma barra de ferro", "do que o homem imprudente, insensato e ímpio."]},
+  {"s": "A firmeza do coração"},
+  {"v": 19, "l": ["Uma viga de madeira bem presa nos alicerces de um edifício", "não se solta;", "assim o coração firmado num pensamento refletido:", "nenhum medo o abalará."]},
+  {"v": 20, "l": ["O coração firmado num pensamento inteligente", "é como o reboco que enfeita uma parede lisa."]},
+  {"v": 21, "l": ["Como as estacas postas no alto e as pedras soltas", "não resistem diante do vento,"], "np": 1},
+  {"v": 22, "l": ["assim o coração medroso, com pensamentos de insensato,", "não resiste ao ímpeto do medo."]},
+  {"s": "A amizade"},
+  {"v": 24, "l": ["Quem fere o olho faz correr lágrimas,", "e quem fere o coração afasta a amizade."]},
+  {"v": 25, "l": ["Quem atira uma pedra nos pássaros os espanta;", "assim quem insulta o amigo desfaz a amizade."]},
+  {"v": 26, "l": ["Ainda que tenhas puxado a espada contra o amigo,", "não desesperes: há volta;", "se contra o amigo"], "np": 1},
+  {"v": 27, "l": ["abriste a boca com palavras tristes,", "não temas: há reconciliação,", "exceto no caso de insulto, de afronta, de orgulho,", "de revelação de segredos e de golpe traiçoeiro:", "nesses casos todo amigo fugirá."]},
+  {"v": 28, "l": ["Sê fiel ao amigo na sua pobreza,", "para que também participes da sua prosperidade;"], "np": 1},
+  {"v": 29, "l": ["permanece fiel a ele no tempo da sua tribulação,", "para que sejas também herdeiro com ele."]},
+  {"v": 30, "l": ["Antes do fogo sobem da fornalha o vapor e a fumaça;", "assim, antes do sangue vêm as maldições, os insultos e as ameaças."], "np": 1},
+  {"v": 31, "l": ["Não me envergonharei de proteger um amigo,", "não me esconderei da sua presença;", "e, se por causa dele me acontecerem males, os suportarei:"], "np": 1},
+  {"v": 32, "l": ["mas todo aquele que o souber se guardará dele."]},
+  {"s": "Oração para não pecar com a língua"},
+  {"v": 33, "l": ["Quem porá uma guarda na minha boca", "e um selo seguro nos meus lábios,", "para que eu não caia por causa deles", "e a minha língua não me perca?"]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 22, "apos": "medo", "texto": "O versículo 23 só existe na antiga versão latina e não entra na numeração de hoje.", "origem": "projeto antigo, revista: explica o salto na numeração"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "musica-no-luto",
+     "titulo": "«Música num luto»: a palavra fora de hora",
+     "versiculos": [6],
+     "itens": [
+      {"id": "jeronimo-ezequiel-prologo-22-6-luto-de-roma", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Ezequiel (Commentaria in Ezechielem)", "passagem": "Prólogo do Livro I (PL 25, col. 0016A)", "texto": "Depois que se apagou a luz mais brilhante de todas as terras, ou antes, foi cortada a cabeça do Império Romano e, para dizer com mais verdade, numa só cidade pereceu o mundo inteiro, emudeci e fui humilhado, calei até as coisas boas, e a minha dor se renovou; o meu coração ardeu dentro de mim, e na minha meditação acendeu-se um fogo. E julguei que não devia desprezar aquela sentença: «Um discurso fora de hora é como música num luto».", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Postquam vero clarissimum terrarum omnium lumen exstinctum est, immo Romani imperii truncatum caput: et, ut verius dicam, in una Urbe totus orbis interiit, obmutui et humiliatus sum, et silui a bonis, et dolor meus renovatus est: concaluit cor meum intra me, et in meditatione mea exarsit ignis: nec putavi illam sententiam negligendam: Musica in luctu importuna narratio"},
+      {"id": "cirilo-profetas-22-6-musica-no-luto", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário aos doze Profetas (Commentarius in XII prophetas)", "passagem": "Sobre Joel (PG 71)", "texto": "É verdade o que disse um dos nossos sábios: «Um discurso fora de hora é como música num luto». Quando, pois, a ira de Deus pende sobre nós, é preciso fazer luto, e não gostar de nos entregarmos a bebedeiras e prazeres.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/", "original": "καὶ γάρ ἐστιν ἀληθὲς ὅπερ ἔφη τις τῶν παρ' ἡμῖν σοφῶν \"Μουσικὰ ἐν πένθει, ἄκαιρος διήγησις.\" ἐπηρτημένης δὴ οὖν θείας ἡμῖν ὀργῆς, πενθεῖν ἀναγκαῖον, οὐχὶ δὴ πότοις τε καὶ τρυφαῖς ἐναβρύνεσθαι φιλεῖν."},
+      {"id": "bernardo-malaquias-22-6-cantar-chorando", "autor": "São Bernardo de Claraval", "sobre": "abade cisterciense (1090–1153), Doutor da Igreja", "obra": "Sermão nas exéquias de São Malaquias, na Vida de São Malaquias", "passagem": "Sobre a morte de São Malaquias, 72 (PL 182, col. 1115D)", "texto": "Chega a ilustre solenidade de Todos os Santos; mas, segundo a antiga sentença, «um discurso fora de hora é como música num luto». Estamos presentes e cantamos, mesmo a contragosto. Chorando cantamos, e cantando choramos. Malaquias, se não canta, também não chora: por que choraria quem se aproxima da alegria? O luto fica para nós, que ficamos; só Malaquias faz festa.", "link": "https://mlat.uzh.ch/browser/cps_2.BerCla.ViSMa19", "original": "Adest Omnium Sanctorum clara ubique celebritas; sed juxta veterem sententiam, Musica in luctu importuna narratio est. Adsumus, canimus vel inviti. Flendo cantamus, et cantando flemus. Malachias etsi non cantat, non plorat tamen: Quid enim ploret, qui appropinquat ad gaudium? Nobis, qui relinquimur, relinquitur luctus: solus Malachias festum facit."},
+      {"id": "bossuet-nota-musica-no-luto-correcao", "autor": "Jacques-Bénigne Bossuet", "sobre": "bispo de Meaux (1627–1704), pregador e escritor; não canonizado", "obra": "Notas ao Eclesiástico (Libri Salomonis, Ecclesiasticus cum notis)", "passagem": "Nota a Eclo 22,6 (ed. 1732 (OCR do archive.org))", "texto": "Até a música, coisa suavíssima, nem sempre agrada; mas a correção e a instrução da sabedoria convêm a todo tempo.", "link": "https://archive.org/details/bub_gb_nboTmYFdmqkC", "original": "etiam musica, res suavissima, non semper delectat: at correptio et doctrina omni tempori congruit sapientiæ"}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "ensinar",
+     "titulo": "Ensinar quem não escuta: colar os cacos e acordar quem dorme",
+     "versiculos": [7, 8, 9],
+     "itens": [
+      {"id": "clemente-pedagogo-1-8-22-7-acordar-quem-dorme", "autor": "Clemente de Alexandria", "sobre": "mestre cristão de Alexandria (c. 150–c. 215), escritor eclesiástico", "obra": "O Pedagogo (Paedagogus)", "passagem": "Livro I, cap. 8, 66 (PG 8)", "texto": "«A disciplina e a instrução são sabedoria em todo tempo. Quem ensina o insensato é como quem cola um vaso de barro», levando o barro a sentir e aguçando para o entendimento quem já não dava esperança. Por isso a Escritura acrescentou claramente: «como quem desperta de um sono profundo aquele que dorme», sono que, mais que tudo, se parece com a morte.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/", "original": "Μάστιγες γὰρ καὶ παιδεία ἐν παντὶ καιρῷ σοφίας. Συγκολλῶν ὄστρακον καὶ διδάσκων μωρόν, εἰς αἴσθησιν ἄγων, φησί, τὴν γῆν καὶ τὸν ἀπηλπισμένον εἰς σύνεσιν ὀξύνων. Διὰ τοῦτο ἐναργῶς ἐπήγαγεν· ἐξεγείρων καθεύδοντα ἐκ βαθέος ὕπνου, ὃς τῶν ἄλλων μάλιστα θανάτῳ ἔοικεν."},
+      {"id": "tomas-jo9-falar-a-quem-nao-quer-aprender", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário ao Evangelho de João (Super Ioannem)", "passagem": "Cap. 9, lição 3 (Corpus Thomisticum (texto de E. Alarcón))", "texto": "O cego curado zomba da pergunta repetida dos fariseus, dizendo: «Eu já vos disse, e ouvistes; por que quereis ouvir de novo?» Como quem diz: se já o disse uma vez, por que quereis ouvir de novo? Isso é próprio do insensato. Pois parece que não prestais atenção ao que se diz. Por isso não se deve responder-vos mais, a vós que perguntais em vão e quereis antes criticar que aprender; Eclo 22,9: «Conversa com quem dorme quem explica a sabedoria ao estulto; e no fim da explicação ele pergunta: “Que foi?”»", "link": "https://www.corpusthomisticum.org/cih07.html", "original": "Unde primo irridet Pharisaeorum iteratam interrogationem, dicens dixi vobis iam, et audistis: quid iterum vultis audire? Quasi dicat: ex quo semel dixi vobis, quid iterum vultis audire? Hoc enim insipientis est. Videtur enim quod non attenditis ad ea quae dicuntur. Unde non est ultra respondendum vobis, inaniter interrogantibus, et cavillari potius quam discere volentibus; Eccli. XXII, v. 9: cum dormiente loquitur qui narrat stulto sapientiam: et in fine narrationis dicit: quis est hic?"}
+     ]
+    },
+    {
+     "id": "chorar-pouco",
+     "titulo": "«Chora pouco sobre o morto»: a medida na tristeza",
+     "versiculos": [10, 11],
+     "itens": [
+      {"id": "sales-carta-charlotte-chorar-os-mortos", "autor": "São Francisco de Sales", "sobre": "bispo de Genebra (1567–1622), Doutor da Igreja", "obra": "Cartas (Lettres)", "passagem": "Carta sobre a morte da mãe e da irmã Charlotte (Œuvres, édition d’Annecy, t. 14)", "texto": "A nossa pobre pequena Charlotte é feliz por ter saído da terra antes de mal a ter tocado. Ai! Era preciso, contudo, chorá-la um pouco, pois não temos um coração humano e uma natureza sensível? Por que não chorar um pouco sobre os nossos mortos, se o Espírito de Deus não só o permite, mas a isso nos convida?", "link": "https://archive.org/details/oeuvresdesaintfr14fran", "original": "Nostre pauvre petite Charlotte est bienheureuse d'estre [...] sortie de la terre avant qu'elle l'eut bonnement touchée*. Helas ! il la failloit néanmoins bien un peu pleurer, car n'avons nous pas un cœur humain et un naturel sensible ? Pourquoy non pleurer un peu sur nos trespassés, puisque l'Esprit de Dieu non seulement le nous permet, [...] mais nous y semont"},
+      {"id": "tomas-io11-jesus-chora-moderadamente", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário ao Evangelho de João (Super Ioannem)", "passagem": "Cap. 11, lição 5 (Corpus Thomisticum (texto de E. Alarcón))", "texto": "Os estoicos disseram que nenhum sábio se entristece. Mas parece muito desumano que alguém não se entristeça com a morte de outrem. Há, porém, alguns que passam da medida na tristeza pelo mal dos amigos. Mas o Senhor quis entristecer-se, para te mostrar que às vezes deves entristecer-te, o que é contra os estoicos; e guardou medida na tristeza, o que é contra os segundos. Por isso diz o Apóstolo, em 1Ts 4: «Não queremos que ignoreis o que se refere aos que dormem, para que não vos entristeçais como os outros, que não têm esperança»; e Eclo 22,10: «Chora sobre o morto, porque lhe faltou a luz»; e depois acrescenta: «Chora pouco sobre o morto, porque ele descansou».", "link": "https://www.corpusthomisticum.org/cih07.html", "original": "Secundo ut dum tristatur et cohibet seipsum, doceat modum servandum esse in tristitiis. Stoici enim dixerunt quod nullus sapiens tristatur. Sed valde inhumanum esse videtur quod aliquis de morte alicuius non tristetur. Aliqui autem sunt qui in tristitiis de malo amicorum, nimis excedunt. Sed dominus tristari voluit, ut significet tibi quod aliquando debeas contristari, quod est contra Stoicos: et modum in tristitia tenuit, quod est contra secundos. Unde apostolus I Thess. IV, 12: nolumus vos ignorare de dormientibus, ut non contristemini sicut ceteri qui spem non habent; Eccli. XXII, 10: super mortuum plora, quia deficit lux eius, et postea subdit: modicum plora supra mortuum, quoniam requievit."}
+     ]
+    },
+    {
+     "id": "morte-da-alma",
+     "titulo": "O luto que mais importa: chorar por quem vive no pecado",
+     "versiculos": [10, 11, 12, 13],
+     "itens": [
+      {"id": "crisostomo-lazaro-22-10-chorar-o-pecador", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Homilias sobre o rico e Lázaro (De Lazaro)", "passagem": "Homilia 5 (PG 48)", "texto": "Se é preciso sofrer e chorar, é pelos que vivem no pecado que se deve chorar e lamentar, não pelos que partiram na virtude. […] Assim também aconselha outro sábio: «Chora sobre o morto, pois lhe faltou a luz; chora sobre o insensato, pois lhe faltou o juízo. Chora pouco sobre o morto, pois ele descansa; mas a vida do insensato é pior que a morte». […] Choremos, pois, por estes, porque este luto traz proveito: muitas vezes, chorando por eles, conseguimos corrigi-los.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/", "original": "Εἰ γὰρ ἀλγεῖν χρὴ καὶ πενθεῖν, τοὺς ἐν ἁμαρτίαις ζῶντας πενθεῖν δεῖ καὶ ὀδύρεσθαι, οὐ τοὺς ἀπελθόντας μετ' ἀρετῆς. [...] Οὕτω καὶ ἄλλος παραινεῖ λέγων· Κλαῦσον ἐπὶ νεκρῷ, ἐξέλιπε γὰρ φῶς· καὶ ἐπὶ μωρῷ κλαῦσον, ἐξέλιπε γὰρ σύνεσις. Ὀλίγον κλαῦσον ἐπὶ νεκρῷ, ὅτι ἀναπέπαυται, τοῦ δὲ μωροῦ ὑπὲρ τὸν θάνατον ἡ ζωὴ πονηρά. [...] Τούτους οὖν πενθῶμεν ἡμεῖς· τοῦτο μὲν γὰρ ἔχει κέρδος τὸ πένθος. Πολλάκις γοῦν τοὺς τοιούτους θρηνοῦντες διωρθωσάμεθα."},
+      {"id": "agostinho-sermao-22-13-morte-da-alma", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Sermões sobre as Escrituras (Sermones de Scripturis)", "passagem": "Sermão 65, 7 (PL 38, col. 0426)", "texto": "Todo homem sem Deus tem a alma morta. Choras o morto: chora antes o pecador, chora o ímpio, chora o infiel. Está escrito: «O luto por um morto dura sete dias; pelo insensato e pelo ímpio, todos os dias da sua vida».", "link": "https://mlat.uzh.ch/browser/cps_2.AugHip.SeDeSc", "original": "Omnis homo sine Deo mortuam habet animam. Plangis mortuum: plange peccatorem magis, plange impium, plange infidelem. Scriptum est: Luctus mortui, septem dies; fatui autem et impii, omnes dies vitae illorum"}
+     ]
+    }
+   ]
+  },
+  "4": {
+   "temas": [
+    {
+     "id": "ha-volta",
+     "titulo": "O que fere a amizade e o que ainda tem volta",
+     "versiculos": [24, 25, 26, 27],
+     "itens": [
+      {"id": "aelredo-amizade-espiritual-22-26-ha-volta", "autor": "Santo Aelredo de Rievaulx", "sobre": "abade cisterciense (1110–1167)", "obra": "A amizade espiritual (De spirituali amicitia)", "passagem": "Livro III (PL 195, col. 0682A)", "texto": "Se acaso o amigo, tomado pela ira, puxar a espada ou mesmo disser uma palavra dura; se, como quem não ama, se afastar de ti por algum tempo; se alguma vez preferir o seu parecer ao teu; se discordar de ti em alguma opinião ou discussão, não julgues que por isso a amizade se deve desfazer.", "link": "https://mlat.uzh.ch/browser/cps_2.AelRie.DeSpAm", "original": "Vide quid dicat. Si forte ira praeventus amicus eduxerit gladium vel si verbum protulerit triste; si quasi non amans ad tempus tibi sese subtraxerit, si tuo suum aliquando praetulerit consilium, si a te in aliqua sententia vel disputatione dissenserit, non his amicitiam aestimes dissolvendam."},
+      {"id": "aelredo-amizade-espiritual-22-27-insulto-orgulho", "autor": "Santo Aelredo de Rievaulx", "sobre": "abade cisterciense (1110–1167)", "obra": "A amizade espiritual (De spirituali amicitia)", "passagem": "Livro III (PL 195, col. 0682A)", "texto": "O insulto fere a boa fama e apaga a caridade. É tanta a malícia dos homens que tudo o que um amigo, levado pela ira, lança contra o amigo é proclamado como verdade por quem conhece os seus segredos, ainda que não se acredite. […] Que há de mais perverso que a afronta, que mesmo com uma acusação falsa cobre de um rubor lastimável o rosto do inocente? E que há de menos suportável que o orgulho? Ele exclui o remédio da humildade e da confissão, o único que podia socorrer a amizade quebrada.", "link": "https://mlat.uzh.ch/browser/cps_2.AelRie.DeSpAm", "original": "Convicium quippe laedit famam, charitatem exstinguit. Tanta est enim hominum malitia, ut quidquid ira instigante ab amico jaculatum fuerit in amicum, quasi secretorum suorum prolatum conscio, si non credatur, verum esse clametur [...] Quid scelestius improperio, quod etiam falsa objectione innocentis faciem miserando rubore perfundit? At superbia quid minus ferendum? quae solum id quo fractae amicitiae subveniendum fuerat, humilitatis et confessionis excludit remedium"},
+      {"id": "crisostomo-efesios-22-26-segredos", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Homilias sobre a Carta aos Efésios (In epistulam ad Ephesios)", "passagem": "Homilia 9 (PG 62)", "texto": "Isto disse também outro sábio: «Ainda que tenhas puxado a espada contra o amigo, não desesperes: há volta. Se contra o amigo abriste a boca, não temas: há reconciliação, exceto no caso de insulto, de revelação de segredos e de golpe traiçoeiro. Nesses casos o amigo foge»: na revelação, diz ele, de segredos. Se, portanto, todos formos amigos, nem haverá necessidade de segredos; assim como ninguém tem segredo algum para consigo, nem poderá esconder-se de si mesmo, assim também não para com os amigos. Não havendo segredos, é impossível a ruptura que deles nasce.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/", "original": "Εἶπε δὲ τοῦτο καὶ ἄλλος σοφός τις ἀνήρ· Ἐπὶ φίλον ἐὰν καὶ σπάσῃς ῥομφαίαν, μὴ ἀπελπίσῃς· ἔστι γὰρ ἐπάνοδος. Ἐπὶ φίλον ἐὰν ἀνοίξῃς τὸ στόμα, μὴ ἀπογνῷς· ἔστι γὰρ διαλλαγὴ, ἄνευ ὀνειδισμοῦ, καὶ μυστηρίων ἀποκαλύψεως, καὶ πληγῆς δολίας. Ἐν τούτοις ἀποφεύγει φίλος, ἐν ἀποκαλύψει, φησὶ, μυστηρίων. [...] Ἂν πάντες τοίνυν ὦμεν φίλοι, οὐδὲ μυστηρίων δεῖ· ὥσπερ γὰρ αὐτός τις πρὸς ἑαυτὸν οὐδὲν ἔχει μυστήριον, οὐδὲ αὐτὸς ἑαυτὸν κρύπτειν δυνήσεται· οὕτως οὐδὲ τοὺς φίλους. Οὐκ ὄντων οὖν μυστηρίων, ἀδύνατος ἡ ἐκ τούτου διακοπή."}
+     ]
+    },
+    {
+     "id": "amigo-pobre",
+     "titulo": "Fiel ao amigo na pobreza e na tribulação",
+     "versiculos": [28, 29, 31],
+     "itens": [
+      {"id": "agostinho-sermao-41-22-28-amigo-pobre", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Sermão 41, sobre Eclo 22,28 (Sermo XLI)", "passagem": "Sermão 41, 1 (PL 38, col. 0247)", "texto": "Tomemos primeiro a sentença como ela soa à primeira vista […]. «Sê fiel ao amigo na sua pobreza», diz a Escritura. É verdade, disse quem a ouviu com simplicidade: quando o amigo está pobre, não se lhe deve quebrar a fidelidade; deve-se permanecer com ele, sem mudar a amizade porque mudou a fortuna. Pois, se o meu amigo, quando era rico, era meu amigo, e, agora que é pobre, já não o é, o meu amigo não era ele, mas o seu ouro. Mas, se o meu amigo era o próprio homem, com ouro ou sem ouro ele é o mesmo que era: por que então não seria agora amigo quem, mesmo tendo perdido o tesouro, não perdeu a alma?", "link": "https://mlat.uzh.ch/browser/cps_2.AugHip.SeDeSc", "original": "Accipiamus hanc primum ut videtur sonare simpliciter, ut eam possunt intelligere omnes, etiam qui nulla Scripturarum divinarum secretiora rimantur. Fidem, inquit, posside cum proximo in paupertate ipsius, ut et bonis ejus perfruaris. Verum est, inquit, qui simpliciter audivit: quando amicus pauper est, non ei frangenda est fides; permanendum cum illo est, nec mutanda amicitia facultate mutata; sed servanda fides, voluntate firmata. Amicus enim meus, si cum dives esset, amicus fuit; cum pauper est, amicus non est; non ipse mihi amicus, sed aurum ejus fuit. Si autem amicus meus ipse homo fuit; et manente auro, et recedente auro, ipse est qui fuit: quare ergo modo non sit amicus, qui et si perdidit thesaurum, non perdidit animum?"},
+      {"id": "ambrosio-oficios-22-31-conselheiro-fiel", "autor": "Santo Ambrósio", "sobre": "bispo de Milão (c. 340–397), Doutor da Igreja", "obra": "Os deveres (De officiis ministrorum)", "passagem": "Livro II, cap. 8, 42 (PL 16, col. 0114B-0114C)", "texto": "Se encontrares alguém que se distinga pela vivacidade do espírito, pelo vigor da mente e pela autoridade, e que além disso esteja mais preparado pelo exemplo e pela experiência, que afaste com a sua presença os perigos, preveja o futuro, avise do que está para vir, resolva o problema, traga o remédio a tempo, e esteja pronto não só para aconselhar, mas também para socorrer: num homem assim se confia de tal modo que quem pede conselho diz: «E, se por causa dele me acontecerem males, os suportarei».", "link": "https://mlat.uzh.ch/browser/cps_2.AmbMed.DeOfMi", "original": "Quod si eum inveneris qui vivacitate ingenii, mentis vigore atque auctoritate praestet, et accedat eo ut exemplo et usu paratior sit, praesentia solvat pericula, prospiciat futura, denuntiet imminentia, argumentum expediat, remedium ferat in tempore, paratus sit non solum ad consulendum, sed etiam ad subveniendum; huic ita fides habetur, ut dicat qui consilium petit: Et si mala mihi evenerint per illum, sustineo"}
+     ]
+    },
+    {
+     "id": "fumaca",
+     "titulo": "A fumaça antes do fogo: os insultos que vêm antes do sangue",
+     "versiculos": [25, 30],
+     "itens": [
+      {"id": "rabano-eclo-22-30-fumaca-antes-do-fogo", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentário ao Eclesiástico (Commentariorum in Ecclesiasticum libri decem)", "passagem": "Sobre Eclo 22,30 (PL 109, col. 915)", "texto": "Assim como a fumaça vem antes do incêndio, assim a dureza das palavras vem antes do crime do homicídio. Por isso está escrito nos Provérbios: «A palavra dura provoca brigas».", "link": "https://archive.org/details/patrologiaecur109mign/page/n461", "original": "Sicut fumus praecedit ignis incendium, sic et verborum duritia praevenit homicidii malum. Unde in Proverbiis scriptum est: « Sermo durus suscitat rixas. »"},
+      {"id": "rufino-sorrento-paz-22-25-o-que-rompe", "autor": "Rufino de Sorrento", "sobre": "arcebispo de Sorrento (séc. XII), autor do tratado Sobre o bem da paz; não canonizado", "obra": "O bem da paz (De bono pacis)", "passagem": "Cap. 17 (PL 150, col. 1623A)", "texto": "Portanto, para que a paz da amizade e da família não se rompa por coisas assim, exclua-se a ira com a mansidão e a tagarelice com a sobriedade no falar. Cerquemos os ouvidos contra os mexericos, fechemos a boca a todos os insultos, não nos ergamos com nenhuma arrogância sobre o amigo.", "link": "https://mlat.uzh.ch/browser/cps_2.RufEpi.DeBoPa2", "original": "Ne igitur per hujusmodi pax amicitiae familiaeque rumpatur, iracundia per mansuetudinem, per loquendi parcimoniam verbositas excludatur. Aures sepiamus a susurriis, os ab omnibus conviciis oppilemus, nullo super amicum efferamur supercilio"}
+     ]
+    }
+   ]
+  },
+  "5": {
+   "temas": [
+    {
+     "id": "guarda",
+     "titulo": "«Quem porá uma guarda na minha boca?»: um remédio que vem de Deus",
+     "versiculos": [33],
+     "itens": [
+      {"id": "granada-guarda-na-boca-so-deus", "autor": "Frei Luís de Granada", "sobre": "dominicano espanhol (1504–1588), pregador e escritor espiritual; venerável", "obra": "Guia de pecadores (Guía de pecadores)", "passagem": "Livro II, cap. sobre a murmuração (Obras, ed. Cuervo, t. 1)", "texto": "«Quem porá uma guarda na minha boca e um selo nos meus lábios, para que eu não venha a cair por eles e a minha própria língua não me condene?» Quem dizia isto conhecia muito bem a importância e a dificuldade deste negócio, pois só de Deus desejava e esperava o remédio (é ele o verdadeiro médico deste mal).", "link": "https://archive.org/details/obrascue01luisuoft", "original": "Quien dará guarda á mi boca, y pondrá un sello en mis labios, para que no venga á caer por ellos, y mi propria lengua me condene? Quien esto decía, muy bien conocía la importancia y dificultad deste negocio: pues de solo Dios deseaba y esperaba el remedio (que es el verdadero médico deste mal)"}
+     ]
+    }
+   ]
+  }
+ }
+}
