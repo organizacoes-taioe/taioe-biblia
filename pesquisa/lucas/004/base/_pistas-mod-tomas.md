@@ -1,0 +1,8 @@
+# Pistas (mod-tomas)
+
+- Santo Tomás, De malo, q. 7 a. 9 ad 4: Lc 4,35 («…dicit; unde et dominus eum vera confitentem de sua deitate prohibuit, sicut habetur Marci I, 25, et Lucae IV, 35. Nec est verbum Diaboli credendum: quia mendax est et mendacii pater, ut dicitur Ioan., VIII, 44.…») — https://www.corpusthomisticum.org/qdm06.html
+- Santo Tomás, III q. 40 a. 1 co.: Lc 4,? («…debebat se occultare, vitam solitariam agens, sed in publicum procedere, publice praedicando. Unde, Luc. IV, dicit illis qui volebant eum detinere, quia et aliis civitatibus oportet me evangelizare regnum De…») — https://www.corpusthomisticum.org/sth4040.html
+- Santo Tomás, III q. 7 a. 5 co.: Lc 4,? («…to. Manifestum est autem quod anima Christi perfectissime a spiritu sancto movebatur secundum illud Luc. IV, Iesus, plenus spiritu sancto, regressus est a Iordane, et agebatur a spiritu in desertum. Unde man…») — https://www.corpusthomisticum.org/sth4002.html
+- Santo Tomás, III q. 44 a. 1 ad 2: Lc 4,? («…, videntes Christum esurire post ieiunium, aestimaverunt eum non esse filium Dei. Unde, super illud Luc. IV, si filius Dei es etc., dicit Ambrosius, quid sibi vult talis sermonis exorsus, nisi quia cognovera…») — https://www.corpusthomisticum.org/sth4040.html
+- Santo Tomás, III q. 44 a. 3 ad 1: Lc 4,? («…elo ullo, percussit, repulit, stravit, Deus enim latebat in carne. Et ad idem pertinet quod dicitur Luc. IV, quod Iesus transiens per medium illorum ibat, ubi dicit Chrysostomus quod stare in medio insidiant…») — https://www.corpusthomisticum.org/sth4040.html
+- Santo Tomás: mais 11 lugar(es) citam Lc 4,?.

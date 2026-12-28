@@ -1,0 +1,43 @@
+# Pistas (mod-papas)
+
+- Marialis Cultus (2 de fevereiro de 1974) (Mc 6,1-6), só cita — http://www.vatican.va/content/paul-vi/pt/apost_exhortations/documents/hf_p-vi_exh_19740202_marialis-cultus.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Mc 6,2), só cita — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Viaggio Apostolico - Paraguay: Santa Messa nel campo grande di Ñu Guazú (Asunción, 12 luglio 2015) (Mc 6,8-11), só cita — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150712_paraguay-omelia-nu-guazu.html
+- 11 aprile 2009: Veglia Pasquale nella Notte Santa (Mc 6, 34), só cita — http://www.vatican.va/content/benedict-xvi/it/homilies/2009/documents/hf_ben-xvi_hom_20090411_veglia-pasquale.html
+- Presbyterorum ordinis (Mc. 6,31), só cita — cache/2corintios/modernos67/vat/sel/vat-ii_decree_19651207_presbyterorum-ordinis_lt.html
+- 21 ottobre 1987 (Mc 6, 4-6) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871021.html
+- 2 dicembre 1987 (Mc 6, 49-50) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871202.html
+- 16 dicembre 1987 (Mc 6, 5-6) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871216.html
+- 23 dicembre 1987 (Mc 6, 50) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871223.html
+- 3 febbraio 1988 (Mc 6, 6) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880203.html
+- 17 febbraio 1988 (Mc 6, 3) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880217.html
+- 17 maggio 1989 (Mc 6, 52) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890517.html
+- Laborem Exercens (14 de setembro de 1981) (Mc 6, 2-3 [nota]) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_14091981_laborem-exercens.html
+- Evangelium Vitae (25 de março de 1995) (Mc 6, 13) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Evangelium Vitae (25 de março de 1995) (Mc 6, 17-29) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Exortação Apostólica Dilexi Te do Santo Padre Leão XIV sobre o amor para com os pobres (4 de outubro de 2025) (Mc 6, 3) — http://www.vatican.va/content/leo-xiv/pt/apost_exhortations/documents/20251004-dilexi-te.html
+- Marialis Cultus (2 de fevereiro de 1974) (Mc 6,3) — http://www.vatican.va/content/paul-vi/pt/apost_exhortations/documents/hf_p-vi_exh_19740202_marialis-cultus.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Mc 6, 37) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Mc 6, 2) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Mc 6, 37) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Mc 6, 34) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Mc 6, 2) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- "Gaudete et exsultate": Exortação Apostólica sobre a chamada à santidade no mundo atual (19 de março de 2018) (Mc 6, 50) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html
+- Laudato si' (24 de maio de 2015) (Mc 6, 3) — https://www.vatican.va/content/francesco/pt/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html
+- Presbyterorum ordinis (Mc. 6,31) — cache/levitico/modernos/papas/vat2-po.html
+- Feria del Tempo di Natale: Concistoro Straordinario – Santa Messa (8 gennaio 2026) (Mc 6,37) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260108-messa-concistoro.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Mc 6,37) — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Mc 6,37) — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Udienza generale del 19 agosto 2015: La Famiglia - 23. Lavoro (Mc 6,3) — https://www.vatican.va/content/francesco/it/audiences/2015/documents/papa-francesco_20150819_udienza-generale.html
+- Udienza Generale del 10 febbraio 2021: Catechesi sulla preghiera - 24. Pregare nella vita quotidiana (Mc 6,34) — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20210210_udienza-generale.html
+- Udienza Generale del 24 novembre 2021: Catechesi su San Giuseppe - 2. San Giuseppe nella storia della salvezza (Mc 6,3) — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20211124_udienza-generale.html
+- Udienza Generale del 15 dicembre 2021 - Catechesi su San Giuseppe: 4. San Giuseppe uomo del silenzio (Mc 6,31) — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20211215_udienza-generale.html
+- Udienza Generale del 12 gennaio 2022 - Catechesi su San Giuseppe: 7. San Giuseppe il falegname (Mc 6,3) — https://www.vatican.va/content/francesco/it/audiences/2022/documents/20220112-udienza-generale.html
+- Udienza Generale dell'8 gennaio 2025 - Catechesi. I più amati dal Padre. 1 (Mc 6,3) — https://www.vatican.va/content/francesco/it/audiences/2025/documents/20250108-udienza-generale.html
+- Santa Messa e benedizione dei Palli per i nuovi Arcivescovi Metropoliti nella Solennità dei Santi Apostoli Pietro e Paolo (29 giugno 2018) (Mc 6,13) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180629_omelia-pallio.html
+- Santa Messa del Crisma (18 aprile 2019) (Mc 6,37) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190418_omelia-crisma.html
+- Concistoro Ordinario Pubblico per la creazione di tredici Cardinali (5 ottobre 2019) (Mc 6,30-37) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20191005_omelia-concistoro-nuovicardinali.html
+- Santa Messa per la Giornata Mondiale Missionaria (20 ottobre 2019) (Mc 6,46) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20191020_omelia-giornatamissionaria.html
+- Viaggio Apostolico a Marsiglia: Santa Messa nello “Stadio Vélodrome” (23 settembre 2023) (Mc 6,34) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230923-marsiglia-omelia-messa.html
+- Visita Pastorale a Trieste: Concelebrazione eucaristica (7 luglio 2024) (Mc 6,3) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20240707-trieste-omelia.html
+- Quaresima 2021: “Ecco, noi saliamo a Gerusalemme…” (Mt 20,18). Quaresima: tempo per rinnovare fede, speranza e carità (Mc 6,30-44) — https://www.vatican.va/content/francesco/it/messages/lent/documents/papa-francesco_20201111_messaggio-quaresima2021.html

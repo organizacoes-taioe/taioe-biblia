@@ -1,0 +1,33 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Collatio cum Maximino episcopo Arianorum, col. 0727 (cc 7431): «Luc. XV, 4 (nota de Migne)» (v. 4)
+- Augustinus Hipponensis, Epistolae, col. 0811 (cc 7300): «Luc. XV, 32 (nota de Migne)» (v. 32)
+- Augustinus Hipponensis, Confessiones, col. 0705 (cc 7270): «Luc. XV, 12» (v. 12)
+- Santo Agostinho (354–430): mais 29 lugar(es) que citam ou tratam Lc 15, fora do teto.
+- Ambrosius Mediolanensis, De poenitentia, col. 0474B (cc 6975): «Luc. XV, 7» (v. 7)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1013D (cc 6956): «Luc. XV, 32 (nota de Migne)» (v. 32)
+- Ambrosius Mediolanensis, Commentarius in Cantica canticorum, col. 1938D (cc 6963): «Luc. XV, 7 (nota de Migne)» (v. 7)
+- Santo Ambrósio (c. 340–397): mais 13 lugar(es) que citam ou tratam Lc 15, fora do teto.
+- Hieronymus Stridonensis, Epistolae, col. 1018 (cc 7132): «Luc. 15. 2 (nota de Migne)» (v. 2)
+- Hieronymus Stridonensis, Commentaria in Jonam, col. 1151A (cc 21348): «Luc. XV» (v. 32)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 111 (cc 14951): «Luc. 15, 11» (v. 11)
+- São Jerônimo (c. 347–420), fora do comentário: mais 45 lugar(es) que citam ou tratam Lc 15, fora do teto.
+- Gregorius I, Prolegomena, col. 0136C (cc 7835): «Luc. XV, 17 (nota de Migne)» (v. 17)
+- Gregorius I, Regula pastoralis, col. 0107A (cc 21435): «Luc. XV, 10 (nota de Migne)» (v. 10)
+- Gregorius I, Moralia II, col. 0482D (cc 8054): «Luc. XV, 22 (nota de Migne)» (v. 22)
+- São Gregório Magno (c. 540–604): mais 6 lugar(es) que citam ou tratam Lc 15, fora do teto.
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0605A (cc 21450): «Luc. XV, 22 (nota de Migne)» (v. 22)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0298A (cc 21450): «Luc. XV, 7» (v. 7)
+- Cyprianus Carthaginensis, Epistolae de baptismate haereticorum, col. 1155B (cc 96): «Luc. XV» (v. 10)
+- Tertullianus, De pudicitia, col. 0997B (cc 74): «Luc. XV, 2 (nota de Migne)» (v. 2)
+- Tertullianus, De pudicitia, col. 0995B (cc 74): «Luc. XV, 31» (v. 31)
+- Tertullianus, De pudicitia, col. 0997C (cc 74): «Luc. XV, 22» (v. 22)
+- Tertuliano (c. 160–c. 225): mais 3 lugar(es) que citam ou tratam Lc 15, fora do teto.
+- Bernardus Claraevallensis, Sermones de diversis, col. 0562B (cc 11257): «Luc. XV. 11» (v. 11)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0649B (cc 11257): «Luc. XV, 11» (v. 11)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0821D (cc 11258): «Luc. XV, 10» (v. 10)
+- São Bernardo de Claraval (1090–1153): mais 17 lugar(es) que citam ou tratam Lc 15, fora do teto.
+- Joannes Cassianus, Collationes, col. 0853B (cc 7530): «Luc. XV» (v. 17)
+- Maximus Taurinensis, Expositiones de capitulis evangeliorum, col. 0824D (cc 7651): «Luc. XV, 12» (v. 12)
+- Fulgentius Ruspensis, Libri ad Trasimundum, col. 0232B (cc 7812): «Luc. XV, 2 (nota de Migne)» (v. 2)
+- Outros Padres latinos (vários): mais 13 lugar(es) que citam ou tratam Lc 15, fora do teto.

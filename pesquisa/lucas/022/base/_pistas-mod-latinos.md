@@ -1,0 +1,41 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1206 (cc 21385): «Luc. XXII, 44 (nota de Migne)» (v. 44)
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0648 (cc 7329): «Luc. XXII, 33» (v. 33)
+- Augustinus Hipponensis, Epistolae, col. 0202 (cc 7300): «Luc. XXII, 20 (nota de Migne)» (v. 20)
+- Santo Agostinho (354–430): mais 18 lugar(es) que citam ou tratam Lc 22, fora do teto.
+- Ambrosius Mediolanensis, De interpellatione Job et David, col. 0835A (cc 6955): «Luc. XXII, 31 (nota de Migne)» (v. 31)
+- Ambrosius Mediolanensis, De fide, col. 0628A (cc 21369): «Luc. XXII, 32» (v. 32)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1028A (cc 6956): «Luc. XXII, 15» (v. 15)
+- Santo Ambrósio (c. 340–397): mais 10 lugar(es) que citam ou tratam Lc 22, fora do teto.
+- Hieronymus Stridonensis, Dialogus contra Pelagianos, col. 0552B (cc 7158): «Luc. XXII, 24» (v. 24)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0641C (cc 7170): «Luc. XXII, 28 (nota de Migne)» (v. 28)
+- Hieronymus Stridonensis, Commentaria in Epistolam ad Galatas, col. 0372D (cc 7187): «Luc. XXII, 37» (v. 37)
+- São Jerônimo (c. 347–420), fora do comentário: mais 7 lugar(es) que citam ou tratam Lc 22, fora do teto.
+- Gregorius I, Concordia testimoniorum S. Scripturae, col. 0673B (cc 8103): «Lucam XXII» (v. 31)
+- Gregorius I, Epistolae, col. 0744D (cc 8064): «Luc. XXII, 31 (nota de Migne)» (v. 31)
+- Gregorius I, Moralia, col. 0554B (cc 21427): «Luc. XXII, 28 (nota de Migne)» (v. 28)
+- São Gregório Magno (c. 540–604): mais 13 lugar(es) que citam ou tratam Lc 22, fora do teto.
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0310C (cc 21450): «Luc. XXII, 15» (v. 15)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0430A (cc 21450): «Luc. XXII, 31» (v. 31)
+- Hilarius Pictaviensis, De Trinitate, col. 0367B (cc 6871): «Luc. XXII, 51» (v. 51)
+- Santo Hilário de Poitiers (c. 310–367): mais 4 lugar(es) que citam ou tratam Lc 22, fora do teto.
+- Leo I, Sermones, col. 0151B (cc 7631): «Luc. XXII, 31» (v. 31)
+- Leo I, Sermones, col. 0315C (cc 7631): «Luc. XXII, 50» (v. 50)
+- Leo I, Sermones, col. 0321B (cc 7631): «Luc. XXII, 61 (nota de Migne)» (v. 61)
+- São Leão Magno (m. 461): mais 1 lugar(es) que citam ou tratam Lc 22, fora do teto.
+- Cyprianus Carthaginensis, Epistolae 2, col. 0243B (cc 130): «Luc. XXII, 31 (nota de Migne)» (v. 31)
+- Cyprianus Carthaginensis, De oratione dominica, col. 0539A (cc 125): «Luc. XXII, 31» (v. 31)
+- Cyprianus Carthaginensis, De laude martyrii, col. 0793B (cc 122): «Luc. XXII, 8» (v. 8)
+- Tertullianus, Adversus Marcionem, col. 0460A (cc 63): «Luc. XXII» (v. 15)
+- Tertullianus, De fuga in persecutione, col. 0104D (cc 70): «Luc, XXII, 31» (v. 31)
+- Tertullianus, De baptismo, col. 1223A (cc 44): «Luc., XXII, 28 (nota de Migne)» (v. 28)
+- Tertuliano (c. 160–c. 225): mais 4 lugar(es) que citam ou tratam Lc 22, fora do teto.
+- Bernardus Claraevallensis, Epistolae, col. 0415A (cc 21392): «Luc. XXII, 26 (nota de Migne)» (v. 26)
+- Bernardus Claraevallensis, Pro Dominica I Novembris, col. 0345C (cc 11255): «Luc. XXII, 28» (v. 28)
+- Bernardus Claraevallensis, In Dominica Palmarum, col. 0261B (cc 11218): «Luc. XXII, 15» (v. 15)
+- São Bernardo de Claraval (1090–1153): mais 16 lugar(es) que citam ou tratam Lc 22, fora do teto.
+- Fulgentius Ruspensis, Epistolae, col. 0431B (cc 7809): «Luc. XXII, 14» (v. 14)
+- Fulgentius Ruspensis, Epistolae, col. 0428D (cc 7809): «Luc. XXII, 17» (v. 17)
+- Beda, Allegorica expositio in Samuelem, col. 0574A (cc 8459): «Luc. XXII (nota de Migne)» (v. 31)
+- Outros Padres latinos (vários): mais 31 lugar(es) que citam ou tratam Lc 22, fora do teto.

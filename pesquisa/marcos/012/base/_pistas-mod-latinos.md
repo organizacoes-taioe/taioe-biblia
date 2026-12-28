@@ -1,0 +1,25 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Epistolae, col. 0940 (cc 7300): «Marc. XII, 31 (nota de Migne)» (v. 31)
+- Augustinus Hipponensis, Epistulae 185-270 [CSEL], col. 278 (cc 14954): «Marc. 12»
+- Augustinus Hipponensis, Epistulae 185-270 [CSEL], col. 320 (cc 14954): «Marc. 12, 31» (v. 31)
+- Santo Agostinho (354–430): mais 1 lugar(es) que citam ou tratam Mc 12, fora do teto.
+- Ambrosius Mediolanensis, De Spiritu Sancto, col. 0780A (cc 6967): «Marc. XII, 28» (v. 28)
+- Hieronymus Stridonensis, Commentaria in Jeremiam, col. 0872D (cc 7171): «Marc. XII, 7 (nota de Migne)» (v. 7)
+- Hieronymus Stridonensis, Epistolae, col. 0964 (cc 7132): «Marc. 12 (nota de Migne)» (v. 42)
+- Hieronymus Stridonensis, Commentaria in Osee, col. 0903C (cc 21350): «Marc. XII (nota de Migne)» (v. 40)
+- São Jerônimo (c. 347–420), fora do comentário: mais 9 lugar(es) que citam ou tratam Mc 12, fora do teto.
+- Gregorius I, Moralia II, col. 0701B (cc 8054): «Marc. XII, 40 (nota de Migne)» (v. 40)
+- Hilarius Pictaviensis, De Trinitate, col. 0299C (cc 6871): «Marc. XII, 29» (v. 29)
+- Hilarius Pictaviensis, De Trinitate, col. 0302A (cc 6871): «Marc. XII, 29» (v. 29)
+- Hilarius Pictaviensis, De Trinitate, col. 0129B (cc 6871): «Marc. XII, 29» (v. 29)
+- Santo Hilário de Poitiers (c. 310–367): mais 2 lugar(es) que citam ou tratam Mc 12, fora do teto.
+- Leo I, Sermones, col. 0464B (cc 7631): «Marc. XII, 30» (v. 30)
+- Leo I, Sermones, col. 0189D (cc 7631): «Marc. XII, 42» (v. 42)
+- Cyprianus Carthaginensis, De unitate ecclesiae, col. 0511B (cc 127): «Marc. XII, 29» (v. 29)
+- Cyprianus Carthaginensis, De unitate ecclesiae, col. 0512C (cc 127): «Marc. XII, 23» (v. 23)
+- Bernardus Claraevallensis, De moribus et officio episcoporum, col. 0829C (cc 11200): «Marc. XII, 17» (v. 17)
+- Beda, Allegorica expositio in Samuelem, col. 0652B (cc 8459): «Marc. XII» (v. 31)
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0782C (cc 21404): «Marc. XII, 14» (v. 14)
+- Beda, Allegorica expositio in Parabolas Salomonis, col. 0940D (cc 8458): «Marc. XII» (v. 14)
+- Outros Padres latinos (vários): mais 10 lugar(es) que citam ou tratam Mc 12, fora do teto.

@@ -1,0 +1,6 @@
+# Pistas (mod-tomas)
+
+- Santo Tomás, III q. 40 a. 1 ad 3: Mc 6,? («…traxit. Quod quidem legitur fecisse propter tria. Quandoque quidem propter corporalem quietem. Unde Marci VI dicitur quod dominus dixit discipulis, venite seorsum in desertum locum, et requiescite pusillum. E…») — https://www.corpusthomisticum.org/sth4040.html
+- Santo Tomás, III q. 84 a. 4 ad 1: Mc 6,? («…tum manus hominis sanctificati etiam corporalis infirmitas tollatur. Sicut etiam legitur de domino, Marci VI, quod infirmos impositis manibus curavit; et Matth. VIII legitur quod per contactum leprosum mundav…») — https://www.corpusthomisticum.org/sth4084.html
+- Santo Tomás, III q. 43 a. 2 arg. 1: Mc 6,? («…st omnipotens. Sed videtur quod Christus non fuerit omnipotens in miraculis faciendis, dicitur enim Marci VI, quod non poterat ibi, scilicet in patria sua, ullam virtutem facere. Ergo videtur quod non fecerit…») — https://www.corpusthomisticum.org/sth4040.html
+- Santo Tomás, I-II q. 108 a. 2 co.: Mc 6,? («…i missionem. Ex eius etiam institutione apostoli leguntur oleo infirmos ungendo sanasse, ut habetur Marc. VI. Quae sunt novae legis sacramenta. Rectus autem gratiae usus est per opera caritatis. Quae quidem s…») — https://www.corpusthomisticum.org/sth2106.html

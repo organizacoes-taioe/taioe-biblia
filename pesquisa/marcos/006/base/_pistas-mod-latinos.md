@@ -1,0 +1,23 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Sermones de Sanctis, col. 1408 (cc 7333): «Marc. VI, 17» (v. 17)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 0959A (cc 6956): «Marc. VI, 18» (v. 18)
+- Ambrosius Mediolanensis, De excidio urbis Hierosolymitanae, col. 2056A (cc 6964): «Marc. VI, 18» (v. 18)
+- Ambrosius Mediolanensis, De officiis ministrorum, col. 0155C (cc 6974): «Marc. VI, 18» (v. 18)
+- Santo Ambrósio (c. 340–397): mais 2 lugar(es) que citam ou tratam Mc 6, fora do teto.
+- Hieronymus Stridonensis, Epistolae, col. 0449 (cc 7132): «Marc. 6»
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0408D (cc 21347): «Marc. VI (nota de Migne)» (v. 11)
+- Hieronymus Stridonensis, Epistolae, col. 1172 (cc 7132): «Marc. 6 (nota de Migne)» (v. 48)
+- São Jerônimo (c. 347–420), fora do comentário: mais 6 lugar(es) que citam ou tratam Mc 6, fora do teto.
+- Gregorius I, Moralia II, col. 0772C (cc 8054): «Marc. VI, 7 (nota de Migne)» (v. 7)
+- Gregorius I, Moralia, col. 0539D (cc 21427): «Marc. VI, 37» (v. 37)
+- Gregorius I, Commentarii in librum I Regum, col. 0393D (cc 21352): «Marc. VI (nota de Migne)» (v. 26)
+- São Gregório Magno (c. 540–604): mais 1 lugar(es) que citam ou tratam Mc 6, fora do teto.
+- Bernardus Claraevallensis, Epistolae, col. 0232B (cc 21392): «Marc. VI, 17» (v. 17)
+- Bernardus Claraevallensis, Vita S. Malachiae, col. 1100D (cc 11206): «Marc. VI, 17» (v. 17)
+- Bernardus Claraevallensis, In nativitate S. Joannis Baptistae, col. 0402C (cc 11240): «Marc. VI, 17» (v. 17)
+- São Bernardo de Claraval (1090–1153): mais 2 lugar(es) que citam ou tratam Mc 6, fora do teto.
+- Gaudentius Brixiensis, Sermones, col. 0875A (cc 7088): «Marc. VI (nota de Migne)» (v. 8)
+- Maximus Taurinensis, Expositiones de capitulis evangeliorum, col. 0811B (cc 7651): «Marc. VI, 31» (v. 31)
+- Gaudentius Brixiensis, Sermones, col. 0984B (cc 7088): «Marc. VI» (v. 48)
+- Outros Padres latinos (vários): mais 2 lugar(es) que citam ou tratam Mc 6, fora do teto.

@@ -1,0 +1,37 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Epistulae 185-270 [CSEL], col. 268 (cc 14954): «Luc. 21. 20» (v. 20)
+- Augustinus Hipponensis, De civitate Dei, col. 0777 (cc 21364): «Luc. XXI, 18» (v. 18)
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1841 (cc 21385): «Luc. XXI, 18» (v. 18)
+- Santo Agostinho (354–430): mais 11 lugar(es) que citam ou tratam Lc 21, fora do teto.
+- Ambrosius Mediolanensis, De interpellatione Job et David, col. 0804A (cc 6955): «Luc. XXI, 23 (nota de Migne)» (v. 23)
+- Ambrosius Mediolanensis, Anacephalaeosis Historiae de excidio Hierosolymitanae urbis, col. 2213B (cc 6962): «Luc. XXI, 25» (v. 25)
+- Ambrosius Mediolanensis, De fuga saeculi, col. 0584C (cc 6954): «Luc. XXI, 21 (nota de Migne)» (v. 21)
+- Santo Ambrósio (c. 340–397): mais 5 lugar(es) que citam ou tratam Lc 21, fora do teto.
+- Hieronymus Stridonensis, Epistolae, col. 0818 (cc 7132): «Luc. 21. 34» (v. 34)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0469D (cc 7170): «Luc, XXI, 20» (v. 20)
+- Hieronymus Stridonensis, Commentaria in Epistolam ad Galatas, col. 0417B (cc 7187): «Luc. XXI, 34» (v. 34)
+- São Jerônimo (c. 347–420), fora do comentário: mais 17 lugar(es) que citam ou tratam Lc 21, fora do teto.
+- Gregorius I, Regula pastoralis, col. 0082D (cc 21435): «Luc. XXI, 34 (nota de Migne)» (v. 34)
+- Gregorius I, Moralia II, col. 0160C (cc 8054): «Luc. XXI, 34 (nota de Migne)» (v. 34)
+- Gregorius I, Regula pastoralis, col. 0038C (cc 21435): «Luc. XXI, 34» (v. 34)
+- São Gregório Magno (c. 540–604): mais 3 lugar(es) que citam ou tratam Lc 21, fora do teto.
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0716B (cc 21450): «Luc. XXI, 3» (v. 3)
+- Leo I, Sermones, col. 0185C (cc 7631): «Luc. XXI, 43» (v. 43)
+- Leo I, Sermones, col. 0276C (cc 7631): «Luc. XXI, 2» (v. 2)
+- Leo I, Sermones, col. 0287B (cc 7631): «Luc. XXI, 2» (v. 2)
+- Cyprianus Carthaginensis, Ad Fortunatum [CSEL], col. 333 (cc 14783): «Luc. 21, 14» (v. 14)
+- Cyprianus Carthaginensis, De opere et eleemosynis, col. 0612B (cc 124): «Luc. XXI, 3» (v. 3)
+- Cyprianus Carthaginensis, De mortalitate, col. 0584B (cc 123): «Luc. XXI, 31» (v. 31)
+- São Cipriano de Cartago (m. 258): mais 2 lugar(es) que citam ou tratam Lc 21, fora do teto.
+- Tertullianus, Ad uxorem, col. 1282A (cc 42): «Luc, XXI, 23» (v. 23)
+- Tertullianus, Adversus Marcionem, col. 0455A (cc 63): «Luc. XXI»
+- Tertullianus, Adversus Marcionem, col. 0468C (cc 63): «Luc. XXI, 8 (nota de Migne)» (v. 8)
+- Bernardus Claraevallensis, De consideratione, col. 0792B (cc 21366): «Luc. XXI, 25 (nota de Migne)» (v. 25)
+- Bernardus Claraevallensis, In psalmum Qui habitat, col. 0209C (cc 11246): «Luc. XXI, 19 (nota de Migne)» (v. 19)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0725D (cc 11257): «Luc. XXI, 19 (nota de Migne)» (v. 19)
+- São Bernardo de Claraval (1090–1153): mais 8 lugar(es) que citam ou tratam Lc 21, fora do teto.
+- Beda, Super epistolas Catholicas, col. 0062A (cc 8492): «Luc. XXI» (v. 36)
+- Joannes Cassianus, Collationes, col. 0774B (cc 7530): «Lucae XXI» (v. 34)
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0853A (cc 21404): «Luc. XXI, 19» (v. 19)
+- Outros Padres latinos (vários): mais 14 lugar(es) que citam ou tratam Lc 21, fora do teto.

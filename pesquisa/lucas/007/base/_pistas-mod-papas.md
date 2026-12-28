@@ -1,0 +1,47 @@
+# Pistas (mod-papas)
+
+- 4 novembre 1987 (Lc 7,48), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871104.html
+- 18 novembre 1987 (Lc 7, 14-15), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871118.html
+- Redemptoris Missio (7 dicembre 1990) (Lc 7,34), só cita — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Viaggio Apostolico in Perù: Santa Messa nella Base Aerea “Las Palmas” (Lima, 21 gennaio 2018) (Lc 7,22), só cita — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180121_omelia-peru-lima.html
+- Cattedrale di Albano: Celebrazione della Santa Messa (20 luglio 2025) (Lc 7,18-22), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250720-omelia-albano.html
+- 10 febbraio 1988 (Lc 7, 36-50) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880210.html
+- 1º febbraio 1989 (Lc 7, 12-15) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890201.html
+- 19 aprile 1989 (Lc 7, 13) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890419.html
+- 22 maggio 1991 (Lc 7, 34) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910522.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Lc 7, 39) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Lc 7, 13) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Lc 7, 37-47) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Lc 7, 47) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Evangelium Vitae (25 de março de 1995) (Lc 7, 22) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Exortação Apostólica Dilexi Te do Santo Padre Leão XIV sobre o amor para com os pobres (4 de outubro de 2025) (Lc 7, 22) — http://www.vatican.va/content/leo-xiv/pt/apost_exhortations/documents/20251004-dilexi-te.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Lc 7, 36-50) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Lc 7, 11-15) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Lc 7, 14-15) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Lc 7, 50) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Lc 7, 15) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Lc 7, 36-50) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- Audiência Geral de 9 de agosto de 2017 (Lc 7, 49) — https://www.vatican.va/content/francesco/pt/audiences/2017/documents/papa-francesco_20170809_udienza-generale.html
+- Misericordiae Vultus - Bula de proclamação do Jubileu Extraordinário da Misericórdia (11 de abril de 2015) (Lc 7, 15) — https://www.vatican.va/content/francesco/pt/bulls/documents/papa-francesco_bolla_20150411_misericordiae-vultus.html
+- Udienza Generale del 8 ottobre 2008: San Paolo (7). La relazione con il Gesù storico (Lc 7,36-50) — http://www.vatican.va/content/benedict-xvi/it/audiences/2008/documents/hf_ben-xvi_aud_20081008.html
+- Mulieris Dignitatem (15 agosto 1988) (Lc 7, 39) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Mulieris Dignitatem (15 agosto 1988) (Lc 7, 13) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Mulieris Dignitatem (15 agosto 1988) (Lc 7, 37-47) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Mulieris Dignitatem (15 agosto 1988) (Lc 7, 47) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Dives in Misericordia (30 novembre 1980) (Lc 7, 19) — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_30111980_dives-in-misericordia.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Lc 7,36-50) — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Udienza Generale del 17 giugno 2015: La Famiglia - 19. Lutto (Lc 7,11-15) — https://www.vatican.va/content/francesco/it/audiences/2015/documents/papa-francesco_20150617_udienza-generale.html
+- Udienza Generale del 17 giugno 2015: La Famiglia - 19. Lutto (Lc 7,11-15) — https://www.vatican.va/content/francesco/it/audiences/2015/documents/papa-francesco_20150617_udienza-generale.html
+- Udienza Generale del 9 agosto 2017: La Speranza cristiana - 30. Il perdono divino: motore di speranza (Lc 7,49) — https://www.vatican.va/content/francesco/it/audiences/2017/documents/papa-francesco_20170809_udienza-generale.html
+- Udienza Giubilare: Sperare è ricominciare – Giovanni Battista (11 gennaio 2025) (Lc 7,28) — https://www.vatican.va/content/francesco/it/audiences/2025/documents/20250111-udienza-giubilare.html
+- Santa Messa per la Giornata "Evangelium Vitae" (16 giugno 2013) (Lc 7,47) — https://www.vatican.va/content/francesco/it/homilies/2013/documents/papa-francesco_20130616_omelia-evangelium-vitae.html
+- Celebrazione penitenziale (13 marzo 2015) (Lc 7,36-50) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150313_omelia-liturgia-penitenziale.html
+- Celebrazione penitenziale (13 marzo 2015) (Lc 7,47) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150313_omelia-liturgia-penitenziale.html
+- Celebrazione penitenziale (13 marzo 2015) (Lc 7,43) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150313_omelia-liturgia-penitenziale.html
+- Giubileo Straordinario della Misericordia: Giubileo dei Diaconi (29 maggio 2016) (Lc 7,6) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160529_omelia-giubileo-diaconi.html
+- Santa Messa e Canonizzazione dei Beati Stanislao di Gesù Maria e Maria Elisabetta Hesselblad (5 giugno 2016) (Lc 7,11-17) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160605_omelia-canonizzazioni.html
+- Giubileo Straordinario della Misericordia: Giubileo degli ammalati e delle persone disabili (12 giugno 2016) (Lc 7,36–8) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160612_omelia-giubileo-ammalati-disabili.html
+- Santa Messa e benedizione dei Palli per i nuovi Arcivescovi Metropoliti nella Solennità dei Santi Apostoli Pietro e Paolo (29 giugno 2018) (Lc 7,14-15) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180629_omelia-pallio.html
+- Santa Messa in memoria del centenario della nascita di San Giovanni Paolo II (18 maggio 2020) (Lc 7,16) — https://www.vatican.va/content/francesco/it/homilies/2020/documents/papa-francesco_20200518_omelia-100anni-gpii.html
+- Santa Messa in suffragio del defunto Sommo Pontefice Benedetto XVI e dei Cardinali e Vescovi defunti nel corso dell’anno (3 novembre 2023) (Lc 7,11) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20231103-omelia-defunti.html
+- Santa Messa in suffragio del defunto Sommo Pontefice Benedetto XVI e dei Cardinali e Vescovi defunti nel corso dell’anno (3 novembre 2023) (Lc 7,14) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20231103-omelia-defunti.html

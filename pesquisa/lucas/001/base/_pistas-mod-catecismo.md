@@ -1,0 +1,51 @@
+# Pistas (mod-catecismo)
+
+- Catecismo 484–511 e 2676–2677 (Anunciação, Ave-Maria; Lc 1) — https://www.vatican.va/archive/cathechism_po/index_new/ (números de memória: conferir)
+- Catecismo n.º 24 cita Lc 1, 48. — https://www.vatican.va/archive/cathechism_po/index_new/p4s1cap2_2650-2696_po.html
+- Catecismo n.º 26 cita Lc 1, 48. — https://www.vatican.va/archive/cathechism_po/index_new/p4s1cap2_2650-2696_po.html
+- Catecismo n.º 31 cita Lc 1, 38. — https://www.vatican.va/archive/cathechism_po/index_new/p1s1c2_50-141_po.html
+- Catecismo n.º 32 cita Lc 1, 35. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 33 cita Lc 1, 17. — https://www.vatican.va/archive/cathechism_po/index_new/p4s1cap2_2650-2696_po.html
+- Catecismo n.º 37 cita Lc 1, 35. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 41 cita Lc 1, 49 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p4s1cap1_2566-2649_po.html
+- Catecismo n.º 57 cita Lc 1, 49. — https://www.vatican.va/archive/cathechism_po/index_new/p4s2_2759-2865_po.html
+- Catecismo n.º 60 cita Lc 1, 26-38.54-55 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 66 cita Lc 1, 31. — https://www.vatican.va/archive/cathechism_po/index_new/p4s2_2759-2865_po.html
+- Catecismo n.º 68 cita Lc 1, 43 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 71 cita Lc 1, 32-33. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 81 cita Lc 1, 41. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 82 cita Lc 1, 68. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 87 cita Lc 1, 38. — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p4s1cap1_2566-2649_po.html
+- Catecismo n.º 88 cita Lc 1, 14. — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p4s1cap1_2566-2649_po.html
+- Catecismo n.º 91 cita Lc 1, 46-55. — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p4s1cap1_2566-2649_po.html
+- Catecismo n.º 92 cita Lc 1, 37. — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p1s2c1_198-421_po.html
+- Catecismo n.º 92 cita Lc 1, 46-55. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 95 cita Lc 1, 38.49. — https://www.vatican.va/archive/cathechism_po/index_new/p4s2_2759-2865_po.html
+- Catecismo n.º 124 cita Lc 1, 35. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 138 cita Lc 1, 28. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 139 cita Lc 1, 28. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 144 cita Lc 1, 28-37. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 148 cita Lc 1, 37 — https://www.vatican.va/archive/cathechism_po/index_new/p1s1c3_142-184_po.html
+- Catecismo n.º 154 cita Lc 1, 38. — https://www.vatican.va/archive/cathechism_po/index_new/p4s2_2759-2865_po.html
+- Catecismo n.º 157 cita Lc 1, 26-38. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 158 cita Lc 1, 34. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 182 cita Lc 1, 11. — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p1s2c1_198-421_po.html
+- Catecismo n.º 216 cita Lc 1, 50. — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p3s2cap2_2196-2557_po.html
+- Catecismo n.º 216 cita Lc 1, 41. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 273 cita Lc 1, 37 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p1s2c1_198-421_po.html
+- Catecismo n.º 276 cita Lc 1, 37 — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p1s2c1_198-421_po.html
+- Catecismo n.º 484 cita Lc 1, 34 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 488 cita Lc 1, 26-27 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 494 cita Lc 1, 38 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 495 cita Lc 1, 43 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 505 cita Lc 1, 34 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 510 cita Lc 1, 38 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 523 cita Lc 1, 76 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 559 cita Lc 1, 32 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 696 cita Lc 1, 17 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 717 cita Lc 1, 15 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 718 cita Lc 1, 17 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 971 cita Lc 1, 48 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 2677 cita Lc 1, 43 — https://www.vatican.va/archive/cathechism_po/index_new/p4s1cap2_2650-2696_po.html
+- Catecismo cita Lc 1, 26-38 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo cita Lc 1, 41 — https://www.vatican.va/archive/cathechism_po/index_new/p4s1cap2_2650-2696_po.html

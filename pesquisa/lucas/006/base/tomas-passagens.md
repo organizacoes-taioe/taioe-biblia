@@ -1,0 +1,20 @@
+# Santo Tomás de Aquino: passagens que explicam Lucas 6
+- Autor: Santo Tomás de Aquino (c. 1225–1274)
+- Obra: II-II q.188; III q.40
+- Passagem: Lc 6; 2 trecho(s)
+- Edição: Corpus Thomisticum (texto latino)
+- Fonte: https://www.corpusthomisticum.org/sth3183.html ; https://www.corpusthomisticum.org/sth4040.html
+- Cobre: parágrafos do artigo que citam e explicam o versículo (escolha por máquina)
+- Oriental: não
+- Língua: latim
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/lc-mod-tomas.py
+
+> Escolha por máquina (resposta ou corpo com o texto do versículo): conferir se comenta ou só cita.
+
+**[II-II q. 188 a. 8 co.; Lc 6,?]**
+
+[46639] IIª-IIae, q. 188 a. 8 co. Respondeo dicendum quod solitudo, sicut et paupertas, non est ipsa essentia perfectionis, sed perfectionis instrumentum, unde in collationibus patrum, dicit abbas Moyses quod pro puritate cordis, solitudo sectanda est, sicut et ieiunia et alia huiusmodi. Manifestum est autem quod solitudo non est instrumentum congruum actioni, sed contemplationi, secundum illud Osee II, ducam eam in solitudinem, et loquar ad cor eius. Unde non congruit religionibus quae sunt ordinatae ad opera vitae activae, sive corporalia sive spiritualia, nisi forte ad tempus, exemplo Christi qui, ut dicitur Luc. VI, exiit in montem orare et erat pernoctans in oratione Dei. Competit autem religionibus quae sunt ad contemplationem ordinatae. Considerandum tamen est quod id quod est solitarium, debet esse sibi per se sufficiens. Hoc autem est cui nihil deest, quod pertinet ad rationem perfecti. Et ideo solitudo competit contemplanti qui iam ad perfectum pervenit. Quod quidem contingit dupliciter. Uno modo, ex solo divino munere, sicut patet de Ioanne Baptista, qui fuit repletus spiritu sancto adhuc ex utero matris suae; unde et cum adhuc puer esset, erat in desertis, ut dicitur Luc. I. Alio modo, per exercitium virtuosi actus, secundum illud Heb. V, perfectorum est solidus cibus, eorum qui pro consuetudine exercitatos habent sensus ad discretionem boni et mali. Ad exercitium autem huiusmodi iuvatur homo ex aliorum societate, dupliciter. Uno modo, quantum ad intellectum, ut instruatur in his quae sunt contemplanda, unde Hieronymus dicit, ad Rusticum monachum, mihi placet ut habeas sacrum contubernium, nec ipse te doceas. Secundo, quantum ad affectum, ut scilicet noxiae affectiones hominis reprimantur exemplo et correctione aliorum, quia ut dicit Gregorius, XXX Moral., super illud, cui dedi in solitudine domum, quid prodest solitudo corporis, si solitudo defuerit cordis? Et ideo vita socialis necessaria est ad exercitium perfectionis, solitudo autem competit iam perfectis. Unde Hieronymus dicit, ad Rusticum monachum, solitariam vitam comprehendimus minime, quam semper laudabimus, sed de ludo monasteriorum huiusmodi volumus egredi milites quos rudimenta non terreant, qui specimen conversationis suae multo tempore dederint. Sicut igitur id quod iam perfectum est, praeeminet ei quod ad perfectionem exercetur; ita vita solitariorum, si debite assumatur, praeemine
+
+**[III q. 40 a. 1 ad 3; Lc 6,?]**
+
+[48634] IIIª q. 40 a. 1 ad 3 Ad tertium dicendum quod actio Christi fuit nostra instructio. Et ideo, ut daret exemplum praedicatoribus quod non semper se darent in publicum, ideo quandoque dominus se a turbis retraxit. Quod quidem legitur fecisse propter tria. Quandoque quidem propter corporalem quietem. Unde Marci VI dicitur quod dominus dixit discipulis, venite seorsum in desertum locum, et requiescite pusillum. Erant enim qui veniebant et redibant multi, et nec spatium manducandi habebant. Quandoque vero causa orationis. Unde dicitur Luc. VI, factum est in illis diebus, exiit in montem orare, et erat pernoctans in oratione Dei. Ubi dicit Ambrosius quod ad praecepta virtutis suo nos informat exemplo. Quandoque vero ut doceat favorem humanum vitare. Unde super illud Matth. V, videns Iesus turbas ascendit in montem, dicit Chrysostomus, per hoc quod non in civitate et foro, sed in monte et solitudine sedit, erudivit nos nihil ad ostentationem facere, et a tumultibus abscedere, et maxime cum de necessariis disputare oporteat.

@@ -1,0 +1,21 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0490 (cc 7329): «Marc. IV, 16» (v. 16)
+- Augustinus Hipponensis, Epistulae 185-270 [CSEL], col. 29 (cc 14954): «Marc. 4, 32» (v. 32)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1180C (cc 6956): «Marc. IV, 12» (v. 12)
+- Ambrosius Mediolanensis, Hexaemeron, col. 0174B (cc 6958): «Marc. IV, 14» (v. 14)
+- Ambrosius Mediolanensis, Hexaemeron, col. 0175A (cc 6958): «Marc., IV, 26» (v. 26)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0076D (cc 7170): «Marc. IV» (v. 7)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0042C (cc 21347): «Marc. IV, 25 (nota de Migne)» (v. 25)
+- Hieronymus Stridonensis, Adversus Jovinianum, col. 0322D (cc 7149): «Marc. IV, 9» (v. 9)
+- São Jerônimo (c. 347–420), fora do comentário: mais 8 lugar(es) que citam ou tratam Mc 4, fora do teto.
+- Gregorius I, Moralia II, col. 0241B (cc 8054): «Marc. IV, 26 (nota de Migne)» (v. 26)
+- Gregorius I, Homiliae in Ezechielem, col. 0960B (cc 21412): «Marc. IV, 26» (v. 26)
+- Gregorius I, Homiliae in Ezechielem, col. 0992B (cc 21412): «Marc. IV, 8» (v. 8)
+- São Gregório Magno (c. 540–604): mais 2 lugar(es) que citam ou tratam Mc 4, fora do teto.
+- Leo I, Epistolae, col. 0711B (cc 7630): «Marc. IV, 24» (v. 24)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0636B (cc 11257): «Marc. IV, 24» (v. 24)
+- Maximus Taurinensis, Expositiones de capitulis evangeliorum, col. 0811D (cc 7651): «Marc. IV (nota de Migne)»
+- Eucherius Lugdunensis, Formulae spiritalis intelligentiae, col. 0742C (cc 7549): «Marc. IV, 8» (v. 8)
+- Fulgentius Ruspensis, Epistolae, col. 0428B (cc 7809): «Marc. IV, 22 (nota de Migne)» (v. 22)
+- Outros Padres latinos (vários): mais 7 lugar(es) que citam ou tratam Mc 4, fora do teto.

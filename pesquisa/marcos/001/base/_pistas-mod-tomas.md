@@ -1,0 +1,8 @@
+# Pistas (mod-tomas)
+
+- Santo Tomás, De malo, q. 7 a. 9 ad 4: Mc 1,25 («…ut Chrysostomus dicit; unde et dominus eum vera confitentem de sua deitate prohibuit, sicut habetur Marci I, 25, et Lucae IV, 35. Nec est verbum Diaboli credendum: quia mendax est et mendacii pater, ut dicitur I…») — https://www.corpusthomisticum.org/qdm06.html
+- Santo Tomás, III q. 40 a. 3 co.: Mc 1,? («…ducere. Primo quidem, quia hoc erat congruum praedicationis officio, propter quod venisse se dicit, Marc. I, eamus in proximos vicos et civitates, ut et ibi praedicem, ad hoc enim veni. Oportet autem praedic…») — https://www.corpusthomisticum.org/sth4040.html
+- Santo Tomás, III q. 29 a. 1 arg. 3: Mc 1,? («…um quia per multa evidentia signa postmodum Daemones aliqualiter Christum cognoverunt, unde dicitur Marc. I, quod homo in spiritu immundo exclamavit, dicens, quid nobis et tibi, Iesu Nazarene? Venisti perder…») — https://www.corpusthomisticum.org/sth4027.html
+- Santo Tomás, III q. 59 a. 6 co.: Mc 1,? («…bus torquentur vel hic, vel recluduntur in Inferno. Et hoc etiam pertinet ad hominem Christum. Unde Marci I dicitur quod Daemon clamavit, quid nobis et tibi, Iesu Nazarene? Venisti perdere nos? Tertio, quant…») — https://www.corpusthomisticum.org/sth4053.html
+- Santo Tomás, III q. 38 a. 3 arg. 1: Mc 1,? («…. 3 arg. 1 Ad tertium sic proceditur. Videtur quod in Baptismo Ioannis gratia daretur. Dicitur enim Marci I, fuit Ioannes in deserto baptizans, et praedicans Baptismum poenitentiae in remissionem peccatorum.…») — https://www.corpusthomisticum.org/sth4027.html
+- Santo Tomás: mais 11 lugar(es) citam Mc 1,?.

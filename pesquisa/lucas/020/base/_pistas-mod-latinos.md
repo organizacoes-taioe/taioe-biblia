@@ -1,0 +1,27 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Epistolae, col. 0716 (cc 7300): «Luc. XX, 17» (v. 17)
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0992 (cc 7329): «Luc. XX, 38» (v. 38)
+- Augustinus Hipponensis, Sermones de Sanctis, col. 1260 (cc 7333): «Luc. XX, 36» (v. 36)
+- Santo Agostinho (354–430): mais 14 lugar(es) que citam ou tratam Lc 20, fora do teto.
+- Ambrosius Mediolanensis, Apologia altera prophetae David, col. 0897A (cc 6946): «Luc. XX, 13» (v. 13)
+- Ambrosius Mediolanensis, De excessu fratris sui Satyrus, col. 1342B (cc 6968): «Luc. XX, 38» (v. 38)
+- Ambrosius Mediolanensis, Hexameron [CSEL], col. 13 (cc 14987): «Luc. 20, 21» (v. 21)
+- Santo Ambrósio (c. 340–397): mais 2 lugar(es) que citam ou tratam Lc 20, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Michaeam, col. 1190D (cc 21349): «Luc. XX (nota de Migne)» (v. 15)
+- Hieronymus Stridonensis, Epistolae, col. 0687 (cc 7132): «Luc. 20»
+- Hieronymus Stridonensis, Contra Joannem Hierosolymitanum, col. 0374C (cc 7152): «Luc. XX, 35» (v. 35)
+- São Jerônimo (c. 347–420), fora do comentário: mais 7 lugar(es) que citam ou tratam Lc 20, fora do teto.
+- Gregorius I, Moralia, col. 0850C (cc 21427): «Luc. XX, 46 (nota de Migne)» (v. 46)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0380B (cc 21450): «Luc, XX, 2» (v. 2)
+- Hilarius Pictaviensis, Fragmenta ex opere historico, col. 0630B (cc 6874): «Lucae XX, 25» (v. 25)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0753C (cc 21445): «Luc. XX, 34» (v. 34)
+- Cyprianus Carthaginensis, De habitu virginum, col. 0462A (cc 119): «Luc. XX, 31» (v. 31)
+- Tertullianus, Adversus Marcionem, col. 0452C (cc 63): «Luc. XX» (v. 17)
+- Tertullianus, Adversus Marcionem, col. 0333A (cc 63): «Luc. XX, 36» (v. 36)
+- Tertullianus, Adversus Marcionem, col. 0404D (cc 63): «Luc. XX» (v. 27)
+- Bernardus Claraevallensis, In festo omnium sanctorum, col. 0482A (cc 11236): «Luc. XX» (v. 33)
+- Beda, De schematibus et tropis sacrae Scripturae, col. 0186B (cc 8447): «Luc. XX» (v. 36)
+- Isidorus Hispalensis, Allegoriae sacrae Scripturae, col. 0122B (cc 8202): «Luc. XX (nota de Migne)» (v. 9)
+- Beda, Hexaemeron, col. 0111B (cc 8466): «Luc. XX, 9 (nota de Migne)» (v. 9)
+- Outros Padres latinos (vários): mais 5 lugar(es) que citam ou tratam Lc 20, fora do teto.
