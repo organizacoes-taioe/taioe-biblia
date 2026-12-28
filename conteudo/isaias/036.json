@@ -4,138 +4,105 @@
  "estado": "em revisão",
  "atualizado": "2026-12-28",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "Senaquerib ameaça Jerusalém",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "O discurso ao povo sobre a muralha",
-   "de": 11
-  }
+  {"id": "1", "titulo": "Senaquerib ameaça Jerusalém", "de": 1},
+  {"id": "2", "titulo": "O discurso ao povo sobre a muralha", "de": 11}
  ],
  "texto": [
-  {
-   "s": "Senaquerib ameaça Jerusalém"
-  },
-  {
-   "v": 1,
-   "t": "No décimo quarto ano do rei Ezequias, Senaquerib, rei da Assíria, subiu contra todas as cidades fortificadas de Judá e as tomou."
-  },
-  {
-   "v": 2,
-   "t": "O rei da Assíria enviou de Laquis a Jerusalém, ao rei Ezequias, o Rabsaces, com um poderoso exército. Ele parou junto ao aqueduto do tanque superior, no caminho do campo do Pisoeiro."
-  },
-  {
-   "v": 3,
-   "t": "Saíram ao seu encontro Eliacim, filho de Helcias, mordomo do palácio, Sobna, o escriba, e Joaé, filho de Asaf, o arauto."
-  },
-  {
-   "v": 4,
-   "t": "O Rabsaces lhes disse: Dizei a Ezequias: Assim diz o grande rei, o rei da Assíria: Que confiança é essa em que te apoias?",
-   "np": 1
-  },
-  {
-   "v": 5,
-   "t": "Eu digo: não passam de palavras o teu conselho e a tua força para a guerra. Em quem confias, para te revoltares contra mim?"
-  },
-  {
-   "v": 6,
-   "t": "Confias no Egito, essa cana rachada, que penetra e fura a mão de quem nela se apoia? Assim é o faraó, rei do Egito, para todos os que nele confiam."
-  },
-  {
-   "v": 7,
-   "t": "E, se me disseres: Confiamos no Senhor nosso Deus, não foi dele que Ezequias suprimiu os lugares altos e os altares, dizendo a Judá e a Jerusalém: Adorareis diante deste altar?"
-  },
-  {
-   "v": 8,
-   "t": "Agora, pois, faze uma aposta com o meu senhor, o rei da Assíria: eu te darei dois mil cavalos, se puderes encontrar cavaleiros para montá-los!"
-  },
-  {
-   "v": 9,
-   "t": "Como poderias repelir um só governador, o menor dos servos do meu senhor? E confias no Egito por causa dos carros e dos cavaleiros!"
-  },
-  {
-   "v": 10,
-   "t": "E, além disso, foi sem o Senhor que subi contra esta terra para destruí-la? Foi o Senhor que me disse: Sobe contra esta terra e destrói-a!"
-  },
-  {
-   "s": "O discurso ao povo sobre a muralha"
-  },
-  {
-   "v": 11,
-   "t": "Eliacim, Sobna e Joaé disseram ao Rabsaces: Fala aos teus servos em aramaico, porque nós o entendemos; não nos fales em judaico, aos ouvidos do povo que está sobre a muralha."
-  },
-  {
-   "v": 12,
-   "t": "Mas o Rabsaces respondeu: Foi ao teu senhor e a ti que o meu senhor me mandou dizer estas palavras? Não foi antes aos homens que estão sentados sobre a muralha, condenados como vós a comer os próprios excrementos e a beber a própria urina?"
-  },
-  {
-   "v": 13,
-   "t": "Então o Rabsaces pôs-se de pé e gritou em alta voz, em judaico: Ouvi as palavras do grande rei, o rei da Assíria!",
-   "np": 1
-  },
-  {
-   "v": 14,
-   "t": "Assim diz o rei: Que Ezequias não vos engane, porque ele não poderá livrar-vos!"
-  },
-  {
-   "v": 15,
-   "t": "Que Ezequias não vos faça confiar no Senhor, dizendo: O Senhor certamente nos livrará, e esta cidade não será entregue nas mãos do rei da Assíria."
-  },
-  {
-   "v": 16,
-   "t": "Não ouçais Ezequias! Porque assim diz o rei da Assíria: Fazei a paz comigo e rendei-vos a mim, e cada um comerá da sua vinha e da sua figueira, e beberá da água da sua cisterna,"
-  },
-  {
-   "v": 17,
-   "t": "até que eu venha e vos leve para uma terra semelhante à vossa, terra de trigo e de vinho, terra de pão e de vinhas."
-  },
-  {
-   "v": 18,
-   "t": "Que Ezequias não vos engane, dizendo: O Senhor nos livrará! Acaso os deuses das nações livraram cada um a sua terra da mão do rei da Assíria?"
-  },
-  {
-   "v": 19,
-   "t": "Onde estão os deuses de Emat e de Arfad? Onde estão os deuses de Sefarvaim? Acaso livraram Samaria da minha mão?"
-  },
-  {
-   "v": 20,
-   "t": "Qual dentre todos os deuses destes países livrou a sua terra da minha mão, para que o Senhor possa livrar Jerusalém da minha mão?"
-  },
-  {
-   "v": 21,
-   "t": "Eles ficaram calados e não lhe responderam uma palavra, porque o rei tinha dado esta ordem: Não lhe respondais.",
-   "np": 1
-  },
-  {
-   "v": 22,
-   "t": "Então Eliacim, filho de Helcias, mordomo do palácio, Sobna, o escriba, e Joaé, filho de Asaf, o arauto, foram ter com Ezequias, com as vestes rasgadas, e lhe contaram as palavras do Rabsaces."
-  }
+  {"s": "Senaquerib ameaça Jerusalém"},
+  {"v": 1, "t": "No décimo quarto ano do rei Ezequias, Senaquerib, rei da Assíria, subiu contra todas as cidades fortificadas de Judá e as tomou."},
+  {"v": 2, "t": "O rei da Assíria enviou de Laquis a Jerusalém, ao rei Ezequias, o Rabsaces, com um poderoso exército. Ele parou junto ao aqueduto do tanque superior, no caminho do campo do Pisoeiro."},
+  {"v": 3, "t": "Saíram ao seu encontro Eliacim, filho de Helcias, mordomo do palácio, Sobna, o escriba, e Joaé, filho de Asaf, o arauto."},
+  {"v": 4, "t": "O Rabsaces lhes disse: Dizei a Ezequias: Assim diz o grande rei, o rei da Assíria: Que confiança é essa em que te apoias?", "np": 1},
+  {"v": 5, "t": "Eu digo: não passam de palavras o teu conselho e a tua força para a guerra. Em quem confias, para te revoltares contra mim?"},
+  {"v": 6, "t": "Confias no Egito, essa cana rachada, que penetra e fura a mão de quem nela se apoia? Assim é o faraó, rei do Egito, para todos os que nele confiam."},
+  {"v": 7, "t": "E, se me disseres: Confiamos no Senhor nosso Deus, não foi dele que Ezequias suprimiu os lugares altos e os altares, dizendo a Judá e a Jerusalém: Adorareis diante deste altar?"},
+  {"v": 8, "t": "Agora, pois, faze uma aposta com o meu senhor, o rei da Assíria: eu te darei dois mil cavalos, se puderes encontrar cavaleiros para montá-los!"},
+  {"v": 9, "t": "Como poderias repelir um só governador, o menor dos servos do meu senhor? E confias no Egito por causa dos carros e dos cavaleiros!"},
+  {"v": 10, "t": "E, além disso, foi sem o Senhor que subi contra esta terra para destruí-la? Foi o Senhor que me disse: Sobe contra esta terra e destrói-a!"},
+  {"s": "O discurso ao povo sobre a muralha"},
+  {"v": 11, "t": "Eliacim, Sobna e Joaé disseram ao Rabsaces: Fala aos teus servos em aramaico, porque nós o entendemos; não nos fales em judaico, aos ouvidos do povo que está sobre a muralha."},
+  {"v": 12, "t": "Mas o Rabsaces respondeu: Foi ao teu senhor e a ti que o meu senhor me mandou dizer estas palavras? Não foi antes aos homens que estão sentados sobre a muralha, condenados como vós a comer os próprios excrementos e a beber a própria urina?"},
+  {"v": 13, "t": "Então o Rabsaces pôs-se de pé e gritou em alta voz, em judaico: Ouvi as palavras do grande rei, o rei da Assíria!", "np": 1},
+  {"v": 14, "t": "Assim diz o rei: Que Ezequias não vos engane, porque ele não poderá livrar-vos!"},
+  {"v": 15, "t": "Que Ezequias não vos faça confiar no Senhor, dizendo: O Senhor certamente nos livrará, e esta cidade não será entregue nas mãos do rei da Assíria."},
+  {"v": 16, "t": "Não ouçais Ezequias! Porque assim diz o rei da Assíria: Fazei a paz comigo e rendei-vos a mim, e cada um comerá da sua vinha e da sua figueira, e beberá da água da sua cisterna,"},
+  {"v": 17, "t": "até que eu venha e vos leve para uma terra semelhante à vossa, terra de trigo e de vinho, terra de pão e de vinhas."},
+  {"v": 18, "t": "Que Ezequias não vos engane, dizendo: O Senhor nos livrará! Acaso os deuses das nações livraram cada um a sua terra da mão do rei da Assíria?"},
+  {"v": 19, "t": "Onde estão os deuses de Emat e de Arfad? Onde estão os deuses de Sefarvaim? Acaso livraram Samaria da minha mão?"},
+  {"v": 20, "t": "Qual dentre todos os deuses destes países livrou a sua terra da minha mão, para que o Senhor possa livrar Jerusalém da minha mão?"},
+  {"v": 21, "t": "Eles ficaram calados e não lhe responderam uma palavra, porque o rei tinha dado esta ordem: Não lhe respondais.", "np": 1},
+  {"v": 22, "t": "Então Eliacim, filho de Helcias, mordomo do palácio, Sobna, o escriba, e Joaé, filho de Asaf, o arauto, foram ter com Ezequias, com as vestes rasgadas, e lhe contaram as palavras do Rabsaces."}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "apos": "Ezequias",
-   "texto": "A narrativa dos capítulos 36 a 39 está também, quase igual, no segundo livro dos Reis (18,13–20,19). A invasão foi em 701 antes de Cristo.",
-   "origem": "projeto antigo, revista"
-  },
-  {
-   "id": "n02",
-   "v": 2,
-   "apos": "Rabsaces",
-   "texto": "Rabsaces é o título de um alto funcionário assírio, o chefe dos copeiros.",
-   "origem": "projeto antigo, revista"
-  },
-  {
-   "id": "n03",
-   "v": 11,
-   "apos": "aramaico",
-   "texto": "O aramaico era a língua da diplomacia; o povo de Jerusalém só falava hebraico.",
-   "origem": "como em 2 Rs 18,26"
-  }
+  {"id": "n01", "v": 1, "apos": "Ezequias", "texto": "A narrativa dos capítulos 36 a 39 está também, quase igual, no segundo livro dos Reis (18,13–20,19). A invasão foi em 701 antes de Cristo.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 2, "apos": "Rabsaces", "texto": "Rabsaces é o título de um alto funcionário assírio, o chefe dos copeiros.", "origem": "projeto antigo, revista"},
+  {"id": "n03", "v": 11, "apos": "aramaico", "texto": "O aramaico era a língua da diplomacia; o povo de Jerusalém só falava hebraico.", "origem": "como em 2 Rs 18,26"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "cana-rachada",
+     "titulo": "A cana rachada do Egito: apoiar-se no que se quebra",
+     "versiculos": [6, 7],
+     "itens": [
+      {"id": "agostinho-salmos-36-6-cana-da-prosperidade", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Comentários aos Salmos (Enarrationes in Psalmos)", "passagem": "sobre o Salmo 83 (com Is 36,6) (PL 36–37, col. 1058–1059)", "texto": "De que modo, pois, se há de evitar e temer essa mesma sedutora, para que não te engane com os seus afagos? Não te apoies em um bastão de cana; pois também isto está escrito: que alguns se apoiam em um bastão de cana. Não te fies: é frágil aquilo em que te encostas; quebra-se e te mata.", "link": "https://mlat.uzh.ch/browser/cps_2.AugHip.EnInPs2", "original": "Quomodo ergo, cavenda et timenda est ipsa corruptrix, ne te blandiendo seducat? Ne incumbas in baculum arundinis; nam et hoc scriptum est, quosdam incumbere in baculum arundinis. Noli te credere; fragile est quo niteris, frangitur et interimit te."},
+      {"id": "tomas-isaiam-36-6-cana-meia-verdade", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Exposição sobre Isaías (Expositio super Isaiam ad litteram)", "passagem": "Expositio super Isaiam, cap. 36 (ed. Leonina, t. 28 (Corpus Thomisticum))", "texto": "Eis que confias no bastão de cana: diz isso por zombaria, porque no Egito há muitas canas; diz a verdade, pois os egípcios eram assim, mas é falso que Ezequias tivesse posto neles a sua confiança. Exclui também o auxílio divino: «E, se me responderes». «Aquele cujos altares ele suprimiu»: o que Ezequias fez por religião, o Rabsaces distorce em sacrilégio. Exclui também a força própria: «E agora, rende-te», como quem diz: não tens cavalos nem cavaleiros para poder resistir a um só chefe do exército.", "link": "https://www.corpusthomisticum.org/cis34.html", "original": "Ecce confidis, arundineum, irrisorie, quia in Aegypto multae arundines, verum dicit, quod Aegyptii tales erant. Ezech. 29: fuisti baculus arundineus etc., sed falsum quod Ezechias in eis confiderat, excludendo etiam auxilium divinum: quod si responderis. Cui abstulit. Quod fecit pro religione, pervertit in sacrilegium. Deuter. 12: cave ne offeras etc.; excludendo etiam robur proprium, et nunc trade te; quasi: nec equos habes, nec equites, ut uni principi exercitus resistere possis."},
+      {"id": "jeronimo-ezequiel-36-6-mentira-contra-o-justo", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Ezequiel (In Ezechielem)", "passagem": "sobre Ez 29,6-7 (com Is 36,6) (PL 25, col. 280–281)", "texto": "Que não devemos pedir auxílio ao Egito, a Escritura o atesta também em outro lugar: «Ai dos que descem ao Egito em busca de auxílio!» Desse bastão de cana também Rabsaces fala, lançando-o em vão ao rosto de Ezequias, rei de Judá: «Eis que confias nessa vara de cana quebrada que é o Egito: quem nela se apoia, ela lhe entra na mão. Assim é o faraó, rei do Egito, para todos os que nele confiam.» Ao recordar isso, ele mentia a respeito de um rei justo […]. Estava embriagado pelo cálice de ouro da Babilônia e, por isso, o que era dele atirava ao povo de Deus, que confessava o Senhor.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Quod autem non debeamus ab Aegypto auxilium postulare, et alibi Scriptura testatur: Vae eis qui descendunt in Aegyptum ad auxilium. De istiusmodi baculo arundineo et Rabsaces frustra exprobrat Ezechiae regi Judae dicens: Ecce confidis in virga arundinea atque confracta ista, super Aegypto: cui: qui innixus fuerit, ingreditur in manum ejus. Sic est Pharao rex Aegypti omnibus qui confidunt in eo. Et ille quidem de justo rege mentiebatur ista commemorans, [...] Inebriatus enim erat de aureo calice Babylonis, et idcirco quae sua erant, ingerebat populo Dominum confitenti."}
+     ]
+    },
+    {
+     "id": "tirar-a-esperanca",
+     "titulo": "«Foi o Senhor que me disse»: o inimigo que quer tirar a esperança",
+     "versiculos": [4, 5, 10],
+     "itens": [
+      {"id": "dionisio-isaiam-36-10-falsa-ordem-de-deus", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário a Isaías (Enarratio in Isaiam prophetam)", "passagem": "art. 63, sobre Is 36,10 (Opera omnia, t. 8, Montreuil, 1899)", "texto": "«O Senhor me disse: Sobe contra esta terra e destrói-a.» Isto era falso; mas ele o disse para tirar de Ezequias e do seu povo toda razão de esperar em Deus e toda ocasião de resistir.", "link": "https://archive.org/details/operaomniainunum08deni", "original": "Dominus dixit ad me : Ascende super terram istam, et disperde eam. Hoc falsum fuit; sed idcirco hoc dixit, ut omnem rationem sperandi in Deo, omnemque occasionem repugnandi, auferret Ezechiae et populo ejus."},
+      {"id": "hugo-isaiam-36-4-5-torpor-e-tentacao", "autor": "Hugo de São Caro", "sobre": "dominicano e cardeal (c. 1195–1263), comentador de toda a Bíblia", "obra": "Postila sobre Isaías (Postilla super Isaiam)", "passagem": "sentido moral, sobre Is 36,5 (Opera omnia, t. IV, ed. de 1669)", "texto": "«Em quem confias, para te afastares de mim?» O demônio se esforça muito para que o religioso caia no desânimo da acídia e depois no desespero, pela consideração da sua fraqueza […]. Esforça-se para que caia, porque, enquanto o homem vai de virtude em virtude, o demônio como que lança ao acaso as setas das sugestões; mas, quando o homem já se senta num lugar e, por acídia e torpor, descansa das boas obras, o demônio sabe bem para onde atirar e exercita as suas setas sobre ele como sobre um alvo.", "link": "https://archive.org/details/bub_gb_78lz_oucS0QC", "original": "Super quem habes fiduciam, quia recessisti a me? Diabolus multum laborat, ut Religiosus cadat in accidiam et deinde in desperationem ex consideratione suae debilitatis [...]. Laborat, ut cadat : quia quamdiu homo vadit de virtute in virtutem, Diabolus quasi proiicit sagittas suggestionum in incertum : sed postquam iam homo sedet in uno loco et quiescit a bonis operibus per accidiam et torporem, Diabolus bene scit ubi debet trahere et exercet sagittas suas super eum quasi ad signum."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "imita-os-profetas",
+     "titulo": "«Assim diz o rei»: o tentador que imita os profetas e não desiste",
+     "versiculos": [13, 14],
+     "itens": [
+      {"id": "jeronimo-isaias-36-13-imita-profetas", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Isaías (Commentaria in Isaiam), livro XI", "passagem": "sobre Is 36,4.13 (PL 24, col. 0379D)", "texto": "Nisto se deve notar a arrogância do Rabsaces: como uma força adversária, imita o costume dos profetas. O que estes costumam pôr no começo, «Isto diz o Senhor», para mostrar a autoridade e a grandeza de quem fala, ele agora diz: «Isto diz o grande rei, o rei da Assíria.»", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "In quo arrogantia consideranda Rabsacis, quod velut quaedam contraria fortitudo, imitatur consuetudinem Prophetarum, ut quod illi solent in prologis ponere: Haec dicit Dominus, quo auctoritatem et magnitudinem loquentis ostendat, iste nunc dixerit: Haec dicit rex magnus, rex Assyriorum."},
+      {"id": "hugo-isaiam-36-13-o-tentador-nao-desiste", "autor": "Hugo de São Caro", "sobre": "dominicano e cardeal (c. 1195–1263), comentador de toda a Bíblia", "obra": "Postila sobre Isaías (Postilla super Isaiam)", "passagem": "sentido moral, sobre Is 36,13 (Opera omnia, t. IV, ed. de 1669)", "texto": "«E o Rabsaces pôs-se de pé.» O demônio, embora repelido da primeira vez, não se retira, mas tenta com mais força. Por isso é preciso vigiar continuamente, sem acídia, para lhe resistir: «Irmãos, sede sóbrios e vigiai nas orações, porque o vosso adversário, o demônio, anda ao redor como um leão que ruge, procurando a quem devorar».", "link": "https://archive.org/details/bub_gb_78lz_oucS0QC", "original": "Et stetit Rabsaces. Diabolus, etsi repulsus prima vice, tamen non recedit, sed tentat acrius. Unde continue sine accidia vigilandum est ad resistendum, 1. Pet. 5. b. Fratres, sobrii estote et vigilate in orationibus : quia adversarius vester Diabolus tanquam leo rugiens circuit quaerens, quem devoret"}
+     ]
+    },
+    {
+     "id": "promessas-do-inimigo",
+     "titulo": "«Uma terra semelhante à vossa»: a escravidão escondida em promessas",
+     "versiculos": [16, 17],
+     "itens": [
+      {"id": "cirilo-isaias-36-17-doces-palavras-cativeiro", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário a Isaías (Commentarius in Isaiam prophetam)", "passagem": "sobre Is 36,16-17 (PG 70)", "texto": "Pois é este o sentido de «até que eu venha e vos leve»: gozarão dos seus próprios campos. Ele como que alisa o medo do cativeiro e esconde a aspereza da coisa com palavras enganosas.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20Isaiam%20prophetam.pdf", "original": "Τοῦτο γὰρ τὸ, Ἕως ἔλθω, καὶ λάβω ὑμᾶς. Ἀπολαύσουσι δὲ τῶν ἰδίων ἀγρῶν, καὶ καταλειαίνει ὥσπερ τῆς αἰχμαλωσίας τὸ δεῖμα, καὶ τὸ τραχὺ τοῦ πράγματος ἀπατηλοῖς κατακρύπτει λόγοις,"},
+      {"id": "dionisio-isaiam-36-16-17-ameaca-e-agrado", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário a Isaías (Enarratio in Isaiam prophetam)", "passagem": "art. 63, sobre Is 36,16-17 (Opera omnia, t. 8, Montreuil, 1899)", "texto": "Este Rabsaces tenta enganar o povo, ora com ameaças, ora com agrados. Por isso, depois das ameaças anteriores, fala agora com brandura, para que os contrários, postos lado a lado, movam com mais força, e se tenha mais horror ao mal quando se lhe propõe o bem oposto.", "link": "https://archive.org/details/operaomniainunum08deni", "original": "Rabsaces iste nunc minis, nunc blandimentis conatur decipere populum. Inde post comminationes praedictas, jam blande profatur, quatenus opposita juxta se posita fortius moveant, et malum amplius abhorreatur, proposito bono sibi contrario."},
+      {"id": "lapide-isaiam-36-16-escravidao-chamada-bencao", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Isaías (Commentaria in Isaiam prophetam)", "passagem": "sobre Is 36,16 (Paris, Vivès, t. XI, 1866)", "texto": "«Fazei comigo a bênção.» […] A servidão, que por si era odiosa, ele a encobre com o nome de bênção, para atraí-los mais. Assim também faz o demônio.", "link": "https://archive.org/details/commentariainscr11lapi", "original": "Facite mecum benedictionem. [...] Servitutem, quae per se odiosa erat, benedictionis nomine tegit, ut magis ad se alliciat. Ita facit et daemon."}
+     ]
+    },
+    {
+     "id": "deus-vivo",
+     "titulo": "O Deus vivo posto entre os ídolos das nações",
+     "versiculos": [18, 19, 20],
+     "itens": [
+      {"id": "cirilo-isaias-36-20-deus-vivo", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário a Isaías (Commentarius in Isaiam prophetam)", "passagem": "sobre Is 36,18-20 (PG 70)", "texto": "O Rabsaces volta a mostrar-se bárbaro no pensamento, carrega nas palavras contra Deus e se ensoberbece porque o assírio tomou muitíssimas cidades das nações e nenhuma foi salva pelos deuses de falso nome que nela havia; mas ignorou que aqueles eram madeira e pedra, obra engenhosa de mão humana, e nada mais. O Deus da Judeia, ou antes, o do mundo inteiro, é um Deus vivo e verdadeiro.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20Isaiam%20prophetam.pdf", "original": "Βαρβαρίζει πάλιν τῇ γνώμῃ Ῥαψάκης, καὶ τοῖς κατὰ Θεοῦ λόγοις ἐμβαρύνεται, καὶ μέγα πεφρόνηκε Ἀσσυρίων πλείστας μὲν ὅσας ἑλόντος πόλεις τῶν ἐθνῶν, σεσωσμένης δὲ οὐδεμιᾶς ὑπὸ τῶν ἐν αὐτῇ ψευδωνύμων θεῶν, ἀλλ' ἠγνόησεν ὅτι ξύλα μὲν ἦσαν ἐκεῖνοι, καὶ λίθοι, καὶ ἀνθρωπείας χειρὸς φιλοτέχνημα, καὶ ἔτερον οὐδέν. Ὁ δέ γε τῆς Ἰουδαίας Θεὸς, μᾶλλον δὲ ὁ τοῦ κόσμου παντὸς, ἔστι Θεὸς ζῶν καὶ ἀληθινὸς,"},
+      {"id": "teodoreto-isaias-36-20-deus-igual-aos-idolos", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário a Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 36,18-20 (texto digital de khazarzar (ed. A. Möhle, 1932))", "texto": "Entre os outros povos, faz menção também de Samaria, gabando-se e dizendo que nenhum deles se mostrou mais forte: nem o rei, nem o general, nem o deus que os protegia. «Vencemos», diz ele, «a todos ao mesmo tempo, homens e deuses; portanto, nem o vosso Deus prevalecerá contra mim.»", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "πρὸς ταῖς ἄλλαις καὶ τῆς Σαμαρείας φέρει τὴν μνήμην βρενθυόμενος καὶ λέγων ὡς οὐδεὶς αὐτῶν ἀμείνων ἐφάνη, οὐ βασιλεύς, οὐ στρατηγός, οὐχ ὁ τούτων προστατεύων θεός· πάντων γάρ φησιν ὁμοῦ καὶ τῶν ἀνθρώπων καὶ τῶν θεῶν ἐκρατήσαμεν, οὐ τοίνυν οὐδὲ ὁ ὑμέτερος περιέσται μου θεός."}
+     ]
+    },
+    {
+     "id": "silencio",
+     "titulo": "«Não lhe respondais»: o silêncio e as vestes rasgadas diante da blasfêmia",
+     "versiculos": [21, 22],
+     "itens": [
+      {"id": "tomas-isaiam-36-21-silencio-do-povo", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Exposição sobre Isaías (Expositio super Isaiam ad litteram)", "passagem": "Expositio super Isaiam, cap. 36 (ed. Leonina, t. 28 (Corpus Thomisticum))", "texto": "Em segundo lugar, apresenta o silêncio prudente do povo: «E calaram-se». Provérbios 11: «Quem engana o seu amigo», etc.; Provérbios 26: «Não respondas ao insensato», etc. «Tinha ordenado»: para que o Rabsaces não multiplicasse as palavras de blasfêmia, nem enganasse o povo.", "link": "https://www.corpusthomisticum.org/cis34.html", "original": "Secundo ponit discretivi populi silentium. Et siluerunt. Prov. 11: qui decipit amicum suum etc., Prov. 26: ne respondeas stulto etc.; praeceperat, ne verba blasphemiae multiplicaret, aut populum deciperet."},
+      {"id": "teodoreto-isaias-36-22-silencio-e-vestes", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário a Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 36,21-22 (texto digital de khazarzar (ed. A. Möhle, 1932))", "texto": "Ao ouvirem essa indizível blasfêmia, Eliacim e os seus não dirigiram palavra alguma ao ímpio, mas, rasgando as vestes, correram ao rei piedoso e, com as palavras e com o aspecto, mostraram-lhe o excesso da blasfêmia.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Ταύτην ἀκούσαντες τὴν ἄρρητον βλασφημίαν οἱ περὶ τὸν Ἐλιακὶμ λόγου μὲν οὐδενὸς μετέδοσαν τῷ δυσσεβεῖ, τὴν ἐσθῆτα δὲ διαρρήξαντες ἔδραμον πρὸς τὸν εὐσεβῆ βασιλέα καὶ ἐδίδαξαν τοῖς τε λόγοις τῷ τε σχήματι τὴν τῆς βλασφημίας ὑπερβολήν."},
+      {"id": "rabano-reis-iii-36-22-vestes-rasgadas", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentário aos livros dos Reis (Commentaria in libros Regum)", "passagem": "sobre 2 Rs 18,37–19,1 (= Is 36,22–37,1) (PL 109, col. 0254D-0255B)", "texto": "Rasgam as vestes porque ouvem o Rabsaces blasfemar; e o rei também rasgou a sua, porque cria que era pelos pecados do povo e pelos seus que o Rabsaces tinha chegado até a porta de Jerusalém.", "link": "https://mlat.uzh.ch/browser/cps_2.RabMau.CoInLiR3", "original": "Scindunt vestimenta sua, quia Rabsacen audiunt blasphemantem; scidit et rex vestem suam, quia pro populi et suis peccatis esse credebat, quod Rabsaces usque ad portam venit Jerusalem,"}
+     ]
+    }
+   ]
+  }
+ }
 }

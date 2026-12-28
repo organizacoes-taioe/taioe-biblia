@@ -4,299 +4,179 @@
  "estado": "em revisão",
  "atualizado": "2026-12-28",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "Ezequias consulta Isaías",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "A carta de Senaquerib e a oração de Ezequias",
-   "de": 8
-  },
-  {
-   "id": "3",
-   "titulo": "O oráculo de Isaías contra Senaquerib",
-   "de": 21
-  },
-  {
-   "id": "4",
-   "titulo": "A libertação de Jerusalém",
-   "de": 36
-  }
+  {"id": "1", "titulo": "Ezequias consulta Isaías", "de": 1},
+  {"id": "2", "titulo": "A carta de Senaquerib e a oração de Ezequias", "de": 8},
+  {"id": "3", "titulo": "O oráculo de Isaías contra Senaquerib", "de": 21},
+  {"id": "4", "titulo": "A libertação de Jerusalém", "de": 36}
  ],
  "texto": [
-  {
-   "s": "Ezequias consulta Isaías"
-  },
-  {
-   "v": 1,
-   "t": "Quando o rei Ezequias ouviu isso, rasgou as vestes, cobriu-se de pano de saco e foi à casa do Senhor."
-  },
-  {
-   "v": 2,
-   "t": "E enviou Eliacim, mordomo do palácio, Sobna, o escriba, e os anciãos dos sacerdotes, cobertos de pano de saco, ao profeta Isaías, filho de Amós."
-  },
-  {
-   "v": 3,
-   "t": "Eles lhe disseram: Assim diz Ezequias: Este é um dia de angústia, de castigo e de afronta: os filhos chegaram à hora do parto, e não há força para dar à luz."
-  },
-  {
-   "v": 4,
-   "t": "Talvez o Senhor teu Deus ouça as palavras do Rabsaces, a quem o rei da Assíria, seu senhor, enviou para insultar o Deus vivo, e o castigue pelas palavras que o Senhor teu Deus ouviu. Eleva, pois, uma oração pelo resto que ainda subsiste."
-  },
-  {
-   "v": 5,
-   "t": "Os servos do rei Ezequias foram ter com Isaías,",
-   "np": 1
-  },
-  {
-   "v": 6,
-   "t": "e Isaías lhes disse: Assim direis ao vosso senhor: Assim diz o Senhor: Não tenhas medo das palavras que ouviste, com as quais os servos do rei da Assíria me insultaram."
-  },
-  {
-   "v": 7,
-   "t": "Eis que porei nele um espírito: ele ouvirá uma notícia e voltará para a sua terra, e na sua terra eu o farei cair à espada."
-  },
-  {
-   "s": "A carta de Senaquerib e a oração de Ezequias"
-  },
-  {
-   "v": 8,
-   "t": "O Rabsaces voltou e encontrou o rei da Assíria atacando Lebna, porque tinha sabido que o rei partira de Laquis."
-  },
-  {
-   "v": 9,
-   "t": "Então o rei ouviu dizer que Taraca, rei da Etiópia, tinha saído para combatê-lo. Ao ouvir isso, enviou mensageiros a Ezequias, para lhe dizer:"
-  },
-  {
-   "v": 10,
-   "t": "Assim direis a Ezequias, rei de Judá: Que o teu Deus, em quem confias, não te engane, dizendo: Jerusalém não será entregue nas mãos do rei da Assíria."
-  },
-  {
-   "v": 11,
-   "t": "Tu mesmo ouviste o que os reis da Assíria fizeram a todos os países, votando-os ao anátema; e tu escaparias?"
-  },
-  {
-   "v": 12,
-   "t": "Acaso os deuses das nações que os meus pais destruíram livraram-nas: Gozã, Harã, Resef e os filhos de Éden, que estavam em Telassar?"
-  },
-  {
-   "v": 13,
-   "t": "Onde estão o rei de Emat, o rei de Arfad e o rei da cidade de Sefarvaim, de Ana e de Ava?"
-  },
-  {
-   "v": 14,
-   "t": "Ezequias recebeu a carta das mãos dos mensageiros e a leu; depois subiu à casa do Senhor e a abriu diante do Senhor.",
-   "np": 1
-  },
-  {
-   "v": 15,
-   "t": "E Ezequias orou ao Senhor, dizendo:"
-  },
-  {
-   "v": 16,
-   "t": "Senhor dos exércitos, Deus de Israel, que estás sentado sobre os querubins, só tu és Deus de todos os reinos da terra; tu fizeste o céu e a terra."
-  },
-  {
-   "v": 17,
-   "t": "Inclina, Senhor, o teu ouvido e ouve; abre, Senhor, os teus olhos e vê; ouve todas as palavras que Senaquerib mandou para insultar o Deus vivo."
-  },
-  {
-   "v": 18,
-   "t": "É verdade, Senhor, que os reis da Assíria devastaram todos os países e as suas terras,"
-  },
-  {
-   "v": 19,
-   "t": "e lançaram ao fogo os seus deuses; é que não eram deuses, mas obra de mãos humanas, madeira e pedra; por isso os destruíram."
-  },
-  {
-   "v": 20,
-   "t": "Agora, pois, Senhor nosso Deus, salva-nos da sua mão, para que todos os reinos da terra saibam que só tu és o Senhor."
-  },
-  {
-   "s": "O oráculo de Isaías contra Senaquerib"
-  },
-  {
-   "v": 21,
-   "t": "Então Isaías, filho de Amós, mandou dizer a Ezequias: Assim diz o Senhor, Deus de Israel: Quanto à oração que me fizeste a respeito de Senaquerib, rei da Assíria,"
-  },
-  {
-   "v": 22,
-   "l": [
-    "esta é a palavra que o Senhor pronunciou contra ele:",
-    "Ela te despreza e zomba de ti,",
-    "a virgem, filha de Sião;",
-    "atrás de ti meneia a cabeça",
-    "a filha de Jerusalém."
-   ]
-  },
-  {
-   "v": 23,
-   "l": [
-    "A quem insultaste e blasfemaste?",
-    "Contra quem levantaste a voz",
-    "e ergueste com altivez os teus olhos?",
-    "Contra o Santo de Israel!"
-   ],
-   "np": 1
-  },
-  {
-   "v": 24,
-   "l": [
-    "Por meio dos teus servos",
-    "insultaste o Senhor,",
-    "e disseste:",
-    "Com a multidão dos meus carros",
-    "subi aos cumes dos montes, às alturas do Líbano;",
-    "cortei os seus cedros mais altos,",
-    "os seus ciprestes mais belos;",
-    "cheguei ao seu cume mais alto,",
-    "à sua floresta mais densa."
-   ]
-  },
-  {
-   "v": 25,
-   "l": [
-    "Cavei poços e bebi as suas águas;",
-    "com a planta dos meus pés",
-    "sequei todos os rios do Egito."
-   ]
-  },
-  {
-   "v": 26,
-   "l": [
-    "Não ouviste",
-    "que fui eu que preparei isto há muito tempo?",
-    "Desde os dias antigos o planejei,",
-    "e agora o fiz acontecer:",
-    "que tu reduzisses a montões de ruínas",
-    "cidades fortificadas."
-   ],
-   "np": 1
-  },
-  {
-   "v": 27,
-   "l": [
-    "Os seus habitantes, sem forças,",
-    "tremeram e ficaram confusos;",
-    "tornaram-se como a erva do campo,",
-    "como a relva verde,",
-    "como o capim dos telhados,",
-    "como um campo antes de o trigo crescer."
-   ]
-  },
-  {
-   "v": 28,
-   "l": [
-    "Eu sei quando te sentas,",
-    "quando sais e quando entras,",
-    "e conheço o teu furor contra mim."
-   ],
-   "np": 1
-  },
-  {
-   "v": 29,
-   "l": [
-    "Porque te enfureceste contra mim,",
-    "e a tua arrogância subiu aos meus ouvidos,",
-    "porei a minha argola no teu nariz",
-    "e o meu freio nos teus lábios,",
-    "e te farei voltar pelo caminho",
-    "por onde vieste."
-   ]
-  },
-  {
-   "v": 30,
-   "l": [
-    "E para ti, Ezequias, este será o sinal:",
-    "este ano comereis o que brotar dos grãos caídos,",
-    "e no segundo ano o que nascer por si mesmo;",
-    "mas no terceiro ano semeai e colhei,",
-    "plantai vinhas e comei os seus frutos."
-   ],
-   "np": 1
-  },
-  {
-   "v": 31,
-   "l": [
-    "O resto que escapou da casa de Judá,",
-    "o que ficou, voltará a lançar raízes para baixo",
-    "e a dar frutos para cima;"
-   ]
-  },
-  {
-   "v": 32,
-   "l": [
-    "porque de Jerusalém sairá um resto,",
-    "e do monte Sião, sobreviventes.",
-    "O zelo do Senhor dos exércitos fará isto."
-   ]
-  },
-  {
-   "v": 33,
-   "l": [
-    "Por isso, assim diz o Senhor a respeito do rei da Assíria:",
-    "Ele não entrará nesta cidade,",
-    "nem atirará nela uma flecha,",
-    "nem a enfrentará com escudo,",
-    "nem levantará contra ela rampas de cerco."
-   ],
-   "np": 1
-  },
-  {
-   "v": 34,
-   "l": [
-    "Pelo caminho por onde veio voltará,",
-    "e nesta cidade não entrará,",
-    "oráculo do Senhor."
-   ]
-  },
-  {
-   "v": 35,
-   "l": [
-    "Protegerei esta cidade e a salvarei,",
-    "por amor de mim e de Davi, meu servo."
-   ]
-  },
-  {
-   "s": "A libertação de Jerusalém"
-  },
-  {
-   "v": 36,
-   "t": "O anjo do Senhor saiu e feriu no acampamento dos assírios cento e oitenta e cinco mil homens. Quando se levantaram de manhã, só havia cadáveres."
-  },
-  {
-   "v": 37,
-   "t": "Senaquerib, rei da Assíria, levantou acampamento, partiu e voltou; e ficou em Nínive."
-  },
-  {
-   "v": 38,
-   "t": "Um dia, quando adorava no templo de Nesroc, seu deus, Adramelec e Sarasar, seus filhos, o mataram à espada e fugiram para a terra de Ararat. E seu filho Asaradon reinou em seu lugar."
-  }
+  {"s": "Ezequias consulta Isaías"},
+  {"v": 1, "t": "Quando o rei Ezequias ouviu isso, rasgou as vestes, cobriu-se de pano de saco e foi à casa do Senhor."},
+  {"v": 2, "t": "E enviou Eliacim, mordomo do palácio, Sobna, o escriba, e os anciãos dos sacerdotes, cobertos de pano de saco, ao profeta Isaías, filho de Amós."},
+  {"v": 3, "t": "Eles lhe disseram: Assim diz Ezequias: Este é um dia de angústia, de castigo e de afronta: os filhos chegaram à hora do parto, e não há força para dar à luz."},
+  {"v": 4, "t": "Talvez o Senhor teu Deus ouça as palavras do Rabsaces, a quem o rei da Assíria, seu senhor, enviou para insultar o Deus vivo, e o castigue pelas palavras que o Senhor teu Deus ouviu. Eleva, pois, uma oração pelo resto que ainda subsiste."},
+  {"v": 5, "t": "Os servos do rei Ezequias foram ter com Isaías,", "np": 1},
+  {"v": 6, "t": "e Isaías lhes disse: Assim direis ao vosso senhor: Assim diz o Senhor: Não tenhas medo das palavras que ouviste, com as quais os servos do rei da Assíria me insultaram."},
+  {"v": 7, "t": "Eis que porei nele um espírito: ele ouvirá uma notícia e voltará para a sua terra, e na sua terra eu o farei cair à espada."},
+  {"s": "A carta de Senaquerib e a oração de Ezequias"},
+  {"v": 8, "t": "O Rabsaces voltou e encontrou o rei da Assíria atacando Lebna, porque tinha sabido que o rei partira de Laquis."},
+  {"v": 9, "t": "Então o rei ouviu dizer que Taraca, rei da Etiópia, tinha saído para combatê-lo. Ao ouvir isso, enviou mensageiros a Ezequias, para lhe dizer:"},
+  {"v": 10, "t": "Assim direis a Ezequias, rei de Judá: Que o teu Deus, em quem confias, não te engane, dizendo: Jerusalém não será entregue nas mãos do rei da Assíria."},
+  {"v": 11, "t": "Tu mesmo ouviste o que os reis da Assíria fizeram a todos os países, votando-os ao anátema; e tu escaparias?"},
+  {"v": 12, "t": "Acaso os deuses das nações que os meus pais destruíram livraram-nas: Gozã, Harã, Resef e os filhos de Éden, que estavam em Telassar?"},
+  {"v": 13, "t": "Onde estão o rei de Emat, o rei de Arfad e o rei da cidade de Sefarvaim, de Ana e de Ava?"},
+  {"v": 14, "t": "Ezequias recebeu a carta das mãos dos mensageiros e a leu; depois subiu à casa do Senhor e a abriu diante do Senhor.", "np": 1},
+  {"v": 15, "t": "E Ezequias orou ao Senhor, dizendo:"},
+  {"v": 16, "t": "Senhor dos exércitos, Deus de Israel, que estás sentado sobre os querubins, só tu és Deus de todos os reinos da terra; tu fizeste o céu e a terra."},
+  {"v": 17, "t": "Inclina, Senhor, o teu ouvido e ouve; abre, Senhor, os teus olhos e vê; ouve todas as palavras que Senaquerib mandou para insultar o Deus vivo."},
+  {"v": 18, "t": "É verdade, Senhor, que os reis da Assíria devastaram todos os países e as suas terras,"},
+  {"v": 19, "t": "e lançaram ao fogo os seus deuses; é que não eram deuses, mas obra de mãos humanas, madeira e pedra; por isso os destruíram."},
+  {"v": 20, "t": "Agora, pois, Senhor nosso Deus, salva-nos da sua mão, para que todos os reinos da terra saibam que só tu és o Senhor."},
+  {"s": "O oráculo de Isaías contra Senaquerib"},
+  {"v": 21, "t": "Então Isaías, filho de Amós, mandou dizer a Ezequias: Assim diz o Senhor, Deus de Israel: Quanto à oração que me fizeste a respeito de Senaquerib, rei da Assíria,"},
+  {"v": 22, "l": ["esta é a palavra que o Senhor pronunciou contra ele:", "Ela te despreza e zomba de ti,", "a virgem, filha de Sião;", "atrás de ti meneia a cabeça", "a filha de Jerusalém."]},
+  {"v": 23, "l": ["A quem insultaste e blasfemaste?", "Contra quem levantaste a voz", "e ergueste com altivez os teus olhos?", "Contra o Santo de Israel!"], "np": 1},
+  {"v": 24, "l": ["Por meio dos teus servos", "insultaste o Senhor,", "e disseste:", "Com a multidão dos meus carros", "subi aos cumes dos montes, às alturas do Líbano;", "cortei os seus cedros mais altos,", "os seus ciprestes mais belos;", "cheguei ao seu cume mais alto,", "à sua floresta mais densa."]},
+  {"v": 25, "l": ["Cavei poços e bebi as suas águas;", "com a planta dos meus pés", "sequei todos os rios do Egito."]},
+  {"v": 26, "l": ["Não ouviste", "que fui eu que preparei isto há muito tempo?", "Desde os dias antigos o planejei,", "e agora o fiz acontecer:", "que tu reduzisses a montões de ruínas", "cidades fortificadas."], "np": 1},
+  {"v": 27, "l": ["Os seus habitantes, sem forças,", "tremeram e ficaram confusos;", "tornaram-se como a erva do campo,", "como a relva verde,", "como o capim dos telhados,", "como um campo antes de o trigo crescer."]},
+  {"v": 28, "l": ["Eu sei quando te sentas,", "quando sais e quando entras,", "e conheço o teu furor contra mim."], "np": 1},
+  {"v": 29, "l": ["Porque te enfureceste contra mim,", "e a tua arrogância subiu aos meus ouvidos,", "porei a minha argola no teu nariz", "e o meu freio nos teus lábios,", "e te farei voltar pelo caminho", "por onde vieste."]},
+  {"v": 30, "l": ["E para ti, Ezequias, este será o sinal:", "este ano comereis o que brotar dos grãos caídos,", "e no segundo ano o que nascer por si mesmo;", "mas no terceiro ano semeai e colhei,", "plantai vinhas e comei os seus frutos."], "np": 1},
+  {"v": 31, "l": ["O resto que escapou da casa de Judá,", "o que ficou, voltará a lançar raízes para baixo", "e a dar frutos para cima;"]},
+  {"v": 32, "l": ["porque de Jerusalém sairá um resto,", "e do monte Sião, sobreviventes.", "O zelo do Senhor dos exércitos fará isto."]},
+  {"v": 33, "l": ["Por isso, assim diz o Senhor a respeito do rei da Assíria:", "Ele não entrará nesta cidade,", "nem atirará nela uma flecha,", "nem a enfrentará com escudo,", "nem levantará contra ela rampas de cerco."], "np": 1},
+  {"v": 34, "l": ["Pelo caminho por onde veio voltará,", "e nesta cidade não entrará,", "oráculo do Senhor."]},
+  {"v": 35, "l": ["Protegerei esta cidade e a salvarei,", "por amor de mim e de Davi, meu servo."]},
+  {"s": "A libertação de Jerusalém"},
+  {"v": 36, "t": "O anjo do Senhor saiu e feriu no acampamento dos assírios cento e oitenta e cinco mil homens. Quando se levantaram de manhã, só havia cadáveres."},
+  {"v": 37, "t": "Senaquerib, rei da Assíria, levantou acampamento, partiu e voltou; e ficou em Nínive."},
+  {"v": 38, "t": "Um dia, quando adorava no templo de Nesroc, seu deus, Adramelec e Sarasar, seus filhos, o mataram à espada e fugiram para a terra de Ararat. E seu filho Asaradon reinou em seu lugar."}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 9,
-   "apos": "Taraca",
-   "texto": "Taraca era o faraó do Egito, de uma dinastia vinda da Etiópia.",
-   "origem": "como em 2 Rs 19,9"
-  },
-  {
-   "id": "n02",
-   "v": 29,
-   "apos": "argola no teu nariz",
-   "texto": "Os assírios levavam os prisioneiros com argolas presas no nariz ou nos lábios.",
-   "origem": "como em 2 Rs 19,28"
-  },
-  {
-   "id": "n03",
-   "v": 30,
-   "apos": "sinal",
-   "texto": "O país, devastado pela invasão, não pôde semear: a vida do campo só volta ao normal no terceiro ano.",
-   "origem": "como em 2 Rs 19,29"
-  }
+  {"id": "n01", "v": 9, "apos": "Taraca", "texto": "Taraca era o faraó do Egito, de uma dinastia vinda da Etiópia.", "origem": "como em 2 Rs 19,9"},
+  {"id": "n02", "v": 29, "apos": "argola no teu nariz", "texto": "Os assírios levavam os prisioneiros com argolas presas no nariz ou nos lábios.", "origem": "como em 2 Rs 19,28"},
+  {"id": "n03", "v": 30, "apos": "sinal", "texto": "O país, devastado pela invasão, não pôde semear: a vida do campo só volta ao normal no terceiro ano.", "origem": "como em 2 Rs 19,29"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "pano-de-saco",
+     "titulo": "O rei vestido de pano de saco: a humildade que pede a oração dos outros",
+     "versiculos": [1, 2],
+     "itens": [
+      {"id": "pedro-damiao-apol-contemptu-37-1-saco", "autor": "São Pedro Damião", "sobre": "cardeal bispo de Óstia (1007–1072), Doutor da Igreja", "obra": "Apologia do desprezo do mundo (Apologeticum de contemptu saeculi), cap. 16", "passagem": "cap. 16 (PL 145, col. 268)", "texto": "Também Ezequias, enquanto estava adornado com as vestes reais, ouviu trêmulo as terríveis ameaças do rei dos assírios; mas logo que ele próprio se cobriu de cilício e não se envergonhou de enviar ao profeta mensageiros vestidos de cilício, alcançou o anúncio da próxima vitória divina e da prosperidade desejada.", "link": "https://mlat.uzh.ch/browser/cps_2.PetDam.ApDeCoS", "original": "Ezechias quoque cultu regio decoratus, terribiles regis Assyriorum minas tremefactus audivit; sed mox ut ipse cilicio tegitur, cilicioque contectos ad prophetam mittere nuntios non erubuit, propinquae divinae victoriae, et optatae prosperitatis oraculum reportavit."},
+      {"id": "tomas-isaiam-37-1-3-humildade-intercessao", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Exposição sobre Isaías (Expositio super Isaiam ad litteram)", "passagem": "Expositio super Isaiam, cap. 37 (ed. Leonina, t. 28 (Corpus Thomisticum))", "texto": "Primeiro narra como Ezequias foi ao lugar de oração, tomando o hábito de humildade: «coberto» de saco, etc. Jonas 3: «Levantou-se do seu trono», etc. Em segundo lugar, não presumindo de elevar por si mesmo a sua oração a Deus, pede ao profeta, por meio de mensageiros, o sufrágio da oração.", "link": "https://www.corpusthomisticum.org/cis34.html", "original": "Primo recitat quomodo adiit orationis locum, assumens humilitatis habitum, obvolutus est et cetera. Jonae 3: surrexit de solio suo et cetera. Secundo non praesumens per se orationem Deo effundere, petit orationis suffragium per nuntios a propheta;"}
+     ]
+    },
+    {
+     "id": "sem-forca-para-o-parto",
+     "titulo": "«Não há força para dar à luz»: os bons propósitos que não chegam às obras",
+     "versiculos": [3],
+     "itens": [
+      {"id": "gregorio-paterio-isaias-37-3-conselhos-sem-forca", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Exposição do Antigo e do Novo Testamento, coligida por Paterio (Expositio Veteris ac Novi Testamenti)", "passagem": "Isaías, cap. 5 (excerto das obras de São Gregório) (PL 79, col. 0816B)", "texto": "Os filhos chegam até o parto quando os bons propósitos avançam até o desejo de realizar a obra. Mas a parturiente não tem força quando alguém, fraco, concebe os propósitos, mas não os leva, pelo parto da obra, a algum proveito.", "link": "https://mlat.uzh.ch/browser/cps_2.PaNoGrI.ExVeAcN", "original": "Filii quippe usque ad partum veniunt, quando apta consilia usque ad desiderium efficiendi operis procedunt. Sed virtutem non habet parturiens, quia dum infirmus quisque consilia concipit, haec ad utilitatem aliquam per partum operis non perducit."},
+      {"id": "teodoreto-isaias-37-3-parto", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário a Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 37,3 (texto digital de khazarzar (ed. A. Möhle, 1932))", "texto": "Nós é que somos a causa da blasfêmia, pois vivemos fora da lei e nos mostramos dignos do castigo. E, no entanto, irritamo-nos com o excesso da blasfêmia e desejamos punir o malvado, mas já não podemos levar a cabo o nosso intento: parecemos uma mulher grávida que sente chegarem as dores, mas, por fraqueza, não consegue dar à luz.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Ἡμεῖς γὰρ αἴτιοι τῆς βλασφημίας παρανόμως βιοῦντες καὶ ἀξίους ἡμᾶς αὐτοὺς ἀποφαίνοντες τῆς τιμωρίας· ἀλλ' ὅμως ὀργιζόμεθα μὲν διὰ τὴν τῆς βλαςφημίας ὑπερβολὴν καὶ κολάσαι τὸν ἀλιτήριον ἐφιέμεθα, ἐπιθεῖναι δὲ τῇ προθυμίᾳ τὸ πέρας οὐκέτι δυνάμεθα καὶ ἐοίκαμεν γυναικὶ κυούσῃ μὲν καὶ δεδεγμένῃ τῶν ὠδίνων τὴν προσβολήν, τεκεῖν δὲ δι' ἀτονίαν οὐ δυναμένῃ."}
+     ]
+    },
+    {
+     "id": "nao-tenhas-medo",
+     "titulo": "«Não tenhas medo»: a oração pelo resto e a resposta de Deus",
+     "versiculos": [4, 5, 6, 7],
+     "itens": [
+      {"id": "dionisio-isaiam-37-4-eleva-a-oracao", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário a Isaías (Enarratio in Isaiam prophetam)", "passagem": "art. 64, sobre Is 37,4 (Opera omnia, t. 8, Montreuil, 1899)", "texto": "Já que estamos em tão grande aflição, eleva uma oração fervorosa, que penetre os céus. Eleva-a, isto é, envia-a ao céu de um coração puro, pelo resto que ainda subsiste.", "link": "https://archive.org/details/operaomniainunum08deni", "original": "Quum in tanta afflictione sumus, idcirco leva orationem ferventem quae penetrat coelos. Hanc leva, id est, de corde puro ad coelum transmitte, pro reliquiis quae repertae sunt"},
+      {"id": "teodoreto-isaias-37-6-partilhei-a-injuria", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário a Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 37,6 (texto digital de khazarzar (ed. A. Möhle, 1932))", "texto": "«Não tenhas medo das palavras que ouviste, com as quais os enviados do rei da Assíria me ultrajaram.» Partilhei contigo o ultraje, partilharei contigo o combate; recebi a blasfêmia, eu aplicarei o castigo.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Μὴ φοβηθῇς ἀπὸ τῶν λόγων ὧν ἤκουσας δι' ὧν ὠνείδισάν με οἱ πρές βεις βασιλέως Ἀσσυρίων. Ἐγώ σοι ἐκοινώνησα τῆς λοιδορίας, ἐγώ σοι κοινωνήσω τῆς μάχης· ἐγὼ τὴν βλασφημίαν ἐδεξάμην, ἐγὼ τὴν τιμωρίαν ἐποίσω."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "carta-diante-do-senhor",
+     "titulo": "A carta aberta diante do Senhor: levar a Deus a aflição",
+     "versiculos": [14, 15],
+     "itens": [
+      {"id": "newman-pps5-16-is37-14-carta-diante-do-senhor", "autor": "São John Henry Newman", "sobre": "cardeal (1801–1890), Doutor da Igreja", "obra": "Sermões paroquiais (Parochial and Plain Sermons)", "passagem": "vol. 5, sermão 16, sobre Is 37,14 (Parochial and Plain Sermons (newmanreader.org))", "texto": "Talvez a dificuldade deles seja real; mas nisto eles diferem dos sinceros: estes procuram a Deus na sua dificuldade, sentindo que só aquele que a impõe pode tirá-la; os insinceros, porém, não gostam de ir a Deus, e para eles a dificuldade é só lucro, pois lhes dá um motivo aparente, uma espécie de desculpa, para não seguir a regra de Deus e decidir do seu próprio modo. Assim Saul seguiu o seu próprio caminho; assim Jeroboão, numa dificuldade, levantou bezerros de ouro e instituiu um culto novo sem ordem de Deus. Ao passo que Ezequias, quando esteve em apuros, tomou a carta de Senaquerib, «subiu à casa do Senhor e a abriu diante do Senhor».", "link": "https://www.newmanreader.org/works/parochial/volume5/sermon16.html", "original": "Perhaps their difficulty may be a real one; but in this they differ from the sincere:—the latter seek God in their difficulty, feeling that He only who imposes it can remove it; but insincere men do not like to go to God; and to them the difficulty is only so much gain, for it gives them an apparent reason, a sort of excuse, for not going by God's rule, but for deciding in their own way. Thus Saul took his own course; thus Jeroboam, when in a difficulty, put up calves of gold and instituted a new worship without Divine command. Whereas, when Hezekiah was in trouble, he took the letter of Sennacherib, \"and went up into the house of the Lord, and spread it before the Lord.\""},
+      {"id": "dionisio-isaiam-37-14-estender-a-carta", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário a Isaías (Enarratio in Isaiam prophetam)", "passagem": "art. 64, sobre Is 37,14 (Opera omnia, t. 8, Montreuil, 1899)", "texto": "Ele estendeu a carta diante do Senhor, que vê todas as coisas, não para que Deus ficasse sabendo de algo novo, mas para despertar mais em si mesmo a devoção e assim merecer com mais abundância a misericórdia de Deus.", "link": "https://archive.org/details/operaomniainunum08deni", "original": "Expandit autem eos coram Domino cuncta cernente, non ut aliquid de novo innotesceret Deo, sed ut in se ipso devotionem amplius excitaret, sicque Dei misericordiam copiosius mereretur."},
+      {"id": "angelomo-reis-37-14-ousadia-na-oracao", "autor": "Angelomo de Luxeuil", "sobre": "monge beneditino de Luxeuil, comentador da Escritura (†c. 855)", "obra": "Comentários aos livros dos Reis (Enarrationes in libros Regum)", "passagem": "sobre 2 Rs 19,14-20 (= Is 37,14-21) (PL 115, col. 527–528)", "texto": "Antes, Ezequias, aterrorizado pelo temor do Senhor, não ousava orar no templo nem derramar livremente as suas súplicas; agora, porém, porque ouve Isaías dizer: «Não temas as palavras que ouviste», e o que se segue, suplica ao Senhor com ousadia.", "link": "https://mlat.uzh.ch/browser/cps_2.AngLux.EnInLiR", "original": "Prius Ezechias Domini timore perterritus, orare in templo non audebat, vel liberas fundere preces: nunc autem, quia audit Isaiam dicentem: « Ne timeas a facie verborum quae audisti, » et reliqua, audacter Dominum deprecatur."}
+     ]
+    },
+    {
+     "id": "sobre-os-querubins",
+     "titulo": "«Que estás sentado sobre os querubins»: a oração ao único Deus",
+     "versiculos": [16, 17],
+     "itens": [
+      {"id": "teodoreto-isaias-37-16-trono-querubins", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário a Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 37,16 (texto digital de khazarzar (ed. A. Möhle, 1932))", "texto": "O assírio, diz ele, te toma por um dos deuses de falso nome; eu, porém, sei que és o Senhor dos exércitos celestes e o Soberano de Israel, que não tens um trono posto aqui embaixo, sobre a terra, mas assentado sobre os querubins.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Ὁ Ἀσσύριός φησιν ἕνα σε τῶν ψευδωνύμων νομίζει θεῶν, ἐγὼ δέ σε οἶδα τῶν δυνάμεων κύριον καὶ τοῦ Ἰσραὴλ δεσπότην, θρόνον ἔχοντα οὐ κάτω που καὶ ἐπὶ γῆς κείμενον ἀλλὰ τοῖς χερουβὶμ ἐπικείμενον."},
+      {"id": "lapide-isaiam-37-16-sobre-os-querubins", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Isaías (Commentaria in Isaiam prophetam)", "passagem": "sobre Is 37,16 (Paris, Vivès, t. XI, 1866)", "texto": "Tu, que te assentas no propiciatório sobre a arca, que é como o teu trono, coberto pela sombra de dois querubins, de onde dás as respostas no Santo dos Santos; com isso se significa simbolicamente que tens submetidos a ti todos os exércitos e coros dos anjos, e como que cavalgas sobre eles.", "link": "https://archive.org/details/commentariainscr11lapi", "original": "Qui sedes in propitiatorio supra arcam, quod est quasi solium tuum obumbratum a duobus Cherubinis, ex quo responsa das in Sancto sanctorum : quo symbolice significatur, te omnes Angelorum acies et choros subditos habere, et quasi eis inequitare."},
+      {"id": "teodoreto-isaias-37-17-sono-de-deus", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário a Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 37,17 (texto digital de khazarzar (ed. A. Möhle, 1932))", "texto": "Já que a divina Escritura chama de sono a paciência de Deus, com razão o admirável rei suplica com estas palavras: «Abre os teus olhos, inclina o teu ouvido, escuta a blasfêmia, vê os ultrajes e ensina-lhe que não és um dos que são chamados deuses.»", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Ἐπειδὴ τοίνυν τὴν τοῦ θεοῦ μακροθυμίαν ὕπνον ἡ θεία προσαγορεύει γραφή, εἰκότως ὁ θαυμάσιος βασιλεὺς ἀντιβολεῖ λέγων. Ἄνοιξον τοὺς ὀφθαλμούς σου καὶ κλῖνον τὸ οὖς σου καὶ τῆς βλασφημίας ἐπάκουσον καὶ τὰ ὀνείδη βλέπε τε καὶ δίδαξον αὐτόν, ὡς οὐχ εἷς εἶ τῶν καλουμένων θεῶν."}
+     ]
+    }
+   ]
+  },
+  "3": {
+   "temas": [
+    {
+     "id": "filha-de-siao",
+     "titulo": "A virgem filha de Sião e a soberba de quem desafia o Santo de Israel",
+     "versiculos": [22, 23],
+     "itens": [
+      {"id": "rabano-reis-37-22-virgem-filha-de-siao", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentários aos livros dos Reis (In libros Regum)", "passagem": "sobre 2 Rs 19,21 (= Is 37,22) (PL 109, col. 256)", "texto": "«Virgem de Sião e filha de Jerusalém»: é chamada virgem e filha porque, enquanto todas as nações adoravam imagens de mortos, só ela conserva a castidade da religião de Deus e o culto de uma só divindade; e, para não o provocar a maior blasfêmia, não lhe respondeu quando estava presente, mas, depois que ele se foi, abanou a cabeça, certa do desagravo, sem temer castigo.", "link": "https://mlat.uzh.ch/browser/cps_2.RabMau.CoInLiR3", "original": "« Virgo Sion et filia Jerusalem, » quae ideo virgo dicitur et filia, quia, cunctis gentibus simulacra mortuorum adorantibus, haec sola conservat castitatem religionis Dei, et unius divinitatis cultum, et quae, ne ad majorem blasphemiam concitaret, praesenti non respondit, post abeuntem movit caput suum, certa de ultione, secura de poena."},
+      {"id": "lapide-isaiam-37-23-contra-o-santo-de-israel", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Isaías (Commentaria in Isaiam prophetam)", "passagem": "sobre Is 37,23 (Paris, Vivès, t. XI, 1866)", "texto": "Que blasfêmia e soberba insensata é esta tua, ó Senaquerib, que ousaste desafiar a Deus e como que provocá-lo para um duelo? Não sabes que ele é o Santo, guarda e protetor de Israel, que não permitirá que a sua santa cidade e o seu templo sejam profanados e manchados por ti?", "link": "https://archive.org/details/commentariainscr11lapi", "original": "Quaenam ista vesana blasphemia et superbia tua, o Sennacherib! quod Deum lacessere, et ad duellum quasi provocare sis ausus? nescis quod ipse sit sanctus Israelis custos et protector, qui non patietur sanctam suam urbem et templum a te pollui et contaminari"}
+     ]
+    },
+    {
+     "id": "instrumento-de-deus",
+     "titulo": "«Desde os dias antigos o planejei»: o soberbo é só instrumento de Deus",
+     "versiculos": [26, 27],
+     "itens": [
+      {"id": "jeronimo-isaias-37-26-instrumento", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Isaías (Commentaria in Isaiam), livro XI", "passagem": "sobre Is 37,26 (PL 24, col. 0387C)", "texto": "Acaso ignoras que isto que fizeste, fizeste por minha vontade, e que eu predisse que aconteceria e ordenei que fosse feito por ti?", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Num ignoras quod haec quae fecisti, mea feceris voluntate, et ego haec futura praedixerim, ac per te facienda mandaverim?"},
+      {"id": "teodoreto-isaias-37-27-erva-sem-fruto", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário a Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 37,27 (texto digital de khazarzar (ed. A. Möhle, 1932))", "texto": "Floresceram, diz ele, pelo tempo que eu quis; depois os despojei do meu cuidado, e perderam a flor que antes tinham. Chama-os de capim e erva por causa da esterilidade.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Ἤνθησάν φησιν ὅσον ἠθέλησα χρόνον, εἶτα τῆς ἐμῆς αὐτοὺς κηδεμονίας ἐγύμνωσα καὶ τὸ πρότερον ἀπέβαλον ἄνθος. Ἄγρωστιν δὲ αὐτοὺς ὀνομάζει καὶ χόρτον διὰ τὴν ἀκαρπίαν."}
+     ]
+    },
+    {
+     "id": "argola-e-freio",
+     "titulo": "A argola no nariz e o freio nos lábios: Deus que segura o inimigo",
+     "versiculos": [29],
+     "itens": [
+      {"id": "gregorio-moralia-33-11-argola-37-29", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Moralia sobre Jó (Moralia in Iob), livro XXXIII", "passagem": "livro XXXIII, cap. 11 (sobre Jó 40,21) (PL 76, col. 0685A-0685B)", "texto": "Por isso com razão se diz pelo profeta, quando é impedido de ferir os israelitas, ao rei da Babilônia: «Porei uma argola nas tuas narinas.» É como se dissesse claramente: tramando insídias, tu resfolegas; mas, não conseguindo realizar o que desejas, levas nas narinas a argola da minha onipotência, de modo que, quando mais ardentemente anseias pela morte dos bons, voltes sem lhes ter tirado a vida.", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.Morali2", "original": "Unde bene per prophetam, cum ab Israelitarum laesione prohibetur, regi Babyloniae dicitur: Ponam circulum in naribus tuis. Ac si aperte diceretur: Cogitando insidias suspiras; sed explere quod appetis non valendo omnipotentiae meae circulum in naribus portas, ut cum bonorum mortem ardentius anhelas, ab eorum vita vacuus redeas."},
+      {"id": "efrem-isaias-37-29-freio-onde-pecou", "autor": "Santo Efrém, o Sírio (atribuído)", "sobre": "diácono de Edessa (c. 306–373), Doutor da Igreja; glosas da cadeia siríaca, de atribuição incerta", "obra": "Explanação sobre o profeta Isaías (In Esaiam prophetam explanatio)", "passagem": "sobre Is 37,29 (J. S. Assemani, Opera omnia, t. II syr.-lat., Roma 1740)", "texto": "Pois o rei ímpio devia ser castigado justamente naqueles membros do corpo com que tinha pecado blasfemando. Com a boca, de fato, ultrajara a divina Majestade, e derramara contra Jerusalém a sua ira, soprando-a como que pelas narinas.", "link": "https://archive.org/details/assemani-et-alii-1732-1746-ephraem-syri-opera-omnia-syr-2", "original": "In illis quippe corporis membris castigandus fuit Rex impius, in quibus blasphemando peccaverat. Ore siquidem divinae Majestati detraxerat, et adversus Ierosolymam iram suam effuderat, et quasi naribus proflaverat"}
+     ]
+    },
+    {
+     "id": "raizes-e-frutos",
+     "titulo": "Raízes para baixo e frutos para cima: o resto que sai de Jerusalém",
+     "versiculos": [31, 32],
+     "itens": [
+      {"id": "teodoreto-isaias-37-32-resto-apostolos", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário a Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 37,32 (texto digital de khazarzar (ed. A. Möhle, 1932))", "texto": "Pois ali floresceu a salvação do mundo inteiro, e o resto que dali saiu, isto é, os divinos apóstolos, converteu a terra inteira ao conhecimento de Deus.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Ἐκεῖ γὰρ ἡ τῆς οἰκουμένης ἤνθησε σωτηρία καὶ τὸ ἐκείνων κατάλειμμα, τουτέστιν· οἱ θεῖοι ἀπόστολοι τὴν οἰκουμένην εἰς θεογνωσίαν ἐπέστρεψαν."},
+      {"id": "bossuet-profissao-is37-32-ciume-que-salva", "autor": "Jacques-Bénigne Bossuet", "sobre": "bispo de Meaux (1627–1704), pregador e escritor; não canonizado", "obra": "Sermão para uma profissão religiosa (Pour une profession)", "passagem": "sobre Is 37,32 (Œuvres oratoires (ed. Lebarq), t. 3)", "texto": "É o profeta Isaías, de quem são estas palavras notáveis: «De Jerusalém sairá um resto, e do monte Sião a salvação: o zelo do Senhor dos exércitos fará isto». Nas ruínas de Jerusalém ficará um grande povo, que Deus livrará da morte, e a salvação aparecerá no monte Sião: o ciúme do Deus dos exércitos fará esta obra. Depois de um oráculo tão claro, já não é permitido duvidar de que foi o ciúme do Deus dos exércitos que salvou o povo fiel.", "link": "https://archive.org/details/uvresoratoiresd03boss", "original": "C'est le prophète Isaïe, dont voici des paroles remarquables (xxxvii, 32) : « De Jérusalem exibunt reliquiae, et salvatio de monte Sion : zelus Domini exercituum faciet istud : Dans les ruines de Jérusalem, il restera un grand peuple, que Dieu délivrera de la mort, et le salut paraîtra en la montagne de Sion : la jalousie du Dieu des armées fera cet ouvrage. » Après un oracle si clair, il n'est plus permis de douter que ce ne soit la jalousie du Dieu des armées qui ait sauvé le peuple fidèle."}
+     ]
+    },
+    {
+     "id": "por-amor-de-davi",
+     "titulo": "«Por amor de mim e de Davi»: a humildade e a força da penitência",
+     "versiculos": [35],
+     "itens": [
+      {"id": "teodoreto-isaias-37-35-davi-humildade", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário a Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 37,35 (texto digital de khazarzar (ed. A. Möhle, 1932))", "texto": "Cabe perguntar por que motivo não mencionou Ezequias, mas Davi. Eu penso que, para lhe conter o orgulho, Deus não atribuiu a ele a causa da salvação, mas a Davi.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Ζητητέον δὲ τί δήποτε οὐ τοῦ Ἐζεκίου ἀλλὰ τοῦ Δαυὶδ ἐμνημόνευσεν· ἐγὼ δὲ οἶμαι ὅτι τὸ φρόνημα κωλύων οὐκ αὐτῷ τὴν αἰτίαν τῆς σωτηρίας ἀλλὰ τῷ Δαυὶδ ἀνατέθεικεν."},
+      {"id": "crisostomo-teodoro-37-35-forca-penitencia", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "A Teodoro decaído (Ad Theodorum lapsum), livro I", "passagem": "sobre Is 37,35 (PG 47)", "texto": "E também a Ezequias, que estava para correr o maior dos perigos, embora fosse justo, promete socorro, outra vez por causa daquele bem-aventurado, dizendo: «Protegerei esta cidade, para salvá-la, por causa de mim e por causa de Davi, meu servo.» Tão grande é a força da penitência!", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/", "original": "Καὶ τῷ Ἐζεκίᾳ δὲ μέλλοντι κινδυνεύειν ὑπὲρ τῶν ἐσχάτων, καίτοι γε ὄντι δικαίῳ, πάλιν διὰ τὸν μακάριον ἐκεῖνον ἐπαγγέλλεται βοηθεῖν, λέγων· «Ὑπερασπιῶ γάρ, φησίν, ὑπὲρ τῆς πόλεως ταύτης τοῦ σῶσαι αὐτήν, δι' ἐμὲ καὶ διὰ Δαυῒδ τὸν δοῦλόν μου.» Τοσαύτη τῆς μετανοίας ἡ ἰσχύς."}
+     ]
+    }
+   ]
+  },
+  "4": {
+   "temas": [
+    {
+     "id": "anjo-do-senhor",
+     "titulo": "O anjo do Senhor e o fim de Senaquerib: a visita silenciosa de Deus",
+     "versiculos": [36, 37, 38],
+     "itens": [
+      {"id": "newman-pps2-10-is37-36-visitacao-silenciosa", "autor": "São John Henry Newman", "sobre": "cardeal (1801–1890), Doutor da Igreja", "obra": "Sermões paroquiais (Parochial and Plain Sermons)", "passagem": "vol. 2, sermão 10, sobre Is 37,36 (Parochial and Plain Sermons (newmanreader.org))", "texto": "A ruína de Senaquerib também foi silenciosa e repentina, quando o seu imenso exército menos a esperava: «O Anjo do Senhor saiu e feriu no acampamento dos assírios cento e oitenta e cinco mil». Baltazar e a Babilônia foram surpreendidos no meio do grande banquete do rei para os seus mil dignitários. Enquanto Nabucodonosor se gloriava, de repente lhe foi tirada a razão.", "link": "https://www.newmanreader.org/works/parochial/volume2/sermon10.html", "original": "The overthrow of Sennacherib was also silent and sudden, when his vast army least expected it: \"The Angel of the Lord went forth, and smote in the camp of the Assyrians a hundred fourscore and five thousand.\" Belshazzar and Babylon were surprised in the midst of the king's great feast to his thousand lords. While Nebuchadnezzar boasted, his reason was suddenly taken from him."},
+      {"id": "salviano-governo-37-36-lingua-blasfema", "autor": "Salviano de Marselha", "sobre": "presbítero de Marselha (c. 400–c. 480); escritor eclesiástico", "obra": "Sobre o governo de Deus (De gubernatione Dei)", "passagem": "livro VI, sobre Is 37,36 (PL 53, col. 0107D)", "texto": "O Rabsaces disse algumas coisas em afronta a Deus; e o Senhor feriu com a matança de cento e oitenta e cinco mil homens aquilo que a língua insolente de um só profano tinha maldito.", "link": "https://mlat.uzh.ch/browser/cps_2.SalMas.DeGuDe", "original": "Rabsaces locutus quaedam est in contumeliam Dei; et centum octoginta quinque millia hominum strage perculit quod unius profani hominis procax lingua maledixit"},
+      {"id": "teodoreto-isaias-37-36-fugitivos-arautos", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário a Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 37,36-37 (texto digital de khazarzar (ed. A. Möhle, 1932))", "texto": "Alguns, porém, escaparam, não porque tivessem vencido a mão do anjo, mas para que se tornassem arautos dignos de fé do que acontecera e proclamassem o poder do Deus dos hebreus.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "τινὲς δὲ ὅμως διέφυγον οὐ τῆς ἀγγελικῆς περιγενόμενοι δεξιᾶς, ἀλλ' ἵνα τῶν συμβεβηκότων κήρυκες ἀξιόχρεοι γένωνται καὶ τοῦ θεοῦ τῶν Ἑβραίων τὸ κράτος κηρύξωσιν."},
+      {"id": "lapide-isaiam-37-37-38-poupado-para-ver", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Isaías (Commentaria in Isaiam prophetam)", "passagem": "sobre Is 37,36-38 (Paris, Vivès, t. XI, 1866)", "texto": "Nesta matança Senaquerib foi poupado, para que o rei soberbo visse a mão e o castigo de Deus sobre os seus e, fugindo vergonhosamente, fosse morto com maior desonra pelos próprios filhos; assim como o Faraó pereceu por último no mar Vermelho.", "link": "https://archive.org/details/commentariainscr11lapi", "original": "In hac clade servatus est Sennacherib, ut superbus rex videret Dei in suos manum et vindictam, utque turpiter fugiens ignominiosius a propriis filiis occideretur : sicut Pharao in mari Rubro ultimus periit"}
+     ]
+    }
+   ]
+  }
+ }
 }
