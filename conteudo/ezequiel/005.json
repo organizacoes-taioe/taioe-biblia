@@ -1,0 +1,81 @@
+{
+ "livro": "ezequiel",
+ "cap": 5,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Os cabelos cortados", "de": 1},
+  {"id": "2", "titulo": "Jerusalém no meio das nações: o julgamento", "de": 5}
+ ],
+ "texto": [
+  {"s": "Os cabelos cortados"},
+  {"v": 1, "t": "E tu, filho do homem, toma uma espada afiada, usa-a como navalha de barbeiro e passa-a sobre a cabeça e a barba; depois toma uma balança e divide os pelos."},
+  {"v": 2, "t": "Queimarás um terço no fogo, no meio da cidade, quando se completarem os dias do cerco; tomarás outro terço e o cortarás com a espada ao redor da cidade; e o último terço espalharás ao vento, e eu desembainharei a espada atrás deles."},
+  {"v": 3, "t": "Tomarás deles um pequeno número e os amarrarás na barra do teu manto;"},
+  {"v": 4, "t": "e destes ainda tomarás alguns, os jogarás no fogo e os queimarás; dali sairá um fogo para toda a casa de Israel."},
+  {"s": "Jerusalém no meio das nações: o julgamento"},
+  {"v": 5, "t": "Assim diz o Senhor Deus: Esta é Jerusalém! Eu a pus no meio das nações, com os países ao seu redor."},
+  {"v": 6, "t": "Mas ela se rebelou contra as minhas normas, com mais impiedade que as nações, e contra os meus estatutos, mais que os países que a rodeiam; pois rejeitaram as minhas normas e não andaram nos meus estatutos."},
+  {"v": 7, "t": "Por isso assim diz o Senhor Deus: Porque fostes mais turbulentos que as nações que vos rodeiam, não andastes nos meus estatutos e não cumpristes as minhas normas, e nem sequer agistes segundo as normas das nações que vos rodeiam,", "np": 1},
+  {"v": 8, "t": "por isso assim diz o Senhor Deus: Eis que também eu estou contra ti, e executarei no meio de ti os meus julgamentos, à vista das nações."},
+  {"v": 9, "t": "Farei em ti o que nunca fiz e o que nunca mais farei, por causa de todas as tuas abominações."},
+  {"v": 10, "t": "Por isso, no meio de ti, os pais comerão os filhos, e os filhos comerão os pais; executarei em ti os meus julgamentos e espalharei a todos os ventos tudo o que restar de ti."},
+  {"v": 11, "t": "Por isso, tão certo como eu vivo, oráculo do Senhor Deus, porque profanaste o meu santuário com todas as tuas coisas detestáveis e com todas as tuas abominações, também eu te rasparei, sem que o meu olho tenha piedade, e não terei compaixão.", "np": 1},
+  {"v": 12, "t": "Um terço de ti morrerá de peste e será consumido pela fome no meio de ti; um terço cairá pela espada ao teu redor; e o outro terço espalharei a todos os ventos, e desembainharei a espada atrás deles."},
+  {"v": 13, "t": "Assim esgotarei a minha ira, saciarei neles o meu furor e ficarei satisfeito; e saberão que eu, o Senhor, falei no meu zelo, quando tiver esgotado neles o meu furor."},
+  {"v": 14, "t": "Farei de ti uma ruína e um objeto de insulto entre as nações que te rodeiam, à vista de todos os que passarem.", "np": 1},
+  {"v": 15, "t": "Serás objeto de insulto e de escárnio, uma lição e um espanto para as nações que te rodeiam, quando eu executar em ti os meus julgamentos com ira, furor e castigos violentos. Eu, o Senhor, falei."},
+  {"v": 16, "t": "Quando eu lançar contra eles as flechas terríveis da fome, que trazem a destruição, e que lançarei para vos destruir, aumentarei a fome sobre vós e quebrarei o sustento do pão;"},
+  {"v": 17, "t": "mandarei contra vós a fome e as feras, que te deixarão sem filhos; a peste e o sangue passarão por ti, e farei vir a espada sobre ti. Eu, o Senhor, falei."}
+ ],
+ "notas": [],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "cabelos-cortados",
+     "titulo": "A espada como navalha, a balança e os cabelos",
+     "versiculos": [1, 2, 3],
+     "itens": [
+      {"id": "teodoreto-interpr-ez5-1-balanca", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)", "passagem": "sobre Ez 5,1 (PG 81)", "texto": "As balanças e os pesos são a justiça da sentença de Deus, pois nada fica sem peso nos seus juízos insondáveis.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf", "original": "τὰ δὲ ζυγὰ καὶ σταθμία, τῆς τοῦ Θεοῦ ψήφου τὸ δίκαιον· οὐδὲν γὰρ ἀστάθμητον παρὰ τοῖς ἀνεξερευνήτοις αὐτοῦ κρίμασι."},
+      {"id": "lapide-ez5-o-homem-um-so-cabelo", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao profeta Ezequiel (Commentaria in Ezechielem prophetam)", "passagem": "cap. 5, nota moral (Paris, Vivès, t. XII, 1866)", "texto": "Aprende aqui, no sentido moral, que o homem diante de Deus é como um único fio de cabelo. […] E, no entanto (tal é a bondade de Deus), Deus guarda esses seus cabelos. Pois «nem um cabelo da vossa cabeça se perderá», diz Cristo aos seus apóstolos.", "link": "https://archive.org/details/commentariainscr12lapi", "original": "Moraliter, disce hic hominem coram Deo esse quasi unum pilum. [...] Et tamen (quae Dei est dignatio) pilos hosce suos tuetur Deus. Nam «capillus de capite vestro non peribit», ait Apostolis suis Christus."},
+      {"id": "antonio-sermo-dom1-pos-natal-navalha-confissao", "autor": "Santo Antônio de Pádua", "sobre": "frade franciscano (1195–1231), pregador, Doutor da Igreja", "obra": "Sermões dominicais e festivos (Sermones dominicales et festivi)", "passagem": "Domingo I depois do Natal (sermão 54) (texto latino na Documenta Catholica Omnia)", "texto": "Sobre ela diz o Senhor a Ezequiel: «E tu, filho do homem, toma uma espada afiada», que raspe os pelos, e passa-a pela tua cabeça e pela tua barba. Com a espada da confissão o pecador deve raspar a cabeça, na qual está a mente, para que nenhum pecado fique na consciência, e a barba, na qual se designa a força da boa obra, para que não confie em si, mas no Senhor, de quem vem todo bem.", "link": "https://www.documentacatholicaomnia.eu/03d/1195-1231,_Antonius_Patavinus,_Sermo_054_Dominica_I_Post_Nativitatem_Domini,_LT.pdf", "original": "De quo dicit Dominus Ezechieli: Et tu, fili hominis, sume tibi gladium acutum, radentem pilos, et duces per caput tuum et barbam tuam (Ez 5, 1). Peccator gladio confessionis debet radere caput, in quo mens, ut nullum peccatum remaneat in conscientia, et barbam, in qua boni operis fortitudo designatur, ut non in se sed in Domino, a quo est omne bonum, confidat."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "no-meio-das-nacoes",
+     "titulo": "«Eu a pus no meio das nações»: a quem mais recebeu, mais se pede",
+     "versiculos": [5, 6, 7, 11],
+     "itens": [
+      {"id": "jeronimo-comm-ez5-5-centro-exemplo", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "livro II, sobre Ez 5,5 (PL 25)", "texto": "Jerusalém foi posta no meio das nações, para que, sendo Deus conhecido na Judeia e grande o seu nome em Israel, todas as nações ao redor seguissem o exemplo dela. Ela, porém, seguindo a impiedade das nações postas à sua volta, chegou a vencê-las no seu crime.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "In medio igitur gentium posita est, ut qui erat notus in Judaea Deus, et in Israel magnum nomen ejus, omnes in circuitu nationes illius sequerentur exempla, quae gentium circa se positarum impietatem secuta, vicit etiam ipsas in scelere suo."},
+      {"id": "tomas-super-salmo-30-maus-cristaos-opobrio-da-igreja", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário aos Salmos (Super Psalmos)", "passagem": "Salmo 30, n. 9 (Corpus Thomisticum (texto latino))", "texto": "Na Igreja há alguns pecadores e de má vida, de modo que, por causa deles, a Igreja é desprezível para os que deveriam aproximar-se. E bem se diz: «mais que todos os inimigos», porque a vida deles se mostra mais torpe que a dos infiéis. Ezequiel 5: «Esta é Jerusalém, eu a pus no meio das nações».", "link": "https://www.corpusthomisticum.org/cps21.html", "original": "in Ecclesia sunt aliqui peccatores et malae vitae, ita quod propter eos Ecclesia est contemptibilis apud illos qui debebant accedere. Et bene, super omnes inimicos, quia turpior apparet vita eorum quam infidelium. Ezech. 5: ista est Hierusalem, in medio gentium posui eam et cetera."},
+      {"id": "jeronimo-comm-ez5-11-sacerdotes", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "livro II, sobre Ez 5,11 (PL 25)", "texto": "O mesmo se deve entender também na Igreja: aos mestres e sacerdotes que agirem com negligência Deus pode dizer todos os dias: «Porque violastes o meu santuário com todas as vossas ofensas e com todas as abominações que praticastes, também eu vos esmagarei e quebrarei, e eu mesmo vos retribuirei o que cometestes contra o meu povo».", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Hoc idem et in Ecclesia intelligendum est, quod magistris et Sacerdotibus, qui egerint negligenter, possit Deus quotidie dicere: Quia sancta mea violastis in cunctis offensionibus vestris, et in universis abominationibus quae egistis, ego quoque vos conteram atque confringam, reddamque per me quod in meum populum perpetrastis."}
+     ]
+    },
+    {
+     "id": "ira-de-deus",
+     "titulo": "«Esgotarei a minha ira»: como entender a ira em Deus",
+     "versiculos": [13],
+     "itens": [
+      {"id": "teodoreto-interpr-ez5-13-impassivel", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)", "passagem": "sobre Ez 5,13 (PG 81)", "texto": "O Ser divino é impassível e totalmente isento de ira; usa, porém, nomes humanos, chamando assim os seus atos de castigo.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf", "original": "Ἀπαθὲς τὸ Θεῖον, καὶ παντελῶς ἀόργητον, τοῖς δὲ ἀνθρωπίνοις ὀνόμασι κέχρηται, τὰς τιμωρητικὰς ἐνεργείας οὕτω προσαγορεύων."},
+      {"id": "dionisio-ez5-saciar-a-ira-rigor-da-justica", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário a Ezequiel (Enarratio in Ezechielem prophetam)", "passagem": "cap. 5, sobre o v. 13 (Opera omnia, t. 9, Montreuil, 1900)", "texto": "«Esgotarei a minha ira», isto é, o rigor da minha justiça, que, pela semelhança do efeito, a saber, de um castigo duríssimo, parece ira a quem o sofre; «e farei repousar neles a minha indignação», isto é, a aversão com que detesto os seus pecados, eu a mostrarei neles por penas merecidas.", "link": "https://archive.org/details/operaomniainunum09deni", "original": "Et complebo furorem meum, id est justitiae meae rigorem, qui propter similitudinem operis, scilicet dirissimae punitionis, furor patienti videtur, et requiescere faciam indignationem meam in eis, id est, detestationem qua peccata eorum detestor, ostendam in eis per digna tormenta."}
+     ]
+    },
+    {
+     "id": "flechas-e-feras",
+     "titulo": "A fome, as feras, a peste e a espada: ameaças que chamam à conversão",
+     "versiculos": [15, 16, 17],
+     "itens": [
+      {"id": "teodoreto-interpr-ez5-16-ameacas", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)", "passagem": "sobre Ez 5,16-17 (PG 81)", "texto": "Repete muitas vezes as mesmas coisas porque quer assustar os ouvintes, para que, pelo medo das dores, os faça voltar à piedade e não precise fazê-los experimentar a ameaça.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf", "original": "Τὰ αὐτὰ πολλάκις λέγει, δεδίξασθαι βουλόμενος τοὺς ἀκούοντας, ἵνα τῷ φόβῳ τῶν ἀλγεινῶν εἰς εὐσέβειαν μεταβάλῃ, καὶ τῆς ἀπειλῆς μὴ ἐπαγάγῃ τὴν πεῖραν."},
+      {"id": "jeronimo-comm-ez5-17-feras-paixoes", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "livro II, sobre Ez 5,17 (PL 25)", "texto": "Também à nossa Jerusalém são enviadas feras ferozes, quando somos entregues a paixões vergonhosas, a um juízo depravado e à consciência dos pecados, que torturam e dilaceram a nossa alma.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Sed et in nostram Jerusalem mittuntur bestiae pessimae, quando tradimur in passiones ignominiae, et in reprobum sensum et conscientiam peccatorum, quae excruciant atque dilacerant animum nostrum."},
+      {"id": "lapide-ez5-sinais-antes-do-castigo", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao profeta Ezequiel (Commentaria in Ezechielem prophetam)", "passagem": "cap. 5, nota moral final (Paris, Vivès, t. XII, 1866)", "texto": "Deus costuma anunciar de antemão, com sinais, as calamidades que virão sobre a sociedade e a Igreja, para advertir os pecadores e incitá-los à penitência, pela qual delas escapem, e para preparar os justos a suportá-las com firmeza.", "link": "https://archive.org/details/commentariainscr12lapi", "original": "Solet Deus signis praeviis futuras reipublicae et Ecclesiae calamitates praemonstrare, ut peccatores moneat, et incitet ad poenitentiam, qua eas evadant; justos vero praemuniat ad eas fortiter tolerandas."}
+     ]
+    }
+   ]
+  }
+ }
+}

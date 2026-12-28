@@ -1,0 +1,69 @@
+# Pistas (mod-papas)
+
+- Lumen gentium (Lc. 12, 48 [nota]), só cita — https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_po.html
+- Lumen gentium (Lc. 12, 48), só cita — https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_po.html
+- "Gaudete et exsultate": Exortação Apostólica sobre a chamada à santidade no mundo atual (19 de março de 2018) (Lc 12, 35), só cita — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html
+- 6 settembre 1989 (Lc 12, 49), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890906.html
+- 25 luglio 1990 (Lc 12, 12), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900725.html
+- 1° agosto 1990 (Lc 12, 49-50), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900801.html
+- 30 settembre 1987 (Lc 12, 8), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870930.html
+- Novo Millennio Ineunte (6 de janeiro de 2001) (Lc 12,32), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/2001/documents/hf_jp-ii_apl_20010106_novo-millennio-ineunte.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Lc 12,32), só cita — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Lumen gentium (Lc 12,32), só cita — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Lc 12,48 [nota]), só cita — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Lc 12,32), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Lumen gentium (Luc. 12, 48 [nota]), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Redemptoris Missio (7 dicembre 1990) (Lc 12,11), só cita — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Messaggio di Benedetto XVI per la Quaresima 2011 (Lc 12,19-20), só cita — http://www.vatican.va/content/benedict-xvi/it/messages/lent/documents/hf_ben-xvi_mes_20101104_lent-2011.html
+- Messaggio di Benedetto XVI per la Quaresima 2012 (Lc 12,21), só cita — http://www.vatican.va/content/benedict-xvi/it/messages/lent/documents/hf_ben-xvi_mes_20111103_lent-2012.html
+- Quaresima 2022: «Non stanchiamoci di fare il bene; se infatti non desistiamo a suo tempo mieteremo. Poiché dunque ne abbiamo l’occasione, operiamo il bene verso tutti» (Gal 6,9-10a) (Lc 12,16-21), só cita — https://www.vatican.va/content/francesco/it/messages/lent/documents/20211111-messaggio-quaresima2022.html
+- Udienza Generale del 24 gennaio 2024 - Catechesi. I vizi e le virtù. 5. L’avarizia (Lc 12,15), só cita — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20240124-udienza-generale.html
+- Giornata Mondiale dei Poveri: Santa Messa (19 novembre 2017) (Lc 12,21), só cita — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20171119_omelia-giornata-mondiale-poveri.html
+- Solennità dell'Epifania del Signore (6 gennaio 2021) (Lc 12,28), só cita — https://www.vatican.va/content/francesco/it/homilies/2021/documents/papa-francesco_20210106_omelia-epifania.html
+- 20 aprile 1988 (Lc 12, 37) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880420.html
+- 13 luglio 1988 (Lc 12, 50) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880713.html
+- 31 agosto 1988 (Lc 12, 50) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880831.html
+- 5 ottobre 1988 (Lc 12, 50) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881005.html
+- 30 novembre 1988 (Lc 12, 49-50) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881130.html
+- 24 maggio 1989 (Luca 12, 12) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890524.html
+- 6 settembre 1989 (Lc 12, 49-50) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890906.html
+- 6 settembre 1989 (Lc 12, 49) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890906.html
+- 29 novembre 1989 (Lc 12, 10) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19891129.html
+- 25 luglio 1990 (Lc 12, 10) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900725.html
+- 19 settembre 1990 (Lc 12, 10) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900919.html
+- 17 ottobre 1990 (Lc 12, 49) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19901017.html
+- 31 ottobre 1990 (Lc 12, 10) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19901031.html
+- 13 marzo 1991 (Lc 12, 11-13) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910313.html
+- 10 aprile 1991 (Lc 12, 49) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910410.html
+- Laborem Exercens (14 de setembro de 1981) (Lc 12, 42-48 [nota]) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_14091981_laborem-exercens.html
+- Evangelium Vitae (25 de março de 1995) (Lc 12, 20) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Exortação Apostólica Dilexi Te do Santo Padre Leão XIV sobre o amor para com os pobres (4 de outubro de 2025) (Lc 12, 33) — http://www.vatican.va/content/leo-xiv/pt/apost_exhortations/documents/20251004-dilexi-te.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Lc 12, 32) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Lc 12, 32) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Lc 12, 13-21) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- "Gaudete et exsultate": Exortação Apostólica sobre a chamada à santidade no mundo atual (19 de março de 2018) (Lc 12, 16-21) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html
+- Laudato si' (24 de maio de 2015) (Lc 12, 6) — https://www.vatican.va/content/francesco/pt/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html
+- Laudato si' (24 de maio de 2015) (Lc12, 6) — https://www.vatican.va/content/francesco/pt/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html
+- 6 febbraio 2008: Statio e processione penitenziale dalla Basilica di Sant'Anselmo alla Basilica di Santa Sabina - Santa Messa, benedizione e imposizione delle Ceneri (Lc 12,50) — http://www.vatican.va/content/benedict-xvi/it/homilies/2008/documents/hf_ben-xvi_hom_20080206_ash-wednesday.html
+- 31 maggio 2009: Cappella Papale nella Solennità di Pentecoste (Lc 12,49) — http://www.vatican.va/content/benedict-xvi/it/homilies/2009/documents/hf_ben-xvi_hom_20090531_pentecoste.html
+- 5 novembre 2009: Cappella Papale in suffragio dei Cardinali e Vescovi defunti nel corso dell'anno (Lc 12,36-38) — http://www.vatican.va/content/benedict-xvi/it/homilies/2009/documents/hf_ben-xvi_hom_20091105_suffragio.html
+- 5 novembre 2009: Cappella Papale in suffragio dei Cardinali e Vescovi defunti nel corso dell'anno (Lc 12,35-36) — http://www.vatican.va/content/benedict-xvi/it/homilies/2009/documents/hf_ben-xvi_hom_20091105_suffragio.html
+- 23 maggio 2010: Cappella Papale nella Solennità di Pentecoste (Lc 12,49) — http://www.vatican.va/content/benedict-xvi/it/homilies/2010/documents/hf_ben-xvi_hom_20100523_pentecoste.html
+- 3 novembre 2011: Cappella Papale in suffragio dei Cardinali e Vescovi defunti nel corso dell'anno (Lc 12,50) — http://www.vatican.va/content/benedict-xvi/it/homilies/2011/documents/hf_ben-xvi_hom_20111103_suffragio.html
+- Messaggio di Benedetto XVI per la Quaresima 2012 (Lc 12,24) — http://www.vatican.va/content/benedict-xvi/it/messages/lent/documents/hf_ben-xvi_mes_20111103_lent-2012.html
+- 28 febbraio 2001, Mercoledì delle Ceneri (Lc 12,50) — http://www.vatican.va/content/john-paul-ii/it/homilies/2001/documents/hf_jp-ii_hom_20010228_ash-wednesday.html
+- Concelebrazione Eucaristica per il Giubileo dei Giovani (3 agosto 2025) (Lc 12,13-21) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250803-omelia-giubileo-giovani.html
+- Santuario di Santa Maria della Rotonda in Albano: Santa Messa con i Poveri assistiti dalla Diocesi e con gli Operatori della Caritas Diocesana (17 agosto 2025) (Lc 12,51) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250817-omelia-albano.html
+- Santuario di Santa Maria della Rotonda in Albano: Santa Messa con i Poveri assistiti dalla Diocesi e con gli Operatori della Caritas Diocesana (17 agosto 2025) (Lc 12,49) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250817-omelia-albano.html
+- Lumen gentium (Luc. 12,32) — https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_po.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Lc 12,32) — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Udienza Generale dell'11 ottobre 2017: La Speranza cristiana - 36. L’attesa vigilante (Lc 12,35-36) — https://www.vatican.va/content/francesco/it/audiences/2017/documents/papa-francesco_20171011_udienza-generale.html
+- Udienza Generale dell'11 ottobre 2017: La Speranza cristiana - 36. L’attesa vigilante (Lc 12,37) — https://www.vatican.va/content/francesco/it/audiences/2017/documents/papa-francesco_20171011_udienza-generale.html
+- Udienza Generale del 17 marzo 2021: Catechesi sulla preghiera - 26. La preghiera e la Trinità. 2 (Lc 12,49) — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20210317_udienza-generale.html
+- Udienza Generale del 24 gennaio 2024 - Catechesi. I vizi e le virtù. 5. L’avarizia (Lc 12,20) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20240124-udienza-generale.html
+- Udienza Generale del 6 marzo 2024 - Catechesi. I vizi e le virtù. 10. La superbia (Lc 12,44) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20240306-udienza-generale.html
+- Udienza Generale del 10 aprile 2024 - Catechesi. I vizi e le virtù. 14. La fortezza (Lc 12,49) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20240410-udienza-generale.html
+- Santa Messa con i Vescovi della XXVIII GMG e con i Sacerdoti, i Religiosi e i Seminaristi nella Cattedrale di San Sebastiano - Rio de Janeiro (27 luglio 2013) (Lc 12,34) — https://www.vatican.va/content/francesco/it/homilies/2013/documents/papa-francesco_20130727_gmg-omelia-rio-clero.html
+- Celebrazione dei Vespri e Te Deum di ringraziamento per l'anno trascorso (31 dicembre 2014) (Lc 12, 48) — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20141231_te-deum.html
+- Santa Messa nella Solennità del Santissimo Corpo e Sangue di Cristo (Ostia, 3 giugno 2018) (Lc 12,40) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180603_omelia-corpusdomini-ostia.html
+- Quaresima 2022: «Non stanchiamoci di fare il bene; se infatti non desistiamo a suo tempo mieteremo. Poiché dunque ne abbiamo l’occasione, operiamo il bene verso tutti» (Gal 6,9-10a) (Lc 12,33) — https://www.vatican.va/content/francesco/it/messages/lent/documents/20211111-messaggio-quaresima2022.html

@@ -1,0 +1,59 @@
+# Pistas (mod-papas)
+
+- Reconciliatio et Paenitentia (2 de dezembro de 1984) (Mc 2, 3-12 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html
+- 28 ottobre 1987 (Mc 2, 13-14), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871028.html
+- 4 novembre 1987 (Mc 2,1-12), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871104.html
+- 18 novembre 1987 (Mc 2, 1-12), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871118.html
+- 25 novembre 1987 (Mc 2, 1-12), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871125.html
+- 9 dicembre 1987 (Mc 2, 27-28), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871209.html
+- Redemptor Hominis (4 de março de 1979) (Mc 2, 5 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_04031979_redemptor-hominis.html
+- Gaudium et spes (Mc. 2, 19-20 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mc. 2,27 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mc. 2, 19-20 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mc. 2, 19-20 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mc. 2,27 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mc. 2, 19-20 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mc. 2,27 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mc. 2, 19-20 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mc. 2,27 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mc. 2, 19-20 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mc. 2,27 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mc. 2, 19-20 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mc. 2, 19-20), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mc 2,27 [nota]), só cita — cache/2corintios/modernos5/vat/gs.html
+- Gaudium et spes (Mc 2,19-20 [nota]), só cita — cache/2corintios/modernos5/vat/gs.html
+- Gaudium et spes (Mc. 2, 27 [nota]), só cita — cache/2corintios/modernos5/vat/gsla.html
+- Gaudium et spes (Mc. 2, 19-20 [nota]), só cita — cache/2corintios/modernos5/vat/gsla.html
+- Udienza Generale del 4 gennaio 2023 - Catechesi sul Discernimento. 14. L’accompagnamento spirituale (Mc 2,1-5), só cita — https://www.vatican.va/content/francesco/it/audiences/2023/documents/20230104-udienza-generale.html
+- Viaggio Apostolico in Perù: Preghiera dell'Ora Media con Religiose di vita contemplativa nel Santuario del Señor de los Milagros (Lima, 21 gennaio 2018) (Mc 2,1-12), só cita — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180121_omelia-peru-lima-preghiera.html
+- Mulieris Dignitatem (15 agosto 1988) (Mc 2, 19-20), só cita — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- 14 ottobre 1987 (Mc 2, 27-28) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871014.html
+- 16 dicembre 1987 (Mc 2, 5) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871216.html
+- 10 febbraio 1988 (Mc 2, 13-15) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880210.html
+- 17 febbraio 1988 (Mc 2, 10) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880217.html
+- 27 aprile 1988 (Mc 2, 19) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880427.html
+- 3 agosto 1988 (Mc 2, 5) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880803.html
+- 28 settembre 1988 (Mc 2, 6) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880928.html
+- 5 ottobre 1988 (Mc 2, 20) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881005.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Mc 2, 19-20) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Exortação Apostólica Dilexi Te do Santo Padre Leão XIV sobre o amor para com os pobres (4 de outubro de 2025) (Mc 2, 23-28) — http://www.vatican.va/content/leo-xiv/pt/apost_exhortations/documents/20251004-dilexi-te.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Mc 2, 16) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Mc 2, 16) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- Audiência Geral de 9 de agosto de 2017 (Mc 2, 1-12) — https://www.vatican.va/content/francesco/pt/audiences/2017/documents/papa-francesco_20170809_udienza-generale.html
+- Gaudium et spes (Mc. 2,27 [nota]) — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mc. 2, 19-20 [nota]) — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mc. 2,27 [nota]) — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mc. 2, 19-20 [nota]) — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mc. 2, 19-20 [nota]) — cache/levitico/modernos/papas/vat2-gs.html
+- Cappella Papale nella Solennità di Pentecoste (24 maggio 2026) (Mc 2,7) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260524-pentecoste.html
+- Viaggio Apostolico in Spagna: Santa Messa nello Stadio di Gran Canaria (11 giugno 2026) (Mc 2,9) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260611-spagna-messa-gran-canaria.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Mc 2,16) — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Udienza Generale del 19 febbraio 2014 (Mc 2,1-12) — https://www.vatican.va/content/francesco/it/audiences/2014/documents/papa-francesco_20140219_udienza-generale.html
+- Udienza Generale del 9 agosto 2017: La Speranza cristiana - 30. Il perdono divino: motore di speranza (Mc 2,1-12) — https://www.vatican.va/content/francesco/it/audiences/2017/documents/papa-francesco_20170809_udienza-generale.html
+- Udienza Generale del 5 agosto 2020 - Catechesi “Guarire il mondo”: 1. Introduzione (Mc 2,1-12) — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200805_udienza-generale.html
+- Udienza Generale del 5 agosto 2020 - Catechesi “Guarire il mondo”: 1. Introduzione (Mc 2,1-12) — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200805_udienza-generale.html
+- Udienza Generale del 26 maggio 2021: Catechesi sulla preghiera - 35. La certezza di essere ascoltati (Mc 2,1-12) — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20210526_udienza-generale.html
+- Udienza Generale del 10 gennaio 2024 - Catechesi. I vizi e le virtù. 3. La gola (Mc 2,23-26) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20240110-udienza-generale.html
+- Santa Messa nella Parrocchia di Sant'Anna in Vaticano (17 marzo 2013) (Mc 2,17) — https://www.vatican.va/content/francesco/it/homilies/2013/documents/papa-francesco_20130317_omelia-santa-anna.html
+- Sri Lanka - Filippine: Santa Messa (Tacloban International Airport, 17 gennaio 2015) (Mc 2,14) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150117_srilanka-filippine-omelia-tacloban.html
+- Santa Messa per l'apertura della XIV Assemblea Generale Ordinaria del Sinodo dei Vescovi (4 ottobre 2015) (Mc 2,27) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20151004_omelia-apertura-sinodo-vescovi.html

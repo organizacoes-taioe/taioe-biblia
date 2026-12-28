@@ -1,0 +1,97 @@
+{
+ "livro": "ezequiel",
+ "cap": 2,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "A missão do profeta", "de": 1},
+  {"id": "2", "titulo": "O rolo escrito por dentro e por fora", "de": 8}
+ ],
+ "texto": [
+  {"s": "A missão do profeta"},
+  {"v": 1, "t": "Ele me disse: Filho do homem, põe-te de pé, e eu falarei contigo."},
+  {"v": 2, "t": "Enquanto ele me falava, o espírito entrou em mim e me pôs de pé, e ouvi aquele que me falava."},
+  {"v": 3, "t": "Ele me disse: Filho do homem, eu te envio aos filhos de Israel, a nações rebeldes, que se rebelaram contra mim; eles e os seus pais se revoltaram contra mim até o dia de hoje.", "np": 1},
+  {"v": 4, "t": "São filhos de rosto duro e de coração obstinado aqueles a quem eu te envio; e tu lhes dirás: Assim diz o Senhor Deus."},
+  {"v": 5, "t": "Quer escutem, quer não escutem — pois são uma casa rebelde —, saberão que houve um profeta no meio deles."},
+  {"v": 6, "t": "E tu, filho do homem, não tenhas medo deles nem das suas palavras, ainda que estejas entre urtigas e espinhos e mores entre escorpiões; não tenhas medo das suas palavras nem te assustes diante deles, pois são uma casa rebelde.", "np": 1},
+  {"v": 7, "t": "Tu lhes dirás as minhas palavras, quer escutem, quer não escutem, pois são rebeldes."},
+  {"s": "O rolo escrito por dentro e por fora"},
+  {"v": 8, "t": "E tu, filho do homem, escuta o que te digo: não sejas rebelde como essa casa rebelde; abre a boca e come o que te dou."},
+  {"v": 9, "t": "Olhei, e eis que uma mão estava estendida para mim, e nela havia o rolo de um livro."},
+  {"v": 10, "t": "Ele o desenrolou diante de mim: estava escrito por dentro e por fora, e nele estavam escritos lamentações, gemidos e ais."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "homem", "texto": "«Filho do homem» quer dizer aqui ser humano, mortal; é assim que Deus chama Ezequiel em todo o livro.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "filho-do-homem",
+     "titulo": "«Filho do homem»: o vidente não esquece o que é",
+     "versiculos": [1],
+     "itens": [
+      {"id": "teodoreto-ez-1-lembra-te-de-que-es-homem", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)", "passagem": "sobre Ez 2,1 (PG 81)", "texto": "Chama-o filho do homem, como que dizendo: «Não te esqueças da tua natureza por teres sido julgado digno de uma contemplação acima da tua natureza; conhece-te a ti mesmo.»", "link": "https://web.archive.org/web/2024/https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf", "original": "Υἱὸν δὲ ἀνθρώπου προσαγορεύει, μονονουχὶ λέγων, Μὴ ἐπιλάθου τῆς φύσεως τῆς ὑπὲρ τὴν σὴν φύσιν θεωρίας ἀξιωθεὶς, ἀλλὰ γνῶθι σαυτόν·"},
+      {"id": "ruperto-trin-ez-1-filho-do-homem-graca-nao-merito", "autor": "Ruperto de Deutz", "sobre": "abade beneditino (c. 1075–1129), teólogo", "obra": "Sobre a Trindade e as suas obras: Ezequiel (De Trinitate et operibus eius, In Ezechielem prophetam)", "passagem": "livro sobre Ezequiel, cap. 17, sobre Ez 2,1 (PL 167)", "texto": "Ao dizer «filho do homem», lembrava-lhe a sua própria condição, para que não ignorasse que o ter sido admitido à visão celeste era mais graça do que mérito.", "link": "https://mlat.uzh.ch/browser/cps_2.RupTui.DeTrEtO", "original": "Dicendo, fili hominis, admonebat eum propriae conditionis, ne nesciret quod coelesti admissus esset visioni, gratiae magis esse quam meriti."}
+     ]
+    },
+    {
+     "id": "poe-te-de-pe",
+     "titulo": "«O espírito entrou em mim e me pôs de pé»: a graça que levanta",
+     "versiculos": [1, 2],
+     "itens": [
+      {"id": "gregorio-hom-ez-9-2-a-graca-levanta", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Homilias sobre Ezequiel (Homiliae in Hiezechielem prophetam)", "passagem": "livro I, homilia 9, 2 (PL 76)", "texto": "Eis que a voz de Deus mandou ao profeta prostrado que se levantasse. Mas de modo nenhum ele se poderia levantar, se o Espírito do Deus todo-poderoso não tivesse entrado nele, porque, pela graça do Deus todo-poderoso, podemos sim esforçar-nos por fazer o bem, mas não conseguimos realizá-lo se não ajuda aquele que manda.", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.HoInEz", "original": "Ecce divina vox jacenti prophetae jussit ut surgeret. Sed surgere omnino non posset, nisi in hunc omnipotentis Dei spiritus intrasset, quia ex omnipotentis Dei gratia ad bona opera conari quidem possumus, sed haec implere non possumus, si ipse non adjuvat qui jubet."},
+      {"id": "ruperto-trin-ez-1-apostolos-postos-de-pe", "autor": "Ruperto de Deutz", "sobre": "abade beneditino (c. 1075–1129), teólogo", "obra": "Sobre a Trindade e as suas obras: Ezequiel (De Trinitate et operibus eius, In Ezechielem prophetam)", "passagem": "livro sobre Ezequiel, cap. 17, sobre Ez 2,1-2 (PL 167)", "texto": "De certo modo foi dito aos apóstolos: «Ponde-vos de pé»; e de fato o Espírito entrou neles e os pôs de pé, quando aqueles que antes eram fracos e tímidos foram revestidos da força do alto e confirmados pelo Espírito Santo.", "link": "https://mlat.uzh.ch/browser/cps_2.RupTui.DeTrEtO", "original": "Et apostolis utique quodammodo dictum est: State super pedes vestros, et revera ingressus est in eos Spiritus, et statuit eos super pedes suos, quando qui prius erant infirmi et timidi, induti sunt virtute ex alto, confirmati Spiritu sancto"},
+      {"id": "tomas-st-iia-iiae-q171-a1-poe-te-de-pe-profecia", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Suma Teológica (Summa theologiae)", "passagem": "II-II, q. 171, a. 1, ad 4 (Corpus Thomisticum (texto latino))", "texto": "Na profecia se requer que a atenção da mente se eleve para perceber as coisas divinas; por isso se diz em Ezequiel 2: «Filho do homem, põe-te de pé, e falarei contigo.» Essa elevação da atenção se faz pela moção do Espírito Santo; por isso ali se acrescenta: «E o espírito entrou em mim e me pôs de pé.» E, depois que a atenção da mente foi elevada às coisas do alto, ela percebe as coisas divinas; por isso se acrescenta: «E ouvi aquele que me falava.»", "link": "https://www.corpusthomisticum.org/sth3171.html", "original": "in prophetia requiritur quod intentio mentis elevetur ad percipienda divina, unde dicitur Ezech. II, fili hominis, sta super pedes tuos, et loquar tecum. Haec autem elevatio intentionis fit spiritu sancto movente, unde ibi subditur, et ingressus est in me spiritus, et statuit me super pedes meos. Postquam autem intentio mentis elevata est ad superna, percipit divina, unde subditur, et audivi loquentem ad me."},
+      {"id": "tomas-pai-nosso-a4-o-espirito-me-pos-de-pe-fortaleza", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Exposição sobre o Pai-nosso (In orationem dominicam)", "passagem": "artigo 4 (Corpus Thomisticum (texto latino))", "texto": "Essa fortaleza, o Espírito Santo a dá: «Entrou em mim o espírito […] e me pôs de pé» (Ezequiel 2,2). Ora, a fortaleza que o Espírito Santo dá é tal que o coração do homem não desfaleça por medo das coisas necessárias, mas creia firmemente que tudo o que lhe é necessário lhe será dado por Deus.", "link": "https://www.corpusthomisticum.org/csu02.html", "original": "Hanc autem fortitudinem spiritus sanctus dat: Ezech. II, 2: ingressus est in me spiritus [...] et statuit me super pedes meos. Est autem haec fortitudo quam spiritus sanctus dat, ut cor hominis non deficiat timore rerum necessariarum, sed credat firmiter quod omnia quae sunt ei necessaria, ministrentur sibi a Deo."}
+     ]
+    },
+    {
+     "id": "quer-escutem",
+     "titulo": "«Quer escutem, quer não»: Deus não desiste, e o profeta fala",
+     "versiculos": [3, 4, 5, 7],
+     "itens": [
+      {"id": "teodoreto-ez-3-deus-nao-desiste-dos-doentes", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)", "passagem": "sobre Ez 2,3 (PG 81)", "texto": "Depois de inumeráveis impiedades e transgressões, ele não desiste da salvação deles.", "link": "https://web.archive.org/web/2024/https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf", "original": "Μετὰ τὰς μυρίας ἀσεβείας καὶ παρανομίας οὐκ ἀπαγορεύει τὴν σωτηρίαν, ἀλλὰ κατηγορεῖ μὲν καὶ αὐτῶν, καὶ τῶν πατέρων, ὡς ἀθετησάντων, καὶ παραβεβηκότων τὰς συγκειμένας συνθήκας, καὶ μέχρι καὶ τήμερον τῇ πονηρίᾳ προσμεινάντων·"},
+      {"id": "jeronimo-com-ez-5-deus-fala-como-quem-duvida", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "sobre Ez 2,5 (PL 25)", "texto": "Deus diz isto como quem hesita, para mostrar o livre-arbítrio do homem, e para que a presciência do mal ou do bem futuro não torne imutável aquilo que Deus sabe que há de acontecer. Não é porque ele conhece o que virá que temos necessidade de fazer o que ele já sabia; antes, o que havemos de fazer por vontade própria, ele o conhece como futuro, porque é Deus.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Loquitur autem haec Deus ambigentis affectu, ut liberum hominis monstret arbitrium, ne praescientia futurorum mali vel boni immutabile faciat quod Deus futurum noverit. Non enim quia ille ventura cognoscit, necesse est nos facere quod ille praescivit: sed quod nos propria voluntate sumus facturi, ille novit futurum quasi Deus."},
+      {"id": "jeronimo-com-ez-7-pregar-mesmo-aos-maus", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "sobre Ez 2,7 (PL 25)", "texto": "Não se deve deixar de falar, por maus que sejam aqueles a quem falamos; ao contrário, conforme o Apóstolo, preguemos a palavra de Deus «oportuna e inoportunamente», porque pode acontecer que o endurecido se corrija e amoleça, e que o obediente, mudando de vontade, não escute.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Non ergo cessandum, licet mali sint, quibus loquimur; quin secundum Apostolum, opportune, importune verbum Dei praedicemus, quia potest fieri, ut et durus corrigatur ad mollitiem, et qui obediens est, mutata voluntate non audiat."},
+      {"id": "francisco-homilia-trieste-2024-profetas-povo-rebelde", "autor": "Papa Francisco", "sobre": "papa (1936–2025)", "obra": "Homilia em Trieste", "passagem": "7 de julho de 2024 (Ez 2,4) (vatican.va (texto italiano))", "texto": "Para despertar a esperança dos corações abatidos e sustentar as fadigas do caminho, Deus sempre suscitou profetas no meio do seu povo. No entanto, como conta a primeira leitura de hoje, ao narrar-nos a história de Ezequiel, eles encontraram muitas vezes um povo rebelde, «filhos obstinados e de coração endurecido» (Ez 2,4), e foram rejeitados.", "link": "https://www.vatican.va/content/francesco/it/homilies/2024/documents/20240707-trieste-omelia.html", "original": "Per ridestare la speranza dei cuori affranti e sostenere le fatiche del cammino, Dio sempre ha suscitato profeti in mezzo al suo popolo. Eppure, come racconta la Prima Lettura di oggi narrandoci le vicende di Ezechiele, essi hanno trovato spesso un popolo ribelle, «figli testardi e dal cuore indurito» (Ez 2,4), e sono stati rifiutati."}
+     ]
+    },
+    {
+     "id": "escorpioes",
+     "titulo": "«Não tenhas medo»: o profeta entre escorpiões",
+     "versiculos": [6],
+     "itens": [
+      {"id": "gregorio-hom-ez-9-12-auctoridade-para-falar", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Homilias sobre Ezequiel (Homiliae in Hiezechielem prophetam)", "passagem": "livro I, homilia 9, 12 (PL 76)", "texto": "Está claro a que homens perversos é enviado para pregar aquele a quem se manda não temer. E, porque os maus fazem coisas iníquas a quem lhes diz o bem e ainda ameaçam outras, por causa do que fazem se diz: «Não os temas», e, por causa do que ameaçam, acrescenta-se: «nem temas as suas palavras».", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.HoInEz", "original": "Patet ad quam perversos in praedicationem mittitur, qui ne timeat admonetur. Et quia pravi quique bona sibi loquentibus alia iniqua faciunt, et adhuc alia minantur, propter illa quae faciunt dicitur: Ne timeas eos; et propter hoc quod minatur, adjungitur: Neque sermones eorum metuas."},
+      {"id": "teodoreto-ez-6-maus-sem-o-auxilio-de-deus", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)", "passagem": "sobre Ez 2,6 (PG 81)", "texto": "Motivo bastante para desprezá-los é a maldade dos que tentam armar ciladas: pois são transgressores e privados do auxílio divino; não se deve, pois, diz, temer tais homens, ainda que saltem como escorpiões.", "link": "https://web.archive.org/web/2024/https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf", "original": "Ἀρκοῦσα εἰς καταφρόνησιν ἀφορμὴ ἡ τῶν ἐπιβουλεύειν ἐπιχειρούντων πονηρία· παράνομοι γάρ εἰσι, καὶ τῆς θείας ἔρημοι βοηθείας· οὐ δεῖ τοίνυν, φησὶ, τοὺς τοιούτους δεδιέναι, κἂν δίκην σκορπίων ᾄττωσι,"},
+      {"id": "newman-pps-8-10-escorpioes-profetas-confessores", "autor": "São John Henry Newman", "sobre": "cardeal (1801–1890), Doutor da Igreja", "obra": "Sermões paroquiais (Parochial and Plain Sermons), vol. 8", "passagem": "sermão 10, «Endurance of the World’s Censure», sobre Ez 2,6 (Newman Reader)", "texto": "O que aqui se dá a entender como a provação do profeta Ezequiel cumpriu-se, mais ou menos, no caso de todos os profetas. Eles não eram apenas mestres, mas confessores. Não vieram somente para explicar a Lei ou anunciar o Evangelho, mas para advertir e repreender; e não só para repreender, mas para sofrer.", "link": "https://www.newmanreader.org/works/parochial/volume8/sermon10.html", "original": "What is here implied, as the trial of the Prophet Ezekiel, was fulfilled more or less in the case of all the Prophets. They were not Teachers merely, but Confessors. They came not merely to unfold the Law, or to foretell the Gospel, but to warn and rebuke; nor to rebuke only, but to suffer."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "abre-a-boca",
+     "titulo": "«Abre a boca e come o que te dou»: receber a palavra antes de dizê-la",
+     "versiculos": [8],
+     "itens": [
+      {"id": "jeronimo-com-ez-8-boca-aberta-para-comer", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "sobre Ez 2,8 (PL 25)", "texto": "«Abre a boca e come o que te dou.» Torna-te, diz, digno das minhas palavras e recebe o alimento espiritual, para que, como se diz no Evangelho: «Quem tem ouvidos para ouvir, ouça», também aqui se diga: quem tem a boca aberta para comer, coma.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Aperi os tuum, et comede quae ego do tibi. Dignum te, inquit, praebe sermonibus meis, et cibum suscipe spiritualem, ut quomodo in Evangelio dicitur: Qui habet aures audiendi, audiat; et hic dicatur: Qui habet apertum os ad comedendum, comedat."},
+      {"id": "gregorio-hom-ez-9-28-comer-e-pregar", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Homilias sobre Ezequiel (Homiliae in Hiezechielem prophetam)", "passagem": "livro I, homilia 9, 28 (PL 76)", "texto": "Abrimos a nossa boca quando falamos o que é reto, e comemos o que recebemos de Deus, porque o alimento de vida nos é dado e cresce em nós quando começamos a pregar.", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.HoInEz", "original": "Aperimus os nostrum cum recta loquimur; et comedimus quae a Deo accipimus, quia et tribuitur et augetur in nostris sensibus cibus vitae, cum praedicare coeperimus."}
+     ]
+    },
+    {
+     "id": "rolo-dentro-e-fora",
+     "titulo": "O rolo escrito por dentro e por fora, com lamentações",
+     "versiculos": [9, 10],
+     "itens": [
+      {"id": "gregorio-hom-ez-9-30-escrito-dentro-alegoria-fora-historia", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Homilias sobre Ezequiel (Homiliae in Hiezechielem prophetam)", "passagem": "livro I, homilia 9, 30 (PL 76)", "texto": "O livro da palavra divina está escrito por dentro pela alegoria e por fora pela história. Por dentro, pelo sentido espiritual; por fora, pelo simples sentido da letra, adaptado aos que ainda são fracos. […] Por dentro, porque promete bens invisíveis; por fora, porque ordena as coisas visíveis pela retidão dos seus preceitos.", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.HoInEz", "original": "Liber enim sacri eloquii intus scriptus est per allegoriam, foris per historiam. Intus per spiritalem intellectum, foris autem per sensum litterae simplicem, adhuc infirmantibus congruentem. [...] Intus, quia invisibilia promittit; foris, quia visibilia praeceptorum suorum rectitudine disponit."},
+      {"id": "pedro-de-celle-sermao-ez-9-rolo-aberto-na-cruz", "autor": "Pedro de Celle", "sobre": "abade de Saint-Rémi e bispo de Chartres (c. 1115–1183)", "obra": "Sermões (Sermones)", "passagem": "sermão sobre a Ceia do Senhor, sobre Ez 2,9 (PL 202, 758-759)", "texto": "O livro posto pela mão diante do profeta é a Escritura sagrada e evangélica, que, como que enrolada antes da Paixão do Senhor, na sua Ceia foi desenrolada e estendida na cruz, como sobre uma mesa.", "link": "https://mlat.uzh.ch/browser/cps_2.PetCel.Sermon48", "original": "Liber manumissus ad prophetam, sacra et evangelica Scriptura est, quae quasi involuta ante passionem Domini, in coena ejus expansa et expensa in cruce tanquam in mensa"},
+      {"id": "jeronimo-com-ez-10-lamentacoes-do-pastor", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "sobre Ez 2,10 (PL 25)", "texto": "As lamentações são pelos que são chamados à penitência, como Samuel e o apóstolo Paulo choravam e se enlutavam por Saul e pelos coríntios, que desejavam salvar.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Lamentationes, de his qui ad poenitentiam provocantur, sicut Samuel et Apostolus Paulus plangebant atque lugebant Saul et Corinthios, quos salvare cupiebant."}
+     ]
+    }
+   ]
+  }
+ }
+}

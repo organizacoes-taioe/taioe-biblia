@@ -1,0 +1,39 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Epistolae, col. 0740 (cc 7300): «Luc. VI, 37 (nota de Migne)» (v. 37)
+- Augustinus Hipponensis, Sermones de tempore, col. 1041 (cc 7335): «Luc. VI, 37 (nota de Migne)» (v. 37)
+- Augustinus Hipponensis, Sermones de Scripturis, col. 0515 (cc 7334): «Luc. VI, 37» (v. 37)
+- Santo Agostinho (354–430): mais 11 lugar(es) que citam ou tratam Lc 6, fora do teto.
+- Ambrosius Mediolanensis, De Tobia, col. 0780C (cc 6951): «Luc., VI, 34» (v. 34)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 0950A (cc 6956): «Luc. VI, 8 (nota de Migne)» (v. 8)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1058A (cc 6956): «Luc. VI, 21 (nota de Migne)» (v. 21)
+- Santo Ambrósio (c. 340–397): mais 18 lugar(es) que citam ou tratam Lc 6, fora do teto.
+- Hieronymus Stridonensis, Epistolae, col. 0579 (cc 7132): «Luc. 6. 44 (nota de Migne)» (v. 44)
+- Hieronymus Stridonensis, Commentarius in Ecclesiasten, col. 1024C (cc 7151): «Luc. VI, 25 (nota de Migne)» (v. 25)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0361D (cc 7170): «Luc. VI 25 (nota de Migne)» (v. 25)
+- São Jerônimo (c. 347–420), fora do comentário: mais 32 lugar(es) que citam ou tratam Lc 6, fora do teto.
+- Gregorius I, Homiliae in Ezechielem, col. 0957B (cc 21412): «Luc. VI, 27 (nota de Migne)» (v. 27)
+- Gregorius I, Expositio in psalmos poenitentiales, col. 0557D (cc 8104): «Luc. VI, 27» (v. 27)
+- Gregorius I, Commentarii in librum I Regum, col. 0061C (cc 21352): «Luc. VI, 38 (nota de Migne)» (v. 38)
+- São Gregório Magno (c. 540–604): mais 12 lugar(es) que citam ou tratam Lc 6, fora do teto.
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0340B (cc 21450): «Luc. VI» (v. 12)
+- Hilarius Pictaviensis, De Trinitate, col. 0216B (cc 6871): «Luc. VI, 5» (v. 5)
+- Leo I, Sermones, col. 0180A (cc 7631): «Luc. VI, 36 (nota de Migne)» (v. 36)
+- Leo I, Epistolae, col. 0711B (cc 7630): «Luc. VI, 38» (v. 38)
+- Leo I, Sermones, col. 0284C (cc 7631): «Luc. VI, 37» (v. 37)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0744B (cc 21445): «Luc. VI, 22 (nota de Migne)» (v. 22)
+- Cyprianus Carthaginensis, De lapsis, col. 0475B (cc 121): «Luc. VI, 22 (nota de Migne)» (v. 22)
+- Cyprianus Carthaginensis, Epistola de exhortatione martyrii, col. 0673D (cc 129): «Luc. VI, 22 (nota de Migne)» (v. 22)
+- São Cipriano de Cartago (m. 258): mais 2 lugar(es) que citam ou tratam Lc 6, fora do teto.
+- Tertullianus, Adversus Marcionem, col. 0395A (cc 63): «Luc. VI» (v. 28)
+- Tertullianus, De anima, col. 0710B (cc 66): «Luc. VI (nota de Migne)» (v. 27)
+- Tertullianus, De oratione, col. 1163A (cc 47): «Luc, VI, 37» (v. 37)
+- Tertuliano (c. 160–c. 225): mais 11 lugar(es) que citam ou tratam Lc 6, fora do teto.
+- Bernardus Claraevallensis, De praecepto et dispensatione, col. 0893B (cc 11201): «Luc. VI, 23» (v. 23)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0825D (cc 11258): «Luc. VI, 38 (nota de Migne)» (v. 38)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 1078C (cc 11258): «Luc. VI, 36 (nota de Migne)» (v. 36)
+- São Bernardo de Claraval (1090–1153): mais 18 lugar(es) que citam ou tratam Lc 6, fora do teto.
+- Fulgentius Ruspensis, Epistolae, col. 0334C (cc 7809): «Luc. VI, 46 (nota de Migne)» (v. 46)
+- Beda, Hexaemeron, col. 0164B (cc 8466): «Luc. VI, 21 (nota de Migne)» (v. 21)
+- Gaudentius Brixiensis, Sermones, col. 0979B (cc 7088): «Luc. VI, 46 (nota de Migne)» (v. 46)
+- Outros Padres latinos (vários): mais 20 lugar(es) que citam ou tratam Lc 6, fora do teto.

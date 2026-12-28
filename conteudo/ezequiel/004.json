@@ -1,0 +1,86 @@
+{
+ "livro": "ezequiel",
+ "cap": 4,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "O cerco de Jerusalém encenado", "de": 1},
+  {"id": "2", "titulo": "O pão do cerco", "de": 9}
+ ],
+ "texto": [
+  {"s": "O cerco de Jerusalém encenado"},
+  {"v": 1, "t": "E tu, filho do homem, toma um tijolo, põe-no diante de ti e desenha nele uma cidade, Jerusalém."},
+  {"v": 2, "t": "Monta contra ela um cerco: constrói trincheiras, levanta uma rampa, põe acampamentos contra ela e coloca aríetes ao redor."},
+  {"v": 3, "t": "Toma também uma assadeira de ferro e põe-na como um muro de ferro entre ti e a cidade; volta o rosto para ela, e ela ficará sitiada, e tu a cercarás: é um sinal para a casa de Israel."},
+  {"v": 4, "t": "Depois deita-te sobre o lado esquerdo e põe sobre ele a iniquidade da casa de Israel; carregarás a iniquidade deles pelo número de dias em que ficares deitado sobre esse lado.", "np": 1},
+  {"v": 5, "t": "Eu te fixo os anos da iniquidade deles num número de dias: trezentos e noventa dias; e carregarás a iniquidade da casa de Israel."},
+  {"v": 6, "t": "Quando os tiveres completado, tu te deitarás de novo, agora sobre o lado direito, e carregarás a iniquidade da casa de Judá durante quarenta dias; um dia por ano, eu te fixo um dia por ano."},
+  {"v": 7, "t": "Voltarás o rosto para o cerco de Jerusalém, com o braço descoberto, e profetizarás contra ela."},
+  {"v": 8, "t": "Eis que te amarrei com cordas, e não te virarás de um lado para o outro, até completares os dias do teu cerco."},
+  {"s": "O pão do cerco"},
+  {"v": 9, "t": "Toma também trigo, cevada, favas, lentilhas, milhete e espelta, põe tudo numa só vasilha e faze com isso o teu pão; tu o comerás durante os trezentos e noventa dias em que ficares deitado sobre o teu lado."},
+  {"v": 10, "t": "A comida que comerás será pesada: vinte siclos por dia; tu a comerás de tempos em tempos."},
+  {"v": 11, "t": "Beberás também a água medida: a sexta parte de um hin; tu a beberás de tempos em tempos."},
+  {"v": 12, "t": "Tu o comerás como um bolo de cevada; e o cozerás à vista deles sobre excrementos humanos.", "np": 1},
+  {"v": 13, "t": "E o Senhor disse: Assim os filhos de Israel comerão o seu pão impuro entre as nações para onde eu os expulsarei."},
+  {"v": 14, "t": "Eu disse: Ah, Senhor Deus! Eis que eu nunca me contaminei; desde a minha juventude até agora nunca comi animal morto ou despedaçado por feras, e nunca entrou na minha boca carne impura."},
+  {"v": 15, "t": "Ele me respondeu: Pois bem, eu te permito usar esterco de boi em vez de excrementos humanos; sobre ele cozerás o teu pão."},
+  {"v": 16, "t": "E me disse: Filho do homem, eis que vou quebrar o sustento do pão em Jerusalém; eles comerão o pão pesado e com ansiedade, e beberão a água medida e com angústia,", "np": 1},
+  {"v": 17, "t": "para que, faltando o pão e a água, fiquem consternados uns com os outros e definhem na sua iniquidade."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Jerusalém", "texto": "Ezequiel está na Babilônia e encena o cerco de Jerusalém alguns anos antes de ele acontecer (588–587 antes de Cristo).", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 10, "apos": "dia", "texto": "Vinte siclos são cerca de duzentos e trinta gramas.", "origem": "projeto antigo, revista"},
+  {"id": "n03", "v": 11, "apos": "hin", "texto": "A sexta parte de um hin é pouco mais de meio litro.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "tijolo-e-cerco",
+     "titulo": "O tijolo com Jerusalém desenhada e o cerco: o coração de quem ouve",
+     "versiculos": [1, 2],
+     "itens": [
+      {"id": "gregorio-rp-ez4-1-tijolo-coracao", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Regra pastoral (Regula pastoralis)", "passagem": "parte II, cap. 10, sobre Ez 4,1 (PL 77, col. 46C-D)", "texto": "Os santos doutores tomam para si um tijolo quando se apoderam do coração terreno dos ouvintes para os ensinar. Põem esse tijolo diante de si porque o guardam com toda a atenção do espírito. E nele recebem a ordem de desenhar a cidade de Jerusalém, porque, pregando aos corações terrenos, cuidam com o maior empenho de mostrar qual é a visão da paz do alto.", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.RegPas", "original": "Sancti quippe doctores sibi laterem sumunt, quando terrenum auditorum cor, ut doceant, apprehendunt. Quem scilicet laterem coram se ponunt, quia tota illud mentis intentione custodiunt. In quo et civitatem Jerusalem jubentur describere; quia praedicando terrenis cordibus curant summopere quae sit supernae pacis visio demonstrare."},
+      {"id": "gregorio-hez1-ez4-2-rampa", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Homilias sobre Ezequiel (Homiliae in Hiezechielem prophetam)", "passagem": "livro I, homilia 12, 26 (PL 76)", "texto": "Quanto mais a alma começa a desejar as coisas do céu, tanto mais os espíritos malignos, com as suas tentações, amontoam contra ela os pensamentos terrenos.", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.HoInEz", "original": "Quo enim mens desiderare coelestia coeperit, eo in illam maligni spiritus tentationibus suis terrenas amplius cogitationes exaggerant."},
+      {"id": "francisco-de-sales-quaresma-tijolo-jerusalem-coracao", "autor": "São Francisco de Sales", "sobre": "bispo de Genebra (1567–1622), Doutor da Igreja", "obra": "Sermões (Œuvres, ed. de Annecy, t. 8)", "passagem": "esboço autógrafo de sermão da Quaresma, sobre Ez 4,1-2 (Œuvres de saint François de Sales, Annecy, t. 8)", "texto": "O tijolo é o coração do homem, pois é terra; Jerusalém é a beleza e a dignidade da alma e da imagem de Deus, da fé e dos dons de Deus; o conhecimento de Cristo, o ser cristão. «E farás o cerco»: isso acontece quando se mostra ao homem por quantos vícios, pecados e crimes está sitiado.", "link": "https://archive.org/details/oeuvresdesaintfr08fran", "original": "Later est cor hominis, nam terra est; Hierusalem est decor et dignitas animae et imaginis Dei, fidei et donorum Dei; cognitio Christi, esse Christianum. Et ordinabis obsidionem; id fit dum ostenditur homini quot vitiis, peccatis et criminibus obsideatur."}
+     ]
+    },
+    {
+     "id": "assadeira-de-ferro",
+     "titulo": "A assadeira de ferro como muro entre o profeta e a cidade",
+     "versiculos": [3],
+     "itens": [
+      {"id": "gregorio-hez1-ez4-3-muro-zelo", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Homilias sobre Ezequiel (Homiliae in Hiezechielem prophetam)", "passagem": "livro I, homilia 12, 30 (PL 76)", "texto": "Por que o profeta põe essa assadeira como muro de ferro entre si e a cidade, senão porque o mesmo zelo forte que agora está no espírito do mestre é, no dia do juízo final, testemunha entre ele e a alma que ele zela contra os vícios? Assim, ainda que quem é ensinado não queira escutar, o mestre, pelo zelo que mostra, não é réu da negligência do ouvinte.", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.HoInEz", "original": "Sed quid est quod eamdem sartaginem propheta inter se et civitatem murum ferreum ponit, nisi quod idem fortis zelus qui nunc in mente doctoris agitur in die extremi judicii inter eum et animam quam a vitiis zelat testis est? ut etsi audire is qui docetur noluerit, doctor tamen pro zelo quem exhibet de auditoris negligentia reus non sit."},
+      {"id": "teodoreto-interpr-ez4-3-deus-separado", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)", "passagem": "sobre Ez 4,3 (PG 81)", "texto": "Ensina-se que Deus, mesmo presente e vendo o que se faz contra Jerusalém, não lhes concederá providência alguma, mas, como que separado por um muro de ferro, parecerá não ver o que acontece nem ouvir os que suplicam.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf", "original": "διδασκόμενος, ὅτι καὶ παρὼν ὁ Θεὸς, καὶ ἐφορῶν τὰ κατὰ τῶν Ἱεροσολύμων γινόμενα, οὐδεμιᾶς αὐτοὺς ἀξιώσει προνοίας· ἀλλ' ὥσπερ τινὶ τειχίῳ σιδηρῷ διειργόμενος, οὔτε ὁρῶν δόξει τὰ γινόμενα, οὔτε τῶν ἱκετευόντων ἀκούσεται."}
+     ]
+    },
+    {
+     "id": "deitado-e-amarrado",
+     "titulo": "Deitado sobre um lado e amarrado: o profeta carrega a iniquidade do povo",
+     "versiculos": [4, 5, 6, 8],
+     "itens": [
+      {"id": "isidoro-proem-ez4-4-esquerda-direita", "autor": "Santo Isidoro de Sevilha", "sobre": "bispo de Sevilha (c. 560–636), Doutor da Igreja", "obra": "Proêmios aos livros do Antigo e do Novo Testamento (In libros Veteris ac Novi Testamenti prooemia)", "passagem": "Ezequiel, 55, sobre Ez 4,4-6 (PL 83)", "texto": "Aqui o profeta dorme sobre o lado esquerdo, em figura da morte dos pecadores que, postos à esquerda, sofrerão os suplícios eternos; e por fim recebe a ordem de passar do esquerdo ao lado direito e nele dormir, por causa da esperança daqueles que, mudando de costumes, alcançarão a glória da ressurreição.", "link": "https://mlat.uzh.ch/browser/cps_2.IsiHis.PrInLiV", "original": "Capit et hic propheta somnium sinistri lateris, in typo mortis peccatorum, qui ad laevam positi aeterna supplicia sustinebunt: ac demum a sinistro in dextro latere dormire jubetur propter spem eorum qui per mutationem morum resurrectionis gloriam obtinebunt."},
+      {"id": "lapide-ez4-deitado-profeta-sinal-mortificado", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao profeta Ezequiel (Commentaria in Ezechielem prophetam)", "passagem": "cap. 4, nota moral sobre o profeta deitado (Paris, Vivès, t. XII, 1866)", "texto": "Aprende aqui, no sentido moral, quanto Deus exercita os seus grandes amigos e profetas, que coisas duras lhes ordena, quanto os mortifica, para que sejam exemplo e sinal para o mundo inteiro.", "link": "https://archive.org/details/commentariainscr12lapi", "original": "Moraliter, disce hic quam Deus suos illustres amicos et prophetas exerceat, quam dura eis imperet, quam eos mortificet, ut sint in exemplum et portentum toti orbi."},
+      {"id": "jeronimo-comm-ez4-8-cadeias", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "livro II, sobre Ez 4,8 (PL 25)", "texto": "Umas são as cadeias do Senhor, com que somos atados para a salvação; outras, as do diabo, com que havia atado por dezoito anos a mulher do Evangelho.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Alia sunt Domini vincula, quibus in salutem ligamur; alia diaboli, quibus decem et octo annis ligaverat mulierem in Evangelio."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "pao-do-cerco",
+     "titulo": "O pão do cerco, a súplica do profeta e a fome que virá",
+     "versiculos": [9, 12, 13, 14, 15, 16, 17],
+     "itens": [
+      {"id": "teodoreto-interpr-ez4-9-figura-povo", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)", "passagem": "sobre Ez 4,9 (PG 81)", "texto": "Ordenam-se ao profeta coisas penosas: ele recebe em si mesmo a figura dos castigados e ensina ao povo, pelo que lhe mandavam fazer, a fome que haveria em Jerusalém.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf", "original": "Ἐπίπονα ὁ προφήτης ἐπιτάττεται, τῶν τιμωρουμένων τὸν τύπον ἐν ἑαυτῷ δεχόμενος, καὶ διδάσκων τὸν λαὸν, δι' ὧν ποιεῖν ἐκελεύετο, τὸν ἐσόμενον ἐν Ἱεροσολύμοις λιμόν."},
+      {"id": "jeronimo-comm-ez4-14-suplica", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "livro II, sobre Ez 4,14 (PL 25)", "texto": "Não pensemos que ele contradiz a ordem do Senhor: apresenta as razões, ou antes suplica, por que não pode fazer isso. E, de fato, alcança o que pediu, e a dureza da sentença é suavizada por uma ordem mais branda.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Ne putemus eum contradicere Domini imperio; sed causas reddere, immo deprecari, cur hoc facere non possit. Denique impetrat quod rogavit, et sententiae austeritas mitiori imperio temperata est."},
+      {"id": "teodoreto-interpr-ez4-14-deus-dobra", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)", "passagem": "sobre Ez 4,14 (PG 81)", "texto": "De imediato o persuadiu, pois Deus é bom e deixa-se dobrar facilmente pelos que suplicam.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf", "original": "καὶ παραυτίκα πέπεικεν· ἀγαθὸς γὰρ καὶ ῥᾳδίως τοῖς ἱκέταις ἐπικαμπτόμενος,"},
+      {"id": "jeronimo-comm-ez4-16-pao-igreja", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "livro II, sobre Ez 4,16 (PL 25)", "texto": "Receio que essa quebra do pão se encontre também na nossa Jerusalém, na qual se contempla a visão da paz: o Senhor a quebra quando se ira e nos julga indignos do seu pão.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Vereorque ne ista panis contritio etiam in nostra inveniatur Jerusalem, in qua visio pacis cernitur, quem conterit Dominus quando irascitur, et indignos nos suo judicat pane."}
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,34 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, De vera religione, col. 0153 (cc 7309): «Luc. IV, 2 (nota de Migne)» (v. 2)
+- Augustinus Hipponensis, Sermones de Sanctis, col. 1292 (cc 7333): «Luc. IV, 1» (v. 1)
+- Augustinus Hipponensis, Epistolae, col. 0798 (cc 7300): «Luc. IV, 9» (v. 9)
+- Santo Agostinho (354–430): mais 3 lugar(es) que citam ou tratam Lc 4, fora do teto.
+- Ambrosius Mediolanensis, De viduis, col. 0252C (cc 6977): «Luc. IV, 39» (v. 39)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 0989C (cc 6956): «Luc. IV, 6» (v. 6)
+- Ambrosius Mediolanensis, De Spiritu Sancto, col. 0725A (cc 6967): «Luc. IV, 1 (nota de Migne)» (v. 1)
+- Santo Ambrósio (c. 340–397): mais 13 lugar(es) que citam ou tratam Lc 4, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0372A (cc 7170): «Luc IV, 18» (v. 18)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0610A (cc 7170): «Luc. IV, 21» (v. 21)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0462D (cc 7170): «Luc. IV, 18 (nota de Migne)» (v. 18)
+- São Jerônimo (c. 347–420), fora do comentário: mais 7 lugar(es) que citam ou tratam Lc 4, fora do teto.
+- Gregorius I, Epistolae, col. 1129B (cc 8064): «Luc. IV, 8» (v. 8)
+- Gregorius I, Moralia, col. 0615B (cc 21427): «Luc. IV, 4 (nota de Migne)» (v. 4)
+- Gregorius I, Moralia II, col. 0689D (cc 8054): «Luc. IV, 34 (nota de Migne)» (v. 34)
+- São Gregório Magno (c. 540–604): mais 3 lugar(es) que citam ou tratam Lc 4, fora do teto.
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0870C (cc 21450): «Luc. IV, 18» (v. 18)
+- Hilarius Pictaviensis, De Trinitate, col. 0253A (cc 6871): «Luc. IV, 18» (v. 18)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0336A (cc 21450): «Luc. IV, 18» (v. 18)
+- Santo Hilário de Poitiers (c. 310–367): mais 4 lugar(es) que citam ou tratam Lc 4, fora do teto.
+- Tertullianus, De jejuniis, col. 0961B (cc 71): «Luc., IV, 4» (v. 4)
+- Tertullianus, Adversus Marcionem, col. 0371B (cc 63): «Luc. IV, 34» (v. 34)
+- Tertullianus, Adversus Marcionem, col. 0386C (cc 63): «Luc. IV, 32 (nota de Migne)» (v. 32)
+- Tertuliano (c. 160–c. 225): mais 7 lugar(es) que citam ou tratam Lc 4, fora do teto.
+- Bernardus Claraevallensis, De consideratione, col. 0797A (cc 21366): «Luc. IV, 8» (v. 8)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0637A (cc 11257): «Luc. IV, 23 (nota de Migne)» (v. 23)
+- Bernardus Claraevallensis, Dominica VI post Pentecosten, col. 0339A (cc 11214): «Luc. IV, 4» (v. 4)
+- São Bernardo de Claraval (1090–1153): mais 2 lugar(es) que citam ou tratam Lc 4, fora do teto.
+- Fulgentius Ruspensis, Instrumenta fidei, col. 0787B (cc 7810): «Luc. IV, 21 (nota de Migne)» (v. 21)
+- Beda, Super epistolas Catholicas, col. 0021D (cc 8492): «Luc. IV (nota de Migne)» (v. 41)
+- Gaudentius Brixiensis, Sermones, col. 0860C (cc 7088): «Luc. IV» (v. 1)
+- Outros Padres latinos (vários): mais 21 lugar(es) que citam ou tratam Lc 4, fora do teto.

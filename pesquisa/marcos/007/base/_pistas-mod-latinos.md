@@ -1,0 +1,27 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Contra adversarium legis et prophetarum, col. 0638 (cc 7439): «Marc. VII, 1» (v. 1)
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1662 (cc 21385): «Marc. VII, 5» (v. 5)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1069B (cc 6956): «Marc. VII, 16» (v. 16)
+- Ambrosius Mediolanensis, De mysteriis, col. 0390A (cc 6971): «Marc. VII, 34» (v. 34)
+- Ambrosius Mediolanensis, De sacramentis, col. 0418A (cc 6976): «Marc. VII, 34» (v. 34)
+- Santo Ambrósio (c. 340–397): mais 2 lugar(es) que citam ou tratam Mc 7, fora do teto.
+- Hieronymus Stridonensis, Dialogus contra Pelagianos, col. 0549D (cc 7158): «Marc. VII, 24 (nota de Migne)» (v. 24)
+- Hieronymus Stridonensis, Commentaria in Naum, col. 1234B (cc 7179): «Marc. VII (nota de Migne)» (v. 5)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0203C (cc 7170): «Marc. VII (nota de Migne)» (v. 26)
+- São Jerônimo (c. 347–420), fora do comentário: mais 7 lugar(es) que citam ou tratam Mc 7, fora do teto.
+- Gregorius I, Concordia testimoniorum S. Scripturae, col. 0664B (cc 8103): «Marc. VII, 15» (v. 15)
+- Gregorius I, Moralia II, col. 0678A (cc 8054): «Marc. VII, 6 (nota de Migne)» (v. 6)
+- Gregorius I, Homiliae in Ezechielem, col. 0979A (cc 21412): «Marc. VII, 21» (v. 21)
+- Cyprianus Carthaginensis, De unitate ecclesiae, col. 0514B (cc 127): «Marc. VII, 9» (v. 9)
+- Cyprianus Carthaginensis, Epistolae de baptismate haereticorum, col. 1130A (cc 96): «Marc. VII, 13 (nota de Migne)» (v. 13)
+- Cyprianus Carthaginensis, Epistolae 2, col. 0337B (cc 130): «Marc. VII, 9» (v. 9)
+- São Cipriano de Cartago (m. 258): mais 1 lugar(es) que citam ou tratam Mc 7, fora do teto.
+- Tertullianus, De baptismo, col. 1216B (cc 44): «Marc., VII» (v. 9)
+- Tertullianus, De patientia, col. 1262C (cc 48): «Marc., VII, 15» (v. 15)
+- Tertullianus, De jejuniis, col. 0957B (cc 71): «Marc. VII, 15» (v. 15)
+- Bernardus Claraevallensis, In capite jejunii, col. 0172D (cc 11226): «Marc. VII, 6» (v. 6)
+- Beda, Allegorica expositio in Cantica canticorum, col. 1067C (cc 8455): «Marc. VII (nota de Migne)» (v. 22)
+- Maximus Taurinensis, Expositiones de capitulis evangeliorum, col. 0817C (cc 7651): «Marc. VII» (v. 35)
+- Maximus Taurinensis, Expositiones de capitulis evangeliorum, col. 0828C (cc 7651): «Marc. VII» (v. 28)
+- Outros Padres latinos (vários): mais 5 lugar(es) que citam ou tratam Mc 7, fora do teto.

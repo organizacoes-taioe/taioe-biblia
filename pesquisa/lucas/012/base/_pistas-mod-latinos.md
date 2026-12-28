@@ -1,0 +1,41 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Quaestiones in Heptateuchum, col. 0689 (cc 7312): «Luc. XII» (v. 48)
+- Augustinus Hipponensis, De utilitate jejunii, col. 0716 (cc 7412): «Luc. XII, 13 (nota de Migne)» (v. 13)
+- Augustinus Hipponensis, Collatio cum Maximino episcopo Arianorum, col. 0720 (cc 7431): «Luc. XII, 4 (nota de Migne)» (v. 4)
+- Santo Agostinho (354–430): mais 40 lugar(es) que citam ou tratam Lc 12, fora do teto.
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1048D (cc 6956): «Luc. XII, 7 (nota de Migne)» (v. 7)
+- Ambrosius Mediolanensis, De Abraham, col. 0426C (cc 6947): «Luc. XII, 7 (nota de Migne)» (v. 7)
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1395B (cc 6966): «Luc. XII, 35» (v. 35)
+- Santo Ambrósio (c. 340–397): mais 25 lugar(es) que citam ou tratam Lc 12, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0096C (cc 7170): «Luc. XII, 49 (nota de Migne)» (v. 49)
+- Hieronymus Stridonensis, Contra Vigilantium, col. 0346A (cc 7153): «Luc. XII, 35 (nota de Migne)» (v. 35)
+- Hieronymus Stridonensis, Commentaria in Joelem, col. 0958C (cc 7177): «Luc. XII, 35» (v. 35)
+- São Jerônimo (c. 347–420), fora do comentário: mais 49 lugar(es) que citam ou tratam Lc 12, fora do teto.
+- Gregorius I, Moralia II, col. 0213C (cc 8054): «Luc. XII, 19 (nota de Migne)» (v. 19)
+- Gregorius I, Regula pastoralis, col. 0124A (cc 21435): «Luc. XII, 42» (v. 42)
+- Gregorius I, Homiliae in Ezechielem, col. 0800C (cc 21412): «Luc. XII, 49» (v. 49)
+- São Gregório Magno (c. 540–604): mais 22 lugar(es) que citam ou tratam Lc 12, fora do teto.
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0649B (cc 21450): «Luc. XII, 49 (nota de Migne)» (v. 49)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0590D (cc 21450): «Luc. XII, 35» (v. 35)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0871B (cc 21450): «Luc. XII, 7 (nota de Migne)» (v. 7)
+- Santo Hilário de Poitiers (c. 310–367): mais 1 lugar(es) que citam ou tratam Lc 12, fora do teto.
+- Leo I, Epistolae, col. 1155A (cc 7630): «Luc. XII, 49» (v. 49)
+- Leo I, Sermones, col. 0449B (cc 7631): «Luc. XII, 19» (v. 19)
+- Leo I, Sermones, col. 0170C (cc 7631): «Luc. XII, 16» (v. 16)
+- Cyprianus Carthaginensis, Epistola de exhortatione martyrii, col. 0661C (cc 129): «Luc. XII, 35 (nota de Migne)» (v. 35)
+- Cyprianus Carthaginensis, De unitate ecclesiae, col. 0519A (cc 127): «Luc. XII, 35» (v. 35)
+- Cyprianus Carthaginensis, De unitate ecclesiae, col. 0515C (cc 127): «Luc. XII, 48» (v. 48)
+- São Cipriano de Cartago (m. 258): mais 9 lugar(es) que citam ou tratam Lc 12, fora do teto.
+- Tertullianus, De oratione, col. 1162A (cc 47): «Luc., XII, 16» (v. 16)
+- Tertullianus, De corona militis, col. 0081B (cc 68): «Luc. XII, 57» (v. 57)
+- Tertullianus, Adversus Marcionem, col. 0357A (cc 63): «Luc. XII, 31» (v. 31)
+- Tertuliano (c. 160–c. 225): mais 3 lugar(es) que citam ou tratam Lc 12, fora do teto.
+- Bernardus Claraevallensis, De conversione, col. 0843B (cc 11194): «Luc. XII, 19» (v. 19)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0586D (cc 11257): «Luc. XII, 38» (v. 38)
+- Bernardus Claraevallensis, Pro Dominica I Novembris, col. 0349B (cc 11255): «Luc. XII, 49» (v. 49)
+- São Bernardo de Claraval (1090–1153): mais 24 lugar(es) que citam ou tratam Lc 12, fora do teto.
+- Beda, Hexaemeron, col. 0025D (cc 8466): «Luc. XII, 54 (nota de Migne)» (v. 54)
+- Maximus Taurinensis, Expositiones de capitulis evangeliorum, col. 0823A (cc 7651): «Luc. XII, 50» (v. 50)
+- Fulgentius Ruspensis, Sermones, col. 0721B (cc 7816): «Luc. XII, 13» (v. 13)
+- Outros Padres latinos (vários): mais 56 lugar(es) que citam ou tratam Lc 12, fora do teto.

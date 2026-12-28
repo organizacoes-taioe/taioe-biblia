@@ -1,0 +1,38 @@
+# Liturgia: Lucas 1 nos comuns, santos, defuntos e rituais
+- Autor: Liturgia da Igreja
+- Obra: Lecionário (comuns, defuntos, santoral, rituais, votivas)
+- Passagem: Lc 1; 26 indicação(ões)
+- Edição: tabelas de Felix Just, S.J.
+- Fonte: https://catholic-resources.org/Lectionary/ (tabelas 2002USL)
+- Cobre: indicações de uso
+- Oriental: não
+- Língua: en
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/lc-mod-igreja.py
+- Uso: só base litúrgica
+
+- **1998USL-Solemnities**: 545 | March 25: The Annunciation of the Lord ( transferred if 3/25 is a Sunday, or if it falls during Holy Week or Easter Week - see the table below ) | S | Isa 7:10-14; 8:10 ( diff ) | Ps 40:7-8, 8-9, 10, 11 | Heb 10:4-10 | Luke 1:26-38 | 2001, 2007
+- **1998USL-Solemnities**: 586 | June [23]/24: The Nativity of St. John the Baptist: Vigil | S | Jer 1:4-10 | Ps 71:1-2, 3-4, 5-6, 15, 17 | 1 Pet 1:8-12 | Luke 1:5-17 | x
+- **1998USL-Solemnities**: 587 | June 24: The Nativity of St. John the Baptist: Day ( exceptions for 2022, 2033 , and 2044: transferred to Thursday 6/23 , since Friday 6/24 is the Solemnity of the Sacred Heart of Jesus ) | S | Isa 49:1-6 | Ps 139:1-3, 13-14, 14-15 | Acts 13:22
+- **1998USL-Solemnities**: 622 | Aug. 15: The Assumption of the Blessed Virgin Mary: Day | S | Rev 11:19a; 12:1-6a, 10ab | Ps 45:10, 11, 12, 16 | 1 Cor 15:20-27 | Luke 1:39-56 | 1999, 2004, 2010, 2021, 2027 , 2032, 2038, 2049
+- **1998USL-Solemnities**: 689 | Dec. 8: The Immaculate Conception of the Blessed Virgin Mary ( transferred to Monday 12/9 if 12/8 is a Sunday of Advent ) | S | Gen 3:9-15, 20 | Ps 98:1, 2-3, 3-4 | Eph 1:3-6, 11-12 | Luke 1:26-38 | 2002, 2013, 2019, 2024, 2030, 2041, 2047
+- **2002USL-Masses-Commons**: 707-712: Common of the Blessed Virgin Mary | 707: Reading I from the OT 1) Gen 3:9-15, 20 2) Gen 12:1-7 3) 2 Sam 7:1-5, 8b-11, 16 4) 1 Chron 15:3-4, 15-16; 16:1-2 5) Prov 8:22-31 6) Sir 24:1, 3-4, 8-12, 19-21 7) Isa 7:10-14; 8:10c 8) Isa 9:1-6 9) Isa
+- **2002USL-Masses-Rituals**: 811-815: VIII. For the Consecration of Virgins and Religious Profession | 811: 1) Gen 12:1-4a 2) 1 Sam 3:1-10 3) 1 Kgs 19:4-9a, 11-15a 4) 1 Kgs 19:16b, 19-21 5) Cant 2:8-14 6) Cant 8:6-7 7) Isa 44:1-5 8) Isa 61:9-11 9) Jer 31:31-37 10) Hos 2:16, 21-2
+- **2002USL-Masses-Various**: 943-947: 26. In Thanksgiving to God | 943: 1) 1 Kgs 8:55-61 2) Sir 50:22-24 3) Isa 63:7-9 4) Zeph 3:14-15 | 944: 1) 1 Cor 1:3-9 2) Eph 1:3-14 3) Col 3:12-17 | 945: 1) 1 Chron 29:10bc, 11, 12 2) Ps 113:1-2, 3-4, 5-6, 7-8 3) Ps 138:1-2a, 2bc-3, 4-5 4) 
+- **2002USL-Masses-Various**: NEW: 947A-E: 26A. For Giving Thanks to God for the Gift of Human Life | 947A: 1) Gen 1:1—2:2 2) 2 Macc 7:1, 20-31 3) Isa 49:1-6 | 947B: 1) Rom 11:33-36 2) Eph 1:3-14 3) Eph 3:14-21 4) Col 1:12-20 5) 1 John 3:11-21 | 947C: 1) Ps 8:4-5, 6-7, 8-9 2) Ps 
+- **2002USL-Masses-Votives**: II. The Most Holy Name of Mary | 1) Gal 4:4-7 2) Eph 1:3-6, 11-12 | Luke 1:46-47, 48-49, 50-51, 52-53, 54-55 | x | see Luke 1:45 | Luke 1:39-47
+- **2002USL-Masses-Votives**: *III. Our Lady, Queen of Apostles | Acts 1:12-14 | Luke 1:46-47, 48-49, 50-51, 52-53, 54-55 | x | Luke 11:28 | 1) Matt 12:46-50 2) John 19:25-27
+- **2002USL-Sanctoral**: 531 | Feb. 11 | Our Lady of Lourdes (also “World Day of the Sick”) | . | Common of the Blessed Virgin Mary | Isa 66:10-14c | Jdt 13:18bcde, 19 (#709.2) | x | cf. Luke 1:45 (#711.2) | John 2:1-11 (#712.11)
+- **2002USL-Sanctoral**: 545 | March 25* | The Annunciation of the Lord | Solemnity | PROPER | Isa 7:10-14; 8:10c | Ps 40:7-8a, 8b-9, 10, 11 | Heb 10:4-10 | John 1:14ab | Luke 1:26-38
+- **2002USL-Sanctoral**: 572 | May 31 | The Visitation of the Blessed Virgin Mary | Feast | PROPER | Zeph 3:14-18a or Rom 12:9-16 | Isa 12:2-3, 4bcd, 5-6 | x | cf. Luke 1:45 | Luke 1:39-56
+- **2002USL-Sanctoral**: 586 | June 24 | The Nativity of St. John the Baptist, Vigil | Solemnity | PROPER | Jer 1:4-10 | Ps 71:1-2, 3-4a, 5-6ab, 15ab+17 | 1 Pet 1:8-12 | cf. John 1:7; Luke 1:17 | Luke 1:5-17
+- **2002USL-Sanctoral**: 587 | June 24 | The Nativity of St. John the Baptist, Mass during the Day | Solemnity | PROPER | Isa 49:1-6 | Ps 139:1b-3, 13-14ab, 14c-15 | Acts 13:22-26 | cf. Luke 1:76 | Luke 1:57-66, 80
+- **2002USL-Sanctoral**: 595A? | July 5 | Our Lady of Refuge: Patroness of the Californias | Calif. Proper | Common of the Blessed Virgin Mary | Est C:12, 14-15, 25-30 or Eph 2:4-10 | _ | x | _ | John 2:1-11 or Luke 1:39-55
+- **2002USL-Sanctoral**: 601 | July 16 | Our Lady of Mount Carmel | . | Common of the Blessed Virgin Mary | Zech 2:14-17 (#707.11) | Luke 1:46-47, 48-49, 50-51, 52-53, 54-55 (#709.5) | x | Luke 11:28 (#711.4) | Matt 12:46-50 (#712.3)
+- **2002USL-Sanctoral**: 622 | Aug. 15 | The Assumption of the Blessed Virgin Mary, Mass during the Day | Solemnity | PROPER | Rev 11:19a; 12:1-6a, 10ab | Ps 45:10, 11, 12, 16 | 1 Cor 15:20-27 | (non-biblical verse) | Luke 1:39-56
+- **2002USL-Sanctoral**: 627 | Aug. 22 | The Queenship of the Blessed Virgin Mary | Mem. | Common of the Blessed Virgin Mary | Isa 9:1-6 (#707.8) | Ps 113:1-2, 3-4, 5-6, 7-8 (#709.4) | x | cf. Luke 1:28 (#711.1) | Luke 1:26-38 (#712.4)
+- **2002USL-Sanctoral**: 636B | Sept. 12 | The Most Holy Name of the Blessed Virgin Mary | . | Common of the Blessed Virgin Mary | Gal 4:4-7 (#710.3) | Luke 1:46-47, 48-49, 50-51, 52-53, 54-55 (#709.5) | x | cf. Luke 1:45 (#711.2) | Luke 1:39-47 (#712.5)
+- **2002USL-Sanctoral**: 653 | Oct. 7 | Our Lady of the Rosary | Mem. | Common of the Blessed Virgin Mary | Acts 1:12-14 (#708.1) | Luke 1:46-47, 48-49, 50-51, 52-53, 54-55 (#709.5) | x | cf. Luke 1:28 (#711.1) | Luke 1:26-38 (#712.4)
+- **2002USL-Sanctoral**: 680 | Nov. 21 | The Presentation of the Blessed Virgin Mary | Mem. | Common of the Blessed Virgin Mary | Zech 2:14-17 (#707.11) | Luke 1:46-47, 48-49, 50-51, 52-53, 54-55 (#709.5) | x | Luke 11:28 (#711.4) | Matt 12:46-50 (#712.3)
+- **2002USL-Sanctoral**: 689 | Dec. 8 | The Immaculate Conception of the Blessed Virgin Mary [ 2024 & 2030: transferred to Monday, Dec. 9] | Solemnity | PROPER | Gen 3:9-15, 20 | Ps 98:1, 2-3ab, 3cd-4 | Eph 1:3-6, 11-12 | cf. Luke 1:28 | Luke 1:26-38
+- **2002USL-Sanctoral**: 689B | Dec. 10 | Our Lady of Loreto | . | Common of the Blessed Virgin Mary | Isa 7:10-14; 8:10c (#707.7) | Luke 1:46-47, 48-49, 50-51, 52-53, 54-55 (#709.5) | x | Luke 11:28 (#711.4) | Luke 1:26-38 (#712.4)
+- (mais 1)

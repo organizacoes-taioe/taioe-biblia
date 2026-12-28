@@ -1,0 +1,35 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Quaestiones in Heptateuchum, col. 0713 (cc 7312): «Luc. XXIII, 43» (v. 43)
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0848 (cc 7329): «Luc. XXIII, 39» (v. 39)
+- Augustinus Hipponensis, Sermones de Scripturis, col. 0436 (cc 7334): «Luc. XXIII, 42» (v. 42)
+- Santo Agostinho (354–430): mais 41 lugar(es) que citam ou tratam Lc 23, fora do teto.
+- Ambrosius Mediolanensis, De excidio urbis Hierosolymitanae, col. 2132B (cc 6964): «Luc. XXIII, 19» (v. 19)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1064B (cc 6956): «Luc. XXIII, 43» (v. 43)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1094C (cc 6956): «Luc. XXIII, 43» (v. 43)
+- Santo Ambrósio (c. 340–397): mais 28 lugar(es) que citam ou tratam Lc 23, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Amos, col. 1034D (cc 21345): «Luc. XXIII, 46 (nota de Migne)» (v. 46)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0202A (cc 21347): «Luc. XXIII, 31» (v. 31)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0584B (cc 7170): «Luc. XXIII, 34» (v. 34)
+- São Jerônimo (c. 347–420), fora do comentário: mais 31 lugar(es) que citam ou tratam Lc 23, fora do teto.
+- Gregorius I, Commentarii in librum I Regum, col. 0165D (cc 21352): «Luc. XXIII, 28» (v. 28)
+- Gregorius I, Moralia, col. 0990A (cc 21427): «Luc. XXIII, 31» (v. 31)
+- Gregorius I, Expositio in psalmos poenitentiales, col. 0606B (cc 8104): «Luc. XXIII (nota de Migne)» (v. 49)
+- São Gregório Magno (c. 540–604): mais 2 lugar(es) que citam ou tratam Lc 23, fora do teto.
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0764A (cc 21450): «Luc. XXIII, 42 (nota de Migne)» (v. 42)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0255B (cc 21450): «Luc. XXIII, 43» (v. 43)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0435A (cc 21450): «Luc. XXIII, 42» (v. 42)
+- Santo Hilário de Poitiers (c. 310–367): mais 11 lugar(es) que citam ou tratam Lc 23, fora do teto.
+- Leo I, Sermones, col. 0317D (cc 7631): «Luc. XXIII, 45» (v. 45)
+- Leo I, Sermones, col. 0317A (cc 7631): «Luc. XXIII, 42» (v. 42)
+- Leo I, Sermones, col. 0323B (cc 7631): «Luc. XXIII, 34» (v. 34)
+- São Leão Magno (m. 461): mais 4 lugar(es) que citam ou tratam Lc 23, fora do teto.
+- Tertullianus, Adversus Marcionem, col. 0463C (cc 63): «Luc., XXIII» (v. 2)
+- Bernardus Claraevallensis, In tempore resurrectionis, col. 0285B (cc 11248): «Luc. XXIII, 28 (nota de Migne)» (v. 28)
+- Bernardus Claraevallensis, In festo S. Andreae apostoli, col. 0503D (cc 11233): «Luc. XXIII, 28» (v. 28)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0910D (cc 11258): «Luc. XXIII, 46 (nota de Migne)» (v. 46)
+- São Bernardo de Claraval (1090–1153): mais 13 lugar(es) que citam ou tratam Lc 23, fora do teto.
+- Maximus Taurinensis, Tractatus, col. 0800B (cc 7654): «Luc. XXIII» (v. 43)
+- Beda, Super epistolas Catholicas, col. 0090C (cc 8492): «Luc. XXIII» (v. 55)
+- Joannes Cassianus, Collationes, col. 0501A (cc 7530): «Lucae XXIII» (v. 43)
+- Outros Padres latinos (vários): mais 40 lugar(es) que citam ou tratam Lc 23, fora do teto.

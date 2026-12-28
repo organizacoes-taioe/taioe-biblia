@@ -1,0 +1,6 @@
+# Pistas (mod-tomas)
+
+- Santo Tomás, I q. 62 a. 5 s. c.: Lc 20,? («…inis et Angelus similiter ad beatitudinem ordinantur, unde sanctis promittitur aequalitas Angelorum Luc. XX. Sed anima a corpore separata, si habeat meritum beatitudinis, statim beatitudinem consequitur, nis…») — https://www.corpusthomisticum.org/sth1050.html
+- Santo Tomás, I q. 108 a. 8 co.: Lc 20,? («… possunt ad aequalitatem Angelorum. Quod est erroneum, repugnat enim promissioni Christi, dicentis, Lucae XX, quod filii resurrectionis erunt aequales Angelis in caelis. Illud enim quod est ex parte naturae, …») — https://www.corpusthomisticum.org/sth1103.html
+- Santo Tomás, II-II q. 24 a. 3 arg. 3: Lc 20,? («… caritatem participant, quia in utrisque est similis beatitudinis ratio, ut habetur Matth. XXII, et Luc. XX. Sed in Angelis caritas et alia dona gratuita sunt data secundum capacitatem naturalium; ut Magiste…») — https://www.corpusthomisticum.org/sth3023.html
+- Santo Tomás, III q. 76 a. 7 arg. 3: Lc 20,? («…50655] IIIª q. 76 a. 7 arg. 3 Praeterea, sancti in resurrectione erunt aequales Angelis, ut dicitur Luc. XX. Sed Angeli vident corpus Christi prout est in hoc sacramento, quia etiam Daemones inveniuntur huic…») — https://www.corpusthomisticum.org/sth4074.html

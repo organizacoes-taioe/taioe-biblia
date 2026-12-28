@@ -1,0 +1,26 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0444 (cc 7329): «Marc. VIII, 38 (nota de Migne)» (v. 38)
+- Ambrosius Mediolanensis, De fide, col. 0610D (cc 21369): «Marc. VIII, 38» (v. 38)
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1215B (cc 6966): «Marc. VIII, 33 (nota de Migne)» (v. 33)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1051A (cc 6956): «Marc. VIII, 33» (v. 33)
+- Santo Ambrósio (c. 340–397): mais 5 lugar(es) que citam ou tratam Mc 8, fora do teto.
+- Hieronymus Stridonensis, Epistolae, col. 0465 (cc 7132): «Marc. 8. 33» (v. 33)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0146C (cc 7170): «Marc. VIII, 17» (v. 17)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 292 (cc 14951): «Marc. 8»
+- São Jerônimo (c. 347–420), fora do comentário: mais 1 lugar(es) que citam ou tratam Mc 8, fora do teto.
+- Gregorius I, Homiliae in Ezechielem, col. 1057A (cc 21412): «Marc. VIII, 2» (v. 2)
+- Gregorius I, Moralia, col. 0921A (cc 21427): «Marc. VIII, 33» (v. 33)
+- Gregorius I, Commentarii in librum I Regum, col. 0252C (cc 21352): «Marc. VIII, 8» (v. 8)
+- São Gregório Magno (c. 540–604): mais 1 lugar(es) que citam ou tratam Mc 8, fora do teto.
+- Cyprianus Carthaginensis, De lapsis, col. 0488B (cc 121): «Marc. VIII, 38 (nota de Migne)» (v. 38)
+- Cyprianus Carthaginensis, Epistolae 2, col. 0386B (cc 130): «Marc. VIII, 38» (v. 38)
+- Tertullianus, De fuga in persecutione, col. 0110B (cc 70): «Marc. VIII, 38 (nota de Migne)» (v. 38)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0869C (cc 11258): «Marc. VIII, 32 (nota de Migne)» (v. 32)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0601C (cc 11257): «Marc. VIII, 33» (v. 33)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0702B (cc 11257): «Marc. VIII, 24 (nota de Migne)» (v. 24)
+- São Bernardo de Claraval (1090–1153): mais 1 lugar(es) que citam ou tratam Mc 8, fora do teto.
+- Isidorus Hispalensis, Quaestiones in Veterum Testamentum, col. 0384B (cc 21433): «Marc. VIII» (v. 34)
+- Gaudentius Brixiensis, Sermones, col. 0884B (cc 7088): «Marc. VIII (nota de Migne)» (v. 15)
+- Maximus Taurinensis, Expositiones de capitulis evangeliorum, col. 0826D (cc 7651): «Marc. VIII, 3» (v. 3)
+- Outros Padres latinos (vários): mais 12 lugar(es) que citam ou tratam Mc 8, fora do teto.

@@ -1,0 +1,28 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Sermones de tempore, col. 1159 (cc 7335): «Luc. V, 1» (v. 1)
+- Augustinus Hipponensis, Sermones inediti, col. 0904 (cc 7505): «Luc. V, 34» (v. 34)
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0385 (cc 7329): «Luc. V, 18» (v. 18)
+- Santo Agostinho (354–430): mais 6 lugar(es) que citam ou tratam Lc 5, fora do teto.
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1072C (cc 6956): «Luc. V, 24» (v. 24)
+- Ambrosius Mediolanensis, De Spiritu Sancto, col. 0731B (cc 6967): «Luc. V, 21» (v. 21)
+- Ambrosius Mediolanensis, De virginitate, col. 0298A (cc 6978): «Luc. V, 4 (nota de Migne)» (v. 4)
+- Santo Ambrósio (c. 340–397): mais 9 lugar(es) que citam ou tratam Lc 5, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0425A (cc 7170): «Luc. V» (v. 16)
+- Hieronymus Stridonensis, Vita S. Hilarionis, col. 0033C (cc 7162): «Luc. V, 31» (v. 31)
+- Hieronymus Stridonensis, Commentaria in Zachariam, col. 1476A (cc 7181): «Luc. V» (v. 35)
+- São Jerônimo (c. 347–420), fora do comentário: mais 8 lugar(es) que citam ou tratam Lc 5, fora do teto.
+- Gregorius I, Commentarii in librum I Regum, col. 0243C (cc 21352): «Luc. V, 27» (v. 27)
+- Leo I, Sermones, col. 0352A (cc 7631): «Luc. V, 32 (nota de Migne)» (v. 32)
+- Cyprianus Carthaginensis, De oratione dominica, col. 0538C (cc 125): «Luc. V, 16» (v. 16)
+- Cyprianus Carthaginensis, Testimonia ad Quirinum [CSEL], col. 75 (cc 15040): «Lucam v» (v. 22)
+- Tertullianus, Adversus Marcionem, col. 0374A (cc 63): «Luc., V, 10 (nota de Migne)» (v. 10)
+- Tertullianus, Adversus Marcionem, col. 0377A (cc 63): «Luc., V (nota de Migne)»
+- Tertullianus, Adversus Marcionem, col. 0380A (cc 63): «Luc. V, 24» (v. 24)
+- Tertuliano (c. 160–c. 225): mais 2 lugar(es) que citam ou tratam Lc 5, fora do teto.
+- Bernardus Claraevallensis, In psalmum Qui habitat, col. 0244A (cc 11246): «Luc. V, 8 (nota de Migne)» (v. 8)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 1006D (cc 11258): «Luc. V, 8» (v. 8)
+- Maximus Taurinensis, Sermones, col. 0723B (cc 7653): «Luc. V (nota de Migne)» (v. 5)
+- Fulgentius Ruspensis, Epistolae, col. 0353C (cc 7809): «Luc. V, 31 (nota de Migne)» (v. 31)
+- Maximus Taurinensis, Sermones, col. 0721C (cc 7653): «Luc. V (nota de Migne)» (v. 4)
+- Outros Padres latinos (vários): mais 9 lugar(es) que citam ou tratam Lc 5, fora do teto.

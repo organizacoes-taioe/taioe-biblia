@@ -1,0 +1,37 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Sermones de tempore, col. 1233 (cc 7335): «Luc. XXIV, 36 (nota de Migne)» (v. 36)
+- Augustinus Hipponensis, Contra Faustum Manichaeum, col. 0218 (cc 7432): «Luc. XXIV, 44 (nota de Migne)» (v. 44)
+- Augustinus Hipponensis, Sermones de tempore, col. 1140 (cc 7335): «Luc. XXIV, 50 (nota de Migne)» (v. 50)
+- Santo Agostinho (354–430): mais 38 lugar(es) que citam ou tratam Lc 24, fora do teto.
+- Ambrosius Mediolanensis, De Joseph Patriarcha, col. 0667D (cc 21359): «Luc. XXIV, 36 (nota de Migne)» (v. 36)
+- Ambrosius Mediolanensis, De bono mortis, col. 0567A (cc 6953): «Luc. XXIV. 6» (v. 6)
+- Ambrosius Mediolanensis, Fragmentum ex Theodoreto desumptum, col. 0848D (cc 6981): «Luc. XXIV, 39 (nota de Migne)» (v. 39)
+- Santo Ambrósio (c. 340–397): mais 10 lugar(es) que citam ou tratam Lc 24, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0628B (cc 7170): «Luc. XXIV, 38» (v. 38)
+- Hieronymus Stridonensis, Contra Joannem Hierosolymitanum, col. 0387C (cc 7152): «Luc. XXIV, 16» (v. 16)
+- Hieronymus Stridonensis, Commentaria in Epistolam ad Galatas, col. 0390C (cc 7187): «Luc. XXIV» (v. 35)
+- São Jerônimo (c. 347–420), fora do comentário: mais 9 lugar(es) que citam ou tratam Lc 24, fora do teto.
+- Gregorius I, Moralia, col. 1077C (cc 21427): «Luc. XXIV, 39» (v. 39)
+- Gregorius I, Moralia II, col. 0491B (cc 8054): «Luc. XXIV, 46 (nota de Migne)» (v. 46)
+- Gregorius I, Concordia testimoniorum S. Scripturae, col. 0669B (cc 8103): «Luc. XXIV» (v. 39)
+- São Gregório Magno (c. 540–604): mais 10 lugar(es) que citam ou tratam Lc 24, fora do teto.
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0792D (cc 21450): «Luc. XXIV, 44» (v. 44)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0788B (cc 21450): «Luc. XXIV, 38» (v. 38)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0719C (cc 21450): «Luc. XXIV, 39 (nota de Migne)» (v. 39)
+- Santo Hilário de Poitiers (c. 310–367): mais 4 lugar(es) que citam ou tratam Lc 24, fora do teto.
+- Leo I, Sermones, col. 0395C (cc 7631): «Luc. XXIV, 36» (v. 36)
+- Leo I, Epistolae, col. 1105A (cc 7630): «Luc. XXIV, 38» (v. 38)
+- Leo I, Epistolae, col. 1183A (cc 7630): «Luc. XXIV, 39» (v. 39)
+- São Leão Magno (m. 461): mais 5 lugar(es) que citam ou tratam Lc 24, fora do teto.
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0683A (cc 21445): «Luc. XXIV, 44» (v. 44)
+- Tertullianus, Adversus Marcionem, col. 0465C (cc 63): «Luc., XXIV» (v. 22)
+- Tertullianus, De corona militis, col. 0099A (cc 68): «Luc. XXIV, 42» (v. 42)
+- Bernardus Claraevallensis, Sententiae, col. 0754B (cc 11256): «Luc. XXIV, 36» (v. 36)
+- Bernardus Claraevallensis, Sententiae, col. 0753C (cc 11256): «Luc. XXIV, 34 (nota de Migne)» (v. 34)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0712B (cc 11257): «Luc. XXIV, 49» (v. 49)
+- São Bernardo de Claraval (1090–1153): mais 11 lugar(es) que citam ou tratam Lc 24, fora do teto.
+- Fulgentius Ruspensis, Epistolae, col. 0434D (cc 7809): «Luc. XXIV, 25» (v. 25)
+- Beda, Allegorica expositio in Esdram et Nehemiam, col. 0811C (cc 8457): «Luc. XXIV» (v. 44)
+- Maximus Taurinensis, Sermones, col. 0595 (cc 7653): «Luc. XXIV» (v. 39)
+- Outros Padres latinos (vários): mais 30 lugar(es) que citam ou tratam Lc 24, fora do teto.

@@ -1,0 +1,48 @@
+# Pistas (mod-papas)
+
+- 11 aprile 1990 (Mc 8, 31), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900411.html
+- Pastores Dabo Vobis (25 de março de 1992) (Mc 8, 34-38), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_25031992_pastores-dabo-vobis.html
+- Reconciliatio et Paenitentia (2 de dezembro de 1984) (Mc 8, 34-36 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html
+- 29 aprile 1987 (Mc 8, 38), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870429.html
+- 30 settembre 1987 (Mc 8, 38), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870930.html
+- 9 dicembre 1987 (Mc 8, 29-30), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871209.html
+- 2 marzo 1988 (Mc 8, 29), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880302.html
+- 26 ottobre 1988 (Mc 8, 34), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881026.html
+- Salvifici Doloris (11 de fevereiro de 1984) (Marc. 8, 35 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- Gaudium et spes (Mc. 8,36 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mc. 8,36 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mc. 8,36 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mc. 8,36 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mc. 8,36 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mc. 8,36), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Mc 8,36 [nota]), só cita — cache/2corintios/modernos5/vat/gs.html
+- Gaudium et spes (Mc. 8,36 [nota]), só cita — cache/2corintios/modernos5/vat/gsla.html
+- Salvifici Doloris (11 febbraio 1984) (Marc. 8, 35 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- Udienza Generale del 21 febbraio 2007: Mercoledì delle Ceneri (Mc 8,34), só cita — http://www.vatican.va/content/benedict-xvi/it/audiences/2007/documents/hf_ben-xvi_aud_20070221.html
+- Santa Messa con il Rito della Canonizzazione (14 ottobre 2018) (Mc 8,35), só cita — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20181014_omelia-canonizzazione.html
+- Udienza Generale del 29 aprile 2020 - Catechesi sulle Beatitudini: 9. «Beati i perseguitati per la giustizia, perché di essi è il regno dei cieli» (Mt 5,10) (Mc 8,36), só cita — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200429_udienza-generale.html
+- 4 marzo 1987 (Mc 8, 31-33) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870304.html
+- 7 settembre 1988 (Mc 8, 31) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880907.html
+- 7 settembre 1988 (Mc 8, 33) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880907.html
+- 7 settembre 1988 (Mc 8, 31) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880907.html
+- 5 ottobre 1988 (Mc 8, 33) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881005.html
+- 5 ottobre 1988 (Mc 8, 31) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881005.html
+- 5 ottobre 1988 (Mc 8, 31) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881005.html
+- 1º febbraio 1989 (Mc 8, 31-32) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890201.html
+- 1° marzo 1989 (Mc 8, 31) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890301.html
+- 17 maggio 1989 (Mc 8, 21) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890517.html
+- Evangelium Vitae (25 de março de 1995) (Mc 8, 35) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Udienza Generale del 6 febbraio 2008: Tempo quaresimale (Mc 8,35-36) — http://www.vatican.va/content/benedict-xvi/it/audiences/2008/documents/hf_ben-xvi_aud_20080206.html
+- Deus caritas est (25 dicembre 2005) (Mc 8, 35) — http://www.vatican.va/content/benedict-xvi/it/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html
+- 4 novembre 2006: Cappella Papale in suffragio dei Cardinali e dei Vescovi defunti nel corso dell'anno (Mc 8,35) — http://www.vatican.va/content/benedict-xvi/it/homilies/2006/documents/hf_ben-xvi_hom_20061104_defunti-2006.html
+- Redemptoris Missio (7 dicembre 1990) (Mc 8,29) — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Quaresima 1985 (Mc 8,2) — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_20021985_lent-1985.html
+- Angelus, 1° marzo 2015 (Mc 8,35) — https://www.vatican.va/content/francesco/it/angelus/2015/documents/papa-francesco_angelus_20150301.html
+- Angelus, 25 febbraio 2018, II Domenica di Quaresima (Mc 8,31) — https://www.vatican.va/content/francesco/it/angelus/2018/documents/papa-francesco_angelus_20180225.html
+- Udienza Generale del 27 marzo 2013 (Mc 8,33) — https://www.vatican.va/content/francesco/it/audiences/2013/documents/papa-francesco_20130327_udienza-generale.html
+- Udienza Generale del 5 agosto 2020 - Catechesi “Guarire il mondo”: 1. Introduzione (Mc 8,22-26) — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200805_udienza-generale.html
+- Udienza Generale del 20 ottobre 2021 - Catechesi sulla Lettera ai Galati: 12. La libertà si realizza nella carità (Mc 8,35) — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20211020_udienza-generale.html
+- Viaggio Apostolico in Polonia: Santa Messa con Sacerdoti, Religiose, Religiosi, Consacrati e Seminaristi polacchi nel Santuario di S. Giovanni Paolo II a Kraków (30 luglio 2016) (Mc 8,35) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160730_omelia-polonia-santuario-gpii.html
+- Incontro internazionale di Preghiera per la Pace (20 ottobre 2020) (Mc 8,35) — https://www.vatican.va/content/francesco/it/homilies/2020/documents/papa-francesco_20201020_omelia-pace.html
+- Viaggio Apostolico a Budapest: Santa Messa nella Piazza degli Eroi a Budapest (12 settembre 2021) (Mc 8,29) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/20210912-omelia-budapest.html
+- Viaggio Apostolico a Budapest: Santa Messa nella Piazza degli Eroi a Budapest (12 settembre 2021) (Mc 8,32) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/20210912-omelia-budapest.html
