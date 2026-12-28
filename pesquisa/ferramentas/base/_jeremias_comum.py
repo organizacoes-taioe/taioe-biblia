@@ -35,7 +35,7 @@ _TODOS = sorted(x for x in (os.listdir(os.path.join(RAIZ, 'cache')) if os.path.i
 CACHES_OUTROS = [os.path.join(RAIZ, 'cache', x) for x in list(_PRIMEIROS) + [x for x in _TODOS if x not in _PRIMEIROS]]  # todas as pastas do cache
 JOS = os.path.join(RAIZ, 'jeremias')  # nome antigo da variável, mantido
 DATA = time.strftime('%Y-%m-%d')
-CAPS = list(range(1, 67))
+CAPS = list(range(1, 53))
 UA = 'Mozilla/5.0 (compatible; text-research)'
 NUMERACAO = ('Jr 1–52: a nossa numeração é a da Nova Vulgata (= hebraico = Vulgata). A LXX tem outra ordem a partir de 25,14: '
              'LXX 25,14–31,44 são os oráculos contra as nações (nosso 46–51) e LXX 32–51 = nosso 25,15–45,5 (em geral LXX = nosso + 7).')
