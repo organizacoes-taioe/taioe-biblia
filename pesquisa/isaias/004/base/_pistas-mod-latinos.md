@@ -1,0 +1,26 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, De civitate Dei, col. 0700 (cc 21364): citação «Isai. IV, 4» (v. 4)
+- Ambrosius Mediolanensis, Exhortatio virginitatis, col. 0348C (cc 6980): citação «Esai. IV, 15» (v. 15)
+- Hieronymus Stridonensis, Commentaria in Malachiam, col. 1567A (cc 7178): citação «Isai. IV, 4» (v. 4)
+- Hieronymus Stridonensis, Commentaria in Zachariam, col. 1477D (cc 7181): citação «Isai. IV, 1» (v. 1)
+- Hieronymus Stridonensis, Commentaria in Jonam, col. 1136A (cc 21348): citação «Isa. IV, 2» (v. 2)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0212A (cc 21347): citação «Isa. IV, 4» (v. 4)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0266A (cc 21347): citação «Isa. IV»
+- Gregorius I, Homiliae in Ezechielem, col. 0937C (cc 21412): citação «Isai. IV, 2» (v. 2)
+- Cyprianus Carthaginensis, Epistola de exhortatione martyrii, col. 0668B (cc 129): citação «Is. IV, 1» (nota de Migne) (v. 1)
+- Origenes, Translatio Homiliarum in Jeremiam et Ezechielem, col. 0686A (cc 7182): citação «Is. IV, 4» (v. 4)
+- Origenes, Translatio XXXIX Homiliarum, col. 0248A (cc 7192): citação «Isai IV» (v. 1)
+- Ambrosiaster, Quaestiones veteris et novi testamenti [CSEL], col. 90 (cc 15029): citação «Esai. 4, 1» (v. 1)
+- Ambrosiaster, Quaestiones veteris et novi testamenti [CSEL], col. 92 (cc 15029): citação «Esai. 4, 1» (v. 1)
+- Beda, Homiliae, col. 0016D (cc 8509): citação «Isa. IV» (v. 2)
+- Bernardus Claraevallensis, In festo Pentecostes, col. 0326B (cc 11232): citação «Isa. IV, 2» (nota de Migne) (v. 2)
+- Guerricus Igniacensis, Sermones per annum, col. 0094D (cc 21443): texto do livro: «et erit omnis qui relictus» (v. 4)
+- Rupertus Tuitiensis, De divinis officiis, col. 0187B (cc 10897): citação «Isa. IV» (nota de Migne) (v. 4)
+- Rupertus Tuitiensis, Dialogus inter Christianum et Judaeum, col. 0591A (cc 10904): citação «Isa. IV» (nota de Migne) (v. 1)
+- Rupertus Tuitiensis, Commentaria in duodecim prophetas minores, col. 0478B (cc 10877): citação «Isai. IV» (v. 1)
+- Rupertus Tuitiensis, De divinis officiis, col. 0187A (cc 10897): citação «Isa. IV» (nota de Migne) (v. 1)
+- Haymo Halberstatensis, Enarratio in duodecim prophetas minores, col. 0287C (cc 9077): texto do livro: «filiarum sion et sanguinem hierusalem» (v. 4)
+- Autores latinos medievais (vários): mais 44 lugar(es) que citam ou tratam Is 4, fora do teto.
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0410B (cc 7736): citação «Isai. IV, 4» (nota de Migne) (v. 4) — fora da comunhão; não vai ao site
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0431D (cc 7736): citação «Isai. IV, 4» (v. 4) — fora da comunhão; não vai ao site

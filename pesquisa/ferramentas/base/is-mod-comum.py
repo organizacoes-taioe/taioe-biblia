@@ -19,7 +19,7 @@ def registrar(script, obra, caps, problemas, arquivos=None):
 
 # «Isai. XI, 2», «Isa. vii», «Is. LIII», «Isaiae cap. 6», «Esai.», «Is 53,4» (nos modernos)
 CIT = re.compile(r'(?<![\wÀ-ÿ])(?P<sig>(?:Isaiae|Isaiæ|Isaiam|Isaias|Isaïe|Isaie|Isaías|Isaías|Isaiah|Isaia|Isai|Isa|Esaiae|Esaiæ|Esaias|Esaiam|Esaie|Ésaïe|Esaïe|Esai|Esa|Ies)\.?|Is\.|Is(?=\s\d{1,2}\s?[,:]\s?\d)|Iz(?=\s\d))'
-                 r'(?!\s*Bar)\s*[,;]?\s*(?:c(?:ap(?:ite|ut|itulo|\.)?|h(?:ap)?\.)\s*)?'
+                 r'(?:(?<=\.)|(?=[\s,;:]))(?!\s*Bar)\s*[,;]?\s*(?:c(?:ap(?:ite|ut|itulo|\.)?|h(?:ap)?\.)\s*)?'
                  r'(?P<c>[IVXL]+(?![\wÀ-ÿ])|[ivxl]+(?![\wÀ-ÿ])|\d{1,2}(?!\d))(?:\s*[,.:]?\s*(?:v(?:ers)?\.\s*)?(?P<v>\d{1,2})(?!\d))?')
 
 

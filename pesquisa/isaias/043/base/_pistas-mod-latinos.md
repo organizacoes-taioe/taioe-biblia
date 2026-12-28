@@ -1,0 +1,48 @@
+# Pistas (mod-latinos)
+
+- Ambrosius Mediolanensis, De Spiritu Sancto, col. 0790B (cc 6967): citação «Esai. XLIII, 25» (v. 25)
+- Ambrosius Mediolanensis, De Noe et Arca, col. 0379D (cc 21361): citação «Esai. XLIII, 25» (v. 25)
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1203C (cc 6966): citação «Esai. XLIII, 10» (v. 10)
+- Ambrosius Mediolanensis, Apologia Prophetae David, col. 0873A (cc 6945): citação «Esai. XLIII, 26» (v. 26)
+- Ambrosius Mediolanensis, Apologia Prophetae David, col. 0877B (cc 6945): citação «Esai. XLIII, 25» (v. 25)
+- Ambrosius Mediolanensis, Apologia altera prophetae David, col. 0893C (cc 6946): citação «Esai. XLIII, 25» (v. 25)
+- Santo Ambrósio (c. 340–397): mais 22 lugar(es) que citam ou tratam Is 43, fora do teto.
+- Hieronymus Stridonensis, De virginitate B. Mariae, col. 0188C (cc 7155): citação «Isai. XLIII»
+- Hieronymus Stridonensis, Commentaria in Matthaeum, col. 0055A (cc 7191): citação «Isai. XLIII, 25» (nota de Migne) (v. 25)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0467D (cc 21347): citação «Isai. XLIII, 1» (nota de Migne) (v. 1)
+- Hieronymus Stridonensis, Commentarius in Ecclesiasten, col. 1102D (cc 7151): citação «Isai. XLIII, 6» (v. 6)
+- Hieronymus Stridonensis, Commentaria in Jeremiam, col. 0705C (cc 7171): citação «Isai. XLIII, 26» (v. 26)
+- Hieronymus Stridonensis, Commentaria in Epistolam ad Ephesios, col. 0475A (cc 7186): citação «Isai. XLIII, 19» (v. 19)
+- São Jerônimo (c. 347–420), fora do comentário: mais 3 lugar(es) que citam ou tratam Is 43, fora do teto.
+- Gregorius I, Moralia, col. 1150C (cc 21427): citação «Isai. XLIII, 24» (v. 24)
+- Gregorius I, Expositio in psalmos poenitentiales, col. 0590A (cc 8104): citação «Isai. XLIII, 25» (v. 25)
+- Gregorius I, Commentarii in librum I Regum, col. 0250C (cc 21352): citação «Isa. XLIII, 26» (v. 26)
+- Gregorius I, Regula pastoralis, col. 0107D (cc 21435): citação «Isai. XLIII, 25» (nota de Migne) (v. 25)
+- Gregorius I, Moralia II, col. 0440C (cc 8054): texto do livro: «dicam aquiloni da et austro» (v. 6)
+- Gregorius I, Epistolae, col. 1143D (cc 8064): citação «Isai. XLIII, 26» (v. 26)
+- São Gregório Magno (c. 540–604): mais 1 lugar(es) que citam ou tratam Is 43, fora do teto.
+- Cyprianus Carthaginensis, Epistolae 2, col. 0379A (cc 130): citação «Isa. XLIII, 18» (v. 18)
+- Cyprianus Carthaginensis, Ad Fortunatum [CSEL], col. 333 (cc 14783): texto do livro: «uocaui te nomine tuo meus» (v. 2)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0685C (cc 21445): citação «Isa. XLIII, 18» (v. 18)
+- Tertullianus, Adversus Marcionem, col. 0361D (cc 63): citação «Is. XLIII, 18» (nota de Migne) (v. 18)
+- Tertullianus, Adversus Marcionem, col. 0382C (cc 63): citação «Is. XLIII, 18» (nota de Migne) (v. 18)
+- Tertullianus, Adversus Marcionem, col. 0440D (cc 63): citação «Is., XLIII, 19» (v. 19)
+- Tertullianus, Adversus Marcionem, col. 0501C (cc 63): citação «Is. XLIII, 19» (v. 19)
+- Tertullianus, De pudicitia, col. 0989B (cc 74): citação «Isa. XLIII, 18» (v. 18)
+- Tertullianus, Adversus Marcionem, col. 0329B (cc 63): citação «Is. XLIII, 7» (v. 7)
+- Hildefonsus Toletanus, De perpetua virginitate S. Mariae, col. 0069A (cc 8580): citação «Isai. XLIII» (nota de Migne) (v. 8)
+- Beda, In Evangelium S. Lucae, col. 0388A (cc 8470): citação «Isa. XLIII» (v. 25)
+- Joannes Cassianus, Collationes, col. 0926A (cc 7530): citação «Isaiae XLIII» (v. 8)
+- Beda, Allegorica expositio in Parabolas Salomonis, col. 1025C (cc 8458): citação «Isa. XLIII» (nota de Migne) (v. 14)
+- Beda, Homiliae, col. 0414C (cc 8509): citação «Isai. XLIII» (nota de Migne) (v. 4)
+- Beda, Explanatio Apocalypsis, col. 0205D (cc 8490): citação «Isai. XLIII» (v. 3)
+- Padres latinos e escritores antigos (vários): mais 8 lugar(es) que citam ou tratam Is 43, fora do teto.
+- Bernardus Claraevallensis, Epistolae, col. 0127D (cc 21392): citação «Isai. XLIII, 25» (v. 25)
+- Petrus Damianus, Collectanea in Vetus Testamentum, col. 1011A (cc 10066): citação «Isa. XLIII» (nota de Migne) (v. 20)
+- Rupertus Tuitiensis, Commentaria in Apocalypsim, col. 0847A (cc 10882): citação «Isa. XLIII» (nota de Migne) (v. 12)
+- Hugo de S. Victore, De arca Noe morali, col. 0665C (cc 11072): citação «Isa. XLIII» (v. 6)
+- Petrus Cantor, Verbum abbreviatum, col. 0229B (cc 11698): citação «Isaiam XLIII» (v. 19)
+- Guerricus Igniacensis, Sermones per annum, col. 0129D (cc 21443): citação «Isai. XLIII, 23» (v. 23)
+- Gerhohus Reicherspergensis, Commentarius aureus in Psalmos et cantica ferialia, col. 1444B (cc 11469): texto do livro: «educ foras populum cecum et» (v. 8)
+- Autores latinos medievais (vários): mais 57 lugar(es) que citam ou tratam Is 43, fora do teto.
+- Novatianus, De trinitate, col. 0946B (cc 100): citação «Isa. XLIII, 11» (v. 11) — fora da comunhão; não vai ao site

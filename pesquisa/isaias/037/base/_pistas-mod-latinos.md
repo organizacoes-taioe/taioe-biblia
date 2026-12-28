@@ -1,0 +1,21 @@
+# Pistas (mod-latinos)
+
+- Hieronymus Stridonensis, Libri Samuelis et Malachim, col. 0751C (cc 7215): texto do livro: «de sacerdotibus opertos saccis ad» (v. 2)
+- Hieronymus Stridonensis, Commentaria in Naum, col. 1241D (cc 7179): citação «Isa. XXXVII» (v. 4)
+- Hieronymus Stridonensis, Libri Samuelis et Malachim, col. 0760B (cc 7215): texto do livro: «propter me et propter dauid» (v. 35)
+- Hieronymus Stridonensis, Commentaria in Joelem, col. 0970A (cc 7177): citação «Isai. XXXVII» (v. 36)
+- Hieronymus Stridonensis, Commentarius in Ecclesiasten, col. 1105D (cc 7151): citação «Isai. XXXVII»
+- Hieronymus Stridonensis, Commentaria in Danielem, col. 0496B (cc 21346): citação «Isai. XXXVII, 7» (v. 7)
+- São Jerônimo (c. 347–420), fora do comentário: mais 1 lugar(es) que citam ou tratam Is 37, fora do teto.
+- Gregorius I, Moralia, col. 0851A (cc 21427): citação «Isai. XXXVII, 31» (v. 31)
+- Gregorius I, Moralia, col. 1012A (cc 21427): citação «Isai. XXXVII, 31» (v. 31)
+- Joannes Cassianus, Collationes, col. 1080B (cc 7530): texto do livro: «dicens hec dicit dominus deus» (v. 4)
+- Beda, Quaestiones in libros Regum, col. 0731D (cc 8467): citação «Isa. XXXVII» (v. 14)
+- Rupertus Tuitiensis, Commentaria in duodecim prophetas minores, col. 0450A (cc 10877): texto do livro: «ad blasphemandum deum uiuentem et» (v. 2)
+- Angelomus Luxovensis, Enarrationes in libros Regum, col. 0528A (cc 9034): citação «Isa. XXXVII» (nota de Migne) (v. 16)
+- Petrus Damianus, Epistolae, col. 0246C (cc 10045): citação «Isa. XXXVII» (v. 29)
+- Rupertus Tuitiensis, Commentaria in duodecim prophetas minores, col. 0347B (cc 10877): citação «Isa. XXXVII» (v. 30)
+- Rabanus Maurus, Commentaria in libros Regum, col. 0256B (cc 8905): texto do livro: «ne timeas a facie uerborum» (v. 22)
+- Rupertus Tuitiensis, Commentaria in duodecim prophetas minores, col. 0345C (cc 10877): texto do livro: «ponam circulum in naribus tuis» (v. 29)
+- Autores latinos medievais (vários): mais 32 lugar(es) que citam ou tratam Is 37, fora do teto.
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0354B (cc 7736): citação «Isai. XXXVII, 16» (v. 16) — fora da comunhão; não vai ao site

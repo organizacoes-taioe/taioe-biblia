@@ -1,0 +1,28 @@
+# Pistas (mod-latinos)
+
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1251B (cc 6966): citação «Esai., XIX, 1» (v. 1)
+- Ambrosius Mediolanensis, Exhortatio virginitatis, col. 0345A (cc 6980): citação «Esai. XIX, 1» (nota de Migne) (v. 1)
+- Ambrosius Mediolanensis, De institutione virginis, col. 0325A (cc 21372): citação «Esai. XIX, 1» (v. 1)
+- Ambrosius Mediolanensis, De benedictionibus patriarcharum, col. 0689A (cc 6952): citação «Esai. XIX, 11» (v. 11)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1160A (cc 6956): citação «Esai. XIX, 20» (v. 20)
+- Hieronymus Stridonensis, Commentaria in Danielem, col. 0562B (cc 21346): citação «Isai XIX, 19» (v. 19)
+- Hieronymus Stridonensis, Commentaria in Jeremiam, col. 0759B (cc 7171): citação «Isai. XIX, 13» (v. 13)
+- Hieronymus Stridonensis, Epistolae, col. 0790 (cc 7132): texto do livro: «die illa erit altare domini» (v. 19)
+- Hieronymus Stridonensis, Epistolae, col. 0890 (cc 7132): citação «Isai. 19. 18» (v. 18)
+- Tertullianus, Adversus Judaeos, col. 0620B (cc 62): citação «Is., XIX, 1» (nota de Migne) (v. 1)
+- Rufinus episcopus, De bono pacis, col. 1614A (cc 10381): frase «ascendet super nubem levem» (v. 1)
+- Beda, Allegorica expositio in Cantica canticorum, col. 1149B (cc 8455): citação «Isai. XIX» (nota de Migne) (v. 1)
+- Beda, In Evangelium S. Lucae, col. 0564B (cc 8470): citação «Isai. XIX» (v. 18)
+- Beda, Explanatio Apocalypsis, col. 0160C (cc 8490): citação «Isai. XIX» (v. 1)
+- Beda, Allegorica expositio in Samuelem, col. 0570B (cc 8459): citação «Esa. XIX» (nota de Migne) (v. 2)
+- Beda, In Evangelium S. Lucae, col. 0500B (cc 8470): citação «Isa. XIX»
+- Padres latinos e escritores antigos (vários): mais 4 lugar(es) que citam ou tratam Is 19, fora do teto.
+- Bernardus Claraevallensis, De laudibus Virginis Matris, col. 0077A (cc 11211): citação «Isai. XIX, 25» (v. 25)
+- Bernardus Claraevallensis, De adventu Domini, col. 0039B (cc 11210): citação «Isa. XIX, 1» (v. 1)
+- Rabanus Maurus, De universo, col. 0341C (cc 8922): citação «Isa. XIX» (nota de Migne) (v. 20)
+- Petrus Damianus, Epistolae, col. 0268D (cc 10045): citação «Isai. XIX» (nota de Migne) (v. 19)
+- Auctor incertus, Breviarium, col. 0166B (cc 8228): frase «ascendet super nubem levem» (v. 1)
+- Petrus Damianus, Collectanea in Vetus Testamentum, col. 1075A (cc 10066): citação «Isa. XIX» (v. 2)
+- Paschasius Radbertus, Expositio in Matthaeum, col. 0140A (cc 9114): citação «Isa. XIX, 1» (nota de Migne) (v. 1)
+- Bruno Astensis, Commentaria in Matthaeum, col. 0082B (cc 10811): citação «Is. XIX, 1» (v. 1)
+- Autores latinos medievais (vários): mais 82 lugar(es) que citam ou tratam Is 19, fora do teto.

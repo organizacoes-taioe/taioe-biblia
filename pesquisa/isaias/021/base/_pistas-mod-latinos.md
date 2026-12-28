@@ -1,0 +1,25 @@
+# Pistas (mod-latinos)
+
+- Hieronymus Stridonensis, Commentaria in Abdiam, col. 1101A (cc 7175): texto do livro: «me clamat ex seir custos» (v. 11)
+- Hieronymus Stridonensis, Epistolae, col. 0933 (cc 7132): citação «Isai. 21. 9» (v. 9)
+- Hieronymus Stridonensis, Epistolae, col. 1042 (cc 7132): citação «Isai. 21»
+- Hieronymus Stridonensis, Excerpta de aliquot Palestinae locis, col. 0931D (cc 7159): citação «Isai. XXI»
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 126 (cc 14951): citação «Esai. 21, 12» (v. 12)
+- Hieronymus Stridonensis, Commentaria in Danielem, col. 0522D (cc 21346): citação «Isai. XXI, 4» (v. 4)
+- São Jerônimo (c. 347–420), fora do comentário: mais 1 lugar(es) que citam ou tratam Is 21, fora do teto.
+- Gregorius I, Homiliae in Evangelia, col. 1150D (cc 8053): citação «Isai. XXI, 11» (nota de Migne) (v. 11)
+- Gregorius I, Moralia, col. 1155B (cc 21427): citação «Isai. XXI, 12» (v. 12)
+- Petrus Chrysologus, Sermones, col. 0646A (cc 7597): citação «Isai XXI» (nota de Migne) (v. 9)
+- Beda, In Evangelium S. Joannis, col. 0754A (cc 8469): citação «Esaiae XXI» (v. 11)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0643C (cc 11257): citação «Isai. XXI, 12» (v. 12)
+- Bernardus Claraevallensis, Epistolae, col. 0519B (cc 21392): citação «Isai. XXI, 14» (v. 14)
+- Bernardus Claraevallensis, De adventu Domini, col. 0046D (cc 11210): citação «Isa. XXI, 11» (v. 11)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0577D (cc 11257): citação «Isa. XXI, 12» (v. 12)
+- Bernardus Claraevallensis, Epistolae, col. 0253A (cc 21392): citação «Isa. XXI, 14» (v. 14)
+- Haymo Halberstatensis, Homiliae, col. 0329D (cc 9086): texto do livro: «me clamat ex seir custos» (v. 12)
+- Smaragdus S. Michaelis, Collectiones in epistolas et evangelia, col. 0167D (cc 8732): citação «Isaiae XXI» (v. 11)
+- Guigo II prior Carthusiae, De quadripertito exercitio cellae, col. 0823C (cc 10488): citação «Isa. XXI, 15» (v. 15)
+- Richardus S. Victoris, De Verbo incarnato, col. 0995A (cc 11531): citação «Isai. XXI»
+- Hildebertus Cenomanensis, Sermones, col. 0510A (cc 10940): citação «Isa. XXI, 5» (v. 5)
+- Auctor incertus, Sermones, col. 1006B (cc 11103): citação «Isa. XXI» (v. 8)
+- Autores latinos medievais (vários): mais 22 lugar(es) que citam ou tratam Is 21, fora do teto.

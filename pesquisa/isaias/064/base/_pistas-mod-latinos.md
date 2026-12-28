@@ -1,0 +1,35 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, De sermone Domini in monte, col. 1235 (cc 7307): citação «Isai. LXIV, 4» (v. 3)
+- Ambrosius Mediolanensis, Expositio Evangelii secundum Lucam, col. 1776B (cc 6965): citação «Esai. LXIV, 3» (v. 2)
+- Ambrosius Mediolanensis, De Spiritu Sancto, col. 0769A (cc 6967): citação «Esai. LXIV, 4» (v. 3)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 520 (cc 14951): frase «oculus non uidit, deus, absque te» (v. 4)
+- Hieronymus Stridonensis, Dialogus contra Pelagianos, col. 0563D (cc 7158): citação «Isai. LXIV, 6» (nota de Migne) (v. 5)
+- Hieronymus Stridonensis, Epistolae, col. 0576 (cc 7132): citação «Isai. 64. 4» (v. 3)
+- Hieronymus Stridonensis, Praefatio in Pentateuchum, col. 0150A (cc 7217): citação «Isai. LXIV, 4» (v. 3)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 520 (cc 14951): citação «Esai. 64, 4» (v. 3)
+- Gregorius I, Moralia, col. 0893C (cc 21427): texto do livro: «et iniquitates nostre quasi uentus» (v. 5)
+- Gregorius I, Homiliae in Ezechielem, col. 0978A (cc 21412): citação «Isai. LXIV, 4» (nota de Migne) (v. 3)
+- Gregorius I, Moralia, col. 0893C (cc 21427): citação «Isai. LXIV, 6» (v. 5)
+- Gregorius I, Expositio super Cantica canticorum, col. 0539A (cc 8105): citação «Isa. LXIV, 1»
+- Joannes Cassianus, Collationes, col. 1275A (cc 7530): citação «Isaiae LXIV» (v. 4)
+- Joannes Cassianus, De incarnatione Christi, col. 0132B (cc 7557): citação «Isa. LXIV» (nota de Migne) (v. 5)
+- Maximus Taurinensis, Homiliae, col. 0222A (cc 7652): citação «Isai. LXIV» (v. 3)
+- Isidorus Hispalensis, Sententiae, col. 0622B (cc 8218): citação «Isai. LXIV, 5» (nota de Migne) (v. 4)
+- Joannes Cassianus, Collationes, col. 1248C (cc 7530): citação «Isaiae LXIV» (v. 5)
+- Beda, Explanatio Apocalypsis, col. 0182C (cc 8490): citação «Isai. LXIV»
+- Padres latinos e escritores antigos (vários): mais 4 lugar(es) que citam ou tratam Is 64, fora do teto.
+- Bernardus Claraevallensis, In psalmum Qui habitat, col. 0194C (cc 11246): citação «Isai. LXIV, 4» (nota de Migne) (v. 3)
+- Bernardus Claraevallensis, Epistolae, col. 0241C (cc 21392): citação «Isa. LXIV, 4» (v. 3)
+- Bernardus Claraevallensis, In dedicatione ecclesiae, col. 0531B (cc 11229): citação «Isai. LXIV, 6» (v. 5)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0826A (cc 11258): frase «oculus non vidit, deus, absque te» (v. 4)
+- Bernardus Claraevallensis, In festo omnium sanctorum, col. 0459C (cc 11236): citação «Isai. LXIV, 6» (v. 5)
+- Bernardus Claraevallensis, Pro Dominica I Novembris, col. 0358B (cc 11255): citação «Isai. LXIV, 6» (v. 5)
+- São Bernardo de Claraval (1090–1153): mais 1 lugar(es) que citam ou tratam Is 64, fora do teto.
+- Rupertus Tuitiensis, Commentaria in Apocalypsim, col. 0954B (cc 10882): citação «Isa. LXIV» (nota de Migne) (v. 10)
+- Rabanus Maurus, Commentarium in Hieremiam et Lamentationes, col. 195 (cc 21961): texto do livro: «ecce respice populus tuus omnes» (v. 10)
+- Auctor incertus, Breviarium, col. 0345C (cc 8228): frase «oculus non vidit. deus absque te» (v. 4)
+- Marulus Spalatensis, Marcus, De institutione bene vivendi per exempla sanctorum, col. None (cc 13242): texto do livro: «facie tua montes defluerent sicut» (v. 2)
+- Paschasius Radbertus, In Lamentationes Jeremiae, col. 1118B (cc 9116): citação «Isa. LXIV» (v. 10)
+- Rupertus Tuitiensis, Commentaria in duodecim prophetas minores, col. 0580A (cc 10877): citação «Isa. LXIV» (v. 7)
+- Autores latinos medievais (vários): mais 101 lugar(es) que citam ou tratam Is 64, fora do teto.

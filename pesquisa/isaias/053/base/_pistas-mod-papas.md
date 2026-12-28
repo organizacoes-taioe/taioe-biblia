@@ -1,0 +1,49 @@
+# Pistas (mod-papas)
+
+- Dominum et Vivificantem (18 de maio de 1986) (Is 53, 5-6), só cita — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_18051986_dominum-et-vivificantem.html
+- 4 marzo 1987 (Is 53, 2-5), só cita — https://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870304.html
+- 19 ottobre 1988 (Is 53, 3), só cita — https://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881019.html
+- 30 novembre 1988 (Is 53, 11), só cita — https://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881130.html
+- Redemptoris Mater (25 de março de 1987) (Is 53, 3-5), só cita — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html
+- Salvifici Doloris (11 de fevereiro de 1984) (Is. 53, 3 [nota]), só cita — https://www.vatican.va/content/john-paul-ii/pt/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- Salvifici Doloris (11 de fevereiro de 1984) (Is. 53, 2-6 [nota]), só cita — https://www.vatican.va/content/john-paul-ii/pt/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- Salvifici Doloris (11 de fevereiro de 1984) (Is. 53, 7-9 [nota]), só cita — https://www.vatican.va/content/john-paul-ii/pt/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- Salvifici Doloris (11 de fevereiro de 1984) (Is. 53, 6 [nota]), só cita — https://www.vatican.va/content/john-paul-ii/pt/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- Salvifici Doloris (11 de fevereiro de 1984) (Is. 53, 2-6 [nota]), só cita — https://www.vatican.va/content/john-paul-ii/pt/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- Sacramentum Caritatis: Exortação Apostólica Pós-Sinodal sobre a Eucaristia fonte e ápice da vida e da missão da Igreja (22 de fevereiro de 2007) (Is 53, 2), só cita — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20070222_sacramentum-caritatis.html
+- Santa Messa, benedizione e imposizione delle Ceneri (17 febbraio 2021) (Is 53,5), só cita — https://www.vatican.va/content/francesco/it/homilies/2021/documents/papa-francesco_20210217_omelia-ceneri.html
+- Salvifici Doloris (11 febbraio 1984) (Is. 53, 3 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- Salvifici Doloris (11 febbraio 1984) (Is. 53, 2-6 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- Salvifici Doloris (11 febbraio 1984) (Is. 53, 7-9 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- Salvifici Doloris (11 febbraio 1984) (Is. 53, 6 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- 6 febbraio 2008: Statio e processione penitenziale dalla Basilica di Sant'Anselmo alla Basilica di Santa Sabina - Santa Messa, benedizione e imposizione delle Ceneri (Is 53,10), só cita — http://www.vatican.va/content/benedict-xvi/it/homilies/2008/documents/hf_ben-xvi_hom_20080206_ash-wednesday.html
+- Viaggio Apostolico in Slovacchia: Santa Messa nella spianata del Santuario Nazionale di Šaštin (15 settembre 2021) (Is 53,3), só cita — https://www.vatican.va/content/francesco/it/homilies/2021/documents/20210915-omelia-sastin.html
+- Viaggio Apostolico in Ungheria: Santa Messa nella Piazza Kossuth Lajos (30 aprile 2023) (Is 53,6), só cita — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230430-ungheria-omelia.html
+- Giubileo degli Ammalati e del Mondo della Sanità - Santa Messa (6 aprile 2025) (Is 53,3), só cita — https://www.vatican.va/content/francesco/it/homilies/2025/documents/20250406-omelia-giubileo-ammalati.html
+- Santa Messa con i Nuovi Cardinali e il Collegio Cardinalizio (15 febbraio 2015) (Is 53,4), só cita — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150215_omelia-nuovi-cardinali.html
+- Santa Messa per i fedeli di Rito Armeno (12 aprile 2015) (Is 53,5), só cita — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150412_omelia-fedeli-rito-armeno.html
+- Giubileo Straordinario della Misericordia: Giubileo degli ammalati e delle persone disabili (12 giugno 2016) (Is 53,5), só cita — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160612_omelia-giubileo-ammalati-disabili.html
+- Udienza Generale del 14 marzo 2018: La Santa Messa - 13. Liturgia eucaristica. III. "Padre nostro" e frazione del Pane (Is 53,7), só cita — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20180314_udienza-generale.html
+- Udienza Generale del 28 agosto 2019 - Catechesi sugli Atti degli Apostoli: 7. «Quando Pietro passava…» (At 5,15). Pietro, principale testimone del Risorto (Is 53,4), só cita — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190828_udienza-generale.html
+- Udienza Generale del 29 aprile 2020 - Catechesi sulle Beatitudini: 9. «Beati i perseguitati per la giustizia, perché di essi è il regno dei cieli» (Mt 5,10) (Is 53,3), só cita — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200429_udienza-generale.html
+- Santa Messa della Divina Misericordia (11 aprile 2021) (Is 53,5), só cita — https://www.vatican.va/content/francesco/it/homilies/2021/documents/papa-francesco_20210411_omelia-divinamisericordia.html
+- Basilica di San Paolo Fuori le Mura: Commemorazione dei Martiri e Testimoni della Fede del XXI Secolo (14 settembre 2025) (Is 53,4), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250914-omelia-martiri.html
+- Domenica delle Palme: Passione del Signore – Commemorazione dell’ingresso del Signore in Gerusalemme e Santa Messa (29 marzo 2026) (Is 53,7), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260329-palme.html
+- Veglia Pasquale (4 aprile 2026) (Is 53,3), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260404-veglia-pasquale.html
+- Salvifici Doloris (11 de fevereiro de 1984) (Is. 53, 3) — https://www.vatican.va/content/john-paul-ii/pt/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- Salvifici Doloris (11 de fevereiro de 1984) (Is. 53, 3) — https://www.vatican.va/content/john-paul-ii/pt/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- Salvifici Doloris (11 de fevereiro de 1984) (Is. 53, 3-6) — https://www.vatican.va/content/john-paul-ii/pt/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- Salvifici Doloris (11 de fevereiro de 1984) (Is. 53, 7-9 [nota]) — https://www.vatican.va/content/john-paul-ii/pt/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- 31 agosto 1988 (Is 53, 5) — https://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880831.html
+- 5 ottobre 1988 (Is 53, 5-7) — https://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881005.html
+- 26 ottobre 1988 (Is 53, 4-5) — https://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881026.html
+- 21 marzo 1990 (Is 53, 7) — https://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900321.html
+- 21 marzo 1990 (Is 53, 12) — https://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900321.html
+- 21 marzo 1990 (Is 53, 5) — https://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900321.html
+- Angelus, 24 Agosto 1997, Parigi (Is 53, 12) — http://www.vatican.va/content/john-paul-ii/it/angelus/1997/documents/hf_jp-ii_ang_19970824.html
+- Salvifici Doloris (11 febbraio 1984) (Is. 53, 10 [nota]) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- Salvifici Doloris (11 febbraio 1984) (Is. 53, 10-12 [nota]) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- Viaggio Apostolico in Guinea Equatoriale: Santa Messa nello Stadio di Malabo (23 aprile 2026) (Is 53,7-8) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260423-guinea-equatoriale-messa-malabo.html
+- Udienza Generale del 27 marzo 2013 (Is 53,12) — https://www.vatican.va/content/francesco/it/audiences/2013/documents/papa-francesco_20130327_udienza-generale.html
+- Santa Messa e Canonizzazione dei Beati Giovanni XXIII e Giovanni Paolo II (27 aprile 2014) (Is 53,5) — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20140427_omelia-canonizzazioni.html
+- Santa Messa in suffragio dei Cardinali e Vescovi defunti nel corso dell’anno (4 novembre 2024) (Is 53,12) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20241104-omelia-cardinali-defunti.html

@@ -1,0 +1,27 @@
+# Pistas (mod-latinos)
+
+- Hieronymus Stridonensis, Dialogus contra Pelagianos, col. 0563C (cc 7158): citação «Isai. XXXIV, 5» (v. 5)
+- Hieronymus Stridonensis, Epistolae, col. 0379 (cc 7132): citação «Isai. 34. 5» (v. 5)
+- Hieronymus Stridonensis, Epistolae, col. 0396 (cc 7132): citação «Isai. 34» (v. 6)
+- Hieronymus Stridonensis, Commentaria in Zachariam, col. 1448A (cc 7181): citação «Isai. XXXIV, 5» (nota de Migne) (v. 5)
+- Hieronymus Stridonensis, Commentaria in Zachariam, col. 1508B (cc 7181): citação «Isai. XXXIV, 5» (v. 5)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 146 (cc 14951): citação «Esai. 34, 5» (v. 5)
+- São Jerônimo (c. 347–420), fora do comentário: mais 2 lugar(es) que citam ou tratam Is 34, fora do teto.
+- Gregorius I, Moralia II, col. 0707C (cc 8054): citação «Isai. XXXIV, 14» (nota de Migne) (v. 14)
+- Gregorius I, Moralia II, col. 0666C (cc 8054): citação «Isai. XXXIV, 5» (nota de Migne) (v. 5)
+- Gregorius I, Homiliae in Ezechielem, col. 0838A (cc 21412): citação «Isai. XXXIV, 8» (v. 8)
+- Gregorius I, Moralia, col. 0785D (cc 21427): citação «Isai. XXXIV, 13» (v. 13)
+- Gregorius I, Regula pastoralis, col. 0065B (cc 21435): citação «Isai. XXXIV, 15» (v. 15)
+- Tertullianus, Adversus Hermogenem, col. 0228B (cc 61): citação «Is. XXXIV, 4» (v. 4)
+- Joannes Cassianus, De incarnatione Christi, col. 0198B (cc 7557): citação «Isaiae XXXIV»
+- Isidorus Hispalensis, Sententiae, col. 0618C (cc 8218): texto do livro: «ipse misit eis sortem et» (v. 17)
+- Isidorus Hispalensis, Quaestiones in Veterum Testamentum, col. 0210B (cc 21433): citação «Isai. XXXIV, 4» (v. 4)
+- Eucherius Lugdunensis, Formulae spiritalis intelligentiae, col. 0749D (cc 7549): citação «Isa. XXXIV, 13» (v. 13)
+- Humbertus Cardinalis, Adversus Symonianos, col. 166 (cc 16657): texto do livro: «ericius et ibis et coruus» (v. 13)
+- Rabanus Maurus, De universo, col. 0227B (cc 8922): citação «Isa. XXXIV»
+- Petrus Damianus, Epistolae, col. 0262D (cc 10045): citação «Isa. XXXIV»
+- Nicolaus Claraevallensis, In nativitate Domini, col. 0843D (cc 11327): citação «Isa. XXXIV, 15» (v. 15)
+- Petrus Damianus, Epistolae, col. 0478D (cc 10045): citação «Isa. XXXIV»
+- Auctor incertus, Sermones, col. 1007D (cc 11103): citação «Isai. XXXIV» (v. 2)
+- Autores latinos medievais (vários): mais 9 lugar(es) que citam ou tratam Is 34, fora do teto.
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0423B (cc 7736): citação «Isai. XXXIV, 16» (v. 16) — fora da comunhão; não vai ao site

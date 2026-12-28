@@ -1,0 +1,24 @@
+# Pistas (mod-papas)
+
+- 24 de dezembro de 2012: Missa da Noite de Natal (Is 2, 4), só cita — https://www.vatican.va/content/benedict-xvi/pt/homilies/2012/documents/hf_ben-xvi_hom_20121224_christmas.html
+- 28 de novembro de 2001 (Is 2, 1-5), só cita — https://www.vatican.va/content/john-paul-ii/pt/audiences/2001/documents/hf_jp-ii_aud_20011128.html
+- 23 de janeiro de 2002 (Is 2, 2-4), só cita — https://www.vatican.va/content/john-paul-ii/pt/audiences/2002/documents/hf_jp-ii_aud_20020123.html
+- 28 de agosto de 2002 (Is 2, 3), só cita — https://www.vatican.va/content/john-paul-ii/pt/audiences/2002/documents/hf_jp-ii_aud_20020828.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Is 2, 4), só cita — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Gaudium et spes (Is. 2, 4), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Is 2,4), só cita — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Gaudium et spes (Is 2,4), só cita — cache/2corintios/modernos5/vat/gs.html
+- Gaudium et spes (Is 2,4), só cita — cache/2corintios/modernos5/vat/gsla.html
+- Redemptoris Missio (7 dicembre 1990) (Is 2,2), só cita — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Solennità dell'Epifania del Signore (6 gennaio 2025) (Is 2,2-5), só cita — https://www.vatican.va/content/francesco/it/homilies/2025/documents/20250106-omelia-epifania.html
+- Giubileo degli Ammalati e del Mondo della Sanità - Santa Messa (6 aprile 2025) (Is 2,5), só cita — https://www.vatican.va/content/francesco/it/homilies/2025/documents/20250406-omelia-giubileo-ammalati.html
+- Santa Messa con i Cardinali (14 marzo 2013) (Is 2,5), só cita — https://www.vatican.va/content/francesco/it/homilies/2013/documents/papa-francesco_20130314_omelia-cardinali.html
+- Viaggio Apostolico in Türkiye: Santa Messa nella "Volkswagen Arena" (Istanbul, 29 novembre 2025) (Is 2,2), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20251129-messa-istanbul.html
+- Udienza Generale dell'11 marzo 2026 - I Documenti del Concilio Vaticano II. II. Costituzione dogmatica Lumen gentium. 3. La Chiesa popolo di Dio (Is 2,1-5), só cita — http://www.vatican.va/content/leo-xiv/it/audiences/2026/documents/20260311-udienza-generale.html
+- Borgo Laudato Si’: Celebrazione della Santa Messa (1° settembre 2026) (Is 2,4), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260901-messa-custodia-creazione.html
+- Viaggio Apostolico in Türkiye: Santa Messa nella "Volkswagen Arena" (Istanbul, 29 novembre 2025) (Is 2,1-5) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20251129-messa-istanbul.html
+- Viaggio Apostolico in Türkiye: Santa Messa nella "Volkswagen Arena" (Istanbul, 29 novembre 2025) (Is 2,4) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20251129-messa-istanbul.html
+- Professione di Fede con i Vescovi della Conferenza Episcopale Italiana (23 maggio 2013) (Is 2,2-5) — https://www.vatican.va/content/francesco/it/homilies/2013/documents/papa-francesco_20130523_omelia-professio-fidei-cei.html
+- Santa Messa per la Giornata Mondiale Missionaria (20 ottobre 2019) (Is 2,2) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20191020_omelia-giornatamissionaria.html
+- Celebrazione eucaristica in rito zairese presieduta dal Santo Padre Francesco in occasione del 25.mo anniversario della nascita della Cappellania cattolica congolese di Roma (1 dicembre 2019) (Is 2,4) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20191201_omelia-comunitacattolica-congolese.html
+- Rosario per la pace (6 ottobre 2024) (Is 2,4) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20241006-preghiera-pace.html

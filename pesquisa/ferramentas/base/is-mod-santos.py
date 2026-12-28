@@ -103,6 +103,9 @@ def janela(t, i, j, antes=1100, depois=900):
 DIZ = re.compile(r'(?i)(\bisa(ï|í|i[ae]\b|iah|ias|iæ)|\besaias\b)')
 
 
+FIM = re.compile(r'[.!?][»"”)]?(?=\s+[A-ZÀ-ÝÉ«“¿¡—])')
+
+
 def varrer(autor, obra, fonte, t, out):
     t = re.sub(r'[ \t]+', ' ', t)
     if autor in ('afonso-ocr', 'bellarmino', 'granada'):
@@ -124,6 +127,13 @@ def varrer(autor, obra, fonte, t, out):
         if any(not (b < x or a > y) for x, y in vistos[c]):
             continue
         vistos[c].append((a, b))
+        # leva 2: começa e termina em fim de frase (até 500 caracteres para cada lado)
+        ant = list(FIM.finditer(t, max(0, a - 500), min(i, a + 200)))
+        if ant:
+            a = min(ant, key=lambda m: abs(m.end() - a)).end()
+        dep = FIM.search(t, max(j, b - 1), b + 500)
+        if dep:
+            b = dep.start() + 1
         seg = t[a:b].strip()
         pts = M.pontos(c, seg)[0]
         frase = any(cc == c and r.search(seg) for cc, r in FR) or any(cc == c and r.search(seg.lower()) for cc, _, r in LAT)
@@ -153,6 +163,11 @@ if sys.argv[1] == 'varrer':
     print(len(out), len(F))
     sys.exit()
 
+def chave(tx):
+    return hashlib.md5(re.sub(r'\W+', '', tx).encode()).hexdigest()[:10]
+
+
+EXC = set(json.load(open(os.path.join(D, 'excluir.json')))) if os.path.exists(os.path.join(D, 'excluir.json')) else set()
 achados = collections.defaultdict(list)
 for f in sorted(glob.glob(os.path.join(D, 'santos-[0-9].json'))):
     for autor, c, *x in json.load(open(f, encoding='utf-8')):
@@ -170,6 +185,8 @@ for aut, (nome, ling, teto) in AUT.items():
         por, it, resto = collections.Counter(), [], []
         vist = []
         for x in todos:
+            if chave(x[4]) in EXC:
+                x[5] = False
             ch = re.sub(r'\W+', '', x[4].lower())
             meio = ch[max(0, len(ch) // 2 - 50):len(ch) // 2 + 50]
             if any(meio in o for o in vist):
@@ -181,7 +198,7 @@ for aut, (nome, ling, teto) in AUT.items():
                 resto.append(x)
         if not it:
             for x in resto[:6]:
-                C.pista(c, 'mod-santos', f'{nome}, {x[1]}: «{x[3]}» (só cita) — {x[2]}')
+                C.pista(c, 'mod-santos', f'{nome}, {x[1]}: «{x[3]}» (só cita, ou janela que não presta) — {x[2]}')
             continue
         caps[c] = len(it)
         C.gravar(c, f'{aut}-passagens-sobre-isaias', f'{nome}: passagens sobre Isaías {c}',

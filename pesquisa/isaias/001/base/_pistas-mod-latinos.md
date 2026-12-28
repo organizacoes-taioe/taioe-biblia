@@ -1,0 +1,69 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Sermones de tempore, col. 1006 (cc 7335): citação «Isai. I» (v. 3)
+- Augustinus Hipponensis, Contra Faustum Manichaeum, col. 0288 (cc 7432): texto do livro: «bos possessorem suum et asinus» (v. 3)
+- Augustinus Hipponensis, Sermones de Scripturis, col. 0604 (cc 7334): citação «Isai. I, 9» (nota de Migne) (v. 9)
+- Augustinus Hipponensis, Sermones dubii, col. 1655 (cc 21440): frase «cognovit bos possessorem» (v. 3)
+- Augustinus Hipponensis, Epistolae, col. 0626 (cc 7300): citação «Isai. 1» (v. 4)
+- Augustinus Hipponensis, De sermone Domini in monte, col. 1276 (cc 7307): citação «Isai. I, 2» (v. 2)
+- Santo Agostinho (354–430): mais 11 lugar(es) que citam ou tratam Is 1, fora do teto.
+- Ambrosius Mediolanensis, Anacephalaeosis Historiae de excidio Hierosolymitanae urbis, col. 2218A (cc 6962): frase «cognovit bos possessorem» (v. 3)
+- Ambrosius Mediolanensis, De fuga saeculi, col. 0581C (cc 6954): citação «Esai. I, 11» (v. 11)
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1428C (cc 6966): citação «Esai. I, 17» (nota de Migne) (v. 17)
+- Ambrosius Mediolanensis, De interpellatione Job et David, col. 0826A (cc 6955): citação «Esai. I, 11» (v. 11)
+- Ambrosius Mediolanensis, Hexaemeron, col. 0139C (cc 6958): citação «Is. I, 17» (v. 17)
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1483A (cc 6966): citação «Esai. I, 2» (v. 2)
+- Santo Ambrósio (c. 340–397): mais 19 lugar(es) que citam ou tratam Is 1, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Job, col. 0620B (cc 7190): frase «cognovit bos possessorem» (v. 3)
+- Hieronymus Stridonensis, Commentaria in Jeremiam, col. 0737C (cc 7171): citação «Isai. I, 3» (v. 3)
+- Hieronymus Stridonensis, Commentaria in Abacuc, col. 1332D (cc 7174): citação «Isai, I, 9» (v. 9)
+- Hieronymus Stridonensis, Commentaria in Amos, col. 1038D (cc 21345): citação «Isai. I, 4» (v. 4)
+- Hieronymus Stridonensis, Commentaria in Sophoniam, col. 1365D (cc 7180): citação «Isai. I, 10» (v. 10)
+- Hieronymus Stridonensis, Commentaria in Michaeam, col. 1176D (cc 21349): citação «Isai. I, 15» (nota de Migne) (v. 15)
+- São Jerônimo (c. 347–420), fora do comentário: mais 35 lugar(es) que citam ou tratam Is 1, fora do teto.
+- Gregorius I, Moralia, col. 0893A (cc 21427): citação «Isai. I, 16» (v. 16)
+- Gregorius I, Moralia II, col. 0771C (cc 8054): frase «cognovit bos possessorem» (v. 3)
+- Gregorius I, Homiliae in Ezechielem, col. 0837C (cc 21412): citação «Isai. I, 17» (v. 17)
+- Gregorius I, Commentarii in librum I Regum, col. 0091D (cc 21352): frase «cognovit bos possessorem» (v. 3)
+- Gregorius I, Moralia II, col. 0323D (cc 8054): citação «Isai. I, 16» (nota de Migne) (v. 16)
+- Gregorius I, Commentarii in librum I Regum, col. 0452B (cc 21352): citação «Isai. I, 16» (nota de Migne) (v. 16)
+- São Gregório Magno (c. 540–604): mais 4 lugar(es) que citam ou tratam Is 1, fora do teto.
+- Cyprianus Carthaginensis, Testimonia ad Quirinum [CSEL], col. 59 (cc 15040): texto do livro: «manus enim uestre sanguine plene» (v. 16)
+- Cyprianus Carthaginensis, De oratione dominica, col. 0525C (cc 125): citação «Isa. I, 2» (nota de Migne) (v. 2)
+- Cyprianus Carthaginensis, Testimonia ad Quirinum [CSEL], col. 40 (cc 15040): texto do livro: «terra quoniam dominus locutus est» (v. 3)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0681A (cc 21445): citação «Isa. I, 2» (v. 2)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0694B (cc 21445): texto do livro: «manus enim uestre sanguine plene» (v. 16)
+- Cyprianus Carthaginensis, Epistola de exhortatione martyrii, col. 0657C (cc 129): citação «Isa. I» (nota de Migne) (v. 7)
+- São Cipriano de Cartago (m. 258): mais 3 lugar(es) que citam ou tratam Is 1, fora do teto.
+- Tertullianus, Adversus Marcionem, col. 0328B (cc 63): citação «Is. I, 3» (nota de Migne) (v. 3)
+- Tertullianus, Adversus Judaeos, col. 0608B (cc 62): citação «Isa. I, 11» (v. 11)
+- Tertullianus, Adversus Judaeos, col. 0603A (cc 62): citação «Is. I, 7» (v. 7)
+- Tertullianus, Adversus Judaeos, col. 0619C (cc 62): citação «Is., I, 10» (v. 10)
+- Tertullianus, Adversus Marcionem, col. 0328C (cc 63): citação «Is. I, 4» (nota de Migne) (v. 4)
+- Tertullianus, Adversus Marcionem, col. 0493A (cc 63): citação «Is. I» (v. 9)
+- Tertuliano (c. 160–c. 225): mais 14 lugar(es) que citam ou tratam Is 1, fora do teto.
+- Beda, Homiliae, col. 0170C (cc 8509): citação «Isai. I» (nota de Migne) (v. 15)
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0707B (cc 21404): citação «Isai. I, 11» (v. 11)
+- Joannes Cassianus, Collationes, col. 0712B (cc 7530): texto do livro: «a planta pedis usque ad» (v. 6)
+- Petrus Chrysologus, Sermones, col. 0578A (cc 7597): citação «Isa I» (nota de Migne) (v. 3)
+- Beda, De schematibus et tropis sacrae Scripturae, col. 0178C (cc 8447): citação «Isaiae cap. I» (v. 4)
+- Isidorus Hispalensis, Quaestiones in Veterum Testamentum, col. 0412B (cc 21433): citação «Isai. I» (v. 2)
+- Padres latinos e escritores antigos (vários): mais 85 lugar(es) que citam ou tratam Is 1, fora do teto.
+- Bernardus Claraevallensis, In navitate B. V. Mariae, col. 0448A (cc 11242): citação «Isai. I, 18» (v. 18)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 1122A (cc 11258): citação «Isa. I, 18» (nota de Migne) (v. 18)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 1068A (cc 11258): citação «Isai. I, 3» (v. 3)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0959C (cc 11258): citação «Isai. I, 2» (v. 2)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 1006C (cc 11258): citação «Isai. I, 15» (v. 15)
+- Bernardus Claraevallensis, De laudibus Virginis Matris, col. 0058A (cc 11211): citação «Isa. I, 9» (v. 9)
+- São Bernardo de Claraval (1090–1153): mais 7 lugar(es) que citam ou tratam Is 1, fora do teto.
+- Gildas, De excidio Britanniae, col. 0357C (cc 7906): citação «Isa., I, 2» (nota de Migne) (v. 2)
+- Rupertus Tuitiensis, Dialogus inter Christianum et Judaeum, col. 0581C (cc 10904): texto do livro: «uictimarum uestrarum dicit dominus plenus» (v. 11)
+- Odo Cluniacensis, Sermones, col. 0743D (cc 9430): citação «Isa. I, 11» (nota de Migne) (v. 11)
+- Petrus Damianus, Collectanea in Vetus Testamentum, col. 1058A (cc 10066): citação «Isai I» (v. 18)
+- Petrus Damianus, De quadragesima et quadraginta duabus mansionibus Hebraeorum, col. 0553C (cc 10104): citação «Isa. I» (v. 18)
+- Radulfus Ardens, Homiliae, col. 1780C (cc 10558): citação «Isai. I» (nota de Migne) (v. 6)
+- Autores latinos medievais (vários): mais 338 lugar(es) que citam ou tratam Is 1, fora do teto.
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0363C (cc 7736): citação «Isai. I, 24» (nota de Migne) (v. 24) — fora da comunhão; não vai ao site
+- Lucifer Calaritanus, Pro S. Athanasio, col. 0873A (cc 6935): texto do livro: «audite uerbum domini principes sodomorum» (v. 16) — fora da comunhão; não vai ao site
+- Lucifer Calaritanus, De sancto Athanasio [CSEL], col. 135 (cc 14926): texto do livro: «audite uerbum domini principes sodomorum» (v. 16) — fora da comunhão; não vai ao site
+- Lucifer Calaritanus, Pro S. Athanasio, col. 0872C (cc 6935): citação «Is. I, 4» (nota de Migne) (v. 4) — fora da comunhão; não vai ao site

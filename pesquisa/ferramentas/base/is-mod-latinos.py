@@ -62,6 +62,43 @@ TETO = 8
 FAMOSOS = re.compile(r'(?i)marcion|civitate|testimonia|adventu|missus|iudaeos|judaeos')
 
 
+# leva 2: «comenta» = depois das palavras do profeta o autor as retoma ou as explica
+MARCA = re.compile(r'\b(quid|id est|hoc est|scilicet|uidelicet|intellig\w*|significa\w*|designa\w*|appella\w*|uocat|ostendi\w*|insinua\w*|nisi|quia|quasi)\b')
+COMUM = set('domin dicit eius eorum meum meam tuum tuam suum suam quia quam quod enim autem sicut omnis omnes super erunt fuit est sunt populu israe terra dicen facie'.split())
+G3 = {}
+for c_, t_ in C.vulgata_antiga().items():
+    w_ = C.norm(t_)
+    G3[c_] = {tuple(w_[i:i + 3]) for i in range(len(w_) - 2)}
+
+
+def comenta(c, txt):
+    w = C.norm(txt)
+    g3 = G3.get(c, set()) | (G3.get(9, set()) if c == 8 else set())
+    pos = [i for i in range(len(w) - 2) if tuple(w[i:i + 3]) in g3]
+    if not pos:
+        return False
+    grupos = [[pos[0]]]
+    for i in pos[1:]:
+        if i - grupos[-1][-1] <= 6:
+            grupos[-1].append(i)
+        else:
+            grupos.append([i])
+    for gr in grupos:
+        if len(gr) < 2:
+            continue
+        cit = {x[:5] for x in w[gr[0]:gr[-1] + 3] if len(x) >= 4} - COMUM
+        dep = w[gr[-1] + 3:gr[-1] + 123]
+        # o que vem depois não pode ser só a continuação da citação
+        livres = [x for k, x in enumerate(dep) if gr[-1] + 3 + k not in set(pos)]
+        if len(livres) < 25:
+            continue
+        retoma = len(cit & {x[:5] for x in livres})
+        marcas = len(MARCA.findall(' '.join(livres[:70])))
+        if retoma >= 3 or (retoma >= 2 and marcas >= 1) or (retoma >= 1 and marcas >= 3):
+            return True
+    return False
+
+
 def recorte(L, a, b, i, limite=2200):
     if sum(len(x) + 1 for x in L[a:b + 1]) <= limite:
         return a, b
@@ -153,6 +190,7 @@ def varrer(idno, f, achados):
             nomeado = bool(PROF.search(janela))
             domina = (pts >= 3 and pts == maxp) or (frase and pts >= max(1, maxp - 2))
             trata = domina and (explica or pts >= 8 or (frase and nomeado))
+            trata = trata and comenta(c, txt[max(0, txt.find(janela[:60])):][:3000] if janela[:60] in txt else txt)
             v2 = v or M.versiculo(c, janela)
             x, y = recorte(L, a, b, min(anc, b))
             seg = C.cortar(L, x, y + 1)

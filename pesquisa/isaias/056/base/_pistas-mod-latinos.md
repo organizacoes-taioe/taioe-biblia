@@ -1,0 +1,38 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Quaestiones Evangeliorum, col. 1361 (cc 7324): frase «domus mea domus orationis vocabitur» (v. 7)
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0887 (cc 7329): frase «domus mea domus orationis vocabitur» (v. 7)
+- Augustinus Hipponensis, Contra adversarium legis et prophetarum, col. 0626 (cc 7439): frase «domus mea domus orationis vocabitur» (v. 7)
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1705 (cc 21385): frase «domus mea domus orationis vocabitur» (v. 7)
+- Ambrosius Mediolanensis, De Spiritu Sancto, col. 0764C (cc 6967): citação «Esai. LVI, 7» (nota de Migne) (v. 7)
+- Ambrosius Mediolanensis, De institutione virginis, col. 0317B (cc 21372): citação «Esai. LVI, 3» (v. 3)
+- Ambrosius Mediolanensis, Hexaemeron, col. 0248A (cc 6958): citação «Esai., LVI, 10» (v. 10)
+- Ambrosius Mediolanensis, Hexameron [CSEL], col. 213 (cc 14987): citação «Esai. 56, 10» (v. 10)
+- Hieronymus Stridonensis, Commentaria in Zachariam, col. 1535A (cc 7181): citação «Isa. LVI, 3» (v. 3)
+- Hieronymus Stridonensis, Commentaria in Matthaeum, col. 0150A (cc 7191): citação «Isai. LVI» (nota de Migne) (v. 7)
+- Hieronymus Stridonensis, Evangelium secundum Matthaeum, col. 0560D (cc 7248): frase «domus mea domus orationis vocabitur» (v. 7)
+- Hieronymus Stridonensis, Evangelium secundum Marcum, col. 0583B (cc 7247): frase «domus mea, domus orationis vocabitur» (v. 7)
+- Hieronymus Stridonensis, Commentaria in Matthaeum, col. 0151B (cc 7191): frase «domus mea, domus orationis vocabitur» (v. 7)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0470A (cc 21347): citação «Isai. LVI»
+- Gregorius I, Regula pastoralis, col. 0105C (cc 21435): citação «Isa. LVI, 4» (v. 4)
+- Gregorius I, Regula pastoralis, col. 0014C (cc 21435): citação «Isai. LVI, 11» (nota de Migne) (v. 11)
+- Gregorius I, Epistolae, col. 0472B (cc 8064): citação «Isai. LVI, 10» (v. 10)
+- Gregorius I, Regula pastoralis, col. 0030B (cc 21435): citação «Isai. LVI, 10» (nota de Migne) (v. 10)
+- Gregorius I, Homiliae in Evangelia, col. 1294D (cc 8053): citação «Isai. LVI, 7» (v. 7)
+- Gregorius I, Commentarii in librum I Regum, col. 0127B (cc 21352): citação «Isa. LVI, 10» (v. 10)
+- São Gregório Magno (c. 540–604): mais 2 lugar(es) que citam ou tratam Is 56, fora do teto.
+- Isidorus Hispalensis, Sententiae, col. 0643C (cc 8218): citação «Isai. LVI, 4» (nota de Migne) (v. 4)
+- Beda, Homiliae, col. 0364A (cc 8509): citação «Isai. LVI» (nota de Migne) (v. 7)
+- Hilarius Pictaviensis, Commentarius in Matthaeum, col. 1036C (cc 6863): frase «domus mea domus orationis vocabitur» (v. 7)
+- Primasius Adrumetanensis, Commentaria in epistolas S. Pauli, col. 0426C (cc 7897): frase «domus mea, domus orationis vocabitur» (v. 7)
+- Isidorus Hispalensis, Quaestiones in Veterum Testamentum, col. 0332C (cc 21433): citação «Isai. LVI, 10» (v. 10)
+- Fulgentius Ruspensis, Instrumenta fidei, col. 0812A (cc 7810): frase «domus mea domus orationis vocabitur» (v. 7)
+- Padres latinos e escritores antigos (vários): mais 14 lugar(es) que citam ou tratam Is 56, fora do teto.
+- Auctor incertus, Sermones, col. 1003D (cc 11103): citação «Isai. LVI» (nota de Migne) (v. 11)
+- Petrus Damianus, De bono status religiosi et tropologia variarum animantium, col. 0769C (cc 10076): citação «Isai. LVI» (v. 4)
+- Petrus Abaelardus, Epistolae, col. 0207C (cc 11115): citação «Isai. LVI, 4» (nota de Migne) (v. 4)
+- Rabanus Maurus, Expositiones in Leviticum, col. 0514A (cc 8900): citação «Isa. LVI» (v. 5)
+- Petrus Blesensis, Epistolae, col. 0166B (cc 11717): texto do livro: «eunuchus ecce ego lignum aridum» (v. 5)
+- Haymo Halberstatensis, Homiliae, col. 0503D (cc 9086): citação «Isa. LVI» (v. 10)
+- Autores latinos medievais (vários): mais 93 lugar(es) que citam ou tratam Is 56, fora do teto.
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0424D (cc 7736): citação «Isai. LVI, 4» (nota de Migne) (v. 4) — fora da comunhão; não vai ao site

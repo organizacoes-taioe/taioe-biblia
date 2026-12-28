@@ -305,12 +305,20 @@ for i, l in enumerate(Ls):
     if REFQ.match(l) and i + 1 < len(Ls):
         por(l, f'Liturgia das Horas, Ofício das Leituras (tabela: {Ls[i - 1]} | {Ls[i + 1]})')
 EXTRA = collections.defaultdict(list)
-for c, x in ((2, 'Laudes, cântico Is 2,2-5 (sábado ou semanas do Advento: conferir)'), (12, 'Laudes, cântico Is 12,1-6'), (26, 'Laudes, cântico Is 26,1-4.7-9.12'), (33, 'Laudes, cântico Is 33,13-16'), (38, 'Laudes, cântico de Ezequias Is 38,10-14.17-20'),
-             (40, 'Laudes, cântico Is 40,10-17'), (42, 'Laudes, cântico Is 42,10-16'), (45, 'Laudes, cântico Is 45,15-25'), (61, 'Laudes, cântico Is 61,10–62,5'), (66, 'Laudes, cântico Is 66,10-14a')):
-    EXTRA[c].append(f'Liturgia das Horas, Saltério: {x} (de memória: conferir o dia)')
-for c, x in ((11, 'antífonas do Ó «O Radix Iesse» (19/12; Is 11,1.10)'), (22, 'antífona do Ó «O Clavis David» (20/12; Is 22,22)'), (9, 'antífonas do Ó «O Oriens» (Is 9,1) e «O Rex gentium»; Is 9,5'), (28, 'antífona do Ó «O Rex gentium» (lapis angularis, Is 28,16)'),
-             (33, 'antífona do Ó «O Emmanuel» (legifer, Is 33,22)'), (7, 'antífona do Ó «O Emmanuel» (Is 7,14)'), (45, '«Rorate caeli desuper» (Is 45,8), canto do Advento'), (6, '«Sanctus» da Missa (Is 6,3)')):
-    EXTRA[c].append(f'{x} (indicação tradicional, de memória: conferir)')
+AUD = 'https://www.vatican.va/content/john-paul-ii/pt/audiences/'
+# cântico confirmado pela catequese de João Paulo II (aberta e gravada em cache); o DIA do Saltério só quando a audiência o diz
+for c, x, d, dia in ((2, 'Is 2,2-5', '20020904', None), (12, 'Is 12,1-6', '20020417', None), (26, 'Is 26', '20021002', None), (33, 'Is 33,13-16', '20021030', None), (38, 'Is 38 (Ezequias)', '20020227', None),
+                     (40, 'Is 40,10-17', '20021120', None), (42, 'Is 42,10-16', '20030402', 'quarta semana do Saltério (a audiência o diz)'), (45, 'Is 45,15-25', '20011031', 'sexta-feira da primeira semana (a audiência o diz)'),
+                     (61, 'Is 61,10–62,5', '20030618', None), (66, 'Is 66,10-14', '20030716', None)):
+    EXTRA[c].append(f'Liturgia das Horas, Laudes: cântico {x} (confirmado: {AUD}{d[:4]}/documents/hf_jp-ii_aud_{d}.html); ' + (dia or 'dia do Saltério: não conferido'))
+DO = 'https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/horas/Latin/Psalterium/Special/Major%20Special.txt'
+ANT = (((11,), 'Adv Ant 19', '«O radix Jesse, qui stas in signum populorum» (19/12; Is 11,10)'), ((22,), 'Adv Ant 20', '«O clavis David … qui aperis, et nemo claudit» (20/12; Is 22,22)'),
+       ((9,), 'Adv Ant 21', '«O Oriens … veni, et illumina sedentes in tenebris» (21/12; Is 9,1, Vg 9,2)'), ((28,), 'Adv Ant 22', '«O Rex gentium … lapisque angularis» (22/12; Is 28,16)'),
+       ((7, 33), 'Adv Ant 23', '«O Emmanuel, Rex et legifer noster» (23/12; Is 7,14 e 33,22)'), ((45,), 'Adv Versum 3', '«Rorate, caeli, desuper, et nubes pluant iustum» (versículo do Advento; Is 45,8)'))
+for cs, sec, x in ANT:
+    for c in cs:
+        EXTRA[c].append(f'Ofício antigo (Divinum Officium, [{sec}]; texto conferido): {x} — {DO}')
+EXTRA[6].append('Ordinário da Missa: «Sanctus, Sanctus, Sanctus Dominus, Deus Sabaoth» (Is 6,3), texto conferido — https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Ordo/Ordo.txt')
 for c in C.CAPS:
     if not reg[c] and c not in EXTRA:
         C.ausente(c, 'mod-liturgia', f'Liturgia: Is {c} não aparece nas tabelas do Lecionário nem do Ofício (Felix Just, em cache).')

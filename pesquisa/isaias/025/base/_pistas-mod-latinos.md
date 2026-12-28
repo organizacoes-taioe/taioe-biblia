@@ -1,0 +1,16 @@
+# Pistas (mod-latinos)
+
+- Ambrosius Mediolanensis, De excessu fratris sui Satyrus, col. 1334B (cc 6968): citação «Esai. XXV, 8» (v. 8)
+- Ambrosius Mediolanensis, Epistolarum classis I, col. 1138D (cc 21400): citação «Esai. XXV, 8» (v. 8)
+- Hieronymus Stridonensis, Commentaria in Amos, col. 1012B (cc 21345): citação «Is. XXV, 10» (nota de Migne) (v. 10)
+- Hieronymus Stridonensis, Commentaria in Osee, col. 0938C (cc 21350): citação «Isai. XXV, 8» (v. 8)
+- Gregorius I, Commentarii in librum I Regum, col. 0448D (cc 21352): citação «Isai. XXV, 12» (v. 12)
+- Joannes Cassianus, De incarnatione Christi, col. 0223A (cc 7557): citação «Isaiae XXV» (v. 9)
+- Beda, Explanatio Apocalypsis, col. 0189B (cc 8490): citação «Isai. XXV» (v. 8)
+- Remigius Lugdunensis, De veritate tenenda scripturae, col. 1097A (cc 9160): citação «Isa. XXV, 1» (v. 1)
+- Rabanus Maurus, De universo, col. 0579C (cc 8922): citação «Isa. XXV» (nota de Migne) (v. 7)
+- Gillebertus de Hoilandia, Tractatus ascetici, col. 0262D (cc 11317): citação «Isa. XXV, 6» (nota de Migne) (v. 6)
+- Marulus Spalatensis, Marcus, De institutione bene vivendi per exempla sanctorum, col. None (cc 13242): texto do livro: «et faciet dominus exercituum omnibus» (v. 6)
+- Petrus Comestor, Sermones, col. 1800C (cc 11576): texto do livro: «in monte hoc conuiuium pinguium» (v. 6)
+- Rabanus Maurus, De universo, col. 0283C (cc 8922): citação «Isa. XXV» (v. 4)
+- Autores latinos medievais (vários): mais 12 lugar(es) que citam ou tratam Is 25, fora do teto.

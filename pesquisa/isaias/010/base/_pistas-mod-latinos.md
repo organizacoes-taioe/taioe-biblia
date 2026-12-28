@@ -1,0 +1,40 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, De disciplina Christiana, col. 0670 (cc 7398): citação «Isai. X, 23» (v. 23)
+- Augustinus Hipponensis, De spiritu et littera, col. 0243 (cc 7482): citação «Isai. X, 23» (v. 23)
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1452D (cc 6966): citação «Esai. X, 1» (v. 1)
+- Ambrosius Mediolanensis, De Spiritu Sancto, col. 0737C (cc 6967): citação «Esai. X, 17» (v. 17)
+- Hieronymus Stridonensis, Commentaria in Naum, col. 1270B (cc 7179): citação «Isai. X, 13» (v. 13)
+- Hieronymus Stridonensis, Commentaria in Sophoniam, col. 1370A (cc 7180): citação «Isai. X» (v. 13)
+- Hieronymus Stridonensis, Commentaria in Amos, col. 1070B (cc 21345): citação «Isa. X»
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0092A (cc 21347): citação «Isa. X, 17» (v. 17)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0154D (cc 21347): citação «Isai. X, 13» (v. 13)
+- Gregorius I, Homiliae in Evangelia, col. 1199C (cc 8053): citação «Isai. X, 27» (v. 27)
+- Gregorius I, Moralia, col. 0863B (cc 21427): citação «Isai. X, 22» (v. 22)
+- Gregorius I, Commentarii in librum I Regum, col. 0188C (cc 21352): citação «Isa. X, 27» (v. 27)
+- Gregorius I, Commentarii in librum I Regum, col. 0108A (cc 21352): citação «Isai. X, 22» (v. 22)
+- Gregorius I, Homiliae in Ezechielem, col. 0921A (cc 21412): citação «Isai. X, 22» (v. 22)
+- Gregorius I, Moralia, col. 0585B (cc 21427): citação «Isai. X, 22» (nota de Migne) (v. 22)
+- São Gregório Magno (c. 540–604): mais 1 lugar(es) que citam ou tratam Is 10, fora do teto.
+- Cyprianus Carthaginensis, De oratione dominica, col. 0537C (cc 125): citação «Isa. X, 22» (v. 22)
+- Tertullianus, Adversus Marcionem, col. 0361D (cc 63): citação «Is. X, 23» (v. 23)
+- Tertullianus, Adversus Marcionem, col. 0389B (cc 63): citação «Is., X, 1» (nota de Migne) (v. 1)
+- Tertullianus, Adversus Marcionem, col. 0393C (cc 63): citação «Is. X, 23» (v. 23)
+- Tertullianus, Adversus Marcionem, col. 0398C (cc 63): citação «Is., X, 23» (v. 23)
+- Origenes, Translatio Homiliarum in Jeremiam et Ezechielem, col. 0770B (cc 7182): citação «Isai. X»
+- Isidorus Hispalensis, Appendix ad libros Regum, col. 0430A (cc 8203): citação «Isai. X, 22» (v. 22)
+- Beda, Allegorica expositio in Samuelem, col. 0655B (cc 8459): citação «Isa. X» (v. 33)
+- Beda, Allegorica expositio in Samuelem, col. 0670D (cc 8459): citação «Isa. X»
+- Origenes, Translatio Homiliarum in Jeremiam et Ezechielem, col. 0778B (cc 7182): citação «Isai. X» (v. 13)
+- Ambrosiaster, Commentaria in Epistolam ad Romanos, col. 0139D (cc 6990): citação «Esai. X, 22» (v. 22)
+- Padres latinos e escritores antigos (vários): mais 7 lugar(es) que citam ou tratam Is 10, fora do teto.
+- Bernardus Claraevallensis, De adventu Domini, col. 0052C (cc 11210): citação «Isa. X, 27» (nota de Migne) (v. 27)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0837B (cc 11258): citação «Isa. X, 15» (v. 15)
+- Rupertus Tuitiensis, Commentaria in duodecim prophetas minores, col. 0152D (cc 10877): citação «Isa. X» (nota de Migne) (v. 15)
+- Hugo de S. Victore, Expositio in Abdiam, col. 0375D (cc 11063): citação «Isa. X» (nota de Migne) (v. 6)
+- Gildas, De excidio Britanniae, col. 0375D (cc 7906): citação «Isa. X, 1» (nota de Migne) (v. 1)
+- Hincmarus Rhemensis, Expositiones, col. 1057C (cc 9244): citação «Isa. X» (v. 3)
+- Atto Vercellensis, De pressuris ecclesiasticis, col. 0060C (cc 9438): texto do livro: «ue qui condunt leges iniquas» (v. 1)
+- Hermannus S. Martini Tornacensis, De incarnatione Christi, col. 0030B (cc 11172): citação «Isa. X, 14» (nota de Migne) (v. 14)
+- Autores latinos medievais (vários): mais 79 lugar(es) que citam ou tratam Is 10, fora do teto.
+- Lucifer Calaritanus, Pro S. Athanasio, col. 0874A (cc 6935): citação «Is. X, 1» (nota de Migne) (v. 1) — fora da comunhão; não vai ao site

@@ -1,0 +1,25 @@
+# Pistas (mod-santos)
+
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 7: «Is. 5» — https://archive.org/details/oeuvresdesaintfr07fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 10: «Is., v, 8» — https://archive.org/details/oeuvresdesaintfr10fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 10: «Is., V, 8» — https://archive.org/details/oeuvresdesaintfr10fran
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 1: «Isai. V» — https://archive.org/details/obrascue01luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 13: «Esa. 5» — https://archive.org/details/obrascue13luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 13: «Esa. 5» — https://archive.org/details/obrascue13luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 2: «Isaiae 5» — https://archive.org/details/obrascue02luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 6: «Esai. 5» — https://archive.org/details/obrascue06luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 8: «Esai. 5» — https://archive.org/details/obrascue08luisuoft
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 7: «Isa. 5, 28» (só cita, ou janela que não presta) — https://archive.org/details/uvresoratoiresd07boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 5: «Is., v, 12» (só cita, ou janela que não presta) — https://archive.org/details/uvresoratoiresd05boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 3: «Is., V, 6» (só cita, ou janela que não presta) — https://archive.org/details/uvresoratoiresd03boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 5: «Is., v, 28» (só cita, ou janela que não presta) — https://archive.org/details/uvresoratoiresd05boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 4: «Is., V, 14» (só cita, ou janela que não presta) — https://archive.org/details/uvresoratoiresd04boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 4: «Is., v, 2» (só cita, ou janela que não presta) — https://archive.org/details/uvresoratoiresd04boss
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Isaias cap. v» (só cita, ou janela que não presta) — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Isai. V, 4» (só cita, ou janela que não presta) — https://archive.org/details/operaomnia06bell_0
+- São John Henry Newman (1801–1890), parochial volume1 sermon8: «Isa. v. 4» (só cita, ou janela que não presta) — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), parochial volume7 sermon14: «Isa. v. 4» (só cita, ou janela que não presta) — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), parochial volume8 sermon6: «Isa. v. 3» (só cita, ou janela que não presta) — https://www.newmanreader.org/works/
+- Santo Afonso Maria de Ligório (1696–1787), Novena del santo Natale (OCR): «Is. 5» (só cita, ou janela que não presta) — https://archive.org/details/bub_gb_MmLpQ4XkXdEC
+- Santo Afonso Maria de Ligório (1696–1787), Novena del santo Natale (OCR): «Isa. 5» (só cita, ou janela que não presta) — https://archive.org/details/bub_gb_MmLpQ4XkXdEC
+- Santo Afonso Maria de Ligório (1696–1787), Novena del santo Natale (OCR): «Isa. 5» (só cita, ou janela que não presta) — https://archive.org/details/bub_gb_MmLpQ4XkXdEC

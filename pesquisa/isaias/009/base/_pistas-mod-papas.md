@@ -1,0 +1,24 @@
+# Pistas (mod-papas)
+
+- Angelus, 1º de janeiro de 2006 (Is 9, 5), só cita — https://www.vatican.va/content/benedict-xvi/pt/angelus/2006/documents/hf_ben-xvi_ang_20060101_world-day-peace.html
+- Angelus de 1 de janeiro de 2007 (Is 9, 5), só cita — https://www.vatican.va/content/benedict-xvi/pt/angelus/2007/documents/hf_ben-xvi_ang_20070101_world-day-peace.html
+- Angelus, 1° de janeiro de 2011, Solenidade de Maria Santíssima Mãe de Deus, Dia Mundial da Paz (Is 9, 5), só cita — https://www.vatican.va/content/benedict-xvi/pt/angelus/2011/documents/hf_ben-xvi_ang_20110101_world-day-peace.html
+- 27 settembre 1989 (Is 9, 1), só cita — https://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890927.html
+- 17 de abril de 2002 (Is 9, 5), só cita — https://www.vatican.va/content/john-paul-ii/pt/audiences/2002/documents/hf_jp-ii_aud_20020417.html
+- Evangelium Vitae (25 de março de 1995) (Is 9, 5), só cita — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Solennità di Maria SS.ma Madre di Dio (1° gennaio 2023) (Is 9,5), só cita — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230101_omelia-madredidio-pace.html
+- Santa Messa nella Solennità della Natività del Signore (24 dicembre 2014) (Is 9,1), só cita — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20141224_omelia-natale.html
+- Santa Messa nella Solennità della Natività del Signore (24 dicembre 2014) (Is 9,1), só cita — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20141224_omelia-natale.html
+- Sri Lanka - Filippine: Santa Messa nel Rizal Park (Manila, 18 gennaio 2015) (Is 9,5), só cita — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150118_srilanka-filippine-omelia-rizal-park.html
+- Viaggio Apostolico - Stati Uniti d'America: Santa Messa nel Madison Square Garden (New York, 25 settembre 2015) (Is 9,1), só cita — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150925_usa-omelia-nyc.html
+- Giubileo Straordinario della Misericordia: Santa Messa e Apertura della Porta Santa nella Basilica di Santa Maria Maggiore (1° gennaio 2016) (Is 9,5), só cita — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160101_giubileo-omelia-portasanta-smmaggiore.html
+- Santa Messa nella Solennità del Natale del Signore (24 dicembre 2016) (Is 9,5), só cita — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20161224_omelia-natale.html
+- Udienza Generale del 27 dicembre 2017: Natale del Signore Gesù (Is 9,1), só cita — https://www.vatican.va/content/francesco/it/audiences/2017/documents/papa-francesco_20171227_udienza-generale.html
+- Santa Messa nella Solennità del Natale del Signore (24 dicembre 2019) (Is 9,1), só cita — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20191224_omelia-natale.html
+- Udienza Generale del 15 aprile 2020 - Catechesi sulle Beatitudini: 8. «Beati gli operatori di pace, perché saranno chiamati figli di Dio» (Mt 5,9) (Is 9,6), só cita — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200415_udienza-generale.html
+- Natale del Signore – Santa Messa nella notte (24 dicembre 2025) (Is 9,1), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20251224-messa-notte-natale.html
+- Santa Messa nella Solennità del Natale del Signore (24 dicembre 2015) (Is 9,1) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20151224_omelia-natale.html
+- Santa Messa nella Solennità del Natale del Signore (24 dicembre 2020) (Is 9,5) — https://www.vatican.va/content/francesco/it/homilies/2020/documents/papa-francesco_20201224_omelia-natale.html
+- Santa Messa nella Solennità del Natale del Signore (24 dicembre 2021) (Is 9,5) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/20211224-omelia-natale.html
+- Viaggio Apostolico del Santo Padre nel Regno del Bahrein: Santa Messa presso il "Bahrain National Stadium" (Awali, 5 novembre 2022) (Is 9,6) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20221105-omelia-bahrain.html
+- Viaggio Apostolico a Timor Leste: Santa Messa nella Spianata di Taci Tolu (Dili, 10 settembre 2024) (Is 9,1-4) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20240910-timor-leste-messa.html

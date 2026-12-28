@@ -1,0 +1,16 @@
+# Santo Tomás de Aquino: passagens que explicam Isaías 6
+- Autor: Santo Tomás de Aquino (c. 1225–1274)
+- Obra: II-II q. 174 a. 3 co.
+- Passagem: Is 6; 1 trecho(s)
+- Edição: Corpus Thomisticum (texto latino)
+- Fonte: https://www.corpusthomisticum.org/sth3171.html
+- Cobre: parágrafos do artigo que citam e explicam o versículo (escolha por máquina)
+- Oriental: não
+- Língua: la
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/is-mod-tomas.py
+
+> Escolha por máquina (resposta ou corpo com fórmula de explicação e texto do versículo): conferir se comenta ou só cita.
+
+**[II-II q. 174 a. 3 co.; Is 6,1]**
+
+[45942] IIª-IIae, q. 174 a. 3 co. Respondeo dicendum quod, sicut dictum est, prophetia in qua per lumen intelligibile revelatur aliqua supernaturalis veritas per imaginariam visionem, medium gradum tenet inter illam prophetiam in qua revelatur supernaturalis veritas absque imaginaria visione, et illam in qua per lumen intelligibile absque imaginaria visione dirigitur homo ad ea cognoscenda vel agenda quae pertinent ad humanam conversationem. Magis autem est proprium prophetiae cognitio quam operatio. Et ideo infimus gradus prophetiae est cum aliquis ex interiori instinctu movetur ad aliqua exterius facienda, sicut de Samsone dicitur, Iudic. XV, quod irruit spiritus domini in eum, et sicut solent ad ardorem ignis ligna consumi, ita et vincula quibus ligatus erat, dissipata sunt et soluta. Secundus autem gradus prophetiae est cum aliquis ex interiori lumine illustratur ad cognoscendum aliqua quae tamen non excedunt limites naturalis cognitionis, sicut dicitur de Salomone, III Reg. IV, quod locutus est parabolas, et disputavit super lignis, a cedro quae est in Libano usque ad hyssopum quae egreditur de pariete, et disseruit de iumentis et volucribus et reptilibus et piscibus. Et hoc totum fuit ex divina inspiratione, nam praemittitur, dedit Deus sapientiam Salomoni, et prudentiam multam nimis. Hi tamen duo gradus sunt infra prophetiam proprie dictam, quia non attingunt ad supernaturalem veritatem. Illa autem prophetia in qua manifestatur supernaturalis veritas per imaginariam visionem, diversificatur primo, secundum differentiam somnii, quod fit in dormiendo; et visionis, quae fit in vigilando. Quae pertinet ad altiorem gradum prophetiae, quia maior vis prophetici luminis esse videtur quae animam occupatam circa sensibilia in vigilando abstrahit ad supernaturalia, quam illa quae animam hominis abstractam a sensibilibus invenit in dormiendo. Secundo autem diversificantur gradus prophetiae quantum ad expressionem signorum imaginabilium quibus veritas intelligibilis exprimitur. Et quia signa maxime expressa intelligibilis veritatis sunt verba ideo altior gradus prophetiae videtur quando propheta audit verba exprimentia intelligibilem veritatem, sive in vigilando sive in dormiendo, quam quando videt aliquas res significativas veritatis, sicut septem spicae plenae significant septem annos ubertatis. In quibus etiam signis tanto videtur prophetia esse altior, quanto signa sunt magis expressa, sicut quod Ieremias vidit incendium civitatis sub similitudine ollae succensae, sicut dicitur Ierem. I. Tertio autem ostenditur esse altior gradus prophetiae quando propheta

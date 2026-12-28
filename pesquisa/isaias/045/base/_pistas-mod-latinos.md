@@ -1,0 +1,61 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Opus imperfectum contra secundam responsionem Juliani, col. 1138 (cc 7495): citação «Isai. XLV, 8» (v. 8)
+- Augustinus Hipponensis, Contra epistolam Manichaei, col. 0204 (cc 7440): citação «Isai. XLV, 7» (v. 7)
+- Augustinus Hipponensis, Opus imperfectum contra secundam responsionem Juliani, col. 1334 (cc 7495): citação «Isai XLV, 7» (v. 7)
+- Augustinus Hipponensis, In Joannis evangelium tractatus CXXIV, col. 1814 (cc 7323): citação «Isai. XLV, 11» (v. 11)
+- Augustinus Hipponensis, Contra Julianum, col. 0711 (cc 7470): citação «Isai. XLV, 7» (v. 7)
+- Augustinus Hipponensis, Contra Julianum, col. 0745 (cc 7470): citação «Isai. XLV, 9» (v. 9)
+- Santo Agostinho (354–430): mais 2 lugar(es) que citam ou tratam Is 45, fora do teto.
+- Ambrosius Mediolanensis, Expositio Evangelii secundum Lucam, col. 1585A (cc 6965): citação «Esai. XLV, 13» (nota de Migne) (v. 13)
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1334B (cc 6966): citação «Esai. XLV, 12» (v. 12)
+- Ambrosius Mediolanensis, De fide, col. 0689B (cc 21369): citação «Esai. XLV, 11» (v. 11)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1023B (cc 6956): citação «Esai. XLV, 14» (nota de Migne) (v. 14)
+- Ambrosius Mediolanensis, Hexameron [CSEL], col. 69 (cc 14987): citação «Esai. 45, 2» (v. 2)
+- Ambrosius Mediolanensis, Hexaemeron, col. 0162B (cc 6958): citação «Esa. XLV, 2» (v. 2)
+- Santo Ambrósio (c. 340–397): mais 1 lugar(es) que citam ou tratam Is 45, fora do teto.
+- Hieronymus Stridonensis, Epistolae, col. 0714 (cc 7132): texto do livro: «et sabaim uiri sublimes ad» (v. 14)
+- Hieronymus Stridonensis, Commentaria in Jeremiam, col. 0797A (cc 7171): citação «Isa. XLV, 7» (v. 7)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0371B (cc 21347): citação «Isa. XLV, 13» (nota de Migne) (v. 13)
+- Hieronymus Stridonensis, Commentaria in Abacuc, col. 1325B (cc 7174): citação «Isai. XLV, 1» (v. 1)
+- Hieronymus Stridonensis, Commentaria in Abacuc, col. 1273C (cc 7174): citação «Isai. XLV» (nota de Migne) (v. 21)
+- Hieronymus Stridonensis, Commentaria in Amos, col. 1016D (cc 21345): citação «Isai. XLV, 6» (nota de Migne) (v. 6)
+- São Jerônimo (c. 347–420), fora do comentário: mais 5 lugar(es) que citam ou tratam Is 45, fora do teto.
+- Gregorius I, Commentarii in librum I Regum, col. 0350A (cc 21352): citação «Isa. XLV, 11» (nota de Migne) (v. 11)
+- Gregorius I, Homiliae in Ezechielem, col. 0896D (cc 21412): citação «Isai. XLV, 11» (v. 11)
+- Gregorius I, Moralia, col. 0606D (cc 21427): citação «Isai. XLV, 7» (v. 7)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0700C (cc 21445): citação «Isa. XLV, 14» (v. 14)
+- Tertullianus, Adversus Hermogenem, col. 0223C (cc 61): citação «Is. XLV, 18» (v. 18)
+- Tertullianus, Adversus Marcionem, col. 0422B (cc 63): citação «Is., XLV, 3» (nota de Migne) (v. 3)
+- Tertullianus, De carne Christi, col. 0791A (cc 67): citação «Is., XLV» (nota de Migne) (v. 18)
+- Tertullianus, Adversus Judaeos, col. 0610C (cc 62): citação «Is., XLV, 1» (v. 1)
+- Tertullianus, Adversus Marcionem, col. 0239D (cc 63): citação «Is. XLV, 7» (v. 7)
+- Tertullianus, Adversus Praxeam, col. 0168C (cc 64): citação «Is. XLV, 14» (v. 14)
+- Tertuliano (c. 160–c. 225): mais 8 lugar(es) que citam ou tratam Is 45, fora do teto.
+- Joannes Cassianus, De incarnatione Christi, col. 0088A (cc 7557): citação «Isaiae XLV» (v. 14)
+- Beda, Allegorica expositio in Esdram et Nehemiam, col. 0810A (cc 8457): texto do livro: «hec dicit dominus christo meo» (v. 1)
+- Beda, Allegorica expositio in Esdram et Nehemiam, col. 0810D (cc 8457): citação «Isa. XLV» (v. 5)
+- Joannes Cassianus, De incarnatione Christi, col. 0090A (cc 7557): citação «Isaiae XLV» (v. 14)
+- Ambrosiaster, Commentaria in Epistolam ad Romanos, col. 0070D (cc 6990): citação «Esai. XLV, 14» (v. 14)
+- Fulgentius Ruspensis, Libri ad Trasimundum, col. 0248A (cc 7812): citação «Isai. XLV, 16» (v. 16)
+- Padres latinos e escritores antigos (vários): mais 31 lugar(es) que citam ou tratam Is 45, fora do teto.
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0886B (cc 11258): citação «Isai. XLV, 8» (v. 8)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 1146A (cc 11258): citação «Isai. XLV, 24» (v. 24)
+- Bernardus Claraevallensis, De laudibus Virginis Matris, col. 0056D (cc 11211): citação «Isa. XLV, 8» (v. 8)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 1119B (cc 11258): citação «Isa. XLV, 8» (v. 8)
+- Bernardus Claraevallensis, Epistolae, col. 0132D (cc 21392): citação «Isa. XLV, 7» (v. 7)
+- Petrus Cluniacensis, Adversus Petrobrusianos haereticos, col. 0750A (cc 11411): citação «Isa. XLV» (nota de Migne) (v. 2)
+- Rabanus Maurus, Commentaria in Jeremiam, col. 1232B (cc 8921): citação «Isa. XLV» (v. 7)
+- Guerricus Igniacensis, Sermones per annum, col. 0036D (cc 21443): frase «vere tu es deus absconditus» (v. 15)
+- Auctor incertus, Breviarium, col. 0183C (cc 8228): frase «vere tu es deus absconditus» (v. 15)
+- Rabanus Maurus, Expositio in librum Esther, col. 0638B (cc 8907): citação «Isa. XLV» (v. 5)
+- Petrus Damianus, Antilogus contra Judaeos ad Honestum, col. 0047C (cc 10061): texto do livro: «suscitaui eum ad iustitiam et» (v. 13)
+- Autores latinos medievais (vários): mais 108 lugar(es) que citam ou tratam Is 45, fora do teto.
+- Venantius Fortunatus, Miscellanea, col. 0313C (cc 8325): citação «Isa. XLV, 8» (v. 8)
+- Novatianus, De trinitate, col. 0937A (cc 100): citação «Isa. XLV, 1» (nota de Migne) (v. 1) — fora da comunhão; não vai ao site
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0362A (cc 7736): citação «Isai. XLV, 12» (v. 12) — fora da comunhão; não vai ao site
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0390C (cc 7736): citação «Isai. XLV, 14» (v. 14) — fora da comunhão; não vai ao site
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0355D (cc 7736): citação «Isai. XLV, 22» (v. 22) — fora da comunhão; não vai ao site
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0361C (cc 7736): citação «Isai. XLV, 19» (v. 19) — fora da comunhão; não vai ao site
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0368A (cc 7736): citação «Isai. XLV. 1» (v. 1) — fora da comunhão; não vai ao site
+- Autores fora da comunhão (só pista): mais 1 lugar(es) que citam ou tratam Is 45, fora do teto.

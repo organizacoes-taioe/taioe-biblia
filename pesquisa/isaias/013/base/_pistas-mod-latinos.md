@@ -1,0 +1,25 @@
+# Pistas (mod-latinos)
+
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1124C (cc 6956): citação «Esai. XIII, 21» (v. 21)
+- Ambrosius Mediolanensis, Expositio Evangelii secundum Lucam, col. 1611 (cc 6965): citação «Esai. XIII, 21» (v. 21)
+- Ambrosius Mediolanensis, De Elia et jejunio, col. 0725B (cc 21358): citação «Esai. XIII, 5» (v. 5)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0208B (cc 21347): citação «Isa. XIII, 17» (v. 17)
+- Hieronymus Stridonensis, Commentaria in Amos, col. 1051A (cc 21345): citação «Isai. XIII, 9» (nota de Migne) (v. 9)
+- Hieronymus Stridonensis, Commentaria in Jeremiam, col. 0766C (cc 7171): citação «Isai. 13, 10» (nota de Migne) (v. 10)
+- Hieronymus Stridonensis, Commentaria in Joelem, col. 0959C (cc 7177): citação «Isai. XIII, 9» (v. 9)
+- Hieronymus Stridonensis, Contra Vigilantium, col. 0339A (cc 7153): citação «Isai. XIII»
+- Hieronymus Stridonensis, Commentaria in Jeremiam, col. 0766B (cc 7171): citação «Isai XIII, 2» (nota de Migne) (v. 2)
+- São Jerônimo (c. 347–420), fora do comentário: mais 5 lugar(es) que citam ou tratam Is 13, fora do teto.
+- Gregorius I, Moralia II, col. 0176B (cc 8054): texto do livro: «crudelis et indignationis plenus et» (v. 9)
+- Cyprianus Carthaginensis, Ad Demetrianum, col. 0560A (cc 117): citação «Isa. XIII, 6» (v. 6)
+- Tertullianus, Adversus Marcionem, col. 0464B (cc 63): citação «Is., XIII, 7» (v. 7)
+- Tertullianus, De resurrectione carnis, col. 0822B (cc 75): citação «Is., XIII»
+- Maximus Taurinensis, Sermones, col. 0553B (cc 7653): citação «Isai. XIII» (v. 9)
+- Ambrosiaster, Quaestiones veteris et novi testamenti [CSEL], col. 323 (cc 15029): citação «Esai. 13, 19» (v. 19)
+- Rabanus Maurus, Commentaria in Jeremiam, col. 1145B (cc 8921): citação «Isa. XIII» (v. 19)
+- Innocentius III, De contemptu mundi, col. 0742D (cc 11822): citação «Isa. XIII» (v. 8)
+- Aelredus Rievallensis, Sermones de oneribus, col. 0401D (cc 11500): texto do livro: «ego mandaui sanctificatis meis et» (v. 2)
+- Aelredus Rievallensis, Sermones de oneribus, col. 0396D (cc 11500): texto do livro: «quia prope est dies domini» (v. 6)
+- Marulus Spalatensis, Marcus, De institutione bene vivendi per exempla sanctorum, col. None (cc 13242): texto do livro: «lumen suum obtenebratus est sol» (v. 10)
+- Rabanus Maurus, Commentaria in Jeremiam, col. 1001D (cc 8921): texto do livro: «ego mandaui sanctificatis meis et» (v. 3)
+- Autores latinos medievais (vários): mais 41 lugar(es) que citam ou tratam Is 13, fora do teto.

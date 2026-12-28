@@ -1,0 +1,8 @@
+# Ausentes (mod-latinos)
+
+- Santo Agostinho (354–430): nenhum trecho que explique Is 1 no cache do Corpus Corporum (varredura por sigla, frase e 5 palavras).
+- Santo Ambrósio (c. 340–397): nenhum trecho que explique Is 1 no cache do Corpus Corporum (varredura por sigla, frase e 5 palavras).
+- São Jerônimo (c. 347–420), fora do comentário: nenhum trecho que explique Is 1 no cache do Corpus Corporum (varredura por sigla, frase e 5 palavras).
+- São Cipriano de Cartago (m. 258): nenhum trecho que explique Is 1 no cache do Corpus Corporum (varredura por sigla, frase e 5 palavras).
+- São Boaventura (1221–1274): nenhum trecho que explique Is 1 no cache do Corpus Corporum (varredura por sigla, frase e 5 palavras).
+- Poetas latinos cristãos (vários): nenhum trecho que explique Is 1 no cache do Corpus Corporum (varredura por sigla, frase e 5 palavras).

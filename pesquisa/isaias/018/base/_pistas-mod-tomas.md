@@ -1,0 +1,6 @@
+# Pistas (mod-tomas)
+
+- Santo Tomás, II-II q. 13 a. 3 s. c.: Is 18,2 («…[39345] IIª-IIae q. 13 a. 3 s. c. Sed contra est quod Isaiae XVIII, super illud, ad populum terribilem etc., dicit Glossa, omne peccatum, blasphemiae comparatum, levius est.…») — https://www.corpusthomisticum.org/sth3001.html
+- Santo Tomás, Super Heb., cap. 1 l. 3: Is 18,2 («…1: significavit Deus, quae oportet fieri cito; loquens per Angelum suum servo suo Ioanni, et cetera. Item sunt veloces. Is. XVIII, v. 2: ite, Angeli veloces, et cetera. Isti autem dicuntur spiritus, quia omnis substantia invisibilis dicitur spir…») — https://www.corpusthomisticum.org/che01.html
+- Santo Tomás, Super Mt., cap. 13 l. 1: Is 18,5 («…tera. Quia illi qui profunde cogitant, diu cogitant; sed qui non profunde, statim in opus prorumpunt. Unde cito exeunt; Is. XVIII, 5: ante messem enim totus effloruit, et immatura perfectio germinavit. Unde cito audiunt, sed non radicantur in…») — https://www.corpusthomisticum.org/cml13.html
+- Santo Tomás, Super Psalmo 20 n. 3: Is 18,? («…ens corona est viro suo idest Christo. Vel potest dici hoc de quolibet sancto: quia corona, sive merces, est ipse Deus: Isa. 18: in die illa erit dominus corona gloriae. De lapide, propter soliditatem, pretioso, quia David ad litteram ab…») — https://www.corpusthomisticum.org/cps11.html

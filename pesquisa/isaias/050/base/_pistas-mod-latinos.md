@@ -1,0 +1,44 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1176 (cc 21385): citação «Isai. L, 6» (v. 6)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1109D (cc 6956): citação «Esai. L, 1» (v. 1)
+- Ambrosius Mediolanensis, Expositio Evangelii secundum Lucam, col. 1754C (cc 6965): citação «Esai. L, 11» (v. 11)
+- Ambrosius Mediolanensis, Apologia altera prophetae David, col. 0903C (cc 6946): citação «Esai. L, 1» (v. 1)
+- Ambrosius Mediolanensis, De Tobia, col. 0770A (cc 6951): citação «Esai. L, 1» (v. 1)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 0962C (cc 6956): citação «Esai. L, 2» (v. 2)
+- Ambrosius Mediolanensis, De officiis ministrorum, col. 0025B (cc 6974): citação «Esai. L, 4» (v. 4)
+- Santo Ambrósio (c. 340–397): mais 4 lugar(es) que citam ou tratam Is 50, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Amos, col. 1040C (cc 21345): citação «Isai. L, 11» (v. 11)
+- Hieronymus Stridonensis, Commentaria in Matthaeum, col. 0087D (cc 7191): citação «Isai. L, 5» (nota de Migne) (v. 5)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0274A (cc 21347): citação «Isai. L» (v. 5)
+- Hieronymus Stridonensis, Commentaria in Amos, col. 1071C (cc 21345): citação «Isai. L, 11» (nota de Migne) (v. 11)
+- Hieronymus Stridonensis, Commentaria in Jeremiam, col. 0693C (cc 7171): citação «Isai. L» (v. 4)
+- Hieronymus Stridonensis, Commentaria in Abacuc, col. 1309B (cc 7174): citação «Isai. L, 5» (v. 5)
+- São Jerônimo (c. 347–420), fora do comentário: mais 13 lugar(es) que citam ou tratam Is 50, fora do teto.
+- Gregorius I, Expositio in psalmos poenitentiales, col. 0594C (cc 8104): citação «Isai, L, 4» (v. 4)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0707B (cc 21445): citação «Isa. L, 5» (nota de Migne) (v. 5)
+- Tertullianus, Adversus Marcionem, col. 0326A (cc 63): citação «Is. L. 6» (v. 6)
+- Tertullianus, Adversus Marcionem, col. 0415A (cc 63): citação «Is., L, 10» (v. 10)
+- Tertullianus, Adversus Marcionem, col. 0456C (cc 63): citação «Is. L, 4» (v. 4)
+- Tertullianus, Adversus Marcionem, col. 0413C (cc 63): citação «Is., L, 10» (nota de Migne) (v. 10)
+- Tertullianus, Adversus Marcionem, col. 0459C (cc 63): citação «Is. L, 4» (v. 4)
+- Tertullianus, Adversus Marcionem, col. 0464C (cc 63): citação «Is., L, 3» (v. 3)
+- Tertuliano (c. 160–c. 225): mais 2 lugar(es) que citam ou tratam Is 50, fora do teto.
+- Joannes Cassianus, Collationes, col. 1317B (cc 7530): citação «Isaiae L» (v. 11)
+- Joannes Cassianus, Collationes, col. 1260A (cc 7530): citação «Isaiae L» (v. 11)
+- Beda, Hexaemeron, col. 0129A (cc 8466): citação «Isa. L, 41» (nota de Migne) (v. 41)
+- Joannes Cassianus, Collationes, col. 0546A (cc 7530): citação «Isaiae L» (v. 4)
+- Beda, In Evangelium S. Marci, col. 0281C (cc 8471): citação «Isai. L» (v. 6)
+- Ambrosiaster, Commentaria in Epistolam ad Romanos, col. 0111D (cc 6990): citação «Esai. L, 1» (v. 1)
+- Padres latinos e escritores antigos (vários): mais 10 lugar(es) que citam ou tratam Is 50, fora do teto.
+- Bernardus Claraevallensis, In nativitate S. Joannis Baptistae, col. 0398D (cc 11240): citação «Isai. L, 5» (nota de Migne) (v. 5)
+- Bernardus Claraevallensis, In psalmum Qui habitat, col. 0211B (cc 11246): citação «Isai. L, 5» (v. 5)
+- Smaragdus S. Michaelis, Collectiones in epistolas et evangelia, col. 0441C (cc 8732): citação «Isai. L» (nota de Migne) (v. 4)
+- Petrus Cantor, Verbum abbreviatum, col. 0299A (cc 11698): frase «corpus meum dedi percutientibus» (v. 6)
+- Auctor incertus, Breviarium, col. 0600A (cc 8228): texto do livro: «quis est hic liber repudii» (v. 1)
+- Thomas Cisterciensis, Commentaria in Cantica canticorum, col. 0024C (cc 11703): frase «corpus meum dedi percutientibus» (v. 6)
+- Thomas Cisterciensis, Commentaria in Cantica canticorum, col. 0285C (cc 11703): frase «corpus meum dedi percutientibus» (v. 6)
+- Auctor incertus (Augustinus Hipponensis?), Sermones suppositii de tempore, col. 2042 (cc 7340): frase «corpus meum dedi percutientibus» (v. 6)
+- Autores latinos medievais (vários): mais 53 lugar(es) que citam ou tratam Is 50, fora do teto.
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0381B (cc 7736): texto do livro: «ut non possim redimere aut» (v. 2) — fora da comunhão; não vai ao site
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0381C (cc 7736): citação «Isai. L, 2» (v. 2) — fora da comunhão; não vai ao site

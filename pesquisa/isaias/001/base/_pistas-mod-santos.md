@@ -1,0 +1,31 @@
+# Pistas (mod-santos)
+
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 8: «Isaiam, 1» — https://archive.org/details/oeuvresdesaintfr08fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 8: «Isaiae, i» — https://archive.org/details/oeuvresdesaintfr08fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 7: «Is.,i» — https://archive.org/details/oeuvresdesaintfr07fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 10: «Is., i, 5» — https://archive.org/details/oeuvresdesaintfr10fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 7: «Is., 1 1» — https://archive.org/details/oeuvresdesaintfr07fran
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 1: «Esai. I» (só cita, ou janela que não presta) — https://archive.org/details/obrascue01luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 13: «Esai. 1» (só cita, ou janela que não presta) — https://archive.org/details/obrascue13luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 14: «Esai, I» (só cita, ou janela que não presta) — https://archive.org/details/obrascue14luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 5: «Esai. i» (só cita, ou janela que não presta) — https://archive.org/details/obrascue05luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 8: «Esai. 1 1» (só cita, ou janela que não presta) — https://archive.org/details/obrascue08luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 8: «Esai. 1 1» (só cita, ou janela que não presta) — https://archive.org/details/obrascue08luisuoft
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 1: «Isaïe 1» — https://archive.org/details/uvresoratoiresd01boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 7: «Isaïe, I» — https://archive.org/details/uvresoratoiresd07boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 7: «Isaïe, I» — https://archive.org/details/uvresoratoiresd07boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 4: «Is., I, 4» — https://archive.org/details/uvresoratoiresd04boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 3: «Is., I, 14» — https://archive.org/details/uvresoratoiresd03boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 5: «Is. i» — https://archive.org/details/uvresoratoiresd05boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 5: «Is., 1» — https://archive.org/details/uvresoratoiresd05boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 5: «Is., I, 6» — https://archive.org/details/uvresoratoiresd05boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo): mais 1 trecho(s) sobre Is 1 fora do teto.
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Isai. i» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Isaiae I, 43» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Isai. I, 19» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Isai. I, 16» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Isai. I, 19» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Isai I» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Isai. 1, 46» — https://archive.org/details/operaomnia06bell_0
+- São John Henry Newman (1801–1890), parochial volume1 sermon18: «Isa. i. 10» — https://www.newmanreader.org/works/
+- Santo Afonso Maria de Ligório (1696–1787), Novena del santo Natale (OCR): «Is. I» (só cita, ou janela que não presta) — https://archive.org/details/bub_gb_MmLpQ4XkXdEC

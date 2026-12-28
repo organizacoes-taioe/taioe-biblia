@@ -1,0 +1,37 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Contra Sermonem Arianorum, col. 0697 (cc 7438): texto do livro: «me iacob et isrel quem» (v. 15)
+- Augustinus Hipponensis, Confessiones, col. 0793 (cc 7270): citação «Isai. XLVIII, 22» (v. 22)
+- Augustinus Hipponensis, De civitate Dei, col. 0705 (cc 21364): citação «Isai. XLVIII, 12» (v. 12)
+- Augustinus Hipponensis, De Trinitate, col. 0850 (cc 7441): citação «Isai. XLVIII, 16» (v. 16)
+- Augustinus Hipponensis, De civitate Dei, col. 0574 (cc 21364): citação «Isai. XLVIII, 20» (v. 20)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 0931C (cc 6956): citação «Esai. XLVIII, 20» (v. 20)
+- Ambrosius Mediolanensis, Commentarius in Cantica canticorum, col. 1928B (cc 6963): citação «Esai. XLVIII, 20» (nota de Migne) (v. 20)
+- Ambrosius Mediolanensis, De Isaac et Anima, col. 0522A (cc 6949): citação «Esai. XLVIII, 20» (v. 20)
+- Ambrosius Mediolanensis, De Spiritu Sancto, col. 0778C (cc 6967): citação «Esai. XLVIII, 12» (v. 12)
+- Ambrosius Mediolanensis, De fide, col. 0576A (cc 21369): citação «Esai. XLVIII, 12» (v. 12)
+- Hieronymus Stridonensis, Commentarius in Ecclesiasten, col. 1084C (cc 7151): citação «Isai. XLVIII, 8» (v. 8)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0033A (cc 21347): citação «Isai. XLVIII, 6» (v. 6)
+- Cyprianus Carthaginensis, Epistolae 2, col. 0379B (cc 130): citação «Isa. XLVIII, 21» (v. 21)
+- Tertullianus, Adversus Hermogenem, col. 0237B (cc 61): citação «Is., XLVIII, 13» (v. 13)
+- Fulgentius Ruspensis, Libri ad Monimum, col. 0185A (cc 7811): citação «Isai. XLVIII, 16» (nota de Migne) (v. 16)
+- Beda, In Evangelium S. Lucae, col. 0333C (cc 8470): citação «Isai. XLVIII» (v. 20)
+- Hildefonsus Toletanus, De perpetua virginitate S. Mariae, col. 0071D (cc 8580): citação «Isai. XLVIII» (v. 2)
+- Petrus Chrysologus, Sermones, col. 0520C (cc 7597): citação «Isa. XLVIII» (v. 20)
+- Hildefonsus Toletanus, De perpetua virginitate S. Mariae, col. 0080C (cc 8580): citação «Isai. XLVIII»
+- Ambrosiaster, Quaestiones veteris et novi testamenti [CSEL], col. 183 (cc 15029): citação «Esai. 48, 12» (v. 12)
+- Padres latinos e escritores antigos (vários): mais 4 lugar(es) que citam ou tratam Is 48, fora do teto.
+- Bernardus Claraevallensis, Epistolae, col. 0413C (cc 21392): citação «Isai. XLVIII, 22» (nota de Migne) (v. 22)
+- Bernardus Claraevallensis, In annuntiatione B. V. Mariae, col. 0387B (cc 11223): citação «Isai. XLVIII, 22» (v. 22)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0825A (cc 11258): citação «Isai. XLVIII, 9» (v. 9)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0590B (cc 11257): citação «Isa. XLVIII, 22» (v. 22)
+- Petrus Damianus, Antilogus contra Judaeos ad Honestum, col. 0045B (cc 10061): citação «Isai. XLVIII» (v. 17)
+- Auctor incertus, Breviarium, col. 0145B (cc 8228): texto do livro: «audi me iacob et isrel» (v. 14)
+- Auctor incertus, Breviarium, col. 0171D (cc 8228): texto do livro: «et de aquis iuda existis» (v. 1)
+- Rupertus Tuitiensis, De glorificatione Trinitatis, col. 0198A (cc 10884): texto do livro: «non sitierunt in deserto cum» (v. 21)
+- Auctor incertus (Augustinus Hipponensis?), Quaestiones Veteris et Novi Testamenti, col. 2295 (cc 7317): texto do livro: «manus mea fundauit terram et» (v. 16)
+- Rupertus Tuitiensis, De glorificatione Trinitatis, col. 0197A (cc 10884): citação «Isa. XLVIII» (nota de Migne) (v. 16)
+- Autores latinos medievais (vários): mais 38 lugar(es) que citam ou tratam Is 48, fora do teto.
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0356B (cc 7736): citação «Isai. XLVIII, 12» (nota de Migne) (v. 12) — fora da comunhão; não vai ao site
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0362A (cc 7736): texto do livro: «manus mea fundauit terram et» (v. 13) — fora da comunhão; não vai ao site
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0393B (cc 7736): texto do livro: «manus mea fundauit terram et» (v. 13) — fora da comunhão; não vai ao site
