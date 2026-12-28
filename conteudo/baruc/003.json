@@ -1,0 +1,75 @@
+{
+ "livro": "baruc",
+ "cap": 3,
+ "estado": "em preparo",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Ouve, Senhor, e tem piedade", "de": 1},
+  {"id": "2", "titulo": "Elogio da sabedoria", "de": 9},
+  {"id": "3", "titulo": "O dom da sabedoria a Israel", "de": 29}
+ ],
+ "texto": [
+  {"s": "Ouve, Senhor, e tem piedade"},
+  {"v": 1, "t": "Senhor todo-poderoso, Deus de Israel, uma alma angustiada e um espírito aflito clamam a ti."},
+  {"v": 2, "t": "Escuta, Senhor, e tem piedade, porque pecamos diante de ti;"},
+  {"v": 3, "t": "pois tu estás sentado no trono para sempre, e nós perecemos para sempre."},
+  {"v": 4, "t": "Senhor todo-poderoso, Deus de Israel, escuta agora a oração dos mortos de Israel e dos filhos daqueles que pecaram diante de ti, que não escutaram a voz do Senhor, seu Deus, e por isso as desgraças se apegaram a nós.", "np": 1},
+  {"v": 5, "t": "Não te lembres das iniquidades dos nossos pais, mas lembra-te, neste momento, da tua mão e do teu nome,"},
+  {"v": 6, "t": "pois tu és o Senhor, nosso Deus, e nós te louvaremos, Senhor;"},
+  {"v": 7, "t": "pois foi para isso que puseste o teu temor no nosso coração, para que invocássemos o teu nome; e te louvaremos no nosso exílio, porque afastamos do nosso coração toda a iniquidade dos nossos pais, que pecaram diante de ti."},
+  {"v": 8, "t": "Eis-nos hoje no nosso exílio, para onde nos dispersaste, para sermos objeto de insulto, de maldição e de castigo, por todas as iniquidades dos nossos pais, que se afastaram do Senhor, nosso Deus."},
+  {"s": "Elogio da sabedoria"},
+  {"v": 9, "l": ["Escuta, Israel, os mandamentos da vida;", "prestai ouvidos, para conhecer a prudência."]},
+  {"v": 10, "l": ["Por que, Israel,", "por que estás em terra de inimigos?"], "np": 1},
+  {"v": 11, "l": ["Envelheceste numa terra estrangeira,", "tu te contaminaste com os mortos,", "foste contado entre os que estão na morada dos mortos."]},
+  {"v": 12, "l": ["Abandonaste a fonte da sabedoria!"]},
+  {"v": 13, "l": ["Se tivesses andado no caminho de Deus,", "habitarias em paz para sempre."]},
+  {"v": 14, "l": ["Aprende onde está a prudência,", "onde está a força, onde está a inteligência,", "para saberes também onde estão a longa vida e a vida,", "onde está a luz dos olhos e a paz."]},
+  {"v": 15, "l": ["Quem encontrou o lugar da sabedoria?", "Quem entrou nos seus tesouros?"], "np": 1},
+  {"v": 16, "l": ["Onde estão os chefes das nações", "e os que dominam os animais que estão sobre a terra,"]},
+  {"v": 17, "l": ["os que se divertem com as aves do céu,"]},
+  {"v": 18, "l": ["os que acumulam prata e ouro,", "em que os homens confiam,", "e cujas aquisições não têm fim;", "os que trabalham a prata com tanto cuidado,", "e cujas obras não se podem investigar?"]},
+  {"v": 19, "l": ["Desapareceram e desceram à morada dos mortos,", "e outros se levantaram no seu lugar."]},
+  {"v": 20, "l": ["Jovens viram a luz e habitaram sobre a terra,", "mas não conheceram o caminho do saber"], "np": 1},
+  {"v": 21, "l": ["nem compreenderam as suas veredas, nem o alcançaram;", "os seus filhos ficaram longe do seu caminho."]},
+  {"v": 22, "l": ["Não se ouviu falar dela em Canaã,", "nem foi vista em Temã."]},
+  {"v": 23, "l": ["Os filhos de Agar, que procuram a inteligência sobre a terra,", "os mercadores de Merra e de Temã,", "os contadores de fábulas", "e os que buscam a inteligência", "não conheceram o caminho da sabedoria,", "nem se lembraram das suas veredas."]},
+  {"v": 24, "l": ["Ó Israel, como é grande a casa de Deus,", "e quão vasto o lugar do seu domínio!"], "np": 1},
+  {"v": 25, "l": ["É grande e não tem fim,", "é alto e sem medida."]},
+  {"v": 26, "l": ["Ali nasceram os famosos gigantes dos tempos antigos,", "de grande estatura, peritos na guerra."]},
+  {"v": 27, "l": ["Não foi a eles que Deus escolheu,", "nem lhes deu o caminho do saber;"]},
+  {"v": 28, "l": ["e pereceram, porque não tinham prudência,", "pereceram por causa da sua insensatez."]},
+  {"s": "O dom da sabedoria a Israel"},
+  {"v": 29, "l": ["Quem subiu ao céu e a tomou,", "e a fez descer das nuvens?"]},
+  {"v": 30, "l": ["Quem atravessou o mar e a encontrou,", "e a trará a preço de ouro puro?"]},
+  {"v": 31, "l": ["Não há quem conheça o seu caminho,", "nem quem pense na sua vereda."]},
+  {"v": 32, "l": ["Mas aquele que tudo sabe a conhece,", "ele a descobriu com a sua inteligência;", "ele, que firmou a terra para sempre", "e a encheu de animais quadrúpedes;"], "np": 1},
+  {"v": 33, "l": ["ele envia a luz, e ela parte;", "chama-a, e ela lhe obedece tremendo."]},
+  {"v": 34, "l": ["As estrelas brilham nos seus postos de vigia", "e se alegram."]},
+  {"v": 35, "l": ["Ele as chama, e elas respondem: Aqui estamos!", "E brilham com alegria para aquele que as criou."]},
+  {"v": 36, "l": ["Este é o nosso Deus;", "nenhum outro se compara a ele."], "np": 1},
+  {"v": 37, "l": ["Ele descobriu todo o caminho do saber", "e o deu a Jacó, seu servo,", "e a Israel, seu amado."]},
+  {"v": 38, "l": ["Depois disso, apareceu sobre a terra", "e conviveu com os homens."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 23, "apos": "Agar", "texto": "Os filhos de Agar são os árabes, descendentes de Ismael. Temã, em Edom, era famosa pelos seus sábios.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 24, "apos": "Deus", "texto": "A casa de Deus é aqui o universo inteiro.", "origem": "projeto antigo, encurtada"},
+  {"id": "n03", "v": 38, "texto": "Os Padres da Igreja leram neste versículo o anúncio da encarnação: Deus visto sobre a terra, convivendo com os homens.", "origem": "projeto antigo, encurtada: a leitura que passaria despercebida (como Sl 33,6)"}
+ ],
+ "comentarios": {},
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "br-3-38-quem-apareceu",
+    "ref": "Br 3,38",
+    "titulo": "Br 3,38: quem «apareceu sobre a terra e conviveu com os homens»?",
+    "contexto": "O grego não diz o sujeito (*ōphthē*, «foi visto», serve para «ele» e para «ela»). O sujeito do versículo anterior é Deus («Ele descobriu todo o caminho do saber e o deu a Jacó»); o versículo seguinte fala da sabedoria («Ela é o livro dos mandamentos de Deus»). A Vulgata antiga diz «ele» (*visus est*), e assim leram os Padres gregos e latinos, que viram aqui o anúncio da encarnação; a Nova Vulgata e o Lecionário dizem «ela», a sabedoria. Em português a frase pode ficar sem sujeito, como no grego.",
+    "opcoes": [
+     {"id": "a", "texto": "«Depois disso, apareceu sobre a terra e conviveu com os homens.»", "nota": "Sem sujeito, como o grego: lê-se «ele» pelo versículo anterior, e a frase continua aberta à sabedoria. Os comentários dos Padres valem para o nosso texto.", "recomendada": true},
+     {"id": "b", "texto": "«Depois disso, ela apareceu sobre a terra e conviveu com os homens.»", "nota": "A sabedoria, como a Nova Vulgata e o Lecionário (Vigília Pascal); os comentários dos Padres passariam a comentar outra leitura."},
+     {"id": "c", "texto": "«Depois disso, ele foi visto sobre a terra e conviveu com os homens.»", "nota": "Deus, como a Vulgata antiga e os Padres; fecha o que o grego deixa aberto."}
+    ]
+   }
+  ]
+ }
+}

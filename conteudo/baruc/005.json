@@ -1,0 +1,25 @@
+{
+ "livro": "baruc",
+ "cap": 5,
+ "estado": "em preparo",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Jerusalém revestida de glória", "de": 1}
+ ],
+ "texto": [
+  {"s": "Jerusalém revestida de glória"},
+  {"v": 1, "l": ["Tira, Jerusalém,", "a veste do teu luto e da tua aflição", "e reveste-te para sempre do esplendor", "da glória que vem de Deus."]},
+  {"v": 2, "l": ["Cobre-te com o manto da justiça que vem de Deus,", "põe na cabeça o diadema da glória do Eterno."]},
+  {"v": 3, "l": ["Pois Deus mostrará o teu esplendor", "a toda a terra que há debaixo do céu."]},
+  {"v": 4, "l": ["Deus te dará para sempre este nome:", "Paz da justiça e Glória da piedade."]},
+  {"v": 5, "l": ["Levanta-te, Jerusalém, põe-te no alto,", "olha para o oriente e vê os teus filhos reunidos", "do poente ao nascente,", "pela palavra do Santo, alegres porque Deus se lembrou deles."], "np": 1},
+  {"v": 6, "l": ["Saíram de ti a pé, levados pelos inimigos;", "mas Deus os traz de volta a ti,", "carregados com glória, como um trono real."]},
+  {"v": 7, "l": ["Pois Deus ordenou que se abaixem", "todo monte elevado e as colinas eternas,", "e que se encham os vales até nivelar a terra,", "para que Israel caminhe seguro, sob a glória de Deus."], "np": 1},
+  {"v": 8, "l": ["Também os bosques e todas as árvores perfumadas", "deram sombra a Israel, por ordem de Deus."]},
+  {"v": 9, "l": ["Pois Deus conduzirá Israel com alegria,", "à luz da sua glória,", "com a misericórdia e a justiça", "que vêm dele."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 7, "texto": "Este capítulo é a primeira leitura do 2º domingo do Advento (ano C), ao lado do Evangelho em que João Batista manda preparar o caminho do Senhor, aterrar os vales e abaixar os montes (Lucas 3,1-6).", "origem": "nova: liturgia da Missa que ilumina o versículo"}
+ ],
+ "comentarios": {}
+}

@@ -1,0 +1,41 @@
+{
+ "livro": "baruc",
+ "cap": 1,
+ "estado": "em preparo",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "O livro lido na Babilônia", "de": 1},
+  {"id": "2", "titulo": "Confissão dos pecados", "de": 15}
+ ],
+ "texto": [
+  {"s": "O livro lido na Babilônia"},
+  {"v": 1, "t": "Estas são as palavras do livro que Baruc, filho de Nerias, filho de Maasias, filho de Sedecias, filho de Asadias, filho de Helcias, escreveu na Babilônia,"},
+  {"v": 2, "t": "no quinto ano, no dia sete do mês, no tempo em que os caldeus tomaram Jerusalém e a incendiaram."},
+  {"v": 3, "t": "Baruc leu as palavras deste livro aos ouvidos de Jeconias, filho de Joaquim, rei de Judá, e aos ouvidos de todo o povo que vinha ouvir a leitura do livro,", "np": 1},
+  {"v": 4, "t": "aos ouvidos dos poderosos e dos filhos dos reis, aos ouvidos dos anciãos e aos ouvidos de todo o povo, do menor ao maior, de todos os que moravam na Babilônia, junto ao rio Sud."},
+  {"v": 5, "t": "Eles choravam, jejuavam e rezavam diante do Senhor."},
+  {"v": 6, "t": "Fizeram uma coleta de dinheiro, cada um segundo as suas posses,"},
+  {"v": 7, "t": "e a mandaram a Jerusalém, ao sacerdote Joaquim, filho de Helcias, filho de Salom, aos sacerdotes e a todo o povo que se encontrava com ele em Jerusalém,"},
+  {"v": 8, "t": "quando ele recebeu os utensílios da casa do Senhor, que tinham sido levados do templo, para devolvê-los à terra de Judá, no dia dez do mês de Sivã: eram os utensílios de prata que Sedecias, filho de Josias, rei de Judá, tinha mandado fazer,"},
+  {"v": 9, "t": "depois que Nabucodonosor, rei da Babilônia, deportou de Jerusalém Jeconias, os chefes, os prisioneiros, os poderosos e o povo da terra, e os levou para a Babilônia."},
+  {"v": 10, "t": "Mandaram dizer: Eis que vos enviamos dinheiro; comprai com ele holocaustos, sacrifícios pelo pecado e incenso, preparai oblações e oferecei-as sobre o altar do Senhor, nosso Deus;", "np": 1},
+  {"v": 11, "t": "e rezai pela vida de Nabucodonosor, rei da Babilônia, e pela vida de Baltasar, seu filho, para que os seus dias sejam como os dias do céu sobre a terra."},
+  {"v": 12, "t": "O Senhor nos dará força e iluminará os nossos olhos, e viveremos à sombra de Nabucodonosor, rei da Babilônia, e à sombra de Baltasar, seu filho; nós os serviremos por muitos dias e encontraremos graça diante deles."},
+  {"v": 13, "t": "Rezai também por nós ao Senhor, nosso Deus, porque pecamos contra o Senhor, nosso Deus, e até hoje não se afastaram de nós o furor e a ira do Senhor."},
+  {"v": 14, "t": "Lede este livro que vos enviamos, para fazerdes a confissão na casa do Senhor, no dia da festa e nos dias marcados."},
+  {"s": "Confissão dos pecados"},
+  {"v": 15, "t": "E direis: Ao Senhor, nosso Deus, a justiça; a nós, a vergonha no rosto, como acontece hoje aos homens de Judá e aos habitantes de Jerusalém,"},
+  {"v": 16, "t": "aos nossos reis, aos nossos chefes, aos nossos sacerdotes, aos nossos profetas e aos nossos pais;"},
+  {"v": 17, "t": "porque pecamos diante do Senhor e lhe fomos desobedientes;"},
+  {"v": 18, "t": "não escutamos a voz do Senhor, nosso Deus, para andar nos mandamentos que o Senhor pôs diante de nós."},
+  {"v": 19, "t": "Desde o dia em que o Senhor tirou os nossos pais da terra do Egito até hoje, temos sido rebeldes ao Senhor, nosso Deus, e agimos com leviandade, sem escutar a sua voz.", "np": 1},
+  {"v": 20, "t": "Por isso se apegaram a nós as desgraças e a maldição que o Senhor anunciou por meio de Moisés, seu servo, no dia em que tirou os nossos pais da terra do Egito para nos dar uma terra que mana leite e mel, como se vê hoje."},
+  {"v": 21, "t": "Não escutamos a voz do Senhor, nosso Deus, segundo todas as palavras dos profetas que ele nos enviou,"},
+  {"v": 22, "t": "mas cada um de nós seguiu a inclinação do seu coração perverso, servindo a outros deuses e fazendo o mal aos olhos do Senhor, nosso Deus."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Baruc", "texto": "Baruc foi o secretário do profeta Jeremias. O livro que leva o seu nome chegou até nós em grego e reúne uma oração de penitência dos exilados na Babilônia, um poema sobre a sabedoria e uma palavra de consolo a Jerusalém.", "origem": "projeto antigo, refeita: situa o livro (livro novo)"},
+  {"id": "n02", "v": 3, "apos": "Jeconias", "texto": "Jeconias é o rei Joaquin, levado cativo para a Babilônia com os primeiros exilados.", "origem": "nova: lembra quem é a pessoa"}
+ ],
+ "comentarios": {}
+}
