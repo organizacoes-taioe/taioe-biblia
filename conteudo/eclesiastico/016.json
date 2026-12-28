@@ -1,0 +1,51 @@
+{
+ "livro": "eclesiastico",
+ "cap": 16,
+ "estado": "em preparo",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Os filhos ímpios e o castigo dos pecadores", "de": 1},
+  {"id": "2", "titulo": "Ninguém se esconde de Deus", "de": 16},
+  {"id": "3", "titulo": "Deus na criação", "de": 24}
+ ],
+ "texto": [
+  {"s": "Os filhos ímpios e o castigo dos pecadores"},
+  {"v": 1, "l": ["Não te alegres com filhos ímpios;", "se se multiplicarem, não te comprazas neles,", "se não houver neles o temor de Deus."]},
+  {"v": 2, "l": ["Não confies na vida deles", "e não contes com o seu trabalho."]},
+  {"v": 3, "l": ["Pois mais vale um só que teme a Deus", "do que mil filhos ímpios;"], "np": 1},
+  {"v": 4, "l": ["e é preferível morrer sem filhos", "a deixar filhos ímpios."]},
+  {"v": 5, "l": ["Por um só homem sensato uma pátria será povoada,", "mas uma tribo de ímpios ficará deserta."]},
+  {"v": 6, "l": ["Muitas coisas assim viram os meus olhos,", "e coisas mais graves ouviram os meus ouvidos."], "np": 1},
+  {"v": 7, "l": ["Na assembleia dos pecadores se acenderá o fogo,", "e contra a nação incrédula se inflamará a ira."]},
+  {"v": 8, "l": ["Os antigos gigantes não conseguiram aplacá-lo,", "eles que se rebelaram confiando na sua força."], "np": 1},
+  {"v": 9, "l": ["Não poupou os vizinhos de Ló,", "mas os amaldiçoou por causa do orgulho das suas palavras;"]},
+  {"v": 10, "l": ["não teve piedade da nação condenada ao extermínio,", "expulsa por causa dos seus pecados."]},
+  {"v": 11, "l": ["Assim também os seiscentos mil homens a pé", "que se reuniram na dureza do seu coração;", "e, se um só tivesse sido obstinado,", "seria um milagre se escapasse impune:"], "np": 1},
+  {"v": 12, "l": ["pois nele há misericórdia e ira;", "é paciente, deixa-se aplacar, mas também derrama a ira."]},
+  {"v": 13, "l": ["Tão grande como a sua misericórdia é a sua severidade:", "ele julga o homem segundo as suas obras."], "np": 1},
+  {"v": 14, "l": ["O pecador não escapará com o fruto das suas rapinas,", "e a paciência do justo não será frustrada."]},
+  {"v": 15, "l": ["Toda obra de misericórdia terá a sua recompensa:", "cada um encontrará diante de si o que as suas obras merecem,", "segundo o seu comportamento durante a peregrinação.", "O Senhor endureceu o coração do faraó", "para que não o reconhecesse,", "a fim de que as suas obras fossem conhecidas debaixo do céu.", "A sua misericórdia se manifestou a todas as criaturas;", "ele repartiu entre os filhos dos homens a luz e as trevas."], "np": 1},
+  {"s": "Ninguém se esconde de Deus"},
+  {"v": 16, "l": ["Não digas: Vou me esconder de Deus!", "Lá do alto, quem se lembrará de mim?"]},
+  {"v": 17, "l": ["No meio de um povo tão grande não serei notado;", "que é a minha vida numa criação tão imensa?"]},
+  {"v": 18, "l": ["Eis que o céu e os céus dos céus,", "o abismo e a terra inteira com o que neles existe,", "estremecerão quando ele os visitar;"], "np": 1},
+  {"v": 19, "l": ["também os montes, as colinas e os fundamentos da terra", "tremerão quando Deus olhar para eles."]},
+  {"v": 20, "l": ["Nenhum coração pensa nessas coisas,", "mas todo coração é conhecido por ele."], "np": 1},
+  {"v": 21, "l": ["Quem compreende os seus caminhos", "e a tempestade que nenhum olho humano verá?"]},
+  {"v": 22, "l": ["A maior parte das suas obras está oculta;", "quem anunciará as obras da sua justiça,", "ou quem as suportará?", "Pois a sentença está longe,", "e o exame de todos será no fim."], "np": 1},
+  {"v": 23, "l": ["Quem tem pouco juízo pensa assim,", "e o homem imprudente e extraviado pensa loucuras."]},
+  {"s": "Deus na criação"},
+  {"v": 24, "l": ["Escuta-me, filho, e aprende a prudência,"]},
+  {"v": 25, "l": ["e eu te ensinarei com retidão a disciplina", "e procurarei expor a sabedoria;", "presta atenção no teu coração às minhas palavras.", "Anuncio com retidão de espírito as virtudes", "que Deus pôs nas suas obras desde o princípio,", "e proclamo com verdade o seu conhecimento."]},
+  {"v": 26, "l": ["Quando Deus criou as suas obras no princípio,", "desde a sua criação lhes distinguiu as partes;"], "np": 1},
+  {"v": 27, "l": ["ordenou para sempre as suas obras", "e o seu domínio através das gerações.", "Elas não têm fome nem se cansam,", "e não abandonam as suas funções."]},
+  {"v": 28, "l": ["Nenhuma delas incomoda a outra,"]},
+  {"v": 29, "l": ["e nunca desobedecerão à sua palavra."]},
+  {"v": 30, "l": ["Depois Deus olhou para a terra", "e a encheu dos seus bens;"], "np": 1},
+  {"v": 31, "l": ["cobriu a sua face com toda espécie de seres vivos,", "e a ela voltarão."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 11, "apos": "pé", "texto": "São os israelitas que saíram do Egito e morreram no deserto (Números 14,20-35).", "origem": "projeto antigo, revista: diz quem são"}
+ ],
+ "comentarios": {}
+}

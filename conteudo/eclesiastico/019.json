@@ -1,0 +1,47 @@
+{
+ "livro": "eclesiastico",
+ "cap": 19,
+ "estado": "em preparo",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "O vinho, as mulheres e a língua", "de": 1},
+  {"id": "2", "titulo": "A correção fraterna", "de": 13},
+  {"id": "3", "titulo": "A falsa sabedoria", "de": 19}
+ ],
+ "texto": [
+  {"s": "O vinho, as mulheres e a língua"},
+  {"v": 1, "l": ["O operário bêbado não enriquecerá;", "e quem despreza as coisas pequenas pouco a pouco cairá."]},
+  {"v": 2, "l": ["O vinho e as mulheres fazem desviar os sensatos;", "e quem se junta às prostitutas perecerá:", "a podridão e os vermes serão a sua herança."], "np": 1},
+  {"v": 3, "l": ["A alma audaciosa perderá o seu dono;", "será tirada do número dos vivos", "e servirá de exemplo terrível."]},
+  {"v": 4, "l": ["Quem acredita depressa é leviano de coração", "e se rebaixará;", "e quem peca contra si mesmo, quem o inocentará?"], "np": 1},
+  {"v": 5, "l": ["Quem se alegra com a iniquidade será condenado;", "quem odeia a correção terá a vida encurtada;", "quem odeia a tagarelice apaga a maldade."]},
+  {"v": 7, "l": ["Nunca repitas uma palavra maldosa e dura,", "e não te rebaixarás."], "np": 1},
+  {"v": 8, "l": ["Não contes coisas nem do amigo nem do inimigo,", "e, se souberes de uma falta, não a reveles:"]},
+  {"v": 9, "l": ["pois ele te ouvirá e desconfiará de ti,", "e, como quem defende a sua falta, te odiará."]},
+  {"v": 10, "l": ["Ouviste uma palavra contra o teu próximo?", "Que ela morra contigo; fica tranquilo, não te fará arrebentar."], "np": 1},
+  {"v": 11, "l": ["Uma palavra que ouviu faz o insensato sofrer dores,", "como a mulher que sofre para dar à luz."]},
+  {"v": 12, "l": ["Como uma flecha cravada na coxa,", "assim é uma palavra no coração do insensato."]},
+  {"s": "A correção fraterna"},
+  {"v": 13, "l": ["Adverte o amigo: talvez ele não tenha feito o mal", "e diga: Não fiz;", "ou, se o fez, para que não o faça de novo."]},
+  {"v": 14, "l": ["Adverte o próximo: talvez ele não tenha dito nada;", "e, se disse, para que não o repita."]},
+  {"v": 15, "l": ["Adverte o amigo, pois muitas vezes há calúnia,"], "np": 1},
+  {"v": 16, "l": ["e não acredites em tudo o que se diz.", "Há quem escorregue com a língua, mas sem intenção;"]},
+  {"v": 17, "l": ["e quem não pecou com a língua?", "Adverte o teu próximo antes de ameaçá-lo,"], "np": 1},
+  {"v": 18, "l": ["e dá lugar à lei do Altíssimo.", "Toda sabedoria é temor de Deus, e nela está o temor de Deus,", "e em toda sabedoria está o cumprimento da lei."]},
+  {"s": "A falsa sabedoria"},
+  {"v": 19, "l": ["Conhecer a maldade não é sabedoria,", "e o conselho dos pecadores não é prudência."]},
+  {"v": 20, "l": ["Há uma astúcia que é abominável,", "e há um insensato a quem falta sabedoria."]},
+  {"v": 21, "l": ["Mais vale o homem de pouca inteligência e pouco juízo,", "mas temente a Deus,", "do que o homem de muita inteligência", "que transgride a lei do Altíssimo."]},
+  {"v": 22, "l": ["Há uma esperteza segura, mas injusta."], "np": 1},
+  {"v": 23, "l": ["Há quem perverta o favor para obter uma sentença;", "há quem pareça abatido e de coração quebrantado,", "mas cujo íntimo está cheio de engano."]},
+  {"v": 24, "l": ["Há quem se rebaixe demais, com muita humildade;", "e há quem baixe o rosto", "e finja não ouvir:", "onde não for reconhecido, ele te passará à frente."]},
+  {"v": 25, "l": ["E, se a falta de forças o impede de pecar,", "quando encontrar a ocasião de fazer o mal, o fará."]},
+  {"v": 26, "l": ["Pelo aspecto se conhece o homem,", "e pelo rosto se reconhece o sensato:"], "np": 1},
+  {"v": 27, "l": ["a roupa do corpo, o riso dos dentes", "e o modo de andar revelam quem ele é."]},
+  {"v": 28, "l": ["Há uma repreensão inoportuna,", "há um juízo que não se mostra bom,", "e há quem se cale, e esse é prudente."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 5, "apos": "maldade", "texto": "O versículo 6 só existe em edições latinas antigas e não entra na numeração de hoje.", "origem": "projeto antigo, revista: explica o salto na numeração"}
+ ],
+ "comentarios": {}
+}

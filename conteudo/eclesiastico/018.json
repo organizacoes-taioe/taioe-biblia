@@ -1,0 +1,76 @@
+{
+ "livro": "eclesiastico",
+ "cap": 18,
+ "estado": "em preparo",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "A grandeza de Deus e a pequenez do homem", "de": 1},
+  {"id": "2", "titulo": "A maneira de dar", "de": 15},
+  {"id": "3", "titulo": "A previdência", "de": 19},
+  {"id": "4", "titulo": "O domínio de si", "de": 30}
+ ],
+ "texto": [
+  {"s": "A grandeza de Deus e a pequenez do homem"},
+  {"v": 1, "l": ["Aquele que vive eternamente criou todas as coisas juntas;", "só Deus será reconhecido justo", "e permanece rei invencível para sempre."]},
+  {"v": 2, "l": ["Quem é capaz de narrar as suas obras?"], "np": 1},
+  {"v": 3, "l": ["E quem investigará as suas maravilhas?"]},
+  {"v": 4, "l": ["Quem anunciará a força da sua grandeza?", "Ou quem poderá descrever toda a sua misericórdia?"]},
+  {"v": 5, "l": ["Não se pode diminuir nem acrescentar nada,", "nem descobrir as maravilhas de Deus;"], "np": 1},
+  {"v": 6, "l": ["quando o homem acaba, então é que começa,", "e, quando para, fica perplexo."]},
+  {"v": 7, "l": ["Que é o homem? Qual é a sua fraqueza, e para que serve?", "Qual é o seu bem, e qual é o seu mal?"], "np": 1},
+  {"v": 8, "l": ["O número dos dias do homem é, no máximo, cem anos;", "são como uma gota de água do mar,", "e como um grão de areia são os seus poucos anos diante da eternidade."]},
+  {"v": 9, "l": ["Por isso Deus é paciente com eles", "e derrama sobre eles a sua misericórdia."], "np": 1},
+  {"v": 10, "l": ["Ele viu a presunção do seu coração, e que ela é má;", "conheceu a sua ruína, e que ela é funesta."]},
+  {"v": 11, "l": ["Por isso multiplicou o seu perdão para com eles", "e lhes mostrou o caminho da retidão."]},
+  {"v": 12, "l": ["A compaixão do homem é para o seu próximo,", "mas a misericórdia de Deus é para toda carne."], "np": 1},
+  {"v": 13, "l": ["Ele repreende, ensina e educa,", "como o pastor que conduz o seu rebanho."]},
+  {"v": 14, "l": ["Tem compaixão dos que acolhem a instrução da misericórdia", "e dos que se apressam a cumprir os seus mandamentos."]},
+  {"s": "A maneira de dar"},
+  {"v": 15, "l": ["Filho, quando fizeres o bem, não censures,", "e em nenhuma dádiva acrescentes palavras que entristeçam."]},
+  {"v": 16, "l": ["O orvalho não refresca o calor?", "Assim uma boa palavra vale mais que o presente."], "np": 1},
+  {"v": 17, "l": ["Uma palavra não vale mais que um bom presente?", "Mas o homem generoso oferece ambos."]},
+  {"v": 18, "l": ["O insensato censura com aspereza,", "e o presente do mal-educado faz arder os olhos."], "np": 1},
+  {"s": "A previdência"},
+  {"v": 19, "l": ["Antes do julgamento, prepara quem te defenda,", "e antes de falar, aprende."]},
+  {"v": 20, "l": ["Antes da doença, toma o remédio;", "antes do julgamento, examina-te a ti mesmo,", "e na hora da visita encontrarás perdão."]},
+  {"v": 21, "l": ["Antes de adoecer, humilha-te,", "e no tempo do pecado mostra a tua conversão."]},
+  {"v": 22, "l": ["Não deixes que nada te impeça de cumprir um voto no tempo oportuno,", "e não esperes a morte para te justificares,", "pois a recompensa de Deus permanece para sempre."], "np": 1},
+  {"v": 23, "l": ["Antes de fazer um voto, prepara-te,", "e não sejas como quem tenta o Senhor."]},
+  {"v": 24, "l": ["Lembra-te da ira do dia final", "e do tempo do castigo, quando ele desviar o rosto."], "np": 1},
+  {"v": 25, "l": ["No tempo da fartura lembra-te da fome,", "e nos dias de riqueza, das necessidades da pobreza."]},
+  {"v": 26, "l": ["Da manhã à tarde o tempo muda,", "e tudo isso passa depressa aos olhos de Deus."]},
+  {"v": 27, "l": ["O homem sábio é cauteloso em tudo,", "e nos dias de pecado se guarda do mal."], "np": 1},
+  {"v": 28, "l": ["Todo homem sensato reconhece a sabedoria", "e dá louvor a quem a encontrou."]},
+  {"v": 29, "l": ["Os que são sensatos nas palavras", "também agiram com sabedoria,", "compreenderam a verdade e a justiça", "e derramaram como chuva provérbios e sentenças."]},
+  {"s": "O domínio de si"},
+  {"v": 30, "l": ["Não sigas as tuas paixões", "e refreia os teus desejos;"]},
+  {"v": 31, "l": ["se concederes à tua alma o que a paixão deseja,", "ela fará de ti motivo de alegria para os teus inimigos."]},
+  {"v": 32, "l": ["Não te comprazas em banquetes frequentes,", "pois o seu preço é uma pobreza redobrada."], "np": 1},
+  {"v": 33, "l": ["Não sejas comilão e beberrão", "quando nada tens na bolsa:", "seria atentar contra a tua própria vida."]}
+ ],
+ "notas": [],
+ "comentarios": {},
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "eclo-18-23-voto-ou-oracao",
+    "ref": "Eclo 18,23",
+    "titulo": "Eclo 18,23: «Antes de fazer um voto» ou «Antes de rezar»?",
+    "contexto": "O verbo grego quer dizer tanto rezar como fazer um voto. O versículo anterior fala de cumprir um voto, e a Nova Vulgata traduz «voto». A Vulgata antiga lia «oração», e assim os Padres e os santos citam o versículo: preparar a alma antes de rezar.",
+    "opcoes": [
+     {
+      "id": "a",
+      "texto": "Antes de fazer um voto, prepara-te, e não sejas como quem tenta o Senhor",
+      "nota": "A Nova Vulgata, como no resto do livro; continua o v. 22.",
+      "recomendada": true
+     },
+     {
+      "id": "b",
+      "texto": "Antes de rezar, prepara-te, e não sejas como quem tenta o Senhor",
+      "nota": "A Vulgata antiga e a leitura da tradição; perde a ligação com o v. 22."
+     }
+    ]
+   }
+  ]
+ }
+}
