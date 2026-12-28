@@ -1,0 +1,79 @@
+{
+ "1": [
+  {
+   "id": "tijolo-e-cerco",
+   "titulo": "O tijolo com Jerusalém desenhada e o cerco: o coração de quem ouve",
+   "versiculos": [
+    1,
+    2
+   ],
+   "itens": [
+    "gregorio-rp-ez4-1-tijolo-coracao",
+    "gregorio-hez1-ez4-2-rampa",
+    {
+     "id": "francisco-de-sales-quaresma-tijolo-jerusalem-coracao",
+     "texto": "O tijolo é o coração do homem, pois é terra; Jerusalém é a beleza e a dignidade da alma e da imagem de Deus, da fé e dos dons de Deus; o conhecimento de Cristo, o ser cristão. «E farás o cerco»: isso acontece quando se mostra ao homem por quantos vícios, pecados e crimes está sitiado."
+    }
+   ]
+  },
+  {
+   "id": "assadeira-de-ferro",
+   "titulo": "A assadeira de ferro como muro entre o profeta e a cidade",
+   "versiculos": [
+    3
+   ],
+   "itens": [
+    {
+     "id": "gregorio-hez1-ez4-3-muro-zelo",
+     "texto": "Por que o profeta põe essa assadeira como muro de ferro entre si e a cidade, senão porque o mesmo zelo forte que agora está no espírito do mestre é, no dia do juízo final, testemunha entre ele e a alma que ele zela contra os vícios? Assim, ainda que quem é ensinado não queira escutar, o mestre, pelo zelo que mostra, não é réu da negligência do ouvinte."
+    },
+    "teodoreto-interpr-ez4-3-deus-separado"
+   ]
+  },
+  {
+   "id": "deitado-e-amarrado",
+   "titulo": "Deitado sobre um lado e amarrado: o profeta carrega a iniquidade do povo",
+   "versiculos": [
+    4,
+    5,
+    6,
+    8
+   ],
+   "itens": [
+    {
+     "id": "isidoro-proem-ez4-4-esquerda-direita",
+     "texto": "Aqui o profeta dorme sobre o lado esquerdo, em figura da morte dos pecadores que, postos à esquerda, sofrerão os suplícios eternos; e por fim recebe a ordem de passar do esquerdo ao lado direito e nele dormir, por causa da esperança daqueles que, mudando de costumes, alcançarão a glória da ressurreição."
+    },
+    "lapide-ez4-deitado-profeta-sinal-mortificado",
+    "jeronimo-comm-ez4-8-cadeias"
+   ]
+  }
+ ],
+ "2": [
+  {
+   "id": "pao-do-cerco",
+   "titulo": "O pão do cerco, a súplica do profeta e a fome que virá",
+   "versiculos": [
+    9,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "itens": [
+    "teodoreto-interpr-ez4-9-figura-povo",
+    "jeronimo-comm-ez4-14-suplica",
+    {
+     "id": "teodoreto-interpr-ez4-14-deus-dobra",
+     "texto": "De imediato o persuadiu, pois Deus é bom e deixa-se dobrar facilmente pelos que suplicam."
+    },
+    {
+     "id": "jeronimo-comm-ez4-16-pao-igreja",
+     "texto": "Receio que essa quebra do pão se encontre também na nossa Jerusalém, na qual se contempla a visão da paz: o Senhor a quebra quando se ira e nos julga indignos do seu pão."
+    }
+   ]
+  }
+ ]
+}
