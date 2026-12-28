@@ -1,0 +1,24 @@
+# Pistas (mod-papas)
+
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Mc 7, 11-13), só cita — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- Angelus de 21 de janeiro de 2007 (Mc 7, 37), só cita — http://www.vatican.va/content/benedict-xvi/pt/angelus/2007/documents/hf_ben-xvi_ang_20070121.html
+- 9 dicembre 1987 (Mc 7, 36), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871209.html
+- Gaudium et spes (Mc. 7, 10-13 [nota]), só cita — cache/2corintios/modernos5/vat/gsla.html
+- Messaggio di Benedetto XVI per la Quaresima 2010 (Mc 7,14-15), só cita — http://www.vatican.va/content/benedict-xvi/it/messages/lent/documents/hf_ben-xvi_mes_20091030_lent-2010.html
+- Quaresima 2019: «L'ardente aspettativa della creazione è protesa verso la rivelazione dei figli di Dio» (Rm 8,19) (Mc 7,20-23), só cita — https://www.vatican.va/content/francesco/it/messages/lent/documents/papa-francesco_20181004_messaggio-quaresima2019.html
+- 9 dicembre 1987 (Mc 7, 37) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871209.html
+- 9 dicembre 1987 (Mc 7, 33-35) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871209.html
+- 20 aprile 1988 (Mc 7, 31) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880420.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Mc 7, 8-13) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- Audiência Geral de 21 de novembro de 2018 - Os Mandamentos 14 (Mc 7, 21-23) — https://www.vatican.va/content/francesco/pt/audiences/2018/documents/papa-francesco_20181121_udienza-generale.html
+- Gaudium et spes (Mc 7,10-13 [nota]) — cache/2corintios/modernos5/vat/gs.html
+- Udienza Generale del 30 luglio 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. II. La vita di Gesù. Le guarigioni. 12. Il sordomuto. E, pieni di stupore, dicevano: «Ha fatto bene ogni cosa: fa udire i sordi e fa parlare i muti!» (Mc 7,37) (Mc 7,37) — http://www.vatican.va/content/leo-xiv/it/audiences/2025/documents/20250730-udienza-generale.html
+- Udienza Generale del 30 luglio 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. II. La vita di Gesù. Le guarigioni. 12. Il sordomuto. E, pieni di stupore, dicevano: «Ha fatto bene ogni cosa: fa udire i sordi e fa parlare i muti!» (Mc 7,37) (Mc 7,31-37) — http://www.vatican.va/content/leo-xiv/it/audiences/2025/documents/20250730-udienza-generale.html
+- Udienza Generale del 21 novembre 2018: Catechesi sui Comandamenti, 14-A: Non desiderare il coniuge altrui; non desiderare i beni altrui. (Mc 7,21-23) — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20181121_udienza-generale.html
+- Udienza Generale del 16 ottobre 2019 - Catechesi sugli Atti degli Apostoli - 12. «Dio non fa preferenza di persone» (At 10,34). Pietro e l’effusione dello Spirito sui pagani (Mc 7,21) — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20191016_udienza-generale.html
+- Udienza Generale del 5 agosto 2020 - Catechesi “Guarire il mondo”: 1. Introduzione (Mc 7,31-37) — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200805_udienza-generale.html
+- Udienza Generale del 13 dicembre 2023 - Catechesi. La passione per l’evangelizzazione: lo zelo apostolico del credente. 30. Effatà, apriti Chiesa! (Mc 7,31) — https://www.vatican.va/content/francesco/it/audiences/2023/documents/20231213-udienza-generale.html
+- Udienza Generale del 10 gennaio 2024 - Catechesi. I vizi e le virtù. 3. La gola (Mc 7,19) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20240110-udienza-generale.html
+- Udienza Generale del 6 marzo 2024 - Catechesi. I vizi e le virtù. 10. La superbia (Mc 7,22) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20240306-udienza-generale.html
+- Celebrazione dei Vespri e Te Deum in ringraziamento per l'anno trascorso (31 dicembre 2018) (Mc 7,21-23) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20181231_te-deum.html
+- Viaggio Apostolico in Papua Nuova Guinea: Santa Messa nello Stadio “Sir John Guise” (Port Moresby, 8 settembre 2024) (Mc 7,31) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20240908-papua-nuovaguinea-messa.html

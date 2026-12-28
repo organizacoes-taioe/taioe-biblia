@@ -1,0 +1,75 @@
+# Pistas (mod-papas)
+
+- Lumen gentium (Mc. 16,16), só cita — cache/eclesiastico/modernos/papas/lumen.html
+- 15 novembre 1989 (Mc 16, 16), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19891115.html
+- 22 giugno 1988 (Mc 16, 15-18), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880622.html
+- 1º febbraio 1989 (Mc 16, 7-8), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890201.html
+- Dei verbum (Mc. 16,15 [nota]), só cita — cache/joao/modernos/papas/vat-ii-dei-verbum.html
+- Dei verbum (Mc. 16,15 [nota]), só cita — cache/joao/modernos/papas/vat-ii-dei-verbum.html
+- Dei verbum (Mc. 16,15 [nota]), só cita — cache/joao/modernos/papas/vat-ii-dei-verbum.html
+- Dei verbum (Mc. 16,15), só cita — cache/joao/modernos/papas/vat-ii-dei-verbum.html
+- Presbyterorum ordinis (Mc. 16,16 [nota]), só cita — cache/levitico/modernos/papas/vat2-po.html
+- Presbyterorum ordinis (Mc. 16,16), só cita — cache/levitico/modernos/papas/vat2-po.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Mc 16,15), só cita — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Lumen gentium (Mc 16,15), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Lumen gentium (Mc 16,16), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Lumen gentium (Mc 16,15), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Lumen gentium (Mc 16,15-16), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Redemptoris Missio (7 dicembre 1990) (Mc 16,15), só cita — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Veglia Pasquale nella Notte Santa (4 aprile 2015) (Mc 16,5), só cita — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150404_omelia-veglia-pasquale.html
+- Santa Messa in occasione della XXII Giornata Mondiale della Vita Consacrata (2 febbraio 2018) (Mc 16,3), só cita — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180202_omelia-vita-consacrata.html
+- Udienza Generale del 7 febbraio 2018: La Santa Messa - 9. Liturgia della Parola. II. Vangelo e omelia (Mk 16, 15), só cita — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20180207_udienza-generale.html
+- Udienza Generale dell'8 gennaio 2020: Catechesi sugli Atti degli Apostoli - 19. «Non ci sarà alcuna perdita di vite umane in mezzo a voi» (At 27,22). La prova del naufragio: tra la salvezza di Dio e l’ospitalità dei maltesi. (Mc 16,18), só cita — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200108_udienza-generale.html
+- Sacrosanctum Concilium (Mc 16,15 [nota]), só cita — cache/2corintios/modernos67/vat/sel/vat-ii_const_19631204_sacrosanctum-concilium_lt.html
+- Dignitatis Humanae (Mc 16,16), só cita — cache/2corintios/modernos67/vat/sel/vat-ii_decl_19651207_dignitatis-humanae_lt.html
+- Dignitatis Humanae (Mc. 16, 15 [nota]), só cita — cache/2corintios/modernos67/vat/sel/vat-ii_decl_19651207_dignitatis-humanae_lt.html
+- 1º febbraio 1989 (Mc 16, 3) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890201.html
+- 1° marzo 1989 (Mc 16, 6) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890301.html
+- 12 aprile 1989 (Mc 16, 19) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890412.html
+- 25 ottobre 1989 (Mc 16, 15) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19891025.html
+- 28 novembre 1990 (Mc 16, 15) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19901128.html
+- 24 aprile 1991 (Mc 16, 15) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910424.html
+- Familiaris Consortio (22 de novembro de 1981) (Mc. 16, 15 [nota]) — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_19811122_familiaris-consortio.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Mc 16, 9) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Evangelium Vitae (25 de março de 1995) (Mc 16, 15) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Evangelium Vitae (25 de março de 1995) (Mc 16, 15) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Mc 16, 15) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Mc 16, 15) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Mc 16, 20) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Gaudete et exsultate": Exortação Apostólica sobre a chamada à santidade no mundo atual (19 de março de 2018) (Mc 16, 20) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html
+- Lumen gentium (Mc 16,15) — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Mc 16,15) — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Mc 16,15) — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Mc 16,15-16) — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Mc 16,15) — cache/2corintios/modernos5/vat/lgla.html
+- Presbyterorum ordinis (Mc. 16,15) — cache/2corintios/modernos67/vat/sel/vat-ii_decree_19651207_presbyterorum-ordinis_lt.html
+- Lumen gentium (Mc. 16,15) — cache/eclesiastico/modernos/papas/lumen.html
+- Lumen gentium (Mc. 16,16) — cache/eclesiastico/modernos/papas/lumen.html
+- Lumen gentium (Mc. 16,15) — cache/eclesiastico/modernos/papas/lumen.html
+- Lumen gentium (Mc. 16, 15-16) — cache/eclesiastico/modernos/papas/lumen.html
+- Dei verbum (Mc. 16,15 [nota]) — cache/joao/modernos/papas/vat-ii-dei-verbum.html
+- Dei verbum (Mc. 16,15 [nota]) — cache/joao/modernos/papas/vat-ii-dei-verbum.html
+- Dei verbum (Mc. 16,15 [nota]) — cache/joao/modernos/papas/vat-ii-dei-verbum.html
+- Presbyterorum ordinis (Mc. 16,16 [nota]) — cache/levitico/modernos/papas/vat2-po.html
+- Presbyterorum ordinis (Mc. 16,15) — cache/levitico/modernos/papas/vat2-po.html
+- Sacrosanctum Concilium (Mc. 16,15 [nota]) — cache/levitico/modernos/papas/vat2-sc.html
+- 15 aprile 2006: Veglia Pasquale nella Notte Santa (Mc 16, 6) — http://www.vatican.va/content/benedict-xvi/it/homilies/2006/documents/hf_ben-xvi_hom_20060415_veglia-pasquale.html
+- 11 maggio 2008: Cappella Papale nella Solennità di Pentecoste (Mc 16,20) — http://www.vatican.va/content/benedict-xvi/it/homilies/2008/documents/hf_ben-xvi_hom_20080511_pentecoste.html
+- Mulieris Dignitatem (15 agosto 1988) (Mc 16, 9) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Redemptoris Missio (7 dicembre 1990) (Mc 16,15) — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Udienza Generale del 5 novembre 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. IV. La Risurrezione di Cristo e le sfide del mondo attuale. 3. La Pasqua dà speranza alla vita quotidiana (Mc 16,6) — http://www.vatican.va/content/leo-xiv/it/audiences/2025/documents/20251105-udienza-generale.html
+- Udienza Generale del 25 marzo 2026 - I Documenti del Concilio Vaticano II. II. Costituzione dogmatica Lumen gentium. 5. Sul fondamento degli Apostoli. La Chiesa nella sua dimensione gerarchica (Mc 16,15) — http://www.vatican.va/content/leo-xiv/it/audiences/2026/documents/20260325-udienza-generale.html
+- Santa Messa pro Ecclesia celebrata dal Romano Pontefice Leone XIV con i Cardinali (9 maggio 2025) (Mc 16,15) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250509-messa-cardinali.html
+- Solennità della Conversione di San Paolo Apostolo - Celebrazione dei Secondi Vespri (25 gennaio 2026) (Mc 16,15) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260125-vespri-unita-cristiani.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Mc 16,15) — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Mc 16,20) — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Udienza Generale del 3 aprile 2013 (Mc 16,1) — https://www.vatican.va/content/francesco/it/audiences/2013/documents/papa-francesco_20130403_udienza-generale.html
+- Udienza Generale del 13 novembre 2013 (Mc 16,15-16) — https://www.vatican.va/content/francesco/it/audiences/2013/documents/papa-francesco_20131113_udienza-generale.html
+- Udienza Generale del 7 giugno 2017: La Speranza cristiana - 25. La paternità di Dio sorgente della nostra Speranza (Mc 16,8) — https://www.vatican.va/content/francesco/it/audiences/2017/documents/papa-francesco_20170607_udienza-generale.html
+- Udienza Generale del 13 dicembre 2017: La Santa Messa - 4. Perché andare a Messa la domenica? (Mc 16,9) — https://www.vatican.va/content/francesco/it/audiences/2017/documents/papa-francesco_20171213_udienza-generale.html
+- Udienza Generale del 7 febbraio 2018: La Santa Messa - 9. Liturgia della Parola. II. Vangelo e omelia (Mc 16, 15) — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20180207_udienza-generale.html
+- Udienza Generale del 7 agosto 2019 - Catechesi sugli Atti degli Apostoli: 5. «Nel nome di Gesù Cristo, il Nazareno, alzati e cammina!» (At 3,6). L’invocazione del Nome che libera una presenza viva e operante (Mc 16,20) — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190807_udienza-generale.html
+- Santa Messa in suffragio dei Cardinali e Vescovi defunti nel corso dell’anno (3 novembre 2014) (Mc 16,6) — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20141103_omelia-suffragio-defunti.html
+- Concistoro Ordinario Pubblico per la Creazione di nuovi Cardinali (28 giugno 2018) (Mc 16,7 [nota]) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180628_omelia-concistoro-nuovicardinali.html
+- Veglia Pasquale nella Notte Santa (3 aprile 2021) (Mc 16,8) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/papa-francesco_20210403_omelia-vegliapasquale.html
+- Veglia Pasquale nella Notte Santa (30 marzo 2024) (Mc 16,3) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20240330-omelia-veglia-pasquale.html
