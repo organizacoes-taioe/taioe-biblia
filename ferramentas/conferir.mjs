@@ -10,6 +10,9 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+// Números que a Nova Vulgata salta (o Eclesiástico segue a numeração dela).
+const SALTOS = { 'eclesiastico/001.json': [19] };
+
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const C = path.join(RAIZ, 'conteudo');
 const erros = [];
@@ -58,7 +61,7 @@ for (const l of livros) {
       const n = parseInt(v.v, 10);
       if (vistos.has(String(v.v))) erro(onde, `v. ${v.v} duplicado`);
       vistos.add(String(v.v));
-      if (Number.isInteger(n) && n !== ant + 1 && String(n) === String(v.v)) erro(onde, `depois do v. ${ant} vem o v. ${n}`);
+      if (Number.isInteger(n) && n !== ant + 1 && String(n) === String(v.v) && !(SALTOS[onde] || []).includes(n - 1)) erro(onde, `depois do v. ${ant} vem o v. ${n}`);
       if (Number.isInteger(n) && String(n) === String(v.v)) ant = n;   // versículo com letra (Est 1,1a) pode vir antes do número
       if (depoisDeSub && v.np) erro(onde, `v. ${v.v}: np logo depois de subtítulo`);
       depoisDeSub = false;

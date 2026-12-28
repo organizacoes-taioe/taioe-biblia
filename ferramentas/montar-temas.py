@@ -50,7 +50,8 @@ ultimo = max(int(v['v']) for v in cap_json['texto'] if 'v' in v and str(v['v']).
 
 def _num(v):
     """Número do versículo; os de letra (Est 4,17a) valem pelo número."""
-    return int(re.match(r'\d+', str(v)).group())
+    m = re.match(r'\d+', str(v))   # «Pról. 1» (Eclesiástico) vem antes do v. 1
+    return int(m.group()) if m else 0
 
 
 def _fim(prox):
