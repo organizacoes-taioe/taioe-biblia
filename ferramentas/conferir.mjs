@@ -11,7 +11,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 // Números que a Nova Vulgata salta (o Eclesiástico segue a numeração dela).
-const SALTOS = { 'eclesiastico/001.json': [19] };
+const SALTOS = { 'eclesiastico/001.json': [19], 'eclesiastico/009.json': [10, 11] };
 
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const C = path.join(RAIZ, 'conteudo');
@@ -116,16 +116,15 @@ for (const l of livros) {
     }
   }
 }
-for (let i = 0; i < excertos.length; i++) {
-  for (let j = i + 1; j < excertos.length; j++) {
-    const a = excertos[i], b = excertos[j];
-    if (a.cap === b.cap) continue;
-    const [m, M] = a.seq.size <= b.seq.size ? [a.seq, b.seq] : [b.seq, a.seq];
-    if (m.size < 4) continue;
-    let comum = 0;
-    for (const x of m) if (M.has(x)) comum++;
-    if (comum / m.size >= 0.5) erro(a.onde, `o mesmo excerto já está em ${b.onde}`);
-  }
+const idx = new Map();
+excertos.forEach((e, i) => { for (const x of e.seq) { const l = idx.get(x); if (l) l.push(i); else idx.set(x, [i]); } });
+const pares = new Map(); const N = excertos.length;
+for (const l of idx.values()) for (let i = 0; i < l.length; i++) for (let j = i + 1; j < l.length; j++) { const k = l[i] * N + l[j]; pares.set(k, (pares.get(k) || 0) + 1); }
+for (const [k, comum] of [...pares].sort((x, y) => x[0] - y[0])) {
+  const a = excertos[Math.floor(k / N)], b = excertos[k % N];
+  if (a.cap === b.cap) continue;
+  const m = Math.min(a.seq.size, b.seq.size);
+  if (m >= 4 && comum / m >= 0.5) erro(a.onde, `o mesmo excerto já está em ${b.onde}`);
 }
 if (erros.length) { console.error(erros.join('\n')); console.error(`${erros.length} problema(s)`); process.exit(1); }
 console.log(`ok: ${ncaps} capítulo(s) conferido(s)`);
