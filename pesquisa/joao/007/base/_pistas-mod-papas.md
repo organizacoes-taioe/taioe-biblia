@@ -1,0 +1,34 @@
+# Pistas (mod-papas)
+
+- Audiência Geral de 6 de dezembro de 2006: Viagem Apostólica à Turquia (Jo 7, 38), só cita — http://www.vatican.va/content/benedict-xvi/pt/audiences/2006/documents/hf_ben-xvi_aud_20061206.html
+- 24 giugno 1987 (Gv 7, 28-29), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870624.html
+- Viaggio Apostolico in Francia: Santa Messa in “Place de la Concorde” (Parigi, 26 settembre 2026) (Gv 7,37), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260926-francia-messa-parigi.html
+- Viaggio Apostolico in Francia: Santa Messa in “Place de la Concorde” (Parigi, 26 settembre 2026) (Gv 7,37-38), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260926-francia-messa-parigi.html
+- Ecclesiam Suam (6 agosto 1964) (Gv 7,16 [nota]), só cita — http://www.vatican.va/content/paul-vi/it/encyclicals/documents/hf_p-vi_enc_06081964_ecclesiam.html
+- Deus caritas est (25 de dezembro de 2005) (Jo 7, 38) — http://www.vatican.va/content/benedict-xvi/pt/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html
+- 4 marzo 1987 (Gv 7, 27) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870304.html
+- 15 luglio 1987 (Gv 7, 28-29) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870715.html
+- 5 agosto 1987 (Gv 7,46) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870805.html
+- 12 agosto 1987 (Gv 7, 37-39) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870812.html
+- 4 maggio 1988 (Gv 7, 16) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880504.html
+- 4 maggio 1988 (Gv 7, 16) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880504.html
+- 8 giugno 1988 (Gv 7, 16) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880608.html
+- 10 agosto 1988 (Gv 7, 37-38) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880810.html
+- 14 dicembre 1988 (Gv 7, 37-38) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881214.html
+- 5 luglio 1989 (Gv 7, 37-39) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890705.html
+- 6 settembre 1989 (Gv 7, 39) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890906.html
+- 11 aprile 1990 (Gv 7, 37-38) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900411.html
+- 24 ottobre 1990 (Gv 7, 37-39) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19901024.html
+- 21 novembre 1990 (Gv 7, 38) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19901121.html
+- 10 aprile 1991 (Gv 7, 2) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910410.html
+- Redemptor Hominis (4 de março de 1979) (Jo 7, 16 [nota]) — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_04031979_redemptor-hominis.html
+- Deus caritas est (25 dicembre 2005) (Gv 7, 37-38) — http://www.vatican.va/content/benedict-xvi/it/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html
+- Deus caritas est (25 dicembre 2005) (Gv 7, 38-39) — http://www.vatican.va/content/benedict-xvi/it/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html
+- Deus caritas est (25 dicembre 2005) (Gv 7, 38) — http://www.vatican.va/content/benedict-xvi/it/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html
+- 11 aprile 2009: Veglia Pasquale nella Notte Santa (Gv 7, 38) — http://www.vatican.va/content/benedict-xvi/it/homilies/2009/documents/hf_ben-xvi_hom_20090411_veglia-pasquale.html
+- Salvifici Doloris (11 febbraio 1984) (Io. 7, 37-38 [nota]) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- Udienza Generale del 19 ottobre 2016: 33. Dar da Mangiare agli affamati. Dar da bere agli assetati (Gv 7,37) — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20161019_udienza-generale.html
+- Viaggio Apostolico in Turchia: Santa Messa nella Cattedrale Cattolica dello Spirito Santo (Istanbul, 29 novembre 2014) (Gv 7,38) — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20141129_omelia-turchia.html
+- Visita Pastorale: Concelebrazione Eucaristica in Piazza Plebiscito (Napoli, 21 marzo 2015) (Gv 7,37-39) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150321_omelia-pompei-napoli.html
+- Santa Messa Vespertina nella Vigilia della Solennità di Pentecoste (8 giugno 2019) (Gv 7,37-38) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190608_omelia-veglia-pentecoste.html
+- Viaggio Apostolico in Canada: Partecipazione al “Lac Ste. Anne Pilgrimage” e Liturgia della Parola presso il "Lac Ste. Anne" (26 luglio 2022) (Gv 7,37) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220726-omelia-lacsteanne-canada.html

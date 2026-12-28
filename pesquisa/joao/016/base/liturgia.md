@@ -1,0 +1,21 @@
+# Liturgia: onde Jo 16 é lido
+- Autor: Liturgia da Igreja
+- Obra: Lecionário da Missa (1981) e Ofício das Leituras
+- Passagem: Jo 16: 9 indicação(ões)
+- Edição: tabelas de Felix Just, S.J.
+- Fonte: https://catholic-resources.org/Lectionary/ (tabelas em cache)
+- Cobre: indicações de uso (domingos e férias; o texto é o do próprio Evangelho)
+- Oriental: não
+- Língua: en
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/joao-mod-igreja.py
+- Uso: só base litúrgica
+
+- Lecionário (Index-Sundays.htm): 63-B | Pentecost Sunday (opt. B): John 15:26-27; 16:12-15
+- Lecionário (Index-Sundays.htm): 166-C | Sunday after Pentecost: Holy Trinity: John 16:12-15
+- Lecionário (Index-Weekdays.htm): Easter, Week 6, Mon | 1+2 | 291: John 15:26—16:4a
+- Lecionário (Index-Weekdays.htm): Easter, Week 6, Tues | 1+2 | 292: John 16:5-11
+- Lecionário (Index-Weekdays.htm): Easter, Week 6, Wed | 1+2 | 293: John 16:12-15
+- Lecionário (Index-Weekdays.htm): Easter, Week 6, Thurs | 1+2 | 294: John 16:16-20
+- Lecionário (Index-Weekdays.htm): Easter, Week 6, Fri | 1+2 | 295: John 16:20-23
+- Lecionário (Index-Weekdays.htm): Easter, Week 6, Sat | 1+2 | 296: John 16:23b-28
+- Lecionário (Index-Weekdays.htm): Easter, Week 7, Mon | 1+2 | 297: John 16:29-33

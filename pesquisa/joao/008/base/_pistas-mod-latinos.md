@@ -1,0 +1,39 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0501 (cc 7329): «Joan. VIII, 44» (v. 44)
+- Augustinus Hipponensis, Sermones de Scripturis, col. 0024 (cc 7334): «Joan. VIII, 25 (nota de Migne)» (v. 25)
+- Augustinus Hipponensis, Sermones de Scripturis, col. 0608 (cc 7334): «Joan. VIII, 44» (v. 44)
+- Santo Agostinho (354–430): mais 57 lugar(es) que citam ou tratam Jo 8, fora do teto.
+- Ambrosius Mediolanensis, De fide, col. 0658C (cc 21369): «Joan. VIII, 17» (v. 17)
+- Ambrosius Mediolanensis, De Cain et Abel, col. 0332A (cc 6948): «Joan. VIII, 56 (nota de Migne)» (v. 56)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 0957A (cc 6956): «Joan. VIII, 34 (nota de Migne)» (v. 34)
+- Santo Ambrósio (c. 340–397): mais 33 lugar(es) que citam ou tratam Jo 8, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Epistolam ad Galatas, col. 0389A (cc 7187): «Joan. VIII, 31» (v. 31)
+- Hieronymus Stridonensis, Commentaria in Jeremiam, col. 0787C (cc 7171): «Joan. VIII, 40» (v. 40)
+- Hieronymus Stridonensis, Commentaria in Jeremiam, col. 0691C (cc 7171): «Joan. VIII, 33 (nota de Migne)» (v. 33)
+- São Jerônimo (c. 347–420), fora do comentário: mais 48 lugar(es) que citam ou tratam Jo 8, fora do teto.
+- Gregorius I, Commentarii in librum I Regum, col. 0154B (cc 21352): «Joan. VIII, 47» (v. 47)
+- Gregorius I, Moralia, col. 0647A (cc 21427): «Joan. VIII, 12» (v. 12)
+- Gregorius I, Moralia, col. 0534B (cc 21427): «Joan., VIII, 7» (v. 7)
+- São Gregório Magno (c. 540–604): mais 21 lugar(es) que citam ou tratam Jo 8, fora do teto.
+- Hilarius Pictaviensis, De Trinitate, col. 0180A (cc 6871): «Joan. VIII, 42» (v. 42)
+- Hilarius Pictaviensis, De Trinitate, col. 0419B (cc 6871): «Joan. VIII, 29 (nota de Migne)» (v. 29)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0750A (cc 21450): «Joan. VIII, 34» (v. 34)
+- Santo Hilário de Poitiers (c. 310–367): mais 5 lugar(es) que citam ou tratam Jo 8, fora do teto.
+- Leo I, Sermones, col. 0299A (cc 7631): «Joan. VIII, 44» (v. 44)
+- Leo I, Epistolae, col. 0683B (cc 7630): «Joan. VIII, 44» (v. 44)
+- Leo I, Epistolae, col. 1217B (cc 7630): «Joan. VIII, 44» (v. 44)
+- São Leão Magno (m. 461): mais 8 lugar(es) que citam ou tratam Jo 8, fora do teto.
+- Cyprianus Carthaginensis, De bono patientiae, col. 0630C (cc 118): «Joan. VIII, 31 (nota de Migne)» (v. 31)
+- Cyprianus Carthaginensis, Epistola de exhortatione martyrii, col. 0661C (cc 129): «Joan. VIII, 31» (v. 31)
+- Cyprianus Carthaginensis, Epistolae 2, col. 0388B (cc 130): «Joan. VIII, 12» (v. 12)
+- São Cipriano de Cartago (m. 258): mais 3 lugar(es) que citam ou tratam Jo 8, fora do teto.
+- Tertullianus, De carne Christi, col. 0779A (cc 67): «Joan., VIII, 40 (nota de Migne)» (v. 40)
+- Bernardus Claraevallensis, De moribus et officio episcoporum, col. 0817D (cc 11200): «Joan. VIII, 54» (v. 54)
+- Bernardus Claraevallensis, De gradibus humilitatis et superbiae, col. 0947C (cc 11197): «Joan. VIII, 58» (v. 58)
+- Bernardus Claraevallensis, Dominica VI post Pentecosten, col. 0341B (cc 11214): «Joan. VIII, 34 (nota de Migne)» (v. 34)
+- São Bernardo de Claraval (1090–1153): mais 19 lugar(es) que citam ou tratam Jo 8, fora do teto.
+- Beda, Quaestiones in libros Regum, col. 0716B (cc 8467): «Joan. VIII» (v. 29)
+- Joannes Cassianus, De incarnatione Christi, col. 0115A (cc 7557): «Joan. VIII» (v. 40)
+- Fulgentius Ruspensis, Instrumenta fidei, col. 0781D (cc 7810): «Joan. VIII, 37» (v. 37)
+- Outros Padres latinos (vários): mais 81 lugar(es) que citam ou tratam Jo 8, fora do teto.

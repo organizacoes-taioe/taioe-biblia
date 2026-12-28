@@ -1,0 +1,200 @@
+# Pistas (mod-papas)
+
+- Redemptor Hominis (4 de março de 1979) (Jo 3, 16 [nota]), só cita — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_04031979_redemptor-hominis.html
+- Audiência Geral de 8 de junho de 2022 - Catequese sobre a Velhice 13. Nicodemos. "Como pode um homem nascer, sendo já velho?" (Jo 3,4) (Jo 3,4), só cita — https://www.vatican.va/content/francesco/pt/audiences/2022/documents/20220608-udienza-generale.html
+- Lumen gentium (Jo. 3,15), só cita — cache/eclesiastico/modernos/papas/lumen.html
+- Audiência Geral de 19 de setembro de 2018 - Os Mandamentos 9 (Jo 3, 3-8), só cita — https://www.vatican.va/content/francesco/pt/audiences/2018/documents/papa-francesco_20180919_udienza-generale.html
+- Evangelium Vitae (25 de março de 1995) (Jo 3, 16), só cita — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Evangelium Vitae (25 de março de 1995) (Jo 3, 14-15), só cita — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- 12 luglio 1989 (Gv 3, 8), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890712.html
+- 15 novembre 1989 (Gv 3, 8), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19891115.html
+- 2 maggio 1990 (Gv 3, 6), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900502.html
+- 21 novembre 1990 (Gv 3, 35), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19901121.html
+- Reconciliatio et Paenitentia (2 de dezembro de 1984) (Jo 3, 17 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html
+- 6 de janeiro de 2006, Solenidade da Epifania (Jo 3, 1), só cita — http://www.vatican.va/content/benedict-xvi/pt/homilies/2006/documents/hf_ben-xvi_hom_20060106_epifania.html
+- 29 aprile 1987 (Gv 3, 14-15), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870429.html
+- 24 giugno 1987 (Gv 3, 16), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870624.html
+- 8 luglio 1987 (Gv 3, 16), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870708.html
+- 2 settembre 1987 (Gv 3, 13), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870902.html
+- Preghiera a Maria, Madre del Redentore (6 aprile 1988) (Gv 3, 3), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880406.html
+- 27 luglio 1988 (Gv 3, 17), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880727.html
+- Redemptoris Mater (25 de março de 1987) (Jo 3, 16), só cita — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html
+- Salvifici Doloris (11 de fevereiro de 1984) (Io. 3, 16 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- Gaudium et spes (Jo. 3,29 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Jo. 3, 17 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Jo. 3, 14-16 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Jo. 3, 17 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Jo. 3,29 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Jo. 3, 17 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Jo. 3,29 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Jo. 3, 17 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Jo. 3,29 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Jo. 3, 17 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Jo. 3,29 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Jo. 3, 14-16 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Jo. 3, 17 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Jo. 3,29 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Jo. 3, 17 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Jo. 3,29 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Jo. 3,29), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Presbyterorum ordinis (Jo. 3,8 [nota]), só cita — cache/levitico/modernos/papas/vat2-po.html
+- Presbyterorum ordinis (Jo. 3,16 [nota]), só cita — cache/levitico/modernos/papas/vat2-po.html
+- Santa Messa del Crisma (14 aprile 2022) (Gv 3,34), só cita — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220414-omelia-crisma.html
+- Gaudium et spes (Gv 3,17 [nota]), só cita — cache/2corintios/modernos5/vat/gs.html
+- Gaudium et spes (Gv 3,14-16 [nota]), só cita — cache/2corintios/modernos5/vat/gs.html
+- Gaudium et spes (Io. 3, 17 [nota]), só cita — cache/2corintios/modernos5/vat/gsla.html
+- Gaudium et spes (Io. 3, 14-16 [nota]), só cita — cache/2corintios/modernos5/vat/gsla.html
+- Gaudium et spes (Io. 3, 29 [nota]), só cita — cache/2corintios/modernos5/vat/gsla.html
+- Lumen gentium (Gv 3,5-6), só cita — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Gv 3,5), só cita — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Io 3,5-6), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Lumen gentium (Io 3,5), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Redemptoris Missio (7 dicembre 1990) (Gv 3,8), só cita — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Redemptoris Missio (7 dicembre 1990) (Gv 3,8), só cita — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Salvifici Doloris (11 febbraio 1984) (Io. 3, 16 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- 16 febbraio 1983 (Gv 3, 16), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1983/documents/hf_jp-ii_aud_19830216.html
+- Quaresima 2004 (Gv 3,3), só cita — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_20040129_lent-2004.html
+- Udienza Generale dell'8 giugno 2022 - Catechesi sulla Vecchiaia: 13. Nicodemo. «Come può un uomo nascere quando è vecchio?» (Gv 3,4) (Gv 3,4), só cita — https://www.vatican.va/content/francesco/it/audiences/2022/documents/20220608-udienza-generale.html
+- Udienza Generale del 13 novembre 2013 (Gv 3,5), só cita — https://www.vatican.va/content/francesco/it/audiences/2013/documents/papa-francesco_20131113_udienza-generale.html
+- Concelebrazione Eucaristica con i Missionari della Misericordia (10 aprile 2018) (Gv 3,14-15), só cita — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180410_omelia-missionari-divinamisericordia.html
+- Udienza Generale del 18 aprile 2018: Catechesi sul Battesimo. 2. Il segno della fede cristiana (Gv 3,3-8), só cita — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20180418_udienza-generale.html
+- Udienza Generale del 2 maggio 2018: Catechesi sul Battesimo: 4. Sorgente di vita (Gv 3,5), só cita — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20180502_udienza-generale.html
+- Udienza Generale del 19 settembre 2018: Catechesi sui Comandamenti, 9: Onora tuo padre e tua madre (Gv 3,3-8), só cita — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20180919_udienza-generale.html
+- Santa Messa pro Ecclesia celebrata dal Romano Pontefice Leone XIV con i Cardinali (9 maggio 2025) (Gv 3,30), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250509-messa-cardinali.html
+- Santa Messa con Ordinazioni sacerdotali (31 maggio 2025) (Gv 3,16), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250531-ordinazioni-presbiterali.html
+- Ecclesiam Suam (6 agosto 1964) (Gv 3,17 [nota]), só cita — http://www.vatican.va/content/paul-vi/it/encyclicals/documents/hf_p-vi_enc_06081964_ecclesiam.html
+- 22 marzo 2009: Celebrazione Eucaristica con i Vescovi dell’I.M.B.I.S.A. (Interregional Meeting of Bishops of Southern Africa) nella Spianata di Cimangola a Luanda (Gv 3,16), só cita — http://www.vatican.va/content/benedict-xvi/it/homilies/2009/documents/hf_ben-xvi_hom_20090322_imbisa.html
+- Mulieris Dignitatem (15 agosto 1988) (Gv 3, 17), só cita — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Veritatis Splendor (6 de agosto de 1993) (Jo 3, 21) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html
+- Veritatis Splendor (6 de agosto de 1993) (Jo 3, 5-8) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html
+- Veritatis Splendor (6 de agosto de 1993) (Jo 3, 21) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html
+- Veritatis Splendor (6 de agosto de 1993) (Jo 3, 17) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html
+- Veritatis Splendor (6 de agosto de 1993) (Jo 3, 5) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html
+- Veritatis Splendor (6 de agosto de 1993) (Jo 3, 16-18) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html
+- Redemptoris Mater (25 de março de 1987) (Jo 3, 16) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html
+- Redemptoris Mater (25 de março de 1987) (Jo 3, 16) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html
+- Redemptoris Mater (25 de março de 1987) (Jo 3, 16) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html
+- Angelus, 8 de dezembro de 2006 (Jo 3,17) — http://www.vatican.va/content/benedict-xvi/pt/angelus/2006/documents/hf_ben-xvi_ang_20061208_immaculate.html
+- Angelus de 7 de janeiro de 2007 (Jo 3, 5) — http://www.vatican.va/content/benedict-xvi/pt/angelus/2007/documents/hf_ben-xvi_ang_20070107_battesimo.html
+- Angelus de 23 de dezembro de 2007, IV Domingo de Advento (Jo 3, 16-17) — http://www.vatican.va/content/benedict-xvi/pt/angelus/2007/documents/hf_ben-xvi_ang_20071223.html
+- Angelus, 10 de janeiro de 2010, Celebração do Batismo do Senhor (Jo 3, 1-8) — http://www.vatican.va/content/benedict-xvi/pt/angelus/2010/documents/hf_ben-xvi_ang_20100110_battesimo.html
+- Angelus, 8 de janeiro de 2012, Celebração do Batismo do Senhor (Jo 3, 3) — http://www.vatican.va/content/benedict-xvi/pt/angelus/2012/documents/hf_ben-xvi_ang_20120108_battesimo.html
+- Sacramentum Caritatis: Exortação Apostólica Pós-Sinodal sobre a Eucaristia fonte e ápice da vida e da missão da Igreja (22 de fevereiro de 2007) (Jo 3, 16-17) — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20070222_sacramentum-caritatis.html
+- Sacramentum Caritatis: Exortação Apostólica Pós-Sinodal sobre a Eucaristia fonte e ápice da vida e da missão da Igreja (22 de fevereiro de 2007) (Jo 3, 34) — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20070222_sacramentum-caritatis.html
+- Sacramentum Caritatis: Exortação Apostólica Pós-Sinodal sobre a Eucaristia fonte e ápice da vida e da missão da Igreja (22 de fevereiro de 2007) (Jo 3, 16) — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20070222_sacramentum-caritatis.html
+- Sacramentum Caritatis: Exortação Apostólica Pós-Sinodal sobre a Eucaristia fonte e ápice da vida e da missão da Igreja (22 de fevereiro de 2007) (Jo 3, 16-17) — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20070222_sacramentum-caritatis.html
+- Audiência Geral de 27 de dezembro de 2006: O mistério do Natal (Jo 3, 16) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2006/documents/hf_ben-xvi_aud_20061227.html
+- Audiência Geral de 14 de dezembro de 2011: A oração diante da acção benéfica e curadora de Deus (Jo 3, 16) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2011/documents/hf_ben-xvi_aud_20111214.html
+- 6 de janeiro de 2007: Solenidade da Epifania do Senhor (Jo 3, 3-6) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2007/documents/hf_ben-xvi_hom_20070106_epifania.html
+- 1° de dezembro de 2007: Celebração das Primeiras Vésperas do I Domingo de Advento (Jo 3, 16) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2007/documents/hf_ben-xvi_hom_20071201_vespri-avvento.html
+- 1° de janeiro de 2010: Dia Mundial da Paz e Solenidade da Santa Mãe de Deus (Jo 3, 16) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2010/documents/hf_ben-xvi_hom_20100101_world-day-peace.html
+- Tertio Millennio Adveniente (10 de novembro de 1994) (Jo 3, 16) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1994/documents/hf_jp-ii_apl_19941110_tertio-millennio-adveniente.html
+- Novo Millennio Ineunte (6 de janeiro de 2001) (Jo 3,16) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/2001/documents/hf_jp-ii_apl_20010106_novo-millennio-ineunte.html
+- Novo Millennio Ineunte (6 de janeiro de 2001) (Jo 3,8) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/2001/documents/hf_jp-ii_apl_20010106_novo-millennio-ineunte.html
+- 12 de dezembro de 2001 (Jo 3, 3) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2001/documents/hf_jp-ii_aud_20011212.html
+- 25 de setembro de 2002 (Jo 3, 27) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2002/documents/hf_jp-ii_aud_20020925.html
+- 7 gennaio 1987 (Gv 3, 2) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870107.html
+- 15 aprile 1987 (Gv 3, 16) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870415.html
+- 24 giugno 1987 (Gv 3, 16) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870624.html
+- 15 luglio 1987 (Gv 3, 35) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870715.html
+- 12 agosto 1987 (Gv 3, 34) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870812.html
+- 9 settembre 1987 (Gv 3, 27-29) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870909.html
+- 30 settembre 1987 (Gv 3, 17) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870930.html
+- 30 settembre 1987 (Gv 3, 19) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870930.html
+- 30 settembre 1987 (Gv 3, 18) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870930.html
+- 21 ottobre 1987 (Gv 3, 12) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871021.html
+- 21 ottobre 1987 (Gv 3, 14-15) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871021.html
+- 28 ottobre 1987 (Gv 3, 14-15) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871028.html
+- 9 dicembre 1987 (Gv 3, 16) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871209.html
+- 1° giugno 1988 (Gv 3, 34) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880601.html
+- 13 luglio 1988 (Gv 3, 22) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880713.html
+- 13 luglio 1988 (Gv 3, 5) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880713.html
+- 7 settembre 1988 (Gv 3, 16) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880907.html
+- 5 aprile 1989 (Gv 3, 13) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890405.html
+- 5 aprile 1989 (Gv 3, 14) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890405.html
+- 5 aprile 1989 (Gv 3, 13) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890405.html
+- 5 aprile 1989 (Gv 3, 13) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890405.html
+- 5 luglio 1989 (Gv 3, 34) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890705.html
+- 12 luglio 1989 (Gv 3, 8) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890712.html
+- 6 settembre 1989 (Gv 3, 5) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890906.html
+- 3 gennaio 1990 (Gv 3, 8) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900103.html
+- 23 maggio 1990 (Gv 3, 16) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900523.html
+- 29 agosto 1990 (Gv 3, 5) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900829.html
+- 17 ottobre 1990 (Gv 3, 8) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19901017.html
+- 5 dicembre 1990 (Gv 3, 8) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19901205.html
+- 30 gennaio 1991 (Gv 3, 5-7) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910130.html
+- 27 marzo 1991 (Gv 3, 16-17) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910327.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Io 3, 17) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Jo 3, 27-29) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Jo 3, 16) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Fides et Ratio (14 de setembro de 1998) (Jo 3, 34) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
+- Evangelium Vitae (25 de março de 1995) (Jo 3, 16) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Evangelium Vitae (25 de março de 1995) (Jo 3, 21) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Evangelium Vitae (25 de março de 1995) (Jo 3, 34) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Evangelium Vitae (25 de março de 1995) (Jo 3, 3) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Evangelium Vitae (25 de março de 1995) (Jo 3, 15) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Evangelium Vitae (25 de março de 1995) (Jo 3, 8) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Jo 3, 29) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Jo 3, 1-15) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Jo 3, 1-21) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- Audiência Geral de 10 de outubro de 2018 - Os Mandamentos 10 (Jo 3, 16) — https://www.vatican.va/content/francesco/pt/audiences/2018/documents/papa-francesco_20181010_udienza-generale.html
+- Audiência Geral de 8 de junho de 2022 - Catequese sobre a Velhice 13. Nicodemos. "Como pode um homem nascer, sendo já velho?" (Jo 3,4) (Jo 3, 1-21) — https://www.vatican.va/content/francesco/pt/audiences/2022/documents/20220608-udienza-generale.html
+- Audiência Geral de 8 de junho de 2022 - Catequese sobre a Velhice 13. Nicodemos. "Como pode um homem nascer, sendo já velho?" (Jo 3,4) (Jo 3, 16) — https://www.vatican.va/content/francesco/pt/audiences/2022/documents/20220608-udienza-generale.html
+- Audiência Geral de 24 de agosto de 2022 - Catequese sobre a Velhice 18. As dores da criação. A história da criatura como mistério de gestação (Jo 3, 3-8) — https://www.vatican.va/content/francesco/pt/audiences/2022/documents/20220824-udienza-generale.html
+- Redemptor Hominis (4 de março de 1979) (Jo 3, 16 [nota]) — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_04031979_redemptor-hominis.html
+- Redemptor Hominis (4 de março de 1979) (Jo 3, 8 [nota]) — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_04031979_redemptor-hominis.html
+- Redemptor Hominis (4 de março de 1979) (Jo 3, 16 [nota]) — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_04031979_redemptor-hominis.html
+- Gaudium et spes (Gv 3,29 [nota]) — cache/2corintios/modernos5/vat/gs.html
+- Lumen gentium (Jo. 3, 5-6) — cache/eclesiastico/modernos/papas/lumen.html
+- Dei verbum (Jo. 3,34) — cache/joao/modernos/papas/vat-ii-dei-verbum.html
+- Gaudium et spes (Jo. 3, 17 [nota]) — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Jo. 3,29 [nota]) — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Jo. 3, 1-2 [nota]) — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Jo. 3, 14-16 [nota]) — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Jo. 3, 14-16 [nota]) — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Jo. 3, 17 [nota]) — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Jo. 3, 14-16 [nota]) — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Jo. 3, 17 [nota]) — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Jo. 3, 14-16 [nota]) — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Jo. 3, 14-16 [nota]) — cache/levitico/modernos/papas/vat2-gs.html
+- Presbyterorum ordinis (Jo. 3,8 [nota]) — cache/levitico/modernos/papas/vat2-po.html
+- Presbyterorum ordinis (Jo. 3,8 [nota]) — cache/levitico/modernos/papas/vat2-po.html
+- Presbyterorum ordinis (Jo. 3,16 [nota]) — cache/levitico/modernos/papas/vat2-po.html
+- Udienza Generale del 2 novembre 2011: La Commemorazione di tutti i fedeli defunti (Gv 3,16) — http://www.vatican.va/content/benedict-xvi/it/audiences/2011/documents/hf_ben-xvi_aud_20111102.html
+- Deus caritas est (25 dicembre 2005) (Gv 3, 16) — http://www.vatican.va/content/benedict-xvi/it/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html
+- 3 giugno 2006: Veglia di Pentecoste - Celebrazione dei Primi Vespri con la partecipazione dei membri dei Movimenti Ecclesiali e delle Nuove Comunità (Gv 3, 8) — http://www.vatican.va/content/benedict-xvi/it/homilies/2006/documents/hf_ben-xvi_hom_20060603_veglia-pentecoste.html
+- 22 marzo 2009: Celebrazione Eucaristica con i Vescovi dell’I.M.B.I.S.A. (Interregional Meeting of Bishops of Southern Africa) nella Spianata di Cimangola a Luanda (Gv 3, 19) — http://www.vatican.va/content/benedict-xvi/it/homilies/2009/documents/hf_ben-xvi_hom_20090322_imbisa.html
+- 22 marzo 2009: Celebrazione Eucaristica con i Vescovi dell’I.M.B.I.S.A. (Interregional Meeting of Bishops of Southern Africa) nella Spianata di Cimangola a Luanda (Gv 3, 16–17) — http://www.vatican.va/content/benedict-xvi/it/homilies/2009/documents/hf_ben-xvi_hom_20090322_imbisa.html
+- 31 maggio 2009: Cappella Papale nella Solennità di Pentecoste (Gv 3,8) — http://www.vatican.va/content/benedict-xvi/it/homilies/2009/documents/hf_ben-xvi_hom_20090531_pentecoste.html
+- 17 febbraio 2010: Statio e Processione Penitenziale - Santa Messa, benedizione e imposizione delle Ceneri (Gv 3,16) — http://www.vatican.va/content/benedict-xvi/it/homilies/2010/documents/hf_ben-xvi_hom_20100217_ceneri.html
+- Salvifici Doloris (11 febbraio 1984) (Io. 3, 16 [nota]) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- Salvifici Doloris (11 febbraio 1984) (Io. 3, 16 [nota]) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- Mulieris Dignitatem (15 agosto 1988) (Gv 3, 27-29) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Mulieris Dignitatem (15 agosto 1988) (Gv 3, 16) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Redemptoris Missio (7 dicembre 1990) (Gv 3,16) — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Redemptoris Missio (7 dicembre 1990) (Gv 3,5) — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Viaggio Apostolico in Algeria: Santa Messa nella Basilica di Sant’Agostino (Annaba, 14 aprile 2026) (Gv 3,8) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260414-algeria-messa-annaba.html
+- Viaggio Apostolico in Camerun: Santa Messa all’Aeroporto Internazionale di Bamenda (16 aprile 2026) (Gv 3,31) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260416-camerun-messa-bamenda.html
+- Ecclesiam Suam (6 agosto 1964) (Gv 3,16 [nota]) — http://www.vatican.va/content/paul-vi/it/encyclicals/documents/hf_p-vi_enc_06081964_ecclesiam.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Gv 3,29) — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Gv 3,1-15) — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Udienza Generale dell'8 maggio 2013 (Gv 3,34) — https://www.vatican.va/content/francesco/it/audiences/2013/documents/papa-francesco_20130508_udienza-generale.html
+- Udienza Generale del 12 giugno 2013 (Gv 3,3-5) — https://www.vatican.va/content/francesco/it/audiences/2013/documents/papa-francesco_20130612_udienza-generale.html
+- Udienza Generale dell' 11 dicembre 2013 (Gv 3,17-18) — https://www.vatican.va/content/francesco/it/audiences/2013/documents/papa-francesco_20131211_udienza-generale.html
+- Udienza Generale del 16 aprile 2014 (Gv 3,16) — https://www.vatican.va/content/francesco/it/audiences/2014/documents/papa-francesco_20140416_udienza-generale.html
+- Udienza Generale del 1° marzo 2017: La Speranza cristiana - 13. La Quaresima cammino di speranza (Gv 3,3) — https://www.vatican.va/content/francesco/it/audiences/2017/documents/papa-francesco_20170301_udienza-generale.html
+- Udienza Generale del 15 novembre 2017: La Santa Messa - 2. La Messa è preghiera (Gv 3,1-21) — https://www.vatican.va/content/francesco/it/audiences/2017/documents/papa-francesco_20171115_udienza-generale.html
+- Udienza Generale dell'11 aprile 2018: Catechesi sul Battesimo. 1. Il fondamento della vita cristiana (Gv 3,5-6) — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20180411_udienza-generale.html
+- Udienza Generale del 10 ottobre 2018: Catechesi sui Comandamenti, 10/A: Non uccidere (Gv 3,16) — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20181010_udienza-generale.html
+- Udienza Generale del 15 dicembre 2021 - Catechesi su San Giuseppe: 4. San Giuseppe uomo del silenzio (Gv 3,30) — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20211215_udienza-generale.html
+- Udienza Generale dell'8 giugno 2022 - Catechesi sulla Vecchiaia: 13. Nicodemo. «Come può un uomo nascere quando è vecchio?» (Gv 3,4) (Gv 3,1-21) — https://www.vatican.va/content/francesco/it/audiences/2022/documents/20220608-udienza-generale.html
+- Udienza Generale del 24 agosto 2022 - Catechesi sulla Vecchiaia: 18. Le doglie della creazione. La storia della creatura come mistero di gestazione (Gv 3,3-8) — https://www.vatican.va/content/francesco/it/audiences/2022/documents/20220824-udienza-generale.html
+- Udienza Generale del 5 giugno 2024 - Ciclo di Catechesi. Lo Spirito e la Sposa. Lo Spirito Santo guida il popolo di Dio incontro a Gesù nostra speranza. 2. “Il vento soffia dove vuole”. Dove c’è lo Spirito di Dio c’è libertà (Gv 3,8) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20240605-udienza-generale.html
+- Catechesi del Santo Padre preparata per l'Udienza Generale del 19 marzo 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. II. La vita di Gesù. Gli incontri. 1. Nicodemo. «Dovete nascere dall’alto» (Gv 3,7b) (Gv 3,7) — https://www.vatican.va/content/francesco/it/audiences/2025/documents/20250319-udienza-generale.html
+- Santa Messa con il rito del Matrimonio (14 settembre 2014) (Gv 3,13-17) — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20140914_omelia-rito-matrimonio.html
+- Concelebrazione Eucaristica con i Missionari della Misericordia (10 aprile 2018) (Gv 3,7) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180410_omelia-missionari-divinamisericordia.html
+- Santa Messa per la Comunità filippina (14 marzo 2021) (Gv 3,16) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/papa-francesco_20210314_omelia-cristianesimo-filippine.html
+- Santa Messa per la Comunità filippina (14 marzo 2021) (Gv 3,14-15) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/papa-francesco_20210314_omelia-cristianesimo-filippine.html
+- Viaggio Apostolico in Canada: Vespri con i Vescovi, i Sacerdoti, i Diaconi, i Consacrati, i Seminaristi e gli Operatori Pastorali presso la Cattedrale di Notre Dame (Québec, 28 luglio 2022) (Gv 3,16) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220728-omelia-vespri-quebec.html
+- Viaggio Apostolico in Kazakhstan: Santa Messa nel piazzale dell'Expo (Nur-Sultan, 14 settembre 2022) (Gv 3,14-15) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220914-omelia-kazakhstan.html
+- Santa Messa in occasione della Festa della Beata Vergine Maria di Guadalupe (12 dicembre 2022) (Gv 3, 16) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20221212_omelia-guadalupe.html

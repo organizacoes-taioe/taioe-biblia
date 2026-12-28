@@ -1,0 +1,310 @@
+# Pistas (mod-papas)
+
+- Marialis Cultus (2 de fevereiro de 1974) (Lc 2,21-35), só cita — https://www.vatican.va/content/paul-vi/pt/apost_exhortations/documents/hf_p-vi_exh_19740202_marialis-cultus.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Lc 2, 35), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- 20 giugno 1990 (Lc 2, 26), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900620.html
+- 20 giugno 1990 (Lc 2, 30-32), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900620.html
+- 19 dicembre 1990 (Lc 2, 13-14), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19901219.html
+- 19 de dezembro de 2001 (Lc 2, 14), só cita — http://www.vatican.va/content/john-paul-ii/pt/audiences/2001/documents/hf_jp-ii_aud_20011219.html
+- 9 de janeiro de 2002 (Lc 2, 14), só cita — http://www.vatican.va/content/john-paul-ii/pt/audiences/2002/documents/hf_jp-ii_aud_20020109.html
+- Angelus, 11 de dezembro de 2005 (Lc 2, 12), só cita — http://www.vatican.va/content/benedict-xvi/pt/angelus/2005/documents/hf_ben-xvi_ang_20051211.html
+- Angelus, 24 de dezembro de 2006 (Lc 2, 12), só cita — http://www.vatican.va/content/benedict-xvi/pt/angelus/2006/documents/hf_ben-xvi_ang_20061224.html
+- Angelus, 6 de janeiro de 2008, Solenidade da Epifania do Senhor (Lc 2, 14), só cita — http://www.vatican.va/content/benedict-xvi/pt/angelus/2008/documents/hf_ben-xvi_ang_20080106_epifania.html
+- Audiência Geral de 27 de dezembro de 2006: O mistério do Natal (Lc 2, 14), só cita — http://www.vatican.va/content/benedict-xvi/pt/audiences/2006/documents/hf_ben-xvi_aud_20061227.html
+- Audiência Geral de 17 de dezembro de 2008: O mistério do Natal (Lc 2, 13-14), só cita — http://www.vatican.va/content/benedict-xvi/pt/audiences/2008/documents/hf_ben-xvi_aud_20081217.html
+- 8 de dezembro de 2005, Solenidade no 40º aniversário da conclusão do Concílio da Ecumênico Vaticano II (Lc 2, 19), só cita — http://www.vatican.va/content/benedict-xvi/pt/homilies/2005/documents/hf_ben-xvi_hom_20051208_anniv-vat-council.html
+- 17 de dezembro de 2009: Celebração das Vésperas com a participação dos Universitários de Roma (Lc 2, 7), só cita — http://www.vatican.va/content/benedict-xvi/pt/homilies/2009/documents/hf_ben-xvi_hom_20091217_vespri-universitari.html
+- 24 de dezembro de 2009: Santa Missa da Noite de Natal (Lc 2, 15), só cita — http://www.vatican.va/content/benedict-xvi/pt/homilies/2009/documents/hf_ben-xvi_hom_20091224_christmas.html
+- 1° de janeiro de 2011: Dia Mundial da Paz e Solenidade da Santa Mãe de Deus (Lc 2, 14), só cita — http://www.vatican.va/content/benedict-xvi/pt/homilies/2011/documents/hf_ben-xvi_hom_20110101_world-day-peace.html
+- 24 de dezembro de 2012: Missa da Noite de Natal (Lc 2, 15), só cita — http://www.vatican.va/content/benedict-xvi/pt/homilies/2012/documents/hf_ben-xvi_hom_20121224_christmas.html
+- 27 luglio 1988 (Lc 2, 11), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880727.html
+- Dei verbum (Lc. 2, 19), só cita — cache/joao/modernos/papas/vat-ii-dei-verbum.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Lc 2, 24), só cita — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Novo Millennio Ineunte (6 de janeiro de 2001) (Lc 2,41), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/2001/documents/hf_jp-ii_apl_20010106_novo-millennio-ineunte.html
+- Gaudium et spes (Lc. 2,14 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Lc. 2,14 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Lc. 2,14 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Lc. 2,14 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Lc. 2,14 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Solennità di Maria SS.ma Madre di Dio (1° gennaio 2015) (Lc 2,16), só cita — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150101_omelia-giornata-mondiale-pace.html
+- Solennità di Maria SS.ma Madre di Dio (1° gennaio 2023) (Lc 2,16), só cita — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230101_omelia-madredidio-pace.html
+- Solennità di Maria SS.ma Madre di Dio – Santa Messa (1° gennaio 2026) (Lc 2,20), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260101-madre-di-dio.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Lc 2,24), só cita — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Gaudium et spes (Lc. 2, 14 [nota]), só cita — cache/2corintios/modernos5/vat/gsla.html
+- Lumen gentium (Lc 2,19), só cita — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Lc 2,19), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Santa Messa nella Solennità del Natale del Signore (24 dicembre 2021) (Lc 2,11), só cita — https://www.vatican.va/content/francesco/it/homilies/2021/documents/20211224-omelia-natale.html
+- Santa Messa in occasione della XXVI Giornata Mondiale della Vita Consacrata (2 febbraio 2022) (Lc 2,26-28), só cita — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220202_omelia-vitaconsacrata.html
+- Santa Messa nella Solennità del Natale del Signore (24 dicembre 2023) (Lc 2,12), só cita — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20231224-omelia-natale.html
+- Udienza Generale dell'8 maggio 2024 - Catechesi. I vizi e le virtù. 18. La speranza (Lc 2,29-32), só cita — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20240508-udienza-generale.html
+- Viaggio Apostolico ad Ajaccio: Santa Messa nella “Place d’Austerlitz” (“U Casone”) (15 dicembre 2024) (Lc 2,14), só cita — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20241215-ajaccio-messa.html
+- Santa Messa nella Solennità del Natale del Signore (24 dicembre 2024) (Lc 2,10-11), só cita — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20241224-omelia-natale.html
+- Udienza Generale dell'8 gennaio 2025 - Catechesi. I più amati dal Padre. 1 (Lc 2,52), só cita — https://www.vatican.va/content/francesco/it/audiences/2025/documents/20250108-udienza-generale.html
+- Presentazione del Signore – Primi Vespri (1° febbraio 2025) (Lc 2,30-32), só cita — https://www.vatican.va/content/francesco/it/homilies/2025/documents/20250201-omelia-presentazione-del-signore.html
+- Udienza Generale del 12 febbraio 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. I. L’infanzia di Gesù. 5. «È nato per voi un Salvatore, che è Cristo Signore» (Lc 2,11). La nascita di Gesù e la visita dei pastori (Lc 2,10-12), só cita — https://www.vatican.va/content/francesco/it/audiences/2025/documents/20250212-udienza-generale.html
+- Catechesi del Santo Padre preparata per l'Udienza Generale del 26 febbraio 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. I. L’infanzia di Gesù. 7. «I miei occhi hanno visto la tua salvezza» (Lc 2,30). La presentazione di Gesù al Tempio (Lc 2,29-32), só cita — https://www.vatican.va/content/francesco/it/audiences/2025/documents/20250226-udienza-generale.html
+- Santa Messa nella Piazza della Mangiatoia a Bethlehem (25 maggio 2014) (Lc 2,12), só cita — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20140525_terra-santa-omelia-bethlehem.html
+- Santa Messa nella Solennità della Natività del Signore (24 dicembre 2014) (Lc 2,9), só cita — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20141224_omelia-natale.html
+- Solennità dell'Epifania del Signore (6 gennaio 2015) (Lc 2,12), só cita — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150106_omelia-epifania.html
+- Viaggio Apostolico - Paraguay: Santa Messa sul piazzale del Santuario mariano di Caacupé (11 luglio 2015) (Lc 2,35), só cita — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150711_paraguay-omelia-caacupe.html
+- Udienza Generale del 21 dicembre 2016: La Speranza cristiana - 3. Il natale di Gesù, sorgente della speranza (Lc 2,14), só cita — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20161221_udienza-generale.html
+- Santa Messa nella Solennità del Natale del Signore (24 dicembre 2016) (Lc 2,9), só cita — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20161224_omelia-natale.html
+- Santa Messa nella Solennità del Natale del Signore (24 dicembre 2017) (Lc 2,10-11), só cita — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20171224_omelia-natale.html
+- Udienza Generale del 27 dicembre 2017: Natale del Signore Gesù (Lc 2,11), só cita — https://www.vatican.va/content/francesco/it/audiences/2017/documents/papa-francesco_20171227_udienza-generale.html
+- Santa Messa in occasione della XXII Giornata Mondiale della Vita Consacrata (2 febbraio 2018) (Lc 2,28), só cita — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180202_omelia-vita-consacrata.html
+- Santa Messa nella Solennità del Natale del Signore (24 dicembre 2018) (Lc 2,15), só cita — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20181224_omelia-natale.html
+- Solennità di Maria SS.ma Madre di Dio (1° gennaio 2019) (Lc 2,18), só cita — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190101_omelia-giornatamondiale-pace.html
+- Santa Messa nella Solennità del Natale del Signore (24 dicembre 2019) (Lc 2,10), só cita — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20191224_omelia-natale.html
+- Udienza Generale del 15 aprile 2020 - Catechesi sulle Beatitudini: 8. «Beati gli operatori di pace, perché saranno chiamati figli di Dio» (Mt 5,9) (Lc 2,34-35), só cita — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200415_udienza-generale.html
+- Udienza Generale del 23 dicembre 2020 - Catechesi sul Natale (Lc 2,10-12), só cita — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20201223_udienza-generale.html
+- Santa Messa nella Solennità del Natale del Signore (24 dicembre 2020) (Lc 2,12), só cita — https://www.vatican.va/content/francesco/it/homilies/2020/documents/papa-francesco_20201224_omelia-natale.html
+- Santa Messa in occasione della XXV Giornata Mondiale della Vita Consacrata (2 febbraio 2021) (Lc 2,30), só cita — https://www.vatican.va/content/francesco/it/homilies/2021/documents/papa-francesco_20210202_omelia-vitaconsacrata.html
+- Udienza Generale del 17 novembre 2021: Catechesi su San Giuseppe - 1. San Giuseppe e l’ambiente in cui è vissuto (Lc 2,46), só cita — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20211117_udienza-generale.html
+- Celebrazione eucaristica in occasione del Giubileo dei Catechisti (28 settembre 2025) (Lc 2,19), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250928-omelia-giubileo-catechisti.html
+- Santa Messa e Ordinazione episcopale di Mons. Miroslaw Stanislaw Wachowski (26 ottobre 2025) (Lc 2,14), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20251026-messa-ordinazione-episcopale.html
+- Natale del Signore – Santa Messa nella notte (24 dicembre 2025) (Lc 2,11), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20251224-messa-notte-natale.html
+- Natale del Signore – Santa Messa nella notte (24 dicembre 2025) (Lc 2,12), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20251224-messa-notte-natale.html
+- Presentazione del Signore – Santa Messa - XXX Giornata mondiale della Vita Consacrata (2 febbraio 2026) (Lc 2,34), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260202-presentazione-delsignore.html
+- Presentazione del Signore – Santa Messa - XXX Giornata mondiale della Vita Consacrata (2 febbraio 2026) (Lc 2,30-31), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260202-presentazione-delsignore.html
+- 22 marzo 2009: Celebrazione Eucaristica con i Vescovi dell’I.M.B.I.S.A. (Interregional Meeting of Bishops of Southern Africa) nella Spianata di Cimangola a Luanda (Lc 2, 34), só cita — http://www.vatican.va/content/benedict-xvi/it/homilies/2009/documents/hf_ben-xvi_hom_20090322_imbisa.html
+- Mulieris Dignitatem (15 agosto 1988) (Lc 2, 35), só cita — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Redemptoris Mater (25 de março de 1987) (Lc 2, 51) — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html
+- Redemptoris Mater (25 de março de 1987) (Lc 2, 52) — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html
+- Redemptoris Mater (25 de março de 1987) (Lc 2, 48-50) — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html
+- Redemptoris Mater (25 de março de 1987) (Lc 2, 49) — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html
+- Redemptoris Mater (25 de março de 1987) (Lc 2, 19) — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html
+- Redemptoris Mater (25 de março de 1987) (Luc 2, 19) — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html
+- Angelus, 13 de dezembro de 2009 (Lc 2, 12-14) — http://www.vatican.va/content/benedict-xvi/pt/angelus/2009/documents/hf_ben-xvi_ang_20091213.html
+- Angelus, 20 de dezembro de 2009 (Lc 2, 1-7) — http://www.vatican.va/content/benedict-xvi/pt/angelus/2009/documents/hf_ben-xvi_ang_20091220.html
+- Angelus, 27 de dezembro de 2009, Festa da Sagrada Família de Nazaré (Lc 2, 16) — http://www.vatican.va/content/benedict-xvi/pt/angelus/2009/documents/hf_ben-xvi_ang_20091227.html
+- Angelus, 27 de dezembro de 2009, Festa da Sagrada Família de Nazaré (Lc 2, 49) — http://www.vatican.va/content/benedict-xvi/pt/angelus/2009/documents/hf_ben-xvi_ang_20091227.html
+- Angelus, 1° de janeiro de 2010, Solenidade de Maria Santíssima Mãe de Deus (Lc 2, 21) — http://www.vatican.va/content/benedict-xvi/pt/angelus/2010/documents/hf_ben-xvi_ang_20100101_world-day-peace.html
+- Angelus, 30 de dezembro de 2012, Festa da Santa Família de Nazaré (Lc 2, 24) — http://www.vatican.va/content/benedict-xvi/pt/angelus/2012/documents/hf_ben-xvi_ang_20121230.html
+- Angelus, 30 de dezembro de 2012, Festa da Santa Família de Nazaré (Lc 2, 52) — http://www.vatican.va/content/benedict-xvi/pt/angelus/2012/documents/hf_ben-xvi_ang_20121230.html
+- Angelus, 30 de dezembro de 2012, Festa da Santa Família de Nazaré (Lc 2, 51) — http://www.vatican.va/content/benedict-xvi/pt/angelus/2012/documents/hf_ben-xvi_ang_20121230.html
+- Angelus, 1° de janeiro de 2013, Solenidade de Maria Santíssima Mãe de Deus (Lc 2, 14) — http://www.vatican.va/content/benedict-xvi/pt/angelus/2013/documents/hf_ben-xvi_ang_20130101_world-day-peace.html
+- Angelus, 27 de janeiro de 2013 (Lc 2, 11) — http://www.vatican.va/content/benedict-xvi/pt/angelus/2013/documents/hf_ben-xvi_ang_20130127.html
+- Sacramentum Caritatis: Exortação Apostólica Pós-Sinodal sobre a Eucaristia fonte e ápice da vida e da missão da Igreja (22 de fevereiro de 2007) (Lc 2, 19) — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20070222_sacramentum-caritatis.html
+- Audiência Geral de 3 de janeiro de 2007: Mistério do Natal (Lc 2, 32-33) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2007/documents/hf_ben-xvi_aud_20070103.html
+- Audiência Geral de 19 de dezembro de 2007: Nascimento de Cristo (Lc 2, 12) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2007/documents/hf_ben-xvi_aud_20071219.html
+- Audiência Geral de 17 de dezembro de 2008: O mistério do Natal (Lc 2, 1-7) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2008/documents/hf_ben-xvi_aud_20081217.html
+- Audiência Geral de 23 de dezembro de 2009 (Lc 2, 20) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2009/documents/hf_ben-xvi_aud_20091223.html
+- Audiência Geral de 5 de janeiro de 2011 (Lc 2, 7) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2011/documents/hf_ben-xvi_aud_20110105.html
+- Audiência Geral de 28 de dezembro de 2011: A oração e a Santa Família de Nazaré (Lc 2, 19) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2011/documents/hf_ben-xvi_aud_20111228.html
+- Audiência Geral de 4 de janeiro de 2012: Natal do Senhor, Mistério de alegria e de luz (Lc 2, 10) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2012/documents/hf_ben-xvi_aud_20120104.html
+- Audiência Geral de 19 de dezembro de 2012: Virgem Maria. Ícone da fé obediente (Lc 2, 35) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2012/documents/hf_ben-xvi_aud_20121219.html
+- Audiência Geral de 19 de dezembro de 2012: Virgem Maria. Ícone da fé obediente (Lc 2, 22-24) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2012/documents/hf_ben-xvi_aud_20121219.html
+- Audiência Geral de 19 de dezembro de 2012: Virgem Maria. Ícone da fé obediente (Lc 2, 19) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2012/documents/hf_ben-xvi_aud_20121219.html
+- Audiência Geral de 2 de janeiro de 2013: Foi concebido por obra do Espírito Santo (Lc 2, 16) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2013/documents/hf_ben-xvi_aud_20130102.html
+- Audiência Geral de 9 de janeiro de 2013: Fez-se homem (Lc 2, 1-2) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2013/documents/hf_ben-xvi_aud_20130109.html
+- 24 de dezembro de 2005, Santa Missa da Noite de Natal (Lc 2, 9) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2005/documents/hf_ben-xvi_hom_20051224_christmas.html
+- 1° de janeiro de 2006, Dia Mundial da Paz e Solenidade da Santa Mãe de Deus (Lc 2, 16) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2006/documents/hf_ben-xvi_hom_20060101_world-day-peace.html
+- 1° de janeiro de 2006, Dia Mundial da Paz e Solenidade da Santa Mãe de Deus (Lc 2, 19) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2006/documents/hf_ben-xvi_hom_20060101_world-day-peace.html
+- 6 de janeiro de 2006, Solenidade da Epifania (Lc 2, 12) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2006/documents/hf_ben-xvi_hom_20060106_epifania.html
+- 6 de janeiro de 2006, Solenidade da Epifania (Lc 2, 32) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2006/documents/hf_ben-xvi_hom_20060106_epifania.html
+- 24 de dezembro de 2006, Santa Missa da Noite de Natal (Lc 2,11) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2006/documents/hf_ben-xvi_hom_20061224_christmas.html
+- 24 de dezembro de 2006, Santa Missa da Noite de Natal (Lc 2,20) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2006/documents/hf_ben-xvi_hom_20061224_christmas.html
+- 1° de janeiro de 2007: Dia Mundial da Paz e Solenidade da Santa Mãe de Deus (Lc 2, 16) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2007/documents/hf_ben-xvi_hom_20070101_world-day-peace.html
+- 24 de dezembro de 2007: Santa Missa da Noite de Natal (Lc 2, 6-7) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2007/documents/hf_ben-xvi_hom_20071224_christmas.html
+- 1° de janeiro de 2008, Dia Mundial da Paz e Solenidade da Santa Mãe de Deus (Lc 2, 21) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2008/documents/hf_ben-xvi_hom_20080101_world-day-peace.html
+- 1° de janeiro de 2008, Dia Mundial da Paz e Solenidade da Santa Mãe de Deus (Lc 2, 7) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2008/documents/hf_ben-xvi_hom_20080101_world-day-peace.html
+- 1° de janeiro de 2008, Dia Mundial da Paz e Solenidade da Santa Mãe de Deus (Lc 2, 19) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2008/documents/hf_ben-xvi_hom_20080101_world-day-peace.html
+- 6 de janeiro de 2008, Solenidade da Epifania do Senhor (Lc 2, 13-14) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2008/documents/hf_ben-xvi_hom_20080106_epifania.html
+- 31 de dezembro de 2008: Te Deum (Lc 2, 14) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2008/documents/hf_ben-xvi_hom_20081231_te-deum.html
+- 1° de janeiro de 2009: Dia Mundial da Paz e Solenidade da Santa Mãe de Deus (Lc 2, 7) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2009/documents/hf_ben-xvi_hom_20090101_world-day-peace.html
+- 11 de janeiro de 2009: Celebração do Batismo do Senhor (Lc 2, 52) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2009/documents/hf_ben-xvi_hom_20090111_battesimo.html
+- 24 de dezembro de 2009: Santa Missa da Noite de Natal (Lc 2, 11) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2009/documents/hf_ben-xvi_hom_20091224_christmas.html
+- 24 de dezembro de 2009: Santa Missa da Noite de Natal (Lc 2, 15) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2009/documents/hf_ben-xvi_hom_20091224_christmas.html
+- 24 de dezembro de 2009: Santa Missa da Noite de Natal (Lc 2, 12) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2009/documents/hf_ben-xvi_hom_20091224_christmas.html
+- 1° de janeiro de 2010: Dia Mundial da Paz e Solenidade da Santa Mãe de Deus (Lc 2, 20) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2010/documents/hf_ben-xvi_hom_20100101_world-day-peace.html
+- 24 de dezembro de 2010: Santa Missa da Noite de Natal (Lc 2, 7) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2010/documents/hf_ben-xvi_hom_20101224_christmas.html
+- 24 de dezembro de 2010: Santa Missa da Noite de Natal (Lc 2, 14) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2010/documents/hf_ben-xvi_hom_20101224_christmas.html
+- 24 de dezembro de 2010: Santa Missa da Noite de Natal (Lc 2, 13-14) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2010/documents/hf_ben-xvi_hom_20101224_christmas.html
+- 1° de janeiro de 2011: Dia Mundial da Paz e Solenidade da Santa Mãe de Deus (Lc 2, 20) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2011/documents/hf_ben-xvi_hom_20110101_world-day-peace.html
+- 1° de janeiro de 2012: Solenidade da Santa Mãe de Deus (Lc 2, 19) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2012/documents/hf_ben-xvi_hom_20120101_world-day-peace.html
+- 6 de janeiro de 2012: Solenidade da Epifania do Senhor (Lc 2, 15) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2012/documents/hf_ben-xvi_hom_20120106_epifania.html
+- 1° de janeiro de 2013: Solenidade da Santa Mãe de Deus (Lc 2, 21) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2013/documents/hf_ben-xvi_hom_20130101_world-day-peace.html
+- 1° de janeiro de 2013: Solenidade da Santa Mãe de Deus (Lc 2,7) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2013/documents/hf_ben-xvi_hom_20130101_world-day-peace.html
+- Novo Millennio Ineunte (6 de janeiro de 2001) (Lc 2,11) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/2001/documents/hf_jp-ii_apl_20010106_novo-millennio-ineunte.html
+- Novo Millennio Ineunte (6 de janeiro de 2001) (Lc 2,49) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/2001/documents/hf_jp-ii_apl_20010106_novo-millennio-ineunte.html
+- Novo Millennio Ineunte (6 de janeiro de 2001) (Lc 2,52) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/2001/documents/hf_jp-ii_apl_20010106_novo-millennio-ineunte.html
+- Novo Millennio Ineunte (6 de janeiro de 2001) (Lc 2,51) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/2001/documents/hf_jp-ii_apl_20010106_novo-millennio-ineunte.html
+- 19 de dezembro de 2001 (Lc 2, 12) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2001/documents/hf_jp-ii_aud_20011219.html
+- 8 de janeiro de 2003 (Lc 2, 14) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2003/documents/hf_jp-ii_aud_20030108.html
+- 19 de março de 2003 (Lc 2, 27) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2003/documents/hf_jp-ii_aud_20030319.html
+- 14 gennaio 1987 (Lc 2, 4-6) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870114.html
+- 14 gennaio 1987 (Lc 2, 21) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870114.html
+- 14 gennaio 1987 (Lc 2, 11) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870114.html
+- 28 gennaio 1987 (Lc 2, 19) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870128.html
+- 4 febbraio 1987 (Lc 2, 21) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870204.html
+- 4 febbraio 1987 (Lc 2, 41-43) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870204.html
+- 4 febbraio 1987 (Lc 2, 51) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870204.html
+- 25 febbraio 1987 (Lc 2, 32) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870225.html
+- 22 aprile 1987 (Lc 2, 47) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870422.html
+- 1° luglio 1987 (Lc 2,49) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870701.html
+- 15 luglio 1987 (Lc 2, 49) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870715.html
+- 22 luglio 1987 (Lc 2, 41) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870722.html
+- 5 agosto 1987 (Lc 2, 40) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870805.html
+- 30 settembre 1987 (Lc 2, 34) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870930.html
+- 23 dicembre 1987 (Lc 2, 16) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871223.html
+- 27 gennaio 1988 (Lc 2, 6-7) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880127.html
+- 27 gennaio 1988 (Lc 2, 40) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880127.html
+- 17 febbraio 1988 (Lc 2, 7) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880217.html
+- 2 marzo 1988 (Lc 2, 11) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880302.html
+- 20 aprile 1988 (Lc 2, 52) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880420.html
+- 27 luglio 1988 (Lc 2, 11) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880727.html
+- 24 agosto 1988 (Lc 2, 49) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880824.html
+- 24 agosto 1988 (Lc 2, 49) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880824.html
+- 7 settembre 1988 (Lc 2, 49) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880907.html
+- 5 ottobre 1988 (Lc 2, 52) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881005.html
+- 5 ottobre 1988 (Lc 2, 49) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881005.html
+- 23 novembre 1988 (Lc 2, 35) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881123.html
+- 23 novembre 1988 (Lc 2, 19) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881123.html
+- 19 aprile 1989 (Lc 2, 11) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890419.html
+- 4 aprile 1990 (Lc 2, 25) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900404.html
+- 6 giugno 1990 (Lc 2, 52) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900606.html
+- 20 giugno 1990 (Lc 2, 22) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900620.html
+- 20 giugno 1990 (Lc 2, 27-28) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900620.html
+- 20 giugno 1990 (Lc 2, 37) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900620.html
+- 27 giugno 1990 (Lc 2, 40) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900627.html
+- 27 giugno 1990 (Lc 2, 40) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900627.html
+- 4 luglio 1990 (Lc 2, 47) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900704.html
+- 4 luglio 1990 (Lc 2, 48-49) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900704.html
+- 4 luglio 1990 (Lc 2, 50) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900704.html
+- 19 settembre 1990 (Lc 2, 27) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900919.html
+- 19 dicembre 1990 (Lc 2, 11) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19901219.html
+- 19 dicembre 1990 (Lc 2, 7) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19901219.html
+- 16 gennaio 1991 (Lc 2,19) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910116.html
+- 13 marzo 1991 (Lc 2, 25-26) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910313.html
+- 13 marzo 1991 (Lc 2, 27) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910313.html
+- 19 giugno 1991 (Lc 2, 26-32) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910619.html
+- Familiaris Consortio (22 de novembro de 1981) (Lc. 2, 52 [nota]) — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_19811122_familiaris-consortio.html
+- 29 de Março de 2000 (Lc 2, 10-11) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2000/documents/hf_jp-ii_aud_20000329.html
+- Evangelium Vitae (25 de março de 1995) (Lc 2, 10-11) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Evangelium Vitae (25 de março de 1995) (Lc 2, 7) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Evangelium Vitae (25 de março de 1995) (Lc 2, 34-35) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Exortação Apostólica Dilexi Te do Santo Padre Leão XIV sobre o amor para com os pobres (4 de outubro de 2025) (Lc 2, 7) — http://www.vatican.va/content/leo-xiv/pt/apost_exhortations/documents/20251004-dilexi-te.html
+- Exortação Apostólica Dilexi Te do Santo Padre Leão XIV sobre o amor para com os pobres (4 de outubro de 2025) (Lc 2, 22-24) — http://www.vatican.va/content/leo-xiv/pt/apost_exhortations/documents/20251004-dilexi-te.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Lc 2, 10) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Lc 2, 19) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Lc 2, 51) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Lc 2, 19) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Lc 2, 44) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- Audiência Geral de 11 de março de 2015 (Lc 2, 27) — https://www.vatican.va/content/francesco/pt/audiences/2015/documents/papa-francesco_20150311_udienza-generale.html
+- Audiência Geral de 30 de março de 2022 - Catequese sobre a Velhice 5. A fidelidade à visita de Deus para as próximas gerações (Lc 2, 34) — https://www.vatican.va/content/francesco/pt/audiences/2022/documents/20220330-udienza-generale.html
+- Laudato si' (24 de maio de 2015) (Lc2, 51) — https://www.vatican.va/content/francesco/pt/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html
+- Santa Missa no Estádio Internacional de Amã (24 de maio de 2014) (Lc 2, 22) — https://www.vatican.va/content/francesco/pt/homilies/2014/documents/papa-francesco_20140524_terra-santa-omelia-amman.html
+- Marialis Cultus (2 de fevereiro de 1974) (Lc 2,14) — https://www.vatican.va/content/paul-vi/pt/apost_exhortations/documents/hf_p-vi_exh_19740202_marialis-cultus.html
+- Marialis Cultus (2 de fevereiro de 1974) (Lc 2,19) — https://www.vatican.va/content/paul-vi/pt/apost_exhortations/documents/hf_p-vi_exh_19740202_marialis-cultus.html
+- Marialis Cultus (2 de fevereiro de 1974) (Lc 2,22-35) — https://www.vatican.va/content/paul-vi/pt/apost_exhortations/documents/hf_p-vi_exh_19740202_marialis-cultus.html
+- Marialis Cultus (2 de fevereiro de 1974) (Lc 2,22) — https://www.vatican.va/content/paul-vi/pt/apost_exhortations/documents/hf_p-vi_exh_19740202_marialis-cultus.html
+- Marialis Cultus (2 de fevereiro de 1974) (Lc 2, 25-35) — https://www.vatican.va/content/paul-vi/pt/apost_exhortations/documents/hf_p-vi_exh_19740202_marialis-cultus.html
+- Marialis Cultus (2 de fevereiro de 1974) (Lc 2,21) — https://www.vatican.va/content/paul-vi/pt/apost_exhortations/documents/hf_p-vi_exh_19740202_marialis-cultus.html
+- Marialis Cultus (2 de fevereiro de 1974) (Lc 2,22-40) — https://www.vatican.va/content/paul-vi/pt/apost_exhortations/documents/hf_p-vi_exh_19740202_marialis-cultus.html
+- Gaudium et spes (Lc 2,14 [nota]) — cache/2corintios/modernos5/vat/gs.html
+- Lumen gentium (Lc 2,34-35) — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Lc 2,34-35) — cache/2corintios/modernos5/vat/lgla.html
+- Gaudium et spes (Lc. 2,14 [nota]) — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Lc. 2,14 [nota]) — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Lc. 2,14 [nota]) — cache/levitico/modernos/papas/vat2-gs.html
+- Spe salvi (30 novembre 2007) (Lc 2,25) — http://www.vatican.va/content/benedict-xvi/it/encyclicals/documents/hf_ben-xvi_enc_20071130_spe-salvi.html
+- 1° gennaio 2008: Solennità di Maria SS.ma Madre di Dio (Lc 2,21) — http://www.vatican.va/content/benedict-xvi/it/homilies/2008/documents/hf_ben-xvi_hom_20080101_world-day-peace.html
+- 1° gennaio 2008: Solennità di Maria SS.ma Madre di Dio (Lc 2,7) — http://www.vatican.va/content/benedict-xvi/it/homilies/2008/documents/hf_ben-xvi_hom_20080101_world-day-peace.html
+- 1° gennaio 2008: Solennità di Maria SS.ma Madre di Dio (Lc 2,19) — http://www.vatican.va/content/benedict-xvi/it/homilies/2008/documents/hf_ben-xvi_hom_20080101_world-day-peace.html
+- 1° gennaio 2013: Solennità di Maria SS.ma Madre di Dio (Lc 2,21) — http://www.vatican.va/content/benedict-xvi/it/homilies/2013/documents/hf_ben-xvi_hom_20130101_world-day-peace.html
+- 1° gennaio 2013: Solennità di Maria SS.ma Madre di Dio (Lc 2,7) — http://www.vatican.va/content/benedict-xvi/it/homilies/2013/documents/hf_ben-xvi_hom_20130101_world-day-peace.html
+- 1° gennaio 2003: Solennità di Maria SS.ma Madre di Dio (Lc 2,16) — http://www.vatican.va/content/john-paul-ii/it/homilies/2003/documents/hf_jp-ii_hom_20030101.html
+- Quaresima 2000 (Lc 2, 52) — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_20000127_lent-2000.html
+- Quaresima 2004 (Lc 2, 52) — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_20040129_lent-2004.html
+- Santuario di Santa Maria della Rotonda in Albano: Santa Messa con i Poveri assistiti dalla Diocesi e con gli Operatori della Caritas Diocesana (17 agosto 2025) (Lc 2,34) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250817-omelia-albano.html
+- Santa Messa - Giubileo della Spiritualità Mariana (12 ottobre 2025) (Lc 2,34-35) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20251012-giubileo-spiritualita-mariana.html
+- Santa Messa in occasione della Festa della Beata Vergine Maria di Guadalupe (12 dicembre 2025) (Lc 2,51) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20251212-messa-guadalupe.html
+- Natale del Signore – Santa Messa nella notte (24 dicembre 2025) (Lc 2,13) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20251224-messa-notte-natale.html
+- Presentazione del Signore – Santa Messa - XXX Giornata mondiale della Vita Consacrata (2 febbraio 2026) (Lc 2,22-40) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260202-presentazione-delsignore.html
+- Presentazione del Signore – Santa Messa - XXX Giornata mondiale della Vita Consacrata (2 febbraio 2026) (Lc 2,29-30) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260202-presentazione-delsignore.html
+- Santuario della Madre del Buon Consiglio in Genazzano: Concelebrazione eucaristica (7 settembre 2026) (Lc 2,19) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260907-messa-genazzano.html
+- Lumen gentium (Luc. 2, 34-35) — https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_po.html
+- Lumen gentium (Luc. 2, 19) — https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_po.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Lc 2,10) — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Lc 2,19) — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Udienza Generale del 15 maggio 2013 (Lc 2,19) — https://www.vatican.va/content/francesco/it/audiences/2013/documents/papa-francesco_20130515_udienza-generale.html
+- Udienza Generale del 17 dicembre 2014: La Famiglia - 1. Nazaret (Lc 2,19) — https://www.vatican.va/content/francesco/it/audiences/2014/documents/papa-francesco_20141217_udienza-generale.html
+- Udienza Generale dell'11 febbraio 2015: La Famiglia - 4. I Figli (Lc 2,51) — https://www.vatican.va/content/francesco/it/audiences/2015/documents/papa-francesco_20150211_udienza-generale.html
+- Udienza Generale dell'11 marzo 2015: La Famiglia - 7. I Nonni (II) (Lc 2,27) — https://www.vatican.va/content/francesco/it/audiences/2015/documents/papa-francesco_20150311_udienza-generale.html
+- Udienza Generale del 20 maggio 2015: La Famiglia - 15. Educazione (Lc 2, 51) — https://www.vatican.va/content/francesco/it/audiences/2015/documents/papa-francesco_20150520_udienza-generale.html
+- Udienza Generale del 30 dicembre 2015: Il Natale del Giubileo della Misericordia (Lc 2,21-28) — https://www.vatican.va/content/francesco/it/audiences/2015/documents/papa-francesco_20151230_udienza-generale.html
+- Udienza Generale del 21 dicembre 2016: La Speranza cristiana - 3. Il natale di Gesù, sorgente della speranza (Lc 2,25) — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20161221_udienza-generale.html
+- Udienza Generale del 25 ottobre 2017: La Speranza cristiana - 38. Il paradiso, meta della nostra speranza (Lc 2,29-30) — https://www.vatican.va/content/francesco/it/audiences/2017/documents/papa-francesco_20171025_udienza-generale.html
+- Udienza Generale del 27 dicembre 2017: Natale del Signore Gesù (Lc 2,9) — https://www.vatican.va/content/francesco/it/audiences/2017/documents/papa-francesco_20171227_udienza-generale.html
+- Udienza Generale del 27 dicembre 2017: Natale del Signore Gesù (Lc 2,9-12) — https://www.vatican.va/content/francesco/it/audiences/2017/documents/papa-francesco_20171227_udienza-generale.html
+- Udienza Generale del 18 novembre 2020 - Catechesi sulla preghiera - 15. La Vergine Maria donna orante (Lc 2,19) — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20201118_udienza-generale.html
+- Udienza Generale del 7 aprile 2021: Catechesi sulla preghiera - 28. Pregare in comunione con i santi (Lc 2,29) — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20210407_udienza-generale.html
+- Udienza Generale del 17 novembre 2021: Catechesi su San Giuseppe - 1. San Giuseppe e l’ambiente in cui è vissuto (Lc 2,8-20) — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20211117_udienza-generale.html
+- Udienza Generale del 22 dicembre 2021 - Catechesi: La nascita di Gesù (Lc 2,1-7) — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20211222_udienza-generale.html
+- Udienza Generale del 22 dicembre 2021 - Catechesi: La nascita di Gesù (Lc 2,20) — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20211222_udienza-generale.html
+- Udienza Generale del 12 gennaio 2022 - Catechesi su San Giuseppe: 7. San Giuseppe il falegname (Lc 2,24) — https://www.vatican.va/content/francesco/it/audiences/2022/documents/20220112-udienza-generale.html
+- Udienza Generale del 19 gennaio 2022 - Catechesi su San Giuseppe: 8. San Giuseppe padre nella tenerezza (Lc 2,52) — https://www.vatican.va/content/francesco/it/audiences/2022/documents/20220119-udienza-generale.html
+- Udienza Generale del 30 marzo 2022 - Catechesi sulla Vecchiaia: 5. La fedeltà alla visita di Dio per la generazione che viene (Lc 2,34) — https://www.vatican.va/content/francesco/it/audiences/2022/documents/20220330-udienza-generale.html
+- Udienza Generale del 28 dicembre 2022 - Catechesi. Il Natale con San Francesco di Sales (Lc 2,12) — https://www.vatican.va/content/francesco/it/audiences/2022/documents/20221228-udienza-generale.html
+- Udienza Generale del 4 gennaio 2023 - Catechesi sul Discernimento. 14. L’accompagnamento spirituale (Lc 2,19) — https://www.vatican.va/content/francesco/it/audiences/2023/documents/20230104-udienza-generale.html
+- Udienza Generale del 15 novembre 2023 - Catechesi. La passione per l’evangelizzazione: lo zelo apostolico del credente. 26. L’annuncio è gioia (Lc 2,10) — https://www.vatican.va/content/francesco/it/audiences/2023/documents/20231115-udienza-generale.html
+- Udienza Generale del 23 ottobre 2024 - Ciclo di Catechesi. Lo Spirito e la Sposa. Lo Spirito Santo guida il popolo di Dio incontro a Gesù nostra speranza. 10. “Lo Spirito dono di Dio”. Lo Spirito Santo e il sacramento del matrimonio (Lc 2,48) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20241023-udienza-generale.html
+- Udienza Generale del 18 dicembre 2024 - Ciclo – Giubileo 2025. Gesù Cristo nostra speranza. I. L’infanzia di Gesù. 1. Genealogia di Gesù (Mt 1,1-17). L’ingresso del Figlio di Dio nella storia (Lc 2,32) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20241218-udienza-generale.html
+- Udienza Generale dell'8 gennaio 2025 - Catechesi. I più amati dal Padre. 1 (Lc 2,40) — https://www.vatican.va/content/francesco/it/audiences/2025/documents/20250108-udienza-generale.html
+- Udienza Generale del 22 gennaio 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. I. L’infanzia di Gesù. 2. L’annuncio a Maria. L’ascolto e la disponibilità (cfr Lc 1,26-38) (Lc 2,19) — https://www.vatican.va/content/francesco/it/audiences/2025/documents/20250122-udienza-generale.html
+- Udienza Generale del 5 febbraio 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. I. L’infanzia di Gesù. 4. «E beata colei che ha creduto» (Lc 1,45). La Visitazione e il Magnificat (Luca 2, 26) — https://www.vatican.va/content/francesco/it/audiences/2025/documents/20250205-udienza-generale.html
+- Udienza Generale del 12 febbraio 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. I. L’infanzia di Gesù. 5. «È nato per voi un Salvatore, che è Cristo Signore» (Lc 2,11). La nascita di Gesù e la visita dei pastori (Lc 2,11) — https://www.vatican.va/content/francesco/it/audiences/2025/documents/20250212-udienza-generale.html
+- Udienza Generale del 12 febbraio 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. I. L’infanzia di Gesù. 5. «È nato per voi un Salvatore, che è Cristo Signore» (Lc 2,11). La nascita di Gesù e la visita dei pastori (Lc 2,6-7) — https://www.vatican.va/content/francesco/it/audiences/2025/documents/20250212-udienza-generale.html
+- Catechesi del Santo Padre preparata per l'Udienza Generale del 26 febbraio 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. I. L’infanzia di Gesù. 7. «I miei occhi hanno visto la tua salvezza» (Lc 2,30). La presentazione di Gesù al Tempio (Lc 2,30) — https://www.vatican.va/content/francesco/it/audiences/2025/documents/20250226-udienza-generale.html
+- Catechesi del Santo Padre preparata per l'Udienza Generale del 5 marzo 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. I. L’infanzia di Gesù. 8. «Figlio, perché ci hai fatto questo?» (Lc 2,49). Il ritrovamento di Gesù nel Tempio (Lc 2,49) — https://www.vatican.va/content/francesco/it/audiences/2025/documents/20250305-udienza-generale.html
+- Catechesi del Santo Padre preparata per l'Udienza Generale del 5 marzo 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. I. L’infanzia di Gesù. 8. «Figlio, perché ci hai fatto questo?» (Lc 2,49). Il ritrovamento di Gesù nel Tempio (Lc 2,48) — https://www.vatican.va/content/francesco/it/audiences/2025/documents/20250305-udienza-generale.html
+- Catechesi del Santo Padre preparata per l'Udienza Generale del 5 marzo 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. I. L’infanzia di Gesù. 8. «Figlio, perché ci hai fatto questo?» (Lc 2,49). Il ritrovamento di Gesù nel Tempio (Lc 2,49) — https://www.vatican.va/content/francesco/it/audiences/2025/documents/20250305-udienza-generale.html
+- Veglia Pasquale nella Notte Santa (30 marzo 2013) (Lc 2,19) — https://www.vatican.va/content/francesco/it/homilies/2013/documents/papa-francesco_20130330_veglia-pasquale.html
+- Santa Messa della Notte nella Solennità del Natale del Signore (24 dicembre 2013) (Lc 2,10) — https://www.vatican.va/content/francesco/it/homilies/2013/documents/papa-francesco_20131224_omelia-natale.html
+- Festa della Presentazione del Signore - XVIII Giornata Mondiale della Vita Consacrata (2 febbraio 2014) (Lc 2,22) — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20140202_omelia-vita-consacrata.html
+- Santa Messa all'International Stadium ad Amman (24 maggio 2014) (Lc 2,22) — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20140524_terra-santa-omelia-amman.html
+- Santa Messa nella Solennità della Natività del Signore (24 dicembre 2014) (Lc 2,12) — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20141224_omelia-natale.html
+- Santa Messa in occasione della Giornata per la Vita Consacrata (2 febbraio 2015) (Lc 2,22) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150202_omelia-vita-consacrata.html
+- Santa Messa in occasione della Giornata per la Vita Consacrata (2 febbraio 2015) (Lc 2,28-32) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150202_omelia-vita-consacrata.html
+- Viaggio Apostolico - Paraguay: Santa Messa sul piazzale del Santuario mariano di Caacupé (11 luglio 2015) (Lc 2,7) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150711_paraguay-omelia-caacupe.html
+- Santa Messa per le Famiglie (27 dicembre 2015) (Lc 2,41-52) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20151227_omelia-santa-famiglia.html
+- Santa Messa per le Famiglie (27 dicembre 2015) (Lc 2,51) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20151227_omelia-santa-famiglia.html
+- Santa Messa nella Solennità di Maria SS.ma Madre di Dio (1° gennaio 2016) (Lc 2,19) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160101_omelia-giornata-mondiale-pace.html
+- Giubileo Straordinario della Misericordia: Giubileo della Vita Consacrata e Chiusura dell’Anno della Vita Consacrata (2 febbraio 2016) (Lc 2,22-40) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160202_omelia-vita-consacrata.html
+- Santa Messa del Crisma (24 marzo 2016) (Lc 2,34) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160324_omelia-crisma.html
+- Santa Messa nella Solennità del Natale del Signore (24 dicembre 2016) (Lc 2,12) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20161224_omelia-natale.html
+- Santa Messa nella Solennità del Natale del Signore (24 dicembre 2016) (Lc 2,16) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20161224_omelia-natale.html
+- Solennità di Maria SS.ma Madre di Dio (1° gennaio 2017) (Lc 2,19) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170101_omelia-giornata-mondiale-pace.html
+- Santa Messa in occasione della Giornata per la Vita Consacrata (2 febbraio 2017) (Lc 2,27) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170202_omelia-vita-consacrata.html
+- Santa Messa nella Solennità del Natale del Signore (24 dicembre 2017) (Lc 2,7) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20171224_omelia-natale.html
+- Solennità di Maria SS.ma Madre di Dio (1° gennaio 2018) (Lc 2,19) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180101_omelia-giornata-mondiale-pace.html
+- Solennità di Maria SS.ma Madre di Dio (1° gennaio 2018) (Lc 2,7) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180101_omelia-giornata-mondiale-pace.html
+- Santa Messa nella Solennità del Natale del Signore (24 dicembre 2018) (Lc 2,4) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20181224_omelia-natale.html
+- Santa Messa nella Solennità del Natale del Signore (24 dicembre 2018) (Lc 2,9) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20181224_omelia-natale.html
+- Santa Messa nella Solennità del Natale del Signore (24 dicembre 2018) (Lc 2,9) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20181224_omelia-natale.html
+- Solennità di Maria SS.ma Madre di Dio (1° gennaio 2019) (Lc 2,19) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190101_omelia-giornatamondiale-pace.html
+- Solennità dell'Epifania del Signore (6 gennaio 2019) (Lc 2,2) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190106_omelia-epifania.html
+- Santa Messa in occasione della XXIII Giornata Mondiale della Vita Consacrata (2 febbraio 2019) (Lc 2,25-28) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190202_omelia-vitaconsacrata.html
+- Santa Messa in occasione della XXIII Giornata Mondiale della Vita Consacrata (2 febbraio 2019) (Lc 2,30) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190202_omelia-vitaconsacrata.html
+- Santa Messa nella Solennità del Natale del Signore (24 dicembre 2019) (Lc 2,9) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20191224_omelia-natale.html
+- Solennità di Maria SS.ma Madre di Dio (1° gennaio 2020) (Lc 2,21) — https://www.vatican.va/content/francesco/it/homilies/2020/documents/papa-francesco_20200101_omelia-madredidio-pace.html
+- Santa Messa in occasione della XXIV Giornata Mondiale della Vita Consacrata (1 febbraio 2020) (Lc 2,30) — https://www.vatican.va/content/francesco/it/homilies/2020/documents/papa-francesco_20200201_omelia-vitaconsacrata.html
+- Santa Messa nella Solennità del Natale del Signore (24 dicembre 2020) (Lc 2,11) — https://www.vatican.va/content/francesco/it/homilies/2020/documents/papa-francesco_20201224_omelia-natale.html
+- Viaggio Apostolico in Slovacchia: Santa Messa nella spianata del Santuario Nazionale di Šaštin (15 settembre 2021) (Lc 2,34) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/20210915-omelia-sastin.html
+- Viaggio Apostolico in Slovacchia: Santa Messa nella spianata del Santuario Nazionale di Šaštin (15 settembre 2021) (Lc 2,35) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/20210915-omelia-sastin.html
+- Santa Messa nella Solennità del Natale del Signore (24 dicembre 2021) (Lc 2,8) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/20211224-omelia-natale.html
+- Solennità di Maria SS.ma Madre di Dio (1° gennaio 2021) (Lc 2,19) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/papa-francesco_20210101_omelia-madredidio-pace.html
+- Santa Messa in occasione della XXV Giornata Mondiale della Vita Consacrata (2 febbraio 2021) (Lc 2,25) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/papa-francesco_20210202_omelia-vitaconsacrata.html
+- Santa Messa del Crisma (1 aprile 2021) (Lc 2,34) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/papa-francesco_20210401_omelia-crisma.html
+- Solennità di Maria SS.ma Madre di Dio (1° gennaio 2022) (Lc 2,16) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220101_omelia-madredidio-pace.html
+- Solennità di Maria SS.ma Madre di Dio (1° gennaio 2022) (Lc 2,19) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220101_omelia-madredidio-pace.html
+- Santa Messa nella Solennità del Natale del Signore (24 dicembre 2022) (Lc 2,7) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20221224-omelia-natale.html
+- Viaggio Apostolico nella Repubblica Democratica del Congo: Santa Messa presso l'Aeroporto "Ndolo" (Kinshasa, 1° febbraio 2023) (Lc 2,14) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230201-omelia-repdem-congo.html
+- Santa Messa nella Solennità del Natale del Signore (24 dicembre 2023) (Lc 2,1) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20231224-omelia-natale.html
+- Santa Messa nella Solennità del Natale del Signore (24 dicembre 2023) (Lc 2,14) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20231224-omelia-natale.html
+- Santa Messa in occasione della XXVIII Giornata Mondiale della Vita Consacrata (2 febbraio 2024) (Lc 2,25) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20240202_omelia-vita-consacrata.html
+- Celebrazione penitenziale (1° ottobre 2024) (Lc 2,7) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20241001-omelia-veglia-penitenziale.html
+- Santa Messa con i nuovi Cardinali e il Collegio Cardinalizio (8 dicembre 2024) (Lc 2,7) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20241208-omelia-nuovi-cardinali.html
+- Santa Messa nella Solennità del Natale del Signore (24 dicembre 2024) (Lc 2,16) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20241224-omelia-natale.html
+- Solennità di Maria SS.ma Madre di Dio – Santa Messa (1° gennaio 2025) (Lc 2,16) — https://www.vatican.va/content/francesco/it/homilies/2025/documents/20250101-omelia-madredidio-pace.html
+- Quaresima 2022: «Non stanchiamoci di fare il bene; se infatti non desistiamo a suo tempo mieteremo. Poiché dunque ne abbiamo l’occasione, operiamo il bene verso tutti» (Gal 6,9-10a) (Lc 2,19) — https://www.vatican.va/content/francesco/it/messages/lent/documents/20211111-messaggio-quaresima2022.html

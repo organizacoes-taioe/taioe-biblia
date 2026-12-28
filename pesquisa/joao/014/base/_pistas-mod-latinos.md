@@ -1,0 +1,42 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Sermones de Scripturis, col. 0541 (cc 7334): «Joan. XIV, 8 (nota de Migne)» (v. 8)
+- Augustinus Hipponensis, Contra Secundinum Manichaeum, col. 0583 (cc 7437): «Joan. XIV, 9 (nota de Migne)» (v. 9)
+- Augustinus Hipponensis, Sermones de Scripturis, col. 0958 (cc 7334): «Joan. XIV, 8 (nota de Migne)» (v. 8)
+- Santo Agostinho (354–430): mais 57 lugar(es) que citam ou tratam Jo 14, fora do teto.
+- Ambrosius Mediolanensis, Epistolarum classis I, col. 0927B (cc 21400): «Joan. XIV, 27 (nota de Migne)» (v. 27)
+- Ambrosius Mediolanensis, De Spiritu Sancto, col. 0718C (cc 6967): «Joan. XIV, 16» (v. 16)
+- Ambrosius Mediolanensis, Hexaemeron, col. 0257B (cc 6958): «Joan., XIV, 8 (nota de Migne)» (v. 8)
+- Santo Ambrósio (c. 340–397): mais 53 lugar(es) que citam ou tratam Jo 14, fora do teto.
+- Hieronymus Stridonensis, Adversus Jovinianum, col. 0314A (cc 7149): «Joan. XIV, 23 (nota de Migne)» (v. 23)
+- Hieronymus Stridonensis, Adversus Jovinianum, col. 0324B (cc 7149): «Joan. XIV, 2» (v. 2)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0461D (cc 7170): «Joan. XIV (nota de Migne)» (v. 8)
+- São Jerônimo (c. 347–420), fora do comentário: mais 87 lugar(es) que citam ou tratam Jo 14, fora do teto.
+- Gregorius I, Epistolae, col. 1028A (cc 8064): «Joan. XIV, 23» (v. 23)
+- Gregorius I, Epistolae, col. 1322C (cc 8064): «Joan. XIV, 23» (v. 23)
+- Gregorius I, Commentarii in librum I Regum, col. 0126D (cc 21352): «Joan. XIV, 21» (v. 21)
+- São Gregório Magno (c. 540–604): mais 26 lugar(es) que citam ou tratam Jo 14, fora do teto.
+- Hilarius Pictaviensis, De Trinitate, col. 0203A (cc 6871): «Joan. XIV, 9» (v. 9)
+- Hilarius Pictaviensis, De Trinitate, col. 0247B (cc 6871): «Joan. XIV, 19» (v. 19)
+- Hilarius Pictaviensis, De Trinitate, col. 0323C (cc 6871): «Joan. XIV, 28» (v. 28)
+- Santo Hilário de Poitiers (c. 310–367): mais 57 lugar(es) que citam ou tratam Jo 14, fora do teto.
+- Leo I, Epistolae, col. 1181C (cc 7630): «Joan. XIV, 28» (v. 28)
+- Leo I, Sermones, col. 0200B (cc 7631): «Joan. XIV, 28» (v. 28)
+- Leo I, Sermones, col. 0217B (cc 7631): «Joan. XIV, 28» (v. 28)
+- São Leão Magno (m. 461): mais 9 lugar(es) que citam ou tratam Jo 14, fora do teto.
+- Cyprianus Carthaginensis, Epistolae de baptismate haereticorum, col. 1119C (cc 96): «Joan. XIV, 6» (v. 6)
+- Cyprianus Carthaginensis, De mortalitate, col. 0586B (cc 123): «Joan. XIV, 23» (v. 23)
+- Cyprianus Carthaginensis, Epistolae de baptismate haereticorum, col. 1135A (cc 96): «Joan. XIV, 6» (v. 6)
+- São Cipriano de Cartago (m. 258): mais 3 lugar(es) que citam ou tratam Jo 14, fora do teto.
+- Tertullianus, Adversus Praxeam, col. 0172B (cc 64): «Joan. XIV, 28» (v. 28)
+- Tertullianus, Adversus Praxeam, col. 0164A (cc 64): «Joan. XIV, 28» (v. 28)
+- Tertullianus, Adversus Praxeam, col. 0186B (cc 64): «Joan. XIV, 6» (v. 6)
+- Tertuliano (c. 160–c. 225): mais 2 lugar(es) que citam ou tratam Jo 14, fora do teto.
+- Bernardus Claraevallensis, De adventu Domini, col. 0045A (cc 11210): «Joan. XIV, 23» (v. 23)
+- Bernardus Claraevallensis, In ascensione Domini, col. 0309B (cc 11224): «Joan. XIV, 2 (nota de Migne)» (v. 2)
+- Bernardus Claraevallensis, De corpore Domini, col. 1149B (cc 11195): «Joan. 14, 6 (nota de Migne)» (v. 6)
+- São Bernardo de Claraval (1090–1153): mais 31 lugar(es) que citam ou tratam Jo 14, fora do teto.
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0984C (cc 21404): «Joan. XIV, 6 (nota de Migne)» (v. 6)
+- Fulgentius Ruspensis, Epistolae, col. 0401B (cc 7809): «Joan. XIV, 7 (nota de Migne)» (v. 7)
+- Fulgentius Ruspensis, Libri ad Monimum, col. 0201A (cc 7811): «Joan. XIV, 15» (v. 15)
+- Outros Padres latinos (vários): mais 144 lugar(es) que citam ou tratam Jo 14, fora do teto.

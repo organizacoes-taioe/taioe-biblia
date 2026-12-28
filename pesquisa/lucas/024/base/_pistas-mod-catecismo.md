@@ -1,0 +1,36 @@
+# Pistas (mod-catecismo)
+
+- Catecismo n.º 108 cita Lc 24, 47-48 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 131 cita Lc 24, 48-49. — https://www.vatican.va/archive/cathechism_po/index_new/p2s2cap1_1210-1419_po.html
+- Catecismo n.º 154 cita Lc 24, 13-35. — https://www.vatican.va/archive/cathechism_po/index_new/p2s2cap1_1210-1419_po.html
+- Catecismo n.º 179 cita Lc 24, 13-35. — https://www.vatican.va/archive/cathechism_po/index_new/p2s2cap1_1210-1419_po.html
+- Catecismo n.º 307 cita Lc 24, 34 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 336 cita Lc 24, 27 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 450 cita Lc 24, 25-27. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 451 cita Lc 24, 44-45. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 519 cita Lc 24, 5-6. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 545 cita Lc 24, 3. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 546 cita Lc 24, 12. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 550 cita Lc 24, 1. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 553 cita Lc 24, 9-10. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 555 cita Lc 24, 26 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 561 cita Lc 24,38. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 562 cita Lc 24, 37. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 564 cita Lc 24, 39 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 565 cita Lc 24, 30.41-43 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 566 cita Lc 24, 39. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 567 cita Lc 24, 40 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 568 cita Lc 24, 15.36 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 572 cita Lc 24, 26 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 578 cita Lc 24, 26-27. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 579 cita Lc 24, 6-7. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 593 cita Lc 24, 51. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 627 cita Lc 24, 46 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 640 cita Lc 24, 5-6 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 641 cita Lc 24, 34.36 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 643 cita Lc 24, 17 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 644 cita Lc 24, 41 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 981 cita Lc 24, 47 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 999 cita Lc 24, 39 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 1122 cita Lc 24, 47 — https://www.vatican.va/archive/cathechism_po/index_new/p2s1cap1_1076-1134_po.html
+- Catecismo cita Lc 24, 27.44. — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p4s1cap1_2566-2649_po.html

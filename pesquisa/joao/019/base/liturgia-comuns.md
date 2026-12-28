@@ -1,0 +1,27 @@
+# Liturgia: João 19 nos comuns, santos, defuntos e rituais
+- Autor: Liturgia da Igreja
+- Obra: Lecionário (comuns, defuntos, santoral, rituais, votivas)
+- Passagem: Jo 19; 15 indicação(ões)
+- Edição: tabelas de Felix Just, S.J.
+- Fonte: https://catholic-resources.org/Lectionary/ (tabelas 2002USL)
+- Cobre: indicações de uso
+- Oriental: não
+- Língua: en
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/joao-mod-igreja.py
+- Uso: só base litúrgica
+
+- **1998USL-Solemnities**: 6/4/27 | 171 | Sacred Heart - B | Hos 11:1, 3-4, 8c-9 | Isa 12:2-3, 4bcd, 5-6 | Eph 3:8-12, 14-19 | Matt 11:29ab or 1 John 4:10b | John 19:31-37
+- **2002USL-Masses-Baptism**: LM #756; OBC ##186-188: 1) Exod 17:3-7 2) Ezek 36:24-28 3) Ezek 47:1-9, 12 | LM #757; OBC ##189-194: 1) Rom 6:3-5 2) Rom 8:28-32 3) 1 Cor 12:12-13 4) Gal 3:26-28 5) Eph 4:1-6 6) 1 Pet 2:4-5, 9-10 | LM #758; OBC ##195-197: 1) Ps 23:1b-3a, 3b-4, 5, 6 2
+- **2002USL-Masses-Commons**: 707-712: Common of the Blessed Virgin Mary | 707: Reading I from the OT 1) Gen 3:9-15, 20 2) Gen 12:1-7 3) 2 Sam 7:1-5, 8b-11, 16 4) 1 Chron 15:3-4, 15-16; 16:1-2 5) Prov 8:22-31 6) Sir 24:1, 3-4, 8-12, 19-21 7) Isa 7:10-14; 8:10c 8) Isa 9:1-6 9) Isa
+- **2002USL-Masses-Dead**: 1011: Reading I from the OT 1) 2 Macc 12:43-46 2) Job 19:1, 23-27a 3) Wis 3:1-9 or 3:1-6, 9 4) Wis 4:7-15* 5) Isa 25:6a, 7-9 6) Lam 3:17-26 7) Dan 12:1-3 1012: Reading I from the NT during the Season of Easter 1) Acts 10:34-43 or 10:34-36, 42-43 2) R
+- **2002USL-Masses-Dead**: 1017: Reading I from the OT 1) Isa 25:6a, 7-9 2) Lam 3:22-26 1018: Reading I from the NT during the Season of Easter 1) Rev 7:9-10, 15-17 2) Rev 21:1a, 3-5a | 1019: Responsorial Psalm 1) Ps 23:1-3, 4, 5, 6 ( Vigils ) 2) Ps 25:4-5ab, 6+7bc, 20-21 3) P
+- **2002USL-Masses-Dead**: 1023: Reading I from the OT 1) Isa 25:6a, 7-8b 2) Lam 3:22-26 | 1024: Responsorial Psalm Ps 25:4-5ab, 6+7bc, 17+20 | x | 1025: Alleluia Verse 1) 2 Cor 1:3b-4a 2) Rev 1:5a, 6b | 1026: Gospel 1) Matt 11:25-30 2) Mark 15:33-46 3) John 19:25-30
+- **2002USL-Masses-Rituals**: 756-760: 2. Conferral of Infant Baptism [See also the webpage on Baptism of Children ] | 756: 1) Exod 17:3-7 2) Ezek 36:24-28 3) Ezek 47:1-9, 12 | 757: 1) Rom 6:3-5 2) Rom 8:28-32 3) 1 Cor 12:12-13 4) Gal 3:26-28 5) Eph 4:1-6 6) 1 Pet 2:4-5, 9-10 | 7
+- **2002USL-Masses-Votives**: 969-975: The Mystery of the Holy Cross | 969: Reading I from the OT 1) Exod 12:1-8, 11-14 2) Wis 2:1a, 12-22 3) Isa 50:4-9a 4) Isa 52:13—53:12 5) Zech 12:10-11; 13:6-7 970: Reading I from the NT during Easter 1) Acts 10:34-43 2) Acts 13:26-33 3) Rev 
+- **2002USL-Masses-Votives**: 976-981: The Most Holy Eucharist | 976: Reading I from the OT 1) Gen 14:18-20 2) Exod 12:21-27 3) Exod 16:2-4, 12-15 4) Exod 24:3-8 5) Deut 8:2-3, 14b-16a 6) 1 Kgs 19:4-8 7) Prov 9:1-6 977: Reading I from the NT during Easter 1) Acts 2:42-47 2) Acts 
+- **2002USL-Masses-Votives**: 989-994: The Most Precious Blood of our Lord Jesus Christ | 989: Reading I from the OT 1) Exod 12:21-27 2) Exod 24:3-8 990: Reading I from the NT during Easter 1) Rev 1:5-8 2) Rev 7:9-14 | 991: 1) Ps 40:2+4ab, 7-8a, 8b-9, 10 2) Ps 116:12-13, 15+16bc,
+- **2002USL-Masses-Votives**: 995-1000: The Most Sacred Heart of Jesus | 995: Reading I from the OT 1) Exod 34:4b-6, 8-9 2) Deut 7:6-11 3) Deut 10:12-22 4) Isa 49:13-15 5) Jer 31:1-4 6) Ezek 34:11-16 7) Hos 11:1, 3-4, 8c-9 996: Reading I from the NT during Easter 1) Rev 3:14b, 20
+- **2002USL-Masses-Votives**: I. The Blessed Virgin Mary, Mother of the Church | 1) Gen 3:9-15, 20 2) Acts 1:12-14 | Jdt 13:18bcde, 19 | x | [ non-biblical ] | John 19:25-27
+- **2002USL-Masses-Votives**: *III. Our Lady, Queen of Apostles | Acts 1:12-14 | Luke 1:46-47, 48-49, 50-51, 52-53, 54-55 | x | Luke 11:28 | 1) Matt 12:46-50 2) John 19:25-27
+- **2002USL-Sanctoral**: 572A | Mon. after Pentecost | Blessed Virgin Mary, Mother of the Church | Mem. | PROPER | Gen 3:9-15, 20 or Acts 1:12-14 | Ps 87:1-2, 3+5, 6-7 | x | (non-biblical verse) | John 19:25-34
+- **2002USL-Sanctoral**: 639 | Sept. 15 | Our Lady of Sorrows | Mem. | PROPER Sequence & Gospel | Heb 5:7-9 | Ps 31:2-3b, 3cd-4, 5-6, 15-16, 20 | [opt. Sequence : Stabat Mater ] | (non-biblical verse) | John 19:25-27 or Luke 2:33-35

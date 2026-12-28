@@ -1,0 +1,22 @@
+# Pistas (mod-santos)
+
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 2: «Joan., iv, 23» — https://archive.org/details/oeuvresdesaintfr02fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 10: «Joan., IV, 7» — https://archive.org/details/oeuvresdesaintfr10fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 11: «Joan., iv, 35» — https://archive.org/details/oeuvresdesaintfr11fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 12: «Joan., iv, 15» — https://archive.org/details/oeuvresdesaintfr12fran
+- São Francisco de Sales (1567–1622): mais 15 trecho(s) sobre Jo 4 fora do teto.
+- São João da Cruz (1542–1591), Obras completas (ES): «Jn. 4, 24» — https://documentacatholicaomnia.eu/03d/ (São João da Cruz, ES)
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 1: «Joan., iv, 14» — https://archive.org/details/uvresoratoiresd01boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 5: «Joan., iv, 14» — https://archive.org/details/uvresoratoiresd05boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 7: «Jean, IV» — https://archive.org/details/uvresoratoiresd07boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 7: «Jean, IV» — https://archive.org/details/uvresoratoiresd07boss
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Joan. iv» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Joan. iv» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Joan. iv» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Joan. iv» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621): mais 1 trecho(s) sobre Jo 4 fora do teto.
+- São John Henry Newman (1801–1890), parochial volume2 sermon19: «John iv. 14» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), parochial volume4 sermon12: «John iv. 21» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), parochial volume6 sermon23: «John iv. 48» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), sub10: «John iv. 14» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890): mais 3 trecho(s) sobre Jo 4 fora do teto.

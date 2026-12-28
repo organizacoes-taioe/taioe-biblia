@@ -1,0 +1,47 @@
+# Pistas (mod-papas)
+
+- Lumen gentium (Marc. 3, 7), só cita — cache/eclesiastico/modernos/papas/lumen.html
+- Pastores Dabo Vobis (25 de março de 1992) (Mc 3, 14-15 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_25031992_pastores-dabo-vobis.html
+- Pastores Dabo Vobis (25 de março de 1992) (Mc 3, 13-15), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_25031992_pastores-dabo-vobis.html
+- Pastores Dabo Vobis (25 de março de 1992) (Mc 3, 20-21), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_25031992_pastores-dabo-vobis.html
+- Reconciliatio et Paenitentia (2 de dezembro de 1984) (Mc 3, 33 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html
+- 4 novembre 1987 (Mc 3, 14-15), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871104.html
+- 24 agosto 1988 (Mc 3, 35), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880824.html
+- Redemptoris Mater (25 de março de 1987) (Mc 3, 21-35), só cita — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Mc 3,14), só cita — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Lumen gentium (Mc 3,13-19), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Lumen gentium (Mc 3,35), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Udienza Generale del 17 novembre 2021: Catechesi su San Giuseppe - 1. San Giuseppe e l’ambiente in cui è vissuto (Mc 3,22), só cita — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20211117_udienza-generale.html
+- Pastores Dabo Vobis (25 de março de 1992) (Mc 3, 13-15 [nota]) — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_25031992_pastores-dabo-vobis.html
+- Pastores Dabo Vobis (25 de março de 1992) (Mc 3, 13) — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_25031992_pastores-dabo-vobis.html
+- Pastores Dabo Vobis (25 de março de 1992) (Mc 3, 1) — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_25031992_pastores-dabo-vobis.html
+- Pastores Dabo Vobis (25 de março de 1992) (Mc 3, 14) — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_25031992_pastores-dabo-vobis.html
+- Pastores Dabo Vobis (25 de março de 1992) (Mc 3, 13-14) — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_25031992_pastores-dabo-vobis.html
+- 11 novembre 1987 (Mc 3, 1-2) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871111.html
+- 25 novembre 1987 (Mc 3, 14-15) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871125.html
+- 3 febbraio 1988 (Mc 3, 5) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880203.html
+- 20 aprile 1988 (Mc 3, 7-8) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880420.html
+- 22 giugno 1988 (Mc 3, 14) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880622.html
+- 22 giugno 1988 (Mc 3, 14-15) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880622.html
+- 28 settembre 1988 (Mc 3, 6) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880928.html
+- 25 luglio 1990 (Mc 3, 29) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900725.html
+- 19 settembre 1990 (Mc 3, 29) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900919.html
+- Reconciliatio et Paenitentia (2 de dezembro de 1984) (Mc 3, 28-30 [nota]) — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html
+- Marialis Cultus (2 de fevereiro de 1974) (Mc 3,31-35) — http://www.vatican.va/content/paul-vi/pt/apost_exhortations/documents/hf_p-vi_exh_19740202_marialis-cultus.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Mc 3, 14) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Lumen gentium (Mc 3,13-19) — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Mc 3,35) — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Mc. 3, 13-19) — cache/eclesiastico/modernos/papas/lumen.html
+- Lumen gentium (Mc. 3,35) — cache/eclesiastico/modernos/papas/lumen.html
+- Udienza Generale del 27 settembre 2006: Tommaso (Mc 3, 18) — http://www.vatican.va/content/benedict-xvi/it/audiences/2006/documents/hf_ben-xvi_aud_20060927.html
+- Udienza Generale del 8 ottobre 2008: San Paolo (7). La relazione con il Gesù storico (Mc 3,35) — http://www.vatican.va/content/benedict-xvi/it/audiences/2008/documents/hf_ben-xvi_aud_20081008.html
+- Udienza Generale del 16 ottobre 2013 (Mc 3,13-19) — https://www.vatican.va/content/francesco/it/audiences/2013/documents/papa-francesco_20131016_udienza-generale.html
+- Udienza Generale del 10 giugno 2015: La Famiglia - 18. Famiglia e malattia (Mc 3,1-6) — https://www.vatican.va/content/francesco/it/audiences/2015/documents/papa-francesco_20150610_udienza-generale.html
+- Udienza Generale del 2 settembre 2015: La Famiglia - 25. Evangelizzazione (Mc 3,34-35) — https://www.vatican.va/content/francesco/it/audiences/2015/documents/papa-francesco_20150902_udienza-generale.html
+- Udienza Generale del 27 febbraio 2019 - Catechesi sul “Padre nostro”: 8. Sia santificato il tuo nome (Mc 3,23-27) — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190227_udienza-generale.html
+- Udienza Generale del 15 febbraio 2023 - Catechesi. 4. Il primo apostolato (Mc 3,14) — https://www.vatican.va/content/francesco/it/audiences/2023/documents/20230215-udienza-generale.html
+- Udienza Generale del 15 marzo 2023 - Catechesi. La passione per l’evangelizzazione: lo zelo apostolico del credente. 7. Il Concilio Vaticano II. 2. Essere apostoli in una Chiesa apostolica (Mc 3,13) — https://www.vatican.va/content/francesco/it/audiences/2023/documents/20230315-udienza-generale.html
+- Udienza Generale del 31 gennaio 2024 - Catechesi. I vizi e le virtù. 6. L'ira (Mc 3,5) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20240131-udienza-generale.html
+- Udienza Generale del 29 maggio 2024 - Ciclo di Catechesi. Lo Spirito e la Sposa. Lo Spirito Santo guida il popolo di Dio incontro a Gesù nostra speranza. 1. Lo Spirito di Dio aleggiava sulle acque (Mc 3,24) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20240529-udienza-generale.html
+- Santa Messa con i Vescovi della XXVIII GMG e con i Sacerdoti, i Religiosi e i Seminaristi nella Cattedrale di San Sebastiano - Rio de Janeiro (27 luglio 2013) (Mc 3,14) — https://www.vatican.va/content/francesco/it/homilies/2013/documents/papa-francesco_20130727_gmg-omelia-rio-clero.html
+- Santa Messa del Crisma (28 marzo 2024) (Mc 3,5) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20240328-omelia-crisma.html

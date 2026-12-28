@@ -1,0 +1,34 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Sermones de Scripturis, col. 0292 (cc 7334): «Joan. XXI, 17» (v. 17)
+- Augustinus Hipponensis, Sermones de Scripturis, col. 0592 (cc 7334): «Joan. XXI, 25 (nota de Migne)» (v. 25)
+- Augustinus Hipponensis, Epistolae, col. 0975 (cc 7300): «Joan. XXI, 12» (v. 12)
+- Santo Agostinho (354–430): mais 13 lugar(es) que citam ou tratam Jo 21, fora do teto.
+- Ambrosius Mediolanensis, Apologia Prophetae David, col. 0871A (cc 6945): «Joan. XXI, 15» (v. 15)
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1487B (cc 6966): «Joan. XXI» (v. 22)
+- Ambrosius Mediolanensis, Commentarius in Cantica canticorum, col. 1956A (cc 6963): «Joan. XXI, 22» (v. 22)
+- Santo Ambrósio (c. 340–397): mais 13 lugar(es) que citam ou tratam Jo 21, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Joelem, col. 0977A (cc 7177): «Joan. XXI (nota de Migne)» (v. 25)
+- Hieronymus Stridonensis, Contra Joannem Hierosolymitanum, col. 0388A (cc 7152): «Joan XXI, 12» (v. 12)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0148A (cc 7170): «Joan. XXI (nota de Migne)» (v. 15)
+- São Jerônimo (c. 347–420), fora do comentário: mais 5 lugar(es) que citam ou tratam Jo 21, fora do teto.
+- Gregorius I, Homiliae in Ezechielem, col. 0799B (cc 21412): «Joan. XXI, 20» (v. 20)
+- Gregorius I, Epistolae, col. 0854B (cc 8064): «Joan. XXI, 17 (nota de Migne)» (v. 17)
+- Gregorius I, Commentarii in librum I Regum, col. 0382D (cc 21352): «Joan. XXI, 20 (nota de Migne)» (v. 20)
+- São Gregório Magno (c. 540–604): mais 2 lugar(es) que citam ou tratam Jo 21, fora do teto.
+- Hilarius Pictaviensis, De Trinitate, col. 0187B (cc 6871): «Joan. XXI, 17 (nota de Migne)» (v. 17)
+- Hilarius Pictaviensis, De Trinitate, col. 0125A (cc 6871): «Joan. XXI, 7» (v. 7)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0489C (cc 21450): «Joan. XXI, 15 (nota de Migne)» (v. 15)
+- Leo I, Sermones, col. 0152A (cc 7631): «Joan. XXI, 17» (v. 17)
+- Leo I, Epistolae, col. 0696A (cc 7630): «Joan. XXI, 17» (v. 17)
+- Leo I, Sermones, col. 0357A (cc 7631): «Joan. XXI, 17» (v. 17)
+- São Leão Magno (m. 461): mais 3 lugar(es) que citam ou tratam Jo 21, fora do teto.
+- Cyprianus Carthaginensis, De unitate ecclesiae, col. 0498B (cc 127): «Joan. XXI, 15 (nota de Migne)» (v. 15)
+- Bernardus Claraevallensis, De conversione, col. 0852D (cc 11194): «Joan XXI, 17 (nota de Migne)» (v. 17)
+- Bernardus Claraevallensis, Epistolae, col. 0370B (cc 21392): «Joan. XXI, 15 (nota de Migne)» (v. 15)
+- Bernardus Claraevallensis, De consideratione, col. 0751C (cc 21366): «Joan. XXI, 15» (v. 15)
+- São Bernardo de Claraval (1090–1153): mais 8 lugar(es) que citam ou tratam Jo 21, fora do teto.
+- Fulgentius Ruspensis, Libri ad Trasimundum, col. 0288D (cc 7812): «Joan. XXI, 15» (v. 15)
+- Gaudentius Brixiensis, Sermones, col. 0866A (cc 7088): «Joan. XXI (nota de Migne)» (v. 25)
+- Gaudentius Brixiensis, Sermones, col. 0921A (cc 7088): «Joan. XXI (nota de Migne)» (v. 25)
+- Outros Padres latinos (vários): mais 12 lugar(es) que citam ou tratam Jo 21, fora do teto.

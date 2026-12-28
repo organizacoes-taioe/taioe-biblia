@@ -1,0 +1,32 @@
+# Liturgia: João 6 nos comuns, santos, defuntos e rituais
+- Autor: Liturgia da Igreja
+- Obra: Lecionário (comuns, defuntos, santoral, rituais, votivas)
+- Passagem: Jo 6; 20 indicação(ões)
+- Edição: tabelas de Felix Just, S.J.
+- Fonte: https://catholic-resources.org/Lectionary/ (tabelas 2002USL)
+- Cobre: indicações de uso
+- Oriental: não
+- Língua: en
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/joao-mod-igreja.py
+- Uso: só base litúrgica
+
+- **1998USL-Solemnities**: 6/7/26 | 167 | Sunday after Trinity Sunday : Solemnity of the Most Holy Body and Blood of Christ ( formerly called “Corpus Christi” ) - A | Deut 8:2-3, 14b-16a | Ps 147:12-13, 14-15, 19-20 | 1 Cor 10:16-17 | Sequence : Lauda Sion Alleluia: John 6:51 
+- **1998USL-Solemnities**: 5/30/27 | 168 | Body & Blood / Corpus Christi - B | Exod 24:3-8 | Ps 116:12-13, 15-16, 17-18 | Heb 9:11-15 | John 6:51 | Mark 14:12-16, 22-26
+- **1998USL-Solemnities**: 6/18/28 | 169 | Body & Blood / Corpus Christi - C | Gen 14:18-20 | Ps 110:1, 2, 3, 4 | 1 Cor 11:23-26 | John 6:51 | Luke 9:11b-17
+- **1998USL-Solemnities**: 668 | Nov 2: The Commemoration of All the Faithful Departed (All Souls) - [ new on the list of feasts with special readings; previously any readings for Masses for the Dead were recommended ] | S | Wis 3:1-9 or Wis 4:7-15* or Isa 25:6-9 | Ps 23:1-3a,
+- **2002USL-Masses-Baptism**: LM #756; OBC ##186-188: 1) Exod 17:3-7 2) Ezek 36:24-28 3) Ezek 47:1-9, 12 | LM #757; OBC ##189-194: 1) Rom 6:3-5 2) Rom 8:28-32 3) 1 Cor 12:12-13 4) Gal 3:26-28 5) Eph 4:1-6 6) 1 Pet 2:4-5, 9-10 | LM #758; OBC ##195-197: 1) Ps 23:1b-3a, 3b-4, 5, 6 2
+- **2002USL-Masses-Commons**: 725-730: Common of Doctors of the Church | 725: Reading I from the OT 1) 1 Kgs 3:11-14 2) Wis 7:7-10, 15-16 3) Sir 15:1-6 4) Sir 39:6-10 726: Reading I from the NT during Easter 1) Acts 2:14a, 22-24, 32-36 2) Acts 13:26-33 | 727: 1) Ps 19:8, 9, 10, 1
+- **2002USL-Masses-Dead**: 1011: Reading I from the OT 1) 2 Macc 12:43-46 2) Job 19:1, 23-27a 3) Wis 3:1-9 or 3:1-6, 9 4) Wis 4:7-15* 5) Isa 25:6a, 7-9 6) Lam 3:17-26 7) Dan 12:1-3 1012: Reading I from the NT during the Season of Easter 1) Acts 10:34-43 or 10:34-36, 42-43 2) R
+- **2002USL-Masses-Dead**: 1017: Reading I from the OT 1) Isa 25:6a, 7-9 2) Lam 3:22-26 1018: Reading I from the NT during the Season of Easter 1) Rev 7:9-10, 15-17 2) Rev 21:1a, 3-5a | 1019: Responsorial Psalm 1) Ps 23:1-3, 4, 5, 6 ( Vigils ) 2) Ps 25:4-5ab, 6+7bc, 20-21 3) P
+- **2002USL-Masses-Rituals**: 756-760: 2. Conferral of Infant Baptism [See also the webpage on Baptism of Children ] | 756: 1) Exod 17:3-7 2) Ezek 36:24-28 3) Ezek 47:1-9, 12 | 757: 1) Rom 6:3-5 2) Rom 8:28-32 3) 1 Cor 12:12-13 4) Gal 3:26-28 5) Eph 4:1-6 6) 1 Pet 2:4-5, 9-10 | 7
+- **2002USL-Masses-Rituals**: 780-784: IV. For the Conferral of Ministries: 1. Institution of Readers | 780: 1) Deut 6:3-9 2) Deut 30:10-14 3) Neh 8:2-4a, 5-6, 8-10 4) Isa 55:10-11 | 781: 1) 1 Cor 2:1-5 2) 2 Tim 3:14-17 3) 2 Tim 4:1-5 4) Heb 4:12-13 5) 1 John 1:1-4 | 782: 1) Ps 1
+- **2002USL-Masses-Rituals**: 785-789: 2. Institution of Acolytes | 785: 1) Gen 14:18-20 2) Exod 16:2-4, 12-15 3) Exod 24:3-8 4) Deut 8:2-3, 14b-16a 5) 1 Kgs 19:4-8 6) Prov 9:1-6 | 786: 1) Acts 2:42-47 2) Acts 10:34a, 37-43 3) 1 Cor 10:16-17 4) 1 Cor 11:23-26 5) Heb 9:11-15 | 787
+- **2002USL-Masses-Rituals**: 790-795: V. For the Pastoral Care of the Sick and the Dying: 1. Anointing of the Sick | 790: 1) 1 Kgs 19:1-8 2) Job 3:1-3 3) Job 7:1-4, 6-11 4) Job 7:12-21 5) Job 19:23-27a 6) Wis 9:9-11, 13-18 7) Isa 35:1-10 8) Isa 52:13—53:12 9) Isa 61:1-3a | 791: 
+- **2002USL-Masses-Rituals**: 796-800: 2. Viaticum | 796: 1) 1 Kgs 19:4-8 2) Job 19:23-27a | 797: 1) 1 Cor 10:16-17 2) 1 Cor 11:23-26 3) Rev 3:14b, 20-22 4) Rev 22:17, 20-21 | 798: 1) Ps 23:1-3, 4, 5, 6 2) Ps 34:2-3, 4-5, 6-7, 10-11 3) Ps 42:2, 3, 5cde; 43:3, 4, 5 4) Ps 116:12-13
+- **2002USL-Masses-Rituals**: 823-826: 3. Blessing of a Chalice and Paten | x | 823: 1) 1 Cor 10:14-22a 2) 1 Cor 11:23-26 | 824: 1) Ps 16:5+8, 9-10, 11 2) Ps 23:1-3a, 3b-4, 5, 6 | 825: 1) John 6:56 2) John 6:57 | 826: 1) Matt 20:20-28 2) Mark 14:12-16, 22-26
+- **2002USL-Masses-Various**: NEW: 947A-E: 26A. For Giving Thanks to God for the Gift of Human Life | 947A: 1) Gen 1:1—2:2 2) 2 Macc 7:1, 20-31 3) Isa 49:1-6 | 947B: 1) Rom 11:33-36 2) Eph 1:3-14 3) Eph 3:14-21 4) Col 1:12-20 5) 1 John 3:11-21 | 947C: 1) Ps 8:4-5, 6-7, 8-9 2) Ps 
+- **2002USL-Masses-Votives**: 976-981: The Most Holy Eucharist | 976: Reading I from the OT 1) Gen 14:18-20 2) Exod 12:21-27 3) Exod 16:2-4, 12-15 4) Exod 24:3-8 5) Deut 8:2-3, 14b-16a 6) 1 Kgs 19:4-8 7) Prov 9:1-6 977: Reading I from the NT during Easter 1) Acts 2:42-47 2) Acts 
+- **2002USL-Sanctoral**: 536B | Feb. 27 | St. Gregory of Narek, abbot and doctor of the Church | . | Common of Doctors of the Church, or Common of Holy Men and Women: For Religious | Wis 7:7-10, 15-16 (#725.2) | Ps 37:3-4, 5-6, 30-31 (#727.2) | x | John 6:63c, 68c (#729.3) |
+- **2002USL-Sanctoral**: 552 | April 21 +April 22 - SJ | St. Anselm, bishop and doctor of the Church | . | Common of Pastors, or Common of Doctors of the Church | Eph 3:14-19 (#740.7) | Ps 34:2-3, 4-5, 6-7, 8-9, 10-11 (#739.5) | x | John 6:63c, 68c (#729.3) | Matt 7:21-29 (#
+- **2002USL-Sanctoral**: 567 | May 25 | St. Bede the Venerable, priest and doctor of the Church | . | Common of Pastors, or Common of Doctors of the Church | 1 Cor 2:10b-16 (#728.3) | Ps 119:9, 10, 11, 12, 13, 14 (#727.3) | x | John 6:63c, 68c (#729.3) | Matt 7:21-29 (#730.2
+- **2002USL-Sanctoral**: 641 | Sept. 17 | St. Robert Bellarmine, bishop and doctor of the Church | . | Common of Pastors, or Common of Doctors of the Church | Wis 7:7-10, 15-16 (#725.2) | Ps 19:8, 9, 10, 11 (#727.1) | x | John 6:63c, 68c (#729.3) | Matt 7:21-29 (#730.2)

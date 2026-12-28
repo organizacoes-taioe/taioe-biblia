@@ -1,0 +1,37 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Sermones de Scripturis, col. 0596 (cc 7334): «Joan. IV, 7 (nota de Migne)» (v. 7)
+- Augustinus Hipponensis, De diversis quaestionibus, col. 0059 (cc 7400): «Joan. IV, 5» (v. 5)
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0785 (cc 7329): «Joan. IV, 35» (v. 35)
+- Santo Agostinho (354–430): mais 16 lugar(es) que citam ou tratam Jo 4, fora do teto.
+- Ambrosius Mediolanensis, De Spiritu Sancto, col. 0740D (cc 6967): «Joan. IV, 14» (v. 14)
+- Ambrosius Mediolanensis, De Noe et Arca, col. 0404C (cc 21361): «Joan. IV, 34» (v. 34)
+- Ambrosius Mediolanensis, De fide, col. 0659C (cc 21369): «Joan. IV, 22» (v. 22)
+- Santo Ambrósio (c. 340–397): mais 17 lugar(es) que citam ou tratam Jo 4, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0528D (cc 7170): «Joan. IV, 10» (v. 10)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0675C (cc 7170): «Joan. IV, 21» (v. 21)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0466B (cc 21347): «Joan. IV, 34 (nota de Migne)» (v. 34)
+- São Jerônimo (c. 347–420), fora do comentário: mais 20 lugar(es) que citam ou tratam Jo 4, fora do teto.
+- Gregorius I, Expositio super Cantica canticorum, col. 0513D (cc 8105): «Joan. IV, 13» (v. 13)
+- Gregorius I, Expositio in psalmos poenitentiales, col. 0612A (cc 8104): «Joan. IV, 34 (nota de Migne)» (v. 34)
+- Gregorius I, Moralia II, col. 0568B (cc 8054): «Joan. IV, 34 (nota de Migne)» (v. 34)
+- São Gregório Magno (c. 540–604): mais 4 lugar(es) que citam ou tratam Jo 4, fora do teto.
+- Hilarius Pictaviensis, De Trinitate, col. 0438C (cc 6871): «Joan. IV, 24» (v. 24)
+- Hilarius Pictaviensis, De Trinitate, col. 0317D (cc 6871): «Joan. IV, 35» (v. 35)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0319A (cc 21450): «Joan. IV, 35» (v. 35)
+- Santo Hilário de Poitiers (c. 310–367): mais 6 lugar(es) que citam ou tratam Jo 4, fora do teto.
+- Leo I, Epistolae, col. 0767C (cc 7630): «Joan. IV» (v. 11)
+- Cyprianus Carthaginensis, Epistolae 2, col. 0380A (cc 130): «Joan. IV, 13 (nota de Migne)» (v. 13)
+- Cyprianus Carthaginensis, De oratione dominica, col. 0521A (cc 125): «Joan. IV, 23» (v. 23)
+- Tertullianus, Adversus Marcionem, col. 0446D (cc 63): «Joan. IV (nota de Migne)» (v. 20)
+- Tertullianus, De oratione, col. 1194B (cc 47): «Joan., IV, 23» (v. 23)
+- Tertullianus, De fuga in persecutione, col. 0119A (cc 70): «Joan. IV, 18 (nota de Migne)» (v. 18)
+- Tertuliano (c. 160–c. 225): mais 2 lugar(es) que citam ou tratam Jo 4, fora do teto.
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 1161D (cc 11258): «Joan. IV, 35 (nota de Migne)» (v. 35)
+- Bernardus Claraevallensis, Epistolae, col. 0577D (cc 21392): «Joan. IV, 11» (v. 11)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0917D (cc 11258): «Joan. IV, 24 (nota de Migne)» (v. 24)
+- São Bernardo de Claraval (1090–1153): mais 16 lugar(es) que citam ou tratam Jo 4, fora do teto.
+- Beda, De templo Salomonis, col. 0748A (cc 8464): «Joan. IV» (v. 36)
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0731D (cc 21404): «Joan. IV, 13» (v. 13)
+- Gaudentius Brixiensis, Sermones, col. 0984A (cc 7088): «Joan. IV (nota de Migne)» (v. 6)
+- Outros Padres latinos (vários): mais 36 lugar(es) que citam ou tratam Jo 4, fora do teto.

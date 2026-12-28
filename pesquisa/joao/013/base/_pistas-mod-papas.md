@@ -1,0 +1,128 @@
+# Pistas (mod-papas)
+
+- Audiência Geral de 10 de outubro de 2018 - Os Mandamentos 10 (Jo 13, 1), só cita — https://www.vatican.va/content/francesco/pt/audiences/2018/documents/papa-francesco_20181010_udienza-generale.html
+- Verbum Domini: Exortação Apostólica Pós-Sinodal sobre a Palavra de Deus na vida e na missão da Igreja (30 de setembro de 2010) (Jo 13, 1), só cita — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20100930_verbum-domini.html
+- 26 agosto 1987 (Gv 13, 19), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870826.html
+- 10 febbraio 1988 (Gv 13, 21), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880210.html
+- 15 giugno 1988 (Gv 13, 34), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880615.html
+- 31 agosto 1988 (Gv 13, 1), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880831.html
+- 19 aprile 1989 (Gv 13, 13), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890419.html
+- Sacramentum Caritatis: Exortação Apostólica Pós-Sinodal sobre a Eucaristia fonte e ápice da vida e da missão da Igreja (22 de fevereiro de 2007) (Jo 13, 1), só cita — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20070222_sacramentum-caritatis.html
+- Novo Millennio Ineunte (6 de janeiro de 2001) (Jo 13,35 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/2001/documents/hf_jp-ii_apl_20010106_novo-millennio-ineunte.html
+- Gaudium et spes (Gv 13,35), só cita — cache/2corintios/modernos5/vat/gs.html
+- Gaudium et spes (Io 13,35), só cita — cache/2corintios/modernos5/vat/gsla.html
+- Lumen gentium (Gv 13,34), só cita — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Gv 13,34), só cita — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Io 13,34), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Lumen gentium (Io 13,34), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Messaggio di Benedetto XVI per la Quaresima 2013 (Gv 13,13-17), só cita — http://www.vatican.va/content/benedict-xvi/it/messages/lent/documents/hf_ben-xvi_mes_20121015_lent-2013.html
+- Quaresima 1981 (Gv 13,34), só cita — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_04031981_lent-1981.html
+- Santa Messa nella Cena del Signore (28 marzo 2013) (Gv 13,12-15), só cita — https://www.vatican.va/content/francesco/it/homilies/2013/documents/papa-francesco_20130328_coena-domini.html
+- Santa Messa nella Piazza San Francesco di Assisi (4 ottobre 2013) (Gv 13,34), só cita — https://www.vatican.va/content/francesco/it/homilies/2013/documents/papa-francesco_20131004_omelia-visita-assisi.html
+- Santa Messa del Crisma (17 aprile 2014) (Gv 13,1), só cita — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20140417_omelia-crisma.html
+- Santa Messa nella Piana di Sibari (21 giugno 2014) (Gv 13,34), só cita — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20140621_cassano-omelia.html
+- Udienza Generale del 1° aprile 2015: Il Triduo Pasquale (Gv 13,34), só cita — https://www.vatican.va/content/francesco/it/audiences/2015/documents/papa-francesco_20150401_udienza-generale.html
+- Udienza Generale del 10 ottobre 2018: Catechesi sui Comandamenti, 10/A: Non uccidere (Gv 13,1), só cita — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20181010_udienza-generale.html
+- Santa Messa nella Cena del Signore (9 aprile 2020) (Gv 13, 6-9), só cita — https://www.vatican.va/content/francesco/it/homilies/2020/documents/papa-francesco_20200409_omelia-coenadomini.html
+- Giovedì Santo - Messa della cena del Signore (2 aprile 2026) (Gv 13,15), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260402-coena-domini.html
+- Giovedì Santo - Messa della cena del Signore (2 aprile 2026) (Gv 13,13), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260402-coena-domini.html
+- Dignitatis Humanae (Io. 13, 13 [nota]), só cita — cache/2corintios/modernos67/vat/sel/vat-ii_decl_19651207_dignitatis-humanae_lt.html
+- Pastores Dabo Vobis (25 de março de 1992) (Jo 13, 14-15) — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_25031992_pastores-dabo-vobis.html
+- Pastores Dabo Vobis (25 de março de 1992) (Jo 13,15) — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_25031992_pastores-dabo-vobis.html
+- Pastores Dabo Vobis (25 de março de 1992) (Jo 13, 12-17) — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_25031992_pastores-dabo-vobis.html
+- Veritatis Splendor (6 de agosto de 1993) (Jo 13, 14-15) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html
+- Veritatis Splendor (6 de agosto de 1993) (Jo 13, 1) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html
+- Angelus, 29 de janeiro de 2012 (Jo 13, 5) — http://www.vatican.va/content/benedict-xvi/pt/angelus/2012/documents/hf_ben-xvi_ang_20120129.html
+- Sacramentum Caritatis: Exortação Apostólica Pós-Sinodal sobre a Eucaristia fonte e ápice da vida e da missão da Igreja (22 de fevereiro de 2007) (Jo 13, 1) — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20070222_sacramentum-caritatis.html
+- Sacramentum Caritatis: Exortação Apostólica Pós-Sinodal sobre a Eucaristia fonte e ápice da vida e da missão da Igreja (22 de fevereiro de 2007) (Jo 13, 1) — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20070222_sacramentum-caritatis.html
+- Audiência Geral de 25 de janeiro de 2012 (Jo 13, 31) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2012/documents/hf_ben-xvi_aud_20120125.html
+- 1° de dezembro de 2006, Celebração Eucarística na Catedral do Espírito Santo em Istambul (Jo 13, 34) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2006/documents/hf_ben-xvi_hom_20061201_istanbul.html
+- 1° de dezembro de 2006, Celebração Eucarística na Catedral do Espírito Santo em Istambul (Jo 13, 35) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2006/documents/hf_ben-xvi_hom_20061201_istanbul.html
+- Novo Millennio Ineunte (6 de janeiro de 2001) (Jo 13,35) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/2001/documents/hf_jp-ii_apl_20010106_novo-millennio-ineunte.html
+- 11 de abril de 2001 (Jo 13, 1) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2001/documents/hf_jp-ii_aud_20010411.html
+- 25 febbraio 1987 (Gv 13, 4) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870225.html
+- 18 marzo 1987 (Gv 13, 34-35) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870318.html
+- 29 aprile 1987 (Gv 13, 31) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870429.html
+- 17 giugno 1987 (Gv 13, 1) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870617.html
+- 15 luglio 1987 (Gv 13, 3) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870715.html
+- 9 settembre 1987 (Gv 13, 19) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870909.html
+- 28 ottobre 1987 (Gv 13, 36) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871028.html
+- 3 febbraio 1988 (Gv 13, 23) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880203.html
+- 3 febbraio 1988 (Gv 13, 1) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880203.html
+- 27 aprile 1988 (Gv 13, 34) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880427.html
+- 4 maggio 1988 (Gv 13, 13) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880504.html
+- 8 giugno 1988 (Gv 13, 1) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880608.html
+- 13 luglio 1988 (Gv 13, 34) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880713.html
+- 17 agosto 1988 (Gv 13, 15) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880817.html
+- 24 agosto 1988 (Gv 13, 1) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880824.html
+- 31 agosto 1988 (Gv 13, 34) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880831.html
+- 31 agosto 1988 (Gv 13, 34) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880831.html
+- 31 agosto 1988 (Gv 13, 15) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880831.html
+- 31 agosto 1988 (Gv 13, 1) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880831.html
+- 31 agosto 1988 (Gv 13, 1) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880831.html
+- 5 aprile 1989 (Gv 13, 1-3) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890405.html
+- 5 aprile 1989 (Gv 13, 33) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890405.html
+- 17 maggio 1989 (Gv 13, 2) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890517.html
+- 20 dicembre 1989 (Gv 13, 1) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19891220.html
+- 5 dicembre 1990 (Gv 13, 34) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19901205.html
+- Caritas in veritate (29 de junho de 2009) (Jo 13, 1) — http://www.vatican.va/content/benedict-xvi/pt/encyclicals/documents/hf_ben-xvi_enc_20090629_caritas-in-veritate.html
+- Reconciliatio et Paenitentia (2 de dezembro de 1984) (Jo 13, 34 [nota]) — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html
+- Familiaris Consortio (22 de novembro de 1981) (Jo. 13, 1 [nota]) — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_19811122_familiaris-consortio.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Jo 13, 35 [nota]) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Jo 13, 1) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Jo 13, 1) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Evangelium Vitae (25 de março de 1995) (Jo 13, 1) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Evangelium Vitae (25 de março de 1995) (Jo 13, 1) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Evangelium Vitae (25 de março de 1995) (Jo 13, 1) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Jo 13, 17) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Jo 13, 35) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Jo 13, 34) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- Lumen gentium (Jo. 13,34) — cache/eclesiastico/modernos/papas/lumen.html
+- Lumen gentium (Jo. 13,34) — cache/eclesiastico/modernos/papas/lumen.html
+- Gaudium et spes (Jo. 13, 35) — cache/levitico/modernos/papas/vat2-gs.html
+- Deus caritas est (25 dicembre 2005) (Gv 13, 1-13) — http://www.vatican.va/content/benedict-xvi/it/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html
+- Spe salvi (30 novembre 2007) (Gv 13,1) — http://www.vatican.va/content/benedict-xvi/it/encyclicals/documents/hf_ben-xvi_enc_20071130_spe-salvi.html
+- 22 marzo 2008: Veglia Pasquale nella Notte Santa (Gv 13, 36) — http://www.vatican.va/content/benedict-xvi/it/homilies/2008/documents/hf_ben-xvi_hom_20080322_veglia-pasquale.html
+- Reconciliatio et Paenitentia (2 dicembre 1984) (Gv 13,34) — http://www.vatican.va/content/john-paul-ii/it/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html
+- Mulieris Dignitatem (15 agosto 1988) (Gv 13, 1) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Mulieris Dignitatem (15 agosto 1988) (Gv 13, 1) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Redemptoris Missio (7 dicembre 1990) (Gv 13,34) — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Udienza Generale del 20 agosto 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. III. La Pasqua di Gesù. 3. Il perdono. «Li amò sino alla fine» (Gv 13,2) (Gv 13,2) — http://www.vatican.va/content/leo-xiv/it/audiences/2025/documents/20250820-udienza-generale.html
+- Udienza Generale del 20 agosto 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. III. La Pasqua di Gesù. 3. Il perdono. «Li amò sino alla fine» (Gv 13,2) (Gv 13,1-2) — http://www.vatican.va/content/leo-xiv/it/audiences/2025/documents/20250820-udienza-generale.html
+- Udienza Generale del 20 agosto 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. III. La Pasqua di Gesù. 3. Il perdono. «Li amò sino alla fine» (Gv 13,2) (Gv 13,26) — http://www.vatican.va/content/leo-xiv/it/audiences/2025/documents/20250820-udienza-generale.html
+- Udienza Generale del 19 novembre 2025 – Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. IV. La Risurrezione di Cristo e le sfide del mondo attuale. 5. Spiritualità pasquale ed ecologia integrale (Gv 13,1) — http://www.vatican.va/content/leo-xiv/it/audiences/2025/documents/20251119-udienza-generale.html
+- Giovedì Santo - Messa della cena del Signore (2 aprile 2026) (Gv 13,1) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260402-coena-domini.html
+- Giovedì Santo - Messa della cena del Signore (2 aprile 2026) (Gv 13,14) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260402-coena-domini.html
+- Giovedì Santo - Messa della cena del Signore (2 aprile 2026) (Gv 13,8) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260402-coena-domini.html
+- Visita Pastorale a Rimini: Santa Messa con i Fedeli della Diocesi (22 agosto 2026) (Gv 13,12-15) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260822-visita-rimini-messa.html
+- Ecclesiam Suam (6 agosto 1964) (Gv 13,14-17 [nota]) — http://www.vatican.va/content/paul-vi/it/encyclicals/documents/hf_p-vi_enc_06081964_ecclesiam.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Gv 13,17) — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Gv 13,35) — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Udienza Generale del 22 maggio 2013 (Gv 13,34-35) — https://www.vatican.va/content/francesco/it/audiences/2013/documents/papa-francesco_20130522_udienza-generale.html
+- Udienza Generale del 12 giugno 2013 (Gv 13,34) — https://www.vatican.va/content/francesco/it/audiences/2013/documents/papa-francesco_20130612_udienza-generale.html
+- Udienza Generale del 1° aprile 2015: Il Triduo Pasquale (Gv 13,4-5) — https://www.vatican.va/content/francesco/it/audiences/2015/documents/papa-francesco_20150401_udienza-generale.html
+- Udienza Giubilare del 12 marzo 2016: Misericordia e Servizio (Gv 13,34) — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20160312_udienza-giubilare.html
+- Udienza Generale del 23 marzo 2016: 11. Il Triduo Pasquale nel Giubileo della Misericordia (Gv 13,1) — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20160323_udienza-generale.html
+- Udienza Generale del 13 dicembre 2017: La Santa Messa - 4. Perché andare a Messa la domenica? (Gv 13,35) — https://www.vatican.va/content/francesco/it/audiences/2017/documents/papa-francesco_20171213_udienza-generale.html
+- Udienza Generale del 9 maggio 2018: Catechesi sul Battesimo. 5: La rigenerazione (Gv 13,13-17) — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20180509_udienza-generale.html
+- Udienza Generale del 3 aprile 2019: Catechesi sul Viaggio Apostolico in Marocco (Gv 13,35) — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190403_udienza-generale.html
+- Udienza Generale del 12 giugno 2019 - Catechesi sugli Atti degli Apostoli: 2. «Fu associato agli undici apostoli» (At 1,26) (Gv 13,35) — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190612_udienza-generale.html
+- Udienza Generale del 19 agosto 2020 - Catechesi “Guarire il mondo”: 3. L’opzione preferenziale per i poveri e la virtù della carità (Gv 13,1) — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200819_udienza-generale.html
+- Udienza Generale del 20 ottobre 2021 - Catechesi sulla Lettera ai Galati: 12. La libertà si realizza nella carità (Gv 13,15) — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20211020_udienza-generale.html
+- Celebrazione penitenziale (28 marzo 2014) (Gv 13,34) — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20140328_omelia-liturgia-penitenziale.html
+- Santa Messa nella Cena del Signore (2 aprile 2015) (Gv 13,1) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150402_omelia-coena-domini.html
+- Santa Messa nella Cena del Signore (2 aprile 2015) (Gv 13,7) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150402_omelia-coena-domini.html
+- Santa Messa del Crisma (2 aprile 2015) (Gv 13,1) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150402_omelia-crisma.html
+- Viaggio Apostolico - Paraguay: Santa Messa nel campo grande di Ñu Guazú (Asunción, 12 luglio 2015) (Gv 13,35) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150712_paraguay-omelia-nu-guazu.html
+- Cappella Papale in suffragio di Cardinali e Vescovi defunti nel corso dell’anno (3 novembre 2015) (Gv 13,14-15) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20151103_omelia-suffragio-defunti.html
+- Domenica delle Palme - XXXI Giornata Mondiale della Gioventù (20 marzo 2016) (Gv 13,1) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160320_omelia-palme.html
+- Giubileo Straordinario della Misericordia: Giubileo dei Ragazzi (24 aprile 2016) (Gv 13,35) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160424_omelia-giubileo-ragazzi.html
+- Giubileo Straordinario della Misericordia: Giubileo dei Sacerdoti (3 giugno 2016) (Gv 13,1) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160603_omelia-giubileo-sacerdoti.html
+- Giubileo Straordinario della Misericordia: Giubileo degli ammalati e delle persone disabili (12 giugno 2016) (Gv 13,1) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160612_omelia-giubileo-ammalati-disabili.html
+- Viaggio Apostolico in Armenia: Santa Messa in Piazza Vartanants (Gyumri, 25 giugno 2016) (Gv 13,35) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160625_omelia-armenia-gyumri.html
+- Viaggio Apostolico in Georgia e Azerbaijan: Santa Messa nella chiesa dell’Immacolata nel Centro salesiano (Baku, 2 ottobre 2016) (Gv 13,1) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20161002_omelia-azerbaijan.html
+- Viaggio Apostolico in Perù: Santa Messa sulla spianata costiera di Huanchaco (Trujillo, 20 gennaio 2018) (Gv 13,35) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180120_omelia-peru-trujillo.html
+- Santa Messa nella Cena del Signore (29 marzo 2018) (Gv 13,15) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180329_omelia-coena-domini.html
+- Visita a Bari: Incontro di riflessione e spiritualità “Mediterraneo frontiera di pace” (23 febbraio 2020) (Gv 13,1) — https://www.vatican.va/content/francesco/it/homilies/2020/documents/papa-francesco_20200223_omelia-bari-mediterraneo-pace.html
+- Santa Messa e Canonizzazione (15 maggio 2022) (Gv 13,34) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220515-omelia-canonizzazione.html
+- Quaresima 2015: Rinfrancate i vostri cuori (Gc 5,8) (Gv 13,8) — https://www.vatican.va/content/francesco/it/messages/lent/documents/papa-francesco_20141004_messaggio-quaresima2015.html

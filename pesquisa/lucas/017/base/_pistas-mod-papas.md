@@ -1,0 +1,44 @@
+# Pistas (mod-papas)
+
+- Deus caritas est (25 de dezembro de 2005) (Lc 17, 33), só cita — http://www.vatican.va/content/benedict-xvi/pt/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html
+- Pastores Dabo Vobis (25 de março de 1992) (Lc 17, 10), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_25031992_pastores-dabo-vobis.html
+- Gaudium et spes (Lc. 17,23 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Lc. 17,23 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Lc. 17,23 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Lc. 17,23 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Lc. 17,23 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Lc. 17,23 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Lc. 17,23 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Lc. 17,23 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Deus caritas est (25 dicembre 2005) (Lc 17, 33), só cita — http://www.vatican.va/content/benedict-xvi/it/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html
+- Deus caritas est (25 dicembre 2005) (Lc 17, 10), só cita — http://www.vatican.va/content/benedict-xvi/it/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html
+- Gaudium et spes (Lc 17,33 [nota]), só cita — cache/2corintios/modernos5/vat/gs.html
+- Gaudium et spes (Lc. 17, 33 [nota]), só cita — cache/2corintios/modernos5/vat/gsla.html
+- Salvifici Doloris (11 febbraio 1984) (Luc. 17, 34 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- Santa Messa per il Corpo della Gendarmeria dello Stato della Città del Vaticano (1° ottobre 2022) (Lc 17,6), só cita — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20221001-omelia-gendarmeria.html
+- Santa Messa per il Corpo della Gendarmeria dello Stato della Città del Vaticano (1° ottobre 2022) (Lc 17,10), só cita — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20221001-omelia-gendarmeria.html
+- Viaggio Apostolico in Polonia: Santa Messa in occasione del 1050° anniversario del Battesimo della Polonia, nell’area del Santuario a Częstochowa (28 luglio 2016) (Lc 17,20), só cita — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160728_omelia-polonia-czestochowa.html
+- Gaudium et spes (Lc. 17,23 [nota]) — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Lc. 17,23 [nota]) — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Lc. 17,23 [nota]) — cache/levitico/modernos/papas/vat2-gs.html
+- Deus caritas est (25 dicembre 2005) (Lc 17, 33) — http://www.vatican.va/content/benedict-xvi/it/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html
+- Reconciliatio et Paenitentia (2 dicembre 1984) (Lc 17,3) — http://www.vatican.va/content/john-paul-ii/it/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html
+- Redemptoris Missio (7 dicembre 1990) (Lc 17,10) — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Santa Messa - Giubileo del Mondo Missionario e Giubileo dei Migranti (5 ottobre 2025) (Lc 17,6) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20251005-giubileo-mondo-missionario.html
+- Santa Messa per la Gendarmeria Vaticana (5 ottobre 2025) (Lc 17,5) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20251005-messa-gendarmeria.html
+- Santa Messa - Giubileo della Spiritualità Mariana (12 ottobre 2025) (Lc 17,11-19) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20251012-giubileo-spiritualita-mariana.html
+- Ecclesiam Suam (6 agosto 1964) (Lc 17,21 [nota]) — http://www.vatican.va/content/paul-vi/it/encyclicals/documents/hf_p-vi_enc_06081964_ecclesiam.html
+- Udienza Generale del 13 maggio 2015: La Famiglia - 14. Le tre parole (Lc 17,18) — https://www.vatican.va/content/francesco/it/audiences/2015/documents/papa-francesco_20150513_udienza-generale.html
+- Udienza Generale del 16 marzo 2022 - Catechesi sulla Vecchiaia: 3. L’anzianità, risorsa per la giovinezza spensierata (Lc 17,26-27) — https://www.vatican.va/content/francesco/it/audiences/2022/documents/20220316-udienza-generale.html
+- Udienza Generale del 24 aprile 2024 - Catechesi. I vizi e le virtù. 16. La vita di grazia secondo lo Spirito (Lc 17,10) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20240424-udienza-generale.html
+- Udienza Generale del 1° maggio 2024 - Catechesi. I vizi e le virtù. 17. La fede (Lc 17,6) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20240501-udienza-generale.html
+- Santa Messa in occasione della Giornata Mariana (13 ottobre 2013) (Lc 17,13) — https://www.vatican.va/content/francesco/it/homilies/2013/documents/papa-francesco_20131013_omelia-giornata-mariana.html
+- Viaggio Apostolico in Georgia e Azerbaijan: Santa Messa nella chiesa dell’Immacolata nel Centro salesiano (Baku, 2 ottobre 2016) (Lc 17,6) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20161002_omelia-azerbaijan.html
+- Giubileo Straordinario della Misericordia: Giubileo Mariano (9 ottobre 2016) (Lc 17,11-19) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20161009_omelia-giubileo-mariano.html
+- Giubileo Straordinario della Misericordia: Giubileo Mariano (9 ottobre 2016) (Lc 17,17-18) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20161009_omelia-giubileo-mariano.html
+- Santa Messa per l’apertura del Sinodo dei Vescovi per l’Amazzonia (6 ottobre 2019) (Lc 17,10) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20191006_omelia-sinodo-amazzonia.html
+- Santa Messa con il Rito della Canonizzazione (13 ottobre 2019) (Lc 17,19) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20191013_omelia-canonizzazione.html
+- Santa Messa con il Rito della Canonizzazione (13 ottobre 2019) (Lc 17,12) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20191013_omelia-canonizzazione.html
+- Santa Messa, benedizione e imposizione delle Ceneri (17 febbraio 2021) (Lc 17,12-19) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/papa-francesco_20210217_omelia-ceneri.html
+- Santa Messa e Canonizzazione (9 ottobre 2022) (Lc 17,13) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20221009-omelia-canonizzazione.html
+- Santa Messa e Canonizzazione (9 ottobre 2022) (Lc 17,16) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20221009-omelia-canonizzazione.html

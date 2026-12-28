@@ -1,0 +1,50 @@
+# Pistas (mod-papas)
+
+- Veritatis Splendor (6 de agosto de 1993) (Jo 18, 38), só cita — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html
+- Verbum Domini: Exortação Apostólica Pós-Sinodal sobre a Palavra de Deus na vida e na missão da Igreja (30 de setembro de 2010) (Jo 18, 37), só cita — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20100930_verbum-domini.html
+- 9 dicembre 1987 (Gv 18, 37), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871209.html
+- Gaudium et spes (Jo. 18,37 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Jo. 18,37 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Jo. 18,37 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Jo. 18,37 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Jo. 18,37 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Jo. 18,37 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Gv 18,37 [nota]), só cita — cache/2corintios/modernos5/vat/gs.html
+- Gaudium et spes (Io. 18, 37 [nota]), só cita — cache/2corintios/modernos5/vat/gsla.html
+- Lumen gentium (Gv 18,36), só cita — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Io 18,36), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Redemptoris Missio (7 dicembre 1990) (Gv 18,36), só cita — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Veglia Pasquale nella Notte Santa (31 marzo 2018) (Gv 18,25-27), só cita — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180331_omelia-veglia-pasquale.html
+- Visita a Bari: Incontro di riflessione e spiritualità “Mediterraneo frontiera di pace” (23 febbraio 2020) (Gv 18,11), só cita — https://www.vatican.va/content/francesco/it/homilies/2020/documents/papa-francesco_20200223_omelia-bari-mediterraneo-pace.html
+- Dignitatis Humanae (Io. 18, 37 [nota]), só cita — cache/2corintios/modernos67/vat/sel/vat-ii_decl_19651207_dignitatis-humanae_lt.html
+- 2 settembre 1987 (Gv 18, 37) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870902.html
+- 9 settembre 1987 (Gv 18, 37) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870909.html
+- 9 dicembre 1987 (Gv 18, 10) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871209.html
+- 27 aprile 1988 (Gv 18, 36) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880427.html
+- 4 maggio 1988 (Gv 18, 37) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880504.html
+- 4 maggio 1988 (Gv 18, 37) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880504.html
+- 8 giugno 1988 (Gv 18, 37) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880608.html
+- 15 giugno 1988 (Gv 18, 33) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880615.html
+- 9 novembre 1988 (Gv 18, 11) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881109.html
+- 30 novembre 1988 (Gv 18, 10) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881130.html
+- Audiência Geral de 14 de novembro de 2018 - Os Mandamentos 13 (Jo 18, 38) — https://www.vatican.va/content/francesco/pt/audiences/2018/documents/papa-francesco_20181114_udienza-generale.html
+- Audiência Geral de 14 de novembro de 2018 - Os Mandamentos 13 (Jo 18, 37) — https://www.vatican.va/content/francesco/pt/audiences/2018/documents/papa-francesco_20181114_udienza-generale.html
+- Lumen gentium (Jo. 18,36) — cache/eclesiastico/modernos/papas/lumen.html
+- Gaudium et spes (Jo. 18,37 [nota]) — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Jo. 18,37 [nota]) — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Jo. 18,37 [nota]) — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Jo. 18,37 [nota]) — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Jo. 18,37 [nota]) — cache/levitico/modernos/papas/vat2-gs.html
+- Salvifici Doloris (11 febbraio 1984) (Io. 18, 11 [nota]) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- Udienza Generale del 27 agosto 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. III. La Pasqua di Gesù. 4. La consegna. «Chi cercate?» (Gv 18,4) (Gv 18,4) — http://www.vatican.va/content/leo-xiv/it/audiences/2025/documents/20250827-udienza-generale.html
+- Udienza Generale del 27 agosto 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. III. La Pasqua di Gesù. 4. La consegna. «Chi cercate?» (Gv 18,4) (Gv 18,4) — http://www.vatican.va/content/leo-xiv/it/audiences/2025/documents/20250827-udienza-generale.html
+- Udienza Generale del 27 agosto 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. III. La Pasqua di Gesù. 4. La consegna. «Chi cercate?» (Gv 18,4) (Gv 18,8) — http://www.vatican.va/content/leo-xiv/it/audiences/2025/documents/20250827-udienza-generale.html
+- Udienza Generale del 15 maggio 2013 (Gv 18,37) — https://www.vatican.va/content/francesco/it/audiences/2013/documents/papa-francesco_20130515_udienza-generale.html
+- Udienza Generale del 14 novembre 2018: Catechesi sui Comandamenti, 13: «Non dire falsa testimonianza» (Gv 18,38) — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20181114_udienza-generale.html
+- Udienza Generale del 14 novembre 2018: Catechesi sui Comandamenti, 13: «Non dire falsa testimonianza» (Gv 18,37) — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20181114_udienza-generale.html
+- Santa Messa per la chiusura del Giubileo della Misericordia (20 novembre 2016) (Gv 18,36) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20161120_omelia-chiusura-giubileo.html
+- Santa Messa nella Solennità di Cristo Re (21 novembre 2021) (Gv 18,37) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/20211121-omelia-cristore-delluniverso.html
+- Santa Messa nella Solennità di Cristo Re (21 novembre 2021) (Gv 18,37) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/20211121-omelia-cristore-delluniverso.html
+- Santa Messa nella Solennità di Cristo Re dell’universo (24 novembre 2024) (Gv 18,33-37) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20241124-omelia-cristore-delluniverso.html
+- Santa Messa nella Solennità di Cristo Re dell’universo (24 novembre 2024) (Gv 18,36) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20241124-omelia-cristore-delluniverso.html
+- Santa Messa nella Solennità di Cristo Re dell’universo (24 novembre 2024) (Gv 18,37) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20241124-omelia-cristore-delluniverso.html

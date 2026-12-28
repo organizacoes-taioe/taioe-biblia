@@ -1,0 +1,118 @@
+# Pistas (mod-papas)
+
+- Redemptor Hominis (4 de março de 1979) (Jn 10, 10 [nota]), só cita — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_04031979_redemptor-hominis.html
+- Lumen gentium (Jo. 10,36), só cita — cache/eclesiastico/modernos/papas/lumen.html
+- Evangelium Vitae (25 de março de 1995) (Jo 10, 10), só cita — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- 6 giugno 1990 (Gv 10, 36), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900606.html
+- 28 novembre 1990 (Gv 10, 36), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19901128.html
+- 24 giugno 1987 (Gv 10, 35), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870624.html
+- 26 agosto 1987 (Gv 10, 33), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870826.html
+- 10 febbraio 1988 (Gv 10, 18), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880210.html
+- 1° giugno 1988 (Gv 10, 30), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880601.html
+- 24 agosto 1988 (Gv 10, 30), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880824.html
+- Presbyterorum ordinis (Jo. 10,36 [nota]), só cita — cache/levitico/modernos/papas/vat2-po.html
+- Lumen gentium (Gv 10,36), só cita — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Io 10,36), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Professione di Fede con i Vescovi della Conferenza Episcopale Italiana (23 maggio 2013) (Gv 10,16), só cita — https://www.vatican.va/content/francesco/it/homilies/2013/documents/papa-francesco_20130523_omelia-professio-fidei-cei.html
+- Santa Messa del Crisma (18 aprile 2019) (Gv 10,27-28), só cita — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190418_omelia-crisma.html
+- Viaggio Apostolico in Madagascar: Ora Media nel Monastero delle Carmelitane Scalze (Antananarivo, 7 settembre 2019) (Gv 10,10), só cita — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190907_omelia-madagascar-oramedia.html
+- Presbyterorum ordinis (Io. 10, 36), só cita — cache/2corintios/modernos67/vat/sel/vat-ii_decree_19651207_presbyterorum-ordinis_lt.html
+- Verbum Domini: Exortação Apostólica Pós-Sinodal sobre a Palavra de Deus na vida e na missão da Igreja (30 de setembro de 2010) (Jo 10, 35) — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20100930_verbum-domini.html
+- Pastores Dabo Vobis (25 de março de 1992) (Jo 10, 11) — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_25031992_pastores-dabo-vobis.html
+- Pastores Dabo Vobis (25 de março de 1992) (Jo 10, 16) — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_25031992_pastores-dabo-vobis.html
+- Pastores Dabo Vobis (25 de março de 1992) (Jo 10,11) — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_25031992_pastores-dabo-vobis.html
+- Pastores Dabo Vobis (25 de março de 1992) (Jo 10, 11) — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_25031992_pastores-dabo-vobis.html
+- 1° de dezembro de 2007: Celebração das Primeiras Vésperas do I Domingo de Advento (Jo 10, 10) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2007/documents/hf_ben-xvi_hom_20071201_vespri-avvento.html
+- 13 de janeiro de 2008, Festa do Batismo do Senhor (Jo 10, 10) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2008/documents/hf_ben-xvi_hom_20080113_battesimo.html
+- 25 de janeiro de 2009: Solenidade da Conversão de São Paulo Apóstolo e conclusão da Semana de Oração pela Unidade dos Cristãos (Jo 10, 16) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2009/documents/hf_ben-xvi_hom_20090125_week-prayer.html
+- 6 de janeiro de 2012: Solenidade da Epifania do Senhor (Jo 10, 4) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2012/documents/hf_ben-xvi_hom_20120106_epifania.html
+- Novo Millennio Ineunte (6 de janeiro de 2001) (Jo 10,38) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/2001/documents/hf_jp-ii_apl_20010106_novo-millennio-ineunte.html
+- 8 luglio 1987 (Gv 10, 24-30) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870708.html
+- 8 luglio 1987 (Gv 10, 31-38) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870708.html
+- 8 luglio 1987 (Gv 10, 39) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870708.html
+- 15 luglio 1987 (Gv 10, 30) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870715.html
+- 15 luglio 1987 (Gv 10, 30) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870715.html
+- 15 luglio 1987 (Gv 10, 30) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870715.html
+- 5 agosto 1987 (Gv 10, 36) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870805.html
+- 19 agosto 1987 (Gv 10, 30) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870819.html
+- 26 agosto 1987 (Gv 10, 27) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870826.html
+- 26 agosto 1987 (Gv 10, 30) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870826.html
+- 9 settembre 1987 (Gv 10, 11) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870909.html
+- 7 ottobre 1987 (Gv 10, 30) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871007.html
+- 21 ottobre 1987 (Gv 10, 30) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871021.html
+- 4 novembre 1987 (Gv 10, 30) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871104.html
+- 11 novembre 1987 (Gv 10, 30) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871111.html
+- 27 gennaio 1988 (Gv 10, 30) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880127.html
+- 9 marzo 1988 (Gv 10, 30) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880309.html
+- 23 marzo 1988 (Gv 10, 30) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880323.html
+- 23 marzo 1988 (Gv 10, 30) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880323.html
+- 1° giugno 1988 (Gv 10, 15) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880601.html
+- 8 giugno 1988 (Gv 10, 36) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880608.html
+- 15 giugno 1988 (Gv 10, 11) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880615.html
+- 10 agosto 1988 (Gv 10, 10) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880810.html
+- 24 agosto 1988 (Gv 10, 30) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880824.html
+- 31 agosto 1988 (Gv 10, 11) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880831.html
+- 30 novembre 1988 (Gv 10, 30) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881130.html
+- 7 dicembre 1988 (Gv 10, 38) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19881207.html
+- 1° marzo 1989 (Gv 10, 17-18) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890301.html
+- Laborem Exercens (14 de setembro de 1981) (Jo 10, 1-16 [nota]) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_14091981_laborem-exercens.html
+- Evangelium Vitae (25 de março de 1995) (Jo 10, 10) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Evangelium Vitae (25 de março de 1995) (Jo 10, 10) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Evangelium Vitae (25 de março de 1995) (Jo 10, 17) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Evangelium Vitae (25 de março de 1995) (Jo 10, 10) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Jo 10, 10) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Lumen gentium (Gv 10,1-10) — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Gv 10,11) — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Io 10,1-10) — cache/2corintios/modernos5/vat/lgla.html
+- Lumen gentium (Io 10,11) — cache/2corintios/modernos5/vat/lgla.html
+- Sacrosanctum Concilium (Io 10,16 [nota]) — cache/2corintios/modernos67/vat/sel/vat-ii_const_19631204_sacrosanctum-concilium_lt.html
+- Lumen gentium (Jo. 10, 1-10) — cache/eclesiastico/modernos/papas/lumen.html
+- Lumen gentium (Jo. 10,11) — cache/eclesiastico/modernos/papas/lumen.html
+- Presbyterorum ordinis (Jo. 10,36) — cache/levitico/modernos/papas/vat2-po.html
+- Presbyterorum ordinis (Jo. 10,11 [nota]) — cache/levitico/modernos/papas/vat2-po.html
+- Presbyterorum ordinis (Jo. 10,36 [nota]) — cache/levitico/modernos/papas/vat2-po.html
+- Presbyterorum ordinis (Jo. 10,11 [nota]) — cache/levitico/modernos/papas/vat2-po.html
+- Presbyterorum ordinis (Jo. 10, 14-16 [nota]) — cache/levitico/modernos/papas/vat2-po.html
+- Presbyterorum ordinis (Jo. 10,11 [nota]) — cache/levitico/modernos/papas/vat2-po.html
+- Presbyterorum ordinis (Jo. 10, 14-16 [nota]) — cache/levitico/modernos/papas/vat2-po.html
+- Sacrosanctum Concilium (Jo. 10,16 [nota]) — cache/levitico/modernos/papas/vat2-sc.html
+- Spe salvi (30 novembre 2007) (Gv 10,10) — http://www.vatican.va/content/benedict-xvi/it/encyclicals/documents/hf_ben-xvi_enc_20071130_spe-salvi.html
+- 3 giugno 2006: Veglia di Pentecoste - Celebrazione dei Primi Vespri con la partecipazione dei membri dei Movimenti Ecclesiali e delle Nuove Comunità (Gv 10, 18) — http://www.vatican.va/content/benedict-xvi/it/homilies/2006/documents/hf_ben-xvi_hom_20060603_veglia-pentecoste.html
+- Redemptoris Missio (7 dicembre 1990) (Gv 10,10) — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Redemptoris Missio (7 dicembre 1990) (Gv 10,16) — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Redemptoris Missio (7 dicembre 1990) (Gv 10,1) — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Quaresima 2002 (Gv 10, 18) — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_20020205_lent-2002.html
+- Omelia del Santo Padre Leone XIV nella Cripta della Basilica di San Pietro (11 maggio 2025) (Gv 10,27) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250511-messa-grotte-vaticane.html
+- Omelia del Santo Padre Leone XIV nella Cripta della Basilica di San Pietro (11 maggio 2025) (Gv 10,11) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250511-messa-grotte-vaticane.html
+- Omelia del Santo Padre Leone XIV nella Cripta della Basilica di San Pietro (11 maggio 2025) (Gv 10,27) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250511-messa-grotte-vaticane.html
+- Santa Messa con Ordinazioni presbiterali (26 aprile 2026) (Gv 10,10) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260426-ordinazioni-presbiterali.html
+- Santa Messa con Ordinazioni presbiterali (26 aprile 2026) (Gv 10,1-10) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260426-ordinazioni-presbiterali.html
+- Santa Messa con Ordinazioni presbiterali (26 aprile 2026) (Gv 10,7) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260426-ordinazioni-presbiterali.html
+- Santa Messa con Ordinazioni presbiterali (26 aprile 2026) (Gv 10,9) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260426-ordinazioni-presbiterali.html
+- Viaggio Apostolico in Spagna: Santa Messa nello Stadio di Gran Canaria (11 giugno 2026) (Gv 10,10) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260611-spagna-messa-gran-canaria.html
+- Concistoro straordinario: Messa con i Cardinali (26 giugno 2026) (Gv 10,10) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260626-messa-concistoro.html
+- Visita Pastorale a Rimini: Santa Messa con i Fedeli della Diocesi (22 agosto 2026) (Gv 10,11) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260822-visita-rimini-messa.html
+- Santa Messa e Processione mariana sul Lago (Castel Gandolfo, 29 agosto 2026) (Gv 10,17-18) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260829-processione-castelgandolfo.html
+- Celebrazione eucaristica - Commemorazione di tutti i fedeli defunti (2 novembre 2026) (Gv 10,28) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20261102-messa-fedeli-defunti.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Gv 10,10) — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Udienza Generale dell'8 maggio 2013 (Gv 10,10) — https://www.vatican.va/content/francesco/it/audiences/2013/documents/papa-francesco_20130508_udienza-generale.html
+- Udienza Generale del 16 aprile 2014 (Gv 10,17-18) — https://www.vatican.va/content/francesco/it/audiences/2014/documents/papa-francesco_20140416_udienza-generale.html
+- Udienza Generale del 5 novembre 2014: La Chiesa - 12. Santa Madre Chiesa Gerarchica (Gv 10,11) — https://www.vatican.va/content/francesco/it/audiences/2014/documents/papa-francesco_20141105_udienza-generale.html
+- Udienza Generale del 5 agosto 2015: La Famiglia - 21. Famiglie ferite (II) (Gv 10,11-18) — https://www.vatican.va/content/francesco/it/audiences/2015/documents/papa-francesco_20150805_udienza-generale.html
+- Udienza Generale del 18 novembre 2015: La Famiglia - 33. La porta dell’accoglienza (Gv 10,9) — https://www.vatican.va/content/francesco/it/audiences/2015/documents/papa-francesco_20151118_udienza-generale.html
+- Udienza Generale del 16 dicembre 2015: 2. I Segni del Giubileo (Gv 10,9) — https://www.vatican.va/content/francesco/it/audiences/2015/documents/papa-francesco_20151216_udienza-generale.html
+- Udienza Giubilare del 30 aprile 2016: Misericordia e Riconciliazione (Gv 10,15) — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20160430_udienza-giubilare.html
+- Udienza Generale del 24 giugno 2020 - Catechesi: 8. La preghiera di Davide (Gv 10,11-18) — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200624_udienza-generale.html
+- Udienza Generale del 6 ottobre 2021, Catechesi sulla Lettera ai Galati: 10. Cristo ci ha liberati (Gv 10,17-18) — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20211006_udienza-generale.html
+- Udienza Generale del 18 gennaio 2023 - Catechesi. La passione per l’evangelizzazione: lo zelo apostolico del credente. 2. Gesù modello dell’annuncio (Gv 10,11) — https://www.vatican.va/content/francesco/it/audiences/2023/documents/20230118-udienza-generale.html
+- Lumen fidei (29 giugno 2013) (Gv 10,3-5) — https://www.vatican.va/content/francesco/it/encyclicals/documents/papa-francesco_20130629_enciclica-lumen-fidei.html
+- Concelebrazione Eucaristica con gli Em.mi Cardinali residenti in Roma in occasione della Festa di San Giorgio (23 aprile 2013) (Gv 10,26) — https://www.vatican.va/content/francesco/it/homilies/2013/documents/papa-francesco_20130423_omelia-san-giorgio.html
+- Santa Messa per l'inizio del Capitolo Generale dell'Ordine di Sant'Agostino (Basilica di Sant'Agostino in Campo Marzio a Roma, 28 agosto 2013) (Gv 10,14) — https://www.vatican.va/content/francesco/it/homilies/2013/documents/papa-francesco_20130828_capitolo-sant-agostino.html
+- Giubileo Straordinario della Misericordia: Giubileo dei Sacerdoti (3 giugno 2016) (Gv 10,11-14) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160603_omelia-giubileo-sacerdoti.html
+- Viaggio Apostolico in Ungheria: Santa Messa nella Piazza Kossuth Lajos (30 aprile 2023) (Gv 10,10) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230430-ungheria-omelia.html
+- Viaggio Apostolico in Ungheria: Santa Messa nella Piazza Kossuth Lajos (30 aprile 2023) (Gv 10,3) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230430-ungheria-omelia.html
+- Viaggio Apostolico in Ungheria: Santa Messa nella Piazza Kossuth Lajos (30 aprile 2023) (Gv 10,8) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230430-ungheria-omelia.html
+- Viaggio Apostolico in Ungheria: Santa Messa nella Piazza Kossuth Lajos (30 aprile 2023) (Gv 10,10) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230430-ungheria-omelia.html
+- Santa Messa e benedizione dei Palli per i nuovi Arcivescovi Metropoliti nella Solennità dei Santi Apostoli Pietro e Paolo (29 giugno 2024) (Gv 10,7) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20240629-omelia-pallio.html
+- Quaresima 2025: Camminiamo insieme nella speranza (Gv 10,28) — https://www.vatican.va/content/francesco/it/messages/lent/documents/20250206-messaggio-quaresima2025.html
+- Quaresima 2020: «Vi supplichiamo in nome di Cristo: lasciatevi riconciliare con Dio» (2Cor 5,20) (Gv 10,10) — https://www.vatican.va/content/francesco/it/messages/lent/documents/papa-francesco_20191007_messaggio-quaresima2020.html

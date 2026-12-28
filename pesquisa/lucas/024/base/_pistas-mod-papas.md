@@ -1,0 +1,112 @@
+# Pistas (mod-papas)
+
+- 26 aprile 1989 (Lc 24, 34), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890426.html
+- 31 maggio 1989 (Lc 24, 46-47), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890531.html
+- 25 aprile 1990 (Lc 24, 5-6), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900425.html
+- 21 novembre 1990 (Lc 24, 49), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19901121.html
+- 9 gennaio 1991 (Lc 24, 48-49), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910109.html
+- 24 luglio 1991 (Lc 24, 49), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910724.html
+- 1° luglio 1987 (Lc 24, 49), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870701.html
+- 26 agosto 1987 (Lc 24, 39), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870826.html
+- 13 gennaio 1988 (Lc 24, 49), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880113.html
+- 20 gennaio 1988 (Lc 24, 30), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880120.html
+- 27 gennaio 1988 (Lc 24, 42-43), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880127.html
+- 22 giugno 1988 (Lc 24, 47-48), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880622.html
+- 1º febbraio 1989 (Lc 24, 6-8), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890201.html
+- 22 febbraio 1989 (Lc 24, 16), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890222.html
+- 22 febbraio 1989 (Lc 24, 32), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890222.html
+- 29 marzo 1989 (Lc 24, 6-7), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890329.html
+- Dei verbum (Lc. 24,44), só cita — cache/joao/modernos/papas/vat-ii-dei-verbum.html
+- Dei verbum (Lc. 24,27), só cita — cache/joao/modernos/papas/vat-ii-dei-verbum.html
+- Sacrosanctum Concilium (Lc. 24,27), só cita — cache/levitico/modernos/papas/vat2-sc.html
+- 3 giugno 2006: Veglia di Pentecoste - Celebrazione dei Primi Vespri con la partecipazione dei membri dei Movimenti Ecclesiali e delle Nuove Comunità (Lc 24, 39), só cita — http://www.vatican.va/content/benedict-xvi/it/homilies/2006/documents/hf_ben-xvi_hom_20060603_veglia-pentecoste.html
+- Lumen gentium (Lc 24,45-48), só cita — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Lc 24,45-48), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Redemptoris Missio (7 dicembre 1990) (Lc 24,46), só cita — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Viaggio Apostolico in Canada: Santa Messa presso il Santuario Nazionale di Sainte Anne de Beaupré (28 luglio 2022) (Lc 24,17), só cita — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220728-omelia-beaupre-canada.html
+- Santa Messa con i Vescovi della XXVIII GMG e con i Sacerdoti, i Religiosi e i Seminaristi nella Cattedrale di San Sebastiano - Rio de Janeiro (27 luglio 2013) (Lc 24,13-35), só cita — https://www.vatican.va/content/francesco/it/homilies/2013/documents/papa-francesco_20130727_gmg-omelia-rio-clero.html
+- Santa Messa nella Chiesa Rettoria "San Stanislao" (4 maggio 2014) (Lc 24,26), só cita — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20140504_omelia-san-stanislao.html
+- Viaggio Apostolico in Egitto: Santa Messa (Air Defense Stadium, Il Cairo - 29 aprile 2017) (Lc 24,32), só cita — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170429_omelia-viaggioapostolico-egitto.html
+- Veglia Pasquale nella Notte Santa (20 aprile 2019) (Lc 24,5), só cita — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190420_omelia-vegliapasquale.html
+- Udienza Generale dell'8 ottobre 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. III. La Pasqua di Gesù. 10. Riaccendere. «Non ci ardeva forse il cuore nel petto?» (Lc 24,32) (Lc 24,15), só cita — http://www.vatican.va/content/leo-xiv/it/audiences/2025/documents/20251008-udienza-generale.html
+- Udienza Generale dell'8 ottobre 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. III. La Pasqua di Gesù. 10. Riaccendere. «Non ci ardeva forse il cuore nel petto?» (Lc 24,32) (Lc 24,28-32), só cita — http://www.vatican.va/content/leo-xiv/it/audiences/2025/documents/20251008-udienza-generale.html
+- Udienza Generale del 22 ottobre 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. IV. La Risurrezione di Cristo e le sfide del mondo attuale. 2. La Risurrezione di Cristo, risposta alla tristezza dell’essere umano (Lc 24,17), só cita — http://www.vatican.va/content/leo-xiv/it/audiences/2025/documents/20251022-udienza-generale.html
+- Santa Messa in suffragio del defunto Romano Pontefice Francesco e dei Cardinali e Vescovi defunti nel corso dell’anno (3 novembre 2025) (Lc 24,34), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20251103-messa-cardinali-defunti.html
+- Sacrosanctum Concilium (Lc 24,27), só cita — cache/2corintios/modernos67/vat/sel/vat-ii_const_19631204_sacrosanctum-concilium_lt.html
+- Sacrosanctum Concilium (Lc 24,47 [nota]), só cita — cache/2corintios/modernos67/vat/sel/vat-ii_const_19631204_sacrosanctum-concilium_lt.html
+- 3 novembre 2012: Santa Messa in suffragio dei Cardinali e Vescovi defunti nel corso dell'anno (Lc 24,5-6), só cita — http://www.vatican.va/content/benedict-xvi/it/homilies/2012/documents/hf_ben-xvi_hom_20121103_suffragio.html
+- Novo Millennio Ineunte (6 de janeiro de 2001) (Lc 24,13-35) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/2001/documents/hf_jp-ii_apl_20010106_novo-millennio-ineunte.html
+- Novo Millennio Ineunte (6 de janeiro de 2001) (Lc 24, 1) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/2001/documents/hf_jp-ii_apl_20010106_novo-millennio-ineunte.html
+- Novo Millennio Ineunte (6 de janeiro de 2001) (Lc 24,35) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/2001/documents/hf_jp-ii_apl_20010106_novo-millennio-ineunte.html
+- 28 de março de 2001 (Lc 24, 44) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2001/documents/hf_jp-ii_aud_20010328.html
+- 18 de abril de 2001 (Lc 24, 8-10) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2001/documents/hf_jp-ii_aud_20010418.html
+- 3 de abril de 2002 (Lc 24, 34) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2002/documents/hf_jp-ii_aud_20020403.html
+- Preghiera a Maria, Madre del Redentore (6 aprile 1988) (Lc 24, 31) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880406.html
+- 7 settembre 1988 (Lc 24, 26) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880907.html
+- 25 gennaio 1989 (Lc 24, 9) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890125.html
+- 25 gennaio 1989 (Lc 24, 36-43) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890125.html
+- 25 gennaio 1989 (Lc 24, 39) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890125.html
+- 25 gennaio 1989 (Lc 24, 15-21) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890125.html
+- 1º febbraio 1989 (Lc 24, 5) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890201.html
+- 1º febbraio 1989 (Lc 24, 10) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890201.html
+- 22 febbraio 1989 (Lc 24, 26) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890222.html
+- 1° marzo 1989 (Lc 24, 26-27) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890301.html
+- 12 aprile 1989 (Lc 24, 50-51) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890412.html
+- 12 aprile 1989 (Lc 24, 36-49) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890412.html
+- 31 maggio 1989 (Lc 24, 49) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890531.html
+- 31 maggio 1989 (Lc 24, 49) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890531.html
+- 31 maggio 1989 (Lc 24, 49) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890531.html
+- 21 giugno 1989 (Lc 24, 49) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890621.html
+- 6 settembre 1989 (Lc 24, 29) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890906.html
+- 15 novembre 1989 (Lc 24, 45-47) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19891115.html
+- 28 novembre 1990 (Lc 24, 49) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19901128.html
+- 6 febbraio 1991 (Lc 24, 47) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910206.html
+- 19 giugno 1991 (Lc 24, 52-53) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910619.html
+- 26 giugno 1991 (Lc 24, 49) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910626.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Lc 24, 8-11) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Presbyterorum ordinis (Lc. 24,26 [nota]) — cache/levitico/modernos/papas/vat2-po.html
+- Presbyterorum ordinis (Lc. 24,26 [nota]) — cache/levitico/modernos/papas/vat2-po.html
+- Presbyterorum ordinis (Lc. 24,26 [nota]) — cache/levitico/modernos/papas/vat2-po.html
+- Sacrosanctum Concilium (Lc. 24,47 [nota]) — cache/levitico/modernos/papas/vat2-sc.html
+- Angelus, 8 marzo 2009 (Lc 24,26) — http://www.vatican.va/content/benedict-xvi/it/angelus/2009/documents/hf_ben-xvi_ang_20090308.html
+- Udienza Generale del 2 novembre 2011: La Commemorazione di tutti i fedeli defunti (Lc 24,13-35) — http://www.vatican.va/content/benedict-xvi/it/audiences/2011/documents/hf_ben-xvi_aud_20111102.html
+- Mulieris Dignitatem (15 agosto 1988) (Lc 24, 8-11) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Redemptoris Missio (7 dicembre 1990) (Lc 24,47) — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Udienza Generale dell'8 ottobre 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. III. La Pasqua di Gesù. 10. Riaccendere. «Non ci ardeva forse il cuore nel petto?» (Lc 24,32) (Lc 24,32) — http://www.vatican.va/content/leo-xiv/it/audiences/2025/documents/20251008-udienza-generale.html
+- Udienza Generale dell'8 ottobre 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. III. La Pasqua di Gesù. 10. Riaccendere. «Non ci ardeva forse il cuore nel petto?» (Lc 24,32) (Lc 24,18) — http://www.vatican.va/content/leo-xiv/it/audiences/2025/documents/20251008-udienza-generale.html
+- Udienza Generale dell'8 ottobre 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. III. La Pasqua di Gesù. 10. Riaccendere. «Non ci ardeva forse il cuore nel petto?» (Lc 24,32) (Lc 24,13-27) — http://www.vatican.va/content/leo-xiv/it/audiences/2025/documents/20251008-udienza-generale.html
+- Udienza Generale del 5 agosto 2026 - I Documenti del Concilio Vaticano II. III. Costituzione Sacrosanctum Concilium. 5. La preghiera della Chiesa (Lc 24,27) — http://www.vatican.va/content/leo-xiv/it/audiences/2026/documents/20260805-udienza-generale.html
+- Concelebrazione Eucaristica per il Giubileo dei Giovani (3 agosto 2025) (Lc 24,13-35) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250803-omelia-giubileo-giovani.html
+- Santa Messa in suffragio del defunto Romano Pontefice Francesco e dei Cardinali e Vescovi defunti nel corso dell’anno (3 novembre 2025) (Lc 24,13-35) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20251103-messa-cardinali-defunti.html
+- Santa Messa in occasione della Festa della Beata Vergine Maria di Guadalupe (12 dicembre 2025) (Lc 24, 32) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20251212-messa-guadalupe.html
+- Viaggio Apostolico in Angola: Santa Messa a Kilamba (19 aprile 2026) (Lc 24,13-35) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260419-angola-messa-kilamba.html
+- Ecclesiam Suam (6 agosto 1964) (Lc 24,8 [nota]) — http://www.vatican.va/content/paul-vi/it/encyclicals/documents/hf_p-vi_enc_06081964_ecclesiam.html
+- Lumen gentium (Luc. 24, 45-8) — https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_po.html
+- Udienza Generale del 23 aprile 2014: «Perché cercate tra i morti Colui che è vivo?» (Lc 24,5) — https://www.vatican.va/content/francesco/it/audiences/2014/documents/papa-francesco_20140423_udienza-generale.html
+- Udienza Generale del 23 aprile 2014: «Perché cercate tra i morti Colui che è vivo?» (Lc 24,5) — https://www.vatican.va/content/francesco/it/audiences/2014/documents/papa-francesco_20140423_udienza-generale.html
+- Udienza Generale del 30 aprile 2014: I doni dello Spirito Santo - 2. L'Intelletto (Lc 24,13-27) — https://www.vatican.va/content/francesco/it/audiences/2014/documents/papa-francesco_20140430_udienza-generale.html
+- Udienza Giubilare del 18 giugno 2016: Misericordia e conversione (cfr. Lc 24,45-48) (Lc 24,45-48) — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20160618_udienza-giubilare.html
+- Udienza Generale del 13 dicembre 2017: La Santa Messa - 4. Perché andare a Messa la domenica? (Lc 24,1) — https://www.vatican.va/content/francesco/it/audiences/2017/documents/papa-francesco_20171213_udienza-generale.html
+- Udienza Generale del 14 marzo 2018: La Santa Messa - 13. Liturgia eucaristica. III. "Padre nostro" e frazione del Pane (Lc 24,30-31) — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20180314_udienza-generale.html
+- Udienza Generale del 23 maggio 2018: Catechesi sulla Confermazione. 1. La testimonianza cristiana (Lc 24,49) — https://www.vatican.va/content/francesco/it/audiences/2018/documents/papa-francesco_20180523_udienza-generale.html
+- Udienza Generale del 1° aprile 2020 (Lc 24,16) — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200401_udienza-generale.html
+- Udienza Generale dell'8 aprile 2020 (Lc 24,21) — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200408_udienza-generale.html
+- Udienza Generale del 3 agosto 2022 - Catechesi: Il Viaggio apostolico in Canada (Lc 24,13-35) — https://www.vatican.va/content/francesco/it/audiences/2022/documents/20220803-udienza-generale.html
+- Udienza Generale del 3 agosto 2022 - Catechesi: Il Viaggio apostolico in Canada (Lc 24,45) — https://www.vatican.va/content/francesco/it/audiences/2022/documents/20220803-udienza-generale.html
+- Udienza Generale del 26 aprile 2023 - La passione per l’evangelizzazione: lo zelo apostolico del credente. 12. Testimoni: il monachesimo e la forza dell’intercessione. Gregorio di Narek (Lc 24, 13-35) — https://www.vatican.va/content/francesco/it/audiences/2023/documents/20230426-udienza-generale.html
+- Udienza Generale del 15 novembre 2023 - Catechesi. La passione per l’evangelizzazione: lo zelo apostolico del credente. 26. L’annuncio è gioia (Lc 24,13-35) — https://www.vatican.va/content/francesco/it/audiences/2023/documents/20231115-udienza-generale.html
+- Udienza Generale del 7 febbraio 2024 - Catechesi. I vizi e le virtù. 7. La tristezza (Lc 24,21) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20240207-udienza-generale.html
+- Udienza Generale del 12 giugno 2024 - Ciclo di Catechesi. Lo Spirito e la Sposa. Lo Spirito Santo guida il popolo di Dio incontro a Gesù nostra speranza. 3. «Tutta la Scrittura è ispirata da Dio». Conoscere l’amore di Dio dalle parole di Dio. (Lc 24,45) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20240612-udienza-generale.html
+- Veglia Pasquale nella Notte Santa (30 marzo 2013) (Lc 24,1-3) — https://www.vatican.va/content/francesco/it/homilies/2013/documents/papa-francesco_20130330_veglia-pasquale.html
+- Veglia Pasquale nella Notte Santa (30 marzo 2013) (Lc 24, 5-6) — https://www.vatican.va/content/francesco/it/homilies/2013/documents/papa-francesco_20130330_veglia-pasquale.html
+- Veglia Pasquale nella Notte Santa (30 marzo 2013) (Lc 24,6) — https://www.vatican.va/content/francesco/it/homilies/2013/documents/papa-francesco_20130330_veglia-pasquale.html
+- Veglia Pasquale nella Notte Santa (26 marzo 2016) (Lc 24,12) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160326_omelia-veglia-pasquale.html
+- Santa Messa nella Solennità del Santissimo Corpo e Sangue di Cristo (26 maggio 2016) (Lc 24,35) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160526_omelia-corpus-domini.html
+- Visita Pastorale a Cesena e Bologna: Celebrazione della Santa Messa nello Stadio Dall'Ara (Bologna, 1° ottobre 2017) (Lc 24,32) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20171001_omelia-visitapastorale-bologna.html
+- Cappella Papale in occasione dell'apertura della XV Assemblea Generale Ordinaria del Sinodo dei Vescovi (3 ottobre 2018) (Lc 24,32) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20181003_omelia-inizio-sinodo.html
+- Veglia Pasquale nella Notte Santa (20 aprile 2019) (Lc 24,5) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190420_omelia-vegliapasquale.html
+- Veglia Pasquale nella Notte Santa (20 aprile 2019) (Lc 24,6) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190420_omelia-vegliapasquale.html
+- Domenica delle Palme (10 aprile 2022) (Lc 24,47) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220410-omelia-palme.html
+- Veglia Pasquale nella Notte Santa (16 aprile 2022) (Lc 24,1-10) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220416-omelia-veglia-pasquale.html
+- Viaggio Apostolico in Canada: Santa Messa presso il Santuario Nazionale di Sainte Anne de Beaupré (28 luglio 2022) (Lc 24,29) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220728-omelia-beaupre-canada.html
+- Veglia Pasquale nella Notte Santa (19 aprile 2025) (Lc 24,1-12) — https://www.vatican.va/content/francesco/it/homilies/2025/documents/20250419-omelia-veglia-pasquale.html

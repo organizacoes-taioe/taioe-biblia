@@ -1,0 +1,9 @@
+# Pistas (mod-tomas)
+
+- Santo Tomás, De veritate, q. 24 a. 1 arg. 9: Jo 15,5 («…umanos actus sunt actus meritorii. Cum igitur ad hos homo non sit liberi arbitrii, quia, ut dicitur Ioan. XV, 5, sine me nihil potestis facere, quod de actibus meritoriis intelligitur: videtur quod homo non sit …») — https://www.corpusthomisticum.org/qdv24.html
+- Santo Tomás, De malo, q. 3 a. 14 co.: Jo 15,22 («…ne quod indefinite in sacra Scriptura proponitur, est universaliter accipiendum; sicut quod dicitur Ioan. XV, 22: si non venissem et locutus eis non fuissem, peccatum non haberent, non est sic intelligendum quasi…») — https://www.corpusthomisticum.org/qdm02.html
+- Santo Tomás, III q. 47 a. 5 co.: Jo 15,? («…rtebant, et verbis eius, quibus se Dei filium fatebatur, credere noluerunt. Unde ipse de eis dicit, Ioan. XV, si non venissem, et locutus eis non fuissem, peccatum non haberent, nunc autem excusationem non ha…») — https://www.corpusthomisticum.org/sth4046.html
+- Santo Tomás, Contra Gentiles, lib. 4 cap. 15 n. 1: Jo 15,? («…us sanctus. Huius etiam spiritus sancti processionem quandam sacra Scriptura commemorat. Dicit enim Ioannis 15-26: cum venerit Paraclitus, quem ego mittam vobis a patre, spiritum veritatis, qui a patre procedit…») — https://www.corpusthomisticum.org/scg4001.html
+- Santo Tomás, II-II q. 5 a. 2 arg. 3: Jo 15,? («…. 3 Praeterea, infidelitas videtur esse gravius inter peccata, ut patet per Augustinum, super illud Ioan. XV, si non venissem, et locutus eis non fuissem, peccatum non haberent, nunc autem excusationem non ha…») — https://www.corpusthomisticum.org/sth3001.html
+- Santo Tomás, II-II q. 172 a. 4 arg. 2: Jo 15,? («…[45862] IIª-IIae, q. 172 a. 4 arg. 2 Praeterea, secreta non revelantur nisi amicis, secundum illud Ioan. XV, vos autem dixi amicos, quia omnia quaecumque audivi a patre meo, nota feci vobis. Sed prophetis De…») — https://www.corpusthomisticum.org/sth3171.html
+- Santo Tomás: mais 35 lugar(es) citam Jo 15,?.

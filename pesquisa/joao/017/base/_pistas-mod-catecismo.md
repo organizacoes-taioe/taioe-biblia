@@ -1,0 +1,22 @@
+# Pistas (mod-catecismo)
+
+- Catecismo 2746–2751: a oração sacerdotal de Jesus (Jo 17) — https://www.vatican.va/archive/cathechism_po/index_new/
+- Catecismo n.º 41 cita Jo 17, 6.11.12.26. — https://www.vatican.va/archive/cathechism_po/index_new/p4s1cap3_2697-2758_po.html
+- Catecismo n.º 42 cita Jo 17, 1.5.10.22.23-26. — https://www.vatican.va/archive/cathechism_po/index_new/p4s1cap3_2697-2758_po.html
+- Catecismo n.º 43 cita Jo 17, 2.4.6.9.11.12.24. — https://www.vatican.va/archive/cathechism_po/index_new/p4s1cap3_2697-2758_po.html
+- Catecismo n.º 45 cita Jo 17, 3.6-10.25. — https://www.vatican.va/archive/cathechism_po/index_new/p4s1cap3_2697-2758_po.html
+- Catecismo n.º 53 cita Jo 17, 3. — https://www.vatican.va/archive/cathechism_po/index_new/p3s1cap3_1949-2051_po.html
+- Catecismo n.º 69 cita Jo 17, 6. — https://www.vatican.va/archive/cathechism_po/index_new/p4s2_2759-2865_po.html
+- Catecismo n.º 82 cita Jo 17, 21-23. — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p1s2c1_198-421_po.html
+- Catecismo n.º 83 cita Jo 17, 17-20. — https://www.vatican.va/archive/cathechism_po/index_new/p4s2_2759-2865_po.html
+- Catecismo n.º 141 cita Jo 17, 11. — https://www.vatican.va/archive/cathechism_po/index_new/p4s2_2759-2865_po.html
+- Catecismo n.º 222 cita Jo 17, 17. — https://www.vatican.va/archive/cathechism_po/index_new/ccc_p3s2cap2_2196-2557_po.html
+- Catecismo n.º 401 cita Jo 17, 21-23. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 403 cita Jo 17, 6.26. — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 611 cita Jo 17, 19 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap2_422-682_po.html
+- Catecismo n.º 820 cita Jo 17, 21 — https://www.vatican.va/archive/cathechism_po/index_new/cic-p1s2cap3_683-1065_po.html
+- Catecismo n.º 2812 cita Jo 17, 19 — https://www.vatican.va/archive/cathechism_po/index_new/p4s2_2759-2865_po.html
+- Catecismo n.º 2815 cita Jo 17, 11 — https://www.vatican.va/archive/cathechism_po/index_new/p4s2_2759-2865_po.html
+- Catecismo n.º 2850 cita Jo 17, 15 — https://www.vatican.va/archive/cathechism_po/index_new/p4s2_2759-2865_po.html
+- Catecismo cita Jo 17, 15. — https://www.vatican.va/archive/cathechism_po/index_new/p4s1cap3_2697-2758_po.html
+- Catecismo cita Jo 17, 3 — https://www.vatican.va/archive/cathechism_po/index_new/prologo%201-25_po.html

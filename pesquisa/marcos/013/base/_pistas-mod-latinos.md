@@ -1,0 +1,32 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0355 (cc 7329): «Marc. XIII, 32» (v. 32)
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1235 (cc 21385): «Marc. XIII, 26 (nota de Migne)» (v. 26)
+- Augustinus Hipponensis, Epistulae 185-270 [CSEL], col. 290 (cc 14954): «Marc. 13, 33» (v. 33)
+- Santo Agostinho (354–430): mais 11 lugar(es) que citam ou tratam Mc 13, fora do teto.
+- Ambrosius Mediolanensis, De fide, col. 0688A (cc 21369): «Marc. XIII, 32» (v. 32)
+- Ambrosius Mediolanensis, De fide, col. 0693C (cc 21369): «Marc. XIII, 32» (v. 32)
+- Ambrosius Mediolanensis, De fide, col. 0692B (cc 21369): «Marc. XIII, 32 (nota de Migne)» (v. 32)
+- Hieronymus Stridonensis, Commentaria in Abacuc, col. 1294B (cc 7174): «Marc. XIII» (v. 34)
+- Hieronymus Stridonensis, Adversus Jovinianum, col. 0229A (cc 7149): «Marc. XIII, 14 (nota de Migne)» (v. 14)
+- Hieronymus Stridonensis, De virginitate B. Mariae, col. 0205A (cc 7155): «Marc. XIII, 17» (v. 17)
+- São Jerônimo (c. 347–420), fora do comentário: mais 4 lugar(es) que citam ou tratam Mc 13, fora do teto.
+- Gregorius I, Moralia, col. 1144B (cc 21427): «Marc. XIII, 31 (nota de Migne)» (v. 31)
+- Gregorius I, Moralia II, col. 0713A (cc 8054): «Marc. XIII, 22 (nota de Migne)» (v. 22)
+- Gregorius I, Commentarii in librum I Regum, col. 0151B (cc 21352): «Marc. XIII, 32» (v. 32)
+- São Gregório Magno (c. 540–604): mais 5 lugar(es) que citam ou tratam Mc 13, fora do teto.
+- Hilarius Pictaviensis, De Trinitate, col. 0376A (cc 6871): «Marc. XIII, 31 (nota de Migne)» (v. 31)
+- Hilarius Pictaviensis, De Trinitate, col. 0327C (cc 6871): «Marc. XIII, 32» (v. 32)
+- Hilarius Pictaviensis, De Trinitate, col. 0044A (cc 6871): «Marci XIII, 32» (v. 32)
+- Santo Hilário de Poitiers (c. 310–367): mais 1 lugar(es) que citam ou tratam Mc 13, fora do teto.
+- Cyprianus Carthaginensis, Epistolae de baptismate haereticorum, col. 1119B (cc 96): «Marc. XIII, 6 (nota de Migne)» (v. 6)
+- Cyprianus Carthaginensis, Epistolae de baptismate haereticorum, col. 1162B (cc 96): «Marc. XIII, 6» (v. 6)
+- Cyprianus Carthaginensis, De unitate ecclesiae, col. 0511A (cc 127): «Marc. XIII, 6 (nota de Migne)» (v. 6)
+- Bernardus Claraevallensis, De gradibus humilitatis et superbiae, col. 0947B (cc 11197): «Marc. XIII, 32» (v. 32)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0950C (cc 11258): «Marc. XIII, 21» (v. 21)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0955C (cc 11258): «Marc. XIII, 21» (v. 21)
+- São Bernardo de Claraval (1090–1153): mais 2 lugar(es) que citam ou tratam Mc 13, fora do teto.
+- Beda, Super epistolas Catholicas, col. 0096A (cc 8492): «Marc. XIII» (v. 22)
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0059D (cc 21404): «Marc. XIII, 32 (nota de Migne)» (v. 32)
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0090A (cc 21404): «Marc. XIII, 32» (v. 32)
+- Outros Padres latinos (vários): mais 1 lugar(es) que citam ou tratam Mc 13, fora do teto.

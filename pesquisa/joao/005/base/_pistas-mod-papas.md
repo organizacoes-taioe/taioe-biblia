@@ -1,0 +1,48 @@
+# Pistas (mod-papas)
+
+- Dei verbum (Jo. 5,39), só cita — cache/joao/modernos/papas/vat-ii-dei-verbum.html
+- Lumen gentium (Jo. 5,29), só cita — cache/eclesiastico/modernos/papas/lumen.html
+- 28 marzo 1990 (Gv 5, 24), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900328.html
+- Reconciliatio et Paenitentia (2 de dezembro de 1984) (Jo 5, 27 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html
+- Verbum Domini: Exortação Apostólica Pós-Sinodal sobre a Palavra de Deus na vida e na missão da Igreja (30 de setembro de 2010) (Jo 5, 39), só cita — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20100930_verbum-domini.html
+- 24 giugno 1987 (Gv 5, 36), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870624.html
+- 30 settembre 1987 (Gv 5, 22-23), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870930.html
+- 30 settembre 1987 (Gv 5, 22), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870930.html
+- 4 novembre 1987 (Gv 5, 27-29), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871104.html
+- 27 gennaio 1988 (Gv 5, 22), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880127.html
+- Salvifici Doloris (11 de fevereiro de 1984) (Io. 5, 30 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- Laborem Exercens (14 de setembro de 1981) (Jo 5, 17 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_14091981_laborem-exercens.html
+- Lumen gentium (Gv 5,29), só cita — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Io 5,29), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Salvifici Doloris (11 febbraio 1984) (Io. 5, 30 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- Udienza Generale del 21 febbraio 2007: Mercoledì delle Ceneri (Gv 5,25–28), só cita — http://www.vatican.va/content/benedict-xvi/it/audiences/2007/documents/hf_ben-xvi_aud_20070221.html
+- Udienza Generale del 1° maggio 2013 (Gv 5,17), só cita — https://www.vatican.va/content/francesco/it/audiences/2013/documents/papa-francesco_20130501_udienza-generale.html
+- Santa Messa con Ordinazioni presbiterali (26 aprile 2026) (Gv 5,3), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260426-ordinazioni-presbiterali.html
+- 30 settembre 1987 (Gv 5, 21) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870930.html
+- 30 settembre 1987 (Gv 5, 22) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870930.html
+- 30 settembre 1987 (Gv 5, 45-46) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870930.html
+- 30 settembre 1987 (Gv 5, 22) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870930.html
+- 7 ottobre 1987 (Gv 5, 22) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871007.html
+- 18 novembre 1987 (Gv 5, 17) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871118.html
+- 9 dicembre 1987 (Gv 5, 17) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871209.html
+- 1° giugno 1988 (Gv 5, 36) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880601.html
+- 24 agosto 1988 (Gv 5, 36) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880824.html
+- 28 settembre 1988 (Gv 5, 18) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880928.html
+- 19 aprile 1989 (Gv 5, 22) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890419.html
+- 17 maggio 1989 (Gv 5, 6) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890517.html
+- 28 giugno 1989 (Gv 5, 36) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890628.html
+- 2 agosto 1989 (Gv 5, 37) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890802.html
+- 20 dicembre 1989 (Gv 5, 17) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19891220.html
+- Fides et Ratio (14 de setembro de 1998) (Jo 5, 31-32) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
+- Fides et Ratio (14 de setembro de 1998) (Jo 5, 36) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
+- Evangelium Vitae (25 de março de 1995) (Jo 5, 26) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Jo 5, 44) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Redemptor Hominis (4 de março de 1979) (Jo 5, 26 [nota]) — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_04031979_redemptor-hominis.html
+- Dei verbum (Jo. 5,36) — cache/joao/modernos/papas/vat-ii-dei-verbum.html
+- Udienza Generale del 18 giugno 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. II. La vita di Gesù. Le guarigioni. 10. La guarigione del paralitico. «Gesù, vedendolo giacere e sapendo che da molto tempo era così, gli disse: “Vuoi guarire?”» (Gv 5,6) (Gv 5,6) — http://www.vatican.va/content/leo-xiv/it/audiences/2025/documents/20250618-udienza-generale.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Gv 5,44) — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Udienza Generale del 19 agosto 2020 - Catechesi “Guarire il mondo”: 3. L’opzione preferenziale per i poveri e la virtù della carità (Gv 5,6-9) — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200819_udienza-generale.html
+- Udienza Generale del 19 gennaio 2022 - Catechesi su San Giuseppe: 8. San Giuseppe padre nella tenerezza (Gv 5,19-23 [nota]) — https://www.vatican.va/content/francesco/it/audiences/2022/documents/20220119-udienza-generale.html
+- Udienza Generale del 12 ottobre 2022 - Catechesi sul discernimento. 5. Gli elementi del discernimento. Il desiderio (Gv 5,6) — https://www.vatican.va/content/francesco/it/audiences/2022/documents/20221012-udienza-generale.html
+- Concistoro Ordinario Pubblico per la creazione di tredici Cardinali (5 ottobre 2019) (Gv 5,1-9) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20191005_omelia-concistoro-nuovicardinali.html
+- Quaresima 2022: «Non stanchiamoci di fare il bene; se infatti non desistiamo a suo tempo mieteremo. Poiché dunque ne abbiamo l’occasione, operiamo il bene verso tutti» (Gal 6,9-10a) (Gv 5,29) — https://www.vatican.va/content/francesco/it/messages/lent/documents/20211111-messaggio-quaresima2022.html

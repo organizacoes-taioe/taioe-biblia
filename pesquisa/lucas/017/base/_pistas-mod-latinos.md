@@ -1,0 +1,35 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Sermones de diversis, col. 1610 (cc 7342): «Luc. XVII, 27» (v. 27)
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0968 (cc 7329): «Luc. XVII, 32 (nota de Migne)» (v. 32)
+- Augustinus Hipponensis, Sermones de Scripturis, col. 0494 (cc 7334): «Luc. XVII, 5» (v. 5)
+- Santo Agostinho (354–430): mais 5 lugar(es) que citam ou tratam Lc 17, fora do teto.
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1435B (cc 6966): «Luc. XVII, 7» (v. 7)
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1412C (cc 6966): «Luc. XVII, 7» (v. 7)
+- Ambrosius Mediolanensis, De viduis, col. 0256D (cc 6977): «Luc. XVII, 10» (v. 10)
+- Santo Ambrósio (c. 340–397): mais 9 lugar(es) que citam ou tratam Lc 17, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Epistolam ad Philemonem, col. 0615D (cc 7188): «Luc. XVII, 10 (nota de Migne)» (v. 10)
+- Hieronymus Stridonensis, Epistolae, col. 1191 (cc 7132): «Luc. 17 (nota de Migne)» (v. 31)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0429C (cc 21347): «Luc. XVII, 21 (nota de Migne)» (v. 21)
+- São Jerônimo (c. 347–420), fora do comentário: mais 9 lugar(es) que citam ou tratam Lc 17, fora do teto.
+- Gregorius I, Expositio super Cantica canticorum, col. 0543B (cc 8105): «Luc. XVII, 10» (v. 10)
+- Gregorius I, Regula pastoralis, col. 0083D (cc 21435): «Luc. XVII, 10 (nota de Migne)» (v. 10)
+- Gregorius I, Moralia II, col. 0436A (cc 8054): «Luc. XVII, 10 (nota de Migne)» (v. 10)
+- São Gregório Magno (c. 540–604): mais 7 lugar(es) que citam ou tratam Lc 17, fora do teto.
+- Hilarius Pictaviensis, Commentarius in psalmos XV XXXI XLI, col. 0892D (cc 6864): «Luc. XVII, 7» (v. 7)
+- Hilarius Pictaviensis, Commentarius in psalmos XV XXXI XLI, col. 0902D (cc 6864): «Luc. XVII, 33» (v. 33)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0287B (cc 21450): «Luc. XVII, 20» (v. 20)
+- Santo Hilário de Poitiers (c. 310–367): mais 1 lugar(es) que citam ou tratam Lc 17, fora do teto.
+- Leo I, Sermones, col. 0434A (cc 7631): «Luc. XVII, 15» (v. 15)
+- Leo I, Sermones, col. 0262C (cc 7631): «Luc. XVII, 21» (v. 21)
+- Tertullianus, Adversus Marcionem, col. 0447C (cc 63): «Luc. XVII, 20» (v. 20)
+- Tertullianus, De patientia, col. 1252A (cc 48): «Luc. XVII (nota de Migne)» (v. 1)
+- Tertullianus, Adversus Marcionem, col. 0446B (cc 63): «Luc. XVII (nota de Migne)» (v. 12)
+- Bernardus Claraevallensis, In psalmum Qui habitat, col. 0195A (cc 11246): «Luc. XVII, 10» (v. 10)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0583C (cc 11257): «Luc. XVII, 10» (v. 10)
+- Bernardus Claraevallensis, De adventu Domini, col. 0047B (cc 11210): «Luc. XVII, 10» (v. 10)
+- São Bernardo de Claraval (1090–1153): mais 8 lugar(es) que citam ou tratam Lc 17, fora do teto.
+- Beda, Hexaemeron, col. 0175C (cc 8466): «Luc. XVII, 28» (v. 28)
+- Beda, Hexaemeron, col. 0176A (cc 8466): «Luc. XVII, 31 (nota de Migne)» (v. 31)
+- Beda, Allegorica expositio in Samuelem, col. 0569B (cc 8459): «Luc. XVII (nota de Migne)» (v. 24)
+- Outros Padres latinos (vários): mais 19 lugar(es) que citam ou tratam Lc 17, fora do teto.

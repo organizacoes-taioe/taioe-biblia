@@ -1,0 +1,41 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, De correptione et gratia, col. 0923 (cc 7473): «Joan. VI, 66 (nota de Migne)» (v. 66)
+- Augustinus Hipponensis, Sermones de Scripturis, col. 0320 (cc 7334): «Joan. VI, 29» (v. 29)
+- Augustinus Hipponensis, Epistolae, col. 0914 (cc 7300): «Joan. VI, 40» (v. 40)
+- Santo Agostinho (354–430): mais 35 lugar(es) que citam ou tratam Jo 6, fora do teto.
+- Ambrosius Mediolanensis, De benedictionibus patriarcharum, col. 0686C (cc 6952): «Joan. VI, 48» (v. 48)
+- Ambrosius Mediolanensis, De fide, col. 0582B (cc 21369): «Joan. VI, 44 (nota de Migne)» (v. 44)
+- Ambrosius Mediolanensis, De fide, col. 0576C (cc 21369): «Joan. VI, 51» (v. 51)
+- Santo Ambrósio (c. 340–397): mais 20 lugar(es) que citam ou tratam Jo 6, fora do teto.
+- Hieronymus Stridonensis, Adversus Jovinianum, col. 0326C (cc 7149): «Joan. VI, 55» (v. 55)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0641A (cc 7170): «Joan. VI, 27» (v. 27)
+- Hieronymus Stridonensis, Commentaria in Epistolam ad Titum, col. 0588B (cc 7189): «Joan. VI, 5 (nota de Migne)» (v. 5)
+- São Jerônimo (c. 347–420), fora do comentário: mais 25 lugar(es) que citam ou tratam Jo 6, fora do teto.
+- Gregorius I, Regula pastoralis, col. 0016C (cc 21435): «Joan. VI, 15 (nota de Migne)» (v. 15)
+- Gregorius I, Moralia II, col. 0568C (cc 8054): «Joan. VI, 27 (nota de Migne)» (v. 27)
+- Gregorius I, Moralia, col. 0967D (cc 21427): «Joan. VI, 30» (v. 30)
+- São Gregório Magno (c. 540–604): mais 14 lugar(es) que citam ou tratam Jo 6, fora do teto.
+- Hilarius Pictaviensis, De Trinitate, col. 0248A (cc 6871): «Joan. VI, 57» (v. 57)
+- Hilarius Pictaviensis, De Trinitate, col. 0268A (cc 6871): «Joan., VI, 27» (v. 27)
+- Hilarius Pictaviensis, De Trinitate, col. 0319D (cc 6871): «Joan. VI, 37» (v. 37)
+- Santo Hilário de Poitiers (c. 310–367): mais 19 lugar(es) que citam ou tratam Jo 6, fora do teto.
+- Leo I, Sermones, col. 0452B (cc 7631): «Joan. VI, 54» (v. 54)
+- Leo I, Sermones, col. 0171C (cc 7631): «Joan. VI, 9» (v. 9)
+- Leo I, Sermones, col. 0242C (cc 7631): «Joan. VI, 59» (v. 59)
+- Cyprianus Carthaginensis, De oratione dominica, col. 0531A (cc 125): «Joan. VI, 51» (v. 51)
+- Cyprianus Carthaginensis, De oratione dominica, col. 0529A (cc 125): «Joan. VI, 32 (nota de Migne)» (v. 32)
+- Cyprianus Carthaginensis, Epistolae 2, col. 0405B (cc 130): «Joan. VI, 67 (nota de Migne)» (v. 67)
+- São Cipriano de Cartago (m. 258): mais 4 lugar(es) que citam ou tratam Jo 6, fora do teto.
+- Tertullianus, De resurrectione carnis, col. 0844B (cc 75): «Joan. VI» (v. 27)
+- Tertullianus, De oratione, col. 1160A (cc 47): «Joan., VI, 35 (nota de Migne)» (v. 35)
+- Tertullianus, De carne Christi, col. 0776B (cc 67): «Joan. VI (nota de Migne)» (v. 51)
+- Tertuliano (c. 160–c. 225): mais 5 lugar(es) que citam ou tratam Jo 6, fora do teto.
+- Bernardus Claraevallensis, In Dominica Palmarum, col. 0262A (cc 11218): «Joan. VI, 37 (nota de Migne)» (v. 37)
+- Bernardus Claraevallensis, In die sancto Paschae, col. 0282D (cc 11230): «Joan. VI, 54 (nota de Migne)» (v. 54)
+- Bernardus Claraevallensis, In psalmum Qui habitat, col. 0192A (cc 11246): «Joan. VI, 61» (v. 61)
+- São Bernardo de Claraval (1090–1153): mais 31 lugar(es) que citam ou tratam Jo 6, fora do teto.
+- Gaudentius Brixiensis, Sermones, col. 0859A (cc 7088): «Joan. VI, 61 (nota de Migne)» (v. 61)
+- Eucherius Lugdunensis, Formulae spiritalis intelligentiae, col. 0759D (cc 7549): «Joan. VI, 41 (nota de Migne)» (v. 41)
+- Joannes Cassianus, De incarnatione Christi, col. 0083A (cc 7557): «Joan. VI (nota de Migne)» (v. 62)
+- Outros Padres latinos (vários): mais 50 lugar(es) que citam ou tratam Jo 6, fora do teto.

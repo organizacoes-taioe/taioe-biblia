@@ -1,0 +1,21 @@
+# Pistas (mod-santos)
+
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 1: «Luc. 2» — https://archive.org/details/oeuvresdesaintfr01fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 10: «Luca, II, 21» — https://archive.org/details/oeuvresdesaintfr10fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 14: «Luc, II, 14» — https://archive.org/details/oeuvresdesaintfr14fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 15: «Luc, II, 21» — https://archive.org/details/oeuvresdesaintfr15fran
+- São Francisco de Sales (1567–1622): mais 7 trecho(s) sobre Lc 2 fora do teto.
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 4: «Luc. 2» — https://archive.org/details/obrascue04luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 4: «Luc. 2» — https://archive.org/details/obrascue04luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 13: «Lucae 2:2» — https://archive.org/details/obrascue13luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 13: «Luc. 2. 2» — https://archive.org/details/obrascue13luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado): mais 7 trecho(s) sobre Lc 2 fora do teto.
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 1: «Luc, II, 27» — https://archive.org/details/uvresoratoiresd01boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 2: «Luc. II» — https://archive.org/details/uvresoratoiresd02boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 2: «Luc, ii, 12» — https://archive.org/details/uvresoratoiresd02boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 2: «Luc, II» — https://archive.org/details/uvresoratoiresd02boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo): mais 5 trecho(s) sobre Lc 2 fora do teto.
+- São John Henry Newman (1801–1890), parochial volume7 sermon6: «Luke ii. 51» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), parochial volume8 sermon14: «Luke ii. 25» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), parochial volume8 sermon16: «Luke ii. 8» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), parochial volume8 sermon17: «Luke ii. 10» — https://www.newmanreader.org/works/
