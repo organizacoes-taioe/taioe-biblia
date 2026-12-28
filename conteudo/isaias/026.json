@@ -1,0 +1,40 @@
+{
+ "livro": "isaias",
+ "cap": 26,
+ "estado": "em preparo",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "A cidade forte", "de": 1},
+  {"id": "2", "titulo": "A espera do povo e a ressurreição dos mortos", "de": 7}
+ ],
+ "texto": [
+  {"s": "A cidade forte"},
+  {"v": 1, "l": ["Naquele dia, se cantará este cântico", "na terra de Judá:", "Temos uma cidade forte;", "ele pôs a salvação como muralha e antemuro."]},
+  {"v": 2, "l": ["Abri as portas, para que entre uma nação justa,", "que guarda a fidelidade."], "np": 1},
+  {"v": 3, "l": ["Ao ânimo firme tu guardas em paz,", "em paz, porque confia em ti."]},
+  {"v": 4, "l": ["Confiai no Senhor para sempre,", "pois o Senhor é uma rocha eterna."]},
+  {"v": 5, "l": ["Ele abateu os que habitavam nas alturas,", "humilhou a cidade altiva;", "humilhou-a até o chão,", "lançou-a até o pó."], "np": 1},
+  {"v": 6, "l": ["Pés a pisam,", "os pés dos pobres, os passos dos necessitados."]},
+  {"s": "A espera do povo e a ressurreição dos mortos"},
+  {"v": 7, "l": ["O caminho do justo é reto;", "tu aplanas a vereda do justo."]},
+  {"v": 8, "l": ["Sim, no caminho dos teus julgamentos,", "Senhor, esperamos em ti;", "o desejo da nossa alma é o teu nome e a tua lembrança."]},
+  {"v": 9, "l": ["A minha alma te deseja de noite,", "e o meu espírito dentro de mim te busca de madrugada;", "pois, quando os teus julgamentos se cumprem na terra,", "os habitantes do mundo aprendem a justiça."]},
+  {"v": 10, "l": ["Se se tem piedade do ímpio,", "ele não aprende a justiça;", "na terra da retidão, pratica o mal", "e não vê a majestade do Senhor."], "np": 1},
+  {"v": 11, "l": ["Senhor, a tua mão está levantada, mas eles não a veem;", "que vejam, envergonhados, o teu zelo pelo povo,", "e que o fogo destinado aos teus inimigos os devore."]},
+  {"v": 12, "l": ["Senhor, tu nos darás a paz,", "pois todas as nossas obras, és tu que as realizas por nós."], "np": 1},
+  {"v": 13, "l": ["Senhor, nosso Deus, outros senhores além de ti nos dominaram,", "mas só por ti recordamos o teu nome."]},
+  {"v": 14, "l": ["Os mortos não voltarão a viver,", "as sombras não se levantarão;", "pois tu os castigaste e os destruíste,", "e apagaste toda a sua memória."], "np": 1},
+  {"v": 15, "l": ["Aumentaste a nação, Senhor,", "aumentaste a nação e mostraste a tua glória;", "alargaste todas as fronteiras da terra."]},
+  {"v": 16, "l": ["Senhor, na angústia te procuraram;", "derramaram uma súplica em voz baixa,", "quando o teu castigo caiu sobre eles."], "np": 1},
+  {"v": 17, "l": ["Como a mulher grávida, prestes a dar à luz,", "se contorce e grita nas suas dores,", "assim estivemos nós diante de ti, Senhor."]},
+  {"v": 18, "l": ["Concebemos, sofremos as dores do parto,", "mas foi como se tivéssemos dado à luz o vento;", "não trouxemos a salvação à terra,", "e não nasceram habitantes para o mundo."]},
+  {"v": 19, "l": ["Os teus mortos voltarão a viver,", "os meus cadáveres se levantarão.", "Despertai e cantai, vós que habitais no pó,", "pois o teu orvalho é um orvalho de luz,", "e a terra dará à luz as sombras dos mortos."], "np": 1},
+  {"v": 20, "l": ["Vai, povo meu, entra nos teus quartos", "e fecha as portas atrás de ti;", "esconde-te por um breve instante,", "até que passe a ira."], "np": 1},
+  {"v": 21, "l": ["Pois eis que o Senhor sai da sua morada", "para castigar a iniquidade", "dos habitantes da terra;", "a terra descobrirá o sangue que bebeu", "e não esconderá mais os seus mortos."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 14, "apos": "viver", "texto": "Os mortos são aqui os senhores que tinham dominado o povo (v. 13).", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 19, "apos": "levantarão", "texto": "É um dos poucos textos do Antigo Testamento que falam da ressurreição dos mortos.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}

@@ -1,0 +1,36 @@
+{
+ "livro": "isaias",
+ "cap": 27,
+ "estado": "em preparo",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "A vitória sobre o dragão", "de": 1},
+  {"id": "2", "titulo": "O novo cântico da vinha", "de": 2},
+  {"id": "3", "titulo": "O castigo e o perdão de Jacó", "de": 7},
+  {"id": "4", "titulo": "A reunião dos dispersos", "de": 12}
+ ],
+ "texto": [
+  {"s": "A vitória sobre o dragão"},
+  {"v": 1, "l": ["Naquele dia, o Senhor castigará", "com a sua espada dura, grande e forte,", "o Leviatã, serpente fugidia,", "o Leviatã, serpente tortuosa,", "e matará o dragão que está no mar."]},
+  {"s": "O novo cântico da vinha"},
+  {"v": 2, "l": ["Naquele dia, cantai", "à vinha deliciosa."]},
+  {"v": 3, "l": ["Eu, o Senhor, sou o seu guarda;", "a todo momento eu a rego;", "para que ninguém a danifique,", "eu a guardo noite e dia."]},
+  {"v": 4, "l": ["Já não tenho ira.", "Quem me dera ter espinhos e sarças para combater!", "Eu marcharia contra eles", "e os queimaria todos juntos,"], "np": 1},
+  {"v": 5, "l": ["a não ser que se agarrem à minha proteção", "e façam as pazes comigo,", "façam as pazes comigo."]},
+  {"v": 6, "l": ["Nos dias que virão, Jacó lançará raízes,", "Israel florescerá e brotará,", "e encherão de frutos a face do mundo."], "np": 1},
+  {"s": "O castigo e o perdão de Jacó"},
+  {"v": 7, "l": ["Acaso Deus o feriu como feriu os que o feriam?", "Ou foi morto como foram mortos os que o matavam?"]},
+  {"v": 8, "l": ["Com medida, expulsando-o e desterrando-o, tu o castigaste;", "ele o arrastou com o seu sopro violento, no dia do vento leste."]},
+  {"v": 9, "l": ["Por isso a iniquidade de Jacó será perdoada,", "e este será todo o fruto da remoção do seu pecado:", "quando ele reduzir todas as pedras do altar", "a pedaços, como pedras de cal,", "e não ficarem de pé nem os postes sagrados nem os altares de incenso."], "np": 1},
+  {"v": 10, "l": ["Pois a cidade fortificada ficou deserta,", "morada abandonada e esquecida como o deserto;", "ali pasta o bezerro, ali se deita", "e come os seus ramos."], "np": 1},
+  {"v": 11, "l": ["Quando os seus galhos secam, são quebrados;", "as mulheres vêm e os queimam.", "Pois este não é um povo inteligente;", "por isso o seu Criador não terá compaixão dele,", "e aquele que o formou não lhe mostrará favor."]},
+  {"s": "A reunião dos dispersos"},
+  {"v": 12, "l": ["Naquele dia,", "o Senhor baterá as espigas,", "desde o Rio até a torrente do Egito,", "e vós sereis recolhidos um por um,", "filhos de Israel."]},
+  {"v": 13, "l": ["Naquele dia,", "soará a grande trombeta,", "e virão os que estavam perdidos na terra da Assíria", "e os que tinham sido expulsos para a terra do Egito,", "e adorarão o Senhor", "no monte santo, em Jerusalém."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Leviatã", "texto": "Monstro do mar nas histórias antigas do Oriente, imagem das forças do mal e dos impérios inimigos de Deus.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 12, "apos": "Egito", "texto": "O Rio é o Eufrates; a torrente do Egito marcava o limite sul da terra de Israel.", "origem": "nova"}
+ ],
+ "comentarios": {}
+}
