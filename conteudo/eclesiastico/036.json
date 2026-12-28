@@ -1,0 +1,48 @@
+{
+ "livro": "eclesiastico",
+ "cap": 36,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Oração pela libertação de Israel", "de": 1},
+  {"id": "2", "titulo": "O discernimento", "de": 20},
+  {"id": "3", "titulo": "A escolha da esposa", "de": 23}
+ ],
+ "texto": [
+  {"s": "Oração pela libertação de Israel"},
+  {"v": 1, "l": ["Tem piedade de nós, Deus do universo, olha para nós", "e mostra-nos a luz da tua misericórdia;"]},
+  {"v": 2, "l": ["lança o teu temor sobre as nações", "que não te procuraram,", "para que reconheçam que não há Deus senão tu", "e proclamem as tuas maravilhas."]},
+  {"v": 3, "l": ["Levanta a tua mão contra as nações estrangeiras,", "para que vejam o teu poder."]},
+  {"v": 4, "l": ["Assim como diante delas te mostraste santo em nós,", "assim diante de nós serás engrandecido nelas,"]},
+  {"v": 5, "l": ["para que reconheçam, como nós reconhecemos,", "que não há Deus além de ti, Senhor."]},
+  {"v": 6, "l": ["Renova os sinais e repete os prodígios,"], "np": 1},
+  {"v": 7, "l": ["glorifica a tua mão e o teu braço direito,"]},
+  {"v": 8, "l": ["desperta o teu furor e derrama a tua ira,"]},
+  {"v": 9, "l": ["elimina o adversário e abate o inimigo."]},
+  {"v": 10, "l": ["Apressa o tempo e lembra-te do prazo fixado,", "e que se contem as tuas maravilhas."], "np": 1},
+  {"v": 11, "l": ["Que o fogo da tua ira devore quem escapar,", "e os que maltratam o teu povo encontrem a perdição."]},
+  {"v": 12, "l": ["Esmaga a cabeça dos chefes inimigos,", "que dizem: Não há outro além de nós!"]},
+  {"v": 13, "l": ["Reúne todas as tribos de Jacó", "e dá-lhes de novo a sua herança, como no princípio."], "np": 1},
+  {"v": 14, "l": ["Tem piedade do povo sobre o qual foi invocado o teu nome,", "de Israel, que tornaste semelhante ao teu primogênito."]},
+  {"v": 15, "l": ["Tem piedade da tua cidade santa,", "Jerusalém, lugar do teu repouso."]},
+  {"v": 16, "l": ["Enche Sião com a tua majestade", "e o teu templo com a tua glória."]},
+  {"v": 17, "l": ["Dá testemunho em favor dos que são,", "desde o princípio, as tuas criaturas,", "e cumpre as profecias que foram proferidas em teu nome."], "np": 1},
+  {"v": 18, "l": ["Dá a recompensa aos que esperam em ti,", "para que os teus profetas sejam reconhecidos como fiéis.", "Escuta as orações dos teus servos,"]},
+  {"v": 19, "l": ["segundo a tua benevolência para com o teu povo,", "e guia-nos pelo caminho da justiça,", "para que todos os que habitam a terra saibam", "que tu és o Deus dos séculos."]},
+  {"s": "O discernimento"},
+  {"v": 20, "l": ["O estômago come qualquer alimento,", "mas um alimento é melhor que outro;"]},
+  {"v": 21, "l": ["o paladar reconhece o sabor da caça,", "e o coração sensato, as palavras mentirosas."]},
+  {"v": 22, "l": ["O coração perverso causa tristeza,", "mas o homem experiente lhe dá o troco."]},
+  {"s": "A escolha da esposa"},
+  {"v": 23, "l": ["A mulher aceita qualquer homem por marido,", "mas uma moça é melhor que outra."]},
+  {"v": 24, "l": ["A beleza da mulher alegra o rosto do marido", "e supera tudo o que o homem pode desejar."]},
+  {"v": 25, "l": ["E se, além disso, na sua língua há cuidado,", "doçura e bondade,", "o seu marido é mais feliz que os outros homens."]},
+  {"v": 26, "l": ["Quem tem uma boa mulher começa a ter bens:", "ela é uma ajuda semelhante a ele e uma coluna onde repousar."], "np": 1},
+  {"v": 27, "l": ["Onde não há cerca, a vinha é saqueada,", "e onde não há mulher, o homem vagueia gemendo."]},
+  {"v": 28, "l": ["Quem confia em quem não tem ninho", "e se abriga onde a noite o surpreende,", "como um bandido ágil que salta de cidade em cidade?"]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 23, "texto": "Nota do tradutor: no costume da época, a moça não escolhia o marido.", "origem": "projeto antigo, revista: só o costume"}
+ ],
+ "comentarios": {}
+}
