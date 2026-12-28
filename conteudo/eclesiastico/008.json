@@ -1,0 +1,36 @@
+{
+ "livro": "eclesiastico",
+ "cap": 8,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Prudência nas relações", "de": 1}
+ ],
+ "texto": [
+  {"s": "Prudência nas relações"},
+  {"v": 1, "l": ["Não disputes com um homem poderoso,", "para não caíres nas suas mãos."]},
+  {"v": 2, "l": ["Não brigues com um homem rico,", "para que ele não ponha contra ti o peso do seu dinheiro:"]},
+  {"v": 3, "l": ["pois o ouro perdeu a muitos,", "e a prata chegou a perverter o coração dos reis."]},
+  {"v": 4, "l": ["Não disputes com o homem falador", "e não ponhas lenha no seu fogo."], "np": 1},
+  {"v": 5, "l": ["Não te familiarizes com um homem grosseiro,", "para não seres desprezado pelos príncipes."]},
+  {"v": 6, "l": ["Não desprezes o homem que se afasta do pecado,", "nem o censures;", "lembra-te de que todos merecemos correção."], "np": 1},
+  {"v": 7, "l": ["Não desprezes o homem na sua velhice,", "pois também nós vamos envelhecer."]},
+  {"v": 8, "l": ["Não te alegres com a morte do teu inimigo;", "lembra-te de que todos morremos,", "e não queremos que outros se alegrem com isso."], "np": 1},
+  {"v": 9, "l": ["Não desprezes o que contam os anciãos sábios,", "e ocupa-te com os seus provérbios;"], "np": 1},
+  {"v": 10, "l": ["pois com eles aprenderás a sabedoria e a instrução da inteligência,", "e a servir os grandes sem censura."]},
+  {"v": 11, "l": ["Não deixes escapar o que contam os velhos,", "pois eles aprenderam com os seus pais;"], "np": 1},
+  {"v": 12, "l": ["com eles aprenderás a inteligência", "e a dar a resposta no momento necessário."]},
+  {"v": 13, "l": ["Não acendas as brasas dos pecadores, repreendendo-os,", "para não te queimares na chama do seu fogo."], "np": 1},
+  {"v": 14, "l": ["Não enfrentes o insolente,", "para que ele não fique à espreita das tuas palavras."]},
+  {"v": 15, "l": ["Não emprestes a quem é mais forte do que tu;", "se emprestares, considera o dinheiro perdido."], "np": 1},
+  {"v": 16, "l": ["Não sejas fiador além das tuas posses;", "se ficares por fiador, prepara-te para pagar."]},
+  {"v": 17, "l": ["Não litigues contra um juiz,", "pois ele julga segundo o seu parecer."], "np": 1},
+  {"v": 18, "l": ["Não vás pelo caminho com o temerário,", "para não agravares os teus males:", "ele segue a sua vontade,", "e perecerás com ele pela sua insensatez."], "np": 1},
+  {"v": 19, "l": ["Não brigues com o homem colérico,", "nem vás com ele ao deserto,", "pois o sangue não vale nada aos seus olhos,", "e, onde não houver socorro, ele te abaterá."]},
+  {"v": 20, "l": ["Não te aconselhes com os insensatos,", "pois não serão capazes de guardar o teu segredo."], "np": 1},
+  {"v": 21, "l": ["Diante de um estranho não faças nada que deva ficar em segredo,", "pois não sabes o que ele tramará."]},
+  {"v": 22, "l": ["Não abras o teu coração a qualquer um,", "para não afastares de ti o bem."]}
+ ],
+ "notas": [],
+ "comentarios": {}
+}

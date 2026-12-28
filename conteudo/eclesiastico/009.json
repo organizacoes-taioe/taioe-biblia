@@ -1,0 +1,41 @@
+{
+ "livro": "eclesiastico",
+ "cap": 9,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "As mulheres", "de": 1},
+  {"id": "2", "titulo": "Amigos, poderosos e sábios", "de": 14}
+ ],
+ "texto": [
+  {"s": "As mulheres"},
+  {"v": 1, "l": ["Não tenhas ciúme da mulher que dorme no teu seio,", "para não lhe ensinares uma maldade contra ti."]},
+  {"v": 2, "l": ["Não dês a uma mulher poder sobre a tua alma,", "para que ela não domine a tua força, e fiques humilhado."]},
+  {"v": 3, "l": ["Não te aproximes da mulher leviana,", "para não caíres nas suas redes."], "np": 1},
+  {"v": 4, "l": ["Não frequentes a cantora, nem a escutes,", "para não pereceres pela sua sedução."]},
+  {"v": 5, "l": ["Não fixes o olhar numa virgem,", "para não tropeçares por causa da sua beleza."], "np": 1},
+  {"v": 6, "l": ["Não te entregues às prostitutas de modo algum,", "para não perderes a ti mesmo e a tua herança."]},
+  {"v": 7, "l": ["Não andes olhando pelas ruas da cidade,", "nem vagueies pelas suas praças."], "np": 1},
+  {"v": 8, "l": ["Desvia os olhos da mulher enfeitada", "e não fiques contemplando a beleza alheia."], "np": 1},
+  {"v": 9, "l": ["Por causa da beleza de uma mulher muitos se perderam,", "e por ela a paixão se inflama como o fogo."]},
+  {"v": 12, "l": ["Não te sentes nunca com a mulher de outro,", "nem te reclines com ela à mesa, bebendo vinho,"], "np": 1},
+  {"v": 13, "l": ["para que o teu coração não se incline para ela", "e, com o teu sangue, deslizes para a perdição."]},
+  {"s": "Amigos, poderosos e sábios"},
+  {"v": 14, "l": ["Não abandones o amigo antigo,", "pois o novo não será igual a ele."]},
+  {"v": 15, "l": ["O amigo novo é vinho novo:", "quando envelhecer, o beberás com prazer."]},
+  {"v": 16, "l": ["Não invejes a glória e as riquezas do pecador,", "pois não sabes qual será a sua ruína."], "np": 1},
+  {"v": 17, "l": ["Não te agrade a prosperidade dos injustos,", "sabendo que até a morada dos mortos não ficarão impunes."]},
+  {"v": 18, "l": ["Mantém-te longe do homem que tem o poder de matar,", "e não terás de temer a morte;"], "np": 1},
+  {"v": 19, "l": ["e, se te aproximares dele, não cometas nenhuma falta,", "para que ele não te tire a vida."]},
+  {"v": 20, "l": ["Sabe que andas em companhia da morte,", "pois caminhas no meio de laços", "e andas sobre redes."]},
+  {"v": 21, "l": ["Conforme as tuas forças, relaciona-te com o teu próximo", "e trata com os sábios e os prudentes."], "np": 1},
+  {"v": 22, "l": ["Que os teus pensamentos sejam com os sensatos,", "e toda a tua conversa, sobre os preceitos do Altíssimo."]},
+  {"v": 23, "l": ["Que os homens justos sejam os teus convidados,", "e a tua glória esteja no temor de Deus."]},
+  {"v": 24, "l": ["As obras são louvadas pela mão dos artífices,", "e o chefe do povo, pela sabedoria das suas palavras;", "e a palavra dos anciãos, pelo seu bom senso."], "np": 1},
+  {"v": 25, "l": ["O falador é temido na sua cidade,", "e o temerário no falar será odiado."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 9, "apos": "fogo", "texto": "Os versículos 10 e 11 só existem em edições latinas antigas e não entram na numeração de hoje.", "origem": "projeto antigo, revista: explica o salto na numeração"}
+ ],
+ "comentarios": {}
+}
