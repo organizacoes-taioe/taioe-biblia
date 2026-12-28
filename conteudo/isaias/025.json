@@ -1,0 +1,30 @@
+{
+ "livro": "isaias",
+ "cap": 25,
+ "estado": "em preparo",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Hino de ação de graças", "de": 1},
+  {"id": "2", "titulo": "O banquete no monte", "de": 6}
+ ],
+ "texto": [
+  {"s": "Hino de ação de graças"},
+  {"v": 1, "l": ["Senhor, tu és o meu Deus;", "eu te exaltarei, louvarei o teu nome,", "pois realizaste maravilhas,", "projetos antigos, firmes e fiéis."]},
+  {"v": 2, "l": ["Pois fizeste da cidade um monte de pedras,", "da cidade fortificada, uma ruína;", "a fortaleza dos estrangeiros já não é uma cidade", "e nunca mais será reconstruída."]},
+  {"v": 3, "l": ["Por isso um povo forte te glorifica,", "a cidade das nações poderosas te teme;"]},
+  {"v": 4, "l": ["pois foste um refúgio para o pobre,", "um refúgio para o necessitado na sua angústia,", "abrigo contra a tempestade,", "sombra contra o calor.", "Pois o sopro dos tiranos", "é como a tempestade contra um muro."], "np": 1},
+  {"v": 5, "l": ["Como o calor na terra seca,", "abates o tumulto dos estrangeiros;", "como o calor sob a sombra de uma nuvem,", "fazes calar o canto dos tiranos."]},
+  {"s": "O banquete no monte"},
+  {"v": 6, "l": ["O Senhor dos exércitos oferecerá", "a todos os povos, neste monte,", "um banquete de carnes gordas,", "um banquete de vinhos velhos,", "de carnes gordas e saborosas,", "de vinhos velhos e refinados."]},
+  {"v": 7, "l": ["Neste monte ele destruirá", "o véu que cobre todos os povos,", "o manto estendido sobre todas as nações."]},
+  {"v": 8, "l": ["Ele destruirá a morte para sempre;", "o Senhor Deus enxugará as lágrimas de todos os rostos", "e tirará de toda a terra a vergonha do seu povo,", "pois o Senhor falou."]},
+  {"v": 9, "l": ["Naquele dia se dirá:", "Eis o nosso Deus,", "em quem esperamos para que nos salvasse;", "este é o Senhor, em quem esperamos:", "exultemos e alegremo-nos com a sua salvação."], "np": 1},
+  {"v": 10, "l": ["Pois a mão do Senhor repousará sobre este monte.", "Mas Moab será pisado no seu lugar,", "como se pisa a palha na água do estrume;"], "np": 1},
+  {"v": 11, "l": ["ele estenderá as mãos no meio dela,", "como o nadador as estende para nadar;", "mas o Senhor humilhará o seu orgulho,", "apesar da habilidade das suas mãos."]},
+  {"v": 12, "l": ["As tuas altas muralhas fortificadas,", "ele as abateu, derrubou, lançou por terra, até o pó."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 8, "apos": "sempre", "texto": "São Paulo cita este versículo ao falar da ressurreição dos mortos (1Cor 15,54), e o trecho é uma das leituras da Missa pelos falecidos.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}

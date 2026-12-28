@@ -1,0 +1,54 @@
+{
+ "livro": "isaias",
+ "cap": 24,
+ "estado": "em preparo",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "O julgamento da terra", "de": 1}
+ ],
+ "texto": [
+  {"s": "O julgamento da terra"},
+  {"v": 1, "l": ["Eis que o Senhor devasta a terra e a arrasa,", "transtorna a sua face", "e dispersa os seus habitantes."]},
+  {"v": 2, "l": ["Será o mesmo para o povo e para o sacerdote,", "para o escravo e para o seu senhor,", "para a escrava e para a sua senhora,", "para o comprador e para o vendedor,", "para quem empresta e para quem toma emprestado,", "para o credor e para o devedor."]},
+  {"v": 3, "l": ["A terra será totalmente devastada,", "completamente saqueada,", "pois o Senhor pronunciou esta palavra."]},
+  {"v": 4, "l": ["A terra está de luto, murcha;", "o mundo definha, murcha;", "definham os grandes do povo da terra."], "np": 1},
+  {"v": 5, "l": ["A terra foi profanada pelos seus habitantes,", "pois transgrediram as leis,", "violaram os decretos,", "romperam a aliança eterna."]},
+  {"v": 6, "l": ["Por isso a maldição devora a terra,", "e os seus habitantes pagam a pena;", "por isso os habitantes da terra são queimados,", "e restam poucos homens."]},
+  {"v": 7, "l": ["O vinho novo está de luto, a videira murcha,", "gemem todos os que tinham o coração alegre."], "np": 1},
+  {"v": 8, "l": ["Cessou a alegria dos tamborins,", "acabou o barulho dos que festejam,", "cessou a alegria da cítara;"]},
+  {"v": 9, "l": ["já não bebem vinho entre canções,", "a bebida é amarga para os que a bebem."]},
+  {"v": 10, "l": ["A cidade do caos está destruída,", "todas as casas estão fechadas, e ninguém entra;"], "np": 1},
+  {"v": 11, "l": ["nas ruas gritam por causa do vinho,", "toda a alegria se escureceu,", "o júbilo foi banido da terra."]},
+  {"v": 12, "l": ["Na cidade só resta a desolação,", "e a porta foi despedaçada em ruínas."]},
+  {"v": 13, "l": ["Pois assim acontecerá no meio da terra,", "no meio dos povos:", "como quando se sacode a oliveira,", "como os rebuscos quando acaba a vindima."], "np": 1},
+  {"v": 14, "l": ["Eles levantam a voz e gritam de alegria,", "do lado do mar aclamam a majestade do Senhor."], "np": 1},
+  {"v": 15, "l": ["Por isso, nas regiões da luz, glorificai o Senhor;", "nas ilhas do mar, o nome do Senhor, Deus de Israel."]},
+  {"v": 16, "l": ["Dos confins da terra ouvimos cânticos:", "Glória ao justo!", "Mas eu disse: O meu segredo é para mim,", "o meu segredo é para mim!", "Ai de mim!", "Os traidores traem,", "os traidores traem com traição."], "np": 1},
+  {"v": 17, "l": ["Terror, cova e laço", "sobre ti, habitante da terra!"], "np": 1},
+  {"v": 18, "l": ["Quem fugir do grito de terror", "cairá na cova;", "quem subir da cova", "será apanhado no laço.", "Pois as comportas do alto se abrirão,", "e os fundamentos da terra tremerão."]},
+  {"v": 19, "l": ["A terra se quebra em pedaços,", "a terra se desfaz em fendas,", "a terra treme com violência;"]},
+  {"v": 20, "l": ["a terra cambaleia como um bêbado", "e balança como uma choupana;", "o seu pecado pesa sobre ela;", "ela cairá e não se levantará mais."]},
+  {"v": 21, "l": ["Naquele dia,", "o Senhor castigará no alto o exército do céu,", "e na terra os reis da terra;"], "np": 1},
+  {"v": 22, "l": ["serão reunidos, presos numa cova,", "encerrados numa prisão,", "e depois de muitos dias serão castigados."]},
+  {"v": 23, "l": ["A lua ficará envergonhada, e o sol, confuso,", "pois o Senhor dos exércitos reinará no monte Sião e em Jerusalém,", "e a sua glória brilhará diante dos seus anciãos."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "Os capítulos 24 a 27 deixam os oráculos contra cada povo e falam do julgamento do mundo inteiro.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 5, "apos": "eterna", "texto": "Talvez a aliança com Noé, que abrange toda a humanidade (Gn 9,16).", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {},
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "is-24-16-segredo",
+    "ref": "Is 24,16",
+    "titulo": "Is 24,16: «O meu segredo é para mim» ou «Estou definhando»?",
+    "contexto": "A palavra hebraica (*razi*) é rara e pode vir de «segredo» ou de «magreza, definhamento». A Vulgata e a Nova Vulgata trazem «secretum meum mihi», «o meu segredo é para mim», a forma que os Padres e os santos comentam. Muitas traduções de hoje preferem o definhamento, que combina com o «Ai de mim!» que vem logo depois.",
+    "opcoes": [
+     {"id": "a", "texto": "«O meu segredo é para mim, / o meu segredo é para mim!»", "nota": "A leitura da Vulgata e da Nova Vulgata, citada pelos santos.", "recomendada": true},
+     {"id": "b", "texto": "«Estou definhando, estou definhando!»", "nota": "Combina com o lamento; os comentários sobre o segredo sairiam."}
+    ]
+   }
+  ]
+ }
+}

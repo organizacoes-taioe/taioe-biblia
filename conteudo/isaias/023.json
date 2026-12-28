@@ -1,0 +1,34 @@
+{
+ "livro": "isaias",
+ "cap": 23,
+ "estado": "em preparo",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Oráculo contra Tiro e Sidônia", "de": 1}
+ ],
+ "texto": [
+  {"s": "Oráculo contra Tiro e Sidônia"},
+  {"v": 1, "l": ["Oráculo contra Tiro.", "Gemei, navios de Társis,", "pois ela foi devastada:", "já não há casa nem entrada;", "da terra de Quitim lhes veio a notícia."]},
+  {"v": 2, "l": ["Calai-vos, habitantes do litoral,", "que os comerciantes de Sidônia enchiam,", "atravessando o mar."]},
+  {"v": 3, "l": ["Por muitas águas,", "o grão do Nilo, a colheita do rio, era a sua renda,", "e ela era o mercado das nações."]},
+  {"v": 4, "l": ["Envergonha-te, Sidônia, pois o mar falou,", "a fortaleza do mar disse:", "Não senti as dores do parto nem dei à luz,", "não criei rapazes", "nem eduquei moças."], "np": 1},
+  {"v": 5, "l": ["Quando a notícia chegar ao Egito,", "se angustiarão com a notícia de Tiro."]},
+  {"v": 6, "l": ["Passai a Társis,", "gemei, habitantes do litoral!"], "np": 1},
+  {"v": 7, "l": ["É esta a vossa cidade alegre,", "cuja origem vem dos tempos antigos,", "cujos pés a levavam para longe,", "para se estabelecer em terras distantes?"]},
+  {"v": 8, "l": ["Quem decidiu isto", "contra Tiro, a que distribuía coroas,", "cujos comerciantes eram príncipes,", "e os seus negociantes, os grandes da terra?"], "np": 1},
+  {"v": 9, "l": ["Foi o Senhor dos exércitos que o decidiu,", "para profanar o orgulho de toda glória", "e rebaixar todos os grandes da terra."]},
+  {"v": 10, "l": ["Atravessa a tua terra como o Nilo,", "filha de Társis: já não há barreira."], "np": 1},
+  {"v": 11, "l": ["Ele estendeu a mão sobre o mar,", "fez tremer os reinos;", "o Senhor deu ordem contra Canaã,", "para destruir as suas fortalezas."]},
+  {"v": 12, "l": ["E disse: Não continuarás a te alegrar,", "virgem violentada, filha de Sidônia!", "Levanta-te, passa a Quitim:", "nem lá encontrarás descanso."]},
+  {"v": 13, "l": ["Eis a terra dos caldeus:", "esse povo já não existe;", "a Assíria a destinou às feras do deserto.", "Levantaram as suas torres de assalto,", "demoliram os seus palácios,", "reduziram-na a ruínas."], "np": 1},
+  {"v": 14, "l": ["Gemei, navios de Társis,", "pois a vossa fortaleza foi destruída."]},
+  {"v": 15, "t": "Naquele dia, Tiro será esquecida durante setenta anos, a duração da vida de um rei. Depois de setenta anos, acontecerá a Tiro como na canção da prostituta:", "np": 1},
+  {"v": 16, "l": ["Toma a cítara, percorre a cidade,", "prostituta esquecida!", "Toca bem, repete as canções,", "para que se lembrem de ti."]},
+  {"v": 17, "t": "Depois de setenta anos, o Senhor visitará Tiro, e ela voltará a receber o seu salário e se prostituirá com todos os reinos do mundo, sobre a face da terra.", "np": 1},
+  {"v": 18, "t": "Mas o seu lucro e o seu salário serão consagrados ao Senhor; não serão entesourados nem guardados, pois o seu lucro será para os que habitam diante do Senhor, para que comam até se saciar e se vistam com esplendor."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Társis", "texto": "Tiro e Sidônia eram os grandes portos dos fenícios, no atual Líbano. Társis, o destino distante dos seus navios, ficava talvez na Espanha; Quitim é Chipre.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}

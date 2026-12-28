@@ -1,0 +1,39 @@
+{
+ "livro": "isaias",
+ "cap": 21,
+ "estado": "em preparo",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "A queda da Babilônia", "de": 1},
+  {"id": "2", "titulo": "Contra Duma e a Arábia", "de": 11}
+ ],
+ "texto": [
+  {"s": "A queda da Babilônia"},
+  {"v": 1, "l": ["Oráculo contra o deserto do mar.", "Como os furacões que varrem o Negueb,", "ele vem do deserto, de uma terra terrível."]},
+  {"v": 2, "l": ["Uma visão dura me foi anunciada:", "o traidor trai,", "o devastador devasta.", "Sobe, Elam! Cerca, Média!", "Fiz cessar todos os gemidos."]},
+  {"v": 3, "l": ["Por isso os meus rins se enchem de tremor,", "as dores se apoderam de mim, como as dores da mulher que dá à luz;", "estou transtornado demais para ouvir,", "apavorado demais para ver."], "np": 1},
+  {"v": 4, "l": ["O meu coração vacila,", "o terror me invade;", "o crepúsculo que eu desejava", "se transformou em pavor para mim."]},
+  {"v": 5, "l": ["Põem a mesa,", "estendem os tapetes, comem, bebem.", "De pé, chefes!", "Untai os escudos!"], "np": 1},
+  {"v": 6, "l": ["Pois assim me disse o Senhor:", "Vai, coloca uma sentinela;", "que ela anuncie o que vir."], "np": 1},
+  {"v": 7, "l": ["Se vir carros, parelhas de cavaleiros,", "gente montada em jumentos, gente montada em camelos,", "que preste atenção, muita atenção."]},
+  {"v": 8, "l": ["Então a sentinela gritou como um leão:", "Senhor, no posto de observação", "estou de pé o dia inteiro,", "e no meu posto de guarda", "fico todas as noites."], "np": 1},
+  {"v": 9, "l": ["E eis que vêm homens em carros,", "parelhas de cavaleiros.", "Então ela tomou a palavra e disse:", "Caiu, caiu Babilônia,", "e todas as imagens dos seus deuses", "estão despedaçadas por terra."], "np": 1},
+  {"v": 10, "l": ["Ó meu povo trilhado, filho da minha eira,", "o que ouvi do Senhor dos exércitos, o Deus de Israel,", "eu vos anunciei."], "np": 1},
+  {"s": "Contra Duma e a Arábia"},
+  {"v": 11, "l": ["Oráculo contra Duma.", "Alguém me chama de Seir:", "Sentinela, quanto falta da noite?", "Sentinela, quanto falta da noite?"]},
+  {"v": 12, "l": ["A sentinela responde:", "Vem a manhã, mas também a noite;", "se quereis perguntar, perguntai;", "voltai, vinde."]},
+  {"v": 13, "l": ["Oráculo contra a Arábia.", "Nos bosques da Arábia passareis a noite,", "caravanas de Dedan."]},
+  {"v": 14, "l": ["Ao encontro do sedento levai água,", "habitantes da terra de Tema;", "ide com pão ao encontro do fugitivo."], "np": 1},
+  {"v": 15, "l": ["Pois fogem diante das espadas,", "diante da espada desembainhada,", "diante do arco retesado,", "diante da violência da batalha."]},
+  {"v": 16, "t": "Pois assim me disse o Senhor: Dentro de um ano, contado como o ano de um assalariado, desaparecerá toda a glória de Cedar;", "np": 1},
+  {"v": 17, "t": "e o que restar do número dos arqueiros, dos valentes filhos de Cedar, será pouca coisa, pois o Senhor, Deus de Israel, falou."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "mar", "texto": "O deserto do mar é a Babilônia, situada numa planície de rios e pântanos.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 2, "apos": "Média", "texto": "Elam e Média, povos a leste da Babilônia, lutaram ao lado dos persas que a tomaram, em 539 antes de Cristo.", "origem": "projeto antigo, revista"},
+  {"id": "n03", "v": 5, "apos": "escudos", "texto": "Untar os escudos de couro com óleo era um preparativo para o combate.", "origem": "projeto antigo"},
+  {"id": "n04", "v": 11, "apos": "Duma", "texto": "Duma designa aqui Edom, a terra de Seir, ao sul do mar Morto.", "origem": "projeto antigo, revista"},
+  {"id": "n05", "v": 13, "apos": "Dedan", "texto": "Dedan e Tema (v. 14) eram oásis do norte da Arábia, no caminho das caravanas; Cedar (v. 16), uma tribo da mesma região.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}
