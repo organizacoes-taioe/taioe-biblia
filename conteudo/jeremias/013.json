@@ -1,0 +1,178 @@
+{
+ "livro": "jeremias",
+ "cap": 13,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "O cinto de linho", "de": 1},
+  {"id": "2", "titulo": "Os jarros cheios de vinho", "de": 12},
+  {"id": "3", "titulo": "Advertência antes das trevas", "de": 15}
+ ],
+ "texto": [
+  {"s": "O cinto de linho"},
+  {"v": 1, "t": "Assim me disse o Senhor: Vai comprar um cinto de linho, põe-no na cintura, mas não o molhes na água."},
+  {"v": 2, "t": "Comprei o cinto, conforme a palavra do Senhor, e o pus na cintura."},
+  {"v": 3, "t": "A palavra do Senhor me foi dirigida uma segunda vez:"},
+  {"v": 4, "t": "Toma o cinto que compraste e que tens na cintura, levanta-te, vai até o Eufrates e esconde-o ali, na fenda de uma rocha."},
+  {"v": 5, "t": "Fui e o escondi junto ao Eufrates, como o Senhor me tinha ordenado."},
+  {"v": 6, "t": "Depois de muitos dias, o Senhor me disse: Levanta-te, vai até o Eufrates e tira dali o cinto que te mandei esconder."},
+  {"v": 7, "t": "Fui até o Eufrates, cavei e tirei o cinto do lugar onde o tinha escondido; e eis que o cinto estava apodrecido, não servia para mais nada."},
+  {"v": 8, "t": "Então a palavra do Senhor me foi dirigida:"},
+  {"v": 9, "t": "Assim diz o Senhor: Assim farei apodrecer o orgulho de Judá e o grande orgulho de Jerusalém."},
+  {"v": 10, "t": "Este povo perverso, que recusa escutar as minhas palavras, que segue a obstinação do seu coração e corre atrás de outros deuses para servi-los e adorá-los, será como este cinto, que não serve para nada."},
+  {"v": 11, "t": "Pois, assim como o cinto se ajusta à cintura do homem, assim eu tinha ajustado a mim toda a casa de Israel e toda a casa de Judá, oráculo do Senhor, para que fossem o meu povo, o meu renome, o meu louvor e a minha glória; mas eles não me escutaram."},
+  {"s": "Os jarros cheios de vinho"},
+  {"v": 12, "t": "Tu lhes dirás esta palavra: Assim diz o Senhor, o Deus de Israel: Todo jarro se enche de vinho. E eles te responderão: Acaso não sabemos que todo jarro se enche de vinho?"},
+  {"v": 13, "t": "Então lhes dirás: Assim diz o Senhor: Eis que vou encher de embriaguez todos os habitantes desta terra, os reis que se sentam no trono de Davi, os sacerdotes, os profetas e todos os habitantes de Jerusalém;"},
+  {"v": 14, "t": "e os despedaçarei uns contra os outros, os pais junto com os filhos, oráculo do Senhor; não terei piedade, nem pouparei, nem terei compaixão que me impeça de destruí-los."},
+  {"s": "Advertência antes das trevas"},
+  {"v": 15, "l": ["Escutai e prestai atenção, não sejais orgulhosos,", "pois o Senhor falou."]},
+  {"v": 16, "l": ["Dai glória ao Senhor, vosso Deus,", "antes que ele traga as trevas,", "antes que os vossos pés tropecem", "nos montes, ao anoitecer;", "esperareis a luz,", "mas ele a transformará em sombra da morte", "e a mudará em escuridão."], "np": 1},
+  {"v": 17, "l": ["Se não escutardes,", "a minha alma chorará em segredo", "por causa do vosso orgulho;", "os meus olhos hão de chorar e chorar", "e se desfarão em lágrimas,", "porque o rebanho do Senhor foi levado cativo."], "np": 1},
+  {"v": 18, "l": ["Dize ao rei e à rainha-mãe:", "Sentai-vos no chão,", "pois caiu da vossa cabeça", "a vossa coroa gloriosa."], "np": 1},
+  {"v": 19, "l": ["As cidades do Negueb estão fechadas,", "e não há quem as abra;", "todo Judá foi deportado,", "deportado por completo."], "np": 1},
+  {"v": 20, "l": ["Ergue os olhos e vê", "os que vêm do norte:", "onde está o rebanho que te foi confiado,", "as tuas ovelhas magníficas?"], "np": 1},
+  {"v": 21, "l": ["Que dirás quando ele puser sobre ti como chefes", "os amigos que tu mesma instruíste contra ti?", "Não se apoderarão de ti as dores,", "como da mulher em trabalho de parto?"], "np": 1},
+  {"v": 22, "l": ["E, se disseres no teu coração:", "Por que me aconteceu isto?,", "é pela multidão das tuas iniquidades", "que foram levantadas as tuas saias", "e violentados os teus calcanhares."], "np": 1},
+  {"v": 23, "l": ["Pode um etíope mudar a sua pele,", "ou um leopardo as suas manchas?", "Então também vós podereis fazer o bem,", "vós que estais acostumados a fazer o mal."], "np": 1},
+  {"v": 24, "l": ["Eu os dispersarei como a palha", "levada pelo vento do deserto."], "np": 1},
+  {"v": 25, "l": ["Esta é a tua sorte, a parte que te medi,", "oráculo do Senhor,", "porque te esqueceste de mim", "e confiaste na mentira."], "np": 1},
+  {"v": 26, "l": ["Também eu levantarei as tuas saias até o rosto,", "e a tua vergonha será vista:"], "np": 1},
+  {"v": 27, "l": ["os teus adultérios e os teus relinchos,", "a infâmia da tua prostituição.", "Sobre as colinas, no campo,", "vi as tuas abominações.", "Ai de ti, Jerusalém! Não te purificarás?", "Até quando ainda?"], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "cinto de linho", "texto": "Peça de pano que se usava junto ao corpo, em volta dos rins.", "origem": "nova"},
+  {"id": "n02", "v": 4, "apos": "Eufrates", "texto": "O Eufrates, o rio da Babilônia, fica a centenas de quilômetros de Jerusalém.", "origem": "projeto antigo, refeita"},
+  {"id": "n03", "v": 18, "apos": "rainha-mãe", "texto": "Provavelmente o rei Joaquin e a sua mãe, Noestã, levados para a Babilônia em 597 antes de Cristo.", "origem": "projeto antigo, revista"},
+  {"id": "n04", "v": 22, "apos": "calcanhares", "texto": "Nota do tradutor: a cidade conquistada é descrita como uma mulher violentada; «calcanhares» é um eufemismo.", "origem": "projeto antigo, encurtada"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "unido-a-cintura",
+     "titulo": "O cinto junto ao corpo: Deus quis unir a si o seu povo",
+     "versiculos": [1, 2, 11],
+     "itens": [
+      {"id": "maldonado-jr13-cinto-de-linho-sobre-a-carne", "autor": "João Maldonado", "sobre": "jesuíta espanhol (1533–1583), exegeta em Paris e comentador dos Evangelhos e dos profetas", "obra": "Comentário a Jeremias (Commentarii in Ieremiam)", "passagem": "capítulo 13, sobre o versículo 1 (Commentarii in prophetas IV, 1611)", "texto": "Quer que seja de linho para significar que não se devia vestir por cima da roupa, mas sobre a carne. O que queremos ter muito unido a nós e guardar com o maior cuidado, cingimos aos rins, como os viajantes cingem em volta dos rins o dinheiro, bem seguro num cinto de linho.", "link": "https://archive.org/details/bub_gb_8j4zAlz1BPIC", "original": "lineum autem esse vult, vt significet, non esse super vestem, sed super carnem induendum. Quod nobis coniunctissimum esse, ac diligentissime seruare volumus ad lumbos cingimus, sicut viatores pecuniam lineo cingulo inuolutam secus lumbos circumcingunt."},
+      {"id": "jeronimo-jr13-1-santo-e-o-cinto", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Jeremias (Commentaria in Jeremiam)", "passagem": "livro III, PL 24, col. 764A", "texto": "Também todo homem santo é o cinto de Deus: tirado da terra e do barro da terra, é unido à companhia de Deus; e de certo modo cobre e envolve com maior cuidado o que na Igreja dele parece menos decoroso, para que não fique exposto às mordidas dos pagãos e dos hereges.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInJe", "original": "Omnis quoque vir sanctus lumbare Dei est, qui assumptus de terra et de terrae limo, Dei consortio copulatur, et quodammodo quae in Ecclesia ejus videntur obscena, majori diligentia operit, atque circumdat, ne gentilium et haereticorum morsibus pateant"},
+      {"id": "teodoreto-jr13-11-excesso-de-bondade", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Interpretação de Jeremias (Interpretatio in Jeremiam)", "passagem": "sobre Jr 13,11 (PG 81, col. 585)", "texto": "Com o que foi dito, mostrou o excesso da sua bondade e ensinou o modo da união: ele quis torná-los ilustres e admirados, mas eles, pela transgressão da lei, atraíram sobre si a desonra.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Jeremiam.pdf", "original": "Τὴν ὑπερβολὴν τῆς ἀγαθό τητος διὰ τῶν εἰρημένων ἐδήλωσε, καὶ τῆς συν αφείας τὸν τρόπον ἐδίδαξε, καὶ ὅτι αὐτὸς μὲν ἠβουλήθη περιφανεῖς αὐτοὺς καὶ περιβλέπτους ἀποφῆναι, αὐ τοὶ δὲ διὰ τῆς παρανομίας ἐπεσπάσαντο τὰ ὀνείδη"},
+      {"id": "tomas-jr13-deus-procura-primeiro-o-povo", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário a Jeremias (In Jeremiam prophetam expositio)", "passagem": "capítulo 13, lição 1 (Corpus Thomisticum)", "texto": "Primeiro, significa-se que o povo é acolhido na familiaridade divina, onde se põe a ordem do Senhor: «Vai», ao pé da letra, ao lugar em que se vendem tais coisas: porque o próprio Deus foi o primeiro a vir ao povo. 1Jo 4: «não como se nós tivéssemos amado a Deus, mas porque ele nos amou primeiro».", "link": "https://www.corpusthomisticum.org/cph.html", "original": "Primo significatur populi assumptio ad divinam familiaritatem, ubi ponitur domini jussio: vade, ad litteram ad locum ubi talia venduntur: quia ipse Deus prior ad populum venit. 1 Joan. 4: non quasi nos dilexerimus Deum; sed quoniam ipse prior dilexit nos."}
+     ]
+    },
+    {
+     "id": "cinto-apodrecido",
+     "titulo": "O cinto apodrecido no Eufrates: a alma que se afasta de Deus",
+     "versiculos": [4, 5, 6, 7, 9, 10],
+     "itens": [
+      {"id": "jeronimo-jr13-7-beleza-que-nao-volta", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Jeremias (Commentaria in Jeremiam)", "passagem": "livro III, PL 24, col. 764B", "texto": "Se este cinto tocar na água e atravessar as correntes do Eufrates, de modo que se encharque das águas da Assíria, perde a força de antes, apodrece e se desfaz. E, ainda que volte ao uso de Deus, não pode ter a beleza de antes, não por dureza de Deus, mas por culpa própria.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInJe", "original": "Quod lumbare si aquam tetigerit, et Euphratis fluenta transierit, ita ut Assyriae regionis humoribus imbuatur, perdit pristinam fortitudinem, et computrescit, atque dissolvitur. Et quamvis in usum Dei redeat, tamen pristinam pulchritudinem habere non potest, non duritia Dei, sed suo vitio"},
+      {"id": "jeronimo-jr13-11-guardar-se-junto-a-deus", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Jeremias (Commentaria in Jeremiam)", "passagem": "livro III, PL 24, col. 764C", "texto": "Tome cuidado, pois, quem pode dizer: «Para mim, o bem é estar unido a Deus»; não seja que por negligência se separe da cintura dele e atravesse o Eufrates.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInJe", "original": "Caveat ergo qui potest dicere: Mihi autem adhaerere Deo bonum est, ne forte per negligentiam ab illius renibus separetur, et transeat Euphratem"},
+      {"id": "lapide-jr13-santo-cinto-que-apodrece", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Jeremias (Commentaria in Ieremiam prophetam)", "passagem": "capítulo 13, sobre os versículos 7-10 (Paris, Vivès, t. XII, 1866)", "texto": "Em sentido místico, todo santo é o «cinto» de Deus; mas, quando peca, é levado para os babilônios, isto é, para o reino do demônio, e, se persiste nos vícios, apodrece de tal modo que não pode voltar ao uso e ao cingidouro do Senhor.", "link": "https://archive.org/details/commentariainscr12lapi", "original": "mystice omnis sanctus est « lumbare » Dei; sed cum peccat, in Babylonios ducitur, id est in regnum dæmonis, et si pergit in vitiis, ita putrescit, ut in usum et cinctorium Domini redire non possit."}
+     ]
+    },
+    {
+     "id": "clero-cinto",
+     "titulo": "O cinto de Cristo: a santidade pedida aos ministros da Igreja",
+     "versiculos": [10, 11],
+     "itens": [
+      {"id": "pedro-damiao-jr13-10-clero-cinto-de-cristo", "autor": "São Pedro Damião", "sobre": "cardeal bispo de Óstia (1007–1072), Doutor da Igreja", "obra": "Contra os clérigos intemperantes (Contra intemperantes clericos)", "passagem": "PL 145, col. 394", "texto": "Que significa o cinto, senão a ordem dos clérigos? Toda a Igreja é veste de Cristo, de cujos membros se diz pelo profeta: «Com todos eles te vestirás como de um ornamento». Mas, assim como o cinto está no íntimo do corpo humano e adere a ele mais estreitamente que as outras vestes, assim a ordem clerical está unida ao serviço divino mais familiarmente que os outros homens.", "link": "https://mlat.uzh.ch/", "original": "Quid lumbar, nisi ordinem significat clericorum? Omnis Ecclesia vestis est Christi, de cujus sibi membris per prophetam dicitur: « Omnibus his velut ornamento vestieris. » Sed sicut lumbar intimum est humano corpori, et arctius adhaeret quam reliquae vestes; ita clericalis ordo familiarius divinis agglutinatur obsequiis, quam caeteri homines"},
+      {"id": "pseudo-jeronimo-jr13-11-santos-veste-de-deus", "autor": "Autor antigo (pseudo-Jerônimo)", "sobre": "comentário anônimo (séc. VII–VIII?) transmitido entre as obras de São Jerônimo", "obra": "Breviário sobre os Salmos (Breviarium in Psalmos)", "passagem": "Salmo 98 (PL 26, col. 1122)", "texto": "Quereis saber que os santos são como um cinto, veste de Deus? Por isso o próprio Deus fala a Jeremias: «Assim como puseste este cinto em volta dos teus rins, assim também uni a mim o meu povo». Como é a veste em volta do homem, assim é o povo em volta de Deus.", "link": "https://mlat.uzh.ch/", "original": "Vultis scire quoniam sancti quasi perizoma, vestimentum Dei sunt? Propterea ipse Deus loquitur ad Jeremiam: Sicut tu, inquit, posuisti lumbare istud ad lumbos tuos: ita et ego applicavi populum meum ad me. Quomodo ergo vestimentum circa hominem: sic populus circa Deum"}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "jarro-cheio",
+     "titulo": "«Todo jarro se enche de vinho»: de que está cheio cada homem",
+     "versiculos": [12, 13],
+     "itens": [
+      {"id": "origenes-jr13-12-todo-jarro-se-enche", "autor": "Orígenes", "sobre": "mestre de Alexandria (c. 185–c. 254), escritor eclesiástico, não canonizado; texto da tradução latina de Rufino", "obra": "Homilias sobre Jeremias (Homiliae in Jeremiam)", "passagem": "homilia 12,2 (GCS 6)", "texto": "Considera, pois, que todos os homens, em sentido figurado, são agora capazes de conter vinho. […] o mau está cheio «do vinho da vinha de Sodoma», está cheio do vinho do Egito e do vinho dos inimigos de Israel, ao passo que o santo, que tirou proveito, está cheio do vinho da vinha de Sorec.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Origenes_PG%2011-17/In%20Jeremiam.pdf", "original": "Κατανόησον οὖν μοι πάντας ἀνθρώπους εἶναι τροπικῶς νῦν χωρητικοὺς οἴνου [...] ὁ μὲν φαῦλος πεπλήρωται «οἴνου ἀμπέλου Σοδόμων», πεπλήρωται οἴνου Αἰγυπτίου καὶ οἴνου τῶν ἐχθρῶν τοῦ Ἰσραήλ, ὁ δὲ ἅγιος καὶ ὠφελημένος πεπλήρωται οἴνου ἀπὸ ἀμπέλου Σωρὴκ"},
+      {"id": "jeronimo-jr13-13-embriaguez-do-esquecimento", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Jeremias (Commentaria in Jeremiam)", "passagem": "livro III, PL 24, col. 765A", "texto": "Ora, desta embriaguez, pela qual esquecemos os preceitos de Deus, e de vícios e pecados se enche toda a condição humana, como diz o profeta: «Nenhum vivente será justificado diante de ti».", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInJe", "original": "Hac autem ebrietate, qua obliviscimur praeceptorum Dei, et vitiis atque peccatis omnis impletur humana conditio, dicente Propheta: Non justificabitur in conspectu tuo omnis vivens"}
+     ]
+    },
+    {
+     "id": "embriaguez-da-dor",
+     "titulo": "A embriaguez do castigo, que não poupa nem os sacerdotes",
+     "versiculos": [13, 14],
+     "itens": [
+      {"id": "teodoreto-jr13-13-embriaguez-da-dor", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Interpretação de Jeremias (Interpretatio in Jeremiam)", "passagem": "sobre Jr 13,13 (PG 81, col. 585)", "texto": "Chamou, pois, embriaguez ao castigo; porque os que caem nas maiores desgraças parecem atordoados, sem poder nem chorar, pelo excesso do sofrimento.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Jeremiam.pdf", "original": "Μέθυσμα τοίνυν τὴν τιμωρίαν ἐκάλεσε· καὶ γὰρ οἱ ταῖς μεγίσταις περιπίπτοντες συμφοραῖς κεκαρωμένοις ἐοίκασι, διὰ τὴν τοῦ πά θους ὑπερβολὴν οὐδὲ θρηνεῖν δυνάμενοι"},
+      {"id": "origenes-jr13-13-sacerdote-nao-e-poupado", "autor": "Orígenes", "sobre": "mestre de Alexandria (c. 185–c. 254), escritor eclesiástico, não canonizado; texto da tradução latina de Rufino", "obra": "Homilias sobre Jeremias (Homiliae in Jeremiam)", "passagem": "homilia 12,3 (GCS 6)", "texto": "Aquele que há de castigar não poupa ninguém. Não é porque alguém foi chamado profeta, tendo pecados, que não se encherá das ameaças pronunciadas.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Origenes_PG%2011-17/In%20Jeremiam.pdf", "original": "οὐδενὸς φείδεται ὁ μέλλων κολάζειν. οὐκ ἐπεὶ προ φήτης τις ἐχρημάτισεν, ἔχει δὲ ἁμαρτήματα, οὐ πληρωθήσεται τῶν λεγομένων ἀπειλῶν"}
+     ]
+    }
+   ]
+  },
+  "3": {
+   "temas": [
+    {
+     "id": "nao-sejais-orgulhosos",
+     "titulo": "«Não sejais orgulhosos»: os motivos vãos do nosso orgulho",
+     "versiculos": [15],
+     "itens": [
+      {"id": "origenes-jr13-15-motivos-de-orgulho", "autor": "Orígenes", "sobre": "mestre de Alexandria (c. 185–c. 254), escritor eclesiástico, não canonizado; texto da tradução latina de Rufino", "obra": "Homilias sobre Jeremias (Homiliae in Jeremiam)", "passagem": "homilia 12,7 (GCS 6)", "texto": "Pois às vezes nos orgulhamos de modo totalmente insensato, e daquilo de que não convém orgulhar-se nem um pouco; outras vezes com certa aparência de razão, porque é respeitável aquilo de que nos orgulhamos, mas nem mesmo disso é sadio orgulhar-se.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Origenes_PG%2011-17/In%20Jeremiam.pdf", "original": "ὁτὲ μὲν γὰρ πάνυ ἀλόγως ἐπαιρομένοις καὶ ἐφ' ᾧ οὐδὲ κατὰ τὸ ποσὸν ἐπαίρεσθαι χρή, ὁτὲ δὲ μετὰ πιθανότητος, ὅτι εὔλογον τὸ ἐφ' ᾧ ἐπαιρόμεθα, οὐ μὴν ὑγιὲς καὶ ἐπ' ἐκείνῳ τὸ ἐπαίρεσθαι"},
+      {"id": "origenes-jr13-15-orgulho-do-nascimento", "autor": "Orígenes", "sobre": "mestre de Alexandria (c. 185–c. 254), escritor eclesiástico, não canonizado; texto da tradução latina de Rufino", "obra": "Homilias sobre Jeremias (Homiliae in Jeremiam)", "passagem": "homilia 12,8 (GCS 6)", "texto": "Há alguns que se orgulham de ser filhos de governantes e de pertencer a famílias de grandes dignidades do mundo. […] Esses, orgulhando-se de uma coisa que não escolheram e que é indiferente, não têm sequer uma aparência razoável.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Origenes_PG%2011-17/In%20Jeremiam.pdf", "original": "εἰσί τινες ἐπαιρόμενοι, ὅτι εἰσὶν υἱοὶ ἡγεμόνων καὶ ὅτι γένους εἰσὶ τῶν ἀπὸ κοσμικῶν ἀξιωμάτων μεγάλων [...] οἱ τοιοῦτοι ἐπὶ ἀπροαιρέτῳ καὶ ἀδιαφόρῳ πράγματι ἐπαιρόμενοι οὐδὲ πιθανότητα εὔλογον ἔχουσι"}
+     ]
+    },
+    {
+     "id": "dai-gloria",
+     "titulo": "«Dai glória ao Senhor antes das trevas»: não adiar a penitência",
+     "versiculos": [16],
+     "itens": [
+      {"id": "origenes-jr13-16-gloria-pelas-obras", "autor": "Orígenes", "sobre": "mestre de Alexandria (c. 185–c. 254), escritor eclesiástico, não canonizado; texto da tradução latina de Rufino", "obra": "Homilias sobre Jeremias (Homiliae in Jeremiam)", "passagem": "homilia 12,11 (GCS 6)", "texto": "Como damos glória ao Senhor nosso Deus? Não é em vozes e palavrinhas que procuro o dar glória ao Senhor nosso Deus, mas nas obras: quem dá glória ao Senhor Deus dá-lhe glória.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Origenes_PG%2011-17/In%20Jeremiam.pdf", "original": "πῶς δίδομεν κυρίῳ τῷ θεῷ ἡμῶν δόξαν; οὐκ ἐν φωναῖς καὶ λεξιδίοις ζητῶ τὸ διδόναι κυρίῳ τῷ θεῷ ἡμῶν δόξαν, ἀλλ' ἐν πράξεσιν ὁ διδοὺς δόξαν κυρίῳ τῷ θεῷ δίδωσι δόξαν αὐτῷ"},
+      {"id": "isidoro-jr13-16-antes-da-morte", "autor": "Santo Isidoro de Sevilha", "sobre": "bispo de Sevilha (c. 560–636), Doutor da Igreja", "obra": "Sentenças (Sententiae)", "passagem": "livro II, cap. 13, n. 10 (PL 83, 615)", "texto": "Só nesta vida está aberta a liberdade da penitência; depois da morte, não há mais possibilidade alguma de correção […] Por isso o profeta diz: «Dai glória ao Senhor vosso Deus antes que venham as trevas»; isto é, antes que chegue a morte eterna. Enquanto estais nesta vida, glorificai a Deus pela penitência.", "link": "https://mlat.uzh.ch/", "original": "In hac vita tantumdem poenitentiae patet libertas; post mortem vero nullam correctionis esse licentiam [...] Hinc et propheta: Date, inquit, Domino Deo vestro gloriam, antequam tenebrescat; id est, antequam mors aeterna praeveniat. In hac vita dum estis, Deum per poenitentiam glorificate"},
+      {"id": "jonas-jr13-16-fe-adornada-de-obras", "autor": "Jonas de Orléans", "sobre": "bispo de Orléans (c. 780–843), autor de obras de instrução para leigos e reis", "obra": "A formação dos leigos (De institutione laicali)", "passagem": "livro I, cap. 19 (PL 106, 160)", "texto": "Por isso é necessário que cada um adorne com obras a fé em Cristo que recebeu. […] Por isso se deve cuidar de que, enquanto se vive nesta vida, se persevere nas boas obras.", "link": "https://mlat.uzh.ch/", "original": "Proinde necesse est ut unusquisque fidem Christi quam perceperit, operibus exornet [...] Quapropter procurandum est ut dum in hac vita vivitur, bonis operibus insistatur"},
+      {"id": "lapide-jr13-nao-adiar-a-penitencia", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Jeremias (Commentaria in Ieremiam prophetam)", "passagem": "capítulo 13, sobre o versículo 16 (Paris, Vivès, t. XII, 1866)", "texto": "Em sentido moral: antes do dia da morte e do juízo, para que os nossos pés não tropecem nos montes tenebrosos, isto é, nas forças adversas, a saber, os demônios que presidem aos tormentos e castigos do inferno, façamos aqui penitência, diz São Jerônimo; pois então ninguém dará súplica, louvor e glória a Deus, diz Orígenes. Com efeito, os que adiam a penitência para o tempo da morte, como se então fossem começar o caminho da salvação, fazem como aqueles que decidem partir de noite, nas trevas, por lugares escuros, incertos, escarpados, pedregosos e cercados de ladrões.", "link": "https://archive.org/details/commentariainscr12lapi", "original": "Tropologice, ante diem mortis et judicii , ne offendant pedes nostri ad montes caliginosos , id est ad adversarias fortitudines, puta daemones, qui tormentis et cruciatibus gehennalibus prapositi sunt , agamus hic poenitentiam , ait S. Hieronymus;tunc enim nullus dabit precem, laudem et gloriam Deo , ait Origenes. Qui enim in tempus mortis procrastinant poenitentiam, quasi tunc viam salutis inituri, perinde faciunt atque qui noctu in tenebris per loca obscura, dubia, prerupta, salebrosa, et latronibus circumsessa proficisci destinant."}
+     ]
+    },
+    {
+     "id": "chorar-em-segredo",
+     "titulo": "«A minha alma chorará em segredo»: as lágrimas do profeta",
+     "versiculos": [17],
+     "itens": [
+      {"id": "teodoreto-jr13-17-chorar-as-escondidas", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Interpretação de Jeremias (Interpretatio in Jeremiam)", "passagem": "sobre Jr 13,17 (PG 81, col. 588)", "texto": "O «chorará em segredo» dá a entender o excesso dos males: pois, servindo aos inimigos, nem sequer ousareis chorar às claras, mas o fareis às escondidas.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Jeremiam.pdf", "original": "Τὸ \"κεκρυμμένως κλαύσεται\" τὴν ὑπερβολὴν αἰνίττεται τῶν κακῶν· δουλεύοντες γὰρ τοῖς πολεμίοις, οὐδὲ προφανῶς δακρύσαι τολμήσετε, ἀλλὰ κρύβδην τοῦτο πράξετε"},
+      {"id": "joao-paulo-ii-jr13-lagrimas-do-profeta", "autor": "São João Paulo II", "sobre": "papa (1920–2005)", "obra": "Audiência geral", "passagem": "audiência de 11 de dezembro de 2002, n. 2 (catequese sobre o cântico de Jr 14,17-21)", "texto": "As suas palavras estão muitas vezes marcadas pela dor e pelas lágrimas, porque Israel não se deixa envolver pela mensagem misteriosa que o sofrimento traz consigo.", "link": "https://www.vatican.va/content/john-paul-ii/it/audiences/2002/documents/hf_jp-ii_aud_20021211.html", "original": "Spesso le sue parole sono segnate dal dolore e dalle lacrime, perché Israele non si lascia coinvolgere nel messaggio misterioso che la sofferenza porta con sé."}
+     ]
+    },
+    {
+     "id": "coroa-caida",
+     "titulo": "A coroa caída: a humildade dos que governam",
+     "versiculos": [18],
+     "itens": [
+      {"id": "dionisio-jr13-coroa-que-cai-humildade-dos-grandes", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Exposição sobre o profeta Jeremias (Enarratio in Ieremiam prophetam)", "passagem": "capítulo 13, sobre o versículo 18 (art. XXV) (Opera omnia, t. 9, Montreuil, 1899–1900)", "texto": "Isto se deve dizer com cuidado a todos os reis, príncipes, prelados, rainhas, senhoras e a todos os que governam, para que sejam tementes e humildes, cumprindo aquilo do Eclesiástico: «quanto maior és, humilha-te em tudo».", "link": "https://archive.org/details/operaomniainunum09deni", "original": "Istud universis regibus, principibus, prælatis, reginis, dominabus, cunctisque præsidentibus diligenter dicendum est, ut timorati ac humiles sint, implentes illud Ecclesiastici : Quanto major es, humilia te in omnibus."}
+     ]
+    },
+    {
+     "id": "rebanho-confiado",
+     "titulo": "«Onde está o rebanho que te foi confiado?»: as contas dos pastores",
+     "versiculos": [20, 21],
+     "itens": [
+      {"id": "jeronimo-jr13-20-igreja-negligente", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Jeremias (Commentaria in Jeremiam)", "passagem": "livro III, PL 24, col. 767D", "texto": "Ouça isto a Igreja negligente, pois ela mesma ensina aos seus adversários como podem apoderar-se dela com um cativeiro espiritual e despedaçar o seu rebanho com a crueldade das feras.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInJe", "original": "Audiat hoc Ecclesia negligens, quod ipsa doceat adversarios suos, quomodo eam possint spirituali captivitate comprehendere, et pecus ejus bestiarum crudelitate lacerare"},
+      {"id": "hugo-jr13-rebanho-sem-quem-cuide", "autor": "Hugo de São Caro", "sobre": "dominicano e cardeal (c. 1195–1263), comentador de toda a Bíblia", "obra": "Postila sobre Jeremias (Postilla super Ieremiam)", "passagem": "capítulo 13, sobre o versículo 20 (Opera omnia, t. IV, 1669)", "texto": "Mas hoje em toda parte se saqueia o rebanho do Senhor, e não há quem cuide. Por isso Is 57: «O justo perece, e não há quem reflita no coração». E Bernardo: «Perece uma alma, e não há quem cuide; cai uma jumenta, e há quem a levante». A dureza dos prelados é a principal causa do saque e da dispersão do rebanho.", "link": "https://archive.org/details/bub_gb_78lz_oucS0QC", "original": "Sed hodie ubique diripitur grex Domini, et non est qui curet. Unde Isai. 57. a. Perit iustus, et non est qui recogitet corde. Bernard. Perit anima, non est qui curet, cadit asina, est qui sublevet. Duritia autem Prælatorum maxime est causa direptionis, et dispersionis gregis."}
+     ]
+    },
+    {
+     "id": "pele-do-etiope",
+     "titulo": "O etíope e o leopardo: o costume do pecado não é natureza",
+     "versiculos": [23],
+     "itens": [
+      {"id": "jeronimo-jr13-23-so-por-quem-tudo-pode", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Diálogo contra os pelagianos (Dialogus adversus Pelagianos)", "passagem": "livro II, 26 (PL 23, 565)", "texto": "Portanto, a pele do etíope e as manchas dos leopardos vêm da educação, não da natureza: ensinam-se e aprendem-se. Contudo, o vício do mal arraigado não pode ser tirado, senão por aquele a quem tudo é possível.", "link": "https://mlat.uzh.ch/", "original": "Ergo pellis Aethiopica et pardorum varietas, disciplinae est, non naturae, quae docetur et discitur: tamen auferri non potest vitium inoliti mali, nisi per eum, cui omnia possibilia sunt"},
+      {"id": "crisostomo-jr13-23-nao-querem-por-isso-nao-podem", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Homilias sobre o Evangelho de João (In Joannem homiliae)", "passagem": "homilia 68 (PG 59, col. 376)", "texto": "Não diz isto, que lhes seja impossível praticar a virtude; mas que, porque não querem, por isso não podem.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/", "original": "Οὐ τοῦτό φησιν, ὅτι ἀδύνατος αὐτοῖς ἡ τῆς ἀρετῆς ἐργασία· ἀλλ' ὅτι οὐ βούλονται, διὰ τοῦτο οὐ δύνανται"},
+      {"id": "teodoreto-jr13-23-costume-segunda-natureza", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Interpretação de Jeremias (Interpretatio in Jeremiam)", "passagem": "sobre Jr 13,23 (PG 81, col. 588)", "texto": "É verdadeiro, pois, o dito de que o costume é uma segunda natureza. Às coisas naturais comparei, pelo longo costume, todas as que dependem da vontade.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Jeremiam.pdf", "original": "Ἀληθὴς ἄρα ὁ λόγος, ὅτι τὸ ἔθος δευτέρα φύσις. Τοῖς γὰρ φυσικοῖς τὰ γνωμικὰ τῷ μακρῷ ἔθει πάντα συν έκρινα"},
+      {"id": "lapide-jr13-pecado-nao-e-natureza", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Jeremias (Commentaria in Ieremiam prophetam)", "passagem": "capítulo 13, sobre o versículo 23 (Paris, Vivès, t. XII, 1866)", "texto": "É como se dissesse: assim como aquilo é impossível por natureza, assim isto é muito difícil; porque o teu costume de pecar, ó Judá, diz São Jerônimo, como que se converteu em natureza: não que te seja de todo impossível agir bem, mas é difícil; pois a semelhança está só nisto, na dificuldade, e não no primeiro ponto: porque a cor negra no etíope e as manchas no leopardo são naturais, e por isso imutáveis; o pecado no homem, porém, não é natural, mas voluntário e livre: pois sempre permanece no homem, ainda o mais criminoso, a liberdade de arbítrio para o bem.", "link": "https://archive.org/details/commentariainscr12lapi", "original": "q. d. Sicut id hoc est impossibile per naturam ita istud est valde difficile, quia tua, inquit S. Hieronymus, o Juda , peccandi consuetudo quasi versa est in naturam: non quod bene agere tibi sit omnino impossibile, sed quod sit difficile; in hoc enim tantum est similitudo , non in priori: quia nigredo in Æthiope, et varietas in pardo, est naturalis , ideoque immutabilis; peccatum autem in homine non est naturale, sed voluntarium et liberum : semper enim manet in homine etiam sceleratissimo libertas arbitrii ad bonum"}
+     ]
+    },
+    {
+     "id": "ate-quando",
+     "titulo": "«Não te purificarás? Até quando ainda?»: o remédio da penitência",
+     "versiculos": [25, 26, 27],
+     "itens": [
+      {"id": "jeronimo-jr13-27-ate-quando-esperarei", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Jeremias (Commentaria in Jeremiam)", "passagem": "livro III, PL 24, col. 769C", "texto": "Por isso a repreende e diz: «Até quando ainda?» E o sentido é: até quando te esperarei? Até quando suportarei? Até quando te esquecerás de mim por completo e desprezarás os meus preceitos?", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInJe", "original": "Unde increpat eam et dicit, Usquequo adhuc? et est sensus, quamdiu te exspectabo? quamdiu feram? usquequo oblivisceris mei in finem, et mea praecepta contemnes?"},
+      {"id": "teodoreto-jr13-27-penitencia-remedio", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Interpretação de Jeremias (Interpretatio in Jeremiam)", "passagem": "sobre Jr 13,27 (PG 81, col. 589)", "texto": "O melhor, pois, é viver segundo as leis divinas; mas, como é natural que, sendo homens, também caiamos, convém usar os remédios do arrependimento, e por eles tornar propício o juiz e escapar da experiência dos castigos anunciados.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Jeremiam.pdf", "original": "Ἄμεινον μὲν οὖν κατὰ τοὺς θείους πολιτεύε σθαι νόμους· ἐπειδὴ δὲ ἀνθρώπους ὄντας καὶ πταίειν εἰκὸς, κεχρῆσθαι προσήκει τοῖς τῆς μεταμελείας φαρμάκοις, καὶ διὰ τούτων τὸν κριτὴν ἱλεοῦσθαι, καὶ τῶν ἠπειλημένων κολάσεων τὴν πεῖραν διαφυγεῖν"},
+      {"id": "dionisio-jr13-purificar-se-seguindo-a-deus", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Exposição sobre o profeta Jeremias (Enarratio in Ieremiam prophetam)", "passagem": "capítulo 13, sobre o versículo 27 (art. XXV) (Opera omnia, t. 9, Montreuil, 1899–1900)", "texto": "«Não te purificarás vindo atrás de mim», isto é, seguindo-me, para cumprires aquilo do Apóstolo: «Sede imitadores de Deus, como filhos muito amados». A essa imitação que nos torna semelhantes a Deus também Cristo nos exorta, dizendo: «Sede perfeitos, como o vosso Pai celeste é perfeito».", "link": "https://archive.org/details/operaomniainunum09deni", "original": "non mundaberis post me, id est me sequendo, ut impleas illud Apostoli : Imitatores Dei estote, sicut filii carissimi. Ad quam deiformem imitationem etiam Christus nos hortatur, dicendo : Estote perfecti, sicut et Pater vester cœlestis perfectus est."}
+     ]
+    }
+   ]
+  }
+ }
+}
