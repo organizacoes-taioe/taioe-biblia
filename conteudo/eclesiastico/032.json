@@ -1,0 +1,48 @@
+{
+ "livro": "eclesiastico",
+ "cap": 32,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "O chefe do banquete", "de": 1},
+  {"id": "2", "titulo": "Quem teme o Senhor", "de": 18},
+  {"id": "3", "titulo": "Nada sem conselho", "de": 24}
+ ],
+ "texto": [
+  {"s": "O chefe do banquete"},
+  {"v": 1, "l": ["Fizeram-te chefe do banquete? Não te envaideças:", "sê entre os convidados como um deles."]},
+  {"v": 2, "l": ["Cuida deles e só então senta-te;", "depois de cumprires todas as tuas tarefas, toma o teu lugar à mesa,"]},
+  {"v": 3, "l": ["para que te alegres por causa deles,", "recebas a coroa pela tua boa conduta", "e ganhes a estima dos convidados."]},
+  {"v": 4, "l": ["Fala, tu que és o mais velho, pois te cabe"], "np": 1},
+  {"v": 5, "l": ["a primeira palavra, com saber cuidadoso;", "mas não atrapalhes a música."]},
+  {"v": 6, "l": ["Onde há banquete, não te derrames em discursos", "e não te exibas fora de hora com a tua sabedoria."]},
+  {"v": 7, "l": ["Como um rubi engastado num enfeite de ouro", "é um concerto de músicos num banquete com vinho;"], "np": 1},
+  {"v": 8, "l": ["como um selo de esmeralda num trabalho de ouro,", "assim é a melodia dos músicos com o vinho agradável e moderado."]},
+  {"v": 9, "l": ["Escuta em silêncio, e pelo teu respeito ganharás estima."], "np": 1},
+  {"v": 10, "l": ["Jovem, fala pouco, e só no que te diz respeito;"]},
+  {"v": 11, "l": ["no máximo duas vezes, se fores interrogado."]},
+  {"v": 12, "l": ["Resume o que tens a dizer: muito em poucas palavras;", "sê como quem sabe e, ao mesmo tempo, se cala."]},
+  {"v": 13, "l": ["No meio dos grandes, não sejas presunçoso,", "e onde há anciãos não fales muito."]},
+  {"v": 14, "l": ["Antes do trovão vem o relâmpago,", "e diante do modesto vai a benevolência."], "np": 1},
+  {"v": 15, "l": ["Na hora de te levantares, não te demores;", "corre primeiro para a tua casa,", "e ali te distrai, e ali te diverte,"], "np": 1},
+  {"v": 16, "l": ["e faze o que tens em mente,", "mas não peques com palavras soberbas."]},
+  {"v": 17, "l": ["E por tudo isso bendize o Senhor, que te criou", "e te sacia com todos os seus bens."], "np": 1},
+  {"s": "Quem teme o Senhor"},
+  {"v": 18, "l": ["Quem teme o Senhor acolhe a instrução,", "e os que madrugam para buscá-lo encontrarão a bênção."]},
+  {"v": 19, "l": ["Quem busca a lei será saciado por ela,", "mas quem age com fingimento nela tropeçará."]},
+  {"v": 20, "l": ["Os que temem o Senhor encontrarão o julgamento justo", "e farão brilhar como luz as suas obras justas."], "np": 1},
+  {"v": 21, "l": ["O pecador evita a correção", "e acha uma justificativa conforme a sua vontade."]},
+  {"v": 22, "l": ["O homem de conselho não despreza a inteligência;", "o estranho e o soberbo não conhecem o temor."]},
+  {"s": "Nada sem conselho"},
+  {"v": 24, "l": ["Filho, não faças nada sem conselho,", "e depois de feito não te arrependerás."]},
+  {"v": 25, "l": ["Não andes por um caminho de ruína,", "e não tropeçarás duas vezes nas pedras;", "não te confies a um caminho desconhecido,", "para não pores um tropeço diante de ti."]},
+  {"v": 26, "l": ["Guarda-te até dos teus filhos", "e toma cuidado com os da tua casa."]},
+  {"v": 27, "l": ["Em tudo o que fizeres, confia na tua consciência,", "pois isso é guardar os mandamentos."], "np": 1},
+  {"v": 28, "l": ["Quem crê na lei está atento aos mandamentos,", "e quem confia no Senhor não sofrerá dano."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "banquete", "texto": "Nos banquetes à maneira grega, um dos convidados era escolhido para dirigir a festa e recebia uma coroa (v. 3).", "origem": "projeto antigo, revista: explica a coroa do v. 3"},
+  {"id": "n02", "v": 22, "texto": "O versículo 23 só existe na antiga versão latina e não entra na numeração de hoje.", "origem": "projeto antigo, revista: explica o salto na numeração"}
+ ],
+ "comentarios": {}
+}

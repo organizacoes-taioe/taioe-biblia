@@ -1,0 +1,53 @@
+{
+ "livro": "eclesiastico",
+ "cap": 34,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Os sonhos", "de": 1},
+  {"id": "2", "titulo": "A experiência", "de": 9},
+  {"id": "3", "titulo": "A esperança de quem teme o Senhor", "de": 14},
+  {"id": "4", "titulo": "Os sacrifícios dos injustos", "de": 22}
+ ],
+ "texto": [
+  {"s": "Os sonhos"},
+  {"v": 1, "l": ["Esperanças vãs e mentirosas são as do homem insensato,", "e os sonhos dão asas aos imprudentes."]},
+  {"v": 2, "l": ["Como quem agarra uma sombra e persegue o vento,", "assim é quem dá atenção às visões da noite."]},
+  {"v": 3, "l": ["A visão dos sonhos é como um reflexo:", "diante do rosto, a imagem do rosto."]},
+  {"v": 4, "l": ["Do impuro, que coisa pura pode sair?", "E do mentiroso, que verdade pode ser dita?"], "np": 1},
+  {"v": 5, "l": ["Adivinhações, presságios e sonhos são coisa vã,"]},
+  {"v": 6, "l": ["e o coração sofre fantasias,", "como o de uma mulher em trabalho de parto.", "A não ser que sejam enviados pelo Altíssimo como uma visita,", "não lhes entregues o teu coração."]},
+  {"v": 7, "l": ["Pois os sonhos já enganaram muitos,", "e caíram os que neles esperavam."]},
+  {"v": 8, "l": ["Sem mentira se cumpre a palavra da lei,", "e a sabedoria na boca fiel é perfeição."], "np": 1},
+  {"s": "A experiência"},
+  {"v": 9, "l": ["O homem que viajou aprendeu muitas coisas,", "e quem tem muita experiência falará com conhecimento."]},
+  {"v": 10, "l": ["Quem não tem experiência conhece pouco,", "mas quem viajou aumenta a sua habilidade."]},
+  {"v": 12, "l": ["Muitas coisas vi nas minhas viagens", "e compreendi muitíssimas palavras;"]},
+  {"v": 13, "l": ["algumas vezes corri perigo de morte,", "e graças a essa experiência fui salvo."]},
+  {"s": "A esperança de quem teme o Senhor"},
+  {"v": 14, "l": ["O espírito dos que temem o Senhor viverá", "e será abençoado sob o seu olhar."]},
+  {"v": 15, "l": ["Pois a sua esperança está naquele que os salva,", "e os olhos de Deus estão sobre os que o amam."]},
+  {"v": 16, "l": ["Quem teme o Senhor não tremerá diante de nada", "e não terá medo, pois ele é a sua esperança."]},
+  {"v": 17, "l": ["Feliz a alma de quem teme o Senhor."]},
+  {"v": 18, "l": ["Para quem olha ele? E quem é a sua força?"], "np": 1},
+  {"v": 19, "l": ["Os olhos do Senhor estão sobre os que o temem:", "ele é proteção poderosa, apoio firme,", "abrigo contra o calor e sombra ao meio-dia,"]},
+  {"v": 20, "l": ["guarda contra o tropeço e socorro na queda;", "ele eleva a alma e ilumina os olhos,", "dá a saúde, a vida e a bênção."]},
+  {"v": 21, "l": ["Só o Senhor é o apoio dos que esperam nele", "no caminho da verdade e da justiça."], "np": 1},
+  {"s": "Os sacrifícios dos injustos"},
+  {"v": 22, "l": ["Quem oferece um sacrifício com bens injustos", "faz uma oferta manchada,", "e as vítimas dos injustos não agradam a Deus."]},
+  {"v": 23, "l": ["O Altíssimo não aprova os dons dos ímpios,", "não olha para as ofertas dos maus", "e não perdoa os pecados pela multidão dos seus sacrifícios."]},
+  {"v": 24, "l": ["Quem oferece um sacrifício com os bens dos pobres", "é como quem imola o filho diante do pai."], "np": 1},
+  {"v": 25, "l": ["O pão dos necessitados é a vida dos pobres;", "quem os priva dele é um assassino."]},
+  {"v": 26, "l": ["Quem tira o pão ganho com suor", "é como quem mata o seu próximo;"]},
+  {"v": 27, "l": ["e derrama sangue", "quem defrauda o assalariado."]},
+  {"v": 28, "l": ["Um constrói e outro destrói:", "que proveito tiram disso, senão o cansaço?"], "np": 1},
+  {"v": 29, "l": ["Um reza e outro amaldiçoa:", "de quem Deus ouvirá a voz?"]},
+  {"v": 30, "l": ["Quem se purifica depois de tocar um morto e o toca de novo,", "de que lhe serve a sua ablução?"], "np": 1},
+  {"v": 31, "l": ["Assim é o homem que jejua pelos seus pecados", "e depois vai e volta a fazer as mesmas coisas:", "quem ouvirá a sua oração?", "E de que lhe serve humilhar-se?"]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 10, "texto": "O versículo 11 só existe na antiga versão latina e não entra na numeração de hoje.", "origem": "projeto antigo, revista: explica o salto na numeração"},
+  {"id": "n02", "v": 30, "apos": "ablução", "texto": "A Lei considerava impuro quem tocava um cadáver e mandava que se purificasse com água (Números 19,11-13).", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}

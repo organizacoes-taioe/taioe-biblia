@@ -1,0 +1,43 @@
+{
+ "livro": "eclesiastico",
+ "cap": 35,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "A oferta que agrada a Deus", "de": 1},
+  {"id": "2", "titulo": "A oração do humilde", "de": 16}
+ ],
+ "texto": [
+  {"s": "A oferta que agrada a Deus"},
+  {"v": 1, "l": ["Quem observa a lei multiplica as ofertas;"]},
+  {"v": 2, "l": ["guardar os mandamentos é oferecer um sacrifício de comunhão."]},
+  {"v": 4, "l": ["Quem retribui um favor oferece flor de farinha,", "e quem dá esmola oferece um sacrifício de louvor."], "np": 1},
+  {"v": 5, "l": ["Afastar-se da maldade é o que agrada ao Senhor,", "e afastar-se da injustiça é expiação pelos pecados."]},
+  {"v": 6, "l": ["Não te apresentarás de mãos vazias diante do Senhor,"], "np": 1},
+  {"v": 7, "l": ["pois tudo isso se faz por causa do mandamento de Deus."]},
+  {"v": 8, "l": ["A oferta do justo cobre de gordura o altar,", "e o seu perfume suave sobe diante do Altíssimo;"]},
+  {"v": 9, "l": ["o sacrifício do justo é aceito,", "e o Senhor não esquecerá o seu memorial."]},
+  {"v": 10, "l": ["Dá glória a Deus com generosidade", "e não diminuas as primícias do teu trabalho;"], "np": 1},
+  {"v": 11, "l": ["em toda oferta mostra um rosto alegre", "e consagra com júbilo os teus dízimos;"]},
+  {"v": 12, "l": ["dá ao Altíssimo conforme o que ele te deu,", "com generosidade, conforme as tuas posses,"]},
+  {"v": 13, "l": ["pois o Senhor é quem retribui,", "e te devolverá sete vezes mais."]},
+  {"v": 14, "l": ["Não ofereças presentes para corrompê-lo,", "pois ele não os aceitará;"], "np": 1},
+  {"v": 15, "l": ["e não confies num sacrifício injusto,", "pois o Senhor é juiz,", "e diante dele não há acepção de pessoas."]},
+  {"s": "A oração do humilde"},
+  {"v": 16, "l": ["Ele não faz acepção de pessoas contra o pobre", "e ouve a súplica do oprimido."]},
+  {"v": 17, "l": ["Não despreza a súplica do órfão", "nem a da viúva, quando derrama o seu lamento."]},
+  {"v": 18, "l": ["As lágrimas da viúva não correm pelo seu rosto,", "e o seu clamor não se levanta contra quem as provoca?"], "np": 1},
+  {"v": 19, "l": ["Do rosto elas sobem até o céu,", "e o Senhor, que as escuta, não se alegra com elas."]},
+  {"v": 20, "l": ["Quem adora a Deus será acolhido com agrado,", "e a sua súplica chegará até as nuvens."], "np": 1},
+  {"v": 21, "l": ["A oração do humilde atravessa as nuvens", "e não se consola enquanto não chega;", "não se retira enquanto o Altíssimo não olha", "e o justo juiz não faz justiça."]},
+  {"v": 22, "l": ["E o Senhor não tardará,", "o Poderoso não terá paciência com eles,", "até esmagar os lombos dos cruéis"], "np": 1},
+  {"v": 23, "l": ["e retribuir às nações com o castigo,", "até eliminar a multidão dos soberbos", "e quebrar o cetro dos injustos,"]},
+  {"v": 24, "l": ["até retribuir a cada um segundo as suas ações", "e às obras do homem segundo a sua presunção,"]},
+  {"v": 25, "l": ["até julgar a causa do seu povo", "e alegrá-lo com a sua misericórdia."]},
+  {"v": 26, "l": ["Bela é a misericórdia no tempo da tribulação,", "como as nuvens de chuva no tempo da seca."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 2, "texto": "O versículo 3 só existe na antiga versão latina e não entra na numeração de hoje.", "origem": "projeto antigo, revista: explica o salto na numeração"}
+ ],
+ "comentarios": {}
+}
