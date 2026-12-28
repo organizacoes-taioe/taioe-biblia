@@ -1,0 +1,6 @@
+# Pistas (mod-tomas)
+
+- Santo Tomás, III q. 35 a. 7 s. c.: Mq 5,1 («…[48383] IIIª q. 35 a. 7 s. c. Sed contra est quod dicitur Mich. V, et tu, Bethlehem Ephrata, ex te mihi egredietur qui sit dominator in Israel.…») — https://www.corpusthomisticum.org/sth4027.html
+- Santo Tomás, I q. 10 a. 1 arg. 4: Mq 5,1 («…es dies non possunt esse simul, nec plura tempora. Sed in aeternitate pluraliter dicuntur dies et tempora, dicitur enim Micheae V, egressus eius ab initio, a diebus aeternitatis; et ad Rom., XVI cap., secundum revelationem mysterii tempori…») — https://www.corpusthomisticum.org/sth1003.html
+- Santo Tomás, I q. 42 a. 5 arg. 2: Mq 5,1 («… 42 a. 5 arg. 2 Praeterea, nihil quod exivit ab aliquo, est in eo. Sed filius ab aeterno exivit a patre, secundum illud Micheae V, egressus eius ab initio, a diebus aeternitatis. Ergo filius non est in patre.…») — https://www.corpusthomisticum.org/sth1028.html
+- Santo Tomás, Super Heb., cap. 1 l. 3: Mq 5,1 («…eneratio tua aeterna est, et semper a me generaris: sicut lumen in aere perfectum est, et tamen semper procedit a sole. Mich. V, 2: egressus eius a principio a diebus aeternitatis. Ps. CIX, 3: ex utero ante Luciferum genui te. Posset etiam …») — https://www.corpusthomisticum.org/che01.html

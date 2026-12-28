@@ -1,0 +1,22 @@
+# Pistas (mod-papas)
+
+- 13 de novembro de 2002 (Gl 4, 26), só cita — https://www.vatican.va/content/john-paul-ii/pt/audiences/2002/documents/hf_jp-ii_aud_20021113.html
+- 16 de julho de 2003 (Gl 4, 27), só cita — https://www.vatican.va/content/john-paul-ii/pt/audiences/2003/documents/hf_jp-ii_aud_20030716.html
+- Angelus, 10 de janeiro de 2010, Celebração do Batismo do Senhor (Gl 4, 4-5), só cita — http://www.vatican.va/content/benedict-xvi/pt/angelus/2010/documents/hf_ben-xvi_ang_20100110_battesimo.html
+- Angelus, 8 de dezembro de 2010, Solenidade da Imaculada Conceição (Gl 4, 4), só cita — http://www.vatican.va/content/benedict-xvi/pt/angelus/2010/documents/hf_ben-xvi_ang_20101208.html
+- Audiência Geral de 20 de dezembro de 2006: A proximidade do Santo Natal 2006 (Gl 4, 4-5), só cita — http://www.vatican.va/content/benedict-xvi/pt/audiences/2006/documents/hf_ben-xvi_aud_20061220.html
+- Audiência Geral de 4 de janeiro de 2012: Natal do Senhor, Mistério de alegria e de luz (Gl 4, 4-5), só cita — http://www.vatican.va/content/benedict-xvi/pt/audiences/2012/documents/hf_ben-xvi_aud_20120104.html
+- Audiência Geral de 5 de dezembro de 2012: O Ano da Fé. Deus revela o seu "desígnio de benevolência" (Gl 4, 4), só cita — http://www.vatican.va/content/benedict-xvi/pt/audiences/2012/documents/hf_ben-xvi_aud_20121205.html
+- 31 de dezembro de 2006, Te Deum (Gl 4, 4), só cita — http://www.vatican.va/content/benedict-xvi/pt/homilies/2006/documents/hf_ben-xvi_hom_20061231_te-deum.html
+- 31 de dezembro de 2007: Te Deum (Gl 4, 4-5), só cita — http://www.vatican.va/content/benedict-xvi/pt/homilies/2007/documents/hf_ben-xvi_hom_20071231_te-deum.html
+- 1° de janeiro de 2008, Dia Mundial da Paz e Solenidade da Santa Mãe de Deus (Gl 4, 4), só cita — http://www.vatican.va/content/benedict-xvi/pt/homilies/2008/documents/hf_ben-xvi_hom_20080101_world-day-peace.html
+- 1° de janeiro de 2009: Dia Mundial da Paz e Solenidade da Santa Mãe de Deus (Gl 4, 4-7), só cita — http://www.vatican.va/content/benedict-xvi/pt/homilies/2009/documents/hf_ben-xvi_hom_20090101_world-day-peace.html
+- 31 de dezembro de 2010: Te Deum (Gl 4, 4-5), só cita — http://www.vatican.va/content/benedict-xvi/pt/homilies/2010/documents/hf_ben-xvi_hom_20101231_te-deum.html
+- 1° de janeiro de 2011: Dia Mundial da Paz e Solenidade da Santa Mãe de Deus (Gl 4, 4), só cita — http://www.vatican.va/content/benedict-xvi/pt/homilies/2011/documents/hf_ben-xvi_hom_20110101_world-day-peace.html
+- Verbum Domini: Exortação Apostólica Pós-Sinodal sobre a Palavra de Deus na vida e na missão da Igreja (30 de setembro de 2010) (Gl 4, 4), só cita — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20100930_verbum-domini.html
+- Verbum Domini: Exortação Apostólica Pós-Sinodal sobre a Palavra de Deus na vida e na missão da Igreja (30 de setembro de 2010) (Gl 4, 5-6), só cita — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20100930_verbum-domini.html
+- Misericordiae Vultus - Bula de proclamação do Jubileu Extraordinário da Misericórdia (11 de abril de 2015) (Gl 4, 4), só cita — https://www.vatican.va/content/francesco/pt/bulls/documents/papa-francesco_bolla_20150411_misericordiae-vultus.html
+- 31 de dezembro de 2009: Te Deum (Gl 4, 4-5) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2009/documents/hf_ben-xvi_hom_20091231_te-deum.html
+- 1° de janeiro de 2010: Dia Mundial da Paz e Solenidade da Santa Mãe de Deus (Gl 4, 4) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2010/documents/hf_ben-xvi_hom_20100101_world-day-peace.html
+- 17 de outubro de 2001 (Gl 4, 26) — https://www.vatican.va/content/john-paul-ii/pt/audiences/2001/documents/hf_jp-ii_aud_20011017.html
+- 13 de novembro de 2002 (Gl 4, 26-27) — https://www.vatican.va/content/john-paul-ii/pt/audiences/2002/documents/hf_jp-ii_aud_20021113.html

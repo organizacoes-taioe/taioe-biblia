@@ -1,0 +1,23 @@
+# Pistas (mod-latinos)
+
+- Ambrosius Mediolanensis, Hexaemeron, col. 0153C (cc 6958): citação «Amos. IV, 13» (v. 13)
+- Ambrosius Mediolanensis, De Spiritu Sancto, col. 0753B (cc 6967): citação «Amos. IV, 13» (v. 13)
+- Ambrosius Mediolanensis, De Spiritu Sancto, col. 0754C (cc 6967): citação «Amos IV, 15» (v. 15)
+- Ambrosius Mediolanensis, De Spiritu Sancto, col. 0755B (cc 6967): citação «Amos IV, 13» (v. 13)
+- Ambrosius Mediolanensis, Hexameron [CSEL], col. 56 (cc 14987): citação «Amos. 4, 13» (v. 13)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 148 (cc 14951): citação «Am. 4, 2» (v. 2)
+- Gregorius I, Homiliae in Ezechielem, col. 0895A (cc 21412): citação «Amos IV, 7» (nota de Migne) (v. 7)
+- Gregorius I, Homiliae in Evangelia, col. 1179A (cc 8053): citação «Amos IV, 4» (nota de Migne) (v. 4)
+- Tertullianus, Adversus Praxeam, col. 0193C (cc 64): citação «Amos, IV, 13» (v. 13)
+- Joannes Cassianus, Collationes, col. 0661C (cc 7530): citação «Amos IV» (nota de Migne) (v. 11)
+- Fulgentius Ruspensis, Instrumenta fidei, col. 0754A (cc 7810): citação «Amos IV, 13» (v. 13)
+- Marulus Spalatensis, Marcus, De institutione bene vivendi per exempla sanctorum, col. None (cc 13242): texto do livro: «ecce dies uenient super uos» (v. 2)
+- Balduinus Cantuariensis, De sacramento altaris, col. 0652A (cc 11650): citação «Amos IV» (v. 5)
+- Rabanus Maurus, Commentaria in libros Machabaeorum, col. 1166C (cc 8904): citação «Amos IV» (nota de Migne) (v. 5)
+- Hildebertus Cenomanensis, Sermones, col. 0565C (cc 10940): citação «Amos IV, 4» (v. 4)
+- Hildebertus Cenomanensis, Sermones, col. 0913A (cc 10940): citação «Amos IV, 3» (v. 3)
+- Philippus de Harveng, De institutione clericorum, col. 0915C (cc 11634): citação «Amos IV» (nota de Migne) (v. 10)
+- Autores latinos medievais (vários): mais 15 lugar(es) que citam ou tratam Am 4, fora do teto.
+- Novatianus, De trinitate, col. 0921A (cc 100): citação «Amos IV, 11» (nota de Migne) (v. 11) — fora da comunhão; não vai ao site
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0400D (cc 7736): citação «Amos. IV, 13» (nota de Migne) (v. 13) — fora da comunhão; não vai ao site
+- Vigilius Tapsensis, Dialogus contra Arianos, col. 0176C (cc 7741): citação «Amos, IV, 13» (v. 13) — fora da comunhão; não vai ao site

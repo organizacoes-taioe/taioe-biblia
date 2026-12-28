@@ -1,0 +1,21 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Speculum de Scriptura sacra, col. 0931 (cc 7313): texto do livro: «hec est maledictio que egreditur» (v. 4)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 0958A (cc 6956): citação «Zach. V, 7» (v. 7)
+- Ambrosius Mediolanensis, Epistolarum classis I, col. 0883D (cc 21400): citação «Zach. V, 7» (v. 7)
+- Hieronymus Stridonensis, Commentaria in Epistolam ad Galatas, col. 0427B (cc 7187): citação «Zach. V» (nota de Migne) (v. 7)
+- Hieronymus Stridonensis, Commentarius in Ecclesiasten, col. 1086B (cc 7151): citação «Zach. V, 7» (v. 7)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0286D (cc 7170): citação «Zac. V, 32» (v. 32)
+- Gregorius I, Moralia, col. 1072A (cc 21427): texto do livro: «quod egreditur et dixi quidnam» (v. 6)
+- Gregorius I, Moralia, col. 1089D (cc 21427): citação «Zach. V, 3» (v. 3)
+- Gregorius I, Homiliae in Ezechielem, col. 0797D (cc 21412): citação «Zach. V, 7» (v. 7)
+- Origenes, Translatio homiliarum in visiones Isaiae, col. 0926C (cc 7172): citação «Zach. V» (nota de Migne) (v. 9)
+- Beda, De tabernaculo et vestibus sacerdotum, col. 0422B (cc 8463): citação «Zach. V»
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0898D (cc 11258): citação «Zach. V, 7» (v. 7)
+- Rupertus Tuitiensis, Commentarius in librum Ecclesiastes, col. 1241A (cc 10880): citação «Zach. V» (v. 2)
+- Rupertus Tuitiensis, Commentarius in Job, col. 1048D (cc 10878): citação «Zach. V» (nota de Migne) (v. 1)
+- Petrus Lombardus, Commentaria in Psalmos, col. 0084C (cc 11455): citação «Zach. V»
+- Aelredus Rievallensis, Sermones de tempore, col. 0252C (cc 11501): citação «Zach. V»
+- Philippus de Harveng, Epistolae, col. 0060C (cc 11637): citação «Zach. V» (nota de Migne) (v. 8)
+- Rupertus Tuitiensis, Commentarius in librum Ecclesiastes, col. 1232D (cc 10880): texto do livro: «et misit massam plumbeam in» (v. 8)
+- Autores latinos medievais (vários): mais 22 lugar(es) que citam ou tratam Zc 5, fora do teto.

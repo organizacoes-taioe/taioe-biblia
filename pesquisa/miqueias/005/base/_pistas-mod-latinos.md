@@ -1,0 +1,27 @@
+# Pistas (mod-latinos)
+
+- Ambrosius Mediolanensis, Epistolarum classis II, col. 1234B (cc 6979): citação «Mich. V, 2» (v. 1)
+- Ambrosius Mediolanensis, Expositio Evangelii secundum Lucam, col. 1603C (cc 6965): citação «Mich. V, 2» (nota de Migne) (v. 1)
+- Ambrosius Mediolanensis, De Abraham, col. 0460C (cc 6947): citação «Mich. V, 2» (v. 1)
+- Ambrosius Mediolanensis, Epistolarum classis II, col. 1236B (cc 6979): citação «Mich. V, 2» (v. 1)
+- Ambrosius Mediolanensis, Epistolarum classis II, col. 1238C (cc 6979): citação «Mich. V, 10» (v. 9)
+- Ambrosius Mediolanensis, Epistolarum classis I, col. 1138C (cc 21400): citação «Mich. V, 5» (v. 4)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 517 (cc 14951): citação «Mich. 5, 2» (v. 1)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 596 (cc 14951): citação «Mich. 5, 2» (v. 1)
+- Gregorius I, Commentarii in librum I Regum, col. 0214D (cc 21352): citação «Mich. V, 5» (nota de Migne) (v. 4)
+- Gregorius I, Commentarii in librum I Regum, col. 0027D (cc 21352): citação «Mich. V, 2» (nota de Migne) (v. 1)
+- Rufinus episcopus, De bono pacis, col. 1607D (cc 10381): texto do livro: «pax assyrius cum uenerit in» (v. 4)
+- Beda, Allegorica expositio in Samuelem, col. 0557D (cc 8459): texto do livro: «mihi egredietur qui sit dominator» (v. 1)
+- Hildefonsus Toletanus, De perpetua virginitate S. Mariae, col. 0075D (cc 8580): citação «Mich. V» (v. 1)
+- Petrus Chrysologus, Sermones, col. 0248A (cc 7597): citação «Mich. V» (v. 12)
+- Beda, In Evangelium S. Joannis, col. 0730B (cc 8469): citação «Micheae V» (v. 1)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0735C (cc 21450): frase «et tu bethlehem domus ephrata» (v. 1)
+- Padres latinos e escritores antigos (vários): mais 2 lugar(es) que citam ou tratam Mq 5, fora do teto.
+- Rupertus Tuitiensis, Commentarius in Matthaeum, col. 1576A (cc 10879): citação «Mich. V» (v. 1)
+- Petrus Lombardus, Sententiae, col. 0528 (cc 11468): texto do livro: «egredietur qui sit dominator in» (v. 1)
+- Bruno Carthusianorum, Expositio in Psalmos, col. 0899A (cc 10473): citação «Mich. V, 2» (nota de Migne) (v. 1)
+- Bruno Astensis, Commentaria in Lucam, col. 0352B (cc 10809): frase «et tu, bethlehem terra juda» (v. 1)
+- Rupertus Tuitiensis, Commentaria in Apocalypsim, col. 1048B (cc 10882): frase «et tu bethlehem terra juda» (v. 1)
+- Remigius Antissiodorensis, Homiliae, col. 0900C (cc 9350): frase «et tu bethlehem terra juda» (v. 1)
+- Autores latinos medievais (vários): mais 30 lugar(es) que citam ou tratam Mq 5, fora do teto.
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0368D (cc 7736): citação «Mich. V, 2» (nota de Migne) (v. 1) — fora da comunhão; não vai ao site

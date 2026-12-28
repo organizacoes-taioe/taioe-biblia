@@ -1,0 +1,4 @@
+# Pistas (gregos-citacoes)
+
+- Autor grego não identificado: cita Hab 2 em Commentarii in Matthaeum (não cortado).
+- São João Damasceno (atribuído): Sacra parallela (florilégio): 5 trecho(s) que só encadeiam citações de Hab 2, sem explicar: Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1088 (dam-Sacra-parallela); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1088 (dam-Sacra-parallela-recensiones-secundum-alphabeti); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1477 (dam-Sacra-parallela); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1477 (dam-Sacra-parallela-recensiones-secundum-alphabeti); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 96.384 (dam-Sacra-parallela-recensiones-secundum-alphabeti)

@@ -1,0 +1,8 @@
+# Pistas (gregos-citacoes)
+
+- Autor grego não identificado: cita Mq 6 em Commentarii in Matthaeum; In Isaiam (não cortado).
+- São João Crisóstomo (c. 349–407; há obras atribuídas): mais 7 passagem(ns) que citam Mq 6, fora do teto de 8: De futurae vitae deliciis, ~col. 51.351 da PG; arquivo cris1-De-futurae-vitae-deliciis; Expositiones in Psalmos, ~col. 55.242 da PG; arquivo crisx-Expositiones-in-Psalmos; Expositiones in Psalmos, ~col. 55.283 da PG; arquivo crisx-Expositiones-in-Psalmos; In Psalmum, ~col. 55.530 da PG; arquivo crisx-In-Psalmum-50; In ascensionem domini nostri Jesu Christi, ~col. 50.447 da PG; arquivo cris-asc6; In epistulam ad Hebraeos (homiliae 1-34), ~col. 63.50 da PG; arquivo crisx-In-epistulam-ad-Hebraeos; In epistulam ad Hebraeos (homiliae 1-34), ~col. 63.92 da PG; arquivo crisx-In-epistulam-ad-Hebraeos
+- Dídimo, o Cego: 1 trecho(s) que só encadeiam citações de Mq 6, sem explicar: Commentarii in Psalmos, ~col. ? (didimo-Commentarii-in-Psalmos)
+- Orígenes (c. 185–253): 2 trecho(s) que só encadeiam citações de Mq 6, sem explicar: De principiis, ~col. ? (orig-De-principiis); Philocalia, ~col. 20.26 (orig-Philocalia)
+- São João Crisóstomo (c. 349–407; há obras atribuídas): 3 trecho(s) que só encadeiam citações de Mq 6, sem explicar: Adversus Judaeos, ~col. 48.920 (Adversus_Judaeos); Expositiones in Psalmos, ~col. 55.449 (crisx-Expositiones-in-Psalmos); In Psalmum 50 (homilia 2) [Sp.], ~col. 55.582 (crisy-In-Psalmum-50-homilia-2)
+- São João Damasceno (atribuído): Sacra parallela (florilégio): 1 trecho(s) que só encadeiam citações de Mq 6, sem explicar: Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1585 (dam-Sacra-parallela-recensiones-secundum-alphabeti)

@@ -1,0 +1,5 @@
+# Pistas (mod-tomas)
+
+- Santo Tomás, Super Mt.*, cap. 5 v. 14: Mq 4,1 («…, scilicet ipsa collectio apostolorum, Ps. (LXXXVI 3): gloriosa dicta sunt. Sita autem erat in monte, scilicet Christo, Mich. IV 1: erit mons domus, Dan. II 34: lapis abscissus. Vel in monte, idest in perfectione iustitiae, Ps. (XXXV 7): iu…») — https://www.corpusthomisticum.org/cma0510.html
+- Santo Tomás, Super Rom., cap. 14 l. 2: Mq 4,7 («…od Deus regnat in nobis et per quod ad regnum ipsius pervenimus; de quo dicitur Matth. VI, 10: adveniat regnum tuum; et Mich. IV, 7: regnabit dominus super omnes in monte Sion. Deo autem coniungimur et subdimur per interiorem intellectum, et…») — https://www.corpusthomisticum.org/cro12.html
+- Santo Tomás, Super Mt., cap. 21 l. 2: Mq 4,8 («…c quicquid potest animus, totum debet congregare ad laudem Dei. Et aedificavit turrim. Per turrim templum intelligitur. Michaeae IV, 8: et tu turris nebulosa gregis, usque ad te veniet potestas prima. Vel cognitio Dei, Prov. XVIII, 10: turris f…») — https://www.corpusthomisticum.org/cml21.html

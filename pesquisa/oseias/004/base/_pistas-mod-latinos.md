@@ -1,0 +1,23 @@
+# Pistas (mod-latinos)
+
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0619A (cc 7170): citação «Osee IV, 14» (v. 14)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0029A (cc 7170): texto do livro: «non uisitabo super filias uestras» (v. 14)
+- Hieronymus Stridonensis, Commentaria in Matthaeum, col. 0169D (cc 7191): citação «Osee IV» (nota de Migne)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0304A (cc 7170): citação «Osee, IV, 2» (v. 2)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0060B (cc 21347): citação «Osee IV, 12» (v. 12)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0187B (cc 21347): citação «Osee IV»
+- São Jerônimo (c. 347–420), fora do comentário: mais 1 lugar(es) que citam ou tratam Os 4, fora do teto.
+- Gregorius I, Homiliae in Ezechielem, col. 0916B (cc 21412): citação «Osee IV, 2» (nota de Migne) (v. 2)
+- Gregorius I, Regula pastoralis, col. 0039D (cc 21435): citação «Oseae IV, 9» (v. 9)
+- Gregorius I, Epistolae, col. 1051D (cc 8064): citação «Osee IV, 2» (nota de Migne) (v. 2)
+- Gregorius I, Moralia, col. 1027B (cc 21427): citação «Osee. IV, 2» (v. 2)
+- Origenes, Translatio Homiliarum in Jeremiam et Ezechielem, col. 0601C (cc 7182): citação «Osee IV» (v. 4)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0967D (cc 11258): citação «Osee IV, 6» (v. 6)
+- Bernardus Claraevallensis, Epistolae, col. 0320C (cc 21392): citação «Osee IV, 2» (v. 2)
+- Rupertus Tuitiensis, In regulam S. Benedicti, col. 0484A (cc 10906): texto do livro: «est scientia dei in terra» (v. 2)
+- Marulus Spalatensis, Marcus, De institutione bene vivendi per exempla sanctorum, col. None (cc 13242): texto do livro: «quia iudicium domino cum habitatoribus» (v. 2)
+- Hildebertus Cenomanensis, Sermones, col. 0934B (cc 10940): citação «Osee IV, 2» (v. 2)
+- Rabanus Maurus, Commentaria in Jeremiam, col. 0821C (cc 8921): texto do livro: «non uisitabo super filias uestras» (v. 14)
+- Odo Cluniacensis, Collationes, col. 0584C (cc 9426): citação «Osee IV, 1» (nota de Migne) (v. 1)
+- Prudentius Trecensis, De praedestinatione, col. 1279D (cc 9051): citação «Osee IV, 2» (nota de Migne) (v. 2)
+- Autores latinos medievais (vários): mais 19 lugar(es) que citam ou tratam Os 4, fora do teto.

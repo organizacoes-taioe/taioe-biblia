@@ -1,0 +1,33 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0583 (cc 7329): citação «Jonae III, 4» (v. 4)
+- Augustinus Hipponensis, Contra Gaudentium, col. 0750 (cc 7458): citação «Jonae III, 3» (v. 3)
+- Augustinus Hipponensis, De civitate Dei, col. 0605 (cc 21364): citação «Jonae III, 4» (v. 4)
+- Augustinus Hipponensis, Epistulae 185-270 [CSEL], col. 18 (cc 14954): citação «Ion. 3, 6» (v. 6)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0263A (cc 21347): citação «Jon. III»
+- Hieronymus Stridonensis, Dialogus contra Pelagianos, col. 0575C (cc 7158): frase «adhuc tres dies, et ninive» (v. 4)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 68 (cc 14951): citação «Ion. 3, 10» (v. 10)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0320C (cc 21347): frase «adhuc tres dies, et ninive» (v. 4)
+- Gregorius I, Expositio in psalmos poenitentiales, col. 0587B (cc 8104): citação «Jonae. III, 9» (v. 9)
+- Gregorius I, De mortalitate, col. 1313B (cc 8052): citação «Jon. III» (nota de Migne) (v. 10)
+- Tertullianus, De pudicitia, col. 0999B (cc 74): citação «Jon. III, 4» (v. 4)
+- Tertullianus, De jejuniis, col. 0962C (cc 71): citação «Jon. III»
+- Beda, Homiliae, col. 0500B (cc 8509): texto do livro: «ciuitatem magnam et predica in» (v. 4)
+- Gaudentius Brixiensis, Sermones, col. 0864C (cc 7088): citação «Jonae III» (v. 4)
+- Optatus Milevitanus, De schismate Donatistarum, col. 0926B (cc 6892): citação «Jonae III»
+- Beda, Homiliae, col. 0365D (cc 8509): citação «Jonae III» (nota de Migne) (v. 4)
+- Origenes, Translatio Homiliarum in Jeremiam et Ezechielem, col. 0585B (cc 7182): citação «Jon. III, 4» (v. 4)
+- Joannes Cassianus, Collationes, col. 1080B (cc 7530): citação «Jonae III» (nota de Migne) (v. 4)
+- Padres latinos e escritores antigos (vários): mais 2 lugar(es) que citam ou tratam Jn 3, fora do teto.
+- Bernardus Claraevallensis, Epistolae, col. 0507D (cc 21392): citação «Jon. III»
+- Philippus de Harveng, De institutione clericorum, col. 1110A (cc 11634): citação «Jon. III» (v. 9)
+- Petrus Pictaviensis, Sententiae, col. 0830B (cc 11777): citação «Jon. III» (nota de Migne) (v. 4)
+- Innocentius III, Sermones communes, col. 0636D (cc 11833): citação «Jon. III» (v. 4)
+- Rupertus Tuitiensis, De victoria Verbi Dei, col. 178 (cc 16770): texto do livro: «ciuitatem magnam et predica in» (v. 5)
+- Philippus de Harveng, De institutione clericorum, col. 1111A (cc 11634): citação «Jon. III» (v. 10)
+- Auctor incertus (Augustinus Hipponensis?), Breviarium in Psalmos, col. 0973B (cc 7183): citação «Jon. III» (nota de Migne) (v. 9)
+- Autores latinos medievais (vários): mais 43 lugar(es) que citam ou tratam Jn 3, fora do teto.
+- Lucifer Calaritanus, Pro S. Athanasio, col. 0931C (cc 6935): texto do livro: «ciuitatem magnam et predica in» (v. 4) — fora da comunhão; não vai ao site
+- Lucifer Calaritanus, De sancto Athanasio [CSEL], col. 206 (cc 14926): texto do livro: «et cepit ionas introire in» (v. 4) — fora da comunhão; não vai ao site
+- Lucifer Calaritanus, Pro S. Athanasio, col. 0932B (cc 6935): texto do livro: «et aquam non bibant et» (v. 7) — fora da comunhão; não vai ao site
+- Lucifer Calaritanus, De sancto Athanasio [CSEL], col. 205 (cc 14926): texto do livro: «ad te et surrexit ionas» (v. 3) — fora da comunhão; não vai ao site
