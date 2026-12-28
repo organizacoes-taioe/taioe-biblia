@@ -4,154 +4,187 @@
  "estado": "em revisão",
  "atualizado": "2026-12-28",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "O espírito do Senhor está sobre mim",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "Sacerdotes do Senhor",
-   "de": 4
-  },
-  {
-   "id": "3",
-   "titulo": "As roupas da salvação",
-   "de": 10
-  }
+  {"id": "1", "titulo": "O espírito do Senhor está sobre mim", "de": 1},
+  {"id": "2", "titulo": "Sacerdotes do Senhor", "de": 4},
+  {"id": "3", "titulo": "As roupas da salvação", "de": 10}
  ],
  "texto": [
-  {
-   "s": "O espírito do Senhor está sobre mim"
-  },
-  {
-   "v": 1,
-   "l": [
-    "O espírito do Senhor Deus está sobre mim,",
-    "porque o Senhor me ungiu;",
-    "enviou-me a levar a boa-nova aos pobres,",
-    "a curar os de coração ferido,",
-    "a proclamar a libertação aos cativos",
-    "e aos prisioneiros a abertura do cárcere;"
-   ]
-  },
-  {
-   "v": 2,
-   "l": [
-    "a proclamar um ano de graça do Senhor",
-    "e um dia de vingança do nosso Deus;",
-    "a consolar todos os que choram,"
-   ],
-   "np": 1
-  },
-  {
-   "v": 3,
-   "l": [
-    "a dar aos que choram em Sião",
-    "uma coroa em vez de cinza,",
-    "o óleo da alegria em vez do luto,",
-    "um manto de louvor em vez de um espírito abatido.",
-    "Serão chamados Carvalhos da justiça,",
-    "plantação do Senhor para a sua glória."
-   ],
-   "np": 1
-  },
-  {
-   "s": "Sacerdotes do Senhor"
-  },
-  {
-   "v": 4,
-   "l": [
-    "Reconstruirão as ruínas antigas,",
-    "levantarão os lugares desolados de outrora,",
-    "restaurarão as cidades arruinadas,",
-    "desoladas de geração em geração."
-   ]
-  },
-  {
-   "v": 5,
-   "l": [
-    "Os estrangeiros estarão ali",
-    "para apascentar os vossos rebanhos,",
-    "e os filhos dos estrangeiros serão",
-    "os vossos lavradores e vinhateiros;"
-   ],
-   "np": 1
-  },
-  {
-   "v": 6,
-   "l": [
-    "mas vós sereis chamados Sacerdotes do Senhor,",
-    "sereis chamados Ministros do nosso Deus;",
-    "comereis as riquezas das nações",
-    "e vos gloriareis com os seus tesouros."
-   ]
-  },
-  {
-   "v": 7,
-   "l": [
-    "Em vez da vossa vergonha, recebereis porção dobrada;",
-    "em vez da desonra,",
-    "se alegrarão com a sua parte;",
-    "por isso possuirão na sua terra porção dobrada,",
-    "e terão alegria eterna."
-   ],
-   "np": 1
-  },
-  {
-   "v": 8,
-   "l": [
-    "Pois eu, o Senhor, amo o direito",
-    "e odeio o roubo no holocausto;",
-    "eu lhes darei fielmente a sua recompensa",
-    "e farei com eles uma aliança eterna."
-   ],
-   "np": 1
-  },
-  {
-   "v": 9,
-   "l": [
-    "A sua descendência será conhecida",
-    "entre as nações,",
-    "e os seus rebentos, no meio dos povos;",
-    "todos os que os virem reconhecerão",
-    "que são a descendência que o Senhor abençoou."
-   ],
-   "np": 1
-  },
-  {
-   "s": "As roupas da salvação"
-  },
-  {
-   "v": 10,
-   "l": [
-    "Eu me alegro plenamente no Senhor,",
-    "a minha alma exulta no meu Deus,",
-    "pois ele me vestiu com as roupas da salvação",
-    "e me envolveu com o manto da justiça,",
-    "como o noivo que se enfeita com a coroa",
-    "e como a noiva que se adorna com as suas joias."
-   ]
-  },
-  {
-   "v": 11,
-   "l": [
-    "Pois, como a terra faz brotar as plantas",
-    "e o jardim faz germinar as sementes,",
-    "assim o Senhor Deus fará germinar a justiça",
-    "e o louvor diante de todas as nações."
-   ],
-   "np": 1
-  }
+  {"s": "O espírito do Senhor está sobre mim"},
+  {"v": 1, "l": ["O espírito do Senhor Deus está sobre mim,", "porque o Senhor me ungiu;", "enviou-me a levar a boa-nova aos pobres,", "a curar os de coração ferido,", "a proclamar a libertação aos cativos", "e aos prisioneiros a abertura do cárcere;"]},
+  {"v": 2, "l": ["a proclamar um ano de graça do Senhor", "e um dia de vingança do nosso Deus;", "a consolar todos os que choram,"], "np": 1},
+  {"v": 3, "l": ["a dar aos que choram em Sião", "uma coroa em vez de cinza,", "o óleo da alegria em vez do luto,", "um manto de louvor em vez de um espírito abatido.", "Serão chamados Carvalhos da justiça,", "plantação do Senhor para a sua glória."], "np": 1},
+  {"s": "Sacerdotes do Senhor"},
+  {"v": 4, "l": ["Reconstruirão as ruínas antigas,", "levantarão os lugares desolados de outrora,", "restaurarão as cidades arruinadas,", "desoladas de geração em geração."]},
+  {"v": 5, "l": ["Os estrangeiros estarão ali", "para apascentar os vossos rebanhos,", "e os filhos dos estrangeiros serão", "os vossos lavradores e vinhateiros;"], "np": 1},
+  {"v": 6, "l": ["mas vós sereis chamados Sacerdotes do Senhor,", "sereis chamados Ministros do nosso Deus;", "comereis as riquezas das nações", "e vos gloriareis com os seus tesouros."]},
+  {"v": 7, "l": ["Em vez da vossa vergonha, recebereis porção dobrada;", "em vez da desonra,", "se alegrarão com a sua parte;", "por isso possuirão na sua terra porção dobrada,", "e terão alegria eterna."], "np": 1},
+  {"v": 8, "l": ["Pois eu, o Senhor, amo o direito", "e odeio o roubo no holocausto;", "eu lhes darei fielmente a sua recompensa", "e farei com eles uma aliança eterna."], "np": 1},
+  {"v": 9, "l": ["A sua descendência será conhecida", "entre as nações,", "e os seus rebentos, no meio dos povos;", "todos os que os virem reconhecerão", "que são a descendência que o Senhor abençoou."], "np": 1},
+  {"s": "As roupas da salvação"},
+  {"v": 10, "l": ["Eu me alegro plenamente no Senhor,", "a minha alma exulta no meu Deus,", "pois ele me vestiu com as roupas da salvação", "e me envolveu com o manto da justiça,", "como o noivo que se enfeita com a coroa", "e como a noiva que se adorna com as suas joias."]},
+  {"v": 11, "l": ["Pois, como a terra faz brotar as plantas", "e o jardim faz germinar as sementes,", "assim o Senhor Deus fará germinar a justiça", "e o louvor diante de todas as nações."], "np": 1}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "apos": "me ungiu",
-   "texto": "Jesus lê estes versículos na sinagoga de Nazaré e diz que a palavra se cumpre naquele dia (Lc 4,16-21).",
-   "origem": "projeto antigo, revista"
-  }
+  {"id": "n01", "v": 1, "apos": "me ungiu", "texto": "Jesus lê estes versículos na sinagoga de Nazaré e diz que a palavra se cumpre naquele dia (Lc 4,16-21).", "origem": "projeto antigo, revista"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "ungido",
+     "titulo": "«O espírito do Senhor está sobre mim»: Cristo ungido na sua humanidade",
+     "versiculos": [1],
+     "itens": [
+      {"id": "jeronimo-isaias-61-1-ungido-segundo-a-carne", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentários sobre Isaías (Commentaria in Isaiam)", "passagem": "livro XVII, sobre Is 61,1 (PL 24)", "texto": "Diz em seguida: «O Espírito do Senhor Deus está sobre mim»; não porque o Senhor Deus tenha um Senhor Deus, mas porque, segundo a economia da carne que assumiu, diz o que é humilde. A ele já dissera o salmista: «Amaste a justiça e odiaste a iniquidade; por isso te ungiu Deus, o teu Deus, com o óleo da exultação, mais que aos teus companheiros». Quando se fala em companheiros, entende a natureza da carne, porque Deus não tem companheiros da sua substância. E como era uma unção espiritual, e de modo nenhum de um corpo humano, como foi nos sacerdotes dos judeus, por isso se recorda que foi ungido mais que os companheiros, isto é, que os demais santos. A sua unção se cumpriu quando foi batizado no Jordão, e o Espírito Santo desceu sobre ele em forma de pomba e nele permaneceu.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "loquitur consequenter, Spiritus Domini Dei super me: non quod Dominus Deus habeat Dominum Deum, sed quod juxta dispensationem carnis assumptae dicat ea quae humilia sunt. Ad quem Psalmista jam dixerat: Dilexisti justitiam et odisti iniquitatem; propterea unxit te Deus, Deus tuus, oleo exsultationis prae consortibus tuis. Quando enim consortes nominantur, naturam carnis intellige: quia Deus consortes substantiae suae non habet. Et quia erat unctio spiritualis, et nequaquam humani corporis, ut fuit in sacerdotibus Judaeorum; idcirco prae consortibus, id est, caeteris sanctis unctus esse memoratur. Cujus unctio illo expleta est tempore, quando baptizatus est in Jordane, et Spiritus sanctus in specie columbae descendit super eum, et mansit in illo"},
+      {"id": "ambrosio-lucas-isaias-61-1-trindade", "autor": "Santo Ambrósio", "sobre": "bispo de Milão (c. 340–397), Doutor da Igreja", "obra": "Exposição sobre o Evangelho de Lucas (Expositio Evangelii secundum Lucam)", "passagem": "livro IV, 44-45, sobre Is 61,1 (PL 15,1625)", "texto": "Vês a Trindade coeterna e perfeita. A Escritura mostra que o próprio Jesus, Deus e homem, perfeito em uma e outra coisa, fala aqui; e fala também do Pai e do Espírito Santo. Pois o Espírito Santo se mostra como cooperador, quando, em forma corpórea como pomba, desceu sobre Cristo; quando o Filho de Deus era batizado no rio e o Pai falava do céu. Que testemunho maior buscamos, então, do que ter ele marcado com a própria voz que foi ele quem falou nos profetas? […] É ungido com óleo espiritual e força celeste, para regar a pobreza da condição humana com o tesouro eterno da ressurreição, afastar o cativeiro da mente, iluminar a cegueira dos espíritos, anunciar o ano do Senhor estendido por tempos sem fim, que não saiba voltar ao ciclo do trabalho, e conceda aos homens a continuidade dos frutos e do repouso.", "link": "https://mlat.uzh.ch/browser/cps_2.AmbMed.ExEvSeL", "original": "Vides Trinitatem coaeternam atque perfectam. Ipsum loquitur Scriptura Jesum Deum hominemque, in utroque perfectum: Deum loquitur et Patrem, et Spiritum sanctum. Spiritus enim sanctus cooperator ostenditur, quando corporali specie sicut columba descendit in Christum; cum Dei Filius baptizaretur in fluvio, Pater loqueretur e coelo. Quod igitur majus quaerimus testimonium, quam quod se fuisse qui locutus est in Prophetis, propria voce signavit? [...] Ungitur oleo spiritali, et virtute coelesti; ut paupertatem conditionis humanae thesauro resurrectionis rigaret aeterno, captivitatem mentis averteret, caecitatem illuminaret animorum, annum Domini perpetuis diffusum temporibus praedicaret, qui redire in orbem laboris nesciat, continuationem fructus hominibus et quietis indulgeat."},
+      {"id": "augustinho-joao-74-isaias-61-1-graca-da-uncao", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Tratados sobre o Evangelho de João (In Iohannis Evangelium tractatus)", "passagem": "tratado 74, 3, sobre Is 61,1 (PL 35,1828)", "texto": "Pois não é sem a graça do Espírito Santo que o mediador entre Deus e os homens é o homem Cristo Jesus: ele mesmo disse que se cumpriu nele aquela palavra profética: «O Espírito do Senhor está sobre mim, porque me ungiu, enviou-me a levar a boa-nova aos pobres.» Que o Unigênito seja igual ao Pai não é da graça, mas da natureza; que um homem tenha sido assumido na unidade da pessoa do Unigênito é da graça, não da natureza.", "link": "https://mlat.uzh.ch/browser/cps_2.AugHip.InJoEvT", "original": "Neque enim sine gratia Spiritus sancti est mediator Dei et hominum homo Christus Jesus: nam et ipse dicit de se fuisse propheticum illud impletum, Spiritus Domini super me; propter quod unxit me, evangelizare pauperibus misit me. Quod enim est Unigenitus aequalis Patri, non est gratiae, sed naturae: quod autem in unitatem personae Unigeniti assumptus est homo, gratiae est, non naturae,"},
+      {"id": "joao-paulo-ii-1990-61-1-unge-e-penetra", "autor": "São João Paulo II", "sobre": "papa (1920–2005)", "obra": "Audiência geral de 24 de outubro de 1990", "passagem": "n. 2 (vatican.va)", "texto": "Como o óleo penetra a madeira ou outras matérias, assim o Espírito Santo permeia todo o ser do Messias Jesus, conferindo-lhe o poder salvífico de curar os corpos e as almas.", "link": "https://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19901024.html", "original": "Come l’olio penetra il legno o altre materie, così lo Spirito Santo pervade tutto l’essere del Messia-Gesù, conferendogli la potenza salvifica di curare i corpi e le anime."}
+     ]
+    },
+    {
+     "id": "unidos-na-uncao",
+     "titulo": "A unção que Cristo reparte com os cristãos",
+     "versiculos": [1],
+     "itens": [
+      {"id": "cirilo-jerusalem-mist-isaias-61-1-crisma", "autor": "São Cirilo de Jerusalém", "sobre": "bispo de Jerusalém (c. 313–386), Doutor da Igreja", "obra": "Catequeses mistagógicas (Mystagogiae)", "passagem": "III, 1-2, sobre Is 61,1 (PG 33)", "texto": "E este é o Espírito Santo, de quem também o bem-aventurado Isaías, na sua profecia, dizia em nome do Senhor: «O Espírito do Senhor está sobre mim, porque me ungiu; enviou-me a levar a boa-nova aos pobres.» Pois Cristo não foi ungido por um homem com óleo ou perfume material, mas o Pai, que o constituiu Salvador do mundo inteiro, o ungiu com o Espírito Santo.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/", "original": "Τοῦτο δέ ἐστι τὸ ἅγιον Πνεῦμα, περὶ οὗ καὶ ὁ μακάριος Ἡσαΐας, ἐν τῇ κατ' αὐτὸν προφητείᾳ, ἐκ προσώπου τοῦ Κυρίου ἔλεγε· \"Πνεῦμα Κυρίου ἐπ' ἐμέ, οὗ εἵνεκεν ἔχρισέ με· εὐαγγελίσασθαι πτωχοῖς ἀπέσταλκέ με.\" Ἐλαίῳ γὰρ ἢ μύρῳ σωματικῷ Χριστὸς ὑπ' ἀνθρώπου οὐκ ἐχρίσθη, ἀλλ' ὁ Πατὴρ αὐτὸν Σωτῆρα προχειρισάμενος τοῦ παντὸς κόσμου Πνεύματι ἔχρισεν ἁγίῳ"},
+      {"id": "atanasio-serapiao-isaias-61-1-espirito-uncao", "autor": "Santo Atanásio", "sobre": "bispo de Alexandria (c. 296–373), Doutor da Igreja", "obra": "Cartas a Serapião (Epistulae ad Serapionem)", "passagem": "sobre o Espírito Santo, citando Is 61,1 (PG 26,628)", "texto": "E no profeta Isaías está escrito: «O Espírito do Senhor está sobre mim, porque me ungiu»; e também Paulo escreve: «No qual também, tendo acreditado, fostes marcados com o selo.» E ainda: «Não entristeçais o Espírito Santo, no qual fostes selados para o dia da redenção.» Ora, as criaturas são nele ungidas e seladas; e, se as criaturas são nele ungidas e seladas, o Espírito não pode ser criatura, pois o que unge não é semelhante aos que são ungidos.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/", "original": "ἐν δὲ τῷ προφήτῃ Ἡσαΐᾳ γέγραπται· «Πνεῦμα Κυρίου ἐπ' ἐμὲ, οὗ εἵνεκεν ἔχρισέ με·» καὶ ὁ Παῦλος δὲ γράφει· «Ἐν ᾧ καὶ πιστεύσαντες ἐσφραγίσθητε·» καὶ πάλιν· «Μὴ λυπεῖτε τὸ Πνεῦμα τὸ ἅγιον, ἐν ᾧ ἐσφραγίσθητε εἰς ἡμέραν ἀπολυτρώσεως.» Τὰ δὲ κτίσματα ἐν τούτῳ χρίεται καὶ σφραγίζεται· εἰ δὲ τὰ κτίσματα ἐν τούτῳ χρίεται καὶ σφραγίζεται, οὐκ ἂν εἴη κτίσμα τὸ Πνεῦμα· οὐ γὰρ ὅμοιον τὸ χρίον τῶν χριομένων."},
+      {"id": "francisco-crisma-2023-61-1-cada-um-pode-dizer", "autor": "Papa Francisco", "sobre": "papa (1936–2025)", "obra": "Homilia da Missa crismal, 6 de abril de 2023", "passagem": "Is 61,1 (vatican.va)", "texto": "O Espírito do Senhor está sobre mim. Cada um de nós pode dizê-lo; e não é presunção, é realidade, pois todo cristão, em particular todo sacerdote, pode fazer suas as palavras que seguem.", "link": "https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230406-omelia-crisma.html", "original": "Lo Spirito del Signore è sopra di me. Ciascuno di noi può dirlo; e non è presunzione, è realtà, in quanto ogni cristiano, in particolare ogni sacerdote, può fare proprie le parole che seguono"}
+     ]
+    },
+    {
+     "id": "pobres-e-cativos",
+     "titulo": "A quem o Ungido é enviado: os pobres e os cativos",
+     "versiculos": [1],
+     "itens": [
+      {"id": "teodoreto-isaias-61-1-pobres-cativos-cegos", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Isaías (Commentarius in Isaiam)", "passagem": "sobre Is 61,1 (ed. A. Möhle (1932); SC 276, 295, 315)", "texto": "Dá aos homens todos esses nomes: pobres, por terem perdido a riqueza do céu; de coração ferido, por terem arruinado a razão; cegos, por terem desconhecido a Deus e prestado culto à criatura; cativos, por terem passado por vontade própria para o tirano e perdido a liberdade de antes.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Ταῦτα πάντα τοὺς ἀνθρώπους καλεῖ· πτωχοὺς μὲν ὡς τὸν οὐράνιον ἀπολέσαντας πλοῦτον, συντετριμμένους δὲ τὴν καρδίαν ὡς τὸ λογικὸν διαφθείραντας, τυφλοὺς δὲ ὡς θεὸν ἀγνοήσαντας καὶ τῇ κτίσει λατρεύσαντας, αἰχμαλώτους δὲ ὡς πρὸς τὸν τύραννον αὐτομολήσαντας καὶ τῆς προτέρας ἐκπεσόντας ἐλευθερίας."},
+      {"id": "origenes-lucas-isaias-61-1-pobres-sao-as-nacoes", "autor": "Orígenes", "sobre": "mestre de Alexandria (c. 185–c. 254), escritor eclesiástico, não canonizado; texto da tradução latina de Rufino", "obra": "Homilias sobre o Evangelho de Lucas, na tradução de São Jerônimo (Translatio homiliarum in Lucam)", "passagem": "homilia 32, sobre Is 61,1 (PL 26)", "texto": "«Enviou-me, diz, a levar a boa-nova aos pobres». Os pobres significam as nações. Pois elas eram pobres, sem possuir absolutamente nada: nem Deus, nem a Lei, nem os profetas, nem a justiça e as demais virtudes. Por isso Deus o enviou, para que anunciasse aos pobres […] Nós fomos cativos, a quem Satanás manteve amarrados por tantos anos, como seus prisioneiros e súditos. Veio Jesus proclamar a libertação aos cativos e aos cegos, para que vissem. Pois, pela sua palavra e pela pregação da sua doutrina, os cegos veem.", "link": "https://mlat.uzh.ch/browser/cps_2.OrHiSt.TrXxHo", "original": "Evangelizare (ait) pauperibus misit me. Pauperes, nationes significant. Isti enim erant pauperes, nihil omnino possidentes, non Deum, non Legem, non Prophetas, non justitiam, reliquasque virtutes. Ob quam causam misit eum Deus, ut pauperibus nuntiaret [...] Captivi nos fuimus, quos tantis annis vinxerat Satanas, habens captivos, sibique subjectos. Venit Jesus praedicare captivis remissionem, et caecis ut viderent. Sermone quippe, et praedicatione doctrinae ejus, caeci vident."},
+      {"id": "catecismo-716-61-1-o-povo-dos-pobres", "autor": "Catecismo da Igreja Católica", "obra": "Catecismo da Igreja Católica (Catechismo della Chiesa Cattolica)", "passagem": "n. 716 (vatican.va)", "texto": "O povo dos «pobres», os humildes e os mansos, totalmente entregues aos desígnios misteriosos do seu Deus, aqueles que esperam a justiça, não dos homens, mas do Messias, é afinal a grande obra da missão escondida do Espírito Santo durante o tempo das promessas, para preparar a vinda de Cristo.", "link": "https://www.vatican.va/archive/catechism_it/p1s2c3a8_it.htm", "original": "Il popolo dei « poveri », gli umili e i miti, totalmente abbandonati ai disegni misteriosi del loro Dio, coloro che attendono la giustizia, non degli uomini ma del Messia, è alla fine la grande opera della missione nascosta dello Spirito Santo durante il tempo delle promesse per preparare la venuta di Cristo."}
+     ]
+    },
+    {
+     "id": "medico",
+     "titulo": "«Curar os de coração ferido»: o médico das almas",
+     "versiculos": [1],
+     "itens": [
+      {"id": "bernardo-cantico-isaias-61-1-medico-ungido", "autor": "São Bernardo de Claraval", "sobre": "abade cisterciense (1090–1153), Doutor da Igreja", "obra": "Sermões sobre o Cântico dos Cânticos (Sermones in Cantica canticorum)", "passagem": "sermão 16, sobre Is 61,1-2 (PL 183,854)", "texto": "Ele vinha, como ouves, ungir as nossas feridas e aliviar as dores; e por isso veio ungido, veio manso e suave, e de muita misericórdia para todos os que o invocam. Sabia que descia a enfermos, e mostrou-se tal como era preciso.", "link": "https://mlat.uzh.ch/browser/cps_2.BerCla.SeInCaC", "original": "Veniebat, ut audis, ungere contritiones nostras, ac lenire dolores; ideoque venit unctus, venit mansuetus et mitis, et multae misericordiae omnibus invocantibus se. Sciebat se ad infirmos descendere, exhibuitque qualem oportuit."},
+      {"id": "basilio-salmos-isaias-61-1-coracao-contrito", "autor": "São Basílio Magno", "sobre": "bispo de Cesareia da Capadócia (c. 330–379), Doutor da Igreja", "obra": "Homilias sobre os Salmos (Homiliae super Psalmos)", "passagem": "sobre o Salmo 33, citando Is 61,1 (PG 29,380)", "texto": "Pois, como era enviado como médico dos de coração ferido, diz: «O Senhor está perto.» A vós o digo, aos humildes e que quebrantastes a vossa presunção; dou-vos ânimo e levo-vos à paciência com a alegria do que esperais. E o coração quebrantado consiste no desaparecimento dos raciocínios puramente humanos.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/", "original": "Ἐπειδὴ γὰρ ἰατρὸς ἀπεστέλλετο τῶν συντετριμμένων τὴν καρδίαν, Ἐγγὺς, φησὶ, Κύριός ἐστιν· ὑμῖν λέγω τοῖς ταπεινοῖς καὶ συντρίψασιν ἑαυτῶν τὸ φρόνημα, εὐθυμοποιῶν ὑμᾶς καὶ εἰς μακροθυμίαν ἐνάγων τῇ χαρᾷ τῶν προσδοκωμένων. Συντριμμὸς δὲ καρδίας ἐστὶν ὁ ἀφανισμὸς τῶν ἀνθρωπίνων λογισμῶν."},
+      {"id": "vaticano-ii-sc-5-61-1-medico-do-corpo-e-alma", "autor": "Concílio Vaticano II", "sobre": "XXI concílio ecumênico (1962–1965)", "obra": "Constituição Sacrosanctum Concilium (1963)", "passagem": "n. 5 (vatican.va)", "texto": "Quando chegou a plenitude dos tempos, enviou o seu Filho, Verbo feito carne, ungido pelo Espírito Santo, para evangelizar os pobres e curar os contritos de coração, como «médico da carne e do espírito».", "link": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_lt.html", "original": "ubi venit plenitudo temporis, misit Filium suum, Verbum carnem factum, Spiritu Sancto unctum, ad evangelizandum pauperibus, ad sanandos contritos corde (8), \"medicum carnalem et spiritualem\""},
+      {"id": "afonso-sermoes-61-1-quer-curar-quem-quer", "autor": "Santo Afonso Maria de Ligório", "sobre": "bispo de Sant'Agata dei Goti (1696–1787), fundador dos Redentoristas, Doutor da Igreja", "obra": "Sermões abreviados (Sermoni compendiati)", "passagem": "sobre Is 61,1 (IntraText)", "texto": "Deus está pronto a curar os que têm boa vontade de mudar de vida, mas não pode ter compaixão dos obstinados. O Senhor perdoa os pecados, mas não pode perdoar quem tem vontade de pecar.", "link": "https://www.intratext.com/IXT/ITASA0000/_P31I.HTM", "original": "Iddio è pronto a sanare quei che tengono buona volontà di mutar vita, ma non può compatire gli ostinati. Il Signore perdona i peccati, ma non può perdonare chi ha volontà di peccare."}
+     ]
+    },
+    {
+     "id": "nazare",
+     "titulo": "Os olhos fixos em Jesus: o que já se cumpriu e o que ainda se espera",
+     "versiculos": [1, 2],
+     "itens": [
+      {"id": "origenes-lucas-isaias-61-olhos-fixos-no-salvador", "autor": "Orígenes", "sobre": "mestre de Alexandria (c. 185–c. 254), escritor eclesiástico, não canonizado; texto da tradução latina de Rufino", "obra": "Homilias sobre o Evangelho de Lucas, na tradução de São Jerônimo (Translatio homiliarum in Lucam)", "passagem": "homilia 32, sobre a leitura de Is 61,1-2 em Nazaré (PL 26)", "texto": "Pois, tendo Jesus lido estas palavras, enrolando o livro, devolveu-o ao ajudante e sentou-se, e os olhos de todos na sinagoga estavam fixos nele. E agora, se quiserdes, nesta sinagoga e nesta assembleia os vossos olhos podem fixar-se no Salvador. Quando dirigires o olhar mais nobre do teu coração para a sabedoria e a verdade, e para contemplar o Unigênito de Deus, os teus olhos fitam Jesus.", "link": "https://mlat.uzh.ch/browser/cps_2.OrHiSt.TrXxHo", "original": "Cum enim haec legisset Jesus, involvens librum reddidit ministro, et sedit, et omnium oculi erant in synagoga attendentes in eum. Et nunc si vultis, in hac synagoga coetuque possunt oculi vestri attendere in Salvatorem. Cum enim principalem cordis tui direxeris aciem ad sapientiam, et veritatem, Deique Unigenitum contemplandum, oculi tui intuentur Jesum."},
+      {"id": "jeronimo-isaias-61-1-cumprido-em-parte", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentários sobre Isaías (Commentaria in Isaiam)", "passagem": "livro XVII, sobre Is 61,1 (PL 24,599)", "texto": "Se, pois, a profecia se cumpriu naquele tempo, como é que alguns referem ao tempo da consumação as coisas que aqui se dizem? Talvez possamos dizer isto: que então se cumpriu em parte, e há de cumprir-se mais plenamente quando todo o povo de Deus for justo. Pois agora conhecemos em parte e em parte profetizamos; mas, quando vier o que é perfeito, o que é em parte desaparecerá.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Si ergo illo completa est tempore prophetia, quomodo quidam ad consummationis referunt tempora quae dicuntur: nisi forte possumus hoc dicere, quod tunc ex parte completum sit, plenius esse complendum, quando omnis populus Dei fuerit justus? Nunc enim ex parte cognoscimus, et ex parte prophetamus: Cum autem venerit quod perfectum est, ea quae ex parte sunt, destruentur"}
+     ]
+    },
+    {
+     "id": "ano-de-graca",
+     "titulo": "O ano de graça e o dia da vingança",
+     "versiculos": [2],
+     "itens": [
+      {"id": "teodoreto-isaias-61-2-ano-e-dia", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Isaías (Commentarius in Isaiam)", "passagem": "sobre Is 61,2 (ed. A. Möhle (1932); SC 276, 295, 315)", "texto": "Penso que se chama ano de graça a sua primeira vinda, e dia da retribuição o dia do julgamento. […] «A consolar todos os que choram»: pois, com a esperança da ressurreição, temperou o desalento da morte.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Ἐνιαυτὸν γὰρ δεκτὸν τὴν προτέραν αὐτοῦ παρουσίαν οἶμαι χρηματίζεσθαι, ἡμέραν δὲ ἀνταποδόσεως τῆς κρίσεως τὴν ἡμέραν. [...] Παρακαλέσαι πάντας τοὺς πενθοῦντας. Τῇ γὰρ ἐλπίδι τῆς ἀναστάσεως ἐκέρασε τοῦ θανάτου τὴν ἀθυμίαν."},
+      {"id": "hilario-salmos-isaias-61-2-ano-do-perdao", "autor": "Santo Hilário de Poitiers", "sobre": "bispo de Poitiers (c. 315–367), Doutor da Igreja", "obra": "Tratados sobre os Salmos (Tractatus super Psalmos)", "passagem": "sobre o Salmo 125, citando Is 61,1-2 (PL 9)", "texto": "Esta é, pois, a volta do cativeiro do povo de Deus: quando se abrem os olhos do entendimento, quando os corações quebrados pelos pecados são postos em repouso, quando se anuncia o ano aceito do Senhor, em que a confissão da nossa penitência é aceita por Deus, quando nada do passado se conta como culpa, quando tudo é novo, nova a liberdade, novos os filhos, e há uma alegria eterna.", "link": "https://mlat.uzh.ch/browser/cps_2.HilPic.TrSuPs", "original": "Hoc igitur populi Dei aversa captivitas est, cum oculi intelligentiae panduntur, cum praefracta peccatis corda in requiem relaxantur, cum annus Domini acceptabilis nuntiatur, quo poenitentiae nostrae Deo accepta est confessio, cum nihil praeteritorum reputatur ad crimen, cum nova omnia sunt, nova libertas est, novi filii, et aeterna laetitia est."},
+      {"id": "cirilo-isaias-61-2-ano-aceito-da-cruz", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentarius in Isaiam)", "passagem": "sobre Is 61,2 (PG 70,1353)", "texto": "E o ano aceito é aquele em que Cristo foi crucificado por nós. Pois foi então que nos tornamos agradáveis a Deus Pai, sendo como frutos colhidos por meio dele; e isso ele mesmo nos ensinou, dizendo: «Em verdade, em verdade vos digo: se o grão de trigo, caindo na terra, não morrer, fica só; mas, se morrer, dá muito fruto.»", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20Isaiam%20prophetam.pdf", "original": "δεκτος μεν ενιαυτος, καθ' ον εσταυρωθη υπερ ημων Χριστος. Δεκτοι γαρ τοτε γεγοναμεν τῳ Θεῳ και Πατρι, και καρποφορηθεντες δι ' αυτου, και τουτο αυτος ημας εδιδαξεν, ειπων, \" Αμην, αμην λεγω υμιν, εαν μη ο κοκκος του σιτου πεσων εις την γην αποθανῃ, αυτος μονος μενει: εαν δε αποθανῃ, καρπον πλειονα φερει.\""}
+     ]
+    },
+    {
+     "id": "coroa-e-cinza",
+     "titulo": "Coroa em vez de cinza: a consolação dos que choram",
+     "versiculos": [2, 3],
+     "itens": [
+      {"id": "jeronimo-isaias-61-2-dia-de-consolacao", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentários sobre Isaías (Commentaria in Isaiam)", "passagem": "livro XVII, sobre Is 61,2 (PL 24)", "texto": "E consolou todos os que choram, dizendo: «Bem-aventurados os que choram, porque serão consolados»; para dar aos que choram em Sião e conceder-lhes a glória e a coroa em vez da cinza. Entre eles esteve também o apóstolo Paulo, que chorava por Sião e dizia: «Tenho uma grande tristeza e uma dor contínua». E de novo: «Eu mesmo desejaria ser anátema, separado de Cristo, por meus irmãos, meus parentes segundo a carne», que são os israelitas. Por isso, os que choravam e se lamentavam receberam, em vez da cinza, o óleo da alegria, ao ver que muitos dos judeus acreditaram e receberam uma veste limpíssima em lugar da roupa de luto.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Consolatusque est omnes lugentes, dicens: Beati lugentes, quoniam ipsi consolabuntur; ut poneret lugentibus Sion et daret eis gloriam coronamque pro cinere. De quibus fuit et apostolus Paulus qui lugebat Sion atque dicebat: Tristitia enim est mihi et dolor continuus: Et iterum: Optabam ego anathema esse a Christo pro fratribus meis, et propinquis juxta carnem qui sunt Israelitae. Et propterea lugentes atque plangentes, pro cinere oleum gaudii susceperunt, videntes de Judaeis plurimos credidisse, et stolam accipere mundissimam, pro lugubri vestimento."},
+      {"id": "raterio-praeloquia-isaias-61-3-leva-tranquilo-a-cinza", "autor": "Ratério de Verona", "sobre": "c. 887–974, monge de Lobbes e bispo de Verona", "obra": "Prelóquios (Praeloquia)", "passagem": "sobre Is 61,3 (PL 136,333)", "texto": "Pois já outrora o profeta prometeu também isto: «E o Senhor te dará, diz, uma coroa em vez de cinza, um manto de louvor em vez do espírito de luto.» Leva, pois, tranquilo a cinza, tu a quem se promete uma coroa; suporta o espírito de um luto passageiro, tu para quem permanece um manto de louvor sem fim.", "link": "https://mlat.uzh.ch/browser/cps_2.RatVer.Praelo2", "original": "Jam enim olim et hoc propheta promiserat: Et dabit, inquit, tibi Dominus coronam pro cinere, pallium laudis pro spiritu moeroris. Securus ergo cinerem porta, cui promittitur corona; gesta moeroris transitorie spiritum, cui manet sine fine laudis pallium."},
+      {"id": "francisco-crisma-2015-61-3-quem-unge-e-ungido", "autor": "Papa Francisco", "sobre": "papa (1936–2025)", "obra": "Homilia da Missa crismal, 2 de abril de 2015", "passagem": "Is 61,3 (vatican.va)", "texto": "Quem ungiu com o óleo da alegria o povo fiel de Deus, o Senhor também o unge: «muda a sua cinza em diadema, as suas lágrimas em óleo perfumado de alegria, o seu abatimento em cantos» (cf. Is 61,3).", "link": "https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150402_omelia-crisma.html", "original": "chi ha unto con olio di letizia il popolo fedele di Dio, il Signore pure lo unge: “cambia la sua cenere in diadema, le sue lacrime in olio profumato di letizia, il suo abbattimento in canti” (cfr Is 61,3)."}
+     ]
+    },
+    {
+     "id": "oleo-da-alegria",
+     "titulo": "«O óleo da alegria»: o Espírito Santo, causa da alegria",
+     "versiculos": [3],
+     "itens": [
+      {"id": "tomas-salmo44-61-3-oleo-da-alegria", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário sobre os Salmos (Super Psalmos)", "passagem": "sobre o Salmo 44, n. 5 (Corpus Thomisticum)", "texto": "E chama-se óleo da alegria porque em tempo de alegria os orientais se ungiam com óleo: Is 61: «O óleo da alegria em vez do luto». O Espírito Santo é a causa da alegria: Rm 14: «e alegria no Espírito Santo»; Gl 5: «caridade, alegria, paz»; porque o Espírito Santo não pode estar em alguém sem que este se alegre com o bem e com a esperança do bem futuro.", "link": "https://www.corpusthomisticum.org/cps41.html", "original": "Et dicitur oleum laetitiae, quia in tempore laetitiae Orientales ungebant se oleo: Isa. 61: oleum gaudii pro luctu. Spiritus sanctus est causa gaudii: Rom. 14: et gaudium in spiritu sancto: Gal. 5: charitas, gaudium, pax: quia spiritus sanctus non potest esse in aliquo quin gaudeat de bono et spe futuri boni"},
+      {"id": "teodoreto-isaias-61-3-oleo-crisma", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Isaías (Commentarius in Isaiam)", "passagem": "sobre Is 61,3 (ed. A. Möhle (1932); SC 276, 295, 315)", "texto": "Alude à unção dos sacramentos: os que dela são julgados dignos recebem a alegria e o manto da glória.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Αἰνίττεται δὲ τὸ μυστικὸν χρῖσμα, οὗ ἀξιούμενοι τὴν εὐφροσύνην δεχόμεθα καὶ τῆς δόξης τὴν ἀμπεχόνην"}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "ruinas",
+     "titulo": "As ruínas reconstruídas e os estrangeiros que servem na Igreja",
+     "versiculos": [4, 5],
+     "itens": [
+      {"id": "teodoreto-isaias-61-4-ruinas-reconstruidas", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Isaías (Commentarius in Isaiam)", "passagem": "sobre Is 61,4 (ed. A. Möhle (1932); SC 276, 295, 315)", "texto": "Nós, porém, mostramos as cidades destruídas pela impiedade reconstruídas e renovadas na fé pelos santos apóstolos e pelos que receberam a pregação deles.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Ἡμεῖς δὲ δείκνυμεν τὰς ὑπὸ τῆς δυσσεβείας διαφθαρείσας πόλεις ὑπὸ τῶν ἱερῶν ἀποστόλων καὶ τῶν τὸ ἐκείνων κήρυγμα διαδεξαμένων εὐσεβῶς ἀνοικοδομηθείσας τε καὶ νεουργηθείσας."},
+      {"id": "jeronimo-isaias-61-5-estrangeiros-a-frente-das-igrejas", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentários sobre Isaías (Commentaria in Isaiam)", "passagem": "livro XVII, sobre Is 61,4-5 (PL 24,601)", "texto": "Pois quantos dos chefes das Igrejas vêm dos judeus, e não dos estrangeiros e dos homens das outras nações? Eles, que antes serviam aos ídolos, estranhos à aliança de Deus e alheios às suas promessas, sem esperança e sem Deus no mundo, agora presidem às Igrejas, e domam com o arado da fé os corações endurecidos dos gentios, antes indômitos, para que produzam fruto; para que multipliquem, com a fartura das boas obras, a semente da doutrina do Senhor.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Quotus enim quisque Ecclesiarum princeps est de Judaeis, et non de alienigenis, atque externarum gentium hominibus? qui ante idolis servientes, et alieni a testamento Dei, ac peregrini a promissionibus illius, spem non habentes; et sine Deo in saeculo, nunc praesunt Ecclesiis, et dura corda gentilium, priusque indomita, ad fructus ferendos aratro fidei edomant; ut sementem doctrinae Domini, bonorum operum ubertate multiplicent."}
+     ]
+    },
+    {
+     "id": "sacerdotes",
+     "titulo": "«Sacerdotes do Senhor»: um povo que se reconhece pela vida",
+     "versiculos": [6, 9],
+     "itens": [
+      {"id": "balduino-sacerdotes-isaias-61-6-vivei-como-ministros", "autor": "Balduíno de Cantuária", "sobre": "abade cisterciense de Forde e arcebispo de Cantuária (c. 1125–1190)", "obra": "Tratados diversos (Tractatus diversi)", "passagem": "aos sacerdotes, sobre Is 61,6 e 61,9 (PL 204,413)", "texto": "Mostrai-vos em tudo como ministros de Deus, trazendo no corpo as marcas de Jesus e o sinal da sua milícia, na abstinência e na continência, na castidade e na sobriedade, na paciência e na humildade, e em toda santidade e santificação, para que todos os que vos virem reconheçam de quem sois, e se cumpra em vós a palavra do profeta: «Sereis chamados Sacerdotes do Senhor, Ministros do nosso Deus.» E também: «Todos os que os virem os reconhecerão, porque são a descendência que o Senhor abençoou».", "link": "https://mlat.uzh.ch/browser/cps_2.BalCan.TraDiv", "original": "In omnibus exhibete vos, sicut Dei ministros, portantes stigmata Jesu in corpore vestro, et characterem militiae ejus, in abstinentia et continentia, in castitate et sobrietate, in patientia et humilitate, et in omni sanctimonia et sanctificatione, ut omnes qui vos viderint, cognoscant cujus sitis, et compleatur sermo propheticus in vobis: Vos sacerdotes Domini vocabimini, ministri Dei nostri. Et iterum: Omnes qui viderint eos, cognoscent illos; quia isti sunt semen, cui benedixit Dominus"},
+      {"id": "jeronimo-isaias-61-9-reconhecidos-pela-vida", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentários sobre Isaías (Commentaria in Isaiam)", "passagem": "livro XVII, sobre Is 61,9 (PL 24)", "texto": "Todo aquele que os vir reconhecerá logo à primeira vista que são a descendência que o Senhor abençoou. Pois quem, pela ordem da vida, pela mansidão, pela continência, pela hospitalidade e por todas as virtudes, não reconhecerá o povo de Deus?", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Omnis qui viderit eos, prima fronte cognoscet, quia semen sit cui benedixerit Dominus. Quis enim ex ordine vitae, mansuetudine, continentia, hospitalitate, cunctisque virtutibus non intelligat populum Dei?"}
+     ]
+    },
+    {
+     "id": "porcao-dobrada",
+     "titulo": "«Porção dobrada»: a alegria depois da vergonha",
+     "versiculos": [7],
+     "itens": [
+      {"id": "gregorio-magno-moralia-isaias-61-7-porcao-dobrada", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Comentário moral sobre Jó (Moralia in Iob)", "passagem": "sobre Is 61,7 (PL 76,528)", "texto": "E receberá ainda depois o dobro: porque, terminada a fadiga do tempo presente, ela sobe não só à alegria das almas, mas também à bem-aventurança dos corpos. Por isso se diz bem pelo profeta: «Na sua terra possuirão o dobro.» Os santos, com efeito, possuem o dobro na terra dos vivos, porque gozam da felicidade da alma e, ao mesmo tempo, da do corpo.", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.Morali", "original": "Duplicia et postmodum recipiet: quia finito labore praesentis temporis, non solum ad animarum gaudium, sed etiam ad beatitudinem corporum ascendit. Unde bene per prophetam dicitur: In terra sua duplicia possidebunt. Sancti quippe in terra viventium duplicia possident, quia nimirum beatitudine mentis simul et corporis gaudent."},
+      {"id": "teodoreto-isaias-61-7-nao-desanimeis", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Isaías (Commentarius in Isaiam)", "passagem": "sobre Is 61,7 (ed. A. Möhle (1932); SC 276, 295, 315)", "texto": "Diz isto aos santos apóstolos: Não vos aflijais por serdes perseguidos e torturados, por receberdes injúrias de todos e suportardes mil formas de morte, pois, por meio dos vossos sofrimentos, as nações alcançarão a salvação e passarão a ter parte com os que se alegram.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Πρὸς τοὺς ἱεροὺς ἀποστόλους ταῦτα λέγει · Μὴ δυσχεράνητε διωκόμενοι καὶ στρεβλούμενοι καὶ ὀνείδη παρὰ πάντων δεχόμενοι καὶ μυρία θανάτου ὑπομένοντες εἴδη· διὰ γὰρ τῶν ὑμετέρων παθημάτων τεύξεται τῆς σωτηρίας τὰ ἔθνη καὶ τῆς τῶν εὐφραινομένων μερίδος γενήσεται."},
+      {"id": "bernardo-bento-isaias-61-7-duplo-feixe", "autor": "São Bernardo de Claraval", "sobre": "abade cisterciense (1090–1153), Doutor da Igreja", "obra": "Sermão no nascimento de São Bento (In natali sancti Benedicti)", "passagem": "sobre Is 61,7 (PL 183,381)", "texto": "São dois os feixes que procuras, o da honra e o do descanso. Cobiças um assento e a altura; mas não assim, ímpio, não assim: não colherás, porque não semeaste. Os que semearam trabalho e humilhação colherão igualmente honra e descanso. Pois, em troca da sua dupla vergonha e rubor, na sua terra possuirão o dobro.", "link": "https://mlat.uzh.ch/browser/cps_2.BerCla.InNaSBe", "original": "Duo manipuli sunt quos quaeris, honoris scilicet et quietis. Sessionem affectas et altitudinem; sed non sic, impie, non sic: non colliges, quia non seminasti. Qui seminaverunt laborem et vilitatem, metent honorem pariter et quietem. Pro confusione enim sua duplici et rubore, in terra sua duplicia possidebunt."}
+     ]
+    },
+    {
+     "id": "roubo-no-holocausto",
+     "titulo": "«Odeio o roubo no holocausto»: a oferta que Deus rejeita",
+     "versiculos": [8],
+     "itens": [
+      {"id": "jeronimo-isaias-61-8-rapina-no-holocausto", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentários sobre Isaías (Commentaria in Isaiam)", "passagem": "livro XVII, sobre Is 61,8 (PL 24)", "texto": "Isto fez o Senhor, que ama a verdade do julgamento e odeia o roubo no holocausto. Em lugar disso, a Septuaginta traduziu: roubo de iniquidade, como se houvesse algum roubo que não viesse da iniquidade. O que ele diz, portanto, é isto: Deus ama mais a pobreza dos justos do que as ofertas dos ricos que vêm de roubos e de iniquidade.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Hoc autem praestitit Dominus, qui diligit judicii veritatem, et odio habet rapinam in holocausto. Pro quo Septuaginta transtulerunt, rapinam de iniquitate: quasi aliqua sit rapina quae non ex iniquitate consistat. Ergo quod dicit, hoc est: Magis Deus justorum diligit paupertatem, quam divitum munera, quae de rapinis sunt et iniquitate."},
+      {"id": "cassiano-conferencias-isaias-61-8-jejum-sem-medida", "autor": "São João Cassiano", "sobre": "monge e abade em Marselha (c. 360–c. 435), mestre da vida monástica", "obra": "Conferências (Collationes)", "passagem": "sobre Is 61,8 (PL 49,526)", "texto": "Pois aquelas vítimas de jejum que, extorquindo-as sem discrição de nós mesmos com violentas convulsões das entranhas, julgamos oferecer retamente ao Senhor, abomina-as aquele que ama a misericórdia e o julgamento, quando diz: «Eu sou o Senhor, que amo o julgamento e odeio o roubo no holocausto».", "link": "https://mlat.uzh.ch/browser/cps_2.JoaCas.Collat", "original": "Illas etenim jejuniorum victimas, quas nobis violenta viscerum convulsione inconsiderate extorquentes Domino recte offerre nos credimus, ille qui diligit misericordiam et judicium, exsecratur dicens, Ego Dominus diligens judicium, et odio habens rapinam in holocaustum"},
+      {"id": "afonso-selva-61-8-roubo-nos-sacrificios", "autor": "Santo Afonso Maria de Ligório", "sobre": "bispo de Sant'Agata dei Goti (1696–1787), fundador dos Redentoristas, Doutor da Igreja", "obra": "Selva de matérias predicáveis (Selva di materie predicabili)", "passagem": "sobre Is 61,8 (IntraText)", "texto": "Deus abomina os roubos nos sacrifícios: «Eu, o Senhor, odeio o roubo no holocausto.» Por roubo se entende justamente buscar a própria glória ou interesse nas obras de Deus.", "link": "https://www.intratext.com/IXT/ITASA0000/_P2ZS.HTM", "original": "Dio abbomina le rapine ne' sacrificj: Ego Dominus odio habens rapinam in holocausto. Rapina s'intende appunto il cercare la propria gloria o interesse nelle opere di Dio."}
+     ]
+    }
+   ]
+  },
+  "3": {
+   "temas": [
+    {
+     "id": "roupas-da-salvacao",
+     "titulo": "«Ele me vestiu com as roupas da salvação»: a veste do batismo",
+     "versiculos": [10],
+     "itens": [
+      {"id": "teodoreto-isaias-61-10-roupa-batismo", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Isaías (Commentarius in Isaiam)", "passagem": "sobre Is 61,10 (ed. A. Möhle (1932); SC 276, 295, 315)", "texto": "Chama veste de salvação e túnica de alegria à graça do santíssimo batismo, pois diz o Apóstolo: «Todos os que fostes batizados em Cristo vos revestistes de Cristo.»", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Ἱμάτιον σωτηρίου καὶ χιτῶνα εὐφροσύνης τοῦ παναγίου βαπτίσματος τὴν χάριν καλεῖ· «Ὅσοι γάρ» φησιν «εἰς Χριστὸν ἐβαπτίσθητε, Χριστὸν ἐνεδύσασθε.»"},
+      {"id": "cirilo-jerusalem-cat-isaias-61-10-antes-do-batismo", "autor": "São Cirilo de Jerusalém", "sobre": "bispo de Jerusalém (c. 313–386), Doutor da Igreja", "obra": "Catequeses aos que vão ser iluminados (Catecheses ad illuminandos)", "passagem": "III, 2, sobre Is 61,10 (PG 33)", "texto": "Oxalá todos vós possais dizer: «O rei me fez entrar no seu aposento; exulte a minha alma no Senhor, pois me vestiu com uma veste de salvação e uma túnica de alegria; como a um noivo me cingiu o diadema, e como a uma noiva me adornou com enfeites»; para que a alma de todos vós seja encontrada sem mancha, nem ruga, nem coisa semelhante; não digo antes de receber a graça (pois como, se fostes chamados para a remissão dos pecados?), mas para que, ao ser dada a graça, a consciência, achada irrepreensível, coopere com a graça.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/", "original": "γένοιτο δὲ πάντας ὑμᾶς εἰπεῖν· Εἰσήνεγκέ με ὁ βασιλεὺς εἰς τὸ ταμεῖον αὐτοῦ· ἀγαλλιάσθω ἡ ψυχή μου ἐπὶ τῷ Κυρίῳ· ἐνέδυσε γάρ με ἱμάτιον σωτηρίου, καὶ χιτῶνα εὐφροσύνης· ὡς νυμφίῳ περιέθηκέ μοι μίτραν, καὶ ὡς νύμφην κατεκόσμησέ με κόσμῳ· ἵνα εὑρεθῇ πάντων ὑμῶν ἡ ψυχὴ μὴ ἔχουσα σπῖλον, ἢ ῥυτίδα, ἤ τι τῶν τοιούτων· οὐ λέγω πρὸ τοῦ λαβεῖν τὴν χάριν· [πῶς γὰρ, οἵγε ἐπὶ ἀφέσει ἁμαρτιῶν ἐκλήθητε;] ἀλλ' ἵνα διδομένης τῆς χάριτος, ἀκατάγνωστος ἡ συνείδησις εὑρεθεῖσα συνδράμῃ τῇ χάριτι."}
+     ]
+    },
+    {
+     "id": "noivo-e-noiva",
+     "titulo": "Como o noivo e como a noiva: Cristo e a Igreja, um só corpo",
+     "versiculos": [10],
+     "itens": [
+      {"id": "augustinho-epistola-joao-isaias-61-10-cristo-total", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Tratados sobre a primeira carta de João (In epistolam Ioannis ad Parthos tractatus)", "passagem": "tratado I, 2, sobre Is 61,10 (PL 35)", "texto": "E Isaías lembrou muito bem que os dois são um só: pois fala na pessoa de Cristo e diz: «Como a um noivo me impôs o diadema, e como a uma noiva me adornou com enfeites.» Parece falar um só, e fez-se a si mesmo noivo e fez-se a si mesmo noiva; porque não são dois, mas uma só carne: porque o Verbo se fez carne e habitou entre nós. A essa carne une-se a Igreja, e faz-se o Cristo total, cabeça e corpo.", "link": "https://mlat.uzh.ch/browser/cps_2.AugHip.InEpJoA", "original": "Et Isaias optime meminit unum esse ipsos duos: loquitur enim ex persona Christi, et dicit, Sicut sponso imposuit mihi mitram, et sicut sponsam ornavit me ornamento. Unus videtur loqui, et sponsum se fecit et sponsam se fecit; quia non duo, sed una caro: quia Verbum caro factum est, et habitavit in nobis. Illi carni adjungitur Ecclesia, et fit Christus totus, caput et corpus."},
+      {"id": "nisseno-batismo-isaias-61-10-cristo-adorna-a-noiva", "autor": "São Gregório de Nissa", "sobre": "bispo de Nissa (c. 335–c. 395), irmão de São Basílio", "obra": "Sobre o dia das Luzes (In diem luminum)", "passagem": "final da homilia, sobre o batismo, citando Is 61,10 (PG 46)", "texto": "Por tudo isto, cantemos a Deus o hino de alegria que uma boca possuída pelo Espírito proclamou outrora profeticamente: «Exulte a minha alma no Senhor, pois me vestiu com uma veste de salvação e me envolveu numa túnica de alegria; como a um noivo me cingiu o diadema, e como a uma noiva me adornou com enfeites.» E quem adorna a noiva é, sem dúvida, o Cristo, que é, que era antes e que há de ser, bendito agora e pelos séculos dos séculos. Amém.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/", "original": "Διὰ δὴ ταῦτα πάντα τὸν τῆς χαρᾶς ὕμνον ἄσωμεν τῷ θεῷ, ὃν στόμα τῷ πνεύματι κάτοχον πάλαι προφητικῶς ἐξεβόησεν· Ἀγαλλιάσθω ἡ ψυχή μου ἐπὶ τῷ κυρίῳ· ἐνέδυσε γάρ με ἱμάτιον σωτηρίου καὶ χιτῶνα εὐφροσύνης περιέβαλέ μοι, ὡς νυμφίῳ περιέθηκέ μοι μίτραν καὶ ὡς νύμφην κατεκόσμησέ με κόσμῳ. κοσμήτωρ δὲ πάντως τῆς νύμφης ὁ Χριστὸς ὁ ὢν καὶ πρόων καὶ ἐσόμενος, εὐλογητὸς νῦν καὶ εἰς τοὺς αἰῶνας τῶν αἰώνων, ἀμήν."},
+      {"id": "francisco-eg-116-61-10-igreja-adornada", "autor": "Papa Francisco", "sobre": "papa (1936–2025)", "obra": "Exortação apostólica Evangelii gaudium (2013)", "passagem": "n. 116 (vatican.va)", "texto": "Desse modo «a Igreja, assumindo os valores das diferentes culturas, torna-se “sponsa ornata monilibus suis”, “a esposa que se adorna com as suas joias” (Is 61,10)».", "link": "https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html", "original": "In tal modo «la Chiesa, assumendo i valori delle differenti culture, diventa “sponsa ornata monilibus suis”, “la sposa che si adorna con i suoi gioielli” (Is 61,10)»"}
+     ]
+    },
+    {
+     "id": "justica-que-germina",
+     "titulo": "A justiça que brota na terra como num jardim",
+     "versiculos": [11],
+     "itens": [
+      {"id": "teodoreto-isaias-61-11-mundo-jardim-de-justica", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Isaías (Commentarius in Isaiam)", "passagem": "sobre Is 61,11 (ed. A. Möhle (1932); SC 276, 295, 315)", "texto": "Mostrou que o mundo inteiro se tornou um só paraíso de justiça.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Ἔδειξε πᾶσαν τὴν οἰκουμένην ἕνα δικαιοσύνης γεγενημένην παράδεισον."},
+      {"id": "joao-paulo-ii-2003-61-10-esposos-e-germe", "autor": "São João Paulo II", "sobre": "papa (1920–2005)", "obra": "Audiência geral de 18 de junho de 2003", "passagem": "n. 2 (vatican.va)", "texto": "O profeta abre o seu canto representando o povo renascido, envolto em esplêndidas vestes, como um casal de esposos, pronto para o grande dia da celebração nupcial (cf. v. 10). Logo depois, é evocado outro símbolo, expressão de vida, de alegria e de novidade: o vegetal do rebento (cf. v. 11).", "link": "https://www.vatican.va/content/john-paul-ii/it/audiences/2003/documents/hf_jp-ii_aud_20030618.html", "original": "2. Il profeta apre il suo canto raffigurando il popolo rinato, avvolto in splendide vesti, come una coppia di sposi, pronta per il grande giorno della celebrazione nuziale (cfr v.10). Subito dopo, viene evocato un altro simbolo, espressione di vita, di gioia e di novità: quello vegetale del germoglio (cfr v. 11)."}
+     ]
+    }
+   ]
+  }
+ }
 }

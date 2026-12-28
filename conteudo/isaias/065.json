@@ -4,298 +4,211 @@
  "estado": "em revisão",
  "atualizado": "2026-12-28",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "As mãos estendidas para um povo rebelde",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "Os servos do Senhor e os que o abandonam",
-   "de": 8
-  },
-  {
-   "id": "3",
-   "titulo": "Novos céus e nova terra",
-   "de": 17
-  }
+  {"id": "1", "titulo": "As mãos estendidas para um povo rebelde", "de": 1},
+  {"id": "2", "titulo": "Os servos do Senhor e os que o abandonam", "de": 8},
+  {"id": "3", "titulo": "Novos céus e nova terra", "de": 17}
  ],
  "texto": [
-  {
-   "s": "As mãos estendidas para um povo rebelde"
-  },
-  {
-   "v": 1,
-   "l": [
-    "Deixei-me procurar por quem não perguntava por mim,",
-    "deixei-me encontrar por quem não me procurava.",
-    "Eu disse: Eis-me aqui, eis-me aqui,",
-    "a uma nação que não era chamada pelo meu nome."
-   ]
-  },
-  {
-   "v": 2,
-   "l": [
-    "Estendi as mãos o dia inteiro",
-    "para um povo rebelde,",
-    "que anda por um caminho que não é bom,",
-    "seguindo os seus próprios pensamentos;"
-   ],
-   "np": 1
-  },
-  {
-   "v": 3,
-   "l": [
-    "um povo que me provoca",
-    "sempre, na minha presença,",
-    "que oferece sacrifícios nos jardins",
-    "e queima incenso sobre tijolos;"
-   ],
-   "np": 1
-  },
-  {
-   "v": 4,
-   "l": [
-    "que se assenta nos sepulcros",
-    "e passa a noite em lugares escondidos,",
-    "que come carne de porco",
-    "e tem caldos impuros nos seus pratos;"
-   ]
-  },
-  {
-   "v": 5,
-   "l": [
-    "que diz: Afasta-te,",
-    "não te aproximes de mim, pois eu te tornaria sagrado!",
-    "Esses são uma fumaça no meu nariz,",
-    "um fogo que arde o dia inteiro."
-   ],
-   "np": 1
-  },
-  {
-   "v": 6,
-   "l": [
-    "Eis que isto está escrito diante de mim:",
-    "não ficarei calado, mas retribuirei,",
-    "retribuirei no seu colo"
-   ],
-   "np": 1
-  },
-  {
-   "v": 7,
-   "l": [
-    "as vossas iniquidades",
-    "e as iniquidades dos vossos pais,",
-    "todas juntas, diz o Senhor,",
-    "pois queimaram incenso sobre os montes",
-    "e me insultaram sobre as colinas;",
-    "medirei no seu colo",
-    "a paga das suas obras passadas."
-   ]
-  },
-  {
-   "s": "Os servos do Senhor e os que o abandonam"
-  },
-  {
-   "v": 8,
-   "l": [
-    "Assim diz o Senhor:",
-    "Como quando se encontra suco num cacho de uvas",
-    "e se diz: Não o destruas,",
-    "pois há nele uma bênção,",
-    "assim farei por amor dos meus servos,",
-    "para não destruir tudo."
-   ]
-  },
-  {
-   "v": 9,
-   "l": [
-    "Farei sair de Jacó uma descendência",
-    "e de Judá um herdeiro dos meus montes;",
-    "os meus escolhidos os possuirão,",
-    "e os meus servos habitarão ali."
-   ],
-   "np": 1
-  },
-  {
-   "v": 10,
-   "l": [
-    "O Saron será pastagem de ovelhas,",
-    "e o vale de Acor, lugar de repouso para o gado,",
-    "para o meu povo que me procurar."
-   ]
-  },
-  {
-   "v": 11,
-   "l": [
-    "Mas vós, que abandonais o Senhor,",
-    "que esqueceis o meu monte santo,",
-    "que preparais uma mesa para Gad",
-    "e encheis a taça de vinho para Meni,"
-   ],
-   "np": 1
-  },
-  {
-   "v": 12,
-   "l": [
-    "eu vos destino à espada,",
-    "e todos vos curvareis diante do massacre;",
-    "pois chamei, e não respondestes;",
-    "falei, e não ouvistes;",
-    "mas fizestes o que é mau aos meus olhos",
-    "e escolhestes o que me desagrada."
-   ]
-  },
-  {
-   "v": 13,
-   "l": [
-    "Por isso assim diz o Senhor Deus:",
-    "Eis que os meus servos comerão,",
-    "e vós tereis fome;",
-    "eis que os meus servos beberão,",
-    "e vós tereis sede;",
-    "eis que os meus servos se alegrarão,",
-    "e vós ficareis envergonhados;"
-   ],
-   "np": 1
-  },
-  {
-   "v": 14,
-   "l": [
-    "eis que os meus servos cantarão com o coração alegre,",
-    "e vós gritareis com o coração aflito",
-    "e gemereis com o espírito abatido."
-   ]
-  },
-  {
-   "v": 15,
-   "l": [
-    "Deixareis o vosso nome",
-    "como maldição aos meus escolhidos:",
-    "Que o Senhor Deus te faça morrer!",
-    "Mas aos seus servos ele dará outro nome."
-   ],
-   "np": 1
-  },
-  {
-   "v": 16,
-   "l": [
-    "Quem quiser ser abençoado na terra",
-    "será abençoado pelo Deus do Amém,",
-    "e quem jurar na terra",
-    "jurará pelo Deus do Amém;",
-    "pois as angústias do passado serão esquecidas",
-    "e estarão escondidas dos meus olhos."
-   ],
-   "np": 1
-  },
-  {
-   "s": "Novos céus e nova terra"
-  },
-  {
-   "v": 17,
-   "l": [
-    "Pois eis que vou criar",
-    "novos céus e uma nova terra;",
-    "as coisas passadas não serão mais lembradas",
-    "nem voltarão ao pensamento."
-   ]
-  },
-  {
-   "v": 18,
-   "l": [
-    "Alegrai-vos e exultai para sempre",
-    "pelo que vou criar;",
-    "pois eis que vou criar Jerusalém para a alegria,",
-    "e o seu povo para o júbilo."
-   ],
-   "np": 1
-  },
-  {
-   "v": 19,
-   "l": [
-    "Exultarei por Jerusalém",
-    "e me alegrarei com o meu povo;",
-    "e nela não se ouvirá mais",
-    "o som do choro nem o som do grito."
-   ]
-  },
-  {
-   "v": 20,
-   "l": [
-    "Já não haverá ali criança que viva apenas alguns dias,",
-    "nem velho que não complete os seus dias;",
-    "pois morrer aos cem anos será morrer jovem,",
-    "e quem não chegar aos cem anos",
-    "será tido por amaldiçoado."
-   ],
-   "np": 1
-  },
-  {
-   "v": 21,
-   "l": [
-    "Construirão casas e as habitarão,",
-    "plantarão vinhas e comerão os seus frutos."
-   ],
-   "np": 1
-  },
-  {
-   "v": 22,
-   "l": [
-    "Não construirão para que outro habite,",
-    "não plantarão para que outro coma;",
-    "pois os dias do meu povo",
-    "serão como os dias das árvores,",
-    "e os meus escolhidos desfrutarão por muito tempo",
-    "das obras das suas mãos."
-   ]
-  },
-  {
-   "v": 23,
-   "l": [
-    "Não se cansarão em vão,",
-    "nem terão filhos para a desgraça,",
-    "pois serão a descendência dos benditos do Senhor,",
-    "eles e os seus descendentes com eles."
-   ],
-   "np": 1
-  },
-  {
-   "v": 24,
-   "l": [
-    "Antes que clamem, eu responderei;",
-    "estarão ainda falando, e eu os terei ouvido."
-   ],
-   "np": 1
-  },
-  {
-   "v": 25,
-   "l": [
-    "O lobo e o cordeiro pastarão juntos,",
-    "o leão comerá palha como o boi,",
-    "e o pó será o alimento da serpente.",
-    "Não se fará mal nem destruição",
-    "em todo o meu monte santo,",
-    "diz o Senhor."
-   ],
-   "np": 1
-  }
+  {"s": "As mãos estendidas para um povo rebelde"},
+  {"v": 1, "l": ["Deixei-me procurar por quem não perguntava por mim,", "deixei-me encontrar por quem não me procurava.", "Eu disse: Eis-me aqui, eis-me aqui,", "a uma nação que não era chamada pelo meu nome."]},
+  {"v": 2, "l": ["Estendi as mãos o dia inteiro", "para um povo rebelde,", "que anda por um caminho que não é bom,", "seguindo os seus próprios pensamentos;"], "np": 1},
+  {"v": 3, "l": ["um povo que me provoca", "sempre, na minha presença,", "que oferece sacrifícios nos jardins", "e queima incenso sobre tijolos;"], "np": 1},
+  {"v": 4, "l": ["que se assenta nos sepulcros", "e passa a noite em lugares escondidos,", "que come carne de porco", "e tem caldos impuros nos seus pratos;"]},
+  {"v": 5, "l": ["que diz: Afasta-te,", "não te aproximes de mim, pois eu te tornaria sagrado!", "Esses são uma fumaça no meu nariz,", "um fogo que arde o dia inteiro."], "np": 1},
+  {"v": 6, "l": ["Eis que isto está escrito diante de mim:", "não ficarei calado, mas retribuirei,", "retribuirei no seu colo"], "np": 1},
+  {"v": 7, "l": ["as vossas iniquidades", "e as iniquidades dos vossos pais,", "todas juntas, diz o Senhor,", "pois queimaram incenso sobre os montes", "e me insultaram sobre as colinas;", "medirei no seu colo", "a paga das suas obras passadas."]},
+  {"s": "Os servos do Senhor e os que o abandonam"},
+  {"v": 8, "l": ["Assim diz o Senhor:", "Como quando se encontra suco num cacho de uvas", "e se diz: Não o destruas,", "pois há nele uma bênção,", "assim farei por amor dos meus servos,", "para não destruir tudo."]},
+  {"v": 9, "l": ["Farei sair de Jacó uma descendência", "e de Judá um herdeiro dos meus montes;", "os meus escolhidos os possuirão,", "e os meus servos habitarão ali."], "np": 1},
+  {"v": 10, "l": ["O Saron será pastagem de ovelhas,", "e o vale de Acor, lugar de repouso para o gado,", "para o meu povo que me procurar."]},
+  {"v": 11, "l": ["Mas vós, que abandonais o Senhor,", "que esqueceis o meu monte santo,", "que preparais uma mesa para Gad", "e encheis a taça de vinho para Meni,"], "np": 1},
+  {"v": 12, "l": ["eu vos destino à espada,", "e todos vos curvareis diante do massacre;", "pois chamei, e não respondestes;", "falei, e não ouvistes;", "mas fizestes o que é mau aos meus olhos", "e escolhestes o que me desagrada."]},
+  {"v": 13, "l": ["Por isso assim diz o Senhor Deus:", "Eis que os meus servos comerão,", "e vós tereis fome;", "eis que os meus servos beberão,", "e vós tereis sede;", "eis que os meus servos se alegrarão,", "e vós ficareis envergonhados;"], "np": 1},
+  {"v": 14, "l": ["eis que os meus servos cantarão com o coração alegre,", "e vós gritareis com o coração aflito", "e gemereis com o espírito abatido."]},
+  {"v": 15, "l": ["Deixareis o vosso nome", "como maldição aos meus escolhidos:", "Que o Senhor Deus te faça morrer!", "Mas aos seus servos ele dará outro nome."], "np": 1},
+  {"v": 16, "l": ["Quem quiser ser abençoado na terra", "será abençoado pelo Deus do Amém,", "e quem jurar na terra", "jurará pelo Deus do Amém;", "pois as angústias do passado serão esquecidas", "e estarão escondidas dos meus olhos."], "np": 1},
+  {"s": "Novos céus e nova terra"},
+  {"v": 17, "l": ["Pois eis que vou criar", "novos céus e uma nova terra;", "as coisas passadas não serão mais lembradas", "nem voltarão ao pensamento."]},
+  {"v": 18, "l": ["Alegrai-vos e exultai para sempre", "pelo que vou criar;", "pois eis que vou criar Jerusalém para a alegria,", "e o seu povo para o júbilo."], "np": 1},
+  {"v": 19, "l": ["Exultarei por Jerusalém", "e me alegrarei com o meu povo;", "e nela não se ouvirá mais", "o som do choro nem o som do grito."]},
+  {"v": 20, "l": ["Já não haverá ali criança que viva apenas alguns dias,", "nem velho que não complete os seus dias;", "pois morrer aos cem anos será morrer jovem,", "e quem não chegar aos cem anos", "será tido por amaldiçoado."], "np": 1},
+  {"v": 21, "l": ["Construirão casas e as habitarão,", "plantarão vinhas e comerão os seus frutos."], "np": 1},
+  {"v": 22, "l": ["Não construirão para que outro habite,", "não plantarão para que outro coma;", "pois os dias do meu povo", "serão como os dias das árvores,", "e os meus escolhidos desfrutarão por muito tempo", "das obras das suas mãos."]},
+  {"v": 23, "l": ["Não se cansarão em vão,", "nem terão filhos para a desgraça,", "pois serão a descendência dos benditos do Senhor,", "eles e os seus descendentes com eles."], "np": 1},
+  {"v": 24, "l": ["Antes que clamem, eu responderei;", "estarão ainda falando, e eu os terei ouvido."], "np": 1},
+  {"v": 25, "l": ["O lobo e o cordeiro pastarão juntos,", "o leão comerá palha como o boi,", "e o pó será o alimento da serpente.", "Não se fará mal nem destruição", "em todo o meu monte santo,", "diz o Senhor."], "np": 1}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 4,
-   "apos": "sepulcros",
-   "texto": "Práticas pagãs: consultar os mortos junto aos túmulos e comer carnes proibidas pela Lei (Lv 11,7).",
-   "origem": "projeto antigo, revista"
-  },
-  {
-   "id": "n02",
-   "v": 11,
-   "apos": "Meni",
-   "texto": "Gad e Meni eram deuses pagãos da sorte e do destino.",
-   "origem": "projeto antigo, revista"
-  }
+  {"id": "n01", "v": 4, "apos": "sepulcros", "texto": "Práticas pagãs: consultar os mortos junto aos túmulos e comer carnes proibidas pela Lei (Lv 11,7).", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 11, "apos": "Meni", "texto": "Gad e Meni eram deuses pagãos da sorte e do destino.", "origem": "projeto antigo, revista"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "encontrado",
+     "titulo": "Encontrado por quem não o procurava: Deus que se adianta",
+     "versiculos": [1],
+     "itens": [
+      {"id": "constituicoes-apostolicas-65-1-procurados-por-deus", "autor": "Constituições Apostólicas", "sobre": "compilação anônima de leis e liturgias da Síria (c. 380), posta sob o nome dos apóstolos", "obra": "Constituições Apostólicas (Constitutiones Apostolorum)", "passagem": "sobre Is 65,1 (PG 1)", "texto": "Pois vós, que nunca o tínheis procurado, fostes procurados por ele; e, tendo crido nele, obedecestes ao seu chamado.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Constitutiones%20Apostolorum_PG%2001/Constitutiones%20Apostolorum.pdf", "original": "Μὴ ζητήσαντες γὰρ αὐτόν ποτε ἐπεζητήθητε παρ' αὐτοῦ, καὶ ὑμεῖς πιστεύσαντες εἰς αὐτὸν ὑπηκούσατε τῇ κλήσει αὐτοῦ,"},
+      {"id": "basilio-gordio-65-1-martir-se-apresenta", "autor": "São Basílio Magno", "sobre": "bispo de Cesareia da Capadócia (c. 330–379), Doutor da Igreja", "obra": "Homilia sobre o mártir Górdio (In Gordium martyrem)", "passagem": "sobre Is 65,1 (PG 31)", "texto": "E era tão destemido de alma que, posto à vista de todo o teatro, com franqueza inabalável, clamou aquelas palavras, das quais ainda há quem as tenha ouvido: «Fui encontrado por aqueles que não me procuravam, manifestei-me aos que não perguntavam por mim»; mostrando com isso que não fora levado aos perigos à força, mas que de própria vontade se entregou ao combate, imitando o Senhor, que, não reconhecido na escuridão da noite […] se deu a conhecer.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Basil%20of%20Caesarea_PG%2029-32/In%20Gordium%20martyrem.pdf", "original": "Καὶ οὕτως ἀπτόητος ἦν τὴν ψυχὴν, ὥστε, ἐν περιφανεῖ τοῦ θεάτρου γενόμενος, ἀτρέπτῳ τῇ παῤῥησίᾳ ἐξεβόησε τὴν φωνὴν ἐκείνην, ἧς μέχρι τοῦ νῦν εἰσί τινες οἱ ἀκούσαντες· Εὑρέθην τοῖς ἐμὲ μὴ ζητοῦσιν· ἐμφανὴς ἐγενόμην τοῖς ἐμὲ μὴ ἐπερωτῶσι· δηλῶν διὰ τούτων, ὅτι οὐ πρὸς ἀνάγκην ἤχθη πρὸς τοὺς κινδύνους, ἀλλ' ἑκουσίως ἐπέδωκεν ἑαυτὸν τῷ ἀγῶνι· μιμησάμενος τὸν Δεσπότην, ὃς ἐν τῷ σκότει τῆς νυκτὸς ἀγνοούμενος [...] ἑαυτὸν κατεμήνυσεν."},
+      {"id": "escriva-via-sacra-65-1-cruz-nao-procurada", "autor": "São Josemaria Escrivá", "sobre": "presbítero (1902–1975), fundador do Opus Dei", "obra": "Via-Sacra (Via Crucis)", "passagem": "V estação (escriva.org)", "texto": "Às vezes a Cruz aparece sem que a busquemos: é Cristo que pergunta por nós.", "link": "https://escriva.org/es/via-crucis/5/", "original": "A veces la Cruz aparece sin buscarla: es Cristo que pregunta por nosotros."}
+     ]
+    },
+    {
+     "id": "maos-estendidas",
+     "titulo": "«Estendi as mãos o dia inteiro»: o Pai que roga, o Filho na cruz",
+     "versiculos": [2],
+     "itens": [
+      {"id": "crisologo-sermao-65-2-maos-estendidas-rogando", "autor": "São Pedro Crisólogo", "sobre": "bispo de Ravena (c. 380–450), Doutor da Igreja", "obra": "Sermões (Sermones)", "passagem": "sermão 108 (col. 499), sobre Is 65,2 (PL 52)", "texto": "Deus roga por misericórdia, para não punir com rigor. Ouve o Senhor que roga: «Todo o dia, diz, estendi as minhas mãos.» Quem estende as mãos, não é verdade que já roga pela própria postura? Estendi as minhas mãos. A quem? Ao povo. E a que povo? Não só incrédulo, mas contraditor. Estendi as minhas mãos. Ele estende os membros, alarga as entranhas, apresenta o peito, oferece o seio, abre o colo, para com o afeto de tão grande súplica se mostrar pai.", "link": "https://mlat.uzh.ch/browser/cps_2.PetChr.Sermon7", "original": "Rogat Deus per misericordiam, ne vindicet per rigorem. Audi rogantem Dominum: Tota die, inquit, expandi manus meas. Nonne qui expandit manus ipso habitu rogat? Expandi manus meas. Ad quem? ad populum. Et ad quem populum? Non tantum non credentem, sed contradicentem. Expandi manus meas. Distendit membra, dilatat viscera, pectus porrigit, offert sinum, gremium pandit, ut patrem se tantae obsecrationis demonstret affectu."},
+      {"id": "cirilo-jerusalem-catequese-13-65-2-maos-na-cruz", "autor": "São Cirilo de Jerusalém", "sobre": "bispo de Jerusalém (c. 313–386), Doutor da Igreja", "obra": "Catequeses aos que serão iluminados (Catecheses ad illuminandos)", "passagem": "catequese 13, 28, sobre Is 65,2 (PG 33)", "texto": "E ele responde e diz: «Todo o dia estendi as minhas mãos a um povo desobediente e contraditor.» Estendeu as mãos na cruz, para abraçar os confins do mundo; pois este Gólgota é o ponto mais central da terra.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyrillus%20Hierosolymitanus_PG%2033/Catecheses%20ad%20illuminandos%201-18.pdf", "original": "ὁ δὲ ἀποκρίνεται καὶ λέγει ὅλην τὴν ἡμέραν ἐξεπέτασα τὰς χεῖράς μου πρὸς λαὸν ἀπειθοῦντα καὶ ἀντιλέγοντα. Ἐξεπέτασεν ἐν σταυρῷ τὰς χεῖρας, ἵνα περιλάβῃ τῆς οἰκουμένης τὰ πέρατα. τῆς γὰρ γῆς τὸ μεσώτατον ὁ Γολγοθᾶς οὗτός ἐστιν."},
+      {"id": "teodoreto-isaias-65-2-todo-o-tempo-e-a-cruz", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 65,2 (ed. A. Möhle (1932); SC 276, 295, 315)", "texto": "«Todo o dia estendi as minhas mãos»: isto indica o cuidado que teve por eles em todo o tempo, e insinua também a paixão salvadora da cruz, na qual estendeu as mãos.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "ὅλην τὴν ἡμέραν ἐξεπέτασα τὰς χεῖράς μου, δηλοῖ μὲν τὴν ἐν παντὶ τῷ χρόνῳ γεγενημένην αὐτῶν ἐπιμέλειαν, αἰνίττεται δὲ καὶ τοῦ σταυροῦ τὸ σωτήριον πάθος, ἐν ᾧ τὰς χεῖρας ἐξέτεινεν."},
+      {"id": "atanasio-encarnacao-65-1-quem-se-tornou-visivel", "autor": "Santo Atanásio", "sobre": "bispo de Alexandria (c. 296–373), Doutor da Igreja", "obra": "Sobre a encarnação do Verbo (De incarnatione Verbi)", "passagem": "38, sobre Is 65,1-2 (PG 25)", "texto": "Quem é, pois, aquele que se tornou manifesto? […] Digam quando esteve escondido, para depois aparecer. E que profeta é esse que de oculto se tornou manifesto e estendeu as mãos na cruz?", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Athanasius%20the%20Great%20of%20Alexandria_%20PG%2025-28/De%20incarnatione%20verbi.pdf", "original": "Τίς οὖν ἐστιν ὁ ἐμφανὴς γενόμενος; [...] λεγέτωσαν πότε ἐκρύπτετο, ἵνα καὶ ὕστερον φανῇ· Ποῖος δὲ οὗτός ἐστιν ὁ προφήτης ὁ καὶ ἐμφανὴς ἐξ ἀφανῶν γενόμενος, καὶ τὰς χεῖρας ἐκπετάσας ἐπὶ σταυροῦ;"}
+     ]
+    },
+    {
+     "id": "afasta-te",
+     "titulo": "«Não te aproximes de mim»: o orgulho de quem se julga santo",
+     "versiculos": [3, 5],
+     "itens": [
+      {"id": "agostinho-sermao-65-5-nao-me-toques", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Sermões (Sermones)", "passagem": "sermão 99 (col. 596), sobre Is 65,5 (PL 38)", "texto": "O fariseu que convidara o Senhor Jesus Cristo, como era daquela espécie de homens soberbos de quem diz o profeta Isaías: Que dizem: «Afasta-te para longe de mim, não me toques, porque sou puro», julgou que o Senhor não conhecia a mulher.", "link": "https://mlat.uzh.ch/browser/cps_2.AugHip.SeDeSc", "original": "Pharisaeus qui invitaverat Dominum Jesum Christum, quia ex illo genere erat hominum superborum, de quibus Isaias propheta dicit, Qui dicunt Longe recede a me, noli me tangere, quoniam mundus sum; putavit Dominum nescisse mulierem"},
+      {"id": "afonso-sermoes-65-3-pecar-diante-de-deus", "autor": "Santo Afonso Maria de Ligório", "sobre": "bispo de Sant'Agata dei Goti (1696–1787), fundador dos Redentoristas, Doutor da Igreja", "obra": "Sermões abreviados (Sermoni compendiati)", "passagem": "sobre Is 65,3 (IntraText)", "texto": "Mas o cristão sabe que Deus está em toda parte e tudo vê; Deus diz por Jeremias: «Eu encho o céu e a terra»; e apesar disso o pecador não se abstém de ofender a Deus e de provocá-lo à indignação diante dos seus olhos.", "link": "https://www.intratext.com/IXT/ITASA0000/_P319.HTM", "original": "ma il cristiano sa che Dio sta da per tutto, e tutto vede: dice Dio per Geremia: Coelum et terram ego impleo; e con tutto ciò non si astiene il peccatore di offendere Dio, e provocarlo a sdegno avanti gli occhi suoi:"}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "suco-no-cacho",
+     "titulo": "O cacho poupado por um só bago: o resto fiel",
+     "versiculos": [8, 9],
+     "itens": [
+      {"id": "procopio-isaias-65-8-um-so-salva-o-cacho", "autor": "Procópio de Gaza", "sobre": "retórico cristão (c. 465–c. 528), compilador das cadeias de comentários; escritor eclesiástico", "obra": "Comentário sobre Isaías (Commentarii in Isaiam)", "passagem": "sobre Is 65,8 (PG 87)", "texto": "Como se o dono do campo proibisse cortar um cacho que tem um só bago, dizendo que há bênção nele, assim Deus prometeu salvar Sodoma por apenas cinco justos. Agora, porém, numa bondade ainda maior, diz que por um só bago o cacho será salvo, isto é, uma cidade ou uma aldeia.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Procopius%20of%20Gaza_PG%2087a-87c/Commentarii%20in%20Isaiam.pdf", "original": "ὡς εἰ καὶ δεσπότης ἀγροῦ κωλύοι τμηθῆναι βότρυν ἔχοντα τὸν ἕνα ῥῶγα, εὐλογίαν ἔχειν εἰπὼν, οὕτω μέχρι πέντε δικαίων ὁ Θεὸς ὑπέσχετο σώζειν τὰ Σόδομα. Νῦν δὲ κατ' ἐπίτασιν ἀγαθότητος, δι' ἕνα [ῥῶγα] λέγει τὸν βότρυν σωθήσεσθαι, δηλαδὴ πόλιν, ἢ κώμην."},
+      {"id": "jeronimo-isaias-65-8-um-bago-no-cacho", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "livro XVIII, sobre Is 65,8 (PL 24)", "texto": "Se alguém, diz, num cacho de uvas que não pôde chegar à maturação e deu frutos azedos, ou se estragou por algum mal do ar e da terra, encontrar um bago intacto, que ainda tem esperança de crescer mais e de chegar à maturação costumeira, diga a outro: não o toques, mas deixa que cresça, porque é bênção do Senhor.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Si quis, ait, in botro et uva, quae ad maturitatem pervenire non potuit, et acescentes attulit fructus, vel aliquo aeris ac terrae corrupta est vitio, unum granum reperit illaesum, quod spem habeat adhuc majus fieri, et ad maturitatem solitam pervenire, dicat alteri, ne tangas illud, sed dimitte ut crescat, quia benedictio Domini est"},
+      {"id": "lapide-isaias-65-8-o-bago-que-guarda-a-semente", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 65,8 (Commentaria in Scripturam Sacram, ed. Vivès)", "texto": "Do mesmo modo conservarei ilesos alguns poucos dentre os judeus, como um bago do cacho, para que não pereça toda a nação, mas permaneça a semente, a saber, os Apóstolos e outros poucos que creram em Cristo e que depois propagarão a outros a sua fé e a graça.", "link": "https://archive.org/details/commentariainscr11lapi", "original": "Pari modo ex Judeis paucos aliquos, instar acini ex botro, id est ex tota gente illeesos servabo , ut non tota gens pereat, sed maneat semen, puta Apostoli, aliique pauci credentes in Christum, qui suam deinde fidem et gratiam in alios propagabunt."}
+     ]
+    },
+    {
+     "id": "vale-de-acor",
+     "titulo": "O vale de Acor: da maldição ao repouso",
+     "versiculos": [10],
+     "itens": [
+      {"id": "eusebio-isaias-65-10-acor-redil-das-igrejas", "autor": "Eusébio de Cesareia", "sobre": "bispo de Cesareia (c. 263–339), o primeiro historiador da Igreja; escritor eclesiástico, não canonizado", "obra": "Comentário sobre Isaías (Commentarius in Isaiam)", "passagem": "sobre Is 65,10 (ed. J. Ziegler, GCS Eusebius IX (1975))", "texto": "A Escritura costuma chamar de mata a multidão das nações estrangeiras e de outros povos, nas quais ele prediz que haverá apriscos de rebanhos, aludindo às Igrejas das ovelhas de Deus.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Eusebius%20Caesariensis_PG%2019-24/Commentarius%20in%20Isaiam.pdf", "original": "δρυμὸν δὲ εἴωθεν ἡ γραφὴ τὸ πλῆθος τῶν ἀλλοφύλων καὶ ἀλλογενῶν ἐθνῶν ὀνομάζειν, ἐν οἷς ἐπαύλεις ποιμνίων ἔσεσθαι θεσπίζει τὰς ἐκκλησίας τῶν τοῦ θεοῦ προβάτων αἰνιττόμενος."},
+      {"id": "jeronimo-isaias-65-10-vale-da-perturbacao-repouso", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "livro XVIII, sobre Is 65,10 (PL 24)", "texto": "Do vale de Acor também lemos no livro de Josué, filho de Num, que ali foi morto Acã, que roubara do que era votado ao anátema e dos despojos de Jericó, e foi morto com toda a sua casa; e porque perturbou o povo, o próprio lugar onde isso aconteceu recebeu o nome de Acor, isto é, da perturbação e do tumulto. O vale de Acor, pois, no qual outrora houve maldição e suplício, há de ser o repouso dos rebanhos.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "De qua et in libro Jesu filii Nave legimus, quod ibi interfectus sit Acham, qui furatus est de anathemate, et de spoliis Jericho, et cum omni domo sua interfectus, atque ex eo quod turbaverit populum, locus ipse in quo accidit, ACHOR ( ), id est, turbationis ac tumultus nomen accepit. Vallis igitur Achor, in qua quondam maledictio fuit atque supplicium, erit in armentorum requiem."}
+     ]
+    },
+    {
+     "id": "mesa-para-gad",
+     "titulo": "A mesa preparada para os deuses da sorte",
+     "versiculos": [11],
+     "itens": [
+      {"id": "jeronimo-isaias-65-11-mesa-da-fortuna", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "livro XVIII, sobre Is 65,11 (PL 24)", "texto": "Há em todas as cidades, e sobretudo no Egito e em Alexandria, o antigo costume da idolatria de, no último dia do ano e do mês que é o último, pôr uma mesa repleta de iguarias de vários tipos e uma taça de vinho misturado com mel, para tirar agouros da fartura do ano passado ou do que há de vir.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Est autem in cunctis urbibus, et maxime in Aegypto, et in Alexandria idololatriae vetus consuetudo, ut ultimo die anni et mensis eorum qui extremus est, ponant mensam refertam varii generis epulis, et poculum mulso mixtum, vel praeteriti anni, vel futuri fertilitatem auspicantes."},
+      {"id": "origenes-martirio-65-11-mesa-para-o-demonio", "autor": "Orígenes", "sobre": "mestre de Alexandria (c. 185–c. 254), escritor eclesiástico, não canonizado; texto da tradução latina de Rufino", "obra": "Exortação ao martírio (Exhortatio ad martyrium)", "passagem": "40, sobre Is 65,11 (PG 11)", "texto": "Se alguém, cedendo por muito apego à vida, ou por moleza diante dos sofrimentos, ou por se deixar levar pelos argumentos que parecem convincentes dos que nos empurram para o pior, negar que há um só Deus e o seu Cristo, e confessar os demônios ou as fortunas, saiba que esse está preparando uma mesa para o demônio e enchendo uma taça para a fortuna, tendo abandonado o Senhor e esquecido o seu santo monte.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Origenes_PG%2011-17/Exhortatio%20ad%20martyrium.pdf", "original": "Εἰ δέ τις ἐνδοὺς ἀπὸ πολλῆς φιλοζωΐας ἢ τῆς πρὸς τοὺς πόνους μαλακίας ἢ τῶν νομιζομένων πιθανῶς προσάγεσθαι ὑπὸ τῶν ἀναπειθόντων ἡμᾶς ἐπὶ τὰ χείρονα ἀρνήσαιτο μὲν τὸ εἶναι ἕνα θεὸν καὶ τὸν Χριστὸν αὐτοῦ ὁμολογήσαι δὲ δαιμόνια ἢ τύχας, ἴστω ὁ τοιοῦτος ἑτοιμάζων «τῷ δαιμονίῳ τράπεζαν» καὶ πληρῶν «τῇ τύχῃ κέρασμα», ἐγκαταλιπὼν κύριον καὶ ἐπιλανθανόμενος τοῦ ὄρους τοῦ ἁγίου αὐτοῦ"}
+     ]
+    },
+    {
+     "id": "servos-comerao",
+     "titulo": "«Os meus servos comerão»: a fartura dos simples",
+     "versiculos": [12, 13, 14],
+     "itens": [
+      {"id": "pedro-damiao-simplicidade-65-13-servos-comerao", "autor": "São Pedro Damião", "sobre": "cardeal bispo de Óstia (1007–1072), Doutor da Igreja", "obra": "Sobre a santa simplicidade (De sancta simplicitate)", "passagem": "sobre Is 65,12-14 (PL 145)", "texto": "São muitas vezes obrigados a passar necessidade, enquanto, ao contrário, todos os simples e tranquilos têm com fartura o necessário. Por isso diz o Senhor por Isaías: «Porque chamei, e não respondestes; falei, e não ouvistes; e fazíeis o mal aos meus olhos; e escolhestes o que eu não queria: por isso, eis que os meus servos comerão, e vós tereis fome».", "link": "https://mlat.uzh.ch/browser/cps_2.PetDam.DeSaSiS", "original": "compelluntur egere, cum e diverso quique simplices et quieti rebus exuberent necessariis. Unde per Isaiam Dominus dicit: « Pro eo quod vocavi, et non respondistis; locutus sum, et non audistis; et faciebatis malum in oculis meis; et quae nolui elegistis: propter hoc ecce servi mei comedent, et vos esurietis"}
+     ]
+    },
+    {
+     "id": "outro-nome",
+     "titulo": "«Aos seus servos ele dará outro nome»: o nome de Cristo",
+     "versiculos": [15],
+     "itens": [
+      {"id": "bernardo-cantico-15-65-15-nome-derramado", "autor": "São Bernardo de Claraval", "sobre": "abade cisterciense (1090–1153), Doutor da Igreja", "obra": "Sermões sobre o Cântico dos Cânticos (Sermones in Cantica canticorum)", "passagem": "sermão 15 (col. 845), sobre Is 65,15-16 (PL 183)", "texto": "Reconheço, de fato, o nome que li em Isaías: «Aos seus servos, diz, chamará por outro nome, no qual aquele que é abençoado sobre a terra será abençoado no Senhor, amém.» Ó nome abençoado! Ó óleo derramado por toda parte! Até onde? Do céu correu para a Judeia, e dali para toda a terra; e do mundo inteiro clama a Igreja: «Óleo derramado é o teu nome.»", "link": "https://mlat.uzh.ch/browser/cps_2.BerCla.SeInCaC", "original": "Agnosco enim nomen, quod in Isaia legi: Servos suos, inquit, vocabit nomine alio, in quo qui benedictus est super terram, benedicetur in Domino, amen. O nomen benedictum! O oleum usquequaque effusum! Quousque? De coelo in Judaeam, et inde in omnem terram excurrit; et de toto orbe clamat Ecclesia: Oleum effusum nomen tuum."},
+      {"id": "beda-homilia-65-15-nome-de-cristao", "autor": "São Beda, o Venerável", "sobre": "monge (c. 673–735), Doutor da Igreja", "obra": "Homilias (Homiliae)", "passagem": "homilia sobre a circuncisão do Senhor, a respeito de Is 65,15 (PL 94)", "texto": "Recebida em Cristo a purificação, alegrem-se de ter recebido o sobrenome tirado do nome de Cristo, e esforcem-se por guardá-lo firme e íntegro até o fim, alegrando-se de ver cumprido em si aquele oráculo de Isaías: «E chamará os seus servos por outro nome», isto é, pelo nome de cristão, do qual agora todos os servos de Cristo se comprazem em ser assinalados.", "link": "https://mlat.uzh.ch/browser/cps_2.Beda.Homili8", "original": "percepta in Christo purificatione, baptismi salutaris derivatum a nomine Christi, gaudeant mutuasse cognomen, et hoc usque ad finem firmum intemeratumque servare contendant, gaudentes in se illud Isaiae vaticinium esse completum: Et servos suos vocabit nomine alio, hoc est nomine Christiano, quo nunc omnes servi Christi se delectantur insigniri."},
+      {"id": "jeronimo-isaias-65-15-nome-de-cristao", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "livro XVIII, sobre Is 65,15 (PL 24)", "texto": "Ora, o nome novo, ou outro, não é senão aquele que deriva do nome de Cristo, de modo que o povo de Deus já não se chame Jacó, Judá, Israel, Efraim e José, mas cristão.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Nomen autem novum sive aliud, nullum est, nisi quod ex Christi nomine derivatur, ut nequaquam vocetur populus Dei Jacob, et Judas, et Israel, et Ephraim, et Joseph, sed Christianus."}
+     ]
+    },
+    {
+     "id": "deus-do-amem",
+     "titulo": "O Deus do Amém: a fidelidade que faz esquecer as angústias",
+     "versiculos": [16],
+     "itens": [
+      {"id": "francisco-lumen-fidei-65-16-deus-amem", "autor": "Papa Francisco", "sobre": "papa (1936–2025)", "obra": "Encíclica Lumen fidei (2013)", "passagem": "n. 23 (vatican.va)", "texto": "Como Deus é digno de confiança, é razoável ter fé nele, construir a própria segurança sobre a sua Palavra. Este é o Deus que Isaías mais adiante chamará, por duas vezes, «o Deus-Amém» (cf. Is 65,16), fundamento inabalável de fidelidade à aliança.", "link": "https://www.vatican.va/content/francesco/it/encyclicals/documents/papa-francesco_20130629_enciclica-lumen-fidei.html", "original": "Poiché Dio è affidabile, è ragionevole avere fede in Lui, costruire la propria sicurezza sulla sua Parola. È questo il Dio che Isaia più avanti chiamerà, per due volte, \"il Dio-Amen\" (cfr Is 65,16), fondamento incrollabile di fedeltà all’alleanza."},
+      {"id": "catecismo-1063-65-16-amem", "autor": "Catecismo da Igreja Católica", "obra": "Catecismo da Igreja Católica (Catechismo della Chiesa Cattolica)", "passagem": "n. 1063 (vatican.va)", "texto": "Em hebraico, Amém se liga à mesma raiz da palavra «crer». Essa raiz exprime a solidez, a confiabilidade, a fidelidade. Compreende-se então por que o «Amém» pode exprimir tanto a fidelidade de Deus para conosco quanto a nossa confiança nele.", "link": "https://www.vatican.va/archive/catechism_it/p123a12_it.htm", "original": "In ebraico, Amen si ricongiunge alla stessa radice della parola « credere ». Tale radice esprime la solidità, l'affidabilità, la fedeltà. Si capisce allora perché l'« Amen » può esprimere tanto la fedeltà di Dio verso di noi quanto la nostra fiducia in lui."},
+      {"id": "tomas-isaias-65-16-esquecidas-por-bens-maiores", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Exposição literal sobre Isaías (Expositio super Isaiam ad litteram)", "passagem": "sobre Is 65,16 (ed. Leonina, t. 28, Roma 1974 (Corpus Thomisticum))", "texto": "E primeiro, em geral, quanto ao afastamento dos males: porque ficaram no esquecimento, não por falta de conhecimento, mas pela sucessão dos bens.", "link": "https://www.corpusthomisticum.org/cis50.html", "original": "Et primo in generali quantum ad amotionem malorum, quia oblivioni, non defectu cognitionis, sed successione bonorum."}
+     ]
+    }
+   ]
+  },
+  "3": {
+   "temas": [
+    {
+     "id": "novos-ceus",
+     "titulo": "«Novos céus e uma nova terra»: a criação renovada",
+     "versiculos": [17],
+     "itens": [
+      {"id": "teodoreto-isaias-65-17-novo-para-quem-ve-de-outro-modo", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 65,17 (ed. A. Möhle (1932); SC 276, 295, 315)", "texto": "O céu se tornou novo e a terra nova para os que antes andavam no erro e faziam deles deuses; pois reconheceram o criador dessas coisas e aprenderam que elas não são deuses, mas obras de Deus. São, portanto, novas para os que veem uma coisa em lugar de outra: cessado o erro, a obra foi vista como obra, e o Criador como Criador.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "γέγονε δὲ <ὁ> οὐρανὸς καινὸς καὶ ἡ γῆ καινὴ τοῖς πάλαι πλανωμένοις καὶ ταῦτα θεοποιοῦσιν· ἐπέγνωσαν γὰρ τὸν τούτων δημιουργὸν καὶ ἔμαθον ὡς οὐ θεοὶ ταῦτα ἀλλὰ θεοῦ ποιήματα . Καινὰ τοίνυν ἐστὶ τοῖς ἕτερα ἀνθ' ἑτέρων ὁρῶσιν· παυσαμένης γὰρ τῆς πλάνης ὤφθη τὸ ποίημα ποίημα καὶ ὁ ποιητὴς ποιητής."},
+      {"id": "newman-meditacoes-65-17-nova-criacao", "autor": "São John Henry Newman", "sobre": "cardeal (1801–1890), Doutor da Igreja", "obra": "Meditações e devoções (Meditations and Devotions)", "passagem": "sobre Is 65,17 (newmanreader.org)", "texto": "Por isso aquele que no princípio fez Adão resolveu, em sua misericórdia, fazer um novo Adão, e, por uma condescendência ainda mais inefável, determinou que esse novo Adão fosse ele mesmo. E por isso, pelo seu santo profeta Isaías, anunciou antes de vir: «Eis que crio novos céus e uma nova terra» (Isaías 65,17).", "link": "https://www.newmanreader.org/works/meditations/meditations6.html", "original": "Therefore He who made Adam in the beginning resolved in His mercy to make a new Adam, and by a further ineffable condescension determined that that new Adam should be Himself. And therefore, by His holy Prophet Isaias, He announced before He came, \"Behold I create new heavens and a new earth\" (Isaias lxv. 17)."},
+      {"id": "afonso-dissertacoes-65-17-mundo-renovado", "autor": "Santo Afonso Maria de Ligório", "sobre": "bispo de Sant'Agata dei Goti (1696–1787), fundador dos Redentoristas, Doutor da Igreja", "obra": "Dissertações teológico-morais (Dissertazioni teologiche-morali)", "passagem": "sobre Is 65,17 (IntraText)", "texto": "A sentença comum dos outros Padres e teólogos, com São Tomás, é que o mundo não ficará destruído, mas será renovado em melhor forma.", "link": "https://www.intratext.com/IXT/ITASA0000/_PM1.HTM", "original": "la sentenza comune degli altri padri e teologi con s. Tommaso è, che il mondo non resterà distrutto, ma sarà innovato in miglior forma."}
+     ]
+    },
+    {
+     "id": "alegria-de-jerusalem",
+     "titulo": "A alegria de Jerusalém, onde não há mais choro",
+     "versiculos": [18, 19],
+     "itens": [
+      {"id": "joao-paulo-ii-2003-65-18-alegria-de-deus", "autor": "São João Paulo II", "sobre": "papa (1920–2005)", "obra": "Audiência geral de 16 de julho de 2003", "passagem": "n. 1 (vatican.va)", "texto": "Na página anterior à que agora é objeto do nosso canto e da nossa oração, é o próprio Senhor que participa da felicidade de Israel, que está para renascer como nação: «Haverá alegria e gozo para sempre por aquilo que vou criar, e farei de Jerusalém um júbilo, do seu povo uma alegria. Eu exultarei por Jerusalém e me alegrarei com o meu povo» (65,18-19).", "link": "https://www.vatican.va/content/john-paul-ii/it/audiences/2003/documents/hf_jp-ii_aud_20030716.html", "original": "Nella pagina precedente a quella che ora è oggetto del nostro canto e della nostra preghiera è il Signore stesso a partecipare alla felicità di Israele che sta per rinascere come nazione: «Si godrà e si gioirà sempre di quello che sto per creare, e farò di Gerusalemme una gioia, del suo popolo un gaudio. Io esulterò di Gerusalemme, godrò del mio popolo» (65,18-19)."},
+      {"id": "jeronimo-isaias-65-19-onde-ha-gozo-nao-ha-pranto", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "livro XVIII, sobre Is 65,19 (PL 24)", "texto": "Pois os contrários não podem existir ao mesmo tempo. E onde há exultação e gozo, que é fruto do Espírito Santo, ali não pode morar o choro e o pranto, próprio dos que se lamentam e estão de luto.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Contraria quippe simul esse non possunt. Et ubi exsultatio est, et gaudium, qui fructus est Spiritus sancti, ibi fletus et planctus non potest commorari, qui aptus est lamentantibus atque lugentibus"},
+      {"id": "teodoreto-isaias-65-19-jerusalem-do-alto-sem-choro", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 65,18-19 (ed. A. Möhle (1932); SC 276, 295, 315)", "texto": "Tendo predito a nova criação, dá necessariamente a ela o nome daquela Jerusalém de que fala também o divino Apóstolo: «Mas a Jerusalém do alto é livre, e ela é a mãe de todos nós».", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Περὶ τῆς καινῆς κτίσεως προθεσπίσας ἀναγκαίως Ἱερουσαλὴμ ἐκείνην ὀνομάζει, περὶ ἧς καὶ ὁ θεῖος ἀπόστολος· «Ἡ δὲ ἄνω Ἱερουσαλὴμ ἐλευθέρα ἐστίν, ἥτις ἐστὶ μήτηρ πάντων ἡμῶν»"}
+     ]
+    },
+    {
+     "id": "cem-anos",
+     "titulo": "Morrer aos cem anos: a vida longa e o que se faz dela",
+     "versiculos": [20],
+     "itens": [
+      {"id": "gregorio-moralia-65-20-vida-longa-mal-usada", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Moralia sobre Jó (Moralia in Iob)", "passagem": "col. 14, sobre Is 65,20 (PL 76)", "texto": "Pois, como ele desvia para a culpa o tempo que recebeu para a penitência, o juiz severo, no fim, converte em castigo as provas de misericórdia que lhe deu. […] Por isso diz Isaías: «O menino de cem anos morrerá, e o pecador de cem anos será amaldiçoado.» É como se nos amedrontasse abertamente, dizendo: A vida do menino se prolonga, para que se corrija das ações pueris; mas, se nem o longo tempo o afasta da prática do pecado, essa mesma longa vida, que recebeu por misericórdia, cresce para ele como cúmulo de maldição.", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.Morali2", "original": "Nam quia accepta poenitentiae tempora divertit ad culpam, districtus in ultimis judex impensa argumenta misericordiae convertit ad poenam. [...] Hinc Isaias ait: Puer centum annorum morietur, et peccator centum annorum maledictus erit . Ac si aperte nos deterreat, dicens: Vita quidem pueri in longum trahitur, ut a factis puerilibus corrigatur; sed si a peccati perpetratione nec temporis longinquitate compescitur, haec ipsa vitae longinquitas, quam per misericordiam accepit, ei ad cumulum maledictionis crescit."},
+      {"id": "bernardo-bispos-65-20-jovens-maduros-velhos-meninos", "autor": "São Bernardo de Claraval", "sobre": "abade cisterciense (1090–1153), Doutor da Igreja", "obra": "Sobre os costumes e o ofício dos bispos (De moribus et officio episcoporum)", "passagem": "col. 826, sobre Is 65,20 (PL 182)", "texto": "Não dizemos que alguma idade seja cedo demais para a graça de Deus, como tampouco tarde demais, pois vemos muitos dos mais jovens entenderem mais que os anciãos, envelhecer os dias pelos costumes, antecipar o tempo pelos méritos e compensar com virtudes o que falta à idade. Bons meninos, que se esforçam por ser também na malícia o que parecem pela idade. Na malícia, digo, não no juízo: e, segundo o conselho do Apóstolo, ninguém despreze a mocidade deles. Melhores são os adolescentes de boa índole que os envelhecidos em dias de maldade. O menino de cem anos é amaldiçoado.", "link": "https://mlat.uzh.ch/browser/cps_2.BerCla.DeMoEtO", "original": "Nec dicimus quamcumque aetatem Dei gratiae praematuram, sicut nec seram: cum multos videamus juniorum super senes intelligere, moribus antiquare dies, praevenire tempora meritis, et quod aetati deest, compensare virtutibus. Boni pueri, qui quod aetate videntur, esse student et malitia. Malitia, inquam, sed non sensu: quorum, juxta admonitionem Apostoli, nemo contemnat adolescentiam. Meliores bonae indolis adolescentes inveteratis dierum malorum. Puer centum annorum maledictus est"},
+      {"id": "tomas-isaias-65-20-menino-de-cem-anos", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Exposição literal sobre Isaías (Expositio super Isaiam ad litteram)", "passagem": "sobre Is 65,20 (ed. Leonina, t. 28, Roma 1974 (Corpus Thomisticum))", "texto": "Menino de cem anos, isto é, quem viveu como criança até a idade da velhice, morrerá de morte eterna. Sb 4: «Venerável é a velhice, não a que dura muito, nem a que se conta pelo número dos anos.»", "link": "https://www.corpusthomisticum.org/cis50.html", "original": "Puer centum annorum, idest qui usque ad aetatem senectutis pueriliter vixit, morietur, morte aeterna. Sap. 4: senectus enim venerabilis est, non diuturna, neque numero annorum computata."},
+      {"id": "teodoreto-isaias-65-20-cem-anos-vida-sem-fim", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 65,20 (ed. A. Möhle (1932); SC 276, 295, 315)", "texto": "E elimina as diferenças de idade, tanto a prematura como a avançada, e pôs o número perfeito, isto é, o cem, para a vida sem fim.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Καὶ τὰς διαφόρους δὲ ἡλικίας ἐκβάλλει, καὶ τὴν ἄωρον καὶ τὴν ἔξωρον, τὸν δὲ τέλειον ἀριθμόν, τουτέστι τὸν ἑκατόν, τέθεικεν ἐπὶ τῆς ἀτελευτήτου ζωῆς."}
+     ]
+    },
+    {
+     "id": "trabalho",
+     "titulo": "«Não se cansarão em vão»: o fruto do trabalho dos escolhidos",
+     "versiculos": [22, 23],
+     "itens": [
+      {"id": "escriva-cartas-65-23-nao-trabalharao-em-vao", "autor": "São Josemaria Escrivá", "sobre": "presbítero (1902–1975), fundador do Opus Dei", "obra": "Cartas", "passagem": "Carta 2 (cartas-2), n. 68 (escriva.org)", "texto": "E se, apesar de tudo, pensais que o fruto do vosso trabalho é pouco, trazei à memória as palavras de Isaías: «electi mei non laborabunt frustra», nunca os meus escolhidos trabalharão inutilmente.", "link": "https://escriva.org/es/cartas-2/177/", "original": "Y si, a pesar de todo, creéis que el fruto de vuestro trabajo es poco, traed a vuestra memoria las palabras de Isaías: electi mei non laborabunt frustra, nunca mis elegidos trabajarán inútilmente."},
+      {"id": "teodoreto-isaias-65-23-trabalho-nao-e-vao", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 65,23 (ed. A. Möhle (1932); SC 276, 295, 315)", "texto": "Assim disse também o divino Apóstolo: «O vosso trabalho não é vão no Senhor.» E chama filhos e descendentes abençoados aos que renascem pela fé.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Οὕτω καὶ ὁ θεῖος ἀπόστολος ἔφη· «Ὁ κόπος ὑμῶν οὐκ ἔστι κενὸς ἐν κυρίῳ.» Τέκνα δὲ καὶ ἔγγονα εὐλογημένα τοὺς διὰ τῆς πίστεως ἀναγεννωμένους καλεῖ"}
+     ]
+    },
+    {
+     "id": "antes-que-clamem",
+     "titulo": "«Antes que clamem, eu responderei»: a oração que Deus ouve",
+     "versiculos": [24],
+     "itens": [
+      {"id": "bernardo-diversos-65-24-o-que-pedir", "autor": "São Bernardo de Claraval", "sobre": "abade cisterciense (1090–1153), Doutor da Igreja", "obra": "Sermões sobre diversos assuntos (Sermones de diversis)", "passagem": "sermão 107 (col. 734), sobre Is 65,24 (PL 183)", "texto": "Mas, se pedir a remissão dos pecados, a graça do Espírito Santo, a força e a sabedoria, a fé, a verdade, a justiça, a humildade, a paciência, a mansidão e os demais dons espirituais, e desejar ardentemente essas coisas ao pensar nelas, esta é uma oração segundo Deus, e esta merece de verdade ser ouvida. Pois de orações assim fala Deus por Isaías: «Antes que clamem, eu ouvirei; enquanto ainda estiverem falando, eu os ouvirei».", "link": "https://mlat.uzh.ch/browser/cps_2.BerCla.SeDeDi2", "original": "Si vero peccatorum remissionem, si Spiritus sancti gratiam, si virtutem atque sapientiam, si fidem, veritatem, justitiam, humilitatem, patientiam, mansuetudinem, et caetera spiritualia charismata quaesierit, et ea cogitando vehementer affectaverit: haec secundum Deum est oratio, et haec vere meretur audiri. De hujusmodi enim orationibus loquitur per Isaiam Deus: Antequam clament, ego exaudiam; adhuc illis loquentibus ego audiam"},
+      {"id": "teodoreto-isaias-65-24-senhor-aparece-a-paulo", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 65,24 (ed. A. Möhle (1932); SC 276, 295, 315)", "texto": "Assim, a Paulo, encarcerado em Jerusalém, apareceu o Senhor, dizendo: «Coragem, Paulo».", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Οὕτως ἐν Ἱεροσολύμοις καθειργμένῳ τῷ Παύλῳ ὤφθη ὁ κύριος λέγων· «Θάρσει Παῦλε·"}
+     ]
+    },
+    {
+     "id": "lobo-e-cordeiro",
+     "titulo": "O lobo e o cordeiro juntos: os corações que a graça amansa",
+     "versiculos": [25],
+     "itens": [
+      {"id": "jeronimo-isaias-65-25-paulo-lobo-e-ananias", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "livro XVIII, sobre Is 65,25 (PL 24)", "texto": "«O lobo e o cordeiro pastavam juntos»: Paulo, o perseguidor, e Ananias, o discípulo. Aquele é o lobo do qual está escrito: «Benjamim é um lobo voraz; de manhã comerá a presa, e à tarde repartirá o alimento».", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "lupus et agnus pascebantur simul, persecutor Paulus, et Ananias discipulus. Ille lupus, de quo scriptum est: Benjamin lupus rapax, mane comedet praedam, et ad vesperam dabit escas"},
+      {"id": "crisostomo-povo-antioquia-65-25-leao-em-ovelha", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Homilias ao povo de Antioquia sobre as estátuas (Ad populum Antiochenum)", "passagem": "homilia 3, sobre Is 65,25 (PG 49)", "texto": "Que diremos, então, a eles? Que aquele que disse: «Lobos e cordeiros pastarão juntos, e o leopardo descansará com o cabrito, e o leão comerá palha como o boi», poderá também fazer deste leão uma ovelha mansa. Invoquemo-lo, pois, e mandemos-lhe a nossa súplica, e ele por certo aplacará a ira do imperador e nos livrará de toda a angústia que pesa sobre nós.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Joannes%20Chrysostomus_PG%2047-64/Ad%20populum%20Antiochenum.pdf", "original": "Τί οὖν ἂν εἴποιμεν πρὸς ἐκείνους; Ὅτι ὁ εἰπὼν, Λύκοι καὶ ἄρνες ἅμα βοσκηθήσονται, καὶ πάρδαλις συναναπαύσεται ἐρίφῳ, καὶ λέων ὡς βοῦς φάγεται ἄχυρα, δυνήσεται καὶ τὸν λέοντα τοῦτον ποιῆσαι πρόβατον ἥμερον. Παρακαλῶμεν τοίνυν αὐτὸν, καὶ διαπρεσβευώμεθα πρὸς αὐτὸν, καὶ καταστελεῖ πάντως τὸν θυμὸν τοῦ βασιλέως, καὶ τῆς ἐπικειμένης ἡμᾶς ἀγωνίας ἀπαλλάξει πάσης."},
+      {"id": "teodoreto-isaias-65-25-mesma-mesa-lobos-e-cordeiros", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 65,25 (ed. A. Möhle (1932); SC 276, 295, 315)", "texto": "E vemos o cumprimento da profecia: ao mesmo tempo governantes e governados, reis e súditos, sábios e ignorantes têm uma só mesa, o ensinamento do Espírito.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Ὁρῶμεν δὲ τῆς προφητείας τὸ τέλος· κατὰ ταὐτὸν γὰρ καὶ ἄρχοντες καὶ ἀρχόμενοι καὶ βασιλεῖς καὶ ὑπήκοοι καὶ σοφοὶ καὶ ἰδιῶται μίαν ἔχουσι τράπεζαν, τὴν διδασκαλίαν τοῦ πνεύματος."},
+      {"id": "lapide-isaias-65-25-lobo-e-cordeiro-na-igreja", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 65,25 (Commentaria in Scripturam Sacram, ed. Vivès)", "texto": "Homens antes entregues a costumes e vícios contrários mudarão e ordenarão os costumes pela lei e pela graça de Cristo; não se ferirão uns aos outros, mas converterão a antipatia em simpatia e viverão unânimes e concordes na Igreja.", "link": "https://archive.org/details/commentariainscr11lapi", "original": "Homines antea contrariis moribus et vitiis addioeti, per Christi legem et gratiam mores mutabunt et component, invicem non ledent , sed antipafhiam in sympathiam convertent, unanimes et concordes vivent in Ecclesia"}
+     ]
+    },
+    {
+     "id": "po-da-serpente",
+     "titulo": "O pó da serpente: a paz antes do pecado e o alimento do inimigo",
+     "versiculos": [25],
+     "itens": [
+      {"id": "beda-hexaemeron-65-25-antes-do-pecado", "autor": "São Beda, o Venerável", "sobre": "monge (c. 673–735), Doutor da Igreja", "obra": "Sobre o Hexâmeron (Hexaemeron)", "passagem": "livro I, sobre Gn 1,29-30, a respeito de Is 65,25 (PL 91)", "texto": "Já aqui fica claro que, antes da culpa do homem, a terra não produziu nada de nocivo, nenhuma erva venenosa, nenhuma árvore estéril, pois se diz claramente que toda erva e todas as árvores foram dadas como alimento aos homens, às aves e a todos os animais da terra. É claro que nem as próprias aves viviam de arrebatar aves mais fracas, nem o lobo espreitava em volta dos apriscos, nem o pó era o pão da serpente, mas todos comiam em concórdia as ervas verdes e os frutos das árvores.", "link": "https://mlat.uzh.ch/browser/cps_2.Beda.Hexaem2", "original": "Jam hic patet quod ante reatum hominis nihil noxium terra protulit, nullam herbam venenatam, nullam arborem sterilem cum manifeste dictum sit, quod omnis herba et universa ligna data hominibus ac volatilibus, terrae quoque animantibus cunctis in escam, patet quia nec ipsae aves raptu infirmorum alitum vivebant, nec lupus insidias explorabat ovilia circum, nec serpenti pulvis panis ejus erat, sed universa concorditer herbis virentibus ac fructibus vescebantur arborum."},
+      {"id": "gregorio-moralia-65-25-po-da-serpente", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Moralia sobre Jó (Moralia in Iob)", "passagem": "Moralia (col. 580), sobre Is 65,25 (PL 76)", "texto": "Que se entende por pó, senão o pecador? Daí que aquele inimigo se farta com a perdição do pecador, ele de quem o profeta diz: «O pó será o pão da serpente».", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.Morali2", "original": "Quid pulvis, nisi peccator accipitur? Unde et ille hostis hujus peccatoris perditione satiatur, de quo per prophetam dicitur: Serpenti pulvis panis ejus"}
+     ]
+    }
+   ]
+  }
+ }
 }

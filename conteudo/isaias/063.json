@@ -4,240 +4,180 @@
  "estado": "em revisão",
  "atualizado": "2026-12-28",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "Quem pisou sozinho no lagar",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "As bondades do Senhor no passado",
-   "de": 7
-  },
-  {
-   "id": "3",
-   "titulo": "Tu, Senhor, és o nosso Pai",
-   "de": 15
-  }
+  {"id": "1", "titulo": "Quem pisou sozinho no lagar", "de": 1},
+  {"id": "2", "titulo": "As bondades do Senhor no passado", "de": 7},
+  {"id": "3", "titulo": "Tu, Senhor, és o nosso Pai", "de": 15}
  ],
  "texto": [
-  {
-   "s": "Quem pisou sozinho no lagar"
-  },
-  {
-   "v": 1,
-   "l": [
-    "Quem é este que vem de Edom,",
-    "de Bosra, com as roupas tingidas de vermelho?",
-    "Este, magnífico nas suas vestes,",
-    "que avança na plenitude da sua força?",
-    "Sou eu, que falo com justiça,",
-    "poderoso para salvar."
-   ]
-  },
-  {
-   "v": 2,
-   "l": [
-    "Por que está vermelha a tua roupa,",
-    "e as tuas vestes,",
-    "como as de quem pisa no lagar?"
-   ],
-   "np": 1
-  },
-  {
-   "v": 3,
-   "l": [
-    "Pisei sozinho no lagar,",
-    "e dos povos ninguém estava comigo;",
-    "pisei-os na minha ira,",
-    "esmaguei-os no meu furor;",
-    "o seu sangue salpicou as minhas vestes,",
-    "e manchei toda a minha roupa."
-   ],
-   "np": 1
-  },
-  {
-   "v": 4,
-   "l": [
-    "Pois estava no meu coração",
-    "o dia da vingança,",
-    "e chegou o ano da minha redenção."
-   ]
-  },
-  {
-   "v": 5,
-   "l": [
-    "Olhei, e não havia quem me ajudasse;",
-    "espantei-me de que ninguém me apoiasse;",
-    "então o meu braço me trouxe a salvação,",
-    "e a minha ira me sustentou."
-   ],
-   "np": 1
-  },
-  {
-   "v": 6,
-   "l": [
-    "Pisei os povos na minha ira,",
-    "embriaguei-os no meu furor",
-    "e derramei por terra o seu sangue."
-   ]
-  },
-  {
-   "s": "As bondades do Senhor no passado"
-  },
-  {
-   "v": 7,
-   "l": [
-    "Recordarei as bondades do Senhor,",
-    "os louvores do Senhor,",
-    "por tudo o que o Senhor fez por nós,",
-    "pela grande bondade",
-    "para com a casa de Israel,",
-    "que ele lhe mostrou segundo a sua compaixão",
-    "e segundo a grandeza do seu amor."
-   ]
-  },
-  {
-   "v": 8,
-   "l": [
-    "Ele disse: Na verdade, são o meu povo,",
-    "filhos que não me trairão;",
-    "e foi para eles um salvador."
-   ],
-   "np": 1
-  },
-  {
-   "v": 9,
-   "l": [
-    "Em todas as suas angústias,",
-    "ele se angustiou,",
-    "e o anjo da sua face os salvou;",
-    "no seu amor e na sua compaixão",
-    "ele mesmo os resgatou,",
-    "os levantou e os carregou",
-    "todos os dias do passado."
-   ]
-  },
-  {
-   "v": 10,
-   "l": [
-    "Mas eles se rebelaram",
-    "e entristeceram o seu santo espírito;",
-    "por isso ele se tornou seu inimigo",
-    "e ele mesmo combateu contra eles."
-   ],
-   "np": 1
-  },
-  {
-   "v": 11,
-   "l": [
-    "Então se lembrou dos dias antigos,",
-    "de Moisés e do seu povo:",
-    "Onde está aquele que os fez subir do mar",
-    "com o pastor do seu rebanho?",
-    "Onde está aquele que pôs no meio deles",
-    "o seu santo espírito,"
-   ],
-   "np": 1
-  },
-  {
-   "v": 12,
-   "l": [
-    "que fez andar à direita de Moisés",
-    "o seu braço glorioso,",
-    "que dividiu as águas diante deles,",
-    "para conquistar um nome eterno,"
-   ]
-  },
-  {
-   "v": 13,
-   "l": [
-    "que os conduziu pelos abismos,",
-    "como um cavalo no deserto, sem que tropeçassem?"
-   ]
-  },
-  {
-   "v": 14,
-   "l": [
-    "Como o gado que desce ao vale,",
-    "o espírito do Senhor os conduziu ao descanso.",
-    "Assim guiaste o teu povo,",
-    "para conquistar um nome glorioso."
-   ],
-   "np": 1
-  },
-  {
-   "s": "Tu, Senhor, és o nosso Pai"
-  },
-  {
-   "v": 15,
-   "l": [
-    "Olha do céu e vê,",
-    "da tua morada santa e gloriosa:",
-    "onde estão o teu zelo e a tua força?",
-    "A comoção das tuas entranhas e a tua compaixão",
-    "se retraíram para comigo."
-   ]
-  },
-  {
-   "v": 16,
-   "l": [
-    "Pois tu és o nosso Pai.",
-    "Abraão não nos conhece,",
-    "e Israel não nos reconhece;",
-    "tu, Senhor, és o nosso Pai,",
-    "Nosso Redentor é o teu nome desde sempre."
-   ],
-   "np": 1
-  },
-  {
-   "v": 17,
-   "l": [
-    "Por que, Senhor, nos fazes errar",
-    "longe dos teus caminhos",
-    "e endureces o nosso coração,",
-    "para que não te temamos?",
-    "Volta, por amor dos teus servos,",
-    "das tribos da tua herança."
-   ],
-   "np": 1
-  },
-  {
-   "v": 18,
-   "l": [
-    "Por pouco tempo o teu povo santo possuiu a herança;",
-    "os nossos inimigos pisaram o teu santuário."
-   ]
-  },
-  {
-   "v": 19,
-   "l": [
-    "Somos há muito tempo como aqueles",
-    "sobre os quais não reinas,",
-    "sobre os quais o teu nome não é invocado.",
-    "Ah, se rasgasses os céus e descesses!",
-    "Diante de ti os montes estremeceriam."
-   ],
-   "np": 1
-  }
+  {"s": "Quem pisou sozinho no lagar"},
+  {"v": 1, "l": ["Quem é este que vem de Edom,", "de Bosra, com as roupas tingidas de vermelho?", "Este, magnífico nas suas vestes,", "que avança na plenitude da sua força?", "Sou eu, que falo com justiça,", "poderoso para salvar."]},
+  {"v": 2, "l": ["Por que está vermelha a tua roupa,", "e as tuas vestes,", "como as de quem pisa no lagar?"], "np": 1},
+  {"v": 3, "l": ["Pisei sozinho no lagar,", "e dos povos ninguém estava comigo;", "pisei-os na minha ira,", "esmaguei-os no meu furor;", "o seu sangue salpicou as minhas vestes,", "e manchei toda a minha roupa."], "np": 1},
+  {"v": 4, "l": ["Pois estava no meu coração", "o dia da vingança,", "e chegou o ano da minha redenção."]},
+  {"v": 5, "l": ["Olhei, e não havia quem me ajudasse;", "espantei-me de que ninguém me apoiasse;", "então o meu braço me trouxe a salvação,", "e a minha ira me sustentou."], "np": 1},
+  {"v": 6, "l": ["Pisei os povos na minha ira,", "embriaguei-os no meu furor", "e derramei por terra o seu sangue."]},
+  {"s": "As bondades do Senhor no passado"},
+  {"v": 7, "l": ["Recordarei as bondades do Senhor,", "os louvores do Senhor,", "por tudo o que o Senhor fez por nós,", "pela grande bondade", "para com a casa de Israel,", "que ele lhe mostrou segundo a sua compaixão", "e segundo a grandeza do seu amor."]},
+  {"v": 8, "l": ["Ele disse: Na verdade, são o meu povo,", "filhos que não me trairão;", "e foi para eles um salvador."], "np": 1},
+  {"v": 9, "l": ["Em todas as suas angústias,", "ele se angustiou,", "e o anjo da sua face os salvou;", "no seu amor e na sua compaixão", "ele mesmo os resgatou,", "os levantou e os carregou", "todos os dias do passado."]},
+  {"v": 10, "l": ["Mas eles se rebelaram", "e entristeceram o seu santo espírito;", "por isso ele se tornou seu inimigo", "e ele mesmo combateu contra eles."], "np": 1},
+  {"v": 11, "l": ["Então se lembrou dos dias antigos,", "de Moisés e do seu povo:", "Onde está aquele que os fez subir do mar", "com o pastor do seu rebanho?", "Onde está aquele que pôs no meio deles", "o seu santo espírito,"], "np": 1},
+  {"v": 12, "l": ["que fez andar à direita de Moisés", "o seu braço glorioso,", "que dividiu as águas diante deles,", "para conquistar um nome eterno,"]},
+  {"v": 13, "l": ["que os conduziu pelos abismos,", "como um cavalo no deserto, sem que tropeçassem?"]},
+  {"v": 14, "l": ["Como o gado que desce ao vale,", "o espírito do Senhor os conduziu ao descanso.", "Assim guiaste o teu povo,", "para conquistar um nome glorioso."], "np": 1},
+  {"s": "Tu, Senhor, és o nosso Pai"},
+  {"v": 15, "l": ["Olha do céu e vê,", "da tua morada santa e gloriosa:", "onde estão o teu zelo e a tua força?", "A comoção das tuas entranhas e a tua compaixão", "se retraíram para comigo."]},
+  {"v": 16, "l": ["Pois tu és o nosso Pai.", "Abraão não nos conhece,", "e Israel não nos reconhece;", "tu, Senhor, és o nosso Pai,", "Nosso Redentor é o teu nome desde sempre."], "np": 1},
+  {"v": 17, "l": ["Por que, Senhor, nos fazes errar", "longe dos teus caminhos", "e endureces o nosso coração,", "para que não te temamos?", "Volta, por amor dos teus servos,", "das tribos da tua herança."], "np": 1},
+  {"v": 18, "l": ["Por pouco tempo o teu povo santo possuiu a herança;", "os nossos inimigos pisaram o teu santuário."]},
+  {"v": 19, "l": ["Somos há muito tempo como aqueles", "sobre os quais não reinas,", "sobre os quais o teu nome não é invocado.", "Ah, se rasgasses os céus e descesses!", "Diante de ti os montes estremeceriam."], "np": 1}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 3,
-   "apos": "lagar",
-   "texto": "Nota do tradutor: a imagem do vindimador que pisa os inimigos como uvas foi mantida sem atenuação.",
-   "origem": "projeto antigo, revista"
-  },
-  {
-   "id": "n02",
-   "v": 19,
-   "apos": "invocado",
-   "texto": "Em outras Bíblias, o que vem a seguir é 64,1, e a numeração do capítulo 64 anda um versículo.",
-   "origem": "projeto antigo, revista"
-  }
+  {"id": "n01", "v": 3, "apos": "lagar", "texto": "Nota do tradutor: a imagem do vindimador que pisa os inimigos como uvas foi mantida sem atenuação.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 19, "apos": "invocado", "texto": "Em outras Bíblias, o que vem a seguir é 64,1, e a numeração do capítulo 64 anda um versículo.", "origem": "projeto antigo, revista"}
  ],
- "comentarios": {},
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "quem-e-este",
+     "titulo": "«Quem é este que vem de Edom?»: a pergunta dos anjos na Ascensão",
+     "versiculos": [1],
+     "itens": [
+      {"id": "nazianzeno-oracao-45-63-1-responde-aos-anjos", "autor": "São Gregório Nazianzeno", "sobre": "bispo de Constantinopla (c. 329–390), Doutor da Igreja", "obra": "Discursos: segundo sobre a santa Páscoa (Oratio 45, In sanctum Pascha)", "passagem": "discurso 45, 25, sobre Is 63,1-2 (PG 36)", "texto": "E se eles se admirarem, dizendo, segundo a encenação de Isaías: «Quem é este que chega de Edom e das coisas terrenas?» Ou: Como estão vermelhas as vestes daquele que não tem sangue nem corpo, como as de quem pisa no lagar e pisou um lagar cheio? Mostra-lhes a beleza da veste do corpo que sofreu, embelezado pela Paixão e tornado resplandecente pela divindade: nada há mais amável nem mais belo do que ela.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Gregory%20of%20Nazianzus_PG%2035-38/In%20sanctum%20pascha.pdf", "original": "Κἂν θαυμάζωσι, λέγοντες, κατὰ τὴν Ἡσαΐου δραματουργίαν· Τίς οὗτος ὁ παραγενόμενος ἐξ Ἐδὼμ, καὶ τῶν γηίνων; ἢ, Πῶς ἐρυθρὰ τὰ ἱμάτια τοῦ ἀναίμου καὶ ἀσωμάτου, ὡς ληνοβάτου, καὶ πλήρη ληνὸν πατήσαντος; προβαλοῦ τὸ ὡραῖον τῆς στολῆς τοῦ πεπονθότος σώματος, τῷ Πάθει καλλωπισθέντος, καὶ τῇ Θεότητι λαμπρυνθέντος, ἧς οὐδὲν ἐρασιμιώτερον, οὐδὲ ὡραιότερον."},
+      {"id": "ambrosio-misterios-63-1-anjos-ressurreicao", "autor": "Santo Ambrósio", "sobre": "bispo de Milão (c. 340–397), Doutor da Igreja", "obra": "Sobre os mistérios (De mysteriis)", "passagem": "7, 36, sobre Is 63,1 (PL 16)", "texto": "Também os anjos ficaram em dúvida quando Cristo ressuscitou; ficaram em dúvida as potestades dos céus ao verem que a carne subia ao céu. Por isso diziam: «Quem é este Rei da glória?» E, enquanto uns diziam: «Levantai as portas do vosso príncipe, elevai-vos, portas eternas, e entrará o Rei da glória», outros duvidavam e diziam: Quem é este Rei da glória? Também em Isaías se vê que as virtudes dos céus, na dúvida, disseram: «Quem é este que sobe de Edom, com o vermelho das suas vestes de Bosra, magnífico na veste branca»?", "link": "https://mlat.uzh.ch/browser/cps_2.AmbMed.DeMys", "original": "Dubitaverunt etiam angeli cum resurgeret Christus, dubitaverunt Potestates coelorum videntes quod caro in coelum ascenderet. Denique dicebant: Quis est iste Rex gloriae? Et cum alii dicerent: Tollite portas Principis vestri, et elevamini portae aeternales, et introibit Rex gloriae; alii dubitabant dicentes: Quis est iste Rex gloriae? In Esaia quoque habes dubitantes virtutes coelorum dixisse: Quis est iste qui ascendit ex Edom, rubor vestimentorum ejus ex Bosor, speciosus in stola candida?"},
+      {"id": "teodoreto-isaias-63-1-pergunta-para-ensinar", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 63,1 (ed. A. Möhle (1932); SC 276, 295, 315)", "texto": "O profeta dá ao discurso a forma de pergunta; e indica, como penso, a subida do Senhor aos céus. E imitou a figura do salmo, pois também ali alguns perguntam do mesmo modo: «Quem é este Rei da glória?» Não porque as potências celestes ignorassem quem subia, mas porque, por meio da pergunta e da resposta, nos ensinam com mais exatidão a natureza daquele que era elevado.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Σχηματίζει τὸν λόγον εἰς ἐρώτησιν ὁ προφήτης· μηνύει δὲ ὡς οἶμαι τὴν εἰς οὐρανοὺς ἄνοδον τοῦ δεσπότου. Καὶ τὸ ψαλμικὸν μεμίμηται σχῆμα· καὶ γὰρ ἐκεῖ ὁμοίως ἐρωτῶσί τινες· «Τίς ἐστιν οὗτος ὁ βασιλεὺς τῆς δόξης;» οὐκ ἐπειδὴ ἠγνόουν αἱ ἐπουράνιαι δυνάμεις τὸν ἀνιόντα, ἀλλὰ διὰ τῆς ἐρωτήσεως καὶ ἀποκρίσεως ἡμᾶς ἀκριβέστερον ἐκδιδάσκουσαι τοῦ ἀναληφθέντος τὴν φύσιν."},
+      {"id": "bernardo-ascensao-63-1-nao-te-vi-partir", "autor": "São Bernardo de Claraval", "sobre": "abade cisterciense (1090–1153), Doutor da Igreja", "obra": "Sermões na Ascensão do Senhor (In Ascensione Domini)", "passagem": "sermão 2 (col. 303), sobre Is 63,1 (PL 183)", "texto": "Quem me consolará, Senhor Jesus, porque não te vi pendente na cruz, lívido pelas chagas, pálido pela morte; porque não me compadeci do crucificado nem servi o morto, para ao menos banhar com as minhas lágrimas os lugares daquelas feridas? Como me deixaste sem te despedires, quando, Rei da glória, magnífico na tua veste, te recolheste às alturas dos céus? A minha alma teria recusado toda consolação, se os anjos não se tivessem adiantado com voz de alegria, dizendo: «Homens da Galileia, por que ficais olhando para o céu?»", "link": "https://mlat.uzh.ch/browser/cps_2.BerCla.InAsDo", "original": "Quis me consolabitur, Domine Jesu, quia te non vidi in cruce suspensum, plagis lividum, pallidum morte; quia non sum crucifixo compassus, obsecutus mortuo, ut saltem lacrymis meis loca illa vulnerum delinirem? Quomodo me dereliquisti insalutatum cum formosus in stola tua rex gloriae in alta coelorum te recepisti? Prorsus renuisset consolari anima mea, nisi me angeli in voce exsultationis praevenissent, qui dixerunt: Viri Galilaei, quid statis aspicientes in coelum?"}
+     ]
+    },
+    {
+     "id": "vestes-vermelhas",
+     "titulo": "As vestes vermelhas: o manto da Paixão e a carne de Cristo",
+     "versiculos": [1, 2],
+     "itens": [
+      {"id": "cirilo-jerusalem-catequese-13-63-1-manto-escarlate", "autor": "São Cirilo de Jerusalém", "sobre": "bispo de Jerusalém (c. 313–386), Doutor da Igreja", "obra": "Catequeses aos que serão iluminados (Catecheses ad illuminandos)", "passagem": "catequese 13, 27, sobre Is 63,1-2 (PG 33)", "texto": "Outra vez, julgado diante de Pilatos, ele vestiu roupas vermelhas, pois ali lhe puseram em volta um manto escarlate. Acaso também isto está escrito? Isaías diz: «Quem é este que chega de Edom, com o vermelho das suas vestes de Bosor?» Quem é este que, para sua desonra, usa a cor escarlate? Pois Bosor tem entre os hebreus um sentido como esse. Por que estão vermelhas as tuas roupas, e as tuas vestes como se viessem do lagar pisado?", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyrillus%20Hierosolymitanus_PG%2033/Catecheses%20ad%20illuminandos%201-18.pdf", "original": "Πάλιν ἐπὶ Πιλάτου κριθεὶς ἐφόρεσεν ἐρυθρά. ἐκεῖ γὰρ περιέθηκαν αὐτῷ χλαμύδα κοκκίνην. ἆρα καὶ τοῦτο γέγραπται; λέγει ὁ Ἡσαΐας· τίς οὗτος ὁ παραγενόμενος ἐξ Ἐδώμ, ἐρύθημα ἱματίων αὐτοῦ ἐκ Βοσόρ; τίς οὗτος ὁ κατὰ ἀτιμίαν φορῶν τὰ κόκκινα; ἡ γὰρ βοσὸρ τοιαύτην τινὰ παρ' Ἑβραίοις ἔχει τὴν ἑρμηνείαν. ἵνα τί σου ἐρυθρὰ τὰ ἱμάτια καὶ τὰ ἐνδύματά σου ὡς ἀπὸ πατητοῦ ληνοῦ;"},
+      {"id": "beda-marcos-63-2-purpura-e-espinhos", "autor": "São Beda, o Venerável", "sobre": "monge (c. 673–735), Doutor da Igreja", "obra": "Comentário ao Evangelho de Marcos (In Marci Evangelium expositio)", "passagem": "livro IV, sobre Mc 15,17, a respeito de Is 63,2 (PL 92)", "texto": "Em sentido místico, pois, na púrpura com que o Senhor foi vestido se indica a sua própria carne, que ele expôs aos sofrimentos. Dela já tinha falado antes a profecia: «Por que está vermelha a tua roupa, e as tuas vestes como as de quem pisa no lagar?» E na coroa de espinhos que ele trazia se mostra que ele tomou sobre si os nossos pecados, por causa dos quais se dignou fazer-se mortal.", "link": "https://mlat.uzh.ch/browser/cps_2.Beda.InEvSMa2", "original": "Mystice ergo in purpura qua indutus est Dominus, ipsa ejus caro quam passionibus objecit, insinuatur. De qua praemissa dixerat prophetia: Quare ergo rubrum est indumentum tuum, et vestimenta tua quasi calcantium in torculari? In corona vero quam portabat spinea, nostrorum susceptio peccatorum, pro qua mortalis fieri dignatus est, ostenditur."},
+      {"id": "ruperto-apocalipse-63-2-veste-inocente", "autor": "Ruperto de Deutz", "sobre": "abade beneditino (c. 1075–1129), teólogo", "obra": "Comentário ao Apocalipse (Commentaria in Apocalypsim)", "passagem": "sobre Ap 19,13, a respeito de Is 63,1-2 (PL 169)", "texto": "Por que, diz, tornaram vermelha a tua veste, por que derramaram o teu sangue, se tu falas com justiça, se não cometeste pecado nem se encontrou engano na tua boca? Portanto, a veste salpicada de sangue é a carne inocente, que sofreu a morte e o derramamento do próprio sangue.", "link": "https://mlat.uzh.ch/browser/cps_2.RupTui.CoInAp3", "original": "Quare, inquit, rubrum fecerunt vestimentum tuum, quare sanguinem tuum fuderunt, si tu justitiam loqueris, si tu peccata non fecisti, nec inventus est dolus in ore tuo? Ergo vestis sanguine aspersa caro est innoxia, mortem et proprii sanguinis effusionem perpessa."}
+     ]
+    },
+    {
+     "id": "vinho-e-calice",
+     "titulo": "O lagar e o cálice: o sangue que se torna vinho para nós",
+     "versiculos": [2, 3],
+     "itens": [
+      {"id": "cipriano-carta-63-vestes-vermelhas-calice", "autor": "São Cipriano de Cartago", "sobre": "bispo de Cartago (c. 200–258), mártir", "obra": "Cartas (Epistulae): a Cecílio, sobre o cálice do Senhor", "passagem": "carta 63, 7, sobre Is 63,2 (PL 4)", "texto": "Também em Isaías o Espírito Santo dá testemunho desta mesma coisa a respeito da Paixão do Senhor, dizendo: «Por que estão vermelhas as tuas vestes, e a tua roupa como a de quem pisa um lagar cheio e bem calcado?» Pode acaso a água tornar vermelhas as vestes, ou é água o que no lagar se calca com os pés e se espreme na prensa? Certamente se faz menção do vinho para que se entenda o sangue do Senhor, e para que aquilo que depois se manifestou no cálice do Senhor fosse predito pelo anúncio dos profetas. Fala-se também do pisar e do apertar do lagar, porque, assim como não se chega a beber o vinho sem que antes o cacho seja pisado e espremido, assim também nós não poderíamos beber o sangue de Cristo se Cristo não tivesse primeiro sido pisado e espremido, e não bebesse primeiro o cálice que depois daria a beber aos que creem.", "link": "https://mlat.uzh.ch/browser/cps_2.CypCar.Episto5", "original": "Necnon et apud Esaiam hoc idem Spiritus sanctus de Domini passione testatur dicens: Quare rubicunda sunt vestimenta tua, et indumenta tua velut a calcatione torcularis pleni et percalcati? Numquid rubicunda vestimenta aqua potest facere, aut in torculari aqua est quae pedibus calcatur vel praelo exprimitur? Vini utique mentio ideo ponitur ut Domini sanguis intelligatur, et quod in calice Dominico postea manifestatum est Prophetis annuntiantibus praediceretur. Torcularis quoque calcatio et pressura taxatur, quia, quomodo ad potandum vinum veniri non potest nisi botrus calcetur ante et prematur, sic nec nos sanguinem Christi possemus bibere, nisi Christus calcatus prius fuisset et pressus, et calicem prior biberet, in quo credentibus propinaret."},
+      {"id": "nisseno-cantico-63-2-misterio-do-vinho", "autor": "São Gregório de Nissa", "sobre": "bispo de Nissa (c. 335–c. 395), irmão de São Basílio", "obra": "Homilias sobre o Cântico dos Cânticos (In Canticum canticorum)", "passagem": "sobre Is 63,2 (PG 44)", "texto": "Certamente ela quer também contemplar aquele mistério: como as vestes do Esposo se tingem de vermelho com o que se pisa no lagar, das quais diz o profeta: «Por que estão vermelhas as tuas roupas, e as tuas vestes como se viessem do lagar pisado?» Por estas coisas e outras semelhantes ela deseja estar dentro da casa na qual se encontra o mistério do vinho.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Gregory%20of%20Nyssa_PG%2044-46/In%20Canticum%20canticorum.pdf", "original": "πάντως δὲ κἀκεῖνο βούλεται κατιδεῖν τὸ μυστήριον, πῶς ἐρυθαίνεται τῷ πατητῷ τῆς ληνοῦ τὰ τοῦ νυμφίου ἱμάτια, περὶ οὗ φησιν ὁ προφήτης Διὰ τί σου ἐρυθρὰ τὰ ἱμάτια καὶ τὰ ἐνδύματά σου ὡς ἀπὸ πατητοῦ ληνοῦ; διὰ ταῦτα καὶ τὰ τοιαῦτα ἐντὸς γενέσθαι τοῦ οἴκου ποθεῖ, ἐν ᾧ τὸ κατὰ τὸν οἶνόν ἐστι μυστήριον."},
+      {"id": "teresinha-lt108-63-3-pisar-com-jesus", "autor": "Santa Teresa do Menino Jesus e da Sagrada Face", "sobre": "virgem (1873–1897), carmelita descalça, Doutora da Igreja", "obra": "Cartas (Lettres): a Céline, 18 de julho de 1890", "passagem": "LT 108, sobre Is 63,3 (Archives du Carmel de Lisieux)", "texto": "Céline, já que Jesus esteve «sozinho a pisar o vinho» que nos dá a beber, por nossa vez não recusemos vestir roupas tingidas de sangue... pisemos para Jesus um vinho novo que lhe mate a sede, que lhe retribua amor por amor, ah! não guardemos uma só gota do vinho que podemos dar-lhe... então, olhando em redor de si, ele verá que vimos ajudá-lo!", "link": "https://archives.carmeldelisieux.fr/correspondance/lt-108-a-celine-18-juillet-1890/", "original": "Céline, puisque Jésus a été «seul à fouler le vin» qu'il nous donne à boire, à notre tour ne refusons pas de porter des vêtements teints de sang... foulons pour Jésus un vin nouveau qui le désaltère, qui lui rende amour pour amour, ah ! ne gardons pas une seule goutte du vin que nous pouvons lui donner... alors, regardant autour de Lui il verra que nous venons pour lui aider !"}
+     ]
+    },
+    {
+     "id": "sozinho-no-lagar",
+     "titulo": "«Pisei sozinho no lagar»: ninguém ajudou o Redentor",
+     "versiculos": [3, 5],
+     "itens": [
+      {"id": "gregorio-ezequiel-63-2-veste-o-corpo-assumido", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Homilias sobre Ezequiel (Homiliae in Hiezechihelem)", "passagem": "col. 942, sobre Is 63,2-3 (PL 76)", "texto": "Isaías, vendo muito antes esta veste dele ensanguentada pela Paixão da cruz, disse: «Por que está vermelha a tua roupa, e as tuas vestes como as de quem pisa no lagar?» E ele lhe respondeu: «Pisei sozinho no lagar, e dos povos ninguém está comigo.» Sozinho pisou o lagar em que foi pisado, ele que pelo seu poder venceu a paixão que suportou. Pois aquele que sofreu até a morte de cruz ressuscitou da morte com glória.", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.HoInEz", "original": "Hoc autem vestimentum illius longe ante Isaias aspiciens per crucem passionis sanguine cruentatum, dixit: Quare rubrum est indumentum tuum, et vestimenta tua quasi calcantium in torculari? Cui ipse respondit: Torcular calcavi solus, et de gentibus non est vir mecum. Solus enim torcular in quo calcatus est calcavit, qui sua potentia eam quam pertulit passionem vicit. Nam qui usque ad mortem crucis passus est, de morte cum gloria surrexit."},
+      {"id": "aelredo-sermao-63-3-obra-estranha", "autor": "Santo Aelredo de Rievaulx", "sobre": "abade cisterciense (1110–1167)", "obra": "Sermões (Sermones de tempore)", "passagem": "sermão sobre Is 28,21, a respeito de Is 63,3 (PL 195)", "texto": "Por isso ele mesmo disse: «Pisei sozinho no lagar.» Sozinho, diz. Sozinho, porque a sua obra lhe foi estranha. Estranhos os anjos, porque não estiveram presentes. Estranhos os homens, porque não lutaram. Estranho o céu, porque não fulminou os seus inimigos. Estranha a terra, porque não os engoliu. Estranho o mar, porque não os afogou.", "link": "https://mlat.uzh.ch/browser/cps_2.AelRie.SeDeTe2", "original": "Ideo ipse dixit: Torcular calcavi solus. Solus, inquit. Solus, quia peregrinum fuit ab illo opus suum. Peregrini angeli, quia non adfuerunt. Peregrini homines, quia non certaverunt. Peregrinum coelum, quia inimicos ejus non fulminavit. Peregrina terra, quia eos non absorbuit. Peregrinum mare, quia non eos demersit."},
+      {"id": "tomas-isaias-63-3-lagar-e-a-cruz", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Exposição literal sobre Isaías (Expositio super Isaiam ad litteram)", "passagem": "sobre Is 63,3 (ed. Leonina, t. 28, Roma 1974 (Corpus Thomisticum))", "texto": "O lagar, isto é, a cruz, na qual, premido pelo peso da paixão, pisei sozinho os inimigos, sofrendo e vencendo; e dos povos não há homem comigo, em meu auxílio, porque, tendo-o abandonado, todos fugiram. E diz expressamente «homem» por causa da bem-aventurada Virgem, na qual a fé nunca falhou.", "link": "https://www.corpusthomisticum.org/cis50.html", "original": "torcular, scilicet crucem in qua pondere passionis pressus, hostes, calcavi solus, patiens, et vincens; et de gentibus non est vir mecum, in auxilium, quia eo relicto omnes fugerunt. Et dicit signanter, vir, propter beatam virginem, in qua fides nunquam defecit."}
+     ]
+    },
+    {
+     "id": "meu-braco",
+     "titulo": "«O meu braço me trouxe a salvação»: a vitória que não precisou de ajuda",
+     "versiculos": [5],
+     "itens": [
+      {"id": "ambrosio-formacao-virgem-63-5-maria-junto-a-cruz", "autor": "Santo Ambrósio", "sobre": "bispo de Milão (c. 340–397), Doutor da Igreja", "obra": "Sobre a formação da virgem (De institutione virginis)", "passagem": "49 (col. 319), sobre Is 63,5 (PL 16)", "texto": "Mas a Paixão de Cristo não precisou de ajuda, como o próprio Senhor predisse muito antes: «Olhei, e não havia quem me ajudasse; prestei atenção, e ninguém me amparava; e eu os libertarei com o meu braço.»", "link": "https://mlat.uzh.ch/browser/cps_2.AmbMed.DeInVi", "original": "Sed Christi passio adjutorio non eguit, sicut ipse Dominus longe ante praedixit: Et respexi, et non erat auxiliator: et attendi, et nemo suscipiebat; et liberabo eos brachio meo"},
+      {"id": "teodoreto-isaias-63-5-braco-sem-ajudante", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 63,5 (ed. A. Möhle (1932); SC 276, 295, 315)", "texto": "Assim também aqui o Senhor disse que não havia quem ajudasse nem quem apoiasse, pois não tinha a justiça dos homens a cooperar com ele; mas o meu braço, diz, bastou para destruir os inimigos.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Οὕτω καὶ ἐνταῦθα ὁ κύριος ἔφη ὅτι οὐδεὶς ἦν ὁ βοηθῶν καὶ οὐδεὶς ἀντελαμβάνετο–οὐ γὰρ εἶχε συνεργοῦσαν τὴν τῶν ἀνθρώπων δικαιοσύνην–, ἤρκεσε δὲ ὁ ἐμὸς βραχίων τοῦ καταλῦσαι τοὺς πολεμίους."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "bondades",
+     "titulo": "As bondades do Senhor, que sofre com as angústias do seu povo",
+     "versiculos": [7, 9],
+     "itens": [
+      {"id": "teodoreto-isaias-63-7-misericordia-em-vez-de-castigo", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 63,7 (ed. A. Möhle (1932); SC 276, 295, 315)", "texto": "O Senhor, justo juiz da casa de Israel, trata-nos segundo a sua misericórdia e segundo a abundância da sua justiça. Ele não julga usando só a justiça, mas tempera o que é justo com a misericórdia; ou melhor: o seu amor pelos homens vence a justiça.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Κύριος κριτὴς δίκαιος τῷ οἴκῳ Ἰσραήλ, ἐπάγει ἡμῖν κατὰ τὸν ἔλεον αὐτοῦ καὶ κατὰ τὸ πλῆθος τῆς δικαιοσύνης αὐτοῦ. Οὐ μόνῃ τῇ δικαιοσύνῃ κεχρημένος δικάζει, ἀλλ' ἐλέῳ κιρνᾷ τὸ δίκαιον, μᾶλλον δέ· νικᾷ ἡ φιλανθρωπία τὸ δίκαιον."},
+      {"id": "jeronimo-isaias-63-9-em-toda-tribulacao-atribulado", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "livro XVII, sobre Is 63,9 (PL 24)", "texto": "Em toda tribulação deles não se atribulou: a palavra hebraica LO, que é um advérbio de negação, «não», pode também ser lida «ele», de modo que o sentido seja: Em toda tribulação deles ele mesmo se atribulou, isto é, Deus; de modo que carregasse não só os nossos pecados, mas também as nossas tribulações. Pois ele mesmo carrega as nossas enfermidades e sofre por nós.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "In omni tribulatione eorum non est tribulatus, quod Hebraice dicitur LO, et est negantis adverbium, pro non, legi potest et ipse, ut sit sensus: In omni tribulatione eorum ipse est tribulatus, id est, Deus: ut non solum peccata, sed et tribulationes nostras ipse portaret. Ipse enim infirmitates nostras portat, et pro nobis dolet."}
+     ]
+    },
+    {
+     "id": "entristeceram",
+     "titulo": "«Entristeceram o seu santo espírito»: o que o pecado faz a Deus",
+     "versiculos": [10],
+     "itens": [
+      {"id": "ambrosio-espirito-santo-63-10-contristar", "autor": "Santo Ambrósio", "sobre": "bispo de Milão (c. 340–397), Doutor da Igreja", "obra": "Sobre o Espírito Santo (De Spiritu Sancto)", "passagem": "livro III, 48, sobre Is 63,10 (PL 16)", "texto": "Quando Ezequiel diz ao povo dos judeus: «E me entristecestes em todas estas coisas, diz o Senhor»; Paulo diz ao povo novo na sua carta: «Não entristeçais o Espírito Santo de Deus, no qual fostes marcados.» Do mesmo modo, Isaías diz dos mesmos judeus: «Eles, porém, não creram, mas exasperaram o Espírito Santo»; e Davi diz de Deus: «E exasperaram o Altíssimo na terra sem água, e tentaram a Deus nos seus corações.»", "link": "https://mlat.uzh.ch/browser/cps_2.AmbMed.DeSpSa", "original": "Nam cum dicat Ezechiel ad populum Judaeorum: Et contristastis me in omnibus his, dicit Dominus; Paulus novo populo in epistola sua dicit: Nolite contristare Spiritum sanctum Dei, in quo signati estis. Rursus cum Esaias dicat de ipsis Judaeis: Ipsi autem non crediderunt, sed exacerbaverunt Spiritum sanctum; David de Deo dicit: Et exacerbaverunt altissimum in siccitate, et tentaverunt Deum in cordibus suis"},
+      {"id": "joao-paulo-ii-1990-63-10-contristar-o-espirito", "autor": "São João Paulo II", "sobre": "papa (1920–2005)", "obra": "Audiência geral de 21 de fevereiro de 1990", "passagem": "n. 6 (vatican.va)", "texto": "Mas, segundo a linguagem do profeta, pode-se dizer que o pecado do povo contrista o espírito de Deus especialmente porque esse espírito é santo: o pecado ofende a santidade divina.", "link": "https://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900221.html", "original": "Ma secondo il linguaggio del profeta, si può dire che il peccato del popolo contrista lo spirito di Dio specialmente perché questo spirito è santo: il peccato offende la santità divina."},
+      {"id": "afonso-flagelos-63-10-pecado-afligiria-deus", "autor": "Santo Afonso Maria de Ligório", "sobre": "bispo de Sant'Agata dei Goti (1696–1787), fundador dos Redentoristas, Doutor da Igreja", "obra": "Nove discursos sobre os flagelos (Nove discorsi)", "passagem": "sobre Is 63,10 (IntraText)", "texto": "Costuma-se dizer que não passa a dor se não se arranca o espinho. Escreve São Jerônimo que Deus não se ira, porque a ira é paixão, e Deus não é capaz de paixão; ele está sempre tranquilo; mesmo quando castiga, não sai em nada da sua tranquilidade. […] Mas o pecado mortal é de tanta malícia que, quanto à sua natureza, se Deus fosse capaz de cólera e de aflição, o pecado o provocaria à ira e o deixaria aflito.", "link": "https://www.intratext.com/IXT/ITASA0000/_P2LV.HTM", "original": "Suol dirsi che non passa il dolore se non si cava la spina. Scrive s. Girolamo che Iddio non si adira, perché l'ira è passione, e Dio non è capace di passione; egli sta sempre tranquillo; ancora quando castiga non esce punto dalla sua tranquillità. [...] Ma il peccato mortale è di tanta malizia, che in quanto alla sua natura, se Dio fosse capace di collera e di afflizione, il peccato lo provocherebbe ad ira e lo renderebbe afflitto."}
+     ]
+    },
+    {
+     "id": "guia-no-deserto",
+     "titulo": "O Espírito Santo, guia do povo no deserto",
+     "versiculos": [11, 12, 13, 14],
+     "itens": [
+      {"id": "atanasio-serapiao-63-11-espirito-guia", "autor": "Santo Atanásio", "sobre": "bispo de Alexandria (c. 296–373), Doutor da Igreja", "obra": "Cartas a Serapião (Epistulae ad Serapionem)", "passagem": "carta 1, 12, sobre Is 63,11-14 (PG 26)", "texto": "Pois, tendo Deus prometido ir à frente como guia, eis que já não promete enviar um anjo, mas o seu Espírito, que está acima dos anjos, e é ele quem vai guiando o povo. E se mostra que o Espírito não é do número das criaturas, nem é um anjo, mas está acima da criação, unido à divindade do Pai. Pois o próprio Deus, pelo Verbo, no Espírito, guiava o povo.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Athanasius%20the%20Great%20of%20Alexandria_%20PG%2025-28/Epistulae%20quattuor%20ad%20Serapionem.pdf", "original": "Τοῦ γὰρ Θεοῦ ἐπαγγειλαμένου καθηγεῖσθαι, ἰδοὺ οὐκ ἔτι ἄγγελον ἐπαγγέλλεται πέμπειν, ἀλλὰ τὸ Πνεῦμα αὐτοῦ, ὅ ἐστιν ὑπὲρ τοὺς ἀγγέλους, καὶ αὐτὸ καθ ηγούμενόν ἐστι τοῦ λαοῦ. Καὶ δείκνυται, ὅτι οὐ τῶν κτισμάτων, οὐδὲ ἄγγελός ἐστι τὸ Πνεῦμα, ἀλλὰ ἄνω τῆς κτίσεώς ἐστιν, ἡνωμένον τῇ θεότητι τοῦ Πατρός. Αὐτὸς γὰρ ὁ Θεὸς διὰ τοῦ Λόγου ἐν Πνεύματι καθηγεῖτο τοῦ λαοῦ·"},
+      {"id": "didimo-trindade-63-13-espirito-e-guia", "autor": "Dídimo, o Cego", "sobre": "mestre da escola de Alexandria (c. 313–398), escritor eclesiástico", "obra": "Sobre a Trindade (De Trinitate, atribuído)", "passagem": "sobre Is 63,13-14 (PG 39)", "texto": "Ora, Isaías diz que foi o Espírito Santo que os guiou: «Conduziu-os pelo abismo como um cavalo pelo deserto, e não se cansaram; e, como o gado pela planície, desceu o Espírito de junto do Senhor e os guiou». E Paulo ensina que o guia deles foi Cristo: «Bebiam, diz, de um rochedo espiritual que os seguia, e o rochedo era Cristo.»", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Didymus%20the%20Blind_PG%2039/De%20trinitate.pdf", "original": "Ὁ δέ γε Ἠσαΐας τὸ ἅγιον πνεῦμα ὡδηγηκέναι λέγει· «ἤγαγεν γάρ», φησίν, «αὐτοὺς διὰ ἀβύσσου ὡς ἵππον δι' ἐρήμου καὶ οὐκ ἐκοπίασαν, καὶ ὡς κτήνη διὰ πεδίου κατέβη πνεῦμα παρὰ κυρίου καὶ ὡδήγη σεν αὐτούς». Ὁ δὲ Παῦλος ὁδηγὸν αὐτῶν τὸν Χριστὸν γεγενῆσθαι διδάσκει· «ἔπινον γάρ», φησίν, «ἐκ πνευματικῆς ἀκολουθούσης πέτρας, ἡ δὲ πέτρα ἦν ὁ Χριστός»."},
+      {"id": "lapide-isaias-63-14-descida-suave-ao-vale", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 63,14 (Commentaria in Scripturam Sacram, ed. Vivès)", "texto": "Como o animal de carga desce e caminha pelo vale com calma e facilidade […] assim o espírito do Senhor os conduziu com calma e facilidade.", "link": "https://archive.org/details/commentariainscr11lapi", "original": "Sicut jumentum per vallem placide et facile descendit et incedit [...] sic spiritus Domini placide et facile deduxit eos"}
+     ]
+    }
+   ]
+  },
+  "3": {
+   "temas": [
+    {
+     "id": "morada-no-ceu",
+     "titulo": "«Olha do céu e vê»: Deus que não se encerra em lugar algum",
+     "versiculos": [15, 19],
+     "itens": [
+      {"id": "jeronimo-isaias-63-15-morada-onde-se-faz-a-vontade", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "livro XVII, sobre Is 63,15 (PL 24)", "texto": "Não que o Deus onipotente, que sustém o céu com a palma da mão e a terra no punho, esteja encerrado em algum lugar; mas porque se chama lugar e morada dele aquilo que é mais santo.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Non quo omnipotens Deus, qui tenet coelum palma et terram pugillo, ullo claudatur loco; sed quo quae sanctiora sunt, illius locus et habitaculum esse dicantur."},
+      {"id": "lapide-isaias-63-19-descer-sem-mudar-de-lugar", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 63,19 (Vg 64,1) (Commentaria in Scripturam Sacram, ed. Vivès)", "texto": "Mas Deus, que é espírito puríssimo e tudo penetra e atravessa, ao descer nada divide nem rompe; é como se dissesse: Oxalá tirasses todos os obstáculos e demoras e, se preciso fosse, rompesses os céus para descer a nós, não mudando de lugar (pois estás em toda parte), mas com uma nova ação e assumindo a nossa natureza!", "link": "https://archive.org/details/commentariainscr11lapi", "original": "at Deus, qui purissimus est spiritus , et per omnia penetrat ac permeat, ut descendat nihil dividit aut disrumpit , quasi dicas : Utinam omnes obices et moras tolleres, atque adeo, si opus esset, celos disrumperes, ut ad nos descenderes, non loco (cum ubique sis), sed nova operatione et assumptione nostre nature !"}
+     ]
+    },
+    {
+     "id": "tu-es-nosso-pai",
+     "titulo": "«Tu, Senhor, és o nosso Pai»: o pai mais verdadeiro que Abraão",
+     "versiculos": [16],
+     "itens": [
+      {"id": "teodoreto-isaias-63-16-so-a-ti-chamamos-pai", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 63,16 (ed. A. Möhle (1932); SC 276, 295, 315)", "texto": "Nenhum daqueles antigos antepassados nos conhece; por isso só a ti chamamos Senhor e Pai, pois desde o princípio fomos chamados teu povo.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Οὐδεὶς ἡμᾶς ἐκείνων τῶν παλαιῶν προγόνων ἐπίσταται· διὸ σὲ μόνον καὶ δεσπότην καὶ πατέρα καλοῦμεν· σὸς γὰρ λαὸς ἐχρηματίσαμεν ἄνωθεν."},
+      {"id": "lapide-isaias-63-16-pais-do-corpo-deus-da-alma", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 63,16 (Commentaria in Scripturam Sacram, ed. Vivès)", "texto": "Também porque foram pais dos corpos, não das almas; ao passo que Deus é pai de ambos, ou melhor, de todos.", "link": "https://archive.org/details/commentariainscr11lapi", "original": "tum quia corporum fuerunt parentes, non animarum; cum Deus utrorumque, imo omnium sit parens"},
+      {"id": "severiano-cego-zaqueu-63-16-abraao-pelos-costumes", "autor": "Severiano de Gábala", "sobre": "bispo de Gábala († depois de 408)", "obra": "Sobre o cego e Zaqueu (De caeco et Zacchaeo, antes entre as obras de São João Crisóstomo)", "passagem": "sobre Is 63,16 (PG 59)", "texto": "Abraão renega os que são estranhos pelos costumes e reconhece como seus, como eu disse, os que são estranhos pela raça, mas familiares pela piedade.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Severianus_PG%2065/De%20caeco%20et%20Zacchaeo.pdf", "original": "Ἀρνεῖται Ἀβραὰμ τοὺς ἀλλοτρίους τοῖς τρόποις, οἰκειοῦται δὲ, ὡς ἔφην, τοὺς ἀλλοτρίους μὲν τοῦ γένους, οἰκείους δὲ τῆς εὐσεβείας."}
+     ]
+    },
+    {
+     "id": "mortos-e-vivos",
+     "titulo": "«Abraão não nos conhece»: o que os mortos sabem dos vivos",
+     "versiculos": [16],
+     "itens": [
+      {"id": "agostinho-cuidado-mortos-63-16-abraao-nao-nos-conhece", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "O cuidado devido aos mortos (De cura pro mortuis gerenda)", "passagem": "capítulo 13 (col. 604), sobre Is 63,16 (PL 40)", "texto": "O profeta Isaías diz: «Tu és o nosso pai; porque Abraão não nos conheceu, e Israel não nos reconheceu.» Se tão grandes patriarcas ignoraram o que acontecia ao povo nascido deles, eles que creram em Deus e a quem foi prometido que o próprio povo sairia da sua descendência, como se ocupam os mortos em conhecer e ajudar as coisas e os atos dos vivos? Como dizemos que foram poupados aqueles que morreram antes de chegarem os males que se seguiram à sua morte, se também depois da morte sentem tudo o que acontece na calamidade da vida humana?", "link": "https://mlat.uzh.ch/browser/cps_2.AugHip.DeCuPrM", "original": "Isaias propheta dicit: Tu es enim pater noster; quia Abraham nescivit nos, et Israel non cognovit nos. Si tanti Patriarchae quid erga populum ex his procreatum ageretur ignoraverunt, quibus Deo credentibus populus ipse de illorum stirpe promissus est; quomodo mortui vivorum rebus atque actibus cognoscendis adjuvandisque miscentur? Quomodo dicimus eis fuisse consultum, qui obierunt antequam venirent mala quae illorum obitum consecuta sunt, si et post mortem sentiunt quaecumque in vitae humanae calamitate contingunt?"},
+      {"id": "tomas-isaias-63-16-abraao-nao-nos-conhece", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Exposição literal sobre Isaías (Expositio super Isaiam ad litteram)", "passagem": "sobre Is 63,16 (ed. Leonina, t. 28, Roma 1974 (Corpus Thomisticum))", "texto": "«Pois tu és o nosso pai, Abraão não nos conheceu»: quando ainda vivia, porque nós então nem existíamos. […] Ou também agora, não querendo orar por nós porque não o invocamos. Ou, segundo Agostinho, porque os mortos, mesmo santos, não sabem o que se passa com os vivos. Mas isto se deve entender quanto à força do conhecimento humano, não quanto à irradiação da luz divina.", "link": "https://www.corpusthomisticum.org/cis50.html", "original": "tu enim pater noster, Abraham nescivit nos, adhuc vivus, quia nec nos tunc eramus. [...] Vel etiam modo, nolens orare pro nobis, quia non invocamus ipsum. Vel, secundum Augustinum, quia mortui, etiam sancti, nesciunt quid agatur erga vivos. Sed hoc intelligendum est quantum ad virtutem cognitionis humanae, non quantum ad irradiationem divini luminis."}
+     ]
+    },
+    {
+     "id": "fazes-errar",
+     "titulo": "«Por que nos fazes errar?»: a paciência de Deus e o coração duro",
+     "versiculos": [17],
+     "itens": [
+      {"id": "jeronimo-isaias-63-17-paciencia-parece-causa", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "livro XVII, sobre Is 63,17 (PL 24)", "texto": "Não que Deus seja causa do erro e da dureza, mas porque a sua paciência, que espera a nossa salvação, enquanto não corrige os que pecam, parece causa do erro e da dureza.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Non quo Deus erroris causa sit et duritiae, sed quo illius patientia, nostram exspectantis salutem, dum non corripit delinquentes, causa erroris duritiaeque videatur."},
+      {"id": "nisseno-eclesiastes-63-17-endurecer-o-coracao", "autor": "São Gregório de Nissa", "sobre": "bispo de Nissa (c. 335–c. 395), irmão de São Basílio", "obra": "Homilias sobre o Eclesiastes (In Ecclesiasten)", "passagem": "sobre Is 63,17 (PG 44)", "texto": "É costume da Sagrada Escritura anunciar tais pensamentos com essas expressões, como: «Deus os entregou a paixões vergonhosas», e: «Entregou-os a uma mente pervertida», e: «Endureceu o coração do Faraó», e: «Por que nos fizeste errar, Senhor, longe do teu caminho, endureceste os nossos corações para que não te temêssemos?» […] e tudo o que é do mesmo gênero. Nisto o sentido exato não afirma que algo de mau tenha vindo de Deus à natureza humana, mas acusa a liberdade, que é um bem e um dom de Deus concedido à natureza, mas que pela nossa imprudência se tornou em nós força que se inclina para o contrário.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Gregory%20of%20Nyssa_PG%2044-46/In%20Ecclesiasten.pdf", "original": "σύνηθες δέ ἐστι τῇ ἁγίᾳ γραφῇ τὰ τοιαῦτα τῶν νοημάτων ταῖς τοιαύταις ἐξαγγέλλειν φωναῖς, ὡς τὸ Παρέδωκεν αὐτοὺς ὁ θεὸς εἰς πάθη ἀτιμίας καὶ Ἔδωκεν αὐτοὺς εἰς ἀδόκιμον νοῦν καὶ Ἐσκλήρυνε τὴν καρδίαν Φαραὼ καὶ τὸ Τί ἐπλάνησας ἡμᾶς, κύριε, ἀπὸ τῆς ὁδοῦ σου, ἐσκλήρυνας ἡμῶν τὰς καρδίας τοῦ μὴ φοβεῖσθαί σε, [...] καὶ ὅσα τούτοις ἐστὶν ὁμοιότροπα, ἐφ' ὧν ἡ ἀκριβὴς διάνοια οὐ τὸ παρὰ τοῦ θεοῦ τι τῶν ἀτόπων ἐγγενέσθαι τῇ ἀνθρωπίνῃ φύσει συνίστησιν, ἀλλὰ κατηγορεῖ τῆς ἐξουσίας, ἣ ἀγαθὸν μέν ἐστι καὶ θεοῦ δῶρον δεδομένον τῇ φύσει, γέγονε δὲ διὰ τῆς ἀβουλίας ἡμῖν δύναμις τῆς πρὸς τὸ ἐναντίον ῥοπῆς."},
+      {"id": "teodoreto-isaias-63-17-paciencia-que-endurece", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 63,17 (ed. A. Möhle (1932); SC 276, 295, 315)", "texto": "A tua grande paciência produziu em nós este atrevimento: porque não quiseste castigar-nos quando transgredíamos a lei, continuamos a transgredi-la e a desprezar as tuas leis.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Ἡ πολλή σου μακροθυμία ταύτην ἡμῖν εἰργάσατο τὴν ἀναίδειαν· ἐπειδὴ γὰρ παρανομοῦντας οὐκ ἠνείχου κολάζειν, ἐπεμείναμεν παρανομοῦντες καὶ τῶν σῶν νόμων καταφρονοῦντες."}
+     ]
+    },
+    {
+     "id": "rasgasses-os-ceus",
+     "titulo": "«Ah, se rasgasses os céus e descesses!»: o desejo da vinda de Deus",
+     "versiculos": [19],
+     "itens": [
+      {"id": "jeronimo-isaias-63-19-promessas-que-se-cumpram", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "livro XVII, sobre Is 63,19 (Vg 64,1) (PL 24)", "texto": "«Ah, se rasgasses os céus e descesses»; e que tu, que és sempre prometido, cumpras enfim alguma vez o prometido. Isto se dizia no tempo em que o Salvador ainda não tinha vindo, nem assumira do seio virginal o homem da nossa natureza e substância, para o salvar: para que, assim como trouxemos a imagem do homem terreno, tragamos a imagem do celeste.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Utinam disrumperes coelos, et descenderes; et qui semper promitteris, tu aliquando promissa compleres. Hoc autem eo tempore dicebatur, quando necdum Salvator advenerat, nec de utero virginali naturae nostrae atque substantiae assumpserat hominem quem salvaret: ut sicut portavimus imaginem terreni, portemus imaginem supercoelestis"},
+      {"id": "pedro-damiao-quaresma-63-19-pressa-do-amor", "autor": "São Pedro Damião", "sobre": "cardeal bispo de Óstia (1007–1072), Doutor da Igreja", "obra": "Sobre a Quaresma e as quarenta e duas paradas (De quadragesima et quadraginta duabus Hebraeorum mansionibus)", "passagem": "sobre a parada de Hesmona, a respeito de Is 63,19 (Vg 64,1) (PL 145)", "texto": "Depois que chegamos à doçura da contemplação, não suportamos a demora da lentidão. Oh, com que pena suportava a demora aquele que dizia: «Ah, se rasgasses os céus e descesses, e se derretessem os montes diante da tua face.» Com que dificuldade a suportava aquele que dizia: «Desejo partir e estar com Cristo, o que é muito melhor.»", "link": "https://mlat.uzh.ch/browser/cps_2.PetDam.DeQuEtQ", "original": "Nam postquam pertingimus ad dulcedinem contemplationis, moram non ferimus tarditatis. O quam moleste moram patiebatur ille, qui dicebat: « Utinam dirumperes coelos, et descenderes, et liquefierent montes a facie tua. » Quam graviter hanc moram ferebat ille, qui dicebat: « Cupio dissolvi, et esse cum Christo, » multo magis melius."},
+      {"id": "joao-paulo-ii-1990-63-19-ceus-abertos-no-jordao", "autor": "São João Paulo II", "sobre": "papa (1920–2005)", "obra": "Audiência geral de 11 de julho de 1990", "passagem": "n. 4 (vatican.va)", "texto": "Outrora o profeta Isaías tinha dirigido a Deus a invocação: «Se tu rasgasses os céus e descesses!» (Is 63,19). Agora Deus parecia responder a esse clamor, atender essa oração, precisamente no momento do Batismo.", "link": "https://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900711.html", "original": "Un tempo il profeta Isaia aveva rivolto a Dio l’invocazione: “Se tu squarciassi i cieli e scendessi!” (Is 63, 19). Ora Dio sembrava rispondere a questo grido, esaudire questa preghiera, proprio nel momento del Battesimo."},
+      {"id": "bento-xvi-advento-2011-63-19-abre-o-ceu", "autor": "Bento XVI", "sobre": "papa (1927–2022)", "obra": "Angelus de 27 de novembro de 2011", "passagem": "saudação em alemão, sobre Is 63,19b (vatican.va)", "texto": "Também nós podemos, no tempo do Advento, fazer nosso este clamor, com a firme confiança de que Deus ouve a nossa oração, de que toda aflição o toca e de que ele vem a nós como Salvador, como aquele que quer tudo curar.", "link": "https://www.vatican.va/content/benedict-xvi/it/angelus/2011/documents/hf_ben-xvi_ang_20111127.html", "original": "Auch wir dürfen uns in der Zeit des Advents diesen Ruf zu eigen machen im festen Vertrauen, daß Gott unser Beten hört, daß ihn alle Not berührt und er als Heiland, als der, der alles heil machen will, zu uns kommt."}
+     ]
+    }
+   ]
+  }
+ },
  "revisao": {
   "escolhas": [
    {
@@ -246,17 +186,8 @@
     "titulo": "Is 63,9: «ele se angustiou, e o anjo da sua face os salvou» ou «não foi um mensageiro nem um anjo, mas ele mesmo que os salvou»?",
     "contexto": "O hebraico tradicional, lido na sinagoga, diz que Deus se angustiou com o povo e que «o anjo da sua face» o salvou. A Bíblia grega dividiu as mesmas letras de outro modo: não foi um enviado nem um anjo, foi o próprio Senhor. A Nova Vulgata segue a grega, e assim o citam Padres como Santo Ireneu, para dizer que Deus veio salvar em pessoa.",
     "opcoes": [
-     {
-      "id": "a",
-      "texto": "«Em todas as suas angústias, ele se angustiou, / e o anjo da sua face os salvou»",
-      "nota": "O hebraico tradicional, que a nossa tradução costuma seguir.",
-      "recomendada": true
-     },
-     {
-      "id": "b",
-      "texto": "«Em todas as suas angústias, / não foi um mensageiro nem um anjo, / mas ele mesmo que os salvou»",
-      "nota": "A Bíblia grega e a Nova Vulgata; é a forma que os Padres comentam."
-     }
+     {"id": "a", "texto": "«Em todas as suas angústias, ele se angustiou, / e o anjo da sua face os salvou»", "nota": "O hebraico tradicional, que a nossa tradução costuma seguir.", "recomendada": true},
+     {"id": "b", "texto": "«Em todas as suas angústias, / não foi um mensageiro nem um anjo, / mas ele mesmo que os salvou»", "nota": "A Bíblia grega e a Nova Vulgata; é a forma que os Padres comentam."}
     ]
    }
   ]
