@@ -1,0 +1,21 @@
+# Liturgia: Lucas 24 nos comuns, santos, defuntos e rituais
+- Autor: Liturgia da Igreja
+- Obra: Lecionário (comuns, defuntos, santoral, rituais, votivas)
+- Passagem: Lc 24; 9 indicação(ões)
+- Edição: tabelas de Felix Just, S.J.
+- Fonte: https://catholic-resources.org/Lectionary/ (tabelas 2002USL)
+- Cobre: indicações de uso
+- Oriental: não
+- Língua: en
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/lc-mod-igreja.py
+- Uso: só base litúrgica
+
+- **1998USL-Solemnities**: 668 | Nov 2: The Commemoration of All the Faithful Departed (All Souls) - [ new on the list of feasts with special readings; previously any readings for Masses for the Dead were recommended ] | S | Wis 3:1-9 or Wis 4:7-15* or Isa 25:6-9 | Ps 23:1-3a,
+- **2002USL-Masses-Dead**: 1011: Reading I from the OT 1) 2 Macc 12:43-46 2) Job 19:1, 23-27a 3) Wis 3:1-9 or 3:1-6, 9 4) Wis 4:7-15* 5) Isa 25:6a, 7-9 6) Lam 3:17-26 7) Dan 12:1-3 1012: Reading I from the NT during the Season of Easter 1) Acts 10:34-43 or 10:34-36, 42-43 2) R
+- **2002USL-Masses-Rituals**: 751-755: Christian Initiation apart from the Easter Vigil | 751: The following readings from the OT may be used or the readings from the OT for the Easter Vigil may be chosen. 1) Gen 15:1-6, 18a 2) Gen 17:1-8 3) Gen 35:1-4, 6-7a 4) Deut 30:15-20 5) J
+- **2002USL-Masses-Rituals**: 780-784: IV. For the Conferral of Ministries: 1. Institution of Readers | 780: 1) Deut 6:3-9 2) Deut 30:10-14 3) Neh 8:2-4a, 5-6, 8-10 4) Isa 55:10-11 | 781: 1) 1 Cor 2:1-5 2) 2 Tim 3:14-17 3) 2 Tim 4:1-5 4) Heb 4:12-13 5) 1 John 1:1-4 | 782: 1) Ps 1
+- **2002USL-Masses-Rituals**: 785-789: 2. Institution of Acolytes | 785: 1) Gen 14:18-20 2) Exod 16:2-4, 12-15 3) Exod 24:3-8 4) Deut 8:2-3, 14b-16a 5) 1 Kgs 19:4-8 6) Prov 9:1-6 | 786: 1) Acts 2:42-47 2) Acts 10:34a, 37-43 3) 1 Cor 10:16-17 4) 1 Cor 11:23-26 5) Heb 9:11-15 | 787
+- **2002USL-Masses-Various**: 872-876: 11. For the Evangelization of Peoples | 872: 1) Isa 2:1-5 2) Isa 56:1, 6-7 3) Isa 60:1-6 4) Jon 3:10—4:11 5) Zech 8:20-23 | 873: 1) Acts 1:3-8 2) Acts 11:19-26 3) Acts 13:46-49 4) Rom 10:9-18 5) Eph 3:2-12 6) 1 Tim 2:1-8 | 874: 1) Ps 19:2-3,
+- **2002USL-Masses-Various**: 948-952: 27. For the Remission of Sins | 948: 1) Isa 55:6-9 2) Ezek 18:21-23, 30-32 3) Joel 2:12-18 4) Jon 3:1-10 | 949: 1) Rom 6:2-14 2) 1 John 1:5—2:2 | 950: 1) Ps 51:3-4, 5-6a, 12-13, 14+17 2) Ps 103:1-2, 3-4, 8-9, 11-12 3) Ps 130:1-2, 3-4, 5-6a, 
+- **2002USL-Masses-Votives**: 969-975: The Mystery of the Holy Cross | 969: Reading I from the OT 1) Exod 12:1-8, 11-14 2) Wis 2:1a, 12-22 3) Isa 50:4-9a 4) Isa 52:13—53:12 5) Zech 12:10-11; 13:6-7 970: Reading I from the NT during Easter 1) Acts 10:34-43 2) Acts 13:26-33 3) Rev 
+- **2002USL-Masses-Votives**: 976-981: The Most Holy Eucharist | 976: Reading I from the OT 1) Gen 14:18-20 2) Exod 12:21-27 3) Exod 16:2-4, 12-15 4) Exod 24:3-8 5) Deut 8:2-3, 14b-16a 6) 1 Kgs 19:4-8 7) Prov 9:1-6 977: Reading I from the NT during Easter 1) Acts 2:42-47 2) Acts 

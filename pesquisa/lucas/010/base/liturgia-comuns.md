@@ -1,0 +1,31 @@
+# Liturgia: Lucas 10 nos comuns, santos, defuntos e rituais
+- Autor: Liturgia da Igreja
+- Obra: Lecionário (comuns, defuntos, santoral, rituais, votivas)
+- Passagem: Lc 10; 19 indicação(ões)
+- Edição: tabelas de Felix Just, S.J.
+- Fonte: https://catholic-resources.org/Lectionary/ (tabelas 2002USL)
+- Cobre: indicações de uso
+- Oriental: não
+- Língua: en
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/lc-mod-igreja.py
+- Uso: só base litúrgica
+
+- **2002USL-Masses-Commons**: 719-724: Common of Pastors | 719: Reading from the OT 1) Exod 32:7-14 2) Deut 10:8-9 3) 1 Sam 16:1b, 6-13a 4) Isa 6:1-8 5) Isa 52:7-10 6) Isa 61:1-3a 7) Jer 1:4-9 8) Ezek 3:17-21 9) Ezek 34:11-16 720: Reading I from the NT during Easter 1) Acts 13:46
+- **2002USL-Masses-Commons**: 731-736: Common of Virgins | 731: Reading I from the OT 1) Cant 8:6-7 2) Hos 2:16b, 17b, 21-22 732: Reading I from the NT during Easter 1) Rev 19:1, 5-9a 2) Rev 21:1-5a | 733: 1) Ps 45:11-12, 14-15, 16-17 2) Ps 148:1bc-2, 11-13a, 13c-14 | 734: 1) 1 C
+- **2002USL-Masses-Commons**: 737-742: Common of Holy Men and Women | 737: Reading I from the OT 1) Gen 12:1-4a 2) Lev 19:1-2, 17-18 3) Deut 6:3-9 4) Deut 10:8-9 5) 1 Kgs 19:4-9a, 11-15a 6) 1 Kgs 19:16b, 19-21 7) Tob 8:4b-8 (Vulg. 8:5-7) 8) Tob 12:6-14a (Vulg. 12:6-13) 9) Jdt 8:2
+- **2002USL-Masses-Rituals**: 764-768: 4. Confirmation | 764: 1) Isa 11:1-4ab 2) Isa 42:1-3 3) Isa 61:1-3abcd, 6ab, 8c-9 4) Ezek 36:24-28 5) Joel 2:23a, 26—3:1-3a | 765: 1) Acts 1:3-8 2) Acts 2:1-6, 14, 22b-23, 32-33 3) Acts 8:1bc, 4, 14-17 4) Acts 10:1, 33-34a, 37-44 5) Acts 19:
+- **2002USL-Masses-Rituals**: 770-774: II. For the Conferral of Holy Orders | 770: 1) Num 3:5-9 2) Num 11:11b-12, 14-17, 24-25a 3) Isa 61:1-3a 4) Jer 1:4-9 | 771: 1) Acts 6:1-7b 2) Acts 8:26-40 3) Acts 10:37-43 4) Acts 20:17-18a, 28-32, 36 5) Rom 12:4-8 6) 2 Cor 4:1-2, 5-7 7) 2 C
+- **2002USL-Masses-Rituals**: 790-795: V. For the Pastoral Care of the Sick and the Dying: 1. Anointing of the Sick | 790: 1) 1 Kgs 19:1-8 2) Job 3:1-3 3) Job 7:1-4, 6-11 4) Job 7:12-21 5) Job 19:23-27a 6) Wis 9:9-11, 13-18 7) Isa 35:1-10 8) Isa 52:13—53:12 9) Isa 61:1-3a | 791: 
+- **2002USL-Masses-Rituals**: 811-815: VIII. For the Consecration of Virgins and Religious Profession | 811: 1) Gen 12:1-4a 2) 1 Sam 3:1-10 3) 1 Kgs 19:4-9a, 11-15a 4) 1 Kgs 19:16b, 19-21 5) Cant 2:8-14 6) Cant 8:6-7 7) Isa 44:1-5 8) Isa 61:9-11 9) Jer 31:31-37 10) Hos 2:16, 21-2
+- **2002USL-Masses-Various**: 843-847: 5. For Priests | 843: 1) Isa 61:1-3a 2) Jer 1:4-9 | 844: 1) 1 Cor 11:23-26 2) 2 Cor 4:1-2, 5-7 3) 2 Cor 5:14-20 4) Eph 4:1-7, 11-13 5) Col 1:24-29 6) 1 Thess 2:2b-8 | 845: 1) Ps 16:1-2a+5, 7-8, 11 2) Ps 19:2-3, 4-5, 6-7 3) Ps 27:1, 4, 5, 8-9
+- **2002USL-Masses-Various**: 848-851: 6. For Ministers of the Church | x | 848: 1) 1 Cor 9:16-19 2) 1 Cor 12:3b-7, 12-13 3) Eph 4:1-7, 11-13 4) Col 1:24-29 5) 2 Tim 4:1-5 | 849: 1) Ps 19:8, 9, 10, 11 2) Ps 34:2-3, 4-5, 6-7, 8-9, 10-11 3) Ps 96:1-2a, 2b-3, 7-8a, 10 | 850: 1) Matt
+- **2002USL-Masses-Various**: 852-856: 7. For Religious | 852: 1) 1 Kgs 19:4-9a, 11-15a 2) Cant 8:6-7 3) Isa 61:9-11 4) Hos 2:16, 21-22 | 853: 1) Acts 2:42-47 2) 1 Cor 1:22-31 3) 1 Cor 7:25-35 4) Phil 2:1-4 5) 1 Pet 1:3-9 6) Rev 3:14b, 20-22 | 854: 1) Ps 19:9, 10, 11 2) Ps 27:1, 
+- **2002USL-Masses-Various**: 927-931: 22. For Refugees and Exiles | 927: 1) Deut 10:17-19 2) Deut 24:17-22 | 928: 1) Rom 12:9-16b 2) Heb 11:13-16 3) Heb 13:1-3, 14-16 | 929: 1) Tob 13:1-2, 3-4, 6c, 6d, 6e 2) Ps 107:33-34, 35-36, 41-42 3) Ps 121:1-2, 3-4, 5-6, 7-8 | 930: 1) 2 Cor
+- **2002USL-Masses-Various**: 943-947: 26. In Thanksgiving to God | 943: 1) 1 Kgs 8:55-61 2) Sir 50:22-24 3) Isa 63:7-9 4) Zeph 3:14-15 | 944: 1) 1 Cor 1:3-9 2) Eph 1:3-14 3) Col 3:12-17 | 945: 1) 1 Chron 29:10bc, 11, 12 2) Ps 113:1-2, 3-4, 5-6, 7-8 3) Ps 138:1-2a, 2bc-3, 4-5 4) 
+- **2002USL-Sanctoral**: 520 | Jan. 26 | Sts. Timothy and Titus, bishops | Mem. | Common of Pastors, except PROPER 1st Reading: | 2 Tim 1:1-8 or Titus 1:1-5 | Ps 96:1-2a, 2b-3, 7-8a, 10 (#721.5) | x | Luke 4:18 (#723.4) | Luke 10:1-9 (#724.8)
+- **2002USL-Sanctoral**: 530 | Feb. 10 | St. Scholastica, virgin | Mem. | Common of Virgins, or Common of Holy Men and Women: For Religious | Cant 8:6-7 (#731.1) | Ps 148:1bc-2, 11-13a, 13c-14 (#733.2) | x | John 14:23 (#735.1) | Luke 10:38-42 (#736.3)
+- **2002USL-Sanctoral**: 532 | Feb. 14 +Feb. 15 - SJ | Sts. Cyril, monk, and Methodius, bishop | Mem. | Common of Pastors: For Missionaries, or Common of Holy Men and Women | Acts 13:46-49 (#720.1) | Ps 117:1bc, 2 (#721.8) | x | Luke 4:18 (#723.4) | Luke 10:1-9 (#724.8)
+- **2002USL-Sanctoral**: 581 | June 13 | St. Anthony of Padua, priest and doctor of the Church | Mem. | Common of Pastors, or Common of Doctors of the Church, or Common of Holy Men and Women: For Religious | Isa 61:1-3a (#719.6) | Ps 89:2-3, 4-5, 21-22, 25+27 (#721.4) | x | 
+- **2002USL-Sanctoral**: 607 | July 29 | Sts. Martha, Mary, and Lazarus* | Mem. | Common of Holy Men and Women, except PROPER Gospel: | 1 John 4:7-16 (#740.17) | Ps 34:2-3, 4-5, 6-7, 8-9, 10-11 (#739.5) | x | John 8:12 (#741.8) | John 11:19-27 or Luke 10:38-42
+- **2002USL-Sanctoral**: 661 | Oct. 18 | St. Luke, evangelist | Feast | PROPER | 2 Tim 4:10-17b | Ps 145:10-11, 12-13, 17-18 | x | John 15:16 | Luke 10:1-9
+- **2002USL-Sanctoral**: 687 | Dec. 6 | St. Nicholas, bishop | . | Common of Pastors | Isa 6:1-8 (#719.4) | Ps 40:2+4ab, 7-8a, 8b-9, 10 (#721.3) | x | Luke 4:18 (#723.4) | Luke 10:1-9 (#724.8)

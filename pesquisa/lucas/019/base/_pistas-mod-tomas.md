@@ -1,0 +1,7 @@
+# Pistas (mod-tomas)
+
+- Santo Tomás, De malo, q. 13 a. 4 arg. 16: Lc 19,23 («…emplum dedi vobis, ut quemadmodum ego feci vobis, ita et vos faciatis. Sed dominus de seipso dicit, Luc. XIX, 23: ego veniens cum usuris utique exegissem illam, scilicet pecuniam mutuatam. Ergo exigere usuras non…») — https://www.corpusthomisticum.org/qdm08.html
+- Santo Tomás, III q. 1 a. 3 s. c.: Lc 19,? («… 3 s. c. Sed contra est quod Augustinus dicit, in libro de verbis Dom., exponens illud quod habetur Luc. XIX, venit filius hominis quaerere et salvum facere quod perierat, si homo non peccasset, filius homini…») — https://www.corpusthomisticum.org/sth4001.html
+- Santo Tomás, II-II q. 78 a. 1 arg. 1: Lc 19,? («…it peccatum. Nullus enim peccat ex hoc quod sequitur exemplum Christi. Sed dominus de seipso dicit, Luc. XIX, ego veniens cum usuris exegissem illam, scilicet pecuniam mutuatam. Ergo non est peccatum accipere…») — https://www.corpusthomisticum.org/sth3061.html
+- Santo Tomás, II-II q. 62 a. 3 arg. 2: Lc 19,? («…g. 2 Praeterea, ea quae scripta sunt, ad nostram doctrinam scripta sunt, ut dicitur ad Rom. XV. Sed Luc. XIX Zachaeus dicit ad dominum, si quem defraudavi, reddo quadruplum. Ergo homo debet restituere multipl…») — https://www.corpusthomisticum.org/sth3061.html
+- Santo Tomás, II-II q. 133 a. 1 co.: Lc 19,? («…peratus ex ea, propter quendam pusillanimitatis timorem, punitur a domino, ut habetur Matth. XXV et Luc. XIX.…») — https://www.corpusthomisticum.org/sth3123.html

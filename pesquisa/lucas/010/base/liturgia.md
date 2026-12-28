@@ -1,0 +1,23 @@
+# Liturgia: onde Lc 10 é lido
+- Autor: Liturgia da Igreja
+- Obra: Lecionário da Missa (1981) e Ofício das Leituras
+- Passagem: Lc 10: 11 indicação(ões)
+- Edição: tabelas de Felix Just, S.J.
+- Fonte: https://catholic-resources.org/Lectionary/ (tabelas em cache)
+- Cobre: indicações de uso (domingos e férias; o texto é o do próprio Evangelho)
+- Oriental: não
+- Língua: en
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/lc-mod-igreja.py
+- Uso: só base litúrgica
+
+- Lecionário (Index-Sundays.htm): 102-C | 14th Sunday in Ordinary Time: Luke 10:1-12, 17-20 or 10:1-9
+- Lecionário (Index-Sundays.htm): 105-C | 15th Sunday in Ordinary Time: Luke 10:25-37
+- Lecionário (Index-Sundays.htm): 108-C | 16th Sunday in Ordinary Time: Luke 10:38-42
+- Lecionário (Index-Weekdays.htm): Oct 18: St. Luke, Evangelist | 1+2 | 661: Luke 10:1-9
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 26, Thurs | 1+2 | 458: Luke 10:1-12
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 26, Fri | 1+2 | 459: Luke 10:13-16
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 26, Sat | 1+2 | 460: Luke 10:17-24
+- Lecionário (Index-Weekdays.htm): Advent, Week 1, Tues | 1+2 | 176: Luke 10:21-24
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 27, Mon | 1+2 | 461: Luke 10:25-37
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 27, Tues | 1+2 | 462: Luke 10:38-42
+- Lecionário (Index-Weekdays.htm): July 29: St. Martha (Proper Gospel only; option 2) | 1+2 | 607: Luke 10:38-42

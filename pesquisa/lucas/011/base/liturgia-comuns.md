@@ -1,0 +1,23 @@
+# Liturgia: Lucas 11 nos comuns, santos, defuntos e rituais
+- Autor: Liturgia da Igreja
+- Obra: Lecionário (comuns, defuntos, santoral, rituais, votivas)
+- Passagem: Lc 11; 11 indicação(ões)
+- Edição: tabelas de Felix Just, S.J.
+- Fonte: https://catholic-resources.org/Lectionary/ (tabelas 2002USL)
+- Cobre: indicações de uso
+- Oriental: não
+- Língua: en
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/lc-mod-igreja.py
+- Uso: só base litúrgica
+
+- **1998USL-Solemnities**: 621 | Aug. [14]/15: The Assumption of the Blessed Virgin Mary: Vigil | S | 1 Chr 15:3-4, 15-16; 16:1-2 | Ps 132:6-7, 9-10, 13-14 | 1 Cor 15:54b-57 ( diff ) | Luke 11:27-28 | x
+- **2002USL-Masses-Commons**: 707-712: Common of the Blessed Virgin Mary | 707: Reading I from the OT 1) Gen 3:9-15, 20 2) Gen 12:1-7 3) 2 Sam 7:1-5, 8b-11, 16 4) 1 Chron 15:3-4, 15-16; 16:1-2 5) Prov 8:22-31 6) Sir 24:1, 3-4, 8-12, 19-21 7) Isa 7:10-14; 8:10c 8) Isa 9:1-6 9) Isa
+- **2002USL-Masses-Rituals**: 790-795: V. For the Pastoral Care of the Sick and the Dying: 1. Anointing of the Sick | 790: 1) 1 Kgs 19:1-8 2) Job 3:1-3 3) Job 7:1-4, 6-11 4) Job 7:12-21 5) Job 19:23-27a 6) Wis 9:9-11, 13-18 7) Isa 35:1-10 8) Isa 52:13—53:12 9) Isa 61:1-3a | 791: 
+- **2002USL-Masses-Rituals**: 811-815: VIII. For the Consecration of Virgins and Religious Profession | 811: 1) Gen 12:1-4a 2) 1 Sam 3:1-10 3) 1 Kgs 19:4-9a, 11-15a 4) 1 Kgs 19:16b, 19-21 5) Cant 2:8-14 6) Cant 8:6-7 7) Isa 44:1-5 8) Isa 61:9-11 9) Jer 31:31-37 10) Hos 2:16, 21-2
+- **2002USL-Masses-Votives**: *III. Our Lady, Queen of Apostles | Acts 1:12-14 | Luke 1:46-47, 48-49, 50-51, 52-53, 54-55 | x | Luke 11:28 | 1) Matt 12:46-50 2) John 19:25-27
+- **2002USL-Sanctoral**: 563A | May 13 | Our Lady of Fatima | . | Common of the Blessed Virgin Mary | Isa 61:9-11 (#707.9) | Ps 45:11-12, 14-15, 16-17 (#709.3) | x | (non-biblical, #711.5) | Luke 11:27-28
+- **2002USL-Sanctoral**: 601 | July 16 | Our Lady of Mount Carmel | . | Common of the Blessed Virgin Mary | Zech 2:14-17 (#707.11) | Luke 1:46-47, 48-49, 50-51, 52-53, 54-55 (#709.5) | x | Luke 11:28 (#711.4) | Matt 12:46-50 (#712.3)
+- **2002USL-Sanctoral**: 613 | Aug. 5 | The Dedication of the Basilica of St. Mary Major in Rome | . | Common of the Blessed Virgin Mary | Rev 21:1-5a (#708.3) | Jdt 13:18, 19 (#709.2) | x | Luke 11:28 (#711.4) | Luke 11:27-28 (#712.10)
+- **2002USL-Sanctoral**: 621 | Aug. 15 | The Assumption of the Blessed Virgin Mary, Vigil | Solemnity | PROPER | 1 Chr 15:3-4, 15-16; 16:1-2 | Ps 132:6-7, 9-10, 13-14 | 1 Cor 15:54b-57 | Luke 11:28 | Luke 11:27-28
+- **2002USL-Sanctoral**: 680 | Nov. 21 | The Presentation of the Blessed Virgin Mary | Mem. | Common of the Blessed Virgin Mary | Zech 2:14-17 (#707.11) | Luke 1:46-47, 48-49, 50-51, 52-53, 54-55 (#709.5) | x | Luke 11:28 (#711.4) | Matt 12:46-50 (#712.3)
+- **2002USL-Sanctoral**: 689B | Dec. 10 | Our Lady of Loreto | . | Common of the Blessed Virgin Mary | Isa 7:10-14; 8:10c (#707.7) | Luke 1:46-47, 48-49, 50-51, 52-53, 54-55 (#709.5) | x | Luke 11:28 (#711.4) | Luke 1:26-38 (#712.4)

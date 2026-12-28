@@ -1,0 +1,39 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Epistolae, col. 1055 (cc 7300): «Luc. XIV, 26» (v. 26)
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1052 (cc 21385): «Luc. XIV, 11» (v. 11)
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0898 (cc 7329): «Luc. XIV, 11» (v. 11)
+- Santo Agostinho (354–430): mais 11 lugar(es) que citam ou tratam Lc 14, fora do teto.
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1045A (cc 6956): «Luc. XIV, 11» (v. 11)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1079D (cc 6956): «Luc. XIV, 23» (v. 23)
+- Ambrosius Mediolanensis, De officiis ministrorum, col. 0136C (cc 6974): «Luc. XIV, 12» (v. 12)
+- Santo Ambrósio (c. 340–397): mais 6 lugar(es) que citam ou tratam Lc 14, fora do teto.
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 130 (cc 14951): «Luc. 14, 18» (v. 18)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0295C (cc 7170): «Luc. XIV, 11 (nota de Migne)» (v. 11)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0155A (cc 21347): «Luc. XIV, 11» (v. 11)
+- São Jerônimo (c. 347–420), fora do comentário: mais 13 lugar(es) que citam ou tratam Lc 14, fora do teto.
+- Gregorius I, Moralia, col. 0790B (cc 21427): «Luc. XIV, 26 (nota de Migne)» (v. 26)
+- Gregorius I, Epistolae, col. 1054B (cc 8064): «Luc. XIV, 11» (v. 11)
+- Gregorius I, Expositio in psalmos poenitentiales, col. 0605D (cc 8104): «Luc. XIV, 11 (nota de Migne)» (v. 11)
+- São Gregório Magno (c. 540–604): mais 11 lugar(es) que citam ou tratam Lc 14, fora do teto.
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0600C (cc 21450): «Luc. XIV, 27» (v. 27)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0600A (cc 21450): «Luc. XIV, 26» (v. 26)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0815C (cc 21450): «Luc. XIV, 26» (v. 26)
+- Leo I, Epistolae, col. 0709A (cc 7630): «Luc. XIV, 11» (v. 11)
+- Leo I, Sermones, col. 0289A (cc 7631): «Luc. XIV, 11» (v. 11)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0739B (cc 21445): «Luc. XIV, 33 (nota de Migne)» (v. 33)
+- Cyprianus Carthaginensis, De oratione dominica, col. 0532B (cc 125): «Luc. XIV, 33» (v. 33)
+- Cyprianus Carthaginensis, Epistola de exhortatione martyrii, col. 0641B (cc 129): «Luc. XIV, 33» (v. 33)
+- São Cipriano de Cartago (m. 258): mais 2 lugar(es) que citam ou tratam Lc 14, fora do teto.
+- Tertullianus, De resurrectione carnis, col. 0842A (cc 75): «Luc. XIV»
+- Tertullianus, Scorpiace adversus Gnosticos, col. 0144C (cc 77): «Luc. XIV»
+- Tertullianus, Adversus Marcionem, col. 0360B (cc 63): «Lucae XIV» (v. 12)
+- Tertuliano (c. 160–c. 225): mais 1 lugar(es) que citam ou tratam Lc 14, fora do teto.
+- Bernardus Claraevallensis, In Epiphania Domini, col. 0151C (cc 11219): «Luc. XIV, 33» (v. 33)
+- Bernardus Claraevallensis, In vigilia S. Andreae apostoli, col. 0504A (cc 11250): «Luc. XIV, 27 (nota de Migne)» (v. 27)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0961C (cc 11258): «Luc. XIV, 11 (nota de Migne)» (v. 11)
+- São Bernardo de Claraval (1090–1153): mais 7 lugar(es) que citam ou tratam Lc 14, fora do teto.
+- Joannes Cassianus, Collationes, col. 1182A (cc 7530): «Luc. XIV» (v. 26)
+- Joannes Cassianus, Collationes, col. 0561B (cc 7530): «Lucae XIV» (v. 26)
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0875C (cc 21404): «Luc. XIV, 26» (v. 26)
+- Outros Padres latinos (vários): mais 12 lugar(es) que citam ou tratam Lc 14, fora do teto.

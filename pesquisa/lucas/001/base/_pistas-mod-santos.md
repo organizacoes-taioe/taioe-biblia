@@ -1,0 +1,24 @@
+# Pistas (mod-santos)
+
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 8: «Lucae, i, 50» — https://archive.org/details/oeuvresdesaintfr08fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 14: «Luc, 1,39» — https://archive.org/details/oeuvresdesaintfr14fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 7: «Luc, i» — https://archive.org/details/oeuvresdesaintfr07fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 7: «Lucae, i, 38» — https://archive.org/details/oeuvresdesaintfr07fran
+- São Francisco de Sales (1567–1622): mais 61 trecho(s) sobre Lc 1 fora do teto.
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 13: «Luc. i. 44» — https://archive.org/details/obrascue13luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 13: «Lucas (i» — https://archive.org/details/obrascue13luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 13: «Luc. I» — https://archive.org/details/obrascue13luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 6: «Lucas (i» — https://archive.org/details/obrascue06luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado): mais 16 trecho(s) sobre Lc 1 fora do teto.
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 2: «Luc, I, 34» — https://archive.org/details/uvresoratoiresd02boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 3: «Luc. I» — https://archive.org/details/uvresoratoiresd03boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 1: «Luc, I, 49» — https://archive.org/details/uvresoratoiresd01boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 2: «Luc. i» — https://archive.org/details/uvresoratoiresd02boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo): mais 39 trecho(s) sobre Lc 1 fora do teto.
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Luc I» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Luc. I, 33» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Luc i» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Luc. (1» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621): mais 5 trecho(s) sobre Lc 1 fora do teto.
+- São John Henry Newman (1801–1890), sub13: «Luke i. 15» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), sub17: «Luke i. 51» — https://www.newmanreader.org/works/

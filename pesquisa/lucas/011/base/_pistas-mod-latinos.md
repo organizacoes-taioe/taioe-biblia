@@ -1,0 +1,39 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Fragmenta sermonum, col. 1733 (cc 7341): «Luc. cap. XI, 10» (v. 10)
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0556 (cc 7329): «Luc. XI, 26» (v. 26)
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0679 (cc 7329): «Luc. XI, 8 (nota de Migne)» (v. 8)
+- Santo Agostinho (354–430): mais 12 lugar(es) que citam ou tratam Lc 11, fora do teto.
+- Ambrosius Mediolanensis, De benedictionibus patriarcharum, col. 0689B (cc 6952): «Luc. XI, 27» (v. 27)
+- Ambrosius Mediolanensis, De fide, col. 0697A (cc 21369): «Luc. XI, 29» (v. 29)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1136A (cc 6956): «Luc. XI, 9» (v. 9)
+- Santo Ambrósio (c. 340–397): mais 6 lugar(es) que citam ou tratam Lc 11, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0269B (cc 7170): «Luc. XI, 23» (v. 23)
+- Hieronymus Stridonensis, Epistolae, col. 0781 (cc 7132): «Luc. 11. 15» (v. 15)
+- Hieronymus Stridonensis, Commentarius in Ecclesiasten, col. 1107D (cc 7151): «Luc. XI» (v. 17)
+- São Jerônimo (c. 347–420), fora do comentário: mais 13 lugar(es) que citam ou tratam Lc 11, fora do teto.
+- Gregorius I, Commentarii in librum I Regum, col. 0046D (cc 21352): «Luc. XI, 13» (v. 13)
+- Gregorius I, Epistolae, col. 1186A (cc 8064): «Luc. XI, 41» (v. 41)
+- Gregorius I, Homiliae in Ezechielem, col. 0894A (cc 21412): «Luc. XI, 20» (v. 20)
+- São Gregório Magno (c. 540–604): mais 10 lugar(es) que citam ou tratam Lc 11, fora do teto.
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0310C (cc 21450): «Luc. XI, 22 (nota de Migne)» (v. 22)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0601B (cc 21450): «Luc. XI, 13» (v. 13)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0818A (cc 21450): «Luc. XI, 15 (nota de Migne)» (v. 15)
+- Leo I, Sermones, col. 0185B (cc 7631): «Luc. XI, 41» (v. 41)
+- Leo I, Sermones, col. 0440A (cc 7631): «Luc. XI, 41» (v. 41)
+- Cyprianus Carthaginensis, Epistolae de baptismate haereticorum, col. 1167B (cc 96): «Luc. XI, 23 (nota de Migne)» (v. 23)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0730C (cc 21445): «Luc. XI (nota de Migne)» (v. 39)
+- Cyprianus Carthaginensis, Epistolae de baptismate haereticorum, col. 1137B (cc 96): «Luc. XI, 23» (v. 23)
+- São Cipriano de Cartago (m. 258): mais 2 lugar(es) que citam ou tratam Lc 11, fora do teto.
+- Tertullianus, Adversus Marcionem, col. 0335A (cc 63): «Luc. XI, 27» (v. 27)
+- Tertullianus, Adversus Marcionem, col. 0425A (cc 63): «Luc. XI» (v. 1)
+- Tertullianus, De oratione, col. 1149C (cc 47): «Luc., XI» (v. 1)
+- Tertuliano (c. 160–c. 225): mais 4 lugar(es) que citam ou tratam Lc 11, fora do teto.
+- Bernardus Claraevallensis, In festo omnium sanctorum, col. 0453D (cc 11236): «Luc. XI, 9» (v. 9)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0707C (cc 11257): «Luc. XI, 13 (nota de Migne)» (v. 13)
+- Bernardus Claraevallensis, Epistolae, col. 0405B (cc 21392): «Luc. XI, 34» (v. 34)
+- São Bernardo de Claraval (1090–1153): mais 13 lugar(es) que citam ou tratam Lc 11, fora do teto.
+- Joannes Cassianus, Collationes, col. 0811A (cc 7530): «Lucae XI» (v. 10)
+- Maximus Taurinensis, Expositiones de capitulis evangeliorum, col. 0814A (cc 7651): «Luc. XI, 27» (v. 27)
+- Maximus Taurinensis, Expositiones de capitulis evangeliorum, col. 0814D (cc 7651): «Luc. XI» (v. 29)
+- Outros Padres latinos (vários): mais 29 lugar(es) que citam ou tratam Lc 11, fora do teto.

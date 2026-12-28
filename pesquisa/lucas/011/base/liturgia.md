@@ -1,0 +1,25 @@
+# Liturgia: onde Lc 11 é lido
+- Autor: Liturgia da Igreja
+- Obra: Lecionário da Missa (1981) e Ofício das Leituras
+- Passagem: Lc 11: 13 indicação(ões)
+- Edição: tabelas de Felix Just, S.J.
+- Fonte: https://catholic-resources.org/Lectionary/ (tabelas em cache)
+- Cobre: indicações de uso (domingos e férias; o texto é o do próprio Evangelho)
+- Oriental: não
+- Língua: en
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/lc-mod-igreja.py
+- Uso: só base litúrgica
+
+- Lecionário (Index-Sundays.htm): 111-C | 17th Sunday in Ordinary Time: Luke 11:1-13
+- Lecionário (Index-Sundays.htm): 621 | Aug 15: Assumption of the BVMary, Vigil: Luke 11:27-28
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 27, Wed | 1+2 | 463: Luke 11:1-4
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 27, Thurs | 1+2 | 464: Luke 11:5-13
+- Lecionário (Index-Weekdays.htm): Lent, Week 3, Thurs | 1+2 | 240: Luke 11:14-23
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 27, Fri | 1+2 | 465: Luke 11:15-26
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 27, Sat | 1+2 | 466: Luke 11:27-28
+- Lecionário (Index-Weekdays.htm): Aug 15: Solemnity: Assumption of the BVMary, Vigil | 1+2 | 621: Luke 11:27-28
+- Lecionário (Index-Weekdays.htm): Lent, Week 1, Wed | 1+2 | 226: Luke 11:29-32
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 28, Mon | 1+2 | 467: Luke 11:29-32
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 28, Tues | 1+2 | 468: Luke 11:37-41
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 28, Wed | 1+2 | 469: Luke 11:42-46
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 28, Thurs | 1+2 | 470: Luke 11:47-54
