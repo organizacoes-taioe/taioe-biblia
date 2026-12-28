@@ -1,0 +1,36 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Epistolae, col. 0915 (cc 7300): frase «abominationem desolationis» (v. 27)
+- Augustinus Hipponensis, Epistolae, col. 0916 (cc 7300): frase «abominationem desolationis» (v. 27)
+- Augustinus Hipponensis, Epistolae, col. 0916 (cc 7300): frase «abominationem desolationis» (v. 27)
+- Augustinus Hipponensis, De peccatorum meritis et remissione, col. 0159 (cc 7479): texto do livro: «orarem et confiterer peccata mea» (v. 20)
+- Augustinus Hipponensis, Epistulae 185-270 [CSEL], col. 241 (cc 14954): citação «Dan. 9. 24» (v. 24)
+- Augustinus Hipponensis, Epistolae, col. 0425 (cc 7300): citação «Dan. IX, 3» (v. 3)
+- Santo Agostinho (354–430): mais 9 lugar(es) que citam ou tratam Dn 9, fora do teto.
+- Ambrosius Mediolanensis, De excidio urbis Hierosolymitanae, col. 2177A (cc 6964): frase «abominatio desolationis» (v. 27)
+- Ambrosius Mediolanensis, De Elia et jejunio, col. 0704B (cc 21358): frase «vir desideriorum» (v. 23)
+- Hieronymus Stridonensis, Dialogus contra Pelagianos, col. 0568B (cc 7158): citação «Dan. IX, 20» (nota de Migne) (v. 20)
+- Hieronymus Stridonensis, Evangelium secundum Matthaeum, col. 0560D (cc 7248): frase «abominationem desolationis» (v. 27)
+- Hieronymus Stridonensis, Epistolae, col. 1015 (cc 7132): frase «abominationem desolationis» (v. 27)
+- Hieronymus Stridonensis, Epistulae 120-154 [CSEL], col. 15 (cc 14952): frase «abominatio desolationis» (v. 27)
+- Hieronymus Stridonensis, Epistulae 120-154 [CSEL], col. 16 (cc 14952): frase «abominationem desolationis» (v. 27)
+- Hieronymus Stridonensis, Epistolae, col. 0492 (cc 7132): citação «Dan. 9» (nota de Migne) (v. 26)
+- São Jerônimo (c. 347–420), fora do comentário: mais 10 lugar(es) que citam ou tratam Dn 9, fora do teto.
+- Gregorius I, Moralia II, col. 0402A (cc 8054): citação «Dan. IX, 21» (nota de Migne) (v. 21)
+- Cyprianus Carthaginensis, De lapsis, col. 0491A (cc 121): citação «Dan. IX, 4» (v. 4)
+- Beda, De ratione temporum, col. 0535C (cc 8446): texto do livro: «in anno primo darii filii» (v. 2)
+- Beda, De ratione temporum, col. 0333A (cc 8446): frase «abominatio desolationis» (v. 27)
+- Beda, Allegorica expositio in Esdram et Nehemiam, col. 0884D (cc 8457): frase «septuaginta hebdomades» (v. 24)
+- Beda, In Evangelium S. Marci, col. 0260D (cc 8471): frase «abominationem desolationis» (v. 27)
+- Beda, In Evangelium S. Marci, col. 0261C (cc 8471): frase «abominationem desolationis» (v. 27)
+- Beda, In Evangelium S. Matthaei, col. 0101D (cc 8472): frase «abominationem desolationis» (v. 27)
+- Padres latinos e escritores antigos (vários): mais 10 lugar(es) que citam ou tratam Dn 9, fora do teto.
+- Bernardus Claraevallensis, Sermones de diversis, col. 0566C (cc 11257): frase «vir desideriorum» (v. 23)
+- Rupertus Tuitiensis, Commentaria in duodecim prophetas minores, col. 0521A (cc 10877): texto do livro: «in libris numerum annorum de» (v. 26)
+- Fulbertus Carnotensis, Tractatus contra Judaeos, col. 0310C (cc 9882): citação «Dan. IX, 24» (v. 24)
+- Rupertus Tuitiensis, Commentarius in Matthaeum, col. 1345C (cc 10879): texto do livro: «ut consummetur preuaricatio et finem» (v. 24)
+- Auctor incertus, Breviarium, col. 0417C (cc 8228): texto do livro: «iustus dominus deus noster in» (v. 14)
+- Symphosius Amalarius, De ecclesiasticis officiis, col. 1020B (cc 8847): texto do livro: «sunt super populum tuum et» (v. 24)
+- Rupertus Tuitiensis, Commentaria in duodecim prophetas minores, col. 0230D (cc 10877): texto do livro: «adhuc me loquente in oratione» (v. 21)
+- Autores latinos medievais (vários): mais 143 lugar(es) que citam ou tratam Dn 9, fora do teto.
+- Lucifer Calaritanus, De non parcendo in Deum delinquentibus, col. 0958C (cc 6931): frase «abominationem desolationis» (v. 27) — fora da comunhão; não vai ao site

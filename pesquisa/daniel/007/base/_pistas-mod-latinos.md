@@ -1,0 +1,50 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Contra adversarium legis et prophetarum, col. 0645 (cc 7439): frase «cum nubibus coeli ut filius hominis» (v. 13)
+- Augustinus Hipponensis, De altercatione Ecclesiae et Synagogae, col. 1137 (cc 7443): texto do livro: «in uisione noctis et ecce» (v. 13)
+- Augustinus Hipponensis, De Trinitate, col. 0866 (cc 7441): texto do livro: «donec throni positi sunt et» (v. 9)
+- Augustinus Hipponensis, Epistulae 185-270 [CSEL], col. 238 (cc 14954): frase «cum nubibus caeli ut filius hominis» (v. 13)
+- Augustinus Hipponensis, De civitate Dei, col. 0695 (cc 21364): citação «Dan. VII, 15» (v. 15)
+- Augustinus Hipponensis, Contra Faustum Manichaeum, col. 0278 (cc 7432): citação «Dan. VII, 13» (v. 13)
+- Santo Agostinho (354–430): mais 3 lugar(es) que citam ou tratam Dn 7, fora do teto.
+- Ambrosius Mediolanensis, Epistolarum classis I, col. 1191A (cc 21400): citação «Dan. VII, 9» (v. 9)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0067C (cc 7170): citação «Dan. VII, 9» (nota de Migne) (v. 9)
+- Hieronymus Stridonensis, Commentaria in Malachiam, col. 1573D (cc 7178): citação «Dan. VII, 10» (v. 10)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0370C (cc 7170): citação «Dan. VII, 10» (v. 10)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0580C (cc 7170): citação «Dan. VII»
+- Hieronymus Stridonensis, Commentaria in Zachariam, col. 1447D (cc 7181): citação «Dan. VII, 10» (v. 10)
+- Hieronymus Stridonensis, Commentarius in Ecclesiasten, col. 1098B (cc 7151): citação «Dan. VII» (nota de Migne) (v. 9)
+- São Jerônimo (c. 347–420), fora do comentário: mais 4 lugar(es) que citam ou tratam Dn 7, fora do teto.
+- Gregorius I, Moralia II, col. 0652B (cc 8054): texto do livro: «considerabam cornua et ecce cornu» (v. 8)
+- Gregorius I, Moralia II, col. 0020C (cc 8054): citação «Daniel., VII, 10» (nota de Migne) (v. 10)
+- Gregorius I, Homiliae in Ezechielem, col. 0825A (cc 21412): citação «Dan. VII, 9» (v. 9)
+- Gregorius I, Homiliae in Evangelia, col. 1254C (cc 8053): citação «Dan. VII, 10» (v. 10)
+- Cyprianus Carthaginensis, Testimonia ad Quirinum [CSEL], col. 92 (cc 15040): citação «Dan. 7,13» (v. 13)
+- Tertullianus, Adversus Judaeos, col. 0639B (cc 62): texto do livro: «eterna que non auferetur et» (v. 13)
+- Tertullianus, Adversus Marcionem, col. 0457C (cc 63): citação «Dan. VII, 3» (v. 3)
+- Tertullianus, Adversus Marcionem, col. 0330A (cc 63): citação «Dan, VII, 13» (v. 13)
+- Tertullianus, De idololatria, col. 0688B (cc 46): citação «Dan., VII» (nota de Migne) (v. 12)
+- Tertullianus, Adversus Marcionem, col. 0379A (cc 63): citação «Dan. VII» (nota de Migne) (v. 13)
+- Tertullianus, De carne Christi, col. 0779B (cc 67): citação «Dan., VII»
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0855B (cc 21450): texto do livro: «et honor et regnum et» (v. 13)
+- Primasius Adrumetanensis, Commentaria in epistolas S. Pauli, col. 0686B (cc 7897): frase «millia millium ministrabant ei» (v. 10)
+- Beda, Explanatio Apocalypsis, col. 0170C (cc 8490): citação «Dan. VII» (v. 17)
+- Beda, Explanatio Apocalypsis, col. 0159D (cc 8490): citação «Dan. VII» (v. 3)
+- Beda, Explanatio Apocalypsis, col. 0183D (cc 8490): citação «Dan. VII» (v. 28)
+- Optatus Milevitanus, De schismate Donatistarum, col. 1017B (cc 6892): citação «Daniel. VII» (nota de Migne) (v. 3)
+- Padres latinos e escritores antigos (vários): mais 5 lugar(es) que citam ou tratam Dn 7, fora do teto.
+- Bernardus Claraevallensis, In octava Paschae, col. 0297A (cc 11245): citação «Dan. VII, 10» (nota de Migne) (v. 10)
+- Bernardus Claraevallensis, In festo S. Michaelis, col. 0448C (cc 21414): citação «Dan. VII, 10» (nota de Migne) (v. 10)
+- Bernardus Claraevallensis, De gradibus humilitatis et superbiae, col. 0959C (cc 11197): citação «Dan VII, 10» (v. 10)
+- Bernardus Claraevallensis, In natali S. Benedicti, col. 0381C (cc 11237): citação «Dan. VII, 10» (v. 10)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0609B (cc 11257): citação «Dan. VII, 10» (v. 10)
+- Marulus Spalatensis, Marcus, De institutione bene vivendi per exempla sanctorum, col. None (cc 13242): frase «antiquus dierum sedit» (v. 9)
+- Rupertus Tuitiensis, Commentaria in Apocalypsim, col. 0915D (cc 10882): frase «cum nubibus coeli quasi filius hominis» (v. 13)
+- Rupertus Tuitiensis, Commentaria in Apocalypsim, col. 1070A (cc 10882): frase «antiquus dierum sedit» (v. 9)
+- Petrus Damianus, Antilogus contra Judaeos ad Honestum, col. 0054D (cc 10061): citação «Dan. VII» (v. 14)
+- Rupertus Tuitiensis, Commentarius in Matthaeum, col. 1351A (cc 10879): citação «Dan. VII» (nota de Migne) (v. 7)
+- Hugo de S. Victore, Eruditio didascalica, col. 0806A (cc 11087): texto do livro: «aspiciebam in uisione noctis et» (v. 13)
+- Autores latinos medievais (vários): mais 143 lugar(es) que citam ou tratam Dn 7, fora do teto.
+- Lucifer Calaritanus, De non parcendo in Deum delinquentibus, col. 0999C (cc 6931): citação «Dan. VII, 1» (v. 1) — fora da comunhão; não vai ao site
+- Lucifer Calaritanus, De non parcendo in Deum delinquentibus, col. 1001A (cc 6931): citação «Dan. VII, 25» (v. 25) — fora da comunhão; não vai ao site
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0383D (cc 7736): citação «Dan. VII, 9» (v. 9) — fora da comunhão; não vai ao site

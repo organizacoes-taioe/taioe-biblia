@@ -1,0 +1,21 @@
+# Pistas (mod-papas)
+
+- Audiência Geral de 7 de janeiro de 2009: São Paulo (17). O culto espiritual (Dn 3, 38), só cita — http://www.vatican.va/content/benedict-xvi/pt/audiences/2009/documents/hf_ben-xvi_aud_20090107.html
+- Salvifici Doloris (11 de fevereiro de 1984) (Dan. 3, 31-40 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- Salvifici Doloris (11 de fevereiro de 1984) (Dan. 3, 27 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- Gaudium et spes (Dan. 3, 57-90 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Dan. 3, 57-90 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Dan. 3, 57-90 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Dan. 3, 57-90 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Dan. 3, 57-90 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Dan. 3, 57-90 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Dan. 3, 57-90 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Dan. 3, 57-90 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Dan. 3, 57-90 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Dan. 3, 57-90 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Dn 3,57-90 [nota]), só cita — cache/2corintios/modernos5/vat/gs.html
+- Gaudium et spes (Dan. 3, 57-90 [nota]), só cita — cache/2corintios/modernos5/vat/gsla.html
+- Haerent animo (die 4 Augusti anno 1908) (Dn 3, 39), só cita — http://www.vatican.va/content/pius-x/la/apost_exhortations/documents/hf_p-x_exh_19080804_haerent-animo.html
+- Salvifici Doloris (11 febbraio 1984) (Dan. 3, 31-40 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- Salvifici Doloris (11 febbraio 1984) (Dan. 3, 27 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- Udienza Generale del 17 novembre 2021: Catechesi su San Giuseppe - 1. San Giuseppe e l’ambiente in cui è vissuto (Dn 3,28), só cita — https://www.vatican.va/content/francesco/it/audiences/2021/documents/papa-francesco_20211117_udienza-generale.html

@@ -1,0 +1,23 @@
+# Pistas (mod-latinos)
+
+- Hieronymus Stridonensis, Adversus Jovinianum, col. 0244D (cc 7149): citação «Ezech. VIII, 1» (v. 1)
+- Hieronymus Stridonensis, Commentaria in Jeremiam, col. 0701A (cc 7171): citação «Ezech. VIII» (nota de Migne) (v. 3)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0552A (cc 7170): citação «Ezech. VIII»
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0043C (cc 7170): citação «Ezech. VIII, 16» (v. 16)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 330 (cc 14951): citação «Ezech. 8, 3» (v. 3)
+- Hieronymus Stridonensis, Commentaria in Sophoniam, col. 1342D (cc 7180): citação «Ezech. VIII» (v. 16)
+- São Jerônimo (c. 347–420), fora do comentário: mais 2 lugar(es) que citam ou tratam Ez 8, fora do teto.
+- Gregorius I, Regula pastoralis, col. 0045A (cc 21435): citação «Ezech. VIII, 8» (v. 8)
+- Gregorius I, Moralia II, col. 0352C (cc 8054): citação «Ezech. VIII, 8» (nota de Migne) (v. 8)
+- Gregorius I, Moralia II, col. 0583D (cc 8054): texto do livro: «apprehendit me in cincinno capitis» (v. 3)
+- Gregorius I, Regula pastoralis, col. 0045C (cc 21435): citação «Ezech. VIII, 10» (v. 10)
+- Tertullianus, Adversus Judaeos, col. 0630C (cc 62): citação «Ezech., VIII, 12» (v. 12)
+- Bernardus Claraevallensis, In assumptione B. V. Mariae, col. 0426B (cc 11225): citação «Ezech. VIII, 8» (v. 8)
+- Bernardus Claraevallensis, De conversione, col. 0854A (cc 11194): citação «Ezech. VIII, 8» (v. 8)
+- Petrus Damianus, Contra philargyriam et cupiditatem munerum, col. 0539D (cc 10072): citação «Ezech. VIII» (v. 10)
+- Thomas Cisterciensis, Commentaria in Cantica canticorum, col. 0787B (cc 11703): texto do livro: «apprehendit me in cincinno capitis» (v. 3)
+- Petrus Comestor, Historia scholastica, col. 1443B (cc 11575): citação «Ezech. VIII» (nota de Migne) (v. 3)
+- Petrus Blesensis, Epistolae, col. 0075C (cc 11717): frase «fode parietem» (v. 8)
+- Hincmarus Rhemensis, De divortio Lotharii et Tetbergae, col. 0717A (cc 9231): citação «Ezech. VIII» (v. 7)
+- Garnerius Lingonensis, Sermones, col. 0592C (cc 11690): citação «Ezech. VIII» (v. 16)
+- Autores latinos medievais (vários): mais 29 lugar(es) que citam ou tratam Ez 8, fora do teto.

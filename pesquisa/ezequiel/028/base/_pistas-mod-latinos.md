@@ -1,0 +1,31 @@
+# Pistas (mod-latinos)
+
+- Ambrosius Mediolanensis, De paradiso, col. 0278A (cc 21375): citação «Ezech. XXVIII, 13» (v. 13)
+- Ambrosius Mediolanensis, De officiis ministrorum, col. 0118A (cc 6974): citação «Ezech. XXVIII, 3» (v. 3)
+- Ambrosius Mediolanensis, De Elia et jejunio, col. 0723B (cc 21358): citação «Ezech. XXVIII» (v. 18)
+- Ambrosius Mediolanensis, De paradiso, col. 0305A (cc 21375): citação «Ezech. XXVIII, 18» (v. 18)
+- Hieronymus Stridonensis, Epistolae, col. 0617 (cc 7132): citação «Ezech. 28» (v. 17)
+- Hieronymus Stridonensis, Commentaria in Epistolam ad Ephesios, col. 0456D (cc 7186): citação «Ezec. XXVIII, 12» (v. 12)
+- Hieronymus Stridonensis, Epistolae, col. 0388 (cc 7132): citação «Ezech. 28. 12» (v. 12)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0019C (cc 7170): citação «Ezech. XXVIII, 3» (v. 3)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 128 (cc 14951): frase «in deliciis paradisi dei» (v. 13)
+- Hieronymus Stridonensis, Apologia adversus libros Rufini, col. 0430A (cc 7150): citação «Ezech. XXVIII»
+- São Jerônimo (c. 347–420), fora do comentário: mais 3 lugar(es) que citam ou tratam Ez 28, fora do teto.
+- Gregorius I, Moralia II, col. 0666A (cc 8054): frase «tu cherub extentus» (v. 14)
+- Gregorius I, Homiliae in Evangelia, col. 1250B (cc 8053): citação «Ezech. XXVIII, 12» (v. 12)
+- Tertullianus, Adversus Marcionem, col. 0296B (cc 63): citação «Ezech., XXVIII, 12» (v. 12)
+- Beda, Explanatio Apocalypsis, col. 0160A (cc 8490): citação «Ezech XXVIII» (v. 18)
+- Isidorus Hispalensis, Sententiae, col. 0554B (cc 8218): frase «tu signaculum similitudinis» (v. 12)
+- Isidorus Hispalensis, Sententiae, col. 0556A (cc 8218): texto do livro: «lapis pretiosus operimentum tuum sardius» (v. 13)
+- Optatus Milevitanus, De schismate Donatistarum, col. 1001A (cc 6892): citação «Ezech. XXVIII, 2» (v. 2)
+- Optatus Milevitanus, De schismate Donatistarum, col. 1005B (cc 6892): citação «Ezech. XXVIII, 3» (v. 3)
+- Isidorus Hispalensis, De ordine creaturarum, col. 0926A (cc 8208): frase «in deliciis paradisi dei» (v. 13)
+- Padres latinos e escritores antigos (vários): mais 6 lugar(es) que citam ou tratam Ez 28, fora do teto.
+- Bernardus Claraevallensis, De gradibus humilitatis et superbiae, col. 0959B (cc 11197): citação «Ezech. XXVIII, 12» (v. 12)
+- Franco Affligemensis, De gratia Dei, col. 0719 (cc 10847): frase «tu signaculum similitudinis» (v. 12)
+- Rupertus Tuitiensis, De victoria Verbi Dei, col. 1243 (cc 10885): citação «Ezech. XXVIII» (v. 12)
+- Auctor incertus, De promissionibus et praedictionibus Dei, col. 0837C (cc 7567): frase «tu signaculum similitudinis» (v. 12)
+- Auctor incertus, De promissionibus et praedictionibus Dei, col. 0846B (cc 7567): citação «Ezech. XXVIII, 2» (nota de Migne) (v. 2)
+- Rupertus Tuitiensis, De victoria Verbi Dei, col. 1230D (cc 10885): citação «Ezech., XXVIII» (v. 13)
+- Innocentius III, De contemptu mundi, col. 0729A (cc 11822): frase «tu signaculum similitudinis» (v. 12)
+- Autores latinos medievais (vários): mais 92 lugar(es) que citam ou tratam Ez 28, fora do teto.

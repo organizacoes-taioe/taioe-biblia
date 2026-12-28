@@ -1,0 +1,17 @@
+# Pistas (mod-latinos)
+
+- Hieronymus Stridonensis, Commentaria in Zachariam, col. 1517B (cc 7181): citação «Ezech. XLVII» (v. 12)
+- Hieronymus Stridonensis, Commentaria in Joelem, col. 0986D (cc 7177): citação «Ezech. XLVII» (nota de Migne) (v. 3)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 689 (cc 14951): citação «Ezech. 47, 1» (v. 1)
+- Hieronymus Stridonensis, Epistulae 120-154 [CSEL], col. 166 (cc 14952): citação «Ezech. 47, 12» (v. 12)
+- Gregorius I, Moralia II, col. 0243C (cc 8054): texto do livro: «mille et transduxit me per» (v. 5)
+- Gregorius I, Moralia II, col. 0243D (cc 8054): citação «Ezech. XLVII, 3» (nota de Migne) (v. 3)
+- Beda, Quaestiones in libros Regum, col. 0725D (cc 8467): citação «Ezech. XLVII» (v. 18)
+- Bernardus Claraevallensis, In ascensione Domini, col. 0305C (cc 11224): citação «Ezech. XLVII, 5» (v. 5)
+- Rabanus Maurus, Commentaria in libros Regum, col. 0187C (cc 8905): citação «Ezech. XLVII» (nota de Migne) (v. 20)
+- Rabanus Maurus, Commentaria in libros Regum, col. 0187B (cc 8905): citação «Ezech. XLVII» (nota de Migne) (v. 19)
+- Rupertus Tuitiensis, Commentaria in Apocalypsim, col. 0841A (cc 10882): texto do livro: «iste que egrediuntur ad tumulos» (v. 9)
+- Hildebertus Cenomanensis, Sermones, col. 0693D (cc 10940): citação «Ezech. XLVII, 12» (nota de Migne) (v. 12)
+- Angelomus Luxovensis, Enarrationes in libros Regum, col. 0458D (cc 9034): texto do livro: «plaga autem australis meridiana a» (v. 19)
+- Hildebertus Cenomanensis, Sermones, col. 0693C (cc 10940): citação «Ezech. XLVII, 1» (v. 1)
+- Autores latinos medievais (vários): mais 14 lugar(es) que citam ou tratam Ez 47, fora do teto.
