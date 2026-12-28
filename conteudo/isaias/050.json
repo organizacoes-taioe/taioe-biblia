@@ -1,0 +1,165 @@
+{
+ "livro": "isaias",
+ "cap": 50,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {
+   "id": "1",
+   "titulo": "A culpa de Israel",
+   "de": 1
+  },
+  {
+   "id": "2",
+   "titulo": "O terceiro cântico do Servo",
+   "de": 4
+  },
+  {
+   "id": "3",
+   "titulo": "Quem anda nas trevas confie no Senhor",
+   "de": 10
+  }
+ ],
+ "texto": [
+  {
+   "s": "A culpa de Israel"
+  },
+  {
+   "v": 1,
+   "l": [
+    "Assim diz o Senhor:",
+    "Onde está a carta de repúdio da vossa mãe,",
+    "com a qual eu a teria despedido?",
+    "Ou a qual dos meus credores",
+    "eu vos vendi?",
+    "Eis que foi por causa das vossas iniquidades",
+    "que fostes vendidos,",
+    "e por causa das vossas transgressões",
+    "a vossa mãe foi despedida."
+   ]
+  },
+  {
+   "v": 2,
+   "l": [
+    "Por que, quando vim, não havia ninguém?",
+    "Por que, quando chamei, ninguém respondeu?",
+    "Acaso a minha mão ficou curta demais",
+    "para resgatar,",
+    "ou não tenho força para libertar?",
+    "Eis que com a minha ameaça seco o mar",
+    "e transformo os rios em deserto;",
+    "os seus peixes apodrecem por falta de água",
+    "e morrem de sede."
+   ],
+   "np": 1
+  },
+  {
+   "v": 3,
+   "l": [
+    "Visto os céus de escuridão",
+    "e os cubro com um pano de saco."
+   ]
+  },
+  {
+   "s": "O terceiro cântico do Servo"
+  },
+  {
+   "v": 4,
+   "l": [
+    "O Senhor Deus me deu uma língua de discípulo,",
+    "para que eu saiba sustentar com uma palavra o cansado;",
+    "todas as manhãs ele desperta,",
+    "desperta o meu ouvido,",
+    "para que eu escute como um discípulo."
+   ]
+  },
+  {
+   "v": 5,
+   "l": [
+    "O Senhor Deus abriu o meu ouvido,",
+    "e eu não resisti,",
+    "não recuei."
+   ],
+   "np": 1
+  },
+  {
+   "v": 6,
+   "l": [
+    "Ofereci as costas aos que me batiam",
+    "e as faces aos que me arrancavam a barba;",
+    "não escondi o rosto",
+    "dos insultos e das cusparadas."
+   ]
+  },
+  {
+   "v": 7,
+   "l": [
+    "O Senhor Deus me ajuda,",
+    "por isso não me sinto humilhado;",
+    "por isso tornei o meu rosto duro como pedra,",
+    "e sei que não ficarei envergonhado."
+   ],
+   "np": 1
+  },
+  {
+   "v": 8,
+   "l": [
+    "Está perto aquele que me faz justiça;",
+    "quem vai discutir comigo? Compareçamos juntos!",
+    "Quem é o meu adversário? Que se aproxime de mim!"
+   ]
+  },
+  {
+   "v": 9,
+   "l": [
+    "Eis que o Senhor Deus me ajuda:",
+    "quem me condenará?",
+    "Eis que todos eles se desgastarão como uma roupa,",
+    "a traça os comerá."
+   ]
+  },
+  {
+   "s": "Quem anda nas trevas confie no Senhor"
+  },
+  {
+   "v": 10,
+   "l": [
+    "Quem de vós teme o Senhor",
+    "e escuta a voz do seu servo?",
+    "Quem anda nas trevas",
+    "e não tem luz,",
+    "confie no nome do Senhor",
+    "e se apoie no seu Deus."
+   ]
+  },
+  {
+   "v": 11,
+   "l": [
+    "Mas vós todos, que acendeis o fogo",
+    "e vos armais de flechas incendiárias,",
+    "andai no clarão do vosso fogo",
+    "e entre as flechas que acendestes!",
+    "É da minha mão que isto vos vem:",
+    "jazereis em tormentos."
+   ],
+   "np": 1
+  }
+ ],
+ "notas": [
+  {
+   "id": "n01",
+   "v": 1,
+   "apos": "vossa mãe",
+   "texto": "A mãe é Jerusalém. O marido que se divorciava entregava à mulher uma carta; sem a carta, ela continuava a ser sua esposa.",
+   "origem": "projeto antigo, revista"
+  },
+  {
+   "id": "n02",
+   "v": 6,
+   "apos": "a barba",
+   "texto": "Arrancar a barba de um homem era uma das maiores humilhações.",
+   "origem": "nova"
+  }
+ ],
+ "comentarios": {}
+}
