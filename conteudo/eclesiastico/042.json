@@ -1,0 +1,50 @@
+{
+ "livro": "eclesiastico",
+ "cap": 42,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Do que não te deves envergonhar", "de": 1},
+  {"id": "2", "titulo": "O pai e a filha", "de": 9},
+  {"id": "3", "titulo": "A glória de Deus na criação", "de": 15}
+ ],
+ "texto": [
+  {"s": "Do que não te deves envergonhar"},
+  {"v": 1, "l": ["de repetir o que ouviste", "e de revelar os segredos.", "Assim não terás de que te envergonhar", "e encontrarás favor diante de todos os homens.", "Mas não te envergonhes das coisas seguintes,", "nem faças acepção de pessoas, a ponto de pecar:"]},
+  {"v": 2, "l": ["da lei do Altíssimo e da aliança,", "de fazer justiça, para não absolver o ímpio;"], "np": 1},
+  {"v": 3, "l": ["de prestar contas com o sócio e com o companheiro de viagem,", "da partilha da herança com outros;"]},
+  {"v": 4, "l": ["da exatidão da balança e dos pesos,", "de ganhar muito ou pouco;"]},
+  {"v": 5, "l": ["do preço combinado com os comerciantes,", "da disciplina frequente dos filhos", "e de fazer sangrar as costas do escravo mau."]},
+  {"v": 6, "l": ["Com a mulher má, é bom usar o selo;"], "np": 1},
+  {"v": 7, "l": ["onde há muitas mãos, põe tranca;", "o que entregares, conta e pesa,", "e põe por escrito tudo o que dás e recebes."]},
+  {"v": 8, "l": ["Não te envergonhes de corrigir o insensato e o tolo,", "e o velho acusado de imoralidade;", "assim serás verdadeiramente instruído", "e aprovado diante de todos os vivos."], "np": 1},
+  {"s": "O pai e a filha"},
+  {"v": 9, "l": ["A filha é para o pai uma preocupação secreta,", "e o cuidado com ela lhe tira o sono:", "na juventude, que não passe da idade de casar;", "casada, que não se torne odiada pelo marido;"]},
+  {"v": 10, "l": ["virgem, que não seja desonrada", "e fique grávida na casa do pai;", "noiva, que não seja infiel;", "ou, vivendo com o marido, que não seja estéril."]},
+  {"v": 11, "l": ["Sobre a filha atrevida mantém uma vigilância firme,", "para que não te torne objeto de zombaria para os inimigos,", "de falatório na cidade e de censura do povo,", "e não te envergonhe diante da multidão."], "np": 1},
+  {"v": 12, "l": ["Que ela não mostre a sua beleza a qualquer homem", "nem fique de conversa no meio das mulheres;"], "np": 1},
+  {"v": 13, "l": ["pois das roupas sai a traça,", "e da mulher, a maldade da mulher."]},
+  {"v": 14, "l": ["Mais vale a maldade de um homem do que a bondade de uma mulher:", "a mulher envergonha até a desonra."]},
+  {"s": "A glória de Deus na criação"},
+  {"v": 15, "l": ["Vou recordar as obras do Senhor", "e anunciar o que vi:", "pelas palavras do Senhor foram feitas as suas obras,", "e o seu decreto se realiza segundo a sua vontade."]},
+  {"v": 16, "l": ["O sol que ilumina olha para todas as coisas,", "e a obra do Senhor está cheia da sua glória."]},
+  {"v": 17, "l": ["Nem os santos do Senhor são capazes", "de narrar todas as suas maravilhas.", "O Senhor deu força aos seus exércitos", "para se manterem firmes diante da sua glória."]},
+  {"v": 18, "l": ["Ele sondou o abismo e o coração dos homens", "e penetrou nas suas astúcias."], "np": 1},
+  {"v": 19, "l": ["Pois o Senhor conhece toda a ciência", "e observa os sinais dos tempos;", "anuncia o passado e o futuro", "e revela os vestígios das coisas ocultas."]},
+  {"v": 20, "l": ["Nenhum pensamento lhe escapa,", "e nenhuma palavra se esconde dele."]},
+  {"v": 21, "l": ["Ele ordenou as grandezas da sua sabedoria;", "ele é único, antes dos séculos e para sempre;", "não aumenta"], "np": 1},
+  {"v": 22, "l": ["nem diminui,", "e não precisa do conselho de ninguém."]},
+  {"v": 23, "l": ["Como são desejáveis todas as suas obras!", "E o que delas se vê é como uma centelha!"], "np": 1},
+  {"v": 24, "l": ["Todas elas vivem e permanecem para sempre,", "e em toda necessidade todas lhe obedecem;"]},
+  {"v": 25, "l": ["todas são aos pares, uma diante da outra,", "e ele não fez nada imperfeito."], "np": 1},
+  {"v": 26, "l": ["Uma confirma o valor da outra;", "e quem se cansará de contemplar a sua glória?"]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "ouviste", "texto": "A frase vem do fim do capítulo anterior: a lista das coisas de que é preciso ter vergonha.", "origem": "nova: o capítulo começa no meio da frase"},
+  {"id": "n02", "v": 5, "apos": "mau", "texto": "Nota do tradutor: o texto reflete a escravidão do mundo antigo, que a Lei de Moisés procurava moderar (Êxodo 21,20.26-27).", "origem": "projeto antigo, revista: igual à de 33,28"},
+  {"id": "n03", "v": 6, "apos": "selo", "texto": "O selo de argila ou de cera, posto em portas e vasilhas, mostrava se alguém as tinha aberto.", "origem": "nova: costume que o leitor não conhece"},
+  {"id": "n04", "v": 14, "apos": "mulher", "texto": "Nota do tradutor: frase dura, traduzida sem abrandamento. O mesmo livro elogia a boa esposa (26,1-4.16-24).", "origem": "projeto antigo, revista: mais curta"},
+  {"id": "n05", "v": 17, "apos": "santos", "texto": "Os anjos.", "origem": "projeto antigo"}
+ ],
+ "comentarios": {}
+}
