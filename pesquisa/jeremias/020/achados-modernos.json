@@ -82,32 +82,6 @@
   "direitos": "citação curta"
  },
  {
-  "id": "newman-jr20-14-da-impaciencia-a-resignacao",
-  "autor": "São John Henry Newman",
-  "autor_id": "São John Henry Newman",
-  "datas": "1801–1890",
-  "titulo_autor": "cardeal e doutor da Igreja",
-  "obra": "Sermões paroquiais (Parochial and Plain Sermons)",
-  "passagem": "vol. 8, sermão 9",
-  "edicao": "newmanreader.org",
-  "capitulo": 20,
-  "trecho": 3,
-  "versiculos": [
-   14
-  ],
-  "lingua": "en",
-  "original": "When Pashur put him to torture he was still more agitated, and said, \"O Lord, [...] Cursed be the day [...] wherein I was born\" (here certainly is the language even of impatience) [...] However, of such changes of feelings what was the end?—resignation.",
-  "fonte_url": "https://www.newmanreader.org/works/parochial/volume8/sermon9.html",
-  "traducao_pt": "Quando Fassur o pôs na tortura, ficou ainda mais agitado, e disse: «Ó Senhor, [...] maldito o dia [...] em que nasci» (aqui certamente está a linguagem até da impaciência) [...]. Contudo, qual foi o fim dessas mudanças de sentimentos? A resignação.",
-  "temas": [
-   "impaciência",
-   "resignação"
-  ],
-  "resumo": "A linguagem impaciente de Jeremias termina em abandono à vontade de Deus.",
-  "relevancia": 2,
-  "direitos": "domínio público"
- },
- {
   "id": "tomas-jr20-7-como-deus-seduz",
   "autor": "Santo Tomás de Aquino",
   "autor_id": "Santo Tomás de Aquino",
@@ -209,6 +183,32 @@
   "direitos": "domínio público"
  },
  {
+  "id": "tomas-jr20-12-pus-em-ti-a-minha-causa",
+  "autor": "Santo Tomás de Aquino",
+  "autor_id": "Santo Tomás de Aquino",
+  "datas": "1225–1274",
+  "titulo_autor": "presbítero e doutor da Igreja",
+  "obra": "Comentário a Jeremias (In Jeremiam prophetam expositio)",
+  "passagem": "cap. 20, lição 2",
+  "edicao": "Corpus Thomisticum",
+  "capitulo": 20,
+  "trecho": 2,
+  "versiculos": [
+   12
+  ],
+  "lingua": "la",
+  "original": "Tertio ponitur petitio: ubi captat benevolentiam, commendans justitiam, probator, idest approbator vel inquisitor et discussor: scientiam, qui videt renes, quantum ad affectiones, et corda, quantum ad cogitationes. Supra 17: ego dominus scrutans cor, et probans renes, qui do unicuique juxta viam suam, et cetera. Petit vindictam: videam, quaeso, ultionem meam ex eis: assignat causam: tibi enim revelavi, non hoc ignoranti, sed totam causam meam in te ponens.",
+  "fonte_url": "https://www.corpusthomisticum.org/cph.html",
+  "traducao_pt": "Em terceiro lugar, põe-se o pedido, no qual procura a benevolência, louvando a justiça, «que provas», isto é, que aprovas ou que examinas e investigas; a ciência, «que vês os rins», quanto aos afetos, «e os corações», quanto aos pensamentos. Acima, no cap. 17: «Eu, o Senhor, que sondo o coração e provo os rins, que dou a cada um segundo o seu caminho», etc. Pede o castigo: «que eu veja, peço-te, a tua vingança sobre eles»; e indica a causa: «pois a ti revelei», não como a quem o ignorasse, mas pondo em ti toda a minha causa.",
+  "temas": [
+   "confiança em Deus",
+   "justiça"
+  ],
+  "resumo": "Jeremias não se vinga: entrega toda a sua causa a Deus, que vê os pensamentos e os afetos.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
   "id": "lapide-jr20-13-14-luta-da-natureza-e-da-graca",
   "autor": "Cornélio a Lápide",
   "autor_id": "Cornélio a Lápide",
@@ -233,6 +233,62 @@
   ],
   "resumo": "Do louvor à maldição: a alma do profeta oscila entre a graça e a natureza.",
   "relevancia": 3,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "lapide-jr20-14-18-maldicao-que-e-um-quem-dera",
+  "autor": "Cornélio a Lápide",
+  "autor_id": "Cornélio a Lápide",
+  "datas": "1567–1637",
+  "titulo_autor": "padre jesuíta, exegeta",
+  "obra": "Comentário a Jeremias (Commentaria in Ieremiam)",
+  "passagem": "sobre Jr 20,14-18",
+  "edicao": "Vivès (OCR)",
+  "capitulo": 20,
+  "trecho": 3,
+  "versiculos": [
+   14,
+   15,
+   16,
+   17,
+   18
+  ],
+  "lingua": "la",
+  "original": "Respondeo ergo cum Cajetano loco citato, ef Decima Christophoro a Castro, esse modum loquendi He- [...] breorum, ut per maledictionem tantum intelligant jnterjeetionem optantis, q. d. Utinam hoc non fuisset.",
+  "fonte_url": "https://archive.org/details/lapide_commentariainscr12lapi",
+  "traducao_pt": "Respondo, pois, com Caetano, no lugar citado, e com Cristóvão de Castro, que é um modo de falar dos hebreus: pela maldição entendem apenas a exclamação de quem deseja, como se dissessem: Quem dera isto não tivesse acontecido!",
+  "temas": [
+   "maldição do dia",
+   "modo de falar hebraico"
+  ],
+  "resumo": "A maldição é um modo hebraico de dizer «quem dera isto não tivesse acontecido».",
+  "relevancia": 3,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "newman-jr20-14-da-impaciencia-a-resignacao",
+  "autor": "São John Henry Newman",
+  "autor_id": "São John Henry Newman",
+  "datas": "1801–1890",
+  "titulo_autor": "cardeal e doutor da Igreja",
+  "obra": "Sermões paroquiais (Parochial and Plain Sermons)",
+  "passagem": "vol. 8, sermão 9",
+  "edicao": "newmanreader.org",
+  "capitulo": 20,
+  "trecho": 3,
+  "versiculos": [
+   14
+  ],
+  "lingua": "en",
+  "original": "When Pashur put him to torture he was still more agitated, and said, \"O Lord, [...] Cursed be the day [...] wherein I was born\" (here certainly is the language even of impatience) [...] However, of such changes of feelings what was the end?—resignation.",
+  "fonte_url": "https://www.newmanreader.org/works/parochial/volume8/sermon9.html",
+  "traducao_pt": "Quando Fassur o pôs na tortura, ficou ainda mais agitado, e disse: «Ó Senhor, [...] maldito o dia [...] em que nasci» (aqui certamente está a linguagem até da impaciência) [...]. Contudo, qual foi o fim dessas mudanças de sentimentos? A resignação.",
+  "temas": [
+   "impaciência",
+   "resignação"
+  ],
+  "resumo": "A linguagem impaciente de Jeremias termina em abandono à vontade de Deus.",
+  "relevancia": 2,
   "direitos": "domínio público"
  },
  {

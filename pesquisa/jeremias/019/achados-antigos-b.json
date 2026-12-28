@@ -52,32 +52,6 @@
   "direitos": "domínio público"
  },
  {
-  "id": "jeronimo-jr19-10-11-vaso-de-barro-cozido",
-  "autor": "São Jerônimo",
-  "autor_id": "São Jerônimo",
-  "datas": "c. 347–420",
-  "titulo_autor": "presbítero e doutor da Igreja",
-  "obra": "Comentário a Jeremias (Commentaria in Jeremiam)",
-  "passagem": "livro IV, sobre Jr 19,10-11",
-  "edicao": "PL 24",
-  "capitulo": 19,
-  "trecho": 2,
-  "versiculos": [
-   10,
-   11
-  ],
-  "lingua": "la",
-  "original": "Quomodo autem vas fictile, et testeum si fractum fuerit, in antiquam speciem non potest reformari",
-  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInJe",
-  "traducao_pt": "Assim como um vaso de argila, de barro cozido, depois de quebrado, não pode voltar à sua antiga forma.",
-  "temas": [
-   "o jarro quebrado"
-  ],
-  "resumo": "O vaso cozido e quebrado não volta à forma antiga.",
-  "relevancia": 1,
-  "direitos": "domínio público"
- },
- {
   "id": "jeronimo-jr19-14-15-no-atrio-as-causas",
   "autor": "São Jerônimo",
   "autor_id": "São Jerônimo",
@@ -156,8 +130,8 @@
  },
  {
   "id": "teodoreto-jr19-13-nas-proprias-casas",
-  "autor": "Teodoreto de Cirro",
-  "autor_id": "Teodoreto de Cirro",
+  "autor": "Teodoreto de Ciro",
+  "autor_id": "Teodoreto de Ciro",
   "datas": "c. 393–458",
   "titulo_autor": "bispo de Cirro",
   "obra": "Interpretação sobre Jeremias (Interpretatio in Jeremiam)",
@@ -182,8 +156,8 @@
  },
  {
   "id": "teodoreto-jr19-14-voltou-ao-atrio",
-  "autor": "Teodoreto de Cirro",
-  "autor_id": "Teodoreto de Cirro",
+  "autor": "Teodoreto de Ciro",
+  "autor_id": "Teodoreto de Ciro",
   "datas": "c. 393–458",
   "titulo_autor": "bispo de Cirro",
   "obra": "Interpretação sobre Jeremias (Interpretatio in Jeremiam)",
@@ -233,5 +207,57 @@
   "resumo": "Do vale de Ben-Enom vem o nome da geena no Evangelho.",
   "relevancia": 3,
   "direitos": "domínio público"
+ },
+ {
+  "id": "herveu-isaias-jr19-11-cacos-que-nada-levam",
+  "autor": "Hervé de Bourg-Dieu",
+  "autor_id": "Hervé de Bourg-Dieu",
+  "datas": "c. 1080–1150",
+  "titulo_autor": "monge beneditino",
+  "obra": "Comentário a Isaías (Commentaria in Isaiam)",
+  "passagem": "livro III, sobre Is 30,14, com Jr 19,11",
+  "edicao": "PL 181",
+  "capitulo": 19,
+  "trecho": 2,
+  "versiculos": [
+   11
+  ],
+  "lingua": "la",
+  "original": "Sic ergo et reliquiarum populus in Aegypto contritus est, ut amplius recuperari nequiret. Et sicut de fragmen tis contritae lagenae testula non invenitur, in qua parum ignis vel aquae portetur, ita ex illis nullus superfuit, qui ad aliquod opus bonum jam foret aptus.",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.HerBur.CoInIs3",
+  "traducao_pt": "Assim também o resto do povo foi quebrado no Egito, de modo que já não podia ser recuperado. E, como dos cacos da bilha quebrada não se acha um só com que se leve um pouco de fogo ou de água, assim dentre eles não sobrou nenhum que ainda fosse apto para alguma obra boa.",
+  "temas": [
+   "o jarro quebrado"
+  ],
+  "resumo": "O vaso quebrado não serve mais para levar nem fogo nem água.",
+  "relevancia": 1,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "origenes-hom18-jr19-11-barro-mole-e-barro-cozido",
+  "autor": "Orígenes",
+  "autor_id": "Orígenes",
+  "datas": "c. 185–254",
+  "titulo_autor": "escritor eclesiástico",
+  "obra": "Homilias sobre Jeremias (Homiliae in Jeremiam)",
+  "passagem": "homilia XVIII, 1",
+  "edicao": "GCS 6 (= PG 13)",
+  "capitulo": 19,
+  "trecho": 2,
+  "versiculos": [
+   10,
+   11
+  ],
+  "lingua": "grc",
+  "original": "ὅτε μὲν γὰρ πήλινον ἦν, εἰ κατεάχθη, κἂν ἤδη μεμορφωμένον ᾖ, ἐπεὶ πήλινον ἦν, ἐνεδέχετο πάλιν εἶναι φύραμα δεύτερον καὶ κτισθῆναι δεύτερον· ὅτε δὲ μετὰ τὸ πήλινον γέγονεν ἤδη ὀστράκινον καὶ ὑπὸ τοῦ πυρὸς ἐστόμωται, τότε οὐχ οἷόν <τε> ἦν μετὰ τὴν συντριβὴν τοῦ ὀστρακίνου θεραπείαν γενέσθαι αὐτῷ.",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Origenes_PG%2011-17/In%20Jeremiam.pdf",
+  "traducao_pt": "Enquanto era de barro cru, se se quebrava, mesmo já tendo recebido forma, por ser ainda barro podia voltar a ser massa e ser feito uma segunda vez; mas, quando depois de barro já se tornou louça cozida e foi endurecido pelo fogo, então não era possível que, uma vez quebrada, se consertasse.",
+  "temas": [
+   "o jarro quebrado",
+   "penitência"
+  ],
+  "resumo": "A diferença entre o vaso do cap. 18, ainda mole, e o jarro cozido do cap. 19.",
+  "relevancia": 3,
+  "direitos": "citação curta"
  }
 ]

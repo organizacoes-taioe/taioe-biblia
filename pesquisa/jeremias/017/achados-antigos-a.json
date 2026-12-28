@@ -1,5 +1,31 @@
 [
  {
+  "id": "ambrosio-jr17-1-fe-e-culpa-escritas",
+  "autor": "Santo Ambrósio",
+  "autor_id": "Santo Ambrósio",
+  "datas": "c. 340–397",
+  "titulo_autor": "bispo de Milão e doutor da Igreja",
+  "obra": "O Espírito Santo (De Spiritu Sancto)",
+  "passagem": "livro III, cap. 3, citando Jr 17,1",
+  "edicao": "PL 16",
+  "capitulo": 17,
+  "trecho": 1,
+  "versiculos": [
+   1
+  ],
+  "lingua": "la",
+  "original": "Scripta est et fides tua, scripta est et culpa tua, sicut Hieremias dixit: Scripta est, Juda, culpa tua graphio ferreo et ungue adamantino. Et scripta est, inquit, in pectore et in corde tuo [...] Ibi igitur culpa est, ubi gratia: sed culpa graphio scribitur, gratia Spiritu designatur.",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.AmbMed.DeSpSa",
+  "traducao_pt": "Escrita está a tua fé, escrita está também a tua culpa, como disse Jeremias: Escrita está, Judá, a tua culpa com estilete de ferro e unha de diamante. E está escrita, diz, no teu peito e no teu coração. [...] A culpa está, pois, onde está a graça; mas a culpa se escreve com o estilete, a graça se traça pelo Espírito.",
+  "temas": [
+   "coração",
+   "graça"
+  ],
+  "resumo": "No mesmo coração o estilete grava a culpa e o Espírito escreve a graça.",
+  "relevancia": 3,
+  "direitos": "domínio público"
+ },
+ {
   "id": "jeronimo-jr17-1-estilete-e-diamante",
   "autor": "São Jerônimo",
   "autor_id": "São Jerônimo",
@@ -67,7 +93,7 @@
   ],
   "lingua": "grc",
   "original": "Οὐδὲν τοῦ συνειδότος ἰσχυρότερον· πάγια γὰρ τὰ ἐν τούτῳ πηγνύμενα γράμματα· κἂν γὰρ πάντες ἄνθρωποι μαρτυρήσωσιν ἀγαθὰ τῷ συνειδότι ἑαυτῶν, πονηρὰ τῶν ψευδολόγων τὸ συνειδὸς οὐκ ἀνέχεται, ἀλλὰ νύττεται, καὶ κεντεῖται, καὶ ἀδέκαστον ἐκφέρει τὴν ψῆφον.",
-  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Jeremiam.pdf",
   "traducao_pt": "Nada é mais forte que a consciência; pois são firmes as letras nela gravadas: ainda que todos os homens dessem bom testemunho dele à sua própria consciência, a consciência não suporta o mal das palavras mentirosas, mas é picada, é aguilhoada, e pronuncia uma sentença que ninguém suborna.",
   "temas": [
    "consciência"
@@ -93,7 +119,7 @@
   ],
   "lingua": "grc",
   "original": "Ἀναμιμνήσκει δὲ αὐτοὺς καὶ τῶν ἀλ σῶν, καὶ τῶν βωμῶν, καὶ τῆς ἐν αὐτοῖς γενομένης πλάνης, καὶ ἀπειλεῖ πάντα τὸν πλοῦτον αὐτῶν σὺν τοῖς εἰδώλοις παραδώσειν τοῖς πολεμίοις.",
-  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Jeremiam.pdf",
   "traducao_pt": "Recorda-lhes também os bosques sagrados, os altares e o erro que neles se praticou, e ameaça entregar aos inimigos toda a riqueza deles juntamente com os ídolos.",
   "temas": [
    "idolatria",
@@ -104,13 +130,65 @@
   "direitos": "citação curta"
  },
  {
+  "id": "agostinho-jr17-5-braco-de-carne",
+  "autor": "Santo Agostinho",
+  "autor_id": "Santo Agostinho",
+  "datas": "354–430",
+  "titulo_autor": "bispo de Hipona e doutor da Igreja",
+  "obra": "A graça e o livre-arbítrio (De gratia et libero arbitrio)",
+  "passagem": "cap. 4, n. 6, citando Jr 17,5",
+  "edicao": "PL 44",
+  "capitulo": 17,
+  "trecho": 2,
+  "versiculos": [
+   5
+  ],
+  "lingua": "la",
+  "original": "Brachium pro potentia posuit operandi. In nomine autem carnis intelligenda est humana fragilitas. Ac per hoc firmat carnem brachii sui, qui potentiam fragilem atque invalidam, id est humanam, sibi sufficere ad bene operandum putat, nec adjutorium sperat a Domino.",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.AugHip.DeGrEtL",
+  "traducao_pt": "Disse braço em lugar de poder de agir. E pelo nome de carne se há de entender a fragilidade humana. Por isso faz da carne o seu braço quem julga que lhe basta, para agir bem, um poder frágil e sem vigor, isto é, humano, e não espera o auxílio do Senhor.",
+  "temas": [
+   "graça",
+   "livre-arbítrio"
+  ],
+  "resumo": "Explica «fazer da carne o apoio»: bastar-se sem o auxílio de Deus.",
+  "relevancia": 3,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "agostinho-jr17-5-nem-em-si-mesmo",
+  "autor": "Santo Agostinho",
+  "autor_id": "Santo Agostinho",
+  "datas": "354–430",
+  "titulo_autor": "bispo de Hipona e doutor da Igreja",
+  "obra": "Enquirídio, sobre a fé, a esperança e a caridade (Enchiridion)",
+  "passagem": "cap. 114, citando Jr 17,5",
+  "edicao": "PL 40",
+  "capitulo": 17,
+  "trecho": 2,
+  "versiculos": [
+   5
+  ],
+  "lingua": "la",
+  "original": "Maledictus enim omnis, sicut divina testantur eloquia, qui spem ponit in homine: ac per hoc et in se ipso qui spem ponit, hujus maledicti vinculo innectitur. [...] Ideo non nisi a Domino Deo petere debemus, quidquid speramus nos vel bene operaturos vel pro bonis operibus adepturos.",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.AugHip.DeFiSpE",
+  "traducao_pt": "Pois maldito é todo aquele, como atestam as palavras divinas, que põe a esperança no homem; e por isso quem a põe em si mesmo fica preso no laço dessa maldição. Por isso não devemos pedir senão ao Senhor Deus tudo o que esperamos, seja fazer o bem, seja alcançar a recompensa das boas obras.",
+  "temas": [
+   "esperança",
+   "oração"
+  ],
+  "resumo": "Confiar em si mesmo é também confiar no homem.",
+  "relevancia": 3,
+  "direitos": "domínio público"
+ },
+ {
   "id": "agostinho-jr17-5-nem-no-justo-ministro",
   "autor": "Santo Agostinho",
   "autor_id": "Santo Agostinho",
   "datas": "354–430",
   "titulo_autor": "bispo de Hipona e doutor da Igreja",
   "obra": "Contra as cartas de Petiliano (Contra litteras Petiliani)",
-  "passagem": "livro I, 3-4, citando Jr 17,5",
+  "passagem": "livro I, cap. 3, n. 4, citando Jr 17,5",
   "edicao": "PL 43",
   "capitulo": 17,
   "trecho": 2,
@@ -126,6 +204,32 @@
    "confiança"
   ],
   "resumo": "Nem no ministro mais santo se põe a esperança: ela é só em Deus.",
+  "relevancia": 3,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "basilio-jr17-5-nem-no-proprio-trabalho",
+  "autor": "São Basílio Magno",
+  "autor_id": "São Basílio Magno",
+  "datas": "c. 330–379",
+  "titulo_autor": "bispo de Cesareia e doutor da Igreja",
+  "obra": "Asceticon (Regras)",
+  "passagem": "Regras maiores, 42, citando Jr 17,5",
+  "edicao": "PG 31",
+  "capitulo": 17,
+  "trecho": 2,
+  "versiculos": [
+   5
+  ],
+  "lingua": "grc",
+  "original": "Ἐπεὶ ὅ γε ἑαυτῷ, ἢ καὶ τῷ τὴν φροντίδα τῶν χρειῶν ἀναδεδεγμένῳ ἐλπίζων, καὶ ἢ τὴν οἰκείαν ἢ τὴν τοῦ συνόντος ἐργασίαν ἱκανὴν ἀφορμὴν πρὸς τὸ ζῇν τιθέμενος, καθόσον ἐπ' ἄνθρωπον τὴν ἐλπίδα ἔθετο, κίνδυνον ἔχει ὑποπεσεῖν τῇ κατάρᾳ τῇ λε γούσῃ· Ἐπικατάρατος ἄνθρωπος ὃς τὴν ἐλπίδα ἔχει ἐπ' ἄνθρωπον,",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/",
+  "traducao_pt": "Pois quem põe a esperança em si mesmo, ou naquele que se encarregou de prover às necessidades, e considera o próprio trabalho ou o do companheiro como recurso suficiente para viver, corre o perigo de cair, por ter posto a esperança no homem, na maldição que diz: Maldito o homem que põe a esperança no homem,",
+  "temas": [
+   "trabalho",
+   "providência"
+  ],
+  "resumo": "O trabalho é devido, mas não é nele que se põe a esperança.",
   "relevancia": 3,
   "direitos": "domínio público"
  },
@@ -171,7 +275,7 @@
   ],
   "lingua": "grc",
   "original": "Οὐδὲν γὰρ οὕτως ὁ Θεὸς βούλεται, ὡς ἀεὶ ἡμᾶς ἐκκρέμασθαι αὐτοῦ. Καὶ διὰ τοῦτο πάντα ποιεῖ, οὐχ ἵνα τι καρπώσηται παρ' ἡμῶν, ἀλλ' ἵνα εὐεργετήσῃ ἡμᾶς· διὰ τοῦτο καὶ οὕτως ἡμᾶς ἐνδεεῖς ἐν ἅπασιν ἐποίησεν.",
-  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/Fragmenta%20in%20Jeremiam.pdf",
   "traducao_pt": "Nada Deus quer tanto como que dependamos sempre dele. E por isso faz tudo, não para tirar algum proveito de nós, mas para nos fazer o bem; por isso também nos fez assim necessitados em tudo.",
   "temas": [
    "confiança",
@@ -223,7 +327,7 @@
   ],
   "lingua": "grc",
   "original": "Αἰνίττεται δὲ ἐνταῦθα τὸν Σεδὲκ, προσφυγόντα τῷ Φαραὼ κατὰ τοῦ Βαβυλωνίου. Ἄκαρπον τοῦτο τὸ δένδρον, καὶ ἐν ἐρήμοις ἀεὶ διαιτώμενον, οὐκ ἀγόμενον εἰς ἐργασίαν τινὰ, οὐδὲ κομῶν τοῖς καρποῖς.",
-  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/Fragmenta%20in%20Jeremiam.pdf",
   "traducao_pt": "Aqui alude a Sedecias, que se refugiou junto do faraó contra o rei da Babilônia. Essa árvore é sem fruto e vive sempre nos desertos, sem ser cultivada para nada e sem se cobrir de frutos.",
   "temas": [
    "falsa segurança"
@@ -247,9 +351,9 @@
    7
   ],
   "lingua": "grc",
-  "original": "Εἰ δὲ ἐλπὶς τοσοῦτον ἰσχύει, καὶ ταῦτα μὴ ἔχουσα κάματον, τίνος ἕνεκεν οὐκ ἀεὶ πρὸς αὐτὸν τὴν σωτηρίαν ἐπιῤῥίπτομεν, οὖ τῇ ἐλπίδι ἐσώθημεν.",
-  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/",
-  "traducao_pt": "Se a esperança tem tanta força, e isso sem exigir fadiga, por que motivo não lançamos sempre sobre ele a nossa salvação, sobre aquele em cuja esperança fomos salvos?",
+  "original": "Τίς ἤλπισεν ἐπὶ Κύριον, καὶ κατησχύνθη; Εἰ δὲ ἐλπὶς τοσοῦτον ἰσχύει, καὶ ταῦτα μὴ ἔχουσα κάματον, τίνος ἕνεκεν οὐκ ἀεὶ πρὸς αὐτὸν τὴν σωτηρίαν ἐπιῤῥίπτομεν, οὖ τῇ ἐλπίδι ἐσώθημεν.",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/Fragmenta%20in%20Jeremiam.pdf",
+  "traducao_pt": "Quem esperou no Senhor e ficou envergonhado? Se a esperança tem tanta força, e isso sem exigir fadiga, por que motivo não lançamos sempre sobre ele a nossa salvação, sobre aquele em cuja esperança fomos salvos?",
   "temas": [
    "esperança"
   ],
@@ -274,7 +378,7 @@
   ],
   "lingua": "grc",
   "original": "Ἀπεικάζει δὲ τὸν τῷ Θεῷ πεποιθότα, καὶ παραβάλ λει φυτῷ διηνεκῶς ἀρδομένῳ, καὶ μὴ βλαπτομένῳ ὑπὸ καύματος σφοδροτάτου, ἀεὶ δὲ ὥριμον φέροντι τὸν καρπόν. Ταῦτα δὲ οὐ μάτην εἶπεν, ἀλλὰ παραινῶν μὴ τῇ Αἰγυπτίων ἐπικουρίᾳ θαῤῥῆσαι, ἀλλὰ διὰ τῆς τοῦ βίου μεταβολῆς τὴν θείαν ῥοπὴν ἐπισπάσασθαι.",
-  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Jeremiam.pdf",
   "traducao_pt": "E compara o que confia em Deus a uma planta continuamente regada, que o calor mais forte não prejudica e que dá sempre o fruto na estação. E não disse isso em vão, mas para exortar a não confiar no socorro dos egípcios, e sim a atrair, pela mudança de vida, o auxílio divino.",
   "temas": [
    "confiança",
@@ -283,6 +387,57 @@
   "resumo": "No contexto: não confiar no Egito, mas mudar de vida.",
   "relevancia": 2,
   "direitos": "citação curta"
+ },
+ {
+  "id": "bernardo-jr17-9-buscar-ajuda-no-alto",
+  "autor": "São Bernardo de Claraval",
+  "autor_id": "São Bernardo de Claraval",
+  "datas": "1090–1153",
+  "titulo_autor": "abade e doutor da Igreja",
+  "obra": "Sermões sobre o Salmo 90 (In psalmum Qui habitat)",
+  "passagem": "sermão 16, n. 4, citando Jr 17,9",
+  "edicao": "PL 183",
+  "capitulo": 17,
+  "trecho": 2,
+  "versiculos": [
+   9
+  ],
+  "lingua": "la",
+  "original": "Clamemus in coelum, quia sub coelo omnia labor et dolor, et vanitas, et afflictio spiritus. Denique pravum est cor hominis et imperscrutabile, proni sensus ejus in malum.",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.BerCla.InPsQuH",
+  "traducao_pt": "Clamemos ao céu, porque debaixo do céu tudo é trabalho, dor, vaidade e aflição de espírito. Enfim, o coração do homem é mau e impenetrável, os seus sentidos inclinados ao mal.",
+  "temas": [
+   "oração",
+   "fragilidade"
+  ],
+  "resumo": "Como o coração não basta a si mesmo, clama-se ao céu.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "bernardo-jr17-9-coracao-opaco-a-si-mesmo",
+  "autor": "São Bernardo de Claraval",
+  "autor_id": "São Bernardo de Claraval",
+  "datas": "1090–1153",
+  "titulo_autor": "abade e doutor da Igreja",
+  "obra": "Sermões diversos (Sermones de diversis)",
+  "passagem": "sermão 7, n. 2, citando Jr 17,9",
+  "edicao": "PL 183",
+  "capitulo": 17,
+  "trecho": 2,
+  "versiculos": [
+   9
+  ],
+  "lingua": "la",
+  "original": "Quod si vel ipse qui in homine est spiritus omnia quae hominis sunt nosse posset, profecto sufficeret testimonium ejus. Nunc autem pravum est cor hominis, et imperscrutabile etiam sibi ipsi; adeo ut praesentia quoque magna ex parte ignoret, futura vero sua omnino nosse non possit.",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.BerCla.SeDeDi2",
+  "traducao_pt": "Ainda que o próprio espírito que está no homem pudesse conhecer tudo o que é do homem, o seu testemunho sem dúvida bastaria. Mas, na verdade, o coração do homem é mau e impenetrável até para si mesmo, a ponto de ignorar em grande parte o presente e de não poder de modo nenhum conhecer o próprio futuro.",
+  "temas": [
+   "autoconhecimento"
+  ],
+  "resumo": "O coração é impenetrável até para o próprio dono.",
+  "relevancia": 3,
+  "direitos": "domínio público"
  },
  {
   "id": "teodoreto-jr17-10-juiz-tambem-dos-pensamentos",
@@ -301,7 +456,7 @@
   ],
   "lingua": "grc",
   "original": "Ἀνθρώποις μὲν, φησὶν, ἀκατάληπτα τὰ τοῦ πέλας βουλεύματα· κέκρυπται γὰρ τῆς καρδίας κινήματα· ἐμοὶ δὲ τῷ ποιητῇ δῆλα καὶ ταῦτα· οὐ γὰρ μόνοις 81.605 πράγμασιν, ἀλλὰ καὶ λογισμοῖς δικάζω, καὶ ἴσην καὶ δικαίαν ἐκφέρω τὴν ψῆφον.",
-  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Jeremiam.pdf",
   "traducao_pt": "Para os homens, diz ele, são incompreensíveis as intenções do próximo, pois os movimentos do coração estão escondidos; mas para mim, o Criador, também estes são claros: não julgo só as ações, mas também os pensamentos, e pronuncio uma sentença igual e justa.",
   "temas": [
    "coração",
@@ -318,7 +473,7 @@
   "datas": "c. 340–397",
   "titulo_autor": "bispo de Milão e doutor da Igreja",
   "obra": "Os seis dias da criação (Hexaemeron)",
-  "passagem": "livro VI, sobre a perdiz, citando Jr 17,11",
+  "passagem": "livro VI, cap. 3, n. 13, citando Jr 17,11",
   "edicao": "PL 14",
   "capitulo": 17,
   "trecho": 2,
@@ -405,7 +560,7 @@
   ],
   "lingua": "grc",
   "original": "Θρόνος δόξης. Περὶ τῆς τοῦ Θεοῦ λέγει βασιλείας, ὅτι ἀνάλωτός ἐστι καὶ ἀχείρωτος, καὶ μένει ἐφ' ἑαυτῆς, κἂν μηδεὶς ᾖ. Ἁγίασμα. Οὐχὶ ναὸς, οὐδὲ ἄλλο τοιοῦτον οὐδὲν, ἀλλὰ Θεὸς μόνος.",
-  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/Fragmenta%20in%20Jeremiam.pdf",
   "traducao_pt": "Trono de glória. Fala do reino de Deus, que ninguém pode tomar nem vencer, e que subsiste por si mesmo, ainda que não houvesse ninguém. Santuário. Não o templo nem coisa alguma desse gênero, mas só Deus.",
   "temas": [
    "reino de Deus",
@@ -422,7 +577,7 @@
   "datas": "354–430",
   "titulo_autor": "bispo de Hipona e doutor da Igreja",
   "obra": "Contra Fausto, o maniqueu (Contra Faustum Manichaeum)",
-  "passagem": "livro XIII, 12, citando Jr 17,13-14",
+  "passagem": "livro XIII, cap. 16, citando Jr 17,13",
   "edicao": "PL 42",
   "capitulo": 17,
   "trecho": 3,
@@ -430,9 +585,9 @@
    13
   ],
   "lingua": "la",
-  "original": "Terra est enim homo de se praesumens, atque alios ut de ipso praesumatur inducens: et ideo sequitur, Evertentur, quoniam dereliquerunt fontem vitae Dominum.",
+  "original": "Unde subjecit atque addidit, Universi qui te derelinquunt, terreantur: confundantur qui recesserunt in terram. Terra est enim homo de se praesumens, atque alios ut de ipso praesumatur inducens: et ideo sequitur, Evertentur, quoniam dereliquerunt fontem vitae Dominum.",
   "fonte_url": "https://mlat.uzh.ch/browser/cps_2.AugHip.CoFaMa",
-  "traducao_pt": "Terra é o homem que presume de si e leva os outros a presumirem dele; por isso segue: Serão derrubados, porque abandonaram a fonte da vida, o Senhor.",
+  "traducao_pt": "Por isso acrescentou e juntou: Todos os que te abandonam fiquem aterrados; fiquem envergonhados os que se retiraram para a terra. Terra é o homem que presume de si e leva os outros a presumirem dele; por isso segue: Serão derrubados, porque abandonaram a fonte da vida, o Senhor.",
   "temas": [
    "soberba",
    "fonte da vida"
@@ -448,7 +603,7 @@
   "datas": "c. 340–397",
   "titulo_autor": "bispo de Milão e doutor da Igreja",
   "obra": "Cartas (Epistolae)",
-  "passagem": "classe I, sobre a mulher adúltera (Jo 8), citando Jr 17,13",
+  "passagem": "carta 26, n. 14, citando Jr 17,13",
   "edicao": "PL 16",
   "capitulo": 17,
   "trecho": 3,
@@ -464,6 +619,32 @@
    "céu"
   ],
   "resumo": "Os pecadores são escritos na terra; os discípulos, no céu.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "atanasio-jr17-13-fonte-nunca-seca",
+  "autor": "Santo Atanásio",
+  "autor_id": "Santo Atanásio",
+  "datas": "c. 296–373",
+  "titulo_autor": "bispo de Alexandria e doutor da Igreja",
+  "obra": "Discursos contra os arianos (Orationes contra Arianos)",
+  "passagem": "discurso I, n. 19, citando Jr 17,12-13",
+  "edicao": "PG 26",
+  "capitulo": 17,
+  "trecho": 3,
+  "versiculos": [
+   13
+  ],
+  "lingua": "grc",
+  "original": "Εἰ πηγὴ σοφίας καὶ ζωῆς ἐστι καὶ λέγεται ὁ Θεὸς, ὡς διὰ μὲν Ἱερεμίου, Ἐμὲ ἐγκατέλιπον πηγὴνὕδατος ζῶντος· [...] Ἴσον γάρ ἐστιν εἰπεῖν, Ἦν ποτε ὅτε ἡ πηγὴ ξηρὰ ἦν χωρὶς τῆς ζωῆς καὶ τῆς σοφίας.",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/",
+  "traducao_pt": "Se Deus é e se diz fonte de sabedoria e de vida, como por Jeremias: Abandonaram-me a mim, fonte de água viva; [...] é o mesmo que dizer: houve um tempo em que a fonte estava seca, sem a vida e a sabedoria.",
+  "temas": [
+   "Trindade",
+   "fonte de água viva"
+  ],
+  "resumo": "Uma fonte nunca é sem a sua água: o Pai nunca foi sem o Filho.",
   "relevancia": 2,
   "direitos": "domínio público"
  },
@@ -500,7 +681,7 @@
   "datas": "354–430",
   "titulo_autor": "bispo de Hipona e doutor da Igreja",
   "obra": "Sermões sobre as Escrituras (Sermones de Scripturis)",
-  "passagem": "sermão sobre Lc 11,13, citando Jr 17,14",
+  "passagem": "sermão 61, n. 2, citando Jr 17,14",
   "edicao": "PL 38",
   "capitulo": 17,
   "trecho": 3,
@@ -525,7 +706,7 @@
   "datas": "c. 340–397",
   "titulo_autor": "bispo de Milão e doutor da Igreja",
   "obra": "A penitência (De poenitentia)",
-  "passagem": "livro I, 7, citando Jr 17,14",
+  "passagem": "livro I, cap. 7, citando Jr 17,14",
   "edicao": "PL 16",
   "capitulo": 17,
   "trecho": 3,
@@ -551,7 +732,7 @@
   "datas": "1090–1153",
   "titulo_autor": "abade e doutor da Igreja",
   "obra": "Sermões diversos (Sermones de diversis)",
-  "passagem": "sobre os três graus do pecado, citando Jr 17,14",
+  "passagem": "sermão 32, n. 3, citando Jr 17,14",
   "edicao": "PL 183",
   "capitulo": 17,
   "trecho": 3,
@@ -586,7 +767,7 @@
   ],
   "lingua": "grc",
   "original": "Ἴασαί με, Κύριε, καὶ ἰαθήσομαι. Τοῦτο ἐπ' ἀνθρώπου εἰπεῖν οὐκ ἔνι· πολλάκις θεραπεύει, ἀλλ' οὐκ ἰᾶται ὁ κάμνων. Οὐκ ἔστι διαπεσεῖν τὴν ἐλπίδα τὴν εἰς σέ.",
-  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/Fragmenta%20in%20Jeremiam.pdf",
   "traducao_pt": "Cura-me, Senhor, e ficarei curado. Isso não se pode dizer a um homem: muitas vezes ele trata, mas o doente não fica curado. Não é possível que falhe a esperança posta em ti.",
   "temas": [
    "esperança",
@@ -639,7 +820,7 @@
   ],
   "lingua": "grc",
   "original": "Ἐπιμέμφονται τῇ βραδύτητι τῆς τιμωρίας, καὶ ψευδῆ τὴν προφητείαν νομίζουσι, σοῦ ἀναβαλλομένου τὴν τιμωρίαν· ἐγὼ δὲ, οὐδὲ ταύτην αὐτῶν τὴν ἀναλγησίαν ὁρῶν ἐβουλήθην αὐ τοὺς περιπεσεῖν τοῖς κακοῖς· τοῦτο γὰρ λέγει· Ἡμέραν ἀνθρώπου οὐκ ἐπεθύμησα.",
-  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Jeremiam.pdf",
   "traducao_pt": "Censuram a demora do castigo e julgam falsa a profecia, porque tu adias o castigo; mas eu, mesmo vendo essa insensibilidade deles, não quis que caíssem nos males; é isto que ele diz: Não desejei o dia do homem.",
   "temas": [
    "compaixão",
@@ -656,7 +837,7 @@
   "datas": "354–430",
   "titulo_autor": "bispo de Hipona e doutor da Igreja",
   "obra": "Comentários aos Salmos (Enarrationes in Psalmos)",
-  "passagem": "citando Jr 17,16",
+  "passagem": "sobre o Sl 36, sermão 3, n. 13, citando Jr 17,16",
   "edicao": "PL 36",
   "capitulo": 17,
   "trecho": 3,
@@ -682,7 +863,7 @@
   "datas": "c. 340–397",
   "titulo_autor": "bispo de Milão e doutor da Igreja",
   "obra": "Cartas (Epistolae)",
-  "passagem": "classe II, sobre Jr 17,15-16",
+  "passagem": "carta 85, n. 2, citando Jr 17,16",
   "edicao": "PL 16",
   "capitulo": 17,
   "trecho": 3,
@@ -708,7 +889,7 @@
   "datas": "1090–1153",
   "titulo_autor": "abade e doutor da Igreja",
   "obra": "Sermões sobre o Salmo 90 (In psalmum Qui habitat)",
-  "passagem": "sermão 17, 2, citando Jr 17,16",
+  "passagem": "sermão 17, n. 2, citando Jr 17,16",
   "edicao": "PL 183",
   "capitulo": 17,
   "trecho": 3,
@@ -741,9 +922,9 @@
    16
   ],
   "lingua": "grc",
-  "original": "οὐκ ἔστι κόπος ἀκολουθοῦντι Ἰησοῦ, αὐτὸ τὸ ἀκολουθεῖν περιαιρεῖ τὸν κόπον.",
+  "original": "ἐὰν οὖν γένῃ τοιοῦτος ὥστε πάντοτε ἀκολουθεῖν τῷ Ἰησοῦ, καὶ ἀκολου θήσεις καὶ ὅσον ἀκολουθεῖς οὐ κοπιάσεις· [...] οὐκ ἔστι κόπος ἀκολουθοῦντι Ἰησοῦ, αὐτὸ τὸ ἀκολουθεῖν περιαιρεῖ τὸν κόπον.",
   "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Origenes_PG%2011-17/In%20Jeremiam.pdf",
-  "traducao_pt": "Não há fadiga para quem segue Jesus: o próprio segui-lo tira a fadiga.",
+  "traducao_pt": "Se, pois, te tornares tal que sigas sempre Jesus, também o seguirás e, enquanto o seguires, não te cansarás; [...] Não há fadiga para quem segue Jesus: o próprio segui-lo tira a fadiga.",
   "temas": [
    "seguimento de Cristo"
   ],
@@ -768,7 +949,7 @@
   ],
   "lingua": "grc",
   "original": "\"Ἡμέραν πονηρὰν\" τὴν κατ' αὐτοῦ γενομένην ἐπανάστασιν καλεῖ. Καὶ παρακαλεῖ τῆς τοῦ Θεοῦ κηδεμονίας τυχεῖν· καὶ ἐκείνους μὲν διαμαρτεῖν τῶν ἐπιχειρημάτων, καὶ καταισχυνθῆναι, αὐτὸν δὲ τῆς ἐπιβουλῆς ἀναφα νῆναι κρείττονα.",
-  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Jeremiam.pdf",
   "traducao_pt": "Chama «dia mau» à revolta que se ergueu contra ele. E pede para alcançar o cuidado de Deus: que eles fracassem nos seus intentos e fiquem envergonhados, e que ele se mostre mais forte que a cilada.",
   "temas": [
    "perseguição",
@@ -777,6 +958,31 @@
   "resumo": "O «dia mau» é a conspiração contra o profeta.",
   "relevancia": 2,
   "direitos": "citação curta"
+ },
+ {
+  "id": "isidoro-jr17-18-dupla-ruina",
+  "autor": "Santo Isidoro de Sevilha",
+  "autor_id": "Santo Isidoro de Sevilha",
+  "datas": "c. 560–636",
+  "titulo_autor": "bispo de Sevilha e doutor da Igreja",
+  "obra": "Sentenças (Sententiae)",
+  "passagem": "livro III, cap. 2, n. 9, citando Jr 17,18",
+  "edicao": "PL 83",
+  "capitulo": 17,
+  "trecho": 3,
+  "versiculos": [
+   18
+  ],
+  "lingua": "la",
+  "original": "Diplois enim duplex vestimentum est, quo figuraliter induuntur qui et temporali poena et aeterna damnantur. Unde et Jeremias ait: Contritio super contritionem, id est, gemina damnatio, et hic, et in futuro saeculo. Et idem alibi: Duplici contritione contere eos, id est, gemina poena, praesenti scilicet et futura.",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.IsiHis.Senten5",
+  "traducao_pt": "A capa dobrada é uma veste de duas voltas, com a qual são figuradamente vestidos os que são condenados com pena temporal e com condenação eterna. Por isso diz Jeremias: Ruína sobre ruína, isto é, dupla condenação, aqui e no século futuro. E o mesmo em outro lugar: Esmaga-os com dupla ruína, isto é, com dupla pena, a presente e a futura.",
+  "temas": [
+   "castigo"
+  ],
+  "resumo": "A «dupla ruína» é a pena nesta vida e na outra.",
+  "relevancia": 1,
+  "direitos": "domínio público"
  },
  {
   "id": "jeronimo-jr17-19-20-pregar-onde-todos-passam",
@@ -822,7 +1028,7 @@
   ],
   "lingua": "grc",
   "original": "Προσετάχθησαν ἀργεῖν τὸ Σάββατον, ἐπὶ τῷ ἐξιλεοῦσθαι τὰ ἁμαρτήματα. Οἱ δὲ ἐμπορίας πρόφασιν ἐποιοῦντο τὴν ἡμέραν, καὶ συναλλάγματα εἰργάζοντο.",
-  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/Fragmenta%20in%20Jeremiam.pdf",
   "traducao_pt": "Fora-lhes ordenado não trabalhar no sábado, para alcançarem o perdão dos pecados. Eles, porém, faziam do dia ocasião de comércio e fechavam negócios.",
   "temas": [
    "sábado",
@@ -839,7 +1045,7 @@
   "datas": "c. 540–604",
   "titulo_autor": "papa e doutor da Igreja",
   "obra": "Cartas (Epistolae)",
-  "passagem": "livro XIII, carta 1, sobre Jr 17,24",
+  "passagem": "livro XIII, carta 1, citando Jr 17,24",
   "edicao": "PL 77",
   "capitulo": 17,
   "trecho": 4,
@@ -930,7 +1136,7 @@
   ],
   "lingua": "grc",
   "original": "τούτου γὰρ γινομένου, φησὶ, τῶν τῆς εἰρήνης καρπῶν ἀπολαύσεσθε, καὶ συνδρα μοῦνται πάντοθεν οἱ τῷ Θεῷ τὰς θυσίας ἐν εἰρήνῃ προσφέροντες. Ὑμῶν δὲ παραβαινόντων τῆς ἀργίας τὸν νόμον, καὶ φορτία κομιζόντων ἐν τῇ τοῦ Σαβ βάτου ἡμέρᾳ, οὐ τὰς πύλας μόνον, ἀλλὰ καὶ πᾶσαν τὴν πόλιν παραδώσω πυρί.",
-  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Jeremiam.pdf",
   "traducao_pt": "Se isso se fizer, diz, gozareis os frutos da paz, e de toda parte acorrerão os que oferecem a Deus os sacrifícios em paz. Mas, se transgredirdes a lei do repouso e carregardes fardos no dia de sábado, entregarei ao fogo não só as portas, mas também a cidade inteira.",
   "temas": [
    "promessa e ameaça",
