@@ -1,0 +1,136 @@
+{
+ "livro": "isaias",
+ "cap": 3,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "A anarquia em Jerusalém", "de": 1},
+  {"id": "2", "titulo": "As mulheres de Sião", "de": 16}
+ ],
+ "texto": [
+  {"s": "A anarquia em Jerusalém"},
+  {"v": 1, "l": ["Eis que o Senhor, o Senhor dos exércitos,", "tira de Jerusalém e de Judá o apoio e o sustento,", "todo sustento de pão e todo sustento de água:"]},
+  {"v": 2, "l": ["o valente e o guerreiro,", "o juiz e o profeta, o adivinho e o ancião,"]},
+  {"v": 3, "l": ["o chefe de cinquenta e o homem de prestígio,", "o conselheiro, o mago hábil", "e o perito em encantamentos."]},
+  {"v": 4, "l": ["Eu lhes darei meninos por chefes,", "e crianças os governarão."], "np": 1},
+  {"v": 5, "l": ["O povo se oprimirá uns aos outros,", "cada um ao seu próximo;", "o jovem se levantará contra o ancião,", "e o desprezível, contra o nobre."]},
+  {"v": 6, "l": ["Quando alguém agarrar o seu irmão", "na casa do seu pai, dizendo:", "Tu tens um manto,", "sê o nosso chefe", "e toma conta destas ruínas,"], "np": 1},
+  {"v": 7, "l": ["naquele dia ele protestará:", "Não sou médico,", "e na minha casa não há pão nem manto;", "não me façais chefe do povo."]},
+  {"v": 8, "l": ["Jerusalém tropeçou, e Judá caiu,", "porque as suas palavras e as suas obras", "são contra o Senhor,", "afrontando os olhos da sua glória."], "np": 1},
+  {"v": 9, "l": ["A expressão do seu rosto testemunha contra eles;", "como Sodoma, eles proclamam o seu pecado", "e não o escondem.", "Ai deles,", "pois fazem mal a si mesmos!"]},
+  {"v": 10, "l": ["Dizei ao justo que tudo lhe irá bem,", "pois comerá o fruto das suas obras."], "np": 1},
+  {"v": 11, "l": ["Ai do ímpio! Tudo lhe irá mal,", "pois receberá o que as suas mãos fizeram."]},
+  {"v": 12, "l": ["O meu povo é oprimido por uma criança,", "e mulheres o governam.", "Povo meu, os teus guias te enganam", "e confundem o caminho que deves seguir."], "np": 1},
+  {"v": 13, "l": ["O Senhor se levanta para acusar,", "está de pé para julgar os povos."], "np": 1},
+  {"v": 14, "l": ["O Senhor entra em julgamento", "com os anciãos do seu povo e os seus chefes:", "Fostes vós que devorastes a vinha;", "o despojo do pobre está nas vossas casas."]},
+  {"v": 15, "l": ["Com que direito esmagais o meu povo", "e moeis o rosto dos pobres?", "— oráculo do Senhor Deus dos exércitos."]},
+  {"s": "As mulheres de Sião"},
+  {"v": 16, "l": ["O Senhor disse:", "Porque as filhas de Sião são altivas", "e andam de pescoço esticado,", "lançando olhares provocantes,", "caminham a passos miúdos", "e fazem tilintar os enfeites dos pés,"]},
+  {"v": 17, "l": ["o Senhor cobrirá de sarna o alto da cabeça das filhas de Sião,", "e o Senhor lhes desnudará as partes íntimas."]},
+  {"v": 18, "l": ["Naquele dia, o Senhor tirará o luxo", "das tornozeleiras, das tiaras e das luazinhas,"], "np": 1},
+  {"v": 19, "l": ["dos brincos, das pulseiras e dos véus,"]},
+  {"v": 20, "l": ["dos enfeites de cabeça e das correntinhas dos pés,", "das faixas, dos frascos de perfume e dos amuletos,"]},
+  {"v": 21, "l": ["dos anéis e das argolas do nariz,"]},
+  {"v": 22, "l": ["dos vestidos de festa e dos mantos,", "dos xales e das bolsas,"]},
+  {"v": 23, "l": ["dos espelhos e das roupas de linho,", "dos turbantes e das mantilhas."]},
+  {"v": 24, "l": ["Em vez de perfume haverá mau cheiro;", "em vez de cinto, uma corda;", "em vez de cabelos bem penteados, a calvície;", "em vez de vestido rico, um saco apertado;", "e uma marca de fogo em vez de beleza."], "np": 1},
+  {"v": 25, "l": ["Os teus homens cairão pela espada,", "e os teus valentes, na guerra."], "np": 1},
+  {"v": 26, "l": ["As portas da cidade gemerão e ficarão de luto;", "devastada, ela se sentará no chão."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 17, "apos": "íntimas", "texto": "Nota do tradutor: era a humilhação imposta às prisioneiras de guerra.", "origem": "projeto antigo, revista: sem as variantes"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "pao-e-agua",
+     "titulo": "O sustento de pão e de água, e Cristo, o pão vivo",
+     "versiculos": [1],
+     "itens": [
+      {"id": "jeronimo-is-3-1-pao-e-agua-cristo", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "livro 2, sobre Is 3,1 (PL 24, col. 57-58)", "texto": "O vigor do pão e o vigor da água significam todo alimento e toda bebida. […] Portanto, o vigor do pão lhes será tirado: aquele que diz: «Eu sou o pão vivo, que desci do céu.» E o vigor da água, de que o mesmo Senhor falava: «Todo o que beber desta água voltará a ter sede; mas quem beber da água que eu lhe der não terá sede eternamente, e a água que eu lhe der se tornará nele uma fonte que jorra para a vida eterna».", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Fortitudo autem panis, et fortitudo aquae, pro omni cibo, et potu accipitur. [...] Fortitudo igitur panis auferetur ab eis: ille qui dicit: Ego sum panis vivus, qui de coelo descendi. Et fortitudo aquae, de qua idem Dominus loquebatur: Omnis qui biberit ex aqua hac, sitiet iterum: qui autem biberit ex aqua, quam ego dabo ei, non sitiet in aeternum: sed aqua, quam ego dabo ei, fiet in eo fons aquae salientis in vitam aeternam."}
+     ]
+    },
+    {
+     "id": "meninos-por-chefes",
+     "titulo": "«Eu lhes darei meninos por chefes»: o que Deus permite e a desordem",
+     "versiculos": [4, 5],
+     "itens": [
+      {"id": "teodoreto-is-3-4-eu-lhes-darei-permissao", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 3,4 (ed. Möhle (1932); PG 81)", "texto": "Quanto a «porei», diz-se segundo o modo de falar da Escritura, pois a divina Escritura costuma chamar de ação de Deus aquilo que ele permite. É claro que não foi ele que os escolheu, mas, podendo impedi-los, permitiu que se revoltassem.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Τὸ δὲ ἐπιστήσω κατὰ τὸ τῆς γραφῆς ἰδίωμα πρόκειται· ἔθος γὰρ τῇ θείᾳ γραφῇ τὴν τοῦ θεοῦ συγχώρησιν ὡς ἐνέργειαν ὀνομάζειν· δῆλον δὲ ὡς οὐκ αὐτὸς τούτους κεχειροτόνηκεν, ἀλλὰ κωλῦσαι δυνάμενος διαστασιάζειν αὐτοὺς συνεχώρησεν."},
+      {"id": "jeronimo-is-3-5-sem-ordem-de-idade-nem-saber", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "livro 2, sobre Is 3,5 (PL 24)", "texto": "Quando os jovens forem chefes, e os zombadores do Senhor, como os descreve a palavra profética, então não se guardará ordem alguma de dignidade, nem de idade, nem de ciência; mas os meninos se revoltarão contra os velhos, e os desprezíveis contra os nobres, e cairão uns sobre os outros.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Quando juvenes fuerint principes, et illusores Domini, quales propheticus sermo describit, tunc nec dignitatis, nec aetatis, nec scientiae ullus ordo servabitur; sed rebellabunt pueri senibus, et ignobiles nobilibus, et mutuo corruent."}
+     ]
+    },
+    {
+     "id": "nao-sou-medico",
+     "titulo": "«Não sou médico»: quem se julga indigno de governar",
+     "versiculos": [6, 7],
+     "itens": [
+      {"id": "tomas-isaias-3-7-nao-sou-medico", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Exposição sobre Isaías (Expositio super Isaiam ad litteram)", "passagem": "cap. 3, lectio 1 (ed. Leonina, t. 28 (Corpus Thomisticum))", "texto": "Na escusa alega três coisas; a saber, a impotência para afastar o que faz mal: «não sou médico», quer dizer, para poder curar as vossas misérias, Jeremias 8: «Acaso não há bálsamo em Galaad, ou não há ali médico?». Para suprir o que falta: «e na minha casa não há pão», com que eu supra a falta da vossa fome. Lamentações 4: «Os pequeninos pediram pão, e não havia quem o partisse para eles». Para aquecer ou conservar o necessário: «nem roupa», com que se conserva o calor.", "link": "https://www.corpusthomisticum.org/cis01b.html", "original": "In excusatione praetendit tria; scilicet impotentiam ad repellendum nociva: non sum medicus, scilicet ut possim mederi miseriis vestris Jer. 8: numquid resina non est in Galaad, aut medicus non est ibi? Ad supplendum defectum: et in domo mea non est panis, quo suppleam defectum famis vestrae. Thren. 4: parvuli petierunt panem, et non erat qui frangeret eis. Ad fovendum vel conservandum necessarium; neque vestimentum, quo conservatur calor."},
+      {"id": "jeronimo-is-3-7-nao-sou-medico-conhecer-a-medida", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "livro 2, sobre Is 3,7 (PL 24, col. 65)", "texto": "E assim como o povo deseja ter por chefe aquele que julga mais rico em comparação consigo, assim o que é escolhido, considerando a sua pobreza e fraqueza, declara-se indigno da honra oferecida, incapaz de curar os vícios, isto é, de cuidar dos enfermos, dar alimento aos famintos e vestir os nus, ele que mal consegue sustentar a si mesmo. […] Portanto, não concordemos logo com o juízo da multidão; mas, escolhidos para governar, conheçamos a nossa medida e humilhemo-nos sob a poderosa mão de Deus, porque Deus resiste aos soberbos e dá a graça aos humildes.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Et sicut populus qui eum quem, comparatione sui locupletiorem intelligit, principem habere desiderat, sic qui eligitur considerans paupertatem, et imbecillitatem suam, indignum se esse delato honore testatur, nec posse mederi vitiis, id est, curare languentes, esurientibus cibum tribuere, vestire nudos, qui ipse se sustentare vix valeat. [...] Ergo non statim multitudinis acquiescamus judicio, sed electi in principatum, noverimus mensuram nostram, et humiliemur sub potenti manu Dei: quia Deus superbis resistens, humilibus dat gratiam."}
+     ]
+    },
+    {
+     "id": "pecado-como-sodoma",
+     "titulo": "«Como Sodoma, eles proclamam o seu pecado»: pecar sem vergonha",
+     "versiculos": [8, 9],
+     "itens": [
+      {"id": "gregorio-moralia-is-3-9-pecado-como-sodoma", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Moralia sobre Jó (Moralia in Iob)", "passagem": "IV, 27, sobre Is 3,9 (texto em Patério, PL 79, col. 943)", "texto": "Há alguns que, depois de desprezarem a Deus no coração, desprezam muito mais os juízos humanos, e, sem que vergonha alguma os detenha, não coram de praticar com audácia todo o mal que desejam. […] Por isso está escrito: «Como Sodoma, proclamaram o seu pecado e não o esconderam.» Se Sodoma escondesse o seu pecado, ainda pecaria com temor; mas perdera de todo os freios do temor, pois para a culpa nem sequer procurava as trevas.", "link": "https://mlat.uzh.ch/browser/cps_2.PaNoGrI.ExVeAcN", "original": "Sunt quidam qui postquam Deum in mente contempserint, multo magis humana judicia spernunt, et omne malum quod appetunt, nulla aperta verecundia retardati, audaciter peragere non erubescunt. [...] Unde scriptum est: Peccatum suum sicut Sodoma praedicaverunt, nec absconderunt. Peccatum enim suum si Sodoma absconderet, adhuc sub timore peccaret; sed funditus frena timoris amiserat, quia ad culpam nec tenebras requirebat."},
+      {"id": "bossuet-avent-louvre-is3-pecado-como-sodoma", "autor": "Jacques-Bénigne Bossuet", "sobre": "bispo de Meaux (1627–1704), pregador e escritor; não canonizado", "obra": "Sermões do Advento do Louvre, Œuvres oratoires", "passagem": "sobre os pecadores escandalosos, Is 3,9 (Lebarq, t. 4)", "texto": "Nós os vemos todos os dias no mundo, esses pecadores soberbos, que, com o rosto e a fronte de uma mulher devassa, ousam, já não digo desculpar, mas até sustentar os seus crimes. Não achariam bastante gosto na sua intemperança, se não se gabassem dela publicamente. «Eles anunciam os seus pecados como Sodoma», dizia um profeta: Peccatum suum quasi Sodoma praedicaverunt; e põem uma parte da sua grandeza na sua licença desenfreada.", "link": "https://archive.org/details/uvresoratoiresd04boss", "original": "Nous les voyons tous les jours dans le monde, ces pécheurs superbes, qui, avec la face et le front d’une femme débauchée, osent, je ne dis plus excuser, mais encore soutenir leurs crimes. Ils ne trouveraient pas assez d’agrément dans leur intempérance, s’ils ne s’en vantaient publiquement. «Ils annoncent leurs péchés comme Sodome, disait un prophète: Peccatum suum quasi Sodoma praedicaverunt;» et ils mettent une partie de leur grandeur dans leur licence effrénée."}
+     ]
+    },
+    {
+     "id": "justo-e-impio",
+     "titulo": "O fruto das obras: a sorte do justo e a do ímpio",
+     "versiculos": [10, 11],
+     "itens": [
+      {"id": "teodoreto-is-3-10-fruto-como-a-semente", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 3,10-11 (ed. Möhle (1932); PG 81)", "texto": "Pois os frutos se parecem com as sementes: quem semeia trigo colhe trigo, e quem semeia espinhos terá este fruto.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Ἐοίκασι γὰρ τοῖς σπέρμασιν οἱ καρποί· καὶ ὁ μὲν πυροὺς σπείρων θερίζει πυρούς, ὁ δὲ ἀκάνθας ταύτας ἕξει καρπόν."},
+      {"id": "antonio-sermoes-is3-dizei-ao-justo-bem", "autor": "Santo Antônio de Pádua", "sobre": "frade franciscano (1195–1231), pregador, Doutor da Igreja", "obra": "Sermões dominicais e festivos (Sermones)", "passagem": "4º domingo do Advento (texto de Documenta Catholica Omnia)", "texto": "Por isso diz Isaías: «Dizei ao justo que tudo vai bem». Como aquele louvor e glória dos santos não se pode exprimir, Isaías não exprimiu quão grande ou de que qualidade seria, mas disse somente: «bem».", "link": "https://www.documentacatholicaomnia.eu/03d/1195-1231,_Antonius_Patavinus,_Sermo_053_Dominica_IV_de_Adventu,_LT.pdf", "original": "Unde Isaias: Dicite iusto quoniam bene. Quia illa laus et gloria sanctorum non potest exprimi, ideo Isaias, quanta vel qualis esset non expressit, sed tantum dixit: bene."}
+     ]
+    },
+    {
+     "id": "rosto-dos-pobres",
+     "titulo": "«O despojo do pobre está nas vossas casas»: a esmola e a justiça",
+     "versiculos": [13, 14, 15],
+     "itens": [
+      {"id": "crisostomo-is-3-14-a-vinha-incendiada-do-povo", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentarius in Isaiam)", "passagem": "cap. 3, 7, sobre Is 3,14 (PG 56)", "texto": "Chama de vinha o povo, pelo grande zelo e pelo cuidado que o alto tem por ele. […] O granizo não costuma estragar tanto as videiras quanto a injustiça queima a alma do pobre e necessitado, afligindo-a com um abatimento mais penoso que qualquer morte.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/In%20Isaiam.pdf", "original": "Ἀμπελῶνα δὲ καλεῖ τὸν λαὸν διὰ τὴν πολλὴν περὶ αὐτῶν σπουδὴν καὶ τὴν ἄνωθεν ἐπιμέλειαν. [...] Οὐ γὰρ οὕτω λυμαίνεσθαι τὰς ἀμπέλους εἴωθε χάλαζα, ὡς ἡ ἀδικία τοῦ πτωχοῦ καὶ πένητος ἐμπιπρᾶν πέφυκε τὴν ψυχήν, θανάτου παντὸς χαλεπωτέρᾳ κατατείνουσα αὐτὴν ἀθυμίᾳ."},
+      {"id": "crisostomo-lazaro-is-3-14-despojo-do-pobre-esmola", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Sobre Lázaro (De Lazaro)", "passagem": "homilia 2, sobre Is 3,14 (LXX) e Ml 3,10 (PG 48, col. 988)", "texto": "Diz isto para mostrar aos ricos que eles têm o que é dos pobres, ainda que tenham recebido uma herança paterna, ainda que tenham juntado o dinheiro de qualquer modo. E de novo, em outro lugar, diz: «Não prives o pobre do seu sustento.» Quem priva, priva do que é alheio; pois chama-se privação quando tomamos e retemos o que é dos outros. Também por isto aprendemos que, quando não damos esmola, seremos castigados do mesmo modo que os que despojam.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/De%20Lazaro.pdf", "original": "Τοῦτο δὲ λέγει, δεικνὺς τοῖς πλουσίοις, ὅτι τὰ τῶν πενήτων ἔχουσι, κἂν πατρῷον διαδέξωνται κλῆρον, κἂν ὁθενδήποτε συλλέξωσι τὰ χρήματα. Καὶ πάλιν ἀλλαχοῦ λέγει· Μὴ ἀποστερήσῃς τὴν ζωὴν τοῦ πτωχοῦ· ὁ δὲ ἀποστερῶν, τὰ ἀλλότρια ἀποστερεῖ· ἀποστέρησις γὰρ λέγεται, ὅταν τὰ ἀλλότρια λαβόντες κατέχωμεν. Καὶ διὰ τούτου τοίνυν παιδευόμεθα, ὅτι ὅταν ἐλεημοσύνην μὴ παράσχωμεν, ἐν ἴσῳ τοῖς ἀποστεροῦσι κολασόμεθα."},
+      {"id": "jeronimo-is-3-14-despojo-do-pobre-pastores", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "livro 2, sobre Is 3,14-15 (PL 24, col. 68)", "texto": "Mas isto pode referir-se também aos nossos chefes, se esmagam o povo que lhes está sujeito, e repreendem e envergonham em público os pobres que pecam, mas aos ricos que cometem pecados piores não ousam sequer abrir a boca. E o despojo dos pobres está nas suas casas quando enchem os seus tesouros e abusam dos bens da Igreja para o próprio luxo, e as ofertas públicas, dadas para o sustento dos pobres, ou as guardam para si, ou as distribuem entre os parentes, e fazem da penúria alheia a riqueza sua e dos seus.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "Sed et ad nostros principes referri potest, si atterant subjectam sibi plebem, et pauperes delinquentes publice arguant atque confundant, divitibus autem pejora peccantibus ne mu quidem facere audeant. Et rapina pauperum in domibus eorum est, quando replent thesauros suos, et Ecclesiae opibus abutuntur in delicias, publicasque stipes, quae ad sustentationem pauperum datae sunt, vel sibi reservant, vel propinquis distribuunt, et alienam inopiam, suas suorumque faciunt esse divitias."},
+      {"id": "tomas-isaias-3-15-juiz-e-acusador", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Exposição sobre Isaías (Expositio super Isaiam ad litteram)", "passagem": "cap. 3, lectio 2 (ed. Leonina, t. 28 (Corpus Thomisticum))", "texto": "Em terceiro lugar põe-se a causa: e primeiro se apresenta a acusação do acusador, quando diz: «vós devorastes», Miqueias 3: «Comeram as carnes do meu povo»; em segundo lugar põe-se a repreensão do juiz, quando diz: «por que esmagais», afligindo, «moeis o rosto dos pobres», enfraquecendo-os pela fome? Amós 4: «Oprimis os indigentes e esmagais os pobres». Pois o mesmo Deus será acusador e juiz.", "link": "https://www.corpusthomisticum.org/cis01b.html", "original": "Tertio ponitur causa: et primo inducitur accusatio actoris, cum dicit, vos depasti estis: Mich. 3: comederunt carnes populi mei: secundo ponitur increpatio judicis, cum dicit: quare atteritis, affligendo, facies pauperum commolitis, fame attenuando? Amos 4: calumniam facitis egenis et confringetis pauperes. Ipse enim idem Deus erit actor et judex."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "pescoco-esticado",
+     "titulo": "«Andam de pescoço esticado»: o olhar e o andar que revelam a alma",
+     "versiculos": [16, 17],
+     "itens": [
+      {"id": "teodoreto-is-3-16-pescoco-olhos-pes", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "sobre Is 3,16-17 (ed. Möhle (1932); PG 81)", "texto": "Mostrou pelo pescoço a arrogância delas, e pelos olhos e pelos pés a disposição desregrada. Acusa sobretudo as ricas, pois chama-as de mandantes, e ameaça tirar-lhes o luxo dispendioso.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Commentaria%20in%20Isaiam.pdf", "original": "Ἔδειξεν αὐτῶν διὰ μὲν τοῦ τραχήλου τὸν τῦφον, διὰ δὲ τῶν ὀφθαλ μῶν καὶ τῶν ποδῶν τὴν ἀκόλαστον γνώμην. Μάλιστα δὲ τῶν εὐπόρων κατηγορεῖ, αὐτὰς γὰρ ἀρχούσας καλεῖ, καὶ ἀπειλεῖ αὐταῖς τοῦ πολυτελοῦς σχήματος τὴν ἀφαίρεσιν."},
+      {"id": "basilio-moribus-is-3-16-pescoco-erguido", "autor": "São Basílio Magno", "sobre": "bispo de Cesareia da Capadócia (c. 330–379), Doutor da Igreja", "obra": "Discursos morais reunidos por Simeão Metafrasta (Sermones de moribus)", "passagem": "sobre Is 3,16 (PG 32, col. 1352)", "texto": "A mulher recatada e modesta, inclinando-se para a terra por pudor, traz o rosto voltado para baixo; mas a que não é recatada e quer apanhar muitos no laço da beleza caminha de pescoço erguido, com acenos dos olhos, e revela pelo olhar a licenciosidade da alma, e lança pelos olhos como que um veneno destruidor.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Basilius%20Caesariensis_PG%2029-32/", "original": "Ἡ μέντοι σεμνὴ καὶ κοσμία, εἰς γῆν κατανεύουσα ὑπὸ αἰδοῦς, ἐπὶ τὰ κάτω καθελκόμενον ἔχει τὸ πρόσωπον· ἡ δὲ ἄσεμνος καὶ πολλοὺς ἀγρεῦσαι τῇ παγίδι τοῦ κάλ λους προαιρουμένη, πορεύεται ὑψηλῷ τῷ τραχήλῳ, καὶ ἐν νεύμασιν ὀφθαλμῶν, καὶ τὴν ἀσέλγειαν τῆς ψυχῆς καταμηνύει τῷ βλέμματι, ἰόν τέ τινα φθαρτικὸν ἐξαποστέλλει τοῖς ὄμμασιν·"}
+     ]
+    },
+    {
+     "id": "luxo-das-filhas-de-siao",
+     "titulo": "O luxo das filhas de Sião e os pobres à porta da igreja",
+     "versiculos": [16, 18, 19, 20, 21, 22, 23],
+     "itens": [
+      {"id": "cipriano-habito-virgens-is-3-16-enfeites", "autor": "São Cipriano de Cartago", "sobre": "bispo de Cartago (c. 200–258), mártir", "obra": "Sobre o modo de vestir das virgens (De habitu virginum)", "passagem": "13, sobre Is 3,16-23 (PL 4)", "texto": "Também Isaías, cheio do Espírito Santo, clama, e repreende e censura as filhas de Sião, corrompidas pelo ouro, pela prata e pelas vestes, nadando em riquezas funestas e afastando-se de Deus pelas delícias do mundo.", "link": "https://la.wikisource.org/wiki/De_habitu_virginum", "original": "Clamat etiam Spiritu sancto plenus Esaias, et filias Sion auro et argento ac veste corruptas increpat et objurgat perniciosis opibus affluentes et a Deo per saeculi delicias recedentes"},
+      {"id": "crisostomo-mt-89-is-3-24-enfeites-e-os-pobres", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Homilias sobre Mateus (In Matthaeum)", "passagem": "homilia 89, sobre Is 3,16-24 (PG 58, col. 785-786)", "texto": "Pois isto não foi dito só àquelas mulheres, mas a toda mulher que as imita. E Paulo está com ele como acusador, mandando Timóteo recomendar às mulheres que não se enfeitem com tranças, ouro, pérolas ou roupas caras. De modo que em toda parte é prejudicial trazer ouro, mas sobretudo quando entras na igreja, quando passas no meio dos pobres.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/In%20Matthaeum.pdf", "original": "Οὐδὲ γὰρ πρὸς ἐκείνας μόνας ταῦτα εἴρηται, ἀλλὰ πρὸς πᾶσαν γυναῖκα μιμουμένην αὐτάς. Καὶ ὁ Παῦλος δὲ μετ' ἐκείνου κατήγορος ἕστηκε, λέγων Τιμοθέῳ παραγγέλλειν ταῖς γυναιξί· Μὴ ἐν πλέγμασιν, ἢ χρυσίῳ, ἢ μαργαρίταις, ἢ ἱματισμῷ πολυτελεῖ κοσμεῖν ἑαυτάς. Ὥστε πανταχοῦ μὲν βλαβερὸν τὸ χρυσοφορεῖν, μάλιστα δὲ ὅταν εἰς ἐκκλησίαν εἰσίῃς, ὅταν διὰ τῶν πενήτων παρίῃς."},
+      {"id": "bossuet-profissao-is3-enfeites-da-vaidade", "autor": "Jacques-Bénigne Bossuet", "sobre": "bispo de Meaux (1627–1704), pregador e escritor; não canonizado", "obra": "Sermão para uma profissão religiosa, Œuvres oratoires", "passagem": "sobre Is 3,18-24 (Lebarq, t. 6)", "texto": "O Espírito Santo quis descer a uma enumeração exata de todos os ornamentos da vaidade, empenhando-se, por assim dizer, em perseguir com o seu castigo todos os diversos enfeites que uma vã curiosidade inventou. Diante dessas ameaças do Espírito Santo, a alma que por muito tempo se sentiu presa a esses ornamentos começa a entrar em si mesma.", "link": "https://archive.org/details/uvresoratoiresd06boss", "original": "Le Saint-Esprit a voulu descendre dans un dénombrement exact de tous les ornements de la vanité; s’attachant, pour ainsi parler, à suivre par sa vengeance toutes les diverses parures qu’une vaine curiosité a inventées. A ces menaces du Saint-Esprit, l’âme, qui s’est sentie longtemps attachée à ces ornements, commence à rentrer en elle-même."}
+     ]
+    },
+    {
+     "id": "mau-cheiro",
+     "titulo": "Mau cheiro em vez de perfume: o enfeite que agrada a Deus",
+     "versiculos": [24],
+     "itens": [
+      {"id": "granada-guia-is3-mau-cheiro-perfume", "autor": "Frei Luís de Granada", "sobre": "dominicano espanhol (1504–1588), pregador e escritor espiritual; venerável", "obra": "Obras (meditação sobre as penas do inferno)", "passagem": "sobre Is 3,16-24 (ed. Cuervo, t. 13)", "texto": "Porque as filhas de Sião se mostraram vaidosas, e andaram de pescoço erguido, piscando os olhos, pavoneando-se no seu passear e ostentando as suas pompas e riquezas entre os fracos e os nus, por isso o Senhor lhes arrancará os cabelos da cabeça, com todos os outros enfeites profanos, e lhes dará, em lugar dos suaves perfumes, mau cheiro […] Esta é a pena que se deve aos perfumes e enfeites das pessoas mundanas.", "link": "https://archive.org/details/obrascue13luisuoft", "original": "Porque se mostraron vanas las hijas de Sión, y anduvieron con los cuellos levantados, guiñando los ojos, y pavoneándose en su pasear, y haciendo alarde de sus pompas y riquezas entre los flacos y desnudos, por tanto el Señor les pelará los cabellos de la cabeza, con todos los otros atavíos profanos, y darles ha en lugar de los suaves olores hedor [...] Ésta es la pena que se debe á los olores y atavíos de los hombres mundanos."},
+      {"id": "crisostomo-1tm-is-3-24-corda-cristo-esposo", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Homilias sobre a Primeira Carta a Timóteo (In epistulam I ad Timotheum)", "passagem": "sobre 1Tm 2,9-10, citando Is 3,24 (PG 62, col. 542)", "texto": "Temamos, caríssimos, ouvir também nós o que o profeta dizia às mulheres dos hebreus, ocupadas com o enfeite exterior: «Em vez do cinto, cingirás uma corda, e em vez do adorno da cabeça terás a calvície.» […] Tens Cristo por esposo: por que atrais amantes humanos? Ele então te julgará por adultério. Por que não te enfeitas com o adorno que lhe agrada, que ele ama: o pudor, a temperança, a compostura, o modo sóbrio de vestir?", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/", "original": "Φοβηθῶμεν, ἀγαπητοὶ, μὴ ἀκούσωμεν καὶ ἡμεῖς, ἅπερ ὁ προφήτης ἔλεγε ταῖς τῶν Ἑβραίων γυναιξὶ περὶ τὸν κόσμον τὸν ἔξωθεν ἠσχολημέναις· Ἀντὶ ζώνης σχοινίῳ ζώσῃ, καὶ ἀντὶ τοῦ κόσμου τῆς κεφαλῆς σου φαλάκρωμα ἕξεις. [...] Χριστὸν ἔχεις νυμφίον· τί ἐραστὰς ἀνθρώπους ἐπισπᾶσαι; Μοιχείας σε τότε κρινεῖ. Διὰ τί μὴ κοσμῇ τὸν κόσμον τὸν αὐτῷ ἀρέσκοντα, τὸν αὐτῷ φίλον, τὴν αἰδὼ, τὴν σωφροσύνην, τὴν κοσμιότητα, τὴν σώφρονα καταστολήν;"}
+     ]
+    }
+   ]
+  }
+ }
+}
