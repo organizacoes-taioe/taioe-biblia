@@ -1,6 +1,6 @@
 # Eclo 7: relatório dos modernos
 
-## Entraram (18)
+## Entraram (20)
 - Cornélio a Lápide, Comentário ao Eclesiástico (Commentaria in Ecclesiasticum), sobre Eclo 7,4 (v. 4): Onde há honra há peso, e conta a prestar.
 - Santo Afonso Maria de Ligório, Selva de matérias pregáveis (Selva di materie predicabili), instruções ao confessor, com Eclo 7,6 (v. 6): Quem julga consciências não pode ceder ao prestígio de ninguém.
 - Jacques-Bénigne Bossuet, Eclesiástico com notas (Liber Ecclesiasticus cum notis), nota a Eclo 7,14 (v. 14): A primeira mentira abre caminho ao costume.
@@ -19,6 +19,8 @@
 - Frei Luís de Granada, Livro da oração e meditação (Libro de la oración y meditación), meditação sobre a morte, com Eclo 7,40 (v. 40): Quem peca sem lembrar do juízo é como o viajante que ceia sem dinheiro para a conta.
 - São João Maria Vianney, Sermões (Sermons), I domingo do Advento, 2º sermão, sobre as verdades eternas, com Eclo 7,40 (v. 40): Quem pensa que nada levará não se apega ao que passa.
 - Santo Afonso Maria de Ligório, Preparação para a morte (Apparecchio alla morte), sobre o perigo da recaída, com Eclo 7,40 (v. 40): O pensamento do fim leva a recorrer a Deus na tentação.
+- Santo Antônio de Pádua, Sermões dominicais e festivos (Sermones dominicales et festivi), sermão Dominica XIX Post Pentecosten, com Eclo 7,40 (v. 40): A lembrança da morte é a âncora que segura a vida contra o pecado.
+- São Lourenço de Bríndisi, Quaresmal terceiro (Quadragesimale tertium), sermão depois do IV domingo da Quaresma, com Eclo 7,40 (v. 40): Quem rumina a morte dificilmente peca, como o animal puro da Lei.
 
 ## Como se procurou
 - base/ do capítulo (Tomás, Afonso, Sales, Granada, Bossuet, Escrivá, Papas, liturgia, Lápide, Palácio, Dionísio, pistas modernas); Corpus Thomisticum, vatican.va e archive.org (Sales t. 3) na web.
@@ -40,3 +42,8 @@
 - Total agora: 18. Sem mais Paulo de Palácio. Sermão de Vianney e carta de Sales: OCR da base, não conferido na imagem.
 - Procurado sem achar citação utilizável: Catecismo (só o n. 2215, já usado), Diuturnum, Immortale Dei, Reconciliatio et paenitentia, mensagens do Dia do Doente de 2014 e 2015.
 - Não procurados: Antônio de Pádua, Boaventura, Catarina de Sena, Belarmino, Montfort, Inácio.
+
+## 3ª leva
+- Antônio de Pádua (cache dos sermões da DCO), Lourenço de Bríndisi (caches vols.) e Tomás (Corpus Thomisticum, varredura de Eccli. IX, X e VII,36-40). O trecho de Tomás sobre os dez mandamentos (9,5-9) ficou fora: já publicado em Pr 6.
+- Sem nada utilizável: Belarmino (12 vols. em cache, busca por sigla); Lourenço fora de 7,40 (10,15 só de passagem). Não procurados por falta de tempo: Boaventura, Catarina de Sena, Montfort, Inácio, João de Ávila.
+- Antônio conferido no texto da DCO em cache; Lourenço é OCR, não conferido na imagem.

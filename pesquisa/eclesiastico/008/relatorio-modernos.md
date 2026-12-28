@@ -34,3 +34,8 @@
 - Total agora: 12. Sem mais Paulo de Palácio. Sermão de Vianney e carta de Sales: OCR da base, não conferido na imagem.
 - Procurado sem achar citação utilizável: Catecismo (só o n. 2215, já usado), Diuturnum, Immortale Dei, Reconciliatio et paenitentia, mensagens do Dia do Doente de 2014 e 2015.
 - Não procurados: Antônio de Pádua, Boaventura, Catarina de Sena, Belarmino, Montfort, Inácio.
+
+## 3ª leva
+- Antônio de Pádua (cache dos sermões da DCO), Lourenço de Bríndisi (caches vols.) e Tomás (Corpus Thomisticum, varredura de Eccli. IX, X e VII,36-40). O trecho de Tomás sobre os dez mandamentos (9,5-9) ficou fora: já publicado em Pr 6.
+- Sem nada utilizável: Belarmino (12 vols. em cache, busca por sigla); Lourenço fora de 7,40 (10,15 só de passagem). Não procurados por falta de tempo: Boaventura, Catarina de Sena, Montfort, Inácio, João de Ávila.
+- Antônio conferido no texto da DCO em cache; Lourenço é OCR, não conferido na imagem.

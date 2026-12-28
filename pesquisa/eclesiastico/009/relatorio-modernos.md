@@ -1,6 +1,6 @@
 # Eclo 9: relatório dos modernos
 
-## Entraram (12)
+## Entraram (13)
 - Frei Luís de Granada, Guia de pecadores (Guía de pecadores), livro II, sobre os remédios da luxúria, com Eclo 9 (v. 3): A virtude antiga não dispensa fugir da ocasião.
 - São Tomás de Aquino, Comentário ao Evangelho de São Mateus (Super Matthaeum), cap. 14, lição 1, sobre Mt 14,6, com Eclo 9,4 (v. 4): Herodes, seduzido pela dança, prometeu sem pensar.
 - Santo Afonso Maria de Ligório, Selva de matérias pregáveis (Selva di materie predicabili), sobre a castidade dos sacerdotes, com Eclo 9,5 (v. 5): Não é o primeiro olhar, mas o olhar repetido, que abre caminho ao consentimento.
@@ -8,6 +8,7 @@
 - Paulo de Palácio, Comentário ao Eclesiástico (Commentarius in Ecclesiasticum), sobre Eclo 9,14-15 (v. 14, 15): O amigo novo se guarda, mas a confiança vem com o tempo.
 - Cornélio a Lápide, Comentário ao Eclesiástico (Commentaria in Ecclesiasticum), sobre Eclo 9,14 (v. 14): Quem troca de amigo a toda hora leva o defeito consigo.
 - São Tomás de Aquino, Suma teológica (Summa theologiae), II-II q. 26 a. 9 co., sobre a ordem da caridade, com Eclo 9,14 (v. 14): O amor que dura é mais forte, como o do amigo antigo e o dos pais.
+- Santo Antônio de Pádua, Sermões dominicais e festivos (Sermones dominicales et festivi), sermão in Litaniis, com Eclo 9,14 (v. 14): O amigo antigo, que não se abandona, é Jesus Cristo.
 - Paulo de Palácio, Comentário ao Eclesiástico (Commentarius in Ecclesiasticum), sobre Eclo 9,16-17 (v. 16, 17): Quem conhece o fim do pecador próspero passa da inveja à compaixão.
 - São Francisco de Sales, Esboço de sermão sobre os Apóstolos (Sermons autographes), sobre Mt 4,18-22, com Eclo 9,20 (v. 20): Os apóstolos deixaram as redes porque o mundo está cheio de laços.
 - Cornélio a Lápide, Comentário ao Eclesiástico (Commentaria in Ecclesiasticum), sobre Eclo 9,20 (v. 20): Junto aos poderosos, quem obedece à consciência anda entre laços.
@@ -37,3 +38,8 @@
 - Total agora: 12. Sem mais Paulo de Palácio. Sermão de Vianney e carta de Sales: OCR da base, não conferido na imagem.
 - Procurado sem achar citação utilizável: Catecismo (só o n. 2215, já usado), Diuturnum, Immortale Dei, Reconciliatio et paenitentia, mensagens do Dia do Doente de 2014 e 2015.
 - Não procurados: Antônio de Pádua, Boaventura, Catarina de Sena, Belarmino, Montfort, Inácio.
+
+## 3ª leva
+- Antônio de Pádua (cache dos sermões da DCO), Lourenço de Bríndisi (caches vols.) e Tomás (Corpus Thomisticum, varredura de Eccli. IX, X e VII,36-40). O trecho de Tomás sobre os dez mandamentos (9,5-9) ficou fora: já publicado em Pr 6.
+- Sem nada utilizável: Belarmino (12 vols. em cache, busca por sigla); Lourenço fora de 7,40 (10,15 só de passagem). Não procurados por falta de tempo: Boaventura, Catarina de Sena, Montfort, Inácio, João de Ávila.
+- Antônio conferido no texto da DCO em cache; Lourenço é OCR, não conferido na imagem.
