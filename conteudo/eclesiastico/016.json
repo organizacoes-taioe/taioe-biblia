@@ -1,7 +1,7 @@
 {
  "livro": "eclesiastico",
  "cap": 16,
- "estado": "em preparo",
+ "estado": "em revisão",
  "atualizado": "2026-12-28",
  "trechos": [
   {"id": "1", "titulo": "Os filhos ímpios e o castigo dos pecadores", "de": 1},
@@ -47,5 +47,91 @@
  "notas": [
   {"id": "n01", "v": 11, "apos": "pé", "texto": "São os israelitas que saíram do Egito e morreram no deserto (Números 14,20-35).", "origem": "projeto antigo, revista: diz quem são"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "filhos-impios",
+     "titulo": "«Mais vale um só que teme a Deus»: a virtude, e não o número de filhos",
+     "versiculos": [1, 2, 3, 4],
+     "itens": [
+      {"id": "crisostomo-salmo113-virtude-nao-muitos-filhos", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Exposições sobre os Salmos (Expositiones in Psalmos)", "passagem": "Sobre o Salmo 113 (PG 55, 312) (Patrologia Graeca 55 (Migne))", "texto": "Aliás, já no princípio Deus insinuou isto: que há necessidade de virtude, não de muitos filhos. Ouve como. Pois diz um sábio: «Não desejes uma multidão de filhos inúteis, se não há neles o temor de Deus, e não te apoies no número deles; porque melhor é um do que mil, e é melhor morrer sem filhos do que ter filhos ímpios; e melhor é um que faz a vontade do Senhor do que dez mil transgressores».", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/", "original": "Ἄλλως δὲ καὶ ἐν ἀρχῇ τοῦτο ᾐνίξατο, ὅτι ἀρετῆς, οὐ πολυπαιδίας χρεία. Καὶ ἄκουε πῶς. Λέγει γάρ τις σοφός· Μὴ ἐπιθύμει πλῆθος τέκνων ἀχρήστων, εἰ μή ἐστι μετ' αὐτῶν φόβος Θεοῦ· καὶ μὴ ἔπεχε ἐπὶ τὸ πλῆθος αὐτῶν· κρεῖσσον γὰρ εἷς, ἢ χίλιοι, καὶ ἀποθανεῖν ἄτεκνον, ἢ ἔχειν τέκνα ἀσεβῆ· καὶ κρείσσων εἷς ποιῶν τὸ θέλημα Κυρίου, ἢ μυρίοι παράνομοι."},
+      {"id": "dionisio-ecli-16-3-filhos-espirituais", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Exposição sobre o Eclesiástico (Enarratio in Ecclesiasticum)", "passagem": "in Eccli. 16,1-3 (Enarratio in Ecclesiasticum (ed. 1555; OCR do archive.org))", "texto": "Isto também se deve entender do pai espiritual, o bispo ou superior, e dos seus filhos espirituais ou súditos, que devem ser chorados se forem viciosos, como Paulo confessa ao escrever aos coríntios: temo que Deus me humilhe entre vós e que eu tenha de chorar muitos dos que antes pecaram e não fizeram penitência.", "link": "https://archive.org/details/ARes21116", "original": "Ista quoque sunt intelligenda de spirituali patre, pontifice, seu praelato, et spiritualibus filiis eius seu subditis, qui deflendi sunt, si fuerint vitiosi: quemadmodum Paulus fatetur Corinthiis scribens: Ne forte humiliet me Deus apud vos, et lugeam multos ex eis qui ante peccaverunt, et non egerunt poenitentiam."}
+     ]
+    },
+    {
+     "id": "um-so-sensato",
+     "titulo": "Um só homem sensato povoa uma pátria",
+     "versiculos": [5],
+     "itens": [
+      {"id": "dionisio-ecli-16-5-um-sabio-faz-a-cidade", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Exposição sobre o Eclesiástico (Enarratio in Ecclesiasticum)", "passagem": "in Eccli. 16,5 (Enarratio in Ecclesiasticum (ed. 1555; OCR do archive.org))", "texto": "«Por um só homem sensato uma pátria será povoada», isto é, um só homem sábio é tão útil à comunidade que, com o conselho da sua prudência e o mérito da sua virtude, a fará prosperar e crescer em número e em mérito.", "link": "https://archive.org/details/ARes21116", "original": "Ab uno sensato inhabitabitur patria,] id est, unus vir sapiens, tam utilis est communitati, quod prudentiae suae consilio, et virtuositatis suae merito, eam faciet prosperari, et numero meritoque augeri."}
+     ]
+    },
+    {
+     "id": "gigantes",
+     "titulo": "Os gigantes e os seiscentos mil: o coração duro diante de Deus",
+     "versiculos": [8, 11],
+     "itens": [
+      {"id": "rabano-eclo16-gigantes-coracao-indomavel", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentário ao Eclesiástico (Commentaria in Ecclesiasticum)", "passagem": "sobre Eclo 16,8 (PL 109, 867) (Patrologia Latina 109 (Migne))", "texto": "Chama gigantes aos que, presos pelos desejos terrenos e sobrecarregados pelo fardo dos pecados, trazem um coração indomável e não consentem em dobrá-lo ao arrependimento; por isso, indignos da misericórdia de Deus, sofrendo a perda da própria salvação, precipitam-se na ruína eterna.", "link": "https://la.wikisource.org/wiki/Commentaria_in_Ecclesiasticum_(Rabanus_Maurus)", "original": "Gigantes hos appellat, qui terrenis desideriis irretiti, et peccatorum sarcinis praegravati, cor indomabile gerunt, nec ad poenitudinem illud flectere consentiunt; propterea misericordia Dei indigni, detrimentum suae salutis perpetientes in interitum aeternum corruunt;"},
+      {"id": "clemente-pedagogo-seiscentos-mil", "autor": "Clemente de Alexandria", "sobre": "mestre cristão de Alexandria (c. 150–c. 215), escritor eclesiástico", "obra": "O Pedagogo (Paedagogus)", "passagem": "I, 9 (Patrologia Graeca 8 (Migne); texto da Ψηφιακή Πατρολογία)", "texto": "Com este modo de conduzir, aos seiscentos mil homens a pé, reunidos na dureza de coração em que estavam, o Senhor, açoitando, compadecendo-se, ferindo, curando, os guardou com compaixão e disciplina.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/", "original": "καὶ ταύτῃ τῇ ἀγωγῇ ἑξακοσίας χιλιάδας πεζῶν, τοὺς ἐπισυναχθέντας ἐν ᾗ ἔσχον σκληροκαρδίᾳ, μαστιγῶν, ἐλεῶν, τύπτων, ἰώμενος, ἐν οἰκτιρμῷ καὶ παιδείᾳ διεφύλαξεν."}
+     ]
+    },
+    {
+     "id": "misericordia-e-ira",
+     "titulo": "«Nele há misericórdia e ira»: Deus repreende para salvar",
+     "versiculos": [12, 13],
+     "itens": [
+      {"id": "clemente-pedagogo-ira-e-misericordia-salvacao", "autor": "Clemente de Alexandria", "sobre": "mestre cristão de Alexandria (c. 150–c. 215), escritor eclesiástico", "obra": "O Pedagogo (Paedagogus)", "passagem": "I, 8, 72 (Patrologia Graeca 8 (Migne); texto da Ψηφιακή Πατρολογία)", "texto": "Sobre isto também a Sabedoria diz expressamente: «Misericórdia e ira estão com ele»; pois só ele é senhor de ambas: poderoso para perdoar e para derramar a ira. «Tão grande como a sua misericórdia é também a sua repreensão»; pois o fim tanto da misericórdia como da repreensão é a salvação dos que são repreendidos.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/", "original": "Ἐπὶ τούτου καὶ ἡ σοφία διαρρήδην λέγει ἔλεος γὰρ καὶ ὀργὴ μετ' αὐτοῦ· κύριος γὰρ ἀμφοῖν οὗτος μόνος· δυνάστης ἐξιλασμῶν, ἐκχέων ὀργήν· κατὰ τὸ πολὺ ἔλεος αὐτοῦ, οὕτως καὶ ὁ ἔλεγχος αὐτοῦ· ἐλέους γὰρ καὶ ἐλέγχου σκοπὸς ἡ τῶν ἐλεγχομένων σωτηρία."},
+      {"id": "lapide-ecli-16-13-misericordia-de-si-mesmo", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao Eclesiástico (Commentaria in Ecclesiasticum)", "passagem": "in Eccli. 16,13 (Commentaria in Ecclesiasticum (ed. Vivès; OCR do archive.org))", "texto": "Deus tira de si mesmo o motivo de ter misericórdia: compadece-se não porque o mereçamos, mas porque a sua bondade, o seu amor e a sua compaixão o movem a isso. Já o motivo de corrigir e derramar a ira ele não o tira de si, mas de nós; por isso se diz: «A sua correção julga o homem segundo as suas obras». É como dizer: é próprio de Deus ter misericórdia e perdoar, e é obra estranha a ele castigar, como diz Isaías, porque só o faz obrigado pelos pecados.", "link": "https://archive.org/details/commentariainscr09lapi", "original": "Miserendi causam sumit Deus ex seipso: miseretur enim, non quia id meremur, sed quia ejus bonitas, amor et pietas id suadent [...] corripiendi vero et iram effundendi causam sumit, non ex se, sed ex nobis, ideoque ait: «Correptio illius hominem secundum opera judicat», q. d. Deo proprium est misereri et parcere, alienum vero ab eo opus est vindicare et punire, ut ait Isaias cap. XXVIII, vers. 21, quia non nisi peccatis coactus id facit."},
+      {"id": "hugo-ecli-16-13-pune-menos-que-o-merecido", "autor": "Hugo de São Caro (atribuído)", "sobre": "dominicano e cardeal (c. 1195–1263), comentador de toda a Bíblia; comentário ao Apocalipse de atribuição incerta", "obra": "Comentário ao Eclesiástico (Postilla super Ecclesiasticum)", "passagem": "in Eccli. 16,13 (Opera omnia, t. 3 (1754; OCR do archive.org))", "texto": "«Segundo a sua misericórdia»: porque Deus sempre castiga menos do que se merece, isto é, para corrigir. Por isso diz o salmo: todos os caminhos do Senhor são misericórdia e verdade.", "link": "https://archive.org/details/bub_gb_7_vY32B4lvYC", "original": "Secundum misericordiam suam,] quia semper punit citra condignum, id est, ad correctionem. Unde Psal. Universae viae Domini misericordia et veritas."}
+     ]
+    },
+    {
+     "id": "obra-de-misericordia",
+     "titulo": "A recompensa das obras de misericórdia",
+     "versiculos": [15],
+     "itens": [
+      {"id": "alcuino-virtudes-misericordia-conforme-obras", "autor": "Alcuíno", "sobre": "monge e mestre da escola de Carlos Magno, abade de São Martinho de Tours (c. 735–804)", "obra": "Das virtudes e dos vícios (De virtutibus et vitiis)", "passagem": "Cap. sobre a misericórdia (PL 101, 618) (Patrologia Latina 101 (Migne))", "texto": "«Toda misericórdia abrirá lugar para cada um, segundo o merecimento das suas obras.» Quem pratica a misericórdia oferece a Deus um sacrifício de salvação que lhe agrada.", "link": "https://mlat.uzh.ch/browser/cps_2.Alcuin.DeViEtV", "original": "Omnis misericordia faciet locum unicuique secundum meritum operum suorum. Qui facit misericordiam, Deo offert sacrificium salutis placabile."},
+      {"id": "granada-limosna-toda-misericordia-eclo16-15", "autor": "Frei Luís de Granada", "sobre": "dominicano espanhol (1504–1588), pregador e escritor espiritual; venerável", "obra": "Guia da vida cristã: das obras de misericórdia", "passagem": "Obras, t. 13 (sermão/tratado sobre a esmola e a misericórdia) (Obras, ed. Cuervo, t. 13 (OCR do archive.org))", "texto": "Santo Agostinho diz que a misericórdia é a compaixão de um coração ferido, acompanhada de algum benefício, para que, compadecendo-nos do próximo, lhe prestemos algum socorro. Por isso o nome de misericórdia muitas vezes se toma por esmola, conforme o que diz o Eclesiástico: toda misericórdia preparará para o homem um lugar segundo o merecimento das suas obras.", "link": "https://archive.org/details/obrascue13luisuoft", "original": "Misericordia dice San Agustín que es compasión del ánimo lastimado, con dádiva de algún beneficio, para que compadeciéndonos del prójimo, lo proveamos de algún socorro. Por lo cual este nombre de misericordia muchas veces se toma por limosna, conforme á aquello del Eclesiástico que dice: Toda misericordia aparejará lugar al hombre según el mérito de sus obras."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "esconder-se",
+     "titulo": "«Vou me esconder de Deus»: nada escapa ao seu olhar",
+     "versiculos": [16, 17],
+     "itens": [
+      {"id": "rabano-eclo16-nada-escapa-a-deus", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentário ao Eclesiástico (Commentaria in Ecclesiasticum)", "passagem": "sobre Eclo 16,16-17 (PL 109, 869) (Patrologia Latina 109 (Migne))", "texto": "Repreende os que dizem que Deus não cuida das coisas mortais nem examina os caminhos dos homens, mostrando claramente que este é um pensamento ímpio, pois toda a Sagrada Escritura atesta que nada se esconde de Deus e que tudo está patente aos seus olhos.", "link": "https://la.wikisource.org/wiki/Commentaria_in_Ecclesiasticum_(Rabanus_Maurus)", "original": "Arguit eos qui dicunt Deum non curare mortalia, et vias hominum non examinare, ostendens manifeste quod haec impia sit cogitatio, cum omnis Scriptura sacra testetur nihil latere Deum, et oculis ejus cuncta patere."},
+      {"id": "tomas-contra-gentiles-1-65-nada-escapa", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Suma contra os gentios (Summa contra Gentiles)", "passagem": "livro 1, cap. 65, n. 11 (Corpus Thomisticum (texto digital))", "texto": "Essa verdade já demonstrada confirma-se também pela autoridade da Sagrada Escritura. Diz a Carta aos Hebreus: «Não há criatura invisível à sua vista». E o erro contrário é afastado pelo Eclesiástico: «Não digas: vou me esconder de Deus, e lá do alto quem se lembrará de mim?».", "link": "https://www.corpusthomisticum.org/scg1044.html", "original": "Haec autem probata veritas etiam Scripturae sacrae auctoritate firmatur. Dicitur enim Hebr. 4-13: non est ulla creatura invisibilis in conspectu eius. Error etiam contrarius excluditur Eccli. 16-16: non dicas: a Deo abscondar, et ex summo quis mei memorabitur?"},
+      {"id": "hugo-ecli-16-16-deus-ocupado-com-o-alto", "autor": "Hugo de São Caro (atribuído)", "sobre": "dominicano e cardeal (c. 1195–1263), comentador de toda a Bíblia; comentário ao Apocalipse de atribuição incerta", "obra": "Comentário ao Eclesiástico (Postilla super Ecclesiasticum)", "passagem": "in Eccli. 16,16 (Opera omnia, t. 3 (1754; OCR do archive.org))", "texto": "Ou lê assim: «Lá do alto, quem se lembrará de mim?», como quem diz: porque Deus está ocupado em ordenar as coisas mais altas, não se importa comigo nem com as outras coisas pequenas. Assim dizem os insensatos: que Deus está tão ocupado com as coisas do céu que não cuida das de baixo.", "link": "https://archive.org/details/bub_gb_7_vY32B4lvYC", "original": "Vel sic lege: Ex summo quis mei memorabitur, quasi dicat, ex eo, quod Deus summis ordinandis intendit, non curat de me, et ceteris inferioribus. Ita dicunt stulti, sic Deum occupatum circa caelestia, ut non curet infima."}
+     ]
+    },
+    {
+     "id": "obras-ocultas",
+     "titulo": "A maior parte das obras de Deus está oculta",
+     "versiculos": [21, 22],
+     "itens": [
+      {"id": "crisostomo-povo-antioquia-obras-ocultas", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Homilias ao povo de Antioquia sobre as estátuas (Ad populum Antiochenum)", "passagem": "PG 49, 131 (Patrologia Graeca 49 (Migne))", "texto": "«Pois a maior parte das suas obras está oculta»; e ainda: «Foram-te mostradas coisas que superam o entendimento dos homens». Isto ele disse para consolar quem se aflige e se inquieta por não saber tudo. «Até aquilo mesmo que te foi permitido saber», diz, «ultrapassa muito o teu entendimento; porque não o descobriste por ti, mas foste ensinado por Deus.»", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/", "original": "τὰ γὰρ πλείονα τῶν ἔργων αὐτοῦ ἐν ἀποκρύφοις· καὶ πάλιν, Πλείονα συνέσεως ἀνθρώπων ὑπεδείχθη σοι. Τοῦτο δὲ εἶπε παραμυθούμενος τὸν ἀσχάλλοντα καὶ ἀλύοντα, ἐπειδὴ μὴ πάντα οἶδεν. Καὶ γὰρ αὐτὰ, φησὶν, ἅπερ ἐπετράπης εἰδέναι, σφόδρα ὑπερβαίνει σου τὴν σύνεσιν· οὐδὲ γὰρ οἵκοθεν εὗρες, ἀλλὰ παρὰ τοῦ Θεοῦ διδαχθείς."}
+     ]
+    }
+   ]
+  },
+  "3": {
+   "temas": [
+    {
+     "id": "ordem-da-criacao",
+     "titulo": "A ordem das criaturas: o exército dos astros e a terra cheia de bens",
+     "versiculos": [26, 27, 28, 30, 31],
+     "itens": [
+      {"id": "dionisio-alexandria-natureza-astros-exercito", "autor": "São Dionísio de Alexandria", "sobre": "bispo de Alexandria († c. 264), discípulo de Orígenes", "obra": "Sobre a natureza, citado por Eusébio (Praeparatio evangelica)", "passagem": "XIV, 25, 14-15 (Eusébio, Praeparatio evangelica (PG 21))", "texto": "Mas escutai as palavras divinas: «No juízo do Senhor estão as suas obras; desde o princípio, desde que as fez, distinguiu as suas partes; ordenou para sempre as suas obras e os seus domínios através das gerações». E pouco depois diz: Que falange atravessou uma planície em tão boa ordem, sem que ninguém corra à frente, se desvie, estorve ou fique para trás dos companheiros de fileira, como avança sempre, em linhas iguais e de escudos unidos, o exército dos astros, contínuo, sem brechas, sem tumulto e sem tropeço?", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/", "original": "ἀλλὰ θείων λογίων ἐπακούσατε· «Ἐν κρίσει κυρίου τὰ ἔργα αὐτοῦ· ἀπ' ἀρχῆς καὶ ἀπὸ ποιήσεως αὐτῶν διέστειλε μερίδας αὐτῶν· ἐκόσμησεν εἰς αἰῶνα τὰ ἔργα αὐτοῦ καὶ τὰς ἀρχὰς αὐτῶν εἰς γενεὰς αὐτῶν.»« Καὶ μετὰ βραχέα φησίν· «Ἢ τίς οὕτως εὐτάκτως πεδιάδα γῆν διώδευσε φάλαγξ, οὐ προθέοντος οὐδενός, οὐκ ἐκτρεπομένου, οὐκ ἐμποδοστατοῦντος, οὐκ ἀπολειπομένου τῶν συμπαρατεταγμένων, ὡς ἰσόστοιχοι καὶ συνασπιδοῦντες ἀεὶ προΐασιν ὁ συνεχής τε καὶ ἀδιάστατος ἀόχλητός τε καὶ ἀνεμπόδιστος τῶν ἄστρων στρατός"},
+      {"id": "lapide-ecli-16-28-os-ceus-em-ordem", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao Eclesiástico (Commentaria in Ecclesiasticum)", "passagem": "in Eccli. 16,28 (Commentaria in Ecclesiasticum (ed. Vivès; OCR do archive.org))", "texto": "Em tão grande multidão de céus, estrelas e planetas, ainda que se movam com movimentos contrários e rapidíssimos e estejam vizinhos e como que unidos uns aos outros, é tal a ordem de cada um, tal a subordinação e a concórdia de cada qual com os demais, que um não aperta, não estreita, não altera nem impede o outro; cada um avança, ou antes corre, na sua ordem, ileso, inteiro e constante, como soldados num exército bem ordenado.", "link": "https://archive.org/details/commentariainscr09lapi", "original": "In tanta multitudine coelorum, siderum et planetarum, esto moveantur contrariis et celerrimis motibus, sintque invicem contigui et quasi continui, tantus tamen singulorum est ordo, tanta cujusque cum caeteris subordinatio et concordia, ut unum non premat, arctet, alterat vel impediat aliud; sed quodque suo ordine illaese, integre et constanter incedat, imo currat, perinde ac milites in acie rite ordinata."},
+      {"id": "dionisio-alexandria-terra-cheia-de-bens", "autor": "São Dionísio de Alexandria", "sobre": "bispo de Alexandria († c. 264), discípulo de Orígenes", "obra": "Sobre a natureza, citado por Eusébio (Praeparatio evangelica)", "passagem": "XIV, 27, 11-12 (Eusébio, Praeparatio evangelica (PG 21))", "texto": "Pois diz: «Depois disto o Senhor olhou para a terra e a encheu dos seus bens; cobriu a sua face com a vida de todo ser vivo». Se não são de todo cegos, que observem a variadíssima multidão dos seres vivos, os terrestres, os que voam, os aquáticos, e compreendam como se mostrou verdadeiro o testemunho do Senhor no julgamento de todas as coisas: «E todas as coisas, segundo a sua ordem, apareceram boas».", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/", "original": "«Μετὰ ταῦτα γάρ φησι κύριος εἰς τὴν γῆν ἐπέβλεψε καὶ ἐνέπλησεν αὐτὴν τῶν ἀγαθῶν αὐτοῦ· ψυχὴν παν14.27.12 τὸς ζῴου ἐκάλυψε τὸ πρόσωπον αὐτῆς.» εἰ δὲ μὴ σφόδρα τυφλώττουσιν, ἐπισκεψάσθωσαν τὴν παμποίκιλον τῶν ζῴων πολυπλήθειαν, τὰ χερσαῖα, τὰ πτηνά, τὰ ἔνυδρα, καὶ κατανοησάτωσαν ὡς ἀληθὴς ἐπὶ τῇ πάντων κρίσει γέγονεν ἡ μαρτυρία τοῦ δεσπότου· «Καὶ πάντα κατὰ τὴν αὐτοῦ πρόσταξιν πέφηνε καλά.»"}
+     ]
+    }
+   ]
+  }
+ }
 }
