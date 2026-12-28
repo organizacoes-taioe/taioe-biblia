@@ -1,0 +1,32 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0674 (cc 7329): citação «Isai. XLVI, 8» (v. 8)
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1472 (cc 21385): citação «Isai. XLVI, 4» (v. 4)
+- Ambrosius Mediolanensis, De institutione virginis, col. 0315C (cc 21372): citação «Esai. XLVI, 4» (v. 4)
+- Ambrosius Mediolanensis, De fide, col. 0546B (cc 21369): citação «Esai. XLVI, 5» (v. 5)
+- Hieronymus Stridonensis, Commentaria in Matthaeum, col. 0179D (cc 7191): citação «Isai. XLVI»
+- Hieronymus Stridonensis, Epistulae 120-154 [CSEL], col. 62 (cc 14952): citação «Esai. 46, 8» (v. 8)
+- Gregorius I, Moralia II, col. 0385D (cc 8054): citação «Isai. XLVI, 8» (nota de Migne) (v. 8)
+- Gregorius I, Expositio in psalmos poenitentiales, col. 0645D (cc 8104): citação «Isai. XLVI, 8» (v. 8)
+- Gregorius I, Epistolae, col. 0449B (cc 8064): citação «Isai. XLVI, 8» (v. 8)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0764C (cc 21445): citação «Isai. XLVI, 1» (nota de Migne) (v. 1)
+- Tertullianus, Adversus Marcionem, col. 0514B (cc 63): citação «Is. XLVI, 12» (v. 12)
+- Hildefonsus Toletanus, De perpetua virginitate S. Mariae, col. 0068D (cc 8580): texto do livro: «qui longe estis a iustitia» (v. 13)
+- Hildefonsus Toletanus, De perpetua virginitate S. Mariae, col. 0069A (cc 8580): citação «Isai. XLVI»
+- Joannes Cassianus, Collationes, col. 0792B (cc 7530): citação «Isaiae XLVI» (v. 10)
+- Fulgentius Ruspensis, Libri ad Trasimundum, col. 0293A (cc 7812): citação «Isai. XLVI, 13» (v. 13)
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0228C (cc 21404): citação «Isai. XLVI, 10» (v. 10)
+- Bernardus Claraevallensis, In rogationibus, col. 0297D (cc 11247): citação «Isai. XLVI, 8» (v. 8)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0740D (cc 11257): citação «Isai. XLVI, 8» (nota de Migne) (v. 8)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0739A (cc 11257): citação «Isai. XLVI, 8» (v. 8)
+- Bernardus Claraevallensis, De conversione, col. 0839A (cc 11194): citação «Isa. XLVI, 8» (v. 8)
+- Petrus Damianus, Antilogus contra Judaeos ad Honestum, col. 0046B (cc 10061): citação «Isai. XLVI» (nota de Migne) (v. 11)
+- Rupertus Tuitiensis, Commentaria in Cantica canticorum, col. 0840B (cc 10876): texto do livro: «audite me domus iacob et» (v. 3)
+- Auctor incertus, Breviarium, col. 0159A (cc 8228): texto do livro: «audite me domus iacob et» (v. 6)
+- Rabanus Maurus, Commentaria in Paralipomena, col. 0386D (cc 8903): citação «Isai. XLVI» (nota de Migne) (v. 13)
+- Hildebertus Cenomanensis, Sermones, col. 0379B (cc 10940): citação «Isa. XLVI, 13» (nota de Migne) (v. 13)
+- Petrus Cluniacensis, Adversus Judaeos, col. 0616D (cc 11410): citação «Isa. XLVI» (v. 10)
+- Autores latinos medievais (vários): mais 26 lugar(es) que citam ou tratam Is 46, fora do teto.
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0362A (cc 7736): citação «Isai. XLVI, 10» (nota de Migne) (v. 10) — fora da comunhão; não vai ao site
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0356A (cc 7736): citação «Isai. XLVI, 3» (nota de Migne) (v. 3) — fora da comunhão; não vai ao site
+- Lucifer Calaritanus, Pro S. Athanasio, col. 0876C (cc 6935): citação «Is. XLVI, 12» (v. 12) — fora da comunhão; não vai ao site

@@ -1,0 +1,8 @@
+# Pistas (gregos-citacoes)
+
+- São João Crisóstomo (c. 349–407; há obras atribuídas): mais 2 passagem(ns) que citam Is 58, fora do teto de 12: Expositiones in Psalmos, ~col. 27.72 da PG; arquivo g-expositiones-in-psalmos; Expositiones in Psalmos, ~col. 55.449 da PG; arquivo crisx-Expositiones-in-Psalmos
+- Constituições Apostólicas: 1 trecho(s) que só encadeiam citações de Is 58, sem explicar: ∆ιαταγαὶ τῶν ἁγίων ἀποστόλων διὰ Κλήμεντος τοῦ Ῥωμαίων ἐπισκόπου τε, ~col. ? (const-Constitutiones-Apostolorum)
+- Dídimo, o Cego: 1 trecho(s) que só encadeiam citações de Is 58, sem explicar: Commentarii in Zacchariam, ~col. ? (didimo-Commentarii-in-Zacchariam)
+- São João Damasceno (atribuído): Sacra parallela (florilégio): 5 trecho(s) que só encadeiam citações de Is 58, sem explicar: Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1457 (dam-Sacra-parallela); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1457 (dam-Sacra-parallela-recensiones-secundum-alphabeti); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 96.192 (dam-Sacra-parallela-recensiones-secundum-alphabeti); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 96.200 (dam-Sacra-parallela-recensiones-secundum-alphabeti); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 96.265 (dam-Sacra-parallela-recensiones-secundum-alphabeti)
+- São João Damasceno (c. 675–749): 1 trecho(s) que só encadeiam citações de Is 58, sem explicar: Vita Barlaam et Joasaph, ~col. ? (dam-Vita-Barlaam-et-Joasaph)
+- São Teófilo de Antioquia (séc. II): 1 trecho(s) que só encadeiam citações de Is 58, sem explicar: ΘEOΦIΛOΥ ΠΡOΣ AΥΤOΛΥΚOΝ, ~col. ? (teofa-Ad-Autolycum)

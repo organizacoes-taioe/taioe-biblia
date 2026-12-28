@@ -1,0 +1,62 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Speculum de Scriptura sacra, col. 0932 (cc 7313): frase «requiescet super eum spiritus domini» (v. 2)
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1960 (cc 21385): frase «requiescet super eum spiritus dei» (v. 2)
+- Augustinus Hipponensis, De gratia et libero arbitrio, col. 0904 (cc 7476): frase «requiescet super eum spiritus sapientiae» (v. 2)
+- Augustinus Hipponensis, In Joannis evangelium tractatus CXXIV, col. 1963 (cc 7323): texto do livro: «sapientie et intellectus spiritus consilii» (v. 2)
+- Augustinus Hipponensis, Sermones de diversis, col. 1524 (cc 7342): texto do livro: «spiritus sapientie et intellectus spiritus» (v. 2)
+- Augustinus Hipponensis, Sermones 1, col. 0957 (cc 7504): citação «Isai. XI, 2» (v. 2)
+- Santo Agostinho (354–430): mais 9 lugar(es) que citam ou tratam Is 11, fora do teto.
+- Ambrosius Mediolanensis, Expositio Evangelii secundum Lucam, col. 1592B (cc 6965): citação «Esai XI, 1» (v. 1)
+- Ambrosius Mediolanensis, Commentarius in Cantica canticorum, col. 1938A (cc 6963): citação «Esai. XI, 2» (v. 2)
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1265A (cc 6966): citação «Esai. XI, 2» (v. 2)
+- Ambrosius Mediolanensis, De institutione virginis, col. 0321A (cc 21372): citação «Esai. XI, 1» (v. 1)
+- Ambrosius Mediolanensis, Expositio Evangelii secundum Lucam, col. 1592A (cc 6965): texto do livro: «uirga de radice iesse et» (v. 1)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 0970D (cc 6956): citação «Esai. XI, 13» (v. 13)
+- Santo Ambrósio (c. 340–397): mais 6 lugar(es) que citam ou tratam Is 11, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Zachariam, col. 1439C (cc 7181): citação «Isa. XI, 1» (nota de Migne) (v. 1)
+- Hieronymus Stridonensis, Commentaria in Job, col. 0752C (cc 7190): frase «requiescet super eum spiritus dei» (v. 2)
+- Hieronymus Stridonensis, Commentaria in Job, col. 0783A (cc 7190): texto do livro: «et delectabitur infans ab ubere» (v. 8)
+- Hieronymus Stridonensis, Epistolae, col. 0574 (cc 7132): texto do livro: «uirga de radice iesse et» (v. 1)
+- Hieronymus Stridonensis, Commentaria in Matthaeum, col. 0029A (cc 7191): citação «Isai. XI, 1» (v. 1)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 515 (cc 14951): citação «Esai. 11, 1» (v. 1)
+- São Jerônimo (c. 347–420), fora do comentário: mais 13 lugar(es) que citam ou tratam Is 11, fora do teto.
+- Gregorius I, Commentarii in librum I Regum, col. 0461B (cc 21352): citação «Isai. XI, 2» (nota de Migne) (v. 2)
+- Gregorius I, Moralia II, col. 0519A (cc 8054): frase «egredietur virga de radice jesse» (v. 1)
+- Gregorius I, Commentarii in librum I Regum, col. 0025D (cc 21352): citação «Isa. XI, 1» (v. 1)
+- Gregorius I, Commentarii in librum I Regum, col. 0454A (cc 21352): frase «requiescet super eum spiritus domini» (v. 2)
+- Gregorius I, Homiliae in Ezechielem, col. 0974C (cc 21412): citação «Isai. XI, 6» (v. 6)
+- Gregorius I, Homiliae in Ezechielem, col. 0835A (cc 21412): frase «repleta est terra scientia domini» (v. 9)
+- São Gregório Magno (c. 540–604): mais 10 lugar(es) que citam ou tratam Is 11, fora do teto.
+- Cyprianus Carthaginensis, Testimonia ad Quirinum [CSEL], col. 76 (cc 15040): frase «requiescet super eum spiritus dei» (v. 2)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0705C (cc 21445): texto do livro: «uirga de radice iesse et» (v. 1)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0706A (cc 21445): citação «Isa. XI, 1» (v. 1)
+- Tertullianus, Adversus Judaeos, col. 0623C (cc 62): citação «Is., XI, 1» (v. 1)
+- Tertullianus, Adversus Marcionem, col. 0488C (cc 63): citação «Is., XI, 1» (nota de Migne) (v. 1)
+- Tertullianus, Adversus Marcionem, col. 0512C (cc 63): citação «Is. XI» (nota de Migne) (v. 15)
+- Tertullianus, Adversus Marcionem, col. 0345A (cc 63): texto do livro: «spiritus sapientie et intellectus spiritus» (v. 2)
+- Tertullianus, Adversus Marcionem, col. 0420C (cc 63): citação «Is., XI, 8» (v. 8)
+- Fulgentius Ruspensis, Epistolae, col. 0418C (cc 7809): frase «egredietur virga de radice jesse» (v. 1)
+- Beda, De schematibus et tropis sacrae Scripturae, col. 0184C (cc 8447): citação «Isai. XI» (v. 1)
+- Beda, Allegorica expositio in Cantica canticorum, col. 1101C (cc 8455): citação «Isai. XI» (v. 1)
+- Beda, In Evangelium S. Joannis, col. 0925D (cc 8469): citação «Isai. XI» (nota de Migne) (v. 2)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0283C (cc 21450): citação «Esa. XI, 1» (v. 1)
+- Beda, De tabernaculo et vestibus sacerdotum, col. 0410B (cc 8463): frase «egredietur virga de radice jesse» (v. 1)
+- Padres latinos e escritores antigos (vários): mais 37 lugar(es) que citam ou tratam Is 11, fora do teto.
+- Bernardus Claraevallensis, De laude novae militiae, col. 0937D (cc 11199): texto do livro: «in die illa radix iesse» (v. 10)
+- Bernardus Claraevallensis, De laudibus Virginis Matris, col. 0063D (cc 11211): frase «egredietur virga de radice jesse» (v. 1)
+- Bernardus Claraevallensis, In annuntiatione B. V. Mariae, col. 0392C (cc 11223): citação «Isai. XI, 1» (v. 1)
+- Bernardus Claraevallensis, De consideratione, col. 0801C (cc 21366): citação «Isai. XI, 1» (v. 1)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0964C (cc 11258): citação «Isai. XI, 1» (v. 1)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0793A (cc 11258): citação «Isai. XI, 10» (v. 10)
+- São Bernardo de Claraval (1090–1153): mais 3 lugar(es) que citam ou tratam Is 11, fora do teto.
+- Rupertus Tuitiensis, Commentaria in Apocalypsim, col. 0835D (cc 10882): citação «Isa. XI» (nota de Migne) (v. 2)
+- Auctor incertus (Hieronymus Stridonensis?), Epistolae, col. 0302C (cc 7258): frase «egredietur virga de radice jesse» (v. 1)
+- Carolus Magnus, De imaginibus, col. 1041C (cc 8629): frase «requiescet super eum spiritus domini» (v. 2)
+- Rupertus Tuitiensis, Commentaria in duodecim prophetas minores, col. 0636D (cc 10877): citação «Isa. XI» (v. 15)
+- Petrus Lombardus, Sententiae, col. 0824 (cc 11468): frase «egredietur virga de radice jesse» (v. 1)
+- Bruno Astensis, Expositio in Pentateuchum, col. 0314C (cc 21403): frase «egredietur virga de radice jesse» (v. 1)
+- Autores latinos medievais (vários): mais 241 lugar(es) que citam ou tratam Is 11, fora do teto.
+- Novatianus, De trinitate, col. 0901A (cc 100): texto do livro: «uirga de radice iesse et» (v. 1) — fora da comunhão; não vai ao site
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0367B (cc 7736): citação «Isai. XI, 18» (nota de Migne) (v. 18) — fora da comunhão; não vai ao site
+- Novatianus, De trinitate, col. 0944C (cc 100): citação «Isa. XI, 2» (v. 2) — fora da comunhão; não vai ao site

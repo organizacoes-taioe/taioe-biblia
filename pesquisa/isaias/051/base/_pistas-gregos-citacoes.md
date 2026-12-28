@@ -1,0 +1,7 @@
+# Pistas (gregos-citacoes)
+
+- São João Crisóstomo (c. 349–407; há obras atribuídas): mais 3 passagem(ns) que citam Is 51, fora do teto de 12: Expositiones in Psalmos, ~col. 55.318 da PG; arquivo crisx-Expositiones-in-Psalmos; In Joannem (homiliae 1-88), ~col. 59.227 da PG; arquivo crisx-In-Joannem; In epistulam ii ad Corinthios (homiliae 1-30), ~col. 61.485 da PG; arquivo crisx-In-epistulam-ii-ad-Corinthios
+- Eusébio de Cesareia (c. 260–339): 1 trecho(s) que só encadeiam citações de Is 51, sem explicar: Historia ecclesiastica, ~col. ? (euseb-Historia-ecclesiastica)
+- Santo Epifânio de Salamina (c. 315–403): 1 trecho(s) que só encadeiam citações de Is 51, sem explicar: Testimonia ex divinis et sacris scripturis, ~col. ? (epif-Testimonia-ex-divinis-et-sacris-scripturis)
+- São Cirilo de Alexandria (c. 376–444): 2 trecho(s) que só encadeiam citações de Is 51, sem explicar: Thesaurus de sancta consubstantiali trinitate, ~col. 75.632 (g-cirilo-thesaurus2); Thesaurus de sancta consubstantiali trinitate, ~col. 75.636 (g-cirilo-thesaurus2)
+- São João Damasceno (atribuído): Sacra parallela (florilégio): 2 trecho(s) que só encadeiam citações de Is 51, sem explicar: Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1116 (dam-Sacra-parallela); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1116 (dam-Sacra-parallela-recensiones-secundum-alphabeti)

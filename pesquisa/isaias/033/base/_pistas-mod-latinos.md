@@ -1,0 +1,41 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, De Genesi ad litteram, col. 0351 (cc 7302): citação «Isai. XXXIII, 5» (v. 5)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1025A (cc 6956): citação «Esai., XXXIII, 1» (v. 1)
+- Ambrosius Mediolanensis, Expositio Evangelii secundum Lucam, col. 1785D (cc 6965): citação «Esai. XXXIII, 22» (v. 22)
+- Hieronymus Stridonensis, Excerpta de aliquot Palestinae locis, col. 0933D (cc 7159): citação «Isai. XXXIII» (v. 9)
+- Hieronymus Stridonensis, Commentaria in Michaeam, col. 1165A (cc 21349): citação «Isai. XXXIII, 18» (nota de Migne) (v. 18)
+- Hieronymus Stridonensis, De situ et nominibus locorum Hebraicorum, col. 0922B (cc 7154): citação «Isai. XXXIII, 9» (nota de Migne) (v. 9)
+- Hieronymus Stridonensis, Commentaria in Matthaeum, col. 0215D (cc 7191): citação «Isai. XXXIII, 16» (v. 16)
+- Hieronymus Stridonensis, Epistulae 120-154 [CSEL], col. 139 (cc 14952): citação «Esai. 33,15» (v. 15)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0467D (cc 21347): citação «Isai. XXXIII, 16» (v. 16)
+- São Jerônimo (c. 347–420), fora do comentário: mais 1 lugar(es) que citam ou tratam Is 33, fora do teto.
+- Gregorius I, Moralia II, col. 0630A (cc 8054): frase «regem in decore suo videbunt» (v. 17)
+- Gregorius I, Homiliae in Evangelia, col. 1091D (cc 8053): citação «Isai. XXXIII, 15» (v. 15)
+- Gregorius I, Commentarii in librum I Regum, col. 0448D (cc 21352): texto do livro: «in excelsis habitabit munimenta saxorum» (v. 16)
+- Gregorius I, Moralia, col. 0888D (cc 21427): citação «Isai. XXXIII, 15» (v. 15)
+- Gregorius I, Commentarii in librum I Regum, col. 0344C (cc 21352): citação «Isa. XXXIII, 15» (v. 15)
+- Gregorius I, Homiliae in Ezechielem, col. 1070C (cc 21412): citação «Isai. XXXIII, 17» (v. 17)
+- São Gregório Magno (c. 540–604): mais 1 lugar(es) que citam ou tratam Is 33, fora do teto.
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0720B (cc 21445): citação «Isa. XXXIII, 14» (nota de Migne) (v. 14)
+- Tertullianus, Adversus Marcionem, col. 0444A (cc 63): citação «Is. XXXIII, 14» (v. 14)
+- Tertullianus, De idololatria, col. 0695A (cc 46): citação «Is., XXXIII»
+- Beda, Allegorica expositio in Cantica canticorum, col. 1096A (cc 8455): citação «Isai. XXXIII» (v. 17)
+- Joannes Cassianus, Collationes, col. 0865B (cc 7530): citação «Isa. XXXIII» (v. 6)
+- Beda, Homiliae, col. 0286A (cc 8509): texto do livro: «diuitie salutis sapientia et scientia» (v. 6)
+- Beda, Homiliae, col. 0097A (cc 8509): citação «Isa. XXXIII» (v. 17)
+- Beda, In Evangelium S. Matthaei, col. 0043D (cc 8472): citação «Isai. XXXIII» (v. 1)
+- Isidorus Hispalensis, Sententiae, col. 0726C (cc 8218): citação «Isai. XXXIII, 15» (v. 15)
+- Padres latinos e escritores antigos (vários): mais 3 lugar(es) que citam ou tratam Is 33, fora do teto.
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0950B (cc 11258): frase «regem in decore suo videbunt» (v. 17)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0835C (cc 11258): citação «Isa. XXXIII, 15» (v. 15)
+- Bernardus Claraevallensis, In annuntiatione B. V. Mariae, col. 0387D (cc 11223): citação «Isai. XXXIII, 7» (v. 7)
+- Bernardus Claraevallensis, In ascensione Domini, col. 0315D (cc 11224): citação «Isa. XXXIII, 17» (v. 17)
+- Rupertus Tuitiensis, Commentarius in Job, col. 1177A (cc 10878): citação «Isa. XXXIII» (nota de Migne) (v. 16)
+- Rupertus Tuitiensis, Commentaria in Joannem, col. 0707A (cc 10883): citação «Isa. XXXIII» (v. 16)
+- Auctor incertus, Sermones, col. 0985D (cc 11103): citação «Isa. XXXIII» (nota de Migne) (v. 14)
+- Auctor incertus, Breviarium, col. 0155A (cc 8228): frase «regem in decore suo videbunt» (v. 17)
+- Prudentius Trecensis, De praedestinatione, col. 1303C (cc 9051): texto do livro: «ponderans ubi doctor paruulorum populum» (v. 19)
+- Henricus de Castro Marsiaco, De peregrinante civitate Dei, col. 0290B (cc 11664): citação «Isa. XXXIII» (v. 21)
+- Autores latinos medievais (vários): mais 66 lugar(es) que citam ou tratam Is 33, fora do teto.
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0414A (cc 7736): citação «Isai. XXXIII, 22» (v. 22) — fora da comunhão; não vai ao site

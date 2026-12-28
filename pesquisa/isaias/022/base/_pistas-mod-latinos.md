@@ -1,0 +1,30 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1691 (cc 21385): citação «Isai. XXII, 13» (v. 13)
+- Ambrosius Mediolanensis, De interpellatione Job et David, col. 0834D (cc 6955): citação «Esai. XXII, 13» (v. 13)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1163A (cc 6956): citação «Esai. XXII, 13» (v. 13)
+- Ambrosius Mediolanensis, Expositio Evangelii secundum Lucam, col. 1777B (cc 6965): citação «Esai. XXII, 1» (v. 1)
+- Ambrosius Mediolanensis, De Elia et jejunio, col. 0721B (cc 21358): citação «Esai. XXII, 13» (v. 13)
+- Hieronymus Stridonensis, Commentaria in Zachariam, col. 1491C (cc 7181): citação «Isai. XXII»
+- Hieronymus Stridonensis, Commentaria in Osee, col. 0887B (cc 21350): citação «Isa. XXII, 1» (v. 1)
+- Hieronymus Stridonensis, Commentarius in Ecclesiasten, col. 1038C (cc 7151): citação «Isai. XXII, 31» (v. 31)
+- Hieronymus Stridonensis, Commentaria in Jeremiam, col. 0810C (cc 7171): citação «Isa. XXII, 1» (v. 1)
+- Hieronymus Stridonensis, Commentaria in Jeremiam, col. 0886D (cc 7171): citação «Isai. XXII»
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 277 (cc 14951): citação «Esai. 22, 22» (v. 22)
+- São Jerônimo (c. 347–420), fora do comentário: mais 3 lugar(es) que citam ou tratam Is 22, fora do teto.
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0766A (cc 21445): citação «Isa. XXII, 13» (nota de Migne) (v. 13)
+- Isidorus Hispalensis, Sententiae, col. 0648C (cc 8218): citação «Isai. XXII, 13» (v. 13)
+- Ambrosiaster, Commentaria in Epistolam ad Corinthios Primam, col. 0266D (cc 6984): citação «Esai. XXII, 13» (nota de Migne) (v. 13)
+- Optatus Milevitanus, De schismate Donatistarum, col. 0993A (cc 6892): citação «Is. XXII, 4» (v. 4)
+- Petrus Chrysologus, Sermones, col. 0522B (cc 7597): citação «Isai. XXII»
+- Optatus Milevitanus, De schismate Donatistarum, col. 0992A (cc 6892): citação «Is. 22» (v. 11)
+- Optatus Milevitanus, De schismate Donatistarum, col. 1017B (cc 6892): citação «Esai. XXII, 2» (v. 2)
+- Padres latinos e escritores antigos (vários): mais 3 lugar(es) que citam ou tratam Is 22, fora do teto.
+- Bernardus Claraevallensis, Sermones de diversis, col. 0539A (cc 11257): citação «Isai. XXII, 13» (v. 13)
+- Rupertus Tuitiensis, Commentarius in Matthaeum, col. 1501A (cc 10879): citação «Isa. XXII» (nota de Migne) (v. 13)
+- Balduinus Cantuariensis, De sacramento altaris, col. 0746D (cc 11650): citação «Isai. XXII» (nota de Migne) (v. 13)
+- Auctor incertus, Breviarium, col. 0071A (cc 8228): frase «dabo clavem domus david» (v. 22)
+- Rabanus Maurus, Commentaria in Jeremiam, col. 1082B (cc 8921): citação «Isa. XXII» (v. 13)
+- Auctor incertus, Breviarium, col. 0070D (cc 8228): texto do livro: «ingredere ad eum qui habitat» (v. 16)
+- Petrus Cantor, Verbum abbreviatum, col. 0186D (cc 11698): texto do livro: «eum qui habitat in tabernaculo» (v. 18)
+- Autores latinos medievais (vários): mais 27 lugar(es) que citam ou tratam Is 22, fora do teto.

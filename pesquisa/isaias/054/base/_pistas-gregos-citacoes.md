@@ -1,0 +1,4 @@
+# Pistas (gregos-citacoes)
+
+- Eusébio de Cesareia (c. 260–339): 1 trecho(s) que só encadeiam citações de Is 54, sem explicar: Historia ecclesiastica, ~col. ? (euseb-Historia-ecclesiastica)
+- São João Damasceno (atribuído): Sacra parallela (florilégio): 5 trecho(s) que só encadeiam citações de Is 54, sem explicar: Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1477 (dam-Sacra-parallela); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1477 (dam-Sacra-parallela-recensiones-secundum-alphabeti); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 96.217 (dam-Sacra-parallela-recensiones-secundum-alphabeti); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 96.353 (dam-Sacra-parallela-recensiones-secundum-alphabeti); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 96.428 (dam-Sacra-parallela-recensiones-secundum-alphabeti)

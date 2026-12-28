@@ -1,0 +1,5 @@
+# Pistas (mod-tomas)
+
+- Santo Tomás, Super Psalmo 32 n. 15: Is 31,1 («…bundantia autem virtutis suae non salvabitur, idest rerum exteriorum: Prov. 11: qui confidit in divitiis suis, corruet: Isa. 31: vae qui descendunt in Aegyptum ad auxilium in equis sperantes. Mystice, moraliter et allegorice sic exponitu…») — https://www.corpusthomisticum.org/cps31.html
+- Santo Tomás, Super Psalmo 6 n. 7: Is 31,6 («…abere vehementiam doloris, plus quam habuerit delectationem in peccato. Tertio conversionem ad Deum: unde convertantur; Isa. 31: convertimini sicut in profundum recesseratis filii Israel. Et quarto erubescentiam, erubescant et conturbent…») — https://www.corpusthomisticum.org/cps02.html
+- Santo Tomás, Super Psalmo 4 n. 7: Is 31,? («…aesenti vita dicitur justus stare in bono, propter quatuor. Primo, quia non impeditur exterius: et ideo dicit: in pace. Isai. 31: sedebit populus meus in pulchritudine pacis et cetera. Secundo ex immutatione rerum habitarum, quia hoc semp…») — https://www.corpusthomisticum.org/cps02.html

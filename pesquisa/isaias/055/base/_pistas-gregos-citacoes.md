@@ -1,0 +1,6 @@
+# Pistas (gregos-citacoes)
+
+- Autor grego não identificado: cita Is 55 em Quaestiones in scripturam sacram (não cortado).
+- São João Crisóstomo (c. 349–407; há obras atribuídas): 1 trecho(s) que só encadeiam citações de Is 55, sem explicar: Ad Stagirium a daemone vexatum, ~col. 47.436 (crisx-Ad-Stagirium-a-daemone-vexatum)
+- São João Damasceno (atribuído): Sacra parallela (florilégio): 5 trecho(s) que só encadeiam citações de Is 55, sem explicar: Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1265 (dam-Sacra-parallela); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1265 (dam-Sacra-parallela-recensiones-secundum-alphabeti); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1416 (dam-Sacra-parallela-recensiones-secundum-alphabeti); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1420 (dam-Sacra-parallela-recensiones-secundum-alphabeti); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1569 (dam-Sacra-parallela-recensiones-secundum-alphabeti)
+- São Teófilo de Antioquia (séc. II): 1 trecho(s) que só encadeiam citações de Is 55, sem explicar: ΘEOΦIΛOΥ ΠΡOΣ AΥΤOΛΥΚOΝ, ~col. ? (teofa-Ad-Autolycum)

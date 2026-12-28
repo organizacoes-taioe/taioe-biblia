@@ -1,0 +1,63 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Quaestiones in Heptateuchum, col. 0563 (cc 7312): frase «magni consilii angelus» (v. 6)
+- Augustinus Hipponensis, In Joannis evangelium tractatus CXXIV, col. 1596 (cc 7323): frase «magni consilii angelus» (v. 6)
+- Augustinus Hipponensis, Sermones de Scripturis, col. 0064 (cc 7334): frase «magni consilii angelus» (v. 6)
+- Augustinus Hipponensis, De Trinitate, col. 0860 (cc 7441): frase «magni consilii angelus» (v. 6)
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0314 (cc 7329): citação «Isai. IX, 6» (nota de Migne) (v. 5)
+- Augustinus Hipponensis, Quaestiones in Heptateuchum, col. 0597 (cc 7312): frase «magni consilii angelus» (v. 6)
+- Santo Agostinho (354–430): mais 7 lugar(es) que citam ou tratam Is 9, fora do teto.
+- Ambrosius Mediolanensis, Expositio Evangelii secundum Lucam, col. 1592B (cc 6965): citação «Esai. IX, 6» (nota de Migne) (v. 5)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1112B (cc 6956): citação «Esai. IX, 1» (v. 18)
+- Ambrosius Mediolanensis, De interpellatione Job et David, col. 0818C (cc 6955): frase «magni consilii angelus» (v. 6)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 0940A (cc 6956): citação «Esai. IX, 1» (v. 5)
+- Ambrosius Mediolanensis, Expositio Evangelii secundum Lucam, col. 1572B (cc 6965): citação «Esai. IX, 6» (v. 5)
+- Ambrosius Mediolanensis, Expositio Evangelii secundum Lucam, col. 1625B (cc 6965): citação «Esai. IX, 1» (nota de Migne) (v. 1)
+- Santo Ambrósio (c. 340–397): mais 20 lugar(es) que citam ou tratam Is 9, fora do teto.
+- Hieronymus Stridonensis, Evangelium secundum Matthaeum, col. 0542B (cc 7248): texto do livro: «in tenebris uidit lucem magnam» (v. 1)
+- Hieronymus Stridonensis, Commentaria in Aggaeum, col. 1399D (cc 7176): citação «Isai. IX, 6» (v. 5)
+- Hieronymus Stridonensis, Commentaria in Malachiam, col. 1564D (cc 7178): frase «magni consilii angelus» (v. 6)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0086C (cc 21347): frase «magni consilii angelus» (v. 6)
+- Hieronymus Stridonensis, Commentaria in Michaeam, col. 1192B (cc 21349): frase «magni consilii angelus» (v. 6)
+- Hieronymus Stridonensis, Commentaria in Michaeam, col. 1224D (cc 21349): citação «Isai, IX, 2» (v. 1)
+- São Jerônimo (c. 347–420), fora do comentário: mais 10 lugar(es) que citam ou tratam Is 9, fora do teto.
+- Gregorius I, Homiliae in Ezechielem, col. 0792C (cc 21412): frase «parvulus natus est nobis» (v. 6)
+- Gregorius I, Commentarii in librum I Regum, col. 0465B (cc 21352): frase «parvulus natus est nobis» (v. 6)
+- Gregorius I, Regula pastoralis, col. 0070C (cc 21435): citação «Isai. IX, 13» (nota de Migne) (v. 12)
+- Gregorius I, Moralia, col. 0884C (cc 21427): citação «Isai. IX, 6» (v. 5)
+- Gregorius I, Moralia, col. 0891B (cc 21427): citação «Isai. IX, 5» (nota de Migne) (v. 4)
+- Gregorius I, Homiliae in Ezechielem, col. 1044C (cc 21412): citação «Isai. IX, 10» (v. 9)
+- São Gregório Magno (c. 540–604): mais 7 lugar(es) que citam ou tratam Is 9, fora do teto.
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0715C (cc 21445): citação «Isa. IX, 5» (v. 4)
+- Tertullianus, Adversus Marcionem, col. 0369B (cc 63): citação «Is., IX, 1» (v. 1)
+- Tertullianus, Adversus Judaeos, col. 0628B (cc 62): citação «Isa. IX, 6» (nota de Migne) (v. 5)
+- Tertullianus, Adversus Marcionem, col. 0347C (cc 63): citação «Is. IX, 6» (v. 5)
+- Tertullianus, De carne Christi, col. 0777B (cc 67): frase «magni consilii angelus» (v. 6)
+- Leo I, Sermones, col. 0243B (cc 7631): citação «Isai. IX, 2» (nota de Migne) (v. 1)
+- Beda, Allegorica expositio in Samuelem, col. 0605C (cc 8459): citação «Esa. IX» (v. 5)
+- Leo I, Sermones, col. 0229A (cc 7631): citação «Isai. IX, 2» (nota de Migne) (v. 1)
+- Beda, Allegorica expositio in Parabolas Salomonis, col. 0937B (cc 8458): citação «Isa. IX» (v. 6)
+- Gaudentius Brixiensis, Sermones, col. 0893C (cc 7088): citação «Is. IX» (nota de Migne) (v. 1)
+- Fulgentius Ruspensis, Epistolae, col. 0446B (cc 7809): frase «magni consilii angelus» (v. 6)
+- Padres latinos e escritores antigos (vários): mais 61 lugar(es) que citam ou tratam Is 9, fora do teto.
+- Bernardus Claraevallensis, In circumcisione Domini, col. 0136B (cc 11227): citação «Isa. IX, 6» (v. 5)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0676A (cc 11257): citação «Isa. IX, 6» (v. 5)
+- Bernardus Claraevallensis, De adventu Domini, col. 0052C (cc 11210): citação «Isa. IX, 4» (v. 3)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0993D (cc 11258): citação «Isa. IX, 6» (nota de Migne) (v. 5)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0844B (cc 11258): citação «Isai. IX, 6» (v. 5)
+- Bernardus Claraevallensis, In annuntiatione B. V. Mariae, col. 0388B (cc 11223): frase «magni consilii angelus» (v. 6)
+- São Bernardo de Claraval (1090–1153): mais 16 lugar(es) que citam ou tratam Is 9, fora do teto.
+- Gerhohus Reicherspergensis, Epistola ad Eberhardum, col. 1065B (cc 11477): citação «Isa. IX, 6» (v. 5)
+- Petrus Damianus, Dialogus inter Judaeum et Christianum ad Honestum, col. 0061D (cc 10114): citação «Isa. IX» (nota de Migne) (v. 6)
+- Auctor incertus, Sermones, col. 1092A (cc 11103): citação «Isai. IX» (v. 5)
+- Innocentius III, Sermones de sanctis, col. 0486A (cc 11835): citação «Isa. IX» (v. 5)
+- Auctor incertus, Breviarium, col. 0122A (cc 8228): texto do livro: «est terra zabulon et terra» (v. 3)
+- Gislebertus Crispinus, Disputatio de fide Christiana, col. 1029A (cc 10666): citação «Isa. IX, 2» (nota de Migne) (v. 1)
+- Autores latinos medievais (vários): mais 325 lugar(es) que citam ou tratam Is 9, fora do teto.
+- Novatianus, De trinitate, col. 0940C (cc 100): citação «Isa. IX, 6» (nota de Migne) (v. 5) — fora da comunhão; não vai ao site
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0413B (cc 7736): texto do livro: «natus est nobis filius datus» (v. 5) — fora da comunhão; não vai ao site
+- Novatianus, De trinitate, col. 0921C (cc 100): citação «Isa. IX, 6» (v. 5) — fora da comunhão; não vai ao site
+- Novatianus, De trinitate, col. 0919D (cc 100): frase «magni consilii angelus» (v. 6) — fora da comunhão; não vai ao site
+- Novatianus, De trinitate, col. 0941A (cc 100): frase «magni consilii angelus» (v. 6) — fora da comunhão; não vai ao site
+- Novatianus, De trinitate, col. 0951C (cc 100): citação «Isa. IX, 6» (v. 5) — fora da comunhão; não vai ao site
+- Autores fora da comunhão (só pista): mais 1 lugar(es) que citam ou tratam Is 9, fora do teto.

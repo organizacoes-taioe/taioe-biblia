@@ -1,0 +1,40 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, De Trinitate, col. 1057 (cc 7441): citação «Isai. LV, 6» (nota de Migne) (v. 6)
+- Ambrosius Mediolanensis, De Joseph Patriarcha, col. 0659B (cc 21359): citação «Esai. LV, 1» (nota de Migne) (v. 1)
+- Ambrosius Mediolanensis, Epistolarum classis I, col. 1088A (cc 21400): citação «Esai. LV, 1» (v. 1)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0461B (cc 21347): citação «Isa. LV, 4» (v. 4)
+- Gregorius I, Moralia, col. 0540C (cc 21427): citação «Isai. LV, 1» (nota de Migne) (v. 1)
+- Gregorius I, Moralia, col. 0916C (cc 21427): citação «Isai. LV, 6» (nota de Migne) (v. 6)
+- Gregorius I, Expositio in psalmos poenitentiales, col. 0627B (cc 8104): citação «Isa. LV, 10» (v. 10)
+- Gregorius I, Moralia II, col. 0055A (cc 8054): texto do livro: «pro saliunca ascendet abies et» (v. 13)
+- Gregorius I, Moralia II, col. 0037B (cc 8054): citação «Isai. LV, 8» (nota de Migne) (v. 8)
+- Gregorius I, Moralia II, col. 0664D (cc 8054): citação «Isai. LV, 8» (nota de Migne) (v. 8)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0738B (cc 21445): citação «Isa. LV, 6» (nota de Migne) (v. 6)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0691B (cc 21445): citação «Isa. LV, 4» (v. 4)
+- Tertullianus, Adversus Marcionem, col. 0349C (cc 63): citação «Is., LV, 4» (nota de Migne) (v. 4)
+- Tertullianus, Adversus Marcionem, col. 0362B (cc 63): citação «Is. LV, 3» (nota de Migne) (v. 3)
+- Joannes Cassianus, Collationes, col. 0945A (cc 7530): citação «Isaiae LV» (v. 9)
+- Fulgentius Ruspensis, Epistolae, col. 0354C (cc 7809): citação «Isa. LV, 6» (v. 6)
+- Fulgentius Ruspensis, Libri ad Trasimundum, col. 0245A (cc 7812): frase «non enim cogitationes meae cogitationes vestrae» (v. 8)
+- Fulgentius Ruspensis, Libri ad Trasimundum, col. 0245B (cc 7812): citação «Isai. LV, 8» (v. 8)
+- Beda, Expositio super Acta Apostolorum, col. 0974C (cc 8468): citação «Isai. LV» (v. 4)
+- Beda, In Evangelium S. Matthaei, col. 0104C (cc 8472): citação «Isai. LV» (v. 8)
+- Padres latinos e escritores antigos (vários): mais 7 lugar(es) que citam ou tratam Is 55, fora do teto.
+- Bernardus Claraevallensis, Sermones de diversis, col. 0551D (cc 11257): citação «Isai. LV, 6» (v. 6)
+- Bernardus Claraevallensis, In Quadragesima, col. 0175D (cc 11221): citação «Isai. LV, 6» (v. 6)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 1127A (cc 11258): citação «Isa. LV, 12» (nota de Migne) (v. 12)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 1035B (cc 11258): citação «Isa. LV, 12» (nota de Migne) (v. 12)
+- Bernardus Claraevallensis, In psalmum Qui habitat, col. 0186C (cc 11246): citação «Isa. LV, 6» (v. 6)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 1137C (cc 11258): citação «Isa. LV, 12» (v. 12)
+- São Bernardo de Claraval (1090–1153): mais 1 lugar(es) que citam ou tratam Is 55, fora do teto.
+- Rabanus Maurus, Commentaria in libros Regum, col. 0237B (cc 8905): citação «Isai. LV» (nota de Migne) (v. 1)
+- Othlonus S. Emmerammi Ratisponensis, Dialogus de tribus quaestionibus, col. 0097D (cc 10149): citação «Isai. LV» (nota de Migne) (v. 11)
+- Angelomus Luxovensis, Enarrationes in libros Regum, col. 0509C (cc 9034): citação «Isa. LV» (nota de Migne) (v. 2)
+- Philippus de Harveng, Epistolae, col. 0173A (cc 11637): citação «Isa. LV» (nota de Migne) (v. 10)
+- Symphosius Amalarius, De ecclesiasticis officiis, col. 1034D (cc 8847): frase «omnes sitientes, venite ad aquas» (v. 1)
+- Jonas Aurelianus, De institutione regia, col. 0281B (cc 8875): citação «Isa. LV, 6» (nota de Migne) (v. 6)
+- Autores latinos medievais (vários): mais 86 lugar(es) que citam ou tratam Is 55, fora do teto.
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0379A (cc 7736): citação «Isai. LV, 8» (nota de Migne) (v. 8) — fora da comunhão; não vai ao site
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0397A (cc 7736): citação «Isai. LV, 14» (v. 14) — fora da comunhão; não vai ao site
+- Novatianus, De trinitate, col. 0901B (cc 100): citação «Isa. LV, 3» (v. 3) — fora da comunhão; não vai ao site

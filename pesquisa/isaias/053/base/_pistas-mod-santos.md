@@ -1,0 +1,24 @@
+# Pistas (mod-santos)
+
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 7: «Is. 53» — https://archive.org/details/oeuvresdesaintfr07fran
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 11: «como oveja al matadero» — https://archive.org/details/obrascue11luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 11: «como oveja al matadero» — https://archive.org/details/obrascue11luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 8: «varón de dolores» — https://archive.org/details/obrascue08luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 8: «varón de dolores» — https://archive.org/details/obrascue08luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 4: «Isa. 53» — https://archive.org/details/obrascue04luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 4: «Isai. 53» — https://archive.org/details/obrascue04luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 7: «Esai., 53» — https://archive.org/details/obrascue07luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 7: «Esai. 53» — https://archive.org/details/obrascue07luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado): mais 12 trecho(s) sobre Is 53 fora do teto.
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 7: «virum dolorum et scientem infirmitatem» — https://archive.org/details/uvresoratoiresd07boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 7: «homme de douleurs» — https://archive.org/details/uvresoratoiresd07boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 2: «homme de douleurs» — https://archive.org/details/uvresoratoiresd02boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 4: «homme de douleurs» — https://archive.org/details/uvresoratoiresd04boss
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Isai LIII. 11» — https://archive.org/details/operaomnia06bell_0
+- São Roberto Belarmino (1542–1621), Opera omnia (Vivès) t. 6: «Isai. LIII, 11» — https://archive.org/details/operaomnia06bell_0
+- São John Henry Newman (1801–1890), sub5: «Isa. liii. 7» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), parochial volume4 sermon16: «Isai. liii. 2» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), parochial volume6 sermon6: «Isa. liii. 4» — https://www.newmanreader.org/works/
+- Santo Afonso Maria de Ligório (1696–1787), Novena del santo Natale (OCR): «Is. 53» — https://archive.org/details/bub_gb_MmLpQ4XkXdEC
+- Santo Afonso Maria de Ligório (1696–1787), Novena del santo Natale (OCR): «uomo dei dolori» — https://archive.org/details/bub_gb_MmLpQ4XkXdEC
+- Santo Afonso Maria de Ligório (1696–1787), Novena del santo Natale (OCR): «Isa. 53. 5» — https://archive.org/details/bub_gb_MmLpQ4XkXdEC

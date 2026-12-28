@@ -1,0 +1,5 @@
+# Pistas (gregos-citacoes)
+
+- São Cirilo de Alexandria (c. 376–444): 2 trecho(s) que só encadeiam citações de Is 13, sem explicar: Commentarius in xii prophetas minores, ~col. ? (cir-Commentarius-in-xii-prophetas-minores)
+- São João Crisóstomo (c. 349–407; há obras atribuídas): 1 trecho(s) que só encadeiam citações de Is 13, sem explicar: Ad Theodorum lapsum i, ~col. ? (cris-theod1)
+- São João Damasceno (atribuído): Sacra parallela (florilégio): 5 trecho(s) que só encadeiam citações de Is 13, sem explicar: Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1153 (dam-Sacra-parallela); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1153 (dam-Sacra-parallela-recensiones-secundum-alphabeti); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1177 (dam-Sacra-parallela); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1177 (dam-Sacra-parallela-recensiones-secundum-alphabeti); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1180 (dam-Sacra-parallela)

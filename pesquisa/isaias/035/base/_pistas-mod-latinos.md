@@ -1,0 +1,41 @@
+# Pistas (mod-latinos)
+
+- Ambrosius Mediolanensis, Expositio Evangelii secundum Lucam, col. 1821A (cc 6965): citação «Esai. XXXV, 10» (v. 10)
+- Ambrosius Mediolanensis, De virginitate, col. 0279D (cc 6978): citação «Esai. XXXV, 1» (v. 1)
+- Ambrosius Mediolanensis, De Abraham, col. 0465B (cc 6947): citação «Esai. XXXV, 10» (v. 10)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1151A (cc 6956): citação «Esai. XXXV, 3» (v. 3)
+- Ambrosius Mediolanensis, Commentarius in Cantica canticorum, col. 1872C (cc 6963): citação «Esai. XXXV, 1» (v. 1)
+- Ambrosius Mediolanensis, De Joseph Patriarcha, col. 0648B (cc 21359): citação «Esa. XXXV, 3» (v. 3)
+- Hieronymus Stridonensis, Commentaria in Naum, col. 1252C (cc 7179): citação «Isai. XXXV» (v. 9)
+- Hieronymus Stridonensis, Commentaria in Sophoniam, col. 1383B (cc 7180): citação «Isai. XXXV, 3» (nota de Migne) (v. 3)
+- Hieronymus Stridonensis, Commentaria in Epistolam ad Ephesios, col. 0487A (cc 7186): citação «Isai. XXXV, 3» (v. 3)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0070D (cc 21347): citação «Isai. XXXV, 3» (v. 3)
+- Gregorius I, Commentarii in librum I Regum, col. 0028A (cc 21352): citação «Isai. XXXV, 4» (v. 4)
+- Gregorius I, Moralia II, col. 0672D (cc 8054): citação «Isai. XXXV, 7» (nota de Migne) (v. 7)
+- Gregorius I, Homiliae in Ezechielem, col. 0943C (cc 21412): citação «Isai. XXXV, 7» (nota de Migne) (v. 7)
+- Gregorius I, Moralia II, col. 0670C (cc 8054): citação «Isai. XXXV, 9» (nota de Migne) (v. 9)
+- Gregorius I, Moralia II, col. 0581C (cc 8054): citação «Isai. XXXV, 9» (nota de Migne) (v. 9)
+- Gregorius I, Moralia, col. 0756B (cc 21427): citação «Isai. XXXV, 9» (v. 9)
+- São Gregório Magno (c. 540–604): mais 1 lugar(es) que citam ou tratam Is 35, fora do teto.
+- Cyprianus Carthaginensis, Testimonia ad Quirinum [CSEL], col. 71 (cc 15040): frase «tunc aperientur oculi caecorum» (v. 5)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0702C (cc 21445): citação «Isa. XXXV, 3» (v. 3)
+- Tertullianus, Adversus Judaeos, col. 0625A (cc 62): citação «Isa. XXXV, 4» (v. 4)
+- Tertullianus, Adversus Marcionem, col. 0373B (cc 63): citação «Is., XXXV, 1» (v. 1)
+- Tertullianus, De resurrectione carnis, col. 0880A (cc 75): citação «Is., XXXV» (v. 10)
+- Beda, In Evangelium S. Lucae, col. 0449A (cc 8470): citação «Isa. XXXV» (nota de Migne) (v. 1)
+- Leo I, Sermones, col. 0320C (cc 7631): citação «Isai. XXXV, 5» (nota de Migne) (v. 5)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0428B (cc 21450): frase «tunc aperientur oculi caecorum» (v. 5)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0351C (cc 21450): citação «Esa. XXXV, 1» (v. 1)
+- Maximus Taurinensis, Tractatus, col. 0796A (cc 7654): citação «Isai. XXXV» (v. 5)
+- Primasius Adrumetanensis, Commentaria in epistolas S. Pauli, col. 0775A (cc 7897): texto do livro: «confortate manus dissolutas et genua» (v. 3)
+- Padres latinos e escritores antigos (vários): mais 7 lugar(es) que citam ou tratam Is 35, fora do teto.
+- Rabanus Maurus, Commentaria in libros Regum, col. 0237B (cc 8905): texto do livro: «quia scisse sunt in deserto» (v. 7)
+- Remigius Antissiodorensis, Homiliae, col. 0872C (cc 9350): frase «tunc aperientur oculi caecorum» (v. 5)
+- Smaragdus S. Michaelis, Collectiones in epistolas et evangelia, col. 0521D (cc 8732): citação «Esa. XXXV» (v. 5)
+- Rabanus Maurus, Expositiones in Leviticum, col. 0568B (cc 8900): citação «Isa. XXXV» (v. 5)
+- Ivo Carnotensis, Sermones, col. 0537A (cc 10744): citação «Isa. XXXV» (nota de Migne) (v. 5)
+- Hildebertus Cenomanensis, Sermones, col. 0375A (cc 10940): citação «Isa. XXXV, 6» (nota de Migne) (v. 6)
+- Autores latinos medievais (vários): mais 62 lugar(es) que citam ou tratam Is 35, fora do teto.
+- Novatianus, De trinitate, col. 0901A (cc 100): frase «tunc aperientur oculi caecorum» (v. 5) — fora da comunhão; não vai ao site
+- Novatianus, De trinitate, col. 0905D (cc 100): citação «Isa., XXXV, 3» (v. 3) — fora da comunhão; não vai ao site
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0357D (cc 7736): citação «Isai. XXXV, 4» (nota de Migne) (v. 4) — fora da comunhão; não vai ao site

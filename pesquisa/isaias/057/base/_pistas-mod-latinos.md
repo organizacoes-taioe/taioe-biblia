@@ -1,0 +1,37 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Quaestiones in Heptateuchum, col. 0716 (cc 7312): citação «Isai. LVII, 16» (v. 16)
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0977 (cc 7329): citação «Isai. LVII, 16» (v. 16)
+- Augustinus Hipponensis, Sermones de Scripturis, col. 0262 (cc 7334): citação «Isaia, cap. LVII, 13» (v. 13)
+- Augustinus Hipponensis, Epistolae, col. 0495 (cc 7300): citação «Isai. LVII, 18» (v. 18)
+- Augustinus Hipponensis, Epistolae, col. 0949 (cc 7300): citação «Isai. LVII, 16» (v. 16)
+- Augustinus Hipponensis, De Genesi ad litteram, col. 0357 (cc 7302): citação «Isai. LVII, 16» (v. 16)
+- Santo Agostinho (354–430): mais 2 lugar(es) que citam ou tratam Is 57, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Epistolam ad Ephesios, col. 0473D (cc 7186): citação «Isai. LVII, 18» (v. 18)
+- Hieronymus Stridonensis, Commentaria in Epistolam ad Galatas, col. 0419B (cc 7187): citação «Isai. LVII, 21» (v. 21)
+- Hieronymus Stridonensis, Commentaria in Epistolam ad Galatas, col. 0408B (cc 7187): citação «Isai. LVII»
+- Gregorius I, Moralia, col. 0697D (cc 21427): citação «Isai. LVII, 1» (v. 1)
+- Gregorius I, Epistolae, col. 1326D (cc 8064): citação «Isa. LVII, 1» (v. 1)
+- Cyprianus Carthaginensis, Epistolae 2, col. 0389B (cc 130): citação «Isa. LVII, 6» (v. 6)
+- Tertullianus, De anima, col. 0664A (cc 66): citação «Is. LVII, 16» (v. 16)
+- Tertullianus, Adversus Marcionem, col. 0352C (cc 63): citação «Is., LVII, 1» (v. 1)
+- Tertullianus, Adversus Marcionem, col. 0465D (cc 63): citação «Is., LVII, 2» (v. 2)
+- Tertullianus, Adversus Hermogenem, col. 0227B (cc 61): citação «Is. LVII, 26» (v. 26)
+- Tertullianus, Adversus Marcionem, col. 0430B (cc 63): citação «Is., LVII, 1» (v. 1)
+- Joannes Cassianus, De incarnatione Christi, col. 0107A (cc 7557): citação «Isaiae LVII» (v. 15)
+- Isidorus Hispalensis, Sententiae, col. 0618D (cc 8218): citação «Isai. LVII, 18» (v. 18)
+- Fulgentius Ruspensis, Instrumenta fidei, col. 0767D (cc 7810): citação «Isai. LVII, 16» (nota de Migne) (v. 16)
+- Beda, Super epistolas Catholicas, col. 0058B (cc 8492): citação «Isai. LVII» (v. 15)
+- Isidorus Hispalensis, Sententiae, col. 0573B (cc 8218): texto do livro: «ego annuntiabo iustitiam tuam et» (v. 6)
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0807D (cc 21404): citação «Isai. LVII, 21» (v. 21)
+- Padres latinos e escritores antigos (vários): mais 4 lugar(es) que citam ou tratam Is 57, fora do teto.
+- Petrus Damianus, De bono status religiosi et tropologia variarum animantium, col. 0786D (cc 10076): citação «Isa. LVII» (v. 16)
+- Guerricus Igniacensis, Sermones per annum, col. 0196B (cc 21443): citação «Isai. LVII, 20» (nota de Migne) (v. 20)
+- Rupertus Tuitiensis, Commentarius in Matthaeum, col. 1364B (cc 10879): citação «Isai. LVII» (v. 13)
+- Petrus Blesensis, Epistolae, col. 0506D (cc 11717): texto do livro: «recordata neque cogitasti in corde» (v. 11)
+- Philippus de Harveng, De institutione clericorum, col. 1204D (cc 11634): citação «Isa. LVII» (v. 1)
+- Guerricus Igniacensis, Sermones per annum, col. 0074A (cc 21443): citação «Isai. LVII, 2» (nota de Migne) (v. 2)
+- Autores latinos medievais (vários): mais 35 lugar(es) que citam ou tratam Is 57, fora do teto.
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0404B (cc 7736): citação «Isai. LVII, 16» (v. 16) — fora da comunhão; não vai ao site
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0415D (cc 7736): citação «Isai. LVII, 15» (v. 15) — fora da comunhão; não vai ao site
+- Lucifer Calaritanus, De non parcendo in Deum delinquentibus, col. 1005A (cc 6931): citação «Is. LVII, 3» (v. 3) — fora da comunhão; não vai ao site

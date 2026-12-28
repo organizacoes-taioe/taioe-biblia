@@ -1,0 +1,28 @@
+# Pistas (mod-santos)
+
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 7: «Is. 11» — https://archive.org/details/oeuvresdesaintfr07fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 15: «Isaiae, xi, 4» — https://archive.org/details/oeuvresdesaintfr15fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 15: «Is., xi» — https://archive.org/details/oeuvresdesaintfr15fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 5: «Is.,xi,2» — https://archive.org/details/oeuvresdesaintfr05fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 7: «Isaiae, 11» — https://archive.org/details/oeuvresdesaintfr07fran
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 13: «vara de la raíz de Jesé» — https://archive.org/details/obrascue13luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 10: «vara de Jesé» — https://archive.org/details/obrascue10luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 12: «vara de la raíz de Jesé» — https://archive.org/details/obrascue12luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 3: «vara de Jesé» — https://archive.org/details/obrascue03luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 4: «vara de Jesé» — https://archive.org/details/obrascue04luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 7: «Esai. 11» — https://archive.org/details/obrascue07luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 1: «Isai. XI» — https://archive.org/details/obrascue01luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 13: «Esai. 11» — https://archive.org/details/obrascue13luisuoft
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 3: «Is., XI» (só cita, ou janela que não presta) — https://archive.org/details/uvresoratoiresd03boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 3: «Is., xi» (só cita, ou janela que não presta) — https://archive.org/details/uvresoratoiresd03boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 5: «Is., xi» (só cita, ou janela que não presta) — https://archive.org/details/uvresoratoiresd05boss
+- São John Henry Newman (1801–1890), sub14: «Isa. xi. 6» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), sub23: «Isa. xi. 9» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), parochial volume1 sermon4: «Isa. xi. 8» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), parochial volume3 sermon18: «Isa. xi. 9» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), parochial volume8 sermon16: «Isa. xi. 10» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), sub10: «Isa. xi. 9» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), sub16: «Isa. xi. 10» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), sub17: «Isa. xi. 4» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890): mais 2 trecho(s) sobre Is 11 fora do teto.
+- Santo Afonso Maria de Ligório (1696–1787), Novena del santo Natale (OCR): «Is. 11» (só cita, ou janela que não presta) — https://archive.org/details/bub_gb_MmLpQ4XkXdEC

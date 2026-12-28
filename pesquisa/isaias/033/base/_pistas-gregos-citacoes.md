@@ -1,0 +1,6 @@
+# Pistas (gregos-citacoes)
+
+- São Cirilo de Alexandria (c. 376–444): 1 trecho(s) que só encadeiam citações de Is 33, sem explicar: Thesaurus de sancta consubstantiali trinitate, ~col. 75.648 (g-cirilo-thesaurus2)
+- São Gregório de Nissa (c. 335–395): 1 trecho(s) que só encadeiam citações de Is 33, sem explicar: Testimonia adversus Judaeos, ~col. 46.216 (nissa-Testimonia-adversus-Judaeos)
+- São João Damasceno (atribuído): Sacra parallela (florilégio): 4 trecho(s) que só encadeiam citações de Is 33, sem explicar: Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1424 (dam-Sacra-parallela); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1424 (dam-Sacra-parallela-recensiones-secundum-alphabeti); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1428 (dam-Sacra-parallela-recensiones-secundum-alphabeti); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 96.276 (dam-Sacra-parallela-recensiones-secundum-alphabeti)
+- Teodoreto de Cirro (c. 393–458): 1 trecho(s) que só encadeiam citações de Is 33, sem explicar: Haereticarum fabularum compendium, ~col. 83.524 (teodoreto-Haereticarum-fabularum-compendium)

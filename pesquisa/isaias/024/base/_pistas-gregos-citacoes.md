@@ -1,0 +1,5 @@
+# Pistas (gregos-citacoes)
+
+- São Cirilo de Alexandria (c. 376–444): 1 trecho(s) que só encadeiam citações de Is 24, sem explicar: Thesaurus de sancta consubstantiali trinitate, ~col. 75.648 (g-cirilo-thesaurus2)
+- São João Crisóstomo (c. 349–407; há obras atribuídas): 1 trecho(s) que só encadeiam citações de Is 24, sem explicar: Ad Theodorum lapsum i, ~col. ? (cris-theod1)
+- São João Damasceno (atribuído): Sacra parallela (florilégio): 4 trecho(s) que só encadeiam citações de Is 24, sem explicar: Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1244 (dam-Sacra-parallela); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1244 (dam-Sacra-parallela-recensiones-secundum-alphabeti); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 95.1424 (dam-Sacra-parallela-recensiones-secundum-alphabeti); Sacra parallela (recensiones secundum alphabeti litteras dispositae,, ~col. 96.224 (dam-Sacra-parallela-recensiones-secundum-alphabeti)

@@ -1,0 +1,67 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Sermones de Sanctis, col. 1309 (cc 7333): frase «omnis caro fenum» (v. 6)
+- Augustinus Hipponensis, De consensu Evangelistarum, col. 1085 (cc 7304): frase «vox clamantis in deserto» (v. 3)
+- Augustinus Hipponensis, De consensu Evangelistarum, col. 1088 (cc 7304): frase «vox clamantis in deserto» (v. 3)
+- Augustinus Hipponensis, De consensu Evangelistarum, col. 1089 (cc 7304): frase «vox clamantis in deserto» (v. 3)
+- Augustinus Hipponensis, Sermones inediti, col. 0847 (cc 7505): frase «vox clamantis in deserto» (v. 3)
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0237 (cc 7329): frase «omnis caro fenum» (v. 6)
+- Santo Agostinho (354–430): mais 46 lugar(es) que citam ou tratam Is 40, fora do teto.
+- Ambrosius Mediolanensis, Hexaemeron, col. 0269A (cc 6958): citação «Esa. XL, 6» (v. 6)
+- Ambrosius Mediolanensis, Epistolarum classis II, col. 1249B (cc 6979): citação «Esai. XL, 6» (nota de Migne) (v. 6)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1015B (cc 6956): citação «Esai. XL, 2» (nota de Migne) (v. 2)
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1221B (cc 6966): frase «omnis caro fenum» (v. 6)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 0995A (cc 6956): citação «Esai. XL, 3» (v. 3)
+- Ambrosius Mediolanensis, Hexaemeron, col. 0132C (cc 6958): citação «Esa. XL, 22» (nota de Migne) (v. 22)
+- Santo Ambrósio (c. 340–397): mais 28 lugar(es) que citam ou tratam Is 40, fora do teto.
+- Hieronymus Stridonensis, Evangelium secundum Lucam, col. 0612C (cc 7246): frase «vox clamantis in deserto» (v. 3)
+- Hieronymus Stridonensis, Epistolae, col. 1173 (cc 7132): frase «omnis caro foenum» (v. 6)
+- Hieronymus Stridonensis, Evangelium secundum Marcum, col. 0583B (cc 7247): frase «vox clamantis in deserto» (v. 3)
+- Hieronymus Stridonensis, Evangelium secundum Matthaeum, col. 0542B (cc 7248): frase «vox clamantis in deserto» (v. 3)
+- Hieronymus Stridonensis, Commentaria in Sophoniam, col. 1357C (cc 7180): citação «Isai. XL, 7» (v. 7)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0021C (cc 21347): citação «Isai. XL, 3» (v. 3)
+- São Jerônimo (c. 347–420), fora do comentário: mais 36 lugar(es) que citam ou tratam Is 40, fora do teto.
+- Gregorius I, Homiliae in Evangelia, col. 1159D (cc 8053): frase «vox clamantis in deserto» (v. 3)
+- Gregorius I, Homiliae in Evangelia, col. 1161A (cc 8053): citação «Isai. XL, 3» (v. 3)
+- Gregorius I, Moralia, col. 0983D (cc 21427): frase «omnis caro fenum» (v. 6)
+- Gregorius I, Homiliae in Evangelia, col. 1139B (cc 8053): citação «Isai. XL, 3» (v. 3)
+- Gregorius I, Epistolae, col. 0470A (cc 8064): citação «Isai. XL, 9» (v. 9)
+- Gregorius I, Homiliae in Evangelia, col. 1126B (cc 8053): citação «Isai. XL, 7» (v. 7)
+- São Gregório Magno (c. 540–604): mais 18 lugar(es) que citam ou tratam Is 40, fora do teto.
+- Cyprianus Carthaginensis, Testimonia ad Quirinum [CSEL], col. 69 (cc 15040): frase «vox clamantis in deserto» (v. 3)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0762C (cc 21445): frase «omnis caro foenum» (v. 6)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0700C (cc 21445): frase «vox clamantis in deserto» (v. 3)
+- Cyprianus Carthaginensis, De habitu virginum, col. 0446A (cc 119): citação «Isa. XL, 6» (v. 6)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0701A (cc 21445): citação «Isa. XL, 3» (v. 3)
+- Tertullianus, Adversus Marcionem, col. 0507C (cc 63): citação «Is. XL, 13» (nota de Migne) (v. 13)
+- Tertullianus, Adversus Marcionem, col. 0285A (cc 63): citação «Is. XL, 13» (v. 13)
+- Tertullianus, Adversus Marcionem, col. 0441B (cc 63): citação «Is., XL, 8» (v. 8)
+- Tertullianus, Adversus Marcionem, col. 0484C (cc 63): citação «Is., XL, 13» (v. 13)
+- Tertullianus, Adversus Valentinianos, col. 0587A (cc 65): frase «omnis caro foenum» (v. 6)
+- Tertullianus, Adversus Judaeos, col. 0597A (cc 62): citação «Is. XL, 15» (v. 15)
+- Tertuliano (c. 160–c. 225): mais 10 lugar(es) que citam ou tratam Is 40, fora do teto.
+- Maximus Taurinensis, Homiliae, col. 0387C (cc 7652): citação «Isai. XL» (v. 3)
+- Leo I, Sermones, col. 0288D (cc 7631): citação «Isa. XL, 4» (v. 4)
+- Beda, Homiliae, col. 0331B (cc 8509): citação «Isai. XL» (v. 3)
+- Maximus Taurinensis, Homiliae, col. 0384C (cc 7652): citação «Isai. XL» (v. 3)
+- Origenes, Translatio XXXIX Homiliarum, col. 0268B (cc 7192): frase «vox clamantis in deserto» (v. 3)
+- Maximus Taurinensis, Sermones, col. 0648D (cc 7653): citação «Isai. XL» (v. 5)
+- Padres latinos e escritores antigos (vários): mais 65 lugar(es) que citam ou tratam Is 40, fora do teto.
+- Bernardus Claraevallensis, Sermones de diversis, col. 0730A (cc 11257): citação «Isa. XL, 1» (v. 1)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0819A (cc 11258): citação «Isai. XL, 6» (v. 6)
+- Bernardus Claraevallensis, In nativitate S. Joannis Baptistae, col. 0401B (cc 11240): citação «Isai. XL, 6» (nota de Migne) (v. 6)
+- Bernardus Claraevallensis, Epistolae, col. 0377A (cc 21392): citação «Isai. XL, 4» (v. 4)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0964B (cc 11258): frase «omnis caro fenum» (v. 6)
+- Bernardus Claraevallensis, Epistolae, col. 0557A (cc 21392): citação «Isa. XL, 6» (v. 6)
+- São Bernardo de Claraval (1090–1153): mais 15 lugar(es) que citam ou tratam Is 40, fora do teto.
+- Carolus Magnus, De imaginibus, col. 1141C (cc 8629): citação «Isa. XL» (v. 28)
+- Hugo de S. Victore, Eruditio didascalica, col. 0814C (cc 11087): citação «Isa. XL» (nota de Migne) (v. 12)
+- Rupertus Tuitiensis, De glorificatione Trinitatis, col. 0079D (cc 10884): citação «Isa. XL» (v. 14)
+- Hugo de S. Victore, De institutione novitiorum, col. 0937B (cc 11076): frase «omnis caro fenum» (v. 6)
+- Marulus Spalatensis, Marcus, De institutione bene vivendi per exempla sanctorum, col. None (cc 13242): frase «omnis caro foenum» (v. 6)
+- Rupertus Tuitiensis, De victoria Verbi Dei, col. 1356D (cc 10885): citação «Isa. XL» (nota de Migne) (v. 7)
+- Autores latinos medievais (vários): mais 299 lugar(es) que citam ou tratam Is 40, fora do teto.
+- Paulinus Nolanus, Epistolae, col. 0303A (cc 7718): frase «omnis caro fenum» (v. 6)
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0363C (cc 7736): citação «Isai. XL, 13» (v. 13) — fora da comunhão; não vai ao site
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0393B (cc 7736): citação «Isai. XL, 6» (nota de Migne) (v. 6) — fora da comunhão; não vai ao site
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0377C (cc 7736): citação «Isai. XL, 12» (v. 12) — fora da comunhão; não vai ao site

@@ -1,0 +1,68 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Speculum de Scriptura sacra, col. 0932 (cc 7313): frase «frange esurienti panem tuum» (v. 7)
+- Augustinus Hipponensis, Fragmenta sermonum, col. 1725 (cc 7341): frase «frange esurienti panem tuum» (v. 7)
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0745 (cc 7329): citação «Isai. LVIII, 7» (nota de Migne) (v. 7)
+- Augustinus Hipponensis, De doctrina Christiana, col. 0043 (cc 7305): citação «Isai. LVIII, 7» (v. 7)
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1036 (cc 21385): citação «Isai. LVIII, 1» (v. 1)
+- Augustinus Hipponensis, In Joannis evangelium tractatus CXXIV, col. 1532 (cc 7323): frase «frange esurienti panem tuum» (v. 7)
+- Santo Agostinho (354–430): mais 15 lugar(es) que citam ou tratam Is 58, fora do teto.
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1269B (cc 6966): citação «Esai. LVIII, 9» (v. 9)
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1348B (cc 6966): citação «Esai. LVIII, 5» (nota de Migne) (v. 5)
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1471C (cc 6966): citação «Esai. LVIII, 1» (v. 1)
+- Ambrosius Mediolanensis, De Elia et jejunio, col. 0709B (cc 21358): frase «frange esurienti panem tuum» (v. 7)
+- Ambrosius Mediolanensis, De Nabuthe Jezraelita, col. 0744C (cc 21360): frase «frange esurienti panem tuum» (v. 7)
+- Ambrosius Mediolanensis, De bono mortis, col. 0544B (cc 6953): citação «Esai. LVIII, 6» (v. 6)
+- Santo Ambrósio (c. 340–397): mais 4 lugar(es) que citam ou tratam Is 58, fora do teto.
+- Hieronymus Stridonensis, Adversus Jovinianum, col. 0310D (cc 7149): frase «frange esurienti panem tuum» (v. 7)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0068D (cc 21347): citação «Isai. LVIII, 1» (nota de Migne) (v. 1)
+- Hieronymus Stridonensis, Epistolae, col. 0969 (cc 7132): citação «Isai. 58»
+- Hieronymus Stridonensis, Commentaria in Zachariam, col. 1460B (cc 7181): citação «Isai. LVIII, 5» (v. 5)
+- Hieronymus Stridonensis, Commentaria in Jeremiam, col. 0883A (cc 7171): citação «Isai. LVIII»
+- Hieronymus Stridonensis, Commentaria in Joelem, col. 0959A (cc 7177): citação «Isai. LVIII» (v. 3)
+- São Jerônimo (c. 347–420), fora do comentário: mais 2 lugar(es) que citam ou tratam Is 58, fora do teto.
+- Gregorius I, Homiliae in Ezechielem, col. 0837C (cc 21412): frase «frange esurienti panem tuum» (v. 7)
+- Gregorius I, Homiliae in Evangelia, col. 1138B (cc 8053): citação «Isa. LVIII, 3» (nota de Migne) (v. 3)
+- Gregorius I, Regula pastoralis, col. 0082C (cc 21435): frase «frange esurienti panem tuum» (v. 7)
+- Gregorius I, Regula pastoralis, col. 0031A (cc 21435): citação «Isaiae. LVIII, 1» (v. 1)
+- Gregorius I, Moralia II, col. 0626C (cc 8054): citação «Isai. LVIII, 14» (nota de Migne) (v. 14)
+- Gregorius I, Moralia II, col. 0419A (cc 8054): citação «Isai. LVIII, 14» (nota de Migne) (v. 14)
+- São Gregório Magno (c. 540–604): mais 6 lugar(es) que citam ou tratam Is 58, fora do teto.
+- Cyprianus Carthaginensis, Testimonia ad Quirinum [CSEL], col. 108 (cc 15040): frase «frange esurienti panem tuum» (v. 7)
+- Cyprianus Carthaginensis, De opere et eleemosynis, col. 0605B (cc 124): frase «frange esurienti panem tuum» (v. 7)
+- Cyprianus Carthaginensis, De oratione dominica, col. 0540C (cc 125): frase «frange esurienti panem tuum» (v. 7)
+- Cyprianus Carthaginensis, De opere et eleemosynis, col. 0604C (cc 124): citação «Isa. LVIII, 1» (v. 1)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0728A (cc 21445): citação «Isa. LVIII, 1» (v. 1)
+- Cyprianus Carthaginensis, De oratione dominica, col. 0541A (cc 125): citação «Isa. LVIII, 6» (v. 6)
+- Tertullianus, De resurrectione carnis, col. 0834A (cc 75): citação «Is., LVIII» (nota de Migne) (v. 8)
+- Tertullianus, Adversus Marcionem, col. 0437C (cc 63): citação «Is., LVIII, 7» (v. 7)
+- Tertullianus, Adversus Marcionem, col. 0411A (cc 63): citação «Is., LVIII, 1» (v. 1)
+- Tertullianus, Adversus Marcionem, col. 0451D (cc 63): citação «Is. LVIII, 7» (v. 7)
+- Tertullianus, Adversus Marcionem, col. 0307A (cc 63): citação «Is. LVIII, 1» (v. 1)
+- Tertullianus, Adversus Marcionem, col. 0349A (cc 63): citação «Is. LVIII, 2» (v. 2)
+- Tertuliano (c. 160–c. 225): mais 3 lugar(es) que citam ou tratam Is 58, fora do teto.
+- Joannes Cassianus, Collationes, col. 1190B (cc 7530): frase «frange esurienti panem tuum» (v. 7)
+- Joannes Cassianus, Collationes, col. 0981A (cc 7530): citação «Isaiae LVIII» (v. 11)
+- Joannes Cassianus, Collationes, col. 1327B (cc 7530): citação «Isaiae LVIII» (v. 13)
+- Joannes Cassianus, Collationes, col. 1138C (cc 7530): citação «Isa. LVIII» (v. 14)
+- Joannes Cassianus, Collationes, col. 1189B (cc 7530): citação «Isa. LVIII» (nota de Migne) (v. 5)
+- Isidorus Hispalensis, De ecclesiasticis officiis, col. 0791A (cc 8205): citação «Isai. LVIII» (nota de Migne) (v. 1)
+- Padres latinos e escritores antigos (vários): mais 24 lugar(es) que citam ou tratam Is 58, fora do teto.
+- Bernardus Claraevallensis, De consideratione, col. 0777A (cc 21366): citação «Isai. LVIII, 1» (nota de Migne) (v. 1)
+- Bernardus Claraevallensis, De conversione, col. 0839B (cc 11194): citação «Isa. LVIII, 5» (v. 5)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 1128B (cc 11258): citação «Isa. LVIII, 3» (v. 3)
+- Bernardus Claraevallensis, In Quadragesima, col. 0176C (cc 11221): citação «Isai. LVIII, 3» (v. 3)
+- Bernardus Claraevallensis, In Quadragesima, col. 0178A (cc 11221): citação «Isai. LVIII, 1» (v. 1)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 1053D (cc 11258): citação «Isai. LVIII, 10» (v. 10)
+- São Bernardo de Claraval (1090–1153): mais 2 lugar(es) que citam ou tratam Is 58, fora do teto.
+- Hildebertus Cenomanensis, Sermones, col. 0838D (cc 10940): citação «Isa. LVIII, 7» (v. 7)
+- Rupertus Tuitiensis, Commentaria in duodecim prophetas minores, col. 0213A (cc 10877): frase «frange esurienti panem tuum» (v. 7)
+- Bruno Astensis, Expositio in Pentateuchum, col. 0299D (cc 21403): citação «Isa. LVIII, 7» (nota de Migne) (v. 7)
+- Innocentius III, Mysteria evangelicae legis et sacramenti eucharistiae, col. 0794D (cc 11831): citação «Isa. LVIII» (v. 7)
+- Rabanus Maurus, De clericorum institutione, col. 0339B (cc 8887): frase «frange esurienti panem tuum» (v. 7)
+- Rupertus Tuitiensis, Commentaria in duodecim prophetas minores, col. 0122A (cc 10877): citação «Isa. LVIII» (nota de Migne) (v. 2)
+- Autores latinos medievais (vários): mais 137 lugar(es) que citam ou tratam Is 58, fora do teto.
+- Lucifer Calaritanus, Pro S. Athanasio, col. 0880C (cc 6935): frase «frange esurienti panem tuum» (v. 7) — fora da comunhão; não vai ao site
+- Lucifer Calaritanus, De sancto Athanasio [CSEL], col. 144 (cc 14926): frase «frange esurienti panem tuum» (v. 7) — fora da comunhão; não vai ao site
+- Lucifer Calaritanus, Pro S. Athanasio, col. 0878B (cc 6935): frase «frange esurienti panem tuum» (v. 7) — fora da comunhão; não vai ao site
+- Lucifer Calaritanus, De sancto Athanasio [CSEL], col. 141 (cc 14926): frase «frange esurienti panem tuum» (v. 7) — fora da comunhão; não vai ao site

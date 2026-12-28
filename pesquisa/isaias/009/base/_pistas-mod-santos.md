@@ -1,0 +1,31 @@
+# Pistas (mod-santos)
+
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 11: «Is., IX, 3» (só cita, ou janela que não presta) — https://archive.org/details/oeuvresdesaintfr11fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 12: «Is., IX, 2» (só cita, ou janela que não presta) — https://archive.org/details/oeuvresdesaintfr12fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 7: «Is., 9» (só cita, ou janela que não presta) — https://archive.org/details/oeuvresdesaintfr07fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 7: «Is., 9» (só cita, ou janela que não presta) — https://archive.org/details/oeuvresdesaintfr07fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 11: «Is., ix, 6» (só cita, ou janela que não presta) — https://archive.org/details/oeuvresdesaintfr11fran
+- São Francisco de Sales (1567–1622), Œuvres, éd. d’Annecy t. 13: «Isaiae, ix, 6» (só cita, ou janela que não presta) — https://archive.org/details/oeuvresdesaintfr13fran
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 13: «Esai. 9» (só cita, ou janela que não presta) — https://archive.org/details/obrascue13luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 4: «Isai. 9» (só cita, ou janela que não presta) — https://archive.org/details/obrascue04luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 6: «Esai. 9» (só cita, ou janela que não presta) — https://archive.org/details/obrascue06luisuoft
+- Frei Luís de Granada (1504–1588; venerável, não canonizado), Obras (ed. Cuervo) t. 6: «Esai. 9» (só cita, ou janela que não presta) — https://archive.org/details/obrascue06luisuoft
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 1: «Un petit enfant nous est né» — https://archive.org/details/uvresoratoiresd01boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 6: «Is., ix» — https://archive.org/details/uvresoratoiresd06boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 2: «Is., IX» — https://archive.org/details/uvresoratoiresd02boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 6: «Isa., IX, 2» — https://archive.org/details/uvresoratoiresd06boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 6: «Is., IX» — https://archive.org/details/uvresoratoiresd06boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 1: «Is., ix, 6» — https://archive.org/details/uvresoratoiresd01boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 1: «Is., ix, 7» — https://archive.org/details/uvresoratoiresd01boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo), Œuvres oratoires (Lebarq) t. 4: «Is., IX, 7» — https://archive.org/details/uvresoratoiresd04boss
+- Jacques-Bénigne Bossuet (1627–1704; não é santo): mais 2 trecho(s) sobre Is 9 fora do teto.
+- São John Henry Newman (1801–1890), parochial volume6 sermon5: «Isa. ix. 6» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), parochial volume2 sermon13: «Isa. ix. 6» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), parochial volume2 sermon3: «Isa. ix. 6» — https://www.newmanreader.org/works/
+- São John Henry Newman (1801–1890), parochial volume2 sermon9: «Isa. ix. 4» — https://www.newmanreader.org/works/
+- Santo Afonso Maria de Ligório (1696–1787), Novena del santo Natale (OCR): «parvulus natus est nobis» — https://archive.org/details/bub_gb_MmLpQ4XkXdEC
+- Santo Afonso Maria de Ligório (1696–1787), Novena del santo Natale (OCR): «parvulus natus est nobis» — https://archive.org/details/bub_gb_MmLpQ4XkXdEC
+- Santo Afonso Maria de Ligório (1696–1787), Novena del santo Natale (OCR): «Is. 9» — https://archive.org/details/bub_gb_MmLpQ4XkXdEC
+- Santo Afonso Maria de Ligório (1696–1787), Novena del santo Natale (OCR): «Is. 9.6» — https://archive.org/details/bub_gb_MmLpQ4XkXdEC
+- Santo Afonso Maria de Ligório (1696–1787), Novena del santo Natale (OCR): «Isa. 9. 2» — https://archive.org/details/bub_gb_MmLpQ4XkXdEC
+- Santo Afonso Maria de Ligório (1696–1787), Novena del santo Natale (OCR): «Is. 9.6» — https://archive.org/details/bub_gb_MmLpQ4XkXdEC

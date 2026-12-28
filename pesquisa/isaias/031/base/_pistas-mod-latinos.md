@@ -1,0 +1,18 @@
+# Pistas (mod-latinos)
+
+- Ambrosius Mediolanensis, De Jacob et vita beata, col. 0608B (cc 6950): citação «Esai. XXXI, 9» (v. 9)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 171 (cc 14951): citação «Esai. 31, 9» (v. 9)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 327 (cc 14951): citação «Esai. 31, 1» (v. 1)
+- Hieronymus Stridonensis, Epistulae 120-154 [CSEL], col. 62 (cc 14952): citação «Esai. 31, 6» (v. 6)
+- Gregorius I, Homiliae in Ezechielem, col. 1048C (cc 21412): citação «Isai. XXXI, 9» (v. 9)
+- Tertullianus, Adversus Marcionem, col. 0357C (cc 63): citação «Is. XXXI, 5» (v. 5)
+- Beda, Allegorica expositio in Esdram et Nehemiam, col. 0916B (cc 8457): citação «Esa. XXXI» (nota de Migne) (v. 9)
+- Joannes Cassianus, Collationes, col. 1210B (cc 7530): citação «Isaiae XXXI» (v. 9)
+- Isidorus Hispalensis, Sententiae, col. 0625A (cc 8218): citação «Isai. XXXI, 6» (v. 6)
+- Rupertus Tuitiensis, Commentarius in Matthaeum, col. 1632D (cc 10879): citação «Isai. XXXI» (nota de Migne) (v. 9)
+- Marulus Spalatensis, Marcus, De institutione bene vivendi per exempla sanctorum, col. None (cc 13242): texto do livro: «cadet assur in gladio non» (v. 8)
+- Rupertus Tuitiensis, Commentaria in Joannem, col. 0817D (cc 10883): citação «Isa. XXXI» (v. 9)
+- Alcuinus, Commentaria in Apocalypsin, col. 1097C (cc 8677): citação «Isa. XXXI, 9» (v. 9)
+- Hildebertus Cenomanensis, Epistolae, col. 0241B (cc 10932): citação «Isa. XXXI, 9» (v. 9)
+- Innocentius III, Sermones de sanctis, col. 0583B (cc 11835): citação «Isa. XXXI» (v. 9)
+- Autores latinos medievais (vários): mais 18 lugar(es) que citam ou tratam Is 31, fora do teto.

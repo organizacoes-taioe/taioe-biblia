@@ -1,0 +1,25 @@
+# Pistas (mod-papas)
+
+- 5 agosto 1987 (Is 61, 1-2), só cita — https://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870805.html
+- 16 agosto 1989 (Is 61, 6), só cita — https://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890816.html
+- 4 aprile 1990 (Is 61, 1), só cita — https://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900404.html
+- "Gaudete et exsultate": Exortação Apostólica sobre a chamada à santidade no mundo atual (19 de março de 2018) (Is 61, 10), só cita — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Is 61, 10), só cita — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Evangelium Vitae (25 de março de 1995) (Is 61, 1), só cita — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Santa Messa del Crisma (14 aprile 2022) (Is 61,8), só cita — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220414-omelia-crisma.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Is 61,10), só cita — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Santa Messa del Crisma (6 aprile 2023) (Is 61,1), só cita — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230406-omelia-crisma.html
+- Santa Messa del Crisma (6 aprile 2023) (Is 61,1), só cita — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230406-omelia-crisma.html
+- Santa Messa del Crisma (6 aprile 2023) (Is 61,1-2), só cita — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230406-omelia-crisma.html
+- Santa Messa del Crisma (28 marzo 2024) (Is 61,1), só cita — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20240328-omelia-crisma.html
+- Visita pastorale alla Parrocchia romana «San Giuseppe all'Aurelio» (14 dicembre 2014) (Is 61,1-2), só cita — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20141214_omelia-san-giuseppe-aurelio.html
+- Santa Messa del Crisma (2 aprile 2015) (Is 61,3), só cita — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150402_omelia-crisma.html
+- Viaggio Apostolico - Stati Uniti d'America: Santa Messa nel Madison Square Garden (New York, 25 settembre 2015) (Is 61,1), só cita — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150925_usa-omelia-nyc.html
+- Viaggio Apostolico a Panama: Santa Messa con la dedicazione dell’altare della Cattedrale Basilica di Santa Maria la Antigua con Sacerdoti, Consacrati e Movimenti Laicali (26 gennaio 2019) (Is 61,1-3), só cita — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190126_omelia-cattedrale-panama.html
+- 24 ottobre 1990 (Is 61, 1) — https://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19901024.html
+- Exortação Apostólica Dilexi Te do Santo Padre Leão XIV sobre o amor para com os pobres (4 de outubro de 2025) (Is 61, 1) — http://www.vatican.va/content/leo-xiv/pt/apost_exhortations/documents/20251004-dilexi-te.html
+- Sacrosanctum Concilium (Is 61,1 [nota]) — cache/2corintios/modernos67/vat/sel/vat-ii_const_19631204_sacrosanctum-concilium_lt.html
+- Sacrosanctum Concilium (Is. 61,1 [nota]) — cache/levitico/modernos/papas/vat2-sc.html
+- Salvifici Doloris (11 febbraio 1984) (Is. 61, 1-2 [nota]) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- Giubileo Straordinario della Misericordia: Giubileo dei Diaconi (29 maggio 2016) (Is 61,1) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160529_omelia-giubileo-diaconi.html
+- Viaggio Apostolico in Armenia: Santa Messa in Piazza Vartanants (Gyumri, 25 giugno 2016) (Is 61,4) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160625_omelia-armenia-gyumri.html

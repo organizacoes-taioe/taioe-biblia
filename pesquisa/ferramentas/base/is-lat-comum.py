@@ -1,0 +1,193 @@
+"""Funções dos scripts is-lat-*.py (comentários latinos de Isaías). Não se roda sozinho."""
+import collections, json, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import _isaias_comum as C
+
+REL = os.path.join(C.CACHE, 'relatorios')
+
+
+def achar(nome):
+    return next(os.path.join(d, nome) for d in [C.CACHE] + C.CACHES_OUTROS if os.path.exists(os.path.join(d, nome)))
+
+
+_L = {}
+
+
+def linhas(nome):
+    if nome not in _L:
+        _L[nome] = C.ler(achar(nome)).split('\n')
+    return _L[nome]
+
+
+def pal(t):
+    t = re.sub(r'[-¬]\s*\n\s*', '', t).replace('ſ', 's')
+    return [x.replace('f', 's') for x in C.norm(re.sub(r'[()]', ' ', t))]
+
+
+_IX = {}
+
+
+def pontos(texto):
+    """{cap: n.º de trigramas distintos do texto exclusivos desse capítulo na Vulgata antiga} (mesma medida da auditoria)."""
+    if not _IX:
+        d = collections.defaultdict(set)
+        for c, t in C.vulgata_antiga().items():
+            w = pal(t)
+            for i in range(len(w) - 2):
+                d[tuple(w[i:i + 3])].add(c)
+        _IX.update({g: next(iter(s)) for g, s in d.items() if len(s) == 1})
+    w = pal(texto)
+    return collections.Counter(_IX[g] for g in {tuple(w[i:i + 3]) for i in range(len(w) - 2)} if g in _IX)
+
+
+def medir(texto, cap):
+    p = pontos(texto)
+    if not p:
+        return None, 0, 0
+    dom = max(p, key=lambda c: (p[c], c == cap))
+    return dom, p[dom], p.get(cap, 0)
+
+
+def registrar(obra, autor, caps, arqs, problemas):
+    script = os.path.basename(sys.argv[0])
+    os.makedirs(REL, exist_ok=True)
+    pj = os.path.join(REL, 'achados-lat.json')
+    d = json.load(open(pj, encoding='utf-8')) if os.path.exists(pj) else []
+    d = [x for x in d if not (x['script'] == script and x['obra'] == f'{autor}, {obra}')]
+    d.append({'script': script, 'obra': f'{autor}, {obra}', 'caps': sorted(set(caps)), 'arquivos': arqs, 'problemas': problemas})
+    json.dump(d, open(pj, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    with open(os.path.join(REL, 'progresso-lat.md'), 'a', encoding='utf-8') as f:
+        f.write(f'- {script}: {autor}, {len(set(caps))} caps, {len(arqs)} arquivos' + (f'; {"; ".join(problemas)}' if problemas else '') + '\n')
+    print(script, autor, f'{len(set(caps))} caps', *problemas, sep='\n  ')
+
+
+def parte_v1(texto, v1, v2, teto=15000):
+    """Começo do trecho de Vg 9 ou 64 até o lema do v. 3 (os comentadores juntam os vv. 1–2)."""
+    a = re.search(v1, texto, flags=re.I)
+    m = re.compile(v2, flags=re.I).search(texto, a.end() if a else 0)
+    if m and 900 <= m.start() <= 40000:  # menos que isso é o sumário do capítulo, não o comentário
+        return texto[:m.start()].rstrip(), True
+    return texto[:teto], False
+
+
+BORDAS = {9: (8, r'primo\W+tempore', r'multiplicasti\W+gentem|VERS\.?\s*3\b', 'Vg 9,1 = NV 8,23'),
+          64: (63, r'utinam\W+di[rs]*rumper', r'a\W+s(ae|e)culo\W+non\W+audierunt|VERS\.?\s*4\b', 'Vg 64,1 = fim de NV 63,19')}
+
+
+def com_bordas(por):
+    """por: {cap: [(corpo, cobre)]} na numeração da Vulgata; devolve o mesmo com Vg 9,1 também no 8 e Vg 64,1 no 63."""
+    for c, (dest, v1, v2, rot) in BORDAS.items():
+        if c in por:
+            txt, ok = parte_v1('\n\n'.join(t for t, _ in por[c]), v1, v2)
+            por.setdefault(dest, []).append((f'===== {rot} (do comentário ao cap. {c}; o mesmo trecho está no arquivo do {c}) =====\n\n' + txt,
+                                             f'{rot}' + ('' if ok else ' (corte aproximado)')))
+    return por
+
+
+def gravar(slug, autor, obra, por, edicao, fonte, nota=None, problemas=(), bordas=True, registro=True):
+    """por: {cap: [(corpo, cobre)]}. Mede o miolo de cada corte e anota quando o dominante é outro ou não há medida."""
+    if bordas:
+        por = com_bordas(por)
+    arqs, caps, probs = [], [], list(problemas)
+    for cap in sorted(por):
+        corpo = re.sub(r'\n{3,}', '\n\n', '\n\n'.join(t for t, _ in por[cap]))
+        cob = '; '.join(dict.fromkeys(c for _, c in por[cap]))
+        dom, qd, qc = medir(corpo.split('===== Vg')[0] or corpo, cap)
+        if qc < 3:
+            probs.append(f'cap {cap}: sem medida ({qc} trigramas; dominante {dom} com {qd})')
+        elif dom != cap:
+            probs.append(f'cap {cap}: dominante medido {dom} ({qd} × {qc})')
+        C.gravar(cap, slug, f'{autor}, {obra}', {
+            'Autor': autor, 'Obra': obra, 'Passagem': f'Is {cap} (nossa numeração)', 'Edição': edicao, 'Fonte': fonte,
+            'Cobre': cob, 'Oriental': 'não', 'Língua': 'la'}, corpo, nota=C.NUMERACAO + (('\n' + nota) if nota else ''))
+        arqs.append(f'{cap:03d}/base/{slug}.md ({len(corpo)}; {qc} trigramas)')
+        caps.append(cap)
+    C.finalizar()
+    if registro:
+        registrar(obra, autor, caps, arqs, probs)
+    return caps, arqs, probs
+
+
+def por_caput(L, a=0, b=None, roman=r'[IVXL]+'):
+    """Linhas dos títulos CAPUT N do Corpus Corporum: [(linha, cap)]."""
+    r = []
+    for i in range(a, b or len(L)):
+        m = re.match(r'^\s+CAP(?:UT|\.)\s+(PRIMUM|' + roman + r')\b\.?\s*$', L[i])
+        if m:
+            r.append((i, 1 if m.group(1) == 'PRIMUM' else C.romano(m.group(1))))
+    return r
+
+
+def fatiar(L, marcas, fim=None, cobre='o capítulo inteiro'):
+    """{cap: [(texto, cobre)]} a partir de [(linha, cap)]; o que vem antes da 1.ª marca fica de fora."""
+    por = {}
+    for k, (i, c) in enumerate(marcas):
+        j = marcas[k + 1][0] if k + 1 < len(marcas) else (fim or len(L))
+        por.setdefault(c, []).append((C.cortar(L, i, j), cobre))
+    return por
+
+
+ROM_OCR = str.maketrans({'l': 'I', '1': 'I', 'i': 'I', 'x': 'X', 'v': 'V', 'T': 'I', 'u': 'V', 'U': 'V'})
+CAP_RE = re.compile(r'^\W*(?:C ?A ?P ?[VU]T|C ?A ?P)\W{0,4}([IVXLTivxlu1][IVXLTivxlu1 ]{0,10})\W{0,6}\w{0,4}\W{0,3}$')
+
+
+def num_ocr(s):
+    if s.strip().isdigit():
+        return int(s)
+    s = s.replace(' ', '').translate(ROM_OCR).upper().replace('L1', 'LI')
+    try:
+        return C.romano(s)
+    except KeyError:
+        return None
+
+
+def segmentar(L, a, b, passo, caps, titulo=CAP_RE, bonus=25):
+    """{cap: linha 0-based onde começa} em L[a:b], por programação dinâmica: o capítulo nunca recua; a soma dos trigramas exclusivos da
+    Vulgata (mais um bônus nos títulos CAP legíveis) é a maior possível."""
+    ini = list(range(a, b, passo))
+    S, tit = [], {}
+    for k, i in enumerate(ini):
+        p = {c: min(v, 15) for c, v in pontos('\n'.join(L[i:min(i + passo, b)])).items()}
+        for j in range(i, min(i + passo, b)):
+            m = titulo.match(L[j]) if titulo else None
+            n = num_ocr(m.group(1)) if m else None
+            if n in caps:
+                p[n] = p.get(n, 0) + bonus
+                tit.setdefault((k, n), j)
+        S.append(p)
+    n, m = len(S), len(caps)
+    dp = [S[0].get(c, 0) if j == 0 else -10 ** 9 for j, c in enumerate(caps)]
+    bp = []
+    for k in range(1, n):
+        novo, volta, best, arg = [], [], -10 ** 9, 0
+        for j, c in enumerate(caps):
+            if dp[j] > best:
+                best, arg = dp[j], j
+            novo.append(best + S[k].get(c, 0))
+            volta.append(arg)
+        dp = novo
+        bp.append(volta)
+    j = max(range(m), key=lambda x: dp[x])
+    cad = [j]
+    for volta in reversed(bp):
+        j = volta[j]
+        cad.append(j)
+    cad.reverse()
+    r = {}
+    for k, j in enumerate(cad):
+        c = caps[j]
+        r.setdefault(c, tit.get((k, c), ini[k]))
+    return r
+
+
+def extras():
+    """Junta as pistas e os ausentes deste script aos dos outros (um JSON no cache) e regrava base/_pistas-lat.md e _ausentes-lat.md."""
+    pj = os.path.join(REL, 'extras-lat.json')
+    d = json.load(open(pj, encoding='utf-8')) if os.path.exists(pj) else {}
+    d[os.path.basename(sys.argv[0])] = [[t, c, l] for (t, c, g), ls in C._extras.items() for l in ls]
+    json.dump(d, open(pj, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    C._extras.clear()
+    for ls in d.values():
+        for t, c, l in ls:
+            C._extras.setdefault((t, c, 'lat'), []).append(l)
+    C.gravar_extras('lat')

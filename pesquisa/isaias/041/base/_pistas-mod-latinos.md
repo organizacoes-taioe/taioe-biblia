@@ -1,0 +1,20 @@
+# Pistas (mod-latinos)
+
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0264B (cc 21347): citação «Isa. XLI, 11» (nota de Migne) (v. 11)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 83 (cc 14951): citação «Esai. 41, 22» (v. 22)
+- Hieronymus Stridonensis, Commentaria in Michaeam, col. 1182B (cc 21349): citação «Isai. XLI, 8» (v. 8)
+- Hieronymus Stridonensis, Commentaria in Naum, col. 1252B (cc 7179): citação «Isai. XLI» (nota de Migne) (v. 25)
+- Gregorius I, Homiliae in Evangelia, col. 1166B (cc 8053): citação «Isai. XLI, 18» (v. 18)
+- Tertullianus, De resurrectione carnis, col. 0808A (cc 75): citação «Is., XLI»
+- Beda, Allegorica expositio in Cantica canticorum, col. 1118D (cc 8455): citação «Isai. XLI» (v. 14)
+- Bernardus Claraevallensis, Epistolae, col. 0298A (cc 21392): citação «Isa. XLI, 7» (nota de Migne) (v. 7)
+- Bernardus Claraevallensis, In capite jejunii, col. 0169B (cc 11226): citação «Isa. XLI, 7» (v. 7)
+- Bernardus Claraevallensis, In dedicatione ecclesiae, col. 0521C (cc 11229): citação «Isa. XLI, 7» (v. 7)
+- Bernardus Claraevallensis, Epistolae, col. 0458B (cc 21392): citação «Isa. XLI, 7» (v. 7)
+- Petrus Damianus, De sancta simplicitate scientiae inflanti anteponenda, col. 0702B (cc 10106): citação «Isa. XLI» (nota de Migne) (v. 17)
+- Radulfus Ardens, Homiliae, col. 2059C (cc 10558): citação «Isa. XLI» (nota de Migne) (v. 19)
+- Rupertus Tuitiensis, Commentarius in Matthaeum, col. 1607A (cc 10879): citação «Isa. XLI» (nota de Migne) (v. 13)
+- Henricus de Castro Marsiaco, De peregrinante civitate Dei, col. 0330D (cc 11664): citação «Isai. XLI» (v. 23)
+- Balduinus Cantuariensis, De sacramento altaris, col. 0718D (cc 11650): texto do livro: «annuntiate que uentura sunt in» (v. 23)
+- Rabanus Maurus, Commentaria in Jeremiam, col. 0813D (cc 8921): texto do livro: «aperiam in supinis collibus flumina» (v. 18)
+- Autores latinos medievais (vários): mais 21 lugar(es) que citam ou tratam Is 41, fora do teto.

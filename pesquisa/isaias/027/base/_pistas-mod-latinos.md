@@ -1,0 +1,27 @@
+# Pistas (mod-latinos)
+
+- Ambrosius Mediolanensis, De Isaac et Anima, col. 0515C (cc 6949): citação «Esai. XXVII, 3» (v. 3)
+- Ambrosius Mediolanensis, De bono mortis, col. 0548D (cc 6953): citação «Esai. XXVII, 3» (nota de Migne) (v. 3)
+- Ambrosius Mediolanensis, Hexaemeron, col. 0262A (cc 6958): citação «Esa. XXVII, 3» (nota de Migne) (v. 3)
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1523A (cc 6966): citação «Esai. XXVII, 3» (v. 3)
+- Ambrosius Mediolanensis, Hexameron [CSEL], col. 241 (cc 14987): citação «Esai. 27, 3» (v. 3)
+- Hieronymus Stridonensis, Commentaria in Job, col. 0783A (cc 7190): texto do livro: «dominus in gladio suo duro» (v. 1)
+- Hieronymus Stridonensis, Epistolae, col. 0444 (cc 7132): citação «Isai. 27. 3» (v. 3)
+- Hieronymus Stridonensis, Epistolae, col. 0658 (cc 7132): citação «Isai. 27. 11» (v. 11)
+- Hieronymus Stridonensis, Epistolae, col. 1013 (cc 7132): citação «Isai. 27. 3» (nota de Migne) (v. 3)
+- Hieronymus Stridonensis, Adversus Jovinianum, col. 0255B (cc 7149): citação «Isai. XXVII, 22» (v. 22)
+- Hieronymus Stridonensis, Commentaria in Sophoniam, col. 1369B (cc 7180): citação «Isai. XXVII, 1» (v. 1)
+- São Jerônimo (c. 347–420), fora do comentário: mais 4 lugar(es) que citam ou tratam Is 27, fora do teto.
+- Gregorius I, Moralia, col. 0645B (cc 21427): citação «Isai. XXVII, 1» (v. 1)
+- Gregorius I, Moralia II, col. 0035C (cc 8054): citação «Isa. XXVII, 1» (nota de Migne) (v. 1)
+- Gregorius I, Expositio super Cantica canticorum, col. 0530A (cc 8105): citação «Isai. XXVII»
+- Tertullianus, Adversus Marcionem, col. 0421A (cc 63): citação «Is., XXVII, 1» (nota de Migne) (v. 1)
+- Tertullianus, Adversus Marcionem, col. 0465D (cc 63): citação «Is. XXVII, 11» (nota de Migne) (v. 11)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0418C (cc 21450): citação «Esa. XXVII, 1» (v. 1)
+- Marulus Spalatensis, Marcus, De institutione bene vivendi per exempla sanctorum, col. None (cc 13242): texto do livro: «die illa uisitabit dominus in» (v. 1)
+- Innocentius III, Sermones de sanctis, col. 0586C (cc 11835): citação «Isa. XXVII» (v. 1)
+- Rupertus Tuitiensis, De victoria Verbi Dei, col. 1418A (cc 10885): texto do livro: «die illa uisitabit dominus in» (v. 1)
+- Hildebertus Cenomanensis, Sermones, col. 0727B (cc 10940): citação «Isa. XXVII, 13» (nota de Migne) (v. 13)
+- Petrus Damianus, Collectanea in Vetus Testamentum, col. 1083C (cc 10066): citação «Isa. XXVII» (nota de Migne) (v. 2)
+- Alcuinus, Commentaria super Ecclesiasten, col. 0709D (cc 8678): citação «Isai. XXVII, 3» (nota de Migne) (v. 3)
+- Autores latinos medievais (vários): mais 10 lugar(es) que citam ou tratam Is 27, fora do teto.

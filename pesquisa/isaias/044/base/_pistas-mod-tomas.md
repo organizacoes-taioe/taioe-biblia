@@ -1,0 +1,6 @@
+# Pistas (mod-tomas)
+
+- Santo Tomás, Super Rom., cap. 9 l. 2: Is 44,2 («… progeniti, hi sunt veri Israelitae ad quos pertinent Dei promissa, sed illi qui sunt recti et videntes Deum per fidem. Is. XLIV, 2: rectissime quem elegi. Unde et dominus dixit Nathanaeli Io. I, 47: ecce verus Israelita, in quo dolus non es…») — https://www.corpusthomisticum.org/cro05.html
+- Santo Tomás, Super Psalmo 18 n. 9: Is 44,22 («…ientiam inspicis. Et hoc dico, quia tu, domine, es adjutor meus, in bonis agendis, et redemptor meus, a malis cavendis: Isa. 44: revertere ad me, quia redemi te.…») — https://www.corpusthomisticum.org/cps11.html
+- Santo Tomás, III q. 7 a. 8 co.: Is 44,? («…. Propheticum enim fuit quod Isaias praenuntiavit quod Cyrus, Persarum rex, templum Dei esset reaedificaturus, ut patet Isaiae XLIV, non autem fuit propheticum quod Esdras hoc scripsit, cuius tempore factum est. Si igitur Deus aut Angeli, ve…») — https://www.corpusthomisticum.org/sth4002.html
+- Santo Tomás, Super Psalmo 49 n. 4: Is 44,? («…tificatio est duplex. Una est per miracula. Joan. 5: opera quae ego facio testimonium perhibent de me. Alia per testes. Isa. 44: vos testes mei. Act. 1: eritis mihi testes et cetera. Et sic ista possunt esse verba Christi populum instrue…») — https://www.corpusthomisticum.org/cps41.html

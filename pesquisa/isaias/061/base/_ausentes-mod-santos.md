@@ -1,0 +1,8 @@
+# Ausentes (mod-santos)
+
+- Santa Teresa de Jesus (1515–1582): nada sobre Is 61 nos textos varridos (só parte das obras; citação ou frase célebre).
+- São João da Cruz (1542–1591): nada sobre Is 61 nos textos varridos (só parte das obras; citação ou frase célebre).
+- Santa Teresa do Menino Jesus (1873–1897): nada sobre Is 61 nos textos varridos (só parte das obras; citação ou frase célebre).
+- São Luís Maria Grignion de Montfort (1673–1716): nada sobre Is 61 nos textos varridos (só parte das obras; citação ou frase célebre).
+- São João Maria Vianney (1786–1859): nada sobre Is 61 nos textos varridos (só parte das obras; citação ou frase célebre).
+- Santo Afonso Maria de Ligório (1696–1787): nada sobre Is 61 nos textos varridos (só parte das obras; citação ou frase célebre).

@@ -1,0 +1,21 @@
+# Pistas (mod-papas)
+
+- Verbum Domini: Exortação Apostólica Pós-Sinodal sobre a Palavra de Deus na vida e na missão da Igreja (30 de setembro de 2010) (Is 40, 8), só cita — https://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20100930_verbum-domini.html
+- 26 de março de 2003 (Is 40, 6-7), só cita — https://www.vatican.va/content/john-paul-ii/pt/audiences/2003/documents/hf_jp-ii_aud_20030326.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Is 40, 18 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Laudato si' (24 de maio de 2015) (Is 40, 28), só cita — https://www.vatican.va/content/francesco/pt/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html
+- Lumen gentium (Is. 40,11), só cita — cache/eclesiastico/modernos/papas/lumen.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Is 40, 31), só cita — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Dei verbum (Is. 40,8), só cita — cache/levitico/modernos/papas/vat2-dv.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Is 40,31), só cita — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Lumen gentium (Is 40,11), só cita — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Is 40,11), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Viaggio Apostolico a Cipro e in Grecia: Santa Messa nella “Megaron Concert Hall” ad Atene (5 dicembre 2021) (Is 40,3-4), só cita — https://www.vatican.va/content/francesco/it/homilies/2021/documents/20211205-grecia-messa.html
+- Solennità dell'Epifania del Signore (6 gennaio 2024) (Is 40,5), só cita — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20240106_omelia-epifania.html
+- Santa Messa nella Solennità di Cristo Re dell’universo (24 novembre 2024) (Is 40,31), só cita — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20241124-omelia-cristore-delluniverso.html
+- Udienza Generale del 12 febbraio 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. I. L’infanzia di Gesù. 5. «È nato per voi un Salvatore, che è Cristo Signore» (Lc 2,11). La nascita di Gesù e la visita dei pastori (Is 40,11), só cita — https://www.vatican.va/content/francesco/it/audiences/2025/documents/20250212-udienza-generale.html
+- Udienza Generale del 6 febbraio 2013: Io credo in Dio, il Creatore del cielo e della terra, il Creatore dell'essere umano (Is 40,12), só cita — http://www.vatican.va/content/benedict-xvi/it/audiences/2013/documents/hf_ben-xvi_aud_20130206.html
+- Mulieris Dignitatem (15 agosto 1988) (Is 40, 18 [nota]), só cita — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- 4 marzo 1981, Mercoledì delle Ceneri (Is 40,6-7) — http://www.vatican.va/content/john-paul-ii/it/homilies/1981/documents/hf_jp-ii_hom_19810304_ceneri.html
+- Veglia di preghiera - Giubileo della Consolazione (15 settembre 2025) (Is 40,1) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250915-veglia-giubileo-consolazione.html
+- Quaresima 2022: «Non stanchiamoci di fare il bene; se infatti non desistiamo a suo tempo mieteremo. Poiché dunque ne abbiamo l’occasione, operiamo il bene verso tutti» (Gal 6,9-10a) (Is 40,30) — https://www.vatican.va/content/francesco/it/messages/lent/documents/20211111-messaggio-quaresima2022.html

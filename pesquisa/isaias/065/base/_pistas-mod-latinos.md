@@ -1,0 +1,46 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Epistolae, col. 0417 (cc 7300): citação «Isai. LXV, 5» (nota de Migne) (v. 5)
+- Augustinus Hipponensis, De vera religione, col. 0141 (cc 7309): citação «Isai. LXV, 17» (v. 17)
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0313 (cc 7329): citação «Isai. LXV, 24» (v. 24)
+- Augustinus Hipponensis, Sermones de Scripturis, col. 0596 (cc 7334): citação «Isai. LXV, 5» (v. 5)
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1273C (cc 6966): citação «Esai. LXV, 25» (v. 25)
+- Ambrosius Mediolanensis, De virginibus, col. 0215A (cc 21380): citação «Esai. LXV, 25» (v. 25)
+- Ambrosius Mediolanensis, Apologia altera prophetae David, col. 0898B (cc 6946): citação «Esai. LXV, 1» (v. 1)
+- Ambrosius Mediolanensis, De Abraham, col. 0492B (cc 6947): citação «Esai. LXV, 1» (v. 1)
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1362D (cc 6966): citação «Esai. LXV, 17» (v. 17)
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1398A (cc 6966): citação «Esai. LXV, 1» (v. 1)
+- Santo Ambrósio (c. 340–397): mais 6 lugar(es) que citam ou tratam Is 65, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Abacuc, col. 1289C (cc 7174): citação «Isai. LXV, 24» (v. 24)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0042C (cc 21347): citação «Isai. LXV» (v. 15)
+- Hieronymus Stridonensis, Epistolae, col. 0899 (cc 7132): citação «Isai. 65. 13» (v. 13)
+- Hieronymus Stridonensis, Adversus Jovinianum, col. 0283B (cc 7149): citação «Isai. LXV» (v. 8)
+- Hieronymus Stridonensis, Commentarius in Ecclesiasten, col. 1098D (cc 7151): citação «Isai. LXV, 13» (v. 13)
+- Hieronymus Stridonensis, Commentaria in Epistolam ad Ephesios, col. 0474D (cc 7186): citação «Isai. LXV» (v. 9)
+- São Jerônimo (c. 347–420), fora do comentário: mais 4 lugar(es) que citam ou tratam Is 65, fora do teto.
+- Gregorius I, Moralia II, col. 0580C (cc 8054): citação «Isai. LXV, 25» (nota de Migne) (v. 25)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0693B (cc 21445): citação «Isa. LXV, 13» (v. 13)
+- Tertullianus, Adversus Judaeos, col. 0634C (cc 62): citação «Is., LXV, 2» (v. 2)
+- Tertullianus, Adversus Marcionem, col. 0389D (cc 63): citação «Is., LXV, 15» (v. 15)
+- Tertullianus, Adversus Judaeos, col. 0635D (cc 62): citação «Is. LXV, 13» (v. 13)
+- Tertullianus, Adversus Marcionem, col. 0394B (cc 63): citação «Is. LXV, 12» (v. 12)
+- Joannes Cassianus, Collationes, col. 1228B (cc 7530): citação «Isa. LXV» (v. 16)
+- Isidorus Hispalensis, Sententiae, col. 0715B (cc 8218): citação «Isai. LXV, 5» (nota de Migne) (v. 5)
+- Isidorus Hispalensis, De ordine creaturarum, col. 0942C (cc 8208): texto do livro: «ego creo celos nouos et» (v. 17)
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0511C (cc 21404): citação «Isai. LXV, 15» (v. 15)
+- Joannes Cassianus, Collationes, col. 0951D (cc 7530): citação «Isaiae LXV» (v. 2)
+- Fulgentius Ruspensis, Libri ad Monimum, col. 0172B (cc 7811): citação «Isaiae LXV, 13» (v. 13)
+- Padres latinos e escritores antigos (vários): mais 27 lugar(es) que citam ou tratam Is 65, fora do teto.
+- Bernardus Claraevallensis, Sermones de diversis, col. 0734B (cc 11257): citação «Isa. LXV, 24» (nota de Migne) (v. 24)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0608C (cc 11257): citação «Isa. LXV, 24» (v. 24)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0845D (cc 11258): citação «Isai. LXV, 15» (v. 15)
+- Petrus Damianus, De sancta simplicitate scientiae inflanti anteponenda, col. 0700B (cc 10106): citação «Isa. LXV» (v. 14)
+- Auctor incertus, Breviarium, col. 0321C (cc 8228): texto do livro: «populus qui ad iracundiam prouocat» (v. 3)
+- Auctor incertus, Breviarium, col. 0338B (cc 8228): texto do livro: «qui ante non interrogabant inuenerunt» (v. 3)
+- Rabanus Maurus, Enarratio super Deuteronomium, col. 0957D (cc 8897): texto do livro: «ecce serui mei comedent et» (v. 15)
+- Hildebertus Cenomanensis, Sermones, col. 0723A (cc 10940): citação «Isa. LXV, 22» (nota de Migne) (v. 22)
+- Aelredus Rievallensis, Sermones de tempore, col. 0266C (cc 11501): citação «Isa. LXV» (nota de Migne) (v. 15)
+- Autores latinos medievais (vários): mais 58 lugar(es) que citam ou tratam Is 65, fora do teto.
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0371A (cc 7736): citação «Isai. LXV, 1» (v. 1) — fora da comunhão; não vai ao site
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0375B (cc 7736): citação «Isai. LXV, 15» (v. 15) — fora da comunhão; não vai ao site
+- Vigilius Tapsensis, Dialogus contra Arianos, col. 0163A (cc 7741): citação «Isai. LXV, 15» (v. 15) — fora da comunhão; não vai ao site

@@ -1,0 +1,36 @@
+# Pistas (mod-latinos)
+
+- Ambrosius Mediolanensis, De fuga saeculi, col. 0596A (cc 6954): citação «Esai. LX, 8» (v. 8)
+- Ambrosius Mediolanensis, Expositio Evangelii secundum Lucam, col. 1815C (cc 6965): citação «Esai. LX, 8» (v. 8)
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1475B (cc 6966): citação «Esai. LX, 1» (v. 1)
+- Ambrosius Mediolanensis, De obitu Theodosii oratio, col. 1403C (cc 6972): citação «Esai. LX, 3» (v. 3)
+- Ambrosius Mediolanensis, Hexameron [CSEL], col. 39 (cc 14987): citação «Esai. 60, 19» (v. 19)
+- Ambrosius Mediolanensis, Epistolarum classis I, col. 0960D (cc 21400): citação «Esa. 60, 8» (v. 8)
+- Santo Ambrósio (c. 340–397): mais 1 lugar(es) que citam ou tratam Is 60, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Jeremiam, col. 0880B (cc 7171): citação «Isai. LX» (v. 6)
+- Hieronymus Stridonensis, Commentaria in Zachariam, col. 1526D (cc 7181): citação «Isai. LX, 19» (v. 19)
+- Hieronymus Stridonensis, Commentaria in Matthaeum, col. 0138B (cc 7191): citação «Isa. LX» (v. 2)
+- Gregorius I, Homiliae in Evangelia, col. 1094C (cc 8053): citação «Isai. LX, 8» (v. 8)
+- Gregorius I, Expositio in psalmos poenitentiales, col. 0616C (cc 8104): texto do livro: «isti qui ut nubes uolant» (v. 8)
+- Gregorius I, Commentarii in librum I Regum, col. 0210C (cc 21352): citação «Isa. LX, 8» (v. 8)
+- Gregorius I, Moralia II, col. 0189C (cc 8054): texto do livro: «qui ut nubes uolant et» (v. 8)
+- Gregorius I, Moralia, col. 1025C (cc 21427): citação «Isai. LX, 15» (v. 15)
+- Gregorius I, Moralia II, col. 0083B (cc 8054): citação «Isai. LX, 8» (nota de Migne) (v. 8)
+- São Gregório Magno (c. 540–604): mais 2 lugar(es) que citam ou tratam Is 60, fora do teto.
+- Isidorus Hispalensis, De ordine creaturarum, col. 0951B (cc 8208): texto do livro: «amplius sol ad lucendum per» (v. 19)
+- Beda, Homiliae, col. 0197C (cc 8509): citação «Isa. LX» (nota de Migne) (v. 1)
+- Beda, In Evangelium S. Joannis, col. 0667D (cc 8469): frase «surge, illuminare, jerusalem» (v. 1)
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0911A (cc 21404): citação «Isai. LX, 18» (v. 18)
+- Beda, Allegorica expositio in Esdram et Nehemiam, col. 0842B (cc 8457): citação «Esa. LX» (v. 18)
+- Beda, In Evangelium S. Lucae, col. 0373C (cc 8470): citação «Isai. LX»
+- Padres latinos e escritores antigos (vários): mais 5 lugar(es) que citam ou tratam Is 60, fora do teto.
+- Bernardus Claraevallensis, De laude novae militiae, col. 0925B (cc 11199): citação «Isa. LX, 15» (v. 15)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 1091B (cc 11258): citação «Isai. LX, 8» (v. 8)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0936B (cc 11258): citação «Isa. LX, 15» (v. 15)
+- Thomas Cisterciensis, Commentaria in Cantica canticorum, col. 0300D (cc 11703): frase «surge, illuminare, jerusalem» (v. 1)
+- Marulus Spalatensis, Marcus, De institutione bene vivendi per exempla sanctorum, col. None (cc 13242): texto do livro: «uenient ad te curui filii» (v. 16)
+- Hugo de S. Victore, Adnotatiunculae in Joelem, col. 0364C (cc 11057): citação «Isa. LX» (v. 13)
+- Smaragdus S. Michaelis, Collectiones in epistolas et evangelia, col. 0068B (cc 8732): frase «surge, illuminare hierusalem» (v. 1)
+- Innocentius III, De quadripartita specie nuptiarum, col. 0928D (cc 11824): texto do livro: «congregati sunt uenerunt tibi filii» (v. 4)
+- Innocentius III, Sermones de sanctis, col. 0483B (cc 11835): citação «Isa. LX» (v. 4)
+- Autores latinos medievais (vários): mais 97 lugar(es) que citam ou tratam Is 60, fora do teto.

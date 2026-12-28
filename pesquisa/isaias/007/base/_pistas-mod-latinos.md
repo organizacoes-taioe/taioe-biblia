@@ -1,0 +1,67 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Sermones dubii, col. 1658 (cc 21440): citação «Isai. VII, 14» (nota de Migne) (v. 14)
+- Augustinus Hipponensis, De consensu Evangelistarum, col. 1061 (cc 7304): frase «ecce virgo concipiet» (v. 14)
+- Augustinus Hipponensis, Sermo III de symbolo, col. 0654 (cc 7415): frase «ecce virgo in utero» (v. 14)
+- Augustinus Hipponensis, De civitate Dei, col. 0608 (cc 21364): citação «Isai. VII, 14» (nota de Migne) (v. 14)
+- Augustinus Hipponensis, Epistolae, col. 0790 (cc 7300): citação «Isai. VII, 9» (nota de Migne) (v. 9)
+- Augustinus Hipponensis, In Joannis evangelium tractatus CXXIV, col. 1630 (cc 7323): citação «Isai. VII, 9» (nota de Migne) (v. 9)
+- Santo Agostinho (354–430): mais 42 lugar(es) que citam ou tratam Is 7, fora do teto.
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1309B (cc 6966): citação «Esai. VII, 11» (nota de Migne) (v. 11)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 0954D (cc 6956): citação «Esai. VII, 14» (nota de Migne) (v. 14)
+- Ambrosius Mediolanensis, De institutione virginis, col. 0313B (cc 21372): citação «Esai. VII, 14» (nota de Migne) (v. 14)
+- Ambrosius Mediolanensis, De Abraham, col. 0457D (cc 6947): citação «Esai. VII, 14» (v. 14)
+- Ambrosius Mediolanensis, Expositio Evangelii secundum Lucam, col. 1611B (cc 6965): citação «Esai. VII» (v. 15)
+- Ambrosius Mediolanensis, Expositio Evangelii secundum Lucam, col. 1702A (cc 6965): frase «ecce virgo in utero» (v. 14)
+- Santo Ambrósio (c. 340–397): mais 12 lugar(es) que citam ou tratam Is 7, fora do teto.
+- Hieronymus Stridonensis, Adversus Jovinianum, col. 0254C (cc 7149): citação «Isai. VII, 14» (nota de Migne) (v. 14)
+- Hieronymus Stridonensis, Epistulae 1-70 [CSEL], col. 516 (cc 14951): frase «ecce uirgo in utero» (v. 14)
+- Hieronymus Stridonensis, De virginitate B. Mariae, col. 0187B (cc 7155): citação «Isai. VII, 14» (v. 14)
+- Hieronymus Stridonensis, Commentaria in Matthaeum, col. 0025A (cc 7191): frase «ecce virgo in utero» (v. 14)
+- Hieronymus Stridonensis, Evangelium secundum Matthaeum, col. 0542B (cc 7248): frase «ecce virgo in utero» (v. 14)
+- Hieronymus Stridonensis, Adversus Jovinianum, col. 0254D (cc 7149): frase «ecce virgo in utero» (v. 14)
+- São Jerônimo (c. 347–420), fora do comentário: mais 13 lugar(es) que citam ou tratam Is 7, fora do teto.
+- Gregorius I, Expositio in psalmos poenitentiales, col. 0620C (cc 8104): citação «Isai. VII, 14» (v. 14)
+- Gregorius I, Homiliae in Ezechielem, col. 0792C (cc 21412): citação «Isai. VII, 14» (nota de Migne) (v. 14)
+- Gregorius I, Commentarii in librum I Regum, col. 0078C (cc 21352): citação «Isai. VII, 13» (nota de Migne) (v. 13)
+- Gregorius I, Homiliae in Ezechielem, col. 0786A (cc 21412): citação «Isai. VII, 14» (v. 14)
+- Gregorius I, Moralia, col. 0588C (cc 21427): citação «Isai. VII, 9» (v. 9)
+- Gregorius I, Moralia II, col. 0134A (cc 8054): citação «Isai. VII, 24» (nota de Migne) (v. 24)
+- São Gregório Magno (c. 540–604): mais 2 lugar(es) que citam ou tratam Is 7, fora do teto.
+- Cyprianus Carthaginensis, Testimonia ad Quirinum [CSEL], col. 73 (cc 15040): texto do livro: «adiecit dominus loqui ad achaz» (v. 10)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0704B (cc 21445): citação «Isa. VII, 10» (v. 10)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0683A (cc 21445): citação «Isa. VII, 9» (nota de Migne) (v. 9)
+- Cyprianus Carthaginensis, Epistolae 2, col. 0248A (cc 130): citação «Isa. VII, 13» (v. 13)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0704A (cc 21445): texto do livro: «adiecit dominus loqui ad achaz» (v. 10)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0757C (cc 21445): citação «Isa. VII, 9» (v. 9)
+- Tertullianus, De carne Christi, col. 0781B (cc 67): citação «Is., VII» (v. 14)
+- Tertullianus, Adversus Marcionem, col. 0337C (cc 63): citação «Is. VII, 14» (v. 14)
+- Tertullianus, Adversus Judaeos, col. 0616C (cc 62): citação «Isa. VII, 13» (v. 13)
+- Tertullianus, Adversus Marcionem, col. 0421C (cc 63): citação «Is., VII, 9» (v. 9)
+- Tertullianus, Adversus Marcionem, col. 0408A (cc 63): citação «Is. VII»
+- Tertullianus, Adversus Marcionem, col. 0336C (cc 63): citação «Is. VII, 14» (v. 14)
+- Tertuliano (c. 160–c. 225): mais 1 lugar(es) que citam ou tratam Is 7, fora do teto.
+- Maximus Taurinensis, Tractatus, col. 0796B (cc 7654): citação «Isai. VII» (nota de Migne) (v. 14)
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0882A (cc 21404): citação «Isai. VII, 14» (nota de Migne) (v. 14)
+- Zeno Veronensis, Tractatus, col. 0411A (cc 6894): frase «ecce virgo in utero» (v. 14)
+- Beda, In Evangelium S. Lucae, col. 0336A (cc 8470): citação «Isai. VII» (nota de Migne) (v. 14)
+- Beda, Homiliae, col. 0037A (cc 8509): citação «Isa. VII» (nota de Migne) (v. 14)
+- Rufinus Aquileiensis, Commentarius in Symbolum apostolorum, col. 0339A (cc 7119): citação «Esa. 7. 9» (nota de Migne) (v. 9)
+- Padres latinos e escritores antigos (vários): mais 45 lugar(es) que citam ou tratam Is 7, fora do teto.
+- Bernardus Claraevallensis, De adventu Domini, col. 0040D (cc 11210): texto do livro: «pete tibi signum a domino» (v. 11)
+- Bernardus Claraevallensis, Epistolae, col. 0543B (cc 21392): citação «Isai. VII, 9» (v. 9)
+- Bernardus Claraevallensis, De adventu Domini, col. 0041A (cc 11210): frase «ecce virgo concipiet» (v. 14)
+- Bernardus Claraevallensis, Sententiae, col. 0750B (cc 11256): citação «Isa. VII, 9» (v. 9)
+- Bernardus Claraevallensis, De laudibus Virginis Matris, col. 0066B (cc 11211): citação «Isa. VII, 14» (v. 14)
+- Bernardus Claraevallensis, Epistolae, col. 0121C (cc 21392): citação «Isai. VII, 9» (v. 9)
+- São Bernardo de Claraval (1090–1153): mais 6 lugar(es) que citam ou tratam Is 7, fora do teto.
+- Bruno Astensis, Commentaria in Matthaeum, col. 0076A (cc 10811): citação «Isa. VII, 14» (v. 14)
+- Rabanus Maurus, Commentaria in libros Regum, col. 0248D (cc 8905): citação «Isai. VII» (v. 8)
+- Auctor incertus, Breviarium, col. 0109C (cc 8228): frase «ecce virgo concipiet» (v. 14)
+- Paschasius Radbertus, Expositio in Matthaeum, col. 0072C (cc 9114): frase «ecce virgo concipiet» (v. 14)
+- Rupertus Tuitiensis, Commentaria in Cantica canticorum, col. 0871A (cc 10876): citação «Isaiae VII» (nota de Migne) (v. 15)
+- Rupertus Tuitiensis, Commentaria in duodecim prophetas minores, col. 0347C (cc 10877): citação «Isa. VII» (v. 20)
+- Autores latinos medievais (vários): mais 206 lugar(es) que citam ou tratam Is 7, fora do teto.
+- Venantius Fortunatus, Miscellanea, col. 0347A (cc 8325): frase «nisi credideritis, non intelligetis» (v. 9)
+- Novatianus, De trinitate, col. 0905B (cc 100): citação «Isa., VII, 14» (v. 14) — fora da comunhão; não vai ao site
+- Novatianus, De trinitate, col. 0901A (cc 100): frase «ecce virgo concipiet» (v. 14) — fora da comunhão; não vai ao site

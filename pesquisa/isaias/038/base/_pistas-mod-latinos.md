@@ -1,0 +1,31 @@
+# Pistas (mod-latinos)
+
+- Ambrosius Mediolanensis, De interpellatione Job et David, col. 0833B (cc 6955): citação «Esai. XXXVIII, 19» (v. 19)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1076C (cc 6956): citação «Esai. XXXVIII, 5» (v. 5)
+- Hieronymus Stridonensis, Commentaria in Osee, col. 0824B (cc 21350): citação «Isa. XXXVIII» (v. 21)
+- Hieronymus Stridonensis, Commentaria in Epistolam ad Galatas, col. 0329C (cc 7187): citação «Isa. XXXVIII» (v. 8)
+- Hieronymus Stridonensis, Commentaria in Danielem, col. 0516C (cc 21346): citação «Isai. XXXVIII» (v. 3)
+- Hieronymus Stridonensis, Adversus Jovinianum, col. 0216C (cc 7149): citação «Is. XXXVIII»
+- Gregorius I, Moralia, col. 0986D (cc 21427): frase «dispone domui tuae, quia morieris» (v. 1)
+- Tertullianus, De corona militis, col. 0087B (cc 68): citação «Is., XXXVIII, 21» (v. 21)
+- Beda, Homiliae, col. 0350B (cc 8509): citação «Isai. XXXVIII» (nota de Migne) (v. 1)
+- Beda, In Evangelium S. Lucae, col. 0414C (cc 8470): frase «dispone domui tuae, quia morieris» (v. 1)
+- Fulgentius Ruspensis, Libri ad Monimum, col. 0202D (cc 7811): citação «Isai. XXXVIII, 12» (v. 12)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0643A (cc 21450): citação «Esai. XXXVIII, 7» (v. 7)
+- Joannes Cassianus, De coenobiorum institutis, col. 0408A (cc 7531): texto do livro: «illis egrotauit ezechias usque ad» (v. 1)
+- Isidorus Hispalensis, De ortu et obitu Patrum, col. 0130 (cc 8209): citação «Isaias. XXXVIII» (v. 5)
+- Padres latinos e escritores antigos (vários): mais 1 lugar(es) que citam ou tratam Is 38, fora do teto.
+- Bernardus Claraevallensis, Epistolae, col. 0233D (cc 21392): frase «dispone domui tuae, quia morieris» (v. 1)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0547B (cc 11257): frase «in dimidio dierum meorum: vadam» (v. 10)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0959B (cc 11258): citação «Isai. XXXVIII, 17» (v. 17)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 1174A (cc 11258): citação «Isa. XXXVIII, 14» (v. 14)
+- Bernardus Claraevallensis, In festo omnium sanctorum, col. 0461B (cc 11236): citação «Isai. XXXVIII, 15» (v. 15)
+- Bernardus Claraevallensis, Parabolae, col. 0770A (cc 11254): citação «Isa. XXXVIII, 17» (v. 17)
+- São Bernardo de Claraval (1090–1153): mais 6 lugar(es) que citam ou tratam Is 38, fora do teto.
+- Paschasius Radbertus, Expositio in Matthaeum, col. 0072C (cc 9114): frase «dispone domui tuae, quia morieris» (v. 1)
+- Auctor incertus, Breviarium, col. 0234A (cc 8228): citação «Esaiae XXXVIII» (v. 10)
+- Marulus Spalatensis, Marcus, De institutione bene vivendi per exempla sanctorum, col. None (cc 13242): frase «recogitabo tibi omnes annos meos» (v. 15)
+- Symphosius Amalarius, De ecclesiasticis officiis, col. 1195D (cc 8847): frase «in dimidio dierum meorum vadam» (v. 10)
+- Gislebertus Crispinus, Disputatio de fide Christiana, col. 1022C (cc 10666): citação «Isai. XXXVIII, 18» (nota de Migne) (v. 18)
+- Philippus de Harveng, De damnatione Salomonis, col. 0634D (cc 11633): texto do livro: «faciem suam ad parietem et» (v. 3)
+- Autores latinos medievais (vários): mais 69 lugar(es) que citam ou tratam Is 38, fora do teto.

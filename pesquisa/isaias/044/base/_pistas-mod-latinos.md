@@ -1,0 +1,27 @@
+# Pistas (mod-latinos)
+
+- Ambrosius Mediolanensis, De fide, col. 0655B (cc 21369): citação «Esai. XLIV, 24» (v. 24)
+- Ambrosius Mediolanensis, De fide, col. 0672D (cc 21369): citação «Esai XLIV, 6» (v. 6)
+- Ambrosius Mediolanensis, Hexaemeron, col. 0151A (cc 6958): citação «Esa. XLIV, 27» (v. 27)
+- Ambrosius Mediolanensis, Hexameron [CSEL], col. 52 (cc 14987): citação «Esai. 44, 27» (v. 27)
+- Ambrosius Mediolanensis, Epistolarum classis I, col. 1148D (cc 21400): citação «Esai. XLIV, 1» (nota de Migne) (v. 1)
+- Hieronymus Stridonensis, Commentaria in Zachariam, col. 1530B (cc 7181): citação «Isai. XLIV, 8» (v. 8)
+- Hieronymus Stridonensis, Epistulae 120-154 [CSEL], col. 62 (cc 14952): citação «Esai. 44, 22» (v. 22)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0472B (cc 21347): citação «Isai. XLIV, 3» (v. 3)
+- Tertullianus, Scorpiace adversus Gnosticos, col. 0136A (cc 77): citação «Is., XLIV, 5» (nota de Migne) (v. 5)
+- Tertullianus, Adversus Hermogenem, col. 0203A (cc 61): citação «Is. XLIV» (v. 6)
+- Beda, Allegorica expositio in Esdram et Nehemiam, col. 0810A (cc 8457): citação «Isa. XLIV» (nota de Migne) (v. 28)
+- Gregorius Turonensis, Historia Francorum, col. 0208C (cc 7940): texto do livro: «nouissimus et absque me non» (v. 9)
+- Beda, In Evangelium S. Matthaei, col. 0084D (cc 8472): citação «Isai. XLIV» (v. 22)
+- Origenes, Translatio Homiliarum in Jeremiam et Ezechielem, col. 0701A (cc 7182): citação «Isai. XLIV» (v. 24)
+- Origenes, Translatio XXXIX Homiliarum, col. 0259B (cc 7192): citação «Isai. XLIV» (v. 6)
+- Gregorius Turonensis, Historia Francorum, col. 0209B (cc 7940): citação «Isai. XLIV, 6» (v. 6)
+- Padres latinos e escritores antigos (vários): mais 4 lugar(es) que citam ou tratam Is 44, fora do teto.
+- Rabanus Maurus, De universo, col. 0566D (cc 8922): citação «Isa. XLIV» (v. 13)
+- Rabanus Maurus, Commentaria in Paralipomena, col. 0382B (cc 8903): citação «Isa. XLIV» (nota de Migne) (v. 3)
+- Petrus Damianus, Dialogus inter Judaeum et Christianum ad Honestum, col. 0064C (cc 10114): citação «Isa. XLIV» (nota de Migne) (v. 3)
+- Petrus Cantor, Verbum abbreviatum, col. 0232A (cc 11698): citação «Isaias, cap. XLIV» (v. 25)
+- Rupertus Tuitiensis, De divinis officiis, col. 0290A (cc 10897): texto do livro: «noli timere serue meus iacob» (v. 3)
+- Petrus Damianus, De bono status religiosi et tropologia variarum animantium, col. 0766A (cc 10076): texto do livro: «effundam enim aquas super sitientem» (v. 3)
+- Autores latinos medievais (vários): mais 30 lugar(es) que citam ou tratam Is 44, fora do teto.
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0356C (cc 7736): citação «Isai. XLIV, 6» (nota de Migne) (v. 6) — fora da comunhão; não vai ao site

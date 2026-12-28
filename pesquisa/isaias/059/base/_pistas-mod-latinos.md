@@ -1,0 +1,32 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Contra duas epistolas Pelagianorum, col. 0614 (cc 7471): citação «Isai. LIX, 2» (nota de Migne) (v. 2)
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1145 (cc 21385): citação «Isai. LIX, 6» (v. 6)
+- Augustinus Hipponensis, In Joannis evangelium tractatus CXXIV, col. 1695 (cc 7323): citação «Isa. LIX, 1» (v. 1)
+- Augustinus Hipponensis, Contra epistolam Parmeniani, col. 0053 (cc 7460): citação «Isai. LIX, 1» (v. 1)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1055C (cc 6956): citação «Esai. LIX, 5» (v. 5)
+- Hieronymus Stridonensis, Epistolae, col. 1175 (cc 7132): citação «Isai. 59. 5» (v. 5)
+- Hieronymus Stridonensis, Epistulae 120-154 [CSEL], col. 180 (cc 14952): citação «Esai. 59, 17» (v. 17)
+- Hieronymus Stridonensis, Epistulae 120-154 [CSEL], col. 281 (cc 14952): citação «Esai. 59, 5» (v. 5)
+- Gregorius I, Moralia, col. 1090A (cc 21427): citação «Isai. LIX, 5» (v. 5)
+- Cyprianus Carthaginensis, Ad Demetrianum, col. 0553A (cc 117): citação «Isa. LIX, 1» (v. 1)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0698C (cc 21445): citação «Isa. LIX, 1» (v. 1)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0759B (cc 21445): citação «Isa. LIX, 1» (v. 1)
+- Joannes Cassianus, Collationes, col. 1265A (cc 7530): frase «non est abbreviata manus domini» (v. 1)
+- Ambrosiaster, Commentaria in Epistolam ad Galatas, col. 0358B (cc 6987): citação «Esai. LIX, 20» (v. 20)
+- Ambrosiaster, Commentaria in Epistolam ad Romanos, col. 0141D (cc 6990): citação «Esai. LIX, 20» (nota de Migne) (v. 20)
+- Beda, Allegorica expositio in Samuelem, col. 0612A (cc 8459): citação «Esa. LIX» (v. 5)
+- Zeno Veronensis, Tractatus, col. 0349B (cc 6894): citação «Is. LIX, 3» (v. 3)
+- Ambrosiaster, Commentaria in Epistolam ad Romanos, col. 0153B (cc 6990): citação «Esai. LIX, 28» (nota de Migne) (v. 28)
+- Padres latinos e escritores antigos (vários): mais 4 lugar(es) que citam ou tratam Is 59, fora do teto.
+- Bernardus Claraevallensis, De laude novae militiae, col. 0933C (cc 11199): citação «Isai. LIX, 2» (v. 2)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0797B (cc 11258): citação «Isai LIX, 2» (v. 2)
+- Auctor incertus (Augustinus Hipponensis?), Sermones suppositii de Scripturis, col. 1945 (cc 7338): frase «non est abbreviata manus domini» (v. 1)
+- Gildas, De excidio Britanniae, col. 0359D (cc 7906): citação «Isa. LIX, 1» (v. 1)
+- Auctor incertus, Breviarium, col. 0735C (cc 8228): texto do livro: «ecce non est adbreuiata manus» (v. 2)
+- Gildas, De excidio Britanniae, col. 0360A (cc 7906): texto do livro: «non est iudicium in gressibus» (v. 14)
+- Philippus de Harveng, De institutione clericorum, col. 1151A (cc 11634): citação «Isa. LIX» (v. 3)
+- Petrus Damianus, Contra intemperantes clericos, col. 0406D (cc 10071): texto do livro: «iniquitates uestre diuiserunt inter uos» (v. 2)
+- Autores latinos medievais (vários): mais 28 lugar(es) que citam ou tratam Is 59, fora do teto.
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0381C (cc 7736): citação «Isai. LIX, 1» (nota de Migne) (v. 1) — fora da comunhão; não vai ao site
+- Vigilius Tapsensis, Contra Marivadum Arianum, col. 0363D (cc 7736): citação «Isai. LIX, 17» (nota de Migne) (v. 17) — fora da comunhão; não vai ao site
