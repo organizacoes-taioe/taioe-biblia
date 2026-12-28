@@ -1,0 +1,134 @@
+{
+ "livro": "eclesiastico",
+ "cap": 47,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Natã e Davi", "de": 1},
+  {"id": "2", "titulo": "Salomão", "de": 14},
+  {"id": "3", "titulo": "Roboão e Jeroboão", "de": 26}
+ ],
+ "texto": [
+  {"s": "Natã e Davi"},
+  {"v": 1, "l": ["Depois dele surgiu Natã,", "profeta no tempo de Davi."]},
+  {"v": 2, "l": ["Como a gordura separada no sacrifício de comunhão,", "assim Davi foi escolhido entre os filhos de Israel."], "np": 1},
+  {"v": 3, "l": ["Brincou com leões como com cordeirinhos", "e com ursos, como com os cordeiros do rebanho."]},
+  {"v": 4, "l": ["Na sua juventude não matou ele o gigante", "e tirou a vergonha do povo?"], "np": 1},
+  {"v": 5, "l": ["Girando a funda com a mão,", "abateu a arrogância de Golias."]},
+  {"v": 6, "l": ["Pois invocou o Senhor Altíssimo,", "e ele deu força à sua mão direita", "para derrubar o homem forte na guerra", "e erguer o poder do seu povo."]},
+  {"v": 7, "l": ["Por isso o glorificaram pelos dez mil", "e o louvaram com as bênçãos do Senhor,", "oferecendo-lhe uma coroa de glória."], "np": 1},
+  {"v": 8, "l": ["Pois esmagou os inimigos por todos os lados,", "humilhou os filisteus, seus adversários,", "e quebrou o seu poder até o dia de hoje."]},
+  {"v": 9, "l": ["Em todas as suas obras deu graças", "ao Santo, ao Altíssimo, com palavras de glória;"], "np": 1},
+  {"v": 10, "l": ["de todo o coração louvou o Senhor", "e amou a Deus, que o criou."]},
+  {"v": 11, "l": ["Colocou cantores diante do altar", "e com as suas vozes fez suaves melodias."], "np": 1},
+  {"v": 12, "l": ["Deu esplendor às festas", "e adornou as solenidades até o fim do ano,", "para que louvassem o santo nome do Senhor", "e desde a madrugada ressoasse o santuário."]},
+  {"v": 13, "l": ["O Senhor lhe perdoou os pecados", "e exaltou para sempre o seu poder;", "deu-lhe a aliança da realeza", "e um trono de glória em Israel."], "np": 1},
+  {"s": "Salomão"},
+  {"v": 14, "l": ["Depois dele surgiu um filho sábio,", "que, graças a ele, viveu em segurança."]},
+  {"v": 15, "l": ["Salomão reinou em tempos de paz;", "Deus lhe deu descanso de todos os lados,", "para que construísse uma casa ao seu nome", "e preparasse um santuário para sempre.", "Como foste sábio na tua juventude,"]},
+  {"v": 16, "l": ["e ficaste cheio de sabedoria como um rio!", "A tua alma cobriu a terra,"]},
+  {"v": 17, "l": ["e a encheste de parábolas e enigmas.", "O teu nome chegou até as ilhas distantes,", "e foste amado por causa da tua paz."]},
+  {"v": 18, "l": ["Pelos teus cânticos e provérbios,", "pelas tuas parábolas e interpretações,", "os países te admiraram."]},
+  {"v": 19, "l": ["Em nome do Senhor Deus,", "que é chamado Deus de Israel,"], "np": 1},
+  {"v": 20, "l": ["ajuntaste o ouro como se fosse latão", "e amontoaste a prata como chumbo."]},
+  {"v": 21, "l": ["Mas entregaste os teus flancos às mulheres", "e te deixaste escravizar pelo teu corpo."], "np": 1},
+  {"v": 22, "l": ["Puseste uma mancha na tua glória", "e profanaste a tua descendência,", "atraindo a ira sobre os teus filhos", "e fazendo-os gemer pela tua insensatez,"]},
+  {"v": 23, "l": ["de modo que o reino se dividiu em dois,", "e de Efraim surgiu um reino rebelde."]},
+  {"v": 24, "l": ["Mas Deus não abandona a sua misericórdia,", "não anula nem apaga as suas palavras,", "não extermina os descendentes do seu eleito", "nem destrói a posteridade de quem ama o Senhor."], "np": 1},
+  {"v": 25, "l": ["Deixou um resto a Jacó", "e a Davi uma raiz saída dele."]},
+  {"s": "Roboão e Jeroboão"},
+  {"v": 26, "l": ["E Salomão foi repousar com os seus pais"]},
+  {"v": 27, "l": ["e deixou depois de si, da sua descendência,", "a insensatez do povo"]},
+  {"v": 28, "l": ["e alguém pobre de juízo:", "Roboão, que com a sua decisão fez o povo se revoltar."]},
+  {"v": 29, "l": ["E Jeroboão, filho de Nabat, que fez Israel pecar", "e abriu a Efraim o caminho do pecado;", "e os seus pecados se multiplicaram muitíssimo,"], "np": 1},
+  {"v": 30, "l": ["a ponto de serem expulsos da sua terra."]},
+  {"v": 31, "l": ["Procuraram todo tipo de maldade,", "até que o castigo caiu sobre eles."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 2, "apos": "comunhão", "texto": "A gordura da vítima era a parte reservada ao Senhor (Levítico 3,16).", "origem": "projeto antigo, revista: costume sem o qual a comparação não se entende"},
+  {"id": "n02", "v": 7, "apos": "mil", "texto": "As mulheres cantavam que Saul tinha matado os seus mil, e Davi os seus dez mil (1 Samuel 18,7).", "origem": "projeto antigo, revista: conta o episódio"},
+  {"id": "n03", "v": 23, "apos": "dois", "texto": "Depois da morte de Salomão, as tribos do norte se separaram de Judá (1 Reis 12).", "origem": "projeto antigo, revista: conta o episódio"},
+  {"id": "n04", "v": 30, "apos": "terra", "texto": "A deportação para a Assíria (2 Reis 17,21-23).", "origem": "projeto antigo, revista: conta o episódio"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "nata-e-davi",
+     "titulo": "Natã, que repreendeu o rei, e Davi, separado para Deus",
+     "versiculos": [1, 2],
+     "itens": [
+      {"id": "rabano-eclo-nata-profeta-de-davi", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentário ao Eclesiástico (Commentariorum in Ecclesiasticum libri decem)", "passagem": "X, 13, sobre Eclo 47,1 (PL 109, col. 1095)", "texto": "Este Natã brilhou no tempo do rei Davi, no povo da Judeia, pelo dom da profecia; repreendeu o próprio Davi por sua transgressão, porque havia transgredido no adultério com Betsabé e na morte de Urias, marido dela […]. Ele também lhe predisse que não seria ele quem edificaria o templo do Senhor, e foi ele ainda que, com o sacerdote Sadoc, consagrou príncipe, com a sagrada unção, Salomão, filho de Davi.", "link": "https://archive.org/details/patrologiaecur109mign/page/n551", "original": "Iste Nathan in David regis temporibus in gente Judæa dono prophetiæ insignis claruit, qui ipsum David ob prævaricationem, quia prævaricatus est in adulterio Bethsabee, et in nece Uriæ viri ejus corripuit [...]. Hic etiam illi, quod non ædificaturus esset templum Domino prædixit, idem quoque Salomonem filium David simul cum Sadoch sacerdote sacra unctione in principem consecravit"},
+      {"id": "bossuet-eclo-47-2-a-gordura-separada", "autor": "Jacques-Bénigne Bossuet", "sobre": "bispo de Meaux (1627–1704), pregador e escritor; não canonizado", "obra": "Notas ao Eclesiástico (Ecclesiasticus cum notis)", "passagem": "sobre Eclo 47,2 (nota) (Ecclesiasticus cum notis (Libri Salomonis), Veneza, 1732)", "texto": "A comparação vem do rito dos sacrifícios: a gordura era a melhor parte do sacrifício, separada para o Senhor; assim foi Davi.", "link": "https://archive.org/details/bub_gb_nboTmYFdmqkC", "original": "comparatio ducta a ritu sacrificiorum: adeps pars optima sacrificii ac Domino separata: ita David"},
+      {"id": "rabano-eclo-davi-gordura-separada", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentário ao Eclesiástico (Commentariorum in Ecclesiasticum libri decem)", "passagem": "X, 13, sobre Eclo 47,2 (PL 109, col. 1095)", "texto": "Quando diz que ele foi separado da carne como a gordura do sacrifício de salvação, mostra que, repleto da graça do Espírito Santo, ele foi posto à parte e afastado, nos costumes e na vida, da companhia dos homens carnais e pecadores.", "link": "https://archive.org/details/patrologiaecur109mign/page/n551", "original": "Quod autem dicit eum separatum esse a carne quasi adipem salutarem, ostendit eum gratia Spiritus sancti repletum a carnalium et peccatorum hominum consortio, in moribus et vita sequestratum esse et alienum."}
+     ]
+    },
+    {
+     "id": "golias",
+     "titulo": "O gigante vencido: a coragem de Davi e a vitória de Cristo",
+     "versiculos": [4, 5, 6, 7],
+     "itens": [
+      {"id": "lapide-eclo-47-5-o-nosso-golias", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao Eclesiástico (Commentaria in Ecclesiasticum)", "passagem": "sobre Eclo 47,4-6 (Commentaria in Ecclesiasticum (ed. Vivès))", "texto": "Se atacarem o seu Golias com a mesma coragem de Davi, isto é, o seu vício principal, seja a soberba, seja a gula, seja a preguiça espiritual, certamente o vencerão e o cortarão.", "link": "https://archive.org/details/commentariainscr10lapi_0", "original": "si, inquam, tantis animis, quantis David, invadant suum Goliath, puta suum vitium capitale, sive illud superbia sit, sive gula, sive acedia, utique illud superabunt et resecabunt."},
+      {"id": "rabano-eclo-davi-dez-mil-vitoria-de-cristo", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentário ao Eclesiástico (Commentariorum in Ecclesiasticum libri decem)", "passagem": "X, 14, sobre Eclo 47,7 (PL 109, col. 1096)", "texto": "E assim Cristo libertou o povo de Deus do medo dos inimigos, isto é, dos espíritos malignos; a ele, vencedor que volta da matança dos inimigos, as mulheres, isto é, as almas dos fiéis, cantam o louvor do triunfo e o proclamam vencedor de dez mil, porque ele venceu e derrubou perfeitamente todos os inimigos, tanto os espirituais como os corporais.", "link": "https://archive.org/details/patrologiaecur109mign/page/n551", "original": "sicque populum Dei a timore hostium, malignorum videlicet spirituum liberavit ; cui victori ab hostium cæde redeunti mulieres, hoc est, animæ fidelium triumphi laudem decantant, et decem millium victorem prædicant, quia ille omnes hostes tam spiritales quam etiam corporales perfecte superavit atque prostravit."}
+     ]
+    },
+    {
+     "id": "louvor-e-canto",
+     "titulo": "Louvar a Deus de todo o coração, nos negócios e no canto da Igreja",
+     "versiculos": [9, 10, 11, 12],
+     "itens": [
+      {"id": "lapide-eclo-47-10-amar-a-deus-nos-negocios", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao Eclesiástico (Commentaria in Ecclesiasticum)", "passagem": "sobre Eclo 47,9-10 (Commentaria in Ecclesiasticum (ed. Vivès))", "texto": "Aprende daqui que a perfeição de Davi, e de qualquer santo, está no amor e louvor contínuos de Deus, amando-o e louvando-o de todo o coração: e isto não só quando está com Deus, rezando ou cantando salmos, mas também quando cuida dos negócios exteriores do reino, da família, do próximo, e dos seus.", "link": "https://archive.org/details/commentariainscr10lapi_0", "original": "Moraliter, disce hic perfectionem Davidis, et cujuslibet Sancti, consistere in continuo amore et laude Dei, ut ex toto corde Deum amet et laudet: idque non tantum quando eum Deo orando vel psallendo versatur, sed etiam quando externa regni, familiae, proximorum, aeque ac propria negotia curat et agit."},
+      {"id": "lapide-eclo-47-11-o-mundo-inteiro-e-templo", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao Eclesiástico (Commentaria in Ecclesiasticum)", "passagem": "sobre Eclo 47,11 (Commentaria in Ecclesiasticum (ed. Vivès))", "texto": "Para cantar os salmos no templo, Davi formou quatro mil cantores: dirias um exército, e de fato um coro de acampamento. Hoje, porém, para cantar em toda parte os salmos dele, todas as nações da terra são o coro, e o próprio mundo é o templo.", "link": "https://archive.org/details/commentariainscr10lapi_0", "original": "Ad concinendos in templo psalmos instruxit ille quatuor millia cantorum; exercitum diceres, et vere castrorum chorum. Verum ejusdem hodie psalmis ubique modulandis universae mundi nationes sunt chorus, et mundus ipse templum est"},
+      {"id": "gerhoh-salmos-davi-cantor", "autor": "Gerhoh de Reichersberg", "sobre": "cônego regular, preboste de Reichersberg (1093–1169); escritor eclesiástico, não canonizado", "obra": "Comentário aos Salmos (Commentarius aureus in Psalmos)", "passagem": "Prólogo, PL 193, col. 623-624 (Patrologia Latina (texto do Corpus Corporum))", "texto": "Verdadeiramente este pastor insigne, dando esplendor às festas, adornou os tempos até o fim: nessas celebrações, enquanto ressoam os seus salmos, temperados pela suavidade da música, os tempos se adornam até o fim. Pois a ocupação temporal em tais celebrações é introdução à eternidade, que cremos ser o fim e a consumação de todos os tempos.", "link": "https://mlat.uzh.ch/browser/cps_2.GerRei.CoAuInP", "original": "Vere hic pastor egregius dando in celebrationibus decus ornavit tempora usque ad consummationem, in quibus celebrationibus, dum suavitate musica conditi resonant Psalmi ejus, tempora perornantur usque ad consummationem. Quia temporalis occupatio in talibus celebrationibus introductio est in aeternitatem, quam credimus esse omnium temporum finem et consummationem;"}
+     ]
+    },
+    {
+     "id": "perdao-de-davi",
+     "titulo": "«O Senhor lhe perdoou os pecados»: a humildade da penitência de Davi",
+     "versiculos": [13],
+     "itens": [
+      {"id": "agostinho-cidade-xvii-20-davi-penitencia", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "A Cidade de Deus (De civitate Dei)", "passagem": "XVII, 20 (Patrologia Latina (texto do Corpus Corporum))", "texto": "Reinou, pois, Davi na Jerusalém terrena, ele, filho da Jerusalém celeste, muito louvado pelo testemunho divino; porque também os seus delitos foram vencidos por tão grande piedade, pela salutar humildade da penitência, que ele está inteiramente entre aqueles de quem ele mesmo diz: «Felizes aqueles cujas iniquidades foram perdoadas e cujos pecados foram cobertos».", "link": "https://mlat.uzh.ch/browser/cps_2.AugHip.DeCiDe", "original": "Regnavit ergo David in terrena Jerusalem, filius coelestis Jerusalem, divino multum testimonio praedicatus: quia et delicta ejus tanta pietate superata sunt, per saluberrimam poenitendi humilitatem, ut prorsus inter eos sit, de quibus ipse ait, Beati quorum remissae sunt iniquitates, et quorum tecta sunt peccata."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "queda-de-salomao",
+     "titulo": "A queda de Salomão: a prosperidade que prejudicou o sábio",
+     "versiculos": [14, 16, 21, 22],
+     "itens": [
+      {"id": "agostinho-cidade-xvii-20-salomao-prosperidade", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "A Cidade de Deus (De civitate Dei)", "passagem": "XVII, 20 (Patrologia Latina (texto do Corpus Corporum))", "texto": "Este, de bons começos, teve maus fins. Pois a prosperidade, que cansa o ânimo dos sábios, prejudicou-o mais do que lhe aproveitou a própria sabedoria, ainda hoje e sempre memorável, e então louvada por toda parte.", "link": "https://mlat.uzh.ch/browser/cps_2.AugHip.DeCiDe", "original": "Hic bonis initiis, malos exitus habuit. Quippe secundae res, quae sapientium animos fatigant, magis huic obfuerunt, quam profuit ipsa sapientia, etiam nunc et deinceps memorabilis, et tunc longe lateque laudata."},
+      {"id": "rabano-eclo-salomao-queda-sem-penitencia", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentário ao Eclesiástico (Commentariorum in Ecclesiasticum libri decem)", "passagem": "X, 15, sobre Eclo 47,21-22 (PL 109, col. 1098)", "texto": "Que direi, além disso, das outras obras de Salomão? A santa Escritura o repreende e condena com força, e não faz absolutamente nenhuma menção da sua penitência nem do perdão de Deus para com ele; pois na pessoa de Salomão aparecem uma admirável excelência e uma admirável queda.", "link": "https://archive.org/details/patrologiaecur109mign/page/n552", "original": "Jam porro de cæteris operibus Salomonis quid dicam ? quem vehementer arguit sancta Scriptura atque condemnat, nihilque de pœnitentia ejus vel in eum indulgentia Dei omnino commemorat; apparet enim in persona Salomonis mira excellentia, et mira submersio."},
+      {"id": "tomas-st-i-ii-86-1-eclo-47-22-a-mancha", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Suma de Teologia (Summa Theologiae)", "passagem": "I-II, q. 86, a. 1 (Corpus Thomisticum)", "texto": "Diz o Eclesiástico 47 a Salomão: «Puseste uma mancha na tua glória». […] Fala-se propriamente de mancha nas coisas corporais, quando um corpo limpo perde o seu brilho pelo contato com outro corpo, como a roupa, o ouro, a prata ou coisa semelhante. […] Ora, há como que um toque da alma quando ela se apega a algumas coisas pelo amor. E, quando peca, ela adere a certas coisas contra a luz da razão e da lei de Deus.", "link": "https://www.corpusthomisticum.org/sth2085.html", "original": "Sed contra est quod dicitur, Eccli. XLVII, Salomoni, dedisti maculam in gloria tua. [...] Respondeo dicendum quod macula proprie dicitur in corporalibus, quando aliquod corpus nitidum perdit suum nitorem ex contactu alterius corporis, sicut vestis et aurum et argentum, aut aliud huiusmodi. [...] Est autem quasi quidam animae tactus, quando inhaeret aliquibus rebus per amorem. Cum autem peccat, adhaeret rebus aliquibus contra lumen rationis et divinae legis"}
+     ]
+    },
+    {
+     "id": "misericordia",
+     "titulo": "O reino dividido e a misericórdia que Deus não abandona",
+     "versiculos": [22, 23, 24, 25],
+     "itens": [
+      {"id": "filipe-harvengt-salomao-divisao-reino", "autor": "Filipe de Harvengt", "sobre": "abade premonstratense de Bonne-Espérance (c. 1100–1183)", "obra": "A condenação de Salomão (De damnatione Salomonis)", "passagem": "PL 203, col. 660D (Patrologia Latina (texto do Corpus Corporum))", "texto": "Nisso se mostra claramente que, assim como a justiça de Davi, segundo o testemunho da Escritura, aproveitou indizivelmente à sua posteridade, assim também a iniquidade de Salomão prejudicou não pouco a sua descendência e os seus filhos, já que se afirma que a ira divina foi atraída sobre eles e que, por causa da insensatez do pai, não mereceram conservar inteiro o reino.", "link": "https://mlat.uzh.ch/browser/cps_2.PhDeHa.DeDaSa", "original": "In quo manifeste ostenditur, quia sicut justitia David, Scriptura teste, posteritati suae ineffabiliter profuit, ita et Salomonis iniquitas semini suo et liberis suis non mediocriter nocuit, dum et super eos divina iracundia induci perhibetur, et propter patris stultitiam, imperium obtinere integrum non merentur."},
+      {"id": "filipe-harvengt-misericordia-davi-resto", "autor": "Filipe de Harvengt", "sobre": "abade premonstratense de Bonne-Espérance (c. 1100–1183)", "obra": "A condenação de Salomão (De damnatione Salomonis)", "passagem": "PL 203, col. 660D-661A (Patrologia Latina (texto do Corpus Corporum))", "texto": "Chama «seu eleito» e «quem ama o Senhor» a Davi, cuja descendência e estirpe não extirpou por completo, para que não se tivesse por vã aquela promessa pela qual jurou ao próprio Davi a sua verdade: «Do fruto do teu ventre porei sobre o teu trono».", "link": "https://mlat.uzh.ch/browser/cps_2.PhDeHa.DeDaSa", "original": "Electum suum et eum qui diligit Dominum David appellat, cujus semen et stirpem non penitus exstirpavit; ne cassa illa promissio haberetur, qua ipsi David juravit veritatem suam: « De fructu, inquiens, ventris tui ponam super sedem tuam. »"},
+      {"id": "dionisio-eclo-47-24-misericordia-que-fica", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Exposição sobre o Eclesiástico (Enarratio in Ecclesiasticum)", "passagem": "sobre Eclo 47,24 (Colônia, 1555)", "texto": "«Deus não abandonará a sua misericórdia», isto é, não retirará dos descendentes do santo Davi o efeito da sua bondade. […] «Nem fará perecer da estirpe os netos do seu eleito», isto é, não permitirá que os filhos dos filhos do eleito Davi desapareçam de todo da sua genealogia.", "link": "https://archive.org/details/ARes21116", "original": "Deus autem non derelinquet misericordiam suam, id est, pietatis suae effectum non abstrahet a posteris sancti David. [...] neque perdet a stirpe nepotes electi sui, id est filios filiorum electi David non permittet in toto in sua genealogia deficere"}
+     ]
+    }
+   ]
+  },
+  "3": {
+   "temas": [
+    {
+     "id": "roboao-e-jeroboao",
+     "titulo": "Roboão e Jeroboão: o mau governo que ensina o povo a pecar",
+     "versiculos": [28, 29, 30, 31],
+     "itens": [
+      {"id": "rufino-sorrento-bem-da-paz-roboao", "autor": "Rufino de Sorrento", "sobre": "arcebispo de Sorrento (séc. XII), autor do tratado Sobre o bem da paz; não canonizado", "obra": "O bem da paz (De bono pacis)", "passagem": "cap. 10, PL 150, col. 1617D (Patrologia Latina (texto do Corpus Corporum))", "texto": "Quanto ao modo como esta paz recebe firmeza pela prudência, sirva-te de exemplo o rei Salomão, que, pelos prudentíssimos conselhos da sua sabedoria, por oitenta anos, como narra a história de Josefo, fortaleceu para si um reino em paz tranquilíssima e felicíssima. A boa semente dessa paz, o seu descendente Roboão perdeu-a por insensatez, dividindo o reino em dois.", "link": "https://mlat.uzh.ch/browser/cps_2.RufEpi.DeBoPa2", "original": "Caeterum qualiter pax ista per prudentiam accipiat firmitatem, rex Salomon tibi exemplo sit, qui prudentissimus sapientiae suae consiliis per octoginta annorum volumina, sicut Josephi narrat historia, regnum sibi in pace tranquillissima pariter roboravit et felicissima. Cujus pacis bonum semen ejus Roboam per insipientiam perdidit, regnum faciens bipartitum,"},
+      {"id": "isidoro-sentencas-jeroboao-fez-pecar", "autor": "Santo Isidoro de Sevilha", "sobre": "bispo de Sevilha (c. 560–636), Doutor da Igreja", "obra": "Sentenças (Sententiae)", "passagem": "III, PL 83, col. 722B (Patrologia Latina (texto do Corpus Corporum))", "texto": "Os reis facilmente edificam ou arruínam a vida dos súditos com os seus exemplos; por isso o príncipe não deve pecar, para que a licença impune do seu pecado não se torne modelo de pecado. Pois o rei que se precipita nos vícios logo mostra o caminho do erro, como se lê de Jeroboão, que pecou e fez Israel pecar. A ele se imputa tudo o que os súditos cometem seguindo o seu exemplo.", "link": "https://mlat.uzh.ch/browser/cps_2.IsiHis.Senten5", "original": "Reges vitam subditorum facile exemplis suis vel aedificant, vel subvertunt, ideoque principem non oportet delinquere, ne formam peccandi faciat peccati ejus impunita licentia. Nam rex qui ruit in vitiis cito viam ostendit erroris, sicut legitur de Jeroboam, qui peccavit et peccare fecit Israel. Illi namque ascribitur, quidquid exemplo ejus a subditis perpetratur."},
+      {"id": "rabano-eclo-jeroboao-bezerros-exilio", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentário ao Eclesiástico (Commentariorum in Ecclesiasticum libri decem)", "passagem": "X, 16, sobre Eclo 47,29-31 (PL 109, col. 1099)", "texto": "Que fez Israel pecar pelo culto dos ídolos: temendo que o povo de Deus, se subisse a Jerusalém para oferecer sacrifícios na casa do Senhor, voltasse para a casa de Davi, arquitetou um plano e fez dois bezerros de ouro […]. O crime dessa invenção durou no povo das dez tribos até que o Senhor enviou sobre eles o castigo e os fez deportar para a Assíria.", "link": "https://archive.org/details/patrologiaecur109mign/page/n553", "original": "qui peccare fecit Israel in idolorum cultura, quia reveritus quod populus Dei, si ascenderet in Hierusalem offerre sacrificia in domo Domini, reverteretur ad domum David, excogitato consilio, fecit duos vitulos aureos [...]. Hujus ergo scelus inventionis tam diu perseveravit in populo decem tribuum, quousque Dominus in eos transmisit vindictam, et asportari fecit in Assyrios."}
+     ]
+    }
+   ]
+  }
+ }
+}

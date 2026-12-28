@@ -1,0 +1,178 @@
+{
+ "livro": "eclesiastico",
+ "cap": 50,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "O sumo sacerdote Simão", "de": 1},
+  {"id": "2", "titulo": "A glória de Simão na liturgia", "de": 5},
+  {"id": "3", "titulo": "Bendizei o Deus do universo", "de": 24},
+  {"id": "4", "titulo": "Os vizinhos hostis", "de": 27},
+  {"id": "5", "titulo": "Conclusão do livro", "de": 29}
+ ],
+ "texto": [
+  {"s": "O sumo sacerdote Simão"},
+  {"v": 1, "l": ["Simão, filho de Onias, o sumo sacerdote,", "que durante a sua vida restaurou a casa", "e nos seus dias fortificou o templo."]},
+  {"v": 2, "l": ["Por ele foram lançados os alicerces da parte alta do templo,", "o muro elevado que cerca o templo."]},
+  {"v": 3, "l": ["No seu tempo foi escavado o reservatório de águas,", "um tanque vasto como o mar."], "np": 1},
+  {"v": 4, "l": ["Ele cuidou do seu povo para livrá-lo dos saqueadores", "e o protegeu contra o cerco."]},
+  {"s": "A glória de Simão na liturgia"},
+  {"v": 5, "l": ["Como era glorioso quando aparecia fora da tenda,", "ao sair de trás do véu!"]},
+  {"v": 6, "l": ["Como a estrela da manhã no meio das nuvens,", "como a lua cheia nos dias de festa,"], "np": 1},
+  {"v": 7, "l": ["como o sol que brilha sobre o templo de Deus;"]},
+  {"v": 8, "l": ["como o arco-íris que brilha entre nuvens de glória,", "como a flor das roseiras na primavera,", "como os lírios junto às correntes de água,", "como a flor do Líbano nos dias de verão;"]},
+  {"v": 9, "l": ["como o fogo resplandecente e o incenso que queima no fogo,"], "np": 1},
+  {"v": 10, "l": ["como um vaso de ouro maciço", "adornado com toda espécie de pedras preciosas,"]},
+  {"v": 11, "l": ["como a oliveira carregada de frutos", "e o cipreste que se eleva até as nuvens,", "quando ele recebia a veste de glória", "e se revestia de toda a sua magnificência."]},
+  {"v": 12, "l": ["Quando subia ao santo altar,", "dava glória ao recinto do santuário;"], "np": 1},
+  {"v": 13, "l": ["quando recebia as porções das mãos dos sacerdotes,", "de pé junto ao altar,", "rodeado pela coroa dos seus irmãos,", "como uma plantação de cedros no monte Líbano,"]},
+  {"v": 14, "l": ["assim estavam ao seu redor, como ramos de palmeira,", "todos os filhos de Aarão na sua glória,"]},
+  {"v": 15, "l": ["com as ofertas do Senhor nas mãos,", "diante de toda a assembleia de Israel;", "e ele, completando o serviço do altar,", "dispunha a oferta do Todo-poderoso."]},
+  {"v": 16, "l": ["Estendia a mão para a libação", "e derramava o sangue da uva;"], "np": 1},
+  {"v": 17, "l": ["derramava-o na base do altar,", "perfume agradável ao Príncipe altíssimo."]},
+  {"v": 18, "l": ["Então os filhos de Aarão aclamavam,", "tocavam as trombetas de metal batido", "e faziam ouvir um grande som,", "como memorial diante do Deus Altíssimo."], "np": 1},
+  {"v": 19, "l": ["Então todo o povo, ao mesmo tempo, se apressava", "e se prostrava com o rosto por terra", "para adorar o Senhor seu Deus", "e dirigir as suas preces ao Deus todo-poderoso e altíssimo."]},
+  {"v": 20, "l": ["Os cantores louvavam com as suas vozes,", "e ressoava um grande canto cheio de doçura."], "np": 1},
+  {"v": 21, "l": ["O povo suplicava ao Senhor altíssimo,", "rezando diante do Misericordioso,", "até se completar a liturgia do Senhor;", "e assim terminavam o seu serviço."]},
+  {"v": 22, "l": ["Então ele descia e levantava as mãos", "sobre toda a assembleia dos filhos de Israel,", "para dar com os seus lábios a bênção do Senhor", "e gloriar-se no seu nome;"], "np": 1},
+  {"v": 23, "l": ["e o povo se prostrava de novo", "para receber a bênção do Altíssimo."]},
+  {"s": "Bendizei o Deus do universo"},
+  {"v": 24, "l": ["E agora bendizei o Deus do universo,", "que faz grandes coisas em toda a terra,", "que engrandece os nossos dias desde o ventre materno", "e age conosco segundo a sua misericórdia."]},
+  {"v": 25, "l": ["Que ele nos dê a alegria do coração", "e faça reinar a paz em Israel nos nossos dias, para sempre;"], "np": 1},
+  {"v": 26, "l": ["que Israel creia que a misericórdia de Deus está conosco,", "para nos libertar nos nossos dias."]},
+  {"s": "Os vizinhos hostis"},
+  {"v": 27, "l": ["Há duas nações que a minha alma detesta,", "e a terceira nem sequer é uma nação:"]},
+  {"v": 28, "l": ["os que habitam no monte Seir, os filisteus", "e o povo insensato que mora em Siquém."]},
+  {"s": "Conclusão do livro"},
+  {"v": 29, "l": ["Uma instrução de sabedoria e de disciplina", "escreveu neste livro Jesus, filho de Sirac, de Jerusalém,", "que derramou a sabedoria do seu coração."]},
+  {"v": 30, "l": ["Feliz quem se ocupa destas palavras;", "quem as guarda no coração será sempre sábio."], "np": 1},
+  {"v": 31, "l": ["Se as puser em prática, será capaz de tudo,", "pois o temor do Senhor guia os seus passos."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "sacerdote", "texto": "Simão II, sumo sacerdote por volta do ano 200 antes de Cristo, no tempo do autor.", "origem": "projeto antigo, revista: mais curta"},
+  {"id": "n02", "v": 5, "apos": "véu", "texto": "Provavelmente o véu do Santo dos Santos, onde o sumo sacerdote só entrava no Dia da Expiação (Levítico 16).", "origem": "projeto antigo, revista: mais clara"},
+  {"id": "n03", "v": 22, "apos": "Senhor", "texto": "A bênção sacerdotal, em que se pronunciava o nome do Senhor (Números 6,24-26).", "origem": "projeto antigo, revista: explica «gloriar-se no seu nome»"},
+  {"id": "n04", "v": 28, "apos": "Siquém", "texto": "Nota do tradutor: os edomitas (monte Seir), os filisteus e os samaritanos (Siquém), inimigos de Judá no tempo do autor.", "origem": "projeto antigo, revista: mais curta"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "simao",
+     "titulo": "Simão, o sacerdote que mereceu louvor entre muitos",
+     "versiculos": [1],
+     "itens": [
+      {"id": "lapide-eclo-50-1-poucos-sacerdotes-louvados", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao Eclesiástico (Commentaria in Ecclesiasticum)", "passagem": "sobre Eclo 50,1 (Commentaria in Ecclesiasticum (ed. Vivès))", "texto": "Este é louvado sozinho entre os sacerdotes e pontífices porque se distinguiu entre eles: assim também hoje há muitos sacerdotes, mas poucos que mereçam louvores.", "link": "https://archive.org/details/commentariainscr10lapi_0", "original": "Unus hic laudatur inter sacerdotes et pontifices, quia inter eos excelluit: ita hodie multi sunt sacerdotes, sed pauci qui encomia mereantur."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "maria",
+     "titulo": "A estrela, a lua cheia, as rosas e o cipreste: os louvores da Virgem Maria",
+     "versiculos": [6, 8, 11],
+     "itens": [
+      {"id": "tomas-perseigne-eclo-50-6-estrela-lua-maria", "autor": "Tomás Cisterciense", "sobre": "monge cisterciense (século XII), autor de um comentário ao Cântico dos Cânticos", "obra": "Comentário ao Cântico dos Cânticos (Commentaria in Cantica canticorum)", "passagem": "sobre Eclo 50,6-8 aplicado a Maria (PL 206, col. 652)", "texto": "Cremos que o mesmo foi dito profeticamente da bem-aventurada Virgem. Pois ela foi aurora no seu nascimento, bela como a lua na conceição de Cristo, eleita como o sol na assunção, terrível como um exército em ordem de batalha no seu modo de viver. Quase o mesmo soa e se entende dela no que se diz no livro da Sabedoria sobre Simão, filho de Onias, assim: «Como a estrela da manhã no meio das nuvens, e como a lua cheia brilha nos seus dias, e como o sol resplandecente, assim refulgiu no templo do Senhor, e como o arco-íris que brilha entre nuvens de glória.» Pois ela foi estrela da manhã no nascimento, lua cheia na conceição de Cristo, sol resplandecente na assunção, arco-íris que brilha entre nuvens pela graça, no seu santo modo de viver.", "link": "https://mlat.uzh.ch/browser/cps_2.ThCiJoA.CoInCaC11", "original": "Haec eadem de beata Virgine prophetice dicta credimus. Fuit enim aurora in sua nativitate, pulchra ut luna in Christi conceptione, electa ut sol in assumptione, terribilis ut castrorum acies ordinata in vitae conversatione. Idem fere sonat et intelligitur de ea, quod in libro Sapientiae dicitur de Simone filio Oniae, sic: « Quasi stella matutina in medio nebulae, et quasi luna plena in diebus suis lucet, et quasi sol refulgens, sic refulsit in templo Domini, et quasi arcus refulgens inter nebulas gloriae. » Ipsa enim fuit stella matutina in nativitate, luna plena in Christi conceptione, sol refulgens in assumptione, arcus refulgens inter nebulas gratiae, in vitae sanctae conversatione"},
+      {"id": "antonio-natividade-maria-eclo-50-6-lua-cheia", "autor": "Santo Antônio de Pádua", "sobre": "frade franciscano (1195–1231), pregador, Doutor da Igreja", "obra": "Sermões dominicais e festivos (Sermones dominicales et festivi)", "passagem": "Sermões nas festas de Nossa Senhora (Natividade) (Texto latino de Documenta Catholica Omnia)", "texto": "A bem-aventurada Maria é chamada lua cheia porque é perfeita por todos os lados. A lua é imperfeita e incompleta quando tem mancha e pontas. Mas a Virgem gloriosa nem no seu nascimento teve mancha, porque foi santificada no seio da mãe e guardada pelos anjos, nem nos seus dias teve as pontas da soberba; e por isso brilha cheia e perfeita.", "link": "https://www.documentacatholicaomnia.eu/03d/1195-1231,_Antonius_Patavinus,_Sermo_034_IV_Sermones_in_Festivitatibus_B_Mariae,_LT.pdf", "original": "Beata Maria dicitur plena luna, quia ex omni parte perfecta. Luna ideo imperfecta et semiplena, quia habet maculam et cornua. Sed gloriosa Virgo nec in sua Nativitate habuit maculam, quia in utero matris fuit sanctificata, [idest concepta Immaculata sine peccato originali], ab angelis custodita; nec in diebus suis [habuit] cornua superbiae, et ideo plena et perfecta lucet."},
+      {"id": "bernardo-assuncao-eclo-50-8-rosas-de-maria", "autor": "São Bernardo de Claraval", "sobre": "abade cisterciense (1090–1153), Doutor da Igreja", "obra": "Sermão no domingo da oitava da Assunção (Dominica infra octavam assumptionis B. V. Mariae)", "passagem": "n. 6-7, com Eclo 50,8 (PL 183, col. 432-433)", "texto": "Por agora, entrai antes e vede a rainha com o diadema com que o seu Filho a coroou. […] «Na sua cabeça», diz, «há uma coroa de doze estrelas.» É bem digna de ser coroada de estrelas a cabeça que, brilhando muito mais claramente que elas, mais as adorna do que é adornada por elas. Por que não haveriam de coroar os astros aquela a quem o sol veste? «Como nos dias da primavera», diz, «rodeavam-na as flores das rosas e os lírios dos vales.»", "link": "https://mlat.uzh.ch/browser/cps_2.BerCla.DoInOcA", "original": "Interim sane ingredimini magis, et videte reginam in diademate, quo coronavit eam filius suus [...] In capite ejus, inquit, corona stellarum duodecim. Dignum plane stellis coronari caput, quod et ipsis longe clarius micans, ornet eas potius quam ornetur ab eis. Quidni coronent sidera quam sol vestit? Sicut dies verni, ait, circumdabant eam flores rosarum, et lilia convallium"},
+      {"id": "antonio-assuncao-eclo-50-11-cipreste", "autor": "Santo Antônio de Pádua", "sobre": "frade franciscano (1195–1231), pregador, Doutor da Igreja", "obra": "Sermões nas festas de Nossa Senhora (Assunção)", "passagem": "Assunção, sobre Eclo 50,11 (Texto latino de Documenta Catholica Omnia)", "texto": "A bem-aventurada Maria, como um cipreste, elevou-se no dia de hoje acima da altura de todos os anjos.", "link": "https://www.documentacatholicaomnia.eu/03d/1195-1231,_Antonius_Patavinus,_Sermo_037_in_Assumptione_Beatae_Mariae,_LT.pdf", "original": "Beata Maria quasi cypressus hodierna die super omnium angelorum altitudinem se extulit."}
+     ]
+    },
+    {
+     "id": "cristo-e-francisco",
+     "titulo": "Estrela, lua, sol e arco-íris: os mistérios de Cristo e a vida de Francisco",
+     "versiculos": [6, 7, 8],
+     "itens": [
+      {"id": "tomas-perseigne-eclo-50-6-misterios-de-cristo", "autor": "Tomás Cisterciense", "sobre": "monge cisterciense (século XII), autor de um comentário ao Cântico dos Cânticos", "obra": "Comentário ao Cântico dos Cânticos (Commentaria in Cantica canticorum)", "passagem": "sobre Eclo 50,6-8 aplicado a Cristo (PL 206, col. 446)", "texto": "Ele foi estrela da manhã no meio das nuvens, lua cheia, sol que sai da nuvem, arco-íris que brilha entre nuvens de glória. A primeira coisa, no seu nascimento; a segunda, na infusão da graça; a terceira, na sua ressurreição; a quarta, na regeneração universal. Como estrela, foi o anúncio da luz; como lua, a abundância das graças; como sol, a glória do corpo ressuscitado; como arco-íris, a diversidade dos méritos no Reino.", "link": "https://mlat.uzh.ch/browser/cps_2.ThCiJoA.CoInCaC11", "original": "Fuit stella matutina in medio nebulae, luna in plenilunio, sol egrediens de nubilo, arcus refulgens inter nebulas gloriae. Primum in partus emissione, secundum in gratiae infusione, tertium in propria resurrectione, quartum in generali regeneratione. Stella fuit lucis nuntia, luna gratiarum affluentia, sol resuscitati corporis gloria, arcus in regno meritorum differentia"},
+      {"id": "boaventura-legenda-maior-eclo-50-6-francisco", "autor": "São Boaventura", "sobre": "ministro geral franciscano (1217/21–1274), bispo, Doutor da Igreja", "obra": "Legenda maior de São Francisco (Legenda maior S. Francisci)", "passagem": "Prólogo, 1 (Legendae duae de vita S. Francisci, Quaracchi)", "texto": "Pois ele, como a estrela da manhã no meio da névoa, cintilando com os claros fulgores da vida e da doutrina, guiou para a luz, com o seu brilho resplandecente, os que jaziam nas trevas e na sombra da morte; e, como o arco-íris que brilha entre nuvens de glória, trazendo em si o sinal da aliança do Senhor, anunciou aos homens a paz e a salvação.", "link": "https://archive.org/details/seraphicidoctori00bona", "original": "Hic etenim quasi stella matutina in medio nebulae, claris vitae micans et doctrinae fulgoribus, sedentes in tenebris et umbra mortis irradiatione praefulgida direxit in lucem, et tanquam arcus refulgens inter nebulas gloriae, signum in se dominici foederis repraesentans, pacem et salutem evangelizavit hominibus"}
+     ]
+    },
+    {
+     "id": "arco-iris",
+     "titulo": "O arco-íris entre nuvens de glória: sinal de paz e coroa dos santos",
+     "versiculos": [8],
+     "itens": [
+      {"id": "antonio-anunciacao-eclo-50-8-arco-da-paz", "autor": "Santo Antônio de Pádua", "sobre": "frade franciscano (1195–1231), pregador, Doutor da Igreja", "obra": "Sermões nas festas de Nossa Senhora (Anunciação)", "passagem": "Anunciação, sobre Eclo 50,7-8 (Texto latino de Documenta Catholica Omnia)", "texto": "O arco se forma quando o sol entra na nuvem, e nele há quatro cores: fuliginosa, azul, dourada e cor de fogo. Assim, entrando hoje na nuvem, isto é, na Virgem gloriosa, o Sol de justiça, o Filho de Deus, a própria Virgem tornou-se como um arco resplandecente, sinal de aliança, de paz e de reconciliação, entre nuvens de glória, isto é, entre Deus e os pecadores.", "link": "https://www.documentacatholicaomnia.eu/03d/1195-1231,_Antonius_Patavinus,_Sermo_035_in_Annuntiatione_Beatae_Mariae,_LT.pdf", "original": "Arcus fit sole intrante in nubem, in qua sunt quattuor colores, scilicet fuligineus, caeruleus, aureus et igneus. Sic, sole iustitiae Dei Filio, hodierna die, intrante in nubem, idest gloriosam Virginem, ipsa Virgo facta est quasi arcus effulgens, signum foederis, pacis et reconciliationis, inter nebulas gloriae, idest inter Deum et peccatores."},
+      {"id": "tomas-perseigne-eclo-50-8-arco-iris-cores", "autor": "Tomás Cisterciense", "sobre": "monge cisterciense (século XII), autor de um comentário ao Cântico dos Cânticos", "obra": "Comentário ao Cântico dos Cânticos (Commentaria in Cantica canticorum)", "passagem": "sobre as cores do arco-íris (PL 206, col. 447)", "texto": "O arco-íris tem cinco cores: o negro, o verde, o vermelho, o amarelo e o branco. No negro está a coroa dos profetas; no verde, a dos apóstolos; no vermelho, a dos mártires; no amarelo, a dos confessores; no branco, a das virgens. Pois os profetas profetizaram na obscuridade, os apóstolos deram testemunho de Cristo com grande força, os mártires se avermelharam com o sangue derramado, os confessores empalideceram na disciplina constante e as virgens floresceram na castidade.", "link": "https://mlat.uzh.ch/browser/cps_2.ThCiJoA.CoInCaC11", "original": "Iris quinque habet colores: nigrum, viridem, rubeum, croceum, album. In nigro corona prophetarum, in viridi apostolorum, in rubeo martyrum, in croceo confessorum, in albo virginum. Prophetae enim in obscuro prophetaverunt, apostoli virtute magna Christi testimonium reddiderunt, martyres, effuso sanguine rubuerunt, confessores assidua disciplina palluerunt, virgines castitate floruerunt"}
+     ]
+    },
+    {
+     "id": "rosa-e-vaso-de-ouro",
+     "titulo": "A rosa com espinhos e o vaso de ouro: a vida do justo",
+     "versiculos": [8, 10],
+     "itens": [
+      {"id": "antonio-pentecostes-12-eclo-50-8-rosas-e-espinhos", "autor": "Santo Antônio de Pádua", "sobre": "frade franciscano (1195–1231), pregador, Doutor da Igreja", "obra": "Sermões dominicais e festivos (Sermones dominicales et festivi)", "passagem": "Domingo XII depois de Pentecostes (Texto latino de Documenta Catholica Omnia)", "texto": "Do mesmo modo: «Como a flor das roseiras na primavera». Na rosa notam-se duas coisas, a picada e o deleite. O espinho fere, a flor da rosa deleita. Assim, na vida do justo há o espinho da compunção e o perfume da alegria; e isto nos dias da primavera, porque, no tempo da prosperidade, ele se alegra também na adversidade.", "link": "https://www.documentacatholicaomnia.eu/03d/1195-1231,_Antonius_Patavinus,_Sermo_032_Dominica_XII_Post_Pentecosten,_LT.pdf", "original": "Item: Quasi flos rosarum in diebus vernis. In rosa duo notantur, punctio et delectatio. Spina stimulat, flos rosae delectat. Sic in vita viri iusti est spina compunctionis et odor delectationis; et hoc in diebus vernis, quia in prosperitatis tempore gaudet etiam adversitate."},
+      {"id": "tomas-romanos-eclo-50-10-paulo-vaso-de-ouro", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário aos Romanos (Super Romanos)", "passagem": "Prólogo (Corpus Thomisticum)", "texto": "Quanto ao bem-aventurado Paulo, chamado vaso de eleição nas palavras propostas, que vaso foi, vê-se pelo que diz o Eclesiástico 50,10: «Como um vaso de ouro maciço adornado com toda espécie de pedras preciosas». Foi vaso de ouro pelo fulgor da sabedoria, da qual se pode entender o que diz o Gênesis 2,12: e o ouro daquela terra é ótimo, porque, como se diz em Provérbios 3,15, ela é mais preciosa que todas as riquezas.", "link": "https://www.corpusthomisticum.org/cro00.html", "original": "Beatus autem Paulus, quia vas electionis nominatur in verbis propositis, quale vas fuerit, patet per id quod dicitur Eccli. l, 10: quasi vas auri solidum ornatum omni lapide pretioso. Aureum quidem vas fuit propter fulgorem sapientiae, de qua potest intelligi quod dicitur Gen. II, 12: et aurum terrae illius optimum est, quia, ut dicitur Prov. III, 15, pretiosior est cunctis opibus."}
+     ]
+    },
+    {
+     "id": "coroa-dos-irmaos",
+     "titulo": "A coroa dos irmãos ao redor do altar: a Igreja em volta de Cristo",
+     "versiculos": [12, 13],
+     "itens": [
+      {"id": "beda-proverbios-eclo-50-13-coroa-da-igreja", "autor": "São Beda, o Venerável", "sobre": "monge (c. 673–735), Doutor da Igreja", "obra": "Comentário aos Provérbios (Allegorica expositio in Parabolas Salomonis)", "passagem": "sobre Pr 12,4, com Eclo 50,13 (PL 91, col. 975)", "texto": "Espiritualmente, porém, a Igreja oferece a Cristo uma coroa que não é outra senão ela mesma. Pois todos os que estão ao redor dele etc. E o filho de Sirac diz do sumo sacerdote: «Ele, de pé junto ao altar, e ao seu redor a coroa dos irmãos.»", "link": "https://mlat.uzh.ch/browser/cps_2.Beda.AlExInP", "original": "Verum spiritualiter Ecclesia coronam Christo, non aliam quam seipsam offert.-- Omnes enim qui in circuitu ejus sunt, etc. Et filius Sirach de magno sacerdote: Ipse stans juxta aram, et circa illum corona fratrum"},
+      {"id": "rabano-eclo-50-13-pastor-e-irmaos", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentário ao Eclesiástico (Commentariorum in Ecclesiasticum libri decem)", "passagem": "livro X, cap. 30, sobre Eclo 50,13 (PL 109 (livro X))", "texto": "É bom, portanto, que quem é o primeiro na ordem seja o principal nas boas obras e no conhecimento da doutrina. Depois, que os seus irmãos o rodeiem, isto é, o imitem; pois por irmãos podemos entender aqui os presbíteros, os diáconos e os demais de ordem menor, que sigam o piedoso exemplo do bom pastor.", "link": "https://archive.org/details/patrologiaecur109mign", "original": "Bonum est ergo, ut qui primus est in ordine, praecipuus fiat in bona operatione et eruditione doctrinae. Deinde fratres ejus illum circumstent, hoc est, imitentur; fratres enim hic possumus intelligere presbyteros, diacones et caeteros minoris ordinis viros, qui boni pastoris pium sequantur exemplum"},
+      {"id": "tomas-joao-21-eclo-50-13-coroa-de-irmaos", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário a João (Super Evangelium Ioannis)", "passagem": "cap. 21, lição 1 (Corpus Thomisticum)", "texto": "Nisto se dá aos pregadores e aos prelados o exemplo de se animarem uns aos outros para a conversão: «O irmão ajudado pelo irmão é como uma cidade forte» (Provérbios 18,19); «ao redor dele, a coroa dos irmãos, como uma plantação de cedros no monte Líbano» (Eclesiástico 50,13).", "link": "https://www.corpusthomisticum.org/cih20.html", "original": "in quo datur exemplum praedicatoribus et praelatis cohortandi se mutuo ad conversionem Prov. c. XVIII, 19: frater qui iuvatur a fratre, quasi civitas firma; Eccli. l, 13: circa illum corona fratrum quasi plantatio cedri in monte Libano."}
+     ]
+    },
+    {
+     "id": "sangue-da-uva",
+     "titulo": "O sangue da uva derramado: o sacrifício de Cristo e o canto da Igreja",
+     "versiculos": [16, 17, 18],
+     "itens": [
+      {"id": "rabano-eclo-50-16-sangue-da-uva", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentário ao Eclesiástico (Commentariorum in Ecclesiasticum libri decem)", "passagem": "livro X, cap. 30, sobre Eclo 50,16-17 (PL 109 (livro X))", "texto": "A oferta se completa para o Rei excelso quando o corpo de Cristo é oferecido no santo altar a Deus, Senhor de todas as coisas, e ali se faz também a libação com o sangue da uva, quando o sangue do Redentor é apresentado no cálice. Ele deve ser derramado na base do altar, isto é, tudo se há de fazer em memória do nosso Redentor, pois ele é o fundamento que sustenta todo o edifício da Igreja.", "link": "https://archive.org/details/patrologiaecur109mign", "original": "Consummata oblatio fungitur excelso regi, quando corpus Christi in sacro altari offertur Deo omnium dominatori, ubi et libatio fit sanguine uvae, quando sanguis Redemptoris exhibetur in calice: quod fundendum est in fundamentum altaris, hoc est totum agendum in commemorationem nostri Redemptoris; ipse est enim fundamentum quod portat totum Ecclesiae aedificium."},
+      {"id": "isidoro-oficios-eclo-50-16-ofertorio", "autor": "Santo Isidoro de Sevilha", "sobre": "bispo de Sevilha (c. 560–636), Doutor da Igreja", "obra": "Os ofícios eclesiásticos (De ecclesiasticis officiis)", "passagem": "livro I, cap. 14, sobre os ofertórios (PL 83, col. 751-752)", "texto": "O livro do Eclesiástico é testemunha de que os antigos costumavam cantar os ofertórios, que se cantam em honra dos sacrifícios, quando se imolavam as vítimas, pois diz assim: «O sacerdote estendeu a mão para a libação, derramou o sangue da uva e verteu na base do altar um perfume divino ao Príncipe altíssimo. Então os filhos de Aarão clamaram, tocaram as trombetas de metal batido e fizeram ouvir um grande som, como memorial diante de Deus.» Também agora, ao som da trombeta, isto é, na voz da pregação, somos inflamados pelo canto, e juntos, com o coração e a boca, cantando louvores ao Senhor, jubilamos naquele verdadeiro sacrifício por cujo sangue o mundo foi salvo.", "link": "https://mlat.uzh.ch/browser/cps_2.IsiHis.DeEcOf", "original": "Offertoria, quae in sacrificiorum honore canuntur, Ecclesiasticus liber indicio est veteres cantare solitos, quando victimae immolabantur, sic enim dicit: Porrexit, inquit, sacerdos manum suam in libationem, et libavit de sanguine uvae, et fudit in fundamento altaris odorem divinum excelso principi. Tunc exclamaverunt filii Aaron in tubis productilibus, et sonuerunt, et auditam fecerunt magnam vocem in memoriam coram Deo. Non aliter et nunc in sono tubae, id est, in vocis praedicatione cantu accendimur, simulque corde, et ore laudes Domino declamantes jubilamus in illo scilicet vero sacrificio, cujus sanguine salvatus est mundus"}
+     ]
+    },
+    {
+     "id": "povo-em-oracao",
+     "titulo": "O povo prostrado, o canto e a bênção do sacerdote",
+     "versiculos": [19, 20, 22, 23],
+     "itens": [
+      {"id": "rabano-eclo-50-19-povo-prostrado", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentário ao Eclesiástico (Commentariorum in Ecclesiasticum libri decem)", "passagem": "livro X, cap. 30, sobre Eclo 50,19 (PL 109 (livro X))", "texto": "Quando, pois, o ofício da Igreja é celebrado dignamente pelos ministros do altar de Cristo em memória do Senhor, então também todo o povo dos fiéis é chamado a louvar e adorar o Senhor: prostra-se com o rosto por terra, isto é, mostra diante de Deus a humildade do seu coração; faz preces e salmodia com voz de júbilo, porque tudo o que faz no temor e no amor de Deus é, diante dele, oração e suave perfume.", "link": "https://archive.org/details/patrologiaecur109mign", "original": "Cum ergo digne officium ecclesiasticum per ministros altaris Christi in memoriam Domini agitur, tunc etiam universa plebs credentium ad laudandum et adorandum Dominum provocatur, prosternit se in faciem, hoc est, cordis sui ante Deum exhibet humilitatem; dat preces et psallit in voce jubilationis, quia quidquid in timore et amore Dei agit, totum coram Deo oratio est et odor suavitatis."},
+      {"id": "rabano-eclo-50-20-amen-do-povo", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentário ao Eclesiástico (Commentariorum in Ecclesiasticum libri decem)", "passagem": "livro X, cap. 30, sobre Eclo 50,20 (PL 109 (livro X))", "texto": "A grande casa é, portanto, a Igreja católica, na qual grandes e pequenos fazem ouvir um som suave. […] Faz-se, pois, na Igreja um grande som quando, enquanto os sacerdotes rezam e abençoam, todo o povo responde Amém; e esse som diz respeito tanto ao clamor da voz como à devoção do coração, porque o homem vê o rosto, mas Deus olha o coração.", "link": "https://archive.org/details/patrologiaecur109mign", "original": "Magna itaque domus est Ecclesia catholica, in qua majores et minores sonum suavem reddunt [...] Magnus ergo in Ecclesia fit sonitus, quando orantibus sacerdotibus et benedicentibus, respondet omnis populus Amen: qui sonus tam ad clamorem vocis, quam ad devotionem pertinet cordis, quia homo videt in facie, Deus autem intuetur cor."},
+      {"id": "lapide-eclo-50-22-a-bencao-do-pontifice", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao Eclesiástico (Commentaria in Ecclesiasticum)", "passagem": "sobre Eclo 50,22-23 (Commentaria in Ecclesiasticum (ed. Vivès))", "texto": "Aprende daqui que a bênção dos pontífices, como a dos patriarcas, era eficaz e tinha grande força; e isto por instituição e promessa de Deus, que abençoava o povo por meio do pontífice (Números 6); por isso o povo, de joelhos, a recebia com desejo e reverência. Mais eficaz é a bênção dos pontífices cristãos, pois se dá em nome, pelos méritos e pelo poder de Cristo.", "link": "https://archive.org/details/commentariainscr10lapi_0", "original": "Moraliter, disce hic benedictionem Pontificum aeque ac Patriarcharum fuisse efficacem, et magnam habuisse virtutem; idque ex institutione et promissione Dei, qui per Pontificem benedicebat populo, Num. VI, 34; ideoque populus flexis genibus avide et reverenter eam excipiebat. Efficacior est benedictio Pontificum Christianorum, utpote quae fit nomine, meritis et virtute Christi"}
+     ]
+    }
+   ]
+  },
+  "3": {
+   "temas": [
+    {
+     "id": "dias-desde-o-ventre",
+     "titulo": "«Engrandece os nossos dias desde o ventre materno»: a vida que Deus conserva",
+     "versiculos": [24],
+     "itens": [
+      {"id": "dionisio-eclo-50-24-prolongou-os-nossos-dias", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Exposição sobre o Eclesiástico (Enarratio in Ecclesiasticum)", "passagem": "sobre Eclo 50,24 (Colônia, 1555)", "texto": "«Que engrandece os nossos dias desde o ventre materno», isto é, prolongou e conservou a nossa vida desde o começo, quando passamos a existir, até agora. […] «E agiu conosco segundo a sua misericórdia», não segundo os nossos deméritos.", "link": "https://archive.org/details/ARes21116", "original": "qui auxit dies nostros a ventre matris nostrae, id est vitam nostram prolongavit et conservavit ab initio quo esse incepimus usque in praesens. [...] Et fecit nobiscum secundum suam misericordiam, non secundum demerita nostra"}
+     ]
+    }
+   ]
+  },
+  "4": {
+   "temas": [
+    {
+     "id": "siquem-e-o-samaritano",
+     "titulo": "O povo desprezado de Siquém e a resposta do bom samaritano",
+     "versiculos": [27, 28],
+     "itens": [
+      {"id": "francisco-fratelli-tutti-82-eclo-50-27-28", "autor": "Papa Francisco", "sobre": "papa (1936–2025)", "obra": "Carta encíclica Fratelli tutti", "passagem": "n. 82 (cita Sir 50,25-26 da numeração grega) (Libreria Editrice Vaticana (texto italiano))", "texto": "Com efeito, um antigo texto hebraico que menciona nações dignas de desprezo refere-se à Samaria, afirmando, além disso, que «nem sequer é um povo» (Sir 50,25), e acrescenta que é «o povo insensato que habita em Siquém» (v. 26). […] Por isso, este encontro misericordioso entre um samaritano e um judeu é uma poderosa provocação, que desmente toda manipulação ideológica, para que alarguemos o nosso círculo, dando à nossa capacidade de amar uma dimensão universal, capaz de superar todos os preconceitos, todas as barreiras históricas ou culturais, todos os interesses mesquinhos.", "link": "https://www.vatican.va/content/francesco/it/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html", "original": "Difatti, un antico testo ebraico che menziona nazioni degne di disprezzo si riferisce a Samaria affermando per di più che «non è neppure un popolo» (Sir 50,25), e aggiunge che è «il popolo stolto che abita a Sichem» (v. 26). [...] Pertanto, questo incontro misericordioso tra un samaritano e un giudeo è una potente provocazione, che smentisce ogni manipolazione ideologica, affinché allarghiamo la nostra cerchia, dando alla nostra capacità di amare una dimensione universale, in grado di superare tutti i pregiudizi, tutte le barriere storiche o culturali, tutti gli interessi meschini."}
+     ]
+    }
+   ]
+  },
+  "5": {
+   "temas": [
+    {
+     "id": "meditar-e-praticar",
+     "titulo": "Feliz quem medita estas palavras e as põe em prática",
+     "versiculos": [30, 31],
+     "itens": [
+      {"id": "rabano-eclo-50-31-meditar-e-cumprir", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Comentário ao Eclesiástico (Commentariorum in Ecclesiasticum libri decem)", "passagem": "livro X, cap. 30, sobre Eclo 50,29-31 (PL 109 (livro X))", "texto": "Por isso diz: «Feliz quem se ocupa destes bens», isto é, meditando os preceitos divinos e cumprindo-os com as obras. «Pois, se fizer isto, será capaz de tudo» o que é bom e útil […].", "link": "https://archive.org/details/patrologiaecur109mign", "original": "Unde dicit, « Beatus qui in istis versatur bonis, » hoc est, divina praecepta meditando, et operibus illa implendo: « Si enim, inquit, haec fecerit, ad omnia bona et utilia valebit, quia lux Dei, » hoc est, sapientia divina « ejus vestigium est, » et ductrix in via veritatis; per quam ad quietem regni coelestis, si in ejus calle perfecte gradiendo permanserit, pervenire valebit."}
+     ]
+    }
+   ]
+  }
+ }
+}
