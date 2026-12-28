@@ -1,0 +1,44 @@
+{
+ "livro": "jeremias",
+ "cap": 8,
+ "estado": "em preparo",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Os ossos desenterrados", "de": 1},
+  {"id": "2", "titulo": "Um povo que não se converte", "de": 4},
+  {"id": "3", "titulo": "O lamento do profeta", "de": 18}
+ ],
+ "texto": [
+  {"s": "Os ossos desenterrados"},
+  {"v": 1, "t": "Naquele tempo, oráculo do Senhor, tirarão dos seus sepulcros os ossos dos reis de Judá, os ossos dos seus chefes, os ossos dos sacerdotes, os ossos dos profetas e os ossos dos habitantes de Jerusalém;"},
+  {"v": 2, "t": "e os estenderão diante do sol, da lua e de todo o exército do céu, que eles amaram, serviram, seguiram, consultaram e adoraram; não serão recolhidos nem sepultados: ficarão como esterco sobre a face da terra."},
+  {"v": 3, "t": "E todos os que restarem desta raça perversa, em todos os lugares para onde eu os tiver expulsado, preferirão a morte à vida, oráculo do Senhor dos exércitos."},
+  {"s": "Um povo que não se converte"},
+  {"v": 4, "l": ["Tu lhes dirás: Assim diz o Senhor:", "Quem cai não se levanta?", "Quem se desvia não volta?"]},
+  {"v": 5, "l": ["Por que então este povo se desvia,", "Jerusalém, num desvio sem fim?", "Agarram-se à mentira", "e recusam converter-se."]},
+  {"v": 6, "l": ["Prestei atenção e escutei:", "eles não falam com retidão;", "ninguém se arrepende da sua maldade,", "dizendo: Que fiz eu?", "Todos voltam à sua corrida,", "como o cavalo que se lança na batalha."]},
+  {"v": 7, "l": ["Até a cegonha no céu", "conhece as suas estações;", "a rola, a andorinha e o grou", "observam o tempo da sua volta;", "mas o meu povo não conhece", "o direito do Senhor."], "np": 1},
+  {"v": 8, "l": ["Como podeis dizer: Somos sábios,", "e a lei do Senhor está conosco?", "Na verdade, a pena mentirosa dos escribas", "a transformou em mentira."], "np": 1},
+  {"v": 9, "l": ["Os sábios ficarão envergonhados,", "aterrados e apanhados;", "pois rejeitaram a palavra do Senhor:", "que sabedoria podem ter?"]},
+  {"v": 10, "l": ["Por isso darei as suas mulheres a outros,", "os seus campos aos conquistadores,", "pois, do menor ao maior,", "todos correm atrás do lucro;", "do profeta ao sacerdote,", "todos praticam a fraude."], "np": 1},
+  {"v": 11, "l": ["Tratam superficialmente a ferida", "da filha do meu povo,", "dizendo: Paz, paz!", "E não há paz."]},
+  {"v": 12, "l": ["Deveriam envergonhar-se, pois praticaram abominações;", "mas não sentem vergonha nenhuma,", "não sabem o que é corar.", "Por isso cairão com os que caem;", "no tempo do castigo tropeçarão,", "diz o Senhor."]},
+  {"v": 13, "l": ["Eu os recolherei para acabar com eles,", "oráculo do Senhor;", "não há uvas na videira,", "não há figos na figueira,", "até as folhas murcharam;", "e o que lhes dei passará a outros."], "np": 1},
+  {"v": 14, "l": ["Por que ficamos sentados?", "Reuni-vos, entremos nas cidades fortificadas", "e ali pereçamos,", "pois o Senhor, nosso Deus, nos faz perecer", "e nos deu a beber água envenenada,", "porque pecamos contra o Senhor."], "np": 1},
+  {"v": 15, "l": ["Esperávamos a paz, e nada de bom;", "o tempo da cura, e eis o terror."]},
+  {"v": 16, "l": ["Desde Dã se ouve o resfolegar dos seus cavalos;", "ao som do relinchar dos seus garanhões", "toda a terra treme;", "eles vêm e devoram a terra e tudo o que ela contém,", "a cidade e os seus habitantes."]},
+  {"v": 17, "l": ["Pois eis que vou mandar contra vós", "serpentes venenosas,", "contra as quais não há encantamento,", "e elas vos morderão,", "oráculo do Senhor."], "np": 1},
+  {"s": "O lamento do profeta"},
+  {"v": 18, "l": ["A minha alegria se foi, a dor se apodera de mim,", "o meu coração desfalece."]},
+  {"v": 19, "l": ["Eis o grito da filha do meu povo", "de uma terra distante:", "Não está o Senhor em Sião?", "Não está nela o seu rei?", "Por que me irritaram com os seus ídolos,", "com as vaidades estrangeiras?"]},
+  {"v": 20, "l": ["Passou a colheita, acabou o verão,", "e nós não fomos salvos."], "np": 1},
+  {"v": 21, "l": ["Pela ferida da filha do meu povo", "estou ferido, estou de luto;", "o espanto se apoderou de mim."], "np": 1},
+  {"v": 22, "l": ["Não há bálsamo em Galaad?", "Não há médico ali?", "Por que então não se cura", "a ferida da filha do meu povo?"]},
+  {"v": 23, "l": ["Quem dera a minha cabeça fosse uma fonte de água,", "e os meus olhos, uma fonte de lágrimas,", "para eu chorar dia e noite", "os mortos da filha do meu povo!"], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 22, "apos": "Galaad", "texto": "Região a leste do Jordão, famosa pelo bálsamo, uma resina usada para curar feridas.", "origem": "nova"},
+  {"id": "n02", "v": 23, "texto": "Em outras Bíblias, este versículo é o 9,1, e os do capítulo 9 têm um número a mais.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}

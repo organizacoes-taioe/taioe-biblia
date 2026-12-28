@@ -1,0 +1,46 @@
+{
+ "livro": "jeremias",
+ "cap": 10,
+ "estado": "em preparo",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Os ídolos e o Deus verdadeiro", "de": 1},
+  {"id": "2", "titulo": "O exílio próximo", "de": 17},
+  {"id": "3", "titulo": "Oração do profeta", "de": 23}
+ ],
+ "texto": [
+  {"s": "Os ídolos e o Deus verdadeiro"},
+  {"v": 1, "t": "Ouvi a palavra que o Senhor vos dirige, casa de Israel."},
+  {"v": 2, "l": ["Assim diz o Senhor:", "Não aprendais o caminho das nações,", "não vos assusteis com os sinais do céu,", "com os quais as nações se assustam."]},
+  {"v": 3, "l": ["Pois os costumes dos povos são vaidade:", "cortam uma árvore na floresta,", "obra das mãos do artesão, trabalhada com o formão;"], "np": 1},
+  {"v": 4, "l": ["enfeitam-na com prata e ouro,", "fixam-na com pregos e martelos,", "para que não se mova."]},
+  {"v": 5, "l": ["São como espantalhos num pepinal,", "e não falam;", "precisam ser carregados, porque não andam.", "Não tenhais medo deles,", "pois não podem fazer mal,", "nem são capazes de fazer bem."]},
+  {"v": 6, "l": ["Não há ninguém como tu, Senhor;", "tu és grande,", "e grande é o poder do teu nome."], "np": 1},
+  {"v": 7, "l": ["Quem não te temeria, rei das nações?", "Isto te é devido,", "pois entre todos os sábios das nações", "e em todos os seus reinos não há ninguém como tu."]},
+  {"v": 8, "l": ["Todos juntos são estúpidos e insensatos;", "a instrução dos ídolos é madeira."], "np": 1},
+  {"v": 9, "l": ["Prata laminada trazida de Társis,", "ouro de Ufaz,", "obra do artesão e das mãos do ourives;", "violeta e púrpura são as suas vestes;", "tudo obra de artesãos."]},
+  {"v": 10, "l": ["Mas o Senhor é o Deus verdadeiro,", "ele é o Deus vivo e o rei eterno;", "diante da sua ira a terra treme,", "e as nações não suportam o seu furor."], "np": 1},
+  {"v": 11, "t": "Assim lhes direis: Os deuses que não fizeram o céu e a terra desaparecerão da terra e de debaixo do céu.", "np": 1},
+  {"v": 12, "l": ["Ele fez a terra com o seu poder,", "firmou o mundo com a sua sabedoria", "e com a sua inteligência estendeu os céus."], "np": 1},
+  {"v": 13, "l": ["Quando ele faz ouvir a sua voz, rugem as águas no céu;", "ele faz subir as nuvens desde os confins da terra,", "produz os relâmpagos para a chuva", "e faz sair o vento dos seus depósitos."]},
+  {"v": 14, "l": ["Todo homem se torna estúpido, sem conhecimento;", "todo ourives se envergonha do seu ídolo,", "pois as suas imagens são mentira,", "e não há sopro de vida nelas."], "np": 1},
+  {"v": 15, "l": ["São vaidade, obra ridícula;", "no tempo do castigo perecerão."]},
+  {"v": 16, "l": ["Não é assim a Porção de Jacó,", "pois foi ele que formou todas as coisas,", "e Israel é a tribo da sua herança;", "Senhor dos exércitos é o seu nome."], "np": 1},
+  {"s": "O exílio próximo"},
+  {"v": 17, "l": ["Recolhe do chão a tua trouxa,", "tu que estás sitiada,"]},
+  {"v": 18, "l": ["pois assim diz o Senhor:", "Eis que desta vez vou lançar fora", "os habitantes da terra", "e os afligirei, para que me encontrem."]},
+  {"v": 19, "l": ["Ai de mim, por causa da minha ferida!", "A minha chaga é incurável!", "Mas eu disse:", "Este é o meu sofrimento,", "e devo suportá-lo."], "np": 1},
+  {"v": 20, "l": ["A minha tenda está destruída,", "todas as minhas cordas foram arrancadas;", "os meus filhos me deixaram e não existem mais;", "não há ninguém que arme de novo a minha tenda", "e levante as minhas lonas."]},
+  {"v": 21, "l": ["Pois os pastores se tornaram insensatos", "e não buscaram o Senhor;", "por isso não tiveram êxito,", "e todo o seu rebanho se dispersou."], "np": 1},
+  {"v": 22, "l": ["Ouve! Uma notícia se aproxima,", "um grande tumulto vindo da terra do norte,", "para reduzir as cidades de Judá a um deserto,", "a um covil de chacais."]},
+  {"s": "Oração do profeta"},
+  {"v": 23, "l": ["Eu sei, Senhor, que o homem não é dono do seu caminho,", "que não cabe ao homem que caminha", "dirigir os seus passos."]},
+  {"v": 24, "l": ["Corrige-me, Senhor, mas com justiça,", "e não na tua ira,", "para não me reduzires a nada."], "np": 1},
+  {"v": 25, "l": ["Derrama a tua ira sobre as nações", "que não te conhecem,", "e sobre as famílias", "que não invocam o teu nome;", "pois devoraram Jacó,", "o devoraram e consumiram,", "e devastaram a sua pastagem."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 2, "apos": "sinais do céu", "texto": "Os eclipses e os cometas, que os babilônios liam como presságios.", "origem": "nova"},
+  {"id": "n02", "v": 11, "texto": "Este versículo está em aramaico no original: talvez uma frase que os exilados deviam dizer aos babilônios, na língua deles.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}

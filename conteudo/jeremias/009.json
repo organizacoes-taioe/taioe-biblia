@@ -1,0 +1,47 @@
+{
+ "livro": "jeremias",
+ "cap": 9,
+ "estado": "em preparo",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "A língua mentirosa", "de": 1},
+  {"id": "2", "titulo": "Lamento sobre Jerusalém", "de": 9},
+  {"id": "3", "titulo": "A verdadeira glória", "de": 22}
+ ],
+ "texto": [
+  {"s": "A língua mentirosa"},
+  {"v": 1, "l": ["Quem me dera ter no deserto", "uma pousada de viajantes!", "Eu deixaria o meu povo", "e me afastaria dele;", "pois todos são adúlteros,", "um bando de traidores."]},
+  {"v": 2, "l": ["Eles retesam a língua como um arco;", "é a mentira, e não a fidelidade,", "que domina na terra;", "vão de maldade em maldade", "e não me conhecem,", "oráculo do Senhor."], "np": 1},
+  {"v": 3, "l": ["Que cada um se guarde do seu amigo,", "e ninguém confie no seu irmão,", "pois todo irmão engana como Jacó,", "e todo amigo espalha calúnias."]},
+  {"v": 4, "l": ["Cada um engana o seu próximo,", "e ninguém diz a verdade;", "acostumaram a língua a dizer mentiras,", "cansam-se de praticar o mal."], "np": 1},
+  {"v": 5, "l": ["Vives no meio da fraude;", "por causa da fraude recusam conhecer-me,", "oráculo do Senhor."]},
+  {"v": 6, "l": ["Por isso assim diz o Senhor dos exércitos:", "Eis que vou fundi-los e prová-los;", "pois que mais posso fazer", "diante da filha do meu povo?"], "np": 1},
+  {"v": 7, "l": ["A língua deles é uma flecha mortal,", "só diz mentiras;", "com a boca falam de paz com o próximo,", "mas no coração lhe armam ciladas."]},
+  {"v": 8, "l": ["Não os castigaria eu por estas coisas,", "oráculo do Senhor,", "e não me vingaria de uma nação como esta?"]},
+  {"s": "Lamento sobre Jerusalém"},
+  {"v": 9, "l": ["Sobre os montes erguerei o choro e o lamento,", "e sobre as pastagens do deserto a lamentação,", "pois estão queimadas, e ninguém passa por elas,", "não se ouve o mugido do gado;", "desde as aves do céu até os animais,", "todos fugiram, foram embora."]},
+  {"v": 10, "l": ["Farei de Jerusalém um monte de ruínas,", "um covil de chacais,", "e das cidades de Judá um deserto,", "sem habitantes."]},
+  {"v": 11, "l": ["Quem é o homem sábio que compreenda isto?", "A quem falou a boca do Senhor,", "para que o anuncie?", "Por que a terra pereceu,", "foi queimada como o deserto,", "sem ninguém que passe por ela?"], "np": 1},
+  {"v": 12, "t": "O Senhor disse: Porque abandonaram a minha lei, que eu lhes tinha dado, não escutaram a minha voz e não a seguiram,", "np": 1},
+  {"v": 13, "t": "mas seguiram a obstinação do seu coração e os baals, como os seus pais lhes ensinaram,"},
+  {"v": 14, "t": "por isso assim diz o Senhor dos exércitos, o Deus de Israel: Eis que vou dar de comer a este povo absinto e de beber água envenenada;"},
+  {"v": 15, "t": "vou dispersá-los entre nações que nem eles nem os seus pais conheceram, e mandarei atrás deles a espada, até exterminá-los."},
+  {"v": 16, "l": ["Assim diz o Senhor dos exércitos:", "Prestai atenção, chamai as carpideiras, que venham;", "mandai buscar as mais hábeis, que se apressem!"], "np": 1},
+  {"v": 17, "l": ["Que se apressem", "e entoem sobre nós um lamento;", "que os nossos olhos se desfaçam em lágrimas,", "e as nossas pálpebras destilem água."]},
+  {"v": 18, "l": ["Pois de Sião se ouve um grito de lamento:", "Como estamos arruinados,", "cobertos de vergonha!", "Pois tivemos de abandonar a terra,", "porque derrubaram as nossas moradas."]},
+  {"v": 19, "l": ["Ouvi, pois, mulheres, a palavra do Senhor;", "que os vossos ouvidos recebam a palavra da sua boca;", "ensinai às vossas filhas o lamento,", "e cada uma à sua vizinha a lamentação."], "np": 1},
+  {"v": 20, "l": ["Pois a morte subiu pelas nossas janelas,", "entrou nos nossos palácios,", "para exterminar as crianças da rua", "e os jovens das praças."]},
+  {"v": 21, "l": ["Fala: Assim diz o Senhor:", "Os cadáveres dos homens jazerão", "como esterco sobre a face do campo,", "como o feixe atrás do ceifeiro,", "e não há quem o recolha."]},
+  {"s": "A verdadeira glória"},
+  {"v": 22, "l": ["Assim diz o Senhor:", "Que o sábio não se glorie da sua sabedoria,", "nem o forte da sua força,", "nem o rico da sua riqueza;"]},
+  {"v": 23, "l": ["mas quem quiser gloriar-se glorie-se disto:", "de ter inteligência e de me conhecer,", "de saber que eu sou o Senhor, que pratico a bondade,", "o direito e a justiça na terra;", "pois é disso que eu gosto,", "oráculo do Senhor."]},
+  {"v": 24, "t": "Eis que virão dias, oráculo do Senhor, em que castigarei todos os circuncidados na carne:", "np": 1},
+  {"v": 25, "t": "o Egito, Judá, Edom, os amonitas, Moab e todos os que cortam o cabelo nas têmporas e habitam no deserto; pois todas essas nações são incircuncisas, e toda a casa de Israel é incircuncisa de coração."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 16, "apos": "carpideiras", "texto": "Mulheres pagas para chorar nos funerais.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 23, "apos": "glorie-se disto", "texto": "São Paulo resume este versículo assim: «Quem se gloria, glorie-se no Senhor» (1Cor 1,31).", "origem": "projeto antigo, revista"},
+  {"id": "n03", "v": 25, "apos": "têmporas", "texto": "Costume de tribos árabes, proibido aos israelitas (Lv 19,27).", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}
