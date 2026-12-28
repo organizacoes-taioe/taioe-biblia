@@ -1,0 +1,134 @@
+{
+ "1": [
+  {
+   "id": "chefe",
+   "titulo": "«Fizeram-te chefe? Não te envaideças»: governar como um deles",
+   "versiculos": [
+    1
+   ],
+   "itens": [
+    "gregorio-magno-regra-pastoral-2-6-poder-reprimido",
+    "origenes-josue-ultimo-a-receber-um-como-os-outros",
+    "jeronimo-ezequiel-18-principes-da-igreja",
+    "tomas-joao-20-um-entre-eles"
+   ]
+  },
+  {
+   "id": "servir",
+   "titulo": "Cuidar primeiro dos outros e só então sentar-se à mesa",
+   "versiculos": [
+    1,
+    2,
+    3
+   ],
+   "itens": [
+    "lapide-eclo-32-1-mestre-do-banquete",
+    "guerrico-igny-cuida-deles-depois-senta-te"
+   ]
+  },
+  {
+   "id": "falar",
+   "titulo": "O mais velho fala, o jovem fala pouco: a medida das palavras",
+   "versiculos": [
+    4,
+    10,
+    11,
+    12,
+    13
+   ],
+   "itens": [
+    "gregorio-magno-regra-pastoral-3-25-jovem-espere",
+    {
+     "id": "pseudo-bernardo-ordem-de-vida-jovem-fale-pouco",
+     "texto": "Se vires um rapaz lento em obedecer e rápido em falar, não duvides de que sofre de várias paixões da alma, sobretudo da peste da soberba. [...] «Fala, tu que és o mais velho, pois te cabe. Jovem, mal fales na tua própria causa, quando for necessário. Se fores interrogado duas vezes, tenha começo a tua resposta. Em muitas coisas sê como quem não sabe, e escuta calando e ao mesmo tempo perguntando. No meio dos grandes não sejas presunçoso, e onde há anciãos não fales muito.» Por estas palavras da Sabedoria podes entender quanto essas virtudes adornam a juventude."
+    },
+    "francisco-evangelii-gaudium-156-concisao"
+   ]
+  },
+  {
+   "id": "musica",
+   "titulo": "«Não atrapalhes a música»: a concórdia entre os irmãos",
+   "versiculos": [
+    5
+   ],
+   "itens": [
+    {
+     "id": "rufino-sorrento-nao-atrapalhes-a-musica-da-concordia",
+     "texto": "Enquanto tu me anuncias a doutrina que não sei, eu te reparto o alimento de que precisas, um reza por outro no templo, este intercede por aquele no tribunal, e assim por diante, a grata concórdia de muitíssimos fiéis se compõe como a harmonia mais suave de muitas vozes. Esta é talvez a música que o Sábio proíbe atrapalhar: «Não atrapalhes a música.» Entende-se que a atrapalha quem é achado a perturbar a consonância fraterna da paz."
+    }
+   ]
+  },
+  {
+   "id": "modesto",
+   "titulo": "«Diante do modesto vai a benevolência»: contra o gracejo sem pudor",
+   "versiculos": [
+    14
+   ],
+   "itens": [
+    "crisostomo-efesios-17-relampago-e-modestia"
+   ]
+  },
+  {
+   "id": "casa",
+   "titulo": "Voltar cedo para casa: o recolhimento e a casa da consciência",
+   "versiculos": [
+    15,
+    16
+   ],
+   "itens": [
+    "clemente-pedagogo-2-7-sair-cedo-do-banquete",
+    "tomas-mateus-13-entrar-em-casa",
+    "rabano-eclesiastico-7-voltar-para-casa-da-consciencia"
+   ]
+  },
+  {
+   "id": "bendizer",
+   "titulo": "Bendizer o Senhor, que sacia com todos os seus bens",
+   "versiculos": [
+    17
+   ],
+   "itens": [
+    "lapide-eclo-32-17-bendizer-a-mesa-deus-inebria"
+   ]
+  }
+ ],
+ "2": [
+  {
+   "id": "buscar",
+   "titulo": "Quem madruga para buscar o Senhor e quem foge da correção",
+   "versiculos": [
+    18,
+    19,
+    21
+   ],
+   "itens": [
+    "lapide-eclo-32-18-madrugar-para-deus",
+    "lapide-eclo-32-21-justificativa-do-pecador"
+   ]
+  }
+ ],
+ "3": [
+  {
+   "id": "conselho",
+   "titulo": "«Filho, não faças nada sem conselho»: ouvir antes de decidir",
+   "versiculos": [
+    24
+   ],
+   "itens": [
+    "bento-regra-3-convocar-os-irmaos-em-conselho",
+    "bernardo-consideracao-4-examinar-antes-de-fazer",
+    "montfort-amor-sabedoria-nada-sem-conselho"
+   ]
+  },
+  {
+   "id": "familia",
+   "titulo": "A tentação que vem pelos de casa",
+   "versiculos": [
+    26
+   ],
+   "itens": [
+    "gregorio-magno-moralia-3-inimigo-pelos-de-casa"
+   ]
+  }
+ ]
+}
