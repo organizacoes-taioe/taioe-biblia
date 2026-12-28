@@ -1,0 +1,42 @@
+{
+ "livro": "sabedoria",
+ "cap": 19,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "O mar Vermelho e a criação renovada", "de": 1},
+  {"id": "2", "titulo": "O castigo do Egito e o de Sodoma", "de": 13},
+  {"id": "3", "titulo": "A criação a serviço do povo de Deus", "de": 18}
+ ],
+ "texto": [
+  {"s": "O mar Vermelho e a criação renovada"},
+  {"v": 1, "l": ["Mas sobre os ímpios caiu até o fim uma ira sem piedade,", "pois Deus sabia de antemão o que eles iam fazer:"]},
+  {"v": 2, "l": ["que, depois de os terem deixado partir", "e de os terem despedido com pressa,", "haveriam de persegui-los, arrependidos."]},
+  {"v": 3, "np": 1, "l": ["Ainda estavam de luto", "e choravam junto aos túmulos dos mortos,", "quando tomaram outra decisão insensata", "e perseguiram como fugitivos", "aqueles que tinham suplicado que partissem."]},
+  {"v": 4, "l": ["Um destino merecido os arrastava para esse fim", "e os fazia esquecer o que tinha acontecido,", "para que completassem o castigo que ainda faltava aos seus tormentos,"]},
+  {"v": 5, "l": ["e para que o teu povo fizesse uma viagem extraordinária,", "e eles encontrassem uma morte estranha."]},
+  {"v": 6, "np": 1, "l": ["Pois toda a criação, na sua própria natureza,", "era de novo remodelada,", "obedecendo às tuas ordens,", "para que os teus filhos fossem guardados ilesos."]},
+  {"v": 7, "l": ["Viu-se a nuvem cobrir o acampamento com a sua sombra,", "a terra seca surgir onde antes havia água,", "um caminho livre no mar Vermelho", "e uma planície verdejante no meio das ondas furiosas."]},
+  {"v": 8, "l": ["Por ali passou todo o povo, protegido pela tua mão,", "contemplando prodígios admiráveis."]},
+  {"v": 9, "l": ["Pastavam como cavalos,", "e como cordeiros saltavam de alegria,", "louvando-te, Senhor, que os tinhas libertado."]},
+  {"v": 10, "np": 1, "l": ["Pois ainda se lembravam do que acontecera durante o seu exílio:", "como a terra, em vez de animais, produzira mosquitos,", "e o rio, em vez de peixes,", "vomitara uma multidão de rãs."]},
+  {"v": 11, "l": ["Mais tarde viram também uma nova espécie de aves,", "quando, levados pelo apetite, pediram alimentos refinados;"]},
+  {"v": 12, "l": ["pois, para satisfazê-los, subiram do mar as codornizes."]},
+  {"s": "O castigo do Egito e o de Sodoma"},
+  {"v": 13, "l": ["Os castigos caíram sobre os pecadores", "não sem sinais prévios, pela violência dos raios;", "sofriam justamente pelas suas próprias maldades,", "pois tinham praticado uma hostilidade mais cruel contra os estrangeiros."]},
+  {"v": 14, "l": ["Outros não acolheram desconhecidos que chegavam;", "estes escravizaram estrangeiros que eram seus benfeitores."]},
+  {"v": 15, "np": 1, "l": ["E não só isso: aqueles serão visitados de algum modo,", "porque receberam os estrangeiros com hostilidade;"]},
+  {"v": 16, "l": ["mas estes, depois de terem acolhido com festas", "os que já partilhavam os mesmos direitos,", "os oprimiram com trabalhos terríveis."]},
+  {"v": 17, "np": 1, "l": ["Foram feridos também de cegueira,", "como aqueles à porta do justo,", "quando, envoltos em trevas profundas,", "cada um procurava a entrada da própria porta."]},
+  {"s": "A criação a serviço do povo de Deus"},
+  {"v": 18, "l": ["Os elementos trocavam entre si as suas propriedades,", "como numa harpa as notas mudam o caráter do ritmo,", "conservando sempre o mesmo som;", "é o que se pode deduzir com exatidão", "ao observar o que aconteceu."]},
+  {"v": 19, "np": 1, "l": ["Os animais terrestres se tornavam aquáticos,", "e os que nadavam passavam para a terra;"]},
+  {"v": 20, "l": ["o fogo tinha na água ainda mais força,", "e a água esquecia a sua natureza de apagar;"]},
+  {"v": 21, "l": ["as chamas, ao contrário, não queimavam a carne", "dos animais frágeis que passavam por elas,", "nem derretiam o alimento celeste,", "semelhante ao gelo e tão fácil de derreter."]},
+  {"v": 22, "np": 1, "l": ["Em tudo, Senhor, engrandeceste e glorificaste o teu povo;", "não o desprezaste,", "mas o assististe em todo tempo e em todo lugar."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 14, "apos": "Outros", "texto": "Os habitantes de Sodoma, que quiseram maltratar os hóspedes de Ló e foram feridos de cegueira (Gênesis 19). Ló é o justo do versículo 17.", "origem": "revista do projeto antigo: diz o que fizeram e quem é o justo"}
+ ],
+ "comentarios": {}
+}

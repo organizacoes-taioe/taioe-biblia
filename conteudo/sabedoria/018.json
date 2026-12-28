@@ -1,0 +1,49 @@
+{
+ "livro": "sabedoria",
+ "cap": 18,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "A coluna de fogo e a noite da Páscoa", "de": 1},
+  {"id": "2", "titulo": "A palavra onipotente desce do céu", "de": 14},
+  {"id": "3", "titulo": "Aarão detém a praga no deserto", "de": 20}
+ ],
+ "texto": [
+  {"s": "A coluna de fogo e a noite da Páscoa"},
+  {"v": 1, "l": ["Para os teus santos, porém, havia uma luz esplendorosa.", "Os egípcios ouviam a sua voz, sem ver os seus rostos,", "e os proclamavam felizes por não terem sofrido como eles;"]},
+  {"v": 2, "l": ["agradeciam-lhes por não se vingarem das injustiças sofridas,", "e lhes pediam perdão por terem sido hostis."]},
+  {"v": 3, "np": 1, "l": ["Em vez das trevas, deste aos teus uma coluna de fogo,", "guia numa viagem desconhecida,", "sol inofensivo na sua gloriosa peregrinação."]},
+  {"v": 4, "l": ["Mereciam ser privados da luz", "e aprisionados nas trevas", "aqueles que tinham mantido prisioneiros os teus filhos,", "por meio dos quais a luz incorruptível da lei devia ser dada ao mundo."]},
+  {"v": 5, "np": 1, "l": ["Como tinham decidido matar as crianças dos santos,", "e um só menino, exposto, foi salvo,", "tu, para castigá-los, lhes tiraste uma multidão de filhos", "e os fizeste perecer todos juntos nas águas impetuosas."]},
+  {"v": 6, "np": 1, "l": ["Aquela noite foi anunciada de antemão aos nossos pais,", "para que, conhecendo com certeza os juramentos em que tinham crido,", "ficassem cheios de coragem."]},
+  {"v": 7, "l": ["O teu povo esperava", "a salvação dos justos e a perdição dos inimigos;"]},
+  {"v": 8, "l": ["pois com aquilo mesmo com que castigaste os adversários,", "tu nos glorificaste, chamando-nos a ti."]},
+  {"v": 9, "np": 1, "l": ["Os santos filhos dos justos ofereciam sacrifícios em segredo", "e estabeleceram de comum acordo esta lei divina:", "que os santos partilhariam igualmente os mesmos bens e os mesmos perigos;", "e já entoavam os hinos dos pais."]},
+  {"v": 10, "np": 1, "l": ["Em resposta ressoavam os gritos discordantes dos inimigos,", "e se espalhava o lamento de quem chorava os filhos."]},
+  {"v": 11, "l": ["O escravo foi castigado com a mesma pena que o senhor,", "e o homem do povo sofreu o mesmo que o rei;"]},
+  {"v": 12, "l": ["todos juntos, atingidos pela mesma morte,", "tinham mortos sem número.", "Os vivos não bastavam para sepultá-los,", "pois num só instante", "a parte mais preciosa da sua descendência tinha sido destruída."]},
+  {"v": 13, "l": ["Eles, que por causa das suas feitiçarias não acreditavam em nada,", "diante da morte dos primogênitos", "reconheceram que aquele povo era filho de Deus."]},
+  {"s": "A palavra onipotente desce do céu"},
+  {"v": 14, "l": ["Quando um profundo silêncio envolvia todas as coisas", "e a noite chegava ao meio do seu curso,"]},
+  {"v": 15, "l": ["a tua palavra onipotente lançou-se do céu, do trono real,", "como um guerreiro implacável,", "no meio da terra condenada à destruição,", "trazendo como espada afiada a tua ordem inexorável."]},
+  {"v": 16, "l": ["De pé, encheu tudo de morte;", "tocava o céu e caminhava sobre a terra."]},
+  {"v": 17, "np": 1, "l": ["Então, de repente, visões de sonhos terríveis os perturbaram,", "e temores inesperados os assaltaram;"]},
+  {"v": 18, "l": ["caídos, meio mortos, uns aqui, outros ali,", "davam a conhecer a causa pela qual morriam;"]},
+  {"v": 19, "l": ["pois os sonhos que os tinham perturbado os advertiram disso,", "para que não morressem sem saber por que sofriam aquele mal."]},
+  {"s": "Aarão detém a praga no deserto"},
+  {"v": 20, "l": ["A prova da morte atingiu também os justos,", "e houve uma matança da multidão no deserto;", "mas a ira não durou muito."]},
+  {"v": 21, "l": ["Pois um homem irrepreensível apressou-se a defendê-los,", "empunhando as armas do seu ministério:", "a oração e o incenso de expiação;", "enfrentou a ira e pôs fim à calamidade,", "mostrando que era teu servo."]},
+  {"v": 22, "np": 1, "l": ["Venceu a cólera não pela força do corpo,", "nem pelo poder das armas,", "mas com a palavra dominou aquele que castigava,", "lembrando os juramentos e as alianças feitas com os pais."]},
+  {"v": 23, "l": ["Quando os mortos já caíam aos montes uns sobre os outros,", "ele se pôs no meio, deteve a ira", "e lhe cortou o caminho para os vivos."]},
+  {"v": 24, "np": 1, "l": ["Na sua veste talar estava representado o mundo inteiro,", "as glórias dos pais estavam gravadas nas quatro fileiras de pedras,", "e a tua majestade, no diadema da sua cabeça."]},
+  {"v": 25, "l": ["Diante disso o exterminador recuou, disso teve medo;", "bastava uma só prova da ira."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 5, "apos": "menino", "texto": "Moisés, exposto no rio (Êxodo 2,3).", "origem": "nova: diz quem é"},
+  {"id": "n02", "v": 9, "apos": "segredo", "texto": "O sacrifício é o cordeiro da Páscoa, comido à noite dentro das casas, antes da saída do Egito (Êxodo 12).", "origem": "revista do projeto antigo: sem os hinos"},
+  {"id": "n03", "v": 15, "apos": "onipotente", "texto": "Com os versículos 14 e 15 começa a Missa do 2º domingo depois do Natal: a Igreja reconhece nesta palavra, que vem do céu no meio da noite, o Filho de Deus que desce para se fazer homem.", "origem": "revista do projeto antigo: diz a Missa e o sentido"},
+  {"id": "n04", "v": 21, "apos": "irrepreensível", "texto": "Aarão, que correu com o turíbulo e ficou de pé entre os mortos e os vivos, até a praga parar (Números 17,6–15).", "origem": "revista do projeto antigo: diz quem é e o que fez"},
+  {"id": "n05", "v": 24, "apos": "pedras", "texto": "As pedras do peitoral do sumo sacerdote traziam os nomes das doze tribos, e a lâmina de ouro da sua fronte, as palavras «Consagrado ao Senhor» (Êxodo 28).", "origem": "revista do projeto antigo: diz o que eram"}
+ ],
+ "comentarios": {}
+}
