@@ -1,0 +1,285 @@
+{
+ "livro": "isaias",
+ "cap": 42,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {
+   "id": "1",
+   "titulo": "O primeiro cântico do Servo",
+   "de": 1
+  },
+  {
+   "id": "2",
+   "titulo": "Luz das nações",
+   "de": 5
+  },
+  {
+   "id": "3",
+   "titulo": "Cântico novo",
+   "de": 10
+  },
+  {
+   "id": "4",
+   "titulo": "A cegueira do servo",
+   "de": 18
+  }
+ ],
+ "texto": [
+  {
+   "s": "O primeiro cântico do Servo"
+  },
+  {
+   "v": 1,
+   "l": [
+    "Eis o meu servo, que eu sustento,",
+    "o meu escolhido, em quem a minha alma se compraz;",
+    "pus sobre ele o meu espírito:",
+    "ele levará o direito às nações."
+   ]
+  },
+  {
+   "v": 2,
+   "l": [
+    "Não gritará, não levantará a voz,",
+    "não fará ouvir a sua voz nas ruas."
+   ]
+  },
+  {
+   "v": 3,
+   "l": [
+    "Não quebrará a cana rachada",
+    "nem apagará a mecha que ainda fumega;",
+    "com fidelidade levará o direito."
+   ]
+  },
+  {
+   "v": 4,
+   "l": [
+    "Não desanimará nem se deixará abater,",
+    "até estabelecer o direito na terra;",
+    "e as ilhas esperam a sua lei."
+   ]
+  },
+  {
+   "s": "Luz das nações"
+  },
+  {
+   "v": 5,
+   "l": [
+    "Assim diz Deus, o Senhor,",
+    "que criou os céus e os estendeu,",
+    "que firmou a terra e o que ela produz,",
+    "que dá o fôlego ao povo que a habita",
+    "e o espírito aos que andam sobre ela:"
+   ]
+  },
+  {
+   "v": 6,
+   "l": [
+    "Eu, o Senhor, te chamei na justiça",
+    "e te tomei pela mão;",
+    "eu te formei e te constituí",
+    "aliança do povo e luz das nações,"
+   ]
+  },
+  {
+   "v": 7,
+   "l": [
+    "para abrir os olhos dos cegos,",
+    "tirar da prisão os cativos",
+    "e do cárcere os que habitam nas trevas."
+   ]
+  },
+  {
+   "v": 8,
+   "l": [
+    "Eu sou o Senhor, este é o meu nome;",
+    "não darei a outro a minha glória,",
+    "nem aos ídolos o meu louvor."
+   ],
+   "np": 1
+  },
+  {
+   "v": 9,
+   "l": [
+    "As coisas antigas, eis que já aconteceram,",
+    "e agora anuncio coisas novas;",
+    "antes que despontem, eu vos faço ouvi-las."
+   ]
+  },
+  {
+   "s": "Cântico novo"
+  },
+  {
+   "v": 10,
+   "l": [
+    "Cantai ao Senhor um cântico novo,",
+    "o seu louvor desde os confins da terra,",
+    "vós que desceis ao mar e tudo o que ele contém,",
+    "ilhas e seus habitantes."
+   ]
+  },
+  {
+   "v": 11,
+   "l": [
+    "Levantem a voz o deserto e as suas cidades,",
+    "os povoados onde habita Cedar;",
+    "exultem os habitantes de Sela,",
+    "gritem do alto dos montes."
+   ]
+  },
+  {
+   "v": 12,
+   "l": [
+    "Deem glória ao Senhor",
+    "e anunciem o seu louvor nas ilhas."
+   ]
+  },
+  {
+   "v": 13,
+   "l": [
+    "O Senhor sai como um herói,",
+    "como um guerreiro desperta o seu ardor;",
+    "lança o grito de guerra, dá o brado,",
+    "mostra a sua força contra os inimigos."
+   ],
+   "np": 1
+  },
+  {
+   "v": 14,
+   "l": [
+    "Por muito tempo me calei,",
+    "fiquei em silêncio, me contive;",
+    "agora grito como a mulher que dá à luz,",
+    "ofegante e sufocado ao mesmo tempo."
+   ],
+   "np": 1
+  },
+  {
+   "v": 15,
+   "l": [
+    "Devastarei montes e colinas",
+    "e secarei toda a sua vegetação;",
+    "transformarei os rios em ilhas",
+    "e secarei os lagos."
+   ]
+  },
+  {
+   "v": 16,
+   "l": [
+    "Conduzirei os cegos por um caminho que não conhecem",
+    "e os farei andar por veredas que ignoram;",
+    "diante deles transformarei as trevas em luz",
+    "e os terrenos acidentados em planície.",
+    "Estas são as coisas que farei,",
+    "e não os abandonarei."
+   ]
+  },
+  {
+   "v": 17,
+   "l": [
+    "Recuarão, cobertos de vergonha,",
+    "os que confiam nos ídolos,",
+    "os que dizem às imagens de metal fundido:",
+    "Vós sois os nossos deuses."
+   ],
+   "np": 1
+  },
+  {
+   "s": "A cegueira do servo"
+  },
+  {
+   "v": 18,
+   "l": [
+    "Surdos, ouvi!",
+    "Cegos, olhai e vede!"
+   ]
+  },
+  {
+   "v": 19,
+   "l": [
+    "Quem é cego, senão o meu servo?",
+    "Quem é surdo como o mensageiro que envio?",
+    "Quem é cego como o meu aliado,",
+    "cego como o servo do Senhor?"
+   ]
+  },
+  {
+   "v": 20,
+   "l": [
+    "Viste muitas coisas, mas não as guardas;",
+    "tens os ouvidos abertos, mas não ouves."
+   ]
+  },
+  {
+   "v": 21,
+   "l": [
+    "O Senhor quis, por causa da sua justiça,",
+    "engrandecer e glorificar a sua lei."
+   ],
+   "np": 1
+  },
+  {
+   "v": 22,
+   "l": [
+    "Mas este é um povo saqueado e despojado;",
+    "todos estão presos em buracos",
+    "e escondidos em prisões.",
+    "Tornaram-se presa, e não há quem os livre;",
+    "despojo, e ninguém diz: Devolve!"
+   ]
+  },
+  {
+   "v": 23,
+   "l": [
+    "Quem de vós dará ouvidos a isto,",
+    "quem prestará atenção e escutará daqui em diante?"
+   ]
+  },
+  {
+   "v": 24,
+   "l": [
+    "Quem entregou Jacó ao saque",
+    "e Israel aos saqueadores?",
+    "Não foi o Senhor, contra quem pecamos?",
+    "Eles não quiseram andar pelos seus caminhos",
+    "nem ouviram a sua lei."
+   ],
+   "np": 1
+  },
+  {
+   "v": 25,
+   "l": [
+    "Por isso derramou sobre ele o ardor da sua ira",
+    "e a violência da guerra;",
+    "ela o incendiou por todos os lados, mas ele não compreendeu;",
+    "o queimou, mas ele não levou isso a sério."
+   ]
+  }
+ ],
+ "notas": [
+  {
+   "id": "n01",
+   "v": 1,
+   "apos": "o meu servo",
+   "texto": "É o primeiro dos quatro cânticos do Servo do Senhor (42,1-4; 49,1-6; 50,4-9; 52,13–53,12). O Evangelho de Mateus aplica este a Jesus (12,18-21).",
+   "origem": "projeto antigo, revista"
+  },
+  {
+   "id": "n02",
+   "v": 11,
+   "apos": "Sela",
+   "texto": "Cedar era uma tribo nômade do deserto da Arábia; Sela, uma cidade de Edom, no alto das rochas.",
+   "origem": "nova"
+  },
+  {
+   "id": "n03",
+   "v": 19,
+   "apos": "o meu servo",
+   "texto": "O servo é aqui o povo de Israel, cego e surdo diante da ação de Deus.",
+   "origem": "projeto antigo, revista"
+  }
+ ],
+ "comentarios": {}
+}
