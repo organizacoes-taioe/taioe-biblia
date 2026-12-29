@@ -1,0 +1,94 @@
+{
+ "livro": "ezequiel",
+ "cap": 25,
+ "estado": "em revisão",
+ "atualizado": "2026-12-29",
+ "trechos": [
+  {"id": "1", "titulo": "Contra os amonitas", "de": 1},
+  {"id": "2", "titulo": "Contra Moab", "de": 8},
+  {"id": "3", "titulo": "Contra Edom", "de": 12},
+  {"id": "4", "titulo": "Contra os filisteus", "de": 15}
+ ],
+ "texto": [
+  {"s": "Contra os amonitas"},
+  {"v": 1, "t": "A palavra do Senhor me foi dirigida:"},
+  {"v": 2, "t": "Filho do homem, volta o rosto para os amonitas e profetiza contra eles."},
+  {"v": 3, "l": ["Dize aos amonitas: Ouvi a palavra do Senhor Deus.", "Assim diz o Senhor Deus: Porque gritaste de alegria sobre o meu santuário, quando foi profanado, sobre a terra de Israel, quando foi devastada, e sobre a casa de Judá, quando foi para o exílio,"]},
+  {"v": 4, "t": "por isso vou entregar-te em propriedade aos filhos do Oriente; eles estabelecerão em ti os seus acampamentos e armarão em ti as suas tendas; comerão os teus frutos e beberão o teu leite."},
+  {"v": 5, "t": "Farei de Rabá uma pastagem de camelos, e dos amonitas, um curral de ovelhas; e sabereis que eu sou o Senhor."},
+  {"v": 6, "t": "Pois assim diz o Senhor Deus: Porque bateste palmas e bateste com os pés, e te alegraste com todo o desprezo da tua alma pela terra de Israel,", "np": 1},
+  {"v": 7, "t": "por isso eis que estendo a minha mão contra ti; eu te entregarei como presa às nações, te exterminarei do meio dos povos e te farei desaparecer dos países; eu te destruirei, e saberás que eu sou o Senhor."},
+  {"s": "Contra Moab"},
+  {"v": 8, "t": "Assim diz o Senhor Deus: Porque Moab e Seir disseram que a casa de Judá é como todas as nações,"},
+  {"v": 9, "t": "por isso eis que abrirei o flanco de Moab, privando-o das suas cidades, das cidades das suas fronteiras, a joia da terra: Bet-Jesimot, Baal-Meon e Cariataim;"},
+  {"v": 10, "t": "eu o darei em propriedade aos filhos do Oriente, junto com os amonitas, para que não se lembre mais dos amonitas entre as nações."},
+  {"v": 11, "t": "Executarei os meus julgamentos em Moab, e saberão que eu sou o Senhor.", "np": 1},
+  {"s": "Contra Edom"},
+  {"v": 12, "t": "Assim diz o Senhor Deus: Porque Edom se vingou da casa de Judá e se tornou muito culpado vingando-se dela,"},
+  {"v": 13, "t": "por isso assim diz o Senhor Deus: Estenderei a minha mão contra Edom e exterminarei dele homens e animais; farei dele um deserto; desde Temã até Dedan cairão pela espada."},
+  {"v": 14, "t": "Exercerei a minha vingança contra Edom por meio do meu povo Israel; eles tratarão Edom segundo a minha ira e o meu furor, e conhecerão a minha vingança, oráculo do Senhor Deus."},
+  {"s": "Contra os filisteus"},
+  {"v": 15, "t": "Assim diz o Senhor Deus: Porque os filisteus agiram por vingança e se vingaram com desprezo na alma, para destruir, movidos por uma inimizade eterna,"},
+  {"v": 16, "t": "por isso assim diz o Senhor Deus: Eis que estendo a minha mão contra os filisteus, exterminarei os cereteus e destruirei o resto do litoral;"},
+  {"v": 17, "t": "executarei contra eles grandes vinganças, com castigos furiosos; e saberão que eu sou o Senhor, quando exercer contra eles a minha vingança."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 16, "apos": "cereteus", "texto": "Povo aparentado com os filisteus, talvez vindo de Creta.", "origem": "revista do projeto antigo"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "alegrar-se-com-a-queda",
+     "titulo": "«Bateste palmas»: alegrar-se com a desgraça dos outros",
+     "versiculos": [3, 5, 6],
+     "itens": [
+      {"id": "lapide-ez25-alegrar-se-com-o-mal", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário sobre o profeta Ezequiel (Commentaria in Ezechielem prophetam)", "passagem": "fim do comentário a Ez 25 (Commentaria in Ezechielem prophetam, Paris, Vivès, t. XII, 1866)", "texto": "Em sentido moral, aprende neste capítulo quanto desagradam a Deus a falta de misericórdia e a inveja, e como ele castiga com igual desgraça e calamidade os que não se condoem da calamidade alheia, mas zombam dela. Por isso Ezequiel, Jeremias e Isaías ameaçam de ruína Moab, Amon, os filisteus, os tírios e outros povos: porque não se entristeceram com o desastre e a ruína dos judeus, mas exultaram.", "link": "https://archive.org/details/commentariainscr12lapi", "original": "Moraliter, disce hoc capite, quam Deo displiceant immisericordia et invidia, quamque simili clade et calamitate puniat eos, qui aliorum calamitati non condolent, sed insultant. Ideo enim Ezechiel, Jeremias et Isaias, Moab, Ammon, Philistinis, Tyriis aliisque gentibus excidium intentant, quod in Judaeorum clade et excidio non doluerint, sed exsultarint."},
+      {"id": "jeronimo-in-ez25-alegrar-se-com-a-queda", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "sobre Ez 25,3-7 (PL 25)", "texto": "O que entendemos da Igreja em geral pode entender-se de cada um dos santos: os homens do mundo e as potências adversárias se alegram com a queda deles, se perderem o pudor de muito tempo, pois os maus julgam consolar-se dos seus crimes quando têm muitos companheiros no delito e no castigo.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Quod generaliter de Ecclesia intelleximus, super unumquemque sanctorum intelligi potest, ad quorum ruinam gaudent saeculi homines, et adversariae potestates, si multi temporis perdiderint pudicitiam: dum mali consolationem suorum scelerum putant, si plures habeant consortes criminum atque supplicii:"},
+      {"id": "teodoreto-in-ez25-nao-por-fraqueza-de-deus", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)", "passagem": "sobre Ez 25,5 (PG 81)", "texto": "Diz, pois, o Deus do universo aos amonitas, pelo profeta: […] Quando, pois, essas coisas vos acontecerem, aprendereis que não foi por fraqueza minha que o meu povo sofreu o que sofreu, mas pela sua própria transgressão.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf", "original": "Λέγει τοίνυν ὁ τῶν ὅλων Θεὸς διὰ τοῦ προφήτου πρὸς υἱοὺς Ἀμμών· [...] Τούτων τοίνυν εἰς ὑμᾶς γιγνομένων, μαθήσεσθε ὡς οὐ διὰ τὴν ἐμὴν ἀσθένειαν πέπονθεν ὁ ἐμὸς λαὸς ἃ πέπονθεν, ἀλλὰ διὰ τὴν αὑτοῦ παρανομίαν."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "como-todas-as-nacoes",
+     "titulo": "«A casa de Judá é como todas as nações»: o insulto que atinge a Deus",
+     "versiculos": [8],
+     "itens": [
+      {"id": "teodoreto-in-ez25-como-todas-as-nacoes", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)", "passagem": "sobre Ez 25,8 (PG 81)", "texto": "Porque Seir e Moab, diz ele, regalando-se com os males do meu povo, ousaram dizer que o meu povo em nada difere das demais nações, e essa blasfêmia atinge a mim, como se eu, tão fraco quanto os ídolos das outras nações, não tivesse podido defender o meu povo, por isso «enfraqueço o ombro de Moab, desde as suas cidades», isto é, destruirei a força deles.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf", "original": "Ἐπειδὴ τοίνυν, φησὶ, Σηεὶρ καὶ Μωὰβ ἐντρυφῶντες τοῖς τοῦ λαοῦ μου κακοῖς ἐτόλμησαν εἰπεῖν, ὅτι οὐδεμίαν ἔχει διαφορὰν ὁ ἐμὸς λαὸς πρὸς τὰ λοιπὰ ἔθνη, εἰς ἐμὲ δὲ αὕτη ἡ βλασφημία κεχώρηκεν, εἴπερ τοῖς τῶν ἄλλων ἐθνῶν εἰδώλοις παραπλησίως ἀσθενῶν οὐκ ἠδυνήθην ἐπαμῦναί μου τῷ λαῷ· τούτου χάριν \"Παραλύω τὸν ὦμον Μωὰβ ἀπὸ τῶν πόλεων αὐτοῦ·\" τουτέστι, τὴν ἰσχὺν αὐτῶν καταλύσω"},
+      {"id": "dionisio-enarratio-ez25-parentes-sem-compaixao", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário sobre o profeta Ezequiel (Enarratio in Ezechielem prophetam)", "passagem": "sobre Ez 25,6-8, art. XXXI (Opera omnia, t. 9, Montreuil, 1900)", "texto": "Enfim, como os amonitas e os moabitas eram filhos de Ló, sobrinho de Abraão, a quem Abraão fez muitos benefícios, deviam amar de modo especial os filhos de Israel e chorar as suas misérias; porque fizeram o contrário, mereceram estes males. Também os edomitas, que descendiam de Esaú, irmão de Jacó, deviam amar ainda mais os filhos de Israel.", "link": "https://archive.org/details/operaomniainunum09deni", "original": "Denique quum Ammonitae ac Moabitae fuerint filii Lot nepotis Abrahae, cui et Abraham beneficia multa impendit, debuerunt specialiter diligere filios Israel, et eorum miserias deplorare: cujus quia oppositum fecerunt, meruerunt haec mala. Idumaei quoque, qui descenderunt de Esau fratre Jacob, magis filios Israel adamare debuerant."}
+     ]
+    }
+   ]
+  },
+  "3": {
+   "temas": [
+    {
+     "id": "vinganca-de-edom",
+     "titulo": "A vingança de Edom: o rancor antigo entre irmãos",
+     "versiculos": [12, 13, 14],
+     "itens": [
+      {"id": "teodoreto-in-ez25-edom-rancor-guardado", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)", "passagem": "sobre Ez 25,12-14 (PG 81)", "texto": "«E exercerei a minha vingança sobre a Idumeia pela mão do meu povo Israel, e agirão na Idumeia segundo a minha ira, e conhecerão a minha vingança, diz o Senhor Deus.» Porque não só se alegraram, como os moabitas e os amonitas, mas também mostraram com obras a própria maldade, guardando aquele antigo rancor («Esaú», diz, «guardava rancor de Jacó por causa da bênção com que o pai o abençoara»), por isso não os entregarei a outros inimigos, mas ao próprio povo meu que foi ofendido por eles, para que pela desolação completa aprendam o poder do meu senhorio.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf", "original": "Καὶ δώσω τὴν ἐκδίκησίν μου ἐπὶ τὴν Ἰδουμαίαν ἐν χειρὶ λαοῦ μου Ἰσραὴλ, καὶ ποιήσουσιν ἐν τῇ Ἰδουμαίᾳ κατὰ τὴν ὀργήν μου, καὶ ἐπιγνώσονται τὴν ἐκδίκησίν μου, λέγει Ἀδωναῒ Κύριος. Ἐπειδὴ γὰρ οὐ μόνον παραπλησίως Μωαβίταις καὶ Ἀμμανίταις ἐφήσθησαν, ἀλλὰ καὶ ἔργοις τὴν οἰκείαν ἐπεδείξαντο πονηρίαν, τὴν προτέραν ἐκείνην μῆνιν φυλάξαντες· \"Ἐνεκότει γὰρ, φησὶν, Ἠσαῦ τῷ Ἰακὼβ περὶ τῆς εὐλογίας ἧς ηὐλόγησεν αὐτὸν ὁ πατὴρ αὐτοῦ·\" τούτου χάριν οὐχ ἑτέροις αὐτοὺς πολεμίοις παραδώσω, ἀλλ' αὐτῷ τῷ ὑπ' αὐτῶν ἠδικημένῳ λαῷ μου, ὥστε διὰ τῆς παντελοῦς ἐρημίας μαθεῖν αὐτοὺς τῆς ἐμῆς δεσποτείας τὴν δύναμιν."},
+      {"id": "jeronimo-in-ez25-vinganca-injusta-e-justa", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "sobre Ez 25,14 (PL 25)", "texto": "E, quando eles se tiverem vingado de Judá, eu me vingarei dos idumeus pela mão, ou na mão, do meu povo Israel, para que sejam oprimidos por aqueles sobre os quais exerceram vingança. Eles farão em Edom segundo a minha ira e o meu furor, para que cumpram a minha indignação, e pela mão do meu povo Israel a minha ira se desafogue sobre a nação inimiga, e entendam, em contraste com a vingança iníqua da Idumeia, que a minha vingança foi justa, diz o Senhor.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Cumque illi se de Juda ulti fuerint, ego dabo ultionem super Idumaeos per manum, sive in manu populi mei Israel: ut ab his opprimantur, in quos exercuerunt vindictam. Qui facient in Edom, sive Idumaeam, juxta iram et furorem meum, ut meam expleant indignationem, et per manus populi mei Israel, in inimicam gentem mea ira desaeviat, et intelligant contra iniquam ultionem Idumaeae, meam justam fuisse vindictam, dicit Adonai Dominus."}
+     ]
+    }
+   ]
+  },
+  "4": {
+   "temas": [
+    {
+     "id": "odio-e-misericordia",
+     "titulo": "A inimizade eterna e a ira que se deve apagar antes do pôr do sol",
+     "versiculos": [15, 16, 17],
+     "itens": [
+      {"id": "jeronimo-in-ez25-odio-antigo-minha-e-a-vinganca", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "sobre Ez 25,15-16 (PL 25)", "texto": "Embora o Senhor diga: «A mim a vingança, e eu retribuirei», eles se vingam por conta própria, matando e saciando ódios antigos. Por isso sentirão estendida sobre si a mão do Senhor, que matará os que matam.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Cumque Dominus dicat: Mihi vindictam, et ego retribuam, ipsi se ulciscuntur interficientes, et implentes antiqua odia. Propter quae extentam super se manum Domini sentient, quae interficiet interfectores."},
+      {"id": "jeronimo-in-ez25-furor-que-acaba-em-misericordia", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "sobre Ez 25,16-17 (PL 25)", "texto": "E o Senhor destrói todos os restos da região marítima, […] e não fará pequenas, mas grandes vinganças no seu furor, para que o seu furor tenha por fim a misericórdia e, depois de fazer justiça repreendendo com furor, então os filisteus reconheçam que ele é o Senhor.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Perditque Dominus omnes reliquias maritimae regionis, [...] et vindictas non parvas, sed magnas faciet in furore, ut furor ejus finem habeat misericordiae, et postquam ultionem fecerit, arguens cum furore, tunc cognoscant Palaestini, quod ipse sit Dominus."},
+      {"id": "teodoreto-in-ez25-apagar-a-ira-antes-do-por-do-sol", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)", "passagem": "conclusão sobre Ez 25,15-17 (PG 81)", "texto": "Quanto a nós, não esperemos conhecer o nosso Senhor pela experiência dos males; antes, recebendo o conhecimento pelos seus dons perenes, sejamos gratos pelos benefícios, fujamos da paixão do rancor, depois de aprender quais são os seus frutos funestos, e guardemos o mandamento do Apóstolo, não deixando que o sol se ponha sobre o nosso ressentimento de uns contra os outros, mas apagando a ira antes que ele se ponha.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf", "original": "Ἡμεῖς δὲ μὴ ἀναμένωμεν διὰ τῆς τῶν κακῶν πείρας τὸν ἡμέτερον ἐπιγνῶναι Δεσπότην· ἀλλὰ διὰ τῶν ἀεννάων αὐτοῦ δωρεῶν δεξάμενοι τὴν ἐπίγνωσιν, εὐγνώμονες περὶ τὰς εὐεργεσίας γενώ μεθα, καὶ φύγωμεν τῆς μήνιδος τὸ πάθος, τοὺς ὀλε θρίους τούτου μαθόντες καρπούς· καὶ τὴν ἀποστο λικὴν φυλάξωμεν ἐντολὴν, μὴ ἀναμένοντες τῇ λύπῃ τῇ κατ' ἀλλήλων ἐπιδῦναι τὸν ἥλιον· ἀλλὰ πρὸ τῶν ἐκείνου δυσμῶν τὴν ὀργὴν κατασβέσωμεν."}
+     ]
+    }
+   ]
+  }
+ }
+}
