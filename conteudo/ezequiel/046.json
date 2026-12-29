@@ -42,5 +42,93 @@
  "notas": [
   {"id": "n01", "v": 17, "apos": "libertação", "texto": "O jubileu, celebrado de cinquenta em cinquenta anos, quando a terra vendida voltava à família do antigo dono.", "origem": "revista do projeto antigo"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "sabado",
+     "titulo": "A porta aberta no sábado: o repouso depois do trabalho",
+     "versiculos": [1],
+     "itens": [
+      {"id": "jeronimo-ez-46-1-porta-fechada-seis-dias-aberta-sabado", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "sobre Ez 46,1, PL 25, 458", "texto": "Durante os seis dias em que trabalhamos no mundo, a porta oriental do átrio interior está fechada para nós. Mas, quando chegarmos ao sétimo dia, isto é, ao sábado, em que há o descanso eterno, ou ao dia da lua nova, quando, depois da noite cega e das trevas terríveis, começa a luz, a porta oriental se abre para nós.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Sex diebus quibus operamur in mundo, porta Orientalis atrii interioris clausa nobis est. Postquam autem venerimus ad diem septimum, id est, ad diem sabbati, in quo aeterna requies est, sive ad diem kalendarum, quando post caecam noctem et horribiles tenebras, lucis exordium est, aperitur nobis porta Orientalis:"},
+      {"id": "pedro-de-blois-ez-46-1-ocio-santo-do-estudo", "autor": "Pedro de Blois", "sobre": "arcediago de Bath e escritor eclesiástico (c. 1130–1211), autor de cartas e tratados espirituais", "obra": "Cartas (Epistolae)", "passagem": "epístola 9, PL 207, 25-26 (cita Ez 46,1)", "texto": "Assim em Ezequiel: a porta do átrio interior, que dá para o oriente, fica fechada nos seis dias de trabalho, mas abre-se no dia de sábado. Pois os que se desocupam das coisas da terra alcançam mais facilmente o conhecimento das coisas espirituais. «Parai», diz ele, «e vede que eu sou Deus».", "link": "https://mlat.uzh.ch/browser/cps_2.PetBle.Episto337", "original": "Sic in Ezechiele: Porta atrii interioris, quae respicit orientem, clausa est sex diebus, in quibus opus fit; die autem Sabbati aperitur. Qui enim a terrenis vacant, spiritualium notitiam facilius assequuntur. Vacate, inquit, et videte, quoniam ego sum Deus."}
+     ]
+    },
+    {
+     "id": "limiar",
+     "titulo": "O príncipe no limiar da porta: por enquanto vemos em parte",
+     "versiculos": [2],
+     "itens": [
+      {"id": "jeronimo-ez-46-2-principe-no-limiar-vemos-em-parte", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "sobre Ez 46,2, PL 25, 458", "texto": "Se nesta passagem da Escritura o príncipe não entra no átrio interior, mas fica de pé no seu limiar, ninguém duvide de que agora vemos em parte e conhecemos em parte, e ainda não contemplamos de rosto descoberto a glória do Senhor.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Sin autem princeps in praesenti Scriptura non ingreditur atrium interius, sed stat in limine ejus, nulli dubium est, nunc ex parte nos videre, et ex parte cognoscere; et necdum revelata facie gloriam Domini contemplari."},
+      {"id": "dionisio-ez46-2-ficar-no-limiar", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário a Ezequiel (Enarratio in Ezechielem prophetam)", "passagem": "sobre Ez 46,2 (Opera omnia, t. 9)", "texto": "Pois o que é o limiar desta porta, senão o termo que nos foi fixado no exercício e na subida da contemplação, para que não tentemos, com presunção e temeridade, além do que convém e acima das nossas forças, esquadrinhar as profundezas da verdade divina? Fiquemos, pois, no limiar da porta, e o que não conseguimos compreender confiemos sabiamente ao Espírito Santo.", "link": "https://archive.org/details/operaomniainunum09deni", "original": "Quid enim est limen portae istius, nisi terminus in contemplationis exercitio et ascensu nobis praefixus, ne scilicet ultra quam decet et supra vires, praesumptuose ac temere conemur divinae veritatis profunda discutere? Stemus ergo in limine portae, et quod comprehendere non valemus, Spiritui Sancto sapientialiter committamus,"}
+     ]
+    },
+    {
+     "id": "oferta",
+     "titulo": "«O que ele puder dar»: a oferta segundo as forças e de livre vontade",
+     "versiculos": [5, 7, 11, 12],
+     "itens": [
+      {"id": "jeronimo-ez-46-5-oferta-o-que-a-mao-der", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "sobre Ez 46,5, PL 25, 458", "texto": "Para a oferta dos seis cordeiros não se fixa uma medida certa, mas tudo quanto der a mão daquele que oferece, isto é, segundo a qualidade e a medida das suas obras.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "In agnorum autem sex sacrificio, certa mensura non ponitur: sed quantumcumque dederit manus ejus qui offert, hoc est, pro operum qualitate atque mensura."},
+      {"id": "jeronimo-ez-46-12-porta-sempre-aberta-ao-voluntario", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "sobre Ez 46,12, PL 25, 461", "texto": "Portanto, o holocausto e o sacrifício de comunhão oferecidos de livre vontade encontram em todo tempo aberta a porta do Senhor: não se esperam os sábados, mas todos os dias contam como descanso. Depois de oferecer o holocausto e os sacrifícios de comunhão, ele sai logo, e a porta se fecha atrás dele.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Ergo omni tempore holocaustum, et pacificum, quod offertur voluntarie, reseratam habet portam Domini: nec observat sabbatum, sed omnes dies ei reputantur in requiem. Denique postquam obtulerit holocaustum et pacifica, statim egreditur, et clauditur post eum janua,"}
+     ]
+    },
+    {
+     "id": "saida",
+     "titulo": "Sair pela porta oposta: não olhar para trás e adorar em ordem",
+     "versiculos": [9],
+     "itens": [
+      {"id": "jeronimo-ez-46-9-nao-voltar-pela-porta-avancar", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "sobre Ez 46,9, PL 25, 459-460", "texto": "Isso não se ordena só aos que saem de Sodoma, a quem se diz: «Não olhes para trás», nem só aos que põem a mão no arado, para que não olhem o que ficou atrás deles: também aos que já estão na casa do Senhor se ordena que não olhem para trás, […] mas que, também nas coisas espirituais, avancem para as maiores e digam com o Apóstolo: «Esquecendo o que passou, lanço-me para o que está adiante».", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Quod non solum his praecipitur qui egrediuntur de Sodomis, et dicitur eis: Ne respicias retrorsum; neque illis qui manum mittunt ad aratrum, ut non respiciant ea quae post tergum sunt: sed in domo quoque Domini constitutis, jubetur ne post terga respiciant, [...] sed ut de spiritualibus quoque ad majora procedant, et dicant cum Apostolo: Praeteritorum obliviscens, et in priora me extendens"},
+      {"id": "teodoreto-ez-46-9-entrar-e-sair-sem-tumulto", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)", "passagem": "sobre Ez 46,9-10, PG 81, 1237-1240", "texto": "Ordena também aos que entram no átrio exterior para adorar a Deus que, se entrarem pela porta do norte, saiam pela que dá para o sul; e, se entrarem por esta, façam a saída pela outra, para que, entrando e saindo em ordem, sem nenhum tumulto, ofereçam a Deus a sua adoração.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf", "original": "Παρακελεύεται δὲ καὶ τοὺς εἰσιόντας εἰς προσκύνησιν τοῦ Θεοῦ εἰς τὴν ἐξωτέραν αὐλὴν, εἰ μὲν ἀπὸ τῆς πύλης τῆς πρὸς βοῤῥᾶν εἰσέλθοιεν, διὰ τῆς πρὸς μεσημβρίαν ὁρώσης ἐξιέναι· εἰ δὲ ἐντεῦθεν τὴν εἴσοδον ποιήσαιντο, διὰ τῆς ἑτέρας ποιεῖσθαι τὴν ἔξοδον, ὥστε κατὰ τάξιν αὐτοὺς εἰσιόντας καὶ ἐξιόντας θορύβου δίχα παντὸς προσφέρειν τῷ Θεῷ τὴν προσκύνησιν·"}
+     ]
+    },
+    {
+     "id": "principe",
+     "titulo": "O príncipe no meio do povo: Cristo e a humildade de quem governa",
+     "versiculos": [10],
+     "itens": [
+      {"id": "jeronimo-ez-46-10-principe-no-meio-do-povo-cristo", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "sobre Ez 46,9-10, PL 25, 459", "texto": "Aquele príncipe, de quem se disse acima: «O príncipe entrará pelo caminho do vestíbulo da porta», entra pela mesma porta e por ela sai, porque é livre na sua vontade e tem o poder de dar a sua vida e de retomá-la; tanto ao vir até nós como ao subir aos céus, usa da mesma liberdade da sua majestade.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Princeps ille, de quo supra dictum est: Et intrabit princeps per viam vestibuli portae deforis, et per eamdem portam ingrediatur, et per eamdem egrediatur, liberi enim arbitrii est, et potestatem habet ponendi animam suam, et rursum resumendi eam: tamque ad nos veniens, quam ad coelestia conscendens, eadem majestatis suae utitur libertate."},
+      {"id": "dionisio-ez46-10-principe-no-meio", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário a Ezequiel (Enarratio in Ezechielem prophetam)", "passagem": "sobre Ez 46,10 (Opera omnia, t. 9)", "texto": "«O príncipe, no meio deles, entrará com os que entram e sairá com os que saem.» Com isto se ensina aos príncipes cristãos que se unam humildemente aos seus súditos e se conformem a eles nas boas virtudes, segundo o que está escrito no Deuteronômio: «Não se eleve o coração do rei, por soberba, acima dos seus irmãos».", "link": "https://archive.org/details/operaomniainunum09deni", "original": "Princeps autem in medio eorum, cum ingredientibus ingredietur, et cum egredientibus egredietur. His docentur principes christiani subditis suis humiliter associari, atque in bonis virtutibus conformari, juxta quod scriptum est in Deuteronomio : Non elevetur cor regis per superbiam super fratres suos,"}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "cordeiro",
+     "titulo": "O cordeiro de todas as manhãs: o sacrifício do altar",
+     "versiculos": [13, 14, 15],
+     "itens": [
+      {"id": "dionisio-ez46-13-cordeiro-de-cada-manha", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário a Ezequiel (Enarratio in Ezechielem prophetam)", "passagem": "sobre Ez 46,13-15 (Opera omnia, t. 9)", "texto": "«Cada dia oferecerá em holocausto ao Senhor um cordeiro de um ano, sem defeito; há de oferecê-lo sempre pela manhã», etc. Isto se explica muito bem do sacrifício contínuo, legítimo e perpétuo da lei do Evangelho, isto é, o Sacramento do altar, no qual todos os dias se oferece a Deus Pai o Cordeiro sem mancha que tira o pecado do mundo, não à tarde, mas pela manhã.", "link": "https://archive.org/details/operaomniainunum09deni", "original": "Et agnum ejusdem anni immaculatum faciet holocaustum quotidie Domino; semper mane faciet illud, etc. Istud satis convenienter exponitur de sacrificio jugi, legitimo atque perpetuo evangelicae legis, videlicet Sacramento altaris, in quo quotidie Deo Patri offertur Agnus immaculatus qui tollit peccata mundi, non in vespere, sed de mane."}
+     ]
+    }
+   ]
+  },
+  "3": {
+   "temas": [
+    {
+     "id": "heranca",
+     "titulo": "A herança dos filhos, que o príncipe não pode tirar do povo",
+     "versiculos": [16, 17, 18],
+     "itens": [
+      {"id": "dionisio-ez46-16-filho-e-servo", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário a Ezequiel (Enarratio in Ezechielem prophetam)", "passagem": "sobre Ez 46,16-17 (Opera omnia, t. 9)", "texto": "Com estas palavras, como ficou claro, Deus dispõe que aquilo que se dá aos filhos, dos bens dos pais, permaneça com os filhos para sempre; se, porém, algo da herança for dado aos servos, não será deles para sempre, mas voltará aos herdeiros. Julgo que com estas palavras se significa o que o Salvador declarou: «O servo não fica na casa para sempre; o filho, porém, fica para sempre».", "link": "https://archive.org/details/operaomniainunum09deni", "original": "His verbis, ut patuit, ordinatur divinitus, quod ea quae filiis dantur de possessione parentum, jugiter permanent filiis; si autem aliquid de hereditate servis fuerit datum, non jugiter erit eorum, sed ad heredes redibit. Quibus verbis significatum arbitror quod deprompsit Salvator : Servus non manet in domo in aeternum, filius autem manet in aeternum."},
+      {"id": "jeronimo-ez-46-18-principe-nao-toma-heranca-clero", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "sobre Ez 46,18, PL 25, 463", "texto": "Mas dará herança aos seus filhos tirando da sua propriedade: censura não só os sacerdotes e príncipes daquele tempo, mas também os do nosso, que enriquecem por meio da dignidade do sacerdócio. […] Portanto, o sacerdote que é mais rico do que quando chegou ao sacerdócio, tudo o que tiver a mais não deve dá-lo aos filhos, mas aos pobres, aos santos irmãos e aos irmãos na fé.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "sed de possessione sua haereditatem dabit filiis suis: suggillat non solum illius temporis sacerdotes, et principes, sed nostri quoque, qui ditiores fiunt sacerdotii dignitate, [...] Ergo qui ditior est sacerdos, quam venit ad sacerdotium, quidquid plus habuerit, non filiis debet dare, sed pauperibus, et sanctis fratribus, et domesticis fidei,"},
+      {"id": "cirilo-alex-ez-46-18-cada-um-sua-heranca", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "A adoração em espírito e verdade (De adoratione et cultu in spiritu et veritate)", "passagem": "PG 68, c. 876 (sobre Ez 46,18)", "texto": "A lei nos dá a entender isso de novo, ao dizer: «Por esta razão, o príncipe não tomará da herança do seu povo» […]. Pois a cada um está preparada como que uma herança própria, e a parte que Deus dá é proporcional ao bem que se praticou.", "link": "https://web.archive.org/web/2024/https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/De%20adoratione%20et%20cultu%20in%20spiritu%20et%20veritate.pdf", "original": "πάλιν ἡμῖν ὑπαινίττεται λέγων ὁ νόμος, ὅτι «Ταύτης ἕνεκα τῆς αἰτίας, οὐ μὴ λάβῃ ὁ ἀφηγούμενος, ἐκ τῆς κληρονομίας τοῦ λαοῦ αὐτοῦ, [...]» Ἡτοίμασται γὰρ ὥσπερ ἑκάστῳ κλῆρος ἴδιος, καὶ ἀναλόγως τοῖς κατωρθωμένοις ἡ μερὶς παρὰ Θεοῦ."}
+     ]
+    }
+   ]
+  },
+  "4": {
+   "temas": [
+    {
+     "id": "cozinhas",
+     "titulo": "O que foi santificado não se torna comum",
+     "versiculos": [19, 20],
+     "itens": [
+      {"id": "teodoreto-ez-46-20-nao-tornar-comum-o-santificado", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)", "passagem": "sobre Ez 46,19-20, PG 81, 1240", "texto": "Pois, diz ele, não é permitido tornar comum, levando para fora, aquilo que uma vez foi separado e santificado.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf", "original": "Οὔτε γὰρ θέμις, φησὶ, τὰ ἅπαξ ἀφορισθέντα καὶ ἁγιασθέντα κοινὰ ποιεῖν τῷ ἔξω κομίζειν."}
+     ]
+    }
+   ]
+  }
+ }
 }
