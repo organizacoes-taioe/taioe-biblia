@@ -1,11 +1,11 @@
 [
  {
   "id": "tomas-in-jer-35-7-pobreza-e-sabedoria",
-  "autor": "Santo Tomás de Aquino",
+  "autor": "São Tomás de Aquino",
   "autor_id": "Santo Tomás de Aquino",
   "datas": "c. 1225–1274",
   "titulo_autor": "frade dominicano e doutor da Igreja",
-  "obra": "Exposição sobre Jeremias (In Jeremiam prophetam expositio)",
+  "obra": "Comentário a Jeremias (In Jeremiam prophetam expositio)",
   "passagem": "cap. 35, lição 1",
   "edicao": "Corpus Thomisticum",
   "capitulo": 35,
@@ -28,11 +28,11 @@
  },
  {
   "id": "tomas-in-jer-35-14-pai-da-terra-e-pai-do-ceu",
-  "autor": "Santo Tomás de Aquino",
+  "autor": "São Tomás de Aquino",
   "autor_id": "Santo Tomás de Aquino",
   "datas": "c. 1225–1274",
   "titulo_autor": "frade dominicano e doutor da Igreja",
-  "obra": "Exposição sobre Jeremias (In Jeremiam prophetam expositio)",
+  "obra": "Comentário a Jeremias (In Jeremiam prophetam expositio)",
   "passagem": "cap. 35, lição 2",
   "edicao": "Corpus Thomisticum",
   "capitulo": 35,
@@ -88,7 +88,7 @@
   "titulo_autor": "exegeta jesuíta",
   "obra": "Comentário a Jeremias (Commentaria in Ieremiam prophetam)",
   "passagem": "cap. 35, sobre o v. 7",
-  "edicao": "ed. Vivès (OCR)",
+  "edicao": "ed. Vivès",
   "capitulo": 35,
   "trecho": 1,
   "versiculos": [
@@ -98,14 +98,15 @@
   "lingua": "la",
   "original": "Memento te in terris peregrinari: es enim conscriptus a Deo ab omni aevo civis sanctorum, haeres coeli, et domesticus Dei. In omni ergo studio, labore, prandio, somno, loco, gradu, dic: «Peregrinus sum,» per haec omnia instar peregrini mihi pertranseundum est, nusquam immorandum:",
   "fonte_url": "https://archive.org/details/commentariainscr12lapi",
-  "traducao_pt": "Lembra-te de que és peregrino na terra: pois foste inscrito por Deus desde toda a eternidade como concidadão dos santos, herdeiro do céu e familiar de Deus. Portanto, em todo estudo, trabalho, refeição, sono, lugar e passo, dize: «Sou peregrino», por todas estas coisas devo passar como um peregrino, sem me deter em parte alguma:",
+  "traducao_pt": "Lembra-te de que és peregrino na terra: pois foste inscrito por Deus desde toda a eternidade como concidadão dos santos, herdeiro do céu e familiar de Deus. Portanto, em todo estudo, trabalho, refeição, sono, lugar e passo, dize: «Sou peregrino», por todas estas coisas devo passar como um peregrino, sem me deter em parte alguma.",
   "temas": [
    "peregrino",
    "céu"
   ],
   "resumo": "As tendas dos recabitas lembram ao cristão que está de passagem.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "OCR"
  },
  {
   "id": "dionisio-35-11-necessidade-dispensa",
@@ -113,9 +114,9 @@
   "autor_id": "Dionísio, o Cartuxo",
   "datas": "1402–1471",
   "titulo_autor": "monge cartuxo e exegeta",
-  "obra": "Comentário a Jeremias (Enarratio in Ieremiam)",
+  "obra": "Exposição sobre o profeta Jeremias (Enarratio in Ieremiam prophetam)",
   "passagem": "cap. 35, sobre o v. 11",
-  "edicao": "Opera omnia (OCR)",
+  "edicao": "Opera omnia",
   "capitulo": 35,
   "trecho": 1,
   "versiculos": [
@@ -131,7 +132,8 @@
   ],
   "resumo": "Entrar em Jerusalém não foi infidelidade: a necessidade dispensa.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "OCR"
  },
  {
   "id": "dionisio-35-7-tendas-patria-que-permanece",
@@ -139,9 +141,9 @@
   "autor_id": "Dionísio, o Cartuxo",
   "datas": "1402–1471",
   "titulo_autor": "monge cartuxo e exegeta",
-  "obra": "Comentário a Jeremias (Enarratio in Ieremiam)",
+  "obra": "Exposição sobre o profeta Jeremias (Enarratio in Ieremiam prophetam)",
   "passagem": "cap. 35, sobre o v. 7",
-  "edicao": "Opera omnia (OCR)",
+  "edicao": "Opera omnia",
   "capitulo": 35,
   "trecho": 1,
   "versiculos": [
@@ -157,7 +159,8 @@
   ],
   "resumo": "Morar em tendas é confessar que se espera outra pátria.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "OCR"
  },
  {
   "id": "lapide-35-recabitas-figura-dos-religiosos",
@@ -167,7 +170,7 @@
   "titulo_autor": "exegeta jesuíta",
   "obra": "Comentário a Jeremias (Commentaria in Ieremiam prophetam)",
   "passagem": "cap. 35, sobre os vv. 6-10",
-  "edicao": "ed. Vivès (OCR)",
+  "edicao": "ed. Vivès",
   "capitulo": 35,
   "trecho": 1,
   "versiculos": [
@@ -179,13 +182,14 @@
   "lingua": "la",
   "original": "[...] Rechabitae extra urbes seorsim vivebant, uti faciunt monachi. Secundo, domos non habebant, sed habitabant in tabernaculis, quasi peregrini terrae, non cives. Tertio, vino et deliciis abstinebant,",
   "fonte_url": "https://archive.org/details/commentariainscr12lapi",
-  "traducao_pt": "[...] os recabitas viviam à parte, fora das cidades, como fazem os monges. Em segundo lugar, não tinham casas, mas habitavam em tendas, como peregrinos na terra, não como cidadãos. Em terceiro lugar, abstinham-se do vinho e das delícias,",
+  "traducao_pt": "[...] os recabitas viviam à parte, fora das cidades, como fazem os monges. Em segundo lugar, não tinham casas, mas habitavam em tendas, como peregrinos na terra, não como cidadãos. Em terceiro lugar, abstinham-se do vinho e das delícias.",
   "temas": [
    "monges",
    "pobreza"
   ],
   "resumo": "Retiro, tendas e abstinência fazem dos recabitas figura da vida religiosa.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "OCR"
  }
 ]

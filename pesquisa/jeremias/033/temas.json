@@ -1,0 +1,103 @@
+{
+ "1": [
+  {
+   "id": "clama",
+   "titulo": "«Clama a mim, e eu te responderei»: Deus quer que lhe peçam",
+   "versiculos": [
+    3
+   ],
+   "itens": [
+    "crisostomo-jr33-4-5-preso-e-desacreditado",
+    "rabano-jr33-3-proibido-de-rezar-agora-clama",
+    "afonso-discorsi-33-3-deus-quer-ser-pedido"
+   ]
+  },
+  {
+   "id": "cicatriz",
+   "titulo": "«Vou fazer cicatrizar a sua ferida»: a cura e o perdão dos pecados",
+   "versiculos": [
+    6,
+    8
+   ],
+   "itens": [
+    "teodoreto-jr33-6-cicatriz-cura-completa",
+    "hugo-33-6-cicatriz-memoria-do-pecado",
+    "dionisio-33-8-redentor-basta-para-todos"
+   ]
+  },
+  {
+   "id": "noivo",
+   "titulo": "«A voz do noivo e a voz da noiva»: a alegria de Cristo e da Igreja",
+   "versiculos": [
+    11
+   ],
+   "itens": [
+    "rabano-jr33-11-voz-do-noivo-na-igreja",
+    "dionisio-33-11-voz-de-alegria-no-nascimento"
+   ]
+  },
+  {
+   "id": "rebanhos",
+   "titulo": "Os pastores e os rebanhos contados um por um",
+   "versiculos": [
+    12,
+    13
+   ],
+   "itens": [
+    "rabano-jr33-12-pastores-em-lugar-deserto",
+    {
+     "id": "dionisio-33-13-rebanhos-contados-bom-pastor",
+     "texto": "«Ainda passarão os rebanhos pela mão de quem os conta», isto é, estarão sujeitos ao seu pastor, que os observa um por um, sobretudo àquele que conhece o número dos predestinados, conforme diz: «Eu sei quem escolhi». [...] E de novo, falando do bom pastor: «Chama as próprias ovelhas pelo nome, caminha à frente delas, e as ovelhas o seguem»."
+    }
+   ]
+  }
+ ],
+ "2": [
+  {
+   "id": "rebento",
+   "titulo": "«Farei brotar para Davi um rebento de justiça»: a vinda de Cristo",
+   "versiculos": [
+    14,
+    15,
+    16
+   ],
+   "itens": [
+    {
+     "id": "rabano-jr33-14-boa-palavra-verbo-encarnado",
+     "texto": "A boa palavra que o Senhor disse que faria surgir é a vinda do Filho de Deus: aquele que no princípio era o Verbo, e o Verbo estava junto de Deus, e o Verbo era Deus, nos últimos tempos se fez carne e habitou entre nós."
+    },
+    "tomas-in-jer-33-15-justica-ensina-cumpre-da",
+    "bento-xvi-angelus-2012-33-16-justica-ja-presente"
+   ]
+  },
+  {
+   "id": "trono",
+   "titulo": "O trono de Davi, tão firme quanto o dia e a noite",
+   "versiculos": [
+    17,
+    20,
+    21,
+    25,
+    26
+   ],
+   "itens": [
+    "teodoreto-jr33-21-trono-junto-ao-pai",
+    "crisostomo-jr33-25-estacoes-garantem-promessa",
+    "lapide-33-25-pacto-ceu-terra-promessa-firme"
+   ]
+  },
+  {
+   "id": "sacerdocio",
+   "titulo": "O sacerdócio que não acaba: Cristo sacerdote e os seus ministros",
+   "versiculos": [
+    18,
+    22
+   ],
+   "itens": [
+    "teodoreto-jr33-17-18-sacerdocio-de-melquisedec",
+    "tomas-in-jer-33-17-cristo-rei-sacerdote-membros",
+    "teodoreto-jr33-22-terra-e-mar-cheios-de-sacerdotes"
+   ]
+  }
+ ]
+}

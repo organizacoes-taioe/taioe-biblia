@@ -35,7 +35,10 @@
     9
    ],
    "itens": [
-    "ambrosio-job-jr31-9-pao-das-lagrimas",
+    {
+     "id": "ambrosio-job-jr31-9-pao-das-lagrimas",
+     "texto": "Do mesmo modo, o pão vivo está também onde há a água das lágrimas e o choro da penitência. Pois assim está escrito: «Partiram chorando, e eu os farei voltar com consolação». Felizes, portanto, aqueles cujas lágrimas são pão, os que mereceram rir, porque felizes vós que chorais."
+    },
     {
      "id": "lapide-31-9-caminho-plano-ate-a-igreja",
      "texto": "«Eu os levarei pelas torrentes de água», isto é, farei com que superem todos os obstáculos e todas as dificuldades do caminho, e como que lhes aplanarei a estrada, para que todos possam chegar à Igreja sem embaraço."
@@ -51,7 +54,10 @@
     11
    ],
    "itens": [
-    "jeronimo-jr-jr31-11-pastor-mais-forte",
+    {
+     "id": "jeronimo-jr-jr31-11-pastor-mais-forte",
+     "texto": "«E o guardará como um pastor o seu rebanho». Pois o bom pastor dá a vida pelas suas ovelhas. «Porque o Senhor resgatou Jacó», pelo preço do seu sangue, e o libertou da mão do mais poderoso, ou mais forte. Com isso se mostra que as potências adversárias são mais fortes do que a natureza da fragilidade dos homens."
+    },
     "joao-paulo-ii-2001-31-10-sonho-cumprido-em-cristo"
    ]
   },
@@ -87,7 +93,10 @@
     15
    ],
    "itens": [
-    "ambrosio-ps37-jr31-15-raquel-igreja",
+    {
+     "id": "ambrosio-ps37-jr31-15-raquel-igreja",
+     "texto": "Se, depois de batizado, erraste, derrama a água das lágrimas, não fingidas, mas verdadeiras, para clamares do fundo ao Senhor, teu Deus, e se diga de ti: «Ouviu-se uma voz em Ramá, choro e grande gemido: é Raquel que chora os seus filhos e não quis ser consolada, porque já não existem». Raquel é a Igreja, na qual é abençoado o povo de Deus: que ela chore por ti, que ela deplore os teus pecados, e chore muitíssimo, de modo a não aceitar facilmente consolo, como fazem os que sofrem muito. Não quis ser consolada porque tu, que existias, deixaste de existir."
+    },
     "francisco-aud-2017-raquel-partilhar-a-dor"
    ]
   },
@@ -127,10 +136,7 @@
     19
    ],
    "itens": [
-    {
-     "id": "lapide-31-19-como-o-diabo-e-deus-mostram-o-pecado",
-     "texto": "De um modo mostra o pecado ao homem o diabo, de outro, Deus. O diabo mostra os prazeres do pecado e a aparência e o disfarce de um bem agradável ou honroso. Deus arranca essa máscara e mostra a própria figura e fealdade do pecado em si, os perigos e as penas presentes e eternas. Por isso, o que Deus mostra gera ódio ao pecado, e o que o diabo mostra, amor a ele."
-    },
+    "lapide-31-19-como-o-diabo-e-deus-mostram-o-pecado",
     "gregorio-moralia-jr31-19-coxa-carne"
    ]
   },
@@ -141,7 +147,10 @@
     22
    ],
    "itens": [
-    "jeronimo-jr-jr31-22-mulher-envolvera-homem",
+    {
+     "id": "jeronimo-jr-jr31-22-mulher-envolvera-homem",
+     "texto": "Ouve o que nunca antes conheceste. «O Senhor criou uma coisa nova sobre a terra». Sem semente de varão, sem união nem concepção carnal, a mulher envolverá no seio do seu ventre um homem, que, segundo o crescimento da idade, por entre os vagidos e a infância, será visto progredir em sabedoria e em anos; mas, homem perfeito, há de estar contido no ventre de uma mulher durante os meses de costume."
+    },
     "bernardo-missus2-jr31-22-virum-no-seio",
     "tomas-in-jer-31-22-mulher-envolvera-homem-cristo"
    ]
@@ -157,7 +166,10 @@
    ],
    "itens": [
     "lapide-31-26-sono-doce-depois-da-promessa",
-    "jeronimo-jr-jr31-26-sono-doce"
+    {
+     "id": "jeronimo-jr-jr31-26-sono-doce",
+     "texto": "Inebriados e saciados, os que estavam cansados e com fome dão graças e respondem: Acordei e vi o Senhor, isto é, aquele que desperta e diz: «Levanta-te, tu que dormes, ergue-te dentre os mortos, e Cristo te iluminará»."
+    }
    ]
   },
   {
@@ -167,11 +179,11 @@
     28
    ],
    "itens": [
-    "jeronimo-jr-jr31-28-arrancar-e-plantar",
     {
-     "id": "dionisio-31-28-vigiar-para-edificar-na-igreja",
-     "texto": "«E assim como vigiei sobre eles», isto é, sobre o povo de Israel, «para arrancar, demolir, destruir» e afligi-los no tempo do cativeiro da Babilônia, antes e depois, «assim vigiarei sobre eles para edificar e plantar», isto é, hei de estabelecê-los na construção da Igreja e fortalecê-los com os dons da graça."
-    }
+     "id": "jeronimo-jr-jr31-28-arrancar-e-plantar",
+     "texto": "«E vigiei sobre eles para fazer o que tinha ameaçado»: assim, diz ele, vigiarei agora sobre eles para edificar e plantar. Pois sois a lavoura de Deus, o edifício de Deus."
+    },
+    "dionisio-31-28-vigiar-para-edificar-na-igreja"
    ]
   }
  ],
@@ -185,7 +197,10 @@
    ],
    "itens": [
     "agostinho-imperf-jr31-29-uvas-verdes-graca",
-    "jeronimo-jr-jr31-30-uva-verde-pecado",
+    {
+     "id": "jeronimo-jr-jr31-30-uva-verde-pecado",
+     "texto": "Note-se que os vícios e os pecados são chamados uva verde, de modo que os dentes de quem a come ficam embotados e não conseguem sentir a doçura daquele de quem se diz: «Provai e vede como o Senhor é suave»."
+    },
     {
      "id": "dionisio-31-30-por-que-o-pecado-e-uva-verde",
      "texto": "Com razão o pecado se chama uva verde: porque arrasta à amargura eterna, impede o gosto da suavidade divina, gera o remorso da consciência, e a alma desordenada pelo pecado torna-se penosa e pesada para si mesma."
@@ -196,13 +211,13 @@
  "5": [
   {
    "id": "nova-alianca",
-   "titulo": "«Farei uma nova aliança»: um só povo de todas as nações",
+   "titulo": "«Farei uma nova aliança»: a lei nova e o novo povo de Deus",
    "versiculos": [
     31
    ],
    "itens": [
-    "justino-trifao-jr31-31-nova-alianca-nacoes",
-    "vaticano-ii-lg-9-31-31-novo-povo-de-deus"
+    "vaticano-ii-lg-9-31-31-novo-povo-de-deus",
+    "afonso-verita-31-33-lei-dentro-do-coracao"
    ]
   },
   {
@@ -224,15 +239,12 @@
    ],
    "itens": [
     "agostinho-spir-jr31-33-espirito-nos-coracoes",
+    "leao-serm95-jr31-33-bem-aventurancas",
     {
-     "id": "leao-serm95-jr31-33-bem-aventurancas",
-     "texto": "Afastando-se das multidões que o rodeavam, subiu ao retiro de um monte vizinho, chamando os apóstolos, para instruí-los, do alto daquela cátedra mística, com ensinamentos mais sublimes, mostrando, pela própria natureza do lugar e da obra, que era ele mesmo quem outrora se dignara falar a Moisés: lá com uma justiça mais terrível, aqui com uma clemência mais santa, para que se cumprisse o que fora prometido pela palavra do profeta Jeremias: Eis que virão dias, diz o Senhor, em que concluirei com a casa de Israel e com a casa de Judá uma aliança nova. Depois daqueles dias, diz o Senhor, porei as minhas leis na sua mente e as escreverei no seu coração. Aquele, pois, que tinha falado a Moisés falou também aos apóstolos, e a mão veloz do Verbo que escreve gravava nos corações dos discípulos os decretos da nova aliança."
+     "id": "cirilo-salmos-jr31-33-calamo-do-pai",
+     "texto": "Disse também, por meio de um dos santos profetas, a respeito dos chamados na fé: Naqueles dias, diz o Senhor, porei as minhas leis na sua mente e as gravarei nos seus corações. E o sapientíssimo Paulo lhes escreve: «A nossa carta sois vós, conhecida e lida por todos os homens, pois é manifesto que sois uma carta de Cristo, redigida por nosso ministério, escrita não com tinta, mas com o Espírito do Deus vivo»."
     },
-    "cirilo-salmos-jr31-33-calamo-do-pai",
-    {
-     "id": "agostinho-serm212-jr31-33-simbolo-no-coracao",
-     "texto": "Mas o fato de não ser lícito escrever o que assim foi reunido e posto em certa forma recorda a promessa de Deus, quando, anunciando pelo profeta a nova aliança, disse: Esta é a aliança que estabelecerei com eles depois daqueles dias, diz o Senhor: porei a minha lei na sua mente e a escreverei no seu coração. É para significar isto que o Símbolo se aprende de ouvido; não se escreve em tábuas nem em matéria alguma, mas no coração. Aquele que vos chamou ao seu reino e à sua glória fará que, regenerados pela sua graça, ele seja escrito também pelo Espírito Santo nos vossos corações."
-    }
+    "agostinho-serm212-jr31-33-simbolo-no-coracao"
    ]
   },
   {
@@ -243,10 +255,7 @@
    ],
    "itens": [
     "agostinho-spir-jr31-33-amar-por-dentro",
-    {
-     "id": "afonso-verita-31-33-lei-dentro-do-coracao",
-     "texto": "Com esta lei teve a sua perfeição e o seu cumprimento a lei antiga, que era apenas exterior. Ela só mostrava as obrigações do homem, mas não lhe infundia o amor delas. A lei nova de Jesus Cristo, porém, é também interior, enxertada no nosso coração, de modo que nos faz amar aquilo que nos impõe. E assim podemos cumpri-la não só exteriormente, mas também interiormente, com o coração."
-    }
+    "agostinho-sl118-jr31-33-compreender-e-amar"
    ]
   },
   {
@@ -270,7 +279,7 @@
     "teodoreto-jr-jr31-34-vida-futura",
     {
      "id": "gregorio-moralia-jr31-34-sem-mestres-no-ceu",
-     "texto": "Cumpre-se então o que está escrito: «Ninguém mais ensinará o seu próximo ou o seu irmão, dizendo: Conhece o Senhor! Pois todos me conhecerão, do menor ao maior», diz o Senhor. Cumpre-se então o que a Verdade diz no Evangelho: Eu vos falarei abertamente do Pai. Porque o Filho anuncia abertamente o Pai quando, como dissemos acima, por ser o Verbo, nos ilumina pela natureza da divindade. Já não se buscam então as palavras dos que ensinam, como pequenos regatos de língua humana, quando já se bebe da própria fonte da verdade."
+     "texto": "Cumpre-se então o que está escrito: «Ninguém mais ensinará o seu próximo ou o seu irmão, dizendo: Conhece o Senhor! Pois todos me conhecerão, do menor ao maior», diz o Senhor. Cumpre-se então o que a Verdade diz no Evangelho: «Eu vos falarei abertamente do Pai». Porque o Filho anuncia abertamente o Pai quando, como dissemos acima, por ser o Verbo, nos ilumina pela natureza da divindade. Já não se buscam então as palavras dos que ensinam, como pequenos regatos de língua humana, quando já se bebe da própria fonte da verdade."
     }
    ]
   }
@@ -286,10 +295,7 @@
    ],
    "itens": [
     "crisostomo-fragm-jr31-36-promessa-firme",
-    {
-     "id": "lapide-31-37-o-povo-fiel-nao-falhara",
-     "texto": "Assim como nenhum homem pode abarcar a altura e a grandeza dos céus, nem penetrar a profundeza da terra, assim nunca acontecerá que eu rejeite todo o Israel por causa das iniquidades que cometeram."
-    }
+    "lapide-31-37-o-povo-fiel-nao-falhara"
    ]
   }
  ]

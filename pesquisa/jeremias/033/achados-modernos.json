@@ -1,11 +1,11 @@
 [
  {
   "id": "tomas-in-jer-33-3-clama-orando-pelo-povo",
-  "autor": "Santo Tomás de Aquino",
+  "autor": "São Tomás de Aquino",
   "autor_id": "Santo Tomás de Aquino",
   "datas": "c. 1225–1274",
   "titulo_autor": "frade dominicano e doutor da Igreja",
-  "obra": "Exposição sobre Jeremias (In Jeremiam prophetam expositio)",
+  "obra": "Comentário a Jeremias (In Jeremiam prophetam expositio)",
   "passagem": "cap. 33, lição 1",
   "edicao": "Corpus Thomisticum",
   "capitulo": 33,
@@ -27,11 +27,11 @@
  },
  {
   "id": "tomas-in-jer-33-15-justica-ensina-cumpre-da",
-  "autor": "Santo Tomás de Aquino",
+  "autor": "São Tomás de Aquino",
   "autor_id": "Santo Tomás de Aquino",
   "datas": "c. 1225–1274",
   "titulo_autor": "frade dominicano e doutor da Igreja",
-  "obra": "Exposição sobre Jeremias (In Jeremiam prophetam expositio)",
+  "obra": "Comentário a Jeremias (In Jeremiam prophetam expositio)",
   "passagem": "cap. 33, lição 4",
   "edicao": "Corpus Thomisticum",
   "capitulo": 33,
@@ -53,11 +53,11 @@
  },
  {
   "id": "tomas-in-jer-33-17-cristo-rei-sacerdote-membros",
-  "autor": "Santo Tomás de Aquino",
+  "autor": "São Tomás de Aquino",
   "autor_id": "Santo Tomás de Aquino",
   "datas": "c. 1225–1274",
   "titulo_autor": "frade dominicano e doutor da Igreja",
-  "obra": "Exposição sobre Jeremias (In Jeremiam prophetam expositio)",
+  "obra": "Comentário a Jeremias (In Jeremiam prophetam expositio)",
   "passagem": "cap. 33, lição 5",
   "edicao": "Corpus Thomisticum",
   "capitulo": 33,
@@ -84,7 +84,7 @@
   "autor_id": "Santo Afonso Maria de Ligório",
   "datas": "1696–1787",
   "titulo_autor": "bispo, fundador dos redentoristas e doutor da Igreja",
-  "obra": "Nove discursos para os tempos de flagelos (Nove discorsi)",
+  "obra": "Nove discursos para tempos de flagelos (Nove discorsi)",
   "passagem": "Jr 33,3",
   "edicao": "Opera omnia italiane (IntraText)",
   "capitulo": 33,
@@ -188,9 +188,9 @@
   "autor_id": "Dionísio, o Cartuxo",
   "datas": "1402–1471",
   "titulo_autor": "monge cartuxo e exegeta",
-  "obra": "Comentário a Jeremias (Enarratio in Ieremiam)",
+  "obra": "Exposição sobre o profeta Jeremias (Enarratio in Ieremiam prophetam)",
   "passagem": "cap. 33, sobre o v. 8",
-  "edicao": "Opera omnia (OCR)",
+  "edicao": "Opera omnia",
   "capitulo": 33,
   "trecho": 1,
   "versiculos": [
@@ -206,7 +206,8 @@
   ],
   "resumo": "A purificação prometida é obra do sangue de Cristo, suficiente para todos.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "OCR"
  },
  {
   "id": "dionisio-33-13-rebanhos-contados-bom-pastor",
@@ -214,9 +215,9 @@
   "autor_id": "Dionísio, o Cartuxo",
   "datas": "1402–1471",
   "titulo_autor": "monge cartuxo e exegeta",
-  "obra": "Comentário a Jeremias (Enarratio in Ieremiam)",
+  "obra": "Exposição sobre o profeta Jeremias (Enarratio in Ieremiam prophetam)",
   "passagem": "cap. 33, sobre o v. 13",
-  "edicao": "Opera omnia (OCR)",
+  "edicao": "Opera omnia",
   "capitulo": 33,
   "trecho": 1,
   "versiculos": [
@@ -232,7 +233,8 @@
   ],
   "resumo": "As ovelhas contadas são as que o bom Pastor conhece uma a uma, pelo nome.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "OCR"
  },
  {
   "id": "dionisio-33-11-voz-de-alegria-no-nascimento",
@@ -240,9 +242,9 @@
   "autor_id": "Dionísio, o Cartuxo",
   "datas": "1402–1471",
   "titulo_autor": "monge cartuxo e exegeta",
-  "obra": "Comentário a Jeremias (Enarratio in Ieremiam)",
+  "obra": "Exposição sobre o profeta Jeremias (Enarratio in Ieremiam prophetam)",
   "passagem": "cap. 33, sobre o v. 11",
-  "edicao": "Opera omnia (OCR)",
+  "edicao": "Opera omnia",
   "capitulo": 33,
   "trecho": 1,
   "versiculos": [
@@ -258,7 +260,8 @@
   ],
   "resumo": "A voz de júbilo prometida começa a ouvir-se no Natal.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "OCR"
  },
  {
   "id": "hugo-33-6-cicatriz-memoria-do-pecado",
@@ -268,7 +271,7 @@
   "titulo_autor": "frade dominicano e cardeal",
   "obra": "Postila sobre Jeremias (Postilla super Ieremiam)",
   "passagem": "cap. 33, sobre o v. 6",
-  "edicao": "Opera omnia (OCR)",
+  "edicao": "Opera omnia",
   "capitulo": 33,
   "trecho": 1,
   "versiculos": [
@@ -284,7 +287,8 @@
   ],
   "resumo": "Deus cura, mas deixa a memória do pecado, como cicatriz.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "OCR"
  },
  {
   "id": "lapide-33-25-pacto-ceu-terra-promessa-firme",
@@ -294,7 +298,7 @@
   "titulo_autor": "exegeta jesuíta",
   "obra": "Comentário a Jeremias (Commentaria in Ieremiam prophetam)",
   "passagem": "cap. 33, sobre os vv. 25-26",
-  "edicao": "ed. Vivès (OCR)",
+  "edicao": "ed. Vivès",
   "capitulo": 33,
   "trecho": 2,
   "versiculos": [
@@ -304,12 +308,13 @@
   "lingua": "la",
   "original": "Sicut fieri non potest, ut non posuerim tum initio mundi, tum [...] cum Noe pactum de stabilitate coeli et terrae, vel ut illud revocem aut mutem: sic fieri non potest, ut omnino abjiciam filios Jacob et David,",
   "fonte_url": "https://archive.org/details/commentariainscr12lapi",
-  "traducao_pt": "Assim como é impossível que eu não tenha estabelecido, tanto no começo do mundo como [...] com Noé, um pacto sobre a estabilidade do céu e da terra, ou que eu o revogue ou mude, assim é impossível que eu rejeite de todo os filhos de Jacó e de Davi,",
+  "traducao_pt": "Assim como é impossível que eu não tenha estabelecido, tanto no começo do mundo como [...] com Noé, um pacto sobre a estabilidade do céu e da terra, ou que eu o revogue ou mude, assim é impossível que eu rejeite de todo os filhos de Jacó e de Davi.",
   "temas": [
    "fidelidade de Deus"
   ],
   "resumo": "A firmeza do dia e da noite garante que Deus não rejeita o seu povo.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "OCR"
  }
 ]

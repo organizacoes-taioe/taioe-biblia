@@ -7,7 +7,7 @@
   "titulo_autor": "bispo de Meaux",
   "obra": "Sermão da Quaresma dos Mínimos (Œuvres oratoires)",
   "passagem": "t. 3, p. 247 (Jr 34,5 pela Vulgata)",
-  "edicao": "ed. Lebarq, t. 3 (OCR)",
+  "edicao": "ed. Lebarq, t. 3",
   "capitulo": 34,
   "trecho": 1,
   "versiculos": [
@@ -23,15 +23,16 @@
   ],
   "resumo": "«Fui eu que disse»: a palavra de Deus basta para ser crida, mesmo sem ver.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "OCR"
  },
  {
   "id": "tomas-in-jer-34-5-morreras-em-paz-sem-espada",
-  "autor": "Santo Tomás de Aquino",
+  "autor": "São Tomás de Aquino",
   "autor_id": "Santo Tomás de Aquino",
   "datas": "c. 1225–1274",
   "titulo_autor": "frade dominicano e doutor da Igreja",
-  "obra": "Exposição sobre Jeremias (In Jeremiam prophetam expositio)",
+  "obra": "Comentário a Jeremias (In Jeremiam prophetam expositio)",
   "passagem": "cap. 34, lição 1",
   "edicao": "Corpus Thomisticum",
   "capitulo": 34,
@@ -57,9 +58,9 @@
   "autor_id": "Dionísio, o Cartuxo",
   "datas": "1402–1471",
   "titulo_autor": "monge cartuxo e exegeta",
-  "obra": "Comentário a Jeremias (Enarratio in Ieremiam)",
+  "obra": "Exposição sobre o profeta Jeremias (Enarratio in Ieremiam prophetam)",
   "passagem": "cap. 34, sobre o v. 17",
-  "edicao": "Opera omnia (OCR)",
+  "edicao": "Opera omnia",
   "capitulo": 34,
   "trecho": 2,
   "versiculos": [
@@ -69,14 +70,15 @@
   "lingua": "la",
   "original": "Jam dixit quod praedicaverunt libertatem: quomodo ergo nunc dicitur quod non praedicaverunt libertatem? Et respondendum, quod ideo nunc dicuntur eam non praedicasse, quia non praedicaverunt eam stabiliter,",
   "fonte_url": "https://archive.org/details/operaomniainunum09deni",
-  "traducao_pt": "Ele já disse que proclamaram a libertação: como, então, se diz agora que não a proclamaram? Deve-se responder que se diz agora que não a proclamaram porque não a proclamaram de modo estável,",
+  "traducao_pt": "Ele já disse que proclamaram a libertação: como, então, se diz agora que não a proclamaram? Deve-se responder que se diz agora que não a proclamaram porque não a proclamaram de modo estável.",
   "temas": [
    "perseverança",
    "libertação"
   ],
   "resumo": "Um bem começado e logo desfeito é, diante de Deus, como se não se tivesse feito.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "OCR"
  },
  {
   "id": "dionisio-34-3-morte-esperada-pesa-mais",
@@ -84,9 +86,9 @@
   "autor_id": "Dionísio, o Cartuxo",
   "datas": "1402–1471",
   "titulo_autor": "monge cartuxo e exegeta",
-  "obra": "Comentário a Jeremias (Enarratio in Ieremiam)",
+  "obra": "Exposição sobre o profeta Jeremias (Enarratio in Ieremiam prophetam)",
   "passagem": "cap. 34, sobre o v. 3",
-  "edicao": "Opera omnia (OCR)",
+  "edicao": "Opera omnia",
   "capitulo": 34,
   "trecho": 1,
   "versiculos": [
@@ -101,7 +103,8 @@
   ],
   "resumo": "Encarar o vencedor face a face é pena que dói antes do castigo.",
   "relevancia": 1,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "OCR"
  },
  {
   "id": "lapide-34-18-bezerro-rito-da-alianca",
@@ -111,7 +114,7 @@
   "titulo_autor": "exegeta jesuíta",
   "obra": "Comentário a Jeremias (Commentaria in Ieremiam prophetam)",
   "passagem": "cap. 34, sobre o v. 18",
-  "edicao": "ed. Vivès (OCR)",
+  "edicao": "ed. Vivès",
   "capitulo": 34,
   "trecho": 2,
   "versiculos": [
@@ -128,7 +131,8 @@
   ],
   "resumo": "Passar entre as metades era aceitar para si a sorte do animal se a aliança fosse quebrada.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "OCR"
  },
  {
   "id": "lapide-34-15-proximo-o-servo-hebreu",
@@ -138,7 +142,7 @@
   "titulo_autor": "exegeta jesuíta",
   "obra": "Comentário a Jeremias (Commentaria in Ieremiam prophetam)",
   "passagem": "cap. 34, sobre o v. 15",
-  "edicao": "ed. Vivès (OCR)",
+  "edicao": "ed. Vivès",
   "capitulo": 34,
   "trecho": 2,
   "versiculos": [
@@ -154,7 +158,8 @@
   ],
   "resumo": "A libertação proclamada visava os escravos hebreus, chamados aqui de próximos.",
   "relevancia": 1,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "OCR"
  },
  {
   "id": "maldonado-34-22-deus-ordena-o-que-permite",
@@ -164,7 +169,7 @@
   "titulo_autor": "exegeta jesuíta",
   "obra": "Comentário a Jeremias (Commentarii in Ieremiam)",
   "passagem": "cap. 34, sobre o v. 22",
-  "edicao": "Commentarii in prophetas IV (OCR)",
+  "edicao": "Commentarii in prophetas IV",
   "capitulo": 34,
   "trecho": 2,
   "versiculos": [
@@ -179,7 +184,8 @@
   ],
   "resumo": "«Vou dar ordens» ao exército: Deus governa até o mal que permite.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "OCR"
  },
  {
   "id": "hugo-34-17-fome-da-palavra-mistico",
@@ -189,7 +195,7 @@
   "titulo_autor": "frade dominicano e cardeal",
   "obra": "Postila sobre Jeremias (Postilla super Ieremiam)",
   "passagem": "cap. 34, sobre o v. 17",
-  "edicao": "Opera omnia (OCR)",
+  "edicao": "Opera omnia",
   "capitulo": 34,
   "trecho": 2,
   "versiculos": [
@@ -204,6 +210,7 @@
   ],
   "resumo": "A fome anunciada pode ser lida como fome da palavra de Deus.",
   "relevancia": 1,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "OCR"
  }
 ]
