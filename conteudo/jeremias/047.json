@@ -1,0 +1,23 @@
+{
+ "livro": "jeremias",
+ "cap": 47,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Contra os filisteus", "de": 1}
+ ],
+ "texto": [
+  {"s": "Contra os filisteus"},
+  {"v": 1, "t": "Palavra do Senhor dirigida ao profeta Jeremias a respeito dos filisteus, antes que o faraó atacasse Gaza."},
+  {"v": 2, "l": ["Assim diz o Senhor:", "Eis que as águas sobem do norte", "e se tornam uma torrente que transborda;", "inundam a terra e tudo o que ela contém,", "a cidade e os seus habitantes.", "Os homens gritam,", "e todos os habitantes da terra se lamentam,"], "np": 1},
+  {"v": 3, "l": ["ao estrondo dos cascos dos seus garanhões,", "ao barulho dos seus carros", "e ao estrépito das suas rodas;", "os pais não se voltam para os filhos,", "de tão fracas que estão as suas mãos,"], "np": 1},
+  {"v": 4, "l": ["por causa do dia que vem para devastar todos os filisteus,", "para exterminar todo aliado que ainda resta a Tiro e a Sidônia;", "pois o Senhor devasta os filisteus,", "o resto da ilha de Caftor."], "np": 1},
+  {"v": 5, "l": ["A calvície veio sobre Gaza,", "Ascalon está reduzida ao silêncio;", "resto do seu vale,", "até quando farás incisões em ti?"], "np": 1},
+  {"v": 6, "l": ["Ó espada do Senhor,", "até quando não descansarás?", "Volta para a tua bainha,", "para e fica quieta!"], "np": 1},
+  {"v": 7, "l": ["Como descansará,", "se o Senhor lhe deu ordens", "contra Ascalon e contra o litoral,", "e ali a convocou?"], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 4, "apos": "Caftor", "texto": "A ilha de Creta, de onde se dizia que os filisteus tinham vindo.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}
