@@ -1,0 +1,47 @@
+{
+ "livro": "ezequiel",
+ "cap": 17,
+ "estado": "em revisão",
+ "atualizado": "2026-12-29",
+ "trechos": [
+  {"id": "1", "titulo": "A parábola das águias e da videira", "de": 1},
+  {"id": "2", "titulo": "Explicação da parábola", "de": 11},
+  {"id": "3", "titulo": "O rebento plantado no monte alto", "de": 22}
+ ],
+ "texto": [
+  {"s": "A parábola das águias e da videira"},
+  {"v": 1, "t": "A palavra do Senhor me foi dirigida:"},
+  {"v": 2, "t": "Filho do homem, propõe um enigma e conta uma parábola à casa de Israel,"},
+  {"v": 3, "l": ["e dize:", "Assim diz o Senhor Deus:", "Uma grande águia,", "de grandes asas,", "de longas penas,", "cheia de plumagem colorida,", "veio ao Líbano", "e tomou a copa do cedro;"]},
+  {"v": 4, "l": ["arrancou o mais alto dos seus ramos", "e o levou para a terra de Canaã;", "colocou-o numa cidade de comerciantes."]},
+  {"v": 5, "l": ["Depois tomou uma semente da terra", "e a pôs num campo de semeadura,", "junto de águas abundantes;", "plantou-a como um salgueiro,"], "np": 1},
+  {"v": 6, "l": ["Ela brotou e tornou-se uma videira extensa,", "de pouca altura,", "com os ramos voltados para a águia", "e as raízes debaixo dela.", "Assim se fez videira,", "deu ramos", "e estendeu os seus sarmentos."]},
+  {"v": 7, "l": ["Mas havia outra grande águia,", "de grandes asas", "e de muita plumagem;", "e eis que aquela videira,", "como que lançando para ela as suas raízes,", "estendeu para ela os seus ramos,", "para que a regasse desde os canteiros", "onde estava plantada."], "np": 1},
+  {"v": 8, "l": ["Numa boa terra,", "junto de águas abundantes,", "estava plantada,", "para produzir ramos,", "dar fruto", "e tornar-se uma videira magnífica."]},
+  {"v": 9, "l": ["Dize: Assim diz o Senhor Deus:", "Prosperará ela?", "Não lhe arrancarão as raízes", "e não lhe colherão os frutos?", "Não secarão todos os brotos novos, e ela não murchará?", "Não será preciso braço forte nem povo numeroso", "para arrancá-la pela raiz."], "np": 1},
+  {"v": 10, "l": ["Eis que está plantada; prosperará ela?", "Quando o vento abrasador a tocar,", "não secará", "e não murchará nos canteiros onde brotou?"]},
+  {"s": "Explicação da parábola"},
+  {"v": 11, "t": "A palavra do Senhor me foi dirigida:"},
+  {"v": 12, "t": "Dize a essa casa rebelde: Não sabeis o que significam estas coisas? Dize: Eis que o rei da Babilônia veio a Jerusalém, tomou o rei e os seus chefes e os levou consigo para a Babilônia;"},
+  {"v": 13, "t": "tomou também um da descendência real, fez com ele uma aliança e o obrigou a um juramento; e levou os poderosos da terra,"},
+  {"v": 14, "t": "para que o reino ficasse humilhado e não se levantasse, mas guardasse a aliança e a cumprisse."},
+  {"v": 15, "t": "Mas este se revoltou contra ele e enviou mensageiros ao Egito, para que lhe dessem cavalos e muitas tropas. Prosperará? Escapará quem fez essas coisas? Quem rompeu a aliança escapará?"},
+  {"v": 16, "t": "Tão certo como eu vivo, oráculo do Senhor Deus, é no lugar do rei que o fez rei, cujo juramento desprezou e cuja aliança rompeu, é no meio da Babilônia que ele morrerá."},
+  {"v": 17, "t": "E o faraó, com o seu grande exército e a sua multidão numerosa, não o ajudará na guerra, quando se levantarem rampas e se construírem trincheiras para exterminar muita gente."},
+  {"v": 18, "t": "Pois desprezou o juramento, rompendo a aliança; eis que tinha dado a mão, e, depois de fazer tudo isso, não escapará."},
+  {"v": 19, "t": "Por isso assim diz o Senhor Deus: Tão certo como eu vivo, o meu juramento, que ele desprezou, e a minha aliança, que ele rompeu, eu os farei cair sobre a sua cabeça."},
+  {"v": 20, "t": "Estenderei sobre ele a minha rede, e ele será apanhado no meu laço; eu o levarei para a Babilônia e ali o julgarei pela infidelidade que cometeu contra mim."},
+  {"v": 21, "t": "Todos os seus fugitivos, em todas as suas tropas, cairão pela espada, e os que restarem serão espalhados a todos os ventos; e sabereis que eu, o Senhor, falei."},
+  {"s": "O rebento plantado no monte alto"},
+  {"v": 22, "l": ["Assim diz o Senhor Deus:", "Eu mesmo tomarei um ramo", "da copa do alto cedro e o plantarei;", "do mais alto dos seus ramos", "arrancarei um broto tenro", "e o plantarei sobre um monte alto e elevado."]},
+  {"v": 23, "l": ["Eu o plantarei no alto monte de Israel;", "ele produzirá ramos e dará fruto", "e se tornará um cedro magnífico;", "debaixo dele morarão todos os pássaros;", "tudo o que tem asas", "habitará à sombra dos seus ramos."]},
+  {"v": 24, "l": ["E todas as árvores do campo saberão", "que eu, o Senhor,", "abaixo a árvore alta", "e elevo a árvore baixa,", "faço secar a árvore verde", "e faço brotar a árvore seca.", "Eu, o Senhor, falei e o farei."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 4, "texto": "Aqui, terra de comerciantes, isto é, a Babilônia.", "origem": "revista do projeto antigo", "apos": "Canaã"},
+  {"id": "n02", "v": 12, "texto": "Joaquin, levado para o exílio por Nabucodonosor em 597 antes de Cristo.", "origem": "revista do projeto antigo", "apos": "rei"},
+  {"id": "n03", "v": 13, "texto": "Sedecias, que depois buscou no Egito, a outra águia da parábola, apoio contra a Babilônia.", "origem": "revista do projeto antigo", "apos": "real"},
+  {"id": "n04", "v": 22, "texto": "Promessa de um novo rei da linhagem de Davi. No 11º domingo do Tempo Comum (ano B), é lida na Missa com a parábola do grão de mostarda, à sombra do qual as aves fazem ninho.", "origem": "revista do projeto antigo", "apos": "elevado"}
+ ],
+ "comentarios": {}
+}

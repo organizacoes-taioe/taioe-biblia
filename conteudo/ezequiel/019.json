@@ -1,0 +1,32 @@
+{
+ "livro": "ezequiel",
+ "cap": 19,
+ "estado": "em revisão",
+ "atualizado": "2026-12-29",
+ "trechos": [
+  {"id": "1", "titulo": "Lamentação sobre os príncipes de Israel", "de": 1},
+  {"id": "2", "titulo": "A videira arrancada", "de": 10}
+ ],
+ "texto": [
+  {"s": "Lamentação sobre os príncipes de Israel"},
+  {"v": 1, "t": "E tu, entoa uma lamentação sobre os príncipes de Israel"},
+  {"v": 2, "l": ["e dize:", "Que leoa era a tua mãe", "entre os leões!", "Deitava-se no meio dos leõezinhos", "e criava os seus filhotes."]},
+  {"v": 3, "l": ["Criou um dos seus filhotes,", "que se tornou um leão;", "aprendeu a apanhar a presa", "e devorou homens."]},
+  {"v": 4, "l": ["As nações se reuniram contra ele,", "e ele foi apanhado na cova delas;", "e o levaram com argolas", "para a terra do Egito."]},
+  {"v": 5, "l": ["Quando ela viu que tinha esperado em vão", "e que a sua esperança estava perdida,", "tomou outro dos seus filhotes", "e fez dele um leão."], "np": 1},
+  {"v": 6, "l": ["Ele andava no meio dos leões,", "tornou-se um leão,", "aprendeu a apanhar a presa", "e devorou homens;"]},
+  {"v": 7, "l": ["conheceu as viúvas deles", "e devastou as suas cidades.", "A terra e tudo o que ela contém ficaram aterrados", "com o ruído do seu rugido."]},
+  {"v": 8, "l": ["As nações das províncias vizinhas", "se reuniram contra ele", "e estenderam sobre ele a sua rede;", "ele foi apanhado na cova delas."], "np": 1},
+  {"v": 9, "l": ["Puseram-no numa jaula, com argolas,", "e o levaram ao rei da Babilônia,", "que o meteu numa prisão,", "para que a sua voz não se ouvisse mais", "sobre os montes de Israel."]},
+  {"s": "A videira arrancada"},
+  {"v": 10, "l": ["A tua mãe era como uma videira", "plantada junto da água;", "era fecunda e frondosa", "por causa das águas abundantes;"]},
+  {"v": 11, "l": ["tinha ramos fortes,", "que serviam de cetro aos soberanos;", "a sua estatura se elevou", "até as nuvens,", "e era vista na sua altura,", "com a multidão dos seus ramos."]},
+  {"v": 12, "l": ["Mas foi arrancada com furor", "e lançada por terra;", "o vento abrasador secou o seu fruto;", "o seu ramo forte foi quebrado e secou,", "e o fogo o devorou."], "np": 1},
+  {"v": 13, "l": ["E agora está plantada no deserto,", "numa terra árida e sedenta."]},
+  {"v": 14, "l": ["Saiu fogo do seu ramo", "e devorou o seu fruto;", "e nela não ficou nenhum ramo forte,", "nenhum cetro para reinar.", "Esta é uma lamentação,", "e ficou como lamentação."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 2, "texto": "A leoa é o reino de Judá, mãe dos reis. O primeiro filhote é Joacaz, levado ao Egito; o segundo, provavelmente Joaquin, levado à Babilônia.", "origem": "revista do projeto antigo", "apos": "mãe"}
+ ],
+ "comentarios": {}
+}
