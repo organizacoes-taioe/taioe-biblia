@@ -30,3 +30,15 @@ Base cortada (Tomás, Lápide, Dionísio, Hugo, Afonso, Sales, Bossuet, Escrivá
 Versículos: 1-4, 8-9, 15-20, 24-25, 28-31.
 
 Autores novos: nenhum. Não varridos nesta leva: Boaventura, Antônio, Bernardino, Catarina, João de Ávila, Belarmino, Granada (só pistas «só cita» na base).
+
+## 2ª leva (sem In Jeremiam, Dionísio, Lápide e Hugo)
+- 11 · Santo Tomás de Aquino: Os projetos de paz são o empenho de Deus, que não esquece.
+- 11 · São Francisco de Sales: No céu veremos no coração de Cristo os pensamentos de paz que teve por nós.
+- 11 · São Francisco de Sales: Depois de falar do inferno, o santo anima: Deus pensa em paz.
+- 11 · Jacques-Bénigne Bossuet: A misericórdia só pensa em paz, e pede sacrifícios que dão vida.
+- 11,12,13,14 · Papa Francisco: A promessa de futuro tira-nos dos nossos fechamentos.
+- 11 · Papa Francisco: Os planos dos poderosos mudam; o de Deus não.
+- 11 · São João Paulo II: Os projetos de Deus pedem o nosso sim, como o de Maria.
+- 14 · São João Paulo II: O Espírito cumpre a promessa de reunir os dispersos.
+- Sem nada que cite e comente, no que foi varrido: 26,2-3; 26,13-14; 27,5-6; 27,12; 28,6; 28,13; 29,7 (Papas); 30,9; 30,11; 30,21-22. Varridos: caches de santos já baixados, base cortada, vatican.va por busca, Corpus Thomisticum (só Sl 9, 37, 39 e Mt 27). Não abertos: Boaventura, Antônio, Bernardino, Catarina, João de Ávila, Teresa, João da Cruz, Vianney, comentários a Paulo, Catecismo inteiro.
+- Sales e Bossuet: original por OCR; grafia «mesme» normalizada onde o OCR falhou; não conferido na imagem.

@@ -53,8 +53,8 @@
  },
  {
   "id": "teodoreto-jr26-3-talvez-mudanca-possivel",
-  "autor": "Teodoreto de Cirro",
-  "autor_id": "Teodoreto de Cirro",
+  "autor": "Teodoreto de Ciro",
+  "autor_id": "Teodoreto de Ciro",
   "datas": "c. 393–c. 458",
   "titulo_autor": "bispo de Cirro",
   "obra": "Interpretação de Jeremias (Interpretatio in Jeremiam)",
@@ -83,7 +83,7 @@
   "autor_id": "São João Crisóstomo",
   "datas": "c. 349–407",
   "titulo_autor": "arcebispo de Constantinopla e doutor da Igreja",
-  "obra": "Fragmentos sobre Jeremias (Fragmenta in Jeremiam, das catenas)",
+  "obra": "Fragmentos sobre Jeremias, das cadeias (Fragmenta in Jeremiam)",
   "passagem": "sobre Jr 26,2-3 (LXX 33)",
   "edicao": "PG 64",
   "capitulo": 26,
@@ -164,7 +164,7 @@
   "autor_id": "São João Crisóstomo",
   "datas": "c. 349–407",
   "titulo_autor": "arcebispo de Constantinopla e doutor da Igreja",
-  "obra": "Fragmentos sobre Jeremias (Fragmenta in Jeremiam, das catenas)",
+  "obra": "Fragmentos sobre Jeremias, das cadeias (Fragmenta in Jeremiam)",
   "passagem": "sobre Jr 26,11 (LXX 33)",
   "edicao": "PG 64",
   "capitulo": 26,
@@ -247,7 +247,7 @@
   "autor_id": "São João Crisóstomo",
   "datas": "c. 349–407",
   "titulo_autor": "arcebispo de Constantinopla e doutor da Igreja",
-  "obra": "Fragmentos sobre Jeremias (Fragmenta in Jeremiam, das catenas)",
+  "obra": "Fragmentos sobre Jeremias, das cadeias (Fragmenta in Jeremiam)",
   "passagem": "sobre Jr 26,13 (LXX 33)",
   "edicao": "PG 64",
   "capitulo": 26,
@@ -273,7 +273,7 @@
   "autor_id": "São João Crisóstomo",
   "datas": "c. 349–407",
   "titulo_autor": "arcebispo de Constantinopla e doutor da Igreja",
-  "obra": "Fragmentos sobre Jeremias (Fragmenta in Jeremiam, das catenas)",
+  "obra": "Fragmentos sobre Jeremias, das cadeias (Fragmenta in Jeremiam)",
   "passagem": "sobre Jr 26,19 (LXX 33)",
   "edicao": "PG 64",
   "capitulo": 26,
@@ -369,6 +369,139 @@
    "recompensa"
   ],
   "resumo": "Deus salva o profeta, mas premia o homem de quem se serviu para isso.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "ambrosio-penitencia-jr26-3-deus-nao-duvida",
+  "autor": "Santo Ambrósio",
+  "autor_id": "Santo Ambrósio",
+  "datas": "c. 340–397",
+  "titulo_autor": "bispo de Milão e doutor da Igreja",
+  "obra": "A penitência (De paenitentia)",
+  "passagem": "livro II, sobre Jr 26,2-3",
+  "edicao": "Patrologia Latina (texto do Corpus Corporum)",
+  "capitulo": 26,
+  "trecho": 1,
+  "versiculos": [
+   2,
+   3
+  ],
+  "lingua": "la",
+  "original": "Nam si putant dubitasse Petrum, numquid et Deus dubitavit? qui ait ad Jeremiam Prophetam: Sta in atrio domus Domini, et responsum dabis omni Judae, iis qui veniunt adorare in domo Domini, omnia verba quae constitui tibi respondere illis, noli auferre verbum: forsitan audient, et avertentur. Dicant ergo et Deum ignorasse quid esset futurum.",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.AmbMed.DePoe2",
+  "traducao_pt": "Pois, se julgam que Pedro duvidou, acaso também Deus duvidou, ele que diz ao profeta Jeremias: Põe-te no átrio da casa do Senhor, e responderás a todo Judá, aos que vêm adorar na casa do Senhor, todas as palavras que te mandei responder-lhes; não retires palavra alguma: talvez escutem e se convertam? Digam então que também Deus ignorava o que ia acontecer.",
+  "temas": [
+   "presciência",
+   "penitência"
+  ],
+  "resumo": "O «talvez» de Deus não é ignorância, como o «talvez» sobre o perdão não nega que haja perdão.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "gregorio-moralia-jr26-8-o-senhor-sofre-no-profeta",
+  "autor": "São Gregório Magno",
+  "autor_id": "São Gregório Magno",
+  "datas": "c. 540–604",
+  "titulo_autor": "papa e doutor da Igreja",
+  "obra": "Comentário moral a Jó (Moralia in Job)",
+  "passagem": "sobre Jó 38,34, citando Jr 26,2.7-8",
+  "edicao": "Patrologia Latina (texto do Corpus Corporum)",
+  "capitulo": 26,
+  "trecho": 1,
+  "versiculos": [
+   2,
+   8
+  ],
+  "lingua": "la",
+  "original": "Ecce in nebula Dominus vocem levavit, quia obscuras mentes superbientium directo propheta corripuit. Ecce aquarum impetus eum protinus operuit, quia ab insurgentibus populis, et causa suae correptionis instigatis, ipse in Jeremia cuncta pertulit, qui correptionis verba mandavit.",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.GreI.Morali2",
+  "traducao_pt": "Eis que o Senhor ergueu a voz numa nuvem, pois repreendeu por meio do profeta as mentes obscurecidas dos soberbos. Eis que o ímpeto das águas logo o cobriu, pois, pelos povos que se levantaram, instigados por causa da repreensão, sofreu tudo em Jeremias aquele mesmo que tinha mandado as palavras da repreensão.",
+  "temas": [
+   "pregação",
+   "perseguição"
+  ],
+  "resumo": "Quando o profeta é atacado por repreender, é o próprio Senhor que sofre nele.",
+  "relevancia": 3,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "ambrosiaster-romanos-jr26-8-dois-povos",
+  "autor": "Ambrosiaster",
+  "autor_id": "Ambrosiaster",
+  "datas": "séc. IV",
+  "titulo_autor": "autor anônimo do comentário às cartas de São Paulo",
+  "obra": "Comentário à Carta aos Romanos",
+  "passagem": "sobre Rm 3, citando Jr 26,8.16",
+  "edicao": "Patrologia Latina (texto do Corpus Corporum)",
+  "capitulo": 26,
+  "trecho": 1,
+  "versiculos": [
+   8,
+   16
+  ],
+  "lingua": "la",
+  "original": "Illos ergo omnes dicit, sed malos; et hos omnes, sed bonos. [...] Semper enim duo populi sunt in una plebe.",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.Ambros.CoInEpA",
+  "traducao_pt": "Chama, pois, «todos» àqueles, mas são os maus; e «todos» a estes, mas são os bons. [...] Porque num mesmo povo há sempre dois povos.",
+  "temas": [
+   "povo de Deus"
+  ],
+  "resumo": "O «todo o povo» que condena e o que defende mostram que num só povo há sempre dois.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "jeronimo-pelagianos-jr26-24-auxilio-de-aicam",
+  "autor": "São Jerônimo",
+  "autor_id": "São Jerônimo",
+  "datas": "c. 347–420",
+  "titulo_autor": "presbítero e doutor da Igreja",
+  "obra": "Diálogo contra os pelagianos (Dialogus adversus Pelagianos)",
+  "passagem": "livro II, sobre Jr 26,24",
+  "edicao": "Patrologia Latina (texto do Corpus Corporum)",
+  "capitulo": 26,
+  "trecho": 2,
+  "versiculos": [
+   24
+  ],
+  "lingua": "la",
+  "original": "Dedignamur per singula auxilium Dei, et ad illius nutum cuncta gerere negligimus, cum legamus sanctos viros, etiam hominum indiguisse praesidio? Periclitatur Jeremias et manifeste dicitur, quod auxilio ei fuerit manus Abicam filii Saphan, ne traderetur in potestatem vulgi, et obrueretur lapidibus.",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.HieStr.DiCoPe",
+  "traducao_pt": "Desdenhamos o auxílio de Deus em cada coisa e descuidamos de fazer tudo segundo o seu querer, quando lemos que homens santos precisaram até da proteção de homens? Jeremias está em perigo, e diz-se claramente que teve por auxílio a mão de Aicam, filho de Safã, para que não fosse entregue ao poder da multidão e apedrejado.",
+  "temas": [
+   "auxílio de Deus",
+   "humildade"
+  ],
+  "resumo": "Se o profeta precisou da mão de um homem, ninguém dispense o auxílio de Deus em cada coisa.",
+  "relevancia": 3,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "cassiano-conferencias-jr26-3-nao-teimar",
+  "autor": "São João Cassiano",
+  "autor_id": "São João Cassiano",
+  "datas": "c. 360–c. 435",
+  "titulo_autor": "monge e presbítero",
+  "obra": "Conferências (Collationes)",
+  "passagem": "conferência XVII, sobre Jr 26,2-3",
+  "edicao": "Patrologia Latina (texto do Corpus Corporum)",
+  "capitulo": 26,
+  "trecho": 1,
+  "versiculos": [
+   2,
+   3
+  ],
+  "lingua": "la",
+  "original": "Quibus testimoniis declaratur non oportere ut pertinaciter in nostris definitionibus haereamus, sed ratione eas ac judicio temperandas",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.JoaCas.Collat",
+  "traducao_pt": "Por esses testemunhos se declara que não devemos agarrar-nos com teimosia às nossas decisões, mas que elas devem ser temperadas pela razão e pelo discernimento.",
+  "temas": [
+   "humildade",
+   "discernimento"
+  ],
+  "resumo": "Se o próprio Deus diz que mudará a sentença caso o povo se converta, não devemos teimar nas nossas decisões.",
   "relevancia": 2,
   "direitos": "domínio público"
  }

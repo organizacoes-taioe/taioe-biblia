@@ -5,7 +5,7 @@
   "autor_id": "São João Crisóstomo",
   "datas": "c. 349–407",
   "titulo_autor": "arcebispo de Constantinopla e doutor da Igreja",
-  "obra": "Fragmentos sobre Jeremias (Fragmenta in Jeremiam, das catenas)",
+  "obra": "Fragmentos sobre Jeremias, das cadeias (Fragmenta in Jeremiam)",
   "passagem": "sobre Jr 27,2-3 (LXX 34)",
   "edicao": "PG 64",
   "capitulo": 27,
@@ -28,8 +28,8 @@
  },
  {
   "id": "teodoreto-jr27-5-basta-querer",
-  "autor": "Teodoreto de Cirro",
-  "autor_id": "Teodoreto de Cirro",
+  "autor": "Teodoreto de Ciro",
+  "autor_id": "Teodoreto de Ciro",
   "datas": "c. 393–c. 458",
   "titulo_autor": "bispo de Cirro",
   "obra": "Interpretação de Jeremias (Interpretatio in Jeremiam)",
@@ -84,7 +84,7 @@
   "autor_id": "São João Crisóstomo",
   "datas": "c. 349–407",
   "titulo_autor": "arcebispo de Constantinopla e doutor da Igreja",
-  "obra": "Fragmentos sobre Jeremias (Fragmenta in Jeremiam, das catenas)",
+  "obra": "Fragmentos sobre Jeremias, das cadeias (Fragmenta in Jeremiam)",
   "passagem": "sobre Jr 27,5-6 (LXX 34)",
   "edicao": "PG 64",
   "capitulo": 27,
@@ -111,7 +111,7 @@
   "autor_id": "São João Crisóstomo",
   "datas": "c. 349–407",
   "titulo_autor": "arcebispo de Constantinopla e doutor da Igreja",
-  "obra": "Fragmentos sobre Jeremias (Fragmenta in Jeremiam, das catenas)",
+  "obra": "Fragmentos sobre Jeremias, das cadeias (Fragmenta in Jeremiam)",
   "passagem": "sobre Jr 27,6 (LXX 34)",
   "edicao": "PG 64",
   "capitulo": 27,
@@ -132,8 +132,8 @@
  },
  {
   "id": "teodoreto-jr27-6-7-senhor-que-governa",
-  "autor": "Teodoreto de Cirro",
-  "autor_id": "Teodoreto de Cirro",
+  "autor": "Teodoreto de Ciro",
+  "autor_id": "Teodoreto de Ciro",
   "datas": "c. 393–c. 458",
   "titulo_autor": "bispo de Cirro",
   "obra": "Interpretação de Jeremias (Interpretatio in Jeremiam)",
@@ -254,7 +254,7 @@
   "lingua": "la",
   "original": "monetque ut deserviant regi Babylonis, et vivant, et civitas sponte subjecta, nequaquam tradatur incendio. Et in hoc clementia Domini, leviori poenae tradere, ne sustineant graviorem.",
   "fonte_url": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInJe",
-  "traducao_pt": "e os adverte a que sirvam o rei da Babilônia e vivam, e a que a cidade, submetida espontaneamente, não seja entregue ao fogo. E nisto está a clemência do Senhor: entregá-los a uma pena mais leve, para que não sofram outra mais pesada.",
+  "traducao_pt": "E os adverte a que sirvam o rei da Babilônia e vivam, e a que a cidade, submetida espontaneamente, não seja entregue ao fogo. E nisto está a clemência do Senhor: entregá-los a uma pena mais leve, para que não sofram outra mais pesada.",
   "temas": [
    "misericórdia",
    "provação"
@@ -280,7 +280,7 @@
   "lingua": "la",
   "original": "illud ostendit, verum Prophetam posse Domino precibus resistere, secundum quod et Moyses stetit in percussione contra Dominum, ut averteret iram furoris ejus. Samuel quoque idem fecit. Et Dominus ad Moysen: Dimitte me, ait, ut percutiam populum istum. Quando autem dicit, Dimitte me, ostendit se precibus sanctorum posse retineri.",
   "fonte_url": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInJe",
-  "traducao_pt": "mostra que o verdadeiro profeta pode resistir ao Senhor com as suas preces, como Moisés se pôs diante do Senhor no momento do castigo, para desviar o furor da sua ira. Samuel fez o mesmo. E o Senhor diz a Moisés: Deixa-me, para que eu fira este povo. Quando diz: Deixa-me, mostra que pode ser detido pelas preces dos santos.",
+  "traducao_pt": "Mostra que o verdadeiro profeta pode resistir ao Senhor com as suas preces, como Moisés se pôs diante do Senhor no momento do castigo, para desviar o furor da sua ira. Samuel fez o mesmo. E o Senhor diz a Moisés: Deixa-me, para que eu fira este povo. Quando diz: Deixa-me, mostra que pode ser detido pelas preces dos santos.",
   "temas": [
    "intercessão",
    "profeta"
@@ -295,7 +295,7 @@
   "autor_id": "São João Crisóstomo",
   "datas": "c. 349–407",
   "titulo_autor": "arcebispo de Constantinopla e doutor da Igreja",
-  "obra": "Fragmentos sobre Jeremias (Fragmenta in Jeremiam, das catenas)",
+  "obra": "Fragmentos sobre Jeremias, das cadeias (Fragmenta in Jeremiam)",
   "passagem": "sobre Jr 27,18 (LXX 34)",
   "edicao": "PG 64",
   "capitulo": 27,
@@ -317,8 +317,8 @@
  },
  {
   "id": "teodoreto-jr27-18-22-vasos-voltam",
-  "autor": "Teodoreto de Cirro",
-  "autor_id": "Teodoreto de Cirro",
+  "autor": "Teodoreto de Ciro",
+  "autor_id": "Teodoreto de Ciro",
   "datas": "c. 393–c. 458",
   "titulo_autor": "bispo de Cirro",
   "obra": "Interpretação de Jeremias (Interpretatio in Jeremiam)",
@@ -341,6 +341,136 @@
   ],
   "resumo": "A perda dos utensílios sagrados não é o fim: Deus os fará voltar à sua casa.",
   "relevancia": 1,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "ruperto-profetas-jr27-14-mentirosos-onde-estao",
+  "autor": "Ruperto de Deutz",
+  "autor_id": "Ruperto de Deutz",
+  "datas": "c. 1075–1129",
+  "titulo_autor": "abade beneditino",
+  "obra": "Comentário aos doze profetas menores",
+  "passagem": "sobre Zc 1,5, citando Jr 27,14-15",
+  "edicao": "Patrologia Latina (texto do Corpus Corporum)",
+  "capitulo": 27,
+  "trecho": 1,
+  "versiculos": [
+   14,
+   15
+  ],
+  "lingua": "la",
+  "original": "Illos namque prophetas mendaces insultabunda requirit veritas, de qualibus Hieremias: Nolite, inquit, audire verba prophetarum dicentium vobis: Non servietis regi Babylonis, quia mendacium ipsi loquuntur vobis, quia non misi eos, ait Dominus, et ipsi prophetant in nomine meo mendaciter.",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.RupTui.CoInDuP",
+  "traducao_pt": "De fato, a verdade interpela com ironia aqueles profetas mentirosos, sobre os quais diz Jeremias: Não escuteis as palavras dos profetas que vos dizem: Não servireis o rei da Babilônia; pois eles vos dizem mentiras, porque não os enviei, diz o Senhor, e eles profetizam em meu nome mentirosamente.",
+  "temas": [
+   "falsos profetas"
+  ],
+  "resumo": "Os profetas que prometem o que agrada passam, e a palavra de Deus fica.",
+  "relevancia": 1,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "afraates-demonstracao17-jr27-6-8-rei-dos-reis",
+  "autor": "Afraates, o Sábio Persa",
+  "autor_id": "Afraates, o Sábio Persa",
+  "datas": "c. 270–c. 345",
+  "titulo_autor": "asceta da Igreja siríaca",
+  "obra": "Demonstrações (Taḥwyāṯā)",
+  "passagem": "Demonstração 17, § 6, sobre Jr 27,6.8",
+  "edicao": "Patrologia Syriaca I (texto do Digital Syriac Corpus)",
+  "capitulo": 27,
+  "trecho": 1,
+  "versiculos": [
+   6,
+   8
+  ],
+  "lingua": "syr",
+  "original": "ܠܢܒܘܟܕܢܨܪ ܓܝܪ ܡܠܟܐ ܪܫܝܥܐ ܒܦܘܡ ܢܒܝܗ ܐܠܗܐ ܡܠܟ ܡ̈ܠܟܐ ܩܪܝܗܝ܂ ܐܡܪ ܓܝܪ ܐܪܡܝܐ܂ ܕܟܠ ܥܡܐ ܘܡܠܟܘܬܐ ܕܠܐ ܢܥܠ ܨܘܪܗ ܒܢܝܪܗ ܕܢܒܘܟܕܢܨܪ ܡܠܟ ܡ̈ܠܟܐ ܥܒܕܝ܂ ܒܟܦܢܐ ܘܒܚܪܒܐ ܘܒܡܘܬܢܐ ܐܦܩܘܕ ܥܠ ܥܡܐ ܗܘ܂ ܘܟܕ ܗܘ ܡܠܟܐ ܪܒܐ ܐܝܬܘܗܝ ܫܡ ܡܠܟܘܬܐ ܡܢ ܒܢ̈ܝ ܐܢܫܐ ܠܐ ܚܣܟ܂ ܘܟܕ ܐܠܗܐ ܗܘ ܪܒܐ ܫܡ ܐܠܗܘܬܐ ܡܢ ܒܢ̈ܝ ܒܣܪܐ ܠܐ ܚܣܟ܂",
+  "fonte_url": "https://syriaccorpus.org/17",
+  "traducao_pt": "Pois ao rei ímpio Nabucodonosor Deus chamou rei dos reis pela boca do seu profeta. Disse, com efeito, Jeremias: Todo povo e reino que não puser o pescoço sob o jugo de Nabucodonosor, rei dos reis, meu servo, com fome, espada e peste eu castigarei esse povo. E, sendo ele o grande Rei, não negou aos homens o nome da realeza; e, sendo Deus o Grande, não negou aos filhos da carne o nome da divindade.",
+  "temas": [
+   "generosidade de Deus"
+  ],
+  "resumo": "Deus é tão generoso que partilha até os seus nomes: chama rei dos reis um rei ímpio.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "afraates-demonstracao23-jr27-12-servi-e-vivei",
+  "autor": "Afraates, o Sábio Persa",
+  "autor_id": "Afraates, o Sábio Persa",
+  "datas": "c. 270–c. 345",
+  "titulo_autor": "asceta da Igreja siríaca",
+  "obra": "Demonstrações (Taḥwyāṯā)",
+  "passagem": "Demonstração 23, § 64, sobre Jr 27,12",
+  "edicao": "Patrologia Syriaca I (texto do Digital Syriac Corpus)",
+  "capitulo": 27,
+  "trecho": 1,
+  "versiculos": [
+   12
+  ],
+  "lingua": "syr",
+  "original": "ܘܟܕ ܕܓܠܘ ܒܡܘܡܬܐ ܘܡܪܕܘ܂ ܩܪܐ ܠܗܘܢ ܐܪܡܝܐ ܢܒܝܐ܂ ܕܐܘܢ ܓܒܪ̈ܐ ܕܝܗܘܕܐ ܘܥܡܘܪ̈ܝܗ ܕܐܘܪܫܠܡ܂ ܘܨܕܩܝܐ ܡܠܟܐ ܘܟܠܗ ܝܗܘܕܐ܂ ܦܠܘܚܘ ܠܡܠܟܐ ܕܒܒܠ ܘܚܝܘ܂ ܘܠܐ ܬܕܓܠܘܢ ܒܡܘܡ̈ܬܐ ܕܝܡܝܬܘܢ܂",
+  "fonte_url": "https://syriaccorpus.org/23",
+  "traducao_pt": "E quando faltaram ao juramento e se rebelaram, o profeta Jeremias lhes clamou: Ó homens de Judá e habitantes de Jerusalém, rei Sedecias e todo Judá, servi o rei da Babilônia e vivei, e não falteis aos juramentos que fizestes.",
+  "temas": [
+   "fidelidade à palavra dada",
+   "obediência"
+  ],
+  "resumo": "O «servi e vivereis» é também um chamado a não quebrar o juramento feito.",
+  "relevancia": 3,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "cirilo-thesaurus-jr27-18-palavra-nos-profetas",
+  "autor": "São Cirilo de Alexandria",
+  "autor_id": "São Cirilo de Alexandria",
+  "datas": "c. 376–444",
+  "titulo_autor": "patriarca de Alexandria e doutor da Igreja",
+  "obra": "Tesouro sobre a santa e consubstancial Trindade (Thesaurus)",
+  "passagem": "Thesaurus, sobre Jr 27,18",
+  "edicao": "PG 75",
+  "capitulo": 27,
+  "trecho": 1,
+  "versiculos": [
+   18
+  ],
+  "lingua": "grc",
+  "original": "Εἰ προφῆται εἰσὶ, καὶ ἔστι Λόγος Κυρίου ἐν αὐτοῖς, ἀπαντησάτωσάν μοι. Οὐ γὰρ ἦν ἐν τοῖς ψευδοπροφήταις ὁ τοῦ Θεοῦ Λόγος, τουτέστιν ὁ Υἱός.",
+  "fonte_url": "http://web.archive.org/web/2024/https://khazarzar.skeptik.net/pgm/PG_Migne/",
+  "traducao_pt": "Se são profetas e se a Palavra do Senhor está neles, que venham ao meu encontro. Pois a Palavra de Deus, isto é, o Filho, não estava nos falsos profetas.",
+  "temas": [
+   "o Verbo",
+   "profecia"
+  ],
+  "resumo": "A palavra que falta aos falsos profetas é o próprio Filho.",
+  "relevancia": 1,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "ruperto-vitoria-jr27-6-servo-sem-querer",
+  "autor": "Ruperto de Deutz",
+  "autor_id": "Ruperto de Deutz",
+  "datas": "c. 1075–1129",
+  "titulo_autor": "abade beneditino",
+  "obra": "A vitória da Palavra de Deus (De victoria Verbi Dei)",
+  "passagem": "sobre Jr 27,6",
+  "edicao": "Patrologia Latina (texto do Corpus Corporum)",
+  "capitulo": 27,
+  "trecho": 1,
+  "versiculos": [
+   6
+  ],
+  "lingua": "la",
+  "original": "Subaudiendum est eodem modo quo, et de diabolo, cujus ille typum gessit, meum, non quidem intentione, sed tamen cooperatione, servum quidem non voluntate, sed nihilominus effectu mihi servientem, meo proposito proficientem.",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.RupTui.DeViVeD",
+  "traducao_pt": "Deve-se entender «meu» do mesmo modo que se diz do diabo, de quem ele foi figura: não pela intenção, mas pela cooperação; servo não por vontade, mas que, no entanto, pelo efeito me serve e contribui para o meu desígnio.",
+  "temas": [
+   "providência",
+   "o mal e Deus"
+  ],
+  "resumo": "Nabucodonosor é «servo» não por querer servir, mas porque o que faz acaba servindo ao desígnio de Deus.",
+  "relevancia": 3,
   "direitos": "domínio público"
  }
 ]

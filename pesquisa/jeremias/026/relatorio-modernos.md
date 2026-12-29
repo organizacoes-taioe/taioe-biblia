@@ -24,3 +24,8 @@ Base cortada (Tomás, Lápide, Dionísio, Hugo, Afonso, Sales, Bossuet, Escrivá
 Versículos: 1, 4-7, 9-10, 17-19, 22 (Silo, anciãos, Miqueias, Ezequias: sem comentário moderno próprio nas fontes vistas).
 
 Autores novos: nenhum. Não varridos nesta leva: Boaventura, Antônio, Bernardino, Catarina, João de Ávila, Belarmino, Granada (só pistas «só cita» na base).
+
+## 2ª leva (sem In Jeremiam, Dionísio, Lápide e Hugo)
+- 15 · Santo Tomás de Aquino: O sangue inocente pode ser o de um justo; o de Cristo é mais.
+- Sem nada que cite e comente, no que foi varrido: 26,2-3; 26,13-14; 27,5-6; 27,12; 28,6; 28,13; 29,7 (Papas); 30,9; 30,11; 30,21-22. Varridos: caches de santos já baixados, base cortada, vatican.va por busca, Corpus Thomisticum (só Sl 9, 37, 39 e Mt 27). Não abertos: Boaventura, Antônio, Bernardino, Catarina, João de Ávila, Teresa, João da Cruz, Vianney, comentários a Paulo, Catecismo inteiro.
+- Sales e Bossuet: original por OCR; grafia «mesme» normalizada onde o OCR falhou; não conferido na imagem.

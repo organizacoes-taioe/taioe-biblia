@@ -26,3 +26,8 @@ Base cortada (Tomás, Lápide, Dionísio, Hugo, Afonso, Sales, Bossuet, Escrivá
 Versículos: 1, 5-7, 10, 12, 16, 18-20, 22.
 
 Autores novos: nenhum. Não varridos nesta leva: Boaventura, Antônio, Bernardino, Catarina, João de Ávila, Belarmino, Granada (só pistas «só cita» na base).
+
+## 2ª leva (sem In Jeremiam, Dionísio, Lápide e Hugo)
+- 17 · Santo Tomás de Aquino: Depois do perdão, Deus cura também a inclinação que ficou.
+- Sem nada que cite e comente, no que foi varrido: 26,2-3; 26,13-14; 27,5-6; 27,12; 28,6; 28,13; 29,7 (Papas); 30,9; 30,11; 30,21-22. Varridos: caches de santos já baixados, base cortada, vatican.va por busca, Corpus Thomisticum (só Sl 9, 37, 39 e Mt 27). Não abertos: Boaventura, Antônio, Bernardino, Catarina, João de Ávila, Teresa, João da Cruz, Vianney, comentários a Paulo, Catecismo inteiro.
+- Sales e Bossuet: original por OCR; grafia «mesme» normalizada onde o OCR falhou; não conferido na imagem.

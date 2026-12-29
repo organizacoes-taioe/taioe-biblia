@@ -47,3 +47,10 @@ Santo Ambrósio e Santo Agostinho quase não comentam fora do que entrou. Efrém
 
 ## Autores novos
 Nenhum (todos já em autores.json; conferir o nome «Teodoreto de Ciro»).
+
+## 2ª leva (sem comentários corridos)
+- 5,6,8,10 · Afraates, Dem. 19: casar e construir porque são setenta anos.
+- 21-23 · Pedro Coméstor (autor novo: † c. 1179, chanceler da Igreja de Paris, ocidental, cadastrar em autores.json): concilia o fogo com o apedrejamento em Daniel.
+- Acrescentados número de livro, conferência e carta nas passagens.
+- Buracos sem nada no cache: 29,13-14 (os «quaeretis me et non invenietis» são Jo 7); 29,7 em grego; 30,7.8.10.17.19.21.22 sem novidade fora dos corridos (30,10 nos latinos cai em Is 44). Sem busca na web (a do Corpus Corporum não respondeu a tempo).
+- A passagem da Carta 138 (Pedro de Blois) e o livro V, § 27 (Ratério) vêm do cabeçalho anterior no arquivo: conferir.
