@@ -6,7 +6,7 @@
   "datas": "c. 347–420",
   "titulo_autor": "presbítero e doutor da Igreja",
   "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)",
-  "passagem": "sobre Ez 33",
+  "passagem": "livro X, sobre Ez 33,2-7",
   "edicao": "PL 25",
   "capitulo": 33,
   "trecho": 1,
@@ -60,8 +60,8 @@
   "autor_id": "Teodoreto de Ciro",
   "datas": "c. 393–c. 458",
   "titulo_autor": "bispo de Ciro",
-  "obra": "Interpretação de Ezequiel (Interpretatio in Ezechielem)",
-  "passagem": "sobre Ez 33",
+  "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)",
+  "passagem": "sobre Ez 33,4-5",
   "edicao": "PG 81",
   "capitulo": 33,
   "trecho": 1,
@@ -115,8 +115,8 @@
   "datas": "354–430",
   "titulo_autor": "bispo de Hipona e doutor da Igreja",
   "obra": "Sermões (Sermones)",
-  "passagem": "Sermão 137 (sobre Ez 33,7-9)",
-  "edicao": "Patrologia Latina, col. 762",
+  "passagem": "sermão 137, cap. 12, 15, sobre Ez 33,7-9",
+  "edicao": "PL 38",
   "capitulo": 33,
   "trecho": 1,
   "versiculos": [
@@ -134,7 +134,8 @@
   ],
   "resumo": "O pastor que falou e chorou diante de Deus, mesmo sem ser ouvido, pode estar em paz.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Patrologia Latina, col. 762"
  },
  {
   "id": "gregorio-epist-venancio-33-7-nao-posso-calar",
@@ -142,9 +143,9 @@
   "autor_id": "São Gregório Magno",
   "datas": "c. 540–604",
   "titulo_autor": "papa e doutor da Igreja",
-  "obra": "Cartas (Registrum epistularum)",
-  "passagem": "Carta a Venâncio, ex-monge",
-  "edicao": "Patrologia Latina, col. 486A",
+  "obra": "Registro das cartas (Registrum epistolarum)",
+  "passagem": "livro I, carta 34, a Venâncio, que deixara a vida de monge",
+  "edicao": "PL 77",
   "capitulo": 33,
   "trecho": 1,
   "versiculos": [
@@ -160,7 +161,8 @@
   ],
   "resumo": "O cargo obriga Gregório a não calar diante do amigo que abandonou a vida monástica.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Patrologia Latina, col. 486A"
  },
  {
   "id": "jeronimo-in-isaiam-33-7-sentinelas-cegas",
@@ -222,7 +224,7 @@
   "datas": "c. 347–420",
   "titulo_autor": "presbítero e doutor da Igreja",
   "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)",
-  "passagem": "sobre Ez 33",
+  "passagem": "livro X, sobre Ez 33,8-9",
   "edicao": "PL 25",
   "capitulo": 33,
   "trecho": 1,
@@ -248,8 +250,8 @@
   "autor_id": "Teodoreto de Ciro",
   "datas": "c. 393–c. 458",
   "titulo_autor": "bispo de Ciro",
-  "obra": "Interpretação de Ezequiel (Interpretatio in Ezechielem)",
-  "passagem": "sobre Ez 33",
+  "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)",
+  "passagem": "sobre Ez 33,8-9",
   "edicao": "PG 81",
   "capitulo": 33,
   "trecho": 1,
@@ -302,8 +304,8 @@
   "autor_id": "Teodoreto de Ciro",
   "datas": "c. 393–c. 458",
   "titulo_autor": "bispo de Ciro",
-  "obra": "Interpretação de Ezequiel (Interpretatio in Ezechielem)",
-  "passagem": "sobre Ez 33",
+  "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)",
+  "passagem": "sobre Ez 33,10",
   "edicao": "PG 81",
   "capitulo": 33,
   "trecho": 2,
@@ -313,7 +315,7 @@
   "lingua": "grc",
   "original": "Ἐμοῦ, φησὶ, πάντα ὑπὲρ τῆς τοῦ Ἰσραὴλ σωτηρίας πραγματευομένου, καὶ ἀπαγορεῦσαι αὐτοὺς μὴ βουλομένου, ἀπαγορευτικοῖς αὐτοὶ κέχρηνται λόγοις, καὶ ἀδύνατον εἶναι νομίζουσι τὴν διὰ μετανοίας σωτηρίαν, βαρύτατον ἁμαρτημάτων περικεῖσθαι φορτίον λέγοντες,",
   "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf",
-  "traducao_pt": "Enquanto eu, diz ele, faço tudo pela salvação de Israel e não quero desistir deles, são eles que usam palavras de desistência e julgam impossível salvar-se pela penitência, dizendo que carregam um fardo pesadíssimo de pecados,",
+  "traducao_pt": "Enquanto eu, diz ele, faço tudo pela salvação de Israel e não quero desistir deles, são eles que usam palavras de desistência e julgam impossível salvar-se pela penitência, dizendo que carregam um fardo pesadíssimo de pecados.",
   "temas": [
    "desespero",
    "penitência"
@@ -380,8 +382,8 @@
   "datas": "354–430",
   "titulo_autor": "bispo de Hipona e doutor da Igreja",
   "obra": "Comentários aos Salmos (Enarrationes in Psalmos)",
-  "passagem": "Sobre o Salmo 144 (sobre Ez 33,11)",
-  "edicao": "Patrologia Latina, col. 1877",
+  "passagem": "sobre o Salmo 144",
+  "edicao": "PL 37",
   "capitulo": 33,
   "trecho": 2,
   "versiculos": [
@@ -397,7 +399,8 @@
   ],
   "resumo": "Contra o desespero Deus promete o perdão; contra a presunção, não promete o dia de amanhã.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Patrologia Latina, col. 1877"
  },
  {
   "id": "ambrosio-lapsu-33-11-tua-e-a-promessa",
@@ -405,9 +408,9 @@
   "autor_id": "Santo Ambrósio",
   "datas": "c. 340–397",
   "titulo_autor": "bispo e doutor da Igreja",
-  "obra": "Sobre a queda de uma virgem consagrada (De lapsu virginis consecratae)",
-  "passagem": "sobre Ez 33,11 (oração da penitente)",
-  "edicao": "Patrologia Latina",
+  "obra": "Sobre a queda de uma virgem consagrada, obra atribuída (De lapsu virginis consecratae)",
+  "passagem": "cap. 10, oração da penitente",
+  "edicao": "PL 16",
   "capitulo": 33,
   "trecho": 2,
   "versiculos": [
@@ -423,7 +426,8 @@
   ],
   "resumo": "Oração de penitente que se agarra à promessa de Deus.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Patrologia Latina"
  },
  {
   "id": "bento-regra-prologo-33-11-tempo-de-emenda",
@@ -483,8 +487,8 @@
   "datas": "c. 260–339",
   "titulo_autor": "bispo de Cesareia",
   "obra": "Comentários aos Salmos (Commentaria in Psalmos)",
-  "passagem": "sobre o Sl 29 (30), citando Ez 33,11",
-  "edicao": "PG 23, 260",
+  "passagem": "sobre o Salmo 29, citando Ez 33,11",
+  "edicao": "PG 23",
   "capitulo": 33,
   "trecho": 2,
   "versiculos": [
@@ -493,14 +497,15 @@
   "lingua": "grc",
   "original": "Διὸ ἐν ἑτέροις λέγεται· Ζῶ ἐγὼ, λέγει Κύριος· οὐ βούλομαι τὸν θάνατον τοῦ ἁμαρτωλοῦ ὡς τὴν μετάνοιαν αὐτοῦ. Οὕτω γοῦν καὶ ἐνταῦθα λέλεκται· Ζωὴ ἐν τῷ θελήματι αὐτοῦ· οὐ γὰρ ὀργὴ ἐν τῷ θελήματι αὐτοῦ. Παρὰ προαίρεσιν δὲ Θεοῦ καὶ παρὰ τὸ βούλημα αὐτοῦ τοῖς ἁμαρτάνουσι κατασκευάζεται θυμὸς καὶ ὀργή·",
   "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/",
-  "traducao_pt": "Por isso se diz em outro lugar: «Tão certo como eu vivo, diz o Senhor, não quero a morte do pecador, mas a sua penitência». Assim, pois, também aqui se disse: «A vida está na sua vontade»; pois a ira não está na sua vontade. É contra o desígnio de Deus e contra o seu querer que se preparam para os pecadores o furor e a ira;",
+  "traducao_pt": "Por isso se diz em outro lugar: «Tão certo como eu vivo, diz o Senhor, não quero a morte do pecador, mas a sua penitência». Assim, pois, também aqui se disse: «A vida está na sua vontade»; pois a ira não está na sua vontade. É contra o desígnio de Deus e contra o seu querer que se preparam para os pecadores o furor e a ira.",
   "temas": [
    "misericórdia",
    "ira de Deus"
   ],
   "resumo": "O que Deus quer é a vida; a ira vem contra o seu desejo.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "PG 23, 260"
  },
  {
   "id": "leao-magno-sermo-33-11-nao-adiar-a-penitencia",
@@ -509,8 +514,8 @@
   "datas": "c. 400–461",
   "titulo_autor": "papa e doutor da Igreja",
   "obra": "Sermões (Sermones)",
-  "passagem": "Sermão 50 (sobre Ez 33,11)",
-  "edicao": "Patrologia Latina, col. 306B",
+  "passagem": "sermão 50, 1",
+  "edicao": "PL 54",
   "capitulo": 33,
   "trecho": 2,
   "versiculos": [
@@ -526,7 +531,8 @@
   ],
   "resumo": "A demora do castigo é tempo para a conversão, não motivo de segurança.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Patrologia Latina, col. 306B"
  },
  {
   "id": "cipriano-patient-33-12-perseverar-ate-o-fim",
@@ -535,24 +541,25 @@
   "datas": "c. 200–258",
   "titulo_autor": "bispo e mártir",
   "obra": "O bem da paciência (De bono patientiae)",
-  "passagem": "De bono patientiae 13",
-  "edicao": "Patrologia Latina, col. 631A",
+  "passagem": "n. 13",
+  "edicao": "PL 4",
   "capitulo": 33,
   "trecho": 2,
   "versiculos": [
    12
   ],
   "lingua": "la",
-  "original": "Admonet ne quis impatiens in operatione deficiat, ne quis tentationibus aut avocatus aut victus in medio laudis et gloriae itinere desistat, et pereant praeterita, dum quae coeperant desinunt esse perfecta, sicut scriptum est: Justitia justi non liberabit eum in quacumque die exerraverit.",
+  "original": "idem apostolus [...] docet dicens: Ergo, dum tempus habemus operemur quod bonum est ad omnes, maxime vero ad domesticos fidei. Bonum autem facientes non deficiamus; tempore enim suo metemus. Admonet ne quis impatiens in operatione deficiat, ne quis tentationibus aut avocatus aut victus in medio laudis et gloriae itinere desistat, et pereant praeterita, dum quae coeperant desinunt esse perfecta, sicut scriptum est: Justitia justi non liberabit eum in quacumque die exerraverit.",
   "fonte_url": "https://mlat.uzh.ch/browser/cps_2.CypCar.DeBoPa",
-  "traducao_pt": "Ele adverte que ninguém, por impaciência, desfaleça nas boas obras; que ninguém, desviado ou vencido pelas tentações, pare no meio do caminho do louvor e da glória, e se perca o que já passou, quando deixa de se completar o que se tinha começado, como está escrito: «A justiça do justo não o livrará no dia em que ele se desviar».",
+  "traducao_pt": "O Apóstolo [...] ensina, dizendo: «Enquanto temos tempo, façamos o bem a todos, sobretudo aos da família da fé. Não desfaleçamos em fazer o bem, pois a seu tempo colheremos». Ele adverte que ninguém, por impaciência, desfaleça nas boas obras; que ninguém, desviado ou vencido pelas tentações, pare no meio do caminho do louvor e da glória, e se perca o que já passou, quando deixa de se completar o que se tinha começado, como está escrito: «A justiça do justo não o livrará no dia em que ele se desviar».",
   "temas": [
    "perseverança",
    "paciência"
   ],
   "resumo": "Sem paciência para perseverar, perde-se o bem já feito.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Patrologia Latina, col. 631A"
  },
  {
   "id": "fulgencio-remissao-33-13-misericordia-e-justica",
@@ -615,8 +622,8 @@
   "datas": "c. 806–882",
   "titulo_autor": "arcebispo de Reims",
   "obra": "Sobre a predestinação (De praedestinatione)",
-  "passagem": "sobre Ez 33,13",
-  "edicao": "Patrologia Latina, col. 247A",
+  "passagem": "cap. 25, sobre Ez 33,13",
+  "edicao": "PL 125",
   "capitulo": 33,
   "trecho": 2,
   "versiculos": [
@@ -632,7 +639,8 @@
   ],
   "resumo": "Deus não muda: é o homem que já não é aquele a quem a promessa foi feita.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Patrologia Latina, col. 247A"
  },
  {
   "id": "teodoreto-in-ezech-33-14-remedios-da-penitencia",
@@ -640,8 +648,8 @@
   "autor_id": "Teodoreto de Ciro",
   "datas": "c. 393–c. 458",
   "titulo_autor": "bispo de Ciro",
-  "obra": "Interpretação de Ezequiel (Interpretatio in Ezechielem)",
-  "passagem": "sobre Ez 33",
+  "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)",
+  "passagem": "sobre Ez 33,13-16",
   "edicao": "PG 81",
   "capitulo": 33,
   "trecho": 2,
@@ -669,8 +677,8 @@
   "autor_id": "Teodoreto de Ciro",
   "datas": "c. 393–c. 458",
   "titulo_autor": "bispo de Ciro",
-  "obra": "Interpretação de Ezequiel (Interpretatio in Ezechielem)",
-  "passagem": "sobre Ez 33",
+  "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)",
+  "passagem": "sobre Ez 33,17-20",
   "edicao": "PG 81",
   "capitulo": 33,
   "trecho": 2,
@@ -696,7 +704,7 @@
   "datas": "c. 347–420",
   "titulo_autor": "presbítero e doutor da Igreja",
   "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)",
-  "passagem": "sobre Ez 33",
+  "passagem": "livro X, sobre Ez 33,22",
   "edicao": "PL 25",
   "capitulo": 33,
   "trecho": 3,
@@ -720,8 +728,8 @@
   "autor_id": "Teodoreto de Ciro",
   "datas": "c. 393–c. 458",
   "titulo_autor": "bispo de Ciro",
-  "obra": "Interpretação de Ezequiel (Interpretatio in Ezechielem)",
-  "passagem": "sobre Ez 33",
+  "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)",
+  "passagem": "sobre Ez 33,24",
   "edicao": "PG 81",
   "capitulo": 33,
   "trecho": 3,
@@ -745,7 +753,7 @@
   "autor_id": "Teodoreto de Ciro",
   "datas": "c. 393–c. 458",
   "titulo_autor": "bispo de Ciro",
-  "obra": "Interpretação de Ezequiel (Interpretatio in Ezechielem)",
+  "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)",
   "passagem": "sobre Ez 33,27-29",
   "edicao": "PG 81",
   "capitulo": 33,
@@ -774,7 +782,7 @@
   "datas": "c. 347–420",
   "titulo_autor": "presbítero e doutor da Igreja",
   "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)",
-  "passagem": "sobre Ez 33,30-33",
+  "passagem": "livro X, sobre Ez 33,30-32",
   "edicao": "PL 25",
   "capitulo": 33,
   "trecho": 4,
@@ -801,7 +809,7 @@
   "autor_id": "Teodoreto de Ciro",
   "datas": "c. 393–c. 458",
   "titulo_autor": "bispo de Ciro",
-  "obra": "Interpretação de Ezequiel (Interpretatio in Ezechielem)",
+  "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)",
   "passagem": "sobre Ez 33,32",
   "edicao": "PG 81",
   "capitulo": 33,
@@ -828,7 +836,7 @@
   "datas": "c. 347–420",
   "titulo_autor": "presbítero e doutor da Igreja",
   "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)",
-  "passagem": "sobre Ez 33,33",
+  "passagem": "livro X, sobre Ez 33,33",
   "edicao": "PL 25",
   "capitulo": 33,
   "trecho": 4,

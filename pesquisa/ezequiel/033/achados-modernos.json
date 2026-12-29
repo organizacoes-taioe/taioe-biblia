@@ -7,7 +7,7 @@
   "titulo_autor": "bispo e Doutor da Igreja",
   "obra": "Tratado do amor de Deus (Traité de l’amour de Dieu)",
   "passagem": "livro II, cap. 8",
-  "edicao": "Œuvres de saint François de Sales, ed. de Annecy, t. IV (archive.org; OCR)",
+  "edicao": "Œuvres, ed. de Annecy, t. 4",
   "capitulo": 33,
   "trecho": 2,
   "versiculos": [
@@ -17,14 +17,15 @@
   "lingua": "fr",
   "original": "Et cette mesme Sapience poursuit en Ezechiel, disant: Que personne ne die, je suis emmi les péchés, et comment pourray-je revivre? ah non! car voyci que Dieîi dit: Je suis vivant, et aussi vray que je vis, je ne veux point la mort de l'impie, mais qu'il se convertisse de sa voye et qu'il vive. Or, vivre selon Dieu, c'est aymer; et qui n'ayme pas, il demeure en la mort.",
   "fonte_url": "https://archive.org/details/oeuvresdesaintfr04fran",
-  "traducao_pt": "E essa mesma Sabedoria continua em Ezequiel, dizendo: Que ninguém diga: Estou no meio dos pecados, e como poderei reviver? Ah, não! Pois eis que Deus diz: Eu vivo, e tão verdade como eu vivo, não quero a morte do ímpio, mas que ele se converta do seu caminho e viva. Ora, viver segundo Deus é amar; e quem não ama permanece na morte.",
+  "traducao_pt": "E essa mesma Sabedoria continua em Ezequiel, dizendo: «Que ninguém diga: Estou no meio dos pecados, e como poderei reviver?». Ah, não! Pois eis que Deus diz: «Eu vivo, e tão certo como eu vivo, não quero a morte do ímpio, mas que ele se converta do seu caminho e viva». Ora, viver segundo Deus é amar; e quem não ama permanece na morte.",
   "temas": [
    "Desespero",
    "Misericórdia"
   ],
   "resumo": "A pergunta dos que se julgam perdidos recebe o juramento de Deus: viver é voltar a amar.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Œuvres de saint François de Sales, ed. de Annecy, t. IV (archive.org; OCR)"
  },
  {
   "id": "newman-sermao-ez33-11-poucos-escolhidos-pai-amoroso",
@@ -32,8 +33,8 @@
   "autor_id": "São John Henry Newman",
   "datas": "1801–1890",
   "titulo_autor": "cardeal e Doutor da Igreja",
-  "obra": "Sermões paroquiais (Parochial and Plain Sermons), vol. 5, sermão 18",
-  "passagem": "sobre os muitos chamados e poucos escolhidos",
+  "obra": "Sermões paroquiais e simples (Parochial and Plain Sermons)",
+  "passagem": "vol. 5, sermão 18, sobre os muitos chamados e os poucos escolhidos",
   "edicao": "Parochial and Plain Sermons (newmanreader.org)",
   "capitulo": 33,
   "trecho": 2,
@@ -50,7 +51,8 @@
   ],
   "resumo": "Que poucos se salvem não torna Deus duro: a palavra chega a cada um para que viva.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Parochial and Plain Sermons (newmanreader.org)"
  },
  {
   "id": "escriva-cristo-que-passa-78-ez33-11-juiz-amoroso",
@@ -137,8 +139,8 @@
   "datas": "1402–1471",
   "titulo_autor": "monge cartuxo",
   "obra": "Comentário a Ezequiel (Enarratio in Ezechielem prophetam)",
-  "passagem": "art. 39, sobre Ez 33,13",
-  "edicao": "Opera omnia, t. 9, Montreuil, 1900 (OCR de archive.org, conferido pelo sentido)",
+  "passagem": "art. XXXIX, sobre Ez 33,13",
+  "edicao": "Opera omnia, t. 9, Montreuil, 1900",
   "capitulo": 33,
   "trecho": 2,
   "versiculos": [
@@ -163,8 +165,8 @@
   "datas": "1402–1471",
   "titulo_autor": "monge cartuxo",
   "obra": "Comentário a Ezequiel (Enarratio in Ezechielem prophetam)",
-  "passagem": "art. 39, sobre Ez 33,12",
-  "edicao": "Opera omnia, t. 9, Montreuil, 1900 (OCR de archive.org, conferido pelo sentido)",
+  "passagem": "art. XXXIX, sobre Ez 33,12",
+  "edicao": "Opera omnia, t. 9, Montreuil, 1900",
   "capitulo": 33,
   "trecho": 2,
   "versiculos": [
@@ -189,8 +191,8 @@
   "datas": "1542–1621",
   "titulo_autor": "bispo e Doutor da Igreja",
   "obra": "A elevação da mente a Deus (De ascensione mentis in Deum)",
-  "passagem": "sobre ter Deus por inimigo ou amigo, citando Ez 33,11",
-  "edicao": "edição antiga digitalizada no archive.org (OCR, com o s longo restituído)",
+  "passagem": "sobre ter a Deus por amigo ou por inimigo",
+  "edicao": "edição antiga, archive.org",
   "capitulo": 33,
   "trecho": 2,
   "versiculos": [
@@ -206,7 +208,8 @@
   ],
   "resumo": "Enquanto dura a vida, está em nossas mãos ter Deus por amigo, pois ele não cessa de chamar.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "edição antiga digitalizada no archive.org (OCR, com o s longo restituído)"
  },
  {
   "id": "afonso-selva-ez33-11-nao-desconfieis",
@@ -241,9 +244,9 @@
   "autor_id": "Jacques-Bénigne Bossuet",
   "datas": "1627–1704",
   "titulo_autor": "bispo de Meaux, pregador",
-  "obra": "Plano de sermão para a quarta semana da Quaresma (Œuvres oratoires, t. VI)",
-  "passagem": "p. 391, sobre Ez 33,2-9",
-  "edicao": "Œuvres oratoires, ed. Lebarq (archive.org; OCR, corrigido pelo sentido)",
+  "obra": "Sermões (Œuvres oratoires)",
+  "passagem": "plano de sermão para a quarta semana da Quaresma, sobre Ez 33,2-9",
+  "edicao": "Lebarq, t. 6, p. 391",
   "capitulo": 33,
   "trecho": 1,
   "versiculos": [
@@ -253,14 +256,15 @@
   "lingua": "fr",
   "original": "Malheur d'un évêque qui prêche; soit qu'il se taise, soit qu'il parle. S'il se tait, il se condamne : Speculatorem dedi te domui Israel [...] Tu as délivré ton âme; son sang est sur lui. Je redemanderai son sang de tes mains. Faible consolation pour une mère affligée : J'ai fait ce que j'ai pu.",
   "fonte_url": "https://archive.org/details/uvresoratoiresd06boss",
-  "traducao_pt": "Desgraça de um bispo que prega, quer se cale, quer fale. Se se cala, condena a si mesmo: «Eu te constituí sentinela para a casa de Israel» [...] Livraste a tua alma; o sangue dele está sobre ele. Pedirei contas do seu sangue às tuas mãos. Fraco consolo para uma mãe aflita: Fiz o que pude.",
+  "traducao_pt": "Desgraça de um bispo que prega, quer se cale, quer fale. Se se cala, condena a si mesmo: «Eu te constituí sentinela para a casa de Israel» [...]. «Livraste a tua alma; o sangue dele está sobre ele». «Pedirei contas do seu sangue às tuas mãos». Fraco consolo para uma mãe aflita: «Fiz o que pude».",
   "temas": [
    "Sentinela",
    "Pastor como mãe"
   ],
   "resumo": "Ter livrado a própria alma é pouco consolo para o pastor que, como mãe, vê o filho perder-se.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Œuvres oratoires, ed. Lebarq (archive.org; OCR, corrigido pelo sentido)"
  },
  {
   "id": "missal-romano-cinzas-ez33-11-nao-a-morte",
@@ -268,9 +272,9 @@
   "autor_id": "Liturgia da Igreja",
   "datas": "",
   "titulo_autor": "Missal Romano",
-  "obra": "Missal Romano (1962), bênção das cinzas",
-  "passagem": "Quarta-feira de Cinzas, oração da bênção, com Ez 33,11",
-  "edicao": "Missale Romanum (texto latino, Divinum Officium)",
+  "obra": "Missal Romano de 1962 (Missale Romanum)",
+  "passagem": "Quarta-feira de Cinzas, oração da bênção das cinzas",
+  "edicao": "Divinum Officium",
   "capitulo": 33,
   "trecho": 2,
   "versiculos": [
@@ -286,7 +290,8 @@
   ],
   "resumo": "A Igreja começa a Quaresma rezando com a palavra de Ezequiel: Deus não quer a morte, quer a conversão.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Missale Romanum (texto latino, Divinum Officium)"
  },
  {
   "id": "avila-audi-filia-ez33-11-matar-a-sua-morte",
@@ -295,24 +300,25 @@
   "datas": "1499–1569",
   "titulo_autor": "presbítero e Doutor da Igreja",
   "obra": "Avisos e regras cristãs sobre o salmo «Audi, filia»",
-  "passagem": "sobre Ez 33,11",
-  "edicao": "edição antiga digitalizada no archive.org (OCR)",
+  "passagem": "parte III, «Inclina o teu ouvido», sobre Ez 33,11",
+  "edicao": "archive.org",
   "capitulo": 33,
   "trecho": 2,
   "versiculos": [
    11
   ],
   "lingua": "es",
-  "original": "Así que el derecho y el primer mirar de los ojos airados de Dios no es contra el hombre que Él crió, mas contra el pecado que nosotros hecimos. Y si algunas veces mira al hombre para lo echar a perder, es porque el hombre no le dejó ejecutar su ira contra los pecados, que Dios quería destruir; mas quiso perseverar y dar vida a los que a Él mataban, y a Dios desagradaban. Y, por tanto, justo es que su muerte quede viva, y su vida siempre muera pues que no quiso abrir la puerta al que, por amor y con amor, quería y podía matar a su muerte y darle vida.",
+  "original": "Nuestra muerte es apartarnos de Dios, y por eso nuestro tornar a Él es vivir. A lo cual Dios nos convida, no poniendo sus ojos de ira sobre su hechura, que somos nosotros, mas principalmente contra los pecados que hacemos. Estos quiere Dios destruir, si nosotros no le impidiésemos, e impedímosle cuando amamos nuestros pecados, dando vida con nuestro amor, a los que, siendo amados, nos matan.",
   "fonte_url": "https://archive.org/details/avisosyreglascri00avil",
-  "traducao_pt": "Assim, o primeiro e verdadeiro olhar dos olhos irados de Deus não é contra o homem que ele criou, mas contra o pecado que nós cometemos. E, se algumas vezes olha para o homem a fim de destruí-lo, é porque o homem não o deixou executar a sua ira contra os pecados, que Deus queria destruir; quis, ao contrário, perseverar e dar vida aos que o matavam e desagradavam a Deus. E por isso é justo que a sua morte fique viva e a sua vida sempre morra, pois não quis abrir a porta àquele que, por amor e com amor, queria e podia matar a sua morte e dar-lhe vida.",
+  "traducao_pt": "A nossa morte é apartar-nos de Deus, e por isso o nosso voltar a ele é viver. A isso Deus nos convida, pondo os seus olhos de ira não sobre a sua criatura, que somos nós, mas principalmente sobre os pecados que cometemos. É a eles que Deus quer destruir, se nós não o impedirmos; e o impedimos quando amamos os nossos pecados, dando vida com o nosso amor àqueles que, sendo amados, nos matam.",
   "temas": [
    "Misericórdia",
    "Pecado"
   ],
   "resumo": "Deus quer destruir o pecado, não o pecador; perde-se quem se agarra ao que Deus quer matar.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "edição antiga digitalizada no archive.org (OCR)"
  },
  {
   "id": "catarina-dialogo-ez33-11-lagrimas-dos-servos",
@@ -320,25 +326,26 @@
   "autor_id": "Santa Catarina de Sena",
   "datas": "1347–1380",
   "titulo_autor": "virgem e Doutora da Igreja",
-  "obra": "O Diálogo (Il Dialogo della divina Provvidenza)",
-  "passagem": "sobre as orações dos servos pelo pecador, com Ez 33,11",
-  "edicao": "documentacatholicaomnia.eu (texto italiano)",
+  "obra": "O Diálogo (Il Dialogo della divina provvidenza)",
+  "passagem": "sobre a Providência para com os pecadores",
+  "edicao": "Documenta Catholica Omnia",
   "capitulo": 33,
   "trecho": 2,
   "versiculos": [
    11
   ],
   "lingua": "it",
-  "original": "Esso mi costregne con le lacrime umili e continue orazioni. Chi gli fa gridare? La mia Provvidenza che proveggo alla necessità di quello morto, perché detto è ch' Io non voglio la morte del peccatore ma che si converta e viva.",
+  "original": "Chi mi costrigne a farlo? Non egli, che non mi cerca né domanda l'aiutorio e Provvidenza mia se non in colpa di peccato, in delizie, ricchezze e stati del mondo. Ma l'amore mi costrigne, perché v'amai prima che voi fuste. [...] e l'orazioni dei servi miei [...]. Chi gli fa gridare? La mia Provvidenza che proveggo alla necessità di quello morto, perché detto è ch' Io non voglio la morte del peccatore ma che si converta e viva.",
   "fonte_url": "https://documentacatholicaomnia.eu/03d/1347-1380,_Catharina_Sienensis_Sancta,_Il_Dialogo,_IT.pdf",
-  "traducao_pt": "Ele me obriga com as lágrimas humildes e as orações contínuas. Quem os faz clamar? A minha Providência, que provê à necessidade daquele morto, porque está dito que não quero a morte do pecador, mas que se converta e viva.",
+  "traducao_pt": "Quem me obriga a fazê-lo? Não ele, que não me procura nem pede a minha ajuda e a minha Providência, senão em culpa de pecado, em delícias, riquezas e honras do mundo. É o amor que me obriga, porque vos amei antes que existísseis, [...] e as orações dos meus servos [...]. Quem os faz clamar? A minha Providência, que provê à necessidade daquele morto, porque está dito que não quero a morte do pecador, mas que se converta e viva.",
   "temas": [
    "Intercessão",
    "Providência"
   ],
   "resumo": "Porque não quer a morte do pecador, Deus mesmo move os seus servos a chorar e rezar por ele.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "documentacatholicaomnia.eu (texto italiano)"
  },
  {
   "id": "dionisio-enarratio-ez33-22-boca-aberta",
@@ -347,8 +354,8 @@
   "datas": "1402–1471",
   "titulo_autor": "monge cartuxo",
   "obra": "Comentário a Ezequiel (Enarratio in Ezechielem prophetam)",
-  "passagem": "art. 39, sobre Ez 33,22",
-  "edicao": "Opera omnia, t. 9, Montreuil, 1900 (OCR de archive.org)",
+  "passagem": "art. XXXIX, sobre Ez 33,22",
+  "edicao": "Opera omnia, t. 9, Montreuil, 1900",
   "capitulo": 33,
   "trecho": 3,
   "versiculos": [
@@ -373,8 +380,8 @@
   "datas": "1402–1471",
   "titulo_autor": "monge cartuxo",
   "obra": "Comentário a Ezequiel (Enarratio in Ezechielem prophetam)",
-  "passagem": "art. 39, sobre Ez 33,30-31",
-  "edicao": "Opera omnia, t. 9, Montreuil, 1900 (OCR de archive.org)",
+  "passagem": "art. XXXIX, sobre Ez 33,30-31",
+  "edicao": "Opera omnia, t. 9, Montreuil, 1900",
   "capitulo": 33,
   "trecho": 4,
   "versiculos": [
@@ -408,9 +415,9 @@
    24
   ],
   "lingua": "la",
-  "original": "Ez. XXXIII, 24: unus erat Abraham, et haereditate possedit terram. Respondeo. Dicendum est, quod possedit, id est, possidendi primus promissionem accepit, non tamen actu possedit [...]",
+  "original": "Ez. XXXIII, 24: unus erat Abraham, et haereditate possedit terram. Respondeo. Dicendum est, quod possedit, id est, possidendi primus promissionem accepit, non tamen actu possedit",
   "fonte_url": "https://www.corpusthomisticum.org/che11.html",
-  "traducao_pt": "Ezequiel 33,24: «Abraão era um só, e possuiu a terra em herança». Respondo. Deve-se dizer que a possuiu, isto é, recebeu por primeiro a promessa de a possuir; mas não a possuiu de fato [...]",
+  "traducao_pt": "Ezequiel 33,24: «Abraão era um só, e possuiu a terra em herança». Respondo: ele a possuiu, isto é, recebeu por primeiro a promessa de a possuir; mas não a possuiu de fato.",
   "temas": [
    "Abraão",
    "Promessa"

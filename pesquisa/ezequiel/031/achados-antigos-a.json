@@ -6,7 +6,7 @@
   "datas": "c. 347–420",
   "titulo_autor": "presbítero e doutor da Igreja",
   "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)",
-  "passagem": "sobre Ez 31",
+  "passagem": "livro X, sobre Ez 31,2-3",
   "edicao": "PL 25",
   "capitulo": 31,
   "trecho": 1,
@@ -32,9 +32,9 @@
   "autor_id": "Teodoreto de Ciro",
   "datas": "c. 393–c. 458",
   "titulo_autor": "bispo de Ciro",
-  "obra": "Interpretação de Ezequiel (Interpretatio in Ezechielem)",
-  "passagem": "sobre Ez 31",
-  "edicao": "PG 81, 1117–1129",
+  "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)",
+  "passagem": "sobre Ez 31,4-5",
+  "edicao": "PG 81",
   "capitulo": 31,
   "trecho": 1,
   "versiculos": [
@@ -44,7 +44,7 @@
   "lingua": "grc",
   "original": "Τοῦτο, φησὶν, αἴτιον αὐτῷ καὶ τῆς ἀλαζονείας, καὶ τῆς ὑπερηφανίας ἐγένετο· παρὰ γὰρ μυρίων ἐθνῶν τὴν ἀρδείαν δεχόμενος, σὺν ταῖς παραφυάσιν ηὐξήθη.",
   "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf",
-  "traducao_pt": "Isto, diz ele, foi para o rei a causa também da arrogância e da soberba: pois, recebendo a irrigação de milhares de povos, cresceu junto com os seus ramos.",
+  "traducao_pt": "Isto, diz ele, foi para o rei a causa também da arrogância e da soberba: pois, recebendo a irrigação de inúmeros povos, cresceu junto com os seus ramos.",
   "temas": [
    "soberba",
    "dons de Deus"
@@ -60,8 +60,8 @@
   "datas": "c. 540–604",
   "titulo_autor": "papa e doutor da Igreja",
   "obra": "Moralia sobre Jó (Moralia in Iob)",
-  "passagem": "sobre Jó 40 (Moralia XXXII), aplicado a Ez 31,8-9",
-  "edicao": "Patrologia Latina, col. 664D",
+  "passagem": "livro XXXII, cap. 23, sobre Ez 31,8-9",
+  "edicao": "PL 76",
   "capitulo": 31,
   "trecho": 1,
   "versiculos": [
@@ -78,7 +78,8 @@
   ],
   "resumo": "O cedro figura o primeiro dos anjos, adornado pela multidão que lhe estava sujeita.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Patrologia Latina, col. 664D"
  },
  {
   "id": "isidoro-sent-31-8-primado-do-anjo-caido",
@@ -112,7 +113,7 @@
   "datas": "c. 347–420",
   "titulo_autor": "presbítero e doutor da Igreja",
   "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)",
-  "passagem": "sobre Ez 31",
+  "passagem": "livro X, sobre Ez 31,8",
   "edicao": "PL 25",
   "capitulo": 31,
   "trecho": 1,
@@ -138,8 +139,8 @@
   "datas": "c. 1075–1129",
   "titulo_autor": "abade de Deutz",
   "obra": "Sobre a vitória do Verbo de Deus (De victoria Verbi Dei)",
-  "passagem": "livro I (sobre Ez 31,9)",
-  "edicao": "Patrologia Latina, col. 19",
+  "passagem": "livro I, sobre Ez 31,9",
+  "edicao": "MGH",
   "capitulo": 31,
   "trecho": 1,
   "versiculos": [
@@ -155,7 +156,8 @@
   ],
   "resumo": "Só os anjos que buscavam a própria glória se deixaram arrastar pelo primeiro soberbo.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Patrologia Latina, col. 19"
  },
  {
   "id": "gerhoho-salmos-31-10-saul-e-o-coracao-exaltado",
@@ -163,9 +165,9 @@
   "autor_id": "Gerhoh de Reichersberg",
   "datas": "1093–1169",
   "titulo_autor": "preboste de Reichersberg",
-  "obra": "Comentário aos Salmos e cânticos (Commentarius aureus in Psalmos)",
-  "passagem": "sobre o cântico de Ana (aplicando Ez 31,10 a Saul)",
-  "edicao": "Patrologia Latina, col. 153D",
+  "obra": "Comentário áureo aos Salmos e cânticos (Commentarius aureus in Psalmos)",
+  "passagem": "sobre o Salmo 66, aplicando Ez 31,10 a Saul",
+  "edicao": "PL 194",
   "capitulo": 31,
   "trecho": 2,
   "versiculos": [
@@ -182,7 +184,8 @@
   ],
   "resumo": "Saul é exemplo do coração exaltado que Deus abandona ao mais forte.",
   "relevancia": 1,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Patrologia Latina, col. 153D"
  },
  {
   "id": "jeronimo-in-ezech-31-10-quanto-mais-alto",
@@ -191,7 +194,7 @@
   "datas": "c. 347–420",
   "titulo_autor": "presbítero e doutor da Igreja",
   "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)",
-  "passagem": "sobre Ez 31",
+  "passagem": "livro X, sobre Ez 31,10",
   "edicao": "PL 25",
   "capitulo": 31,
   "trecho": 2,
@@ -199,9 +202,9 @@
    10
   ],
   "lingua": "la",
-  "original": "Diciturque ad regem Aegypti: Cui similis factus es in magnitudine, sive in altitudine tua? Quod et ipse se exaltaverit, et subjaceat illi sententiae: Omnis qui se exaltat, humiliabitur: sed tamen non sit ejus altitudini similis, qui quasi cedrus, sive cyparissus in Libano fuerit, pulcher ramis et frondibus nemorosus; excelsusque altitudine et ad nubes usque erexerit caput, ad quas secundum Davidveritas Dei pervenit, et quibus mandatur ne pluant super Israel imbrem. Pulchritudo quoque illius praedicatur, quae in turpitudine prava voluntate mutata est; ita ut dicatur de eo: Confringet Dominus cedros Libani: et excelsus ipse in altissimo montium Libano constitutus, quanto sublimior fuerat, tanto fortius caderet.",
+  "original": "Pulchritudo quoque illius praedicatur, quae in turpitudine prava voluntate mutata est; ita ut dicatur de eo: Confringet Dominus cedros Libani: et excelsus ipse in altissimo montium Libano constitutus, quanto sublimior fuerat, tanto fortius caderet.",
   "fonte_url": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz",
-  "traducao_pt": "E diz-se ao rei do Egito: «A quem és semelhante na tua grandeza, ou na tua altura?», porque também ele se exaltou e caiu sob aquela sentença: «Todo o que se exalta será humilhado». Que ele não seja, porém, semelhante em altura àquele que foi como um cedro no Líbano, de belos ramos e folhagem espessa, de grande altura, e que ergueu a cabeça até as nuvens, até onde, segundo Davi, chega a verdade de Deus, e às quais se manda que não façam chover sobre Israel. Louva-se também a sua beleza, que pela má vontade se mudou em fealdade, de modo que dele se pode dizer: «O Senhor quebrará os cedros do Líbano». E ele, elevado no monte mais alto do Líbano, quanto mais sublime tinha sido, com tanta mais força cairia.",
+  "traducao_pt": "Louva-se também a beleza dele, que pela má vontade se mudou em fealdade, de modo que dele se pode dizer: «O Senhor quebrará os cedros do Líbano». E ele, elevado, posto no Líbano, o mais alto dos montes, quanto mais sublime tinha sido, com tanto mais força cairia.",
   "temas": [
    "soberba",
    "humildade"
@@ -216,9 +219,9 @@
   "autor_id": "Teodoreto de Ciro",
   "datas": "c. 393–c. 458",
   "titulo_autor": "bispo de Ciro",
-  "obra": "Interpretação de Ezequiel (Interpretatio in Ezechielem)",
-  "passagem": "sobre Ez 31",
-  "edicao": "PG 81, 1117–1129",
+  "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)",
+  "passagem": "sobre Ez 31,14",
+  "edicao": "PG 81",
   "capitulo": 31,
   "trecho": 2,
   "versiculos": [
@@ -242,8 +245,8 @@
   "autor_id": "Teodoreto de Ciro",
   "datas": "c. 393–c. 458",
   "titulo_autor": "bispo de Ciro",
-  "obra": "Interpretação de Ezequiel (Interpretatio in Ezechielem)",
-  "passagem": "sobre Ez 31",
+  "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)",
+  "passagem": "sobre Ez 31,18",
   "edicao": "PG 81",
   "capitulo": 31,
   "trecho": 2,
@@ -253,7 +256,7 @@
   "lingua": "grc",
   "original": "Τὸ δὲ ἀπεριτμήτων, οὐ περὶ τοῦ σώματος, ἀλλὰ περὶ τῆς καρδίας λέγει· οἶδε γὰρ οὐ μόνον ἡ Καινὴ, ἀλλὰ καὶ ἡ Παλαιὰ Γραφὴ, περιτομὴν καρδίας·",
   "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf",
-  "traducao_pt": "A palavra «incircuncisos» não se refere ao corpo, mas ao coração; pois não só a Nova, mas também a Antiga Escritura conhece a circuncisão do coração;",
+  "traducao_pt": "A palavra «incircuncisos» não se refere ao corpo, mas ao coração; pois não só a Nova, mas também a Antiga Escritura conhece a circuncisão do coração.",
   "temas": [
    "circuncisão do coração"
   ],

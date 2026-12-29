@@ -31,9 +31,9 @@
   "autor_id": "Jacques-Bénigne Bossuet",
   "datas": "1627–1704",
   "titulo_autor": "bispo de Meaux, pregador",
-  "obra": "Sermão da Quaresma dos Mínimos (Œuvres oratoires, t. III)",
-  "passagem": "p. 311, sobre Ez 31,10-12",
-  "edicao": "Œuvres oratoires, ed. Lebarq (archive.org; OCR, corrigido pelo sentido)",
+  "obra": "Sermões (Œuvres oratoires)",
+  "passagem": "Quaresma dos Mínimos, sobre Ez 31,10-12",
+  "edicao": "Lebarq, t. 3, p. 311",
   "capitulo": 31,
   "trecho": 2,
   "versiculos": [
@@ -50,7 +50,8 @@
   ],
   "resumo": "Os que viviam à sombra do poderoso fogem na hora da queda; e, se ele não cair em vida, caem os seus projetos.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Œuvres oratoires, ed. Lebarq (archive.org; OCR, corrigido pelo sentido)"
  },
  {
   "id": "lapide-ez31-14-exemplo-para-os-principes",
@@ -58,9 +59,9 @@
   "autor_id": "Cornélio a Lápide",
   "datas": "1567–1637",
   "titulo_autor": "jesuíta, exegeta",
-  "obra": "Comentários a Ezequiel (Commentaria in Ezechielem prophetam)",
-  "passagem": "cap. 31, sobre o versículo 14",
-  "edicao": "Paris, Vivès, t. XII, 1866 (OCR de archive.org)",
+  "obra": "Comentário ao profeta Ezequiel (Commentaria in Ezechielem prophetam)",
+  "passagem": "sobre Ez 31,14",
+  "edicao": "Paris, Vivès, t. XII, 1866",
   "capitulo": 31,
   "trecho": 2,
   "versiculos": [
@@ -85,8 +86,8 @@
   "datas": "1402–1471",
   "titulo_autor": "monge cartuxo",
   "obra": "Comentário a Ezequiel (Enarratio in Ezechielem prophetam)",
-  "passagem": "art. 37, sobre Ez 31,8-9",
-  "edicao": "Opera omnia, t. 9, Montreuil, 1900 (OCR de archive.org)",
+  "passagem": "art. XXXVII, sobre Ez 31,8-9",
+  "edicao": "Opera omnia, t. 9, Montreuil, 1900",
   "capitulo": 31,
   "trecho": 1,
   "versiculos": [
@@ -110,9 +111,9 @@
   "autor_id": "João Maldonado",
   "datas": "1533–1583",
   "titulo_autor": "jesuíta, exegeta",
-  "obra": "Comentários a Ezequiel (Commentarii in Ezechielem)",
-  "passagem": "cap. 31, sobre o versículo 16",
-  "edicao": "Commentarii in prophetas IV (edição antiga; OCR de archive.org)",
+  "obra": "Comentário a Ezequiel (Commentarii in Ezechielem)",
+  "passagem": "sobre Ez 31,16",
+  "edicao": "edição antiga, archive.org",
   "capitulo": 31,
   "trecho": 2,
   "versiculos": [

@@ -187,9 +187,9 @@
   "autor_id": "Santo Afonso Maria de Ligório",
   "datas": "1696–1787",
   "titulo_autor": "bispo e Doutor da Igreja",
-  "obra": "Selva de matérias para pregar e instruir, instruções aos confessores (Selva di materie predicabili)",
-  "passagem": "sobre o excesso de rigor, citando Ez 34,4-5",
-  "edicao": "Selva di materie predicabili, ed istruttive (edição antiga digitalizada no archive.org; OCR, com o s longo restituído)",
+  "obra": "Selva de matérias pregáveis (Selva di materie predicabili)",
+  "passagem": "instruções aos confessores, sobre o excesso de rigor",
+  "edicao": "edição antiga, archive.org",
   "capitulo": 34,
   "trecho": 1,
   "versiculos": [
@@ -206,7 +206,8 @@
   ],
   "resumo": "A dureza que o profeta condena dispersa as ovelhas: o rigor excessivo leva ao desespero.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Selva di materie predicabili, ed istruttive (edição antiga digitalizada no archive.org; OCR, com o s longo restituído)"
  },
  {
   "id": "afonso-selva-ez34-10-bispo-vive-para-as-ovelhas",
@@ -241,8 +242,8 @@
   "autor_id": "São John Henry Newman",
   "datas": "1801–1890",
   "titulo_autor": "cardeal e Doutor da Igreja",
-  "obra": "Sermões paroquiais (Parochial and Plain Sermons), vol. 8, sermão 16",
-  "passagem": "sobre a imagem do pastor e Ez 34,11-12",
+  "obra": "Sermões paroquiais e simples (Parochial and Plain Sermons)",
+  "passagem": "vol. 8, sermão 16, sobre a imagem do pastor",
   "edicao": "Parochial and Plain Sermons (newmanreader.org)",
   "capitulo": 34,
   "trecho": 2,
@@ -251,7 +252,7 @@
    12
   ],
   "lingua": "en",
-  "original": "Yet He delights in the image contained in the text, as conveying to us, in such degree as we can receive it, some notion of the degradation, hardship, and pain, which He underwent for our sake. [...] He promises by the mouth of Ezekiel, \"Behold, I, even I, will both search My sheep, and seek them out. As a shepherd seeketh out his flock in the day that he is among his sheep that are scattered; so {234} will I seek out My sheep, and will deliver them out of all places where they have been scattered in the cloudy and dark day.\"",
+  "original": "Yet He delights in the image contained in the text, as conveying to us, in such degree as we can receive it, some notion of the degradation, hardship, and pain, which He underwent for our sake. [...] He promises by the mouth of Ezekiel, \"Behold, I, even I, will both search My sheep, and seek them out. As a shepherd seeketh out his flock in the day that he is among his sheep that are scattered; so will I seek out My sheep, and will deliver them out of all places where they have been scattered in the cloudy and dark day.\"",
   "fonte_url": "https://www.newmanreader.org/works/parochial/volume8/sermon16.html",
   "traducao_pt": "No entanto, ele se compraz na imagem contida no texto, porque nos transmite, na medida em que podemos recebê-la, alguma noção do rebaixamento, da dureza e da dor que sofreu por nossa causa. [...] Ele promete pela boca de Ezequiel: «Eis que eu, eu mesmo, buscarei as minhas ovelhas e irei à procura delas. Como um pastor procura o seu rebanho no dia em que está no meio das suas ovelhas dispersas, assim procurarei as minhas ovelhas e as livrarei de todos os lugares por onde foram espalhadas no dia de nuvens e de escuridão».",
   "temas": [
@@ -260,7 +261,8 @@
   ],
   "resumo": "Deus que promete procurar o rebanho no dia escuro escolhe a figura do pastor para dizer o que sofreria por nós.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Parochial and Plain Sermons (newmanreader.org)"
  },
  {
   "id": "escriva-cristo-que-passa-81-ez34-pastores-indignos",
@@ -320,9 +322,9 @@
   "autor_id": "Santo Antônio de Pádua",
   "datas": "c. 1195–1231",
   "titulo_autor": "presbítero e Doutor da Igreja",
-  "obra": "Sermões dominicais, 2º domingo depois da Páscoa (Sermones)",
-  "passagem": "sobre «Eu sou o bom pastor», com Ez 34,23",
-  "edicao": "documentacatholicaomnia.eu (texto latino em PDF)",
+  "obra": "Sermões dominicais e festivos (Sermones)",
+  "passagem": "2º domingo depois da Páscoa, sobre «Eu sou o bom pastor»",
+  "edicao": "Documenta Catholica Omnia",
   "capitulo": 34,
   "trecho": 4,
   "versiculos": [
@@ -338,7 +340,8 @@
   ],
   "resumo": "O único pastor, Davi, é o Filho que apascenta o rebanho com a própria carne e sangue.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "documentacatholicaomnia.eu (texto latino em PDF)"
  },
  {
   "id": "tomas-joao10-ez34-5-lobo-que-arrebata-e-dispersa",
@@ -427,7 +430,7 @@
   "datas": "1936–2025",
   "titulo_autor": "papa",
   "obra": "Homilia no 60º aniversário da abertura do Concílio Vaticano II (11 out. 2022)",
-  "passagem": "antes de citar Ez 34,16",
+  "passagem": "sobre Ez 34",
   "edicao": "LEV (vatican.va)",
   "capitulo": 34,
   "trecho": 1,
@@ -444,7 +447,8 @@
   ],
   "resumo": "Dominar de cima, em vez de estar no meio, é a violência que mata o rebanho.",
   "relevancia": 2,
-  "direitos": "citação curta"
+  "direitos": "citação curta",
+  "nota_edicao": "LEV (vatican.va)"
  },
  {
   "id": "dionisio-enarratio-ez34-21-ombros-da-autoridade",
@@ -453,8 +457,8 @@
   "datas": "1402–1471",
   "titulo_autor": "monge cartuxo",
   "obra": "Comentário a Ezequiel (Enarratio in Ezechielem prophetam)",
-  "passagem": "art. 40, sobre Ez 34,21-22",
-  "edicao": "Opera omnia, t. 9, Montreuil, 1900 (OCR de archive.org)",
+  "passagem": "art. XL, sobre Ez 34,21-22",
+  "edicao": "Opera omnia, t. 9, Montreuil, 1900",
   "capitulo": 34,
   "trecho": 3,
   "versiculos": [
@@ -480,8 +484,8 @@
   "datas": "1402–1471",
   "titulo_autor": "monge cartuxo",
   "obra": "Comentário a Ezequiel (Enarratio in Ezechielem prophetam)",
-  "passagem": "art. 40, sobre Ez 34,26",
-  "edicao": "Opera omnia, t. 9, Montreuil, 1900 (OCR de archive.org)",
+  "passagem": "art. XL, sobre Ez 34,26",
+  "edicao": "Opera omnia, t. 9, Montreuil, 1900",
   "capitulo": 34,
   "trecho": 4,
   "versiculos": [
@@ -490,7 +494,7 @@
   "lingua": "la",
   "original": "Et deducam imbrem in tempore suo, id est, Spiritus Sancti dona, pluviamque supernae irradiationis eis infundam tempore praeordinato : quod fuit potissime in Apostolis adimpletum, qui cum sibi adjunctis Spiritum Sanctum in visibili susceperunt signo.",
   "fonte_url": "https://archive.org/details/operaomniainunum09deni",
-  "traducao_pt": "E farei descer a chuva no tempo devido, isto é, os dons do Espírito Santo: derramarei sobre eles, no tempo determinado, a chuva da luz do alto. Isso se cumpriu principalmente nos apóstolos, que, com os que estavam unidos a eles, receberam o Espírito Santo em um sinal visível.",
+  "traducao_pt": "«E farei descer a chuva no tempo devido», isto é, os dons do Espírito Santo: derramarei sobre eles, no tempo determinado, a chuva da luz do alto. Isso se cumpriu principalmente nos apóstolos, que, com os que estavam unidos a eles, receberam o Espírito Santo em um sinal visível.",
   "temas": [
    "Espírito Santo",
    "Pentecostes"
@@ -505,9 +509,9 @@
   "autor_id": "Cornélio a Lápide",
   "datas": "1567–1637",
   "titulo_autor": "jesuíta, exegeta",
-  "obra": "Comentários a Ezequiel (Commentaria in Ezechielem prophetam)",
-  "passagem": "cap. 34, sobre o versículo 25",
-  "edicao": "Paris, Vivès, t. XII, 1866 (OCR de archive.org)",
+  "obra": "Comentário ao profeta Ezequiel (Commentaria in Ezechielem prophetam)",
+  "passagem": "sobre Ez 34,25",
+  "edicao": "Paris, Vivès, t. XII, 1866",
   "capitulo": 34,
   "trecho": 4,
   "versiculos": [
@@ -531,9 +535,9 @@
   "autor_id": "Cornélio a Lápide",
   "datas": "1567–1637",
   "titulo_autor": "jesuíta, exegeta",
-  "obra": "Comentários a Ezequiel (Commentaria in Ezechielem prophetam)",
-  "passagem": "cap. 34, sobre o versículo 29",
-  "edicao": "Paris, Vivès, t. XII, 1866 (OCR de archive.org)",
+  "obra": "Comentário ao profeta Ezequiel (Commentaria in Ezechielem prophetam)",
+  "passagem": "sobre Ez 34,29",
+  "edicao": "Paris, Vivès, t. XII, 1866",
   "capitulo": 34,
   "trecho": 4,
   "versiculos": [
@@ -557,9 +561,9 @@
   "autor_id": "Cornélio a Lápide",
   "datas": "1567–1637",
   "titulo_autor": "jesuíta, exegeta",
-  "obra": "Comentários a Ezequiel (Commentaria in Ezechielem prophetam)",
-  "passagem": "cap. 34, sobre o versículo 27",
-  "edicao": "Paris, Vivès, t. XII, 1866 (OCR de archive.org)",
+  "obra": "Comentário ao profeta Ezequiel (Commentaria in Ezechielem prophetam)",
+  "passagem": "sobre Ez 34,27",
+  "edicao": "Paris, Vivès, t. XII, 1866",
   "capitulo": 34,
   "trecho": 4,
   "versiculos": [
