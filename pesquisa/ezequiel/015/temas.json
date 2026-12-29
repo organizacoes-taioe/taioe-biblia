@@ -1,0 +1,61 @@
+{
+ "1": [
+  {
+   "id": "nem-estaca",
+   "titulo": "A madeira que não serve nem para uma estaca",
+   "versiculos": [
+    2,
+    3
+   ],
+   "itens": [
+    "teodoreto-ez15-poda-anual-entregue-ao-fogo",
+    "ruperto-joao-nem-vaso-nem-estaca",
+    "dionisio-ez15-3-estaca-em-que-ninguem-se-apoia"
+   ]
+  },
+  {
+   "id": "sem-fruto",
+   "titulo": "A videira vale pelo fruto: sem ele, é pior que as outras árvores",
+   "versiculos": [
+    2,
+    3
+   ],
+   "itens": [
+    {
+     "id": "damiani-monges-ez15-videira-esteril-ou-fecunda",
+     "texto": "A videira, se é fértil em uvas, supera todas as árvores dos bosques; mas, se é estéril, é julgada mais desprezível e mais vil do que os outros arbustos. Por isso a voz divina diz ao profeta: «Filho do homem, o que se fará da madeira da videira, entre todas as madeiras dos bosques que há entre as madeiras das florestas? Acaso se tirará dela madeira para fazer uma obra, ou se fará dela uma estaca para nela pendurar algum utensílio?» Assim também o monge: se é diligente e fervoroso em produzir os frutos das boas obras, nada entre os homens pode valer mais do que ele; mas, se seca, frio e infecundo, e ronca adormecido, é desprezado com razão como alga sem valor, e não se iguala nem sequer aos que vivem no mundo."
+    },
+    "hugo-lamentacoes-videira-sem-fruto-pior"
+   ]
+  },
+  {
+   "id": "videira-ou-fogo",
+   "titulo": "Ou a videira ou o fogo: o ramo que se separa de Cristo",
+   "versiculos": [
+    4,
+    5
+   ],
+   "itens": [
+    "agostinho-joao-81-3-ou-a-videira-ou-o-fogo",
+    "cirilo-joao-ramo-sem-obras"
+   ]
+  },
+  {
+   "id": "fogo-e-penitencia",
+   "titulo": "«O fogo os devorará»: a vinha infiel e a hora da penitência",
+   "versiculos": [
+    6,
+    7,
+    8
+   ],
+   "itens": [
+    "teodoreto-ez15-escapam-do-fogo-e-o-fogo-os-devora",
+    "jeronimo-ez15-vinha-negligente-dos-fieis",
+    {
+     "id": "origenes-hom5-ez15-se-ontem-pecamos",
+     "texto": "Porque ele é bom e perdoa os pecados de todos, deveríamos sentar-nos e dizer com o coração inquieto: «Se ontem pecamos, hoje façamos penitência»."
+    }
+   ]
+  }
+ ]
+}
