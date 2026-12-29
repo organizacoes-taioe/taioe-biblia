@@ -1,0 +1,80 @@
+{
+ "1": [
+  {
+   "id": "mesa",
+   "titulo": "Godolias morto à traição por quem comia à sua mesa",
+   "versiculos": [
+    1,
+    2,
+    3
+   ],
+   "itens": [
+    "teodoreto-jr41-1-mesa-partilhada-traicao",
+    "jeronimo-jr41-2-jejum-do-setimo-mes"
+   ]
+  },
+  {
+   "id": "peregrinos",
+   "titulo": "Os oitenta peregrinos de luto, a caminho da casa do Senhor",
+   "versiculos": [
+    4,
+    5
+   ],
+   "itens": [
+    "cirilo-alex-jr41-5-barba-raspada-luto",
+    "antonio-sermo-74-41-5-peregrinos-rogacoes"
+   ]
+  },
+  {
+   "id": "lagrimas",
+   "titulo": "«Andando e chorando»: as lágrimas fingidas de Ismael",
+   "versiculos": [
+    6,
+    7
+   ],
+   "itens": [
+    {
+     "id": "gregorio-jr41-6-lagrimas-fingidas-ismael",
+     "texto": "Vêm oferecer na casa do Senhor incenso e dons os que prometem apresentar-se no sacrifício de Deus com a oração acompanhada de obras. Se, porém, não sabem olhar com cautela ao redor de si no próprio caminho da santa devoção, Ismael, filho de Natanias, sai ao encontro deles; porque, sem dúvida, algum espírito maligno, gerado no erro da soberba a exemplo do seu chefe, Satanás, se apresenta para o laço do engano. Dele se diz bem: «Ia andando e chorando»; porque, para conseguir ferir e matar as almas devotas, ele se esconde como que sob o véu da virtude e, enquanto finge estar de acordo com os que choram de verdade, admitido com mais segurança ao íntimo do coração, mata o que de virtude está escondido lá dentro."
+    },
+    {
+     "id": "tomas-in-jer-41-6-lagrimas-fingidas",
+     "texto": "Em segundo lugar, narra a matança, pondo antes o engano da tristeza fingida: «Saiu chorando». Eclesiástico 12: «Ainda que ele ande curvado e humilhado, põe-te em alerta e guarda-te dele». E o engano do convite fraudulento: «Quando os encontrou». Provérbios 26: «A língua mentirosa não ama a verdade, e a boca lisonjeira causa ruínas»."
+    }
+   ]
+  },
+  {
+   "id": "tesouros",
+   "titulo": "Os dez que se salvaram pelos bens escondidos no campo",
+   "versiculos": [
+    8
+   ],
+   "itens": [
+    "gregorio-jr41-8-tesouro-no-campo-penitencia",
+    "afonso-confessori-41-8-dez-homens-bens"
+   ]
+  }
+ ],
+ "2": [
+  {
+   "id": "cativos",
+   "titulo": "A libertação dos cativos, e a falsa segurança dos que escaparam",
+   "versiculos": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "itens": [
+    {
+     "id": "tomas-in-jer-41-11-libertar-os-cativos",
+     "texto": "Em segundo lugar, narra a libertação, pondo antes a preparação dos libertadores: «Ouviu». Provérbios 24: «Livra os que são levados à morte e não deixes de libertar os que são arrastados à ruína»."
+    },
+    "rabano-jr41-11-pastores-resgatam-cativos",
+    "teodoreto-jr41-15-falsa-seguranca"
+   ]
+  }
+ ]
+}
