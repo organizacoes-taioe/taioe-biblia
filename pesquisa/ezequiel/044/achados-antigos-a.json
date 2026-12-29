@@ -6,8 +6,8 @@
   "datas": "1110–1167",
   "titulo_autor": "abade cisterciense",
   "obra": "Sermões (Sermones de tempore)",
-  "passagem": "Sermão 17, na Assunção de Maria, sobre Ez 44,1-2",
-  "edicao": "Patrologia Latina, col. 305D (texto do Corpus Corporum)",
+  "passagem": "sermão 17, na Assunção de Maria, sobre Ez 44,1-2",
+  "edicao": "PL 195, 305",
   "capitulo": 44,
   "trecho": 1,
   "versiculos": [
@@ -24,7 +24,8 @@
   ],
   "resumo": "Voltada sempre para Deus, Maria recebe primeiro a luz do verdadeiro Sol.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Patrologia Latina, col. 305D (texto do Corpus Corporum)"
  },
  {
   "id": "ambrosio-institutione-8-porta-maria-nao-se-abriu",
@@ -33,8 +34,8 @@
   "datas": "c. 340–397",
   "titulo_autor": "bispo de Milão e doutor da Igreja",
   "obra": "A formação da virgem (De institutione virginis)",
-  "passagem": "Cap. 8, 52-53, sobre Ez 44,2",
-  "edicao": "Patrologia Latina, col. 320A (texto do Corpus Corporum)",
+  "passagem": "cap. 8, 52-53, sobre Ez 44,2",
+  "edicao": "PL 16, 320",
   "capitulo": 44,
   "trecho": 1,
   "versiculos": [
@@ -51,7 +52,8 @@
   ],
   "resumo": "Maria é a porta pela qual Cristo passou sem abri-la.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Patrologia Latina, col. 320A (texto do Corpus Corporum)"
  },
  {
   "id": "teodoreto-ezequiel-44-2-deus-nao-precisa-de-porta",
@@ -59,8 +61,8 @@
   "autor_id": "Teodoreto de Ciro",
   "datas": "c. 393–c. 458",
   "titulo_autor": "bispo de Ciro",
-  "obra": "Interpretação de Ezequiel (Interpretatio in Ezechielem)",
-  "passagem": "Sobre Ez 44,1-2",
+  "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)",
+  "passagem": "sobre Ez 44,1-2",
   "edicao": "PG 81",
   "capitulo": 44,
   "trecho": 1,
@@ -69,16 +71,17 @@
    2
   ],
   "lingua": "grc",
-  "original": "οὐκ ἐπειδὴ θύρας ἔχρῃζεν εἰσιέναι βουλόμενος ὁ πανταχοῦ παρὼν καὶ τοῖς πᾶσι παριστάμενος. [...] Ἀλλὰ ταῖς ἀσθενεστέραις συγκατιὼν ἀκοαῖς ταῦτα διατυποῖ. Εἰκὸς δὲ διὰ τούτων ἡμῖν αἰνίττεσθαι καὶ τὴν Παρθενικὴν μήτραν, δι' ἧς οὔτε εἰσελήλυθέ τις, οὔτε ἐξελήλυθεν, ἢ μόνος αὐτὸς ὁ Δεσπότης.",
+  "original": "παρηγγύησε διηνεκῶς ταύτην κεκλεῖσθαι, καὶ ἀπονεμηθῆναι αὐτῷ τῷ τῶν ὅλων Δεσπότῃ· οὐκ ἐπειδὴ θύρας ἔχρῃζεν εἰσιέναι βουλόμενος ὁ πανταχοῦ παρὼν καὶ τοῖς πᾶσι παριστάμενος. [...] Ἀλλὰ ταῖς ἀσθενεστέραις συγκατιὼν ἀκοαῖς ταῦτα διατυποῖ. Εἰκὸς δὲ διὰ τούτων ἡμῖν αἰνίττεσθαι καὶ τὴν Παρθενικὴν μήτραν, δι' ἧς οὔτε εἰσελήλυθέ τις, οὔτε ἐξελήλυθεν, ἢ μόνος αὐτὸς ὁ Δεσπότης.",
   "fonte_url": "http://web.archive.org/web/2024/http://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf",
-  "traducao_pt": "Não porque precisasse de portas para entrar aquele que está presente em toda parte e junto de todos. [...] Mas, descendo ao nível de ouvidos mais fracos, ele descreve as coisas assim. E é provável que por elas nos deixe entrever também o seio virginal, pelo qual ninguém entrou nem saiu, a não ser o próprio Senhor.",
+  "traducao_pt": "Mandou que esta porta ficasse sempre fechada e fosse reservada ao próprio Soberano de todas as coisas, não porque precisasse de portas para entrar aquele que está presente em toda parte e junto de todos. [...] Mas, descendo ao nível de ouvidos mais fracos, ele descreve as coisas assim. E é provável que por elas nos deixe entrever também o seio virginal, pelo qual ninguém entrou nem saiu, a não ser o próprio Senhor.",
   "temas": [
    "porta fechada",
    "virgindade de Maria"
   ],
   "resumo": "Deus não precisa de portas: a imagem fala a ouvidos fracos e deixa entrever o seio virginal.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "PG 81"
  },
  {
   "id": "origenes-homilia-14-ezequiel-porta-coisas-que-so-cristo-sabe",
@@ -86,9 +89,9 @@
   "autor_id": "Orígenes",
   "datas": "c. 185–c. 253",
   "titulo_autor": "escritor eclesiástico",
-  "obra": "Homilias sobre Ezequiel (tradução latina de São Jerônimo)",
-  "passagem": "Homilia 14, sobre Ez 44,2",
-  "edicao": "Patrologia Latina, col. 786A (texto do Corpus Corporum)",
+  "obra": "Homilias sobre Ezequiel (Homiliae in Ezechielem, latim de São Jerônimo)",
+  "passagem": "homilia 14, sobre Ez 44,2",
+  "edicao": "PL 25, 786",
   "capitulo": 44,
   "trecho": 1,
   "versiculos": [
@@ -104,7 +107,8 @@
   ],
   "resumo": "A porta fechada lembra que há em Deus o que só Cristo conhece.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Patrologia Latina, col. 786A (texto do Corpus Corporum)"
  },
  {
   "id": "rufino-simbolo-porta-fechada-parto-da-virgem",
@@ -113,8 +117,8 @@
   "datas": "c. 345–411",
   "titulo_autor": "presbítero e escritor",
   "obra": "Comentário ao Símbolo dos Apóstolos (Commentarius in Symbolum apostolorum)",
-  "passagem": "Sobre o nascimento da Virgem, citando Ez 44,2",
-  "edicao": "Patrologia Latina, col. 349B (texto do Corpus Corporum)",
+  "passagem": "sobre o nascimento da Virgem, citando Ez 44,2",
+  "edicao": "PL 21, 349",
   "capitulo": 44,
   "trecho": 1,
   "versiculos": [
@@ -130,7 +134,8 @@
   ],
   "resumo": "Explicando o Credo, Rufino vê na porta o modo admirável do nascimento de Cristo.",
   "relevancia": 1,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Patrologia Latina, col. 349B (texto do Corpus Corporum)"
  },
  {
   "id": "ambrosio-institutione-8-cada-homem-tem-uma-porta",
@@ -139,24 +144,25 @@
   "datas": "c. 340–397",
   "titulo_autor": "bispo de Milão e doutor da Igreja",
   "obra": "A formação da virgem (De institutione virginis)",
-  "passagem": "Cap. 8, 54, sobre Ez 44,2",
-  "edicao": "Patrologia Latina, col. 320A (texto do Corpus Corporum)",
+  "passagem": "cap. 8, 54, sobre Ez 44,2",
+  "edicao": "PL 16, 320",
   "capitulo": 44,
   "trecho": 1,
   "versiculos": [
    2
   ],
   "lingua": "la",
-  "original": "Et ut doceamus quia portam habet omnis homo, per quam Christus ingreditur: Tollite, inquit, portas, principes, vestras, et elevamini portae aeternales, et introibit Rex gloriae.",
+  "original": "Et ut doceamus quia portam habet omnis homo, per quam Christus ingreditur: Tollite, inquit, portas, principes, vestras, et elevamini portae aeternales, et introibit Rex gloriae. Quanto magis ergo porta erat in Maria, in qua sedit Christus, et exivit?",
   "fonte_url": "https://mlat.uzh.ch/browser/cps_2.AmbMed.DeInVi",
-  "traducao_pt": "E para ensinar que todo homem tem uma porta, pela qual Cristo entra, diz: «Levantai, ó príncipes, as vossas portas, e elevai-vos, portas eternas, e entrará o Rei da glória».",
+  "traducao_pt": "E, para nos ensinar que todo homem tem uma porta, pela qual Cristo entra, está escrito: «Levantai, ó príncipes, as vossas portas, e elevai-vos, portas eternas, e entrará o Rei da glória». Quanto mais, então, havia uma porta em Maria, na qual Cristo se sentou e da qual saiu!",
   "temas": [
    "porta do coração",
    "Cristo que entra"
   ],
   "resumo": "Também cada um de nós tem uma porta por onde Cristo quer entrar.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Patrologia Latina, col. 320A (texto do Corpus Corporum)"
  },
  {
   "id": "beda-lucas-porta-fechada-seio-da-igreja",
@@ -165,8 +171,8 @@
   "datas": "c. 673–735",
   "titulo_autor": "monge e doutor da Igreja",
   "obra": "Exposição do Evangelho de Lucas (In Lucae evangelium expositio)",
-  "passagem": "Livro I, sobre Lc 2,23, citando Ez 44,1-3",
-  "edicao": "Patrologia Latina, col. 342B (texto do Corpus Corporum)",
+  "passagem": "livro I, sobre Lc 2,23, citando Ez 44,1-3",
+  "edicao": "",
   "capitulo": 44,
   "trecho": 1,
   "versiculos": [
@@ -182,7 +188,8 @@
   ],
   "resumo": "Só o Senhor abre o seio virgem da Igreja para gerar filhos no Batismo.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Patrologia Latina, col. 342B (texto do Corpus Corporum)"
  },
  {
   "id": "jeronimo-ezequiel-44-2-escritura-fechada-cristo-abre",
@@ -190,8 +197,8 @@
   "autor_id": "São Jerônimo",
   "datas": "c. 347–420",
   "titulo_autor": "presbítero e doutor da Igreja",
-  "obra": "Comentário a Ezequiel (Commentaria in Ezechielem)",
-  "passagem": "Comentário sobre Ez 44,1-3",
+  "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)",
+  "passagem": "sobre Ez 44,1-3",
   "edicao": "PL 25",
   "capitulo": 44,
   "trecho": 1,
@@ -201,14 +208,15 @@
   "lingua": "la",
   "original": "Prius enim quam Salvator humanum corpus assumeret, et humiliaret se, formam servi accipiens, clausa erat Lex et Prophetae, et omnis scientia Scripturarum, clausus erat paradisus. Postquam autem ille pependit in cruce, et locutus est ad latronem, Hodie mecum eris in paradiso, statim velum templi scissum est, et aperta sunt omnia",
   "fonte_url": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz",
-  "traducao_pt": "Antes que o Salvador assumisse um corpo humano e se humilhasse, tomando a condição de servo, estavam fechados a Lei e os Profetas e toda a ciência das Escrituras, estava fechado o paraíso. Mas depois que ele pendeu da cruz e disse ao ladrão: «Hoje estarás comigo no paraíso», logo o véu do templo se rasgou, e tudo se abriu",
+  "traducao_pt": "Antes que o Salvador assumisse um corpo humano e se humilhasse, tomando a condição de servo, estavam fechados a Lei e os Profetas e toda a ciência das Escrituras, estava fechado o paraíso. Mas depois que ele pendeu da cruz e disse ao ladrão: «Hoje estarás comigo no paraíso», logo o véu do templo se rasgou, e tudo se abriu.",
   "temas": [
    "Escrituras",
    "cruz"
   ],
   "resumo": "O que estava fechado, Escritura e paraíso, abre-se com a cruz.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "PL 25"
  },
  {
   "id": "venancio-simbolo-porta-fechada-sol-sobre-o-lodo",
@@ -217,24 +225,25 @@
   "datas": "c. 530–c. 609",
   "titulo_autor": "bispo de Poitiers e poeta",
   "obra": "Exposição do Símbolo (Miscellanea)",
-  "passagem": "Livro XI, sobre o Credo, citando Ez 44,2",
-  "edicao": "Patrologia Latina, col. 348B (texto do Corpus Corporum)",
+  "passagem": "livro XI, sobre o Credo, citando Ez 44,2",
+  "edicao": "PL 88, 348",
   "capitulo": 44,
   "trecho": 1,
   "versiculos": [
    2
   ],
   "lingua": "la",
-  "original": "de quo Ezechiel dixit: Porta quae respicit ad Orientem clausa erit [...] Quod vero Deus majestatis de Maria in carne natus est, non est sordidatus nascendo de Virgine, qui non fuit pollutus hominem condens de pulvere. Denique sol, aut ignis si lutum inspiciat, quod tetigerit purgat, et se tamen non inquinat",
+  "original": "de quo Ezechiel dixit: Porta quae respicit ad Orientem clausa erit, et non aperietur, et nemo transibit per eam, quoniam Dominus Deus Israel ipse transibit per eam, et clausa erit. [...] Quod vero Deus majestatis de Maria in carne natus est, non est sordidatus nascendo de Virgine, qui non fuit pollutus hominem condens de pulvere. Denique sol, aut ignis si lutum inspiciat, quod tetigerit purgat, et se tamen non inquinat",
   "fonte_url": "https://mlat.uzh.ch/browser/cps_2.VenFor.Miscel",
-  "traducao_pt": "Dele disse Ezequiel: «A porta que olha para o oriente ficará fechada e não se abrirá, e ninguém passará por ela, porque o próprio Senhor, o Deus de Israel, passará por ela, e ficará fechada». [...] Que o Deus de majestade tenha nascido na carne, de Maria, não o manchou, nascendo de uma Virgem, a ele que não se sujou ao formar o homem do pó. Pois o sol ou o fogo, se olham o lodo, purificam o que tocam, e contudo não se sujam",
+  "traducao_pt": "Do parto da Virgem disse Ezequiel: «A porta que olha para o oriente ficará fechada e não se abrirá, e ninguém passará por ela, porque o próprio Senhor, o Deus de Israel, passará por ela, e ficará fechada». [...] Que o Deus de majestade tenha nascido na carne, de Maria, não o manchou, nascendo de uma Virgem, a ele que não se sujou ao formar o homem do pó. Pois o sol ou o fogo, se olham o lodo, purificam o que tocam, e contudo não se sujam.",
   "temas": [
    "Encarnação",
    "pureza"
   ],
   "resumo": "Nascer da Virgem não rebaixa Deus, como o sol não se suja ao tocar o lodo.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Patrologia Latina, col. 348B (texto do Corpus Corporum)"
  },
  {
   "id": "jeronimo-ezequiel-44-3-principe-quer-convidados",
@@ -242,8 +251,8 @@
   "autor_id": "São Jerônimo",
   "datas": "c. 347–420",
   "titulo_autor": "presbítero e doutor da Igreja",
-  "obra": "Comentário a Ezequiel (Commentaria in Ezechielem)",
-  "passagem": "Comentário sobre Ez 44,3",
+  "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)",
+  "passagem": "sobre Ez 44,3",
   "edicao": "PL 25",
   "capitulo": 44,
   "trecho": 1,
@@ -260,7 +269,8 @@
   ],
   "resumo": "O príncipe que come diante do Senhor quer companheiros à mesa.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "PL 25"
  },
  {
   "id": "jeronimo-ezequiel-44-5-coracao-olhos-ouvidos",
@@ -268,8 +278,8 @@
   "autor_id": "São Jerônimo",
   "datas": "c. 347–420",
   "titulo_autor": "presbítero e doutor da Igreja",
-  "obra": "Comentário a Ezequiel (Commentaria in Ezechielem)",
-  "passagem": "Comentário sobre Ez 44,5",
+  "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)",
+  "passagem": "sobre Ez 44,5",
   "edicao": "PL 25",
   "capitulo": 44,
   "trecho": 2,
@@ -279,14 +289,15 @@
   "lingua": "la",
   "original": "praecipitque ut ponat cor suum, et videat oculis, et auribus audiat. [...] Primum enim ad intelligendum quod dicitur aperiendus est animus; secundo, cordis intelligendum oculis, de quibus dicitur ad Abraham: Leva oculos tuos, et vide stellas coeli; tertio, his auribus audiendum, de quibus Salvator ait: Qui habet aures audiendi, audiat;",
   "fonte_url": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz",
-  "traducao_pt": "e manda que aplique o coração, veja com os olhos e ouça com os ouvidos. [...] Primeiro, para entender o que se diz, é preciso abrir o espírito; em segundo lugar, entender com os olhos do coração, sobre os quais se diz a Abraão: «Levanta os teus olhos e vê as estrelas do céu»; em terceiro, ouvir com aqueles ouvidos dos quais diz o Salvador: «Quem tem ouvidos para ouvir, ouça»;",
+  "traducao_pt": "Deus manda que Ezequiel aplique o coração, veja com os olhos e ouça com os ouvidos. [...] Primeiro, para entender o que se diz, é preciso abrir o espírito; em segundo lugar, entender com os olhos do coração, sobre os quais se diz a Abraão: «Levanta os teus olhos e vê as estrelas do céu»; em terceiro, ouvir com aqueles ouvidos dos quais diz o Salvador: «Quem tem ouvidos para ouvir, ouça».",
   "temas": [
    "atenção",
    "escuta da Palavra"
   ],
   "resumo": "Prestar atenção é abrir o espírito, os olhos do coração e os ouvidos.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "PL 25"
  },
  {
   "id": "teodoreto-ezequiel-44-7-circuncisao-do-coracao",
@@ -294,8 +305,8 @@
   "autor_id": "Teodoreto de Ciro",
   "datas": "c. 393–c. 458",
   "titulo_autor": "bispo de Ciro",
-  "obra": "Interpretação de Ezequiel (Interpretatio in Ezechielem)",
-  "passagem": "Sobre Ez 44,7",
+  "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)",
+  "passagem": "sobre Ez 44,7",
   "edicao": "PG 81",
   "capitulo": 44,
   "trecho": 2,
@@ -305,14 +316,15 @@
   "lingua": "grc",
   "original": "τὸ δὲ μέγιστον τῶν ἐγκλημάτων, ὅτι οὐ μόνον τὴν σάρκα ἀπερίτμητον εἶχον, ἀλλὰ καὶ πρὸ τῆς σαρκὸς τὴν διάνοιαν· [...] ὡς εἶναι δῆλον, ὅτι τῆς μὲν καρδίας ἡ περιτομὴ δικαιοσύνης κατόρθωσις, ἡ δὲ τῆς σαρκὸς περιτομὴ τῆς κατὰ διάνοιαν περιτομῆς σημεῖόν ἐστι καὶ σφραγίς.",
   "fonte_url": "http://web.archive.org/web/2024/http://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf",
-  "traducao_pt": "E a maior das acusações é que não só tinham a carne incircuncisa, mas, antes da carne, o espírito; [...] De modo que fica claro que a circuncisão do coração é a prática da justiça, e que a circuncisão da carne é sinal e selo da circuncisão do espírito.",
+  "traducao_pt": "A maior das acusações é que não só tinham a carne incircuncisa, mas, antes da carne, o espírito; [...] De modo que fica claro que a circuncisão do coração é a prática da justiça, e que a circuncisão da carne é sinal e selo da circuncisão do espírito.",
   "temas": [
    "coração",
    "justiça"
   ],
   "resumo": "A verdadeira circuncisão é viver com justiça.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "PG 81"
  },
  {
   "id": "clemente-stromata-44-9-so-os-puros-sao-sacerdotes",
@@ -321,8 +333,8 @@
   "datas": "c. 150–c. 215",
   "titulo_autor": "mestre da escola de Alexandria",
   "obra": "Miscelâneas (Stromata)",
-  "passagem": "Livro IV, cap. 25, sobre Ez 44,9",
-  "edicao": "Patrologia Graeca (texto da Ψηφιακή Πατρολογία)",
+  "passagem": "livro IV, cap. 25, sobre Ez 44,9",
+  "edicao": "PG 8",
   "capitulo": 44,
   "trecho": 2,
   "versiculos": [
@@ -338,7 +350,8 @@
   ],
   "resumo": "Estrangeiro é quem não quer crer; sacerdote de Deus é quem vive com pureza.",
   "relevancia": 2,
-  "direitos": "citação curta"
+  "direitos": "citação curta",
+  "nota_edicao": "Patrologia Graeca (texto da Ψηφιακή Πατρολογία)"
  },
  {
   "id": "teodoreto-ezequiel-44-10-levitas-perdem-o-posto",
@@ -346,8 +359,8 @@
   "autor_id": "Teodoreto de Ciro",
   "datas": "c. 393–c. 458",
   "titulo_autor": "bispo de Ciro",
-  "obra": "Interpretação de Ezequiel (Interpretatio in Ezechielem)",
-  "passagem": "Sobre Ez 44,9-14",
+  "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)",
+  "passagem": "sobre Ez 44,9-14",
   "edicao": "PG 81",
   "capitulo": 44,
   "trecho": 2,
@@ -358,14 +371,15 @@
   "lingua": "grc",
   "original": "τοὺς δὲ Λευΐτας κοινωνήσαντας τῇ τοῦ λαοῦ παρανομίᾳ, καὶ τῶν εἰδώλων τὴν θεραπείαν ἀσπασαμένους, τῆς οἰκείας τάξεως ἀποστῆναι [...] ἀλλὰ τῆς οἰκείας ἀσεβείας λαβεῖν καρπὸν τὴν ἀτιμίαν·",
   "fonte_url": "http://web.archive.org/web/2024/http://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf",
-  "traducao_pt": "Os levitas, porém, que tomaram parte na iniquidade do povo e abraçaram o culto dos ídolos, devem ser afastados do seu posto [...] e colher, como fruto da própria impiedade, a desonra;",
+  "traducao_pt": "Os levitas, porém, que tomaram parte na iniquidade do povo e abraçaram o culto dos ídolos, devem ser afastados do seu posto [...] e colher, como fruto da própria impiedade, a desonra.",
   "temas": [
    "levitas",
    "culpa"
   ],
   "resumo": "Quem acompanhou o povo no erro em vez de guiá-lo perde o lugar que tinha.",
   "relevancia": 1,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "PG 81"
  },
  {
   "id": "gregorio-regra-pastoral-44-12-pedra-de-tropeco",
@@ -374,8 +388,8 @@
   "datas": "c. 540–604",
   "titulo_autor": "papa e doutor da Igreja",
   "obra": "Regra pastoral (Regula pastoralis)",
-  "passagem": "Parte I, cap. 2, sobre Ez 44,12",
-  "edicao": "Patrologia Latina, col. 16A (texto do Corpus Corporum)",
+  "passagem": "parte I, cap. 2, sobre Ez 44,12",
+  "edicao": "PL 77",
   "capitulo": 44,
   "trecho": 2,
   "versiculos": [
@@ -391,7 +405,8 @@
   ],
   "resumo": "Ninguém prejudica mais a Igreja do que o mau ministro, cujo pecado vira exemplo.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Patrologia Latina, col. 16A (texto do Corpus Corporum)"
  },
  {
   "id": "cirilo-adoratione-44-15-mesa-misterio-de-cristo",
@@ -400,8 +415,8 @@
   "datas": "c. 376–444",
   "titulo_autor": "bispo e doutor da Igreja",
   "obra": "Da adoração em espírito e verdade (De adoratione et cultu in spiritu et veritate)",
-  "passagem": "PG 68 (col. aprox. 229), sobre Ez 44,15-16",
-  "edicao": "PG 68",
+  "passagem": "livro II, sobre Ez 44,15-16",
+  "edicao": "PG 68, 229",
   "capitulo": 44,
   "trecho": 3,
   "versiculos": [
@@ -418,7 +433,8 @@
   ],
   "resumo": "A gordura, o sangue e a mesa dos filhos de Sadoc apontam para o mistério de Cristo.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "PG 68"
  },
  {
   "id": "adao-escoto-ordem-habito-44-17-linho-pensamentos",
@@ -426,9 +442,9 @@
   "autor_id": "Adão Escoto",
   "datas": "c. 1140–c. 1212",
   "titulo_autor": "cônego premonstratense, depois cartuxo",
-  "obra": "Sobre a ordem, o hábito e a profissão dos cônegos premonstratenses (De ordine, habitu et professione canonicorum Praemonstratensium)",
-  "passagem": "Sobre as vestes (§ VII), sobre Ez 44,17",
-  "edicao": "Patrologia Latina, col. 466B (texto do Corpus Corporum)",
+  "obra": "A ordem, o hábito e a profissão dos cônegos premonstratenses (De ordine, habitu et professione canonicorum)",
+  "passagem": "sobre as vestes (§ VII), sobre Ez 44,17",
+  "edicao": "PL 198, 466",
   "capitulo": 44,
   "trecho": 3,
   "versiculos": [
@@ -444,7 +460,8 @@
   ],
   "resumo": "O linho sem lã são os pensamentos finos com que se entra na oração, sem nada de grosseiro.",
   "relevancia": 1,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Patrologia Latina, col. 466B (texto do Corpus Corporum)"
  },
  {
   "id": "gregorio-ezequiel-44-19-trocar-as-vestes-pregador",
@@ -452,9 +469,9 @@
   "autor_id": "São Gregório Magno",
   "datas": "c. 540–604",
   "titulo_autor": "papa e doutor da Igreja",
-  "obra": "Homilias sobre Ezequiel (Homiliae in Ezechielem)",
-  "passagem": "Livro I, hom. 11, n. 28, sobre Ez 44,17-19 (texto transmitido em Patério)",
-  "edicao": "Patério, Liber testimoniorum; Patrologia Latina, col. 995C (texto do Corpus Corporum)",
+  "obra": "Homilias sobre Ezequiel (Homiliae in Hiezechielem prophetam)",
+  "passagem": "livro I, homilia 11, 28, sobre Ez 44,17-19",
+  "edicao": "PL 76, 918",
   "capitulo": 44,
   "trecho": 3,
   "versiculos": [
@@ -462,16 +479,17 @@
    19
   ],
   "lingua": "la",
-  "original": "Cumque egredientur atrium exterius ad populum, exuent se vestimenta sua, in quibus ministraverant, et reponent ea in gazophylacio sanctuarii [...] Sed cum sacerdos ad sanctum ministerium accedit, cum intus per compunctionem ingreditur, subtiliori intellectu necesse est quasi lineo vestimento induatur. Sed cum ad populum foras egreditur, oportet ut vestimenta in quibus intrinsecus ministraverat, reponat, et populo aliis vestibus indutus appareat.",
-  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.PaNoGrI.ExVeAcN",
-  "traducao_pt": "«E, quando saírem para o átrio exterior, para junto do povo, tirarão as vestes com que serviram e as deixarão na sala do santuário». [...] Mas, quando o sacerdote se aproxima do santo ministério, quando entra no seu interior pela compunção, é preciso que se vista, por assim dizer, com a veste de linho de um entendimento mais fino. Quando, porém, sai para o povo, convém que deponha as vestes com que servira lá dentro e apareça ao povo vestido com outras.",
+  "original": "Cumque egredientur atrium exterius ad populum, exuent se vestimenta sua in quibus ministraverant, et reponent ea in gazophylacio sanctuarii. [...] Sed cum sacerdos ad sanctum ministerium accedit, cum intus per compunctionem ingreditur, subtiliori intellectu necesse est quasi lineo vestimento vestiatur. Sed cum ad populum foras egreditur, oportet ut vestimenta in quibus intrinsecus ministraverat reponat, atque populo aliis vestibus indutus appareat, quia si in compunctionis suae rigore se teneat, si in eo quem orationis tempore habuit moerore perduret, exteriorum rerum verba suscipere non admittit. Et quid grex de necessariis faciat, si audire atque perpendere et hoc quod praesens tempus exigit, Pastor recusat?",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.GreI.HoInEz",
+  "traducao_pt": "«E, quando saírem para o átrio exterior, para junto do povo, tirarão as vestes com que serviram e as deixarão na sala do santuário». [...] Quando o sacerdote se aproxima do santo ministério, quando entra no seu interior pela compunção, é preciso que se vista, por assim dizer, com a veste de linho de um entendimento mais fino. Mas, quando sai para o povo, convém que deponha as vestes com que servira lá dentro e apareça ao povo vestido com outras, porque, se ele se mantiver no rigor da sua compunção, se perseverar na tristeza que teve no tempo da oração, não aceita ouvir falar das coisas exteriores. E que fará o rebanho nas suas necessidades, se o pastor se recusa a ouvir e a ponderar também o que o tempo presente exige?",
   "temas": [
    "pregação",
    "oração"
   ],
   "resumo": "Da oração recolhida o pastor sai para o povo adaptando o modo de falar.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Patério, Liber testimoniorum; Patrologia Latina, col. 995C (texto do Corpus Corporum)"
  },
  {
   "id": "jeronimo-ezequiel-44-18-virtude-sem-constrangimento",
@@ -479,8 +497,8 @@
   "autor_id": "São Jerônimo",
   "datas": "c. 347–420",
   "titulo_autor": "presbítero e doutor da Igreja",
-  "obra": "Comentário a Ezequiel (Commentaria in Ezechielem)",
-  "passagem": "Comentário sobre Ez 44,18",
+  "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)",
+  "passagem": "sobre Ez 44,18",
   "edicao": "PL 25",
   "capitulo": 44,
   "trecho": 3,
@@ -497,7 +515,8 @@
   ],
   "resumo": "Não cingir-se de modo que faça suar é servir de boa vontade, não à força.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "PL 25"
  },
  {
   "id": "teodoreto-ezequiel-44-19-vestes-do-ministerio",
@@ -505,8 +524,8 @@
   "autor_id": "Teodoreto de Ciro",
   "datas": "c. 393–c. 458",
   "titulo_autor": "bispo de Ciro",
-  "obra": "Interpretação de Ezequiel (Interpretatio in Ezechielem)",
-  "passagem": "Sobre Ez 44,19",
+  "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)",
+  "passagem": "sobre Ez 44,19",
   "edicao": "PG 81",
   "capitulo": 44,
   "trecho": 3,
@@ -523,7 +542,8 @@
   ],
   "resumo": "O que serve ao culto é reservado a ele.",
   "relevancia": 1,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "PG 81"
  },
  {
   "id": "gregorio-regra-pastoral-44-20-cortar-o-cabelo-cuidados",
@@ -532,24 +552,25 @@
   "datas": "c. 540–604",
   "titulo_autor": "papa e doutor da Igreja",
   "obra": "Regra pastoral (Regula pastoralis)",
-  "passagem": "Parte II, cap. 7, sobre Ez 44,20",
-  "edicao": "Patrologia Latina, col. 42A (texto do Corpus Corporum)",
+  "passagem": "parte II, cap. 7, sobre Ez 44,20",
+  "edicao": "PL 77, 42",
   "capitulo": 44,
   "trecho": 3,
   "versiculos": [
    20
   ],
   "lingua": "la",
-  "original": "Unde bene ad Ezechielem dicitur: Sacerdotes caput suum non radent, neque comam nutrient, sed tondentes attondeant capita sua [...] Sacerdotes namque jure vocati sunt, qui ut sacrum ducatum praebeant, fidelibus praesunt. Capilli vero in capite, exteriores sunt cogitationes in mente: qui dum super cerebrum insensibiliter oriuntur, curas vitae praesentis designant; quae ex sensu negligenti, quia importune aliquando prodeunt, quasi nobis non sentientibus procedunt.",
+  "original": "Unde bene ad Ezechielem dicitur: Sacerdotes caput suum non radent, neque comam nutrient, sed tondentes attondeant capita sua. [...] Capilli vero in capite, exteriores sunt cogitationes in mente [...]. Quia igitur cuncti qui praesunt, habere quidem sollicitudines exteriores debent, nec tamen eis vehementer incumbere, sacerdotes recte et caput prohibentur radere, et comam nutrire; ut cogitationes carnis de vita subditorum nec a se funditus amputent, nec rursum ad crescendum nimis relaxent.",
   "fonte_url": "https://mlat.uzh.ch/browser/cps_2.GreI.RegPas",
-  "traducao_pt": "Por isso bem se diz a Ezequiel: «Os sacerdotes não raparão a cabeça nem deixarão crescer o cabelo, mas o cortarão curto». [...] Com razão se chamam sacerdotes os que estão à frente dos fiéis para lhes mostrar um caminho sagrado. Os cabelos da cabeça são os pensamentos exteriores da mente: nascem insensivelmente sobre o cérebro e representam os cuidados da vida presente; como às vezes brotam fora de hora, de um espírito descuidado, avançam como que sem que o percebamos.",
+  "traducao_pt": "Por isso bem se diz a Ezequiel: «Os sacerdotes não raparão a cabeça nem deixarão crescer o cabelo, mas o cortarão curto». [...] Os cabelos da cabeça são os pensamentos exteriores da mente [...]. Como todos os que governam devem ter preocupações exteriores, mas sem se entregar a elas com ardor, com razão se proíbe aos sacerdotes tanto raspar a cabeça como criar cabeleira, para que nem cortem de todo os pensamentos sobre a vida material dos que lhes estão confiados, nem os deixem crescer demais.",
   "temas": [
    "cuidados do mundo",
    "pastores"
   ],
   "resumo": "Os cabelos cortados curtos são os cuidados terrenos: nem eliminados nem deixados crescer.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Patrologia Latina, col. 42A (texto do Corpus Corporum)"
  },
  {
   "id": "teodoreto-ezequiel-44-20-nem-raspar-nem-cabeleira",
@@ -557,8 +578,8 @@
   "autor_id": "Teodoreto de Ciro",
   "datas": "c. 393–c. 458",
   "titulo_autor": "bispo de Ciro",
-  "obra": "Interpretação de Ezequiel (Interpretatio in Ezechielem)",
-  "passagem": "Sobre Ez 44,20",
+  "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)",
+  "passagem": "sobre Ez 44,20",
   "edicao": "PG 81",
   "capitulo": 44,
   "trecho": 3,
@@ -568,14 +589,15 @@
   "lingua": "grc",
   "original": "Καὶ τὰς κεφαλὰς δὲ οὐ ξυρήσονται, τοῦτο γὰρ ἔθος ἦν ποιεῖν τοῖς τῶν εἰδώλων ἱερεῦσι· [...] Οὔτε γὰρ ξυρεῖσθαι αὐτοὺς, φησὶ, προσήκει, οὔτε κόμας τρέφειν, ἀλλὰ μεσότητα κουρᾶς ἀγαπῆσαι·",
   "fonte_url": "http://web.archive.org/web/2024/http://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf",
-  "traducao_pt": "E não rasparão a cabeça, pois era costume os sacerdotes dos ídolos fazerem isso. [...] Não lhes convém, diz, nem raspar a cabeça nem criar cabeleira, mas preferir um corte moderado.",
+  "traducao_pt": "Não rasparão a cabeça, pois era costume os sacerdotes dos ídolos fazerem isso. [...] Não lhes convém, diz, nem raspar a cabeça nem criar cabeleira, mas preferir um corte moderado.",
   "temas": [
    "sobriedade",
    "idolatria"
   ],
   "resumo": "Nem a cabeça raspada dos sacerdotes pagãos nem a cabeleira: a medida.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "PG 81"
  },
  {
   "id": "jeronimo-ezequiel-44-21-vinho-sobriedade-no-interior",
@@ -583,8 +605,8 @@
   "autor_id": "São Jerônimo",
   "datas": "c. 347–420",
   "titulo_autor": "presbítero e doutor da Igreja",
-  "obra": "Comentário a Ezequiel (Commentaria in Ezechielem)",
-  "passagem": "Comentário sobre Ez 44,21",
+  "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)",
+  "passagem": "sobre Ez 44,21",
   "edicao": "PL 25",
   "capitulo": 44,
   "trecho": 3,
@@ -601,7 +623,8 @@
   ],
   "resumo": "Há embriaguez também nos negócios, no lucro, no amor e no ódio.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "PL 25"
  },
  {
   "id": "teodoreto-ezequiel-44-22-esposa-do-sacerdote",
@@ -609,8 +632,8 @@
   "autor_id": "Teodoreto de Ciro",
   "datas": "c. 393–c. 458",
   "titulo_autor": "bispo de Ciro",
-  "obra": "Interpretação de Ezequiel (Interpretatio in Ezechielem)",
-  "passagem": "Sobre Ez 44,22",
+  "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)",
+  "passagem": "sobre Ez 44,22",
   "edicao": "PG 81",
   "capitulo": 44,
   "trecho": 3,
@@ -627,7 +650,8 @@
   ],
   "resumo": "A viúva de um sacerdote era exceção porque a linhagem sacerdotal se mantinha.",
   "relevancia": 1,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "PG 81"
  },
  {
   "id": "teodoreto-ezequiel-44-23-ensinar-e-julgar",
@@ -635,8 +659,8 @@
   "autor_id": "Teodoreto de Ciro",
   "datas": "c. 393–c. 458",
   "titulo_autor": "bispo de Ciro",
-  "obra": "Interpretação de Ezequiel (Interpretatio in Ezechielem)",
-  "passagem": "Sobre Ez 44,23-24",
+  "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)",
+  "passagem": "sobre Ez 44,23-24",
   "edicao": "PG 81",
   "capitulo": 44,
   "trecho": 3,
@@ -647,14 +671,15 @@
   "lingua": "grc",
   "original": "Χρὴ δὲ τούτους πάλιν καὶ τὸν λαὸν ἐκπαιδεύειν τῶν τε κοινῶν καὶ τῶν ἱερῶν τὸ διάφορον. Αὐτοὶ δὲ καὶ ταῖς φονικαῖς δικασάτωσαν δίκαις, καὶ τὰς ἄλλας δὲ ἀμφιβολίας λυέτωσαν, πανταχοῦ τιμῶντες τὸ δίκαιον.",
   "fonte_url": "http://web.archive.org/web/2024/http://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf",
-  "traducao_pt": "É preciso ainda que eles ensinem o povo a diferença entre as coisas comuns e as sagradas. Que julguem também as causas de homicídio e resolvam as outras questões duvidosas, honrando em tudo a justiça.",
+  "traducao_pt": "É preciso que eles ensinem o povo a diferença entre as coisas comuns e as sagradas. Que julguem também as causas de homicídio e resolvam as outras questões duvidosas, honrando em tudo a justiça.",
   "temas": [
    "ensino",
    "justiça"
   ],
   "resumo": "O sacerdote deve ensinar a distinguir e julgar com justiça.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "PG 81"
  },
  {
   "id": "clemente-stromata-44-25-morto-e-o-pecado",
@@ -663,8 +688,8 @@
   "datas": "c. 150–c. 215",
   "titulo_autor": "mestre da escola de Alexandria",
   "obra": "Miscelâneas (Stromata)",
-  "passagem": "Livro IV, cap. 25, sobre Ez 44,25",
-  "edicao": "Patrologia Graeca (texto da Ψηφιακή Πατρολογία)",
+  "passagem": "livro IV, cap. 25, sobre Ez 44,25",
+  "edicao": "PG 8",
   "capitulo": 44,
   "trecho": 3,
   "versiculos": [
@@ -673,14 +698,15 @@
   "lingua": "grc",
   "original": "ὅθεν μηδὲ ἅπτεσθαι νεκρῶν αὐτοὺς κελεύει μηδ' ἐπεισιέναι κατοιχομένοις, οὐχ ὡς μιαροῦ τοῦ σώματος ὄντος, ἀλλ' ὡς τῆς ἁμαρτίας καὶ ἀπειθείας σαρκικῆς τε οὔσης καὶ ἐνσωμάτου καὶ νεκρᾶς καὶ διὰ τοῦτο βδελυκτῆς.",
   "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Clement%20of%20Alexandria_PG%2008-09/Stromata.pdf",
-  "traducao_pt": "Por isso lhes ordena também que não toquem nos mortos nem se aproximem dos falecidos, não porque o corpo seja impuro, mas porque o pecado e a desobediência são carnais, encarnados, mortos e, por isso, abomináveis.",
+  "traducao_pt": "Ordena-lhes também que não toquem nos mortos nem se aproximem dos falecidos, não porque o corpo seja impuro, mas porque o pecado e a desobediência são carnais, encarnados, mortos e, por isso, abomináveis.",
   "temas": [
    "obras mortas",
    "pecado"
   ],
   "resumo": "O que mancha não é o corpo morto, mas o pecado que mata.",
   "relevancia": 3,
-  "direitos": "citação curta"
+  "direitos": "citação curta",
+  "nota_edicao": "Patrologia Graeca (texto da Ψηφιακή Πατρολογία)"
  },
  {
   "id": "jeronimo-ezequiel-44-28-eu-sou-a-sua-heranca",
@@ -688,8 +714,8 @@
   "autor_id": "São Jerônimo",
   "datas": "c. 347–420",
   "titulo_autor": "presbítero e doutor da Igreja",
-  "obra": "Comentário a Ezequiel (Commentaria in Ezechielem)",
-  "passagem": "Comentário sobre Ez 44,28",
+  "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)",
+  "passagem": "sobre Ez 44,28",
   "edicao": "PL 25",
   "capitulo": 44,
   "trecho": 3,
@@ -706,7 +732,8 @@
   ],
   "resumo": "Quem tem Deus por herança não precisa de outra.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "PL 25"
  },
  {
   "id": "teodoreto-ezequiel-44-28-deus-nao-precisa-de-nada",
@@ -714,8 +741,8 @@
   "autor_id": "Teodoreto de Ciro",
   "datas": "c. 393–c. 458",
   "titulo_autor": "bispo de Ciro",
-  "obra": "Interpretação de Ezequiel (Interpretatio in Ezechielem)",
-  "passagem": "Sobre Ez 44,28-30",
+  "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)",
+  "passagem": "sobre Ez 44,28-30",
   "edicao": "PG 81",
   "capitulo": 44,
   "trecho": 3,
@@ -726,14 +753,15 @@
   "lingua": "grc",
   "original": "Τὰ γὰρ ἐμοὶ προσφερόμενα πρωτότοκα, καὶ τὰς ἀπαρχὰς αὐτοῖς εἰς ἀπόλαυσιν δίδωμι, καὶ τὰ ἀπὸ τῶν θυσιῶν ἀφοριζόμενα πάλιν αὐτοῖς ἀπένειμα. Ἐγὼ γὰρ ἀνενδεής.",
   "fonte_url": "http://web.archive.org/web/2024/http://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf",
-  "traducao_pt": "Pois as coisas que me são oferecidas, os primogênitos e as primícias, eu lhes dou para que desfrutem delas, e também lhes atribuí o que se separa dos sacrifícios. Porque eu não preciso de nada.",
+  "traducao_pt": "As coisas que me são oferecidas, os primogênitos e as primícias, eu lhes dou para que desfrutem delas, e também lhes atribuí o que se separa dos sacrifícios. Porque eu não preciso de nada.",
   "temas": [
    "ofertas",
    "providência"
   ],
   "resumo": "Deus não precisa das ofertas: dá aos seus servos o que recebe.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "PG 81"
  },
  {
   "id": "jeronimo-ezequiel-44-30-grande-dignidade-grande-queda",
@@ -741,8 +769,8 @@
   "autor_id": "São Jerônimo",
   "datas": "c. 347–420",
   "titulo_autor": "presbítero e doutor da Igreja",
-  "obra": "Comentário a Ezequiel (Commentaria in Ezechielem)",
-  "passagem": "Comentário sobre Ez 44,29-30",
+  "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)",
+  "passagem": "sobre Ez 44,29-30",
   "edicao": "PL 25",
   "capitulo": 44,
   "trecho": 3,
@@ -759,7 +787,8 @@
   ],
   "resumo": "Quanto maior a dignidade, maior a queda.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "PL 25"
  },
  {
   "id": "jeronimo-ezequiel-44-31-animal-morto-sentido-espiritual",
@@ -767,8 +796,8 @@
   "autor_id": "São Jerônimo",
   "datas": "c. 347–420",
   "titulo_autor": "presbítero e doutor da Igreja",
-  "obra": "Comentário a Ezequiel (Commentaria in Ezechielem)",
-  "passagem": "Comentário sobre Ez 44,31",
+  "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)",
+  "passagem": "sobre Ez 44,31",
   "edicao": "PL 25",
   "capitulo": 44,
   "trecho": 3,
@@ -785,6 +814,7 @@
   ],
   "resumo": "Em sentido espiritual, evitar a carne morta é fugir da soberba e da escravidão dos sentidos.",
   "relevancia": 1,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "PL 25"
  }
 ]

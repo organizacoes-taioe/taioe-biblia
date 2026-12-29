@@ -5,8 +5,8 @@
   "autor_id": "Ruperto de Deutz",
   "datas": "c. 1075–1129",
   "titulo_autor": "abade beneditino",
-  "obra": "A Trindade e as suas obras, sobre Ezequiel (De Trinitate et operibus eius)",
-  "passagem": "In Ezechielem, cap. 29, sobre Ez 42,1",
+  "obra": "Sobre a Trindade e as suas obras (De Trinitate et operibus eius)",
+  "passagem": "sobre Ezequiel, cap. 29, sobre Ez 42,1",
   "edicao": "PL 167",
   "capitulo": 42,
   "trecho": 1,
@@ -16,14 +16,15 @@
   "lingua": "la",
   "original": "Haec est enim Ecclesia de gentibus, cujus hic mensurae describuntur, quae sub aquilone jacens frigida, nullum coloris aut luminis divini acceperat beneficium.",
   "fonte_url": "https://mlat.uzh.ch/browser/cps_2.RupTui.DeTrEtO",
-  "traducao_pt": "Pois esta é a Igreja vinda das nações, cujas medidas aqui se descrevem, a qual, estendida e fria sob o norte, não tinha recebido nenhum benefício de calor nem de luz divina.",
+  "traducao_pt": "Esta é a Igreja vinda das nações, cujas medidas aqui se descrevem, a qual, estendida e fria sob o norte, não tinha recebido nenhum benefício de calor nem de luz divina.",
   "temas": [
    "Igreja",
    "conversão"
   ],
   "resumo": "As salas do norte figuram a Igreja das nações, que estava no frio antes de receber a luz.",
   "relevancia": 1,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "PL 167"
  },
  {
   "id": "lombardo-ez42-4-passeios-coracao-dilatado",
@@ -40,16 +41,17 @@
    4
   ],
   "lingua": "la",
-  "original": "In tribulatione dilatasti mihi, id est ab angustiis tristitiae in latitudinem gaudii deduxisti me, quod gaudium est de pura conscientia, et de spe vitae aeternae. [...] Haec dilatationem cordis generat, angustias depellit. Hac viri sancti intus recreantur, etsi extra affligantur, qua qui carent, in visceribus angustiantur. Haec sunt deambulatoria sacerdotum in templo Ezechielis",
+  "original": "In tribulatione dilatasti mihi, id est ab angustiis tristitiae in latitudinem gaudii deduxisti me, quod gaudium est de pura conscientia, et de spe vitae aeternae. [...] quia charitas Dei diffusa est in cordibus nostris. Haec dilatationem cordis generat, angustias depellit. Hac viri sancti intus recreantur, etsi extra affligantur, qua qui carent, in visceribus angustiantur. Haec sunt deambulatoria sacerdotum in templo Ezechielis",
   "fonte_url": "https://mlat.uzh.ch/browser/cps_2.PetLom.CoInPs3",
-  "traducao_pt": "«Na tribulação, tu me abriste espaço largo», isto é: das angústias da tristeza me levaste para a amplidão da alegria, e essa alegria vem da consciência pura e da esperança da vida eterna. [...] Ela produz a dilatação do coração e expulsa as angústias. Por ela os homens santos se refazem por dentro, ainda que por fora sejam afligidos; e os que não a têm sofrem angústia nas entranhas. Estes são os passeios dos sacerdotes no templo de Ezequiel.",
+  "traducao_pt": "«Na tribulação, tu me abriste espaço largo», isto é: das angústias da tristeza me levaste para a amplidão da alegria, e essa alegria vem da consciência pura e da esperança da vida eterna, [...] «porque o amor de Deus foi derramado em nossos corações». É esse amor que dilata o coração e expulsa as angústias. Por ele os homens santos se refazem por dentro, ainda que por fora sejam afligidos; e os que não o têm sofrem angústia nas entranhas. Estes são os passeios dos sacerdotes no templo de Ezequiel.",
   "temas": [
    "alegria",
    "consciência"
   ],
   "resumo": "A passagem larga diante das salas é o coração dilatado pela consciência limpa e pela esperança.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "PL 191"
  },
  {
   "id": "jeronimo-ez42-5-mais-alto-mais-humilde",
@@ -57,7 +59,7 @@
   "autor_id": "São Jerônimo",
   "datas": "c. 347–420",
   "titulo_autor": "presbítero e doutor da Igreja",
-  "obra": "Comentário a Ezequiel (Commentaria in Ezechielem)",
+  "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)",
   "passagem": "sobre Ez 42,5-6",
   "edicao": "PL 25",
   "capitulo": 42,
@@ -75,7 +77,8 @@
   ],
   "resumo": "As salas de cima, mais estreitas: quanto mais alto alguém sobe, mais humilde se faz.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "PL 25"
  },
  {
   "id": "jeronimo-ez42-9-pelo-norte-ate-o-oriente",
@@ -83,7 +86,7 @@
   "autor_id": "São Jerônimo",
   "datas": "c. 347–420",
   "titulo_autor": "presbítero e doutor da Igreja",
-  "obra": "Comentário a Ezequiel (Commentaria in Ezechielem)",
+  "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)",
   "passagem": "sobre Ez 42,9",
   "edicao": "PL 25",
   "capitulo": 42,
@@ -101,7 +104,8 @@
   ],
   "resumo": "Chega-se à luz passando pelas coisas pequenas e humildes.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "PL 25"
  },
  {
   "id": "teodoreto-ez42-13-salas-da-comida-santa",
@@ -109,7 +113,7 @@
   "autor_id": "Teodoreto de Ciro",
   "datas": "c. 393–c. 458",
   "titulo_autor": "bispo de Ciro",
-  "obra": "Interpretação de Ezequiel (Interpretatio in Ezechielem)",
+  "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)",
   "passagem": "sobre Ez 42,13",
   "edicao": "PG 81",
   "capitulo": 42,
@@ -127,7 +131,8 @@
   ],
   "resumo": "Há um lugar próprio para comer o santificado: o que vem do altar não é alimento comum.",
   "relevancia": 1,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "PG 81"
  },
  {
   "id": "jeronimo-ez42-13-letra-e-sentido-espiritual",
@@ -135,7 +140,7 @@
   "autor_id": "São Jerônimo",
   "datas": "c. 347–420",
   "titulo_autor": "presbítero e doutor da Igreja",
-  "obra": "Comentário a Ezequiel (Commentaria in Ezechielem)",
+  "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)",
   "passagem": "sobre Ez 42,13",
   "edicao": "PL 25",
   "capitulo": 42,
@@ -152,7 +157,8 @@
   ],
   "resumo": "Para ler a Bíblia: alicerce na letra e telhado no sentido espiritual, sem faltar nenhum.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "PL 25"
  },
  {
   "id": "teodoreto-ez42-14-vestes-deixadas-nas-salas",
@@ -160,7 +166,7 @@
   "autor_id": "Teodoreto de Ciro",
   "datas": "c. 393–c. 458",
   "titulo_autor": "bispo de Ciro",
-  "obra": "Interpretação de Ezequiel (Interpretatio in Ezechielem)",
+  "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)",
   "passagem": "sobre Ez 42,14",
   "edicao": "PG 81",
   "capitulo": 42,
@@ -171,14 +177,15 @@
   "lingua": "grc",
   "original": "Οὔτε γὰρ θέμις τινὰ τοῦ λαοῦ προσψαύειν αὐτοῖς τὴν ἱερατικὴν περικειμένοις στολήν· διὸ προσήκει ἐν ἐκείνοις τοῖς οἴκοις ἀποδύεσθαι τὴν ἀφωρισμένην ταῖς λειτουργίαις ἐσθῆτα, ἑτέραν δὲ ἀμπέχεσθαι, καὶ οὕτω πρὸς τὸν λαὸν ἐξιέναι.",
   "fonte_url": "https://web.archive.org/web/2024id_/http://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf",
-  "traducao_pt": "Pois não é permitido que alguém do povo toque neles enquanto estão revestidos da veste sacerdotal; por isso convém que naquelas casas tirem a roupa reservada ao culto, vistam outra, e assim saiam para o povo.",
+  "traducao_pt": "Não é permitido que alguém do povo toque neles enquanto estão revestidos da veste sacerdotal; por isso convém que naquelas casas tirem a roupa reservada ao culto, vistam outra, e assim saiam para o povo.",
   "temas": [
    "culto",
    "vestes"
   ],
   "resumo": "A veste do culto fica junto do altar: o sagrado não se usa como coisa comum.",
   "relevancia": 1,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "PG 81"
  },
  {
   "id": "jeronimo-ez42-14-falar-ao-povo-como-pode-ouvir",
@@ -186,7 +193,7 @@
   "autor_id": "São Jerônimo",
   "datas": "c. 347–420",
   "titulo_autor": "presbítero e doutor da Igreja",
-  "obra": "Comentário a Ezequiel (Commentaria in Ezechielem)",
+  "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)",
   "passagem": "sobre Ez 42,14",
   "edicao": "PL 25",
   "capitulo": 42,
@@ -204,7 +211,8 @@
   ],
   "resumo": "Trocar de veste é adaptar a palavra ao ouvinte, como Paulo, que deu leite antes do alimento sólido.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "PL 25"
  },
  {
   "id": "adaoescoto-ez42-14-veste-de-linho-oracao",
@@ -230,7 +238,8 @@
   ],
   "resumo": "A veste que se tira ao sair lembra que a hora da oração pede um recolhimento maior.",
   "relevancia": 1,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "PL 198"
  },
  {
   "id": "amalario-ez42-14-vestes-sagradas-e-fala-ao-povo",
@@ -256,7 +265,8 @@
   ],
   "resumo": "Com Deus, o linho fino da oração; com o povo, uma linguagem que todos entendam.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "PL 105"
  },
  {
   "id": "ruperto-ez42-20-medida-pelos-quatro-ventos",
@@ -264,8 +274,8 @@
   "autor_id": "Ruperto de Deutz",
   "datas": "c. 1075–1129",
   "titulo_autor": "abade beneditino",
-  "obra": "A Trindade e as suas obras, sobre Ezequiel (De Trinitate et operibus eius)",
-  "passagem": "In Ezechielem, cap. 30, sobre Ez 42,15-20",
+  "obra": "Sobre a Trindade e as suas obras (De Trinitate et operibus eius)",
+  "passagem": "sobre Ezequiel, cap. 30, sobre Ez 42,15-20",
   "edicao": "PL 167",
   "capitulo": 42,
   "trecho": 2,
@@ -286,6 +296,7 @@
   ],
   "resumo": "O recinto medido nos quatro lados é a Igreja espalhada pelo mundo com o conhecimento de Deus.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "PL 167"
  }
 ]

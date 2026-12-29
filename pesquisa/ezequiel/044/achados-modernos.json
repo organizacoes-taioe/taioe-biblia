@@ -5,9 +5,9 @@
   "autor_id": "Santo Antônio de Pádua",
   "datas": "1195–1231",
   "titulo_autor": "presbítero e doutor da Igreja",
-  "obra": "Sermões (Sermones)",
-  "passagem": "Sermão na Purificação da Virgem Maria",
-  "edicao": "Sermones, texto latino de documentacatholicaomnia.eu",
+  "obra": "Sermões dominicais e festivos (Sermones dominicales et festivi)",
+  "passagem": "sermão na Purificação da Virgem Maria",
+  "edicao": "",
   "capitulo": 44,
   "trecho": "1",
   "versiculos": [
@@ -24,7 +24,8 @@
   ],
   "resumo": "A porta do santuário exterior é Maria, voltada para o oriente pela humildade.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Sermones, texto latino de documentacatholicaomnia.eu"
  },
  {
   "id": "antonio-pent3-ez44-porta-fechada-principe-do-mundo",
@@ -32,9 +33,9 @@
   "autor_id": "Santo Antônio de Pádua",
   "datas": "1195–1231",
   "titulo_autor": "presbítero e doutor da Igreja",
-  "obra": "Sermões (Sermones)",
-  "passagem": "Sermão no 3º domingo depois de Pentecostes",
-  "edicao": "Sermones, texto latino de documentacatholicaomnia.eu",
+  "obra": "Sermões dominicais e festivos (Sermones dominicales et festivi)",
+  "passagem": "sermão no 3º domingo depois de Pentecostes",
+  "edicao": "",
   "capitulo": 44,
   "trecho": "1",
   "versiculos": [
@@ -51,17 +52,18 @@
   ],
   "resumo": "Fechada ao príncipe do mundo, a porta acolhe o príncipe Cristo, cujo pão é a vontade do Pai.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Sermones, texto latino de documentacatholicaomnia.eu"
  },
  {
   "id": "tomas-suma3-q89-ez44-13-levitas-penitencia",
-  "autor": "Santo Tomás de Aquino",
-  "autor_id": "Santo Tomás de Aquino",
+  "autor": "São Tomás de Aquino",
+  "autor_id": "São Tomás de Aquino",
   "datas": "c. 1225–1274",
   "titulo_autor": "presbítero e doutor da Igreja",
-  "obra": "Suma Teológica (Summa theologiae)",
+  "obra": "Suma Teológica (Summa Theologiae)",
   "passagem": "III, q. 89, a. 3, resposta à 3ª objeção",
-  "edicao": "Corpus Thomisticum",
+  "edicao": "",
   "capitulo": 44,
   "trecho": "2",
   "versiculos": [
@@ -78,7 +80,8 @@
   ],
   "resumo": "A exclusão dos levitas é disciplina, não limite ao perdão: Pedro, depois de negar, recebeu o rebanho.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Corpus Thomisticum"
  },
  {
   "id": "lourenco-mariale-ez44-2-tres-vezes-fechada",
@@ -87,8 +90,8 @@
   "datas": "1559–1619",
   "titulo_autor": "presbítero capuchinho e doutor da Igreja",
   "obra": "Mariale",
-  "passagem": "Sermões sobre a Imaculada Conceição, V",
-  "edicao": "Opera omnia, vol. I, Pádua 1928; OCR do archive.org",
+  "passagem": "sermões sobre a Imaculada Conceição, V",
+  "edicao": "Opera omnia, vol. I",
   "capitulo": 44,
   "trecho": "1",
   "versiculos": [
@@ -104,7 +107,8 @@
   ],
   "resumo": "A porta três vezes chamada fechada: virgem antes, no e depois do parto, e fechada ao pecado.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Opera omnia, vol. I, Pádua 1928; OCR do archive.org"
  },
  {
   "id": "sales-entretiens-ez44-porta-guardada-por-jose",
@@ -113,8 +117,8 @@
   "datas": "1567–1622",
   "titulo_autor": "bispo de Genebra e doutor da Igreja",
   "obra": "Os verdadeiros entretenimentos espirituais (Les vrays entretiens spirituels)",
-  "passagem": "Entretenimento sobre as virtudes de São José",
-  "edicao": "Œuvres, edição de Annecy, t. VI, p. 358; OCR do archive.org",
+  "passagem": "entretenimento sobre as virtudes de São José",
+  "edicao": "Œuvres, ed. de Annecy, t. VI, p. 358",
   "capitulo": 44,
   "trecho": "1",
   "versiculos": [
@@ -131,7 +135,8 @@
   ],
   "resumo": "São José é o reforço incorruptível da porta fechada, companheiro da pureza de Maria.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Œuvres, edição de Annecy, t. VI, p. 358; OCR do archive.org"
  },
  {
   "id": "granada-simbolo-ez44-2-deus-entrou-pela-porta",
@@ -140,8 +145,8 @@
   "datas": "1504–1588",
   "titulo_autor": "dominicano, venerável",
   "obra": "Introdução do Símbolo da Fé (Introducción del Símbolo de la Fe)",
-  "passagem": "Sobre a conceição virginal (Obras, ed. Cuervo, t. 8)",
-  "edicao": "Obras, ed. J. Cuervo, t. VIII; OCR do archive.org",
+  "passagem": "sobre a conceição virginal, citando Ez 44,2",
+  "edicao": "Obras, ed. Cuervo, t. VIII",
   "capitulo": 44,
   "trecho": "1",
   "versiculos": [
@@ -150,14 +155,15 @@
   "lingua": "es",
   "original": "Pues ¿qué otro Dios de Israel entró por esta puerta, sino Cristo, Dios y hombre verdadero? Porque Dios, en aquella su eterna esencia y naturaleza, ni entra, ni sale, ni se mueve, pues él hinche cielos y tierra.",
   "fonte_url": "https://archive.org/details/obrascue08luisuoft",
-  "traducao_pt": "Que outro Deus de Israel entrou por esta porta, senão Cristo, verdadeiro Deus e homem? Pois Deus, na sua eterna essência e natureza, não entra, nem sai, nem se move, porque enche os céus e a terra.",
+  "traducao_pt": "E que outro Deus de Israel entrou por esta porta, senão Cristo, verdadeiro Deus e homem? Pois Deus, na sua eterna essência e natureza, não entra, nem sai, nem se move, porque enche os céus e a terra.",
   "temas": [
    "encarnação",
    "Cristo"
   ],
   "resumo": "Só a encarnação explica que Deus, que enche tudo, «entre» por uma porta.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Obras, ed. J. Cuervo, t. VIII; OCR do archive.org"
  },
  {
   "id": "antonio-pent17-ez44-3-comer-pao-vontade-do-pai",
@@ -165,9 +171,9 @@
   "autor_id": "Santo Antônio de Pádua",
   "datas": "1195–1231",
   "titulo_autor": "presbítero e doutor da Igreja",
-  "obra": "Sermões (Sermones)",
-  "passagem": "Sermão no 17º domingo depois de Pentecostes",
-  "edicao": "Sermones, texto latino de documentacatholicaomnia.eu",
+  "obra": "Sermões dominicais e festivos (Sermones dominicales et festivi)",
+  "passagem": "sermão no 17º domingo depois de Pentecostes",
+  "edicao": "",
   "capitulo": 44,
   "trecho": "1",
   "versiculos": [
@@ -176,14 +182,15 @@
   "lingua": "la",
   "original": "Intravit ergo Iesus in domum sabbato manducare panem, idest ad hoc venit in mundum, ut faceret voluntatem Patris. Unde inquit: Meus cibus est ut faciam voluntatem Patris mei qui misit me (Io 4, 34). Unde Ezechiel: Ipse sedebit in porta, ut comedat panem coram Domino (Ez 44, 3), idest humiliabit se in Virgine, ad hoc ut faciat voluntatem Patris.",
   "fonte_url": "https://www.documentacatholicaomnia.eu/03d/1195-1231,_Antonius_Patavinus,_Sermo_042_Dominica_XVII_Post_Pentecosten,_LT.pdf",
-  "traducao_pt": "Jesus entrou, pois, na casa, num sábado, para comer pão, isto é, veio ao mundo para fazer a vontade do Pai. Por isso ele diz: O meu alimento é fazer a vontade de meu Pai, que me enviou. Por isso Ezequiel: Ele se sentará na porta, para comer o pão diante do Senhor, isto é, ele se humilhará na Virgem, para fazer a vontade do Pai.",
+  "traducao_pt": "Jesus entrou, pois, na casa, num sábado, para comer pão, isto é, veio ao mundo para fazer a vontade do Pai. Por isso ele diz: «O meu alimento é fazer a vontade de meu Pai, que me enviou». Por isso Ezequiel: «Ele se sentará na porta, para comer o pão diante do Senhor», isto é, ele se humilhará na Virgem, para fazer a vontade do Pai.",
   "temas": [
    "obediência",
    "encarnação"
   ],
   "resumo": "O pão que o príncipe come na porta é a vontade do Pai.",
   "relevancia": 1,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Sermones, texto latino de documentacatholicaomnia.eu"
  },
  {
   "id": "belarmino-controversias-ez44-20-cabeca-rapada",
@@ -191,9 +198,9 @@
   "autor_id": "São Roberto Belarmino",
   "datas": "1542–1621",
   "titulo_autor": "cardeal e doutor da Igreja",
-  "obra": "Controvérsias (Disputationes de controversiis)",
-  "passagem": "Sobre os monges, a tonsura, resposta à quarta objeção",
-  "edicao": "Opera omnia, t. II; OCR do archive.org",
+  "obra": "Controvérsias: Os monges (De monachis)",
+  "passagem": "sobre a tonsura, resposta à quarta objeção",
+  "edicao": "Opera omnia, t. II",
   "capitulo": 44,
   "trecho": "3",
   "versiculos": [
@@ -209,7 +216,8 @@
   ],
   "resumo": "A proibição de rapar a cabeça afastava os sacerdotes dos costumes idólatras vizinhos.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Opera omnia, t. II; OCR do archive.org"
  },
  {
   "id": "dionisio-ez44-7-circuncisao-dos-membros",
@@ -217,9 +225,9 @@
   "autor_id": "Dionísio, o Cartuxo",
   "datas": "1402–1471",
   "titulo_autor": "monge cartuxo",
-  "obra": "Exposição sobre o profeta Ezequiel (Enarratio in Ezechielem prophetam)",
-  "passagem": "Sobre Ez 44",
-  "edicao": "Opera omnia, t. 9, Montreuil, 1900; OCR do archive.org",
+  "obra": "Comentário a Ezequiel (Enarratio in Ezechielem prophetam)",
+  "passagem": "sobre Ez 44,7-9",
+  "edicao": "Opera omnia, t. 9",
   "capitulo": 44,
   "trecho": "2",
   "versiculos": [
@@ -229,14 +237,15 @@
   "lingua": "la",
   "original": "et Moyses dixerit Deo: Incircumcisus labiis ego sum. Et Ieremias: Incircumcisae, inquit, aures eorum. Unde membrorum circumcisio, est resecatio vitiorum quae fiunt per membra.",
   "fonte_url": "https://archive.org/details/operaomniainunum09deni",
-  "traducao_pt": "Também Moisés disse a Deus: Sou incircunciso de lábios. E Jeremias diz: Os ouvidos deles são incircuncisos. Por isso, a circuncisão dos membros é o corte dos vícios que se cometem por meio dos membros.",
+  "traducao_pt": "Também Moisés disse a Deus: «Sou incircunciso de lábios». E Jeremias diz: «Os ouvidos deles são incircuncisos». Por isso, a circuncisão dos membros é o corte dos vícios que se cometem por meio dos membros.",
   "temas": [
    "conversão",
    "pureza"
   ],
   "resumo": "A circuncisão pedida para entrar no santuário é cortar os vícios dos lábios, ouvidos e demais membros.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Opera omnia, t. 9, Montreuil, 1900; OCR do archive.org"
  },
  {
   "id": "dionisio-ez44-19-falar-ao-povo-ao-seu-alcance",
@@ -244,9 +253,9 @@
   "autor_id": "Dionísio, o Cartuxo",
   "datas": "1402–1471",
   "titulo_autor": "monge cartuxo",
-  "obra": "Exposição sobre o profeta Ezequiel (Enarratio in Ezechielem prophetam)",
-  "passagem": "Sobre Ez 44",
-  "edicao": "Opera omnia, t. 9, Montreuil, 1900; OCR do archive.org",
+  "obra": "Comentário a Ezequiel (Enarratio in Ezechielem prophetam)",
+  "passagem": "sobre Ez 44,19",
+  "edicao": "Opera omnia, t. 9",
   "capitulo": 44,
   "trecho": "3",
   "versiculos": [
@@ -255,14 +264,15 @@
   "lingua": "la",
   "original": "Et non sanctificabunt populum in vestimentis suis sacerdotalibus, sed communibus et quotidianis populum in exteriori atrio alloquentur: ad innuendum quod alia et inferiori doctrina informandum est vulgus, quam spirituales.",
   "fonte_url": "https://archive.org/details/operaomniainunum09deni",
-  "traducao_pt": "E não santificarão o povo com as suas vestes sacerdotais, mas falarão ao povo no átrio exterior com roupas comuns e de todo dia, para indicar que o povo simples deve ser formado com um ensino diferente e mais acessível que o dado aos espirituais.",
+  "traducao_pt": "Não santificarão o povo com as suas vestes sacerdotais, mas falarão ao povo no átrio exterior com roupas comuns e de todo dia, para indicar que o povo simples deve ser formado com um ensino diferente e mais acessível que o dado aos espirituais.",
   "temas": [
    "pregação",
    "pastores"
   ],
   "resumo": "Trocar de veste antes de falar ao povo: adaptar o ensino a quem ouve.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Opera omnia, t. 9, Montreuil, 1900; OCR do archive.org"
  },
  {
   "id": "dionisio-ez44-25-nao-tocar-os-mortos-no-pecado",
@@ -270,9 +280,9 @@
   "autor_id": "Dionísio, o Cartuxo",
   "datas": "1402–1471",
   "titulo_autor": "monge cartuxo",
-  "obra": "Exposição sobre o profeta Ezequiel (Enarratio in Ezechielem prophetam)",
-  "passagem": "Sobre Ez 44",
-  "edicao": "Opera omnia, t. 9, Montreuil, 1900; OCR do archive.org",
+  "obra": "Comentário a Ezequiel (Enarratio in Ezechielem prophetam)",
+  "passagem": "sobre Ez 44,25",
+  "edicao": "Opera omnia, t. 9",
   "capitulo": 44,
   "trecho": "3",
   "versiculos": [
@@ -281,14 +291,15 @@
   "lingua": "la",
   "original": "Per quod designatur, quod sacerdotes Christi eos per consensum tangere non debent neque accedere, qui peccatis sunt mortui. De quibus ait Salvator: Dimitte mortuos sepelire mortuos suos.",
   "fonte_url": "https://archive.org/details/operaomniainunum09deni",
-  "traducao_pt": "Isso significa que os sacerdotes de Cristo não devem tocar, pelo consentimento, os que estão mortos pelos pecados, nem aproximar-se deles desse modo. Deles diz o Salvador: Deixa que os mortos sepultem os seus mortos.",
+  "traducao_pt": "Isso significa que os sacerdotes de Cristo não devem tocar, pelo consentimento, os que estão mortos pelos pecados, nem aproximar-se deles desse modo. Deles diz o Salvador: «Deixa que os mortos sepultem os seus mortos».",
   "temas": [
    "pecado",
    "sacerdócio"
   ],
   "resumo": "Não se contaminar com o morto é não consentir com quem está morto pelo pecado.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Opera omnia, t. 9, Montreuil, 1900; OCR do archive.org"
  },
  {
   "id": "dionisio-ez44-26-27-sete-dias-de-penitencia",
@@ -296,9 +307,9 @@
   "autor_id": "Dionísio, o Cartuxo",
   "datas": "1402–1471",
   "titulo_autor": "monge cartuxo",
-  "obra": "Exposição sobre o profeta Ezequiel (Enarratio in Ezechielem prophetam)",
-  "passagem": "Sobre Ez 44",
-  "edicao": "Opera omnia, t. 9, Montreuil, 1900; OCR do archive.org",
+  "obra": "Comentário a Ezequiel (Enarratio in Ezechielem prophetam)",
+  "passagem": "sobre Ez 44,26-27",
+  "edicao": "Opera omnia, t. 9",
   "capitulo": 44,
   "trecho": "3",
   "versiculos": [
@@ -315,33 +326,35 @@
   ],
   "resumo": "Depois de purificado, ainda sete dias: a contrição pede obras de reparação.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Opera omnia, t. 9, Montreuil, 1900; OCR do archive.org"
  },
  {
   "id": "tomas-efesios-ez44-28-deus-e-a-heranca",
-  "autor": "Santo Tomás de Aquino",
-  "autor_id": "Santo Tomás de Aquino",
+  "autor": "São Tomás de Aquino",
+  "autor_id": "São Tomás de Aquino",
   "datas": "c. 1225–1274",
   "titulo_autor": "presbítero e doutor da Igreja",
   "obra": "Comentário à Carta aos Efésios (Super Epistolam ad Ephesios lectura)",
-  "passagem": "Cap. 5, lição 3",
-  "edicao": "Corpus Thomisticum",
+  "passagem": "cap. 5, lição 3, sobre Ef 5,5, citando Ez 44,28",
+  "edicao": "",
   "capitulo": 44,
   "trecho": "3",
   "versiculos": [
    28
   ],
   "lingua": "la",
-  "original": "Haereditas nostra consistit in fruitione Dei, nunc autem Deus aliter se fruitur, et nos eo; quia Deus seipso perfecte fruitur, quia seipsum perfecte cognoscit et totaliter diligit quantum cognoscibilis et diligibilis est.",
+  "original": "Caro et sanguis regnum Dei non possidebunt, id est Deum, qui dicit Ez. XLIV, v. 28: ego haereditas eorum. [...] Haereditas nostra consistit in fruitione Dei, nunc autem Deus aliter se fruitur, et nos eo; quia Deus seipso perfecte fruitur, quia seipsum perfecte cognoscit et totaliter diligit quantum cognoscibilis et diligibilis est.",
   "fonte_url": "https://www.corpusthomisticum.org/cep.html",
-  "traducao_pt": "A nossa herança consiste em gozar de Deus. Ora, Deus goza de si de um modo, e nós gozamos dele de outro, porque Deus goza de si mesmo perfeitamente, já que se conhece perfeitamente e se ama totalmente, tanto quanto é cognoscível e amável.",
+  "traducao_pt": "«A carne e o sangue não possuirão o reino de Deus», isto é, o próprio Deus, que diz em Ezequiel: «Eu sou a sua herança». [...] A nossa herança consiste em gozar de Deus. Ora, Deus goza de si de um modo, e nós gozamos dele de outro, porque Deus goza de si mesmo perfeitamente, já que se conhece perfeitamente e se ama totalmente, tanto quanto é cognoscível e amável.",
   "temas": [
    "herança",
    "vida eterna"
   ],
   "resumo": "«Eu sou a sua herança»: a herança é gozar do próprio Deus.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Corpus Thomisticum"
  },
  {
   "id": "lapide-ez44-30-bencao-que-repousa-na-casa",
@@ -349,9 +362,9 @@
   "autor_id": "Cornélio a Lápide",
   "datas": "1567–1637",
   "titulo_autor": "exegeta jesuíta",
-  "obra": "Comentário a Ezequiel (Commentaria in Ezechielem prophetam)",
-  "passagem": "Sobre Ez 44",
-  "edicao": "Paris, Vivès, t. XII, 1866; OCR do archive.org",
+  "obra": "Comentário ao profeta Ezequiel (Commentaria in Ezechielem prophetam)",
+  "passagem": "sobre Ez 44,30",
+  "edicao": "Paris, Vivès, t. XII, 1866",
   "capitulo": 44,
   "trecho": "3",
   "versiculos": [
@@ -367,7 +380,8 @@
   ],
   "resumo": "A bênção que «repousa» é abundância estável para quem oferece as primícias.",
   "relevancia": 1,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Paris, Vivès, t. XII, 1866; OCR do archive.org"
  },
  {
   "id": "lira-ez44-21-sobriedade-para-celebrar",
@@ -376,8 +390,8 @@
   "datas": "c. 1270–1349",
   "titulo_autor": "exegeta franciscano",
   "obra": "Exposição mística sobre Ezequiel (Postilla)",
-  "passagem": "Fim do livro de Ezequiel, sobre os sacerdotes (citado por Cornélio a Lápide)",
-  "edicao": "Lápide, Commentaria in Ezechielem, Paris, Vivès, t. XII, 1866; OCR do archive.org",
+  "passagem": "fim do livro de Ezequiel, sobre os sacerdotes, na citação de Cornélio a Lápide",
+  "edicao": "Paris, Vivès, t. XII, 1866",
   "capitulo": 44,
   "trecho": "3",
   "versiculos": [
@@ -393,7 +407,8 @@
   ],
   "resumo": "A proibição do vinho pede sobriedade, sobretudo a quem vai celebrar.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Lápide, Commentaria in Ezechielem, Paris, Vivès, t. XII, 1866; OCR do archive.org"
  },
  {
   "id": "lira-ez44-23-24-ciencia-da-escritura-para-ensinar",
@@ -402,8 +417,8 @@
   "datas": "c. 1270–1349",
   "titulo_autor": "exegeta franciscano",
   "obra": "Exposição mística sobre Ezequiel (Postilla)",
-  "passagem": "Fim do livro de Ezequiel, sobre os sacerdotes (citado por Cornélio a Lápide)",
-  "edicao": "Lápide, Commentaria in Ezechielem, Paris, Vivès, t. XII, 1866; OCR do archive.org",
+  "passagem": "fim do livro de Ezequiel, sobre os sacerdotes, na citação de Cornélio a Lápide",
+  "edicao": "Paris, Vivès, t. XII, 1866",
   "capitulo": 44,
   "trecho": "3",
   "versiculos": [
@@ -411,16 +426,17 @@
    24
   ],
   "lingua": "la",
-  "original": "doceant populum, quid sit mundum et immundum, et quod in dubiis determinent quid sit tenendum. Per quod designatur, quod in ministris Ecclesiae debet esse devotio, ad debite celebrandum divina; et sacrae Scripturae cognitio, ad docendum populum, quae sunt licita, et quae illicita, et ad determinandum quae in dubiis sint tenenda.",
+  "original": "dicitur quod celebrent divinum Officium, et quod doceant populum, quid sit mundum et immundum, et quod in dubiis determinent quid sit tenendum. Per quod designatur, quod in ministris Ecclesiae debet esse devotio, ad debite celebrandum divina; et sacrae Scripturae cognitio, ad docendum populum, quae sunt licita, et quae illicita, et ad determinandum quae in dubiis sint tenenda.",
   "fonte_url": "https://archive.org/details/commentariainscr12lapi",
-  "traducao_pt": "que ensinem ao povo o que é puro e o que é impuro, e que nas dúvidas decidam o que se deve seguir. Isso significa que nos ministros da Igreja deve haver devoção, para celebrarem como convém os mistérios divinos, e conhecimento da Sagrada Escritura, para ensinarem ao povo o que é lícito e o que é ilícito e decidirem o que se deve seguir nas dúvidas.",
+  "traducao_pt": "Diz-se que celebrem o ofício divino, que ensinem ao povo o que é puro e o que é impuro, e que nas dúvidas decidam o que se deve seguir. Isso significa que nos ministros da Igreja deve haver devoção, para celebrarem como convém os mistérios divinos, e conhecimento da Sagrada Escritura, para ensinarem ao povo o que é lícito e o que é ilícito e decidirem o que se deve seguir nas dúvidas.",
   "temas": [
    "ensino",
    "Escritura"
   ],
   "resumo": "Para ensinar e julgar, o ministro precisa de devoção e de conhecimento da Escritura.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Lápide, Commentaria in Ezechielem, Paris, Vivès, t. XII, 1866; OCR do archive.org"
  },
  {
   "id": "lira-ez44-31-nao-viver-de-rapina",
@@ -429,8 +445,8 @@
   "datas": "c. 1270–1349",
   "titulo_autor": "exegeta franciscano",
   "obra": "Exposição mística sobre Ezequiel (Postilla)",
-  "passagem": "Fim do livro de Ezequiel, sobre os sacerdotes (citado por Cornélio a Lápide)",
-  "edicao": "Lápide, Commentaria in Ezechielem, Paris, Vivès, t. XII, 1866; OCR do archive.org",
+  "passagem": "fim do livro de Ezequiel, sobre os sacerdotes, na citação de Cornélio a Lápide",
+  "edicao": "Paris, Vivès, t. XII, 1866",
   "capitulo": 44,
   "trecho": "3",
   "versiculos": [
@@ -439,13 +455,14 @@
   "lingua": "la",
   "original": "dicitur quod sacerdotes non comedant captum a bestia, nec per se mortuum. Per quod designatur, quod ministri Ecclesiae non debent de rapina, vel alio illicito vivere.",
   "fonte_url": "https://archive.org/details/commentariainscr12lapi",
-  "traducao_pt": "diz-se que os sacerdotes não comam o que foi apanhado por uma fera, nem o que morreu por si. Isso significa que os ministros da Igreja não devem viver de rapina ou de outro meio ilícito.",
+  "traducao_pt": "Diz-se que os sacerdotes não comam o que foi apanhado por uma fera, nem o que morreu por si. Isso significa que os ministros da Igreja não devem viver de rapina ou de outro meio ilícito.",
   "temas": [
    "honestidade",
    "sacerdócio"
   ],
   "resumo": "Não comer o animal despedaçado: não viver de rapina.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Lápide, Commentaria in Ezechielem, Paris, Vivès, t. XII, 1866; OCR do archive.org"
  }
 ]

@@ -45,5 +45,65 @@
   {"id": "n02", "v": 11, "apos": "bat", "texto": "O efá, para grãos, e o bat, para líquidos, valiam cerca de vinte e dois litros; o hômer, dez vezes mais.", "origem": "revista do projeto antigo"},
   {"id": "n03", "v": 25, "apos": "festa", "texto": "A festa das Tendas.", "origem": "revista do projeto antigo"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "porcao",
+     "titulo": "A terra dos sacerdotes: morar perto do templo e bastar-se com o justo",
+     "versiculos": [1, 3, 4, 8],
+     "itens": [
+      {"id": "jeronimo-ez45-1-porcao-santa-e-graus", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "sobre Ez 45,1-8 (PL 25)", "texto": "Tudo deve ser referido ao tempo presente e à Igreja que agora labuta no mundo e tem pressa de ir para o céu: que do mundo inteiro sejam escolhidos para a posse de Deus uns que possuam o santo, e outros, que tiverem progredido mais, que detenham o Santo dos Santos.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Unde ad praesens tempus, et ad Ecclesiam quae nunc laborat in mundo, et ad coelestia ire festinat, referenda sunt omnia, ut de universo mundo eligantur alii in possessionem Dei, qui sanctum possideant; alii, qui ad majora profecerint, teneant sancta sanctorum."},
+      {"id": "lapide-ez45-4-residencia-dos-pastores", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao profeta Ezequiel (Commentaria in Ezechielem prophetam)", "passagem": "sobre Ez 45,4 (Paris, Vivès, t. XII, 1866)", "texto": "Note-se este lugar, no sentido moral, em favor da residência dos pastores e dos sacerdotes, pois Deus quis que eles residissem e morassem aqui, em volta do templo.", "link": "https://archive.org/details/commentariainscr12lapi", "original": "Nota moraliter hunc locum pro residentia Pastorum et Sacerdotum, utpote quos Deus hic in circuitu templi residere et habitare voluit."},
+      {"id": "teodoreto-ez45-8-bastar-se-sem-oprimir", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)", "passagem": "sobre Ez 45,1-8 (PG 81)", "texto": "Manda também que se separe uma terra nos arredores para os sacerdotes […] para que, diz ele, tendo os dízimos, as primícias, os primogênitos, as porções reservadas dos sacrifícios e o sustento que vem da terra, se contentem com o que é justo, não desejem mais e não façam injustiça ao povo, desfrutando do suficiente.", "link": "https://web.archive.org/web/2024id_/https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf", "original": "Κελεύει δὲ καὶ γῆν τινα ἀφορισθῆναι προάστειον τοῖς ἱερεῦσι· [...] ὥστε, φησὶν, ἔχοντας αὐτοὺς τὰς δεκάτας, καὶ τὰς ἀπαρχὰς, καὶ τὰ πρωτότοκα, καὶ τῶν θυσιῶν τὰς ἀφωρισμένας μοίρας, καὶ τὴν ἀπὸ τῆς γῆς παραψυχὴν, στέργειν τὸ δίκαιον, καὶ τοῦ πλείονος μὴ ἐφίεσθαι, μηδὲ ἀδικεῖν τὸν λαὸν, τῆς αὐταρκείας ἀπολαύοντας."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "principes",
+     "titulo": "«Basta, príncipes de Israel!»: os chefes que oprimem o povo",
+     "versiculos": [9],
+     "itens": [
+      {"id": "jeronimo-ez45-9-principes-da-igreja-servir", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "sobre Ez 45,9 (PL 25)", "texto": "Este preceito poderá aplicar-se também aos nossos chefes, que, à maneira do Faraó e dos egípcios, oprimem com o seu poder os filhos de Israel e não se lembram do que está escrito: «Fizeram-te chefe? Não te exaltes; sê no meio deles como um deles».", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Caeterum et nostris principibus praeceptum poterit coaptari, qui in morem Pharaonis, et Aegyptiorum opprimunt filios Israel per potentiam, nec meminerunt scriptum: Ducem te constituerunt, ne eleveris: sed esto inter eos quasi unus ex ipsis"},
+      {"id": "dionisio-ez45-9-principes-nao-tiranos", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário a Ezequiel (Enarratio in Ezechielem prophetam)", "passagem": "sobre Ez 45,8-9 (Opera omnia, t. 9)", "texto": "«Deixai a iniquidade e as rapinas, praticai o direito e a justiça.» […] Quem dera os príncipes cristãos atentassem nessas palavras e as cumprissem! Alguns deles, que não são verdadeiros príncipes, mas tiranos, oprimem pelo poder os pobres e os súditos, despojam-nos pela violência e, por avareza, sobrecarregam-nos de cobranças.", "link": "https://archive.org/details/operaomniainunum09deni", "original": "Iniquitatem et rapinas intermittite, iudicium et iustitiam facite; [...] Utinam principes christiani ista adverterent et implerent. Quorum nonnulli, non vere principes, sed tyranni, pauperes et subiectos per potentiam opprimunt, per violentiam spoliant, per avaritiam exactionibus gravant."}
+     ]
+    },
+    {
+     "id": "balancas",
+     "titulo": "«Tende balanças justas»: a justiça no comércio e nas palavras",
+     "versiculos": [10],
+     "itens": [
+      {"id": "teodoreto-ez45-10-uma-so-medida", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)", "passagem": "sobre Ez 45,10 (PG 81)", "texto": "Depois legisla sobre balanças, pesos e medidas, e diz que também estas coisas sejam honradas com a igualdade e a justiça, e manda que seja uma só a medida de entrada e de saída.", "link": "https://web.archive.org/web/2024id_/https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf", "original": "Εἶτα περὶ ζυγῶν, καὶ σταθμῶν, καὶ μέτρων νομοθετεῖ, καὶ λέγει καὶ ταῦτα ἰσότητι καὶ τῷ δικαίῳ τιμᾶσθαι, καὶ παρακελεύεται εἰσόδου καὶ ἐξόδου ἓν εἶναι μέτρον."},
+      {"id": "lapide-ez45-10-medidas-justas-dever-de-quem-governa", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao profeta Ezequiel (Commentaria in Ezechielem prophetam)", "passagem": "sobre Ez 45,10 (Paris, Vivès, t. XII, 1866)", "texto": "Cabe ao príncipe fixar o valor dos pesos e das medidas e cuidar que as pessoas os mantenham justos. É o que exige a justiça pública na compra e na venda; se ela é violada, toda a sociedade se perturba e se confunde.", "link": "https://archive.org/details/commentariainscr12lapi", "original": "Principis enim est definire ponderum et mensurarum quantitatem, ac curare ut ea ab hominibus aequa servetur. Hoc enim exigit iustitia publica in emendo et vendendo, quae si violetur, tota respublica turbatur et confunditur."},
+      {"id": "jeronimo-ez45-10-balanca-em-tudo", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "sobre Ez 45,10 (PL 25)", "texto": "Isso devemos observar não só no comércio e no trato da vida de cada dia: em tudo se deve guardar a justiça, pois a Escritura diz: «Farás para as tuas palavras balança e peso», de modo que nas palavras, nas obras e nos pensamentos façamos tudo com peso e razão.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Quod quidem non solum in commerciis, et in usu quotidianae vitae nobis est observandum, sed in omnibus custodienda justitia, dicente Scriptura: Sermonibus tuis facies stateram, et appendiculum, ut et in verbis, et in opere, et cogitationibus, omnia pondere et ratione faciamus."}
+     ]
+    }
+   ]
+  },
+  "4": {
+   "temas": [
+    {
+     "id": "sangue",
+     "titulo": "O sangue nos batentes: o perdão dos pecados de ignorância",
+     "versiculos": [18, 19, 20],
+     "itens": [
+      {"id": "jeronimo-ez45-20-pecado-por-ignorancia", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Diálogo contra os pelagianos (Dialogus contra Pelagianos)", "passagem": "livro II, sobre Ez 45,18-25 (PL 23)", "texto": "Na parte final de Ezequiel, onde, pela construção do templo situado no monte, se narram muitos mistérios da Igreja que haveria de vir depois de muitos séculos, no primeiro e no sétimo dia do primeiro mês oferecem-se vítimas pelo pecado de todos, naquilo em que pecaram por erro ou ignorância. Também nos sete dias da Páscoa se imola sempre um bode pelo pecado.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.DiCoPe", "original": "In Ezechiel extrema parte, ubi per aedificium Templi in monte siti, Ecclesiae multa post saecula futurae sacramenta narrantur, primo et septimo die mensis primi offeruntur victimae pro peccato [ Al. peccatis] omnium, in quo per errorem, aut ignorantiam peccaverunt. Septem quoque diebus Paschae, hircus semper pro peccato mactatur."},
+      {"id": "jeronimo-ez45-19-sangue-nos-quatro-cantos", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "sobre Ez 45,19 (PL 25)", "texto": "Esse sangue é precioso, e por ele somos redimidos na paixão do Senhor Salvador; alimentamo-nos da sua carne e bebemos o seu sangue; com ele são tocados os quatro cantos do degrau do altar […] Todos os elementos do mundo são santificados por este sangue.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Sanguis autem ipse est pretiosus in quo redimimur in passione Domini Salvatoris; cujus carnibus alimur, et cruore potamur; quo tanguntur quatuor anguli crepidinis altaris, [...] Universa enim mundi elementa hoc sanguine sanctificantur:"}
+     ]
+    },
+    {
+     "id": "pascoa",
+     "titulo": "A Páscoa: Cristo, o príncipe que se oferece por todo o povo",
+     "versiculos": [21, 22],
+     "itens": [
+      {"id": "jeronimo-ez45-22-principe-oferece-por-si-e-por-todos", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "sobre Ez 45,21-24 (PL 25)", "texto": "Então comemos durante sete dias os pães sem fermento, no repouso e na segurança de todas as coisas, quando, destruindo o fermento da malícia e da maldade, comemos os ázimos da sinceridade e da verdade, enquanto o nosso príncipe oferece por nós todas estas coisas, e primeiro por si mesmo. Pois assumiu um corpo humano, e pelo pecado destruiu o pecado, ele que sofre por nós e carrega as nossas enfermidades.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Tunc comedimus septem diebus azyma in requie et securitate rerum omnium, quando fermentum malitiae, et nequitiae destruentes, manducamus azyma sinceritatis et veritatis, principe nostro cuncta haec pro nobis offerente, et primum pro seipso. Suscepit enim corpus humanum, et per peccatum destruxit peccatum, qui pro nobis dolet, et portat infirmitates nostras"},
+      {"id": "dionisio-ez45-22-principe-oferece-cristo", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário a Ezequiel (Enarratio in Ezechielem prophetam)", "passagem": "sobre Ez 45,22 (Opera omnia, t. 9)", "texto": "«E o príncipe oferecerá naquele dia», isto é, no dia em que Cristo, nossa Páscoa, foi imolado. Todo sacerdote ou príncipe oferecerá por si e por todo o povo que lhe está confiado um novilho pelo pecado, isto é, o corpo de Cristo, ou o próprio Cristo, que, segundo Gregório, foi morto por nós como um novilho; o seu corpo é oferecido a Deus quando se recorda com devoção a paixão de Cristo.", "link": "https://archive.org/details/operaomniainunum09deni", "original": "Et faciet princeps in die illa, id est, in die qua Christus immolatus est pascha nostrum, offeret quicumque sacerdos seu princeps pro se et universo populo sibi subiecto, vitulum pro peccato, videlicet corpus Christi, vel Christum, qui instar vituli pro nobis, secundum Gregorium, est occisus: cuius corpus Deo offertur, dum Christi passio devote recolitur"}
+     ]
+    }
+   ]
+  }
+ }
 }

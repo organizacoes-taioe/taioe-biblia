@@ -7,7 +7,7 @@
   "titulo_autor": "presbítero capuchinho e doutor da Igreja",
   "obra": "Sermões dominicais (Dominicalia)",
   "passagem": "Domingo XIX depois de Pentecostes, I",
-  "edicao": "Opera omnia, vol. VIII, Pádua; OCR do archive.org",
+  "edicao": "",
   "capitulo": 41,
   "trecho": "3",
   "versiculos": [
@@ -24,7 +24,8 @@
   ],
   "resumo": "As duas faces do querubim mostram a clemência e a firmeza de quem governa.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Opera omnia, vol. VIII, Pádua; OCR do archive.org"
  },
  {
   "id": "lourenco-quaresma-ez41-19-cristo-manso-zeloso",
@@ -33,8 +34,8 @@
   "datas": "1559–1619",
   "titulo_autor": "presbítero capuchinho e doutor da Igreja",
   "obra": "Sermões quaresmais (Quadragesimale secundum)",
-  "passagem": "Segunda-feira, sobre a purificação do templo (vol. V, parte II)",
-  "edicao": "Opera omnia, vol. V/2, Pádua; OCR do archive.org",
+  "passagem": "segunda-feira, sobre a purificação do templo",
+  "edicao": "Opera omnia, vol. V, parte II",
   "capitulo": 41,
   "trecho": "3",
   "versiculos": [
@@ -50,7 +51,8 @@
   ],
   "resumo": "Homem e leão: Cristo é ao mesmo tempo manso e cheio de zelo.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Opera omnia, vol. V/2, Pádua; OCR do archive.org"
  },
  {
   "id": "dionisio-ez41-11-duas-portas-norte-e-sul",
@@ -58,9 +60,9 @@
   "autor_id": "Dionísio, o Cartuxo",
   "datas": "1402–1471",
   "titulo_autor": "monge cartuxo",
-  "obra": "Exposição sobre o profeta Ezequiel (Enarratio in Ezechielem prophetam)",
-  "passagem": "Sobre Ez 41",
-  "edicao": "Opera omnia, t. 9, Montreuil, 1900; OCR do archive.org",
+  "obra": "Comentário a Ezequiel (Enarratio in Ezechielem prophetam)",
+  "passagem": "sobre Ez 41,11",
+  "edicao": "Opera omnia, t. 9",
   "capitulo": 41,
   "trecho": "2",
   "versiculos": [
@@ -76,7 +78,8 @@
   ],
   "resumo": "As portas para norte e sul: a oração está aberta aos fervorosos e aos frios.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Opera omnia, t. 9, Montreuil, 1900; OCR do archive.org"
  },
  {
   "id": "dionisio-ez41-22-altar-de-madeira-humildade",
@@ -84,9 +87,9 @@
   "autor_id": "Dionísio, o Cartuxo",
   "datas": "1402–1471",
   "titulo_autor": "monge cartuxo",
-  "obra": "Exposição sobre o profeta Ezequiel (Enarratio in Ezechielem prophetam)",
-  "passagem": "Sobre Ez 41",
-  "edicao": "Opera omnia, t. 9, Montreuil, 1900; OCR do archive.org",
+  "obra": "Comentário a Ezequiel (Enarratio in Ezechielem prophetam)",
+  "passagem": "sobre Ez 41,22",
+  "edicao": "Opera omnia, t. 9",
   "capitulo": 41,
   "trecho": "3",
   "versiculos": [
@@ -95,13 +98,14 @@
   "lingua": "la",
   "original": "quod cornua, latera et longitudo altaris, lignea erant, quid innuit, nisi quod tota spiritualis fabricae nostrae erectio, in humilitate semper figi atque persistere debet, ne vento elationis, ignis nostrae devotionis exsuffletur?",
   "fonte_url": "https://archive.org/details/operaomniainunum09deni",
-  "traducao_pt": "o fato de serem de madeira os cantos, os lados e o comprimento do altar, que outra coisa indica senão que todo o levantar do nosso edifício espiritual deve sempre firmar-se e permanecer na humildade, para que o vento da soberba não apague o fogo da nossa devoção?",
+  "traducao_pt": "O fato de serem de madeira os cantos, os lados e o comprimento do altar, que outra coisa indica senão que todo o levantar do nosso edifício espiritual deve sempre firmar-se e permanecer na humildade, para que o vento da soberba não apague o fogo da nossa devoção?",
   "temas": [
    "humildade",
    "altar"
   ],
   "resumo": "O altar de madeira ensina que a vida espiritual se firma na humildade.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Opera omnia, t. 9, Montreuil, 1900; OCR do archive.org"
  }
 ]
