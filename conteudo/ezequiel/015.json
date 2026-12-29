@@ -1,0 +1,22 @@
+{
+ "livro": "ezequiel",
+ "cap": 15,
+ "estado": "em revisão",
+ "atualizado": "2026-12-29",
+ "trechos": [
+  {"id": "1", "titulo": "A videira inútil", "de": 1}
+ ],
+ "texto": [
+  {"s": "A videira inútil"},
+  {"v": 1, "t": "A palavra do Senhor me foi dirigida:"},
+  {"v": 2, "l": ["Filho do homem, em que é melhor a madeira da videira", "do que qualquer ramo", "entre as árvores do bosque?"], "np": 1},
+  {"v": 3, "l": ["Tira-se dela madeira", "para fazer alguma obra?", "Ou faz-se dela uma estaca", "para pendurar algum utensílio?"]},
+  {"v": 4, "l": ["Eis que foi lançada ao fogo para ser consumida;", "o fogo consumiu as duas pontas,", "e o meio ficou queimado;", "servirá ainda para alguma obra?"], "np": 1},
+  {"v": 5, "l": ["Mesmo quando estava inteira,", "não servia para nenhuma obra;", "quanto menos agora, que o fogo a devorou e queimou,", "se poderá fazer dela alguma obra!"]},
+  {"v": 6, "l": ["Por isso assim diz o Senhor Deus:", "Como a madeira da videira entre as árvores do bosque,", "que eu entreguei ao fogo para ser consumida,", "assim entregarei os habitantes de Jerusalém."], "np": 1},
+  {"v": 7, "l": ["Voltarei o rosto contra eles:", "escaparam do fogo,", "mas o fogo os devorará.", "E sabereis que eu sou o Senhor,", "quando voltar o rosto contra eles"]},
+  {"v": 8, "l": ["e fizer da terra um lugar desolado e deserto,", "porque foram infiéis,", "oráculo do Senhor Deus."]}
+ ],
+ "notas": [],
+ "comentarios": {}
+}

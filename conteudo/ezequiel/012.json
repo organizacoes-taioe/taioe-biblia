@@ -1,0 +1,49 @@
+{
+ "livro": "ezequiel",
+ "cap": 12,
+ "estado": "em revisão",
+ "atualizado": "2026-12-29",
+ "trechos": [
+  {"id": "1", "titulo": "A bagagem do exilado", "de": 1},
+  {"id": "2", "titulo": "O pão comido com tremor", "de": 17},
+  {"id": "3", "titulo": "As visões se cumprirão", "de": 21}
+ ],
+ "texto": [
+  {"s": "A bagagem do exilado"},
+  {"v": 1, "t": "A palavra do Senhor me foi dirigida:"},
+  {"v": 2, "t": "Filho do homem, tu moras no meio de uma casa rebelde, que tem olhos para ver e não vê, ouvidos para ouvir e não ouve, porque é uma casa rebelde."},
+  {"v": 3, "t": "Tu, pois, filho do homem, prepara a bagagem de exilado e parte de dia, diante dos seus olhos; partirás do lugar onde estás para outro lugar, diante dos seus olhos; talvez vejam, pois são uma casa rebelde."},
+  {"v": 4, "t": "Levarás para fora a tua bagagem, como bagagem de exilado, de dia, diante dos seus olhos; e tu sairás à tarde, diante deles, como sai quem vai para o exílio."},
+  {"v": 5, "t": "Diante dos seus olhos, abre um buraco na parede e leva por ele a bagagem para fora;"},
+  {"v": 6, "t": "diante deles, tu a carregarás nos ombros e a levarás para fora na escuridão; cobrirás o rosto, para não ver a terra, pois fiz de ti um sinal para a casa de Israel."},
+  {"v": 7, "t": "Fiz como o Senhor me tinha ordenado: levei para fora de dia a minha bagagem, como bagagem de exilado; à tarde, abri com a mão um buraco na parede e a levei para fora na escuridão, carregando-a nos ombros diante dos seus olhos.", "np": 1},
+  {"v": 8, "t": "De manhã, a palavra do Senhor me foi dirigida:", "np": 1},
+  {"v": 9, "t": "Filho do homem, a casa de Israel, essa casa rebelde, não te perguntou: Que estás fazendo?"},
+  {"v": 10, "t": "Dize-lhes: Assim diz o Senhor Deus: Este oráculo diz respeito ao príncipe que está em Jerusalém e a toda a casa de Israel que está nela."},
+  {"v": 11, "t": "Dize: Eu sou para vós um sinal. Como eu fiz, assim lhes será feito: irão para o exílio, para o cativeiro."},
+  {"v": 12, "t": "O príncipe que está no meio deles carregará a bagagem nos ombros, na escuridão, e sairá; abrirão um buraco na parede para passar por ele; ele cobrirá o rosto, para não ver a terra com os olhos."},
+  {"v": 13, "t": "Estenderei sobre ele a minha rede, e ele será apanhado no meu laço; eu o levarei para a Babilônia, à terra dos caldeus; mas ele não a verá, e lá morrerá."},
+  {"v": 14, "t": "Todos os que o rodeiam, a sua guarda e todas as suas tropas, eu os espalharei a todos os ventos e desembainharei a espada atrás deles."},
+  {"v": 15, "t": "E saberão que eu sou o Senhor, quando os dispersar entre as nações e os espalhar pelos países."},
+  {"v": 16, "t": "Mas deixarei alguns deles escapar da espada, da fome e da peste, para que contem todas as suas abominações entre as nações para onde forem; e saberão que eu sou o Senhor."},
+  {"s": "O pão comido com tremor"},
+  {"v": 17, "t": "A palavra do Senhor me foi dirigida:"},
+  {"v": 18, "t": "Filho do homem, come o teu pão com tremor e bebe a tua água com agitação e ansiedade."},
+  {"v": 19, "t": "E dirás ao povo da terra: Assim diz o Senhor Deus aos habitantes de Jerusalém, na terra de Israel: Comerão o seu pão com ansiedade e beberão a sua água com angústia, porque a sua terra será despojada de tudo o que a enche, por causa da violência de todos os que nela habitam;"},
+  {"v": 20, "t": "as cidades habitadas serão devastadas, e a terra se tornará um deserto; e sabereis que eu sou o Senhor."},
+  {"s": "As visões se cumprirão"},
+  {"v": 21, "t": "A palavra do Senhor me foi dirigida:"},
+  {"v": 22, "t": "Filho do homem, que provérbio é este que tendes na terra de Israel: Os dias se prolongam, e toda visão falha?"},
+  {"v": 23, "t": "Por isso dize-lhes: Assim diz o Senhor Deus: Farei cessar este provérbio, e não se repetirá mais em Israel. Dize-lhes antes: Estão próximos os dias e o cumprimento de toda visão."},
+  {"v": 24, "t": "Pois não haverá mais visão vazia nem adivinhação enganosa no meio da casa de Israel,"},
+  {"v": 25, "t": "porque eu, o Senhor, falarei; a palavra que eu disser se cumprirá, e não será mais adiada; mas nos vossos dias, casa rebelde, direi uma palavra e a cumprirei, oráculo do Senhor Deus."},
+  {"v": 26, "t": "A palavra do Senhor me foi dirigida:", "np": 1},
+  {"v": 27, "t": "Filho do homem, eis que a casa de Israel diz: A visão que este homem tem é para dias distantes, e ele profetiza para tempos longínquos."},
+  {"v": 28, "t": "Por isso dize-lhes: Assim diz o Senhor Deus: Nenhuma das minhas palavras será mais adiada; a palavra que eu disser se cumprirá, oráculo do Senhor Deus."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 10, "apos": "príncipe", "texto": "O rei Sedecias, posto no trono de Jerusalém pelo rei da Babilônia.", "origem": "revista do projeto antigo"},
+  {"id": "n02", "v": 13, "apos": "verá", "texto": "Sedecias fugiu de Jerusalém de noite e foi apanhado; furaram-lhe os olhos antes de o levarem para a Babilônia.", "origem": "revista do projeto antigo"}
+ ],
+ "comentarios": {}
+}

@@ -1,0 +1,47 @@
+{
+ "livro": "ezequiel",
+ "cap": 11,
+ "estado": "em revisão",
+ "atualizado": "2026-12-29",
+ "trechos": [
+  {"id": "1", "titulo": "Contra os chefes do povo", "de": 1},
+  {"id": "2", "titulo": "Um coração novo para os exilados", "de": 14},
+  {"id": "3", "titulo": "A glória do Senhor deixa a cidade", "de": 22}
+ ],
+ "texto": [
+  {"s": "Contra os chefes do povo"},
+  {"v": 1, "t": "O espírito me levantou e me levou à porta oriental da casa do Senhor, a que dá para o nascer do sol; e eis que à entrada da porta havia vinte e cinco homens, e vi no meio deles Jezonias, filho de Azur, e Feltias, filho de Banaías, chefes do povo."},
+  {"v": 2, "t": "Ele me disse: Filho do homem, estes são os homens que tramam a iniquidade e dão maus conselhos nesta cidade,"},
+  {"v": 3, "t": "dizendo: Não está perto o tempo de construir casas; a cidade é a panela, e nós somos a carne."},
+  {"v": 4, "t": "Por isso profetiza contra eles; profetiza, filho do homem."},
+  {"v": 5, "t": "O espírito do Senhor caiu sobre mim e me disse: Fala. Assim diz o Senhor: É assim que falais, casa de Israel, e eu conheço os pensamentos do vosso espírito."},
+  {"v": 6, "t": "Multiplicastes os mortos nesta cidade e enchestes as suas ruas de cadáveres."},
+  {"v": 7, "t": "Por isso assim diz o Senhor Deus: Os mortos que deixastes no meio dela, eles são a carne, e ela é a panela; mas a vós eu farei sair do meio dela."},
+  {"v": 8, "t": "Temeis a espada, e é a espada que farei vir sobre vós, oráculo do Senhor Deus."},
+  {"v": 9, "t": "Eu vos farei sair do meio dela, vos entregarei nas mãos de estrangeiros e executarei em vós os meus julgamentos."},
+  {"v": 10, "t": "Caireis pela espada; eu vos julgarei nas fronteiras de Israel, e sabereis que eu sou o Senhor."},
+  {"v": 11, "t": "A cidade não será para vós uma panela, nem vós sereis a carne dentro dela: eu vos julgarei nas fronteiras de Israel;"},
+  {"v": 12, "t": "e sabereis que eu sou o Senhor, cujos estatutos não seguistes e cujas normas não cumpristes, mas agistes segundo as normas das nações que vos rodeiam."},
+  {"v": 13, "t": "Enquanto eu profetizava, Feltias, filho de Banaías, morreu. Caí com o rosto por terra e gritei em alta voz: Ah, Senhor Deus! Vais exterminar o resto de Israel?", "np": 1},
+  {"s": "Um coração novo para os exilados"},
+  {"v": 14, "t": "A palavra do Senhor me foi dirigida:"},
+  {"v": 15, "t": "Filho do homem, os teus irmãos, os teus irmãos, os homens da tua parentela e toda a casa de Israel, todos eles, são aqueles de quem os habitantes de Jerusalém disseram: Ficai longe do Senhor; é a nós que esta terra foi dada em propriedade."},
+  {"v": 16, "t": "Por isso assim diz o Senhor Deus: Sim, eu os afastei para longe entre as nações e os dispersei pelos países; mas fui para eles, por pouco tempo, um santuário nos países para onde foram."},
+  {"v": 17, "t": "Por isso dize: Assim diz o Senhor Deus: Eu vos reunirei dentre os povos, vos juntarei dos países para onde fostes dispersos e vos darei a terra de Israel."},
+  {"v": 18, "t": "Eles voltarão para lá e tirarão dela todas as suas coisas detestáveis e todas as suas abominações."},
+  {"v": 19, "t": "Eu lhes darei um só coração e porei no seu íntimo um espírito novo; tirarei do seu corpo o coração de pedra e lhes darei um coração de carne,"},
+  {"v": 20, "t": "para que andem nos meus estatutos, guardem as minhas normas e as cumpram; eles serão o meu povo, e eu serei o seu Deus."},
+  {"v": 21, "t": "Mas aqueles cujo coração segue as suas coisas detestáveis e as suas abominações, farei cair sobre a cabeça deles o seu procedimento, oráculo do Senhor Deus.", "np": 1},
+  {"s": "A glória do Senhor deixa a cidade"},
+  {"v": 22, "t": "Os querubins levantaram as asas, e as rodas com eles; e a glória do Deus de Israel estava sobre eles, no alto."},
+  {"v": 23, "t": "A glória do Senhor se elevou do meio da cidade e parou sobre o monte que está a oriente da cidade."},
+  {"v": 24, "t": "O espírito me levantou e me levou à Caldeia, aos deportados, em visão, pelo espírito de Deus; e a visão que eu tinha tido se afastou de mim.", "np": 1},
+  {"v": 25, "t": "E contei aos deportados todas as palavras que o Senhor me tinha mostrado."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 3, "apos": "carne", "texto": "Os que ficaram em Jerusalém se julgavam protegidos pela cidade, como a carne dentro da panela.", "origem": "revista do projeto antigo"},
+  {"id": "n02", "v": 10, "apos": "Israel", "texto": "Depois da queda de Jerusalém, os chefes foram levados ao rei da Babilônia em Rebla, na fronteira do norte, e mortos ali.", "origem": "revista do projeto antigo"},
+  {"id": "n03", "v": 23, "apos": "monte", "texto": "O monte das Oliveiras.", "origem": "revista do projeto antigo"}
+ ],
+ "comentarios": {}
+}
