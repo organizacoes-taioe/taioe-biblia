@@ -5,7 +5,7 @@
   "autor_id": "Santo Antônio de Pádua",
   "datas": "1195–1231",
   "titulo_autor": "frade franciscano, pregador, Doutor da Igreja",
-  "obra": "Sermões dominicais e festivos (Sermones)",
+  "obra": "Sermões dominicais e festivos (Sermones dominicales et festivi)",
   "passagem": "Domingo X depois de Pentecostes",
   "edicao": "Sermones dominicales et festivi, ed. crítica, Pádua, 1979 (texto em Documenta Catholica Omnia)",
   "capitulo": 21,
@@ -32,7 +32,7 @@
   "autor_id": "Santo Antônio de Pádua",
   "datas": "1195–1231",
   "titulo_autor": "frade franciscano, pregador, Doutor da Igreja",
-  "obra": "Sermões dominicais e festivos (Sermones)",
+  "obra": "Sermões dominicais e festivos (Sermones dominicales et festivi)",
   "passagem": "Domingo VIII depois de Pentecostes, n. 5",
   "edicao": "Sermones dominicales et festivi, ed. crítica, Pádua, 1979 (texto em Documenta Catholica Omnia)",
   "capitulo": 21,
@@ -83,9 +83,9 @@
   "autor_id": "Jacques-Bénigne Bossuet",
   "datas": "1627–1704",
   "titulo_autor": "bispo de Meaux",
-  "obra": "Obras oratórias (Œuvres oratoires)",
-  "passagem": "t. VI, palavras sobre a morte da rainha, com Ez 21,9-10 da Vulgata",
-  "edicao": "ed. Lebarq, t. VI (OCR do archive.org)",
+  "obra": "Oração fúnebre de Maria Teresa da Áustria (Oraison funèbre de Marie-Thérèse d’Autriche)",
+  "passagem": "fim do discurso",
+  "edicao": "ed. Lebarq, t. VI",
   "capitulo": 21,
   "trecho": 2,
   "versiculos": [
@@ -102,7 +102,8 @@
   ],
   "resumo": "O brilho da espada é o aviso: antecipar o golpe com a penitência.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "ed. Lebarq, t. VI (OCR do archive.org)"
  },
  {
   "id": "afonso-sermoes-compendiados-espada-nao-volta",
@@ -111,7 +112,7 @@
   "datas": "1696–1787",
   "titulo_autor": "bispo de Sant'Agata dei Goti, fundador dos Redentoristas, Doutor da Igreja",
   "obra": "Sermões compendiados (Sermoni compendiati)",
-  "passagem": "sermão sobre a pena sem fim, com Ez 21,5 da Vulgata",
+  "passagem": "sermão sobre a eternidade da pena",
   "edicao": "Opera omnia italiana (IntraText)",
   "capitulo": 21,
   "trecho": 1,
@@ -121,7 +122,7 @@
   "lingua": "it",
   "original": "Il dannato è così ostinato nel suo peccato, che se anche Dio gli offerisse il perdono, lo ricuserebbe per l'odio che verso Dio conserva. [...] E perciò il castigo de' reprobi si chiama una spada, una vendetta che è irrevocabile",
   "fonte_url": "https://www.intratext.com/IXT/ITASA0000/_P32H.HTM#2ZTCM",
-  "traducao_pt": "O condenado está tão obstinado no seu pecado que, mesmo que Deus lhe oferecesse o perdão, ele o recusaria pelo ódio que conserva contra Deus. [...] E por isso o castigo dos réprobos se chama uma espada, uma vingança que é irrevogável",
+  "traducao_pt": "O condenado está tão obstinado no seu pecado que, mesmo que Deus lhe oferecesse o perdão, ele o recusaria pelo ódio que conserva contra Deus. [...] E por isso o castigo dos réprobos se chama uma espada, uma vingança que é irrevogável.",
   "temas": [
    "juízo final",
    "obstinação"
@@ -138,7 +139,7 @@
   "titulo_autor": "monge cartuxo, teólogo e comentador da Bíblia",
   "obra": "Comentário sobre o profeta Ezequiel (Enarratio in Ezechielem prophetam)",
   "passagem": "sobre Ez 21,8-9, art. XXV-XXVI",
-  "edicao": "Opera omnia, t. 9, Montreuil, 1900 (OCR, sem conferência na imagem)",
+  "edicao": "Opera omnia, t. 9, Montreuil, 1900",
   "capitulo": 21,
   "trecho": 1,
   "versiculos": [
@@ -148,14 +149,15 @@
   "lingua": "la",
   "original": "Nec istud repugnat divinae justitiae, quia frequenter Deus temporaliter affligit electos sine eorum demerito, sicut Job et Tobiam: non tamen sine rationabili causa, quoniam ordinat eis adversa hujusmodi ad gratiam ampliorem in via [...]",
   "fonte_url": "https://archive.org/details/operaomniainunum09deni",
-  "traducao_pt": "Isto não repugna à justiça divina, porque muitas vezes Deus aflige neste tempo os eleitos sem que o tenham merecido, como a Jó e a Tobias; não, porém, sem causa razoável, pois ordena para eles essas adversidades a uma graça maior nesta vida [...]",
+  "traducao_pt": "Isto não repugna à justiça divina, porque muitas vezes Deus aflige neste tempo os eleitos sem que o tenham merecido, como a Jó e a Tobias; não, porém, sem causa razoável, pois ordena para eles essas adversidades a uma graça maior nesta vida.",
   "temas": [
    "sofrimento do justo",
    "providência"
   ],
   "resumo": "Quando a espada alcança também o justo, Deus ordena a provação a uma graça maior.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Opera omnia, t. 9, Montreuil, 1900 (OCR, sem conferência na imagem)"
  },
  {
   "id": "dionisio-enarratio-ez21-gemido-do-profeta",
@@ -165,7 +167,7 @@
   "titulo_autor": "monge cartuxo, teólogo e comentador da Bíblia",
   "obra": "Comentário sobre o profeta Ezequiel (Enarratio in Ezechielem prophetam)",
   "passagem": "sobre Ez 21,11-12, art. XXVI",
-  "edicao": "Opera omnia, t. 9, Montreuil, 1900 (OCR, sem conferência na imagem)",
+  "edicao": "Opera omnia, t. 9, Montreuil, 1900",
   "capitulo": 21,
   "trecho": 1,
   "versiculos": [
@@ -181,7 +183,8 @@
   ],
   "resumo": "O profeta é mandado gemer até perder as forças, diante dos outros.",
   "relevancia": 1,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Opera omnia, t. 9, Montreuil, 1900 (OCR, sem conferência na imagem)"
  },
  {
   "id": "lapide-ez21-coroa-humildes-soberbos",
@@ -191,7 +194,7 @@
   "titulo_autor": "jesuíta, comentador de toda a Bíblia",
   "obra": "Comentário sobre o profeta Ezequiel (Commentaria in Ezechielem prophetam)",
   "passagem": "sobre Ez 21,31",
-  "edicao": "Commentaria in Ezechielem prophetam, Paris, Vivès, t. XII, 1866 (OCR, sem conferência na imagem)",
+  "edicao": "Commentaria in Ezechielem prophetam, Paris, Vivès, t. XII, 1866",
   "capitulo": 21,
   "trecho": 3,
   "versiculos": [
@@ -207,6 +210,7 @@
   ],
   "resumo": "A honra segue quem a evita e foge de quem a ambiciona.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Commentaria in Ezechielem prophetam, Paris, Vivès, t. XII, 1866 (OCR, sem conferência na imagem)"
  }
 ]

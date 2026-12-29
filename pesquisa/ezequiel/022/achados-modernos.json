@@ -6,8 +6,8 @@
   "datas": "1786–1859",
   "titulo_autor": "cura de Ars",
   "obra": "Sermões (Sermons)",
-  "passagem": "Sermão para a festa do santo padroeiro",
-  "edicao": "Sermons du vénérable J.-B.-M. Vianney (OCR; três erros de leitura corrigidos)",
+  "passagem": "sermão para a festa do santo padroeiro",
+  "edicao": "Sermons du vénérable J.-B.-M. Vianney",
   "capitulo": 22,
   "trecho": 3,
   "versiculos": [
@@ -23,7 +23,8 @@
   ],
   "resumo": "O santo padroeiro é o homem que se põe na brecha pela paróquia.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Sermons du vénérable J.-B.-M. Vianney (OCR; três erros de leitura corrigidos)"
  },
  {
   "id": "granada-vida-avila-sacerdotes-brecha",
@@ -33,7 +34,7 @@
   "titulo_autor": "dominicano espanhol, pregador e escritor espiritual",
   "obra": "Vida do padre mestre João de Ávila (Vida del Padre Maestro Juan de Ávila)",
   "passagem": "parte sobre o preparo para a Missa, antes do § VI",
-  "edicao": "Obras, ed. J. Cuervo, t. 14 (OCR do archive.org)",
+  "edicao": "Obras, ed. J. Cuervo, t. 14",
   "capitulo": 22,
   "trecho": 3,
   "versiculos": [
@@ -42,14 +43,15 @@
   "lingua": "es",
   "original": "pues los que tienen por oficio aplacar á Dios y ofrecerle sacrificio por los pecados del pueblo, lo hacen de tal manera, que han menester quien aplaque á Dios por ellos: y así viene á cumplirse lo que amenaza Dios por su Profeta, diciendo (2): Busqué entre ellos algún varón que entreviniese por ellos y me fuese á la mano para que no destruyese la tierra, y no le hallé, y por eso derramé sobre ellos mi ira.",
   "fonte_url": "https://archive.org/details/obrascue14luisuoft",
-  "traducao_pt": "pois os que têm por ofício aplacar a Deus e oferecer-lhe sacrifício pelos pecados do povo o fazem de tal maneira que precisam de quem aplaque a Deus por eles; e assim vem a cumprir-se a ameaça que Deus faz pelo seu Profeta, dizendo: «Procurei entre eles algum homem que intercedesse por eles e me detivesse a mão, para que eu não destruísse a terra, e não o achei, e por isso derramei sobre eles a minha ira».",
+  "traducao_pt": "Pois os que têm por ofício aplacar a Deus e oferecer-lhe sacrifício pelos pecados do povo o fazem de tal maneira que precisam de quem aplaque a Deus por eles; e assim vem a cumprir-se a ameaça que Deus faz pelo seu Profeta, dizendo: «Procurei entre eles algum homem que intercedesse por eles e me detivesse a mão, para que eu não destruísse a terra, e não o achei, e por isso derramei sobre eles a minha ira».",
   "temas": [
    "sacerdócio",
    "intercessão"
   ],
   "resumo": "Quando quem devia interceder precisa de intercessor, ninguém fica na brecha.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Obras, ed. J. Cuervo, t. 14 (OCR do archive.org)"
  },
  {
   "id": "tomas-suma-66-8-principes-lobos",
@@ -68,7 +70,7 @@
   "lingua": "la",
   "original": "quod si principes a subditis exigant quod eis secundum iustitiam debetur propter bonum commune conservandum, etiam si violentia adhibeatur, non est rapina. Si vero aliquid principes indebite extorqueant per violentiam, rapina est, sicut et latrocinium. Unde dicit Augustinus, in IV de Civ. Dei, remota iustitia, quid sunt regna nisi magna latrocinia? Quia et latrocinia quid sunt nisi parva regna? Et Ezech. XXII dicitur, principes eius in medio eius quasi lupi rapientes praedam. Unde et ad restitutionem tenentur, sicut et latrones. Et tanto gravius peccant quam latrones, quanto periculosius et communius contra publicam iustitiam agunt, cuius custodes sunt positi.",
   "fonte_url": "https://www.corpusthomisticum.org/sth3061.html",
-  "traducao_pt": "se os governantes exigem dos súditos o que por justiça lhes é devido para conservar o bem comum, ainda que se empregue a força, não é rapina. Mas, se os governantes extorquem algo indevidamente pela violência, é rapina, como o é o roubo. Por isso diz Agostinho, no livro IV da Cidade de Deus: tirada a justiça, que são os reinos senão grandes bandos de ladrões? Pois também os bandos de ladrões, que são senão pequenos reinos? E em Ezequiel 22 se diz: «Os seus príncipes, no meio dela, são como lobos que arrebatam a presa». Por isso estão obrigados a restituir, como os ladrões. E pecam tanto mais gravemente que os ladrões quanto mais perigosamente e de modo mais geral agem contra a justiça pública, da qual foram postos como guardas.",
+  "traducao_pt": "Se os governantes exigem dos súditos o que por justiça lhes é devido para conservar o bem comum, ainda que se empregue a força, não é rapina. Mas, se os governantes extorquem algo indevidamente pela violência, é rapina, como o é o roubo. Por isso diz Agostinho, no livro IV da Cidade de Deus: «tirada a justiça, que são os reinos senão grandes bandos de ladrões? Pois também os bandos de ladrões, que são senão pequenos reinos?» E em Ezequiel 22 se diz: «Os seus príncipes, no meio dela, são como lobos que arrebatam a presa». Por isso estão obrigados a restituir, como os ladrões. E pecam tanto mais gravemente que os ladrões quanto mais perigosamente e de modo mais geral agem contra a justiça pública, da qual foram postos como guardas.",
   "temas": [
    "justiça",
    "governantes"
@@ -95,7 +97,7 @@
   "lingua": "la",
   "original": "Ex iis Ezechiel propheta saepius ignominiae nota designavit urbem Ierusalem eamque appellavit “civitatem sanguinum” (Ez. 22, 2; 24, 6. 9), “civitatem effundentem sanguinem in medio sui” (Ibid. 22, 3). Dum vero crimina in vitam delata incusant, Prophetae suscitare conantur in primis novi principii exspectationem",
   "fonte_url": "https://www.vatican.va/content/john-paul-ii/la/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html",
-  "traducao_pt": "Entre eles, o profeta Ezequiel muitas vezes marcou Jerusalém com o sinal da infâmia e a chamou «cidade sanguinária» (Ez 22,2; 24,6.9), «cidade que derrama sangue no meio de si» (Ez 22,3). Mas, ao denunciarem os crimes cometidos contra a vida, os Profetas procuram sobretudo despertar a esperança de um novo princípio",
+  "traducao_pt": "O profeta Ezequiel muitas vezes marcou Jerusalém com o sinal da infâmia e a chamou «cidade sanguinária» (Ez 22,2; 24,6.9), «cidade que derrama sangue no meio de si» (Ez 22,3). Mas, ao denunciarem os crimes cometidos contra a vida, os Profetas procuram sobretudo despertar a esperança de um novo princípio.",
   "temas": [
    "vida humana",
    "esperança"
@@ -137,7 +139,7 @@
   "datas": "1696–1787",
   "titulo_autor": "bispo de Sant'Agata dei Goti, fundador dos Redentoristas, Doutor da Igreja",
   "obra": "A verdadeira esposa de Jesus Cristo (La vera Sposa di Gesù Cristo)",
-  "passagem": "capítulo sobre a paciência nas tribulações, n. 4",
+  "passagem": "capítulo sobre a paciência",
   "edicao": "Opera omnia italiana (IntraText)",
   "capitulo": 22,
   "trecho": 2,
@@ -147,7 +149,7 @@
   "lingua": "it",
   "original": "Stiamo sicuri che Dio non ci manda le croci per vederci perduti, ma per vederci salvi; se poi noi non ce ne sappiamo avvalere a nostro bene, tutta la colpa è nostra. S. Gregorio spiegando queste parole di Ezechiele: Facti sunt mihi ferrum et plumbum in medio fornacis (Ez. XXII, 18),11 dice: Ac si dicat: Purgare eos per ignem tribulationis volui, et aurum fieri quaesivi, sed in fornace mihi in plumbum versi sunt",
   "fonte_url": "https://www.intratext.com/IXT/ITASA0000/_P38M.HTM#R1",
-  "traducao_pt": "Tenhamos a certeza de que Deus não nos manda as cruzes para nos ver perdidos, mas para nos ver salvos; se depois não sabemos aproveitá-las para o nosso bem, a culpa é toda nossa. São Gregório, explicando estas palavras de Ezequiel: «Tornaram-se para mim ferro e chumbo no meio do forno», diz: É como se dissesse: Quis purificá-los pelo fogo da tribulação e procurei que se tornassem ouro, mas no forno se transformaram para mim em chumbo",
+  "traducao_pt": "Tenhamos a certeza de que Deus não nos manda as cruzes para nos ver perdidos, mas para nos ver salvos; se depois não sabemos aproveitá-las para o nosso bem, a culpa é toda nossa. São Gregório, explicando estas palavras de Ezequiel: «Tornaram-se para mim ferro e chumbo no meio do forno», diz: É como se dissesse: Quis purificá-los pelo fogo da tribulação e procurei que se tornassem ouro, mas no forno se transformaram para mim em chumbo.",
   "temas": [
    "tribulação",
    "paciência"
@@ -173,7 +175,7 @@
   "lingua": "it",
   "original": "È vero che il sacrosanto sacrificio, come insegna il concilio di Trento, non può restar contaminato dalla malizia del sacerdote: Haec quidem illa munda oblatio est quae nulla malitia offerentium inquinari potest5. Nulladimeno i sacerdoti che celebrano in peccato non lasciano dal canto loro di sporcare il santo mistero per quanto possono: onde dichiarasi Dio quasi imbrattato dalle loro sozzure: Coinquinabar in medio eorum",
   "fonte_url": "https://www.intratext.com/IXT/ITASA0000/_P2Z9.HTM#2ZJNP",
-  "traducao_pt": "É verdade que o sacrossanto sacrifício, como ensina o concílio de Trento, não pode ficar contaminado pela malícia do sacerdote: esta é a oblação pura que nenhuma malícia dos que a oferecem pode manchar. No entanto, os sacerdotes que celebram em pecado não deixam, quanto depende deles, de sujar o santo mistério; por isso Deus se declara como que manchado pelas suas imundícies: «Fui profanado no meio deles».",
+  "traducao_pt": "É verdade que o sacrossanto sacrifício, como ensina o concílio de Trento, não pode ficar contaminado pela malícia do sacerdote: «Esta é a oblação pura que nenhuma malícia dos que a oferecem pode manchar». No entanto, os sacerdotes que celebram em pecado não deixam, quanto depende deles, de sujar o santo mistério; por isso Deus se declara como que manchado pelas suas imundícies: «Fui profanado no meio deles».",
   "temas": [
    "sacerdócio",
    "Eucaristia"
@@ -190,7 +192,7 @@
   "titulo_autor": "jesuíta, comentador de toda a Bíblia",
   "obra": "Comentário sobre o profeta Ezequiel (Commentaria in Ezechielem prophetam)",
   "passagem": "sobre Ez 22,14",
-  "edicao": "Commentaria in Ezechielem prophetam, Paris, Vivès, t. XII, 1866 (OCR, sem conferência na imagem)",
+  "edicao": "Commentaria in Ezechielem prophetam, Paris, Vivès, t. XII, 1866",
   "capitulo": 22,
   "trecho": 1,
   "versiculos": [
@@ -206,7 +208,8 @@
   ],
   "resumo": "Ninguém tem coração nem mãos para aguentar o juízo com as próprias forças.",
   "relevancia": 1,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Commentaria in Ezechielem prophetam, Paris, Vivès, t. XII, 1866 (OCR, sem conferência na imagem)"
  },
  {
   "id": "lapide-ez22-detestaras-os-pecados",
@@ -216,7 +219,7 @@
   "titulo_autor": "jesuíta, comentador de toda a Bíblia",
   "obra": "Comentário sobre o profeta Ezequiel (Commentaria in Ezechielem prophetam)",
   "passagem": "sobre Ez 22,15",
-  "edicao": "Commentaria in Ezechielem prophetam, Paris, Vivès, t. XII, 1866 (OCR, sem conferência na imagem)",
+  "edicao": "Commentaria in Ezechielem prophetam, Paris, Vivès, t. XII, 1866",
   "capitulo": 22,
   "trecho": 1,
   "versiculos": [
@@ -225,14 +228,15 @@
   "lingua": "la",
   "original": "DEFICERE FACIAM IMMUNDITIAM TUAM (nam in captivitate afflicta detestaberis tua peccata et idola, quae afflictionis tuae sunt causa",
   "fonte_url": "https://archive.org/details/commentariainscr12lapi",
-  "traducao_pt": "«Farei desaparecer a tua impureza» (pois, aflita no cativeiro, detestarás os teus pecados e ídolos, que são a causa da tua aflição",
+  "traducao_pt": "«Farei desaparecer a tua impureza», pois, aflita no cativeiro, detestarás os teus pecados e ídolos, que são a causa da tua aflição.",
   "temas": [
    "conversão",
    "tribulação"
   ],
   "resumo": "O exílio dispersa para curar: na aflição se passa a detestar o pecado.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Commentaria in Ezechielem prophetam, Paris, Vivès, t. XII, 1866 (OCR, sem conferência na imagem)"
  },
  {
   "id": "dionisio-enarratio-ez22-terra-sem-orvalho",
@@ -242,7 +246,7 @@
   "titulo_autor": "monge cartuxo, teólogo e comentador da Bíblia",
   "obra": "Comentário sobre o profeta Ezequiel (Enarratio in Ezechielem prophetam)",
   "passagem": "sobre Ez 22,24, art. XXVIII",
-  "edicao": "Opera omnia, t. 9, Montreuil, 1900 (OCR, sem conferência na imagem)",
+  "edicao": "Opera omnia, t. 9, Montreuil, 1900",
   "capitulo": 22,
   "trecho": 3,
   "versiculos": [
@@ -258,7 +262,8 @@
   ],
   "resumo": "A terra sem chuva é a alma sem o orvalho da graça, que só dá espinhos.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Opera omnia, t. 9, Montreuil, 1900 (OCR, sem conferência na imagem)"
  },
  {
   "id": "lapide-ez22-reboco-adulacao",
@@ -268,7 +273,7 @@
   "titulo_autor": "jesuíta, comentador de toda a Bíblia",
   "obra": "Comentário sobre o profeta Ezequiel (Commentaria in Ezechielem prophetam)",
   "passagem": "sobre Ez 22,28",
-  "edicao": "Commentaria in Ezechielem prophetam, Paris, Vivès, t. XII, 1866 (OCR, sem conferência na imagem)",
+  "edicao": "Commentaria in Ezechielem prophetam, Paris, Vivès, t. XII, 1866",
   "capitulo": 22,
   "trecho": 3,
   "versiculos": [
@@ -284,7 +289,8 @@
   ],
   "resumo": "O adulador é o pedreiro que reboca sem liga e engana o dono da casa.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Commentaria in Ezechielem prophetam, Paris, Vivès, t. XII, 1866 (OCR, sem conferência na imagem)"
  },
  {
   "id": "dionisio-enarratio-ez22-caluniadores",
@@ -294,7 +300,7 @@
   "titulo_autor": "monge cartuxo, teólogo e comentador da Bíblia",
   "obra": "Comentário sobre o profeta Ezequiel (Enarratio in Ezechielem prophetam)",
   "passagem": "sobre Ez 22,9, art. XXVIII",
-  "edicao": "Opera omnia, t. 9, Montreuil, 1900 (OCR, sem conferência na imagem)",
+  "edicao": "Opera omnia, t. 9, Montreuil, 1900",
   "capitulo": 22,
   "trecho": 1,
   "versiculos": [
@@ -309,7 +315,8 @@
   ],
   "resumo": "A língua que difama pode matar, e pesa mais que o furto.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Opera omnia, t. 9, Montreuil, 1900 (OCR, sem conferência na imagem)"
  },
  {
   "id": "roberto-belarmino-controversias-ez22-todos-por-alguns",
@@ -319,7 +326,7 @@
   "titulo_autor": "bispo e doutor da Igreja",
   "obra": "Controvérsias (Disputationes de controversiis christianae fidei)",
   "passagem": "controvérsia sobre a Igreja, resposta à objeção que cita Ez 22,25-26",
-  "edicao": "Opera omnia, ed. J. Fèvre, Paris, Vivès, t. II (OCR do archive.org)",
+  "edicao": "Opera omnia, ed. J. Fèvre, Paris, Vivès, t. II",
   "capitulo": 22,
   "trecho": 3,
   "versiculos": [
@@ -335,6 +342,7 @@
   ],
   "resumo": "Quando o profeta acusa «todos», a Escritura muitas vezes fala assim por causa de alguns, para dar força à censura.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Opera omnia, ed. J. Fèvre, Paris, Vivès, t. II (OCR do archive.org)"
  }
 ]

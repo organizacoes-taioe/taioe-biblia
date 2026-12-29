@@ -5,7 +5,7 @@
   "autor_id": "Santo Antônio de Pádua",
   "datas": "1195–1231",
   "titulo_autor": "frade franciscano, pregador, Doutor da Igreja",
-  "obra": "Sermões dominicais e festivos (Sermones)",
+  "obra": "Sermões dominicais e festivos (Sermones dominicales et festivi)",
   "passagem": "Domingo I depois de Pentecostes",
   "edicao": "Sermones dominicales et festivi, ed. crítica, Pádua, 1979 (texto em Documenta Catholica Omnia)",
   "capitulo": 23,
@@ -32,7 +32,7 @@
   "datas": "1696–1787",
   "titulo_autor": "bispo de Sant'Agata dei Goti, fundador dos Redentoristas, Doutor da Igreja",
   "obra": "Preparação para a morte (Apparecchio alla morte)",
-  "passagem": "consideração sobre a malícia do pecado mortal",
+  "passagem": "consideração XV, ponto II",
   "edicao": "Opera omnia italiana (IntraText)",
   "capitulo": 23,
   "trecho": 2,
@@ -57,7 +57,7 @@
   "autor_id": "Santo Antônio de Pádua",
   "datas": "1195–1231",
   "titulo_autor": "frade franciscano, pregador, Doutor da Igreja",
-  "obra": "Sermões dominicais e festivos (Sermones)",
+  "obra": "Sermões dominicais e festivos (Sermones dominicales et festivi)",
   "passagem": "Sermão na Conversão de São Paulo",
   "edicao": "Sermones dominicales et festivi, ed. crítica, Pádua, 1979 (texto em Documenta Catholica Omnia)",
   "capitulo": 23,
@@ -84,9 +84,9 @@
   "autor_id": "Jacques-Bénigne Bossuet",
   "datas": "1627–1704",
   "titulo_autor": "bispo de Meaux",
-  "obra": "Obras oratórias (Œuvres oratoires)",
-  "passagem": "t. IV, Advento do Louvre, sermão que cita Ez 23,32",
-  "edicao": "ed. Lebarq, t. IV (OCR do archive.org)",
+  "obra": "Sermões (Œuvres oratoires)",
+  "passagem": "Advento do Louvre",
+  "edicao": "ed. Lebarq, t. IV",
   "capitulo": 23,
   "trecho": 2,
   "versiculos": [
@@ -104,7 +104,8 @@
   ],
   "resumo": "A taça de Ooliba espera o pecador sem pudor; a penitência previne a vergonha.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "ed. Lebarq, t. IV (OCR do archive.org)"
  },
  {
   "id": "dionisio-enarratio-ez23-calice-remedio",
@@ -114,7 +115,7 @@
   "titulo_autor": "monge cartuxo, teólogo e comentador da Bíblia",
   "obra": "Comentário sobre o profeta Ezequiel (Enarratio in Ezechielem prophetam)",
   "passagem": "sobre Ez 23,32, art. XXIX",
-  "edicao": "Opera omnia, t. 9, Montreuil, 1900 (OCR, sem conferência na imagem)",
+  "edicao": "Opera omnia, t. 9, Montreuil, 1900",
   "capitulo": 23,
   "trecho": 2,
   "versiculos": [
@@ -130,7 +131,8 @@
   ],
   "resumo": "A taça amarga é também remédio de médico.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Opera omnia, t. 9, Montreuil, 1900 (OCR, sem conferência na imagem)"
  },
  {
   "id": "dionisio-enarratio-ez23-homens-justos-comparacao",
@@ -140,7 +142,7 @@
   "titulo_autor": "monge cartuxo, teólogo e comentador da Bíblia",
   "obra": "Comentário sobre o profeta Ezequiel (Enarratio in Ezechielem prophetam)",
   "passagem": "sobre Ez 23,45, art. XXIX",
-  "edicao": "Opera omnia, t. 9, Montreuil, 1900 (OCR, sem conferência na imagem)",
+  "edicao": "Opera omnia, t. 9, Montreuil, 1900",
   "capitulo": 23,
   "trecho": 3,
   "versiculos": [
@@ -149,14 +151,15 @@
   "lingua": "la",
   "original": "Viri ergo justi sunt: id est, Chaldaei demolientes Jerusalem, comparatione duarum ac decem tribuum Israel, justi sunt: quoniam minus quam illae peccaverunt, quum nunquam Dei legem receperint",
   "fonte_url": "https://archive.org/details/operaomniainunum09deni",
-  "traducao_pt": "«São, portanto, homens justos», isto é, os caldeus que demoliam Jerusalém são justos em comparação com as duas tribos e as dez tribos de Israel, porque pecaram menos que elas, já que nunca receberam a lei de Deus",
+  "traducao_pt": "«São, portanto, homens justos», isto é, os caldeus que demoliam Jerusalém são justos em comparação com as duas tribos e as dez tribos de Israel, porque pecaram menos que elas, já que nunca receberam a lei de Deus.",
   "temas": [
    "responsabilidade",
    "graça recebida"
   ],
   "resumo": "Quem nunca recebeu a lei peca menos que quem a recebeu e a desprezou.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Opera omnia, t. 9, Montreuil, 1900 (OCR, sem conferência na imagem)"
  },
  {
   "id": "dionisio-enarratio-ez23-imagens-na-parede",
@@ -166,7 +169,7 @@
   "titulo_autor": "monge cartuxo, teólogo e comentador da Bíblia",
   "obra": "Comentário sobre o profeta Ezequiel (Enarratio in Ezechielem prophetam)",
   "passagem": "sobre Ez 23,14-16, art. XXIX",
-  "edicao": "Opera omnia, t. 9, Montreuil, 1900 (OCR, sem conferência na imagem)",
+  "edicao": "Opera omnia, t. 9, Montreuil, 1900",
   "capitulo": 23,
   "trecho": 1,
   "versiculos": [
@@ -184,7 +187,8 @@
   ],
   "resumo": "A paixão pelas figuras na parede é preferir o socorro dos poderosos à esperança em Deus.",
   "relevancia": 1,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Opera omnia, t. 9, Montreuil, 1900 (OCR, sem conferência na imagem)"
  },
  {
   "id": "dionisio-enarratio-ez23-nao-aprendeu-com-a-irma",
@@ -194,7 +198,7 @@
   "titulo_autor": "monge cartuxo, teólogo e comentador da Bíblia",
   "obra": "Comentário sobre o profeta Ezequiel (Enarratio in Ezechielem prophetam)",
   "passagem": "sobre Ez 23,11, art. XXIX",
-  "edicao": "Opera omnia, t. 9, Montreuil, 1900 (OCR, sem conferência na imagem)",
+  "edicao": "Opera omnia, t. 9, Montreuil, 1900",
   "capitulo": 23,
   "trecho": 1,
   "versiculos": [
@@ -203,13 +207,14 @@
   "lingua": "la",
   "original": "Quod quum vidisset soror ejus Ooliba, id est Jerusalem regnumque Juda, scilicet dejectionem decem tribuum propter aversionem earum a Deo, non se illarum exemplo correxit, imo plus quam illa insanivit libidine, id est affectu idololatriae",
   "fonte_url": "https://archive.org/details/operaomniainunum09deni",
-  "traducao_pt": "«Vendo isto a sua irmã Ooliba», isto é, Jerusalém e o reino de Judá, ou seja, a queda das dez tribos por se terem afastado de Deus, não se corrigiu com o exemplo delas; pelo contrário, mais que a irmã, enlouqueceu de paixão, isto é, de apego à idolatria",
+  "traducao_pt": "«Vendo isto a sua irmã Ooliba», isto é, Jerusalém e o reino de Judá, ou seja, a queda das dez tribos por se terem afastado de Deus, não se corrigiu com o exemplo delas; pelo contrário, mais que a irmã, enlouqueceu de paixão, isto é, de apego à idolatria.",
   "temas": [
    "exemplo",
    "correção"
   ],
   "resumo": "Ver o castigo do outro e não se emendar agrava a culpa.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Opera omnia, t. 9, Montreuil, 1900 (OCR, sem conferência na imagem)"
  }
 ]
