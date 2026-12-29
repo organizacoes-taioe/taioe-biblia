@@ -30,5 +30,75 @@
   {"id": "n01", "v": 1, "apos": "ano", "texto": "Por volta de 594 antes de Cristo.", "origem": "nova"},
   {"id": "n02", "v": 17, "apos": "sétimo mês", "texto": "Dois meses depois: a cena tinha acontecido no quinto mês (v. 1).", "origem": "nova"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "chamado-profeta",
+     "titulo": "Hananias, chamado «profeta»: discernir quem fala em nome de Deus",
+     "versiculos": [1],
+     "itens": [
+      {"id": "jeronimo-jr28-1-chamado-profeta", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Jeremias (Commentaria in Jeremiam)", "passagem": "livro V, sobre Jr 28,1 e 10 (PL 24)", "texto": "Os Setenta também não chamaram Hananias de profeta, para não parecer que chamavam profeta a quem não era profeta; como se nas Santas Escrituras muitas coisas não fossem ditas segundo a opinião do tempo em que os fatos são narrados, e não segundo o que a verdade da coisa continha. Assim também José é chamado no Evangelho pai do Senhor.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInJe", "original": "Prophetam quoque non dixere Ananiam; ne scilicet prophetam viderentur dicere, qui propheta non erat: quasi non multa in Scripturis sanctis dicantur, juxta opinionem illius temporis, quo gesta referuntur, et non juxta quod rei veritas continebat. Denique et Joseph in Evangelio pater Domini vocatur"},
+      {"id": "origenes-lucas-jr28-1-discernir-os-espiritos", "autor": "Orígenes", "sobre": "mestre de Alexandria (c. 185–c. 254), escritor eclesiástico, não canonizado; texto da tradução latina de Rufino", "obra": "Homilias sobre Lucas (tradução de São Jerônimo)", "passagem": "homilia 1, com Jr 28,1 (Patrologia Latina (texto do Corpus Corporum))", "texto": "Como outrora no povo dos judeus muitos prometiam profecias, e alguns eram falsos profetas, um dos quais foi Hananias, filho de Agot, e outros eram profetas; e havia no povo a graça de discernir os espíritos, pela qual uns eram recebidos entre os profetas e alguns eram reprovados como por cambistas muito experimentados.", "link": "https://mlat.uzh.ch/browser/cps_2.OrHiSt.TrXxHo", "original": "Sicut olim in populo Judaeorum multi prophetiam pollicebantur, et quidam erant pseudoprophetae, e quibus unus fuit Ananias filius Agot: alii vero prophetae; et erat gratia in populo discernendorum spirituum, per quem alii inter prophetas recipiebantur, nonnulli quasi ab exercitatissimis trapezitis reprobabantur."}
+     ]
+    },
+    {
+     "id": "mentira-agradavel",
+     "titulo": "A mentira que promete coisas alegres e o seu castigo",
+     "versiculos": [2, 3, 4, 15],
+     "itens": [
+      {"id": "jeronimo-jr28-2-4-mentiras-agradaveis", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Jeremias (Commentaria in Jeremiam)", "passagem": "livro V, sobre Jr 28,1-4 (PL 24)", "texto": "E tem a ousadia de falar no Templo do Senhor contra o profeta, porque promete ao povo prosperidade, e as mentiras se ouvem de boa vontade, sobretudo as que prometem coisas alegres.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInJe", "original": "habetque fiduciam in templo Domini loqui contra Prophetam, quia prospera populo pollicetur, et libenter audiuntur mendacia, praesertim quae laeta promittunt."},
+      {"id": "pedro-damiao-jr28-15-castigo-pela-mentira", "autor": "São Pedro Damião", "sobre": "cardeal bispo de Óstia (1007–1072), Doutor da Igreja", "obra": "Sobre várias narrações miraculosas (De variis miraculosis narrationibus)", "passagem": "capítulo 3, sobre Jr 28,15-16 (Patrologia Latina (texto do Corpus Corporum))", "texto": "Castigou também o profeta Hananias, não porque tenha feito uma obra má, mas porque proferiu uma mentira. Disse-lhe Jeremias: «O Senhor não te enviou, e tu fizeste este povo confiar na mentira; por isso, assim diz o Senhor: Eis que te mando embora da face da terra: este ano morrerás.»", "link": "https://mlat.uzh.ch/browser/cps_2.PetDam.DeVaMiN", "original": "Ultus est etiam Ananiam prophetam, non quia malum fecit, sed quia mendacium protulit. Cui Jeremias: « Non, inquit, misit te Dominus, et tu confidere fecisti populum istum in mendacio, idcirco haec dicit Dominus: Ecce mittam te a facie terrae: hoc anno morieris. »"}
+     ]
+    },
+    {
+     "id": "amem",
+     "titulo": "«Amém! Que assim faça o Senhor!»: Jeremias deseja estar enganado",
+     "versiculos": [6],
+     "itens": [
+      {"id": "jeronimo-jr28-6-amem-desejo", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Jeremias (Commentaria in Jeremiam)", "passagem": "livro V, sobre Jr 28,6 (PL 24)", "texto": "Deseja que aconteça o que o falso profeta diz mentindo, pois é isto que significa «Amém», palavra que o Senhor usa muitas vezes no Evangelho: «Amém, amém, eu vos digo». E, pelo bem do povo, deseja que seja o outro, e não ele, quem diz a verdade.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInJe", "original": "Optat fieri quod pseudopropheta mentitur, hoc enim significat Amen: quo verbo saepe Dominus utitur in Evangelio: Amen, amen dico vobis. Et cupit pro rerum prosperitate, magis illum quam se vera dicere."},
+      {"id": "crisostomo-jr28-6-8-desejo-e-temor", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Fragmentos sobre Jeremias, das cadeias (Fragmenta in Jeremiam)", "passagem": "sobre Jr 28,6-8 (LXX 35) (PG 64)", "texto": "Para que não penseis que vos faço guerra: também eu quero e peço que isso aconteça, e que o mentiroso seja eu. Mas escutai. E, para não os tornar mais relaxados, vê como os atemoriza.", "link": "https://web.archive.org/web/2024/https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/Fragmenta%20in%20Jeremiam.pdf", "original": "Ἵνα μὴ νομίσητε, ὅτι ἐγὼ ὑμῖν πολεμῶ· βούλομαι ἐγὼ καὶ εὔχομαι τοῦτο εἶναι, καὶ ἐμαυτὸν ψεύδεσθαι. Πλὴν ἀκούσατε. Εἶτα ἵνα μὴ ῥᾳθυμοτέρους ποιήσῃ, ὅρα πῶς αὐτοὺς φοβεῖ"},
+      {"id": "aquino-jr28-6-amem-condicional", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário a Jeremias (In Jeremiam prophetam expositio)", "passagem": "sobre Jr 28, lição 2 (Corpus Thomisticum)", "texto": "E não é objeção que ele soubesse que o Senhor queria o contrário, porque este desejo se deve entender sob condição, isto é, se Deus o quisesse, e porque nisto conforma a sua vontade à divina: em querer o que Deus quer que seja.", "link": "https://www.corpusthomisticum.org/cph.html", "original": "Nec obstat quod sciebat dominum contrarium velle, quia haec optatio sub conditione intelligenda est, scilicet si Deus vellet, et quia in hoc suam voluntatem divinae conformat quod vult quod Deus esse vult."}
+     ]
+    },
+    {
+     "id": "prova",
+     "titulo": "O profeta da paz se conhece quando a palavra se cumpre",
+     "versiculos": [8, 9],
+     "itens": [
+      {"id": "teodoreto-jr28-9-o-fim-mostra", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Interpretação de Jeremias (Interpretatio in Jeremiam)", "passagem": "sobre Jr 28,9 (PG 81)", "texto": "O desfecho dos acontecimentos, diz ele, mostrará a verdade da profecia. Veremos, pois, se, conforme a minha profecia, seremos entregues aos babilônios.", "link": "https://web.archive.org/web/2024/https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Jeremiam.pdf", "original": "Τὸ τέλος, φησὶ, τῶν πραγμάτων, δείξει τῆς προφητείας τὸ ἀληθές. Ὀψόμεθα τοίνυν, εἴγε κατὰ τὴν ἐμὴν προφητείαν Βαβυλωνίοις παραδοθησόμεθα."},
+      {"id": "lapide-jr28-8-profecia-se-prova", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Jeremias (Commentaria in Ieremiam prophetam)", "passagem": "sobre Jr 28,8 (Paris, Vivès, t. XII, 1866)", "texto": "Pois, ainda que também aqui Deus possa mudar a sentença, se o povo mudar de costumes e se tornar pior, isso é raro, porque Deus é mais inclinado à clemência que à vingança.", "link": "https://archive.org/details/commentariainscr12lapi", "original": "Licet enim possit Deus etiam hic mutare sententiam, si populus mores mutet, fiatque deterior : tamen id rarum est; quia Deus pronior est ad clementiam quam ad vindictam"}
+     ]
+    },
+    {
+     "id": "cala",
+     "titulo": "«E o profeta Jeremias seguiu o seu caminho»: calar diante da injúria",
+     "versiculos": [7, 10, 11],
+     "itens": [
+      {"id": "jeronimo-jr28-7-9-sem-injuria", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Jeremias (Commentaria in Jeremiam)", "passagem": "livro V, sobre Jr 28,7-9 (PL 24)", "texto": "Jeremias podia dizer a Hananias: «Falas mentira, enganas o povo, não és profeta, mas falso profeta». Se o tivesse dito, também o falso profeta poderia devolver o mesmo a Jeremias; por isso não o insulta.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInJe", "original": "Poterat Jeremias Ananiae dicere: Falsum loqueris, decipis populum, non es propheta, sed pseudopropheta. Quod si dixisset, poterat et pseudopropheta in Jeremiam eadem retorquere, ergo non facit injuriam."},
+      {"id": "jeronimo-jr28-11-cala-e-segue", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Jeremias (Commentaria in Jeremiam)", "passagem": "livro V, sobre Jr 28,10-11 (PL 24)", "texto": "Ele se cala e disfarça a dor, pois o Senhor ainda não lhe tinha revelado o que devia dizer: assim a Sagrada Escritura mostra tacitamente que os profetas não falam só por seu próprio arbítrio, mas pela vontade do Senhor.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInJe", "original": "Iste tacet, doloremque dissimulat: necdum enim ei a Domino quid loqueretur fuerat revelatum: ut facite sancta Scriptura demonstret, nequaquam prophetas suo tantum arbitrio loqui, sed ex Domini voluntate"},
+      {"id": "cartuxo-jr28-10-paciencia", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Exposição sobre o profeta Jeremias (Enarratio in Ieremiam prophetam)", "passagem": "sobre Jr 28,10-11 (Opera omnia, t. 9, Montreuil, 1899–1900)", "texto": "«E Jeremias seguiu o seu caminho», como que envergonhado e vencido, na opinião dos outros, e sem querer discutir com o falso profeta, cumprindo aquilo do Salmista: «Tornei-me como um homem que não ouve e não tem réplicas na boca». Nisto se mostra a paciência de Jeremias, que, sofrida a injúria, a suporta com ânimo sereno.", "link": "https://archive.org/details/operaomniainunum09deni", "original": "Et abiit Jeremias in viam suam, quasi confusus et victus, secundum aliorum aestimationem, et nolens cum pseudo contendere, implensque illud Psalmistae : Factus sum sicut homo non audiens, et non habens in ore suo redargutiones. Ex quibus ostenditur patientia Jeremiae, quod passus injuriam, aequanimiter suffert."}
+     ]
+    },
+    {
+     "id": "ferro",
+     "titulo": "Cangas de madeira e de ferro: quem recusa a pena leve leva a pesada",
+     "versiculos": [13, 14],
+     "itens": [
+      {"id": "jeronimo-jr28-13-pena-menor-recusada", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Jeremias (Commentaria in Jeremiam)", "passagem": "livro V, sobre Jr 28,13 (PL 24)", "texto": "«Quebraste cangas de madeira e farás em lugar delas cadeias de ferro»: isto mostra que, recusando a pena menor, ele foi causa de um suplício maior para o povo.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInJe", "original": "Furcas ligneas contrivisti, et facies (sive faciam ) [Al. fecisti], pro eis catenas ferreas, hoc ostendit, quod minorem renuens poenam, majoris supplicii causa fuerit in populo."},
+      {"id": "lapide-jr28-13-jugo-de-madeira-ou-ferro", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Jeremias (Commentaria in Ieremiam prophetam)", "passagem": "sobre Jr 28,13 (Paris, Vivès, t. XII, 1866)", "texto": "No sentido moral, toda aflição e mortificação desta vida é um jugo de madeira; quem o recusa terá um de ferro no inferno. «Portanto, aqui queima, aqui corta, Senhor, para que no futuro perdoes».", "link": "https://archive.org/details/commentariainscr12lapi", "original": "Tropologice, omnis hujus vitae afflictio et mortificatio est jugum ligneum; qui hoc renuit, habebit ferreum in inferno. « Hic ergo ure, hic seca, Domine, ut in futuro parcas »"}
+     ]
+    },
+    {
+     "id": "morte",
+     "titulo": "A morte de Hananias: a paciência de Deus e a verdade da sua palavra",
+     "versiculos": [16, 17],
+     "itens": [
+      {"id": "teodoreto-jr28-16-17-longanimidade", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Interpretação de Jeremias (Interpretatio in Jeremiam)", "passagem": "sobre Jr 28,16-17 (PG 81)", "texto": "Depois narrou também a morte do falso profeta e a imensa paciência de Deus, pois não o privou imediatamente da vida, esperando que se arrependesse.", "link": "https://web.archive.org/web/2024/https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Jeremiam.pdf", "original": "Εἶτα διηγήσατο καὶ τοῦ ψευδοπροφήτου τὸν θάνατον, καὶ τῆς θείας μακροθυμίας τὴν ἀμετρίαν· οὐ γὰρ εὐθὺς αὐτὸν ἐστέρησε τῆς ζωῆς, ἀναμένων τὴν μεταμέλειαν"},
+      {"id": "cartuxo-jr28-17-morte-liberta-o-povo", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Exposição sobre o profeta Jeremias (Enarratio in Ieremiam prophetam)", "passagem": "sobre Jr 28,17 (Opera omnia, t. 9, Montreuil, 1899–1900)", "texto": "E assim, dois meses depois, ou no segundo mês após esta profecia, morreu Hananias, para que o seu pecado fosse punido, o povo fosse arrancado do engano em que estava e se mostrasse a verdade da palavra de Deus proferida por Jeremias.", "link": "https://archive.org/details/operaomniainunum09deni", "original": "Sicque post duos menses vel mense secundo ab hac prophetia, obiit Hananias, quatenus ejus peccatum puniretur, et populus a pristina seductione eriperetur, veritas quoque divini sermonis per Jeremiam prolati ostenderetur."}
+     ]
+    }
+   ]
+  }
+ }
 }
