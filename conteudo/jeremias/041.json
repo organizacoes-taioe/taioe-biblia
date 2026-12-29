@@ -1,0 +1,39 @@
+{
+ "livro": "jeremias",
+ "cap": 41,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "O assassinato de Godolias", "de": 1},
+  {"id": "2", "titulo": "Joanã persegue Ismael", "de": 11},
+  {"id": "3", "titulo": "Rumo ao Egito", "de": 16}
+ ],
+ "texto": [
+  {"s": "O assassinato de Godolias"},
+  {"v": 1, "t": "No sétimo mês, Ismael, filho de Natanias, filho de Elisama, de linhagem real e um dos grandes do rei, veio com dez homens ter com Godolias, filho de Aicam, em Masfa; e ali, em Masfa, comeram juntos."},
+  {"v": 2, "t": "Então Ismael, filho de Natanias, e os dez homens que estavam com ele se levantaram e feriram à espada Godolias, filho de Aicam, filho de Safã; e mataram aquele que o rei da Babilônia tinha posto como governador da terra."},
+  {"v": 3, "t": "Ismael matou também todos os judeus que estavam com Godolias em Masfa, os caldeus que se achavam ali e os guerreiros."},
+  {"v": 4, "t": "No dia seguinte ao assassinato de Godolias, quando ninguém ainda sabia de nada,", "np": 1},
+  {"v": 5, "t": "chegaram de Siquém, de Silo e de Samaria oitenta homens, com a barba raspada, as roupas rasgadas e o corpo cheio de incisões, trazendo nas mãos ofertas e incenso para apresentá-los na casa do Senhor."},
+  {"v": 6, "t": "Ismael, filho de Natanias, saiu de Masfa ao encontro deles, andando e chorando; quando os encontrou, disse-lhes: Vinde ter com Godolias, filho de Aicam."},
+  {"v": 7, "t": "Mas, quando chegaram ao meio da cidade, Ismael, filho de Natanias, os matou e os jogou dentro da cisterna, ele e os homens que estavam com ele."},
+  {"v": 8, "t": "Entre eles, porém, houve dez homens que disseram a Ismael: Não nos mates, pois temos no campo provisões escondidas de trigo, de cevada, de azeite e de mel. E ele parou e não os matou com os seus companheiros."},
+  {"v": 9, "t": "A cisterna em que Ismael jogou todos os cadáveres dos homens que tinha matado com Godolias era a que o rei Asa tinha feito por causa de Baasa, rei de Israel; Ismael, filho de Natanias, a encheu de mortos."},
+  {"v": 10, "t": "Ismael levou prisioneiros todo o resto do povo que estava em Masfa, as filhas do rei e todo o povo que tinha ficado em Masfa, que Nabuzardã, chefe da guarda, tinha confiado a Godolias, filho de Aicam; Ismael, filho de Natanias, os levou prisioneiros e partiu para passar para o lado dos amonitas."},
+  {"s": "Joanã persegue Ismael"},
+  {"v": 11, "t": "Joanã, filho de Caree, e todos os chefes das tropas que estavam com ele souberam de todo o crime cometido por Ismael, filho de Natanias,"},
+  {"v": 12, "t": "e, tomando todos os seus homens, partiram para combater Ismael, filho de Natanias; e o encontraram junto das grandes águas que há em Gabaon."},
+  {"v": 13, "t": "Quando todo o povo que estava com Ismael viu Joanã, filho de Caree, e todos os chefes das tropas que estavam com ele, alegrou-se."},
+  {"v": 14, "t": "Todo o povo que Ismael tinha levado prisioneiro de Masfa deu meia-volta e foi ter com Joanã, filho de Caree;"},
+  {"v": 15, "t": "mas Ismael, filho de Natanias, escapou de Joanã com oito homens e foi para junto dos amonitas."},
+  {"s": "Rumo ao Egito"},
+  {"v": 16, "t": "Então Joanã, filho de Caree, e todos os chefes das tropas que estavam com ele tomaram todo o resto do povo de Masfa que tinham resgatado de Ismael, filho de Natanias, depois que este matou Godolias, filho de Aicam: os homens de guerra, as mulheres, as crianças e os eunucos, que eles trouxeram de volta de Gabaon."},
+  {"v": 17, "t": "Partiram e pararam em Gerut-Camaã, perto de Belém, para depois seguir para o Egito,"},
+  {"v": 18, "t": "fugindo dos caldeus; pois tinham medo deles, porque Ismael, filho de Natanias, tinha matado Godolias, filho de Aicam, que o rei da Babilônia tinha posto como governador da terra."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "mês", "texto": "O sétimo mês cai entre setembro e outubro. Mais tarde, os judeus guardavam nele um jejum, em memória da morte de Godolias (Zacarias 8,19).", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 5, "apos": "incisões", "texto": "Eram sinais de luto, aqui pela destruição do Templo. Mesmo em ruínas, o lugar ainda recebia peregrinos.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}

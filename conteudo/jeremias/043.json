@@ -1,0 +1,33 @@
+{
+ "livro": "jeremias",
+ "cap": 43,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "A fuga para o Egito", "de": 1},
+  {"id": "2", "titulo": "Nabucodonosor no Egito", "de": 8}
+ ],
+ "texto": [
+  {"s": "A fuga para o Egito"},
+  {"v": 1, "t": "Quando Jeremias acabou de dizer a todo o povo todas as palavras do Senhor, seu Deus, todas aquelas palavras que o Senhor, seu Deus, o tinha enviado para lhes dizer,"},
+  {"v": 2, "t": "Azarias, filho de Osaías, Joanã, filho de Caree, e todos aqueles homens insolentes disseram a Jeremias: Estás mentindo! O Senhor, nosso Deus, não te enviou para dizer: Não entreis no Egito para morar lá como estrangeiros;"},
+  {"v": 3, "t": "é Baruc, filho de Nerias, que te incita contra nós, para nos entregar nas mãos dos caldeus, para que nos matem ou nos deportem para a Babilônia."},
+  {"v": 4, "t": "Assim Joanã, filho de Caree, todos os chefes das tropas e todo o povo não obedeceram à voz do Senhor, que lhes mandava ficar na terra de Judá.", "np": 1},
+  {"v": 5, "t": "Joanã, filho de Caree, e todos os chefes das tropas tomaram todo o resto de Judá, os que tinham voltado de todas as nações por onde tinham sido dispersos, para morar na terra de Judá:"},
+  {"v": 6, "t": "homens, mulheres e crianças, as filhas do rei e todas as pessoas que Nabuzardã, chefe da guarda, tinha deixado com Godolias, filho de Aicam, filho de Safã, e também o profeta Jeremias e Baruc, filho de Nerias;"},
+  {"v": 7, "t": "e entraram na terra do Egito, pois não obedeceram à voz do Senhor, e chegaram a Táfnis."},
+  {"s": "Nabucodonosor no Egito"},
+  {"v": 8, "t": "Em Táfnis, a palavra do Senhor foi dirigida a Jeremias:"},
+  {"v": 9, "t": "Toma nas mãos pedras grandes e esconde-as na argamassa do pavimento que está à entrada do palácio do faraó, em Táfnis, à vista dos judeus;"},
+  {"v": 10, "t": "e dize-lhes: Assim diz o Senhor dos exércitos, o Deus de Israel: Eis que vou mandar buscar Nabucodonosor, rei da Babilônia, meu servo; porei o seu trono sobre estas pedras que escondi, e ele estenderá sobre elas o seu dossel real."},
+  {"v": 11, "t": "Ele virá e ferirá a terra do Egito: quem é para a morte, para a morte; quem é para o cativeiro, para o cativeiro; quem é para a espada, para a espada."},
+  {"v": 12, "t": "Porei fogo nos templos dos deuses do Egito; ele os queimará e os levará cativos, e se envolverá na terra do Egito como o pastor se envolve no seu manto, e sairá de lá em paz."},
+  {"v": 13, "t": "Quebrará as colunas sagradas do templo do Sol, na terra do Egito, e queimará os templos dos deuses do Egito."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 7, "apos": "Táfnis", "texto": "Fortaleza egípcia na fronteira, a leste do delta do Nilo.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 11, "apos": "Egito", "texto": "Nabucodonosor invadiu o Egito por volta de 568 antes de Cristo.", "origem": "projeto antigo, revista"},
+  {"id": "n03", "v": 13, "apos": "Sol", "texto": "Ficava em Heliópolis, a «cidade do Sol», famosa pelos seus obeliscos.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}

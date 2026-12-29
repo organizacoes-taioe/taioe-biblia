@@ -1,0 +1,21 @@
+{
+ "livro": "jeremias",
+ "cap": 45,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Palavra a Baruc", "de": 1}
+ ],
+ "texto": [
+  {"s": "Palavra a Baruc"},
+  {"v": 1, "t": "Palavra que o profeta Jeremias dirigiu a Baruc, filho de Nerias, quando este escrevia num livro estas palavras, ditadas por Jeremias, no quarto ano de Joaquim, filho de Josias, rei de Judá:"},
+  {"v": 2, "t": "Assim diz o Senhor, o Deus de Israel, a teu respeito, Baruc:"},
+  {"v": 3, "t": "Tu disseste: Ai de mim, pois o Senhor acrescentou aflição à minha dor! Estou esgotado de tanto gemer e não encontro descanso.", "np": 1},
+  {"v": 4, "t": "Assim lhe dirás: Assim diz o Senhor: Eis que o que edifiquei eu mesmo destruo, e o que plantei eu mesmo arranco, e isto em toda esta terra;"},
+  {"v": 5, "t": "e tu procuras para ti grandes coisas? Não as procures! Pois eis que vou fazer cair a desgraça sobre toda carne, oráculo do Senhor; mas a ti darei a tua vida como despojo, em todos os lugares para onde fores."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Joaquim", "texto": "O capítulo volta atrás uns vinte anos, ao tempo em que Baruc escreveu o primeiro rolo (capítulo 36).", "origem": "nova"}
+ ],
+ "comentarios": {}
+}
