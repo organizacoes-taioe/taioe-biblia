@@ -89,7 +89,7 @@
   "titulo_autor": "bispo de Meaux",
   "obra": "Sermão para o dia de Páscoa (Œuvres oratoires)",
   "passagem": "ed. Lebarq, t. 6, p. 92",
-  "edicao": "Œuvres oratoires, ed. Lebarq, t. 6 (OCR do archive.org)",
+  "edicao": "Œuvres oratoires, ed. Lebarq, t. 6",
   "capitulo": 37,
   "trecho": 1,
   "versiculos": [
@@ -105,7 +105,8 @@
   ],
   "resumo": "A ordem dada aos ossos vale para o pecador mais endurecido: a voz de Cristo ainda o pode levantar.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "OCR do archive.org"
  },
  {
   "id": "francisco-sales-ez37-4-paraliticos-espirituais",
@@ -115,7 +116,7 @@
   "titulo_autor": "bispo e Doutor da Igreja",
   "obra": "Sermão sobre a paralisia espiritual (Sermons autographes)",
   "passagem": "Œuvres, ed. de Annecy, t. 7, p. 85-86",
-  "edicao": "Œuvres, éd. d’Annecy, t. 7 (OCR do archive.org)",
+  "edicao": "Œuvres, éd. d’Annecy, t. 7",
   "capitulo": 37,
   "trecho": 1,
   "versiculos": [
@@ -131,7 +132,8 @@
   ],
   "resumo": "Os ossos secos são os que têm a alma paralisada e nem o percebem.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "OCR do archive.org"
  },
  {
   "id": "tomas-rom8-ez37-5-corpos-que-foram-morada",
@@ -150,7 +152,7 @@
   "lingua": "la",
   "original": "Nam post resurrectionem corpora nostra erunt penitus immortalia. Is. XXV, v. 19: vivent mortui tui, interfecti mei resurgent, et cetera. Os. VI, 3: vivificabit nos post duos dies. Et hoc propter inhabitantem spiritum eius in nobis, id est in virtute spiritus sancti in nobis habitantis. Ez. XXXVII, 5: haec dicit dominus Deus ossibus his: ecce ego intromittam in vobis spiritum, et vivetis. Et hoc propter inhabitantem spiritum, id est propter dignitatem quam corpora nostra habent eo quod fuerunt receptacula spiritus sancti.",
   "fonte_url": "https://www.corpusthomisticum.org/cro05.html",
-  "traducao_pt": "Pois depois da ressurreição os nossos corpos serão inteiramente imortais. Isaías 25,19: «Os teus mortos viverão, os meus mortos ressuscitarão». Oseias 6,3: «Depois de dois dias nos dará a vida», etc. E isto por causa do seu Espírito que habita em nós, isto é, pelo poder do Espírito Santo que habita em nós. Ezequiel 37,5: «Isto diz o Senhor Deus a estes ossos: Eis que farei entrar em vós o espírito, e vivereis». E isto por causa do Espírito que habita em nós, isto é, por causa da dignidade que os nossos corpos têm por terem sido receptáculos do Espírito Santo.",
+  "traducao_pt": "Pois depois da ressurreição os nossos corpos serão inteiramente imortais. Isaías: «Os teus mortos viverão, os meus mortos ressuscitarão». Oseias: «Depois de dois dias nos dará a vida», etc. E isto por causa do seu Espírito que habita em nós, isto é, pelo poder do Espírito Santo que habita em nós. Ezequiel 37,5: «Isto diz o Senhor Deus a estes ossos: Eis que farei entrar em vós o espírito, e vivereis». E isto por causa do Espírito que habita em nós, isto é, por causa da dignidade que os nossos corpos têm por terem sido receptáculos do Espírito Santo.",
   "temas": [
    "Ressurreição do corpo"
   ],
@@ -323,9 +325,9 @@
   "autor_id": "Cornélio a Lápide",
   "datas": "1567–1637",
   "titulo_autor": "jesuíta, exegeta",
-  "obra": "Comentário a Ezequiel (Commentaria in Ezechielem prophetam)",
+  "obra": "Comentário ao profeta Ezequiel (Commentaria in Ezechielem prophetam)",
   "passagem": "sobre Ez 37,16",
-  "edicao": "Paris, Vivès (OCR do archive.org)",
+  "edicao": "Paris, Vivès",
   "capitulo": 37,
   "trecho": 2,
   "versiculos": [
@@ -342,7 +344,8 @@
   ],
   "resumo": "As duas madeiras unidas continuam a visão dos ossos: são mortos que revivem e se tornam um só em Cristo.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "OCR do archive.org"
  },
  {
   "id": "tomas-joao10-ez37-24-um-rebanho-um-pastor",

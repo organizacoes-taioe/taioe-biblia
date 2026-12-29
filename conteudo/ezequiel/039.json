@@ -49,5 +49,79 @@
   {"id": "n02", "v": 16, "apos": "Hamona", "texto": "O nome quer dizer «multidão».", "origem": "revista do projeto antigo"},
   {"id": "n03", "v": 18, "apos": "Basã", "texto": "Região de bons pastos, a leste do Jordão, conhecida pelo seu gado.", "origem": "nova"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "armas",
+     "titulo": "O arco quebrado e as armas queimadas durante sete anos",
+     "versiculos": [3, 9, 10],
+     "itens": [
+      {"id": "belarmino-rom-pontifice-3-17-ez39-9-sete-anos", "autor": "São Roberto Belarmino", "sobre": "jesuíta (1542–1621), cardeal, Doutor da Igreja", "obra": "Controvérsias: O Romano Pontífice (De Romano Pontifice)", "passagem": "livro III, cap. 17 (Opera omnia, ed. Vivès, t. 2)", "texto": "Pois Ezequiel não fala em sentido próprio, mas em figura, ao modo dos Profetas, nem quer dizer que de fato aquelas armas serão queimadas durante sete anos: mas que a derrota será tão grande, que as lanças e os escudos dos homens mortos poderiam bastar por um tempo longuíssimo para alimentar o fogo, se fosse preciso.", "link": "https://archive.org/details/operaomnia02bell_0", "original": "Nam Ezechiel non loquitur proprie, sed figurate more Prophetarum, nec vult dicere, revera per septem annos comburenda illa arma : sed tam insignem cladem futuram, ut longissimo tempore sufficere possent ad ignem fovendum hastae, et clypei hominum occisorum, si opus esset."},
+      {"id": "jeronimo-ez39-3-arco-e-flechas", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "livro XI, sobre Ez 39,3 (PL 25)", "texto": "Também ele, para matar os que enganou, procura imitar quem tem armas à esquerda e à direita, na boa e na má fama. São estas as flechas e os dardos de que fala o salmista: «Eis que os pecadores retesaram o arco, prepararam as suas flechas na aljava, para flecharem no escuro os retos de coração». Esses dardos inflamados do diabo devem ser apagados com o escudo da fé.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Et ipse enim imitatur ad interficiendos eos quos deceperit, habere arma a sinistris et dextris, per bonam et malam famam. Istae sagittae sunt, et haec jacula, de quibus et Psalmista loquitur: Ecce enim peccatores intenderunt arcum: paraverunt sagittas suas in pharetra, ut sagittent in obscuro rectos corde. Quae ignita diaboli jacula scuto fidei restinguenda sunt."},
+      {"id": "jeronimo-ez39-9-armas-queimadas", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "livro XI, sobre Ez 39,9-10 (PL 25)", "texto": "Também eles têm, para atacar a Igreja de Cristo, dardos de vários tipos, que os homens instruídos devem queimar com o fogo do Espírito Santo, isto é, com a palavra da Igreja; quem a tiver poderá dizer: «Não ardia o nosso coração pelo caminho, quando Jesus nos abria as Escrituras?»", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Habent enim et ipsi ad impugnandum Ecclesiam Christi tela diversa, quae ab eruditis hominibus igne sancti Spiritus succendenda sunt; sermone videlicet ecclesiastico, quem qui habuerit, poterit dicere: Nonne cor nostrum erat ardens in via, cum aperiret nobis Jesus Scripturas?"}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "sepultar",
+     "titulo": "Sete meses para sepultar os mortos e purificar a terra",
+     "versiculos": [12, 14, 15],
+     "itens": [
+      {"id": "efrem-ez39-12-sete-meses", "autor": "Santo Efrém, o Sírio (atribuído)", "sobre": "diácono de Edessa (c. 306–373), Doutor da Igreja; glosas da cadeia siríaca, de atribuição incerta", "obra": "Explicação sobre Ezequiel (In Ezechielem explanatio), na tradução latina de Assemani", "passagem": "sobre Ez 39,12 (Opera omnia syr. et lat., t. II, Roma 1740)", "texto": "Ao marcar sete meses para o sepultamento dos cadáveres, mostra que eles passavam de toda medida, a tal ponto que não puderam ser enterrados em prazo mais curto.", "link": "https://archive.org/details/assemani-et-alii-1732-1746-ephraem-syri-opera-omnia-syr-2", "original": "Dum septimestre spatium cadaverum sepulturae definit, ostendit, ea omnem modum excessisse, adeo ut breviori intervallo tumulari nequiverint"},
+      {"id": "jeronimo-ez39-14-limpar-a-terra", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "livro XI, sobre Ez 39,14-15 (PL 25)", "texto": "Depois da morte e da matança, ou do sepultamento de Gog, serão escolhidos homens da Igreja que se empenhem em que não fique na terra de Israel nada das antigas imundícies, nada de cadáver; que percorram a terra, procurem os mortos e os sepultem, para que a terra da Igreja fique pura.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Post necem autem et interfectionem, sive sepulcrum Gog, eligentur viri Ecclesiastici, qui hoc habeant studii, ne quid in terra Israel maneat sordium pristinarum, ne quid morticinum; qui lustrent terram, et requirant mortuos, et sepeliant, ut videlicet mundetur terra Ecclesiae."},
+      {"id": "efrem-ez39-15-sinal-junto-ao-osso", "autor": "Santo Efrém, o Sírio (atribuído)", "sobre": "diácono de Edessa (c. 306–373), Doutor da Igreja; glosas da cadeia siríaca, de atribuição incerta", "obra": "Explicação sobre Ezequiel (In Ezechielem explanatio), na tradução latina de Assemani", "passagem": "sobre Ez 39,15 (Opera omnia syr. et lat., t. II, Roma 1740)", "texto": "Levado ao sentido alegórico, isso se aplica muito bem ao pregador, que, encontrando algum pagão ou judeu, como que rodeia o homem com um monte de pedras, quando lhe põe nos ouvidos as palavras de vida recolhidas das Escrituras, para corrigi-lo e instruí-lo.", "link": "https://archive.org/details/assemani-et-alii-1732-1746-ephraem-syri-opera-omnia-syr-2", "original": "Haec ad allegoricum sensum traducta optime quadrant in Ecclesiasten, qui paganum quempiam offendens vel Judaeum, quasi lapidum aggerem homini circumdare videtur, dum verba vitae de scripturis congesta ad ejusdem correctionem, et eruditionem in ejus aures ingerit."}
+     ]
+    }
+   ]
+  },
+  "3": {
+   "temas": [
+    {
+     "id": "banquete",
+     "titulo": "O banquete das aves: a derrota dos que atacam o povo de Deus",
+     "versiculos": [17, 20, 21],
+     "itens": [
+      {"id": "teodoreto-ez39-17-aves-convidadas", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)", "passagem": "sobre Ez 39,17 (PG 81)", "texto": "Depois de assim anunciar essas coisas, convoca as aves e as feras para virem como a um banquete e a um festim, já que muitos e inumeráveis corpos jazem por terra. Não lhes dá a ordem como a seres dotados de razão, mas para convencer os que têm razão de que também isto acontece com a sua permissão.", "link": "https://web.archive.org/web/2024id_/https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf", "original": "Οὕτω ταῦτα προαγορεύσας, τοῖς ὀρνέοις καὶ τοῖς θηρίοις παρακελεύεται, ὡς ἐπὶ θοίνην τινὰ καὶ εὐωχίαν ἐλθεῖν, ἅτε δὴ πολλῶν καὶ ἀπείρων ἐῤῥιμμένων σωμάτων· οὐχ ὡς λογικοῖς δὲ τούτοις παρεγγυᾷ, ἀλλὰ πείθων τοὺς λογικοὺς, ὡς καὶ ταῦτα αὐτοῦ συγχωροῦντος γίνεται."},
+      {"id": "jeronimo-ez39-20-mesa-do-senhor", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "livro XI, sobre Ez 39,17-20 (PL 25)", "texto": "Quando vires os homens santos e instruídos nas Escrituras divinas abater os cavalos e os cavaleiros dos hereges, dos quais está escrito: «Precipitou no mar o cavalo e o cavaleiro»; quando os vires derrubar com a sua espada todos os rebeldes e gigantes e derramar o sangue de todos os guerreiros da falsa ciência, então sabe que está preparada a mesa do Senhor, para que ele ponha a sua glória entre todas as nações que creem no seu nome.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Quando videris sanctos viros, et Scripturis divinis eruditos truncare equos haereticorum et ascensores, de quibus scriptum est: Equum et ascensorem projecit in mare, et omnes rebelles et gigantes suo mucrone concidere, et cunctorum bellatorum falsi nominis scientiae sanguinem fundere: tunc scito mensam Domini praeparatam, ut ponat gloriam suam in cunctis gentibus, quae illius credunt nomini"}
+     ]
+    },
+    {
+     "id": "saberao",
+     "titulo": "«As nações saberão»: o sentido do exílio e o fim das guerras",
+     "versiculos": [22, 23],
+     "itens": [
+      {"id": "belarmino-rom-pontifice-3-17-ez39-22-fim-das-guerras", "autor": "São Roberto Belarmino", "sobre": "jesuíta (1542–1621), cardeal, Doutor da Igreja", "obra": "Controvérsias: O Romano Pontífice (De Romano Pontifice)", "passagem": "livro III, cap. 17 (Opera omnia, ed. Vivès, t. 2)", "texto": "Por fim, Ezequiel descreve uma tal vitória contra Gog e Magog que, daí em diante, não haveria mais inimigos a temer, mas seria o fim de todos os combates.", "link": "https://archive.org/details/operaomnia02bell_0", "original": "Denique Ezechiel describit talem victoriam contra Gog et Magog, ut deinceps nulli essent timendi hostes, sed esset futurus finis omnium praeliorum."},
+      {"id": "teodoreto-ez39-23-por-causa-dos-pecados", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)", "passagem": "sobre Ez 39,23 (PG 81)", "texto": "«Todas as nações saberão», diz, «que foi por causa dos seus pecados que toda a casa de Israel foi levada cativa.» Pois todos, vendo a destruição repentina daqueles povos e raciocinando retamente, compreenderão que foi pagando a pena dos seus pecados que eles sofreram aquele cativeiro.", "link": "https://web.archive.org/web/2024id_/https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf", "original": "\"Γνώσεται γὰρ, φησὶ, πάντα τὰ ἔθνη, ὅτι διὰ τὰς ἁμαρτίας αὑτῶν ᾐχμαλωτεύθησαν πᾶς οἶκος Ἰσραήλ.\" Θεωροῦντες γὰρ ἅπαντες τὴν ἀθρόαν ἐκείνων ἀναίρεσιν, λογισμοῖς ὀρθοῖς χρώμενοι συνήσουσιν, ὅτι δίκας τίνοντες τῶν ἁμαρτημάτων, τὴν αἰχμαλωσίαν ἐκείνην ὑπέμειναν."}
+     ]
+    }
+   ]
+  },
+  "4": {
+   "temas": [
+    {
+     "id": "zelo",
+     "titulo": "«Zeloso do meu santo nome»: a volta que não vem dos méritos",
+     "versiculos": [25, 26, 27],
+     "itens": [
+      {"id": "lapide-ez39-25-zelo-nao-pelos-meritos", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao profeta Ezequiel (Commentaria in Ezechielem prophetam)", "passagem": "sobre Ez 39,25 (Paris, Vivès)", "texto": "Zelarei pela salvação do meu povo judeu, não por causa dos méritos deles, mas por causa de mim e do meu nome, para que eu seja chamado pai fiel e misericordioso.", "link": "https://archive.org/details/commentariainscr12lapi", "original": "zelabor populi mei Judaici salutem, non propter eorum merita, sed propter me et nomen meum, ut nominer fidelis et misericors pater."},
+      {"id": "teodoreto-ez39-26-carregar-a-vergonha", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)", "passagem": "sobre Ez 39,26 (PG 81)", "texto": "«Carregarão a sua iniquidade e todas as injustiças que cometeram contra mim» quer dizer: pelos sofrimentos que suportaram, tomarão consciência de que eles mesmos os atraíram sobre si, e de que a causa da vergonha foi a injustiça.", "link": "https://web.archive.org/web/2024id_/https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf", "original": "Τὸ, \"Λήψονται τὴν ἀνομίαν αὑτῶν, καὶ πάσας τὰς ἀδικίας αὑτῶν, ἃς ἠδίκησαν εἰς ἐμὲ,\" ἀντὶ τοῦ, Εἰς διάνοιαν λήψονται, δι' ὧν ὑπέμειναν ἀνιαρῶν, ὡς αὐτοὶ τούτων ἑαυτοῖς ἐγένοντο πρόξενοι, καὶ τῆς ἀτιμίας αἰτία ἡ ἀδικία."},
+      {"id": "lapide-ez39-27-santificar-e-mostrar-se-deus", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao profeta Ezequiel (Commentaria in Ezechielem prophetam)", "passagem": "sobre Ez 39,27 (Paris, Vivès, t. XII, 1866)", "texto": "Por isso, na Escritura, Deus ser santificado é Deus mostrar que é Deus: pois Deus é santo, e é a própria santidade, infinita e incriada por essência.", "link": "https://archive.org/details/commentariainscr12lapi", "original": "Quocirca Deum sanctificari in Scriptura est Deum ostendere se esse Deum: Deus enim est sanctus, et sanctitas ipsa infinita et increata per essentiam."}
+     ]
+    },
+    {
+     "id": "derramei",
+     "titulo": "«Derramei o meu espírito»: o rosto de Deus que não se esconde mais",
+     "versiculos": [29],
+     "itens": [
+      {"id": "jp2-aud1990-ez39-29-espirito-como-agua-derramada", "autor": "São João Paulo II", "sobre": "papa (1920–2005)", "obra": "Audiência geral de 10 de janeiro de 1990", "passagem": "n. 2 (vatican.va (texto italiano))", "texto": "A água que Deus promete fazer correr é o seu espírito, que ele «derramará» sobre os filhos do seu povo. Não de outro modo o profeta Ezequiel anuncia que Deus «derramará» o seu espírito sobre a casa de Israel (Ez 39,29).", "link": "https://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900110.html", "original": "L’acqua che Dio promette di far scorrere è il suo spirito, che egli “verserà” sui figli del suo popolo. Non diversamente il profeta Ezechiele annuncia che Dio “effonderà” il suo spirito sulla casa d’Israele (Ez 39, 29)"},
+      {"id": "cassiodoro-ez39-29-espirito-ilumina", "autor": "Cassiodoro", "sobre": "senador romano e monge (c. 485–c. 580), fundador do mosteiro de Vivário", "obra": "Exposição dos Salmos (Expositio in Psalterium)", "passagem": "sobre o Sl 17, citando Ez 39,29 (PL 70)", "texto": "Também o Espírito Santo ilumina, como diz o profeta: «Não esconderei mais deles o meu rosto, porque o meu Espírito resplandeceu sobre toda a casa de Israel».", "link": "https://mlat.uzh.ch/browser/cps_2.CasViv.ExInPs", "original": "illuminat etiam Spiritus sanctus, sicut propheta dicit: Non abscondam ultra faciem meam ab eis, pro eo quod illuxit Spiritus meus super universam domum Israel"}
+     ]
+    }
+   ]
+  }
+ }
 }
