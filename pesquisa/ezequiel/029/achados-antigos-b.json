@@ -59,8 +59,8 @@
   "autor_id": "São Gregório Magno",
   "datas": "c. 540–604",
   "titulo_autor": "papa e doutor da Igreja",
-  "obra": "Moral sobre Jó (Moralia in Iob)",
-  "passagem": "livro XXXIV, sobre Ez 29,3",
+  "obra": "Comentário moral a Jó (Moralia in Iob)",
+  "passagem": "livro XXXIV, cap. 23, sobre Ez 29,3",
   "edicao": "PL 76",
   "capitulo": 29,
   "trecho": 1,
@@ -87,7 +87,7 @@
   "datas": "c. 1080–c. 1154",
   "titulo_autor": "presbítero e teólogo",
   "obra": "Livro das oito questões (Libellus VIII quaestionum)",
-  "passagem": "questão sobre a queda do anjo (Ez 29,3)",
+  "passagem": "questão sobre a queda do anjo",
   "edicao": "PL 172",
   "capitulo": 29,
   "trecho": 1,
@@ -227,7 +227,7 @@
   "lingua": "la",
   "original": "diabolus enim non habet Deum, nec habere vult, sed ita dixit haec est fortitudo ejus, quia ipse suus est deus, factor suus, quod videlicet ipse dicere fuit ausus, unde et apud Ezechielem illis verbis sub nomine Pharaonis arguitur: Ecce ego ad te Pharao, ex Aegypti, draco magne, qui cubas in medio fluminum tuorum et dicis, meus est fluvius, et ego feci memetipsum.",
   "fonte_url": "https://mlat.uzh.ch/browser/cps_2.RupTui.CoInDuP",
-  "traducao_pt": "O diabo não tem Deus, nem quer ter [...], porque é ele o seu próprio deus, o seu próprio criador, coisa que ousou dizer; por isso em Ezequiel é acusado com estas palavras, sob o nome do faraó: Eis que estou contra ti, faraó, rei do Egito, grande dragão, que te deitas no meio dos teus rios e dizes: O rio é meu, e fui eu que me fiz a mim mesmo.",
+  "traducao_pt": "O diabo não tem Deus, nem quer ter [...], porque é ele o seu próprio deus, o seu próprio criador, coisa que ousou dizer; por isso em Ezequiel é acusado com estas palavras, sob o nome do faraó: «Eis que estou contra ti, faraó, rei do Egito, grande dragão», que te deitas no meio dos teus rios e dizes: O rio é meu, e fui eu que me fiz a mim mesmo.",
   "temas": [
    "soberba",
    "demônio"
@@ -358,7 +358,7 @@
   "lingua": "grc",
   "original": "Ἐπειδὴ δὲ μέγα φρονῶν, καὶ τοῖς ἄλλοις ὑπισχνοῦ βοηθεῖν, μαθήσῃ τῇ πείρᾳ, ὡς οὐδὲ τῆς οἰκείας γῆς ὑπερμαχῆσαι δυνήσῃ, ἐμοῦ σοι τὴν τιμωρίαν ἐπάγοντος·",
   "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf",
-  "traducao_pt": "Já que, cheio de orgulho, prometias socorrer os outros, aprenderás pela experiência que nem a tua própria terra poderás defender, quando eu te trouxer o castigo;",
+  "traducao_pt": "Já que, cheio de orgulho, prometias socorrer os outros, aprenderás pela experiência que nem a tua própria terra poderás defender, quando eu te trouxer o castigo.",
   "temas": [
    "soberba"
   ],
