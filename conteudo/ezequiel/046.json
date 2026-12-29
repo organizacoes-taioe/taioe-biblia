@@ -1,0 +1,46 @@
+{
+ "livro": "ezequiel",
+ "cap": 46,
+ "estado": "em revisão",
+ "atualizado": "2026-12-29",
+ "trechos": [
+  {"id": "1", "titulo": "O culto do príncipe e do povo", "de": 1},
+  {"id": "2", "titulo": "O sacrifício de cada dia", "de": 13},
+  {"id": "3", "titulo": "A herança do príncipe", "de": 16},
+  {"id": "4", "titulo": "As cozinhas do templo", "de": 19}
+ ],
+ "texto": [
+  {"s": "O culto do príncipe e do povo"},
+  {"v": 1, "t": "Assim diz o Senhor Deus: A porta do átrio interior que dá para o oriente ficará fechada durante os seis dias de trabalho; mas será aberta no dia de sábado e também no dia da lua nova."},
+  {"v": 2, "t": "O príncipe entrará pelo caminho do vestíbulo da porta, vindo de fora, e ficará de pé junto ao batente da porta; os sacerdotes oferecerão o seu holocausto e os seus sacrifícios de comunhão, e ele se prostrará sobre o limiar da porta e sairá; mas a porta não será fechada até a tarde."},
+  {"v": 3, "t": "O povo da terra se prostrará diante do Senhor à entrada dessa porta, nos sábados e nas luas novas."},
+  {"v": 4, "t": "Este é o holocausto que o príncipe oferecerá ao Senhor: no dia de sábado, seis cordeiros sem defeito e um carneiro sem defeito,", "np": 1},
+  {"v": 5, "t": "e como oblação um efá por carneiro, e pelos cordeiros a oblação que ele puder dar, com um hin de azeite por efá;"},
+  {"v": 6, "t": "no dia da lua nova, um novilho sem defeito, seis cordeiros e um carneiro, sem defeito,"},
+  {"v": 7, "t": "e oferecerá como oblação um efá pelo novilho e um efá pelo carneiro, e pelos cordeiros o que puder, com um hin de azeite por efá."},
+  {"v": 8, "t": "Quando o príncipe entrar, entrará pelo caminho do vestíbulo da porta e sairá pelo mesmo caminho.", "np": 1},
+  {"v": 9, "t": "Quando o povo da terra vier diante do Senhor nas solenidades, quem entrar pela porta do norte para adorar sairá pela porta do sul, e quem entrar pela porta do sul sairá pela porta do norte; ninguém voltará pela porta por onde entrou, mas sairá pela porta oposta."},
+  {"v": 10, "t": "O príncipe estará no meio deles: entrará quando eles entrarem e sairá quando eles saírem."},
+  {"v": 11, "t": "Nas festas e nas solenidades, a oblação será de um efá por novilho e de um efá por carneiro, e pelos cordeiros o que ele puder, com um hin de azeite por efá.", "np": 1},
+  {"v": 12, "t": "Quando o príncipe oferecer ao Senhor um holocausto voluntário ou sacrifícios de comunhão voluntários, será aberta para ele a porta que dá para o oriente, e ele oferecerá o seu holocausto e os seus sacrifícios de comunhão, como costuma fazer no dia de sábado; depois sairá, e a porta será fechada depois que ele sair.", "np": 1},
+  {"s": "O sacrifício de cada dia"},
+  {"v": 13, "t": "Cada dia oferecerás em holocausto ao Senhor um cordeiro de um ano, sem defeito; tu o oferecerás todas as manhãs."},
+  {"v": 14, "t": "Com ele oferecerás, todas as manhãs, como oblação, a sexta parte de um efá e a terça parte de um hin de azeite, para amassar a flor de farinha: é uma oblação ao Senhor, lei perpétua e contínua."},
+  {"v": 15, "t": "Oferecerão o cordeiro, a oblação e o azeite todas as manhãs, como holocausto perpétuo."},
+  {"s": "A herança do príncipe"},
+  {"v": 16, "t": "Assim diz o Senhor Deus: Se o príncipe der um presente a um dos seus filhos, será a herança deste e pertencerá aos seus filhos; será propriedade deles por herança."},
+  {"v": 17, "t": "Mas, se der de presente, da sua herança, a um dos seus servos, esse presente será dele até o ano da libertação; depois voltará ao príncipe; só a herança dos seus filhos ficará com eles."},
+  {"v": 18, "t": "O príncipe não tomará nada da herança do povo, expulsando-o da sua propriedade; dará herança aos seus filhos tirando da sua própria propriedade, para que ninguém do meu povo seja expulso da sua propriedade."},
+  {"s": "As cozinhas do templo"},
+  {"v": 19, "t": "Depois me levou, pela entrada que ficava ao lado da porta, às salas santas dos sacerdotes, que davam para o norte; e ali havia um lugar, no fundo, do lado ocidental;"},
+  {"v": 20, "t": "e ele me disse: Este é o lugar onde os sacerdotes cozinharão as vítimas dos sacrifícios pela culpa e pelo pecado, e onde assarão a oblação, para não precisarem levá-las ao átrio exterior e santificarem o povo."},
+  {"v": 21, "t": "Depois me levou ao átrio exterior e me fez passar pelos quatro cantos do átrio; e eis que em cada canto do átrio havia um pequeno pátio.", "np": 1},
+  {"v": 22, "t": "Nos quatro cantos do átrio havia pequenos pátios fechados, de quarenta côvados de comprimento e trinta de largura; os quatro tinham a mesma medida."},
+  {"v": 23, "t": "Havia um muro ao redor dos quatro pequenos pátios, e havia fogões construídos embaixo dos muros, ao redor."},
+  {"v": 24, "t": "Ele me disse: Estas são as cozinhas onde os servidores do templo cozinharão os sacrifícios do povo."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 17, "apos": "libertação", "texto": "O jubileu, celebrado de cinquenta em cinquenta anos, quando a terra vendida voltava à família do antigo dono.", "origem": "revista do projeto antigo"}
+ ],
+ "comentarios": {}
+}

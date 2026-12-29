@@ -1,0 +1,45 @@
+{
+ "livro": "ezequiel",
+ "cap": 47,
+ "estado": "em revisão",
+ "atualizado": "2026-12-29",
+ "trechos": [
+  {"id": "1", "titulo": "A fonte que sai do templo", "de": 1},
+  {"id": "2", "titulo": "As fronteiras da terra", "de": 13}
+ ],
+ "texto": [
+  {"s": "A fonte que sai do templo"},
+  {"v": 1, "t": "Depois me fez voltar à entrada do templo, e eis que saía água de debaixo do limiar do templo, na direção do oriente, pois a fachada do templo dava para o oriente; a água descia do lado direito do templo, ao sul do altar."},
+  {"v": 2, "t": "Levou-me para fora pelo caminho da porta do norte e me fez dar a volta por fora, até a porta exterior que dava para o oriente; e eis que a água brotava do lado direito."},
+  {"v": 3, "t": "O homem saiu para o oriente com o cordel na mão, mediu mil côvados e me fez atravessar a água: a água chegava até os tornozelos.", "np": 1},
+  {"v": 4, "t": "Mediu mais mil e me fez atravessar a água: a água chegava até os joelhos."},
+  {"v": 5, "t": "Mediu mais mil e me fez atravessar: a água chegava até a cintura. Mediu mais mil: era uma torrente que eu não podia atravessar, pois as águas tinham crescido; eram águas onde era preciso nadar, uma torrente que não se podia atravessar."},
+  {"v": 6, "t": "Ele me disse: Viste, filho do homem? E me levou de volta à margem da torrente.", "np": 1},
+  {"v": 7, "t": "Quando voltei, eis que na margem da torrente havia muitíssimas árvores, de um lado e do outro."},
+  {"v": 8, "t": "Ele me disse: Estas águas saem para a região oriental, descem para a Arabá e entram no mar; e, quando forem lançadas no mar, as águas deste ficarão saudáveis:", "np": 1},
+  {"v": 9, "t": "todo ser vivo que se move, por onde quer que passe a torrente, viverá; haverá muitíssimos peixes, pois estas águas chegarão lá; as águas ficarão saudáveis, e tudo viverá por onde passar a torrente."},
+  {"v": 10, "t": "Os pescadores ficarão à sua margem; desde Engadi até Engalim haverá lugares para estender redes; os seus peixes serão de muitas espécies, como os peixes do mar Grande, em grande quantidade."},
+  {"v": 11, "t": "Mas os seus pântanos e as suas lagoas não ficarão saudáveis: serão deixados para o sal."},
+  {"v": 12, "t": "Junto à torrente, nas suas duas margens, crescerá toda espécie de árvores frutíferas; as suas folhas não murcharão, e os seus frutos não se acabarão: cada mês darão frutos novos, porque as suas águas saem do santuário; os seus frutos servirão de alimento, e as suas folhas, de remédio."},
+  {"s": "As fronteiras da terra"},
+  {"v": 13, "t": "Assim diz o Senhor Deus: Estas são as fronteiras dentro das quais repartireis a terra em herança entre as doze tribos de Israel; José terá duas partes."},
+  {"v": 14, "t": "Vós a possuireis, cada um igualmente como o seu irmão, esta terra que jurei, levantando a mão, dar aos vossos pais; ela vos caberá em herança."},
+  {"v": 15, "t": "Esta é a fronteira da terra: ao norte, desde o mar Grande, pelo caminho de Hetalon, até a entrada de Sedada;", "np": 1},
+  {"v": 16, "t": "Emat, Berota, Sabarim, que fica entre a fronteira de Damasco e a fronteira de Emat, e Hasar-Ticon, que fica junto à fronteira do Haurã;"},
+  {"v": 17, "t": "a fronteira irá, pois, do mar até Hasar-Enan, deixando ao norte o território de Damasco e o território de Emat: esse é o lado norte."},
+  {"v": 18, "t": "O lado oriental: entre o Haurã e Damasco, e entre Galaad e a terra de Israel, o Jordão; medireis desde a fronteira até o mar oriental: esse é o lado oriental."},
+  {"v": 19, "t": "O lado sul: de Tamar até as águas de Meriba de Cades e, pela torrente, até o mar Grande: esse é o lado sul."},
+  {"v": 20, "t": "O lado ocidental: o mar Grande, desde a fronteira sul até em frente da entrada de Emat: esse é o lado ocidental."},
+  {"v": 21, "t": "Repartireis esta terra entre vós, segundo as tribos de Israel,", "np": 1},
+  {"v": 22, "t": "e a sorteareis como herança para vós e para os estrangeiros que vivem entre vós e que tiveram filhos no meio de vós; eles serão para vós como os nativos entre os filhos de Israel: convosco receberão por sorte a herança no meio das tribos de Israel;"},
+  {"v": 23, "t": "na tribo em que o estrangeiro residir, ali lhe dareis a sua herança, oráculo do Senhor Deus."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "altar", "texto": "Daqui vem a antífona «Vi a água que saía do templo, do lado direito», cantada na aspersão das missas do tempo pascal.", "origem": "nova"},
+  {"id": "n02", "v": 8, "apos": "entram no mar", "texto": "O mar Morto, tão salgado que nele não vivem peixes.", "origem": "revista do projeto antigo"},
+  {"id": "n03", "v": 10, "apos": "mar Grande", "texto": "O mar Mediterrâneo.", "origem": "revista do projeto antigo"},
+  {"id": "n04", "v": 13, "apos": "duas partes", "texto": "Uma para Efraim e outra para Manassés, as duas tribos que descendiam dos filhos de José.", "origem": "revista do projeto antigo"},
+  {"id": "n05", "v": 19, "apos": "torrente", "texto": "A torrente do Egito, na fronteira com esse país.", "origem": "revista do projeto antigo"}
+ ],
+ "comentarios": {}
+}
