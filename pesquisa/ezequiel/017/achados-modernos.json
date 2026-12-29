@@ -7,7 +7,7 @@
   "titulo_autor": "frade menor, bispo e cardeal, Doutor da Igreja",
   "obra": "Comentário ao Evangelho de Lucas (Commentarius in Evangelium Lucae)",
   "passagem": "sobre Lc 18,14 (nn. 23-24)",
-  "edicao": "Opera omnia, t. 7 (Quaracchi), p. 365 (conferido na imagem)",
+  "edicao": "Opera omnia, t. 7 (Quaracchi), p. 365",
   "capitulo": 17,
   "trecho": 3,
   "versiculos": [
@@ -23,7 +23,8 @@
   ],
   "resumo": "Deus abate a árvore alta porque quem se exalta deixa de engrandecê-lo.",
   "relevancia": 2,
-  "direitos": "domínio público (o latim é o da ed. Quaracchi)"
+  "direitos": "domínio público (o latim é o da ed. Quaracchi)",
+  "nota_edicao": "Opera omnia, t. 7 (Quaracchi), p. 365 (conferido na imagem)"
  },
  {
   "id": "lapide-fe-ao-inimigo",
@@ -33,7 +34,7 @@
   "titulo_autor": "jesuíta flamengo, comentador de toda a Bíblia (não canonizado)",
   "obra": "Comentário ao profeta Ezequiel (Commentaria in Ezechielem prophetam)",
   "passagem": "sobre Ez 17,16-19",
-  "edicao": "Paris, Vivès, t. XII, 1866 (conferido na imagem)",
+  "edicao": "Paris, Vivès, t. XII, 1866",
   "capitulo": 17,
   "trecho": 2,
   "versiculos": [
@@ -44,14 +45,15 @@
   "lingua": "la",
   "original": "Vide hic quam velit Deus servari fidem etiam hosti , eique infideli, quamque perfidiam ulciscatur",
   "fonte_url": "https://archive.org/details/commentariainscr12lapi/page/n635",
-  "traducao_pt": "Vê aqui quanto Deus quer que se guarde a palavra dada até ao inimigo, mesmo infiel, e como castiga a perfídia",
+  "traducao_pt": "Vê aqui quanto Deus quer que se guarde a palavra dada até ao inimigo, mesmo infiel, e como castiga a perfídia.",
   "temas": [
    "juramento",
    "lealdade"
   ],
   "resumo": "Deus quer que se cumpra a palavra dada até ao inimigo.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Paris, Vivès, t. XII, 1866 (conferido na imagem)"
  },
  {
   "id": "lapide-arvore-seca-joaquin",
@@ -61,7 +63,7 @@
   "titulo_autor": "jesuíta flamengo, comentador de toda a Bíblia (não canonizado)",
   "obra": "Comentário ao profeta Ezequiel (Commentaria in Ezechielem prophetam)",
   "passagem": "sobre Ez 17,24",
-  "edicao": "Paris, Vivès, t. XII, 1866 (conferido na imagem)",
+  "edicao": "Paris, Vivès, t. XII, 1866",
   "capitulo": 17,
   "trecho": 3,
   "versiculos": [
@@ -76,7 +78,8 @@
   ],
   "resumo": "A árvore verde é Sedecias; a seca, Joaquin cativo, de quem virá o rei.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Paris, Vivès, t. XII, 1866 (conferido na imagem)"
  },
  {
   "id": "dionisio-cartuxo-aves-repousam-em-cristo",
@@ -84,9 +87,9 @@
   "autor_id": "dionisio-cartuxo",
   "datas": "1402–1471",
   "titulo_autor": "monge cartuxo, comentador de toda a Bíblia (não canonizado)",
-  "obra": "Comentário ao profeta Ezequiel (Enarratio in Ezechielem)",
+  "obra": "Comentário a Ezequiel (Enarratio in Ezechielem prophetam)",
   "passagem": "sobre Ez 17,23",
-  "edicao": "Opera omnia (OCR, corrigido)",
+  "edicao": "Opera omnia",
   "capitulo": 17,
   "trecho": 3,
   "versiculos": [
@@ -102,7 +105,8 @@
   ],
   "resumo": "As aves no cedro são os que se elevam e repousam na graça de Cristo.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Opera omnia (OCR, corrigido)"
  },
  {
   "id": "dionisio-cartuxo-quem-rompe-pactos-nao-escapa",
@@ -110,9 +114,9 @@
   "autor_id": "dionisio-cartuxo",
   "datas": "1402–1471",
   "titulo_autor": "monge cartuxo, comentador de toda a Bíblia (não canonizado)",
-  "obra": "Comentário ao profeta Ezequiel (Enarratio in Ezechielem)",
+  "obra": "Comentário a Ezequiel (Enarratio in Ezechielem prophetam)",
   "passagem": "sobre Ez 17,15",
-  "edicao": "Opera omnia (OCR, corrigido)",
+  "edicao": "Opera omnia",
   "capitulo": 17,
   "trecho": 2,
   "versiculos": [
@@ -127,7 +131,8 @@
   ],
   "resumo": "O que se diz de Sedecias vale para todo o que quebra um pacto legítimo.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Opera omnia (OCR, corrigido)"
  },
  {
   "id": "sales-cruz-cetro-arvore-seca",
@@ -137,7 +142,7 @@
   "titulo_autor": "bispo de Genebra, Doutor da Igreja",
   "obra": "Sermões autógrafos (Œuvres, éd. d’Annecy)",
   "passagem": "t. 7, sermão sobre a Santa Cruz (cita Ez 17,22-24)",
-  "edicao": "ed. de Annecy (OCR do Internet Archive)",
+  "edicao": "ed. de Annecy",
   "capitulo": 17,
   "trecho": 3,
   "versiculos": [
@@ -147,12 +152,13 @@
   "lingua": "fr",
   "original": "Et qui n'honorera la Croix que Nostre Seigneur a tant honorée ? [...] Nostre Seigneur en a faict son sceptre",
   "fonte_url": "https://archive.org/details/oeuvresdesaintfr07fran",
-  "traducao_pt": "E quem não há de honrar a Cruz, que Nosso Senhor tanto honrou? [...] Nosso Senhor fez dela o seu cetro",
+  "traducao_pt": "E quem não há de honrar a Cruz, que Nosso Senhor tanto honrou? [...] Nosso Senhor fez dela o seu cetro.",
   "temas": [
    "cruz"
   ],
   "resumo": "A árvore seca que reverdece é a Cruz, cetro de Cristo.",
   "relevancia": 1,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "ed. de Annecy (OCR do Internet Archive)"
  }
 ]

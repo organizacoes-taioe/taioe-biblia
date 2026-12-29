@@ -5,11 +5,11 @@
   "autor_id": "antonio-de-padua",
   "datas": "1195–1231",
   "titulo_autor": "frade menor, Doutor da Igreja",
-  "obra": "Sermões dominicais e festivos (Sermones)",
+  "obra": "Sermões dominicais e festivos (Sermones dominicales et festivi)",
   "passagem": "Sermão do 5º domingo depois de Pentecostes",
-  "edicao": "Sermones dominicales et festivi (texto latino, Documenta Catholica Omnia)",
+  "edicao": "Sermones dominicales et festivi, texto latino, Documenta Catholica Omnia",
   "capitulo": 16,
-  "trecho": 3,
+  "trecho": 2,
   "versiculos": [
    27
   ],
@@ -31,9 +31,9 @@
   "autor_id": "antonio-de-padua",
   "datas": "1195–1231",
   "titulo_autor": "frade menor, Doutor da Igreja",
-  "obra": "Sermões dominicais e festivos (Sermones)",
+  "obra": "Sermões dominicais e festivos (Sermones dominicales et festivi)",
   "passagem": "Sermão do 22º domingo depois de Pentecostes",
-  "edicao": "Sermones dominicales et festivi (texto latino, Documenta Catholica Omnia)",
+  "edicao": "Sermones dominicales et festivi, texto latino, Documenta Catholica Omnia",
   "capitulo": 16,
   "trecho": 2,
   "versiculos": [
@@ -58,8 +58,8 @@
   "datas": "1696–1787",
   "titulo_autor": "Doutor da Igreja",
   "obra": "O amor das almas (L'amore delle anime)",
-  "passagem": "sobre «Consummatum est»",
-  "edicao": "Opera omnia italiane (IntraText)",
+  "passagem": "sobre «Tudo está consumado» (Jo 19,30)",
+  "edicao": "Opera omnia italiane, IntraText",
   "capitulo": 16,
   "trecho": 1,
   "versiculos": [
@@ -85,7 +85,7 @@
   "titulo_autor": "Doutor da Igreja",
   "obra": "Selva de matérias para pregar (Selva di materie predicabili)",
   "passagem": "instruções sobre o sacerdócio (Ez 16,25)",
-  "edicao": "Opera omnia italiane (IntraText)",
+  "edicao": "Opera omnia italiane, IntraText",
   "capitulo": 16,
   "trecho": 2,
   "versiculos": [
@@ -110,8 +110,8 @@
   "datas": "1696–1787",
   "titulo_autor": "Doutor da Igreja",
   "obra": "Preparação para a morte (Apparecchio alla morte)",
-  "passagem": "consideração sobre o número dos pecados (Ez 16,42)",
-  "edicao": "Opera omnia italiane (IntraText)",
+  "passagem": "texto que cita Ez 16,42",
+  "edicao": "Opera omnia italiane, IntraText",
   "capitulo": 16,
   "trecho": 3,
   "versiculos": [
@@ -135,9 +135,9 @@
   "autor_id": "antonio-de-padua",
   "datas": "1195–1231",
   "titulo_autor": "frade menor, Doutor da Igreja",
-  "obra": "Sermões dominicais e festivos (Sermones)",
+  "obra": "Sermões dominicais e festivos (Sermones dominicales et festivi)",
   "passagem": "Sermão do 22º domingo depois de Pentecostes",
-  "edicao": "Sermones dominicales et festivi (Documenta Catholica Omnia)",
+  "edicao": "Sermones dominicales et festivi, Documenta Catholica Omnia",
   "capitulo": 16,
   "trecho": 1,
   "versiculos": [
@@ -222,9 +222,9 @@
    8
   ],
   "lingua": "it",
-  "original": "Soprattutto i profeti Osea ed Ezechiele hanno descritto questa passione di Dio per il suo popolo con ardite immagini erotiche.",
+  "original": "Soprattutto i profeti Osea ed Ezechiele hanno descritto questa passione di Dio per il suo popolo con ardite immagini erotiche. Il rapporto di Dio con Israele viene illustrato mediante le metafore del fidanzamento e del matrimonio; di conseguenza, l'idolatria è adulterio e prostituzione.",
   "fonte_url": "https://www.vatican.va/content/benedict-xvi/it/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html",
-  "traducao_pt": "Sobretudo os profetas Oseias e Ezequiel descreveram esta paixão de Deus pelo seu povo com ousadas imagens eróticas.",
+  "traducao_pt": "Sobretudo os profetas Oseias e Ezequiel descreveram esta paixão de Deus pelo seu povo com ousadas imagens eróticas. A relação de Deus com Israel é ilustrada pelas metáforas do noivado e do matrimônio; por conseguinte, a idolatria é adultério e prostituição.",
   "temas": [
    "amor de Deus"
   ],
@@ -238,7 +238,7 @@
   "autor_id": "tomas",
   "datas": "1225–1274",
   "titulo_autor": "presbítero e doutor da Igreja",
-  "obra": "Comentário ao Evangelho de Mateus (Super Evangelium Matthaei)",
+  "obra": "Comentário a Mateus (Lectura super Matthaeum)",
   "passagem": "cap. 13, lição 1",
   "edicao": "Corpus Thomisticum",
   "capitulo": 16,
@@ -266,7 +266,7 @@
   "titulo_autor": "",
   "obra": "Catecismo da Igreja Católica (Catechismus Catholicae Ecclesiae)",
   "passagem": "n. 1611",
-  "edicao": "Texto latino (vatican.va)",
+  "edicao": "Texto latino, vatican.va",
   "capitulo": 16,
   "trecho": 1,
   "versiculos": [
@@ -302,7 +302,7 @@
   "lingua": "it",
   "original": "Ma l'infedeltà di Israele non distrugge la fedeltà eterna del Signore e, pertanto, l'amore sempre fedele di Dio si pone come esemplare delle relazioni di amore fedele che devono esistere tra gli sposi",
   "fonte_url": "https://www.vatican.va/content/john-paul-ii/it/apost_exhortations/documents/hf_jp-ii_exh_19811122_familiaris-consortio.html",
-  "traducao_pt": "Mas a infidelidade de Israel não destrói a fidelidade eterna do Senhor e, portanto, o amor sempre fiel de Deus se apresenta como exemplo das relações de amor fiel que devem existir entre os esposos",
+  "traducao_pt": "Mas a infidelidade de Israel não destrói a fidelidade eterna do Senhor e, portanto, o amor sempre fiel de Deus se apresenta como exemplo das relações de amor fiel que devem existir entre os esposos.",
   "temas": [
    "fidelidade",
    "matrimônio"
@@ -319,7 +319,7 @@
   "titulo_autor": "presbítero e doutor da Igreja",
   "obra": "Suma Teológica (Summa theologiae)",
   "passagem": "II-II, q. 145, a. 2, resposta à 3ª objeção",
-  "edicao": "Corpus Thomisticum (ed. Leonina)",
+  "edicao": "Corpus Thomisticum, ed. Leonina",
   "capitulo": 16,
   "trecho": 2,
   "versiculos": [
@@ -328,7 +328,7 @@
   "lingua": "la",
   "original": "Quamvis possit dici quod etiam propter pulchritudinem spiritualem aliquis spiritualiter fornicatur, inquantum de ipsa honestate superbit",
   "fonte_url": "https://www.corpusthomisticum.org/sth3144.html",
-  "traducao_pt": "Embora se possa dizer que também por causa da beleza espiritual alguém se prostitui espiritualmente, na medida em que se ensoberbece da própria honradez",
+  "traducao_pt": "Embora se possa dizer que também por causa da beleza espiritual alguém se prostitui espiritualmente, na medida em que se ensoberbece da própria honradez.",
   "temas": [
    "soberba",
    "virtude"

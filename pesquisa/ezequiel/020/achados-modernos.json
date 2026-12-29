@@ -7,7 +7,7 @@
   "titulo_autor": "presbítero e doutor da Igreja",
   "obra": "Suma Teológica (Summa theologiae)",
   "passagem": "I-II, q. 98, a. 1, resposta à 1ª objeção",
-  "edicao": "Corpus Thomisticum (ed. Leonina)",
+  "edicao": "Corpus Thomisticum, ed. Leonina",
   "capitulo": 20,
   "trecho": 1,
   "versiculos": [
@@ -31,7 +31,7 @@
   "autor_id": "tomas",
   "datas": "1225–1274",
   "titulo_autor": "presbítero e doutor da Igreja",
-  "obra": "Comentário ao Evangelho de Mateus (Super Evangelium Matthaei)",
+  "obra": "Comentário a Mateus (Lectura super Matthaeum)",
   "passagem": "cap. 19, lição 1",
   "edicao": "Corpus Thomisticum",
   "capitulo": 20,
@@ -42,7 +42,7 @@
   "lingua": "la",
   "original": "Quidam igitur habent vitam inchoatam et imperfectam, ut iusti in hoc mundo; illi vero perfectam, qui iam sunt in vita aeterna; unde si vis ad vitam ingredi, serva mandata , quia introducitur homo per mandata. Ez. XX, 11: dedi eis mandata mea, et iudicia mea ostendi eis . Sed numquid mandata sufficiebant ad salutem? Dico quod non, nisi ex fide mediatoris, et caritate",
   "fonte_url": "https://www.corpusthomisticum.org/cml17.html",
-  "traducao_pt": "Alguns, portanto, têm a vida começada e imperfeita, como os justos neste mundo; aqueles, porém, a têm perfeita, os que já estão na vida eterna. Por isso, «se queres entrar na vida, guarda os mandamentos», porque o homem é introduzido pelos mandamentos. Ez 20,11: «Dei-lhes os meus mandamentos e mostrei-lhes as minhas normas». Mas acaso bastavam os mandamentos para a salvação? Digo que não, a não ser pela fé no mediador e pela caridade",
+  "traducao_pt": "Alguns, portanto, têm a vida começada e imperfeita, como os justos neste mundo; aqueles, porém, a têm perfeita, os que já estão na vida eterna. Por isso, «se queres entrar na vida, guarda os mandamentos», porque o homem é introduzido pelos mandamentos. Ez 20,11: «Dei-lhes os meus mandamentos e mostrei-lhes as minhas normas». Mas acaso bastavam os mandamentos para a salvação? Digo que não, a não ser pela fé no mediador e pela caridade.",
   "temas": [
    "mandamentos",
    "graça"
@@ -59,7 +59,7 @@
   "titulo_autor": "",
   "obra": "Catecismo da Igreja Católica (Catechismus Catholicae Ecclesiae)",
   "passagem": "n. 2811",
-  "edicao": "Texto latino (vatican.va)",
+  "edicao": "Texto latino, vatican.va",
   "capitulo": 20,
   "trecho": 1,
   "versiculos": [
@@ -85,8 +85,8 @@
   "autor_id": "newman",
   "datas": "1801–1890",
   "titulo_autor": "cardeal, Doutor da Igreja",
-  "obra": "Sermões paroquiais e simples (Parochial and Plain Sermons)",
-  "passagem": "vol. 4, sermão 4, «Acceptance of Religious Privileges Compulsory»",
+  "obra": "Sermões paroquiais (Parochial and Plain Sermons), vol. 4",
+  "passagem": "sermão 4",
   "edicao": "Newman Reader",
   "capitulo": 20,
   "trecho": 3,
@@ -113,9 +113,9 @@
   "autor_id": "bossuet",
   "datas": "1627–1704",
   "titulo_autor": "bispo de Meaux, pregador e escritor (não canonizado)",
-  "obra": "Obras oratórias (Œuvres oratoires, ed. Lebarq)",
-  "passagem": "t. 4, sobre a necessidade da penitência (Ez 20,33)",
-  "edicao": "ed. Lebarq (OCR do Internet Archive, corrigido)",
+  "obra": "Sermões (Œuvres oratoires)",
+  "passagem": "sobre a necessidade da penitência (ed. Lebarq, t. 4)",
+  "edicao": "ed. Lebarq",
   "capitulo": 20,
   "trecho": 3,
   "versiculos": [
@@ -124,14 +124,15 @@
   "lingua": "fr",
   "original": "Dieu ne règne sur les hommes qu'en ces deux manières. Il règne sur les pécheurs convertis, parce qu'ils se soumettent à lui volontairement ; il règne sur les pécheurs condamnés, parce qu'il se les assujettit malgré eux. Là est un règne de paix et de grâce, ici un règne de rigueur et de justice; mais partout un règne souverain de Dieu, parce que là on pratique ce que Dieu commande, ici on souffre le supplice que Dieu impose",
   "fonte_url": "https://archive.org/details/uvresoratoiresd04boss",
-  "traducao_pt": "Deus só reina sobre os homens destas duas maneiras. Reina sobre os pecadores convertidos, porque se submetem a ele voluntariamente; reina sobre os pecadores condenados, porque os sujeita a si contra a vontade deles. Lá é um reinado de paz e de graça, aqui um reinado de rigor e de justiça; mas em toda parte um reinado soberano de Deus, porque lá se pratica o que Deus manda, aqui se sofre o castigo que Deus impõe",
+  "traducao_pt": "Deus só reina sobre os homens destas duas maneiras. Reina sobre os pecadores convertidos, porque se submetem a ele voluntariamente; reina sobre os pecadores condenados, porque os sujeita a si contra a vontade deles. Lá é um reinado de paz e de graça, aqui um reinado de rigor e de justiça; mas em toda parte um reinado soberano de Deus, porque lá se pratica o que Deus manda, aqui se sofre o castigo que Deus impõe.",
   "temas": [
    "reino de Deus",
    "conversão"
   ],
   "resumo": "Deus reina sempre: pela graça sobre quem se converte, pela justiça sobre quem resiste.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "ed. Lebarq (OCR do Internet Archive, corrigido)"
  },
  {
   "id": "dionisio-cartuxo-nojo-de-si-pela-luz",
@@ -139,9 +140,9 @@
   "autor_id": "dionisio-cartuxo",
   "datas": "1402–1471",
   "titulo_autor": "monge cartuxo, comentador de toda a Bíblia (não canonizado)",
-  "obra": "Comentário ao profeta Ezequiel (Enarratio in Ezechielem)",
+  "obra": "Comentário a Ezequiel (Enarratio in Ezechielem prophetam)",
   "passagem": "sobre Ez 20,43",
-  "edicao": "Opera omnia (OCR, corrigido)",
+  "edicao": "Opera omnia",
   "capitulo": 20,
   "trecho": 3,
   "versiculos": [
@@ -157,7 +158,8 @@
   ],
   "resumo": "O nojo de si nasce da luz de Deus e torna paciente nas injúrias.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Opera omnia (OCR, corrigido)"
  },
  {
   "id": "dionisio-cartuxo-vinculos-da-alianca-amor",
@@ -165,9 +167,9 @@
   "autor_id": "dionisio-cartuxo",
   "datas": "1402–1471",
   "titulo_autor": "monge cartuxo, comentador de toda a Bíblia (não canonizado)",
-  "obra": "Comentário ao profeta Ezequiel (Enarratio in Ezechielem)",
+  "obra": "Comentário a Ezequiel (Enarratio in Ezechielem prophetam)",
   "passagem": "sobre Ez 20,37",
-  "edicao": "Opera omnia (OCR, corrigido)",
+  "edicao": "Opera omnia",
   "capitulo": 20,
   "trecho": 3,
   "versiculos": [
@@ -183,7 +185,8 @@
   ],
   "resumo": "Os vínculos da aliança são os do amor que prende a Deus.",
   "relevancia": 3,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Opera omnia (OCR, corrigido)"
  },
  {
   "id": "lapide-deserto-da-liberdade",
@@ -193,7 +196,7 @@
   "titulo_autor": "jesuíta flamengo, comentador de toda a Bíblia (não canonizado)",
   "obra": "Comentário ao profeta Ezequiel (Commentaria in Ezechielem prophetam)",
   "passagem": "sobre Ez 20,35",
-  "edicao": "Paris, Vivès, t. XII, 1866 (conferido na imagem)",
+  "edicao": "Paris, Vivès, t. XII, 1866",
   "capitulo": 20,
   "trecho": 3,
   "versiculos": [
@@ -203,13 +206,14 @@
   "lingua": "la",
   "original": "Sicut olim patres vestros ex Aegypto redemptos , in desertum Arabiae induxi, id est libertate donavi, et sui juris rempublicam feci: sic vos post justam punitionem ex Babylone, eductos libertate donabo",
   "fonte_url": "https://archive.org/details/commentariainscr12lapi/page/n656",
-  "traducao_pt": "Assim como outrora conduzi ao deserto da Arábia os vossos pais, resgatados do Egito, isto é, dei-lhes a liberdade e fiz deles um povo senhor de si, assim também a vós, depois do justo castigo, tirados da Babilônia, darei a liberdade",
+  "traducao_pt": "Assim como outrora conduzi ao deserto da Arábia os vossos pais, resgatados do Egito, isto é, dei-lhes a liberdade e fiz deles um povo senhor de si, assim também a vós, depois do justo castigo, tirados da Babilônia, darei a liberdade.",
   "temas": [
    "novo êxodo",
    "liberdade"
   ],
   "resumo": "O «deserto dos povos» é um novo êxodo, caminho de liberdade depois do castigo.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Paris, Vivès, t. XII, 1866 (conferido na imagem)"
  }
 ]

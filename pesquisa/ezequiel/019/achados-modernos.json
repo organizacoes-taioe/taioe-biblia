@@ -5,9 +5,9 @@
   "autor_id": "antonio-de-padua",
   "datas": "1195–1231",
   "titulo_autor": "frade menor, Doutor da Igreja",
-  "obra": "Sermões dominicais e festivos (Sermones)",
+  "obra": "Sermões dominicais e festivos (Sermones dominicales et festivi)",
   "passagem": "Sermão do 10º domingo depois de Pentecostes",
-  "edicao": "Sermones dominicales et festivi (texto latino, Documenta Catholica Omnia)",
+  "edicao": "Sermones dominicales et festivi, texto latino, Documenta Catholica Omnia",
   "capitulo": 19,
   "trecho": 1,
   "versiculos": [
@@ -62,7 +62,7 @@
   "titulo_autor": "jesuíta flamengo, comentador de toda a Bíblia (não canonizado)",
   "obra": "Comentário ao profeta Ezequiel (Commentaria in Ezechielem prophetam)",
   "passagem": "sobre Ez 19,1-9",
-  "edicao": "Paris, Vivès, t. XII, 1866 (conferido na imagem)",
+  "edicao": "Paris, Vivès, t. XII, 1866",
   "capitulo": 19,
   "trecho": 1,
   "versiculos": [
@@ -72,13 +72,14 @@
   "lingua": "la",
   "original": "vide hic quam brevis sit tyrannis, quamque celer et funestus tyrannorum exitus",
   "fonte_url": "https://archive.org/details/commentariainscr12lapi/page/n649",
-  "traducao_pt": "Vê aqui como é breve a tirania e como é rápido e funesto o fim dos tiranos",
+  "traducao_pt": "Vê aqui como é breve a tirania e como é rápido e funesto o fim dos tiranos.",
   "temas": [
    "tirania"
   ],
   "resumo": "A sorte dos filhotes mostra como a tirania dura pouco.",
   "relevancia": 2,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Paris, Vivès, t. XII, 1866 (conferido na imagem)"
  },
  {
   "id": "lapide-fogo-do-ramo-ismael",
@@ -88,7 +89,7 @@
   "titulo_autor": "jesuíta flamengo, comentador de toda a Bíblia (não canonizado)",
   "obra": "Comentário ao profeta Ezequiel (Commentaria in Ezechielem prophetam)",
   "passagem": "sobre Ez 19,14",
-  "edicao": "Paris, Vivès, t. XII, 1866, p. 644 (conferido na imagem)",
+  "edicao": "Paris, Vivès, t. XII, 1866, p. 644",
   "capitulo": 19,
   "trecho": 2,
   "versiculos": [
@@ -97,14 +98,15 @@
   "lingua": "la",
   "original": "ET EGRESSUS EST IGNIS DE VIRGA RAMORUM EJUS, QUI FRUCTUM EJUS COMEDIT, — q. d. Ismael de semine regio, invidens Godoliae, quem Nabuchodonosor praefecerat Judaeae, principatum, eum cum plurimis ei adhaerentibus occidit",
   "fonte_url": "https://archive.org/details/commentariainscr12lapi/page/n651",
-  "traducao_pt": "«E saiu fogo da vara dos seus ramos, que devorou o seu fruto», como se dissesse: Ismael, de estirpe real, invejando o poder de Godolias, que Nabucodonosor pusera à frente da Judeia, matou-o",
+  "traducao_pt": "«E saiu fogo da vara dos seus ramos, que devorou o seu fruto», como se dissesse: Ismael, de estirpe real, invejando o poder de Godolias, que Nabucodonosor pusera à frente da Judeia, matou-o.",
   "temas": [
    "inveja",
    "poder"
   ],
   "resumo": "O fogo saído do próprio ramo é o príncipe invejoso que destrói o seu povo.",
   "relevancia": 1,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Paris, Vivès, t. XII, 1866, p. 644 (conferido na imagem)"
  },
  {
   "id": "dionisio-cartuxo-videira-no-deserto",
@@ -112,9 +114,9 @@
   "autor_id": "dionisio-cartuxo",
   "datas": "1402–1471",
   "titulo_autor": "monge cartuxo, comentador de toda a Bíblia (não canonizado)",
-  "obra": "Comentário ao profeta Ezequiel (Enarratio in Ezechielem)",
+  "obra": "Comentário a Ezequiel (Enarratio in Ezechielem prophetam)",
   "passagem": "sobre Ez 19,13",
-  "edicao": "Opera omnia (OCR, corrigido)",
+  "edicao": "Opera omnia",
   "capitulo": 19,
   "trecho": 2,
   "versiculos": [
@@ -123,12 +125,13 @@
   "lingua": "la",
   "original": "Et nunc transplantata est vinea ista in deserto, in terra invia et sitienti. Per desertum et terram inviam et siccam, signatur locus translationis, vel confugii, seu captivitatis regum Juda, et populorum ipsius, puta pars Chaldaeae, vel Aegyptus, vel carcer",
   "fonte_url": "https://archive.org/details/doctorisecstati02denigoog",
-  "traducao_pt": "«E agora esta videira foi transplantada para o deserto, para uma terra sem caminho e sedenta.» O deserto e a terra sem caminho e seca significam o lugar da deportação, ou do refúgio, ou do cativeiro dos reis de Judá e do seu povo, a saber, uma parte da Caldeia, ou o Egito, ou a prisão",
+  "traducao_pt": "«E agora esta videira foi transplantada para o deserto, para uma terra sem caminho e sedenta.» O deserto e a terra sem caminho e seca significam o lugar da deportação, ou do refúgio, ou do cativeiro dos reis de Judá e do seu povo, a saber, uma parte da Caldeia, ou o Egito, ou a prisão.",
   "temas": [
    "exílio"
   ],
   "resumo": "O deserto da videira é o cativeiro dos reis e do povo.",
   "relevancia": 1,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Opera omnia (OCR, corrigido)"
  }
 ]
