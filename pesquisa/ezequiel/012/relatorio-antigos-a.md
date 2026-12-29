@@ -2,12 +2,12 @@
 
 ## Entrou
 - [2] São Jerônimo, livro III, sobre Ez 12,1-2 (PL 25, 102): A cegueira da “casa rebelde” é voluntária, não dos olhos.
-- [3, 4, 5, 7] São Jerônimo, livro III, sobre Ez 12,3-7 (PL 25, 103): Cada gesto do profeta antecipa a fuga do rei.
+- [3, 4, 5, 6, 7, 12] São Jerônimo, livro III, sobre Ez 12,3-7 (PL 25, 103): Os gestos do profeta antecipam a fuga e a cegueira do rei: ele é sinal.
 - [13] Quodvultdeus (atribuído), parte II (PL 51, 807): Como Sedecias viu o rei e não viu a Babilônia; e a lição sobre andar na luz.
 - [16] Teodoreto de Ciro, sobre Ez 12,16 (PG 81, 909): Os que escapam são poupados para confessar a culpa entre as nações.
 - [18, 19] São Jerônimo, livro III, sobre Ez 12,17-20 (PL 25, 106): O pão comido com angústia pode ser a fome da palavra de Deus.
 - [19, 20] Teodoreto de Ciro, sobre Ez 12,19-20 (PG 81, 909): Quem não reconheceu Deus na fartura o reconhece na falta.
-- [22, 25, 27] Afraates, o Sábio Persa, Demonstração 2, § 10: A demora é tempo dado para a penitência; abusar dela apressa o juízo.
+- [22, 25, 27, 28] Afraates, o Sábio Persa, Demonstração 2, § 10: A demora é tempo dado para a penitência; abusar dela apressa o juízo.
 - [22, 27] São Jerônimo, livro IV, sobre Mt 24,48-51 (PL 26, 183): “Está longe” é a fala do servo mau do Evangelho.
 - [22, 23, 27] Ruperto de Deutz, sobre Dt 32,35 (PL 167, 977): Mesmo que o fim do mundo tarde, o fim de cada um está perto.
 - [22, 23] Teodoreto de Ciro, sobre Ez 12,23 (PG 81, 909–912): O povo toma por mentira o que era paciência.
@@ -16,7 +16,9 @@
 
 ## Cobertura
 Meta 18; entregues 12 (há pouco fora do comentário corrido sobre 12,3-21).
-- Sem achado: 12,1.6.8-12.14-15.17.21.24.26.28.
+- Sem achado: 12,1.8-11.14-15.17.21.24.26.
+- Busca extra (sermões, cartas, tratados) sobre 12,2 e 12,22.27: Agostinho, Gregório, Ambrósio e Bernardo nos cc_*.txt e Crisóstomo nos caches gregos: nada que servisse além do que entrou; o «casa rebelde» de Gregório e Bernardo é de Ez 2-3.
+- Cirilo e Afraates cobrem 12,27-28.
 - Jerônimo 4 de 12 (acima de um quarto neste grupo; somados os modernos, fica abaixo; se preciso, cortar o de 12,18).
 - Afraates: siríaco traduzido por mim; conferir.
 
