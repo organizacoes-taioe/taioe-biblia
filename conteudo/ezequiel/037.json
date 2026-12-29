@@ -1,0 +1,47 @@
+{
+ "livro": "ezequiel",
+ "cap": 37,
+ "estado": "em revisão",
+ "atualizado": "2026-12-29",
+ "trechos": [
+  {"id": "1", "titulo": "Os ossos secos", "de": 1},
+  {"id": "2", "titulo": "Um só reino, um só pastor", "de": 15}
+ ],
+ "texto": [
+  {"s": "Os ossos secos"},
+  {"v": 1, "t": "A mão do Senhor esteve sobre mim; ele me fez sair pelo espírito do Senhor e me pôs no meio de uma planície que estava cheia de ossos."},
+  {"v": 2, "t": "Fez-me passar ao redor deles, por todos os lados: eram muitíssimos sobre a face da planície e estavam completamente secos."},
+  {"v": 3, "t": "Ele me disse: Filho do homem, poderão reviver estes ossos? Eu respondi: Senhor Deus, tu o sabes."},
+  {"v": 4, "t": "Ele me disse: Profetiza sobre estes ossos e dize-lhes: Ossos secos, ouvi a palavra do Senhor.", "np": 1},
+  {"v": 5, "t": "Assim diz o Senhor Deus a estes ossos: Eis que farei entrar em vós o espírito, e vivereis;"},
+  {"v": 6, "t": "porei sobre vós nervos, farei crescer sobre vós a carne, vos cobrirei de pele e vos darei o espírito, e vivereis; e sabereis que eu sou o Senhor."},
+  {"v": 7, "t": "Profetizei como me tinha sido ordenado. Enquanto eu profetizava, houve um ruído, e eis um tremor; e os ossos se aproximaram uns dos outros, cada osso ao seu osso.", "np": 1},
+  {"v": 8, "t": "Olhei, e eis que sobre eles havia nervos, a carne tinha crescido, e a pele os cobria por cima; mas não havia espírito neles."},
+  {"v": 9, "t": "Ele me disse: Profetiza ao espírito, profetiza, filho do homem, e dize ao espírito: Assim diz o Senhor Deus: Vem dos quatro ventos, espírito, e sopra sobre estes mortos, para que revivam.", "np": 1},
+  {"v": 10, "t": "Profetizei como ele me tinha ordenado, e o espírito entrou neles; eles reviveram e se puseram de pé: era um exército imenso."},
+  {"v": 11, "t": "Ele me disse: Filho do homem, estes ossos são toda a casa de Israel. Eis que eles dizem: Os nossos ossos secaram, a nossa esperança se acabou, estamos perdidos.", "np": 1},
+  {"v": 12, "t": "Por isso profetiza e dize-lhes: Assim diz o Senhor Deus: Eis que vou abrir os vossos sepulcros; eu vos farei sair dos vossos sepulcros, ó meu povo, e vos levarei à terra de Israel."},
+  {"v": 13, "t": "E sabereis que eu sou o Senhor, quando eu abrir os vossos sepulcros e vos fizer sair dos vossos sepulcros, ó meu povo."},
+  {"v": 14, "t": "Porei em vós o meu espírito, e vivereis; eu vos estabelecerei na vossa terra, e sabereis que eu, o Senhor, falei e o farei, oráculo do Senhor Deus."},
+  {"s": "Um só reino, um só pastor"},
+  {"v": 15, "t": "A palavra do Senhor me foi dirigida:"},
+  {"v": 16, "t": "E tu, filho do homem, toma um pedaço de madeira e escreve nele: Judá e os filhos de Israel, seus companheiros. Toma depois outro pedaço de madeira e escreve nele: José, madeira de Efraim, e toda a casa de Israel, seus companheiros."},
+  {"v": 17, "t": "Junta-os um ao outro, para formar um só pedaço de madeira, e eles serão um só na tua mão."},
+  {"v": 18, "t": "E, quando os filhos do teu povo te pedirem que lhes expliques o que queres dizer com isso,"},
+  {"v": 19, "t": "dize-lhes: Assim diz o Senhor Deus: Eis que vou tomar a madeira de José, que está na mão de Efraim, e as tribos de Israel que estão unidas a ele, e as juntarei à madeira de Judá, fazendo delas um só pedaço de madeira, e serão um só na minha mão."},
+  {"v": 20, "t": "Os pedaços de madeira em que escreveres estarão na tua mão, à vista deles;"},
+  {"v": 21, "t": "e dize-lhes: Assim diz o Senhor Deus: Eis que vou tomar os filhos de Israel do meio das nações para onde foram; vou reuni-los de todas as partes e levá-los para a sua terra;", "np": 1},
+  {"v": 22, "t": "farei deles uma só nação na terra, nos montes de Israel; um só rei reinará sobre todos eles; não serão mais duas nações, nem estarão mais divididos em dois reinos."},
+  {"v": 23, "t": "Não se contaminarão mais com os seus ídolos, com as suas abominações e com todas as suas transgressões; eu os salvarei de todas as moradas onde pecaram e os purificarei; eles serão o meu povo, e eu serei o seu Deus."},
+  {"v": 24, "t": "O meu servo Davi será rei sobre eles, e haverá um só pastor para todos eles; andarão nas minhas normas, guardarão os meus estatutos e os cumprirão.", "np": 1},
+  {"v": 25, "t": "Habitarão na terra que dei ao meu servo Jacó, onde habitaram os vossos pais; eles, os seus filhos e os filhos dos seus filhos habitarão nela para sempre, e o meu servo Davi será o seu príncipe para sempre."},
+  {"v": 26, "t": "Farei com eles uma aliança de paz, que será para eles uma aliança eterna; eu os estabelecerei e os multiplicarei e porei o meu santuário no meio deles para sempre.", "np": 1},
+  {"v": 27, "t": "A minha Morada estará sobre eles; eu serei o seu Deus, e eles serão o meu povo."},
+  {"v": 28, "t": "E as nações saberão que eu, o Senhor, santifico Israel, quando o meu santuário estiver no meio deles para sempre."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 5, "apos": "espírito", "texto": "Em hebraico, uma só palavra, «ruah», quer dizer espírito, sopro e vento: a visão joga com os três sentidos.", "origem": "revista do projeto antigo"},
+  {"id": "n02", "v": 16, "apos": "Efraim", "texto": "Efraim era a tribo principal do reino do norte, destruído pelos assírios mais de um século antes; Judá era o reino do sul.", "origem": "nova"}
+ ],
+ "comentarios": {}
+}

@@ -1,0 +1,42 @@
+{
+ "livro": "ezequiel",
+ "cap": 38,
+ "estado": "em revisão",
+ "atualizado": "2026-12-29",
+ "trechos": [
+  {"id": "1", "titulo": "Gog, da terra de Magog", "de": 1},
+  {"id": "2", "titulo": "O julgamento de Gog", "de": 17}
+ ],
+ "texto": [
+  {"s": "Gog, da terra de Magog"},
+  {"v": 1, "t": "A palavra do Senhor me foi dirigida:"},
+  {"v": 2, "t": "Filho do homem, volta o rosto contra Gog, da terra de Magog, príncipe supremo de Mosoc e de Tubal, e profetiza contra ele"},
+  {"v": 3, "t": "e dize: Assim diz o Senhor Deus: Eis que estou contra ti, Gog, príncipe supremo de Mosoc e de Tubal;"},
+  {"v": 4, "t": "eu te farei dar meia-volta, porei ganchos nas tuas mandíbulas e te farei sair com todo o teu exército, cavalos e cavaleiros, todos perfeitamente equipados, uma grande multidão com escudos e broquéis, todos empunhando a espada.", "np": 1},
+  {"v": 5, "t": "Com eles estão os persas, os etíopes e os de Fut, todos com escudo e capacete;"},
+  {"v": 6, "t": "Gomer e todas as suas tropas, a casa de Togorma, do extremo norte, e todas as suas tropas: muitos povos estão contigo."},
+  {"v": 7, "t": "Prepara-te e equipa-te, tu e toda a multidão reunida ao teu redor, e sê para eles uma guarda.", "np": 1},
+  {"v": 8, "t": "Depois de muitos dias serás convocado; no fim dos anos virás a uma terra que escapou da espada, cujos habitantes foram reunidos dentre muitos povos, nos montes de Israel, que por muito tempo ficaram desertos; ela foi tirada dentre os povos, e todos habitam nela em segurança."},
+  {"v": 9, "t": "Subirás como uma tempestade, virás como uma nuvem para cobrir a terra, tu e todas as tuas tropas, e muitos povos contigo."},
+  {"v": 10, "t": "Assim diz o Senhor Deus: Naquele dia te virão pensamentos ao coração, e conceberás um plano perverso", "np": 1},
+  {"v": 11, "t": "e dirás: Subirei contra uma terra sem muralhas, irei contra gente tranquila, que vive em segurança; todos habitam sem muralhas e não têm trancas nem portas;"},
+  {"v": 12, "t": "para saquear e pilhar, para estender a mão contra as ruínas novamente habitadas e contra um povo reunido dentre as nações, que adquiriu rebanhos e bens e habita no umbigo da terra."},
+  {"v": 13, "t": "Sabá, Dedan, os mercadores de Társis e todos os seus jovens leões te dirão: É para saquear que vens? É para pilhar que reuniste a tua multidão, para levar prata e ouro, para tomar rebanhos e bens e fazer um saque imenso?"},
+  {"v": 14, "t": "Por isso profetiza, filho do homem, e dize a Gog: Assim diz o Senhor Deus: Naquele dia, quando o meu povo Israel habitar em segurança, acaso não o saberás?", "np": 1},
+  {"v": 15, "t": "Virás do teu lugar, do extremo norte, tu e muitos povos contigo, todos montados a cavalo, uma grande multidão e um exército poderoso."},
+  {"v": 16, "t": "Subirás contra o meu povo Israel como uma nuvem para cobrir a terra. Isso acontecerá nos últimos dias: eu te trarei contra a minha terra, para que as nações me conheçam, quando eu me santificar em ti diante dos seus olhos, ó Gog."},
+  {"s": "O julgamento de Gog"},
+  {"v": 17, "t": "Assim diz o Senhor Deus: És tu aquele de quem falei nos tempos antigos, por meio dos meus servos, os profetas de Israel, que naqueles dias profetizaram durante anos que eu te traria contra eles?"},
+  {"v": 18, "t": "Naquele dia, no dia em que Gog vier contra a terra de Israel, oráculo do Senhor Deus, o meu furor subirá à minha ira."},
+  {"v": 19, "t": "No meu ciúme, no fogo da minha ira, eu falei: Naquele dia haverá um grande terremoto na terra de Israel;"},
+  {"v": 20, "t": "tremerão diante de mim os peixes do mar, as aves do céu, os animais do campo, todos os répteis que se arrastam sobre o solo e todos os homens que estão sobre a face da terra; os montes serão derrubados, os rochedos cairão, e todas as muralhas desabarão por terra."},
+  {"v": 21, "t": "Chamarei contra ele a espada em todos os meus montes, oráculo do Senhor Deus; a espada de cada um se voltará contra o seu irmão.", "np": 1},
+  {"v": 22, "t": "Eu o julgarei com a peste e com o sangue; farei cair uma chuva torrencial e pedras de granizo, fogo e enxofre sobre ele, sobre as suas tropas e sobre os muitos povos que estão com ele;"},
+  {"v": 23, "t": "assim me engrandecerei e me santificarei, e me darei a conhecer aos olhos de muitas nações; e saberão que eu sou o Senhor."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 2, "apos": "Gog", "texto": "Rei desconhecido, figura dos inimigos do povo de Deus no fim dos tempos. Mosoc e Tubal ficavam na atual Turquia.", "origem": "revista do projeto antigo"},
+  {"id": "n02", "v": 12, "apos": "umbigo da terra", "texto": "Jerusalém, vista como o centro do mundo.", "origem": "revista do projeto antigo"}
+ ],
+ "comentarios": {}
+}
