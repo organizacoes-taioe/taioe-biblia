@@ -1,0 +1,94 @@
+{
+ "livro": "jeremias",
+ "cap": 41,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "O assassinato de Godolias", "de": 1},
+  {"id": "2", "titulo": "Joanã persegue Ismael", "de": 11},
+  {"id": "3", "titulo": "Rumo ao Egito", "de": 16}
+ ],
+ "texto": [
+  {"s": "O assassinato de Godolias"},
+  {"v": 1, "t": "No sétimo mês, Ismael, filho de Natanias, filho de Elisama, de linhagem real e um dos grandes do rei, veio com dez homens ter com Godolias, filho de Aicam, em Masfa; e ali, em Masfa, comeram juntos."},
+  {"v": 2, "t": "Então Ismael, filho de Natanias, e os dez homens que estavam com ele se levantaram e feriram à espada Godolias, filho de Aicam, filho de Safã; e mataram aquele que o rei da Babilônia tinha posto como governador da terra."},
+  {"v": 3, "t": "Ismael matou também todos os judeus que estavam com Godolias em Masfa, os caldeus que se achavam ali e os guerreiros."},
+  {"v": 4, "t": "No dia seguinte ao assassinato de Godolias, quando ninguém ainda sabia de nada,", "np": 1},
+  {"v": 5, "t": "chegaram de Siquém, de Silo e de Samaria oitenta homens, com a barba raspada, as roupas rasgadas e o corpo cheio de incisões, trazendo nas mãos ofertas e incenso para apresentá-los na casa do Senhor."},
+  {"v": 6, "t": "Ismael, filho de Natanias, saiu de Masfa ao encontro deles, andando e chorando; quando os encontrou, disse-lhes: Vinde ter com Godolias, filho de Aicam."},
+  {"v": 7, "t": "Mas, quando chegaram ao meio da cidade, Ismael, filho de Natanias, os matou e os jogou dentro da cisterna, ele e os homens que estavam com ele."},
+  {"v": 8, "t": "Entre eles, porém, houve dez homens que disseram a Ismael: Não nos mates, pois temos no campo provisões escondidas de trigo, de cevada, de azeite e de mel. E ele parou e não os matou com os seus companheiros."},
+  {"v": 9, "t": "A cisterna em que Ismael jogou todos os cadáveres dos homens que tinha matado com Godolias era a que o rei Asa tinha feito por causa de Baasa, rei de Israel; Ismael, filho de Natanias, a encheu de mortos."},
+  {"v": 10, "t": "Ismael levou prisioneiros todo o resto do povo que estava em Masfa, as filhas do rei e todo o povo que tinha ficado em Masfa, que Nabuzardã, chefe da guarda, tinha confiado a Godolias, filho de Aicam; Ismael, filho de Natanias, os levou prisioneiros e partiu para passar para o lado dos amonitas."},
+  {"s": "Joanã persegue Ismael"},
+  {"v": 11, "t": "Joanã, filho de Caree, e todos os chefes das tropas que estavam com ele souberam de todo o crime cometido por Ismael, filho de Natanias,"},
+  {"v": 12, "t": "e, tomando todos os seus homens, partiram para combater Ismael, filho de Natanias; e o encontraram junto das grandes águas que há em Gabaon."},
+  {"v": 13, "t": "Quando todo o povo que estava com Ismael viu Joanã, filho de Caree, e todos os chefes das tropas que estavam com ele, alegrou-se."},
+  {"v": 14, "t": "Todo o povo que Ismael tinha levado prisioneiro de Masfa deu meia-volta e foi ter com Joanã, filho de Caree;"},
+  {"v": 15, "t": "mas Ismael, filho de Natanias, escapou de Joanã com oito homens e foi para junto dos amonitas."},
+  {"s": "Rumo ao Egito"},
+  {"v": 16, "t": "Então Joanã, filho de Caree, e todos os chefes das tropas que estavam com ele tomaram todo o resto do povo de Masfa que tinham resgatado de Ismael, filho de Natanias, depois que este matou Godolias, filho de Aicam: os homens de guerra, as mulheres, as crianças e os eunucos, que eles trouxeram de volta de Gabaon."},
+  {"v": 17, "t": "Partiram e pararam em Gerut-Camaã, perto de Belém, para depois seguir para o Egito,"},
+  {"v": 18, "t": "fugindo dos caldeus; pois tinham medo deles, porque Ismael, filho de Natanias, tinha matado Godolias, filho de Aicam, que o rei da Babilônia tinha posto como governador da terra."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "mês", "texto": "O sétimo mês cai entre setembro e outubro. Mais tarde, os judeus guardavam nele um jejum, em memória da morte de Godolias (Zacarias 8,19).", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 5, "apos": "incisões", "texto": "Eram sinais de luto, aqui pela destruição do Templo. Mesmo em ruínas, o lugar ainda recebia peregrinos.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "mesa",
+     "titulo": "Godolias morto à traição por quem comia à sua mesa",
+     "versiculos": [1, 2, 3],
+     "itens": [
+      {"id": "teodoreto-jr41-1-mesa-partilhada-traicao", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Interpretação de Jeremias (Interpretatio in Jeremiam)", "passagem": "sobre Jr 41,1-3 (PG 81)", "texto": "Ele era da família real e, depois de partilhar a mesa com ele, matou Godolias e todos os que tinham sido deixados com ele, caldeus e judeus.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Jeremiam.pdf", "original": "ἐκ δὲ τοῦ βασιλικοῦ γένους ἐτύγχανεν ὢν, καὶ τραπέζης σὺν αὐτῷ κοινωνήσας, ἀνεῖλε τὸν Γοδολίαν, καὶ τοὺς συγκαταλειφθέντας σὺν αὐτῷ ἅπαντας, καὶ Χαλδαίους, καὶ Ἰουδαίους."},
+      {"id": "jeronimo-jr41-2-jejum-do-setimo-mes", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Zacarias (Commentaria in Zachariam)", "passagem": "sobre Zc 8,19 (PL 25, col. 1475)", "texto": "No sétimo mês, que entre nós se chama outubro, como dissemos acima, Godolias foi morto, e a tribo de Judá e o que restava de Jerusalém foram dispersos.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInZa", "original": "In septimo vero, qui apud nos appellatur October, sicut supra diximus, occisus est Godolias, et Judae tribus ac Jerusalem reliquiae dissipatae"}
+     ]
+    },
+    {
+     "id": "peregrinos",
+     "titulo": "Os oitenta peregrinos de luto, a caminho da casa do Senhor",
+     "versiculos": [4, 5],
+     "itens": [
+      {"id": "cirilo-alex-jr41-5-barba-raspada-luto", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário ao profeta Isaías (Commentarius in Isaiam prophetam)", "passagem": "sobre Is 15,2, citando Jr 41,5 (PG 70)", "texto": "Depois de Jerusalém ter sido devastada por Nabucodonosor, subiram homens de Siquém, de Salém e de Samaria, como diz Jeremias: oitenta homens com as barbas raspadas, as vestes rasgadas, batendo no peito, com oferendas e incenso nas mãos, para levá-los à casa do Senhor. Raspar com navalha a cabeça e a barba era, portanto, sinal ao mesmo tempo de luto e de humilhação.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20Isaiam%20prophetam.pdf", "original": "Πεπορθημένων δὲ τῶν Ἱεροσολύμων ἐπὶ τοῦ Ναβουχοδονόσορ, ἀνέβησαν ἄνδρες ἀπὸ Συχὲμ, καὶ ἀπὸ Σαλὴμ, καὶ Σαμαρείας, καθά φησιν Ἱερεμίας· Ὀγδοήκοντα ἄνδρες ἐξυρη-μένοι πώγωνας, καὶ διεῤῥωγότες τὰ ἱμάτια, καὶ κοπτόμενοι, καὶ μάννα καὶ λίβανον ἐν ταῖς χερσὶν αὐτῶν, τοῦ εἰσενεγκεῖν εἰς τὸν οἶκον Κυρίου. Οὐκοῦν πένθους τε ἅμα, καὶ ἀτιμίας ἦν τρόπος τὸ ἀποκείρειν ξυρῷ κεφαλήν τε καὶ πώγωνα."},
+      {"id": "antonio-sermo-74-41-5-peregrinos-rogacoes", "autor": "Santo Antônio de Pádua", "sobre": "frade franciscano (1195–1231), pregador, Doutor da Igreja", "obra": "Sermões (Sermones dominicales et festivi)", "passagem": "Sermão nas Ladainhas, IV (sermo moralis), n. 10 (Documenta Catholica Omnia)", "texto": "Assim como aqueles homens se reuniram para suplicar ao Senhor, também nós nos reunimos nestes dias; por isso estes dias se chamam em grego ladainhas, que nós chamamos rogações, instituídas para suplicar ao Senhor e alcançar o que se pede.", "link": "https://www.documentacatholicaomnia.eu/03d/1195-1231,_Antonius_Patavinus,_Sermo_074_in_Litaniis,_LT.pdf", "original": "Sicut illi viri insimul convenerunt ad rogandum Dominum, ita et nos istis diebus convenimus, unde et isti dies graece dicuntur letaniae, quas nos rogationes appellamus, quae inducuntur propter rogandum Dominum et impetrandum."}
+     ]
+    },
+    {
+     "id": "lagrimas",
+     "titulo": "«Andando e chorando»: as lágrimas fingidas de Ismael",
+     "versiculos": [6, 7],
+     "itens": [
+      {"id": "gregorio-jr41-6-lagrimas-fingidas-ismael", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Comentário moral a Jó (Moralia in Job)", "passagem": "livro I, c. 36, sobre Jr 41,6-7 (PL 75, col. 551)", "texto": "Vêm oferecer na casa do Senhor incenso e dons os que prometem apresentar-se no sacrifício de Deus com a oração acompanhada de obras. Se, porém, não sabem olhar com cautela ao redor de si no próprio caminho da santa devoção, Ismael, filho de Natanias, sai ao encontro deles; porque, sem dúvida, algum espírito maligno, gerado no erro da soberba a exemplo do seu chefe, Satanás, se apresenta para o laço do engano. Dele se diz bem: «Ia andando e chorando»; porque, para conseguir ferir e matar as almas devotas, ele se esconde como que sob o véu da virtude e, enquanto finge estar de acordo com os que choram de verdade, admitido com mais segurança ao íntimo do coração, mata o que de virtude está escondido lá dentro.", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.Morali", "original": "Oblaturi in domo Domini thus et munera veniunt; qui exhibere se in Dei sacrificio orationem cum operibus pollicentur. Sed tamen si se in ipsa sanctae devotionis via caute circumspicere nesciunt, Ismael Nathaniae filius in eorum occursum venit; quia nimirum quilibet malignus spiritus, prioris sui, Satanae videlicet exemplo, in superbiae errore generatus, se ad laqueum deceptionis opponit. De quo et bene dicitur: Incedens et plorans ibat; quia ut devotas mentes interimere feriendo praevaleat, semetipsum quasi sub velamine virtutis occultat; et dum concordare se vere lugentibus simulat, ad cordis intima securius admissus, hoc, quod intus de virtute latet, occidit."},
+      {"id": "tomas-in-jer-41-6-lagrimas-fingidas", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário a Jeremias (In Jeremiam prophetam expositio)", "passagem": "cap. 41, lectio 2 (Corpus Thomisticum)", "texto": "Em segundo lugar, narra a matança, pondo antes o engano da tristeza fingida: «Saiu chorando». Eclesiástico 12: «Ainda que ele ande curvado e humilhado, põe-te em alerta e guarda-te dele». E o engano do convite fraudulento: «Quando os encontrou». Provérbios 26: «A língua mentirosa não ama a verdade, e a boca lisonjeira causa ruínas».", "link": "https://www.corpusthomisticum.org/cph.html", "original": "Secundo ponit occisionem, praemittens dolum in tristitiae simulatione: egressus et plorans, Eccli. 12: et si humiliatus vadat curvus, abjice animum tuum, et custodi te ab illo. Et in fraudulento consilio: cum autem occurrisset. Prover. 26: lingua fallax non amat veritatem, et os lubricum operatur ruinas."}
+     ]
+    },
+    {
+     "id": "tesouros",
+     "titulo": "Os dez que se salvaram pelos bens escondidos no campo",
+     "versiculos": [8],
+     "itens": [
+      {"id": "gregorio-jr41-8-tesouro-no-campo-penitencia", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Comentário moral a Jó (Moralia in Job)", "passagem": "livro I, c. 36, sobre Jr 41,8 (PL 75, col. 551-552)", "texto": "O tesouro no campo é a esperança na penitência: como não se vê, está guardada como que enterrada na terra do coração. Foram, pois, poupados os que tinham tesouros no campo, porque os que, depois da falta cometida por descuido, voltam ao pranto da penitência não morrem, mesmo capturados.", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.Morali", "original": "Thesaurus quippe in agro est spes in poenitentia, quae quia non cernitur, quasi in terra cordis suffossa continetur. Qui ergo thesauros in agro habuere, servati sunt; quia qui post incautelae suae vitium, ad lamentum poenitentiae redeunt, nec capti moriuntur."},
+      {"id": "afonso-confessori-41-8-dez-homens-bens", "autor": "Santo Afonso Maria de Ligório", "sobre": "bispo de Sant'Agata dei Goti (1696–1787), fundador dos Redentoristas, Doutor da Igreja", "obra": "Instrução e prática para os confessores (Istruzione e pratica pei confessori)", "passagem": "tratado sobre a cooperação, citando Santo Tomás (IntraText)", "texto": "Santo Tomás ensina […] dizendo: «A quem cai nas mãos de ladrões é lícito revelar os bens que tem, que os ladrões pecam ao roubar, para não ser morto, a exemplo dos dez homens que disseram a Ismael: “Não nos mates, pois temos tesouros no campo”».", "link": "https://www.intratext.com/IXT/ITASA0000/_PXB.HTM", "original": "s. Tommaso insegna [...] dicendo: Licet ei qui incidit in latrones manifestare bona quae habet, quae latrones peccant diripiendo, ad hoc quod non occidatur, exemplo decem virorum qui dixerunt ad Ismael: Noli occidere nos, quia thesauros habemus in agro."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "cativos",
+     "titulo": "A libertação dos cativos, e a falsa segurança dos que escaparam",
+     "versiculos": [10, 11, 12, 13, 14, 15],
+     "itens": [
+      {"id": "tomas-in-jer-41-11-libertar-os-cativos", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário a Jeremias (In Jeremiam prophetam expositio)", "passagem": "cap. 41, lectio 4 (Corpus Thomisticum)", "texto": "Em segundo lugar, narra a libertação, pondo antes a preparação dos libertadores: «Ouviu». Provérbios 24: «Livra os que são levados à morte e não deixes de libertar os que são arrastados à ruína».", "link": "https://www.corpusthomisticum.org/cph.html", "original": "Secundo ponitur liberatio, praemittens liberantium praeparationem, audivit, Prov. 24: erue eos qui ducuntur ad mortem, et qui traduntur ad interitum liberare ne cesses."},
+      {"id": "rabano-jr41-11-pastores-resgatam-cativos", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Exposição sobre Jeremias (Expositio super Jeremiam)", "passagem": "sobre Jr 41,11-16 (PL 111, col. 1089)", "texto": "Ismael leva cativo o resto do povo que estava em Masfa quando o espírito maligno corrompe, seduzindo com os vícios, os fiéis que estavam na contemplação e na meditação da lei de Deus, ou na atalaia das virtudes, e os prende com os pecados: […] Contra ele combatem Joanã, filho de Caree, e todos os chefes dos guerreiros que estão com ele, quando os santos mestres e os homens virtuosos, fortalecidos pela graça e pela misericórdia de Deus, que é o que o nome Joanã significa, lutando contra os espíritos do mal, trazem de volta os cativos e, pela penitência e pela correção do erro, os reconduzem à santa Igreja: para que aquele que saqueara se retire confundido e, vencido, perca os cativos que injustamente retinha.", "link": "https://mlat.uzh.ch/browser/cps_2.RabMau.CoInJe2", "original": "Captivas ducit Ismael reliquias populi, qui erant in Masphat, cum malignus spiritus fideles quoslibet, qui erant in contemplatione et meditatione legis Dei, vel in speculo virtutum, seducendo vitiis corrumpit, atque peccatis obligat: [...] Contra quem Johannan filius Careae, et omnes principes bellatorum, qui sunt cum eo, confliguntur cum doctores sancti et virtutum viri gratia et misericordia Dei confortati, quod sonat Johanna, contra nequitias spiritales pugnando reducunt captivitatem, et per poenitentiam atque correctionem erroris sui reducunt eam ad sanctam Ecclesiam: ut qui praedaverat confusus abscedat: et captivitatem, quam injuste tenebat, superatus amittat."},
+      {"id": "teodoreto-jr41-15-falsa-seguranca", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Interpretação de Jeremias (Interpretatio in Jeremiam)", "passagem": "sobre Jr 41,15 (PG 81)", "texto": "Também estas coisas a sentença divina trouxe sobre os judeus. Pois, quando julgaram que os inimigos tinham fugido, foram entregues às mãos uns dos outros.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Jeremiam.pdf", "original": "καὶ ταῦτα δὲ τοῖς Ἰουδαίοις ἡ θεία ψῆφος προσέφερεν. Ἐπειδὴ γὰρ ἐνό μισαν τοὺς πολεμίους πεφευγέναι, ταῖς ἀλλήλων παρεδόθησαν δεξιαῖς·"}
+     ]
+    }
+   ]
+  }
+ }
+}
