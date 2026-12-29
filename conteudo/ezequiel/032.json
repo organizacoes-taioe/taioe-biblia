@@ -1,0 +1,125 @@
+{
+ "livro": "ezequiel",
+ "cap": 32,
+ "estado": "em revisão",
+ "atualizado": "2026-12-29",
+ "trechos": [
+  {"id": "1", "titulo": "Lamentação sobre o faraó", "de": 1},
+  {"id": "2", "titulo": "O Egito desce à morada dos mortos", "de": 17}
+ ],
+ "texto": [
+  {"s": "Lamentação sobre o faraó"},
+  {"v": 1, "t": "No décimo segundo ano, no décimo segundo mês, no primeiro dia do mês, a palavra do Senhor me foi dirigida:"},
+  {"v": 2, "l": ["Filho do homem, entoa uma lamentação", "sobre o faraó, rei do Egito,", "e dize-lhe:", "Parecias um leão entre as nações,", "mas eras como o dragão nos mares;", "irrompias nos teus rios,", "turvavas as águas com os pés", "e enlameavas os seus rios."]},
+  {"v": 3, "l": ["Assim diz o Senhor Deus:", "Estenderei sobre ti a minha rede", "com uma assembleia de muitos povos,", "e eles te puxarão na minha rede;"], "np": 1},
+  {"v": 4, "l": ["eu te lançarei por terra,", "te arremessarei sobre a face do campo,", "farei pousar sobre ti todas as aves do céu", "e saciarei de ti os animais de toda a terra;"]},
+  {"v": 5, "l": ["espalharei a tua carne nos montes", "e encherei os vales com os teus restos podres."]},
+  {"v": 6, "l": ["Regarei a terra com o que escorre de ti,", "com o teu sangue, até os montes,", "e as ravinas se encherão de ti;"]},
+  {"v": 7, "l": ["quando te apagares, cobrirei o céu", "e tornarei negras as suas estrelas;", "cobrirei o sol com uma nuvem,", "e a lua não dará a sua luz;"], "np": 1},
+  {"v": 8, "l": ["farei que todos os astros do céu", "se vistam de luto por tua causa", "e espalharei as trevas sobre a tua terra,", "oráculo do Senhor Deus."]},
+  {"v": 9, "t": "Perturbarei o coração de muitos povos, quando fizer chegar a tua ruína às nações, a países que não conheces.", "np": 1},
+  {"v": 10, "t": "Deixarei pasmos por tua causa muitos povos, e os seus reis se arrepiarão de horror por tua causa, quando eu brandir a minha espada diante deles; cada um tremerá sem cessar pela própria vida, no dia da tua queda."},
+  {"v": 11, "t": "Pois assim diz o Senhor Deus: A espada do rei da Babilônia virá contra ti;", "np": 1},
+  {"v": 12, "l": ["com as espadas dos valentes", "farei cair a tua multidão;", "são todos os mais violentos das nações;", "eles devastarão o orgulho do Egito,", "e toda a sua multidão será destruída."]},
+  {"v": 13, "l": ["Destruirei todos os seus animais", "de junto das águas abundantes;", "o pé do homem não as turvará mais,", "nem as turvarão os cascos dos animais;"], "np": 1},
+  {"v": 14, "l": ["então farei que as suas águas", "fiquem límpidas", "e que os seus rios corram como o azeite,", "oráculo do Senhor Deus."]},
+  {"v": 15, "l": ["Quando eu fizer da terra do Egito", "uma desolação,", "e a terra ficar despojada", "de tudo o que a enche,", "quando eu ferir todos os seus habitantes,", "saberão que eu sou o Senhor."], "np": 1},
+  {"v": 16, "t": "Esta é uma lamentação, e a entoarão; as filhas das nações a entoarão; sobre o Egito e sobre toda a sua multidão a entoarão, oráculo do Senhor Deus.", "np": 1},
+  {"s": "O Egito desce à morada dos mortos"},
+  {"v": 17, "t": "No décimo segundo ano, no dia quinze do mês, a palavra do Senhor me foi dirigida:"},
+  {"v": 18, "t": "Filho do homem, entoa um lamento sobre a multidão do Egito e faze-a descer, ela e as filhas das nações poderosas, às profundezas da terra, com os que descem à cova.", "np": 1},
+  {"v": 19, "l": ["A quem superas em beleza?", "Desce e deita-te com os incircuncisos."]},
+  {"v": 20, "t": "Cairão no meio dos que foram mortos à espada; a espada foi entregue; arrastaram o Egito com toda a sua multidão.", "np": 1},
+  {"v": 21, "l": ["Os mais poderosos dos valentes, com os seus aliados,", "lhe falarão do meio da morada dos mortos:", "Desceram, jazem os incircuncisos,", "mortos à espada!"]},
+  {"v": 22, "t": "Ali está a Assíria com toda a sua multidão; os seus sepulcros estão ao redor dela; todos foram mortos, caíram pela espada;", "np": 1},
+  {"v": 23, "t": "os seus sepulcros foram colocados no mais profundo da cova, e a sua multidão está ao redor do seu sepulcro; todos mortos, caídos pela espada, eles que espalhavam o terror na terra dos vivos."},
+  {"v": 24, "t": "Ali está Elam com toda a sua multidão, ao redor do seu sepulcro; todos foram mortos, caíram pela espada; desceram incircuncisos às profundezas da terra, eles que espalhavam o terror na terra dos vivos; e carregam a sua vergonha com os que descem à cova.", "np": 1},
+  {"v": 25, "t": "No meio dos mortos lhe puseram um leito, com toda a sua multidão, e os seus sepulcros ao seu redor; todos são incircuncisos, mortos à espada; pois tinham espalhado o seu terror na terra dos vivos e carregam a sua vergonha com os que descem à cova; foram postos no meio dos mortos."},
+  {"v": 26, "t": "Ali estão Mosoc e Tubal com toda a sua multidão, e os seus sepulcros ao seu redor; todos são incircuncisos, mortos à espada, porque espalharam o seu terror na terra dos vivos;", "np": 1},
+  {"v": 27, "t": "e não jazem com os valentes caídos dentre os incircuncisos, que desceram à morada dos mortos com as suas armas de guerra, cujas espadas foram postas debaixo da cabeça, e as suas iniquidades ficaram sobre os seus ossos, porque eram o terror dos valentes na terra dos vivos."},
+  {"v": 28, "t": "Também tu serás esmagado no meio dos incircuncisos e jazerás com os que foram mortos à espada.", "np": 1},
+  {"v": 29, "t": "Ali está Edom, com os seus reis e todos os seus príncipes, que, apesar da sua força, foram postos com os mortos à espada; jazem com os incircuncisos e com os que descem à cova.", "np": 1},
+  {"v": 30, "t": "Ali estão todos os príncipes do norte e todos os sidônios, que desceram com os mortos, apesar do terror que espalhavam, envergonhados da sua força; jazem incircuncisos com os mortos à espada e carregam a sua vergonha com os que descem à cova.", "np": 1},
+  {"v": 31, "t": "O faraó os verá e se consolará de toda a sua multidão: o faraó e todo o seu exército, mortos à espada, oráculo do Senhor Deus,", "np": 1},
+  {"v": 32, "t": "pois espalhei o meu terror na terra dos vivos; e ele jazerá no meio dos incircuncisos, com os que foram mortos à espada, o faraó e toda a sua multidão, oráculo do Senhor Deus."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "mês", "texto": "Em março de 585 antes de Cristo, depois da queda de Jerusalém.", "origem": "revista do projeto antigo"},
+  {"id": "n02", "v": 19, "apos": "incircuncisos", "texto": "Para os povos que praticavam a circuncisão, como os egípcios, era uma desonra jazer com eles.", "origem": "nova"},
+  {"id": "n03", "v": 22, "apos": "Assíria", "texto": "Desfilam os povos que tinham espalhado o terror e já estavam vencidos: a Assíria; Elam, no atual Irã; Mosoc e Tubal, na atual Turquia.", "origem": "nova"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "dragao",
+     "titulo": "O dragão nos mares: a força do faraó, vencida por Deus",
+     "versiculos": [2, 3],
+     "itens": [
+      {"id": "ruperto-vitoria-32-2-farao-dragao-e-cordeiro", "autor": "Ruperto de Deutz", "sobre": "abade beneditino (c. 1075–1129), teólogo", "obra": "Sobre a vitória do Verbo de Deus (De victoria Verbi Dei)", "passagem": "livro III, sobre Ez 32,2 (MGH)", "texto": "Pelo contrário, aquele faraó, que era então rei do Egito, trazia o sinal do dragão já mencionado, o sinal e a semelhança do diabo. Insinuando isto, o espírito de Deus diz contra ele pelo profeta: «Parecias um leão entre as nações, mas eras como o dragão no mar». Quem não sabe como, naquela figura de si mesmo, isto é, naquela imolação do cordeiro, o Verbo de Deus combateu e como venceu e esmagou aquela primeira cabeça do dragão, isto é, o reino do Egito?", "link": "https://mlat.uzh.ch/browser/cps_22.RupTui.DeViVer", "original": "Econtra ille Pharao, qui tunc erat rex Ęgypti, signum draconis iam dicti, signum et similitudinem gerebat diaboli. Hoc innuens dicit in eum per prophetam spiritus dei: Leoni gentium assimilatus es et draconi, qui est in mari et cetera. In illa similitudine sui, id est in illa immolatione agni, qualiter pugnaverit verbum dei, qualiter illud primum draconis, id est regnum Ęgypti, vicerit atque contriverit, quis nescit?"},
+      {"id": "teodoreto-in-ezech-32-3-rede-e-anzol", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)", "passagem": "sobre Ez 32,3 (PG 81)", "texto": "Com o exército dos inimigos, como com uma rede, e com a minha vontade, como com um anzol, hei de te apanhar e pescar, como a um peixe.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf", "original": "Οἷον γάρ τινι δικτύῳ, τῇ στρατείᾳ τῶν πολεμίων, καὶ καθάπερ τινὶ ἀγκίστρῳ, τῷ ἐμῷ βουλήματι ἀγρεύσω σε καὶ θηρεύσω σε, δίκην ἰχθύος."}
+     ]
+    },
+    {
+     "id": "aguas",
+     "titulo": "«Turvavas as águas com os pés»: quem perturba o que era límpido",
+     "versiculos": [2],
+     "itens": [
+      {"id": "jeronimo-in-ezech-32-2-aguas-turvadas-hereges", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "livro X, sobre Ez 32,2 (PL 25)", "texto": "As águas turvas e lamacentas do Egito, antes de serem pisadas pelos pés do dragão, eram puras e corriam na sua ordem; depois que os pés dele as turvaram, perderam a ordem do seu curso. De fato, os hereges não usam os testemunhos das Escrituras de modo coerente, mas turvam tudo.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "aquas Aegypti turbidas atque coenosas, quae antequam pedibus conculcarentur draconis, purae erant, et suo fluentes ordine: postquam autem pedibus illius conturbatae sunt, cursus sui ordinem perdiderunt. Neque enim utuntur haeretici testimoniis Scripturarum sibi cohaerentibus, sed conturbant omnia."},
+      {"id": "harveng-clericorum-32-2-turvar-as-aguas", "autor": "Filipe de Harvengt", "sobre": "abade premonstratense de Bonne-Espérance (c. 1100–1183)", "obra": "Sobre a formação dos clérigos (De institutione clericorum)", "passagem": "sobre Ez 32,2 (PL 203)", "texto": "Diz-se que ele irrompe nos seus rios quando parece exaltar o seu domínio nos prazeres da carne, quando consegue turvar com maus pensamentos, como com os pés, as águas daqueles que engana, isto é, os afetos espirituais, e calcar os rios deles, isto é, a torrente da alegria interior.", "link": "https://mlat.uzh.ch/browser/cps_2.PhDeHa.DeInCl", "original": "In fluminibus suis cornu dicitur ventilare, cum in carnis voluptatibus suum videtur imperium exaltare, cum eorum, quos decipit, aquas, id est affectus spirituales pravis cogitationibus quasi pedibus conturbare, et illorum flumina, id est torrentem internae voluptatis praevalet conculcare."},
+      {"id": "lapide-ez32-2-turvar-as-aguas-mau-governo", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao profeta Ezequiel (Commentaria in Ezechielem prophetam)", "passagem": "sobre Ez 32,2 (Paris, Vivès, t. XII, 1866)", "texto": "Pelo turvar das águas entende-se um modo tumultuoso de governar os súditos: pois o faraó, ímpio, cruel e muito amigo da discórdia, perturbava e revolvia tudo. Há uma alusão ao Nilo, que tem águas turvas e, quando transborda, cobre e confunde toda a terra.", "link": "https://archive.org/details/commentariainscr12lapi", "original": "per conturbationem aquarum intelligitur turbulenta subditos gubernandi ratio : Pharao enim impius, immanis, discordiae amantissimus omnia turbabat et miscebat. Alludit ad Nilum, qui turbidis est aquis, et, cum exundat, omnem terram operit et confundit."}
+     ]
+    },
+    {
+     "id": "sol",
+     "titulo": "«Cobrirei o sol com uma nuvem»: o luto do céu e o Deus escondido",
+     "versiculos": [7, 8],
+     "itens": [
+      {"id": "teodoreto-in-ezech-32-7-trevas-dos-aflitos", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)", "passagem": "sobre Ez 32,7-8 (PG 81)", "texto": "Ele não diz que isto aconteceu na natureza, mas na disposição dos que sofrem; pois os que estão em desgraça julgam o dia mais escuro que a noite.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf", "original": "Οὐ φύσει ταῦτα λέγει γεγενῆσθαι, ἀλλὰ τῇ τῶν ἀνιωμένων διαθέσει· οἱ γὰρ ἐν συμφοραῖς ὄντες νυκτὸς ἀφεγγεστέραν τὴν ἡμέραν ὑπολαμβάνουσι·"},
+      {"id": "tomas-ps49-ez32-7-sol-coberto-encarnacao", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário aos Salmos (Super Psalmos)", "passagem": "sobre o salmo 49, n. 2 (Corpus Thomisticum (texto latino))", "texto": "Aqui trata da vinda, e diz duas coisas sobre a segunda vinda, contra duas que houve na primeira. Na primeira vinda, Deus veio oculto na fraqueza da humanidade. Ezequiel 32: «Cobrirei o sol com uma nuvem». E aquele de Isaías 45: «Tu és verdadeiramente um Deus escondido»; mas então será manifesto.", "link": "https://www.corpusthomisticum.org/cps41.html", "original": "Hic agit de adventu; et dicit duo de secundo adventu, contra duo quae fuerunt in primo. In primo adventu venit Deus occultus in infirmitate humanitatis. Ezech. 32: solem nube tegam. Et illud Isa. 45: vere tu es Deus absconditus: sed tunc erit manifestus."}
+     ]
+    },
+    {
+     "id": "azeite",
+     "titulo": "Os rios que correm como o azeite: as águas devolvidas à sua pureza",
+     "versiculos": [13, 14],
+     "itens": [
+      {"id": "jeronimo-in-ezech-32-14-rios-como-azeite-luz", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "livro X, sobre Ez 32,13-14 (PL 25)", "texto": "Então serão devolvidas, não por outro, mas pelo próprio Senhor, as águas puríssimas que tinham sido turvadas pelo domínio do dragão, para que os seus rios deslizem como azeite e sejam alimento da verdadeira luz.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Tunc reddentur non ab alio, sed ab ipso Domino, aquae purissimae, quae draconis fuerant dominatione turbatae: ita ut flumina earum labantur quasi oleum, et sint veri luminis nutrimentum."},
+      {"id": "dionisio-enarratio-ez32-14-aguas-limpidas", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário a Ezequiel (Enarratio in Ezechielem prophetam)", "passagem": "art. XXXVIII, sobre Ez 32,13-14 (Opera omnia, t. 9, Montreuil, 1900)", "texto": "«Então tornarei puríssimas as suas águas», isto é, muito calmas e límpidas, «e farei correr os seus rios como azeite», isto é, correr com um brilho semelhante ao do azeite; quando eu deixar a terra do Egito desolada, isto é, sem habitantes, de modo que as águas não serão sujadas nem agitadas pelos pés dos que passam.", "link": "https://archive.org/details/operaomniainunum09deni", "original": "Tunc purissimas reddam aquas eorum, id est quietas ac limpidas valde, et flumina eorum quasi oleum adducam, id est, cum quodam nitore instar olei fluere faciam; quum dedero terram Aegypti desolatam, id est habitatoribus destitutam, ita quod transeuntium pedibus aqua non maculabuntur, nec inquietabuntur."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "beleza",
+     "titulo": "«A quem superas em beleza? Desce»: a soberba que leva à cova",
+     "versiculos": [19, 22, 23],
+     "itens": [
+      {"id": "gregorio-regra-32-19-beleza-que-faz-cair", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Regra pastoral (Regula pastoralis)", "passagem": "parte IV, sobre Ez 32,19 (PL 77)", "texto": "Daí acontece que, aos olhos do justo juiz, a lembrança da virtude é uma cova para a alma: ao recordar o que fez, enquanto se ergue dentro de si, cai diante do autor da humildade. Por isso se diz à alma que se ensoberbece: «A quem superas em beleza? Desce e deita-te com os incircuncisos». É como se dissesse claramente: porque te elevas pela formosura das virtudes, é a tua própria beleza que te empurra para a queda.", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.RegPas", "original": "Unde agitur, ut ante justi judicis oculos, fovea mentis sit memoria virtutis; quia reminiscendo quod gessit, dum se apud se erigit, apud humilitatis auctorem cadit. Hinc namque superbienti animae dicitur: Quo pulchrior es, descende, et dormi cum incircumcisis. Ac si aperte diceretur: Quia ex virtutum decore te elevas, ipsa tua pulchritudine impelleris ut cadas."},
+      {"id": "gregorio-moralia-32-22-sepulcros-da-assiria", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Moralia sobre Jó (Moralia in Iob)", "passagem": "livro IX, cap. 66, sobre Ez 32,22 (PL 75)", "texto": "O profeta o insinua bem e em poucas palavras, quando diz: «Ali está a Assíria com toda a sua multidão, e ao redor dela os seus sepulcros». Pois quem é representado pelo nome de Assíria, o rei soberbo, senão o antigo inimigo, que caiu pela soberba e que, por arrastar muitos para o pecado, desce com toda a sua multidão às prisões do abismo? Os sepulcros cobrem os mortos. E quem sofreu morte mais cruel do que aquele que, desprezando o seu Criador, abandonou a vida? Quando os corações humanos o acolhem, já morto, tornam-se sem dúvida os seus sepulcros.", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.Morali", "original": "Quod bene ac breviter insinuat propheta, qui ait: Ibi Assur et omnis multitudo ejus, et in circuitu ejus sepulcra illius. Quis namque Assur superbi regis nomine nisi ille per elationem cadens antiquus hostis exprimitur, qui pro eo quod multos ad culpam pertrahit, cum cuncta sua multitudine ad inferni claustra descendit? Sepulcra autem mortuos tegunt. Et quis alius mortem acrius pertulit quam is qui, conditorem suum despiciens, vitam reliquit? Quem videlicet mortuum cum humana corda suscipiunt, ejus procul dubio sepulcra fiunt."}
+     ]
+    },
+    {
+     "id": "armas",
+     "titulo": "Desceram com as suas armas de guerra: o corpo a serviço do pecado",
+     "versiculos": [27],
+     "itens": [
+      {"id": "gregorio-moralia-32-27-descer-com-as-armas", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Moralia sobre Jó (Moralia in Iob)", "passagem": "livro IX, cap. 65, sobre Ez 32,27 (PL 75)", "texto": "Por isso bem se diz pelo profeta: «Desceram à morada dos mortos com as suas armas». As armas dos pecadores são os membros do corpo, com os quais executam os maus desejos que concebem. Por isso com razão diz Paulo: «Não ofereçais os vossos membros como armas de iniquidade ao pecado». Descer à morada dos mortos com as armas é, pois, sofrer os tormentos do juízo eterno também com os próprios membros com que satisfizeram os desejos do prazer, para que então a dor os absorva de todos os lados, a eles que agora, sujeitos aos seus deleites, combatem de todos os lados contra a justiça daquele que julga com justiça.", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.Morali", "original": "Unde bene per prophetam dicitur: Descenderunt in infernum cum armis suis. Arma quippe peccantium sunt membra corporis, quibus perversa desideria quae concipiunt exsequuntur. Unde recte per Paulum dicitur: Neque exhibeatis membra vestra arma iniquitatis peccato. Cum armis ergo ad infernum descendere est cum ipsis quoque membris quibus desideria voluptatis expleverunt aeterni judicii tormenta tolerare, ut tunc eos undique dolor absorbeat, qui nunc, suis delectationibus subditi, undique contra justitiam juste judicantis pugnant."},
+      {"id": "tomas-rom6-ez32-27-armas-do-pecado", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário à Carta aos Romanos (Super Romanos)", "passagem": "cap. 6, lição 3 (Corpus Thomisticum (texto latino))", "texto": "Pois o homem, quando executa o pecado com os seus membros, executa-o para a iniquidade; e por isso mesmo se vê que combate para devolver o domínio ao pecado, que pelo costume de pecar se fortalece em nós. Ezequiel 32,27: «Desceram à morada dos mortos com as suas armas».", "link": "https://www.corpusthomisticum.org/cro05.html", "original": "Homo enim cum per membra sua peccatum exequitur, ad iniquitatem exequitur: et hoc ipso impugnare videtur ad restituendum dominium peccati, quod per consuetudinem peccati in nobis convalescit. Ez. XXXII, 27: cum armis suis ad Inferos descenderunt."}
+     ]
+    },
+    {
+     "id": "terror",
+     "titulo": "Com a morte acaba o terror que os poderosos espalhavam",
+     "versiculos": [30, 31, 32],
+     "itens": [
+      {"id": "teodoreto-in-ezech-32-30-com-a-morte-acaba-o-terror", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)", "passagem": "sobre Ez 32,30 (PG 81)", "texto": "Pois com a morte se desfez também o terror que o poder deles inspirava.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf", "original": "τῷ γὰρ θανάτῳ καὶ ὁ τῆς δυναστείας συγκατελύθη φόβος."},
+      {"id": "jeronimo-in-ezech-32-31-consolo-dos-poderosos", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "livro X, sobre Ez 32,31-32 (PL 25)", "texto": "Antes, quando vires tão grande multidão a dormir contigo na morada dos mortos, e o teu sepulcro rodeado pelas lembranças de príncipes outrora poderosíssimos, terás um consolo, julgando mais leves os tormentos pela companhia de muitos.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Quin potius cum videris tantam tecum apud inferos multitudinem dormientium, et sepulcrum tuum fortissimorum quondam principum circumdari memoriis, habebis consolationem, leviora tormenta aestimans consortio plurimorum."}
+     ]
+    }
+   ]
+  }
+ }
+}

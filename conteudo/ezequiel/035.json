@@ -1,0 +1,83 @@
+{
+ "livro": "ezequiel",
+ "cap": 35,
+ "estado": "em revisão",
+ "atualizado": "2026-12-29",
+ "trechos": [
+  {"id": "1", "titulo": "Contra o monte Seir", "de": 1}
+ ],
+ "texto": [
+  {"s": "Contra o monte Seir"},
+  {"v": 1, "t": "A palavra do Senhor me foi dirigida:"},
+  {"v": 2, "t": "Filho do homem, volta o rosto contra o monte Seir, profetiza contra ele e dize-lhe:"},
+  {"v": 3, "l": ["Assim diz o Senhor Deus:", "Eis que estou contra ti, monte Seir;", "estenderei a minha mão contra ti", "e farei de ti uma desolação e um deserto."]},
+  {"v": 4, "l": ["Porei em ruínas as tuas cidades,", "e serás uma desolação,", "e saberás que eu sou o Senhor."]},
+  {"v": 5, "t": "Porque tiveste uma inimizade eterna e entregaste os filhos de Israel ao poder da espada no tempo da sua desgraça, no tempo do castigo final,", "np": 1},
+  {"v": 6, "t": "por isso, tão certo como eu vivo, oráculo do Senhor Deus, eu te entregarei ao sangue, e o sangue te perseguirá; porque não odiaste o sangue, o sangue te perseguirá."},
+  {"v": 7, "t": "Farei do monte Seir uma desolação e um deserto, e exterminarei dele quem vai e quem vem;"},
+  {"v": 8, "t": "encherei os seus montes de mortos; nas tuas colinas, nos teus vales e em todas as tuas ravinas cairão os mortos pela espada."},
+  {"v": 9, "t": "Farei de ti uma desolação perpétua, e as tuas cidades não serão habitadas; e sabereis que eu sou o Senhor."},
+  {"v": 10, "t": "Porque disseste: As duas nações e os dois países serão meus, e eu os possuirei, embora o Senhor estivesse ali,", "np": 1},
+  {"v": 11, "t": "por isso, tão certo como eu vivo, oráculo do Senhor Deus, agirei segundo a tua ira e segundo o ciúme com que os trataste por causa do teu ódio contra eles, e me darei a conhecer por meio deles, quando te julgar."},
+  {"v": 12, "t": "E saberás que eu, o Senhor, ouvi todos os insultos que disseste contra os montes de Israel, quando dizias: Estão desolados, foram-nos dados para os devorarmos!"},
+  {"v": 13, "t": "Vós vos exaltastes contra mim com a vossa boca e multiplicastes contra mim as vossas palavras; eu ouvi."},
+  {"v": 14, "t": "Assim diz o Senhor Deus: Enquanto toda a terra se alegra, farei de ti uma desolação;", "np": 1},
+  {"v": 15, "t": "como te alegraste com a herança da casa de Israel, porque foi devastada, assim farei contigo: serás devastado, monte Seir, e Edom inteiro; e saberão que eu sou o Senhor."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 2, "apos": "Seir", "texto": "A terra de Edom, povo descendente de Esaú, o irmão de Jacó.", "origem": "revista do projeto antigo"},
+  {"id": "n02", "v": 10, "apos": "nações", "texto": "Israel e Judá: Edom quis apoderar-se da terra delas depois da destruição de Jerusalém.", "origem": "revista do projeto antigo"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "inimizade",
+     "titulo": "A inimizade eterna de Edom: guardar o ódio e trair quem foge",
+     "versiculos": [5],
+     "itens": [
+      {"id": "jeronimo-ez35-5-inimizades-eternas", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "livro XI, sobre Ez 35,5 (PL 25)", "texto": "A causa de todo o pecado é teres sido inimigo eterno. Por isso diz o salmo: «Irai-vos, e não pequeis», para que depressa nos reconciliemos com os inimigos e mudemos os ódios em caridade. Mas não é assim o monte Seir, que se fechou em inimizades sem fim, ou cercou com engano os filhos de Israel para os entregar à espada. Daí entendemos que todo aquele que tomar a espada contra os filhos de Deus, agir com engano e os cercar será entregue à espada, como o monte Seir no tempo da iniquidade extrema, quando os dias são péssimos, o mundo jaz no maligno e, multiplicada a iniquidade, se esfria a caridade de muitos.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Omnis autem causa peccati est, quod fueris inimicus sempiternus. Unde dicit et psalmus: Irascimini, et nolite peccare, ut cito conciliemur inimicis, et odia charitate mutemus. Sed non talis mons Seir, qui super inimicitias sempiternas conclusit, sive obsedit filios Israel dolo in manu gladii. Ex quo intelligimus, quod quicumque gladium arripuerit contra filios Dei, et dolose aliquid egerit, et obsederit eos, tradatur in manus gladii, sicut mons Seir in tempore iniquitatis extremae, quando dies pessimi sunt, et mundus in maligno positus est, et multiplicata iniquitate, refrigescit charitas multorum."},
+      {"id": "maldonado-ez35-5-matar-os-que-fugiam", "autor": "João Maldonado", "sobre": "jesuíta espanhol (1533–1583), exegeta em Paris e comentador dos Evangelhos e dos profetas", "obra": "Comentário a Ezequiel (Commentarii in Ezechielem)", "passagem": "sobre Ez 35,5 (edição antiga, archive.org)", "texto": "Porque mantiveste inimizades perpétuas com o meu povo. «E encerraste os filhos de Israel»: porque, no tempo em que os caldeus perseguiam os judeus, eles matavam os que fugiam para junto de si, e isso é entregar ao poder da espada.", "link": "https://archive.org/details/bub_gb_8j4zAlz1BPIC", "original": "Quia perpetuas inimicitias cum populo meo gessisti. Et concluseris filios Israel. quia quo tempore Chaldaei Iudaeos persequebantur, eos, qui ad se fugiebant, occidebant, quod est tradere in manus gladij"}
+     ]
+    },
+    {
+     "id": "sangue",
+     "titulo": "«O sangue te perseguirá»: o sangue dos irmãos que clama",
+     "versiculos": [6],
+     "itens": [
+      {"id": "teodoreto-ez35-6-sangue-e-o-parentesco", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)", "passagem": "sobre Ez 35,6 (PG 81)", "texto": "Aqui ele chama de sangue não a guerra, mas o parentesco. Porque, diz ele, fizeste guerra à tua própria estirpe, com justiça por ela serás combatido, e levantarei contra ti, como inimigos, os parentes que odiaste. E os judeus são parentes dos idumeus, pois uns e outros descendem de dois irmãos.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf", "original": "Αἷμα δὲ ἐνταῦθα οὐ τὸν πόλεμον, ἀλλὰ τὴν συγγένειαν ὀνομάζει. Ἐπειδὴ γὰρ, φησὶ, τῷ γένει σου πεπολέμηκας, εἰκότως ὑπὸ τούτου πολεμηθήσῃ, καὶ τοὺς συγγενεῖς, οὓς ἐμίσησας, ἐπαναστήσω σοι πολεμίους. Συγγενεῖς δὲ Ἰδουμαίων οἱ Ἰουδαῖοι· ἐκ δύο γὰρ ἀδελφῶν τὸ γένος κατάγουσιν·"},
+      {"id": "jeronimo-ez35-6-sangue-dos-justos-clama", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "livro XI, sobre Ez 35,6 (PL 25)", "texto": "Há ainda outro pecado do monte Seir: como odiava o sangue dos justos, que desejava derramar a cada perseguição, há de sofrer a perseguição do próprio sangue. Por isso as almas dos santos clamam debaixo do altar e pedem ao Senhor que vingue o seu sangue.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Est autem et aliud peccatum montis Seir: ut quoniam oderat sanguinem justorum, quem singulis persecutionibus cupiebat effundere, ab ipso sanguine sustineat persecutionem. Unde et sub altari sanctorum animae clamitant, et ultionem a Domino sui sanguinis deprecantur."},
+      {"id": "lapide-ez35-6-o-sangue-persegue", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao profeta Ezequiel (Commentaria in Ezechielem prophetam)", "passagem": "sobre Ez 35,6 (Paris, Vivès, t. XII, 1866)", "texto": "Pois a justa vingança de Deus persegue os homicidas como se o sangue dos mortos, os próprios mortos, ou os seus fantasmas e fúrias os perseguissem. Por isso muitas vezes lhes parece vê-los, eles se apresentam sempre à sua imaginação e não os deixam descansar.", "link": "https://archive.org/details/commentariainscr12lapi", "original": "Ita enim justa Dei ultio homicidas persequitur, ac si sanguis occisorum, ipsique occisi, aut occisorum larvae vel furiae eos persequerentur. Unde saepe videntur sibi eos videre, semperque eorum phantasiae obversantur : nec eos quiescere sinunt."}
+     ]
+    },
+    {
+     "id": "cobica",
+     "titulo": "A cobiça da terra alheia e o castigo que faz conhecer a Deus",
+     "versiculos": [10, 11],
+     "itens": [
+      {"id": "teodoreto-ez35-10-nao-contente-com-o-que-deus-deu", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)", "passagem": "sobre Ez 35,10 (PG 81)", "texto": "Mas, não se contentando com os bens que Deus lhes dera, os idumeus esperaram herdar também a terra dos judeus; por isso, com razão, o Deus do universo ameaça com castigos e confirma a sentença com juramento.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf", "original": "Ἀλλ' ὅμως οὐκ ἀρκεσθέντες Ἰδουμαῖοι τοῖς θεοσδότοις ἀγαθοῖς, ἤλπισαν καὶ τὴν Ἰουδαίων κληρονομῆσαι γῆν· ὅθεν εἰκότως ὁ τῶν ὅλων Θεὸς καὶ ἀπειλεῖ τὰς τιμωρίας, καὶ ὅρκῳ βεβαιοῖ τὴν ἀπόφασιν."},
+      {"id": "teodoreto-ez35-11-12-castigo-que-faz-conhecer", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)", "passagem": "sobre Ez 35,11-12 (PG 81)", "texto": "Trazendo sobre ti os castigos, diz ele, eu me farei manifesto a ti, para que não penses que os males te vieram de outra parte, mas, aprendendo o meu senhorio, tires proveito desse conhecimento.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf", "original": "Τὰς τιμωρίας, φησὶν, ἐπαγαγών σοι δῆλον ἐμαυτόν σοι καταστήσω, ἵνα μὴ νομίσῃς ἑτέρωθέν ποθεν συμβῆναί σοι τὰ λυπηρὰ, μαθὼν δὲ τὴν ἐμὴν δεσποτείαν, ὄνησιν ἀπὸ τῆς γνώσεως λάβῃς."}
+     ]
+    },
+    {
+     "id": "palavras",
+     "titulo": "«Ouvi todos os insultos»: palavras que chegam até Deus",
+     "versiculos": [12, 13],
+     "itens": [
+      {"id": "jeronimo-ez35-12-blasfemia-contra-os-montes-contra-deus", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "livro XI, sobre Ez 35,12-13 (PL 25)", "texto": "Por montes de Israel devemos entender Moisés, os profetas e os apóstolos, que os hereges, e o diabo, príncipe dos hereges, julgam ter recebido para devorar, quando raramente ou nunca se encontra na Igreja quem possa combater pelos montes do Senhor e defender com a própria voz os que são dilacerados. «E vos levantastes», diz ele, «contra mim com a vossa boca», ou seja, falastes com arrogância, não, como pensais, contra os montes, mas, por meio deles, contra mim.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Montes Israel, Moysen, prophetas et apostolos debemus accipere, quos haeretici et haereticorum princeps diabolus sibi putant traditos ad devorandum: quando aut rarus, aut nullus in Ecclesia reperitur, qui possit pugnare pro montibus Domini, et eorum lacerationem sua voce defendere. Et insurrexistis, inquit, super me ore vestro, sive magnifice locuti estis, non ut putatis contra montes, sed per illos adversum me"},
+      {"id": "teodoreto-ez35-13-nada-escapa-a-deus", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)", "passagem": "sobre Ez 35,12-13 (PG 81)", "texto": "E com muito proveito acrescentou: «Multiplicaste contra mim as tuas palavras, que eu ouvi», ensinando-nos que nada do que dizemos ou fazemos pode escapar à sua vista ou ao seu ouvido.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf", "original": "Ὠφελίμως δὲ λίαν προστέθεικε τὸ, \"Ἐπλήθυνας ἐπ' ἐμὲ λόγους σου, οὓς ἐγὼ ἤκουσα·\" διδάσκων ἡμᾶς, ὡς οὐδέν ἐστι τῶν ὑφ' ἡμῶν ἢ λεγομένων ἢ πραττομένων, λαθεῖν δυνάμενον τὴν ὀπτικὴν ἢ τὴν ἀκουστικὴν αὐτοῦ δύναμιν."}
+     ]
+    },
+    {
+     "id": "ruina-alheia",
+     "titulo": "Não se alegrar com a desgraça do outro, nem quando é castigo",
+     "versiculos": [5, 14, 15],
+     "itens": [
+      {"id": "teodoreto-ez35-5-nao-pisar-o-castigado", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)", "passagem": "sobre Ez 35,5 (PG 81)", "texto": "A palavra do profeta nos ensina, portanto, a não pisar nem mesmo naqueles que são castigados por causa dos seus pecados, mas a chorar com os que choram, conforme a exortação do Apóstolo.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf", "original": "Διδάσκει τοίνυν ἡμᾶς ὁ προφητικὸς λόγος, μηδὲ τοῖς ἁμαρτιῶν ἕνεκεν κολαζομένοις ἐπεμβαίνειν, ἀλλὰ κλαίειν μετὰ κλαιόντων, κατὰ τὴν ἀποστολικὴν νουθεσίαν."},
+      {"id": "jeronimo-ez35-15-alegria-com-a-ruina-alheia", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "livro XI, sobre Ez 35,14-15 (PL 25)", "texto": "Assim como te alegraste com a herança da casa de Israel, quando ela foi espalhada pelas tuas perseguições, dilacerada e dispersa por todo o mundo, assim farei contigo. Pois, enquanto se alegra toda a terra dos vivos e a terra dos santos, e todos se convertem ao serviço de Deus, tu serás destroçado, monte hirsuto, monte peludo, e toda a Idumeia, isto é, as obras terrenas, entregues à carnificina e ao sangue, para que então conheças que eu sou o Senhor.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Sicuti gavisus es super haereditate domus Israel, quando tuis persecutionibus dissipata est, atque lacerata et in toto orbe dispersa: sic faciam tibi. Laetante enim universa terra viventium, terraque sanctorum, et omnibus conversis ad servitutem Dei, tu dissipatus eris, mons hispide, mons pilose, et omnis Idumaea, opera videlicet terrena, et cruori et sanguini dedita, ut tunc cognoscas quod ipse sim Dominus"}
+     ]
+    }
+   ]
+  }
+ }
+}
