@@ -1,0 +1,52 @@
+{
+ "livro": "ezequiel",
+ "cap": 32,
+ "estado": "em revisão",
+ "atualizado": "2026-12-29",
+ "trechos": [
+  {"id": "1", "titulo": "Lamentação sobre o faraó", "de": 1},
+  {"id": "2", "titulo": "O Egito desce à morada dos mortos", "de": 17}
+ ],
+ "texto": [
+  {"s": "Lamentação sobre o faraó"},
+  {"v": 1, "t": "No décimo segundo ano, no décimo segundo mês, no primeiro dia do mês, a palavra do Senhor me foi dirigida:"},
+  {"v": 2, "l": ["Filho do homem, entoa uma lamentação", "sobre o faraó, rei do Egito,", "e dize-lhe:", "Parecias um leão entre as nações,", "mas eras como o dragão nos mares;", "irrompias nos teus rios,", "turvavas as águas com os pés", "e enlameavas os seus rios."]},
+  {"v": 3, "l": ["Assim diz o Senhor Deus:", "Estenderei sobre ti a minha rede", "com uma assembleia de muitos povos,", "e eles te puxarão na minha rede;"], "np": 1},
+  {"v": 4, "l": ["eu te lançarei por terra,", "te arremessarei sobre a face do campo,", "farei pousar sobre ti todas as aves do céu", "e saciarei de ti os animais de toda a terra;"]},
+  {"v": 5, "l": ["espalharei a tua carne nos montes", "e encherei os vales com os teus restos podres."]},
+  {"v": 6, "l": ["Regarei a terra com o que escorre de ti,", "com o teu sangue, até os montes,", "e as ravinas se encherão de ti;"]},
+  {"v": 7, "l": ["quando te apagares, cobrirei o céu", "e tornarei negras as suas estrelas;", "cobrirei o sol com uma nuvem,", "e a lua não dará a sua luz;"], "np": 1},
+  {"v": 8, "l": ["farei que todos os astros do céu", "se vistam de luto por tua causa", "e espalharei as trevas sobre a tua terra,", "oráculo do Senhor Deus."]},
+  {"v": 9, "t": "Perturbarei o coração de muitos povos, quando fizer chegar a tua ruína às nações, a países que não conheces.", "np": 1},
+  {"v": 10, "t": "Deixarei pasmos por tua causa muitos povos, e os seus reis se arrepiarão de horror por tua causa, quando eu brandir a minha espada diante deles; cada um tremerá sem cessar pela própria vida, no dia da tua queda."},
+  {"v": 11, "t": "Pois assim diz o Senhor Deus: A espada do rei da Babilônia virá contra ti;", "np": 1},
+  {"v": 12, "l": ["com as espadas dos valentes", "farei cair a tua multidão;", "são todos os mais violentos das nações;", "eles devastarão o orgulho do Egito,", "e toda a sua multidão será destruída."]},
+  {"v": 13, "l": ["Destruirei todos os seus animais", "de junto das águas abundantes;", "o pé do homem não as turvará mais,", "nem as turvarão os cascos dos animais;"], "np": 1},
+  {"v": 14, "l": ["então farei que as suas águas", "fiquem límpidas", "e que os seus rios corram como o azeite,", "oráculo do Senhor Deus."]},
+  {"v": 15, "l": ["Quando eu fizer da terra do Egito", "uma desolação,", "e a terra ficar despojada", "de tudo o que a enche,", "quando eu ferir todos os seus habitantes,", "saberão que eu sou o Senhor."], "np": 1},
+  {"v": 16, "t": "Esta é uma lamentação, e a entoarão; as filhas das nações a entoarão; sobre o Egito e sobre toda a sua multidão a entoarão, oráculo do Senhor Deus.", "np": 1},
+  {"s": "O Egito desce à morada dos mortos"},
+  {"v": 17, "t": "No décimo segundo ano, no dia quinze do mês, a palavra do Senhor me foi dirigida:"},
+  {"v": 18, "t": "Filho do homem, entoa um lamento sobre a multidão do Egito e faze-a descer, ela e as filhas das nações poderosas, às profundezas da terra, com os que descem à cova.", "np": 1},
+  {"v": 19, "l": ["A quem superas em beleza?", "Desce e deita-te com os incircuncisos."]},
+  {"v": 20, "t": "Cairão no meio dos que foram mortos à espada; a espada foi entregue; arrastaram o Egito com toda a sua multidão.", "np": 1},
+  {"v": 21, "l": ["Os mais poderosos dos valentes, com os seus aliados,", "lhe falarão do meio da morada dos mortos:", "Desceram, jazem os incircuncisos,", "mortos à espada!"]},
+  {"v": 22, "t": "Ali está a Assíria com toda a sua multidão; os seus sepulcros estão ao redor dela; todos foram mortos, caíram pela espada;", "np": 1},
+  {"v": 23, "t": "os seus sepulcros foram colocados no mais profundo da cova, e a sua multidão está ao redor do seu sepulcro; todos mortos, caídos pela espada, eles que espalhavam o terror na terra dos vivos."},
+  {"v": 24, "t": "Ali está Elam com toda a sua multidão, ao redor do seu sepulcro; todos foram mortos, caíram pela espada; desceram incircuncisos às profundezas da terra, eles que espalhavam o terror na terra dos vivos; e carregam a sua vergonha com os que descem à cova.", "np": 1},
+  {"v": 25, "t": "No meio dos mortos lhe puseram um leito, com toda a sua multidão, e os seus sepulcros ao seu redor; todos são incircuncisos, mortos à espada; pois tinham espalhado o seu terror na terra dos vivos e carregam a sua vergonha com os que descem à cova; foram postos no meio dos mortos."},
+  {"v": 26, "t": "Ali estão Mosoc e Tubal com toda a sua multidão, e os seus sepulcros ao seu redor; todos são incircuncisos, mortos à espada, porque espalharam o seu terror na terra dos vivos;", "np": 1},
+  {"v": 27, "t": "e não jazem com os valentes caídos dentre os incircuncisos, que desceram à morada dos mortos com as suas armas de guerra, cujas espadas foram postas debaixo da cabeça, e as suas iniquidades ficaram sobre os seus ossos, porque eram o terror dos valentes na terra dos vivos."},
+  {"v": 28, "t": "Também tu serás esmagado no meio dos incircuncisos e jazerás com os que foram mortos à espada.", "np": 1},
+  {"v": 29, "t": "Ali está Edom, com os seus reis e todos os seus príncipes, que, apesar da sua força, foram postos com os mortos à espada; jazem com os incircuncisos e com os que descem à cova.", "np": 1},
+  {"v": 30, "t": "Ali estão todos os príncipes do norte e todos os sidônios, que desceram com os mortos, apesar do terror que espalhavam, envergonhados da sua força; jazem incircuncisos com os mortos à espada e carregam a sua vergonha com os que descem à cova.", "np": 1},
+  {"v": 31, "t": "O faraó os verá e se consolará de toda a sua multidão: o faraó e todo o seu exército, mortos à espada, oráculo do Senhor Deus,", "np": 1},
+  {"v": 32, "t": "pois espalhei o meu terror na terra dos vivos; e ele jazerá no meio dos incircuncisos, com os que foram mortos à espada, o faraó e toda a sua multidão, oráculo do Senhor Deus."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "mês", "texto": "Em março de 585 antes de Cristo, depois da queda de Jerusalém.", "origem": "revista do projeto antigo"},
+  {"id": "n02", "v": 19, "apos": "incircuncisos", "texto": "Para os povos que praticavam a circuncisão, como os egípcios, era uma desonra jazer com eles.", "origem": "nova"},
+  {"id": "n03", "v": 22, "apos": "Assíria", "texto": "Desfilam os povos que tinham espalhado o terror e já estavam vencidos: a Assíria; Elam, no atual Irã; Mosoc e Tubal, na atual Turquia.", "origem": "nova"}
+ ],
+ "comentarios": {}
+}

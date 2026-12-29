@@ -1,0 +1,32 @@
+{
+ "livro": "ezequiel",
+ "cap": 35,
+ "estado": "em revisão",
+ "atualizado": "2026-12-29",
+ "trechos": [
+  {"id": "1", "titulo": "Contra o monte Seir", "de": 1}
+ ],
+ "texto": [
+  {"s": "Contra o monte Seir"},
+  {"v": 1, "t": "A palavra do Senhor me foi dirigida:"},
+  {"v": 2, "t": "Filho do homem, volta o rosto contra o monte Seir, profetiza contra ele e dize-lhe:"},
+  {"v": 3, "l": ["Assim diz o Senhor Deus:", "Eis que estou contra ti, monte Seir;", "estenderei a minha mão contra ti", "e farei de ti uma desolação e um deserto."]},
+  {"v": 4, "l": ["Porei em ruínas as tuas cidades,", "e serás uma desolação,", "e saberás que eu sou o Senhor."]},
+  {"v": 5, "t": "Porque tiveste uma inimizade eterna e entregaste os filhos de Israel ao poder da espada no tempo da sua desgraça, no tempo do castigo final,", "np": 1},
+  {"v": 6, "t": "por isso, tão certo como eu vivo, oráculo do Senhor Deus, eu te entregarei ao sangue, e o sangue te perseguirá; porque não odiaste o sangue, o sangue te perseguirá."},
+  {"v": 7, "t": "Farei do monte Seir uma desolação e um deserto, e exterminarei dele quem vai e quem vem;"},
+  {"v": 8, "t": "encherei os seus montes de mortos; nas tuas colinas, nos teus vales e em todas as tuas ravinas cairão os mortos pela espada."},
+  {"v": 9, "t": "Farei de ti uma desolação perpétua, e as tuas cidades não serão habitadas; e sabereis que eu sou o Senhor."},
+  {"v": 10, "t": "Porque disseste: As duas nações e os dois países serão meus, e eu os possuirei, embora o Senhor estivesse ali,", "np": 1},
+  {"v": 11, "t": "por isso, tão certo como eu vivo, oráculo do Senhor Deus, agirei segundo a tua ira e segundo o ciúme com que os trataste por causa do teu ódio contra eles, e me darei a conhecer por meio deles, quando te julgar."},
+  {"v": 12, "t": "E saberás que eu, o Senhor, ouvi todos os insultos que disseste contra os montes de Israel, quando dizias: Estão desolados, foram-nos dados para os devorarmos!"},
+  {"v": 13, "t": "Vós vos exaltastes contra mim com a vossa boca e multiplicastes contra mim as vossas palavras; eu ouvi."},
+  {"v": 14, "t": "Assim diz o Senhor Deus: Enquanto toda a terra se alegra, farei de ti uma desolação;", "np": 1},
+  {"v": 15, "t": "como te alegraste com a herança da casa de Israel, porque foi devastada, assim farei contigo: serás devastado, monte Seir, e Edom inteiro; e saberão que eu sou o Senhor."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 2, "apos": "Seir", "texto": "A terra de Edom, povo descendente de Esaú, o irmão de Jacó.", "origem": "revista do projeto antigo"},
+  {"id": "n02", "v": 10, "apos": "nações", "texto": "Israel e Judá: Edom quis apoderar-se da terra delas depois da destruição de Jerusalém.", "origem": "revista do projeto antigo"}
+ ],
+ "comentarios": {}
+}
