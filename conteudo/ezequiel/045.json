@@ -1,0 +1,49 @@
+{
+ "livro": "ezequiel",
+ "cap": 45,
+ "estado": "em revisão",
+ "atualizado": "2026-12-29",
+ "trechos": [
+  {"id": "1", "titulo": "A porção sagrada da terra", "de": 1},
+  {"id": "2", "titulo": "Os deveres do príncipe", "de": 9},
+  {"id": "3", "titulo": "As ofertas", "de": 13},
+  {"id": "4", "titulo": "As festas", "de": 18}
+ ],
+ "texto": [
+  {"s": "A porção sagrada da terra"},
+  {"v": 1, "t": "Quando repartirdes a terra por sorteio, separareis para o Senhor uma porção sagrada da terra, de vinte e cinco mil de comprimento e dez mil de largura: será sagrada em toda a sua extensão ao redor."},
+  {"v": 2, "t": "Dela se tirará para o santuário um quadrado de quinhentos por quinhentos, com cinquenta côvados de terreno livre ao redor."},
+  {"v": 3, "t": "Dessa área medirás um comprimento de vinte e cinco mil e uma largura de dez mil; nela ficará o santuário, o Santo dos Santos.", "np": 1},
+  {"v": 4, "t": "Esta porção sagrada da terra será para os sacerdotes, ministros do santuário, que se aproximam para servir o Senhor; será para eles lugar para as suas casas e lugar sagrado para o santuário."},
+  {"v": 5, "t": "Uma área de vinte e cinco mil de comprimento e dez mil de largura será para os levitas que servem no templo; será propriedade deles, com vinte salas."},
+  {"v": 6, "t": "Como propriedade da cidade, dareis uma área de cinco mil de largura e vinte e cinco mil de comprimento, ao lado da porção sagrada; ela pertencerá a toda a casa de Israel.", "np": 1},
+  {"v": 7, "t": "O príncipe terá uma parte de um lado e do outro da porção sagrada e da propriedade da cidade, ao longo da porção sagrada e da propriedade da cidade, do lado ocidental até o mar e do lado oriental para o oriente, com um comprimento igual ao de cada uma das partes das tribos, desde a fronteira ocidental até a fronteira oriental.", "np": 1},
+  {"v": 8, "t": "Esta terra será a sua propriedade em Israel, e os meus príncipes não oprimirão mais o meu povo; mas darão a terra à casa de Israel segundo as suas tribos."},
+  {"s": "Os deveres do príncipe"},
+  {"v": 9, "t": "Assim diz o Senhor Deus: Basta, príncipes de Israel! Afastai a violência e a rapina, praticai o direito e a justiça; acabai com as vossas extorsões contra o meu povo, oráculo do Senhor Deus."},
+  {"v": 10, "t": "Tende balanças justas, efá justo e bat justo;", "np": 1},
+  {"v": 11, "t": "o efá e o bat terão a mesma capacidade: o bat conterá a décima parte de um hômer, e o efá, a décima parte de um hômer; a medida de ambos será segundo o hômer."},
+  {"v": 12, "t": "O siclo valerá vinte gueras; vinte siclos, vinte e cinco siclos e quinze siclos farão para vós uma mina."},
+  {"s": "As ofertas"},
+  {"v": 13, "t": "Esta é a oferta que fareis: a sexta parte de um efá por hômer de trigo e a sexta parte de um efá por hômer de cevada."},
+  {"v": 14, "t": "Quanto ao azeite, pela medida do bat: a décima parte de um bat por coro; dez bats fazem um hômer, pois um hômer são dez bats.", "np": 1},
+  {"v": 15, "t": "E uma ovelha em cada duzentas, das pastagens bem regadas de Israel, para a oblação, o holocausto e os sacrifícios de comunhão, para fazer a expiação por eles, oráculo do Senhor Deus."},
+  {"v": 16, "t": "Todo o povo da terra será obrigado a dar esta oferta ao príncipe de Israel;", "np": 1},
+  {"v": 17, "t": "e ao príncipe caberá oferecer os holocaustos, as oblações e as libações nas festas, nas luas novas, nos sábados e em todas as solenidades da casa de Israel; ele oferecerá o sacrifício pelo pecado, a oblação, o holocausto e os sacrifícios de comunhão, para fazer a expiação pela casa de Israel."},
+  {"s": "As festas"},
+  {"v": 18, "t": "Assim diz o Senhor Deus: No primeiro mês, no primeiro dia do mês, tomarás um novilho sem defeito e purificarás o santuário."},
+  {"v": 19, "t": "O sacerdote tomará do sangue da vítima pelo pecado e o porá nos batentes do templo, nos quatro cantos do degrau do altar e nos batentes da porta do átrio interior."},
+  {"v": 20, "t": "Farás o mesmo no sétimo dia do mês, por todo aquele que pecou por ignorância ou por engano; assim fareis a expiação pelo templo."},
+  {"v": 21, "t": "No primeiro mês, no dia catorze do mês, celebrareis a Páscoa, festa de sete dias, em que se comerão pães sem fermento.", "np": 1},
+  {"v": 22, "t": "Naquele dia o príncipe oferecerá, por si mesmo e por todo o povo da terra, um novilho pelo pecado;"},
+  {"v": 23, "t": "e durante os sete dias da festa oferecerá em holocausto ao Senhor sete novilhos e sete carneiros sem defeito, cada dia, durante os sete dias, e um bode cada dia pelo pecado;"},
+  {"v": 24, "t": "e oferecerá como oblação um efá por novilho e um efá por carneiro, com um hin de azeite por efá."},
+  {"v": 25, "t": "No sétimo mês, no dia quinze do mês, na festa, fará o mesmo durante sete dias: o sacrifício pelo pecado, o holocausto, a oblação e o azeite.", "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "comprimento", "texto": "A medida é, provavelmente, o côvado.", "origem": "revista do projeto antigo"},
+  {"id": "n02", "v": 11, "apos": "bat", "texto": "O efá, para grãos, e o bat, para líquidos, valiam cerca de vinte e dois litros; o hômer, dez vezes mais.", "origem": "revista do projeto antigo"},
+  {"id": "n03", "v": 25, "apos": "festa", "texto": "A festa das Tendas.", "origem": "revista do projeto antigo"}
+ ],
+ "comentarios": {}
+}

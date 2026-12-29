@@ -1,0 +1,47 @@
+{
+ "livro": "ezequiel",
+ "cap": 41,
+ "estado": "em revisão",
+ "atualizado": "2026-12-29",
+ "trechos": [
+  {"id": "1", "titulo": "O santuário e o Santo dos Santos", "de": 1},
+  {"id": "2", "titulo": "As câmaras laterais", "de": 5},
+  {"id": "3", "titulo": "O edifício ocidental e as medidas do templo", "de": 12}
+ ],
+ "texto": [
+  {"s": "O santuário e o Santo dos Santos"},
+  {"v": 1, "t": "Levou-me ao templo e mediu os pilares: seis côvados de largura de um lado e seis côvados de largura do outro: a largura da tenda."},
+  {"v": 2, "t": "A largura da entrada era de dez côvados, e as paredes laterais da entrada, de cinco côvados de um lado e cinco do outro; mediu o seu comprimento: quarenta côvados; e a largura: vinte côvados."},
+  {"v": 3, "t": "Depois entrou mais para dentro e mediu os pilares da entrada: dois côvados; a entrada: seis côvados; e a largura da entrada: sete côvados.", "np": 1},
+  {"v": 4, "t": "Mediu o seu comprimento: vinte côvados; e a largura: vinte côvados, diante do templo. E me disse: Este é o Santo dos Santos."},
+  {"s": "As câmaras laterais"},
+  {"v": 5, "t": "Mediu a parede do templo: seis côvados; e a largura da construção lateral: quatro côvados, ao redor do templo, por todos os lados;"},
+  {"v": 6, "t": "as câmaras laterais ficavam umas sobre as outras, em três andares, trinta em cada andar. Na parede do templo havia saliências ao redor, para as câmaras laterais, a fim de servirem de apoio, sem que os apoios entrassem na parede do templo;"},
+  {"v": 7, "t": "e a largura aumentava de baixo para cima ao longo das câmaras laterais, porque o edifício tinha saliências ao redor até o alto; por isso o edifício era mais largo em cima, e subia-se do andar inferior ao superior pelo do meio."},
+  {"v": 8, "t": "Vi também que o templo tinha ao redor uma plataforma elevada: os alicerces das câmaras laterais tinham a altura de uma cana inteira, isto é, seis côvados.", "np": 1},
+  {"v": 9, "t": "A parede exterior das câmaras laterais tinha cinco côvados de largura. Havia um espaço livre entre as câmaras laterais do templo"},
+  {"v": 10, "t": "e as salas, com vinte côvados de largura, ao redor do templo, por todos os lados."},
+  {"v": 11, "t": "As portas das câmaras laterais davam para o espaço livre: uma porta para o norte e outra para o sul; e a largura do espaço livre era de cinco côvados, ao redor.", "np": 1},
+  {"s": "O edifício ocidental e as medidas do templo"},
+  {"v": 12, "t": "O edifício que ficava diante da área separada, do lado que dá para o ocidente, tinha setenta côvados de largura; a parede do edifício tinha cinco côvados de espessura, ao redor, e o seu comprimento era de noventa côvados."},
+  {"v": 13, "t": "Mediu o templo: cem côvados de comprimento; e a área separada, com o edifício e as suas paredes: cem côvados de comprimento;"},
+  {"v": 14, "t": "e a largura da fachada do templo, com a área separada, do lado oriental: cem côvados."},
+  {"v": 15, "t": "Mediu também o comprimento do edifício que ficava diante da área separada, na parte de trás, com as suas galerias de um lado e do outro: cem côvados. O interior do templo, os vestíbulos do átrio,", "np": 1},
+  {"v": 16, "t": "os limiares, as janelas com molduras e as galerias ao redor, nos três lados, diante do limiar, eram revestidos de madeira por todos os lados, desde o chão até as janelas; e as janelas eram cobertas."},
+  {"v": 17, "t": "Até o alto da entrada, até o interior do templo, e por fora, e por toda a parede ao redor, por dentro e por fora, tudo segundo medidas,"},
+  {"v": 18, "t": "havia querubins e palmeiras esculpidos, uma palmeira entre um querubim e outro; e cada querubim tinha duas faces:", "np": 1},
+  {"v": 19, "t": "uma face de homem voltada para a palmeira de um lado e uma face de leão voltada para a palmeira do outro lado; estavam esculpidos por todo o templo, ao redor."},
+  {"v": 20, "t": "Desde o chão até o alto da entrada estavam esculpidos os querubins e as palmeiras, e também na parede do templo."},
+  {"v": 21, "t": "Os batentes do templo eram quadrados; e a frente do santuário tinha o mesmo aspecto.", "np": 1},
+  {"v": 22, "t": "O altar era de madeira, de três côvados de altura e dois côvados de comprimento; os seus cantos, o seu comprimento e os seus lados eram de madeira. E ele me disse: Esta é a mesa que está diante do Senhor."},
+  {"v": 23, "t": "O templo e o santuário tinham duas portas.", "np": 1},
+  {"v": 24, "t": "As portas tinham duas folhas, duas folhas giratórias: duas para uma porta e duas para a outra."},
+  {"v": 25, "t": "Nas portas do templo estavam esculpidos querubins e palmeiras, como estavam esculpidos nas paredes; e havia um beiral de madeira na fachada do vestíbulo, do lado de fora.", "np": 1},
+  {"v": 26, "t": "Havia janelas com molduras e palmeiras de um lado e do outro, nas paredes laterais do vestíbulo nas câmaras laterais do templo e nos beirais."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "templo", "texto": "O templo é aqui a sala principal, chamada o Santo; atrás dela ficava o Santo dos Santos (v. 4), o lugar mais sagrado.", "origem": "revista do projeto antigo"},
+  {"id": "n02", "v": 22, "apos": "mesa", "texto": "A mesa em que ficavam sempre os pães da proposição.", "origem": "revista do projeto antigo"}
+ ],
+ "comentarios": {}
+}

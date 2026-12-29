@@ -1,0 +1,36 @@
+{
+ "livro": "ezequiel",
+ "cap": 42,
+ "estado": "em revisão",
+ "atualizado": "2026-12-29",
+ "trechos": [
+  {"id": "1", "titulo": "As salas dos sacerdotes", "de": 1},
+  {"id": "2", "titulo": "As medidas do recinto sagrado", "de": 15}
+ ],
+ "texto": [
+  {"s": "As salas dos sacerdotes"},
+  {"v": 1, "t": "Depois me levou ao átrio exterior, pelo caminho que ia para o norte, e me conduziu às salas que ficavam diante da área separada e diante do edifício, ao norte."},
+  {"v": 2, "t": "O comprimento da fachada era de cem côvados, com a entrada do lado norte, e a largura, de cinquenta côvados."},
+  {"v": 3, "t": "Diante dos vinte côvados do átrio interior e diante do pavimento de pedra do átrio exterior, havia galeria diante de galeria, em três andares."},
+  {"v": 4, "t": "Diante das salas havia uma passagem de dez côvados de largura, para o interior, e um caminho de um côvado; e as suas portas davam para o norte.", "np": 1},
+  {"v": 5, "t": "As salas superiores eram mais estreitas que as inferiores e as do meio do edifício, porque as galerias lhes tiravam espaço."},
+  {"v": 6, "t": "Pois tinham três andares e não tinham colunas como as colunas dos átrios; por isso, a partir do chão, o edifício ia se estreitando nos andares inferior e do meio."},
+  {"v": 7, "t": "O muro exterior, ao longo das salas, no caminho do átrio exterior, diante das salas, tinha cinquenta côvados de comprimento,", "np": 1},
+  {"v": 8, "t": "pois o comprimento das salas do átrio exterior era de cinquenta côvados, enquanto as que ficavam diante do templo tinham cem côvados."},
+  {"v": 9, "t": "Debaixo dessas salas havia uma entrada do lado oriental, para quem entrava nelas a partir do átrio exterior,"},
+  {"v": 10, "t": "Na largura do muro do átrio, do lado oriental, diante da área separada e diante do edifício, havia salas,", "np": 1},
+  {"v": 11, "t": "com uma passagem diante delas, semelhante à das salas do lado norte; tinham o mesmo comprimento e a mesma largura, as mesmas saídas, a mesma disposição e as mesmas portas."},
+  {"v": 12, "t": "E junto às portas das salas do lado sul havia uma entrada no começo da passagem, que ficava diante do muro protetor, pelo lado oriental, para quem entrava."},
+  {"v": 13, "t": "Ele me disse: As salas do norte e as salas do sul, que estão diante da área separada, são as salas santas, onde os sacerdotes que se aproximam do Senhor comerão as coisas santíssimas; ali depositarão as coisas santíssimas, a oblação e os sacrifícios pelo pecado e pela culpa, porque o lugar é santo.", "np": 1},
+  {"v": 14, "t": "Quando os sacerdotes entrarem, não sairão do lugar santo para o átrio exterior sem deixar ali as vestes com que exercem o ministério, porque são santas; vestirão outras roupas e só então irão ao lugar do povo."},
+  {"s": "As medidas do recinto sagrado"},
+  {"v": 15, "t": "Quando acabou de medir o interior do templo, levou-me para fora pelo caminho da porta que dava para o oriente e mediu o recinto ao redor."},
+  {"v": 16, "t": "Mediu o lado oriental com a cana de medir: quinhentas canas, pela cana de medir, ao redor.", "np": 1},
+  {"v": 17, "t": "Mediu o lado norte: quinhentas canas, pela cana de medir, ao redor."},
+  {"v": 18, "t": "Mediu o lado sul: quinhentas canas, pela cana de medir."},
+  {"v": 19, "t": "Voltou-se para o lado ocidental e mediu: quinhentas canas, pela cana de medir."},
+  {"v": 20, "t": "Mediu-o pelos quatro lados; havia um muro ao redor, de quinhentas canas de comprimento e quinhentas de largura, para separar o sagrado do profano.", "np": 1}
+ ],
+ "notas": [],
+ "comentarios": {}
+}

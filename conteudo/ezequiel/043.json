@@ -1,0 +1,48 @@
+{
+ "livro": "ezequiel",
+ "cap": 43,
+ "estado": "em revisão",
+ "atualizado": "2026-12-29",
+ "trechos": [
+  {"id": "1", "titulo": "A glória do Senhor volta ao templo", "de": 1},
+  {"id": "2", "titulo": "O altar", "de": 13},
+  {"id": "3", "titulo": "A consagração do altar", "de": 18}
+ ],
+ "texto": [
+  {"s": "A glória do Senhor volta ao templo"},
+  {"v": 1, "t": "Depois me levou à porta que dava para o oriente,"},
+  {"v": 2, "t": "e eis que a glória do Deus de Israel vinha pelo caminho do oriente; o seu ruído era como o ruído de muitas águas, e a terra resplandecia com a sua glória."},
+  {"v": 3, "t": "A visão que eu tive era como a visão que eu tinha tido quando vim para destruir a cidade; e as visões eram como a visão que eu tinha tido junto ao rio Cobar; e caí com o rosto por terra.", "np": 1},
+  {"v": 4, "t": "A glória do Senhor entrou no templo pelo caminho da porta que dava para o oriente."},
+  {"v": 5, "t": "O espírito me levantou e me levou ao átrio interior; e eis que a glória do Senhor enchia o templo."},
+  {"v": 6, "t": "Ouvi alguém que me falava de dentro do templo, enquanto o homem estava de pé ao meu lado;", "np": 1},
+  {"v": 7, "t": "e ele me disse: Filho do homem, este é o lugar do meu trono e o lugar onde pouso os pés, onde habitarei no meio dos filhos de Israel para sempre; e a casa de Israel não profanará mais o meu santo nome, nem eles nem os seus reis, com as suas prostituições e com os cadáveres dos seus reis nos seus lugares altos,"},
+  {"v": 8, "t": "eles, que construíram o seu limiar junto ao meu limiar e os seus batentes junto aos meus batentes, com apenas uma parede entre mim e eles, e profanaram o meu santo nome com as abominações que cometeram; por isso os exterminei na minha ira."},
+  {"v": 9, "t": "Agora, pois, afastem de mim as suas prostituições e os cadáveres dos seus reis, e habitarei no meio deles para sempre."},
+  {"v": 10, "t": "Tu, filho do homem, descreve à casa de Israel este templo, para que se envergonhem das suas iniquidades, e meçam a sua estrutura.", "np": 1},
+  {"v": 11, "t": "E, se se envergonharem de tudo o que fizeram, dá-lhes a conhecer a forma do templo e a sua disposição, as suas saídas e as suas entradas, toda a sua forma e todos os seus estatutos, toda a sua forma e todas as suas leis; e escreve tudo diante dos seus olhos, para que guardem toda a sua forma e todos os seus estatutos e os cumpram."},
+  {"v": 12, "t": "Esta é a lei do templo, no alto do monte: todo o seu recinto ao redor é santíssimo. Esta é a lei do templo.", "np": 1},
+  {"s": "O altar"},
+  {"v": 13, "t": "Estas são as medidas do altar em côvados, sendo o côvado de um côvado e um palmo: a vala ao redor tinha um côvado de altura e um côvado de largura, e o rebordo, na sua borda ao redor, um palmo. E esta era a base do altar:"},
+  {"v": 14, "t": "da vala no chão até o degrau inferior, dois côvados, com um côvado de largura; e do degrau menor até o degrau maior, quatro côvados, com um côvado de largura."},
+  {"v": 15, "t": "A lareira do altar tinha quatro côvados, e da lareira para cima saíam quatro chifres.", "np": 1},
+  {"v": 16, "t": "A lareira tinha doze côvados de comprimento por doze côvados de largura: era quadrada, de lados iguais."},
+  {"v": 17, "t": "O degrau tinha catorze côvados de comprimento por catorze côvados de largura, nos seus quatro lados; o rebordo ao redor tinha meio côvado, e a vala ao redor, um côvado; os seus degraus estavam voltados para o oriente."},
+  {"s": "A consagração do altar"},
+  {"v": 18, "t": "Ele me disse: Filho do homem, assim diz o Senhor Deus: Estes são os estatutos do altar, para o dia em que for construído, a fim de oferecer sobre ele o holocausto e derramar sobre ele o sangue."},
+  {"v": 19, "t": "Darás aos sacerdotes levitas, que são da descendência de Sadoc e se aproximam de mim para me servir, oráculo do Senhor Deus, um novilho para o sacrifício pelo pecado."},
+  {"v": 20, "t": "Tomarás do seu sangue e o porás sobre os quatro chifres do altar, sobre os quatro cantos do degrau e sobre o rebordo ao redor; assim o purificarás e farás a expiação por ele."},
+  {"v": 21, "t": "Tomarás o novilho oferecido pelo pecado e o queimarás no lugar destinado para isso, dentro do recinto do templo, fora do santuário."},
+  {"v": 22, "t": "No segundo dia oferecerás um bode sem defeito pelo pecado, e purificarão o altar, como o purificaram com o novilho.", "np": 1},
+  {"v": 23, "t": "Quando tiveres acabado de purificá-lo, oferecerás um novilho sem defeito e um carneiro sem defeito, do rebanho;"},
+  {"v": 24, "t": "tu os oferecerás diante do Senhor, e os sacerdotes lançarão sal sobre eles e os oferecerão em holocausto ao Senhor."},
+  {"v": 25, "t": "Durante sete dias oferecerás cada dia um bode pelo pecado; e oferecerão também um novilho e um carneiro do rebanho, sem defeito.", "np": 1},
+  {"v": 26, "t": "Durante sete dias farão a expiação do altar, o purificarão e o consagrarão."},
+  {"v": 27, "t": "Terminados esses dias, do oitavo dia em diante, os sacerdotes oferecerão sobre o altar os vossos holocaustos e os vossos sacrifícios de comunhão, e eu vos serei favorável, oráculo do Senhor Deus.", "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 2, "apos": "oriente", "texto": "A glória do Senhor tinha saído do templo por esse caminho, antes da queda de Jerusalém (10,18-19; 11,22-23).", "origem": "revista do projeto antigo"},
+  {"id": "n02", "v": 8, "apos": "parede", "texto": "O palácio dos reis ficava encostado ao templo.", "origem": "revista do projeto antigo"}
+ ],
+ "comentarios": {}
+}
