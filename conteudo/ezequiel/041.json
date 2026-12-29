@@ -1,0 +1,115 @@
+{
+ "livro": "ezequiel",
+ "cap": 41,
+ "estado": "em revisão",
+ "atualizado": "2026-12-29",
+ "trechos": [
+  {"id": "1", "titulo": "O santuário e o Santo dos Santos", "de": 1},
+  {"id": "2", "titulo": "As câmaras laterais", "de": 5},
+  {"id": "3", "titulo": "O edifício ocidental e as medidas do templo", "de": 12}
+ ],
+ "texto": [
+  {"s": "O santuário e o Santo dos Santos"},
+  {"v": 1, "t": "Levou-me ao templo e mediu os pilares: seis côvados de largura de um lado e seis côvados de largura do outro: a largura da tenda."},
+  {"v": 2, "t": "A largura da entrada era de dez côvados, e as paredes laterais da entrada, de cinco côvados de um lado e cinco do outro; mediu o seu comprimento: quarenta côvados; e a largura: vinte côvados."},
+  {"v": 3, "t": "Depois entrou mais para dentro e mediu os pilares da entrada: dois côvados; a entrada: seis côvados; e a largura da entrada: sete côvados.", "np": 1},
+  {"v": 4, "t": "Mediu o seu comprimento: vinte côvados; e a largura: vinte côvados, diante do templo. E me disse: Este é o Santo dos Santos."},
+  {"s": "As câmaras laterais"},
+  {"v": 5, "t": "Mediu a parede do templo: seis côvados; e a largura da construção lateral: quatro côvados, ao redor do templo, por todos os lados;"},
+  {"v": 6, "t": "as câmaras laterais ficavam umas sobre as outras, em três andares, trinta em cada andar. Na parede do templo havia saliências ao redor, para as câmaras laterais, a fim de servirem de apoio, sem que os apoios entrassem na parede do templo;"},
+  {"v": 7, "t": "e a largura aumentava de baixo para cima ao longo das câmaras laterais, porque o edifício tinha saliências ao redor até o alto; por isso o edifício era mais largo em cima, e subia-se do andar inferior ao superior pelo do meio."},
+  {"v": 8, "t": "Vi também que o templo tinha ao redor uma plataforma elevada: os alicerces das câmaras laterais tinham a altura de uma cana inteira, isto é, seis côvados.", "np": 1},
+  {"v": 9, "t": "A parede exterior das câmaras laterais tinha cinco côvados de largura. Havia um espaço livre entre as câmaras laterais do templo"},
+  {"v": 10, "t": "e as salas, com vinte côvados de largura, ao redor do templo, por todos os lados."},
+  {"v": 11, "t": "As portas das câmaras laterais davam para o espaço livre: uma porta para o norte e outra para o sul; e a largura do espaço livre era de cinco côvados, ao redor.", "np": 1},
+  {"s": "O edifício ocidental e as medidas do templo"},
+  {"v": 12, "t": "O edifício que ficava diante da área separada, do lado que dá para o ocidente, tinha setenta côvados de largura; a parede do edifício tinha cinco côvados de espessura, ao redor, e o seu comprimento era de noventa côvados."},
+  {"v": 13, "t": "Mediu o templo: cem côvados de comprimento; e a área separada, com o edifício e as suas paredes: cem côvados de comprimento;"},
+  {"v": 14, "t": "e a largura da fachada do templo, com a área separada, do lado oriental: cem côvados."},
+  {"v": 15, "t": "Mediu também o comprimento do edifício que ficava diante da área separada, na parte de trás, com as suas galerias de um lado e do outro: cem côvados. O interior do templo, os vestíbulos do átrio,", "np": 1},
+  {"v": 16, "t": "os limiares, as janelas com molduras e as galerias ao redor, nos três lados, diante do limiar, eram revestidos de madeira por todos os lados, desde o chão até as janelas; e as janelas eram cobertas."},
+  {"v": 17, "t": "Até o alto da entrada, até o interior do templo, e por fora, e por toda a parede ao redor, por dentro e por fora, tudo segundo medidas,"},
+  {"v": 18, "t": "havia querubins e palmeiras esculpidos, uma palmeira entre um querubim e outro; e cada querubim tinha duas faces:", "np": 1},
+  {"v": 19, "t": "uma face de homem voltada para a palmeira de um lado e uma face de leão voltada para a palmeira do outro lado; estavam esculpidos por todo o templo, ao redor."},
+  {"v": 20, "t": "Desde o chão até o alto da entrada estavam esculpidos os querubins e as palmeiras, e também na parede do templo."},
+  {"v": 21, "t": "Os batentes do templo eram quadrados; e a frente do santuário tinha o mesmo aspecto.", "np": 1},
+  {"v": 22, "t": "O altar era de madeira, de três côvados de altura e dois côvados de comprimento; os seus cantos, o seu comprimento e os seus lados eram de madeira. E ele me disse: Esta é a mesa que está diante do Senhor."},
+  {"v": 23, "t": "O templo e o santuário tinham duas portas.", "np": 1},
+  {"v": 24, "t": "As portas tinham duas folhas, duas folhas giratórias: duas para uma porta e duas para a outra."},
+  {"v": 25, "t": "Nas portas do templo estavam esculpidos querubins e palmeiras, como estavam esculpidos nas paredes; e havia um beiral de madeira na fachada do vestíbulo, do lado de fora.", "np": 1},
+  {"v": 26, "t": "Havia janelas com molduras e palmeiras de um lado e do outro, nas paredes laterais do vestíbulo nas câmaras laterais do templo e nos beirais."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "templo", "texto": "O templo é aqui a sala principal, chamada o Santo; atrás dela ficava o Santo dos Santos (v. 4), o lugar mais sagrado.", "origem": "revista do projeto antigo"},
+  {"id": "n02", "v": 22, "apos": "mesa", "texto": "A mesa em que ficavam sempre os pães da proposição.", "origem": "revista do projeto antigo"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "avanco",
+     "titulo": "«Este é o Santo dos Santos»: sempre se abre um avanço maior",
+     "versiculos": [3, 4],
+     "itens": [
+      {"id": "jeronimo-ez41-4-sempre-se-abre-avanco", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "sobre Ez 41,3-4 (PL 25)", "texto": "Por mais que avancemos, sempre se abre diante de nós um avanço maior. Por isso, depois de entrar no templo, entramos de novo mais para dentro […] Mas, se diante do templo, ou, como a Escritura o chama, diante da face do templo, está o Santo dos Santos, quão grande devemos julgar que é a felicidade no santuário do templo e no seu interior!", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Quantumvis proficiamus, semper nobis major profectus aperitur. Unde post introitum templi rursum ingredimur intrinsecus, [...] Sin autem ante templum, sive ut Scriptura cognominat, ante faciem templi Sanctum sanctorum est, quantam beatitudinem in templi adytis, et in interioribus ejus existimare debemus!"}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "porta",
+     "titulo": "A porta lateral: entrar pelo lado aberto de Cristo e subir",
+     "versiculos": [7, 11],
+     "itens": [
+      {"id": "ruperto-ez41-11-porta-lateral-lado-de-cristo", "autor": "Ruperto de Deutz", "sobre": "abade beneditino (c. 1075–1129), teólogo", "obra": "Sobre a Trindade e as suas obras (De Trinitate et operibus eius)", "passagem": "sobre Ezequiel, cap. 23, sobre Ez 41,11 (PL 167)", "texto": "A porta lateral do templo é a ferida no lado do corpo do Senhor, traspassado pela lança; fora dela não há entrada, não há porta por onde alguém entre, para que possa estar diante de Deus em qualquer ordem. Pois daquele lado, ferido pela lança, correram sangue e água […] Portanto, uma só é a porta, um só o batismo, pelo qual se entra naquele templo de Deus; e, quando alguém é admitido, então pode subir, do primeiro andar ao do meio, ou do meio ao terceiro, conforme agradar a cada um a subida das virtudes ou a altura dos méritos.", "link": "https://mlat.uzh.ch/browser/cps_2.RupTui.DeTrEtO", "original": "Ostium lateris templi vulnus est in latere lanceato Dominici corporis praeter quod non est aditus, non est ostium vel janua, qua intret quis, ut in quovis ordine coram Deo stare possit. Nam ex illo latere, cum lancea percussum esset, sanguis et aqua profluxit [...] Ergo unum est ostium, unum baptisma, per quod in introitu in illud Dei templum, quo cum admissus fuerit, tum demum ascendere licet, vel a primo in medium, vel a medio in tertium, prout delectaverit quemque ascensus virtutum, vel celsitudo meritorum."},
+      {"id": "jeronimo-ez41-7-caminho-se-alarga-no-alto", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "sobre Ez 41,7 (PL 25)", "texto": "Julgo que está claro para o leitor que o que está embaixo, nos jejuns, no dormir no chão e na frugalidade do alimento, é sempre mais estreito; e pouco a pouco, à medida que subimos às alturas, abre-se para nós um caminho mais largo, e cumpre-se o que está escrito: «Na tribulação tu me abriste espaço largo».", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "puto perspicuum esse lectori, semper angustiora esse quae deorsum sunt in jejuniis, χαμευνίαις, et victus continentia, paulatimque dum ad summa conscendimus, latiorem nobis aperiri viam, et impleri quod scriptum est: in tribulatione dilatasti mihi"},
+      {"id": "dionisio-ez41-11-duas-portas-norte-e-sul", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário a Ezequiel (Enarratio in Ezechielem prophetam)", "passagem": "sobre Ez 41,11 (Opera omnia, t. 9)", "texto": "Uma porta dá para o norte e outra para o sul, porque a porta para invocar o Senhor Deus está aberta não só aos fervorosos e perfeitos, indicados pelo nome do sul, mas também aos imperfeitos e frios, representados pelo norte.", "link": "https://archive.org/details/operaomniainunum09deni", "original": "Ostium vero unum est ad viam aquilonis, et aliud ad viam australem: quia non solum ferventibus ac perfectis, qui nomine austri signantur, sed imperfectis quoque et frigidis, per aquilonem expressis, patet ostium invocandi Dominum Deum."}
+     ]
+    }
+   ]
+  },
+  "3": {
+   "temas": [
+    {
+     "id": "janelas",
+     "titulo": "As janelas fechadas: quando o pregador se enche de cuidados terrenos",
+     "versiculos": [16],
+     "itens": [
+      {"id": "gregorio-ez41-16-janelas-fechadas-pregadores", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Homilias sobre Ezequiel (Homiliae in Hiezechielem prophetam)", "passagem": "livro I, homilia 11, 26, sobre Ez 41,16 (PL 76, 917)", "texto": "«A terra chega até as janelas, e as janelas estão fechadas.» Também o apóstolo Paulo diz: «O templo de Deus, que sois vós, é santo». Ora, neste templo, as janelas são os sacerdotes e as sentinelas, que derramam no povo dos fiéis a luz da santa pregação. Mas, quando a terra chega até as janelas, as janelas estão fechadas, porque, quando o pensamento terreno cresce no coração dos sacerdotes, as janelas não derramam luz, pois os sacerdotes emudecem no ofício de pregar.", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.HoInEz", "original": "Terra usque ad fenestras, et fenestrae clausae. Paulus quoque apostolus dicit: Templum enim Dei sanctum est, quod estis vos. In hoc autem templo fenestrae sacerdotes et speculatores sunt, qui in populo fidelium lumen sanctae praedicationis fundunt. Sed cum terra usque ad fenestras est, fenestrae clausae sunt, quia cum terrena cogitatio in sacerdotum cordibus excrescit, fenestrae lumen non fundunt, quia sacerdotes ab officio praedicationis obmutescunt."}
+     ]
+    },
+    {
+     "id": "duas-faces",
+     "titulo": "Os querubins com face de homem e face de leão: razão e fortaleza",
+     "versiculos": [18, 19],
+     "itens": [
+      {"id": "teodoreto-ez41-19-duas-faces-em-vez-de-quatro", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)", "passagem": "sobre Ez 41,18-19 (PG 81)", "texto": "Cada um dos querubins tinha duas faces, uma de leão e outra de homem, e uma olhava para esta palmeira, e a outra para aquela. Viu esculpidas duas faces em vez de quatro, porque também não era possível esculpir com exatidão quatro em tábuas.", "link": "https://web.archive.org/web/2024id_/https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf", "original": "ἕκαστον δὲ τῶν χερουβὶμ δύο εἶχε πρόσωπα, ἓν μὲν λέοντος, ἓν δὲ ἀνθρώπου, καὶ τὸ μὲν πρὸς τοῦτον ἀπέβλεπε τὸν φοίνικα, τὸ δὲ πρὸς ἐκεῖνον. Δύο δὲ πρόσωπα ἀντὶ τῶν τεσσάρων ἐθεάσατο γεγλυμμένα· ἐπειδὴ οὐδὲ οἷόν τε ἦν ἐν σανίσιν ἀκριβῶς τέσσαρα διαγλύψαι."},
+      {"id": "jeronimo-ez41-19-rosto-de-homem-e-de-leao", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "sobre Ez 41,18-19 (PL 25)", "texto": "O querubim de modo algum tinha, como lemos no começo deste profeta, quatro faces, a saber, de homem, de leão, de touro e de águia, mas apenas duas, isto é, de homem e de leão, […] Quando tivermos entrado no Santo dos Santos e possuído o interior do templo, de nada mais precisaremos senão de razão e de fortaleza, das quais uma se refere ao discernimento e à prudência, e a outra à perseverança do ânimo.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "quod Cherub nequaquam, ut in principio hujus prophetae legimus, quatuor habebat facies, hominis scilicet, et leonis, et vituli, et aquilae; sed tantum duas, hoc est, hominis et leonis, [...] Cum autem intraverimus sancta sanctorum, et interiora templi possederimus, nequaquam alia re indigemus, nisi ratione atque fortitudine, quorum alterum ad sensum atque prudentiam, alterum refertur ad animi perseverantiam."},
+      {"id": "lourenco-quaresma-ez41-19-cristo-manso-zeloso", "autor": "São Lourenço de Bríndisi", "sobre": "presbítero capuchinho (1559–1619), Doutor da Igreja", "obra": "Sermões quaresmais (Quadragesimale secundum)", "passagem": "segunda-feira, sobre a purificação do templo (Opera omnia, vol. V, parte II)", "texto": "Cristo era ao mesmo tempo mansíssimo como Moisés e zelosíssimo da honra de Deus como Elias. Assim, Cristo é o querubim de Ezequiel 41, que tem duas faces: a face de homem e a face de leão.", "link": "https://archive.org/details/opera-omnia-s.-laurentii-a-brundusio-8-17-vol.-v-pars-ii-quadragesimale-secundum", "original": "Christus simul erat sicut Moyses mitissimus et sicut Elias zelantissimus honoris divini. Sic Christus Cherub est apud Ezechielem 41 habens duas facies: faciem hominis et faciem leonis"}
+     ]
+    },
+    {
+     "id": "palmeiras",
+     "titulo": "Os olhos na palmeira: a ciência, a vitória e a recompensa",
+     "versiculos": [18, 19, 20],
+     "itens": [
+      {"id": "jeronimo-ez41-18-querubins-ciencia-palmas-vitoria", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "sobre Ez 41,18-20 (PL 25)", "texto": "«Querubins» quer dizer abundância de ciência. Por isso, no interior do templo, depois da abundância de ciência, esculpem-se também as palmas, nas quais está o sinal da vitória, pois diz o Apóstolo: «Corro em direção ao prêmio da vocação do alto de Deus, em Cristo Jesus».", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Cherubim interpretantur scientiae multitudo. Igitur intrinsecus in interioribus templi post scientiae multitudinem caelantur et palmae, in quibus signum victoriae est, dicente Apostolo: Persequor autem ad statutum bravium supernae vocationis Dei, in Christo Jesu"},
+      {"id": "pedrodeblois-ez41-19-olhar-para-a-palma", "autor": "Pedro de Blois", "sobre": "arcediago de Bath e escritor eclesiástico (c. 1130–1211), autor de cartas e tratados espirituais", "obra": "Sermões (Sermones)", "passagem": "sermão sobre os caminhos do Senhor, citando Ez 41,18-19 (PL 207)", "texto": "É isto o que se lê em Ezequiel, que os dois querubins, com uma e outra face, olhavam para a palmeira. Pois em tudo o que fazemos, seja temporal, seja espiritual, devemos dirigir os olhos da nossa intenção para aquele que nos dá a recompensa da vida.", "link": "https://mlat.uzh.ch/browser/cps_2.PetBle.Sermon50", "original": "Et hoc quod in Ezechiele legitur, quod duo cherubim utraque facie aspiciebant in palmam. In omnibus enim quae agimus, sive temporalia, sive spiritualia sint, debemus in remuneratorem vitae oculos nostrae intentionis dirigere."}
+     ]
+    },
+    {
+     "id": "altar",
+     "titulo": "O altar de madeira que é também mesa: a cruz e a eucaristia",
+     "versiculos": [22],
+     "itens": [
+      {"id": "teodoreto-ez41-22-altar-e-mesa-do-senhor", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)", "passagem": "sobre Ez 41,22 (PG 81)", "texto": "Convém notar que ele chamou de altar a mesa que recebia os pães da proposição, quando o grande Moisés a chamou somente de mesa. Assim, pela profecia, abre-se de antemão uma porta para o que é nosso.", "link": "https://web.archive.org/web/2024id_/https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf", "original": "Ἐπιστῆσαι δὲ προσήκει, ὡς τὴν τράπεζαν, τὴν τοὺς ἄρτους τῆς προθέσεως δεχομένην, θυσιαστήριον προσηγόρευσε, τοῦ μεγάλου Μωσέως τράπεζαν αὐτὴν ὀνομάσαντος μόνον. Προανοίγνυται τοίνυν τοῖς ἡμετέροις θύρα διὰ τῆς προφητείας."},
+      {"id": "ruperto-ez41-22-altar-de-madeira-cruz", "autor": "Ruperto de Deutz", "sobre": "abade beneditino (c. 1075–1129), teólogo", "obra": "Sobre a Trindade e as suas obras (De Trinitate et operibus eius)", "passagem": "sobre Ezequiel, cap. 27, sobre Ez 41,22 (PL 167)", "texto": "O altar de madeira é o mistério da cruz, o mistério ou sacramento da paixão de Cristo. «Quando chegou a sua hora de passar deste mundo para o Pai» […], «ele mediu o altar de madeira», isto é, o já mencionado sacramento da sua cruz ou paixão, tomando nas mãos a substância do pão e do vinho e dizendo, depois da bênção: «Isto é o meu corpo. Este é o meu sangue».", "link": "https://mlat.uzh.ch/browser/cps_2.RupTui.DeTrEtO", "original": "Altare quippe ligneum, mysterium crucis, mysterium vel sacramentum passionis Christi est. « Cum venisset hora ejus, ut transiret ex hoc mundo ad Patrem » [...], « mensus est altare ligneum, » id est jam dictum crucis vel passionis suae sacramentum, substantiam panis et vini accipiens in manibus suis, dicensque post benedictionem: « Hoc est corpus meum. Hic est sanguis meus. »"},
+      {"id": "dionisio-ez41-22-altar-de-madeira-humildade", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário a Ezequiel (Enarratio in Ezechielem prophetam)", "passagem": "sobre Ez 41,22 (Opera omnia, t. 9)", "texto": "O fato de serem de madeira os cantos, os lados e o comprimento do altar, que outra coisa indica senão que todo o levantar do nosso edifício espiritual deve sempre firmar-se e permanecer na humildade, para que o vento da soberba não apague o fogo da nossa devoção?", "link": "https://archive.org/details/operaomniainunum09deni", "original": "quod cornua, latera et longitudo altaris, lignea erant, quid innuit, nisi quod tota spiritualis fabricae nostrae erectio, in humilitate semper figi atque persistere debet, ne vento elationis, ignis nostrae devotionis exsuffletur?"}
+     ]
+    }
+   ]
+  }
+ }
+}
