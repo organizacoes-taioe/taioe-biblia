@@ -1,0 +1,38 @@
+{
+ "livro": "jeremias",
+ "cap": 35,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "O exemplo dos recabitas", "de": 1},
+  {"id": "2", "titulo": "A lição para Judá", "de": 12}
+ ],
+ "texto": [
+  {"s": "O exemplo dos recabitas"},
+  {"v": 1, "t": "Palavra que o Senhor dirigiu a Jeremias no tempo de Joaquim, filho de Josias, rei de Judá:"},
+  {"v": 2, "t": "Vai à casa dos recabitas e fala com eles; leva-os à casa do Senhor, a uma das salas, e dá-lhes vinho para beber."},
+  {"v": 3, "t": "Tomei, pois, Jezonias, filho de Jeremias, filho de Habsanias, os seus irmãos, todos os seus filhos e toda a casa dos recabitas,", "np": 1},
+  {"v": 4, "t": "e os levei à casa do Senhor, à sala dos filhos de Hanã, filho de Jegdalias, homem de Deus, que ficava junto da sala dos chefes, acima da sala de Maasias, filho de Selum, guarda da entrada."},
+  {"v": 5, "t": "Pus diante dos membros da casa dos recabitas jarras cheias de vinho e taças, e lhes disse: Bebei vinho.", "np": 1},
+  {"v": 6, "t": "Mas eles responderam: Não bebemos vinho, pois Jonadab, filho de Recab, nosso pai, nos deu esta ordem: Não bebereis vinho, nem vós nem os vossos filhos, para sempre;", "np": 1},
+  {"v": 7, "t": "não construireis casas, não semeareis sementes, não plantareis vinhas nem as possuireis; mas habitareis em tendas todos os dias da vossa vida, para que vivais muitos dias sobre a face da terra onde morais como estrangeiros."},
+  {"v": 8, "t": "Obedecemos, pois, à voz de Jonadab, filho de Recab, nosso pai, em tudo o que nos ordenou: não bebemos vinho em toda a nossa vida, nem nós, nem as nossas mulheres, nem os nossos filhos e filhas;"},
+  {"v": 9, "t": "não construímos casas para morar, e não temos vinha, nem campo, nem semente;"},
+  {"v": 10, "t": "habitamos em tendas; obedecemos e fizemos tudo o que nos ordenou Jonadab, nosso pai."},
+  {"v": 11, "t": "Mas, quando Nabucodonosor, rei da Babilônia, invadiu esta terra, dissemos: Vinde, entremos em Jerusalém, para fugir do exército dos caldeus e do exército dos arameus. E ficamos em Jerusalém."},
+  {"s": "A lição para Judá"},
+  {"v": 12, "t": "Então a palavra do Senhor foi dirigida a Jeremias:"},
+  {"v": 13, "t": "Assim diz o Senhor dos exércitos, o Deus de Israel: Vai dizer aos homens de Judá e aos habitantes de Jerusalém: Não aceitareis a correção, obedecendo às minhas palavras?, oráculo do Senhor."},
+  {"v": 14, "t": "As palavras de Jonadab, filho de Recab, que ordenou aos seus filhos que não bebessem vinho, foram cumpridas: eles não o beberam até hoje, pois obedeceram à ordem do seu pai. Mas eu vos falei sem cessar, e vós não me obedecestes."},
+  {"v": 15, "t": "Enviei-vos sem cessar todos os meus servos, os profetas, para vos dizer: Convertei-vos, cada um do seu mau caminho, corrigi as vossas ações, não sigais outros deuses para servi-los, e habitareis na terra que dei a vós e aos vossos pais. Mas não destes ouvidos nem me escutastes."},
+  {"v": 16, "t": "Os filhos de Jonadab, filho de Recab, cumpriram a ordem que o seu pai lhes deu, mas este povo não me obedeceu."},
+  {"v": 17, "t": "Por isso assim diz o Senhor dos exércitos, o Deus de Israel: Eis que vou fazer cair sobre Judá e sobre todos os habitantes de Jerusalém toda a desgraça que anunciei contra eles, porque lhes falei e não escutaram, chamei-os e não responderam."},
+  {"v": 18, "t": "E Jeremias disse à casa dos recabitas: Assim diz o Senhor dos exércitos, o Deus de Israel: Porque obedecestes à ordem de Jonadab, vosso pai, guardastes todos os seus mandamentos e fizestes tudo o que ele vos ordenou,", "np": 1},
+  {"v": 19, "t": "por isso assim diz o Senhor dos exércitos, o Deus de Israel: Nunca faltará a Jonadab, filho de Recab, um descendente que esteja na minha presença todos os dias."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Joaquim", "texto": "A cena é anterior aos capítulos 32 a 34: passa-se uns dez anos antes do cerco, quando bandos de caldeus e de arameus invadiam Judá (2 Rs 24,2).", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 2, "apos": "recabitas", "texto": "Os recabitas descendiam de Jonadab, filho de Recab (2 Rs 10,15); viviam em tendas e não bebiam vinho, fiéis ao antigo modo de vida do deserto.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}

@@ -1,0 +1,45 @@
+{
+ "livro": "jeremias",
+ "cap": 34,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Aviso a Sedecias", "de": 1},
+  {"id": "2", "titulo": "A libertação dos escravos revogada", "de": 8}
+ ],
+ "texto": [
+  {"s": "Aviso a Sedecias"},
+  {"v": 1, "t": "Palavra que o Senhor dirigiu a Jeremias, quando Nabucodonosor, rei da Babilônia, com todo o seu exército, todos os reinos da terra que estavam sob o seu domínio e todos os povos, combatiam contra Jerusalém e contra todas as suas cidades:"},
+  {"v": 2, "t": "Assim diz o Senhor, o Deus de Israel: Vai falar a Sedecias, rei de Judá, e dize-lhe: Assim diz o Senhor: Eis que vou entregar esta cidade nas mãos do rei da Babilônia, que lhe porá fogo;"},
+  {"v": 3, "t": "e tu não escaparás da sua mão, mas certamente serás capturado e entregue nas suas mãos; os teus olhos verão os olhos do rei da Babilônia, ele falará contigo face a face, e irás para a Babilônia."},
+  {"v": 4, "t": "Contudo, ouve a palavra do Senhor, Sedecias, rei de Judá. Assim diz o Senhor a teu respeito: Não morrerás pela espada;"},
+  {"v": 5, "t": "morrerás em paz; e, como se queimaram perfumes pelos teus pais, os reis antigos que existiram antes de ti, assim os queimarão por ti e te lamentarão, dizendo: Ai, senhor! Pois fui eu que disse esta palavra, oráculo do Senhor."},
+  {"v": 6, "t": "O profeta Jeremias disse todas estas palavras a Sedecias, rei de Judá, em Jerusalém,"},
+  {"v": 7, "t": "enquanto o exército do rei da Babilônia combatia contra Jerusalém e contra todas as cidades de Judá que ainda restavam, contra Laquis e contra Azeca; pois, das cidades de Judá, só estas cidades fortificadas tinham restado."},
+  {"s": "A libertação dos escravos revogada"},
+  {"v": 8, "t": "Palavra que o Senhor dirigiu a Jeremias, depois que o rei Sedecias fez uma aliança com todo o povo de Jerusalém, para proclamar a libertação:"},
+  {"v": 9, "t": "que cada um deixasse ir livres o seu escravo e a sua escrava, hebreu ou hebreia, de modo que ninguém mais mantivesse na escravidão um judeu, seu irmão."},
+  {"v": 10, "t": "Todos os chefes e todo o povo que tinham entrado na aliança obedeceram, deixando ir livres cada um o seu escravo e a sua escrava, para não mais mantê-los na escravidão; obedeceram e os deixaram ir.", "np": 1},
+  {"v": 11, "t": "Mas depois mudaram de ideia, fizeram voltar os escravos e as escravas que tinham deixado ir livres e os sujeitaram de novo como escravos e escravas."},
+  {"v": 12, "t": "Então a palavra do Senhor foi dirigida a Jeremias da parte do Senhor:"},
+  {"v": 13, "t": "Assim diz o Senhor, o Deus de Israel: Eu fiz uma aliança com os vossos pais, no dia em que os tirei da terra do Egito, da casa da escravidão, dizendo:"},
+  {"v": 14, "t": "Ao fim de sete anos, cada um de vós libertará o seu irmão hebreu que se tiver vendido a ti; ele te servirá seis anos, e depois o deixarás ir livre. Mas os vossos pais não me escutaram nem deram ouvidos."},
+  {"v": 15, "t": "Vós, hoje, vos tínheis convertido e feito o que é reto aos meus olhos, proclamando cada um a libertação do seu próximo; e fizestes uma aliança diante de mim, na casa sobre a qual é invocado o meu nome."},
+  {"v": 16, "t": "Mas voltastes atrás e profanastes o meu nome: cada um fez voltar o seu escravo e a sua escrava, que tínheis deixado ir livres, para onde quisessem, e os sujeitastes para que voltassem a ser vossos escravos e escravas."},
+  {"v": 17, "t": "Por isso assim diz o Senhor: Vós não me escutastes, proclamando cada um a libertação do seu irmão e do seu próximo; pois bem, eu proclamo para vós a libertação, oráculo do Senhor: para a espada, para a peste e para a fome; e farei de vós um motivo de horror para todos os reinos da terra.", "np": 1},
+  {"v": 18, "t": "Os homens que transgrediram a minha aliança e não cumpriram as palavras da aliança que fizeram diante de mim, eu os tornarei como o bezerro que cortaram em dois e entre cujas metades passaram:"},
+  {"v": 19, "t": "os chefes de Judá e os chefes de Jerusalém, os eunucos, os sacerdotes e todo o povo da terra, que passaram entre as metades do bezerro;"},
+  {"v": 20, "t": "eu os entregarei nas mãos dos seus inimigos e nas mãos dos que procuram tirar-lhes a vida, e os seus cadáveres servirão de alimento às aves do céu e aos animais da terra."},
+  {"v": 21, "t": "E Sedecias, rei de Judá, e os seus chefes, eu os entregarei nas mãos dos seus inimigos, nas mãos dos que procuram tirar-lhes a vida e nas mãos do exército do rei da Babilônia, que se retirou de vós."},
+  {"v": 22, "t": "Eis que vou dar ordens, oráculo do Senhor, e os farei voltar a esta cidade; eles a atacarão, a tomarão e lhe porão fogo; e farei das cidades de Judá uma desolação, sem habitantes."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Jerusalém", "texto": "Durante o cerco de Jerusalém, entre 588 e 587 antes de Cristo.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 5, "apos": "perfumes", "texto": "Queimavam-se perfumes nos funerais dos reis (2 Cr 16,14).", "origem": "projeto antigo, revista"},
+  {"id": "n03", "v": 7, "apos": "Azeca", "texto": "Laquis e Azeca eram fortalezas a sudoeste de Jerusalém.", "origem": "projeto antigo, revista"},
+  {"id": "n04", "v": 8, "apos": "libertação", "texto": "A Lei mandava libertar o escravo hebreu depois de seis anos de serviço (Ex 21,2; Dt 15,12).", "origem": "projeto antigo, revista"},
+  {"id": "n05", "v": 18, "apos": "passaram", "texto": "No antigo rito de aliança, quem se comprometia passava entre as metades de um animal e aceitava para si a mesma sorte, se quebrasse o compromisso.", "origem": "projeto antigo, revista"},
+  {"id": "n06", "v": 21, "apos": "vós", "texto": "O exército da Babilônia tinha levantado o cerco por algum tempo, com a aproximação dos egípcios (37,5).", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}
