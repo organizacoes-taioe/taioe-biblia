@@ -2,6 +2,8 @@
 //
 //   node ferramentas/gerar.mjs            grava as páginas
 //   node ferramentas/gerar.mjs --conferir só confere (o CI usa: falha se public/ estiver velho)
+//   node ferramentas/gerar.mjs --app <pasta>  o site inteiro noutra pasta, para o app Bíblia do Gere
+//     (29/12/2026): com tudo o que está preparado, e a marca `pend` no que ele ainda não aprovou
 //
 // Páginas: /biblia/ (início), /biblia/<livro>/ (capítulos), /biblia/<livro>/<cap>/ (texto e
 // notas), /biblia/<livro>/<cap>/comentarios/[<trecho>/] (temas), .../<tema>/ (comentários) e
@@ -17,6 +19,7 @@ const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CONTEUDO = path.join(RAIZ, 'conteudo');
 const SAIDA = path.join(RAIZ, 'public', 'biblia');
 const CONFERIR = process.argv.includes('--conferir');
+const APP = process.argv.includes('--app') ? path.resolve(process.argv[process.argv.indexOf('--app') + 1]) : null;
 const BASE = '/biblia/';
 
 // ---------------------------------------------------------------- utilidades
@@ -152,6 +155,7 @@ function lerCapitulos() {
 //   resumo: só um nome bem descritivo (pedido do Gere).
 const TEXTO_ANTES = new Set(['numeros']);
 function publicavel(c) {
+  if (APP) return comPendencias(c);
   if (c.revisao && c.revisao.escolhas && c.revisao.escolhas.length && !TEXTO_ANTES.has(c.livro)) return null;
   const comentarios = {};
   for (const [tid, com] of Object.entries(c.comentarios || {})) {
@@ -166,6 +170,22 @@ function publicavel(c) {
   }
   return { ...c, notas: c.notas.filter((n) => c.estado === 'revisado' || n.revista), comentarios };
 }
+
+// No app, nada fica de fora: o que o site esconderia leva a marca `pend`.
+function comPendencias(c) {
+  const comentarios = {};
+  for (const [tid, com] of Object.entries(c.comentarios || {})) {
+    comentarios[tid] = { ...com, temas: (com.temas || []).filter((x) => x.itens.length).map((x) => ({
+      ...x, pend: !(x.revisto || []).includes('titulo'),
+      itens: x.itens.map((it) => ({ ...it, pend: !it.revisto || !!it.aviso_corte })),
+    })) };
+  }
+  const escolhas = (c.revisao && c.revisao.escolhas) || [];
+  return { ...c, comentarios, escolhasPend: escolhas,
+    notas: c.notas.map((n) => ({ ...n, pend: !(c.estado === 'revisado' || n.revista) })) };
+}
+const PEND = '<span class="pend" role="img" aria-label="à espera da sua aprovação"></span>';
+const pend = (x) => (APP && x.pend ? PEND : '');
 
 // Letras das notas: a, b, …, z, aa, ab…
 const letra = (i) => (i < 26 ? String.fromCharCode(97 + i) : letra(Math.floor(i / 26) - 1) + letra(i % 26));
@@ -244,10 +264,11 @@ function paginaCapitulo(c, vizinhos) {
 ${voltar(`${BASE}${c.livro}/`, livro.nome)}
 <header class="cab-cap">
   <h1>${esc(r.curto)}${r.grego ? ` <span class="num-grega" title="Na numeração grega e latina">(${esc(r.grego)})</span>` : ''}</h1>
-  ${umSo ? botao(c.trechos[0]) : ''}
+  ${umSo ? botao(c.trechos[0]) : ''}${c.escolhasPend && c.escolhasPend.length ? `
+  <p class="escolhas-pend">${PEND} ${c.escolhasPend.length === 1 ? '1 escolha de tradução espera' : `${c.escolhasPend.length} escolhas de tradução esperam`} a sua resposta: ${esc(c.escolhasPend.map((e) => e.ref).filter(Boolean).join('; '))}</p>` : ''}
 </header>
 <div class="texto">${montarTexto(c, notasPorV, botao)}</div>
-${notas.length ? `<section class="notas" aria-labelledby="titulo-notas"><h2 id="titulo-notas">Notas</h2><ol>${notas.map((n) => `<li id="nota-${n.letra}"><a class="nota-letra" href="#ref-${n.letra}" aria-label="Voltar ao texto">${n.letra}</a> <span class="nota-v">v. ${esc(n.v)}</span> <span class="nota-texto">${inline(n.texto)}</span></li>`).join('')}</ol></section>` : ''}
+${notas.length ? `<section class="notas" aria-labelledby="titulo-notas"><h2 id="titulo-notas">Notas</h2><ol>${notas.map((n) => `<li id="nota-${n.letra}"><a class="nota-letra" href="#ref-${n.letra}" aria-label="Voltar ao texto">${n.letra}</a> <span class="nota-v">v. ${esc(n.v)}</span> <span class="nota-texto">${inline(n.texto)}</span>${pend(n)}</li>`).join('')}</ol></section>` : ''}
 ${passos(vizinhos, (x) => rotuloCap(x.livro, x.cap).curto, (x) => `${BASE}${x.livro}/${x.cap}/`, 'Navegação entre capítulos')}
 ${r.grego ? `<p class="pequeno apagado">A Bíblia Taioé numera os salmos pelo hebraico; entre parênteses vai o número da Bíblia grega e da latina, que é o que os Padres da Igreja e a liturgia antiga usam.</p>` : ''}
 </article>
@@ -299,7 +320,7 @@ ${voltar(urlCap, r.curto)}
   <p class="apagado pequeno">${com.temas.length} temas · ${total} comentários. Escolha um tema.</p>
 </header>
 <nav class="temas" aria-label="Temas dos comentários">
-${com.temas.map((x) => `<a class="tema" href="${urlT}${x.id}/"><span class="tema-titulo">${esc(x.titulo)}</span>${x.versiculos && x.versiculos.length ? `<span class="tema-ref">${esc(refVers(c.livro, c.cap, x.versiculos))}</span>` : ''}<span class="tema-n">${x.itens.length === 1 ? '1 comentário' : x.itens.length + ' comentários'}</span></a>`).join('\n')}
+${com.temas.map((x) => `<a class="tema" href="${urlT}${x.id}/"><span class="tema-titulo">${esc(x.titulo)}${pend(x)}</span>${x.versiculos && x.versiculos.length ? `<span class="tema-ref">${esc(refVers(c.livro, c.cap, x.versiculos))}</span>` : ''}<span class="tema-n">${x.itens.length === 1 ? '1 comentário' : x.itens.length + ' comentários'}</span></a>`).join('\n')}
 </nav>
 <p class="pequeno apagado aviso-trad">As traduções dos comentários são da Bíblia Taioé, feitas dos originais; cada comentário traz a referência e o link para o texto na língua em que foi escrito.</p>
 </article>`;
@@ -316,12 +337,12 @@ ${com.temas.map((x) => `<a class="tema" href="${urlT}${x.id}/"><span class="tema
 <p class="voltar"><a href="${urlT}">← Todos os temas</a><span class="sep">·</span><a href="${urlCap}">${esc(r.curto)}</a></p>
 <header class="cab-coment">
   <p class="sobretitulo">Comentários · ${esc(nomeTrecho)}</p>
-  <h1>${esc(x.titulo)}</h1>
+  <h1>${esc(x.titulo)}${pend(x)}</h1>
 </header>
 ${versosDoTema(c, x.versiculos)}
 <div class="comentarios">
 ${x.itens.map((it) => `<details class="comentario">
-  <summary><span class="abrir" aria-hidden="true"></span><span class="autor">${esc(it.autor)}</span></summary>
+  <summary><span class="abrir" aria-hidden="true"></span><span class="autor">${esc(it.autor)}</span>${pend(it)}</summary>
   <div class="comentario-texto">${paragrafos(it.texto)}</div>
   <p class="autoria"><span class="autor">${esc(it.autor)}</span>${it.sobre ? `<span class="sobre-autor">, ${esc(it.sobre)}</span>` : ''}<br><span class="obra"><em>${esc(it.obra)}</em>${it.passagem ? `, ${esc(it.passagem)}` : ''}</span>${it.link ? ` · <a href="${esc(it.link)}" rel="noopener">texto original</a>` : ''}</p>
 </details>`).join('\n')}
@@ -429,6 +450,15 @@ function htmlsExistentes(dir, rel = '') {
     else if (e.name === 'index.html') out.push(r);
   }
   return out;
+}
+if (APP) {
+  for (const f of FIXOS) if (f !== '404.html') fs.cpSync(path.join(SAIDA, f), path.join(APP, f), { recursive: true });
+  for (const [rel, html] of geradas) {
+    fs.mkdirSync(path.dirname(path.join(APP, rel)), { recursive: true });
+    fs.writeFileSync(path.join(APP, rel), html);
+  }
+  console.log(`${geradas.size} páginas para o app, em ${APP}`);
+  process.exit(0);
 }
 const existentes = htmlsExistentes(SAIDA);
 let diferencas = 0;
