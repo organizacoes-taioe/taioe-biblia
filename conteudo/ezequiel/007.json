@@ -1,0 +1,127 @@
+{
+ "livro": "ezequiel",
+ "cap": 7,
+ "estado": "em revisão",
+ "atualizado": "2026-12-29",
+ "trechos": [
+  {"id": "1", "titulo": "O fim chegou", "de": 1},
+  {"id": "2", "titulo": "O dia da ira", "de": 10},
+  {"id": "3", "titulo": "O desespero do povo", "de": 17}
+ ],
+ "texto": [
+  {"s": "O fim chegou"},
+  {"v": 1, "t": "A palavra do Senhor me foi dirigida:"},
+  {"v": 2, "t": "E tu, filho do homem, assim diz o Senhor Deus à terra de Israel: O fim! Chegou o fim sobre os quatro cantos da terra!"},
+  {"v": 3, "t": "Agora o fim está sobre ti: lançarei contra ti a minha ira, eu te julgarei segundo os teus caminhos e farei cair sobre ti todas as tuas abominações."},
+  {"v": 4, "t": "O meu olho não terá piedade de ti, e não terei compaixão; mas farei cair sobre ti os teus caminhos, e as tuas abominações estarão no meio de ti; e sabereis que eu sou o Senhor.", "np": 1},
+  {"v": 5, "t": "Assim diz o Senhor Deus: Uma desgraça, uma desgraça sem igual, eis que vem.", "np": 1},
+  {"v": 6, "t": "Chegou o fim, chegou o fim; ele despertou contra ti; eis que chegou."},
+  {"v": 7, "t": "Chegou para ti a ruína, habitante da terra; chegou o tempo, está perto o dia do tumulto, e não dos gritos de alegria nos montes."},
+  {"v": 8, "t": "Agora, bem depressa, derramarei sobre ti a minha ira e esgotarei em ti o meu furor; eu te julgarei segundo os teus caminhos e farei cair sobre ti todas as tuas abominações;"},
+  {"v": 9, "t": "o meu olho não terá piedade, e não terei compaixão; farei cair sobre ti os teus caminhos, e as tuas abominações estarão no meio de ti; e sabereis que sou eu, o Senhor, quem fere."},
+  {"s": "O dia da ira"},
+  {"v": 10, "t": "Eis o dia, eis que chega! Saiu a ruína, floresceu a vara, brotou o orgulho;"},
+  {"v": 11, "t": "a violência se levantou como vara da impiedade; nada restará deles, nem da sua multidão, nem do seu tumulto, e não haverá descanso para eles."},
+  {"v": 12, "t": "Chegou o tempo, aproximou-se o dia: quem compra não se alegre, e quem vende não se lamente, pois a ira está sobre toda a sua multidão.", "np": 1},
+  {"v": 13, "t": "Pois quem vende não recuperará o que vendeu, ainda que continue vivo. Porque a visão contra toda a sua multidão não será revogada, e ninguém, por causa da sua iniquidade, conservará a vida."},
+  {"v": 14, "t": "Tocaram a trombeta, prepararam tudo, mas ninguém vai à batalha, pois a minha ira está sobre toda a sua multidão."},
+  {"v": 15, "t": "Fora, a espada; dentro, a peste e a fome. Quem estiver no campo morrerá pela espada, e quem estiver na cidade será devorado pela fome e pela peste.", "np": 1},
+  {"v": 16, "t": "Os que dentre eles escaparem se salvarão e estarão nos montes, como as pombas dos vales, todos gemendo, cada um pela sua iniquidade."},
+  {"s": "O desespero do povo"},
+  {"v": 17, "t": "Todas as mãos desfalecerão, e todos os joelhos se desfarão em água."},
+  {"v": 18, "t": "Vestirão pano de saco, e o terror os cobrirá; haverá vergonha em todos os rostos e calvície em todas as cabeças."},
+  {"v": 19, "t": "Jogarão a sua prata nas ruas, e o seu ouro se tornará imundície; a sua prata e o seu ouro não poderão salvá-los no dia do furor do Senhor; não saciarão a sua fome nem encherão o seu ventre, pois foi essa a pedra de tropeço que os levou à iniquidade,"},
+  {"v": 20, "t": "e com o esplendor dos seus enfeites alimentaram o seu orgulho e fizeram deles as imagens das suas abominações e dos seus ídolos; por isso farei que isso se torne para eles imundície."},
+  {"v": 21, "t": "Eu o entregarei como saque nas mãos dos estrangeiros e como presa aos ímpios da terra, que o profanarão."},
+  {"v": 22, "t": "Desviarei deles o meu rosto, e profanarão o meu tesouro escondido; entrarão nele os salteadores e o profanarão."},
+  {"v": 23, "t": "Faze a corrente, pois a terra está cheia de crimes de sangue, e a cidade, cheia de violência.", "np": 1},
+  {"v": 24, "t": "Trarei as piores das nações, e elas possuirão as suas casas; porei fim ao orgulho dos poderosos, e os seus santuários serão profanados."},
+  {"v": 25, "t": "Chegará a angústia; procurarão a paz, e não haverá."},
+  {"v": 26, "t": "Virá desgraça sobre desgraça, e notícia sobre notícia; pedirão uma visão ao profeta, mas a lei faltará ao sacerdote, e o conselho, aos anciãos.", "np": 1},
+  {"v": 27, "t": "O rei ficará de luto, o príncipe se vestirá de desolação, e as mãos do povo da terra tremerão. Eu os tratarei segundo o seu procedimento e os julgarei segundo os seus próprios julgamentos; e saberão que eu sou o Senhor."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 13, "apos": "vendeu", "texto": "Pela lei do jubileu, a terra vendida voltava, depois de alguns anos, à família que a tinha vendido.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 22, "apos": "escondido", "texto": "O templo de Jerusalém.", "origem": "projeto antigo, revista"},
+  {"id": "n03", "v": 23, "apos": "corrente", "texto": "Os vencidos eram levados acorrentados para o exílio.", "origem": "nova: o que é a corrente"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "fim",
+     "titulo": "«Chegou o fim»: a morte de cada um e o juízo que não se espera",
+     "versiculos": [2, 3, 5, 6, 7],
+     "itens": [
+      {"id": "ruperto-ez7-fim-proprio-de-cada-um", "autor": "Ruperto de Deutz", "sobre": "abade beneditino (c. 1075–1129), teólogo", "obra": "Sobre a Trindade e as suas obras (De Trinitate et operibus eius)", "passagem": "sobre Ezequiel, sobre Ez 7 (PL 167)", "texto": "E não diga o servo mau no seu coração: «Isso ficará para muito tarde», ou: «O meu Senhor demora a vir». […] Pois, de fato, ainda que não creia que esse juízo esteja tão perto que se possa apontar com o dedo, dizendo: «Eis o fim, eis a aflição, eis o dia da matança, eis que chega o fim, agora chega o fim», […] ao menos não pode fingir que não sabe disto: que em breve há de morrer a sua morte própria e particular, e que já nela há de ser julgado quanto à alma.", "link": "https://mlat.uzh.ch/browser/cps_2.RupTui.DeTrEtO", "original": "Et non dicat malus servus in corde suo, in tempora longa fiet istud, vel « moram facit Dominus meus venire. » [...] Nam revera, et si illud non crediderit, quod illud judicium tam prope sit ut digito possit ostendi dicendo, « ecce finis, ecce afflictio, ecce dies occisionis, ecce venit finis, nunc venit finis, » [...] at saltem illud dissimulare non potest, quoniam propria vel singulari morte cito moriturus, et in illa jam secundum animam judicandus sit."},
+      {"id": "teodoreto-ez7-5-deus-ameaca-para-nao-castigar", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)", "passagem": "sobre Ez 7,5-7 (PG 81)", "texto": "É indizível o amor de Deus pelos homens: ele ameaça com os castigos para não trazer os castigos. Mas, quando não tememos as ameaças, nós os recebemos na própria carne. Foi o que também aconteceu a estes, que ouviram que o fim chegava e não temeram o fim.", "link": "https://web.archive.org/web/2024id_/https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf", "original": "Ἄῤῥητος ἡ τοῦ Θεοῦ φιλανθρωπία ἀπειλεῖ τὰς τιμωρίας, ἵνα μὴ ἐπαγάγῃ τὰς τιμωρίας· ὅταν δὲ μὴ φοβηθῶμεν τὰς ἀπειλὰς, τῇ πείρᾳ δεχόμεθα ταύτας· ὅπερ καὶ οὗτοι πεπόνθασιν, ἀκούσαντες μὲν, ὅτι ἥκει τὸ πέρας, οὐ φοβηθέντες δὲ τὸ πέρας·"},
+      {"id": "afonso-apparecchio-ez7-6-nao-dizer-deus-nao-condena", "autor": "Santo Afonso Maria de Ligório", "sobre": "bispo de Sant'Agata dei Goti (1696–1787), fundador dos Redentoristas, Doutor da Igreja", "obra": "Preparação para a morte (Apparecchio alla morte)", "passagem": "consideração XXIV, ponto III, sobre Ez 7,6 (IntraText, texto italiano)", "texto": "Não digas, irmão meu, adverte-te Santo Agostinho: «Ora, será que Deus vai mesmo querer me mandar para o inferno?» Não o digas, diz o santo, porque também os hebreus não se convenciam de que seriam exterminados; tantos condenados não acreditavam que seriam mandados para o inferno; mas depois veio o fim do castigo: «Chega o fim, o fim chega: agora lançarei contra ti o meu furor e julgarei».", "link": "https://www.intratext.com/IXT/ITASA0000/_P49.HTM", "original": "Non dire, fratello mio, ti avverte S. Agostino: Eh che Dio vorrà proprio mandarmi all'inferno? «Nunquid Deus vere damnaturus est?» Nol dire, dice il santo, perché anche gli ebrei non sel persuadevano d'esser esterminati; tanti dannati non sel credevano d'esser mandati all'inferno; ma poi è venuta la fine del castigo: «Finis venit, venit finis: nunc immittam furorem meum in te, et iudicabo» (Ez. 7. 6)."}
+     ]
+    },
+    {
+     "id": "nao-terei-compaixao",
+     "titulo": "«O meu olho não terá piedade»: o mal que o pecador faz a si e o médico",
+     "versiculos": [3, 4, 8, 9],
+     "itens": [
+      {"id": "origenes-ez7-3-pecador-faz-mal-a-si-mesmo", "autor": "Orígenes", "sobre": "mestre de Alexandria (c. 185–c. 254), escritor eclesiástico, não canonizado; texto da tradução latina de Rufino", "obra": "Trechos escolhidos sobre Ezequiel (Selecta in Ezechielem)", "passagem": "sobre Ez 7,3 (PG 13)", "texto": "Pois os que pecam, se sofrem injustiça, não a sofreram de nenhum outro senão de si mesmos. […] Deus, portanto, fazendo justiça aos que pela própria maldade fizeram mal a si mesmos, castiga-os naquilo em que fizeram o mal.", "link": "https://web.archive.org/web/2024id_/https://khazarzar.skeptik.net/pgm/PG_Migne/Origenes_PG%2011-17/Selecta%20in%20Ezechielem.pdf", "original": "Ἀδικούμενοι γὰρ οἱ ἁμαρτάνοντες οὐκ ὑπὸ ἄλλου τινὸς ἢ ὑπὸ ἑαυτῶν ἠδικήθησαν. [...] Ἐκδικῶν τοίνυν τοὺς ὑφ' ἑαυτῶν διὰ τὴν κακίαν ἠδικημένους ὁ Θεὸς, κολάζει αὐτοὺς καθὸ ἠδικήκασι."},
+      {"id": "origenes-ez7-4-nao-pouparei-como-bom-medico", "autor": "Orígenes", "sobre": "mestre de Alexandria (c. 185–c. 254), escritor eclesiástico, não canonizado; texto da tradução latina de Rufino", "obra": "Trechos escolhidos sobre Ezequiel (Selecta in Ezechielem)", "passagem": "sobre Ez 7,4 (PG 13)", "texto": "E é como o bom médico que diz: «O meu olho não te poupará, e não terei compaixão.» […] Pois o médico que poupa os que precisam de um corte e de um cautério maiores, e se compadece deles quando precisam de tormentos e dores maiores, aplica um tratamento insuficiente.", "link": "https://web.archive.org/web/2024id_/https://khazarzar.skeptik.net/pgm/PG_Migne/Origenes_PG%2011-17/Selecta%20in%20Ezechielem.pdf", "original": "Καὶ ὡς ὁ καλός γε ἰατρός, φησὶ τό· Οὐ φείσεται ὁ ὀφθαλμός μου ἐπὶ σὲ, οὐδ' οὐ μὴ ἐλεήσω. [...] Ὡς γὰρ ὁ φειδόμενος τῶν μείζονος τομῆς καὶ καυτηρίου δεομένων ἰατρὸς καὶ ἐλεῶν αὐτοὺς δεομένους μειζόνων βασάνων καὶ πόνων, ἐλλιπεστέραν προσάγει θεραπείαν·"}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "vara-e-compra",
+     "titulo": "A vara que floresce e a alegria vã de quem compra",
+     "versiculos": [10, 12],
+     "itens": [
+      {"id": "origenes-ez7-10-vara-que-floresce", "autor": "Orígenes", "sobre": "mestre de Alexandria (c. 185–c. 254), escritor eclesiástico, não canonizado; texto da tradução latina de Rufino", "obra": "Trechos escolhidos sobre Ezequiel (Selecta in Ezechielem)", "passagem": "sobre Ez 7,10 (PG 13)", "texto": "Cada um de nós, pois, quando se sente ferido por uma vara divina, procure, suportando e acolhendo de bom grado o que lhe acontece, produzir uma flor na vara.", "link": "https://web.archive.org/web/2024id_/https://khazarzar.skeptik.net/pgm/PG_Migne/Origenes_PG%2011-17/Selecta%20in%20Ezechielem.pdf", "original": "Ἕκαστος οὖν ἡμῶν ὅτε αἰσθάνεται ὑπὸ ῥάβδου θείας πληττόμενος, πειράσθω, διὰ τοῦ ὑπομένειν καὶ εὐαρεστεῖσθαι τοῖς ἀπαντῶσιν, ἄνθος ποιεῖσθαι πρὸς τὴν ῥάβδον."},
+      {"id": "jeronimo-ez7-12-quem-compra-figura-do-mundo-passa", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "livro II, sobre Ez 7,12 (PL 25)", "texto": "«Quem compra não se alegre, e quem vende não se lamente.» É natural alegrar-se ao comprar uma propriedade e lamentar-se ao vendê-la. Mas, como a servidão e o cativeiro estão às portas, tanto a alegria como a tristeza são vãs em ambos os casos. Por isso diz também o Apóstolo: «O tempo é breve. Doravante, os que têm mulher sejam como se não a tivessem; os que choram, como se não chorassem; os que se alegram, como se não se alegrassem; os que compram, como se não possuíssem; e os que usam deste mundo, como se não usassem.»", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Qui emit, non laetetur, et qui vendit, non lugeat. Naturale est in possessionum emptione laetari: in venditione lugere. Cum autem instet servitus atque captivitas, et gaudium et tristitia in utroque sunt vana. [...] Unde et Apostolus: Tempus abbreviatum est. de caetero, qui habent uxores, sic sint quasi non habeant, et qui flent, quasi non fleant, et qui gaudent, quasi non gaudeant, et qui emunt, quasi non possideant, et qui utuntur mundo isto, quasi non utantur."}
+     ]
+    }
+   ]
+  },
+  "3": {
+   "temas": [
+    {
+     "id": "maos-e-rosto",
+     "titulo": "Mãos desfalecidas e vergonha no rosto: o caminho da penitência",
+     "versiculos": [17, 18],
+     "itens": [
+      {"id": "jeronimo-ez7-17-maos-das-boas-obras-desfalecem", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "livro II, sobre Ez 7,17-18 (PL 25)", "texto": "Também na nossa Judeia, na qual se confessa o Senhor, quando se multiplicarem as iniquidades e esfriar a caridade de muitos, todas as mãos das boas obras desfalecerão […] Por isso, os que são assim devem vestir os cilícios da penitência e temer o juízo que há de vir. Quem o fizer merecerá ouvir Isaías dizer: «Fortalecei-vos, mãos desfalecidas, e firmai-vos, joelhos vacilantes.»", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Caeterum et in nostra Judaea in qua est Domini confessio, quando multiplicatae fuerint iniquitates, et refriguerit multorum charitas, omnes manus bonorum operum dissolventur [...] Unde qui tales sunt, debent se accingere ciliciis poenitentiae, et venturum judicium formidare. Quod qui fecerit, merebitur Isaiam audire dicentem: Confortamini, manus dissolutae: et genua debilia roboramini."},
+      {"id": "jeronimo-ez7-18-vergonha-do-rosto-esperanca", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "livro II, sobre Ez 7,18 (PL 25)", "texto": "«Vergonha em todos os rostos e calvície em todas as cabeças.» O rubor do rosto é sinal de pudor, e a consciência dos pecados brilha na face; há esperança de salvação quando à culpa se segue a vergonha. Por isso se disse àquela que, de coração duro, se gloriava dos seus pecados: «Tens o rosto de uma prostituta, não sabes corar.»", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "In omni facie confusio, et in universis capitibus calvitium. Rubor vultus, pudoris indicium est, et conscientia peccatorum lucet in facie: spesque salutis est, quando delictum sequitur verecundia. Unde ad eam quae corde duro in suis peccatis gloriabatur, dictum est: Facies meretricis facta est tibi, nescis erubescere."}
+     ]
+    },
+    {
+     "id": "ouro",
+     "titulo": "A prata e o ouro não poderão salvá-los no dia do furor",
+     "versiculos": [19, 20],
+     "itens": [
+      {"id": "agostinho-sermao50-ez7-19-ouro-nao-livra", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Sermões sobre as Escrituras (Sermones de Scripturis)", "passagem": "sermão 50, 9, 13, sobre Ag 2,8 (Patrologia Latina)", "texto": "Mas, já que agora a questão é sobre o ouro e a prata, por que não ouvem o profeta que diz: «A sua prata e o seu ouro não poderão salvá-los no dia da ira do Senhor»? Se alguém com sede ouvir ao menos isto e o derramar no íntimo da alma, não se afastará de todos os afagos da falsa felicidade e, despojado do homem velho para se revestir de imortalidade, não correrá para o abraço de Deus?", "link": "https://mlat.uzh.ch/browser/cps_2.AugHip.SeDeSc", "original": "Sed quia de auro et argento nunc quaestio est, cur non audiunt prophetam dicentem, Sed et argentum eorum et aurum eorum non poterit liberare eos in die irae Domini? Hoc solum si quisquam sitiens audiat, et animae suae medullis infundat, nonne se totum a blandimentis falsae felicitatis alienans, in amplexum Dei, vetere homine exutus ut se immortalitate cooperiat, advocabit?"},
+      {"id": "pedro-damiao-ez7-19-esterco-da-avareza", "autor": "São Pedro Damião", "sobre": "cardeal bispo de Óstia (1007–1072), Doutor da Igreja", "obra": "Contra a avareza e a cobiça de presentes (Contra philargyriam et cupiditatem munerum)", "passagem": "cap. 2 (Patrologia Latina)", "texto": "Nenhuma podridão de ferida cheira de modo mais insuportável às narinas de Deus que o esterco da avareza. E o cobiçoso, enquanto ajunta ganhos de um dinheiro imundo, transforma a sala em latrina e vai amontoando como que um monte de esterco. Por isso se diz por Ezequiel: «A sua prata será lançada fora, e o seu ouro se tornará monturo; a sua prata e o seu ouro não poderão salvá-los no dia do furor do Senhor.»", "link": "https://mlat.uzh.ch/browser/cps_2.PetDam.CoPhEtC", "original": "Nulla sane putredo vulneris in Dei naribus intolerabilius fetet, quam stercus avaritiae. Et cupidus quisque dum sordentis pecuniae quaestus accumulat, vertens exedram in latrinam, quasi molem stercoris coacervat. [...] Hinc est quod per Ezechielem dicitur: « Argentum eorum foras projicietur, et aurum eorum in sterquilinium erit; argentum eorum et aurum non valebit liberare eos in die furoris Domini:"},
+      {"id": "teodoreto-ez7-20-ouro-materia-de-soberba-e-idolatria", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)", "passagem": "sobre Ez 7,20 (PG 81)", "texto": "Fizeram do ouro, da prata e das pedras preciosas matéria de ostentação e, ao mesmo tempo, de impiedade: deles preparavam para si enfeites luxuosos e gastavam a maior parte na fabricação de ídolos.", "link": "https://web.archive.org/web/2024id_/https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf", "original": "Τὸν γὰρ χρυσὸν, καὶ τὸν ἄργυρον, καὶ τοὺς τιμίους λίθους, ὕλην ἔσχον ἀλαζονείας ὁμοῦ καὶ ἀσεβείας, πολυτελῆ μὲν κόσμον ἑαυτοῖς ἐκεῖθεν κατασκευάζοντες, εἰς εἰδώλων δὲ ἐργασίαν τὰ πλεῖστα δαπανῶντες."}
+     ]
+    },
+    {
+     "id": "paz",
+     "titulo": "«Procurarão a paz, e não haverá»: a paz perdida pelo pecado",
+     "versiculos": [25],
+     "itens": [
+      {"id": "jeronimo-ez7-25-procurar-a-paz-expulsa", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "livro II, sobre Ez 7,25 (PL 25)", "texto": "Procurará a paz e não a achará aquele que ouviu dos apóstolos: «Paz a esta casa», e não a guardou, nem a fez repousar na sua alma, mas, depois de a ter afugentado com as más obras, já não pode encontrá-la.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Quaeret autem ille pacem, et non inveniet, qui audivit ab apostolis: Pax huic domui, et non servavit eam, nec fecit in sua mente requiescere, sed malis fugatam operibus non potest invenire."},
+      {"id": "afonso-apparecchio-ez7-25-paz-que-nao-se-acha", "autor": "Santo Afonso Maria de Ligório", "sobre": "bispo de Sant'Agata dei Goti (1696–1787), fundador dos Redentoristas, Doutor da Igreja", "obra": "Preparação para a morte (Apparecchio alla morte)", "passagem": "consideração VI, ponto I, sobre Ez 7,25-26 (IntraText, texto italiano)", "texto": "Agora os pecadores afastam a lembrança e o pensamento da morte, e assim procuram encontrar a paz (embora não a encontrem nunca) na vida que levam em pecado; mas quando se encontrarem nas angústias da morte, perto de entrar na eternidade: «Sobrevindo a angústia, procurarão a paz, e não haverá»; então não podem escapar do tormento da sua má consciência; procurarão a paz, mas que paz pode encontrar uma alma que se vê carregada de culpas, que como tantas víboras a mordem? Que paz, ao pensar que dentro de poucos momentos terá de comparecer diante de Jesus Cristo juiz, cuja lei e amizade desprezou até então?", "link": "https://www.intratext.com/IXT/ITASA0000/_P27.HTM", "original": "Al presente i peccatori discacciano la memoria e 'l pensiero della morte, e così cercano di trovar pace (benché non la trovino mai) nel vivere che fanno in peccato; ma quando si troveranno nell'angustie della morte, prossimi ad entrare nell'eternità: «Angustia superveniente, pacem requirent, et non erit»; allora non possono sfuggire il tormento della loro mala coscienza; cercheranno la pace, ma che pace può trovare un'anima, ritrovandosi aggravata di colpe, che come tante vipere la mordono? che pace, pensando di dover comparire tra pochi momenti avanti di Gesu-Cristo giudice, del quale sino ad allora ha disprezzata la legge e l'amicizia?"}
+     ]
+    },
+    {
+     "id": "visao-lei-conselho",
+     "titulo": "Visão, lei e conselho que faltam, e o julgamento segundo os caminhos",
+     "versiculos": [26, 27],
+     "itens": [
+      {"id": "jeronimo-ez7-26-profeta-sacerdote-anciaos-cada-um", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "livro II, sobre Ez 7,26 (PL 25)", "texto": "A cada um se pede o que lhe é próprio. Ao profeta se pede o anúncio do futuro; a interpretação da lei é ofício do sacerdote; o conselho prudente, busca-o a idade madura; […] Ora, isto não era pedido aos profetas, sacerdotes e anciãos somente naquele tempo, quando o exército babilônio vinha contra Jerusalém, mas procura-se todos os dias nas Igrejas. Se estas perderem a visão, a lei e o conselho, em vão se gabam de ter profetas, sacerdotes e anciãos.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Proprie singula quaeruntur a singulis. Vaticinium futurorum quaeritur a propheta. Legis interpretatio, sacerdotis officium est. Prudens consilium aetas matura perquirit; [...] Haec autem non solum eo tempore, quando Babylonius contra Jerusalem veniebat exercitus, a prophetis, sacerdotibus et senioribus quaerebantur; sed quotidie in Ecclesiis requiruntur. Quae si visionem, legem, consiliumque perdiderint, frustra prophetas et sacerdotes, et seniores habere se jactant."},
+      {"id": "jeronimo-ez7-27-clemencia-que-excede-a-medida", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "livro II, sobre Ez 7,27 (PL 25)", "texto": "Aos pecadores Deus retribui segundo os seus caminhos, para guardar a verdade do juízo. Com os santos, porém, ele ultrapassa a medida da clemência. Pois os sofrimentos do tempo presente não têm proporção com a glória futura que há de revelar-se em nós.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Peccatoribus reddit Deus juxta vias suas, ut teneat judicii veritatem. Caeterum in sanctis excedit modum clementiae. Neque enim condignae sunt passiones temporis hujus ad futuram gloriam quae revelabitur in nobis."}
+     ]
+    }
+   ]
+  }
+ }
+}
