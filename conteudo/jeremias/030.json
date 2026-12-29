@@ -1,0 +1,46 @@
+{
+ "livro": "jeremias",
+ "cap": 30,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "O livro da consolação", "de": 1},
+  {"id": "2", "titulo": "A ferida de Sião será curada", "de": 12},
+  {"id": "3", "titulo": "A restauração de Jacó", "de": 18}
+ ],
+ "texto": [
+  {"s": "O livro da consolação"},
+  {"v": 1, "t": "Palavra que o Senhor dirigiu a Jeremias:"},
+  {"v": 2, "t": "Assim diz o Senhor, o Deus de Israel: Escreve num livro todas as palavras que te falei;"},
+  {"v": 3, "t": "pois eis que virão dias, oráculo do Senhor, em que mudarei a sorte do meu povo Israel e de Judá, diz o Senhor, e os farei voltar à terra que dei aos seus pais, e eles a possuirão."},
+  {"v": 4, "t": "Estas são as palavras que o Senhor pronunciou a respeito de Israel e de Judá:"},
+  {"v": 5, "l": ["Assim diz o Senhor:", "Ouvimos um grito de pavor,", "de terror, e não de paz."], "np": 1},
+  {"v": 6, "l": ["Perguntai e vede se um homem pode dar à luz.", "Por que então vejo todos os homens", "com as mãos nos rins, como a mulher em trabalho de parto,", "e todos os rostos ficaram pálidos?"], "np": 1},
+  {"v": 7, "l": ["Ai! Porque grande é aquele dia,", "não há outro igual;", "é um tempo de angústia para Jacó,", "mas dele será salvo."], "np": 1},
+  {"v": 8, "t": "Naquele dia, oráculo do Senhor dos exércitos, quebrarei o jugo dele, tirando-o do teu pescoço, e romperei as tuas correntes, e estrangeiros não o farão mais servir;", "np": 1},
+  {"v": 9, "t": "mas servirão o Senhor, seu Deus, e Davi, seu rei, que eu lhes suscitarei."},
+  {"v": 10, "l": ["Tu, pois, não tenhas medo, Jacó, meu servo,", "oráculo do Senhor;", "não te assustes, Israel,", "pois eis que te salvarei de uma terra distante,", "e a tua descendência, da terra do seu cativeiro;", "Jacó voltará e terá descanso,", "viverá tranquilo, e ninguém o assustará."], "np": 1},
+  {"v": 11, "l": ["Pois eu estou contigo,", "oráculo do Senhor,", "para te salvar.", "Farei o extermínio de todas as nações", "entre as quais te dispersei;", "mas a ti não exterminarei:", "eu te castigarei com justiça,", "mas não te deixarei impune."], "np": 1},
+  {"s": "A ferida de Sião será curada"},
+  {"v": 12, "l": ["Pois assim diz o Senhor:", "A tua fratura é incurável,", "a tua ferida é grave;"]},
+  {"v": 13, "l": ["ninguém defende a tua causa;", "para a tua chaga não há remédio,", "não há cura para ti."], "np": 1},
+  {"v": 14, "l": ["Todos os teus amantes te esqueceram,", "não se importam contigo;", "pois te feri como fere um inimigo,", "com um castigo cruel,", "por causa da multidão das tuas iniquidades,", "porque os teus pecados se multiplicaram."], "np": 1},
+  {"v": 15, "l": ["Por que gritas por causa da tua ferida?", "A tua dor é incurável.", "Por causa da multidão das tuas iniquidades,", "porque os teus pecados se multiplicaram,", "eu te fiz estas coisas."], "np": 1},
+  {"v": 16, "l": ["Por isso todos os que te devoram serão devorados,", "todos os teus inimigos, sem exceção, irão para o cativeiro,", "os que te saqueiam serão saqueados,", "e entregarei ao saque todos os que te pilham."], "np": 1},
+  {"v": 17, "l": ["Pois eu farei cicatrizar a tua ferida", "e curarei as tuas chagas,", "oráculo do Senhor,", "porque te chamaram a Rejeitada:", "«É Sião, com quem ninguém se importa»."], "np": 1},
+  {"s": "A restauração de Jacó"},
+  {"v": 18, "l": ["Assim diz o Senhor:", "Eis que vou mudar a sorte das tendas de Jacó", "e ter compaixão das suas moradas;", "a cidade será reconstruída sobre as suas ruínas,", "e o palácio será restabelecido no seu lugar;"]},
+  {"v": 19, "l": ["deles sairão cânticos de ação de graças", "e a voz dos que se alegram.", "Eu os multiplicarei, e não diminuirão;", "eu os honrarei, e não serão desprezados."], "np": 1},
+  {"v": 20, "l": ["Os seus filhos serão como antigamente,", "a sua assembleia permanecerá diante de mim,", "e castigarei todos os seus opressores."], "np": 1},
+  {"v": 21, "l": ["O seu príncipe sairá dele,", "o seu chefe surgirá do meio dele;", "eu o farei aproximar-se, e ele virá até mim;", "pois quem empenharia o coração", "para se aproximar de mim?", "— oráculo do Senhor."], "np": 1},
+  {"v": 22, "l": ["Vós sereis o meu povo,", "e eu serei o vosso Deus."], "np": 1},
+  {"v": 23, "l": ["Eis que a tempestade do Senhor, a sua ira, irrompe,", "um furacão que desaba;", "ela cairá sobre a cabeça dos ímpios."], "np": 1},
+  {"v": 24, "l": ["A ira ardente do Senhor não se aplacará", "até que ele tenha executado e realizado", "os desígnios do seu coração;", "no fim dos dias o compreendereis."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Palavra", "texto": "Os capítulos 30 a 33 são chamados «livro da consolação»: depois das ameaças, reúnem as promessas de restauração.", "origem": "nova"},
+  {"id": "n02", "v": 9, "apos": "Davi", "texto": "Davi tinha morrido havia uns quatro séculos: o nome indica o rei prometido da sua descendência (23,5).", "origem": "nova"},
+  {"id": "n03", "v": 14, "apos": "amantes", "texto": "Os povos aliados em que Judá tinha posto a sua confiança.", "origem": "nova"}
+ ],
+ "comentarios": {}
+}

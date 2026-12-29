@@ -1,0 +1,55 @@
+{
+ "livro": "jeremias",
+ "cap": 27,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "O jugo da Babilônia", "de": 1}
+ ],
+ "texto": [
+  {"s": "O jugo da Babilônia"},
+  {"v": 1, "t": "No início do reinado de Sedecias, filho de Josias, rei de Judá, o Senhor dirigiu esta palavra a Jeremias:"},
+  {"v": 2, "t": "Assim me disse o Senhor: Faze para ti correias e cangas e põe-nas no pescoço,"},
+  {"v": 3, "t": "e manda-as ao rei de Edom, ao rei de Moab, ao rei dos amonitas, ao rei de Tiro e ao rei de Sidônia, por meio dos mensageiros que vieram a Jerusalém ter com Sedecias, rei de Judá;"},
+  {"v": 4, "t": "e dá-lhes esta ordem para os seus senhores: Assim diz o Senhor dos exércitos, o Deus de Israel: Assim direis aos vossos senhores:"},
+  {"v": 5, "t": "Eu fiz a terra, os homens e os animais que estão sobre a face da terra, com o meu grande poder e o meu braço estendido, e a dou a quem me parece bem."},
+  {"v": 6, "t": "Agora entreguei todas estas terras nas mãos de Nabucodonosor, rei da Babilônia, meu servo; dei-lhe até os animais do campo, para que o sirvam."},
+  {"v": 7, "t": "Todas as nações o servirão, a ele, ao seu filho e ao filho do seu filho, até que chegue também a hora da sua terra; então nações numerosas e grandes reis o submeterão à servidão."},
+  {"v": 8, "t": "Mas a nação e o reino que não servir Nabucodonosor, rei da Babilônia, e não puser o pescoço sob o jugo do rei da Babilônia, eu castigarei essa nação com a espada, a fome e a peste, oráculo do Senhor, até exterminá-la por meio dele."},
+  {"v": 9, "t": "Quanto a vós, não escuteis os vossos profetas, os vossos adivinhos, os vossos sonhos, os vossos agoureiros e os vossos feiticeiros, que vos dizem: Não servireis o rei da Babilônia;", "np": 1},
+  {"v": 10, "t": "pois eles vos profetizam mentiras, para vos levar para longe da vossa terra; eu vos expulsarei, e perecereis."},
+  {"v": 11, "t": "Mas a nação que puser o pescoço sob o jugo do rei da Babilônia e o servir, eu a deixarei na sua terra, oráculo do Senhor; ela a cultivará e nela habitará."},
+  {"v": 12, "t": "A Sedecias, rei de Judá, falei do mesmo modo: Ponde o pescoço sob o jugo do rei da Babilônia, servi-o, a ele e ao seu povo, e vivereis.", "np": 1},
+  {"v": 13, "t": "Por que haveríeis de morrer, tu e o teu povo, pela espada, pela fome e pela peste, como o Senhor anunciou contra a nação que não quiser servir o rei da Babilônia?"},
+  {"v": 14, "t": "Não escuteis as palavras dos profetas que vos dizem: Não servireis o rei da Babilônia; pois eles vos profetizam mentiras."},
+  {"v": 15, "t": "Eu não os enviei, oráculo do Senhor; eles profetizam mentiras em meu nome, para que eu vos expulse e pereçais, vós e os profetas que vos profetizam."},
+  {"v": 16, "t": "Aos sacerdotes e a todo este povo falei assim: Assim diz o Senhor: Não escuteis as palavras dos vossos profetas, que vos profetizam, dizendo: Eis que os utensílios da casa do Senhor serão logo trazidos de volta da Babilônia; pois eles vos profetizam mentiras.", "np": 1},
+  {"v": 17, "t": "Não os escuteis; servi o rei da Babilônia, e vivereis. Por que esta cidade haveria de se tornar uma ruína?"},
+  {"v": 18, "t": "Se são profetas e se a palavra do Senhor está com eles, que intercedam junto ao Senhor dos exércitos, para que os utensílios que ficaram na casa do Senhor, no palácio do rei de Judá e em Jerusalém não sejam levados para a Babilônia."},
+  {"v": 19, "t": "Pois assim diz o Senhor dos exércitos a respeito das colunas, do mar, das bases e dos outros utensílios que ficaram nesta cidade,"},
+  {"v": 20, "t": "que Nabucodonosor, rei da Babilônia, não levou quando deportou de Jerusalém para a Babilônia Jeconias, filho de Joaquim, rei de Judá, com todos os nobres de Judá e de Jerusalém;"},
+  {"v": 21, "t": "assim diz o Senhor dos exércitos, o Deus de Israel, a respeito dos utensílios que ficaram na casa do Senhor, no palácio do rei de Judá e em Jerusalém:"},
+  {"v": 22, "t": "Serão levados para a Babilônia e lá ficarão até o dia em que eu os visitar, oráculo do Senhor; então os farei trazer de volta e restituir a este lugar."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 2, "apos": "cangas", "texto": "A canga é a peça de madeira que prende pelo pescoço os animais de carga. O profeta a leva no próprio corpo para que todos vejam a mensagem.", "origem": "nova"},
+  {"id": "n02", "v": 3, "apos": "mensageiros", "texto": "Os enviados dos reinos vizinhos estavam em Jerusalém, ao que parece, para combinar uma revolta contra a Babilônia, por volta de 594 antes de Cristo.", "origem": "nova"},
+  {"id": "n03", "v": 16, "apos": "utensílios", "texto": "Nabucodonosor tinha levado uma parte dos tesouros do Templo em 597 antes de Cristo, na primeira deportação.", "origem": "nova"},
+  {"id": "n04", "v": 19, "apos": "mar", "texto": "A grande bacia de bronze do Templo.", "origem": "nova"}
+ ],
+ "comentarios": {},
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "reinado-de-sedecias",
+    "ref": "Jr 27,1",
+    "titulo": "«No início do reinado de Sedecias» ou «de Joaquim»?",
+    "contexto": "O texto hebraico tradicional diz «Joaquim», como em 26,1. Mas todo o capítulo se passa no reinado de Sedecias (vv. 3 e 12), e 28,1 diz «naquele mesmo ano, no início do reinado de Sedecias»: parece um engano de copista. Alguns manuscritos hebraicos, a versão siríaca e a Nova Vulgata leem «Sedecias»; a Vulgata, «Joaquim».",
+    "opcoes": [
+     {"id": "a", "texto": "«No início do reinado de Sedecias», como estava", "nota": "Concorda com o resto do capítulo; o leitor não tropeça.", "recomendada": true},
+     {"id": "b", "texto": "«No início do reinado de Joaquim»", "nota": "Ao pé da letra do hebraico tradicional; contradiz os vv. 3 e 12."}
+    ]
+   }
+  ]
+ }
+}

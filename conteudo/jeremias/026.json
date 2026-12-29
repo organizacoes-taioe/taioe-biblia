@@ -1,0 +1,44 @@
+{
+ "livro": "jeremias",
+ "cap": 26,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Jeremias ameaçado de morte", "de": 1},
+  {"id": "2", "titulo": "A morte do profeta Urias", "de": 20}
+ ],
+ "texto": [
+  {"s": "Jeremias ameaçado de morte"},
+  {"v": 1, "t": "No início do reinado de Joaquim, filho de Josias, rei de Judá, o Senhor dirigiu esta palavra:"},
+  {"v": 2, "t": "Assim diz o Senhor: Põe-te no átrio da casa do Senhor e fala a todas as cidades de Judá que vêm adorar na casa do Senhor todas as palavras que eu te mandar dizer-lhes; não omitas nenhuma palavra."},
+  {"v": 3, "t": "Talvez escutem e se convertam, cada um do seu mau caminho; então eu me arrependerei do mal que penso fazer-lhes por causa da maldade das suas ações."},
+  {"v": 4, "t": "Tu lhes dirás: Assim diz o Senhor: Se não me escutardes, andando na minha lei, que pus diante de vós,"},
+  {"v": 5, "t": "e escutando as palavras dos meus servos, os profetas, que vos envio sem cessar, e que vós não escutastes,"},
+  {"v": 6, "t": "farei desta casa o que fiz a Silo, e desta cidade uma maldição para todas as nações da terra."},
+  {"v": 7, "t": "Os sacerdotes, os profetas e todo o povo ouviram Jeremias dizer estas palavras na casa do Senhor.", "np": 1},
+  {"v": 8, "t": "Quando Jeremias acabou de dizer tudo o que o Senhor lhe tinha mandado dizer a todo o povo, os sacerdotes, os profetas e todo o povo o agarraram, dizendo: Vais morrer!"},
+  {"v": 9, "t": "Por que profetizaste em nome do Senhor, dizendo: Esta casa será como Silo, e esta cidade ficará arruinada e sem habitantes? E todo o povo se aglomerou em torno de Jeremias na casa do Senhor."},
+  {"v": 10, "t": "Quando os chefes de Judá ouviram estas coisas, subiram do palácio do rei à casa do Senhor e se sentaram à entrada da porta Nova do Senhor."},
+  {"v": 11, "t": "Então os sacerdotes e os profetas disseram aos chefes e a todo o povo: Este homem merece a morte, pois profetizou contra esta cidade, como ouvistes com os vossos ouvidos."},
+  {"v": 12, "t": "Jeremias falou a todos os chefes e a todo o povo: Foi o Senhor que me enviou para profetizar contra esta casa e contra esta cidade todas as palavras que ouvistes."},
+  {"v": 13, "t": "Agora, pois, endireitai os vossos caminhos e as vossas ações e escutai a voz do Senhor, vosso Deus, e o Senhor se arrependerá do mal que anunciou contra vós."},
+  {"v": 14, "t": "Quanto a mim, eis que estou nas vossas mãos; fazei comigo o que vos parecer bom e justo."},
+  {"v": 15, "t": "Mas sabei bem que, se me matardes, fareis cair sangue inocente sobre vós, sobre esta cidade e sobre os seus habitantes; pois na verdade foi o Senhor que me enviou a vós, para vos dizer aos ouvidos todas estas palavras."},
+  {"v": 16, "t": "Então os chefes e todo o povo disseram aos sacerdotes e aos profetas: Este homem não merece a morte, pois nos falou em nome do Senhor, nosso Deus.", "np": 1},
+  {"v": 17, "t": "Alguns dos anciãos da terra se levantaram e disseram a toda a assembleia do povo:", "np": 1},
+  {"v": 18, "l": ["Miqueias de Morasti profetizou no tempo de Ezequias, rei de Judá, e disse a todo o povo de Judá: Assim diz o Senhor dos exércitos:", "Sião será arada como um campo,", "Jerusalém se tornará um monte de ruínas,", "e o monte do templo, um alto coberto de mato."]},
+  {"v": 19, "t": "Acaso Ezequias, rei de Judá, e todo Judá o mataram? Não temeu ele o Senhor e não aplacou o Senhor, e o Senhor se arrependeu do mal que tinha anunciado contra eles? E nós estamos para fazer um grande mal contra nós mesmos!", "np": 1},
+  {"s": "A morte do profeta Urias"},
+  {"v": 20, "t": "Houve também outro homem que profetizava em nome do Senhor, Urias, filho de Semeías, de Cariat-Iarim; ele profetizou contra esta cidade e contra esta terra, com palavras semelhantes às de Jeremias."},
+  {"v": 21, "t": "O rei Joaquim, todos os seus guerreiros e todos os seus chefes ouviram as suas palavras, e o rei procurou matá-lo; mas Urias soube disso, teve medo, fugiu e foi para o Egito."},
+  {"v": 22, "t": "Então o rei Joaquim mandou homens ao Egito: Elnatã, filho de Acobor, e outros com ele."},
+  {"v": 23, "t": "Eles tiraram Urias do Egito e o levaram ao rei Joaquim, que o mandou matar à espada e lançar o seu cadáver sobre as sepulturas da gente do povo."},
+  {"v": 24, "t": "Mas a mão de Aicam, filho de Safã, estava com Jeremias, para que não fosse entregue nas mãos do povo e morto."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Joaquim", "texto": "Por volta de 609 antes de Cristo. É o mesmo discurso do capítulo 7, resumido aqui para contar o que aconteceu depois dele.", "origem": "nova"},
+  {"id": "n02", "v": 18, "apos": "Morasti", "texto": "O profeta Miqueias tinha falado cerca de um século antes. As palavras citadas estão em Mq 3,12.", "origem": "nova"},
+  {"id": "n03", "v": 24, "apos": "Safã", "texto": "Aicam era um alto funcionário da corte, de uma família favorável a Jeremias. O seu filho Godolias foi depois governador de Judá.", "origem": "nova"}
+ ],
+ "comentarios": {}
+}
