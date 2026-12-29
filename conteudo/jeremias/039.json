@@ -1,141 +1,41 @@
 {
  "livro": "jeremias",
  "cap": 39,
- "estado": "em preparo",
- "atualizado": "2026-12-29",
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "A tomada de Jerusalém",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "Jeremias libertado",
-   "de": 11
-  },
-  {
-   "id": "3",
-   "titulo": "Promessa a Ebed-Melec",
-   "de": 15
-  }
+  {"id": "1", "titulo": "A tomada de Jerusalém", "de": 1},
+  {"id": "2", "titulo": "Jeremias libertado", "de": 11},
+  {"id": "3", "titulo": "Promessa a Ebed-Melec", "de": 15}
  ],
  "texto": [
-  {
-   "s": "A tomada de Jerusalém"
-  },
-  {
-   "v": 1,
-   "t": "No nono ano de Sedecias, rei de Judá, no décimo mês, Nabucodonosor, rei da Babilônia, veio com todo o seu exército contra Jerusalém, e a sitiaram."
-  },
-  {
-   "v": 2,
-   "t": "No décimo primeiro ano de Sedecias, no quarto mês, no dia nove do mês, abriu-se uma brecha na cidade;"
-  },
-  {
-   "v": 3,
-   "t": "e todos os chefes do rei da Babilônia entraram e se sentaram na porta do Meio: Nergal-Sarezer, Samgar-Nebo, Sarsequim, chefe dos eunucos, Nergal-Sarezer, chefe dos magos, e todos os outros chefes do rei da Babilônia."
-  },
-  {
-   "v": 4,
-   "t": "Quando Sedecias, rei de Judá, e todos os guerreiros os viram, fugiram e saíram da cidade de noite, pelo caminho do jardim do rei, pela porta que fica entre as duas muralhas, e tomaram o caminho da Arabá.",
-   "np": 1
-  },
-  {
-   "v": 5,
-   "t": "Mas o exército dos caldeus os perseguiu e alcançou Sedecias nas planícies de Jericó; prenderam-no e o levaram a Nabucodonosor, rei da Babilônia, em Rebla, na terra de Emat, e ele pronunciou a sentença contra Sedecias."
-  },
-  {
-   "v": 6,
-   "t": "Em Rebla, o rei da Babilônia mandou matar os filhos de Sedecias diante dos seus olhos; o rei da Babilônia mandou matar também todos os nobres de Judá.",
-   "np": 1
-  },
-  {
-   "v": 7,
-   "t": "Depois furou os olhos de Sedecias e o prendeu com cadeias de bronze, para levá-lo à Babilônia."
-  },
-  {
-   "v": 8,
-   "t": "Os caldeus puseram fogo no palácio do rei e nas casas do povo e derrubaram as muralhas de Jerusalém."
-  },
-  {
-   "v": 9,
-   "t": "O resto do povo que tinha ficado na cidade, os desertores que tinham passado para o lado dele e o resto dos artesãos que tinham ficado, Nabuzardã, chefe da guarda, os deportou para a Babilônia."
-  },
-  {
-   "v": 10,
-   "t": "Mas da gente pobre, que nada possuía, Nabuzardã, chefe da guarda, deixou alguns na terra de Judá, e naquele dia lhes deu vinhas e campos."
-  },
-  {
-   "s": "Jeremias libertado"
-  },
-  {
-   "v": 11,
-   "t": "Nabucodonosor, rei da Babilônia, tinha dado ordens a respeito de Jeremias a Nabuzardã, chefe da guarda:"
-  },
-  {
-   "v": 12,
-   "t": "Toma-o, cuida bem dele e não lhe faças nenhum mal; faze por ele tudo o que ele te pedir."
-  },
-  {
-   "v": 13,
-   "t": "Então Nabuzardã, chefe da guarda, Nabusezbã, chefe dos eunucos, Nergal-Sarezer, chefe dos magos, e todos os grandes do rei da Babilônia"
-  },
-  {
-   "v": 14,
-   "t": "mandaram tirar Jeremias do pátio da guarda e o entregaram a Godolias, filho de Aicam, filho de Safã, para que o levasse para casa. E ele ficou morando no meio do povo."
-  },
-  {
-   "s": "Promessa a Ebed-Melec"
-  },
-  {
-   "v": 15,
-   "t": "Quando Jeremias ainda estava preso no pátio da guarda, a palavra do Senhor lhe tinha sido dirigida:"
-  },
-  {
-   "v": 16,
-   "t": "Vai dizer a Ebed-Melec, o etíope: Assim diz o Senhor dos exércitos, o Deus de Israel: Eis que vou cumprir as minhas palavras contra esta cidade, para a desgraça e não para o bem; naquele dia elas se realizarão diante dos teus olhos."
-  },
-  {
-   "v": 17,
-   "t": "Mas naquele dia eu te livrarei, oráculo do Senhor, e não serás entregue nas mãos dos homens que temes;"
-  },
-  {
-   "v": 18,
-   "t": "eu te salvarei, e não cairás pela espada; terás a vida salva como despojo, porque confiaste em mim, oráculo do Senhor."
-  }
+  {"s": "A tomada de Jerusalém"},
+  {"v": 1, "t": "No nono ano de Sedecias, rei de Judá, no décimo mês, Nabucodonosor, rei da Babilônia, veio com todo o seu exército contra Jerusalém, e a sitiaram."},
+  {"v": 2, "t": "No décimo primeiro ano de Sedecias, no quarto mês, no dia nove do mês, abriu-se uma brecha na cidade;"},
+  {"v": 3, "t": "e todos os chefes do rei da Babilônia entraram e se sentaram na porta do Meio: Nergal-Sarezer, Samgar-Nebo, Sarsequim, chefe dos eunucos, Nergal-Sarezer, chefe dos magos, e todos os outros chefes do rei da Babilônia."},
+  {"v": 4, "t": "Quando Sedecias, rei de Judá, e todos os guerreiros os viram, fugiram e saíram da cidade de noite, pelo caminho do jardim do rei, pela porta que fica entre as duas muralhas, e tomaram o caminho da Arabá.", "np": 1},
+  {"v": 5, "t": "Mas o exército dos caldeus os perseguiu e alcançou Sedecias nas planícies de Jericó; prenderam-no e o levaram a Nabucodonosor, rei da Babilônia, em Rebla, na terra de Emat, e ele pronunciou a sentença contra Sedecias."},
+  {"v": 6, "t": "Em Rebla, o rei da Babilônia mandou matar os filhos de Sedecias diante dos seus olhos; o rei da Babilônia mandou matar também todos os nobres de Judá.", "np": 1},
+  {"v": 7, "t": "Depois furou os olhos de Sedecias e o prendeu com cadeias de bronze, para levá-lo à Babilônia."},
+  {"v": 8, "t": "Os caldeus puseram fogo no palácio do rei e nas casas do povo e derrubaram as muralhas de Jerusalém."},
+  {"v": 9, "t": "O resto do povo que tinha ficado na cidade, os desertores que tinham passado para o lado dele e o resto do povo que tinha ficado, Nabuzardã, chefe da guarda, os deportou para a Babilônia."},
+  {"v": 10, "t": "Mas da gente pobre, que nada possuía, Nabuzardã, chefe da guarda, deixou alguns na terra de Judá, e naquele dia lhes deu vinhas e campos."},
+  {"s": "Jeremias libertado"},
+  {"v": 11, "t": "Nabucodonosor, rei da Babilônia, tinha dado ordens a respeito de Jeremias a Nabuzardã, chefe da guarda:"},
+  {"v": 12, "t": "Toma-o, cuida bem dele e não lhe faças nenhum mal; faze por ele tudo o que ele te pedir."},
+  {"v": 13, "t": "Então Nabuzardã, chefe da guarda, Nabusezbã, chefe dos eunucos, Nergal-Sarezer, chefe dos magos, e todos os grandes do rei da Babilônia"},
+  {"v": 14, "t": "mandaram tirar Jeremias do pátio da guarda e o entregaram a Godolias, filho de Aicam, filho de Safã, para que o levasse para casa. E ele ficou morando no meio do povo."},
+  {"s": "Promessa a Ebed-Melec"},
+  {"v": 15, "t": "Quando Jeremias ainda estava preso no pátio da guarda, a palavra do Senhor lhe tinha sido dirigida:"},
+  {"v": 16, "t": "Vai dizer a Ebed-Melec, o etíope: Assim diz o Senhor dos exércitos, o Deus de Israel: Eis que vou cumprir as minhas palavras contra esta cidade, para a desgraça e não para o bem; naquele dia elas se realizarão diante dos teus olhos."},
+  {"v": 17, "t": "Mas naquele dia eu te livrarei, oráculo do Senhor, e não serás entregue nas mãos dos homens que temes;"},
+  {"v": 18, "t": "eu te salvarei, e não cairás pela espada; terás a vida salva como despojo, porque confiaste em mim, oráculo do Senhor."}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "Em janeiro de 588 antes de Cristo. Os vv. 1–2 resumem 52,4–7 (2 Reis 25,1–4).",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n02",
-   "v": 2,
-   "texto": "Em julho de 587 antes de Cristo.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n03",
-   "v": 3,
-   "texto": "Nomes e títulos babilônicos, de divisão incerta; muitos leem: Nergal-Sarezer, de Samgar; Nebo-Sarsequim, chefe dos eunucos.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n04",
-   "v": 4,
-   "texto": "Os vv. 4–13 faltam na antiga tradução grega; compare 52,7–16 e 2 Reis 25,4–12.",
-   "origem": "projeto antigo"
-  },
-  {
-   "id": "n05",
-   "v": 14,
-   "texto": "Outro relato da libertação de Jeremias está em 40,1–6.",
-   "origem": "projeto antigo"
-  }
+  {"id": "n01", "v": 1, "apos": "mês", "texto": "Em janeiro de 588 antes de Cristo.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 2, "apos": "mês", "texto": "Em julho de 587 antes de Cristo.", "origem": "projeto antigo, revista"},
+  {"id": "n03", "v": 3, "apos": "Meio", "texto": "À porta da cidade se governava e se julgava: ao sentar-se ali, os vencedores tomam posse dela.", "origem": "nova"},
+  {"id": "n04", "v": 14, "apos": "Aicam", "texto": "Aicam, pai de Godolias, já tinha salvado Jeremias da morte (26,24).", "origem": "nova"}
  ],
  "comentarios": {}
 }
