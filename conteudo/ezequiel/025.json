@@ -1,0 +1,39 @@
+{
+ "livro": "ezequiel",
+ "cap": 25,
+ "estado": "em revisão",
+ "atualizado": "2026-12-29",
+ "trechos": [
+  {"id": "1", "titulo": "Contra os amonitas", "de": 1},
+  {"id": "2", "titulo": "Contra Moab", "de": 8},
+  {"id": "3", "titulo": "Contra Edom", "de": 12},
+  {"id": "4", "titulo": "Contra os filisteus", "de": 15}
+ ],
+ "texto": [
+  {"s": "Contra os amonitas"},
+  {"v": 1, "t": "A palavra do Senhor me foi dirigida:"},
+  {"v": 2, "t": "Filho do homem, volta o rosto para os amonitas e profetiza contra eles."},
+  {"v": 3, "l": ["Dize aos amonitas: Ouvi a palavra do Senhor Deus.", "Assim diz o Senhor Deus: Porque gritaste de alegria sobre o meu santuário, quando foi profanado, sobre a terra de Israel, quando foi devastada, e sobre a casa de Judá, quando foi para o exílio,"]},
+  {"v": 4, "t": "por isso vou entregar-te em propriedade aos filhos do Oriente; eles estabelecerão em ti os seus acampamentos e armarão em ti as suas tendas; comerão os teus frutos e beberão o teu leite."},
+  {"v": 5, "t": "Farei de Rabá uma pastagem de camelos, e dos amonitas, um curral de ovelhas; e sabereis que eu sou o Senhor."},
+  {"v": 6, "t": "Pois assim diz o Senhor Deus: Porque bateste palmas e bateste com os pés, e te alegraste com todo o desprezo da tua alma pela terra de Israel,", "np": 1},
+  {"v": 7, "t": "por isso eis que estendo a minha mão contra ti; eu te entregarei como presa às nações, te exterminarei do meio dos povos e te farei desaparecer dos países; eu te destruirei, e saberás que eu sou o Senhor."},
+  {"s": "Contra Moab"},
+  {"v": 8, "t": "Assim diz o Senhor Deus: Porque Moab e Seir disseram que a casa de Judá é como todas as nações,"},
+  {"v": 9, "t": "por isso eis que abrirei o flanco de Moab, privando-o das suas cidades, das cidades das suas fronteiras, a joia da terra: Bet-Jesimot, Baal-Meon e Cariataim;"},
+  {"v": 10, "t": "eu o darei em propriedade aos filhos do Oriente, junto com os amonitas, para que não se lembre mais dos amonitas entre as nações."},
+  {"v": 11, "t": "Executarei os meus julgamentos em Moab, e saberão que eu sou o Senhor.", "np": 1},
+  {"s": "Contra Edom"},
+  {"v": 12, "t": "Assim diz o Senhor Deus: Porque Edom se vingou da casa de Judá e se tornou muito culpado vingando-se dela,"},
+  {"v": 13, "t": "por isso assim diz o Senhor Deus: Estenderei a minha mão contra Edom e exterminarei dele homens e animais; farei dele um deserto; desde Temã até Dedan cairão pela espada."},
+  {"v": 14, "t": "Exercerei a minha vingança contra Edom por meio do meu povo Israel; eles tratarão Edom segundo a minha ira e o meu furor, e conhecerão a minha vingança, oráculo do Senhor Deus."},
+  {"s": "Contra os filisteus"},
+  {"v": 15, "t": "Assim diz o Senhor Deus: Porque os filisteus agiram por vingança e se vingaram com desprezo na alma, para destruir, movidos por uma inimizade eterna,"},
+  {"v": 16, "t": "por isso assim diz o Senhor Deus: Eis que estendo a minha mão contra os filisteus, exterminarei os cereteus e destruirei o resto do litoral;"},
+  {"v": 17, "t": "executarei contra eles grandes vinganças, com castigos furiosos; e saberão que eu sou o Senhor, quando exercer contra eles a minha vingança."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 16, "apos": "cereteus", "texto": "Povo aparentado com os filisteus, talvez vindo de Creta.", "origem": "revista do projeto antigo"}
+ ],
+ "comentarios": {}
+}

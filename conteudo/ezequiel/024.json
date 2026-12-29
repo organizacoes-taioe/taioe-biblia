@@ -1,0 +1,48 @@
+{
+ "livro": "ezequiel",
+ "cap": 24,
+ "estado": "em revisão",
+ "atualizado": "2026-12-29",
+ "trechos": [
+  {"id": "1", "titulo": "A panela enferrujada", "de": 1},
+  {"id": "2", "titulo": "A morte da esposa do profeta", "de": 15}
+ ],
+ "texto": [
+  {"s": "A panela enferrujada"},
+  {"v": 1, "t": "No nono ano, no décimo mês, no dia dez do mês, a palavra do Senhor me foi dirigida:"},
+  {"v": 2, "t": "Filho do homem, escreve o nome deste dia, deste mesmo dia: hoje o rei da Babilônia atacou Jerusalém."},
+  {"v": 3, "l": ["Propõe uma parábola a esta casa rebelde e dize-lhes: Assim diz o Senhor Deus:", "Põe a panela no fogo, põe-na", "e derrama água dentro dela."], "np": 1},
+  {"v": 4, "l": ["Junta nela os pedaços de carne,", "todos os pedaços bons, a coxa e a espádua;", "enche-a dos melhores ossos,"]},
+  {"v": 5, "l": ["toma o melhor do rebanho.", "Empilha também os ossos debaixo dela;", "faze-a ferver bem,", "e cozinhem os ossos dentro dela."]},
+  {"v": 6, "l": ["Por isso assim diz o Senhor Deus:", "Ai da cidade sanguinária,", "da panela cheia de ferrugem,", "cuja ferrugem não sai dela!", "Tira dela pedaço por pedaço,", "sem tirar a sorte sobre ela."], "np": 1},
+  {"v": 7, "l": ["Pois o sangue que ela derramou está no meio dela;", "ela o derramou sobre a rocha nua;", "não o derramou sobre a terra,", "para que o pó pudesse cobri-lo;"]},
+  {"v": 8, "l": ["para fazer subir o meu furor", "e executar a vingança,", "pus o seu sangue", "sobre a rocha nua, para que não fosse coberto."]},
+  {"v": 9, "l": ["Por isso assim diz o Senhor Deus:", "Ai da cidade sanguinária!", "Também eu farei uma grande fogueira."], "np": 1},
+  {"v": 10, "l": ["Amontoa a lenha, acende o fogo,", "consome a carne,", "mistura os temperos,", "e que os ossos se queimem."]},
+  {"v": 11, "l": ["Depois põe a panela vazia sobre as brasas,", "para que se aqueça e o seu bronze fique em brasa,", "para que se funda nela a sua impureza", "e desapareça a sua ferrugem."]},
+  {"v": 12, "l": ["Trabalho inútil!", "A sua grossa ferrugem não sai,", "nem mesmo com o fogo."], "np": 1},
+  {"v": 13, "t": "A tua impureza é abominável; porque eu quis purificar-te, e não ficaste pura da tua imundície, não ficarás mais pura enquanto eu não saciar em ti o meu furor.", "np": 1},
+  {"v": 14, "t": "Eu, o Senhor, falei; isso vai acontecer, e eu o farei: não recuarei, não terei piedade nem me arrependerei. Eles te julgarão segundo os teus caminhos e segundo as tuas obras, oráculo do Senhor Deus."},
+  {"s": "A morte da esposa do profeta"},
+  {"v": 15, "t": "A palavra do Senhor me foi dirigida:"},
+  {"v": 16, "t": "Filho do homem, eis que vou tirar-te, de um só golpe, a delícia dos teus olhos; mas não farás lamentação, não chorarás e não derramarás lágrimas."},
+  {"v": 17, "t": "Geme em silêncio, não faças luto pelos mortos; amarra o teu turbante, calça as tuas sandálias, não cubras o bigode e não comas o pão dos outros."},
+  {"v": 18, "t": "Falei ao povo de manhã, e à tarde a minha mulher morreu; e na manhã seguinte fiz como me tinha sido ordenado."},
+  {"v": 19, "t": "O povo me perguntou: Não nos explicarás o que significam para nós essas coisas que fazes?"},
+  {"v": 20, "t": "Eu lhes respondi: A palavra do Senhor me foi dirigida:"},
+  {"v": 21, "t": "Dize à casa de Israel: Assim diz o Senhor Deus: Eis que vou profanar o meu santuário, o orgulho da vossa força, a delícia dos vossos olhos e o anseio da vossa alma; e os vossos filhos e as vossas filhas que deixastes cairão pela espada."},
+  {"v": 22, "t": "Fareis como eu fiz: não cobrireis o bigode e não comereis o pão dos outros;"},
+  {"v": 23, "t": "tereis os turbantes na cabeça e as sandálias nos pés; não fareis lamentação nem chorareis, mas definhareis nas vossas iniquidades e gemereis uns com os outros."},
+  {"v": 24, "t": "Ezequiel será para vós um sinal: fareis tudo o que ele fez; quando isso acontecer, sabereis que eu sou o Senhor Deus."},
+  {"v": 25, "t": "E tu, filho do homem, no dia em que eu lhes tirar a sua força, a alegria do seu esplendor, a delícia dos seus olhos e o anseio da sua alma, os seus filhos e as suas filhas,", "np": 1},
+  {"v": 26, "t": "naquele dia um fugitivo virá até ti para te dar a notícia;"},
+  {"v": 27, "t": "naquele dia a tua boca se abrirá diante do fugitivo; falarás e não ficarás mais mudo, e serás para eles um sinal; e saberão que eu sou o Senhor."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 2, "apos": "Jerusalém", "texto": "Em janeiro de 588 antes de Cristo, começo do cerco que terminou com a destruição da cidade e do Templo.", "origem": "revista do projeto antigo"},
+  {"id": "n02", "v": 7, "apos": "cobri-lo", "texto": "O sangue derramado devia ser coberto com terra; descoberto, clamava por vingança.", "origem": "revista do projeto antigo"},
+  {"id": "n03", "v": 17, "apos": "outros", "texto": "No luto, tiravam-se o turbante e as sandálias, cobria-se a parte de baixo do rosto e comia-se o pão levado pelos vizinhos.", "origem": "nova"},
+  {"id": "n04", "v": 27, "apos": "mudo", "texto": "Desde o começo da missão, Ezequiel só falava quando o Senhor lhe abria a boca (3,26-27).", "origem": "revista do projeto antigo"}
+ ],
+ "comentarios": {}
+}
