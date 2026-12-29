@@ -1,0 +1,34 @@
+{
+ "livro": "ezequiel",
+ "cap": 6,
+ "estado": "em revisão",
+ "atualizado": "2026-12-29",
+ "trechos": [
+  {"id": "1", "titulo": "Contra os montes de Israel", "de": 1},
+  {"id": "2", "titulo": "Os sobreviventes se lembrarão do Senhor", "de": 8},
+  {"id": "3", "titulo": "Lamento sobre as abominações", "de": 11}
+ ],
+ "texto": [
+  {"s": "Contra os montes de Israel"},
+  {"v": 1, "t": "A palavra do Senhor me foi dirigida:"},
+  {"v": 2, "t": "Filho do homem, volta o rosto para os montes de Israel e profetiza contra eles."},
+  {"v": 3, "t": "Dize: Montes de Israel, ouvi a palavra do Senhor Deus. Assim diz o Senhor Deus aos montes e às colinas, às ravinas e aos vales: Eis que vou fazer vir sobre vós a espada e destruirei os vossos lugares altos;"},
+  {"v": 4, "t": "os vossos altares ficarão desolados, os vossos altares de incenso serão quebrados, e farei cair os vossos mortos diante dos vossos ídolos."},
+  {"v": 5, "t": "Porei os cadáveres dos filhos de Israel diante dos seus ídolos e espalharei os vossos ossos ao redor dos vossos altares."},
+  {"v": 6, "t": "Em todos os lugares onde morais, as cidades ficarão desertas e os lugares altos ficarão desolados, para que os vossos altares sejam arrasados e destruídos, os vossos ídolos quebrados e eliminados, os vossos altares de incenso despedaçados e as vossas obras apagadas."},
+  {"v": 7, "t": "Os mortos cairão no meio de vós, e sabereis que eu sou o Senhor."},
+  {"s": "Os sobreviventes se lembrarão do Senhor"},
+  {"v": 8, "t": "Mas deixarei entre vós alguns que escaparão da espada entre as nações, quando eu vos dispersar pelos países;"},
+  {"v": 9, "t": "e os vossos sobreviventes se lembrarão de mim entre as nações para onde tiverem sido levados cativos, porque eu quebrarei o seu coração adúltero, que se afastou de mim, e os seus olhos, que se prostituíram atrás dos seus ídolos; e terão nojo de si mesmos por causa das maldades que cometeram com todas as suas abominações,"},
+  {"v": 10, "t": "e saberão que eu, o Senhor, não falei em vão, quando disse que lhes faria este mal."},
+  {"s": "Lamento sobre as abominações"},
+  {"v": 11, "t": "Assim diz o Senhor Deus: Bate palmas, bate com o pé e dize: Ai de todas as horríveis abominações da casa de Israel, que cairá pela espada, pela fome e pela peste!"},
+  {"v": 12, "t": "Quem estiver longe morrerá de peste; quem estiver perto cairá pela espada; e quem sobreviver e estiver sitiado morrerá de fome; assim esgotarei neles o meu furor."},
+  {"v": 13, "t": "E sabereis que eu sou o Senhor, quando os seus mortos jazerem no meio dos seus ídolos, ao redor dos seus altares, em toda colina elevada, em todos os cumes dos montes, debaixo de toda árvore frondosa e de todo carvalho copado, lugares onde ofereciam incenso perfumado a todos os seus ídolos."},
+  {"v": 14, "t": "Estenderei a minha mão contra eles e farei da terra uma desolação e um deserto, desde o deserto até Dibla, em todos os lugares onde moram; e saberão que eu sou o Senhor."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 3, "apos": "altos", "texto": "Santuários nas colinas, onde o culto do Senhor se misturava com o dos deuses de Canaã.", "origem": "nova: primeira vez no livro"}
+ ],
+ "comentarios": {}
+}

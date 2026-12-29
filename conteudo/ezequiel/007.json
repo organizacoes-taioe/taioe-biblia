@@ -1,0 +1,49 @@
+{
+ "livro": "ezequiel",
+ "cap": 7,
+ "estado": "em revisão",
+ "atualizado": "2026-12-29",
+ "trechos": [
+  {"id": "1", "titulo": "O fim chegou", "de": 1},
+  {"id": "2", "titulo": "O dia da ira", "de": 10},
+  {"id": "3", "titulo": "O desespero do povo", "de": 17}
+ ],
+ "texto": [
+  {"s": "O fim chegou"},
+  {"v": 1, "t": "A palavra do Senhor me foi dirigida:"},
+  {"v": 2, "t": "E tu, filho do homem, assim diz o Senhor Deus à terra de Israel: O fim! Chegou o fim sobre os quatro cantos da terra!"},
+  {"v": 3, "t": "Agora o fim está sobre ti: lançarei contra ti a minha ira, eu te julgarei segundo os teus caminhos e farei cair sobre ti todas as tuas abominações."},
+  {"v": 4, "t": "O meu olho não terá piedade de ti, e não terei compaixão; mas farei cair sobre ti os teus caminhos, e as tuas abominações estarão no meio de ti; e sabereis que eu sou o Senhor.", "np": 1},
+  {"v": 5, "t": "Assim diz o Senhor Deus: Uma desgraça, uma desgraça sem igual, eis que vem.", "np": 1},
+  {"v": 6, "t": "Chegou o fim, chegou o fim; ele despertou contra ti; eis que chegou."},
+  {"v": 7, "t": "Chegou para ti a ruína, habitante da terra; chegou o tempo, está perto o dia do tumulto, e não dos gritos de alegria nos montes."},
+  {"v": 8, "t": "Agora, bem depressa, derramarei sobre ti a minha ira e esgotarei em ti o meu furor; eu te julgarei segundo os teus caminhos e farei cair sobre ti todas as tuas abominações;"},
+  {"v": 9, "t": "o meu olho não terá piedade, e não terei compaixão; farei cair sobre ti os teus caminhos, e as tuas abominações estarão no meio de ti; e sabereis que sou eu, o Senhor, quem fere."},
+  {"s": "O dia da ira"},
+  {"v": 10, "t": "Eis o dia, eis que chega! Saiu a ruína, floresceu a vara, brotou o orgulho;"},
+  {"v": 11, "t": "a violência se levantou como vara da impiedade; nada restará deles, nem da sua multidão, nem do seu tumulto, e não haverá descanso para eles."},
+  {"v": 12, "t": "Chegou o tempo, aproximou-se o dia: quem compra não se alegre, e quem vende não se lamente, pois a ira está sobre toda a sua multidão.", "np": 1},
+  {"v": 13, "t": "Pois quem vende não recuperará o que vendeu, ainda que continue vivo. Porque a visão contra toda a sua multidão não será revogada, e ninguém, por causa da sua iniquidade, conservará a vida."},
+  {"v": 14, "t": "Tocaram a trombeta, prepararam tudo, mas ninguém vai à batalha, pois a minha ira está sobre toda a sua multidão."},
+  {"v": 15, "t": "Fora, a espada; dentro, a peste e a fome. Quem estiver no campo morrerá pela espada, e quem estiver na cidade será devorado pela fome e pela peste.", "np": 1},
+  {"v": 16, "t": "Os que dentre eles escaparem se salvarão e estarão nos montes, como as pombas dos vales, todos gemendo, cada um pela sua iniquidade."},
+  {"s": "O desespero do povo"},
+  {"v": 17, "t": "Todas as mãos desfalecerão, e todos os joelhos se desfarão em água."},
+  {"v": 18, "t": "Vestirão pano de saco, e o terror os cobrirá; haverá vergonha em todos os rostos e calvície em todas as cabeças."},
+  {"v": 19, "t": "Jogarão a sua prata nas ruas, e o seu ouro se tornará imundície; a sua prata e o seu ouro não poderão salvá-los no dia do furor do Senhor; não saciarão a sua fome nem encherão o seu ventre, pois foi essa a pedra de tropeço que os levou à iniquidade,"},
+  {"v": 20, "t": "e com o esplendor dos seus enfeites alimentaram o seu orgulho e fizeram deles as imagens das suas abominações e dos seus ídolos; por isso farei que isso se torne para eles imundície."},
+  {"v": 21, "t": "Eu o entregarei como saque nas mãos dos estrangeiros e como presa aos ímpios da terra, que o profanarão."},
+  {"v": 22, "t": "Desviarei deles o meu rosto, e profanarão o meu tesouro escondido; entrarão nele os salteadores e o profanarão."},
+  {"v": 23, "t": "Faze a corrente, pois a terra está cheia de crimes de sangue, e a cidade, cheia de violência.", "np": 1},
+  {"v": 24, "t": "Trarei as piores das nações, e elas possuirão as suas casas; porei fim ao orgulho dos poderosos, e os seus santuários serão profanados."},
+  {"v": 25, "t": "Chegará a angústia; procurarão a paz, e não haverá."},
+  {"v": 26, "t": "Virá desgraça sobre desgraça, e notícia sobre notícia; pedirão uma visão ao profeta, mas a lei faltará ao sacerdote, e o conselho, aos anciãos.", "np": 1},
+  {"v": 27, "t": "O rei ficará de luto, o príncipe se vestirá de desolação, e as mãos do povo da terra tremerão. Eu os tratarei segundo o seu procedimento e os julgarei segundo os seus próprios julgamentos; e saberão que eu sou o Senhor."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 13, "apos": "vendeu", "texto": "Pela lei do jubileu, a terra vendida voltava, depois de alguns anos, à família que a tinha vendido.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 22, "apos": "escondido", "texto": "O templo de Jerusalém.", "origem": "projeto antigo, revista"},
+  {"id": "n03", "v": 23, "apos": "corrente", "texto": "Os vencidos eram levados acorrentados para o exílio.", "origem": "nova: o que é a corrente"}
+ ],
+ "comentarios": {}
+}

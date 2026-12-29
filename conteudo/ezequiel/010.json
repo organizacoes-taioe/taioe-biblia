@@ -1,0 +1,42 @@
+{
+ "livro": "ezequiel",
+ "cap": 10,
+ "estado": "em revisão",
+ "atualizado": "2026-12-29",
+ "trechos": [
+  {"id": "1", "titulo": "As brasas espalhadas sobre a cidade", "de": 1},
+  {"id": "2", "titulo": "Os querubins e as rodas", "de": 8},
+  {"id": "3", "titulo": "A glória do Senhor deixa o templo", "de": 18}
+ ],
+ "texto": [
+  {"s": "As brasas espalhadas sobre a cidade"},
+  {"v": 1, "t": "Olhei, e eis que sobre o firmamento que estava acima da cabeça dos querubins apareceu algo como pedra de safira, algo semelhante a um trono."},
+  {"v": 2, "t": "E o Senhor disse ao homem vestido de linho: Entra no meio das rodas, debaixo do querubim, enche as mãos de brasas de fogo que estão entre os querubins e espalha-as sobre a cidade. E ele entrou diante dos meus olhos.", "np": 1},
+  {"v": 3, "t": "Os querubins estavam do lado direito do templo quando o homem entrou, e a nuvem encheu o átrio interior."},
+  {"v": 4, "t": "A glória do Senhor se elevou de cima do querubim em direção ao limiar do templo; o templo se encheu da nuvem, e o átrio ficou cheio do esplendor da glória do Senhor."},
+  {"v": 5, "t": "O ruído das asas dos querubins se ouvia até o átrio exterior, como a voz do Deus Todo-Poderoso quando fala."},
+  {"v": 6, "t": "Quando o Senhor ordenou ao homem vestido de linho: Toma fogo do meio das rodas, do meio dos querubins, ele entrou e ficou de pé junto de uma roda;", "np": 1},
+  {"v": 7, "t": "e um querubim estendeu a mão, do meio dos querubins, para o fogo que estava entre os querubins, tomou dele e o pôs nas mãos do homem vestido de linho, que o recebeu e saiu."},
+  {"s": "Os querubins e as rodas"},
+  {"v": 8, "t": "Apareceu nos querubins algo semelhante a uma mão humana debaixo das suas asas,"},
+  {"v": 9, "t": "e olhei: eis que havia quatro rodas ao lado dos querubins, uma roda ao lado de cada querubim; e o aspecto das rodas era como o brilho da pedra de crisólito;"},
+  {"v": 10, "t": "quanto ao seu aspecto, as quatro tinham a mesma forma, como se uma roda estivesse dentro da outra."},
+  {"v": 11, "t": "Quando se moviam, iam nas quatro direções, sem se voltarem ao andar; mas para onde se dirigia a primeira, as outras a seguiam, sem se voltarem ao andar."},
+  {"v": 12, "t": "Todo o seu corpo, as costas, as mãos, as asas e as rodas estavam cheios de olhos ao redor, nas quatro."},
+  {"v": 13, "t": "Quanto às rodas, ouvi que as chamavam: Turbilhão."},
+  {"v": 14, "t": "Cada um tinha quatro faces: a primeira era face de querubim, a segunda, face de homem, a terceira, face de leão, e a quarta, face de águia."},
+  {"v": 15, "t": "E os querubins se elevaram: eram os mesmos seres vivos que eu tinha visto junto ao rio Cobar."},
+  {"v": 16, "t": "Quando os querubins andavam, as rodas andavam ao lado deles; e quando os querubins levantavam as asas para se elevar da terra, as rodas não se afastavam deles, mas permaneciam ao seu lado."},
+  {"v": 17, "t": "Quando eles paravam, elas paravam; e quando se elevavam, elas se elevavam com eles; pois o espírito dos seres vivos estava nelas."},
+  {"s": "A glória do Senhor deixa o templo"},
+  {"v": 18, "t": "A glória do Senhor saiu de sobre o limiar do templo e parou sobre os querubins;"},
+  {"v": 19, "t": "os querubins levantaram as asas e se elevaram da terra diante dos meus olhos; saíram, e as rodas com eles; e pararam à entrada da porta oriental da casa do Senhor; e a glória do Deus de Israel estava sobre eles, no alto."},
+  {"v": 20, "t": "Eram os mesmos seres vivos que eu tinha visto debaixo do Deus de Israel, junto ao rio Cobar, e reconheci que eram querubins."},
+  {"v": 21, "t": "Cada um tinha quatro faces e cada um tinha quatro asas, e debaixo das asas havia algo semelhante a mãos humanas;"},
+  {"v": 22, "t": "e as suas faces eram semelhantes às faces que eu tinha visto junto ao rio Cobar. Cada um andava para a frente."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 14, "apos": "querubim", "texto": "Na primeira visão, junto ao rio Cobar, era uma face de touro.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}

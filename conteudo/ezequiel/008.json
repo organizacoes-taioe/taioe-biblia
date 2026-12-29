@@ -1,0 +1,39 @@
+{
+ "livro": "ezequiel",
+ "cap": 8,
+ "estado": "em revisão",
+ "atualizado": "2026-12-29",
+ "trechos": [
+  {"id": "1", "titulo": "O ídolo do ciúme", "de": 1},
+  {"id": "2", "titulo": "As abominações no templo", "de": 7}
+ ],
+ "texto": [
+  {"s": "O ídolo do ciúme"},
+  {"v": 1, "t": "No sexto ano, no sexto mês, no dia cinco do mês, eu estava sentado em minha casa, e os anciãos de Judá estavam sentados diante de mim; e ali a mão do Senhor Deus caiu sobre mim."},
+  {"v": 2, "t": "Olhei, e eis uma figura com aparência de fogo: desde o que parecia ser a sua cintura para baixo, era fogo; e desde a cintura para cima, algo como um esplendor, como o brilho do electro."},
+  {"v": 3, "t": "Ele estendeu algo semelhante a uma mão e me pegou por uma mecha de cabelo; e o espírito me levantou entre a terra e o céu e me levou a Jerusalém, em visões de Deus, à entrada da porta interior que dá para o norte, onde estava colocado o ídolo do ciúme, que provoca o ciúme."},
+  {"v": 4, "t": "E eis que ali estava a glória do Deus de Israel, como na visão que eu tinha tido na planície;", "np": 1},
+  {"v": 5, "t": "e ele me disse: Filho do homem, levanta os olhos na direção do norte. Levantei os olhos na direção do norte, e eis que, ao norte da porta do altar, estava aquele ídolo do ciúme, na entrada."},
+  {"v": 6, "t": "E me disse: Filho do homem, vês o que eles fazem? As grandes abominações que a casa de Israel pratica aqui, para que eu me afaste do meu santuário? Mas verás ainda abominações maiores."},
+  {"s": "As abominações no templo"},
+  {"v": 7, "t": "Ele me levou à entrada do átrio, e olhei: eis que havia um buraco na parede."},
+  {"v": 8, "t": "Ele me disse: Filho do homem, cava a parede. Cavei a parede, e apareceu uma porta."},
+  {"v": 9, "t": "E me disse: Entra e vê as horríveis abominações que eles praticam aqui."},
+  {"v": 10, "t": "Entrei e olhei: eis toda espécie de figuras de répteis e de animais abomináveis, e todos os ídolos da casa de Israel, gravados na parede, ao redor, por toda parte;"},
+  {"v": 11, "t": "e setenta homens dos anciãos da casa de Israel, com Jezonias, filho de Safã, de pé no meio deles, estavam diante deles, cada um com o seu incensório na mão, e subia a fumaça perfumada do incenso."},
+  {"v": 12, "t": "Ele me disse: Viste, filho do homem, o que os anciãos da casa de Israel fazem nas trevas, cada um nas salas das suas imagens? Pois dizem: O Senhor não nos vê; o Senhor abandonou a terra."},
+  {"v": 13, "t": "E me disse: Verás ainda abominações maiores que eles praticam."},
+  {"v": 14, "t": "Ele me levou à entrada da porta da casa do Senhor que dá para o norte, e eis que ali estavam sentadas mulheres chorando Tamuz.", "np": 1},
+  {"v": 15, "t": "Ele me disse: Viste, filho do homem? Verás ainda abominações maiores do que estas."},
+  {"v": 16, "t": "Ele me levou ao átrio interior da casa do Senhor, e eis que, à entrada do templo do Senhor, entre o vestíbulo e o altar, havia uns vinte e cinco homens, de costas para o templo do Senhor e com o rosto voltado para o oriente: adoravam o sol, voltados para o oriente.", "np": 1},
+  {"v": 17, "t": "Ele me disse: Viste, filho do homem? Será pouca coisa para a casa de Judá praticar as abominações que praticam aqui? Pois encheram a terra de violência e voltaram a me provocar; e eis que levam o ramo ao nariz."},
+  {"v": 18, "t": "Por isso também eu agirei com furor: o meu olho não terá piedade, e não terei compaixão; e, ainda que gritem aos meus ouvidos em alta voz, não os escutarei."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "mês", "texto": "Em setembro de 592 antes de Cristo, um ano depois da primeira visão.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 3, "apos": "ciúme", "texto": "Provavelmente a imagem de uma deusa, como a que o rei Manassés tinha posto no templo.", "origem": "projeto antigo, revista"},
+  {"id": "n03", "v": 14, "apos": "Tamuz", "texto": "Deus babilônico da vegetação. Todos os anos, no verão, as mulheres choravam a sua morte.", "origem": "projeto antigo, revista"},
+  {"id": "n04", "v": 17, "apos": "nariz", "texto": "Parece ser um gesto do culto do sol.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}
