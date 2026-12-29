@@ -1,0 +1,49 @@
+{
+ "livro": "ezequiel",
+ "cap": 28,
+ "estado": "em revisão",
+ "atualizado": "2026-12-29",
+ "trechos": [
+  {"id": "1", "titulo": "Contra o príncipe de Tiro", "de": 1},
+  {"id": "2", "titulo": "Lamentação sobre o rei de Tiro", "de": 11},
+  {"id": "3", "titulo": "Contra Sidônia", "de": 20},
+  {"id": "4", "titulo": "Israel reunido na sua terra", "de": 25}
+ ],
+ "texto": [
+  {"s": "Contra o príncipe de Tiro"},
+  {"v": 1, "t": "A palavra do Senhor me foi dirigida:"},
+  {"v": 2, "l": ["Filho do homem, dize ao príncipe de Tiro: Assim diz o Senhor Deus:", "Porque o teu coração se exaltou", "e disseste: Eu sou um deus,", "sento-me num trono divino", "no coração dos mares;", "sendo homem e não Deus,", "igualaste o teu coração ao coração de Deus."], "np": 1},
+  {"v": 3, "l": ["Eis que és mais sábio que Daniel,", "nenhum segredo te é oculto;"]},
+  {"v": 4, "l": ["com a tua sabedoria e a tua inteligência", "adquiriste riquezas", "e acumulaste ouro e prata", "nos teus tesouros;"]},
+  {"v": 5, "l": ["com a tua grande sabedoria", "e o teu comércio", "multiplicaste as tuas riquezas,", "e o teu coração se exaltou", "por causa das tuas riquezas."]},
+  {"v": 6, "t": "Por isso assim diz o Senhor Deus: Porque igualaste o teu coração ao coração de Deus,", "np": 1},
+  {"v": 7, "l": ["por isso eis que vou trazer contra ti", "estrangeiros, os mais violentos das nações;", "eles desembainharão as espadas", "contra a beleza da tua sabedoria", "e profanarão o teu esplendor."]},
+  {"v": 8, "l": ["Eles te farão descer à cova, e morrerás", "da morte dos que são mortos no coração dos mares."]},
+  {"v": 9, "l": ["Dirás ainda: Eu sou um deus,", "diante dos que te matarem,", "sendo homem e não Deus", "nas mãos dos que te ferirem?"]},
+  {"v": 10, "l": ["Morrerás da morte dos incircuncisos", "pelas mãos de estrangeiros,", "pois eu falei,", "oráculo do Senhor Deus."]},
+  {"s": "Lamentação sobre o rei de Tiro"},
+  {"v": 11, "t": "A palavra do Senhor me foi dirigida: Filho do homem, entoa uma lamentação sobre o rei de Tiro"},
+  {"v": 12, "l": ["e dize-lhe: Assim diz o Senhor Deus:", "Tu eras o selo da perfeição,", "cheio de sabedoria e de beleza perfeita;"], "np": 1},
+  {"v": 13, "l": ["estavas no Éden, no jardim de Deus;", "toda espécie de pedras preciosas te cobria:", "sárdio, topázio e diamante,", "crisólito, ônix e jaspe,", "safira, carbúnculo e esmeralda;", "de ouro eram os teus engastes", "e os teus adornos;", "foram preparados", "no dia em que foste criado."]},
+  {"v": 14, "l": ["Tu eras um querubim ungido,", "protetor, e assim eu te pus;", "estavas no monte santo de Deus,", "andavas no meio das pedras de fogo,"], "np": 1},
+  {"v": 15, "l": ["perfeito nos teus caminhos", "desde o dia em que foste criado,", "até que se encontrou em ti a iniquidade."]},
+  {"v": 16, "l": ["Com a abundância do teu comércio,", "o teu interior se encheu de violência,", "e pecaste.", "Por isso te expulsei, profanado, do monte de Deus", "e te fiz perecer, querubim protetor,", "do meio das pedras de fogo."]},
+  {"v": 17, "l": ["O teu coração se exaltou", "por causa da tua beleza;", "corrompeste a tua sabedoria", "por causa do teu esplendor:", "eu te lancei por terra,", "te expus diante dos reis, para que te vissem."], "np": 1},
+  {"v": 18, "l": ["Com a multidão das tuas iniquidades,", "com a injustiça do teu comércio,", "profanaste os teus santuários;", "por isso fiz sair do meio de ti um fogo", "que te devorou,", "e te reduzi a cinza sobre a terra", "aos olhos de todos os que te veem."]},
+  {"v": 19, "l": ["Todos os povos que te conhecem", "ficarão pasmos por tua causa;", "tornaste-te um objeto de horror", "e deixarás de existir para sempre."]},
+  {"s": "Contra Sidônia"},
+  {"v": 20, "t": "A palavra do Senhor me foi dirigida:"},
+  {"v": 21, "t": "Filho do homem, volta o rosto contra Sidônia e profetiza contra ela"},
+  {"v": 22, "l": ["e dize: Assim diz o Senhor Deus:", "Eis que estou contra ti, Sidônia,", "e serei glorificado no meio de ti;", "e saberão que eu sou o Senhor,", "quando executar nela os meus julgamentos", "e nela me santificar."]},
+  {"v": 23, "l": ["Mandarei contra ela a peste", "e o sangue nas suas ruas;", "os mortos cairão no meio dela,", "pela espada que a cercará", "de todos os lados;", "e saberão que eu sou o Senhor."]},
+  {"v": 24, "t": "E não haverá mais para a casa de Israel espinho que fere nem abrolho que machuca, da parte de todos os seus vizinhos que a desprezam; e saberão que eu sou o Senhor Deus.", "np": 1},
+  {"s": "Israel reunido na sua terra"},
+  {"v": 25, "t": "Assim diz o Senhor Deus: Quando eu reunir a casa de Israel dentre os povos por onde está dispersa, eu me santificarei neles aos olhos das nações, e eles habitarão na sua terra, a que dei ao meu servo Jacó;"},
+  {"v": 26, "t": "habitarão nela em segurança, construirão casas e plantarão vinhas; habitarão em segurança, quando eu executar os meus julgamentos contra todos os seus vizinhos que os desprezam; e saberão que eu sou o Senhor, seu Deus."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 10, "apos": "incircuncisos", "texto": "Para os povos que praticavam a circuncisão, era uma morte desonrosa.", "origem": "revista do projeto antigo"},
+  {"id": "n02", "v": 12, "apos": "perfeição", "texto": "A lamentação descreve o rei como o primeiro homem no jardim de Deus, expulso por causa do orgulho.", "origem": "revista do projeto antigo"}
+ ],
+ "comentarios": {}
+}

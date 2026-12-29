@@ -1,0 +1,40 @@
+{
+ "livro": "ezequiel",
+ "cap": 26,
+ "estado": "em revisão",
+ "atualizado": "2026-12-29",
+ "trechos": [
+  {"id": "1", "titulo": "Contra Tiro", "de": 1},
+  {"id": "2", "titulo": "O lamento dos príncipes do mar", "de": 15}
+ ],
+ "texto": [
+  {"s": "Contra Tiro"},
+  {"v": 1, "t": "No décimo primeiro ano, no primeiro dia do mês, a palavra do Senhor me foi dirigida:"},
+  {"v": 2, "l": ["Filho do homem, porque Tiro disse de Jerusalém:", "Ah! Foi quebrada", "a porta dos povos!", "Ela se voltou para mim;", "eu me encherei: ela está deserta!"]},
+  {"v": 3, "l": ["por isso assim diz o Senhor Deus:", "Eis que estou contra ti, Tiro,", "e farei subir contra ti muitas nações,", "como o mar faz subir as suas ondas;"], "np": 1},
+  {"v": 4, "l": ["elas destruirão os muros de Tiro", "e derrubarão as suas torres;", "rasparei dela o pó", "e farei dela uma rocha nua."]},
+  {"v": 5, "l": ["Ela será um lugar para estender redes", "no meio do mar,", "pois eu falei,", "oráculo do Senhor Deus;", "e ela será saqueada pelas nações."]},
+  {"v": 6, "l": ["As suas filhas, que estão no campo,", "serão mortas pela espada,", "e saberão que eu sou o Senhor."]},
+  {"v": 7, "l": ["Pois assim diz o Senhor Deus:", "Eis que vou trazer do norte contra Tiro", "Nabucodonosor, rei da Babilônia,", "rei dos reis,", "com cavalos, carros e cavaleiros,", "com muita gente e um grande exército."], "np": 1},
+  {"v": 8, "l": ["Ele matará à espada", "as tuas filhas que estão no campo;", "levantará contra ti trincheiras,", "construirá ao teu redor uma rampa", "e erguerá contra ti uma cobertura de escudos;"]},
+  {"v": 9, "l": ["Lançará contra os teus muros", "os golpes dos seus aríetes", "e derrubará as tuas torres", "com as suas armas."]},
+  {"v": 10, "l": ["A multidão dos seus cavalos", "te cobrirá de poeira;", "com o estrondo dos cavaleiros,", "das rodas e dos carros", "os teus muros tremerão,", "quando ele entrar pelas tuas portas", "como se entra numa cidade arrombada."]},
+  {"v": 11, "l": ["Com os cascos dos seus cavalos", "pisará todas as tuas ruas,", "matará o teu povo à espada,", "e as colunas da tua força", "cairão por terra."]},
+  {"v": 12, "l": ["Saquearão as tuas riquezas,", "roubarão as tuas mercadorias,", "derrubarão os teus muros,", "destruirão as tuas casas magníficas", "e lançarão no meio das águas", "as tuas pedras, a madeira e o pó."]},
+  {"v": 13, "l": ["Farei cessar o ruído dos teus cânticos,", "e o som das tuas cítaras não se ouvirá mais."], "np": 1},
+  {"v": 14, "l": ["Farei de ti uma rocha nua;", "serás um lugar para estender redes;", "não serás mais reconstruída,", "pois eu, o Senhor, falei,", "oráculo do Senhor Deus."]},
+  {"s": "O lamento dos príncipes do mar"},
+  {"v": 15, "t": "Assim diz o Senhor Deus a Tiro: Não tremerão as ilhas com o estrondo da tua queda e com o gemido dos teus feridos, quando se fizer a matança no meio de ti?"},
+  {"v": 16, "t": "Todos os príncipes do mar descerão dos seus tronos, tirarão os seus mantos e despirão as suas roupas bordadas; e se vestirão de tremores, se sentarão no chão, tremerão a cada instante e ficarão pasmos por tua causa."},
+  {"v": 17, "l": ["Entoarão sobre ti uma lamentação", "e te dirão:", "Como pereceste, tu que habitavas no mar,", "cidade famosa,", "que eras poderosa no mar,", "tu e os teus habitantes,", "que eram temidos por todos!"], "np": 1},
+  {"v": 18, "l": ["Agora as ilhas tremerão", "no dia da tua queda,", "e as ilhas do mar se assustarão", "com o teu fim."]},
+  {"v": 19, "t": "Pois assim diz o Senhor Deus: Quando eu fizer de ti uma cidade desolada, como as cidades desabitadas, quando fizer subir sobre ti o abismo e as águas imensas te cobrirem,", "np": 1},
+  {"v": 20, "t": "eu te farei descer com os que descem à cova, para junto do povo de outrora, e te farei habitar nas profundezas da terra, como as ruínas antigas, com os que descem à cova, para que não sejas mais habitada; e darei esplendor à terra dos vivos."},
+  {"v": 21, "t": "Farei de ti um objeto de horror, e deixarás de existir; serás procurada, mas nunca mais serás encontrada, oráculo do Senhor Deus."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 2, "apos": "Tiro", "texto": "Cidade fenícia construída numa ilha, grande porto comercial, que resistiu treze anos ao cerco de Nabucodonosor.", "origem": "revista do projeto antigo"},
+  {"id": "n02", "v": 6, "apos": "filhas", "texto": "As cidades que dependiam de Tiro, no continente.", "origem": "revista do projeto antigo"}
+ ],
+ "comentarios": {}
+}

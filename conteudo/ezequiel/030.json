@@ -1,0 +1,46 @@
+{
+ "livro": "ezequiel",
+ "cap": 30,
+ "estado": "em revisão",
+ "atualizado": "2026-12-29",
+ "trechos": [
+  {"id": "1", "titulo": "O dia do Senhor contra o Egito", "de": 1},
+  {"id": "2", "titulo": "O braço quebrado do faraó", "de": 20}
+ ],
+ "texto": [
+  {"s": "O dia do Senhor contra o Egito"},
+  {"v": 1, "t": "A palavra do Senhor me foi dirigida:"},
+  {"v": 2, "l": ["Filho do homem, profetiza e dize: Assim diz o Senhor Deus:", "Gemei: Ai daquele dia!"], "np": 1},
+  {"v": 3, "l": ["Pois está perto o dia,", "está perto o dia do Senhor,", "dia de nuvens;", "será o tempo das nações."]},
+  {"v": 4, "l": ["A espada virá contra o Egito,", "e haverá terror na Etiópia,", "quando caírem os feridos no Egito,", "quando levarem as suas riquezas", "e caírem em ruínas os seus alicerces."], "np": 1},
+  {"v": 5, "l": ["A Etiópia, Fut e Lud,", "toda a mistura de povos, e Cub,", "e os filhos da terra da aliança", "cairão com eles pela espada."]},
+  {"v": 6, "l": ["Assim diz o Senhor:", "Cairão os que apoiam o Egito,", "e o orgulho do seu poder será abatido;", "desde Magdol até Siene", "cairão nele pela espada,", "oráculo do Senhor Deus."], "np": 1},
+  {"v": 7, "t": "Serão devastados no meio dos países desolados, e as suas cidades estarão no meio das cidades desertas;"},
+  {"v": 8, "t": "e saberão que eu sou o Senhor, quando eu puser fogo no Egito e todos os que o ajudam forem esmagados."},
+  {"v": 9, "t": "Naquele dia sairão mensageiros da minha parte, em navios, para aterrorizar a Etiópia confiante; e haverá entre eles terror no dia do Egito; pois eis que ele vem.", "np": 1},
+  {"v": 10, "t": "Assim diz o Senhor Deus: Farei cessar a multidão do Egito pela mão de Nabucodonosor, rei da Babilônia.", "np": 1},
+  {"v": 11, "t": "Ele e o seu povo com ele, os mais violentos das nações, serão trazidos para destruir a terra; desembainharão as espadas contra o Egito e encherão a terra de mortos."},
+  {"v": 12, "t": "Secarei os canais do Nilo e venderei a terra às mãos de homens maus; devastarei a terra e tudo o que ela contém pela mão de estrangeiros. Eu, o Senhor, falei."},
+  {"v": 13, "l": ["Assim diz o Senhor Deus:", "Destruirei os ídolos", "e farei desaparecer de Mênfis os falsos deuses;", "não haverá mais príncipe", "na terra do Egito,", "e espalharei o terror na terra do Egito."], "np": 1},
+  {"v": 14, "l": ["Devastarei a terra de Patros,", "porei fogo em Tânis", "e executarei os meus julgamentos em Nô."]},
+  {"v": 15, "t": "Derramarei o meu furor sobre Sin, a fortaleza do Egito, e exterminarei a multidão de Nô."},
+  {"v": 16, "t": "Porei fogo no Egito; Sin se contorcerá de dor como a mulher que dá à luz, Nô será arrombada, e Mênfis terá inimigos em pleno dia."},
+  {"v": 17, "t": "Os jovens de Heliópolis e de Bubástis cairão pela espada, e as próprias cidades irão para o cativeiro."},
+  {"v": 18, "t": "Em Táfnis o dia escurecerá, quando eu quebrar ali os jugos do Egito e acabar nela o orgulho do seu poder; uma nuvem a cobrirá, e as suas filhas irão para o cativeiro."},
+  {"v": 19, "t": "Executarei os meus julgamentos no Egito, e saberão que eu sou o Senhor."},
+  {"s": "O braço quebrado do faraó"},
+  {"v": 20, "t": "No décimo primeiro ano, no primeiro mês, no dia sete do mês, a palavra do Senhor me foi dirigida:"},
+  {"v": 21, "t": "Filho do homem, quebrei o braço do faraó, rei do Egito, e eis que não foi enfaixado para ser curado, nem envolvido em ataduras e faixas, para que recobre a força e possa empunhar a espada."},
+  {"v": 22, "t": "Por isso assim diz o Senhor Deus: Eis que estou contra o faraó, rei do Egito; quebrarei os seus braços, o que está forte e o que já está quebrado, e farei cair a espada da sua mão.", "np": 1},
+  {"v": 23, "t": "Dispersarei os egípcios entre as nações e os espalharei pelos países."},
+  {"v": 24, "t": "Fortalecerei os braços do rei da Babilônia e porei a minha espada na sua mão; mas quebrarei os braços do faraó, e ele gemerá diante dele como gemem os feridos de morte.", "np": 1},
+  {"v": 25, "t": "Fortalecerei os braços do rei da Babilônia, e os braços do faraó cairão; e saberão que eu sou o Senhor, quando puser a minha espada na mão do rei da Babilônia e ele a estender contra a terra do Egito."},
+  {"v": 26, "t": "Dispersarei os egípcios entre as nações e os espalharei pelos países; e saberão que eu sou o Senhor."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 5, "apos": "aliança", "texto": "Talvez os judeus refugiados no Egito.", "origem": "revista do projeto antigo"},
+  {"id": "n02", "v": 15, "apos": "Nô", "texto": "Sin é Pelúsio, fortaleza na fronteira oriental do Egito; Nô é Tebas, a antiga capital, no sul.", "origem": "revista do projeto antigo"},
+  {"id": "n03", "v": 20, "apos": "mês", "texto": "Em abril de 587 antes de Cristo, depois do fracasso do exército egípcio que tentara socorrer Jerusalém.", "origem": "revista do projeto antigo"}
+ ],
+ "comentarios": {}
+}

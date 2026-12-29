@@ -1,0 +1,43 @@
+{
+ "livro": "ezequiel",
+ "cap": 29,
+ "estado": "em revisão",
+ "atualizado": "2026-12-29",
+ "trechos": [
+  {"id": "1", "titulo": "Contra o faraó, o grande dragão", "de": 1},
+  {"id": "2", "titulo": "O Egito, salário de Nabucodonosor", "de": 17}
+ ],
+ "texto": [
+  {"s": "Contra o faraó, o grande dragão"},
+  {"v": 1, "t": "No décimo ano, no décimo mês, no dia doze do mês, a palavra do Senhor me foi dirigida:"},
+  {"v": 2, "t": "Filho do homem, volta o rosto contra o faraó, rei do Egito, e profetiza contra ele e contra todo o Egito."},
+  {"v": 3, "l": ["Fala e dize: Assim diz o Senhor Deus:", "Eis que estou contra ti, faraó,", "rei do Egito,", "grande dragão, deitado", "no meio dos teus rios,", "que dizes: O Nilo é meu,", "e fui eu que me fiz a mim mesmo!"], "np": 1},
+  {"v": 4, "l": ["Porei ganchos nas tuas mandíbulas", "e farei que os peixes dos teus rios", "se grudem às tuas escamas;", "e te tirarei do meio dos teus rios,", "com todos os peixes dos teus rios", "grudados às tuas escamas."]},
+  {"v": 5, "l": ["Eu te lançarei no deserto,", "a ti e a todos os peixes dos teus rios;", "cairás sobre a face do campo;", "não serás recolhido nem sepultado.", "Eu te entreguei como alimento", "aos animais da terra e às aves do céu."]},
+  {"v": 6, "l": ["E todos os habitantes do Egito saberão", "que eu sou o Senhor,", "porque foste um bordão de cana", "para a casa de Israel:"], "np": 1},
+  {"v": 7, "l": ["quando te pegaram com a mão,", "tu te quebraste e lhes rasgaste o ombro;", "quando se apoiaram em ti,", "tu te partiste", "e fizeste vacilar os seus rins."]},
+  {"v": 8, "t": "Por isso assim diz o Senhor Deus: Eis que vou fazer vir contra ti a espada e exterminarei de ti homens e animais;", "np": 1},
+  {"v": 9, "t": "a terra do Egito se tornará um deserto e uma desolação; e saberão que eu sou o Senhor. Porque ele disse: O Nilo é meu, e fui eu que o fiz,"},
+  {"v": 10, "t": "por isso eis que estou contra ti e contra os teus rios; farei da terra do Egito ruínas e completa desolação, desde Magdol até Siene e até a fronteira da Etiópia."},
+  {"v": 11, "t": "Nenhum pé de homem passará por ela, nem pé de animal andará por ela, e ela ficará desabitada durante quarenta anos."},
+  {"v": 12, "t": "Farei da terra do Egito um deserto no meio das terras desertas, e as suas cidades ficarão desoladas no meio das cidades arruinadas durante quarenta anos; e dispersarei os egípcios entre as nações e os espalharei pelos países."},
+  {"v": 13, "t": "Pois assim diz o Senhor Deus: Ao fim de quarenta anos, reunirei os egípcios dentre os povos por onde tiverem sido dispersos;", "np": 1},
+  {"v": 14, "t": "mudarei a sorte do Egito e os farei voltar à terra de Patros, a terra da sua origem; e ali serão um reino humilde."},
+  {"v": 15, "t": "Será o mais humilde dos reinos e não se elevará mais acima das nações; eu os tornarei pequenos, para que não dominem as nações."},
+  {"v": 16, "t": "E não serão mais objeto de confiança para a casa de Israel, lembrança da iniquidade de se voltar para eles; e saberão que eu sou o Senhor Deus."},
+  {"s": "O Egito, salário de Nabucodonosor"},
+  {"v": 17, "t": "No vigésimo sétimo ano, no primeiro mês, no primeiro dia do mês, a palavra do Senhor me foi dirigida:"},
+  {"v": 18, "t": "Filho do homem, Nabucodonosor, rei da Babilônia, fez o seu exército trabalhar duramente contra Tiro; todas as cabeças ficaram calvas e todos os ombros esfolados; mas nem ele nem o seu exército receberam de Tiro salário pelo trabalho que fizeram contra ela."},
+  {"v": 19, "t": "Por isso assim diz o Senhor Deus: Eis que vou dar a Nabucodonosor, rei da Babilônia, a terra do Egito; ele levará as suas riquezas, saqueará os seus despojos e tomará a sua presa: esse será o salário do seu exército,", "np": 1},
+  {"v": 20, "t": "a paga pelo trabalho que fez contra ela. Eu lhe dou a terra do Egito, porque trabalharam para mim, oráculo do Senhor Deus."},
+  {"v": 21, "t": "Naquele dia farei brotar a força da casa de Israel e abrirei a tua boca no meio deles; e saberão que eu sou o Senhor."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "mês", "texto": "Em janeiro de 587 antes de Cristo, durante o cerco de Jerusalém.", "origem": "revista do projeto antigo"},
+  {"id": "n02", "v": 3, "apos": "dragão", "texto": "A imagem lembra o crocodilo do Nilo e os monstros marinhos das lendas antigas.", "origem": "revista do projeto antigo"},
+  {"id": "n03", "v": 10, "apos": "Etiópia", "texto": "De Magdol, no norte, até Siene, a atual Assuã, no sul: o Egito inteiro.", "origem": "revista do projeto antigo"},
+  {"id": "n04", "v": 17, "apos": "ano", "texto": "Em 571 antes de Cristo, a data mais tardia do livro.", "origem": "revista do projeto antigo"},
+  {"id": "n05", "v": 18, "apos": "salário", "texto": "Depois de treze anos de cerco, Tiro se rendeu por acordo, sem ser saqueada.", "origem": "revista do projeto antigo"}
+ ],
+ "comentarios": {}
+}
