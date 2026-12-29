@@ -34,5 +34,55 @@
   {"id": "n02", "v": 6, "apos": "Masfa", "texto": "Com Jerusalém destruída, Masfa, mais ao norte, passou a ser a sede do governo.", "origem": "nova"},
   {"id": "n03", "v": 14, "apos": "Ismael", "texto": "Ismael era da família real (41,1).", "origem": "nova"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "pagao",
+     "titulo": "Deus age e fala por meio de um pagão",
+     "versiculos": [1, 2, 3],
+     "itens": [
+      {"id": "rabano-jr40-1-palavra-na-libertacao", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Exposição sobre Jeremias (Expositio super Jeremiam)", "passagem": "livro XIV, sobre Jr 40 (PL 111)", "texto": "Pergunta-se como se descreve que esta palavra do Senhor foi dirigida a Jeremias, e não se mostra qual foi a palavra nem o que manifestou. Daí se dá a entender, se não me engano, que o profeta quis indicar veladamente, por esta palavra a ele dirigida, que a própria libertação, feita pelo chefe do exército, aconteceu por vontade de Deus.", "link": "https://mlat.uzh.ch/browser/cps_2.RabMau.CoInJe2", "original": "Quaeritur autem quomodo hic sermo Domini factus esse ad Jeremiam describatur, et non ostenditur quis iste sermo fuerit vel quid manifestaverit. Unde ni fallor datur intelligi, quod ipsam liberatione suam per principem militiae divino nutu factam, propheta occulte per hunc sermonem ad se prolatum intimare voluerit"},
+      {"id": "dionisio-jr40-3-pagao-conhece-o-deus-de-israel", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Exposição sobre o profeta Jeremias (Enarratio in Ieremiam prophetam)", "passagem": "sobre Jr 40,2-3 (Opera omnia, t. 9, Montreuil, 1899–1900)", "texto": "Mas de onde vinha a este pagão o conhecimento do Deus de Israel, e de que ele tinha anunciado isso pelos profetas e entregado os judeus aos caldeus por causa dos pecados deles? Pode-se responder que também o seu senhor, o rei Nabucodonosor, soube dessas coisas; e talvez, desde o tempo do cativeiro de Joaquim, as tenham aprendido do que contavam os judeus levados para a Babilônia, entre os quais estavam Daniel e os seus três companheiros.", "link": "https://archive.org/details/operaomniainunum09deni", "original": "Sed unde huic gentili notitia Dei Israel, et quod ipse per Prophetas ista fuerit praelocutus, quod item ipse Dominus propter Judaeorum peccata eos Chaldaeis tradiderit? Ad quod dici potest, quod etiam dominus ejus rex Nabuchodonosor ista cognovit; et forte a tempore captivitatis Joakim, talia didicerunt ex relatione Judaeorum in Babyloniam translatorum, inter quos Daniel et tres socii ejus fuerunt"}
+     ]
+    },
+    {
+     "id": "terra",
+     "titulo": "«Toda a terra está diante de ti»: Jeremias fica com os que restaram",
+     "versiculos": [4, 6],
+     "itens": [
+      {"id": "crisostomo-jr40-4-toda-a-terra", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Fragmentos sobre Jeremias, das cadeias (Fragmenta in Jeremiam)", "passagem": "sobre Jr 40 (PG 64)", "texto": "Dá-lhe mais do que se lhe tivesse dado a pátria. Abre-lhe o mundo inteiro, coisa que não tinha quando estava na pátria.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/Fragmenta%20in%20Jeremiam.pdf", "original": "Μεῖζον αὐτῷ δίδωσιν, ἢ εἰ τὴν πατρίδα δέδωκεν αὐτῷ. Πᾶσαν αὐτῷ τὴν οἰκουμένην ἀνοίγνυσιν, ὅπερ οὐκ εἶχεν ὅτε ἐπὶ τῆς πατρίδος ἦν."},
+      {"id": "crisostomo-jr40-6-medicos-repartidos", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Fragmentos sobre Jeremias, das cadeias (Fragmenta in Jeremiam)", "passagem": "sobre Jr 40 (PG 64)", "texto": "Vê como Deus dispõe tudo: mesmo depois do castigo, cuida muito deles. Não permitiu que Jeremias fosse para a Babilônia. Pois, como o povo se tinha dividido em duas partes, e uns foram levados para a Babilônia, mas estes iriam para o cativeiro no Egito, para estes o reservou. […] Aqueles tinham Daniel e Ezequiel. Não quer, pois, estando doente o corpo todo, reunir os médicos num só lugar, para que uma parte não receba mais do que o devido e a outra nada, mas cada uma na justa medida.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/Fragmenta%20in%20Jeremiam.pdf", "original": "Θέα μοι οἰκονομίαν Θεοῦ, καὶ μετὰ τὴν τιμωρίαν πολλὴν ἔχοντα αὐτῶν τὴν πρόνοιαν· οὐ συνεχώρησε τὴν Βαβυλῶνα καταλαβεῖν τὸν Ἱερεμίαν. Ἐπειδὴ γὰρ εἰς δύο διῄρητο μέρη τὰ τοῦ λαοῦ πράγματα, καὶ οἱ μὲν εἰς Βαβυλῶνα ἀπήχθησαν, οὗτοι δὲ εἰς Αἴγυπτον ἔμελλον αἰχμαλωτίζεσθαι, τούτοις ἐτήρησε τοῦτον. [...] Εἶχον ἐκεῖνοι τὸν Δανιὴλ καὶ τὸν Ἰεζεκιήλ. Οὐ βούλεται τοίνυν παντὸς τοῦ σώματος τοῦ κάμνοντος, εἰς ἓν συναγαγεῖν τοὺς ἰατροὺς, ἵνα μὴ τὸ μὲν πλέον τοῦ δέοντος ἀπολάβῃ, τὸ δὲ μηδὲ ὅλως, ἀλλ' ἕκαστον κατὰ τὴν συμμετρίαν."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "resto",
+     "titulo": "Godolias reúne o resto do povo: a misericórdia depois do castigo",
+     "versiculos": [9, 10, 11, 12],
+     "itens": [
+      {"id": "rabano-jr40-12-misericordia-no-resto", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Exposição sobre Jeremias (Expositio super Jeremiam)", "passagem": "livro XIV, sobre Jr 40 (PL 111)", "texto": "As compaixões do Senhor são muitíssimas, e os seus juízos, um abismo profundo: ele, assim como castigou justamente os pecadores e transgressores da sua lei, assim concedeu misericordiosamente o auxílio do seu consolo aos humildes e obedientes. Pois, pelos mesmos inimigos pelos quais puniu o rei infiel e os seus ministros rebeldes, constituiu também para o resto do seu povo Godolias como protetor, para que pela sua prudência se cultivasse a terra com proveito e os dispersos se reunissem e habitassem, se quisessem obedecer aos mandamentos do Senhor, na sua terra, sem temor de inimigos nem de calúnia.", "link": "https://mlat.uzh.ch/browser/cps_2.RabMau.CoInJe2", "original": "Miserationes Domini multae sunt nimis, et judicia ejus abyssus multa, qui sicut peccatores et praevaricatores legis suae juste corripuit, ita humilibus et obedientibus sibi misericorditer solatii sui opem contulit. Per ipsos enim hostes, per quos perfidum regem et rebelles ministros ejus punivit, per hos etiam reliquiis populi sui provisorem Godoliam constituit, ut ejus prudentia terrae cultus utiliter exerceret, et qui dispersi fuerant recolligerentur, habitarentque, si mandatis Domini obedire vellent, in terra sua absque timore hostium et calumnia."},
+      {"id": "guilherme-st-thierry-godolias-superior-responde", "autor": "Guilherme de Saint-Thierry", "sobre": "abade beneditino e depois monge cisterciense (c. 1085–1148), amigo de São Bernardo", "obra": "Sobre a natureza e a dignidade do amor (De natura et dignitate amoris)", "passagem": "Cap. 9 (PL 184)", "texto": "Os superiores, por sua vez, vigiando por eles como quem há de prestar contas por suas almas, pregam-lhes pelos próprios fatos aquilo que, em Jeremias, se lê que Godolias pregou ao povo de Israel: «Eu responderei por vós aos caldeus que vêm até vós. Vós, porém, colhei o trigo, o vinho e o azeite nos vossos vasos e habitai seguros nas vossas cidades».", "link": "https://mlat.uzh.ch/browser/cps_2.GuiAbb.DeNaEtD2", "original": "Ipsi vero pervigilantes pro eis quasi rationem reddituri pro animabus eorum, re ipsa ipsis praedicant, quod in Jeremia populo Israel Godolias legitur praedicasse: Ego pro vobis respondebo Chaldaeis qui veniunt ad vos. Vos autem colligite frumentum, vinum et oleum in vasis vestris, et habitate in urbibus vestris securi"}
+     ]
+    }
+   ]
+  },
+  "3": {
+   "temas": [
+    {
+     "id": "godolias",
+     "titulo": "Godolias não acredita no aviso: a boa-fé e a imprudência",
+     "versiculos": [14, 16],
+     "itens": [
+      {"id": "tomas-jr40-14-inocente-cre-em-tudo", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário a Jeremias (In Jeremiam prophetam expositio)", "passagem": "lição 3, sobre Jr 40 (Corpus Thomisticum (Busa–Alarcón))", "texto": "E não acreditou, porque acreditava nas palavras enganosas de Ismael. Como diz Pr 14: «O ingênuo acredita em tudo o que se diz; o prudente mede os seus passos».", "link": "https://www.corpusthomisticum.org/cph.html", "original": "Et non credidit, credens dolosis verbis Ismahelis. Prov. 14: innocens credit omni verbo, astutus considerat gressus suos."},
+      {"id": "dionisio-jr40-16-nem-crer-em-tudo-nem-descuidar", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Exposição sobre o profeta Jeremias (Enarratio in Ieremiam prophetam)", "passagem": "sobre Jr 40,16 (Opera omnia, t. 9, Montreuil, 1899–1900)", "texto": "Embora Godolias tenha feito bem em não acreditar logo em qualquer palavra, portou-se sem cautela ao não se guardar melhor e não investigar o caso com mais cuidado.", "link": "https://archive.org/details/operaomniainunum09deni", "original": "Quamvis benefecerit Godolias, non statim credendo omni spiritui, incaute tamen se habuit, quod non melius se observavit, nec rem diligentius investigavit."},
+      {"id": "lapide-jr40-16-cem-olhos", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Jeremias (Commentaria in Ieremiam prophetam)", "passagem": "sobre Jr 40,16 (Paris, Vivès, t. XII, 1866)", "texto": "O excesso de boa-fé e de confiança perdeu Godolias. Porque, embora quem governa não deva ser desconfiado, precisa ser um Argos, sobretudo se é novo no cargo, e ter cem olhos e cem ouvidos; e, embora nem sempre deva acreditar nos informantes, investigue o que eles anunciam e, enquanto isso, proteja-se.", "link": "https://archive.org/details/commentariainscr12lapi", "original": "Nimia fides et confidentia perdidit Godoliam. Esto enim non debeat esse suspicax princeps, tamen Argus sit oportet, praesertim si novus sit, ut centum habeat oculos, et centum aures; ac esto exploratoribus non semper fidem adhibeat, tamen indaget ea quae nuntiant, sibique interim caveat"}
+     ]
+    }
+   ]
+  }
+ }
 }

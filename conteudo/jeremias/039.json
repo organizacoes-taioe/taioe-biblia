@@ -37,5 +37,56 @@
   {"id": "n03", "v": 3, "apos": "Meio", "texto": "À porta da cidade se governava e se julgava: ao sentar-se ali, os vencedores tomam posse dela.", "origem": "nova"},
   {"id": "n04", "v": 14, "apos": "Aicam", "texto": "Aicam, pai de Godolias, já tinha salvado Jeremias da morte (26,24).", "origem": "nova"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "fuga",
+     "titulo": "Sedecias foge na noite: a profecia se cumpre",
+     "versiculos": [4, 5],
+     "itens": [
+      {"id": "crisostomo-jr39-4-fuga-da-profecia", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Fragmentos sobre Jeremias, das cadeias (Fragmenta in Jeremiam)", "passagem": "sobre Jr 39 (PG 64)", "texto": "Todo o exército fica, então, conhecendo a força da profecia. Sedecias, porém, fugiu, pois esperava tornar sem efeito a profecia. Mas foi apanhado e vê um sofrimento terrível.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/Fragmenta%20in%20Jeremiam.pdf", "original": "Μανθάνει λοιπὸν πᾶσα ἡ στρατιὰ τὴν ἰσχὺν τῆς προφητείας. Ὁ δὲ Σεδεκίας ἔφυγε· προσεδόκησε γὰρ παραγράψειν τὴν προφητείαν. Ἀλλ' ἑάλω, καὶ δεινὸν ὁρᾷ πάθος·"},
+      {"id": "dionisio-jr39-4-fuga-figurada-por-ezequiel", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Exposição sobre o profeta Jeremias (Enarratio in Ieremiam prophetam)", "passagem": "sobre Jr 39,4 (Opera omnia, t. 9, Montreuil, 1899–1900)", "texto": "E, para representar de antemão estas coisas como profecia, o Senhor mandou Ezequiel abrir um buraco no muro, sair por ele e levar aos ombros a bagagem de exilado, como se descreve longamente em Ezequiel.", "link": "https://archive.org/details/operaomniainunum09deni", "original": "Et ad ista prophetice designanda, praecepit Dominus Ezechieli perfodere parietem, egredique per eum, et vasa transmigrationis ferre in humeris, prout in Ezechiele diffuse describitur."}
+     ]
+    },
+    {
+     "id": "filhos",
+     "titulo": "Os filhos mortos e os olhos furados: a última coisa que o rei viu",
+     "versiculos": [6, 7],
+     "itens": [
+      {"id": "crisostomo-jr39-7-olhos-so-para-ver", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Fragmentos sobre Jeremias, das cadeias (Fragmenta in Jeremiam)", "passagem": "sobre Jr 39 (PG 64)", "texto": "Foi testemunha da matança dos filhos. Deixaram-lhe os olhos abertos só o bastante para conhecer as próprias desgraças.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/Fragmenta%20in%20Jeremiam.pdf", "original": "μάρτυς ἐγένετο τῆς σφαγῆς τῶν παίδων. Τοσοῦτον εἴασεν ἀνοιγῆναι τοὺς ὀφθαλμοὺς αὐτοῦ, ὅσον μαθεῖν τὰς οἰκείας συμφοράς."},
+      {"id": "lapide-jr39-7-olhos-do-juramento", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Jeremias (Commentaria in Ieremiam prophetam)", "passagem": "sobre Jr 39,5-7 (Paris, Vivès, t. XII, 1866)", "texto": "Por isso primeiro matou os filhos diante dos olhos dele; depois tirou-lhe os olhos com que, erguendo-os ao céu, tinha invocado a Deus como testemunha da sua fidelidade; e, porque seguira os conselhos cegos dos seus, deixou-o cego.", "link": "https://archive.org/details/commentariainscr12lapi", "original": "Hinc primum in oculis ejus filios occidit : deinde oculos illi ademit, quibus suspiciens in coelum Deum in testem suae fidelitatis invocaverat, et quia caeca suorum consilia secutus erat, eum excaecavit."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "honra",
+     "titulo": "O inimigo honra o profeta que os seus tinham prendido",
+     "versiculos": [11, 12, 13, 14],
+     "itens": [
+      {"id": "newman-jr39-11-bondade-veio-dos-pagaos", "autor": "São John Henry Newman", "sobre": "cardeal (1801–1890), Doutor da Igreja", "obra": "Sermões paroquiais (Parochial and Plain Sermons), «Jeremias, uma lição para os desiludidos»", "passagem": "vol. 8, sermão 9 (newmanreader.org)", "texto": "Nabucodonosor, o rei pagão da Babilônia e conquistador de Jerusalém, foi uma das poucas pessoas que mostraram bondade para com Jeremias. Esse grande rei, que mais tarde honrou Daniel e por fim foi levado, por um severo castigo, a reconhecer o Deus do céu, ao tomar a cidade libertou Jeremias da prisão.", "link": "https://www.newmanreader.org/works/parochial/volume8/sermon9.html", "original": "Nebuchadnezzar, the heathen king of Babylon and conqueror of Jerusalem, was one of the few persons who showed him kindness. This great king, who afterwards honoured Daniel, and was at length brought to acknowledge the God of heaven by a severe chastisement, on the taking of the city delivered Jeremiah from prison"},
+      {"id": "teodoreto-jr39-14-promessa-cumprida", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Interpretação de Jeremias (Interpretatio in Jeremiam)", "passagem": "sobre Jr 39 (PG 81)", "texto": "Cumpriu-se, assim, a promessa de Deus: ao constituir o profeta, prometeu mostrá-lo invencível, semelhante a uma coluna de ferro e a uma muralha de bronze, porque combateriam contra ele, mas não prevaleceriam.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Jeremiam.pdf", "original": "Πέρας μέντοι εἴληφεν ἡ τοῦ Θεοῦ ἐπαγγελία· χειροτονήσας γὰρ τὸν προφήτην, ὑπέσχετο ἄμαχον αὐτὸν δείξειν, καὶ στύλῳ σιδηρῷ, καὶ τείχει χαλκῷ ὅμοιον, ὅτι πολεμήσουσι μὲν αὐτὸν, οὐ περιγενήσονται δέ."},
+      {"id": "rabano-jr39-14-mesma-mao-paga-a-cada-um", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Exposição sobre Jeremias (Expositio super Jeremiam)", "passagem": "livro XIII, sobre Jr 39 (PL 111)", "texto": "Justo é o Senhor, e reto o seu juízo, ele que retribui a cada um segundo as suas obras. Assim como, por meio dos ministros do flagelo, inflige aos soberbos e desprezadores as penas merecidas, assim, pelos mesmos, concede aos mansos e obedientes os cuidados devidos de compaixão e consolo.", "link": "https://mlat.uzh.ch/browser/cps_2.RabMau.CoInJe2", "original": "Justus est Dominus et rectum judicium ejus, qui reddit singulis secundum opera eorum. Denique sicut per ministros flagelli superbis et contemptoribus dignas irrogat poenas, sic mansuetis et obedientibus per eosdem miserationis et solatii debitas impendit curas."}
+     ]
+    }
+   ]
+  },
+  "3": {
+   "temas": [
+    {
+     "id": "confiaste",
+     "titulo": "«Porque confiaste em mim»: o prêmio de Ebed-Melec",
+     "versiculos": [17, 18],
+     "itens": [
+      {"id": "teodoreto-jr39-18-ebed-melec-servo-feliz", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Interpretação de Jeremias (Interpretatio in Jeremiam)", "passagem": "sobre Jr 39 (PG 81)", "texto": "De que valeu a Sedecias a realeza? E em que prejudicou Ebed-Melec a servidão? Aquele, por causa da impiedade, sofreu tudo aquilo; este, por causa da piedade, não provou os males.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Jeremiam.pdf", "original": "Τί γὰρ ὤνησε τὸν Σεδεκίαν ἡ βασιλεία; Τί δὲ παρέβλαψε τὸν Ἀβδεμέλεχ ἡ δουλεία; Ὁ μὲν γὰρ διὰ τὴν ἀσέβειαν ἐκεῖνα πέπονθεν ἅπαντα· ὁ δὲ διὰ τὴν εὐλάβειαν πεῖραν οὐκ ἔλαβε τῶν κακῶν."},
+      {"id": "dionisio-jr39-18-quem-espera-salva-se", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Exposição sobre o profeta Jeremias (Enarratio in Ieremiam prophetam)", "passagem": "sobre Jr 39,18 (Opera omnia, t. 9, Montreuil, 1899–1900)", "texto": "Esta foi a razão particular e principal da sua libertação: a confiança que teve em Deus. Mereceu-a também por algumas obras boas, sobretudo por se ter empenhado tanto em tirar Jeremias da cisterna.", "link": "https://archive.org/details/operaomniainunum09deni", "original": "Haec fuit specialis et maxima ratio suae liberationis, confidentia quam habuit in Deo. Meruit quoque id ipsum per aliqua opera bona, praesertim quod de liberatione Jeremiae a lacu, tam sollicitus fuit."},
+      {"id": "afonso-jr39-18-confiaste-em-mim", "autor": "Santo Afonso Maria de Ligório", "sobre": "bispo de Sant'Agata dei Goti (1696–1787), fundador dos Redentoristas, Doutor da Igreja", "obra": "Reflexões devotas (Riflessioni devote)", "passagem": "sobre Jr 39,18 (IntraText)", "texto": "Cuidemos de obedecer a Deus em tudo o que nos manda e aconselha, e depois deixemos a ele mesmo o cuidado da nossa salvação, e ele providenciará todos os meios de que precisamos para nos salvar. «Terás a tua vida salva, porque confiaste em mim.» Quem põe toda a sua confiança em Deus está seguro da sua salvação eterna.", "link": "https://www.intratext.com/IXT/ITASA0000/_P2WF.HTM#2YZ88", "original": "Attendiamo noi ad ubbidire a Dio in tutto ciò che ci comanda e ci consiglia, e poi lasciamo a lui stesso la cura della nostra salute, ed egli penserà a darci tutti i mezzi che ci bisognano a salvarci. Erit tibi anima tua in salutem, quia in me habuisti fiduciam. Chi ripone tutta la sua confidenza in Dio è sicuro della sua eterna salute."}
+     ]
+    }
+   ]
+  }
+ }
 }
