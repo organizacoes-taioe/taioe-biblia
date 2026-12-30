@@ -1,5 +1,32 @@
 [
  {
+  "id": "jeronimo-hab3-cantico-de-penitencia",
+  "autor": "São Jerônimo",
+  "autor_id": "São Jerônimo",
+  "datas": "c. 347–420",
+  "titulo_autor": "presbítero e doutor da Igreja",
+  "obra": "Diálogo contra os pelagianos (Dialogus contra Pelagianos)",
+  "passagem": "livro I, 39",
+  "edicao": "PL 23",
+  "livro": "habacuc",
+  "capitulo": 3,
+  "trecho": 1,
+  "versiculos": [
+   1
+  ],
+  "lingua": "la",
+  "original": "Abacuc propheta Canticum suum hoc inscribit titulo: Oratio Abacuc prophetae pro ignorationibus. Locutus enim fuerat audacter ad Dominum, et dixerat: 739 Usquequo, Domine, clamabo, et non audies? [...] Pro quo se ipse reprehendens quod per ignorantiam sit locutus, scribit Canticum poenitentiae.",
+  "fonte_url": "https://mlat.uzh.ch/browser?idno=7158",
+  "traducao_pt": "O profeta Habacuc intitula assim o seu cântico: «Oração do profeta Habacuc pelas ignorâncias». Pois ele tinha falado com audácia ao Senhor e dito: «Até quando, Senhor, clamarei, e tu não ouvirás?» [...] Repreendendo-se a si mesmo por isso, por ter falado por ignorância, escreve o cântico da penitência.",
+  "temas": [
+   "a oração",
+   "arrependimento"
+  ],
+  "resumo": "O cântico é a penitência do profeta pelas palavras audazes do começo.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
   "id": "agostinho-hab3-entre-dois-animais",
   "autor": "Santo Agostinho",
   "autor_id": "Santo Agostinho",
@@ -80,6 +107,33 @@
   "direitos": "domínio público"
  },
  {
+  "id": "cirilo-jerusalem-hab3-entre-duas-vidas",
+  "autor": "São Cirilo de Jerusalém",
+  "autor_id": "São Cirilo de Jerusalém",
+  "datas": "c. 315–386",
+  "titulo_autor": "bispo e doutor da Igreja",
+  "obra": "Catequeses aos que vão ser iluminados (Catecheses ad illuminandos)",
+  "passagem": "catequese 12, 20",
+  "edicao": "PG 33",
+  "livro": "habacuc",
+  "capitulo": 3,
+  "trecho": 1,
+  "versiculos": [
+   2
+  ],
+  "lingua": "grc",
+  "original": "καὶ τί τὸ σημεῖόν ἐστιν ὦ προφῆτα τοῦ ἐρχομένου κυρίου; ὁ δέ φησιν ἑξῆς· ἐν μέσῳ δύο ζωῶν γνωσθήσῃ. τοῦτο πρὸς τὸν κύριον λέγων σαφῶς, ὅτι παραγενόμενος ἔνσαρκος ζῇς καὶ τελευτᾷς καὶ ἀναστὰς ἐκ νεκρῶν ζῇς πάλιν.",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyrillus%20Hierosolymitanus_PG%2033/Catecheses%20ad%20illuminandos.pdf",
+  "traducao_pt": "E qual é, ó profeta, o sinal do Senhor que vem? Ele diz em seguida: «Serás conhecido no meio de duas vidas.» Diz isto claramente ao Senhor: que, vindo na carne, vives, morres e, ressuscitado dos mortos, vives outra vez.",
+  "temas": [
+   "no meio de dois animais",
+   "a Ressurreição"
+  ],
+  "resumo": "As «duas vidas» são a de Cristo antes de morrer e depois de ressuscitar.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
   "id": "crisologo-hab3-servo-acha-o-senhor-feito-pai",
   "autor": "São Pedro Crisólogo",
   "autor_id": "São Pedro Crisólogo",
@@ -95,15 +149,69 @@
    2
   ],
   "lingua": "la",
-  "original": "Hoc reor non ambiguum Habacuc prophetam mentis intuitu praevidisse, dum se tanto pavore concussum, hujus auditus taliter exagitatum tremore, dicit: Domine, audivi auditum tuum, et timui; consideravi opera tua, et expavi. Auditum timuit, non quia tunc propheta tantus audierit Dominum, sed quia tunc servus Dominum suum sibi conversum reperit, et audivit in patrem;",
+  "original": "Hoc reor non ambiguum Habacuc prophetam mentis intuitu praevidisse, dum se tanto pavore concussum, hujus auditus taliter exagitatum tremore, dicit: Domine, audivi auditum tuum, et timui; consideravi opera tua, et expavi. Auditum timuit, non quia tunc propheta tantus audierit Dominum, sed quia tunc servus Dominum suum sibi conversum reperit, et audivit in patrem; [...]",
   "fonte_url": "https://mlat.uzh.ch/browser?idno=7597",
-  "traducao_pt": "Penso que o profeta Habacuc previu isto sem dúvida pelo olhar da alma, quando, abalado por tão grande pavor, agitado de tal modo pelo tremor do que ouvira, diz: «Senhor, ouvi a tua fama, e temi; considerei as tuas obras, e fiquei apavorado.» Temeu o que ouviu, não porque um profeta tão grande tivesse então ouvido o Senhor, mas porque então o servo encontrou o seu Senhor voltado para si, e o ouviu como pai;",
+  "traducao_pt": "Penso que o profeta Habacuc previu isto sem dúvida pelo olhar da alma, quando, abalado por tão grande pavor, agitado de tal modo pelo tremor do que ouvira, diz: «Senhor, ouvi a tua fama, e temi; considerei as tuas obras, e fiquei apavorado.» Temeu o que ouviu, não porque um profeta tão grande tivesse então ouvido o Senhor, mas porque então o servo encontrou o seu Senhor voltado para si, e o ouviu como pai [...]",
   "temas": [
    "temor",
    "filiação"
   ],
   "resumo": "O pavor do profeta é o do servo que descobre que o Senhor se fez seu Pai.",
   "relevancia": 3,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "eusebio-hab3-misericordia-no-lugar-da-ira",
+  "autor": "Eusébio de Cesareia",
+  "autor_id": "Eusébio de Cesareia",
+  "datas": "c. 260–339",
+  "titulo_autor": "bispo e historiador",
+  "obra": "Demonstração evangélica (Demonstratio evangelica)",
+  "passagem": "livro VI, 15, 7-8",
+  "edicao": "PG 22",
+  "livro": "habacuc",
+  "capitulo": 3,
+  "trecho": 1,
+  "versiculos": [
+   2
+  ],
+  "lingua": "grc",
+  "original": "πλὴν ἀλλ' ἐν αὐτῷ τούτῳ, φησίν, τῷ καιρῷ, ἐφ' ᾧ τὴν ψυχὴν ἐταράχθην. ὀργῆς τοῖς ἀνθρώποις οὐδεπώποτε ἄλλοτε ἐπαιωρηθείσης διὰ τὰς τολμηθείσας κατὰ τοῦ κυρίου δυσσεβείας, ἐλέους αὐτὸς ὁ φιλανθρωπότατος κύριος ἀντὶ ὀργῆς ἐμνήσθη, ὡς ἂν ἀγαθοῦ τυγχάνων πατρὸς υἱός. 6.15.8 τὸ γοῦν πάθος αὐτοῦ τῷ παντὶ κόσμῳ σωτηρίας τῆς κατὰ θεὸν καὶ ἐλέους κατέστη αἴτιον.",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Eusebius%20Caesariensis_PG%2019-24/Demonstratio%20evangelica.pdf",
+  "traducao_pt": "Mas, diz ele, justamente nesse momento em que a minha alma se perturbou, quando pairava sobre os homens uma ira como nunca antes, por causa das impiedades ousadas contra o Senhor, o próprio Senhor, cheio de amor pelos homens, lembrou-se da misericórdia em lugar da ira, como filho de um Pai bom. Assim a sua Paixão se tornou para o mundo inteiro causa de salvação e de misericórdia segundo Deus.",
+  "temas": [
+   "na ira, a misericórdia",
+   "a Paixão"
+  ],
+  "resumo": "Na hora da maior ira, a Paixão trouxe ao mundo a misericórdia.",
+  "relevancia": 3,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "jeronimo-hab3-faze-reviver-a-ressurreicao",
+  "autor": "São Jerônimo",
+  "autor_id": "São Jerônimo",
+  "datas": "c. 347–420",
+  "titulo_autor": "presbítero e doutor da Igreja",
+  "obra": "Comentário a Habacuc (Commentaria in Abacuc)",
+  "passagem": "livro II, sobre Hab 3,2",
+  "edicao": "PL 25",
+  "livro": "habacuc",
+  "capitulo": 3,
+  "trecho": 1,
+  "versiculos": [
+   2
+  ],
+  "lingua": "la",
+  "original": "Vivifica ergo quod pollicitus es, hoc est, tuum imple promissum; non moriatur irritus sermo tuus, sed opere compleatur. Quod quidem juxta nos, et de resurrectione Salvatoris intelligi potest: ut ille qui pro nobis mortuus est, consurgat a mortuis, et vivificetur.",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInAb2",
+  "traducao_pt": "Faze, pois, viver o que prometeste, isto é, cumpre a tua promessa; que a tua palavra não morra sem efeito, mas se cumpra em obra. Segundo nós, isso pode entender-se também da ressurreição do Salvador: que aquele que morreu por nós se levante dos mortos e reviva.",
+  "temas": [
+   "faze-a reviver",
+   "a Ressurreição"
+  ],
+  "resumo": "«Faze-a reviver»: cumpre a promessa, ressuscitando aquele que morreu por nós.",
+  "relevancia": 2,
   "direitos": "domínio público"
  },
  {
@@ -134,6 +242,32 @@
   "direitos": "domínio público"
  },
  {
+  "id": "teodoreto-hab3-entre-duas-vidas-o-juiz",
+  "autor": "Teodoreto de Ciro",
+  "autor_id": "Teodoreto de Ciro",
+  "datas": "c. 393–458",
+  "titulo_autor": "bispo de Ciro",
+  "obra": "Comentário aos doze profetas (Interpretatio in XII prophetas minores)",
+  "passagem": "sobre Hab 3,2",
+  "edicao": "PG 81",
+  "livro": "habacuc",
+  "capitulo": 3,
+  "trecho": 1,
+  "versiculos": [
+   2
+  ],
+  "lingua": "grc",
+  "original": "Τοῦτο ὑπό τινων διαφόρως νενόηται. Οἱ μὲν δύο ζῶα νενοήκασιν ἀγγέλους καὶ ἀνθρώπους· οἱ δὲ τῶν ἀσωμάτων δυνάμεων τὰ τῇ θείᾳ δόξῃ πελάζοντα, τὰ Χερουβὶμ καὶ τὰ Σεραφίμ· ἄλλοι δὲ Ἰουδαίους καὶ Βαβυλωνίους. Ἐμοὶ δὲ δοκεῖ μὴ ζῶα, ἀλλὰ ζωὰς εἰρηκέναι τὸν προφήτην, τήν τε παροῦσαν, καὶ τὴν μέλλουσαν, ὧν μέσος ὁ δίκαιος Κριτὴς ἀναφαίνεται.",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf",
+  "traducao_pt": "Isto foi entendido de vários modos. Uns entenderam os dois animais como os anjos e os homens; outros, como as potências incorpóreas que estão perto da glória divina, os querubins e os serafins; outros, como os judeus e os babilônios. A mim parece que o profeta não falou de animais, mas de vidas, a presente e a futura, no meio das quais aparece o justo Juiz.",
+  "temas": [
+   "no meio de dois animais"
+  ],
+  "resumo": "Os «dois animais» são a vida presente e a futura, entre as quais se revela o Juiz.",
+  "relevancia": 1,
+  "direitos": "domínio público"
+ },
+ {
   "id": "agostinho-hab3-teman-meio-dia-monte-das-escrituras",
   "autor": "Santo Agostinho",
   "autor_id": "Santo Agostinho",
@@ -157,6 +291,114 @@
    "as Escrituras"
   ],
   "resumo": "Deus vem do meio-dia da caridade e da verdade, e do monte das Escrituras, onde Cristo se deixa achar.",
+  "relevancia": 3,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "cirilo-jerusalem-hab3-de-temam-belem-ao-sul",
+  "autor": "São Cirilo de Jerusalém",
+  "autor_id": "São Cirilo de Jerusalém",
+  "datas": "c. 315–386",
+  "titulo_autor": "bispo e doutor da Igreja",
+  "obra": "Catequeses aos que vão ser iluminados (Catecheses ad illuminandos)",
+  "passagem": "catequese 12, 20",
+  "edicao": "PG 33",
+  "livro": "habacuc",
+  "capitulo": 3,
+  "trecho": 1,
+  "versiculos": [
+   3
+  ],
+  "lingua": "grc",
+  "original": "Καὶ ἐκ ποίου μέρους τοῦ περὶ τὴν Ἱερουσαλὴμ ἔρχεται; ἐξ ἀνατολῶν ἢ δυσμῶν ἢ βοῤῥᾶ ἢ νότου; εἰπὲ ἡμῖν ἀκριβῶς. ὁ δὲ ἀποκρίνεται σαφέστατα καί φησιν· ὁ θεὸς ἀπὸ Θαιμὰν ἥξει (Θαιμὰν δὲ ἑρμηνεύεται νότος) [...]",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyrillus%20Hierosolymitanus_PG%2033/Catecheses%20ad%20illuminandos.pdf",
+  "traducao_pt": "E de que lado, em relação a Jerusalém, ele vem? Do oriente, do ocidente, do norte ou do sul? Dize-nos com exatidão. Ele responde com toda a clareza e diz: «Deus vem de Temã» (ora, Temã se traduz por sul) [...].",
+  "temas": [
+   "Temã",
+   "Belém"
+  ],
+  "resumo": "Temã é o sul: o profeta diz de que lado de Jerusalém o Senhor vem.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "gilberto-hab3-meu-vento-sul",
+  "autor": "Gilberto de Hoyland",
+  "autor_id": "Gilberto de Hoyland",
+  "datas": "m. 1172",
+  "titulo_autor": "abade cisterciense",
+  "obra": "Sermões sobre o Cântico dos Cânticos (Sermones in Canticum Salomonis)",
+  "passagem": "sermão 40",
+  "edicao": "PL 184",
+  "livro": "habacuc",
+  "capitulo": 3,
+  "trecho": 1,
+  "versiculos": [
+   3
+  ],
+  "lingua": "la",
+  "original": "Ipse veniat, et sufficit mihi. Ipse auster est meus, ipse aroma est meum: ipse auster meus, ipse amor meus. Deus ab austro venit, et auster venit cum eo. Denique ipse plenus est gratiae et veritatis. Bene auster meus, qui serenus illustrat, et suavis illabitur.",
+  "fonte_url": "https://mlat.uzh.ch/browser?idno=11316",
+  "traducao_pt": "Que ele mesmo venha, e me basta. Ele mesmo é o meu vento sul, ele mesmo é o meu perfume; ele é o meu vento sul, ele é o meu amor. «Deus vem do sul», e com ele vem o vento sul. Pois está cheio de graça e de verdade. Bom é o meu vento sul, que sereno ilumina e suave penetra.",
+  "temas": [
+   "o sul",
+   "Cristo"
+  ],
+  "resumo": "Deus que vem do sul é Cristo, o vento quente e suave que a alma deseja.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "jeronimo-hab3-deus-vem-ao-meio-dia",
+  "autor": "São Jerônimo",
+  "autor_id": "São Jerônimo",
+  "datas": "c. 347–420",
+  "titulo_autor": "presbítero e doutor da Igreja",
+  "obra": "Comentário a Habacuc (Commentaria in Abacuc)",
+  "passagem": "livro II, sobre Hab 3,3",
+  "edicao": "PL 25",
+  "livro": "habacuc",
+  "capitulo": 3,
+  "trecho": 1,
+  "versiculos": [
+   3
+  ],
+  "lingua": "la",
+  "original": "Deus ergo ab Austro veniet, id est, a meridie, a clara luce, et ab his, qui appellantur filii dierum. Unde et in Cantico canticorum, aquilonem sponsus abigit, et austrum vocat dicens: Exsurge, Aquilo, et veni, Auster, perfla hortum meum, et fluant aromata mea. Deus semper in meridie est: Ubi, inquit, pascis? ubi cubas? in meridie. Et ad Abraham quando erat sub quercu, non venit Deus nisi in meridie. Et 637 Joseph qui in typo praecessit Salvatoris, convivium fratribus facit meridie.",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInAb2",
+  "traducao_pt": "«Deus virá do sul», pois, isto é, do meio-dia, da luz clara, e daqueles que se chamam filhos do dia. Por isso, no Cântico dos Cânticos, o esposo afasta o vento norte e chama o vento sul, dizendo: «Levanta-te, vento norte, e vem, vento sul, sopra no meu jardim, e corram os meus perfumes.» Deus está sempre no meio-dia: «Onde, diz, apascentas? Onde repousas? Ao meio-dia.» E a Abraão, quando estava debaixo do carvalho, Deus não veio senão ao meio-dia. E José, que foi figura do Salvador, dá o banquete aos irmãos ao meio-dia.",
+  "temas": [
+   "Temã",
+   "a luz"
+  ],
+  "resumo": "Temã é o meio-dia: Deus vem na plena luz, como a Abraão sob o carvalho.",
+  "relevancia": 3,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "pascasio-hab3-deus-vem-do-sul-belem",
+  "autor": "Pascásio Radberto",
+  "autor_id": "Pascásio Radberto",
+  "datas": "c. 790–c. 865",
+  "titulo_autor": "abade de Corbie",
+  "obra": "Exposição do Evangelho de Mateus (Expositio in Matthaeum)",
+  "passagem": "livro II, sobre Mt 2",
+  "edicao": "PL 120",
+  "livro": "habacuc",
+  "capitulo": 3,
+  "trecho": 1,
+  "versiculos": [
+   3
+  ],
+  "lingua": "la",
+  "original": "Unde Habacuc de hac ipsa nativitate gratulabundus canit, dicens: Deus ab Austro venit. Itaque quia Bethlehem, ubi Christus natus est, ad meridianam plagam ab Hierusalem sexto ferme milliario sita est, idcirco ab eadem parte regionis recte venisse dicitur.",
+  "fonte_url": "https://mlat.uzh.ch/browser?idno=9114",
+  "traducao_pt": "Por isso Habacuc, alegrando-se por este mesmo nascimento, canta: «Deus vem do sul.» Ora, como Belém, onde Cristo nasceu, fica ao sul de Jerusalém, a cerca de seis milhas, com razão se diz que veio daquele lado da região.",
+  "temas": [
+   "Temã",
+   "Belém"
+  ],
+  "resumo": "Temã é o sul: Deus vem de Belém, ao sul de Jerusalém.",
   "relevancia": 3,
   "direitos": "domínio público"
  },
@@ -189,6 +431,87 @@
   "direitos": "domínio público"
  },
  {
+  "id": "pseudo-bernardo-hab3-luz-escondida-na-cruz",
+  "autor": "Autor antigo (pseudo-Bernardo)",
+  "autor_id": "Autor antigo (pseudo-Bernardo)",
+  "datas": "séc. XII",
+  "titulo_autor": "autor antigo anônimo",
+  "obra": "Instrução do sacerdote (Instructio sacerdotis)",
+  "passagem": "cap. 7, 19",
+  "edicao": "PL 184",
+  "livro": "habacuc",
+  "capitulo": 3,
+  "trecho": 1,
+  "versiculos": [
+   4
+  ],
+  "lingua": "la",
+  "original": "Habacuc quoque propheta intuens hanc lucem ait: Splendor ejus, ut lux erit; cornua in manibus ejus. Ibi abscondita est fortitudo ejus, ante faciem ejus ibit mors: aperte designans, quod etiam, cum manus ejus cruci affixae fuissent, licet ipse sol radios suos obumbrasset, ne Christum morientem in cruce videret, lux deitatis non minus in Christo nituit.",
+  "fonte_url": "https://mlat.uzh.ch/browser?idno=11300",
+  "traducao_pt": "Também o profeta Habacuc, contemplando esta luz, diz: «O seu esplendor será como a luz; há chifres nas suas mãos. Ali está escondido o seu poder, e diante da sua face irá a morte»: indicando claramente que, mesmo quando as suas mãos foram pregadas à cruz, e o próprio sol escondeu os seus raios para não ver Cristo morrer na cruz, a luz da divindade não brilhou menos em Cristo.",
+  "temas": [
+   "a cruz",
+   "o poder escondido"
+  ],
+  "resumo": "Na cruz o poder está escondido, mas a luz da divindade continua a brilhar.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "jeronimo-hab3-diabo-diante-dos-pes-no-jordao",
+  "autor": "São Jerônimo",
+  "autor_id": "São Jerônimo",
+  "datas": "c. 347–420",
+  "titulo_autor": "presbítero e doutor da Igreja",
+  "obra": "Comentário a Habacuc (Commentaria in Abacuc)",
+  "passagem": "livro II, sobre Hab 3,5",
+  "edicao": "PL 25",
+  "livro": "habacuc",
+  "capitulo": 3,
+  "trecho": 1,
+  "versiculos": [
+   5
+  ],
+  "lingua": "la",
+  "original": "Hoc est ergo quod dicitur: statim cum venerit Dominus et in Jordane fuerit baptizatus, et ad columbae descensum vox Patris intonuerit: Hic est Filius meus dilectus, in quo mihi complacui, exeunti de aquis occurret diabolus; et ante pedes illius stabit mors, et coluber antiquus, qui quadraginta diebus tentavit eum in solitudine.",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInAb2",
+  "traducao_pt": "É, pois, isto o que se diz: logo que o Senhor vier e for batizado no Jordão, e, à descida da pomba, ressoar a voz do Pai: «Este é o meu Filho amado, no qual me comprazo», o diabo virá ao seu encontro quando ele sair das águas; e diante dos seus pés estará a morte, a antiga serpente, que por quarenta dias o tentou no deserto.",
+  "temas": [
+   "a tentação no deserto",
+   "o diabo"
+  ],
+  "resumo": "O que vai diante dos pés de Deus se cumpre no deserto, onde o diabo enfrenta o Senhor.",
+  "relevancia": 1,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "pedro-de-celle-hab3-diabo-diante-dos-pes",
+  "autor": "Pedro de Celle",
+  "autor_id": "Pedro de Celle",
+  "datas": "c. 1115–1183",
+  "titulo_autor": "abade e bispo de Chartres",
+  "obra": "Sermões (Sermones)",
+  "passagem": "sermão 61",
+  "edicao": "PL 202",
+  "livro": "habacuc",
+  "capitulo": 3,
+  "trecho": 1,
+  "versiculos": [
+   5
+  ],
+  "lingua": "la",
+  "original": "Merito pedes Jesu apprehendit Maria, quia egressus est diabolus ante pedes ejus. O Maria, cum teneres pedes Jesu quid sentiebas, quid cogitabas, quid desiderabas? Commutares illud tenere pro aliquo aestimabili, vel inaestimabili auro vel lapide? An satiari poterat os tuum osculis, manus contactu, oculus visu? Certe si cor extrahere posses, effundere in pedibus Jesu non recusares; [...]",
+  "fonte_url": "https://mlat.uzh.ch/browser?idno=11625",
+  "traducao_pt": "Com razão Maria abraçou os pés de Jesus, porque o diabo saiu diante dos seus pés. Ó Maria, quando seguravas os pés de Jesus, o que sentias, o que pensavas, o que desejavas? Trocarias aquele abraço por algum ouro ou pedra, de valor calculável ou incalculável? Podia a tua boca saciar-se de beijos, a tua mão de tocar, os teus olhos de ver? Se pudesses arrancar o coração, certamente não recusarias derramá-lo aos pés de Jesus; [...]",
+  "temas": [
+   "Madalena",
+   "o diabo vencido"
+  ],
+  "resumo": "Diante dos pés de Cristo o diabo foge: por isso a pecadora perdoada se agarra a eles.",
+  "relevancia": 1,
+  "direitos": "domínio público"
+ },
+ {
   "id": "agostinho-hab3-colinas-abaixadas-para-levantar",
   "autor": "Santo Agostinho",
   "autor_id": "Santo Agostinho",
@@ -216,6 +539,114 @@
   "direitos": "domínio público"
  },
  {
+  "id": "bernardo-hab3-colinas-curvadas-dos-soberbos",
+  "autor": "São Bernardo de Claraval",
+  "autor_id": "São Bernardo de Claraval",
+  "datas": "1090–1153",
+  "titulo_autor": "abade e doutor da Igreja",
+  "obra": "Sermões sobre o salmo «Quem habita» (In psalmum Qui habitat)",
+  "passagem": "sermão 11",
+  "edicao": "PL 183",
+  "livro": "habacuc",
+  "capitulo": 3,
+  "trecho": 1,
+  "versiculos": [
+   6
+  ],
+  "lingua": "la",
+  "original": "Ab his itineribus incurvati sunt colles mundi, superbi daemones, principes mundi hujus, tenebrarum harum: qui viam veritatis et misericordiae nescierunt, neque meminerunt semitarum ejus. [...] In hunc ergo modum tumidi illi colles incurvati sunt ab itineribus aeternitatis, [...]",
+  "fonte_url": "https://mlat.uzh.ch/browser?idno=11246",
+  "traducao_pt": "Diante destes caminhos curvaram-se as colinas do mundo, os demônios soberbos, os príncipes deste mundo, destas trevas, que não conheceram o caminho da verdade e da misericórdia nem se lembraram das suas veredas. [...] Deste modo, pois, aquelas colinas inchadas foram curvadas pelos caminhos da eternidade [...]",
+  "temas": [
+   "os caminhos eternos",
+   "os demônios"
+  ],
+  "resumo": "As colinas que se abaixam são os demônios soberbos diante dos caminhos de verdade e misericórdia de Deus.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "teodoreto-hab3-cruz-abala-os-montes",
+  "autor": "Teodoreto de Ciro",
+  "autor_id": "Teodoreto de Ciro",
+  "datas": "c. 393–458",
+  "titulo_autor": "bispo de Ciro",
+  "obra": "Comentário aos doze profetas (Interpretatio in XII prophetas minores)",
+  "passagem": "sobre Hab 3,6",
+  "edicao": "PG 81",
+  "livro": "habacuc",
+  "capitulo": 3,
+  "trecho": 1,
+  "versiculos": [
+   6
+  ],
+  "lingua": "grc",
+  "original": "Σημαίνει δὲ διὰ τῶν εἰρημένων, καὶ τὸν πηγάσαντα πᾶσιν ἀνθρώποις τὴν σωτηρίαν σταυρόν· ἐφ' οὗ ἔστη μὲν ὁ Δεσπότης Χριστὸς, διέσεισε δὲ τὴν γῆν, καὶ τὰ ὄρη κλονήσας διέῤῥηξε, κατέπληξε δὲ τῷ δέει τῶν δαιμόνων τὰ γένη, καὶ τὰ ἐν ὄρεσι καὶ βουνοῖς τεμένη κατέλυσε.",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf",
+  "traducao_pt": "Pelo que foi dito, significa também a cruz, que fez brotar a salvação para todos os homens; sobre ela esteve o Senhor Cristo, abalou a terra, sacudiu e rachou os montes, aterrou de medo as raças dos demônios e derrubou os santuários que havia nos montes e nas colinas.",
+  "temas": [
+   "a cruz",
+   "os montes"
+  ],
+  "resumo": "«Ele para e mede a terra»: na cruz Cristo abala a terra e derruba os santuários dos demônios.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "ambrosio-hab3-apostolos-atrelados-ao-carro",
+  "autor": "Santo Ambrósio",
+  "autor_id": "Santo Ambrósio",
+  "datas": "c. 340–397",
+  "titulo_autor": "bispo e doutor da Igreja",
+  "obra": "Sobre Nabot de Jezrael (De Nabuthae)",
+  "passagem": "cap. 15, 64",
+  "edicao": "PL 14",
+  "livro": "habacuc",
+  "capitulo": 3,
+  "trecho": 2,
+  "versiculos": [
+   8
+  ],
+  "lingua": "la",
+  "original": "In Habacuc quoque propheta lectum est, ad ipsum Dominum dictum: Ascendes super equos tuos, et equitatus tuus salus: agitavit enim apostolos suos, quos per diversa direxit, ut toto orbe Evangelium praedicarent. Ascendes, ait, quasi rectori equorum, non quasi ascensori. Ascendit enim etiam eques, sed ut regat, non ut tantummodo sedeat: [...]",
+  "fonte_url": "https://mlat.uzh.ch/browser?idno=21360",
+  "traducao_pt": "Também no profeta Habacuc se lê o que foi dito ao próprio Senhor: «Tu montarás sobre os teus cavalos, e o teu cavalgar é salvação»; pois conduziu os seus apóstolos, que enviou a diversos lugares para pregarem o Evangelho em todo o mundo. «Montarás», diz, como quem dirige os cavalos, não como quem apenas monta. Pois o cavaleiro também monta, mas para governar, e não só para ficar sentado: [...]",
+  "temas": [
+   "os apóstolos",
+   "os cavalos"
+  ],
+  "resumo": "Deus dirige os apóstolos como um cocheiro, e não só os monta.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "cirilo-alex-hab3-novo-exodo-sem-rios-de-sangue",
+  "autor": "São Cirilo de Alexandria",
+  "autor_id": "São Cirilo de Alexandria",
+  "datas": "c. 376–444",
+  "titulo_autor": "bispo e doutor da Igreja",
+  "obra": "Comentário aos doze profetas (Commentarius in XII prophetas minores)",
+  "passagem": "sobre Hab 3,8",
+  "edicao": "PG 71",
+  "livro": "habacuc",
+  "capitulo": 3,
+  "trecho": 2,
+  "versiculos": [
+   8
+  ],
+  "lingua": "grc",
+  "original": "ἐπειδὴ δὲ γέγονεν ἄνθρωπος ὁ Μονογενὴς τοῦ Θεοῦ Λόγος, ταῖς τοῦ διαβόλου πλεονεξίαις ὑπεζευγμένην ὅλην ἐξείλετο τὴν ὑπ' οὐρανὸν, οὐ ποταμοὺς εἰς αἷμα μεταβαλὼν, οὐχ ὕδασι τὴν ἰδίαν ἐπιχέων ὀργὴν, οὐ θαλάσσης κύματα διελὼν, οὐκ ἀνθρώποις ὄλεθρον ἐπιφέρων· ἀποκτείνας δὲ μᾶλλον αὐτὸν τὸν μιαιφόνον δράκοντα, καὶ τὴν παρ' αὐτοῦ τε καὶ δι' αὐτὸν ηὑρημένην καθελὼν ἁμαρτίαν, καὶ τὸ δυσάντητον τοῦ θανάτου καταλύσας κράτος, καὶ καλέσας ἅπαντας εἰς θεογνωσίαν, διὰ τῶν ἁγίων Ἀποστόλων, οἳ πᾶσαν ἐκπεριθέοντες τὴν ὑπ' οὐρανὸν, καὶ τὸ τοῦ Χριστοῦ περιφέροντες ὄνομα, καὶ μάλα δικαίως, κατεθαυμάζοντο.",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20xii%20prophetas%20minores.pdf",
+  "traducao_pt": "Mas, quando o Verbo Unigênito de Deus se fez homem, arrancou toda a terra debaixo do céu, subjugada pela ganância do diabo, não mudando rios em sangue, nem derramando a sua ira sobre as águas, nem abrindo as ondas do mar, nem trazendo a ruína aos homens; antes, matando o próprio dragão assassino, destruindo o pecado que dele veio e por causa dele foi inventado, desfazendo o poder irresistível da morte e chamando todos ao conhecimento de Deus por meio dos santos apóstolos, os quais, percorrendo toda a terra e levando por toda a parte o nome de Cristo, eram com toda a razão admirados.",
+  "temas": [
+   "o novo êxodo",
+   "os apóstolos"
+  ],
+  "resumo": "A ira contra os rios e o mar lembra o êxodo; Cristo salva melhor, sem sangue, matando o dragão.",
+  "relevancia": 3,
+  "direitos": "domínio público"
+ },
+ {
   "id": "crisologo-hab3-carros-apostolos-e-idolos",
   "autor": "São Pedro Crisólogo",
   "autor_id": "São Pedro Crisólogo",
@@ -231,14 +662,41 @@
    8
   ],
   "lingua": "la",
-  "original": "Quis dubitat, fratres, per has bigas Christum salutares inequitasse discursus, cum videat apostolica praedicatione corruisse templa, idola deperiisse, cessasse pecudum mugitus, et victimas, ipsas aras cum thuris sic fumo jam tota evanuisse per saecula? [...] Has bigas Habacuc viderat cum clamaret: Qui ascendis super equos tuos, et equitatus tuus sanitas.",
+  "original": "Quis dubitat, fratres, per has bigas Christum salutares inequitasse discursus, cum videat apostolica praedicatione corruisse templa, idola deperiisse, cessasse pecudum mugitus, et victimas, ipsas aras cum thuris sic fumo jam tota evanuisse per saecula? Has bigas Habacuc viderat cum clamaret: Qui ascendis super equos tuos, et equitatus tuus sanitas.",
   "fonte_url": "https://mlat.uzh.ch/browser?idno=7597",
-  "traducao_pt": "Quem duvida, irmãos, de que por estas parelhas Cristo tenha percorrido os caminhos da salvação, quando vê que, pela pregação dos apóstolos, os templos ruíram, os ídolos pereceram, cessaram os mugidos dos animais e as vítimas, e os próprios altares já se desfizeram em fumo de incenso pelos séculos? [...] Habacuc vira estas parelhas quando clamava: «Tu que montas sobre os teus cavalos, e o teu cavalgar é salvação.»",
+  "traducao_pt": "Quem duvida, irmãos, de que por estas parelhas Cristo tenha percorrido os caminhos da salvação, quando vê que, pela pregação dos apóstolos, os templos ruíram, os ídolos pereceram, cessaram os mugidos dos animais e as vítimas, e os próprios altares já se desfizeram em fumo de incenso pelos séculos? Habacuc vira estas parelhas quando clamava: «Tu que montas sobre os teus cavalos, e o teu cavalgar é salvação.»",
   "temas": [
    "os apóstolos",
    "os carros de salvação"
   ],
   "resumo": "Os carros de salvação são os apóstolos enviados dois a dois, que derrubam os ídolos.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "teodoreto-hab3-ira-nao-contra-todas-as-nacoes",
+  "autor": "Teodoreto de Ciro",
+  "autor_id": "Teodoreto de Ciro",
+  "datas": "c. 393–458",
+  "titulo_autor": "bispo de Ciro",
+  "obra": "Comentário aos doze profetas (Interpretatio in XII prophetas minores)",
+  "passagem": "sobre Hab 3,8",
+  "edicao": "PG 81",
+  "livro": "habacuc",
+  "capitulo": 3,
+  "trecho": 2,
+  "versiculos": [
+   8
+  ],
+  "lingua": "grc",
+  "original": "Κλονῶν, φησὶν, ὦ Δέσποτα, τὴν γῆν, καὶ τὰ ὄρη συντρίβων, μὴ πᾶσιν ὀργίζῃ τοῖς ἔθνεσι, καὶ παν ωλεθρίαν ἅπασιν ἐπιφέρεις ἀνθρώποις; Ποταμοὺς γὰρ καὶ θάλασσαν τὰ ἔθνη προσηγόρευσεν.",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf",
+  "traducao_pt": "Abalando a terra, diz, ó Senhor, e despedaçando os montes, não te iras contra todas as nações, nem trazes a ruína completa a todos os homens? Pois chamou rios e mar às nações.",
+  "temas": [
+   "os rios e o mar",
+   "as nações"
+  ],
+  "resumo": "Os rios e o mar são as nações: a pergunta é se Deus quer destruí-las.",
   "relevancia": 2,
   "direitos": "domínio público"
  },
@@ -270,6 +728,34 @@
   "direitos": "domínio público"
  },
  {
+  "id": "teodoreto-hab3-fragor-dos-rios-no-mar",
+  "autor": "Teodoreto de Ciro",
+  "autor_id": "Teodoreto de Ciro",
+  "datas": "c. 393–458",
+  "titulo_autor": "bispo de Ciro",
+  "obra": "Comentário aos doze profetas (Interpretatio in XII prophetas minores)",
+  "passagem": "sobre Hab 3,10-11",
+  "edicao": "PG 81",
+  "livro": "habacuc",
+  "capitulo": 3,
+  "trecho": 2,
+  "versiculos": [
+   10,
+   11
+  ],
+  "lingua": "grc",
+  "original": "Ἀλλὰ καθάπερ ποταμῶν εἰσβαλλόντων 81.1832 εἰς πέλαγος πολὺς ἦχος καὶ ψόφος ἀποτελεῖται, τῶν θαλαττίων κυμάτων εἰργόντων, καὶ ἐπεχόντων τὴν εἰσβολήν· οὕτως τῶν θείων ἀποστόλων τὰ ἔθνη πε ρινοστούντων, καὶ τὸ σωτήριον διαπορθμευόντων κή ρυγμα, θόρυβοι κατ' αὐτῶν ἐκινοῦντο, καὶ στάσεις τῶν ἀπίστων ἀντιλεγόντων, καὶ σβεννύναι πειρωμένων τῆς διδασκαλίας τὴν φλόγα.",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf",
+  "traducao_pt": "Mas, assim como, quando os rios desembocam no mar, se produz um grande rumor e estrondo, porque as ondas do mar resistem e detêm a corrente, assim, quando os divinos apóstolos percorriam as nações e levavam a pregação da salvação, levantavam-se contra eles tumultos e sedições dos descrentes, que os contradiziam e procuravam apagar a chama do ensino.",
+  "temas": [
+   "os apóstolos",
+   "oposição"
+  ],
+  "resumo": "O fragor das águas é o tumulto que se levanta quando o Evangelho chega às nações.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
   "id": "gregorio-hab3-sol-elevado-ascensao",
   "autor": "São Gregório Magno",
   "autor_id": "São Gregório Magno",
@@ -294,6 +780,87 @@
   ],
   "resumo": "Com Cristo no céu, a Igreja, lua do sol, sai a pregar sem medo.",
   "relevancia": 3,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "jeronimo-hab3-sol-e-lua-recobram-a-luz",
+  "autor": "São Jerônimo",
+  "autor_id": "São Jerônimo",
+  "datas": "c. 347–420",
+  "titulo_autor": "presbítero e doutor da Igreja",
+  "obra": "Comentário a Habacuc (Commentaria in Abacuc)",
+  "passagem": "livro II, sobre Hab 3,11",
+  "edicao": "PL 25",
+  "livro": "habacuc",
+  "capitulo": 3,
+  "trecho": 2,
+  "versiculos": [
+   11
+  ],
+  "lingua": "la",
+  "original": "Sol tuus et luna, et omnis splendor, quo prius illuxeras populo tuo, et malorum postea pondere, universa fuerant tenebrarum horrore cooperta, receperunt lumen suum, et pristinum habuere fulgorem. Sagittae tuae et fulgurans hasta tua, id est, plagae tuae, et eruditio tua, lumen tuo populo praebuerunt. Denique in luce sagittarum tuarum, et in splendore hastae tuae, quae eos ad hoc corripuit, ut emendaret, ambulavit populus tuus in fremitu tuo.",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInAb2",
+  "traducao_pt": "O teu sol e a tua lua, e todo o esplendor com que antes tinhas iluminado o teu povo, e que depois, pelo peso dos males, ficaram todos cobertos pelo horror das trevas, receberam a sua luz e tiveram o antigo brilho. As tuas flechas e a tua lança fulgurante, isto é, os teus golpes e o teu ensino, deram luz ao teu povo. Assim, à luz das tuas flechas e ao brilho da tua lança, que os castigou para corrigi-los, o teu povo caminhou no teu furor.",
+  "temas": [
+   "correção",
+   "a luz"
+  ],
+  "resumo": "Os golpes de Deus que corrigem viram luz no caminho do povo.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "beda-hab3-ameaca-que-salva",
+  "autor": "São Beda, o Venerável",
+  "autor_id": "São Beda, o Venerável",
+  "datas": "672/673–735",
+  "titulo_autor": "monge e doutor da Igreja",
+  "obra": "Exposição alegórica do cântico de Habacuc (Allegorica expositio in Canticum Habacuc)",
+  "passagem": "sobre Hab 3,12",
+  "edicao": "PL 91",
+  "livro": "habacuc",
+  "capitulo": 3,
+  "trecho": 2,
+  "versiculos": [
+   12
+  ],
+  "lingua": "la",
+  "original": "Comminando districtionem judicii quo impii damnentur, humiliabis salubriter eos qui terrena coelestibus anteponere solebant, ut, minoratis paulatim terrenis cupiditatibus, quae sursum sunt sapere et quaerere incipiant; et inferendo furorem condemnabis eos in perpetuum, qui proterva sua exaltatione ad tempus humiliari contempserunt, [...]",
+  "fonte_url": "https://mlat.uzh.ch/browser?idno=8456",
+  "traducao_pt": "Ameaçando com o rigor do juízo, com que os ímpios serão condenados, humilharás para a salvação os que costumavam antepor as coisas da terra às do céu, para que, diminuídos pouco a pouco os desejos terrenos, comecem a saborear e a buscar as coisas do alto; e, descarregando o furor, condenarás para sempre os que, na sua arrogante exaltação, não quiseram ser humilhados por um tempo, [...]",
+  "temas": [
+   "o juízo",
+   "conversão"
+  ],
+  "resumo": "A ameaça humilha para salvar; a condenação fica para quem não quer ser humilhado.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "beda-hab3-ungidos-que-ele-faz",
+  "autor": "São Beda, o Venerável",
+  "autor_id": "São Beda, o Venerável",
+  "datas": "672/673–735",
+  "titulo_autor": "monge e doutor da Igreja",
+  "obra": "Exposição alegórica do cântico de Habacuc (Allegorica expositio in Canticum Habacuc)",
+  "passagem": "sobre Hab 3,13",
+  "edicao": "PL 91",
+  "livro": "habacuc",
+  "capitulo": 3,
+  "trecho": 2,
+  "versiculos": [
+   13
+  ],
+  "lingua": "la",
+  "original": "Christos autem omnes electos dicit, qui ab unctione gratiae spiritualis rectissime hoc vocabulo nuncupantur; unde est illud Psalmistae de his qui sanctis nocere volentes, divina sunt prohibitione coerciti: Et corripuit pro eis reges. Nolite tangere christos meos. Salvos autem fecit christos suos, non quos christos invenit, sed quos egrediendo a Patre et in carne apparendo per adoptionis Spiritum christos, id est, unctos, suos fecit.",
+  "fonte_url": "https://mlat.uzh.ch/browser?idno=8456",
+  "traducao_pt": "Chama ungidos a todos os eleitos, que com toda a razão recebem este nome pela unção da graça espiritual; donde o dito do salmista acerca dos que, querendo fazer mal aos santos, foram impedidos por proibição divina: «E por causa deles castigou reis. Não toqueis nos meus ungidos.» E salvou os seus ungidos, não os ungidos que encontrou, mas os que, saindo do Pai e aparecendo na carne, fez seus ungidos, isto é, ungidos pelo Espírito da adoção.",
+  "temas": [
+   "os ungidos",
+   "a graça"
+  ],
+  "resumo": "Deus sai para salvar ungidos que não achou prontos, mas que ele mesmo unge.",
+  "relevancia": 2,
   "direitos": "domínio público"
  },
  {
@@ -324,6 +891,87 @@
   "direitos": "domínio público"
  },
  {
+  "id": "teodoreto-hab3-pobre-que-come-as-escondidas",
+  "autor": "Teodoreto de Ciro",
+  "autor_id": "Teodoreto de Ciro",
+  "datas": "c. 393–458",
+  "titulo_autor": "bispo de Ciro",
+  "obra": "Comentário aos doze profetas (Interpretatio in XII prophetas minores)",
+  "passagem": "sobre Hab 3,14",
+  "edicao": "PG 81",
+  "livro": "habacuc",
+  "capitulo": 3,
+  "trecho": 2,
+  "versiculos": [
+   14
+  ],
+  "lingua": "grc",
+  "original": "Δήλης δέ σου πᾶσιν ἀνθρώποις τῆς δυνάμεως γενομένης, καὶ οἱ τὰς μεγάλας περικείμενοι δυναστείας ἐν δέει τοσούτῳ γενήσονται, ὡς τοὺς ἐναντίους λόγους μὴ σὺν παῤῥησίᾳ προφέρειν, ἀλλ' ἐν παραβύστῳ καὶ κρύβδην, οὓς εἰκότως ἄν τις παραβάλοι πτωχῷ τινι προφανῶς μεταλαβεῖν οὐ τολμῶντι τροφῆς, ἀλλὰ μεμυκότος τοῦ στόματος ταύτην ἔνδον λεπτύνοντι.",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf",
+  "traducao_pt": "Quando o teu poder se tornar manifesto a todos os homens, até os que têm os grandes poderes ficarão em tal temor, que não dirão abertamente o que se lhes opõe, mas em segredo e às ocultas; com razão se poderiam comparar a um pobre que não ousa comer diante dos outros, mas, com a boca fechada, mastiga o alimento por dentro.",
+  "temas": [
+   "o pobre às escondidas",
+   "o temor dos poderosos"
+  ],
+  "resumo": "Os poderosos, assustados, já só murmuram às escondidas, como um pobre que come sem abrir a boca.",
+  "relevancia": 1,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "ambrosio-hab3-nacoes-agitadas-como-aguas",
+  "autor": "Santo Ambrósio",
+  "autor_id": "Santo Ambrósio",
+  "datas": "c. 340–397",
+  "titulo_autor": "bispo e doutor da Igreja",
+  "obra": "Comentário ao Cântico dos Cânticos, extraído das suas obras (Commentarius in Cantica canticorum)",
+  "passagem": "sobre Ct 1,8",
+  "edicao": "PL 15",
+  "livro": "habacuc",
+  "capitulo": 3,
+  "trecho": 2,
+  "versiculos": [
+   15
+  ],
+  "lingua": "la",
+  "original": "Habet enim equos suos Christus, de quibus dicit propheta: Immisisti in mare equos tuos, turbantes aquas multas; eo quod gentium populos qui moventur ut aquae multae, et excitantur in fluctus aquarum, evangelizando commoverint apostoli, ut assurgentes a terrenis idolorum ceremoniis, in Christum crederent.",
+  "fonte_url": "https://mlat.uzh.ch/browser?idno=6963",
+  "traducao_pt": "Pois Cristo tem os seus cavalos, dos quais diz o profeta: «Lançaste ao mar os teus cavalos, que revolvem as águas numerosas»; porque os povos das nações, que se movem como muitas águas e se levantam em ondas, os apóstolos os agitaram pregando o Evangelho, para que, erguendo-se das cerimônias terrenas dos ídolos, cressem em Cristo.",
+  "temas": [
+   "os apóstolos",
+   "as nações"
+  ],
+  "resumo": "Os cavalos no mar são os apóstolos, que agitam as nações até que creiam.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "gregorio-hab3-cavalos-no-mar-almas-santas",
+  "autor": "São Gregório Magno",
+  "autor_id": "São Gregório Magno",
+  "datas": "c. 540–604",
+  "titulo_autor": "papa e doutor da Igreja",
+  "obra": "Exposição sobre o Cântico dos Cânticos (Expositio super Cantica canticorum)",
+  "passagem": "sobre Ct 1,8",
+  "edicao": "PL 79",
+  "livro": "habacuc",
+  "capitulo": 3,
+  "trecho": 2,
+  "versiculos": [
+   15
+  ],
+  "lingua": "la",
+  "original": "omnis vero qui in humilitate, in castitate, in doctrina, in charitate fervet, jam equus effectus est Creatoris nostri, jam in curru Dei positus est, jam sessorem Deum habet. Unde cuidam cui Dominus praesidebat, dicitur: Durum est tibi adversus stimulum calcitrare. Ac si diceret: Meus equus es, jam contra me calcitrare non potes, jam tibi ego praesideo. De istis equis alibi dicitur: Misisti in mari equos tuos turbantes aquas multas. Habet ergo currus Deus, quia animabus sanctis praesidet, et per animas sanctas circumquaque percurrit.",
+  "fonte_url": "https://mlat.uzh.ch/browser?idno=8105",
+  "traducao_pt": "Todo aquele que arde na humildade, na castidade, na doutrina, na caridade, já se tornou cavalo do nosso Criador, já foi posto no carro de Deus, já tem a Deus por cavaleiro. Por isso se diz a alguém que o Senhor dirigia: «É duro para ti recalcitrar contra o aguilhão.» Como se dissesse: És meu cavalo, já não podes dar coices contra mim, já sou eu que te guio. Destes cavalos se diz em outro lugar: «Lançaste ao mar os teus cavalos, que revolvem as águas numerosas.» Tem, pois, Deus um carro, porque preside às almas santas e percorre tudo em redor por meio delas.",
+  "temas": [
+   "os pregadores",
+   "os cavalos no mar"
+  ],
+  "resumo": "Os cavalos lançados no mar são as almas santas que Deus guia e por quem percorre o mundo.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
   "id": "agostinho-hab3-repousarei-no-dia-da-angustia",
   "autor": "Santo Agostinho",
   "autor_id": "Santo Agostinho",
@@ -334,7 +982,7 @@
   "edicao": "PL 41",
   "livro": "habacuc",
   "capitulo": 3,
-  "trecho": 3,
+  "trecho": 2,
   "versiculos": [
    16
   ],
@@ -348,6 +996,116 @@
   ],
   "resumo": "O profeta se sente membro da Igreja que sofre e espera em paz.",
   "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "bernardo-hab3-podridao-nos-ossos-para-descansar",
+  "autor": "São Bernardo de Claraval",
+  "autor_id": "São Bernardo de Claraval",
+  "datas": "1090–1153",
+  "titulo_autor": "abade e doutor da Igreja",
+  "obra": "Sermões diversos (Sermones de diversis)",
+  "passagem": "sermão 28",
+  "edicao": "PL 183",
+  "livro": "habacuc",
+  "capitulo": 3,
+  "trecho": 2,
+  "versiculos": [
+   16
+  ],
+  "lingua": "la",
+  "original": "Ingrediatur itaque putredo in ossibus meis, et subter me scateat, ut requiescam in die tribulationishujus septimae, et in ea non tangat me malum. Malum hoc triplex, horroris, doloris et pudoris. Felix siquidem anima, quae fiducialiter inimicis suis loquetur in porta. Quid hic astas, cruenta bestia? Nihil in me, funeste [ alias, funestum], reperies.",
+  "fonte_url": "https://mlat.uzh.ch/browser?idno=11257",
+  "traducao_pt": "Entre, pois, a podridão nos meus ossos e se espalhe debaixo de mim, para que eu descanse no dia desta sétima tribulação, e nele não me toque o mal. Este mal é tríplice: de horror, de dor e de vergonha. Feliz a alma que com confiança falará aos seus inimigos à porta. «Que fazes aí, fera cruel? Em mim, funesto, nada acharás.»",
+  "temas": [
+   "penitência",
+   "o dia da angústia"
+  ],
+  "resumo": "A humilhação da penitência agora dá descanso no dia da angústia, quando o inimigo nada encontra.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "rufino-hab3-descansarei-na-tribulacao",
+  "autor": "Rufino de Sorrento",
+  "autor_id": "Rufino de Sorrento",
+  "datas": "séc. XII",
+  "titulo_autor": "autor latino medieval",
+  "obra": "Sobre o bem da paz (De bono pacis)",
+  "passagem": "PL 150",
+  "edicao": "PL 150",
+  "livro": "habacuc",
+  "capitulo": 3,
+  "trecho": 2,
+  "versiculos": [
+   16
+  ],
+  "lingua": "la",
+  "original": "Quieta est haec pax, nullis attonita rumoribus, nullis agitata tumultibus, nullis afflictionibus conturbata, quia ut si tribulatio carnis circumsecus obstrepat, si mundi rabies forinsecus saeviat, hujus tamen possessor pacis animus, beatae quietis semper otiis potietur. Quod Habacuc breviter adnotavit dicens: « Requiescam in die tribulationis meae. » Et Dominus ad discipulos: « Haec, inquit, locutus sum vobis, ut in me pacem habeatis » , cum in mundo pressuram habebitis.",
+  "fonte_url": "https://mlat.uzh.ch/browser?idno=10381",
+  "traducao_pt": "Esta paz é tranquila, sem o abalo dos boatos, sem a agitação dos tumultos, sem a perturbação das aflições; pois, mesmo que a tribulação da carne ressoe em redor, mesmo que a raiva do mundo se enfureça por fora, quem possui esta paz de alma gozará sempre do repouso de um descanso feliz. É o que Habacuc notou brevemente, dizendo: «Descansarei no dia da minha tribulação.» E o Senhor aos discípulos: «Disse-vos isto, para que tenhais paz em mim», quando no mundo tiverdes aflições.",
+  "temas": [
+   "paz",
+   "tribulação"
+  ],
+  "resumo": "A paz interior permanece no dia da angústia: é o repouso de que fala o profeta.",
+  "relevancia": 3,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "beda-hab3-alegria-quando-falta-tudo",
+  "autor": "São Beda, o Venerável",
+  "autor_id": "São Beda, o Venerável",
+  "datas": "672/673–735",
+  "titulo_autor": "monge e doutor da Igreja",
+  "obra": "Exposição alegórica do cântico de Habacuc (Allegorica expositio in Canticum Habacuc)",
+  "passagem": "sobre Hab 3,17-18",
+  "edicao": "PL 91",
+  "livro": "habacuc",
+  "capitulo": 3,
+  "trecho": 3,
+  "versiculos": [
+   17,
+   18
+  ],
+  "lingua": "la",
+  "original": "Quia cum, deficiente mundanarum rerum opulentia, carnales quique et hujus vitae amatores turbantur, justi non de temporalium commodorum amissione contristantur, sed de illa quae pauperibus Christi promissa est regni coelestis possessione laetantur, memores promissae consolationis ipsius qui dixit: Nolite timere, pusillus grex, quia complacuit Patri vestro dare vobis regnum.",
+  "fonte_url": "https://mlat.uzh.ch/browser?idno=8456",
+  "traducao_pt": "Porque, quando faltam as riquezas do mundo, os carnais e os que amam esta vida se perturbam, mas os justos não se entristecem pela perda dos bens do tempo, e sim se alegram pela posse do reino celeste, prometido aos pobres de Cristo, lembrados da consolação que ele mesmo prometeu ao dizer: «Não temais, pequeno rebanho, porque aprouve ao vosso Pai dar-vos o Reino.»",
+  "temas": [
+   "desolação",
+   "o Reino"
+  ],
+  "resumo": "Quando falta tudo, o justo não lamenta: alegra-se no Reino prometido aos pequenos.",
+  "relevancia": 3,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "cipriano-hab3-figueira-e-alegria-dos-cristaos",
+  "autor": "São Cipriano de Cartago",
+  "autor_id": "São Cipriano de Cartago",
+  "datas": "m. 258",
+  "titulo_autor": "bispo e mártir",
+  "obra": "A Demetriano (Ad Demetrianum)",
+  "passagem": "20",
+  "edicao": "PL 4",
+  "livro": "habacuc",
+  "capitulo": 3,
+  "trecho": 3,
+  "versiculos": [
+   17,
+   18
+  ],
+  "lingua": "la",
+  "original": "Viget apud nos spei robur et firmitas fidei; inter ipsas saeculi labentis ruinas erecta mens est et immobilis virtus, et numquam non laeta patientia, et de Deo suo semper anima secura, sicut per Prophetam Spiritus sanctus loquitur et hortatur, spei ac fidei nostrae firmitatem coelesti voce corroborans: Ficus, inquit, non afferet fructum, et non erunt nascentia in vineis. Mentietur opus olivae, et campi non praestabunt cibum. Deficient a pabulo oves, et non erunt in praesepibus boves. Ego autem in Domino exultabo, et gaudebo in Deo salutari meo. De Dei hominem et cultorem Dei, subnixum spei veritate et fidei stabilitate fundatum, negat mundi hujus et saeculi infestationibus commoveri. Vinea licet fallat et olea decipiat, et herbis siccitate morientibus aestuans campus arescat, quid hoc ad Christianos? quid ad Dei servos, quos paradisus invitat, quos gratia omnis et copia regni coelestis exspectat?",
+  "fonte_url": "https://mlat.uzh.ch/browser?idno=117",
+  "traducao_pt": "Entre nós está vigorosa a força da esperança e a firmeza da fé; entre as próprias ruínas de um mundo que desaba, a mente está erguida, a virtude imóvel, a paciência nunca deixa de ser alegre, e a alma está sempre segura do seu Deus, como o Espírito Santo fala e exorta pelo profeta, confirmando com voz celeste a firmeza da nossa esperança e da nossa fé: «A figueira, diz ele, não dará fruto, e não haverá brotos nas vinhas. O fruto da oliveira falhará, e os campos não darão alimento. As ovelhas faltarão no pasto, e não haverá bois nos estábulos. Eu, porém, exultarei no Senhor e me alegrarei em Deus, meu salvador.» Diz que o homem de Deus e adorador de Deus, apoiado na verdade da esperança e fundado na estabilidade da fé, não se abala com os ataques deste mundo e deste século. Ainda que a vinha falhe, a oliveira engane, e o campo ardente se resseque com as ervas que morrem de seca, que é isso para os cristãos? Que é para os servos de Deus, a quem o paraíso convida, a quem toda a graça e a abundância do reino celeste esperam?",
+  "temas": [
+   "desolação",
+   "esperança"
+  ],
+  "resumo": "Se a figueira e a vinha falham, o cristão se alegra em Deus: a esperança não depende da colheita.",
+  "relevancia": 3,
   "direitos": "domínio público"
  },
  {
@@ -368,12 +1126,39 @@
   "lingua": "la",
   "original": "Melius autem mihi videntur quidam codices habere, Gaudebo in Deo Jesu meo, quam hi qui volentes id latine ponere, nomen ipsum non posuerunt, quod est nobis amicius et dulcius nominare.",
   "fonte_url": "https://mlat.uzh.ch/browser?idno=21364",
-  "traducao_pt": "Parece-me, porém, que têm melhor lição alguns códices com «Alegrar-me-ei em Deus, meu Jesus», do que os que, querendo pôr isto em latim, não puseram o próprio nome, que para nós é mais amigo e mais doce de pronunciar.",
+  "traducao_pt": "Parece-me, porém, que têm melhor lição alguns códices com «Eu me alegrarei em Deus, meu Jesus», do que os que, querendo pôr isto em latim, não puseram o próprio nome, que para nós é mais amigo e mais doce de pronunciar.",
   "temas": [
    "o nome de Jesus",
    "alegria"
   ],
   "resumo": "Santo Agostinho prefere «Deus, meu Jesus»: o nome é mais doce.",
+  "relevancia": 3,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "balduino-hab3-jesus-conosco",
+  "autor": "Balduíno de Cantuária",
+  "autor_id": "Balduíno de Cantuária",
+  "datas": "c. 1125–1190",
+  "titulo_autor": "arcebispo de Cantuária",
+  "obra": "Tratados (Tractatus diversi)",
+  "passagem": "tratado 1, sobre a Eucaristia",
+  "edicao": "PL 204",
+  "livro": "habacuc",
+  "capitulo": 3,
+  "trecho": 3,
+  "versiculos": [
+   18
+  ],
+  "lingua": "la",
+  "original": "Nonnihil juris sibi vindicabat in hoc Jesu, qui ait: Ego autem in Domino gaudebo; et exsultabo in Deo Jesu meo. Hic noster Jesus, cum quo Deus omnia nobis donavit, non sustinet nobis abesse; in tantum nos amat, sicut ipse qui est Patris sapientia ait: Deliciae meae esse cum filiis hominum. Nobiscum fuit in carne positus, antequam moreretur pro nobis; nobiscum fuit et in morte, quantum ad praesentiam corporis de terra nondum sublati; nobiscum post mortem in multis argumentis discipulis apparens; nobiscum est etiam nunc usque ad consummationem saeculi, donec simus nos cum illo; quia semper cum Domino erimus.",
+  "fonte_url": "https://mlat.uzh.ch/browser?idno=11651",
+  "traducao_pt": "Com algum direito reclamava para si este Jesus aquele que disse: «Eu, porém, me alegrarei no Senhor e exultarei em Deus, meu Jesus.» Este nosso Jesus, com quem Deus nos deu tudo, não suporta estar longe de nós; tanto nos ama, como ele mesmo, que é a sabedoria do Pai, diz: «As minhas delícias são estar com os filhos dos homens.» Esteve conosco na carne, antes de morrer por nós; esteve conosco também na morte, quanto à presença do corpo que ainda não fora tirado da terra; conosco depois da morte, aparecendo aos discípulos com muitas provas; conosco está ainda agora, até a consumação dos séculos, até que estejamos com ele, porque estaremos sempre com o Senhor.",
+  "temas": [
+   "o nome de Jesus",
+   "a presença"
+  ],
+  "resumo": "«Meu Jesus»: o salvador que não quer estar longe de nós.",
   "relevancia": 3,
   "direitos": "domínio público"
  },
@@ -395,13 +1180,95 @@
   "lingua": "la",
   "original": "Jesus Hebraice, Latine Salutaris sive Salvator dicitur; cujus vocationem nominis prophetis liquet esse certissimam, unde sunt illa magno visionis ejus desiderio cantata: Anima autem mea exsultabit in Domino, et delectabitur in salutari ejus. Defecit in Salutari tuo anima mea. Ego autem in Domino gloriabor. Gaudebo in Deo Jesu meo. Et maxime illud: Deus in nomine tuo salvum me fac, ac si diceret: Nominis tui gloriam qui Salvator vocaris, in me salvando clarifica.",
   "fonte_url": "https://mlat.uzh.ch/browser?idno=8509",
-  "traducao_pt": "Jesus, em hebraico, chama-se em latim Salutar ou Salvador; e é certo que os profetas tinham esse nome bem presente; por isso cantaram, com grande desejo de o ver: «A minha alma exultará no Senhor e se alegrará na sua salvação»; «A minha alma desfaleceu na tua salvação»; «Eu, porém, me gloriarei no Senhor, alegrar-me-ei em Deus, meu Jesus.» E sobretudo: «Ó Deus, pelo teu nome salva-me», como se dissesse: Salvando-me, glorifica a glória do teu nome, tu que te chamas Salvador.",
+  "traducao_pt": "Jesus, em hebraico, chama-se em latim Salutar ou Salvador; e é certo que os profetas tinham esse nome bem presente; por isso cantaram, com grande desejo de o ver: «A minha alma exultará no Senhor e se alegrará na sua salvação»; «A minha alma desfaleceu na tua salvação»; «Eu, porém, me gloriarei no Senhor, eu me alegrarei em Deus, meu Jesus.» E sobretudo: «Ó Deus, pelo teu nome salva-me», como se dissesse: Salvando-me, glorifica a glória do teu nome, tu que te chamas Salvador.",
   "temas": [
    "o nome de Jesus",
    "alegria"
   ],
   "resumo": "O nome de Jesus era desejado pelos profetas: alegrar-se em Deus, meu Jesus.",
   "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "cirilo-alex-hab3-cristo-e-a-nossa-alegria",
+  "autor": "São Cirilo de Alexandria",
+  "autor_id": "São Cirilo de Alexandria",
+  "datas": "c. 376–444",
+  "titulo_autor": "bispo e doutor da Igreja",
+  "obra": "Comentário aos doze profetas (Commentarius in XII prophetas minores)",
+  "passagem": "sobre Hab 3,18-19",
+  "edicao": "PG 71",
+  "livro": "habacuc",
+  "capitulo": 3,
+  "trecho": 3,
+  "versiculos": [
+   18,
+   19
+  ],
+  "lingua": "grc",
+  "original": "ἤγουν τῶν ἐν πίστει δεδικαιωμένων φαίη τις ἂν εἶναι τοὺς λόγους, οἳ θυμηδίαν ποιοῦνται Χριστὸν, καὶ χαίρουσι μὲν ἐπ' αὐτῷ, καὶ τῆς ἐνούσης αὐτοῖς εὐσθενείας χορηγὸν ἀναγράφουσιν, ἐν αὐτῷ τε τὰ πάντα δύνασθαί φασι, καθάπερ ἀμέλει καὶ ὁ θεσπέσιος Παῦλος \"Πάντα ἰσχύω, φησὶν, ἐν τῷ ἐνδυναμοῦντί με \"Χριστῷ.\"",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20xii%20prophetas%20minores.pdf",
+  "traducao_pt": "Ou se poderia dizer que são palavras dos justificados pela fé, que fazem de Cristo a sua alegria, se alegram nele, o reconhecem como doador da força que há neles e dizem que tudo podem nele, como o divino Paulo: «Tudo posso, diz ele, em Cristo que me fortalece.»",
+  "temas": [
+   "alegria",
+   "força em Deus"
+  ],
+  "resumo": "«Eu me alegrarei no Senhor» é o canto dos justificados pela fé, que de Cristo recebem a força.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "cirilo-alex-hab3-alturas-da-vida-evangelica",
+  "autor": "São Cirilo de Alexandria",
+  "autor_id": "São Cirilo de Alexandria",
+  "datas": "c. 376–444",
+  "titulo_autor": "bispo e doutor da Igreja",
+  "obra": "Comentário aos doze profetas (Commentarius in XII prophetas minores)",
+  "passagem": "sobre Hab 3,19",
+  "edicao": "PG 71",
+  "livro": "habacuc",
+  "capitulo": 3,
+  "trecho": 3,
+  "versiculos": [
+   19
+  ],
+  "lingua": "grc",
+  "original": "ὅτι δὲ οὐ χθαμαλὸς καὶ χαμαιριφὴς ὁ βίος τῶν ἐν Χριστῷ δεδικαιωμένων, ἀλλὰ παντὸς γηΐνου καὶ σαρκικοῦ πράγματος ὑψοῦ τέ ἐστι καὶ ἀνωκισμένος, ἀποφαίνει λέγων Ἐπὶ τὰ ὑψηλὰ ἐπιβιβᾷ με. ὑψηλὰ γὰρ ὄντως παρὰ Θεῷ τῆς εὐαγγελικῆς πολιτείας τὰ αὐχήματα.",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20xii%20prophetas%20minores.pdf",
+  "traducao_pt": "E que a vida dos justificados em Cristo não é rasteira nem caída por terra, mas elevada e afastada de toda coisa terrena e carnal, mostra-o dizendo: «Faz-me andar sobre as alturas.» Pois altas, na verdade, são diante de Deus as glórias do modo de viver do Evangelho.",
+  "temas": [
+   "as alturas",
+   "vida cristã"
+  ],
+  "resumo": "Andar sobre as alturas é a vida segundo o Evangelho, acima das coisas rasteiras.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "teodoreto-hab3-pes-de-corca-sobre-as-serpentes",
+  "autor": "Teodoreto de Ciro",
+  "autor_id": "Teodoreto de Ciro",
+  "datas": "c. 393–458",
+  "titulo_autor": "bispo de Ciro",
+  "obra": "Comentário aos doze profetas (Interpretatio in XII prophetas minores)",
+  "passagem": "sobre Hab 3,19",
+  "edicao": "PG 81",
+  "livro": "habacuc",
+  "capitulo": 3,
+  "trecho": 3,
+  "versiculos": [
+   19
+  ],
+  "lingua": "grc",
+  "original": "Ὑπερείσει γάρ μου τῆς φύσεως τὴν ἀσθένειαν, καὶ δίκην ἐλάφου τοὺς ὄφεις, καὶ τοὺς σκορπίους, καὶ τὰ πνευματικὰ τῆς πονηρίας παρασκευάσει πατεῖν, ἕως ἂν τοῦ ὕψους τῆς ἀρετῆς ἐφικόμενος, τὸν ἐπινίκιον ὕμνον ᾄσω τῷ Σωτῆρι καὶ Ποιητῇ.",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf",
+  "traducao_pt": "Ele amparará a fraqueza da minha natureza e, como a uma corça, me fará pisar as serpentes, os escorpiões e os espíritos da maldade, até que, alcançando a altura da virtude, eu cante o hino da vitória ao Salvador e Criador.",
+  "temas": [
+   "os pés como os das corças",
+   "virtude"
+  ],
+  "resumo": "Os pés de corça pisam as serpentes e sobem até a altura da virtude.",
+  "relevancia": 3,
   "direitos": "domínio público"
  }
 ]
