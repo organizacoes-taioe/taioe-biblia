@@ -96,3 +96,18 @@ Resposta final ao coordenador: só o número de achados por capítulo, o caminho
 Cada pesquisador: `WT/pesquisa/oseias/<ccc>/achados-<grupo>.json` (desde o primeiro achado) e `relatorio-<grupo>.md` em cada capítulo seu, e **por último, quando tudo estiver pronto, `WT/pesquisa/oseias/FIM-1-5-<grupo>.txt`**, uma linha por capítulo: «<ccc>: N achados». **Prazo: uns 25 minutos ao todo.** **Não parar com pistas no lugar de achados**: o que estiver na base ou na web se lê e se entrega.
 
 - Número de livro, capítulo, parágrafo e coluna: só o que está no arquivo que leste.
+
+## Acréscimos de 30/12 (valem sobre o que está acima)
+
+- **Frases já achadas**: `~/.cache/taioe-par-os1-5/frases-antigos-a.txt` (Os 1–2) e `frases-antigos-b.txt` (Os 3–5) trazem cada lugar do cache latino (`PRINC/pesquisa/cache/*/cc_<número>.txt`) que cita o versículo, com o arquivo, o título e o contexto. **Começar por elas**: é o caminho para os menos óbvios. Os modernos leem as duas só para o que for do séc. XIII em diante.
+- `autor` e `autor_id`: os dois com o **nome inteiro**, igual à chave de `WT/ferramentas/autores.json`.
+- **A referência (obra, livro, capítulo, homilia, coluna) se tira do último título antes do trecho no arquivo da fonte**, nunca da memória. O livro da *Moralia* sai do último `LIBER` antes do trecho.
+- `edicao`: só a edição. «OCR», «não conferido na imagem» e afins vão em `nota_edicao`.
+- Papas: o original em italiano (ou latim), não a página em português. A IntraText dá erro de certificado: Santo Afonso por outra fonte (archive.org).
+- João da Cruz: dar o número do capítulo ou da canção.
+- Deus se trata por «tu» nas orações e falas, como no nosso texto.
+- As citações bíblicas dentro da tradução vão entre « ». A tradução começa com maiúscula e acaba com ponto.
+- **Deixar no cache os textos baixados**, com extensão `.txt`: servem para conferir. Não apagar até o fim do lote.
+- Cirilo de Alexandria e Teodoreto: pelo menos ler o corrido nos versículos fortes. Se o trecho escolhido citar Oseias só na frase anterior da fonte, alargar o corte para incluí-la.
+- **Tempo: no mínimo 12 minutos de busca, no máximo uns 25.** Quem acaba em 4 minutos deixou versículo descoberto.
+- Rodar cada script com `python3 -I`; consultas independentes ao mesmo tempo, sem passar de 2 processos.
