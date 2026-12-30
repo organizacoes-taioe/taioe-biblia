@@ -194,9 +194,9 @@
    18
   ],
   "lingua": "la",
-  "original": "Simulque decutitur confidentia superborum, qui, ut apud homines justi appareant, solent diem exspectare judicii, et dicere: Utinam veniat Dominus, utinam nobis liceat dissolvi et esse cum Christo, imitantes Pharisaeum qui in Evangelio loquebatur: Deus, ago gratias tibi, quia non sum sicut caeteri homines, raptores, injusti, adulteri, et sicut hic publicanus. Jejuno bis in sabbato: decimas do omnium quae possideo. Ex hoc enim ipso quod diem Domini desiderant, et non pertimescunt, digni supplicio judicantur, quia nullus hominum absque peccato est",
+  "original": "Vae desiderantibus diem Domini, ut [vulg. ad] quid eam vobis? [...] Simulque decutitur confidentia superborum, qui, ut apud homines justi appareant, solent diem exspectare judicii, et dicere: Utinam veniat Dominus, utinam nobis liceat dissolvi et esse cum Christo, imitantes Pharisaeum qui in Evangelio loquebatur: Deus, ago gratias tibi, quia non sum sicut caeteri homines, raptores, injusti, adulteri, et sicut hic publicanus. Jejuno bis in sabbato: decimas do omnium quae possideo. Ex hoc enim ipso quod diem Domini desiderant, et non pertimescunt, digni supplicio judicantur, quia nullus hominum absque peccato est, et astra immunda sunt coram eo.",
   "fonte_url": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInAm2",
-  "traducao_pt": "Ao mesmo tempo é abalada a confiança dos soberbos, que, para parecerem justos diante dos homens, costumam esperar o dia do juízo e dizer: Oxalá venha o Senhor, oxalá nos seja dado partir e estar com Cristo, imitando o fariseu que dizia no Evangelho: «Ó Deus, dou-te graças porque não sou como os outros homens, ladrões, injustos, adúlteros, nem como este publicano. Jejuo duas vezes por semana; dou o dízimo de tudo o que possuo». Pois, pelo próprio fato de desejarem o dia do Senhor e não o temerem, são julgados dignos de castigo, porque nenhum homem está sem pecado",
+  "traducao_pt": "«Ai dos que desejam o dia do Senhor! Para que o quereis?» [...] Ao mesmo tempo é abalada a confiança dos soberbos, que, para parecerem justos diante dos homens, costumam esperar o dia do juízo e dizer: Oxalá venha o Senhor, oxalá nos seja dado partir e estar com Cristo, imitando o fariseu que dizia no Evangelho: «Ó Deus, dou-te graças porque não sou como os outros homens, ladrões, injustos, adúlteros, nem como este publicano. Jejuo duas vezes por semana; dou o dízimo de tudo o que possuo». Pois, pelo próprio fato de desejarem o dia do Senhor e não o temerem, são julgados dignos de castigo, porque nenhum homem está sem pecado, e os astros não são puros diante dele.",
   "temas": [
    "o dia do Senhor",
    "soberba"
@@ -291,7 +291,7 @@
   "datas": "c. 330–379",
   "titulo_autor": "bispo de Cesareia e doutor da Igreja",
   "obra": "Homilias sobre os Salmos (Homiliae super Psalmos)",
-  "passagem": "homilias sobre os Salmos, com Am 5,10",
+  "passagem": "homilia sobre o Salmo 33 (PG 29, col. 385 aprox.)",
   "edicao": "PG 29",
   "capitulo": 5,
   "trecho": 1,
@@ -299,7 +299,7 @@
    10
   ],
   "lingua": "grc",
-  "original": "Μι σοῦσι γὰρ ἐν πύλαις ἐλέγχοντα, καὶ λόγον ὅσιον βδε λύσσονται. Καὶ ἡ φιλοπρωτία δὲ καὶ ἡ φιλαρχία πολλοὺς ἐκίνησεν εἰς τὸ μισεῖν τοὺς κρείττονας· ἔσθ' ὅτε δὲ καὶ ἄγνοια τοῦ περὶ τοῦ δικαίου λόγου, καὶ τοῦ, τίς ὁ δίκαιος.",
+  "original": "Μισοῦσι γὰρ ἐν πύλαις ἐλέγχοντα, καὶ λόγον ὅσιον βδε λύσσονται. Καὶ ἡ φιλοπρωτία δὲ καὶ ἡ φιλαρχία πολλοὺς ἐκίνησεν εἰς τὸ μισεῖν τοὺς κρείττονας· ἔσθ' ὅτε δὲ καὶ ἄγνοια τοῦ περὶ τοῦ δικαίου λόγου, καὶ τοῦ, τίς ὁ δίκαιος.",
   "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Basilius%20Caesariensis_PG%2029-32/Homiliae%20super%20Psalmos.pdf",
   "traducao_pt": "«Pois odeiam na porta quem repreende, e detestam a palavra santa.» Também o amor do primeiro lugar e o amor do mando levaram muitos a odiar os melhores; e às vezes também a ignorância do que é o justo e de quem é o justo.",
   "temas": [
@@ -317,7 +317,7 @@
   "datas": "séc. IV (autoria contestada)",
   "titulo_autor": "obra atribuída a São Basílio",
   "obra": "Comentário a Isaías (Enarratio in prophetam Isaiam)",
-  "passagem": "sobre Is, com Am 5,18-19",
+  "passagem": "sobre Is 13",
   "edicao": "PG 30",
   "capitulo": 5,
   "trecho": 2,
@@ -364,31 +364,6 @@
   "direitos": "domínio público"
  },
  {
-  "id": "gregorio-am5-23-cale-o-canto-pagao-cante-davi",
-  "autor": "São Gregório Nazianzeno",
-  "autor_id": "São Gregório Nazianzeno",
-  "datas": "c. 329–390",
-  "titulo_autor": "bispo e doutor da Igreja",
-  "obra": "Contra o imperador Juliano (Contra Julianum imperatorem)",
-  "passagem": "discurso II (col. 701-704 aprox.)",
-  "edicao": "PG 35",
-  "capitulo": 5,
-  "trecho": 2,
-  "versiculos": [
-   23
-  ],
-  "lingua": "grc",
-  "original": "Μετάστησον ἦχον ᾠδῶν σου, καὶ ψαλμὸν ὀργάνων σου, διακελεύεταί σοι προφήτης ἐμός· ᾀδέτω δὲ αὖθις σὺν ἐλευθερίᾳ Δαβὶδ, ὁ τὸν ὑψηλὸν Γολιὰθ λίθοις μυστικοῖς καταβα λὼν, ὁ διὰ τῆς πραότητος νικήσας πολλοὺς, καὶ διὰ τῆς πνευματικῆς ἁρμονίας θεραπεύσας Σαοὺλ τὸν τῷ πονηρῷ δαίμονι συμπνιγόμενον.",
-  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Gregory%20of%20Nazianzus_PG%2035-38/Contra%20Julianum%20imperatorem%20ii.pdf",
-  "traducao_pt": "«Afasta o ruído das tuas odes e o salmo dos teus instrumentos», ordena-te o meu profeta. E que Davi volte a cantar com liberdade, ele que derrubou com pedras místicas o alto Golias, que pela mansidão venceu a muitos e pela harmonia espiritual curou Saul, sufocado pelo mau espírito.",
-  "temas": [
-   "o canto"
-  ],
-  "resumo": "Cale-se o canto vazio e cante-se o de Davi, que cura.",
-  "relevancia": 2,
-  "direitos": "domínio público"
- },
- {
   "id": "olimpiodoro-am5-8-do-mar-as-torrentes",
   "autor": "Olimpiodoro de Alexandria",
   "autor_id": "Olimpiodoro de Alexandria",
@@ -429,9 +404,9 @@
    23
   ],
   "lingua": "grc",
-  "original": "Ὁ τὰ παραιτητὰ τῷ Θεῷ ἀποστραφεὶς ψάλλε̣ι καὶ ᾄδει ἐπαινετῶς,",
+  "original": "νήψεως δὲ χρεία ἵνα μὴ ψεκτὰ ὄργανα καὶ ᾠδὰς λάβῃ τις ἃ παραιτεῖται Θεὸς λέγων· 2.85 «Μετάστησον ἀπ' ἐμοῦ ἦχον ᾠδῶν σου, καὶ ψαλμὸν ὀργάνων σου οὐκ ἀκούσομαι.» Ὁ τὰ παραιτητὰ τῷ Θεῷ ἀποστραφεὶς ψάλλε̣ι καὶ ᾄδει ἐπαινετῶς, κατὰ προτροπὴν τοῦ γράφοντος Ἀποστόλου· «Λαλοῦντες ἑαυτοῖς ψαλμοῖς, ᾠδαῖς πνευματικαῖς, ᾄδοντες καὶ ψάλλοντες τῇ καρδίᾳ.»",
   "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Didymus%20the%20Blind_PG%2039/Commentarii%20in%20Zacchariam.pdf",
-  "traducao_pt": "Quem se afastou daquilo que Deus recusa salmodia e canta de modo louvável,",
+  "traducao_pt": "É preciso vigilância, para que ninguém tome instrumentos e cânticos censuráveis, que Deus recusa, ao dizer: «Afasta de mim o ruído dos teus cânticos, e não ouvirei o salmo dos teus instrumentos». Quem se afastou daquilo que Deus recusa salmodia e canta de modo louvável, conforme a exortação do Apóstolo, que escreve: «Falando entre vós com salmos e cânticos espirituais, cantando e salmodiando no coração».",
   "temas": [
    "o canto",
    "conversão"
@@ -480,9 +455,9 @@
    19
   ],
   "lingua": "grc",
-  "original": "Ὥσπερ γὰρ ἐκεῖνος ζόφον, ἀλλ' οὐ φω τὸς αἴγλην, κατ' ἐκείνην ὁρᾷ τὴν ἡμέραν· οὕτως οὗτοι σκότῳ βαθεῖ κατὰ τὴν τῆς τιμωρίας ἡμέραν παραδοθήσονται.",
+  "original": "Οὐδὲν διαφέρουσι, φησὶν, οἱ τὸ πέρας τῆς προφητείας ἐπιθυμοῦντες ἰδεῖν, ἀνδρὸς φυγόντος μὲν λέοντα ἐπιόντα, μετ' ἐκεῖνον δὲ ἄρκῳ περιπεσόντος, εἶτα τὴν οἰκίαν μετὰ δέους κατειληφότος, καὶ ἀπροόπτως ἀπὸ τοῦ τὴν ψυχὴν κατέχοντος θορύβου, ἐπερείσαν τος τῷ τοίχῳ τὴν χεῖρα, καὶ ὑπὸ ὄφεως πικροτάτου δηχθέντος. [...] Ὥσπερ γὰρ ἐκεῖνος ζόφον, ἀλλ' οὐ φω τὸς αἴγλην, κατ' ἐκείνην ὁρᾷ τὴν ἡμέραν· οὕτως οὗτοι σκότῳ βαθεῖ κατὰ τὴν τῆς τιμωρίας ἡμέραν παραδοθήσονται.",
   "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf%20(se%20o%20site%20estiver%20fora%20do%20ar:%20http://web.archive.org/web/2024/http://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf",
-  "traducao_pt": "Pois, assim como aquele vê naquele dia escuridão, e não o brilho da luz, assim também estes serão entregues a densas trevas no dia do castigo.",
+  "traducao_pt": "Em nada diferem, diz, os que desejam ver o cumprimento da profecia de um homem que fugiu de um leão que o atacava, depois dele deu com um urso, em seguida alcançou com medo a casa e, sem perceber, por causa da perturbação que lhe tomava a alma, apoiou a mão na parede e foi mordido por uma serpente muito feroz. [...] Pois, assim como aquele vê naquele dia escuridão, e não o brilho da luz, assim também estes serão entregues a densas trevas no dia do castigo.",
   "temas": [
    "leão e urso"
   ],
@@ -506,9 +481,9 @@
    22
   ],
   "lingua": "grc",
-  "original": "Οὕτω καὶ ἐπὶ τοῦ Νῶε ὁ μακάριος Μωσῆς, \"Ὠσφράνθη, ἔφη, Κύριος ὁ Θεὸς ὀσμὴν εὐωδίας·\" ἀντὶ τοῦ, ἐπῄνεσε τὸν τῶν προσενηνοχότων σκοπόν. Οὐδὲ γὰρ δεῖται τούτων Θεός·",
+  "original": "Μεμίσηκα, ἀπῶσμαι τὰς ἑορτὰς ὑμῶν, καὶ οὐ μὴ ὀσφρανθῶ ἐν ταῖς πανηγύρεσιν ὑμῶν. Διότι ἐὰν ἐνέγκητέ μοι ὁλοκαυτώματα καὶ θυσίας ὑμῶν, οὐ προσδέξομαι, καὶ σωτηρίου ἐπιφανείας ὑμῶν οὐκ ἐπιβλέψομαι. [...] Οὕτω καὶ ἐπὶ τοῦ Νῶε ὁ μακάριος Μωσῆς, \"Ὠσφράνθη, ἔφη, Κύριος ὁ Θεὸς ὀσμὴν εὐωδίας·\" ἀντὶ τοῦ, ἐπῄνεσε τὸν τῶν προσενηνοχότων σκοπόν. Οὐδὲ γὰρ δεῖται τούτων Θεός· ἀλλ' οὐδὲ τοῖς ὑπὲρ τῆς σφῶν αὐτῶν σωτηρίας προσφέρουσι τὴν ἐμαυτοῦ, φησὶ, παρέξομαι ἐπιφάνειαν.",
   "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf%20(se%20o%20site%20estiver%20fora%20do%20ar:%20http://web.archive.org/web/2024/http://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf",
-  "traducao_pt": "Assim também, a respeito de Noé, o bem-aventurado Moisés disse: «O Senhor Deus sentiu um cheiro agradável», em vez de: aprovou a intenção dos que ofereceram. Pois Deus não precisa dessas coisas;",
+  "traducao_pt": "«Odiei, repeli as vossas festas, e não aspirarei o perfume das vossas assembleias. Pois, se me trouxerdes os vossos holocaustos e sacrifícios, não os aceitarei, nem olharei para a vossa oferta de salvação.» [...] Assim também, a respeito de Noé, o bem-aventurado Moisés disse: «O Senhor Deus sentiu um cheiro agradável», em vez de: aprovou a intenção dos que ofereceram. Pois Deus não precisa dessas coisas; nem aos que oferecem pela própria salvação, diz, concederei a minha manifestação.",
   "temas": [
    "culto",
    "intenção"
@@ -550,7 +525,7 @@
   "datas": "c. 1100–1183",
   "titulo_autor": "abade premonstratense",
   "obra": "Sobre a formação dos clérigos (De institutione clericorum)",
-  "passagem": "sobre o silêncio, com Am 5,13",
+  "passagem": "cap. 71, sobre o silêncio",
   "edicao": "PL 203",
   "capitulo": 5,
   "trecho": 1,
@@ -602,7 +577,7 @@
   "datas": "c. 540–604",
   "titulo_autor": "papa e doutor da Igreja",
   "obra": "Moralia sobre Jó (Moralia in Iob)",
-  "passagem": "livro IV, sobre Jó 3,9 (Am 5,18)",
+  "passagem": "livro IV, cap. 11, sobre Jó 3,9",
   "edicao": "PL 75",
   "capitulo": 5,
   "trecho": 2,
@@ -654,7 +629,7 @@
   "datas": "c. 1130–1205",
   "titulo_autor": "teólogo e chanceler de Paris",
   "obra": "Sentenças (Sententiae)",
-  "passagem": "livro das Sentenças, sobre o desejo do juízo (Am 5,18)",
+  "passagem": "livro IV, cap. 19",
   "edicao": "PL 211",
   "capitulo": 5,
   "trecho": 2,
@@ -679,7 +654,7 @@
   "datas": "1090–1153",
   "titulo_autor": "abade e doutor da Igreja",
   "obra": "Cartas (Epistolae)",
-  "passagem": "carta ao clero de Troyes, sobre o clérigo Anselo",
+  "passagem": "carta 203, ao bispo Atão e ao clero de Troyes",
   "edicao": "PL 182",
   "capitulo": 5,
   "trecho": 1,
@@ -739,9 +714,9 @@
    23
   ],
   "lingua": "la",
-  "original": "sicut e contrario «in ore peccatoris non est speciosa laus,» etiamsi in clamosa, quoniam Dei auribus est onerosa. Unde ait: «Aufer a me tumultum carminum tuorum, et canticum lyrae tuae non audiam.»",
+  "original": "Istiusmodi gloriam cantem sociam habens in hoc bonorum multitudinem, qui etsi comparatione malorum pauci sunt, tamen quia ipsi mali «ad nihilum devenient tanquam aqua decurrens,» gloria haec est et erit omnibus sanctis Dei, ut ore illorum celebrata laudatio sit gloriosa pariterque speciosa, sicut e contrario «in ore peccatoris non est speciosa laus,» etiamsi in clamosa, quoniam Dei auribus est onerosa. Unde ait: «Aufer a me tumultum carminum tuorum, et canticum lyrae tuae non audiam.»",
   "fonte_url": "https://mlat.uzh.ch/browser/cps_2.GerRei.CoAuInP2",
-  "traducao_pt": "ao contrário, «o louvor não é belo na boca do pecador», ainda que seja clamoroso, porque é pesado aos ouvidos de Deus. Por isso ele diz: «Afasta de mim o tumulto dos teus cânticos, e não ouvirei o som da tua lira».",
+  "traducao_pt": "Que eu cante essa glória tendo nisto por companheira a multidão dos bons, que, embora sejam poucos em comparação com os maus, todavia, porque os próprios maus «se desfarão como água que corre», esta glória é e será de todos os santos de Deus, para que o louvor celebrado pela boca deles seja glorioso e belo; ao contrário, «o louvor não é belo na boca do pecador», ainda que seja clamoroso, porque é pesado aos ouvidos de Deus. Por isso ele diz: «Afasta de mim o tumulto dos teus cânticos, e não ouvirei o som da tua lira».",
   "temas": [
    "o canto"
   ],
@@ -867,40 +842,15 @@
    6
   ],
   "lingua": "la",
-  "original": "Iste est ignis, qui succenditur non ab alio aliquo, sed ab ipsis peccatoribus, de quo alibi Dominus dicit: « Ambulate in lumine ignis vestri, et in flamma quam succendistis",
+  "original": "Quaerite Dominum, et vivite, ne forte comburatur ut ignis domus Joseph, et devorabitur, et non erit qui exstinguat. [...] Iste est ignis, qui succenditur non ab alio aliquo, sed ab ipsis peccatoribus, de quo alibi Dominus dicit: « Ambulate in lumine ignis vestri, et in flamma quam succendistis. »",
   "fonte_url": "https://mlat.uzh.ch/browser/cps_2.HayHal.EnInDuP",
-  "traducao_pt": "Este é o fogo que não é aceso por nenhum outro, mas pelos próprios pecadores, sobre o qual o Senhor diz em outro lugar: «Caminhai à luz do vosso fogo e nas chamas que acendestes»",
+  "traducao_pt": "«Buscai o Senhor e vivereis, para que não se incendeie como fogo a casa de José, e ele a devore, e não haja quem o apague.» [...] Este é o fogo que não é aceso por nenhum outro, mas pelos próprios pecadores, sobre o qual o Senhor diz em outro lugar: «Caminhai à luz do vosso fogo e nas chamas que acendestes».",
   "temas": [
    "o fogo",
    "o pecado"
   ],
   "resumo": "O fogo que consome é o que o próprio pecador acende.",
   "relevancia": 2,
-  "direitos": "domínio público"
- },
- {
-  "id": "teodoreto-am5-7-a-sentenca-chega-a-terra",
-  "autor": "Teodoreto de Ciro",
-  "autor_id": "Teodoreto de Ciro",
-  "datas": "c. 393–c. 458",
-  "titulo_autor": "bispo de Ciro",
-  "obra": "Interpretação dos doze Profetas (Interpretatio in XII prophetas minores)",
-  "passagem": "sobre Am 5,7",
-  "edicao": "PG 81",
-  "capitulo": 5,
-  "trecho": 1,
-  "versiculos": [
-   7
-  ],
-  "lingua": "grc",
-  "original": "Ψηφίζεται, φησὶν, ὃ βούλεται δίκαιος ὢν, καὶ πέρας ἐν τῇ γῇ τὰ κρινόμενα δέ χεται.",
-  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf%20(se%20o%20site%20estiver%20fora%20do%20ar:%20http://web.archive.org/web/2024/http://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf",
-  "traducao_pt": "Ele decide, diz, o que quer, sendo justo, e o que é julgado recebe o seu cumprimento na terra.",
-  "temas": [
-   "o direito"
-  ],
-  "resumo": "O juízo do Justo se cumpre na terra.",
-  "relevancia": 1,
   "direitos": "domínio público"
  },
  {
@@ -970,9 +920,9 @@
    10
   ],
   "lingua": "grc",
-  "original": "μεμισήκασι γάρ φησι τοὺς σωφρονιστὰς, παρ' οὐδὲν πεποίηνται τοὺς ἐλέγχοντας καὶ τοὺς ἀπορθοῦν εἰωθότας εἰς τὸ ἁνδάνον Θεῷ, βδελυρὸν ἡγήσαντο πάντα λόγον ὅσιον,",
+  "original": "Ἐμίσησαν ἐν πύλαις ἐλέγχοντα, καὶ λόγον ὅσιον ἐβδελύξαντο. [...] μεμισήκασι γάρ φησι τοὺς σωφρονιστὰς, παρ' οὐδὲν πεποίηνται τοὺς ἐλέγχοντας καὶ τοὺς ἀπορθοῦν εἰωθότας εἰς τὸ ἁνδάνον Θεῷ, βδελυρὸν ἡγήσαντο πάντα λόγον ὅσιον, τὸν καλοῦντα δηλονότι καὶ παραθήγοντα πρὸς ὁσιότητα καὶ ἁγιασμόν.",
   "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20xii%20prophetas%20minores.pdf%20(se%20o%20site%20estiver%20fora%20do%20ar:%20http://web.archive.org/web/2024/http://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20xii%20prophetas%20minores.pdf",
-  "traducao_pt": "Pois, diz ele, odiaram os que os chamavam ao bom senso, fizeram pouco caso dos que os repreendiam e que costumavam endireitá-los para o que agrada a Deus, e julgaram abominável toda palavra santa,",
+  "traducao_pt": "«Odiaram na porta quem repreendia, e abominaram a palavra santa.» [...] Pois, diz ele, odiaram os que os chamavam ao bom senso, fizeram pouco caso dos que os repreendiam e que costumavam endireitá-los para o que agrada a Deus, e julgaram abominável toda palavra santa, isto é, a que os chamava e estimulava à piedade e à santificação.",
   "temas": [
    "correção"
   ],
@@ -995,7 +945,7 @@
    13
   ],
   "lingua": "grc",
-  "original": "Πᾶς γὰρ ἐχέ φρων, καὶ τὸ δέον συνιδεῖν δυνάμενος, ὁρῶν τῶν ἐπαγομένων ὑμῖν κακῶν τὸ νέφος, τεθηπὼς καὶ θαυμάζων τὸ τῆς προῤῥήσεως ἀψευδὲς, φθέγξασθαι οὐδὲν ἐξ ἀθυμίας δυνήσεται.",
+  "original": "Πᾶς γὰρ ἐχέφρων, καὶ τὸ δέον συνιδεῖν δυνάμενος, ὁρῶν τῶν ἐπαγομένων ὑμῖν κακῶν τὸ νέφος, τεθηπὼς καὶ θαυμάζων τὸ τῆς προῤῥήσεως ἀψευδὲς, φθέγξασθαι οὐδὲν ἐξ ἀθυμίας δυνήσεται.",
   "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf%20(se%20o%20site%20estiver%20fora%20do%20ar:%20http://web.archive.org/web/2024/http://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf",
   "traducao_pt": "Pois todo homem sensato e capaz de perceber o que convém, ao ver a nuvem dos males trazidos sobre vós, atônito e admirado de que a predição não mentiu, de tanto desânimo não poderá dizer nada.",
   "temas": [
@@ -1100,7 +1050,7 @@
    24
   ],
   "lingua": "grc",
-  "original": "Ἡ ἐξενεχθεῖσα, φησὶ, κατὰ σοῦ δικαία ψῆφος χειμάῤῥου σοι δίκην, καὶ σφοδροῦ ὕδατος, τὴν τιμωρίαν ἐποίσει, καὶ διέξ οδον εὑρεῖν οὐ δυνήσῃ·",
+  "original": "Ἡ ἐξενεχθεῖσα, φησὶ, κατὰ σοῦ δικαία ψῆφος χειμάῤῥου σοι δίκην, καὶ σφοδροῦ ὕδατος, τὴν τιμωρίαν ἐποίσει, καὶ διέξοδον εὑρεῖν οὐ δυνήσῃ·",
   "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf%20(se%20o%20site%20estiver%20fora%20do%20ar:%20http://web.archive.org/web/2024/http://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf",
   "traducao_pt": "A justa sentença, diz, proferida contra ti trará o castigo como uma torrente e uma água impetuosa, e não poderás achar saída;",
   "temas": [
@@ -1126,7 +1076,7 @@
    26
   ],
   "lingua": "grc",
-  "original": "ἀναμνήσθητε δὲ, ὡς τεσ σαράκοντα ἔτη κατὰ τὴν ἔρημον διαγαγόντες, οὐ τὴν ἀπὸ θυμάτων μοι λατρείαν προσενηνόχατε, ἀλλὰ κἀκεῖ τὴν αὐτὴν ἀσέβειαν ἐπεδείξασθε, παντοδαπὰς εἰδώλων πεποιηκότες εἰκόνας, καὶ τούτοις, καὶ μέντοι καὶ ἄστροις τισὶ πᾶσαν θεραπείαν προσφέ ροντες.",
+  "original": "ἀναμνήσθητε δὲ, ὡς τεσσαράκοντα ἔτη κατὰ τὴν ἔρημον διαγαγόντες, οὐ τὴν ἀπὸ θυμάτων μοι λατρείαν προσενηνόχατε, ἀλλὰ κἀκεῖ τὴν αὐτὴν ἀσέβειαν ἐπεδείξασθε, παντοδαπὰς εἰδώλων πεποιηκότες εἰκόνας, καὶ τούτοις, καὶ μέντοι καὶ ἄστροις τισὶ πᾶσαν θεραπείαν προσφέροντες.",
   "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf%20(se%20o%20site%20estiver%20fora%20do%20ar:%20http://web.archive.org/web/2024/http://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf",
   "traducao_pt": "Lembrai-vos de que, passando quarenta anos no deserto, não me prestastes o culto das vítimas, mas também lá mostrastes a mesma impiedade, fazendo toda espécie de imagens de ídolos e prestando todo serviço a elas e a certos astros.",
   "temas": [
@@ -1161,6 +1111,397 @@
    "Atos 7"
   ],
   "resumo": "Santo Estêvão diz Babilônia onde Amós diz Damasco, dando o sentido.",
+  "relevancia": 3,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "ambrosio-am5-14-deus-bom-onde-esta-o-bem",
+  "autor": "Santo Ambrósio",
+  "autor_id": "Santo Ambrósio",
+  "datas": "c. 340–397",
+  "titulo_autor": "bispo de Milão e doutor da Igreja",
+  "obra": "Sobre a fuga do mundo (De fuga saeculi)",
+  "passagem": "cap. 6",
+  "edicao": "PL 14",
+  "capitulo": 5,
+  "trecho": 1,
+  "versiculos": [
+   14
+  ],
+  "lingua": "la",
+  "original": "In manu ergo Dei simus, ut bonum quaeramus, illud bonum incorruptibile atque incommutabile, de quo dicit Amos propheta: Exquirite bonum et non malignum, ut vivatis: et sic erit vobiscum Dominus Deus omnipotens. Quomodo dixistis: Odio habuimus mala, et dileximus bona? [...] Ubi ergo bonus Deus, ibi bona sunt, quae desideravit videre David, et visurum se credidit, sicut ipse ait: Credo videre bona Domini in terra viventium.",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.AmbMed.DeFuSa",
+  "traducao_pt": "Estejamos, pois, na mão de Deus, para buscarmos o bem, aquele bem incorruptível e imutável do qual diz o profeta Amós: «Buscai o bem e não o mal, para que vivais; e assim estará convosco o Senhor Deus todo-poderoso, como dissestes: Odiamos o mal e amamos o bem». [...] Onde, pois, está o Deus bom, ali estão os bens, aqueles que Davi desejou ver e confiou que veria, como ele mesmo diz: «Creio que verei os bens do Senhor na terra dos viventes».",
+  "temas": [
+   "buscai o bem",
+   "Deus"
+  ],
+  "resumo": "Buscar o bem é buscar o próprio Deus, bem que não muda.",
+  "relevancia": 3,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "gregorio-am5-15-juizo-a-porta-da-cidade",
+  "autor": "São Gregório Magno",
+  "autor_id": "São Gregório Magno",
+  "datas": "c. 540–604",
+  "titulo_autor": "papa e doutor da Igreja",
+  "obra": "Testemunhos recolhidos por Patério (De expositione Veteris ac Novi Testamenti)",
+  "passagem": "De testimoniis in prophetas, sobre Amós, cap. 4",
+  "edicao": "PL 79",
+  "capitulo": 5,
+  "trecho": 1,
+  "versiculos": [
+   15
+  ],
+  "lingua": "la",
+  "original": "Mos apud veteres fuit ut ad portam seniores sederent, qui certantium jurgia judiciaria examinatione distringerent: quatenus urbem in qua concorditer vivere oporteret, discordes non intrarent. Unde et per Amos Dominus dicit: Constituite in porta judicium.",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.PaNoGrI.ExVeAcN",
+  "traducao_pt": "Era costume dos antigos que os anciãos se sentassem à porta, para resolver com o exame judicial as brigas dos que contendiam, de modo que na cidade em que se devia viver em concórdia não entrassem os desavindos. Por isso o Senhor diz por Amós: «Estabelecei o direito à porta».",
+  "temas": [
+   "a porta",
+   "concórdia"
+  ],
+  "resumo": "O tribunal à porta impedia que a discórdia entrasse na cidade.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "adao-am5-18-trevas-para-uns-luz-para-outros",
+  "autor": "Adão Escoto",
+  "autor_id": "Adão Escoto",
+  "datas": "c. 1140–1212",
+  "titulo_autor": "premonstratense e depois cartuxo",
+  "obra": "Sermões (Sermones)",
+  "passagem": "sermão X, no 2º domingo do Advento",
+  "edicao": "PL 198",
+  "capitulo": 5,
+  "trecho": 2,
+  "versiculos": [
+   18
+  ],
+  "lingua": "la",
+  "original": "Vae, inquit, desiderantibus diem Domini. Ut quid eam vobis? et adjunxit: dies enim Domini tenebrae et non lux. Sed quibus tenebrae erit? Certe injustis, qui ligatis manibus et pedibus mittentur in tenebras exterioresCaeterum electis lux erit, et magna lux quidem",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.AdaSco.Sermon45",
+  "traducao_pt": "«Ai dos que desejam o dia do Senhor! Para que o quereis?», e acrescentou: «pois o dia do Senhor é trevas e não luz». Mas para quem será trevas? Certamente para os injustos, que, de mãos e pés atados, serão lançados nas trevas exteriores. Para os eleitos, porém, será luz, e grande luz",
+  "temas": [
+   "o dia do Senhor",
+   "luz e trevas"
+  ],
+  "resumo": "O mesmo dia é trevas para os injustos e grande luz para os eleitos.",
+  "relevancia": 3,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "autor-am5-18-quem-se-deleita-neste-mundo",
+  "autor": "Autor antigo (pseudo-Agostinho, Sobre o Apocalipse)",
+  "autor_id": "Autor antigo (pseudo-Agostinho, Sobre o Apocalipse)",
+  "datas": "séc. VI (?)",
+  "titulo_autor": "obra atribuída a Santo Agostinho",
+  "obra": "Exposição sobre o Apocalipse (Expositio in Apocalypsim)",
+  "passagem": "sobre Ap 16",
+  "edicao": "PL 35",
+  "capitulo": 5,
+  "trecho": 2,
+  "versiculos": [
+   18
+  ],
+  "lingua": "la",
+  "original": "sicut per Amos prophetam: Vae, inquit, eis qui concupiscunt diem Domini! Et utquid vobis dies Domini? et reliqua quae ibi sequuntur. Omnia haec in hac sunt vita his dies quibus Domini tenebrae sunt: qui concupiscunt diem Domini, id est qui in hoc saeculo delectantur, quibus suave est, qui in eo voluptati et luxuriae servientes lucra percipiunt, qui existimant quaestum esse religionis, quibus dicitur, Vae vobis qui saturati estis! non illi quibus dicitur, Beati qui lugent.",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.AuInAuH.ExInApJ",
+  "traducao_pt": "Como diz pelo profeta Amós: «Ai dos que desejam o dia do Senhor! Para que quereis o dia do Senhor?», e o que ali se segue. Todas estas coisas estão nesta vida, nestes dias em que há as trevas do Senhor: os que desejam o dia do Senhor, isto é, os que se deleitam neste mundo, aqueles para quem ele é suave, que nele, servindo ao prazer e à luxúria, recolhem lucros e julgam que a religião é fonte de ganho, aos quais se diz: «Ai de vós, que estais saciados!», e não aqueles aos quais se diz: «Bem-aventurados os que choram».",
+  "temas": [
+   "o dia do Senhor",
+   "mundanidade"
+  ],
+  "resumo": "Figuradamente, deseja este dia quem se compraz neste mundo.",
+  "relevancia": 1,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "haimo-am5-19-leao-urso-serpente-o-diabo",
+  "autor": "Haimo de Auxerre",
+  "autor_id": "Haimo de Auxerre",
+  "datas": "séc. IX",
+  "titulo_autor": "monge de Auxerre",
+  "obra": "Exposição sobre os doze Profetas (Enarratio in duodecim prophetas minores)",
+  "passagem": "sobre Am 5,19",
+  "edicao": "PL 117",
+  "capitulo": 5,
+  "trecho": 2,
+  "versiculos": [
+   19
+  ],
+  "lingua": "la",
+  "original": "Leo, vel ursus, seu coluber, hoc in loco diabolus intelligendus est. Domus quoque unicuique delinquenti propria conscientia est, in qua illi non est bene.",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.HayHal.EnInDuP",
+  "traducao_pt": "O leão, o urso ou a serpente entendem-se aqui como o diabo. A casa é, para cada pecador, a sua própria consciência, na qual ele não se sente bem.",
+  "temas": [
+   "leão, urso e serpente",
+   "consciência"
+  ],
+  "resumo": "Nem em casa, na própria consciência, o pecador escapa ao mal.",
+  "relevancia": 3,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "ruperto-am5-19-o-leao-e-o-urso-duas-vindas",
+  "autor": "Ruperto de Deutz",
+  "autor_id": "Ruperto de Deutz",
+  "datas": "c. 1075–1129",
+  "titulo_autor": "abade de Deutz",
+  "obra": "Comentário aos doze Profetas menores (Commentaria in duodecim prophetas minores)",
+  "passagem": "sobre Am 5,19",
+  "edicao": "PL 168",
+  "capitulo": 5,
+  "trecho": 2,
+  "versiculos": [
+   19
+  ],
+  "lingua": "la",
+  "original": "Itaque cum dicit, « quomodo si fugiat vir a facie leonis, et ursus occurrat ei, » in utraque similitudine diem intelligimus Domini, primum et secundum adventum Domini.",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.RupTui.CoInDuP",
+  "traducao_pt": "Assim, quando diz «como se um homem fugisse de um leão, e um urso lhe saísse ao encontro», em uma e outra comparação entendemos o dia do Senhor, a primeira e a segunda vinda do Senhor.",
+  "temas": [
+   "o dia do Senhor",
+   "as duas vindas"
+  ],
+  "resumo": "Quem foge de Cristo na primeira vinda o encontra na segunda.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "ruperto-am5-7-docura-do-juizo-em-absinto",
+  "autor": "Ruperto de Deutz",
+  "autor_id": "Ruperto de Deutz",
+  "datas": "c. 1075–1129",
+  "titulo_autor": "abade de Deutz",
+  "obra": "Comentário aos doze Profetas menores (Commentaria in duodecim prophetas minores)",
+  "passagem": "sobre Am 5,7",
+  "edicao": "PL 168",
+  "capitulo": 5,
+  "trecho": 1,
+  "versiculos": [
+   7
+  ],
+  "lingua": "la",
+  "original": "Grandis culpa, magna damnationis causa, convertere dulcedinem judicii in absinthium sive amaritudinem iniquitatis, et pulchritudinem sive suavitatem justitiae in horrorem clamoris.",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.RupTui.CoInDuP",
+  "traducao_pt": "Grande culpa, grande motivo de condenação, é converter a doçura do juízo em absinto, ou seja, na amargura da iniquidade, e a beleza ou suavidade da justiça no horror do clamor.",
+  "temas": [
+   "o direito",
+   "injustiça"
+  ],
+  "resumo": "Perverter o juízo é tornar amargo o que devia ser doce.",
+  "relevancia": 3,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "ruperto-am5-13-o-prudente-que-se-calou-jesus",
+  "autor": "Ruperto de Deutz",
+  "autor_id": "Ruperto de Deutz",
+  "datas": "c. 1075–1129",
+  "titulo_autor": "abade de Deutz",
+  "obra": "Comentário aos doze Profetas menores (Commentaria in duodecim prophetas minores)",
+  "passagem": "sobre Am 5,13",
+  "edicao": "PL 168",
+  "capitulo": 5,
+  "trecho": 1,
+  "versiculos": [
+   13
+  ],
+  "lingua": "la",
+  "original": "quando coram judicibus iniquis, quia tempus malum erat, tacuit, sicut evangelica narrat historia. Cum enim dixisset evangelista, quia surgens princeps sacerdotum ait illi: « Nihil respondes ad ea quae isti adversum te testificantur. Jesus autem, inquit, tacebat; » et vere tanquam prudens tacebat, sciens, quia quidquid responderet insidiantibus, in calumniam sibi verteretur.",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.RupTui.CoInDuP",
+  "traducao_pt": "quando, diante de juízes iníquos, porque o tempo era mau, se calou, como narra a história evangélica. Pois, tendo dito o evangelista que o sumo sacerdote se levantou e lhe disse: «Nada respondes ao que estes testemunham contra ti?», acrescentou: «Jesus, porém, calava-se»; e em verdade se calava como prudente, sabendo que tudo o que respondesse aos que lhe armavam ciladas se voltaria em calúnia contra ele.",
+  "temas": [
+   "o silêncio",
+   "Paixão"
+  ],
+  "resumo": "O prudente que se cala no tempo mau é Jesus diante dos juízes.",
+  "relevancia": 3,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "ruperto-am5-24-agua-de-fonte-escondida-curso-visivel",
+  "autor": "Ruperto de Deutz",
+  "autor_id": "Ruperto de Deutz",
+  "datas": "c. 1075–1129",
+  "titulo_autor": "abade de Deutz",
+  "obra": "Comentário aos doze Profetas menores (Commentaria in duodecim prophetas minores)",
+  "passagem": "sobre Am 5,24",
+  "edicao": "PL 168",
+  "capitulo": 5,
+  "trecho": 2,
+  "versiculos": [
+   24
+  ],
+  "lingua": "la",
+  "original": "sicut aqua latentem quidem habet originem, sed cursum manifestum et conspicabilem, sic profunditas judiciorum Dei incomprehensibilis quidem est, sed ex multis rebus apparentibus cognoscitur, quia judicium ejus omne justum est.",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.RupTui.CoInDuP",
+  "traducao_pt": "assim como a água tem a origem escondida, mas o curso manifesto e visível, assim a profundidade dos juízos de Deus é incompreensível, mas se conhece por muitas coisas que aparecem, porque todo o seu juízo é justo.",
+  "temas": [
+   "o direito como água",
+   "os juízos de Deus"
+  ],
+  "resumo": "Os juízos de Deus têm fonte escondida e curso visível.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "joao-am5-25-havia-tenda-sem-sacrificios",
+  "autor": "São João Crisóstomo",
+  "autor_id": "São João Crisóstomo",
+  "datas": "c. 347–407",
+  "titulo_autor": "patriarca de Constantinopla e doutor da Igreja",
+  "obra": "Homilias sobre os Atos dos Apóstolos (In Acta apostolorum)",
+  "passagem": "homilias sobre os Atos (PG 60, col. 135 aprox.), sobre At 7,42-43",
+  "edicao": "PG 60",
+  "capitulo": 5,
+  "trecho": 2,
+  "versiculos": [
+   25
+  ],
+  "lingua": "grc",
+  "original": "Καὶ σκηνῆς οὔσης, θυσίαι οὐκ ἦσαν. Ὅτι δὲ οὐκ ἦσαν, ὁ προφήτης δῆλον ποιεῖ, τοῦτο λέγων· Μὴ σφάγια καὶ θυσίας προσηνέγκατέ μοι;",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/",
+  "traducao_pt": "E, embora houvesse a tenda, não havia sacrifícios. Que não os havia, o profeta deixa claro, ao dizer: «Porventura me oferecestes vítimas e sacrifícios?».",
+  "temas": [
+   "o deserto",
+   "sacrifícios"
+  ],
+  "resumo": "No deserto havia a tenda, mas não os sacrifícios, como mostra o profeta.",
+  "relevancia": 1,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "haimo-am5-9-deus-que-sorri-irado",
+  "autor": "Haimo de Auxerre",
+  "autor_id": "Haimo de Auxerre",
+  "datas": "séc. IX",
+  "titulo_autor": "monge de Auxerre",
+  "obra": "Exposição sobre os doze Profetas (Enarratio in duodecim prophetas minores)",
+  "passagem": "sobre Am 5,9",
+  "edicao": "PL 117",
+  "capitulo": 5,
+  "trecho": 1,
+  "versiculos": [
+   9
+  ],
+  "lingua": "la",
+  "original": "Subridentem Deum, irascentem significat, quia et nos quando irascimur, interdum subridemus.",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.HayHal.EnInDuP",
+  "traducao_pt": "Dizer que Deus sorri significa que ele está irado, porque também nós, quando nos iramos, às vezes sorrimos.",
+  "temas": [
+   "a ruína",
+   "ira de Deus"
+  ],
+  "resumo": "A imagem do «sorrir» sobre a ruína exprime a ira de Deus.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "haimo-am5-11-o-pobre-e-cristo-nos-seus-membros",
+  "autor": "Haimo de Auxerre",
+  "autor_id": "Haimo de Auxerre",
+  "datas": "séc. IX",
+  "titulo_autor": "monge de Auxerre",
+  "obra": "Exposição sobre os doze Profetas (Enarratio in duodecim prophetas minores)",
+  "passagem": "sobre Am 5,12",
+  "edicao": "PL 117",
+  "capitulo": 5,
+  "trecho": 1,
+  "versiculos": [
+   11,
+   12
+  ],
+  "lingua": "la",
+  "original": "Pauperem, Christum intelligi in membris suis non absurdum est: hunc haeretici per occultas insidias depraedari conantur.",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.HayHal.EnInDuP",
+  "traducao_pt": "Não é absurdo entender o pobre como Cristo nos seus membros: é a ele que os hereges procuram despojar com ciladas ocultas.",
+  "temas": [
+   "os pobres",
+   "Cristo"
+  ],
+  "resumo": "No pobre espoliado está Cristo, nos seus membros.",
+  "relevancia": 3,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "ruperto-am5-4-quem-busca-o-idolo-morre",
+  "autor": "Ruperto de Deutz",
+  "autor_id": "Ruperto de Deutz",
+  "datas": "c. 1075–1129",
+  "titulo_autor": "abade de Deutz",
+  "obra": "Comentário aos doze Profetas menores (Commentaria in duodecim prophetas minores)",
+  "passagem": "sobre Am 5,4-5",
+  "edicao": "PL 168",
+  "capitulo": 5,
+  "trecho": 1,
+  "versiculos": [
+   4,
+   5
+  ],
+  "lingua": "la",
+  "original": "Ibi quaerentes non utique vivetis, sed potius moriemini, quia videlicet non ibi sum ego Deus vivus et vivificans, sed ibi est aureus vitulus; non dico mortuus, nec enim aliquando fuit vivus, sive animatus; sed dico, ubi est vitulus vester, Deus vester, neque mortuus, neque vivus, sed tamen mortificans, quia qui quaerunt illum, moriuntur?",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.RupTui.CoInDuP",
+  "traducao_pt": "Buscando ali, certamente não vivereis, mas antes morrereis, isto é, porque ali não estou eu, o Deus vivo que dá a vida, mas ali está o bezerro de ouro; não digo morto, pois nunca foi vivo ou animado; digo, porém: onde está o vosso bezerro, o vosso deus, não morto nem vivo, e todavia mortífero, porque os que o buscam morrem.",
+  "temas": [
+   "buscai-me",
+   "o ídolo"
+  ],
+  "resumo": "O ídolo nunca viveu, mas mata quem o busca; só o Deus vivo faz viver.",
+  "relevancia": 3,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "ruperto-am5-20-pergunta-que-nao-se-pode-negar",
+  "autor": "Ruperto de Deutz",
+  "autor_id": "Ruperto de Deutz",
+  "datas": "c. 1075–1129",
+  "titulo_autor": "abade de Deutz",
+  "obra": "Comentário aos doze Profetas menores (Commentaria in duodecim prophetas minores)",
+  "passagem": "sobre Am 5,20",
+  "edicao": "PL 168",
+  "capitulo": 5,
+  "trecho": 2,
+  "versiculos": [
+   20
+  ],
+  "lingua": "la",
+  "original": "Acriter interrogat, districte percunctatur sciens quia negari non potest quod praedixerat, dies Domini ista tenebrae et non lux.",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.RupTui.CoInDuP",
+  "traducao_pt": "Ele interroga com vigor e pergunta com severidade, sabendo que não se pode negar o que dissera antes: esse dia do Senhor é trevas e não luz.",
+  "temas": [
+   "o dia do Senhor"
+  ],
+  "resumo": "A pergunta final não admite resposta: o dia é trevas.",
+  "relevancia": 1,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "ruperto-am5-18-ai-dos-que-presumem-como-justos",
+  "autor": "Ruperto de Deutz",
+  "autor_id": "Ruperto de Deutz",
+  "datas": "c. 1075–1129",
+  "titulo_autor": "abade de Deutz",
+  "obra": "Comentário aos doze Profetas menores (Commentaria in duodecim prophetas minores)",
+  "passagem": "sobre Am 5,18",
+  "edicao": "PL 168",
+  "capitulo": 5,
+  "trecho": 2,
+  "versiculos": [
+   18
+  ],
+  "lingua": "la",
+  "original": "Non adeo mirum videretur, si ita diceretur: Vae non timentibus diem Domini. Nam non timere, est omnino malorum sive impiorum hominum, desiderare autem potest esse bonorum, adeo ut Apostolus dicat: « Cupio dissolvi et cum Christo esse. » Denique talium quoque desiderium non sine quodam timore est. Quis enim gloriabitur castum se habere cor? Verum timor ille non servilis, sed filialis est, non poenam habet, quia magna illi in spe consolatio est. Cum ergo dicit: « Vae desiderantibus diem Domini, » quid nisi audaciam illorum percutit, qui in se confidunt tanquam justi?",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.RupTui.CoInDuP",
+  "traducao_pt": "Não pareceria tão admirável se se dissesse: «Ai dos que não temem o dia do Senhor». Pois não temer é próprio dos homens maus ou ímpios; desejar, porém, pode ser próprio dos bons, a ponto de o Apóstolo dizer: «Desejo partir e estar com Cristo». Enfim, mesmo o desejo de tais homens não é sem algum temor. Pois quem se gloriará de ter o coração puro? Mas aquele temor não é servil, e sim filial; não traz pena, porque há nele uma grande consolação pela esperança. Portanto, quando diz: «Ai dos que desejam o dia do Senhor», que faz senão ferir a audácia daqueles que confiam em si como justos?",
+  "temas": [
+   "o dia do Senhor",
+   "temor filial"
+  ],
+  "resumo": "O «ai» não condena o desejo dos santos, mas a audácia de quem confia em si.",
   "relevancia": 3,
   "direitos": "domínio público"
  }
