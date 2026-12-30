@@ -1,0 +1,178 @@
+{
+ "livro": "amos",
+ "cap": 2,
+ "estado": "em revisão",
+ "atualizado": "2026-12-30",
+ "trechos": [
+  {"id": "1", "titulo": "Contra Moab e Judá", "de": 1},
+  {"id": "2", "titulo": "Contra Israel", "de": 6}
+ ],
+ "texto": [
+  {"s": "Contra Moab e Judá"},
+  {"v": 1, "l": ["Assim diz o Senhor:", "Pelos três crimes de Moab,", "e pelos quatro, não revogarei a sentença:", "porque queimou os ossos do rei de Edom", "até reduzi-los a cal,"]},
+  {"v": 2, "l": ["mandarei fogo contra Moab,", "e ele devorará os palácios de Cariot;", "Moab morrerá no tumulto,", "entre gritos de guerra e o som da trombeta;"]},
+  {"v": 3, "l": ["exterminarei do meio dele o juiz", "e matarei com ele todos os seus chefes,", "diz o Senhor."]},
+  {"v": 4, "l": ["Assim diz o Senhor:", "Pelos três crimes de Judá,", "e pelos quatro, não revogarei a sentença:", "porque rejeitaram a lei do Senhor", "e não guardaram os seus estatutos;", "as suas mentiras os desviaram,", "aquelas que os seus pais tinham seguido;"], "np": 1},
+  {"v": 5, "l": ["mandarei fogo contra Judá,", "e ele devorará os palácios de Jerusalém."]},
+  {"s": "Contra Israel"},
+  {"v": 6, "l": ["Assim diz o Senhor:", "Pelos três crimes de Israel,", "e pelos quatro, não revogarei a sentença:", "porque vendem o justo por dinheiro", "e o pobre por um par de sandálias;"]},
+  {"v": 7, "l": ["esmagam no pó da terra", "a cabeça dos fracos", "e desviam o caminho dos humildes;", "o filho e o pai vão à mesma moça,", "para profanar o meu santo nome;"]},
+  {"v": 8, "l": ["deitam-se junto a qualquer altar", "sobre roupas tomadas em penhor", "e bebem, na casa do seu Deus,", "o vinho cobrado dos multados."]},
+  {"v": 9, "l": ["Contudo, fui eu que exterminei", "o amorreu diante deles,", "alto como os cedros", "e forte como os carvalhos;", "destruí o seu fruto por cima", "e as suas raízes por baixo."], "np": 1},
+  {"v": 10, "l": ["Fui eu que vos fiz subir", "da terra do Egito", "e vos conduzi pelo deserto", "durante quarenta anos,", "para que possuísseis a terra do amorreu;"]},
+  {"v": 11, "l": ["Suscitei profetas dentre os vossos filhos", "e nazireus dentre os vossos jovens.", "Não é assim, filhos de Israel?", "Oráculo do Senhor."]},
+  {"v": 12, "l": ["Mas vós destes vinho aos nazireus", "e ordenastes aos profetas:", "Não profetizeis!"]},
+  {"v": 13, "l": ["Eis que vou esmagar-vos", "no lugar onde estais,", "como esmaga a carroça", "carregada de feixes."], "np": 1},
+  {"v": 14, "l": ["O veloz não conseguirá fugir,", "o forte não firmará a sua força,", "e o valente não salvará a sua vida;"]},
+  {"v": 15, "l": ["o arqueiro não resistirá,", "o de pés ligeiros não escapará,", "o cavaleiro não salvará a sua vida,"]},
+  {"v": 16, "l": ["e o mais corajoso entre os valentes", "fugirá nu naquele dia,", "oráculo do Senhor."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "cal", "texto": "Queimar os ossos de um morto era negar-lhe a sepultura, a maior das ofensas.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 6, "texto": "Depois dos povos vizinhos, o profeta chega aos seus próprios ouvintes.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 8, "apos": "penhor", "texto": "A lei mandava devolver antes da noite o manto tomado em penhor, porque o pobre dormia coberto com ele (Ex 22,25-26).", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n04", "v": 11, "apos": "nazireus", "texto": "Homens consagrados a Deus por um voto, que não bebiam vinho (Nm 6,1-21).", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "ossos",
+     "titulo": "«Queimou os ossos do rei de Edom»: Deus defende até o estrangeiro",
+     "versiculos": [1],
+     "itens": [
+      {"id": "jeronimo-am2-1-deus-vinga-rei-de-edom-estrangeiro", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Amós (Commentaria in Amos)", "passagem": "sobre Am 2,1 (PL 25)", "texto": "Não só os filhos de Amon, mas também Moab nasceu da descendência de Lot, que era filho do irmão de Abraão. E, para mostrar que é Senhor de todos e que todas as almas pertencem ao seu domínio, porque é o criador delas, Deus vinga também a injúria feita ao rei dos idumeus, ou antes, o crime que os moabitas cometeram contra ele, queimando-lhe os ossos até as cinzas, sem pôr fim à sua crueldade e à sua raiva nem na morte.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInAm2", "original": "Non solum filii Ammon, sed et Moab de Lot semine procreatus est, qui fratris Abraham filius fuit. Et ut ostendat se Deus omnium Dominum, et cunctas animas ad suum, qui earum conditor est, imperium pertinere, regis quoque Idumaeorum injuriam vindicat, immo scelus quod in eum a Moabitis perpetratum est, ut ossa ejus usque ad cinerem concremarent, et saevitiam suam et rabiem nec in morte finirent."},
+      {"id": "hildeberto-serm69-am2-1-perseguir-o-inimigo-ja-morto", "autor": "Hildeberto de Lavardin", "sobre": "bispo de Le Mans e arcebispo de Tours (c. 1056–1133), poeta e pregador", "obra": "Sermões (Sermones)", "passagem": "sermão 69, na festa de Santa Madalena (PL 171)", "texto": "Profetizou contra Moab a vingança irrevogável do Senhor, porque não deixou de perseguir, depois de morto, o rei da Idumeia que perseguira em vida: revolveu o seu túmulo, queimou os ossos e espalhou as cinzas ao vento.", "link": "https://mlat.uzh.ch/browser/cps_2.HilCen.Sermon36", "original": "irrevocabilem Domini vindictam adversus Moab prophetavit, pro eo quod regem Idumaeae, quem persecutus fuerat vivum, non cessavit persequi mortuum, tumulum ejus evertit, ossa combussit, cineres ventilavit."}
+     ]
+    },
+    {
+     "id": "lei",
+     "titulo": "«Rejeitaram a lei do Senhor»: quem recebeu mais responde por mais",
+     "versiculos": [4],
+     "itens": [
+      {"id": "jeronimo-am2-4-juda-tinha-a-lei-escrita", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Amós (Commentaria in Amos)", "passagem": "sobre Am 2,4 (PL 25)", "texto": "Às outras cidades e povos acima ditos, a Damasco e Azoto, Ascalon, Gaza, Acaron e às demais povoações dos filisteus, a Tiro e aos idumeus, aos filhos de Amon e a Moab, não censura o terem rejeitado a lei de Deus e desprezado os seus mandamentos, pois não tinham a lei escrita, mas a natural.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInAm2", "original": "Caeteris supradictis urbibus, gentibusque Damasco et Azoto, Ascaloni, Gazae, Accaron, et reliquis oppidis Palaestinorum, Tyro quoque et Idumaeae, et filiis Ammon et Moab non exprobrat quod legem Dei abjecerint, et illius mandata contempserint; non enim habuerunt scriptam legem, sed naturalem."},
+      {"id": "teodoreto-am2-4-juda-desprezou-a-lei-e-seguiu-os-pais", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário aos Doze Profetas (Interpretatio in XII prophetas)", "passagem": "sobre Am 2,4-5 (PG 81)", "texto": "Entregarei Judá e Jerusalém ao fogo da guerra, diz ele, porque desprezaram por completo o que eu lhes tinha ordenado e continuaram a servir aos ídolos feitos por mãos (é a estes que chama vaidades), seguindo a má disposição dos pais. Enquanto ousavam fazer essas coisas, suportei por muitíssimo tempo, mas já não usarei a paciência de costume.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf", "original": "Καὶ τὸν Ἰούδαν, φησὶ, καὶ τὴν Ἱερουσαλὴμ, τῷ πολεμικῷ παραδώσω πυρὶ, ἐπειδὴ τῶν μὲν ὑπ' ἐμοῦ νενομοθετημένων παντελῶς κατεφρόνησαν, τοῖς δὲ χειροποιήτοις εἰδώλοις (ταῦτα γὰρ καλεῖ μάταια), λατρεύοντες διετέλεσαν, τῇ μοχθηρᾷ τῶν πατέρων ἀκολουθήσαντες γνώμῃ. Τούτων δὲ τολμωμένων ἐπὶ πλεῖστον μὲν ἠνεσχόμην, οὐκέτι δὲ χρήσομαι τῇ συνήθει μακροθυμίᾳ."}
+     ]
+    },
+    {
+     "id": "mentiras",
+     "titulo": "«As suas mentiras os desviaram»: o vício que se torna um deus",
+     "versiculos": [4],
+     "itens": [
+      {"id": "jeronimo-am2-4-cada-um-faz-deus-do-seu-vicio", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Amós (Commentaria in Amos)", "passagem": "sobre Am 2,4, aplicado à Igreja (PL 25)", "texto": "Cada um, adorando os seus vícios e pecados, passou a ter por deus aquilo que o venceu, como diz o apóstolo Pedro: «Cada um é escravo daquele que o vence». O avarento presta culto ao ouro, o guloso ao ventre, o impuro ao sexo e a Beelfegor; a mulher leviana, que, vivendo nos prazeres, está morta, adora os deleites de Vênus.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInAm2", "original": "unusquisque adorans vitia sua atque peccata, Deum coeperit habere a quo victus est, dicente Petro apostolo: A quo enim quis superatur, hujus et servus est. Avarus aurum, gulosus ventrem, libidinosus penem et Beelphegor colit: lasciva mulier, quae cum sit in deliciis vivens, mortua est, adorat venerias voluptates."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "justo",
+     "titulo": "«Vendem o justo por dinheiro»: o juiz que se deixa comprar",
+     "versiculos": [6],
+     "itens": [
+      {"id": "cirilo-am2-6-juiz-ocupa-o-lugar-de-deus", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário aos Doze Profetas (Commentarius in XII prophetas)", "passagem": "sobre Am 2,6 (PG 71)", "texto": "Aquele a quem foi confiado julgar senta-se, sem dúvida, no lugar de Deus, a quem só pertence julgar. «Um só é o legislador e juiz», segundo a palavra do santo. Portanto, quem falsifica a causa do justo e faz acepção de pessoas ultraja a dignidade divina e ofende a Deus, que diz: «Julgai com justiça e usai de misericórdia e compaixão, cada um para com o seu próximo».", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20xii%20prophetas%20minores.pdf", "original": "ὁ γάρ τοι τὸ κρίνειν πεπιστευμένος, καθιεῖταί που πάντως ἐν τάξει Θεοῦ, ᾧ δὴ τὸ κρίνειν καὶ μόνῳ οἰκεῖον. \"Εἷς γάρ ἐστιν ὁ νομοθέτης καὶ κριτὴς,\" κατὰ τὴν τοῦ ἁγίου φωνήν. οὐκοῦν ὁ τοῦ δικαίου παρασημαίνων τὸν λόγον καὶ εἰς πρόσωπον βλέπων, ὑβριεῖ που πάντως τὸ θεῖον ἀξίωμα, καὶ Θεῷ προσκρούει λέγοντι \"Κρῖμα δίκαιον \"κρίνατε, καὶ ἔλεος καὶ οἰκτιρμὸν ποιεῖτε ἕκαστος πρὸς τὸν \"πλησίον αὐτοῦ.\""},
+      {"id": "teodoreto-am2-6-juizes-vendidos-por-um-par-de-sandalias", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário aos Doze Profetas (Interpretatio in XII prophetas)", "passagem": "sobre Am 2,6-7 (PG 81)", "texto": "Também estes, diz ele, com os olhos no ganho, vendiam o justo e, escravos do lucro sórdido, não recusavam ganhar nem sequer um par de sandálias, que prestam aos homens o mais baixo serviço; entregavam os injustiçados, maltratavam os mais necessitados e não admitiam as razões dos mais desprezados.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf", "original": "Καὶ οὗτοι δὲ, φησὶ, πρὸς λῆμμα βλέποντες, ἀπημπώλουν τὸν δίκαιον, καὶ αἰσχροκερδείᾳ δουλεύοντες, οὐδὲ ὑποδήματα παρῃτοῦντο κερδαίνειν, ἃ τὴν ἐσχάτην χρῆσιν τοῖς ἀνθρώποις παρέχει, προϊέμενοι μὲν τοὺς ἀδικουμένους, αἰκιζόμενοι δὲ τοὺς πενεστέρους, τῶν δὲ ἀτιμοτέρων τὰς δικαιολογίας οὐ προσιέμενοι."},
+      {"id": "jeronimo-am2-6-vender-o-justo-por-um-par-de-sandalias", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Amós (Commentaria in Amos)", "passagem": "sobre Am 2,6 (PL 25)", "texto": "Venderam por dinheiro um homem, e um homem justo, o que é nele mais admirável, porque nem vencido pela pobreza fez alguma coisa injusta. E se tivessem vendido um pobre justo obrigados pela necessidade da fome, haveria alguma desculpa para o crime; mas venderam a preciosa alma de um homem por uma coisa vilíssima, por umas sandálias, com que pisam a poeira e o esterco.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInAm2", "original": "quod propter pecuniam hominem vendiderint, et hominem justum, qui in eo admirabilior est, quod nec paupertate superatus est, ut iniquum aliquid faceret: et si quidem pauperem justum famis necessitate compulsi pretio vendidissent; esset aliqua sceleris excusatio: nunc autem pro re vilissima, calciamentis, quibus pulverem calcant et fimum, pretiosam animam hominis vendiderunt."},
+      {"id": "ruperto-mt-am2-6-jose-vendido-pelos-irmaos", "autor": "Ruperto de Deutz", "sobre": "abade beneditino (c. 1075–1129), teólogo", "obra": "Comentário a Mateus, sobre a glória e a honra do Filho do homem (De gloria et honore Filii hominis)", "passagem": "livro X (PL 168)", "texto": "Primeiro venderam o justo por dinheiro, e o pobre por sandálias, quando os dez filhos de Jacó venderam aos ismaelitas o seu irmão José por vinte moedas de prata; e, como desse preço não coube a cada um mais do que duas moedas, mal puderam com isso calçar-se.", "link": "https://mlat.uzh.ch/browser/cps_2.RupTui.CoInMa8", "original": "Primo vendiderunt argento justum, et pro calceamentis pauperem, quando decem filii Jacob fratrem suum Joseph viginti argenteis Ismaelitis vendiderunt, quo ex pretio cum singulis non plures obvenissent quam duo argentei, vix inde potuerunt calceari."},
+      {"id": "lapide-am2-par-de-sandalias-venda-de-homem-livre", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário aos Profetas Menores (Commentaria in duodecim prophetas minores)", "passagem": "sobre Am 2,6 (Paris, Vivès, t. XIII)", "texto": "Remígio entende isto em sentido próprio e julga que os israelitas vendiam os pobres como escravos aos povos vizinhos, ou mesmo a outros israelitas, e por um preço vilíssimo, como o de um par de sandálias. Esse crime se chama no direito plágio, pelo qual um homem livre é raptado e vendido como escravo; por isso a lei divina o pune com a morte (Ex 21,16).", "link": "https://archive.org/details/commentariainscr13lapi", "original": "Remigius proprie id accipit, censetque Israelitas vendidisse pauperes in servos vicinis gentibus, vel ipsis etiam Israelitis, idque vilissimo pretio, puta pro pari calceamentorum. Hoc scelus in jure vocatur plagium, quo scilicet homo liber rapitur venditurque in mancipium; quod proinde lege divina morte punitur, Exod. XXI, 16."}
+     ]
+    },
+    {
+     "id": "fracos",
+     "titulo": "«A cabeça dos fracos»: Deus defende os pobres",
+     "versiculos": [6, 7],
+     "itens": [
+      {"id": "compendio-doutrina-social-323-am2-pobres", "autor": "Compêndio da Doutrina Social da Igreja", "sobre": "síntese da doutrina social da Igreja, do Pontifício Conselho «Justiça e Paz» (2004)", "obra": "Compêndio da Doutrina Social da Igreja (Compendio della dottrina sociale della Chiesa)", "passagem": "n. 323 (vatican.va (italiano))", "texto": "Por outro lado, os bens econômicos e a riqueza não são condenados por si mesmos, mas pelo mau uso que se faz deles. A tradição profética estigmatiza as fraudes, a usura, as explorações, as injustiças gritantes, especialmente contra os mais pobres (cf. Is 58,3-11; Jr 7,4-7; Os 4,1-2; Am 2,6-7; Mq 2,1-2).", "link": "https://www.vatican.va/roman_curia/pontifical_councils/justpeace/documents/rc_pc_justpeace_doc_20060526_compendio-dott-soc_it.html", "original": "Da un altro lato, i beni economici e la ricchezza non sono condannati per se stessi, ma per il loro cattivo uso. La tradizione profetica stigmatizza gli imbrogli, l'usura, gli sfruttamenti, le vistose ingiustizie, specie nei confronti dei più poveri (cfr. Is 58,3-11; Ger 7,4-7; Os 4,1-2; Am 2,6-7; Mi 2,1-2)."},
+      {"id": "joao-paulo-ii-evangelium-vitae-am2-cabeca-dos-pobres", "autor": "São João Paulo II", "sobre": "papa (1920–2005)", "obra": "Encíclica Evangelium vitae", "passagem": "n. 49 (vatican.va (latim))", "texto": "Os profetas acusam de crime todos os que desprezam a vida e violam os direitos das pessoas: «Esmagam no pó da terra a cabeça dos pobres» (Am 2,7).", "link": "https://www.vatican.va/content/john-paul-ii/la/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html", "original": "Prophetae de crimine arguunt quotquot vitam contemnunt atque personarum iura frangunt: “Contriverunt super pulverem terrae capita pauperum” (Am. 2, 7)."}
+     ]
+    },
+    {
+     "id": "nome",
+     "titulo": "«Para profanar o meu santo nome»: o escândalo recai sobre Deus",
+     "versiculos": [7],
+     "itens": [
+      {"id": "teodoreto-am2-7-nome-de-deus-blasfemado-pelos-vizinhos", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário aos Doze Profetas (Interpretatio in XII prophetas)", "passagem": "sobre Am 2,7 (PG 81)", "texto": "Os estrangeiros vizinhos, sabendo destas coisas, soltavam a língua contra o Deus do universo, como se ele tivesse ordenado tais coisas ou tolerasse um povo que cometia tais iniquidades.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf", "original": "Οἱ γὰρ ἀστυ γείτονες ἀλλόφυλοι ταῦτα μανθάνοντες, κατὰ τοῦ Θεοῦ τῶν ὅλων ἐκίνουν τὴν γλῶτταν, ἢ ὡς τοιαῦτα νομοθετήσαντος, ἢ ὡς τοιαῦτα παρανομοῦντος ἀνεχομένου λαοῦ."}
+     ]
+    },
+    {
+     "id": "vinho",
+     "titulo": "«O vinho cobrado dos multados»: a festa paga pelos pobres",
+     "versiculos": [8],
+     "itens": [
+      {"id": "lapide-am2-vinho-dos-condenados", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário aos Profetas Menores (Commentaria in duodecim prophetas minores)", "passagem": "sobre Am 2,8 (Paris, Vivès, t. XIII)", "texto": "«E o vinho dos condenados» (os que, por calúnia e violência, tinham condenado a serem despojados ou mortos) «bebiam na casa do seu Deus», como se dissesse: condenavam os pobres, enredados em calúnias e falsas testemunhas, e os privavam dos seus bens, com os quais faziam banquetes e se embriagavam nos templos dos seus ídolos.", "link": "https://archive.org/details/commentariainscr13lapi", "original": "Et vinum damnatorum (quos per calumniam et vim damnarant ad spolium, vel ad mortem [...]) bibebant in domo Dei sui, — q. d. Pauperes [...] calumniis et falsis testibus circumventos damnabant, bonisque mulctabant, ex quibus instituebant symposia, seque inebriabant in suis idoliis."},
+      {"id": "jeronimo-am2-8-banquete-nos-idolos-sobre-as-roupas", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Amós (Commentaria in Amos)", "passagem": "sobre Am 2,8, segundo os hebreus (PL 25)", "texto": "Deitavam-se sobre as roupas daqueles que não queriam ir aos ídolos, banqueteando-se no templo do ídolo com aquilo que tinham arrancado pela força.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInAm2", "original": "Super vestimentis eorum, qui ad idola ire nolebant, et quae vi extorserant epulantes in idolio, accubabant."}
+     ]
+    },
+    {
+     "id": "cedros",
+     "titulo": "«Alto como os cedros»: a soberba que Deus derruba",
+     "versiculos": [9],
+     "itens": [
+      {"id": "cirilo-am2-9-quem-venceu-o-cedro-foi-deus", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário aos Doze Profetas (Commentarius in XII prophetas)", "passagem": "sobre Am 2,9 (PG 71)", "texto": "Fui eu que vos preparei para vencer alguém tão desmedido e invencível, que parecia erguer-se à altura do cedro e igualar a força do carvalho mais robusto. Era eu, diz ele, e nenhum outro, quem o fazia murchar, o abatia até as raízes e quase lhe secava o fruto.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20xii%20prophetas%20minores.pdf", "original": "ἐγὼ νικῆσαι παρεσκεύασα τὸν οὕτως ὑπερφυῆ καὶ ἄθραυστον, ὡς δοκεῖν ἤδη πως ἦρθαι μὲν κέδρου πρὸς ὕψος, δρυὸς δὲ τῆς ἄγαν εὐσθενοῦς ἀπομιμεῖσθαι τὴν δύναμιν. ἦν γὰρ οὐχ ἕτερος πλὴν ὅτι μόνος ἐγὼ, φησὶν, ὁ καταμαραίνων αὐτὸν, καὶ καταπλήττων εἰς ῥίζας, μόνον δὲ οὐχὶ καὶ ἀφαυαίνων αὐτοῦ τὸν καρπόν."},
+      {"id": "teodoreto-am2-9-gigantes-vencidos-nao-pela-forca-do-povo", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário aos Doze Profetas (Interpretatio in XII prophetas)", "passagem": "sobre Am 2,9 (PG 81)", "texto": "Diz, pois, o Deus do universo: não foi usando a vossa própria força que vencestes homens tão grandes e fortes. Como o teríeis feito, vós que, apavorados só com a fama deles, tentastes voltar para o Egito? Mas eu o arranquei pela raiz.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf", "original": "Λέγει τοίνυν ὁ τῶν ὅλων Θεὸς, ὅτι Τῶν οὕτω μεγάλων καὶ ἰσχυρῶν ἀνθρώπων οὐ τῇ σφετέρᾳ ἰσχύϊ χρησάμενοι περιγεγένησθε. Πῶς γὰρ οἵ γε καὶ ἐξ αὐτῆς ἐκδειματωθέντες τῆς φήμης εἰς τὴν Αἴγυπτον ἐπανελθεῖν ἐπειράθητε; ἀλλ' ἐγὼ ἐκεῖνον ἀνέσπασα πρόῤῥιζον."}
+     ]
+    },
+    {
+     "id": "honra",
+     "titulo": "«Suscitei profetas dentre os vossos filhos»: a honra que obriga",
+     "versiculos": [11],
+     "itens": [
+      {"id": "crisostomo-sacerdocio-am2-11-pecado-apos-honras-maior", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Sobre o sacerdócio (De sacerdotio)", "passagem": "livro VI (PG 48)", "texto": "Por isso também, acusando os israelitas com mais veemência, mostra que mereciam maior castigo por terem pecado depois das honras que dele receberam, dizendo ora: «Só a vós conheci dentre todas as tribos da terra; por isso vos castigarei pelas vossas impiedades», ora: «Tomei dentre os vossos filhos profetas e dentre os vossos jovens consagrados».", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/De%20sacerdotio.pdf", "original": "Διά τοι τοῦτο καὶ τῶν Ἰσραηλιτῶν κατηγορῶν σφοδρότερον, τούτῳ δείκνυσιν αὐτοὺς μείζονος ὄντας κολάσεως ἀξίους τῷ μετὰ τὰς παρ' αὐτοῦ γενομένας εἰς αὐτοὺς τιμὰς ἁμαρτεῖν, ποτὲ μὲν λέγων· «Πλὴν ὑμᾶς ἔγνων ἐκ πασῶν τῶν φυλῶν τῆς γῆς, διὰ τοῦτο ἐκδικήσω ἐφ' ὑμᾶς τὰς ἀσεβείας ὑμῶν.» Ποτὲ δέ· «Ἔλαβον ἐκ τῶν υἱῶν ὑμῶν εἰς προφήτας καὶ ἐκ τῶν νεανίσκων ὑμῶν εἰς ἁγιασμόν.»"},
+      {"id": "crisostomo-tito-am2-11-honra-recebida-aumenta-contas", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Homilias sobre a Carta a Tito (In epistulam ad Titum)", "passagem": "homilia 2 (PG 62)", "texto": "Não vês como, com os outros benefícios, Deus também lhes lança em rosto este, pelo profeta: «Tomei dentre os vossos filhos profetas e dentre os vossos jovens consagrados»? Também isto, pois, ganharás: não seres réu de um castigo maior. Quem não é honrado na vida presente, mas é desprezado, não goza de nenhuma consideração e é até insultado e cuspido, ainda que não ganhe mais nada, colhe ao menos isto: não ter de responder pela honra recebida dos seus companheiros de serviço.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/In%20epistulam%20ad%20Titum.pdf", "original": "Ἢ οὐχ ὁρᾷς, ὡς μετὰ τῶν ἄλλων εὐεργεσιῶν καὶ τοῦτο ἐγκαλεῖ ὁ Θεὸς διὰ τοῦ προφήτου· Ἔλαβον ἐκ τῶν υἱῶν ὑμῶν εἰς προφήτας, καὶ ἐκ τῶν νεανίσκων ὑμῶν εἰς ἁγιασμόν; Κἂν τοῦτο τοίνυν κερδανεῖς, ὅτι οὐκ ἔσῃ ὑπεύθυνος μείζονι τιμωρίᾳ. Ὁ μὲν γὰρ μὴ τιμώμενος ἐν τῷ παρόντι βίῳ, καὶ καταφρονούμενος καὶ οὐδὲ λόγου τινὸς ἀπολαύων, ἀλλὰ καὶ ὑβριζόμενος καὶ διαπτυόμενος, εἰ καὶ μηδὲν ἕτερον, τοῦτο γοῦν καρποῦται τὸ μὴ καὶ τούτου ὑπεύθυνος εἶναι, τοῦ τιμηθῆναι παρὰ τῶν ὁμοδούλων."}
+     ]
+    },
+    {
+     "id": "nazireus",
+     "titulo": "«Destes vinho aos nazireus»: desviar quem se deu a Deus",
+     "versiculos": [12],
+     "itens": [
+      {"id": "teodoreto-am2-12-nazireus-embriagados-e-profetas-calados", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário aos Doze Profetas (Interpretatio in XII prophetas)", "passagem": "sobre Am 2,12 (PG 81)", "texto": "Não só transgredis sem temor as minhas leis, mas ainda dáveis vinho a beber aos que me estavam consagrados (refere-se aos nazireus), ensinando que o serviço a mim é inútil; e impedíeis os profetas que eu enviava de anunciar o que eu mandava, certamente por não suportar a minha própria voz.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf", "original": "οὐ γὰρ μόνον ὑμεῖς ἀδεῶς τοὺς ἐμοὺς παραβαίνετε νόμους, ἀλλὰ καὶ τοὺς ἡγιασμένους μοι ἐποτίζετε οἶνον (λέγει δὲ τοὺς Ναζιραίους), ἀνόνητον εἶναι διδάσκοντες τὴν εἰς ἐμὲ θεραπείαν· καὶ τοὺς ὑπ' ἐμοῦ δὲ πεμπομένους προφήτας προλέγειν ἃ προσέταττον ἐκωλύετε, καὶ αὐτήν μου τὴν φωνὴν, ὡς εἰκὸς, δυσχεραίνοντες."},
+      {"id": "cirilo-am2-12-mas-companhias-afastam-da-santidade", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário aos Doze Profetas (Commentarius in XII prophetas)", "passagem": "sobre Am 2,12 (PG 71)", "texto": "É preciso, portanto, santificar-se e permanecer junto de Deus com o pensamento firme, sem acolher as opiniões dos maus. Pois «as más companhias corrompem os bons costumes», e as palavras dos amigos do prazer afastam da santidade e de toda virtude.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20xii%20prophetas%20minores.pdf", "original": "χρὴ τοιγαροῦν ἁγιάζεσθαι, καὶ λογισμῷ πεπηγότι προσεδρεύειν Θεῷ τὰς τῶν πονηρῶν οὐ προσιεμένους γνώμας. \"Φθείρουσι γὰρ ἤθη χρηστὰ \"ὁμιλίαι κακαὶ,\" καὶ ἀποφέρουσιν ἁγιασμοῦ τε καὶ ἁπάσης ἐπιεικείας τῶν φιληδόνων οἱ λόγοι."},
+      {"id": "lapide-am2-nazireus-vocacao-dos-filhos", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário aos Profetas Menores (Commentaria in duodecim prophetas minores)", "passagem": "sobre Am 2,11 (Paris, Vivès, t. XIII)", "texto": "Nota aqui que o nazireato, isto é, o estado religioso, a vocação a ele e a vida nele são obra de Deus, que não se pode abraçar sem Deus como autor, nem conservar sem ele como auxílio. Além disso, é um grande dom de Deus, com o qual ele honra e abençoa as famílias, quando recebe os filhos delas na sua própria família; por isso, com razão, os pais não devem impedir nem destruir nos filhos esse dom de Deus.", "link": "https://archive.org/details/commentariainscr13lapi", "original": "Nota hic nazareatum, id est statum Religionis, et vocationem ad eam, vitamque in ea, esse opus Dei, quod nec nisi Deo auctore suscipi, nec nisi eo adjutore retineri potest. Insuper eamdem esse magnum Dei donum quo Deus honorat familias eisque benedicit, dum filios earum [...] in suam familiam adsciscit, [...] ut merito parentes hoc Dei donum in filiis impedire et evertere non debeant."}
+     ]
+    },
+    {
+     "id": "calar",
+     "titulo": "«Não profetizeis!»: calar quem ensina",
+     "versiculos": [12],
+     "itens": [
+      {"id": "jeronimo-am2-12-nao-profetizeis-inveja-cala-quem-ensina", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Amós (Commentaria in Amos)", "passagem": "sobre Am 2,12 (PL 25)", "texto": "Dão ordens aos profetas, dizendo: «Não profetizeis», aqueles que, vencidos pela inveja, proíbem os homens instruídos de expor a palavra da doutrina. E, enquanto o Senhor diz: «Vai e dize a este povo», eles, ao contrário, mandam que não se fale em nome do Senhor, sobretudo se quem ensina não cuida de lucro torpe, de glória e de ostentação, mas do proveito dos que leem e ouvem.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInAm2", "original": "illos prophetis mandare, dicentes: Ne prophetetis, qui, livore superati, prohibent eruditos viros doctrinae proferre sermonem. Et dicente Domino: Vade et dic populo huic, illi econtrario jubent, ne loquaris in nomine Domini, maxime si ille qui doceat, non turpi lucro et gloriae atque jactantiae, sed utilitati legentium audientiumque provideat."}
+     ]
+    },
+    {
+     "id": "carroca",
+     "titulo": "A carroça carregada: o peso dos nossos pecados",
+     "versiculos": [13],
+     "itens": [
+      {"id": "gregorio-moralia-am2-13-deus-range-sob-o-feno", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Morais sobre Jó (Moralia in Iob)", "passagem": "livro XXXII, cap. 5, sobre Jó 40 (PL 76)", "texto": "Às vezes também, por causa da nossa fraqueza, Deus, com alta condescendência, compara-se a coisas sem sentidos, como diz pelo profeta: «Eis que rangerei sobre vós como range uma carroça carregada de feno». Como a vida dos homens carnais é feno, segundo está escrito: «Toda carne é feno», o Senhor, ao suportar a vida deles, atesta que carrega feno à maneira de uma carroça. Para ele, ranger sob o peso do feno é tolerar, queixando-se, os fardos e as iniquidades dos pecadores.", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.Morali2", "original": "Aliquando etiam insensatis rebus, propter infirmitatem nostram alta condescensione se comparat, sicut per prophetam dicit: Ecce ego stridebo super vos, sicut stridet plaustrum onustum feno . Quia enim fenum est vita carnalium, sicut scriptum est: Omnis caro fenum , in eo quod Dominus vitam carnalium patitur, more plaustri fenum se portare testatur. Cui sub feni onere stridere est pondera et iniquitates peccantium cum querela tolerare."},
+      {"id": "cirilo-am2-13-carroca-deus-ja-nao-suporta-o-peso", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário aos Doze Profetas (Commentarius in XII prophetas)", "passagem": "sobre Am 2,13 (PG 71)", "texto": "As rodas giram junto com os eixos, enquanto a madeira range com um som pesado e áspero, como que gritando contra as cargas postas sobre ela. […] E gritarei contra os ímpios, já não podendo suportar o peso insuportável dos seus delitos.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20xii%20prophetas%20minores.pdf", "original": "κυλίονται δὲ ὁμοῦ τοῖς ἄξοσιν οἱ τροχοὶ, βαρύ τι καὶ δυσηχὲς ἀποτριζόντων τῶν ξύλων, καὶ μονονουχὶ κατακεκραγότων τῶν ἐπικειμένων αὐτοῖς φορτίων. [...] κατακεκράξομαι δὲ ὥσπερ τῶν ἠσεβηκότων, οὐκ ἔτι φέρειν δυνάμενος τῶν πλημμελημάτων τὸ δυσαχθές."},
+      {"id": "beda-tropos-am2-13-deus-fala-como-carroca", "autor": "São Beda, o Venerável", "sobre": "monge (c. 673–735), Doutor da Igreja", "obra": "Sobre as figuras e os tropos da Sagrada Escritura (De schematibus et tropis)", "passagem": "livro II, 1, sobre a metáfora (PL 90)", "texto": "Há metáforas em que se fala de Deus a partir de coisas sem sentidos, como em Amós: «Eis que rangerei debaixo de vós como range uma carroça carregada de feno». Este tropo é também muito usado na linguagem comum, quando dizemos que as searas ondeiam, que as vinhas lançam pérolas, ou falamos da juventude em flor e das cãs cor de leite.", "link": "https://mlat.uzh.ch/browser/cps_2.Beda.DeScEtT2", "original": "A rebus insensibilibus, ut, Amos II: Ecce ego stridebo super vos, sicut stridet plaustrum onustum feno. Qui videlicet tropus et in communi locutione usitatissimus est, cum dicimus fluctuare segetes, gemmare vites, floridam juventutem, et lacteam canitiem."}
+     ]
+    },
+    {
+     "id": "forca",
+     "titulo": "«O forte não firmará a sua força»: não confiar em si",
+     "versiculos": [14, 15, 16],
+     "itens": [
+      {"id": "teodoreto-am2-16-so-o-despojado-escapa", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário aos Doze Profetas (Interpretatio in XII prophetas)", "passagem": "sobre Am 2,14-16 (PG 81)", "texto": "Para vos ensinar, trago sobre vós esta ruína: entregarei à matança os que confiam nas vantagens da natureza ou na sua arte; mas os que estão privados de tudo isso, sem riqueza, nem força, nem arte, despidos de tudo, farei que escapem sãos e salvos.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf", "original": "Διδάσκων γὰρ ὑμᾶς ἐγὼ τοῦτον ὑμῖν ἐπάγω τὸν ὄλεθρον, τοὺς μὲν πλεονεξίᾳ φύσεως, ἢ τέχνῃ θαῤῥοῦντας, παραδώσω σφαγῇ, τοὺς δὲ τούτων ἁπάντων ἐστερημένους, καὶ μήτε πλοῦτον, μήτε ῥώμην, μήτε τέχνην ἔχοντας, ἀλλὰ πάντων γεγυμνωμένους, σώους καὶ ἀρτίους παρασκευάσω διαφυγεῖν."}
+     ]
+    }
+   ]
+  }
+ },
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "am-2-13-esmagar-ou-ranger",
+    "ref": "Am 2,13",
+    "titulo": "Am 2,13: «vou esmagar-vos» ou «rangerei debaixo de vós»?",
+    "contexto": "O verbo hebraico só aparece aqui, e o seu sentido é incerto. A Nova Vulgata entende «esmagar». A Vulgata antiga diz «rangerei debaixo de vós, como range a carroça carregada de feno», e nela alguns Padres viram Deus que suporta com paciência o peso dos nossos pecados.",
+    "opcoes": [
+     {"id": "a", "texto": "«Eis que vou esmagar-vos no lugar onde estais, como esmaga a carroça carregada de feixes»", "nota": "Como a Nova Vulgata; combina com os versículos seguintes, em que ninguém consegue fugir.", "recomendada": true},
+     {"id": "b", "texto": "«Eis que vou ranger debaixo de vós, como range a carroça carregada de feixes»", "nota": "Como a Vulgata antiga; é a forma que os Padres latinos comentam."}
+    ]
+   }
+  ]
+ }
+}
