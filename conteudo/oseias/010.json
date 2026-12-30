@@ -1,0 +1,142 @@
+{
+ "livro": "oseias",
+ "cap": 10,
+ "estado": "em revisão",
+ "atualizado": "2026-12-30",
+ "trechos": [
+  {"id": "1", "titulo": "Israel, videira frondosa", "de": 1},
+  {"id": "2", "titulo": "É tempo de buscar o Senhor", "de": 9}
+ ],
+ "texto": [
+  {"s": "Israel, videira frondosa"},
+  {"v": 1, "l": ["Israel era uma videira frondosa,", "que dava o seu fruto;", "quanto mais fruto tinha,", "mais altares levantava;", "quanto melhor a sua terra,", "mais belas fazia as suas estelas."]},
+  {"v": 2, "l": ["O seu coração está dividido;", "agora pagarão a sua culpa:", "ele mesmo quebrará os seus altares", "e destruirá as suas estelas."]},
+  {"v": 3, "l": ["Pois agora dirão:", "Não temos rei,", "porque não tememos o Senhor;", "e o rei, que poderia fazer por nós?"], "np": 1},
+  {"v": 4, "l": ["Dizem palavras, juram em falso,", "fazem alianças;", "e o julgamento brota como erva venenosa", "nos sulcos do campo."]},
+  {"v": 5, "l": ["Os habitantes de Samaria tremem", "pelo bezerro de Bet-Áven;", "o seu povo se lamenta por ele,", "e também os sacerdotes que exultavam por ele,", "pela sua glória, levada para longe dele."], "np": 1},
+  {"v": 6, "l": ["Também ele será levado para a Assíria,", "como presente para o rei Jareb;", "Efraim ficará coberto de vergonha,", "e Israel se envergonhará do seu projeto."]},
+  {"v": 7, "l": ["Samaria perece;", "o seu rei é como um graveto sobre a água."]},
+  {"v": 8, "l": ["Serão destruídos os lugares altos de Áven,", "o pecado de Israel;", "espinhos e cardos crescerão", "sobre os seus altares,", "e dirão aos montes: Cobri-nos!", "e às colinas: Caí sobre nós!"]},
+  {"s": "É tempo de buscar o Senhor"},
+  {"v": 9, "l": ["Desde os dias de Gabaá pecaste, Israel;", "ali permaneceram.", "Não os alcançará em Gabaá", "a guerra contra os filhos da iniquidade?"]},
+  {"v": 10, "l": ["Quando eu quiser, eu os castigarei;", "povos se reunirão contra eles,", "quando forem presos", "pelas suas duas iniquidades."]},
+  {"v": 11, "l": ["Efraim é uma novilha ensinada,", "que gosta de debulhar o trigo;", "mas eu pus o jugo sobre o seu belo pescoço:", "atrelarei Efraim ao arado,", "Judá lavrará,", "Jacó gradeará a terra."], "np": 1},
+  {"v": 12, "l": ["Semeai para vós na justiça,", "colhei na misericórdia,", "lavrai para vós um campo novo:", "é tempo de buscar o Senhor,", "até que ele venha", "e faça chover sobre vós a justiça."]},
+  {"v": 13, "l": ["Lavrastes a impiedade,", "colhestes a iniquidade,", "comestes o fruto da mentira,", "porque confiaste no teu caminho", "e na multidão dos teus guerreiros."], "np": 1},
+  {"v": 14, "l": ["Um tumulto se levantará no teu povo,", "e serão devastadas", "todas as tuas fortalezas,", "como Salmã devastou Bet-Arbel", "no dia da batalha,", "quando a mãe foi esmagada com os filhos."]},
+  {"v": 15, "l": ["Assim vos fará Betel,", "por causa da vossa enorme maldade.", "Ao amanhecer perecerá o rei de Israel."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 8, "apos": "Caí sobre nós", "texto": "Jesus repete estas palavras às mulheres de Jerusalém, a caminho do Calvário (Lucas 23,30).", "origem": "projeto antigo, revista: a cena em que Jesus cita o versículo"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "videira",
+     "titulo": "«Videira frondosa»: muitas folhas e nenhum fruto para Deus",
+     "versiculos": [1],
+     "itens": [
+      {"id": "jeronimo-os10-1-videira-so-folhas", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Oseias (Commentaria in Osee)", "passagem": "livro III, sobre Os 10,1 (Patrologia Latina)", "texto": "As videiras que o vinhateiro não podou perdem-se em sarmentos e folhagem, e a seiva que deviam converter em vinho elas a desperdiçam na vã ambição de ramos e folhas: uma videira assim dá prejuízo ao lavrador. Assim foi Israel, que crescia em multidão de povo e não dava a Deus, o lavrador, os frutos devidos.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInOs2", "original": "Vites quae putatae a vinitore non fuerint, in flagella frondesque luxuriant, et humorem quem debuerant in vina mutare, vana frondium et foliorum ambitione disperdunt: istiusmodi vitis damnosa est agricolis. Talis fuit Israel, crescens in multitudine populorum, et non reddens fructus agricolae Deo debitos."}
+     ]
+    },
+    {
+     "id": "dividido",
+     "titulo": "«O seu coração está dividido»: um só fim para o coração",
+     "versiculos": [2],
+     "itens": [
+      {"id": "teodoreto-os10-2-coracao-ora-um-ora-outro", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário aos Doze Profetas (Interpretatio in XII prophetas)", "passagem": "sobre Os 10,2 (Patrologia Graeca)", "texto": "Nem mesmo aos ídolos guardaram afeição firme, mas passavam o tempo adorando ora este ídolo, ora aquele.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf", "original": "Οὔτε γὰρ περὶ ἐκεῖνα τὴν εὔνοιαν διεφύλαξαν, ἀλλὰ νῦν μὲν τοῦτο, νῦν δὲ ἐκεῖνο σέβοντες τὸ εἴδωλον διετέλεσαν."},
+      {"id": "cirilo-os10-2-coracao-repartido", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário aos Doze Profetas (Commentarius in XII prophetas)", "passagem": "sobre Os 10,1-2 (Patrologia Graeca)", "texto": "E quanto mais se enriquecia com os bens vindos do alto, tanto mais pronto estava para a profanação, adorando os demônios, erguendo altares e, por assim dizer, repartindo o próprio coração no erro de muitos deuses.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20xii%20prophetas%20minores.pdf", "original": "καὶ ὅσον ἐπλούτει τοῖς ἄνωθεν ἀγαθοῖς, τοσοῦτον ἦν πρό- θυμος εἰς βεβήλωσιν, διὰ τοῦ προσκυνεῖν τοῖς δαίμοσι καὶ βωμοὺς ἐγείρειν καὶ εἰς πολύθεον πλάνην τὴν ἰδίαν ὥσπερ καταμερίζειν καρδίαν."},
+      {"id": "tomas-sentencas-ii-38-os10-2-coracao-dividido", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário às Sentenças (Scriptum super Sententiis)", "passagem": "livro II, dist. 38, q. 1, a. 1, sed contra 1 (Corpus Thomisticum (texto latino))", "texto": "Toda vontade que tende a coisas diversas está dividida em várias. Mas o coração reto não está dividido, e sim unido; por isso diz Oseias: «O seu coração está dividido; agora perecerão.» Logo, o coração reto tem um só fim último.", "link": "https://www.corpusthomisticum.org/snp2035.html", "original": "Sed contra, omnis voluntas quae in diversa tendit, divisa est in plura. Sed rectum cor divisum non est, sed unitum; unde Oseae 10, 2: divisum est cor eorum: nunc interibunt. Ergo recti cordis est unus finis ultimus."}
+     ]
+    },
+    {
+     "id": "rei",
+     "titulo": "«Não temos rei»: a confiança posta nos homens",
+     "versiculos": [3, 4, 6],
+     "itens": [
+      {"id": "teodoreto-os10-3-confiar-no-homem", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário aos Doze Profetas (Interpretatio in XII prophetas)", "passagem": "sobre Os 10,3-4 (Patrologia Graeca)", "texto": "E, devendo confiar em Deus, que nos julga dignos de toda espécie de cuidado, confiamos num homem que nada de verdadeiro diz, mas sempre inventa pretextos e faz alianças ora com uns, ora com outros.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf", "original": "καὶ δέον ἡμᾶς τῷ Θεῷ θαῤῥεῖν, τῷ παντοδαπῆς ἡμᾶς ἀξιοῦντι προνοίας, ἀνθρώπῳ τεθαῤῥήκαμεν οὐδὲν ἀληθὲς φθεγγομένῳ, προφάσεις δὲ ἀεὶ πλαττομένῳ, καὶ νῦν μὲν πρὸς τούτους, νῦν δὲ πρὸς ἐκείνους ποιουμένῳ συν θήκας."},
+      {"id": "teodoreto-os10-6-vergonha-do-conselho", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário aos Doze Profetas (Interpretatio in XII prophetas)", "passagem": "sobre Os 10,6 (Patrologia Graeca)", "texto": "Os planos dele estão cheios de insensatez; devendo recorrer a Deus, pede a aliança dos ídolos e dos homens.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf", "original": "Ἀνοίας γὰρ αὐτοῦ μεστὰ τὰ βουλεύματα· καὶ δέον τῷ Θεῷ προσ ελθεῖν, τὴν παρὰ τῶν εἰδώλων καὶ ἀνθρώπων συμ μαχίαν αἰτεῖ."}
+     ]
+    },
+    {
+     "id": "montes",
+     "titulo": "«Cobri-nos!»: não haverá onde se esconder",
+     "versiculos": [8],
+     "itens": [
+      {"id": "bernardo-sermao-os10-8-montes-cobri-nos", "autor": "São Bernardo de Claraval", "sobre": "abade cisterciense (1090–1153), Doutor da Igreja", "obra": "Sermões sobre temas diversos (Sermones de diversis)", "passagem": "sermão 5, sobre Os 10,8 (Patrologia Latina)", "texto": "Já não haverá onde te escondas, infeliz. Em vão dirás aos montes: «Caí sobre nós!», e às colinas: «Cobri-nos!», porque terás de comparecer nua e descoberta diante do tribunal de Cristo, para ouvir a voz do juízo, tu que desprezaste a voz do conselho.", "link": "https://mlat.uzh.ch/browser/cps_2.BerCla.SeDeDi2", "original": "Non erit jam quo lateas, misera. Frustra dices montibus: Cadite super nos: et collibus: Operite nos (Osee, X, 8); quoniam nudam et apertam oportebit te stare ante tribunal Christi, ut audias vocem judicii, quae vocem consilii contempsisti."},
+      {"id": "guerrico-os10-8-face-de-deus-irado", "autor": "Bem-aventurado Guerrico de Igny", "sobre": "monge cisterciense (c. 1080–1157), discípulo de São Bernardo, abade de Igny", "obra": "Sermões (Sermones)", "passagem": "sobre o temor do juízo (Patrologia Latina)", "texto": "Então dirão aos montes: «Caí sobre nós!», e às colinas: «Cobri-nos!», julgando mais leve ser engolidos pelo abismo do inferno do que suportar a face de Deus irado.", "link": "https://mlat.uzh.ch/browser/cps_2.GueIgn.DeImCoE", "original": "Tunc dicent montibus, Cadite super nos; et collibus, Operite nos: levius aestimantes absorberi a voragine inferi, quam sustinere faciem Dei irati."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "duas",
+     "titulo": "«As suas duas iniquidades»: deixar a Deus e preferir o nada",
+     "versiculos": [10],
+     "itens": [
+      {"id": "teodoreto-os10-10-duas-iniquidades", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário aos Doze Profetas (Interpretatio in XII prophetas)", "passagem": "sobre Os 10,10 (Patrologia Graeca)", "texto": "Chama de duas iniquidades: uma, ter abandonado a Deus; a outra, ter preferido o que não existe àquele que existe.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf", "original": "Δύο δὲ ἀδι κίας ταύτας καλεῖ, μίαν μὲν τὸ καταλιπεῖν τὸν Θεὸν, ἑτέραν δὲ τὸ τὰ μὴ ὄντα προτιμῆσαι τοῦ ὄντος."}
+     ]
+    },
+    {
+     "id": "novilha",
+     "titulo": "A novilha que gosta de debulhar: a alma presa à lida do mundo",
+     "versiculos": [11],
+     "itens": [
+      {"id": "gregorio-ezequiel-os10-11-novilha-volta-sozinha", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Homilias sobre Ezequiel (Homiliae in Hiezechihelem)", "passagem": "livro I, homilia 10, sobre Os 10,11 (Patrologia Latina)", "texto": "E, embora sintam o corpo desfalecer no meio dos trabalhos, vencidos pelo amor das coisas da terra, cansam-se com prazer. A eles se diz pelo profeta: «Efraim é uma novilha ensinada, que gosta de debulhar o trigo.» Pois a novilha acostumada a debulhar na eira, mesmo quando é solta do trabalho, volta a ele por si mesma. Assim, para alguns espíritos desordenados, nada é mais penoso do que receber a ordem de não se afadigar nos negócios deste mundo.", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.HoInEz", "original": "Et quamvis se corpore deficere inter labores sentiant, amore tamen terrenarum rerum devicti, delectabiliter fatigantur. Quibus per prophetam dicitur: Ephraim vitula docta diligere trituram. Vitula etenim in tritura areae assueta, etiam si relaxatur a labore, sponte redit. Sic quibusdam pravis mentibus nihil est laboriosius quam si eis praecipitur ut in hujus mundi actibus non laborent."},
+      {"id": "bernardo-sermao-os10-11-novilha-sem-descanso", "autor": "São Bernardo de Claraval", "sobre": "abade cisterciense (1090–1153), Doutor da Igreja", "obra": "Sermões sobre temas diversos (Sermones de diversis)", "passagem": "sermão 2, sobre Os 10,11 (Patrologia Latina)", "texto": "Não são para nós, de certo modo, sofridas as próprias ações, e não há dor e fadiga também nos pensamentos? Ai da novilha Efraim, ensinada a gostar de debulhar, acostumada ao jugo, que não conhece o descanso! Quando virei e aparecerei diante da face de Deus?", "link": "https://mlat.uzh.ch/browser/cps_2.BerCla.SeDeDi2", "original": "Nonne enim nobis quodam modo passivae sunt actiones, et in cogitationibus etiam dolor et labor? Heu vitula Ephraim docta diligere trituram, assueta jugo, ignara quietis! quando veniam et apparebo ante faciem Dei?"},
+      {"id": "ruperto-trindade-os10-11-pastor-de-porcos", "autor": "Ruperto de Deutz", "sobre": "abade beneditino (c. 1075–1129), teólogo", "obra": "Sobre a Trindade e as suas obras (De Trinitate et operibus eius)", "passagem": "sobre o filho pródigo e Os 10,11-12 (Patrologia Latina)", "texto": "Pois o que é Efraim, novilha ensinada que gosta de debulhar o trigo, senão a alma desregrada, acostumada a suportar os trabalhos deste mundo e uma servidão miserável para satisfazer a sua luxúria? Assim, de fato, tinha sido aquele filho, que aprendeu a apascentar porcos e a suportar uma servidão indigna, até cair em si e dizer: «Quantos empregados na casa de meu pai têm pão com fartura.»", "link": "https://mlat.uzh.ch/browser/cps_2.RupTui.DeTrEtO", "original": "Quid enim Ephraim vitula docta diligere trituram, nisi anima lasciva assueta ferre labores mundi hujus, et servitutem miseram propter; explendam luxuriam suam? Talis nimirum fuerat iste filius, qui doctus fuit pascere porcos, et ferre servitutem indignam, donec reverteretur in se, et diceret: Quanli mercenarii in domo patris mei abundant panibus"},
+      {"id": "ricardo-sao-vitor-os10-11-habito-mau", "autor": "Ricardo de São Vítor", "sobre": "cônego regular de São Vítor (Paris) (m. 1173)", "obra": "Sobre a diferença entre o sacrifício de Abraão e o da Virgem Maria", "passagem": "sobre Os 10,11 (Patrologia Latina)", "texto": "Mas aos poucos o mau costume ganha força e a leva a tal ponto que ela deixa de resistir aos que a exploram e, como novilha ensinada que gosta de debulhar, serve sem murmurar nem contradizer. Mas, quando chega o tempo da benevolência, o tempo de o Senhor se compadecer, e, depois de muitos males, visitada pela misericórdia do Senhor como que pelo ofício de Moisés, é tocada de arrependimento, então começa a resistir e a querer já sacudir o jugo do cativeiro, mas ainda não consegue prevalecer.", "link": "https://mlat.uzh.ch/browser/cps_2.RiSVi.DeDiSaA", "original": "sed paulatim invalescere prava consuetudine ad hoc usque perducitur, ut exactoribus suis desinat recalcitrare, et velut vitula docta diligere trituram serviat sine murmure et contradictione. Sed cum tempus beneplaciti, tempusque miserendi coram Domino advenerit, et post multa mala, Domino miserante et quasi Moysi officio visitante, ad poenitentiam compuncta fuerit, incipit jam recalcitrare, et captivitatis jugum jam excutere velle, sed nondum tamen potest praevalere."}
+     ]
+    },
+    {
+     "id": "semeai",
+     "titulo": "«Semeai para vós na justiça»: as obras de misericórdia",
+     "versiculos": [12],
+     "itens": [
+      {"id": "ambrosio-nabot-os10-12-semear-na-viuva", "autor": "Santo Ambrósio", "sobre": "bispo de Milão (c. 340–397), Doutor da Igreja", "obra": "Sobre Nabot (De Nabuthe Iezraelita)", "passagem": "cap. 7, sobre Os 10,12 (Patrologia Latina)", "texto": "Enfim, está escrito: «Semeai para vós na justiça.» Sê um agricultor espiritual, semeia o que te aproveite. É boa a semeadura no coração das viúvas. Se a terra te devolve frutos mais abundantes do que recebeu, quanto mais a recompensa da misericórdia te devolverá multiplicado o que tiveres dado!", "link": "https://mlat.uzh.ch/browser/cps_2.AmbMed.DeNaJe", "original": "Denique scriptum est: Seminate vobis ad justitiam. Esto spiritalis agricola, sere quod tibi prosit. Bona satio in corde viduarum. Si terra tibi reddit fructus uberiores quam acceperit, quanto magis misericordiae remuneratio reddet multiplicatiora quae dederis!"},
+      {"id": "salve-rainha-os10-12-semear-lagrimas", "autor": "Autor antigo (pseudo-Bernardo)", "sobre": "autor do séc. XII cuja obra circulou sob o nome de São Bernardo", "obra": "Sermões sobre a antífona Salve-Rainha (In antiphonam Salve Regina)", "passagem": "sermão 3, sobre Os 10,12 (Patrologia Latina)", "texto": "Os suspiros, os gemidos e as lágrimas da compunção são espécies de sementes de justiça. «Semeai para vós na justiça», diz, «colhei a esperança da vida.» […] «Iam e choravam, lançando as suas sementes.»", "link": "https://mlat.uzh.ch/browser/cps_2.AucInc.InAnSaR", "original": "Suspiria, gemitus et fletus compunctionis sunt species seminum justitiae. Seminate vobis, inquit, ad justitiam: metite spem vitae. [...] Euntes ibant et flebant, mittentes semina sua"}
+     ]
+    },
+    {
+     "id": "tempo",
+     "titulo": "«É tempo de buscar o Senhor»: aproveitar o tempo da graça",
+     "versiculos": [12],
+     "itens": [
+      {"id": "cirilo-os10-12-buscar-deus-com-a-alma", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário aos Doze Profetas (Commentarius in XII prophetas)", "passagem": "sobre Os 10,12 (Patrologia Graeca)", "texto": "Procuremos a Deus, não num lugar, pois isso seria tolice, já que o divino não está em lugar algum, mas na disposição da alma e na prontidão do espírito, inclinado para tudo o que lhe agrada e voltado para um conhecimento reto e apurado, que em nada mereça repreensão. Pois, encontrando-o assim, ficaremos ricos também da posse dos outros bens.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20xii%20prophetas%20minores.pdf", "original": "ζητοῖτο δ' ἂν πρὸς ἡμῶν Θεὸς, οὐχὶ τοπικῶς· τοῦτο γὰρ εὔηθες, ἐπεὶ μὴ ἐν τόπῳ τὸ θεῖον· ἀλλ' ὡς ἐν διαθέσει ψυχῆς, καὶ νοῦ προθυμίαις εἰς πᾶν ὁτιοῦν τῶν ἀρεσκόντων αὐτῷ διανενευκότος, καὶ εἰς εἴδησιν βλέποντος ὀρθὴν καὶ ἀπεξεσμένην, καὶ οὐδαμόθεν ἔχουσαν τὸ ἐπιτιμᾶσθαι δεῖν. εὑρόντες γὰρ οὕτως αὐτὸν, καὶ τὴν τῶν ἑτέρων ἀγαθῶν καταπλουτήσομεν κτῆσιν."},
+      {"id": "hildeberto-os10-12-quaresma-boas-obras", "autor": "Hildeberto de Lavardin", "sobre": "bispo de Le Mans e arcebispo de Tours (c. 1056–1133), poeta e pregador", "obra": "Sermões (Sermones)", "passagem": "sermão 25, sexto na Quaresma, sobre Os 10,12 (Patrologia Latina)", "texto": "Porque são dias que devemos observar com o maior cuidado, para chegarmos dignos e com o coração purificado à futura Páscoa do Senhor, Deus nos adverte salutarmente pelo profeta Oseias a semear a justiça na verdade e colher na boca da misericórdia, e assim lavrar para nós um campo novo; e acrescenta o motivo: porque é tempo de voltar para o Senhor. Duas coisas nos promete, e o Espírito de Deus as recomenda especialmente: a verdade e a misericórdia, que são todos os caminhos do Senhor.", "link": "https://mlat.uzh.ch/browser/cps_2.HilCen.Sermon36", "original": "Quoniam illi sunt dies, quos observare summa diligentia debemus, ut ad futurum Domini Pascha purificatis mentibus digni perveniamus, salubriter nos monet Deus per Osee prophetam seminare in veritate justitiam, et metere in ore misericordiae, et sic innovare nobis novale, et causam subdit: quia tempus est revertendi ad Dominum. Duo nobis promittit, et spiritualiter [ f. specialiter] Spiritus Dei commendat; scilicet, veritatem et misericordiam, quae sunt universae viae Domini."},
+      {"id": "lapide-doze-os10-12-tempo-da-graca", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário aos Profetas Menores (Commentaria in duodecim prophetas minores)", "passagem": "sobre Os 10,12 (Commentaria in duodecim prophetas minores (digitalização do archive.org))", "texto": "No sentido moral, aprende aqui a aproveitar o tempo da graça e da salvação enquanto ele é dado, porque depois deste tempo não haverá outro de graça, e sim de justiça.", "link": "https://archive.org/details/commentariainscr14lapi", "original": "Moraliter, disce hic uti tempore gratiae et salutis, dum datur: nam post hoc tempus non erit aliud gratiae, sed justitiae."}
+     ]
+    },
+    {
+     "id": "campo",
+     "titulo": "«Lavrai para vós um campo novo»: arrancar os vícios",
+     "versiculos": [12],
+     "itens": [
+      {"id": "lourenco-advento-os10-12-lavrar-o-coracao", "autor": "São Lourenço de Bríndisi", "sobre": "presbítero capuchinho (1559–1619), Doutor da Igreja", "obra": "Advento (Adventus)", "passagem": "Domingo da Sexagésima, IV (Opera omnia, t. VII (Pádua, 1942))", "texto": "Nem mesmo na boa terra a semente frutifica, se a terra não for cultivada. Assim diz Jeremias: «Lavrai para vós um campo novo e não semeeis sobre espinhos» […]; e assim também Oseias: «Judá lavrará, Jacó gradeará a terra» […]; «semeai para vós na justiça, colhei na misericórdia, lavrai para vós um campo novo» […]. Arai o campo para arrancar pela raiz os espinhos e as ervas más dos vícios, e colhereis cem por um.", "link": "https://archive.org/details/opera-omnia-s.-laurentii-a-brundusio-11-17-vol.-vii-adventus", "original": "Sed nec in terra quidem bona fructificat semen, nisi culta sit. Sic Ieremias ait: Novate vobis novale et nolite serere super spinas [...]; et sic etiam Oseas: Arabit Iudas, confringet sibi sulcos Iacob [...]; seminate vobis in iustitia et metite, idest metetis, in ore misericordiae; innovate vobis novale [...]. Arate campum ut evellatis et eradicetis spinas malasque herbas vitiorum et referetis fructum centuplum."}
+     ]
+    },
+    {
+     "id": "mentira",
+     "titulo": "«Comestes o fruto da mentira»: o prazer que engana",
+     "versiculos": [13],
+     "itens": [
+      {"id": "antonio-sermoes-pentecostes-xv-os10-13-tres-colheitas", "autor": "Santo Antônio de Pádua", "sobre": "frade franciscano (1195–1231), pregador, Doutor da Igreja", "obra": "Sermões dominicais (Sermones dominicales)", "passagem": "Domingo XV depois de Pentecostes (Sermones dominicales et festivi, ed. crítica (Pádua, Messaggero, 1979), pelo texto de documentacatholicaomnia.eu)", "texto": "Lavra a impiedade quem trama o mal no coração. Colhe a iniquidade quem põe em obra o que tramou. Come o fruto da mentira quem apresenta desculpas pela maldade cometida e promete a si mesmo a impunidade. A serpente lavrou a impiedade, Eva colheu a iniquidade, Adão comeu o fruto da mentira, ao dizer: «A mulher que me deste, ela me deu», e o que se segue.", "link": "https://www.documentacatholicaomnia.eu/03d/1195-1231,_Antonius_Patavinus,_Sermo_040_Dominica_XV_Post_Pentecosten,_LT.pdf", "original": "Impietatem arat, qui corde mala machinatur. Iniquitatem metit, qui exsequitur opere quod machinatus fuit corde. Frugem mendacii comedit, qui de perpetrata malitia excusationem praetendit et de impietate impunitatem sibi promittit. Aravit serpens impietatem, messuit Eva iniquitatem, comedit Adam mendacii frugem dicens: Mulier quam dedisti mihi dedit etc. (Gen 3, 12)."},
+      {"id": "lapide-doze-os10-13-fruto-da-mentira", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário aos Profetas Menores (Commentaria in duodecim prophetas minores)", "passagem": "sobre Os 10,13 (Commentaria in duodecim prophetas minores (digitalização do archive.org))", "texto": "No sentido moral, todo guloso, todo avarento, todo luxurioso e todo ímpio come o fruto da mentira. […] O lucro é mentiroso, o prazer impuro é mentiroso, a gula é mentirosa: não saciam o desejo nem dão deleite verdadeiro, mas um deleite pintado, de sombra, que se desfaz.", "link": "https://archive.org/details/commentariainscr14lapi", "original": "Tropologice, omnis gulosus, omnis avarus, omnis luxuriosus, omnisque impius comedit fructum mendacii. [...] Lucrum autem mendax est, libido mendax, gula mendax: nec enim satiant appetitum, nec veram afferunt delectationem, sed fucatam, umbraticam et evanidam."}
+     ]
+    },
+    {
+     "id": "manha",
+     "titulo": "«Ao amanhecer perecerá o rei»: o reino que passa",
+     "versiculos": [14, 15],
+     "itens": [
+      {"id": "teodoreto-os10-14-multidao-e-muralhas", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário aos Doze Profetas (Interpretatio in XII prophetas)", "passagem": "sobre Os 10,14 (Patrologia Graeca)", "texto": "Sem que a multidão te traga proveito algum, nem os muros te deem segurança.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf", "original": "οὔτε τοῦ πλήθους ὄνησίν σοί τινα φέροντος, οὔτε τῶν τειχῶν παρεχόντων τὴν ἀσφάλειαν."},
+      {"id": "ruperto-trindade-os10-15-reino-passa-como-manha", "autor": "Ruperto de Deutz", "sobre": "abade beneditino (c. 1075–1129), teólogo", "obra": "Sobre a Trindade e as suas obras (De Trinitate et operibus eius)", "passagem": "sobre o reino deste mundo e Os 10,15 (Patrologia Latina)", "texto": "Digamos mais largamente, para a glória e o louvor do reino de Deus: como passa a manhã, assim passou o reino deste mundo. De manhã surgiu, de manhã, isto é, às pressas foi construído pelos filhos deste século.", "link": "https://mlat.uzh.ch/browser/cps_2.RupTui.DeTrEtO", "original": "Dicamus latius ad gloriam et laudem regni Dei, quia sicut mane transiit, pertransiit regnum hujus mundi. Mane quippe surrexit, mane, id est, festinanter exstructum est a filiis hujus saeculi"}
+     ]
+    }
+   ]
+  }
+ }
+}
