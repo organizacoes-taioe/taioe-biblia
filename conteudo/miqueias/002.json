@@ -1,0 +1,33 @@
+{
+ "livro": "miqueias",
+ "cap": 2,
+ "estado": "em preparo",
+ "atualizado": "2026-12-30",
+ "trechos": [
+  {"id": "1", "titulo": "Ai dos que tramam a injustiça", "de": 1},
+  {"id": "2", "titulo": "Os que querem calar o profeta", "de": 6},
+  {"id": "3", "titulo": "O Senhor reunirá o resto de Israel", "de": 12}
+ ],
+ "texto": [
+  {"s": "Ai dos que tramam a injustiça"},
+  {"v": 1, "l": ["Ai dos que tramam a iniquidade", "e maquinam o mal nos seus leitos!", "Ao raiar da manhã o executam,", "porque têm o poder nas mãos."]},
+  {"v": 2, "l": ["Cobiçam campos, e os tomam à força;", "casas, e as roubam;", "oprimem o homem e a sua casa,", "o dono e a sua herança."]},
+  {"v": 3, "l": ["Por isso assim diz o Senhor:", "Eis que eu tramo um mal contra esta família,", "do qual não podereis livrar o pescoço;", "e não andareis de cabeça erguida,", "porque será um tempo muito mau."], "np": 1},
+  {"v": 4, "l": ["Naquele dia farão sobre vós uma sátira", "e entoarão este lamento:", "Estamos totalmente arruinados;", "ele entrega a outros a porção do meu povo.", "Como a arranca de mim!", "Reparte os nossos campos entre infiéis."]},
+  {"v": 5, "l": ["Por isso não terás ninguém", "que estenda o cordel para sortear", "na assembleia do Senhor."], "np": 1},
+  {"s": "Os que querem calar o profeta"},
+  {"v": 6, "l": ["Não profetizeis, dizem eles.", "Que não se profetize sobre essas coisas!", "A vergonha não se afastará."]},
+  {"v": 7, "l": ["Pode-se dizer isso, casa de Jacó?", "Perdeu o Senhor a paciência?", "São estas as suas obras?", "Não são boas as minhas palavras", "para quem anda com retidão?"]},
+  {"v": 8, "l": ["Ainda ontem o meu povo", "se levantava como inimigo.", "Arrancais o manto de cima da túnica", "dos que passam confiantes,", "de volta da guerra."], "np": 1},
+  {"v": 9, "l": ["Expulsais as mulheres do meu povo", "das casas que eram a sua alegria;", "tirais para sempre dos seus filhinhos", "o meu esplendor."]},
+  {"v": 10, "l": ["Levantai-vos e ide embora,", "porque este não é o lugar do repouso,", "por causa da impureza, que destrói,", "e a destruição é terrível."], "np": 1},
+  {"v": 11, "l": ["Se um homem que anda atrás do vento", "inventasse esta mentira:", "Eu te profetizarei vinho e bebida forte,", "esse seria o profeta deste povo."]},
+  {"s": "O Senhor reunirá o resto de Israel"},
+  {"v": 12, "l": ["Eu te reunirei todo, Jacó,", "reunirei o resto de Israel;", "eu os porei juntos como ovelhas no redil,", "como um rebanho no meio da pastagem;", "e haverá o alvoroço de uma multidão de homens."]},
+  {"v": 13, "l": ["Diante deles subirá aquele que abre o caminho;", "romperão, passarão pela porta e sairão por ela.", "O seu rei passará à frente deles,", "e o Senhor, à sua cabeça."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 5, "apos": "cordel", "texto": "Com o cordel se media a parte de cada família na divisão da terra.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}

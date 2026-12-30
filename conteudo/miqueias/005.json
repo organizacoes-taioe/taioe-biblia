@@ -1,0 +1,36 @@
+{
+ "livro": "miqueias",
+ "cap": 5,
+ "estado": "em preparo",
+ "atualizado": "2026-12-30",
+ "trechos": [
+  {"id": "1", "titulo": "De Belém sairá o chefe de Israel", "de": 1},
+  {"id": "2", "titulo": "O resto de Jacó entre os povos", "de": 6},
+  {"id": "3", "titulo": "O Senhor purificará o seu povo", "de": 9}
+ ],
+ "texto": [
+  {"s": "De Belém sairá o chefe de Israel"},
+  {"v": 1, "l": ["Mas tu, Belém de Efrata,", "pequena entre os clãs de Judá,", "de ti sairá para mim", "aquele que há de ser o chefe em Israel;", "a sua origem vem de tempos antigos,", "dos dias da eternidade."]},
+  {"v": 2, "l": ["Por isso ele os entregará", "até o tempo em que der à luz aquela que há de dar à luz;", "e o resto dos seus irmãos", "voltará para os filhos de Israel."], "np": 1},
+  {"v": 3, "l": ["Ele se levantará e apascentará o rebanho", "com a força do Senhor,", "com a majestade do nome do Senhor, seu Deus;", "e habitarão em segurança,", "pois agora ele será grande", "até os confins da terra,"]},
+  {"v": 4, "l": ["e ele mesmo será a paz.", "Quando o assírio vier à nossa terra", "e pisar os nossos palácios,", "levantaremos contra ele sete pastores", "e oito chefes de homens."], "np": 1},
+  {"v": 5, "l": ["Eles apascentarão com a espada a terra da Assíria,", "e a terra de Nemrod, às suas portas;", "e ele nos livrará do assírio,", "quando este vier à nossa terra", "e pisar as nossas fronteiras."]},
+  {"s": "O resto de Jacó entre os povos"},
+  {"v": 6, "l": ["O resto de Jacó estará", "no meio de muitos povos", "como o orvalho que vem do Senhor,", "como as chuvas sobre a erva,", "que não espera pelo homem", "nem aguarda os filhos dos homens."]},
+  {"v": 7, "l": ["O resto de Jacó estará entre as nações,", "no meio de muitos povos,", "como o leão entre os animais da floresta,", "como o leãozinho entre os rebanhos de ovelhas:", "quando passa, pisa e despedaça,", "e não há quem livre."]},
+  {"v": 8, "l": ["A tua mão se levantará sobre os teus adversários,", "e todos os teus inimigos serão exterminados."], "np": 1},
+  {"s": "O Senhor purificará o seu povo"},
+  {"v": 9, "l": ["Naquele dia acontecerá,", "oráculo do Senhor,", "que exterminarei do meio de ti os teus cavalos", "e destruirei os teus carros;"]},
+  {"v": 10, "l": ["destruirei as cidades da tua terra", "e arrasarei todas as tuas fortalezas."]},
+  {"v": 11, "l": ["Tirarei da tua mão as feitiçarias,", "e não haverá mais adivinhos em ti."]},
+  {"v": 12, "l": ["Farei desaparecer do meio de ti", "as tuas imagens esculpidas e as tuas estelas,", "e não adorarás mais", "a obra das tuas mãos;"]},
+  {"v": 13, "l": ["arrancarei do meio de ti os teus postes sagrados", "e destruirei as tuas cidades."]},
+  {"v": 14, "l": ["Com ira e com furor", "tomarei vingança", "de todas as nações", "que não obedeceram."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Efrata", "texto": "O clã de Belém, a que pertencia a família de Davi. É a profecia que os escribas citam a Herodes quando os magos procuram o menino (Mt 2,6).", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 4, "apos": "pastores", "texto": "Sete, e até oito: quantos forem precisos.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 5, "apos": "Nemrod", "texto": "Personagem do Gênesis, ligado às cidades da Mesopotâmia (Gn 10,8-12).", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}

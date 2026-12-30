@@ -1,0 +1,37 @@
+{
+ "livro": "miqueias",
+ "cap": 1,
+ "estado": "em preparo",
+ "atualizado": "2026-12-30",
+ "trechos": [
+  {"id": "1", "titulo": "O Senhor vem julgar Samaria", "de": 1},
+  {"id": "2", "titulo": "Lamentação pelas cidades de Judá", "de": 8}
+ ],
+ "texto": [
+  {"s": "O Senhor vem julgar Samaria"},
+  {"v": 1, "t": "Palavra do Senhor dirigida a Miqueias de Morasti no tempo de Joatão, Acaz e Ezequias, reis de Judá, e que ele recebeu em visão a respeito de Samaria e de Jerusalém."},
+  {"v": 2, "l": ["Ouvi, povos todos,", "presta atenção, terra, e tudo o que ela contém;", "que o Senhor Deus seja testemunha contra vós,", "o Senhor, desde o seu santo templo."], "np": 1},
+  {"v": 3, "l": ["Pois eis que o Senhor sai do seu lugar,", "desce e caminha", "sobre as alturas da terra;"]},
+  {"v": 4, "l": ["os montes se derretem debaixo dele,", "e os vales se fendem,", "como a cera diante do fogo,", "como as águas que se precipitam por um declive."]},
+  {"v": 5, "l": ["Tudo isso por causa do crime de Jacó", "e dos pecados da casa de Israel.", "Qual é o crime de Jacó?", "Não é Samaria?", "E quais são os lugares altos de Judá?", "Não é Jerusalém?"], "np": 1},
+  {"v": 6, "l": ["Farei de Samaria um monte de ruínas no campo,", "um lugar onde se plantam vinhas;", "precipitarei no vale as suas pedras", "e porei a descoberto os seus alicerces."], "np": 1},
+  {"v": 7, "l": ["Todas as suas imagens esculpidas serão despedaçadas,", "todos os seus ganhos serão queimados no fogo,", "e de todos os seus ídolos farei uma ruína,", "pois com salário de prostituta ela os juntou,", "e a salário de prostituta voltarão."]},
+  {"s": "Lamentação pelas cidades de Judá"},
+  {"v": 8, "l": ["Por isso chorarei e gemerei,", "andarei despojado e nu,", "farei lamentação como os chacais", "e luto como os avestruzes,"]},
+  {"v": 9, "l": ["pois a sua ferida é incurável,", "chegou até Judá,", "atingiu a porta do meu povo,", "até Jerusalém."]},
+  {"v": 10, "l": ["Não o anuncieis em Gat,", "não choreis!", "Em Bet-Leafra,", "revolve-te no pó."], "np": 1},
+  {"v": 11, "l": ["Passai, habitantes de Safir,", "nus e cobertos de vergonha;", "os habitantes de Saanan não saíram.", "O pranto de Bet-Esel", "vos tirará o seu apoio."]},
+  {"v": 12, "l": ["Na verdade, os habitantes de Marot", "tremem, à espera do bem,", "pois o mal desceu da parte do Senhor", "até a porta de Jerusalém."]},
+  {"v": 13, "l": ["Atrelai os cavalos ao carro, habitantes de Laquis;", "ela foi o princípio do pecado", "para a filha de Sião,", "pois em ti se encontraram os crimes de Israel."], "np": 1},
+  {"v": 14, "l": ["Por isso darás presentes de despedida", "a Moreset-Gat.", "As casas de Aczib serão uma decepção", "para os reis de Israel."]},
+  {"v": 15, "l": ["Ainda trarei contra ti um conquistador,", "a ti que habitas em Maresa;", "até Odolam irá", "a glória de Israel."]},
+  {"v": 16, "l": ["Rapa a cabeça e corta os cabelos", "pelos filhos das tuas delícias;", "alarga a tua calvície como a da águia,", "pois foram levados cativos para longe de ti."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Morasti", "texto": "Aldeia de Judá, a sudoeste de Jerusalém. Miqueias profetizou no mesmo tempo que Isaías, na segunda metade do século VIII a.C.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 7, "apos": "ganhos", "texto": "As ofertas feitas aos ídolos, comparadas ao salário da prostituição.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 10, "apos": "pó", "texto": "O profeta joga com os nomes das cidades da sua região, no caminho do invasor: Bet-Leafra quer dizer «casa do pó»; Aczib (v. 14) lembra «engano».", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n04", "v": 16, "apos": "cabelos", "texto": "Rapar a cabeça era sinal de luto.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}

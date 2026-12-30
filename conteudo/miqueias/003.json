@@ -1,0 +1,33 @@
+{
+ "livro": "miqueias",
+ "cap": 3,
+ "estado": "em preparo",
+ "atualizado": "2026-12-30",
+ "trechos": [
+  {"id": "1", "titulo": "Contra os chefes que devoram o povo", "de": 1},
+  {"id": "2", "titulo": "Contra os profetas que vendem a palavra", "de": 5},
+  {"id": "3", "titulo": "Sião será arada como um campo", "de": 9}
+ ],
+ "texto": [
+  {"s": "Contra os chefes que devoram o povo"},
+  {"v": 1, "l": ["Eu disse:", "Ouvi, chefes de Jacó,", "e governantes da casa de Israel:", "Não vos cabe conhecer o direito?"]},
+  {"v": 2, "l": ["Vós que odiais o bem e amais o mal,", "que lhes arrancais a pele", "e a carne de cima dos ossos!"]},
+  {"v": 3, "l": ["Eles comem a carne do meu povo,", "arrancam-lhe a pele,", "quebram-lhe os ossos", "e os partem como para a panela,", "como carne dentro do caldeirão."]},
+  {"v": 4, "l": ["Então clamarão ao Senhor,", "mas ele não lhes responderá;", "esconderá deles o seu rosto", "naquele tempo,", "por causa das más obras que praticaram."], "np": 1},
+  {"s": "Contra os profetas que vendem a palavra"},
+  {"v": 5, "l": ["Assim diz o Senhor a respeito dos profetas", "que desencaminham o meu povo,", "que mordem com os dentes", "e anunciam paz,", "mas, a quem não lhes põe nada na boca,", "declaram guerra santa."]},
+  {"v": 6, "l": ["Por isso tereis noite, sem visão,", "e trevas, sem adivinhação;", "o sol se porá sobre os profetas,", "e o dia escurecerá sobre eles."]},
+  {"v": 7, "l": ["Os videntes ficarão envergonhados,", "os adivinhos serão confundidos;", "todos cobrirão os lábios,", "porque não haverá resposta de Deus."]},
+  {"v": 8, "l": ["Eu, porém, estou cheio da força", "do espírito do Senhor,", "de justiça e de coragem,", "para anunciar a Jacó o seu crime", "e a Israel o seu pecado."], "np": 1},
+  {"s": "Sião será arada como um campo"},
+  {"v": 9, "l": ["Ouvi isto, chefes da casa de Jacó", "e juízes da casa de Israel,", "que abominais o direito", "e torceis tudo o que é reto,"]},
+  {"v": 10, "l": ["que edificais Sião com sangue", "e Jerusalém com iniquidade."]},
+  {"v": 11, "l": ["Os seus chefes julgam por suborno,", "os seus sacerdotes ensinam por salário,", "os seus profetas adivinham por dinheiro;", "e se apoiam no Senhor, dizendo:", "Não está o Senhor no meio de nós?", "Não virá sobre nós desgraça alguma."]},
+  {"v": 12, "l": ["Por isso, por causa de vós,", "Sião será arada como um campo,", "Jerusalém se tornará um monte de ruínas,", "e o monte do templo, um alto coberto de mato."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 7, "apos": "lábios", "texto": "Gesto de luto e de vergonha.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 12, "texto": "Um século depois, lembraram esta profecia para salvar a vida de Jeremias (Jr 26,18).", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}

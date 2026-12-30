@@ -1,0 +1,36 @@
+{
+ "livro": "miqueias",
+ "cap": 4,
+ "estado": "em preparo",
+ "atualizado": "2026-12-30",
+ "trechos": [
+  {"id": "1", "titulo": "O monte do Senhor e a paz entre as nações", "de": 1},
+  {"id": "2", "titulo": "O Senhor reunirá os dispersos", "de": 6},
+  {"id": "3", "titulo": "Das dores do parto à libertação", "de": 9}
+ ],
+ "texto": [
+  {"s": "O monte do Senhor e a paz entre as nações"},
+  {"v": 1, "l": ["Nos últimos dias acontecerá", "que o monte da casa do Senhor", "estará firme no cume dos montes", "e se elevará acima das colinas;", "e os povos afluirão para ele."]},
+  {"v": 2, "l": ["Muitas nações virão e dirão:", "Vinde, subamos ao monte do Senhor,", "à casa do Deus de Jacó,", "para que ele nos ensine os seus caminhos", "e andemos pelas suas veredas.", "Pois de Sião sairá a lei,", "e de Jerusalém, a palavra do Senhor."]},
+  {"v": 3, "l": ["Ele julgará entre povos numerosos", "e será o árbitro de nações poderosas,", "até as mais distantes.", "Das suas espadas forjarão arados,", "e das suas lanças, foices.", "Uma nação não levantará a espada contra outra,", "e não se prepararão mais para a guerra."]},
+  {"v": 4, "l": ["Cada um se sentará debaixo da sua videira", "e debaixo da sua figueira,", "e não haverá quem o assuste,", "pois a boca do Senhor dos exércitos falou."], "np": 1},
+  {"v": 5, "l": ["Todos os povos caminham", "cada um em nome do seu deus;", "mas nós caminharemos em nome do Senhor,", "nosso Deus, para sempre e eternamente."]},
+  {"s": "O Senhor reunirá os dispersos"},
+  {"v": 6, "l": ["Naquele dia, oráculo do Senhor,", "reunirei a que manca,", "recolherei a que tinha sido expulsa", "e a que eu tinha afligido;"]},
+  {"v": 7, "l": ["farei da que manca um resto,", "e da que foi lançada para longe, uma nação forte.", "E o Senhor reinará sobre eles no monte Sião", "desde agora e para sempre."]},
+  {"v": 8, "l": ["E tu, torre do rebanho,", "colina da filha de Sião,", "a ti virá, a ti chegará", "o antigo domínio,", "a realeza da filha de Jerusalém."], "np": 1},
+  {"s": "Das dores do parto à libertação"},
+  {"v": 9, "l": ["Por que gritas agora tão alto?", "Não há rei em ti?", "Pereceu o teu conselheiro,", "para que a dor te tome", "como a mulher em trabalho de parto?"]},
+  {"v": 10, "l": ["Contorce-te e geme,", "filha de Sião, como a mulher que dá à luz;", "pois agora sairás da cidade", "e habitarás no campo,", "e irás até a Babilônia;", "lá serás libertada,", "lá o Senhor te resgatará", "da mão dos teus inimigos."]},
+  {"v": 11, "l": ["Agora se reuniram contra ti", "muitas nações,", "que dizem: Que ela seja profanada,", "e que os nossos olhos se deleitem com Sião!"], "np": 1},
+  {"v": 12, "l": ["Mas elas não conhecem", "os pensamentos do Senhor", "e não compreendem o seu desígnio:", "ele as reuniu como feixes na eira."]},
+  {"v": 13, "l": ["Levanta-te e debulha, filha de Sião,", "pois farei de ferro o teu chifre", "e de bronze os teus cascos,", "e esmagarás muitos povos;", "consagrarás ao Senhor os seus ganhos,", "e as suas riquezas ao Senhor de toda a terra."]},
+  {"v": 14, "l": ["Agora, faz incisões em ti, filha da tropa!", "Puseram cerco contra nós;", "com a vara ferem na face", "o juiz de Israel."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "Os versículos 1 a 3 estão, quase iguais, em Is 2,2-4.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 8, "apos": "rebanho", "texto": "Lugar perto de Belém (Gn 35,21), a cidade de Davi, o rei pastor; aqui, figura de Jerusalém.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 14, "texto": "Em outras Bíblias, este versículo é 5,1, e os do capítulo 5 têm um número a mais. Fazer incisões no corpo era um rito de luto.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}
