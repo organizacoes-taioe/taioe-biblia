@@ -1,0 +1,65 @@
+{
+ "livro": "joel",
+ "cap": 2,
+ "estado": "em preparo",
+ "atualizado": "2026-12-30",
+ "trechos": [
+  {"id": "1", "titulo": "O dia do Senhor", "de": 1},
+  {"id": "2", "titulo": "Voltai para mim de todo o coração", "de": 12},
+  {"id": "3", "titulo": "O Senhor responde ao seu povo", "de": 18}
+ ],
+ "texto": [
+  {"s": "O dia do Senhor"},
+  {"v": 1, "l": ["Tocai a trombeta em Sião,", "dai o alarme no meu monte santo;", "tremam todos os habitantes da terra,", "pois vem o dia do Senhor,", "sim, está próximo."]},
+  {"v": 2, "l": ["Dia de trevas e de escuridão,", "dia de nuvens e de tempestade.", "Como a aurora que se espalha sobre os montes,", "vem um povo numeroso e forte:", "nunca houve outro igual desde o princípio,", "e depois dele não haverá outro", "até os anos das gerações mais distantes."]},
+  {"v": 3, "l": ["Diante dele o fogo devora,", "e atrás dele a chama queima.", "Diante dele, a terra é como o jardim do Éden;", "atrás dele, um deserto desolado;", "nada lhe escapa."], "np": 1},
+  {"v": 4, "l": ["Têm o aspecto de cavalos", "e correm como cavaleiros."]},
+  {"v": 5, "l": ["Com estrondo de carros de guerra", "saltam sobre os cumes dos montes,", "com o crepitar da chama", "que devora a palha,", "como um povo forte", "preparado para a batalha."]},
+  {"v": 6, "l": ["Diante dele os povos se angustiam,", "todos os rostos empalidecem."], "np": 1},
+  {"v": 7, "l": ["Correm como valentes,", "como guerreiros escalam a muralha;", "cada um marcha no seu caminho,", "e não se desviam das suas trilhas."]},
+  {"v": 8, "l": ["Não se atropelam uns aos outros,", "cada um avança na sua trilha;", "lançam-se por entre as armas", "sem se deter."]},
+  {"v": 9, "l": ["Invadem a cidade,", "correm sobre a muralha,", "sobem às casas,", "entram pelas janelas como o ladrão."]},
+  {"v": 10, "l": ["Diante dele a terra treme,", "o céu estremece,", "o sol e a lua se escurecem,", "e as estrelas retiram o seu brilho."], "np": 1},
+  {"v": 11, "l": ["O Senhor faz ouvir a sua voz", "à frente do seu exército,", "pois é imenso o seu acampamento,", "é poderoso quem executa a sua palavra;", "sim, grande é o dia do Senhor", "e muito terrível: quem poderá suportá-lo?"]},
+  {"s": "Voltai para mim de todo o coração"},
+  {"v": 12, "l": ["Mas, mesmo agora, oráculo do Senhor,", "voltai para mim de todo o vosso coração,", "com jejum, com choro e com lamentos;"]},
+  {"v": 13, "l": ["rasgai os vossos corações, e não as vossas vestes,", "e voltai para o Senhor, vosso Deus,", "pois ele é clemente e compassivo,", "lento para a ira e rico em misericórdia,", "e se arrepende do mal."]},
+  {"v": 14, "l": ["Quem sabe se ele não volta atrás e se arrepende,", "e deixa depois de si uma bênção,", "oferenda e libação", "para o Senhor, vosso Deus?"]},
+  {"v": 15, "l": ["Tocai a trombeta em Sião,", "proclamai um jejum sagrado,", "convocai uma assembleia;"], "np": 1},
+  {"v": 16, "l": ["reuni o povo, santificai a assembleia,", "congregai os anciãos,", "reuni as crianças e os que ainda mamam;", "saia o noivo do seu quarto,", "e a noiva, do seu aposento nupcial."]},
+  {"v": 17, "l": ["Entre o vestíbulo e o altar,", "chorem os sacerdotes, ministros do Senhor,", "e digam: Poupa, Senhor, o teu povo,", "não entregues a tua herança ao opróbrio,", "ao domínio das nações.", "Por que haveriam de dizer entre os povos:", "Onde está o Deus deles?"], "np": 1},
+  {"s": "O Senhor responde ao seu povo"},
+  {"v": 18, "l": ["O Senhor se encheu de zelo pela sua terra", "e poupou o seu povo."]},
+  {"v": 19, "l": ["O Senhor respondeu e disse ao seu povo:", "Eis que vos mandarei", "o trigo, o vinho novo e o azeite,", "e ficareis saciados;", "não farei mais de vós", "objeto de opróbrio entre as nações."]},
+  {"v": 20, "l": ["Afastarei de vós", "aquele que vem do norte", "e o expulsarei para uma terra", "árida e desolada:", "a sua vanguarda, para o mar oriental,", "e a sua retaguarda, para o mar ocidental;", "subirá o seu mau cheiro,", "subirá o seu fedor,", "porque fez grandes coisas."], "np": 1},
+  {"v": 21, "l": ["Não temas, terra;", "exulta e alegra-te,", "pois o Senhor fez grandes coisas."], "np": 1},
+  {"v": 22, "l": ["Não temais, animais do campo,", "pois as pastagens do deserto reverdecem,", "as árvores dão o seu fruto,", "a figueira e a videira dão as suas riquezas."]},
+  {"v": 23, "l": ["E vós, filhos de Sião, exultai", "e alegrai-vos no Senhor, vosso Deus,", "pois ele vos deu", "a chuva da justiça", "e fez descer sobre vós a chuva,", "a do outono e a da primavera,", "no primeiro mês."]},
+  {"v": 24, "l": ["As eiras se encherão de trigo,", "e os lagares transbordarão", "de vinho novo e de azeite;"], "np": 1},
+  {"v": 25, "l": ["eu vos restituirei os anos", "que comeram o migrador, o saltador,", "o devorador e o cortador,", "o meu grande exército,", "que mandei contra vós."]},
+  {"v": 26, "l": ["Comereis à vontade e ficareis saciados", "e louvareis o nome do Senhor, vosso Deus,", "que fez maravilhas por vós;", "e o meu povo nunca mais será envergonhado."], "np": 1},
+  {"v": 27, "l": ["Sabereis que eu estou no meio de Israel,", "que eu sou o Senhor, vosso Deus,", "e não há outro;", "e o meu povo nunca mais será envergonhado."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 12, "texto": "A Igreja lê este trecho (2,12-18) na missa da Quarta-feira de Cinzas.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 13, "apos": "vestes", "texto": "Rasgar a roupa era sinal de luto e de penitência.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 17, "apos": "altar", "texto": "O pátio dos sacerdotes, diante da entrada do templo.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n04", "v": 20, "apos": "ocidental", "texto": "O mar oriental é o mar Morto; o ocidental, o Mediterrâneo.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n05", "v": 23, "apos": "primavera", "texto": "A chuva do outono preparava a terra para a semeadura; a da primavera fazia amadurecer as espigas.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {},
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "jl-2-23-chuva-ou-mestre",
+    "ref": "Jl 2,23",
+    "titulo": "Jl 2,23: «a chuva da justiça» ou «o mestre da justiça»?",
+    "contexto": "A palavra hebraica *moreh* quer dizer «mestre», e também «chuva do outono», como no fim deste mesmo versículo. A Vulgata antiga diz «o mestre da justiça», e nele alguns Padres viram Cristo; a Nova Vulgata diz «a chuva da justiça». O contexto fala da terra que volta a dar fruto.",
+    "opcoes": [
+     {"id": "a", "texto": "«pois ele vos deu a chuva da justiça»", "nota": "Como a Nova Vulgata; combina com a chuva e as colheitas dos versículos vizinhos.", "recomendada": true},
+     {"id": "b", "texto": "«pois ele vos deu o mestre da justiça»", "nota": "Como a Vulgata antiga; é a forma que os Padres comentam."}
+    ]
+   }
+  ]
+ }
+}

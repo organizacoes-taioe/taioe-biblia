@@ -1,0 +1,21 @@
+{
+ "livro": "joel",
+ "cap": 3,
+ "estado": "em preparo",
+ "atualizado": "2026-12-30",
+ "trechos": [
+  {"id": "1", "titulo": "A efusão do espírito", "de": 1}
+ ],
+ "texto": [
+  {"s": "A efusão do espírito"},
+  {"v": 1, "l": ["Depois disto acontecerá:", "derramarei o meu espírito sobre toda carne;", "os vossos filhos e as vossas filhas profetizarão,", "os vossos anciãos terão sonhos,", "e os vossos jovens terão visões;"]},
+  {"v": 2, "l": ["até sobre os servos e as servas,", "naqueles dias, derramarei o meu espírito."]},
+  {"v": 3, "l": ["Farei prodígios no céu e na terra:", "sangue, fogo e colunas de fumaça;"], "np": 1},
+  {"v": 4, "l": ["o sol se converterá em trevas,", "e a lua, em sangue,", "antes que chegue o dia do Senhor,", "grande e terrível."]},
+  {"v": 5, "l": ["E acontecerá:", "todo aquele que invocar o nome do Senhor será salvo,", "pois no monte Sião e em Jerusalém", "haverá salvação, como disse o Senhor,", "e entre os sobreviventes que o Senhor chamar."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "Em outras Bíblias, este capítulo é o fim do capítulo 2 (2,28-32). São Pedro cita estas palavras no dia de Pentecostes (At 2,16-21).", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}

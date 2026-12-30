@@ -1,0 +1,39 @@
+{
+ "livro": "joel",
+ "cap": 1,
+ "estado": "em preparo",
+ "atualizado": "2026-12-30",
+ "trechos": [
+  {"id": "1", "titulo": "A praga dos gafanhotos", "de": 1},
+  {"id": "2", "titulo": "Chamado ao jejum e à súplica", "de": 13}
+ ],
+ "texto": [
+  {"s": "A praga dos gafanhotos"},
+  {"v": 1, "t": "Palavra do Senhor dirigida a Joel, filho de Fatuel."},
+  {"v": 2, "l": ["Ouvi isto, anciãos,", "prestai atenção, todos os habitantes da terra:", "aconteceu coisa semelhante nos vossos dias", "ou nos dias dos vossos pais?"], "np": 1},
+  {"v": 3, "l": ["Contai-o aos vossos filhos,", "e os vossos filhos, aos filhos deles,", "e os filhos deles, à geração seguinte."]},
+  {"v": 4, "l": ["O que o gafanhoto cortador deixou, o migrador comeu;", "o que o migrador deixou, o saltador comeu;", "o que o saltador deixou, o devorador comeu."], "np": 1},
+  {"v": 5, "l": ["Despertai, bêbados, e chorai;", "lamentai-vos, todos vós que bebeis vinho,", "por causa do vinho novo,", "que foi tirado da vossa boca."], "np": 1},
+  {"v": 6, "l": ["Pois subiu contra a minha terra", "uma nação poderosa e inumerável;", "os seus dentes são dentes de leão,", "e tem presas de leoa."]},
+  {"v": 7, "l": ["Devastou a minha videira", "e despedaçou a minha figueira;", "descascou-a por completo e a jogou fora;", "os seus ramos ficaram brancos."]},
+  {"v": 8, "l": ["Lamenta-te como uma virgem vestida de saco", "pelo esposo da sua juventude."], "np": 1},
+  {"v": 9, "l": ["Foram cortadas da casa do Senhor", "a oferenda e a libação;", "estão de luto os sacerdotes,", "os ministros do Senhor."]},
+  {"v": 10, "l": ["O campo está devastado,", "a terra está de luto,", "pois o trigo foi destruído,", "o vinho novo acabou,", "o azeite se esgotou."], "np": 1},
+  {"v": 11, "l": ["Ficai envergonhados, lavradores,", "lamentai-vos, vinhateiros,", "por causa do trigo e da cevada,", "porque se perdeu a colheita do campo."]},
+  {"v": 12, "l": ["A videira secou,", "e a figueira murchou;", "a romãzeira, a palmeira e a macieira,", "todas as árvores do campo secaram;", "sim, a alegria desapareceu", "do meio dos filhos dos homens."]},
+  {"s": "Chamado ao jejum e à súplica"},
+  {"v": 13, "l": ["Vesti-vos de saco e lamentai-vos, sacerdotes;", "gemei, ministros do altar.", "Vinde, passai a noite vestidos de saco,", "ministros do meu Deus,", "pois foram retiradas da casa do vosso Deus", "a oferenda e a libação."]},
+  {"v": 14, "l": ["Proclamai um jejum sagrado,", "convocai uma assembleia,", "reuni os anciãos", "e todos os habitantes da terra", "na casa do Senhor, vosso Deus,", "e clamai ao Senhor:"]},
+  {"v": 15, "l": ["Ai, que dia!", "Pois está próximo o dia do Senhor", "e vem, como devastação, do Todo-poderoso."], "np": 1},
+  {"v": 16, "l": ["Não foi diante dos nossos olhos", "que foi cortado o alimento,", "e, da casa do nosso Deus,", "a alegria e a exultação?"], "np": 1},
+  {"v": 17, "l": ["As sementes apodreceram", "debaixo dos torrões,", "os celeiros estão arruinados,", "os armazéns, destruídos,", "porque o trigo secou."]},
+  {"v": 18, "l": ["Como gemem os animais!", "As manadas de bois andam aterrorizadas,", "porque não há pasto para elas;", "até os rebanhos de ovelhas padecem."]},
+  {"v": 19, "l": ["A ti, Senhor, eu clamo,", "pois o fogo devorou", "as pastagens do deserto,", "e a chama queimou", "todas as árvores do campo."], "np": 1},
+  {"v": 20, "l": ["Até os animais do campo", "suspiram por ti,", "pois secaram os cursos de água,", "e o fogo devorou", "as pastagens do deserto."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 4, "texto": "São quatro nomes de gafanhotos, talvez as fases do seu crescimento: a praga vem em ondas, e cada uma devora o que a anterior deixou.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 9, "apos": "libação", "texto": "Todos os dias se ofereciam no templo farinha, azeite e vinho (Ex 29,38-42). Sem colheita, o culto cessa.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}
