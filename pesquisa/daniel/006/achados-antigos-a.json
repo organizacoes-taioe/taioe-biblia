@@ -16,7 +16,7 @@
   "lingua": "la",
   "original": "Dixerunt ergo viri illi: Non inveniemus Danieli aliquam occasionem, nisi forte in lege Dei sui. Felix conversatio in qua inimici nullam reperiunt occasionem, nisi forte in legitimis Dei.",
   "fonte_url": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInDa",
-  "traducao_pt": "Disseram então aqueles homens: Não encontraremos contra Daniel nenhuma ocasião, a não ser na lei do seu Deus. Feliz o modo de vida em que os inimigos não encontram nenhuma ocasião, a não ser nos preceitos de Deus.",
+  "traducao_pt": "Disseram então aqueles homens: «Não encontraremos contra Daniel nenhuma ocasião, a não ser na lei do seu Deus». Feliz o modo de vida em que os inimigos não encontram nenhuma ocasião, a não ser nos preceitos de Deus.",
   "temas": [
    "integridade",
    "testemunho"
@@ -27,11 +27,11 @@
  },
  {
   "id": "crisostomo-atr-dn-6-deus-permite-provacao",
-  "autor": "São João Crisóstomo (atribuído)",
+  "autor": "São João Crisóstomo",
   "autor_id": "São João Crisóstomo",
   "datas": "c. 349–407",
   "titulo_autor": "bispo de Constantinopla e Doutor da Igreja",
-  "obra": "Interpretação sobre o profeta Daniel (Interpretatio in Danielem, atribuída)",
+  "obra": "Comentário ao profeta Daniel, atribuído (Interpretatio in Danielem prophetam)",
   "passagem": "sobre Dn 6,5-6 (Vg 6,4-5)",
   "edicao": "PG 56, col. 225",
   "capitulo": 6,
@@ -163,13 +163,14 @@
   "autor_id": "Santo Agostinho",
   "datas": "354–430",
   "titulo_autor": "bispo de Hipona e Doutor da Igreja",
-  "obra": "Carta 111, a Vitoriano (Epistolae)",
-  "passagem": "111, 5",
+  "obra": "Cartas (Epistolae)",
+  "passagem": "carta 111, a Vitoriano, 5",
   "edicao": "PL 33",
   "capitulo": 6,
   "trecho": 2,
   "versiculos": [
-   14
+   23,
+   24
   ],
   "lingua": "la",
   "original": "Sed ne aliquis existimet illos Dei servos, quos dicis a barbaris interfectos, sic illam mortem evadere debuisse, quomodo tres illi viri ab ignibus, et Daniel a leonibus liberatus est; sciat illa propterea facta miracula, ut eos verum Deum colere crederent reges, a quibus in illa supplicia tradebantur. Hoc enim erat in occulto judicio et misericordia Dei, ut illis regibus eo modo consuleret ad salutem.",
@@ -216,8 +217,8 @@
   "autor_id": "Afraates, o Sábio Persa",
   "datas": "c. 270–c. 345",
   "titulo_autor": "escritor siríaco",
-  "obra": "Demonstrações (Taḥwyāṯā), 21, Sobre a perseguição",
-  "passagem": "21, 18",
+  "obra": "Demonstrações (Taḥwyāṯā)",
+  "passagem": "Demonstração 21, Sobre a perseguição, § 18",
   "edicao": "Patrologia Syriaca I (texto do Digital Syriac Corpus)",
   "capitulo": 6,
   "trecho": 2,
@@ -229,7 +230,7 @@
   "lingua": "syr",
   "original": "ܠܓܘܒܗ ܕܕܢܝܐܝܠ ܚܬܡܘ ܘܢܛܪܝܢ ܗܘܘ ܠܗ ܒܙܗܝܪܘܬܐ܂ ܘܠܩܒܪܗ ܕܝܫܘܥ ܢܛܪܘܗܝ ܒܙܗܝܪܘܬܐ܂ ܐܝܟ ܕܐܡܪܘ ܕܦܩܘܕ ܡܙܕܗܪܝܢ ܒܩܒܪܐ܂ ܟܕ ܣܠܩ ܕܢܝܐܝܠ ܒܗܬܘ ܐ̈ܟܠܝ ܩܪ̈ܨܘܗܝ܂ ܘܟܕ ܩܡ ܝܫܘܥ ܒܗܬܘ ܟܘܠܗܘܢ ܨܠܘܒܘܗ̈ܝ܂",
   "fonte_url": "https://syriaccorpus.org/21",
-  "traducao_pt": "Selaram a cova de Daniel e a guardavam com cuidado; e o túmulo de Jesus, guardaram-no com cuidado, como disseram: Manda que vigiem o túmulo. Quando Daniel subiu, os seus acusadores ficaram envergonhados; e quando Jesus se levantou, ficaram envergonhados todos os que o crucificaram.",
+  "traducao_pt": "Selaram a cova de Daniel e a guardavam com cuidado; e o túmulo de Jesus, guardaram-no com cuidado, como disseram: «Manda que vigiem o túmulo». Quando Daniel subiu, os seus acusadores ficaram envergonhados; e quando Jesus se levantou, ficaram envergonhados todos os que o crucificaram.",
   "temas": [
    "Cristo",
    "ressurreição"
@@ -270,8 +271,8 @@
   "autor_id": "São Cirilo de Jerusalém",
   "datas": "c. 313–386",
   "titulo_autor": "bispo de Jerusalém e Doutor da Igreja",
-  "obra": "Catequeses (Catecheses ad illuminandos)",
-  "passagem": "V, 4",
+  "obra": "Catequeses aos que vão ser iluminados (Catecheses ad illuminandos)",
+  "passagem": "catequese 5, 4",
   "edicao": "PG 33",
   "capitulo": 6,
   "trecho": 2,
@@ -350,7 +351,7 @@
   "datas": "c. 340–397",
   "titulo_autor": "bispo de Milão e Doutor da Igreja",
   "obra": "Sobre Elias e o jejum (De Elia et ieiunio)",
-  "passagem": "7",
+  "passagem": "7, 20",
   "edicao": "PL 14, col. 704",
   "capitulo": 6,
   "trecho": 2,
@@ -467,7 +468,7 @@
   "lingua": "grc",
   "original": "τί οὖν; οὐκ ἠδύνατο τῇ μὲν ἡμέρᾳ ἐν τῇ καρδίᾳ πρὸς τὸν θεὸν εὔχεσθαι, τὴν δὲ νύκτα ὡς ἐβούλετο ἐν τῷ οἴκῳ λαθραίως τῇ προσευχῇ σχολάζειν, ἵνα μὴ κινδυνεύσῃ; ἠδύνατο· ἀλλ᾽ οὐκ ἠθέλησεν. εἰ γὰρ τοῦτο πεποιήκει, εἶχον ἂν οἱ τακτικοὶ καὶ οἱ σατράπαι εἰπεῖν· πῶς φοβεῖται τὸν θεόν, ὁπότε τοῦ βασιλέως τὸ δόγμα ἐφοβήθη καὶ τοῖς ὑπ᾽ αὐτοῦ κελευσθεῖσιν ὑπετάγη;",
   "fonte_url": "https://archive.org/details/hippolytuswerke01hipp",
-  "traducao_pt": "E então? Não podia ele, de dia, rezar a Deus no coração e, de noite, entregar-se à oração como quisesse, às ocultas, em casa, para não correr perigo? Podia, mas não quis. Pois, se o tivesse feito, os ministros e os sátrapas poderiam dizer: Como é que ele teme a Deus, se temeu o decreto do rei e se submeteu às suas ordens?",
+  "traducao_pt": "E então? Não podia ele, de dia, rezar a Deus no coração e, de noite, entregar-se à oração como quisesse, às ocultas, em casa, para não correr perigo? Podia, mas não quis. Pois, se o tivesse feito, os ministros e os sátrapas poderiam dizer: «Como é que ele teme a Deus, se temeu o decreto do rei e se submeteu às suas ordens?»",
   "temas": [
    "testemunho",
    "coragem"
@@ -505,11 +506,11 @@
  },
  {
   "id": "crisostomo-atr-dn-6-11-saudade-jerusalem",
-  "autor": "São João Crisóstomo (atribuído)",
+  "autor": "São João Crisóstomo",
   "autor_id": "São João Crisóstomo",
   "datas": "c. 349–407",
   "titulo_autor": "bispo de Constantinopla e Doutor da Igreja",
-  "obra": "Interpretação sobre o profeta Daniel (Interpretatio in Danielem, atribuída)",
+  "obra": "Comentário ao profeta Daniel, atribuído (Interpretatio in Danielem prophetam)",
   "passagem": "sobre Dn 6,11 (Vg 6,10)",
   "edicao": "PG 56, col. 226",
   "capitulo": 6,
@@ -531,11 +532,11 @@
  },
  {
   "id": "crisostomo-atr-dn-6-11-ocupado-tres-vezes",
-  "autor": "São João Crisóstomo (atribuído)",
+  "autor": "São João Crisóstomo",
   "autor_id": "São João Crisóstomo",
   "datas": "c. 349–407",
   "titulo_autor": "bispo de Constantinopla e Doutor da Igreja",
-  "obra": "Interpretação sobre o profeta Daniel (Interpretatio in Danielem, atribuída)",
+  "obra": "Comentário ao profeta Daniel, atribuído (Interpretatio in Danielem prophetam)",
   "passagem": "sobre Dn 6,11 (Vg 6,10)",
   "edicao": "PG 56, col. 227",
   "capitulo": 6,
@@ -546,7 +547,7 @@
   "lingua": "grc",
   "original": "Τί γάρ; τοῦτο οὐ θαυμαστόν; Ἄνθρωπος τοσαύταις κυκλούμενος φροντίσι, καὶ οὐδὲ μικρὸν ἀναπνεῦσαι ἔχων. Ὅρα δὲ καὶ τὸ ἀποστολικὸν ἐκεῖνο πληρούμενον· Ἐν παντὶ τόπῳ, φησὶ, ἐπαίροντες ὁσίους χεῖρας.",
   "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/Interpretatio%20in%20Danielem%20prophetam.pdf",
-  "traducao_pt": "Pois não é isto admirável? Um homem cercado de tantos cuidados, sem tempo nem para respirar um pouco. Vê também cumprir-se aquela palavra do Apóstolo: Em todo lugar, diz, levantando mãos santas.",
+  "traducao_pt": "Pois não é isto admirável? Um homem cercado de tantos cuidados, sem tempo nem para respirar um pouco. Vê também cumprir-se aquela palavra do Apóstolo: «Em todo lugar», diz, «levantando mãos santas».",
   "temas": [
    "oração",
    "trabalho"
@@ -572,7 +573,7 @@
   "lingua": "grc",
   "original": "Ἡμᾶς δὲ προσήκει τῆς εὐσεβείας μεμαθηκότας τὴν δύναμιν, ταύτην προαιρεῖσθαι, καὶ πάντων αὐτὴν προτιθέναι, καὶ μηδεμιᾷ περιστάσει παραχωρεῖν· ἀλλὰ κἂν ἅπαντες ἄνθρωποι κατὰ ταὐτὸν καθ' ἡμῶν διὰ ταύτην στρατεύωσι, δέχεσθαι προθύμως τὴν προσβολὴν τῇ ταύτης δυνάμει θαῤῥοῦντας.",
   "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Danielem.pdf",
-  "traducao_pt": "A nós, que aprendemos a força da piedade, convém escolhê-la, pô-la acima de tudo e não a ceder a nenhuma circunstância; mas, ainda que todos os homens de uma vez combatam contra nós por causa dela, receber o ataque de boa vontade, confiando no seu poder.",
+  "traducao_pt": "A nós, que aprendemos a força da piedade, convém escolhê-la, pô-la acima de tudo e não a ceder a nenhuma circunstância; mas, ainda que todos os homens de uma vez combatam contra nós por causa dela, receber o ataque de boa vontade, confiando na força dela.",
   "temas": [
    "perseverança"
   ],
@@ -597,7 +598,7 @@
   "lingua": "la",
   "original": "Quod autem dicit, ad templum sanctum, ut mihi videtur, illam consuetudinem Hebraei populi fortasse mavult intelligi, cui praeceptum fuerat ut in qualibet esset positus regione, ad illam partem semper oraret ubi Jerusalem noverat constitutam; sicut et Danielem apud Babylonem tertio in die legimus effecisse; quod necesse erat Christum Dominum facere, qui non venerat legem solvere, sed implere",
   "fonte_url": "https://mlat.uzh.ch/",
-  "traducao_pt": "Quando diz «para o teu templo santo», a meu ver, talvez se deva antes entender aquele costume do povo hebreu, ao qual fora mandado que, em qualquer região em que estivesse, rezasse sempre voltado para o lado onde sabia estar Jerusalém; assim lemos que Daniel, em Babilônia, fazia três vezes ao dia; o que era necessário que fizesse o Cristo Senhor, que não viera abolir a lei, mas cumpri-la",
+  "traducao_pt": "Quando diz «para o teu templo santo», a meu ver, talvez se deva antes entender aquele costume do povo hebreu, ao qual fora mandado que, em qualquer região em que estivesse, rezasse sempre voltado para o lado onde sabia estar Jerusalém; assim lemos que Daniel, em Babilônia, fazia três vezes ao dia; o que era necessário que fizesse o Cristo Senhor, que não viera abolir a lei, mas cumpri-la.",
   "temas": [
    "oração",
    "Jerusalém"
@@ -649,7 +650,7 @@
   "lingua": "la",
   "original": "Forte, o vir desideriorum, ubi vidisti, ubi audisti: Ecce ego Video viros quattuor solutos et ambulantes in medio ignis et nihil in eis corruptionis est et species quarti similis est filio dei, ubi, inquam, hęc audisti, ubi tres socios triumphantes ad gloriam dei de fornace ignis procedentes aspexisti et propter hoc laudes et benedictiones deo tuo declamatas audisti, forte suspirasti, forte ingemuisti, quod tue felicitati tantum deesset, ut passionis eorum et glorie non meruisses consors vel particeps fieri. Non fuisti neglectus, non fuisti filio dei, cuius species illic recognita fuit, vilis aut contemptus; nam ecce solus absque sociis tuis, solus cum angelo eiusdem gratię salvus et incolumisinter ora leonum nocte integra perseverasti.",
   "fonte_url": "https://mlat.uzh.ch/browser/cps_2.RupTui.DeViVeDe",
-  "traducao_pt": "Talvez, ó homem de desejos, quando viste e ouviste: Eis que vejo quatro homens soltos, que andam no meio do fogo, sem dano algum, e o aspecto do quarto é semelhante ao Filho de Deus; quando, digo, ouviste isto, quando viste os três companheiros saindo triunfantes da fornalha de fogo para a glória de Deus, e por isso ouviste proclamar louvores e bênçãos ao teu Deus, talvez tenhas suspirado, talvez tenhas gemido por faltar tanto à tua felicidade, por não teres merecido ser companheiro ou participante do seu sofrimento e da sua glória. Não foste esquecido, não foste desprezível nem sem valor para o Filho de Deus, cuja figura ali foi reconhecida; pois eis que só tu, sem os teus companheiros, só com o anjo, pela mesma graça, perseveraste são e incólume, uma noite inteira, entre as bocas dos leões.",
+  "traducao_pt": "Talvez, ó homem de desejos, quando viste e ouviste: «Eis que vejo quatro homens soltos, que andam no meio do fogo, sem dano algum, e o aspecto do quarto é semelhante ao Filho de Deus»; quando, digo, ouviste isto, quando viste os três companheiros saindo triunfantes da fornalha de fogo para a glória de Deus, e por isso ouviste proclamar louvores e bênçãos ao teu Deus, talvez tenhas suspirado, talvez tenhas gemido por faltar tanto à tua felicidade, por não teres merecido ser companheiro ou participante do seu sofrimento e da sua glória. Não foste esquecido, não foste desprezível nem sem valor para o Filho de Deus, cuja figura ali foi reconhecida; pois eis que só tu, sem os teus companheiros, só com o anjo, pela mesma graça, perseveraste são e incólume, uma noite inteira, entre as bocas dos leões.",
   "temas": [
    "consolação",
    "anjos"
@@ -690,8 +691,8 @@
   "autor_id": "São Pedro Damião",
   "datas": "c. 1007–1072",
   "titulo_autor": "cardeal e Doutor da Igreja",
-  "obra": "Sobre a perfeição dos monges (De perfectione monachorum)",
-  "passagem": "sobre Daniel na cova dos leões",
+  "obra": "A perfeição dos monges (De perfectione monachorum)",
+  "passagem": "cap. 22",
   "edicao": "PL 145",
   "capitulo": 6,
   "trecho": 2,
@@ -716,8 +717,8 @@
   "autor_id": "São Paulino de Nola",
   "datas": "c. 353–431",
   "titulo_autor": "bispo e poeta",
-  "obra": "Poemas (Poemata), sobre São Félix",
-  "passagem": "Natalício de São Félix, sobre Dn 6",
+  "obra": "Poemas (Poemata)",
+  "passagem": "poema 26, Natalício 8 de São Félix",
   "edicao": "PL 61",
   "capitulo": 6,
   "trecho": 2,
