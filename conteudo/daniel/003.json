@@ -1,0 +1,373 @@
+{
+ "livro": "daniel",
+ "cap": 3,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "A estátua de ouro", "de": 1},
+  {"id": "2", "titulo": "Os três jovens denunciados", "de": 8},
+  {"id": "3", "titulo": "Na fornalha ardente", "de": 19},
+  {"id": "4", "titulo": "A oração de Azarias", "de": 24},
+  {"id": "5", "titulo": "O anjo do Senhor na fornalha", "de": 46},
+  {"id": "6", "titulo": "O cântico dos três jovens", "de": 51},
+  {"id": "7", "titulo": "Nabucodonosor reconhece o Deus altíssimo", "de": 91}
+ ],
+ "texto": [
+  {"s": "A estátua de ouro"},
+  {"v": 1, "t": "O rei Nabucodonosor fez uma estátua de ouro de sessenta côvados de altura e seis côvados de largura, e a levantou na planície de Dura, na província da Babilônia."},
+  {"v": 2, "t": "O rei Nabucodonosor mandou reunir os sátrapas, os prefeitos, os governadores, os conselheiros, os tesoureiros, os juízes, os magistrados e todas as autoridades das províncias, para que viessem à dedicação da estátua que o rei Nabucodonosor tinha levantado.", "np": 1},
+  {"v": 3, "t": "Reuniram-se então os sátrapas, os prefeitos, os governadores, os conselheiros, os tesoureiros, os juízes, os magistrados e todas as autoridades das províncias, para a dedicação da estátua que o rei Nabucodonosor tinha levantado. Estavam de pé diante da estátua que Nabucodonosor tinha levantado,"},
+  {"v": 4, "t": "e o arauto gritava com força: A vós é dito, povos, nações e línguas:", "np": 1},
+  {"v": 5, "t": "no momento em que ouvirdes o som da trombeta, da flauta, da cítara, da harpa, do saltério, da gaita e de toda espécie de instrumentos musicais, prostrai-vos e adorai a estátua de ouro que o rei Nabucodonosor levantou."},
+  {"v": 6, "t": "Quem não se prostrar e não a adorar será lançado imediatamente na fornalha de fogo ardente."},
+  {"v": 7, "t": "Por isso, assim que todos os povos ouviram o som da trombeta, da flauta, da cítara, da harpa, do saltério e de toda espécie de instrumentos musicais, todos os povos, nações e línguas se prostraram e adoraram a estátua de ouro que o rei Nabucodonosor tinha levantado."},
+  {"s": "Os três jovens denunciados"},
+  {"v": 8, "t": "Naquele mesmo momento, alguns caldeus se aproximaram e acusaram os judeus;"},
+  {"v": 9, "t": "disseram ao rei Nabucodonosor: Ó rei, vive para sempre!"},
+  {"v": 10, "t": "Tu, ó rei, deste um decreto: todo homem que ouvir o som da trombeta, da flauta, da cítara, da harpa, do saltério, da gaita e de toda espécie de instrumentos musicais deve prostrar-se e adorar a estátua de ouro;"},
+  {"v": 11, "t": "e quem não se prostrar e não a adorar será lançado na fornalha de fogo ardente."},
+  {"v": 12, "t": "Pois bem, há uns judeus que puseste à frente da administração da província da Babilônia, Sidrac, Misac e Abdênago; esses homens não fazem caso de ti, ó rei: não servem os teus deuses e não adoram a estátua de ouro que levantaste."},
+  {"v": 13, "t": "Então Nabucodonosor, furioso e irado, mandou trazer Sidrac, Misac e Abdênago; e esses homens foram trazidos à presença do rei.", "np": 1},
+  {"v": 14, "t": "Nabucodonosor lhes disse: É verdade, Sidrac, Misac e Abdênago, que não servis os meus deuses e não adorais a estátua de ouro que levantei?"},
+  {"v": 15, "t": "Agora, pois, se estais prontos, no momento em que ouvirdes o som da trombeta, da flauta, da cítara, da harpa, do saltério, da gaita e de toda espécie de instrumentos musicais, a vos prostrar e adorar a estátua que fiz, está bem; mas, se não a adorardes, sereis lançados imediatamente na fornalha de fogo ardente; e qual é o deus que vos livrará das minhas mãos?"},
+  {"v": 16, "t": "Sidrac, Misac e Abdênago responderam ao rei Nabucodonosor: Não precisamos responder-te sobre isso:", "np": 1},
+  {"v": 17, "t": "se o nosso Deus, a quem servimos, pode livrar-nos da fornalha de fogo ardente, ele nos livrará também das tuas mãos, ó rei."},
+  {"v": 18, "t": "E, ainda que não o faça, fica sabendo, ó rei, que não serviremos os teus deuses nem adoraremos a estátua de ouro que levantaste."},
+  {"s": "Na fornalha ardente"},
+  {"v": 19, "t": "Então Nabucodonosor se encheu de furor, e o seu rosto se transformou contra Sidrac, Misac e Abdênago; e ordenou que se aquecesse a fornalha sete vezes mais do que de costume;"},
+  {"v": 20, "t": "e mandou aos homens mais fortes do seu exército que amarrassem Sidrac, Misac e Abdênago e os lançassem na fornalha de fogo ardente."},
+  {"v": 21, "t": "Imediatamente esses homens foram amarrados, com os seus mantos, as suas túnicas, os seus turbantes e as suas outras roupas, e lançados no meio da fornalha de fogo ardente;"},
+  {"v": 22, "t": "e, como a ordem do rei era urgente e a fornalha estava extremamente quente, a chama do fogo matou os homens que tinham levado Sidrac, Misac e Abdênago."},
+  {"v": 23, "t": "E os três homens, Sidrac, Misac e Abdênago, caíram amarrados no meio da fornalha de fogo ardente."},
+  {"s": "A oração de Azarias"},
+  {"v": 24, "t": "Eles andavam no meio das chamas, louvando a Deus e bendizendo o Senhor."},
+  {"v": 25, "t": "Azarias, de pé, rezou assim, abrindo a boca no meio do fogo:"},
+  {"v": 26, "l": ["Bendito és, Senhor, Deus dos nossos pais,", "digno de louvor, e glorioso é o teu nome para sempre,"], "np": 1},
+  {"v": 27, "l": ["pois és justo em tudo o que nos fizeste;", "todas as tuas obras são verdadeiras, retos os teus caminhos,", "e verdadeiros todos os teus julgamentos."]},
+  {"v": 28, "l": ["Julgamentos verdadeiros executaste", "em tudo o que fizeste cair sobre nós", "e sobre Jerusalém, a cidade santa dos nossos pais,", "pois com verdade e justiça fizeste vir tudo isso", "por causa dos nossos pecados."]},
+  {"v": 29, "l": ["Pecamos, cometemos a iniquidade, afastando-nos de ti,", "e erramos em tudo;"], "np": 1},
+  {"v": 30, "l": ["não escutamos os teus mandamentos,", "não os observamos,", "nem fizemos o que nos tinhas ordenado", "para o nosso bem."]},
+  {"v": 31, "l": ["Tudo o que fizeste cair sobre nós", "e tudo o que nos fizeste,", "fizeste-o com justo julgamento;"]},
+  {"v": 32, "l": ["entregaste-nos nas mãos de inimigos sem lei,", "os mais odiosos dos apóstatas,", "e de um rei injusto, o pior de toda a terra."]},
+  {"v": 33, "l": ["E agora não podemos abrir a boca;", "a vergonha e o opróbrio caíram", "sobre os teus servos e sobre os que te adoram."]},
+  {"v": 34, "l": ["Não nos abandones para sempre,", "por causa do teu nome,", "e não anules a tua aliança;"], "np": 1},
+  {"v": 35, "l": ["não retires de nós a tua misericórdia,", "por amor de Abraão, teu amado,", "de Isaac, teu servo,", "e de Israel, teu santo,"]},
+  {"v": 36, "l": ["aos quais prometeste", "multiplicar a sua descendência", "como as estrelas do céu", "e como a areia da praia do mar."]},
+  {"v": 37, "l": ["Pois, Senhor,", "tornamo-nos menores que todas as nações", "e hoje somos humilhados em toda a terra", "por causa dos nossos pecados."], "np": 1},
+  {"v": 38, "l": ["Neste tempo já não temos", "príncipe, nem profeta, nem chefe,", "nem holocausto, nem sacrifício,", "nem oblação, nem incenso,", "nem lugar onde oferecer sacrifícios diante de ti", "e encontrar misericórdia."]},
+  {"v": 39, "l": ["Mas, de alma contrita e espírito humilhado,", "sejamos acolhidos,", "como se fosse com holocaustos", "de carneiros e de touros"], "np": 1},
+  {"v": 40, "l": ["e com milhares de cordeiros gordos;", "assim seja hoje o nosso sacrifício diante de ti,", "e que te sigamos plenamente,", "pois não serão confundidos os que confiam em ti."]},
+  {"v": 41, "l": ["E agora te seguimos de todo o coração,", "te tememos e procuramos a tua face;"], "np": 1},
+  {"v": 42, "l": ["não nos cubras de vergonha,", "mas trata-nos segundo a tua clemência", "e segundo a grandeza da tua misericórdia;"]},
+  {"v": 43, "l": ["livra-nos segundo as tuas maravilhas", "e dá glória ao teu nome, Senhor."]},
+  {"v": 44, "l": ["Sejam confundidos todos os que fazem mal aos teus servos;", "sejam cobertos de vergonha, privados de todo poder e domínio,", "e seja quebrada a sua força."], "np": 1},
+  {"v": 45, "l": ["Saibam que tu és o Senhor,", "o único Deus, glorioso sobre toda a terra."]},
+  {"s": "O anjo do Senhor na fornalha"},
+  {"v": 46, "t": "Os servos do rei que os tinham lançado na fornalha não cessavam de alimentar o fogo com nafta, piche, estopa e sarmentos;"},
+  {"v": 47, "t": "e a chama se elevava por cima da fornalha a quarenta e nove côvados,"},
+  {"v": 48, "t": "saía e queimava os caldeus que encontrava ao redor da fornalha."},
+  {"v": 49, "t": "Mas o anjo do Senhor desceu à fornalha junto com Azarias e os seus companheiros, afastou da fornalha a chama do fogo", "np": 1},
+  {"v": 50, "t": "e fez o meio da fornalha como se nele soprasse um vento de orvalho; e o fogo não os tocou de modo algum, nem os feriu, nem os molestou."},
+  {"s": "O cântico dos três jovens"},
+  {"v": 51, "t": "Então os três, como que a uma só voz, louvavam, glorificavam e bendiziam a Deus na fornalha, dizendo:"},
+  {"v": 52, "l": ["Bendito és, Senhor, Deus dos nossos pais,", "digno de louvor e exaltado para sempre;", "bendito o santo nome da tua glória,", "digno de todo louvor e exaltado para sempre."], "np": 1},
+  {"v": 53, "l": ["Bendito és no templo da tua santa glória,", "digno de todo louvor e de toda glória para sempre."]},
+  {"v": 54, "l": ["Bendito és no trono do teu reino,", "digno de todo louvor e exaltado para sempre."]},
+  {"v": 55, "l": ["Bendito és tu, que sondas os abismos,", "sentado sobre os querubins,", "digno de louvor e exaltado para sempre."]},
+  {"v": 56, "l": ["Bendito és no firmamento do céu,", "digno de louvor e glorificado para sempre."]},
+  {"v": 57, "l": ["Bendizei o Senhor, todas as obras do Senhor,", "louvai-o e exaltai-o para sempre."], "np": 1},
+  {"v": 58, "l": ["Bendizei o Senhor, céus,", "louvai-o e exaltai-o para sempre."]},
+  {"v": 59, "l": ["Bendizei o Senhor, anjos do Senhor,", "louvai-o e exaltai-o para sempre."]},
+  {"v": 60, "l": ["Bendizei o Senhor, águas todas que estão acima dos céus,", "louvai-o e exaltai-o para sempre."]},
+  {"v": 61, "l": ["Bendizei o Senhor, potências todas,", "louvai-o e exaltai-o para sempre."]},
+  {"v": 62, "l": ["Bendizei o Senhor, sol e lua,", "louvai-o e exaltai-o para sempre."]},
+  {"v": 63, "l": ["Bendizei o Senhor, estrelas do céu,", "louvai-o e exaltai-o para sempre."]},
+  {"v": 64, "l": ["Bendizei o Senhor, chuvas e orvalhos,", "louvai-o e exaltai-o para sempre."], "np": 1},
+  {"v": 65, "l": ["Bendizei o Senhor, ventos todos,", "louvai-o e exaltai-o para sempre."]},
+  {"v": 66, "l": ["Bendizei o Senhor, fogo e calor,", "louvai-o e exaltai-o para sempre."]},
+  {"v": 67, "l": ["Bendizei o Senhor, frio e ardor,", "louvai-o e exaltai-o para sempre."]},
+  {"v": 68, "l": ["Bendizei o Senhor, orvalhos e nevadas,", "louvai-o e exaltai-o para sempre."]},
+  {"v": 69, "l": ["Bendizei o Senhor, gelo e frio,", "louvai-o e exaltai-o para sempre."]},
+  {"v": 70, "l": ["Bendizei o Senhor, geadas e neves,", "louvai-o e exaltai-o para sempre."]},
+  {"v": 71, "l": ["Bendizei o Senhor, noites e dias,", "louvai-o e exaltai-o para sempre."]},
+  {"v": 72, "l": ["Bendizei o Senhor, luz e trevas,", "louvai-o e exaltai-o para sempre."]},
+  {"v": 73, "l": ["Bendizei o Senhor, relâmpagos e nuvens,", "louvai-o e exaltai-o para sempre."]},
+  {"v": 74, "l": ["Bendiga a terra o Senhor,", "louve-o e exalte-o para sempre."], "np": 1},
+  {"v": 75, "l": ["Bendizei o Senhor, montes e colinas,", "louvai-o e exaltai-o para sempre."]},
+  {"v": 76, "l": ["Bendizei o Senhor, plantas todas que brotais da terra,", "louvai-o e exaltai-o para sempre."]},
+  {"v": 77, "l": ["Bendizei o Senhor, mares e rios,", "louvai-o e exaltai-o para sempre."]},
+  {"v": 78, "l": ["Bendizei o Senhor, fontes,", "louvai-o e exaltai-o para sempre."]},
+  {"v": 79, "l": ["Bendizei o Senhor, monstros marinhos e tudo o que se move nas águas,", "louvai-o e exaltai-o para sempre."]},
+  {"v": 80, "l": ["Bendizei o Senhor, aves todas do céu,", "louvai-o e exaltai-o para sempre."]},
+  {"v": 81, "l": ["Bendizei o Senhor, feras e rebanhos,", "louvai-o e exaltai-o para sempre."]},
+  {"v": 82, "l": ["Bendizei o Senhor, filhos dos homens,", "louvai-o e exaltai-o para sempre."], "np": 1},
+  {"v": 83, "l": ["Bendizei o Senhor, ó Israel,", "louvai-o e exaltai-o para sempre."]},
+  {"v": 84, "l": ["Bendizei o Senhor, sacerdotes do Senhor,", "louvai-o e exaltai-o para sempre."]},
+  {"v": 85, "l": ["Bendizei o Senhor, servos do Senhor,", "louvai-o e exaltai-o para sempre."]},
+  {"v": 86, "l": ["Bendizei o Senhor, espíritos e almas dos justos,", "louvai-o e exaltai-o para sempre."]},
+  {"v": 87, "l": ["Bendizei o Senhor, santos e humildes de coração,", "louvai-o e exaltai-o para sempre."]},
+  {"v": 88, "l": ["Bendizei o Senhor, Ananias, Azarias e Misael,", "louvai-o e exaltai-o para sempre;", "pois ele nos arrancou da morada dos mortos e nos salvou da mão da morte,", "nos livrou do meio da fornalha de chamas ardentes", "e nos arrancou do meio do fogo."], "np": 1},
+  {"v": 89, "l": ["Dai graças ao Senhor, porque é bom,", "porque é eterna a sua misericórdia."], "np": 1},
+  {"v": 90, "l": ["Bendizei o Deus dos deuses, todos vós que adorais o Senhor;", "louvai-o e dai-lhe graças,", "porque é eterna a sua misericórdia."]},
+  {"s": "Nabucodonosor reconhece o Deus altíssimo"},
+  {"v": 91, "t": "Então o rei Nabucodonosor, espantado, levantou-se às pressas e perguntou aos seus conselheiros: Não foram três homens amarrados que lançamos no meio do fogo? Eles responderam ao rei: Certamente, ó rei."},
+  {"v": 92, "t": "Ele disse: Mas eu vejo quatro homens soltos, andando no meio do fogo, sem sofrer dano algum, e o aspecto do quarto é semelhante ao de um filho dos deuses."},
+  {"v": 93, "t": "Nabucodonosor aproximou-se da boca da fornalha de fogo ardente e disse: Sidrac, Misac e Abdênago, servos do Deus altíssimo, saí e vinde! Então Sidrac, Misac e Abdênago saíram do meio do fogo."},
+  {"v": 94, "t": "Os sátrapas, os prefeitos, os governadores e os conselheiros do rei se reuniram e viram que o fogo não tivera poder algum sobre o corpo desses homens: nem o cabelo da sua cabeça fora queimado, nem os seus mantos tinham sido alterados, nem sequer o cheiro do fogo passara por eles."},
+  {"v": 95, "t": "Nabucodonosor exclamou: Bendito seja o Deus de Sidrac, Misac e Abdênago, que enviou o seu anjo e livrou os seus servos, que confiaram nele, desobedeceram à ordem do rei e entregaram o próprio corpo, para não servir nem adorar nenhum outro deus além do seu Deus.", "np": 1},
+  {"v": 96, "t": "Por isso decreto que todo povo, nação ou língua que disser uma blasfêmia contra o Deus de Sidrac, Misac e Abdênago seja cortado em pedaços, e a sua casa, transformada em monturo, pois não há outro deus que possa salvar desta maneira."},
+  {"v": 97, "t": "Então o rei promoveu Sidrac, Misac e Abdênago na província da Babilônia."},
+  {"v": 98, "t": "O rei Nabucodonosor, a todos os povos, nações e línguas que habitam em toda a terra: Que a vossa paz seja abundante!", "np": 1},
+  {"v": 99, "t": "Aprouve-me dar a conhecer os sinais e as maravilhas que o Deus altíssimo realizou comigo."},
+  {"v": 100, "l": ["Como são grandes os seus sinais,", "como são poderosas as suas maravilhas!", "O seu reino é um reino eterno,", "e o seu domínio, de geração em geração."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "largura", "texto": "Cerca de trinta metros de altura e três de largura.", "origem": "revista do projeto antigo"},
+  {"id": "n02", "v": 24, "texto": "Os versículos 24 a 90, com a oração de Azarias e o cântico dos três jovens, só se conservaram em grego. Em muitas Bíblias eles vêm à parte, e o versículo 91 daqui é ali o 24.", "origem": "nova, no lugar das três do projeto antigo sobre a numeração e as notas de São Jerônimo: resolve o estranhamento da numeração (como Nm 17,1); saíram a das Laudes (Liturgia das Horas) e a do «filho dos deuses» (interpretação)"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "estatua",
+     "titulo": "A estátua de ouro: o que os homens põem no lugar de Deus",
+     "versiculos": [1, 2],
+     "itens": [
+      {"id": "jeronimo-in-dan-3-1-estatua-ouro-avareza", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Daniel (Commentaria in Danielem)", "passagem": "sobre Dn 3,1 (PL 25, col. 505)", "texto": "Rápido esquecimento da verdade: aquele que pouco antes tinha adorado o servo de Deus como a um deus agora manda fazer para si uma estátua, para ser adorado nela. E, se ela é de ouro e de peso enorme, a causa é esta: para que cause espanto aos que a veem, e uma coisa sem vida seja adorada como Deus, enquanto cada um consagra a sua própria avareza.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInDa", "original": "Velox oblivio veritatis, ut qui dudum servum Dei, quasi Deum adoraverat, nunc statuam sibi fieri jubeat, ut ipse adoretur in statua. Quod autem aurea sit, et infiniti ponderis, illud in causa est, ut stuporem videntibus creet, et res inanimata adoretur ut Deus, dum unusquisque suam consecrat avaritiam."},
+      {"id": "jeronimo-in-dan-3-2-principes-seduzidos", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Daniel (Commentaria in Danielem)", "passagem": "sobre Dn 3,2 (PL 25, cols. 505-506)", "texto": "As coisas altas estão de pé com mais perigo, e mais depressa caem as que são elevadas. Os príncipes são reunidos para adorar a estátua, para que por meio dos príncipes sejam seduzidos também os povos. Pois os ricos e poderosos, enquanto temem ficar sem as riquezas e o poder, são derrubados com mais facilidade. E, seduzidos os magistrados, os povos sujeitos perecem pelo exemplo dos maiores.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInDa", "original": "Excelsa periculosius stant, et citius corruunt quae sublimia sunt. Principes congregantur ad adorandum statuam, ut per principes seducantur et gentes. Qui enim divites sunt et potentes, dum timent carere divitiis et potentia, facilius supplantantur. Seductis autem magistratibus, subditi populi majorum exemplo pereunt."},
+      {"id": "bossuet-honra-do-mundo-dn3-1-7-estatua-de-ouro", "autor": "Jacques-Bénigne Bossuet", "sobre": "bispo de Meaux (1627–1704), pregador e escritor; não canonizado", "obra": "Sermão sobre a honra do mundo, Quaresma nos Mínimos (Œuvres oratoires)", "passagem": "exórdio (Œuvres oratoires, ed. Lebarq (revista por Urbain e Levesque), t. 3, p. 342)", "texto": "A honra do mundo, meus irmãos, é essa grande estátua que Nabucodonosor quer que se adore. Ela é de uma altura prodigiosa, de sessenta côvados, porque nada parece mais elevado que a honra do mundo. «É toda de ouro», diz a Escritura, porque nada parece mais resplandecente. «Todas as línguas e todos os povos adoram essa estátua»: todo o mundo sacrifica à honra; e esses pífaros, essas trombetas, esses oboés e esses tambores que ressoam em volta da estátua, não são o rumor da fama? Não são os aplausos e os gritos de alegria que compõem o que os homens chamam de glória?", "link": "https://archive.org/details/uvresoratoiresd03boss", "original": "L'honneur du monde, mes Frères, c'est cette grande statue que Nabuchodonosor veut que l'on adore. Elle est d'une hauteur prodigieuse, altitudine cubitorum sexaginta, parce que rien ne paraît plus élevé que l'honneur du monde. « Elle est toute d'or, dit l'Écriture : Fecit statuam auream, » parce que rien ne semble plus éclatant. « Toutes les langues et tous les peuples adorent cette statue : Omnes tribus et linguæ adoraverunt statuam auream ; » tout le monde sacrifie à l'honneur ; et ces fifres, et ces trompettes, et ces hautbois, et ces tambours qui résonnent autour de la statue, n'est-ce pas le bruit de la renommée? ne sont-ce pas les applaudissements et les cris de joie qui composent ce que les hommes appellent la gloire ?"}
+     ]
+    },
+    {
+     "id": "musica",
+     "titulo": "A música e a fornalha: o prazer e o medo que fazem adorar",
+     "versiculos": [5, 7],
+     "itens": [
+      {"id": "crisostomo-ad-pop-dn-3-5-musica-e-fornalha", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Homilias ao povo de Antioquia sobre as estátuas (Ad populum Antiochenum)", "passagem": "homilia 4 (PG 49, 64-65) (PG 49, col. 65)", "texto": "Foi para isso que houve a orquestra de tantos músicos, para isso a fornalha ardente: para que o prazer e o medo sitiassem as almas dos presentes. Há entre os presentes alguém áspero e difícil de dobrar? Que o amoleça, diz ele, enfeitiçando-o, a melodia da música com todas as suas harmonias.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/", "original": "Διὰ γὰρ τοῦτο συμφωνία μουσικῶν τοσούτων, διὰ τοῦτο ἡ κάμινος ἡ καιομένη, ἵνα καὶ ἡδονὴ καὶ φόβος πολιορκῇ τὰς τῶν παρόντων ψυχάς. Πικρός τίς ἐστι τῶν παρόντων καὶ δυσένδοτος; μαλαττέτω, φησὶν, αὐτὸν γοητεύουσα τῆς παναρμονίου μουσικῆς ἡ μελῳδία."},
+      {"id": "teodoreto-in-dan-3-7-escravos-do-medo-e-prazer", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário a Daniel (Interpretatio in Danielem)", "passagem": "sobre Dn 3,7-8 (PG 81)", "texto": "E, quanto a todos os outros, não errou o alvo, pois via todos fazendo o que era mandado, acostumados a ser escravos do medo e do prazer. Só aqueles três vezes felizes jovens, que mesmo na servidão guardaram intacta a nobreza dos pais, Ananias, Azarias e Misael, recusaram a adoração.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Danielem.pdf", "original": "Καὶ ἐπὶ μὲν τῶν ἄλλων ἁπάντων οὐ διήμαρτε τοῦ σκοποῦ· ἑώρα γὰρ ἅπαντας τὸ κελευόμενον ποιοῦντας, καὶ φόβῳ καὶ ἡδονῇ δουλεύειν εἰθισμένους· μόνοι δὲ οἱ τρισμακάριοι παῖδες ἐκεῖνοι τὴν πατρῴαν εὐγένειαν ἀκήρατον καὶ ἐν δουλείᾳ φυλάξαντες, Ἀνανίας, καὶ Ἀζαρίας, καὶ Μισαὴλ, ἠρνήθησαν μὲν τὴν προσκύνησιν"}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "acusacao",
+     "titulo": "A acusação que se torna elogio: sozinhos contra a multidão",
+     "versiculos": [12, 13],
+     "itens": [
+      {"id": "crisostomo-ad-pop-dn-3-12-acusacao-elogio", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Homilias ao povo de Antioquia sobre as estátuas (Ad populum Antiochenum)", "passagem": "homilia 4 (PG 49, 65) (PG 49, col. 65)", "texto": "Por isso dizem: «Os judeus que puseste à frente das obras da província da Babilônia não obedeceram ao teu decreto e não servem os teus deuses». A acusação é o maior louvor, as queixas se tornam elogios, e o testemunho está acima de suspeita, pois são os inimigos que o dão.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/", "original": "Διὰ τοῦτο λέγουσιν· Οἱ Ἰουδαῖοι, οὓς κατέστησας ἐπὶ τὰ ἔργα τῆς χώρας Βαβυλῶνος, οὐχ ὑπήκουσαν τῷ δόγματί σου, καὶ τοῖς θεοῖς σου οὐ λατρεύουσι. Μέγιστος ἔπαινος ἡ κατηγορία, καὶ τὰ ἐγκλήματα ἐγκώμια γίνεται, καὶ ἡ μαρτυρία ἀνύποπτος, τῶν ἐχθρῶν αὐτὴν παρεχομένων."},
+      {"id": "crisostomo-ad-pop-dn-3-4-teatro", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Homilias ao povo de Antioquia sobre as estátuas (Ad populum Antiochenum)", "passagem": "homilia 4 (PG 49, 65) (PG 49, col. 65)", "texto": "Mas nada os abalou: nem a cólera do rei, nem o estarem sozinhos, cercados no meio de tanta gente, nem o fogo que se via, nem as trombetas a soar, nem todos os olhando com fogo nos olhos. Rindo-se de tudo isso, como quem vai mergulhar numa fonte de água fresca, entraram na fornalha, soltando aquela voz bem-aventurada: «Não servimos os teus deuses e não adoramos a imagem de ouro que levantaste».", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/", "original": "Ἀλλ' οὐδὲν ἐκείνους ἐξέπληξεν, οὐχ ὁ θυμὸς τοῦ βασιλέως, οὐ τὸ μόνους ἐν μέσῳ τοσούτων ἀπειλῆφθαι, οὐ τὸ πῦρ ὁρώμενον, οὐχ αἱ σάλπιγγες ἠχοῦσαι, οὐ πάντες εἰς αὐτοὺς πῦρ βλέποντες, ἀλλὰ πάντων τούτων καταγελάσαντες, ὡς εἰς ψυχρὰν πηγὴν ὑδάτων ἐμπίπτειν μέλλοντες, ἐπὶ τὴν κάμινον εἰσῄεσαν, τὴν μακαρίαν ἐκείνην ἀφιέντες φωνὴν, ὅτι Τοῖς θεοῖς σου οὐ λατρεύομεν, καὶ τῇ εἰκόνι τῇ χρυσῇ ᾗ ἔστησας οὐ προσκυνοῦμεν."}
+     ]
+    },
+    {
+     "id": "qual-deus",
+     "titulo": "«Qual é o deus que vos livrará?»: a resposta dos três jovens",
+     "versiculos": [15, 16],
+     "itens": [
+      {"id": "jeronimo-in-dan-3-15-qual-deus-vos-livrara", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Daniel (Commentaria in Danielem)", "passagem": "sobre Dn 3,15 (PL 25, col. 507)", "texto": "«E qual é o deus que vos livrará da minha mão?», etc. É aquele, está claro, cujo servo há pouco adoraste, e que disseste ser verdadeiramente o Deus dos deuses e o Senhor dos reis.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInDa", "original": "Et quis est deus qui eripiat vos de manu mea? etc. Ille videlicet cujus servum dudum adorasti, quem vere Deum deorum, et Dominum regum esse dixisti."},
+      {"id": "jeronimo-in-dan-3-16-honra-ao-rei-sem-ferir-deus", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Daniel (Commentaria in Danielem)", "passagem": "sobre Dn 3,16 (PL 25, col. 507)", "texto": "E, se alguém, amigo de discussões, ler também a palavra «rei», diremos que os jovens não provocam o rei com insolência a derramar o sangue deles, mas dão ao rei a honra devida de tal modo que o culto de Deus não seja ferido. E o que eles dizem, «Não precisamos responder-te sobre isso», tem este sentido: não deves ouvir palavras, pois logo provarás pelos próprios fatos a coragem e a constância deles.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInDa", "original": "Quod si quis contentiosus regem quoque legerit: dicemus eo non procaciter regem ad effusionem sui sanguinis provocare, sed ita reddere regi honorem debitum, ut Dei cultus non laedatur. Quod autem aiunt: Non oportet nos de hac re respondere tibi. Ille sensus est: non debes audire verba, quorum jam rebus ipsis probabis fortitudinem atque constantiam."}
+     ]
+    },
+    {
+     "id": "ainda-que-nao",
+     "titulo": "«Ainda que não o faça»: a fé que não põe condições a Deus",
+     "versiculos": [17, 18],
+     "itens": [
+      {"id": "cipriano-epist-dn-3-18-poder-morrer-nao-temer", "autor": "São Cipriano de Cartago", "sobre": "bispo de Cartago (c. 200–258), mártir", "obra": "Cartas (Epistolae), aos fiéis de Tibaris, sobre o martírio", "passagem": "carta 56 na PL (58 na edição de Hartel) (PL 4 (Corpus Corporum))", "texto": "Eles criam que, segundo a sua fé, podiam escapar; mas acrescentaram «e se não», para que o rei soubesse que por causa do Deus que adoravam eles também podiam morrer. Pois a força da coragem e da fé é esta: crer e saber que Deus pode livrar da morte presente, e, apesar disso, não temer a morte nem ceder, para que a fé possa ser provada com mais valentia.", "link": "https://mlat.uzh.ch/browser/cps_2.CypCar.Episto5", "original": "Credebant se illi secundum fidem posse evadere; sed addiderunt, et si non, ut sciret rex illos propter Deum quem colebant et mori posse. Hoc est enim robur virtutis et fidei credere et scire quod Deus a morte praesente liberare possit, et tamen mortem non timere nec cedere, ut probari fortius fides possit."},
+      {"id": "crisostomo-in-gen-dn-3-18-nao-servimos-por-paga", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Sermões sobre o Gênesis (Sermones in Genesim)", "passagem": "PG 54, 601 (PG 54, col. 601)", "texto": "Vede a sabedoria daqueles jovens. Para que os presentes não acusassem Deus de fraqueza, caso viesse a acontecer que eles, lançados na fornalha, morressem, confessaram de antemão o seu poder, dizendo: «Há um Deus no céu que pode livrar-nos»; e, para que, por outro lado, se escapassem da chama, não se pensasse que serviam a Deus por paga e recompensa, acrescentaram: «E, se não, fica sabendo, ó rei, que não servimos os teus deuses e não adoramos a imagem de ouro que levantaste», proclamando ao mesmo tempo o poder de Deus e mostrando a firmeza da própria alma.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/", "original": "Ὅρα σοφίαν τῶν νέων ἐκείνων. Ἵνα μὲν γὰρ μὴ καταγνῶσιν ἀσθένειαν τοῦ Θεοῦ οἱ τότε παρόντες, εἰ συμβαίη ἐμπεσόντας αὐτοὺς εἰς τὴν κάμινον ἀποθανεῖν, προλαβόντες ὡμολόγησαν αὐτοῦ τὴν δύναμιν, εἰπόντες, ὅτι Ἔστι Θεὸς ἐν οὐρανῷ, ὃς δύναται ἐξελέσθαι ἡμᾶς· ἵνα δὲ μὴ πάλιν διαφυγόντες τὴν φλόγα, νομισθῶσιν ἐπὶ μισθῷ καὶ ἀμοιβῇ τῷ Θεῷ δουλεύειν, ἐπήγαγον, ὅτι Καὶ ἐὰν μὴ, γνωστὸν ἔστω σοι, βασιλεῦ, ὅτι τοῖς θεοῖς σου οὐ λατρεύομεν, καὶ τῇ εἰκόνι τῇ χρυσῇ, ᾗ ἔστησας, οὐ προσκυνοῦμεν· ὁμοῦ καὶ τοῦ Θεοῦ τὴν δύναμιν ἀνακηρύττοντες, καὶ τὸ παράστημα τῆς ἑαυτῶν δεικνύντες ψυχῆς"},
+      {"id": "crisostomo-exp-psalm-dn-3-18-amor-que-basta", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Seleta de homilias (Eclogae ex diversis homiliis)", "passagem": "PG 63, 772 (PG 55, col. 105)", "texto": "E, se alguém lhes perguntasse: «E com que esperança morreis? Esperando o quê, contando com o quê depois da morte, depois do fogo, se ainda não havia a expectativa da ressurreição?», ouviria: «Esta é para nós a maior recompensa: morrer por causa de Deus».", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/", "original": "εἰ δέ τις εἶπε πρὸς αὐτούς· Καὶ ποίᾳ ἐλπίδι ἀποθνήσκετε; τί προσδοκῶντες, τί δὲ ἐλπίζοντες μετὰ τὸν θάνατον, μετὰ τὸ πῦρ οὐδέπω γὰρ τῆς ἀναστάσεως ἦν ἡ προσδοκία; ἤκουσεν ἂν, ὅτι Αὕτη μεγίστη ἡμῖν ἀντίδοσις, τὸ διὰ Θεὸν ἀποθανεῖν·"}
+     ]
+    }
+   ]
+  },
+  "3": {
+   "temas": [
+    {
+     "id": "furor",
+     "titulo": "A fornalha sete vezes mais quente: a ira que não guarda medida",
+     "versiculos": [19, 20, 22],
+     "itens": [
+      {"id": "jeronimo-in-dan-3-19-furor-sete-vezes", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Daniel (Commentaria in Danielem)", "passagem": "sobre Dn 3,19-20 (PL 25, col. 508)", "texto": "Como se o fogo simples e de costume não pudesse consumir os corpos de três jovens! Mas o furor e a ira, que está perto da loucura, não conseguem guardar medida. E quer aterrorizar com a ameaça de um castigo multiplicado aqueles que via preparados para a morte.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInDa", "original": "Quasi non posset simplex et solitus ignis trium puerorum consumere corpora: sed furor et ira quae insaniae proxima est, modum tenere non potest. Et vult eos multiplicis poenae comminatione terrere, quos paratos videbat ad mortem."}
+     ]
+    },
+    {
+     "id": "mesmo-fogo",
+     "titulo": "O mesmo fogo queima uns e poupa os outros",
+     "versiculos": [22, 23],
+     "itens": [
+      {"id": "cria-in-dan-3-22-mesmo-fogo-dois-efeitos", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Comentário ao profeta Daniel, atribuído (Interpretatio in Danielem prophetam)", "passagem": "sobre Dn 3,22-25 (PG 56, col. 211)", "texto": "Assim me parece ter sido também aquele fogo que queimou os de fora: este é fogo, e aquele é fogo; estes são corpos, e aqueles são corpos; e em uns ele pegou, dos outros se afastou.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/Interpretatio%20in%20Danielem%20prophetam.pdf", "original": "Τοιοῦτον εἶναι ἐμοὶ δοκεῖ κἀκεῖνο τὸ πῦρ, τὸ τοὺς ἔξω κατακαῦσαν· καὶ τοῦτο πῦρ, κἀκεῖνο τὸ πῦρ· καὶ ταῦτα σώματα, κἀκεῖνα τὰ σώματα· καὶ τῶν μὲν ἥψατο, τῶν δὲ ἀπέσχετο."},
+      {"id": "hilario-trinitate-dn-3-23-corpos-sem-temor", "autor": "Santo Hilário de Poitiers", "sobre": "bispo de Poitiers (c. 315–367), Doutor da Igreja", "obra": "A Trindade (De Trinitate)", "passagem": "livro X (PL 10 (Corpus Corporum, col. 378))", "texto": "Os jovens estão amarrados no meio do fogo: não temem o fogo enquanto a ele sobem; não sentem as chamas enquanto rezam; não podem queimar-se enquanto estão no fogo. Neles, tanto os corpos como o fogo perdem a sua natureza; pois nem aqueles se queimam, nem este queima.", "link": "https://mlat.uzh.ch/browser/cps_2.HilPic.DeTri2", "original": "Vincti pueri in medio ignis sunt: ignem non timent, dum scandunt; flammas non sentiunt, dum orant; uri non possunt, dum in igni sunt. Naturam suam in his et corpora et ignis amittit; nam neque illa uruntur, neque ille urit."}
+     ]
+    }
+   ]
+  },
+  "4": {
+   "temas": [
+    {
+     "id": "confissao",
+     "titulo": "«Pecamos»: os justos que confessam os pecados do povo",
+     "versiculos": [25, 26, 27, 28, 29],
+     "itens": [
+      {"id": "cipriano-de-lapsis-dn-3-25-confessar-ate-no-martirio", "autor": "São Cipriano de Cartago", "sobre": "bispo de Cartago (c. 200–258), mártir", "obra": "Sobre os que caíram (De lapsis)", "passagem": "n. 31 (PL 4 (Corpus Corporum))", "texto": "Ananias, Azarias e Misael, jovens ilustres e nobres, não deixaram de confessar a Deus os pecados nem mesmo entre as chamas e o incêndio da fornalha ardente. Embora tivessem boa consciência e muitas vezes tivessem merecido o favor do Senhor pela obediência da fé e do temor, não deixaram de guardar a humildade e de dar satisfação ao Senhor nem mesmo no meio do glorioso martírio das suas virtudes.", "link": "https://mlat.uzh.ch/browser/cps_2.CypCar.DeLap", "original": "Ananias, Azarias, Misahel, illustres ac nobiles pueri, quominus exomologesin Deo facerent nec inter flammas et camini exaestuantis incendia quieverunt. Bene sibi licet conscii et Dominum fidei ac timoris obsequio saepe promeriti, humilitatem tamen tenere et Domino satisfacere nec inter ipsa gloriosa virtutum suarum martyria destiterunt."},
+      {"id": "jeronimo-in-dan-3-26-angustias-justo-sofrer", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Daniel (Commentaria in Danielem)", "passagem": "sobre Dn 3,26-28 (PL 25, col. 509)", "texto": "Quando somos apertados por várias angústias, digamos isto com todo o afeto do coração e confessemos que, o que quer que nos aconteça, o sofremos com justiça, para que se cumpra em nós o que está escrito: «Exultaram e alegraram-se as filhas de Judá em todos os teus juízos, Senhor».", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInDa", "original": "Quando diversis premimur angustiis, ex toto cordis hoc loquamur affectu, et quidquid nobis acciderit, juste nos sustinere fateamur, ut compleatur in nobis illud quod scriptum est: Exsultaverunt et laetatae sunt filiae Judae in omnibus judiciis tuis, Domine."},
+      {"id": "jeronimo-in-dan-3-29-inocentes-falam-pelo-povo", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Daniel (Commentaria in Danielem)", "passagem": "sobre Dn 3,29 (PL 25, col. 509)", "texto": "E certamente os três jovens não tinham pecado, nem tinham idade, quando foram levados para a Babilônia, para serem castigados por vícios próprios. Portanto, falam em nome do povo.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInDa", "original": "Et certe tres pueri non peccaverant, nec ejus aetatis erant quando ducti sunt in Babylonem, ut propter sua vitia punirentur. Ergo quomodo hi ex persona populi loquuntur"},
+      {"id": "joao-paulo-ii-aud-2003-05-14-dn3-28-penitencia-esperanca", "autor": "São João Paulo II", "sobre": "papa (1920–2005)", "obra": "Audiência geral de 14 de maio de 2003 (catequese sobre o cântico de Azarias)", "passagem": "n. 2 (vatican.va (italiano))", "texto": "A perseguição é vista por este cântico como uma pena justa com que Deus purifica o povo pecador: «Com verdade e justiça nos infligiste tudo isto – confessa Azarias – por causa dos nossos pecados» (v. 28). Estamos, assim, diante de uma oração penitencial, que não desemboca no desânimo ou no medo, mas na esperança.", "link": "https://www.vatican.va/content/john-paul-ii/it/audiences/2003/documents/hf_jp-ii_aud_20030514.html", "original": "La persecuzione è considerata da questo Cantico come una giusta pena con cui Dio purifica il popolo peccatore: «Con verità e giustizia tu ci hai inflitto tutto questo - confessa Azaria - a causa dei nostri peccati» (v. 28). Siamo così in presenza di una preghiera penitenziale, che non sfocia nello scoraggiamento o nella paura, ma nella speranza."}
+     ]
+    },
+    {
+     "id": "promessas",
+     "titulo": "«Por amor de Abraão»: a esperança apoiada nas promessas",
+     "versiculos": [34, 35, 36, 37],
+     "itens": [
+      {"id": "joao-paulo-ii-aud-2003-05-14-dn3-35-abraao-misericordia", "autor": "São João Paulo II", "sobre": "papa (1920–2005)", "obra": "Audiência geral de 14 de maio de 2003 (catequese sobre o cântico de Azarias)", "passagem": "n. 3 (vatican.va (italiano))", "texto": "Na situação trágica do presente, a esperança procura a sua raiz no passado, isto é, nas promessas feitas aos pais. Remonta-se, portanto, a Abraão, Isaac e Jacó (cf. v. 35), aos quais Deus assegurou bênção e fecundidade, terra e grandeza, vida e paz. Deus é fiel e não desmentirá as suas promessas.", "link": "https://www.vatican.va/content/john-paul-ii/it/audiences/2003/documents/hf_jp-ii_aud_20030514.html", "original": "Nella situazione tragica del presente, la speranza ricerca la sua radice nel passato, cioè nelle promesse fatte ai padri. Si risale, quindi, ad Abramo, Isacco e Giacobbe (cfr v. 35), ai quali Dio aveva assicurato benedizione e fecondità, terra e grandezza, vita e pace. Dio è fedele e non smentirà le sue promesse."},
+      {"id": "teodoreto-in-dan-3-36-nao-mentiste-nas-promessas", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário a Daniel (Interpretatio in Danielem)", "passagem": "sobre Dn 3,36-37 (PG 81)", "texto": "Pois não foste tu, Senhor, diz ele, que faltaste às promessas; fomos nós que transgredimos a aliança, e, sendo muitos segundo a promessa, e mais do que se possa contar, por causa dos nossos pecados ficamos poucos.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Danielem.pdf", "original": "Οὐ γὰρ σὺ, φησὶ, Δέσποτα, τὰς ὑποσχέσεις ἐψεύσω, ἀλλ' ἡμεῖς τὰς συνθήκας παρέβημεν, καὶ πολλοὶ ὄντες κατὰ τὴν ὑπόσχεσιν, καὶ ἀριθμοῦ κρείττους, διὰ τὰς ἁμαρτίας ἡμῶν ὀλιγώθημεν."}
+     ]
+    },
+    {
+     "id": "sem-sacrificio",
+     "titulo": "«De alma contrita»: o sacrifício de quem já não tem templo",
+     "versiculos": [38, 39, 40],
+     "itens": [
+      {"id": "jeronimo-in-dan-3-38-igreja-sem-pastores", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Daniel (Commentaria in Danielem)", "passagem": "sobre Dn 3,37-38 (PL 25, col. 509)", "texto": "Deve-se usar estes versículos quando as Igrejas, por causa dos pecados do povo, sofrem falta de homens santos e de mestres muito doutos na lei de Deus, e quando, nas perseguições, não se oferece o sacrifício nem a oblação.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInDa", "original": "His versiculis utendum est, si quando Ecclesiae propter peccata populi, sanctorum virorum et magistrorum qui in lege Dei doctissimi sunt, sustinent penuriam, et quando in persecutionibus non offertur sacrificium et oblatio."},
+      {"id": "bernardo-quadr-dn-3-39-alma-contrita-publicano", "autor": "São Bernardo de Claraval", "sobre": "abade cisterciense (1090–1153), Doutor da Igreja", "obra": "Sermões na Quaresma (In Quadragesima)", "passagem": "sermão 4, sobre a oração e o jejum (PL 183 (Corpus Corporum))", "texto": "Não digo isto para tirar aos pecadores a confiança de rezar; mas quero que rezem como gente que cometeu pecado, não como quem praticou a justiça. Peçam o perdão dos seus pecados de alma contrita e espírito humilhado, como aquele publicano: «Ó Deus», disse, «tem piedade de mim, pecador».", "link": "https://mlat.uzh.ch/browser/cps_2.BerCla.InQua", "original": "Nec hoc dico ut peccatoribus auferam orandi fiduciam; sed volo eos orare, tanquam gentem quae peccatum fecerit, non justitiam. Orent pro indulgentia peccatorum suorum in animo contrito et spiritu humilitatis, quemadmodum Publicanus ille: Deus, inquit, propitius esto mihi peccatori."},
+      {"id": "missal-romano-ofertorio-dn3-39-40-espirito-humilde", "autor": "Liturgia da Igreja", "obra": "Missal Romano, Ordinário da Missa (ofertório)", "passagem": "oração «In spiritu humilitatis», depois da oferta do cálice (Ordo Missae do Missal de 1962 (transcrição do Divinum Officium); a mesma oração segue no Missal atual)", "texto": "Com espírito humilde e coração contrito sejamos por vós acolhidos, Senhor; e assim se faça hoje o nosso sacrifício na vossa presença, de modo que vos agrade, Senhor Deus.", "link": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/missa/Latin/Ordo/Ordo.txt", "original": "In spíritu humilitátis et in ánimo contríto suscipiámur a te, Dómine: et sic fiat sacrifícium nostrum in conspéctu tuo hódie, ut pláceat tibi, Dómine Deus."}
+     ]
+    },
+    {
+     "id": "seguimos",
+     "titulo": "«Agora te seguimos»: a provação que faz voltar a Deus",
+     "versiculos": [41, 42],
+     "itens": [
+      {"id": "teodoreto-in-dan-3-41-face-de-deus", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário a Daniel (Interpretatio in Danielem)", "passagem": "sobre Dn 3,41 (PG 81)", "texto": "Pois a multidão das desgraças fez de nós outros homens e, a nós que éramos transgressores dos teus mandamentos, dispôs a temer-te e a buscar-te de todo o coração.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Danielem.pdf", "original": "Τὸ γὰρ πλῆθος τῶν συμφορῶν ἑτέρους ἡμᾶς ἀνθ' ἑτέρων εἰργάσατο, καὶ παραβάτας ὄντας τῶν σῶν ἐντολῶν, ἐν ὅλῃ σε καρδίᾳ καὶ φοβεῖσθαι καὶ ζητεῖν παρεσκεύασε."},
+      {"id": "teodoreto-in-dan-3-42-misericordia-por-natureza", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário a Daniel (Interpretatio in Danielem)", "passagem": "sobre Dn 3,42-43 (PG 81)", "texto": "Por isso, diz ele, considera-nos dignos de compaixão e de amor aos homens; pois é da tua natureza ter piedade e usar de paciência com todos.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Danielem.pdf", "original": "Διὰ ταῦτα, φησὶν, οἴκτου ἡμᾶς καὶ φιλανθρωπίας ἀξίωσον· ἐλεεῖν τε γὰρ πέφυκας, καὶ μακροθυμίᾳ κεχρῆσθαι πρὸς ἅπαντας."}
+     ]
+    }
+   ]
+  },
+  "5": {
+   "temas": [
+    {
+     "id": "orvalho",
+     "titulo": "O anjo e o vento de orvalho: Deus desce até quem sofre",
+     "versiculos": [49, 50],
+     "itens": [
+      {"id": "jeronimo-in-dan-3-49-anjo-palavra-divina-na-alma", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Daniel (Commentaria in Danielem)", "passagem": "sobre Dn 3,49-50 (PL 25, col. 510)", "texto": "A alma oprimida por perturbações e ocupada por várias aflições, quando desespera do auxílio dos homens e se volta toda, de mente, para o Senhor, desce até ela o anjo do Senhor, isto é, a palavra divina, e sacode os ardores da chama que ferve, para que os dardos inflamados do inimigo não penetrem o íntimo do nosso coração, nem fiquemos fechados na fornalha dele.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInDa", "original": "Oppressa perturbationibus anima, et variis molestiis occupata, cum hominum desperaverit auxilium, et tota ad Dominum fuerit mente conversa, descendit ad eam angelus Domini, scilicet, sermo divinus, et excutit flammae aestuantis ardores: ut nequaquam ignita jacula inimici cordis nostri arcana penetrent, nec illius fornace claudamur."},
+      {"id": "cipriano-de-unitate-dn-3-50-unanimes-orvalho", "autor": "São Cipriano de Cartago", "sobre": "bispo de Cartago (c. 200–258), mártir", "obra": "Sobre a unidade da Igreja (De unitate ecclesiae)", "passagem": "n. 12 (PL 4, col. 509)", "texto": "Ele disse que está com estes dois ou três, assim como esteve com os três jovens na fornalha de fogo, e, porque permaneciam simples para com Deus e unânimes entre si, os reanimou no meio das chamas que os rodeavam com um sopro de orvalho.", "link": "https://mlat.uzh.ch/browser/cps_2.CypCar.DeUnEc", "original": "Cum his duobus vel tribus licet esse se dixit, quomodo et cum tribus pueris in camino ignis fuit, et quia in Deum simplices atque inter se unanimes permanebant, flammis ambientibus medios spiritu roris animavit."},
+      {"id": "hipolito-in-dan-3-49-fogo-reconhece-o-senhor", "autor": "Santo Hipólito de Roma", "sobre": "presbítero de Roma e mártir (c. 170–235), autor do mais antigo comentário a Daniel conservado", "obra": "Comentário a Daniel (grego)", "passagem": "sobre Dn 3,49 (edição do GCS (texto grego))", "texto": "Foi ele que desceu à fornalha junto com os companheiros de Azarias. Ao ver este anjo, o fogo reconheceu o seu Senhor e, com medo, fugiu para fora.", "link": "https://archive.org/details/hippolytuswerke01hipp", "original": "οὗτος συγκατέβη ἅμα τοῖς περὶ τὸν Ἀζαρίαν εἰς τὴν κάμινον. τοῦτον τὸν ἄγγελον ἰδὸν τὸ πῦρ ἐπέγνω τὸν ἑαυτοῦ δεσπότην καὶ φοβηθὲν ἔφυγεν ἔξω"}
+     ]
+    }
+   ]
+  },
+  "6": {
+   "temas": [
+    {
+     "id": "uma-voz",
+     "titulo": "«Como que a uma só voz»: a oração unânime no meio do fogo",
+     "versiculos": [51],
+     "itens": [
+      {"id": "cipriano-dom-orat-dn-3-51-uma-so-boca", "autor": "São Cipriano de Cartago", "sobre": "bispo de Cartago (c. 200–258), mártir", "obra": "Sobre a oração do Senhor (De dominica oratione)", "passagem": "n. 8 (PL 4 (Corpus Corporum))", "texto": "Falavam como que com uma só boca, e Cristo ainda não lhes tinha ensinado a rezar. E por isso, quando rezavam, a sua palavra pôde alcançar e teve eficácia, porque a oração pacífica, simples e espiritual merecia o favor do Senhor.", "link": "https://mlat.uzh.ch/browser/cps_2.CypCar.DeOrDo", "original": "Loquebantur quasi ex uno ore, et nondum illos Christus docuerat orare. Et idcirco orantibus fuit impetrabilis et efficax sermo, quia promerebatur Dominum pacifica et simplex et spiritalis oratio."},
+      {"id": "teodoreto-in-dan-3-51-concerto-contra-orquestra", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário a Daniel (Interpretatio in Danielem)", "passagem": "sobre Dn 3,51 (PG 81)", "texto": "Tendo, pois, os jovens bem-aventurados, três vezes e muitas vezes bem-aventurados, gozado desta salvação, já não deixaram que um só cantasse a Deus, mas «como que de uma só boca», diz, «cantavam e glorificavam a Deus, e o bendiziam na fornalha», opondo à orquestra e aos instrumentos musicais que tocavam junto da estátua o seu ótimo concerto e o seu admirável canto de hinos, e mostrando quanto é mais proveitoso não adorar a estátua do que adorá-la.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Danielem.pdf", "original": "Ταύτης τοίνυν τῆς σωτηρίας ἀπολαύσαντες οἱ μακάριοι καὶ τρισμακάριοι παῖδες, καὶ πολλάκις τοῦτο, οὐκ ἔτι ἑνὶ τὸν Θεὸν ὑμνεῖν παρεχώρησαν, ἀλλ', \"Ὡς ἐξ ἑνὸς, φησὶ, στόματος ὕμνουν καὶ ἐδόξαζον τὸν Θεὸν, καὶ ηὐλόγουν ἐν τῇ καμίνῳ,\" τὴν ἀρίστην αὑτῶν συμφωνίαν, καὶ θαυμαστὴν ὑμνωδίαν, τῇ παρὰ τὴν εἰκόνα συμφωνίᾳ καὶ τοῖς μουσικοῖς ἀντιτάξαντες ὀργάνοις, καὶ δεικνύντες, ὅσῳ τὸ μὴ προσκυνῆσαι τὴν εἰκόνα τοῦ προσκυνῆσαι λυσιτελέστερον."},
+      {"id": "joao-paulo-ii-aud-2002-07-10-dn3-louvor-no-martirio", "autor": "São João Paulo II", "sobre": "papa (1920–2005)", "obra": "Audiência geral de 10 de julho de 2002 (catequese sobre o cântico de Daniel)", "passagem": "n. 2 (vatican.va (italiano))", "texto": "E, no entanto, mesmo prestes a sofrer o martírio, eles não hesitam em cantar, alegrar-se e louvar. A dor áspera e violenta da provação desaparece, parece quase dissolver-se diante da oração e da contemplação. É precisamente essa atitude de abandono confiante que suscita a intervenção divina.", "link": "https://www.vatican.va/content/john-paul-ii/it/audiences/2002/documents/hf_jp-ii_aud_20020710.html", "original": "Eppure, anche se in procinto di subire il martirio, essi non esitano a cantare, a gioire, a lodare. Il dolore aspro e violento della prova scompare, sembra quasi dissolversi in presenza della preghiera e della contemplazione. È proprio questo atteggiamento di fiducioso abbandono a suscitare l’intervento divino."}
+     ]
+    },
+    {
+     "id": "bendito",
+     "titulo": "«Bendito és tu»: o Deus que está acima de tudo e perto de nós",
+     "versiculos": [53, 54, 55, 56],
+     "itens": [
+      {"id": "cirilo-jer-catequese-dn-3-54-querubins", "autor": "São Cirilo de Jerusalém", "sobre": "bispo de Jerusalém (c. 313–386), Doutor da Igreja", "obra": "Catequeses aos que vão ser batizados (Catecheses ad illuminandos)", "passagem": "catequese 9, 3 (PG 33)", "texto": "E queres saber que é impossível compreender a natureza de Deus? Os três jovens na fornalha de fogo dizem, cantando hinos a Deus: «Bendito és tu, que sondas os abismos, sentado sobre os querubins». Dize-me qual é a natureza dos querubins, e então contempla aquele que se senta sobre eles.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/", "original": "Καὶ θέλεις γνῶναι, ὅτι Θεοῦ φύσιν καταλαβεῖν ἀδύνατον; Λέγουσιν οἱ τρεῖς παῖδες ἐν τῇ καμίνῳ τοῦ πυρὸς ὑμνολογοῦντες τὸν Θεόν· Εὐλογητὸς εἶ ὁ ἐπιβλέπων ἀβύσσους, καθήμενος ἐπὶ τῶν Χερουβίμ. Εἰπέ μοι, τίς ἐστιν ἡ φύσις τῶν Χερουβὶμ, καὶ τότε τὸν ἐπικαθήμενον θεώρει."},
+      {"id": "joao-paulo-ii-aud-2003-02-19-dn3-53-deus-perto-no-templo", "autor": "São João Paulo II", "sobre": "papa (1920–2005)", "obra": "Audiência geral de 19 de fevereiro de 2003 (catequese sobre o cântico de Daniel)", "passagem": "n. 4 (vatican.va (italiano))", "texto": "Um Deus acima de nós, capaz de nos salvar com o seu poder; mas também um Deus próximo do seu povo, no meio do qual quis habitar no seu «santo templo glorioso», manifestando assim o seu amor. Um amor que ele revelará em plenitude ao fazer «habitar entre nós» o seu Filho Jesus Cristo, «cheio de graça e de verdade».", "link": "https://www.vatican.va/content/john-paul-ii/it/audiences/2003/documents/hf_jp-ii_aud_20030219.html", "original": "Un Dio al di sopra di noi, capace di salvarci con la sua potenza; ma anche un Dio vicino al suo popolo, in mezzo al quale Egli ha voluto abitare nel suo «tempio santo glorioso», manifestando così il suo amore. Un amore che Egli rivelerà in pienezza nel far «abitare in mezzo a noi» il Figlio suo Gesù Cristo «pieno di grazia e di verità» (cfr Gv 1,14)."},
+      {"id": "joao-paulo-ii-aud-2001-05-02-dn3-56-gratidao-francisco", "autor": "São João Paulo II", "sobre": "papa (1920–2005)", "obra": "Audiência geral de 2 de maio de 2001 (catequese sobre o cântico de Daniel)", "passagem": "n. 5 (vatican.va (italiano))", "texto": "«Bendito és tu, Senhor, no firmamento do céu, digno de louvor e de glória pelos séculos» (Dn 3,56). Ao cantar este hino na manhã do domingo, o cristão sente-se grato não só pelo dom da criação, mas também por ser destinatário do cuidado paterno de Deus, que em Cristo o elevou à dignidade de filho.", "link": "https://www.vatican.va/content/john-paul-ii/it/audiences/2001/documents/hf_jp-ii_aud_20010502.html", "original": "«Benedetto sei tu, Signore, nel firmamento del cielo, degno di lode e di gloria nei secoli» (Dn 3,56). Cantando questo inno al mattino della Domenica, il cristiano si sente grato non solo per il dono della creazione, ma anche perché destinatario della premura paterna di Dio, che in Cristo lo ha elevato alla dignità di figlio."}
+     ]
+    },
+    {
+     "id": "obras",
+     "titulo": "«Todas as obras do Senhor»: a criação que louva o Criador",
+     "versiculos": [57, 62, 63, 76, 82],
+     "itens": [
+      {"id": "jeronimo-in-dan-3-57-louvor-pela-obra", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Daniel (Commentaria in Danielem)", "passagem": "sobre Dn 3,57-90 (PL 25, col. 511)", "texto": "Toda criatura louva o Senhor não com a voz, mas com a obra, porque das criaturas se chega ao conhecimento do Criador, e em cada obra e em cada efeito se mostra a magnificência de Deus.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInDa", "original": "Omnis autem creatura non voce, sed opere laudat Dominum, quia ex creaturis consequenter creator intelligitur, et in singulis operibus atque effectibus Dei magnificentia demonstratur."},
+      {"id": "agostinho-en-ps-128-dn-3-57-avareza-nao-louva", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Comentários aos Salmos (Enarrationes in Psalmos)", "passagem": "sobre o Sl 128, n. 5 (PL 37 (Corpus Corporum))", "texto": "Como o louvam as suas obras pela boca dos três jovens? Que ficou de fora? Louvam os céus, louvam os anjos, louvam os astros, louvam o sol e a lua, louvam os dias e as noites, louva tudo o que brota da terra, louva tudo o que nada no mar, louva tudo o que voa no ar, louvam todos os montes e colinas, louvam os frios e os calores; e ouvistes que todas as outras coisas que Deus fez louvam a Deus. Acaso ouvistes ali que a avareza louva a Deus, que a luxúria louva a Deus? Essas não louvam, porque não foi ele que as fez. Ali os homens louvam a Deus; Deus é o criador do homem. A avareza é obra do homem mau; o próprio homem é obra de Deus. E que quer Deus? Matar em ti o que tu fizeste, e salvar o que ele fez.", "link": "https://mlat.uzh.ch/browser/cps_2.AugHip.EnInPs2", "original": "Quomodo illum laudant opera sua per os trium puerorum? quid praetermissum est? Laudant coeli, laudant Angeli, laudant sidera, laudant sol et luna, laudant dies ac noctes, laudat quidquid germinat de terra, laudat quidquid natat in mari, laudat quidquid volitat in aere, laudant omnes montes et colles, laudant frigora et aestus; et caetera omnia quae Deus fecit, audistis quia laudant Deum: numquid audistis ibi quia laudat Deum avaritia, quia laudat Deum luxuria? Non laudant ista, quia non ipse illa fecit. Laudant ibi homines Deum; hominis creator est Deus. Avaritia opus est mali hominis; homo ipse opus est Dei. Et quid vult Deus? Occidere in te quod ipse fecisti, et salvare quod ipse fecit."},
+      {"id": "belarmino-ascensao-dn3-germinem-criaturas-louvam", "autor": "São Roberto Belarmino", "sobre": "jesuíta (1542–1621), cardeal, Doutor da Igreja", "obra": "A ascensão da mente a Deus (De ascensione mentis in Deum)", "passagem": "degrau sobre a terra (edição antiga)", "texto": "Por isso Davi (Salmo 148), quando convida todas as coisas criadas ao louvor do Criador, acrescenta, entre as demais, as árvores frutíferas e todos os cedros; e os três jovens, em Daniel 3, exortam, com as demais criaturas, tudo o que germina na terra a bendizer o Senhor, louvá-lo e exaltá-lo para sempre. E, se todas as coisas louvam a Deus à sua maneira, com quanto afeto deverias tu, ó alma, bendizer e louvar a Deus por todos estes benefícios de que gozas continuamente?", "link": "https://archive.org/details/bub_gb_AJn88-YwYJsC", "original": "Itaque David (Ps. 148.) ubi res omnes creatas invitat ad laudem Conditoris, addit cum ceteris ligna fructifera, & omnes cedros : & tres pueri apud Danielem exhortantur (Dan. 3.) cum ceteris creaturis omnia germinantia in terra, ut benedicant Dominum, & laudent, & superexaltent eum in secula. Et cum omnia suo modo Deum laudent, quanto affectu deberes tu, anima, Deum pro his omnibus beneficiis, quibus assidue frueris, benedicere, & laudare?"}
+     ]
+    },
+    {
+     "id": "ceu-animais",
+     "titulo": "As estrelas e os animais: o louvor de cada criatura",
+     "versiculos": [62, 63, 79, 80, 81],
+     "itens": [
+      {"id": "teodoreto-in-dan-3-62-louvor-sol-lua-estrelas", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário a Daniel (Interpretatio in Danielem)", "passagem": "sobre Dn 3,62-63 (PG 81)", "texto": "Nós te cantamos porque preparaste o céu para que nele brotasse para nós um prado de estrelas, e regalas os nossos olhos com flores que não murcham, e pelo curso delas nos dás a conhecer as medidas da noite.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Danielem.pdf", "original": "ὑμνοῦμέν σε, ὅτι καὶ λειμῶνα ἡμῖν ἀστέρων βλαστῆσαι τὸν οὐρανὸν παρεσκεύασας, καὶ ἄνθεσιν ἀμαράντοις ἑστιᾷς ἡμῶν τὰς ὄψεις, καὶ τῆς νυκτὸς ἡμῖν διὰ τοῦ δρόμου τούτων παρέχεις τὰ μέτρα γινώσκειν."},
+      {"id": "catecismo-2416-dn3-animais-bendizem-a-deus", "autor": "Catecismo da Igreja Católica", "obra": "Catecismo da Igreja Católica (Catechismo della Chiesa Cattolica)", "passagem": "n. 2416 (edição italiana (vatican.va))", "texto": "Os animais são criaturas de Deus. Ele os envolve com a sua solicitude providente. Pela sua simples existência, eles o bendizem e lhe dão glória. Também os homens devem ter benevolência para com eles.", "link": "https://www.vatican.va/archive/catechism_it/p3s2c2a7_it.htm", "original": "Gli animali sono creature di Dio. Egli li circonda della sua provvida cura. Con la loro semplice esistenza lo benedicono e gli rendono gloria. Anche gli uomini devono essere benevoli verso di loro."}
+     ]
+    },
+    {
+     "id": "humildes",
+     "titulo": "«Santos e humildes de coração»: a santidade guardada na humildade",
+     "versiculos": [86, 87],
+     "itens": [
+      {"id": "teodoreto-in-dan-3-86-espiritos-dos-justos", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário a Daniel (Interpretatio in Danielem)", "passagem": "sobre Dn 3,86 (PG 81)", "texto": "Anunciam de antemão também a ressurreição: «Bendizei o Senhor, espíritos e almas dos justos», dizem; isto é, as almas espirituais dos justos, que se puseram acima das paixões humanas e receberam a graça do Espírito.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Danielem.pdf", "original": "Προκηρύττουσι καὶ τὴν ἀνάστασιν· \"Εὐλογεῖτε γὰρ, φασὶ, πνεύματα καὶ ψυχαὶ δικαίων, τὸν Κύριον·\" τουτέστιν, αἱ πνευματικαὶ τῶν δικαίων ψυχαὶ, αἱ τῶν ἀνθρωπίνων παθῶν ὑπέρτεραι γενόμεναι, αἱ τοῦ Πνεύματος τὴν χάριν ὑποδεξάμεναι."},
+      {"id": "agostinho-virg-dn-3-87-humildade-nos-santos", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Sobre a santa virgindade (De sancta virginitate)", "passagem": "56, 57 (PL 40)", "texto": "Pois, unindo a humildade à santidade nos que louvam a Deus, ensinaram com toda a clareza que cada um deve precaver-se tanto mais de ser enganado pela soberba quanto mais santo é o que professa.", "link": "https://mlat.uzh.ch/browser/cps_2.AugHip.DeSaVi", "original": "Nam sanctitati humilitatem in Dei laudatoribus conjungentes, apertissime docuerunt ut tanto quisque caveat ne superbia decipiatur, quanto sanctius aliquid profitetur."},
+      {"id": "lapide-dn3-87-humildes-de-coracao", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Daniel (Commentaria in Danielem prophetam)", "passagem": "sobre Dn 3,87 (ed. Vivès, t. 13)", "texto": "A humildade se une à santidade porque é a base da santidade, e porque a verdadeira humildade não deve ser maquiada com ostentação exterior, mas real no ânimo; por isso se acrescenta «de coração». Pois «a humildade fingida é soberba dobrada», com a qual alguns andam à caça da fama de santidade entre os homens; mas ela não pode durar: logo se revela a soberba escondida.", "link": "https://archive.org/details/commentariainscr13lapi", "original": "Humilitas cum sanctitate jungitur, quia basis est sanctitatis, et quia vera humilitas non debet esse fucata in ostentatione exteriore, sed realis in animo : hinc additur corde. « Simulata enim humilitas est duplex superbia, » qua nonnulli opinionem sanctitatis apud homines aucupantur, sed haec diuturna esse nequit : mox enim se prodit latens superbia."}
+     ]
+    }
+   ]
+  },
+  "7": {
+   "temas": [
+    {
+     "id": "quarto",
+     "titulo": "«Eu vejo quatro homens»: quem andava com eles no fogo",
+     "versiculos": [91, 92],
+     "itens": [
+      {"id": "jeronimo-in-dan-3-92-fogo-sabio", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Daniel (Commentaria in Danielem)", "passagem": "sobre Dn 3,92 (PL 25, col. 511)", "texto": "Ó que fogo sábio, ó que indizível poder de Deus! Os corpos estavam presos por amarras; queimam-se as amarras, os corpos não se queimam.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInDa", "original": "O quam sapiens ignis, quam inenarrabilis Dei potentia: vinculis stricta sunt corpora, uruntur vincula, corpora non uruntur."},
+      {"id": "jeronimo-in-dan-3-92-cristo-desce-ao-inferno", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Daniel (Commentaria in Danielem)", "passagem": "sobre Dn 3,92 (PL 25, cols. 511-512)", "texto": "Além disso, em figura, este anjo ou filho de Deus prefigura o nosso Senhor Jesus Cristo, que desceu à fornalha dos infernos, onde estavam encerradas as almas dos pecadores e dos justos, para libertar, sem que se queimassem nem sofressem dano, os que ali eram mantidos fechados pelos laços da morte.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInDa", "original": "Caeterum in typo praefigurat iste angelus sive filius Dei Dominum nostrum Jesum Christum, qui ad fornacem descendit inferni, in quo clausae, et peccatorum et justorum animae tenebantur, ut absque exustione, et noxa sui eos qui tenebantur inclusi mortis vinculis liberaret."},
+      {"id": "hipolito-in-dan-3-92-quem-era-o-quarto", "autor": "Santo Hipólito de Roma", "sobre": "presbítero de Roma e mártir (c. 170–235), autor do mais antigo comentário a Daniel conservado", "obra": "Comentário a Daniel (grego)", "passagem": "sobre Dn 3,88-92 (edição do GCS (texto grego))", "texto": "Dizei-me, três jovens (lembrai-vos de mim, peço-vos, para que também eu alcance convosco a mesma sorte do martírio): quem era o quarto convosco, que andava no meio da fornalha e, como que de uma só boca, cantava hinos a Deus convosco? Contai-nos o seu aspecto e a sua beleza, para que também nós, ao vê-lo na carne, o reconheçamos.", "link": "https://archive.org/details/hippolytuswerke01hipp", "original": "εἴπατέ μοι τρεῖς παῖδες — μνήσθητέ μου, παρακαλῶ, ἵνα κἀγὼ σὺν ὑμῖν τὸν αὐτὸν κλῆρον τὸν τῆς μαρτυρίας λάχω — τίς ἦν τέταρτος σὺν ὑμῖν ὁ ἐν μέσῳ τῆς καμίνου περιπατῶν καὶ ὡς ἐξ ἑνὸς στόματος μεθ’ ὑμῶν τὸν θεὸν ὑμνῶν; διηγήσασθε ἡμῖν εἶδος αὐτοῦ καὶ κάλλος, ἵνα καὶ ἡμεῖς ἔνσαρκον αὐτὸν ἰδόντες ἐπιγνῶμεν."}
+     ]
+    },
+    {
+     "id": "ilesos",
+     "titulo": "«Nem sequer o cheiro do fogo»: a mão de Deus sobre os corpos",
+     "versiculos": [93, 94],
+     "itens": [
+      {"id": "teodoreto-in-dan-3-93-rei-que-aprendeu", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário a Daniel (Interpretatio in Danielem)", "passagem": "sobre Dn 3,93 (PG 81)", "texto": "O insensato, que dizia: «Qual é o deus que vos livrará das minhas mãos?», aprendeu que há um Deus com um poder indizível, que manda ao fogo mostrar aos santos a qualidade contrária.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Danielem.pdf", "original": "Μεμάθηκεν ὁ μάταιος, ὁ λέγων· \"Τίς ἐστι Θεὸς, ὃς ῥύσεται ὑμᾶς ἐκ τῶν χειρῶν μου;\" ὅτι ἔστι Θεὸς ἄῤῥητον ἔχων δύναμιν, τῷ πυρὶ κελεύων ἐναντίαν ἐπιδείξασθαι τοῖς ἁγίοις ποιότητα."},
+      {"id": "irineu-adv-haer-dn-3-94-mao-de-deus-nos-corpos", "autor": "Santo Ireneu de Lião", "sobre": "bispo de Lyon (c. 130–c. 202), mártir, Doutor da Igreja", "obra": "Contra as heresias (Adversus haereses, versão latina antiga)", "passagem": "livro V, 5, 2 (ed. W. W. Harvey, Cambridge, 1857, t. II)", "texto": "Também Ananias, Azarias e Misael, lançados na fornalha de fogo que ardia sete vezes mais, não sofreram dano algum, nem se achou neles cheiro de fogo. Se, pois, a mão de Deus esteve com eles e realizou neles coisas inesperadas e impossíveis à natureza dos homens, que há de admirável se realizou algo inesperado nos que foram arrebatados, servindo à vontade do Pai?", "link": "https://archive.org/details/sanctiirenaeiep00harvgoog", "original": "Ananias etiam, et Azarias, et Misael missi in caminum ignis septuplum exardentem, neque nociti sunt aliquid, neque odor ignis inventus est in eis. Quae igitur adfuit illis manus Dei, et inopinata, et impossibilia naturae hominum in eis perficiens; quid mirum si in his qui translati sunt, effecit aliquid inopinatum, deserviens voluntati Patris?"},
+      {"id": "newman-pps-5-4-dn3-94-fogo-do-juizo", "autor": "São John Henry Newman", "sobre": "cardeal (1801–1890), Doutor da Igreja", "obra": "Sermões paroquiais e simples (Parochial and Plain Sermons)", "passagem": "vol. 5, sermão 4 (newmanreader.org)", "texto": "Essa hora chegará, afinal, para cada um de nós. Quando chegar, que o rosto do Santíssimo nos vivifique, e não nos consuma; que a chama do juízo seja para nós apenas o que foi para os três santos jovens, sobre os quais o fogo não teve poder!", "link": "https://www.newmanreader.org/works/parochial/volume5/sermon4.html", "original": "That hour must come at length upon every one of us. When it comes, may the countenance of the Most Holy quicken, not consume us; may the flame of judgment be to us only what it was to the Three Holy Children, over whom the fire had no power!"}
+     ]
+    },
+    {
+     "id": "confessa",
+     "titulo": "O perseguidor bendiz a Deus: os livrados e os mártires",
+     "versiculos": [95, 96],
+     "itens": [
+      {"id": "agostinho-serm-286-dn-3-95-mais-aos-macabeus", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Sermão 286 (Sermones de Sanctis)", "passagem": "n. 6 (PL 38)", "texto": "Se eles morressem no fogo, seriam coroados às escondidas, e isso não aproveitaria a este homem. Por isso foram guardados por algum tempo: para que o infiel cresse, para que louvasse a Deus aquele que os tinha condenado. O Deus dos três jovens foi o mesmo Deus dos Macabeus. Àqueles livrou do fogo, a estes fez morrer no fogo.", "link": "https://mlat.uzh.ch/browser/cps_2.AugHip.SeDeSa", "original": "Si illi in igne morerentur, occulte coronarentur, huic non prodesset. Ideo ad tempus servati sunt, ut crederet infidelis, ut laudaret Deum, qui damnaverat illos. Ipse fuit Deus trium puerorum, qui fuit Deus Machabaeorum. Illos de igne liberavit, illos in igne mori fecit."},
+      {"id": "dionisio-enarratio-dn3-95-entregaram-o-corpo", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário a Daniel (Enarratio in Danielem prophetam)", "passagem": "sobre Dn 3,95 (Opera omnia, t. 10, Montreuil, 1900)", "texto": "E mudaram a palavra do rei Nabucodonosor (pois ele chama a si mesmo de rei), isto é, transgrediram-na, não lhe obedecendo, sabendo que é preciso obedecer antes a Deus que aos homens, sobretudo quando os homens mandam o contrário de Deus; e entregaram o próprio corpo ao perigo de morte e ao fogo, preferindo ser queimados a ofender a Deus, para não servirem supersticiosamente aos ídolos ou a um rei terreno: cumprindo aquela palavra do Deuteronômio: «Adorarás o Senhor, teu Deus, e só a ele servirás».", "link": "https://archive.org/details/operaomniainunum10deni", "original": "Et verbum regis Nabuchodonosor (se ipsum enim nominat regem) immutaverunt, id est, transgressi sunt, non ei obediendo, scientes quia obedire oportet Deo magis quam hominibus, potissime dum homines jubent contraria Deo : et tradiderunt corpora sua periculo mortis ac ignibus, malentes comburi quam Deum offendere, ne servirent idolis aut regi terreno superstitiose : illud Deuteronomii implentes : Dominum Deum tuum adorabis, et illi soli servies."},
+      {"id": "teodoreto-in-dan-3-96-rei-experimentou", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário a Daniel (Interpretatio in Danielem)", "passagem": "sobre Dn 3,96 (PG 81)", "texto": "E de fato aprendeu isto pela experiência: pois, depois de ter destruído os santuários de muitos chamados deuses, saqueado os seus tesouros, arrancado os altares e degolado os seus sacerdotes, não experimentou benefício divino algum; mas, quando se enfureceu contra os consagrados a Deus, viu não só o poder infinito de Deus, mas também a sua paciência indizível.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Danielem.pdf", "original": "Καὶ τῷ ὄντι τῇ πείρᾳ τοῦτο μεμάθηκεν· πολλῶν γὰρ καλουμένων θεῶν τὰ τεμένη καταλύσας, καὶ τὰ ταμεῖα συλήσας, βωμοὺς ἀνασπάσας, καὶ τοὺς ἱερωμένους αὐτῶν κατασφάξας, οὐδεμιᾶς θείας εὐεργεσίας ἐδέξατο πεῖραν· κατὰ δὲ τῶν τῷ Θεῷ ἀνακειμένων τῇ λύττῃ χρησάμενος, εἶδε τοῦ Θεοῦ καὶ τὴν ἄπειρον δύναμιν, καὶ τὴν μακροθυμίαν τὴν ἄῤῥητον·"}
+     ]
+    },
+    {
+     "id": "carta",
+     "titulo": "A carta do rei: a notícia de Deus chega a todos os povos",
+     "versiculos": [98, 99],
+     "itens": [
+      {"id": "crisostomo-eph-dn-3-99-carta-que-dissipa-trevas", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Homilias sobre a Carta aos Efésios (In epistulam ad Ephesios)", "passagem": "PG 62, 68 (PG 62, col. 68)", "texto": "Pois por causa deles o rei mandou logo um decreto com estas palavras: «Aprouve-me dar a conhecer os sinais e os prodígios que Deus fez para nos manifestar, como são grandes e poderosos». De modo que saíram irradiando uma luz mais brilhante, resplandecente já naqueles mesmos lugares, mas capaz sobretudo de se estender a toda parte pelas cartas do rei e de desfazer as trevas espalhadas por toda parte.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/", "original": "Διὰ γὰρ αὐτοὺς εὐθέως διάταγμα ἔπεμπεν ὁ βασιλεὺς ταῦτα ἔχον τὰ ῥήματα· Ἤρεσεν ἐναντίον ἐμοῦ τὰ σημεῖα καὶ τὰ τέρατα, ἃ ἐποίησεν ὁ Θεὸς δηλῶσαι ἡμῖν, ὡς μεγάλα καὶ ἰσχυρά. Ὥστε λαμπροτέραν ἐξῄεσαν ἀφιέντες ἀκτῖνα, φαιδρὰν μὲν οὖσαν καὶ ἐν αὐτοῖς τοῖς χωρίοις, μάλιστα δὲ πανταχοῦ ἐκταθῆναι δυναμένην διὰ τῶν γραμμάτων τῶν βασιλικῶν, καὶ λῦσαι τὸ πανταχοῦ τεταμένον σκότος."},
+      {"id": "dionisio-enarratio-dn3-98-as-tres-pazes", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário a Daniel (Enarratio in Danielem prophetam)", "passagem": "sobre Dn 3,98 (Opera omnia, t. 10, Montreuil, 1900)", "texto": "Há três pazes: a do coração, que é a tranquilidade da ordem e o repouso da mente em Deus; a do tempo, chamada exterior, que se conserva com os outros que poderiam ser adversários, como certa concórdia com eles; e a da eternidade, que se tem na pátria. Devemos desejar toda essa paz. […] Mas é sobretudo próprio dos prelados e dos príncipes procurar a paz dos súditos, sobretudo a espiritual, verdadeira, interior, e também a temporal, quanto for possível.", "link": "https://archive.org/details/operaomniainunum10deni", "original": "Est autem triplex pax, scilicet pectoris, quae est tranquillitas ordinis, et quietatio mentis in Deo ; pax temporis, quae exterior appellatur, et cum aliis qui adversari poterant, conservatur, utpote quaedam cum illis concordia ; et pax aeternitatis, quae habetur in patria. Omnem hanc pacem optare debemus. [...] Potissime autem praelatorum et principum est, pacem quaerere subditorum, potissime spiritualem, veram, internam, imo et temporalem, quantum fieri potest."}
+     ]
+    }
+   ]
+  }
+ },
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "dn-3-92-filho-dos-deuses",
+    "ref": "Dn 3,92",
+    "titulo": "Dn 3,92: «um filho dos deuses» ou «um filho de Deus»?",
+    "contexto": "Nabucodonosor vê na fornalha um quarto homem. O aramaico diz *bar elahin*, com «deuses» no plural, como nas outras falas dos reis pagãos (4,5 e 5,11: «o espírito dos deuses santos»); logo adiante (3,95) o próprio rei diz que Deus «enviou o seu anjo». A tradução grega de Teodocião, a Vulgata e o lecionário dizem «filho de Deus», e muitos Padres leem aqui o Filho de Deus.",
+    "opcoes": [
+     {"id": "a", "texto": "«o aspecto do quarto é semelhante ao de um filho dos deuses»", "nota": "O aramaico, na boca de um rei pagão; como «o espírito dos deuses santos» em 4,5.6.15 e 5,11.14.", "recomendada": true},
+     {"id": "b", "texto": "«o aspecto do quarto é semelhante ao de um filho de Deus»", "nota": "Como o grego, a Vulgata e o lecionário; é a forma que os Padres comentam."}
+    ]
+   }
+  ]
+ }
+}
