@@ -1,0 +1,41 @@
+{
+ "livro": "habacuc",
+ "cap": 3,
+ "estado": "em preparo",
+ "atualizado": "2026-12-30",
+ "trechos": [
+  {"id": "1", "titulo": "A oração de Habacuc", "de": 1},
+  {"id": "2", "titulo": "O Senhor vem salvar o seu povo", "de": 8},
+  {"id": "3", "titulo": "Eu me alegrarei no Senhor", "de": 17}
+ ],
+ "texto": [
+  {"s": "A oração de Habacuc"},
+  {"v": 1, "l": ["Oração do profeta Habacuc.", "No tom das lamentações."]},
+  {"v": 2, "l": ["Senhor, ouvi a tua fama;", "temi, Senhor, a tua obra.", "No meio dos anos, faze-a reviver;", "no meio dos anos, faze-a conhecer;", "na ira, lembra-te da misericórdia."], "np": 1},
+  {"v": 3, "l": ["Deus vem de Temã,", "o Santo, do monte Faran.", "A sua glória cobre os céus,", "e a terra está cheia do seu louvor."], "np": 1},
+  {"v": 4, "l": ["O seu esplendor é como a luz,", "raios saem das suas mãos:", "ali se esconde o seu poder."]},
+  {"v": 5, "l": ["Diante dele vai a peste,", "e a febre segue os seus passos."], "np": 1},
+  {"v": 6, "l": ["Ele para e mede a terra,", "olha e faz estremecer as nações.", "Os montes eternos se despedaçam,", "as colinas antigas se abaixam:", "são seus os caminhos eternos."]},
+  {"v": 7, "l": ["Vi na aflição as tendas de Cusã;", "tremem as lonas da terra de Madiã."], "np": 1},
+  {"s": "O Senhor vem salvar o seu povo"},
+  {"v": 8, "l": ["É contra os rios que te iras, Senhor,", "contra os rios o teu furor,", "contra o mar a tua indignação,", "quando montas os teus cavalos,", "os teus carros de salvação?"]},
+  {"v": 9, "l": ["Pões a descoberto o teu arco;", "juradas são as flechas da tua palavra.", "Fendes a terra com rios."]},
+  {"v": 10, "l": ["Os montes te viram e se contorceram;", "passou uma torrente de águas,", "o abismo fez ouvir a sua voz", "e ergueu ao alto as suas mãos."], "np": 1},
+  {"v": 11, "l": ["O sol e a lua pararam na sua morada,", "à luz das tuas flechas que voam,", "ao brilho da tua lança fulgurante."]},
+  {"v": 12, "l": ["Na tua indignação percorres a terra,", "na tua ira pisas as nações."], "np": 1},
+  {"v": 13, "l": ["Saíste para salvar o teu povo,", "para a salvação, com o teu ungido.", "Esmagaste a cabeça da casa do ímpio,", "desnudando-a dos alicerces até o pescoço."]},
+  {"v": 14, "l": ["Traspassaste com os seus próprios dardos", "a cabeça dos seus guerreiros,", "que vinham como um furacão para me dispersar;", "a sua alegria era como a de quem devora", "o pobre às escondidas."], "np": 1},
+  {"v": 15, "l": ["Pisaste o mar com os teus cavalos,", "o lodo das águas imensas."]},
+  {"v": 16, "l": ["Ouvi, e as minhas entranhas estremeceram;", "àquela voz tremeram os meus lábios.", "A podridão penetra nos meus ossos,", "e os meus passos vacilam debaixo de mim.", "Espero tranquilo o dia da angústia,", "que virá sobre o povo que nos ataca."], "np": 1},
+  {"s": "Eu me alegrarei no Senhor"},
+  {"v": 17, "l": ["Pois a figueira não florescerá,", "e não haverá fruto nas videiras;", "o fruto da oliveira falhará,", "e os campos não darão alimento;", "as ovelhas desaparecerão do redil,", "e não haverá bois nos estábulos."]},
+  {"v": 18, "l": ["Mas eu me alegrarei no Senhor,", "exultarei em Deus, meu salvador."], "np": 1},
+  {"v": 19, "l": ["O Senhor Deus é a minha força;", "ele torna os meus pés como os das corças", "e me faz andar sobre as minhas alturas.", "Ao mestre do coro. Com instrumentos de corda."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 3, "apos": "Faran", "texto": "Temã e Faran são regiões do sul, por onde Deus conduziu o povo depois do Sinai.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 7, "apos": "Cusã", "texto": "Povo vizinho de Madiã, no deserto do sul.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 19, "apos": "corda", "texto": "Esta indicação, como as dos Salmos, mostra que a oração era cantada no culto.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}

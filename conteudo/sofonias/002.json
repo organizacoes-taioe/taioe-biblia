@@ -1,0 +1,34 @@
+{
+ "livro": "sofonias",
+ "cap": 2,
+ "estado": "em preparo",
+ "atualizado": "2026-12-30",
+ "trechos": [
+  {"id": "1", "titulo": "Buscai o Senhor, humildes da terra", "de": 1},
+  {"id": "2", "titulo": "Contra os povos vizinhos", "de": 4}
+ ],
+ "texto": [
+  {"s": "Buscai o Senhor, humildes da terra"},
+  {"v": 1, "l": ["Reuni-vos, juntai-vos,", "nação indigna de amor,"]},
+  {"v": 2, "l": ["antes que nasça o decreto", "(como a palha, passa o dia),", "antes que venha sobre vós", "o ardor da ira do Senhor,", "antes que venha sobre vós", "o dia da ira do Senhor."]},
+  {"v": 3, "l": ["Buscai o Senhor,", "todos vós, humildes da terra,", "que cumpris os seus mandamentos;", "buscai a justiça, buscai a humildade;", "talvez fiqueis protegidos", "no dia da ira do Senhor."], "np": 1},
+  {"s": "Contra os povos vizinhos"},
+  {"v": 4, "l": ["Pois Gaza será abandonada,", "e Ascalon, devastada;", "Azoto será expulsa em pleno meio-dia,", "e Acaron será arrancada."]},
+  {"v": 5, "l": ["Ai de vós, que habitais a orla do mar,", "nação dos cereteus!", "A palavra do Senhor é contra vós,", "Canaã, terra dos filisteus:", "Eu te destruirei,", "e não restará um habitante."], "np": 1},
+  {"v": 6, "l": ["A orla do mar se tornará pastagem,", "cabanas de pastores e currais de ovelhas."]},
+  {"v": 7, "l": ["A orla do mar será", "para o resto da casa de Judá:", "ali apascentarão,", "nas casas de Ascalon se deitarão ao entardecer,", "pois o Senhor, seu Deus, os visitará", "e mudará a sua sorte."]},
+  {"v": 8, "l": ["Ouvi os insultos de Moab", "e os ultrajes dos amonitas,", "que insultaram o meu povo", "e se engrandeceram à custa do seu território."], "np": 1},
+  {"v": 9, "l": ["Por isso, pela minha vida,", "oráculo do Senhor dos exércitos, Deus de Israel,", "Moab se tornará como Sodoma,", "e os amonitas, como Gomorra:", "um domínio de espinhos, um monte de sal", "e um deserto para sempre;", "o resto do meu povo os saqueará,", "e os sobreviventes da minha nação os possuirão."]},
+  {"v": 10, "l": ["Isto lhes acontecerá por causa do seu orgulho,", "porque insultaram e se engrandeceram", "contra o povo do Senhor dos exércitos."], "np": 1},
+  {"v": 11, "l": ["O Senhor será terrível contra eles,", "pois aniquilará todos os deuses da terra;", "e diante dele se prostrarão,", "cada uma no seu lugar,", "todas as ilhas das nações."]},
+  {"v": 12, "l": ["Também vós, etíopes,", "sereis mortos pela minha espada."], "np": 1},
+  {"v": 13, "l": ["Ele estenderá a mão contra o norte", "e destruirá a Assíria;", "fará de Nínive uma desolação,", "árida como o deserto."], "np": 1},
+  {"v": 14, "l": ["No meio dela se deitarão os rebanhos,", "animais de toda espécie;", "o pelicano e o ouriço", "passarão a noite nos seus capitéis;", "uma voz cantará na janela,", "haverá ruína na soleira,", "pois o madeiramento de cedro foi posto a nu."]},
+  {"v": 15, "l": ["Esta é a cidade alegre,", "que vivia tranquila,", "que dizia no seu coração:", "Eu, e mais ninguém!", "Como se tornou um deserto,", "um covil de feras!", "Todo aquele que passar por ela", "assobiará e agitará a mão."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 5, "apos": "cereteus", "texto": "Grupo dos filisteus, vindo de Creta.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 11, "apos": "nações", "texto": "Os povos distantes, até as costas do Mediterrâneo.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}

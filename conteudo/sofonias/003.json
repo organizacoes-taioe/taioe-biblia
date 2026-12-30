@@ -1,0 +1,40 @@
+{
+ "livro": "sofonias",
+ "cap": 3,
+ "estado": "em preparo",
+ "atualizado": "2026-12-30",
+ "trechos": [
+  {"id": "1", "titulo": "Ai da cidade rebelde", "de": 1},
+  {"id": "2", "titulo": "Um povo pobre e humilde", "de": 9},
+  {"id": "3", "titulo": "Alegra-te, filha de Sião", "de": 14}
+ ],
+ "texto": [
+  {"s": "Ai da cidade rebelde"},
+  {"v": 1, "l": ["Ai da cidade rebelde e manchada,", "da cidade opressora!"]},
+  {"v": 2, "l": ["Não ouviu a voz,", "não aceitou a correção;", "não confiou no Senhor,", "não se aproximou do seu Deus."]},
+  {"v": 3, "l": ["Os seus chefes, no meio dela,", "são leões que rugem;", "os seus juízes são lobos da tarde,", "que não deixam nem um osso para a manhã."], "np": 1},
+  {"v": 4, "l": ["Os seus profetas são fanfarrões,", "homens traiçoeiros;", "os seus sacerdotes profanaram o que é santo,", "violaram a lei."]},
+  {"v": 5, "l": ["O Senhor, que é justo, está no meio dela,", "não comete injustiça;", "manhã após manhã ele dá o seu julgamento,", "como a luz que não falta;", "mas o iníquo não conhece a vergonha."], "np": 1},
+  {"v": 6, "l": ["Exterminei nações,", "as suas torres foram arrasadas;", "deixei desertas as suas ruas,", "sem ninguém que passe;", "as suas cidades foram devastadas,", "sem restar um homem, nem um habitante."], "np": 1},
+  {"v": 7, "l": ["Eu disse: Agora tu me temerás,", "aceitarás a correção!", "A sua morada não será destruída,", "apesar de tudo com que a castiguei.", "Mas eles se apressaram a corromper", "todas as suas ações."]},
+  {"v": 8, "l": ["Por isso espera por mim,", "oráculo do Senhor,", "no dia em que eu me levantar para a presa;", "pois decidi reunir as nações", "e juntar os reinos,", "para derramar sobre eles a minha indignação,", "todo o ardor da minha ira;", "pois no fogo do meu zelo", "toda a terra será devorada."], "np": 1},
+  {"s": "Um povo pobre e humilde"},
+  {"v": 9, "l": ["Então darei aos povos", "lábios puros,", "para que todos invoquem o nome do Senhor", "e o sirvam ombro a ombro."]},
+  {"v": 10, "l": ["De além dos rios da Etiópia,", "os que me suplicam,", "os filhos dos meus dispersos,", "me trarão ofertas."]},
+  {"v": 11, "l": ["Naquele dia não serás envergonhada", "por todas as tuas ações,", "com as quais te rebelaste contra mim;", "pois então tirarei do meio de ti", "os teus orgulhosos fanfarrões,", "e não voltarás a te exaltar", "no meu monte santo."], "np": 1},
+  {"v": 12, "l": ["Deixarei no meio de ti", "um povo pobre e humilde.", "E o resto de Israel", "esperará no nome do Senhor."]},
+  {"v": 13, "l": ["Não cometerão injustiça", "nem dirão mentira;", "não se encontrará na sua boca", "língua enganadora;", "pois apascentarão e repousarão,", "e não haverá quem os assuste."]},
+  {"s": "Alegra-te, filha de Sião"},
+  {"v": 14, "l": ["Canta louvores, filha de Sião;", "aclama, Israel!", "Alegra-te e exulta de todo o coração,", "filha de Jerusalém!"]},
+  {"v": 15, "l": ["O Senhor revogou a tua sentença,", "afastou os teus inimigos;", "o rei de Israel, o Senhor, está no meio de ti,", "não temerás mais nenhum mal."]},
+  {"v": 16, "l": ["Naquele dia se dirá a Jerusalém:", "Não temas, Sião;", "não desfaleçam as tuas mãos!"], "np": 1},
+  {"v": 17, "l": ["O Senhor, teu Deus, está no meio de ti,", "ele, o valente, te salvará;", "ele se alegrará por ti com alegria,", "ficará em silêncio no seu amor,", "exultará por ti com cantos de louvor."]},
+  {"v": 18, "l": ["Reunirei os que estão aflitos, longe das festas:", "eram dos teus;", "o opróbrio pesava sobre ela."], "np": 1},
+  {"v": 19, "l": ["Eis que naquele tempo", "agirei contra todos os que te oprimem;", "salvarei a que manca", "e reunirei a que tinha sido expulsa;", "e lhes darei louvor e renome", "em toda a terra da sua vergonha,"]},
+  {"v": 20, "l": ["naquele tempo em que vos reconduzirei,", "no tempo em que vos reunirei.", "Pois farei de vós motivo de renome e de louvor", "entre todos os povos da terra,", "quando eu mudar a vossa sorte", "diante dos vossos olhos,", "diz o Senhor."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 14, "apos": "Sião", "texto": "O anjo saúda Maria com um convite parecido à alegria (Lc 1,28).", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}

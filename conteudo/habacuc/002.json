@@ -1,0 +1,54 @@
+{
+ "livro": "habacuc",
+ "cap": 2,
+ "estado": "em preparo",
+ "atualizado": "2026-12-30",
+ "trechos": [
+  {"id": "1", "titulo": "O justo viverá pela sua fé", "de": 1},
+  {"id": "2", "titulo": "Cinco ais contra o opressor", "de": 5}
+ ],
+ "texto": [
+  {"s": "O justo viverá pela sua fé"},
+  {"v": 1, "l": ["Ficarei de pé no meu posto de guarda", "e me colocarei sobre a torre de vigia;", "ficarei atento para ver o que ele me dirá", "e o que responderei sobre a minha queixa."]},
+  {"v": 2, "l": ["O Senhor me respondeu e disse:", "Escreve a visão", "e grava-a com clareza em tábuas,", "para que se possa ler de corrida."], "np": 1},
+  {"v": 3, "l": ["Pois a visão ainda espera o tempo marcado;", "ela anseia pelo fim e não mentirá;", "se demorar, espera por ela,", "porque certamente virá e não tardará."]},
+  {"v": 4, "l": ["Eis o orgulhoso: não é reta nele a sua alma;", "mas o justo viverá pela sua fé."], "np": 1},
+  {"s": "Cinco ais contra o opressor"},
+  {"v": 5, "l": ["Na verdade, o vinho é traiçoeiro;", "o homem soberbo não terá repouso:", "ele escancara a goela como a morada dos mortos", "e é insaciável como a morte;", "reúne para si todas as nações", "e ajunta para si todos os povos."]},
+  {"v": 6, "l": ["Não farão todos estes uma sátira contra ele,", "com enigmas e zombarias? Dirão:", "Ai de quem acumula o que não é seu", "(até quando?)", "e se carrega de penhores!"], "np": 1},
+  {"v": 7, "l": ["Não se levantarão de repente os que te morderão,", "não despertarão os que te farão tremer,", "e não serás a presa deles?"]},
+  {"v": 8, "l": ["Porque despojaste muitas nações,", "todos os que restarem dos povos te despojarão,", "por causa do sangue humano derramado", "e da violência contra a terra,", "contra a cidade e todos os seus habitantes."]},
+  {"v": 9, "l": ["Ai de quem junta lucros injustos para a sua casa,", "para pôr o seu ninho no alto", "e escapar das garras da desgraça!"], "np": 1},
+  {"v": 10, "l": ["Planejaste a vergonha da tua casa,", "exterminando muitos povos,", "e pecaste contra a tua própria vida."]},
+  {"v": 11, "l": ["Pois a pedra gritará do muro,", "e a viga do madeiramento lhe responderá."]},
+  {"v": 12, "l": ["Ai de quem edifica uma cidade com sangue", "e funda uma cidade sobre a iniquidade!"], "np": 1},
+  {"v": 13, "l": ["Não vem do Senhor dos exércitos", "que os povos se cansem para o fogo", "e as nações se fatiguem por nada?"]},
+  {"v": 14, "l": ["Pois a terra se encherá do conhecimento da glória do Senhor,", "como as águas cobrem o mar."]},
+  {"v": 15, "l": ["Ai de quem dá de beber ao seu próximo,", "derramando o teu veneno até o embriagar,", "para contemplar a sua nudez!"], "np": 1},
+  {"v": 16, "l": ["Tu te fartaste de ignomínia, em vez de glória;", "bebe também tu e mostra a tua nudez!", "A ti chegará o cálice da mão direita do Senhor,", "e a ignomínia cobrirá a tua glória."]},
+  {"v": 17, "l": ["Pois a violência feita ao Líbano te cobrirá,", "e o massacre dos animais te aterrorizará,", "por causa do sangue humano derramado", "e da violência contra a terra,", "contra a cidade e todos os seus habitantes."]},
+  {"v": 18, "l": ["De que serve a imagem esculpida", "que o seu artífice esculpiu,", "ou a imagem de metal fundido, mestra de mentira,", "para que o artífice confie na sua obra,", "fabricando ídolos mudos?"], "np": 1},
+  {"v": 19, "l": ["Ai de quem diz à madeira: Desperta!", "E à pedra muda: Levanta-te!", "Poderá ela ensinar?", "Está coberta de ouro e de prata,", "mas não há nenhum sopro de vida dentro dela."]},
+  {"v": 20, "l": ["Mas o Senhor está no seu santo templo:", "silêncio diante dele, toda a terra!"], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 4, "apos": "fé", "texto": "São Paulo cita esta frase para mostrar que o homem é justificado pela fé (Rm 1,17; Gl 3,11).", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 7, "apos": "morderão", "texto": "Em hebraico, a mesma palavra designa os credores que cobram juros.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 17, "apos": "Líbano", "texto": "Os conquistadores devastavam as suas florestas de cedros.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {},
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "hab-2-4-fe-ou-fidelidade",
+    "ref": "Hab 2,4",
+    "titulo": "Hab 2,4: «fé» ou «fidelidade»?",
+    "contexto": "A palavra hebraica («emuná») quer dizer fidelidade, firmeza, e assim está traduzida no resto da Bíblia Taioé. Mas São Paulo cita este versículo para falar da fé que justifica (Rm 1,17; Gl 3,11), e a Bíblia grega, a Vulgata e a Nova Vulgata dizem «fé». Os Padres comentam sempre a fé.",
+    "opcoes": [
+     {"id": "a", "texto": "«o justo viverá pela sua fé»", "nota": "Mantém o laço com São Paulo e com os comentários.", "recomendada": true},
+     {"id": "b", "texto": "«o justo viverá pela sua fidelidade»", "nota": "Mais perto do hebraico, e igual ao resto da nossa Bíblia; perde o laço com São Paulo."}
+    ]
+   }
+  ]
+ }
+}

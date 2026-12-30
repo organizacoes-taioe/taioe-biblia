@@ -1,0 +1,39 @@
+{
+ "livro": "habacuc",
+ "cap": 1,
+ "estado": "em preparo",
+ "atualizado": "2026-12-30",
+ "trechos": [
+  {"id": "1", "titulo": "Até quando, Senhor?", "de": 1},
+  {"id": "2", "titulo": "O Senhor suscita os caldeus", "de": 5},
+  {"id": "3", "titulo": "Por que te calas diante do ímpio?", "de": 12}
+ ],
+ "texto": [
+  {"s": "Até quando, Senhor?"},
+  {"v": 1, "t": "Oráculo que o profeta Habacuc recebeu em visão."},
+  {"v": 2, "l": ["Até quando, Senhor, clamarei,", "e tu não ouvirás?", "Gritarei a ti: Violência!", "E tu não salvarás?"], "np": 1},
+  {"v": 3, "l": ["Por que me fazes ver a iniquidade", "e contemplas a opressão?", "Diante de mim há devastação e violência,", "surgem disputas e se levantam contendas."]},
+  {"v": 4, "l": ["Por isso a lei perde a força,", "e o direito nunca chega a prevalecer.", "Porque o ímpio prevalece contra o justo,", "por isso sai um direito torcido."], "np": 1},
+  {"s": "O Senhor suscita os caldeus"},
+  {"v": 5, "l": ["Olhai para as nações e vede,", "admirai-vos e ficai assombrados,", "pois nos vossos dias se realiza uma obra", "em que não acreditareis, quando for contada."]},
+  {"v": 6, "l": ["Pois eis que vou suscitar os caldeus,", "nação cruel e impetuosa,", "que percorre a vastidão da terra", "para se apoderar de moradas que não são suas."]},
+  {"v": 7, "l": ["Ela é terrível e temível;", "dela mesma procedem", "o seu direito e a sua grandeza."]},
+  {"v": 8, "l": ["Os seus cavalos são mais velozes que os leopardos", "e mais ferozes que os lobos da tarde;", "os seus cavaleiros galopam,", "os seus cavaleiros vêm de longe,", "voam como a águia", "que se lança para devorar."], "np": 1},
+  {"v": 9, "l": ["Todos vêm para a violência,", "com o rosto voltado para a frente,", "e juntam prisioneiros como areia."]},
+  {"v": 10, "l": ["Ela zomba dos reis,", "ri-se dos poderosos;", "ri-se de todas as fortalezas:", "amontoa terra e as toma."], "np": 1},
+  {"v": 11, "l": ["Depois passa como o vento e vai adiante,", "mas é culpada:", "a sua força é o seu deus."]},
+  {"s": "Por que te calas diante do ímpio?"},
+  {"v": 12, "l": ["Não és tu, desde o princípio, o Senhor,", "meu Deus, meu Santo? Não morreremos!", "Senhor, tu a puseste para o julgamento;", "ó Rocha, tu a firmaste para castigar."]},
+  {"v": 13, "l": ["Os teus olhos são puros demais para ver o mal,", "e não podes contemplar a opressão.", "Por que contemplas os traidores", "e te calas, quando o ímpio devora", "quem é mais justo do que ele?"]},
+  {"v": 14, "l": ["Tratas os homens como os peixes do mar,", "como os répteis, que não têm chefe."], "np": 1},
+  {"v": 15, "l": ["Ele os pesca a todos com o anzol,", "arrasta-os com a sua rede", "e os junta na sua tarrafa;", "por isso se alegra e exulta."]},
+  {"v": 16, "l": ["Por isso oferece sacrifícios à sua rede", "e queima incenso à sua tarrafa,", "pois por meio delas a sua porção é farta,", "e o seu alimento, gordo."]},
+  {"v": 17, "l": ["Acaso por isso continuará a esvaziar a sua rede", "e a matar sempre as nações, sem piedade?"], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "Habacuc profetizou por volta de 600 a.C., quando os babilônios se tornavam senhores do Oriente. O livro é um diálogo com Deus sobre o triunfo do mal no mundo.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 6, "apos": "caldeus", "texto": "Os babilônios, que destruíram Jerusalém em 587 a.C.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 16, "apos": "tarrafa", "texto": "O conquistador adora as próprias armas.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}
