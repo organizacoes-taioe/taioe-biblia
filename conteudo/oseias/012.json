@@ -4,196 +4,170 @@
  "estado": "em preparo",
  "atualizado": "2026-12-30",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "Jacó lutou com Deus",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "Efraim e a balança falsa",
-   "de": 8
-  }
+  {"id": "1", "titulo": "Jacó lutou com Deus", "de": 1},
+  {"id": "2", "titulo": "Efraim e a balança falsa", "de": 8}
  ],
  "texto": [
-  {
-   "s": "Jacó lutou com Deus"
-  },
-  {
-   "v": 1,
-   "l": [
-    "Efraim me cercou de mentiras,",
-    "e a casa de Israel, de enganos;",
-    "mas Judá ainda caminha com Deus",
-    "e é fiel ao Santo."
-   ]
-  },
-  {
-   "v": 2,
-   "l": [
-    "Efraim se alimenta de vento",
-    "e corre o dia todo atrás do vento do oriente;",
-    "multiplica a mentira e a violência,",
-    "faz aliança com a Assíria",
-    "e leva azeite ao Egito."
-   ]
-  },
-  {
-   "v": 3,
-   "l": [
-    "O Senhor tem uma contenda com Judá",
-    "e vai castigar Jacó segundo os seus caminhos;",
-    "ele lhe retribuirá segundo as suas obras."
-   ],
-   "np": 1
-  },
-  {
-   "v": 4,
-   "l": [
-    "No ventre materno, suplantou o seu irmão",
-    "e, na sua força, lutou com Deus."
-   ]
-  },
-  {
-   "v": 5,
-   "l": [
-    "Lutou com o anjo e venceu;",
-    "chorou e lhe pediu graça.",
-    "Em Betel o encontrou,",
-    "e ali ele falou conosco,"
-   ]
-  },
-  {
-   "v": 6,
-   "l": [
-    "o Senhor, o Deus dos exércitos:",
-    "Senhor é o seu nome."
-   ]
-  },
-  {
-   "v": 7,
-   "l": [
-    "Tu, pois, volta para o teu Deus;",
-    "guarda a misericórdia e o direito",
-    "e espera sempre no teu Deus."
-   ]
-  },
-  {
-   "s": "Efraim e a balança falsa"
-  },
-  {
-   "v": 8,
-   "l": [
-    "Canaã tem na mão uma balança falsa;",
-    "gosta de explorar."
-   ]
-  },
-  {
-   "v": 9,
-   "l": [
-    "Efraim disse: Sim, eu me enriqueci,",
-    "ganhei uma fortuna;",
-    "em todo o meu trabalho não encontrarão",
-    "culpa que seja pecado."
-   ]
-  },
-  {
-   "v": 10,
-   "l": [
-    "Mas eu sou o Senhor, teu Deus,",
-    "desde a terra do Egito;",
-    "ainda te farei habitar em tendas,",
-    "como nos dias da festa."
-   ]
-  },
-  {
-   "v": 11,
-   "l": [
-    "Falei aos profetas,",
-    "multipliquei as visões",
-    "e por meio dos profetas falei em parábolas."
-   ]
-  },
-  {
-   "v": 12,
-   "l": [
-    "Se Galaad é iniquidade,",
-    "eles se tornaram nada;",
-    "em Guilgal ofereciam touros em sacrifício;",
-    "também os seus altares serão como montes de pedras",
-    "nos sulcos do campo."
-   ],
-   "np": 1
-  },
-  {
-   "v": 13,
-   "l": [
-    "Jacó fugiu para os campos de Aram;",
-    "Israel serviu por uma mulher",
-    "e por uma mulher guardou rebanhos."
-   ],
-   "np": 1
-  },
-  {
-   "v": 14,
-   "l": [
-    "Mas por meio de um profeta o Senhor",
-    "fez Israel subir do Egito,",
-    "e por meio de um profeta ele foi guardado."
-   ]
-  },
-  {
-   "v": 15,
-   "l": [
-    "Efraim provocou amargamente a sua ira;",
-    "o seu Senhor deixará sobre ele",
-    "o sangue que derramou",
-    "e lhe retribuirá os seus ultrajes."
-   ]
-  }
+  {"s": "Jacó lutou com Deus"},
+  {"v": 1, "l": ["Efraim me cercou de mentiras,", "e a casa de Israel, de enganos;", "mas Judá ainda caminha com Deus", "e é fiel ao Santo."]},
+  {"v": 2, "l": ["Efraim se alimenta de vento", "e corre o dia todo atrás do vento do oriente;", "multiplica a mentira e a violência,", "faz aliança com a Assíria", "e leva azeite ao Egito."]},
+  {"v": 3, "l": ["O Senhor tem uma contenda com Judá", "e vai castigar Jacó segundo os seus caminhos;", "ele lhe retribuirá segundo as suas obras."], "np": 1},
+  {"v": 4, "l": ["No ventre materno, suplantou o seu irmão", "e, na sua força, lutou com Deus."]},
+  {"v": 5, "l": ["Lutou com o anjo e venceu;", "chorou e lhe pediu graça.", "Em Betel o encontrou,", "e ali ele falou conosco,"]},
+  {"v": 6, "l": ["o Senhor, o Deus dos exércitos:", "Senhor é o seu nome."]},
+  {"v": 7, "l": ["Tu, pois, volta para o teu Deus;", "guarda a misericórdia e o direito", "e espera sempre no teu Deus."]},
+  {"s": "Efraim e a balança falsa"},
+  {"v": 8, "l": ["Canaã tem na mão uma balança falsa;", "gosta de explorar."]},
+  {"v": 9, "l": ["Efraim disse: Sim, eu me enriqueci,", "ganhei uma fortuna;", "em todo o meu trabalho não encontrarão", "culpa que seja pecado."]},
+  {"v": 10, "l": ["Mas eu sou o Senhor, teu Deus,", "desde a terra do Egito;", "ainda te farei habitar em tendas,", "como nos dias da festa."]},
+  {"v": 11, "l": ["Falei aos profetas,", "multipliquei as visões", "e por meio dos profetas falei em parábolas."]},
+  {"v": 12, "l": ["Se Galaad é iniquidade,", "eles se tornaram nada;", "em Guilgal ofereciam touros em sacrifício;", "também os seus altares serão como montes de pedras", "nos sulcos do campo."], "np": 1},
+  {"v": 13, "l": ["Jacó fugiu para os campos de Aram;", "Israel serviu por uma mulher", "e por uma mulher guardou rebanhos."], "np": 1},
+  {"v": 14, "l": ["Mas por meio de um profeta o Senhor", "fez Israel subir do Egito,", "e por meio de um profeta ele foi guardado."]},
+  {"v": 15, "l": ["Efraim provocou amargamente a sua ira;", "o seu Senhor deixará sobre ele", "o sangue que derramou", "e lhe retribuirá os seus ultrajes."]}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "texto": "Em outras Bíblias, este versículo é o 11,12, e a numeração deste capítulo diminui de uma unidade.",
-   "origem": "projeto antigo, revista: só a redação"
-  },
-  {
-   "id": "n02",
-   "v": 4,
-   "apos": "Deus",
-   "texto": "Jacó nasceu segurando o calcanhar de Esaú, o seu irmão gêmeo (Gênesis 25,26). Anos depois, lutou uma noite inteira com um desconhecido, que lhe deu o nome de Israel (Gênesis 32,25-31).",
-   "origem": "projeto antigo, revista: conta as cenas"
-  },
-  {
-   "id": "n03",
-   "v": 8,
-   "apos": "Canaã",
-   "texto": "Aqui, o próprio Israel, que negocia como os cananeus, conhecidos como mercadores.",
-   "origem": "projeto antigo, revista"
-  },
-  {
-   "id": "n04",
-   "v": 10,
-   "apos": "festa",
-   "texto": "Na festa das Tendas, Israel morava sete dias em cabanas, em memória dos anos do deserto (Levítico 23,42-43).",
-   "origem": "projeto antigo, revista: o costume"
-  },
-  {
-   "id": "n05",
-   "v": 13,
-   "apos": "rebanhos",
-   "texto": "Para casar com Raquel, Jacó cuidou durante catorze anos dos rebanhos de Labão (Gênesis 29,18-30).",
-   "origem": "projeto antigo, revista: conta a cena"
-  },
-  {
-   "id": "n06",
-   "v": 14,
-   "apos": "profeta",
-   "texto": "Moisés.",
-   "origem": "projeto antigo, revista"
-  }
+  {"id": "n01", "v": 1, "texto": "Em outras Bíblias, este versículo é o 11,12, e a numeração deste capítulo diminui de uma unidade.", "origem": "projeto antigo, revista: só a redação"},
+  {"id": "n02", "v": 4, "apos": "Deus", "texto": "Jacó nasceu segurando o calcanhar de Esaú, o seu irmão gêmeo (Gênesis 25,26). Anos depois, lutou uma noite inteira com um desconhecido, que lhe deu o nome de Israel (Gênesis 32,25-31).", "origem": "projeto antigo, revista: conta as cenas"},
+  {"id": "n03", "v": 8, "apos": "Canaã", "texto": "Aqui, o próprio Israel, que negocia como os cananeus, conhecidos como mercadores.", "origem": "projeto antigo, revista"},
+  {"id": "n04", "v": 10, "apos": "festa", "texto": "Na festa das Tendas, Israel morava sete dias em cabanas, em memória dos anos do deserto (Levítico 23,42-43).", "origem": "projeto antigo, revista: o costume"},
+  {"id": "n05", "v": 13, "apos": "rebanhos", "texto": "Para casar com Raquel, Jacó cuidou durante catorze anos dos rebanhos de Labão (Gênesis 29,18-30).", "origem": "projeto antigo, revista: conta a cena"},
+  {"id": "n06", "v": 14, "apos": "profeta", "texto": "Moisés.", "origem": "projeto antigo, revista"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "fiel",
+     "titulo": "«Judá ainda caminha com Deus»: a humildade de quem é fiel",
+     "versiculos": [1],
+     "itens": [
+      {"id": "jeronimo-os12-1-juda-fiel-humilde", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Oseias (Commentaria in Osee)", "passagem": "sobre Os 12,1 (Patrologia Latina)", "texto": "Judá, porém, isto é, o homem da Igreja, não se ensoberbece, não se incha com o orgulho dos hereges, mas se humilha com Deus, e com o coro dos santos é fiel e robusto, enquanto edifica a sua casa sobre a pedra, que nenhuma tempestade abala.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInOs2", "original": "Judas autem, hoc est, vir ecclesiasticus, non superbit, non inflatur tumore haeretico, sed humiliatur cum Deo, et cum sanctorum choro fidelis est et robustus: dum aedificat domum suam super petram, quae nulla tempestate quatiatur."}
+     ]
+    },
+    {
+     "id": "vento",
+     "titulo": "«Alimenta-se de vento»: a esperança posta no que é vão",
+     "versiculos": [2],
+     "itens": [
+      {"id": "jeronimo-os12-2-apascentar-vento", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Oseias (Commentaria in Osee)", "passagem": "sobre Os 12,2 (Patrologia Latina)", "texto": "A história sagrada conta que Menaém, rei de Israel, tendo feito a paz com o assírio, pediu auxílio aos egípcios, e é o que agora se diz: «Efraim se alimenta de vento», isto é, engana-se com uma esperança vã, segue o calor ardente, vai para o sul, e o dia todo não faz outra coisa senão iludir a si mesmo. E, enquanto corre de um lado para outro, prepara a devastação e a ruína das suas cidades.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInOs2", "original": "Sacra narrat historia, Manahen regem Israel, pace facta cum Assur, ab Aegyptiis auxilium postulasse, 134 et hoc est quod nunc dicitur, Ephraim pascere ventos, id est, spe vana se decipere, sequique καύσωνα, hoc est, aestum, et ire ad Meridiem, nihilque aliud agere tota die nisi sibi illudere. Et dum huc illucque discurrat, vastitatem et eversionem suis urbibus praeparare."},
+      {"id": "lapide-os12-2-apascentar-o-vento", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário aos Profetas Menores (Commentaria in duodecim prophetas minores)", "passagem": "sobre Os 12,2 (Vivès)", "texto": "Ele faz como um pastor que quisesse apascentar o vento como se fosse o seu rebanho, para com ele se alimentar e sustentar: coisa vã e nociva.", "link": "https://archive.org/details/commentariainscr13lapi", "original": "perinde enim facit, ac si pastor ventum, velut gregem suum vellet pascere, ut eo se aleret et sustentaret : hoc enim futile est et noxium"},
+      {"id": "tomas-cist-cantico-os12-2-vento-da-tentacao", "autor": "Tomás Cisterciense", "sobre": "monge cisterciense (século XII), autor de um comentário ao Cântico dos Cânticos", "obra": "Comentário ao Cântico dos Cânticos (Commentaria in Cantica canticorum)", "passagem": "livro IV, sobre Os 12,2 (Patrologia Latina)", "texto": "O vento da sugestão do demônio se introduz invisivelmente em todo o corpo, isto é, na intenção, e derruba a boa intenção, se há alguma. Faz isto às vezes naqueles que de boa vontade seguem a tentação e com ela brincam; por isso se diz: «Efraim se alimenta de vento».", "link": "https://mlat.uzh.ch/browser?idno=11703", "original": "[...] toti corpori, id est intentioni ventus diabolicae suggestionis invisibiliter se ingerit, et intentionem bonam, si qua est, subvertit. Hoc facit aliquando iis qui libenter sequuntur tentationem et ei colludunt; unde dicitur: « Ephraim pascit ventum."}
+     ]
+    },
+    {
+     "id": "luta",
+     "titulo": "«Lutou com Deus»: Jacó, exemplo de quem vence o mal",
+     "versiculos": [4],
+     "itens": [
+      {"id": "teodoreto-os12-4-jaco-vence-para-perder-o-medo", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário aos Doze Profetas (Interpretatio in XII prophetas)", "passagem": "sobre Os 12,4-5 (Patrologia Graeca)", "texto": "Passando o tempo e chegado à idade adulta, distinguiu-se tanto nas fadigas da virtude que atraiu a providência divina. E uma vez, temendo a chegada de Esaú e suplicando a Deus, não apenas recebeu dele o auxílio, mas pareceu lutar de noite com o que lhe aparecia e colher a vitória, para expulsar o medo da mente, considerando que quem pareceu vencer a Deus não seria vencido pelos homens.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf", "original": "Καὶ τοῦ χρόνου δὲ προελθόντος εἰς ἄνδρα τελέ σας, οὕτως ἐν τοῖς τῆς ἀρετῆς διέπρεψε πόνοις, ὡς καὶ τὴν θείαν προμήθειαν ἐπισπάσασθαι, καί ποτε δείσας τὴν ἄφιξιν τοῦ Ἡσαῦ, καὶ τὸν Θεὸν ἀντιβολή σας, οὐχ ἁπλῶς τῆς ἐκεῖθεν ἐπικουρίας ἀπήλαυσεν, ἀλλὰ καὶ παλαίειν ἔδοξε νύκτωρ ὀφθέντι, καὶ δρέ πεσθαι τὴν νίκην, ἵνα τὸ δέος τῆς διανοίας ἐκβάλῃ, λογισάμενος ὡς ὁ τοῦ Θεοῦ περιγενέσθαι δόξας, ὑπ' ἀνθρώπων οὐχ ἡττηθήσεται."},
+      {"id": "didimo-salmos-os12-4-jaco-suplantador-da-maldade", "autor": "Dídimo, o Cego", "sobre": "mestre da escola de Alexandria (c. 313–398), escritor eclesiástico", "obra": "Comentário aos Salmos (Commentarii in Psalmos)", "passagem": "sobre Os 12,4", "texto": "Recebemos aqui o patriarca Jacó e dizemos: porque ele se tornou suplantador, e dessa façanha recebeu o nome, todos os que suplantam a maldade, superando as potências adversárias, que são malignos inimigos, esses são Jacó. Com efeito, Oseias o pôs entre as suas proezas, dizendo: «No ventre suplantou o seu irmão, e foi forte com Deus e pôde». Ser forte com Deus e poder é uma grande proeza.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Didymus%20the%20Blind_PG%2039/Commentarii%20in%20Psalmos.pdf", "original": "καὶ λαμβάνομεν ἐνταῦθα τὸν Ἰακὼβ τὸν πατριάρχην καὶ λέγομεν ὅτι· ἐπειδὴ οὗτος πτερνιστὴς γέγονεν καὶ ἐκ τούτου τοῦ κατορθώματος τὴν προσηγορίαν ἔσχεν, πάντες οἱ πτερνίζοντες τὴν κακίαν περιγινόμενοι τῶν ἀντικειμένων δυνάμεων, πονηρῶν ἀντιπάλων οὐσῶν, οὗτοι Ἰακώβ εἰσιν· ἐν τοῖς ἀνδραγαθήμασιν γὰρ αὐτοῦ ὁ Ὡσηὲ ἔταξεν τοῦτο λέγων ὅτι· \"ἐν τῇ κοιλίᾳ ἐπτέρνισεν τὸν ἀδελφὸν αὐτοῦ καὶ ἐνίσχυσεν μετὰ θεοῦ καὶ ἠδυνάσθη\". τὸ ἐνισχῦσαι μετὰ θεοῦ καὶ δυνηθῆναι μέγα ἀνδραγάθημά ἐστιν."},
+      {"id": "cirilo-os12-4-suplantar-o-pecado", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário aos Doze Profetas (Commentarius in XII prophetas)", "passagem": "sobre Os 12,4-5 (Patrologia Graeca)", "texto": "Jacó foi suplantador desde o ventre; vós, porém, sois sempre suplantados, e não suplantais o pecado. Ele era dedicadíssimo ao trabalho, ilustre pelos suores e sincero para com Deus.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20xii%20prophetas%20minores.pdf", "original": "Οὐκοῦν ἦν μὲν ἐκ μήτρας πτερνιστὴς Ἰακώβ, ὑμεῖς δὲ ἀεὶ πτερνίζεσθε, καὶ οὐ πτερνίζετε μᾶλλον τὴν ἁμαρτίαν. καὶ φιλοπονώτατος μὲν ἐκεῖνος, καὶ ἐν ἱδρῶσιν εὐδόκιμος καὶ γνήσιος πρὸς Θεόν"}
+     ]
+    },
+    {
+     "id": "lagrimas",
+     "titulo": "«Chorou e lhe pediu graça»: as lágrimas que vencem a Deus",
+     "versiculos": [5],
+     "itens": [
+      {"id": "ruperto-morte-os12-5-lagrimas-sao-forca", "autor": "Ruperto de Deutz", "sobre": "abade beneditino (c. 1075–1129), teólogo", "obra": "Sobre a meditação da morte (De meditatione mortis)", "passagem": "livro II, cap. 5, sobre Os 12,5 (Patrologia Latina)", "texto": "Com que força Jacó foi forte contra o Senhor? Como prevaleceu? Sem dúvida, o choro foi a sua força: chorando prevaleceu, como a Escritura verdadeira o exprime com mais clareza em Oseias. Pois, depois de dizer: «Na sua força foi dirigido com o anjo, e prevaleceu contra o anjo, foi fortalecido», acrescenta logo: «Chorou e lhe suplicou».", "link": "https://mlat.uzh.ch/browser?idno=10900", "original": "Quali enim fortitudine Jacob contra Dominum fortis fuit? Quomodo invaluit? Nimirum fletus fortitudo ejus fuit, flendo invaluit, sicut in Osee Scriptura veridica manifestius exprimit. Cum enim dixisset: In fortitudine sua directus cum angelo, et invaluit ad angelum, confortatus est. protinus addit: Flevit et rogavit eum"},
+      {"id": "gerhoh-epistola-os12-5-luta-da-fe-nas-promessas", "autor": "Gerhoh de Reichersberg", "sobre": "cônego regular, preboste de Reichersberg (1093–1169); escritor eclesiástico, não canonizado", "obra": "Cartas (Epistolae)", "passagem": "carta 26, sobre a luta de Jacó (Patrologia Latina)", "texto": "Agrada-nos agora recordar em parte as promessas que a própria Verdade encarnada se dignou proclamar com a sua boca, para termos com que o constranger e, a exemplo de Jacó, o segurarmos lutando, até lhe arrancarmos todas as bênçãos que ele, veraz, prometeu, pela fé fortíssima com que cremos que é verídico nas suas palavras e promessas.", "link": "https://mlat.uzh.ch/browser?idno=11470", "original": "nos delectat ad praesens eas partim promissiones commemorare, quas ipsa Veritas incarnata ore proprio dignata est promulgare, ut nos habeamus, unde illum constringamus, et exemplo Jacob luctando teneamus, quoadusque benedictiones omnes, quas ipse verax promisit, illi extorqueamus per fortissimam fidem, qua credimus eum in sermonibus et promissionibus suis esse veracem."},
+      {"id": "ruperto-cantico-os12-5-lutar-legitimamente", "autor": "Ruperto de Deutz", "sobre": "abade beneditino (c. 1075–1129), teólogo", "obra": "Comentário ao Cântico dos Cânticos (Commentaria in Cantica canticorum)", "passagem": "prólogo, sobre Os 12,5 (Patrologia Latina)", "texto": "A palavra de Deus é tal que, à semelhança daquele varão de que se falou, que lutava com Jacó, pode ser vencida, se o lutador, isto é, quem a investiga, souber lutar legitimamente. O que é lutar legitimamente? É usar da força da verdadeira e santa humildade, em preces e lágrimas. Pois assim venceu Jacó, como testemunha outra Escritura, na qual o Espírito Santo diz dele por Oseias: «Na sua força foi dirigido com o anjo, e prevaleceu contra o anjo, chorou e lhe suplicou».", "link": "https://mlat.uzh.ch/browser?idno=10876", "original": "sermo Dei talis est, qui secundum similitudinem viri supra memorati, qui luctabatur cum Jacob, possit vinci, si colluctator, id est inquisitor ejus legitime luctari noverit. Quid est legitime luctari? Nimirum fortitudine uti verae et sanctae humilitatis in precibus et lacrymis. Sic enim ille Jacob superavit, teste alia Scriptura, in qua per Osee Spiritus sanctus de illo dicit: « In fortitudine sua directus est cum angelo, et invaluit ad angelum, flevit et rogavit eum"},
+      {"id": "gerhoh-salmos-os12-5-lagrimas-do-verdadeiro-jaco", "autor": "Gerhoh de Reichersberg", "sobre": "cônego regular, preboste de Reichersberg (1093–1169); escritor eclesiástico, não canonizado", "obra": "Comentário aos Salmos (Commentarius aureus in Psalmos)", "passagem": "parte VI, sobre o Salmo 55 (Patrologia Latina)", "texto": "Destas lágrimas fala agora este verdadeiro Jacó, que chorou e suplicou, lutando fortissimamente, na sua humanidade, com a sua justiça divina, para arrancar a bênção.", "link": "https://mlat.uzh.ch/browser?idno=11469", "original": "De his lacrymis nunc dicit hic verus Jacob, qui flevit et rogavit luctans fortissime in sua humanitate cum sua divina justitia, ut extorqueret benedictionem"}
+     ]
+    },
+    {
+     "id": "nome",
+     "titulo": "«Senhor é o seu nome»: lembrar-se sempre de Deus",
+     "versiculos": [6, 7],
+     "itens": [
+      {"id": "lapide-os12-6-deus-presentissimo", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário aos Profetas Menores (Commentaria in duodecim prophetas minores)", "passagem": "sobre Os 12,6 (Vivès)", "texto": "Aprende aqui quanto devemos lembrar-nos continuamente de Deus, pois ele está sumamente presente a nós em toda parte e no mais íntimo, mais do que a alma e o sopro de vida com que respiramos e vivemos. É nele, com efeito, que vivemos, nos movemos e existimos.", "link": "https://archive.org/details/commentariainscr13lapi", "original": "hic disce quam Dei jugiter memorari debeamus, utpole qui nobis est presentissimus ubique et intimus, magis quam anima et spiritus vitalis, quo respiramus et vivimus. Ipse enim est in quo vivimus, movemur et sumus."},
+      {"id": "teodoreto-os12-7-lembrar-o-senhor", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário aos Doze Profetas (Interpretatio in XII prophetas)", "passagem": "sobre Os 12,6-7 (Patrologia Graeca)", "texto": "Tendo um Senhor assim, que tem poder sobre todas as coisas, guarda sempre a lembrança dele sem o esquecer, apega-te à justiça, sê bondoso com o próximo e segue continuamente os mandamentos divinos; pois, aproximando-te assim de Deus, o terás como defensor solícito.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf", "original": "Τοιοῦτον ἔχων Δε σπότην, ὃς κατὰ πάντων ἔχει τὸ κράτος, ἄληστον αὐτοῦ διὰ παντὸς ἔχε τὴν μνήμην, καὶ δικαιοσύνης ἀντέχου, καὶ φιλάνθρωπος ἔσο περὶ τὸν πέλας, καὶ τοῖς θείοις διηνεκῶς ἀκολούθει προστάγμασιν· οὕτω γὰρ τῷ Θεῷ πελάζων ἕξεις αὐτὸν ὑπερμαχοῦντα προθύμως."}
+     ]
+    },
+    {
+     "id": "guarda",
+     "titulo": "«Guarda a misericórdia e o direito e espera no teu Deus»",
+     "versiculos": [7],
+     "itens": [
+      {"id": "basilio-misericordia-juizo-os12-7-dar-com-justica", "autor": "São Basílio Magno", "sobre": "bispo de Cesareia da Capadócia (c. 330–379), Doutor da Igreja", "obra": "Homilia sobre a misericórdia e o juízo (Homilia de misericordia et judicio)", "passagem": "sobre Os 12,7 (Patrologia Graeca)", "texto": "Deveis, pois, unindo a misericórdia e o juízo, adquirir com juízo e gastar em misericórdia, segundo o que está escrito: «Guarda a misericórdia e o juízo, e aproxima-te sempre do teu Deus». Pois Deus ama a esmola e o juízo. Por isso se aproxima de Deus aquele que cuida da misericórdia e do juízo. Examine-se agora cada um, e o rico considere os seus próprios rendimentos, dos quais há de levar oferendas a Deus: se não oprimiu o pobre, se não violentou o mais fraco, se não se aproveitou do que lhe está sujeito, usando do poder em lugar da justiça.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Basilius%20Caesariensis_PG%2029-32/Homilia%20de%20misericordia%20et%20judicio.pdf", "original": "Δεῖ τοίνυν, ἔλεον καὶ κρίσιν συγκεράσαντας ὑμᾶς, κτᾶσθαι μὲν μετὰ κρίσεως, ἀναλίσκειν δὲ εἰς ἔλεον, κατὰ τὸ γεγραμμένον· Ἔλεον καὶ κρῖμα φυλάσσου, καὶ ἔγγιζε πρὸς Θεόν σου διαπαντός. Ἐλεημοσύνην γὰρ καὶ κρίσιν ἀγαπᾷ ὁ Θεός. Διόπερ ἐγγίζει πρὸς Θεὸν ὁ τοῦ ἐλέους καὶ τῆς κρίσεως προνοούμενος. Λοιπὸν ἐνταῦθα ἐξεταζέτω τις ἑαυτὸν, καὶ σκοπείτω τοὺς ἰδίους πόρους ὁ πλούσιος, ἐξ ὧν ἀναφέρειν δῶρα μέλλει Θεῷ· μὴ τὸν πένητα κατεδυνάστευσε, μὴ τὸν ἀσθενέστερον ἐβιάσατο, μὴ τὸν ὑποκείμενον αὐτῷ πεπλεονέκτηκεν, ἐξουσίᾳ χρώμενος ἀντὶ δικαιοσύνης."},
+      {"id": "jeronimo-os12-7-misericordia-e-juizo-diario", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Oseias (Commentaria in Osee)", "passagem": "sobre Os 12,7 (Patrologia Latina)", "texto": "E tu, homem da Igreja, que te chamas Judá, e que confessas a fé, converte-te cada dia ao Senhor pela penitência; e, se por acaso pecares, imita o profeta que diz: «Fatiguei-me a gemer, lavarei cada noite o meu leito, regarei com lágrimas a minha cama». E não basta dizê-lo, mas guarda os mandamentos de Deus, usa de misericórdia com os outros, para que também tu alcances misericórdia. Julga com julgamento verdadeiro, para que sejas julgado como julgares. «E espera sempre no teu Deus», ou aproxima-te do teu Deus continuamente, para que, progredindo sempre na virtude, te aproximes do teu Deus.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInOs2", "original": "O itaque, vir Ecclesiastice, qui appellaris Judas, et confitens, convertere quotidie per poenitentiam ad Dominum tuum, et si forte peccaveris, imitare prophetam dicentem: Laboravi in gemitu meo, lavabo per singulas noctes lectum meum, lacrymis meis stratum meum rigabo. Nec hoc dixisse sufficiat, sed Dei serva mandata, fac in alios misericordiam, ut et ipse misericordiam consequaris. Judicium verum judica, ut in quo judicaveris, judicetur de te. Et spera in Deo tuo semper, sive appropinqua Deo tuo jugiter, ut omni tempore in virtute proficiens, appropinques Deo tuo."},
+      {"id": "cirilo-os12-7-ameaca-que-nasce-do-amor", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário aos Doze Profetas (Commentarius in XII prophetas)", "passagem": "sobre Os 12,7 (Patrologia Graeca)", "texto": "A promessa da graça está misturada com a ameaça. Pois a palavra, por agora, mais ameaça do que simplesmente promete; a ameaça, porém, vem do amor, e o oráculo é de quem chama à retidão dos pensamentos e ao desejo de uma vida ordenada.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20xii%20prophetas%20minores.pdf", "original": "Ἀπειλῇ κεκέρασται τῆς χάριτος ἡ ὑπόσχεσις. ἀπειλοῦντος γὰρ μᾶλλον, ἢ ὑπισχνουμένου καθαρῶς εἰς τὸ παρὸν ὁ λόγος· πλὴν ἐξ ἀγάπης ἡ ἀπειλὴ, καὶ καλοῦντος εἰς ὀρθότητα λο- γισμῶν, καὶ εἰς ἔφεσιν εὐκοσμίας τὸ χρησμῴδημα."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "balanca",
+     "titulo": "A balança falsa: pesar as coisas como Deus as pesa",
+     "versiculos": [8],
+     "itens": [
+      {"id": "afonso-apparecchio-os12-8-balancas-de-deus", "autor": "Santo Afonso Maria de Ligório", "sobre": "bispo de Sant'Agata dei Goti (1696–1787), fundador dos Redentoristas, Doutor da Igreja", "obra": "Preparação para a morte (Apparecchio alla morte)", "passagem": "consideração XIII, ponto II, sobre Os 12,8 (Opere ascetiche, vol. II)", "texto": "«Na sua mão há uma balança falsa». É preciso pesar os bens nas balanças de Deus, e não nas do mundo, que enganam. Os bens do mundo são bens pobres demais: não contentam a alma e logo acabam.", "link": "https://archive.org/details/opereascetichedi0002ligu", "original": "Statera dolosa in manu eius. Bisogna pesare i beni nelle bilance di Dio, non in quelle del mondo, le quali ingannano. I beni del mondo son beni troppo miseri che non contentano l’anima e presto finiscono."},
+      {"id": "antonio-sermao-pascoa2-os12-8-balanca-mercenario", "autor": "Santo Antônio de Pádua", "sobre": "frade franciscano (1195–1231), pregador, Doutor da Igreja", "obra": "Sermões (Sermones dominicales et festivi)", "passagem": "II Domingo depois da Páscoa, sobre Os 12,8 (texto latino de documentacatholicaomnia.eu)", "texto": "Na mão deste há uma balança falsa, porque prega de um modo e vive de outro, faz uma coisa e mostra outra.", "link": "https://www.documentacatholicaomnia.eu/03d/1195-1231,_Antonius_Patavinus,_Sermo_015_Dominica_II_Post_Pascha,_LT.pdf", "original": "In huius manu est statera dolosa, quia aliter praedicat et aliter vivit, aliud agit et aliud ostendit;"},
+      {"id": "promissoes-os12-8-balanca-dos-que-buscam-mandar", "autor": "Quodvultdeus (atribuído)", "sobre": "bispo de Cartago (m. c. 453), discípulo de Agostinho; a autoria da obra é discutida", "obra": "Livro das promessas e predições de Deus (De promissionibus et praedictionibus Dei)", "passagem": "parte II, cap. 24, sobre Os 12,8 (Patrologia Latina)", "texto": "Acautelem-se também os que recebem estes poderes, se os assumem pela cobiça de quem domina e não pela solicitude de quem cuida, se escolhem ser servidos em vez de servir. É o que o Senhor, por si mesmo e pelo profeta Oseias, censura, dizendo: «Canaã tem na mão uma balança injusta, pois escolheu a dominação».", "link": "https://mlat.uzh.ch/browser?idno=7567", "original": "Ipsi quoque caveant qui has accipiunt potestates, si cupiditate dominantis, nec consulentis affectu suscipiunt, si ministrari eligunt, ac non potius ministrare. Quod Dominus per semetipsum et per prophetam Osee increpat, dicens: Chanaan in manu ejus statera injustitiae, dominationem enim elegit"}
+     ]
+    },
+    {
+     "id": "rico",
+     "titulo": "«Eu me enriqueci»: o orgulho das riquezas injustas",
+     "versiculos": [8, 9],
+     "itens": [
+      {"id": "jeronimo-os12-9-enriquecer-de-qualquer-modo", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Oseias (Commentaria in Osee)", "passagem": "sobre Os 12,9 (Patrologia Latina)", "texto": "Disse Efraim: «Sim, eu me enriqueci»; e o sentido é: não importa de onde venha o que possuo, contanto que o possua. Desta doença sofrem muitos, dos quais está escrito: as riquezas ajuntadas injustamente serão vomitadas; pois o resgate da alma de um homem são as suas próprias riquezas.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInOs2", "original": "Dixit Ephraim: Verumtamen dives effectus sum; et est sensus: Non refert unde possideam, dummodo possideam. Hoc morbo laborant plurimi, de quibus scriptum est: Divitiae congregatae inique evomentur: Redemptio enim animae viri, propriae divitiae."},
+      {"id": "teodoreto-os12-9-balanca-do-pensamento", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário aos Doze Profetas (Interpretatio in XII prophetas)", "passagem": "sobre Os 12,8-9 (Patrologia Graeca)", "texto": "Tu, pois, Efraim, imitando a maldade de Canaã, adquiriste injustas as balanças do teu pensamento: desprezas sempre o que é justo, desejas o poder injusto, orgulhas-te da riqueza e, jactancioso, atribuis a ti mesmo o que ajuntaste.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf", "original": "Σὺ τοίνυν, ὦ Ἐφραῒμ, τὴν τοῦ Χαναὰν μιμούμενος πονηρίαν, ἄδικα ἐκτήσω τὰ τῆς διανοίας ζυγά· τὸ γὰρ δίκαιον ἀτιμάζων διατελεῖς, τὴν ἄδικον δυναστείαν ποθεῖς, καὶ ἐπὶ πλούτῳ μέγα φρονεῖς, καὶ ἀλαζονευόμενος σαυτῷ τὴν τούτου συλλογὴν ἐπιγράφεις."}
+     ]
+    },
+    {
+     "id": "tendas",
+     "titulo": "«Ainda te farei habitar em tendas»: a volta do arrependido",
+     "versiculos": [10],
+     "itens": [
+      {"id": "jeronimo-os12-10-tendas-do-arrependido", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Oseias (Commentaria in Osee)", "passagem": "sobre Os 12,10 (Patrologia Latina)", "texto": "E para que, lembrados do pecado, não demorem a voltar, diz ele: ainda vos farei morar em tendas, como nos dias da festa; para que o que faz o batismo, o faça a penitência, e habitem nas tendas do Salvador, isto é, nas igrejas.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInOs2", "original": "Et ne forsitan peccati memores tardius revertantur: adhuc, inquit, sedere vos faciam in tabernaculis, sicut in diebus festivitatis: ut quod facit baptisma, hoc faciat poenitentia, et habitent in tabernaculis Salvatoris, hoc est, in Ecclesiis"},
+      {"id": "teodoreto-os12-10-tendas-lembranca-do-exodo", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário aos Doze Profetas (Interpretatio in XII prophetas)", "passagem": "sobre Os 12,10 (Patrologia Graeca)", "texto": "Porque, libertado da escravidão do Egito, entregaste ao esquecimento o benefício, de novo habitarás em tendas, feito estrangeiro em terra alheia, e te lembrarás das que armavas com delícias nas festas, celebrando a memória da vida no deserto.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf", "original": "Ἐπειδὴ γὰρ τῆς Αἰγυπτιακῆς δουλείας ἀπαλλαγεὶς λήθῃ τὴν εὐεργεσίαν παρέδω κας, αὖθις οἰκήσεις σκηνὰς, μέτοικος ἐν τῇ ἀλλοτρίᾳ γενόμενος, καὶ ἀναμνησθήσῃ ὧν ἐπετέλεις σκηνῶν ἐν ταῖς ἑορταῖς τρυφῶν, καὶ τῆς ἐν ἐρήμῳ διαγωγῆς πανηγυρίζων τὴν μνήμην."}
+     ]
+    },
+    {
+     "id": "visoes",
+     "titulo": "«Multipliquei as visões»: Deus se mostra conforme podemos ver",
+     "versiculos": [11],
+     "itens": [
+      {"id": "crisostomo-incompreensivel-os12-11-condescendencia", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Sobre a incompreensibilidade de Deus (De incomprehensibili Dei natura)", "passagem": "homilia 4, sobre Os 12,11 (Patrologia Graeca)", "texto": "Que tudo aquilo era condescendência, e que nenhum deles viu a essência pura, é claro pelo fato de cada um ver de modo diferente. Pois Deus é simples, sem composição e sem figura; mas todos eles contemplavam figuras diversas. Isto mesmo, portanto, ele mostrava de novo por outro profeta, persuadindo-os de que não tinham visto exatamente a sua essência, quando dizia: «Multipliquei as visões e nas mãos dos profetas fui representado em semelhança». Não mostrei, diz ele, a minha própria essência, mas desci à fraqueza dos que viam.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/De%20incomprehensibili%20dei%20natura.pdf", "original": "Ὅτι γὰρ πάντα ἐκεῖνα συγκατάβασις ἦν καὶ ἀκραιφνῆ τὴν οὐσίαν οὐδεὶς εἶδεν ἐκείνων, δῆλον ἐκ τοῦ διαφόρως ἕκαστον ὁρᾶν. Ὁ γὰρ Θεὸς ἁπλοῦς καὶ ἀσύνθετος καὶ ἀσχημάτιστος· οὗτοι δὲ ἅπαντες σχήματα ἔβλεπον διάφορα. Τοῦτο γοῦν αὐτὸ δι' ἑτέρου προφήτου ἐμφαίνων πάλιν καὶ πείθων αὐτοὺς ὡς οὐκ ἀκριβῆ τὴν οὐσίαν εἶδον, ἔλεγεν· «Ἐγὼ ὁράσεις ἐπλήθυνα καὶ ἐν χερσὶ προφητῶν ὡμοιώθην». Οὐκ αὐτὴν τὴν οὐσίαν ἔδειξα τὴν ἐμήν, ἀλλὰ συγκατέβην, φησί, πρὸς τὴν τῶν ὁρώντων ἀσθένειαν."},
+      {"id": "irineu-heresias-os12-11-deus-se-mostra", "autor": "Santo Ireneu de Lião", "sobre": "bispo de Lyon (c. 130–c. 202), mártir, Doutor da Igreja", "obra": "Contra as heresias (Adversus haereses)", "passagem": "livro IV, 20, 6 (ed. Harvey, Cambridge 1857)", "texto": "Assim, pois, Deus se manifestava; por todas estas coisas é mostrado Deus Pai, com o Espírito que opera, o Filho que serve, o Pai que aprova, e o homem que é levado à perfeição para a salvação. Como ele diz também pelo profeta Oseias: «Eu multipliquei as visões e nas mãos dos profetas fui representado em semelhança».", "link": "https://archive.org/details/sanctiirenaeili00irengoog", "original": "Sic igitur manifestabatur Deus: per omnia enim haec Deus Pater ostenditur, Spiritu quidem operante, Filio vero administrante, Patre vero comprobante, homine vero consummato ad salutem. Quemadmodum et per prophetam Osee ait: Ego, inquit, visiones multiplicavi, et in manibus prophetarum assimilatus sum."},
+      {"id": "tomas-hebreus-1-os12-11-modos-de-falar", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário à Carta aos Hebreus (Super Epistolam ad Hebraeos)", "passagem": "cap. 1, lição 1, sobre Os 12,11 (Corpus Thomisticum)", "texto": "Às vezes apareceu a alguns por visão imaginária, como em Isaías: «Vi o Senhor sentado». A outros aparecia por visão intelectual, como a Davi: «Entendi mais do que os anciãos». Daí se diz em Oseias: «Eu lhes multipliquei as visões». Isso se refere também aos diversos modos de falar, pois ora falava claramente, ora de modo obscuro.", "link": "https://www.corpusthomisticum.org/che01.html", "original": "Aliquando aliquibus per visionem imaginariam. Is. VI, 1: vidi dominum sedentem, et cetera. Aliquibus vero apparebat per visionem intellectualem, sicut David. Ps. CXVIII, 100: super senes intellexi. Unde de istis dicitur Oseae XII, 10: ego visionem multiplicavi eis. Refertur etiam ad diversos modos loquendi, quia aliquando plane loquebatur, aliquando vero obscure"},
+      {"id": "smaragdo-hebreus-os12-11-dos-profetas-ao-filho", "autor": "Smaragdo de Saint-Mihiel", "sobre": "abade de Saint-Mihiel (c. 760–c. 840), escritor carolíngio", "obra": "Coletâneas sobre as epístolas e os evangelhos (Collectiones in epistolas et evangelia)", "passagem": "sobre Hb 1,1 (Patrologia Latina)", "texto": "«Multipliquei as visões e nas mãos dos profetas fui representado em semelhança». E o que se segue: «Nestes últimos tempos falou-nos pelo Filho», é como se dissesse: que há de grande em ter enviado profetas aos nossos pais? A nós enviou o seu próprio Filho unigênito.", "link": "https://mlat.uzh.ch/browser?idno=8732", "original": "Ego enim visiones multiplicavi, et in manibus prophetarum assimilatus sum. Quod autem sequitur: In novissimis diebus locutus est nobis in Filio suo, veluti si diceret: Quid magnum, si prophetas misit patribus nostris? nobis enim ipsum proprium Filium unigenitum misit."}
+     ]
+    },
+    {
+     "id": "parabolas",
+     "titulo": "«Falei em parábolas»: Cristo nas figuras dos profetas",
+     "versiculos": [11],
+     "itens": [
+      {"id": "jeronimo-os12-11-parabolas-visoes", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Oseias (Commentaria in Osee)", "passagem": "sobre Os 12,11 (Patrologia Latina)", "texto": "Pois sou eu quem por todos os profetas e por várias espécies de visões me fiz semelhante aos homens, e te chamei à penitência. Acaso não é semelhança humana quando Moisés, de mãos levantadas ao alto, ora para que Josué vença Amalec, e se mostram nele os mistérios da cruz? Não é verdade que nas mãos dos profetas Deus se faz semelhante, quando Jonas fica três dias e três noites no abismo, para significar o Senhor que ressuscita da morada dos mortos ao terceiro dia?", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInOs2", "original": "Ego enim sum qui per omnes prophetas et varia genera visionum assimilatus sum hominibus, et te ad poenitentiam provocavi. An non est humanae similitudinis, quando Moyses in altum extollens manus orat, ut Jesus vincat Amalec, et crucis in eo sacramenta monstrentur? Nonne in manibus prophetarum assimilatur Deus, quando Jonas tribus diebus ac noctibus in profundo est, ut Dominum significet die tertia ab inferis resurgentem?"},
+      {"id": "tomas-st-i-q1-a9-os12-11-metaforas", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Suma Teológica (Summa Theologiae)", "passagem": "I, q. 1, a. 9, sobre Os 12,11 (Corpus Thomisticum (ed. Leonina))", "texto": "Diz-se em Oseias: «Eu lhes multipliquei as visões, e pelas mãos dos profetas fui representado em figuras». Ora, ensinar alguma coisa por meio de semelhança é usar de metáfora. Logo, é próprio da doutrina sagrada usar metáforas.", "link": "https://www.corpusthomisticum.org/sth1001.html", "original": "Sed contra est quod dicitur Osee XII, ego visionem multiplicavi eis, et in manibus prophetarum assimilatus sum. Tradere autem aliquid sub similitudine, est metaphoricum. Ergo ad sacram doctrinam pertinet uti metaphoris."},
+      {"id": "pedro-blois-natividade-os12-11-promessas-de-maria", "autor": "Pedro de Blois", "sobre": "arcediago de Bath e escritor eclesiástico (c. 1130–1211), autor de cartas e tratados espirituais", "obra": "Sermões (Sermones)", "passagem": "sermão 38, na Natividade de Maria (Patrologia Latina)", "texto": "Os patriarcas e os profetas conheceram de antemão o nascimento desta Virgem e que dela nasceria Cristo, e por desejo disso empenhavam-se em gerar. […] Abriram-se as bocas dos profetas; fizeram-se inumeráveis visões, como diz o Senhor por Oseias: «Multipliquei as visões e no caminho dos profetas fui representado em semelhança». E não só por palavras ou visões, mas por escritos, sinais e milagres, é anunciado o nascimento tanto de Cristo como de Maria.", "link": "https://mlat.uzh.ch/browser?idno=11723", "original": "Hujus Virginis nativitatem, et Christum ex ea nasciturum praenoverant patriarchae et prophetae: in cujus rei desiderium generationi studebant. [...] Ora prophetarum aperta sunt; visiones innumerae factae sunt, sicut dicit Dominus per Oseam: Visiones multiplicavit et in via prophetarum assimilatus sum. Nonne solummodo verbis, aut visionibus, sed scripturis, signisque et miraculis, tam Christi quam Mariae nativitas designatur."}
+     ]
+    },
+    {
+     "id": "jaco",
+     "titulo": "«Jacó guardou rebanhos»: Deus guarda os seus pelo profeta",
+     "versiculos": [13, 14],
+     "itens": [
+      {"id": "teodoreto-os12-13-jaco-serve-para-guardar-a-lei", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário aos Doze Profetas (Interpretatio in XII prophetas)", "passagem": "sobre Os 12,13-14 (Patrologia Graeca)", "texto": "O vosso antepassado, tendo recebido os conselhos da mãe, aceitou deixar a casa paterna e preferiu a terra estrangeira à sua; e, por causa de uma mulher, para não tomar uma cananeia, mas uma da parentela de Sem, preferiu a servidão à liberdade, e guardou a lei sobre o casamento estabelecida pelos pais. Por isso gozou da providência de Deus até os seus descendentes: à sua descendência, obrigada a servir aos egípcios, Deus concedeu a liberdade por meio do grande profeta Moisés; e, mesmo no deserto, guardou-a ilesa, servindo-se do mesmo profeta como ministro.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf", "original": "Ὁ γὰρ ὑμέτερος πρόγονος, τῆς μητρὸς τὰς ὑποθήκας δεξάμενος, τὴν πατρῴαν ἠνέσχετο καταλι πεῖν οἰκίαν, καὶ τὴν ἀλλοδαπῆ τῆς οἰκείας προείλετο, καὶ γυναικὸς χάριν, ἵνα μὴ λάβῃ Χαναναίαν, ἀλλ' ἐκ τῆς τοῦ Σὴμ συγγενείας, δουλείαν ἐλευθερίας προτε τίμηκε, καὶ τὸν περὶ τῆς γυναικὸς ὑπὸ τῶν πατέρων τεθέντα διεφύλαξε νόμον. Διὸ μέχρι τῶν ἀπογόνων τῆς παρὰ τοῦ Θεοῦ προνοίας ἀπήλαυσε· τὸ γὰρ ἐκείνου γένος, Αἰγυπτίοις δουλεύειν ἠναγκασμένον, διὰ τοῦ μεγάλου προφήτου Μωσέως τῆς ἐλευθερίας ἠξίωσεν ὁ Θεός· καὶ μέντοι καὶ ἐπὶ τῆς ἐρήμου γε νόμενον, ἀλώβητον διετήρησε, τῷ αὐτῷ προφήτῃ δια κόνῳ χρησάμενος."},
+      {"id": "cirilo-os12-13-jaco-trabalha-por-amor-e-guarda-a-fe", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário aos Doze Profetas (Commentarius in XII prophetas)", "passagem": "sobre Os 12,13 (Patrologia Graeca)", "texto": "Como não admirar Jacó, que suportou um trabalho tão amargo e penoso e não recusou servir a Labão por causa das mulheres e do casamento? Ainda que fosse muito pequena a recompensa do patriarca, pois era um casamento, ele guardou e manteve a fidelidade àquele que lhe prometera o casamento.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20xii%20prophetas%20minores.pdf", "original": "πῶς γὰρ οὐκ ἂν ἀγάσαιτό τις τὸν Ἰακὼβ, τὸν οὕτω πικρὸν καὶ δύσοιστον ἀνατλάντα πόνον, καὶ τὸ θητεύειν τῷ Λάβαν οὐ παραιτησάμενον ἐπὶ γυναιξὶ καὶ γάμοις; ἀλλ' εἰ καὶ μικρὸς κομιδῇ τοῦ προπάτορος ὁ μισθός· γάμος γὰρ ἦν, ὡς ἔφην· πλὴν ἐφυλάξατο καὶ τετήρηκε τὴν πίστιν τῷ τὸν γάμον ὑπεσχημένῳ."},
+      {"id": "cirilo-os12-14-guardados-enquanto-reinava-deus", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário aos Doze Profetas (Commentarius in XII prophetas)", "passagem": "sobre Os 12,14 (Patrologia Graeca)", "texto": "E não só o fez sair do Egito, diz, mas também o guardou. Pois permaneceu servindo ao único que é Deus por natureza e de verdade. Mas, depois que passaram a estar sob reis, desviaram-se do amor a Deus.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20xii%20prophetas%20minores.pdf", "original": "καὶ οὐκ ἐξήγαγε μόνον ἐξ Αἰγύπτου, φησὶν, ἀλλὰ γὰρ καὶ τετήρηκε. μεμένηκε γὰρ ἑνὶ τῷ φύσει καὶ ἀληθῶς λατρεύων Θεῷ. ἐπειδὴ δὲ γεγόνασιν ὑπὸ βασιλέας, τῆς εἰς Θεὸν ἀγάπης ἐξώκειλαν."}
+     ]
+    },
+    {
+     "id": "amargura",
+     "titulo": "«Provocou a sua ira»: colher o que o pecado semeou",
+     "versiculos": [15],
+     "itens": [
+      {"id": "teodoreto-os12-15-colhe-o-que-semeou", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário aos Doze Profetas (Interpretatio in XII prophetas)", "passagem": "sobre Os 12,15 (Patrologia Graeca)", "texto": "Este, diz ele, que descende daquele, move-me à ira, vivendo com toda espécie de iniquidade; mas há de ceifar os feixes do que ele mesmo semeou, sofrendo castigos proporcionais ao que fez.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf", "original": "Οὗτος δὲ, φησὶν, ἐξ ἐκείνου κατάγων τὸ γένος, εἰς ὀργήν με παρακινεῖ, παρανο μίᾳ πάσῃ συζῶν· ἀλλὰ τῶν παρ' αὐτοῦ σπειρομένων ἀμήσει τὰ δράγματα, ἀναλόγους ὧν δέδρακε τὰς δίκας πραττόμενος."},
+      {"id": "lapide-os12-15-pecados-amargura-de-deus", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário aos Profetas Menores (Commentaria in duodecim prophetas minores)", "passagem": "sobre Os 12,15 (Vivès)", "texto": "Note-se aqui que os pecados e os ídolos são chamados amarguras de Deus, porque ofendem a Deus em sumo grau, a ponto de que, se em Deus pudessem caber a dor, a tristeza, a angústia e até a morte e a destruição, não lhe viriam de outra parte nem por outra flecha senão pelo pecado.", "link": "https://archive.org/details/commentariainscr13lapi", "original": "Nota hic peccata et idola vocari amaritudines Dei: quia maxime Deum offendunt, adeo ut, si dolor, moeror, anxietas, imo mors et interitus in Deum cadere possent; haec non aliunde, nec alia sagitta, quam peccato ei obvenirent."}
+     ]
+    }
+   ]
+  }
+ }
 }

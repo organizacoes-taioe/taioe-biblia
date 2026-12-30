@@ -4,140 +4,145 @@
  "estado": "em preparo",
  "atualizado": "2026-12-30",
  "trechos": [
-  {
-   "id": "1",
-   "titulo": "Do Egito chamei o meu filho",
-   "de": 1
-  },
-  {
-   "id": "2",
-   "titulo": "O coração de Deus se revolve",
-   "de": 8
-  }
+  {"id": "1", "titulo": "Do Egito chamei o meu filho", "de": 1},
+  {"id": "2", "titulo": "O coração de Deus se revolve", "de": 8}
  ],
  "texto": [
-  {
-   "s": "Do Egito chamei o meu filho"
-  },
-  {
-   "v": 1,
-   "l": [
-    "Quando Israel era menino, eu o amei,",
-    "e do Egito chamei o meu filho."
-   ]
-  },
-  {
-   "v": 2,
-   "l": [
-    "Chamaram-nos,",
-    "e eles se afastaram dos que os chamavam;",
-    "ofereciam sacrifícios aos baals",
-    "e queimavam incenso aos ídolos."
-   ]
-  },
-  {
-   "v": 3,
-   "l": [
-    "Fui eu que ensinei Efraim a andar,",
-    "tomando-os pelos braços,",
-    "mas eles não reconheceram",
-    "que era eu quem os curava."
-   ],
-   "np": 1
-  },
-  {
-   "v": 4,
-   "l": [
-    "Eu os atraía com cordas humanas,",
-    "com laços de amor;",
-    "para eles eu era como quem ergue",
-    "o jugo do seu pescoço,",
-    "e me inclinava para lhes dar de comer."
-   ]
-  },
-  {
-   "v": 5,
-   "l": [
-    "Não voltará para a terra do Egito;",
-    "a Assíria será o seu rei,",
-    "porque recusaram converter-se."
-   ],
-   "np": 1
-  },
-  {
-   "v": 6,
-   "l": [
-    "A espada girará nas suas cidades,",
-    "destruirá os seus ferrolhos",
-    "e os devorará por causa dos seus projetos."
-   ]
-  },
-  {
-   "v": 7,
-   "l": [
-    "O meu povo está inclinado a se afastar de mim;",
-    "chamam-no para o alto, mas ninguém o levanta."
-   ]
-  },
-  {
-   "s": "O coração de Deus se revolve"
-  },
-  {
-   "v": 8,
-   "l": [
-    "Como poderia eu abandonar-te, Efraim,",
-    "entregar-te, Israel?",
-    "Como poderia tratar-te como Adamá,",
-    "fazer-te como Seboim?",
-    "O meu coração se revolve dentro de mim,",
-    "toda a minha compaixão se comove."
-   ]
-  },
-  {
-   "v": 9,
-   "l": [
-    "Não darei curso ao ardor da minha ira,",
-    "não voltarei a destruir Efraim,",
-    "porque eu sou Deus, e não homem;",
-    "sou o Santo no meio de ti,",
-    "e não virei com terror."
-   ]
-  },
-  {
-   "v": 10,
-   "l": [
-    "Eles caminharão atrás do Senhor;",
-    "ele rugirá como um leão;",
-    "quando ele rugir,",
-    "os filhos virão tremendo do ocidente."
-   ],
-   "np": 1
-  },
-  {
-   "v": 11,
-   "l": [
-    "Virão tremendo, como um pássaro, do Egito,",
-    "e como uma pomba, da terra da Assíria;",
-    "e eu os farei habitar nas suas casas,",
-    "oráculo do Senhor."
-   ]
-  }
+  {"s": "Do Egito chamei o meu filho"},
+  {"v": 1, "l": ["Quando Israel era menino, eu o amei,", "e do Egito chamei o meu filho."]},
+  {"v": 2, "l": ["Chamaram-nos,", "e eles se afastaram dos que os chamavam;", "ofereciam sacrifícios aos baals", "e queimavam incenso aos ídolos."]},
+  {"v": 3, "l": ["Fui eu que ensinei Efraim a andar,", "tomando-os pelos braços,", "mas eles não reconheceram", "que era eu quem os curava."], "np": 1},
+  {"v": 4, "l": ["Eu os atraía com cordas humanas,", "com laços de amor;", "para eles eu era como quem ergue", "o jugo do seu pescoço,", "e me inclinava para lhes dar de comer."]},
+  {"v": 5, "l": ["Não voltará para a terra do Egito;", "a Assíria será o seu rei,", "porque recusaram converter-se."], "np": 1},
+  {"v": 6, "l": ["A espada girará nas suas cidades,", "destruirá os seus ferrolhos", "e os devorará por causa dos seus projetos."]},
+  {"v": 7, "l": ["O meu povo está inclinado a se afastar de mim;", "chamam-no para o alto, mas ninguém o levanta."]},
+  {"s": "O coração de Deus se revolve"},
+  {"v": 8, "l": ["Como poderia eu abandonar-te, Efraim,", "entregar-te, Israel?", "Como poderia tratar-te como Adamá,", "fazer-te como Seboim?", "O meu coração se revolve dentro de mim,", "toda a minha compaixão se comove."]},
+  {"v": 9, "l": ["Não darei curso ao ardor da minha ira,", "não voltarei a destruir Efraim,", "porque eu sou Deus, e não homem;", "sou o Santo no meio de ti,", "e não virei com terror."]},
+  {"v": 10, "l": ["Eles caminharão atrás do Senhor;", "ele rugirá como um leão;", "quando ele rugir,", "os filhos virão tremendo do ocidente."], "np": 1},
+  {"v": 11, "l": ["Virão tremendo, como um pássaro, do Egito,", "e como uma pomba, da terra da Assíria;", "e eu os farei habitar nas suas casas,", "oráculo do Senhor."]}
  ],
  "notas": [
-  {
-   "id": "n01",
-   "v": 1,
-   "apos": "meu filho",
-   "texto": "Mateus aplica este versículo a Jesus, levado ao Egito para fugir de Herodes e chamado de volta depois (Mateus 2,13-15).",
-   "origem": "projeto antigo, revista: a cena"
-  },
-  {
-   "id": "n02",
-   "v": 8,
-   "apos": "Seboim",
-   "texto": "Adamá e Seboim foram destruídas com Sodoma e Gomorra (Deuteronômio 29,22).",
-   "origem": "projeto antigo, revista"
-  }
+  {"id": "n01", "v": 1, "apos": "meu filho", "texto": "Mateus aplica este versículo a Jesus, levado ao Egito para fugir de Herodes e chamado de volta depois (Mateus 2,13-15).", "origem": "projeto antigo, revista: a cena"},
+  {"id": "n02", "v": 8, "apos": "Seboim", "texto": "Adamá e Seboim foram destruídas com Sodoma e Gomorra (Deuteronômio 29,22).", "origem": "projeto antigo, revista"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "egito",
+     "titulo": "«Do Egito chamei o meu filho»: Israel, figura de Cristo",
+     "versiculos": [1],
+     "itens": [
+      {"id": "jeronimo-os11-1-israel-menino-referido-a-cristo", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Oseias (Commentaria in Osee)", "passagem": "sobre Os 11,1 (Patrologia Latina)", "texto": "Assim, pois, o que está escrito: «Israel era menino, eu o amei, e do Egito chamei o meu filho» diz-se, é certo, do povo de Israel, que é chamado do Egito, que é amado, que naquele tempo, depois do erro da idolatria, foi chamado como uma criança pequenina; mas se refere de modo perfeito a Cristo.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInOs2", "original": "Sic igitur hoc quod scriptum est: Parvulus Israel, et dilexi eum, et ex Aegypto vocavi filium meum, dicitur quidem de populo Israel, qui vocatur ex Aegypto, qui diligitur, qui eo tempore post errorem idololatriae quasi infans et parvulus est vocatus: sed perfecte refertur ad Christum."},
+      {"id": "tomas-mt2-os11-1-filho-figura", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário ao Evangelho de Mateus (Super Matthaeum)", "passagem": "cap. 2, sobre Mt 2,15 (Corpus Thomisticum)", "texto": "Certas coisas se dizem de Cristo de modo próprio, como aquela de Isaías: «Como ovelha será levado ao matadouro»; outras, porém, se dizem de alguns na medida em que foram figura de Cristo. E assim é este testemunho: os filhos de Israel só o foram enquanto traziam a semelhança do verdadeiro Filho unigênito. E é isto: «Do Egito chamei o meu filho», a saber, o Filho por excelência.", "link": "https://www.corpusthomisticum.org/cma01.html", "original": "quaedam dicuntur specialiter de Christo sicut illud Is. LIII, 7: tamquam ovis ad occisionem ducetur; quaedam autem dicuntur de quibusdam secundum quod duxerunt figuram Christi. Et sic est ista auctoritas: isti enim non fuerunt filii Israel, nisi inquantum similitudinem gesserunt veri filii unigeniti. Et hoc est: ex Aegypto vocavi filium meum, scilicet specialem."},
+      {"id": "ambrosio-jose-os11-1-trigo-do-egito", "autor": "Santo Ambrósio", "sobre": "bispo de Milão (c. 340–397), Doutor da Igreja", "obra": "Sobre o patriarca José (De Joseph)", "passagem": "cap. 8, sobre Os 11,1 (Patrologia Latina)", "texto": "«Há trigo no Egito», diz a Escritura, isto é, onde a fome é maior, aí é maior a fartura. Há muito trigo no Egito. Com efeito, também Deus Pai diz: «Do Egito chamei o meu Filho». É desse grão que vem aquela fecundidade.", "link": "https://mlat.uzh.ch/browser?idno=21359", "original": "Est, inquit, frumentum in Aegypto, hoc est, ubi major fames, ibi major ubertas est. Magnum frumentum in Aegypto. Denique et Deus Pater dicit: Ex Aegypto vocavi Filium meum. Ex isto grano illa fecunditas."}
+     ]
+    },
+    {
+     "id": "fuga",
+     "titulo": "Cristo no Egito: a salvação levada à terra dos ídolos",
+     "versiculos": [1],
+     "itens": [
+      {"id": "crisostomo-mt-hom8-os11-1-egito-primicias", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Homilias sobre São Mateus (In Matthaeum homiliae)", "passagem": "homilia 8, sobre Mt 2,15 (Patrologia Graeca)", "texto": "Como a Babilônia e o Egito eram, mais que toda a terra, abrasados pela chama da impiedade, mostrando desde o começo que havia de corrigir e tornar melhores a ambos, e persuadindo assim a esperar bens também para o mundo inteiro, a uma enviou os magos, à outra foi ele mesmo com a sua mãe.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/In%20Matthaeum.pdf", "original": "Ἐπειδὴ γὰρ Βαβυλὼν καὶ Αἴγυπτος μάλιστα τῆς γῆς ἁπάσης τῇ φλογὶ τῆς ἀσεβείας ἦσαν ἐκκεκαυμέναι, ἐκ προοιμίων δεικνὺς ὅτι ἀμφοτέρας διορθώσεται καὶ βελτίους ποιήσει, καὶ πείθων διὰ τούτων καὶ περὶ τῆς ὅλης οἰκουμένης τὰ χρηστὰ προσδοκᾷν, τῇ μὲν τοὺς μάγους ἀπέστειλε, τῇ δὲ αὐτὸς ἐπέβη μετὰ τῆς μητρός."},
+      {"id": "crisologo-sermao150-os11-1-fuga-pela-profecia", "autor": "São Pedro Crisólogo", "sobre": "bispo de Ravena (c. 380–450), Doutor da Igreja", "obra": "Sermões (Sermones)", "passagem": "sermão 150, sobre a fuga de Cristo para o Egito (Patrologia Latina)", "texto": "Cristo fugiu, portanto, para que se mantivessem a verdade da lei, a fidelidade da profecia e o testemunho do salmista, pois o próprio Senhor disse: «Era preciso que se cumprisse tudo o que está escrito a meu respeito na lei de Moisés, nos Profetas e nos Salmos». Cristo fugiu por nós, não por si; Cristo fugiu para guardar os mistérios que deviam ser dispensados a seu tempo.", "link": "https://mlat.uzh.ch/browser?idno=7597", "original": "Christus ergo fugit, ut staret legis veritas, prophetiae fides, Psalmistae testimonium, dicente ipso Domino: Necesse erat impleri omnia quae scripta sunt in lege Moysi, et prophetis, et psalmis de me. Christus fugit, nobis, non sibi; Christus fugit, ut dispensanda temporibus sacramenta servaret."},
+      {"id": "ruperto-mateus-os11-1-fuga-principio-das-provas", "autor": "Ruperto de Deutz", "sobre": "abade beneditino (c. 1075–1129), teólogo", "obra": "Comentário a Mateus (Commentarius in Matthaeum)", "passagem": "livro II, sobre Os 11,1 (Patrologia Latina)", "texto": "De tudo o que ele padeceu, o começo foi ter fugido para o Egito, e por isso o evangelista, com propriedade, lembrou aquele testemunho e o aplicou a ele.", "link": "https://mlat.uzh.ch/browser?idno=10879", "original": "Eorum omnium quae pertulit, principium fuit illud quod in Aegyptum fugit, et idcirco competenter evangelista meminit illius testimonii, et retulit ad eum"}
+     ]
+    },
+    {
+     "id": "menino",
+     "titulo": "«Era menino, eu o amei»: Deus ama os humildes",
+     "versiculos": [1],
+     "itens": [
+      {"id": "beda-homilia-os11-1-menino-humilde-amado", "autor": "São Beda, o Venerável", "sobre": "monge (c. 673–735), Doutor da Igreja", "obra": "Homilias (Homiliae)", "passagem": "homilia 28, sobre Os 11,1 (Patrologia Latina)", "texto": "É com beleza que chama a Israel servo menino do Senhor, por ter sido acolhido por ele para ser salvo, a saber, obediente e humilde, segundo o que diz Oseias: «Israel era menino, e eu o amei». Pois quem desdenha humilhar-se não pode salvar-se, nem dizer com o profeta: «Eis que Deus me ajuda, e o Senhor é o amparo da minha alma». Mas quem se humilhar como uma criança, esse é o maior no reino dos céus.", "link": "https://mlat.uzh.ch/browser?idno=8509", "original": "Pulchre puerum Domini appellat Israel, qui ab eo sit ad salvandum susceptus: obedientem, videlicet, et humilem, juxta quod Osee dicit: Quia puer Israel, et dilexi eum. Nam qui contemnit humiliari, non potest utique salvari, nec dicere cum Propheta: Ecce enim Deus adjuvat me, et Dominus susceptor est animae meae. Quicunque autem humiliaverit se sicut parvulus, hic est major in regno coelorum"}
+     ]
+    },
+    {
+     "id": "chamado",
+     "titulo": "«Eles se afastaram»: o chamado de Deus e a fuga dos homens",
+     "versiculos": [2, 3],
+     "itens": [
+      {"id": "teodoreto-os11-2-menino-ingrato", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário aos Doze Profetas (Interpretatio in XII prophetas)", "passagem": "sobre Os 11,1-4 (Patrologia Graeca)", "texto": "Pois eu os chamei do Egito e os libertei daquela amarga escravidão; mas eles, ingratos para comigo, preferiram o culto dos ídolos: é a estes que ele chama Baals. A mim, porém, que lhes atei os pés, livrei-os da carreira desordenada, mostrei para com eles um carinho de pai e apliquei a cada um toda espécie de remédio, não quiseram reconhecer.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf", "original": "Ἐγὼ γὰρ αὐτοὺς ἐξ Αἰγύπτου μετεκάλεσα, καὶ τῆς πικρᾶς ἐκείνης ἠλευθέρωσα δουλείας· αὐτοὶ δὲ ἀγνώμονες περὶ ἐμὲ γενόμενοι, τὴν τῶν εἰδώλων λατρείαν προ είλοντο· ταῦτα γὰρ καλεῖ Βααλείμ· ἐμὲ δὲ τὸν συμ ποδίσαντα, καὶ τῆς ἀτάκτου φορᾶς ἀπαλλάξαντα, καὶ πατρικὴν περὶ αὐτὸν φιλοστοργίαν ἐπιδειξάμενον, καὶ ἴασιν αὐτῷ παντοδαπῆ ἐπιτεθεικότα, ἐπιγνῶναι οὐκ ἠβουλήθη"},
+      {"id": "lapide-os11-2-chamados-e-fugiam", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário aos Profetas Menores (Commentaria in duodecim prophetas minores)", "passagem": "sobre Os 11,2 (Vivès)", "texto": "Assim como eu os chamei, assim eles, sem pudor, se afastaram de mim: tão grande quanto a minha bondade e insistência em chamar foi a dureza e a teimosia deles em resistir e rejeitar o meu chamado.", "link": "https://archive.org/details/commentariainscr13lapi", "original": "Uti ego eos vocavi, ita ipsi impudentes averterunt se a me: quanta fuit mea benignitas et assiduitas in vocando, tanta fuit eorum durities et contumacia in resistendo, et respuendo meam vocationem."},
+      {"id": "pio-xii-haurietis-aquas-os11-amor-que-renova", "autor": "Pio XII", "sobre": "papa (1876–1958)", "obra": "Encíclica Haurietis aquas", "passagem": "parte I, sobre Os 11,1.3-4 e 14,5-6 (AAS 48 (1956); vatican.va)", "texto": "Trata-se de um amor que, longe de diminuir ou acabar por causa da perfídia e dos enormes crimes dos traidores, antes os castiga como merecem, mas só para isto: não para repudiar e despedir a esposa que se afastou e foi infiel e os filhos ingratos, mas para os expiar, purificar e unir de novo a si com laços de amor renovados e fortalecidos.", "link": "https://www.vatican.va/content/pius-xii/la/encyclicals/documents/hf_p-xii_enc_15051956_haurietis-aquas.html", "original": "De caritate agitur, quae tantum abest ut imminuatur vel deficiat ob proditorum perfidiam atque immania scelera, ut potius eadem pro merito quidem puniat, sed illa tantum de causa ut abalienatam infidamque sponsam atque ingratos filios — nedum repudiet ac dimittat — expiet, purificet, ac renovatis confirmatisque amoris nexibus secum iterum coniungat"}
+     ]
+    },
+    {
+     "id": "andar",
+     "titulo": "«Tomando-os pelos braços»: Deus que cuida como um pai",
+     "versiculos": [3],
+     "itens": [
+      {"id": "antonio-sermao-pascoa2-os11-3-bracos-na-cruz", "autor": "Santo Antônio de Pádua", "sobre": "frade franciscano (1195–1231), pregador, Doutor da Igreja", "obra": "Sermões (Sermones dominicales et festivi)", "passagem": "II Domingo depois da Páscoa, sobre Os 11,3 (texto latino de documentacatholicaomnia.eu)", "texto": "No seio da misericórdia ele nos ergueu, como a mãe ao filho. Por isso ele mesmo diz em Oseias: «Eu fui quem criou Efraim; carreguei-os nos meus braços». Ele nos alimenta com o seu sangue, como com leite.", "link": "https://www.documentacatholicaomnia.eu/03d/1195-1231,_Antonius_Patavinus,_Sermo_015_Dominica_II_Post_Pascha,_LT.pdf", "original": "In sinu misericordiae, sicut mater filium, nos levavit. Unde ipse dicit in Osee: Ego nutritius Ephraim; in brachiis meis portavi eos (Os 11, 3). Ipse nos nutrit, tamquam lacte, sanguine suo."},
+      {"id": "filipe-harvengt-clerigos-os11-3-paciencia-que-cura", "autor": "Filipe de Harvengt", "sobre": "abade premonstratense de Bonne-Espérance (c. 1100–1183)", "obra": "Sobre a instrução dos clérigos (De institutione clericorum)", "passagem": "livro V (a obediência dos clérigos), sobre Os 11,3 (Patrologia Latina)", "texto": "Neste erro, porém, a paciência divina os suportou por muito tempo e, por fim, por meio de Moisés e Aarão, os chamou para fora das trevas do próprio Egito, sem que eles compreendessem bem que esse suportar e esse chamar não pretendiam outra coisa senão curá-los misericordiosamente, ainda que resistissem.", "link": "https://mlat.uzh.ch/browser?idno=11634", "original": "In hoc autem errore divina eos diu patientia supportavit, et per Moysen et Aaron tandem eos de ejusdem Aegypti tenebris evocavit, non satis cognoscentes quod ejus supportatio vel evocatio nihil aliud intendebat, quam eos, licet renitentes, curare misericorditer contendebat."},
+      {"id": "francisco-audiencia-jose-os11-3-4-ternura", "autor": "Papa Francisco", "sobre": "papa (1936–2025)", "obra": "Audiência geral de 19 de janeiro de 2022 (São José, pai na ternura)", "passagem": "sobre Os 11,3-4 (vatican.va (italiano))", "texto": "É bela esta definição da Bíblia, que mostra a relação de Deus com o povo de Israel. E pensamos que foi essa mesma a relação de São José com Jesus.", "link": "https://www.vatican.va/content/francesco/it/audiences/2022/documents/20220119-udienza-generale.html", "original": "È bella questa definizione della Bibbia che fa vedere il rapporto di Dio con il popolo di Israele. E lo stesso rapporto pensiamo che sia stato quello di San Giuseppe con Gesù."}
+     ]
+    },
+    {
+     "id": "lacos",
+     "titulo": "«Com laços de amor»: Deus atrai sem forçar",
+     "versiculos": [4],
+     "itens": [
+      {"id": "cassiano-encarnacao-os11-4-correntes-alegres", "autor": "São João Cassiano", "sobre": "monge e abade em Marselha (c. 360–c. 435), mestre da vida monástica", "obra": "A encarnação do Senhor, contra Nestório (De incarnatione Christi)", "passagem": "livro IV, cap. 11 (Patrologia Latina)", "texto": "Assim como há laços que forçam, há também laços de amor, segundo o que diz o Senhor: «Eu os atraí com laços de amor». Grandes, em verdade, são estes laços, e de um amor inefável: os que são por eles atados alegram-se com as suas correntes.", "link": "https://mlat.uzh.ch/browser?idno=7557", "original": "Sicut sunt vincula coercitionis, ita sunt vincula charitatis, secundum illud quod ait Dominus: Attraxi eos in vinculis charitatis. Vere enim magna sunt haec vincula, et ineffabilis charitatis, quibus qui alligantur gaudent catenis suis."},
+      {"id": "sales-tratado-ii12-os11-4-cordas-de-adao", "autor": "São Francisco de Sales", "sobre": "bispo de Genebra (1567–1622), Doutor da Igreja", "obra": "Tratado do amor de Deus (Traité de l’amour de Dieu)", "passagem": "livro II, cap. 12, sobre Os 11,4 (Œuvres, ed. de Annecy, t. 4, p. 126)", "texto": "Sem dúvida, Teótimo, não somos puxados para Deus com laços de ferro, como os touros e os búfalos, mas por meio de convites, de atrativos deliciosos e de santas inspirações, que são, em suma, os laços de Adão e de humanidade: isto é, proporcionados e convenientes ao coração humano, ao qual a liberdade é natural.", "link": "https://archive.org/details/oeuvresdesaintfr04fran", "original": "Sans doute, Theotime, nous ne sommes pas tirés a Dieu par des liens de fer, comme les taureaux et les buffles, ains par manière d'allechemens, d'attraitz délicieux et de saintes inspirations, qui sont en somme les liens d'Adam et d'humanité ; c'est a dire proportionnés et convenables au cœur humain, auquel la liberté est naturelle."},
+      {"id": "filipe-harvengt-clerigos-os11-4-laco-macio", "autor": "Filipe de Harvengt", "sobre": "abade premonstratense de Bonne-Espérance (c. 1100–1183)", "obra": "Sobre a instrução dos clérigos (De institutione clericorum)", "passagem": "livro V (a obediência dos clérigos), sobre Os 11,4 (Patrologia Latina)", "texto": "Para que Adão, depois do pecado, não continuasse a errar e não se afastasse do seu Criador sem volta, o mesmo Criador lançou atrás dele, que fugia, a corda da sua misericórdia, e pelo dom da sua graça fez que ele se convertesse e voltasse a si; e, voltado, prendeu-o com o suave laço da caridade, para que seguisse, pelo arbítrio da própria vontade, aquele que o atraía.", "link": "https://mlat.uzh.ch/browser?idno=11634", "original": "Ne Adam post peccatum diutius oberraret; et a suo Creatore irrevocabiliter elongaret, post illum fugientem idem Creator miserationis suae funiculum jecit, et eum ad se converti et reverti dono gratiae suae fecit: reversumque irretivit molli vinculo charitatis, ut trahentem sequeretur arbitrio propriae voluntatis"},
+      {"id": "ricardo-sv-graus-os11-4-funiculos-beneficios", "autor": "Ricardo de São Vítor", "sobre": "cônego regular de São Vítor (Paris) (m. 1173)", "obra": "Sobre os quatro graus da caridade violenta (De quatuor gradibus violentae charitatis)", "passagem": "no começo do tratado, sobre Os 11,4 (Patrologia Latina)", "texto": "Mas o que são estas cordas de Adão, nosso primeiro pai, senão os dons de Deus? Que são, digo, estes laços de amor, senão os benefícios de Deus? Os bens da natureza, da graça e da glória. Com estes laços da sua bondade ele nos obrigou a si e nos fez devedores de benevolência. Criou a natureza, deu a graça, prometeu a glória. Eis a corda tríplice: os dons da criação, os bens da justificação, os prêmios da glorificação. […] Mas o Senhor, com mão poderosa, ainda multiplicou sobre nós os laços do seu amor, para nos apertar mais estreitamente a si e nos envolver mais profundamente.", "link": "https://mlat.uzh.ch/browser?idno=11541", "original": "Sed qui sunt isti funiculi Adam primi parentis nostri, nisi munera Dei? Quae, inquam, sunt ista charitatis vincula, nisi Dei beneficia? Bona naturae, gratiae et gloriae. His enim beneficentiae vinculis obnoxium fecit, et benevolentiae debitorem constituit. Naturam condidit, gratiam contulit, gloriam repromisit. Ecce funiculus triplex: Dona conditionis, bona justificationis, praemia glorificationis. [...] Adjecit autem et Dominus adhuc manu valida multiplicare super nos charitatis suae vincula, ut nos sibi arctius astringeret, altius irretiret."}
+     ]
+    },
+    {
+     "id": "inclinar",
+     "titulo": "«Eu me inclinava»: Deus desce até nós para nos atrair",
+     "versiculos": [4],
+     "itens": [
+      {"id": "jeronimo-os11-4-lacos-o-pai-atrai", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Oseias (Commentaria in Osee)", "passagem": "sobre Os 11,4 (Patrologia Latina)", "texto": "Ou de outro modo: amei-os tanto, e fui pastor tão clemente, que eu mesmo carregava aos ombros a ovelha doente; eles, porém, não souberam que eu os curava com a minha paixão, e que eu, que amo todos os homens, os atraía à fé com laços de amor, segundo o que está escrito no Evangelho: «Ninguém vem a mim, se o Pai, que me enviou, não o atrair». E julgaram que o meu jugo leve era pesadíssimo; e inclinei-me para eles, deixando o reino dos céus, para comer com eles, tomada a forma de homem, ou seja, dei-lhes a comer o meu corpo: eu mesmo sou o alimento e o conviva.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInOs2", "original": "Aliter: Intantum dilexi eos, et tam clemens pastor fui, ut morbidam ovem humeris meis ipse portarem: ipsi vero ignoraverunt quod mea illos passione curarem: et qui amator sum omnium hominum, traherem eos ad credendum in vinculis charitatis, juxta illud quod in Evangelio scriptum est: Nemo venit ad me, nisi Pater qui misit me traxerit eum. Et arbitrati sunt jugum meum leve, esse gravissimum: et declinavi ad eos deserens regna coelorum, ut cum eis vescerer, assumpta forma hominis, sive dedi eis esum Corporis mei: ipse et cibus et conviva."},
+      {"id": "cirilo-os11-4-bondade-com-quem-nao-o-conhece", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário aos Doze Profetas (Commentarius in XII prophetas)", "passagem": "sobre Os 11,3-4 (Patrologia Graeca)", "texto": "Dar bens aos que já creram, o reconheceram e escolheram adorar só a ele tem a sua razão e não foge ao que é de esperar, pois quem quer agir retamente honra o que já é seu e correu para ele; mas mostrar-se doador de todo bem também aos ainda profanos, que não o conhecem, é um excesso de amor pelos homens e de maravilha, e prova de uma mansidão verdadeiramente divina.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20xii%20prophetas%20minores.pdf", "original": "τὸ μὲν γὰρ, τοῖς ἤδη πεπιστευκόσι καὶ ἐπεγνωκόσιν αὐτὸν καὶ αὐτῷ δὴ μόνῳ προσκυνεῖν ᾑρημένοις, ἀπονέμειν τὰ ἀγαθὰ, λόγον ἂν ἔχοι τὸν πρέποντα, καὶ οὐκ ἔξω τοῦ εἰκότος τὸ χρῆμα κείσεται· τιμᾷ γάρ τις, εἴπερ ἕλοιτο δρᾶν ὀρθῶς, τὸν οἰκεῖον ἤδη καὶ προσδεδραμηκότα· τὸ δὲ καὶ τοῖς βεβήλοις ἔτι καὶ οὐκ εἰδόσιν αὐτὸν, παντὸς ἀγαθοῦ φαίνεσθαι χορηγὸν, ὑπερβολὴν ἂν ἔχοι φιλανθρω- πίας καὶ θαύματος, καὶ θεοπρεποῦς ἀληθῶς ἀπόδειξιν ἡμερό- τητος."},
+      {"id": "afonso-novena-natal-os11-4-encarnacao-lacos", "autor": "Santo Afonso Maria de Ligório", "sobre": "bispo de Sant'Agata dei Goti (1696–1787), fundador dos Redentoristas, Doutor da Igreja", "obra": "Novena do santo Natal (Novena del santo Natale)", "passagem": "discurso I, sobre Os 11,4 (Opere ascetiche, vol. II)", "texto": "Os homens se deixam puxar pelo amor: os sinais de afeto que alguém lhes mostra são como correntes que os prendem e os obrigam, quase à força, a amar quem os ama. Para isso o Verbo eterno quis fazer-se homem: para atrair a si, com um sinal de afeto que não podia haver maior, o amor dos homens.", "link": "https://archive.org/details/opereascetichedi0003ligu", "original": "Gli uomini si fan tirare dall’amore: i segni d’affetto che taluno loro dimostra son certe catene che li legano e gli obbligano quasi per forza ad amare chi gli ama. A questo fine il Verbo eterno volle farsi uomo per tirarsi con tal segno d’affetto (che maggiore non poteva ritrovare) l’amore degli uomini"}
+     ]
+    },
+    {
+     "id": "recusa",
+     "titulo": "«Recusaram converter-se»: o fruto dos próprios projetos",
+     "versiculos": [5, 6],
+     "itens": [
+      {"id": "jeronimo-os11-5-sem-volta-por-nao-converter", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Oseias (Commentaria in Osee)", "passagem": "sobre Os 11,5 (Patrologia Latina)", "texto": "Quando diz: «Não voltará para a terra do Egito», mostra que deseja voltar, mas não pode ir. Israel desejava voltar, implorando auxílio aos egípcios; mas foi tomado pelo assírio, que o capturou e o dominou por direito de vencedor; e sofreu isto porque não quis converter-se nem fazer penitência.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInOs2", "original": "Quando dicit: non revertetur in terram Aegypti, ostendit quod reverti cupiat, sed ire non possit. Reverti autem cupiebat Israel ab Aegyptiis auxilium efflagitans; sed possessus est ab Assyrio, qui cepit eum, et dominatus est illius jure victoris, et hoc passus est, quia converti noluit, nec agere poenitentiam."},
+      {"id": "teodoreto-os11-6-colher-os-frutos-dos-planos", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário aos Doze Profetas (Interpretatio in XII prophetas)", "passagem": "sobre Os 11,6 (Patrologia Graeca)", "texto": "Por isso, ainda que disponha de multidão e de armaduras, não mostrará nada de valoroso; mas colherá os frutos dos maus projetos e ficará longe da sua terra, porque eu entregarei aos inimigos tudo o que é precioso e o humilharei continuamente.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf", "original": "Τούτου γὰρ χάριν, καὶ πλήθει χρώμενος καὶ πανοπλίαις, οὐδὲν ἀνδρεῖον ἐπιδείξεται· ἀλλὰ τῶν κακῶν βουλευμάτων δρέψεται τοὺς καρποὺς, καὶ πόῤῥω τῆς οἰκείας γενήσεται γῆς· ἐπειδὴ ἐγὼ πάντα τὰ τίμια παραδώσω τοῖς ἐναντίοις, καὶ διηνεκῶς ταπεινώσω."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "coracao",
+     "titulo": "«O meu coração se revolve»: a misericórdia vence a ira",
+     "versiculos": [8],
+     "itens": [
+      {"id": "jeronimo-os11-8-coracao-do-pai-se-comove", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Oseias (Commentaria in Osee)", "passagem": "sobre Os 11,8 (Patrologia Latina)", "texto": "E depois de ter pronunciado uma sentença dura, e até cruel, de novo a misericórdia se deixa vencer pelo afeto de pai, e ele abranda com a piedade paterna a severidade do juízo. Pois diz: «Voltou-se em mim o meu coração». Logo que eu disse que faria de Efraim e de Israel como Adamá e Seboim, comoveram-se as minhas entranhas. Pesou-me destruir para sempre o povo que outrora foi meu: por isso não agirei segundo o furor da minha ira, nem mudarei da minha clemência, para destruir Efraim; pois não firo para perder para sempre, mas para corrigir.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInOs2", "original": "Cumque duram, immo crudelem sententiam protulisset, rursum parentis affectu misericordia vincitur, et austeritatem judicii pietate mitigat patris. Dicit enim: Conversum est in me cor meum: pariter conturbata est poenitudo mea. Statim ut locutus sum, me Ephraim et Israel sicut Adama Seboimque positurum, mea commota sunt viscera. Poenituit me meum quondam populum delere in perpetuum: idcirco non faciam secundum furorem iracundiae meae, nec de mea clementia commutabor, ut disperdam Ephraim: non enim percutio ut perdam in perpetuum; sed ut emendem."},
+      {"id": "teodoreto-os11-8-ira-e-compaixao-para-chamar", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário aos Doze Profetas (Interpretatio in XII prophetas)", "passagem": "sobre Os 11,8-9 (Patrologia Graeca)", "texto": "Ele imita um pai e uma mãe, que a natureza perturba e que não conseguem por muito tempo dar as costas aos filhos. Diz isto não como quem agora quer uma coisa e depois muda de plano; mas dá à palavra a figura da ira e da bondade, do castigo e da misericórdia, assustando por uma e animando pela outra.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf", "original": "Πατέρα μιμεῖται καὶ μητέρα ὑπὸ τῆς φύσεως διαταραττομένους, καὶ ἐπὶ πλεῖστον ἀποστρέφεσθαι τὰ τέκνα μὴ δυναμέ νους. Ταῦτα δὲ λέγει, οὐχ ὡς νῦν μὲν τοῦτο βουλόμε νος, νῦν δὲ τοῦτο μεταβουλευόμενος· ἀλλὰ σχημα τίζει τὸν λόγον εἰς ὀργὴν καὶ φιλανθρωπίαν, εἰς τιμωρίαν καὶ ἔλεον, καὶ δι' ἐκείνων καταπλήττων, καὶ διὰ τούτων προτρέπων."},
+      {"id": "bento-xvi-deus-caritas-est-10-os11-8-perdao", "autor": "Bento XVI", "sobre": "papa (1927–2022)", "obra": "Encíclica Deus caritas est", "passagem": "n. 10, sobre Os 11,8-9 (vatican.va (texto italiano))", "texto": "O amor apaixonado de Deus pelo seu povo, pelo homem, é ao mesmo tempo um amor que perdoa. É tão grande que volta Deus contra si mesmo, o seu amor contra a sua justiça.", "link": "https://www.vatican.va/content/benedict-xvi/it/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html", "original": "L'amore appassionato di Dio per il suo popolo — per l'uomo — è nello stesso tempo un amore che perdona. Esso è talmente grande da rivolgere Dio contro se stesso, il suo amore contro la sua giustizia."}
+     ]
+    },
+    {
+     "id": "deus",
+     "titulo": "«Eu sou Deus, e não homem»: Deus corrige para emendar",
+     "versiculos": [9],
+     "itens": [
+      {"id": "jeronimo-os11-9-deus-corrige-para-emendar", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Oseias (Commentaria in Osee)", "passagem": "sobre Os 11,9 (Patrologia Latina)", "texto": "«Pois eu sou Deus, e não homem.» O homem castiga para perder; Deus corrige para emendar. «Sou o Santo no meio de ti, e não entrarei na cidade», isto é, não sou um daqueles que habitam nas cidades, que vivem segundo as leis humanas, que tomam a crueldade por justiça, para quem o sumo direito é suma maldade; a minha lei e a minha justiça é salvar os que se corrigem.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInOs2", "original": "Deus enim ego sum, et non homo. Homo ad hoc punit ut perdat, Deus ad hoc corripit ut emendet. In medio tui sanctus, et non ingrediar civitatem, hoc est, non sum unus de his, qui in urbibus habitant, qui humanis legibus vivunt, qui crudelitatem arbitrantur justitiam, quibus jus summum summa malitia est; mea autem lex meaque justitia est salvare correctos."},
+      {"id": "cirilo-os11-9-deus-santo-corrige-para-unir", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário aos Doze Profetas (Commentarius in XII prophetas)", "passagem": "sobre Os 11,9 (Patrologia Graeca)", "texto": "Castigo, diz ele, porque não sou apenas bom, como Deus, mas além disso santo: odeio as injustiças, afasto-me dos que estão manchados, rejeito o que é inimigo de Deus, converto o culpado, limpo o profano, para que de novo se una a mim.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20xii%20prophetas%20minores.pdf", "original": "κολάζω, φησὶν, εἰμὶ γὰρ οὐ μόνον ἀγαθὸς, ὡς Θεός· ἀλλὰ πρὸς τούτῳ καὶ ἅγιος, μισῶν ἀδικίας, ἀποστρεφόμενος τοὺς μεμολυσμένους, παραιτού- μενος τὸν θεομισῆ, καὶ ἐπιστρέφων τὸν ἀλιτήριον, διασμή- χων τὸ βέβηλον, ἵνα μοι πάλιν συνάπτηται."},
+      {"id": "afonso-flagelos-discurso-i-os11-9-deus-nao-homem", "autor": "Santo Afonso Maria de Ligório", "sobre": "bispo de Sant'Agata dei Goti (1696–1787), fundador dos Redentoristas, Doutor da Igreja", "obra": "Nove discursos para tempos de flagelos (Nove discorsi)", "passagem": "discurso I, sobre Os 11,9 (texto italiano (IntraText))", "texto": "Não, eu não vos castigarei, se vos emendardes, diz ainda o Senhor, porque eu sou Deus, e não homem: «Não darei curso ao ardor da minha ira, porque eu sou Deus, e não homem». E quer dizer que os homens nunca esquecem as injúrias, mas ele, quando vê um pecador arrependido, esquece todas as ofensas que este lhe fez.", "link": "https://www.intratext.com/IXT/ITASA0000/", "original": "No, io non vi castigherò, se voi vi emendate, dice inoltre il Signore, perché io sono Dio, non uomo: Non faciam furorem irae meae, quoniam Deus ego et non homo. E vuol dire che gli uomini non si scordano mai delle ingiurie, ma egli quando vede un peccatore pentito, si scorda di tutte le offese che gli ha fatte"},
+      {"id": "catecismo-208-os11-9-deus-santo-perdoa", "autor": "Catecismo da Igreja Católica", "obra": "Catecismo da Igreja Católica", "passagem": "n. 208, sobre Os 11,9 (edição típica latina, vatican.va)", "texto": "Mas, porque Deus é santo, pode perdoar ao homem que diante dele se descobre pecador: «Não darei curso ao ardor da minha ira […], porque eu sou Deus, e não homem; sou o Santo no meio de ti» (Os 11,9).", "link": "https://www.vatican.va/archive/catechism_lt/p1s2c1p1_lt.htm", "original": "Sed quia Deus sanctus est, potest homini ignoscere, qui se coram Illo peccatorem detegit: « Non faciam furorem irae meae, [...] quoniam Deus ego et non homo, in medio tui Sanctus » (Os 11,9)."}
+     ]
+    },
+    {
+     "id": "volta",
+     "titulo": "O rugido do leão e a volta das pombas",
+     "versiculos": [10, 11],
+     "itens": [
+      {"id": "jeronimo-os11-10-rugido-que-liberta", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Oseias (Commentaria in Osee)", "passagem": "sobre Os 11,10-11 (Patrologia Latina)", "texto": "Digamos também de outro modo: quando rugir o verdadeiro leão, logo se calará o falso leão, que é, segundo o apóstolo Pedro, o nosso adversário, e nenhuma doutrina perversa poderá abrir a boca; e os que antes tinham sido capturados por ele, libertados pelo rugido do leão e pela ameaça terrível, seguirão o Senhor, seu Deus.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInOs2", "original": "Dicamus et aliter: Cum verus leo infremuerit, falsus leo qui est, juxta apostolum Petrum, adversarius noster, illico conticescet, et omne dogma perversum os suum aperire non poterit: quique ante ab eo capti fuerant, rugitu leonis soluti et comminatione terribili, sequentur Dominum Deum suum."},
+      {"id": "teodoreto-os11-11-pombas-que-voltam", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário aos Doze Profetas (Interpretatio in XII prophetas)", "passagem": "sobre Os 11,11 (Patrologia Graeca)", "texto": "Assim como as outras aves, e especialmente as pombas, voando e rodeando, voltam facilmente aos seus ninhos, assim também a vós, uns daqui, outros dali, ele vos reconduzirá com facilidade e fará que recebais de novo a terra que vos gerou.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf", "original": "Ὃν τρόπον γὰρ τά τε ἄλλα ὄρνεα, καὶ διαφερόντως αἱ περιστεραὶ, τῇ πτήσει χρώμεναι καὶ περιπετόμεναι, ῥᾳδίως ἐπανίασιν εἰς τὰς οἰκείας καλιάς· οὕτω καὶ ὑμᾶς τοὺς μὲν ἔνθεν, τοὺς δὲ ἐκεῖθεν, εὐπετῶς ἐπαν άξει, καὶ τὴν ἐνεγκοῦσαν ἀπολαβεῖν παρασκευάσει."},
+      {"id": "alberto-os11-11-pomba-volta-do-egito", "autor": "Santo Alberto Magno", "sobre": "dominicano, bispo de Ratisbona (c. 1200–1280), Doutor da Igreja, mestre de São Tomás", "obra": "Comentário aos Profetas Menores (Enarrationes in duodecim prophetas minores)", "passagem": "sobre Os 11,11 (ed. Borgnet)", "texto": "Do Egito vêm os que vêm da concupiscência da carne e dos desejos do mundo. Da Assíria, os que vêm da soberba e do orgulho da ambição.", "link": "https://archive.org/details/gtu_32400003129685_19", "original": "De Aegypto veniunt qui a concupiscentia carnali et desideriis saeculi veniunt. De Assur, qui de superbia et fastu ambitionis."}
+     ]
+    }
+   ]
+  }
+ }
 }
