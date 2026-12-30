@@ -1,0 +1,38 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Sermones inediti, col. 0870 (cc 7505): «Luc. X, 27 (nota de Migne)» (v. 27)
+- Augustinus Hipponensis, De Genesi ad litteram, col. 0306 (cc 7302): «Luc. X, 39» (v. 39)
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1219 (cc 21385): «Luc. X, 21» (v. 21)
+- Santo Agostinho (354–430): mais 19 lugar(es) que citam ou tratam Lc 10, fora do teto.
+- Ambrosius Mediolanensis, De poenitentia, col. 0482B (cc 6975): «Luc. X, 33 (nota de Migne)» (v. 33)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 0944A (cc 6956): «Luc. X, 41 (nota de Migne)» (v. 41)
+- Ambrosius Mediolanensis, De interpellatione Job et David, col. 0834A (cc 6955): «Luc. X, 18 (nota de Migne)» (v. 18)
+- Santo Ambrósio (c. 340–397): mais 19 lugar(es) que citam ou tratam Lc 10, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Epistolam ad Titum, col. 0561D (cc 7189): «Luc. X, 16» (v. 16)
+- Hieronymus Stridonensis, Epistolae, col. 0410 (cc 7132): «Luc. 10. 41 (nota de Migne)» (v. 41)
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0306C (cc 7170): «Luc. X (nota de Migne)» (v. 19)
+- São Jerônimo (c. 347–420), fora do comentário: mais 31 lugar(es) que citam ou tratam Lc 10, fora do teto.
+- Gregorius I, Moralia, col. 0764C (cc 21427): «Luc. X, 41» (v. 41)
+- Gregorius I, Commentarii in librum I Regum, col. 0421B (cc 21352): «Luc. X, 16 (nota de Migne)» (v. 16)
+- Gregorius I, Commentarii in librum I Regum, col. 0024D (cc 21352): «Luc. X, 22 (nota de Migne)» (v. 22)
+- São Gregório Magno (c. 540–604): mais 24 lugar(es) que citam ou tratam Lc 10, fora do teto.
+- Hilarius Pictaviensis, De Trinitate, col. 0419A (cc 6871): «Luc. X, 22» (v. 22)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0443C (cc 21450): «Luc. X, 18» (v. 18)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0525C (cc 21450): «Luc. X, 15 (nota de Migne)» (v. 15)
+- Santo Hilário de Poitiers (c. 310–367): mais 1 lugar(es) que citam ou tratam Lc 10, fora do teto.
+- Leo I, Sermones, col. 0464B (cc 7631): «Luc. X, 27» (v. 27)
+- Leo I, Sermones, col. 0320A (cc 7631): «Luc. X, 10» (v. 10)
+- Leo I, Sermones, col. 0406A (cc 7631): «Luc. X, 19» (v. 19)
+- Cyprianus Carthaginensis, Epistolae 1, col. 0994A (cc 95): «Lucae X» (v. 34)
+- Tertullianus, De idololatria, col. 0695A (cc 46): «Luc, X»
+- Tertullianus, De anima, col. 0674B (cc 66): «Luc, X, 18» (v. 18)
+- Tertullianus, Adversus Marcionem, col. 0418C (cc 63): «Luc. X» (v. 1)
+- Tertuliano (c. 160–c. 225): mais 2 lugar(es) que citam ou tratam Lc 10, fora do teto.
+- Bernardus Claraevallensis, Sermones de diversis, col. 0671A (cc 11257): «Luc. X, 38» (v. 38)
+- Bernardus Claraevallensis, Sermones in Cantica canticorum, col. 0996D (cc 11258): «Luc. X, 30 (nota de Migne)» (v. 30)
+- Bernardus Claraevallensis, De gradibus humilitatis et superbiae, col. 0942B (cc 11197): «Luc. X, 21» (v. 21)
+- São Bernardo de Claraval (1090–1153): mais 29 lugar(es) que citam ou tratam Lc 10, fora do teto.
+- Joannes Cassianus, Collationes, col. 1246B (cc 7530): «Lucae X» (v. 42)
+- Fulgentius Ruspensis, Sermones inediti, col. 0842A (cc 7815): «Luc. X, 24» (v. 24)
+- Beda, Allegorica expositio in Parabolas Salomonis, col. 0954B (cc 8458): «Luc. X (nota de Migne)» (v. 21)
+- Outros Padres latinos (vários): mais 42 lugar(es) que citam ou tratam Lc 10, fora do teto.

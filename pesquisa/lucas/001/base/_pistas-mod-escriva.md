@@ -1,0 +1,28 @@
+# Pistas (mod-escriva)
+
+- 510 (Lc 1,38) — https://escriva.org/es/camino/510/
+- 512 (Lc 1,38) — https://escriva.org/es/camino/512/
+- 763 (Lc 1,38) — https://escriva.org/es/camino/763/
+- 912 (Lc 1,38) — https://escriva.org/es/camino/912/
+- 33 (Lc 1,38) — https://escriva.org/es/surco/33/
+- 124 (Lc 1,38) — https://escriva.org/es/surco/124/
+- 588 (Lc 1,38) — https://escriva.org/es/forja/588/
+- 172 (Lc 1,38,46,47,48,49) — https://escriva.org/es/es-cristo-que-pasa/172/
+- 173 (Lc 1,38,46,47,48,49) — https://escriva.org/es/es-cristo-que-pasa/173/
+- 25 (Lc 1,38) — https://escriva.org/es/amigos-de-dios/25/
+- 109 (Lc 1,38) — https://escriva.org/es/amigos-de-dios/109/
+- 284 (Lc 1,38,45) — https://escriva.org/es/amigos-de-dios/284/
+- 112 (Lc 1,38) — https://escriva.org/es/conversaciones/112/
+- 20 (Lc 1,38) — https://escriva.org/es/cartas-1/20/
+- 371 (Lc 1,39) — https://escriva.org/es/surco/371/
+- 566 (Lc 1,45) — https://escriva.org/es/surco/566/
+- 204 (Lc 1,45) — https://escriva.org/es/amigos-de-dios/204/
+- 286 (Lc 1,45,46,47,48,49,50) — https://escriva.org/es/amigos-de-dios/286/
+- 95 (Lc 1,46) — https://escriva.org/es/surco/95/
+- 608 (Lc 1,46,47,48,49,50,51,52,53,54,55) — https://escriva.org/es/forja/608/
+- 144 (Lc 1,46,47,48,49) — https://escriva.org/es/es-cristo-que-pasa/144/
+- 178 (Lc 1,46,47,48,49) — https://escriva.org/es/es-cristo-que-pasa/178/
+- 291 (Lc 1,46,47,48,49,50) — https://escriva.org/es/amigos-de-dios/291/
+- 598 (Lc 1,48) — https://escriva.org/es/camino/598/
+- 289 (Lc 1,48) — https://escriva.org/es/surco/289/
+- 40 (Lc 1,48,49) — https://escriva.org/es/es-cristo-que-pasa/40/

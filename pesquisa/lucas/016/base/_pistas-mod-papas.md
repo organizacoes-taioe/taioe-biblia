@@ -1,0 +1,33 @@
+# Pistas (mod-papas)
+
+- 28 de agosto de 2002 (Lc 16, 9), só cita — http://www.vatican.va/content/john-paul-ii/pt/audiences/2002/documents/hf_jp-ii_aud_20020828.html
+- Exortação Apostólica Dilexi Te do Santo Padre Leão XIV sobre o amor para com os pobres (4 de outubro de 2025) (Lc 16, 19-31), só cita — http://www.vatican.va/content/leo-xiv/pt/apost_exhortations/documents/20251004-dilexi-te.html
+- Gaudium et spes (Lc 16,19-31 [nota]), só cita — cache/2corintios/modernos5/vat/gs.html
+- Gaudium et spes (Lc 16,1-31 [nota]), só cita — cache/2corintios/modernos5/vat/gs.html
+- Gaudium et spes (Lc. 16, 19-31 [nota]), só cita — cache/2corintios/modernos5/vat/gsla.html
+- Gaudium et spes (Lc. 16, 1-31 [nota]), só cita — cache/2corintios/modernos5/vat/gsla.html
+- Haerent animo (die 4 Augusti anno 1908) (Lc 16, 8), só cita — http://www.vatican.va/content/pius-x/la/apost_exhortations/documents/hf_p-x_exh_19080804_haerent-animo.html
+- Messaggio di Benedetto XVI per la Quaresima 2012 (Lc 16,19), só cita — http://www.vatican.va/content/benedict-xvi/it/messages/lent/documents/hf_ben-xvi_mes_20111103_lent-2012.html
+- Quaresima 2015: Rinfrancate i vostri cuori (Gc 5,8) (Lc 16,19-31), só cita — https://www.vatican.va/content/francesco/it/messages/lent/documents/papa-francesco_20141004_messaggio-quaresima2015.html
+- Quaresima 2016: "Misericordia io voglio e non sacrifici" (Mt 9,13). Le opere di misericordia nel cammino giubilare (Lc 16,20-21), só cita — https://www.vatican.va/content/francesco/it/messages/lent/documents/papa-francesco_20151004_messaggio-quaresima2016.html
+- Quaresima 2016: "Misericordia io voglio e non sacrifici" (Mt 9,13). Le opere di misericordia nel cammino giubilare (Lc 16,29), só cita — https://www.vatican.va/content/francesco/it/messages/lent/documents/papa-francesco_20151004_messaggio-quaresima2016.html
+- Quaresima 2017: La Parola è un dono. L’altro è un dono (Lc 16,19-31), só cita — https://www.vatican.va/content/francesco/it/messages/lent/documents/papa-francesco_20161018_messaggio-quaresima2017.html
+- Quaresima 2017: La Parola è un dono. L’altro è un dono (Lc 16,24), só cita — https://www.vatican.va/content/francesco/it/messages/lent/documents/papa-francesco_20161018_messaggio-quaresima2017.html
+- Quaresima 1998 (Lc 16, 19-31), só cita — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_09091997_lent-1998.html
+- Quaresima 1991 (Lc 16, 21), só cita — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_19900908_lent-1991.html
+- Quaresima 1991 (Lc 16, 19-31), só cita — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_19900908_lent-1991.html
+- Visita Pastorale a Matera per la conclusione del 27° Congresso Eucaristico Nazionale: Concelebrazione Eucaristica (25 settembre 2022) (Lc 16,26), só cita — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220925-omelia-matera.html
+- Santa Messa in occasione del 200° Anniversario del Corpo della Gendarmeria (18 settembre 2016) (Lc 16,13), só cita — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160918_200-anniv-gendarmeria-vaticana.html
+- Giubileo Straordinario della Misericordia: Giubileo delle persone socialmente escluse (13 novembre 2016) (Lc 16,19-21), só cita — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20161113_giubileo-omelia-senza-fissa-dimora.html
+- Viaggio Apostolico in Cile: Santa Messa nel Campus Lobito (Iquique, 18 gennaio 2018) (Lc 16,31), só cita — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180118_omelia-cile-iquique.html
+- Santa Messa (Parrocchia di Sant'Anna in Vaticano, 21 settembre 2025) (Lc 16,3-7), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250921-messa-parrocchia-santanna.html
+- Celebrazione eucaristica in occasione del Giubileo dei Catechisti (28 settembre 2025) (Lc 16,30), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250928-omelia-giubileo-catechisti.html
+- Udienza Giubilare. Catechesi. 6. Sperare è scegliere. Chiara di Assisi (4 ottobre 2025) (Lc 16,13-14) — http://www.vatican.va/content/leo-xiv/it/audiences/2025/documents/20251004-udienza-giubilare.html
+- Santa Messa (Parrocchia di Sant'Anna in Vaticano, 21 settembre 2025) (Lc 16,13) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250921-messa-parrocchia-santanna.html
+- Celebrazione eucaristica in occasione del Giubileo dei Catechisti (28 settembre 2025) (Lc 16,19-31) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250928-omelia-giubileo-catechisti.html
+- Udienza Generale del 19 ottobre 2022 - Catechesi sul discernimento. 6. Gli elementi del discernimento. Il libro della propria vita (Lc 16,10) — https://www.vatican.va/content/francesco/it/audiences/2022/documents/20221019-udienza-generale.html
+- Liturgia della Parola per la Giornata Mondiale di Preghiera per la Cura del Creato (1° settembre 2015) (Lc 16, 9) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150901_omelia-giornata-cura-creato.html
+- Santa Messa in occasione del 200° Anniversario del Corpo della Gendarmeria (18 settembre 2016) (Lc 16,1-8) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160918_200-anniv-gendarmeria-vaticana.html
+- Santa Messa in occasione del 200° Anniversario del Corpo della Gendarmeria (18 settembre 2016) (Lc 16,10) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160918_200-anniv-gendarmeria-vaticana.html
+- Giubileo Straordinario della Misericordia: Giubileo dei Catechisti (25 settembre 2016) (Lc 16,20) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160925_omelia-giubileo-catechisti.html
+- Santa Messa in occasione della Giornata mondiale del Migrante e del Rifugiato (29 settembre 2019) (Lc 16,20-21) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190929_omelia-migranti.html

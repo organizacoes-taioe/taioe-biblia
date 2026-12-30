@@ -1,0 +1,104 @@
+{
+ "livro": "jeremias",
+ "cap": 42,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "O povo consulta Jeremias", "de": 1},
+  {"id": "2", "titulo": "A resposta do Senhor", "de": 7}
+ ],
+ "texto": [
+  {"s": "O povo consulta Jeremias"},
+  {"v": 1, "t": "Então todos os chefes das tropas, Joanã, filho de Caree, Jezonias, filho de Osaías, e todo o povo, do menor ao maior, se aproximaram"},
+  {"v": 2, "t": "e disseram ao profeta Jeremias: Seja bem acolhida por ti a nossa súplica: reza ao Senhor, teu Deus, por nós, por todo este resto; pois, de muitos que éramos, restamos poucos, como vês com os teus próprios olhos."},
+  {"v": 3, "t": "Que o Senhor, teu Deus, nos indique o caminho que devemos seguir e o que devemos fazer."},
+  {"v": 4, "t": "O profeta Jeremias lhes respondeu: Eu ouvi. Vou rezar ao Senhor, vosso Deus, como pedistes; e toda palavra que o Senhor vos responder, eu a comunicarei a vós; não vos esconderei nada."},
+  {"v": 5, "t": "Eles disseram a Jeremias: Que o Senhor seja contra nós testemunha verdadeira e fiel, se não fizermos exatamente tudo o que o Senhor, teu Deus, te mandar dizer-nos."},
+  {"v": 6, "t": "Quer seja bom, quer seja mau, obedeceremos à voz do Senhor, nosso Deus, a quem te enviamos, para que tudo nos corra bem, obedecendo à voz do Senhor, nosso Deus."},
+  {"s": "A resposta do Senhor"},
+  {"v": 7, "t": "Dez dias depois, a palavra do Senhor foi dirigida a Jeremias;"},
+  {"v": 8, "t": "e ele chamou Joanã, filho de Caree, todos os chefes das tropas que estavam com ele e todo o povo, do menor ao maior,"},
+  {"v": 9, "t": "e lhes disse: Assim diz o Senhor, o Deus de Israel, a quem me enviastes para apresentar diante dele a vossa súplica:"},
+  {"v": 10, "t": "Se continuardes a morar nesta terra, eu vos edificarei e não vos destruirei, eu vos plantarei e não vos arrancarei; pois me arrependo do mal que vos fiz."},
+  {"v": 11, "t": "Não temais o rei da Babilônia, de quem tendes tanto medo; não o temais, oráculo do Senhor, pois eu estou convosco para vos salvar e vos livrar da sua mão."},
+  {"v": 12, "t": "Farei que encontreis misericórdia: ele terá misericórdia de vós e vos fará voltar para a vossa terra."},
+  {"v": 13, "t": "Mas, se disserdes: Não ficaremos nesta terra, e não obedecerdes à voz do Senhor, vosso Deus,", "np": 1},
+  {"v": 14, "t": "dizendo: Não; iremos para a terra do Egito, onde não veremos a guerra, não ouviremos o som da trombeta, nem teremos fome de pão, e lá moraremos,"},
+  {"v": 15, "t": "então ouvi a palavra do Senhor, resto de Judá: Assim diz o Senhor dos exércitos, o Deus de Israel: Se estais decididos a ir para o Egito e fordes morar lá como estrangeiros,"},
+  {"v": 16, "t": "a espada que temeis vos alcançará lá, na terra do Egito, e a fome que vos preocupa vos seguirá até o Egito, e lá morrereis."},
+  {"v": 17, "t": "Todos os homens que estão decididos a ir para o Egito para morar lá como estrangeiros morrerão pela espada, pela fome e pela peste; nenhum deles sobreviverá nem escapará da desgraça que farei cair sobre eles."},
+  {"v": 18, "t": "Pois assim diz o Senhor dos exércitos, o Deus de Israel: Assim como a minha ira e o meu furor se derramaram sobre os habitantes de Jerusalém, assim o meu furor se derramará sobre vós quando entrardes no Egito; e sereis objeto de execração, de espanto, de maldição e de insulto, e nunca mais vereis este lugar."},
+  {"v": 19, "t": "O Senhor vos disse, resto de Judá: Não entreis no Egito. Sabei bem que hoje vos adverti:", "np": 1},
+  {"v": 20, "t": "vós vos enganastes a vós mesmos. Pois me enviastes ao Senhor, vosso Deus, dizendo: Reza por nós ao Senhor, nosso Deus, e comunica-nos tudo o que o Senhor, nosso Deus, disser, e nós o faremos."},
+  {"v": 21, "t": "Hoje eu vos comuniquei, mas não obedecestes à voz do Senhor, vosso Deus, em nada daquilo que ele me mandou dizer-vos."},
+  {"v": 22, "t": "Agora, pois, sabei bem que morrereis pela espada, pela fome e pela peste no lugar para onde quisestes ir para morar como estrangeiros."}
+ ],
+ "notas": [],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "reza",
+     "titulo": "«Reza por nós»: o povo pede a oração do profeta",
+     "versiculos": [2, 3, 4],
+     "itens": [
+      {"id": "crisostomo-jr42-2-indignos-pedem-oracao", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Fragmentos sobre Jeremias, das cadeias (Fragmenta in Jeremiam)", "passagem": "sobre Jr 42,1-3 (PG 64)", "texto": "Sabem que são indignos de obter resposta, porque muitas vezes não creram no que lhes fora dito. Por isso dizem: «Tem piedade de nós», ainda que sejamos indignos.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/Fragmenta%20in%20Jeremiam.pdf", "original": "Ἴσασιν ἀναξίους ἑαυτοὺς ὄντας τοῦ τυχεῖν ἀποκρίσεως, ἐπειδὴ πολλάκις ἠπίστησαν τοῖς εἰρημένοις. Διὰ τοῦτό φησιν, Ἐλέησον ἡμᾶς, εἰ καὶ ἀνάξιοί ἐσμεν."},
+      {"id": "tomas-in-jer-42-2-pedido-de-oracao", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário a Jeremias (In Jeremiam prophetam expositio)", "passagem": "cap. 42, lectio 1 (Corpus Thomisticum)", "texto": "Primeiro pedem o auxílio da oração, e aí está o pedido: «Caia a nossa súplica diante de ti»; como quem diz: encontre acolhida junto de ti. Eclesiástico 35: «A oração de quem se humilha atravessa as nuvens».", "link": "https://www.corpusthomisticum.org/cph.html", "original": "Primo petunt orationis suffragia: ubi ponitur petitio: cadat oratio nostra in conspectu tuo; quasi dicat: locum habeat apud te. Eccli. 35: oratio humiliantis se nubes penetrabit"},
+      {"id": "teodoreto-jr42-4-pedem-bem-profeta-intercede", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Interpretação de Jeremias (Interpretatio in Jeremiam)", "passagem": "sobre Jr 42,2-6 (PG 81)", "texto": "Suplicam, na verdade, com acerto, e desejam aprender o que se deve fazer. Mas desobedecem, como de costume, e contradizem as leis divinas; o profeta, porém, promete tanto interceder como dar a conhecer o que for ordenado.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Jeremiam.pdf", "original": "Ἀντιβολοῦσι μὲν ὀρθῶς, καὶ μαθεῖν τὸ πρακτέον ἐπιθυμοῦσιν. Ἀπει θοῦσι δὲ συνήθως, καὶ τοῖς θείοις ἀντιλέγουσι νόμοις· ὁ δέ γε προφήτης καὶ ἀντιβολήσειν ὑπισχνεῖται, καὶ μηνύσειν τὰ κελευόμενα·"}
+     ]
+    },
+    {
+     "id": "promessa",
+     "titulo": "«Obedeceremos»: prontos para prometer, não para cumprir",
+     "versiculos": [5, 6],
+     "itens": [
+      {"id": "crisostomo-jr42-5-prontos-prometer-nao-fazer", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Fragmentos sobre Jeremias, das cadeias (Fragmenta in Jeremiam)", "passagem": "sobre Jr 42,5-6 (PG 64)", "texto": "«Nós te enviamos, e te pedimos, e temos a obrigação de obedecer todos a tudo o que ele mandar, seja bom, seja mau.» Prontos para as promessas, mas em parte nenhuma quando se trata das obras.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/Fragmenta%20in%20Jeremiam.pdf", "original": "Ἡμεῖς σε ἀπεστείλαμεν, καὶ παρεκαλέσαμεν, καὶ ἀνάγκην ἔχομεν, ὅπερ ἂν ἐπιτάξῃ, πάντας ἀκούσειν εἴτε ἀγαθὸν, εἴτε κακόν· πρόχειροι περὶ τὰς ἐπαγγελίας, περὶ δὲ τὰς πράξεις οὐδαμοῦ."},
+      {"id": "tomas-in-jer-42-5-promessa-nao-guardada", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário a Jeremias (In Jeremiam prophetam expositio)", "passagem": "cap. 42, lectio 1 (Corpus Thomisticum)", "texto": "Em segundo lugar, prometem obediência, que, no entanto, não haviam de guardar: «E eles disseram». É semelhante a Êxodo 19: «Faremos tudo o que o Senhor nos disse».", "link": "https://www.corpusthomisticum.org/cph.html", "original": "Secundo promittunt obedientiam, quam tamen servaturi non erant: et illi dixerunt. Simile Exod. 19: cuncta quae locutus est nobis dominus, faciemus."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "dez-dias",
+     "titulo": "Os dez dias de espera pela resposta de Deus",
+     "versiculos": [7],
+     "itens": [
+      {"id": "teodoreto-jr42-7-dez-dias-de-espera", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Interpretação de Jeremias (Interpretatio in Jeremiam)", "passagem": "sobre Jr 42,7 (PG 81)", "texto": "O profeta obteve a resposta passados dez dias; e julgo que o adiamento da resposta aconteceu para proveito dos que a tinham pedido, para que soubessem que só a custo Deus acolheu a súplica do profeta.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Jeremiam.pdf", "original": "Δέκα γὰρ διελθουσῶν ἡμερῶν τῆς ἀποκρίσεως ὁ προφήτης τετύχηκε· τὴν δὲ τῆς ἀποκρίσεως ἀναβολὴν γεγενῆσθαι νομίζω εἰς ὠφέ λειαν τῶν ᾐτηκότων· ἵνα γνῶσιν ὡς μόγις ὁ Θεὸς τοῦ προφήτου τὴν ἱκετείαν ἐδέξατο."},
+      {"id": "lapide-jer-42-7-dez-dias-de-oracao", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Jeremias (Commentaria in Ieremiam prophetam)", "passagem": "sobre Jr 42,7 (ed. Vivès)", "texto": "Durante dez dias Jeremias perseverou na oração para entender a vontade de Deus sobre a fuga dos judeus para o Egito; e isso demorou tanto para que o povo compreendesse que era indigno de ser ouvido por Deus e para que a caridade de Jeremias se manifestasse mais.", "link": "https://archive.org/details/commentariainscr12lapi", "original": "Decem dies perstitit Jeremias in oratione ut Dei voluntatem intelligeret circa fugam Judaeorum in Aegyptum : idque tamdiu factum est, ut populus intelligeret se indignum esse qui exaudiretur a Deo, et ut Jeremiae charitas magis patesceret."}
+     ]
+    },
+    {
+     "id": "edificarei",
+     "titulo": "«Eu vos edificarei»: Deus se arrepende do mal e promete a paz",
+     "versiculos": [10],
+     "itens": [
+      {"id": "tomas-in-jer-42-10-edificarei-plantarei", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário a Jeremias (In Jeremiam prophetam expositio)", "passagem": "cap. 42, lectio 2 (Corpus Thomisticum)", "texto": "Em segundo lugar, exorta-os a permanecer tranquilos de duas maneiras. Afastando os males do castigo divino, põe a promessa: «Edificarei», dando os bens; «plantarei», firmando-os. E afasta o impedimento: «Pois já estou aplacado».", "link": "https://www.corpusthomisticum.org/cph.html", "original": "Secundo hortatur ad quietem dupliciter. Excludendo mala divinae punitionis, ponens promissum: aedificabo, bona conferendo, plantabo, confirmando. Et excludens impedimentum: jam enim placatus sum."},
+      {"id": "lapide-jer-42-10-me-arrependo", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Jeremias (Commentaria in Ieremiam prophetam)", "passagem": "sobre Jr 42,10 (ed. Vivès)", "texto": "Já vos castiguei o bastante, e por isso já estou aplacado e reconciliado convosco. Em hebraico se lê: «Arrependo-me do mal que vos causei», isto é, retirarei os açoites com que vos feri.", "link": "https://archive.org/details/commentariainscr12lapi", "original": "Jam satis poenarum de vobis sumpsi , ideoque jam placatus et vobis reconciliatus sum. Hebraice est: Ponitet me mali quod vobis intuli, id est auferam flagella quibus vos cecidi."}
+     ]
+    },
+    {
+     "id": "egito",
+     "titulo": "O Egito: fugir da dificuldade e encontrá-la mais adiante",
+     "versiculos": [11, 13, 14, 15, 16, 22],
+     "itens": [
+      {"id": "doroteu-jr42-egito-vontade-da-carne", "autor": "São Doroteu de Gaza", "sobre": "abade em Gaza (séc. VI), mestre da vida monástica", "obra": "Instruções espirituais (Doctrinae diversae)", "passagem": "Instrução 13, sobre Jr 42 (PG 88)", "texto": "Os Padres chamam Egito à vontade da carne, que nos inclina ao repouso do corpo e ensina a mente a ser mais amiga do prazer. […] Sabendo disso, o profeta se esforçava e lhes dizia: «Não desçais ao Egito; que fazeis, infelizes? Humilhai-vos um pouco; curvai o ombro, trabalhai para o rei da Babilônia e permanecei na terra dos vossos pais». De novo os anima, dizendo: «Não temais diante dele, porque Deus está conosco para nos livrar das mãos dele». Depois lhes prediz também a aflição que há de vir sobre eles, se desobedecerem a Deus. […] E eles lhe disseram: «Não ficaremos nesta terra, porque iremos para o Egito, e não veremos a guerra, nem ouviremos o som da trombeta, nem passaremos fome de pão». Desceram, pois, e serviam de bom grado ao faraó. Depois foram levados à força para os assírios, e os serviram mesmo sem querer.", "link": "https://archive.org/details/PatrologiaGraeca", "original": "Αἴγυπτον λέγουσιν οἱ Πατέρες τὸ θέλημα τὸ σαρκικὸν τὸ κλῖνον ἡμᾶς εἰς τὴν σωματικὴν ἀνάπαυσιν, καὶ διδάσκον εἶναι ἡδυπαθέστερον τὸν νοῦν· [...] Τοῦτο εἰδὼς ὁ προφήτης διεπονεῖτο καὶ ἔλεγεν αὐτοῖς· Μὴ κατέλθητε εἰς Αἴγυπτον, τί ποιεῖτε, ἄθλιοι; ταπεινώθητε μικρόν· κλίνατε τὸν ὦμον ὑμῶν καὶ ἐργάσασθε τῷ βασιλεῖ Βαβυλῶνος, καὶ καθίσατε ἐπὶ τῆς γῆς τῶν πατέρων ὑμῶν. Πάλιν διεγείρει αὐτοὺς λέγων· Μὴ φοβηθῆτε ἀπὸ προσώπου αὐτοῦ, ὅτι μεθ᾽ ἡμῶν ἐστιν ὁ Θεὸς τοῦ ἐξελέσθαι ἡμᾶς ἐκ τῶν χειρῶν αὐτοῦ. Εἶτα προλέγει καὶ τὴν ἐπερχομένην αὐτοῖς θλίψιν, ἐὰν ἀπειθήσωσι τῷ Θεῷ. [...] Καὶ λέγουσιν αὐτῷ κἀκεῖνοι· Οὐ μὴ καθίσωμεν ἐν τῇ γῇ ταύτῃ, ὅτι εἰς Αἴγυπτον εἰσελευσόμεθα, καὶ οὐ μὴ ἴδωμεν πόλεμον, καὶ φωνῆς σάλπιγγος οὐκ ἀκούσωμεν, καὶ ἐν ἄρτοις οὐ μὴ πεινάσωμεν. Κατῆλθον οὖν καὶ ἐδούλευον ἑκόντες τῷ Φαραώ. Εἶτα ἤχθησαν βίᾳ εἰς Ἀσσυρίους, καὶ ἐδούλευσαν αὐτοῖς καὶ μὴ θέλοντες."},
+      {"id": "olimpiodoro-jr42-14-pecado-fuga-das-penas", "autor": "Olimpiodoro de Alexandria", "sobre": "diácono de Alexandria (séc. VI), comentador de Jó e do Eclesiastes", "obra": "Fragmentos sobre Jeremias (Fragmenta in Jeremiam)", "passagem": "sobre Jr 42,14 (PG 93)", "texto": "Os que correm para o pecado pensam escapar das fadigas da vida, não querendo ouvir falar de guerras. Ignoram, porém, a ira que depois os alcançará.", "link": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20093_djvu.txt", "original": "Οἱ τῇ ἁμαρτίᾳ προστρέχοντες, νομίζουσιν ἐκφεύγειν τοῦ βίου τὰ ἐπίπονα, οὐ θέλοντες ἀκούειν πολέμους. Ἀγνοοῦσι δὲ τὴν ὕστερον αὐτοὺς καταληψομένην ὀργήν."},
+      {"id": "teodoreto-jr42-22-o-que-fogem-encontrarao", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Interpretação de Jeremias (Interpretatio in Jeremiam)", "passagem": "sobre Jr 42,22 (PG 81)", "texto": "Pois estas coisas, de que tentais escapar, vós as encontrareis no Egito.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Jeremiam.pdf", "original": "Ταῦτα γὰρ, ἃ διαφυγεῖν πειρᾶσθε, εὑρήσετε ἐν Αἰγύπτῳ."}
+     ]
+    },
+    {
+     "id": "decidido",
+     "titulo": "Consultar a Deus com a decisão já tomada",
+     "versiculos": [13, 14, 19, 20, 21],
+     "itens": [
+      {"id": "crisostomo-jr42-13-deus-revela-pensamentos", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Fragmentos sobre Jeremias, das cadeias (Fragmenta in Jeremiam)", "passagem": "sobre Jr 42,13-14 (PG 64)", "texto": "Vês como lhes revela os próprios pensamentos? Era essa a maior prova de que se tratava de uma profecia: dizia não só que queriam entrar no Egito, mas também o que esperavam ao falar assim.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/Fragmenta%20in%20Jeremiam.pdf", "original": "Ὁρᾷς, πῶς αὐτοῖς ἀποκαλύπτει τὰς οἰκείας διανοίας; ὅπερ μέγιστον τεκμήριον ἦν τοῦ προφητείαν εἶναι τὸ πρᾶγμα, οὐχ ὅτι μόνον ἐβούλοντο εἰσελθεῖν, ἀλλὰ καὶ τί προσδοκῶντες ἔλεγον."},
+      {"id": "olimpiodoro-jr42-20-consultar-ja-decidido", "autor": "Olimpiodoro de Alexandria", "sobre": "diácono de Alexandria (séc. VI), comentador de Jó e do Eclesiastes", "obra": "Fragmentos sobre Jeremias (Fragmenta in Jeremiam)", "passagem": "sobre Jr 42,19-20 (PG 93)", "texto": "Tendo decidido outra coisa nos vossos pensamentos, vós me enviastes a consultar a Deus, pondo-o à prova.", "link": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20093_djvu.txt", "original": "Ἕτερα ἐν ταῖς διανοίαις ὑμῶν κεκρικότες, ἀπεστείλατέ με ἐρωτῆσαι Θεὸν πειράζοντες αὐτόν."},
+      {"id": "lapide-jer-42-20-zombar-de-deus", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Jeremias (Commentaria in Ieremiam prophetam)", "passagem": "sobre Jr 42,20 (ed. Vivès)", "texto": "Teria sido melhor não consultar a Deus nem se entregar à sua vontade, ainda mais com juramento, do que, depois de o consultar e receber resposta, rebelar-se. Isso é zombar de Deus.", "link": "https://archive.org/details/commentariainscr12lapi", "original": "Praestitisset enim Deum non rogare, nec ejus voluntati se resignare, idque cum jurejurando, quam rogato et respondenti rebellare. Hoc enim est ridere Deum"}
+     ]
+    }
+   ]
+  }
+ }
+}

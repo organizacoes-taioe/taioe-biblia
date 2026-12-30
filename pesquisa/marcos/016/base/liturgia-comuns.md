@@ -1,0 +1,22 @@
+# Liturgia: Marcos 16 nos comuns, santos, defuntos e rituais
+- Autor: Liturgia da Igreja
+- Obra: Lecionário (comuns, defuntos, santoral, rituais, votivas)
+- Passagem: Mc 16; 10 indicação(ões)
+- Edição: tabelas de Felix Just, S.J.
+- Fonte: https://catholic-resources.org/Lectionary/ (tabelas 2002USL)
+- Cobre: indicações de uso
+- Oriental: não
+- Língua: en
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/mc-mod-igreja.py
+- Uso: só base litúrgica
+
+- **2002USL-Masses-Commons**: 719-724: Common of Pastors | 719: Reading from the OT 1) Exod 32:7-14 2) Deut 10:8-9 3) 1 Sam 16:1b, 6-13a 4) Isa 6:1-8 5) Isa 52:7-10 6) Isa 61:1-3a 7) Jer 1:4-9 8) Ezek 3:17-21 9) Ezek 34:11-16 720: Reading I from the NT during Easter 1) Acts 13:46
+- **2002USL-Masses-Rituals**: 751-755: Christian Initiation apart from the Easter Vigil | 751: The following readings from the OT may be used or the readings from the OT for the Easter Vigil may be chosen. 1) Gen 15:1-6, 18a 2) Gen 17:1-8 3) Gen 35:1-4, 6-7a 4) Deut 30:15-20 5) J
+- **2002USL-Masses-Rituals**: 790-795: V. For the Pastoral Care of the Sick and the Dying: 1. Anointing of the Sick | 790: 1) 1 Kgs 19:1-8 2) Job 3:1-3 3) Job 7:1-4, 6-11 4) Job 7:12-21 5) Job 19:23-27a 6) Wis 9:9-11, 13-18 7) Isa 35:1-10 8) Isa 52:13—53:12 9) Isa 61:1-3a | 791: 
+- **2002USL-Masses-Various**: 848-851: 6. For Ministers of the Church | x | 848: 1) 1 Cor 9:16-19 2) 1 Cor 12:3b-7, 12-13 3) Eph 4:1-7, 11-13 4) Col 1:24-29 5) 2 Tim 4:1-5 | 849: 1) Ps 19:8, 9, 10, 11 2) Ps 34:2-3, 4-5, 6-7, 8-9, 10-11 3) Ps 96:1-2a, 2b-3, 7-8a, 10 | 850: 1) Matt
+- **2002USL-Masses-Various**: 872-876: 11. For the Evangelization of Peoples | 872: 1) Isa 2:1-5 2) Isa 56:1, 6-7 3) Isa 60:1-6 4) Jon 3:10—4:11 5) Zech 8:20-23 | 873: 1) Acts 1:3-8 2) Acts 11:19-26 3) Acts 13:46-49 4) Rom 10:9-18 5) Eph 3:2-12 6) 1 Tim 2:1-8 | 874: 1) Ps 19:2-3,
+- **2002USL-Masses-Various**: 933-937: 24. For the Sick | 933: 1) 2 Kgs 20:1-6 2) Isa 53:1-5, 10-11 | 934: 1) Acts 28:7-10 2) 2 Cor 4:10-18 3) 2 Cor 12:7b-10 4) Jas 5:13-16 | 935: 1) Isa 38:10, 11, 12abcd, 16 2) Ps 102:2-3, 24-25, 19-21 | 936: 1) Matt 8:17 2) 2 Cor 1:3b-4a 3) Col
+- **2002USL-Sanctoral**: 519 | Jan. 25 | The Conversion of St. Paul, Apostle | Feast | PROPER | Acts 22:3-16 or Acts 9:1-22 | Ps 117:1bc, 2 | x | John 15:16 | Mark 16:15-18
+- **2002USL-Sanctoral**: 525 | Feb. 3 | St. Blaise, bishop and martyr | . | Common of Martyrs, or Common of Pastors | Rom 5:1-5 (#716.1) | Ps 117:1bc, 2 (#721.8) | x | Matt 28:19a, 20b (#723.2) | Mark 16:15-20 (#724.6)
+- **2002USL-Sanctoral**: 555 | April 25 +April 27 - SJ | St. Mark, evangelist | Feast | PROPER | 1 Pet 5:5b-14 | Ps 89:2-3, 6-7, 16-17 | x | 1 Cor 1:23a+24b | Mark 16:15-20
+- **2002USL-Sanctoral**: 685 | Dec. 3 +Dec. 1 - SJ | St. Francis Xavier, priest | Mem. | Common of Pastors: For Missionaries | 1 Cor 9:16-19, 22-23 (#722.4) | Ps 117:1bc, 2 (#721.8) | x | Matt 28:19a, 20b (#723.2) | Mark 16:15-20 (#724.6)

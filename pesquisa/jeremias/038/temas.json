@@ -1,0 +1,118 @@
+{
+ "1": [
+  {
+   "id": "acusam",
+   "titulo": "«O rei nada pode contra vós»: a acusação falsa e a fraqueza do rei",
+   "versiculos": [
+    4,
+    5
+   ],
+   "itens": [
+    "tomas-jr38-4-desanima-os-combatentes",
+    "tomas-jr38-5-rei-fraco-nao-se-escusa"
+   ]
+  },
+  {
+   "id": "cisterna",
+   "titulo": "Jeremias na cisterna: Deus está com o justo quando tudo parece perdido",
+   "versiculos": [
+    6
+   ],
+   "itens": [
+    "lapide-jr38-6-deus-presente-na-cisterna",
+    "dionisio-jr38-6-vergonha-da-impaciencia",
+    "afraates-dem2-18-jeremias-reza-inimigos"
+   ]
+  },
+  {
+   "id": "lama",
+   "titulo": "«Jeremias afundou na lama»: figura de Cristo na paixão e do cristão na tentação",
+   "versiculos": [
+    6
+   ],
+   "itens": [
+    "lapide-jr38-6-figura-de-cristo-no-lodo",
+    {
+     "id": "rabano-jr38-6-principes-lama-dos-vicios",
+     "texto": "Assim como aqueles chefes de Sedecias, que lançaram o profeta na cisterna, figuravam os chefes de que fala Paulo: «Não é contra a carne e o sangue a nossa luta, mas contra os principados e as potestades, contra os dominadores deste mundo de trevas, contra os espíritos do mal nas regiões celestes», que sempre desejam afundar os fiéis de Cristo no lodo dos vícios e mergulhar o pecador na imundície."
+    }
+   ]
+  }
+ ],
+ "2": [
+  {
+   "id": "etiope",
+   "titulo": "Ebed-Melec, o etíope: um estrangeiro salva o profeta",
+   "versiculos": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "itens": [
+    "rabano-jr38-7-ebed-melec-pregadores",
+    "ambrosio-spiritu-levantar-palavra-de-deus",
+    "jeronimo-joviniano-ebed-melec-eunucos-reino"
+   ]
+  },
+  {
+   "id": "trapos",
+   "titulo": "As cordas e os trapos velhos: os mandamentos e o exemplo dos santos",
+   "versiculos": [
+    11,
+    12,
+    13
+   ],
+   "itens": [
+    "gregorio-moralia-cordas-mandamentos-trapos",
+    "ambrosio-spiritu-panos-convidados-do-caminho"
+   ]
+  }
+ ],
+ "3": [
+  {
+   "id": "saida",
+   "titulo": "«Se saíres, viverás»: o profeta anuncia o mal e mostra a saída",
+   "versiculos": [
+    17,
+    18
+   ],
+   "itens": [
+    "crisostomo-jr38-15-profeta-mostra-saida",
+    "teodoreto-jr38-18-juramento-quebrado"
+   ]
+  },
+  {
+   "id": "medo",
+   "titulo": "«Tenho medo dos judeus»: o rei escuta o medo e os maus conselheiros",
+   "versiculos": [
+    19,
+    20,
+    22,
+    23
+   ],
+   "itens": [
+    "crisostomo-jr38-19-medo-pretexto",
+    "teodoreto-jr38-22-mulheres-enganado-pelos-amigos",
+    "dionisio-jr38-22-adulacao-atola-na-lama",
+    "lapide-jr38-23-apego-que-cega"
+   ]
+  },
+  {
+   "id": "segredo",
+   "titulo": "«Que ninguém saiba destas palavras»: calar a verdade sem mentir",
+   "versiculos": [
+    24,
+    25,
+    26
+   ],
+   "itens": [
+    "tomas-jr38-25-calar-sem-mentir",
+    {
+     "id": "teodoreto-jr38-26-segredo-conversa",
+     "texto": "Ao profeta, porém, o rei recomendou que não revelasse a nenhum dos chefes o que fora dito, mas dissesse: «Supliquei ao rei que não me mandasse de volta àquela prisão tão dura»."
+    }
+   ]
+  }
+ ]
+}

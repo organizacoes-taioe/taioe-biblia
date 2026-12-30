@@ -1,0 +1,37 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, De Trinitate, col. 1094 (cc 7441): «Luc. III, 21» (v. 21)
+- Augustinus Hipponensis, Sermones de Scripturis, col. 0460 (cc 7334): «Luc. III, 22» (v. 22)
+- Augustinus Hipponensis, De Genesi ad litteram, col. 0417 (cc 7302): «Luc. III, 6» (v. 6)
+- Santo Agostinho (354–430): mais 16 lugar(es) que citam ou tratam Lc 3, fora do teto.
+- Ambrosius Mediolanensis, De benedictionibus patriarcharum, col. 0678A (cc 6952): «Luc. III, 29» (v. 29)
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1431A (cc 6966): «Luc. III, 7» (v. 7)
+- Ambrosius Mediolanensis, De Spiritu Sancto, col. 0800A (cc 6967): «Luc. III, 22» (v. 22)
+- Santo Ambrósio (c. 340–397): mais 2 lugar(es) que citam ou tratam Lc 3, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0638B (cc 7170): «Luc. III, 5 (nota de Migne)» (v. 5)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0086A (cc 21347): «Luc. III, 9» (v. 9)
+- Hieronymus Stridonensis, Commentaria in Abacuc, col. 1333D (cc 7174): «Luc. III, 9» (v. 9)
+- São Jerônimo (c. 347–420), fora do comentário: mais 12 lugar(es) que citam ou tratam Lc 3, fora do teto.
+- Gregorius I, Commentarii in librum I Regum, col. 0346A (cc 21352): «Luc. III, 3» (v. 3)
+- Gregorius I, Homiliae in Ezechielem, col. 0863B (cc 21412): «Luc. III, 22» (v. 22)
+- Gregorius I, Moralia, col. 0604B (cc 21427): «Luc. III, 7» (v. 7)
+- São Gregório Magno (c. 540–604): mais 4 lugar(es) que citam ou tratam Lc 3, fora do teto.
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0445B (cc 21450): «Luc.III, 3» (v. 3)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0359B (cc 21450): «Luc. III, 6 (nota de Migne)» (v. 6)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0519A (cc 21450): «Luc. III, 21 (nota de Migne)» (v. 21)
+- Leo I, Epistolae, col. 0697C (cc 7630): «Luc. III, 22 (nota de Migne)» (v. 22)
+- Leo I, Epistolae, col. 1184C (cc 7630): «Luc. III, 22» (v. 22)
+- Leo I, Sermones, col. 0360C (cc 7631): «Luc. III, 22 (nota de Migne)» (v. 22)
+- São Leão Magno (m. 461): mais 2 lugar(es) que citam ou tratam Lc 3, fora do teto.
+- Tertullianus, Adversus Marcionem, col. 0473D (cc 63): «Luc. III» (v. 5)
+- Tertullianus, De idololatria, col. 0690A (cc 46): «Luc., III» (v. 15)
+- Tertullianus, Adversus Hermogenem, col. 0208A (cc 61): «Luc. III, 7» (v. 7)
+- Tertuliano (c. 160–c. 225): mais 3 lugar(es) que citam ou tratam Lc 3, fora do teto.
+- Bernardus Claraevallensis, De adventu Domini, col. 0050C (cc 11210): «Luc. III, 6 (nota de Migne)» (v. 6)
+- Bernardus Claraevallensis, De laude novae militiae, col. 0924C (cc 11199): «Luc. III, 14» (v. 14)
+- Bernardus Claraevallensis, Vita S. Malachiae, col. 1073C (cc 11206): «Luc. III, 14» (v. 14)
+- São Bernardo de Claraval (1090–1153): mais 1 lugar(es) que citam ou tratam Lc 3, fora do teto.
+- Isidorus Hispalensis, De ordine creaturarum, col. 0948C (cc 8208): «Luc. III, 17 (nota de Migne)» (v. 17)
+- Maximus Taurinensis, Homiliae, col. 0517C (cc 7652): «Luc. III» (v. 13)
+- Maximus Taurinensis, Homiliae, col. 0519D (cc 7652): «Luc. III» (v. 14)
+- Outros Padres latinos (vários): mais 13 lugar(es) que citam ou tratam Lc 3, fora do teto.

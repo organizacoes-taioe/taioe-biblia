@@ -1,0 +1,75 @@
+{
+ "1": [
+  {
+   "id": "paz",
+   "titulo": "«Morrerás em paz»: a misericórdia oferecida ao rei Sedecias",
+   "versiculos": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "itens": [
+    "rabano-jr34-2-5-sedecias-avisado-muitas-vezes",
+    "crisostomo-jr34-4-5-morrer-em-paz-bondade",
+    "damiao-debate-jr34-4-5-promessa-condicional"
+   ]
+  }
+ ],
+ "2": [
+  {
+   "id": "libertar",
+   "titulo": "Libertar o irmão: tratar os outros como Deus nos tratou",
+   "versiculos": [
+    9,
+    10,
+    13,
+    14
+   ],
+   "itens": [
+    "crisostomo-jr34-13-14-lembrar-a-propria-escravidao",
+    "rabano-jr34-9-superiores-nao-oprimam"
+   ]
+  },
+  {
+   "id": "voltar-atras",
+   "titulo": "«Mas voltastes atrás»: não basta começar o bem",
+   "versiculos": [
+    11,
+    15,
+    16
+   ],
+   "itens": [
+    "teodoreto-jr34-15-17-no-templo-e-logo-quebraram",
+    "rabano-jr34-11-16-comecar-bem-nao-basta"
+   ]
+  },
+  {
+   "id": "espada",
+   "titulo": "A libertação negada, e os libertados para a espada",
+   "versiculos": [
+    16,
+    17
+   ],
+   "itens": [
+    "crisostomo-jr34-16-17-juramentos-pisados",
+    "dionisio-34-17-liberdade-sem-constancia"
+   ]
+  },
+  {
+   "id": "bezerro",
+   "titulo": "O bezerro cortado em dois: o antigo rito da aliança",
+   "versiculos": [
+    18,
+    19
+   ],
+   "itens": [
+    "teodoreto-jr34-18-19-bezerro-e-abraao",
+    {
+     "id": "lapide-34-18-bezerro-rito-da-alianca",
+     "texto": "O antigo rito, tanto dos hebreus como de outros povos, de firmar as alianças por meio de uma vítima, por exemplo um bezerro: imolando-o, dividindo-o em duas partes e passando pelo meio, invocavam sobre si a morte e um esquartejamento semelhante, caso violassem a aliança."
+    }
+   ]
+  }
+ ]
+}

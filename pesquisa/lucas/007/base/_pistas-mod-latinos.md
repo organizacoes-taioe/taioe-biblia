@@ -1,0 +1,29 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Sermones de Scripturis, col. 0415 (cc 7334): «Luc. VII, 36» (v. 36)
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0684 (cc 7329): «Luc. VII, 39» (v. 39)
+- Augustinus Hipponensis, Enarrationes in Psalmos [2], col. 1661 (cc 21385): «Luc. VII, 36» (v. 36)
+- Santo Agostinho (354–430): mais 9 lugar(es) que citam ou tratam Lc 7, fora do teto.
+- Ambrosius Mediolanensis, Apologia Prophetae David, col. 0866C (cc 6945): «Luc. VII, 41» (v. 41)
+- Ambrosius Mediolanensis, Expositio in psalmum David CXVIII, col. 1207B (cc 6966): «Luc. VII, 29 (nota de Migne)» (v. 29)
+- Ambrosius Mediolanensis, Epistolarum classis I, col. 1110A (cc 21400): «Luc. VII, 44» (v. 44)
+- Santo Ambrósio (c. 340–397): mais 34 lugar(es) que citam ou tratam Lc 7, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0376A (cc 7170): «Luc. VII, 22» (v. 22)
+- Hieronymus Stridonensis, Adversus Jovinianum, col. 0329D (cc 7149): «Luc. VII, 47 (nota de Migne)» (v. 47)
+- Hieronymus Stridonensis, Epistolae, col. 1008 (cc 7132): «Luc. 7. 20 (nota de Migne)» (v. 20)
+- São Jerônimo (c. 347–420), fora do comentário: mais 12 lugar(es) que citam ou tratam Lc 7, fora do teto.
+- Gregorius I, Commentarii in librum I Regum, col. 0461D (cc 21352): «Luc. VII, 39 (nota de Migne)» (v. 39)
+- Gregorius I, Expositio super Cantica canticorum, col. 0480B (cc 8105): «Luc. VII, 44» (v. 44)
+- Gregorius I, Epistolae, col. 0937C (cc 8064): «Luc. VII» (v. 37)
+- São Gregório Magno (c. 540–604): mais 9 lugar(es) que citam ou tratam Lc 7, fora do teto.
+- Cyprianus Carthaginensis, Testimonia ad Quirinum [CSEL], col. 182 (cc 15040): «Luc. 7, 47» (v. 47)
+- Tertullianus, De pudicitia, col. 1001B (cc 74): «Luc. VII, 37» (v. 37)
+- Tertullianus, Adversus Marcionem, col. 0401B (cc 63): «Luc. VII (nota de Migne)»
+- Bernardus Claraevallensis, Epistolae, col. 0599D (cc 21392): «Luc. VII, 8 (nota de Migne)» (v. 8)
+- Bernardus Claraevallensis, In dedicatione ecclesiae, col. 0527C (cc 11229): «Luc. VII, 38» (v. 38)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0733B (cc 11257): «Luc. VII, 47 (nota de Migne)» (v. 47)
+- São Bernardo de Claraval (1090–1153): mais 14 lugar(es) que citam ou tratam Lc 7, fora do teto.
+- Joannes Cassianus, Collationes, col. 1235B (cc 7530): «Lucae VII» (v. 39)
+- Maximus Taurinensis, Sermones, col. 0753B (cc 7653): «Luc. VII» (v. 5)
+- Beda, Allegorica expositio in Parabolas Salomonis, col. 0964C (cc 8458): «Luc. VII (nota de Migne)» (v. 49)
+- Outros Padres latinos (vários): mais 10 lugar(es) que citam ou tratam Lc 7, fora do teto.

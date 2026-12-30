@@ -1,0 +1,283 @@
+{
+ "1": [
+  {
+   "id": "alma-angustiada",
+   "titulo": "«Uma alma angustiada clama a ti»: a misericórdia convém a quem se arrepende",
+   "versiculos": [
+    1,
+    2
+   ],
+   "itens": [
+    "teodoreto-baruc-3-1-misericordia",
+    "lapide-br3-1-angustia-que-recorre"
+   ]
+  },
+  {
+   "id": "trono-para-sempre",
+   "titulo": "«Tu estás sentado no trono para sempre»: o Deus que não muda",
+   "versiculos": [
+    3,
+    5,
+    6
+   ],
+   "itens": [
+    "cirilo-alex-fragmento-br-3-3-sabedoria-sentada",
+    {
+     "id": "teodoreto-baruc-3-5-como-no-egito",
+     "texto": "Usa, diz o profeta, o teu costume de fazer maravilhas: assim como nos tiraste do Egito, assim liberta-nos da Babilônia. «Porque tu és o Senhor, nosso Deus.» Porque tu és o mesmo e não mudaste: tens o mesmo poder, o mesmo amor pelos homens."
+    }
+   ]
+  },
+  {
+   "id": "oracao-dos-mortos",
+   "titulo": "«Escuta a oração dos mortos de Israel»: quem são esses mortos",
+   "versiculos": [
+    4
+   ],
+   "itens": [
+    "teodoreto-baruc-3-4-alma-imortal",
+    "dionisio-cartuxo-br3-4-oracao-dos-mortos",
+    "lapide-br3-4-como-mortos"
+   ]
+  },
+  {
+   "id": "temor-no-coracao",
+   "titulo": "O temor posto no coração: o proveito do castigo",
+   "versiculos": [
+    7,
+    8
+   ],
+   "itens": [
+    "teodoreto-baruc-3-7-proveito-do-castigo",
+    "olimpiodoro-br-3-8-julgamos-a-nos-mesmos"
+   ]
+  }
+ ],
+ "2": [
+  {
+   "id": "escuta-israel",
+   "titulo": "«Escuta, Israel»: o povo envelhecido em terra estrangeira",
+   "versiculos": [
+    9,
+    10,
+    11
+   ],
+   "itens": [
+    "rabano-homilia-54-br-3-9-ouvido-do-coracao",
+    "teodoreto-baruc-3-10-escravo-como-morto",
+    {
+     "id": "tomas-romanos-12-br3-11-envelheceste",
+     "texto": "Pelo pecado o senso da razão se corrompeu e como que envelheceu: «envelheceste em terra estrangeira», e por isso perdeu a sua beleza e o seu encanto. [...] O Apóstolo exorta, pois, a que nos renovemos, isto é, a que retomemos a forma e a beleza que a nossa mente teve, o que se faz pela graça do Espírito Santo.",
+     "passagem": "cap. 12, lição 1"
+    }
+   ]
+  },
+  {
+   "id": "fonte-da-sabedoria",
+   "titulo": "A fonte da sabedoria abandonada e o caminho de Deus que dá a paz",
+   "versiculos": [
+    12,
+    13,
+    14
+   ],
+   "itens": [
+    {
+     "id": "crisostomo-genesis-br-3-10-12-lei-como-fonte",
+     "texto": "Jeremias, chorando os que estavam no cativeiro, dizia: «Por que estás na terra dos inimigos? Abandonaste a fonte da sabedoria», chamando assim à Lei. Como a fonte solta de todos os lados muitos regatos, assim também a Lei solta de todos os lados muitos mandamentos, regando a nossa alma.",
+     "passagem": "citando Br 3,10.12"
+    },
+    "lapide-br3-12-fonte-da-sabedoria",
+    {
+     "id": "clemente-pedagogo-br-3-13-premio-do-conhecimento",
+     "texto": "O Pedagogo exorta também ao conhecimento, dizendo por Jeremias: «Se tivesses andado no caminho de Deus, habitarias em paz para sempre.» Mostrando aqui o prêmio do conhecimento, ele chama os sensatos a amá-lo.",
+     "passagem": "livro I, cap. 10"
+    },
+    {
+     "id": "rabano-homilia-54-br-3-14-cristo-sabedoria",
+     "texto": "A advertência do profeta incita os ouvintes a buscar a sabedoria divina, a força e a prudência. E quem é ela senão o nosso redentor, que é a sabedoria e a força de Deus, e o salvador de todos os homens, principalmente dos fiéis?"
+    }
+   ]
+  },
+  {
+   "id": "chefes-das-nacoes",
+   "titulo": "«Onde estão os chefes das nações?»: o fim dos poderosos e dos ricos",
+   "versiculos": [
+    16,
+    17,
+    18,
+    19
+   ],
+   "itens": [
+    {
+     "id": "teodoreto-baruc-3-16-reis-insaciaveis",
+     "texto": "O profeta compara a piedade com a riqueza e o poder, e manda que se lembrem dos reis mais iníquos, que nunca se saciaram de riqueza. Estes, diz ele, pela arte da caça dominaram as feras e as aves. E ensina também qual foi o fim deles."
+    },
+    {
+     "id": "clemente-pedagogo-br-3-16-19-enxada-de-ferro",
+     "passagem": "livro II, cap. 3"
+    },
+    "boaventura-soliloquium-br3-16-onde-os-principes"
+   ]
+  },
+  {
+   "id": "sabios-do-mundo",
+   "titulo": "Os sábios e os mercadores do mundo não acharam o caminho da sabedoria",
+   "versiculos": [
+    20,
+    21,
+    22,
+    23
+   ],
+   "itens": [
+    "rabano-homilia-54-br-3-20-filosofos",
+    {
+     "id": "rabano-homilia-54-br-3-23-terra-de-comercio",
+     "texto": "Todo aquele que se entrega sem medida aos negócios da terra, se lança sobre eles com o ardor da cobiça, se afasta da disciplina do Senhor e da comunhão da santa Igreja e se ocupa com histórias ociosas e jogos vãos, [...] ainda que se julgue prudente, em tudo mostra que é insensato."
+    }
+   ]
+  },
+  {
+   "id": "casa-de-deus",
+   "titulo": "«Como é grande a casa de Deus»: o universo, o céu e os santos",
+   "versiculos": [
+    24,
+    25
+   ],
+   "itens": [
+    "teodoreto-baruc-3-24-casa-de-deus-universo",
+    {
+     "id": "ambrosio-hexaemeron-br-3-24-casa-do-pobre",
+     "passagem": "livro VI, citando Br 3,24-25"
+    },
+    {
+     "id": "rabano-homilia-54-br-3-24-santos-casa-de-deus",
+     "texto": "A casa de Deus não significa tanto a tenda de Moisés ou o templo de Salomão, como os homens santos que existiram no Antigo e no Novo Testamento, nos quais o próprio Deus habita e permanece para sempre."
+    },
+    {
+     "id": "bernardo-assuncao-br-3-24-mundo-castelo",
+     "passagem": "sermão 2, 1"
+    }
+   ]
+  },
+  {
+   "id": "gigantes",
+   "titulo": "Os gigantes famosos que Deus não escolheu",
+   "versiculos": [
+    26,
+    27,
+    28
+   ],
+   "itens": [
+    {
+     "id": "ambrosio-caim-abel-br-3-24-convite-ao-banquete",
+     "texto": "Temes que uma casa apertada e um lugar pequeno no banquete te comprimam? «Ó Israel, como é grande a casa do Senhor e vasto o lugar da sua posse! É grande e não tem fim, alta e sem medida. Ali estiveram os famosos gigantes, que existiram desde o princípio, de grande estatura, peritos na guerra. Não foi a eles que o Senhor escolheu.» E com razão não os escolheu, porque conheciam a guerra, e não a paz. Aprende, pois, a paz, para que Deus te escolha.",
+     "passagem": "livro I, cap. 5"
+    },
+    "rabano-homilia-54-br-3-26-gigantes-soberbos",
+    {
+     "id": "teodoreto-baruc-3-27-israel-preferido",
+     "texto": "O profeta passa em revista estas coisas para mostrar que Deus preferiu Israel a todas as nações: só a eles deu uma lei escrita, enviou profetas e julgou dignos de todo cuidado; e depois, além disso, fez-se homem e veio até eles."
+    },
+    {
+     "id": "tomas-hebreus-1-br3-28-sem-sabedoria",
+     "texto": "Há no pecado a perda da luz da razão e, por consequência, da sabedoria de Deus no homem, pois essa luz é uma participação da sabedoria divina: «e porque não tiveram sabedoria, por isso pereceram». [...] Ora, reconduzir à sabedoria divina cabe àquele que é a sabedoria divina. E este é Cristo.",
+     "passagem": "cap. 1, lição 2"
+    }
+   ]
+  }
+ ],
+ "3": [
+  {
+   "id": "quem-subiu-ao-ceu",
+   "titulo": "«Quem subiu ao céu e a tomou?»: a sabedoria não se alcança nem se compra",
+   "versiculos": [
+    29,
+    30,
+    31
+   ],
+   "itens": [
+    {
+     "id": "rabano-homilia-54-br-3-29-quem-subiu-ao-ceu",
+     "texto": "Ninguém subiu ao céu senão o Senhor Jesus Cristo, que reina nos céus com o Pai e o Espírito Santo. Assim como foi gerado pelo Pai, assim dele recebeu a sabedoria, com a qual, nos seus servos, isto é, nos profetas e apóstolos (que com razão são chamados nuvens, porque traziam em si o dom escondido de Deus), derramava nas mentes humanas, conforme o plano divino, a chuva das palavras sãs."
+    },
+    "teodoreto-baruc-3-30-nao-se-compra",
+    "dionisio-cartuxo-br3-29-31-sabedoria-dom",
+    {
+     "id": "joao-da-cruz-subida-br3-31-caminho-secreto",
+     "texto": "Falando misticamente, como aqui vamos falando, as coisas e perfeições divinas não se conhecem nem se entendem como são enquanto se andam buscando e exercitando, mas só quando já foram achadas e exercitadas. A este propósito diz o profeta Baruc sobre esta Sabedoria divina: «Não há quem possa conhecer os seus caminhos, nem quem possa imaginar as suas veredas»."
+    }
+   ]
+  },
+  {
+   "id": "estrelas-obedecem",
+   "titulo": "A luz e as estrelas obedecem com alegria a quem as criou",
+   "versiculos": [
+    32,
+    33,
+    34,
+    35
+   ],
+   "itens": [
+    "teodoreto-baruc-3-34-estrelas-nos-limites",
+    {
+     "id": "belarmino-ascensione-br3-33-35-estrelas-obedecem",
+     "texto": "É ele que, como diz o profeta Baruc, «envia a luz, e ela vai; chamou-a, e ela lhe obedece tremendo. As estrelas brilharam nos seus postos e se alegraram: foram chamadas e disseram: Aqui estamos, e brilharam com alegria para aquele que as fez». Essas palavras mostram o poder infinito de Deus, que com incrível facilidade produz num instante corpos tão imensos e tão belos, e os adorna, e os faz agir. O que para nós é chamar, para Deus é criar pela palavra. Pois ele chama as coisas que não existem e, chamando-as, faz que existam. E as estrelas dizerem «Aqui estamos» não é outra coisa senão existir e agir logo, à voz daquele que manda. E brilhar com alegria para quem as fez é obedecer ao Criador com tanta prontidão e facilidade como se, ao obedecer, sentissem grande contentamento e gozo."
+    },
+    "rabano-homilia-54-br-3-34-estrelas-pregadores"
+   ]
+  },
+  {
+   "id": "este-e-o-nosso-deus",
+   "titulo": "«Este é o nosso Deus»: quem deu a Lei é o mesmo que se fez homem",
+   "versiculos": [
+    36,
+    37
+   ],
+   "itens": [
+    "cassiano-encarnacao-br-3-36-o-dedo-do-profeta",
+    {
+     "id": "cirilo-jerusalem-catequese-11-br-3-38-depois-de-moises",
+     "texto": "Queres saber que é Deus aquele que foi gerado pelo Pai e depois se fez homem? Ouve o profeta, que diz: «Este é o nosso Deus; nenhum outro se compara a ele.» [...] Vês Deus, depois da Lei dada por Moisés, feito homem?"
+    },
+    {
+     "id": "crisostomo-salmos-br-3-38-quem-deu-a-lei",
+     "passagem": "citando Br 3,36-38"
+    }
+   ]
+  },
+  {
+   "id": "apareceu-sobre-a-terra",
+   "titulo": "«Apareceu sobre a terra»: o Deus invisível visto na nossa carne",
+   "versiculos": [
+    38
+   ],
+   "itens": [
+    "nazianzeno-discurso-30-br-3-38-falou-em-corpo",
+    {
+     "id": "cirilo-alex-salmos-br-3-38-visivel-e-tocavel",
+     "passagem": "citando Br 3,38"
+    },
+    "agostinho-carta-147-br-3-38-ver-a-deus",
+    {
+     "id": "crisologo-sermao-br-3-38-quem-conviveu",
+     "passagem": "citando Br 3,36-38"
+    }
+   ]
+  },
+  {
+   "id": "conviveu-com-os-homens",
+   "titulo": "«Conviveu com os homens»: Deus que mora e fala conosco como amigo",
+   "versiculos": [
+    38
+   ],
+   "itens": [
+    "nisseno-cantico-br-3-38-maos-dos-milagres",
+    {
+     "id": "bernardo-cantico-br-3-38-ainda-percorre",
+     "passagem": "sermão 6, 7"
+    },
+    "vaticano-ii-dei-verbum-2-br3-38-amigos"
+   ]
+  }
+ ]
+}

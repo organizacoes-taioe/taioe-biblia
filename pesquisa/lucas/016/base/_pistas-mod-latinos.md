@@ -1,0 +1,39 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0549 (cc 7329): «Luc. XVI, 9 (nota de Migne)» (v. 9)
+- Augustinus Hipponensis, De diversis quaestionibus, col. 0068 (cc 7400): «Luc. XVI (nota de Migne)» (v. 24)
+- Augustinus Hipponensis, Sermones de Scripturis, col. 0330 (cc 7334): «Luc. XVI, 9» (v. 9)
+- Santo Agostinho (354–430): mais 53 lugar(es) que citam ou tratam Lc 16, fora do teto.
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 0981C (cc 6956): «Luc. XVI, 9 (nota de Migne)» (v. 9)
+- Ambrosius Mediolanensis, De interpellatione Job et David, col. 0841A (cc 6955): «Luc. XVI, 19 (nota de Migne)» (v. 19)
+- Ambrosius Mediolanensis, De officiis ministrorum, col. 0182C (cc 6974): «Luc. XVI, 9» (v. 9)
+- Santo Ambrósio (c. 340–397): mais 12 lugar(es) que citam ou tratam Lc 16, fora do teto.
+- Hieronymus Stridonensis, Contra Vigilantium, col. 0350C (cc 7153): «Luc. XVI, 9 (nota de Migne)» (v. 9)
+- Hieronymus Stridonensis, Commentaria in Michaeam, col. 1218D (cc 21349): «Luc. XVI (nota de Migne)» (v. 19)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0071D (cc 21347): «Luc. XVI (nota de Migne)» (v. 9)
+- São Jerônimo (c. 347–420), fora do comentário: mais 41 lugar(es) que citam ou tratam Lc 16, fora do teto.
+- Gregorius I, Dialogi, col. 0373B (cc 8063): «Luc. XVI, 19» (v. 19)
+- Gregorius I, Regula pastoralis, col. 0081A (cc 21435): «Luc. XVI, 24 (nota de Migne)» (v. 24)
+- Gregorius I, Moralia II, col. 0053B (cc 8054): «Luc. XVI, 24 (nota de Migne)» (v. 24)
+- São Gregório Magno (c. 540–604): mais 16 lugar(es) que citam ou tratam Lc 16, fora do teto.
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0323A (cc 21450): «Luc. XVI, 26» (v. 26)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0406B (cc 21450): «Luc. XVI, 26 (nota de Migne)» (v. 26)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0290A (cc 21450): «Lucae XVI» (v. 22)
+- Santo Hilário de Poitiers (c. 310–367): mais 2 lugar(es) que citam ou tratam Lc 16, fora do teto.
+- Leo I, Sermones, col. 0386A (cc 7631): «Luc. XVI, 13» (v. 13)
+- Cyprianus Carthaginensis, Epistolae 1, col. 0996B (cc 95): «Lucae XVI, 15» (v. 15)
+- Cyprianus Carthaginensis, De opere et eleemosynis, col. 0608B (cc 124): «Luc. XVI, 11» (v. 11)
+- Cyprianus Carthaginensis, Testimonia ad Quirinum [CSEL], col. 165 (cc 15040): «Luc. 16, 25» (v. 25)
+- São Cipriano de Cartago (m. 258): mais 1 lugar(es) que citam ou tratam Lc 16, fora do teto.
+- Tertullianus, De praescriptionibus adversus haereticos, col. 0021B (cc 73): «Luc., XVI, 29» (v. 29)
+- Tertullianus, De jejuniis, col. 0976A (cc 71): «Luc. XVI, 29» (v. 29)
+- Tertullianus, De patientia, col. 1261C (cc 48): «Luc., XVI»
+- Tertuliano (c. 160–c. 225): mais 4 lugar(es) que citam ou tratam Lc 16, fora do teto.
+- Bernardus Claraevallensis, De conversione, col. 0845D (cc 11194): «Luc. XVI, 25 (nota de Migne)» (v. 25)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0726B (cc 11257): «Luc. XVI, 9 (nota de Migne)» (v. 9)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0642A (cc 11257): «Luc. XVI, 16» (v. 16)
+- São Bernardo de Claraval (1090–1153): mais 10 lugar(es) que citam ou tratam Lc 16, fora do teto.
+- Gaudentius Brixiensis, Sermones, col. 0833B (cc 7088): «Luc. XVI» (v. 21)
+- Gaudentius Brixiensis, Sermones, col. 0972B (cc 7088): «Luc. XVI» (v. 13)
+- Maximus Taurinensis, Expositiones de capitulis evangeliorum, col. 0825C (cc 7651): «Luc. XVI, 19» (v. 19)
+- Outros Padres latinos (vários): mais 38 lugar(es) que citam ou tratam Lc 16, fora do teto.

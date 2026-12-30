@@ -1,0 +1,40 @@
+# Pistas (mod-papas)
+
+- 1° de dezembro de 2007: Celebração das Primeiras Vésperas do I Domingo de Advento (Lc 19, 10), só cita — http://www.vatican.va/content/benedict-xvi/pt/homilies/2007/documents/hf_ben-xvi_hom_20071201_vespri-avvento.html
+- 2 settembre 1987 (Lc 19, 10), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870902.html
+- 27 gennaio 1988 (Lc 19, 10), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880127.html
+- Lumen gentium (Lc 19,10), só cita — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Lc 19,10), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Catechesi del Santo Padre preparata per l'Udienza Generale del 26 febbraio 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. I. L’infanzia di Gesù. 7. «I miei occhi hanno visto la tua salvezza» (Lc 2,30). La presentazione di Gesù al Tempio (Lc 19,46), só cita — https://www.vatican.va/content/francesco/it/audiences/2025/documents/20250226-udienza-generale.html
+- Domenica delle Palme - XXXIII Giornata Mondiale della Gioventù (25 marzo 2018) (Lc 19,39-40), só cita — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180325_omelia-palme.html
+- Veglia Pasquale nella Notte Santa (31 marzo 2018) (Lc 19,40), só cita — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180331_omelia-veglia-pasquale.html
+- Santa Messa con la consegna della Croce della Giornata Mondiale della Gioventù (22 novembre 2020) (Lc 19,40), só cita — https://www.vatican.va/content/francesco/it/homilies/2020/documents/papa-francesco_20201122_omelia-passaggiocroce-gmg.html
+- 3 febbraio 1988 (Lc 19, 41-42) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880203.html
+- 10 febbraio 1988 (Lc 19, 1-10) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880210.html
+- 20 aprile 1988 (Lc 19, 2-9) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880420.html
+- 27 luglio 1988 (Lc 19, 10) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880727.html
+- Evangelium Vitae (25 de março de 1995) (Lc 19, 12-27) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Lc 19, 1-10) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Lc 19, 41) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- Basilica di San Giovanni in Laterano: Santa Messa (9 novembre 2025) (Lc 19,1-10) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20251109-dedicazione-basilica-lateranense.html
+- Lumen gentium (Luc. 19,10) — https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_po.html
+- Udienza Giubilare del 18 giugno 2016: Misericordia e conversione (cfr. Lc 24,45-48) (Lc 19,1-10) — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20160618_udienza-giubilare.html
+- Udienza Generale del 28 settembre 2016: 31. Il Perdono sulla croce (cfr Lc 23,39-43) (Lc 19,9) — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20160928_udienza-generale.html
+- Udienza Generale del 31 maggio 2017: La Speranza cristiana - 24. Lo Spirito Santo ci fa abbondare nella Speranza (Lc 19, 5) — https://www.vatican.va/content/francesco/it/audiences/2017/documents/papa-francesco_20170531_udienza-generale.html
+- Udienza Generale del 20 marzo 2019 - Catechesi sul “Padre nostro”: 10. Sia fatta la tua volontà (Lc 19,5) — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190320_udienza-generale.html
+- Udienza Generale del 7 agosto 2019 - Catechesi sugli Atti degli Apostoli: 5. «Nel nome di Gesù Cristo, il Nazareno, alzati e cammina!» (At 3,6). L’invocazione del Nome che libera una presenza viva e operante (Lc 19,45-46) — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190807_udienza-generale.html
+- Udienza Generale del 2 dicembre 2020: Catechesi sulla preghiera - 17. La benedizione (Lc 19,1-10) — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20201202_udienza-generale.html
+- Udienza Generale del 13 aprile 2022 - La pace di Pasqua (Lc 19,36) — https://www.vatican.va/content/francesco/it/audiences/2022/documents/20220413-udienza-generale.html
+- Catechesi del Santo Padre preparata per l'Udienza Generale del 2 aprile 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. II. La vita di Gesù. Gli incontri. 3. Zaccheo. «Oggi devo fermarmi a casa tua!» (Lc 19,5) (Lc 19,5) — https://www.vatican.va/content/francesco/it/audiences/2025/documents/20250402-udienza-generale.html
+- Catechesi del Santo Padre preparata per l'Udienza Generale del 2 aprile 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. II. La vita di Gesù. Gli incontri. 3. Zaccheo. «Oggi devo fermarmi a casa tua!» (Lc 19,5) (Lc 19,5) — https://www.vatican.va/content/francesco/it/audiences/2025/documents/20250402-udienza-generale.html
+- Domenica delle Palme - XXVIII Giornata Mondiale della Gioventù (24 marzo 2013) (Lc 19,38) — https://www.vatican.va/content/francesco/it/homilies/2013/documents/papa-francesco_20130324_palme.html
+- Domenica delle Palme - XXVIII Giornata Mondiale della Gioventù (24 marzo 2013) (Lc 19,39-40) — https://www.vatican.va/content/francesco/it/homilies/2013/documents/papa-francesco_20130324_palme.html
+- Domenica delle Palme - XXXI Giornata Mondiale della Gioventù (20 marzo 2016) (Lc 19,38) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160320_omelia-palme.html
+- Domenica delle Palme - XXXI Giornata Mondiale della Gioventù (20 marzo 2016) (Lc 19,40) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160320_omelia-palme.html
+- Viaggio Apostolico in Polonia: Santa Messa per la Giornata Mondiale della Gioventù nel Campus Misericordiae (Kraków, 31 luglio 2016) (Lc 19,1-10) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160731_omelia-polonia-gmg.html
+- Domenica delle Palme - XXXII Giornata Mondiale della Gioventù (9 aprile 2017) (Lc 19,40) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170409_omelia-palme.html
+- Domenica delle Palme - XXXIII Giornata Mondiale della Gioventù (25 marzo 2018) (Lc 19,40) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180325_omelia-palme.html
+- Domenica delle Palme - XXXIV Giornata Mondiale della Gioventù (14 aprile 2019) (Lc 19,40) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190414_omelia-palme.html
+- Visita alla Chiesa di Albano e celebrazione della Santa Messa (21 settembre 2019) (Lc 19,1) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190921_omelia-albano.html
+- Visita alla Chiesa di Albano e celebrazione della Santa Messa (21 settembre 2019) (Lc 19,10) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190921_omelia-albano.html
+- Domenica delle Palme (13 aprile 2025) (Lc 19,38) — https://www.vatican.va/content/francesco/it/homilies/2025/documents/20250413-omelia-palme.html

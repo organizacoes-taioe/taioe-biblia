@@ -1,0 +1,26 @@
+# Liturgia: Lucas 12 nos comuns, santos, defuntos e rituais
+- Autor: Liturgia da Igreja
+- Obra: Lecionário (comuns, defuntos, santoral, rituais, votivas)
+- Passagem: Lc 12; 14 indicação(ões)
+- Edição: tabelas de Felix Just, S.J.
+- Fonte: https://catholic-resources.org/Lectionary/ (tabelas 2002USL)
+- Cobre: indicações de uso
+- Oriental: não
+- Língua: en
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/lc-mod-igreja.py
+- Uso: só base litúrgica
+
+- **2002USL-Masses-Commons**: 737-742: Common of Holy Men and Women | 737: Reading I from the OT 1) Gen 12:1-4a 2) Lev 19:1-2, 17-18 3) Deut 6:3-9 4) Deut 10:8-9 5) 1 Kgs 19:4-9a, 11-15a 6) 1 Kgs 19:16b, 19-21 7) Tob 8:4b-8 (Vulg. 8:5-7) 8) Tob 12:6-14a (Vulg. 12:6-13) 9) Jdt 8:2
+- **2002USL-Masses-Dead**: 1011: Reading I from the OT 1) 2 Macc 12:43-46 2) Job 19:1, 23-27a 3) Wis 3:1-9 or 3:1-6, 9 4) Wis 4:7-15* 5) Isa 25:6a, 7-9 6) Lam 3:17-26 7) Dan 12:1-3 1012: Reading I from the NT during the Season of Easter 1) Acts 10:34-43 or 10:34-36, 42-43 2) R
+- **2002USL-Masses-Rituals**: 770-774: II. For the Conferral of Holy Orders | 770: 1) Num 3:5-9 2) Num 11:11b-12, 14-17, 24-25a 3) Isa 61:1-3a 4) Jer 1:4-9 | 771: 1) Acts 6:1-7b 2) Acts 8:26-40 3) Acts 10:37-43 4) Acts 20:17-18a, 28-32, 36 5) Rom 12:4-8 6) 2 Cor 4:1-2, 5-7 7) 2 C
+- **2002USL-Masses-Rituals**: 790-795: V. For the Pastoral Care of the Sick and the Dying: 1. Anointing of the Sick | 790: 1) 1 Kgs 19:1-8 2) Job 3:1-3 3) Job 7:1-4, 6-11 4) Job 7:12-21 5) Job 19:23-27a 6) Wis 9:9-11, 13-18 7) Isa 35:1-10 8) Isa 52:13—53:12 9) Isa 61:1-3a | 791: 
+- **2002USL-Masses-Rituals**: 806-810: VII. For the Blessing of Abbots and Abbesses | 806: 1) Prov 2:1-9 2) Prov 4:7-13 | 807: 1) Acts 2:42-47 2) Eph 4:1-6 3) Col 3:12-17 4) Heb 13:1-2, 7-8, 17-18 5) 1 Pet 5:1-4 | 808: 1) Ps 1:1-2, 3, 4+6 2) Ps 34:2-3, 4-5, 10-11, 12-13 3) Ps 92:
+- **2002USL-Masses-Various**: 882-886: 13. For the Country or a City or For Those Who Serve in Public Office or For the Congress or For the President or For the Progress of Peoples | 882: 1) Gen 1:26—2:3 2) Gen 2:4b-9, 15 3) Gen 4:3-10 4) Num 6:22-27 5) 1 Kgs 3:11-14 6) Esth 4:17
+- **2002USL-Masses-Various**: 902-906: 17. For the Beginning of the Civil Year | 902: 1) Gen 1:14-18 2) Num 6:22-27 | 903: 1) 1 Cor 7:29-31 2) Jas 4:13-15 | 904: 1) Ps 8:4-5, 6-7a, 7b-9 2) Ps 49:2-3, 6-7, 8-10, 11, 17-18 3) Ps 90:2, 3-4, 5-6, 12-13, 15+16 | 905: 1) 1 Chron 29:10b
+- **2002USL-Masses-Various**: 917-921: 20. After the Harvest | 917: 1) Deut 8:7-18 2) Joel 2:21-24, 26-27 | 918: 1) 1 Cor 3:6-10 2) 1 Tim 6:6-11, 17-19 | 919: 1) Ps 67:2-3, 5, 7-8 2) Ps 126:2b-3, 4-5, 6-7 | 920: Ps 126:5 | 921: 1) Luke 12:15-21 2) Luke 17:11-19
+- **2002USL-Masses-Various**: 963-967: 31. For the Grace of a Happy Death | 963: Isa 25:6-10a | 964: Rom 14:7-9, 10c-12 | 965: Ps 31:2+6, 8bc-9, 15-16, 17+25 | 966: 1) Matt 24:42a, 44 2) Luke 21:36 3) John 13:1 4) Rev 2:10c | 967: 1) Matt 25:1-13 2) Luke 12:35-40 3) Luke 21:34-36
+- **2002USL-Sanctoral**: 511 | Jan. 7 | St. Raymond of Peñafort, priest | . | Common of Pastors | 2 Cor 5:14-20 (#722.7) | Ps 103:1bc-2, 3-4, 8-9, 13-14, 17-18a (#739.6) | x | Luke 21:36 (#741.7) | Luke 12:35-40 (#742.22)
+- **2002USL-Sanctoral**: 546 | April 2 | St. Francis of Paola, hermit | . | Common of Holy Men and Women: For Religious | Phil 3:8-14 (#740.9) | Ps 16:1-2a+5, 7-8, 11 (#739.3) | x | Matt 5:3 (#741.1) | Luke 12:32-34 (#742.21)
+- **2002USL-Sanctoral**: 548 | April 5 | St. Vincent Ferrer, priest | . | Common of Pastors: For Missionaries | 2 Tim 4:1-5 (#722.12) | Ps 40:2+4ab, 7-8a, 8b-9, 10, 11 (#721.3) | x | Luke 21:36 (#741.7) | Luke 12:35-40 (#742.22)
+- **2002USL-Sanctoral**: 584 | June 22 | St. Paulinus of Nola, bishop | . | Common of Pastors | 2 Cor 8:9-15 | Ps 40:2+4ab, 7-8a, 8b-9, 10 (#721.3) | x | Matt 5:10 (#717.1) | Luke 12:32-34 (#742.21)
+- **2002USL-Sanctoral**: 616 | Aug. 7 | St. Cajetan, priest | . | Common of Pastors, or Common of Holy Men and Women: For Religious | Sir 2:7-11 (#737.12) | Ps 112:1-2, 3-4, 5-6, 7-8, 9 (#739.7) | x | Matt 5:3 (#741.1) | Luke 12:32-34 (#742.21)
