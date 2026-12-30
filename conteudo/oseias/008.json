@@ -1,0 +1,33 @@
+{
+ "livro": "oseias",
+ "cap": 8,
+ "estado": "em preparo",
+ "atualizado": "2026-12-30",
+ "trechos": [
+  {"id": "1", "titulo": "Semeiam vento e colhem tempestade", "de": 1},
+  {"id": "2", "titulo": "Israel perdido entre as nações", "de": 8}
+ ],
+ "texto": [
+  {"s": "Semeiam vento e colhem tempestade"},
+  {"v": 1, "l": ["Leva a corneta à boca!", "Como uma águia, ele vem sobre a casa do Senhor,", "porque transgrediram a minha aliança", "e se rebelaram contra a minha lei."]},
+  {"v": 2, "l": ["Clamam a mim: Meu Deus,", "nós, Israel, te conhecemos!"]},
+  {"v": 3, "l": ["Israel rejeitou o bem;", "o inimigo o perseguirá."]},
+  {"v": 4, "l": ["Fizeram reis, mas não por mim;", "nomearam chefes, sem que eu soubesse;", "com a sua prata e o seu ouro", "fizeram ídolos para si,", "para a sua própria ruína."], "np": 1},
+  {"v": 5, "l": ["O teu bezerro, Samaria, foi rejeitado;", "a minha ira se acendeu contra eles.", "Até quando não poderão purificar-se?"]},
+  {"v": 6, "l": ["Pois também ele vem de Israel:", "um artesão o fez,", "e ele não é Deus;", "o bezerro de Samaria", "será reduzido a pedaços."]},
+  {"v": 7, "l": ["Pois semeiam vento", "e colherão tempestade;", "o trigo não terá espiga,", "o broto não dará farinha;", "e, se der,", "estrangeiros a devorarão."], "np": 1},
+  {"s": "Israel perdido entre as nações"},
+  {"v": 8, "l": ["Israel foi devorado;", "agora está entre as nações", "como um objeto sem valor."]},
+  {"v": 9, "l": ["Pois eles subiram à Assíria,", "jumento selvagem que vive sozinho;", "Efraim contratou amantes."]},
+  {"v": 10, "l": ["Mas, ainda que os contratem entre as nações,", "agora eu os reunirei,", "e em pouco tempo sofrerão", "sob o peso do rei dos príncipes."]},
+  {"v": 11, "l": ["Efraim multiplicou os altares para pecar;", "os altares lhe serviram para pecar."], "np": 1},
+  {"v": 12, "l": ["Ainda que eu lhe escreva", "a multidão das minhas leis,", "elas são tidas por coisa estranha."]},
+  {"v": 13, "l": ["Nos sacrifícios que me oferecem,", "imolam carne e a comem;", "mas o Senhor não os aceita.", "Agora se lembrará da sua iniquidade", "e castigará os seus pecados:", "eles voltarão ao Egito."]},
+  {"v": 14, "l": ["Israel esqueceu aquele que o fez", "e construiu palácios;", "Judá multiplicou as cidades fortificadas.", "Mas eu mandarei fogo contra as suas cidades,", "e ele devorará as suas fortalezas."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 5, "apos": "bezerro", "texto": "Quando o reino se dividiu, Jeroboão I pôs um bezerro de ouro em Betel e outro em Dã, para que o povo do norte não fosse mais ao templo de Jerusalém (1 Reis 12,26-30). Samaria era a capital desse reino.", "origem": "projeto antigo, revista: por que havia o bezerro"},
+  {"id": "n02", "v": 10, "apos": "rei dos príncipes", "texto": "O rei da Assíria, que cobrava tributo de muitos reis e príncipes.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}

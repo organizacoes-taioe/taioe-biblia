@@ -1,0 +1,39 @@
+{
+ "livro": "oseias",
+ "cap": 9,
+ "estado": "em preparo",
+ "atualizado": "2026-12-30",
+ "trechos": [
+  {"id": "1", "titulo": "O exílio anunciado", "de": 1},
+  {"id": "2", "titulo": "De uvas no deserto a Baal-Fogor", "de": 10}
+ ],
+ "texto": [
+  {"s": "O exílio anunciado"},
+  {"v": 1, "l": ["Não te alegres, Israel,", "não exultes como os povos,", "pois te prostituíste, afastando-te do teu Deus,", "e amaste a paga da prostituição", "em todas as eiras de trigo."]},
+  {"v": 2, "l": ["A eira e o lagar não os alimentarão,", "e o vinho novo lhes faltará."]},
+  {"v": 3, "l": ["Não morarão na terra do Senhor:", "Efraim voltará ao Egito,", "e na Assíria comerão alimentos impuros."]},
+  {"v": 4, "l": ["Não derramarão vinho em honra do Senhor,", "e os seus sacrifícios não lhe agradarão;", "serão para eles como o pão do luto:", "todos os que o comerem ficarão impuros,", "pois o seu pão será só para eles mesmos,", "não entrará na casa do Senhor."], "np": 1},
+  {"v": 5, "l": ["Que fareis no dia da solenidade,", "no dia da festa do Senhor?"]},
+  {"v": 6, "l": ["Pois eis que partiram por causa da devastação;", "o Egito os recolherá,", "Mênfis os sepultará;", "as urtigas herdarão os seus tesouros de prata,", "e os espinhos, as suas tendas."]},
+  {"v": 7, "l": ["Chegaram os dias do castigo,", "chegaram os dias da retribuição:", "Israel o saberá!", "O profeta é um insensato,", "o homem do espírito é um louco,", "por causa da tua grande iniquidade", "e da tua grande hostilidade."], "np": 1},
+  {"v": 8, "l": ["Efraim é sentinela com o meu Deus;", "o profeta é um laço de caçador", "em todos os seus caminhos,", "hostilidade na casa do seu Deus."]},
+  {"v": 9, "l": ["Foram fundo na corrupção,", "como nos dias de Gabaá;", "ele se lembrará da sua iniquidade", "e castigará os seus pecados."]},
+  {"s": "De uvas no deserto a Baal-Fogor"},
+  {"v": 10, "l": ["Como uvas no deserto", "encontrei Israel;", "como os primeiros figos da figueira", "vi os vossos pais;", "mas eles foram a Baal-Fogor,", "consagraram-se à Vergonha", "e se tornaram abomináveis", "como aquilo que amaram."]},
+  {"v": 11, "l": ["A glória de Efraim voará como um pássaro:", "nem parto, nem gravidez, nem concepção."], "np": 1},
+  {"v": 12, "l": ["E, ainda que criem os seus filhos,", "eu os privarei deles, até não restar um homem;", "sim, ai deles", "quando eu me afastar deles!"]},
+  {"v": 13, "l": ["Efraim, quando o vi, era como Tiro,", "plantada num prado;", "mas Efraim levará os seus filhos ao matador."]},
+  {"v": 14, "l": ["Dá-lhes, Senhor! Que lhes darás?", "Dá-lhes um ventre que aborte", "e seios secos!"]},
+  {"v": 15, "l": ["Toda a sua maldade está em Guilgal;", "foi ali que os odiei.", "Por causa da maldade das suas obras", "eu os expulsarei da minha casa;", "não os amarei mais;", "todos os seus chefes são rebeldes."], "np": 1},
+  {"v": 16, "l": ["Efraim foi ferido,", "a sua raiz secou,", "não darão mais fruto;", "e, ainda que tenham filhos,", "matarei o fruto querido do seu ventre."]},
+  {"v": 17, "l": ["O meu Deus os rejeitará,", "porque não o escutaram;", "e andarão errantes entre as nações."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "eiras de trigo", "texto": "Na eira se batia o trigo e se festejava a colheita. A paga da prostituição é essa colheita, que Israel atribuía aos baals, os deuses cananeus (2,14).", "origem": "nova: a imagem do versículo"},
+  {"id": "n02", "v": 4, "apos": "pão do luto", "texto": "A casa onde havia um morto ficava impura por sete dias, e também a comida que estava nela (Números 19,14-15).", "origem": "nova: costume"},
+  {"id": "n03", "v": 6, "apos": "Mênfis", "texto": "Cidade do Egito, perto do Nilo, conhecida pelos seus grandes cemitérios.", "origem": "nova: lugar"},
+  {"id": "n04", "v": 9, "apos": "Gabaá", "texto": "Em Gabaá, homens da tribo de Benjamim violentaram até a morte a mulher de um levita, e o crime levou a uma guerra entre as tribos (Juízes 19–21).", "origem": "projeto antigo, revista: qual foi o crime"},
+  {"id": "n05", "v": 10, "apos": "Vergonha", "texto": "Em Baal-Fogor, já perto da terra prometida, Israel adorou o deus de Moab (Números 25,1-5). «Vergonha» é um nome de desprezo dado a Baal.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {}
+}

@@ -1,0 +1,36 @@
+{
+ "livro": "oseias",
+ "cap": 7,
+ "estado": "em preparo",
+ "atualizado": "2026-12-30",
+ "trechos": [
+  {"id": "1", "titulo": "A maldade de Samaria", "de": 1},
+  {"id": "2", "titulo": "Efraim, pão que não foi virado", "de": 8}
+ ],
+ "texto": [
+  {"s": "A maldade de Samaria"},
+  {"v": 1, "l": ["Quando eu queria curar Israel,", "revelaram-se a iniquidade de Efraim", "e as maldades de Samaria,", "pois praticam a mentira;", "o ladrão entra nas casas,", "e o bando de salteadores ataca lá fora."]},
+  {"v": 2, "l": ["E não dizem no seu coração", "que eu me lembro de toda a sua maldade.", "Agora as suas obras os cercam,", "estão diante da minha face."]},
+  {"v": 3, "l": ["Com a sua maldade alegram o rei", "e com as suas mentiras, os chefes."], "np": 1},
+  {"v": 4, "l": ["São todos adúlteros,", "como um forno aceso pelo padeiro,", "que deixa de atiçar o fogo", "desde que amassa a massa até que ela fermente."]},
+  {"v": 5, "l": ["No dia do nosso rei,", "os chefes adoeceram com o ardor do vinho,", "e ele estendeu a mão aos zombadores."]},
+  {"v": 6, "l": ["Pois, como um forno, aproximaram", "o seu coração das suas ciladas;", "toda a noite dorme o padeiro,", "e de manhã o forno arde", "como fogo em chamas."]},
+  {"v": 7, "l": ["Todos estão quentes como um forno", "e devoram os seus juízes.", "Todos os seus reis caíram,", "e nenhum deles clama a mim."]},
+  {"s": "Efraim, pão que não foi virado"},
+  {"v": 8, "l": ["Efraim se mistura com os povos;", "Efraim é um pão assado nas brasas", "que não foi virado."]},
+  {"v": 9, "l": ["Estrangeiros devoram a sua força,", "e ele não sabe;", "os cabelos brancos já se espalham sobre ele,", "e ele não sabe."]},
+  {"v": 10, "l": ["O orgulho de Israel testemunha contra ele;", "mas não voltaram para o Senhor, seu Deus,", "nem o procuraram, apesar de tudo isso."]},
+  {"v": 11, "l": ["Efraim é como uma pomba", "ingênua, sem juízo:", "chamam o Egito,", "vão à Assíria."], "np": 1},
+  {"v": 12, "l": ["Quando forem, estenderei", "sobre eles a minha rede;", "eu os farei cair como as aves do céu,", "eu os castigarei, como ouviu", "a sua assembleia."]},
+  {"v": 13, "l": ["Ai deles, porque fugiram de mim!", "Ruína para eles,", "porque se rebelaram contra mim!", "Eu os resgataria,", "mas eles dizem mentiras contra mim."], "np": 1},
+  {"v": 14, "l": ["Não clamam a mim no seu coração,", "quando gemem nos seus leitos;", "aglomeram-se por causa do trigo e do vinho novo", "e se afastam de mim."]},
+  {"v": 15, "l": ["Eu os instruí e fortaleci os seus braços,", "mas eles tramam o mal contra mim."]},
+  {"v": 16, "l": ["Voltam-se, mas não para o alto;", "são como um arco enganador.", "Os seus chefes cairão pela espada", "por causa da insolência da sua língua;", "por isso zombarão deles na terra do Egito."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 7, "apos": "reis caíram", "texto": "Nos anos que se seguiram à morte de Jeroboão II, quatro reis de Israel foram assassinados, um depois do outro, pelos que lhes tomavam o trono (2 Reis 15).", "origem": "projeto antigo, revista: o que foram os golpes"},
+  {"id": "n02", "v": 8, "apos": "que não foi virado", "texto": "O pão era uma massa chata posta sobre as brasas: sem ser virada, queimava de um lado e ficava crua do outro.", "origem": "projeto antigo, revista: como se assava o pão"},
+  {"id": "n03", "v": 11, "apos": "Assíria", "texto": "O Egito e a Assíria eram as duas potências entre as quais ficava Israel; os seus reis buscavam a proteção ora de uma, ora de outra (2 Reis 17,3-4).", "origem": "nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}

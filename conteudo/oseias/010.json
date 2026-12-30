@@ -1,0 +1,33 @@
+{
+ "livro": "oseias",
+ "cap": 10,
+ "estado": "em preparo",
+ "atualizado": "2026-12-30",
+ "trechos": [
+  {"id": "1", "titulo": "Israel, videira frondosa", "de": 1},
+  {"id": "2", "titulo": "É tempo de buscar o Senhor", "de": 9}
+ ],
+ "texto": [
+  {"s": "Israel, videira frondosa"},
+  {"v": 1, "l": ["Israel era uma videira frondosa,", "que dava o seu fruto;", "quanto mais fruto tinha,", "mais altares levantava;", "quanto melhor a sua terra,", "mais belas fazia as suas estelas."]},
+  {"v": 2, "l": ["O seu coração está dividido;", "agora pagarão a sua culpa:", "ele mesmo quebrará os seus altares", "e destruirá as suas estelas."]},
+  {"v": 3, "l": ["Pois agora dirão:", "Não temos rei,", "porque não tememos o Senhor;", "e o rei, que poderia fazer por nós?"], "np": 1},
+  {"v": 4, "l": ["Dizem palavras, juram em falso,", "fazem alianças;", "e o julgamento brota como erva venenosa", "nos sulcos do campo."]},
+  {"v": 5, "l": ["Os habitantes de Samaria tremem", "pelo bezerro de Bet-Áven;", "o seu povo se lamenta por ele,", "e também os sacerdotes que exultavam por ele,", "pela sua glória, levada para longe dele."], "np": 1},
+  {"v": 6, "l": ["Também ele será levado para a Assíria,", "como presente para o rei Jareb;", "Efraim ficará coberto de vergonha,", "e Israel se envergonhará do seu projeto."]},
+  {"v": 7, "l": ["Samaria perece;", "o seu rei é como um graveto sobre a água."]},
+  {"v": 8, "l": ["Serão destruídos os lugares altos de Áven,", "o pecado de Israel;", "espinhos e cardos crescerão", "sobre os seus altares,", "e dirão aos montes: Cobri-nos!", "e às colinas: Caí sobre nós!"]},
+  {"s": "É tempo de buscar o Senhor"},
+  {"v": 9, "l": ["Desde os dias de Gabaá pecaste, Israel;", "ali permaneceram.", "Não os alcançará em Gabaá", "a guerra contra os filhos da iniquidade?"]},
+  {"v": 10, "l": ["Quando eu quiser, eu os castigarei;", "povos se reunirão contra eles,", "quando forem presos", "pelas suas duas iniquidades."]},
+  {"v": 11, "l": ["Efraim é uma novilha ensinada,", "que gosta de debulhar o trigo;", "mas eu pus o jugo sobre o seu belo pescoço:", "atrelarei Efraim ao arado,", "Judá lavrará,", "Jacó gradeará a terra."], "np": 1},
+  {"v": 12, "l": ["Semeai para vós na justiça,", "colhei na misericórdia,", "lavrai para vós um campo novo:", "é tempo de buscar o Senhor,", "até que ele venha", "e faça chover sobre vós a justiça."]},
+  {"v": 13, "l": ["Lavrastes a impiedade,", "colhestes a iniquidade,", "comestes o fruto da mentira,", "porque confiaste no teu caminho", "e na multidão dos teus guerreiros."], "np": 1},
+  {"v": 14, "l": ["Um tumulto se levantará no teu povo,", "e serão devastadas", "todas as tuas fortalezas,", "como Salmã devastou Bet-Arbel", "no dia da batalha,", "quando a mãe foi esmagada com os filhos."]},
+  {"v": 15, "l": ["Assim vos fará Betel,", "por causa da vossa enorme maldade.", "Ao amanhecer perecerá o rei de Israel."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 8, "apos": "Caí sobre nós", "texto": "Jesus repete estas palavras às mulheres de Jerusalém, a caminho do Calvário (Lucas 23,30).", "origem": "projeto antigo, revista: a cena em que Jesus cita o versículo"}
+ ],
+ "comentarios": {}
+}

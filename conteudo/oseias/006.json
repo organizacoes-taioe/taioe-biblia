@@ -1,0 +1,30 @@
+{
+ "livro": "oseias",
+ "cap": 6,
+ "estado": "em preparo",
+ "atualizado": "2026-12-30",
+ "trechos": [
+  {"id": "1", "titulo": "Uma conversão sem firmeza", "de": 1},
+  {"id": "2", "titulo": "Os crimes de Israel", "de": 7}
+ ],
+ "texto": [
+  {"s": "Uma conversão sem firmeza"},
+  {"v": 1, "l": ["Vinde, voltemos para o Senhor,", "pois ele despedaçou e nos curará,", "feriu e tratará das nossas feridas."]},
+  {"v": 2, "l": ["Depois de dois dias nos dará a vida,", "no terceiro dia nos levantará,", "e viveremos na sua presença."]},
+  {"v": 3, "l": ["Conheçamos, corramos", "para conhecer o Senhor.", "Certa como a aurora é a sua vinda;", "ele virá a nós como a chuva,", "como a chuva da primavera que rega a terra."]},
+  {"v": 4, "l": ["Que farei contigo, Efraim?", "Que farei contigo, Judá?", "A vossa misericórdia é como a nuvem da manhã", "e como o orvalho que logo passa."], "np": 1},
+  {"v": 5, "l": ["Por isso os golpeei por meio dos profetas,", "matei-os com as palavras da minha boca,", "e os teus julgamentos surgirão como a luz;"]},
+  {"v": 6, "l": ["pois quero a misericórdia, e não o sacrifício,", "e o conhecimento de Deus mais do que os holocaustos."]},
+  {"s": "Os crimes de Israel"},
+  {"v": 7, "l": ["Mas eles, como Adão, transgrediram a aliança;", "ali me traíram."]},
+  {"v": 8, "l": ["Galaad é uma cidade de malfeitores,", "cheia de pegadas de sangue."]},
+  {"v": 9, "l": ["Como salteadores que espreitam um homem,", "assim é o bando dos sacerdotes:", "assassinam no caminho de Siquém,", "cometem infâmias."]},
+  {"v": 10, "l": ["Na casa de Israel vi uma coisa horrível:", "ali está a prostituição de Efraim,", "Israel se contaminou."], "np": 1},
+  {"v": 11, "l": ["Também para ti, Judá, está marcada uma colheita,", "quando eu mudar a sorte do meu povo."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 6, "apos": "sacrifício", "texto": "Jesus repete esta frase aos fariseus, quando o criticam por comer com os pecadores (Mateus 9,13) e quando acusam os discípulos de arrancar espigas no sábado (Mateus 12,7).", "origem": "projeto antigo, revista: diz em que cenas Jesus cita o versículo"},
+  {"id": "n02", "v": 9, "apos": "Siquém", "texto": "Siquém era cidade de refúgio: quem tivesse matado alguém sem querer podia abrigar-se ali da vingança (Josué 20,2-7).", "origem": "nova: contexto do crime no caminho de Siquém"}
+ ],
+ "comentarios": {}
+}
