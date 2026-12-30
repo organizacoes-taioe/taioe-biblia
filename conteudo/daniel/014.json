@@ -1,0 +1,165 @@
+{
+ "livro": "daniel",
+ "cap": 14,
+ "estado": "em revisão",
+ "atualizado": "2026-12-30",
+ "trechos": [
+  {"id": "1", "titulo": "Bel e os seus sacerdotes", "de": 1},
+  {"id": "2", "titulo": "O dragão", "de": 23},
+  {"id": "3", "titulo": "Daniel na cova dos leões", "de": 28}
+ ],
+ "texto": [
+  {"s": "Bel e os seus sacerdotes"},
+  {"v": 1, "t": "Quando o rei Astíages foi reunido aos seus pais, Ciro, o persa, recebeu o seu reino."},
+  {"v": 2, "t": "Daniel era companheiro de mesa do rei e mais honrado que todos os seus amigos."},
+  {"v": 3, "t": "Os babilônios tinham um ídolo chamado Bel, e todos os dias gastavam com ele doze artabas de flor de farinha, quarenta ovelhas e seis metretas de vinho.", "np": 1},
+  {"v": 4, "t": "O rei também o venerava e ia adorá-lo todos os dias; mas Daniel adorava o seu Deus. O rei lhe perguntou: Por que não adoras Bel?"},
+  {"v": 5, "t": "Ele respondeu: Porque não venero ídolos feitos por mãos humanas, mas o Deus vivo, que criou o céu e a terra e tem poder sobre todo ser vivo."},
+  {"v": 6, "t": "O rei lhe disse: Não te parece que Bel é um deus vivo? Não vês quanto ele come e bebe cada dia?"},
+  {"v": 7, "t": "Daniel respondeu sorrindo: Não te enganes, ó rei; ele é de barro por dentro e de bronze por fora, e nunca comeu nem bebeu."},
+  {"v": 8, "t": "O rei, irritado, chamou os sacerdotes de Bel e lhes disse: Se não me disserdes quem come estas provisões, morrereis;", "np": 1},
+  {"v": 9, "t": "mas, se provardes que é Bel que as come, Daniel morrerá, porque blasfemou contra Bel. Daniel disse ao rei: Seja como disseste."},
+  {"v": 10, "t": "Os sacerdotes de Bel eram setenta, sem contar as mulheres e os filhos. O rei foi com Daniel ao templo de Bel.", "np": 1},
+  {"v": 11, "t": "Os sacerdotes de Bel disseram: Nós vamos sair; e tu, ó rei, põe as comidas e o vinho preparado, fecha a porta e sela-a com o teu anel;"},
+  {"v": 12, "t": "e, quando entrares de manhã, se não encontrares tudo comido por Bel, morreremos nós, ou então Daniel, que mentiu contra nós."},
+  {"v": 13, "t": "Eles não se preocupavam, pois tinham feito debaixo da mesa uma entrada escondida, por onde entravam sempre para consumir tudo."},
+  {"v": 14, "t": "Quando eles saíram, o rei pôs as comidas diante de Bel; e Daniel mandou aos seus servos trazer cinza e espalhá-la por todo o templo, na presença só do rei; depois saíram, fecharam a porta, selaram-na com o anel do rei e foram embora.", "np": 1},
+  {"v": 15, "t": "Os sacerdotes vieram de noite, como de costume, com as suas mulheres e os seus filhos, comeram tudo e beberam."},
+  {"v": 16, "t": "O rei se levantou bem cedo, e Daniel com ele.", "np": 1},
+  {"v": 17, "t": "O rei perguntou: Os selos estão intactos, Daniel? Ele respondeu: Estão intactos, ó rei."},
+  {"v": 18, "t": "Assim que abriu a porta, o rei olhou para a mesa e exclamou em alta voz: Tu és grande, Bel, e não há em ti nenhum engano!"},
+  {"v": 19, "t": "Mas Daniel riu, segurou o rei, para que não entrasse, e disse: Olha o chão e observa de quem são estas pegadas.", "np": 1},
+  {"v": 20, "t": "O rei disse: Vejo pegadas de homens, de mulheres e de crianças. E o rei se irritou."},
+  {"v": 21, "t": "Mandou prender os sacerdotes, as suas mulheres e os seus filhos, e eles lhe mostraram as portinhas escondidas por onde entravam para consumir o que estava sobre a mesa.", "np": 1},
+  {"v": 22, "t": "Então o rei os matou e entregou Bel nas mãos de Daniel, que o destruiu, com o seu templo."},
+  {"s": "O dragão"},
+  {"v": 23, "t": "Havia também um grande dragão, que os babilônios veneravam."},
+  {"v": 24, "t": "O rei disse a Daniel: Não podes dizer que este não é um deus vivo; adora-o, pois.", "np": 1},
+  {"v": 25, "t": "Daniel respondeu: Eu adoro o Senhor, meu Deus, porque ele é o Deus vivo."},
+  {"v": 26, "t": "Mas tu, ó rei, dá-me permissão, e eu matarei o dragão sem espada nem bastão. O rei disse: Eu te dou."},
+  {"v": 27, "t": "Daniel tomou piche, gordura e pelos, cozinhou tudo junto, fez umas bolas e as pôs na boca do dragão; o dragão comeu e arrebentou. E Daniel disse: Vede o que venerais!", "np": 1},
+  {"s": "Daniel na cova dos leões"},
+  {"v": 28, "t": "Quando os babilônios souberam disso, ficaram muito indignados e, reunindo-se contra o rei, disseram: O rei se tornou judeu: destruiu Bel, matou o dragão e mandou matar os sacerdotes."},
+  {"v": 29, "t": "Foram ao rei e disseram: Entrega-nos Daniel; senão, mataremos a ti e a tua família."},
+  {"v": 30, "t": "O rei viu que o pressionavam com violência e, forçado pela necessidade, entregou-lhes Daniel.", "np": 1},
+  {"v": 31, "t": "Eles o lançaram na cova dos leões, e ele ficou ali seis dias."},
+  {"v": 32, "t": "Havia na cova sete leões, e todos os dias lhes davam dois cadáveres e duas ovelhas; mas naqueles dias não lhes deram nada, para que devorassem Daniel."},
+  {"v": 33, "t": "Estava então na Judeia o profeta Habacuc; ele tinha preparado um cozido, tinha migado pão numa tigela e ia levá-lo ao campo, para os ceifeiros.", "np": 1},
+  {"v": 34, "t": "O anjo do Senhor disse a Habacuc: Leva o almoço que tens à Babilônia, a Daniel, que está na cova dos leões."},
+  {"v": 35, "t": "Habacuc respondeu: Senhor, nunca vi a Babilônia e não conheço a cova."},
+  {"v": 36, "t": "Então o anjo do Senhor o pegou pelo alto da cabeça e, segurando-o pelos cabelos, levou-o com a rapidez do seu sopro e o pôs na Babilônia, junto da cova."},
+  {"v": 37, "t": "Habacuc gritou: Daniel, Daniel, toma o almoço que Deus te mandou.", "np": 1},
+  {"v": 38, "t": "Daniel disse: Lembraste-te de mim, ó Deus, e não abandonaste os que te amam."},
+  {"v": 39, "t": "Daniel se levantou e comeu. E o anjo de Deus logo levou Habacuc de volta ao seu lugar."},
+  {"v": 40, "t": "No sétimo dia, o rei veio para chorar Daniel; chegou à cova, olhou para dentro, e eis que Daniel estava sentado.", "np": 1},
+  {"v": 41, "t": "O rei gritou em alta voz: Tu és grande, Senhor, Deus de Daniel, e não há outro além de ti!"},
+  {"v": 42, "t": "O rei o tirou dali e mandou lançar na cova os que tinham tramado a sua perdição, e eles foram devorados num instante diante dele."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Astíages", "texto": "O último rei dos medos, vencido por Ciro em 550 antes de Cristo.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 3, "apos": "vinho", "texto": "Eram centenas de litros de farinha e mais de duzentos litros de vinho por dia.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "vivo",
+     "titulo": "«O Deus vivo, que criou o céu e a terra»: Daniel não adora Bel",
+     "versiculos": [4, 5, 6],
+     "itens": [
+      {"id": "cipriano-carta58-daniel-nao-adora-bel", "autor": "São Cipriano de Cartago", "sobre": "bispo de Cartago (c. 200–258), mártir", "obra": "Cartas (Epistolae)", "passagem": "carta 58, 5 (PL 4, 353-354)", "texto": "Assim também Daniel, quando o forçavam a adorar o ídolo Bel, que o povo e o rei então veneravam, irrompeu com plena fé e liberdade em defesa da honra do seu Deus, dizendo: «Eu não venero nada senão o Senhor meu Deus, que criou o céu e a terra.»", "link": "https://mlat.uzh.ch/browser/cps_2.CypCar.Episto5", "original": "Sic et Daniel cum compelleretur adorare idolum Bel, quem tunc populus et rex colebat, in asserendum Dei sui honorem plena fide et libertate prorupit dicens: Nihil colo ego nisi Dominum Deum meum, qui condidit coelum et terram"},
+      {"id": "crisostomo-atrib-bel-barriga-nao-e-deus", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Comentário ao profeta Daniel, atribuído (Interpretatio in Danielem prophetam)", "passagem": "sobre Dn 14 (PG 56)", "texto": "«Não vês», diz o rei, «quanto ele come e bebe?» Ora, que bela prova de um deus, e que sinal, comer e beber muito! Daniel não disse: «Isso é então um deus, dize-me?», pois o rei era fraco; antes, venceu-o de sobra: «Eu te falo do Deus que criou o céu e a terra; e tu me pões no meio uma barriga insaciável?» Isso de modo nenhum pode ser próprio de Deus, pois Deus não terá fome nem se cansará.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/", "original": "Οὐχ ὁρᾷς, φησὶ, πόσα ἐσθίει καὶ πίνει; Βαβαὶ, ἡλίκον τεκμήριον θεοῦ, καὶ γνώρισμα, τὸ πολλὰ ἐσθίειν καὶ πίνειν. Ὁ Δανιὴλ οὐκ εἶπε τοῦτο· Τοῦτο οὖν Θεὸς, εἰπέ μοι; ἀσθενὴς γὰρ ἦν ἐκεῖνος· ἀλλ' ἐκ περιουσίας ἐνίκησεν. Ἐγώ σοι τὸν Θεὸν [τὸν] κτίσαντα τὸν οὐρανὸν λέγω καὶ τὴν γῆν· σὺ δέ μοι γαστέρα μαινομένην παράγεις εἰς μέσον; Τοῦτο μάλιστα οὐκ ἂν εἴη Θεοῦ· Θεὸς γὰρ οὐ πεινάσει, οὐ κοπιάσει."},
+      {"id": "alberto-dn-14-5-deus-vivo-por-si", "autor": "Santo Alberto Magno", "sobre": "dominicano, bispo de Ratisbona (c. 1200–1280), Doutor da Igreja, mestre de São Tomás", "obra": "Comentário a Daniel (Commentarii in Danielem)", "passagem": "sobre Dn 14,5 (14,4 na edição) (Opera omnia, ed. Borgnet, t. 18)", "texto": "«Mas o Deus vivo», que é vida não por participação, mas por si mesmo, e fonte da vida. Jo 1,4: «Nele estava a vida». «Que criou o céu e a terra»: pelos extremos entende também o que está no meio, contido no céu e na terra.", "link": "https://archive.org/details/balbertimagnirat0018albe", "original": "« Sed viventem Deum, » qui non participative, sed seipso vita est, et vitae fons. Joan. I, 4: In ipso vita erat. « Qui creavit coelum et terram. » Per extrema intelligit etiam media in coelo, et in terra contenta."}
+     ]
+    },
+    {
+     "id": "barro",
+     "titulo": "«De barro por dentro»: o brilho por fora e a miséria por dentro",
+     "versiculos": [7],
+     "itens": [
+      {"id": "lapide-dn-14-7-bel-barro-por-dentro", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Daniel (Commentaria in Danielem prophetam)", "passagem": "sobre Dn 14,7 (14,6 na Vulgata), «Tropologice» (Commentaria in Scripturam Sacram, ed. Vivès, t. 13)", "texto": "No sentido moral, imitam Bel e os ídolos, primeiro, os que por fora se enfeitam com vestes de seda e de ouro, mas por dentro têm a alma ou a consciência de terra, isto é, vivem na lama e na sujeira da gula, da luxúria etc. Segundo, os hipócritas, que por fora parecem de ouro e por dentro são de barro.", "link": "https://archive.org/details/lapide_commentariainscr13lapi", "original": "Tropologice, Belum et idola imitantur, primo, qui vestibus sericis et aureis exterius se ornant, interius terream habent vel mentem, vel conscientiam, puta in luto et sordibus gulae, libidinis, etc. versantur. Secundo, hypocritae, qui foris aurei videntur, intus sunt lutei."}
+     ]
+    },
+    {
+     "id": "pegadas",
+     "titulo": "As pegadas na cinza: a fraude posta à vista, e o riso de Daniel",
+     "versiculos": [14, 15, 19],
+     "itens": [
+      {"id": "alberto-dn-14-14-cinza-testemunha", "autor": "Santo Alberto Magno", "sobre": "dominicano, bispo de Ratisbona (c. 1200–1280), Doutor da Igreja, mestre de São Tomás", "obra": "Comentário a Daniel (Commentarii in Danielem)", "passagem": "sobre Dn 14,14 (14,13 na edição) (Opera omnia, ed. Borgnet, t. 18)", "texto": "«E trouxeram cinza», para que com habilidade a fraude fosse apanhada; «e peneirou-a por todo o templo», para cobrir a superfície do piso e para que as pegadas não pudessem ficar ocultas. Jó 5,13: «Ele apanha os sábios na sua própria astúcia e desfaz o plano dos perversos». «Na presença do rei», para que o rei fosse testemunha e juiz.", "link": "https://archive.org/details/balbertimagnirat0018albe", "original": "« Et attulerunt cinerem, » ut solertia dolus apprehenderetur, « et cribravit per totum templum, » ut pavimenti superficies aspergeretur, et vestigia latere non possent. Job, V, 13: Qui apprehendit sapientes in astutia eorum, et consilium pravorum dissipat. « Coram rege, » ut testis et judex esset rex."},
+      {"id": "crisostomo-atrib-deus-conduz-nao-te-admires", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Comentário ao profeta Daniel, atribuído (Interpretatio in Danielem prophetam)", "passagem": "sobre Dn 14 (PG 56)", "texto": "Por que Bel não come quando estão presentes, mas de noite? Como os sacerdotes não perceberam isso, que iam ser desmascarados por meio daquela ajuda? Quando Deus conduz as coisas, não te admires de nada.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/", "original": "Τίνος ἕνεκεν οὐχὶ παρόντων ἐσθίει, ἀλλ' ἐν νυκτί; Πῶς ἐκεῖνοι τοῦτο οὐ συνεῖδον, ὅτι ἤμελλον διὰ τῆς βοηθείας ἐλέγχεσθαι; Ὅταν Θεὸς οἰκονομῇ, μηδὲν θαυμάσῃς."},
+      {"id": "dionisio-dn-14-19-riso-virtuoso", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário a Daniel (Enarratio in Danielem prophetam)", "passagem": "cap. 14, art. 15 (14,18 na edição) (Doctoris Ecstatici D. Dionysii Cartusiani Opera omnia, t. 10)", "texto": "E Daniel riu, não por vaidade, leviandade ou ostentação, mas por retidão, zombando da tolice da idolatria. Assim, nem todo riso é culpável, mas o que nasce de uma origem desordenada, de uma vã alegria do coração, ou do desprezo soberbo de alguém, ou de causa semelhante.", "link": "https://archive.org/details/operaomniainunum10deni", "original": "Et risit Daniel, non ex vanitate, levitate aut pompa, sed ex aequitate, idololatriae stultitiam deridendo. Itaque non omnis risus exstat culpabilis; sed qui ex inordinata procedit origine, ex vana cordis laetitia, aut superbo contemptu cujusquam, vel simili causa."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "dragao",
+     "titulo": "O dragão morto sem espada: Daniel derruba os falsos deuses",
+     "versiculos": [23, 26, 27],
+     "itens": [
+      {"id": "ambrosiaster-romanos-bel-e-o-dragao", "autor": "Ambrosiaster", "sobre": "escritor eclesiástico (séc. IV), autor do comentário às cartas de Paulo que a tradição atribuiu a Santo Ambrósio", "obra": "Comentário à Carta aos Romanos (Commentaria in Epistolam ad Romanos)", "passagem": "sobre Rm 1,23 (PL 17, 59)", "texto": "Os babilônios foram, de fato, os primeiros a chamar de deus a figura de um tal Bel, homem já morto, de quem se diz que teve o principado entre eles. Adoraram também a serpente, o dragão que Daniel, homem de Deus, matou.", "link": "https://mlat.uzh.ch/browser/cps_2.Ambros.CoInEpA", "original": "primi enim Babylonii Deum vocaverunt figmentum Beli cujusdam quondam hominis mortui, qui principatum in eos dicitur egisse. Coluerunt et serpentem draconem, quem occidit Daniel homo Dei"},
+      {"id": "lapide-dn-14-27-dragao-arrebenta", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Daniel (Commentaria in Danielem prophetam)", "passagem": "sobre Dn 14,27 (14,26 na Vulgata) (Commentaria in Scripturam Sacram, ed. Vivès, t. 13)", "texto": "Não porque o piche ou os pelos sejam venenosos e tenham por natureza a força de arrebentar, mas porque os bolos feitos dessa massa se prenderam firmemente na passagem estreitíssima da garganta e do ventre e, ficando ela totalmente obstruída, sem saída nem para o que fora engolido nem para o ar, o dragão arrebentou.", "link": "https://archive.org/details/lapide_commentariainscr13lapi", "original": "Non quod pix aut pili venenati sint, vimque naturalem dirumpendi habeant; sed quod boli ex ea massa dati haeserint firmiter angustissimae gutturis et ventris viae, eaque penitus obturata, nulloque exitu dato, neque devoratis, neque flatui, diruptus sit draco."},
+      {"id": "origenes-martirio-derrubar-bel-e-dragao", "autor": "Orígenes", "sobre": "mestre de Alexandria (c. 185–c. 254), escritor eclesiástico, não canonizado; texto da tradução latina de Rufino", "obra": "Exortação ao martírio (Exhortatio ad martyrium)", "passagem": "33 (PG 11; GCS 2)", "texto": "Derrubemos Bel com a palavra de Deus e matemos o dragão com Daniel, para que, chegando perto das bocas dos leões, nada possamos sofrer deles.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Origenes_PG%2011-17/Exhortatio%20ad%20martyrium.pdf", "original": "τὸν Βὴλ τῷ λόγῳ τοῦ θεοῦ καταστρέψωμεν καὶ τὸν δράκοντα μετὰ τοῦ Δανιὴλ ἀποκτείνωμεν, ἵνα στόμασι λεόντων πλησιάζοντες μηδὲν ἀπ' αὐτῶν παθεῖν δυνηθῶμεν"}
+     ]
+    }
+   ]
+  },
+  "3": {
+   "temas": [
+    {
+     "id": "furor",
+     "titulo": "«Entrega-nos Daniel»: a multidão furiosa e o rei sem coragem",
+     "versiculos": [28, 29, 30],
+     "itens": [
+      {"id": "dionisio-dn-14-29-furor-da-multidao", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário a Daniel (Enarratio in Danielem prophetam)", "passagem": "cap. 14, art. 15 (14,28-29 na edição) (Doctoris Ecstatici D. Dionysii Cartusiani Opera omnia, t. 10)", "texto": "A paixão violenta e a impaciência os dominaram e venceram de tal modo que nem honraram o rei nem atenderam à razão, mas decidiram usar só a força e a violência. […] Ora, o furor da multidão é muito irracional e de temer.", "link": "https://archive.org/details/operaomniainunum10deni", "original": "Vehemens passio et impatientia ita occupavit et vicit eos, quod nec regem honoraverunt, nec rationem attenderunt, sed sola potentia ac violentia uti decreverant. [...] Furor autem multitudinis, irrationabilis valde est atque timendus."},
+      {"id": "crisostomo-atrib-reis-fracos-entregam-daniel", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Comentário ao profeta Daniel, atribuído (Interpretatio in Danielem prophetam)", "passagem": "sobre Dn 14 (PG 56)", "texto": "Vês como são insensatos e sem coragem os reis dos persas? Ele entrega Daniel. Por quê, depois de uma vitória tão brilhante?", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/", "original": "Ὁρᾷς πῶς ἀνόητοι, πῶς ἄνανδροι οἱ βασιλεῖς τῶν Περσῶν; Ἐκδίδωσι τὸν Δανιήλ. Τίνος ἕνεκεν, μετὰ τὴν νίκην τὴν οὕτω λαμπράν;"},
+      {"id": "promissoes-daniel-verdade-gera-odio", "autor": "Quodvultdeus (atribuído)", "sobre": "bispo de Cartago (m. c. 453), discípulo de Agostinho; a autoria da obra é discutida", "obra": "Livro das promessas e predições de Deus (De promissionibus et praedictionibus Dei)", "passagem": "II, 35 (PL 51, 812)", "texto": "Mas como, segundo alguém disse, a verdade gera o ódio […], em paga de ter mostrado a verdadeira religião lançaram o profeta à cova dos leões da Babilônia, para ser devorado. Não lhe faltou o poder divino, que lhe deu a sua guarda habitual e lhe serviu, fechado ali, o almoço por meio de um companheiro de missão. Pelo mérito dessa graça, mudou os ferozes ataques dos leões em mansidão de ovelhas. Quando Daniel foi tirado dali e o rei se admirava de vê-lo ileso, os seus inimigos foram entregues como comida aos leões, para perecerem.", "link": "https://mlat.uzh.ch/browser/cps_2.AucInc.DePrEtP", "original": "Sed quoniam, ut ait quidam, Veritas odium parit [...] pro munere verae religionis ostensae, in lacum leonum Babylonii devorandum prophetam miserunt. Nec defuit divina potentia, quae et custodiam solitam suo et prandium per ejus socium ministraret incluso. Cujus ob meritum gratiae, ferales leonum impetus in ovium mansuetudinem commutavit. Educto itaque Daniele, cum rex miraretur illaesum, inimici ejus in escam leonum dati sunt ut perirent"}
+     ]
+    },
+    {
+     "id": "leoes",
+     "titulo": "Seis dias entre os leões: a fé que vence sem armas",
+     "versiculos": [31, 32, 39],
+     "itens": [
+      {"id": "ambrosio-officiis2-daniel-comia-entre-leoes", "autor": "Santo Ambrósio", "sobre": "bispo de Milão (c. 340–397), Doutor da Igreja", "obra": "Os deveres dos ministros (De officiis ministrorum)", "passagem": "II, 4, 11 (PL 16, 106)", "texto": "Que dizer do menino Daniel, que era tão sábio que, no meio de leões exasperados de fome, não se deixava abater por medo nenhum da ferocidade dos animais? Estava tão longe do temor que podia comer, sem recear que, com o seu exemplo, incitasse as feras a devorá-lo.", "link": "https://mlat.uzh.ch/browser/cps_2.AmbMed.DeOfMi", "original": "Quid de puero Daniele loquar, qui tam sapiens erat, ut inter leones fame exasperatos, nulla bestialis saevitiae formidine frangeretur: ita alienus a metu, ut posset epulari, nec vereretur, ne ad pastum exemplo sui feras provocaret"},
+      {"id": "crisostomo-atrib-leoes-com-focinheira", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Comentário ao profeta Daniel, atribuído (Interpretatio in Danielem prophetam)", "passagem": "sobre Dn 14 (PG 56)", "texto": "Como o homem não teve medo das feras? Ele comia, e elas jejuavam. Vá lá que se abstivessem do corpo do justo; mas por que também do alimento? Como uma focinheira e um freio, algo as detinha.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/", "original": "Πῶς οὐκ ἐφοβήθη τὰ θηρία ὁ ἄνθρωπος; Οὗτος μὲν ἤσθιεν, ἐκεῖνα δὲ ἐνήστευον. Ἔστω, τοῦ σώματος ἀπείχετο τοῦ δικαίου· τίνος ἕνεκεν καὶ τῆς τροφῆς; Ὥσπερ κημός τις καὶ χαλινὸς κατεῖχεν ἐκεῖνα."},
+      {"id": "zenao-daniel-jejum-e-prandio-entre-leoes", "autor": "São Zenão de Verona", "sobre": "bispo de Verona (†c. 371), Padre da Igreja", "obra": "Tratados (Tractatus)", "passagem": "Tratado sobre o temor (De timore), 3 (PL 11)", "texto": "Foi, enfim, com o apoio deste temor de Deus que Daniel matou, desarmado, o dragão terrível para os povos e, lançado aos leões, almoçou em meio ao perigo, ele que costumava jejuar fora do perigo.", "link": "https://mlat.uzh.ch/browser/cps_2.ZenVer.Tracta2", "original": "Denique hujus suffragio Daniel populis terribilem inermis draconem necat, leonibus objectus in periculo prandet, qui solet extra periculum jejunare."},
+      {"id": "agostinho-simbolo-daniel-vence-sete-leoes", "autor": "Sermão antigo atribuído a Santo Agostinho", "sobre": "sermão do Apêndice dos sermões de Agostinho (séc. V–VI), de autor desconhecido", "obra": "Sermão sobre o Símbolo (De symbolo ad catechumenos)", "passagem": "sermão II, sobre o Símbolo, aos catecúmenos (PL 40, 638-639)", "texto": "Que vos agrade, antes, ver o nosso único Daniel vencer pela oração sete leões. Tu, que amas as coisas do espírito, compara os combates: vê dois culpados por vontade própria, vê um inocente, cheio de fé. Vê aqueles que, por um prêmio terreno, expuseram a vida às feras; vê este que clama em oração: «Não entregues às feras as vidas que te louvam.» Naquele espetáculo, o organizador se entristece se o caçador sai ileso, depois de lhe matar mais feras; neste nosso, combate-se sem ferro: nem Daniel é ferido, nem a fera é morta; e vence-se de tal modo que o rei se admira e se converte, os povos se enchem de temor e os inimigos perecem.", "link": "https://mlat.uzh.ch/browser/cps_2.AugHip.SeIiDeS", "original": "sed delectet videre unum nostrum Danielem orando superantem septem leones. Discerne spiritualis amator certamina: vide duos noxios voluntate, vide unum innocentem ac plenum fide. Vide illos pro praemio terreno suas animas bestiis obtulisse: vide istum in oratione clamantem, Ne tradideris bestiis animas confitentes tibi. In illo spectaculo contristatur editor, si venator evadat illaesus, qui ei plures bestias interemit: in isto nostro sine ferro pugnatur, nec Daniel laeditur, nec fera occiditur; et sic vincitur, ut rex miretur atque mutetur, et populi pertimescant, et inimici dispereant"}
+     ]
+    },
+    {
+     "id": "almoco",
+     "titulo": "O almoço de Habacuc: Deus alimenta por mãos humanas",
+     "versiculos": [33, 34, 37],
+     "itens": [
+      {"id": "basilio-fome-leoes-jejuavam-habacuc", "autor": "São Basílio Magno", "sobre": "bispo de Cesareia da Capadócia (c. 330–379), Doutor da Igreja", "obra": "Homilia em tempo de fome e de seca (Homilia dicta tempore famis et siccitatis)", "passagem": "homilia 8 (PG 31, 320)", "texto": "Os leões jejuavam contra a natureza; e Habacuc, que ia alimentar Daniel, era levado pelos ares, pois o anjo transportava o homem junto com a comida. E, para que o justo não sofresse fome, o profeta foi carregado, num breve instante, por sobre toda a terra e o mar que se estendem da Judeia até Babilônia.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Basilius%20Caesariensis_PG%2029-32/Homilia%20dicta%20tempore%20famis%20et%20siccitatis.pdf", "original": "Οἱ μὲν λέοντες παρὰ φύσιν ἐνήστευον· ὁ δὲ τούτου τροφεὺς Ἀμβακοὺμ ἐφέρετο δι' ἀέρος, κομίζοντος τοῦ ἀγγέλου μετὰ τῶν ὄψων τὸν ἄνθρωπον· καὶ ἵνα μὴ λιμῷ πιεσθῇ δίκαιος, τοσαύτης ὑπερηνέχθη γῆς καὶ θαλάσσης ὁ προφήτης ἐν μικρῷ μορίῳ καιροῦ, ὅσην ἐκ τῆς Ἰουδαίας μέχρι Βαβυλῶνος ἡπλῶσθαι."},
+      {"id": "dionisio-dn-14-37-por-que-habacuc", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário a Daniel (Enarratio in Danielem prophetam)", "passagem": "cap. 14, art. 15 (14,36 na edição) (Doctoris Ecstatici D. Dionysii Cartusiani Opera omnia, t. 10)", "texto": "Por que o anjo não trouxe ele mesmo estes ou outros alimentos? Só pode ser para manifestar o poder de Deus e para consolar não tanto a Daniel quanto a Habacuc; e também para que se recomendem as obras de misericórdia feitas por homens aos famintos e aos presos, e se aprove a vida em comunidade.", "link": "https://archive.org/details/operaomniainunum10deni", "original": "Cur angelus per se ipsum ista aut alia alimenta non attulit? nisi ad declarandam Dei potentiam, et ad consolationem non tam Danielis quam Habacuc; itemque, ut opera misericordiae humana in esurientes et captos exhibita commendentur, socialisque vita approbetur."},
+      {"id": "ambrosio-salmo36-habacuc-leva-o-almoco", "autor": "Santo Ambrósio", "sobre": "bispo de Milão (c. 340–397), Doutor da Igreja", "obra": "Explicação de doze salmos de Davi (Enarrationes in XII psalmos Davidicos)", "passagem": "sobre o Salmo 36 (PL 14, 971)", "texto": "Não sejas tampouco imitador da iniquidade e da fraude; sê, antes, imitador da doutrina apostólica, da graça profética e da virtude dos santos, para que dês fruto e guardes uma colheita de bondade: como José, que com a abundância de trigo afastou a fome de uma longa esterilidade; como Habacuc, que, levando o almoço aos ceifeiros, foi erguido por um anjo, atravessou o caminho dos ares e, devolvido à terra, serviu um doce banquete ao santo profeta entre os rugidos ferozes dos leões.", "link": "https://mlat.uzh.ch/browser/cps_2.AmbMed.EnInXiP", "original": "Noli etiam esse imitator iniquitatis et fraudis; sed esto apostolicae doctrinae, propheticae gratiae, sanctorumque virtutis imitator; ut fructum feras, et messem bonitatis recondas, sicut Joseph, qui multitudine frumenti famem diuturnae sterilitatis exclusit: ut Habacuc, qui prandium messoribus deferendo, elevatus ab angelo aerii tramitis iter carpsit, et redditus terris, inter saevos leonum strepitus pio prophetae dulce convivium ministravit."},
+      {"id": "alberto-dn-14-33-habacuc-pao-da-palavra", "autor": "Santo Alberto Magno", "sobre": "dominicano, bispo de Ratisbona (c. 1200–1280), Doutor da Igreja, mestre de São Tomás", "obra": "Comentário a Daniel (Commentarii in Danielem)", "passagem": "sobre Dn 14,33 (14,32 na edição) (Opera omnia, ed. Borgnet, t. 18)", "texto": "«E ia ao campo para levá-lo aos ceifeiros», para que não fossem impedidos no trabalho, se tivessem de procurar o almoço em casa. […] Isto significa que os profetas servem o pão da palavra de Deus, adoçado com a doçura da graça e com o alimento da virtude.", "link": "https://archive.org/details/balbertimagnirat0018albe", "original": "« Et ibat in campum ut ferret messoribus, » ne scilicet ab opere impedirentur, si domi prandium cogerentur quaerere. [...] Significat autem istud, quod Prophetae verbi Dei panem ministrant dulcoratum dulcedine gratiae, et pulmento virtutis."}
+     ]
+    },
+    {
+     "id": "cabelos",
+     "titulo": "Levado pelos cabelos: o poder de Deus e a alma na provação",
+     "versiculos": [36],
+     "itens": [
+      {"id": "jeronimo-ezequiel-habacuc-no-proprio-corpo", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Ezequiel (Commentarii in Ezechielem)", "passagem": "I, sobre Ez 3 (PL 25, 38)", "texto": "O profeta é transportado (não, como alguns julgam, em espírito, mas no próprio corpo), como lemos também de Habacuc, segundo Teodocião.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Transferturque propheta (non ut quidam aestimant) in spiritu, sed in ipso corpore, quod et de Abacuc juxta Theodotionem legimus"},
+      {"id": "cirilo-jerusalem-cat14-habacuc-e-ascensao", "autor": "São Cirilo de Jerusalém", "sobre": "bispo de Jerusalém (c. 313–386), Doutor da Igreja", "obra": "Catequeses (Catecheses ad illuminandos)", "passagem": "Catequese 14, 25 (PG 33)", "texto": "Pois, se Habacuc foi transportado por um anjo, carregado pelos cabelos da cabeça, muito mais o Senhor dos profetas e dos anjos, subindo numa nuvem do monte das Oliveiras, era capaz de fazer pelo próprio poder a sua ascensão aos céus.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/", "original": "εἰ γὰρ ὁ Ἀββακοὺμ ὑπὸ ἀγγέλου μετετέθη, βασταχθεὶς ἀπὸ τῆς κόμης τῆς κεφαλῆς αὐτοῦ, πολὺ μᾶλλον ὁ καὶ προφητῶν καὶ ἀγγέλων δεσπότης ἐξ ὄρους ἐλαιῶν νεφέλῃ ἐπιβὰς οἰκείᾳ δυνάμει ποιεῖσθαι τὴν εἰς οὐρανοὺς ἄνοδον δυνατώτερος ἦν."},
+      {"id": "sales-cartas-t14-habacuc-pelos-cabelos-provacao", "autor": "São Francisco de Sales", "sobre": "bispo de Genebra (1567–1622), Doutor da Igreja", "obra": "Cartas (Œuvres, ed. de Annecy, t. 14)", "passagem": "carta 506, à Madame de Rochette (Œuvres, ed. de Annecy, t. 14)", "texto": "Este desamparo se parece com o que Nosso Senhor sentiu na sua Paixão; e nele a nossa alma parece estar como o Profeta que o anjo segurava e levava no ar por um dos seus cabelos. Não há outro remédio, minha filha, senão humilhar-se e esperar com paciência a santa graça de Deus, encomendando suavemente o nosso espírito às suas mãos paternas.", "link": "https://archive.org/details/oeuvresdesaintfr14fran", "original": "Cette dereliction ressemble a celle que Nostre Seigneur ressentit a sa Passion ; et en icelle, il semble que nostre ame soit comme le Prophète que l'Ange tenoit et portoit en l'air par un de ses cheveux. Nul remède a cela, ma Fille, que de s'humilier et attendre en patience la sainte grâce de Dieu, recommandant doucement nostre esprit entre ses mains paternelles."}
+     ]
+    },
+    {
+     "id": "lembraste",
+     "titulo": "«Lembraste-te de mim, ó Deus»: ele não abandona os que o amam",
+     "versiculos": [37, 38],
+     "itens": [
+      {"id": "alberto-dn-14-38-lembraste-te-de-mim", "autor": "Santo Alberto Magno", "sobre": "dominicano, bispo de Ratisbona (c. 1200–1280), Doutor da Igreja, mestre de São Tomás", "obra": "Comentário a Daniel (Commentarii in Danielem)", "passagem": "sobre Dn 14,38 (14,37 na edição) (Opera omnia, ed. Borgnet, t. 18)", "texto": "«E Daniel disse», isto é, dando graças: «Lembraste-te de mim, ó Deus». Is 49,15: «Pode uma mulher esquecer o seu filhinho, de modo que não se compadeça do filho do seu ventre? Ainda que ela se esquecesse, eu não me esquecerei de ti». «E não abandonaste os que te amam», isto é, nunca. Sl 36,25: «Fui jovem e já envelheci, e não vi o justo abandonado».", "link": "https://archive.org/details/balbertimagnirat0018albe", "original": "« Et ait Daniel, » supple, gratias agens: « Recordatus es mei, Deus. » Isa. XLIX, 15: Numquid potest mulier oblivisci infantem suum, ut non misereatur filio uteri sui? et si illa oblita fuerit, ego tamen non obliviscar tui. « Et non dereliquisti diligentes te, » supple, numquam. Psal. XXXVI, 25: Junior fui, etenim senui: et non vidi justum derelictum."},
+      {"id": "asterio-homilia-mao-de-deus-levou-habacuc", "autor": "Santo Astério de Amaseia", "sobre": "bispo de Amaseia, no Ponto (c. 350–c. 410), pregador", "obra": "Homilias (Homiliae)", "passagem": "homilia 3, 15 (texto grego da Patrologia digital)", "texto": "Seja, pois, esperança e celeiro dos homens a mão direita de Deus, que tirou o povo do Egito e, numa terra deserta, lhe forneceu abundância de bens; que levou Habacuc até Daniel.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Asterius%20Amasenus_PG%2040/Homiliae.pdf", "original": "Ἔστω τοίνυν ἐλπὶς καὶ ταμιεῖον ἀνθρώποις ἡ τοῦ Θεοῦ δεξιά, ἡ τὸν λαὸν Αἰγύπτου ἐξαγαγοῦσα καὶ ἐν ἐρήμῳ χώρᾳ τὴν εὐθηνίαν τῶν ἀγαθῶν χορηγήσασα· ἡ τῷ Δανιὴλ ἀγαγοῦσα τὸν Ἀμβακούμ"}
+     ]
+    }
+   ]
+  }
+ }
+}

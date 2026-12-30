@@ -1,0 +1,112 @@
+{
+ "livro": "jeremias",
+ "cap": 46,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Contra o Egito: a derrota de Carquemis", "de": 1},
+  {"id": "2", "titulo": "Nabucodonosor invade o Egito", "de": 13},
+  {"id": "3", "titulo": "Consolação para Jacó", "de": 27}
+ ],
+ "texto": [
+  {"s": "Contra o Egito: a derrota de Carquemis"},
+  {"v": 1, "t": "Palavra do Senhor dirigida ao profeta Jeremias a respeito das nações."},
+  {"v": 2, "l": ["Sobre o Egito.", "Contra o exército do faraó Necao, rei do Egito, que estava junto do rio Eufrates, em Carquemis, e que Nabucodonosor, rei da Babilônia, derrotou no quarto ano de Joaquim, filho de Josias, rei de Judá."], "np": 1},
+  {"v": 3, "l": ["Preparai o escudo e o broquel", "e avançai para o combate!"], "np": 1},
+  {"v": 4, "l": ["Atrelai os cavalos, montai, cavaleiros!", "Tomai posição com os capacetes,", "afiai as lanças,", "vesti as couraças!"], "np": 1},
+  {"v": 5, "l": ["Por que vejo isto? Estão apavorados e dão as costas,", "os seus valentes foram abatidos;", "fogem em debandada, sem olhar para trás:", "terror por todos os lados,", "oráculo do Senhor."], "np": 1},
+  {"v": 6, "l": ["Que o veloz não fuja,", "nem o valente pense escapar!", "No norte, junto do rio Eufrates,", "tropeçaram e caíram."], "np": 1},
+  {"v": 7, "l": ["Quem é este que sobe como o Nilo,", "cujas águas se agitam como as dos rios?"], "np": 1},
+  {"v": 8, "l": ["É o Egito que sobe como o Nilo,", "cujas águas se agitam como as dos rios.", "Ele dizia: Subirei e cobrirei a terra,", "destruirei a cidade e os seus habitantes."], "np": 1},
+  {"v": 9, "l": ["Subi, cavalos! Arremessai-vos, carros!", "Que avancem os valentes,", "a Etiópia e Fut, que empunham o escudo,", "e os ludim, que manejam e disparam o arco."], "np": 1},
+  {"v": 10, "l": ["Aquele dia é do Senhor Deus dos exércitos,", "dia de vingança, para se vingar dos seus inimigos:", "a espada devora e se sacia,", "embriaga-se com o sangue deles;", "pois o Senhor Deus dos exércitos oferece um sacrifício", "na terra do norte, junto do rio Eufrates."], "np": 1},
+  {"v": 11, "l": ["Sobe a Galaad e toma bálsamo,", "virgem, filha do Egito!", "Em vão multiplicas os remédios:", "para ti não há cura."], "np": 1},
+  {"v": 12, "l": ["As nações ouviram a tua desonra,", "e o teu grito encheu a terra,", "pois o valente tropeçou no valente,", "e ambos caíram juntos."], "np": 1},
+  {"s": "Nabucodonosor invade o Egito"},
+  {"v": 13, "t": "Palavra que o Senhor dirigiu ao profeta Jeremias quando Nabucodonosor, rei da Babilônia, veio ferir a terra do Egito."},
+  {"v": 14, "l": ["Anunciai no Egito,", "fazei ouvir em Magdol,", "que ressoe em Mênfis e em Táfnis;", "dizei: Toma posição e prepara-te,", "pois a espada devorou", "tudo o que está ao teu redor."], "np": 1},
+  {"v": 15, "l": ["Por que o teu valente foi derrubado?", "Não resistiu, porque o Senhor o derrubou."], "np": 1},
+  {"v": 16, "l": ["Multiplicou os que tropeçam;", "caem uns sobre os outros e dizem: De pé!", "Voltemos ao nosso povo", "e à nossa terra natal,", "longe da espada devastadora."], "np": 1},
+  {"v": 17, "l": ["Ali gritaram: O faraó, rei do Egito, é só barulho:", "deixou passar a hora!"], "np": 1},
+  {"v": 18, "l": ["Pela minha vida, diz o Rei,", "cujo nome é Senhor dos exércitos:", "como o Tabor entre os montes", "e como o Carmelo junto ao mar, ele virá."], "np": 1},
+  {"v": 19, "l": ["Prepara a bagagem do exílio,", "habitante, filha do Egito,", "pois Mênfis se tornará um deserto,", "será arrasada e ficará sem habitantes."], "np": 1},
+  {"v": 20, "l": ["O Egito é uma novilha belíssima,", "mas do norte vem, vem um moscardo."], "np": 1},
+  {"v": 21, "l": ["Até os seus mercenários,", "que estavam no meio dela como bezerros cevados,", "também eles deram as costas e fugiram juntos,", "não resistiram;", "pois chegou sobre eles o dia da sua ruína,", "o tempo do seu castigo."], "np": 1},
+  {"v": 22, "l": ["A sua voz é como a da serpente que desliza,", "pois eles avançam com um exército e vêm contra ela com machados,", "como lenhadores."], "np": 1},
+  {"v": 23, "l": ["Cortaram a sua floresta,", "oráculo do Senhor,", "por mais impenetrável que seja;", "pois são mais numerosos que os gafanhotos,", "e não se podem contar."], "np": 1},
+  {"v": 24, "l": ["A filha do Egito está envergonhada,", "entregue nas mãos do povo do norte."], "np": 1},
+  {"v": 25, "t": "Diz o Senhor dos exércitos, o Deus de Israel: Eis que vou castigar Amon de Nô, o faraó, o Egito, os seus deuses e os seus reis, o faraó e os que confiam nele;", "np": 1},
+  {"v": 26, "t": "eu os entregarei nas mãos dos que procuram tirar-lhes a vida, nas mãos de Nabucodonosor, rei da Babilônia, e nas mãos dos seus servos. Depois disso, o Egito será habitado como nos tempos antigos, oráculo do Senhor."},
+  {"s": "Consolação para Jacó"},
+  {"v": 27, "l": ["Mas tu não tenhas medo, Jacó, meu servo,", "não te assustes, Israel,", "pois eis que te salvarei de uma terra distante,", "e a tua descendência, da terra do seu cativeiro;", "Jacó voltará e terá descanso,", "viverá tranquilo, e ninguém o assustará."]},
+  {"v": 28, "l": ["Tu, Jacó, meu servo, não tenhas medo,", "oráculo do Senhor,", "pois eu estou contigo;", "farei o extermínio de todas as nações entre as quais te dispersei,", "mas a ti não exterminarei:", "eu te castigarei com justiça,", "mas não te deixarei impune."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 9, "apos": "arco", "texto": "Etíopes, líbios de Fut e ludim: povos africanos que serviam como mercenários no exército do Egito.", "origem": "projeto antigo, revista"},
+  {"id": "n02", "v": 25, "apos": "Nô", "texto": "Nô é Tebas, a grande cidade do sul do Egito, cujo deus principal era Amon.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "forca",
+     "titulo": "«Que o veloz não fuja»: a força do Egito não salva sem Deus",
+     "versiculos": [2, 6, 9, 10],
+     "itens": [
+      {"id": "crisostomo-jr46-confianca-no-egito", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Fragmentos sobre Jeremias, das cadeias (Fragmenta in Jeremiam)", "passagem": "sobre Jr 46,2 (PG 64)", "texto": "Como os judeus faziam grande ideia do poderio dos egípcios e ficavam de boca aberta à espera da sua aliança, ele ameaça Necao com a derrota e a ruína.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/Fragmenta%20in%20Jeremiam.pdf", "original": "Ἰουδαίων τοίνυν μεγάλα περὶ τῆς δυνάμεως Αἰγυπτίων φρονούντων, καὶ πρὸς τὴν ἐκείνων συμμαχίαν κεχηνότων, ἀπειλεῖ καὶ τὴν ἧτταν, καὶ τὴν ἀπώλειαν τοῦ Νεχαὼ."},
+      {"id": "crisostomo-jr46-nem-velocidade-nem-forca", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Fragmentos sobre Jeremias, das cadeias (Fragmenta in Jeremiam)", "passagem": "sobre Jr 46,6 (PG 64)", "texto": "Nem a rapidez dos pés, nem a força do corpo, nem coisa alguma serve, ainda que se esteja revestido de tudo, se não está presente o auxílio de Deus.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/Fragmenta%20in%20Jeremiam.pdf", "original": "Οὔτε ποδῶν ταχύτης, οὔτε σώματος ἰσχὺς, οὔτε ἄλλο οὐδὲν ὠφελεῖ, πάντων περιβεβλημένων ἴσ. ἀποβεβλημένων, εἰ μὴ πάρεστιν ἡ τοῦ Θεοῦ βοήθεια."},
+      {"id": "rabano-jr46-sem-auxilio-divino", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Exposição sobre Jeremias (Expositio super Jeremiam)", "passagem": "sobre Jr 46,9 (PL 111)", "texto": "Manda que montem nos cavalos, que exultem nos carros e que os fortes avancem, isto é, aqueles que, pelo orgulho do espírito, confiam no próprio poder, […] porque em vão se esforçam aqueles a quem é retirado o auxílio divino.", "link": "https://mlat.uzh.ch/browser/cps_2.RabMau.CoInJe2", "original": "Mandat ut ascendant equos, et exsultent in curribus et procedant fortes, hoc est, illi qui per elationem mentis confidunt in propria potentia [...] quia frustra nituntur, quibus divinum subtrahitur auxilium."},
+      {"id": "teodoreto-jr46-sacrificio-do-senhor", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Interpretação de Jeremias (Interpretatio in Jeremiam)", "passagem": "sobre Jr 46,10 (PG 81)", "texto": "«Porque há um sacrifício para o Senhor dos exércitos na terra do norte, junto ao rio Eufrates.» Como os egípcios pagaram a pena da impiedade e foram mortos porque Deus assim quis, por isso ele chamou de sacrifício a matança deles.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Jeremiam.pdf", "original": "\"Ὅτι θυσία τῷ Κυρίῳ Σαβαὼθ ἀπὸ γῆς βοῤῥᾶ ἐπὶ ποταμῷ Εὐφράτῃ.\" Ἐπειδὴ δίκας τῆς ἀσεβείας ἔδωκαν οἱ Αἰγύπτιοι καὶ τοῦ Θεοῦ βουληθέντος ἀνῃρέθησαν, διὰ τοῦτο θυσίαν κέκληκε τὴν ἐκείνων σφαγήν."}
+     ]
+    },
+    {
+     "id": "balsamo",
+     "titulo": "«Sobe a Galaad e toma bálsamo»: a doença sem cura e o remédio da cruz",
+     "versiculos": [11],
+     "itens": [
+      {"id": "teodoreto-jr46-resina-de-galaad", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Interpretação de Jeremias (Interpretatio in Jeremiam)", "passagem": "sobre Jr 46,11 (PG 81)", "texto": "«Sobe a Galaad e toma resina para a virgem filha do Egito». […] A resina é a lágrima de certas árvores, boa para fazer remédios, e é sobretudo Galaad que a produz. Ele disse isso com ironia, mostrando que o mal não tinha cura. É o que também mostra o que vem a seguir.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Jeremiam.pdf", "original": "Ἀνάβηθι Γαλαὰδ, καὶ λάβε ῥητίνην παρθένῳ θυγατρὶ Αἰγύπτου. [...] Ἡ δὲ ῥητίνη δένδρων ἐστὶ δάκρυον εἰς φάρμακα ἐπιτήδειον· γεωργεῖ δὲ μάλιστα ταύτην ἡ Γαλαάδ· εἴρηκε δὲ ταῦτα κατ' εἰρωνείαν, δεικνὺς τὸ τοῦ πάθους ἀνήκεστον. Τοῦτο γὰρ δηλοῖ καὶ τὰ ἑξῆς."},
+      {"id": "antonio-ramos-jr46-11-balsamo-da-cruz", "autor": "Santo Antônio de Pádua", "sobre": "frade franciscano (1195–1231), pregador, Doutor da Igreja", "obra": "Sermões (Sermones dominicales et festivi)", "passagem": "Domingo de Ramos, sobre Jr 46,11 (Documenta Catholica Omnia)", "texto": "Jeremias fala à alma pecadora: «Sobe a Galaad e toma bálsamo, virgem, filha do Egito». A filha do Egito é a alma obscurecida pelos prazeres deste mundo. […] Sobe com os pés do amor, com os passos da devoção, a Galaad, que significa monte do testemunho, isto é, à cruz de Jesus Cristo, na qual se amontoam muitos testemunhos da nossa redenção: os cravos e a lança, o fel e o vinagre e a coroa de espinhos; e dali toma o bálsamo. […] Toma, pois, para ti o bálsamo, ó alma, e unge as tuas feridas, porque este é o mais excelente e o mais eficaz de todos os remédios para curar as feridas.", "link": "https://www.documentacatholicaomnia.eu/03d/1195-1231,_Antonius_Patavinus,_Sermo_012_Dominica_in_Ramis_Palmarum,_LT.pdf", "original": "Loquitur Ieremias animae peccatrici: Ascende in Galaad et tolle resinam, virgo filia Aegypti (Ier 46, 11). Filia Aegypti est anima voluptatibus huius mundi obtenebrata. [...] Ascende pedibus amoris, passibus devotionis, in Galaad, quod interpretatur acervus testimonii, idest in crucem Iesu Christi, in qua sunt coacervata plurima nostrae Redemptionis testimonia, clavi scilicet et lancea, fel et acetum et corona spinea; et exinde tolle resinam. [...] Tolle tibi ergo, o anima, resinam et inunge tua vulnera, quia haec est omnium medicaminum praestantissima et efficacissima ad vulnera sananda"}
+     ]
+    },
+    {
+     "id": "valente",
+     "titulo": "«O valente tropeçou no valente, e ambos caíram juntos»",
+     "versiculos": [12],
+     "itens": [
+      {"id": "efrem-jr46-fuga-em-tropel", "autor": "Santo Efrém, o Sírio (atribuído)", "sobre": "diácono de Edessa (c. 306–373), Doutor da Igreja; glosas da cadeia siríaca, de atribuição incerta", "obra": "Explicação sobre Jeremias (In Jeremiam prophetam explanatio; atribuída), em tradução latina", "passagem": "sobre Jr 46,12 (J. S. Assemani, Opera omnia, syr. et lat., t. II, Roma, 1740)", "texto": "Isso indica um grande massacre de homens: «o forte esbarrou no forte, e ambos caíram», pois todos, dispersos pelo medo, precipitavam-se à porfia por onde a cada um se abria o caminho da fuga, e numa correria cerrada e confusa chocavam-se e derrubavam-se uns aos outros.", "link": "https://archive.org/details/assemani-et-alii-1732-1746-ephraem-syri-opera-omnia-syr-2", "original": "Magnam profecto hominum stragem indicant illa; Fortis impegit in fortem, et ambo conciderunt, dum omnes metu dissipati, qua cuique ad fugam patebat via certatim erumpunt, et conferto confusoque agmine se mutuo collidunt et prosternunt."},
+      {"id": "afonso-selva-jr46-12-ocasiao-ambos-caem", "autor": "Santo Afonso Maria de Ligório", "sobre": "bispo de Sant'Agata dei Goti (1696–1787), fundador dos Redentoristas, Doutor da Igreja", "obra": "Selva de matérias pregáveis (Selva di materie predicabili)", "passagem": "sobre a ocasião de pecado, com Jr 46,12 (Opera omnia italiana, IntraText)", "texto": "Tremamos: somos de carne. O bem-aventurado Jordão repreendeu certa vez com força um religioso seu por ter dado a mão a uma mulher, ainda que sem malícia. O religioso respondeu que ela era santa. Mas o bem-aventurado lhe disse: «Escuta: a chuva é boa, e a terra também é boa; mas, misturadas, a chuva e a terra fazem lama». Ele é santo, e ela também é santa; mas, porque se põem na ocasião, perdem-se os dois: «O valente tropeçou no valente, e ambos caíram juntos».", "link": "https://www.intratext.com/IXT/ITASA0000/_P2ZJ.HTM", "original": "Tremiamo: siamo di carne. Il b. Giordano riprese fortemente una volta un suo religioso per aver data la mano ad una donna, benché senza malizia. Rispose il religioso che quella era santa. Ma il beato, «Senti, gli disse: la pioggia è buona e la terra anche è buona; ma mischiate insieme pioggia e terra fanno loto». Quegli è santo e quella ancora è santa, ma perché si mettono nell'occasione, si perdono tutti e due: Fortis impegit in fortem, et ambo pariter conciderunt."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "novilha",
+     "titulo": "A novilha e o moscardo: a fartura do Egito vencida por quem parecia fraco",
+     "versiculos": [20, 21],
+     "itens": [
+      {"id": "efrem-jr46-novilha-na-fartura", "autor": "Santo Efrém, o Sírio (atribuído)", "sobre": "diácono de Edessa (c. 306–373), Doutor da Igreja; glosas da cadeia siríaca, de atribuição incerta", "obra": "Explicação sobre Jeremias (In Jeremiam prophetam explanatio; atribuída), em tradução latina", "passagem": "sobre Jr 46,20 (J. S. Assemani, Opera omnia, syr. et lat., t. II, Roma, 1740)", "texto": "«O Egito é uma novilha formosa e adornada» […] porque, transbordando de fartura de todas as coisas e de saciedade, saltava como as novilhas na maior segurança, sem saber dos males que a guerra dos caldeus já trazia sobre ele.", "link": "https://archive.org/details/assemani-et-alii-1732-1746-ephraem-syri-opera-omnia-syr-2", "original": "Aegyptus vitula formosa et picta [...] quod rerum omnium copia, et saturitate affluens in summa securitate vitularum more lasciviret, ignara malorum a Chaldaico bello prope impendentium."},
+      {"id": "crisostomo-jr46-o-moscardo", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Fragmentos sobre Jeremias, das cadeias (Fragmenta in Jeremiam)", "passagem": "sobre Jr 46,20 (PG 64)", "texto": "Em vez de «um ataque virá do norte sobre ela», o hebraico diz: «Um moscardo virá sobre ti». É um tipo de inseto que ferroa os bois e os põe furiosos. Assim, como comparou o Egito a uma novilha muito vigorosa e graciosa, comparou o babilônio a um moscardo, para mostrar a fraqueza do Egito, como se dissesse: tu, que pareces revestido de grande força, serás privado dela por aqueles que são tidos por fracos.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/Fragmenta%20in%20Jeremiam.pdf", "original": "Ἀντὶ γὰρ τοῦ, Ἀπόσπασμα ἀπὸ βοῤῥᾶ ἥξει ἐπ' αὐτὴν, οὕτως ἔχει· Οἶστρος ἥξει ἐπὶ σέ. Εἶδος δὲ τοῦτό ἐστι ζώου πλήττοντος βοῦς, καὶ εἰς μανίαν ἄγοντος. Ἐπειδὴ τοίνυν δαμάλει παρείκασε τὴν Αἴγυπτον σφόδρα γενναίᾳ καὶ ἐπιτερπεῖ, οἴστρῳ παρείκασε τὸν Βαβυλώνιον, ἵνα δείξῃ τὸ ἀσθενὲς τῆς Αἰγύπτου, ἵνα εἴπῃ· Σὺ ἡ δοκοῦσα πολλὴν τὴν ἰσχὺν περιβεβλῆσθαι, ὑπὸ τῶν νομιζομένων ἀσθενῶν καθαιρεθήσῃ τὴν ἰσχύν."},
+      {"id": "rabano-jr46-pastores-mercenarios", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Exposição sobre Jeremias (Expositio super Jeremiam)", "passagem": "sobre Jr 46,21 (PL 111)", "texto": "Em sentido alegórico, podemos entender pelos mercenários do Egito os falsos pastores da Igreja presente, peregrina neste mundo, que, buscando o lucro terreno, não se atrevem a defender contra os devastadores as ovelhas que lhes foram confiadas.", "link": "https://mlat.uzh.ch/browser/cps_2.RabMau.CoInJe2", "original": "Juxta allegoriam vero mercenarios Aegypti, fictos pastores praesentis Ecclesiae peregrinantis in hoc mundo possumus intelligere, qui lucrum terrenum quaerentes, oves sibi commendatas contra vastatores defendere non praesumunt."}
+     ]
+    }
+   ]
+  },
+  "3": {
+   "temas": [
+    {
+     "id": "correcao",
+     "titulo": "«Eu te castigarei com justiça»: a correção que cura e não extermina",
+     "versiculos": [27, 28],
+     "itens": [
+      {"id": "teodoreto-jr46-correcao-que-cura", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Interpretação de Jeremias (Interpretatio in Jeremiam)", "passagem": "sobre Jr 46,27-28 (PG 81)", "texto": "Vou aplicar-te uma correção que é remédio; é isto que quer dizer «eu te corrigirei com justiça e não te deixarei sem julgamento». Pois é isso que significa «e não te terei por inocente».", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Jeremiam.pdf", "original": "Ἰατρικήν σοι παιδείαν ἀνάξω· τοῦτο γὰρ λέγει, \"παιδεύσω σε εἰς κρῖμα, καὶ ἀδέκαστον οὐκ ἐάσω.\" Τοῦτο γὰρ δηλοῖ, \"Καὶ ἀθῶον οὐκ ἀθωώσω σε.\""},
+      {"id": "lapide-jr46-28-castigo-com-moderacao", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Jeremias (Commentaria in Ieremiam prophetam)", "passagem": "sobre Jr 46,28 (Paris, Vivès, t. XII, 1866)", "texto": "«Eu te castigarei com justiça», isto é, com moderação, com humanidade, com clemência, pois a justiça se opõe aqui ao furor e à ira. […] Não te deixarei de todo impune, como se fosses inocente; mas te castigarei, como se vê, não como um inimigo.", "link": "https://archive.org/details/commentariainscr12lapi", "original": "Castigabo te in iudicio, id est moderate, humaniter, clementer: opponitur enim iudicium furori et irae. [...] Non prorsus impunem relinquam te, tanquam innocentem; sed castigabo, ut patet, non ut hostis."},
+      {"id": "rabano-jr46-ouro-no-fogo", "autor": "Rábano Mauro", "sobre": "abade de Fulda e arcebispo de Mogúncia (c. 780–856), beato", "obra": "Exposição sobre Jeremias (Expositio super Jeremiam)", "passagem": "sobre Jr 46,28 (PL 111)", "texto": "O povo cristão, reunido de todas as nações, voltará do cativeiro do erro e da antiga maneira de viver para a terra da Igreja, onde repousará na esperança e prosperará no progresso das virtudes; o adversário não o assusta, porque confia no seu Deus; não é consumido pela perseguição dos inimigos, mas será conservado e, como o ouro que passa pelo fogo, perfeitamente purificado e provado.", "link": "https://mlat.uzh.ch/browser/cps_2.RabMau.CoInJe2", "original": "Christiana gens, quae de universis gentibus colligitur, et revertetur de captivitate erroris, et pristinae conversationis ad terram Ecclesiae, ubi quiescet in spe et prosperabitur in successu virtutum, nec exterret eam adversarius, quia fiduciam habet in Deo suo, ipsa non consumitur hostium persecutione, sed servabitur atque in modum auri quod per ignem transit perfecte purgabitur atque probabitur."},
+      {"id": "newman-remnant-jr46-28-consolo-do-resto", "autor": "São John Henry Newman", "sobre": "cardeal (1801–1890), Doutor da Igreja", "obra": "Sermões paroquiais (Parochial and Plain Sermons)", "passagem": "vol. 5, sermão 18 (newmanreader.org)", "texto": "A palavra «resto» é frequente nos profetas, de quem São Paulo a toma. […] Assim, a consolação dada à Igreja no livro de Jeremias é que Deus «não fará um extermínio completo».", "link": "https://www.newmanreader.org/works/parochial/volume5/sermon18.html", "original": "The word \"remnant\" is frequent with the prophets, from whom St. Paul takes it. [...] Thus the consolation given to the Church in the Book of Jeremiah is, that God \"will not make a full end;\""}
+     ]
+    }
+   ]
+  }
+ }
+}

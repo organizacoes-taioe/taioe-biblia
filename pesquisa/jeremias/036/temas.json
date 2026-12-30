@@ -1,0 +1,155 @@
+{
+ "1": [
+  {
+   "id": "ditado",
+   "titulo": "«Escreve nele todas as palavras»: Deus fala, o profeta dita, Baruc escreve",
+   "versiculos": [
+    2,
+    4
+   ],
+   "itens": [
+    "crisostomo-ob-jr36-2-reune-tudo",
+    "teodoreto-td-jr36-4-inspirado-baruc-escreve"
+   ]
+  },
+  {
+   "id": "talvez",
+   "titulo": "«Talvez se converta»: Deus conhece o futuro, e o homem continua livre",
+   "versiculos": [
+    3
+   ],
+   "itens": [
+    "crisostomo-ob-jr36-3-talvez-presciencia",
+    "crisostomo-ob-jr36-3-presciencia-nao-obriga"
+   ]
+  },
+  {
+   "id": "perdao",
+   "titulo": "As ameaças de Deus são remédio, para poder perdoar",
+   "versiculos": [
+    3,
+    7
+   ],
+   "itens": [
+    "rabano-rb-jr36-3-clemencia",
+    {
+     "id": "dionisio-jr36-3-medico-manda-conselheiro",
+     "texto": "«E eu perdoe a sua iniquidade e o seu pecado.» Esta é a infinita misericórdia de Deus, que envia um mensageiro aos que o ofendem, para que se reconciliem, se não por amor da justiça, ao menos por temor do castigo. Assim o médico manda aos doentes um conselheiro, para que aceitem ser curados."
+    },
+    "lapide-jr36-7-ameacas-remedio"
+   ]
+  },
+  {
+   "id": "impedido",
+   "titulo": "«Estou impedido»: a prisão não detém a palavra de Deus",
+   "versiculos": [
+    5,
+    6,
+    8
+   ],
+   "itens": [
+    "crisostomo-ob-jr36-5-preso-nao-desiste",
+    "rabano-rb-jr36-5-nossa-negligencia",
+    "dionisio-jr36-8-constancia-de-baruc"
+   ]
+  }
+ ],
+ "2": [
+  {
+   "id": "jejum",
+   "titulo": "«Proclamou-se um jejum»: a penitência de todo o povo",
+   "versiculos": [
+    9
+   ],
+   "itens": [
+    "rabano-rb-jr36-9-jejum-e-penitencia",
+    "isidoro-is-jr36-9-jejum-da-igreja"
+   ]
+  },
+  {
+   "id": "espirito",
+   "titulo": "«Ele me ditava de viva voz»: o profeta fala pelo Espírito Santo",
+   "versiculos": [
+    17,
+    18
+   ],
+   "itens": [
+    {
+     "id": "tomas-jr36-17-18-como-escreveste",
+     "texto": "E perguntaram-lhe: «Conta-nos como escreveste todas estas palavras que saíam da boca dele»; para saberem, pelo modo, se o escrito tinha sido composto pelo Espírito de Deus. [...] E vem a resposta: Baruc disse que ele falava como quem lê, sem tropeço e sem preparação."
+    },
+    "rabano-rb-jr36-18-espirito-dita"
+   ]
+  }
+ ],
+ "3": [
+  {
+   "id": "fogo",
+   "titulo": "O rei queima o rolo: a ira contra a palavra que podia curá-lo",
+   "versiculos": [
+    21,
+    22,
+    23
+   ],
+   "itens": [
+    "crisostomo-ob-jr36-23-faca-nos-livros",
+    "crisostomo-cf-jr36-23-remedio-no-fogo",
+    "agostinho-ag-jr36-23-entregar-os-livros"
+   ]
+  },
+  {
+   "id": "vestes",
+   "titulo": "«Nem rasgaram as vestes»: ouvir a palavra sem se comover",
+   "versiculos": [
+    24,
+    25
+   ],
+   "itens": [
+    "lapide-jr36-24-nao-rasgaram-as-vestes",
+    "rabano-rb-jr36-24-ouvidos-do-coracao",
+    "teodoreto-td-jr36-24-sem-rasgar-as-vestes"
+   ]
+  },
+  {
+   "id": "escondeu",
+   "titulo": "«O Senhor os escondeu»: Deus protege os seus enviados",
+   "versiculos": [
+    26
+   ],
+   "itens": [
+    "rabano-rb-jr36-26-rei-do-ceu-escondeu",
+    {
+     "id": "crisostomo-cf-jr36-26-invisiveis",
+     "texto": "Se, pois, estava guardado, como se escondeu? É claro: no tempo de Eliseu, foram feridos de cegueira os sírios que tinham vindo prendê-lo. O mesmo aconteceu agora: Deus os tornou invisíveis por um poder que não se vê, de modo que estavam diante de todos e não eram vistos."
+    }
+   ]
+  }
+ ],
+ "4": [
+  {
+   "id": "outro",
+   "titulo": "«Toma outro rolo»: queima-se o livro, e a palavra de Deus permanece",
+   "versiculos": [
+    28,
+    32
+   ],
+   "itens": [
+    "teodoreto-td-jr36-27-papel-queimado-lei-ilesa",
+    "crisostomo-cf-jr36-28-aconselhar-de-novo",
+    "teodoreto-td-jr36-32-mais-palavras"
+   ]
+  },
+  {
+   "id": "sentenca",
+   "titulo": "A sentença contra Joaquim: sem sucessor e sem sepultura",
+   "versiculos": [
+    30,
+    31
+   ],
+   "itens": [
+    "teodoreto-td-jr36-30-sem-sucessor",
+    "rabano-rb-jr36-30-queimado-e-exposto"
+   ]
+  }
+ ]
+}

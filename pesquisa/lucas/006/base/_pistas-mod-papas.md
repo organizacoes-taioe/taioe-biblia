@@ -1,0 +1,80 @@
+# Pistas (mod-papas)
+
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Lc 6, 35), só cita — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Lc 6, 37), só cita — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- 25 luglio 1990 (Lc 6, 17-19), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900725.html
+- 17 aprile 1991 (Lc 6, 12), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910417.html
+- Veritatis Splendor (6 de agosto de 1993) (Lc 6, 36), só cita — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html
+- 28 ottobre 1987 (Lc 6, 22), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871028.html
+- Gaudium et spes (Lc. 6, 37-38 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Lc. 6, 37-38 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Lc. 6, 37-38 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Lc. 6, 37-38 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Lc. 6, 37-38 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- Gaudium et spes (Lc. 6, 37-38 [nota]), só cita — cache/levitico/modernos/papas/vat2-gs.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Lc 6,36-38), só cita — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Lc 6,20), só cita — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Gaudium et spes (Lc 6,37-38 [nota]), só cita — cache/2corintios/modernos5/vat/gs.html
+- Gaudium et spes (Lc. 6, 37-38 [nota]), só cita — cache/2corintios/modernos5/vat/gsla.html
+- Lumen gentium (Lc 6,13), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Quaresima 1998 (Lc 6, 24-25), só cita — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_09091997_lent-1998.html
+- Santa Messa e benedizione dei Palli per i nuovi Arcivescovi Metropoliti nella Solennità dei Santi Apostoli Pietro e Paolo (29 giugno 2023) (Lc 6,38), só cita — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230629-omelia-pallio.html
+- Giubileo degli Artisti e del Mondo della Cultura – Santa Messa (16 febbraio 2025) (Lc 6,24-25), só cita — https://www.vatican.va/content/francesco/it/homilies/2025/documents/20250216-omelia-giubileo-artisti.html
+- Celebrazione penitenziale (13 marzo 2015) (Lc 6,36), só cita — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150313_omelia-liturgia-penitenziale.html
+- Udienza Generale del 10 aprile 2019: Catechesi sul “Padre nostro” - 12. Rimetti a noi i nostri debiti (Lc 6, 37 - 38), só cita — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190410_udienza-generale.html
+- Giornata Mondiale dei Poveri - Santa Messa (17 novembre 2019) (Lc 6,35), só cita — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20191117_omelia-giornatamondiale-poveri.html
+- Udienza Generale del 18 marzo 2020 - «Beati i misericordiosi, perché troveranno misericordia» (Mt 5,7) (Lc 6,38), só cita — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200318_udienza-generale.html
+- Udienza Generale del 19 agosto 2020 - Catechesi “Guarire il mondo”: 3. L’opzione preferenziale per i poveri e la virtù della carità (Lc 6,20), só cita — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200819_udienza-generale.html
+- 11 novembre 1987 (Lc 6, 19) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871111.html
+- 22 giugno 1988 (Lc 6, 12-13) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880622.html
+- 24 agosto 1988 (Lc 6, 12) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880824.html
+- 26 aprile 1989 (Lc 6, 19) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890426.html
+- 25 luglio 1990 (Lc 6, 12) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900725.html
+- Evangelium Vitae (25 de março de 1995) (Lc 6, 27-35) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Exortação Apostólica Dilexi Te do Santo Padre Leão XIV sobre o amor para com os pobres (4 de outubro de 2025) (Lc 6, 20) — http://www.vatican.va/content/leo-xiv/pt/apost_exhortations/documents/20251004-dilexi-te.html
+- Exortação Apostólica Dilexi Te do Santo Padre Leão XIV sobre o amor para com os pobres (4 de outubro de 2025) (Lc 6, 38) — http://www.vatican.va/content/leo-xiv/pt/apost_exhortations/documents/20251004-dilexi-te.html
+- Exortação Apostólica Dilexi Te do Santo Padre Leão XIV sobre o amor para com os pobres (4 de outubro de 2025) (Lc 6, 20) — http://www.vatican.va/content/leo-xiv/pt/apost_exhortations/documents/20251004-dilexi-te.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Lc 6, 37) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Lc 6, 36-38) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Lc 6, 20) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Amoris laetitia": Exortação Apostólica Pós-Sinodal sobre o amor na família (19 de março de 2016) (Lc 6, 37) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+- "Gaudete et exsultate": Exortação Apostólica sobre a chamada à santidade no mundo atual (19 de março de 2018) (Lc 6, 20-23) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html
+- "Gaudete et exsultate": Exortação Apostólica sobre a chamada à santidade no mundo atual (19 de março de 2018) (Lc 6, 20) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html
+- "Gaudete et exsultate": Exortação Apostólica sobre a chamada à santidade no mundo atual (19 de março de 2018) (Lc 6, 20 [nota]) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html
+- "Gaudete et exsultate": Exortação Apostólica sobre a chamada à santidade no mundo atual (19 de março de 2018) (Lc 6, 36) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html
+- Misericordiae Vultus - Bula de proclamação do Jubileu Extraordinário da Misericórdia (11 de abril de 2015) (Lc 6, 36) — https://www.vatican.va/content/francesco/pt/bulls/documents/papa-francesco_bolla_20150411_misericordiae-vultus.html
+- Misericordiae Vultus - Bula de proclamação do Jubileu Extraordinário da Misericórdia (11 de abril de 2015) (Lc 6, 37-38) — https://www.vatican.va/content/francesco/pt/bulls/documents/papa-francesco_bolla_20150411_misericordiae-vultus.html
+- Fratelli tutti (3 de outubro de 2020) (Lc 6, 36) — https://www.vatican.va/content/francesco/pt/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html
+- Lumen gentium (Lc 6,13) — cache/2corintios/modernos5/vat/lg.html
+- Gaudium et spes (Lc. 6, 37-38 [nota]) — cache/levitico/modernos/papas/vat2-gs.html
+- Udienza Generale del 27 settembre 2006: Tommaso (Lc 6, 15) — http://www.vatican.va/content/benedict-xvi/it/audiences/2006/documents/hf_ben-xvi_aud_20060927.html
+- Messaggio di Benedetto XVI per la Quaresima 2012 (Lc 6,41) — http://www.vatican.va/content/benedict-xvi/it/messages/lent/documents/hf_ben-xvi_mes_20111103_lent-2012.html
+- Salvifici Doloris (11 febbraio 1984) (Luc. 6, 21 [nota]) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- 6 giugno 1984 (Luc. 6, 9-10) — http://www.vatican.va/content/john-paul-ii/it/audiences/1984/documents/hf_jp-ii_aud_19840606.html
+- 12 febbraio 1986 (Lc 6, 25) — http://www.vatican.va/content/john-paul-ii/it/audiences/1986/documents/hf_jp-ii_aud_19860212.html
+- Redemptoris Missio (7 dicembre 1990) (Lc 6,20) — http://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Quaresima 2001 (Lc 6, 27) — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_20010206_lent-2001.html
+- Viaggio Apostolico in Spagna: Santa Messa nello Stadio di Gran Canaria (11 giugno 2026) (Lc 6,32-36) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260611-spagna-messa-gran-canaria.html
+- Lumen gentium (Luc. 6,13) — https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_po.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Lc 6,37) — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Udienza Generale del 10 settembre 2014: La Chiesa - 5. La Chiesa è Madre (II): insegna le opere di misericordia (Lc 6,36) — https://www.vatican.va/content/francesco/it/audiences/2014/documents/papa-francesco_20140910_udienza-generale.html
+- Udienza Generale del 12 ottobre 2016: 32. Le Opere di Misericordia corporali e spirituali (Lc 6,36) — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20161012_udienza-generale.html
+- Udienza Generale del 16 novembre 2016: 36. Sopportare pazientemente le persone moleste (Lc 6,41) — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20161116_udienza-generale.html
+- Udienza Generale dell' 11 settembre 2019: Catechesi sul Viaggio Apostolico in Mozambico, Madagascar e Mauritius (Lc 6,27) — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190911_udienza-generale.html
+- Udienza Generale del 4 dicembre 2019 - Catechesi sugli Atti degli Apostoli - 17. «Vegliate su voi stessi e su tutto il gregge» (At 20,28). Il ministero di Paolo ad Efeso e il congedo dagli anziani (Lc 6,40) — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20191204_udienza-generale.html
+- Udienza Generale del 18 marzo 2020 - «Beati i misericordiosi, perché troveranno misericordia» (Mt 5,7) (Lc 6,37) — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200318_udienza-generale.html
+- Udienza Generale del 18 marzo 2020 - «Beati i misericordiosi, perché troveranno misericordia» (Mt 5,7) (Lc 6,36) — https://www.vatican.va/content/francesco/it/audiences/2020/documents/papa-francesco_20200318_udienza-generale.html
+- Udienza Generale del 18 gennaio 2023 - Catechesi. La passione per l’evangelizzazione: lo zelo apostolico del credente. 2. Gesù modello dell’annuncio (Lc 6,12) — https://www.vatican.va/content/francesco/it/audiences/2023/documents/20230118-udienza-generale.html
+- Udienza Generale del 15 maggio 2024 - Catechesi. I vizi e le virtù. 19. La carità (Lc 6,32-33) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20240515-udienza-generale.html
+- Concistoro Ordinario Pubblico per la Creazione di nuovi Cardinali (19 novembre 2016) (Lc 6,27-36) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20161119_omelia-concistoro-nuovi-cardinali.html
+- Viaggio Apostolico in Colombia: Santa Messa (Aeroporto Enrique Olaya Herrera di Medellín - 9 settembre 2017) (Lc 6,1-5) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170909_omelia-viaggioapostolico-colombiamedellin.html
+- Giornata Mondiale dei Poveri: Santa Messa (18 novembre 2018) (Lc 6,32-36) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20181118_omelia-gionatamondiale-poveri.html
+- Santa Messa Vespertina nella Vigilia della Solennità di Pentecoste (8 giugno 2019) (Lc 6,38) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190608_omelia-veglia-pentecoste.html
+- Viaggio Apostolico in Mozambico: Santa Messa nello Stadio di Zimpeto (Maputo, 6 settembre 2019) (Lc 6,27) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190906_omelia-mozambico.html
+- Viaggio Apostolico in Mozambico: Santa Messa nello Stadio di Zimpeto (Maputo, 6 settembre 2019) (Lc 6,31) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190906_omelia-mozambico.html
+- Solennità della Conversione di San Paolo Apostolo - Celebrazione dei Secondi Vespri (25 gennaio 2023) (Lc 6,20) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230125-vespri-unitacristiani.html
+- Santa Messa del Crisma (6 aprile 2023) (Lc 6,19) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230406-omelia-crisma.html
+- Viaggio Apostolico a Singapore: Santa Messa nello Stadio Nazionale presso il “Singapore Sports Hub” (12 settembre 2024) (Lc 6,36) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20240912-singapore-messa.html
+- Giubileo degli Artisti e del Mondo della Cultura – Santa Messa (16 febbraio 2025) (Lc 6,20-21) — https://www.vatican.va/content/francesco/it/homilies/2025/documents/20250216-omelia-giubileo-artisti.html
+- Giubileo dei Diaconi - Santa Messa con Ordinazioni diaconali (23 febbraio 2025) (Lc 6,27) — https://www.vatican.va/content/francesco/it/homilies/2025/documents/20250223-omelia-giubileo-diaconi.html
+- Giubileo dei Diaconi - Santa Messa con Ordinazioni diaconali (23 febbraio 2025) (Lc 6,35) — https://www.vatican.va/content/francesco/it/homilies/2025/documents/20250223-omelia-giubileo-diaconi.html

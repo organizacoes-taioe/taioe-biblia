@@ -1,0 +1,182 @@
+{
+ "livro": "jeremias",
+ "cap": 18,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Na casa do oleiro", "de": 1},
+  {"id": "2", "titulo": "O povo que esqueceu o Senhor", "de": 13},
+  {"id": "3", "titulo": "Nova conspiração e súplica do profeta", "de": 18}
+ ],
+ "texto": [
+  {"s": "Na casa do oleiro"},
+  {"v": 1, "t": "Palavra que o Senhor dirigiu a Jeremias:"},
+  {"v": 2, "t": "Levanta-te e desce à casa do oleiro; lá te farei ouvir as minhas palavras."},
+  {"v": 3, "t": "Desci à casa do oleiro, e eis que ele trabalhava no torno."},
+  {"v": 4, "t": "E, quando o vaso que ele fazia com o barro se estragava nas suas mãos, ele fazia outro vaso, como lhe parecia bem."},
+  {"v": 5, "t": "Então a palavra do Senhor me foi dirigida:"},
+  {"v": 6, "t": "Não posso eu fazer convosco como fez este oleiro, casa de Israel?, oráculo do Senhor. Eis que, como o barro na mão do oleiro, assim sois vós na minha mão, casa de Israel."},
+  {"v": 7, "t": "Num momento falo contra uma nação ou contra um reino, para arrancá-lo, derrubá-lo e destruí-lo;"},
+  {"v": 8, "t": "mas, se essa nação contra a qual falei se converter da sua maldade, eu também me arrependerei do mal que tinha pensado fazer-lhe."},
+  {"v": 9, "t": "E num momento falo de uma nação ou de um reino, para edificá-lo e plantá-lo;"},
+  {"v": 10, "t": "mas, se ele fizer o que é mau aos meus olhos, sem escutar a minha voz, eu também me arrependerei do bem que tinha prometido fazer-lhe."},
+  {"v": 11, "t": "Agora, pois, fala aos homens de Judá e aos habitantes de Jerusalém: Assim diz o Senhor: Eis que estou preparando contra vós uma desgraça e tramando contra vós um plano; convertei-vos cada um do seu mau caminho, endireitai os vossos caminhos e as vossas ações."},
+  {"v": 12, "t": "Mas eles responderam: É inútil! Seguiremos os nossos próprios planos, e cada um agirá segundo a obstinação do seu coração perverso."},
+  {"s": "O povo que esqueceu o Senhor"},
+  {"v": 13, "l": ["Por isso assim diz o Senhor:", "Perguntai entre as nações:", "quem ouviu coisa semelhante?", "A virgem de Israel cometeu", "uma coisa horrível."]},
+  {"v": 14, "l": ["Acaso a neve do Líbano", "abandona os rochedos do campo?", "Ou secam as águas que brotam de longe,", "frescas e correntes?"], "np": 1},
+  {"v": 15, "l": ["Mas o meu povo se esqueceu de mim:", "queimam incenso ao nada;", "tropeçaram nos seus caminhos,", "nas veredas antigas,", "para andar por atalhos,", "por um caminho não aterrado,"], "np": 1},
+  {"v": 16, "l": ["fazendo da sua terra uma desolação,", "motivo de assobios para sempre:", "todo aquele que passar por ela ficará espantado", "e sacudirá a cabeça."], "np": 1},
+  {"v": 17, "l": ["Como o vento leste, eu os dispersarei", "diante do inimigo;", "mostrarei a eles as costas, e não o rosto,", "no dia da sua desgraça."], "np": 1},
+  {"s": "Nova conspiração e súplica do profeta"},
+  {"v": 18, "t": "Eles disseram: Vinde, tramemos um plano contra Jeremias, pois não faltará a lei ao sacerdote, nem o conselho ao sábio, nem a palavra ao profeta. Vinde, vamos feri-lo com a língua e não prestemos atenção a nenhuma das suas palavras."},
+  {"v": 19, "l": ["Presta atenção a mim, Senhor,", "e ouve a voz dos meus adversários."], "np": 1},
+  {"v": 20, "l": ["Acaso se paga o bem com o mal?", "Pois cavaram uma cova para a minha vida.", "Lembra-te de que estive diante de ti", "para falar em favor deles", "e afastar deles a tua ira."], "np": 1},
+  {"v": 21, "l": ["Por isso entrega os seus filhos à fome", "e deixa-os à mercê da espada;", "que as suas mulheres fiquem sem filhos e viúvas,", "que os seus homens sejam mortos pela peste,", "e os seus jovens, feridos pela espada na batalha."], "np": 1},
+  {"v": 22, "l": ["Que se ouçam gritos nas suas casas,", "quando de repente fizeres cair sobre eles os saqueadores;", "pois cavaram uma cova para me apanhar", "e esconderam laços para os meus pés."], "np": 1},
+  {"v": 23, "l": ["Mas tu, Senhor, conheces todos os planos deles", "contra mim, para me matar;", "não perdoes a sua iniquidade,", "não apagues da tua presença o seu pecado.", "Que eles tropecem diante de ti;", "age contra eles no tempo da tua ira."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 3, "apos": "torno", "texto": "O torno tinha dois discos no mesmo eixo: o oleiro girava com os pés o de baixo e moldava o barro no de cima.", "origem": "nova"},
+  {"id": "n02", "v": 16, "apos": "assobios", "texto": "Assobiar diante de uma ruína era sinal de espanto e de zombaria.", "origem": "nova"},
+  {"id": "n03", "v": 17, "apos": "leste", "texto": "O vento leste vem do deserto, quente e seco, e queima as plantações.", "origem": "nova"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "descer",
+     "titulo": "«Desce à casa do oleiro»: a palavra que se ouve na humildade",
+     "versiculos": [2],
+     "itens": [
+      {"id": "tomas-jr18-2-descer-a-casa-do-oleiro", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário a Jeremias (In Jeremiam prophetam expositio)", "passagem": "cap. 18, lição 1 (Corpus Thomisticum)", "texto": "Primeiro o Senhor indica ao profeta o lugar da revelação: «à casa do oleiro», para que da semelhança com o trabalho dele se tirasse a profecia; no que se significa que a quem desce à consideração da própria fraqueza são reveladas as palavras do Senhor.", "link": "https://www.corpusthomisticum.org/cph.html", "original": "Primo designat dominus prophetae revelationis locum: in domum figuli, ut ex ipsius operis similitudine prophetia sumeretur: in quo significatur quod descendenti in considerationem suae infirmitatis, verba domini revelantur."},
+      {"id": "crisostomo-jr18-2-a-vista-torna-clara", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Fragmentos sobre Jeremias, das cadeias (Fragmenta in Jeremiam)", "passagem": "sobre Jr 18,2 (PG 64)", "texto": "A vista tornava a palavra mais digna de fé e mais clara.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/Fragmenta%20in%20Jeremiam.pdf", "original": "Ἀλλὰ πιστικώτερον καὶ ἐναργέστερον ἐποίει τὸν λόγον ἡ ὄψις."}
+     ]
+    },
+    {
+     "id": "vaso-refeito",
+     "titulo": "O vaso refeito: a penitência enquanto se está nas mãos do oleiro",
+     "versiculos": [3, 4],
+     "itens": [
+      {"id": "2clemente-8-jr18-4-barro-nas-maos-do-artifice", "autor": "Autor antigo (Segunda carta de Clemente)", "sobre": "homilia cristã do séc. II, transmitida com o nome de São Clemente de Roma", "obra": "Segunda Carta de Clemente (2 Clementis)", "passagem": "capítulo 8, 1-2 (First1KGreek (tlg1271.tlg002))", "texto": "Enquanto estamos na terra, façamos penitência. Porque somos barro na mão do artífice: assim como o oleiro, quando faz um vaso e este se deforma ou se quebra em suas mãos, torna a modelá-lo, mas, se já o lançou no forno, não pode mais socorrê-lo, assim também nós, enquanto estamos neste mundo, arrependamo-nos de todo o coração do mal que fizemos na carne, para sermos salvos pelo Senhor enquanto temos tempo de penitência.", "link": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg1271/tlg002/tlg1271.tlg002.1st1K-grc1.xml", "original": "Ὡς οὖν ἐσμὲν ἐπὶ γῆς, μετανοήσωμεν. πηλὸς γάρ ἐσμεν εἰς τὴν χεῖρα τοῦ τεχνίτου: ὃν τρόπον γὰρ ὁ κεραμεύς, ἐὰν ποιῇ σκεῦος καὶ ἐν ταῖς χερσὶν αὐτοῦ διαστραφῇ ἣ συντριβῇ, πάλιν αὐτὸ ἀναπλάσσει, ἐὰν δὲ προφθάσῃ εἰς τὴν κάμινον τοῦ πυρὸς αὐτὸ βαλεῖν, οὐκέτι βοηθήσει αὐτῷ: οὕτως καὶ ἡμεῖς, ἕως ἐσμὲν ἐν τούτῳ τῷ κόσμῳ, ἐν τῇ σαρκὶ ἃ ἐπράξαμεν πονηρὰ μετανοήσωμεν ἐξ ὅλης τῆς καρδίας, ἵνα σωθῶμεν ὑπὸ τοῦ κυρίου, ἕως ἔχομεν καιρὸν μετανοίας."},
+      {"id": "origenes-hom18-jr18-1-ainda-nas-maos-do-oleiro", "autor": "Orígenes", "sobre": "mestre de Alexandria (c. 185–c. 254), escritor eclesiástico, não canonizado; texto da tradução latina de Rufino", "obra": "Homilias sobre Jeremias (Homiliae in Jeremiam)", "passagem": "homilia XVIII, 1 (GCS 6 (= PG 13))", "texto": "Por isso, enquanto estamos aqui, como que nas mãos do oleiro, mesmo que o vaso lhe escape das mãos, ainda pode ser curado e refeito.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Origenes_PG%2011-17/In%20Jeremiam.pdf", "original": "διὰ τοῦτο ὅσον ἐσμὲν ἐνθάδε οἱονεὶ ἐν χειρὶ τοῦ κεραμέως ὄντες, κἂν διαπέσῃ τὸ σκεῦος ἀπὸ τῶν χειρῶν αὐτοῦ, ἐπιδέχεται θεραπείαν καὶ τὸ ἀνακτισθῆναι."}
+     ]
+    },
+    {
+     "id": "ressurreicao",
+     "titulo": "O oleiro que refaz o homem: a nova criação e a ressurreição",
+     "versiculos": [3, 4, 6],
+     "itens": [
+      {"id": "metodio-epifanio-jr18-3-oleiro-refaz-o-homem", "autor": "São Metódio de Olimpo", "sobre": "bispo de Olimpo, na Lícia (m. c. 311), mártir", "obra": "Sobre a ressurreição, conservado em Epifânio (Panarion 64)", "passagem": "Panarion, heresia 64, 35-36 (GCS 31 (= PG 41))", "texto": "A grande mão não quis deixar a sua obra, como coisa falsificada, à vitória do Maligno, que injustamente a estragara por inveja; mas, desfazendo-a, amassou-a de novo como barro, como um oleiro que remodela um vaso para que, ao ser remodelado, desapareçam todas as deformidades e quebraduras, e ele se torne de novo, inteiro, agradável e sem defeito.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/", "original": "ἡ μεγάλη χεὶρ εἰς νῖκος καταλεῖψαι τὸ ἑαυτῆς ἔργον οὐκ ηὐδόκησεν ὡς κίβδηλον τῷ πονηρῷ ἀδίκως αὐτὸ λυμηναμένῳ βασκάνοις αἰτίαις, ἀλλὰ 2.457 ἀνατήξασα ἀνέδευσεν αὖθις εἰς πηλόν, οἷα κεραμεὺς ἀναπλάσσων ἄγγος πρὸς τὸ ἀφανισθῆναι μὲν διὰ τῆς ἀναπλάσεως πάντα τὰ ἐν αὐτῷ αἴσχη καὶ θλάσματα, γενηθῆναι δὲ τὸ πᾶν ἄνωθεν ἀμέμπτως ἀρεστόν."},
+      {"id": "hilario-salmos-jr18-4-vaso-refeito-ressurreicao", "autor": "Santo Hilário de Poitiers", "sobre": "bispo de Poitiers (c. 315–367), Doutor da Igreja", "obra": "Tratados sobre os Salmos (Tractatus super psalmos)", "passagem": "tratado sobre o salmo 2, col. 285 (PL 9)", "texto": "Quando diz do mesmo oleiro: «E ele fez outro vaso, como agradou aos seus olhos», entende-se que significa também aquela restauração dos corpos ressuscitados que há de acontecer segundo a vontade de Deus.", "link": "https://mlat.uzh.ch/browser/cps_2.HilPic.TrSuPs", "original": "tamen cum de eodem figulo ait; Et ipse fecit vas aliud secundum quod placuit in conspectu ejus , significari etiam intelligitur illa, quae secundum Dei voluntatem resurgentium corporum instauratio est futura."},
+      {"id": "cirilo-isaias-jr18-6-remodelados-para-vida-santa", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário a Isaías (Commentarius in Isaiam)", "passagem": "com Jr 18,3-6, col. 964 (PG 70)", "texto": "Convém saber que também o profeta Jeremias foi enviado à casa do oleiro, para vê-lo trabalhar; e, como o barro se desfez e foi remodelado em outro vaso, Deus lhe disse: «Porventura não posso fazer convosco como este oleiro, casa de Israel? Eis que, como o barro do oleiro, assim sois vós nas minhas mãos». […] E que também nós somos remodelados espiritualmente para uma vida santa e belíssima.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/", "original": "Ἰστέον δὲ, ὅτι καὶ ὁ προφήτης Ἱερεμίας εἰς τὸν οἶκον τοῦ κεραμέως ἐπέμπετο, τεχνουργοῦντα αὐτὸν ὀψό- μενος· διαπεσόντος δὲ τοῦ πηλοῦ, καὶ εἰς ἀγγεῖον ἕτερον ἀναπεπλασμένου, πρὸς αὐτὸν ἔφη Θεός· \"6Μὴ, ὡς ὁ κεραμεὺς οὗτος, οὐ δυνήσομαι ὑμᾶς, οἶκος Ἰσραήλ; Ἰδοὺ ὡς πηλὸς τοῦ κεραμέως ὑμεῖς ἐστε ἐν χερσί μου. [...] Ὅτι δὲ καὶ μεταπλαττόμεθα νοητῶς εἰς ἁγίαν τε καὶ παγκάλην ζωὴν,"}
+     ]
+    },
+    {
+     "id": "barro",
+     "titulo": "«Como o barro na mão do oleiro, assim sois vós na minha mão»",
+     "versiculos": [6],
+     "itens": [
+      {"id": "ruperto-trindade-jr18-6-nao-censurar-os-dedos", "autor": "Ruperto de Deutz", "sobre": "abade beneditino (c. 1075–1129), teólogo", "obra": "Sobre a Trindade e suas obras (De Trinitate et operibus eius)", "passagem": "Sobre o profeta Jeremias, capítulo 10 (PL 167)", "texto": "Deus é o nosso modelador, e nós somos o barro. Nós todos, digo, tanto judeus como gentios, uma só massa, somos um só barro. Portanto, não discutamos com atrevimento os juízos de Deus, não censuremos os dedos do nosso oleiro.", "link": "https://mlat.uzh.ch/browser/cps_2.RupTui.DeTrEtO", "original": "Deus plastes noster est, nos autem lutum. Nos, inquam, omnes, tam Judaei quam gentes, una massa, unum sumus lutum. Non ergo Dei judicia nos audacter discutiamus, non figuli nostri digitos reprehendamus."},
+      {"id": "bernardo-diversis40-jr18-6-lembra-te-que-es-barro", "autor": "São Bernardo de Claraval", "sobre": "abade cisterciense (1090–1153), Doutor da Igreja", "obra": "Sermões sobre diversos assuntos (Sermones de diversis)", "passagem": "sermão 40, sobre os sete degraus da confissão (PL 183)", "texto": "«Porventura, como o barro na mão do oleiro, não estais vós também na minha mão?», diz o Senhor. Se ele fez de ti um vaso para a honra, por que ousaste fazer-te vaso para a desonra?", "link": "https://mlat.uzh.ch/browser/cps_2.BerCla.SeDeDi2", "original": "Nunquid non sicut lutum in manu figuli, etiam vos in manu mea, dicit Dominus . Si ipse fecit te vas in honorem, cur te in contumeliam facere praesumpsisti?"},
+      {"id": "escriva-forja-875-barro-nas-maos-do-oleiro", "autor": "São Josemaria Escrivá", "sobre": "presbítero (1902–1975), fundador do Opus Dei", "obra": "Forja", "passagem": "n. 875 (escriva.org (espanhol))", "texto": "Senhor, ajuda-me a ser-te fiel e dócil, «sicut lutum in manu figuli», como o barro nas mãos do oleiro. E assim não viverei eu, mas em mim viverás e agirás tu, Amor.", "link": "https://escriva.org/es/forja/875/", "original": "Señor, ayúdame a serte fiel y dócil, «sicut lutum in manu figuli» —como el barro en las manos del alfarero. —Y así no viviré yo, sino que en mí vivirás y obrarás Tú, Amor."},
+      {"id": "cirilo-romanos-jr18-4-vasos-para-honra", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Fragmentos sobre a Carta aos Romanos (Fragmenta in epistulam ad Romanos)", "passagem": "sobre Rm 9 (PG 74)", "texto": "Vês como alguns são modelados para a honra e para a desonra, não por terem recebido uma natureza assim feita, mas por receberem a paga equivalente e justa daquilo que fizerem?", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/", "original": "ὁρᾷς πῶς πλάττονταί τινες εἰς τιμήν τε καὶ ἀτιμίαν, οὐ φύσιν λαχόντες τὴν ὧδε πεποιημένην, ἀλλ' οἷς ἂν δράσειαν τὴν ἰσοπαλῆ καὶ πρέπουσαν ἀντίδοσιν κομιζόμενοι;"}
+     ]
+    },
+    {
+     "id": "nem-desespero",
+     "titulo": "As ameaças e as promessas de Deus: nem desespero, nem presunção",
+     "versiculos": [7, 8, 9, 10],
+     "itens": [
+      {"id": "crisostomo-mateus-jr18-9-ameaca-e-promessa", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Homilias sobre Mateus (In Matthaeum homiliae)", "passagem": "col. 609, sobre Jr 18,7-10 (PG 58)", "texto": "Para que uns, desesperados pelas sentenças de castigo, não se tornem mais endurecidos, nem outros, pelas promessas de bens, fiquem mais relaxados, Deus cura as duas coisas com essas palavras, como se dissesse: «Ainda que eu ameace, não desesperes, pois podes fazer penitência e desfazer a minha sentença, como os ninivitas».", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/", "original": "Ἵνα γὰρ μήτε ταῖς ἀποφάσεσι τῆς κολάσεως ἀπογνόντες τινὲς σκληρότεροι γένωνται, μήτε ταῖς τῶν χρηστῶν ὑποσχέσεσιν ἁπλῶς ῥᾳθυμότεροι καταστῶσιν, ἀμφότερα ταῦτα ἰᾶται διὰ τοῦ προειρημένου, ταυτὶ λέγων· Κἂν ἀπειλήσω, μὴ ἀπογνῷς· δύνασαι γὰρ μετανοῆσαι, καὶ λῦσαί μου τὴν ἀπόφασιν, ὡς Νινευῖται·"},
+      {"id": "jeronimo-carta-jr18-7-deus-julga-o-presente", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Cartas (Epistolae)", "passagem": "carta 122 (PL 22)", "texto": "Deus julga cada um como o encontra. E não considera o passado, mas o presente, contanto que os antigos crimes sejam mudados por uma nova conversão.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.Episto32", "original": "Unumquemque judicat Deus sicut invenerit. Nec praeterita considerat, sed praesentia: si tamen vetera crimina, novella conversione mutentur."},
+      {"id": "cassiano-coll17-jr18-7-ameaca-que-se-abranda", "autor": "São João Cassiano", "sobre": "monge e abade em Marselha (c. 360–c. 435), mestre da vida monástica", "obra": "Conferências (Collationes)", "passagem": "conferência XVII, capítulo 25 (PL 49)", "texto": "Estes exemplos nos ensinam que não devemos persistir obstinadamente em nossas resoluções, mas abrandar com clemente misericórdia a ameaça que a necessidade nos levou a fazer.", "link": "https://mlat.uzh.ch/browser/cps_2.JoaCas.Collat", "original": "quibus docemur exemplis, non debere nos obstinate in nostris definitionibus perdurare, sed comminationem ex necessitate propositam, clementi miseratione mollire."}
+     ]
+    },
+    {
+     "id": "se-arrepende",
+     "titulo": "Deus que «se arrepende»: muda a sentença, não muda Deus",
+     "versiculos": [7, 8, 9, 10],
+     "itens": [
+      {"id": "tomas-jr18-7-10-muda-a-sentenca-nao-deus", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário a Jeremias (In Jeremiam prophetam expositio)", "passagem": "cap. 18, lição 2 (Corpus Thomisticum)", "texto": "Em Deus, o arrependimento se entende não como mudança da disposição divina, mas da sentença divina pronunciada segundo as causas inferiores.", "link": "https://www.corpusthomisticum.org/cph.html", "original": "[...] poenitentia accipitur non secundum mutationem divinae dispositionis, sed divinae sententiae prolatae secundum causas inferiores."},
+      {"id": "teodoreto-ezequiel-jr18-7-sentenca-que-se-desfaz", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Interpretação sobre Ezequiel (Interpretatio in Ezechielem)", "passagem": "col. 1088, sobre Jr 18,7-10 (PG 81)", "texto": "Portanto, o Senhor pronuncia sentenças e também as desfaz, e a Verdade não mente. Pois pronuncia-se contra os que não fazem penitência; mas, para os que tomaram os remédios da penitência, a sentença do castigo fica sem efeito.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/", "original": "Οὐκοῦν καὶ ἀποφαίνεται ὁ Δεσπότης, καὶ λύει τὰς ἀποφάσεις, καὶ ἡ ἀλήθεια οὐ ψεύδεται. Ἀποφαίνεται γὰρ κατὰ τῶν μετανοίᾳ μὴ χρωμένων· ἐπὶ δὲ τῶν τὰ τῆς μετανοίας φάρ μακα δεξαμένων ἡ τῆς τιμωρίας ψῆφος ἀργεῖ."},
+      {"id": "jeronimo-jr18-10-deus-deixa-o-homem-livre", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Jeremias (Commentaria in Jeremiam)", "passagem": "livro IV, sobre Jr 18,7-10 (PL 24)", "texto": "E dizemos isto não porque Deus ignore que a nação ou o reino hão de fazer isto ou aquilo, mas porque deixa o homem à sua própria vontade, para que receba o prêmio ou o castigo por sua vontade e por seu merecimento.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInJe", "original": "Et hoc dicimus, non quod ignoret Deus hoc vel illud, gentem aut regnum esse facturum, sed quod dimittat hominem voluntati suae, ut vel praemia, vel poenas sua voluntate et suo merito recipiat."}
+     ]
+    },
+    {
+     "id": "inutil",
+     "titulo": "«Endireitai os vossos caminhos». «É inútil!»: o desespero que ofende a Deus",
+     "versiculos": [11, 12],
+     "itens": [
+      {"id": "dionisio-jr18-11-endireitar-atos-afetos-esforcos", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Exposição sobre o profeta Jeremias (Enarratio in Ieremiam prophetam)", "passagem": "sobre Jr 18,11 (Opera omnia, t. 9, Montreuil, 1899–1900)", "texto": "«Endireitai os vossos caminhos e os vossos esforços», isto é, ordenai as vossas ações, afetos e empenhos, segundo a lei divina e a reta razão, para o fim último e a verdadeira felicidade.", "link": "https://archive.org/details/operaomniainunum09deni", "original": "dirigite vias vestras et studia vestra, id est actiones, affectiones atque conatus vestros, secundiim divinam legem rectamque rationem ordinate in ultimiim finem veramqiie felicitatem."},
+      {"id": "jeronimo-jr18-12-desesperamos", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Jeremias (Commentaria in Jeremiam)", "passagem": "livro IV, sobre Jr 18,12 (PL 24)", "texto": "Eles, diz, responderam o contrário: Ganharemos força, isto é, nas más obras; ou, segundo Áquila, desesperamos; e, segundo Símaco, desfalecemos: e as duas coisas ofendem a Deus, ou porque alguém julga que de modo algum pode ser salvo, ou porque perdeu o ânimo de aplacar a Deus.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInJe", "original": "Qui, inquit, dixerunt contrario: Confortabimur, in malis videlicet operibus, sive juxta Aquilam, desperavimus, et juxta Symmachum, defecimus, quod utrumque offendit Deum; ut aut nequaquam se putet posse salvari, aut ad placandum Deum animo defecisse."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "neve",
+     "titulo": "A neve do Líbano não falta, e o meu povo se esqueceu de mim",
+     "versiculos": [13, 14, 15],
+     "itens": [
+      {"id": "jeronimo-jr18-14-neve-do-libano-nome-estavel", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Jeremias (Commentaria in Jeremiam)", "passagem": "livro IV, sobre Jr 18,14 (PL 24)", "texto": "Assim como, diz, a neve dos cumes do Líbano não pode faltar, nem por ardor algum do sol se derrete toda, e os rios que descem dos montes de modo algum secam nas nascentes, assim o meu nome, que é por si mesmo estável e perpétuo, não poderá mudar; e, contudo, enquanto as outras coisas guardam a ordem da natureza, o meu povo se esqueceu de mim.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInJe", "original": "Quomodo, inquit, nix de Libani summitatibus deficere non potest; nec ullo, ut omnis liquescat, solis ardore superatur, fluentesque de montibus rivi, nequaquam siccantur in fontibus: sic meum nomen, quod per se stabile est, atque perpetuum, non poterit immutari, et tamen cum caetera naturae ordinem servent, populus meus oblitus est mei."},
+      {"id": "teodoreto-jr18-13-virgem-orgulhosa-da-beleza", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Interpretação de Jeremias (Interpretatio in Jeremiam)", "passagem": "sobre Jr 18,13 (PG 81)", "texto": "Chama-a virgem, não porque não fosse devassa, mas porque se enfeitava e se envaidecia da própria beleza.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Jeremiam.pdf", "original": "Παρ θένον αὐτὴν καλεῖ, οὐχ ὡς οὐκ ἀκόλαστον, ἀλλ' ὡς ὡραϊζομένην, καὶ ἐπὶ τῷ κάλλει σεμνυνομένην."}
+     ]
+    },
+    {
+     "id": "atalhos",
+     "titulo": "As veredas antigas dos santos e os atalhos",
+     "versiculos": [15],
+     "itens": [
+      {"id": "jeronimo-jr18-15-veredas-pisadas-dos-santos", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Jeremias (Commentaria in Jeremiam)", "passagem": "livro IV, sobre Jr 18,15 (PL 24)", "texto": "O povo abandona as veredas antigas e eternas, que são as pisadas pelas pegadas de todos os santos que honram a Deus. Estes, porém, andaram por um caminho não batido e, abandonado o culto de Deus, veneraram os ídolos.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInJe", "original": "antiquas sempiternasque semitas derelinquit, quae omnium sanctorum sunt tritae vestigiis colentium Deum. Isti vero ambulaverunt in itinere non trito, et relicto cultu Dei, idola venerati sunt,"},
+      {"id": "cassiano-coll24-jr18-15-fora-da-estrada-real", "autor": "São João Cassiano", "sobre": "monge e abade em Marselha (c. 360–c. 435), mestre da vida monástica", "obra": "Conferências (Collationes)", "passagem": "conferência XXIV, capítulo 24 (PL 49)", "texto": "De tais pessoas diz o Senhor também em outro lugar, pelo profeta: «O meu povo se esqueceu de mim, oferecendo libações em vão e tropeçando nos seus caminhos, nas veredas antigas, para andar por elas num caminho não batido». Pois os caminhos dos que nada fazem, segundo a sentença de Salomão, estão cobertos de espinhos, mas os dos fortes são batidos; e assim, desviando-se da estrada real, não poderão chegar àquela cidade-mãe, para onde o nosso curso deve sempre dirigir-se sem se desviar.", "link": "https://mlat.uzh.ch/browser/cps_2.JoaCas.Collat", "original": "De talibus et alibi Dominus per prophetam: Oblitus est mei, inquit, populus meus, frustra libantes et impingentes in viis suis, in semitis saeculi, ut ambularent per eas in itinere non trito . Viae enim, secundum sententiam Salomonis, nihil operantium, stratae sunt spinis, fortium vero tritae sunt ; et ita ab itinere regio deviantes, ad illam metropolim civitatem, ubi noster cursus indeclinabiliter semper debet esse directus, non poterunt pervenire."}
+     ]
+    },
+    {
+     "id": "costas",
+     "titulo": "«Mostrarei a eles as costas, e não o rosto»",
+     "versiculos": [17],
+     "itens": [
+      {"id": "teodoreto-jr18-17-a-nuca-e-nao-o-rosto", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Interpretação de Jeremias (Interpretatio in Jeremiam)", "passagem": "sobre Jr 18,17 (PG 81)", "texto": "Pode-se entender também assim: de quem se desvia de nós não vemos o rosto, mas a nuca; a palavra de Deus indica, pois, que ele se desvia deles.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Jeremiam.pdf", "original": "Καὶ ἄλλως δὲ δυνατὸν νοῆσαι· τῶν γὰρ ἀπ εστραμμένων οὐ τὸ πρόσωπον, ἀλλὰ τὸν αὐχένα ὁρῶ μεν· δηλοῖ τοίνυν ὁ λόγος τοῦ Θεοῦ τὴν ἀποστρο φήν."},
+      {"id": "tomas-jr18-17-costas-e-nao-o-rosto", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário a Jeremias (In Jeremiam prophetam expositio)", "passagem": "cap. 18, lição 3 (Corpus Thomisticum)", "texto": "Anuncia, em terceiro lugar, a retirada do auxílio divino. «As costas», à maneira de um homem irado. Dt 32: «Esconderei deles a minha face e verei o fim que terão».", "link": "https://www.corpusthomisticum.org/cph.html", "original": "Tertio divini auxilii cessionem. Dorsum, ad modum hominis irati. Deut. 32: abscondam faciem meam ab eis, et considerabo novissima eo."}
+     ]
+    }
+   ]
+  },
+  "3": {
+   "temas": [
+    {
+     "id": "lingua",
+     "titulo": "«Vamos feri-lo com a língua»: calar o profeta em vez de se corrigir",
+     "versiculos": [18],
+     "itens": [
+      {"id": "crisostomo-jr18-18-curar-a-acao-nao-calar-o-profeta", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Fragmentos sobre Jeremias, das cadeias (Fragmenta in Jeremiam)", "passagem": "sobre Jr 18,18 (PG 64)", "texto": "Parai de fazer as coisas pelas quais o profeta vos acusa! Mas agora fazem isto: é como se um doente não se irritasse consigo mesmo por estar com febre por desleixo, e, no entanto, perseguisse e repelisse os que o repreendem e dizem como o mal há de parar.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/Fragmenta%20in%20Jeremiam.pdf", "original": "Παύσασθε τὰ τοιαῦτα ποιοῦντες, ἐφ' οἷς ὑμῶν κατηγορεῖ ὁ προφήτης, νῦν δὲ ταῦτα ποιοῦσιν· ὥσπερ ἂν εἴ τις κάμνων πρὸς ἑαυτὸν μὲν μὴ ὀργίζοιτο, ὅτι πυρέττοι διὰ ῥᾳθυμίας, τοὺς δὲ ἐλέγχοντας καὶ λέγοντας, ὅπως στήσεται τὸ κακὸν, διώκοι καὶ ἀποστρέφοιτο."},
+      {"id": "teodoreto-jr18-18-tres-dons-do-profeta", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Interpretação de Jeremias (Interpretatio in Jeremiam)", "passagem": "sobre Jr 18,18 (PG 81)", "texto": "Eles lhe reconhecem três coisas, as maiores: o sacerdócio, a profecia e a sabedoria; e conhecem o poder e a veracidade de cada um desses dons. E, quando deveriam ceder ao que ele dizia, não só o contradizem, mas ainda lhe tramam a morte.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Jeremiam.pdf", "original": "Τρία μαρτυροῦσιν αὐτῷ τὰ μέγιστα, ἱερωσύνην, καὶ προφητείαν, καὶ σύνεσιν· καὶ ἑκά στου χαρίσματος ἴσασι τὸ δυνατόν τε καὶ ἀψευδές. Καὶ δέον εἴκειν τοῖς λεγομένοις, οὐ μόνον ἐκεῖνοι ἀντιλέγουσιν, ἀλλὰ καὶ θάνατον τυρεύουσι."},
+      {"id": "tomas-jr18-18-feri-lo-com-a-lingua", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário a Jeremias (In Jeremiam prophetam expositio)", "passagem": "cap. 18, lição 4 (Corpus Thomisticum)", "texto": "Mostra também o modo de perseguir: «com a língua», difamando e acusando. «Não prestemos atenção», como se temessem as ameaças dele. Sl 63: «Afiaram como espada as suas línguas, firmaram-se numa palavra maligna». Eclo 28: «O golpe do açoite faz um vergão, mas o golpe da língua quebra os ossos».", "link": "https://www.corpusthomisticum.org/cph.html", "original": "Et persequendi modum, lingua, detrahendo, et accusando. Non attendamus, quasi timentes comminationes ipsius. Psalm. 63: exacuerunt ut gladium linguas suas, firmaverunt sibi sermonem nequam. Eccl. 28: flagelli plaga livorem facit, plaga autem linguae comminuet ossa."}
+     ]
+    },
+    {
+     "id": "bem-com-mal",
+     "titulo": "«Lembra-te de que estive diante de ti»: pedir pelos que nos fazem mal",
+     "versiculos": [20],
+     "itens": [
+      {"id": "bernardo-feria4-jr18-20-cova-e-mansidao-de-cristo", "autor": "São Bernardo de Claraval", "sobre": "abade cisterciense (1090–1153), Doutor da Igreja", "obra": "Sermão na quarta-feira da Semana Santa (In feria IV hebdomadae sanctae)", "passagem": "sermão único, col. 267 (PL 183)", "texto": "Grande é a iniquidade deles; mas não é maior a tua bondade, Senhor? Muito maior, de todo modo. «Acaso se paga o mal pelo bem», diz ele, «pois cavaram uma cova para a minha alma?» Cavaram, sem dúvida, a cova da impaciência, oferecendo muitíssimas e enormes ocasiões de indignação. Mas que é a cova deles diante do abismo da tua mansidão? Pagando o bem com o mal, cavaram uma cova; mas a caridade não se irrita, não se precipita, jamais acaba, não cai na cova, e, pelos males que recebe, acumula bens.", "link": "https://mlat.uzh.ch/browser/cps_2.BerCla.InFeIvH", "original": "Magna enim illorum iniquitas: sed nunquid non major pietas tua, Domine? Multum, per omnem modum. Nunquid redditur pro bono malum ait, quia foderunt foveam animae meae? Plane foderunt impatientiae foveam, occasiones indignationis plurimas, et quam maximas ministrantes. Sed quid horum fovea ad abyssum mansuetudinis tuae? Retribuentes mala pro bonis foveam foderunt; sed charitas non irritatur, non praecipitatur, nunquam excidit, non in foveam ruit, et pro retributis malis cumulat bona."},
+      {"id": "cirilo-thesaurus-jr18-20-jeremias-mediador", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Tesouro sobre a santa e consubstancial Trindade (Thesaurus)", "passagem": "col. 504 (PG 75)", "texto": "Foi também mediador o sapientíssimo Jeremias, quando diz a Deus, como que a respeito dos da raça de Israel: «Lembra-te de que estive diante de ti para falar em favor deles». E cada um dos santos profetas se vê que fez o mesmo.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/", "original": "Μεσίτης ὑπῆρχε καὶ ὁ πάνσοφος Ἱερεμίας λέγων πρὸς Θεὸν ὡς περὶ τῶν ἐκ γένους Ἰσραήλ· Μνήσθητι ἑστηκότος μου κατὰ πρόσωπόν σου, τοῦ λαλῆσαι ὑπὲρ αὐτῶν. Ἀλλὰ καὶ ἕκαστος τῶν ἁγίων προφητῶν τοῦτο πεποιηκὼς εὑρίσκεται."},
+      {"id": "tomas-jr18-20-cristo-fala-o-bem-por-nos", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário a Jeremias (In Jeremiam prophetam expositio)", "passagem": "cap. 18, lição 4 (Corpus Thomisticum)", "texto": "Sobre aquela palavra, «para falar em favor deles», note-se que Cristo fala o bem em nosso favor para alcançar o perdão. Lc 23: «Pai, perdoa-lhes, porque não sabem o que fazem».", "link": "https://www.corpusthomisticum.org/cph.html", "original": "Item super illud verbum, ut loquerer pro eis bonum, nota, quod Christus loquitur pro nobis bonum ad impetrandum veniam. Luc. 23: pater, ignosce illis, quia nesciunt quid faciunt."}
+     ]
+    },
+    {
+     "id": "imprecacoes",
+     "titulo": "As súplicas duras do profeta: como entendê-las",
+     "versiculos": [21, 22, 23],
+     "itens": [
+      {"id": "dionisio-jr18-21-23-tres-modos-de-entender-imprecacao", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Exposição sobre o profeta Jeremias (Enarratio in Ieremiam prophetam)", "passagem": "sobre Jr 18,19-23 (Opera omnia, t. 9, Montreuil, 1899–1900)", "texto": "Estas palavras, como também as que se seguem, podem entender-se de três maneiras: primeiro, como anúncio profético; segundo, como uma justa imprecação, para que se satisfaça a equidade divina e se restaure a honra de Deus no castigo dos maus; terceiro, como uma prece cheia de caridade, para que sejam corrigidos no presente, a fim de que depois estejam melhor.", "link": "https://archive.org/details/operaomniainunum09deni", "original": "Ista, sicut et vcrba sequentia, intelligi possunt tripliciter : primo, per modum prophetica; denuntiationis; secundo, per modum juslse imprecationis, ut divinae aequitati satisfiat, et honor Dei recuperetur in punitione praC vorum; tertio, per modum caritativse precis, ut in prsesenti corrigantur, quatenus postea melius habeant."},
+      {"id": "crisostomo-jr18-21-imprecacoes-para-nao-danar", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Fragmentos sobre Jeremias, das cadeias (Fragmenta in Jeremiam)", "passagem": "sobre Jr 18,21 (PG 64)", "texto": "Pede a completa eliminação de alguns, para que não persistam e façam mal aos demais.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/Fragmenta%20in%20Jeremiam.pdf", "original": "Παντελῆ ἀναίρεσιν ἐνίων κατεύχεται, ἵνα μὴ ἐπιμένοντες, τοὺς λοιποὺς βλάπτωσι·"}
+     ]
+    }
+   ]
+  }
+ }
+}

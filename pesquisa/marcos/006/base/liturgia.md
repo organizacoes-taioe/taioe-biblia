@@ -1,0 +1,23 @@
+# Liturgia: onde Mc 6 é lido
+- Autor: Liturgia da Igreja
+- Obra: Lecionário da Missa (1981) e Ofício das Leituras
+- Passagem: Mc 6: 11 indicação(ões)
+- Edição: tabelas de Felix Just, S.J.
+- Fonte: https://catholic-resources.org/Lectionary/ (tabelas em cache)
+- Cobre: indicações de uso (domingos e férias; o texto é o do próprio Evangelho)
+- Oriental: não
+- Língua: en
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/mc-mod-igreja.py
+- Uso: só base litúrgica
+
+- Lecionário (Index-Sundays.htm): 101-B | 14th Sunday in Ordinary Time: Mark 6:1-6
+- Lecionário (Index-Sundays.htm): 104-B | 15th Sunday in Ordinary Time: Mark 6:7-13
+- Lecionário (Index-Sundays.htm): 107-B | 16th Sunday in Ordinary Time: Mark 6:30-34
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 4, Wed | 1+2 | 325: Mark 6:1-6
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 4, Thurs | 1+2 | 326: Mark 6:7-13
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 4, Fri | 1+2 | 327: Mark 6:14-29
+- Lecionário (Index-Weekdays.htm): Aug 29: Martyrdom of St. John the Baptist | 1+2 | 634: Mark 6:17-29
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 4, Sat | 1+2 | 328: Mark 6:30-34
+- Lecionário (Index-Weekdays.htm): Tues after Epiphany, or Jan. 8 | 1+2 | 213: Mark 6:34-44
+- Lecionário (Index-Weekdays.htm): Wed after Epiphany, or Jan. 9 | 1+2 | 214: Mark 6:45-52
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 5, Mon | 1+2 | 329: Mark 6:53-56

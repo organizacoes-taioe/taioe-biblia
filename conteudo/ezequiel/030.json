@@ -1,0 +1,129 @@
+{
+ "livro": "ezequiel",
+ "cap": 30,
+ "estado": "em revisão",
+ "atualizado": "2026-12-29",
+ "trechos": [
+  {"id": "1", "titulo": "O dia do Senhor contra o Egito", "de": 1},
+  {"id": "2", "titulo": "O braço quebrado do faraó", "de": 20}
+ ],
+ "texto": [
+  {"s": "O dia do Senhor contra o Egito"},
+  {"v": 1, "t": "A palavra do Senhor me foi dirigida:"},
+  {"v": 2, "l": ["Filho do homem, profetiza e dize: Assim diz o Senhor Deus:", "Gemei: Ai daquele dia!"], "np": 1},
+  {"v": 3, "l": ["Pois está perto o dia,", "está perto o dia do Senhor,", "dia de nuvens;", "será o tempo das nações."]},
+  {"v": 4, "l": ["A espada virá contra o Egito,", "e haverá terror na Etiópia,", "quando caírem os feridos no Egito,", "quando levarem as suas riquezas", "e caírem em ruínas os seus alicerces."], "np": 1},
+  {"v": 5, "l": ["A Etiópia, Fut e Lud,", "toda a mistura de povos, e Cub,", "e os filhos da terra da aliança", "cairão com eles pela espada."]},
+  {"v": 6, "l": ["Assim diz o Senhor:", "Cairão os que apoiam o Egito,", "e o orgulho do seu poder será abatido;", "desde Magdol até Siene", "cairão nele pela espada,", "oráculo do Senhor Deus."], "np": 1},
+  {"v": 7, "t": "Serão devastados no meio dos países desolados, e as suas cidades estarão no meio das cidades desertas;"},
+  {"v": 8, "t": "e saberão que eu sou o Senhor, quando eu puser fogo no Egito e todos os que o ajudam forem esmagados."},
+  {"v": 9, "t": "Naquele dia sairão mensageiros da minha parte, em navios, para aterrorizar a Etiópia confiante; e haverá entre eles terror no dia do Egito; pois eis que ele vem.", "np": 1},
+  {"v": 10, "t": "Assim diz o Senhor Deus: Farei cessar a multidão do Egito pela mão de Nabucodonosor, rei da Babilônia.", "np": 1},
+  {"v": 11, "t": "Ele e o seu povo com ele, os mais violentos das nações, serão trazidos para destruir a terra; desembainharão as espadas contra o Egito e encherão a terra de mortos."},
+  {"v": 12, "t": "Secarei os canais do Nilo e venderei a terra às mãos de homens maus; devastarei a terra e tudo o que ela contém pela mão de estrangeiros. Eu, o Senhor, falei."},
+  {"v": 13, "l": ["Assim diz o Senhor Deus:", "Destruirei os ídolos", "e farei desaparecer de Mênfis os falsos deuses;", "não haverá mais príncipe", "na terra do Egito,", "e espalharei o terror na terra do Egito."], "np": 1},
+  {"v": 14, "l": ["Devastarei a terra de Patros,", "porei fogo em Tânis", "e executarei os meus julgamentos em Nô."]},
+  {"v": 15, "t": "Derramarei o meu furor sobre Sin, a fortaleza do Egito, e exterminarei a multidão de Nô."},
+  {"v": 16, "t": "Porei fogo no Egito; Sin se contorcerá de dor como a mulher que dá à luz, Nô será arrombada, e Mênfis terá inimigos em pleno dia."},
+  {"v": 17, "t": "Os jovens de Heliópolis e de Bubástis cairão pela espada, e as próprias cidades irão para o cativeiro."},
+  {"v": 18, "t": "Em Táfnis o dia escurecerá, quando eu quebrar ali os jugos do Egito e acabar nela o orgulho do seu poder; uma nuvem a cobrirá, e as suas filhas irão para o cativeiro."},
+  {"v": 19, "t": "Executarei os meus julgamentos no Egito, e saberão que eu sou o Senhor."},
+  {"s": "O braço quebrado do faraó"},
+  {"v": 20, "t": "No décimo primeiro ano, no primeiro mês, no dia sete do mês, a palavra do Senhor me foi dirigida:"},
+  {"v": 21, "t": "Filho do homem, quebrei o braço do faraó, rei do Egito, e eis que não foi enfaixado para ser curado, nem envolvido em ataduras e faixas, para que recobre a força e possa empunhar a espada."},
+  {"v": 22, "t": "Por isso assim diz o Senhor Deus: Eis que estou contra o faraó, rei do Egito; quebrarei os seus braços, o que está forte e o que já está quebrado, e farei cair a espada da sua mão.", "np": 1},
+  {"v": 23, "t": "Dispersarei os egípcios entre as nações e os espalharei pelos países."},
+  {"v": 24, "t": "Fortalecerei os braços do rei da Babilônia e porei a minha espada na sua mão; mas quebrarei os braços do faraó, e ele gemerá diante dele como gemem os feridos de morte.", "np": 1},
+  {"v": 25, "t": "Fortalecerei os braços do rei da Babilônia, e os braços do faraó cairão; e saberão que eu sou o Senhor, quando puser a minha espada na mão do rei da Babilônia e ele a estender contra a terra do Egito."},
+  {"v": 26, "t": "Dispersarei os egípcios entre as nações e os espalharei pelos países; e saberão que eu sou o Senhor."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 5, "apos": "aliança", "texto": "Talvez os judeus refugiados no Egito.", "origem": "revista do projeto antigo"},
+  {"id": "n02", "v": 15, "apos": "Nô", "texto": "Sin é Pelúsio, fortaleza na fronteira oriental do Egito; Nô é Tebas, a antiga capital, no sul.", "origem": "revista do projeto antigo"},
+  {"id": "n03", "v": 20, "apos": "mês", "texto": "Em abril de 587 antes de Cristo, depois do fracasso do exército egípcio que tentara socorrer Jerusalém.", "origem": "revista do projeto antigo"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "dia-do-senhor",
+     "titulo": "«Ai daquele dia!»: o dia do Senhor e o juízo de cada um",
+     "versiculos": [2, 3],
+     "itens": [
+      {"id": "teodoreto-ez30-3-nuvem-escuridao", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)", "passagem": "sobre Ez 30,2-3 (PG 81)", "texto": "Chama «dia» ao tempo do castigo, e «nuvem» à escuridão que a desgraça produz nas almas; e «tempo das nações» ao castigo que se abate sobre as nações.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf", "original": "Ἡμέραν καλεῖ τὸν τῆς τιμωρίας καιρόν· νεφέλην δὲ τὸ ἀπὸ τῆς συμφορᾶς ταῖς ψυχαῖς γενόμενον σκότος· καιρὸν δὲ ἐθνῶν ἐκάλεσε τὴν τοῖς ἔθνεσιν ἐπιφερομένην τιμωρίαν."},
+      {"id": "dionisio-ez30-2-o-dia-do-senhor-juizo-de-cada-um", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário a Ezequiel (Enarratio in Ezechielem prophetam)", "passagem": "art. XXXVI, sobre Ez 30,2-3 (sentido místico), p. 557 (Opera omnia, t. 9, Montreuil, 1900)", "texto": "Além disso, no sentido místico, pelo gemido e pelo «ai» do dia do Egito e dos que o auxiliam entendem-se a dor, o tremor e a angústia do mundo no dia do juízo geral, e a de cada um no dia do seu juízo particular.", "link": "https://archive.org/details/operaomniainunum09deni", "original": "Praeterea, juxta mysticum sensum, per ululatum et vae diei AEgypti auxiliatorumque ejus, intelligitur dolor, tremor, atque angustia mundi in die judicii generalis, et uniuscujusque in die sui judicii particularis."}
+     ]
+    },
+    {
+     "id": "terror-na-etiopia",
+     "titulo": "A Etiópia confiante treme com a queda do vizinho",
+     "versiculos": [4, 9],
+     "itens": [
+      {"id": "teodoreto-ez30-4-vizinho-teme", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)", "passagem": "sobre Ez 30,4 (PG 81)", "texto": "O que há de acontecer ao Egito, diz ele, causará também perturbação à Etiópia, pois, sendo vizinha, ela temerá sofrer o mesmo.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf", "original": "Τὰ τῇ Αἰγύπτῳ, φησὶ, συμβησόμενα θόρυβον καὶ τῇ Αἰθιοπίᾳ παρέξει· ὅμορος γὰρ οὖσα ἀγωνιάσει μὴ ταὐτὰ πάθῃ."},
+      {"id": "jeronimo-ez30-9-pavor-provincia-vizinha", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "livro IX, sobre Ez 30,9 (PL 25)", "texto": "Traduzimos por navios, pois assim aprendemos com os hebreus: para que se quebre toda a confiança da Etiópia e, quando a província vizinha for devastada, o pavor se apodere da que está ao lado.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "nos in trieres vertimus; ita enim ab Hebraeis accepimus: ut omnis Aethiopiae fiducia conteratur, et quando fuerit vicina provincia desolata, pavor teneat proximam."}
+     ]
+    },
+    {
+     "id": "os-que-apoiam",
+     "titulo": "«Cairão os que apoiam o Egito»: os que consentem no mal",
+     "versiculos": [6, 8],
+     "itens": [
+      {"id": "jeronimo-ez30-6-apoios-do-egito", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "livro IX, sobre Ez 30,5-8 (PL 25)", "texto": "E, para sabermos que todos esses povos estiveram em auxílio do Egito, o mostra a frase seguinte: «Cairão os que apoiam o Egito», ou os sustentáculos do Egito, isto é, os aliados.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Et ut sciremus has omnes gentes fuisse in auxilio Aegypti, sequens sermo demonstrat: Et corruent fulcientes Aegyptum, sive sustentacula Aegypti, id est, socii,"},
+      {"id": "dionisio-ez30-6-os-que-apoiam-o-mal-caem-juntos", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário a Ezequiel (Enarratio in Ezechielem prophetam)", "passagem": "art. XXXVI, sobre Ez 30,6 (sentido místico), p. 557 (Opera omnia, t. 9, Montreuil, 1900)", "texto": "«Cairão os que apoiam o Egito», isto é: perecerão os que instigam e favorecem o mal. Pois não são dignos de morte só os que o praticam, mas também os que consentem com os que o praticam.", "link": "https://archive.org/details/operaomniainunum09deni", "original": "Et corruent fulcientes Aegyptum, id est, instigatores ac fautores malorum peribunt. Non enim solum morte digni sunt qui faciunt, sed etiam qui consentiunt facientibus."}
+     ]
+    },
+    {
+     "id": "canais-secos",
+     "titulo": "A terra devastada e os canais secos",
+     "versiculos": [10, 11, 12],
+     "itens": [
+      {"id": "teodoreto-ez30-10-mais-crueis", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)", "passagem": "sobre Ez 30,10-12 (PG 81)", "texto": "Aos babilônios, diz ele, mais cruéis que todas as nações, entregarei o Egito, de modo que toda a terra deles se encha de mortes e os rios fiquem sem os que moravam às suas margens.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf", "original": "Τοῖς τῶν ἐθνῶν, φησὶν, ἁπάντων ὠμοτέροις Βαβυλωνίοις παραδώσω τὴν Αἴγυπτον, ὥστε πᾶσαν αὐτῶν τὴν γῆν πληρωθῆναι σφαγῶν, καὶ τοὺς ποταμοὺς ἐρήμους γενέσθαι τῶν παροικούντων·"},
+      {"id": "dionisio-ez30-12-rios-secos-sabedoria-do-seculo", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário a Ezequiel (Enarratio in Ezechielem prophetam)", "passagem": "art. XXXVI, sobre Ez 30,12 (sentido místico), p. 557 (Opera omnia, t. 9, Montreuil, 1900)", "texto": "«Secarei os canais dos rios», isto é: reprovarei a sabedoria deste século e condenarei as torrentes da eloquência vazia.", "link": "https://archive.org/details/operaomniainunum09deni", "original": "Et faciam alveos fluminum aridos, id est, sapientiam hujus saeculi reprobabo, atque inanis eloquentiae fluenta damnabo."}
+     ]
+    },
+    {
+     "id": "idolos-de-menfis",
+     "titulo": "«Destruirei os ídolos»: Cristo entra no Egito",
+     "versiculos": [13],
+     "itens": [
+      {"id": "jeronimo-isaias19-ez30-13-idolos-cristo-egito", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Isaías (Commentaria in Isaiam)", "passagem": "livro V, sobre Is 19,1, com Ez 30,13 (PL 24)", "texto": "Fala ameaçando o próprio Egito: não será por meio de anjos, mas o próprio Senhor virá sobre uma nuvem leve, isto é, veloz, e entrará no Egito, para que os ídolos do Egito tremam, […] e se cumpra a profecia de Ezequiel: «Destruirei os ídolos e farei desaparecer de Mênfis os falsos deuses». […] Alguns referem toda esta profecia aos tempos do Salvador, quando ele entrou sobre uma nuvem leve, isto é, no corpo humano que tinha assumido da Virgem, sem o peso de nenhuma semente humana; ou então foi trazido por uma nuvem leve, isto é, por um corpo virginal, e à sua entrada todos os demônios estremeceram, e então se deu a primeira queda dos ídolos, que não suportaram a presença do Senhor.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInIs", "original": "ad ipsam comminans Aegyptum loquitur, quod nequaquam per Angelos, sed ipse Dominus veniat super nubem levem, id est, velocem, et ingrediatur Aegyptum, et idola Aegypti contremiscant, [...] et Ezechielis [...] vaticinium compleatur: Disperdam simulacra, et cessare faciam idola de Memphis. [...] Quidam totam hanc prophetiam ad Salvatoris tempora referunt, quando ingressus est super nubem levem, id est, corpus humanum, quod ex Virgine assumpserat, nullo humanae commixtionis semine praegravatum: sive quod a nube levi portatus sit, id est, corpore Virginali, et ad ingressum ejus omnes daemones contremuerint, tuncque prima idolorum ruina fuerit, praesentiam Domini ferre non sustinens."},
+      {"id": "afonso-conduta-ez30-13-idolos-calados-no-natal", "autor": "Santo Afonso Maria de Ligório", "sobre": "bispo de Sant'Agata dei Goti (1696–1787), fundador dos Redentoristas, Doutor da Igreja", "obra": "Conduta admirável da Divina Providência (Condotta ammirabile della Divina Provvidenza)", "passagem": "n. 29 (Opera omnia italiana, IntraText)", "texto": "Sinal também muito notável foi o que predisseram Isaías e Ezequiel sobre o silêncio que os ídolos haviam de guardar quando nascesse Jesus Cristo. Isaías escreveu: «Os ídolos serão totalmente despedaçados, e entrarão nas cavernas dos rochedos e nas fendas da terra». E Ezequiel escreveu: «Assim diz o Senhor Deus: Destruirei os ídolos e farei desaparecer de Mênfis os falsos deuses».", "link": "https://www.intratext.com/IXT/ITASA0000/_PBE.HTM#401", "original": "Segno anche molto notabile fu quello che predissero Isaia ed Ezechiele del silenzio che doveano tenere gl'idoli nascendo Gesù Cristo. Isaia, 2. 18. et 19., scrisse: Et idola penitus conterentur; et introibunt in speluncas petrarum et in voragines terrae. Ed Ezechiele, 30. 13., scrisse: Haec dicit Dominus Deus: Et disperdam simulacra et cessare faciam idola de Memphis"},
+      {"id": "dionisio-ez30-13-idolos-da-imaginacao", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário a Ezequiel (Enarratio in Ezechielem prophetam)", "passagem": "art. XXXVI, sobre Ez 30,13 (sentido místico), p. 557 (Opera omnia, t. 9, Montreuil, 1900)", "texto": "«Destruirei os ídolos», isto é, as vãs imaginações dos maus, todas as ficções e as fantasias impuras, das quais São João ensina a guardar-se, dizendo: «Filhinhos, guardai-vos dos ídolos».", "link": "https://archive.org/details/operaomniainunum09deni", "original": "Et disperdam simulacra, id est vanas pravorum imaginationes, et universa figmenta, atque immunda phantasmata: de quibus docet B. Joannes cavendum, Filioli (inquiens) custodite vos a simulacris."}
+     ]
+    },
+    {
+     "id": "dia-escurecido",
+     "titulo": "O dia escurecido em Táfnis: a desgraça que ensina",
+     "versiculos": [18, 19],
+     "itens": [
+      {"id": "teodoreto-ez30-18-trevas-da-desgraca", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)", "passagem": "sobre Ez 30,18 (PG 81)", "texto": "Os que caem em desgraças não veem a luz do mesmo modo: o dia lhes parece mais sombrio que qualquer escuridão.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf", "original": "Οἱ γὰρ κακοῖς περιπίπτοντες οὐχ ὁμοίως ὁρῶσι τὸ φῶς, ἀλλὰ σκότου παντὸς ζοφωδεστέραν ὑπολαμβάνουσι τὴν ἡμέραν."},
+      {"id": "teodoreto-ez30-19-conhecer-o-senhor", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)", "passagem": "sobre Ez 30,19 (PG 81)", "texto": "Permitirei, diz ele, que tudo isso aconteça, para que também os egípcios aprendam a não se ensoberbecer de si mesmos, mas a reconhecer o meu senhorio.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf", "original": "Ταῦτα γὰρ, φησὶν, ἅπαντα γενέσθαι συγχωρήσω, ἵνα καὶ οἱ Αἰγύπτιοι μάθωσι μὴ ἐφ' ἑαυτοῖς μέγα φρονεῖν, ἀλλὰ τὴν ἐμὴν δεσποτείαν γνωρίζειν."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "braco-quebrado",
+     "titulo": "O braço quebrado do faraó: a força que não se cura",
+     "versiculos": [21, 22],
+     "itens": [
+      {"id": "dionisio-ez30-21-o-braco-quebrado-sem-ataduras", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário a Ezequiel (Enarratio in Ezechielem prophetam)", "passagem": "art. XXXVI, sobre Ez 30,21 (Opera omnia, t. 9, Montreuil, 1900)", "texto": "Deus, na sua suma sabedoria, fala do poder do rei do Egito em metáfora, sob a figura e o nome do braço do corpo: se ele, quebrado, não é envolvido em faixas e tratado como pede a medicina, não volta à antiga força. Assim também o poder do faraó, porque, derrubado, não foi restaurado por ninguém, pereceu sem remédio.", "link": "https://archive.org/details/operaomniainunum09deni", "original": "Loquitur supersapiens Deus de potestate regis AEgypti metaphorice, sub proprietate et nomine brachii corporalis: quod si confractum, non obvolvatur pannis, medicinaliterque tractetur, ad pristinum robur non redit. Ita et Pharaonis potestas, quia dejecta, ab homine reparata non est, irreparabiliter periit"},
+      {"id": "teodoreto-ez30-21-remedios-penitencia", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)", "passagem": "sobre Ez 30,21 (PG 81)", "texto": "Infligi-lhe, diz ele, um castigo moderado, e ele não quis usar os remédios da penitência para recuperar o poder de antes.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf", "original": "Μετρίαν, φησὶν, ἐπήγαγον αὐτῷ τιμωρίαν, καὶ οὐκ ἠθέλησε τοῖς τῆς μετανοίας χρήσασθαι φαρμάκοις ἵνα πάλιν τῆς προτέρας ἐπιλάβηται δυναστείας."},
+      {"id": "jeronimo-ez30-22-braco-dos-perseguidores", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "livro IX, sobre Ez 30,22 (PL 25)", "texto": "No braço entende o vigor e a força, pois diz a Escritura: «Quebra o braço do pecador e do malvado». Esse braço é quebrado nos nossos adversários quando eles bem nos perseguem, mas não conseguem nos esmagar.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "In brachio autem robur accipe et fortitudinem, dicente Scriptura: Contere brachium peccatoris et maligni. Quod conteritur in adversariis nostris, quando nos persequuntur quidem, sed opprimere nequeunt."}
+     ]
+    },
+    {
+     "id": "espada-na-mao-do-rei",
+     "titulo": "A espada na mão do rei da Babilônia",
+     "versiculos": [22, 23, 24, 25, 26],
+     "itens": [
+      {"id": "jeronimo-ez30-21-braco-sem-faixa", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "livro IX, sobre Ez 30,21-22 (PL 25)", "texto": "Por isso o Deus clemente e misericordioso quebra de novo o seu braço, ou os seus braços, para que a espada lhe caia de todo da mão, e o Egito seja disperso entre as nações e espalhado pelos países.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Idcirco clemens et misericors Deus rursum comminuit brachium ejus, sive brachia, ut penitus cadat gladius de manu ejus, et in gentes Aegyptus dispergatur, et ventiletur in terras."},
+      {"id": "jeronimo-ez30-24-espada-ao-mais-forte", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "livro IX, sobre Ez 30,24-26 (PL 25)", "texto": "E, para salvar os servos de Deus, o rei da Babilônia muitas vezes se levanta contra o faraó, para que o poderoso seja oprimido por um mais poderoso e os maus sejam entregues a outros piores: Deus fortalece os braços dos piores para que aquele que foi libertado saiba que ele é o Senhor.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Et pro salute servorum Dei adversus Pharaonem rex Babylonis saepe consurgit, ut potentem opprimat potentior, et mali tradantur pejoribus, confortante Deo brachia pessimorum, ut sciat qui liberatus est, quod ipse sit Dominus:"}
+     ]
+    }
+   ]
+  }
+ }
+}

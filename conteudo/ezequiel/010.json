@@ -1,0 +1,121 @@
+{
+ "livro": "ezequiel",
+ "cap": 10,
+ "estado": "em revisão",
+ "atualizado": "2026-12-29",
+ "trechos": [
+  {"id": "1", "titulo": "As brasas espalhadas sobre a cidade", "de": 1},
+  {"id": "2", "titulo": "Os querubins e as rodas", "de": 8},
+  {"id": "3", "titulo": "A glória do Senhor deixa o templo", "de": 18}
+ ],
+ "texto": [
+  {"s": "As brasas espalhadas sobre a cidade"},
+  {"v": 1, "t": "Olhei, e eis que sobre o firmamento que estava acima da cabeça dos querubins apareceu algo como pedra de safira, algo semelhante a um trono."},
+  {"v": 2, "t": "E o Senhor disse ao homem vestido de linho: Entra no meio das rodas, debaixo do querubim, enche as mãos de brasas de fogo que estão entre os querubins e espalha-as sobre a cidade. E ele entrou diante dos meus olhos.", "np": 1},
+  {"v": 3, "t": "Os querubins estavam do lado direito do templo quando o homem entrou, e a nuvem encheu o átrio interior."},
+  {"v": 4, "t": "A glória do Senhor se elevou de cima do querubim em direção ao limiar do templo; o templo se encheu da nuvem, e o átrio ficou cheio do esplendor da glória do Senhor."},
+  {"v": 5, "t": "O ruído das asas dos querubins se ouvia até o átrio exterior, como a voz do Deus Todo-Poderoso quando fala."},
+  {"v": 6, "t": "Quando o Senhor ordenou ao homem vestido de linho: Toma fogo do meio das rodas, do meio dos querubins, ele entrou e ficou de pé junto de uma roda;", "np": 1},
+  {"v": 7, "t": "e um querubim estendeu a mão, do meio dos querubins, para o fogo que estava entre os querubins, tomou dele e o pôs nas mãos do homem vestido de linho, que o recebeu e saiu."},
+  {"s": "Os querubins e as rodas"},
+  {"v": 8, "t": "Apareceu nos querubins algo semelhante a uma mão humana debaixo das suas asas,"},
+  {"v": 9, "t": "e olhei: eis que havia quatro rodas ao lado dos querubins, uma roda ao lado de cada querubim; e o aspecto das rodas era como o brilho da pedra de crisólito;"},
+  {"v": 10, "t": "quanto ao seu aspecto, as quatro tinham a mesma forma, como se uma roda estivesse dentro da outra."},
+  {"v": 11, "t": "Quando se moviam, iam nas quatro direções, sem se voltarem ao andar; mas para onde se dirigia a primeira, as outras a seguiam, sem se voltarem ao andar."},
+  {"v": 12, "t": "Todo o seu corpo, as costas, as mãos, as asas e as rodas estavam cheios de olhos ao redor, nas quatro."},
+  {"v": 13, "t": "Quanto às rodas, ouvi que as chamavam: Turbilhão."},
+  {"v": 14, "t": "Cada um tinha quatro faces: a primeira era face de querubim, a segunda, face de homem, a terceira, face de leão, e a quarta, face de águia."},
+  {"v": 15, "t": "E os querubins se elevaram: eram os mesmos seres vivos que eu tinha visto junto ao rio Cobar."},
+  {"v": 16, "t": "Quando os querubins andavam, as rodas andavam ao lado deles; e quando os querubins levantavam as asas para se elevar da terra, as rodas não se afastavam deles, mas permaneciam ao seu lado."},
+  {"v": 17, "t": "Quando eles paravam, elas paravam; e quando se elevavam, elas se elevavam com eles; pois o espírito dos seres vivos estava nelas."},
+  {"s": "A glória do Senhor deixa o templo"},
+  {"v": 18, "t": "A glória do Senhor saiu de sobre o limiar do templo e parou sobre os querubins;"},
+  {"v": 19, "t": "os querubins levantaram as asas e se elevaram da terra diante dos meus olhos; saíram, e as rodas com eles; e pararam à entrada da porta oriental da casa do Senhor; e a glória do Deus de Israel estava sobre eles, no alto."},
+  {"v": 20, "t": "Eram os mesmos seres vivos que eu tinha visto debaixo do Deus de Israel, junto ao rio Cobar, e reconheci que eram querubins."},
+  {"v": 21, "t": "Cada um tinha quatro faces e cada um tinha quatro asas, e debaixo das asas havia algo semelhante a mãos humanas;"},
+  {"v": 22, "t": "e as suas faces eram semelhantes às faces que eu tinha visto junto ao rio Cobar. Cada um andava para a frente."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 14, "apos": "querubim", "texto": "Na primeira visão, junto ao rio Cobar, era uma face de touro.", "origem": "projeto antigo, revista"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "trono",
+     "titulo": "O trono de safira e a glória no limiar do templo",
+     "versiculos": [1, 4],
+     "itens": [
+      {"id": "ruperto-ez-10-1-trono-de-safira-cristo-a-direita", "autor": "Ruperto de Deutz", "sobre": "abade beneditino (c. 1075–1129), teólogo", "obra": "Sobre a Trindade e as suas obras (De Trinitate et operibus eius)", "passagem": "sobre Ezequiel, cap. 33, sobre Ez 10,1 (Patrologia Latina)", "texto": "E logo Deus Pai diz a Deus Filho: «Sê exaltado acima dos céus, ó Deus, e sobre toda a terra a tua glória». Dessa exaltação se disse aqui: «E olhei, e eis que no firmamento que estava sobre a cabeça dos querubins apareceu sobre eles algo como pedra de safira, algo semelhante a um trono.» Pois também na visão anterior se disse que este trono de pedra de safira, no firmamento que estava sobre a cabeça dos querubins, ou, como lá se escreveu, «que estava por cima da cabeça dos seres vivos», é o assento à direita do Pai, do qual também Davi diz em espírito: «Disse o Senhor ao meu Senhor».", "link": "https://mlat.uzh.ch/browser/cps_2.RupTui.DeTrEtO", "original": "Et subinde Pater Deus ad Filium Deum: « Exaltare super coelos, Deus, et super omnem terram gloria tua. » De illa exaltatione hic dictum est: « Et vidi, et ecce in firmamento, quod erat super caput cherubim, quasi lapis sapphirus, quasi species similitudinis solii apparuit super ea. » Nam et in praecedenti visione dictum est, solum hoc ex lapide sapphiro, in firmamento, quod erat super caput cherubim, sive ut illic scriptum est, « quod erat imminens capiti animalium, » consessus dexterae Patris, de quo et David in spiritu dicit: « Dixit Dominus Domino meo"},
+      {"id": "teodoreto-ez-10-4-a-gloria-da-lugar-a-ordem", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)", "passagem": "sobre Ez 10,4 (PG 81)", "texto": "Tendo ordenado que se tomassem as brasas e se espalhassem sobre a cidade, parece de certo modo retirar-se, dando lugar ao que recebera a ordem para fazer o que lhe fora mandado.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf", "original": "Ἐπειδὴ γὰρ προσέταξε ληφθῆναι τοὺς ἄνθρακας, καὶ σκεδασθῆναι κατὰ τῆς πόλεως, ὑποχωρεῖν πως δοκεῖ, χώραν διδοὺς τῷ προσταχθέντι ποιῆσαι τὸ κελευσθέν·"}
+     ]
+    },
+    {
+     "id": "brasas-castigo",
+     "titulo": "As brasas sobre a cidade: o fogo que castiga e purifica",
+     "versiculos": [2, 6, 7],
+     "itens": [
+      {"id": "jeronimo-ez-10-2-brasas-que-purificam-ou-castigam", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "livro III, sobre Ez 10,2 (PL 25)", "texto": "Só se deve notar que em Isaías, que tinha pecado apenas na palavra e dissera ter os lábios impuros, uma só brasa é tomada com a tenaz para purificá-lo. Aqui, porém, como a cidade estava cheia de iniquidade, e, depois dos castigos, de cadáveres de mortos, tomam-se muitas brasas de fogo, e não com uma das mãos, mas com ambas, para que Jerusalém inteira seja purificada.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Hoc tantum notandum est, quod in Isaia, qui tantum in sermone peccaverat, et immunda labia habere se dixerat, ad purgandum unus forcipe carbo comprehenditur. Hic vero quia erat civitas plena iniquitate, et post supplicia cadaveribus mortuorum, plures assumuntur carbones ignis, et non una manu, sed ambabus, ut omnis purgetur Jerusalem."},
+      {"id": "lapide-ez10-2-anjo-que-salva-tambem-castiga", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao profeta Ezequiel (Commentaria in Ezechielem prophetam)", "passagem": "sobre Ez 10,2 (Paris, Vivès, t. XII, 1866)", "texto": "O mesmo Anjo que marcou e libertou os piedosos no capítulo anterior, versículo 4, recebe aqui a ordem de ferir os ímpios, incendiando a cidade ímpia deles. Com efeito, é ofício dos anjos cumprir as ordens de Deus, tanto ao punir os maus como ao premiar os bons; e nem por isso se mancham a piedade e a santidade dos anjos.", "link": "https://archive.org/details/commentariainscr12lapi", "original": "idem, scilicet Angelus, qui pios signavit et liberavit, cap. praeced., vers. 4; hic impios jubetur plectere, impiam eorum urbem comburendo. Angelorum enim munus est Dei jussa exsequi, tam in puniendo malos , quam in praemiando bonos; nec per hoc inquinatur angelorum pietas et sanctitas."},
+      {"id": "jeronimo-ez-10-7-o-que-a-escritura-cala", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "livro III, sobre Ez 10,6-7 (PL 25)", "texto": "Ele recebeu o fogo e saiu; e, contudo, a Escritura não diz o que fez depois de sair, para deixar a narração de uma coisa triste antes à nossa inteligência que pô-la diante dos olhos.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Qui accipiens egressus est; et tamen Scriptura non dicit, egressus quid fecerit: ut tristis rei narrationem intelligentiae potius nostrae relinqueret, quam oculis subjiceret."}
+     ]
+    },
+    {
+     "id": "brasas-caridade",
+     "titulo": "As brasas nas mãos: o Corpo do Senhor e o fogo da caridade",
+     "versiculos": [2, 7],
+     "itens": [
+      {"id": "efrem-ez-10-7-as-brasas-e-o-corpo-do-senhor", "autor": "Santo Efrém, o Sírio (atribuído)", "sobre": "diácono de Edessa (c. 306–373), Doutor da Igreja; glosas da cadeia siríaca, de atribuição incerta", "obra": "Explicação sobre Ezequiel (In Ezechielem prophetam explanatio; atribuída), em tradução latina", "passagem": "sobre Ez 10,7 (J. S. Assemani, Opera omnia, syr. et lat., t. II, Roma, 1740)", "texto": "Por sua vez, estas brasas, e o homem vestido de linho que as retira e as derrama sobre o povo, foram figura dos sacerdotes de Deus, por meio dos quais se distribuem as brasas do Corpo vivo e vivificante de nosso Senhor. E quando o outro, o anjo, estende a mão, recolhe as brasas e logo as entrega ao homem vestido de linho, dá a entender o mistério: não é o próprio sacerdote que pode fazer do pão o Corpo, mas outro, e este é o Espírito Santo; o sacerdote, pois, como mediador, apenas levanta as mãos e oferece com os lábios preces e orações, como um servo suplicante.", "link": "https://archive.org/details/assemani-et-alii-1732-1746-ephraem-syri-opera-omnia-syr-2", "original": "Rursùs istæ prunæ lineisque amictus vir illas extrahens, & super populum profundens, figura fuit Dei Sacerdotum, per quos prunæ viventis & vivificantis Corporis Domini nostri dispensantur; porrò dum alter Angelus manum porrigit, prunas legit, & viro lineis induto mox tradit, mysterium innuit, non ab ipso Sacerdote ex pane, fieri posse Corpus, sed ab alio; hic autem est Spiritus Sanctus; Sacerdotem itaque velut mediatorem solummodò manus attollere, labiisque preces & orationes, quasi supplicem servum offerre"},
+      {"id": "tomas-romanos15-ez10-2-brasas-caridade-de-quem-corrige", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário aos Romanos (Super Romanos)", "passagem": "cap. 15, lição 2 (Corpus Thomisticum)", "texto": "Ora, para alguém admoestar retamente requerem-se duas coisas, das quais a primeira é que não admoeste por ódio ou ira, mas por amor, conforme o Salmo 140,6: «O justo me corrigirá com misericórdia». E Gálatas 6,1: «Vós, que sois espirituais, corrigi esse tal com espírito de mansidão». E quanto a isso diz: «Porque também vós estais cheios de amor». Ezequiel 10,2: «Enche a tua mão de brasas de fogo que estão entre os querubins», que é o fogo da caridade.", "link": "https://www.corpusthomisticum.org/cro12.html", "original": "Ad hoc autem ut aliquis recte admoneat duo requiruntur, quorum primum est ut non ex odio vel ira, sed ex dilectione moneat secundum illud Ps. CXL, 6: corripiet me iustus in misericordia. Et Gal. VI, 1: vos qui spirituales estis, instruite huiusmodi in spiritu lenitatis. Et quantum ad hoc dicit quoniam et ipsi pleni estis dilectione. Ez. X, 2: imple manum tuam prunis ignis quae sunt inter Cherubim, qui est ignis charitatis."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "maos-e-olhos",
+     "titulo": "Mãos sob as asas e corpos cheios de olhos: a vida dos santos",
+     "versiculos": [8, 11, 12],
+     "itens": [
+      {"id": "gregorio-ez-10-8-maos-debaixo-das-asas-contemplacao", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Comentário moral a Jó (Moralia in Iob)", "passagem": "livro VI, 37, 61, sobre Ez 10,8.21 (Patrologia Latina)", "texto": "Que podemos entender pelas asas dos seres vivos senão as contemplações dos santos, pelas quais voam até as alturas e, deixando as coisas da terra, se sustentam nas do céu? E que entendemos pelas mãos senão as obras? Porque, dilatando-se no amor ao próximo, administram também corporalmente os bens em que abundam. Mas as suas mãos estão debaixo das asas, porque superam as obras da sua ação pela força da contemplação.", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.Morali", "original": "Quid enim per pennas animalium, nisi contemplationes possumus sentire sanctorum, quibus ad summa transvolant, et terrena deserentes, sese in coelestibus librant? Quid per manus, nisi operationes accipimus? Quia cum in proximi amore se dilatant, bona quae praevalent etiam corporaliter administrant. Sed manus eorum sub pennis sunt, quia actionis suae opera virtute contemplationis vincunt."},
+      {"id": "beda-lucas-ez-10-12-cheios-de-olhos-e-o-fariseu", "autor": "São Beda, o Venerável", "sobre": "monge (c. 673–735), Doutor da Igreja", "obra": "Exposição do Evangelho de Lucas (In Lucae Evangelium expositio)", "passagem": "livro V, sobre Lc 18, citando Ez 10,12 (Patrologia Latina)", "texto": "O profeta Ezequiel escreve sobre os seres vivos do céu que lhe foram mostrados: «E todo o corpo estava cheio de olhos ao redor, nos quatro». Os corpos dos seres vivos são descritos cheios de olhos porque as ações dos santos são vigilantes por todos os lados, prevendo os bens para desejá-los e evitando os males com cuidado. Mas nós muitas vezes, enquanto atendemos a umas coisas, acabamos descuidando outras. E onde descuidamos, ali sem dúvida não temos olho. O fariseu teve olho para mostrar abstinência, para exercer a misericórdia, para dar graças a Deus, mas não teve para guardar a humildade.", "link": "https://mlat.uzh.ch/browser/cps_2.Beda.InEvSLu", "original": "Ezechiel propheta de ostensis sibi coeli animalibus scribit. Et totum corpus plenum oculis, in circuitu ipsorum quatuor. Corpora quippe animalium idcirco plena oculis describuntur, quia sanctorum actio ab omni parte circumspecta est, bona desiderabiliter providens, mala solerter cavens. Sed nos saepe, dum aliis rebus intendimus, fit ut alia negligamus. Et ubi negligimus, ibi procul dubio oculum non habemus. Nam ecce Pharisaeus ad exhibendam abstinentiam, ad impendendam misericordiam, ad referendas Deo gratias oculum habuerat, sed ad humilitatis custodiam non habebat."},
+      {"id": "lapide-ez10-11-santos-avancam-sem-voltar-atras", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário ao profeta Ezequiel (Commentaria in Ezechielem prophetam)", "passagem": "sobre Ez 10,11.22 (Paris, Vivès, t. XII, 1866)", "texto": "Em sentido moral, significa que a vida dos santos é avançar, não voltar atrás. Que outra coisa é ela, senão a viagem dos que seguem caminho, dos que navegam, dos que peregrinam, dos que correm no estádio, como diz o Apóstolo em 1 Coríntios 9,24, Hebreus 11,13 e Filipenses 3,13? Nisso vai à nossa frente o nosso guia, Cristo Senhor.", "link": "https://archive.org/details/commentariainscr12lapi", "original": "Tropologice, significat vitam Sanctorum esse progredi, non regredi. Quid enim ipsa est aliud, quam iter proficiscentium? quam navigantium? quam peregrinantium? quam currentium in stadio? ut ait Apostolus I Corinth. ix, 24; Hebr. xi, 13; Philip. iii, 13. Qua in re precedit nos dux noster Christus Dominus"}
+     ]
+    },
+    {
+     "id": "faces-e-rodas",
+     "titulo": "As quatro faces e as rodas que seguem os querubins",
+     "versiculos": [14, 15, 16, 17],
+     "itens": [
+      {"id": "ruperto-mateus-ez-10-15-um-so-ser-vivo-um-so-cristo", "autor": "Ruperto de Deutz", "sobre": "abade beneditino (c. 1075–1129), teólogo", "obra": "Comentário a Mateus (Commentarius in Matthaeum)", "passagem": "livro I, citando Ez 10,14-15 (Patrologia Latina)", "texto": "Vemos as quatro faces de um só ser vivo quando o profeta Ezequiel diz: «A semelhança do rosto dos seres vivos: face de homem e face de leão, face de novilho e face de águia por cima». Pois, embora tenha falado de quatro seres vivos, quer antes de tudo que se entenda um só ser vivo, como muito adiante, depois de dizer: «Uma face era face de querubim, a segunda face era face de homem, na terceira havia face de leão, e na quarta face de águia», acrescenta: «É o ser vivo que eu tinha visto junto ao rio Cobar». O ser vivo é um, um só é Jesus Cristo; as quatro faces, ou quatro seres vivos, são os quatro mistérios já ditos de um só e mesmo Jesus Cristo.", "link": "https://mlat.uzh.ch/browser/cps_2.RupTui.CoInMa8", "original": "ecce quatuor unius animalis facies intuemur, ubi Ezechiel propheta loquitur: « Similitudo vultus animalium, vultus eorum facies hominis et facies leonis, facies vituli et facies aquilae desuper. » Nam, licet quatuor animalia dixerit, in primis tamen animal unum vult intelligi, quemadmodum longe infra, cum dixisset: « Facies una facies cherub; et facies secunda facies hominis; et in tertia facies leonis; et in quarta facies aquilae; ipsum est, ait, animal quod videram juxta flumen Chobar. » Animal unum, unus est Jesus Christus; quatuor facies sive quatuor animalia, quatuor jam dicta sunt unius ejusdemque Jesu Christi sacramenta."},
+      {"id": "teodoreto-ez-10-14-face-do-novilho-primeiro-no-templo", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)", "passagem": "sobre Ez 10,14 (PG 81)", "texto": "E julgo que, por ter tido esta visão no templo, viu posta em primeiro lugar a face do novilho, porque este é tomado como figura do sacerdócio.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf", "original": "Καὶ ἡγοῦμαι, ἐπειδὴ ἐν τῷ ναῷ ταύτην ἑώρα τὴν ὀπτασίαν, διὰ τοῦτο προτεταγμένον εἶδε τοῦ μόσχου τὸ πρόσωπον, ἐπειδὴ εἰς τύπον ἱερωσύνης τοῦτο παρείληπται."},
+      {"id": "teodoreto-ez-10-17-rodas-seguem-sem-ser-arrastadas", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)", "passagem": "sobre Ez 10,16-17 (PG 81)", "texto": "As rodas, diz, seguiam os querubins em tudo: moviam-se com eles quando se moviam, acompanhavam-nos quando voavam e paravam quando eles paravam; não arrastadas por alguma violência, mas fazendo por si mesmas cada uma dessas coisas, pois também elas, espiritualmente, participavam da vida.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf", "original": "Εἵποντο, φησὶ, κατὰ πάντα τοῖς Χερουβὶμ οἱ τροχοὶ, καὶ κινουμένοις συνεκινοῦντο, καὶ πετομένοις ἠκολούθουν, καὶ ἑστώτων εἱστήκεισαν, οὐχ ὑπό τινος βίας συρόμενοι, ἀλλ' αὐτόματοι τούτων ἕκαστον ἐνεργοῦντες· πνευματικῶς γὰρ καὶ αὐτοὶ ζωῆς ἐν μετουσίᾳ ἐτύγχανον."}
+     ]
+    }
+   ]
+  },
+  "3": {
+   "temas": [
+    {
+     "id": "gloria-parte",
+     "titulo": "A glória do Senhor deixa o templo",
+     "versiculos": [18, 19],
+     "itens": [
+      {"id": "jeronimo-ez-10-18-a-protecao-se-retira-aos-poucos", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "livro III, sobre Ez 10,18-19 (PL 25)", "texto": "E aos poucos a proteção de Deus deixou Israel. Primeiro esteve no templo, depois parou no átrio do templo, ou no limiar; e, ao retirar-se ela do templo, a nuvem e a escuridão encheram o interior do templo.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "paulatimque protectio Dei reliquit Israel. Primum fuit in templo, deinde stetit in atrio templi sive limine: qua recedente de templo, nubes et caligo implevit templi penetralia."},
+      {"id": "teodoreto-ez-10-19-a-gloria-levada-nao-circunscreve-deus", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário sobre Ezequiel (Interpretatio in Ezechielem)", "passagem": "sobre Ez 10,18-19 (PG 81)", "texto": "Quem era levada era a glória de Deus, não o próprio Deus, pois ele não pode ser circunscrito, está presente em toda parte e enche todas as coisas; o que era levado era a sua glória, que se manifesta conforme os seus desígnios.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Ezechielem.pdf", "original": "ἐπωχεῖτο δὲ ἡ τοῦ Θεοῦ δόξα, οὐκ αὐτὸς ὁ Θεός· ἀπερίγραπτος γὰρ, καὶ πανταχοῦ παρὼν, καὶ τὰ πάντα πληρῶν· ἀλλ' ἡ τούτου δόξα ἡ πρὸς τὰς οἰκονομίας ἐπιφαινομένη."}
+     ]
+    },
+    {
+     "id": "querubins",
+     "titulo": "Os querubins: a plenitude da ciência e o andar para a frente",
+     "versiculos": [20, 22],
+     "itens": [
+      {"id": "jeronimo-ez-10-20-querubins-plenitude-da-ciencia", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "livro III, sobre Ez 10,20 (PL 25)", "texto": "«Querubins», na nossa língua, é plenitude da ciência: o conhecimento dos mistérios de Deus, e o seu trono e repouso. Por isso se diz no salmo: «Tu, que estás sentado sobre os querubins, manifesta-te». Pois a glória do Senhor sempre se assenta na plenitude da ciência; e manifesta-se quando se mostra que todas as coisas são governadas pela providência, que nada acontece por acaso e que ninguém pode dizer: «O Senhor abandonou a terra, e o Senhor não vê».", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Cherubim in lingua nostra scientiae multitudo est: notitia sacramentorum Dei, et thronus ejus ac requies. Unde et in psalmo dicitur: Qui sedes super Cherubim, manifestare. Semper enim gloria Domini sedet in scientiae multitudine: et tunc manifestatur, quando cuncta regi providentia demonstrantur; nec fortuitu quid fieri, nec dicere quempiam: Dereliquit Dominus terram, et Dominus non videt"},
+      {"id": "jeronimo-ez-10-22-olhar-para-a-frente", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário sobre Ezequiel (Commentaria in Ezechielem)", "passagem": "livro III, sobre Ez 10,22 (PL 25)", "texto": "O olhar dos querubins e o seu desejo é esquecer o que ficou para trás e lançar-se para o que está adiante.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInEz", "original": "Unde et intuitus Cherubim et appetitus eorum, est oblivisci praeteritorum, et in futura se extendere"}
+     ]
+    }
+   ]
+  }
+ }
+}

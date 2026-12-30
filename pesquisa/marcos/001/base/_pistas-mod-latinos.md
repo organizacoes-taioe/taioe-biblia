@@ -1,0 +1,28 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, De civitate Dei, col. 0273 (cc 21364): «Marc. I, 24 (nota de Migne)» (v. 24)
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0216 (cc 7329): «Marci I, 35» (v. 35)
+- Augustinus Hipponensis, Epistulae 185-270 [CSEL], col. 649 (cc 14954): «Marc. 1, 7» (v. 7)
+- Santo Agostinho (354–430): mais 7 lugar(es) que citam ou tratam Mc 1, fora do teto.
+- Ambrosius Mediolanensis, Epistolarum classis I, col. 1025C (cc 21400): «Marc. I, 24» (v. 24)
+- Ambrosius Mediolanensis, De benedictionibus patriarcharum, col. 0681B (cc 6952): «Marc. I, 10» (v. 10)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1096B (cc 6956): «Marc. I, 11» (v. 11)
+- Santo Ambrósio (c. 340–397): mais 2 lugar(es) que citam ou tratam Mc 1, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Malachiam, col. 1564B (cc 7178): «Marc. I, 2 (nota de Migne)» (v. 2)
+- Hieronymus Stridonensis, Commentaria in Malachiam, col. 1564C (cc 7178): «Marc. I, 4» (v. 4)
+- Hieronymus Stridonensis, Commentaria in Ezechielem, col. 0131B (cc 21347): «Marc. I, 8 (nota de Migne)» (v. 8)
+- São Jerônimo (c. 347–420), fora do comentário: mais 3 lugar(es) que citam ou tratam Mc 1, fora do teto.
+- Gregorius I, Commentarii in librum I Regum, col. 0243C (cc 21352): «Marc. I, 14» (v. 14)
+- Gregorius I, Moralia, col. 0604B (cc 21427): «Marc. I, 4» (v. 4)
+- Gregorius I, Commentarii in librum I Regum, col. 0466C (cc 21352): «Marc. I, 11 (nota de Migne)» (v. 11)
+- São Gregório Magno (c. 540–604): mais 1 lugar(es) que citam ou tratam Mc 1, fora do teto.
+- Hilarius Pictaviensis, De Trinitate, col. 0178C (cc 6871): «Marc., I, 11 (nota de Migne)» (v. 11)
+- Leo I, Epistolae, col. 1184C (cc 7630): «Marc. I, 11» (v. 11)
+- Tertullianus, Ad martyres, col. 0623A (cc 40): «Marc, I»
+- Bernardus Claraevallensis, In die sancto Paschae, col. 0279C (cc 11230): «Marc. I, 7 (nota de Migne)» (v. 7)
+- Bernardus Claraevallensis, In nativitate S. Joannis Baptistae, col. 0402D (cc 11240): «Marc. I, 7 (nota de Migne)» (v. 7)
+- Bernardus Claraevallensis, De consideratione, col. 0801A (cc 21366): «Marc. I, 7» (v. 7)
+- Cassiodorus Vivariensis, Expositio in Psalterium, col. 0387B (cc 21404): «Marc. I, 35» (v. 35)
+- Beda, De templo Salomonis, col. 0795A (cc 8464): «Marc. I (nota de Migne)» (v. 1)
+- Maximus Taurinensis, Sermones, col. 0657D (cc 7653): «Marc. I (nota de Migne)» (v. 2)
+- Outros Padres latinos (vários): mais 11 lugar(es) que citam ou tratam Mc 1, fora do teto.

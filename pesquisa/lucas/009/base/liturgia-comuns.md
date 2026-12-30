@@ -1,0 +1,30 @@
+# Liturgia: Lucas 9 nos comuns, santos, defuntos e rituais
+- Autor: Liturgia da Igreja
+- Obra: Lecionário (comuns, defuntos, santoral, rituais, votivas)
+- Passagem: Lc 9; 18 indicação(ões)
+- Edição: tabelas de Felix Just, S.J.
+- Fonte: https://catholic-resources.org/Lectionary/ (tabelas 2002USL)
+- Cobre: indicações de uso
+- Oriental: não
+- Língua: en
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/lc-mod-igreja.py
+- Uso: só base litúrgica
+
+- **1998USL-Solemnities**: 6/18/28 | 169 | Body & Blood / Corpus Christi - C | Gen 14:18-20 | Ps 110:1, 2, 3, 4 | 1 Cor 11:23-26 | John 6:51 | Luke 9:11b-17
+- **1998USL-Solemnities**: 614 | Aug 6: The Transfiguration of the Lord | f | Dan 7:9-10, 13-14 | Ps 97:1-2, 5-6, 9 | 2 Pet 1:16-19 | A: Matt 17:1-9 B: Mark 9:2-10 C: Luke 9:28b-36 | 2000, 2006, 2017, 2023, 2028 , 2034, 2045
+- **2002USL-Masses-Commons**: 713-718: Common of Martyrs | 713: Reading I from the OT 1) 2 Chron 24:18-22 2) 2 Macc 6:18, 21, 24-31 3) 2 Macc 7:1-2, 9-14 4) 2 Macc 7:1, 20-23, 27b-29 5) Wis 3:1-9 6) Sir 51:1-8 714: Reading I from the NT during Easter 1) Acts 7:55-60 2) Rev 7:9-17
+- **2002USL-Masses-Commons**: 737-742: Common of Holy Men and Women | 737: Reading I from the OT 1) Gen 12:1-4a 2) Lev 19:1-2, 17-18 3) Deut 6:3-9 4) Deut 10:8-9 5) 1 Kgs 19:4-9a, 11-15a 6) 1 Kgs 19:16b, 19-21 7) Tob 8:4b-8 (Vulg. 8:5-7) 8) Tob 12:6-14a (Vulg. 12:6-13) 9) Jdt 8:2
+- **2002USL-Masses-Rituals**: 785-789: 2. Institution of Acolytes | 785: 1) Gen 14:18-20 2) Exod 16:2-4, 12-15 3) Exod 24:3-8 4) Deut 8:2-3, 14b-16a 5) 1 Kgs 19:4-8 6) Prov 9:1-6 | 786: 1) Acts 2:42-47 2) Acts 10:34a, 37-43 3) 1 Cor 10:16-17 4) 1 Cor 11:23-26 5) Heb 9:11-15 | 787
+- **2002USL-Masses-Rituals**: 811-815: VIII. For the Consecration of Virgins and Religious Profession | 811: 1) Gen 12:1-4a 2) 1 Sam 3:1-10 3) 1 Kgs 19:4-9a, 11-15a 4) 1 Kgs 19:16b, 19-21 5) Cant 2:8-14 6) Cant 8:6-7 7) Isa 44:1-5 8) Isa 61:9-11 9) Jer 31:31-37 10) Hos 2:16, 21-2
+- **2002USL-Masses-Various**: 857-861: 8. For Vocations to Holy Orders or Religious Life | 857: 1) Gen 12:1-4a 2) Exod 3:1-6, 9-12 3) 1 Sam 3:1-10 4) 1 Kgs 19:16b, 19-21 5) Isa 6:1, 6-8 6) Jer 1:4-9 7) Jer 20:7-9 | 858: 1) 2 Cor 5:14-20 2) Phil 3:8-14 3) Heb 5:1-10 | 859: 1) Ps 1
+- **2002USL-Masses-Various**: 867-871: 10. For the Unity of Christians | 867: 1) Deut 30:1-4 2) Ezek 36:24-28 3) Ezek 37:15-19, 21b-22, 26-28 4) Zeph 3:16-20 | 868: 1) 1 Cor 1:10-13 2) Eph 2:19-22 3) Eph 4:1-6 4) Eph 4:30—5:2 5) Phil 2:1-13 6) Col 3:9b-17 7) 1 Tim 2:5-8 8) 1 John
+- **2002USL-Masses-Votives**: 976-981: The Most Holy Eucharist | 976: Reading I from the OT 1) Gen 14:18-20 2) Exod 12:21-27 3) Exod 16:2-4, 12-15 4) Exod 24:3-8 5) Deut 8:2-3, 14b-16a 6) 1 Kgs 19:4-8 7) Prov 9:1-6 977: Reading I from the NT during Easter 1) Acts 2:42-47 2) Acts 
+- **2002USL-Sanctoral**: 527 | Feb. 5 +Feb. 6 - SJ | St. Agatha, virgin and martyr | Mem. | Common of Martyrs, or Common of Virgins | 1 Cor 1:26-31 (#740.2) | Ps 31:3cd-4, 6+8ab, 16bc+17 (#715.1) | x | 1 Pet 4:14 (#717.5) | Luke 9:23-26 (#718.4)
+- **2002USL-Sanctoral**: 553 | April 23 | St. George, martyr | . | Common of Martyrs | Rev 21:5-7 (#714.4) | Ps 126:1bc-2ab, 2cd-3, 4-5, 6 (#715.4) | x | 1 Pet 4:14 (#717.5) | Luke 9:23-26 (#718.4)
+- **2002USL-Sanctoral**: 566 | May 20 | St. Bernardine of Siena, priest | . | Common of Pastors: For Missionaries | Acts 4:8-12 | Ps 40:2+4ab, 7-8a, 8b-9, 10, 11 (#721.3) | x | John 8:12 (#741.8) | Luke 9:57-62 (#742.19)
+- **2002USL-Sanctoral**: 614 | Aug. 6 | The Transfiguration of the Lord | Feast | PROPER | Dan 7:9-10, 13-14 | Ps 97:1-2, 5-6, 9 | 2 Pet 1:16-19 | Matt 17:5c | A: Matt 17:1-9 B: Mark 9:2-10 C: Luke 9:28b-36
+- **2002USL-Sanctoral**: 617 | Aug. 8 | St. Dominic, priest | Mem. | Common of Pastors: For Missionaries, or Common of Holy Men and Women: For Religious | 1 Cor 2:1-10a (#728.2) | Ps 96:1-2a, 2b-3, 7-8a, 10 (#721.5) | x | John 8:12 (#741.8) | Luke 9:57-62 (#742.19)
+- **2002USL-Sanctoral**: 642A | Sept. 20 | St. Andrew Kim Taegon, priest and martyr, St. Paul Chong Hasang, catechist and martyr, and their companions, martyrs | Mem. | Common of Martyrs | Wis 3:1-9, or Rom 8:31b-39 | Ps 126:1bc-2ab, 2cd-3, 4-5, 6 | x | 1 Pet 4:14 | Luke 9:2
+- **2002USL-Sanctoral**: 652 | Oct. 6 | St. Bruno, priest | . | Common of Pastors, or Common of Holy Men and Women: For Religious | Phil 3:8-14 (#740.9) | Ps 1:1-2, 3, 4+6 (#739.1) | x | John 8:12 (#741.8) | Luke 9:57-62 (#742.19)
+- **2002USL-Sanctoral**: 664 | Oct. 23 | St. John of Capistrano, priest | . | Common of Pastors: For Missionaries | 2 Cor 5:14-20 (#722.7) | Ps 16:1b-2a+5, 7-8, 11 (#721.1) | x | John 8:12 (#741.8) | Luke 9:57-62 (#742.19)
+- **2002USL-Sanctoral**: 683 | Nov. 23 | St. Columban, abbot | . | Common of Pastors: For Missionaries, or Common of Holy Men and Women: For Religious | Isa 52:7-10 (#719.5) | Ps 96:1-2a, 2b-3, 7-8a, 10 (#721.5) | x | John 8:12 (#741.8) | Luke 9:57-62 (#742.19)

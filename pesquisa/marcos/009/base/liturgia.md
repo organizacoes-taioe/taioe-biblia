@@ -1,0 +1,23 @@
+# Liturgia: onde Mc 9 é lido
+- Autor: Liturgia da Igreja
+- Obra: Lecionário da Missa (1981) e Ofício das Leituras
+- Passagem: Mc 9: 11 indicação(ões)
+- Edição: tabelas de Felix Just, S.J.
+- Fonte: https://catholic-resources.org/Lectionary/ (tabelas em cache)
+- Cobre: indicações de uso (domingos e férias; o texto é o do próprio Evangelho)
+- Oriental: não
+- Língua: en
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/mc-mod-igreja.py
+- Uso: só base litúrgica
+
+- Lecionário (Index-Sundays.htm): 26-B | 2nd Sunday of Lent: Mark 9:2-10
+- Lecionário (Index-Sundays.htm): 614 | Aug 6: Transfiguration of the Lord (Year B): Mark 9:2-10
+- Lecionário (Index-Sundays.htm): 134-B | 25th Sunday in Ordinary Time: Mark 9:30-37
+- Lecionário (Index-Sundays.htm): 137-B | 26th Sunday in Ordinary Time: Mark 9:38-43, 45, 47-48
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 6, Fri | 1+2 | 339: Mark 8:34—9:1
+- Lecionário (Index-Weekdays.htm): Aug 6: Feast: Transfiguration of the Lord (Year B) | 1+2 | 614: Mark 9:2-10
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 6, Sat | 1+2 | 340: Mark 9:2-13
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 7, Mon | 1+2 | 341: Mark 9:14-29
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 7, Tues | 1+2 | 342: Mark 9:30-37
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 7, Wed | 1+2 | 343: Mark 9:38-40
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 7, Thurs | 1+2 | 344: Mark 9:41-50

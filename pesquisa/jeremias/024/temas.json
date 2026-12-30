@@ -1,0 +1,89 @@
+{
+ "1": [
+  {
+   "id": "dois-cestos",
+   "titulo": "Os dois cestos diante do templo: os exilados e os que ficaram",
+   "versiculos": [
+    1,
+    2,
+    3
+   ],
+   "itens": [
+    "crisostomo-jr24-1-os-que-ficaram-se-gabam",
+    "lapide-jr24-2-fruto-da-tribulacao",
+    "granada-jr24-1-3-duas-sortes"
+   ]
+  },
+  {
+   "id": "figos-na-igreja",
+   "titulo": "Figos bons e ruins: bons e maus cristãos diante de Deus",
+   "versiculos": [
+    2,
+    3
+   ],
+   "itens": [
+    "jeronimo-jr24-2-3-figos-amargos-dentro",
+    "pedro-lombardo-sl-jr24-3-maus-cristaos"
+   ]
+  },
+  {
+   "id": "olhos-para-o-bem",
+   "titulo": "«Porei sobre eles os meus olhos»: o cuidado de Deus no exílio",
+   "versiculos": [
+    5,
+    6
+   ],
+   "itens": [
+    "ambrosio-hex-jr24-5-figos-protegidos",
+    "jeronimo-jr24-5-6-olhos-no-cativeiro"
+   ]
+  },
+  {
+   "id": "edificar-plantar",
+   "titulo": "«Eu os edificarei, eu os plantarei»: Deus refaz quem foi arrancado",
+   "versiculos": [
+    6
+   ],
+   "itens": [
+    "ambrosiaster-quaest-jr24-6-replantar",
+    {
+     "id": "lapide-jr24-6-tres-edificios",
+     "texto": "«Eu os edificarei», isto é, eu lhes darei morada estável, primeiro em Jerusalém, depois na Igreja de Cristo, em terceiro lugar na Jerusalém celeste. Pois o texto se eleva até a Igreja.."
+    }
+   ]
+  },
+  {
+   "id": "coracao",
+   "titulo": "«Eu lhes darei um coração para conhecerem que eu sou o Senhor»",
+   "versiculos": [
+    7
+   ],
+   "itens": [
+    "jeronimo-jr24-7-coracao-vontade-e-obra",
+    "crisostomo-jr24-7-por-que-nao-antes",
+    "tomas-jr24-7-coracao-obediencia",
+    {
+     "id": "joao-paulo-ii-jr24-7-coracao-em-cristo",
+     "texto": "Em Cristo, o Onipotente nos concede um coração capaz de conhecê-lo e de voltar a ele (cf. Jr 24,7) pelo caminho indicado pela «boa nova» de um Deus feito homem para que o homem pudesse tornar-se Deus.."
+    }
+   ]
+  },
+  {
+   "id": "figos-ruins",
+   "titulo": "Os figos ruins: ficar na pátria não é prova de virtude",
+   "versiculos": [
+    8,
+    9,
+    10
+   ],
+   "itens": [
+    "crisostomo-jr24-8-patria-sem-virtude",
+    "teodoreto-jr24-8-10-os-que-fugiram-para-o-egito",
+    {
+     "id": "tomas-jr24-9-proverbio-instrucao",
+     "texto": "«como parábola», numa fala por comparação: o vosso castigo será contado como exemplo; «como provérbio», porque do que vos acontecer se tirará um provérbio para instrução dos outros."
+    }
+   ]
+  }
+ ]
+}

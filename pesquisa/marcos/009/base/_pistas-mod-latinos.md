@@ -1,0 +1,27 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, De doctrina Christiana, col. 0086 (cc 7305): «Marc. IX, 1» (v. 1)
+- Augustinus Hipponensis, Sermones de diversis, col. 1627 (cc 7342): «Marc. IX, 43» (v. 43)
+- Augustinus Hipponensis, De unico baptismo contra Petilianum, col. 0601 (cc 7463): «Marc. IX, 37 (nota de Migne)» (v. 37)
+- Santo Agostinho (354–430): mais 5 lugar(es) que citam ou tratam Mc 9, fora do teto.
+- Ambrosius Mediolanensis, De officiis ministrorum, col. 0083A (cc 6974): «Marc. IX, 8» (v. 8)
+- Hieronymus Stridonensis, Contra Joannem Hierosolymitanum, col. 0380D (cc 7152): «Marc. IX (nota de Migne)» (v. 2)
+- Hieronymus Stridonensis, Commentaria in Malachiam, col. 1576C (cc 7178): «Marc. IX (nota de Migne)» (v. 3)
+- Hieronymus Stridonensis, Commentaria in Naum, col. 1249C (cc 7179): «Marc. IX (nota de Migne)» (v. 43)
+- São Jerônimo (c. 347–420), fora do comentário: mais 10 lugar(es) que citam ou tratam Mc 9, fora do teto.
+- Gregorius I, Homiliae in Ezechielem, col. 0812C (cc 21412): «Marc. IX, 49 (nota de Migne)» (v. 49)
+- Gregorius I, Epistolae, col. 0890B (cc 8064): «Marc. IX, 49 (nota de Migne)» (v. 49)
+- Gregorius I, Epistolae, col. 0473B (cc 8064): «Marc. IX, 49» (v. 49)
+- São Gregório Magno (c. 540–604): mais 7 lugar(es) que citam ou tratam Mc 9, fora do teto.
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0656C (cc 21450): «Marc. IX, 44 (nota de Migne)» (v. 44)
+- Leo I, Epistolae, col. 1007A (cc 7630): «Marc. IX, 41» (v. 41)
+- Leo I, Epistolae, col. 1126B (cc 7630): «Marc. IX, 42» (v. 42)
+- Leo I, Sermones, col. 0439B (cc 7631): «Marc. IX, 28» (v. 28)
+- Bernardus Claraevallensis, De gratia et libero arbitrio, col. 1023B (cc 11198): «Marc. IX, 12» (v. 12)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0540B (cc 11257): «Marc. IX, 22» (v. 22)
+- Bernardus Claraevallensis, Sermones de diversis, col. 0678C (cc 11257): «Marc. IX, 28» (v. 28)
+- São Bernardo de Claraval (1090–1153): mais 4 lugar(es) que citam ou tratam Mc 9, fora do teto.
+- Isidorus Hispalensis, De ordine creaturarum, col. 0946B (cc 8208): «Marc. IX, 45 (nota de Migne)» (v. 45)
+- Joannes Cassianus, Collationes, col. 0715A (cc 7530): «Marci IX» (v. 2)
+- Zeno Veronensis, Tractatus, col. 0271A (cc 6894): «Marc. IX, 22» (v. 22)
+- Outros Padres latinos (vários): mais 4 lugar(es) que citam ou tratam Mc 9, fora do teto.

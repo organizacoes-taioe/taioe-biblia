@@ -1,0 +1,22 @@
+# Liturgia: onde Mc 10 é lido
+- Autor: Liturgia da Igreja
+- Obra: Lecionário da Missa (1981) e Ofício das Leituras
+- Passagem: Mc 10: 10 indicação(ões)
+- Edição: tabelas de Felix Just, S.J.
+- Fonte: https://catholic-resources.org/Lectionary/ (tabelas em cache)
+- Cobre: indicações de uso (domingos e férias; o texto é o do próprio Evangelho)
+- Oriental: não
+- Língua: en
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/mc-mod-igreja.py
+- Uso: só base litúrgica
+
+- Lecionário (Index-Sundays.htm): 140-B | 27th Sunday in Ordinary Time: Mark 10:2-16 or 10:2-12
+- Lecionário (Index-Sundays.htm): 143-B | 28th Sunday in Ordinary Time: Mark 10:17-30 or 10:17-27
+- Lecionário (Index-Sundays.htm): 146-B | 29th Sunday in Ordinary Time: Mark 10:35-45 or 10:42-45
+- Lecionário (Index-Sundays.htm): 149-B | 30th Sunday in Ordinary Time: Mark 10:46-52
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 7, Fri | 1+2 | 345: Mark 10:1-12
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 7, Sat | 1+2 | 346: Mark 10:13-16
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 8, Mon | 1+2 | 347: Mark 10:17-27
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 8, Tues | 1+2 | 348: Mark 10:28-31
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 8, Wed | 1+2 | 349: Mark 10:32-45
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 8, Thurs | 1+2 | 350: Mark 10:46-52

@@ -1,0 +1,23 @@
+# Liturgia: Lucas 4 nos comuns, santos, defuntos e rituais
+- Autor: Liturgia da Igreja
+- Obra: Lecionário (comuns, defuntos, santoral, rituais, votivas)
+- Passagem: Lc 4; 11 indicação(ões)
+- Edição: tabelas de Felix Just, S.J.
+- Fonte: https://catholic-resources.org/Lectionary/ (tabelas 2002USL)
+- Cobre: indicações de uso
+- Oriental: não
+- Língua: en
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/lc-mod-igreja.py
+- Uso: só base litúrgica
+
+- **2002USL-Masses-Commons**: 719-724: Common of Pastors | 719: Reading from the OT 1) Exod 32:7-14 2) Deut 10:8-9 3) 1 Sam 16:1b, 6-13a 4) Isa 6:1-8 5) Isa 52:7-10 6) Isa 61:1-3a 7) Jer 1:4-9 8) Ezek 3:17-21 9) Ezek 34:11-16 720: Reading I from the NT during Easter 1) Acts 13:46
+- **2002USL-Masses-Rituals**: 764-768: 4. Confirmation | 764: 1) Isa 11:1-4ab 2) Isa 42:1-3 3) Isa 61:1-3abcd, 6ab, 8c-9 4) Ezek 36:24-28 5) Joel 2:23a, 26—3:1-3a | 765: 1) Acts 1:3-8 2) Acts 2:1-6, 14, 22b-23, 32-33 3) Acts 8:1bc, 4, 14-17 4) Acts 10:1, 33-34a, 37-44 5) Acts 19:
+- **2002USL-Masses-Rituals**: 770-774: II. For the Conferral of Holy Orders | 770: 1) Num 3:5-9 2) Num 11:11b-12, 14-17, 24-25a 3) Isa 61:1-3a 4) Jer 1:4-9 | 771: 1) Acts 6:1-7b 2) Acts 8:26-40 3) Acts 10:37-43 4) Acts 20:17-18a, 28-32, 36 5) Rom 12:4-8 6) 2 Cor 4:1-2, 5-7 7) 2 C
+- **2002USL-Masses-Rituals**: 775-779: III. For Admission to Candidacy for the Diaconate and the Priesthood | 775: 1) Deut 1:9-14 2) Sir 39:1b, 5-8 3) Isa 6:1-2a, 3-8 4) Jer 1:4-9 | 776: 1) Acts 14:21-23 2) 1 Cor 9:16-19, 22-23 3) 1 Cor 12:4-11 4) 2 Tim 3:10-12, 14-15 | 777: 1) P
+- **2002USL-Masses-Rituals**: 780-784: IV. For the Conferral of Ministries: 1. Institution of Readers | 780: 1) Deut 6:3-9 2) Deut 30:10-14 3) Neh 8:2-4a, 5-6, 8-10 4) Isa 55:10-11 | 781: 1) 1 Cor 2:1-5 2) 2 Tim 3:14-17 3) 2 Tim 4:1-5 4) Heb 4:12-13 5) 1 John 1:1-4 | 782: 1) Ps 1
+- **2002USL-Sanctoral**: 520 | Jan. 26 | Sts. Timothy and Titus, bishops | Mem. | Common of Pastors, except PROPER 1st Reading: | 2 Tim 1:1-8 or Titus 1:1-5 | Ps 96:1-2a, 2b-3, 7-8a, 10 (#721.5) | x | Luke 4:18 (#723.4) | Luke 10:1-9 (#724.8)
+- **2002USL-Sanctoral**: 532 | Feb. 14 +Feb. 15 - SJ | Sts. Cyril, monk, and Methodius, bishop | Mem. | Common of Pastors: For Missionaries, or Common of Holy Men and Women | Acts 13:46-49 (#720.1) | Ps 117:1bc, 2 (#721.8) | x | Luke 4:18 (#723.4) | Luke 10:1-9 (#724.8)
+- **2002USL-Sanctoral**: 556A | April 28 | St. Louis Grignion de Montfort, priest | . | Common of Pastors: For Missionaries | 1 Cor 1:18-25 | Ps 40:2+4ab, 7-8a, 8b-9, 10 | x | Luke 4:18 | Matt 28:16-20
+- **2002USL-Sanctoral**: 581 | June 13 | St. Anthony of Padua, priest and doctor of the Church | Mem. | Common of Pastors, or Common of Doctors of the Church, or Common of Holy Men and Women: For Religious | Isa 61:1-3a (#719.6) | Ps 89:2-3, 4-5, 21-22, 25+27 (#721.4) | x | 
+- **2002USL-Sanctoral**: 612 | Aug. 4 | St. John Mary Vianney, priest | Mem. | Common of Pastors | Ezek 3:17-21 (#719.8) | Ps 117:1bc, 2 (#721.8) | x | Luke 4:18 (#723.4) | Matt 9:35—10:1
+- **2002USL-Sanctoral**: 687 | Dec. 6 | St. Nicholas, bishop | . | Common of Pastors | Isa 6:1-8 (#719.4) | Ps 40:2+4ab, 7-8a, 8b-9, 10 (#721.3) | x | Luke 4:18 (#723.4) | Luke 10:1-9 (#724.8)

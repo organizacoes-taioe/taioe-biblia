@@ -1,0 +1,79 @@
+{
+ "livro": "baruc",
+ "cap": 5,
+ "estado": "em revisão",
+ "atualizado": "2026-12-28",
+ "trechos": [
+  {"id": "1", "titulo": "Jerusalém revestida de glória", "de": 1}
+ ],
+ "texto": [
+  {"s": "Jerusalém revestida de glória"},
+  {"v": 1, "l": ["Tira, Jerusalém,", "a veste do teu luto e da tua aflição", "e reveste-te para sempre do esplendor", "da glória que vem de Deus."]},
+  {"v": 2, "l": ["Cobre-te com o manto da justiça que vem de Deus,", "põe na cabeça o diadema da glória do Eterno."]},
+  {"v": 3, "l": ["Pois Deus mostrará o teu esplendor", "a toda a terra que há debaixo do céu."]},
+  {"v": 4, "l": ["Deus te dará para sempre este nome:", "Paz da justiça e Glória da piedade."]},
+  {"v": 5, "l": ["Levanta-te, Jerusalém, põe-te no alto,", "olha para o oriente e vê os teus filhos reunidos", "do poente ao nascente,", "pela palavra do Santo, alegres porque Deus se lembrou deles."], "np": 1},
+  {"v": 6, "l": ["Saíram de ti a pé, levados pelos inimigos;", "mas Deus os traz de volta a ti,", "carregados com glória, como um trono real."]},
+  {"v": 7, "l": ["Pois Deus ordenou que se abaixem", "todo monte elevado e as colinas eternas,", "e que se encham os vales até nivelar a terra,", "para que Israel caminhe seguro, sob a glória de Deus."], "np": 1},
+  {"v": 8, "l": ["Também os bosques e todas as árvores perfumadas", "deram sombra a Israel, por ordem de Deus."]},
+  {"v": 9, "l": ["Pois Deus conduzirá Israel com alegria,", "à luz da sua glória,", "com a misericórdia e a justiça", "que vêm dele."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 7, "texto": "Este capítulo é a primeira leitura do 2º domingo do Advento (ano C), ao lado do Evangelho em que João Batista manda preparar o caminho do Senhor, aterrar os vales e abaixar os montes (Lucas 3,1-6).", "origem": "nova: liturgia da Missa que ilumina o versículo"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "tira-a-veste-do-luto",
+     "titulo": "«Tira a veste do teu luto»: despir o homem velho e revestir-se da graça",
+     "versiculos": [1],
+     "itens": [
+      {"id": "ambrosio-penitencia-baruc-5-1-tira-o-luto", "autor": "Santo Ambrósio", "sobre": "bispo de Milão (c. 340–397), Doutor da Igreja", "obra": "A penitência (De poenitentia)", "passagem": "livro II, 9 (PL 16, col. 480A-B)", "texto": "Dobrado pela intercessão profética e pela súplica de tão grande profeta, o Senhor fala a Jerusalém, pois também ela tinha feito penitência pelos pecados, dizendo: «Senhor todo-poderoso, Deus de Israel, a alma angustiada e o espírito aflito clamam a ti: escuta, Senhor, e tem piedade». E manda que se tirem as vestes de luto e se deixem os gemidos da penitência; pois assim está escrito no fim do livro: «Tira, Jerusalém, a veste do teu luto e da tua aflição e reveste-te do esplendor da glória que Deus te deu para sempre».", "link": "https://mlat.uzh.ch/browser/cps_2.AmbMed.DePoe2", "original": "Denique intercessione prophetica, et obsecratione tanti vatis inflexus Dominus dicit ad Hierusalem; quoniam ea quoque poenitentiam pro delictis egerat, dicens: Domine omnipotens, Deus Israel, anima in angustiis, et spiritus anxius clamat ad te: audi, Domine, et miserere. Et jubet luctus vestimenta deponi, et abjici gemitus poenitentiae; sic enim scriptum est in fine libri: Exue te, Hierusalem, stola luctus et vexationis tuae, et indue te decorem ejus, quae a Deo data est tibi gloria in aeternum."},
+      {"id": "maximo-carta-baruc-5-1-homem-novo", "autor": "São Máximo, o Confessor", "sobre": "monge e teólogo de Constantinopla (c. 580–662), mártir da fé em Cristo", "obra": "Cartas (Epistulae)", "passagem": "aplicando Br 5,1-2 ao destinatário (PG 91, col. 408)", "texto": "Feliz és tu, porque despiste a veste do luto da tua aflição, quero dizer, o homem velho, que se corrompe segundo os desejos enganosos; e revestiste para sempre o esplendor da glória que vem de Deus, quero dizer, o homem novo, criado no Espírito, em Cristo, à imagem do Criador.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/", "original": "Μακάριος εἶ, ὅτι ἐξεδύσω τήν στολήν τοῦ πένθους τῆς κακώσεώς σου· τόν παλαιόν φημι ἄνθρωπον, τόν φθειρόμενον κατά τάς ἐπιθυμίας τῆς ἀπάτης· καί ἐνεδύσω τήν εὐπρέπειαν τῆς παρά τοῦ Θεοῦ δόξης εἰς τόν αἰῶνα, τόν νέον φημί ἄνθρωπον, τόν ἐν πνεύματι κατά Χριστόν κτιζόμενον κατ᾿ εἰκόνα τοῦ Κτίσαντος·"},
+      {"id": "olimpiodoro-baruc-5-1-revestir-cristo", "autor": "Olimpiodoro de Alexandria", "sobre": "diácono de Alexandria (séc. VI), comentador de Jó e do Eclesiastes", "obra": "Fragmentos sobre Baruc (Fragmenta in Baruch)", "passagem": "sobre Br 5,1 (PG 93)", "texto": "Trata-se de despir o homem velho com os seus desejos. «E reveste-te»: todos os que foram batizados em Cristo se revestiram de Cristo.", "link": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20093_djvu.txt", "original": "Τὸν παλαιὸν ἄνθρωπον σὺν ταῖς ἐπιθυμίαις αὐτοῦ. «Καὶ ἔνδυσαι.» Ὅσοι εἰς Χριστὸν ἐβαπτίσθησαν, Χριστὸν ἐνεδύσαντο."},
+      {"id": "dionisio-cartuxo-br5-1-2-veste-e-manto", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Exposição sobre Baruc (Enarratio in Baruch)", "passagem": "cap. 5, sobre Br 5,1-2 (Opera omnia, t. 9, Montreuil, 1900)", "texto": "«Tira, Jerusalém, a veste do teu luto e da tua aflição»: isto é, lança fora do coração a tristeza que te cobria como uma veste, e deixa as roupas de luto; e reveste-te de esplendor e honra, isto é, do ornamento das virtudes e da dignidade da graça.", "link": "https://archive.org/details/operaomniainunum09deni", "original": "Exue te, o Jerusalem, stola luctus et vexationis tuae, id est, moerorem, quo quasi veste operta eras, a tuo rejice corde, atque lugubria abjice vestimenta; et indue te decore et honore, id est virtutum ornatu ac gratiae dignitate"}
+     ]
+    },
+    {
+     "id": "manto-e-diadema",
+     "titulo": "O manto da justiça e o diadema da glória do Eterno",
+     "versiculos": [2],
+     "itens": [
+      {"id": "teodoreto-baruc-5-2-veste-sacerdotal", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Interpretação de Baruc (Interpretatio in Baruch)", "passagem": "sobre Br 5,1-2 (PG 81)", "texto": "Deus manda que Jerusalém deponha a veste de luto e a reveste com o traje do sacerdócio. Pois diz: «Cobre-te com o manto da justiça que vem de Deus e põe na cabeça o diadema da glória do Eterno». Com efeito, no diadema sacerdotal ficava a lâmina de ouro, na qual estava inscrito o nome de Deus.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Jeremiam.pdf", "original": "Κελεύει δὲ καὶ τὴν πενθήρη στολὴν ἀποθέσθαι, καὶ περιτίθησιν αὐτῇ τῆς ἱερωσύνης τὸ σχῆμα. Περιβαλοῦ γὰρ, φησὶ, τὴν διπλοΐδα τῆς παρὰ τοῦ Θεοῦ δικαιοσύνης, καὶ ἐπίθου τὴν μίτραν ἐπὶ τῆς κεφαλῆς σου, τῆς δόξης τοῦ αἰωνίου. Ἐν γὰρ τῇ μίτρᾳ τὸ πέταλον ἔκειτο τὸ χρυσοῦν· ἐν ᾧ τὸ ὄνομα τοῦ Θεοῦ προσεγέγραπτο."},
+      {"id": "olimpiodoro-baruc-5-2-diadema-cruz", "autor": "Olimpiodoro de Alexandria", "sobre": "diácono de Alexandria (séc. VI), comentador de Jó e do Eclesiastes", "obra": "Fragmentos sobre Baruc (Fragmenta in Baruch)", "passagem": "sobre Br 5,2 (PG 93)", "texto": "O diadema é a cruz de Cristo, traçada na fronte dos fiéis. Ou também o próprio Senhor, pois Cristo é a cabeça da Igreja.", "link": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20093_djvu.txt", "original": "Σταυρὸν τοῦ Χριστοῦ, τὸν ἐν τῷ μετώπῳ τῶν πιστῶν τυπούμενον. Ἢ καὶ αὐτὸν τὸν Κύριον· κεφαλὴ γὰρ τῆς Ἐκκλησίας ὁ Χριστός."}
+     ]
+    },
+    {
+     "id": "nome-novo",
+     "titulo": "O nome novo de Jerusalém: «Paz da justiça e Glória da piedade»",
+     "versiculos": [3, 4],
+     "itens": [
+      {"id": "teodoreto-baruc-5-4-nomes-da-igreja", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Interpretação de Baruc (Interpretatio in Baruch)", "passagem": "sobre Br 5,3-4 (PG 81)", "texto": "Jerusalém tem agora esses nomes; por isso também todos acorrem a ela. Pois a paixão salvadora a tornou esplêndida e ilustre.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Jeremiam.pdf", "original": "Ταῦτα δὲ τὰ ὀνόματα νῦν ἔχει· διὰ τοῦτο καὶ εἰς αὐτὴν συντρέχουσιν ἅπαντες. Λαμπρὰν γὰρ αὐτὴν καὶ περιφανῆ πεποίηκε τὸ σωτήριον πάθος."},
+      {"id": "olimpiodoro-baruc-5-4-cristo-nossa-paz", "autor": "Olimpiodoro de Alexandria", "sobre": "diácono de Alexandria (séc. VI), comentador de Jó e do Eclesiastes", "obra": "Fragmentos sobre Baruc (Fragmenta in Baruch)", "passagem": "sobre Br 5,4 (PG 93)", "texto": "Como Cristo é a nossa paz, e ele mesmo é a nossa justiça e a nossa glória, e ele mesmo é o modelo do nosso viver piedoso, é dele que também nós recebemos o nome.", "link": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20093_djvu.txt", "original": "Ἐπειδὴ ἡ εἰρήνη ἡμῶν ὁ Χριστὸς, καὶ αὐτός ἐστιν ἡ δικαιοσύνη ἡμῶν καὶ ἡ δόξα, καὶ αὐτός ἐστιν ὁ τῆς κατὰ θεοσέβειαν πολιτείας ἡμῶν ὑπογραμμὸς, ἐξ αὐτοῦ καὶ ἡμεῖς καλούμεθα."},
+      {"id": "lapide-br5-4-nome-novo", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Baruc (Commentaria in Baruch)", "passagem": "sobre Br 5,4 (Paris, Vivès, t. XII, 1866)", "texto": "Serás uma cidade onde há de transbordar a paz que nasce da justiça e a honra, ou glória, que vem da piedade. […] Isto e o que segue cabem de modo incipiente à Jerusalém judaica que voltou da Babilônia no tempo de Esdras; mas cabem plenamente à Jerusalém cristã, isto é, à Igreja, que começou em Jerusalém e foi libertada por Cristo do cativeiro do pecado e do diabo.", "link": "https://archive.org/details/commentariainscr12lapi", "original": "eris civitas in qua abundabit pax nata ex justitia, et honor sive gloria ex pietate proveniens [...]. Haec et sequentia inchoate competunt Jerusalem Judaicae e Babylone redeunti sub Esdra; plene vero competunt eidem christianae, hoc est Ecclesiae quae in Jerusalem coepit, et a captivitate peccati et diaboli liberata est per Christum."}
+     ]
+    },
+    {
+     "id": "poe-te-no-alto",
+     "titulo": "«Levanta-te, Jerusalém, põe-te no alto»: subir para ver o que Deus prepara",
+     "versiculos": [5],
+     "itens": [
+      {"id": "gregorio-reis-baruc-5-5-poe-te-no-alto", "autor": "Pedro de Cava", "sobre": "monge beneditino da abadia de Cava, perto de Salerno (séc. XII); o seu comentário ao primeiro livro dos Reis circulou sob o nome de São Gregório Magno", "obra": "Comentário ao Primeiro Livro dos Reis (In librum primum Regum)", "passagem": "livro I, sobre 1Sm 1,19 (PL 79, col. 59C-D)", "texto": "É o que o profeta diz à alma eleita, sob a figura de Jerusalém: «Põe-te no alto e vê a alegria que te virá do teu Deus». Como se dissesse: ainda que não possas permanecer sempre na contemplação de Deus, não te deixes abaixar até o fundo, para que, das altas torres da tua vigia, possas subir sem dificuldade a contemplar aquele que desejas.", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.CoInLiI", "original": "Quod et sub typo Jerusalem electae animae per Prophetam dicitur: Sta in excelso, et vide jucunditatem quae veniet tibi a Deo tuo. Quasi dicat, etsi manere jugiter in Dei contemplatione non potes, ne usque ad ima deponaris, ut ab altis custodiae tuae turribus ad eum contemplandum sine difficultate conscendere quem desideras possis."},
+      {"id": "dionisio-cartuxo-br5-5-poe-te-no-alto", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Exposição sobre Baruc (Enarratio in Baruch)", "passagem": "cap. 5, sobre Br 5,5 (Opera omnia, t. 9, Montreuil, 1900)", "texto": "Levanta-te, Jerusalém, pela contemplação das coisas divinas, e põe-te no alto da sublimidade, da caridade e das virtudes; e olha para o oriente, isto é, para Cristo, e vê os teus filhos reunidos, isto é, espiritualmente congregados em Cristo.", "link": "https://archive.org/details/operaomniainunum09deni", "original": "Exsurge, Jerusalem, per contemplationem divinorum, et sta in excelso sublimitatis, caritatis, atque virtutum; et circumspice ad orientem, id est ad Christum, sicut expositum est, et vide collectos filios tuos, id est in Christo spiritualiter congregatos"}
+     ]
+    },
+    {
+     "id": "montes-e-vales",
+     "titulo": "Os montes abaixados e os vales aterrados: o caminho que Deus aplaina",
+     "versiculos": [7],
+     "itens": [
+      {"id": "teodoreto-baruc-5-7-montes-e-vales", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Interpretação de Baruc (Interpretatio in Baruch)", "passagem": "sobre Br 5,7 (PG 81)", "texto": "Deus, diz ele, abrandou toda dificuldade: derrubou os babilônios, semelhantes a montes altos, e fez reerguer a cabeça aos que estavam debaixo deles, semelhantes a vales profundos.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Jeremiam.pdf", "original": "Πᾶσαν, φησὶ, δυσκολίαν κατηνύασε· τοὺς ἐοικότας ὄρεσιν ὑψηλοῖς Βαβυλωνίους κατέλυσε· τοὺς ἐκείνοις ὑποκειμένους, φάραγξι ταπειναῖς ἐοικότας, ἀνανεῦσαι πεποίηκεν·"},
+      {"id": "lapide-br5-7-montes-e-vales", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Baruc (Commentaria in Baruch)", "passagem": "sobre Br 5,7 (Paris, Vivès, t. XII, 1866)", "texto": "Em sentido alegórico, Deus abaixa os montes, isto é, toda soberba, e levanta os vales, isto é, o desânimo; tira e aplaina todos os obstáculos e desigualdades da vida espiritual, para que o verdadeiro Israel, isto é, o povo fiel, caminhe direito nas vias e nas leis de Deus, segundo a profecia de São João Batista.", "link": "https://archive.org/details/commentariainscr12lapi", "original": "Allegorice Deus humiliat montes, id est omnem superbiam: et valles, id est pusillanimitatem erigit, omniaque impedimenta et inaequalitatem vitae spiritualis amovet et levigat, ut verus Israel, id est fidelis populus, recta in viis et legibus Dei ambulet, juxta prophetiam S. Joannis Baptistae, Luc. III, 5."},
+      {"id": "jpii-homilia-advento-1982-br5-geografia", "autor": "São João Paulo II", "sobre": "papa (1920–2005)", "obra": "Homilia na paróquia do Santíssimo Redentor (2º domingo do Advento, 5-12-1982)", "passagem": "n. 1-2", "texto": "Do oriente ao ocidente estendem-se montanhas, colinas e vales. A terra está cheia de desníveis. E o profeta Baruc fala do seu aplainamento. […] E é justamente nessa mesma paisagem, sobre a qual um dia se fixou a atenção dos profetas Baruc e Isaías, que João parece buscar inspiração quando prega «um batismo de conversão para o perdão dos pecados».", "link": "https://www.vatican.va/content/john-paul-ii/it/homilies/1982/documents/hf_jp-ii_hom_19821205_visita-parrocchia.html", "original": "Da oriente ad occidente si estendono montagne, colline e valli. Il paese è pieno di dislivelli. E il profeta Baruc parla della loro “spianatura”. [...] E proprio allo stesso paesaggio, sul quale si è concentrata una volta l’attenzione dei profeti Baruc e Isaia, egli sembra attingere ispirazione quando predica “un battesimo di conversione per il perdono dei peccati” (Lc 3, 3)."}
+     ]
+    }
+   ]
+  }
+ }
+}

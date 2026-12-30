@@ -1,0 +1,41 @@
+# Liturgia: onde Lc 1 é lido
+- Autor: Liturgia da Igreja
+- Obra: Lecionário da Missa (1981) e Ofício das Leituras
+- Passagem: Lc 1: 27 indicação(ões)
+- Edição: tabelas de Felix Just, S.J.
+- Fonte: https://catholic-resources.org/Lectionary/ (tabelas em cache)
+- Cobre: indicações de uso (domingos e férias; o texto é o do próprio Evangelho)
+- Oriental: não
+- Língua: en
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/lc-mod-igreja.py
+- Uso: só base litúrgica
+
+- Lecionário (Index-Sundays.htm): 69-C | 3rd Sunday in Ordinary Time: Luke 1:1-4; 4:14-21
+- Lecionário (Index-Sundays.htm): 586 | June 24: Nativity of St. John the Baptist, Vigil: Luke 1:5-17
+- Lecionário (Index-Sundays.htm): 11-B | 4th Sunday of Advent: Luke 1:26-38
+- Lecionário (Index-Sundays.htm): 545 | March 25: Annunciation of the Lord: Luke 1:26-38
+- Lecionário (Index-Sundays.htm): 689 | Dec 8: Immaculate Conception of the BVMary: Luke 1:26-38
+- Lecionário (Index-Sundays.htm): 12-C | 4th Sunday of Advent: Luke 1:39-45
+- Lecionário (Index-Sundays.htm): 622 | Aug 15: Assumption of the BVMary, Day: Luke 1:39-56
+- Lecionário (Index-Sundays.htm): 8-B | 3rd Sunday of Advent (response - note 4): Luke 1:46-48, 49-50, 53-54
+- Lecionário (Index-Sundays.htm): 587 | June 24: Nativity of St. John the Baptist, Day: Luke 1:57-66, 80
+- Lecionário (Index-Weekdays.htm): June 24: Solemnity: Nativity of St. John the Baptist, Vigil | 1+2 | 586: Luke 1:5-17
+- Lecionário (Index-Weekdays.htm): Advent, Dec. 19 | 1+2 | 195: Luke 1:5-25
+- Lecionário (Index-Weekdays.htm): Advent, Dec. 20 | 1+2 | 196: Luke 1:26-38
+- Lecionário (Index-Weekdays.htm): Dec 12: Our Lady of Guadalupe (option 1) | 1+2 | 690A: Luke 1:26-38
+- Lecionário (Index-Weekdays.htm): March 25: Solemnity: Annunciation of the Lord | 1+2 | 545: Luke 1:26-38
+- Lecionário (Index-Weekdays.htm): Dec 8: Solemnity: Immaculate Conception of the BVMary | 1+2 | 689: Luke 1:26-38
+- Lecionário (Index-Weekdays.htm): Advent, Dec. 21 | 1+2 | 197: Luke 1:39-45
+- Lecionário (Index-Weekdays.htm): Dec 12: Our Lady of Guadalupe (option 2) | 1+2 | 690A: Luke 1:39-47
+- Lecionário (Index-Weekdays.htm): May 31: Visitation of the BVMary | 1+2 | 572: Luke 1:39-56
+- Lecionário (Index-Weekdays.htm): Aug 15: Solemnity: Assumption of the BVMary, Day | 1+2 | 622: Luke 1:39-56
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 12, Sat (resp. - note 2) | 1 | 376: Luke 1:46-47, 48-49, 50+53, 54-55
+- Lecionário (Index-Weekdays.htm): Advent, Dec. 22 | 1+2 | 198: Luke 1:46-56
+- Lecionário (Index-Weekdays.htm): Advent, Dec. 23 | 1+2 | 199: Luke 1:57-66
+- Lecionário (Index-Weekdays.htm): June 24: Solemnity: Nativity of St. John the Baptist, Day | 1+2 | 587: Luke 1:57-66, 80
+- Lecionário (Index-Weekdays.htm): Advent, Dec. 24 (morning Mass) | 1+2 | 200: Luke 1:67-79
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 3, Sat (resp. - note 2) | 1 | 322: Luke 1:69-70, 71-72, 73-75
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 29, Mon (resp. - note 2) | 1 | 473: Luke 1:69-70, 71-72, 73-75
+- Lecionário (Index-Weekdays.htm): Ord. Time, Week 27, Thurs (resp. - note 2) | 2 | 464: Luke 1:69-70, 71-72, 73-75
+
+**Festas e solenidades (de memória: conferir na tabela acima):** Anunciação (1,26-38); Visitação e Assunção (1,39-56); São João Batista (1,57-66.80); Magnificat e Benedictus no Ofício

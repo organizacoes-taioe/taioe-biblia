@@ -1,0 +1,286 @@
+# Pistas (mod-papas)
+
+- Marialis Cultus (2 de fevereiro de 1974) (Lc 1,48), só cita — https://www.vatican.va/content/paul-vi/pt/apost_exhortations/documents/hf_p-vi_exh_19740202_marialis-cultus.html
+- Marialis Cultus (2 de fevereiro de 1974) (Lc 1,38), só cita — https://www.vatican.va/content/paul-vi/pt/apost_exhortations/documents/hf_p-vi_exh_19740202_marialis-cultus.html
+- Marialis Cultus (2 de fevereiro de 1974) (Lc 1,26-38), só cita — https://www.vatican.va/content/paul-vi/pt/apost_exhortations/documents/hf_p-vi_exh_19740202_marialis-cultus.html
+- Redemptoris Mater (25 de março de 1987) (Lc 1, 48-49), só cita — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html
+- Lumen gentium (Lc. 1,35), só cita — https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_po.html
+- 21 febbraio 1990 (Lc 1, 75), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900221.html
+- 29 agosto 1990 (Lc 1, 26-38), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900829.html
+- 15 maggio 1991 (Lc 1, 38), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910515.html
+- Veritatis Splendor (6 de agosto de 1993) (Lc 1, 49), só cita — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html
+- Angelus, 8 de dezembro de 2008, Solenidade da Imaculada Conceição (Lc 1, 28), só cita — http://www.vatican.va/content/benedict-xvi/pt/angelus/2008/documents/hf_ben-xvi_ang_20081208.html
+- 1° de janeiro de 2011: Dia Mundial da Paz e Solenidade da Santa Mãe de Deus (Lc 1, 78), só cita — http://www.vatican.va/content/benedict-xvi/pt/homilies/2011/documents/hf_ben-xvi_hom_20110101_world-day-peace.html
+- 18 marzo 1987 (Lc 1, 79), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870318.html
+- 29 luglio 1987 (Lc 1, 17), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870729.html
+- 19 agosto 1987 (Lc 1, 35), só cita — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870819.html
+- Redemptor Hominis (4 de março de 1979) (Lc 1, 32), só cita — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_04031979_redemptor-hominis.html
+- Solennità di Maria SS.ma Madre di Dio (1° gennaio 2015) (Lc 1,42-43), só cita — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150101_omelia-giornata-mondiale-pace.html
+- Lumen gentium (Lc 1,35 [nota]), só cita — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Lc 1,35 [nota]), só cita — cache/2corintios/modernos5/vat/lgla.html
+- Celebrazione della Penitenza e Atto di consacrazione al Cuore Immacolato di Maria (25 marzo 2022) (Lc 1,28), só cita — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220325_omelia-penitenza.html
+- Celebrazione della Penitenza e Atto di consacrazione al Cuore Immacolato di Maria (25 marzo 2022) (Lc 1,35), só cita — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220325_omelia-penitenza.html
+- Udienza Generale del 7 agosto 2024 - Ciclo di Catechesi. Lo Spirito e la Sposa. Lo Spirito Santo guida il popolo di Dio incontro a Gesù nostra speranza. 5. “Incarnato per opera dello Spirito Santo da Maria vergine”. Come concepire e dare alla luce Gesù (Lc 1,37), só cita — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20240807-udienza-generale.html
+- Udienza Generale del 13 novembre 2024 - Ciclo di Catechesi. Lo Spirito e la Sposa. Lo Spirito Santo guida il popolo di Dio incontro a Gesù nostra speranza. 13. Una lettera scritta con lo Spirito del Dio vivente: Maria e lo Spirito Santo (Lc 1,39), só cita — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20241113-udienza-generale.html
+- Udienza Generale del 5 febbraio 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. I. L’infanzia di Gesù. 4. «E beata colei che ha creduto» (Lc 1,45). La Visitazione e il Magnificat (Lc 1,42), só cita — https://www.vatican.va/content/francesco/it/audiences/2025/documents/20250205-udienza-generale.html
+- Santa Messa nella Chiesa del Gesù a Roma in occasione della Festa di Sant'Ignazio di Loyola (31 luglio 2013) (Lc 1,38), só cita — https://www.vatican.va/content/francesco/it/homilies/2013/documents/papa-francesco_20130731_omelia-sant-ignazio.html
+- Santa Messa in occasione della Giornata Mariana (13 ottobre 2013) (Lc 1,38), só cita — https://www.vatican.va/content/francesco/it/homilies/2013/documents/papa-francesco_20131013_omelia-giornata-mariana.html
+- Santa Messa del Crisma (17 aprile 2014) (Lc 1,48), só cita — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20140417_omelia-crisma.html
+- Santa Messa del Crisma (17 aprile 2014) (Lc 1,39), só cita — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20140417_omelia-crisma.html
+- Viaggio Apostolico - Paraguay: Santa Messa sul piazzale del Santuario mariano di Caacupé (11 luglio 2015) (Lc 1,56), só cita — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150711_paraguay-omelia-caacupe.html
+- Viaggio Apostolico - Paraguay: Santa Messa sul piazzale del Santuario mariano di Caacupé (11 luglio 2015) (Lc 1,30), só cita — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150711_paraguay-omelia-caacupe.html
+- Giubileo Straordinario della Misericordia: Santa Messa e Apertura della Porta Santa (8 dicembre 2015) (Lc 1,28), só cita — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20151208_giubileo-omelia-apertura.html
+- Udienza Generale del 2 agosto 2017: La Speranza cristiana - 29. Il battesimo: porta della speranza (Lc 1,78), só cita — https://www.vatican.va/content/francesco/it/audiences/2017/documents/papa-francesco_20170802_udienza-generale.html
+- Udienza Generale del 13 settembre 2017: Viaggio Apostolico in Colombia (Lc 1,50), só cita — https://www.vatican.va/content/francesco/it/audiences/2017/documents/papa-francesco_20170913_udienza-generale.html
+- Viaggio Apostolico in Madagascar: Ora Media nel Monastero delle Carmelitane Scalze (Antananarivo, 7 settembre 2019) (Lc 1,78), só cita — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190907_omelia-madagascar-oramedia.html
+- Santa Messa nella Solennità dell'Assunzione della beata Vergine Maria (Castel Gandolfo, 15 agosto 2025) (Lc 1,37), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250815-omelia-castelgandolfo.html
+- Santa Messa - Giubileo della Spiritualità Mariana (12 ottobre 2025) (Lc 1,52-53), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20251012-giubileo-spiritualita-mariana.html
+- Santa Messa in suffragio del defunto Romano Pontefice Francesco e dei Cardinali e Vescovi defunti nel corso dell’anno (3 novembre 2025) (Lc 1,78-79), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20251103-messa-cardinali-defunti.html
+- Maria santissima Madre di Dio – Primi Vespri e Te Deum in ringraziamento per l’anno trascorso (31 dicembre 2025) (Lc 1,51-53), só cita — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20251231-te-deum.html
+- Redemptoris Mater (25 de março de 1987) (Lc 1, 30-32) — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html
+- Redemptoris Mater (25 de março de 1987) (Lc 1, 39) — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html
+- Redemptoris Mater (25 de março de 1987) (Lc 1, 40-42) — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html
+- Redemptoris Mater (25 de março de 1987) (Lc 1, 45) — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html
+- Redemptoris Mater (25 de março de 1987) (Lc 1, 31) — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html
+- Redemptoris Mater (25 de março de 1987) (Lc 1, 35) — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html
+- Redemptoris Mater (25 de março de 1987) (Lc 1, 32-33) — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html
+- Redemptoris Mater (25 de março de 1987) (Lc 1, 38) — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html
+- Redemptoris Mater (25 de março de 1987) (Lc 1, 45) — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html
+- Redemptoris Mater (25 de março de 1987) (Lc 1, 32-33) — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html
+- Redemptoris Mater (25 de março de 1987) (Lc 1, 32) — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html
+- Redemptoris Mater (25 de março de 1987) (Lc 1, 38-45) — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html
+- Redemptoris Mater (25 de março de 1987) (Lc 1, 38) — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html
+- Redemptoris Mater (25 de março de 1987) (Lc 1, 38) — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html
+- Redemptoris Mater (25 de março de 1987) (Lc 1, 32-33) — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html
+- Redemptoris Mater (25 de março de 1987) (Lc 1, 45) — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html
+- Redemptoris Mater (25 de março de 1987) (Lc 1, 33) — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html
+- Redemptoris Mater (25 de março de 1987) (Lc 1, 46-55) — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html
+- Redemptoris Mater (25 de março de 1987) (Lc 1, 42) — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html
+- Redemptoris Mater (25 de março de 1987) (Lc 1, 38) — https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html
+- Angelus, 21 de dezembro de 2008, IV Domingo de Advento (Lc 1, 26-38) — http://www.vatican.va/content/benedict-xvi/pt/angelus/2008/documents/hf_ben-xvi_ang_20081221.html
+- Angelus, 8 de dezembro de 2009, Solenidade da Imaculada Conceição (Lc 1, 26-38) — http://www.vatican.va/content/benedict-xvi/pt/angelus/2009/documents/hf_ben-xvi_ang_20091208.html
+- Angelus, 14 de fevereiro de 2010 (Lc 1, 45) — http://www.vatican.va/content/benedict-xvi/pt/angelus/2010/documents/hf_ben-xvi_ang_20100214.html
+- Angelus, 8 de dezembro de 2010, Solenidade da Imaculada Conceição (Lc 1, 26-38) — http://www.vatican.va/content/benedict-xvi/pt/angelus/2010/documents/hf_ben-xvi_ang_20101208.html
+- Angelus, 12 de dezembro de 2010 (Lc 1, 45) — http://www.vatican.va/content/benedict-xvi/pt/angelus/2010/documents/hf_ben-xvi_ang_20101212.html
+- Angelus, 26 de dezembro de 2010, Celebração da Santa Família de Nazaré (Lc 1, 35) — http://www.vatican.va/content/benedict-xvi/pt/angelus/2010/documents/hf_ben-xvi_ang_20101226_santa-famiglia.html
+- Angelus, 8 de dezembro de 2011, Solenidade da Imaculada Conceição (Lc 1, 28) — http://www.vatican.va/content/benedict-xvi/pt/angelus/2011/documents/hf_ben-xvi_ang_20111208.html
+- Angelus, 18 de dezembro de 2011 (Lc 1, 35) — http://www.vatican.va/content/benedict-xvi/pt/angelus/2011/documents/hf_ben-xvi_ang_20111218.html
+- Angelus, 18 de dezembro de 2011 (Lc 1, 34) — http://www.vatican.va/content/benedict-xvi/pt/angelus/2011/documents/hf_ben-xvi_ang_20111218.html
+- Angelus, 8 de dezembro de 2012, Solenidade da Imaculada Conceição (Lc 1, 45) — http://www.vatican.va/content/benedict-xvi/pt/angelus/2012/documents/hf_ben-xvi_ang_20121208.html
+- Angelus, 23 de dezembro de 2012 (Lc 1, 36) — http://www.vatican.va/content/benedict-xvi/pt/angelus/2012/documents/hf_ben-xvi_ang_20121223.html
+- Angelus, 23 de dezembro de 2012 (Lc 1, 42-43) — http://www.vatican.va/content/benedict-xvi/pt/angelus/2012/documents/hf_ben-xvi_ang_20121223.html
+- Angelus, 23 de dezembro de 2012 (Lc 1, 39) — http://www.vatican.va/content/benedict-xvi/pt/angelus/2012/documents/hf_ben-xvi_ang_20121223.html
+- Sacramentum Caritatis: Exortação Apostólica Pós-Sinodal sobre a Eucaristia fonte e ápice da vida e da missão da Igreja (22 de fevereiro de 2007) (Lc 1, 35) — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20070222_sacramentum-caritatis.html
+- Sacramentum Caritatis: Exortação Apostólica Pós-Sinodal sobre a Eucaristia fonte e ápice da vida e da missão da Igreja (22 de fevereiro de 2007) (Lc 1, 55) — http://www.vatican.va/content/benedict-xvi/pt/apost_exhortations/documents/hf_ben-xvi_exh_20070222_sacramentum-caritatis.html
+- Audiência Geral de 12 de dezembro de 2012: O Ano da Fé. As etapas da Revelação (Lc 1, 46-55) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2012/documents/hf_ben-xvi_aud_20121212.html
+- Audiência Geral de 19 de dezembro de 2012: Virgem Maria. Ícone da fé obediente (Lc 1, 28) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2012/documents/hf_ben-xvi_aud_20121219.html
+- Audiência Geral de 19 de dezembro de 2012: Virgem Maria. Ícone da fé obediente (Lc 1, 29) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2012/documents/hf_ben-xvi_aud_20121219.html
+- Audiência Geral de 2 de janeiro de 2013: Foi concebido por obra do Espírito Santo (Lc 1, 35) — http://www.vatican.va/content/benedict-xvi/pt/audiences/2013/documents/hf_ben-xvi_aud_20130102.html
+- 6 de janeiro de 2006, Solenidade da Epifania (Lc 1, 78) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2006/documents/hf_ben-xvi_hom_20060106_epifania.html
+- 6 de janeiro de 2006, Solenidade da Epifania (Lc 1, 38) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2006/documents/hf_ben-xvi_hom_20060106_epifania.html
+- 31 de dezembro de 2006, Te Deum (Lc 1, 37) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2006/documents/hf_ben-xvi_hom_20061231_te-deum.html
+- 1° de dezembro de 2007: Celebração das Primeiras Vésperas do I Domingo de Advento (Lc 1, 78) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2007/documents/hf_ben-xvi_hom_20071201_vespri-avvento.html
+- 24 de dezembro de 2007: Santa Missa da Noite de Natal (Lc 1, 31-32) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2007/documents/hf_ben-xvi_hom_20071224_christmas.html
+- 1° de janeiro de 2008, Dia Mundial da Paz e Solenidade da Santa Mãe de Deus (Lc 1, 31) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2008/documents/hf_ben-xvi_hom_20080101_world-day-peace.html
+- 11 de dezembro de 2011: Visita pastoral à Paróquia romana "Santa Maria das Graças" no bairro Casal Boccone (Lc 1, 28) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2011/documents/hf_ben-xvi_hom_20111211_casal-boccone.html
+- 1° de janeiro de 2012: Solenidade da Santa Mãe de Deus (Lc 1,42) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2012/documents/hf_ben-xvi_hom_20120101_world-day-peace.html
+- 16 de dezembro de 2012: Visita pastoral à Paróquia romana "São Patrício no Colle Prenestino" (Lc 1, 26) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2012/documents/hf_ben-xvi_hom_20121216_parrocchia.html
+- 1° de janeiro de 2013: Solenidade da Santa Mãe de Deus (Lc 1, 31) — http://www.vatican.va/content/benedict-xvi/pt/homilies/2013/documents/hf_ben-xvi_hom_20130101_world-day-peace.html
+- Tertio Millennio Adveniente (10 de novembro de 1994) (Lc 1, 49) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1994/documents/hf_jp-ii_apl_19941110_tertio-millennio-adveniente.html
+- Novo Millennio Ineunte (6 de janeiro de 2001) (Lc 1,3) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/2001/documents/hf_jp-ii_apl_20010106_novo-millennio-ineunte.html
+- 23 de maio de 2001 (Lc 1, 46-55) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2001/documents/hf_jp-ii_aud_20010523.html
+- 13 de junho de 2001 (Lc 1, 51-52) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2001/documents/hf_jp-ii_aud_20010613.html
+- 29 de agosto de 2001 (Lc 1, 52) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2001/documents/hf_jp-ii_aud_20010829.html
+- 2 de janeiro de 2002 (Lc 1, 68-69) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2002/documents/hf_jp-ii_aud_20020102.html
+- 20 de março de 2002 (Lc 1, 51-54) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2002/documents/hf_jp-ii_aud_20020320.html
+- 19 de março de 2003 (Lc 1, 27) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2003/documents/hf_jp-ii_aud_20030319.html
+- 23 de julho de 2003 (Lc 1, 51-53) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2003/documents/hf_jp-ii_aud_20030723.html
+- 1° de outubro de 2003 (Lc 1, 68-79) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2003/documents/hf_jp-ii_aud_20031001.html
+- 1° de outubro de 2003 (Lc 1, 79) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2003/documents/hf_jp-ii_aud_20031001.html
+- 1° de outubro de 2003 (Lc 1, 79) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2003/documents/hf_jp-ii_aud_20031001.html
+- 8 de outubro de 2003 (Lc 1, 49) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2003/documents/hf_jp-ii_aud_20031008.html
+- 15 de outubro de 2003 (Lc 1, 46-55) — http://www.vatican.va/content/john-paul-ii/pt/audiences/2003/documents/hf_jp-ii_aud_20031015.html
+- 14 gennaio 1987 (Lc 1, 31) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870114.html
+- 14 gennaio 1987 (Lc 1, 31) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870114.html
+- 28 gennaio 1987 (Lc 1,34) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870128.html
+- 28 gennaio 1987 (Lc 1, 5-25) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870128.html
+- 28 gennaio 1987 (Lc 1, 26) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870128.html
+- 28 gennaio 1987 (Lc 1, 38) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870128.html
+- 11 febbraio 1987 (Lc 1, 32-33) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870211.html
+- 11 febbraio 1987 (Lc 1, 33) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870211.html
+- 25 febbraio 1987 (Lc 1, 54) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870225.html
+- 29 aprile 1987 (Lc 1, 33) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870429.html
+- 13 maggio 1987 (Lc 1, 31-32) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870513.html
+- 5 agosto 1987 (Lc 1, 31-32) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870805.html
+- 19 agosto 1987 (Lc 1, 26-38) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870819.html
+- 16 dicembre 1987 (Lc 1, 45) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871216.html
+- 30 dicembre 1987 (Lc 1, 52-53) — http://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19871230.html
+- 27 luglio 1988 (Lc 1, 31) — http://www.vatican.va/content/john-paul-ii/it/audiences/1988/documents/hf_jp-ii_aud_19880727.html
+- 4 gennaio 1989 (Lc 1, 34) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890104.html
+- 28 giugno 1989 (Lc 1, 1) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890628.html
+- 28 giugno 1989 (Lc 1, 35) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890628.html
+- 28 giugno 1989 (Lc 1, 45) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890628.html
+- 12 luglio 1989 (Lc 1, 35) — http://www.vatican.va/content/john-paul-ii/it/audiences/1989/documents/hf_jp-ii_aud_19890712.html
+- 21 febbraio 1990 (Lc 1, 35) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900221.html
+- 4 aprile 1990 (Lc 1, 35) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900404.html
+- 4 aprile 1990 (Lc 1, 34) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900404.html
+- 4 aprile 1990 (Lc 1, 28) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900404.html
+- 18 aprile 1990 (Lc 1, 28) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900418.html
+- 18 aprile 1990 (Lc 1, 35) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900418.html
+- 18 aprile 1990 (Lc 1, 38) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900418.html
+- 2 maggio 1990 (Lc 1, 35) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900502.html
+- 23 maggio 1990 (Lc 1, 26-38) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900523.html
+- 23 maggio 1990 (Lc 1, 35) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900523.html
+- 6 giugno 1990 (Lc 1, 35) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900606.html
+- 13 giugno 1990 (Lc 1, 39) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900613.html
+- 13 giugno 1990 (Lc 1, 40-41) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900613.html
+- 13 giugno 1990 (Lc 1, 42-45) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900613.html
+- 13 giugno 1990 (Lc 1, 38) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900613.html
+- 13 giugno 1990 (Lc 1, 42) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900613.html
+- 13 giugno 1990 (Lc 1, 47) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900613.html
+- 4 luglio 1990 (Lc 1, 35) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900704.html
+- 29 agosto 1990 (Lc 1, 31-35) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900829.html
+- 19 settembre 1990 (Lc 1, 35) — http://www.vatican.va/content/john-paul-ii/it/audiences/1990/documents/hf_jp-ii_aud_19900919.html
+- 13 marzo 1991 (Lc 1, 35) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910313.html
+- 19 giugno 1991 (Lc 1, 28) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910619.html
+- 19 giugno 1991 (Lc 1, 44) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910619.html
+- 26 giugno 1991 (Lc 1, 35-37) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910626.html
+- 24 luglio 1991 (Lc 1,37) — http://www.vatican.va/content/john-paul-ii/it/audiences/1991/documents/hf_jp-ii_aud_19910724.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Lc. 1, 31-37) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Lc 1, 38) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Lc 1, 49) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Lc 1, 31) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Lc 1, 34) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Mulieris Dignitatem (15 de agosto de 1988) (Lc 1, 35) — http://www.vatican.va/content/john-paul-ii/pt/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Redemptor Hominis (4 de março de 1979) (Lc 1, 32 [nota]) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_04031979_redemptor-hominis.html
+- Evangelium Vitae (25 de março de 1995) (Lc 1, 38) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Evangelium Vitae (25 de março de 1995) (Lc 1, 25) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Evangelium Vitae (25 de março de 1995) (Lc 1, 30) — http://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html
+- Exortação Apostólica Dilexi Te do Santo Padre Leão XIV sobre o amor para com os pobres (4 de outubro de 2025) (Lc 1, 52-53) — http://www.vatican.va/content/leo-xiv/pt/apost_exhortations/documents/20251004-dilexi-te.html
+- Mysterium Fidei (3 de setembro 1965) (Lc 1,78 [nota]) — http://www.vatican.va/content/paul-vi/pt/encyclicals/documents/hf_p-vi_enc_03091965_mysterium.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Lc 1, 28) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Evangelii Gaudium": Exortação Apostólica sobre o anúncio do Evangelho no mundo atual (24 de novembro de 2013) (Lc 1, 52) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Gaudete et exsultate": Exortação Apostólica sobre a chamada à santidade no mundo atual (19 de março de 2018) (Lc 1, 79) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html
+- "Gaudete et exsultate": Exortação Apostólica sobre a chamada à santidade no mundo atual (19 de março de 2018) (Lc 1, 47) — https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html
+- Misericordiae Vultus - Bula de proclamação do Jubileu Extraordinário da Misericórdia (11 de abril de 2015) (Lc 1, 50) — https://www.vatican.va/content/francesco/pt/bulls/documents/papa-francesco_bolla_20150411_misericordiae-vultus.html
+- Carta Encíclica Lumen fidei (29 de junho de 2013) (Lc 1, 45) — https://www.vatican.va/content/francesco/pt/encyclicals/documents/papa-francesco_20130629_enciclica-lumen-fidei.html
+- Santa Missa no Estádio Internacional de Amã (24 de maio de 2014) (Lc 1, 35) — https://www.vatican.va/content/francesco/pt/homilies/2014/documents/papa-francesco_20140524_terra-santa-omelia-amman.html
+- Marialis Cultus (2 de fevereiro de 1974) (Lc 1,26-38 [nota]) — https://www.vatican.va/content/paul-vi/pt/apost_exhortations/documents/hf_p-vi_exh_19740202_marialis-cultus.html
+- Marialis Cultus (2 de fevereiro de 1974) (Lc 1,38) — https://www.vatican.va/content/paul-vi/pt/apost_exhortations/documents/hf_p-vi_exh_19740202_marialis-cultus.html
+- Marialis Cultus (2 de fevereiro de 1974) (Lc 1,28) — https://www.vatican.va/content/paul-vi/pt/apost_exhortations/documents/hf_p-vi_exh_19740202_marialis-cultus.html
+- Marialis Cultus (2 de fevereiro de 1974) (Lc 1,34-37) — https://www.vatican.va/content/paul-vi/pt/apost_exhortations/documents/hf_p-vi_exh_19740202_marialis-cultus.html
+- Marialis Cultus (2 de fevereiro de 1974) (Lc 1,46-55) — https://www.vatican.va/content/paul-vi/pt/apost_exhortations/documents/hf_p-vi_exh_19740202_marialis-cultus.html
+- Marialis Cultus (2 de fevereiro de 1974) (Lc 1,35) — https://www.vatican.va/content/paul-vi/pt/apost_exhortations/documents/hf_p-vi_exh_19740202_marialis-cultus.html
+- Marialis Cultus (2 de fevereiro de 1974) (Lc 1,38) — https://www.vatican.va/content/paul-vi/pt/apost_exhortations/documents/hf_p-vi_exh_19740202_marialis-cultus.html
+- Marialis Cultus (2 de fevereiro de 1974) (Lc 1,28) — https://www.vatican.va/content/paul-vi/pt/apost_exhortations/documents/hf_p-vi_exh_19740202_marialis-cultus.html
+- Marialis Cultus (2 de fevereiro de 1974) (Lc 1,35) — https://www.vatican.va/content/paul-vi/pt/apost_exhortations/documents/hf_p-vi_exh_19740202_marialis-cultus.html
+- Marialis Cultus (2 de fevereiro de 1974) (Lc 1,46-55) — https://www.vatican.va/content/paul-vi/pt/apost_exhortations/documents/hf_p-vi_exh_19740202_marialis-cultus.html
+- Marialis Cultus (2 de fevereiro de 1974) (Lc 1,46-55) — https://www.vatican.va/content/paul-vi/pt/apost_exhortations/documents/hf_p-vi_exh_19740202_marialis-cultus.html
+- Marialis Cultus (2 de fevereiro de 1974) (Lc 1,35) — https://www.vatican.va/content/paul-vi/pt/apost_exhortations/documents/hf_p-vi_exh_19740202_marialis-cultus.html
+- Marialis Cultus (2 de fevereiro de 1974) (Lc 1,51) — https://www.vatican.va/content/paul-vi/pt/apost_exhortations/documents/hf_p-vi_exh_19740202_marialis-cultus.html
+- Marialis Cultus (2 de fevereiro de 1974) (Lc 1,42) — https://www.vatican.va/content/paul-vi/pt/apost_exhortations/documents/hf_p-vi_exh_19740202_marialis-cultus.html
+- Marialis Cultus (2 de fevereiro de 1974) (Lc 1,28) — https://www.vatican.va/content/paul-vi/pt/apost_exhortations/documents/hf_p-vi_exh_19740202_marialis-cultus.html
+- Marialis Cultus (2 de fevereiro de 1974) (Lc 1,42-45) — https://www.vatican.va/content/paul-vi/pt/apost_exhortations/documents/hf_p-vi_exh_19740202_marialis-cultus.html
+- Marialis Cultus (2 de fevereiro de 1974) (Lc 1,49) — https://www.vatican.va/content/paul-vi/pt/apost_exhortations/documents/hf_p-vi_exh_19740202_marialis-cultus.html
+- Marialis Cultus (2 de fevereiro de 1974) (Lc 1,26-28) — https://www.vatican.va/content/paul-vi/pt/apost_exhortations/documents/hf_p-vi_exh_19740202_marialis-cultus.html
+- Marialis Cultus (2 de fevereiro de 1974) (Lc 1,28) — https://www.vatican.va/content/paul-vi/pt/apost_exhortations/documents/hf_p-vi_exh_19740202_marialis-cultus.html
+- Marialis Cultus (2 de fevereiro de 1974) (Lc 1,26-38) — https://www.vatican.va/content/paul-vi/pt/apost_exhortations/documents/hf_p-vi_exh_19740202_marialis-cultus.html
+- Lumen gentium (Lc 1,28) — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Lc 1,41-45) — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Lc 1,48) — cache/2corintios/modernos5/vat/lg.html
+- Lumen gentium (Lc 1,28) — cache/2corintios/modernos5/vat/lgla.html
+- Lumen gentium (Lc 1,41-45) — cache/2corintios/modernos5/vat/lgla.html
+- Lumen gentium (Lc 1,48-49) — cache/2corintios/modernos5/vat/lgla.html
+- Dei verbum (Lc. 1, 2-4) — cache/joao/modernos/papas/vat-ii-dei-verbum.html
+- Udienza Generale del 10 settembre 2008: San Paolo (4). La concezione paolina dell'apostolato (Lc 1,45) — http://www.vatican.va/content/benedict-xvi/it/audiences/2008/documents/hf_ben-xvi_aud_20080910.html
+- Deus caritas est (25 dicembre 2005) (Lc 1, 46) — http://www.vatican.va/content/benedict-xvi/it/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html
+- Spe salvi (30 novembre 2007) (Lc 1,55) — http://www.vatican.va/content/benedict-xvi/it/encyclicals/documents/hf_ben-xvi_enc_20071130_spe-salvi.html
+- 1° gennaio 2008: Solennità di Maria SS.ma Madre di Dio (Lc 1,31) — http://www.vatican.va/content/benedict-xvi/it/homilies/2008/documents/hf_ben-xvi_hom_20080101_world-day-peace.html
+- 31 maggio 2009: Cappella Papale nella Solennità di Pentecoste (Lc 1,41-45) — http://www.vatican.va/content/benedict-xvi/it/homilies/2009/documents/hf_ben-xvi_hom_20090531_pentecoste.html
+- 1° gennaio 2013: Solennità di Maria SS.ma Madre di Dio (Lc 1,31) — http://www.vatican.va/content/benedict-xvi/it/homilies/2013/documents/hf_ben-xvi_hom_20130101_world-day-peace.html
+- Angelus, 24 Agosto 1997, Parigi (Lc 1, 49) — http://www.vatican.va/content/john-paul-ii/it/angelus/1997/documents/hf_jp-ii_ang_19970824.html
+- Mulieris Dignitatem (15 agosto 1988) (Lc 1, 31-37) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Mulieris Dignitatem (15 agosto 1988) (Lc 1, 38) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Mulieris Dignitatem (15 agosto 1988) (Lc 1, 49) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Mulieris Dignitatem (15 agosto 1988) (Lc 1, 31) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Mulieris Dignitatem (15 agosto 1988) (Lc 1, 34) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Mulieris Dignitatem (15 agosto 1988) (Lc 1, 35) — http://www.vatican.va/content/john-paul-ii/it/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html
+- Quaresima 1987 (Lc 1, 53) — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_03031987_lent-1987.html
+- Quaresima 1999 (Lc 1, 42) — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_19011999_lent-1999.html
+- Quaresima 1993 (Lc 1,53) — http://www.vatican.va/content/john-paul-ii/it/messages/lent/documents/hf_jp-ii_mes_19091992_lent-1993.html
+- Santa Messa con Ordinazioni sacerdotali (31 maggio 2025) (Lc 1,48) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250531-ordinazioni-presbiterali.html
+- Santa Messa per il Giubileo dello Sport (15 giugno 2025) (Lc 1,39) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250615-omelia-giubileo-sport.html
+- Santa Messa nella Solennità dell'Assunzione della beata Vergine Maria (Castel Gandolfo, 15 agosto 2025) (Lc 1,50) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250815-omelia-castelgandolfo.html
+- Santa Messa nella Solennità dell'Assunzione della beata Vergine Maria (Castel Gandolfo, 15 agosto 2025) (Lc 1,49) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20250815-omelia-castelgandolfo.html
+- Santa Messa - Giubileo della Spiritualità Mariana (12 ottobre 2025) (Lc 1,51-54) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20251012-giubileo-spiritualita-mariana.html
+- Santa Messa in occasione della Festa della Beata Vergine Maria di Guadalupe (12 dicembre 2025) (Lc 1, 43) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20251212-messa-guadalupe.html
+- Maria santissima Madre di Dio – Primi Vespri e Te Deum in ringraziamento per l’anno trascorso (31 dicembre 2025) (Lc 1,50) — http://www.vatican.va/content/leo-xiv/it/homilies/2025/documents/20251231-te-deum.html
+- Visita pastorale a Pompei: Santa Messa e Supplica alla Madonna di Pompei in Piazza Bartolo Longo (8 maggio 2026) (Lc 1,28) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260508-pompei-messa.html
+- Parrocchia San Tommaso da Villanova in Castel Gandolfo: Santa Messa (15 agosto 2026) (Lc 1,46-55) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260815-omelia-castelgandolfo.html
+- Santuario della Madre del Buon Consiglio in Genazzano: Concelebrazione eucaristica (7 settembre 2026) (Lc 1,34) — http://www.vatican.va/content/leo-xiv/it/homilies/2026/documents/20260907-messa-genazzano.html
+- Lumen gentium (Lc. 1,35 [nota]) — https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_po.html
+- Lumen gentium (Luc. 1,28) — https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_po.html
+- Lumen gentium (Luc. 1, 41-45) — https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_po.html
+- Lumen gentium (Luc.1,48) — https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_po.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Lc 1,28) — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- "Evangelii gaudium": Esortazione Apostolica sull'annuncio del Vangelo nel mondo attuale (24 novembre 2013) (Lc 1,52) — https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Udienza Generale del 18 maggio 2016: 19. Povertà e Misericordia (cfr Lc 16,19-31) (Lc 1,52-53) — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20160518_udienza-generale.html
+- Udienza Generale del 1° giugno 2016: 21. La preghiera umile ottiene misericordia (cfr Lc 18,9-14) (Lc 1,48) — https://www.vatican.va/content/francesco/it/audiences/2016/documents/papa-francesco_20160601_udienza-generale.html
+- Udienza Generale del 30 gennaio 2019: Viaggio Apostolico in Panama (Lc 1,38) — https://www.vatican.va/content/francesco/it/audiences/2019/documents/papa-francesco_20190130_udienza-generale.html
+- Udienza Generale del 4 gennaio 2023 - Catechesi sul Discernimento. 14. L’accompagnamento spirituale (Lc 1,30) — https://www.vatican.va/content/francesco/it/audiences/2023/documents/20230104-udienza-generale.html
+- Udienza Generale del 31 maggio 2023 - Catechesi. La passione per l’evangelizzazione: lo zelo apostolico del credente. 15. Testimoni: il Venerabile Matteo Ricci (Lc 1, 45) — https://www.vatican.va/content/francesco/it/audiences/2023/documents/20230531-udienza-generale.html
+- Udienza Generale del 9 agosto 2023 - Catechesi. Il Viaggio Apostolico in Portogallo in occasione della Giornata Mondiale della Gioventù (Lc 1,39) — https://www.vatican.va/content/francesco/it/audiences/2023/documents/20230809-udienza-generale.html
+- Udienza Generale del 1° maggio 2024 - Catechesi. I vizi e le virtù. 17. La fede (Lc 1,38) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20240501-udienza-generale.html
+- Udienza Generale del 22 maggio 2024 - Catechesi. I vizi e le virtù. 20. L'umiltà (Lc 1,46-48) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20240522-udienza-generale.html
+- Udienza Generale del 7 agosto 2024 - Ciclo di Catechesi. Lo Spirito e la Sposa. Lo Spirito Santo guida il popolo di Dio incontro a Gesù nostra speranza. 5. “Incarnato per opera dello Spirito Santo da Maria vergine”. Come concepire e dare alla luce Gesù (Lc 1,31) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20240807-udienza-generale.html
+- Udienza Generale del 7 agosto 2024 - Ciclo di Catechesi. Lo Spirito e la Sposa. Lo Spirito Santo guida il popolo di Dio incontro a Gesù nostra speranza. 5. “Incarnato per opera dello Spirito Santo da Maria vergine”. Come concepire e dare alla luce Gesù (Lc 1,34-35) — https://www.vatican.va/content/francesco/it/audiences/2024/documents/20240807-udienza-generale.html
+- Udienza Generale del 22 gennaio 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. I. L’infanzia di Gesù. 2. L’annuncio a Maria. L’ascolto e la disponibilità (cfr Lc 1,26-38) (Lc 1,26-38) — https://www.vatican.va/content/francesco/it/audiences/2025/documents/20250122-udienza-generale.html
+- Udienza Generale del 22 gennaio 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. I. L’infanzia di Gesù. 2. L’annuncio a Maria. L’ascolto e la disponibilità (cfr Lc 1,26-38) (Lc 1,37) — https://www.vatican.va/content/francesco/it/audiences/2025/documents/20250122-udienza-generale.html
+- Udienza Generale del 22 gennaio 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. I. L’infanzia di Gesù. 2. L’annuncio a Maria. L’ascolto e la disponibilità (cfr Lc 1,26-38) (Lc 1,31) — https://www.vatican.va/content/francesco/it/audiences/2025/documents/20250122-udienza-generale.html
+- Udienza Generale del 5 febbraio 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. I. L’infanzia di Gesù. 4. «E beata colei che ha creduto» (Lc 1,45). La Visitazione e il Magnificat (Lc 1,45) — https://www.vatican.va/content/francesco/it/audiences/2025/documents/20250205-udienza-generale.html
+- Udienza Generale del 5 febbraio 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. I. L’infanzia di Gesù. 4. «E beata colei che ha creduto» (Lc 1,45). La Visitazione e il Magnificat (Lc 1,68) — https://www.vatican.va/content/francesco/it/audiences/2025/documents/20250205-udienza-generale.html
+- Udienza Generale del 5 febbraio 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. I. L’infanzia di Gesù. 4. «E beata colei che ha creduto» (Lc 1,45). La Visitazione e il Magnificat (Lc 1,46-55) — https://www.vatican.va/content/francesco/it/audiences/2025/documents/20250205-udienza-generale.html
+- Udienza Generale del 12 febbraio 2025 - Ciclo di Catechesi – Giubileo 2025. Gesù Cristo nostra speranza. I. L’infanzia di Gesù. 5. «È nato per voi un Salvatore, che è Cristo Signore» (Lc 2,11). La nascita di Gesù e la visita dei pastori (Lc 1,32-33) — https://www.vatican.va/content/francesco/it/audiences/2025/documents/20250212-udienza-generale.html
+- Lumen fidei (29 giugno 2013) (Lc 1,45) — https://www.vatican.va/content/francesco/it/encyclicals/documents/papa-francesco_20130629_enciclica-lumen-fidei.html
+- Santa Messa per la Giornata dei Catechisti (29 settembre 2013) (Lc 1,46) — https://www.vatican.va/content/francesco/it/homilies/2013/documents/papa-francesco_20130929_giornata-catechisti.html
+- Santa Messa all'International Stadium ad Amman (24 maggio 2014) (Lc 1,35) — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20140524_terra-santa-omelia-amman.html
+- Concelebrazione Eucaristica nell'ex Stadio Romagnoli (Campobasso, 5 luglio 2014) (Lc 1,38) — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20140705_molise-omelia.html
+- Santa Messa per la popolazione nel giorno della Festa della patrona Sant'Anna (Piazza davanti alla Reggia di Caserta, 26 luglio 2014) (Lc 1, 51-53) — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20140726_omelia-caserta.html
+- Santa Messa nella Solennità dell'Assunzione nel World Cup Stadium di Daejeon (15 agosto 2014) (Lc 1,54-55) — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20140815_corea-omelia-assunzione.html
+- Celebrazione Eucaristica nella Festività di Nostra Signora di Guadalupe (12 dicembre 2014) (Lc 1,28) — https://www.vatican.va/content/francesco/it/homilies/2014/documents/papa-francesco_20141212_nostra-signora-guadalupe.html
+- Santa Messa per i fedeli di Rito Armeno (12 aprile 2015) (Lc 1,50) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150412_omelia-fedeli-rito-armeno.html
+- Viaggio Apostolico - Bolivia: Santa Messa nella piazza del Cristo Redentore (Santa Cruz de la Sierra, 9 luglio 2015) (Lc 1,53) — https://www.vatican.va/content/francesco/it/homilies/2015/documents/papa-francesco_20150709_bolivia-omelia-santa-cruz.html
+- Viaggio Apostolico in Armenia: Santa Messa in Piazza Vartanants (Gyumri, 25 giugno 2016) (Lc 1,72) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160625_omelia-armenia-gyumri.html
+- Viaggio Apostolico in Polonia: Santa Messa in occasione del 1050° anniversario del Battesimo della Polonia, nell’area del Santuario a Częstochowa (28 luglio 2016) (Lc 1,48) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20160728_omelia-polonia-czestochowa.html
+- Viaggio Apostolico in Georgia e Azerbaijan: Santa Messa nello stadio M. Meskhi (Tbilisi, 1 ottobre 2016) (Lc 1,46-55) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20161001_omelia-georgia.html
+- Santa Messa in occasione della Festa della Beata Vergine Maria di Guadalupe (12 dicembre 2016) (Lc 1,45) — https://www.vatican.va/content/francesco/it/homilies/2016/documents/papa-francesco_20161212_omelia-guadalupe.html
+- Visita Pastorale a Milano: Santa Messa nel Parco di Monza (25 marzo 2017) (Lc 1,26-38) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170325_omelia-visitapastorale-milano.html
+- Visita Pastorale a Milano: Santa Messa nel Parco di Monza (25 marzo 2017) (Lc 1,37) — https://www.vatican.va/content/francesco/it/homilies/2017/documents/papa-francesco_20170325_omelia-visitapastorale-milano.html
+- Viaggio Apostolico in Cile: Santa Messa nel Campus Lobito (Iquique, 18 gennaio 2018) (Lc 1,28) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20180118_omelia-cile-iquique.html
+- Cappella Papale in occasione dell'apertura della XV Assemblea Generale Ordinaria del Sinodo dei Vescovi (3 ottobre 2018) (Lc 1,39) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20181003_omelia-inizio-sinodo.html
+- Santa Messa in occasione della Festa della Beata Vergine Maria di Guadalupe (12 dicembre 2018) (Lc 1, 46-48) — https://www.vatican.va/content/francesco/it/homilies/2018/documents/papa-francesco_20181212_omelia-guadalupe.html
+- Domenica delle Palme - XXXIV Giornata Mondiale della Gioventù (14 aprile 2019) (Lc 1,32-33) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190414_omelia-palme.html
+- Viaggio Apostolico in Romania: Santa Messa nella Cattedrale Cattolica di San Giuseppe (Bucarest, 31 maggio 2019) (Lc 1,39-56) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20190531_omelia-bucarest-romania.html
+- Concistoro Ordinario Pubblico per la creazione di tredici Cardinali (5 ottobre 2019) (Lc 1,48) — https://www.vatican.va/content/francesco/it/homilies/2019/documents/papa-francesco_20191005_omelia-concistoro-nuovicardinali.html
+- Viaggio Apostolico in Slovacchia: Santa Messa nella spianata del Santuario Nazionale di Šaštin (15 settembre 2021) (Lc 1,39) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/20210915-omelia-sastin.html
+- Viaggio Apostolico in Slovacchia: Santa Messa nella spianata del Santuario Nazionale di Šaštin (15 settembre 2021) (Lc 1,52) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/20210915-omelia-sastin.html
+- Viaggio Apostolico in Slovacchia: Santa Messa nella spianata del Santuario Nazionale di Šaštin (15 settembre 2021) (Lc 1,38) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/20210915-omelia-sastin.html
+- Solennità di Maria SS.ma Madre di Dio (1° gennaio 2021) (Lc 1,42) — https://www.vatican.va/content/francesco/it/homilies/2021/documents/papa-francesco_20210101_omelia-madredidio-pace.html
+- Solennità di Maria SS.ma Madre di Dio (1° gennaio 2022) (Lc 1,31-32) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220101_omelia-madredidio-pace.html
+- Celebrazione della Penitenza e Atto di consacrazione al Cuore Immacolato di Maria (25 marzo 2022) (Lc 1,39) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220325_omelia-penitenza.html
+- Domenica delle Palme (10 aprile 2022) (Lc 1,77) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220410-omelia-palme.html
+- Visita Pastorale a L’Aquila: Santa Messa (28 agosto 2022) (Lc 1,52) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20220828-omelia-laquila.html
+- Santa Messa nella Solennità di Cristo Re dell'Universo (Cattedrale di Santa Maria Assunta e San Gottardo di Asti, 20 novembre 2022) (Lc 1,52) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20221120-omelia-cristo-redelluniverso.html
+- Santa Messa in occasione della Festa della Beata Vergine Maria di Guadalupe (12 dicembre 2022) (Lc 1, 39) — https://www.vatican.va/content/francesco/it/homilies/2022/documents/20221212_omelia-guadalupe.html
+- Messa esequiale per il Sommo Pontefice Emerito Benedetto XVI (5 gennaio 2023) (Lc 1,54-55) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230105_omelia-esequie-benedetto-xvi.html
+- Viaggio Apostolico a Marsiglia: Santa Messa nello “Stadio Vélodrome” (23 settembre 2023) (Lc 1,39-45) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230923-marsiglia-omelia-messa.html
+- Veglia ecumenica di preghiera (30 settembre 2023) (Lc 1,31) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20230930-vegliaecumenica.html
+- Santa Messa in suffragio del defunto Sommo Pontefice Benedetto XVI e dei Cardinali e Vescovi defunti nel corso dell’anno (3 novembre 2023) (Lc 1,48) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20231103-omelia-defunti.html
+- Celebrazione dei Vespri e Te Deum in ringraziamento per l'anno trascorso (31 dicembre 2023) (Lc 1,55) — https://www.vatican.va/content/francesco/it/homilies/2023/documents/20231231-omelia-te-deum.html
+- Solennità di Maria SS.ma Madre di Dio (1° gennaio 2024) (Lc 1,35) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20240101_omelia-madredidio-pace.html
+- Viaggio Apostolico a Timor Leste: Santa Messa nella Spianata di Taci Tolu (Dili, 10 settembre 2024) (Lc 1,38) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20240910-timor-leste-messa.html
+- Santa Messa con i nuovi Cardinali e il Collegio Cardinalizio (8 dicembre 2024) (Lc 1,28) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20241208-omelia-nuovi-cardinali.html
+- Santa Messa con i nuovi Cardinali e il Collegio Cardinalizio (8 dicembre 2024) (Lc 1,27) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20241208-omelia-nuovi-cardinali.html
+- Santa Messa con i nuovi Cardinali e il Collegio Cardinalizio (8 dicembre 2024) (Lc 1,38) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20241208-omelia-nuovi-cardinali.html
+- Santa Messa con i nuovi Cardinali e il Collegio Cardinalizio (8 dicembre 2024) (Lc 1,38) — https://www.vatican.va/content/francesco/it/homilies/2024/documents/20241208-omelia-nuovi-cardinali.html
+- Quaresima 2016: "Misericordia io voglio e non sacrifici" (Mt 9,13). Le opere di misericordia nel cammino giubilare (Lc 1,48) — https://www.vatican.va/content/francesco/it/messages/lent/documents/papa-francesco_20151004_messaggio-quaresima2016.html

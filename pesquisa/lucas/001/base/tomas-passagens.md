@@ -1,0 +1,20 @@
+# Santo Tomás de Aquino: passagens que explicam Lucas 1
+- Autor: Santo Tomás de Aquino (c. 1225–1274)
+- Obra: II-II q.189; III q.27
+- Passagem: Lc 1; 2 trecho(s)
+- Edição: Corpus Thomisticum (texto latino)
+- Fonte: https://www.corpusthomisticum.org/sth3183.html ; https://www.corpusthomisticum.org/sth4027.html
+- Cobre: parágrafos do artigo que citam e explicam o versículo (escolha por máquina)
+- Oriental: não
+- Língua: latim
+- Baixado: 2026-12-28, por pesquisa/ferramentas/base/lc-mod-tomas.py
+
+> Escolha por máquina (resposta ou corpo com o texto do versículo): conferir se comenta ou só cita.
+
+**[II-II q. 189 a. 5 co.; Lc 1,?]**
+
+[46687] IIª-IIae, q. 189 a. 5 co. Respondeo dicendum quod, sicut supra dictum est, duplex est religionis votum. Unum simplex, quod consistit in sola promissione Deo facta, quae ex interiori mentis deliberatione procedit. Et hoc votum habet efficaciam ex iure divino. Quae tamen dupliciter tolli potest. Uno modo, per defectum deliberationis, ut patet in furiosis, quorum vota non sunt obligatoria, ut habetur extra, de regularibus et Transeunt. ad Relig., cap. sicut tenor. Et eadem est ratio de pueris qui nondum habent debitum usum rationis, per quem sunt doli capaces, quem quidem pueri habent, ut frequentius, circa quartumdecimum annum, puellae vero circa duodecimum, qui dicuntur anni pubertatis. In quibusdam tamen anticipatur, et in quibusdam tardatur, secundum diversam dispositionem naturae. Alio modo impeditur efficacia simplicis voti, si aliquis Deo voveat quod non est propriae potestatis, puta si servus, etiam usum rationis habens, voveat se religionem intrare, aut etiam ordinetur, ignorante domino; potest enim hoc dominus revocare, ut habetur in decretis, dist. LIV, cap. si servus. Et quia puer vel puella, infra pubertatis annos, naturaliter sunt in potestate patris quantum ad dispositionem suae vitae, poterit pater votum eorum revocare vel acceptare, si sibi placuerit, ut expresse dicitur de muliere, Num. XXX. Sic igitur si puer, ante annos pubertatis, simplex votum emittat, antequam habeat plenum usum rationis, non obligatur ex voto. Si autem habeat usum rationis ante annos pubertatis, obligatur quidem quantum in se est, ex suo voto, tamen potest obligatio removeri per auctoritatem patris, in cuius potestate adhuc existit; quia ordinatio legis, qua unus homo subditur alteri, respicit id quod in pluribus accidit. Si vero annos pubertatis excedat, non potest revocari auctoritate parentum; si tamen nondum haberet plenum usum rationis, non obligaretur quoad Deum. Aliud autem est votum solemne, quod facit monachum vel religiosum. Quod quidem subditur ordinationi Ecclesiae, propter solemnitatem quam habet annexam. Et quia Ecclesia respicit id quod in pluribus est, professio ante tempus pubertatis facta, quantumcumque aliquis habeat usum rationis plenum, ut sit doli capax, non habet suum effectum, ut faciat profitentem esse iam religiosum. Et tamen, licet ante annos pubertatis profiteri non possint, possunt tamen, cum voluntate parentum, in religione recipi ut
+
+**[III q. 27 a. 1 co.; Lc 1,?]**
+
+[48013] IIIª q. 27 a. 1 co. Respondeo dicendum quod de sanctificatione beatae Mariae, quod scilicet fuerit sanctificata in utero, nihil in Scriptura canonica traditur, quae etiam nec de eius nativitate mentionem facit. Sed sicut Augustinus, de assumptione ipsius virginis, rationabiliter argumentatur quod cum corpore sit assumpta in caelum, quod tamen Scriptura non tradit; ita etiam rationabiliter argumentari possumus quod fuerit sanctificata in utero. Rationabiliter enim creditur quod illa quae genuit unigenitum a patre, plenum gratiae et veritatis, prae omnibus aliis maiora gratiae privilegia accepit, unde legitur, Luc. I, quod Angelus ei dixit, ave, gratia plena. Invenimus autem quibusdam aliis hoc privilegialiter esse concessum ut in utero sanctificarentur, sicut Ieremias, cui dictum est, Ierem. I, antequam exires de vulva, sanctificavi te; et sicut Ioannes Baptista, de quo dictum est, Luc. I, spiritu sancto replebitur adhuc ex utero matris suae. Unde rationabiliter creditur quod beata virgo sanctificata fuerit antequam ex utero nasceretur.

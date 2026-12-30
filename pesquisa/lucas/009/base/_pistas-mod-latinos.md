@@ -1,0 +1,40 @@
+# Pistas (mod-latinos)
+
+- Augustinus Hipponensis, De doctrina Christiana, col. 0086 (cc 7305): «Luc. IX, 28» (v. 28)
+- Augustinus Hipponensis, Enarrationes in Psalmos, col. 0801 (cc 7329): «Luc. IX, 62» (v. 62)
+- Augustinus Hipponensis, Sermones de tempore, col. 1077 (cc 7335): «Luc. IX, 62» (v. 62)
+- Santo Agostinho (354–430): mais 4 lugar(es) que citam ou tratam Lc 9, fora do teto.
+- Ambrosius Mediolanensis, De fide, col. 0610B (cc 21369): «Luc. IX, 26 (nota de Migne)» (v. 26)
+- Ambrosius Mediolanensis, Enarrationes in XII psalmos Davidicos, col. 1105B (cc 6956): «Luc. IX, 62 (nota de Migne)» (v. 62)
+- Ambrosius Mediolanensis, De officiis ministrorum, col. 0062A (cc 6974): «Luc. IX, 56» (v. 56)
+- Santo Ambrósio (c. 340–397): mais 5 lugar(es) que citam ou tratam Lc 9, fora do teto.
+- Hieronymus Stridonensis, Commentaria in Isaiam, col. 0264C (cc 7170): «Luc. IX (nota de Migne)» (v. 10)
+- Hieronymus Stridonensis, Epistolae, col. 1016 (cc 7132): «Luc. 9. 53 (nota de Migne)» (v. 53)
+- Hieronymus Stridonensis, Dialogus contra Pelagianos, col. 0547A (cc 7158): «Luc. IX, 58 (nota de Migne)» (v. 58)
+- São Jerônimo (c. 347–420), fora do comentário: mais 16 lugar(es) que citam ou tratam Lc 9, fora do teto.
+- Gregorius I, Moralia II, col. 0566A (cc 8054): «Luc. IX, 23 (nota de Migne)» (v. 23)
+- Gregorius I, Homiliae in Ezechielem, col. 0892C (cc 21412): «Luc. IX, 26 (nota de Migne)» (v. 26)
+- Gregorius I, Moralia II, col. 0457B (cc 8054): «Luc. IX, 59 (nota de Migne)» (v. 59)
+- São Gregório Magno (c. 540–604): mais 8 lugar(es) que citam ou tratam Lc 9, fora do teto.
+- Hilarius Pictaviensis, Epistola seu libellus, col. 0738D (cc 6873): «Luc. IX, 29» (v. 29)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0613C (cc 21450): «Luc. IX, 41» (v. 41)
+- Hilarius Pictaviensis, Tractatus super psalmos, col. 0669C (cc 21450): «Luc. IX, 6» (v. 6)
+- Leo I, Sermones, col. 0389B (cc 7631): «Luc. IX, 62 (nota de Migne)» (v. 62)
+- Leo I, Epistolae, col. 0777B (cc 7630): «Luc. IX, 56 (nota de Migne)» (v. 56)
+- Leo I, Sermones, col. 0258C (cc 7631): «Luc. IX, 46» (v. 46)
+- Cyprianus Carthaginensis, Testimonia adversus Judaeos, col. 0739A (cc 21445): «Luc. IX, 62 (nota de Migne)» (v. 62)
+- Cyprianus Carthaginensis, Epistola de exhortatione martyrii, col. 0660C (cc 129): «Luc. IX, 62 (nota de Migne)» (v. 62)
+- Cyprianus Carthaginensis, De zelo et livore, col. 0645A (cc 128): «Luc. IX, 48» (v. 48)
+- São Cipriano de Cartago (m. 258): mais 4 lugar(es) que citam ou tratam Lc 9, fora do teto.
+- Tertullianus, De idololatria, col. 0689A (cc 46): «Luc., IX» (v. 58)
+- Tertullianus, De patientia, col. 1252A (cc 48): «Luc. IX (nota de Migne)» (v. 16)
+- Tertullianus, Adversus Marcionem, col. 0409A (cc 63): «Luc. IX» (v. 2)
+- Tertuliano (c. 160–c. 225): mais 1 lugar(es) que citam ou tratam Lc 9, fora do teto.
+- Bernardus Claraevallensis, Sermones de diversis, col. 0718B (cc 11257): «Luc. IX, 23 (nota de Migne)» (v. 23)
+- Bernardus Claraevallensis, Epistolae, col. 0075B (cc 21392): «Luc. IX, 62» (v. 62)
+- Bernardus Claraevallensis, Epistolae, col. 0227B (cc 21392): «Luc. IX, 62» (v. 62)
+- São Bernardo de Claraval (1090–1153): mais 10 lugar(es) que citam ou tratam Lc 9, fora do teto.
+- Fulgentius Ruspensis, Libri ad Trasimundum, col. 0225C (cc 7812): «Luc. IX, 21 (nota de Migne)» (v. 21)
+- Beda, Super epistolas Catholicas, col. 0097C (cc 8492): «Luc. IX» (v. 26)
+- Joannes Cassianus, Collationes, col. 1286B (cc 7530): «Lucae IX» (v. 23)
+- Outros Padres latinos (vários): mais 27 lugar(es) que citam ou tratam Lc 9, fora do teto.
