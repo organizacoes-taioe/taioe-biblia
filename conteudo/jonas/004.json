@@ -1,0 +1,44 @@
+{
+ "livro": "jonas",
+ "cap": 4,
+ "estado": "em preparo",
+ "atualizado": "2026-12-30",
+ "trechos": [
+  {"id": "1", "titulo": "A ira de Jonas", "de": 1},
+  {"id": "2", "titulo": "A mamoneira e a compaixão de Deus", "de": 5}
+ ],
+ "texto": [
+  {"s": "A ira de Jonas"},
+  {"v": 1, "t": "Jonas ficou muito desgostoso com isso e se irritou;"},
+  {"v": 2, "t": "e orou ao Senhor, dizendo: Ah, Senhor, não era isto o que eu dizia quando ainda estava na minha terra? Foi por isso que me apressei a fugir para Társis. Pois eu sabia que tu és um Deus clemente e compassivo, lento para a ira e rico em misericórdia, e que te arrependes do mal."},
+  {"v": 3, "t": "Agora, Senhor, tira-me a vida, eu te peço, pois para mim é melhor morrer do que viver."},
+  {"v": 4, "t": "O Senhor respondeu: Fazes bem em ficar irado?"},
+  {"s": "A mamoneira e a compaixão de Deus"},
+  {"v": 5, "t": "Jonas saiu da cidade e se sentou a oriente dela; fez ali uma cabana e se sentou debaixo dela, à sombra, até ver o que aconteceria na cidade."},
+  {"v": 6, "t": "O Senhor Deus fez crescer uma mamoneira, que subiu por cima de Jonas, para dar sombra à sua cabeça e livrá-lo do seu desgosto. Jonas ficou muito contente com a mamoneira."},
+  {"v": 7, "t": "Mas, ao raiar da aurora do dia seguinte, Deus mandou um verme, que picou a mamoneira, e ela secou."},
+  {"v": 8, "t": "Quando o sol nasceu, Deus mandou um vento quente do oriente; o sol bateu na cabeça de Jonas, e ele desfaleceu e pediu a morte, dizendo: Para mim é melhor morrer do que viver."},
+  {"v": 9, "t": "Deus disse a Jonas: Fazes bem em ficar irado por causa da mamoneira? Ele respondeu: Faço bem em ficar irado, até a morte.", "np": 1},
+  {"v": 10, "t": "O Senhor disse: Tu tens pena da mamoneira, que não te custou trabalho e que não fizeste crescer, que numa noite nasceu e numa noite pereceu."},
+  {"v": 11, "t": "E eu não havia de ter pena de Nínive, a grande cidade, onde há mais de cento e vinte mil pessoas que não sabem distinguir a mão direita da esquerda, e também muitos animais?"}
+ ],
+ "notas": [
+  {"id": "n01", "v": 6, "apos": "mamoneira", "texto": "Arbusto de folhas largas, que cresce depressa.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 11, "apos": "esquerda", "texto": "As crianças pequenas, ou gente que não sabe o que faz.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {},
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "jn-4-6-mamoneira-ou-hera",
+    "ref": "Jn 4,6",
+    "titulo": "Jn 4,6: «mamoneira» ou «hera»?",
+    "contexto": "A planta tem no hebraico um nome que só aparece neste capítulo, e não se sabe ao certo qual é. Muitos pensam na mamoneira, que cresce depressa e tem folhas largas. São Jerônimo traduziu «hera», e a Nova Vulgata ficou com ela; a Bíblia grega diz «cabaceira».",
+    "opcoes": [
+     {"id": "a", "texto": "«O Senhor Deus fez crescer uma mamoneira»", "nota": "É a planta mais provável, e a que melhor explica a sombra. Nos comentários dos Padres ficaria «hera» ou «cabaceira», como eles leram.", "recomendada": true},
+     {"id": "b", "texto": "«O Senhor Deus fez crescer uma hera»", "nota": "Como São Jerônimo e a Nova Vulgata; combina com os comentários latinos."}
+    ]
+   }
+  ]
+ }
+}

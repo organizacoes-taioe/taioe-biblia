@@ -1,0 +1,28 @@
+{
+ "livro": "jonas",
+ "cap": 3,
+ "estado": "em preparo",
+ "atualizado": "2026-12-30",
+ "trechos": [
+  {"id": "1", "titulo": "Jonas prega em Nínive", "de": 1},
+  {"id": "2", "titulo": "A conversão de Nínive", "de": 5}
+ ],
+ "texto": [
+  {"s": "Jonas prega em Nínive"},
+  {"v": 1, "t": "A palavra do Senhor foi dirigida a Jonas pela segunda vez:"},
+  {"v": 2, "t": "Levanta-te, vai a Nínive, a grande cidade, e proclama-lhe a mensagem que eu te digo."},
+  {"v": 3, "t": "Jonas se levantou e foi a Nínive, conforme a palavra do Senhor. Nínive era uma cidade grande diante de Deus: eram precisos três dias para atravessá-la."},
+  {"v": 4, "t": "Jonas começou a entrar pela cidade, caminhando um dia inteiro, e proclamava: Mais quarenta dias, e Nínive será destruída."},
+  {"s": "A conversão de Nínive"},
+  {"v": 5, "t": "Os ninivitas acreditaram em Deus; proclamaram um jejum e se vestiram de saco, do maior ao menor."},
+  {"v": 6, "t": "A notícia chegou ao rei de Nínive; ele se levantou do trono, tirou o seu manto, cobriu-se de saco e se sentou sobre a cinza."},
+  {"v": 7, "t": "E mandou proclamar em Nínive, por decreto do rei e dos seus grandes: Homens e animais, bois e ovelhas não provem coisa alguma, não pastem nem bebam água;"},
+  {"v": 8, "t": "cubram-se de saco homens e animais e clamem a Deus com força; converta-se cada um do seu mau caminho e da violência que há nas suas mãos."},
+  {"v": 9, "t": "Quem sabe se Deus não volta atrás e se arrepende, e desiste do ardor da sua ira, e não pereceremos?"},
+  {"v": 10, "t": "Deus viu o que eles fizeram, como se converteram do seu mau caminho, e se arrependeu do mal que tinha dito que lhes faria, e não o fez."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 5, "texto": "Jesus deu os ninivitas como exemplo de conversão (Mt 12,41).", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}

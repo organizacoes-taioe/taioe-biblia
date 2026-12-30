@@ -1,0 +1,47 @@
+{
+ "livro": "abdias",
+ "cap": 1,
+ "estado": "em preparo",
+ "atualizado": "2026-12-30",
+ "trechos": [
+  {"id": "1", "titulo": "O orgulho de Edom será abatido", "de": 1},
+  {"id": "2", "titulo": "A violência contra o irmão", "de": 10},
+  {"id": "3", "titulo": "O dia do Senhor", "de": 15}
+ ],
+ "texto": [
+  {"s": "O orgulho de Edom será abatido"},
+  {"v": 1, "l": ["Visão de Abdias.", "Assim diz o Senhor Deus a respeito de Edom:", "Ouvimos uma notícia da parte do Senhor,", "e um mensageiro foi enviado às nações:", "Levantai-vos! Levantemo-nos", "contra ele para a guerra!"]},
+  {"v": 2, "l": ["Eis que te fiz pequeno entre as nações,", "e és muito desprezado."], "np": 1},
+  {"v": 3, "l": ["O orgulho do teu coração te enganou,", "a ti que moras nas fendas do rochedo", "e tens nas alturas a tua morada,", "que dizes no teu coração:", "Quem me fará descer por terra?"]},
+  {"v": 4, "l": ["Ainda que te eleves como a águia", "e ponhas o teu ninho entre as estrelas,", "de lá te farei descer,", "oráculo do Senhor."]},
+  {"v": 5, "l": ["Se viessem a ti ladrões,", "ou salteadores de noite", "(como estás arruinado!),", "não roubariam só o que lhes bastasse?", "Se viessem a ti vindimadores,", "não deixariam ao menos alguns cachos?"], "np": 1},
+  {"v": 6, "l": ["Como revistaram Esaú!", "Vasculharam os seus tesouros escondidos."]},
+  {"v": 7, "l": ["Até a fronteira te expulsaram", "todos os teus aliados;", "enganaram-te, prevaleceram contra ti", "os teus amigos;", "os que comem o teu pão", "armam ciladas debaixo de ti.", "Não há inteligência nele."]},
+  {"v": 8, "l": ["Naquele dia,", "oráculo do Senhor,", "não farei desaparecer os sábios de Edom", "e a inteligência do monte de Esaú?"], "np": 1},
+  {"v": 9, "l": ["Os teus valentes, Temã, ficarão apavorados,", "para que pereçam todos os homens do monte de Esaú."]},
+  {"s": "A violência contra o irmão"},
+  {"v": 10, "l": ["Pela matança", "e pela violência", "contra o teu irmão Jacó,", "a vergonha te cobrirá,", "e serás exterminado para sempre."]},
+  {"v": 11, "l": ["No dia em que ficaste do outro lado,", "quando estrangeiros capturavam o seu exército", "e forasteiros entravam pelas suas portas", "e lançavam sortes sobre Jerusalém,", "tu também eras como um deles."]},
+  {"v": 12, "l": ["Não olhes com prazer para o dia do teu irmão,", "o dia da sua desgraça;", "não te alegres à custa dos filhos de Judá", "no dia em que pereceram,", "nem abras a boca com arrogância", "no dia da angústia."], "np": 1},
+  {"v": 13, "l": ["Não entres pela porta do meu povo", "no dia da sua ruína;", "não olhes, também tu, com prazer para a sua desgraça", "no dia da sua ruína,", "e não estendas a mão sobre os seus bens", "no dia da sua ruína;"]},
+  {"v": 14, "l": ["não te ponhas nas encruzilhadas", "para matar os seus fugitivos,", "e não entregues os seus sobreviventes", "no dia da angústia."]},
+  {"s": "O dia do Senhor"},
+  {"v": 15, "l": ["Pois está próximo o dia do Senhor", "sobre todas as nações:", "como fizeste, assim te será feito;", "o mal que fizeste recairá sobre a tua cabeça."]},
+  {"v": 16, "l": ["Pois, assim como bebestes sobre o meu monte santo,", "assim beberão sem cessar todas as nações;", "beberão e engolirão", "e serão como se nunca tivessem existido."]},
+  {"v": 17, "l": ["Mas no monte Sião haverá salvação,", "e ele será um lugar santo;", "e a casa de Jacó terá de volta", "o que lhe pertence."], "np": 1},
+  {"v": 18, "l": ["A casa de Jacó será fogo,", "a casa de José, chama,", "e a casa de Esaú, palha:", "eles a incendiarão e a devorarão,", "e não restará sobrevivente da casa de Esaú,", "pois o Senhor falou."]},
+  {"v": 19, "l": ["Os do Negueb possuirão o monte de Esaú,", "e os da Sefelá, a terra dos filisteus;", "possuirão o território de Efraim", "e o território de Samaria,", "e Benjamim possuirá Galaad;"], "np": 1},
+  {"v": 20, "l": ["e os deportados deste exército dos filhos de Israel", "possuirão a terra dos cananeus até Sarepta;", "e os deportados de Jerusalém que estão em Sefarad", "possuirão as cidades do Negueb."]},
+  {"v": 21, "l": ["Subirão salvadores ao monte Sião", "para julgar o monte de Esaú,", "e o reino será do Senhor."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Edom", "texto": "Povo vizinho, descendente de Esaú, o irmão de Jacó. Quando Jerusalém foi destruída, em 587 a.C., Edom se aproveitou da sua ruína.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 3, "apos": "rochedo", "texto": "Edom ficava nas montanhas ao sul do mar Morto, com fortalezas escavadas na rocha.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 8, "apos": "sábios", "texto": "Os edomitas tinham fama de sábios.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n04", "v": 12, "texto": "O profeta fala como se ainda pudesse impedir o que já aconteceu.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n05", "v": 16, "apos": "beberão", "texto": "Beber o cálice é imagem do castigo de Deus.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n06", "v": 18, "apos": "José", "texto": "O reino do norte, onde ficavam as tribos de Efraim e Manassés, filhos de José.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n07", "v": 20, "apos": "Sefarad", "texto": "Sarepta ficava na Fenícia, ao norte de Israel; Sefarad talvez seja Sardes, na Ásia Menor.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}

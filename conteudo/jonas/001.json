@@ -1,0 +1,36 @@
+{
+ "livro": "jonas",
+ "cap": 1,
+ "estado": "em preparo",
+ "atualizado": "2026-12-30",
+ "trechos": [
+  {"id": "1", "titulo": "Jonas foge do Senhor", "de": 1},
+  {"id": "2", "titulo": "A tempestade", "de": 4}
+ ],
+ "texto": [
+  {"s": "Jonas foge do Senhor"},
+  {"v": 1, "t": "A palavra do Senhor foi dirigida a Jonas, filho de Amati:"},
+  {"v": 2, "t": "Levanta-te, vai a Nínive, a grande cidade, e proclama contra ela, porque a sua maldade subiu até a minha presença."},
+  {"v": 3, "t": "Mas Jonas se levantou para fugir para Társis, para longe da presença do Senhor. Desceu a Jope, encontrou um navio que ia para Társis, pagou a passagem e embarcou, para ir com eles a Társis, para longe da presença do Senhor."},
+  {"s": "A tempestade"},
+  {"v": 4, "t": "Mas o Senhor lançou sobre o mar um vento forte, e houve no mar uma grande tempestade, a ponto de o navio estar para se despedaçar."},
+  {"v": 5, "t": "Os marinheiros tiveram medo, e cada um clamava ao seu deus; e lançaram ao mar a carga que estava no navio, para aliviá-lo. Jonas, porém, tinha descido ao porão do navio e, deitado, dormia profundamente."},
+  {"v": 6, "t": "O capitão se aproximou dele e lhe disse: Que fazes aí, dormindo? Levanta-te, invoca o teu Deus; talvez esse Deus se lembre de nós, e não pereçamos."},
+  {"v": 7, "t": "E diziam uns aos outros: Vinde, lancemos sortes, para sabermos por culpa de quem nos veio este mal. Lançaram sortes, e a sorte caiu sobre Jonas.", "np": 1},
+  {"v": 8, "t": "Disseram-lhe então: Explica-nos por culpa de quem nos veio este mal. Qual é a tua profissão? De onde vens? Qual é a tua terra, e de que povo és tu?"},
+  {"v": 9, "t": "Ele lhes respondeu: Eu sou hebreu e temo o Senhor, o Deus do céu, que fez o mar e a terra firme."},
+  {"v": 10, "t": "Os homens ficaram com muito medo e lhe disseram: Que fizeste? Pois os homens sabiam que ele fugia da presença do Senhor, porque ele lhes tinha contado."},
+  {"v": 11, "t": "E lhe perguntaram: Que faremos contigo, para que o mar se acalme para nós? Pois o mar se agitava cada vez mais.", "np": 1},
+  {"v": 12, "t": "Ele lhes respondeu: Pegai-me e lançai-me ao mar, e o mar se acalmará para vós; pois eu sei que é por minha causa que esta grande tempestade caiu sobre vós."},
+  {"v": 13, "t": "Os homens remavam com força para voltar à terra firme, mas não conseguiam, porque o mar se agitava cada vez mais contra eles.", "np": 1},
+  {"v": 14, "t": "Então clamaram ao Senhor e disseram: Nós te suplicamos, Senhor, não nos deixes perecer por causa da vida deste homem, e não faças cair sobre nós sangue inocente, pois tu, Senhor, fizeste como quiseste."},
+  {"v": 15, "t": "Pegaram Jonas e o lançaram ao mar; e o mar acalmou a sua fúria."},
+  {"v": 16, "t": "Os homens temeram muito o Senhor, ofereceram sacrifícios ao Senhor e fizeram votos."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Amati", "texto": "Profeta do reino do norte, no tempo de Jeroboão II, no século VIII a.C. (2 Rs 14,25).", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 2, "apos": "Nínive", "texto": "Cidade da Assíria, o império que destruiu o reino do norte e que Israel mais temia.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 3, "apos": "Társis", "texto": "Lugar distante, a ocidente, talvez na Espanha. Nínive ficava a oriente.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}
