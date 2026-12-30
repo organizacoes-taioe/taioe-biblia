@@ -1,0 +1,36 @@
+{
+ "livro": "amos",
+ "cap": 9,
+ "estado": "em revisão",
+ "atualizado": "2026-12-30",
+ "trechos": [
+  {"id": "1", "titulo": "Ninguém escapará", "de": 1},
+  {"id": "2", "titulo": "A tenda de Davi será reerguida", "de": 11}
+ ],
+ "texto": [
+  {"s": "Ninguém escapará"},
+  {"v": 1, "l": ["Vi o Senhor", "de pé junto ao altar,", "e ele disse: Golpeia o capitel,", "e que tremam os umbrais;", "quebra-os sobre a cabeça de todos,", "e o resto deles eu matarei à espada;", "nenhum deles conseguirá fugir,", "nenhum sobrevivente escapará."]},
+  {"v": 2, "l": ["Ainda que cavem até a morada dos mortos,", "de lá a minha mão os tirará;", "ainda que subam ao céu,", "de lá os farei descer."], "np": 1},
+  {"v": 3, "l": ["Ainda que se escondam no alto do Carmelo,", "lá os procurarei e os agarrarei;", "ainda que se ocultem dos meus olhos", "no fundo do mar,", "lá ordenarei à serpente que os morda;"]},
+  {"v": 4, "l": ["ainda que vão para o exílio", "diante dos seus inimigos,", "lá ordenarei à espada que os mate;", "porei os meus olhos sobre eles", "para o mal, e não para o bem."]},
+  {"v": 5, "l": ["O Senhor, Deus dos exércitos,", "toca a terra, e ela se derrete;", "ficam de luto todos os que nela habitam;", "ela sobe toda como o rio", "e baixa como o rio do Egito."], "np": 1},
+  {"v": 6, "l": ["Ele constrói no céu os seus aposentos", "e firma a sua abóbada sobre a terra;", "chama as águas do mar", "e as derrama sobre a face da terra:", "Senhor é o seu nome."]},
+  {"v": 7, "l": ["Não sois para mim como os etíopes,", "filhos de Israel?", "— oráculo do Senhor.", "Não fiz eu Israel subir", "da terra do Egito,", "os filisteus de Caftor", "e os sírios de Quir?"], "np": 1},
+  {"v": 8, "l": ["Eis que os olhos do Senhor Deus", "estão sobre o reino pecador,", "e eu o exterminarei", "da face da terra;", "mas não exterminarei por completo", "a casa de Jacó,", "oráculo do Senhor."], "np": 1},
+  {"v": 9, "l": ["Pois eis que darei ordens", "e sacudirei a casa de Israel entre todas as nações,", "como se sacode o trigo na peneira,", "sem que caia por terra uma só pedrinha."], "np": 1},
+  {"v": 10, "l": ["Morrerão à espada todos os pecadores do meu povo,", "que dizem: A desgraça não se aproximará", "nem nos alcançará."]},
+  {"s": "A tenda de Davi será reerguida"},
+  {"v": 11, "l": ["Naquele dia erguerei", "a tenda de Davi, que caiu,", "e fecharei as suas brechas;", "levantarei o que estava em ruínas", "e a reconstruirei como nos dias antigos,"]},
+  {"v": 12, "l": ["para que possuam", "o resto de Edom", "e todas as nações", "sobre as quais foi invocado o meu nome,", "oráculo do Senhor, que fará estas coisas."]},
+  {"v": 13, "l": ["Eis que vêm dias,", "oráculo do Senhor,", "em que o lavrador alcançará o ceifeiro,", "e o que pisa as uvas, o que semeia;", "os montes destilarão vinho novo,", "e todas as colinas se derreterão."], "np": 1},
+  {"v": 14, "l": ["Mudarei a sorte do meu povo Israel;", "reconstruirão as cidades devastadas", "e nelas habitarão,", "plantarão vinhas e beberão o seu vinho,", "cultivarão pomares e comerão os seus frutos."], "np": 1},
+  {"v": 15, "l": ["Eu os plantarei na sua terra,", "e não serão mais arrancados", "da terra que lhes dei,", "diz o Senhor, teu Deus."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 3, "apos": "Carmelo", "texto": "Monte coberto de mata, à beira do mar.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 7, "apos": "Caftor", "texto": "A ilha de Creta.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 11, "apos": "Davi", "texto": "A casa real de Davi. São Tiago cita estes versículos no concílio de Jerusalém, para receber os pagãos na Igreja (At 15,16-17).", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n04", "v": 13, "apos": "semeia", "texto": "A colheita será tão grande que não terminará antes da semeadura seguinte.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}

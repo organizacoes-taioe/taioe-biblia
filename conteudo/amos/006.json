@@ -1,0 +1,36 @@
+{
+ "livro": "amos",
+ "cap": 6,
+ "estado": "em revisão",
+ "atualizado": "2026-12-30",
+ "trechos": [
+  {"id": "1", "titulo": "Ai dos que vivem tranquilos", "de": 1},
+  {"id": "2", "titulo": "O Senhor detesta o orgulho de Jacó", "de": 8}
+ ],
+ "texto": [
+  {"s": "Ai dos que vivem tranquilos"},
+  {"v": 1, "l": ["Ai dos que vivem tranquilos em Sião", "e dos que se sentem seguros no monte de Samaria,", "os notáveis da primeira das nações,", "a quem recorre a casa de Israel!"]},
+  {"v": 2, "l": ["Passai por Calane e vede;", "ide de lá a Emat, a grande,", "e descei a Gat dos filisteus.", "São elas melhores do que estes reinos?", "É o território delas maior que o vosso?"]},
+  {"v": 3, "l": ["Vós afastais o dia da desgraça", "e aproximais o reinado da violência."], "np": 1},
+  {"v": 4, "l": ["Deitam-se em leitos de marfim,", "estendidos nos seus divãs,", "comem cordeiros do rebanho", "e bezerros tirados do estábulo;"], "np": 1},
+  {"v": 5, "l": ["cantam ao som da harpa", "e, como Davi, inventam para si instrumentos de música;"]},
+  {"v": 6, "l": ["bebem vinho em taças", "e se perfumam com os óleos mais finos,", "mas não se afligem com a ruína de José."]},
+  {"v": 7, "l": ["Por isso agora irão para o exílio à frente dos deportados,", "e acabará a festa dos devassos."], "np": 1},
+  {"s": "O Senhor detesta o orgulho de Jacó"},
+  {"v": 8, "l": ["O Senhor Deus jurou por si mesmo,", "oráculo do Senhor, Deus dos exércitos:", "Detesto o orgulho de Jacó", "e odeio os seus palácios;", "entregarei a cidade com tudo o que ela contém."]},
+  {"v": 9, "l": ["Se restarem", "dez homens numa casa,", "também eles morrerão;"], "np": 1},
+  {"v": 10, "l": ["um parente virá buscar o morto", "e queimá-lo, para levar os ossos para fora da casa,", "e dirá ao que está no fundo da casa:", "Há ainda alguém contigo?", "Ele responderá: Ninguém.", "E o outro dirá: Silêncio!", "Não se deve mencionar o nome do Senhor."]},
+  {"v": 11, "l": ["Pois eis que o Senhor dá ordens,", "e ele reduzirá a escombros a casa grande", "e a pedaços a casa pequena."], "np": 1},
+  {"v": 12, "l": ["Correm cavalos sobre os rochedos,", "ou se lavra ali com bois?", "Mas vós transformastes o direito em veneno", "e o fruto da justiça em absinto."], "np": 1},
+  {"v": 13, "l": ["Vós vos alegrais por Lodabar", "e dizeis: Não foi com a nossa força", "que tomamos Carnaim?"], "np": 1},
+  {"v": 14, "l": ["Pois eis que levantarei contra vós, casa de Israel,", "oráculo do Senhor, Deus dos exércitos, uma nação,", "e ela vos oprimirá desde a entrada de Emat", "até a torrente da Arabá."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 2, "apos": "filisteus", "texto": "Três cidades que já tinham caído nas mãos de inimigos.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 6, "apos": "José", "texto": "O reino do norte, onde ficavam as tribos de Efraim e Manassés, filhos de José.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 10, "apos": "Senhor", "texto": "Os que sobrevivem têm medo até de dizer o nome de Deus, para não atrair um novo castigo.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n04", "v": 13, "apos": "Carnaim", "texto": "Duas cidades que o rei Jeroboão II tinha reconquistado. O nome da primeira soa, em hebraico, como «coisa de nada».", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n05", "v": 14, "apos": "Arabá", "texto": "De Emat, ao norte, à Arabá, ao sul: todo o território de Israel.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}

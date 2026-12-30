@@ -1,0 +1,53 @@
+{
+ "livro": "amos",
+ "cap": 7,
+ "estado": "em revisão",
+ "atualizado": "2026-12-30",
+ "trechos": [
+  {"id": "1", "titulo": "Os gafanhotos, o fogo e o fio de prumo", "de": 1},
+  {"id": "2", "titulo": "Amós e Amasias", "de": 10}
+ ],
+ "texto": [
+  {"s": "Os gafanhotos, o fogo e o fio de prumo"},
+  {"v": 1, "t": "Eis o que o Senhor Deus me mostrou: ele formava gafanhotos quando começava a brotar a erva tardia, a erva que brota depois da ceifa reservada ao rei."},
+  {"v": 2, "t": "Quando eles acabaram de devorar a erva da terra, eu disse: Senhor Deus, perdoa, eu te suplico! Como poderá Jacó subsistir, sendo tão pequeno?"},
+  {"v": 3, "t": "O Senhor se arrependeu disso: Não acontecerá, disse o Senhor."},
+  {"v": 4, "t": "Eis o que o Senhor Deus me mostrou: o Senhor Deus chamava o fogo para a contenda, e o fogo devorou o grande abismo e ia devorando também a terra.", "np": 1},
+  {"v": 5, "t": "Eu disse: Senhor Deus, para, eu te suplico! Como poderá Jacó subsistir, sendo tão pequeno?"},
+  {"v": 6, "t": "O Senhor se arrependeu disso: Também isto não acontecerá, disse o Senhor Deus."},
+  {"v": 7, "t": "Eis o que ele me mostrou: o Senhor estava de pé sobre um muro levantado a prumo, com um fio de prumo na mão.", "np": 1},
+  {"v": 8, "t": "O Senhor me disse: Que vês, Amós? Respondi: Um fio de prumo. E o Senhor disse: Eis que vou pôr um fio de prumo no meio do meu povo Israel; não tornarei a perdoar-lhe."},
+  {"v": 9, "t": "Os lugares altos de Isaac serão destruídos, os santuários de Israel serão devastados, e eu me levantarei com a espada contra a casa de Jeroboão."},
+  {"s": "Amós e Amasias"},
+  {"v": 10, "t": "Então Amasias, sacerdote de Betel, mandou dizer a Jeroboão, rei de Israel: Amós está conspirando contra ti no meio da casa de Israel; a terra não pode mais suportar todas as suas palavras."},
+  {"v": 11, "t": "Pois assim diz Amós: Jeroboão morrerá pela espada, e Israel será deportado para longe da sua terra."},
+  {"v": 12, "t": "E Amasias disse a Amós: Vidente, vai-te embora! Foge para a terra de Judá; come lá o teu pão e profetiza lá;"},
+  {"v": 13, "t": "mas em Betel não profetizes mais, porque é o santuário do rei e um templo do reino."},
+  {"v": 14, "l": ["Amós respondeu a Amasias:", "Eu não sou profeta", "nem filho de profeta;", "sou vaqueiro e cultivo sicômoros."], "np": 1},
+  {"v": 15, "l": ["Mas o Senhor me tomou", "quando eu seguia o rebanho,", "e o Senhor me disse:", "Vai, profetiza ao meu povo Israel."]},
+  {"v": 16, "t": "E agora ouve a palavra do Senhor. Tu dizes: Não profetizes contra Israel e não pregues contra a casa de Isaac.", "np": 1},
+  {"v": 17, "t": "Por isso assim diz o Senhor: A tua mulher se prostituirá na cidade, os teus filhos e as tuas filhas cairão pela espada, a tua terra será repartida a cordel, e tu morrerás numa terra impura, e Israel será deportado para longe da sua terra."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "rei", "texto": "O primeiro corte do capim era do rei; o que brotava depois era o sustento do povo.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 8, "apos": "povo Israel", "texto": "O fio de prumo mostra se a parede está torta e tem de ser derrubada.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 10, "apos": "Betel", "texto": "O santuário principal do reino do norte, fundado pelo primeiro rei Jeroboão (1 Rs 12,26-33).", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n04", "v": 14, "apos": "sicômoros", "texto": "«Filho de profeta» era o membro de um grupo de profetas. Amós vivia do seu trabalho, e não da profecia. O sicômoro é uma figueira de frutos pobres.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n05", "v": 17, "apos": "impura", "texto": "Terra estrangeira, onde não se podia oferecer culto ao Senhor.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {},
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "am-7-7-prumo-ou-colher",
+    "ref": "Am 7,7-8",
+    "titulo": "Am 7,7-8: «fio de prumo» ou «colher de pedreiro»?",
+    "contexto": "A palavra hebraica só aparece aqui, e o seu sentido é incerto. Muitas traduções modernas entendem o fio de prumo, com que se vê se a parede está torta. A Vulgata diz «colher de pedreiro», a ferramenta de quem reboca o muro, e é ela que os Padres latinos comentam.",
+    "opcoes": [
+     {"id": "a", "texto": "«o Senhor estava de pé sobre um muro levantado a prumo, com um fio de prumo na mão»", "nota": "Combina com o juízo que vem depois, e com 2 Rs 21,13, em que o prumo também é imagem do juízo.", "recomendada": true},
+     {"id": "b", "texto": "«o Senhor estava de pé sobre um muro rebocado, com uma colher de pedreiro na mão»", "nota": "Como a Vulgata; é a forma que os Padres latinos comentam."}
+    ]
+   }
+  ]
+ }
+}

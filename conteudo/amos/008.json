@@ -1,0 +1,38 @@
+{
+ "livro": "amos",
+ "cap": 8,
+ "estado": "em revisão",
+ "atualizado": "2026-12-30",
+ "trechos": [
+  {"id": "1", "titulo": "Chegou o fim para o meu povo", "de": 1},
+  {"id": "2", "titulo": "Contra os que exploram os pobres", "de": 4},
+  {"id": "3", "titulo": "A fome da palavra do Senhor", "de": 9}
+ ],
+ "texto": [
+  {"s": "Chegou o fim para o meu povo"},
+  {"v": 1, "l": ["Eis o que o Senhor Deus me mostrou:", "um cesto de frutas maduras."]},
+  {"v": 2, "l": ["Ele disse: Que vês, Amós?", "Respondi: Um cesto de frutas maduras.", "E o Senhor me disse:", "Chegou o fim para o meu povo Israel;", "não tornarei a perdoar-lhe."], "np": 1},
+  {"v": 3, "l": ["Naquele dia, os cânticos do templo serão gemidos,", "oráculo do Senhor Deus;", "serão muitos os cadáveres,", "em toda parte serão jogados: silêncio!"]},
+  {"s": "Contra os que exploram os pobres"},
+  {"v": 4, "l": ["Ouvi isto, vós que esmagais o pobre", "e quereis eliminar os humildes da terra,"]},
+  {"v": 5, "l": ["vós que dizeis: Quando passará a lua nova,", "para vendermos o trigo?", "E o sábado, para abrirmos os celeiros,", "para diminuirmos a medida e aumentarmos o siclo", "e falsearmos as balanças,"]},
+  {"v": 6, "l": ["para comprarmos os fracos por dinheiro", "e o pobre por um par de sandálias,", "e para vendermos até o refugo do trigo?"]},
+  {"v": 7, "l": ["O Senhor jurou pelo orgulho de Jacó:", "Jamais esquecerei nenhuma das suas obras."], "np": 1},
+  {"v": 8, "l": ["Não tremerá a terra por causa disso,", "e não ficarão de luto todos os que nela habitam?", "Não subirá toda ela como o rio,", "não se agitará e baixará como o rio do Egito?"]},
+  {"s": "A fome da palavra do Senhor"},
+  {"v": 9, "l": ["Naquele dia acontecerá,", "oráculo do Senhor Deus:", "farei o sol se pôr ao meio-dia", "e escurecerei a terra em pleno dia;"]},
+  {"v": 10, "l": ["transformarei as vossas festas em luto", "e todos os vossos cantos em lamentação;", "farei que todos vistam pano de saco", "e que todas as cabeças sejam raspadas;", "farei que seja como o luto por um filho único,", "e o seu fim, como um dia amargo."]},
+  {"v": 11, "l": ["Eis que vêm dias,", "oráculo do Senhor,", "em que mandarei fome sobre a terra;", "não fome de pão nem sede de água,", "mas de ouvir a palavra do Senhor."], "np": 1},
+  {"v": 12, "l": ["Andarão errantes de mar a mar", "e correrão do norte ao oriente,", "buscando a palavra do Senhor,", "e não a encontrarão."]},
+  {"v": 13, "l": ["Naquele dia desfalecerão de sede", "as virgens formosas e os jovens."], "np": 1},
+  {"v": 14, "l": ["Os que juram pelo pecado de Samaria", "e dizem: Pela vida do teu Deus, Dã!", "e: Pela vida do caminho de Bersabeia!", "cairão e não se levantarão mais."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 2, "apos": "maduras", "texto": "Em hebraico, «fruta madura» e «fim» têm quase o mesmo som.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 5, "apos": "siclo", "texto": "Vendiam menos trigo do que diziam e cobravam mais: o siclo era o peso com que se media a prata do pagamento. Na lua nova e no sábado não se fazia comércio.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 8, "apos": "Egito", "texto": "O Nilo, que sobe e baixa todos os anos.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n04", "v": 10, "apos": "raspadas", "texto": "Pano de saco e cabeça raspada eram sinais de luto.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n05", "v": 14, "apos": "Bersabeia", "texto": "Dã e Bersabeia, no extremo norte e no extremo sul do país, tinham santuários. O «pecado de Samaria» é o ídolo que lá se adorava.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}
