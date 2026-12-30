@@ -1,0 +1,35 @@
+{
+ "livro": "naum",
+ "cap": 2,
+ "estado": "em preparo",
+ "atualizado": "2026-12-30",
+ "trechos": [
+  {"id": "1", "titulo": "O mensageiro da paz", "de": 1},
+  {"id": "2", "titulo": "O ataque contra Nínive", "de": 2}
+ ],
+ "texto": [
+  {"s": "O mensageiro da paz"},
+  {"v": 1, "l": ["Eis sobre os montes os pés do mensageiro", "que anuncia a paz.", "Celebra, Judá, as tuas festas,", "cumpre os teus votos,", "pois o perverso não voltará mais a passar por ti:", "foi totalmente exterminado."]},
+  {"s": "O ataque contra Nínive"},
+  {"v": 2, "l": ["Sobe contra ti aquele que dispersa.", "Guarda a fortaleza,", "vigia o caminho, cinge os rins,", "reúne todas as tuas forças!"]},
+  {"v": 3, "l": ["Pois o Senhor restaura a glória de Jacó", "como a glória de Israel,", "porque os saqueadores os saquearam", "e destruíram os seus sarmentos."]},
+  {"v": 4, "l": ["O escudo dos seus valentes é vermelho,", "os guerreiros vestem escarlate;", "os carros brilham com o fogo do ferro", "no dia em que ele os prepara,", "e as lanças se agitam."], "np": 1},
+  {"v": 5, "l": ["Os carros correm furiosos pelas estradas,", "chocam-se nas praças;", "parecem tochas,", "correm como relâmpagos."]},
+  {"v": 6, "l": ["Ele convoca os seus valentes,", "que tropeçam na marcha;", "correm para a muralha,", "e prepara-se o abrigo de assalto."]},
+  {"v": 7, "l": ["As comportas dos rios se abrem,", "e o palácio se desfaz."], "np": 1},
+  {"v": 8, "l": ["Está decidido: ela é despida, é levada,", "e as suas servas gemem", "como pombas e batem no peito."]},
+  {"v": 9, "l": ["Nínive é como um reservatório de água", "desde os seus primeiros dias;", "mas agora eles fogem.", "Parai! Parai!", "Mas ninguém se volta."]},
+  {"v": 10, "l": ["Saqueai a prata, saqueai o ouro!", "Não há fim para os tesouros,", "riquezas de toda espécie de objetos preciosos."], "np": 1},
+  {"v": 11, "l": ["Devastação, destruição e ruína!", "Os corações desfalecem,", "os joelhos vacilam,", "todos os rins tremem,", "e todos os rostos empalidecem."]},
+  {"v": 12, "l": ["Onde está a toca dos leões,", "o pasto dos leõezinhos,", "aonde iam o leão, a leoa e os seus filhotes,", "sem que ninguém os assustasse?"], "np": 1},
+  {"v": 13, "l": ["O leão caçava o bastante para os seus filhotes", "e estrangulava para as suas leoas;", "enchia de presas as suas cavernas", "e de rapina o seu covil."]},
+  {"v": 14, "l": ["Eis que venho contra ti,", "oráculo do Senhor dos exércitos:", "queimarei os teus carros até virarem fumaça,", "a espada devorará os teus leõezinhos,", "exterminarei da terra a tua presa,", "e não se ouvirá mais a voz dos teus mensageiros."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "Em outras Bíblias, este versículo é 1,15, e os seguintes têm um número a menos.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 2, "texto": "O profeta fala agora a Nínive e a chama, com ironia, a uma defesa inútil.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 6, "apos": "abrigo", "texto": "Proteção dos soldados contra as flechas durante o ataque às muralhas.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n04", "v": 12, "texto": "O leão era um símbolo dos reis da Assíria.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}

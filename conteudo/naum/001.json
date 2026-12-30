@@ -1,0 +1,37 @@
+{
+ "livro": "naum",
+ "cap": 1,
+ "estado": "em preparo",
+ "atualizado": "2026-12-30",
+ "trechos": [
+  {"id": "1", "titulo": "O Senhor, vingador e refúgio", "de": 1},
+  {"id": "2", "titulo": "A queda do opressor", "de": 9}
+ ],
+ "texto": [
+  {"s": "O Senhor, vingador e refúgio"},
+  {"v": 1, "t": "Oráculo contra Nínive. Livro da visão de Naum, de Elcós."},
+  {"v": 2, "l": ["O Senhor é um Deus zeloso e vingador;", "o Senhor é vingador e cheio de furor;", "o Senhor se vinga dos seus adversários", "e guarda a sua ira para os seus inimigos."], "np": 1},
+  {"v": 3, "l": ["O Senhor é lento para a ira e grande em poder,", "e não deixa nada impune.", "O seu caminho está no furacão e na tempestade,", "e as nuvens são a poeira dos seus pés."]},
+  {"v": 4, "l": ["Ele ameaça o mar e o seca", "e reduz a deserto todos os rios.", "Murcham Basã e o Carmelo,", "e murcha a flor do Líbano."], "np": 1},
+  {"v": 5, "l": ["Os montes tremem diante dele,", "e as colinas se derretem;", "a terra estremece diante da sua face,", "o mundo e todos os que nele habitam."]},
+  {"v": 6, "l": ["Quem ficará de pé diante da sua indignação,", "e quem resistirá ao ardor da sua ira?", "O seu furor se derrama como fogo,", "e os rochedos se despedaçam diante dele."]},
+  {"v": 7, "l": ["O Senhor é bom,", "uma fortaleza no dia da angústia;", "ele conhece os que nele se refugiam."], "np": 1},
+  {"v": 8, "l": ["Mas, com uma inundação que transborda,", "ele aniquilará o lugar dela,", "e as trevas perseguirão os seus inimigos."]},
+  {"s": "A queda do opressor"},
+  {"v": 9, "l": ["Que tramais contra o Senhor?", "Ele mesmo fará o extermínio;", "a angústia não surgirá duas vezes."]},
+  {"v": 10, "l": ["Como espinhos emaranhados", "e como bêbados embriagados,", "serão consumidos como a palha seca."]},
+  {"v": 11, "l": ["De ti saiu aquele que trama o mal contra o Senhor,", "que planeja a perversidade."]},
+  {"v": 12, "l": ["Assim diz o Senhor:", "Ainda que estejam intactos e sejam numerosos,", "serão ceifados e desaparecerão;", "eu te afligi, mas não te afligirei mais."], "np": 1},
+  {"v": 13, "l": ["Agora quebrarei o jugo dele que pesa sobre ti", "e romperei as tuas correntes."]},
+  {"v": 14, "l": ["O Senhor deu esta ordem a teu respeito:", "Não haverá mais descendência com o teu nome.", "Da casa do teu deus exterminarei", "a imagem esculpida e a de metal fundido;", "prepararei o teu sepulcro,", "porque és desprezível."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Nínive", "texto": "Capital da Assíria, o império que destruiu o reino do norte e oprimiu Judá. Caiu em 612 a.C.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 4, "apos": "Líbano", "texto": "Basã, o Carmelo e o Líbano eram famosos pela vegetação.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 8, "apos": "dela", "texto": "De Nínive.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n04", "v": 11, "texto": "Talvez Senaquerib, o rei da Assíria que cercou Jerusalém (2 Rs 18–19).", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n05", "v": 12, "apos": "te afligi", "texto": "O Senhor fala agora a Judá.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n06", "v": 14, "apos": "teu respeito", "texto": "O Senhor fala agora ao rei de Nínive.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}

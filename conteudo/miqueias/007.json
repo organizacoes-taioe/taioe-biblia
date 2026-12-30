@@ -1,0 +1,43 @@
+{
+ "livro": "miqueias",
+ "cap": 7,
+ "estado": "em preparo",
+ "atualizado": "2026-12-30",
+ "trechos": [
+  {"id": "1", "titulo": "Não há mais um justo", "de": 1},
+  {"id": "2", "titulo": "Se caí, eu me levantarei", "de": 8},
+  {"id": "3", "titulo": "Que Deus é semelhante a ti?", "de": 14}
+ ],
+ "texto": [
+  {"s": "Não há mais um justo"},
+  {"v": 1, "l": ["Ai de mim! Estou como quem chega", "depois da colheita,", "depois de terminada a vindima:", "não há um cacho para comer,", "nem um figo temporão, que eu tanto desejo."]},
+  {"v": 2, "l": ["Desapareceu da terra o homem fiel,", "não há um justo entre os homens;", "todos armam emboscadas para derramar sangue,", "cada um caça o seu irmão com a rede."]},
+  {"v": 3, "l": ["As suas mãos são hábeis para o mal;", "o chefe exige,", "o juiz julga por suborno,", "o poderoso diz o que a sua alma cobiça,", "e juntos tecem a sua trama."]},
+  {"v": 4, "l": ["O melhor deles é como um espinheiro,", "e o mais reto, como uma sebe de espinhos.", "O dia das tuas sentinelas,", "o dia do teu castigo chegou:", "agora será a sua confusão."]},
+  {"v": 5, "l": ["Não acrediteis no amigo,", "não confieis no companheiro;", "guarda as portas da tua boca", "diante da que dorme no teu seio;"], "np": 1},
+  {"v": 6, "l": ["pois o filho insulta o pai,", "a filha se levanta contra a mãe,", "a nora contra a sogra:", "os inimigos do homem são os da sua própria casa."]},
+  {"v": 7, "l": ["Eu, porém, olharei para o Senhor,", "esperarei no Deus da minha salvação;", "o meu Deus me ouvirá."], "np": 1},
+  {"s": "Se caí, eu me levantarei"},
+  {"v": 8, "l": ["Não te alegres por minha causa, minha inimiga,", "porque caí: eu me levantarei;", "se estou sentada nas trevas,", "o Senhor é a minha luz."]},
+  {"v": 9, "l": ["Suportarei a ira do Senhor,", "porque pequei contra ele,", "até que ele julgue a minha causa", "e me faça justiça;", "ele me levará para a luz,", "e verei a sua justiça."]},
+  {"v": 10, "l": ["A minha inimiga verá", "e se cobrirá de vergonha,", "ela que me dizia:", "Onde está o Senhor, teu Deus?", "Os meus olhos a contemplarão;", "agora ela será pisada", "como a lama das ruas."]},
+  {"v": 11, "l": ["Virá o dia de reconstruir os teus muros;", "naquele dia se alargarão as tuas fronteiras."], "np": 1},
+  {"v": 12, "l": ["Naquele dia virão a ti", "desde a Assíria e as cidades do Egito,", "desde o Egito até o Rio,", "de mar a mar", "e de monte a monte."]},
+  {"v": 13, "l": ["Mas a terra se tornará uma desolação", "por causa dos seus habitantes,", "pelo fruto das suas obras."]},
+  {"s": "Que Deus é semelhante a ti?"},
+  {"v": 14, "l": ["Apascenta com o teu cajado o teu povo,", "o rebanho da tua herança,", "que habita sozinho na mata,", "no meio dos pomares;", "que pastem em Basã e em Galaad,", "como nos dias antigos."]},
+  {"v": 15, "l": ["Como nos dias em que saíste da terra do Egito,", "eu lhe mostrarei maravilhas."]},
+  {"v": 16, "l": ["As nações verão e ficarão envergonhadas", "de toda a sua força;", "porão a mão sobre a boca,", "os seus ouvidos ficarão surdos;"]},
+  {"v": 17, "l": ["lamberão o pó como a serpente,", "como os répteis da terra.", "Sairão tremendo dos seus redutos para o Senhor, nosso Deus;", "ficarão apavorados e terão medo de ti."]},
+  {"v": 18, "l": ["Que Deus é semelhante a ti,", "que tiras a iniquidade", "e passas por cima do pecado", "do resto da tua herança?", "Ele não guarda para sempre a sua ira,", "porque ama a misericórdia."], "np": 1},
+  {"v": 19, "l": ["Ele voltará a ter compaixão de nós,", "pisará as nossas iniquidades.", "Tu lançarás ao fundo do mar", "todos os nossos pecados."]},
+  {"v": 20, "l": ["Mostrarás a tua fidelidade a Jacó", "e a tua misericórdia a Abraão,", "como juraste aos nossos pais", "desde os dias antigos."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 4, "apos": "sentinelas", "texto": "Os profetas, que anunciaram este dia.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 8, "texto": "Quem fala é Jerusalém, humilhada diante dos povos inimigos.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 12, "apos": "Rio", "texto": "O Eufrates.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n04", "v": 14, "apos": "Galaad", "texto": "Basã e Galaad, a leste do Jordão, eram terras de boas pastagens.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}

@@ -1,0 +1,38 @@
+{
+ "livro": "naum",
+ "cap": 3,
+ "estado": "em preparo",
+ "atualizado": "2026-12-30",
+ "trechos": [
+  {"id": "1", "titulo": "Ai da cidade sanguinária", "de": 1},
+  {"id": "2", "titulo": "O fim de Nínive", "de": 8}
+ ],
+ "texto": [
+  {"s": "Ai da cidade sanguinária"},
+  {"v": 1, "l": ["Ai da cidade sanguinária,", "toda cheia de mentira", "e de rapina!", "A pilhagem não tem fim."]},
+  {"v": 2, "l": ["Estalo de chicotes, estrondo de rodas,", "cavalos a galope, carros que saltam,", "cavaleiros que atacam,"]},
+  {"v": 3, "l": ["espadas que brilham, lanças que reluzem,", "multidão de feridos, montões de mortos;", "não há fim para os cadáveres,", "tropeça-se nos corpos."]},
+  {"v": 4, "l": ["Tudo isso por causa das inúmeras prostituições da prostituta,", "bela e sedutora, mestra em feitiçarias,", "que vendia as nações com as suas prostituições", "e os povos com as suas feitiçarias."], "np": 1},
+  {"v": 5, "l": ["Eis que venho contra ti,", "oráculo do Senhor dos exércitos:", "levantarei a tua roupa até o teu rosto,", "mostrarei às nações a tua nudez", "e aos reinos a tua vergonha."], "np": 1},
+  {"v": 6, "l": ["Lançarei sobre ti imundícies,", "eu te cobrirei de desprezo", "e farei de ti um espetáculo."]},
+  {"v": 7, "l": ["E todo aquele que te vir", "fugirá de ti e dirá:", "Nínive está devastada!", "Quem terá pena dela?", "Onde buscarei quem te console?"]},
+  {"s": "O fim de Nínive"},
+  {"v": 8, "l": ["Acaso és melhor do que Nô-Amon,", "que habitava entre os rios?", "As águas a cercavam:", "o mar era a sua muralha,", "as águas, os seus muros."]},
+  {"v": 9, "l": ["A Etiópia era a sua força,", "e o Egito, sem limites;", "Fut e os líbios vinham em seu auxílio."]},
+  {"v": 10, "l": ["Mas também ela foi deportada,", "foi para o exílio.", "Os seus filhinhos foram esmagados", "na esquina de todas as ruas;", "lançaram sortes sobre os seus nobres,", "e todos os seus grandes foram acorrentados."]},
+  {"v": 11, "l": ["Também tu ficarás embriagada", "e terás de esconder-te;", "também tu buscarás", "refúgio contra o inimigo."]},
+  {"v": 12, "l": ["Todas as tuas fortalezas são como figueiras", "com figos temporãos:", "se forem sacudidas,", "caem na boca de quem os come."], "np": 1},
+  {"v": 13, "l": ["Eis que o teu povo", "são mulheres no meio de ti;", "as portas da tua terra", "se abrirão de par em par para os teus inimigos;", "o fogo devorará as tuas trancas."]},
+  {"v": 14, "l": ["Tira água para o cerco,", "reforça as tuas fortalezas;", "entra no barro, pisa a argila,", "pega o molde dos tijolos!"], "np": 1},
+  {"v": 15, "l": ["Ali o fogo te devorará,", "a espada te exterminará,", "ela te devorará como o gafanhoto saltador.", "Multiplica-te como o saltador,", "multiplica-te como o gafanhoto migrador!"]},
+  {"v": 16, "l": ["Multiplicaste os teus mercadores", "mais do que as estrelas do céu;", "o gafanhoto saltador muda de pele", "e voa para longe."]},
+  {"v": 17, "l": ["Os teus guardas são como gafanhotos,", "e os teus escribas, como nuvens de gafanhotos", "que pousam nas sebes", "em dia de frio;", "o sol nasce,", "e eles voam para longe,", "e não se sabe onde estão."]},
+  {"v": 18, "l": ["Dormem os teus pastores, rei da Assíria,", "descansam os teus chefes;", "o teu povo está disperso pelos montes,", "e não há quem o reúna."], "np": 1},
+  {"v": 19, "l": ["Não há remédio para a tua fratura,", "a tua ferida é incurável;", "todos os que ouvem a notícia a teu respeito", "batem palmas por tua causa,", "pois sobre quem não passou", "continuamente a tua maldade?"]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 8, "apos": "Nô-Amon", "texto": "Tebas, no Egito, às margens do Nilo. Os próprios assírios a tomaram em 663 a.C.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 9, "apos": "Fut", "texto": "Povo do norte da África.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}
