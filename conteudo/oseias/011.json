@@ -1,0 +1,143 @@
+{
+ "livro": "oseias",
+ "cap": 11,
+ "estado": "em preparo",
+ "atualizado": "2026-12-30",
+ "trechos": [
+  {
+   "id": "1",
+   "titulo": "Do Egito chamei o meu filho",
+   "de": 1
+  },
+  {
+   "id": "2",
+   "titulo": "O coração de Deus se revolve",
+   "de": 8
+  }
+ ],
+ "texto": [
+  {
+   "s": "Do Egito chamei o meu filho"
+  },
+  {
+   "v": 1,
+   "l": [
+    "Quando Israel era menino, eu o amei,",
+    "e do Egito chamei o meu filho."
+   ]
+  },
+  {
+   "v": 2,
+   "l": [
+    "Chamaram-nos,",
+    "e eles se afastaram dos que os chamavam;",
+    "ofereciam sacrifícios aos baals",
+    "e queimavam incenso aos ídolos."
+   ]
+  },
+  {
+   "v": 3,
+   "l": [
+    "Fui eu que ensinei Efraim a andar,",
+    "tomando-os pelos braços,",
+    "mas eles não reconheceram",
+    "que era eu quem os curava."
+   ],
+   "np": 1
+  },
+  {
+   "v": 4,
+   "l": [
+    "Eu os atraía com cordas humanas,",
+    "com laços de amor;",
+    "para eles eu era como quem ergue",
+    "o jugo do seu pescoço,",
+    "e me inclinava para lhes dar de comer."
+   ]
+  },
+  {
+   "v": 5,
+   "l": [
+    "Não voltará para a terra do Egito;",
+    "a Assíria será o seu rei,",
+    "porque recusaram converter-se."
+   ],
+   "np": 1
+  },
+  {
+   "v": 6,
+   "l": [
+    "A espada girará nas suas cidades,",
+    "destruirá os seus ferrolhos",
+    "e os devorará por causa dos seus projetos."
+   ]
+  },
+  {
+   "v": 7,
+   "l": [
+    "O meu povo está inclinado a se afastar de mim;",
+    "chamam-no para o alto, mas ninguém o levanta."
+   ]
+  },
+  {
+   "s": "O coração de Deus se revolve"
+  },
+  {
+   "v": 8,
+   "l": [
+    "Como poderia eu abandonar-te, Efraim,",
+    "entregar-te, Israel?",
+    "Como poderia tratar-te como Adamá,",
+    "fazer-te como Seboim?",
+    "O meu coração se revolve dentro de mim,",
+    "toda a minha compaixão se comove."
+   ]
+  },
+  {
+   "v": 9,
+   "l": [
+    "Não darei curso ao ardor da minha ira,",
+    "não voltarei a destruir Efraim,",
+    "porque eu sou Deus, e não homem;",
+    "sou o Santo no meio de ti,",
+    "e não virei com terror."
+   ]
+  },
+  {
+   "v": 10,
+   "l": [
+    "Eles caminharão atrás do Senhor;",
+    "ele rugirá como um leão;",
+    "quando ele rugir,",
+    "os filhos virão tremendo do ocidente."
+   ],
+   "np": 1
+  },
+  {
+   "v": 11,
+   "l": [
+    "Virão tremendo, como um pássaro, do Egito,",
+    "e como uma pomba, da terra da Assíria;",
+    "e eu os farei habitar nas suas casas,",
+    "oráculo do Senhor."
+   ]
+  }
+ ],
+ "notas": [
+  {
+   "id": "n01",
+   "v": 1,
+   "apos": "meu filho",
+   "texto": "Mateus aplica este versículo a Jesus, levado ao Egito para fugir de Herodes e chamado de volta depois (Mateus 2,13-15).",
+   "origem": "projeto antigo, revista: a cena"
+  },
+  {
+   "id": "n02",
+   "v": 8,
+   "apos": "Seboim",
+   "texto": "Adamá e Seboim foram destruídas com Sodoma e Gomorra (Deuteronômio 29,22).",
+   "origem": "projeto antigo, revista"
+  }
+ ],
+ "comentarios": {}
+}

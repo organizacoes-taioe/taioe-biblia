@@ -1,0 +1,211 @@
+{
+ "livro": "oseias",
+ "cap": 13,
+ "estado": "em preparo",
+ "atualizado": "2026-12-30",
+ "trechos": [
+  {
+   "id": "1",
+   "titulo": "Israel esquece o seu salvador",
+   "de": 1
+  },
+  {
+   "id": "2",
+   "titulo": "Onde está, ó morte, a tua peste?",
+   "de": 9
+  }
+ ],
+ "texto": [
+  {
+   "s": "Israel esquece o seu salvador"
+  },
+  {
+   "v": 1,
+   "l": [
+    "Quando Efraim falava, havia terror;",
+    "ele era exaltado em Israel.",
+    "Mas se tornou culpado por causa de Baal",
+    "e morreu."
+   ]
+  },
+  {
+   "v": 2,
+   "l": [
+    "E agora continuam a pecar:",
+    "fazem para si, com a sua prata,",
+    "imagens de metal fundido,",
+    "ídolos segundo a sua inteligência,",
+    "tudo obra de artesãos.",
+    "Deles se diz:",
+    "Homens que oferecem sacrifícios",
+    "beijam bezerros!"
+   ]
+  },
+  {
+   "v": 3,
+   "l": [
+    "Por isso serão como a nuvem da manhã",
+    "e como o orvalho que logo passa,",
+    "como a palha que o vento arrebata da eira",
+    "e como a fumaça que sai pela janela."
+   ]
+  },
+  {
+   "v": 4,
+   "l": [
+    "Mas eu sou o Senhor, teu Deus,",
+    "desde a terra do Egito;",
+    "não conheces outro Deus além de mim,",
+    "e não há salvador senão eu."
+   ],
+   "np": 1
+  },
+  {
+   "v": 5,
+   "l": [
+    "Eu te conheci no deserto,",
+    "na terra da sede."
+   ]
+  },
+  {
+   "v": 6,
+   "l": [
+    "Tiveram o seu pasto e se saciaram;",
+    "saciados, o seu coração se elevou,",
+    "e por isso se esqueceram de mim."
+   ]
+  },
+  {
+   "v": 7,
+   "l": [
+    "Serei para eles como um leão;",
+    "como um leopardo, espreitarei junto ao caminho."
+   ],
+   "np": 1
+  },
+  {
+   "v": 8,
+   "l": [
+    "Eu os atacarei como uma ursa",
+    "a quem roubaram os filhotes",
+    "e lhes rasgarei o peito;",
+    "ali os devorarei como uma leoa,",
+    "e as feras do campo os despedaçarão."
+   ]
+  },
+  {
+   "s": "Onde está, ó morte, a tua peste?"
+  },
+  {
+   "v": 9,
+   "l": [
+    "A tua ruína, Israel!",
+    "Pois é em mim que está o teu auxílio."
+   ]
+  },
+  {
+   "v": 10,
+   "l": [
+    "Onde está agora o teu rei,",
+    "para que te salve em todas as tuas cidades,",
+    "e os teus juízes, dos quais disseste:",
+    "Dá-me um rei e chefes?"
+   ]
+  },
+  {
+   "v": 11,
+   "l": [
+    "Dei-te um rei na minha ira",
+    "e o tiro no meu furor."
+   ]
+  },
+  {
+   "v": 12,
+   "l": [
+    "A iniquidade de Efraim está bem atada,",
+    "o seu pecado está bem guardado."
+   ],
+   "np": 1
+  },
+  {
+   "v": 13,
+   "l": [
+    "Virão sobre ele as dores do parto;",
+    "mas é um filho sem juízo:",
+    "chegada a hora, não se apresenta",
+    "para sair do seio materno."
+   ]
+  },
+  {
+   "v": 14,
+   "l": [
+    "Eu os resgatarei do poder da morada dos mortos,",
+    "eu os livrarei da morte.",
+    "Onde está, ó morte, a tua peste?",
+    "Onde está, morada dos mortos, a tua destruição?",
+    "A compaixão se esconde dos meus olhos."
+   ],
+   "np": 1
+  },
+  {
+   "v": 15,
+   "l": [
+    "Ainda que ele dê fruto entre os seus irmãos,",
+    "virá o vento do oriente, o vento do Senhor,",
+    "subindo do deserto;",
+    "a sua fonte secará,",
+    "e se esgotará o seu manancial;",
+    "ele saqueará o tesouro,",
+    "todos os objetos preciosos."
+   ],
+   "np": 1
+  }
+ ],
+ "notas": [
+  {
+   "id": "n01",
+   "v": 2,
+   "apos": "bezerros",
+   "texto": "Beijar o ídolo era um gesto de adoração (1 Reis 19,18). Os bezerros são os de Betel e de Dã, que o rei Jeroboão mandou fazer (1 Reis 12,28-29).",
+   "origem": "projeto antigo, revista: que bezerros são"
+  },
+  {
+   "id": "n02",
+   "v": 10,
+   "apos": "chefes",
+   "texto": "Foi o que Israel pediu ao profeta Samuel (1 Samuel 8,5).",
+   "origem": "nova: a que pedido o versículo se refere"
+  },
+  {
+   "id": "n03",
+   "v": 14,
+   "apos": "destruição",
+   "texto": "São Paulo retoma estas palavras como grito de vitória sobre a morte, vencida pela ressurreição de Cristo (1 Coríntios 15,54-55).",
+   "origem": "projeto antigo, revista: sem a variante"
+  }
+ ],
+ "comentarios": {},
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "os-13-14-resgate",
+    "ref": "Os 13,14",
+    "titulo": "Os 13,14: «Eu os resgatarei da morada dos mortos» ou «Eu os resgatarei?»",
+    "contexto": "O hebraico não marca se as duas primeiras frases são afirmação ou pergunta. A Bíblia grega e a Vulgata as leem como promessa, e assim São Paulo retoma o versículo, como vitória sobre a morte (1Cor 15,55), e os Padres o comentam. A Nova Vulgata e muitas traduções de hoje leem perguntas, por causa das ameaças que vêm antes e depois.",
+    "opcoes": [
+     {
+      "id": "a",
+      "texto": "«Eu os resgatarei do poder da morada dos mortos, eu os livrarei da morte.»",
+      "nota": "Promessa: a Bíblia grega, a Vulgata, São Paulo e os Padres.",
+      "recomendada": true
+     },
+     {
+      "id": "b",
+      "texto": "«Eu os resgatarei do poder da morada dos mortos? Eu os livrarei da morte?»",
+      "nota": "Ameaça: combina melhor com os versículos vizinhos; os comentários sobre a ressurreição ficariam estranhos ao texto."
+     }
+    ]
+   }
+  ]
+ }
+}

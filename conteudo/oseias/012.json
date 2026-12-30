@@ -1,0 +1,199 @@
+{
+ "livro": "oseias",
+ "cap": 12,
+ "estado": "em preparo",
+ "atualizado": "2026-12-30",
+ "trechos": [
+  {
+   "id": "1",
+   "titulo": "Jacó lutou com Deus",
+   "de": 1
+  },
+  {
+   "id": "2",
+   "titulo": "Efraim e a balança falsa",
+   "de": 8
+  }
+ ],
+ "texto": [
+  {
+   "s": "Jacó lutou com Deus"
+  },
+  {
+   "v": 1,
+   "l": [
+    "Efraim me cercou de mentiras,",
+    "e a casa de Israel, de enganos;",
+    "mas Judá ainda caminha com Deus",
+    "e é fiel ao Santo."
+   ]
+  },
+  {
+   "v": 2,
+   "l": [
+    "Efraim se alimenta de vento",
+    "e corre o dia todo atrás do vento do oriente;",
+    "multiplica a mentira e a violência,",
+    "faz aliança com a Assíria",
+    "e leva azeite ao Egito."
+   ]
+  },
+  {
+   "v": 3,
+   "l": [
+    "O Senhor tem uma contenda com Judá",
+    "e vai castigar Jacó segundo os seus caminhos;",
+    "ele lhe retribuirá segundo as suas obras."
+   ],
+   "np": 1
+  },
+  {
+   "v": 4,
+   "l": [
+    "No ventre materno, suplantou o seu irmão",
+    "e, na sua força, lutou com Deus."
+   ]
+  },
+  {
+   "v": 5,
+   "l": [
+    "Lutou com o anjo e venceu;",
+    "chorou e lhe pediu graça.",
+    "Em Betel o encontrou,",
+    "e ali ele falou conosco,"
+   ]
+  },
+  {
+   "v": 6,
+   "l": [
+    "o Senhor, o Deus dos exércitos:",
+    "Senhor é o seu nome."
+   ]
+  },
+  {
+   "v": 7,
+   "l": [
+    "Tu, pois, volta para o teu Deus;",
+    "guarda a misericórdia e o direito",
+    "e espera sempre no teu Deus."
+   ]
+  },
+  {
+   "s": "Efraim e a balança falsa"
+  },
+  {
+   "v": 8,
+   "l": [
+    "Canaã tem na mão uma balança falsa;",
+    "gosta de explorar."
+   ]
+  },
+  {
+   "v": 9,
+   "l": [
+    "Efraim disse: Sim, eu me enriqueci,",
+    "ganhei uma fortuna;",
+    "em todo o meu trabalho não encontrarão",
+    "culpa que seja pecado."
+   ]
+  },
+  {
+   "v": 10,
+   "l": [
+    "Mas eu sou o Senhor, teu Deus,",
+    "desde a terra do Egito;",
+    "ainda te farei habitar em tendas,",
+    "como nos dias da festa."
+   ]
+  },
+  {
+   "v": 11,
+   "l": [
+    "Falei aos profetas,",
+    "multipliquei as visões",
+    "e por meio dos profetas falei em parábolas."
+   ]
+  },
+  {
+   "v": 12,
+   "l": [
+    "Se Galaad é iniquidade,",
+    "eles se tornaram nada;",
+    "em Guilgal ofereciam touros em sacrifício;",
+    "também os seus altares serão como montes de pedras",
+    "nos sulcos do campo."
+   ],
+   "np": 1
+  },
+  {
+   "v": 13,
+   "l": [
+    "Jacó fugiu para os campos de Aram;",
+    "Israel serviu por uma mulher",
+    "e por uma mulher guardou rebanhos."
+   ],
+   "np": 1
+  },
+  {
+   "v": 14,
+   "l": [
+    "Mas por meio de um profeta o Senhor",
+    "fez Israel subir do Egito,",
+    "e por meio de um profeta ele foi guardado."
+   ]
+  },
+  {
+   "v": 15,
+   "l": [
+    "Efraim provocou amargamente a sua ira;",
+    "o seu Senhor deixará sobre ele",
+    "o sangue que derramou",
+    "e lhe retribuirá os seus ultrajes."
+   ]
+  }
+ ],
+ "notas": [
+  {
+   "id": "n01",
+   "v": 1,
+   "texto": "Em outras Bíblias, este versículo é o 11,12, e a numeração deste capítulo diminui de uma unidade.",
+   "origem": "projeto antigo, revista: só a redação"
+  },
+  {
+   "id": "n02",
+   "v": 4,
+   "apos": "Deus",
+   "texto": "Jacó nasceu segurando o calcanhar de Esaú, o seu irmão gêmeo (Gênesis 25,26). Anos depois, lutou uma noite inteira com um desconhecido, que lhe deu o nome de Israel (Gênesis 32,25-31).",
+   "origem": "projeto antigo, revista: conta as cenas"
+  },
+  {
+   "id": "n03",
+   "v": 8,
+   "apos": "Canaã",
+   "texto": "Aqui, o próprio Israel, que negocia como os cananeus, conhecidos como mercadores.",
+   "origem": "projeto antigo, revista"
+  },
+  {
+   "id": "n04",
+   "v": 10,
+   "apos": "festa",
+   "texto": "Na festa das Tendas, Israel morava sete dias em cabanas, em memória dos anos do deserto (Levítico 23,42-43).",
+   "origem": "projeto antigo, revista: o costume"
+  },
+  {
+   "id": "n05",
+   "v": 13,
+   "apos": "rebanhos",
+   "texto": "Para casar com Raquel, Jacó cuidou durante catorze anos dos rebanhos de Labão (Gênesis 29,18-30).",
+   "origem": "projeto antigo, revista: conta a cena"
+  },
+  {
+   "id": "n06",
+   "v": 14,
+   "apos": "profeta",
+   "texto": "Moisés.",
+   "origem": "projeto antigo, revista"
+  }
+ ],
+ "comentarios": {}
+}
