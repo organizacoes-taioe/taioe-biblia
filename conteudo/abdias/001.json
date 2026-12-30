@@ -1,7 +1,7 @@
 {
  "livro": "abdias",
  "cap": 1,
- "estado": "em preparo",
+ "estado": "em revisão",
  "atualizado": "2026-12-30",
  "trechos": [
   {"id": "1", "titulo": "O orgulho de Edom será abatido", "de": 1},
@@ -43,5 +43,103 @@
   {"id": "n06", "v": 18, "apos": "José", "texto": "O reino do norte, onde ficavam as tribos de Efraim e Manassés, filhos de José.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
   {"id": "n07", "v": 20, "apos": "Sefarad", "texto": "Sarepta ficava na Fenícia, ao norte de Israel; Sefarad talvez seja Sardes, na Ásia Menor.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "orgulho",
+     "titulo": "O orgulho que se julga seguro no alto do rochedo",
+     "versiculos": [2, 3],
+     "itens": [
+      {"id": "teodoreto-abdias-3-montanhas-de-edom", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário aos Doze Profetas (Interpretatio in XII prophetas)", "passagem": "sobre Ab 1,3 (Patrologia Latina (texto do Corpus Corporum))", "texto": "A Idumeia estava cercada de cumes de montes muito altos; ocupando-os nos ataques dos inimigos, muitas vezes escaparam de muitas investidas. Já que, diz ele, confiando nesses cumes, te vanglorias e te ensoberbeces como se fosses inconquistável, hei de tornar-te fácil de apanhar e de vencer para os inimigos.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf", "original": "Σφόδρα ὑψηλαῖς ὀρῶν κορυφαῖς ἡ Ἰδουμαία περιεστοίχιστο· ταύτας ἐν ταῖς τῶν πολεμίων ἐφόδοις καταλαμβάνοντες, πολλὰς πολλάκις διέφυγον προσβολάς. Ἐπειδὴ τοίνυν, φησὶ, ταύταις θαῤῥῶν ἀλαζονεύῃ καὶ μέγα φρονεῖς ὡς ἀχείρωτος, εὐάλωτόν σε καταστήσω καὶ εὐχείρωτον τοῖς ἐχθροῖς"},
+      {"id": "dionisio-cartuxo-abdias-v3-soberba-nao-ve-perigo", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário aos Profetas Menores (Enarrationes in duodecim prophetas minores)", "passagem": "art. II, sobre Ab 1,3 (Opera omnia, t. 10 (Montreuil, 1900))", "texto": "A soberba torna o homem confiante sem medida e incapaz de prever os seus perigos. Já o sábio em tudo teme, e «feliz o homem que está sempre temeroso».", "link": "https://archive.org/details/operaomniainunum10deni", "original": "Superbia namque facit hominem immoderatae fiduciae, et periculorum suorum improvidum. Sapiens autem in omnibus metuit; et, Beatus homo qui semper est pavidus."},
+      {"id": "antonio-sexagesima-abdias-v3-soberba-religiosa", "autor": "Santo Antônio de Pádua", "sobre": "frade franciscano (1195–1231), pregador, Doutor da Igreja", "obra": "Sermões dominicais e festivos (Sermones dominicales et festivi)", "passagem": "Domingo da Sexagésima (Sermones dominicales et festivi; texto latino da Documenta Catholica Omnia)", "texto": "«O orgulho do teu coração te enganou», diz ele, «a ti que moras nas fendas do rochedo». Soberba se diz como quem anda acima de si. Portanto, ó religioso, a soberba do teu coração te ergueu, isto é, te levou para fora de ti, para andares em vão acima de ti mesmo, tu que moras nas fendas do rochedo.", "link": "https://www.documentacatholicaomnia.eu/03d/1195-1231,_Antonius_Patavinus,_Sermo_002_Dominica_in_Sexagesima,_LT.pdf", "original": "Superbia, inquit, cordis tui extulit te habitantem in scissuris petrae. Superbia dicitur a super et eo, is, quasi super se iens. Superbia ergo, o religiose, cordis tui extulit, idest extra te tulit, te, ut inaniter ires super te, habitantem in scissuris petrae."}
+     ]
+    },
+    {
+     "id": "aguia",
+     "titulo": "«De lá te farei descer»: Deus abaixa quem se exalta",
+     "versiculos": [3, 4],
+     "itens": [
+      {"id": "jeronimo-ep22-abdias-4-caiu-o-primeiro", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Cartas (Epistolae)", "passagem": "carta 22, a Eustóquio, n. 4 (Patrologia Latina (texto do Corpus Corporum))", "texto": "Caiu Lúcifer, que surgia pela manhã; e aquele que foi criado no paraíso de delícias mereceu ouvir: «Ainda que te eleves como a águia, de lá te farei descer, diz o Senhor».", "link": "https://mlat.uzh.ch/browser?text=7132", "original": "Cecidit Lucifer, qui mane oriebatur; et ille qui in Paradiso deliciarum nutritus est, meruit audire: Si exaltatus fueris, ut aquila, inde detraham te, dicit Dominus."},
+      {"id": "pedro-damiao-ep-abdias-3-contra-quem-se-exalta", "autor": "São Pedro Damião", "sobre": "cardeal bispo de Óstia (1007–1072), Doutor da Igreja", "obra": "Cartas (Epistolae)", "passagem": "livro I, carta 21, a Cádalo (Patrologia Latina (texto do Corpus Corporum))", "texto": "Se Oza morre porque mete o ombro para que a arca do Senhor não caia, que receberá com razão aquele que se exalta acima da Igreja de Cristo, para parecer sublime na ruína dela? Ouve o que a voz divina te diz por Abdias: «O orgulho do teu coração te enganou, a ti que moras nas fendas do rochedo e tens nas alturas a tua morada, que dizes no teu coração: Quem me fará descer por terra?».", "link": "https://mlat.uzh.ch/browser?text=10045", "original": "Si Oza moritur, quia humerum supponit, ne arca Domini corruat; quid illi merito fiet, qui se super Ecclesiam Christi, ut in ejus ruina ipse sublimis videatur, exaltat? Audi quid tibi per Abdiam divina vox dicat: « Superbia cordis tui extulit te habitantem in scissuris petrarum, exaltantem solium tuum. Qui dicis in corde tuo: Quis detrahet me in terram? »"},
+      {"id": "lapide-in-abdiam-v4-quanto-mais-alto", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário aos Profetas Menores (Commentaria in duodecim prophetas minores)", "passagem": "sobre Ab 1,4 (Commentaria in Scripturam Sacram (Vivès), t. 14)", "texto": "No sentido moral, repara como é grande a arrogância da soberba e dos soberbos, a ponto de julgarem que podem subir ao céu, até o trono de Deus, e tomá-lo de assalto. Por isso são os mais odiosos a Deus, como rivais que disputam a sua glória. […] Pois é costume de Deus abaixar tanto mais fundo a alguém quanto mais alto ele se levanta, porque detesta a soberba.", "link": "https://archive.org/details/commentariainscr14lapi", "original": "Moraliter, nota quantus sit superbiae et superborum fastus, nimirum ut putent se in coelum in solium Dei posse conscendere, illudque invadere. Idcirco Deo, quasi rivales et aemuli gloriae ejus, maxime sunt exosi et invisi. [...] Mos enim est Dei, ut quo quis altius se erigit, eo profundius eum deprimat, quia superbiam exsecratur."}
+     ]
+    },
+    {
+     "id": "ladroes",
+     "titulo": "Saqueado até o fim: os ladrões, os vindimadores e os aliados",
+     "versiculos": [5, 6, 7],
+     "itens": [
+      {"id": "teodoreto-abdias-5-ladroes-e-vindimadores", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário aos Doze Profetas (Interpretatio in XII prophetas)", "passagem": "sobre Ab 1,5-6 (Patrologia Latina (texto do Corpus Corporum))", "texto": "Os ladrões vão embora levando o que está à mão, com medo de revistar a casa toda; e também os que vindimam as vinhas não se dão ao trabalho de examiná-las todas com cuidado; por isso, colhendo os cachos maiores, deixam muitos bagos em muitos sarmentos. A ti, porém, os inimigos hão de revistar de tal modo que nem o que está escondido em lugares que só tu conheces escapará das mãos deles.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf", "original": "Οἱ μὲν κλέπται τὰ ἐν προχείρῳ κείμενα λαβόντες ἀπίασι, δεδιότες ἅπασαν ἐρευνῆσαι τὴν οἰκίαν· καὶ δὴ καὶ οἱ τὰς ἀμπέλους τρυγῶντες ὀκνοῦσιν ἁπάσας διερευνᾷν ἀκριβῶς· διὸ τοὺς μείζους τῶν βοτρύων συλλέγοντες, πολλὰς ἐν πολλοῖς κλήμασι καταλείπουσι ῥᾶγας. Σὲ δὲ οὕτως ἐρευνήσουσιν οἱ πολέμιοι, ὡς μηδὲ τὰ εἰς ἀδήλους σοι τόπους κατακεκρυμμένα τὰς ἐκείνων χεῖρας διαφυγεῖν."},
+      {"id": "ruperto-abdias-6-ladroes-e-dorminhoco", "autor": "Ruperto de Deutz", "sobre": "abade beneditino (c. 1075–1129), teólogo", "obra": "Comentário aos Doze Profetas (Commentaria in duodecim prophetas minores)", "passagem": "sobre Ab 1,5-6 (Patrologia Latina (texto do Corpus Corporum))", "texto": "Zombaria gravíssima é dizer àquele a quem os ladrões revistaram tudo, e vasculharam até o escondido: «Se viessem a ti ladrões, como terias ficado quieto?». Quem deve ser assim ridicularizado, senão quem é muito desprezível e tão vão que, despojado de tudo pelos ladrões enquanto dormia, sem saber ainda disso porque dormiu, se gaba de ser precavido e de poder farejar a chegada do ladrão um mês inteiro antes?", "link": "https://mlat.uzh.ch/browser?text=10877", "original": "Gravissima irrisio, dicere illi, cujus omnia fures scrutati sunt, et abscondita quoque investigaverunt, si fures introissent ad te, quomodo conticuisses? Quisnam ita debet irrideri nisi is qui valde est contemptibilis, ita vanus, ut cum a furibus dormiens omnino spoliatus sit, hoc ipsum adhuc nesciens quia dormivit, jactitet quod providus sit, et furis adventum toto prius mense olfacere possit?"},
+      {"id": "teodoreto-abdias-7-aliados-que-se-voltam", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário aos Doze Profetas (Interpretatio in XII prophetas)", "passagem": "sobre Ab 1,7 (Patrologia Latina (texto do Corpus Corporum))", "texto": "Hão de juntar-se aos inimigos, diz ele, até os que ontem e anteontem te queriam bem e eram teus confederados e aliados.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf", "original": "Προστεθήσονται, φησὶ, τοῖς πολεμίοις, καὶ οἱ χθὲς καὶ πρώην εὐνοϊκῶς περὶ σὲ διακείμενοι, καὶ ὁμόσπονδοί σου ὄντες καὶ σύμμαχοι."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "irmao",
+     "titulo": "«Tu também eras como um deles»: a violência contra o irmão",
+     "versiculos": [10, 11],
+     "itens": [
+      {"id": "jeronimo-com-abdias-11-um-deles", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Abdias (Commentaria in Abdiam)", "passagem": "sobre Ab 1,10-11 (Patrologia Latina (texto do Corpus Corporum))", "texto": "Quando os caldeus e os babilônios devastavam Jerusalém, cercavam a cidade, entravam pelas suas portas e lançavam sortes na partilha do saque, tu eras companheiro deles e estavas no número dos inimigos.", "link": "https://mlat.uzh.ch/browser?text=7175", "original": "quando Chaldaeis, Babyloniisque vastantibus Jerusalem, et obsidentibus civitatem, et ingredientibus portas ejus, mittentibusque sortem, in divisione praedarum, tu eorum socius eras, et in hostium numero versabaris."},
+      {"id": "jeronimo-ep53-abdias-10-inveja-do-irmao", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Cartas (Epistolae)", "passagem": "carta 53, a Paulino, n. 8 (Patrologia Latina (texto do Corpus Corporum))", "texto": "Abdias, que se traduz «servo de Deus», troveja contra Edom, o sanguinário e terreno. Também fere com lança espiritual o que sempre invejou o irmão Jacó.", "link": "https://mlat.uzh.ch/browser?text=7132", "original": "Abdias qui interpretatur « servus Dei » [al. Domini ], pertonat contra Edom sanguineum, terrenumque hominem. Fratris quoque Jacob semper aemulum hasta percutit spirituali."}
+     ]
+    },
+    {
+     "id": "alegrar",
+     "titulo": "«Não te alegres»: a queda do irmão não é espetáculo",
+     "versiculos": [12, 13, 14],
+     "itens": [
+      {"id": "ruperto-abdias-12-desprezar-o-irmao-no-exilio", "autor": "Ruperto de Deutz", "sobre": "abade beneditino (c. 1075–1129), teólogo", "obra": "Comentário aos Doze Profetas (Commentaria in duodecim prophetas minores)", "passagem": "sobre Ab 1,12-14 (Patrologia Latina (texto do Corpus Corporum))", "texto": "Que há de mais perverso do que desprezar um estrangeiro, e não um qualquer, mas o próprio irmão estrangeiro, no dia do seu desterro?", "link": "https://mlat.uzh.ch/browser?text=10877", "original": "Quid enim nequius, peregrinum non qualemcunque, sed peregrinum fratrem suum despicere in die peregrinationis ejus."},
+      {"id": "jeronimo-com-abdias-12-nao-te-alegres-do-irmao", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Abdias (Commentaria in Abdiam)", "passagem": "sobre Ab 1,12-13 (Patrologia Latina (texto do Corpus Corporum))", "texto": "De outro modo: quando vires o teu irmão cativo por várias perseguições, levado preso para longe da fé da Igreja, seguindo não a sua cidade, mas quaisquer lugares estranhos, de maneira nenhuma te alegres, porque também tu sofrerás coisas semelhantes.", "link": "https://mlat.uzh.ch/browser?text=7175", "original": "Aliter quando captivum videris diversis persecutionibus fratrem tuum, et abduci vinctum de Ecclesiae fide, nec civitatem suam, sed peregrina quaeque sectari, nequaquam laetaberis, quia et tu similia patieris."},
+      {"id": "lapide-in-abdiam-v12-nao-olhar-de-cima", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário aos Profetas Menores (Commentaria in duodecim prophetas minores)", "passagem": "sobre Ab 1,12 (Commentaria in Scripturam Sacram (Vivès), t. 14)", "texto": "Quando ele diz «non despicies», esse verbo não quer dizer aqui desprezar, mas olhar de cima para baixo. O hebraico é […] não fiques olhando, não olhes com prazer e alegria. É como se dissesse: quando fores destruída e lançada por terra, ó Iduméia, já não olharás com prazer, do alto do teu rochedo, para Jerusalém caída no chão, como antes a olhavas. […] É assim que Deus olha do alto as nossas lutas e aflições, quando tem compaixão de nós e vem em nosso socorro.", "link": "https://archive.org/details/commentariainscr14lapi", "original": "Cum ait, «non despicies», despicere hic non significat contemnere, sed deorsum aspicere. Hebraeum enim est [...] non inspicies, non aspicies cum voluptate et gaudio, q. d. Cum eris excisa et prostrata, o Idumaea, non amplius e rupe tua cum voluptate despicies humi jacentem Jerusalem, uti antea, eamdem despiciebas. [...] Sic Deus ex alto despicit agones et aerumnas nostras, dum nostri miseretur et succurrit."}
+     ]
+    }
+   ]
+  },
+  "3": {
+   "temas": [
+    {
+     "id": "medida",
+     "titulo": "«Como fizeste, assim te será feito»: o juiz que ameaça para salvar",
+     "versiculos": [15, 16],
+     "itens": [
+      {"id": "cirilo-alex-abdias-15-justica-na-mesma-medida", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário aos Doze Profetas (Commentarius in XII prophetas)", "passagem": "sobre Ab 1,15 (Patrologia Latina (texto do Corpus Corporum))", "texto": "Pois a natureza divina pesa as faltas de cada um e aplica, em todo caso, uma pena igual àquilo em que cada um for apanhado pecando.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20xii%20prophetas%20minores.pdf", "original": "ταλαντεύει γὰρ ἡ θεία φύσις τὰ ἑκάστου πταίσματα, καὶ ἰσοπαλῆ πάντως ἀντεπάγει τὴν δίκην, οἷς ἂν ἕκαστος ἁλίσκοιτο πεπλημμεληκώς."},
+      {"id": "teodoreto-abdias-14-ameaca-e-bondade-do-juiz", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário aos Doze Profetas (Interpretatio in XII prophetas)", "passagem": "sobre Ab 1,14-15 (Patrologia Latina (texto do Corpus Corporum))", "texto": "Quem poderia louvar dignamente a indizível bondade do justo Juiz? Sabendo com exatidão que não haviam de obedecer às palavras dos profetas, acrescentou também a ameaça proposta, para que, atemorizando-os por um lado e atraindo-os por outro, amansasse os que eram como feras.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf", "original": "Τίς ἂν ἀξίως ὑμνήσειε τὴν ἄῤῥητον ἀγαθότητα τοῦ δικαίου Κριτοῦ, ὃς ἀκριβῶς ἐπιστάμενος, ὡς τοῖς προφητικοῖς οὐ πεισθήσονται λόγοις, καὶ τὴν προκειμένην προσέθηκεν ἀπειλὴν, ἵνα τῇ μὲν δεδιξάμενος, τῇ δὲ καταθέλξας, μαλάξῃ τοὺς θηριώδεις;"},
+      {"id": "lapide-in-abdiam-v16-calice-do-prazer", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário aos Profetas Menores (Commentaria in duodecim prophetas minores)", "passagem": "sobre Ab 1,16 (Commentaria in Scripturam Sacram (Vivès), t. 14)", "texto": "No sentido moral, aprende aqui que o pecador que bebe o cálice do prazer há de beber o cálice da aflição e do castigo. Pois é o mesmo cálice: começa em prazer e mel e acaba numa borra de fel e tribulação.", "link": "https://archive.org/details/commentariainscr14lapi", "original": "Moraliter, disce hic peccatorem qui bibit calicem voluptatis, bibiturum calicem afflictionis et poenae. Idem enim calix voluptatis et mellis, in faeces fellis et tribulationis desinit."}
+     ]
+    },
+    {
+     "id": "siao",
+     "titulo": "A salvação no monte Sião: Cristo e a Igreja",
+     "versiculos": [17, 18],
+     "itens": [
+      {"id": "agostinho-civ-xviii-31-abdias-17-siao-e-santo", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "A cidade de Deus (De civitate Dei)", "passagem": "livro XVIII, cap. 31, n. 1 (Patrologia Latina (texto do Corpus Corporum))", "texto": "O monte Sião significa a Judeia, onde foi predito que haveria a salvação e o santo, que é Cristo Jesus.", "link": "https://mlat.uzh.ch/browser?text=21364", "original": "Mons enim Sion Judaeam significat, ubi futura praedicta est salus, et sanctum, quod est Christus Jesus"},
+      {"id": "hildeberto-abdias-18-casa-de-jacob-igreja", "autor": "Hildeberto de Lavardin", "sobre": "bispo de Le Mans e arcebispo de Tours (c. 1056–1133), poeta e pregador", "obra": "Sermões (Sermones)", "passagem": "sermão 12, na Circuncisão do Senhor (Patrologia Latina (texto do Corpus Corporum))", "texto": "Uma só e a mesma é a casa de Jacó e de José, isto é, a santa Igreja, uma e outra, da qual uma parte milita na terra e a outra triunfa nos céus.", "link": "https://mlat.uzh.ch/browser?text=10940", "original": "Una eademque est domus Jacob et Joseph, id est sancta utraque Ecclesia, cujus pars militat in terris, pars [altera] triumphat in coelis."}
+     ]
+    },
+    {
+     "id": "salvadores",
+     "titulo": "«Subirão salvadores»: os apóstolos e os pastores da Igreja",
+     "versiculos": [21],
+     "itens": [
+      {"id": "agostinho-civ-xviii-31-abdias-21-salvadores", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "A cidade de Deus (De civitate Dei)", "passagem": "livro XVIII, cap. 31, n. 1 (Patrologia Latina (texto do Corpus Corporum))", "texto": "Vê-se que isto se cumpriu quando os salvos do monte Sião, isto é, da Judeia, os que creram em Cristo, entre os quais se reconhecem sobretudo os apóstolos, subiram para defender o monte de Esaú. Como o defenderiam, senão salvando pela pregação do Evangelho os que creram, para que fossem arrancados do poder das trevas e transferidos para o reino de Deus?", "link": "https://mlat.uzh.ch/browser?text=21364", "original": "Apparet quippe id esse completum, cum resalvati ex monte Sion, id est ex Judaea, credentes in Christum, qui praecipue agnoscuntur Apostoli, ascenderunt, ut defenderent montem Esau. Quomodo defenderent, nisi per Evangelii praedicationem salvos faciendo eos qui crediderunt, ut cruerentur de potestate tenebrarum, et transferrentur in regnum Dei?"},
+      {"id": "dionisio-cartuxo-abdias-v21-salvadores-pastores", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário aos Profetas Menores (Enarrationes in duodecim prophetas minores)", "passagem": "art. II, sobre Ab 1,21 (Opera omnia, t. 10 (Montreuil, 1900))", "texto": "«E subirão salvadores», isto é, pastores, juízes e governantes dignos, que não cessam de cooperar para a salvação dos que lhes estão confiados pela oração, pelo ensino e pelo exemplo; subirão «ao monte Sião», isto é, à Igreja, «para julgar o monte de Esaú», isto é, para reprovar a soberba dos que são terrenos e carnais.", "link": "https://archive.org/details/operaomniainunum10deni", "original": "Et ascendent salvatores, id est digni pastores, judices et rectores, qui subditorum saluti, prece, doctrina et exemplo cooperari non cessant, in montem Sion, id est Ecclesiam, judicare montem Esau, id est superbiam terrenorum atque carnalium reprobare."}
+     ]
+    },
+    {
+     "id": "reino",
+     "titulo": "«O reino será do Senhor»: a felicidade de ter Deus por rei",
+     "versiculos": [21],
+     "itens": [
+      {"id": "lapide-in-abdiam-v21-o-reino-do-senhor", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário aos Profetas Menores (Commentaria in duodecim prophetas minores)", "passagem": "sobre Ab 1,21 (Commentaria in Scripturam Sacram (Vivès), t. 14)", "texto": "Aprende aqui também que a maior felicidade do homem é tornar-se reino de Deus, que Deus reine nele e na sua alma. E isso, primeiro, porque Deus é um rei justíssimo e bondosíssimo, e por isso governa com toda a justiça e suavidade. Bem outra coisa são os tiranos, como o demônio, o mundo e a carne, que dão à alma que dominam ordens injustas e duríssimas, com prepotência de tiranos.", "link": "https://archive.org/details/commentariainscr14lapi", "original": "Rursum disce hic summam felicitatem hominis esse, si fiat Dei regnum, si Deus in eo ejusque anima regnet, idque primo, quia Deus est rex aequissimus et benignissimus, ac proinde summa aequitate et suavitate imperat; secus est de tyrannis, quales sunt daemon, mundus et caro, qui iniqua et durissima imperiose et tyrannice jubent animae quam possident."}
+     ]
+    }
+   ]
+  }
+ }
 }
