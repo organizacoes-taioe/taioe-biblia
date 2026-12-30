@@ -1,0 +1,50 @@
+{
+ "livro": "amos",
+ "cap": 5,
+ "estado": "em preparo",
+ "atualizado": "2026-12-30",
+ "trechos": [
+  {"id": "1", "titulo": "Buscai o Senhor e vivereis", "de": 1},
+  {"id": "2", "titulo": "O dia do Senhor e o culto que ele rejeita", "de": 18}
+ ],
+ "texto": [
+  {"s": "Buscai o Senhor e vivereis"},
+  {"v": 1, "l": ["Ouvi esta palavra", "que entoo sobre vós,", "uma lamentação, casa de Israel:"]},
+  {"v": 2, "l": ["Caiu, e não tornará a levantar-se,", "a virgem de Israel;", "jaz abandonada na sua terra,", "e não há quem a levante."]},
+  {"v": 3, "l": ["Pois assim diz o Senhor Deus:", "A cidade de onde saíam mil", "ficará com cem;", "e a de onde saíam cem", "ficará com dez,", "para a casa de Israel."]},
+  {"v": 4, "l": ["Pois assim diz o Senhor à casa de Israel:", "Buscai-me e vivereis;"], "np": 1},
+  {"v": 5, "l": ["não busqueis Betel,", "não entreis em Guilgal", "e não passeis para Bersabeia,", "pois Guilgal irá para o exílio,", "e Betel se tornará iniquidade."]},
+  {"v": 6, "l": ["Buscai o Senhor e vivereis,", "para que ele não irrompa como fogo", "sobre a casa de José", "e a devore, sem que haja", "quem o apague em Betel."]},
+  {"v": 7, "l": ["Eles transformam o direito em absinto", "e lançam por terra a justiça."], "np": 1},
+  {"v": 8, "l": ["Aquele que fez as Plêiades e o Órion,", "que muda em manhã a sombra da morte", "e escurece o dia em noite,", "que chama as águas do mar", "e as derrama sobre a face da terra:", "Senhor é o seu nome."], "np": 1},
+  {"v": 9, "l": ["Ele faz relampejar a ruína sobre o forte", "e faz cair a ruína sobre a fortaleza."]},
+  {"v": 10, "l": ["Odeiam quem os repreende à porta", "e detestam quem fala com integridade."], "np": 1},
+  {"v": 11, "l": ["Por isso, porque pisais o fraco", "e lhe tomais um tributo de trigo,", "construístes casas de pedra lavrada,", "mas não habitareis nelas;", "plantastes vinhas deliciosas,", "mas não bebereis o seu vinho."]},
+  {"v": 12, "l": ["Pois conheço os vossos numerosos crimes", "e os vossos enormes pecados:", "oprimis o justo, aceitais suborno", "e, à porta, repelis os pobres."]},
+  {"v": 13, "l": ["Por isso o prudente se cala nesse tempo,", "porque é um tempo mau."]},
+  {"v": 14, "l": ["Buscai o bem, e não o mal,", "para que vivais;", "e assim o Senhor, Deus dos exércitos,", "estará convosco, como dizeis."], "np": 1},
+  {"v": 15, "l": ["Odiai o mal e amai o bem", "e estabelecei o direito à porta;", "talvez o Senhor, Deus dos exércitos,", "tenha compaixão do resto de José."]},
+  {"v": 16, "l": ["Por isso assim diz o Senhor,", "o Deus dos exércitos, o Soberano:", "Em todas as praças haverá lamentação,", "e em todas as ruas se dirá: Ai! Ai!", "Chamarão o lavrador para o luto", "e para o pranto os que sabem entoar lamentações."], "np": 1},
+  {"v": 17, "l": ["Em todas as vinhas haverá luto,", "pois passarei no meio de ti,", "diz o Senhor."]},
+  {"s": "O dia do Senhor e o culto que ele rejeita"},
+  {"v": 18, "l": ["Ai dos que desejam o dia do Senhor!", "Que será para vós o dia do Senhor?", "Trevas, e não luz."]},
+  {"v": 19, "l": ["É como um homem que foge do leão", "e dá com um urso;", "entra em casa,", "apoia a mão na parede,", "e uma cobra o morde."]},
+  {"v": 20, "l": ["Não será trevas o dia do Senhor, e não luz?", "Não será escuridão, sem nenhum brilho?"]},
+  {"v": 21, "l": ["Odeio, desprezo as vossas festas", "e não me agradam as vossas assembleias."], "np": 1},
+  {"v": 22, "l": ["Ainda que me ofereçais holocaustos,", "não aceitarei as vossas oferendas", "e não olharei para os sacrifícios", "dos vossos animais cevados."]},
+  {"v": 23, "l": ["Afasta de mim o barulho dos teus cantos;", "não quero ouvir a música das tuas liras."]},
+  {"v": 24, "l": ["Que o direito corra como a água,", "e a justiça, como um rio que nunca seca."]},
+  {"v": 25, "l": ["Acaso me oferecestes sacrifícios e oferendas no deserto,", "durante quarenta anos, casa de Israel?"], "np": 1},
+  {"v": 26, "l": ["Carregastes Sacut, o vosso rei,", "e Caivã, as vossas imagens,", "a estrela do vosso deus,", "que fizestes para vós."]},
+  {"v": 27, "l": ["Por isso vos deportarei para além de Damasco,", "diz o Senhor: Deus dos exércitos é o seu nome."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "lamentação", "texto": "O profeta canta por Israel o lamento que se cantava pelos mortos.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 6, "apos": "José", "texto": "O reino do norte, onde ficavam as tribos de Efraim e Manassés, filhos de José.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 7, "apos": "absinto", "texto": "Planta amarga.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n04", "v": 10, "apos": "porta", "texto": "Os julgamentos se faziam à porta da cidade.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n05", "v": 18, "texto": "O povo esperava esse dia como o da vitória sobre os inimigos.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n06", "v": 26, "apos": "Caivã", "texto": "Sacut e Caivã eram deuses dos astros, adorados na Mesopotâmia.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}

@@ -1,0 +1,38 @@
+{
+ "livro": "amos",
+ "cap": 3,
+ "estado": "em preparo",
+ "atualizado": "2026-12-30",
+ "trechos": [
+  {"id": "1", "titulo": "O Senhor falou: quem não profetizará?", "de": 1},
+  {"id": "2", "titulo": "Contra Samaria", "de": 9}
+ ],
+ "texto": [
+  {"s": "O Senhor falou: quem não profetizará?"},
+  {"v": 1, "t": "Ouvi esta palavra que o Senhor pronunciou contra vós, filhos de Israel, contra toda a família que eu fiz subir da terra do Egito:"},
+  {"v": 2, "l": ["Só a vós conheci", "entre todas as famílias da terra;", "por isso vos pedirei contas", "de todas as vossas iniquidades."]},
+  {"v": 3, "l": ["Andam dois homens juntos", "sem estarem de acordo?"], "np": 1},
+  {"v": 4, "l": ["Ruge o leão na floresta", "sem ter uma presa?", "Solta o leãozinho a sua voz da toca", "sem ter apanhado alguma coisa?"]},
+  {"v": 5, "l": ["Cai o pássaro por terra, na rede,", "se não lhe armaram um laço?", "Salta do chão a rede", "sem ter apanhado nada?"]},
+  {"v": 6, "l": ["Soa a trombeta na cidade,", "e o povo não se assusta?", "Acontece uma desgraça na cidade", "sem que o Senhor a tenha causado?"]},
+  {"v": 7, "l": ["Pois o Senhor Deus não faz coisa alguma", "sem revelar o seu segredo", "aos seus servos, os profetas."], "np": 1},
+  {"v": 8, "l": ["O leão rugiu:", "quem não temerá?", "O Senhor Deus falou:", "quem não profetizará?"]},
+  {"s": "Contra Samaria"},
+  {"v": 9, "l": ["Fazei ouvir nos palácios de Azoto", "e nos palácios da terra do Egito", "e dizei: Reuni-vos sobre os montes de Samaria", "e vede quantas desordens há no meio dela", "e quantos oprimidos no seu seio."]},
+  {"v": 10, "l": ["Não sabem agir com retidão,", "oráculo do Senhor,", "os que acumulam violência e rapina", "nos seus palácios."]},
+  {"v": 11, "l": ["Por isso assim diz o Senhor Deus:", "O inimigo cercará a terra,", "lançará por terra a tua força,", "e os teus palácios serão saqueados."]},
+  {"v": 12, "l": ["Assim diz o Senhor:", "Como o pastor arranca da boca do leão", "duas patas ou um pedaço de orelha,", "assim serão arrancados os filhos de Israel", "que habitam em Samaria,", "na beira de um leito", "e num divã de Damasco."]},
+  {"v": 13, "l": ["Ouvi e testemunhai contra a casa de Jacó,", "oráculo do Senhor, o Deus dos exércitos:"], "np": 1},
+  {"v": 14, "l": ["No dia em que eu castigar os crimes de Israel,", "castigarei também os altares de Betel;", "os chifres do altar serão cortados", "e cairão por terra."]},
+  {"v": 15, "l": ["Destruirei a casa de inverno", "com a casa de verão;", "perecerão as casas de marfim,", "e muitas casas terão fim,", "oráculo do Senhor."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 2, "apos": "conheci", "texto": "Conhecer, aqui, é escolher com amor.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 6, "texto": "Nota do tradutor: a desgraça de que se fala é a calamidade, e não o pecado.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 9, "apos": "Azoto", "texto": "Cidade dos filisteus. Os estrangeiros são chamados como testemunhas.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n04", "v": 12, "apos": "orelha", "texto": "O pastor levava ao dono os restos do animal devorado, para provar que não o tinha roubado (Ex 22,12).", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n05", "v": 14, "apos": "altar", "texto": "As pontas dos quatro cantos do altar, em que se agarrava quem buscava refúgio (1 Rs 1,50).", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n06", "v": 15, "apos": "marfim", "texto": "Casas com móveis e paredes enfeitados de placas de marfim.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}

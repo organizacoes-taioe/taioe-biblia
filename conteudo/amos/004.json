@@ -1,0 +1,35 @@
+{
+ "livro": "amos",
+ "cap": 4,
+ "estado": "em preparo",
+ "atualizado": "2026-12-30",
+ "trechos": [
+  {"id": "1", "titulo": "Contra as mulheres de Samaria", "de": 1},
+  {"id": "2", "titulo": "Mas não voltastes para mim", "de": 4}
+ ],
+ "texto": [
+  {"s": "Contra as mulheres de Samaria"},
+  {"v": 1, "l": ["Ouvi esta palavra,", "vacas de Basã,", "que estais no monte de Samaria,", "que oprimis os fracos", "e maltratais os pobres,", "que dizeis aos vossos maridos:", "Trazei-nos de beber!"]},
+  {"v": 2, "l": ["O Senhor Deus jurou", "pela sua santidade:", "Eis que virão dias sobre vós", "em que vos levarão com ganchos,", "e os vossos descendentes, com anzóis de pesca;"]},
+  {"v": 3, "l": ["saireis pelas brechas da muralha, uma atrás da outra,", "e sereis lançadas no Armon,", "oráculo do Senhor."]},
+  {"s": "Mas não voltastes para mim"},
+  {"v": 4, "l": ["Ide a Betel e pecai,", "a Guilgal e multiplicai as transgressões;", "oferecei de manhã os vossos sacrifícios", "e, a cada três dias, os vossos dízimos;"]},
+  {"v": 5, "l": ["queimai pão fermentado em sacrifício de louvor,", "anunciai e proclamai as ofertas voluntárias,", "pois é disso que gostais, filhos de Israel,", "oráculo do Senhor Deus."]},
+  {"v": 6, "l": ["Também fui eu que vos dei", "dentes limpos em todas as vossas cidades", "e falta de pão em todos os vossos lugares;", "mas não voltastes para mim,", "oráculo do Senhor."], "np": 1},
+  {"v": 7, "l": ["Também vos neguei a chuva,", "quando ainda faltavam três meses para a colheita;", "mandei chuva sobre uma cidade", "e sobre outra cidade não a mandei;", "um campo recebeu chuva,", "e o campo sobre o qual não choveu secou."], "np": 1},
+  {"v": 8, "l": ["Duas, três cidades corriam", "a outra cidade para beber água,", "e não se saciavam;", "mas não voltastes para mim,", "oráculo do Senhor."]},
+  {"v": 9, "l": ["Eu vos feri com o vento abrasador e com a ferrugem;", "os vossos numerosos jardins e vinhas,", "as vossas figueiras e oliveiras,", "o gafanhoto cortador os devorou;", "mas não voltastes para mim,", "oráculo do Senhor."], "np": 1},
+  {"v": 10, "l": ["Mandei contra vós a peste,", "como a peste do Egito;", "matei à espada os vossos jovens,", "enquanto os vossos cavalos eram capturados;", "fiz subir às vossas narinas", "o mau cheiro dos vossos acampamentos;", "mas não voltastes para mim,", "oráculo do Senhor."], "np": 1},
+  {"v": 11, "l": ["Eu vos destruí", "como Deus destruiu Sodoma e Gomorra,", "e fostes como um tição", "arrancado do incêndio;", "mas não voltastes para mim,", "oráculo do Senhor."], "np": 1},
+  {"v": 12, "l": ["Por isso assim farei contigo, Israel;", "e, porque assim farei contigo,", "prepara-te para o encontro com o teu Deus, Israel;"], "np": 1},
+  {"v": 13, "l": ["pois eis aquele que forma os montes e cria o vento,", "que revela ao homem o seu pensamento,", "que faz da aurora escuridão", "e caminha sobre as alturas da terra:", "Senhor, Deus dos exércitos, é o seu nome."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Basã", "texto": "Região de bons pastos, a leste do Jordão, famosa pelo gado gordo. O profeta fala às mulheres ricas de Samaria.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 3, "apos": "Armon", "texto": "Lugar desconhecido.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 4, "texto": "O profeta fala com ironia: Betel e Guilgal eram santuários do reino do norte.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n04", "v": 6, "apos": "limpos", "texto": "Limpos porque não havia o que comer.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n05", "v": 9, "apos": "ferrugem", "texto": "Doença que seca as espigas.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}

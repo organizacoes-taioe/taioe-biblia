@@ -1,0 +1,51 @@
+{
+ "livro": "amos",
+ "cap": 2,
+ "estado": "em preparo",
+ "atualizado": "2026-12-30",
+ "trechos": [
+  {"id": "1", "titulo": "Contra Moab e Judá", "de": 1},
+  {"id": "2", "titulo": "Contra Israel", "de": 6}
+ ],
+ "texto": [
+  {"s": "Contra Moab e Judá"},
+  {"v": 1, "l": ["Assim diz o Senhor:", "Pelos três crimes de Moab,", "e pelos quatro, não revogarei a sentença:", "porque queimou os ossos do rei de Edom", "até reduzi-los a cal,"]},
+  {"v": 2, "l": ["mandarei fogo contra Moab,", "e ele devorará os palácios de Cariot;", "Moab morrerá no tumulto,", "entre gritos de guerra e o som da trombeta;"]},
+  {"v": 3, "l": ["exterminarei do meio dele o juiz", "e matarei com ele todos os seus chefes,", "diz o Senhor."]},
+  {"v": 4, "l": ["Assim diz o Senhor:", "Pelos três crimes de Judá,", "e pelos quatro, não revogarei a sentença:", "porque rejeitaram a lei do Senhor", "e não guardaram os seus estatutos;", "as suas mentiras os desviaram,", "aquelas que os seus pais tinham seguido;"], "np": 1},
+  {"v": 5, "l": ["mandarei fogo contra Judá,", "e ele devorará os palácios de Jerusalém."]},
+  {"s": "Contra Israel"},
+  {"v": 6, "l": ["Assim diz o Senhor:", "Pelos três crimes de Israel,", "e pelos quatro, não revogarei a sentença:", "porque vendem o justo por dinheiro", "e o pobre por um par de sandálias;"]},
+  {"v": 7, "l": ["esmagam no pó da terra", "a cabeça dos fracos", "e desviam o caminho dos humildes;", "o filho e o pai vão à mesma moça,", "para profanar o meu santo nome;"]},
+  {"v": 8, "l": ["deitam-se junto a qualquer altar", "sobre roupas tomadas em penhor", "e bebem, na casa do seu Deus,", "o vinho cobrado dos multados."]},
+  {"v": 9, "l": ["Contudo, fui eu que exterminei", "o amorreu diante deles,", "alto como os cedros", "e forte como os carvalhos;", "destruí o seu fruto por cima", "e as suas raízes por baixo."], "np": 1},
+  {"v": 10, "l": ["Fui eu que vos fiz subir", "da terra do Egito", "e vos conduzi pelo deserto", "durante quarenta anos,", "para que possuísseis a terra do amorreu;"]},
+  {"v": 11, "l": ["Suscitei profetas dentre os vossos filhos", "e nazireus dentre os vossos jovens.", "Não é assim, filhos de Israel?", "Oráculo do Senhor."]},
+  {"v": 12, "l": ["Mas vós destes vinho aos nazireus", "e ordenastes aos profetas:", "Não profetizeis!"]},
+  {"v": 13, "l": ["Eis que vou esmagar-vos", "no lugar onde estais,", "como esmaga a carroça", "carregada de feixes."], "np": 1},
+  {"v": 14, "l": ["O veloz não conseguirá fugir,", "o forte não firmará a sua força,", "e o valente não salvará a sua vida;"]},
+  {"v": 15, "l": ["o arqueiro não resistirá,", "o de pés ligeiros não escapará,", "o cavaleiro não salvará a sua vida,"]},
+  {"v": 16, "l": ["e o mais corajoso entre os valentes", "fugirá nu naquele dia,", "oráculo do Senhor."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "cal", "texto": "Queimar os ossos de um morto era negar-lhe a sepultura, a maior das ofensas.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 6, "texto": "Depois dos povos vizinhos, o profeta chega aos seus próprios ouvintes.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 8, "apos": "penhor", "texto": "A lei mandava devolver antes da noite o manto tomado em penhor, porque o pobre dormia coberto com ele (Ex 22,25-26).", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n04", "v": 11, "apos": "nazireus", "texto": "Homens consagrados a Deus por um voto, que não bebiam vinho (Nm 6,1-21).", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {},
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "am-2-13-esmagar-ou-ranger",
+    "ref": "Am 2,13",
+    "titulo": "Am 2,13: «vou esmagar-vos» ou «rangerei debaixo de vós»?",
+    "contexto": "O verbo hebraico só aparece aqui, e o seu sentido é incerto. A Nova Vulgata entende «esmagar». A Vulgata antiga diz «rangerei debaixo de vós, como range a carroça carregada de feno», e nela alguns Padres viram Deus que suporta com paciência o peso dos nossos pecados.",
+    "opcoes": [
+     {"id": "a", "texto": "«Eis que vou esmagar-vos no lugar onde estais, como esmaga a carroça carregada de feixes»", "nota": "Como a Nova Vulgata; combina com os versículos seguintes, em que ninguém consegue fugir.", "recomendada": true},
+     {"id": "b", "texto": "«Eis que vou ranger debaixo de vós, como range a carroça carregada de feixes»", "nota": "Como a Vulgata antiga; é a forma que os Padres latinos comentam."}
+    ]
+   }
+  ]
+ }
+}

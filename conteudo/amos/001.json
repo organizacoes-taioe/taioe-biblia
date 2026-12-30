@@ -1,0 +1,37 @@
+{
+ "livro": "amos",
+ "cap": 1,
+ "estado": "em preparo",
+ "atualizado": "2026-12-30",
+ "trechos": [
+  {"id": "1", "titulo": "O Senhor ruge de Sião", "de": 1},
+  {"id": "2", "titulo": "Os crimes das nações vizinhas", "de": 3}
+ ],
+ "texto": [
+  {"s": "O Senhor ruge de Sião"},
+  {"v": 1, "t": "Palavras de Amós, que era um dos pastores de Técua, visões que ele teve a respeito de Israel no tempo de Ozias, rei de Judá, e no tempo de Jeroboão, filho de Joás, rei de Israel, dois anos antes do terremoto."},
+  {"v": 2, "l": ["Ele disse:", "O Senhor ruge de Sião", "e de Jerusalém faz ouvir a sua voz;", "as pastagens dos pastores estão de luto,", "e o cume do Carmelo se resseca."], "np": 1},
+  {"s": "Os crimes das nações vizinhas"},
+  {"v": 3, "l": ["Assim diz o Senhor:", "Pelos três crimes de Damasco,", "e pelos quatro, não revogarei a sentença:", "porque trilharam Galaad", "com trilhos de ferro,"]},
+  {"v": 4, "l": ["mandarei fogo contra a casa de Hazael,", "e ele devorará os palácios de Ben-Adad;"]},
+  {"v": 5, "l": ["quebrarei o ferrolho de Damasco,", "exterminarei o habitante do vale de Áven", "e o que empunha o cetro em Bet-Éden,", "e o povo da Síria será deportado para Quir,", "diz o Senhor."]},
+  {"v": 6, "l": ["Assim diz o Senhor:", "Pelos três crimes de Gaza,", "e pelos quatro, não revogarei a sentença:", "porque deportaram populações inteiras", "para entregá-las a Edom,"], "np": 1},
+  {"v": 7, "l": ["mandarei fogo contra as muralhas de Gaza,", "e ele devorará os seus palácios;"]},
+  {"v": 8, "l": ["exterminarei o habitante de Azoto", "e o que empunha o cetro em Ascalon;", "voltarei a minha mão contra Acaron,", "e perecerá o resto dos filisteus,", "diz o Senhor Deus."]},
+  {"v": 9, "l": ["Assim diz o Senhor:", "Pelos três crimes de Tiro,", "e pelos quatro, não revogarei a sentença:", "porque entregaram a Edom populações inteiras", "e não se lembraram da aliança entre irmãos,"], "np": 1},
+  {"v": 10, "l": ["mandarei fogo contra as muralhas de Tiro,", "e ele devorará os seus palácios."]},
+  {"v": 11, "l": ["Assim diz o Senhor:", "Pelos três crimes de Edom,", "e pelos quatro, não revogarei a sentença:", "porque perseguiu à espada o seu irmão", "e sufocou toda compaixão;", "a sua ira despedaça sem cessar,", "e ele guarda para sempre o seu furor;"], "np": 1},
+  {"v": 12, "l": ["mandarei fogo contra Temã,", "e ele devorará os palácios de Bosra."]},
+  {"v": 13, "l": ["Assim diz o Senhor:", "Pelos três crimes dos amonitas,", "e pelos quatro, não revogarei a sentença:", "porque rasgaram o ventre das mulheres grávidas de Galaad", "para alargar as suas fronteiras,"], "np": 1},
+  {"v": 14, "l": ["atearei fogo às muralhas de Rabá,", "e ele devorará os seus palácios", "entre gritos de guerra, no dia da batalha,", "em meio à tempestade, no dia do furacão;"]},
+  {"v": 15, "l": ["e o seu rei irá para o exílio,", "ele e os seus chefes com ele,", "diz o Senhor."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Amós", "texto": "Amós era de Judá, mas pregou no reino do norte, por volta de 760 a.C., num tempo de riqueza e de injustiça.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 3, "apos": "quatro", "texto": "«Três crimes, e quatro»: modo de dizer que a medida está cheia.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 3, "apos": "ferro", "texto": "O trilho era uma prancha com pontas, puxada sobre as espigas para soltar o grão.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n04", "v": 6, "apos": "Edom", "texto": "Os prisioneiros de guerra eram vendidos como escravos.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n05", "v": 11, "apos": "irmão", "texto": "O irmão de Edom é Israel: os dois povos descendem de Esaú e de Jacó.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}
