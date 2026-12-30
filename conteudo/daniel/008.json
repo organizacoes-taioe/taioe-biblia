@@ -1,0 +1,142 @@
+{
+ "livro": "daniel",
+ "cap": 8,
+ "estado": "em revisão",
+ "atualizado": "2026-12-30",
+ "trechos": [
+  {"id": "1", "titulo": "A visão do carneiro e do bode", "de": 1},
+  {"id": "2", "titulo": "Gabriel explica a visão", "de": 15}
+ ],
+ "texto": [
+  {"s": "A visão do carneiro e do bode"},
+  {"v": 1, "t": "No terceiro ano do reinado do rei Baltasar, eu, Daniel, tive uma visão, depois daquela que tinha tido no princípio."},
+  {"v": 2, "t": "Vi na visão — e, enquanto via, eu estava em Susa, a cidadela, na província de Elam —, vi na visão que eu estava junto ao rio Ulai."},
+  {"v": 3, "t": "Levantei os olhos e olhei: eis um carneiro de pé diante do rio, com dois chifres altos, um mais alto que o outro, e o mais alto cresceu por último."},
+  {"v": 4, "t": "Vi o carneiro dar chifradas para o ocidente, para o norte e para o sul; nenhum animal podia resistir-lhe nem livrar-se do seu poder; fazia o que queria e se engrandeceu."},
+  {"v": 5, "t": "Enquanto eu refletia, eis que um bode vinha do ocidente, percorrendo toda a terra sem tocar o chão; e o bode tinha um chifre imponente entre os olhos.", "np": 1},
+  {"v": 6, "t": "Chegou até o carneiro de dois chifres, que eu tinha visto de pé diante do rio, e correu contra ele com toda a força da sua fúria."},
+  {"v": 7, "t": "Eu o vi aproximar-se do carneiro; enfureceu-se contra ele, feriu o carneiro e lhe quebrou os dois chifres, e o carneiro não teve força para resistir-lhe; derrubou-o por terra e o pisou, e não houve ninguém que livrasse o carneiro do seu poder."},
+  {"v": 8, "t": "O bode se tornou muito grande; mas, quando estava no auge da sua força, o grande chifre se quebrou, e em seu lugar surgiram quatro chifres imponentes, voltados para os quatro ventos do céu.", "np": 1},
+  {"v": 9, "t": "De um deles saiu um pequeno chifre, que cresceu muito para o sul, para o oriente e para a Terra Magnífica;"},
+  {"v": 10, "t": "cresceu até o exército do céu, fez cair por terra parte desse exército e das estrelas e as pisou;"},
+  {"v": 11, "t": "chegou a engrandecer-se até contra o chefe do exército, a este foi tirado o sacrifício perpétuo, e foi derrubado o lugar do seu santuário."},
+  {"v": 12, "t": "Um exército foi posto contra o sacrifício perpétuo, por causa da transgressão; o chifre lançou a verdade por terra, agiu e prosperou."},
+  {"v": 13, "t": "Ouvi então um santo que falava, e outro santo perguntou àquele que falava: Até quando durará a visão sobre o sacrifício perpétuo, a transgressão que devasta, o santuário e o exército pisados?", "np": 1},
+  {"v": 14, "t": "Ele me respondeu: Até duas mil e trezentas tardes e manhãs; depois o santuário será restabelecido nos seus direitos."},
+  {"s": "Gabriel explica a visão"},
+  {"v": 15, "t": "Enquanto eu, Daniel, contemplava a visão e procurava compreendê-la, eis que se pôs diante de mim alguém com aparência de homem;"},
+  {"v": 16, "t": "e ouvi uma voz humana, do meio do Ulai, que gritava: Gabriel, explica a este homem a visão."},
+  {"v": 17, "t": "Ele veio para perto do lugar onde eu estava; quando chegou, fiquei aterrado e caí com o rosto por terra. Ele me disse: Compreende, filho do homem, que a visão se refere ao tempo do fim.", "np": 1},
+  {"v": 18, "t": "Enquanto ele me falava, caí desmaiado, com o rosto por terra; mas ele me tocou e me pôs de pé no lugar onde eu estava,"},
+  {"v": 19, "t": "e disse: Vou dar-te a conhecer o que acontecerá no fim da ira, pois a visão se refere ao tempo determinado do fim."},
+  {"v": 20, "t": "O carneiro que viste, com os dois chifres, são os reis da Média e da Pérsia;", "np": 1},
+  {"v": 21, "t": "o bode peludo é o rei da Grécia, e o grande chifre que estava entre os seus olhos é o primeiro rei."},
+  {"v": 22, "t": "E os quatro chifres que surgiram no lugar do que foi quebrado são quatro reinos que surgirão dessa nação, mas não com a mesma força."},
+  {"v": 23, "t": "No fim do reinado deles, quando os transgressores tiverem chegado ao cúmulo, surgirá um rei de rosto insolente, hábil em intrigas;", "np": 1},
+  {"v": 24, "t": "o seu poder crescerá, mas não por força própria; causará destruições incríveis, prosperará no que empreender, destruirá os poderosos e o povo dos santos;"},
+  {"v": 25, "t": "graças à sua astúcia, o engano prosperará nas suas mãos; ele se engrandecerá no seu coração e, com tranquilidade, destruirá muitos; e se levantará contra o Príncipe dos príncipes; mas será quebrado sem intervenção de mão humana."},
+  {"v": 26, "t": "A visão das tardes e das manhãs de que se falou é verdadeira; mas tu guarda em segredo a visão, pois se refere a dias distantes.", "np": 1},
+  {"v": 27, "t": "Eu, Daniel, fiquei esgotado e doente durante alguns dias; depois me levantei e cuidei dos negócios do rei; mas fiquei atônito com a visão, e ninguém a compreendia.", "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 2, "apos": "Susa", "texto": "Uma das capitais do reino persa, a leste da Babilônia.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 9, "texto": "A Terra Magnífica é a terra de Israel.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 11, "apos": "perpétuo", "texto": "O holocausto oferecido no templo todos os dias, de manhã e à tarde. Antíoco IV o suprimiu em 167 antes de Cristo.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n04", "v": 14, "apos": "manhãs", "texto": "Contando um sacrifício de tarde e outro de manhã, são mil cento e cinquenta dias, pouco mais de três anos. Judas Macabeu purificou o templo em dezembro de 164 antes de Cristo.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n05", "v": 21, "apos": "primeiro rei", "texto": "Alexandre Magno, que venceu os persas em 331 antes de Cristo. Depois da sua morte, o império foi dividido entre os seus generais.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "bode",
+     "titulo": "O carneiro e o bode: os reis invencíveis que caem",
+     "versiculos": [4, 6, 7, 8],
+     "itens": [
+      {"id": "afraates-dem-5-carneiro-e-bode", "autor": "Afraates, o Sábio Persa", "sobre": "bispo e asceta siríaco (c. 270–c. 345), o primeiro Padre da Igreja de língua siríaca", "obra": "Demonstrações (Taḥwyāṯā)", "passagem": "Demonstração 5, Sobre as guerras, sobre Dn 8,3-7 (Patrologia Syriaca I (texto do Digital Syriac Corpus))", "texto": "Depois o carneiro se exaltou e se ergueu; deu chifradas para o ocidente, para o norte e para o sul, e humilhou muitas feras; e nenhuma resistiu diante dele, até que veio o bode do ocidente, feriu o carneiro, quebrou-lhe os chifres e o abateu por completo. O carneiro é o rei da Média e da Pérsia, isto é, Dario; e o bode é Alexandre, filho de Filipe, o macedônio.", "link": "https://syriaccorpus.org/5", "original": "ܬܘܒ ܐܬܬܪܝܡ ܕܟܪܐ ܘܐܬܥܠܝ܂ ܘܕܩܪ ܠܡܥܪܒܐ ܘܠܓܪܒܝܐ ܘܠܬܝܡܢܐ ܘܡܟܟ ܚܝܘ̈ܬܐ ܣܓܝܐ̈ܬܐ܂ ܘܠܐ ܩܡ ܩܕܡܘܗܝ ܥܕܡܐ ܕܐܬܐ ܨܦܪܝܐ ܡܢ ܡܥܪܒܐ ܘܡܚܝܗܝ ܠܕܟܪܐ ܘܬܒܪ ܩܪ̈ܢܬܗ܂ ܘܡܟܟܗ ܛܒ ܠܕܟܪܐ܂ ܐܝܬܘܗܝ ܕܝܢ ܕܟܪܐ ܡܠܟ ܡܕܝ ܘܦܪܣ ܕܗܘ ܕܪܝܘܫ܂ ܘܨܦܪܝܐ ܐܠܟܣܢܕܪܘܣ ܒܪ ܦܝܠܝܦܘܣ ܡܩܕܘܢܝܐ܂"},
+      {"id": "teodoreto-dn-8-8-alexandre-morre", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário a Daniel (Interpretatio in Danielem)", "passagem": "sobre Dn 8,8 (PG 81, col. 1444)", "texto": "Depois daquela imensa vitória, diz, Alexandre recebeu o fim comum dos homens.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Danielem.pdf", "original": "Μετὰ τὴν νίκην ἐκείνην τὴν μεγίστην, φησὶ, τὸ κοινὸν τῶν ἀνθρώπων ὁ Ἀλέξανδρος ἐδέξατο τέλος."}
+     ]
+    },
+    {
+     "id": "verdade",
+     "titulo": "«Lançou a verdade por terra»: o ataque ao culto e à fé",
+     "versiculos": [10, 11, 12],
+     "itens": [
+      {"id": "alberto-daniel-8-11-sacrificio-da-manha-e-da-tarde", "autor": "Santo Alberto Magno", "sobre": "dominicano, bispo de Ratisbona (c. 1200–1280), Doutor da Igreja, mestre de São Tomás", "obra": "Comentário a Daniel (Commentarii in Danielem)", "passagem": "sobre Dn 8,11 (Opera omnia, ed. Borgnet, t. 18, Paris, 1893)", "texto": "«E dele», isto é, do príncipe do exército, «tirou o sacrifício perpétuo», que se oferecia todas as tardes e todas as manhãs, como se diz em Êxodo 29: oferecia-se um cordeiro pela manhã e outro à tarde. […] «E foi-lhe dado poder», a Antíoco, «contra o sacrifício perpétuo», que entre todos os sacrifícios era o mais agradável a Deus. Salmo 140: «A elevação das minhas mãos seja como o sacrifício da tarde.»", "link": "https://archive.org/details/balbertimagnirat0018albe", "original": "«Et ab eo,» hoc est, principe fortitudinis, «tulit juge sacrificium,» quod scilicet omni sero et omni mane offerebatur, sicut dicitur, Exod. XXIX, 39, quod agnus offerebatur in mane, et agnus in vespere. [...] «Robur autem datum est ei,» Antiocho scilicet, «contra juge sacrificium,» quod Deo acceptius erat in universis sacrificiis. Psal. CXL, 2: Elevatio manuum mearum sacrificium vespertinum."},
+      {"id": "gregorio-moralia-32-estrelas-arrastadas", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Morais sobre Jó (Moralia in Iob)", "passagem": "XXXII, 15, 26, sobre Dn 8,10 (PL 76, col. 651)", "texto": "Arremessa do exército e das estrelas quando quebra alguns que resplandecem pela luz da justiça e são robustos pela virtude das obras. E engrandece-se até o chefe do exército, porque se levanta contra o próprio autor da força.", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.Mo2", "original": "De fortitudine quippe et de stellis dejicit, cum nonnullos et luce justitiae resplendentes, et virtute operis robustos frangit. Qui usque ad principem fortitudinis magnificatur, quia contra ipsum auctorem virtutis extollitur."},
+      {"id": "gregorio-moralia-32-sacrificio-por-pecados", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Morais sobre Jó (Moralia in Iob)", "passagem": "XXXII, 15, sobre Dn 8,11-12 (PL 76, col. 651)", "texto": "Tira o sacrifício perpétuo, porque interrompe, naqueles que apanhou, o zelo pelo modo de viver da Igreja. E a força lhe é dada contra o sacrifício perpétuo por causa dos pecados, porque, se os méritos dos que perecem não o exigissem, o adversário não poderia apoderar-se daqueles que se julgavam retos. A verdade é lançada por terra, porque então a fé nas coisas do céu se inclina para o desejo da vida temporal.", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.Mo2", "original": "Juge sacrificium tollit, quia studium conversationis Ecclesiae in eis quos ceperit interrumpit. Robur vero ei propter peccata contra juge sacrificium datur, quia nisi percuntium merita exigerent, eos qui recti credebantur, obtinere adversarius nequaquam posset. Veritas in terra prosternitur, quia fides tunc rerum coelestium ad desiderium vitae temporalis inclinatur."},
+      {"id": "lapide-daniel-8-12-verdade-lancada-por-terra", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário a Daniel (Commentaria in Danielem prophetam)", "passagem": "sobre Dn 8,12 (Vivès, t. XIII (archive.org))", "texto": "«A verdade», isto é, a verdadeira fé em Deus, o seu culto, a religião: foi isso que Antíoco suprimiu. A Septuaginta, em vez de «verdade», traduz «justiça»: pois, calcada aos pés a religião, calca-se também a justiça.", "link": "https://archive.org/details/commentariainscr13lapi", "original": "«Veritas,» puta vera Dei fides, cultus, religio: haec enim sustulit Antiochus. Septuaginta pro veritas vertunt, justitia: conculcata enim religione, conculcatur et justitia."}
+     ]
+    },
+    {
+     "id": "ate-quando",
+     "titulo": "«Até quando?»: o anjo que sofre com o povo perseguido",
+     "versiculos": [13],
+     "itens": [
+      {"id": "dionisio-daniel-8-13-anjo-que-se-compadece", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário a Daniel (Enarratio in Danielem prophetam)", "passagem": "sobre Dn 8,13 (Opera omnia, t. 10, Montreuil, 1900)", "texto": "O anjo fala como quem sofre e se compadece dos judeus: por isso as suas palavras saem cortadas e é preciso completá-las. Quem sofre costuma falar aos pedaços, porque o sentimento interrompe as palavras, como quando Cristo diz a Jerusalém, em Lucas: «Se tu também tivesses conhecido».", "link": "https://archive.org/details/operaomniainunum10deni", "original": "Loquitur angelus more dolentis, et quasi Judaeis compatiens: ideo verba ejus truncata sunt, quibus supplendum est aliquid. Dolorosi namque sermones defectivos solent proferre, quia affectio verba abrumpit, sicut dum Christus ad Jerusalem ait in Luca: Quia si cognovisses et tu"}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "gabriel",
+     "titulo": "«Gabriel, explica a este homem a visão»: os anjos que iluminam",
+     "versiculos": [15, 16],
+     "itens": [
+      {"id": "alberto-daniel-8-15-procurar-entender", "autor": "Santo Alberto Magno", "sobre": "dominicano, bispo de Ratisbona (c. 1200–1280), Doutor da Igreja, mestre de São Tomás", "obra": "Comentário a Daniel (Commentarii in Danielem)", "passagem": "sobre Dn 8,15 (Opera omnia, ed. Borgnet, t. 18, Paris, 1893)", "texto": "Deve-se responder a isso que Daniel entendeu em geral que se tratava da mudança dos reinos, mas não conheceu o desfecho, o prazo e as circunstâncias; por isso agora procurou entendê-los. Daniel 10: «É preciso entendimento na visão.» Salmo 31: «Eu te darei entendimento e te instruirei.»", "link": "https://archive.org/details/balbertimagnirat0018albe", "original": "Sed ad hoc dicendum est, quod in communi intellexit, quod erat de mutatione regnorum, exitum tamen rei et terminum temporis et circumstantias non cognovit, et propter hoc horum intelligentiam nunc quaesivit. Daniel. X, 1: Intelligentia est opus in visione. Psal. XXXI, 8: Intellectum tibi dabo, et instruam te."},
+      {"id": "isidoro-etimologias-gabriel", "autor": "Santo Isidoro de Sevilha", "sobre": "bispo de Sevilha (c. 560–636), Doutor da Igreja", "obra": "Etimologias (Etymologiae)", "passagem": "VII, 5, 10-11 (PL 82, col. 272)", "texto": "Gabriel, do hebraico para a nossa língua, quer dizer fortaleza de Deus. Pois onde se manifesta o poder ou a fortaleza divina, Gabriel é enviado.", "link": "https://mlat.uzh.ch/browser?text=8178", "original": "Gabriel Hebraice in linguam nostram vertitur fortitudo Dei. Ubi enim potentia divina vel fortitudo manifestatur, Gabriel mittitur."},
+      {"id": "cirilo-alex-joao-anjos-iluminam", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário ao Evangelho de João (Commentarii in Joannem)", "passagem": "sobre Dn 8,15-16 (PG 73)", "texto": "Os anjos têm o poder de iluminar; e não só eles, mas também o homem toma de outro homem a iluminação.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/", "original": "οὐκοῦν ἔνεστι τὸ δύνασθαι φωτίζειν ἀγγέλοις, καὶ οὐ μόνον αὐτοῖς, ἀλλ' ἤδη καὶ ἄνθρωπος τὸν ἐξ ἀνθρώπου δανείζεται φωτισμόν."}
+     ]
+    },
+    {
+     "id": "homem",
+     "titulo": "«Filho do homem»: a pequenez do profeta diante do mistério",
+     "versiculos": [17],
+     "itens": [
+      {"id": "jeronimo-com-dn-8-17-filho-do-homem", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Daniel (Commentaria in Danielem)", "passagem": "sobre Dn 8,17 (PL 25, col. 538C)", "texto": "Ezequiel, Daniel e Zacarias, porque muitas vezes se veem entre os anjos, para que não se ensoberbeçam nem julguem ser de natureza ou dignidade angélica, são advertidos da sua fragilidade e chamados filhos dos homens, para saberem que são homens.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInDa", "original": "Ezechiel, et Daniel, et Zacharias: quia saepe inter angelos esse se cernunt, ne eleventur in superbiam, et angelicae vel naturae, vel dignitatis se esse credant, admonentur fragilitatis suae, et filii hominum nuncupantur, ut homines se esse noverint."},
+      {"id": "teodoreto-dn-8-17-essencia-de-deus", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário a Daniel (Interpretatio in Danielem)", "passagem": "sobre Dn 8,17 (PG 81, col. 1448)", "texto": "Isto basta para confundir a presunção de Eunômio, que se gaba de conhecer a própria essência de Deus. Pois, se um profeta tão grande não suportou a visão de anjos, e visão medida pela capacidade de quem via, o que há de mais ímpio ou abominável que os que se orgulham de conhecer a própria essência de Deus?", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Danielem.pdf", "original": "Ἱκανὰ ταῦτα τὸν Εὐνομίου τῦφον ἐλέγξαι, ὃς αὐτὴν εἰδέναι τοῦ Θεοῦ τὴν οὐσίαν ἀλαζονεύεται. Εἰ γὰρ ἀγγέλων τὴν θεωρίαν, καὶ ταύτην μετρουμένην τῇ τοῦ θεωροῦντος δυνάμει, ὁ τοσοῦτος προφήτης οὐκ ἤνεγκε, τί δυσσεβέστερον ἢ βδελυττότερον τῶν αὐτὴν εἰδέναι τοῦ Θεοῦ τὴν οὐσίαν σεμνυνομένων;"}
+     ]
+    },
+    {
+     "id": "levantado",
+     "titulo": "«Ele me tocou e me pôs de pé»: o anjo que levanta e consola",
+     "versiculos": [17, 18, 19],
+     "itens": [
+      {"id": "teodoreto-dn-8-18-anjo-levanta-e-consola", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário a Daniel (Interpretatio in Danielem)", "passagem": "sobre Dn 8,18-19 (PG 81, col. 1449)", "texto": "Vendo-me, diz, caído de medo, primeiro me ergueu; depois me anima, dando-me a conhecer que veio para isto: para me anunciar de antemão as coisas futuras, a mim que as desejava saber, e quais as que, de novo pela ira de Deus, hão de alcançar o meu povo.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Danielem.pdf", "original": "Θεασάμενός με, φησὶν, ὑπὸ τοῦ δέους καταπεσόντα πρῶτον ἀνώρθωσέ με, ἔπειτα ψυχαγωγεῖ γνωρίζων, ὡς τούτου χάριν ἀφίκετο, ἵνα μοι τὰ ἐσόμενα προμηνύσῃ ποθοῦντι, καὶ ὁποῖα διὰ τὴν τοῦ Θεοῦ πάλιν ὀργὴν καταλήψεταί μου τὸν λαόν."},
+      {"id": "dionisio-daniel-8-18-levantado-pelo-anjo", "autor": "Dionísio, o Cartuxo", "sobre": "monge cartuxo (1402–1471), teólogo e místico, o «Doutor Extático», comentador de toda a Bíblia", "obra": "Comentário a Daniel (Enarratio in Danielem prophetam)", "passagem": "sobre Dn 8,17-18 (Opera omnia, t. 10, Montreuil, 1900)", "texto": "Pois o esplendor de tamanha luz, uma visão tão alta, tamanha absorção nas coisas divinas, a alma não costuma suportá-los sem que as forças do corpo a abandonem. «E tocou-me», com um toque que dá força e conforto. Assim também João no Apocalipse: «Pôs sobre mim a sua mão direita e disse: Não temas.» […] «E pôs-me de pé no meu lugar», de modo que, como os homens, fiquei erguido sobre os pés.", "link": "https://archive.org/details/operaomniainunum10deni", "original": "Siquidem tantae lucis splendorem, tam arduam visionem, tantam in divina absorptionem, anima sine corporalium virium destitutione ferre non solet. Et tetigit me, tactu virtutis et confortationis. Sic et Joannes in Apocalypsi: Posuit, ait, dexteram suam super me, et dixit, Noli timere. [...] et statuit me in gradu meo, ita quod more hominum steti erectus super pedes"}
+     ]
+    },
+    {
+     "id": "sem-mao",
+     "titulo": "O rei insolente: Deus o permite por um tempo e depois o quebra",
+     "versiculos": [23, 25],
+     "itens": [
+      {"id": "crisostomo-atr-dn-8-23-deus-podia-impedir", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Comentário ao profeta Daniel, atribuído (Interpretatio in Danielem prophetam)", "passagem": "sobre Dn 8,23-24 (PG 56, col. 236)", "texto": "Isto é: Deus podia impedi-lo, mas permitiu-o por causa dos pecados, e não simplesmente quando pecaram, mas quando os pecados chegaram ao cúmulo.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/Interpretatio%20in%20Danielem%20prophetam.pdf", "original": "Τουτέστιν, ὅτι ἠδύνατο ὁ Θεὸς κωλῦσαι αὐτὸν, ἀλλ' ἐπέτρεψε διὰ τὰς ἁμαρτίας, καὶ οὐχ ἁπλῶς ἁμαρτόντων, ἀλλ' ἡνίκα ἐπληρώθησαν."},
+      {"id": "gregorio-moralia-32-sem-mao-juiz", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Morais sobre Jó (Moralia in Iob)", "passagem": "XXXII, 15, sobre Dn 8,25 (PL 76, col. 651)", "texto": "Sem mão será quebrado, porque não será ferido de morte eterna por guerra de anjos nem por combate de santos, mas pela vinda do Juiz, só com o sopro da sua boca.", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.Mo2", "original": "Sine manu quippe conteretur, quia non angelorum bello, non sanctorum certamine, sed per adventum judicis solo oris spiritu aeterna morte ferietur."}
+     ]
+    },
+    {
+     "id": "segredo",
+     "titulo": "«Guarda em segredo a visão»: a profecia que só o tempo abre",
+     "versiculos": [26],
+     "itens": [
+      {"id": "jeronimo-com-dn-8-26-profecia-selada", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Daniel (Commentaria in Danielem)", "passagem": "sobre Dn 8,26 (PL 25, col. 538D-539A)", "texto": "Exposta a visão, que acima explicamos como pudemos, o anjo Gabriel acrescenta no fim: «Tu, pois, sela a visão, porque será depois de muitos dias». Pela palavra selar mostra que eram obscuras as coisas que se diziam, que não estavam abertas ao ouvido de muitos, nem podiam ser entendidas antes de se cumprirem nos fatos e nas obras.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInDa", "original": "Exposita Gabriel Angelus Visione, quam supra ut potuimus disseruimus, ponit in fine: Tu ergo signa Visionem: quia post dies multos erit. Ex verbo ostendens signaculi, obscura esse quae dicebantur, et non patere multorum auditui, nec posse ante intelligi, nisi rebus et operibus impleantur."}
+     ]
+    },
+    {
+     "id": "doente",
+     "titulo": "«Fiquei esgotado e doente»: a dor de Daniel e a volta ao trabalho",
+     "versiculos": [27],
+     "itens": [
+      {"id": "gregorio-moralia-elangui-carne-desfalece", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Morais sobre Jó (Moralia in Iob)", "passagem": "IV, 33, citando Dn 8,27 (PL 75-76)", "texto": "Por isso o profeta, quando disse ter contemplado a visão de Deus, acrescenta: «Fiquei esgotado e doente durante alguns dias», porque, quando a alma se prende à força de Deus, a carne desfalece da própria força.", "link": "https://mlat.uzh.ch/browser?text=21427", "original": "Hinc propheta, cum visionem Dei se conspexisse diceret, adjungit, Elangui et aegrotavi per dies plurimos, quia cum ad virtutem Dei mens stringitur, a fortitudine propria caro lassatur."},
+      {"id": "teodoreto-dn-8-27-doente-pelos-outros", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário a Daniel (Interpretatio in Danielem)", "passagem": "sobre Dn 8,27 (PG 81, col. 1453)", "texto": "Assim disposto, e tendo tal ternura pelos seus companheiros de serviço, ao saber das desgraças que muitas gerações depois os atingiriam, passava o tempo a chorar e a lamentar-se.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20Danielem.pdf", "original": "Οὕτω διακείμενος, καὶ ταύτην ἔχων περὶ τοὺς συνδούλους φιλοστοργίαν, μαθὼν τὰς πολλαῖς ὕστερον γενεαῖς καταληψομένας τοὺς συνδούλους αὐτοῦ συμφορὰς, θρηνῶν καὶ ὀλοφυρόμενος διετέλει·"},
+      {"id": "crisostomo-atr-dn-8-27-dor-sem-partilha", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Comentário ao profeta Daniel, atribuído (Interpretatio in Danielem prophetam)", "passagem": "sobre Dn 8,27 (PG 56, col. 237)", "texto": "Sobretudo isto traz certa dor: quando nem sequer se pode contar a alguém o que aflige.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/Interpretatio%20in%20Danielem%20prophetam.pdf", "original": "Μάλιστα τοῦτο φέρει τινὰ ὀδύνην, ὅταν μηδὲ ἐξενεγκεῖν ἐξῇ εἴς τινα τὰ λυπηρά·"},
+      {"id": "jeronimo-com-dn-8-27-obras-do-rei", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Daniel (Commentaria in Danielem)", "passagem": "sobre Dn 8,27 (PL 25, col. 539A)", "texto": "Daniel diz, pois, que ficou fraco e doente pelo horror da visão; e que, ao levantar-se, fez os trabalhos que o rei lhe tinha mandado, dando a todos tudo o que lhes devia, conhecendo aquela palavra do Evangelho: «Dai a César o que é de César, e a Deus o que é de Deus».", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInDa", "original": "Ergo Daniel ad visionis horrorem languisse, et aegrotasse se dicit: et cum surrexisset, fecisse opera quae sibi a rege fuerant imperata, reddens omnibus omnia, et Evangelicum illud sciens: Reddite quae sunt Caesaris Caesari, et quae sunt Dei Deo."}
+     ]
+    }
+   ]
+  }
+ }
+}
