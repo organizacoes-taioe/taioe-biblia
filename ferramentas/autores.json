@@ -11,7 +11,7 @@
  "Abão de Saint-Germain-des-Prés": {"sobre": "monge e presbítero da abadia de Saint-Germain-des-Prés, em Paris (c. 850–923), autor de sermões e do poema sobre o cerco de Paris pelos normandos", "oriental": false},
  "Nicolau Cabásilas": {"sobre": "teólogo leigo bizantino de Tessalônica (c. 1319–c. 1392), autor do *Comentário da Divina Liturgia* e de *A vida em Cristo*", "oriental": true},
  "Prudêncio de Troyes": {"sobre": "bispo de Troyes (†861), teólogo da Gália carolíngia, venerado como santo", "oriental": false},
- "Aelredo de Rievaulx": {"sobre": "monge cisterciense, abade de Rievaulx, na Inglaterra (1110–1167), autor de *A amizade espiritual*", "oriental": false},
+ "Aelredo de Rievaulx": {"sobre": "monge cisterciense, abade de Rievaulx, na Inglaterra (1110–1167), mestre espiritual", "oriental": false},
  "Hugo de Fouilloy": {"sobre": "cônego regular, prior de Saint-Laurent-au-Bois, na Picardia (c. 1100–c. 1173), autor do tratado *Sobre o claustro da alma*", "oriental": false},
  "Hugo de Fouilloy (Hugo de Folieto)": {"sobre": "", "oriental": false, "usar": "Hugo de Fouilloy"},
  "Hugo de Amiens": {"sobre": "abade de Reading e arcebispo de Rouen (c. 1085–1164), autor de *Diálogos* de teologia", "oriental": false},
@@ -300,5 +300,6 @@
  "Frei Bartolomeu de Las Casas": {"sobre": "frade dominicano, bispo de Chiapas, defensor dos índios (1484–1566)", "oriental": false},
  "Esmaragdo de Saint-Mihiel": {"sobre": "abade beneditino de Saint-Mihiel, na Lorena (c. 770–c. 840), comentador da Regra de São Bento", "oriental": false},
  "Angelomo de Luxeuil": {"sobre": "monge beneditino de Luxeuil, comentador da Escritura (†c. 855)", "oriental": false},
- "São João de Ávila": {"sobre": "presbítero espanhol, pregador e mestre espiritual (1499–1569), Doutor da Igreja", "oriental": false}
+ "São João de Ávila": {"sobre": "presbítero espanhol, pregador e mestre espiritual (1499–1569), Doutor da Igreja", "oriental": false},
+ "Santo Elredo de Rievaulx": {"sobre": "abade cisterciense de Rievaulx, na Inglaterra (1110–1167), mestre espiritual", "oriental": false}
 }
