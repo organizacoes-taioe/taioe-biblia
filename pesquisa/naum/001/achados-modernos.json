@@ -297,30 +297,29 @@
   "nota_edicao": "texto de OCR, corrigido nas letras trocadas; não conferido na imagem"
  },
  {
-  "id": "antonio-estevao-na1-6-temor-profeta",
-  "autor": "Santo Antônio de Pádua",
-  "autor_id": "Santo Antônio de Pádua",
-  "datas": "c. 1195–1231",
+  "id": "tomas-sl36-na1-7-conforta-na-tribulacao",
+  "autor": "Santo Tomás de Aquino",
+  "autor_id": "Santo Tomás de Aquino",
+  "datas": "1225–1274",
   "titulo_autor": "presbítero e doutor da Igreja",
-  "obra": "Sermões dominicais e festivos (Sermones dominicales et festivi)",
-  "passagem": "festa de Santo Estêvão",
-  "edicao": "Sermones dominicales et festivi, ed. crítica (Pádua, Messaggero, 1979), pelo texto de documentacatholicaomnia.eu; trecho curto",
+  "obra": "Exposição sobre os Salmos (Super Psalmos)",
+  "passagem": "sobre o Salmo 36, n. 25",
+  "edicao": "Corpus Thomisticum (texto latino)",
   "livro": "naum",
   "capitulo": 1,
   "trecho": 1,
   "versiculos": [
-   6
+   7
   ],
   "lingua": "la",
-  "original": "Prophetae sunt timor iudicii et horror inferni, quos mittit Dominus animae peccatrici, ut ei prophetent iudicem terribilem et gehennam ultricem. Unde Nahum I: Ante faciem indignationis eius quis stabit? Et quis resistet in ira furoris eius? Indignatio eius effusa est ut ignis, et petrae dissolutae sunt ab eo (Nah 1, 6).",
-  "fonte_url": "https://www.documentacatholicaomnia.eu/03d/1195-1231,_Antonius_Patavinus,_Sermo_060_in_Festo_S_Stephani_Protomartyris,_LT.pdf",
-  "traducao_pt": "Os profetas são o temor do juízo e o horror do inferno, que o Senhor envia à alma pecadora para que lhe anunciem um juiz terrível e um inferno vingador. Por isso diz Naum 1: «Quem ficará de pé diante da sua indignação, e quem resistirá ao ardor da sua ira? O seu furor se derrama como fogo, e os rochedos se despedaçam diante dele».",
+  "original": "et protector eorum in tempore tribulationis, scilicet praesentis, ut nec etiam corporaliter opprimantur. 1 Cor. 10: faciet cum tentatione etiam proventum ut possitis sustinere, vel in die judicii, vel in morte. Nahum 1: bonus dominus et confortans in die tribulationis, et sciens sperantes in se.",
+  "fonte_url": "https://www.corpusthomisticum.org/cps31.html",
+  "traducao_pt": "«E é o seu protetor no tempo da tribulação», a saber, da presente, de modo que nem mesmo no corpo sejam esmagados. 1 Coríntios 10: «Com a tentação dará também o bom resultado, para que possais suportá-la»; ou no dia do juízo, ou na morte. Naum 1: «O Senhor é bom, e dá força no dia da angústia, e conhece os que nele esperam».",
   "temas": [
-   "temor de Deus",
-   "conversão"
+   "refúgio"
   ],
-  "resumo": "O temor do juízo é um profeta que Deus envia à alma pecadora.",
-  "relevancia": 2,
-  "direitos": "citação curta"
+  "resumo": "Deus protege os seus na tribulação presente, na morte e no juízo.",
+  "relevancia": 1,
+  "direitos": "domínio público"
  }
 ]
