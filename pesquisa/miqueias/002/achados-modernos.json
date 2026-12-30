@@ -17,7 +17,7 @@
   "lingua": "la",
   "original": "Ex parte quidem nostra, inquantum per Christi ascensionem mens nostra movetur in ipsum. [...] Ex parte autem sua, quantum ad ea quae ipse fecit ascendens propter nostram salutem. Et primo quidem, viam nobis praeparavit ascendendi in caelum, secundum quod ipse dicit, Ioan. XIV, vado parare vobis locum; et Mich. II, ascendit pandens iter ante eos. Quia enim ipse est caput nostrum, oportet illuc sequi membra quo caput praecessit, unde dicitur Ioan. XIV, ut ubi sum ego, et vos sitis.",
   "fonte_url": "https://www.corpusthomisticum.org/sth4053.html",
-  "traducao_pt": "Da nossa parte, [a ascensão de Cristo é causa da nossa salvação] porque por ela o nosso espírito se move para ele. [...] Da parte dele, pelo que ele fez ao subir, por causa da nossa salvação. Em primeiro lugar, preparou-nos o caminho para subir ao céu, conforme ele mesmo diz: «Vou preparar-vos um lugar»; e Miqueias: «Sobe abrindo o caminho diante deles». Pois, como ele é a nossa cabeça, é preciso que os membros sigam para onde a cabeça foi à frente; por isso se diz: «Para que, onde eu estiver, estejais vós também».",
+  "traducao_pt": "Da nossa parte, porque por ela o nosso espírito se move para ele. [...] Da parte dele, pelo que ele fez ao subir, por causa da nossa salvação. Em primeiro lugar, preparou-nos o caminho para subir ao céu, conforme ele mesmo diz: «Vou preparar-vos um lugar»; e Miqueias: «Sobe abrindo o caminho diante deles». Pois, como ele é a nossa cabeça, é preciso que os membros sigam para onde a cabeça foi à frente; por isso se diz: «Para que, onde eu estiver, estejais vós também».",
   "temas": [
    "Ascensão",
    "Cristo cabeça"
@@ -148,7 +148,7 @@
   "edicao": "Opera omnia, t. 10 (Montreuil, 1900)",
   "livro": "miqueias",
   "capitulo": 2,
-  "trecho": 1,
+  "trecho": 2,
   "versiculos": [
    7
   ],
@@ -271,6 +271,142 @@
    "Igrejas particulares"
   ],
   "resumo": "O redil cheio e ruidoso são as Igrejas repletas de fiéis.",
+  "relevancia": 1,
+  "direitos": "domínio público",
+  "nota_edicao": "OCR corrigido; não conferido na imagem"
+ },
+ {
+  "id": "lapide-mq2-10-inquietos-sem-repouso",
+  "autor": "Cornélio a Lápide",
+  "autor_id": "Cornélio a Lápide",
+  "datas": "1567–1637",
+  "titulo_autor": "exegeta jesuíta, escritor eclesiástico",
+  "obra": "Comentário aos doze Profetas Menores (Commentaria in duodecim prophetas minores)",
+  "passagem": "sobre Mq 2,10",
+  "edicao": "Paris, Vivès",
+  "livro": "miqueias",
+  "capitulo": 2,
+  "trecho": 2,
+  "versiculos": [
+   10
+  ],
+  "lingua": "la",
+  "original": "QUIA NON HABETIS HIC REQUIEM (q. d. Vos inquieti et turbulenti terram hanc, id est terrae incolas, vexatis; hinc pariter non habebitis in ea quietem [...]).",
+  "fonte_url": "https://archive.org/details/commentariainscr14lapi",
+  "traducao_pt": "«Porque este não é o lugar do repouso», como se dissesse: Vós, inquietos e turbulentos, atormentais esta terra, isto é, os seus habitantes; por isso também não tereis nela sossego.",
+  "temas": [
+   "repouso"
+  ],
+  "resumo": "Quem tira o sossego dos outros não encontra repouso.",
+  "relevancia": 2,
+  "direitos": "domínio público",
+  "nota_edicao": "OCR corrigido; não conferido na imagem"
+ },
+ {
+  "id": "dionisio-mq2-3-pescoco-e-cabeca-erguida",
+  "autor": "Dionísio, o Cartuxo",
+  "autor_id": "Dionísio, o Cartuxo",
+  "datas": "1402–1471",
+  "titulo_autor": "monge cartuxo, escritor eclesiástico",
+  "obra": "Exposição sobre os Profetas Menores (Enarratio in prophetas minores)",
+  "passagem": "sobre Mq 2,3",
+  "edicao": "Opera omnia, t. 10 (Montreuil, 1900)",
+  "livro": "miqueias",
+  "capitulo": 2,
+  "trecho": 1,
+  "versiculos": [
+   3
+  ],
+  "lingua": "la",
+  "original": "Unde non auferetis colla vestra, id est, illud non effugietis, sed portare cogemini, eique subdemini, quemadmodum collum subjicitur oneri. [...] Et non ambulabitis superbi, id est collo erecto in signum interioris tumoris, sed inimicis eritis subditi ac depressi. Cordis namque superbia in incessu solet lucere.",
+  "fonte_url": "https://archive.org/details/operaomniainunum10deni",
+  "traducao_pt": "«Do qual não podereis livrar o pescoço», isto é, não escapareis dele, mas sereis obrigados a carregá-lo e a sujeitar-vos a ele, como o pescoço se sujeita ao peso. [...] «E não andareis de cabeça erguida», isto é, com o pescoço levantado em sinal do inchaço interior, mas estareis sujeitos aos inimigos e abatidos. Pois a soberba do coração costuma aparecer no modo de andar.",
+  "temas": [
+   "soberba"
+  ],
+  "resumo": "A soberba do coração aparece até no andar, e Deus a dobra.",
+  "relevancia": 2,
+  "direitos": "domínio público",
+  "nota_edicao": "OCR corrigido; não conferido na imagem"
+ },
+ {
+  "id": "dionisio-mq2-9-pequeninos-privados-do-louvor",
+  "autor": "Dionísio, o Cartuxo",
+  "autor_id": "Dionísio, o Cartuxo",
+  "datas": "1402–1471",
+  "titulo_autor": "monge cartuxo, escritor eclesiástico",
+  "obra": "Exposição sobre os Profetas Menores (Enarratio in prophetas minores)",
+  "passagem": "sobre Mq 2,9, sentido místico",
+  "edicao": "Opera omnia, t. 10 (Montreuil, 1900)",
+  "livro": "miqueias",
+  "capitulo": 2,
+  "trecho": 2,
+  "versiculos": [
+   9
+  ],
+  "lingua": "la",
+  "original": "Unde a parvulis quos in vitiis fovent ac instruunt, tollunt laudem Altissimi.",
+  "fonte_url": "https://archive.org/details/operaomniainunum10deni",
+  "traducao_pt": "Assim, aos pequeninos que mantêm e instruem nos vícios, tiram o louvor do Altíssimo.",
+  "temas": [
+   "escândalo dos pequenos",
+   "educação"
+  ],
+  "resumo": "Quem educa as crianças no vício rouba-lhes o louvor de Deus.",
+  "relevancia": 2,
+  "direitos": "domínio público",
+  "nota_edicao": "OCR corrigido; não conferido na imagem; o comentador segue a Vulgata, «o meu louvor»"
+ },
+ {
+  "id": "dionisio-mq2-8-manto-arrancado-dos-fracos",
+  "autor": "Dionísio, o Cartuxo",
+  "autor_id": "Dionísio, o Cartuxo",
+  "datas": "1402–1471",
+  "titulo_autor": "monge cartuxo, escritor eclesiástico",
+  "obra": "Exposição sobre os Profetas Menores (Enarratio in prophetas minores)",
+  "passagem": "sobre Mq 2,8",
+  "edicao": "Opera omnia, t. 10 (Montreuil, 1900)",
+  "livro": "miqueias",
+  "capitulo": 2,
+  "trecho": 2,
+  "versiculos": [
+   8
+  ],
+  "lingua": "la",
+  "original": "Desuper tunicam pallium sustulistis, id est, vestimenta inferiorum seu impotentium violenter rapuistis. Et eos qui transibant simpliciter, id est innocentes et simplices, convertistis in bellum, eos impie impugnando, et ad resistentiam concitando.",
+  "fonte_url": "https://archive.org/details/operaomniainunum10deni",
+  "traducao_pt": "«Arrancastes o manto de cima da túnica», isto é, roubastes com violência as vestes dos inferiores e dos sem poder. E «os que passavam confiantes», isto é, os inocentes e simples, convertestes em guerra, atacando-os impiamente e empurrando-os a resistir.",
+  "temas": [
+   "opressão dos fracos"
+  ],
+  "resumo": "Despojar os sem defesa transforma gente pacífica em gente em guerra.",
+  "relevancia": 1,
+  "direitos": "domínio público",
+  "nota_edicao": "OCR corrigido; não conferido na imagem"
+ },
+ {
+  "id": "lapide-mq2-5-sem-cordel-na-assembleia",
+  "autor": "Cornélio a Lápide",
+  "autor_id": "Cornélio a Lápide",
+  "datas": "1567–1637",
+  "titulo_autor": "exegeta jesuíta, escritor eclesiástico",
+  "obra": "Comentário aos doze Profetas Menores (Commentaria in duodecim prophetas minores)",
+  "passagem": "sobre Mq 2,5",
+  "edicao": "Paris, Vivès",
+  "livro": "miqueias",
+  "capitulo": 2,
+  "trecho": 1,
+  "versiculos": [
+   5
+  ],
+  "lingua": "la",
+  "original": "Posthac terram tuam, o Samaria et Judaea, inter tuos cives funiculo non divides, uti antea facere solebas, quia scilicet privaberis omni tua possessione.",
+  "fonte_url": "https://archive.org/details/commentariainscr14lapi",
+  "traducao_pt": "Daqui em diante, ó Samaria e Judeia, já não repartirás com o cordel a tua terra entre os teus cidadãos, como costumavas fazer, porque serás privada de toda a tua posse.",
+  "temas": [
+   "herança"
+  ],
+  "resumo": "Quem tomou os campos alheios perde o direito à partilha da terra.",
   "relevancia": 1,
   "direitos": "domínio público",
   "nota_edicao": "OCR corrigido; não conferido na imagem"
