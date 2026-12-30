@@ -1,0 +1,31 @@
+{
+ "livro": "daniel",
+ "cap": 12,
+ "estado": "em preparo",
+ "atualizado": "2026-12-30",
+ "trechos": [
+  {"id": "1", "titulo": "O tempo do fim e a ressurreição", "de": 1},
+  {"id": "2", "titulo": "Quando será o fim?", "de": 5}
+ ],
+ "texto": [
+  {"s": "O tempo do fim e a ressurreição"},
+  {"v": 1, "t": "Naquele tempo se levantará Miguel, o grande príncipe, que protege os filhos do teu povo; e haverá um tempo de angústia como nunca houve desde que existem nações até aquele tempo. Mas naquele tempo será salvo o teu povo, todo aquele que se encontrar inscrito no livro."},
+  {"v": 2, "t": "E muitos dos que dormem no pó da terra despertarão, uns para a vida eterna, outros para a vergonha e a desonra eterna."},
+  {"v": 3, "t": "Os que forem sábios brilharão como o esplendor do firmamento, e os que tiverem ensinado a muitos a justiça brilharão como as estrelas, por toda a eternidade."},
+  {"v": 4, "t": "Tu, porém, Daniel, guarda em segredo estas palavras e sela o livro até o tempo do fim; muitos andarão de um lado para outro, e o conhecimento aumentará.", "np": 1},
+  {"s": "Quando será o fim?"},
+  {"v": 5, "t": "Eu, Daniel, olhei, e eis que outros dois estavam de pé, um nesta margem do rio e outro na outra margem."},
+  {"v": 6, "t": "Um deles disse ao homem vestido de linho, que estava sobre as águas do rio: Quando será o fim destas coisas extraordinárias?"},
+  {"v": 7, "t": "E ouvi o homem vestido de linho, que estava sobre as águas do rio, levantar a mão direita e a esquerda para o céu e jurar por aquele que vive eternamente: Será daqui a um tempo, dois tempos e metade de um tempo; quando se acabar de quebrar a força do povo santo, todas estas coisas se cumprirão."},
+  {"v": 8, "t": "Eu ouvi, mas não compreendi, e disse: Meu senhor, qual será o fim destas coisas?", "np": 1},
+  {"v": 9, "t": "Ele respondeu: Vai, Daniel, pois estas palavras estão fechadas e seladas até o tempo do fim."},
+  {"v": 10, "t": "Muitos serão purificados, alvejados e provados; os ímpios agirão com impiedade, e nenhum dos ímpios compreenderá; mas os sábios compreenderão.", "np": 1},
+  {"v": 11, "t": "Desde o tempo em que for suprimido o sacrifício perpétuo e instalada a abominação do devastador, passarão mil duzentos e noventa dias.", "np": 1},
+  {"v": 12, "t": "Feliz quem esperar e chegar a mil trezentos e trinta e cinco dias!"},
+  {"v": 13, "t": "Quanto a ti, vai até o fim e descansa; e te levantarás para receber a tua parte no fim dos dias.", "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 2, "apos": "eterna", "texto": "É a primeira afirmação clara, no Antigo Testamento, de que os mortos ressuscitarão, uns para a vida e outros para a condenação.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}
