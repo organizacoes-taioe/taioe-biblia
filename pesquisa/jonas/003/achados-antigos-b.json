@@ -55,33 +55,6 @@
   "direitos": "domínio público"
  },
  {
-  "id": "jeronimo-jn3-4-quarenta-numero-da-penitencia",
-  "autor": "São Jerônimo",
-  "autor_id": "São Jerônimo",
-  "datas": "c. 347–420",
-  "titulo_autor": "presbítero e doutor da Igreja",
-  "obra": "Comentário a Jonas (Commentaria in Jonam)",
-  "passagem": "sobre Jn 3,4, col. 1140A-B",
-  "edicao": "PL 25",
-  "livro": "jonas",
-  "capitulo": 3,
-  "trecho": 1,
-  "versiculos": [
-   4
-  ],
-  "lingua": "la",
-  "original": "Porro quadragenarius numerus convenit peccatoribus et jejunio, et orationi, et sacco, et lacrymis, et perseverantiae deprecandi: ob quod et Moyses quadraginta diebus jejunavit in monte Sina, et Elias fugiens Jezabel, indicta fame terrae Israel, et Dei desuper ira pendente, quadraginta dies jejunasse describitur. Ipse quoque Dominus verus Jona missus ad praedicationem mundi, jejunat quadraginta dies: et haereditatem nobis jejunii derelinquens, ad esum corporis sui sub hoc numero nostras animas praeparat.",
-  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInJo3",
-  "traducao_pt": "O número quarenta convém aos pecadores, ao jejum, à oração, ao pano de saco, às lágrimas e à perseverança na súplica. Por isso Moisés jejuou quarenta dias no monte Sinai, e de Elias, fugindo de Jezabel, quando foi decretada a fome na terra de Israel e a ira de Deus pendia do alto, se conta que jejuou quarenta dias. Também o próprio Senhor, o verdadeiro Jonas, enviado a pregar ao mundo, jejuou quarenta dias; e, deixando-nos a herança do jejum, prepara com este número as nossas almas para comer o seu corpo.",
-  "temas": [
-   "Quaresma",
-   "quarenta dias"
-  ],
-  "resumo": "Os quarenta dias de Nínive e a Quaresma que prepara para a Eucaristia.",
-  "relevancia": 3,
-  "direitos": "domínio público"
- },
- {
   "id": "jeronimo-jn3-5-saco-e-jejum-armas",
   "autor": "São Jerônimo",
   "autor_id": "São Jerônimo",
@@ -106,6 +79,32 @@
   ],
   "resumo": "Primeiro o jejum escondido, depois o sinal de fora.",
   "relevancia": 3,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "jeronimo-jn3-4-tres-nao-convem-a-penitencia",
+  "autor": "São Jerônimo",
+  "autor_id": "São Jerônimo",
+  "datas": "c. 347–420",
+  "titulo_autor": "presbítero e doutor da Igreja",
+  "obra": "Comentário a Jonas (Commentaria in Jonam)",
+  "passagem": "sobre Jn 3,4, col. 1140A",
+  "edicao": "PL 25",
+  "livro": "jonas",
+  "capitulo": 3,
+  "trecho": 1,
+  "versiculos": [
+   4
+  ],
+  "lingua": "la",
+  "original": "Trinus numerus qui ponitur a Septuaginta, non convenit poenitentiae: et satis miror cur ita translatum sit, cum in Hebraeo nec litterarum, nec syllabarum, nec accentuum, nec verbi sit ulla communitas.",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInJo3",
+  "traducao_pt": "O número três, posto pelos Setenta, não convém à penitência; e muito me admira que se tenha traduzido assim, quando no hebraico as duas palavras não têm em comum nem letras, nem sílabas, nem acentos, nem palavra alguma.",
+  "temas": [
+   "três dias ou quarenta"
+  ],
+  "resumo": "Jerônimo: o hebraico traz quarenta, número próprio da penitência.",
+  "relevancia": 2,
   "direitos": "domínio público"
  },
  {
@@ -592,14 +591,203 @@
   "direitos": "domínio público"
  },
  {
-  "id": "bernardo-cantico-jn3-9-quem-sabe",
-  "autor": "São Bernardo de Claraval",
-  "autor_id": "São Bernardo de Claraval",
-  "datas": "1090–1153",
-  "titulo_autor": "abade e doutor da Igreja",
-  "obra": "Sermões sobre o Cântico dos Cânticos (Sermones in Cantica canticorum)",
-  "passagem": "sermão sobre as costas do Senhor",
-  "edicao": "PL 183",
+  "id": "crisostomo-estatuas-jn3-9-quem-sabe",
+  "autor": "São João Crisóstomo",
+  "autor_id": "São João Crisóstomo",
+  "datas": "c. 349–407",
+  "titulo_autor": "bispo e doutor da Igreja",
+  "obra": "Homilias ao povo de Antioquia sobre as estátuas (Ad populum Antiochenum)",
+  "passagem": "Homilia 5, col. 77",
+  "edicao": "PG 49",
+  "livro": "jonas",
+  "capitulo": 3,
+  "trecho": 2,
+  "versiculos": [
+   9
+  ],
+  "lingua": "grc",
+  "original": "Τίς οἶδεν; Οὐκ ἴσασι τὸ τέλος τοῦ πράγματος, καὶ οὐκ ἀμελοῦσι τῆς μετανοίας· οὐκ ἐπίστανται τῆς τοῦ Θεοῦ φιλανθρωπίας τὸν τρόπον, καὶ ἐπ' ἀδήλοις μεταβάλλονται· οὐδὲ γὰρ εἶχον πρὸς ἑτέρους Νινευΐτας ἰδεῖν μετανοήσαντας καὶ σωθέντας, οὐδὲ ἀνέγνωσαν προφήτας",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/Ad%20populum%20Antiochenum.pdf",
+  "traducao_pt": "«Quem sabe?» Não conhecem o fim do caso, e não descuidam da penitência; não sabem como é a bondade de Deus, e mudam de vida na incerteza. Pois não tinham outros ninivitas em quem pudessem ver gente arrependida e salva, nem tinham lido os profetas.",
+  "temas": [
+   "incerteza",
+   "penitência"
+  ],
+  "resumo": "Os ninivitas se converteram sem garantia e sem exemplo anterior.",
+  "relevancia": 3,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "crisostomo-estatuas-jn3-10-porto-dos-pecadores",
+  "autor": "São João Crisóstomo",
+  "autor_id": "São João Crisóstomo",
+  "datas": "c. 349–407",
+  "titulo_autor": "bispo e doutor da Igreja",
+  "obra": "Homilias ao povo de Antioquia sobre as estátuas (Ad populum Antiochenum)",
+  "passagem": "Homilia 5, col. 76",
+  "edicao": "PG 49",
+  "livro": "jonas",
+  "capitulo": 3,
+  "trecho": 2,
+  "versiculos": [
+   10
+  ],
+  "lingua": "grc",
+  "original": "λιμήν τις ἄριστος ἐξ ἐκείνου τοῦ χρόνου τοῖς ἁμαρτάνουσιν ἅπασι γέγονεν, οὐκ ἀφιεῖσα εἰς ἀπόγνωσιν ἐμπεσεῖν, ἀλλὰ καλοῦσα ἅπαντας εἰς μετάνοιαν",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/Ad%20populum%20Antiochenum.pdf",
+  "traducao_pt": "Desde aquele tempo Nínive se tornou um excelente porto para todos os que pecam: não os deixa cair no desespero, mas chama todos à penitência.",
+  "temas": [
+   "esperança"
+  ],
+  "resumo": "Nínive salva é porto para todo pecador.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "crisostomo-estatuas-jn3-1-de-mao-em-mao",
+  "autor": "São João Crisóstomo",
+  "autor_id": "São João Crisóstomo",
+  "datas": "c. 349–407",
+  "titulo_autor": "bispo e doutor da Igreja",
+  "obra": "Homilias ao povo de Antioquia sobre as estátuas (Ad populum Antiochenum)",
+  "passagem": "Homilia 5, col. 78",
+  "edicao": "PG 49",
+  "livro": "jonas",
+  "capitulo": 3,
+  "trecho": 1,
+  "versiculos": [
+   1,
+   3
+  ],
+  "lingua": "grc",
+  "original": "ἀλλὰ παρέδωκαν οἱ ναῦται τῇ θαλάττῃ, ἡ θάλαττα τῷ κήτει, τὸ κῆτος τῷ Θεῷ, ὁ Θεὸς τοῖς Νινευΐταις, καὶ διὰ μακρᾶς τῆς περιόδου τὸν φυγάδα ἐπανήγαγεν, ἵνα πάντας παιδεύσῃ, ὅτι Θεοῦ χεῖρας φυγεῖν ἀμήχανον",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/Ad%20populum%20Antiochenum.pdf",
+  "traducao_pt": "Mas os marinheiros o entregaram ao mar, o mar ao monstro, o monstro a Deus, e Deus aos ninivitas; e por um longo rodeio trouxe de volta o fugitivo, para ensinar a todos que é impossível escapar das mãos de Deus.",
+  "temas": [
+   "fuga",
+   "segunda chamada"
+  ],
+  "resumo": "Por um longo rodeio Deus devolve Jonas à missão.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "teodoreto-jn3-2-aprendeu-pela-experiencia",
+  "autor": "Teodoreto de Ciro",
+  "autor_id": "Teodoreto de Ciro",
+  "datas": "c. 393–c. 458",
+  "titulo_autor": "bispo",
+  "obra": "Comentário aos doze profetas (Interpretatio in XII prophetas)",
+  "passagem": "sobre Jn 3,1–3",
+  "edicao": "PG 81",
+  "livro": "jonas",
+  "capitulo": 3,
+  "trecho": 1,
+  "versiculos": [
+   1,
+   2,
+   3
+  ],
+  "lingua": "grc",
+  "original": "μαθὼν δὲ τῇ πείρᾳ τὴν ζημίαν ἣν φέρει τὸ ἀντιτείνειν Θεῷ, ποιεῖται τὴν πορείαν ὡς προσετάχθη",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf",
+  "traducao_pt": "Tendo aprendido por experiência o dano que traz resistir a Deus, ele se põe a caminho como lhe fora ordenado.",
+  "temas": [
+   "obediência"
+  ],
+  "resumo": "A experiência ensinou Jonas a obedecer.",
+  "relevancia": 1,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "teodoreto-jn3-6-trocou-a-purpura",
+  "autor": "Teodoreto de Ciro",
+  "autor_id": "Teodoreto de Ciro",
+  "datas": "c. 393–c. 458",
+  "titulo_autor": "bispo",
+  "obra": "Comentário aos doze profetas (Interpretatio in XII prophetas)",
+  "passagem": "sobre Jn 3,6",
+  "edicao": "PG 81",
+  "livro": "jonas",
+  "capitulo": 3,
+  "trecho": 2,
+  "versiculos": [
+   6
+  ],
+  "lingua": "grc",
+  "original": "τὸν μὲν χρυσήλατον καὶ λιθοκόλλητον κατέλιπε θρόνον, καὶ τὴν ἁλουργίδα ὡς ἀνόνητον ἀπεδύσατο, τὴν δὲ τοῦ σάκκου περιβολὴν ἀντὶ ταύτης ἐδέξατο",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf",
+  "traducao_pt": "Deixou o trono de ouro lavrado e cravejado de pedras, despiu a púrpura como coisa sem proveito e, em lugar dela, tomou a veste de saco.",
+  "temas": [
+   "rei penitente"
+  ],
+  "resumo": "O rei troca o trono e a púrpura pelo saco.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "cirilo-alexandria-jn3-4-estrangeiro-pela-cidade",
+  "autor": "São Cirilo de Alexandria",
+  "autor_id": "São Cirilo de Alexandria",
+  "datas": "c. 376–444",
+  "titulo_autor": "bispo e doutor da Igreja",
+  "obra": "Comentário aos doze profetas (Commentarius in XII prophetas)",
+  "passagem": "sobre Jn 3,3",
+  "edicao": "PG 71",
+  "livro": "jonas",
+  "capitulo": 3,
+  "trecho": 1,
+  "versiculos": [
+   3,
+   4
+  ],
+  "lingua": "grc",
+  "original": "θαῦμα δέ που πάντως ὁ Προφήτης ἦν, ἀνὴρ Ἑβραῖος, καὶ ἐξ ἀλλοδαπῆς ἥκων, καὶ οὐδενί που τάχα τῶν ἐκεῖσε διεγνωσμένος, διὰ μέσου βαδίζων τοῦ ἄστεος, ἀνακεκραγώς τε καὶ λέγων Ἔτι τρεῖς ἡμέραι καὶ Νινευὶ καταστραφήσεται.",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20xii%20prophetas%20minores.pdf",
+  "traducao_pt": "O profeta era sem dúvida uma coisa espantosa: um hebreu, vindo de terra estrangeira e talvez desconhecido de todos ali, andando pelo meio da cidade, gritando e dizendo: «Ainda três dias, e Nínive será destruída».",
+  "temas": [
+   "pregação"
+  ],
+  "resumo": "Um desconhecido atravessa a cidade gritando a mensagem.",
+  "relevancia": 1,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "jeronimo-jn3-7-homens-e-animais",
+  "autor": "São Jerônimo",
+  "autor_id": "São Jerônimo",
+  "datas": "c. 347–420",
+  "titulo_autor": "presbítero e doutor da Igreja",
+  "obra": "Comentário a Jonas (Commentaria in Jonam)",
+  "passagem": "sobre Jn 3,7, col. 1143D-1144A",
+  "edicao": "PL 25",
+  "livro": "jonas",
+  "capitulo": 3,
+  "trecho": 2,
+  "versiculos": [
+   7,
+   8
+  ],
+  "lingua": "la",
+  "original": "Homines quoque et jumenta operta saccis, et clamantia ad Dominum, eodem sensu intellige: quod et rationabiles, et irrationabiles, et prudentes ac simplices ad praedicationem Jonae agant poenitentiam juxta illud, quod et alibi dicitur: Homines et jumenta salvabis, Domine.",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInJo3",
+  "traducao_pt": "Entende no mesmo sentido os homens e os animais cobertos de saco e clamando ao Senhor: os de grande juízo e os de pouco, os instruídos e os simples, fazem penitência com a pregação de Jonas, segundo o que se diz em outro lugar: «Homens e animais salvarás, Senhor».",
+  "temas": [
+   "penitência de todos"
+  ],
+  "resumo": "Sábios e simples fazem a mesma penitência.",
+  "relevancia": 1,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "jeronimo-jn3-9-incerteza-que-anima",
+  "autor": "São Jerônimo",
+  "autor_id": "São Jerônimo",
+  "datas": "c. 347–420",
+  "titulo_autor": "presbítero e doutor da Igreja",
+  "obra": "Comentário a Jonas (Commentaria in Jonam)",
+  "passagem": "sobre Jn 3,9, col. 1144A",
+  "edicao": "PL 25",
   "livro": "jonas",
   "capitulo": 3,
   "trecho": 2,
@@ -607,14 +795,285 @@
    9
   ],
   "lingua": "la",
-  "original": "Habent etiam aliquid et posteriora Domini quod videre delectet. Quis scit si convertatur et ignoscat Deus, et relinquat post se benedictionem? Erit cum ostendet faciem suam, et salvi erimus.",
-  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.BerCla.SeInCaC",
-  "traducao_pt": "Também as costas do Senhor têm algo que dá gosto ver. «Quem sabe se Deus não volta atrás», perdoa e deixa atrás de si uma bênção? Há de vir o tempo em que mostrará o seu rosto, e seremos salvos.",
+  "original": "Illud quoque quod dicitur: Quis scit si convertatur, et ignoscat Deus? Ideo ambiguum ponitur et incertum: ut dum homines dubii sunt de salute, fortius agant poenitentiam, et magis ad misericordiam provocent Deum.",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInJo3",
+  "traducao_pt": "Também as palavras «Quem sabe se Deus não volta atrás» e perdoa são postas como duvidosas e incertas para que os homens, não estando seguros da salvação, façam penitência com mais força e atraiam mais a misericórdia de Deus.",
+  "temas": [
+   "incerteza",
+   "penitência"
+  ],
+  "resumo": "A incerteza do perdão aumenta o esforço da penitência.",
+  "relevancia": 3,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "jeronimo-jn3-10-deus-viu-as-obras",
+  "autor": "São Jerônimo",
+  "autor_id": "São Jerônimo",
+  "datas": "c. 347–420",
+  "titulo_autor": "presbítero e doutor da Igreja",
+  "obra": "Comentário a Jonas (Commentaria in Jonam)",
+  "passagem": "sobre Jn 3,10, col. 1144C",
+  "edicao": "PL 25",
+  "livro": "jonas",
+  "capitulo": 3,
+  "trecho": 2,
+  "versiculos": [
+   10
+  ],
+  "lingua": "la",
+  "original": "Ita igitur et nunc vidit Deus opera, quia conversi sunt a via sua pessima: non verba audivit [...]; sed opera conspexit: et quia mavult poenitentiam peccatoris, quam mortem, libenter mutavit sententiam, quia vidit opera commutata.",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInJo3",
+  "traducao_pt": "Assim também agora Deus viu as obras, porque se converteram do seu péssimo caminho: não ouviu palavras [...], mas olhou as obras; e, porque prefere a penitência do pecador à sua morte, de boa vontade mudou a sentença, pois viu mudadas as obras.",
+  "temas": [
+   "obras",
+   "conversão"
+  ],
+  "resumo": "Deus olha as obras, não as promessas.",
+  "relevancia": 3,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "jeronimo-jn3-10-nao-quer-punir-quem-ameaca",
+  "autor": "São Jerônimo",
+  "autor_id": "São Jerônimo",
+  "datas": "c. 347–420",
+  "titulo_autor": "presbítero e doutor da Igreja",
+  "obra": "Comentário a Jonas (Commentaria in Jonam)",
+  "passagem": "sobre Jn 3,10, col. 1144C",
+  "edicao": "PL 25",
+  "livro": "jonas",
+  "capitulo": 3,
+  "trecho": 2,
+  "versiculos": [
+   10
+  ],
+  "lingua": "la",
+  "original": "Quin potius Deus perseveravit in proposito suo misereri volens ab initio: nemo enim punire desiderans, quod facturus est comminatur.",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInJo3",
+  "traducao_pt": "Antes, Deus perseverou no seu propósito, pois desde o princípio queria ter misericórdia: ninguém que deseje punir ameaça com o que vai fazer.",
+  "temas": [
+   "arrependimento de Deus"
+  ],
+  "resumo": "Deus não mudou de propósito: ameaçou porque queria perdoar.",
+  "relevancia": 3,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "cassiano-conferencias-jn3-4-sentenca-cede",
+  "autor": "São João Cassiano",
+  "autor_id": "São João Cassiano",
+  "datas": "c. 360–c. 435",
+  "titulo_autor": "monge e presbítero",
+  "obra": "Conferências (Collationes)",
+  "passagem": "XVII, 25",
+  "edicao": "PL 49",
+  "livro": "jonas",
+  "capitulo": 3,
+  "trecho": 2,
+  "versiculos": [
+   4,
+   10
+  ],
+  "lingua": "la",
+  "original": "Similiter etiam loquitur ad Ninivitas censura divina: Adhuc triduum et Ninive subvertetur. Moxque poenitentia eorum jejuniisque mollitur tam minax et abrupta sententia, atque ad partem misericordiae prona pietate deflectitur.",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.JoaCas.Collat",
+  "traducao_pt": "Do mesmo modo fala aos ninivitas o juízo divino: «Ainda três dias, e Nínive será destruída». E logo a penitência e os jejuns deles abrandam uma sentença tão ameaçadora e categórica, que se inclina, com pronta piedade, para o lado da misericórdia.",
+  "temas": [
+   "ameaça que salva"
+  ],
+  "resumo": "O jejum e a penitência dobram a sentença para a misericórdia.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "agostinho-sermoes-diversos-jn3-4-destruida-pela-penitencia",
+  "autor": "Santo Agostinho",
+  "autor_id": "Santo Agostinho",
+  "datas": "354–430",
+  "titulo_autor": "bispo e doutor da Igreja",
+  "obra": "Sermões diversos (Sermones de diversis)",
+  "passagem": "cap. XXI, n. 20",
+  "edicao": "PL 39",
+  "livro": "jonas",
+  "capitulo": 3,
+  "trecho": 2,
+  "versiculos": [
+   4,
+   5,
+   9
+  ],
+  "lingua": "la",
+  "original": "Annuntiavit Jonas, non misericordiam, sed iram futuram: non enim dixit, Triduo, et Ninive evertetur; si autem poenitentiam in isto triduo egeritis, parcet vobis Deus: non dixit hoc. Eversionem solam minatus est, et praenuntiavit: et tamen illi de Dei misericordia non desperantes, converterunt se ad poenitendum; et pepercit Deus.",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.AugHip.SeDeDi",
+  "traducao_pt": "Jonas anunciou não a misericórdia, mas a ira que vinha: não disse: Em três dias Nínive será destruída, mas, se fizerdes penitência nesses três dias, Deus vos poupará; isso ele não disse. Só ameaçou e predisse a destruição; e, contudo, eles, sem desesperar da misericórdia de Deus, voltaram-se para a penitência, e Deus os poupou.",
   "temas": [
    "esperança"
   ],
-  "resumo": "Do «quem sabe» nasce a esperança de ver um dia o rosto de Deus.",
+  "resumo": "Ouviram só a ameaça e mesmo assim esperaram a misericórdia.",
+  "relevancia": 3,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "gregorio-1reis-jn3-9-lagrimas-com-forca",
+  "autor": "São Gregório Magno",
+  "autor_id": "São Gregório Magno",
+  "datas": "c. 540–604",
+  "titulo_autor": "papa e doutor da Igreja",
+  "obra": "Comentários ao Primeiro Livro dos Reis (In librum I Regum)",
+  "passagem": "sobre 1Sm 6, cap. IV ou anterior",
+  "edicao": "PL 79",
+  "livro": "jonas",
+  "capitulo": 3,
+  "trecho": 2,
+  "versiculos": [
+   9
+  ],
+  "lingua": "la",
+  "original": "Unde et per Jonam dicitur: Quis scit, si convertatur, et ignoscat Deus? Quia ergo, si forte relevet manum, dicitur, commoveri ad poenitentiae lacrymas cum magna fortitudine debemus",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.GreI.CoInLiI",
+  "traducao_pt": "Por isso também se diz por Jonas: «Quem sabe se Deus não volta atrás» e perdoa? Já que se diz: talvez ele alivie a sua mão, devemos mover-nos com grande força às lágrimas da penitência.",
+  "temas": [
+   "penitência",
+   "lágrimas"
+  ],
+  "resumo": "O «talvez» pede lágrimas mais fortes.",
+  "relevancia": 2,
+  "direitos": "domínio público",
+  "nota_edicao": "Atribuição a São Gregório discutida (costuma dar-se a Pedro de Cava); capítulo: conferir."
+ },
+ {
+  "id": "agostinho-sermao-ined-jn3-5-nos-e-o-senhor",
+  "autor": "Santo Agostinho",
+  "autor_id": "Santo Agostinho",
+  "datas": "354–430",
+  "titulo_autor": "bispo e doutor da Igreja",
+  "obra": "Sermão atribuído a Santo Agostinho (Sermo XXV, De verbis Evangelii Matth. XII)",
+  "passagem": "I, col. 932",
+  "edicao": "PL 46",
+  "livro": "jonas",
+  "capitulo": 3,
+  "trecho": 2,
+  "versiculos": [
+   5
+  ],
+  "lingua": "la",
+  "original": "Non fuit magnum Christo plus esse quam Jonas, plus esse quam Salomon. Ille enim Dominus, illi servi erant. Sed tamen quales sunt, qui praesentem Dominum contempserunt, quando alienigenae servos ejus audierunt?",
+  "fonte_url": "https://mlat.uzh.ch/browser?text=7505",
+  "traducao_pt": "Não foi grande coisa para Cristo ser mais que Jonas, mais que Salomão: ele era o Senhor, eles eram servos. Mas que dizer dos que desprezaram o Senhor presente, quando estrangeiros deram ouvidos aos servos dele?",
+  "temas": [
+   "escuta da palavra"
+  ],
+  "resumo": "Os de Nínive ouviram o servo; quanto mais se deve ouvir o Senhor.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "pedro-damiao-jn3-6-rei-do-purpura-ao-saco",
+  "autor": "São Pedro Damião",
+  "autor_id": "São Pedro Damião",
+  "datas": "1007–1072",
+  "titulo_autor": "bispo e doutor da Igreja",
+  "obra": "Apologético sobre o desprezo do mundo (Apologeticum de contemptu saeculi)",
+  "passagem": "cap. XVI",
+  "edicao": "PL 145",
+  "livro": "jonas",
+  "capitulo": 3,
+  "trecho": 2,
+  "versiculos": [
+   6
+  ],
+  "lingua": "la",
+  "original": "Rex Ninive purpura indutus propriae civitatis excidium meruit; coopertus sacco divini furoris motum contriti cordis humilitate placavit",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.PetDam.ApDeCoS",
+  "traducao_pt": "O rei de Nínive, vestido de púrpura, mereceu a ruína da própria cidade; coberto de saco, aplacou pela humildade de um coração contrito o ímpeto da ira divina.",
+  "temas": [
+   "humildade",
+   "vestes"
+  ],
+  "resumo": "A púrpura atraía a ruína; o saco aplacou a ira.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "bruno-segni-jn3-6-sentar-na-cinza",
+  "autor": "São Bruno de Segni",
+  "autor_id": "São Bruno de Segni",
+  "datas": "c. 1045–1123",
+  "titulo_autor": "bispo",
+  "obra": "Tratados (Tractatus)",
+  "passagem": "sobre a cinza",
+  "edicao": "PL 165",
+  "livro": "jonas",
+  "capitulo": 3,
+  "trecho": 2,
+  "versiculos": [
+   6
+  ],
+  "lingua": "la",
+  "original": "Sed quid cinis, nisi poenitentia? Sedere namque in cinere, cilicio indui, poenitentium est. Hinc est enim quod de Ninivitis poenitentibus dicitur: « Quia rex ipse surrexit de solio suo, et indutus est sacco, et sedit in cinere. »",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.BruAst.Tracta6",
+  "traducao_pt": "Mas que é a cinza, senão a penitência? Sentar-se na cinza e vestir o cilício é próprio dos penitentes. Por isso se diz dos ninivitas penitentes que o próprio rei se levantou do trono, vestiu o saco e se sentou na cinza.",
+  "temas": [
+   "cinza",
+   "penitência"
+  ],
+  "resumo": "Sentar na cinza é o gesto do penitente.",
   "relevancia": 1,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "rabano-levitico-jn3-8-penitencia-perfeita",
+  "autor": "Rábano Mauro",
+  "autor_id": "Rábano Mauro",
+  "datas": "c. 780–856",
+  "titulo_autor": "arcebispo",
+  "obra": "Exposições sobre o Levítico (Expositiones in Leviticum)",
+  "passagem": "col. 550",
+  "edicao": "PL 108",
+  "livro": "jonas",
+  "capitulo": 3,
+  "trecho": 2,
+  "versiculos": [
+   5,
+   8,
+   10
+  ],
+  "lingua": "la",
+  "original": "Si autem vis cognoscere quae sit perfecta poenitentia, Ninivitas intende, qui praedicaverunt jejunium, et induti sunt sacco a majore usque ad minorem, et exclamaverunt ad Deum intente, et cum toto animo; et averterunt se unusquisque a via sua mala, et ab injustitia quae in manibus eorum erat. Sic enim Deus eorum poenitentiam suscepit",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.RabMau.ExInLe",
+  "traducao_pt": "Se queres saber qual é a penitência perfeita, olha para os ninivitas, que proclamaram um jejum e se vestiram de saco, do maior ao menor, clamaram a Deus com atenção e de toda a alma, e se afastaram cada um do seu mau caminho e da injustiça que havia em suas mãos. Foi assim que Deus acolheu a penitência deles.",
+  "temas": [
+   "penitência perfeita"
+  ],
+  "resumo": "Nínive é o modelo da penitência completa.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "ruperto-vontade-de-deus-jn3-10-que-mal",
+  "autor": "Ruperto de Deutz",
+  "autor_id": "Ruperto de Deutz",
+  "datas": "c. 1075–1129",
+  "titulo_autor": "abade",
+  "obra": "Sobre a vontade de Deus (De voluntate Dei)",
+  "passagem": "col. 452",
+  "edicao": "PL 170",
+  "livro": "jonas",
+  "capitulo": 3,
+  "trecho": 2,
+  "versiculos": [
+   10
+  ],
+  "lingua": "la",
+  "original": "Nec vero solummodo malum, sed etiam malitia dicitur, auctoritate Scripturarum. Namque in Jona scriptum est: Et vidit Deus opera eorum, qui conversi sunt de via sua mala, et misertus est super malitia quam locutus fuerat, ut faceret eis, et non fecit. Malum hujusmodi, id est malum afflictionis",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.RupTui.DeVoDe2",
+  "traducao_pt": "E pela autoridade das Escrituras isso se chama não só mal, mas até maldade. Pois em Jonas está escrito: «Deus viu as obras deles, que se converteram do seu mau caminho, e teve pena quanto à maldade que dissera que lhes faria, e não a fez». Trata-se de um mal deste tipo, isto é, o mal da aflição.",
+  "temas": [
+   "o mal de que Deus se arrepende"
+  ],
+  "resumo": "O «mal» que Deus não fez é o castigo, não o pecado.",
+  "relevancia": 2,
   "direitos": "domínio público"
  }
 ]

@@ -199,33 +199,6 @@
   "nota_edicao": "texto do OCR, limpo à mão; não conferido na imagem"
  },
  {
-  "id": "lapide-in-jonam-c1-fugir-do-deus-que-chama",
-  "autor": "Cornélio a Lápide",
-  "autor_id": "Cornélio a Lápide",
-  "datas": "1567–1637",
-  "titulo_autor": "jesuíta e exegeta",
-  "obra": "Comentário a Jonas (Commentaria in Jonam)",
-  "passagem": "cap. I, sobre Jn 1,3",
-  "edicao": "Commentaria in Scripturam Sacram (Vivès), t. 14",
-  "livro": "jonas",
-  "capitulo": 1,
-  "trecho": 1,
-  "versiculos": [
-   3
-  ],
-  "lingua": "la",
-  "original": "Moraliter, disce hic eum qui fugit a facie Dei vocantis et blandientis, incidere in faciem Dei indignantis et ulciscentis: ita Jonas, fugiens Deum vocantem, incidit in cetum devorantem.",
-  "fonte_url": "https://archive.org/details/commentariainscr14lapi",
-  "traducao_pt": "No sentido moral, aprende aqui que quem foge da face de Deus que chama e acaricia cai na face de Deus indignado e que castiga: assim Jonas, fugindo de Deus que o chamava, caiu no monstro que o engoliu.",
-  "temas": [
-   "a fuga de Deus"
-  ],
-  "resumo": "Quem foge do Deus que chama com carinho o encontra indignado.",
-  "relevancia": 1,
-  "direitos": "domínio público",
-  "nota_edicao": "texto do OCR, limpo à mão; não conferido na imagem"
- },
- {
   "id": "francisco-audiencia-2017-esperanca-alem-do-esperado",
   "autor": "Papa Francisco",
   "autor_id": "Papa Francisco",
@@ -255,30 +228,33 @@
   "direitos": "citação curta"
  },
  {
-  "id": "lapide-in-jonam-c1-tempestade-pelos-pecados",
-  "autor": "Cornélio a Lápide",
-  "autor_id": "Cornélio a Lápide",
-  "datas": "1567–1637",
-  "titulo_autor": "jesuíta e exegeta",
-  "obra": "Comentário a Jonas (Commentaria in Jonam)",
-  "passagem": "cap. I, sobre Jn 1,4",
-  "edicao": "Commentaria in Scripturam Sacram (Vivès), t. 14",
+  "id": "lourenco-paixao-marinheiros-e-caifas",
+  "autor": "São Lourenço de Bríndisi",
+  "autor_id": "São Lourenço de Bríndisi",
+  "datas": "1559–1619",
+  "titulo_autor": "presbítero capuchinho e doutor da Igreja",
+  "obra": "Quaresmal segundo (Quadragesimale secundum)",
+  "passagem": "sermão no domingo da Paixão",
+  "edicao": "Opera omnia (Capuchinhos de Veneza, Pádua)",
   "livro": "jonas",
   "capitulo": 1,
   "trecho": 2,
   "versiculos": [
-   4
+   13,
+   14,
+   15
   ],
   "lingua": "la",
-  "original": "Unde moraliter ex Jona hic discant nautae et vectores, procellas saepe a Deo immitti ob scelera quae in navi fiunt, aut antea facta sunt.",
-  "fonte_url": "https://archive.org/details/commentariainscr14lapi",
-  "traducao_pt": "No sentido moral, que os marinheiros e passageiros aprendam com Jonas que muitas vezes Deus envia as tempestades por causa dos crimes que se cometem no navio, ou que foram cometidos antes.",
+  "original": "[...] his non utendum est, nisi vera extremaque necessitate cogente; sic fecerunt nautae mittentes Ionam in mare ne perirent omnes, sed hoc quidem multa cum pietate, consentiente, imo efflagitante ipso Iona. Hic autem nulla erat necessitas, nisi ficta et falsa. [...] Sic principes Caiphae huic similes, qui sine timore Dei respublicas regunt humana tantum prudentia, ac si non esset divina providentia omnium moderatrix, gubernatrix et retrix, imo ac si penitus non esset Deus, saepe necessitates fingunt ad opprimendos innocentes.",
+  "fonte_url": "https://archive.org/details/opera-omnia-s.-laurentii-a-brundusio-9-17-vol.-v-pars-iii-quadragesimale-secundum",
+  "traducao_pt": "[...] Não se deve recorrer a esses meios, a não ser que obrigue uma necessidade verdadeira e extrema. Assim fizeram os marinheiros ao lançar Jonas ao mar, para que não morressem todos; mas fizeram-no com muita piedade, com o consentimento, e até a pedido, do próprio Jonas. Aqui, porém, não havia necessidade alguma, senão fingida e falsa. [...] Assim os governantes semelhantes a este Caifás, que sem temor de Deus regem as repúblicas só com prudência humana, como se não houvesse a providência divina que tudo modera, governa e rege, ou antes como se Deus não existisse, muitas vezes inventam necessidades para oprimir os inocentes.",
   "temas": [
-   "o pecado e a tempestade"
+   "o sangue inocente",
+   "os governantes"
   ],
-  "resumo": "A tempestade pode vir do pecado de quem está a bordo.",
-  "relevancia": 1,
+  "resumo": "Os marinheiros só lançam Jonas por necessidade e com piedade; Caifás finge a necessidade.",
+  "relevancia": 2,
   "direitos": "domínio público",
-  "nota_edicao": "texto do OCR, limpo à mão; não conferido na imagem"
+  "nota_edicao": "OCR do archive.org, limpo; o primeiro período foi resumido no início da tradução"
  }
 ]

@@ -34,8 +34,8 @@
   "datas": "1542–1591",
   "titulo_autor": "presbítero carmelita e doutor da Igreja",
   "obra": "Subida do Monte Carmelo (Subida del Monte Carmelo)",
-  "passagem": "livro II, sobre Jn 4,2",
-  "edicao": "Obras completas (texto digital da Documenta Catholica Omnia)",
+  "passagem": "livro II, capítulo 20, n. 7",
+  "edicao": "Obras, ed. Silverio de Santa Teresa, BMC 11 (Burgos, 1929)",
   "livro": "jonas",
   "capitulo": 4,
   "trecho": 1,
@@ -44,8 +44,8 @@
    4
   ],
   "lingua": "es",
-  "original": "Y la causa por que Jonás huyó cuando le enviaba Dios a predicar la destrucción de Nínive fue esta, conviene a saber: el conocer la variedad de los dichos de Dios acerca del entender de los hombres y de las causas de los dichos. Y así, porque no hiciesen burla de el cuando no viesen cumplida su profecía, se iba huyendo por no profetizar; y así estuvo esperando todos los cuarenta días fuera de la ciudad, a ver si se cumplía su profecía; y, como no se cumplió, se afligió grandemente.",
-  "fonte_url": "https://documentacatholicaomnia.eu/03d/",
+  "original": "Y la causa por que Jonás huyó cuando le enviaba Dios a predicar la destrucción de Ninive, fué ésta, conviene a saber: el conocer la variedad de los dichos de Dios acerca del entender de los hombres y de las causas de los dichos. Y así, porque no hiciesen burla de él, cuando no viesen cumplida su profecía, se iba huyendo por no profetizar; y así estuvo esperando todos los cuarenta días fuera de la ciudad, a ver si se cumplía su profecía, y como no se cumplió, se afligió grandemente.",
+  "fonte_url": "https://archive.org/details/BMC11ObrasDeSanJuanDeLaCruzTomoIISubidaYNocheOscura",
   "traducao_pt": "E a causa por que Jonas fugiu quando Deus o enviava a pregar a destruição de Nínive foi esta: ele sabia como as palavras de Deus variam em relação ao modo de os homens as entenderem e às causas que há por trás delas. E assim, para que não zombassem dele quando não vissem cumprida a sua profecia, fugia para não profetizar; e assim ficou esperando os quarenta dias fora da cidade, para ver se a sua profecia se cumpria; e, como não se cumpriu, afligiu-se muito.",
   "temas": [
    "o medo de parecer falso profeta"
@@ -53,7 +53,7 @@
   "resumo": "Jonas temia a zombaria quando a ameaça não se cumprisse.",
   "relevancia": 2,
   "direitos": "domínio público",
-  "nota_edicao": "a página da fonte não abre direto; texto tirado da base (corte por janela)"
+  "nota_edicao": "conferido no OCR da BMC 11"
  },
  {
   "id": "francisco-de-sales-a-cruz-melhor-sombra-que-a-hera",
@@ -195,5 +195,34 @@
   "relevancia": 3,
   "direitos": "citação curta",
   "nota_edicao": "discurso indireto com citações do Papa"
+ },
+ {
+  "id": "antonio-pentecostes-23-planta-poder-do-mundo",
+  "autor": "Santo Antônio de Pádua",
+  "autor_id": "Santo Antônio de Pádua",
+  "datas": "c. 1195–1231",
+  "titulo_autor": "presbítero franciscano e doutor da Igreja",
+  "obra": "Sermões dominicais (Sermones dominicales)",
+  "passagem": "23º domingo depois de Pentecostes",
+  "edicao": "Sermones dominicales et festivi; texto latino da Documenta Catholica Omnia",
+  "livro": "jonas",
+  "capitulo": 4,
+  "trecho": 2,
+  "versiculos": [
+   6,
+   7,
+   8
+  ],
+  "lingua": "la",
+  "original": "Per cucurbitam intelligitur mundana potestas, cuius fructus, dum in virore est, comestibilis est, postea fit siccum lignum. Ita in peccato: primo est delectatio, quae transit, sed postea remanet reatus et macula in anima, et nisi subsecuta fuerit poenitentia subsequetur mors aeterna. Sed in ascensu diluculi, idest ortu gratiae, haec cucurbita arescit, quia tunc, dente vermis conscientiae remordentis, omnis mundi gloria percutitur, idest nihil reputatur.",
+  "fonte_url": "https://www.documentacatholicaomnia.eu/03d/1195-1231,_Antonius_Patavinus,_Sermo_048_Dominica_XXIII_Post_Pentecosten,_LT.pdf",
+  "traducao_pt": "Pela planta se entende o poder do mundo, cujo fruto, enquanto está verde, se come, e depois se torna lenho seco. Assim no pecado: primeiro vem o prazer, que passa, mas depois ficam na alma a culpa e a mancha, e, se não se segue a penitência, segue-se a morte eterna. Mas ao raiar da aurora, isto é, ao nascer da graça, essa planta seca, porque então, pelo dente do verme da consciência que remorde, toda a glória do mundo é ferida, isto é, passa a não valer nada.",
+  "temas": [
+   "as alegrias passageiras",
+   "o verme"
+  ],
+  "resumo": "A planta que seca é a glória do mundo quando a graça desperta a consciência.",
+  "relevancia": 2,
+  "direitos": "domínio público"
  }
 ]

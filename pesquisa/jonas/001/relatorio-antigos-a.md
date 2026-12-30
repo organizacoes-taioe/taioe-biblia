@@ -17,11 +17,11 @@
 - v. 5: Santo Ambrósio, sobre o Salmo 43, n. 83: O sono de Jonas no navio prefigura o sono de Cristo na barca e a sua paixão.
 - v. 5: São Jerônimo, sobre Jn 1,5: Mesmo errando de deus, os marinheiros sabem que há uma providência a venerar.
 - v. 5: Teodoreto de Ciro, sobre Jn 1,5 (PG 81, 1725): Jonas dorme para escapar à consciência que o aguilhoa.
-- v. 5: São João Crisóstomo, homilia 5 (PG 49, 309-310): Alijar a carga não alivia o navio: o que pesa é o pecado do profeta.
+- v. 5: São João Crisóstomo, PG 49, 309-310: Alijar a carga não alivia o navio: o que pesa é o pecado do profeta.
 - v. 5: São Zenão de Verona, livro II, tratado 17, Sobre o profeta Jonas (PL 11): O profeta que dormia no navio passa a velar no ventre do peixe.
 - v. 6: São Jerônimo, sobre Jn 1,6: O capitão acorda Jonas para que o perigo comum tenha oração comum.
 - v. 7: São Cirilo de Alexandria, sobre Jn 1,7 (Pusey 1.572): A sorte, disposta por Deus, desmascara o fugitivo.
-- v. 8: São João Crisóstomo, homilia 5 (PG 49, 310): Os marinheiros não condenam Jonas sem ouvir dele a própria confissão.
+- v. 8: São João Crisóstomo, PG 49, 310: Os marinheiros não condenam Jonas sem ouvir dele a própria confissão.
 - v. 9: São Jerônimo, sobre Jn 1,9: «Hebreu» quer dizer o que está de passagem, como Abraão peregrino.
 - v. 9: Teodoreto de Ciro, sobre Jn 1,9 (PG 81, 1728): Já à espera da morte, Jonas anuncia o Deus Criador aos pagãos.
 - v. 10: São Jerônimo, sobre Jn 1,10: Os marinheiros ficam entre o fugitivo santo e o Deus que o procura.
@@ -42,9 +42,9 @@
 Sem achado: nenhum.
 
 ## Como se procurou
-Frases do cache latino, cortes da base/ (corridos e passagens), khazarzar (Gregório, Or. 2). O Corpus Corporum não respondeu (tempo esgotado).
+Frases do cache latino, cortes da base/, khazarzar (Gregório, Or. 2). O Corpus Corporum não respondeu.
 
 ## A conferir
-- Colunas e números de livro, homilia e carta escritos entre parênteses (PL/PG) em parte vêm do título da obra ou de memória: conferir antes de publicar.
-- Gregos: palavras partidas pelo PDF foram rejuntadas no original.
-- Só pista: Teodoro de Mopsuéstia; Pedro de Cava (1 Rs) não entrou.
+- Referências que não se puderam tirar do título no arquivo ficaram sem número (homilias de Crisóstomo); colunas PG/PL entre parênteses vêm em parte do cabeçalho dos cortes, não de imagem.
+- Gregos: palavras partidas pelo PDF rejuntadas no original.
+- Só pista: Teodoro de Mopsuéstia.

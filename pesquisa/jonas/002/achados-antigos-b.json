@@ -349,34 +349,6 @@
   "nota_edicao": "Atribuição da obra a São Gregório discutida."
  },
  {
-  "id": "cassiodoro-sl129-jn2-peixe-oratorio",
-  "autor": "Cassiodoro",
-  "autor_id": "Cassiodoro",
-  "datas": "c. 485–c. 580",
-  "titulo_autor": "escritor eclesiástico",
-  "obra": "Exposição dos Salmos (Expositio in Psalterium)",
-  "passagem": "sobre o Sl 129 (130), 1, col. 939",
-  "edicao": "PL 70",
-  "livro": "jonas",
-  "capitulo": 2,
-  "trecho": 1,
-  "versiculos": [
-   1,
-   2
-  ],
-  "lingua": "la",
-  "original": "Cetus enim prophetae oratorium fuit, naufrago portus, inter undas domus, felix in desperatione subsidium. Non enim glutitus est in escam, sed in requiem possidendam; et miro novitatis exemplo venter ille ferinus reddidit pabulum illaesum, non solita injuria decoctionis absumptum.",
-  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.CasViv.ExInPs",
-  "traducao_pt": "O monstro marinho foi, para o profeta, um oratório; para o náufrago, um porto; no meio das ondas, uma casa; no desespero, um feliz socorro. Pois ele não foi engolido para servir de alimento, mas para ter onde repousar; e, por um prodígio inaudito, aquele ventre de fera devolveu ileso o que tinha tragado, sem o consumir como costuma fazer a digestão.",
-  "temas": [
-   "oratório",
-   "providência"
-  ],
-  "resumo": "O ventre do peixe virou oratório, porto e casa.",
-  "relevancia": 3,
-  "direitos": "domínio público"
- },
- {
   "id": "cirilo-jerusalem-cat14-jn2-1-calor-do-ventre",
   "autor": "São Cirilo de Jerusalém",
   "autor_id": "São Cirilo de Jerusalém",
@@ -591,8 +563,7 @@
   ],
   "resumo": "A oração transforma o monstro em casa.",
   "relevancia": 2,
-  "direitos": "domínio público",
-  "nota_edicao": "Endereço do PDF montado pelo padrão do site: conferir."
+  "direitos": "domínio público"
  },
  {
   "id": "crisostomo-eclogas-jn2-2-reza-onde-estiveres",
@@ -611,7 +582,7 @@
    3
   ],
   "lingua": "grc",
-  "original": "Ὁ Ἰερεμίας ἐν βορβόρῳ ἦν, καὶ τὸν Θεὸν ἐπεσπάσατο· καὶ ὁ Ἰὼβ ἐν κοπρίᾳ ἦν, καὶ τὸν Θεὸν ἵλεων κατεσκεύασεν· ὁ Ἰωνᾶς ἐν τῇ κοιλίᾳ τοῦ κήτους, καὶ τὸν Θεὸν ὑπήκοον ἔσχε. Κἂν ἐν βαλανείῳ ᾖς, εὔχου· ὅπου ἐὰν ᾖς, εὔχου. Ναὸς εἶ, μὴ ζήτει τόπον.",
+  "original": "",
   "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/Eclogae%20ex%20diversis%20homiliis.pdf",
   "traducao_pt": "Jeremias estava no lodo e atraiu Deus; Jó estava no monturo e tornou Deus propício; Jonas estava no ventre do monstro marinho e teve Deus atento à sua voz. Ainda que estejas no banho, reza; onde quer que estejas, reza. Tu és templo, não procures lugar.",
   "temas": [
@@ -736,7 +707,7 @@
   "datas": "c. 340–397",
   "titulo_autor": "bispo e doutor da Igreja",
   "obra": "Sobre a fuga do mundo (De fuga saeculi)",
-  "passagem": "col. 579",
+  "passagem": "cap. IV, n. 19, col. 579",
   "edicao": "PL 14",
   "livro": "jonas",
   "capitulo": 2,
@@ -762,7 +733,7 @@
   "datas": "m. c. 420",
   "titulo_autor": "bispo",
   "obra": "Sermões (Sermones)",
-  "passagem": "sobre a Páscoa, col. 603–604",
+  "passagem": "Sermão 34, sobre a solenidade da Páscoa (VI), col. 603–604",
   "edicao": "PL 57",
   "livro": "jonas",
   "capitulo": 2,
@@ -789,7 +760,7 @@
   "datas": "c. 673–735",
   "titulo_autor": "presbítero e doutor da Igreja",
   "obra": "Homilias (Homiliae)",
-  "passagem": "col. 365",
+  "passagem": "Homilia 44, na quarta-feira da 1ª semana da Quaresma, col. 365",
   "edicao": "PL 94",
   "livro": "jonas",
   "capitulo": 2,
@@ -816,7 +787,7 @@
   "datas": "1090–1153",
   "titulo_autor": "abade e doutor da Igreja",
   "obra": "Sermão no santo dia da Páscoa (In die sancto Paschae)",
-  "passagem": "sermão da Ressurreição",
+  "passagem": "No santo dia da Páscoa, col. 280",
   "edicao": "PL 183",
   "livro": "jonas",
   "capitulo": 2,
@@ -842,7 +813,7 @@
   "datas": "1007–1072",
   "titulo_autor": "bispo e doutor da Igreja",
   "obra": "Sobre como refrear a ira (De frenanda ira et simultatibus extirpandis)",
-  "passagem": "no fim, à saúde recobrada",
+  "passagem": "cap. I",
   "edicao": "PL 145",
   "livro": "jonas",
   "capitulo": 2,
@@ -1074,5 +1045,222 @@
   "resumo": "As raízes dos montes são os rochedos submersos.",
   "relevancia": 1,
   "direitos": "domínio público"
+ },
+ {
+  "id": "pedro-damiao-jn2-4-canto-do-naufrago",
+  "autor": "São Pedro Damião",
+  "autor_id": "São Pedro Damião",
+  "datas": "1007–1072",
+  "titulo_autor": "bispo e doutor da Igreja",
+  "obra": "Livro de Gomorra, a Leão IX (Liber Gomorrhianus)",
+  "passagem": "cap. XXIV, col. 187",
+  "edicao": "PL 145",
+  "livro": "jonas",
+  "capitulo": 2,
+  "trecho": 1,
+  "versiculos": [
+   4,
+   5
+  ],
+  "lingua": "la",
+  "original": "Quique navi incolumis subire non valueras portum, sufficiat saltem perlati fluctus evasisse naufragium: et qui non meruisti ad littoris sinum sine jactura pertingere, libeat arenis exposito, post periculum alacri voce illud beati Jonae celeusma cantare: « Omnes gurgites tui, et fluctus tui super me transierunt; et ego dixi: Abjectus sum a conspectu oculorum tuorum, verumtamen rursus videbo templum sanctum tuum. »",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.PetDam.LiGoAdL",
+  "traducao_pt": "E tu, que não conseguiste entrar no porto com o navio inteiro, contenta-te ao menos em ter escapado do naufrágio depois de atravessar as ondas; e, já que não mereceste chegar sem perdas à enseada, alegra-te, lançado na areia, em cantar depois do perigo, com voz animada, aquele canto de marinheiro do bem-aventurado Jonas: «Todas as tuas ondas e vagas passaram sobre mim. E eu disse: Fui expulso de diante dos teus olhos; contudo, voltarei a ver o teu santo templo».",
+  "temas": [
+   "penitência",
+   "esperança"
+  ],
+  "resumo": "O pecador que escapou do naufrágio cante as palavras de Jonas.",
+  "relevancia": 3,
+  "direitos": "domínio público",
+  "nota_edicao": "Número do capítulo: conferir."
+ },
+ {
+  "id": "bernardo-amor-de-deus-jn2-5-verei-o-templo",
+  "autor": "São Bernardo de Claraval",
+  "autor_id": "São Bernardo de Claraval",
+  "datas": "1090–1153",
+  "titulo_autor": "abade e doutor da Igreja",
+  "obra": "Sobre o amor a Deus (De diligendo Deo)",
+  "passagem": "cap. X, col. 991–992",
+  "edicao": "PL 182",
+  "livro": "jonas",
+  "capitulo": 2,
+  "trecho": 1,
+  "versiculos": [
+   5
+  ],
+  "lingua": "la",
+  "original": "Quando veniam, et apparebo ante faciem Dei? Domine Deus meus, tibi dixit cor meum, exquisivit te facies mea; faciem tuam, Domine, requiram. Putas, videbo templum sanctum tuum?",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.BerCla.DeDiDe",
+  "traducao_pt": "«Quando irei e comparecerei diante da face de Deus?» Senhor meu Deus, «a ti falou o meu coração, a minha face te buscou; buscarei, Senhor, a tua face». Pensas que verei o teu santo templo?",
+  "temas": [
+   "desejo do céu"
+  ],
+  "resumo": "O desejo de rever o templo é o desejo de ver a face de Deus.",
+  "relevancia": 1,
+  "direitos": "domínio público",
+  "nota_edicao": "Número do capítulo e endereço: conferir."
+ },
+ {
+  "id": "teodoreto-jn2-4-5-sem-o-cuidado-de-deus",
+  "autor": "Teodoreto de Ciro",
+  "autor_id": "Teodoreto de Ciro",
+  "datas": "c. 393–c. 458",
+  "titulo_autor": "bispo",
+  "obra": "Comentário aos doze profetas (Interpretatio in XII prophetas)",
+  "passagem": "sobre Jn 2,4–5",
+  "edicao": "PG 81",
+  "livro": "jonas",
+  "capitulo": 2,
+  "trecho": 1,
+  "versiculos": [
+   4,
+   5
+  ],
+  "lingua": "grc",
+  "original": "Τῇ τῶν κακῶν κατεχόμενος ἀωρίᾳ, καὶ πάλαι μὲν μετέωρος ὑπὸ τῶν κυμάτων φερόμενος, νῦν δὲ ὡς ἐν δεσμωτηρίῳ ἐν τῇ κοιλίᾳ τοῦ κήτους καθειργόμενος, ἔγνων ὅτι τῆς σῆς ἐγυμνώθην προνοίας, καὶ τούτου χάριν τούτων ἕκαστον ὑπομένω.",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf",
+  "traducao_pt": "Tomado pela escuridão dos males, antes levado no alto pelas ondas e agora fechado no ventre do monstro marinho como numa prisão, entendi que fiquei despojado do teu cuidado, e é por isso que sofro cada uma destas coisas.",
+  "temas": [
+   "providência"
+  ],
+  "resumo": "Jonas entende que os males vieram de se ter afastado do cuidado de Deus.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "cirilo-alexandria-jn2-4-no-fundo-do-mar",
+  "autor": "São Cirilo de Alexandria",
+  "autor_id": "São Cirilo de Alexandria",
+  "datas": "c. 376–444",
+  "titulo_autor": "bispo e doutor da Igreja",
+  "obra": "Comentário aos doze profetas (Commentarius in XII prophetas)",
+  "passagem": "sobre Jn 2,4",
+  "edicao": "PG 71",
+  "livro": "jonas",
+  "capitulo": 2,
+  "trecho": 1,
+  "versiculos": [
+   4,
+   5
+  ],
+  "lingua": "grc",
+  "original": "ἐν αὐτοῖς μὲν γὰρ γεγενῆσθαί φησι τοῖς τῆς θαλάσσης μυχοῖς, καὶ ἐν συγχύσει πολλῶν ὑδάτων, ποταμίοις ἐν ἴσῳ κύμασιν ἐπικλυζόντων αὐτὸν",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20xii%20prophetas%20minores.pdf",
+  "traducao_pt": "Ele diz que chegou aos próprios recantos do mar, na confusão de muitas águas que o inundavam como as ondas de um rio.",
+  "temas": [
+   "profundezas"
+  ],
+  "resumo": "Jonas no mais fundo do mar.",
+  "relevancia": 1,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "cirilo-alexandria-jn2-9-os-presos-aos-idolos",
+  "autor": "São Cirilo de Alexandria",
+  "autor_id": "São Cirilo de Alexandria",
+  "datas": "c. 376–444",
+  "titulo_autor": "bispo e doutor da Igreja",
+  "obra": "Comentário aos doze profetas (Commentarius in XII prophetas)",
+  "passagem": "sobre Jn 2,9",
+  "edicao": "PG 71",
+  "livro": "jonas",
+  "capitulo": 2,
+  "trecho": 1,
+  "versiculos": [
+   9
+  ],
+  "lingua": "grc",
+  "original": "Ἕτεροι μὲν γὰρ, φησί, σε τὸν τῶν ὅλων ἠγνοηκότες Δεσπότην, τὸν Δημιουργὸν, εἶτα τοῖς τῆς ματαιότητος ἐνειλημμένοι βρόχοις, καὶ τοῖς ψευδωνύμοις θεοῖς ἀνατιθέντες τὸ σέβας [...] οὐκ ἐξαιτοῦσι παρὰ σοῦ τὸν ἔλεον",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20xii%20prophetas%20minores.pdf",
+  "traducao_pt": "«Outros», diz ele, «ignorando-te a ti, Senhor do universo e Criador, presos nos laços da vaidade e prestando culto a deuses de nome falso [...], não te pedem misericórdia.»",
+  "temas": [
+   "ídolos"
+  ],
+  "resumo": "Quem se prende aos ídolos nem chega a pedir misericórdia.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "cirilo-alexandria-jn2-11-nao-sofreu-sem-proveito",
+  "autor": "São Cirilo de Alexandria",
+  "autor_id": "São Cirilo de Alexandria",
+  "datas": "c. 376–444",
+  "titulo_autor": "bispo e doutor da Igreja",
+  "obra": "Comentário aos doze profetas (Commentarius in XII prophetas)",
+  "passagem": "sobre Jn 2,11",
+  "edicao": "PG 71",
+  "livro": "jonas",
+  "capitulo": 2,
+  "trecho": 1,
+  "versiculos": [
+   11
+  ],
+  "lingua": "grc",
+  "original": "Προστάττεται πάλιν τὸ κῆτος θείᾳ τινὶ καὶ ἀποῤῥήτῳ δυνάμει Θεοῦ πρὸς τὸ αὐτῷ δοκοῦν κινούμενον· καὶ δὴ καὶ ἐκ λαγόνων ἀνίησι τὸν Προφήτην, οὐκ ἀκερδὲς ἔχοντα τὸ παθεῖν",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20xii%20prophetas%20minores.pdf",
+  "traducao_pt": "O monstro marinho recebe de novo uma ordem, movido por um poder divino e inefável para o que Deus quer; e solta das entranhas o profeta, que não sofreu sem proveito.",
+  "temas": [
+   "obediência das criaturas",
+   "provação"
+  ],
+  "resumo": "O peixe obedece, e o profeta sai com proveito da provação.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "maximo-turim-jn2-11-vida-vence",
+  "autor": "São Máximo de Turim",
+  "autor_id": "São Máximo de Turim",
+  "datas": "m. c. 420",
+  "titulo_autor": "bispo",
+  "obra": "Homilias (Homiliae)",
+  "passagem": "Homilia 55, na festa da Páscoa (I), col. 358",
+  "edicao": "PL 57",
+  "livro": "jonas",
+  "capitulo": 2,
+  "trecho": 1,
+  "versiculos": [
+   11
+  ],
+  "lingua": "la",
+  "original": "Praecepit ergo bestiae, praecepit morti semper esurienti, praecepit abyssis et inferno, ut mundo restituant Salvatorem. Evomuit autem, hoc debemus accipere, quod ex imis visceribus mortis victrix vita remearit, atque eam ex imis praecordiis inferni perditio exulcerata reddiderit.",
+  "fonte_url": "https://mlat.uzh.ch/browser/cps_2.MaxTau.Homili3",
+  "traducao_pt": "Ordenou, pois, à fera, ordenou à morte sempre faminta, ordenou aos abismos e à morada dos mortos que devolvessem ao mundo o Salvador. E «vomitou» devemos entendê-lo assim: do mais fundo das entranhas da morte a vida voltou vitoriosa.",
+  "temas": [
+   "ressurreição"
+  ],
+  "resumo": "Deus manda à morte que devolva a vida.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "crisostomo-atrib-jejum-jn2-11-cavalgou-o-monstro",
+  "autor": "Autor antigo (obra atribuída a São João Crisóstomo)",
+  "autor_id": "Autor antigo (obra atribuída a São João Crisóstomo)",
+  "datas": "séc. IV–V",
+  "titulo_autor": "autor antigo",
+  "obra": "Sermões sobre o jejum (De jejunio sermones 1–7)",
+  "passagem": "sermão sobre o jejum",
+  "edicao": "PG 60",
+  "livro": "jonas",
+  "capitulo": 2,
+  "trecho": 1,
+  "versiculos": [
+   11
+  ],
+  "lingua": "grc",
+  "original": "νηστείᾳ Ἰωνᾶς ὁ προφήτης τὸ κῆτος χαλινώσας, καθάπερ ὑποζυγίῳ χρησάμενος, εἰς τὴν Νινευὶ ἐπορεύετο. Οὐ γὰρ ὅπου ἤθελε τὸ ζῶον, ἀπήρχετο, ἀλλ' ὅπου ὁ ἔνδον ἡνιοχῶν ἐβούλετο, ἐκεῖ τὸ κῆτος ἐπορεύετο.",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/De%20jejunio%20sermones%201_7.pdf",
+  "traducao_pt": "Pelo jejum o profeta Jonas pôs freio ao monstro marinho e, servindo-se dele como de um animal de carga, ia para Nínive. Pois o animal não ia para onde queria, mas para onde queria o cocheiro que estava dentro: para lá é que o monstro seguia.",
+  "temas": [
+   "jejum",
+   "obediência das criaturas"
+  ],
+  "resumo": "Jonas conduz o peixe como um cocheiro, pela força do jejum.",
+  "relevancia": 1,
+  "direitos": "domínio público",
+  "nota_edicao": "Endereço do PDF e coluna: conferir."
  }
 ]

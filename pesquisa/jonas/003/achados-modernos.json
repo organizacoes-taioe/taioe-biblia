@@ -116,8 +116,8 @@
   "datas": "1542–1591",
   "titulo_autor": "presbítero carmelita e doutor da Igreja",
   "obra": "Subida do Monte Carmelo (Subida del Monte Carmelo)",
-  "passagem": "livro II, sobre Jn 3,4",
-  "edicao": "Obras del Místico Doctor, t. 1 (Toledo, 1912)",
+  "passagem": "livro II, capítulo 20",
+  "edicao": "Obras, ed. Silverio de Santa Teresa, BMC 11 (Burgos, 1929)",
   "livro": "jonas",
   "capitulo": 3,
   "trecho": 1,
@@ -126,7 +126,7 @@
   ],
   "lingua": "es",
   "original": "Y cuando ellos están pendientes de estas causas, Dios se lo sabe, que no siempre lo declara, sino dice el dicho ó hace la revelación, y calla la condición algunas veces, como hizo á los Ninivitas, que determinadamente les dijo que habían de ser destruidos pasados cuarenta días.",
-  "fonte_url": "https://archive.org/details/obrasdelmisticod01john",
+  "fonte_url": "https://archive.org/details/BMC11ObrasDeSanJuanDeLaCruzTomoIISubidaYNocheOscura",
   "traducao_pt": "E quando essas coisas dependem de tais causas, Deus o sabe, mas nem sempre o declara; diz o que diz ou faz a revelação e às vezes cala a condição, como fez com os ninivitas, a quem disse sem mais que haviam de ser destruídos passados quarenta dias.",
   "temas": [
    "a profecia de ameaça"
@@ -134,7 +134,7 @@
   "resumo": "Deus às vezes cala a condição: «destruída» supunha «se não se converterem».",
   "relevancia": 2,
   "direitos": "domínio público",
-  "nota_edicao": "texto do OCR, limpo à mão; não conferido na imagem; a numeração do capítulo nesta edição não se conferiu (cabeçalho Libro II, cap. XVII)"
+  "nota_edicao": "trecho tirado do texto da edição de Toledo (t. 1); o capítulo 20 conferido no OCR da BMC 11"
  },
  {
   "id": "francisco-santa-marta-2013-10-08-oracao-ninive",
@@ -246,6 +246,231 @@
    "o rei"
   ],
   "resumo": "O rei de Nínive dá voz à esperança, como antes o capitão do navio.",
+  "relevancia": 2,
+  "direitos": "citação curta"
+ },
+ {
+  "id": "lourenco-cinzas-oracao-do-pregador-enviado",
+  "autor": "São Lourenço de Bríndisi",
+  "autor_id": "São Lourenço de Bríndisi",
+  "datas": "1559–1619",
+  "titulo_autor": "presbítero capuchinho e doutor da Igreja",
+  "obra": "Quaresmal segundo (Quadragesimale secundum)",
+  "passagem": "introdução ao sermão sobre a penitência",
+  "edicao": "Opera omnia (Capuchinhos de Veneza, Pádua)",
+  "livro": "jonas",
+  "capitulo": 3,
+  "trecho": 1,
+  "versiculos": [
+   1,
+   2
+  ],
+  "lingua": "la",
+  "original": "sic misit Ionam ad praedicandam Ninivitis poenitentiam. Sed, bone Deus, Deus infinitae clementiae et pietatis, si tu sic me mittis ad praedicandum populo huic, sicut mittebas sanctos Prophetas tuos, vide, obsecro, Domine, quod ego multo magis quam Moyses labiis incircumcisus sum, et multo magis quam Isaias vir pollutus labiis ego sum.",
+  "fonte_url": "https://archive.org/details/opera-omnia-s.-laurentii-a-brundusio-7-17-vol.-v-pars-i-quadragesimale-secundum",
+  "traducao_pt": "Assim enviou Jonas para pregar a penitência aos ninivitas. Mas, ó bom Deus, Deus de clemência e piedade infinitas, se tu me envias deste modo a pregar a este povo, como enviavas os teus santos Profetas, vê, peço-te, Senhor, que eu sou muito mais que Moisés de lábios incircuncisos, e muito mais que Isaías um homem de lábios impuros.",
+  "temas": [
+   "os pregadores"
+  ],
+  "resumo": "O pregador enviado como Jonas sabe que os seus lábios são indignos.",
+  "relevancia": 2,
+  "direitos": "domínio público",
+  "nota_edicao": "OCR do archive.org, limpo"
+ },
+ {
+  "id": "lourenco-marinheiros-reconhecem-jonas-em-ninive",
+  "autor": "São Lourenço de Bríndisi",
+  "autor_id": "São Lourenço de Bríndisi",
+  "datas": "1559–1619",
+  "titulo_autor": "presbítero capuchinho e doutor da Igreja",
+  "obra": "Quaresmal primeiro (Quadragesimale primum)",
+  "passagem": "sobre o sinal de Jonas",
+  "edicao": "Opera omnia (Capuchinhos de Veneza, Pádua)",
+  "livro": "jonas",
+  "capitulo": 3,
+  "trecho": 1,
+  "versiculos": [
+   4
+  ],
+  "lingua": "la",
+  "original": "Si nautae, qui de navi miserunt Ionam in mare eumque viderunt a cete devorari, ivissent in civitatem Ninive et videntes talem tantamque conversionem, petissent quisnam in causa extitisset talis mutationis, audito quod Ionas, an potuissent non mirari? Ionam nos ipsi misimus in mare, ipsis oculis vidimus eum devorari a pisce. Quomodo ergo venit in hanc civitatem? Quomodo talia operatus est? Opus Dei est!",
+  "fonte_url": "https://archive.org/details/opera-omnia-s.-laurentii-a-brundusio-6-17-vol.-iv-quadragesimale-primum",
+  "traducao_pt": "Se os marinheiros, que do navio lançaram Jonas ao mar e o viram ser engolido pelo monstro, tivessem ido à cidade de Nínive e, vendo tal e tão grande conversão, perguntassem quem tinha sido a causa daquela mudança, ao ouvir que foi Jonas, poderiam deixar de admirar-se? Nós mesmos lançamos Jonas ao mar, com os nossos olhos o vimos ser engolido pelo peixe. Como, então, veio a esta cidade? Como fez coisas assim? É obra de Deus!",
+  "temas": [
+   "a pregação",
+   "o milagre"
+  ],
+  "resumo": "A conversão de Nínive por um homem dado como morto é obra de Deus, como a conversão do mundo pelo Crucificado.",
+  "relevancia": 2,
+  "direitos": "domínio público",
+  "nota_edicao": "OCR do archive.org, limpo"
+ },
+ {
+  "id": "boaventura-lucas-ninivitas-sem-milagre",
+  "autor": "São Boaventura",
+  "autor_id": "São Boaventura",
+  "datas": "c. 1217–1274",
+  "titulo_autor": "bispo franciscano e doutor da Igreja",
+  "obra": "Comentário ao Evangelho de Lucas (Commentarius in Evangelium Lucae)",
+  "passagem": "sobre Lc 11,32",
+  "edicao": "Opera omnia (Quaracchi), t. VII",
+  "livro": "jonas",
+  "capitulo": 3,
+  "trecho": 2,
+  "versiculos": [
+   5
+  ],
+  "lingua": "la",
+  "original": "Crediderunt viri Ninivitae Domino et praedicaverunt ieiunium et vestiti sunt saccis. Et tamen Ionas erat ignotus praedicavitque paucis diebus, erat etiam homo purus, nullum etiam fecit miraculum.",
+  "fonte_url": "https://archive.org/details/doctorisseraphic07bona",
+  "traducao_pt": "«Os ninivitas acreditaram no Senhor, proclamaram um jejum e se vestiram de saco.» E no entanto Jonas era um desconhecido, pregou poucos dias, era também um simples homem e não fez milagre nenhum.",
+  "temas": [
+   "a fé dos ninivitas"
+  ],
+  "resumo": "Os ninivitas creram num desconhecido, em poucos dias e sem milagre.",
+  "relevancia": 2,
+  "direitos": "domínio público",
+  "nota_edicao": "OCR do archive.org, limpo"
+ },
+ {
+  "id": "antonio-conversao-paulo-o-rei-em-saco-e-cinza",
+  "autor": "Santo Antônio de Pádua",
+  "autor_id": "Santo Antônio de Pádua",
+  "datas": "c. 1195–1231",
+  "titulo_autor": "presbítero franciscano e doutor da Igreja",
+  "obra": "Sermão na Conversão de São Paulo (Sermones festivi)",
+  "passagem": "Conversão de São Paulo",
+  "edicao": "Sermones dominicales et festivi; texto latino da Documenta Catholica Omnia",
+  "livro": "jonas",
+  "capitulo": 3,
+  "trecho": 2,
+  "versiculos": [
+   6
+  ],
+  "lingua": "la",
+  "original": "Saccus hispidus, cor contritum, de quo Iona III dicitur, quod rex Ninive indutus est sacco, et sedit in cinere. Ninive interpretatur speciosa. Haec est mundi vanitas, quae est velut lutum nive coopertum; cuius rex est poenitens, quia ipsam conculcat; qui indutus sacco sedet in cinere, quia in contritione cordis recogitat incinerationem sui finis.",
+  "fonte_url": "https://www.documentacatholicaomnia.eu/03d/1195-1231,_Antonius_Patavinus,_Sermo_065_in_Conversione_Beati_Pauli,_LT.pdf",
+  "traducao_pt": "O saco áspero é o coração contrito, do qual se diz em Jonas 3 que o rei de Nínive se vestiu de saco e se sentou na cinza. Nínive quer dizer «formosa»: é a vaidade do mundo, que é como lama coberta de neve. O penitente é o seu rei, porque a pisa; vestido de saco, senta-se na cinza, porque na contrição do coração pensa no fim que o reduzirá a cinza.",
+  "temas": [
+   "a contrição",
+   "a vaidade"
+  ],
+  "resumo": "O penitente é rei da vaidade do mundo quando se senta na cinza.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "lourenco-jejum-com-humildade-cinza-dos-ninivitas",
+  "autor": "São Lourenço de Bríndisi",
+  "autor_id": "São Lourenço de Bríndisi",
+  "datas": "1559–1619",
+  "titulo_autor": "presbítero capuchinho e doutor da Igreja",
+  "obra": "Quaresmal segundo (Quadragesimale secundum)",
+  "passagem": "sermão das Cinzas",
+  "edicao": "Opera omnia (Capuchinhos de Veneza, Pádua)",
+  "livro": "jonas",
+  "capitulo": 3,
+  "trecho": 2,
+  "versiculos": [
+   5,
+   6
+  ],
+  "lingua": "la",
+  "original": "sed sit ieiunium coniunctum cum vera mentis humilitate et cum eleemosynis; sic Ninivitae in cinere et cilicio poenitentiam egerunt. Mentis enim humilitas est cinis.",
+  "fonte_url": "https://archive.org/details/opera-omnia-s.-laurentii-a-brundusio-7-17-vol.-v-pars-i-quadragesimale-secundum",
+  "traducao_pt": "Que o jejum vá unido à verdadeira humildade da alma e às esmolas: assim os ninivitas fizeram penitência em cinza e cilício. Pois a humildade da alma é a cinza.",
+  "temas": [
+   "o jejum",
+   "a humildade"
+  ],
+  "resumo": "A cinza dos ninivitas é a humildade que deve acompanhar o jejum.",
+  "relevancia": 2,
+  "direitos": "domínio público",
+  "nota_edicao": "OCR do archive.org, limpo"
+ },
+ {
+  "id": "vianney-nao-lhes-da-condicoes",
+  "autor": "São João Maria Vianney",
+  "autor_id": "São João Maria Vianney",
+  "datas": "1786–1859",
+  "titulo_autor": "presbítero, cura de Ars",
+  "obra": "Sermões (Sermons)",
+  "passagem": "sobre a misericórdia de Deus",
+  "edicao": "Sermons du vénérable serviteur de Dieu J.-B.-M. Vianney (Paris–Lyon, 1883)",
+  "livro": "jonas",
+  "capitulo": 3,
+  "trecho": 1,
+  "versiculos": [
+   1,
+   4
+  ],
+  "lingua": "fr",
+  "original": "Voyez encore comment il se comporte envers Ninive, cette grande ville pécheresse. Avant d'en punir les habitants, il commande à son prophète Jonas d'aller, de sa part, leur annoncer que, dans quarante jours, il allait les punir. Jonas, au lieu d'aller à Ninive, s'enfuit d'un autre côté. Il veut traverser la mer; mais, bien loin de laisser les Ninivites sans avertissement avant de les punir, Dieu fait un miracle pour conserver son prophète, pendant trois jours et trois nuits dans le sein d'une baleine.",
+  "fonte_url": "https://archive.org/details/sermons-du-venerable-serviteur-de-dieu-jean-baptiste-marie-vianney-4-tomes",
+  "traducao_pt": "Vede ainda como ele se comporta com Nínive, aquela grande cidade pecadora. Antes de punir os seus habitantes, manda o profeta Jonas ir anunciar-lhes, da sua parte, que dentro de quarenta dias ia puni-los. Jonas, em vez de ir a Nínive, foge para outro lado. Quer atravessar o mar; mas, longe de deixar os ninivitas sem aviso antes de puni-los, Deus faz um milagre para conservar o seu profeta três dias e três noites no ventre de uma baleia.",
+  "temas": [
+   "a misericórdia"
+  ],
+  "resumo": "Deus faz um milagre para que Nínive não seja castigada sem aviso.",
+  "relevancia": 3,
+  "direitos": "domínio público",
+  "nota_edicao": "OCR do archive.org, limpo"
+ },
+ {
+  "id": "vianney-ninivitas-recorrem-a-oracao",
+  "autor": "São João Maria Vianney",
+  "autor_id": "São João Maria Vianney",
+  "datas": "1786–1859",
+  "titulo_autor": "presbítero, cura de Ars",
+  "obra": "Sermões (Sermons)",
+  "passagem": "sobre a oração",
+  "edicao": "Sermons du vénérable serviteur de Dieu J.-B.-M. Vianney (Paris–Lyon, 1883)",
+  "livro": "jonas",
+  "capitulo": 3,
+  "trecho": 2,
+  "versiculos": [
+   8,
+   9,
+   10
+  ],
+  "lingua": "fr",
+  "original": "Voyez les Ninivites qui étaient si coupables, puisque le Seigneur leur envoie son prophète Jonas, pour les avertir qu'il allait les faire périr de la manière la plus épouvantable : c'est-à-dire, par le feu du ciel. Tous se livrent à la prière, et le Seigneur leur accorde à tous leur pardon.",
+  "fonte_url": "https://archive.org/details/sermons-du-venerable-serviteur-de-dieu-jean-baptiste-marie-vianney-4-tomes",
+  "traducao_pt": "Vede os ninivitas, que eram tão culpados que o Senhor lhes envia o profeta Jonas para avisá-los de que ia fazê-los morrer do modo mais terrível, isto é, pelo fogo do céu. Todos se entregam à oração, e o Senhor concede a todos o perdão.",
+  "temas": [
+   "a oração",
+   "o perdão"
+  ],
+  "resumo": "A oração de todos alcança o perdão de todos.",
+  "relevancia": 2,
+  "direitos": "domínio público",
+  "nota_edicao": "OCR do archive.org, limpo"
+ },
+ {
+  "id": "bento-xvi-quaresma-2009-jejum-de-ninive",
+  "autor": "Bento XVI",
+  "autor_id": "Bento XVI",
+  "datas": "1927–2022",
+  "titulo_autor": "papa (2005–2013)",
+  "obra": "Mensagem para a Quaresma de 2009 (Messaggio per la Quaresima)",
+  "passagem": "11 de dezembro de 2008",
+  "edicao": "vatican.va",
+  "livro": "jonas",
+  "capitulo": 3,
+  "trecho": 2,
+  "versiculos": [
+   9,
+   10
+  ],
+  "lingua": "it",
+  "original": "Altrettanto fecero gli abitanti di Ninive che, sensibili all'appello di Giona al pentimento, proclamarono, quale testimonianza della loro sincerità, un digiuno dicendo: \"Chi sa che Dio non cambi, si ravveda, deponga il suo ardente sdegno e noi non abbiamo a perire!\" (3,9). Anche allora Dio vide le loro opere e li risparmiò.",
+  "fonte_url": "https://www.vatican.va/content/benedict-xvi/it/messages/lent/documents/hf_ben-xvi_mes_20081211_lent-2009.html",
+  "traducao_pt": "Do mesmo modo fizeram os habitantes de Nínive, que, sensíveis ao apelo de Jonas ao arrependimento, proclamaram um jejum, como testemunho da sua sinceridade, dizendo: «Quem sabe se Deus não volta atrás e se arrepende, e desiste do ardor da sua ira, e não pereceremos?» Também então Deus viu o que eles fizeram e os poupou.",
+  "temas": [
+   "o jejum",
+   "a sinceridade"
+  ],
+  "resumo": "O jejum de Nínive testemunha a sinceridade do arrependimento.",
   "relevancia": 2,
   "direitos": "citação curta"
  }

@@ -35,7 +35,7 @@
   "titulo_autor": "monge cartuxo e exegeta",
   "obra": "Exposição sobre Abdias (Enarratio in Abdiam)",
   "passagem": "art. II, sobre Ab 1,3",
-  "edicao": "Opera omnia (Montreuil/Tournai)",
+  "edicao": "Opera omnia, t. 10 (Montreuil, 1900)",
   "livro": "abdias",
   "capitulo": 1,
   "trecho": 1,
@@ -44,7 +44,7 @@
   ],
   "lingua": "la",
   "original": "Superbia namque facit hominem immoderatae fiduciae, et periculorum suorum improvidum. Sapiens autem in omnibus metuit; et, Beatus homo qui semper est pavidus.",
-  "fonte_url": "https://archive.org/search?query=Dionysii+Cartusiani+Enarrationes+in+duodecim+prophetas+minores",
+  "fonte_url": "https://archive.org/details/operaomniainunum10deni",
   "traducao_pt": "A soberba torna o homem confiante sem medida e incapaz de prever os seus perigos. Já o sábio em tudo teme, e «feliz o homem que está sempre temeroso».",
   "temas": [
    "a soberba",
@@ -145,7 +145,7 @@
   "titulo_autor": "monge cartuxo e exegeta",
   "obra": "Exposição sobre Abdias (Enarratio in Abdiam)",
   "passagem": "art. II, sobre Ab 1,21",
-  "edicao": "Opera omnia (Montreuil/Tournai)",
+  "edicao": "Opera omnia, t. 10 (Montreuil, 1900)",
   "livro": "abdias",
   "capitulo": 1,
   "trecho": 3,
@@ -154,7 +154,7 @@
   ],
   "lingua": "la",
   "original": "Et ascendent salvatores, id est digni pastores, judices et rectores, qui subditorum saluti, prece, doctrina et exemplo cooperari non cessant, in montem Sion, id est Ecclesiam, judicare montem Esau, id est superbiam terrenorum atque carnalium reprobare.",
-  "fonte_url": "https://archive.org/search?query=Dionysii+Cartusiani+Enarrationes+in+duodecim+prophetas+minores",
+  "fonte_url": "https://archive.org/details/operaomniainunum10deni",
   "traducao_pt": "«E subirão salvadores», isto é, pastores, juízes e governantes dignos, que não cessam de cooperar para a salvação dos que lhes estão confiados pela oração, pelo ensino e pelo exemplo; subirão «ao monte Sião», isto é, à Igreja, «para julgar o monte de Esaú», isto é, para reprovar a soberba dos que são terrenos e carnais.",
   "temas": [
    "os pastores",
@@ -164,5 +164,59 @@
   "relevancia": 2,
   "direitos": "domínio público",
   "nota_edicao": "texto do OCR, limpo à mão; não conferido na imagem"
+ },
+ {
+  "id": "antonio-sexagesima-abdias-v3-soberba-religiosa",
+  "autor": "Santo Antônio de Pádua",
+  "autor_id": "Santo Antônio de Pádua",
+  "datas": "c. 1195–1231",
+  "titulo_autor": "presbítero franciscano e doutor da Igreja",
+  "obra": "Sermões dominicais (Sermones dominicales)",
+  "passagem": "Domingo da Sexagésima",
+  "edicao": "Sermones dominicales et festivi; texto latino da Documenta Catholica Omnia",
+  "livro": "abdias",
+  "capitulo": 1,
+  "trecho": 1,
+  "versiculos": [
+   3
+  ],
+  "lingua": "la",
+  "original": "Superbia, inquit, cordis tui extulit te habitantem in scissuris petrae. Superbia dicitur a super et eo, is, quasi super se iens. Superbia ergo, o religiose, cordis tui extulit, idest extra te tulit, te, ut inaniter ires super te, habitantem in scissuris petrae.",
+  "fonte_url": "https://www.documentacatholicaomnia.eu/03d/1195-1231,_Antonius_Patavinus,_Sermo_002_Dominica_in_Sexagesima,_LT.pdf",
+  "traducao_pt": "«O orgulho do teu coração te enganou», diz ele, «a ti que moras nas fendas do rochedo». Soberba se diz como quem anda acima de si. Portanto, ó religioso, a soberba do teu coração te ergueu, isto é, te levou para fora de ti, para andares em vão acima de ti mesmo, tu que moras nas fendas do rochedo.",
+  "temas": [
+   "a soberba"
+  ],
+  "resumo": "A soberba leva o homem para fora de si, também o que vive na vida religiosa.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "antonio-anunciacao-abdias-v21-salvadores-prelados",
+  "autor": "Santo Antônio de Pádua",
+  "autor_id": "Santo Antônio de Pádua",
+  "datas": "c. 1195–1231",
+  "titulo_autor": "presbítero franciscano e doutor da Igreja",
+  "obra": "Sermão na Anunciação de Santa Maria (Sermones festivi)",
+  "passagem": "Anunciação",
+  "edicao": "Sermones dominicales et festivi; texto latino da Documenta Catholica Omnia",
+  "livro": "abdias",
+  "capitulo": 1,
+  "trecho": 3,
+  "versiculos": [
+   21
+  ],
+  "lingua": "la",
+  "original": "In Iesu salvatore, boni Ecclesiae praelati, de quibus Abdias: Ascendent salvatores [...] iudicare montem Esau, et erit Domino regnum. [...] excellentia bonae vitae, in quam debent ascendere praelati, et sic poterunt iudicare, idest condemnare montem Esau, idest superbiam carnalium, et sic in ipsis et ex ipsis facient Domino regnum.",
+  "fonte_url": "https://www.documentacatholicaomnia.eu/03d/1195-1231,_Antonius_Patavinus,_Sermo_069_in_Annuntiatione_Sanctae_Mariae,_LT.pdf",
+  "traducao_pt": "Em Jesus salvador estão os bons prelados da Igreja, dos quais diz Abdias: «Subirão salvadores [...] para julgar o monte de Esaú, e o reino será do Senhor». [...] Os prelados devem subir à excelência de uma vida boa, e assim poderão julgar, isto é, condenar o monte de Esaú, que é a soberba dos carnais, e desse modo farão neles e deles um reino para o Senhor.",
+  "temas": [
+   "os pastores",
+   "o Reino"
+  ],
+  "resumo": "Só o pastor de vida santa pode julgar a soberba e fazer dos homens um reino de Deus.",
+  "relevancia": 2,
+  "direitos": "domínio público",
+  "nota_edicao": "Antônio lê «monte do Sul (Austri)»; a tradução segue o nosso «monte Sião» na citação"
  }
 ]
