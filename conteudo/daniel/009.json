@@ -1,0 +1,47 @@
+{
+ "livro": "daniel",
+ "cap": 9,
+ "estado": "em preparo",
+ "atualizado": "2026-12-30",
+ "trechos": [
+  {"id": "1", "titulo": "A oração de Daniel", "de": 1},
+  {"id": "2", "titulo": "As setenta semanas", "de": 20}
+ ],
+ "texto": [
+  {"s": "A oração de Daniel"},
+  {"v": 1, "t": "No primeiro ano de Dario, filho de Assuero, da descendência dos medos, que foi constituído rei sobre o reino dos caldeus,"},
+  {"v": 2, "t": "no primeiro ano do seu reinado, eu, Daniel, compreendi pelos livros o número dos anos que, segundo a palavra do Senhor ao profeta Jeremias, deviam cumprir-se sobre as ruínas de Jerusalém: setenta anos."},
+  {"v": 3, "t": "Voltei o rosto para o Senhor Deus, para lhe dirigir orações e súplicas, com jejum, pano de saco e cinza."},
+  {"v": 4, "t": "Rezei ao Senhor, meu Deus, fiz a minha confissão e disse: Ah, Senhor, Deus grande e temível, que guardas a aliança e a misericórdia para com os que te amam e guardam os teus mandamentos,", "np": 1},
+  {"v": 5, "t": "pecamos, cometemos a iniquidade, agimos com impiedade, nos rebelamos e nos desviamos dos teus mandamentos e das tuas normas;"},
+  {"v": 6, "t": "não escutamos os teus servos, os profetas, que falaram em teu nome aos nossos reis, aos nossos chefes, aos nossos pais e a todo o povo da terra."},
+  {"v": 7, "t": "A ti, Senhor, a justiça; a nós, a vergonha no rosto, como acontece hoje aos homens de Judá, aos habitantes de Jerusalém e a todo Israel, aos que estão perto e aos que estão longe, em todos os países para onde os expulsaste por causa das infidelidades que cometeram contra ti.", "np": 1},
+  {"v": 8, "t": "Senhor, a nós a vergonha no rosto, aos nossos reis, aos nossos chefes e aos nossos pais, porque pecamos contra ti;"},
+  {"v": 9, "t": "mas ao Senhor, nosso Deus, a compaixão e o perdão, porque nos rebelamos contra ele,"},
+  {"v": 10, "t": "e não escutamos a voz do Senhor, nosso Deus, para andarmos na sua lei, que ele nos deu por meio dos seus servos, os profetas;"},
+  {"v": 11, "t": "todo Israel transgrediu a tua lei e se desviou, para não escutar a tua voz; por isso caíram sobre nós a maldição e o juramento escritos na Lei de Moisés, servo de Deus, porque pecamos contra ele.", "np": 1},
+  {"v": 12, "t": "Ele cumpriu as palavras que tinha pronunciado contra nós e contra os nossos juízes que nos governaram, fazendo vir sobre nós uma desgraça tão grande como nunca houve debaixo do céu, como a que aconteceu em Jerusalém."},
+  {"v": 13, "t": "Conforme está escrito na Lei de Moisés, toda essa desgraça veio sobre nós; e não suplicamos ao Senhor, nosso Deus, convertendo-nos das nossas iniquidades e atendendo à tua verdade."},
+  {"v": 14, "t": "O Senhor vigiou sobre essa desgraça e a fez cair sobre nós, pois o Senhor, nosso Deus, é justo em todas as obras que faz; mas nós não escutamos a sua voz."},
+  {"v": 15, "t": "E agora, Senhor, nosso Deus, que tiraste o teu povo da terra do Egito com mão forte e adquiriste para ti um nome, como se vê hoje, pecamos, agimos com impiedade.", "np": 1},
+  {"v": 16, "t": "Senhor, segundo toda a tua justiça, afaste-se, por favor, a tua ira e o teu furor da tua cidade, Jerusalém, o teu santo monte; pois, por causa dos nossos pecados e das iniquidades dos nossos pais, Jerusalém e o teu povo são objeto de insulto para todos os que nos rodeiam."},
+  {"v": 17, "t": "Agora, pois, escuta, nosso Deus, a oração do teu servo e as suas súplicas, e faze brilhar o teu rosto sobre o teu santuário devastado, por amor do Senhor.", "np": 1},
+  {"v": 18, "t": "Inclina, meu Deus, o teu ouvido e escuta; abre os olhos e vê a nossa desolação e a cidade sobre a qual é invocado o teu nome; pois não é confiados na nossa justiça que apresentamos as nossas súplicas diante de ti, mas na tua grande compaixão."},
+  {"v": 19, "t": "Escuta, Senhor! Perdoa, Senhor! Atende e age! Não tardes, por amor de ti mesmo, meu Deus, pois o teu nome é invocado sobre a tua cidade e sobre o teu povo."},
+  {"s": "As setenta semanas"},
+  {"v": 20, "t": "Eu ainda estava falando e rezando, confessando o meu pecado e o pecado do meu povo Israel, e apresentando a minha súplica diante do Senhor, meu Deus, pelo santo monte do meu Deus,"},
+  {"v": 21, "t": "ainda estava falando na oração, quando Gabriel, o homem que eu tinha visto antes na visão, voou rapidamente e me tocou na hora da oblação da tarde;"},
+  {"v": 22, "t": "e me instruiu, falou comigo e disse: Daniel, vim agora para te instruir e te dar entendimento."},
+  {"v": 23, "t": "Desde o começo das tuas súplicas saiu uma palavra, e eu vim para te comunicá-la, porque és muito amado; presta, pois, atenção à palavra e compreende a visão."},
+  {"v": 24, "l": ["Setenta semanas foram fixadas", "para o teu povo e para a tua cidade santa,", "para acabar com a transgressão,", "pôr fim ao pecado,", "expiar a iniquidade,", "trazer a justiça eterna,", "selar a visão e o profeta", "e ungir o Santo dos Santos."], "np": 1},
+  {"v": 25, "l": ["Sabe, pois, e compreende:", "desde a saída da ordem", "de reconstruir Jerusalém", "até um ungido, um chefe,", "haverá sete semanas;", "e durante sessenta e duas semanas", "serão reconstruídas a praça e o fosso,", "em tempos de angústia."], "np": 1},
+  {"v": 26, "l": ["Depois das sessenta e duas semanas,", "um ungido será eliminado,", "e não haverá nada para ele.", "O povo de um chefe que virá", "destruirá a cidade e o santuário;", "o seu fim virá como uma inundação,", "e até o fim da guerra", "estão decretadas as desolações."], "np": 1},
+  {"v": 27, "l": ["Ele firmará uma aliança com muitos", "durante uma semana;", "e na metade da semana", "fará cessar o sacrifício e a oblação;", "e sobre a asa das abominações estará o devastador,", "até que a destruição decretada", "se derrame sobre o devastador."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 21, "texto": "Pelas três da tarde, a hora em que se oferecia o sacrifício quando o templo existia.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 24, "apos": "semanas", "texto": "São semanas de anos: quatrocentos e noventa anos. A tradição cristã leu estes versículos como anúncio da vinda e da morte do Messias.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 27, "apos": "abominações", "texto": "O altar pagão que Antíoco IV ergueu no templo (1 Mc 1,54). Jesus lembra estas palavras ao anunciar a ruína de Jerusalém (Mt 24,15).", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}

@@ -1,0 +1,50 @@
+{
+ "livro": "daniel",
+ "cap": 6,
+ "estado": "em preparo",
+ "atualizado": "2026-12-30",
+ "trechos": [
+  {"id": "1", "titulo": "A conspiração contra Daniel", "de": 1},
+  {"id": "2", "titulo": "Daniel na cova dos leões", "de": 11},
+  {"id": "3", "titulo": "O decreto de Dario", "de": 26}
+ ],
+ "texto": [
+  {"s": "A conspiração contra Daniel"},
+  {"v": 1, "t": "E Dario, o medo, recebeu o reino, com a idade de sessenta e dois anos."},
+  {"v": 2, "t": "Pareceu bem a Dario estabelecer sobre o reino cento e vinte sátrapas, distribuídos por todo o reino,"},
+  {"v": 3, "t": "e acima deles três ministros, dos quais Daniel era um, aos quais os sátrapas deviam prestar contas, para que o rei não sofresse prejuízo."},
+  {"v": 4, "t": "Daniel se distinguia entre todos os ministros e sátrapas, porque nele havia um espírito extraordinário; e o rei pensava em colocá-lo sobre todo o reino.", "np": 1},
+  {"v": 5, "t": "Por isso os ministros e os sátrapas procuravam encontrar um motivo de acusação contra Daniel na administração do reino; mas não conseguiram encontrar nenhum motivo nem falta alguma, porque ele era fiel, e não se encontrava nele nenhuma negligência nem falta."},
+  {"v": 6, "t": "Aqueles homens disseram então: Não encontraremos nenhum motivo de acusação contra este Daniel, a não ser que o encontremos na lei do seu Deus."},
+  {"v": 7, "t": "Então esses ministros e sátrapas foram depressa ao rei e lhe disseram assim: Rei Dario, vive para sempre!", "np": 1},
+  {"v": 8, "t": "Todos os ministros do reino, os prefeitos e os sátrapas, os conselheiros e os governadores concordaram em que o rei publique um decreto e confirme uma proibição: todo aquele que, durante trinta dias, dirigir um pedido a qualquer deus ou homem, a não ser a ti, ó rei, será lançado na cova dos leões."},
+  {"v": 9, "t": "Agora, pois, ó rei, confirma a proibição e assina o decreto, para que não possa ser mudado, segundo a lei dos medos e dos persas, que não pode ser revogada."},
+  {"v": 10, "t": "O rei Dario assinou o decreto e a proibição."},
+  {"s": "Daniel na cova dos leões"},
+  {"v": 11, "t": "Quando Daniel soube que o decreto tinha sido assinado, entrou em sua casa; e, com as janelas do seu quarto de cima abertas na direção de Jerusalém, três vezes por dia se ajoelhava, rezava e louvava o seu Deus, como costumava fazer antes."},
+  {"v": 12, "t": "Aqueles homens foram depressa e encontraram Daniel rezando e suplicando ao seu Deus."},
+  {"v": 13, "t": "Então se apresentaram ao rei e lhe falaram da proibição: Ó rei, não assinaste um decreto segundo o qual todo aquele que, durante trinta dias, dirigisse um pedido a qualquer deus ou homem, a não ser a ti, ó rei, seria lançado na cova dos leões? O rei respondeu: A coisa está decidida, segundo a lei dos medos e dos persas, que não pode ser revogada.", "np": 1},
+  {"v": 14, "t": "Eles disseram então ao rei: Daniel, um dos deportados de Judá, não faz caso de ti, ó rei, nem da proibição que assinaste, mas três vezes por dia faz a sua oração."},
+  {"v": 15, "t": "Ao ouvir isso, o rei ficou muito aflito; decidiu salvar Daniel e, até o pôr do sol, esforçou-se para livrá-lo.", "np": 1},
+  {"v": 16, "t": "Mas aqueles homens foram ao rei e lhe disseram: Sabe, ó rei, que é lei dos medos e dos persas que nenhum decreto ou proibição estabelecido pelo rei pode ser mudado."},
+  {"v": 17, "t": "Então o rei deu a ordem, e trouxeram Daniel e o lançaram na cova dos leões. O rei disse a Daniel: O teu Deus, a quem serves sem cessar, ele te livrará.", "np": 1},
+  {"v": 18, "t": "Trouxeram uma pedra e a puseram sobre a boca da cova; o rei a selou com o seu anel e com o anel dos seus nobres, para que nada se mudasse a respeito de Daniel."},
+  {"v": 19, "t": "O rei voltou ao seu palácio e passou a noite em jejum; não lhe trouxeram nenhuma comida, e o sono fugiu dele."},
+  {"v": 20, "t": "Ao amanhecer, bem cedo, o rei se levantou e foi depressa à cova dos leões;", "np": 1},
+  {"v": 21, "t": "aproximando-se da cova, chamou Daniel com voz aflita e lhe disse: Daniel, servo do Deus vivo, o teu Deus, a quem serves sem cessar, pôde livrar-te dos leões?"},
+  {"v": 22, "t": "Daniel respondeu ao rei: Ó rei, vive para sempre!", "np": 1},
+  {"v": 23, "t": "O meu Deus enviou o seu anjo, que fechou a boca dos leões, e eles não me fizeram mal, porque fui achado inocente diante dele; e também diante de ti, ó rei, não cometi nenhum crime."},
+  {"v": 24, "t": "Então o rei se alegrou muito e mandou tirar Daniel da cova; Daniel foi tirado da cova, e não se encontrou nele nenhuma ferida, porque tinha confiado no seu Deus.", "np": 1},
+  {"v": 25, "t": "Por ordem do rei, trouxeram os homens que tinham acusado Daniel e os lançaram na cova dos leões, eles, os seus filhos e as suas mulheres; e ainda não tinham chegado ao fundo da cova quando os leões se apoderaram deles e lhes quebraram todos os ossos."},
+  {"s": "O decreto de Dario"},
+  {"v": 26, "t": "Então o rei Dario escreveu a todos os povos, nações e línguas que habitam em toda a terra: Que a vossa paz seja abundante!"},
+  {"v": 27, "l": ["Decreto que, em todo o domínio do meu reino, todos tremam e temam diante do Deus de Daniel:", "pois ele é o Deus vivo,", "que permanece para sempre;", "o seu reino não será destruído,", "e o seu domínio durará até o fim."]},
+  {"v": 28, "l": ["Ele salva e liberta,", "realiza sinais e prodígios", "no céu e na terra;", "ele livrou Daniel", "do poder dos leões."], "np": 1},
+  {"v": 29, "t": "E Daniel prosperou durante o reinado de Dario e o reinado de Ciro, o persa."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "Em outras Bíblias, este versículo é o 5,31, e a numeração do capítulo 6 diminui de uma unidade. Dario, o medo, só é conhecido pelo livro de Daniel.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 11, "apos": "Jerusalém", "texto": "Longe de Jerusalém, os judeus rezavam voltados para a cidade, onde ficava o templo.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}

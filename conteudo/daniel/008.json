@@ -1,0 +1,49 @@
+{
+ "livro": "daniel",
+ "cap": 8,
+ "estado": "em preparo",
+ "atualizado": "2026-12-30",
+ "trechos": [
+  {"id": "1", "titulo": "A visão do carneiro e do bode", "de": 1},
+  {"id": "2", "titulo": "Gabriel explica a visão", "de": 15}
+ ],
+ "texto": [
+  {"s": "A visão do carneiro e do bode"},
+  {"v": 1, "t": "No terceiro ano do reinado do rei Baltasar, eu, Daniel, tive uma visão, depois daquela que tinha tido no princípio."},
+  {"v": 2, "t": "Vi na visão — e, enquanto via, eu estava em Susa, a cidadela, na província de Elam —, vi na visão que eu estava junto ao rio Ulai."},
+  {"v": 3, "t": "Levantei os olhos e olhei: eis um carneiro de pé diante do rio, com dois chifres altos, um mais alto que o outro, e o mais alto cresceu por último."},
+  {"v": 4, "t": "Vi o carneiro dar chifradas para o ocidente, para o norte e para o sul; nenhum animal podia resistir-lhe nem livrar-se do seu poder; fazia o que queria e se engrandeceu."},
+  {"v": 5, "t": "Enquanto eu refletia, eis que um bode vinha do ocidente, percorrendo toda a terra sem tocar o chão; e o bode tinha um chifre imponente entre os olhos.", "np": 1},
+  {"v": 6, "t": "Chegou até o carneiro de dois chifres, que eu tinha visto de pé diante do rio, e correu contra ele com toda a força da sua fúria."},
+  {"v": 7, "t": "Eu o vi aproximar-se do carneiro; enfureceu-se contra ele, feriu o carneiro e lhe quebrou os dois chifres, e o carneiro não teve força para resistir-lhe; derrubou-o por terra e o pisou, e não houve ninguém que livrasse o carneiro do seu poder."},
+  {"v": 8, "t": "O bode se tornou muito grande; mas, quando estava no auge da sua força, o grande chifre se quebrou, e em seu lugar surgiram quatro chifres imponentes, voltados para os quatro ventos do céu.", "np": 1},
+  {"v": 9, "t": "De um deles saiu um pequeno chifre, que cresceu muito para o sul, para o oriente e para a Terra Magnífica;"},
+  {"v": 10, "t": "cresceu até o exército do céu, fez cair por terra parte desse exército e das estrelas e as pisou;"},
+  {"v": 11, "t": "chegou a engrandecer-se até contra o chefe do exército, a este foi tirado o sacrifício perpétuo, e foi derrubado o lugar do seu santuário."},
+  {"v": 12, "t": "Um exército foi posto contra o sacrifício perpétuo, por causa da transgressão; o chifre lançou a verdade por terra, agiu e prosperou."},
+  {"v": 13, "t": "Ouvi então um santo que falava, e outro santo perguntou àquele que falava: Até quando durará a visão sobre o sacrifício perpétuo, a transgressão que devasta, o santuário e o exército pisados?", "np": 1},
+  {"v": 14, "t": "Ele me respondeu: Até duas mil e trezentas tardes e manhãs; depois o santuário será restabelecido nos seus direitos."},
+  {"s": "Gabriel explica a visão"},
+  {"v": 15, "t": "Enquanto eu, Daniel, contemplava a visão e procurava compreendê-la, eis que se pôs diante de mim alguém com aparência de homem;"},
+  {"v": 16, "t": "e ouvi uma voz humana, do meio do Ulai, que gritava: Gabriel, explica a este homem a visão."},
+  {"v": 17, "t": "Ele veio para perto do lugar onde eu estava; quando chegou, fiquei aterrado e caí com o rosto por terra. Ele me disse: Compreende, filho do homem, que a visão se refere ao tempo do fim.", "np": 1},
+  {"v": 18, "t": "Enquanto ele me falava, caí desmaiado, com o rosto por terra; mas ele me tocou e me pôs de pé no lugar onde eu estava,"},
+  {"v": 19, "t": "e disse: Vou dar-te a conhecer o que acontecerá no fim da ira, pois a visão se refere ao tempo determinado do fim."},
+  {"v": 20, "t": "O carneiro que viste, com os dois chifres, são os reis da Média e da Pérsia;", "np": 1},
+  {"v": 21, "t": "o bode peludo é o rei da Grécia, e o grande chifre que estava entre os seus olhos é o primeiro rei."},
+  {"v": 22, "t": "E os quatro chifres que surgiram no lugar do que foi quebrado são quatro reinos que surgirão dessa nação, mas não com a mesma força."},
+  {"v": 23, "t": "No fim do reinado deles, quando os transgressores tiverem chegado ao cúmulo, surgirá um rei de rosto insolente, hábil em intrigas;", "np": 1},
+  {"v": 24, "t": "o seu poder crescerá, mas não por força própria; causará destruições incríveis, prosperará no que empreender, destruirá os poderosos e o povo dos santos;"},
+  {"v": 25, "t": "graças à sua astúcia, o engano prosperará nas suas mãos; ele se engrandecerá no seu coração e, com tranquilidade, destruirá muitos; e se levantará contra o Príncipe dos príncipes; mas será quebrado sem intervenção de mão humana."},
+  {"v": 26, "t": "A visão das tardes e das manhãs de que se falou é verdadeira; mas tu guarda em segredo a visão, pois se refere a dias distantes.", "np": 1},
+  {"v": 27, "t": "Eu, Daniel, fiquei esgotado e doente durante alguns dias; depois me levantei e cuidei dos negócios do rei; mas fiquei atônito com a visão, e ninguém a compreendia.", "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 2, "apos": "Susa", "texto": "Uma das capitais do reino persa, a leste da Babilônia.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 9, "texto": "A Terra Magnífica é a terra de Israel.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 11, "apos": "perpétuo", "texto": "O holocausto oferecido no templo todos os dias, de manhã e à tarde. Antíoco IV o suprimiu em 167 antes de Cristo.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n04", "v": 14, "apos": "manhãs", "texto": "Contando um sacrifício de tarde e outro de manhã, são mil cento e cinquenta dias, pouco mais de três anos. Judas Macabeu purificou o templo em dezembro de 164 antes de Cristo.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n05", "v": 21, "apos": "primeiro rei", "texto": "Alexandre Magno, que venceu os persas em 331 antes de Cristo. Depois da sua morte, o império foi dividido entre os seus generais.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}

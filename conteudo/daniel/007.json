@@ -1,0 +1,50 @@
+{
+ "livro": "daniel",
+ "cap": 7,
+ "estado": "em preparo",
+ "atualizado": "2026-12-30",
+ "trechos": [
+  {"id": "1", "titulo": "As quatro feras", "de": 1},
+  {"id": "2", "titulo": "O Ancião dos dias e o Filho do homem", "de": 9},
+  {"id": "3", "titulo": "A interpretação da visão", "de": 15}
+ ],
+ "texto": [
+  {"s": "As quatro feras"},
+  {"v": 1, "t": "No primeiro ano de Baltasar, rei da Babilônia, Daniel teve um sonho e visões que passaram pela sua cabeça, quando estava deitado; então escreveu o sonho. Eis o começo do relato:"},
+  {"v": 2, "t": "Daniel tomou a palavra e disse: Eu olhava, na minha visão noturna, e eis que os quatro ventos do céu agitavam o mar Grande,"},
+  {"v": 3, "t": "e quatro grandes feras, diferentes umas das outras, subiam do mar."},
+  {"v": 4, "t": "A primeira era como um leão e tinha asas de águia; eu olhava, até que lhe arrancaram as asas; ele foi levantado da terra e posto de pé como um homem, e lhe foi dado um coração de homem."},
+  {"v": 5, "t": "E eis outra fera, a segunda, semelhante a um urso; estava erguida de um lado e tinha três costelas na boca, entre os dentes; e lhe diziam: Levanta-te, devora muita carne."},
+  {"v": 6, "t": "Depois disso eu olhava, e eis outra fera, semelhante a um leopardo, com quatro asas de ave nas costas; a fera tinha quatro cabeças, e lhe foi dado o domínio."},
+  {"v": 7, "t": "Depois disso eu olhava, nas visões da noite, e eis uma quarta fera, terrível, espantosa e extraordinariamente forte; tinha grandes dentes de ferro, devorava, triturava e pisava com os pés o que restava; era diferente de todas as feras que eu tinha visto antes dela e tinha dez chifres.", "np": 1},
+  {"v": 8, "t": "Eu observava os chifres, e eis que outro chifre, pequeno, surgiu no meio deles, e três dos primeiros chifres foram arrancados diante dele; e eis que esse chifre tinha olhos como olhos de homem e uma boca que dizia coisas arrogantes."},
+  {"s": "O Ancião dos dias e o Filho do homem"},
+  {"v": 9, "l": ["Eu olhava,", "até que foram postos tronos,", "e um Ancião dos dias se sentou.", "A sua veste era branca como a neve,", "e os cabelos da sua cabeça, como lã pura;", "o seu trono eram chamas de fogo,", "e as suas rodas, fogo ardente."]},
+  {"v": 10, "l": ["Um rio de fogo corria", "e saía diante dele;", "milhares de milhares o serviam,", "e miríades de miríades estavam de pé diante dele:", "o tribunal se assentou,", "e os livros foram abertos."], "np": 1},
+  {"v": 11, "t": "Eu olhava então, por causa do ruído das palavras arrogantes que o chifre dizia; e vi que a fera foi morta, o seu corpo destruído e entregue ao fogo para ser queimado;", "np": 1},
+  {"v": 12, "t": "também às outras feras foi tirado o domínio, mas lhes foi concedido prolongar a vida até um tempo determinado."},
+  {"v": 13, "l": ["Eu olhava, nas visões da noite,", "e eis que, com as nuvens do céu,", "vinha um como Filho de homem;", "chegou até o Ancião dos dias", "e foi levado à sua presença;"], "np": 1},
+  {"v": 14, "l": ["e lhe foram dados o domínio, a glória e o reino;", "todos os povos, nações e línguas", "o serviram:", "o seu domínio é um domínio eterno,", "que não passará,", "e o seu reino jamais será destruído."], "np": 1},
+  {"s": "A interpretação da visão"},
+  {"v": 15, "t": "O meu espírito estremeceu; eu, Daniel, fiquei aterrado com isso, e as visões que passaram pela minha cabeça me perturbaram."},
+  {"v": 16, "t": "Aproximei-me de um dos que estavam ali de pé e lhe perguntei o que significava tudo aquilo; ele me respondeu e me deu a interpretação das coisas:"},
+  {"v": 17, "t": "Estas quatro grandes feras são quatro reis que surgirão da terra;"},
+  {"v": 18, "t": "mas os santos do Altíssimo receberão o reino e o possuirão para sempre, pelos séculos dos séculos."},
+  {"v": 19, "t": "Depois quis saber com exatidão o que significava a quarta fera, que era tão diferente de todas as outras, extremamente terrível, com dentes de ferro e garras de bronze, que devorava, triturava e pisava com os pés o que restava,", "np": 1},
+  {"v": 20, "t": "e os dez chifres que tinha na cabeça, e o outro chifre que tinha surgido, diante do qual tinham caído três chifres, o chifre que tinha olhos e uma boca que dizia coisas arrogantes, e que parecia maior que os outros."},
+  {"v": 21, "t": "Eu olhava, e eis que esse chifre fazia guerra contra os santos e os vencia,"},
+  {"v": 22, "t": "até que veio o Ancião dos dias e foi feita justiça aos santos do Altíssimo; e chegou o tempo em que os santos possuíram o reino."},
+  {"v": 23, "t": "Ele me disse assim: A quarta fera é um quarto reino, que haverá na terra, diferente de todos os reinos; devorará toda a terra, a pisará e a triturará.", "np": 1},
+  {"v": 24, "t": "Os dez chifres são dez reis que surgirão desse reino; e outro surgirá depois deles, diferente dos anteriores, e abaterá três reis;"},
+  {"v": 25, "t": "proferirá palavras contra o Altíssimo, oprimirá os santos do Altíssimo e pensará em mudar os tempos e a lei; e os santos serão entregues nas suas mãos por um tempo, dois tempos e metade de um tempo."},
+  {"v": 26, "t": "Mas o tribunal se assentará, e lhe tirarão o domínio, para que seja destruído e aniquilado para sempre;"},
+  {"v": 27, "t": "e o reino, o domínio e a grandeza de todos os reinos que há debaixo do céu serão dados ao povo dos santos do Altíssimo, cujo reino é um reino eterno, e todos os soberanos o servirão e lhe obedecerão."},
+  {"v": 28, "t": "Aqui termina o relato. Eu, Daniel, fiquei muito perturbado com os meus pensamentos, e o meu rosto mudou de cor; mas guardei tudo isso no coração.", "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 8, "apos": "pequeno", "texto": "Costuma ser identificado com Antíoco IV Epífanes, rei grego da Síria, que perseguiu os judeus e profanou o templo entre 167 e 164 antes de Cristo.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 13, "apos": "homem", "texto": "Jesus tomou para si este título e repetiu estas palavras diante do sumo sacerdote (Mc 14,62).", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 25, "texto": "Três anos e meio, mais ou menos o tempo que durou a perseguição de Antíoco.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}
