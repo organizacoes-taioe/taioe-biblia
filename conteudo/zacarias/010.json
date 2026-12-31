@@ -1,0 +1,30 @@
+{
+ "livro": "zacarias",
+ "cap": 10,
+ "estado": "em preparo",
+ "atualizado": "2026-12-31",
+ "trechos": [
+  {"id": "1", "titulo": "Um rebanho sem pastor", "de": 1},
+  {"id": "2", "titulo": "O Senhor visita o seu rebanho", "de": 3}
+ ],
+ "texto": [
+  {"s": "Um rebanho sem pastor"},
+  {"v": 1, "l": ["Pedi ao Senhor a chuva", "no tempo da chuva da primavera.", "O Senhor faz os relâmpagos", "e lhes dará chuvas abundantes,", "a cada um, a erva no campo."]},
+  {"v": 2, "l": ["Pois os terafins dizem coisas vãs,", "os adivinhos veem mentiras", "e contam sonhos enganosos,", "dão consolos vazios;", "por isso o povo vagueia como um rebanho,", "sofre, porque não tem pastor."]},
+  {"s": "O Senhor visita o seu rebanho"},
+  {"v": 3, "l": ["Contra os pastores se inflamou a minha ira,", "e castigarei os bodes;", "pois o Senhor dos exércitos visita", "o seu rebanho, a casa de Judá,", "e fará dele o seu cavalo de honra", "na batalha."]},
+  {"v": 4, "l": ["Dele sairá a pedra angular,", "dele a estaca da tenda,", "dele o arco de guerra,", "dele sairão todos os chefes juntos."], "np": 1},
+  {"v": 5, "l": ["Serão como valentes", "que pisam a lama das ruas na batalha;", "combaterão, porque o Senhor está com eles,", "e os cavaleiros ficarão envergonhados."]},
+  {"v": 6, "l": ["Fortalecerei a casa de Judá", "e salvarei a casa de José;", "eu os farei voltar, porque tenho compaixão deles,", "e serão como se eu não os tivesse rejeitado,", "pois eu sou o Senhor, seu Deus, e os ouvirei."], "np": 1},
+  {"v": 7, "l": ["Os de Efraim serão como valentes,", "e o seu coração se alegrará como pelo vinho;", "os seus filhos verão e se alegrarão,", "e o seu coração exultará no Senhor."]},
+  {"v": 8, "l": ["Assobiarei para eles e os reunirei,", "porque os resgatei;", "e serão numerosos como antes."], "np": 1},
+  {"v": 9, "l": ["Eu os semearei entre os povos,", "mas de longe se lembrarão de mim;", "viverão com os seus filhos e voltarão."]},
+  {"v": 10, "l": ["Eu os farei voltar da terra do Egito", "e os reunirei da Assíria;", "eu os levarei à terra de Galaad e do Líbano,", "e não haverá lugar bastante para eles."]},
+  {"v": 11, "l": ["Ele atravessará o mar da angústia,", "ferirá as ondas do mar,", "e todas as profundezas do Nilo secarão;", "o orgulho da Assíria será abatido,", "e o cetro do Egito se afastará."], "np": 1},
+  {"v": 12, "l": ["Eu os fortalecerei no Senhor,", "e eles andarão no seu nome,", "oráculo do Senhor."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 2, "apos": "terafins", "texto": "Ídolos domésticos, consultados para conhecer o futuro.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}

@@ -1,0 +1,40 @@
+{
+ "livro": "zacarias",
+ "cap": 11,
+ "estado": "em preparo",
+ "atualizado": "2026-12-31",
+ "trechos": [
+  {"id": "1", "titulo": "Lamento sobre os cedros abatidos", "de": 1},
+  {"id": "2", "titulo": "Os dois cajados e as trinta moedas", "de": 4},
+  {"id": "3", "titulo": "O pastor insensato", "de": 15}
+ ],
+ "texto": [
+  {"s": "Lamento sobre os cedros abatidos"},
+  {"v": 1, "l": ["Abre, Líbano, as tuas portas,", "e que o fogo devore os teus cedros."]},
+  {"v": 2, "l": ["Geme, cipreste, porque o cedro caiu,", "porque os magníficos foram devastados;", "gemei, carvalhos de Basã,", "porque a floresta impenetrável foi abatida."], "np": 1},
+  {"v": 3, "l": ["Ouve-se o lamento dos pastores,", "porque a sua glória foi devastada;", "ouve-se o rugido dos leões,", "porque foi devastado o orgulho do Jordão."], "np": 1},
+  {"s": "Os dois cajados e as trinta moedas"},
+  {"v": 4, "t": "Assim diz o Senhor, meu Deus: Apascenta as ovelhas destinadas ao matadouro,"},
+  {"v": 5, "t": "que os seus compradores matam sem remorso, enquanto os que as vendem dizem: Bendito seja o Senhor, fiquei rico! E os seus pastores não têm pena delas."},
+  {"v": 6, "t": "Pois eu não terei mais pena dos habitantes da terra, oráculo do Senhor; eis que entregarei os homens cada um nas mãos do seu próximo e nas mãos do seu rei; eles devastarão a terra, e eu não os livrarei das suas mãos."},
+  {"v": 7, "t": "Apascentei, pois, as ovelhas destinadas ao matadouro, os pobres do rebanho. Tomei dois cajados: a um chamei Graça e ao outro chamei União; e apascentei o rebanho.", "np": 1},
+  {"v": 8, "t": "Num só mês eliminei três pastores; perdi a paciência com eles, e eles também se cansaram de mim."},
+  {"v": 9, "t": "E eu disse: Não vos apascentarei mais. A que tem de morrer, que morra; a que tem de ser eliminada, que seja eliminada; e as que restarem, que se devorem umas às outras."},
+  {"v": 10, "t": "Tomei o meu cajado chamado Graça e o quebrei, para romper a aliança que eu tinha feito com todos os povos."},
+  {"v": 11, "t": "Naquele dia ela foi rompida; e os pobres do rebanho, que me observavam, reconheceram que era palavra do Senhor."},
+  {"v": 12, "t": "Então lhes disse: Se vos parece bem, pagai-me o meu salário; se não, deixai-o. E pesaram o meu salário: trinta moedas de prata.", "np": 1},
+  {"v": 13, "t": "E o Senhor me disse: Lança-o ao oleiro, esse belo preço em que fui avaliado por eles. Tomei as trinta moedas de prata e as lancei ao oleiro, na casa do Senhor."},
+  {"v": 14, "t": "Depois quebrei o meu segundo cajado, chamado União, para romper a fraternidade entre Judá e Israel.", "np": 1},
+  {"s": "O pastor insensato"},
+  {"v": 15, "l": ["E o Senhor me disse:", "Toma ainda o equipamento de um pastor insensato;"]},
+  {"v": 16, "l": ["pois eis que vou suscitar na terra um pastor", "que não cuidará da ovelha que se perde,", "não buscará a extraviada,", "não curará a ferida", "nem sustentará a que está de pé,", "mas comerá a carne das gordas", "e lhes arrancará os cascos."]},
+  {"v": 17, "l": ["Ai do pastor insensato,", "que abandona o rebanho!", "A espada sobre o seu braço", "e sobre o seu olho direito!", "Que o seu braço fique completamente seco,", "e o seu olho direito, totalmente cego!"], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 3, "apos": "Jordão", "texto": "A mata densa das margens do Jordão, onde viviam leões.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 4, "texto": "O profeta faz, em gestos, o papel do Senhor, pastor rejeitado pelo seu povo.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 12, "apos": "prata", "texto": "O preço de um escravo (Ex 21,32), e a quantia que Judas recebeu para entregar Jesus (Mt 26,15).", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n04", "v": 13, "apos": "Senhor", "texto": "Com as moedas que Judas devolveu ao templo, os sacerdotes compraram o campo do oleiro (Mt 27,3-10).", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}

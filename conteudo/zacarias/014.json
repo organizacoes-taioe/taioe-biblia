@@ -1,0 +1,46 @@
+{
+ "livro": "zacarias",
+ "cap": 14,
+ "estado": "em preparo",
+ "atualizado": "2026-12-31",
+ "trechos": [
+  {"id": "1", "titulo": "O Senhor no monte das Oliveiras", "de": 1},
+  {"id": "2", "titulo": "As águas vivas de Jerusalém", "de": 6},
+  {"id": "3", "titulo": "O castigo das nações", "de": 12},
+  {"id": "4", "titulo": "Todas as nações subirão a Jerusalém", "de": 16}
+ ],
+ "texto": [
+  {"s": "O Senhor no monte das Oliveiras"},
+  {"v": 1, "t": "Eis que vem um dia do Senhor, em que os teus despojos serão repartidos no meio de ti."},
+  {"v": 2, "t": "Reunirei todas as nações contra Jerusalém para a batalha; a cidade será tomada, as casas saqueadas e as mulheres violentadas; metade da cidade irá para o exílio, mas o resto do povo não será expulso da cidade."},
+  {"v": 3, "t": "Então o Senhor sairá e combaterá contra essas nações, como combate no dia da batalha.", "np": 1},
+  {"v": 4, "t": "Naquele dia os seus pés pousarão sobre o monte das Oliveiras, que fica diante de Jerusalém, a oriente; e o monte das Oliveiras se fenderá ao meio, de oriente a ocidente, formando um vale muito grande; metade do monte se afastará para o norte, e a outra metade para o sul."},
+  {"v": 5, "t": "E fugireis pelo vale dos meus montes, pois o vale dos montes chegará até Asal; fugireis como fugistes do terremoto no tempo de Ozias, rei de Judá; e o Senhor, meu Deus, virá, e todos os santos com ele."},
+  {"s": "As águas vivas de Jerusalém"},
+  {"v": 6, "t": "Naquele dia não haverá luz, mas frio e gelo;"},
+  {"v": 7, "t": "será um dia único, conhecido do Senhor, nem dia nem noite; e ao entardecer haverá luz."},
+  {"v": 8, "t": "Naquele dia águas vivas sairão de Jerusalém, metade para o mar oriental e metade para o mar ocidental; correrão no verão e no inverno.", "np": 1},
+  {"v": 9, "t": "O Senhor será rei sobre toda a terra; naquele dia o Senhor será único, e único será o seu nome."},
+  {"v": 10, "t": "Toda a terra se transformará em planície, desde Gaba até Remon, ao sul de Jerusalém; e Jerusalém será elevada e habitada no seu lugar, desde a porta de Benjamim até o lugar da Primeira Porta e até a porta do Ângulo, e desde a torre de Hananeel até os lagares do rei.", "np": 1},
+  {"v": 11, "t": "Habitarão nela, e não haverá mais anátema; Jerusalém habitará em segurança."},
+  {"s": "O castigo das nações"},
+  {"v": 12, "t": "Esta será a praga com que o Senhor ferirá todos os povos que combateram contra Jerusalém: a carne de cada um apodrecerá enquanto ainda estiver de pé, os seus olhos apodrecerão nas órbitas, e a sua língua apodrecerá na boca."},
+  {"v": 13, "t": "Naquele dia haverá entre eles um grande pânico, enviado pelo Senhor; cada um agarrará a mão do seu próximo e levantará a mão contra ele."},
+  {"v": 14, "t": "Também Judá combaterá em Jerusalém; e serão reunidas as riquezas de todas as nações ao redor: ouro, prata e roupas em grande quantidade."},
+  {"v": 15, "t": "Uma praga semelhante atingirá os cavalos, os mulos, os camelos, os jumentos e todos os animais que estiverem naqueles acampamentos."},
+  {"s": "Todas as nações subirão a Jerusalém"},
+  {"v": 16, "t": "Todos os que restarem de todas as nações que vieram contra Jerusalém subirão ano após ano para adorar o Rei, o Senhor dos exércitos, e para celebrar a festa das Tendas."},
+  {"v": 17, "t": "E acontecerá: as famílias da terra que não subirem a Jerusalém para adorar o Rei, o Senhor dos exércitos, não terão chuva."},
+  {"v": 18, "t": "E, se a família do Egito não subir nem vier, cairá sobre ela a praga com que o Senhor fere as nações que não sobem para celebrar a festa das Tendas."},
+  {"v": 19, "t": "Este será o castigo do Egito e o castigo de todas as nações que não subirem para celebrar a festa das Tendas."},
+  {"v": 20, "t": "Naquele dia, até nas campainhas dos cavalos estará escrito: Consagrado ao Senhor; e as panelas da casa do Senhor serão como as taças diante do altar.", "np": 1},
+  {"v": 21, "t": "Toda panela em Jerusalém e em Judá será consagrada ao Senhor dos exércitos; todos os que oferecerem sacrifícios virão, as tomarão e cozinharão nelas; e naquele dia não haverá mais mercador na casa do Senhor dos exércitos."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 8, "apos": "ocidental", "texto": "O mar oriental é o mar Morto; o ocidental, o Mediterrâneo.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 16, "apos": "Tendas", "texto": "A festa do fim das colheitas, no outono, quando se esperava a volta das chuvas.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 18, "texto": "O Egito dependia das cheias do Nilo, e não da chuva; por isso recebe outro castigo.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n04", "v": 20, "apos": "Consagrado", "texto": "As palavras gravadas na lâmina de ouro que o sumo sacerdote levava na fronte (Ex 28,36).", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}

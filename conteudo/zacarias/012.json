@@ -1,0 +1,47 @@
+{
+ "livro": "zacarias",
+ "cap": 12,
+ "estado": "em preparo",
+ "atualizado": "2026-12-31",
+ "trechos": [
+  {"id": "1", "titulo": "Jerusalém, pedra pesada para as nações", "de": 1},
+  {"id": "2", "titulo": "O luto por aquele que traspassaram", "de": 9}
+ ],
+ "texto": [
+  {"s": "Jerusalém, pedra pesada para as nações"},
+  {"v": 1, "t": "Oráculo. Palavra do Senhor sobre Israel e sobre Judá. Oráculo do Senhor, que estendeu o céu, fundou a terra e formou o espírito do homem dentro dele:"},
+  {"v": 2, "t": "Eis que farei de Jerusalém uma taça de vertigem para todos os povos ao redor; e também Judá estará no cerco contra Jerusalém.", "np": 1},
+  {"v": 3, "t": "Naquele dia acontecerá: farei de Jerusalém uma pedra pesada para todos os povos; todos os que a levantarem ficarão feridos, e todas as nações da terra se reunirão contra ela."},
+  {"v": 4, "t": "Naquele dia, oráculo do Senhor, ferirei de espanto todos os cavalos, e de loucura os seus cavaleiros; mas sobre a casa de Judá abrirei os meus olhos, e ferirei de cegueira todos os cavalos dos povos.", "np": 1},
+  {"v": 5, "t": "E os chefes de Judá dirão no seu coração: Os habitantes de Jerusalém são a minha força, no Senhor dos exércitos, seu Deus."},
+  {"v": 6, "t": "Naquele dia farei dos chefes de Judá como um braseiro no meio da lenha e como uma tocha acesa no meio do feno; eles devorarão, à direita e à esquerda, todos os povos ao redor, e Jerusalém será de novo habitada no seu lugar, em Jerusalém.", "np": 1},
+  {"v": 7, "t": "O Senhor salvará primeiro as tendas de Judá, para que a glória da casa de Davi e a glória dos habitantes de Jerusalém não se levantem acima de Judá."},
+  {"v": 8, "t": "Naquele dia o Senhor protegerá os habitantes de Jerusalém; e o que tropeçar entre eles, naquele dia, será como Davi, e a casa de Davi será como Deus, como o anjo do Senhor diante deles.", "np": 1},
+  {"s": "O luto por aquele que traspassaram"},
+  {"v": 9, "t": "Naquele dia acontecerá: procurarei destruir todas as nações que vierem contra Jerusalém;"},
+  {"v": 10, "t": "e derramarei sobre a casa de Davi e sobre os habitantes de Jerusalém um espírito de graça e de súplica; eles olharão para mim, a quem traspassaram, e o chorarão como se chora um filho único, e o lamentarão como se lamenta um primogênito."},
+  {"v": 11, "t": "Naquele dia haverá grande lamentação em Jerusalém, como a lamentação de Adad-Remon na planície de Meguido;", "np": 1},
+  {"v": 12, "l": ["e a terra ficará de luto, cada família à parte:", "a família da casa de Davi à parte,", "e as suas mulheres à parte;", "a família da casa de Natã à parte,", "e as suas mulheres à parte;"]},
+  {"v": 13, "l": ["a família da casa de Levi à parte,", "e as suas mulheres à parte;", "a família de Semei à parte,", "e as suas mulheres à parte;"]},
+  {"v": 14, "l": ["todas as outras famílias, cada família à parte,", "e as suas mulheres à parte."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 10, "apos": "traspassaram", "texto": "São João vê cumprida esta palavra quando o soldado abre com a lança o lado de Jesus na cruz (Jo 19,37).", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 11, "apos": "Meguido", "texto": "Talvez o luto pelo rei Josias, morto em Meguido (2Cr 35,22-25).", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {},
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "zc-12-10-olharao-para-mim",
+    "ref": "Zc 12,10",
+    "titulo": "Zc 12,10: «olharão para mim, a quem traspassaram» ou uma pausa depois de «mim»?",
+    "contexto": "Quem fala é o Senhor. O hebraico diz «olharão para mim, a quem traspassaram, e o chorarão»: Deus mesmo é traspassado, e logo se fala dele como de outro. A Nova Vulgata e o lecionário separam as frases, e o traspassado fica sendo outra pessoa. São João cita: «Olharão para aquele que traspassaram» (Jo 19,37).",
+    "opcoes": [
+     {"id": "a", "texto": "«eles olharão para mim, a quem traspassaram, e o chorarão como se chora um filho único»", "nota": "Segue o hebraico e a Vulgata; os Padres veem aqui o próprio Deus traspassado na cruz.", "recomendada": true},
+     {"id": "b", "texto": "«eles olharão para mim. Aquele que traspassaram, eles o chorarão como se chora um filho único»", "nota": "Frase mais fácil, como a Nova Vulgata; perde a força de ser o Senhor quem diz «a mim traspassaram»."}
+    ]
+   }
+  ]
+ }
+}
