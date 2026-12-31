@@ -1,0 +1,47 @@
+{
+ "livro": "mateus",
+ "cap": 1,
+ "estado": "em preparo",
+ "atualizado": "2026-12-31",
+ "trechos": [
+  {"id": "1", "titulo": "A genealogia de Jesus", "de": 1},
+  {"id": "2", "titulo": "O anúncio a José", "de": 18}
+ ],
+ "texto": [
+  {"s": "A genealogia de Jesus"},
+  {"v": 1, "t": "Livro da origem de Jesus Cristo, filho de Davi, filho de Abraão."},
+  {"v": 2, "t": "Abraão gerou Isaac; Isaac gerou Jacó; Jacó gerou Judá e seus irmãos;", "np": 1},
+  {"v": 3, "t": "Judá gerou Farés e Zara, de Tamar; Farés gerou Esrom; Esrom gerou Aram;"},
+  {"v": 4, "t": "Aram gerou Aminadab; Aminadab gerou Naasson; Naasson gerou Salmon;"},
+  {"v": 5, "t": "Salmon gerou Booz, de Raab; Booz gerou Obed, de Rute; Obed gerou Jessé;"},
+  {"v": 6, "t": "Jessé gerou o rei Davi. Davi gerou Salomão, da que fora mulher de Urias;", "np": 1},
+  {"v": 7, "t": "Salomão gerou Roboão; Roboão gerou Abias; Abias gerou Asaf;"},
+  {"v": 8, "t": "Asa gerou Josafá; Josafá gerou Jorão; Jorão gerou Ozias;"},
+  {"v": 9, "t": "Ozias gerou Joatão; Joatão gerou Acaz; Acaz gerou Ezequias;"},
+  {"v": 10, "t": "Ezequias gerou Manassés; Manassés gerou Amon; Amon gerou Josias;"},
+  {"v": 11, "t": "Josias gerou Jeconias e seus irmãos, no tempo da deportação para a Babilônia."},
+  {"v": 12, "t": "Depois da deportação para a Babilônia, Jeconias gerou Salatiel; Salatiel gerou Zorobabel;", "np": 1},
+  {"v": 13, "t": "Zorobabel gerou Abiud; Abiud gerou Eliaquim; Eliaquim gerou Azor;"},
+  {"v": 14, "t": "Azor gerou Sadoc; Sadoc gerou Aquim; Aquim gerou Eliud;"},
+  {"v": 15, "t": "Eliud gerou Eleazar; Eleazar gerou Matã; Matã gerou Jacó;"},
+  {"v": 16, "t": "Jacó gerou José, o esposo de Maria, da qual nasceu Jesus, que é chamado Cristo."},
+  {"v": 17, "t": "Assim, todas as gerações desde Abraão até Davi são catorze gerações; desde Davi até a deportação para a Babilônia, catorze gerações; e desde a deportação para a Babilônia até Cristo, catorze gerações.", "np": 1},
+  {"s": "O anúncio a José"},
+  {"v": 18, "t": "A origem de Jesus Cristo foi assim: Maria, sua mãe, estava desposada com José; antes de viverem juntos, achou-se grávida por obra do Espírito Santo."},
+  {"v": 19, "t": "José, seu esposo, sendo justo e não querendo expô-la publicamente, resolveu deixá-la em segredo."},
+  {"v": 20, "t": "Enquanto pensava nisso, eis que um anjo do Senhor apareceu a ele em sonho, dizendo: José, filho de Davi, não temas receber Maria, tua esposa, pois o que nela foi gerado vem do Espírito Santo.", "np": 1},
+  {"v": 21, "t": "Ela dará à luz um filho, e tu o chamarás Jesus, porque ele salvará o seu povo dos seus pecados."},
+  {"v": 22, "t": "Tudo isso aconteceu para que se cumprisse o que o Senhor dissera pelo profeta:", "np": 1},
+  {"v": 23, "t": "«Eis que a virgem conceberá e dará à luz um filho, e o chamarão Emanuel», que significa: Deus conosco."},
+  {"v": 24, "t": "Despertando do sono, José fez como o anjo do Senhor ordenara e recebeu a sua esposa.", "np": 1},
+  {"v": 25, "t": "E não a conhecia, até que ela deu à luz um filho; e ele o chamou Jesus."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 6, "apos": "Urias", "texto": "É Betsabé (2Sm 11). Com Tamar, Raab e Rute, são quatro as mulheres lembradas antes de Maria, coisa rara numa genealogia antiga.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 11, "apos": "Babilônia", "texto": "No começo do século VI a.C., os babilônios tomaram Jerusalém e levaram o povo de Judá para o exílio.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 18, "apos": "José", "texto": "Entre os judeus, os desposados já eram marido e mulher perante a Lei, embora ela ainda vivesse na casa do pai.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n04", "v": 21, "apos": "Jesus", "texto": "Em hebraico, o nome Jesus quer dizer «o Senhor salva».", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n05", "v": 25, "apos": "filho", "texto": "«Até que» diz só o que houve antes do parto, sem nada afirmar do que veio depois. A Igreja professa que Maria permaneceu sempre virgem.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}

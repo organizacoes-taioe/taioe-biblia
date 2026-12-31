@@ -1,0 +1,47 @@
+{
+ "livro": "mateus",
+ "cap": 2,
+ "estado": "em preparo",
+ "atualizado": "2026-12-31",
+ "trechos": [
+  {"id": "1", "titulo": "A adoração dos magos", "de": 1},
+  {"id": "2", "titulo": "A fuga para o Egito e a morte dos inocentes", "de": 13},
+  {"id": "3", "titulo": "A volta para Nazaré", "de": 19}
+ ],
+ "texto": [
+  {"s": "A adoração dos magos"},
+  {"v": 1, "t": "Tendo Jesus nascido em Belém da Judeia, nos dias do rei Herodes, eis que magos vindos do oriente chegaram a Jerusalém,"},
+  {"v": 2, "t": "dizendo: Onde está o rei dos judeus que acaba de nascer? Vimos a sua estrela no oriente e viemos adorá-lo."},
+  {"v": 3, "t": "Ao ouvir isso, o rei Herodes perturbou-se, e toda Jerusalém com ele;", "np": 1},
+  {"v": 4, "t": "e, reunindo todos os sumos sacerdotes e os escribas do povo, perguntava a eles onde havia de nascer o Cristo."},
+  {"v": 5, "t": "Eles responderam: Em Belém da Judeia, pois assim está escrito pelo profeta:"},
+  {"v": 6, "t": "E tu, Belém, terra de Judá, de modo algum és a menor entre os chefes de Judá, porque de ti sairá um chefe que apascentará Israel, meu povo."},
+  {"v": 7, "t": "Então Herodes chamou os magos em segredo e averiguou com eles o tempo em que a estrela aparecera;", "np": 1},
+  {"v": 8, "t": "e, enviando-os a Belém, disse: Ide e informai-vos com exatidão sobre o menino; quando o encontrardes, avisai-me, para que eu também vá adorá-lo."},
+  {"v": 9, "t": "Depois de ouvirem o rei, partiram; e eis que a estrela que tinham visto no oriente ia adiante deles, até parar sobre o lugar onde estava o menino.", "np": 1},
+  {"v": 10, "t": "Ao verem a estrela, alegraram-se com grandíssima alegria."},
+  {"v": 11, "t": "Entrando na casa, viram o menino com Maria, sua mãe; prostrando-se, adoraram-no; e, abrindo os seus tesouros, ofereceram a ele presentes: ouro, incenso e mirra.", "np": 1},
+  {"v": 12, "t": "Avisados em sonho para não voltarem a Herodes, retiraram-se por outro caminho para a sua região."},
+  {"s": "A fuga para o Egito e a morte dos inocentes"},
+  {"v": 13, "t": "Depois que eles partiram, eis que um anjo do Senhor apareceu em sonho a José, dizendo: Levanta-te, toma o menino e sua mãe, foge para o Egito e fica lá até que eu te diga, porque Herodes vai procurar o menino para matá-lo."},
+  {"v": 14, "t": "Ele levantou-se, tomou de noite o menino e sua mãe e retirou-se para o Egito,"},
+  {"v": 15, "t": "onde ficou até a morte de Herodes, para que se cumprisse o que o Senhor dissera pelo profeta: Do Egito chamei o meu filho."},
+  {"v": 16, "t": "Então Herodes, vendo que fora enganado pelos magos, irritou-se profundamente e mandou matar todos os meninos de Belém e de todo o seu território, de dois anos para baixo, conforme o tempo que averiguara com os magos.", "np": 1},
+  {"v": 17, "t": "Cumpriu-se então o que fora dito pelo profeta Jeremias:", "np": 1},
+  {"v": 18, "t": "Uma voz se ouviu em Ramá, pranto e grande lamento: é Raquel que chora os seus filhos e não quer ser consolada, porque já não existem."},
+  {"s": "A volta para Nazaré"},
+  {"v": 19, "t": "Morto Herodes, eis que um anjo do Senhor apareceu em sonho a José, no Egito,"},
+  {"v": 20, "t": "dizendo: Levanta-te, toma o menino e sua mãe e vai para a terra de Israel, pois morreram os que atentavam contra a vida do menino."},
+  {"v": 21, "t": "Ele levantou-se, tomou o menino e sua mãe e entrou na terra de Israel."},
+  {"v": 22, "t": "Mas, ouvindo que Arquelau reinava na Judeia em lugar de Herodes, seu pai, teve medo de ir para lá; avisado em sonho, retirou-se para a região da Galileia", "np": 1},
+  {"v": 23, "t": "e foi morar numa cidade chamada Nazaré, para que se cumprisse o que fora dito pelos profetas: Será chamado Nazareno."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Herodes", "texto": "Herodes, o Grande, que governava a Judeia sob o domínio de Roma.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 1, "apos": "magos", "texto": "Sábios do oriente que estudavam os astros. O Evangelho não diz quantos eram.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 18, "apos": "Raquel", "texto": "Raquel, mulher de Jacó, é a mãe de José e de Benjamim. Foi sepultada perto de Belém (Gn 35,19).", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n04", "v": 22, "apos": "Arquelau", "texto": "Filho de Herodes, conhecido pela crueldade.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n05", "v": 23, "apos": "Nazareno", "texto": "A frase não se acha tal e qual em nenhum profeta. Muitos veem nela uma alusão ao «rebento» de Jessé (Is 11,1), que em hebraico soa parecido com Nazaré.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}

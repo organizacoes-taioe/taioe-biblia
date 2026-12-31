@@ -1,0 +1,112 @@
+{
+ "livro": "mateus",
+ "cap": 5,
+ "estado": "em preparo",
+ "atualizado": "2026-12-31",
+ "trechos": [
+  {"id": "1", "titulo": "As bem-aventuranças", "de": 1},
+  {"id": "2", "titulo": "O sal da terra e a luz do mundo", "de": 13},
+  {"id": "3", "titulo": "Jesus cumpre a Lei", "de": 17},
+  {"id": "4", "titulo": "A ira e a reconciliação", "de": 21},
+  {"id": "5", "titulo": "O adultério e o repúdio", "de": 27},
+  {"id": "6", "titulo": "Os juramentos", "de": 33},
+  {"id": "7", "titulo": "A outra face", "de": 38},
+  {"id": "8", "titulo": "O amor aos inimigos", "de": 43}
+ ],
+ "texto": [
+  {"s": "As bem-aventuranças"},
+  {"v": 1, "t": "Vendo as multidões, subiu ao monte; e, tendo-se sentado, os seus discípulos aproximaram-se dele."},
+  {"v": 2, "t": "E, abrindo a boca, ensinava-os, dizendo:"},
+  {"v": 3, "t": "Bem-aventurados os pobres em espírito, porque deles é o Reino dos céus.", "np": 1},
+  {"v": 4, "t": "Bem-aventurados os que choram, porque serão consolados."},
+  {"v": 5, "t": "Bem-aventurados os mansos, porque possuirão a terra."},
+  {"v": 6, "t": "Bem-aventurados os que têm fome e sede da justiça, porque serão saciados."},
+  {"v": 7, "t": "Bem-aventurados os misericordiosos, porque alcançarão misericórdia."},
+  {"v": 8, "t": "Bem-aventurados os puros de coração, porque verão a Deus."},
+  {"v": 9, "t": "Bem-aventurados os que promovem a paz, porque serão chamados filhos de Deus."},
+  {"v": 10, "t": "Bem-aventurados os que sofrem perseguição por causa da justiça, porque deles é o Reino dos céus."},
+  {"v": 11, "t": "Bem-aventurados sois quando vos injuriarem e perseguirem e, mentindo, disserem todo mal contra vós por minha causa.", "np": 1},
+  {"v": 12, "t": "Alegrai-vos e exultai, porque é grande a vossa recompensa nos céus; pois assim perseguiram os profetas que vieram antes de vós."},
+  {"s": "O sal da terra e a luz do mundo"},
+  {"v": 13, "t": "Vós sois o sal da terra. Se o sal perder o sabor, com que se há de salgar? Para nada mais presta, senão para ser lançado fora e pisado pelos homens."},
+  {"v": 14, "t": "Vós sois a luz do mundo. Não se pode esconder uma cidade situada sobre um monte.", "np": 1},
+  {"v": 15, "t": "Nem se acende uma lâmpada para a pôr debaixo de uma vasilha, mas sobre o candeeiro, e ela ilumina todos os que estão em casa."},
+  {"v": 16, "t": "Assim brilhe a vossa luz diante dos homens, para que vejam as vossas boas obras e glorifiquem o vosso Pai que está nos céus."},
+  {"s": "Jesus cumpre a Lei"},
+  {"v": 17, "t": "Não penseis que vim revogar a Lei ou os Profetas; não vim revogar, mas dar cumprimento."},
+  {"v": 18, "t": "Pois em verdade vos digo: até que passem o céu e a terra, não passará da Lei um só i nem um só til, sem que tudo se cumpra."},
+  {"v": 19, "t": "Portanto, quem violar um só destes mandamentos, mesmo dos menores, e assim ensinar aos homens, será chamado o menor no Reino dos céus; mas quem os praticar e ensinar, esse será chamado grande no Reino dos céus."},
+  {"v": 20, "t": "Pois eu vos digo: se a vossa justiça não exceder a dos escribas e fariseus, não entrareis no Reino dos céus.", "np": 1},
+  {"s": "A ira e a reconciliação"},
+  {"v": 21, "t": "Ouvistes que foi dito aos antigos: Não matarás; e quem matar será réu de julgamento."},
+  {"v": 22, "t": "Eu, porém, vos digo: todo o que se irar contra o seu irmão será réu de julgamento; quem disser ao seu irmão: «Raca», será réu diante do Sinédrio; e quem lhe disser: «Louco», será réu da geena do fogo."},
+  {"v": 23, "t": "Portanto, se estiveres apresentando a tua oferta ao altar e ali te lembrares de que o teu irmão tem alguma coisa contra ti,", "np": 1},
+  {"v": 24, "t": "deixa ali a tua oferta diante do altar e vai primeiro reconciliar-te com o teu irmão; depois vem e apresenta a tua oferta."},
+  {"v": 25, "t": "Entra em acordo depressa com o teu adversário, enquanto estás com ele no caminho, para que o adversário não te entregue ao juiz, e o juiz ao guarda, e sejas lançado na prisão.", "np": 1},
+  {"v": 26, "t": "Em verdade te digo: não sairás dali enquanto não pagares o último centavo."},
+  {"s": "O adultério e o repúdio"},
+  {"v": 27, "t": "Ouvistes que foi dito: Não cometerás adultério."},
+  {"v": 28, "t": "Eu, porém, vos digo: todo o que olha para uma mulher desejando-a já cometeu adultério com ela no seu coração."},
+  {"v": 29, "t": "Se o teu olho direito te escandaliza, arranca-o e lança-o fora de ti; pois te convém que se perca um dos teus membros, e não que todo o teu corpo seja lançado na geena.", "np": 1},
+  {"v": 30, "t": "E, se a tua mão direita te escandaliza, corta-a e lança-a fora de ti; pois te convém que se perca um dos teus membros, e não que todo o teu corpo vá para a geena."},
+  {"v": 31, "t": "Foi dito também: Quem repudiar a sua mulher, dê a ela carta de repúdio.", "np": 1},
+  {"v": 32, "t": "Eu, porém, vos digo: todo o que repudia a sua mulher, exceto no caso de união ilegítima, a expõe ao adultério; e quem casar com a repudiada comete adultério."},
+  {"s": "Os juramentos"},
+  {"v": 33, "t": "Ouvistes ainda que foi dito aos antigos: Não jurarás falso, mas cumprirás ao Senhor os teus juramentos."},
+  {"v": 34, "t": "Eu, porém, vos digo: não jureis de modo algum: nem pelo céu, porque é o trono de Deus;"},
+  {"v": 35, "t": "nem pela terra, porque é o escabelo dos seus pés; nem por Jerusalém, porque é a cidade do grande Rei."},
+  {"v": 36, "t": "Nem jurarás pela tua cabeça, porque não podes tornar um só cabelo branco ou preto."},
+  {"v": 37, "t": "Seja o vosso falar: «sim, sim», «não, não». O que passa disso vem do Maligno."},
+  {"s": "A outra face"},
+  {"v": 38, "t": "Ouvistes que foi dito: Olho por olho e dente por dente."},
+  {"v": 39, "t": "Eu, porém, vos digo: não resistais ao mau; mas, se alguém te bater na face direita, oferece-lhe também a outra."},
+  {"v": 40, "t": "E, a quem quiser levar-te ao tribunal para te tirar a túnica, deixa-lhe também o manto."},
+  {"v": 41, "t": "E, se alguém te obrigar a caminhar mil passos, vai com ele dois mil."},
+  {"v": 42, "t": "Dá a quem te pede, e não voltes as costas a quem te quer pedir emprestado."},
+  {"s": "O amor aos inimigos"},
+  {"v": 43, "t": "Ouvistes que foi dito: Amarás o teu próximo e odiarás o teu inimigo."},
+  {"v": 44, "t": "Eu, porém, vos digo: amai os vossos inimigos e orai pelos que vos perseguem,"},
+  {"v": 45, "t": "para que sejais filhos do vosso Pai que está nos céus; pois ele faz nascer o seu sol sobre maus e bons, e faz chover sobre justos e injustos."},
+  {"v": 46, "t": "Se amardes os que vos amam, que recompensa tereis? Não fazem os publicanos também o mesmo?"},
+  {"v": 47, "t": "E, se saudardes apenas os vossos irmãos, que fazeis de mais? Não fazem os gentios também o mesmo?"},
+  {"v": 48, "t": "Sede, pois, perfeitos, como perfeito é o vosso Pai celeste."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "sentado", "texto": "Os mestres ensinavam sentados.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 18, "apos": "til", "texto": "O «i» é a menor letra do alfabeto hebraico; o til, um tracinho que distingue letras parecidas.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 22, "apos": "Raca", "texto": "Um insulto: «cabeça oca».", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n04", "v": 22, "apos": "Sinédrio", "texto": "O tribunal supremo dos judeus.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n05", "v": 22, "apos": "geena", "texto": "O vale de Hinom, junto de Jerusalém, onde outrora se queimaram crianças em sacrifício a um deus pagão. O nome passou a designar o inferno.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n06", "v": 29, "apos": "escandaliza", "texto": "Escandalizar é aqui fazer cair em pecado.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n07", "v": 32, "apos": "ilegítima", "texto": "Uma união proibida pela Lei, como a de parentes próximos.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n08", "v": 38, "apos": "dente", "texto": "Esta lei punha um limite à vingança: o castigo não podia passar do dano.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n09", "v": 41, "apos": "passos", "texto": "Os soldados romanos podiam obrigar qualquer um a levar a sua carga por mil passos, cerca de um quilômetro e meio.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n10", "v": 43, "apos": "inimigo", "texto": "«Odiarás o teu inimigo» não está na Lei; era um modo corrente de a entender.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n11", "v": 46, "apos": "publicanos", "texto": "Os cobradores de impostos, desprezados pelo povo.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {},
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "mt-5-9-paz",
+    "ref": "Mt 5,9",
+    "titulo": "Mt 5,9: «os que promovem a paz» ou «os pacíficos»?",
+    "contexto": "O grego diz, ao pé da letra, «os que fazem a paz»: não só quem vive em paz, mas quem a põe entre os outros. A tradução de partida dizia «os pacíficos», como a Vulgata latina. A liturgia do Brasil diz «os que promovem a paz».",
+    "opcoes": [
+     {"id": "a", "texto": "«Bem-aventurados os que promovem a paz, porque serão chamados filhos de Deus»", "nota": "Como o lecionário; mais perto do grego.", "recomendada": true},
+     {"id": "b", "texto": "«Bem-aventurados os pacíficos, porque serão chamados filhos de Deus»", "nota": "Mais breve e tradicional; pode soar só como quem é calmo."}
+    ]
+   },
+   {
+    "id": "mt-5-32-porneia",
+    "ref": "Mt 5,32",
+    "titulo": "Mt 5,32: «união ilegítima» ou «fornicação»?",
+    "contexto": "Jesus proíbe repudiar a mulher «exceto no caso de porneía». A palavra grega é larga: fornicação, impureza sexual em geral. Muitos entendem aqui as uniões proibidas pela Lei (Lv 18), que não eram casamento verdadeiro. A escolha vale também para Mt 19,9.",
+    "opcoes": [
+     {"id": "a", "texto": "«exceto no caso de união ilegítima»", "nota": "A tradução de partida; próxima do sentido do lecionário; já interpreta.", "recomendada": true},
+     {"id": "b", "texto": "«exceto no caso de fornicação»", "nota": "Mais ao pé da letra, como a Vulgata latina; deixa a dúvida ao leitor."}
+    ]
+   }
+  ]
+ }
+}

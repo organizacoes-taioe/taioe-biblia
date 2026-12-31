@@ -1,0 +1,38 @@
+{
+ "livro": "mateus",
+ "cap": 3,
+ "estado": "em preparo",
+ "atualizado": "2026-12-31",
+ "trechos": [
+  {"id": "1", "titulo": "A pregação de João Batista", "de": 1},
+  {"id": "2", "titulo": "O batismo de Jesus", "de": 13}
+ ],
+ "texto": [
+  {"s": "A pregação de João Batista"},
+  {"v": 1, "t": "Naqueles dias, apareceu João Batista, pregando no deserto da Judeia"},
+  {"v": 2, "t": "e dizendo: Convertei-vos, porque o Reino dos céus está próximo."},
+  {"v": 3, "t": "Este é aquele de quem falou o profeta Isaías: Voz do que clama no deserto: Preparai o caminho do Senhor, endireitai as suas veredas."},
+  {"v": 4, "t": "João usava uma veste de pelos de camelo e um cinto de couro à volta dos rins; o seu alimento eram gafanhotos e mel silvestre.", "np": 1},
+  {"v": 5, "t": "Então saíam ao seu encontro Jerusalém, toda a Judeia e toda a região do Jordão,"},
+  {"v": 6, "t": "e eram batizados por ele no rio Jordão, confessando os seus pecados."},
+  {"v": 7, "t": "Vendo que muitos fariseus e saduceus vinham ao seu batismo, disse a eles: Raça de víboras, quem vos ensinou a fugir da ira que está para vir?", "np": 1},
+  {"v": 8, "t": "Produzi, pois, fruto digno da conversão"},
+  {"v": 9, "t": "e não presumais dizer a vós mesmos: Temos Abraão por pai. Pois eu vos digo que Deus pode suscitar destas pedras filhos a Abraão."},
+  {"v": 10, "t": "O machado já está posto à raiz das árvores; toda árvore, pois, que não produz bom fruto, será cortada e lançada ao fogo."},
+  {"v": 11, "t": "Eu vos batizo com água para a conversão; mas aquele que vem depois de mim é mais forte do que eu, e eu não sou digno de levar as suas sandálias: ele vos batizará no Espírito Santo e no fogo.", "np": 1},
+  {"v": 12, "t": "Tem na mão a pá de joeirar e limpará a sua eira: recolherá o seu trigo no celeiro, mas queimará a palha em fogo inextinguível."},
+  {"s": "O batismo de Jesus"},
+  {"v": 13, "t": "Então Jesus veio da Galileia ao Jordão, ao encontro de João, para ser batizado por ele."},
+  {"v": 14, "t": "João procurava impedi-lo, dizendo: Eu é que preciso ser batizado por ti, e tu vens a mim?"},
+  {"v": 15, "t": "Jesus respondeu: Deixa por agora, pois assim nos convém cumprir toda a justiça. Então João o deixou."},
+  {"v": 16, "t": "Batizado, Jesus saiu logo da água; e eis que os céus se abriram, e ele viu o Espírito de Deus descer como pomba e vir sobre ele.", "np": 1},
+  {"v": 17, "t": "E eis que uma voz dos céus dizia: Este é o meu Filho amado, em quem me comprazo."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 2, "apos": "céus", "texto": "O mesmo que «Reino de Deus». Por respeito, os judeus evitavam dizer o nome de Deus.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 4, "apos": "rins", "texto": "Assim se vestia o profeta Elias (2Rs 1,8).", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 7, "apos": "saduceus", "texto": "Os fariseus eram um grupo zeloso da observância da Lei; os saduceus, o partido das grandes famílias sacerdotais.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n04", "v": 12, "apos": "joeirar", "texto": "Com a pá, jogava-se o trigo para o alto, e o vento levava a palha.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}

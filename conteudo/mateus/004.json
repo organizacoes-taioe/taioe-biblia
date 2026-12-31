@@ -1,0 +1,51 @@
+{
+ "livro": "mateus",
+ "cap": 4,
+ "estado": "em preparo",
+ "atualizado": "2026-12-31",
+ "trechos": [
+  {"id": "1", "titulo": "As tentações no deserto", "de": 1},
+  {"id": "2", "titulo": "Uma luz se levanta na Galileia", "de": 12},
+  {"id": "3", "titulo": "Os primeiros discípulos", "de": 18},
+  {"id": "4", "titulo": "Jesus ensina e cura", "de": 23}
+ ],
+ "texto": [
+  {"s": "As tentações no deserto"},
+  {"v": 1, "t": "Então Jesus foi conduzido pelo Espírito ao deserto, para ser tentado pelo diabo."},
+  {"v": 2, "t": "Depois de jejuar quarenta dias e quarenta noites, teve fome."},
+  {"v": 3, "t": "O tentador aproximou-se e disse a ele: Se és Filho de Deus, manda que estas pedras se tornem pães.", "np": 1},
+  {"v": 4, "t": "Ele respondeu: Está escrito: Nem só de pão viverá o homem, mas de toda palavra que sai da boca de Deus."},
+  {"v": 5, "t": "Então o diabo o levou à Cidade Santa, colocou-o sobre o pináculo do templo", "np": 1},
+  {"v": 6, "t": "e disse a ele: Se és Filho de Deus, lança-te daqui abaixo, pois está escrito: Aos seus anjos dará ordens a teu respeito, e eles te sustentarão nas mãos, para que não tropeces em alguma pedra."},
+  {"v": 7, "t": "Jesus respondeu: Também está escrito: Não tentarás o Senhor, teu Deus."},
+  {"v": 8, "t": "De novo o diabo o levou a um monte muito alto, mostrou a ele todos os reinos do mundo e a sua glória", "np": 1},
+  {"v": 9, "t": "e disse: Tudo isto eu te darei, se, prostrado, me adorares."},
+  {"v": 10, "t": "Então Jesus disse a ele: Vai-te, Satanás, pois está escrito: Adorarás o Senhor, teu Deus, e só a ele prestarás culto."},
+  {"v": 11, "t": "Então o diabo o deixou; e eis que os anjos se aproximaram e o serviam.", "np": 1},
+  {"s": "Uma luz se levanta na Galileia"},
+  {"v": 12, "t": "Ouvindo que João fora entregue, retirou-se para a Galileia."},
+  {"v": 13, "t": "E, deixando Nazaré, foi habitar em Cafarnaum, à beira-mar, nos confins de Zabulon e Neftali,"},
+  {"v": 14, "t": "para que se cumprisse o que fora dito pelo profeta Isaías:"},
+  {"v": 15, "t": "Terra de Zabulon e terra de Neftali, caminho do mar, além do Jordão, Galileia dos gentios:"},
+  {"v": 16, "t": "o povo que estava sentado nas trevas viu uma grande luz; e para os que estavam sentados na região e na sombra da morte uma luz se levantou."},
+  {"v": 17, "t": "Desde então começou Jesus a pregar e a dizer: Convertei-vos, porque o Reino dos céus está próximo.", "np": 1},
+  {"s": "Os primeiros discípulos"},
+  {"v": 18, "t": "Caminhando junto ao mar da Galileia, viu dois irmãos, Simão, chamado Pedro, e André, seu irmão, lançando a rede ao mar, pois eram pescadores."},
+  {"v": 19, "t": "E disse a eles: Vinde após mim, e eu vos farei pescadores de homens."},
+  {"v": 20, "t": "Eles, deixando imediatamente as redes, seguiram-no."},
+  {"v": 21, "t": "Passando adiante, viu outros dois irmãos, Tiago, filho de Zebedeu, e João, seu irmão, na barca com Zebedeu, seu pai, consertando as suas redes; e os chamou.", "np": 1},
+  {"v": 22, "t": "Eles, deixando imediatamente a barca e seu pai, seguiram-no."},
+  {"s": "Jesus ensina e cura"},
+  {"v": 23, "t": "E percorria toda a Galileia, ensinando nas suas sinagogas, pregando o Evangelho do Reino e curando toda doença e toda enfermidade no povo."},
+  {"v": 24, "t": "A sua fama correu por toda a Síria; e traziam a ele todos os que estavam mal, atormentados por várias doenças e sofrimentos, endemoninhados, lunáticos e paralíticos; e ele os curou."},
+  {"v": 25, "t": "E seguiram-no numerosas multidões da Galileia, da Decápole, de Jerusalém, da Judeia e de além do Jordão."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 5, "apos": "pináculo", "texto": "Um ponto alto das construções do templo de Jerusalém.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 12, "apos": "entregue", "texto": "João foi preso por Herodes Antipas (Mt 14,3).", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 15, "apos": "Neftali", "texto": "Duas tribos do norte, cujas terras foram das primeiras que os assírios tomaram, no século VIII a.C.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n04", "v": 24, "apos": "lunáticos", "texto": "Os epilépticos: pensava-se que a lua causava as crises.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n05", "v": 25, "apos": "Decápole", "texto": "Região de dez cidades de cultura grega, quase toda a leste do Jordão.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}
