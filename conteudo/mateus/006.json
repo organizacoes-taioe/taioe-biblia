@@ -1,0 +1,87 @@
+{
+ "livro": "mateus",
+ "cap": 6,
+ "estado": "em preparo",
+ "atualizado": "2026-12-31",
+ "trechos": [
+  {"id": "1", "titulo": "A esmola em segredo", "de": 1},
+  {"id": "2", "titulo": "A oração e o Pai-nosso", "de": 5},
+  {"id": "3", "titulo": "O jejum em segredo", "de": 16},
+  {"id": "4", "titulo": "O tesouro no céu", "de": 19},
+  {"id": "5", "titulo": "A confiança no Pai", "de": 25}
+ ],
+ "texto": [
+  {"s": "A esmola em segredo"},
+  {"v": 1, "t": "Guardai-vos de praticar a vossa justiça diante dos homens para serdes vistos por eles; do contrário, não tereis recompensa junto do vosso Pai que está nos céus."},
+  {"v": 2, "t": "Portanto, quando deres esmola, não toques trombeta diante de ti, como fazem os hipócritas nas sinagogas e nas ruas, para serem honrados pelos homens. Em verdade vos digo: já receberam a sua recompensa.", "np": 1},
+  {"v": 3, "t": "Tu, porém, ao dares esmola, não saiba a tua mão esquerda o que faz a tua direita,"},
+  {"v": 4, "t": "para que a tua esmola fique em segredo; e o teu Pai, que vê no segredo, te retribuirá."},
+  {"s": "A oração e o Pai-nosso"},
+  {"v": 5, "t": "E, quando orardes, não sejais como os hipócritas, que gostam de orar de pé nas sinagogas e nas esquinas das praças, para serem vistos pelos homens. Em verdade vos digo: já receberam a sua recompensa."},
+  {"v": 6, "t": "Tu, porém, quando orares, entra no teu quarto e, fechada a porta, ora ao teu Pai que está no segredo; e o teu Pai, que vê no segredo, te retribuirá."},
+  {"v": 7, "t": "Orando, não useis de muitas palavras, como os gentios, que julgam ser ouvidos por muito falarem.", "np": 1},
+  {"v": 8, "t": "Não sejais como eles, pois o vosso Pai sabe do que tendes necessidade antes que o peçais."},
+  {"v": 9, "t": "Vós, portanto, orai assim: Pai nosso, que estás nos céus, santificado seja o teu nome;", "np": 1},
+  {"v": 10, "t": "venha o teu Reino; seja feita a tua vontade, assim na terra como no céu."},
+  {"v": 11, "t": "O pão nosso de cada dia dá-nos hoje;"},
+  {"v": 12, "t": "e perdoa-nos as nossas dívidas, assim como nós perdoamos aos nossos devedores;"},
+  {"v": 13, "t": "e não nos deixes cair em tentação, mas livra-nos do mal."},
+  {"v": 14, "t": "Pois, se perdoardes aos homens as suas ofensas, também o vosso Pai celeste vos perdoará;", "np": 1},
+  {"v": 15, "t": "mas, se não perdoardes aos homens, tampouco o vosso Pai vos perdoará as vossas ofensas."},
+  {"s": "O jejum em segredo"},
+  {"v": 16, "t": "Quando jejuardes, não vos mostreis tristes como os hipócritas, que desfiguram o rosto para que os homens vejam que eles jejuam. Em verdade vos digo: já receberam a sua recompensa."},
+  {"v": 17, "t": "Tu, porém, quando jejuares, unge a tua cabeça e lava o teu rosto,"},
+  {"v": 18, "t": "para que não os homens, mas o teu Pai que está no segredo, veja que jejuas; e o teu Pai, que vê no segredo, te retribuirá."},
+  {"s": "O tesouro no céu"},
+  {"v": 19, "t": "Não ajunteis para vós tesouros na terra, onde a traça e a ferrugem corroem, e onde os ladrões arrombam e roubam."},
+  {"v": 20, "t": "Ajuntai para vós tesouros no céu, onde nem a traça nem a ferrugem corroem, e onde os ladrões não arrombam nem roubam."},
+  {"v": 21, "t": "Pois onde está o teu tesouro, ali estará também o teu coração."},
+  {"v": 22, "t": "A lâmpada do corpo é o olho. Se o teu olho for simples, todo o teu corpo será luminoso;", "np": 1},
+  {"v": 23, "t": "mas, se o teu olho for mau, todo o teu corpo será tenebroso. Se, pois, a luz que há em ti é trevas, quão grandes serão as trevas!"},
+  {"v": 24, "t": "Ninguém pode servir a dois senhores; pois ou odiará um e amará o outro, ou se apegará a um e desprezará o outro. Não podeis servir a Deus e ao dinheiro.", "np": 1},
+  {"s": "A confiança no Pai"},
+  {"v": 25, "t": "Por isso vos digo: não andeis ansiosos pela vossa vida, sobre o que haveis de comer; nem pelo vosso corpo, sobre o que haveis de vestir. Não é a vida mais do que o alimento, e o corpo mais do que a veste?"},
+  {"v": 26, "t": "Olhai as aves do céu: não semeiam, nem ceifam, nem ajuntam em celeiros; e o vosso Pai celeste as alimenta. Não valeis vós muito mais do que elas?"},
+  {"v": 27, "t": "Qual de vós, por mais ansioso que ande, pode acrescentar um só côvado à sua estatura?"},
+  {"v": 28, "t": "E por que andais ansiosos com a veste? Considerai os lírios do campo, como crescem: não trabalham nem fiam."},
+  {"v": 29, "t": "E eu vos digo que nem Salomão, em toda a sua glória, se vestiu como um deles."},
+  {"v": 30, "t": "Ora, se Deus veste assim a erva do campo, que hoje existe e amanhã é lançada no forno, quanto mais a vós, homens de pouca fé!"},
+  {"v": 31, "t": "Não andeis, pois, ansiosos, dizendo: Que comeremos? ou: Que beberemos? ou: Com que nos vestiremos?", "np": 1},
+  {"v": 32, "t": "Todas essas coisas os gentios procuram; ora, o vosso Pai celeste sabe que de tudo isso tendes necessidade."},
+  {"v": 33, "t": "Buscai primeiro o Reino de Deus e a sua justiça, e todas essas coisas vos serão acrescentadas."},
+  {"v": 34, "t": "Não andeis, pois, ansiosos pelo dia de amanhã; o dia de amanhã cuidará de si mesmo. Basta a cada dia o seu próprio mal."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 5, "apos": "pé", "texto": "De pé era a posição comum dos judeus na oração. O que Jesus reprova é a vontade de ser visto.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 12, "apos": "dívidas", "texto": "No falar dos judeus, o pecado era uma dívida para com Deus.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 17, "apos": "cabeça", "texto": "Pôr óleo perfumado na cabeça fazia parte do asseio e era sinal de alegria.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n04", "v": 23, "apos": "mau", "texto": "Entre os judeus, «olho mau» se dizia do invejoso e do avarento.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n05", "v": 27, "apos": "côvado", "texto": "Medida de cerca de meio metro.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n06", "v": 30, "apos": "forno", "texto": "A erva seca servia para acender o forno do pão.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {},
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "mt-6-13-mal",
+    "ref": "Mt 6,13",
+    "titulo": "Mt 6,13: «livra-nos do mal» ou «livra-nos do Maligno»?",
+    "contexto": "A palavra grega pode ser «o mal» ou «o Maligno», o demônio. A oração que rezamos e a liturgia do Brasil dizem «do mal». A tradução de partida dizia «do Maligno», como em Mt 5,37.",
+    "opcoes": [
+     {"id": "a", "texto": "«mas livra-nos do mal»", "nota": "Como a oração e o lecionário; mais largo, não exclui o Maligno.", "recomendada": true},
+     {"id": "b", "texto": "«mas livra-nos do Maligno»", "nota": "Diz claramente que se trata do demônio; perde o eco com a oração."}
+    ]
+   },
+   {
+    "id": "mt-6-27-estatura",
+    "ref": "Mt 6,27",
+    "titulo": "Mt 6,27: acrescentar «à sua estatura» ou «à duração da sua vida»?",
+    "contexto": "A palavra grega diz tanto a altura do corpo como a idade. «Côvado» é medida de comprimento e aponta para a altura, como entendeu a Vulgata latina. A liturgia do Brasil entende a duração da vida.",
+    "opcoes": [
+     {"id": "a", "texto": "«pode acrescentar um só côvado à sua estatura?»", "nota": "Mais ao pé da letra, por causa do côvado; como a Vulgata.", "recomendada": true},
+     {"id": "b", "texto": "«pode acrescentar um só momento à duração da sua vida?»", "nota": "Como o lecionário; perde a imagem do côvado."}
+    ]
+   }
+  ]
+ }
+}
