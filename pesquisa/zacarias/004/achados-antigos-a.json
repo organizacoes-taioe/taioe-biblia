@@ -5,7 +5,7 @@
   "autor_id": "São Jerônimo",
   "datas": "c. 347–420",
   "titulo_autor": "presbítero e doutor da Igreja",
-  "obra": "Comentário a Zacarias (Commentaria in Zachariam)",
+  "obra": "Comentário sobre Zacarias (Commentaria in Zachariam)",
   "passagem": "sobre Zc 4,1",
   "edicao": "PL 25",
   "livro": "zacarias",
@@ -59,8 +59,8 @@
   "autor_id": "São Cromácio de Aquileia",
   "datas": "† c. 408",
   "titulo_autor": "bispo",
-  "obra": "Tratado sobre o Evangelho de Mateus (Tractatus in evangelium S. Matthaei)",
-  "passagem": "tratado sobre Mt 5,15-16",
+  "obra": "Tratados sobre o Evangelho de Mateus (Tractatus in Evangelium S. Matthaei)",
+  "passagem": "tratado 5, sobre Mt 5,15-16",
   "edicao": "PL 20 (texto do Corpus Corporum)",
   "livro": "zacarias",
   "capitulo": 4,
@@ -113,7 +113,7 @@
   "autor_id": "São Jerônimo",
   "datas": "c. 347–420",
   "titulo_autor": "presbítero e doutor da Igreja",
-  "obra": "Comentário a Zacarias (Commentaria in Zachariam)",
+  "obra": "Comentário sobre Zacarias (Commentaria in Zachariam)",
   "passagem": "sobre Zc 4,2",
   "edicao": "PL 25",
   "livro": "zacarias",
@@ -194,7 +194,7 @@
   "autor_id": "Teodoreto de Ciro",
   "datas": "c. 393–c. 458",
   "titulo_autor": "bispo",
-  "obra": "Comentário aos Doze Profetas (Interpretatio in XII prophetas minores)",
+  "obra": "Comentário aos Doze Profetas (Interpretatio in XII prophetas)",
   "passagem": "sobre Zc 4,2-3",
   "edicao": "PG 81 (texto grego)",
   "livro": "zacarias",
@@ -275,7 +275,7 @@
   "autor_id": "Teodoreto de Ciro",
   "datas": "c. 393–c. 458",
   "titulo_autor": "bispo",
-  "obra": "Comentário aos Doze Profetas (Interpretatio in XII prophetas minores)",
+  "obra": "Comentário aos Doze Profetas (Interpretatio in XII prophetas)",
   "passagem": "sobre Zc 4,11-14",
   "edicao": "PG 81 (texto grego)",
   "livro": "zacarias",
@@ -283,7 +283,8 @@
   "trecho": 1,
   "versiculos": [
    3,
-   12
+   12,
+   14
   ],
   "lingua": "grc",
   "original": "Δύο δὲ ἐλαίας ἑκατέρωθεν τεθηλυίας, τὴν βασιλείαν καὶ τὴν ἱερωσύνην ἐκάλεσε, τῇ θείᾳ χάριτι κοσμουμένας· τοὺς δὲ δύο κλάδους, τοὺς μέχρι τῶν λύχνων διήκοντας, τὸν Ἰησοῦν καὶ τὸν Ζοροβάβελ, τὸν μὲν ἐκ τῆς ἱερατικῆς, τὸν δὲ ἐκ τῆς βασιλικῆς βεβλαστηκότα φυλῆς.",
@@ -367,7 +368,7 @@
    6
   ],
   "lingua": "grc",
-  "original": "γέγονε μὲν γὰρ ἄνθρωπος καθ' ἡμᾶς ὁ Μονογενής· πλὴν οὐ πεπολέμηκε σαρκικῶς, ἵνα καθάπερ τινὰ λυχνίαν ἀναστήσῃ τῷ κόσμῳ τὴν Ἐκκλησίαν· οὐχ ὅπλα κινήσας αἰσθητὰ καὶ μαχίμων φάλαγγας, παρέστησεν ἑαυτῷ τοὺς δύο λαοὺς, ἢ τοὺς λύχνους τοὺς νοητοὺς ἐπέθηκε τῇ λυχνίᾳ, ἀλλ' ἐν ἰσχύϊ Πνεύματος τοῦ ἰδίου κεχειροτόνηκεν ἐν ταῖς ἐκκλησίαις \"πρῶτον Ἀποστόλους, δεύτερον \"προφήτας καὶ εὐαγγελιστὰς,\" καὶ τὴν ἄλλην ἅπασαν τῶν ἁγίων ὁμήγυριν, θείοις αὐτοὺς χαρίσμασιν ἀναπιμπλὰς, καὶ τῇ τοῦ Πνεύματος χύσει καταπιαίνων πλουσίως.",
+  "original": "γέγονε μὲν γὰρ ἄνθρωπος καθ' ἡμᾶς ὁ Μονογενής· πλὴν οὐ πεπολέμηκε σαρκικῶς, ἵνα καθάπερ τινὰ λυχνίαν ἀναστήσῃ τῷ κόσμῳ τὴν Ἐκκλησίαν· οὐχ ὅπλα κινήσας αἰσθητὰ καὶ μαχίμων φάλαγγας, παρέστησεν ἑαυτῷ τοὺς δύο λαοὺς, ἢ τοὺς λύχνους τοὺς νοητοὺς ἐπέθηκε τῇ λυχνίᾳ, ἀλλ' ἐν ἰσχύϊ Πνεύματος τοῦ ἰδίου κεχειροτόνηκεν ἐν ταῖς ἐκκλησίαις \"πρῶτον Ἀποστόλους, δεύτερον προφήτας καὶ εὐαγγελιστὰς,\" καὶ τὴν ἄλλην ἅπασαν τῶν ἁγίων ὁμήγυριν, θείοις αὐτοὺς χαρίσμασιν ἀναπιμπλὰς, καὶ τῇ τοῦ Πνεύματος χύσει καταπιαίνων πλουσίως.",
   "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20xii%20prophetas%20minores.pdf",
   "traducao_pt": "O Unigênito fez-se homem como nós; mas não guerreou de modo carnal para erguer no mundo, como um candelabro, a Igreja. Não foi movendo armas materiais e batalhões de guerreiros que apresentou a si os dois povos ou colocou no candelabro as lâmpadas espirituais; foi com a força do seu próprio Espírito que estabeleceu nas Igrejas, «primeiro os apóstolos, depois os profetas e os evangelistas», e toda a restante assembleia dos santos, enchendo-os de dons divinos e ungindo-os ricamente com a efusão do Espírito.",
   "temas": [
@@ -438,7 +439,7 @@
   "autor_id": "Ruperto de Deutz",
   "datas": "c. 1075–1129",
   "titulo_autor": "abade beneditino",
-  "obra": "Comentário aos Doze Profetas Menores (Commentaria in duodecim prophetas minores)",
+  "obra": "Comentário aos Doze Profetas (Commentaria in duodecim prophetas minores)",
   "passagem": "sobre Zc 4,6",
   "edicao": "PL 168",
   "livro": "zacarias",
@@ -546,8 +547,8 @@
   "autor_id": "Filipe de Harvengt",
   "datas": "† 1183",
   "titulo_autor": "abade premonstratense",
-  "obra": "Sobre a instituição dos clérigos (De institutione clericorum)",
-  "passagem": "a partir de Zc 4,7",
+  "obra": "Sobre a instrução dos clérigos (De institutione clericorum)",
+  "passagem": "Sobre o silêncio dos clérigos, cap. 79",
   "edicao": "PL 203 (texto do Corpus Corporum)",
   "livro": "zacarias",
   "capitulo": 4,
@@ -556,7 +557,7 @@
    7
   ],
   "lingua": "la",
-  "original": "Apud Zachariam: « Quid tu, ait, mons magne coram Zorobabel? » Denique in Evangelio: « Si habueritis, inquit, fidem et dixeritis monti huic: Tolle te, et jacta in mare, fiet. » Quid sibi vult, quod iste et mons esse et eidem inesse dicitur magnitudo, nisi quia innuitur ejus tumor, et non solida plenitudo, dum scilicet multa vitiorum congerie granditer intumescit, et a turmore noxio, correctione, vel poenitentia non decrescit?",
+  "original": "Apud Zachariam: « Quid tu, ait, mons magne coram Zorobabel? » Denique in Evangelio: « Si habueritis, inquit, fidem et dixeritis monti huic: Tolle te, et jacta in mare, fiet. » Quid sibi vult, quod iste et mons esse et eidem inesse dicitur magnitudo, nisi quia innuitur ejus tumor, et non solida plenitudo, dum scilicet multa vitiorum congerie granditer intumescit, et a tumore noxio, correctione, vel poenitentia non decrescit?",
   "fonte_url": "https://mlat.uzh.ch/browser?idno=11634",
   "traducao_pt": "Em Zacarias se diz: «Que és tu, grande montanha, diante de Zorobabel?». E no Evangelho: «Se tiverdes fé e disserdes a este monte: Ergue-te e lança-te ao mar, assim se fará». Que quer dizer que se chama a alguém monte e se diz que nele há grandeza, senão que se indica o seu inchaço, e não uma plenitude sólida, pois incha enormemente com um grande amontoado de vícios e não diminui desse tumor nocivo pela correção ou pela penitência?",
   "temas": [
@@ -574,7 +575,7 @@
   "datas": "1056–1133",
   "titulo_autor": "bispo de Le Mans e arcebispo de Tours",
   "obra": "Sermões (Sermones)",
-  "passagem": "sobre Zc 4,7, col. 371",
+  "passagem": "sermão 7, no Advento (PL 171, col. 371)",
   "edicao": "PL 171 (texto do Corpus Corporum)",
   "livro": "zacarias",
   "capitulo": 4,
@@ -583,9 +584,9 @@
    7
   ],
   "lingua": "la",
-  "original": "de quo Zacharias: « Educet Dominus lapidem primarium, et exaequabit gratiam gratiae ejus [...] Ipse enim mediator Dei et hominum lapis dicitur propter firmitatem et soliditatem. Ipse enim est fundamentum, quod positum est, ut ait Apostolus, et nemo mutare potest.",
+  "original": "de quo Zacharias: « Educet Dominus lapidem primarium, et exaequabit gratiam gratiae ejus. » Ipse enim mediator Dei et hominum lapis dicitur propter firmitatem et soliditatem. Ipse enim est fundamentum, quod positum est, ut ait Apostolus, et nemo mutare potest.",
   "fonte_url": "https://mlat.uzh.ch/browser?idno=10940",
-  "traducao_pt": "Dele diz Zacarias: «O Senhor fará sair a pedra principal e igualará a graça à graça dela». [...] Pois o próprio mediador entre Deus e os homens é chamado pedra pela firmeza e solidez. Ele é o alicerce que foi posto, como diz o Apóstolo, e ninguém pode trocar.",
+  "traducao_pt": "Dele diz Zacarias: «O Senhor fará sair a pedra principal e igualará a graça à graça dela». Pois o próprio mediador entre Deus e os homens é chamado pedra pela firmeza e solidez. Ele é o alicerce que foi posto, como diz o Apóstolo, e ninguém pode trocar.",
   "temas": [
    "Cristo pedra",
    "fundamento"
@@ -600,7 +601,7 @@
   "autor_id": "São Jerônimo",
   "datas": "c. 347–420",
   "titulo_autor": "presbítero e doutor da Igreja",
-  "obra": "Comentário a Zacarias (Commentaria in Zachariam)",
+  "obra": "Comentário sobre Zacarias (Commentaria in Zachariam)",
   "passagem": "sobre Zc 4,7",
   "edicao": "PL 25",
   "livro": "zacarias",
@@ -718,7 +719,7 @@
    10
   ],
   "lingua": "grc",
-  "original": "λίθος γεμὴν κασσιτέρινος, καὶ καθ' ἕτερον ἂν νοοῖτο τρόπον ὁ Κύριος ἡμῶν Ἰησοῦς ὁ Χριστός. ὁ γάρ τοι κασσίτερος συνάπτει πρὸς ἕνωσιν τὰ διῃρημένα, κολλητικὴν ἔχων τὴν φύσιν. πέπραχε δέ τι τοιοῦτον καὶ εἰς ἡμᾶς ὁ Χριστὸς, εἴπερ ἐστὶν ἀληθὲς, ὡς \"εἰς ἕνα καινὸν \"ἄνθρωπον τοὺς δύο κτίζει λαοὺς, ποιῶν εἰρήνην καὶ ἀποκαταλλάσσων ἐν ἑνὶ σώματι τοὺς ἀμφοτέρους,\" εἰς τὴν διὰ Πνεύματος ἕνωσιν.",
+  "original": "λίθος γεμὴν κασσιτέρινος, καὶ καθ' ἕτερον ἂν νοοῖτο τρόπον ὁ Κύριος ἡμῶν Ἰησοῦς ὁ Χριστός. ὁ γάρ τοι κασσίτερος συνάπτει πρὸς ἕνωσιν τὰ διῃρημένα, κολλητικὴν ἔχων τὴν φύσιν. πέπραχε δέ τι τοιοῦτον καὶ εἰς ἡμᾶς ὁ Χριστὸς, εἴπερ ἐστὶν ἀληθὲς, ὡς \"εἰς ἕνα καινὸν ἄνθρωπον τοὺς δύο κτίζει λαοὺς, ποιῶν εἰρήνην καὶ ἀποκαταλλάσσων ἐν ἑνὶ σώματι τοὺς ἀμφοτέρους,\" εἰς τὴν διὰ Πνεύματος ἕνωσιν.",
   "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20xii%20prophetas%20minores.pdf",
   "traducao_pt": "A pedra de estanho, que é nosso Senhor Jesus Cristo, pode ainda entender-se de outro modo. O estanho une o que está separado, porque tem a propriedade de soldar. Ora, Cristo fez em nós algo assim, se é verdade que «dos dois povos cria um só homem novo, fazendo a paz e reconciliando a ambos num só corpo», na união que se realiza pelo Espírito.",
   "temas": [
@@ -735,7 +736,7 @@
   "autor_id": "São Jerônimo",
   "datas": "c. 347–420",
   "titulo_autor": "presbítero e doutor da Igreja",
-  "obra": "Comentário a Zacarias (Commentaria in Zachariam)",
+  "obra": "Comentário sobre Zacarias (Commentaria in Zachariam)",
   "passagem": "sobre Zc 4,10",
   "edicao": "PL 25",
   "livro": "zacarias",
@@ -747,7 +748,7 @@
   "lingua": "la",
   "original": "Cum viderimus potentes saeculi fulgere auro, purpura, gemmisque rutilare, circumdari exercitu, dicamus in nobis: quis, putas, despicit dies parvos? Unde et Jacob vitam hominum brevem intelligens: Parvi sunt, inquit, et pessimi dies vitae meae.",
   "fonte_url": "https://mlat.uzh.ch/browser?idno=7181",
-  "traducao_pt": "Quando virmos os poderosos do mundo resplandecer de ouro, púrpura e pedras preciosas, cercados de um exército, digamos conosco: «Quem, pensas tu, despreza os dias pequenos?» Por isso também Jacó, entendendo como é breve a vida dos homens, disse: «Poucos e maus são os dias da minha vida».",
+  "traducao_pt": "Quando virmos os poderosos do mundo resplandecer de ouro, púrpura e pedras preciosas, cercados de um exército, digamos conosco: «Quem, pensas tu, despreza os dias pequenos?» Por isso também Jacó, entendendo como é breve a vida dos homens, disse: «Pequenos e muito maus são os dias da minha vida».",
   "temas": [
    "vida breve",
    "vaidade do mundo"
@@ -762,7 +763,7 @@
   "autor_id": "São Jerônimo",
   "datas": "c. 347–420",
   "titulo_autor": "presbítero e doutor da Igreja",
-  "obra": "Comentário a Zacarias (Commentaria in Zachariam)",
+  "obra": "Comentário sobre Zacarias (Commentaria in Zachariam)",
   "passagem": "sobre Zc 4,10",
   "edicao": "PL 25",
   "livro": "zacarias",
@@ -774,7 +775,7 @@
   "lingua": "la",
   "original": "Sicut enim stannum ab igne alia metalla defendit, et cum sit natura aes ferrumque durissimum, si absque stanno fuerit, uritur et crematur, sic omnis angelorum et hominum fortitudo, si non habuerit auxilium Salvatoris, imbecilla probatur et fragilis. Lapis autem iste, id est, massa, qui apud Hebraeos ABDIL scribitur, id est, stanneus, ἐτυμολογεῖται ἀποχωρίζων, id est separans, et secernens, ut quomodo stannum mixta et adulterata inter se per ignem metalla dissociat: ita Dominus verus probator [...] ab auro et argento bonorum operum aes vitiorum plumbumque secernat, ut purum aurum remaneat et argentum.",
   "fonte_url": "https://mlat.uzh.ch/browser?idno=7181",
-  "traducao_pt": "Assim como o estanho protege do fogo os outros metais, e o bronze e o ferro, apesar de durísimos por natureza, se queimam e se consomem sem ele, assim toda a força dos anjos e dos homens, se não tiver o auxílio do Salvador, mostra-se fraca e frágil. [...] o Senhor, verdadeiro ensaiador [...] separa do ouro e da prata das boas obras o bronze e o chumbo dos vícios, para que fiquem puros o ouro e a prata.",
+  "traducao_pt": "Assim como o estanho protege do fogo os outros metais, e o bronze e o ferro, apesar de duríssimos por natureza, se queimam e se consomem sem ele, assim toda a força dos anjos e dos homens, se não tiver o auxílio do Salvador, mostra-se fraca e frágil. Esta pedra, que em hebraico se escreve «abdil», isto é, de estanho, quer dizer «a que separa»: assim como o estanho, pelo fogo, separa os metais misturados e adulterados, assim o Senhor, verdadeiro ensaiador, [...] separa do ouro e da prata das boas obras o bronze e o chumbo dos vícios, para que fiquem puros o ouro e a prata.",
   "temas": [
    "auxílio de Deus",
    "purificação"
