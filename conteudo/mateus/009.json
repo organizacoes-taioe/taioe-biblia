@@ -1,7 +1,7 @@
 {
  "livro": "mateus",
  "cap": 9,
- "estado": "em preparo",
+ "estado": "em revisão",
  "atualizado": "2026-12-31",
  "trechos": [
   {"id": "1", "titulo": "O paralítico perdoado e curado", "de": 1},
@@ -68,5 +68,237 @@
   {"id": "n08", "v": 23, "apos": "flautistas", "texto": "Era costume contratar flautistas para o luto.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
   {"id": "n09", "v": 27, "apos": "Davi", "texto": "Título do Messias, que devia nascer da descendência de Davi.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "fe",
+     "titulo": "Curado pela fé dos que o levavam",
+     "versiculos": [2],
+     "itens": [
+      {"id": "crisologo-s50-fe-alheia-cura-paralitico", "autor": "São Pedro Crisólogo", "sobre": "bispo de Ravena (c. 380–450), Doutor da Igreja", "obra": "Sermões (Sermones)", "passagem": "Sermão 50, sobre o paralítico (PL 52)", "texto": "Vedes aqui, irmãos, que Deus não procura as vontades dos insensatos, não espera pela fé dos que não sabem, não examina os desejos tolos dos doentes, mas socorre por causa da fé de outro, para conferir só por graça tudo o que é da vontade divina e não o negar.", "link": "https://mlat.uzh.ch/browser?idno=7597", "original": "Cernitis in hoc loco, fratres, Deum non quaerere insipientium voluntates, non spectare ignorantium fidem, non infirmorum stulta desideria perscrutari, sed ad alterius fidem subvenire, quod per solam gratiam conferebat, cum quidquid divinae voluntatis est, non negaret."},
+      {"id": "crisostomo-h29-fe-dos-que-desceram", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Homilias sobre Mateus (Homiliae in Matthaeum)", "passagem": "homilia 29, col. 358 (PG 57)", "texto": "Nem sempre ele pede a fé só aos doentes, como, por exemplo, quando deliram ou estão fora de si por outro efeito da doença. E, mais ainda, aqui havia também a fé do doente, pois não teria suportado que o descessem se não cresse.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/In%20Matthaeum%20%28homiliae%201-90%29.pdf", "original": "Οὐ γὰρ πανταχοῦ παρὰ τῶν καμνόντων μόνον ζητεῖ τὴν πίστιν· οἷον, ὅταν παραπαίωσιν, ἢ ἑτέρως ὑπὸ τοῦ νοσήματος ὦσιν ἐξεστηκότες. Μᾶλλον δὲ ἐνταῦθα καὶ τοῦ κάμνοντος ἦν ἡ πίστις· οὐ γὰρ ἂν ἠνέσχετο χαλασθῆναι μὴ πιστεύων."}
+     ]
+    },
+    {
+     "id": "perdoados",
+     "titulo": "«Os teus pecados estão perdoados»: o médico que cura a causa",
+     "versiculos": [2],
+     "itens": [
+      {"id": "tomas-lectura-mt9-2-bom-medico-cura-a-causa", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário ao Evangelho de Mateus (Super Matthaeum)", "passagem": "cap. 9, sobre Mt 9,2 (Corpus Thomisticum (reportatio de Leodegário de Besançon))", "texto": "«Os teus pecados estão perdoados.» Aqui se trata do benefício. Mas o que é que este pedia? A saúde do corpo; e o Senhor dá a saúde da alma. A razão é que o pecado era a causa da doença, como está no Sl 15,4: por causa das suas iniquidades multiplicaram-se as suas enfermidades. Por isso Deus fez como um bom médico, que cura a causa.", "link": "https://www.corpusthomisticum.org/cml0619.html", "original": "Remittuntur tibi peccata tua. Hic tangitur beneficium. Sed quid est quod iste petebat? Sanitatem corporis, et dominus dat sanitatem animae. Ratio est, quia peccatum erat causa aegritudinis, sicut in Ps. XV, 4: propter iniquitates eorum multiplicatae sunt infirmitates eorum. Unde fecit Deus sicut bonus medicus qui causam curat."},
+      {"id": "escriva-forja-231-mt9-2-tem-confianca-filho", "autor": "São Josemaria Escrivá", "sobre": "presbítero (1902–1975), fundador do Opus Dei", "obra": "Forja (Forja)", "passagem": "Forja, n. 231 (escriva.org (espanhol))", "texto": "Apresentam um doente a Jesus, e ele o olha. — Contempla bem a cena e medita as suas palavras: «confide, fili» — tem confiança, filho. Isso te diz o Senhor, quando sentes o peso dos erros: fé! A fé vem primeiro; depois, deixar-se levar como o paralítico: obediência interior e submissa!", "link": "https://escriva.org/es/forja/231/", "original": "Presentan a Jesús un enfermo, y El le mira. —Contempla bien la escena y medita sus palabras: «confide, fili» —ten confianza, hijo. Eso te dice el Señor, cuando sientes el peso de los errores: ¡fe! La fe es lo primero; después, dejarse llevar como el paralítico: ¡obediencia interior y sumisa!"}
+     ]
+    },
+    {
+     "id": "pensamentos",
+     "titulo": "Quem vê os pensamentos pode perdoar os pecados",
+     "versiculos": [3, 4, 5, 6],
+     "itens": [
+      {"id": "jeronimo-mt-ve-os-pensamentos-se-mostra-deus", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Mateus (Commentaria in Matthaeum)", "passagem": "Livro I, sobre Mt 9,4 (PL 26)", "texto": "Mas o Senhor, vendo os pensamentos deles, mostrou que era Deus, que pode conhecer o que está escondido no coração, e de certo modo, calando, fala: «Com a mesma majestade e o mesmo poder com que vejo os vossos pensamentos, posso também perdoar aos homens os pecados».", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInMa3", "original": "Sed Dominus videns cogitationes eorum, ostendit se Deum, qui possit cordis occulta cognoscere, et quodammodo tacens loquitur: Eadem majestate et potentia qua cogitationes vestras intueor, possum et hominibus peccata dimittere."},
+      {"id": "jeronimo-mt-paralitico-pecados-causa-doenca", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Mateus (Commentaria in Matthaeum)", "passagem": "Livro I, sobre Mt 9,5-6 (PL 26)", "texto": "O «levanta-te e anda» podiam comprová-lo tanto aquele que se levantava como os que o viam levantar-se. Faz-se, pois, um sinal no corpo para provar o sinal no espírito, embora perdoar os males do corpo e os da alma venha do mesmo poder. E se nos dá a entender que muitas fraquezas do corpo acontecem por causa dos pecados. Talvez por isso se perdoem primeiro os pecados, para que, tiradas as causas da fraqueza, a saúde seja restituída.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInMa3", "original": "Surge autem et ambula, tam ille qui consurgebat, quam hi qui consurgentem videbant, approbare poterant. Fit igitur carnale signum, ut probetur spirituale, quamquam ejusdem virtutis sit, et corporis et animae vitia dimittere. Et datur nobis intelligentia, propter peccata plerasque evenire corporum debilitates. Et idcirco forsan dimittuntur prius peccata tua , ut causis debilitatis ablatis, sanitas restituatur."}
+     ]
+    },
+    {
+     "id": "leito",
+     "titulo": "«Toma o teu leito»: carrega o que te carregava",
+     "versiculos": [6, 7],
+     "itens": [
+      {"id": "crisologo-s50-leito-carrega-quem-carregava", "autor": "São Pedro Crisólogo", "sobre": "bispo de Ravena (c. 380–450), Doutor da Igreja", "obra": "Sermões (Sermones)", "passagem": "Sermão 50, sobre o paralítico (PL 52)", "texto": "«Toma o teu leito.» Isto é: carrega o que te carregava, troca todos os papéis, para que o que é testemunho da doença seja prova da saúde; que o leito da tua dor seja sinal da minha cura, e o tamanho do peso afirme a grandeza da força recebida.", "link": "https://mlat.uzh.ch/browser?idno=7597", "original": "Tolle lectum tuum. Hoc est, porta portantem, omnes muta vices, ut quod est infirmitatis testimonium sit probatio sanitatis, ut lectus doloris tui sit meae curationis indicium, ut receptae fortitudinis magnitudinem ponderis asserat magnitudo."}
+     ]
+    },
+    {
+     "id": "igreja",
+     "titulo": "O poder de perdoar: de Cristo à sua Igreja",
+     "versiculos": [6, 8],
+     "itens": [
+      {"id": "hilario-mt-glorificam-poder-dado-aos-homens", "autor": "Santo Hilário de Poitiers", "sobre": "bispo de Poitiers (c. 315–367), Doutor da Igreja", "obra": "Comentário a Mateus (Commentarius in Matthaeum)", "passagem": "Capítulo 8, sobre Mt 9,8 (PL 9)", "texto": "Tudo se concluiu na sua ordem: já cessado o temor do desespero, presta-se honra a Deus, por ter dado aos homens tão grande poder. Mas isso era devido só a Cristo; só a ele, pela comunhão da natureza do Pai, era próprio fazer tais coisas.", "link": "https://mlat.uzh.ch/browser/cps_2.HilPic.CoInMa", "original": "Conclusa sunt omnia suo ordine, et cessante jam desperationis timore honor Deo redditur, quod tantam dederit hominibus potestatem: sed soli hoc Christo erat debitum, soli de communione paternae substantiae haec agere erat familiare."},
+      {"id": "catecismo-1421-mt9-6-medico-das-almas-e-dos-corpos", "autor": "Catecismo da Igreja Católica", "obra": "Catecismo da Igreja Católica", "passagem": "n. 1421 (editio typica latina (vatican.va))", "texto": "O Senhor Jesus Cristo, médico das nossas almas e dos nossos corpos, que perdoou os pecados ao paralítico e lhe devolveu a saúde do corpo, quis que a sua Igreja continuasse, pela força do Espírito Santo, a sua obra de cura e de salvação, também junto dos seus próprios membros.", "link": "https://www.vatican.va/archive/catechism_lt/p2s2c2_lt.htm", "original": "Dominus Iesus Christus, medicus nostrarum animarum nostrorumque corporum, qui paralytico peccata remisit et salutem reddidit corporis, voluit Ecclesiam Suam, Spiritus Sancti virtute, Eius opus sanationis prosequi et salutis, etiam relate ad sua propria membra."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "segue",
+     "titulo": "«Segue-me»: Mateus chamado por fora e por dentro",
+     "versiculos": [9],
+     "itens": [
+      {"id": "beda-h-mateus-chamado-de-fora-e-de-dentro", "autor": "São Beda, o Venerável", "sobre": "monge (c. 673–735), Doutor da Igreja", "obra": "Homilias (Homiliae)", "passagem": "homilia 22, na festa de São Mateus (PL 94)", "texto": "Não é de admirar que o publicano, à primeira voz do Senhor que mandava, tenha deixado os lucros da terra de que cuidava e, desprezando as riquezas, se tenha unido à companhia daquele em quem não via riqueza alguma. Pois o mesmo Senhor, que por fora o chamou com a palavra, por dentro, com um impulso invisível, o ensinou a segui-lo, derramando-lhe na mente a luz da graça espiritual, para entender que quem o afastava dos bens temporais na terra podia dar tesouros incorruptíveis no céu.", "link": "https://mlat.uzh.ch/browser?idno=8509", "original": "Non est mirandum quod publicanus ad primam jubentis Domini vocem terrena quae curabat lucra reliquerit, opibusque neglectis, illius comitatui, quem nil divitiarum habere cernebat, adhaeserit. Ipse enim Dominus, qui eum foris verbo vocavit, intus invisibili instinctu ut sequeretur edocuit, infundens menti illius lumen gratiae spiritualis, qua intelligeret, quia is a temporalibus vocabat in terris, incorruptibiles in coelis dare thesauros valeret."},
+      {"id": "crisologo-s28-segue-me-larga-pesos", "autor": "São Pedro Crisólogo", "sobre": "bispo de Ravena (c. 380–450), Doutor da Igreja", "obra": "Sermões (Sermones)", "passagem": "Sermão 28, sobre o chamado de Mateus (PL 52)", "texto": "«Vem, segue-me.» Não disse «traz para mim», porque era Mateus que ele procurava, não os sacos de Mateus. «Vem, segue-me»: isto é, deixa os pesos, rompe as cadeias, solta os laços. Segue-me: procura-te, perde a usura, para que possas encontrar-te.", "link": "https://mlat.uzh.ch/browser?idno=7597", "original": "Veni, sequere me. Non dixit, Affer ad me, quia Matthaeum, non Matthaei sacculos requirebat. Veni, sequere me. Hoc est, depone pondera, disrumpe vincula, solve laqueos. Me sequere. Quaere te, perde usuram, ut te valeas invenire."},
+      {"id": "jeronimo-mt-mateus-fulgor-ima", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Mateus (Commentaria in Matthaeum)", "passagem": "Livro I, sobre Mt 9,9 (PL 26)", "texto": "Sem dúvida, o próprio brilho e a majestade da divindade escondida, que resplandecia até no rosto humano, podiam desde o primeiro olhar atrair a si os que o viam. Se se diz que há na pedra-ímã e no âmbar a força de unir a si anéis, palha e gravetos, quanto mais o Senhor de todas as criaturas podia atrair a si os que queria?", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInMa3", "original": "Certe fulgor ipse, et majestas divinitatis occultae, quae etiam in humana facie relucebat, ex primo ad se videntes trahere poterat aspectu. Si enim in magnete lapide et succinis haec esse vis dicitur, ut annulos, et stipulam, et festucas sibi copulent, quanto magis Dominus omnium creaturarum ad se trahere poterat, quos volebat?"}
+     ]
+    },
+    {
+     "id": "obedeceu",
+     "titulo": "Levantou-se na hora: não deixar passar o chamado",
+     "versiculos": [9],
+     "itens": [
+      {"id": "crisostomo-h30-mateus-obedeceu-na-hora", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Homilias sobre Mateus (Homiliae in Matthaeum)", "passagem": "homilia 30, col. 363 (PG 57)", "texto": "Mas, assim como viste o poder de quem chamava, aprende também a obediência de quem foi chamado. Não resistiu, nem disse, hesitando: «Que é isto? Não será um chamado enganoso o teu, chamando-me a mim, um homem como este?». Pois tal humildade seria, de novo, fora de hora; mas obedeceu imediatamente.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/In%20Matthaeum%20%28homiliae%201-90%29.pdf", "original": "Ἀλλ' ὥσπερ εἶδες τοῦ καλέσαντος τὴν δύναμιν, οὕτω καταμάνθανε καὶ τοῦ κληθέντος τὴν ὑπακοήν. Οὔτε γὰρ ἀντέτεινεν, οὐδὲ ἀμφισβητῶν εἶπε· Τί τοῦτο; ἆρα μὴ ἀπατηλῇ κλήσει ἐμὲ τὸν τοιοῦτον καλεῖς; καὶ γὰρ ἄκαιρος αὕτη πάλιν ἡ ταπεινοφροσύνη· ἀλλ' εὐθέως ὑπήκουσε,"},
+      {"id": "newman-pps8-s2-mt9-9-se-nao-agarramos-o-momento", "autor": "São John Henry Newman", "sobre": "cardeal (1801–1890), Doutor da Igreja", "obra": "Sermões paroquiais e simples (Parochial and Plain Sermons)", "passagem": "vol. 8, sermão 2 (Mt 9,9) (Parochial and Plain Sermons, vol. 8 (newmanreader.org))", "texto": "Pois o tempo não espera por ninguém; a palavra do chamado é dita e passa; se não agarramos o momento, ele se perde. Cristo ia a caminho do céu. Caminhava à beira do mar da Galileia; «partiu dali»; «ia passando». Não parava; todos têm de juntar-se a ele, ou ele estará chamando outros mais adiante.", "link": "https://www.newmanreader.org/works/parochial/volume8/sermon2.html", "original": "for time stays for no one; the word of call is spoken and is gone; if we do not seize the moment, it is lost. Christ was on His road heavenward. He walked by the sea of Galilee [Matt. iv. 18.]; He \"passed forth;\" [Matt. ix. 9.] He \"passed by;\" [Mark ii. 14.] He did not stop; all men must join Him, or He would be calling on others beyond them [Matt. xx. 6, 7.]."},
+      {"id": "escriva-caminho-799-mt9-9-deus-chama-no-trabalho", "autor": "São Josemaria Escrivá", "sobre": "presbítero (1902–1975), fundador do Opus Dei", "obra": "Caminho (Camino)", "passagem": "Caminho, n. 799 (escriva.org (espanhol))", "texto": "O que te maravilha a mim me parece razoável. — Que Deus te foi buscar no exercício da tua profissão? Assim buscou os primeiros: Pedro, André, João e Tiago, junto às redes; Mateus, sentado no banco dos coletores de impostos...", "link": "https://escriva.org/es/camino/799/", "original": "Lo que a ti te maravilla a mí me parece razonable. —¿Que te ha ido a buscar Dios en el ejercicio de tu profesión? Así buscó a los primeros: a Pedro, a Andrés, a Juan y a Santiago, junto a las redes: a Mateo, sentado en el banco de los recaudadores..."}
+     ]
+    },
+    {
+     "id": "publicano",
+     "titulo": "Mateus se diz publicano, para que ninguém desespere",
+     "versiculos": [9],
+     "itens": [
+      {"id": "jeronimo-mt-mateus-publicano-esperanca", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Mateus (Commentaria in Matthaeum)", "passagem": "Livro I, sobre Mt 9,9 (PL 26)", "texto": "Os outros evangelistas, por delicadeza e em honra de Mateus, não quiseram chamá-lo pelo nome conhecido, mas disseram Levi, pois tinha dois nomes. O próprio Mateus, porém, conforme o que Salomão ensina: «O justo é o primeiro a acusar-se ao começar a falar», e em outro lugar: «Conta tu os teus pecados, para que sejas justificado», […] chama-se a si mesmo Mateus e publicano, para mostrar aos leitores que ninguém deve desesperar da salvação, se se converter a uma vida melhor, já que ele de repente passou de publicano a apóstolo.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInMa3", "original": "Caeteri evangelistae propter verecundiam et honorem Matthaei, noluerunt eum nomine appellare vulgato, sed dixerunt, Levi: duplici quippe vocabulo fuit. Ipse autem Matthaeus, secundum illud quod a Salomone praecipitur : Justus accusator est sui in principio sermonis. Et in alio loco: Dic tu peccata tua, ut justificeris. [...] Matthaeum se et publicanum nominat, ut ostendat legentibus, nullum debere salutem desperare, si ad meliora conversus sit; cum ipse de publicano in apostolum sit repente mutatus."},
+      {"id": "bento-xvi-mateus-2006-mt9-9-publicano-acolhido", "autor": "Bento XVI", "sobre": "papa (1927–2022)", "obra": "Audiência geral de 30 de agosto de 2006", "passagem": "sobre Mt 9,9 (vatican.va (italiano))", "texto": "Jesus acolhe no grupo dos seus íntimos um homem que, segundo as concepções então em voga em Israel, era considerado um pecador público. […] A boa nova do Evangelho consiste precisamente nisto: na oferta da graça de Deus ao pecador!", "link": "https://www.vatican.va/content/benedict-xvi/it/audiences/2006/documents/hf_ben-xvi_aud_20060830.html", "original": "Gesù accoglie nel gruppo dei suoi intimi un uomo che, secondo le concezioni in voga nell’Israele del tempo, era considerato un pubblico peccatore. [...] Il buon annuncio del Vangelo consiste proprio in questo: nell’offerta della grazia di Dio al peccatore!"}
+     ]
+    },
+    {
+     "id": "mesa",
+     "titulo": "À mesa com os pecadores",
+     "versiculos": [10, 11],
+     "itens": [
+      {"id": "jeronimo-mt-mesa-pecadores-ensinar", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Mateus (Commentaria in Matthaeum)", "passagem": "Livro I, sobre Mt 9,10-11 (PL 26)", "texto": "O Senhor ia aos banquetes dos pecadores para ter ocasião de ensinar e oferecer alimentos espirituais aos que o convidavam. Assim, quando se descreve que ele ia muitas vezes a banquetes, não se conta outra coisa senão o que ali fez e o que ensinou, para que se mostrassem a humildade do Senhor em ir aos pecadores e o poder do seu ensinamento na conversão dos que se arrependiam.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInMa3", "original": "Ibat autem Dominus ad convivia peccatorum, ut occasionem haberet docendi, et spirituales invitatoribus suis praeberet cibos. Denique cum frequenter pergere ad convivia describatur, nihil refertur aliud, nisi quid ibi fecerit, quid docuerit, ut et humilitas Domini eundo ad peccatores, et potentia doctrinae ejus in conversione poenitentium demonstraretur."},
+      {"id": "beda-h-mateus-convite-porta-do-coracao", "autor": "São Beda, o Venerável", "sobre": "monge (c. 673–735), Doutor da Igreja", "obra": "Homilias (Homiliae)", "passagem": "homilia 22, na festa de São Mateus (PL 94)", "texto": "Mas, se quisermos buscar com um entendimento mais alto o que se fez, ele não só ofereceu ao Senhor, na sua casa da terra, um banquete corporal, mas lhe preparou um banquete muito mais agradável na casa do seu coração, pela fé e pelo amor.", "link": "https://mlat.uzh.ch/browser?idno=8509", "original": "Porro si altiore intellectu, quae gesta sunt indagare cupimus, non tantum in domo sua terrestri convivium Domino corporale exhibuit, sed multo gratius illi convivium in domo pectoris sui per fidem ac dilectionem paravit,"}
+     ]
+    },
+    {
+     "id": "medico",
+     "titulo": "O médico desceu do céu para os doentes",
+     "versiculos": [12, 13],
+     "itens": [
+      {"id": "agostinho-s80-medico-para-quem-veio", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Sermões (Sermones)", "passagem": "Sermão 80, 4, sobre Mt 9,12-13 (PL 38)", "texto": "«Se os pecadores», diz ele, «não se aproximam de mim, para que vim? Por quem vim? Se todos estão sãos, por que um médico tão grande desceu do céu? Por que nos fez o remédio, não da sua farmácia, mas do seu próprio sangue?»", "link": "https://mlat.uzh.ch/browser?idno=7334", "original": "Si peccatores, inquit, ad me non accedunt, quare veni? propter quos veni? Si omnes sani sunt, quare tantus medicus de coelo descendit? quare nobis medicamentum non de armario suo, sed de sanguine suo fecit?"},
+      {"id": "francisco-misericordiae-vultus-20-mt9-13-justica", "autor": "Papa Francisco", "sobre": "papa (1936–2025)", "obra": "Bula Misericordiae Vultus", "passagem": "Misericordiae Vultus, n. 20 (11 de abril de 2015) (vatican.va (italiano))", "texto": "Diante da visão de uma justiça como mera observância da lei, que julga dividindo as pessoas em justos e pecadores, Jesus procura mostrar o grande dom da misericórdia, que busca os pecadores para lhes oferecer o perdão e a salvação.", "link": "https://www.vatican.va/content/francesco/it/bulls/documents/papa-francesco_bolla_20150411_misericordiae-vultus.html", "original": "Davanti alla visione di una giustizia come mera osservanza della legge, che giudica dividendo le persone in giusti e peccatori, Gesù punta a mostrare il grande dono della misericordia che ricerca i peccatori per offrire loro il perdono e la salvezza."}
+     ]
+    }
+   ]
+  },
+  "3": {
+   "temas": [
+    {
+     "id": "esposo",
+     "titulo": "O esposo presente e o tempo de jejuar",
+     "versiculos": [14, 15],
+     "itens": [
+      {"id": "crisologo-s31-esposo-na-mesa-humano", "autor": "São Pedro Crisólogo", "sobre": "bispo de Ravena (c. 380–450), Doutor da Igreja", "obra": "Sermões (Sermones)", "passagem": "Sermão 31, sobre o jejum (PL 52)", "texto": "Cristo, pois, que então desposava a Igreja, aceitava as mesas, não se negava aos convivas, mostrava-se com piedosa caridade humano, afável, amável, até unir o humano ao divino e fazer da companhia da terra uma comunhão do céu.", "link": "https://mlat.uzh.ch/browser?idno=7597", "original": "Christus ergo qui tunc Ecclesiam desponsabat, indulgebat se mensis, convivantibus se non negabat, humanum, comem, blandum se pia charitate reddebat, donec divinis humana conjungeret, et faceret de terrena societate coeleste consortium."},
+      {"id": "agostinho-s210-jejum-esposo-ausente", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Sermões (Sermones)", "passagem": "Sermão 210, 4, sobre Mt 9,15 (PL 38)", "texto": "Por isso, como o esposo já foi tirado, nós, filhos daquele belo esposo, temos de estar de luto. O mais belo dos filhos dos homens, em cujos lábios se derramou a graça, nas mãos dos perseguidores não teve beleza nem formosura, e a sua vida foi tirada da terra. E com razão nos entristecemos, se ardemos de desejo por ele.", "link": "https://mlat.uzh.ch/browser?idno=7335", "original": "Proinde quia jam sponsus ablatus est, utique nobis filiis illius pulchri sponsi, lugendum est. Speciosus enim forma prae filiis hominum, cujus diffusa gratia in labiis ejus, inter manus persequentium non habuit speciem neque decorem, et ablata est de terra vita ejus. Et recte lugemus, si flagramus desiderio ejus."},
+      {"id": "newman-pps6-s10-mt9-15-o-tempo-de-jejuar", "autor": "São John Henry Newman", "sobre": "cardeal (1801–1890), Doutor da Igreja", "obra": "Sermões paroquiais e simples (Parochial and Plain Sermons)", "passagem": "vol. 6, sermão 10 (Mt 9,15) (Parochial and Plain Sermons, vol. 6 (newmanreader.org))", "texto": "Nosso Senhor dá a entender que, quando lhes fosse tirado, os seus discípulos haveriam de entristecer-se, que então seria o tempo especial da humilhação. «Podem os convidados do casamento ficar de luto», pergunta ele, «enquanto o noivo está com eles? Mas virão dias em que o noivo lhes será tirado, e então jejuarão.»", "link": "https://www.newmanreader.org/works/parochial/volume6/sermon10.html", "original": "our Lord intimates that when He was removed, His disciples should sorrow,—that then was to be the special time for humiliation. \"Can the children of the Bride-chamber mourn,\" He asks, \"as long as the Bridegroom is with them? but the days will come, when the Bridegroom shall be taken from them, and then shall they fast.\" [Matt. ix. 15.]"}
+     ]
+    },
+    {
+     "id": "vinho",
+     "titulo": "Vinho novo em odres novos: cada coisa a seu tempo",
+     "versiculos": [16, 17],
+     "itens": [
+      {"id": "crisostomo-h30-vinho-novo-tempo-certo", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Homilias sobre Mateus (Homiliae in Matthaeum)", "passagem": "homilia 30, col. 367 (PG 57)", "texto": "Quem, diz ele, procura inculcar doutrinas elevadas antes do tempo conveniente, nem quando o tempo chamar para isso achará pessoas preparadas, por as ter tornado inaptas de uma vez.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/In%20Matthaeum%20%28homiliae%201-90%29.pdf", "original": "Ὁ γὰρ πρὸ καιροῦ ζητῶν, φησὶ, τοῦ προσήκοντος τὰ ὑψηλὰ ἐντιθέναι δόγματα, οὐδὲ τοῦ καιροῦ καλοῦντος λοιπὸν ἐπιτηδείους εὑρήσει, ἀχρήστους ἐργασάμενος ἅπαξ."}
+     ]
+    }
+   ]
+  },
+  "4": {
+   "temas": [
+    {
+     "id": "orla",
+     "titulo": "A multidão aperta, a fé toca",
+     "versiculos": [20, 21],
+     "itens": [
+      {"id": "agostinho-s62-orla-fe-toca-multidao-aperta", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Sermões (Sermones)", "passagem": "Sermão 62, 5, sobre a mulher que tocou a orla (PL 38)", "texto": "Se, pois, somos o seu corpo, o que o seu corpo então sofria no meio da multidão é o que a sua Igreja sofre. É apertada pelas multidões, é tocada por poucos. A carne a aperta, a fé a toca. Erguei, pois, os olhos, vo-lo peço, vós que tendes com que ver. Pois tendes o que ver. Erguei os olhos da fé, tocai a ponta da orla do manto: bastará para a salvação.", "link": "https://mlat.uzh.ch/browser?idno=7334", "original": "Si ergo corpus ejus sumus, quod tunc corpus ipsius in turba patiebatur, hoc patitur Ecclesia ipsius. A turbis premitur: a paucis tangitur. Caro eam premit, fides tangit. Erigite igitur oculos, obsecro vos, qui habetis unde videatis. Habetis enim quod videatis. Erigite oculos fidei, tangite extremam fimbriam vestimenti, sufficiet ad salutem."},
+      {"id": "crisologo-s34-mulher-furtar-a-saude", "autor": "São Pedro Crisólogo", "sobre": "bispo de Ravena (c. 380–450), Doutor da Igreja", "obra": "Sermões (Sermones)", "passagem": "Sermão 34, sobre a mulher que tocou a orla (PL 52)", "texto": "A mulher, a quem longos cuidados médicos tinham falhado, refugiou-se numa fé repentina: ela, que se envergonhava de pedir remédio, quis furtar a saúde; quis passar despercebida daquele por quem acreditava poder ser salva.", "link": "https://mlat.uzh.ch/browser?idno=7597", "original": "Confugit mulier ad fidem subitam, cui longa defecerat cura: quae confundebatur medicinam petere, furari voluit sanitatem; nesciri se ab eo voluit, a quo se credidit posse salvari."}
+     ]
+    },
+    {
+     "id": "corpo",
+     "titulo": "Nós, que tocamos todos os dias o corpo de Cristo",
+     "versiculos": [20, 21],
+     "itens": [
+      {"id": "crisologo-s34-tocar-corpo-de-cristo", "autor": "São Pedro Crisólogo", "sobre": "bispo de Ravena (c. 380–450), Doutor da Igreja", "obra": "Sermões (Sermones)", "passagem": "Sermão 34, sobre a mulher que tocou a orla (PL 52)", "texto": "Ouçam os cristãos, que todos os dias tocam o corpo de Cristo, que remédio podem tirar desse mesmo corpo, quando a mulher arrebatou a saúde inteira só da orla de Cristo. Mas, o que devemos chorar, a mulher tirou remédio da ferida, e para nós o próprio remédio se volta em ferida.", "link": "https://mlat.uzh.ch/browser?idno=7597", "original": "Audiant Christiani, qui quotidie corpus Christi attingunt, quamnam de ipso corpore sumere possunt medicinam, quando mulier totam rapuit de sola Christi fimbria sanitatem. Sed quod nobis flendum est, mulier de vulnere medicinam tulit, nobis medicina ipsa retorquetur in vulnus."}
+     ]
+    },
+    {
+     "id": "filha",
+     "titulo": "«Coragem, filha»: a doença não torna ninguém impuro",
+     "versiculos": [22],
+     "itens": [
+      {"id": "crisostomo-h31-filha-pelo-fe", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Homilias sobre Mateus (Homiliae in Matthaeum)", "passagem": "homilia 31, col. 372 (PG 57)", "texto": "A mulher estava cheia de temor; por isso ele diz: «Coragem», e a chama filha, pois a fé a fizera filha.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/In%20Matthaeum%20%28homiliae%201-90%29.pdf", "original": "Καὶ γὰρ περιδεὴς ἦν ἡ γυνή· διὰ τοῦτό φησι, Θάρσει, καὶ θυγατέρα καλεῖ· ἡ γὰρ πίστις αὐτὴν θυγατέρα ἐποίησεν."},
+      {"id": "cirilo-mt-doenca-involuntaria-nao-impura", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário a Mateus, fragmentos (Commentarii in Matthaeum)", "passagem": "Fragmento sobre Mt 9,20-22 (J. Reuss, Matthäus-Kommentare aus der griechischen Kirche, TU 61 (1957); cf. PG 72)", "texto": "Mostra que, diante de Deus, ninguém que sofre uma doença involuntária é impuro.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarii%20in%20Matthaeum.pdf", "original": "Δείκνυσιν, ὅτι παρὰ θεῷ οὐδεὶς ἔχων ἀκούσιον νόσον ἀκάθαρτος."}
+     ]
+    },
+    {
+     "id": "dorme",
+     "titulo": "«Não está morta, dorme»: para Deus, a morte é um sono",
+     "versiculos": [23, 24, 25],
+     "itens": [
+      {"id": "crisologo-s34-morte-e-sono-para-deus", "autor": "São Pedro Crisólogo", "sobre": "bispo de Ravena (c. 380–450), Doutor da Igreja", "obra": "Sermões (Sermones)", "passagem": "Sermão 34, sobre a menina que dorme (PL 52)", "texto": "E, na verdade, para Deus a morte é um sono, porque Deus desperta um morto para a vida mais depressa do que um homem desperta do sono quem dorme; e antes Deus devolve o calor vivificante aos membros gelados pela morte do que um homem consiga infundir vigor a corpos sepultados no sono.", "link": "https://mlat.uzh.ch/browser?idno=7597", "original": "Et vere apud Deum mors somnus est: quia velocius Deus mortuum ad vitam suscitat quam de somno dormiens ab homine suscitetur, et ante Deus frigentibus morte membris vivificantem refundit calorem, quam homo sepultis somno corporibus vigorem possit infundere."},
+      {"id": "crisostomo-h31-dorme-nao-temer-a-morte", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Homilias sobre Mateus (Homiliae in Matthaeum)", "passagem": "homilia 31, col. 373 (PG 57)", "texto": "Mostra ao mesmo tempo que lhe é fácil ressuscitar os mortos (o que fez também com Lázaro, dizendo: «Lázaro, o nosso amigo, adormeceu») e ensina a não temer a morte.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/In%20Matthaeum%20%28homiliae%201-90%29.pdf", "original": "ὁμοῦ καὶ δεικνὺς ὅτι εὔκολον αὐτῷ τοὺς τεθνηκότας ἐγεῖραι (ὃ δὴ καὶ ἐπὶ τοῦ Λαζάρου πεποίηκε, λέγων· Λάζαρος ὁ φίλος ἡμῶν κεκοίμηται), καὶ ἅμα παιδεύων μὴ δεδιέναι τὸν θάνατον·"},
+      {"id": "jeronimo-mt-tibicinas-multidao-fora", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Mateus (Commentaria in Matthaeum)", "passagem": "Livro I, sobre Mt 9,23-25 (PL 26)", "texto": "«E, expulsa a multidão, ele entrou.» Pois não eram dignos de ver o mistério da ressurreição aqueles que zombavam com indignas afrontas de quem ressuscitava a menina.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInMa3", "original": "Et cum ejecta esset turba, intravit. Non enim erant digni, ut viderent mysterium resurgentis, qui resuscitantem indignis contumeliis deridebant."}
+     ]
+    }
+   ]
+  },
+  "5": {
+   "temas": [
+    {
+     "id": "cegos",
+     "titulo": "Os cegos viram porque creram",
+     "versiculos": [27, 28, 29],
+     "itens": [
+      {"id": "hilario-mt-cegos-fe-antes-da-visao", "autor": "Santo Hilário de Poitiers", "sobre": "bispo de Poitiers (c. 315–367), Doutor da Igreja", "obra": "Comentário a Mateus (Commentarius in Matthaeum)", "passagem": "Capítulo 9, 9, sobre Mt 9,28-29 (PL 9)", "texto": "O Senhor, mostrando que não se deve esperar a fé da cura, mas a cura pela fé (pois os cegos viram porque creram, e não creram porque viram; donde se deve entender que é pela fé que se há de merecer o que se pede, e não tomar a fé das coisas alcançadas), promete a vista, se tivessem crido, e a concede aos que creem.", "link": "https://mlat.uzh.ch/browser/cps_2.HilPic.CoInMa", "original": "Quibus Dominus, ostendens non ex salute fidem, sed per fidem salutem exspectandam (caeci enim quia crediderant viderunt, non quia viderant crediderunt: ex quo intelligendum est fide merendum esse quod petitur, non ex impetratis fidem esse sumendam), si credidissent, visum pollicetur, et credentibus praestat"},
+      {"id": "lapide-mt9-28-posso-fazer-fe-no-poder", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentários a Mateus (Commentaria in Matthaeum)", "passagem": "cap. 9, sobre Mt 9,28 (Commentaria in Scripturam Sacram, Paris, Vivès, t. XV)", "texto": "Cristo não respondeu no caminho aos cegos que clamavam e pediam a luz, mas adiou até chegar a casa. E isso, primeiro, para prová-los e acender a sua fé e o seu desejo de cura; segundo, para ensinar que a perseverança é necessária à oração..", "link": "https://archive.org/details/commentariainscr15lapi", "original": "Christus in itinere clamantibus lumenque poscentibus caecis non respondit, sed distulit, donec domum veniret. Idque primo, ut eos probaret, eorumque fidem ac desiderium sanitatis accenderet; secundo, ut perseverantiam orationi necessariam esse doceret"},
+      {"id": "catecismo-2616-mt9-27-oracao-dos-dois-cegos", "autor": "Catecismo da Igreja Católica", "obra": "Catecismo da Igreja Católica", "passagem": "n. 2616 (editio typica latina (vatican.va))", "texto": "O pedido insistente dos cegos, «Tem compaixão de nós, filho de Davi!» (Mt 9,27), ou «Filho de Davi, Jesus, tem compaixão de mim» (Mc 10,47), é retomado na tradição da Oração de Jesus: «Jesus, Cristo, Filho de Deus, Senhor, tem compaixão de mim, pecador!».", "link": "https://www.vatican.va/archive/catechism_lt/p4s1c1a2_lt.htm", "original": "Instans caecorum petitio: « Miserere nostri, fili David » (Mt 9,27) vel « Fili David Iesu, miserere mei » (Mc 10,47) iterum in traditione sumitur Orationis ad Iesum: « Iesu, Christe, Fili Dei, Domine, miserere mei, peccatoris! »."}
+     ]
+    },
+    {
+     "id": "calar",
+     "titulo": "A gratidão que não consegue calar",
+     "versiculos": [30, 31],
+     "itens": [
+      {"id": "jeronimo-mt-cegos-divulgam-beneficio", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Mateus (Commentaria in Matthaeum)", "passagem": "Livro I, sobre Mt 9,30-31 (PL 26)", "texto": "O Senhor, por humildade, fugindo à glória da ostentação, tinha mandado isso; e eles, pela lembrança da graça, não conseguem calar o benefício.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInMa3", "original": "Et Dominus propter humilitatem fugiens jactantiae gloriam, hoc praeceperat: et illi propter memoriam gratiae non possunt tacere beneficium."}
+     ]
+    },
+    {
+     "id": "mudo",
+     "titulo": "O mudo, que nem podia pedir",
+     "versiculos": [32, 33],
+     "itens": [
+      {"id": "lapide-mt9-33-o-mudo-que-nao-podia-pedir", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentários a Mateus (Commentaria in Matthaeum)", "passagem": "cap. 9, sobre Mt 9,32-33 (Commentaria in Scripturam Sacram, Paris, Vivès, t. XV)", "texto": "Admirável bondade e misericórdia de Cristo, que restitui à saúde um homem que nada pedia nem pensava, e que nem podia falar ou pensar (pois estava possuído pelo demônio), apenas pelas preces dos que o traziam; de fato, onde é maior a desgraça, ali está mais perto a compaixão e o socorro de Cristo..", "link": "https://archive.org/details/commentariainscr15lapi", "original": "Mira Christi benignitas et misericordia, qua hominem non petentem , nec cogitantem, imo nec loqui aut cogitare potentem (erat enim possessus a daemone), ad preces duntaxat offerentium eum sanitati restituit ; nimirum, ubi major est calamitas, ibi vicinior est Christi miseratio et opitulatio"}
+     ]
+    }
+   ]
+  },
+  "6": {
+   "temas": [
+    {
+     "id": "aldeias",
+     "titulo": "O Evangelho para grandes e pequenos",
+     "versiculos": [35],
+     "itens": [
+      {"id": "jeronimo-mt-aldeias-e-cidades-igualmente", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Mateus (Commentaria in Matthaeum)", "passagem": "Livro I, sobre Mt 9,35 (PL 26)", "texto": "Vês que pregou o Evangelho igualmente nas aldeias, nas cidades e nos povoados, isto é, a grandes e a pequenos, sem considerar o poder dos nobres, mas a salvação dos que creriam.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInMa3", "original": "Cernis quod aequaliter et villis, et urbibus, et castellis, id est, et magnis et parvis Evangelium praedicaverit, ut non consideraret nobilium potentiam, sed salutem credentium."}
+     ]
+    },
+    {
+     "id": "compaixao",
+     "titulo": "Ovelhas sem pastor: a compaixão de Jesus",
+     "versiculos": [36],
+     "itens": [
+      {"id": "crisostomo-h32-compaixao-sem-retribuicao", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Homilias sobre Mateus (Homiliae in Matthaeum)", "passagem": "homilia 32, col. 379 (PG 57)", "texto": "Repara também aqui como ele começa pelo amor aos homens, e não por alguma recompensa. «Pois compadeceu-se deles, porque estavam cansados e abatidos, como ovelhas que não têm pastor.»", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/In%20Matthaeum%20%28homiliae%201-90%29.pdf", "original": "Θέα δὲ καὶ ἐνταῦθα ἀπὸ φιλανθρωπίας ἀρχόμενον, οὐκ ἐξ ἀμοιβῆς τινος. Ἐσπλαγχνίσθη γὰρ, ὅτι ἦσαν ἐσκυλμένοι καὶ ἐῤῥιμμένοι, ὡς πρόβατα μὴ ἔχοντα ποιμένα."},
+      {"id": "francisco-misericordiae-vultus-8-mt9-36-compaixao", "autor": "Papa Francisco", "sobre": "papa (1936–2025)", "obra": "Bula Misericordiae Vultus", "passagem": "Misericordiae Vultus, n. 8 (11 de abril de 2015) (vatican.va (italiano))", "texto": "Jesus, diante da multidão de pessoas que o seguiam, vendo que estavam cansadas e abatidas, perdidas e sem guia, sentiu desde o fundo do coração uma forte compaixão por elas (cf. Mt 9,36). […] O que movia Jesus em todas as circunstâncias não era senão a misericórdia, com a qual lia no coração dos seus interlocutores e respondia à necessidade mais verdadeira deles.", "link": "https://www.vatican.va/content/francesco/it/bulls/documents/papa-francesco_bolla_20150411_misericordiae-vultus.html", "original": "Gesù, dinanzi alla moltitudine di persone che lo seguivano, vedendo che erano stanche e sfinite, smarrite e senza guida, sentì fin dal profondo del cuore una forte compassione per loro (cfr Mt 9,36). [...] Ciò che muoveva Gesù in tutte le circostanze non era altro che la misericordia, con la quale leggeva nel cuore dei suoi interlocutori e rispondeva al loro bisogno più vero."}
+     ]
+    },
+    {
+     "id": "messe",
+     "titulo": "A messe é grande e os trabalhadores são poucos",
+     "versiculos": [37],
+     "itens": [
+      {"id": "gregorio-h17-messe-grande-poucos-operarios", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Homilias sobre os Evangelhos (Homiliae in Evangelia)", "passagem": "Homilia 17, 3, sobre «a messe é grande» (PL 76)", "texto": "Para uma messe grande os operários são poucos, o que não podemos dizer sem grande tristeza, porque, embora haja quem escute as coisas boas, faltam os que as digam. Eis que o mundo está cheio de sacerdotes, mas na messe de Deus muito raramente se encontra um trabalhador, porque assumimos o ofício sacerdotal, mas não cumprimos a obra do ofício.", "link": "https://mlat.uzh.ch/browser?idno=8053", "original": "Ad messem multam operarii pauci sunt, quod sine gravi moerore loqui non possumus, quia etsi sunt qui bona audiant, desunt qui dicant. Ecce mundus sacerdotibus plenus est, sed tamen in messe Dei rarus valde invenitur operator, quia officium quidem sacerdotale suscepimus, sed opus officii non implemus."},
+      {"id": "jeronimo-mt-messe-escassez-mestres", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Mateus (Commentaria in Matthaeum)", "passagem": "Livro I, sobre Mt 9,36-37 (PL 26)", "texto": "O cansaço do rebanho, das ovelhas e das multidões é culpa dos pastores e falta dos mestres. […] A messe grande significa a multidão dos povos; os poucos trabalhadores, a falta de mestres. E ele manda que roguem ao Senhor da messe que envie trabalhadores para a sua messe.", "link": "https://mlat.uzh.ch/browser/cps_2.HieStr.CoInMa3", "original": "Vexatio gregis et ovium atque turbarum, pastorum culpa, et vitium magistrorum est. [...] Messis multa populorum significat multitudinem: operarii pauci, penuriam magistrorum. Et imperat ut rogent Dominum messis, ut mittat operarios in messem suam."},
+      {"id": "crisostomo-h32-messe-enviados-para-colher", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Homilias sobre Mateus (Homiliae in Matthaeum)", "passagem": "homilia 32, col. 379 (PG 57)", "texto": "Não vos envio, diz ele, para semear, mas para colher. É o que dizia no Evangelho de João: «Outros trabalharam, e vós entrastes no trabalho deles».", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/In%20Matthaeum%20%28homiliae%201-90%29.pdf", "original": "Οὐ γὰρ ἐπὶ τὸν σπόρον ὑμᾶς, φησὶν, ἀλλ' ἐπὶ τὸν ἀμητὸν πέμπω. Ὅπερ ἐν τῷ Ἰωάννῃ ἔλεγεν· Ἄλλοι κεκοπιάκασι, καὶ ὑμεῖς εἰς τὸν κόπον αὐτῶν εἰσεληλύθατε."}
+     ]
+    },
+    {
+     "id": "rogai",
+     "titulo": "«Rogai ao Senhor da messe»: pedir pelos que pregam",
+     "versiculos": [38],
+     "itens": [
+      {"id": "gregorio-h17-rogai-por-nos-pregadores", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Homilias sobre os Evangelhos (Homiliae in Evangelia)", "passagem": "Homilia 17, 3, sobre «rogai ao Senhor da messe» (PL 76)", "texto": "Mas considerai, irmãos caríssimos, considerai o que se diz: «Rogai ao Senhor da messe que envie trabalhadores para a sua messe». Pedi por nós, para que possamos trabalhar dignamente por vós, para que a língua não se entorpeça na exortação, para que, depois de termos assumido o lugar da pregação, o nosso silêncio não nos condene diante do justo juiz.", "link": "https://mlat.uzh.ch/browser?idno=8053", "original": "Sed pensate, fratres charissimi, pensate quod dicitur: Rogate dominum messis, ut mittat operarios in messem suam. Vos pro nobis petite, ut digna vobis operari valeamus, ne ab exhortatione lingua torpeat, ne postquam praedicationis locum suscepimus apud justum judicem nostra nos taciturnitas addicat."},
+      {"id": "tomas-lectura-mt9-37-38-messe-pronta-rezar", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário ao Evangelho de Mateus (Super Matthaeum)", "passagem": "cap. 9, sobre Mt 9,37-38 (Corpus Thomisticum (reportatio de Leodegário de Besançon))", "texto": "Não se fala em messe quando o trigo floresce ou quando está em espiga, mas quando já está em condição de ser colhido; assim os homens já estavam dispostos a crer por efeito dos pregadores: […] Quando temos falta, devemos recorrer a Deus, já que o ofício da pregação só se alcança com preces: pois quem envia os operários é o Senhor, e por isso se diz: «eu vos enviei».", "link": "https://www.corpusthomisticum.org/cml0619.html", "original": "Messis non dicitur quando frumentum florescit, vel cum est in spica, sed tunc quando iam dispositum est ut colligatur; sic homines iam dispositi erant ad credendum per effectum praedicatorum: [...] Quando habemus defectum, debemus recurrere ad Deum, cum officium praedicationis non nisi precibus impetretur: qui enim mittit operarios, est dominus, unde dicitur; ego misi vos."}
+     ]
+    }
+   ]
+  }
+ }
 }
