@@ -1,0 +1,55 @@
+{
+ "livro": "malaquias",
+ "cap": 2,
+ "estado": "em preparo",
+ "atualizado": "2026-12-31",
+ "trechos": [
+  {"id": "1", "titulo": "A aliança de Deus com os sacerdotes", "de": 1},
+  {"id": "2", "titulo": "A mulher da tua juventude", "de": 10},
+  {"id": "3", "titulo": "Onde está o Deus da justiça?", "de": 17}
+ ],
+ "texto": [
+  {"s": "A aliança de Deus com os sacerdotes"},
+  {"v": 1, "t": "E agora, sacerdotes, este mandamento é para vós."},
+  {"v": 2, "t": "Se não escutardes e não levardes a sério dar glória ao meu nome, diz o Senhor dos exércitos, mandarei sobre vós a maldição e amaldiçoarei as vossas bênçãos; sim, já as amaldiçoei, porque não levais isto a sério.", "np": 1},
+  {"v": 3, "l": ["Eis que vou repreender a vossa descendência", "e espalhar esterco no vosso rosto,", "o esterco das vossas festas,", "e sereis levados com ele;"]},
+  {"v": 4, "l": ["e sabereis que eu vos enviei este mandamento,", "para que continue", "a minha aliança com Levi,", "diz o Senhor dos exércitos."]},
+  {"v": 5, "l": ["A minha aliança com ele era de vida e de paz,", "e eu as dei a ele, junto com o temor;", "e ele me temeu", "e tremia diante do meu nome."], "np": 1},
+  {"v": 6, "l": ["A lei da verdade estava na sua boca,", "e não se encontrava injustiça nos seus lábios;", "andava comigo em paz e retidão", "e afastou muitos da iniquidade."]},
+  {"v": 7, "l": ["Pois os lábios do sacerdote", "guardam o conhecimento,", "e da sua boca se busca a lei,", "porque ele é o mensageiro do Senhor dos exércitos."]},
+  {"v": 8, "l": ["Mas vós vos desviastes do caminho", "e fizestes tropeçar muitos na lei;", "corrompestes a aliança de Levi,", "diz o Senhor dos exércitos;"], "np": 1},
+  {"v": 9, "l": ["por isso também eu vos tornei", "desprezíveis e vis diante de todo o povo,", "porque não guardastes os meus caminhos", "e fizestes acepção de pessoas na aplicação da lei."]},
+  {"s": "A mulher da tua juventude"},
+  {"v": 10, "t": "Não temos todos nós um só Pai? Não foi um só Deus que nos criou? Por que, então, cada um de nós trai o seu irmão, profanando a aliança dos nossos pais?"},
+  {"v": 11, "t": "Judá foi traidor, e cometeu-se uma abominação em Israel e em Jerusalém; pois Judá profanou o santuário que o Senhor ama e se casou com a filha de um deus estrangeiro."},
+  {"v": 12, "t": "Que o Senhor extermine das tendas de Jacó quem faz isso, o que vigia e o que responde, e também quem apresenta uma oferta ao Senhor dos exércitos."},
+  {"v": 13, "t": "E fazeis ainda isto: cobris de lágrimas o altar do Senhor, com prantos e gemidos, porque eu não olho mais para a oferta nem aceito com agrado coisa alguma da vossa mão.", "np": 1},
+  {"v": 14, "t": "E dizeis: Por quê? Porque o Senhor foi testemunha entre ti e a mulher da tua juventude, a quem foste infiel, embora ela seja a tua companheira e a mulher da tua aliança."},
+  {"v": 15, "t": "Não fez ele um só ser, e não é dele o resto do espírito? E que busca esse único ser? Uma descendência de Deus. Guardai, pois, o vosso espírito, e não sejas infiel à mulher da tua juventude."},
+  {"v": 16, "t": "Quem repudia a sua mulher por aversão, diz o Senhor, Deus de Israel, cobre de violência a sua veste, diz o Senhor dos exércitos. Guardai o vosso espírito e não sejais infiéis.", "np": 1},
+  {"s": "Onde está o Deus da justiça?"},
+  {"v": 17, "t": "Cansais o Senhor com as vossas palavras e dizeis: Em que o cansamos? Quando dizeis: Todo aquele que faz o mal é bom aos olhos do Senhor, e ele se agrada deles; ou: Onde está o Deus da justiça?"}
+ ],
+ "notas": [
+  {"id": "n01", "v": 3, "apos": "esterco", "texto": "O esterco dos animais sacrificados era levado para fora e queimado longe do altar (Ex 29,14).", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 4, "apos": "Levi", "texto": "Os sacerdotes eram da tribo de Levi.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 11, "apos": "estrangeiro", "texto": "Uma mulher que adorava outro deus.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n04", "v": 12, "apos": "responde", "texto": "Provavelmente um modo de dizer «todos, sem exceção».", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n05", "v": 15, "apos": "ser", "texto": "O homem e a mulher, que no matrimônio se tornam uma só carne (Gn 2,24).", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {},
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "ml-2-16-repudio",
+    "ref": "Ml 2,16",
+    "titulo": "Ml 2,16: «Quem repudia a sua mulher por aversão» ou «Eu odeio o repúdio»?",
+    "contexto": "O hebraico, ao pé da letra, diz «pois odeia, repudiar, diz o Senhor», e não deixa claro quem odeia: o marido que manda embora a mulher ou o próprio Deus. A Nova Vulgata entende o marido. Muitas Bíblias modernas entendem Deus, mudando um pouco a forma do verbo.",
+    "opcoes": [
+     {"id": "a", "texto": "«Quem repudia a sua mulher por aversão, diz o Senhor, Deus de Israel, cobre de violência a sua veste»", "nota": "Como a Nova Vulgata; mantém o verbo hebraico como está, na terceira pessoa.", "recomendada": true},
+     {"id": "b", "texto": "«Pois eu odeio o repúdio, diz o Senhor, Deus de Israel, e aquele que cobre de violência a sua veste»", "nota": "Mais direta e conhecida; muda a pessoa do verbo hebraico."}
+    ]
+   }
+  ]
+ }
+}

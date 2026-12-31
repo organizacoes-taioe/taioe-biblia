@@ -1,0 +1,52 @@
+{
+ "livro": "malaquias",
+ "cap": 3,
+ "estado": "em preparo",
+ "atualizado": "2026-12-31",
+ "trechos": [
+  {"id": "1", "titulo": "O mensageiro que prepara o caminho", "de": 1},
+  {"id": "2", "titulo": "Voltai para mim, e eu voltarei para vós", "de": 6},
+  {"id": "3", "titulo": "O livro de memória e o sol da justiça", "de": 13},
+  {"id": "4", "titulo": "Elias, antes do dia do Senhor", "de": 22}
+ ],
+ "texto": [
+  {"s": "O mensageiro que prepara o caminho"},
+  {"v": 1, "t": "Eis que envio o meu mensageiro, e ele preparará o caminho diante de mim; e de repente virá ao seu templo o Senhor que vós buscais, e o mensageiro da aliança, que vós desejais. Eis que ele vem, diz o Senhor dos exércitos;"},
+  {"v": 2, "t": "mas quem poderá suportar o dia da sua vinda? E quem ficará de pé quando ele aparecer? Pois ele é como o fogo do fundidor e como o sabão dos lavadeiros."},
+  {"v": 3, "t": "Ele se sentará para fundir e purificar a prata; purificará os filhos de Levi e os refinará como o ouro e a prata, e eles oferecerão ao Senhor sacrifícios com justiça."},
+  {"v": 4, "t": "Então a oferta de Judá e de Jerusalém será agradável ao Senhor, como nos dias antigos e nos anos de outrora."},
+  {"v": 5, "t": "Eu me aproximarei de vós para o julgamento e serei uma testemunha pronta contra os feiticeiros, os adúlteros e os perjuros, contra os que exploram o salário do trabalhador, a viúva e o órfão, e contra os que desviam o direito do estrangeiro e não me temem, diz o Senhor dos exércitos.", "np": 1},
+  {"s": "Voltai para mim, e eu voltarei para vós"},
+  {"v": 6, "l": ["Pois eu, o Senhor, não mudo;", "e vós, filhos de Jacó,", "não fostes consumidos."]},
+  {"v": 7, "l": ["Desde os dias dos vossos pais", "vos afastastes dos meus preceitos", "e não os guardastes.", "Voltai para mim,", "e eu voltarei para vós,", "diz o Senhor dos exércitos.", "Mas vós dizeis: Em que devemos voltar?"]},
+  {"v": 8, "l": ["Pode um homem defraudar a Deus?", "Mas vós me defraudais.", "E dizeis: Em que te defraudamos?", "Nos dízimos e nas ofertas."], "np": 1},
+  {"v": 9, "l": ["Estais sob a maldição,", "porque me defraudais, a nação inteira."]},
+  {"v": 10, "l": ["Trazei todo o dízimo para o celeiro,", "para que haja alimento na minha casa;", "e provai-me nisto,", "diz o Senhor dos exércitos:", "vede se não vos abrirei as comportas do céu", "e não derramarei sobre vós", "uma bênção sem medida;"], "np": 1},
+  {"v": 11, "l": ["por vós repreenderei o devorador,", "e ele não destruirá o fruto da terra,", "e a vinha não será estéril no campo,", "diz o Senhor dos exércitos."]},
+  {"v": 12, "l": ["Todas as nações vos chamarão felizes,", "pois sereis uma terra de delícias,", "diz o Senhor dos exércitos."]},
+  {"s": "O livro de memória e o sol da justiça"},
+  {"v": 13, "t": "As vossas palavras contra mim foram duras, diz o Senhor;"},
+  {"v": 14, "t": "e dizeis: Que dissemos contra ti? Dizeis: É inútil servir a Deus; que proveito tivemos em guardar os seus mandamentos e em andar de luto diante do Senhor dos exércitos?"},
+  {"v": 15, "t": "Agora, pois, chamamos felizes os arrogantes; os que praticam a impiedade prosperam, põem Deus à prova e escapam."},
+  {"v": 16, "t": "Então os que temiam o Senhor falaram uns com os outros. O Senhor prestou atenção e ouviu; e foi escrito diante dele um livro de memória em favor dos que temem o Senhor e pensam no seu nome.", "np": 1},
+  {"v": 17, "t": "Eles serão para mim, diz o Senhor dos exércitos, a minha propriedade particular no dia que eu preparo; e terei compaixão deles, como um homem tem compaixão do filho que o serve."},
+  {"v": 18, "t": "Então vereis de novo a diferença entre o justo e o ímpio, entre quem serve a Deus e quem não o serve."},
+  {"v": 19, "t": "Pois eis que vem o dia, ardente como uma fornalha; todos os arrogantes e todos os que praticam a impiedade serão como palha; o dia que vem os queimará, diz o Senhor dos exércitos, e não lhes deixará nem raiz nem ramo.", "np": 1},
+  {"v": 20, "t": "Mas para vós, que temeis o meu nome, nascerá o sol da justiça, trazendo a cura nas suas asas; e saireis e saltareis como bezerros cevados,", "np": 1},
+  {"v": 21, "t": "e pisareis os ímpios, que serão como cinza debaixo da planta dos vossos pés, no dia que eu preparo, diz o Senhor dos exércitos."},
+  {"s": "Elias, antes do dia do Senhor"},
+  {"v": 22, "l": ["Lembrai-vos da lei de Moisés, meu servo,", "a quem prescrevi,", "no Horeb, para todo Israel,", "preceitos e normas."]},
+  {"v": 23, "l": ["Eis que vos enviarei", "o profeta Elias,", "antes que venha o dia do Senhor,", "grande e terrível;"], "np": 1},
+  {"v": 24, "l": ["ele fará voltar o coração dos pais para os filhos", "e o coração dos filhos para os pais,", "para que eu não venha", "e fira a terra com o anátema."]}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "mim", "texto": "Jesus aplica estas palavras a João Batista (Mt 11,10).", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 2, "apos": "fundidor", "texto": "O fundidor derretia o metal para separar dele as impurezas.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 10, "apos": "dízimo", "texto": "A décima parte das colheitas, que sustentava os levitas e os sacerdotes.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n04", "v": 11, "apos": "devorador", "texto": "O gafanhoto, ou outra praga das colheitas.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n05", "v": 19, "texto": "Em outras Bíblias, os versículos 19 a 24 formam o capítulo 4.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n06", "v": 20, "apos": "justiça", "texto": "A Igreja reconhece Cristo neste sol que nasce.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n07", "v": 23, "apos": "Elias", "texto": "Elias tinha sido levado ao céu num carro de fogo (2Rs 2,11). Jesus diz que ele já veio, na pessoa de João Batista (Mt 17,10-13).", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}
