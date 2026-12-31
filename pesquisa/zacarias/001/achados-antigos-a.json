@@ -326,34 +326,6 @@
   "direitos": "domínio público"
  },
  {
-  "id": "jeronimo-zc1-10-enviados-percorrem-a-terra",
-  "autor": "São Jerônimo",
-  "autor_id": "São Jerônimo",
-  "datas": "c. 347–420",
-  "titulo_autor": "presbítero e doutor da Igreja",
-  "obra": "Comentário a Zacarias (Commentaria in Zachariam)",
-  "passagem": "livro I, sobre Zc 1,10-11",
-  "edicao": "PL 25",
-  "livro": "zacarias",
-  "capitulo": 1,
-  "trecho": 2,
-  "versiculos": [
-   10,
-   11
-  ],
-  "lingua": "la",
-  "original": "A Domino enim missi sunt apostoli, ut totum orbem Evangelica praedicatione complerent, qui postquam expleverunt opus, reversi sunt ad magni consilii angelum qui stabat inter eos, qui cum Apostolo loquebantur: Christi bonus odor sumus in his qui salvi fiunt, et in his qui pereunt, et inter utriusque vocationis populos. Et dixerunt ad eum: Perambulavimus terram, implevimus opus quod nobis injunctum est, et ecce omnis terra habitatur et quiescit, quae ante deserta erat a Deo: nunc habitatio ejus est",
-  "fonte_url": "https://mlat.uzh.ch/browser?idno=7181",
-  "traducao_pt": "De fato, os apóstolos foram enviados pelo Senhor para encher o mundo inteiro com a pregação do Evangelho; cumprida a obra, voltaram ao anjo do grande conselho, que estava no meio deles, os quais diziam com o Apóstolo: «Somos o bom odor de Cristo entre os que se salvam e entre os que se perdem». E disseram-lhe: «Percorremos a terra, cumprimos a obra que nos foi imposta, e eis que toda a terra está habitada e tranquila»: a terra que antes Deus tinha abandonado é agora a sua morada",
-  "temas": [
-   "os apóstolos",
-   "a missão"
-  ],
-  "resumo": "Os que percorrem a terra figuram os apóstolos, que voltam a Cristo depois de levar o Evangelho ao mundo.",
-  "relevancia": 2,
-  "direitos": "domínio público"
- },
- {
   "id": "jeronimo-zc1-11-anjos-das-nacoes-e-o-intercessor",
   "autor": "São Jerônimo",
   "autor_id": "São Jerônimo",
@@ -435,5 +407,467 @@
   "resumo": "A Igreja que esfria na caridade é provada pela perseguição e reconstruída pela misericórdia.",
   "relevancia": 2,
   "direitos": "domínio público"
+ },
+ {
+  "id": "teodoreto-zc1-3-quem-nao-ouve-vira-as-costas",
+  "autor": "Teodoreto de Ciro",
+  "autor_id": "Teodoreto de Ciro",
+  "datas": "c. 393–c. 460",
+  "titulo_autor": "bispo de Ciro",
+  "obra": "Comentário aos doze profetas, sobre Zacarias (Interpretatio in Zachariam)",
+  "passagem": "sobre Zc 1,3",
+  "edicao": "PG 81",
+  "livro": "zacarias",
+  "capitulo": 1,
+  "trecho": 1,
+  "versiculos": [
+   3
+  ],
+  "lingua": "grc",
+  "original": "Τούτῳ ἔοικε τὸ ἀλλαχοῦ εἰρημένον· \"Ἔδωκαν ἐπὶ μὲ νῶτα, καὶ οὐ πρόσωπα αὑτῶν.\" Ὁ γὰρ τῶν θείων λογίων σπου δαίως ἐπαΐειν οὐκ ἀνεχόμενος, τῷ ἀποστρεφομένῳ καὶ τὰ νῶτα διδόντι ἔοικεν ἀκριβῶς. Λέγει τοίνυν, ὅτι Ἐὰν τοῖς ἐμοῖς προσχεῖν ἐθελήσητε νόμοις, τῆς ἐμῆς τεύξεσθε προμηθείας·",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf",
+  "traducao_pt": "Parecido com isto é o que se diz em outro lugar: «Viraram-me as costas, e não o rosto». Pois quem não suporta escutar com empenho as palavras divinas parece-se exatamente com quem se desvia e vira as costas. Diz ele, portanto: Se quiserdes atender às minhas leis, alcançareis a minha providência.",
+  "temas": [
+   "a conversão",
+   "a escuta"
+  ],
+  "resumo": "Voltar para Deus é voltar a escutá-lo: quem não ouve a sua palavra vira-lhe as costas.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "teodoreto-zc1-8-anjos-vistos-em-figuras",
+  "autor": "Teodoreto de Ciro",
+  "autor_id": "Teodoreto de Ciro",
+  "datas": "c. 393–c. 460",
+  "titulo_autor": "bispo de Ciro",
+  "obra": "Comentário aos doze profetas, sobre Zacarias (Interpretatio in Zachariam)",
+  "passagem": "sobre Zc 1,8-11",
+  "edicao": "PG 81",
+  "livro": "zacarias",
+  "capitulo": 1,
+  "trecho": 2,
+  "versiculos": [
+   8,
+   9,
+   10
+  ],
+  "lingua": "grc",
+  "original": "Οἱ μὲν ὀφθέντες δῆλον ὅτι ἀόρατοι δυνά μεις ὑπάρχουσιν, εἰς διακονίαν ἀποστελλόμεναι, κατὰ τὸν θεῖον Ἀπόστολον, διὰ τοὺς μέλλοντας κληρονομεῖν σωτηρίαν. Ὁρῶνται δὲ αὐτῶν οὐχ αἱ φύσεις· ἀσώματοι γὰρ αὗται· ἀλλὰ κατὰ χρείαν ἑκάστην ἐκτυποῖ τούτων τὴν θεωρίαν ὁ τούτων καὶ τῶν ἁπάν των Δεσπότης. Καὶ τοῦτο ἡμᾶς σαφῶς ἡ θεία διδάσκει Γραφὴ, διάφορα αὐτῶν ὑποδεικνῦσα τὰ σχήματα· ἄλλως μὲν γὰρ αὐτοὺς ἴδεν ὁ Δανιὴλ, καὶ ἄλλως Ἰεζεκιὴλ, καὶ Ἡσαΐας καὶ Μιχαίας ἐν σχήμασιν ἑτέροις. Οὐ πολύμορφοι δὲ, ἀλλ' ἀσώματοι αἱ νοηταὶ φύσεις, πρὸς δὲ τὸ χρήσιμον ὁ τούτων Δεσπό της σχηματίζει τὰς θεωρίας.",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf",
+  "traducao_pt": "É claro que os que foram vistos são potências invisíveis, enviadas para servir, segundo o divino Apóstolo, «em favor dos que hão de herdar a salvação». O que se vê, porém, não é a natureza deles, pois ela é sem corpo; mas o Senhor deles e de todas as coisas molda a visão deles conforme cada necessidade. É o que nos ensina claramente a divina Escritura, que no-los mostra em figuras diferentes: de um modo os viu Daniel, de outro Ezequiel, e Isaías e Miqueias em outras figuras. As naturezas espirituais não têm muitas formas, mas são sem corpo, e o Senhor delas dá forma às visões segundo o que é útil.",
+  "temas": [
+   "os anjos",
+   "as visões"
+  ],
+  "resumo": "Os anjos não têm corpo: Deus lhes dá figura conforme o que convém a quem os vê.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "cirilo-zc1-13-palavras-boas-depois-do-silencio",
+  "autor": "São Cirilo de Alexandria",
+  "autor_id": "São Cirilo de Alexandria",
+  "datas": "c. 376–444",
+  "titulo_autor": "bispo e doutor da Igreja",
+  "obra": "Comentário aos doze profetas (Commentarius in XII prophetas), sobre Zacarias",
+  "passagem": "sobre Zc 1,13-14",
+  "edicao": "PG 72",
+  "livro": "zacarias",
+  "capitulo": 1,
+  "trecho": 2,
+  "versiculos": [
+   13,
+   14
+  ],
+  "lingua": "grc",
+  "original": "παρ' ὅλον γὰρ τῆς αἰχμαλωσίας αὐτῶν τὸν καιρὸν οὐ ῥῆμα τάχα που χρηστὸν εἰρηκὼς, οὐχ ἑτέρου τινὸς τῶν παρακαλεῖν εἰωθότων ἀξιώσας αὐτοὺς, ἄρχεται χρηστοεπεῖν, καὶ τῆς ἐπ' αὐτοῖς ἡμερότητος καταβάλλεται τὴν ἀρχήν. ἐκ περιχαρείας δὴ οὖν τῆς ἄγαν ὁ θεσπέσιος ἄγγελος διακεκραγέναι λοιπὸν τῷ Προφήτῃ προστέταχε καὶ διακονεῖν εἰς ἅπαντας τὰ παρὰ Θεοῦ.",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20xii%20prophetas%20minores.pdf",
+  "traducao_pt": "Pois, durante todo o tempo do cativeiro deles, talvez não tivesse dito uma só palavra bondosa nem os tivesse julgado dignos de alguma outra das que costumam consolar; agora começa a falar-lhes com bondade e lança o princípio da sua mansidão para com eles. Por isso, tomado de grande alegria, o divino anjo manda então ao Profeta que grite e leve a todos o que vem de Deus.",
+  "temas": [
+   "o consolo"
+  ],
+  "resumo": "Depois do longo silêncio do exílio, Deus volta a falar com bondade, e o anjo manda gritá-lo.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "cirilo-zc1-16-igreja-e-alma-reedificadas",
+  "autor": "São Cirilo de Alexandria",
+  "autor_id": "São Cirilo de Alexandria",
+  "datas": "c. 376–444",
+  "titulo_autor": "bispo e doutor da Igreja",
+  "obra": "Comentário aos doze profetas (Commentarius in XII prophetas), sobre Zacarias",
+  "passagem": "sobre Zc 1,16",
+  "edicao": "PG 72",
+  "livro": "zacarias",
+  "capitulo": 1,
+  "trecho": 2,
+  "versiculos": [
+   16
+  ],
+  "lingua": "grc",
+  "original": "Ὁρῶμεν δὲ, ὅτι διαγυμνάζων ἔσθ' ὅτε Θεὸς τῶν ἁγίων τὴν πίστιν, καὶ τῶν προσκειμένων αὐτῷ τὴν ἀγάπησιν, ἐφίησι κατὰ καιροὺς διώκεσθαι τὴν Ἐκκλησίαν. ἀλλ' ὀλίγα παθοῦσαν εὐθὺς ἀνίστησι, καὶ ἀνατειχίζει πάλιν ταῖς ἐπικουρίαις, καὶ τῇ ἄνωθεν χάριτι τὸν ἴδιον οἶκον στεφανοῖ. καὶ ἕκαστος δὲ τῶν εὐσεβεῖν ᾑρημένων καὶ πόλις ἐστὶ καὶ οἶκος Θεοῦ.",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20xii%20prophetas%20minores.pdf",
+  "traducao_pt": "Vemos que Deus, exercitando às vezes a fé dos santos e o amor dos que a ele se apegam, permite que, de tempos em tempos, a Igreja seja perseguida. Mas, depois de ela ter sofrido pouco, logo a levanta, torna a cercá-la de muralhas com os seus socorros e, com a graça do alto, coroa a sua própria casa. E cada um dos que escolheram viver piedosamente é também cidade e casa de Deus.",
+  "temas": [
+   "a Igreja perseguida",
+   "a alma, casa de Deus"
+  ],
+  "resumo": "A misericórdia que volta a Jerusalém reergue a Igreja perseguida e cada alma fiel.",
+  "relevancia": 3,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "cirilo-zc1-17-cidades-vazias-voltam-a-encher",
+  "autor": "São Cirilo de Alexandria",
+  "autor_id": "São Cirilo de Alexandria",
+  "datas": "c. 376–444",
+  "titulo_autor": "bispo e doutor da Igreja",
+  "obra": "Comentário aos doze profetas (Commentarius in XII prophetas), sobre Zacarias",
+  "passagem": "sobre Zc 1,17",
+  "edicao": "PG 72",
+  "livro": "zacarias",
+  "capitulo": 1,
+  "trecho": 2,
+  "versiculos": [
+   17
+  ],
+  "lingua": "grc",
+  "original": "τούτων ἁπάντων ἔσεσθαι πέρας ἐπαγγέλλεται. διαχυθήσονται γάρ φησι πόλεις ἐν ἀγαθοῖς, τουτέστιν, ἐν ταῖς ἀρχαίαις εὐημερίαις ἔσονται, καὶ παρακειμένων αὐταῖς τῶν εἰς ἀφθονίαν ἀγαθῶν, μεταβαλοῦσι τὴν ὄψιν, καὶ ἀναδραμοῦνται πάλιν ἐν τοῖς κατ' εὐχήν.",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20xii%20prophetas%20minores.pdf",
+  "traducao_pt": "Ele promete que haverá um fim para todas essas coisas. Pois diz: As cidades transbordarão de bens, isto é, voltarão à antiga prosperidade e, tendo à mão os bens em abundância, mudarão de aspecto e tornarão a florescer como se desejava.",
+  "temas": [
+   "a esperança"
+  ],
+  "resumo": "Às cidades arruinadas do exílio Deus promete o fim da miséria e a volta da fartura.",
+  "relevancia": 1,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "agostinho-serm142-zc1-3-quem-se-afastou-foste-tu",
+  "autor": "Santo Agostinho",
+  "autor_id": "Santo Agostinho",
+  "datas": "354–430",
+  "titulo_autor": "bispo de Hipona e doutor da Igreja",
+  "obra": "Sermão 142 (Sermo 142)",
+  "passagem": "Sermão 142, 4",
+  "edicao": "PL 38",
+  "livro": "zacarias",
+  "capitulo": 1,
+  "trecho": 1,
+  "versiculos": [
+   3
+  ],
+  "lingua": "la",
+  "original": "Audi potius vocantem, et dicentem, Convertimini ad me, et convertar ad vos. Non enim Deus advertitur, et convertitur: manens corripit, incommutabilis corripit. Aversus est, quia tu te avertisti. Tu ab illo fecisti casum, non ipse a te fecit occasum. Ergo audi dicentem tibi, Convertimini ad me, et convertar ad vos. Hoc est enim, Convertor ad vos, quia convertimini ad me. Fugientis dorsa persequitur, faciem redeuntis illuminat.",
+  "fonte_url": "https://mlat.uzh.ch/browser?idno=7334",
+  "traducao_pt": "Ouve antes aquele que te chama e diz: «Voltai para mim, e eu voltarei para vós». Deus não se desvia nem se volta: permanecendo o mesmo, corrige; imutável, corrige. Ele está afastado porque tu te afastaste. Foste tu que caíste para longe dele; não foi ele que se pôs para ti como o sol no ocaso. Ouve, pois, o que ele te diz: «Voltai para mim, e eu voltarei para vós». Isto é: Volto para vós porque vós voltais para mim. Ele persegue as costas de quem foge e ilumina o rosto de quem volta.",
+  "temas": [
+   "a conversão",
+   "Deus não muda"
+  ],
+  "resumo": "Deus não muda: quem se afastou fomos nós, e ao voltarmos encontramos o seu rosto.",
+  "relevancia": 3,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "crisostomo-penitencia-zc1-3-pronto-para-perdoar",
+  "autor": "São João Crisóstomo",
+  "autor_id": "São João Crisóstomo",
+  "datas": "c. 347–407",
+  "titulo_autor": "bispo de Constantinopla e doutor da Igreja",
+  "obra": "Sobre a penitência (De paenitentia)",
+  "passagem": "PG 49, col. 325",
+  "edicao": "PG 49",
+  "livro": "zacarias",
+  "capitulo": 1,
+  "trecho": 1,
+  "versiculos": [
+   3
+  ],
+  "lingua": "grc",
+  "original": "Βαρὺς ὁ Θεὸς πανταχοῦ φαίνεται τοῖς δικαίοις, χρηστὸς δὲ τοῖς ἁμαρτωλοῖς, καὶ ταχὺς εἰς φιλανθρωπίαν· τὸν ἁμαρτάνοντα καὶ πεσόντα διανίστησι, καί φησι πρὸς αὐτόν· Μὴ ὁ πίπτων οὐκ ἀνίσταται; ἢ ὁ ἀποστρέφων οὐκ ἐπιστρέφει; καὶ Ἱνατί ἀπέστρεψεν ἀποστροφὴν ἀναιδῆ ἡ ἀσύνετος θυγάτηρ Ἰούδα; καὶ πάλιν· Ἐπιστράφητε πρός με, καὶ ἐπιστραφήσομαι πρὸς ὑμᾶς.",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/De%20paenitentia.pdf",
+  "traducao_pt": "Deus se mostra em toda parte severo com os justos, mas bondoso com os pecadores e rápido na misericórdia; levanta o que pecou e caiu e lhe diz: «Aquele que cai não se levanta? Ou o que se desvia não volta?», e ainda: «Por que a filha insensata de Judá se desviou com um desvio descarado?», e de novo: «Voltai para mim, e eu voltarei para vós».",
+  "temas": [
+   "a penitência",
+   "a misericórdia"
+  ],
+  "resumo": "«Voltai para mim» é a voz de um Deus rápido em levantar o pecador caído.",
+  "relevancia": 2,
+  "direitos": "domínio público",
+  "nota_edicao": "a autoria das homilias «De paenitentia» é em parte discutida"
+ },
+ {
+  "id": "damasceno-barlaam-zc1-3-cair-e-levantar-logo",
+  "autor": "São João Damasceno",
+  "autor_id": "São João Damasceno",
+  "datas": "c. 675–749",
+  "titulo_autor": "monge e doutor da Igreja",
+  "obra": "Vida de Barlaão e Josafá (Vita Barlaam et Joasaph)",
+  "passagem": "cap. 11",
+  "edicao": "PG 96",
+  "livro": "zacarias",
+  "capitulo": 1,
+  "trecho": 1,
+  "versiculos": [
+   3
+  ],
+  "lingua": "grc",
+  "original": "ἐὰν δὲ συμβῇ πεσεῖν, εὐθὺς ἀναπηδῆσαι χρή, καὶ στῆναι πάλιν εἰς τὸν καλὸν ἀγῶνα· καὶ ὁσάκις ἂν τοῦτο συμβῇ, κἀκεῖνο αὐτίκα ἔστω τὸ τῆς ἐγέρσεως καὶ στάσεως ἕως τῆς τελευτῆς. Ἐπιστράφητε γὰρ πρός με, καὶ ἐπιστραφήσομαι πρὸς ὑμᾶς, λέγει Κύριος ὁ Θεός.",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20of%20Damascus_PG%2094-96/Vita%20Barlaam%20et%20Joasaph.pdf",
+  "traducao_pt": "Se, porém, acontecer de cair, é preciso saltar logo de pé e pôr-se de novo no bom combate; e, quantas vezes isso acontecer, que logo se siga esse levantar-se e firmar-se, até o fim. Pois «voltai para mim, e eu voltarei para vós, diz o Senhor Deus».",
+  "temas": [
+   "a penitência",
+   "a perseverança"
+  ],
+  "resumo": "Cair não é o fim: levantar-se sempre, porque Deus volta a quem volta.",
+  "relevancia": 3,
+  "direitos": "domínio público",
+  "nota_edicao": "a autoria de São João Damasceno é discutida"
+ },
+ {
+  "id": "crisostomo-hom-2cor-zc1-15-rapina-irrita-deus",
+  "autor": "São João Crisóstomo",
+  "autor_id": "São João Crisóstomo",
+  "datas": "c. 347–407",
+  "titulo_autor": "bispo de Constantinopla e doutor da Igreja",
+  "obra": "Homilias sobre a Segunda Carta aos Coríntios (In epistulam ii ad Corinthios)",
+  "passagem": "homilia 23 (PG 61, col. 562)",
+  "edicao": "PG 61",
+  "livro": "zacarias",
+  "capitulo": 1,
+  "trecho": 2,
+  "versiculos": [
+   15
+  ],
+  "lingua": "grc",
+  "original": "Καὶ τοσοῦτον τοῦτό ἐστιν, ὅτι τοῦτο μόνον πολλάκις ἵλεων τὸν Θεὸν ἐποίησε· κἂν ὁ πάσχων κακῶς ἀνάξιος ᾖ βοηθείας, ὅταν μεθ' ὑπερβολῆς τοῦτο πάθῃ, καὶ εἰς τὴν ἑαυτοῦ συγγνώμην τὸν Θεὸν ἐπισπᾶται, καὶ εἰς τὴν ἄμυναν τοῦ ποιοῦντος ἐντεῦθεν μόνον. Διὸ καὶ τοῖς βαρβάροις ἔλεγεν ὁ Θεὸς ἄνωθεν, Ἐγὼ μὲν παρέδωκα αὐτοὺς εἰς ὀλίγα, αὐτοὶ δὲ συνεπέθεντο εἰς κακά· διὰ τοῦτο τὰ ἀνήκεστα πείσονται. Οὐ γὰρ ἔστιν, οὐκ ἔστιν οὐδὲν τὸν Θεὸν οὕτω παροξῦνον, ὡς τὸ ἁρπάζειν καὶ βιάζεσθαι καὶ πλεονεκτεῖν.",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/In%20epistulam%20ii%20ad%20Corinthios%20(homiliae%201-30).pdf",
+  "traducao_pt": "E tanto é assim que muitas vezes só isto tornou Deus propício: ainda que o maltratado não mereça socorro, quando o sofre com excesso, atrai Deus para o seu perdão e, só por isso, para a vingança contra quem o faz. Por isso dizia Deus do alto também aos bárbaros: «Eu os entreguei para pouco, mas eles se juntaram para o mal»; por isso hão de sofrer o irremediável. Pois não há, não há nada que irrite tanto a Deus como roubar, fazer violência e querer mais do que é seu.",
+  "temas": [
+   "a injustiça",
+   "a compaixão de Deus"
+  ],
+  "resumo": "O excesso do opressor comove Deus pelo oprimido: nada o irrita tanto quanto a rapina.",
+  "relevancia": 3,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "guilherme-contemplar-zc1-3-da-o-querer",
+  "autor": "Guilherme de Saint-Thierry",
+  "autor_id": "Guilherme de Saint-Thierry",
+  "datas": "c. 1085–1148",
+  "titulo_autor": "abade e monge cisterciense",
+  "obra": "A contemplação de Deus (De contemplando Deo)",
+  "passagem": "2",
+  "edicao": "PL 184",
+  "livro": "zacarias",
+  "capitulo": 1,
+  "trecho": 1,
+  "versiculos": [
+   3
+  ],
+  "lingua": "la",
+  "original": "Si non sum conversus, Deus virtutum, converte me: si tu es aversus, Deus virtutum, convertere. Tu dixisti, Si converteris, Israel, convertere; et iterum, Convertimini ad me, et ego convertar ad vos. Tu scis domum gratiae tuae in corde pauperis tui: paratum cor meum, Deus, paratum cor meum. Praecipe quod vis, fac me intelligere quod praecipis; da posse, qui dedisti velle, et fiet in me vel de me quidquid vis.",
+  "fonte_url": "https://mlat.uzh.ch/browser?idno=11322",
+  "traducao_pt": "Se não voltei, Deus dos exércitos, faz-me voltar; se tu estás desviado, Deus dos exércitos, volta. Tu disseste: «Se voltares, Israel, volta»; e ainda: «Voltai para mim, e eu voltarei para vós». Tu conheces a casa da tua graça no coração do teu pobre: está pronto o meu coração, ó Deus, está pronto o meu coração. Manda o que quiseres, faz-me entender o que mandas; dá o poder, tu que deste o querer, e há de fazer-se em mim e de mim tudo o que quiseres.",
+  "temas": [
+   "a oração",
+   "a graça"
+  ],
+  "resumo": "Uma oração de quem quer voltar: pede a Deus o poder, já que deu o querer.",
+  "relevancia": 3,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "isidoro-prooemia-zc1-8-murtas-e-o-cavaleiro",
+  "autor": "Santo Isidoro de Sevilha",
+  "autor_id": "Santo Isidoro de Sevilha",
+  "datas": "c. 560–636",
+  "titulo_autor": "bispo e doutor da Igreja",
+  "obra": "Proêmios aos livros do Antigo e do Novo Testamento (In libros Veteris ac Novi Testamenti prooemia)",
+  "passagem": "76",
+  "edicao": "PL 83",
+  "livro": "zacarias",
+  "capitulo": 1,
+  "trecho": 2,
+  "versiculos": [
+   8
+  ],
+  "lingua": "la",
+  "original": "Zacharias, qui nominatur memoria Domini, postquam jam Domini patribus prophetavit, vidit virum sedentem super equum rufum, in figura corporis Christi, roseum sanguine passionis, sive myrteta, gentium populum significantia",
+  "fonte_url": "https://mlat.uzh.ch/browser?idno=8215",
+  "traducao_pt": "Zacarias, cujo nome quer dizer memória do Senhor, depois de ter profetizado aos pais do povo do Senhor, viu um homem sentado num cavalo vermelho, figura do corpo de Cristo, rubro do sangue da paixão, e as murtas, que significam o povo das nações.",
+  "temas": [
+   "Cristo",
+   "as nações"
+  ],
+  "resumo": "O cavalo vermelho figura o corpo de Cristo, e as murtas, os povos das nações.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "teodoreto-zc1-2-comecar-pela-memoria-dos-pais",
+  "autor": "Teodoreto de Ciro",
+  "autor_id": "Teodoreto de Ciro",
+  "datas": "c. 393–c. 460",
+  "titulo_autor": "bispo de Ciro",
+  "obra": "Comentário aos doze profetas, sobre Zacarias (Interpretatio in Zachariam)",
+  "passagem": "sobre Zc 1,2",
+  "edicao": "PG 81",
+  "livro": "zacarias",
+  "capitulo": 1,
+  "trecho": 1,
+  "versiculos": [
+   2
+  ],
+  "lingua": "grc",
+  "original": "Σοφίας μεστὸν τὸ τῆς προφητείας προοίμιον, καὶ τοῖς τηνικάδε τὰ θεῖα παιδευομένοις κατάλληλον· ἔναυλον γὰρ ἔχοντες τῶν συμβεβηκότων τοῖς πατράσι τὴν μνήμην, καὶ μανθάνοντες ὡς αἰ τία τῶν ἀῤῥήτων ἐκείνων συμφορῶν ἡ δικαία τοῦ Θεοῦ καθέστηκε κίνησις, ἐσπούδαζον, ὡς εἰκὸς, ἐκεῖνα καὶ λέγειν καὶ πράττειν, ἅπερ ἵλεων τὸν φιλάνθρω πον ἐποίει Δεσπότην, καὶ τὴν τῶν ἀγαθῶν αὐτοῖς προὐξένει φοράν.",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf",
+  "traducao_pt": "O começo da profecia está cheio de sabedoria e era próprio para os que então aprendiam as coisas de Deus. Pois, tendo ainda viva a memória do que acontecera aos pais e sabendo que a causa daquelas desgraças indizíveis fora a justa indignação de Deus, haviam de empenhar-se, como era natural, em dizer e fazer o que tornava propício o Senhor, amigo dos homens, e lhes alcançava a fartura dos bens.",
+  "temas": [
+   "a ira de Deus",
+   "a memória"
+  ],
+  "resumo": "O profeta começa lembrando os castigos dos pais para mover o povo a buscar o favor de Deus.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "teodoreto-zc1-8-murtas-refrescam-as-paixoes",
+  "autor": "Teodoreto de Ciro",
+  "autor_id": "Teodoreto de Ciro",
+  "datas": "c. 393–c. 460",
+  "titulo_autor": "bispo de Ciro",
+  "obra": "Comentário aos doze profetas, sobre Zacarias (Interpretatio in Zachariam)",
+  "passagem": "sobre Zc 1,8",
+  "edicao": "PG 81",
+  "livro": "zacarias",
+  "capitulo": 1,
+  "trecho": 2,
+  "versiculos": [
+   8
+  ],
+  "lingua": "grc",
+  "original": "Οἱ δὲ περὶ τὸν Ἀκύλαν καὶ Σύμμαχον, καὶ μυρσινεῶνας τὰ ὄρη προσηγορεύκασιν· εὐῶδες δὲ τὸ φυτὸν, καὶ τὰ θερμὰ τῶν παθῶν καταψύχειν δυνάμενον. Παραδηλοῖ τοίνυν καὶ τοῦτο τὴν ἐσομένην Ἰουδαίοις παρὰ τοῦ Θεοῦ τῶν ὅλων ψυχαγωγίαν.",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf",
+  "traducao_pt": "Áquila e Símaco chamaram os montes de bosques de murtas. A planta é perfumada e capaz de refrescar os ardores das paixões. Também isto indica, portanto, o consolo que o Deus do universo havia de dar aos judeus.",
+  "temas": [
+   "o consolo",
+   "as murtas"
+  ],
+  "resumo": "A murta, perfumada e refrescante, anuncia o consolo que Deus vai dar ao povo.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "cirilo-zc1-6-deus-nao-castiga-em-vao",
+  "autor": "São Cirilo de Alexandria",
+  "autor_id": "São Cirilo de Alexandria",
+  "datas": "c. 376–444",
+  "titulo_autor": "bispo e doutor da Igreja",
+  "obra": "Comentário aos doze profetas (Commentarius in XII prophetas), sobre Zacarias",
+  "passagem": "sobre Zc 1,6",
+  "edicao": "PG 72",
+  "livro": "zacarias",
+  "capitulo": 1,
+  "trecho": 1,
+  "versiculos": [
+   6,
+   5
+  ],
+  "lingua": "grc",
+  "original": "κολάζει γὰρ οὐ μάτην ὁ τῶν ὅλων Θεὸς, οὔτε μὴν ἀβασάνιστον τὴν ἐφ' ὁτῳοῦν ποιεῖται ψῆφον ἡ θεία τε καὶ ἀπλανὴς καὶ δικαιοτάτη κρίσις· ἀνεξικακήσασα δὲ ὑπεραμέτρως, τότε δὴ τότε ταλαντεύει τοῖς ἡμαρτηκόσι τὰ αὐτοῖς ὅτι μάλιστα πρεπωδέστατα. Σοφὸν οὖν ἄρα τὸ εὐήνιον, καὶ παντὸς ἡμᾶς ἀπαλλάξει κακοῦ τὸ τοῖς θείοις ἕπεσθαι νόμοις, καὶ τὰς τῶν ἁγίων προαγορεύσεις τιμᾶν, καὶ πίστεως ἀξιοῦν τὰς τοῦ Πνεύματος φωνὰς, ἐννοοῦντάς τε ὅτι πάντη τε καὶ πάντως συμβήσεται τὰ προηγγελμένα, μεταπλάττεσθαι πρὸς τὸ ἄμεινον καὶ μεταχωρεῖν εἰς μετάγνωσιν.",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20xii%20prophetas%20minores.pdf",
+  "traducao_pt": "Pois o Deus do universo não castiga em vão, nem o juízo divino, que não erra e é justíssimo, pronuncia sem exame a sentença sobre quem quer que seja; depois de suportar com paciência sem medida, então, sim, pesa aos pecadores aquilo que mais lhes convém. Sábia coisa é, portanto, a docilidade; e de todo mal nos há de livrar seguir as leis divinas, honrar os anúncios dos santos e dar fé às vozes do Espírito, considerando que de todo modo há de acontecer o que foi anunciado, para nos transformarmos para melhor e passarmos ao arrependimento.",
+  "temas": [
+   "a paciência de Deus",
+   "a conversão"
+  ],
+  "resumo": "Deus espera muito antes de castigar, e o que anunciou pelos profetas acontece: por isso convém converter-se.",
+  "relevancia": 3,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "ruperto-trindade-zc1-8-cavaleiro-ressuscitado",
+  "autor": "Ruperto de Deutz",
+  "autor_id": "Ruperto de Deutz",
+  "datas": "c. 1075–1129",
+  "titulo_autor": "abade beneditino",
+  "obra": "A Trindade e as suas obras (De Trinitate et operibus eius)",
+  "passagem": "sobre os Reis, cap. 26 (PL 167, col. 1094)",
+  "edicao": "PL 167",
+  "livro": "zacarias",
+  "capitulo": 1,
+  "trecho": 2,
+  "versiculos": [
+   8
+  ],
+  "lingua": "la",
+  "original": "Nam et iste recte rufus dicitur, non alieno sanguine, sicut diabolus, draco magnus et rufus, sed rufus proprio sanguine, quemadmodum et Zacharias propheta testatur: « Vidi per noctem, et ecce vir ascendens super equum rufum. » Vir ascendens super equum rufum ipse est resurgens corpusque resumens, proprio sanguine perfusum",
+  "fonte_url": "https://mlat.uzh.ch/browser?idno=10873",
+  "traducao_pt": "Com razão também este é chamado ruivo: não por sangue alheio, como o diabo, «o grande dragão vermelho», mas vermelho do próprio sangue, como atesta o profeta Zacarias: «Tive uma visão durante a noite: eis um homem montado num cavalo vermelho». O homem montado no cavalo vermelho é ele que ressuscita e retoma o corpo banhado no próprio sangue.",
+  "temas": [
+   "Cristo",
+   "a Ressurreição"
+  ],
+  "resumo": "O cavaleiro vermelho é Cristo ressuscitado, com o corpo banhado no próprio sangue, não no alheio.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "cassiano-coll1-19-zc1-9-pensamentos-de-deus",
+  "autor": "São João Cassiano",
+  "autor_id": "São João Cassiano",
+  "datas": "c. 360–435",
+  "titulo_autor": "monge e abade em Marselha",
+  "obra": "Conferências (Collationes)",
+  "passagem": "conferência 1, 19",
+  "edicao": "PL 49",
+  "livro": "zacarias",
+  "capitulo": 1,
+  "trecho": 2,
+  "versiculos": [
+   9
+  ],
+  "lingua": "la",
+  "original": "Illud sane prae omnibus nosse debemus, tria cogitationum nostrarum esse principia, id est, ex Deo, ex diabolo et ex nobis. Ex Deo quidem sunt, cum Spiritus sancti illustratione nos visitare dignatur, erigens nos ad sublimiorem profectum [...] Vel cum Propheta commemorat, Audiam quid loquatur in me Dominus Deus. Alius quoque, Et dixit, inquit, angelus qui loquebatur in me.",
+  "fonte_url": "https://mlat.uzh.ch/browser?idno=7530",
+  "traducao_pt": "Acima de tudo devemos saber que são três as origens dos nossos pensamentos: Deus, o diabo e nós mesmos. Vêm de Deus quando ele se digna visitar-nos com a luz do Espírito Santo, erguendo-nos a um progresso mais alto [...] Ou como quando o profeta recorda: «Ouvirei o que o Senhor Deus falar em mim»; e outro diz: «E o anjo que falava comigo me disse».",
+  "temas": [
+   "o discernimento",
+   "a voz interior"
+  ],
+  "resumo": "Há pensamentos que Deus sugere por dentro, como o anjo que falava no profeta.",
+  "relevancia": 2,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "didimo-zc1-11-terra-habitada-alma-sossegada",
+  "autor": "Dídimo, o Cego",
+  "autor_id": "Dídimo, o Cego",
+  "datas": "c. 313–398",
+  "titulo_autor": "mestre da escola de Alexandria",
+  "obra": "Comentário a Zacarias (Commentarii in Zacchariam)",
+  "passagem": "I, 43 (sobre Zc 1,11)",
+  "edicao": "SC 83-85",
+  "livro": "zacarias",
+  "capitulo": 1,
+  "trecho": 2,
+  "versiculos": [
+   11
+  ],
+  "lingua": "grc",
+  "original": "Τί βούλεται τὸ κατοικεῖσθαι πᾶσαν τὴν γῆν καὶ ἡσυχάζειν θεωρητέον. Τῆς λογικῆς ψυχῆς αὐτοκινήτου καὶ ἀεικινήτου ὑπαρχούσης, ὅταν εὖ καὶ μακαρίως κίνηται, ἠρεμεῖ καὶ ἡσυχάζει ἀπὸ τῆς ἀτάκτου κλονήσεως, ταύτην δὲ τὴν εὐστάθειαν καρποῦται ἀπὸ θείας εὐλαβείας.",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Didymus%20the%20Blind_PG%2039/Commentarii%20in%20Zacchariam.pdf",
+  "traducao_pt": "É preciso ver o que quer dizer estar toda a terra habitada e tranquila. A alma racional move-se por si mesma e está sempre em movimento; quando se move bem e felizmente, sossega e descansa da agitação desordenada, e colhe essa firmeza como fruto do temor de Deus.",
+  "temas": [
+   "a paz da alma"
+  ],
+  "resumo": "A terra habitada e tranquila é a alma que, temendo a Deus, descansa da agitação desordenada.",
+  "relevancia": 2,
+  "direitos": "citação curta"
  }
 ]
