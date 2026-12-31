@@ -1,0 +1,30 @@
+{
+ "livro": "zacarias",
+ "cap": 5,
+ "estado": "em preparo",
+ "atualizado": "2026-12-31",
+ "trechos": [
+  {"id": "1", "titulo": "Sexta visão: o rolo que voa", "de": 1},
+  {"id": "2", "titulo": "Sétima visão: a mulher dentro do efá", "de": 5}
+ ],
+ "texto": [
+  {"s": "Sexta visão: o rolo que voa"},
+  {"v": 1, "t": "Tornei a levantar os olhos e vi: eis um rolo que voava."},
+  {"v": 2, "t": "Ele me perguntou: Que vês? Respondi: Vejo um rolo que voa; o seu comprimento é de vinte côvados, e a sua largura, de dez côvados."},
+  {"v": 3, "t": "E me disse: Esta é a maldição que sai sobre a face de toda a terra; pois, segundo ela, todo ladrão será expulso daqui, e, segundo ela, todo perjuro será expulso daqui."},
+  {"v": 4, "t": "Eu a fiz sair, oráculo do Senhor dos exércitos, e ela entrará na casa do ladrão e na casa daquele que jura falsamente pelo meu nome; ficará no meio da sua casa e a consumirá com as suas madeiras e as suas pedras."},
+  {"s": "Sétima visão: a mulher dentro do efá"},
+  {"v": 5, "t": "O anjo que falava comigo saiu e me disse: Levanta os olhos e vê: que é isto que sai?"},
+  {"v": 6, "t": "Perguntei: Que é isso? Ele respondeu: É um efá que sai. E acrescentou: Este é o aspecto deles em toda a terra."},
+  {"v": 7, "t": "E eis que se levantou um disco de chumbo, e havia uma mulher sentada dentro do efá."},
+  {"v": 8, "t": "Ele disse: Esta é a impiedade. E a empurrou para dentro do efá e pôs na boca do efá o peso de chumbo."},
+  {"v": 9, "t": "Levantei os olhos e vi: eis que saíam duas mulheres, com o vento nas asas; tinham asas como as da cegonha; e levantaram o efá entre a terra e o céu.", "np": 1},
+  {"v": 10, "t": "Perguntei ao anjo que falava comigo: Para onde levam elas o efá?"},
+  {"v": 11, "t": "Ele me respondeu: Para lhe construir uma casa na terra de Senaar; e, quando estiver pronta, ali o colocarão sobre a sua base."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 6, "apos": "efá", "texto": "Medida de cereais, de uns quarenta litros; aqui, o recipiente que a contém.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 11, "apos": "Senaar", "texto": "Nome antigo da Babilônia.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}

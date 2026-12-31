@@ -1,0 +1,34 @@
+{
+ "livro": "zacarias",
+ "cap": 7,
+ "estado": "em preparo",
+ "atualizado": "2026-12-31",
+ "trechos": [
+  {"id": "1", "titulo": "O jejum que o Senhor quer", "de": 1},
+  {"id": "2", "titulo": "O coração duro como o diamante", "de": 8}
+ ],
+ "texto": [
+  {"s": "O jejum que o Senhor quer"},
+  {"v": 1, "t": "No quarto ano do rei Dario, a palavra do Senhor foi dirigida a Zacarias no quarto dia do nono mês, que é o mês de Casleu."},
+  {"v": 2, "t": "A cidade de Betel tinha enviado Sarasar, Regem-Melec e os seus homens para implorar o favor do Senhor"},
+  {"v": 3, "t": "e perguntar aos sacerdotes da casa do Senhor dos exércitos e aos profetas: Devo continuar a chorar e a jejuar no quinto mês, como tenho feito há tantos anos?"},
+  {"v": 4, "t": "A palavra do Senhor dos exércitos me foi dirigida nestes termos:", "np": 1},
+  {"v": 5, "t": "Fala a todo o povo da terra e aos sacerdotes e dize: Quando jejuáveis e vos lamentáveis no quinto e no sétimo mês, durante estes setenta anos, era de fato por mim que jejuáveis?"},
+  {"v": 6, "t": "E quando comíeis e bebíeis, não era para vós mesmos que comíeis e para vós mesmos que bebíeis?"},
+  {"v": 7, "t": "Não são estas as palavras que o Senhor proclamou por meio dos profetas de outrora, quando Jerusalém ainda era habitada e próspera, com as cidades ao seu redor, e o Negueb e a Sefelá eram habitados?"},
+  {"s": "O coração duro como o diamante"},
+  {"v": 8, "t": "A palavra do Senhor foi dirigida a Zacarias nestes termos:"},
+  {"v": 9, "t": "Assim diz o Senhor dos exércitos: Julgai com verdadeira justiça, e cada um pratique a misericórdia e a compaixão com o seu irmão;"},
+  {"v": 10, "t": "não oprimais a viúva e o órfão, o estrangeiro e o pobre, e ninguém trame no seu coração o mal contra o seu irmão."},
+  {"v": 11, "t": "Mas eles não quiseram prestar atenção; voltaram as costas rebeldes e taparam os ouvidos para não ouvir.", "np": 1},
+  {"v": 12, "t": "Tornaram o coração duro como o diamante, para não ouvir a lei e as palavras que o Senhor dos exércitos tinha enviado pelo seu espírito, por meio dos profetas de outrora; e veio uma grande ira da parte do Senhor dos exércitos."},
+  {"v": 13, "t": "E aconteceu que, assim como ele clamava e eles não ouviam, assim eles clamarão, e eu não ouvirei, diz o Senhor dos exércitos."},
+  {"v": 14, "t": "Eu os dispersei entre todas as nações que eles não conheciam, e a terra ficou desolada atrás deles, sem ninguém que fosse ou viesse. Transformaram em deserto uma terra desejável."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "Dezembro de 518 a.C., com o templo ainda em construção.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 3, "apos": "mês", "texto": "O jejum do quinto mês lembrava a destruição do templo, em 587 a.C.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 5, "apos": "sétimo", "texto": "O jejum do sétimo mês lembrava o assassinato de Godolias, governador de Judá depois da queda de Jerusalém.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}

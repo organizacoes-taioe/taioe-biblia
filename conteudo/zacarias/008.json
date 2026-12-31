@@ -1,0 +1,45 @@
+{
+ "livro": "zacarias",
+ "cap": 8,
+ "estado": "em preparo",
+ "atualizado": "2026-12-31",
+ "trechos": [
+  {"id": "1", "titulo": "O Senhor volta a Jerusalém", "de": 1},
+  {"id": "2", "titulo": "Uma semeadura de paz", "de": 9},
+  {"id": "3", "titulo": "Os jejuns se tornarão festas", "de": 18},
+  {"id": "4", "titulo": "As nações virão buscar o Senhor", "de": 20}
+ ],
+ "texto": [
+  {"s": "O Senhor volta a Jerusalém"},
+  {"v": 1, "t": "A palavra do Senhor dos exércitos foi dirigida nestes termos:"},
+  {"v": 2, "l": ["Assim diz o Senhor dos exércitos:", "Tenho um grande zelo por Sião,", "e com grande ardor sou zeloso por ela."]},
+  {"v": 3, "t": "Assim diz o Senhor: Voltei para Sião e habitarei no meio de Jerusalém; Jerusalém será chamada Cidade da Verdade, e o monte do Senhor dos exércitos, Monte da Santidade.", "np": 1},
+  {"v": 4, "t": "Assim diz o Senhor dos exércitos: Velhos e velhas se sentarão de novo nas praças de Jerusalém, cada um com o seu bastão na mão, por causa da idade avançada;", "np": 1},
+  {"v": 5, "t": "e as praças da cidade se encherão de meninos e meninas, que brincarão nas suas praças."},
+  {"v": 6, "t": "Assim diz o Senhor dos exércitos: Se isto parecer impossível aos olhos do resto deste povo naqueles dias, será impossível também aos meus olhos? — oráculo do Senhor dos exércitos.", "np": 1},
+  {"v": 7, "l": ["Assim diz o Senhor dos exércitos:", "Eis que salvarei o meu povo da terra do oriente", "e da terra do poente;"], "np": 1},
+  {"v": 8, "l": ["eu os trarei,", "e habitarão no meio de Jerusalém;", "serão o meu povo,", "e eu serei o seu Deus", "na fidelidade e na justiça."]},
+  {"s": "Uma semeadura de paz"},
+  {"v": 9, "t": "Assim diz o Senhor dos exércitos: Criai coragem, vós que ouvis nestes dias estas palavras da boca dos profetas que falaram no dia em que foram lançados os alicerces da casa do Senhor dos exércitos, para a reconstrução do templo."},
+  {"v": 10, "l": ["Pois, antes destes dias,", "não havia salário para os homens,", "nem salário para os animais,", "e não havia segurança para quem saía ou entrava,", "por causa do inimigo;", "e eu tinha lançado todos os homens", "uns contra os outros."], "np": 1},
+  {"v": 11, "l": ["Mas agora não sou para o resto deste povo", "como nos dias de antes,", "oráculo do Senhor dos exércitos;"]},
+  {"v": 12, "l": ["pois haverá uma semeadura de paz:", "a videira dará o seu fruto,", "a terra dará a sua colheita,", "e o céu dará o seu orvalho;", "e farei o resto deste povo", "possuir todas estas coisas."]},
+  {"v": 13, "t": "E acontecerá: assim como fostes uma maldição entre as nações, casa de Judá e casa de Israel, assim eu vos salvarei, e sereis uma bênção. Não temais; criai coragem!", "np": 1},
+  {"v": 14, "t": "Pois assim diz o Senhor dos exércitos: Assim como decidi fazer-vos mal, quando os vossos pais me provocaram à ira, diz o Senhor dos exércitos, e não tive compaixão,", "np": 1},
+  {"v": 15, "t": "assim, ao contrário, decidi nestes dias fazer o bem a Jerusalém e à casa de Judá: não temais."},
+  {"v": 16, "t": "Eis o que deveis fazer: Dizei a verdade cada um ao seu próximo; julgai às vossas portas com sentenças de verdade e de paz;", "np": 1},
+  {"v": 17, "t": "ninguém trame no seu coração o mal contra o seu próximo, e não ameis o juramento falso; pois todas estas coisas eu as odeio, oráculo do Senhor."},
+  {"s": "Os jejuns se tornarão festas"},
+  {"v": 18, "t": "A palavra do Senhor dos exércitos me foi dirigida nestes termos:"},
+  {"v": 19, "t": "Assim diz o Senhor dos exércitos: O jejum do quarto mês, o jejum do quinto, o jejum do sétimo e o jejum do décimo se tornarão para a casa de Judá dias de alegria e de júbilo e festas solenes. Amai, pois, a verdade e a paz."},
+  {"s": "As nações virão buscar o Senhor"},
+  {"v": 20, "t": "Assim diz o Senhor dos exércitos: Virão ainda povos e habitantes de grandes cidades,"},
+  {"v": 21, "t": "e os habitantes de uma cidade irão à outra, dizendo: Vamos implorar o favor do Senhor e buscar o Senhor dos exércitos; eu também vou."},
+  {"v": 22, "t": "Virão povos numerosos e nações poderosas buscar o Senhor dos exércitos em Jerusalém e implorar o favor do Senhor."},
+  {"v": 23, "t": "Assim diz o Senhor dos exércitos: Naqueles dias, dez homens de todas as línguas das nações agarrarão um judeu pela barra do manto, dizendo: Queremos ir convosco, pois ouvimos dizer que Deus está convosco.", "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 19, "apos": "décimo", "texto": "Os jejuns do décimo e do quarto mês lembravam o início do cerco de Jerusalém e a brecha aberta nas muralhas.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}

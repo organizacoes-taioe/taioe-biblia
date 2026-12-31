@@ -1,0 +1,32 @@
+{
+ "livro": "zacarias",
+ "cap": 4,
+ "estado": "em preparo",
+ "atualizado": "2026-12-31",
+ "trechos": [
+  {"id": "1", "titulo": "Quinta visão: o candelabro e as duas oliveiras", "de": 1}
+ ],
+ "texto": [
+  {"s": "Quinta visão: o candelabro e as duas oliveiras"},
+  {"v": 1, "t": "O anjo que falava comigo voltou e me despertou, como se desperta alguém do sono."},
+  {"v": 2, "t": "E me perguntou: Que vês? Respondi: Vejo um candelabro todo de ouro, com um reservatório no alto, e sobre ele as suas sete lâmpadas, e sete canais para cada uma das lâmpadas que estão no alto."},
+  {"v": 3, "t": "Junto dele há duas oliveiras, uma à direita do reservatório e outra à esquerda."},
+  {"v": 4, "t": "Tomei a palavra e perguntei ao anjo que falava comigo: Que significam estas coisas, meu senhor?", "np": 1},
+  {"v": 5, "t": "O anjo que falava comigo me respondeu: Não sabes o que significam estas coisas? Respondi: Não, meu senhor."},
+  {"v": 6, "t": "Ele então me disse: Esta é a palavra do Senhor a Zorobabel: Não pelo poder, nem pela força, mas pelo meu espírito, diz o Senhor dos exércitos.", "np": 1},
+  {"v": 7, "t": "Quem és tu, grande montanha? Diante de Zorobabel, tu te tornarás uma planície. Ele fará sair a pedra principal entre aclamações: Graça, graça para ela!"},
+  {"v": 8, "t": "A palavra do Senhor me foi dirigida nestes termos:", "np": 1},
+  {"v": 9, "t": "As mãos de Zorobabel lançaram os alicerces desta casa, e as suas mãos a terminarão; e sabereis que o Senhor dos exércitos me enviou a vós."},
+  {"v": 10, "t": "Pois quem desprezou o dia dos pequenos começos? Eles se alegrarão ao ver a pedra de estanho na mão de Zorobabel. Aqueles sete são os olhos do Senhor, que percorrem toda a terra."},
+  {"v": 11, "t": "Perguntei-lhe: Que significam estas duas oliveiras à direita e à esquerda do candelabro?", "np": 1},
+  {"v": 12, "t": "E tornei a perguntar-lhe: Que significam os dois ramos de oliveira que, por meio dos dois tubos de ouro, derramam de si o ouro?"},
+  {"v": 13, "t": "Ele me respondeu: Não sabes o que significam estas coisas? Respondi: Não, meu senhor."},
+  {"v": 14, "t": "E ele disse: São os dois ungidos que estão diante do Senhor de toda a terra."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 10, "apos": "estanho", "texto": "Talvez o fio de prumo do construtor.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 12, "apos": "derramam", "texto": "O ouro que corre é o azeite, dourado, que alimenta as lâmpadas.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 14, "apos": "ungidos", "texto": "Provavelmente o sumo sacerdote Josué e Zorobabel, o descendente de Davi.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}
