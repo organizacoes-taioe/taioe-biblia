@@ -1,0 +1,286 @@
+{
+ "livro": "malaquias",
+ "cap": 2,
+ "estado": "em revisão",
+ "atualizado": "2026-12-31",
+ "trechos": [
+  {"id": "1", "titulo": "A aliança de Deus com os sacerdotes", "de": 1},
+  {"id": "2", "titulo": "A mulher da tua juventude", "de": 10},
+  {"id": "3", "titulo": "Onde está o Deus da justiça?", "de": 17}
+ ],
+ "texto": [
+  {"s": "A aliança de Deus com os sacerdotes"},
+  {"v": 1, "t": "E agora, sacerdotes, este mandamento é para vós."},
+  {"v": 2, "t": "Se não escutardes e não levardes a sério dar glória ao meu nome, diz o Senhor dos exércitos, mandarei sobre vós a maldição e amaldiçoarei as vossas bênçãos; sim, já as amaldiçoei, porque não levais isto a sério.", "np": 1},
+  {"v": 3, "l": ["Eis que vou repreender a vossa descendência", "e espalhar esterco no vosso rosto,", "o esterco das vossas festas,", "e sereis levados com ele;"]},
+  {"v": 4, "l": ["e sabereis que eu vos enviei este mandamento,", "para que continue", "a minha aliança com Levi,", "diz o Senhor dos exércitos."]},
+  {"v": 5, "l": ["A minha aliança com ele era de vida e de paz,", "e eu as dei a ele, junto com o temor;", "e ele me temeu", "e tremia diante do meu nome."], "np": 1},
+  {"v": 6, "l": ["A lei da verdade estava na sua boca,", "e não se encontrava injustiça nos seus lábios;", "andava comigo em paz e retidão", "e afastou muitos da iniquidade."]},
+  {"v": 7, "l": ["Pois os lábios do sacerdote", "guardam o conhecimento,", "e da sua boca se busca a lei,", "porque ele é o mensageiro do Senhor dos exércitos."]},
+  {"v": 8, "l": ["Mas vós vos desviastes do caminho", "e fizestes tropeçar muitos na lei;", "corrompestes a aliança de Levi,", "diz o Senhor dos exércitos;"], "np": 1},
+  {"v": 9, "l": ["por isso também eu vos tornei", "desprezíveis e vis diante de todo o povo,", "porque não guardastes os meus caminhos", "e fizestes acepção de pessoas na aplicação da lei."]},
+  {"s": "A mulher da tua juventude"},
+  {"v": 10, "t": "Não temos todos nós um só Pai? Não foi um só Deus que nos criou? Por que, então, cada um de nós trai o seu irmão, profanando a aliança dos nossos pais?"},
+  {"v": 11, "t": "Judá foi traidor, e cometeu-se uma abominação em Israel e em Jerusalém; pois Judá profanou o santuário que o Senhor ama e se casou com a filha de um deus estrangeiro."},
+  {"v": 12, "t": "Que o Senhor extermine das tendas de Jacó quem faz isso, o que vigia e o que responde, e também quem apresenta uma oferta ao Senhor dos exércitos."},
+  {"v": 13, "t": "E fazeis ainda isto: cobris de lágrimas o altar do Senhor, com prantos e gemidos, porque eu não olho mais para a oferta nem aceito com agrado coisa alguma da vossa mão.", "np": 1},
+  {"v": 14, "t": "E dizeis: Por quê? Porque o Senhor foi testemunha entre ti e a mulher da tua juventude, a quem foste infiel, embora ela seja a tua companheira e a mulher da tua aliança."},
+  {"v": 15, "t": "Não fez ele um só ser, e não é dele o resto do espírito? E que busca esse único ser? Uma descendência de Deus. Guardai, pois, o vosso espírito, e não sejas infiel à mulher da tua juventude."},
+  {"v": 16, "t": "Quem repudia a sua mulher por aversão, diz o Senhor, Deus de Israel, cobre de violência a sua veste, diz o Senhor dos exércitos. Guardai o vosso espírito e não sejais infiéis.", "np": 1},
+  {"s": "Onde está o Deus da justiça?"},
+  {"v": 17, "t": "Cansais o Senhor com as vossas palavras e dizeis: Em que o cansamos? Quando dizeis: Todo aquele que faz o mal é bom aos olhos do Senhor, e ele se agrada deles; ou: Onde está o Deus da justiça?"}
+ ],
+ "notas": [
+  {"id": "n01", "v": 3, "apos": "esterco", "texto": "O esterco dos animais sacrificados era levado para fora e queimado longe do altar (Ex 29,14).", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 4, "apos": "Levi", "texto": "Os sacerdotes eram da tribo de Levi.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 11, "apos": "estrangeiro", "texto": "Uma mulher que adorava outro deus.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n04", "v": 12, "apos": "responde", "texto": "Provavelmente um modo de dizer «todos, sem exceção».", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n05", "v": 15, "apos": "ser", "texto": "O homem e a mulher, que no matrimônio se tornam uma só carne (Gn 2,24).", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "agora",
+     "titulo": "«E agora»: Deus oferece um novo começo",
+     "versiculos": [1],
+     "itens": [
+      {"id": "cirilo-alex-ml2-1-e-agora-um-novo-comeco", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário aos Doze Profetas (Commentarius in XII prophetas)", "passagem": "sobre Ml 2,1-2 (P. E. Pusey, In XII prophetas, vol. II)", "texto": "Na sua bondade, ele deixa de lado as culpas já cometidas e concede a misericórdia, pondo os que pecaram como que no começo de uma vida reta. Pois creio que é isso que indica quando diz com benignidade: «E agora, sacerdotes, este mandamento é para vós».", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20xii%20prophetas%20minores.pdf", "original": "Παρίησι φιλαγάθως τὰς ἐπὶ τοῖς ἤδη φθάσασιν αἰτίας, καὶ νέμει τὸν ἔλεον, εἰς ἀρχὰς ὥσπερ ἐπιεικείας ἀνατιθεὶς τοὺς ἡμαρτηκότας. τουτὶ γὰρ οἶμαι δηλοῦν λέγοντα χρηστῶς τό Καὶ νῦν ἡ ἐντολὴ αὕτη πρὸς ὑμᾶς τοὺς ἱερεῖς."}
+     ]
+    },
+    {
+     "id": "bencaos",
+     "titulo": "«Amaldiçoarei as vossas bênçãos»: louvar só com a boca",
+     "versiculos": [2],
+     "itens": [
+      {"id": "afonso-missa-e-oficio-louvor-distraido-maldito", "autor": "Santo Afonso Maria de Ligório", "sobre": "bispo de Sant'Agata dei Goti (1696–1787), fundador dos Redentoristas, Doutor da Igreja", "obra": "A Missa e o Ofício atropelados (La messa e l’officio strapazzati)", "passagem": "sobre a recitação do Ofício (Opere ascetiche, vol. III, Turim, 1880 (texto digital))", "texto": "O Senhor disse por Malaquias que amaldiçoa os louvores que lhe dão aqueles sacerdotes que o bendizem só com a voz, mas têm o coração ocupado com qualquer outra coisa, menos com dar-lhe honra e glória: […] «Amaldiçoarei as vossas bênçãos». […] E por isso o demônio se esforça tanto, enquanto recitamos o Ofício, para pôr diante dos olhos da mente tantos afazeres, desejos e pensamentos mundanos, a fim de que, ocupando-nos com eles, percamos […] o fruto que poderíamos tirar do Ofício.", "link": "https://archive.org/details/opere-ascetiche-di-alfonso-maria-de-liguori-volume-3", "original": "Disse il Signore per Malachia, che egli maledice le lodi che gli danno quei sacerdoti, i quali colla sola voce lo benedicono, ma tengono il cuore in ogni altra cosa occupato, fuorchè in dargli onore e gloria: [...] maledicam benedictionibus vestris [...] E perciò il demonio tanto si affatica, in tempo che recitiamo l’officio, a metterci innanzi gli occhi della mente tante faccende, desiderj e pensieri di mondo, acciocchè noi, occupandoci in quelli, perdiamo [...] frutto che dall’officio potressimo ricavare,"},
+      {"id": "filipe-harvengt-ml2-2-bencao-so-exterior", "autor": "Filipe de Harvengt", "sobre": "abade premonstratense de Bonne-Espérance (c. 1100–1183)", "obra": "Sobre a formação dos clérigos (De institutione clericorum)", "passagem": "capítulo 13 (PL 203)", "texto": "Quando, pois, põem a glória de Deus não no coração, mas na oferta, e não põem a pureza do coração acima de tudo para glorificá-lo, não só não obtêm o que julgam merecer pelas ofertas, mas, pela maldade do coração, como é justo, são rejeitados. E, como só a oferta exterior deles bendiz a Deus, Deus, justo retribuidor, amaldiçoa as bênçãos deles.", "link": "https://mlat.uzh.ch/browser?idno=11634", "original": "Cum igitur non super cor suum, sed super munus suum, gloriam Dei ponunt, cum ad glorificandum eum cordis munditiam non praeponunt, non solum non obtinent quod se promereri pro muneribus arbitrantur, sed pro cordis malitia, prout justum est, reprobantur. Et cum Deo sola eorum exterior oblatio benedicit, Deus justus redditor, eorum benedictionibus maledicit."},
+      {"id": "jeronimo-ml2-2-bencao-que-adula-os-ricos", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Malaquias (Commentaria in Malachiam)", "passagem": "sobre Ml 2,2 (PL 25)", "texto": "Ou então, já que o mandamento é propriamente para os sacerdotes: as bênçãos deles se transformam em maldição quando não abençoam os santos com verdadeiro afeto do coração […], mas enganam com discursos e bênçãos suaves o coração dos inocentes, e por eles são abençoados os que agem mal, e adulam os pecadores, contanto que sejam ricos, e lhes lisonjeiam os vícios.", "link": "https://mlat.uzh.ch/browser?idno=7178", "original": "Vel certe, quia ad Sacerdotes proprie mandatum est, vertuntur benedictiones eorum in maledictionem, quando non benedicunt sanctis ex vero cordis affectu, [...] sed per dulces sermones et benedictiones decipiunt corda innocentium , et qui inique agunt benedicuntur ab eis, adulanturque peccatoribus dummodo divites sint atque eorum vitiis blandiuntur"}
+     ]
+    },
+    {
+     "id": "indigno",
+     "titulo": "O mau sacerdote e a bênção que vem de Cristo",
+     "versiculos": [2],
+     "itens": [
+      {"id": "tomas-suma-bencao-do-mau-sacerdote-amaldicoada", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Suma Teológica (Summa theologiae)", "passagem": "III, q. 82, a. 5, ad 3 (texto do Corpus Thomisticum)", "texto": "Assim como a mesma ação pode ser má enquanto nasce da má intenção do ministro e boa enquanto nasce da boa intenção do senhor, assim também a bênção do sacerdote pecador, enquanto é feita por ele indignamente, merece maldição e é tida como uma espécie de infâmia ou blasfêmia, e não como oração; mas, enquanto é pronunciada na pessoa de Cristo, é santa e eficaz. Por isso se diz expressamente: «Amaldiçoarei as vossas bênçãos».", "link": "https://www.corpusthomisticum.org/sth4082.html", "original": "Ad tertium dicendum quod, sicut eadem actio, inquantum fit ex prava intentione ministri, potest esse mala, bona autem inquantum fit ex bona intentione domini; ita benedictio sacerdotis peccatoris, inquantum ab ipso indigne fit, est maledictione digna, et quasi infamia seu blasphemia, et non oratio reputatur; inquantum autem profertur ex persona Christi, est sancta et efficax. Unde signanter dicitur, maledicam benedictionibus vestris."},
+      {"id": "francisco-carta-a-toda-a-ordem-sacerdotes-levar-a-serio", "autor": "São Francisco de Assis", "sobre": "frade (1181/82–1226), fundador dos Frades Menores", "obra": "Carta a toda a Ordem (Epistola toti Ordini)", "passagem": "parte dirigida aos irmãos sacerdotes, sobre Ml 2,2 (Opuscula, Quaracchi, 1904 (texto digital))", "texto": "O homem despreza, profana e calca aos pés o Cordeiro de Deus quando, como diz o Apóstolo […], sem distinguir nem discernir o santo pão de Cristo dos outros alimentos ou obras, o come sendo indigno, ou mesmo, sendo digno, o come em vão e indignamente […]. E aos sacerdotes que não querem levar isto a sério, ele os despreza, dizendo: «Amaldiçoarei as vossas bênçãos».", "link": "https://archive.org/details/opusculasanctipa00fran", "original": "Despicit enim homo, polluit et conculcat Agnum Dei, quando, sicut dicit apostolus [...] , non diiudicans et discernens sanctum panem Christi ab aliis cibariis vel operibus vel indignus manducat vel etiam, si esset dignus, vane et indigne manducat, [...] Et sacerdotes, qui nolunt hoc ponere super cor, contemnet dicens: Maledicam benedictionibus vestris"}
+     ]
+    },
+    {
+     "id": "esterco",
+     "titulo": "O esterco das festas: tal ofertante, tal oferta",
+     "versiculos": [3],
+     "itens": [
+      {"id": "jeronimo-ml2-3-tal-o-ofertante-tal-a-oferta", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Malaquias (Commentaria in Malachiam)", "passagem": "sobre Ml 2,3 (PL 25)", "texto": "Todas essas coisas, por causa dos pecados deles, o Senhor declara que as rejeita e as atira no rosto dos sacerdotes, para que se veja que são tais os que oferecem quais são as coisas oferecidas. […] «E sereis levados com ele», isto é, com o esterco das vossas festas, para que o rosto malcheiroso se desfigure com a mistura do esterco podre.", "link": "https://mlat.uzh.ch/browser?idno=7178", "original": "Quae omnia pro peccatis eorum se abjicere, et in facies sacerdotum mittere contestatur , ut scilicet tales sint qui offerunt, qualia et illa quae offeruntur. [...] Et assumet vos, inquit, secum, id est, stercus solemnitatum vestrarum, ut fetentes facies putida stercoris commixtione turpentur"}
+     ]
+    },
+    {
+     "id": "vida",
+     "titulo": "A aliança de vida e de paz é Cristo",
+     "versiculos": [5],
+     "itens": [
+      {"id": "jeronimo-ml2-5-alianca-de-vida-e-cristo", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Malaquias (Commentaria in Malachiam)", "passagem": "sobre Ml 2,5 (PL 25)", "texto": "Não julguemos que o testamento, ou aliança, de vida seja o desta vida que temos em comum com os animais, mas o daquela de que ele diz: «Eu sou a vida». Pois a nossa vida está escondida com Cristo em Deus; e dele podemos dizer também que é a nossa paz.", "link": "https://mlat.uzh.ch/browser?idno=7178", "original": "Vitae autem testamentum, sive pactum, non hujus arbitremur quae nobis cum bestiis et cunctis animantibus communis est, sed illius quae dicit: Ego sum vita . Etenim vita nostra cum Christo abscondita est in Deo : de quo possumus dicere, quod et ipse pax nostra sit"}
+     ]
+    },
+    {
+     "id": "temor",
+     "titulo": "O temor é dom de Deus",
+     "versiculos": [5],
+     "itens": [
+      {"id": "lapide-temor-dom-de-deus-no-sacerdote", "autor": "Cornélio a Lápide", "sobre": "jesuíta flamengo (1567–1637), comentador de toda a Bíblia; não canonizado", "obra": "Comentário aos Profetas Menores (Commentaria in duodecim prophetas minores)", "passagem": "sobre Ml 2,5 (Paris, Vivès, t. XIV (texto digital))", "texto": "Aarão, por sua vez, prometeu a Deus o temor, isto é, que o veneraria e lhe prestaria culto religiosamente. […] Ora, este temor e esta reverência ele não os tinha de si mesmo, mas de Deus: pois é dom de Deus e do Espírito Santo.", "link": "https://archive.org/details/commentariainscr14lapi", "original": "Aaron vicissim promisit Deo timorem, quod scilicet eum religiose veneraretur et coleret. [...] Porro hunc timorem et reverentiam non ex se habebat, sed a Deo : est enim donum Dei et Spiritus Sancti,"}
+     ]
+    },
+    {
+     "id": "paz",
+     "titulo": "Andar com Deus em paz: querer o que ele quer",
+     "versiculos": [6],
+     "itens": [
+      {"id": "cirilo-alex-ml2-6-paz-com-deus-e-fazer-a-vontade", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário aos Doze Profetas (Commentarius in XII prophetas)", "passagem": "sobre Ml 2,6 (P. E. Pusey, In XII prophetas, vol. II)", "texto": "O estar em paz com Deus, que outra coisa se pode entender, para nós e para os outros que conhecem os divinos oráculos, senão escolher pensar e fazer o que ele quer, e de modo nenhum ofendê-lo, e antes apressar-se a praticar um modo de viver nobre e uma vida admirável e fiel à lei?", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20xii%20prophetas%20minores.pdf", "original": "Τὸ εἰρηνεύειν πρὸς Θεὸν, τί ἂν ἕτερον νοοῖτο πρός τε ἡμῶν αὐτῶν καὶ ἑτέρων, οἵπερ ἂν εἶεν τῶν θείων λογίων ἐπιστήμονες, ἢ τὸ φρονεῖν ἑλέσθαι καὶ δρᾶν ἃ βούλεται, καὶ κατὰ μηδένα τρόπον προσκρούειν αὐτῷ, κατορθοῦν δὲ μᾶλλον ἐπείγεσθαι τὴν εὐκλεᾶ πολιτείαν καὶ ἀξιάγαστόν τε καὶ ἐννομωτάτην ζωήν;"},
+      {"id": "filipe-carta-ml2-6-concordia-que-afasta-do-mal", "autor": "Filipe de Harvengt", "sobre": "abade premonstratense de Bonne-Espérance (c. 1100–1183)", "obra": "Cartas (Epistolae)", "passagem": "carta 10 (a Bernardo) (PL 203)", "texto": "Com razão se diria aquela palavra do profeta: «Andava comigo em paz e retidão e afastou muitos da iniquidade.» Pois ajudaria não pouco a muitos, tanto religiosos como seculares, se uma e outra ordem andasse de acordo em paz e retidão.", "link": "https://mlat.uzh.ch/browser?idno=11637", "original": "recte illud propheticum diceretur: « In pace et aequitate ambulavit mecum, et multos avertit ab iniquitate . » Multos quippe tam religiosos quam saeculares non mediocriter adjuvaret, si uterque iste ordo in pace et aequitate concorditer ambularet"}
+     ]
+    },
+    {
+     "id": "guia",
+     "titulo": "Quem anda no caminho reto guia os que erram",
+     "versiculos": [6, 7],
+     "itens": [
+      {"id": "teodoreto-ml2-6-guia-dos-errantes", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário aos Doze Profetas (Interpretatio in XII prophetas)", "passagem": "sobre Ml 2,6-7 (PG 81)", "texto": "Diz, então, que, andando pelo caminho reto, honrando a verdade e detestando a injustiça, ele me tinha propício e, gozando da minha paz, se tornou para muitos que andavam errantes um guia para a verdade; […] pois é justo que o sacerdote seja de modo especial um praticante das leis de Deus, já que foi escolhido como mestre dos outros e a ele se confiou transmitir as palavras divinas; porque é mensageiro do Senhor todo-poderoso, anunciando aos outros a vontade de Deus.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf", "original": "Λέγει τοίνυν ὅτι τὴν εὐθεῖαν ὁδεύων, καὶ τιμῶν τὴν ἀλήθειαν, καὶ τὴν ἀδικίαν μυσαττόμενος, ἵλεών με εἶχεν, καὶ τῆς ἐμῆς ἀπο λαύων εἰρήνης, πολλοῖς πλανωμένοις ἐγένετο πρὸς ἀλήθειαν ποδηγός· [...] δίκαιον γὰρ διαφερόντως τὸν ἱε ρέα εἶναι τῶν θείων νόμων ἐργάτην· ἅτε δὴ κεχει ροτονημένον τῶν ἄλλων διδάσκαλον, καὶ τὰ θεῖα λό για διαπορθμεύειν πεπιστευμένον· ἄγγελος γὰρ Κυ ρίου παντοκράτορός ἐστιν, ἀπαγγέλλων τοῖς ἄλλοις τοῦ Θεοῦ βούλημα."}
+     ]
+    },
+    {
+     "id": "labios",
+     "titulo": "«Os lábios do sacerdote guardam o conhecimento»",
+     "versiculos": [7],
+     "itens": [
+      {"id": "jeronimo-ml2-7-guardar-nao-so-proferir", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Malaquias (Commentaria in Malachiam)", "passagem": "sobre Ml 2,7 (PL 25)", "texto": "«Os lábios do sacerdote guardam o conhecimento»: não disse «proferirão», mas «guardarão», para que falem no momento certo e deem aos companheiros de serviço o alimento no tempo devido. […] Faz parte da disciplina do sacerdote responder, quando interrogado, sobre a lei.", "link": "https://mlat.uzh.ch/browser?idno=7178", "original": "Labia sacerdotis custodient scientiam: non dixit, proferent, sed, custodient, ut loquantur in tempore, dentque conservis cibaria in tempore suo, [...] Ad sacerdotis pertinet disciplinam interrogatam respondere de lege."},
+      {"id": "bernardo-consideracao-ml2-7-nao-frivolidades", "autor": "São Bernardo de Claraval", "sobre": "abade cisterciense (1090–1153), Doutor da Igreja", "obra": "Sobre a consideração (De consideratione)", "passagem": "livro II, 13, 22 (PL 182)", "texto": "Consagraste a tua boca ao Evangelho: abri-la para tais coisas já não te é lícito, e acostumar-te é sacrilégio. «Os lábios do sacerdote», diz ele, «guardam o conhecimento, e da sua boca se busca a lei»: e não, certamente, frivolidades ou histórias.", "link": "https://mlat.uzh.ch/browser?idno=21366", "original": "Consecrasti os tuum Evangelio: talibus jam aperire illicitum, assuescere sacrilegium est. Labia sacerdotis, ait, custodiunt scientiam et legem requirunt de ore ejus : non nugas profecto vel fabulas."},
+      {"id": "afonso-selva-estudar-para-poder-ajudar", "autor": "Santo Afonso Maria de Ligório", "sobre": "bispo de Sant'Agata dei Goti (1696–1787), fundador dos Redentoristas, Doutor da Igreja", "obra": "Selva de matérias para pregação (Selva di materie predicabili)", "passagem": "parte I, cap. IX, sobre o zelo do sacerdote (Opere ascetiche, vol. III, Turim, 1880 (texto digital))", "texto": "Mas eu, replica alguém, não sou capaz desse ofício, porque não estudei. E não sabes que o sacerdote é obrigado a estudar? «Os lábios do sacerdote guardam o conhecimento, e da sua boca se busca a lei». Se não querias estudar para poder ajudar o próximo, de que servia fazeres-te sacerdote?", "link": "https://archive.org/details/opere-ascetiche-di-alfonso-maria-de-liguori-volume-3", "original": "Ma io, replica colui, non sono abile a quest'officio, perchè non ho studiato. Ma non sai che il sacerdote è obbligato a studiare? Labia... sacerdotis custodient scientiam; et legem requirent ex ore [...] Se non volevi studiare per poter aiutare il prossimo, a che serviva il farti sacerdote?"}
+     ]
+    },
+    {
+     "id": "mensageiro",
+     "titulo": "O sacerdote, mensageiro entre Deus e os homens",
+     "versiculos": [7],
+     "itens": [
+      {"id": "jeronimo-ml2-7-mensageiro-entre-deus-e-os-homens", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Malaquias (Commentaria in Malachiam)", "passagem": "sobre Ml 2,7 (PL 25)", "texto": "O anjo, isto é, o mensageiro, diz-se com toda a verdade do sacerdote de Deus, porque ele está entre Deus e os homens e anuncia ao povo a vontade divina; por isso, no peito do sacerdote está o peitoral, e no peitoral se põem a doutrina e a verdade, para aprendermos que o sacerdote deve ser instruído e arauto da verdade do Senhor.", "link": "https://mlat.uzh.ch/browser?idno=7178", "original": "angelus autem, id est, nuntius, sacerdos Dei verissime dicitur, quia Dei et hominum sequester est, ejusque ad populum nuntiat voluntatem: et idcirco in sacerdotis pectore rationale est , et in rationali doctrina et veritas ponitur, ut discamus, sacerdotem doctum esse debere, et praeconem dominicae veritatis."},
+      {"id": "ps-dionisio-celeste12-ml2-7-o-hierarca-interprete", "autor": "Pseudo-Dionísio Areopagita", "sobre": "autor anônimo, provavelmente sírio (c. 500), que escreveu sob o nome de Dionísio Areopagita, o discípulo de Paulo (At 17,34); as suas obras tiveram grande autoridade", "obra": "A hierarquia celeste (De coelesti hierarchia)", "passagem": "capítulo 12, 2 (PG 3)", "texto": "Não há, portanto, como penso, nada de estranho em que a Escritura chame também anjo ao nosso bispo, pois ele participa, conforme a sua capacidade, da função própria dos anjos de ser intérprete, e se eleva, quanto é possível aos homens, à semelhança deles no revelar as coisas divinas.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Dionysius%20Aeropagita_PG%2003-04/De%20caelesti%20hierarchia.pdf", "original": "Oὐδὲν οὖν ὡς οἶμαι τὸ ἄτοπον, εἰ καὶ τὸν καθ' ἡμᾶς ἱεράρχην ἄγγελον ἡ θεολογία καλεῖ τὸν κατὰ δύναμιν οἰκείαν μετέχοντα τῆς τῶν ἀγγέλων ὑποφητικῆς ἰδιότητος καὶ πρὸς τὴν ἐκφαντορικὴν αὐτῶν ὁμοίωσιν ὡς ἐφικτὸν ἀνθρώποις ἀνατεινόμενον."},
+      {"id": "nazianzeno-or2-ml2-7-motivo-honroso-e-temivel", "autor": "São Gregório Nazianzeno", "sobre": "bispo de Constantinopla (c. 329–390), Doutor da Igreja", "obra": "Discurso apologético sobre a sua fuga (Oratio 2)", "passagem": "discurso 2, 61 (PG 35)", "texto": "Ora lembra a aliança de Deus com os levitas, que era de vida e de paz, e que deviam temer o Senhor com temor e tremer diante do seu nome. […] E como o motivo é ao mesmo tempo honroso e temível! «Porque ele é o mensageiro do Senhor todo-poderoso».", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Gregory%20of%20Nazianzus_PG%2035-38/Apologetica.pdf", "original": "νῦν δὲ τῆς πρὸς τοὺς Λευΐτας τοῦ Θεοῦ διαθήκης ὑπομιμνήσκοντα, (ἡ δὲ ἦν τῆς ζωῆς καὶ τῆς εἰρήνης), καὶ φόβῳ φοβεῖσθαι τὸν Κύριον, καὶ ἀπὸ προσώπου τοῦ ὀνόματος αὐτοῦ στέλλε σθαι. [...] Καὶ ἡ αἰτία ὡς τιμία τε ἅμα καὶ φοβερά! διότι ἄγγελος Κυρίου παντοκράτορός ἐστι."}
+     ]
+    },
+    {
+     "id": "todos",
+     "titulo": "Cada um pode ser mensageiro de Deus",
+     "versiculos": [7],
+     "itens": [
+      {"id": "gregorio-hom6-ml2-7-cada-um-pode-ser-mensageiro", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Homilias sobre os Evangelhos (Homiliae in Evangelia)", "passagem": "homilia 6, 5-6 (PL 76)", "texto": "Oxalá, irmãos caríssimos, não o digamos para a nossa condenação: todos os que têm o nome de sacerdotes são chamados anjos, como atesta o profeta, que diz: «Os lábios do sacerdote guardam o conhecimento, e da sua boca se busca a lei, porque ele é o mensageiro do Senhor dos exércitos.» Mas a sublimidade desse nome também vós podeis merecê-la, se quiserdes. […] Pois cada um de vós, na medida em que pode e na medida em que recebeu a graça da inspiração do alto, se afasta o próximo do mal, se cuida de exortá-lo a fazer o bem, se anuncia ao que erra o reino eterno ou o castigo, quando emprega palavras de santo anúncio, é sem dúvida um anjo.", "link": "https://mlat.uzh.ch/browser?idno=8053", "original": "Utinam, fratres charissimi, non ad judicium nostrum dicamus, quia omnes qui sacerdotii nomine censentur angeli vocantur, propheta attestante, qui ait: Labia sacerdotis custodiunt scientiam, et legem requirunt ex ore ejus, quia angelus Domini exercituum est . Sed hujus altitudinem nominis, etiam vos, si vultis, potestis mereri. [...] Nam unusquisque vestrum in quantum sufficit, in quantum gratiam supernae aspirationis accepit, si a pravitate proximum revocat, si exhortari ad bene operandum curat, si aeternum regnum vel supplicium erranti denuntiat, cum sanctae annuntiationis verba impendit, profecto angelus existit."}
+     ]
+    },
+    {
+     "id": "escandalo",
+     "titulo": "Tirar os escândalos: o ofício de quem é mensageiro",
+     "versiculos": [7],
+     "itens": [
+      {"id": "bernardo-carta-ml2-7-tirar-o-escandalo-e-do-anjo", "autor": "São Bernardo de Claraval", "sobre": "abade cisterciense (1090–1153), Doutor da Igreja", "obra": "Cartas (Epistolae)", "passagem": "carta 200 (a Ulger, bispo de Angers) (PL 182)", "texto": "Por acaso não é ministério dos anjos tirar os escândalos do reino de Deus? Se disserdes: «Que temos nós com isso?», há de censurar-vos aquela sentença: «Os lábios do sacerdote guardam o conhecimento, e da sua boca se busca a lei, porque ele é o mensageiro do Senhor.» Se, portanto, podendo, não tirais este escândalo, está claro que não cumpris o vosso ministério.", "link": "https://mlat.uzh.ch/browser?idno=21392", "original": "An non denique ministerium est Angelorum, tollere scandala de regno Dei? Si dixeritis: Quid ad nos? arguet vos illa sententia: Labia sacerdotis custodiunt scientiam, et legem requirunt de ore ejus; angelus enim Domini est . Si ergo hoc scandalum, cum possitis, non tollitis, plane non impletis ministerium vestrum"}
+     ]
+    },
+    {
+     "id": "cristo",
+     "titulo": "Cristo, mensageiro da boa notícia",
+     "versiculos": [7],
+     "itens": [
+      {"id": "agostinho-cidade-18-35-ml2-7-cristo-mensageiro", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "A cidade de Deus (De civitate Dei)", "passagem": "livro XVIII, 35, 3 (PL 41)", "texto": "E não é de admirar que Cristo Jesus seja chamado anjo do Deus todo-poderoso. Assim como se chama servo por causa da forma de servo com que veio aos homens, assim também se chama anjo por causa do Evangelho que anunciou aos homens. Pois, se traduzirmos essas palavras gregas, evangelho é uma boa notícia, e anjo, um mensageiro.", "link": "https://mlat.uzh.ch/browser?idno=21364", "original": "Nec mirandum est, quia omnipotentis Dei angelus dictus est Christus Jesus. Sicut enim servus propter formam servi, in qua venit ad homines; sic et angelus propter Evangelium, quod nuntiavit hominibus. Nam si graeca ista interpretemur, et Evangelium bona nuntiatio est, et angelus nuntius."}
+     ]
+    },
+    {
+     "id": "tropecar",
+     "titulo": "«Fizestes tropeçar muitos»: o mau exemplo de quem ensina",
+     "versiculos": [8],
+     "itens": [
+      {"id": "tomas-mateus23-desviar-outros-pelo-mau-exemplo", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário ao Evangelho de Mateus (Super Evangelium Matthaei)", "passagem": "cap. 23, lição 2, sobre Mt 23,13 (texto do Corpus Thomisticum)", "texto": "Senta-se propriamente na cátedra da peste aquele que recebe o ofício de ensinar e, pela má vida, corrompe o povo. […] Além disso, quem quer que impeça a entrada no Reino, sem dúvida age mal; por isso vem em seguida: «vós não entrais, nem deixais entrar os que querem entrar», isto é, não deixais que os outros se convertam. Daí Ml 2,8: «vós vos desviastes do caminho e fizestes tropeçar muitos».", "link": "https://www.corpusthomisticum.org/cml21.html", "original": "Ille proprie in cathedra pestilentiae sedet, qui officium docendi accipit, et per malam vitam populum corrumpit. [...] Item quicumque impedit introitum ad regnum, non est dubium quin male agat; unde sequitur vos enim non intratis, nec introeuntes sinitis intrare, idest alios converti. Unde Mal. II, 8: recessistis a via, et scandalizastis plurimos."},
+      {"id": "filipe-harvengt-ml2-8-avareza-que-faz-tropecar", "autor": "Filipe de Harvengt", "sobre": "abade premonstratense de Bonne-Espérance (c. 1100–1183)", "obra": "Sobre a formação dos clérigos (De institutione clericorum)", "passagem": "capítulo 13 (PL 203)", "texto": "Os sacerdotes avarentos ensinam o povo de modo perverso e, com o ensino perverso, fazem tropeçar muitíssimos, pois querem exercer o ministério santo e, ao mesmo tempo, não abandonar os costumes e as obras da antiga maldade.", "link": "https://mlat.uzh.ch/browser?idno=11634", "original": "Avari sacerdotes in populo perverse dogmatizant, et illo plurimos perverso dogmate scandalizant, dum volunt et agere ministerium sanctitatis, et tamen non deponere mores et opera pristinae pravitatis."}
+     ]
+    },
+    {
+     "id": "pessoas",
+     "titulo": "Julgar a causa, e não a pessoa",
+     "versiculos": [9],
+     "itens": [
+      {"id": "jeronimo-ml2-9-julgar-a-pessoa-e-nao-a-causa", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Malaquias (Commentaria in Malachiam)", "passagem": "sobre Ml 2,9 (PL 25)", "texto": "Entre todos os pecados de Levi, isto é, dos sacerdotes de Deus que são de Levi, põe-se como o último e o maior o de fazerem acepção de pessoas na aplicação da lei, de modo que não considerem as causas, mas as pessoas, e, desprezando o justo pobre, acolham e honrem os ricos injustos.", "link": "https://mlat.uzh.ch/browser?idno=7178", "original": "Inter omnia peccata Levi, sive eorum qui ex Levi sunt, sacerdotum Dei, illud et ultimum et maximum ponitur, quare accipiant faciem in lege, ut non causas, sed personas considerint, justumque pauperem despicientes, iniquos divites suscipiant et honorent."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "pai",
+     "titulo": "Um só Pai: amar e respeitar o irmão",
+     "versiculos": [10],
+     "itens": [
+      {"id": "tomas-pai-nosso-um-so-pai-respeito-pelo-proximo", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Exposição do Pai-Nosso (In orationem dominicam)", "passagem": "prólogo, sobre «Nosso» (texto do Corpus Thomisticum)", "texto": "Disso se vê que devemos duas coisas ao próximo. Primeiro, o amor, porque são nossos irmãos, pois todos são filhos de Deus: «quem não ama o seu irmão, a quem vê, como pode amar a Deus, a quem não vê?». Depois, o respeito, porque são filhos de Deus: «Não temos todos nós um só Pai? Não foi um só Deus que nos criou? Por que, então, cada um de vós despreza o seu irmão?» E Rm 12,10: «adiantai-vos uns aos outros em honrar-vos».", "link": "https://www.corpusthomisticum.org/csu00.html", "original": "Ex hoc autem ostenditur quod duo debemus proximis. Primo amorem, quia fratres nostri sunt, nam omnes sunt filii Dei: I Ioan. IV, 20: qui non diligit fratrem suum quem videt; Deum, quem non videt, quomodo potest diligere?. Item reverentiam, quia filii Dei sunt. Mal. II, 10: nunquid non pater unus omnium nostrum? Numquid non Deus unus creavit nos? Quare ergo despicit unusquisque vestrum fratrem suum? Rom. XII, 10: honore invicem praevenientes."},
+      {"id": "teodoreto-ml2-10-comunhao-de-natureza-e-graca", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário aos Doze Profetas (Interpretatio in XII prophetas)", "passagem": "sobre Ml 2,10 (PG 81)", "texto": "Criados, diz ele, por um só Deus, que como um pai mostrou a todos vós o seu próprio amor, descuidastes assim dos vossos semelhantes e não respeitastes a comunhão nem da natureza nem da graça, mas abandonastes sem cuidado os vossos irmãos.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf", "original": "Ὑφ' ἑνὸς, φησὶ, δημιουργηθέντες Θεοῦ, ὃς δίκην πατρὸς εἰς ἅπαντας ὑμᾶς τὴν οἰκείαν ἀγάπην ἐπεδείξατο, οὕτω τῶν ὁμοφυῶν ἠμελήσατε, καὶ οὔτε τῆς φύσεως, οὔτε τῆς χάριτος τὴν κοινω νίαν ᾐδέσθητε, ἀλλ' ἀτημελήτους τοὺς ὑμετέρους ἀδελφοὺς κατελίπετε,"},
+      {"id": "zeno-ml2-10-um-so-pai-direitos-do-parentesco", "autor": "São Zenão de Verona", "sobre": "bispo de Verona (†c. 371), Padre da Igreja", "obra": "Tratados (Tractatus)", "passagem": "livro I, tratado 2 (sobre a esperança, a fé e a caridade), 7 (PL 11)", "texto": "Segue-se que amemos também os próximos com o mesmo afeto com que nos amamos a nós mesmos, sobretudo porque os próprios direitos do parentesco o exigem, pois clama o profeta: «Um só Deus vos criou. Não é um só o pai de todos vós?». Quem, pois, guarda a consciência da sua nobreza ama o irmão.", "link": "https://mlat.uzh.ch/browser?idno=6894", "original": "Sequens est, ut etiam proximos eo affectu, quo nos ipsos diligimus, diligamus: maxime cum cognationis ipsa hoc exigant jura: clamat enim propheta: Deus unus creavit vos. Nonne pater unus est omnium vestrum ? Quisquis igitur nobilitatis suae conscientiam retinet, diligit fratrem"}
+     ]
+    },
+    {
+     "id": "estrangeira",
+     "titulo": "Judá e a filha de um deus estrangeiro",
+     "versiculos": [11],
+     "itens": [
+      {"id": "haimo-ml2-11-profanar-a-descendencia-escolhida", "autor": "Haimo de Auxerre", "sobre": "monge beneditino (séc. IX (m. c. 865)); publicado na PL como «Haimo de Halberstadt»", "obra": "Comentário aos Doze Profetas (Enarratio in duodecim prophetas minores)", "passagem": "sobre Ml 2,11 (PL 117)", "texto": "«Judá profanou, pois, o santuário», a descendência escolhida por Deus, misturando-se com estrangeiras e tomando em casamento as filhas dos ímpios. […] O que vem depois, «e se casou com a filha de um deus estrangeiro», é tomar por mulher uma que adorava ídolos, contra o preceito de Deus, que diz: «Não tomarás para teu filho mulher da raça de Canaã.»", "link": "https://mlat.uzh.ch/browser?idno=9077", "original": "« Judas ergo contaminavit sanctificationem, » semen electum a Deo, miscendo se alienigenis, et iniquorum filias assumendo in conjugium. [...] Hoc quod sequitur: « Et habuit filiam dei alieni, » accipiendo scilicet uxorem quae idola colebat, contra praeceptum Dei, quo dicitur: « Non accipies filiam de stirpe Chanaan uxorem filio tuo. »"}
+     ]
+    },
+    {
+     "id": "perdao",
+     "titulo": "A ameaça olha para o futuro: o perdão fica aberto",
+     "versiculos": [12],
+     "itens": [
+      {"id": "haimo-ml2-12-quem-fizer-o-perdao-fica-aberto", "autor": "Haimo de Auxerre", "sobre": "monge beneditino (séc. IX (m. c. 865)); publicado na PL como «Haimo de Halberstadt»", "obra": "Comentário aos Doze Profetas (Enarratio in duodecim prophetas minores)", "passagem": "sobre Ml 2,12 (PL 117)", "texto": "Repara que não diz «quem fez», mas, no futuro, «quem fizer». Pois não tira o perdão ao crime cometido, mas ameaça com a maldição para o futuro.", "link": "https://mlat.uzh.ch/browser?idno=9077", "original": "Nota quod non dicit: Qui fecit, sed futuri temporis: « Qui fecerit. » Non enim tollit veniam peracti sceleris, sed in futurum minatur maledictionem."},
+      {"id": "beda-esdras-ml2-12-chefes-e-povo-se-nao-se-corrigem", "autor": "São Beda, o Venerável", "sobre": "monge (c. 673–735), Doutor da Igreja", "obra": "Exposição alegórica sobre Esdras e Neemias (Allegorica expositio in Esdram et Nehemiam)", "passagem": "capítulo 12 (sobre Esd 9) (PL 91)", "texto": "Quanto ao que acrescenta: «Que o Senhor extermine das tendas de Jacó quem faz isso, o mestre e o discípulo», com o nome de mestre e discípulo ensinou que os chefes e o povo, manchados por essa prevaricação, se não se corrigirem, devem ambos ser arrancados da companhia dos santos.", "link": "https://mlat.uzh.ch/browser?idno=8457", "original": "Quod vero adjungit: Disperdat Dominus virum qui fecerit hoc, magistrum et discipulum de tabernaculis Jacob; appellatione magistri et discipuli, et principes et populum hac praevaricatione pollutum, atque consortio sanctorum, si non corrigent, ambos eradicandos esse docuit."}
+     ]
+    },
+    {
+     "id": "lagrimas",
+     "titulo": "O altar coberto pelas lágrimas dos injustiçados",
+     "versiculos": [13],
+     "itens": [
+      {"id": "jeronimo-ml2-13-lagrimas-das-esposas-abandonadas", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Malaquias (Commentaria in Malachiam)", "passagem": "sobre Ml 2,13 (PL 25)", "texto": "As esposas israelitas abandonadas, vendo nos leitos dos maridos mulheres de outros povos, recorriam só ao auxílio de Deus: de dia e de noite, prostradas diante do altar do Senhor, com lágrimas, gemidos e lamentos acusavam a providência dele de não olhar as coisas humanas e não socorrer os aflitos.", "link": "https://mlat.uzh.ch/browser?idno=7178", "original": "Derelictae uxores Israeliticae, et in thoris maritorum alienarum gentium feminas contemplantes, ad Dei solius auxilium confugiebant, diebus ac noctibus ante altare Domini provolutae lacrymis, gemitu, atque ejulatibus invidiam faciebant ejus providentiae; quod non respiceret humana, et miserias non juvaret."},
+      {"id": "basilio-misericordia-ml2-13-lagrimas-dos-injusticados", "autor": "São Basílio Magno", "sobre": "bispo de Cesareia da Capadócia (c. 330–379), Doutor da Igreja", "obra": "Homilia sobre a misericórdia e o juízo (De misericordia et iudicio)", "passagem": "homilia (PG 31)", "texto": "Deus diz aos que fazem correr as lágrimas dos injustiçados: «Fazíeis o que eu odiava, cobríeis de lágrimas o meu altar, com prantos e gemidos.» Tem compaixão do que vem do teu trabalho, e não queiras cometer injustiça, a pretexto de oferecer a Deus a esmola tirada da injustiça.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Basilius%20Caesariensis_PG%2029-32/Homilia%20de%20misericordia%20et%20judicio.pdf", "original": "Λέγει ὁ Θεὸς τοῖς τὰ δάκρυα κινοῦσι τῶν ἀδικουμένων, ὅτι Ἃ ἐμίσουν, ἐποιεῖτε, ἐκαλύπτετε δάκρυσι τὸ θυσιαστήριόν μου, καὶ κλαυθμῷ καὶ στεναγμῷ. Ἐκ πόνων ἐλέησον, καὶ μὴ θέλε ἀδικεῖν, προφασιζόμενος ἐξ ἀδικίας τῷ Θεῷ προσάγειν τὸν ἔλεον."}
+     ]
+    },
+    {
+     "id": "mundo",
+     "titulo": "As lágrimas que só choram os bens deste mundo",
+     "versiculos": [13],
+     "itens": [
+      {"id": "ruperto-ml2-13-lagrimas-do-amor-do-mundo", "autor": "Ruperto de Deutz", "sobre": "abade beneditino (c. 1075–1129), teólogo", "obra": "Comentário aos doze profetas menores (Commentaria in duodecim prophetas minores)", "passagem": "sobre Ml 2,13 (PL 168)", "texto": "Mas não nos admiremos, pois o choro deles é criminoso e culpável, porque vem do amor a este mundo, com desprezo do que há de vir. Assim eram o choro e o lamento de Esaú, que tanto chorou e gritou até que o pai lhe disse: «Na fertilidade da terra e no orvalho do céu, lá do alto, estará a tua bênção.»", "link": "https://mlat.uzh.ch/browser?idno=10877", "original": "Sed non miremur: nam istorum fletus sceleratus et criminosus est, quia venit de amore praesentis saeculi, contemptum habens futuri. Talis erat fletus et ejulatus Esau, quippe qui tandiu flevit, et ejulavit donec pater Jacob dixerat illi: In pinguedine terrae, et in rore coeli desuper erit benedictio tua"}
+     ]
+    },
+    {
+     "id": "mulher",
+     "titulo": "A mulher da tua juventude: um corpo e uma alma",
+     "versiculos": [14, 15],
+     "itens": [
+      {"id": "crisostomo-libelo-ml2-14-um-so-criador-dos-dois", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Homilia sobre o libelo de repúdio (De libello repudii)", "passagem": "PG 51, col. 220-221", "texto": "Vê quantos direitos ele apresenta: primeiro o da idade, «a mulher da tua juventude»; depois o da necessidade, «ela é a tua companheira»; depois o modo da criação, «resto do teu espírito». […] Além de todos estes, o que é maior que todos eles: a dignidade de quem criou. É isto que significa «não foi outro que fez». […] Não podes dizer, diz ele, que Deus te fez a ti, e a ela não foi Deus, mas algum outro inferior a ele; um só e o mesmo trouxe os dois à existência.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/De%20libello%20repudii.pdf", "original": "Ὅρα πόσα τίθησι δικαιώματα· πρῶτον τὸ τῆς ἡλικίας, Γυνὴ νεότητός σου· εἶτα τὸ ἀναγκαῖον, Καὶ αὕτη κοινωνός σου· εἶτα τὸν τῆς δημιουργίας τρόπον, Ἐγκατάλειμμα πνεύματός σου. [...] Πρὸς τούτοις ἅπασιν, ὃ πάντων τούτων μεῖζον ἦν, τὸ τοῦ ποιήσαντος ἀξίωμα. Τοῦτο γάρ ἐστι τὸ, Οὐκ ἄλλος ἐποίησεν. [...] Οὐκ ἔχεις, φησὶν, εἰπεῖν, ὅτι σὲ μὲν ὁ Θεὸς ἐποίησεν, ἐκείνην δὲ οὐχ ὁ Θεὸς, ἀλλ' ἄλλος τις ἐκείνου καταδεέστερος· ἀλλ' εἷς καὶ ὁ αὐτὸς ἀμφοτέρους εἰς τὸ εἶναι παραγαγών·"},
+      {"id": "cirilo-alex-ml2-14-um-corpo-e-uma-alma", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário aos Doze Profetas (Commentarius in XII prophetas)", "passagem": "sobre Ml 2,14-15 (P. E. Pusey, In XII prophetas, vol. II)", "texto": "O marido está de certo modo misturado, na carne e na alma, àquela que a lei lhe uniu; e, assim como se tornaram um só corpo, também, de certa maneira, uma só alma, pois o amor e a lei de Deus os ligam e os reúnem na concórdia. […] Por isso chama a mulher «resto do espírito» do marido, e como que uma parte da alma dele.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarius%20in%20xii%20prophetas%20minores.pdf", "original": "Συγκέκραταί πως ὁ ἀνὴρ σαρκικῶς τε καὶ ψυχικῶς τῇ κατὰ νόμον συνηρμοσμένῃ· καὶ ὥσπερ ἓν γεγόνασι σῶμα, οὕτω τρόπον τινὰ καὶ μία ψυχὴ, συνδεούσης αὐτοὺς ἀγάπης καὶ νόμου θείου συλλέγοντος εἰς ὁμοψυχίαν. [...] ὑπόλειμμα τοίνυν πνεύματος τοῦ ἀνδρὸς τὴν γυναῖκα καλεῖ, καὶ οἱονεὶ μέρος τῆς αὐτοῦ ψυχῆς,"}
+     ]
+    },
+    {
+     "id": "descendencia",
+     "titulo": "«Uma descendência de Deus»",
+     "versiculos": [15],
+     "itens": [
+      {"id": "hugo-s-vitor-ml2-15-descendencia-de-deus-no-espirito", "autor": "Hugo de São Vítor", "sobre": "cônego regular de São Vítor (Paris) (c. 1096–1141), teólogo", "obra": "Sobre a virgindade de Santa Maria (De beatae Mariae virginitate)", "passagem": "capítulo 4 (PL 176)", "texto": "Lá se disse: «Agora, sim, é osso dos meus ossos e carne da minha carne»; aqui se disse: «a tua companheira e a mulher da tua aliança». «Não fez ele um só ser, e não é dele o resto do espírito?» Lá se fala de uma parte da carne, aqui se nomeia uma porção do espírito; lá se disse: «Crescei e multiplicai-vos e enchei a terra»; aqui se disse: «E que busca esse único ser? Uma descendência de Deus». Pois aqui busca no espírito a descendência de Deus aquele que lá mandou multiplicar na carne a descendência da carne.", "link": "https://mlat.uzh.ch/browser?idno=11085", "original": "Illic ergo dictum est: Hoc nunc os ex ossibus meis et caro de carne mea; hic dictum est: Haec particeps tua et uxor foederis tui. Nonne unus fecit, et residuum spiritus ejus est? Ibi pars carnis dicitur, hic portio spiritus nominatur; ibi dictum est: Crescite et multiplicamini, et replete terram. Hic dictum est: Et quid unus quaerit nisi semen Dei? Ille igitur hic semen Dei in spiritu requirit, qui ibi semen carnis in carne multiplicandum imperavit."}
+     ]
+    },
+    {
+     "id": "repudio",
+     "titulo": "Não dividir o que Deus uniu",
+     "versiculos": [15, 16],
+     "itens": [
+      {"id": "const-apost-ml2-15-nao-dividir-o-que-deus-uniu", "autor": "Constituições Apostólicas", "sobre": "compilação anônima de leis e liturgias da Síria (c. 380), posta sob o nome dos apóstolos", "obra": "Constituições Apostólicas (Διαταγαὶ τῶν ἁγίων ἀποστόλων)", "passagem": "livro VI, 14 (PG 1)", "texto": "Pois o Senhor diz: «O que Deus uniu o homem não separe.» A mulher é companheira de vida, unida por Deus de dois num só corpo; e quem, ao contrário, divide de novo em dois o que é um, é inimigo da criação de Deus e adversário da sua providência.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Constitutiones%20Apostolorum_PG%2001/Constitutiones%20Apostolorum.pdf", "original": "Φάσκει γὰρ ὁ Κύριος, ὅτι «Ἃ ὁ Θεὸς συνέζευξεν, ἄνθρωπος μὴ χωριζέτω.» Ἡ γὰρ γυνὴ κοινωνός ἐστι βίου, ἑνουμένη εἰς ἓν σῶμα ἐκ δύο παρὰ Θεοῦ· ὁ δὲ τὸ ἓν ἀνάπαλιν διαιρῶν εἰς δύο ἐχθρὸς δημιουργίας Θεοῦ καὶ προνοίας τῆς ἐκείνου ἀντίπαλος"},
+      {"id": "teodoreto-ml2-16-no-principio-um-e-uma", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário aos Doze Profetas (Interpretatio in XII prophetas)", "passagem": "sobre Ml 2,16 (PG 81)", "texto": "Pois também na lei ele ordena que quem não está bem disposto para com a mulher lhe dê o documento de divórcio. E o Senhor, explicando essa lei aos fariseus, diz: «Moisés legislou assim por causa da dureza do vosso coração; mas no princípio não foi assim: aquele que os fez, homem e mulher os fez», isto é, um e uma, não um homem e duas mulheres, para que, odiando esta, se una à outra.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf", "original": "Καὶ γὰρ ἐν τῷ νόμῳ διαγορεύει δοῦναι βιβλίον ἀποστασίου τῇ γυναικὶ τὸν οὐκ εὖ περὶ αὐτὴν διακείμενον. Τοῦτον δὲ τὸν νόμον ἑρ μηνεύων ὁ Κύριος τοῖς Φαρισαίοις φησί· \"Μωσῆς πρὸς τὴν σκληροκαρδίαν ὑμῶν ἐνομοθέτησεν οὕτως· ἐξ ἀρχῆς δὲ οὐκ ἐγένετο οὕτως· ὁ γὰρ ποιήσας αὐ τοὺς, ἄρσεν καὶ θῆλυ ἐποίησεν αὐτούς·\" ἀντὶ τοῦ, ἕνα καὶ μίαν, οὐχ ἕνα ἄνδρα καὶ δύο γυναῖκας, ἵνα ταύτην μισήσας συναφθῇ τῇ ἑτέρᾳ."},
+      {"id": "francisco-amoris-laetitia-123-alianca-que-exige-fidelidade", "autor": "Papa Francisco", "sobre": "papa (1936–2025)", "obra": "Exortação apostólica Amoris laetitia", "passagem": "n. 123 (texto italiano no site do Vaticano)", "texto": "A união que se cristaliza na promessa matrimonial para sempre é mais que uma formalidade social ou uma tradição, porque tem raízes nas inclinações espontâneas da pessoa humana; e, para os que creem, é uma aliança diante de Deus, que exige fidelidade: «O Senhor foi testemunha entre ti e a mulher da tua juventude, a quem foste infiel, embora ela seja a tua companheira e a mulher da tua aliança: […] ninguém seja infiel à mulher da sua juventude. Porque eu detesto o repúdio» (Ml 2,14.15.16).", "link": "https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html", "original": "L’unione che si cristallizza nella promessa matrimoniale per sempre, è più che una formalità sociale o una tradizione, perché si radica nelle inclinazioni spontanee della persona umana; e, per i credenti, è un’alleanza davanti a Dio che esige fedeltà: «Il Signore è testimone fra te e la donna della tua giovinezza, che hai tradito, mentre era la tua compagna, la donna legata a te da un patto: […] nessuno tradisca la donna della sua giovinezza. Perché io detesto il ripudio» (Ml 2,14.15.16)."}
+     ]
+    },
+    {
+     "id": "permitido",
+     "titulo": "O repúdio foi permitido, não mandado",
+     "versiculos": [16],
+     "itens": [
+      {"id": "tomas-sentencas-repudio-permitido-nao-mandado", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário às Sentenças (Scriptum super Sententiis)", "passagem": "livro IV, d. 33, q. 2, a. 2, qc. 2 (texto do Corpus Thomisticum)", "texto": "Em Malaquias 2,16 se diz: «Se a odiares, despede-a». […] A isso se deve responder que os profetas, inspirados pelo Espírito Santo, não diziam que se devia despedir a mulher como se fosse um preceito do Espírito Santo, mas como algo permitido, para que não acontecessem males piores.", "link": "https://www.corpusthomisticum.org/snp4027.html", "original": "Sed Malach. 2, 16, dicitur: si odio habueris eam, dimitte eam. [...] Ad secundum dicendum, quod prophetae spiritu sancto inspirati non dicebant dimittendam esse uxorem quasi spiritus sancti praeceptum sit; sed quasi permissum, ne mala pejora fierent."}
+     ]
+    }
+   ]
+  },
+  "3": {
+   "temas": [
+    {
+     "id": "justica",
+     "titulo": "«Onde está o Deus da justiça?»: a prosperidade dos maus",
+     "versiculos": [17],
+     "itens": [
+      {"id": "jeronimo-ml2-17-a-pergunta-de-quem-nao-espera", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Malaquias (Commentaria in Malachiam)", "passagem": "sobre Ml 2,17 (PL 25)", "texto": "Uma pergunta assim, a mente que não crê no que há de vir a levanta todos os dias contra Deus, ao ver os maus poderosos, os santos humildes, aqueles fartos de tudo, estes sem sequer o necessário para viver.", "link": "https://mlat.uzh.ch/browser?idno=7178", "original": "Istiusmodi quaestionem mens incredula futurorum quotidie suscitat Deo, et cum viderit iniquos potentes, sanctos humiles illos rebus omnibus affluere, hos ne ea quidem quae ad victum necessaria sunt, habere"},
+      {"id": "teodoreto-ml2-17-prosperidade-nao-e-aprovacao", "autor": "Teodoreto de Ciro", "sobre": "bispo de Ciro, na Síria (c. 393–c. 460); escritor eclesiástico", "obra": "Comentário aos Doze Profetas (Interpretatio in XII prophetas)", "passagem": "sobre Ml 2,17 (PG 81)", "texto": "Pois alguns, por extrema insensatez, vendo certos homens que viviam na maldade e gozavam de prosperidade, ousavam dizer que Deus parece alegrar-se com os maus, pois, do contrário, não lhes teria dado tamanha boa sorte.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Theodoretus%20of%20Cyrrhus_PG%2080-84/Interpretatio%20in%20xii%20prophetas%20minores.pdf", "original": "Τινὲς γὰρ ὑπ' ἀνοίας ἐσχάτης ὁρῶντές τινας πονηρίᾳ συζῶντας, εὐπραξίας δὲ ἀπολαύοντας, ἐτόλμων λέγειν ὅτι χαίρειν ἔοικε τοῖς πονηροῖς ὁ Θεός· οὐ γὰρ ἂν αὐτοῖς τοσαύτην εὐκληρίαν ἀπένειμεν."},
+      {"id": "fulgencio-monimo-ml2-17-deus-nao-se-agrada-do-mal", "autor": "São Fulgêncio de Ruspe", "sobre": "bispo de Ruspe (467–533)", "obra": "Três livros a Mônimo (Ad Monimum)", "passagem": "livro I, 19 (PL 65)", "texto": "Mas não devia ser deixado sem castigo, para que não se pensasse que o Deus fiel, em quem não há iniquidade, que é justo e santo, se agrada do pecado, se deixasse o pecador para sempre no pecado sem punição. Essa opinião Deus censura por Malaquias em alguns que dizem: «Todo aquele que faz o mal é bom aos olhos do Senhor, e ele se agrada deles; e: Onde está o Deus da justiça?»", "link": "https://mlat.uzh.ch/browser?idno=7811", "original": "Sed non ibi fuit impune dimittendus, ne Deus fidelis, in quo non est iniquitas, qui est justus et sanctus, si peccatorem semper in peccato relinqueret impunitum, putaretur illi placere peccatum. Quam sententiam in quibusdam Deus arguit per Malachiam prophetam, qui dicunt: Omnis qui facit malum, bonus est coram Domino, et ipse in eo placuit, et ubi est Deus justitiae"}
+     ]
+    }
+   ]
+  }
+ },
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "ml-2-16-repudio",
+    "ref": "Ml 2,16",
+    "titulo": "Ml 2,16: «Quem repudia a sua mulher por aversão» ou «Eu odeio o repúdio»?",
+    "contexto": "O hebraico, ao pé da letra, diz «pois odeia, repudiar, diz o Senhor», e não deixa claro quem odeia: o marido que manda embora a mulher ou o próprio Deus. A Nova Vulgata entende o marido. Muitas Bíblias modernas entendem Deus, mudando um pouco a forma do verbo.",
+    "opcoes": [
+     {"id": "a", "texto": "«Quem repudia a sua mulher por aversão, diz o Senhor, Deus de Israel, cobre de violência a sua veste»", "nota": "Como a Nova Vulgata; mantém o verbo hebraico como está, na terceira pessoa.", "recomendada": true},
+     {"id": "b", "texto": "«Pois eu odeio o repúdio, diz o Senhor, Deus de Israel, e aquele que cobre de violência a sua veste»", "nota": "Mais direta e conhecida; muda a pessoa do verbo hebraico."}
+    ]
+   }
+  ]
+ }
+}
