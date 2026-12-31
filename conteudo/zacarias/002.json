@@ -1,0 +1,38 @@
+{
+ "livro": "zacarias",
+ "cap": 2,
+ "estado": "em preparo",
+ "atualizado": "2026-12-31",
+ "trechos": [
+  {"id": "1", "titulo": "Segunda visão: os chifres e os ferreiros", "de": 1},
+  {"id": "2", "titulo": "Terceira visão: a cidade sem muralhas", "de": 5},
+  {"id": "3", "titulo": "O Senhor habitará no meio de Sião", "de": 10}
+ ],
+ "texto": [
+  {"s": "Segunda visão: os chifres e os ferreiros"},
+  {"v": 1, "t": "Levantei os olhos e vi: eis quatro chifres."},
+  {"v": 2, "t": "Perguntei ao anjo que falava comigo: Que são estes? Ele me respondeu: Estes são os chifres que dispersaram Judá, Israel e Jerusalém."},
+  {"v": 3, "t": "Depois o Senhor me mostrou quatro ferreiros.", "np": 1},
+  {"v": 4, "t": "E perguntei: Que vêm estes fazer? Ele respondeu: Aqueles são os chifres que dispersaram Judá, a ponto de ninguém levantar a cabeça; e estes vieram para aterrorizá-los e abater os chifres das nações que levantaram o chifre contra a terra de Judá para dispersá-la."},
+  {"s": "Terceira visão: a cidade sem muralhas"},
+  {"v": 5, "t": "Levantei os olhos e vi: eis um homem com um cordel de medir na mão."},
+  {"v": 6, "t": "Perguntei: Aonde vais? Ele me respondeu: Vou medir Jerusalém, para ver qual é a sua largura e qual é o seu comprimento."},
+  {"v": 7, "t": "E eis que o anjo que falava comigo saiu, e outro anjo saiu ao seu encontro", "np": 1},
+  {"v": 8, "t": "e lhe disse: Corre e fala a este jovem: Jerusalém será habitada como uma cidade sem muralhas, por causa da multidão de homens e de animais que haverá no meio dela."},
+  {"v": 9, "t": "E eu serei para ela, oráculo do Senhor, uma muralha de fogo ao redor e, no meio dela, serei a sua glória."},
+  {"s": "O Senhor habitará no meio de Sião"},
+  {"v": 10, "t": "Depressa, depressa! Fugi da terra do norte, oráculo do Senhor, pois eu vos espalhei aos quatro ventos do céu, oráculo do Senhor."},
+  {"v": 11, "t": "Depressa, Sião, foge, tu que habitas com a filha da Babilônia!"},
+  {"v": 12, "t": "Pois assim diz o Senhor dos exércitos, que me enviou, depois da glória, às nações que vos despojaram: Quem vos toca, toca a menina dos seus olhos."},
+  {"v": 13, "t": "Pois eis que levanto a minha mão contra elas, e se tornarão presa dos seus escravos; e sabereis que o Senhor dos exércitos me enviou."},
+  {"v": 14, "l": ["Canta e alegra-te, filha de Sião,", "pois eis que venho", "e habitarei no meio de ti,", "oráculo do Senhor."], "np": 1},
+  {"v": 15, "l": ["Naquele dia, muitas nações", "se unirão ao Senhor", "e serão o meu povo.", "Habitarei no meio de ti,", "e saberás que o Senhor dos exércitos", "me enviou a ti."]},
+  {"v": 16, "l": ["O Senhor possuirá Judá,", "a sua porção na terra santa,", "e de novo escolherá Jerusalém."], "np": 1},
+  {"v": 17, "l": ["Silêncio, toda carne, diante do Senhor,", "pois ele se ergue da sua santa morada."], "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "chifres", "texto": "Símbolo de força: são as nações que dispersaram Israel.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 10, "apos": "norte", "texto": "A Babilônia: os exércitos e as caravanas que vinham de lá entravam no país pelo norte.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}

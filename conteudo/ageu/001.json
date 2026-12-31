@@ -1,0 +1,33 @@
+{
+ "livro": "ageu",
+ "cap": 1,
+ "estado": "em preparo",
+ "atualizado": "2026-12-31",
+ "trechos": [
+  {"id": "1", "titulo": "Refleti sobre os vossos caminhos", "de": 1},
+  {"id": "2", "titulo": "O povo começa a reconstruir o templo", "de": 12}
+ ],
+ "texto": [
+  {"s": "Refleti sobre os vossos caminhos"},
+  {"v": 1, "t": "No segundo ano do rei Dario, no sexto mês, no primeiro dia do mês, a palavra do Senhor foi dirigida, por meio do profeta Ageu, a Zorobabel, filho de Salatiel, governador de Judá, e a Josué, filho de Josedec, sumo sacerdote, nestes termos:"},
+  {"v": 2, "t": "Assim diz o Senhor dos exércitos: Este povo diz: Ainda não chegou o tempo de reconstruir a casa do Senhor."},
+  {"v": 3, "t": "E a palavra do Senhor foi dirigida por meio do profeta Ageu, nestes termos:", "np": 1},
+  {"v": 4, "t": "Acaso é tempo de vós habitardes nas vossas casas revestidas de madeira, enquanto esta casa está em ruínas?"},
+  {"v": 5, "t": "Agora, pois, assim diz o Senhor dos exércitos: Refleti bem sobre os vossos caminhos:", "np": 1},
+  {"v": 6, "t": "semeastes muito e colhestes pouco; comestes e não vos saciastes; bebestes e não ficastes satisfeitos; vestistes-vos e não vos aquecestes; e quem trabalhou por salário o pôs num saco furado."},
+  {"v": 7, "t": "Assim diz o Senhor dos exércitos: Refleti bem sobre os vossos caminhos.", "np": 1},
+  {"v": 8, "t": "Subi ao monte, trazei madeira e construí a casa; eu me agradarei dela e serei glorificado, diz o Senhor."},
+  {"v": 9, "t": "Esperáveis muito, e eis que veio pouco; e o que trouxestes para casa, eu o dissipei com um sopro. Por que isso? Oráculo do Senhor dos exércitos. Porque a minha casa está em ruínas, enquanto cada um de vós corre para a sua própria casa.", "np": 1},
+  {"v": 10, "t": "Por isso o céu reteve o orvalho sobre vós, e a terra reteve o seu fruto."},
+  {"v": 11, "t": "Chamei a seca sobre a terra e sobre os montes, sobre o trigo, sobre o vinho novo e sobre o azeite, sobre tudo o que o solo produz, sobre os homens e sobre os animais e sobre todo o trabalho das mãos."},
+  {"s": "O povo começa a reconstruir o templo"},
+  {"v": 12, "t": "Zorobabel, filho de Salatiel, e Josué, filho de Josedec, sumo sacerdote, e todo o resto do povo ouviram a voz do Senhor, seu Deus, e as palavras do profeta Ageu, conforme o Senhor, seu Deus, o tinha enviado; e o povo temeu diante do Senhor."},
+  {"v": 13, "t": "Então Ageu, mensageiro do Senhor, falou ao povo com a mensagem do Senhor: Eu estou convosco, oráculo do Senhor."},
+  {"v": 14, "t": "E o Senhor despertou o espírito de Zorobabel, filho de Salatiel, governador de Judá, e o espírito de Josué, filho de Josedec, sumo sacerdote, e o espírito de todo o resto do povo; e eles vieram e começaram a trabalhar na casa do Senhor dos exércitos, seu Deus."},
+  {"v": 15, "t": "Era o vigésimo quarto dia do sexto mês, no segundo ano do rei Dario."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "Agosto de 520 a.C. Os judeus tinham voltado do exílio havia quase vinte anos, mas o templo continuava em ruínas.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}

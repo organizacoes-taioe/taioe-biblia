@@ -1,0 +1,29 @@
+{
+ "livro": "zacarias",
+ "cap": 3,
+ "estado": "em preparo",
+ "atualizado": "2026-12-31",
+ "trechos": [
+  {"id": "1", "titulo": "Quarta visão: o sumo sacerdote Josué", "de": 1},
+  {"id": "2", "titulo": "O Rebento e a pedra de sete olhos", "de": 8}
+ ],
+ "texto": [
+  {"s": "Quarta visão: o sumo sacerdote Josué"},
+  {"v": 1, "t": "Depois ele me mostrou o sumo sacerdote Josué, de pé diante do anjo do Senhor, e Satanás estava de pé à sua direita, para acusá-lo."},
+  {"v": 2, "t": "E o Senhor disse a Satanás: Que o Senhor te repreenda, Satanás! Que te repreenda o Senhor, que escolheu Jerusalém! Não é este um tição tirado do fogo?"},
+  {"v": 3, "t": "Josué estava vestido com roupas sujas e estava de pé diante do anjo."},
+  {"v": 4, "t": "O anjo tomou a palavra e disse aos que estavam de pé diante dele: Tirai-lhe as roupas sujas. E disse a Josué: Eis que tirei de ti a tua iniquidade e vou vestir-te com roupas de festa.", "np": 1},
+  {"v": 5, "t": "E eu disse: Ponham-lhe na cabeça um turbante limpo. Puseram-lhe na cabeça o turbante limpo e o vestiram com as roupas, enquanto o anjo do Senhor permanecia de pé."},
+  {"v": 6, "t": "Então o anjo do Senhor fez esta declaração solene a Josué:", "np": 1},
+  {"v": 7, "t": "Assim diz o Senhor dos exércitos: Se andares nos meus caminhos e guardares o meu serviço, também governarás a minha casa e guardarás os meus átrios, e eu te darei acesso entre estes que aqui estão de pé."},
+  {"s": "O Rebento e a pedra de sete olhos"},
+  {"v": 8, "t": "Ouve, pois, sumo sacerdote Josué, tu e os teus companheiros que se sentam diante de ti, pois eles são homens de presságio: eis que vou trazer o meu servo Rebento."},
+  {"v": 9, "t": "Pois eis a pedra que coloquei diante de Josué: sobre esta única pedra há sete olhos; eis que gravarei nela a sua inscrição, oráculo do Senhor dos exércitos, e tirarei num só dia a iniquidade desta terra."},
+  {"v": 10, "t": "Naquele dia, oráculo do Senhor dos exércitos, cada um de vós convidará o seu próximo para debaixo da videira e da figueira."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "acusá-lo", "texto": "Satanás aparece aqui como o acusador num julgamento, de pé à direita do acusado.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 8, "apos": "Rebento", "texto": "Título do Messias, o descendente prometido a Davi.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}

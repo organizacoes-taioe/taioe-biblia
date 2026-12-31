@@ -1,0 +1,38 @@
+{
+ "livro": "zacarias",
+ "cap": 1,
+ "estado": "em preparo",
+ "atualizado": "2026-12-31",
+ "trechos": [
+  {"id": "1", "titulo": "Voltai para mim", "de": 1},
+  {"id": "2", "titulo": "Primeira visão: os cavaleiros entre as murtas", "de": 7}
+ ],
+ "texto": [
+  {"s": "Voltai para mim"},
+  {"v": 1, "t": "No oitavo mês do segundo ano de Dario, a palavra do Senhor foi dirigida ao profeta Zacarias, filho de Baraquias, filho de Ado, nestes termos:"},
+  {"v": 2, "t": "O Senhor se irritou muito contra os vossos pais."},
+  {"v": 3, "t": "Dize-lhes, pois: Assim diz o Senhor dos exércitos: Voltai para mim, oráculo do Senhor dos exércitos, e eu voltarei para vós, diz o Senhor dos exércitos."},
+  {"v": 4, "t": "Não sejais como os vossos pais, a quem os profetas de outrora clamavam: Assim diz o Senhor dos exércitos: Convertei-vos dos vossos maus caminhos e das vossas más ações; mas eles não ouviram nem me deram atenção, oráculo do Senhor.", "np": 1},
+  {"v": 5, "t": "Onde estão os vossos pais? E os profetas, acaso vivem para sempre?"},
+  {"v": 6, "t": "Mas as minhas palavras e os meus decretos, que eu tinha confiado aos meus servos, os profetas, não alcançaram os vossos pais? Então eles se converteram e disseram: Assim como o Senhor dos exércitos tinha decidido fazer conosco, segundo os nossos caminhos e segundo as nossas obras, assim fez conosco."},
+  {"s": "Primeira visão: os cavaleiros entre as murtas"},
+  {"v": 7, "t": "No vigésimo quarto dia do décimo primeiro mês, que é o mês de Sabat, no segundo ano de Dario, a palavra do Senhor foi dirigida ao profeta Zacarias, filho de Baraquias, filho de Ado, nestes termos:"},
+  {"v": 8, "t": "Tive uma visão durante a noite: eis um homem montado num cavalo vermelho; ele estava parado entre as murtas, no fundo do vale; e atrás dele havia cavalos vermelhos, alazões e brancos."},
+  {"v": 9, "t": "Eu perguntei: Quem são estes, meu senhor? E o anjo que falava comigo me respondeu: Vou mostrar-te quem são estes."},
+  {"v": 10, "t": "O homem que estava parado entre as murtas tomou a palavra e disse: Estes são os que o Senhor enviou para percorrer a terra."},
+  {"v": 11, "t": "E eles responderam ao anjo do Senhor, que estava parado entre as murtas: Percorremos a terra, e eis que toda a terra está habitada e tranquila."},
+  {"v": 12, "t": "Então o anjo do Senhor disse: Senhor dos exércitos, até quando não terás compaixão de Jerusalém e das cidades de Judá, contra as quais estás irritado? Já são setenta anos!", "np": 1},
+  {"v": 13, "t": "O Senhor respondeu ao anjo que falava comigo com palavras boas, palavras de consolo."},
+  {"v": 14, "t": "E o anjo que falava comigo me disse: Proclama: Assim diz o Senhor dos exércitos: Tenho um grande zelo por Jerusalém e por Sião,", "np": 1},
+  {"v": 15, "t": "mas estou muito irritado contra as nações que vivem despreocupadas; pois eu estava só um pouco irritado, e elas agravaram o mal."},
+  {"v": 16, "t": "Por isso assim diz o Senhor: Volto para Jerusalém com misericórdia. A minha casa será construída nela, oráculo do Senhor dos exércitos, e o cordel será estendido sobre Jerusalém.", "np": 1},
+  {"v": 17, "t": "Proclama ainda: Assim diz o Senhor dos exércitos: As minhas cidades transbordarão de novo de bens; o Senhor consolará de novo Sião e escolherá de novo Jerusalém."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "Outubro ou novembro de 520 a.C., pouco depois das primeiras profecias de Ageu.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 7, "texto": "Fevereiro de 519 a.C.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 12, "apos": "anos", "texto": "O tempo do exílio que Jeremias tinha anunciado.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n04", "v": 16, "apos": "cordel", "texto": "O cordel de medir dos construtores: a cidade será reconstruída.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}

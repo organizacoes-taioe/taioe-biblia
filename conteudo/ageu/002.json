@@ -1,0 +1,61 @@
+{
+ "livro": "ageu",
+ "cap": 2,
+ "estado": "em preparo",
+ "atualizado": "2026-12-31",
+ "trechos": [
+  {"id": "1", "titulo": "A glória do novo templo", "de": 1},
+  {"id": "2", "titulo": "Um povo impuro e a bênção prometida", "de": 10},
+  {"id": "3", "titulo": "Promessa a Zorobabel", "de": 20}
+ ],
+ "texto": [
+  {"s": "A glória do novo templo"},
+  {"v": 1, "t": "No sétimo mês, no vigésimo primeiro dia do mês, a palavra do Senhor foi dirigida por meio do profeta Ageu, nestes termos:"},
+  {"v": 2, "t": "Fala a Zorobabel, filho de Salatiel, governador de Judá, e a Josué, filho de Josedec, sumo sacerdote, e ao resto do povo, e dize:"},
+  {"v": 3, "t": "Quem dentre vós ainda resta, que viu esta casa na sua glória de antes? E como a vedes agora? Não é como se não fosse nada aos vossos olhos?"},
+  {"v": 4, "t": "Mas agora, coragem, Zorobabel, oráculo do Senhor; coragem, Josué, filho de Josedec, sumo sacerdote; coragem, todo o povo da terra, oráculo do Senhor dos exércitos; mãos à obra, pois eu estou convosco, oráculo do Senhor dos exércitos.", "np": 1},
+  {"v": 5, "t": "Conforme a palavra da aliança que fiz convosco quando saístes do Egito, o meu espírito permanece no meio de vós: não temais."},
+  {"v": 6, "t": "Pois assim diz o Senhor dos exércitos: Ainda uma vez, dentro de pouco tempo, eu abalarei o céu e a terra, o mar e a terra firme.", "np": 1},
+  {"v": 7, "t": "Abalarei todas as nações, e virão os tesouros de todas as nações, e encherei de glória esta casa, diz o Senhor dos exércitos."},
+  {"v": 8, "t": "Minha é a prata, e meu é o ouro, oráculo do Senhor dos exércitos."},
+  {"v": 9, "t": "A última glória desta casa será maior do que a primeira, diz o Senhor dos exércitos; e neste lugar darei a paz, oráculo do Senhor dos exércitos."},
+  {"s": "Um povo impuro e a bênção prometida"},
+  {"v": 10, "t": "No vigésimo quarto dia do nono mês, no segundo ano de Dario, a palavra do Senhor foi dirigida ao profeta Ageu, nestes termos:"},
+  {"v": 11, "t": "Assim diz o Senhor dos exércitos: Consulta os sacerdotes sobre a lei e pergunta:"},
+  {"v": 12, "t": "Se alguém leva carne consagrada na dobra da sua veste e com a dobra toca pão, ou um cozido, ou vinho, ou azeite, ou qualquer alimento, fica este consagrado? Os sacerdotes responderam: Não."},
+  {"v": 13, "t": "Ageu perguntou: Se alguém que se tornou impuro pelo contato com um cadáver tocar alguma dessas coisas, ela ficará impura? Os sacerdotes responderam: Ficará impura."},
+  {"v": 14, "t": "Então Ageu tomou a palavra e disse: Assim é este povo, assim é esta nação diante de mim, oráculo do Senhor, e assim é toda a obra das suas mãos: tudo o que oferecem ali é impuro."},
+  {"v": 15, "t": "E agora, refleti bem, de hoje em diante: antes que se pusesse pedra sobre pedra no templo do Senhor,", "np": 1},
+  {"v": 16, "t": "durante todo aquele tempo, ia-se a um monte de vinte medidas, e havia só dez; ia-se ao lagar para tirar cinquenta medidas, e havia só vinte."},
+  {"v": 17, "t": "Eu vos feri com a ferrugem, com a mangra e com o granizo em todo o trabalho das vossas mãos, mas não voltastes para mim, oráculo do Senhor."},
+  {"v": 18, "t": "Refleti bem, de hoje em diante, a partir do vigésimo quarto dia do nono mês, desde o dia em que foram lançados os alicerces do templo do Senhor: refleti bem."},
+  {"v": 19, "t": "Ainda há semente no celeiro? Nem a videira, nem a figueira, nem a romãzeira, nem a oliveira deram fruto. A partir deste dia, eu abençoarei."},
+  {"s": "Promessa a Zorobabel"},
+  {"v": 20, "t": "A palavra do Senhor foi dirigida pela segunda vez a Ageu, no vigésimo quarto dia do mês, nestes termos:"},
+  {"v": 21, "t": "Fala a Zorobabel, governador de Judá, e dize: Eu vou abalar o céu e a terra;"},
+  {"v": 22, "t": "derrubarei o trono dos reinos e destruirei o poder dos reinos das nações; derrubarei os carros e os que neles montam; cairão os cavalos e os seus cavaleiros, cada um pela espada do seu irmão."},
+  {"v": 23, "t": "Naquele dia, oráculo do Senhor dos exércitos, eu te tomarei, Zorobabel, filho de Salatiel, meu servo, oráculo do Senhor, e farei de ti como um anel de sinete, porque eu te escolhi, oráculo do Senhor dos exércitos."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "texto": "Outubro de 520 a.C., durante a festa das Tendas.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 3, "apos": "antes", "texto": "Os mais velhos ainda se lembravam do templo de Salomão, muito mais rico, destruído em 587 a.C.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 10, "texto": "Dezembro de 520 a.C.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n04", "v": 13, "apos": "impura", "texto": "Pela lei, a santidade da carne do sacrifício não passava da veste para outra coisa, mas a impureza de quem tocou um morto passava para tudo.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n05", "v": 23, "apos": "sinete", "texto": "O selo do rei, que valia como a sua assinatura. Zorobabel era descendente de Davi.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {},
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "ag-2-7-tesouros-ou-desejado",
+    "ref": "Ag 2,7",
+    "titulo": "Ag 2,7: «os tesouros de todas as nações» ou «o que todas as nações desejam»?",
+    "contexto": "O hebraico diz «virão» (no plural) «o desejo de todas as nações», isto é, o que elas têm de mais precioso; o versículo seguinte fala da prata e do ouro. A Vulgata leu «virá o Desejado de todas as nações», e a tradição latina aplicou a frase a Cristo.",
+    "opcoes": [
+     {"id": "a", "texto": "«e virão os tesouros de todas as nações»", "nota": "Segue o verbo no plural e o versículo da prata e do ouro.", "recomendada": true},
+     {"id": "b", "texto": "«e virá o que todas as nações desejam»", "nota": "Mais perto da palavra hebraica e dos comentários sobre Cristo, o Desejado; muda o plural do verbo."}
+    ]
+   }
+  ]
+ }
+}
