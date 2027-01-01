@@ -106,7 +106,8 @@
   ],
   "resumo": "A caridade dispõe de cada vida e responde como os discípulos: o Senhor precisa.",
   "relevancia": 11,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "OCR do archive.org, sem as notas marginais; não conferido na imagem."
  },
  {
   "id": "joao-da-cruz-subida-3-38-ramos-coracao-longe",
@@ -134,7 +135,8 @@
   ],
   "resumo": "Cantos e ramos sem o coração são festa feita a si mesmo.",
   "relevancia": 12,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Texto digital; não conferido na imagem."
  },
  {
   "id": "newman-religious-emotion-hosana-e-crucifica",
@@ -298,7 +300,8 @@
   ],
   "resumo": "A figueira é cada um de nós, que sempre deve frutos e não só folhas.",
   "relevancia": 12,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "OCR do archive.org, corrigido só o evidente; não conferido na imagem."
  },
  {
   "id": "bossuet-meditacoes-fe-arranca-maus-habitos",
@@ -325,7 +328,8 @@
   ],
   "resumo": "A fé pode arrancar os maus hábitos mais enraizados.",
   "relevancia": 12,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "OCR do archive.org, corrigido só o evidente; não conferido na imagem."
  },
  {
   "id": "bossuet-meditacoes-jumentinho-promessas-cumpridas",
@@ -355,35 +359,8 @@
   ],
   "resumo": "Se até a jumenta se cumpre como foi dito, as promessas a nós também se cumprirão.",
   "relevancia": 12,
-  "direitos": "domínio público"
- },
- {
-  "id": "tomas-lectura-mt21-criancas-pela-simplicidade",
-  "autor": "São Tomás de Aquino",
-  "autor_id": "São Tomás de Aquino",
-  "datas": "1225–1274",
-  "titulo_autor": "presbítero dominicano e doutor da Igreja",
-  "obra": "Comentário ao Evangelho de Mateus (Super Matthaeum)",
-  "passagem": "capítulo 21, sobre o louvor das crianças",
-  "edicao": "Corpus Thomisticum (reportatio de Leodegário de Besançon)",
-  "livro": "mateus",
-  "capitulo": 21,
-  "trecho": 2,
-  "versiculos": [
-   15,
-   16
-  ],
-  "lingua": "la",
-  "original": "Sed quomodo dicit infantes, quia tales non possunt loqui: ergo nec laudare? Dico quod non dicuntur infantes propter aetatem, sed propter simplicitatem, quia a malitia immunes.",
-  "fonte_url": "https://www.corpusthomisticum.org/cma00n.html",
-  "traducao_pt": "Mas como ele fala em criancinhas que não falam, se tais não podem falar e, portanto, nem louvar? Digo que não são chamadas assim por causa da idade, mas por causa da simplicidade, porque são livres de malícia.",
-  "temas": [
-   "louvor",
-   "simplicidade"
-  ],
-  "resumo": "As crianças do salmo são os simples, livres de malícia.",
-  "relevancia": 10,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "OCR do archive.org, corrigido só o evidente; não conferido na imagem."
  },
  {
   "id": "tomas-lectura-mt21-vaso-e-pedra",
@@ -402,7 +379,7 @@
   ],
   "lingua": "la",
   "original": "Haec est differentia, quia quando vas cadit super lapidem, non confringitur vas propter lapidem, sed propter modum casus, secundum quod magis cadit ab alto; sed quando lapis cadit supra vas, confringit illud secundum magnitudinem lapidis. Sic homo cum cadit super lapidem Christum, tunc confringitur secundum magnitudinem peccati; quando vero fit infidelis, totaliter conteritur.",
-  "fonte_url": "https://www.corpusthomisticum.org/cma00n.html",
+  "fonte_url": "https://www.corpusthomisticum.org/cml21.html",
   "traducao_pt": "A diferença é esta: quando um vaso cai sobre uma pedra, não é por causa da pedra que o vaso se quebra, mas por causa do modo como cai, conforme cai de mais alto; mas, quando é a pedra que cai sobre o vaso, quebra-o conforme o tamanho da pedra. Assim, quando o homem cai sobre a pedra, que é Cristo, despedaça-se conforme a grandeza do pecado; mas, quando se torna infiel, é inteiramente esmagado.",
   "temas": [
    "pedra angular",
@@ -428,9 +405,9 @@
    10
   ],
   "lingua": "la",
-  "original": "Et non est mirum si isti mirantur, quia etiam Angeli mirati sunt in sua ascensione dicentes: quis est hic qui venit de Edom, tinctis vestibus de Bosra?",
-  "fonte_url": "https://www.corpusthomisticum.org/cma00n.html",
-  "traducao_pt": "E não é de admirar que eles se espantem com quem entra na cidade, porque também os anjos se espantaram na sua ascensão, dizendo: «Quem é este que vem de Edom, de Bosra, com as vestes tingidas?»",
+  "original": "Dicens: quis est hic? Et non est mirum si isti mirantur, quia etiam Angeli mirati sunt in sua ascensione dicentes: quis est hic qui venit de Edom, tinctis vestibus de Bosra?",
+  "fonte_url": "https://www.corpusthomisticum.org/cml21.html",
+  "traducao_pt": "Diziam: «Quem é este?» E não é de admirar que se espantem, porque também os anjos se espantaram na sua ascensão, dizendo: «Quem é este que vem de Edom, de Bosra, com as vestes tingidas?»",
   "temas": [
    "admiração",
    "quem é Jesus"
@@ -456,7 +433,7 @@
   ],
   "lingua": "la",
   "original": "Caeci vero, qui in templo sunt, significant eos, qui excaecati sunt per ignorantiam. Is. LIX, 10: palpavimus sicut caeci parietem. Claudi dicuntur, qui per vias ambulant iniquorum. III Reg. XVII, 28: ut quid claudicatis in duas partes? Et isti accedunt ad Christum in templo, et sanat eos. Et congruit huic facto locus, per quod significatur quod morbi spirituales non curantur nisi in Ecclesia.",
-  "fonte_url": "https://www.corpusthomisticum.org/cma00n.html",
+  "fonte_url": "https://www.corpusthomisticum.org/cml21.html",
   "traducao_pt": "Os cegos que estão no templo representam os que a ignorância cegou: «Apalpamos a parede como cegos.» Coxos são chamados os que andam pelos caminhos dos iníquos: «Até quando mancareis entre dois partidos?» E estes se aproximam de Cristo no templo, e ele os cura. E o lugar combina com o fato, pois indica que as doenças espirituais não se curam senão na Igreja.",
   "temas": [
    "cura",
@@ -578,6 +555,61 @@
   ],
   "resumo": "Deus cuida do seu povo como de uma vinha, e pede aos pastores o mesmo.",
   "relevancia": 10,
+  "direitos": "citação curta"
+ },
+ {
+  "id": "escriva-amigos-de-deus-201-jesus-teve-fome",
+  "autor": "São Josemaria Escrivá",
+  "autor_id": "São Josemaria Escrivá",
+  "datas": "1902–1975",
+  "titulo_autor": "presbítero, fundador do Opus Dei",
+  "obra": "Amigos de Deus",
+  "passagem": "n. 201",
+  "edicao": "escriva.org (espanhol)",
+  "livro": "mateus",
+  "capitulo": 21,
+  "trecho": 3,
+  "versiculos": [
+   18
+  ],
+  "lingua": "es",
+  "original": "Tuvo hambre. Cuando nos cansemos –en el trabajo, en el estudio, en la tarea apostólica–, cuando encontremos cerrazón en el horizonte, entonces, los ojos a Cristo: a Jesús bueno, a Jesús cansado, a Jesús hambriento y sediento. ¡Cómo te haces entender, Señor! ¡Cómo te haces querer!",
+  "fonte_url": "https://escriva.org/es/amigos-de-dios/201/",
+  "traducao_pt": "Teve fome. Quando nos cansarmos, no trabalho, no estudo, na tarefa apostólica, quando encontrarmos o horizonte fechado, então, os olhos em Cristo: em Jesus bom, em Jesus cansado, em Jesus faminto e sedento. Como te fazes entender, Senhor! Como te fazes amar!",
+  "temas": [
+   "humanidade de Cristo",
+   "cansaço"
+  ],
+  "resumo": "A fome de Jesus consola o nosso cansaço.",
+  "relevancia": 11,
+  "direitos": "citação curta"
+ },
+ {
+  "id": "cic-559-criancas-e-pobres-aclamam-o-rei",
+  "autor": "Catecismo da Igreja Católica",
+  "autor_id": "Catecismo da Igreja Católica",
+  "datas": "1992, edição típica latina 1997",
+  "titulo_autor": "catecismo promulgado por São João Paulo II",
+  "obra": "Catecismo da Igreja Católica (Catechismus Catholicae Ecclesiae)",
+  "passagem": "n. 559",
+  "edicao": "texto latino típico (vatican.va)",
+  "livro": "mateus",
+  "capitulo": 21,
+  "trecho": 2,
+  "versiculos": [
+   15,
+   16
+  ],
+  "lingua": "la",
+  "original": "Hac de causa, illa die, Regni Sui subditi erunt pueri et « pauperes Dei » qui Eum acclamant, sicut angeli Eum pastoribus annuntiabant.",
+  "fonte_url": "https://www.vatican.va/archive/catechism_lt/p122a3p3_lt.htm",
+  "traducao_pt": "Por isso, naquele dia, os súditos do seu Reino são as crianças e os «pobres de Deus», que o aclamam, como os anjos o anunciavam aos pastores.",
+  "temas": [
+   "crianças",
+   "pobres"
+  ],
+  "resumo": "São as crianças e os pobres de Deus que reconhecem o Rei.",
+  "relevancia": 11,
   "direitos": "citação curta"
  }
 ]

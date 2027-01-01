@@ -80,7 +80,8 @@
   ],
   "resumo": "Sem a veste é quem tem a fé sem as obras da caridade.",
   "relevancia": 11,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Texto do PDF digital; não conferido com a edição de Pádua."
  },
  {
   "id": "bossuet-meditacoes-amigo-emudeceu",
@@ -98,7 +99,7 @@
    12
   ],
   "lingua": "fr",
-  "original": "Mon ami, par la vocation, qui devenez mon en- nemi en la méprisant, comment êtes-vous entré ici sans avoir l'habit nuptial? Et il n'eut rien à répondre. Car, que répondre au Sauveur qui nous reproche par la bouche de l'apôtre, de n'avoir pas su discerner son corps, et de nous en rendre coupables",
+  "original": "Mon ami, par la vocation, qui devenez mon ennemi en la méprisant, comment êtes-vous entré ici sans avoir l'habit nuptial? Et il n'eut rien à répondre. Car, que répondre au Sauveur qui nous reproche par la bouche de l'apôtre, de n'avoir pas su discerner son corps, et de nous en rendre coupables",
   "fonte_url": "https://archive.org/details/mditationssurl12boss",
   "traducao_pt": "«Amigo», que eras meu amigo pela vocação e te tornas meu inimigo ao desprezá-la, «como entraste aqui sem a veste nupcial?» E ele nada teve para responder. Pois que responder ao Salvador, que nos censura, pela boca do Apóstolo, por não termos sabido discernir o seu corpo e nos termos tornado culpados dele?",
   "temas": [
@@ -107,7 +108,8 @@
   ],
   "resumo": "O silêncio do convidado diante da censura lembra a comunhão sem discernimento.",
   "relevancia": 11,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "OCR do archive.org, corrigido só o evidente; não conferido na imagem."
  },
  {
   "id": "newman-muitos-chamados-poucos-escolhidos-perseverar",
@@ -161,7 +163,8 @@
   ],
   "resumo": "A lisonja é a isca da cilada contra os homens retos.",
   "relevancia": 11,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "OCR do archive.org, corrigido só o evidente; não conferido na imagem."
  },
  {
   "id": "francisco-angelus-2023-a-deus-pertence-o-homem-todo",
@@ -218,7 +221,8 @@
   ],
   "resumo": "A alma é a moeda cunhada por Deus e a ele se devolve.",
   "relevancia": 13,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "Texto do PDF digital; não conferido com a edição de Pádua."
  },
  {
   "id": "cic-2242-cesar-e-deus-objecao-de-consciencia",
@@ -292,7 +296,7 @@
   ],
   "lingua": "la",
   "original": "Item aliqui nescientes virtutem Dei, volentes virtutem Dei metiri secundum inferiora.",
-  "fonte_url": "https://www.corpusthomisticum.org/cma00n.html",
+  "fonte_url": "https://www.corpusthomisticum.org/cml21.html",
   "traducao_pt": "Há também alguns que, ignorando o poder de Deus, querem medir o poder de Deus segundo as coisas inferiores.",
   "temas": [
    "poder de Deus",
@@ -355,61 +359,8 @@
   ],
   "resumo": "Os amigos de Deus, mortos para os homens, vivem para ele.",
   "relevancia": 13,
-  "direitos": "domínio público"
- },
- {
-  "id": "tomas-st-ii-ii-44-5-coracao-mente-e-alma",
-  "autor": "São Tomás de Aquino",
-  "autor_id": "São Tomás de Aquino",
-  "datas": "1225–1274",
-  "titulo_autor": "presbítero dominicano e doutor da Igreja",
-  "obra": "Suma teológica (Summa theologiae)",
-  "passagem": "II-II, q. 44, a. 5",
-  "edicao": "Corpus Thomisticum (edição Leonina)",
-  "livro": "mateus",
-  "capitulo": 22,
-  "trecho": 4,
-  "versiculos": [
-   37
-  ],
-  "lingua": "la",
-  "original": "Praecipitur ergo nobis ut tota nostra intentio feratur in Deum, quod est ex toto corde; et quod intellectus noster subdatur Deo, quod est ex tota mente; et quod appetitus noster reguletur secundum Deum, quod est ex tota anima.",
-  "fonte_url": "https://www.corpusthomisticum.org/sth3044.html",
-  "traducao_pt": "Manda-se, portanto, que toda a nossa intenção se dirija a Deus, o que é «de todo o coração»; que o nosso entendimento se submeta a Deus, o que é «de todo o entendimento»; e que o nosso apetite se regule segundo Deus, o que é «de toda a alma».",
-  "temas": [
-   "amor de Deus",
-   "mandamento"
-  ],
-  "resumo": "Coração, entendimento e alma: intenção, inteligência e afetos entregues a Deus.",
-  "relevancia": 12,
-  "direitos": "domínio público"
- },
- {
-  "id": "tomas-st-ii-ii-44-7-como-a-ti-mesmo",
-  "autor": "São Tomás de Aquino",
-  "autor_id": "São Tomás de Aquino",
-  "datas": "1225–1274",
-  "titulo_autor": "presbítero dominicano e doutor da Igreja",
-  "obra": "Suma teológica (Summa theologiae)",
-  "passagem": "II-II, q. 44, a. 7",
-  "edicao": "Corpus Thomisticum (edição Leonina)",
-  "livro": "mateus",
-  "capitulo": 22,
-  "trecho": 4,
-  "versiculos": [
-   39
-  ],
-  "lingua": "la",
-  "original": "Modus autem dilectionis tangitur cum dicitur, sicut teipsum. Quod non est intelligendum quantum ad hoc quod aliquis proximum aequaliter sibi diligat; sed similiter sibi. Et hoc tripliciter. Primo quidem, ex parte finis, ut scilicet aliquis diligat proximum propter Deum, sicut et seipsum propter Deum debet diligere; ut sic sit dilectio proximi sancta. [...] Tertio, ex parte rationis dilectionis, ut scilicet non diligat aliquis proximum propter propriam utilitatem vel delectationem, sed ea ratione quod velit proximo bonum, sicut vult bonum sibi ipsi; ut sic dilectio proximi sit vera. Nam cum quis diligit proximum propter suam utilitatem vel delectationem, non vere diligit proximum, sed seipsum.",
-  "fonte_url": "https://www.corpusthomisticum.org/sth3044.html",
-  "traducao_pt": "A medida do amor é indicada quando se diz «como a ti mesmo». Isso não se deve entender como amar o próximo tanto quanto a si mesmo, mas de modo semelhante a si mesmo. E isso de três modos. Primeiro, quanto ao fim: que se ame o próximo por causa de Deus, como também a si mesmo se deve amar por causa de Deus, e assim o amor do próximo seja santo. [...] Terceiro, quanto à razão do amor: que não se ame o próximo por proveito ou prazer próprio, mas por querer para ele o bem, como se quer o bem para si mesmo, e assim o amor do próximo seja verdadeiro. Pois, quando alguém ama o próximo por proveito ou prazer próprio, não ama de verdade o próximo, mas a si mesmo.",
-  "temas": [
-   "amor ao próximo",
-   "como a ti mesmo"
-  ],
-  "resumo": "Amar como a si mesmo: por Deus e querendo o bem do outro, não o proveito.",
-  "relevancia": 14,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "OCR do archive.org, corrigido só o evidente; não conferido na imagem."
  },
  {
   "id": "francisco-de-sales-sermao-amar-a-imagem-de-deus",
@@ -436,7 +387,8 @@
   ],
   "resumo": "Ama-se no próximo a imagem de Deus, não o que a suja.",
   "relevancia": 13,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "OCR do archive.org, sem as notas marginais; não conferido na imagem."
  },
  {
   "id": "teresinha-ms-c-segundo-semelhante-ao-primeiro",
@@ -578,7 +530,8 @@
   ],
   "resumo": "Davi é o primeiro súdito que homenageia o seu Filho e Senhor.",
   "relevancia": 13,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "OCR do archive.org, corrigido só o evidente; não conferido na imagem."
  },
  {
   "id": "antonio-sermao-dom-20-pent-tres-nupcias",
@@ -605,6 +558,89 @@
   ],
   "resumo": "Três bodas: a Encarnação, a graça na alma e a glória.",
   "relevancia": 12,
+  "direitos": "domínio público",
+  "nota_edicao": "Texto do PDF digital; não conferido com a edição de Pádua."
+ },
+ {
+  "id": "francisco-angelus-2020-encruzilhadas-deus-nao-desiste",
+  "autor": "Papa Francisco",
+  "autor_id": "Papa Francisco",
+  "datas": "1936–2025",
+  "titulo_autor": "papa (2013–2025)",
+  "obra": "Angelus",
+  "passagem": "11 de outubro de 2020",
+  "edicao": "vatican.va (italiano)",
+  "livro": "mateus",
+  "capitulo": 22,
+  "trecho": 1,
+  "versiculos": [
+   8,
+   9
+  ],
+  "lingua": "it",
+  "original": "Così si comporta Dio: quando è rifiutato, invece di arrendersi, rilancia e invita a chiamare tutti quelli che si trovano ai crocicchi delle strade, senza escludere nessuno.",
+  "fonte_url": "https://www.vatican.va/content/francesco/it/angelus/2020/documents/papa-francesco_angelus_20201011.html",
+  "traducao_pt": "Assim age Deus: quando é rejeitado, em vez de se render, insiste e convida a chamar todos os que se encontram nas encruzilhadas das estradas, sem excluir ninguém.",
+  "temas": [
+   "convite",
+   "missão"
+  ],
+  "resumo": "Recusado, Deus não desiste: manda chamar a todos.",
+  "relevancia": 11,
+  "direitos": "citação curta"
+ },
+ {
+  "id": "tomas-lectura-mt22-responde-ao-coracao",
+  "autor": "São Tomás de Aquino",
+  "autor_id": "São Tomás de Aquino",
+  "datas": "1225–1274",
+  "titulo_autor": "presbítero dominicano e doutor da Igreja",
+  "obra": "Comentário ao Evangelho de Mateus (Super Matthaeum)",
+  "passagem": "capítulo 22, sobre o versículo 18",
+  "edicao": "Corpus Thomisticum (reportatio de Leodegário de Besançon)",
+  "livro": "mateus",
+  "capitulo": 22,
+  "trecho": 2,
+  "versiculos": [
+   18
+  ],
+  "lingua": "la",
+  "original": "Et bene dicit hypocritas, quia hypocritae sunt proprie qui aliud in ore habent, aliud in corde. [...] Item isti blande allocuti sunt Christum; Christus autem aspere respondit, quia respondit ad cor eorum, non ad verba.",
+  "fonte_url": "https://www.corpusthomisticum.org/cml21.html",
+  "traducao_pt": "E com razão o Senhor diz «hipócritas», porque hipócritas são propriamente os que têm uma coisa na boca e outra no coração. [...] Além disso, aqueles homens falaram a Cristo com brandura; Cristo, porém, respondeu com aspereza, porque respondeu ao coração deles, não às palavras.",
+  "temas": [
+   "hipocrisia",
+   "coração"
+  ],
+  "resumo": "Cristo responde ao coração, não à lisonja.",
+  "relevancia": 10,
   "direitos": "domínio público"
+ },
+ {
+  "id": "cic-2083-deveres-para-com-deus-num-so-mandamento",
+  "autor": "Catecismo da Igreja Católica",
+  "autor_id": "Catecismo da Igreja Católica",
+  "datas": "1992, edição típica latina 1997",
+  "titulo_autor": "catecismo promulgado por São João Paulo II",
+  "obra": "Catecismo da Igreja Católica (Catechismus Catholicae Ecclesiae)",
+  "passagem": "n. 2083",
+  "edicao": "texto latino típico (vatican.va)",
+  "livro": "mateus",
+  "capitulo": 22,
+  "trecho": 4,
+  "versiculos": [
+   37
+  ],
+  "lingua": "la",
+  "original": "Iesus officia hominis erga Deum hoc compendiavit mandato: « Diliges Dominum Deum tuum in toto corde tuo et in tota anima tua et in tota mente tua » (Mt 22,37). In illis immediate resonat sollemnis appellatio: « Audi, Israel: Dominus Deus noster Dominus Unus est » (Dt 6,4).",
+  "fonte_url": "https://www.vatican.va/archive/catechism_lt/p3s2c1_lt.htm",
+  "traducao_pt": "Jesus resumiu os deveres do homem para com Deus neste mandamento: «Amarás o Senhor teu Deus de todo o teu coração, de toda a tua alma e de todo o teu entendimento». Nele ressoa imediatamente o apelo solene: «Escuta, Israel: o Senhor nosso Deus é o único Senhor».",
+  "temas": [
+   "amor a Deus",
+   "primeiro mandamento"
+  ],
+  "resumo": "Todos os deveres para com Deus cabem no amar de todo o coração.",
+  "relevancia": 10,
+  "direitos": "citação curta"
  }
 ]

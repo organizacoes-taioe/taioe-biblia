@@ -656,9 +656,9 @@
    38
   ],
   "lingua": "la",
-  "original": "Primo quidem quod, sicut Dominus ipse ostendit per inundationem diluvii repentinam, improvisa novissimi examinis hora designatur: [...] Fabricatio enim arcae quae per centum annos agebatur, universum tempus significat hujus saeculi, quo et Ecclesia sancta construitur, atque ad finem perfectum deducitur.",
+  "original": "sicut Dominus ipse ostendit per inundationem diluvii repentinam, improvisa novissimi examinis hora designatur: [...] Fabricatio enim arcae quae per centum annos agebatur, universum tempus significat hujus saeculi, quo et Ecclesia sancta construitur, atque ad finem perfectum deducitur.",
   "fonte_url": "https://mlat.uzh.ch/browser?idno=8466",
-  "traducao_pt": "Primeiro, porque, como o próprio Senhor mostrou, pela inundação repentina do dilúvio se designa a hora imprevista do último julgamento: [...] Pois a construção da arca, que durou cem anos, significa todo o tempo deste mundo, no qual também a santa Igreja se constrói e é levada ao seu fim perfeito.",
+  "traducao_pt": "Como o próprio Senhor mostrou, pela inundação repentina do dilúvio se designa a hora imprevista do último julgamento: [...] Pois a construção da arca, que durou cem anos, significa todo o tempo deste mundo, no qual também a santa Igreja se constrói e é levada ao seu fim perfeito.",
   "temas": [
    "dias de Noé",
    "a Igreja-arca"
@@ -684,9 +684,9 @@
    33
   ],
   "lingua": "la",
-  "original": "Quod autem calcari mundus ac despici debeat, Redemptor noster provida comparatione manifestat, cum protinus adjungit: Videte ficulneam et omnes arbores, cum producunt jam ex se fructum, scitis quia prope est aestas. Ita et vos cum videritis haec fieri, scitote quoniam prope est regnum Dei. Ac si aperte dicat: Quia sicut ex fructu arborum vicina aestas cognoscitur, ita ex ruina mundi prope esse agnoscitur regnum Dei.",
+  "original": "Quod autem calcari mundus ac despici debeat, Redemptor noster provida comparatione manifestat, cum protinus adjungit: [...] Quia sicut ex fructu arborum vicina aestas cognoscitur, ita ex ruina mundi prope esse agnoscitur regnum Dei.",
   "fonte_url": "https://mlat.uzh.ch/browser?idno=8053",
-  "traducao_pt": "Que o mundo deve ser pisado e desprezado, o nosso Redentor o mostra com uma comparação providente, quando logo acrescenta: «Vede a figueira e todas as árvores: quando já produzem fruto, sabeis que o verão está próximo. Assim também vós, quando virdes acontecer estas coisas, sabei que o Reino de Deus está próximo». Como se dissesse claramente: assim como pelo fruto das árvores se conhece que o verão está perto, assim pela ruína do mundo se reconhece que o Reino de Deus está próximo.",
+  "traducao_pt": "Que o mundo deve ser pisado e desprezado, o nosso Redentor o mostra com uma comparação providente, quando logo acrescenta: [...] assim como pelo fruto das árvores se conhece que o verão está perto, assim pela ruína do mundo se reconhece que o Reino de Deus está próximo.",
   "temas": [
    "a figueira",
    "esperança"
@@ -805,5 +805,671 @@
   "resumo": "As águias são os santos, que repousam felizes junto ao Corpo de Cristo.",
   "relevancia": 12,
   "direitos": "domínio público"
+ },
+ {
+  "id": "nazianzeno-discurso-30-sabe-como-deus-nem-o-filho",
+  "autor": "São Gregório Nazianzeno",
+  "autor_id": "São Gregório Nazianzeno",
+  "datas": "c. 329–390",
+  "titulo_autor": "bispo de Constantinopla e doutor da Igreja",
+  "obra": "Discurso 30, o quarto discurso teológico (Oratio 30, De Filio)",
+  "passagem": "discurso 30, 15",
+  "edicao": "PG 36",
+  "livro": "mateus",
+  "capitulo": 24,
+  "trecho": "3",
+  "versiculos": [
+   36
+  ],
+  "lingua": "grc",
+  "original": "καίτοι πῶς ἀγνοεῖ τι τῶν ὄντων ἡ σοφία, ὁ ποιητὴς τῶν αἰώνων, ὁ συντελεστὴς καὶ μεταποιητής, τὸ πέρας τῶν γενομένων; ὁ οὕτω τὰ τοῦ θεοῦ γινώσκων, ὡς τὸ πνεῦμα τοῦ ἀνθρώπου τὰ ἐν αὐτῷ; τί γὰρ ταύτης τῆς γνώσεως τελεώτερον; πῶς δαὶ τὰ μὲν πρὸ τῆς ὥρας ἀκριβῶς ἐπίσταται, καὶ τὰ οἷον ἐν χρῷ τοῦ τέλους, αὐτὴν δὲ ἀγνοεῖ τὴν ὥραν; [...] ἢ πᾶσιν εὔδηλον, ὅτι γινώσκει μέν, ὡς θεός, ἀγνοεῖν δέ φησιν, ὡς ἄνθρωπος, ἄν τις τὸ φαινόμενον χωρίσῃ τοῦ νοουμένου;",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Gregory%20of%20Nazianzus_PG%2035-38/De%20filio%20orat%2030.pdf",
+  "traducao_pt": "E, no entanto, como ignoraria alguma das coisas que existem a Sabedoria, o criador dos séculos, aquele que os consuma e transforma, o termo das coisas criadas? [...] Como conhece com exatidão o que vem antes da hora e o que está como que rente ao fim, e ignora a própria hora? [...] Não é evidente a todos que ele a conhece como Deus, mas diz que a ignora como homem, se se distingue o que aparece daquilo que se entende?",
+  "temas": [
+   "a ciência de Cristo",
+   "duas naturezas"
+  ],
+  "resumo": "Quem criou os séculos sabe a hora como Deus; diz ignorá-la como homem.",
+  "relevancia": 14,
+  "direitos": "domínio público",
+  "nota_edicao": "texto grego extraído de PDF do khazarzar; não conferido na imagem da PG"
+ },
+ {
+  "id": "cirilo-jerusalem-c15-nao-olhes-para-a-terra",
+  "autor": "São Cirilo de Jerusalém",
+  "autor_id": "São Cirilo de Jerusalém",
+  "datas": "c. 313–387",
+  "titulo_autor": "bispo de Jerusalém e doutor da Igreja",
+  "obra": "Catequeses aos que se preparam para o Batismo (Catecheses ad illuminandos)",
+  "passagem": "catequese 15, 10",
+  "edicao": "PG 33",
+  "livro": "mateus",
+  "capitulo": 24,
+  "trecho": "2",
+  "versiculos": [
+   26,
+   27
+  ],
+  "lingua": "grc",
+  "original": "Ὁ Χριστὸς ὁ ἀληθής, ὁ τοῦ θεοῦ μονογενὴς υἱός, οὐκέτι ἀπὸ γῆς ἔρχεται. ἐάν τις ἔλθῃ ἐν ἐρήμοις φαντασιοσκοπῶν, μὴ ἐξέλθῃς. ἐὰν εἴπωσιν, ἰδοὺ ὧδε ὁ Χριστός, ἰδοὺ ἐκεῖ, μὴ πιστεύσῃς. κάτω καὶ εἰς γῆν μὴ βλέπε λοιπόν. ἐξ οὐρανῶν γὰρ ὁ δεσπότης κατέρχεται, οὐ μόνος ὡς πρὸ τούτου, ἀλλὰ πολλοστός, ὑπὸ μυριάδων ἀγγέλων δορυφορούμενος, οὐδὲ κεκρυμμένως ὡς ὑετὸς ἐπὶ πόκον, ἀλλ' ὡς ἀστραπὴ φανερῶς ἐκλάμπων.",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyrillus%20Hierosolymitanus_PG%2033/Catecheses%20ad%20illuminandos.pdf",
+  "traducao_pt": "O Cristo verdadeiro, o Filho Unigênito de Deus, já não vem da terra. Se alguém vier fingindo visões nos desertos, não saias. Se disserem: «Eis aqui o Cristo! Ei-lo ali!», não acredites. Já não olhes para baixo e para a terra. Pois o Senhor desce dos céus, não sozinho, como antes, mas com muitos, escoltado por miríades de anjos; nem às ocultas, como a chuva sobre o velo, mas brilhando às claras, como o relâmpago.",
+  "temas": [
+   "falsos cristos",
+   "o relâmpago"
+  ],
+  "resumo": "Cristo não volta escondido na terra, mas do céu, brilhante como o relâmpago.",
+  "relevancia": 13,
+  "direitos": "domínio público",
+  "nota_edicao": "texto grego extraído de PDF do khazarzar; não conferido na imagem da PG"
+ },
+ {
+  "id": "bernardo-consideracao-presidir-para-servir",
+  "autor": "São Bernardo de Claraval",
+  "autor_id": "São Bernardo de Claraval",
+  "datas": "1090–1153",
+  "titulo_autor": "abade e doutor da Igreja",
+  "obra": "A consideração (De consideratione)",
+  "passagem": "livro III, cap. 1, 2, PL 182, 0759A",
+  "edicao": "PL 182",
+  "livro": "mateus",
+  "capitulo": 24,
+  "trecho": "5",
+  "versiculos": [
+   45
+  ],
+  "lingua": "la",
+  "original": "Ita et tu praesis ut provideas, ut consulas, ut procures, ut serves. Praesis ut prosis; praesis ut fidelis servus et prudens, quem constituit Dominus super familiam suam. Ad quid? Ut des illis escam in tempore; hoc est, ut dispenses, non imperes.",
+  "fonte_url": "https://mlat.uzh.ch/browser?idno=21366",
+  "traducao_pt": "Assim também tu: preside para prover, para aconselhar, para cuidar, para servir. Preside para ser útil; preside como o servo fiel e prudente, a quem o Senhor pôs à frente da sua criadagem. Para quê? Para lhes dares o alimento a seu tempo; isto é, para administrares, não para mandares.",
+  "temas": [
+   "o Papa",
+   "governar é servir"
+  ],
+  "resumo": "O servo posto sobre a casa preside para servir o alimento, não para mandar.",
+  "relevancia": 14,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "bernardo-deveres-bispos-a-quem-confiar",
+  "autor": "São Bernardo de Claraval",
+  "autor_id": "São Bernardo de Claraval",
+  "datas": "1090–1153",
+  "titulo_autor": "abade e doutor da Igreja",
+  "obra": "Os costumes e o ofício dos bispos (De moribus et officio episcoporum)",
+  "passagem": "PL 182, 0810C",
+  "edicao": "PL 182",
+  "livro": "mateus",
+  "capitulo": 24,
+  "trecho": "5",
+  "versiculos": [
+   45
+  ],
+  "lingua": "la",
+  "original": "Quaerens denique cui se credere debeat, cui tuto sua committat dispensanda mysteria, et quasi difficile inveniens, sub admiratione interrogat: Quis putas est fidelis servus et prudens, quem constituit Dominus super familiam suam?",
+  "fonte_url": "https://mlat.uzh.ch/browser?idno=11200",
+  "traducao_pt": "Por fim, buscando a quem se confiar, a quem entregar com segurança os seus mistérios para que os distribuísse, e como que achando difícil encontrá-lo, pergunta admirado: «Quem é, pois, o servo fiel e prudente, a quem o senhor pôs à frente da sua criadagem?»",
+  "temas": [
+   "o bispo",
+   "fidelidade e prudência"
+  ],
+  "resumo": "A pergunta do Senhor mostra como é raro o servo a quem se possam confiar os mistérios.",
+  "relevancia": 10,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "hilario-mt27-servo-fiel-os-bispos",
+  "autor": "Santo Hilário de Poitiers",
+  "autor_id": "Santo Hilário de Poitiers",
+  "datas": "c. 315–367",
+  "titulo_autor": "bispo de Poitiers e doutor da Igreja",
+  "obra": "Comentário sobre Mateus (Commentarius in Matthaeum)",
+  "passagem": "cap. 27, 1, PL 9, 1058B",
+  "edicao": "PL 9",
+  "livro": "mateus",
+  "capitulo": 24,
+  "trecho": "5",
+  "versiculos": [
+   45,
+   46,
+   47
+  ],
+  "lingua": "la",
+  "original": "Quamquam in commune nos ad indefessam vigilantiae curam adhortetur; specialem tamen populi principibus, id est, episcopis, in exspectatione adventuque suo sollicitudinem mandat.",
+  "fonte_url": "https://mlat.uzh.ch/browser?idno=6863",
+  "traducao_pt": "Embora nos exorte a todos em comum ao incansável cuidado da vigilância, manda, porém, um zelo especial aos chefes do povo, isto é, aos bispos, na expectativa da sua vinda.",
+  "temas": [
+   "vigilância",
+   "os bispos"
+  ],
+  "resumo": "A vigilância é de todos, mas a parábola cobra mais dos bispos.",
+  "relevancia": 12,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "hilario-mt25-terraco-nao-descer",
+  "autor": "Santo Hilário de Poitiers",
+  "autor_id": "Santo Hilário de Poitiers",
+  "datas": "c. 315–367",
+  "titulo_autor": "bispo de Poitiers e doutor da Igreja",
+  "obra": "Comentário sobre Mateus (Commentarius in Matthaeum)",
+  "passagem": "cap. 25, 5, PL 9, 1054C",
+  "edicao": "PL 9",
+  "livro": "mateus",
+  "capitulo": 24,
+  "trecho": "2",
+  "versiculos": [
+   17,
+   18
+  ],
+  "lingua": "la",
+  "original": "Tectum est domus fastigium, et habitationis totius celsa perfectio. Domus enim nulla dici poterit vel esse sine tecto. Qui igitur in consummatione domus suae, id est, in corporis sui perfectione constiterit, regeneratione novus, spiritu celsus, et divini muneris absolutione perfectus, non descendere in humiliora rerum saecularium cupiditate debebit, neque inferioribus corporis illecebris provocatus de tecti sui sublimitate decedere. Et qui in agro erit, non revertatur tollere tunicam suam. Scilicet positus in operatione praecepti, non ad curas pristinas revertatur: neque aliqua corporis indumenta desideret, ob quae reversus, veterum exinde peccaminum, quibus antea contegebatur, erit tunicam relaturus.",
+  "fonte_url": "https://mlat.uzh.ch/browser?idno=6863",
+  "traducao_pt": "O telhado é o cume da casa e a elevada perfeição de toda a morada. Pois nenhuma casa se pode dizer ou ser sem telhado. Quem, portanto, se mantiver no acabamento da sua casa, isto é, na perfeição do seu corpo, novo pela regeneração, elevado no espírito e perfeito pela plenitude do dom divino, não deverá descer para a cobiça mais baixa das coisas do mundo, nem, atraído pelos atrativos inferiores do corpo, deixar a altura do seu telhado. «E quem estiver no campo não volte atrás para buscar o seu manto». Isto é, posto na prática do preceito, não volte aos cuidados de antes, nem deseje alguma veste do corpo, pela qual, voltando, traria de novo os antigos pecados com que antes se cobria.",
+  "temas": [
+   "não voltar atrás",
+   "perfeição"
+  ],
+  "resumo": "Quem subiu ao alto da vida nova não desça a buscar os pecados velhos.",
+  "relevancia": 13,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "hilario-mt25-gravidas-do-pecado",
+  "autor": "Santo Hilário de Poitiers",
+  "autor_id": "Santo Hilário de Poitiers",
+  "datas": "c. 315–367",
+  "titulo_autor": "bispo de Poitiers e doutor da Igreja",
+  "obra": "Comentário sobre Mateus (Commentarius in Matthaeum)",
+  "passagem": "cap. 25, 6, PL 9, 1055A",
+  "edicao": "PL 9",
+  "livro": "mateus",
+  "capitulo": 24,
+  "trecho": "2",
+  "versiculos": [
+   19
+  ],
+  "lingua": "la",
+  "original": "Sed absit istud, ut quidquam sit, quod homini nisi sua culpa malum fiat. Non igitur de fetarum onere Dominum admonuisse credendum est, cum dicit: Vae praegnantibus: sed animarum peccatis repletarum ostendisse gravitatem,",
+  "fonte_url": "https://mlat.uzh.ch/browser?idno=6863",
+  "traducao_pt": "Mas longe de nós pensar que haja para o homem algum mal que não venha da sua própria culpa. Não se deve crer, portanto, que o Senhor advertiu sobre o peso das crianças no ventre quando disse: «Ai das grávidas», mas que mostrou o peso das almas cheias de pecados.",
+  "temas": [
+   "gravidez",
+   "o peso do pecado"
+  ],
+  "resumo": "O «ai» das grávidas não é contra a maternidade, mas contra a alma carregada de pecados.",
+  "relevancia": 11,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "hilario-mt25-inverno-do-pecado",
+  "autor": "Santo Hilário de Poitiers",
+  "autor_id": "Santo Hilário de Poitiers",
+  "datas": "c. 315–367",
+  "titulo_autor": "bispo de Poitiers e doutor da Igreja",
+  "obra": "Comentário sobre Mateus (Commentarius in Matthaeum)",
+  "passagem": "cap. 25, 7, PL 9, 1055B",
+  "edicao": "PL 9",
+  "livro": "mateus",
+  "capitulo": 24,
+  "trecho": "2",
+  "versiculos": [
+   20
+  ],
+  "lingua": "la",
+  "original": "Atque idcirco orare admonemur, ne vel hyeme fuga nostra vel sabbato sit, id est, ne aut in peccatum frigore, aut in otio bonorum operum reperiamur:",
+  "fonte_url": "https://mlat.uzh.ch/browser?idno=6863",
+  "traducao_pt": "E por isso somos advertidos a rezar para que a nossa fuga não aconteça no inverno nem no sábado, isto é, para que não sejamos encontrados no frio do pecado ou na ociosidade das boas obras.",
+  "temas": [
+   "tibieza",
+   "boas obras"
+  ],
+  "resumo": "Inverno é o frio do pecado, sábado é a ociosidade: que não nos achem assim.",
+  "relevancia": 11,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "hilario-mt25-como-o-relampago",
+  "autor": "Santo Hilário de Poitiers",
+  "autor_id": "Santo Hilário de Poitiers",
+  "datas": "c. 315–367",
+  "titulo_autor": "bispo de Poitiers e doutor da Igreja",
+  "obra": "Comentário sobre Mateus (Commentarius in Matthaeum)",
+  "passagem": "cap. 25, 8, PL 9, 1055C",
+  "edicao": "PL 9",
+  "livro": "mateus",
+  "capitulo": 24,
+  "trecho": "2",
+  "versiculos": [
+   23,
+   26,
+   27
+  ],
+  "lingua": "la",
+  "original": "sed se Dominus non loco occulendum, nec a singulis contuendum esse profitetur; sed ubicumque et in conspectu omnium praesentem futurum modo fulguris, quod ab oriente elatum, lumen suum usque ad occidentis plagas spargit, et undecumque micans ubicumque cernitur",
+  "fonte_url": "https://mlat.uzh.ch/browser?idno=6863",
+  "traducao_pt": "Mas o Senhor declara que não há de ser escondido num lugar, nem visto por um a um, mas que estará presente em toda parte e à vista de todos, à maneira do relâmpago, que, saindo do oriente, estende a sua luz até as regiões do ocidente e, brilhando de todos os lados, é visto em todo lugar.",
+  "temas": [
+   "a vinda visível",
+   "falsos cristos"
+  ],
+  "resumo": "Cristo não se esconde num canto: sua vinda será vista por todos como o relâmpago.",
+  "relevancia": 11,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "origenes-serie-36-guerras-e-sedicoes-na-igreja",
+  "autor": "Orígenes",
+  "autor_id": "Orígenes",
+  "datas": "c. 185–c. 253",
+  "titulo_autor": "escritor eclesiástico",
+  "obra": "Série de comentários a Mateus (Commentariorum series in Matthaeum, versão latina antiga)",
+  "passagem": "série 36",
+  "edicao": "GCS 38 (Klostermann, 1933)",
+  "livro": "mateus",
+  "capitulo": 24,
+  "trecho": "1",
+  "versiculos": [
+   6
+  ],
+  "lingua": "la",
+  "original": "tamen nos, etsi audimus eiusmodi proelia et seditiones huiusmodi, non terreamur. »oportet enim primum«, antequam videamus perfectionem sapientiae, quae est in Christo, »fieri haec; sed non statim erit finis« quem quaerimus. oportet enim nos stabiliri et confirmari in pace, ut sine terrore simus nec a seditionibus conturbemur,",
+  "fonte_url": "https://archive.org/details/origenes-werke.-bd.-11-1933",
+  "traducao_pt": "Nós, porém, ainda que ouçamos tais combates e tais sedições, não nos aterrorizemos. «Pois é preciso», antes de vermos a perfeição da sabedoria que há em Cristo, «que estas coisas aconteçam, mas o fim não será imediato», aquele que buscamos. Pois é preciso que nos firmemos e nos fortaleçamos na paz, de modo que estejamos sem medo e não nos perturbemos com as sedições,",
+  "temas": [
+   "não se alarmar",
+   "paz interior"
+  ],
+  "resumo": "Diante das brigas, firmar-se na paz: o fim que buscamos não está nelas.",
+  "relevancia": 11,
+  "direitos": "citação curta",
+  "nota_edicao": "OCR da GCS 38 corrigido em gralhas evidentes; não conferido na imagem"
+ },
+ {
+  "id": "jeronimo-mt24-apostolos-pessoa-de-todos",
+  "autor": "São Jerônimo",
+  "autor_id": "São Jerônimo",
+  "datas": "c. 347–420",
+  "titulo_autor": "presbítero e doutor da Igreja",
+  "obra": "Comentário sobre Mateus (Commentarii in Evangelium Matthaei)",
+  "passagem": "livro IV, sobre Mt 24, PL 26, 0176C",
+  "edicao": "PL 26",
+  "livro": "mateus",
+  "capitulo": 24,
+  "trecho": "1",
+  "versiculos": [
+   9
+  ],
+  "lingua": "la",
+  "original": "Per apostolos omnium credentium persona signatur, non quo eo tempore apostoli in corpore reperiendi sint.",
+  "fonte_url": "https://mlat.uzh.ch/browser?idno=7191",
+  "traducao_pt": "Pelos apóstolos se designa a pessoa de todos os que creem, não que os apóstolos se vão encontrar no corpo naquele tempo.",
+  "temas": [
+   "todos os fiéis",
+   "perseguição"
+  ],
+  "resumo": "O que Jesus diz aos apóstolos sobre a perseguição vale para todos os crentes.",
+  "relevancia": 10,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "jeronimo-mt24-ceu-e-terra-mudados-nao-abolidos",
+  "autor": "São Jerônimo",
+  "autor_id": "São Jerônimo",
+  "datas": "c. 347–420",
+  "titulo_autor": "presbítero e doutor da Igreja",
+  "obra": "Comentário sobre Mateus (Commentarii in Evangelium Matthaei)",
+  "passagem": "livro IV, sobre Mt 24, PL 26, 0180D",
+  "edicao": "PL 26",
+  "livro": "mateus",
+  "capitulo": 24,
+  "trecho": "3",
+  "versiculos": [
+   35
+  ],
+  "lingua": "la",
+  "original": "Coelum et terra transibunt immutatione, non abolitione sui: alioquin quomodo sol obscurabitur, et luna non dabit lumen suum, et stellae cadent, si coelum in quo ista sunt, terraque non fuerit?",
+  "fonte_url": "https://mlat.uzh.ch/browser?idno=7191",
+  "traducao_pt": "O céu e a terra passarão por transformação, não pela sua abolição; do contrário, como é que o sol escureceria, a lua não daria a sua luz e as estrelas cairiam, se o céu, em que estas coisas estão, e a terra não existissem?",
+  "temas": [
+   "céu e terra",
+   "renovação do mundo"
+  ],
+  "resumo": "Céu e terra passam transformados, não aniquilados.",
+  "relevancia": 13,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "crisostomo-h77-de-tudo-se-e-administrador",
+  "autor": "São João Crisóstomo",
+  "autor_id": "São João Crisóstomo",
+  "datas": "c. 347–407",
+  "titulo_autor": "bispo de Constantinopla e doutor da Igreja",
+  "obra": "Homilias sobre o Evangelho de Mateus (Homiliae in Matthaeum)",
+  "passagem": "homilia 77, 3, PG 58, 706",
+  "edicao": "PG 58",
+  "livro": "mateus",
+  "capitulo": 24,
+  "trecho": "5",
+  "versiculos": [
+   45
+  ],
+  "lingua": "grc",
+  "original": "Ταῦτα δὲ οὐ περὶ χρημάτων εἴρηται μόνον, ἀλλὰ καὶ περὶ λόγου, καὶ περὶ δυνάμεως, καὶ περὶ χαρισμάτων, καὶ περὶ πάσης οἰκονομίας, ἧς ἕκαστος ἐνεχειρίσθη. Αὕτη καὶ πρὸς τοὺς ἄρχοντας τοὺς πολιτικοὺς ἁρμόσειεν ἂν ἡ παραβολή. Ἕκαστον γὰρ οἷς ἔχει πρὸς τὸ κοινῇ συμφέρον ἀποκεχρῆσθαι δεῖ. Κἂν σοφίαν ἔχῃς, κἂν ἀρχὴν, κἂν πλοῦτον, κἂν ὁτιοῦν, μὴ ἐπὶ βλάβῃ τῶν συνδούλων, μηδὲ ἐπ' ἀπωλείᾳ ἑαυτοῦ.",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/In%20Matthaeum%20%28homiliae%201-90%29.pdf",
+  "traducao_pt": "Estas coisas não foram ditas só das riquezas, mas também da palavra, do poder, dos dons e de todo encargo que a cada um foi confiado. Esta parábola poderia aplicar-se também aos governantes civis. Pois cada um deve usar o que tem para o bem comum. Ainda que tenhas sabedoria, ou autoridade, ou riqueza, ou o que quer que seja, não o uses para dano dos companheiros de servidão nem para a tua própria perdição.",
+  "temas": [
+   "administração",
+   "bem comum"
+  ],
+  "resumo": "O servo fiel é todo aquele que recebeu algo, dom, saber ou poder, para o bem de todos.",
+  "relevancia": 14,
+  "direitos": "domínio público",
+  "nota_edicao": "texto grego extraído de PDF do khazarzar; hifenizações de linha reunidas; não conferido na imagem da PG"
+ },
+ {
+  "id": "crisostomo-h77-fiel-e-prudente",
+  "autor": "São João Crisóstomo",
+  "autor_id": "São João Crisóstomo",
+  "datas": "c. 347–407",
+  "titulo_autor": "bispo de Constantinopla e doutor da Igreja",
+  "obra": "Homilias sobre o Evangelho de Mateus (Homiliae in Matthaeum)",
+  "passagem": "homilia 77, 3, PG 58, 706-707",
+  "edicao": "PG 58",
+  "livro": "mateus",
+  "capitulo": 24,
+  "trecho": "5",
+  "versiculos": [
+   45
+  ],
+  "lingua": "grc",
+  "original": "Πιστὸν μὲν οὖν αὐτόν φησιν, ὅτι οὐδὲν ἐνοσφίσατο, οὐδὲ παρανάλωσε τῶν δεσποτικῶν εἰκῆ καὶ μάτην· φρόνιμον δὲ, ὅτι ἔγνω πρὸς τὸ δέον οἰκονομῆσαι τὰ δοθέντα. Καὶ γὰρ ἀμφοτέρων ἡμῖν χρεία, καὶ τοῦ μὴ νοσφίσασθαι τὰ δεσποτικὰ, καὶ τοῦ εἰς δέον οἰκονομεῖν.",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/In%20Matthaeum%20%28homiliae%201-90%29.pdf",
+  "traducao_pt": "Chama-o, pois, fiel, porque nada subtraiu nem desperdiçou à toa e em vão os bens do senhor; e prudente, porque soube administrar como devia o que lhe foi dado. Pois precisamos das duas coisas: não subtrair o que é do senhor e administrá-lo como convém.",
+  "temas": [
+   "fidelidade",
+   "prudência"
+  ],
+  "resumo": "Fiel é quem não se apropria; prudente, quem administra bem: é preciso ser as duas coisas.",
+  "relevancia": 12,
+  "direitos": "domínio público",
+  "nota_edicao": "texto grego extraído de PDF do khazarzar; hifenizações de linha reunidas; não conferido na imagem da PG"
+ },
+ {
+  "id": "origenes-serie-42-fugir-para-os-montes-da-verdade",
+  "autor": "Orígenes",
+  "autor_id": "Orígenes",
+  "datas": "c. 185–c. 253",
+  "titulo_autor": "escritor eclesiástico",
+  "obra": "Série de comentários a Mateus (Commentariorum series in Matthaeum, versão latina antiga)",
+  "passagem": "série 42",
+  "edicao": "GCS 38 (Klostermann, 1933)",
+  "livro": "mateus",
+  "capitulo": 24,
+  "trecho": "2",
+  "versiculos": [
+   15,
+   16
+  ],
+  "lingua": "la",
+  "original": "qui autem vident hanc abominationem desolationis. ita ut possint de ea dicere: »non enim versutias ejus ignoramus«, in eo dum legunt intellegentes, quae vera sunt. fugiant falsum, et recedant ubi eos mendacium conprehendere non valebit.",
+  "fonte_url": "https://archive.org/details/origenes-werke.-bd.-11-1933",
+  "traducao_pt": "Os que veem esta abominação da desolação, de modo que podem dizer dela: «Não ignoramos as suas maquinações», ao lê-la entendendo o que é verdadeiro, fujam do falso e retirem-se para onde a mentira não possa apanhá-los.",
+  "temas": [
+   "falsa doutrina",
+   "fugir para a verdade"
+  ],
+  "resumo": "Quem reconhece o erro foge dele para os montes da verdade.",
+  "relevancia": 11,
+  "direitos": "citação curta",
+  "nota_edicao": "OCR da GCS 38 corrigido em gralhas evidentes; não conferido na imagem"
+ },
+ {
+  "id": "agostinho-salmo-95-os-quatro-ventos-e-adao",
+  "autor": "Santo Agostinho",
+  "autor_id": "Santo Agostinho",
+  "datas": "354–430",
+  "titulo_autor": "bispo de Hipona e doutor da Igreja",
+  "obra": "Exposições sobre os Salmos (Enarrationes in Psalmos)",
+  "passagem": "sobre o salmo 95, 15, PL 37, 1236",
+  "edicao": "PL 37",
+  "livro": "mateus",
+  "capitulo": 24,
+  "trecho": "3",
+  "versiculos": [
+   31
+  ],
+  "lingua": "la",
+  "original": "Audistis Evangelium, quia cum venerit, inquit, «congregabit electos suos a quatuor ventis». Congregat electos omnes a quatuor ventis: ergo de toto orbe terrarum. Quia et ipse Adam [aliquando hoc dixeram] orbem terrarum significat secundum graecam linguam. Quatuor enim litterae sunt, A, D, A, et M. Sicut autem Graeci loquuntur, quatuor orbis partes has in capite litteras habent, Ἀνατολὴν dicunt Orientem; Δύσιν, Occidentem; Ἀρκτον, Aquilonem; Μεσημβρίαν, Meridiem: habes, Adam. Ipse ergo Adam toto orbe terrarum sparsus est.",
+  "fonte_url": "https://mlat.uzh.ch/browser?idno=21385",
+  "traducao_pt": "Ouvistes no Evangelho que, quando vier, «reunirá os seus escolhidos dos quatro ventos». Reúne todos os eleitos dos quatro ventos: portanto, de toda a terra. Porque também o próprio Adão (já o disse algumas vezes) significa a terra inteira, segundo a língua grega. São quatro as letras: A, D, A e M. E, como falam os gregos, as quatro partes do mundo têm estas letras no princípio: chamam ao Oriente Anatolé, ao Ocidente Dýsis, ao Norte Árktos, ao Sul Mesembría: aí tens Adam. O próprio Adão, portanto, está espalhado por toda a terra.",
+  "temas": [
+   "a Igreja universal",
+   "Adão"
+  ],
+  "resumo": "Os eleitos vêm dos quatro ventos: Adão, espalhado pelo mundo, é reunido.",
+  "relevancia": 10,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "origenes-serie-47-um-anticristo-muitas-mentiras",
+  "autor": "Orígenes",
+  "autor_id": "Orígenes",
+  "datas": "c. 185–c. 253",
+  "titulo_autor": "escritor eclesiástico",
+  "obra": "Série de comentários a Mateus (Commentariorum series in Matthaeum, versão latina antiga)",
+  "passagem": "série 47",
+  "edicao": "GCS 38 (Klostermann, 1933)",
+  "livro": "mateus",
+  "capitulo": 24,
+  "trecho": "2",
+  "versiculos": [
+   24
+  ],
+  "lingua": "la",
+  "original": "generaliter enim unus est Antichristus, species autem illius multae, tamquam si dicamus: mendacium generaliter unum est. secundum differentias autem falsorum dogmatum inveniuntur multa esse mendacia.",
+  "fonte_url": "https://archive.org/details/origenes-werke.-bd.-11-1933",
+  "traducao_pt": "Pois o Anticristo, em geral, é um só, mas muitas são as suas espécies, como se disséssemos: a mentira, em geral, é uma só. Segundo, porém, as diferenças das doutrinas falsas, encontram-se muitas mentiras.",
+  "temas": [
+   "falsos cristos",
+   "a mentira"
+  ],
+  "resumo": "Os muitos falsos cristos são as muitas formas de uma só mentira.",
+  "relevancia": 9,
+  "direitos": "citação curta",
+  "nota_edicao": "OCR da GCS 38 corrigido em gralhas evidentes; não conferido na imagem"
+ },
+ {
+  "id": "cirilo-jerusalem-c15-para-nao-adorar-outro",
+  "autor": "São Cirilo de Jerusalém",
+  "autor_id": "São Cirilo de Jerusalém",
+  "datas": "c. 313–387",
+  "titulo_autor": "bispo de Jerusalém e doutor da Igreja",
+  "obra": "Catequeses aos que se preparam para o Batismo (Catecheses ad illuminandos)",
+  "passagem": "catequese 15, 4",
+  "edicao": "PG 33",
+  "livro": "mateus",
+  "capitulo": 24,
+  "trecho": "1",
+  "versiculos": [
+   3,
+   4
+  ],
+  "lingua": "grc",
+  "original": "προσδοκῶμέν σε πάλιν ἐρχόμενον, ἀλλ' ὁ σατανᾶς μετασχηματίζεται εἰς ἄγγελον φωτός. ἀσφάλισαι οὖν ἡμᾶς, ἵνα μὴ ἄλλον ἀντὶ σοῦ προσκυνήσωμεν.",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyrillus%20Hierosolymitanus_PG%2033/Catecheses%20ad%20illuminandos.pdf",
+  "traducao_pt": "«Esperamos que voltes, mas Satanás se transfigura em anjo de luz. Dá-nos, pois, segurança, para que não adoremos outro em teu lugar».",
+  "temas": [
+   "vigilância",
+   "discernimento"
+  ],
+  "resumo": "Os apóstolos perguntam o sinal para não adorar outro no lugar de Cristo.",
+  "relevancia": 11,
+  "direitos": "domínio público",
+  "nota_edicao": "texto grego extraído de PDF do khazarzar; não conferido na imagem da PG"
+ },
+ {
+  "id": "jeronimo-mt24-esta-geracao",
+  "autor": "São Jerônimo",
+  "autor_id": "São Jerônimo",
+  "datas": "c. 347–420",
+  "titulo_autor": "presbítero e doutor da Igreja",
+  "obra": "Comentário sobre Mateus (Commentarii in Evangelium Matthaei)",
+  "passagem": "livro IV, sobre Mt 24,34, PL 26, 0180C",
+  "edicao": "PL 26",
+  "livro": "mateus",
+  "capitulo": 24,
+  "trecho": "3",
+  "versiculos": [
+   34
+  ],
+  "lingua": "la",
+  "original": "Supra diximus generationes bonorum, et econtrario malorum esse singulas. Igitur aut omne genus hominum significat, aut specialiter Judaeorum.",
+  "fonte_url": "https://mlat.uzh.ch/browser?idno=7191",
+  "traducao_pt": "Dissemos acima que há uma geração dos bons e, ao contrário, outra dos maus. Por isso, «geração» significa ou todo o gênero humano ou, em particular, o dos judeus.",
+  "temas": [
+   "esta geração"
+  ],
+  "resumo": "«Esta geração» é o gênero humano ou o povo judeu, que não passará antes do cumprimento.",
+  "relevancia": 9,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "agostinho-cidade-de-deus-xiv-temer-e-perseverar",
+  "autor": "Santo Agostinho",
+  "autor_id": "Santo Agostinho",
+  "datas": "354–430",
+  "titulo_autor": "bispo de Hipona e doutor da Igreja",
+  "obra": "A cidade de Deus (De civitate Dei)",
+  "passagem": "livro XIV, cap. 9, PL 41, 0413",
+  "edicao": "PL 41",
+  "livro": "mateus",
+  "capitulo": 24,
+  "trecho": "1",
+  "versiculos": [
+   12,
+   13
+  ],
+  "lingua": "la",
+  "original": "Item metuunt peccare, cupiunt perseverare: dolent in peccatis, gaudent in operibus bonis. Ut enim metuant peccare, audiunt, Quoniam abundabit iniquitas, refrigescet charitas multorum. Ut cupiant perseverare, audiunt quod scriptum est, Qui perseveraverit usque in finem, hic salvus erit.",
+  "fonte_url": "https://mlat.uzh.ch/browser?idno=21364",
+  "traducao_pt": "Do mesmo modo, temem pecar, desejam perseverar; doem-se com os pecados, alegram-se nas boas obras. Para temerem pecar, ouvem: «Por se multiplicar a iniquidade, esfriará a caridade de muitos». Para desejarem perseverar, ouvem o que está escrito: «Quem perseverar até o fim, esse será salvo».",
+  "temas": [
+   "temor santo",
+   "perseverança"
+  ],
+  "resumo": "Uma palavra ensina a temer o pecado; a outra, a desejar perseverar.",
+  "relevancia": 12,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "cipriano-unidade-21-confissao-inicio-da-gloria",
+  "autor": "São Cipriano de Cartago",
+  "autor_id": "São Cipriano de Cartago",
+  "datas": "c. 200–258",
+  "titulo_autor": "bispo de Cartago e mártir",
+  "obra": "A unidade da Igreja (De catholicae Ecclesiae unitate)",
+  "passagem": "cap. 21, PL 4, 0515B",
+  "edicao": "PL 4",
+  "livro": "mateus",
+  "capitulo": 24,
+  "trecho": "1",
+  "versiculos": [
+   13
+  ],
+  "lingua": "la",
+  "original": "Confessio exordium gloriae est, non meritum jam coronae; nec perficit laudem, sed initiat dignitatem. Cumque scriptum sit, Qui perseveraverit usque in finem, hic salvus erit, quidquid ante finem fuerit gradus est quo ad fastigium salutis ascenditur, non terminus quo jam culminis summa teneatur.",
+  "fonte_url": "https://mlat.uzh.ch/browser?idno=127",
+  "traducao_pt": "A confissão da fé é o começo da glória, não é ainda o merecimento da coroa; nem leva o louvor à perfeição, mas inicia a dignidade. E, como está escrito: «Quem perseverar até o fim, esse será salvo», tudo o que houver antes do fim é um degrau pelo qual se sobe ao cume da salvação, não o termo em que já se possua o alto do cimo.",
+  "temas": [
+   "perseverança",
+   "confessores"
+  ],
+  "resumo": "Até o fim, tudo é degrau: nem quem confessou a fé já chegou.",
+  "relevancia": 14,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "ambrosio-lucas-viii-aguias-junto-ao-corpo-eucaristia",
+  "autor": "Santo Ambrósio",
+  "autor_id": "Santo Ambrósio",
+  "datas": "c. 339–397",
+  "titulo_autor": "bispo de Milão e doutor da Igreja",
+  "obra": "Exposição sobre o Evangelho de Lucas (Expositio Evangelii secundum Lucam)",
+  "passagem": "livro VIII, 56, PL 15, 1782A",
+  "edicao": "PL 15",
+  "livro": "mateus",
+  "capitulo": 24,
+  "trecho": "2",
+  "versiculos": [
+   28
+  ],
+  "lingua": "la",
+  "original": "Est etiam corpus de quo dictum est: Caro mea vere est cibus, et sanguis meus vere est potus. Circa hoc corpus aquilae sunt, quae alis circumvolant spiritalibus.",
+  "fonte_url": "https://mlat.uzh.ch/browser?idno=6965",
+  "traducao_pt": "Há também um corpo do qual foi dito: «A minha carne é verdadeiramente comida, e o meu sangue é verdadeiramente bebida». Em volta deste corpo estão as águias que esvoaçam em torno com asas espirituais.",
+  "temas": [
+   "as águias",
+   "a Eucaristia"
+  ],
+  "resumo": "As águias que se juntam ao Corpo são as almas em volta da Eucaristia.",
+  "relevancia": 14,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "ambrosio-lucas-x-dores-do-parto-do-juizo",
+  "autor": "Santo Ambrósio",
+  "autor_id": "Santo Ambrósio",
+  "datas": "c. 339–397",
+  "titulo_autor": "bispo de Milão e doutor da Igreja",
+  "obra": "Exposição sobre o Evangelho de Lucas (Expositio Evangelii secundum Lucam)",
+  "passagem": "livro X, 26, PL 15, 1810D",
+  "edicao": "PL 15",
+  "livro": "mateus",
+  "capitulo": 24,
+  "trecho": "1",
+  "versiculos": [
+   8,
+   19
+  ],
+  "lingua": "la",
+  "original": "Est etiam quae parturivit injustitiam, et peperit iniquitatem. Istis vae praegnantibus, quae corpore graves, ad evadendum periculum pigriores sunt! Istis vae, quibus futuri partus, quo corpus omne concutitur, dolor ingeritur. His futuri signa judicii initia sunt dolorum.",
+  "fonte_url": "https://mlat.uzh.ch/browser?idno=6965",
+  "traducao_pt": "Há também a que esteve em trabalho de parto da injustiça e deu à luz a iniquidade. Ai destas grávidas que, pesadas no corpo, são mais lentas para escapar ao perigo! Ai daquelas a quem sobrevém a dor do parto que está para vir, pelo qual todo o corpo é sacudido. Para estas, os sinais do juízo que há de vir são o princípio das dores.",
+  "temas": [
+   "as dores do parto",
+   "o peso do mal"
+  ],
+  "resumo": "Para quem carrega a iniquidade, os sinais do juízo são as dores do parto.",
+  "relevancia": 10,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "crisostomo-h77-esta-geracao-e-a-dos-fieis",
+  "autor": "São João Crisóstomo",
+  "autor_id": "São João Crisóstomo",
+  "datas": "c. 347–407",
+  "titulo_autor": "bispo de Constantinopla e doutor da Igreja",
+  "obra": "Homilias sobre o Evangelho de Mateus (Homiliae in Matthaeum)",
+  "passagem": "homilia 77, 1, PG 58, 702",
+  "edicao": "PG 58",
+  "livro": "mateus",
+  "capitulo": 24,
+  "trecho": "3",
+  "versiculos": [
+   34
+  ],
+  "lingua": "grc",
+  "original": "Πῶς οὖν, φησὶν, εἶπεν, ἡ γενεὰ αὕτη; Οὐ περὶ τῆς τότε λέγων, ἀλλὰ περὶ τῆς τῶν πιστῶν. Οἶδε γὰρ γενεὰν οὐκ ἀπὸ χρόνων χαρακτηρίζειν μόνον, ἀλλὰ καὶ ἀπὸ τρόπου θρησκείας καὶ πολιτείας· ὡς ὅταν λέγῃ· Αὕτη ἡ γενεὰ ζητούντων τὸν Κύριον.",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/In%20Matthaeum%20%28homiliae%201-90%29.pdf",
+  "traducao_pt": "Como, então, diz ele, falou desta «geração»? Não falando da geração de então, mas da dos fiéis. Pois ele sabe caracterizar uma geração não só pelos tempos, mas também pelo modo de culto e de vida, como quando se diz: «Esta é a geração dos que procuram o Senhor».",
+  "temas": [
+   "esta geração",
+   "os fiéis"
+  ],
+  "resumo": "«Esta geração» são os fiéis, que não passarão antes de tudo se cumprir.",
+  "relevancia": 14,
+  "direitos": "domínio público",
+  "nota_edicao": "texto grego extraído de PDF do khazarzar; hifenizações de linha reunidas; não conferido na imagem da PG"
  }
 ]
