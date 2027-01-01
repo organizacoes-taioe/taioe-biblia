@@ -1,0 +1,41 @@
+{
+ "livro": "mateus",
+ "cap": 28,
+ "estado": "em preparo",
+ "atualizado": "2027-01-01",
+ "trechos": [
+  {"id": "1", "titulo": "A ressurreição", "de": 1},
+  {"id": "2", "titulo": "Os guardas subornados", "de": 11},
+  {"id": "3", "titulo": "A missão dos discípulos", "de": 16}
+ ],
+ "texto": [
+  {"s": "A ressurreição"},
+  {"v": 1, "t": "Passado o sábado, ao raiar do primeiro dia da semana, Maria Madalena e a outra Maria foram ver o sepulcro."},
+  {"v": 2, "t": "E eis que houve um grande terremoto: um anjo do Senhor desceu do céu, aproximou-se, rolou a pedra e sentou-se sobre ela."},
+  {"v": 3, "t": "O seu aspecto era como o relâmpago, e a sua veste, branca como a neve."},
+  {"v": 4, "t": "De medo dele, os guardas tremeram e ficaram como mortos."},
+  {"v": 5, "t": "Mas o anjo, tomando a palavra, disse às mulheres: Vós não temais! Sei que procurais Jesus, o crucificado.", "np": 1},
+  {"v": 6, "t": "Não está aqui: ressuscitou, como tinha dito. Vinde ver o lugar onde jazia."},
+  {"v": 7, "t": "E ide depressa dizer aos seus discípulos: Ressuscitou dos mortos, e eis que vai à vossa frente para a Galileia; lá o vereis. Eis que eu vo-lo disse."},
+  {"v": 8, "t": "Elas partiram depressa do sepulcro, com temor e grande alegria, e correram a dar a notícia aos discípulos.", "np": 1},
+  {"v": 9, "t": "E eis que Jesus veio ao encontro delas e disse: Alegrai-vos! Elas aproximaram-se, abraçaram-lhe os pés e o adoraram."},
+  {"v": 10, "t": "Então Jesus disse-lhes: Não temais; ide anunciar a meus irmãos que vão para a Galileia, e lá me verão."},
+  {"s": "Os guardas subornados"},
+  {"v": 11, "t": "Enquanto elas iam, alguns da guarda foram à cidade e contaram aos sumos sacerdotes tudo o que tinha acontecido."},
+  {"v": 12, "t": "Estes reuniram-se com os anciãos e, depois de deliberarem, deram muito dinheiro aos soldados,"},
+  {"v": 13, "t": "dizendo: Dizei: Os seus discípulos vieram de noite e roubaram-no, enquanto dormíamos."},
+  {"v": 14, "t": "E, se isto chegar aos ouvidos do governador, nós o convenceremos e vos poremos a salvo."},
+  {"v": 15, "t": "Eles aceitaram o dinheiro e fizeram como lhes tinham ensinado. E esta versão divulgou-se entre os judeus até o dia de hoje."},
+  {"s": "A missão dos discípulos"},
+  {"v": 16, "t": "Os onze discípulos foram para a Galileia, ao monte que Jesus lhes tinha indicado."},
+  {"v": 17, "t": "E, quando o viram, adoraram-no; mas alguns duvidaram."},
+  {"v": 18, "t": "Jesus aproximou-se e falou-lhes, dizendo: Foi-me dado todo o poder no céu e na terra.", "np": 1},
+  {"v": 19, "t": "Ide, pois, e fazei discípulos todos os povos, batizando-os em nome do Pai e do Filho e do Espírito Santo,"},
+  {"v": 20, "t": "ensinando-os a observar tudo o que vos mandei. E eis que eu estou convosco todos os dias, até o fim do mundo."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "semana", "texto": "O domingo: para os judeus, a semana começava depois do sábado.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 7, "apos": "Galileia", "texto": "A terra dos discípulos, onde Jesus começara a pregar. Ele lhes tinha marcado esse encontro na noite da prisão (Mt 26,32).", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}
