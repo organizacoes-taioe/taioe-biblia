@@ -665,7 +665,8 @@
   ],
   "resumo": "O dilúvio repentino é o juízo; os cem anos da arca, o tempo de toda a Igreja.",
   "relevancia": 10,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "texto da PL no Corpus Corporum; não conferido na edição crítica"
  },
  {
   "id": "gregorio-magno-homilia-1-figueira-verao-perto",
@@ -747,7 +748,8 @@
   ],
   "resumo": "Os astros escurecem porque empalidecem diante da luz da glória que aparece.",
   "relevancia": 13,
-  "direitos": "domínio público"
+  "direitos": "domínio público",
+  "nota_edicao": "texto da PL no Corpus Corporum; não conferido na edição crítica"
  },
  {
   "id": "gregorio-magno-regra-pastoral-servo-que-espanca",
@@ -824,7 +826,7 @@
   "lingua": "grc",
   "original": "καίτοι πῶς ἀγνοεῖ τι τῶν ὄντων ἡ σοφία, ὁ ποιητὴς τῶν αἰώνων, ὁ συντελεστὴς καὶ μεταποιητής, τὸ πέρας τῶν γενομένων; ὁ οὕτω τὰ τοῦ θεοῦ γινώσκων, ὡς τὸ πνεῦμα τοῦ ἀνθρώπου τὰ ἐν αὐτῷ; τί γὰρ ταύτης τῆς γνώσεως τελεώτερον; πῶς δαὶ τὰ μὲν πρὸ τῆς ὥρας ἀκριβῶς ἐπίσταται, καὶ τὰ οἷον ἐν χρῷ τοῦ τέλους, αὐτὴν δὲ ἀγνοεῖ τὴν ὥραν; [...] ἢ πᾶσιν εὔδηλον, ὅτι γινώσκει μέν, ὡς θεός, ἀγνοεῖν δέ φησιν, ὡς ἄνθρωπος, ἄν τις τὸ φαινόμενον χωρίσῃ τοῦ νοουμένου;",
   "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Gregory%20of%20Nazianzus_PG%2035-38/De%20filio%20orat%2030.pdf",
-  "traducao_pt": "E, no entanto, como ignoraria alguma das coisas que existem a Sabedoria, o criador dos séculos, aquele que os consuma e transforma, o termo das coisas criadas? [...] Como conhece com exatidão o que vem antes da hora e o que está como que rente ao fim, e ignora a própria hora? [...] Não é evidente a todos que ele a conhece como Deus, mas diz que a ignora como homem, se se distingue o que aparece daquilo que se entende?",
+  "traducao_pt": "E, no entanto, como ignoraria alguma das coisas que existem a Sabedoria, o criador dos séculos, aquele que os consuma e transforma, o termo das coisas criadas? Aquele que conhece as coisas de Deus como o espírito do homem conhece o que há nele? Pois que há de mais perfeito que este conhecimento? Como é, então, que conhece com exatidão o que vem antes da hora e o que está como que rente ao fim, e ignora a própria hora? [...] Não é evidente a todos que ele a conhece como Deus, mas diz que a ignora como homem, se se distingue o que aparece daquilo que se entende?",
   "temas": [
    "a ciência de Cristo",
    "duas naturezas"
@@ -1075,7 +1077,7 @@
   "lingua": "la",
   "original": "tamen nos, etsi audimus eiusmodi proelia et seditiones huiusmodi, non terreamur. »oportet enim primum«, antequam videamus perfectionem sapientiae, quae est in Christo, »fieri haec; sed non statim erit finis« quem quaerimus. oportet enim nos stabiliri et confirmari in pace, ut sine terrore simus nec a seditionibus conturbemur,",
   "fonte_url": "https://archive.org/details/origenes-werke.-bd.-11-1933",
-  "traducao_pt": "Nós, porém, ainda que ouçamos tais combates e tais sedições, não nos aterrorizemos. «Pois é preciso», antes de vermos a perfeição da sabedoria que há em Cristo, «que estas coisas aconteçam, mas o fim não será imediato», aquele que buscamos. Pois é preciso que nos firmemos e nos fortaleçamos na paz, de modo que estejamos sem medo e não nos perturbemos com as sedições,",
+  "traducao_pt": "Nós, porém, ainda que ouçamos tais combates e tais sedições, não nos aterrorizemos. «Pois é preciso», antes de vermos a perfeição da sabedoria que há em Cristo, «que estas coisas aconteçam, mas o fim não será imediato», aquele que buscamos. Pois é preciso que nos firmemos e nos fortaleçamos na paz, de modo que estejamos sem medo e não nos perturbemos com as sedições.",
   "temas": [
    "não se alarmar",
    "paz interior"
@@ -1363,33 +1365,6 @@
   "direitos": "domínio público"
  },
  {
-  "id": "cipriano-unidade-21-confissao-inicio-da-gloria",
-  "autor": "São Cipriano de Cartago",
-  "autor_id": "São Cipriano de Cartago",
-  "datas": "c. 200–258",
-  "titulo_autor": "bispo de Cartago e mártir",
-  "obra": "A unidade da Igreja (De catholicae Ecclesiae unitate)",
-  "passagem": "cap. 21, PL 4, 0515B",
-  "edicao": "PL 4",
-  "livro": "mateus",
-  "capitulo": 24,
-  "trecho": "1",
-  "versiculos": [
-   13
-  ],
-  "lingua": "la",
-  "original": "Confessio exordium gloriae est, non meritum jam coronae; nec perficit laudem, sed initiat dignitatem. Cumque scriptum sit, Qui perseveraverit usque in finem, hic salvus erit, quidquid ante finem fuerit gradus est quo ad fastigium salutis ascenditur, non terminus quo jam culminis summa teneatur.",
-  "fonte_url": "https://mlat.uzh.ch/browser?idno=127",
-  "traducao_pt": "A confissão da fé é o começo da glória, não é ainda o merecimento da coroa; nem leva o louvor à perfeição, mas inicia a dignidade. E, como está escrito: «Quem perseverar até o fim, esse será salvo», tudo o que houver antes do fim é um degrau pelo qual se sobe ao cume da salvação, não o termo em que já se possua o alto do cimo.",
-  "temas": [
-   "perseverança",
-   "confessores"
-  ],
-  "resumo": "Até o fim, tudo é degrau: nem quem confessou a fé já chegou.",
-  "relevancia": 14,
-  "direitos": "domínio público"
- },
- {
   "id": "ambrosio-lucas-viii-aguias-junto-ao-corpo-eucaristia",
   "autor": "Santo Ambrósio",
   "autor_id": "Santo Ambrósio",
@@ -1471,5 +1446,34 @@
   "relevancia": 14,
   "direitos": "domínio público",
   "nota_edicao": "texto grego extraído de PDF do khazarzar; hifenizações de linha reunidas; não conferido na imagem da PG"
+ },
+ {
+  "id": "beda-lucas-nao-se-condenam-casamento-nem-comida",
+  "autor": "São Beda, o Venerável",
+  "autor_id": "São Beda, o Venerável",
+  "datas": "c. 673–735",
+  "titulo_autor": "monge e doutor da Igreja",
+  "obra": "Exposição sobre o Evangelho de Lucas (In Lucae Evangelium expositio)",
+  "passagem": "livro V, sobre Lc 17,26-27, PL 92, 0546C",
+  "edicao": "PL 92",
+  "livro": "mateus",
+  "capitulo": 24,
+  "trecho": "4",
+  "versiculos": [
+   38,
+   39
+  ],
+  "lingua": "la",
+  "original": "Non hic juxta vesanum Marcionis, et Manichaei, et Tatiani principis Encratitarum dogma, conjugia vel alimenta damnantur, cum in his successionis, in illis naturae sint posita subsidia,",
+  "fonte_url": "https://mlat.uzh.ch/browser?idno=8470",
+  "traducao_pt": "Aqui não se condenam, segundo a doutrina insensata de Marcião, de Maniqueu e de Taciano, príncipe dos encratitas, os casamentos ou os alimentos, pois naqueles estão postos os auxílios da sucessão e nestes os da natureza.",
+  "temas": [
+   "casamento",
+   "dias de Noé"
+  ],
+  "resumo": "Nos dias de Noé não se censuram o casamento e a comida, que Deus fez para a vida.",
+  "relevancia": 11,
+  "direitos": "domínio público",
+  "nota_edicao": "texto da PL no Corpus Corporum; não conferido na edição crítica"
  }
 ]
