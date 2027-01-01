@@ -165,34 +165,6 @@
   "direitos": "citação curta"
  },
  {
-  "id": "cic-718-719-joao-e-o-elias-que-havia-de-vir",
-  "autor": "Catecismo da Igreja Católica",
-  "autor_id": "Catecismo da Igreja Católica",
-  "datas": "1992",
-  "titulo_autor": "Magistério da Igreja",
-  "obra": "Catecismo da Igreja Católica",
-  "passagem": "n. 718-719",
-  "edicao": "Libreria Editrice Vaticana, editio typica latina",
-  "livro": "mateus",
-  "capitulo": 17,
-  "trecho": 2,
-  "versiculos": [
-   12,
-   13
-  ],
-  "lingua": "la",
-  "original": "Ioannes est « Elias qui venturus est » [...] Ignis Spiritus in eo habitat eumque facit « prae currere » (ut « praecursor ») Domino qui venit. In Ioanne, Praecursore, Spiritus Sanctus perficit « parare Domino plebem perfectam » (Lc 1,17).",
-  "fonte_url": "https://www.vatican.va/archive/catechism_lt/p1s2c3a8_lt.htm",
-  "traducao_pt": "João é «o Elias que há de vir»: [...] o fogo do Espírito habita nele e o faz «correr à frente», como precursor, do Senhor que vem. Em João, o Precursor, o Espírito Santo acaba de «preparar para o Senhor um povo bem-disposto» (Lc 1,17).",
-  "temas": [
-   "João Batista",
-   "Espírito Santo"
-  ],
-  "resumo": "João é o Elias que já veio, cheio do fogo do Espírito.",
-  "relevancia": 11,
-  "direitos": "citação curta"
- },
- {
   "id": "cic-586-o-tributo-do-templo-pago-com-pedro",
   "autor": "Catecismo da Igreja Católica",
   "autor_id": "Catecismo da Igreja Católica",
@@ -492,6 +464,35 @@
   ],
   "resumo": "Diante do rosto que brilha, a alma deseja contemplar sem fim.",
   "relevancia": 10,
+  "direitos": "citação curta"
+ },
+ {
+  "id": "bento16-angelus-2011-o-tabor-prepara-para-o-escandalo",
+  "autor": "Bento XVI",
+  "autor_id": "Bento XVI",
+  "datas": "1927–2022",
+  "titulo_autor": "papa (2005–2013)",
+  "obra": "Angelus de 20 de março de 2011",
+  "passagem": "sobre Mt 17,1-5",
+  "edicao": "vatican.va, texto italiano",
+  "livro": "mateus",
+  "capitulo": 17,
+  "trecho": 1,
+  "versiculos": [
+   1,
+   2,
+   5
+  ],
+  "lingua": "it",
+  "original": "La Trasfigurazione non è un cambiamento di Gesù, ma è la rivelazione della sua divinità. [...] Pietro, Giacomo e Giovanni, contemplando la divinità del Signore, vengono preparati ad affrontare lo scandalo della croce.",
+  "fonte_url": "https://www.vatican.va/content/benedict-xvi/it/angelus/2011/documents/hf_ben-xvi_ang_20110320.html",
+  "traducao_pt": "A Transfiguração não é uma mudança de Jesus, mas a revelação da sua divindade. [...] Pedro, Tiago e João, contemplando a divindade do Senhor, são preparados para enfrentar o escândalo da cruz.",
+  "temas": [
+   "divindade de Cristo",
+   "cruz"
+  ],
+  "resumo": "No monte Jesus não muda: deixa ver quem é.",
+  "relevancia": 12,
   "direitos": "citação curta"
  }
 ]

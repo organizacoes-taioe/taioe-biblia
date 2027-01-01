@@ -83,61 +83,6 @@
   "direitos": "domínio público"
  },
  {
-  "id": "cic-526-fazer-se-crianca-nascer-de-deus",
-  "autor": "Catecismo da Igreja Católica",
-  "autor_id": "Catecismo da Igreja Católica",
-  "datas": "1992",
-  "titulo_autor": "Magistério da Igreja",
-  "obra": "Catecismo da Igreja Católica",
-  "passagem": "n. 526",
-  "edicao": "Libreria Editrice Vaticana, editio typica latina",
-  "livro": "mateus",
-  "capitulo": 18,
-  "trecho": 1,
-  "versiculos": [
-   3,
-   4
-  ],
-  "lingua": "la",
-  "original": "« Puerum fieri » relate ad Deum est condicio ad Regnum ingrediendum; ad hoc necessarium est se humiliare, parvum effici; immo necessarium est « nasci denuo » (Io 3,7), ex Deo nasci ut quis filius Dei fiat.",
-  "fonte_url": "https://www.vatican.va/archive/catechism_lt/p122a3p3_lt.htm",
-  "traducao_pt": "«Fazer-se criança» diante de Deus é a condição para entrar no Reino; para isso é preciso humilhar-se, tornar-se pequeno; mais ainda, é preciso «nascer do alto» (Jo 3,7), nascer de Deus para se tornar filho de Deus.",
-  "temas": [
-   "humildade",
-   "filiação divina"
-  ],
-  "resumo": "Tornar-se criança é nascer de Deus.",
-  "relevancia": 12,
-  "direitos": "citação curta"
- },
- {
-  "id": "cic-2285-escandalo-mais-grave-em-quem-ensina",
-  "autor": "Catecismo da Igreja Católica",
-  "autor_id": "Catecismo da Igreja Católica",
-  "datas": "1992",
-  "titulo_autor": "Magistério da Igreja",
-  "obra": "Catecismo da Igreja Católica",
-  "passagem": "n. 2285",
-  "edicao": "Libreria Editrice Vaticana, editio typica latina",
-  "livro": "mateus",
-  "capitulo": 18,
-  "trecho": 2,
-  "versiculos": [
-   6
-  ],
-  "lingua": "la",
-  "original": "Scandalum particularem induit gravitatem ratione auctoritatis eorum qui illud causant vel debilitatis eorum qui illud patiuntur. [...] Grave est scandalum, cum ab illis efficitur qui, natura vel munere, tenentur ad alios docendos et educandos.",
-  "fonte_url": "https://www.vatican.va/archive/catechism_lt/p3s2c2a5_lt.htm",
-  "traducao_pt": "O escândalo reveste uma gravidade particular conforme a autoridade dos que o causam ou a fraqueza dos que o sofrem. [...] É grave o escândalo quando cometido por aqueles que, por natureza ou por função, têm o dever de ensinar e educar os outros.",
-  "temas": [
-   "escândalo",
-   "responsabilidade"
-  ],
-  "resumo": "A pedra de moinho pesa mais sobre quem devia ensinar.",
-  "relevancia": 12,
-  "direitos": "citação curta"
- },
- {
   "id": "cic-336-o-anjo-da-guarda-do-comeco-a-morte",
   "autor": "Catecismo da Igreja Católica",
   "autor_id": "Catecismo da Igreja Católica",
@@ -161,34 +106,6 @@
    "providência"
   ],
   "resumo": "Cada um é guardado por um anjo desde o começo até a morte.",
-  "relevancia": 12,
-  "direitos": "citação curta"
- },
- {
-  "id": "cic-605-nenhum-pequenino-fica-de-fora",
-  "autor": "Catecismo da Igreja Católica",
-  "autor_id": "Catecismo da Igreja Católica",
-  "datas": "1992",
-  "titulo_autor": "Magistério da Igreja",
-  "obra": "Catecismo da Igreja Católica",
-  "passagem": "n. 605",
-  "edicao": "Libreria Editrice Vaticana, editio typica latina",
-  "livro": "mateus",
-  "capitulo": 18,
-  "trecho": 3,
-  "versiculos": [
-   12,
-   14
-  ],
-  "lingua": "la",
-  "original": "Hic amor exceptionem non habet. Iesus id in conclusione parabolae amissae ovis in memoriam revocavit: « Sic non est voluntas ante Patrem vestrum, qui in caelis est, ut pereat unus ex pusillis istis » (Mt 18,14).",
-  "fonte_url": "https://www.vatican.va/archive/catechism_lt/p122a4p2_lt.htm",
-  "traducao_pt": "Este amor não tem exceção. Jesus lembrou-o na conclusão da parábola da ovelha perdida: «Assim, não é da vontade de vosso Pai, que está nos céus, que se perca um só destes pequeninos».",
-  "temas": [
-   "amor de Deus",
-   "salvação"
-  ],
-  "resumo": "O amor que busca a ovelha não deixa ninguém de fora.",
   "relevancia": 12,
   "direitos": "citação curta"
  },
@@ -217,33 +134,6 @@
   ],
   "resumo": "Voltar à Igreja é voltar a Deus.",
   "relevancia": 13,
-  "direitos": "citação curta"
- },
- {
-  "id": "cic-1088-onde-dois-ou-tres-na-liturgia",
-  "autor": "Catecismo da Igreja Católica",
-  "autor_id": "Catecismo da Igreja Católica",
-  "datas": "1992",
-  "titulo_autor": "Magistério da Igreja",
-  "obra": "Catecismo da Igreja Católica",
-  "passagem": "n. 1088",
-  "edicao": "Libreria Editrice Vaticana, editio typica latina",
-  "livro": "mateus",
-  "capitulo": 18,
-  "trecho": 4,
-  "versiculos": [
-   20
-  ],
-  "lingua": "la",
-  "original": "Praesens adest denique cum supplicat et psallit Ecclesia, Ipse qui promisit: \"Ubi sunt duo vel tres congregati in nomine meo, ibi sum in medio eorum\" (Mt 18,20) »",
-  "fonte_url": "https://www.vatican.va/archive/catechism_lt/p2s1c1a1_lt.htm",
-  "traducao_pt": "Está presente, por fim, quando a Igreja suplica e canta os salmos, ele que prometeu: «Onde dois ou três estiverem reunidos em meu nome, ali estou eu no meio deles».",
-  "temas": [
-   "oração",
-   "presença de Cristo"
-  ],
-  "resumo": "Cristo está presente na Igreja que reza unida.",
-  "relevancia": 12,
   "direitos": "citação curta"
  },
  {
@@ -518,6 +408,144 @@
    "perdão"
   ],
   "resumo": "A dívida dos dez mil talentos era impagável, e foi perdoada por compaixão.",
+  "relevancia": 12,
+  "direitos": "citação curta"
+ },
+ {
+  "id": "bento16-angelus-2011-correcao-nao-e-reacao-a-ofensa",
+  "autor": "Bento XVI",
+  "autor_id": "Bento XVI",
+  "datas": "1927–2022",
+  "titulo_autor": "papa (2005–2013)",
+  "obra": "Angelus de 4 de setembro de 2011",
+  "passagem": "sobre Mt 18,15",
+  "edicao": "vatican.va, texto italiano",
+  "livro": "mateus",
+  "capitulo": 18,
+  "trecho": 4,
+  "versiculos": [
+   15,
+   16
+  ],
+  "lingua": "it",
+  "original": "Questo modo di agire si chiama correzione fraterna: essa non è una reazione all’offesa subita, ma è mossa dall’amore per il fratello.",
+  "fonte_url": "https://www.vatican.va/content/benedict-xvi/it/angelus/2011/documents/hf_ben-xvi_ang_20110904.html",
+  "traducao_pt": "Esse modo de agir chama-se correção fraterna: ela não é uma reação à ofensa sofrida, mas é movida pelo amor ao irmão.",
+  "temas": [
+   "correção fraterna",
+   "amor"
+  ],
+  "resumo": "Corrigir não é revidar: é amar quem errou.",
+  "relevancia": 12,
+  "direitos": "citação curta"
+ },
+ {
+  "id": "bento16-angelus-2011-a-comunidade-unida-e-a-trindade",
+  "autor": "Bento XVI",
+  "autor_id": "Bento XVI",
+  "datas": "1927–2022",
+  "titulo_autor": "papa (2005–2013)",
+  "obra": "Angelus de 4 de setembro de 2011",
+  "passagem": "sobre Mt 18,19-20",
+  "edicao": "vatican.va, texto italiano",
+  "livro": "mateus",
+  "capitulo": 18,
+  "trecho": 4,
+  "versiculos": [
+   19,
+   20
+  ],
+  "lingua": "it",
+  "original": "La preghiera personale è certamente importante, anzi, indispensabile, ma il Signore assicura la sua presenza alla comunità che – pur se molto piccola – è unita e unanime, perché essa riflette la realtà stessa di Dio Uno e Trino.",
+  "fonte_url": "https://www.vatican.va/content/benedict-xvi/it/angelus/2011/documents/hf_ben-xvi_ang_20110904.html",
+  "traducao_pt": "A oração pessoal é certamente importante, e mesmo indispensável, mas o Senhor assegura a sua presença à comunidade que, ainda que muito pequena, está unida e unânime, porque ela reflete a própria realidade de Deus uno e trino.",
+  "temas": [
+   "oração comunitária",
+   "Trindade"
+  ],
+  "resumo": "A pequena comunidade unida reflete a Trindade.",
+  "relevancia": 12,
+  "direitos": "citação curta"
+ },
+ {
+  "id": "cic-2285-escandalo-mais-grave-em-quem-ensina",
+  "autor": "Catecismo da Igreja Católica",
+  "autor_id": "Catecismo da Igreja Católica",
+  "datas": "1992",
+  "titulo_autor": "Magistério da Igreja",
+  "obra": "Catecismo da Igreja Católica",
+  "passagem": "n. 2285",
+  "edicao": "Libreria Editrice Vaticana, editio typica latina",
+  "livro": "mateus",
+  "capitulo": 18,
+  "trecho": 2,
+  "versiculos": [
+   6
+  ],
+  "lingua": "la",
+  "original": "Scandalum particularem induit gravitatem ratione auctoritatis eorum qui illud causant vel debilitatis eorum qui illud patiuntur. [...] Grave est scandalum, cum ab illis efficitur qui, natura vel munere, tenentur ad alios docendos et educandos.",
+  "fonte_url": "https://www.vatican.va/archive/catechism_lt/p3s2c2a5_lt.htm",
+  "traducao_pt": "O escândalo reveste uma gravidade particular conforme a autoridade dos que o causam ou a fraqueza dos que o sofrem. [...] É grave o escândalo quando cometido por aqueles que, por natureza ou por função, têm o dever de ensinar e educar os outros.",
+  "temas": [
+   "escândalo",
+   "responsabilidade"
+  ],
+  "resumo": "A pedra de moinho pesa mais sobre quem devia ensinar.",
+  "relevancia": 12,
+  "direitos": "citação curta"
+ },
+ {
+  "id": "cic-605-nenhum-pequenino-fica-de-fora",
+  "autor": "Catecismo da Igreja Católica",
+  "autor_id": "Catecismo da Igreja Católica",
+  "datas": "1992",
+  "titulo_autor": "Magistério da Igreja",
+  "obra": "Catecismo da Igreja Católica",
+  "passagem": "n. 605",
+  "edicao": "Libreria Editrice Vaticana, editio typica latina",
+  "livro": "mateus",
+  "capitulo": 18,
+  "trecho": 3,
+  "versiculos": [
+   12,
+   14
+  ],
+  "lingua": "la",
+  "original": "Hic amor exceptionem non habet. Iesus id in conclusione parabolae amissae ovis in memoriam revocavit: « Sic non est voluntas ante Patrem vestrum, qui in caelis est, ut pereat unus ex pusillis istis » (Mt 18,14).",
+  "fonte_url": "https://www.vatican.va/archive/catechism_lt/p122a4p2_lt.htm",
+  "traducao_pt": "Este amor não tem exceção. Jesus lembrou-o na conclusão da parábola da ovelha perdida: «Assim, não é da vontade de vosso Pai, que está nos céus, que se perca um só destes pequeninos».",
+  "temas": [
+   "amor de Deus",
+   "salvação"
+  ],
+  "resumo": "O amor que busca a ovelha não deixa ninguém de fora.",
+  "relevancia": 12,
+  "direitos": "citação curta"
+ },
+ {
+  "id": "escriva-cristo-que-passa-135-infancia-nao-e-moleza",
+  "autor": "São Josemaria Escrivá",
+  "autor_id": "São Josemaria Escrivá",
+  "datas": "1902–1975",
+  "titulo_autor": "presbítero, fundador do Opus Dei",
+  "obra": "É Cristo que passa",
+  "passagem": "n. 135, sobre Mt 18,3",
+  "edicao": "escriva.org (espanhol)",
+  "livro": "mateus",
+  "capitulo": 18,
+  "trecho": 1,
+  "versiculos": [
+   3
+  ],
+  "lingua": "es",
+  "original": "Viejo camino interior de infancia, siempre actual, que no es blandenguería, ni falta de sazón humana: es madurez sobrenatural, que nos hace profundizar en las maravillas del amor divino, reconocer nuestra pequeñez e identificar plenamente nuestra voluntad con la de Dios.",
+  "fonte_url": "https://escriva.org/es/es-cristo-que-pasa/135/",
+  "traducao_pt": "Velho caminho interior de infância, sempre atual, que não é moleza nem falta de maturidade humana: é maturidade sobrenatural, que nos faz aprofundar nas maravilhas do amor divino, reconhecer a nossa pequenez e identificar plenamente a nossa vontade com a de Deus.",
+  "temas": [
+   "infância espiritual",
+   "maturidade"
+  ],
+  "resumo": "Ser criança diante de Deus não é infantilidade, é maturidade.",
   "relevancia": 12,
   "direitos": "citação curta"
  }
