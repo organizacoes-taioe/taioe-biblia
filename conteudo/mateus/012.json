@@ -1,7 +1,7 @@
 {
  "livro": "mateus",
  "cap": 12,
- "estado": "em preparo",
+ "estado": "em revisão",
  "atualizado": "2026-12-31",
  "trechos": [
   {"id": "1", "titulo": "As espigas no sábado", "de": 1},
@@ -83,5 +83,309 @@
   {"id": "n07", "v": 42, "apos": "Sul", "texto": "A rainha de Sabá (1 Rs 10,1-13).", "origem": "revista do projeto antigo ou nova: contexto histórico"},
   {"id": "n08", "v": 46, "apos": "irmãos", "texto": "A palavra servia também para primos e outros parentes. A Igreja professa que Maria foi sempre virgem.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
  ],
- "comentarios": {}
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "espigas",
+     "titulo": "A fome dos discípulos e o exemplo de Davi",
+     "versiculos": [1, 2, 3, 4],
+     "itens": [
+      {"id": "jeronimo-mt2-espigas-comida-simples", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Mateus (Commentaria in Matthaeum)", "passagem": "livro II, sobre Mt 12,1 (col. 76B) (PL 26)", "texto": "O fato de esfregarem com as mãos as espigas das searas e assim matarem a fome é sinal de vida austera: não buscavam banquetes preparados, mas alimentos simples.", "link": "https://mlat.uzh.ch/browser?idno=7191", "original": "Quod autem spicas segetum manibus confricant, et inediam consolantur, vitae austerioris indicium est; non praeparatas epulas, sed cibos simplices quaerentium."},
+      {"id": "crisostomo-h39-davi-pelos-discipulos", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Homilias sobre Mateus (Homiliae in Matthaeum)", "passagem": "homilia 39, col. 435 (PG 57)", "texto": "Quando defende os discípulos, apresenta Davi; quando se defende a si mesmo, o Pai.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/In%20Matthaeum%20%28homiliae%201-90%29.pdf", "original": "Ὅταν μὲν γὰρ ὑπὲρ τῶν μαθητῶν ἀπολογῆται, τὸν Δαυῒδ εἰς μέσον παράγει· ὅταν δὲ ὑπὲρ ἑαυτοῦ, τὸν Πατέρα."}
+     ]
+    },
+    {
+     "id": "templo",
+     "titulo": "Maior do que o templo: quem está ali é o Senhor do templo",
+     "versiculos": [5, 6],
+     "itens": [
+      {"id": "jeronimo-mt2-sacerdotes-no-templo", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Mateus (Commentaria in Matthaeum)", "passagem": "livro II, sobre Mt 12,5 (col. 77A) (PL 26)", "texto": "«Acusais os meus discípulos», diz ele, «porque, passando pelas searas, debulharam espigas, e o fizeram forçados pela fome, quando vós mesmos violais o sábado no templo, imolando vítimas, matando touros, queimando holocaustos sobre pilhas de lenha e, segundo o testemunho de outro Evangelho, circuncidando os meninos no sábado; de modo que, querendo guardar uma outra lei, destruís o sábado.»", "link": "https://mlat.uzh.ch/browser?idno=7191", "original": "Calumniamini, inquit, discipulos meos, cur per segetes transeuntes, spicas triverint, et hoc fecerint famis necessitate cogente, cum et ipsi sabbatum violetis in Templo, immolantes victimas, caedentes tauros, holocausta super lignorum struem incendio concremantes: et juxta alterius Evangelii fidem, circumcidentes parvulos in sabbato, ut dum aliam Legem servare cupitis, sabbatum destruatis."},
+      {"id": "jeronimo-mt2-maior-que-o-templo", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Mateus (Commentaria in Matthaeum)", "passagem": "livro II, sobre Mt 12,6 (col. 77B) (PL 26)", "texto": "«Eu vos digo que aqui está algo maior do que o templo.» «Aqui» não é pronome, mas advérbio de lugar: é maior que o templo o lugar que contém o Senhor do templo.", "link": "https://mlat.uzh.ch/browser?idno=7191", "original": "Dico autem vobis, quia templo major est hic. Hic, non pronomen, sed adverbium loci est; quod major templo sit locus, qui Dominum templi teneat."},
+      {"id": "tomas-lectura-mt12-6-maior-que-templo-o-corpo", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário ao Evangelho de Mateus (Super Matthaeum)", "passagem": "cap. 12, sobre Mt 12,6 (Corpus Thomisticum (reportatio de Leodegário de Besançon))", "texto": "«Aqui está algo maior do que o templo». O advérbio de lugar indica aquele a cujo serviço os discípulos se dedicam. E que há nele algo maior do que o templo é claro, porque o seu próprio corpo é templo.", "link": "https://www.corpusthomisticum.org/cml0619.html", "original": "maior est hic_. Hic ponitur adverbium loci, cuius obsequio ipsi faciunt. Et quod insit aliquid maius templo, patet, quia corpus suum templum est."}
+     ]
+    },
+    {
+     "id": "misericordia",
+     "titulo": "«Quero a misericórdia»: o que Deus pede de nós",
+     "versiculos": [7],
+     "itens": [
+      {"id": "hilario-mt12-salvacao-na-misericordia", "autor": "Santo Hilário de Poitiers", "sobre": "bispo de Poitiers (c. 315–367), Doutor da Igreja", "obra": "Comentário a Mateus (Commentarius in Matthaeum)", "passagem": "cap. 12, 5 (col. 985C) (PL 9)", "texto": "A obra da nossa salvação não está no sacrifício, mas na misericórdia; e, cessando a Lei, somos salvos pela bondade de Deus.", "link": "https://mlat.uzh.ch/browser?idno=6863", "original": "Opus salutis nostrae non in sacrificio, sed in misericordia est: et lege cessante, in Dei bonitate salvamur."},
+      {"id": "pedro-crisologo-misericordia-quero", "autor": "São Pedro Crisólogo", "sobre": "bispo de Ravena (c. 380–450), Doutor da Igreja", "obra": "Sermões (Sermones)", "passagem": "sermão 8, sobre o jejum e a esmola (col. 210B) (PL 52)", "texto": "Deus clama: «Quero a misericórdia.» Quem nega a Deus o que Deus quer, quer que Deus lhe negue o que dele deseja.", "link": "https://mlat.uzh.ch/browser?idno=7597", "original": "Clamat Deus misericordiam volo. Qui, quod vult Deus, Deo negat, a Deo sibi quod desiderat, vult negari."},
+      {"id": "agostinho-faustum-antes-ter-pena-da-fome", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Contra Fausto, o maniqueu (Contra Faustum Manichaeum)", "passagem": "livro XVI (col. 335) (PL 42)", "texto": "Quando os discípulos de Jesus, passando pela seara com fome, arrancavam espigas e comiam, ele os declarou inocentes, respondendo aos judeus: «Se soubésseis o que significa: “Quero a misericórdia, e não o sacrifício”, não teríeis condenado os inocentes.» Pois deveriam antes ter compaixão dos que tinham fome, porque o fizeram forçados pela fome.", "link": "https://mlat.uzh.ch/browser?idno=7432", "original": "cum discipuli ejus per segetem transeuntes et esurientes vellerent spicas et ederent, innocentes eos dixit, respondens Judaeis, Si sciretis quid sit, Misericordiam volo quam sacrificium, nunquam condemnassetis innocentes. Magis enim esurientium misereri debuerunt, quia hoc illi coacti fame fecerunt."}
+     ]
+    },
+    {
+     "id": "sabado",
+     "titulo": "O Senhor do sábado: um dia para fazer o bem",
+     "versiculos": [8],
+     "itens": [
+      {"id": "crisostomo-h39-sabado-tornava-humanos", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Homilias sobre Mateus (Homiliae in Matthaeum)", "passagem": "homilia 39, col. 436 (PG 57)", "texto": "«Pois o Filho do Homem é senhor do sábado», diz ele, falando de si mesmo. […] De fato, no começo o sábado trazia muitos e grandes proveitos: por exemplo, tornava-os brandos e humanos para com os de sua casa; ensinava-lhes a providência de Deus e a criação.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/In%20Matthaeum%20%28homiliae%201-90%29.pdf", "original": "Κύριος γὰρ, φησὶν, ἐστὶ τοῦ σαββάτου ὁ Υἱὸς τοῦ ἀνθρώπου, περὶ ἑαυτοῦ λέγων. [...] Καὶ γὰρ πολλὰ ὠφέλει παρὰ τὴν ἀρχὴν τὸ σάββατον καὶ μεγάλα· οἷον, ἡμέρους ἐποίει πρὸς τοὺς οἰκείους εἶναι καὶ φιλανθρώπους· ἐδίδασκεν αὐτοὺς τοῦ Θεοῦ τὴν πρόνοιαν καὶ τὴν δημιουργίαν"},
+      {"id": "catecismo-2173-mt12-8-sabado-dia-da-misericordia", "autor": "Catecismo da Igreja Católica", "obra": "Catecismo da Igreja Católica", "passagem": "n. 2173 (editio typica latina (vatican.va))", "texto": "O Evangelho conta vários casos em que Jesus é acusado de violar a lei do sábado. Mas Jesus nunca ofende a santidade desse dia. […] Cristo, com compaixão, atribui a si a autoridade de, no sábado, fazer o bem e não o mal, salvar uma vida e não perdê-la. […] O sábado é o dia do Senhor das misericórdias e da honra de Deus.", "link": "https://www.vatican.va/archive/catechism_lt/p3s2c1a3_lt.htm", "original": "Evangelium plures refert casus in quibus Iesus accusatur de lege sabbati violata. Sed Iesus nunquam huius diei offendit sanctitatem. [...] Christus cum compassione Sibi auctoritatem tribuit sabbato bene faciendi et non male, animam salvam faciendi et non perdendi. [...] Sabbatum dies est Domini misericordiarum et honoris Dei."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "mao",
+     "titulo": "A mão seca: o que nos resseca e quem nos cura",
+     "versiculos": [10, 13],
+     "itens": [
+      {"id": "beda-mc1-mao-seca-arvore-e-cruz", "autor": "São Beda, o Venerável", "sobre": "monge (c. 673–735), Doutor da Igreja", "obra": "Comentário ao Evangelho de Marcos (In Marci Evangelium expositio)", "passagem": "livro I, sobre Mc 3,1 (col. 155B) (PL 92)", "texto": "O homem que tem a mão seca representa o gênero humano, ressequido na fecundidade das boas obras, mas curado pela misericórdia do Senhor. A sua mão direita, que no primeiro pai secara quando colhia os frutos da árvore proibida, pela graça do Redentor, quando este estendeu no lenho da cruz as suas mãos inocentes, foi restituída à saúde com a seiva das boas obras.", "link": "https://mlat.uzh.ch/browser?idno=8471", "original": "Homo qui manum habet aridam, humanum genus indicat in fecunditate boni operis arefactum, sed Domini miseratione curatum. Cujus dextera quae in primo parente dum vetitae arboris poma decerperet aruerat, per Redemptoris gratiam dum insontes manus in crucis arbore tenderet, bonorum operum succis est restituta saluti."},
+      {"id": "pedro-crisologo-s32-secou-pela-falta-de-fe", "autor": "São Pedro Crisólogo", "sobre": "bispo de Ravena (c. 380–450), Doutor da Igreja", "obra": "Sermões (Sermones)", "passagem": "sermão 32, sobre o homem da mão seca (col. 290A) (PL 52)", "texto": "A mão do homem secara mais pelo entorpecimento da fé do que pela secura dos nervos, e mais pela culpa da consciência do que pela fraqueza da carne.", "link": "https://mlat.uzh.ch/browser?idno=7597", "original": "Aruerat enim manus hominis magis stupore fidei quam siccitate nervorum, et plus culpa conscientiae quam debilitate carnali."}
+     ]
+    },
+    {
+     "id": "estende",
+     "titulo": "«Estende a tua mão»: a cura de quem se abre ao pobre",
+     "versiculos": [13],
+     "itens": [
+      {"id": "ambrosio-lc5-estende-a-mao-ao-pobre", "autor": "Santo Ambrósio", "sobre": "bispo de Milão (c. 340–397), Doutor da Igreja", "obra": "Exposição do Evangelho segundo Lucas (Expositio Evangelii secundum Lucam)", "passagem": "livro V, 40, sobre Lc 6,10 (col. 1647A) (PL 15)", "texto": "Ouviste as palavras do Senhor que diz: «Estende a tua mão.» Esse remédio é comum e geral. E tu, que julgas ter a mão sã, cuida que não se encolha pela avareza, pelo sacrilégio. Estende-a muitas vezes: estende-a ao pobre que te suplica; estende-a para ajudar o próximo, para socorrer a viúva, para arrancar à injustiça aquele que vês sofrendo uma afronta injusta; estende-a a Deus pelos teus pecados. Assim se estende a mão, assim ela se cura.", "link": "https://mlat.uzh.ch/browser?idno=6965", "original": "Audisti igitur Domini verba dicentis: Extende manum tuam. Communis ista generalisque medicina est. Et tu qui putas manum habere te sanam, cave ne avaritia, cave ne sacrilegio contrahatur. Extende saepius eam, extende ad illum pauperem, qui te obsecrat: extende, ut proximum juves, ut viduae praesidium feras, eripias injuriae quem vides injustae contumeliae subjacere: extende ad Deum pro peccatis tuis. Sic manus extenditur, sic sanatur."},
+      {"id": "antonio-s29-mt12-13-mao-seca-do-avarento", "autor": "Santo Antônio de Pádua", "sobre": "frade franciscano (1195–1231), pregador, Doutor da Igreja", "obra": "Sermões (Sermones dominicales et festivi)", "passagem": "9º domingo depois de Pentecostes (texto latino (documentacatholicaomnia.eu))", "texto": "Ó rico, dá a Cristo do que ele te deu. Tiveste quem te desse com largueza: tem-no agora por devedor, faze dele o teu tomador de empréstimo. Ó rico, estende ao pobre, eu te peço, a mão seca, e o que antes era seco pela avareza floresça agora pela esmola.", "link": "https://www.documentacatholicaomnia.eu/03d/1195-1231,_Antonius_Patavinus,_Sermo_029_Dominica_IX_Post_Pentecosten,_LT.pdf", "original": "O dives, da Christo de his quae tibi dedit. Habuisti largitorem, habe debitorem, posside foeneratorem. O dives, manum aridam, obsecro, extende pauperi, et quae prius erat arida avaritia, floreat nunc eleemosyna."}
+     ]
+    },
+    {
+     "id": "ovelha",
+     "titulo": "Um homem vale mais do que uma ovelha",
+     "versiculos": [11, 12],
+     "itens": [
+      {"id": "hilario-mt12-homem-vale-mais-que-a-ovelha", "autor": "Santo Hilário de Poitiers", "sobre": "bispo de Poitiers (c. 315–367), Doutor da Igreja", "obra": "Comentário a Mateus (Commentarius in Matthaeum)", "passagem": "cap. 12, 6 (col. 986A) (PL 9)", "texto": "Tendo ele entrado na sinagoga, apresentam-lhe um homem de mão seca, perguntando se era lícito curar no sábado. […] Ele os encerrou com o exemplo da ovelha que cai num poço, a qual eles se apressam em tirar no sábado sem culpa: é mais justo curar o homem, que vale mais que a ovelha; e não se deve julgar que o serviço da salvação do homem viole o sábado, se o cuidado de tirar do poço uma ovelha não o viola.", "link": "https://mlat.uzh.ch/browser?idno=6863", "original": "synagogam ingresso hominem aridae manus offerunt, interrogantes an curare sabbatis liceret: [...] Quos decidentis in foveam ovis conclusit exemplo, quam sine crimine sabbato extrahere sint solliciti: rectiusque homini, qui ovi praestet, medendum esse; neque ministerio salutis humanae existimandum sabbatum posse violari, quod extrahendae de fovea ovis sollicitudo non violet."}
+     ]
+    },
+    {
+     "id": "inveja",
+     "titulo": "A inveja que trama a morte diante do milagre",
+     "versiculos": [14],
+     "itens": [
+      {"id": "crisostomo-h40-inveja-diante-do-milagre", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Homilias sobre Mateus (Homiliae in Matthaeum)", "passagem": "homilia 40, col. 440 (PG 57)", "texto": "«Então disse ao homem: Estende a tua mão. Ele a estendeu, e ficou restituída, sã como a outra.» E eles? Saem, diz, e fazem conselho para matá-lo. […] Tão grande mal é a inveja. Pois não combate só os estranhos, mas sempre também os próprios.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/In%20Matthaeum%20%28homiliae%201-90%29.pdf", "original": "Τότε λέγει τῷ ἀνθρώπῳ· Ἔκτεινον τὴν χεῖρά σου. Καὶ ἐξέτεινε, καὶ ἀποκατεστάθη ὑγιὴς, ὡς ἡ ἄλλη. Τί οὖν ἐκεῖνοι; Ἐξέρχονται, φησὶ, καὶ συμβουλεύονται, ἵνα ἀνέλωσιν αὐτόν. [...] Τοσοῦτον ἡ βασκανία κακόν. Οὐδὲ γὰρ τοῖς ἀλλοτρίοις μόνον, ἀλλὰ καὶ τοῖς οἰκείοις ἀεὶ πολεμεῖ."}
+     ]
+    }
+   ]
+  },
+  "3": {
+   "temas": [
+    {
+     "id": "retirou",
+     "titulo": "Jesus se retira e pede silêncio: nem ocasião ao crime, nem vanglória",
+     "versiculos": [15, 16],
+     "itens": [
+      {"id": "jeronimo-mt2-retirou-se-para-nao-dar-ocasiao", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Mateus (Commentaria in Matthaeum)", "passagem": "livro II, sobre Mt 12,15 (col. 78C) (PL 26)", "texto": "Sabendo das ciladas deles, porque queriam perder o seu Salvador, retirou-se dali, para tirar aos fariseus a ocasião de um crime contra ele.", "link": "https://mlat.uzh.ch/browser?idno=7191", "original": "Sciens insidias eorum, quod vellent perdere Salvatorem suum, recessit inde, ut Pharisaeis contra se occasionem impietatis auferret."},
+      {"id": "hilario-mt12-silencio-sem-jactancia", "autor": "Santo Hilário de Poitiers", "sobre": "bispo de Poitiers (c. 315–367), Doutor da Igreja", "obra": "Comentário a Mateus (Commentarius in Matthaeum)", "passagem": "cap. 12, 9 (col. 986C) (PL 9)", "texto": "Aos que cura, porém, impôs silêncio. […] Mas, ordenando segredo, ele evita a jactância de se gloriar e, no próprio ato de mandar que se calem a seu respeito, dá-se ainda assim a conhecer.", "link": "https://mlat.uzh.ch/browser?idno=6863", "original": "His vero, quos curat, silentium imperavit. [...] Sed jubendo secretum, et gloriandi de se jactantiam declinat, et nihilominus cognitionem sui praestat in eo ipso, dum admonet de se taceri;"}
+     ]
+    },
+    {
+     "id": "cana",
+     "titulo": "A cana rachada e a mecha que fumega: não quebrar o pecador",
+     "versiculos": [20],
+     "itens": [
+      {"id": "jeronimo-mt2-estender-a-mao-ao-pecador", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Mateus (Commentaria in Matthaeum)", "passagem": "livro II, sobre Mt 12,20 (col. 79A) (PL 26)", "texto": "Quem não estende a mão ao pecador nem carrega o peso do seu irmão, esse quebra a cana rachada. E quem despreza nos pequeninos uma pequena centelha de fé, esse apaga a mecha que fumega.", "link": "https://mlat.uzh.ch/browser?idno=7191", "original": "Qui peccatori non porrigit manum, nec portat onus fratris sui, iste calamum quassatum confringit. Et qui modicam scintillam fidei contemnit in parvulis, hic linum exstinguit fumigans."},
+      {"id": "crisostomo-h40-podia-quebrar-e-nao-quis", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Homilias sobre Mateus (Homiliae in Matthaeum)", "passagem": "homilia 40, col. 441 (PG 57)", "texto": "«Não quebrará a cana rachada.» Pois era fácil parti-los a todos como a uma cana, e não simplesmente uma cana, mas uma já quebrada.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/In%20Matthaeum%20%28homiliae%201-90%29.pdf", "original": "Κάλαμον συντετριμμένον οὐ κατεάξει. Καὶ γὰρ ἦν ῥᾴδιον ἅπαντας αὐτοὺς ὥσπερ κάλαμον διακλάσαι· καὶ οὐδὲ ἁπλῶς κάλαμον, ἀλλ' ἤδη συντριβέντα."},
+      {"id": "tomas-lectura-mt12-20-cana-e-mecha-pecadores-e-tibios", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário ao Evangelho de Mateus (Super Matthaeum)", "passagem": "cap. 12, sobre Mt 12,20 (Corpus Thomisticum (reportatio de Leodegário de Besançon))", "texto": "«Não quebrará a cana rachada». […] Isto se explica também a respeito de todos, entendendo pela cana rachada os pecadores. Pela mecha que fumega, que ainda tem algum calor, entendem-se os que não estão em pecado, mas são tíbios para a boa obra e têm alguma graça. Quer dizer, portanto: nem aos pecadores ele fecha o caminho da salvação.", "link": "https://www.corpusthomisticum.org/cml0619.html", "original": "_arundinem quassatam non confringet_. [...] Item alio modo exponitur quoad omnes, ita quod per arundinem quassatam intelligantur peccatores. Per linum fumigans, quod aliquantulum habet calorem, intelliguntur qui non in peccato sunt, sed tepidi sunt ad opus bonum, et habent aliquid gratiae. Unde vult dicere: neque peccatoribus praecludit viam salutis."}
+     ]
+    },
+    {
+     "id": "nacoes",
+     "titulo": "As nações põem nele a esperança",
+     "versiculos": [18, 21],
+     "itens": [
+      {"id": "crisostomo-h40-porta-aberta-as-nacoes", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Homilias sobre Mateus (Homiliae in Matthaeum)", "passagem": "homilia 40, col. 441 (PG 57)", "texto": "O profeta celebra a mansidão de Jesus e o seu poder indizível, e abre às nações uma porta grande e eficaz.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/In%20Matthaeum%20%28homiliae%201-90%29.pdf", "original": "Τὴν πραότητα αὐτοῦ καὶ τὴν δύναμιν τὴν ἄφατον ἀνυμνεῖ, καὶ θύραν τοῖς ἔθνεσιν ἀνοίγνυσι μεγάλην καὶ ἐνεργῆ"},
+      {"id": "agostinho-unidade-esperar-com-as-nacoes", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Carta aos católicos sobre a unidade da Igreja (Epistola ad Catholicos de unitate Ecclesiae)", "passagem": "15 (col. 401) (PL 43)", "texto": "Este testemunho se deve entender de Cristo, e está posto no Evangelho. Quem se atrever, que o contradiga; quem não se atreve, espere nele com as nações e não se afaste da unidade das nações que nele esperam; ou, se se afastou, volte, para não perecer.", "link": "https://mlat.uzh.ch/browser?idno=7464", "original": "Hoc testimonium de Christo intelligendum, et in Evangelio positum est. Qui audet, contradicat: qui autem non audet, speret in eum cum gentibus, et ab unitate gentium in eum sperantium non recedat; aut si recesserat, redeat, ne pereat."}
+     ]
+    }
+   ]
+  },
+  "4": {
+   "temas": [
+    {
+     "id": "conversao",
+     "titulo": "Ver, falar, ser livre: os três sinais de toda conversão",
+     "versiculos": [22],
+     "itens": [
+      {"id": "jeronimo-mt2-tres-sinais-na-conversao", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Mateus (Commentaria in Matthaeum)", "passagem": "livro II, sobre Mt 12,22 (col. 79B) (PL 26)", "texto": "Três sinais se realizaram ao mesmo tempo num só homem: o cego vê, o mudo fala, o possesso é libertado do demônio. Isso se fez então no corpo, mas também se cumpre todos os dias na conversão dos que creem: expulso o demônio, primeiro veem a luz da fé e depois as bocas, antes caladas, se soltam para louvar a Deus.", "link": "https://mlat.uzh.ch/browser?idno=7191", "original": "Tria signa simul in uno homine perpetrata sunt: Caecus videt, mutus loquitur, possessus a daemone liberatur. Quod et tunc quidem carnaliter factum est, sed et quotidie completur in conversione credentium, ut expulso daemone, primum fidei lumen aspiciant, deinde in laudes Dei tacentia prius ora laxentur."}
+     ]
+    },
+    {
+     "id": "dividido",
+     "titulo": "O reino dividido: a discórdia e o coração partido",
+     "versiculos": [25, 26],
+     "itens": [
+      {"id": "jeronimo-mt2-concordia-faz-crescer", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Mateus (Commentaria in Matthaeum)", "passagem": "livro II, sobre Mt 12,25-26 (col. 79C) (PL 26)", "texto": "Não pode um reino ou uma cidade dividida contra si permanecer de pé; mas, assim como pela concórdia as coisas pequenas crescem, assim pela discórdia as maiores se desfazem.", "link": "https://mlat.uzh.ch/browser?idno=7191", "original": "Non potest regnum et civitas contra se divisa perstare; sed quomodo concordia parvae res crescunt, ita discordia maximae dilabuntur."},
+      {"id": "bossuet-oratorias-t2-mt12-25-reino-dividido-coracao", "autor": "Jacques-Bénigne Bossuet", "sobre": "bispo de Meaux (1627–1704), pregador e escritor; não canonizado", "obra": "Sermões (Œuvres oratoires, ed. Lebarq, t. 2)", "passagem": "sobre Mt 12,25-26 (Œuvres oratoires, ed. Lebarq, t. 2)", "texto": "Digo, pois, que o pecado nos enfraquece porque nos divide, e tudo o que divide as forças as enfraquece. Daí vem que o Salvador diz: «Um reino dividido logo cairá». E que é que faz gemer o apóstolo São Paulo, senão essa divisão que sente em si mesmo, entre o espírito que se compraz no bem e a concupiscência que o arrasta para o mal?", "link": "https://archive.org/details/uvresoratoiresd02boss", "original": "Je dis donc qu'il nous affaiblit parce qu'il nous divise ; et tout ce qui divise les forces les affaiblit. De là vient que le Sauveur dit: Un royaume divisé tombera bientôt. Et qu'est-ce qui fait gémir l'apôtre saint Paul, sinon cette division qu'il sent en lui-même, entre l'esprit qui se plaît au bien et la convoitise qui l'attire au mal?"}
+     ]
+    },
+    {
+     "id": "forte",
+     "titulo": "O homem forte amarrado: o Reino vence Satanás",
+     "versiculos": [28, 29],
+     "itens": [
+      {"id": "catecismo-550-mt12-28-reino-derrota-de-satanas", "autor": "Catecismo da Igreja Católica", "obra": "Catecismo da Igreja Católica", "passagem": "n. 550 (editio typica latina (vatican.va))", "texto": "A vinda do Reino de Deus é a derrota do reino de Satanás: «Mas, se é pelo Espírito de Deus que eu expulso os demônios, então chegou a vós o Reino de Deus». Os exorcismos de Jesus libertam os homens do domínio dos demônios. Antecipam a grande vitória de Jesus sobre o «príncipe deste mundo».", "link": "https://www.vatican.va/archive/catechism_lt/p122a3p3_lt.htm", "original": "Adventus Regni Dei profligatio est regni Satan: « Si autem in Spiritu Dei ego eicio daemones, igitur pervenit in vos Regnum Dei » (Mt 12,28). Iesu exorcismi homines a daemoniorum liberant dominio. Magnam Iesu anticipant victoriam super « principem huius mundi »."},
+      {"id": "crisostomo-h41-forte-pela-nossa-negligencia", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Homilias sobre Mateus (Homiliae in Matthaeum)", "passagem": "homilia 41, col. 448 (PG 57)", "texto": "Jesus chama forte o demônio, não porque ele o seja por natureza, de modo algum, mas para mostrar a antiga tirania, que nasceu da nossa negligência.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/In%20Matthaeum%20%28homiliae%201-90%29.pdf", "original": "Ἰσχυρὸν δὲ αὐτὸν καλεῖ, οὐκ ἐπειδὴ τῇ φύσει τοιοῦτός ἐστι· μὴ γένοιτο· ἀλλὰ τὴν ἔμπροσθεν δηλῶν τυραννίδα, τὴν ἐκ τῆς ῥᾳθυμίας τῆς ἡμετέρας γεγενημένην."},
+      {"id": "agostinho-s71-3-paulo-arrancado-do-forte", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Sermões (Sermones)", "passagem": "sermão 71, 3 (col. 446) (PL 38)", "texto": "De si mesmo diz Paulo: «Pois também nós éramos outrora, por natureza, filhos da ira, como os outros.» Portanto, também ele era um vaso na casa daquele que era forte para o mal, quando era perseguidor da Igreja, blasfemo e insolente, agindo, como ele mesmo confessa, na maldade e na inveja. Mas aquele que amarrou o forte arrancou dele o vaso de perdição e fez dele um vaso de eleição.", "link": "https://mlat.uzh.ch/browser?idno=7334", "original": "Unde et de se ipso dicit, Fuimus enim et nos aliquando naturaliter filii irae, sicut et caeteri. Ergo et ipse vas erat in domo illius male fortis, cum esset Ecclesiae persecutor, blasphemus, injuriosus, in malitia et invidia, sicut fatetur, agens. Sed ille qui alligavit fortem, ab eo vas perditionis eripuit, et vas electionis effecit."}
+     ]
+    },
+    {
+     "id": "ajunta",
+     "titulo": "«Quem não está comigo»: não ajuntar já é espalhar",
+     "versiculos": [30],
+     "itens": [
+      {"id": "crisostomo-h41-nao-ajuntar-ja-e-contra", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Homilias sobre Mateus (Homiliae in Matthaeum)", "passagem": "homilia 41, col. 448 (PG 57)", "texto": "E como, diz alguém, o que não está comigo está contra mim? Por isso mesmo: porque não ajunta. Ora, se isso é verdade, muito mais o que está contra ele. Pois, se o que não colabora é inimigo, muito mais o que faz guerra.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/In%20Matthaeum%20%28homiliae%201-90%29.pdf", "original": "Καὶ πῶς, φησὶν, ὁ μὴ ὢν μετ' ἐμοῦ, κατ' ἐμοῦ ἐστιν; Αὐτῷ τούτῳ τῷ μὴ συνάγειν. Εἰ δὲ τοῦτο ἀληθὲς, πολλῷ μᾶλλον ὁ κατ' αὐτοῦ ὤν. Εἰ γὰρ ὁ μὴ συμπράττων, ἐχθρὸς, πολλῷ μᾶλλον ὁ πολεμῶν."},
+      {"id": "cipriano-unidade-6-quem-rompe-a-concordia", "autor": "São Cipriano de Cartago", "sobre": "bispo de Cartago (c. 200–258), mártir", "obra": "A unidade da Igreja (De catholicae Ecclesiae unitate)", "passagem": "6 (col. 503A) (PL 4)", "texto": "Quem rompe a paz e a concórdia de Cristo age contra Cristo; quem ajunta em outro lugar, fora da Igreja, dispersa a Igreja de Cristo.", "link": "https://mlat.uzh.ch/browser?idno=127", "original": "Qui pacem Christi et concordiam rumpit, adversus Christum facit. Qui alibi praeter Ecclesiam colligit Christi Ecclesiam spargit."},
+      {"id": "joaodacruz-subida1-11-mt12-30-fio-que-prende", "autor": "São João da Cruz", "sobre": "carmelita descalço (1542–1591), Doutor da Igreja", "obra": "Subida do Monte Carmelo", "passagem": "livro 1, capítulo 11, n. 5 (texto espanhol (archive.org))", "texto": "É muito de lamentar que almas a quem Deus fez romper cordas bem mais grossas, de apegos a pecados e vaidades, deixem de caminhar para tão grande bem por não se desprenderem de uma ninharia que Deus lhes pediu vencer por amor a ele, e que não passa de um fio ou de um cabelo. […] Neste caminho, não ir adiante é voltar atrás, e não ir ganhando é ir perdendo. Foi isso que Nosso Senhor nos quis dar a entender quando disse: «Quem não está comigo está contra mim; e quem comigo não ajunta, espalha».", "link": "https://archive.org/download/subida-al-monte-carmelo-de-san-juan-de-la-cruz/Subida_al_monte_Carmelo_de_San_Juan_de_la_Cruz_djvu.txt", "original": "Harto es de dolerse que haya Dios hécholes quebrar otros cordeles más gruesos de aficiones de pecados y vanidades, y por no desasirse de una niñería que les dijo Dios que venciesen por amor de él, que no es más que un hilo y que un pelo, dejen de ir a tanto bien. [...] en este camino, el no ir adelante es volver atrás, y el no ir ganando es ir perdiendo. Que eso quiso Nuestro Señor darnos a entender cuando dijo: El que no es conmigo, es contra mí; y el que conmigo no allega, derrama (Mt. 12, 30)."}
+     ]
+    },
+    {
+     "id": "perdao",
+     "titulo": "Não há pecado sem perdão para quem se arrepende",
+     "versiculos": [31, 32],
+     "itens": [
+      {"id": "cirilo-alex-frag157-nao-ha-pecado-sem-perdao", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário a Mateus, fragmentos (Commentarii in Matthaeum)", "passagem": "fragmento 157 (J. Reuss, TU 61 (1957))", "texto": "Cristo, querendo mostrar a grandeza do pecado, falou assim; pois não há pecado que Deus não perdoe aos que se arrependem de modo sincero e digno.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarii%20in%20Matthaeum.pdf", "original": "ἀλλὰ τὸ μέγεθος θέλων δεῖξαι ὁ Χριστὸς τοῦ ἁμαρτήματος, οὕτως εἶπεν, ἐπεὶ οὐκ ἔστιν ἁμαρτία ἀσυγχώρητος παρὰ θεῷ ἐν τοῖς γνησίως καὶ κατ' ἀξίαν μετανοοῦσιν."},
+      {"id": "ambrosio-penit2-todo-pecado-sera-perdoado", "autor": "Santo Ambrósio", "sobre": "bispo de Milão (c. 340–397), Doutor da Igreja", "obra": "A penitência (De poenitentia)", "passagem": "livro II, 4, 20 (col. 502A) (PL 16)", "texto": "Está escrito: «Todo pecado e blasfêmia serão perdoados aos homens.» Por que então não perdoais? Por que atais com vínculos que não desatais? Por que dais nós que não afrouxais?", "link": "https://mlat.uzh.ch/browser?idno=6975", "original": "Scriptum est enim: Omne peccatum et blasphemia remittetur hominibus. Cur igitur non remittitis? Cur alligatis vincula, quae non solvitis? Cur nodos nectitis, quos non relaxatis?"},
+      {"id": "jeronimo-mt2-escandalo-da-carne-tem-perdao", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Mateus (Commentaria in Matthaeum)", "passagem": "livro II, sobre Mt 12,32 (col. 81B) (PL 26)", "texto": "«Quem disser uma palavra contra o Filho do Homem», escandalizado pela minha carne e julgando-me apenas um homem, porque sou filho do carpinteiro e tenho irmãos, Tiago, José e Judas, e sou um homem comilão e bebedor de vinho, essa opinião e essa blasfêmia, embora não deixe de ter a culpa do erro, tem contudo perdão por causa da humildade do corpo.", "link": "https://mlat.uzh.ch/browser?idno=7191", "original": "Qui verbum dixerit contra Filium hominis, scandalizatus carne mea, et me hominem tantum arbitrans, quod filius sim fabri, et fratres habeam, Jacobum, et Joseph, et Judam; et homo vorator, et vini potator sim, talis opinio atque blasphemia, quamquam culpa non careat erroris, tamen habeat veniam propter corporis vilitatem."}
+     ]
+    },
+    {
+     "id": "blasfemia",
+     "titulo": "A blasfêmia contra o Espírito: recusar o perdão",
+     "versiculos": [31, 32],
+     "itens": [
+      {"id": "jeronimo-mt2-chamar-diabolica-a-obra-de-deus", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Mateus (Commentaria in Matthaeum)", "passagem": "livro II, sobre Mt 12,32 (col. 81B) (PL 26)", "texto": "Quem, entendendo claramente as obras de Deus, já que não pode negar o poder, movido pela inveja as calunia e diz que Cristo, o Verbo de Deus, e as obras do Espírito Santo são Belzebu, a esse não será perdoado nem neste mundo nem no futuro.", "link": "https://mlat.uzh.ch/browser?idno=7191", "original": "Qui autem manifeste intelligens opera Dei, cum de virtute negare non possit, eadem stimulatus invidia, calumniatur; et Christum Deique Verbum, et opera Spiritus sancti dicit esse Beelzebub: isti non dimittetur neque in praesenti saeculo, neque in futuro."},
+      {"id": "joaopaulo2-dominum-46-mt12-31-blasfemia-contra-espirito", "autor": "São João Paulo II", "sobre": "papa (1920–2005)", "obra": "Encíclica Dominum et vivificantem", "passagem": "n. 46 (texto latino (vatican.va))", "texto": "A blasfêmia contra o Espírito Santo é o pecado cometido pelo homem que reivindica para si um falso «direito» de perseverar no mal, em qualquer pecado, e rejeita a Redenção.", "link": "https://www.vatican.va/content/john-paul-ii/la/encyclicals/documents/hf_jp-ii_enc_18051986_dominum-et-vivificantem.html", "original": "Blasphemia autem in Spiritum Sanctum est peccatum admissum ab homine, qui sibi falsum arrogat « ius » in malo perseverandi — in quolibet peccato — et Redemptionem respuit."},
+      {"id": "catecismo-1864-mt12-31-misericordia-sem-limites", "autor": "Catecismo da Igreja Católica", "obra": "Catecismo da Igreja Católica", "passagem": "n. 1864 (editio typica latina (vatican.va))", "texto": "A misericórdia de Deus não tem limites, mas quem se recusa deliberadamente a acolhê-la pelo arrependimento rejeita o perdão dos seus pecados e a salvação oferecida pelo Espírito Santo.", "link": "https://www.vatican.va/archive/catechism_lt/p3s1c1a8_lt.htm", "original": "Misericordia divina limitibus caret, sed qui deliberate misericordiam Dei per poenitentiam accipere respuit, suorum peccatorum veniam reiicit et salutem per Spiritum Sanctum oblatam."}
+     ]
+    }
+   ]
+  },
+  "5": {
+   "temas": [
+    {
+     "id": "arvore",
+     "titulo": "A árvore má que a misericórdia faz boa",
+     "versiculos": [33],
+     "itens": [
+      {"id": "agostinho-s72-1-mude-o-homem-mudam-as-obras", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Sermões (Sermones)", "passagem": "sermão 72, 1 (col. 467) (PL 38)", "texto": "Primeiro é preciso que o homem mude, para que mudem as obras. Pois, se o homem permanece naquilo em que é mau, não pode ter boas obras; se permanece naquilo em que é bom, não pode ter más obras.", "link": "https://mlat.uzh.ch/browser?idno=7334", "original": "Prius est enim mutandus homo, ut opera mutentur. Si enim manet homo in eo quod malus est, bona opera habere non potest: si manet in eo quod bonus est, mala opera habere non potest."},
+      {"id": "agostinho-s72-2-encontrada-ma-feita-boa", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Sermões (Sermones)", "passagem": "sermão 72, 2 (col. 467) (PL 38)", "texto": "Portanto, quem hoje é um homem bom, isto é, uma árvore boa, foi encontrado árvore má e feito boa. […] Mas veio oferecer primeiro a misericórdia, para depois exercer o juízo […]. Deu o perdão dos pecados, fez boas as árvores. Adiou o machado, deu a segurança.", "link": "https://mlat.uzh.ch/browser?idno=7334", "original": "Quisquis igitur homo hodie bonus est, id est, arbor bona, mala inventa est et bona facta est. [...] Sed venit praerogare misericordiam, ut postea exerceret judicium [...]. Dedit remissionem peccatorum, fecit arbores bonas. Distulit securim, dedit securitatem."}
+     ]
+    },
+    {
+     "id": "abundancia",
+     "titulo": "A boca fala do que enche o coração",
+     "versiculos": [34, 35],
+     "itens": [
+      {"id": "cesario-ep-oficina-do-coracao", "autor": "São Cesário de Arles", "sobre": "bispo de Arles (c. 470–542), pregador ao povo; muitos dos seus sermões circularam entre os de Santo Agostinho", "obra": "Cartas (Epistolae)", "passagem": "carta 2, às virgens (col. 1132C) (PL 67)", "texto": "Se no coração nada de mal se pensa, tudo o que é santo sai da boca; porque está escrito: «Da abundância do coração fala a boca.» A língua costuma proferir o que a consciência lhe fornece da oficina do coração. Por isso, se quereis que da vossa boca saiam coisas boas, pensai sempre no coração o que é santo.", "link": "https://mlat.uzh.ch/browser?idno=7847", "original": "Si enim in corde nihil male cogitatur, quidquid sanctum est ex ore profertur; quia, sicut scriptum est: Ex abundantia cordis os loquitur. Hoc enim lingua proferre consuevit, quod ex officina cordis conscientia ministraverit. Et ideo si ex ore vultis bona proferre, semper in corde quae sancta sunt cogitate."},
+      {"id": "bernardo-andre-centelhas-do-coracao", "autor": "São Bernardo de Claraval", "sobre": "abade cisterciense (1090–1153), Doutor da Igreja", "obra": "Sermões na festa de Santo André (In festo S. Andreae apostoli)", "passagem": "sermão 2 (col. 510B) (PL 183)", "texto": "«A boca falou da abundância do coração», e a caridade que fervia no coração lançava na voz como que centelhas ardentíssimas.", "link": "https://mlat.uzh.ch/browser?idno=11233", "original": "Ex abundantia cordis os locutum est, et charitas quae fervebat in corde, quasi scintillas quasdam ardentissimas emittebat in voce."},
+      {"id": "maximo-sermao-tesouro-e-cristo-no-coracao", "autor": "São Máximo de Turim", "sobre": "bispo de Turim (m. c. 420)", "obra": "Sermões (Sermones)", "passagem": "sermão 76, sobre São Cipriano, III (col. 685D) (PL 57)", "texto": "Quem pode ter num coração mortal um bom tesouro, senão aquele em cujo peito habita Cristo?", "link": "https://mlat.uzh.ch/browser?idno=7653", "original": "quis potest habere bonum mortali in corde thesaurum, nisi cujus pectus Christus inhabitat"},
+      {"id": "escriva-cristo-que-passa-164-mt12-34-coracao", "autor": "São Josemaria Escrivá", "sobre": "presbítero (1902–1975), fundador do Opus Dei", "obra": "É Cristo que passa (Es Cristo que pasa)", "passagem": "n. 164 (escriva.org (espanhol))", "texto": "O coração não apenas sente; também sabe e entende. A lei de Deus é recebida no coração e nele permanece escrita. A Escritura acrescenta ainda: «Porque da abundância do coração fala a boca».", "link": "https://escriva.org/es/es-cristo-que-pasa/164/", "original": "El corazón no sólo siente; también sabe y entiende. La ley de Dios es recibida en el corazón, y en él permanece escrita. Añade también la Escritura: de la abundancia del corazón habla la boca."}
+     ]
+    },
+    {
+     "id": "va",
+     "titulo": "A palavra vã e a conta que dela se dará",
+     "versiculos": [36],
+     "itens": [
+      {"id": "gregorio-magno-homev6-6-palavra-va-edificar", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Homilias sobre os Evangelhos (Homiliae in Evangelia)", "passagem": "homilia 6, 6 (col. 1098D) (PL 76)", "texto": "«De toda palavra vã que os homens disserem darão conta no dia do juízo.» Palavra vã é a que não tem nem a utilidade do bem nem a razão de uma justa necessidade. Convertei, pois, as conversas ociosas em cuidado de edificar.", "link": "https://mlat.uzh.ch/browser?idno=8053", "original": "Omne verbum otiosum quod locuti fuerint homines, reddent de eo rationem in die judicii. Otiosum quippe verbum est, quod aut utilitate rectitudinis, aut ratione justae necessitatis caret. Otiosa ergo colloquia ad aedificationis studium vertite:"},
+      {"id": "crisostomo-h42-palavra-va-mentira-e-calunia", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Homilias sobre Mateus (Homiliae in Matthaeum)", "passagem": "homilia 42, col. 453 (PG 57)", "texto": "«Eu vos digo que de toda palavra vã que os homens disserem darão conta no dia do juízo.» Vã é a palavra que não se apoia na realidade, a mentirosa, a caluniosa; alguns dizem que também a fútil: por exemplo, a que provoca riso desregrado, ou a torpe, desavergonhada e indigna de um homem livre.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/In%20Matthaeum%20%28homiliae%201-90%29.pdf", "original": "Λέγω δὲ ὑμῖν, ὅτι πᾶν ῥῆμα ἀργὸν, φησὶν, ὃ ἐὰν λαλήσωσιν οἱ ἄνθρωποι, ἀποδώσουσι περὶ αὐτοῦ λόγον ἐν ἡμέρᾳ κρίσεως. Ἀργὸν δὲ, τὸ μὴ κατὰ πράγματος κείμενον, τὸ ψευδὲς, τὸ συκοφαντίαν ἔχον· τινὲς δέ φασιν, ὅτι καὶ τὸ μάταιον· οἷον, τὸ γέλωτα κινοῦν ἄτακτον, ἢ τὸ αἰσχρὸν καὶ ἀναίσχυντον καὶ ἀνελεύθερον."},
+      {"id": "escriva-caminho447-mt12-36-palavra-ociosa-silencio", "autor": "São Josemaria Escrivá", "sobre": "presbítero (1902–1975), fundador do Opus Dei", "obra": "Caminho (Camino)", "passagem": "n. 447 (escriva.org (espanhol))", "texto": "Depois de ver em que se gastam, inteiras, muitas vidas (língua, língua, língua, com todas as suas consequências), o silêncio me parece mais necessário e mais amável. E entendo muito bem que peças contas, Senhor, da palavra vã.", "link": "https://escriva.org/es/camino/447/", "original": "Después de ver en qué se emplean, ¡íntegras!, muchas vidas (lengua, lengua, lengua con todas sus consecuencias), me parece más necesario y más amable el silencio. —Y entiendo muy bien que pidas cuenta, Señor, de la palabra ociosa."}
+     ]
+    },
+    {
+     "id": "palavras",
+     "titulo": "Julgados pelas nossas próprias palavras",
+     "versiculos": [37],
+     "itens": [
+      {"id": "crisostomo-h42-juiz-pelas-proprias-palavras", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Homilias sobre Mateus (Homiliae in Matthaeum)", "passagem": "homilia 42, col. 453 (PG 57)", "texto": "Viste como o tribunal não é pesado? Como são brandas as contas? Pois o juiz não dará o seu voto a partir do que outro disse de ti, mas do que tu mesmo pronunciaste; o que é o mais justo de tudo. Pois és senhor de falar e de não falar.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/In%20Matthaeum%20%28homiliae%201-90%29.pdf", "original": "Εἶδες πῶς ἀνεπαχθὲς τὸ δικαστήριον; πῶς ἥμεροι αἱ εὐθῦναι; Οὐ γὰρ ἐξ ὧν ἕτερος εἶπε περὶ σοῦ, ἀλλ' ἐξ ὧν αὐτὸς ἐφθέγξω, τὰς ψήφους ὁ δικαστὴς οἴσει· ὅπερ ἁπάντων ἐστὶ δικαιότατον. Καὶ γὰρ σὺ κύριος εἶ καὶ τοῦ εἰπεῖν καὶ τοῦ μὴ εἰπεῖν."},
+      {"id": "newman-pps5-3-mt12-37-palavras-justificam", "autor": "São John Henry Newman", "sobre": "cardeal (1801–1890), Doutor da Igreja", "obra": "Sermões paroquiais e simples (Parochial and Plain Sermons)", "passagem": "vol. 5, sermão 3 (newmanreader.org)", "texto": "As palavras têm um sentido, quer o queiramos dizer, quer não; e nos são imputadas no seu sentido verdadeiro, quando é por culpa nossa que não o queremos dizer. […] e os que fazem profissões de fé, de qualquer espécie, são ouvidos no sentido dessas profissões, e não têm desculpa porque eles mesmos não lhes dão sentido algum. «Pelas tuas palavras serás justificado, e pelas tuas palavras serás condenado».", "link": "https://www.newmanreader.org/works/parochial/volume5/sermon3.html", "original": "Words have a meaning, whether we mean that meaning or not; and they are imputed to us in their real meaning, when our not meaning it is our own fault. [...] and they who make professions, of whatever kind, are heard in the sense of those professions, and are not excused because they themselves attach no sense to them. \"By thy words thou shalt be justified, and by thy words thou shalt be condemned.\""}
+     ]
+    }
+   ]
+  },
+  "6": {
+   "temas": [
+    {
+     "id": "sinal",
+     "titulo": "Pedir um sinal depois de tantos sinais",
+     "versiculos": [38, 39],
+     "itens": [
+      {"id": "jeronimo-mt2-como-se-nao-fossem-sinais", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Mateus (Commentaria in Matthaeum)", "passagem": "livro II, sobre Mt 12,38 (col. 82B) (PL 26)", "texto": "Pedem um sinal como se os que tinham visto não fossem sinais.", "link": "https://mlat.uzh.ch/browser?idno=7191", "original": "Sic signum postulant, quasi quae viderant, signa non fuerint."}
+     ]
+    },
+    {
+     "id": "jonas",
+     "titulo": "O sinal de Jonas: a morte e a ressurreição do Senhor",
+     "versiculos": [39, 40],
+     "itens": [
+      {"id": "pedro-crisologo-s37-naufragio-vira-ressurreicao", "autor": "São Pedro Crisólogo", "sobre": "bispo de Ravena (c. 380–450), Doutor da Igreja", "obra": "Sermões (Sermones)", "passagem": "sermão 37, sobre o sinal de Jonas (col. 304A) (PL 52)", "texto": "Eis que a fuga do profeta se converte em figura do próprio Senhor, e o que se celebra como um naufrágio funesto torna-se o mistério da ressurreição do Senhor.", "link": "https://mlat.uzh.ch/browser?idno=7597", "original": "Ecce prophetae fuga ipsius Domini vertitur in figuram, et quod celebratur ferale naufragium, hoc sacramentum Dominicae resurrectionis existit."},
+      {"id": "cirilo-jerusalem-cat14-desceu-ao-monstro-da-morte", "autor": "São Cirilo de Jerusalém", "sobre": "bispo de Jerusalém (c. 313–386), Doutor da Igreja", "obra": "Catequeses aos que vão ser iluminados (Catecheses ad illuminandos)", "passagem": "catequese XIV (PG 33)", "texto": "Jonas foi lançado no ventre do monstro marinho, mas Cristo desceu por vontade própria aonde está o monstro invisível da morte.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyrillus%20Hierosolymitanus_PG%2033/Catecheses%20ad%20illuminandos.pdf", "original": "κἀκεῖνος μὲν ἐβλήθη εἰς κοιλίαν κήτους, οὗτος δὲ κατῆλθεν ἑκουσίως ὅπου τὸ νοητὸν τοῦ θανάτου κῆτος."},
+      {"id": "crisostomo-h43-coracao-da-terra-morte-real", "autor": "São João Crisóstomo", "sobre": "bispo de Constantinopla (c. 349–407), Doutor da Igreja", "obra": "Homilias sobre Mateus (Homiliae in Matthaeum)", "passagem": "homilia 43, col. 458 (PG 57)", "texto": "Não disse «na terra», mas «no coração da terra», para mostrar o sepulcro e para que ninguém suspeite de uma aparência. E concedeu três dias para que se acreditasse que morreu.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/In%20Matthaeum%20%28homiliae%201-90%29.pdf", "original": "Οὐ γὰρ εἶπεν, Ἐν τῇ γῇ, ἀλλ', Ἐν τῇ καρδίᾳ τῆς γῆς, ἵνα καὶ τὸν τάφον δηλώσῃ, καὶ μηδεὶς δόκησιν ὑποπτεύσῃ. Καὶ τρεῖς δὲ ἡμέρας διὰ τοῦτο συνεχώρησεν, ἵνα πιστευθῇ ὅτι ἀπέθανεν."},
+      {"id": "catecismo-994-mt12-40-sinal-de-jonas-ressurreicao", "autor": "Catecismo da Igreja Católica", "obra": "Catecismo da Igreja Católica", "passagem": "n. 994 (editio typica latina (vatican.va))", "texto": "Desse acontecimento único Jesus fala como do sinal de Jonas e do sinal do Templo: anuncia que a sua Ressurreição há de acontecer no terceiro dia depois de ele ser morto.", "link": "https://www.vatican.va/archive/catechism_lt/p123a11_lt.htm", "original": "De hoc eventu unico loquitur tamquam de signo Ionae, tamquam de signo Templi: Ipse Resurrectionem Suam die tertia post Suam interfectionem annuntiat esse eventuram."}
+     ]
+    },
+    {
+     "id": "rainha",
+     "titulo": "Os ninivitas e a rainha do Sul: a Igreja que vem de longe",
+     "versiculos": [41, 42],
+     "itens": [
+      {"id": "ambrosio-lc7-rainha-e-ninivitas-a-igreja", "autor": "Santo Ambrósio", "sobre": "bispo de Milão (c. 340–397), Doutor da Igreja", "obra": "Exposição do Evangelho segundo Lucas (Expositio Evangelii secundum Lucam)", "passagem": "livro VII, sobre Lc 11,31-32 (col. 1724A) (PL 15)", "texto": "Exprime-se claramente o mistério da Igreja, que nos ninivitas, pela penitência, e na rainha do Sul, pelo zelo de receber a sabedoria, se reúne desde os confins do mundo inteiro para conhecer as palavras de Salomão, o pacífico; rainha de fato, cujo reino é indiviso, que se levanta de povos diversos e distantes num só corpo.", "link": "https://mlat.uzh.ch/browser?idno=6965", "original": "Ecclesiae mysterium evidenter exprimitur, quae in Ninivitis per poenitentiam, et in regina Austri per studium percipiendae sapientiae de totius orbis finibus congregatur; ut pacifici Salomonis verba cognoscat, Regina plane, cujus regnum est indivisum, de diversis et distantibus populis in unum corpus assurgens."},
+      {"id": "pedro-crisologo-s37-felizes-nos-temos", "autor": "São Pedro Crisólogo", "sobre": "bispo de Ravena (c. 380–450), Doutor da Igreja", "obra": "Sermões (Sermones)", "passagem": "sermão 37, sobre o sinal de Jonas (col. 306B) (PL 52)", "texto": "Felizes somos nós, irmãos, porque o que antes veio em figura, o que foi prometido em sinal, nós o veneramos, vemos e temos na sua própria realidade.", "link": "https://mlat.uzh.ch/browser?idno=7597", "original": "Beati sumus, fratres, quia quod praecessit in typo, quod promissum est in figura, nos specie, veritate veneramur, cernimus et habemus."}
+     ]
+    }
+   ]
+  },
+  "7": {
+   "temas": [
+    {
+     "id": "vazia",
+     "titulo": "A casa varrida e vazia: não basta expulsar o mal",
+     "versiculos": [43, 44, 45],
+     "itens": [
+      {"id": "agostinho-s72a-2-soberba-casa-vazia", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Sermões (Sermones)", "passagem": "sermão 72/A (Denis 25), 2 (col. 933) (PL 46)", "texto": "Alguns soberbos, perdoados os seus pecados, se presumiram poder viver bem só pelo livre-arbítrio da vontade humana, pela própria soberba afastam de si o Espírito Santo; e a casa fica como que limpa de pecados, mas vazia de todos os bens.", "link": "https://mlat.uzh.ch/browser?idno=7505", "original": "Superbi autem quidam, peccatis sibi remissis, si praesumpserunt ad bene vivendum de solo libero humanae voluntatis arbitrio, ipsa superbia a se excludunt Spiritum sanctum, et remanet domus quasi mundata a peccatis, sed inanis omnibus bonis."},
+      {"id": "cassiano-col5-vicio-vencido-volta-com-sete", "autor": "São João Cassiano", "sobre": "monge e abade em Marselha (c. 360–c. 435), mestre da vida monástica", "obra": "Conferências (Collationes)", "passagem": "conferência 5, 25 (col. 641B) (PL 49)", "texto": "Pois é isto o que diz aquele espírito que tinhas vencido: «Voltarei à minha casa, de onde saí.» E os sete espíritos dos vícios que dele logo saem serão para ti mais violentos do que aquela paixão vencida no começo, e logo te arrastarão para gêneros piores de pecados.", "link": "https://mlat.uzh.ch/browser?idno=7530", "original": "Per hoc enim dicit spiritus ille quem viceras: Revertar in domum meam unde exivi. Et procedentes ex eo confestim septem spiritus vitiorum, erunt tibi acriores quam illa passio quae in primordiis fuerat superata, qui te mox ad deteriora pertrahent genera peccatorum."},
+      {"id": "tomas-lectura-mt12-43-lugares-aridos-corpos", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário ao Evangelho de Mateus (Super Matthaeum)", "passagem": "cap. 12, sobre Mt 12,43 (Corpus Thomisticum (reportatio de Leodegário de Besançon))", "texto": "«Anda por lugares áridos buscando repouso, e não o encontra». […] Lugares úmidos são os corações entregues aos prazeres; lugares áridos são os que desprezam os prazeres e se afastam das prosperidades.", "link": "https://www.corpusthomisticum.org/cml0619.html", "original": "Unde dicit _ambulat per loca arida, quaerens requiem, et non invenit_. [...] Loca humentia sunt corda voluptatibus dedita; loca arida sunt qui contemnunt voluptates, qui a prosperitatibus declinant."}
+     ]
+    }
+   ]
+  },
+  "8": {
+   "temas": [
+    {
+     "id": "mae",
+     "titulo": "Jesus não despreza a mãe: ensina a ordem do amor",
+     "versiculos": [46, 47, 48],
+     "itens": [
+      {"id": "jeronimo-mt2-ordem-do-amor", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Mateus (Commentaria in Matthaeum)", "passagem": "livro II, sobre Mt 12,49 (col. 84D) (PL 26)", "texto": "Jesus não negou a mãe, como pretendem Marcião e o maniqueu, para que se pensasse que nasceu de um fantasma; mas preferiu os apóstolos ao parentesco, para que também nós, na comparação do amor, prefiramos o espírito à carne.", "link": "https://mlat.uzh.ch/browser?idno=7191", "original": "Non ergo juxta Marcionem et Manichaeum matrem negavit, ut natus de phantasmate putaretur; sed apostolos cognationi praetulit, ut et nos in comparatione dilectionis carni spiritum praeferamus."},
+      {"id": "agostinho-ep243-9-mae-na-familia-celeste", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Cartas (Epistolae)", "passagem": "carta 243, 9 (col. 1058) (PL 33)", "texto": "O ótimo e divino Mestre pôs de lado, em comparação com o parentesco celeste, o nome de mãe, que lhe anunciaram como algo seu e próprio, porque era terreno; e, lembrando nos seus discípulos esse parentesco celeste, mostrou por qual comunhão de família aquela Virgem estaria de novo unida a ele com os demais santos.", "link": "https://mlat.uzh.ch/browser?idno=7300", "original": "Ita optimus Magister atque divinus, et maternum nomen, quod ei quasi privatum propriumque nuntiaverant, quia terrenum erat, in comparatione coelestis propinquitatis abjecit: et eamdem coelestem propinquitatem in discipulis suis commemorans, quo sibi rursum consortio generis cum caeteris sanctis virgo illa cohaereret, ostendit."}
+     ]
+    },
+    {
+     "id": "maria",
+     "titulo": "Maria, mais feliz pela fé do que pela carne",
+     "versiculos": [49, 50],
+     "itens": [
+      {"id": "agostinho-virgindade-3-maria-mais-feliz-pela-fe", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "A santa virgindade (De sancta virginitate)", "passagem": "3, 3 (col. 398) (PL 40)", "texto": "Que outra coisa nos ensina, senão que se prefira o parentesco espiritual ao parentesco da carne; e que os homens não são felizes por se ligarem aos justos e santos pela proximidade da carne, mas por se unirem a eles obedecendo à sua doutrina e imitando os seus costumes? Portanto, Maria é mais feliz por ter recebido a fé em Cristo do que por ter concebido a carne de Cristo.", "link": "https://mlat.uzh.ch/browser?idno=7411", "original": "Quid aliud nos docens, nisi carnali cognationi genus nostrum spirituale praeponere; nec inde beatos esse homines, si justis et sanctis carnis propinquitate junguntur, sed si eorum doctrinae ac moribus obediendo atque imitando cohaerescunt? Beatior ergo Maria percipiendo fidem Christi, quam concipiendo carnem Christi."},
+      {"id": "agostinho-jo10-3-maria-fez-a-vontade", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Tratados sobre o Evangelho de João (In Ioannis Evangelium tractatus)", "passagem": "tratado 10, 3 (col. 1468) (PL 35)", "texto": "Também Maria fez a vontade do Pai. Foi isto que o Senhor exaltou nela: que fez a vontade do Pai, não que a carne gerou a carne.", "link": "https://mlat.uzh.ch/browser?idno=7323", "original": "Ergo et Maria, quia fecit voluntatem Patris. Hoc in ea magnificavit Dominus, quia fecit voluntatem Patris, non quia caro genuit carnem."},
+      {"id": "vaticano2-lg58-mt12-50-maria-ouvia-e-guardava", "autor": "Concílio Vaticano II", "sobre": "XXI concílio ecumênico (1962–1965)", "obra": "Constituição dogmática Lumen gentium", "passagem": "n. 58 (texto latino (vatican.va))", "texto": "No decurso da pregação de Jesus, Maria acolheu as palavras com que o Filho, pondo o Reino acima das razões e dos laços da carne e do sangue, proclamou bem-aventurados os que ouvem e guardam a palavra de Deus, como ela fielmente fazia.", "link": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_lt.html", "original": "In decursu praedicationis Eius suscepit verba, quibus Filius, Regnum ultra rationes et vincula carnis et sanguinis extollens, audientes et custodientes verbum Dei, sicut ipsa fideliter faciebat (cf. Lc 2,19 et 51), beatos proclamavit (cf. Mc 3,35 ; Lc 11,27-28)."}
+     ]
+    },
+    {
+     "id": "geram",
+     "titulo": "Ser mãe de Cristo: gerá-lo no coração dos outros",
+     "versiculos": [49, 50],
+     "itens": [
+      {"id": "gregorio-magno-homev3-2-mae-de-cristo-pregando", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Homilias sobre os Evangelhos (Homiliae in Evangelia)", "passagem": "homilia 3, 2 (col. 1086C) (PL 76)", "texto": "Que aquele que faz a vontade do Pai seja chamado irmã e irmão do Senhor não é de admirar, por causa dos dois sexos que são reunidos na fé; muito de admirar é que se diga também mãe. […] Mas devemos saber que quem, crendo, é irmão e irmã de Cristo torna-se mãe dele pregando. Pois como que dá à luz o Senhor aquele que o infunde no coração do ouvinte. E torna-se mãe dele, se pela sua voz o amor do Senhor é gerado no espírito do próximo.", "link": "https://mlat.uzh.ch/browser?idno=8053", "original": "Sed cum is qui voluntatem Patris fecerit soror et frater Domini dicitur, propter utrumque sexum qui ad fidem colligitur mirum non est; mirandum vero valde est quomodo etiam mater dicatur. [...] Sed sciendum nobis est quia qui Christi frater et soror est credendo, mater efficitur praedicando. Quasi enim parit Dominum, quem cordi audientis infuderit. Et mater ejus efficitur, si per ejus vocem amor Domini in proximi mente generatur."},
+      {"id": "jeronimo-mt2-geram-cristo-nas-almas", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário a Mateus (Commentaria in Matthaeum)", "passagem": "livro II, sobre Mt 12,49-50 (col. 84C) (PL 26)", "texto": "«São minha mãe os que cada dia me geram no coração dos que creem. São meus irmãos os que fazem as obras de meu Pai.»", "link": "https://mlat.uzh.ch/browser?idno=7191", "original": "Isti sunt mater mea, qui me quotidie in credentium animis generant. Isti sunt fratres mei, qui faciunt opera Patris mei."}
+     ]
+    },
+    {
+     "id": "familia",
+     "titulo": "A família de quem faz a vontade do Pai",
+     "versiculos": [50],
+     "itens": [
+      {"id": "tomas-lectura-mt12-49-mais-os-que-fazem-a-vontade", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Comentário ao Evangelho de Mateus (Super Matthaeum)", "passagem": "cap. 12, sobre Mt 12,49-50 (Corpus Thomisticum (reportatio de Leodegário de Besançon))", "texto": "Diz «irmão» quanto aos mais firmes e «irmã» quanto aos mais fracos. Mas por que diz «e minha mãe»? É que todo fiel que faz a vontade do Pai, isto é, que obedece com simplicidade, é irmão, porque é semelhante àquele que cumpriu a vontade do Pai.", "link": "https://www.corpusthomisticum.org/cml0619.html", "original": "_Frater_ dicit quantum ad firmiores, et _soror_ quantum ad debiliores. Sed quid est quod dicit _et mater est?_ Dicendum quod quilibet fidelis, qui facit voluntatem patris, scilicet qui simpliciter obedit, ille frater est, quia similis est ei, qui voluntatem patris implevit."},
+      {"id": "catecismo-2233-mt12-50-familia-e-vocacao-dos-filhos", "autor": "Catecismo da Igreja Católica", "obra": "Catecismo da Igreja Católica", "passagem": "n. 2233 (editio typica latina (vatican.va))", "texto": "Tornar-se discípulo de Jesus é aceitar o convite para pertencer à família de Deus e viver como ele vive: «Porque todo o que fizer a vontade de meu Pai, que está nos céus, esse é meu irmão, minha irmã e minha mãe». Os pais hão de acolher e respeitar, com alegria e ação de graças, o chamado do Senhor a um dos filhos para segui-lo na virgindade por causa do Reino.", "link": "https://www.vatican.va/archive/catechism_lt/p3s2c2a4_lt.htm", "original": "Discipulum fieri Iesu est invitationem accipere ad Dei familiam pertinendi, vivendi secundum Eius vivendi modum: « Quicumque enim fecerit voluntatem Patris mei, qui in caelis est, ipse meus frater et soror et mater est » (Mt 12,50). Parentes accipient et cum gaudio observabunt atque gratiarum actione vocationem Domini ad quemdam ex suis filiis ut Eum in virginitate sequantur propter Regnum"}
+     ]
+    }
+   ]
+  }
+ }
 }
