@@ -1,0 +1,74 @@
+{
+ "livro": "mateus",
+ "cap": 18,
+ "estado": "em preparo",
+ "atualizado": "2027-01-01",
+ "trechos": [
+  {"id": "1", "titulo": "O maior no Reino", "de": 1},
+  {"id": "2", "titulo": "Os escândalos", "de": 6},
+  {"id": "3", "titulo": "A ovelha extraviada", "de": 10},
+  {"id": "4", "titulo": "A correção do irmão", "de": 15},
+  {"id": "5", "titulo": "O servo que não perdoou", "de": 21}
+ ],
+ "texto": [
+  {"s": "O maior no Reino"},
+  {"v": 1, "t": "Naquela hora, aproximaram-se os discípulos de Jesus, dizendo: Quem é, pois, o maior no Reino dos céus?"},
+  {"v": 2, "t": "E ele, chamando uma criança, colocou-a no meio deles"},
+  {"v": 3, "t": "e disse: Em verdade vos digo: se não vos converterdes e não vos tornardes como crianças, não entrareis no Reino dos céus."},
+  {"v": 4, "t": "Portanto, quem se humilhar como esta criança, esse é o maior no Reino dos céus."},
+  {"v": 5, "t": "E quem receber em meu nome uma criança como esta, a mim me recebe."},
+  {"s": "Os escândalos"},
+  {"v": 6, "t": "Mas quem escandalizar um destes pequeninos que creem em mim, melhor seria para ele que lhe pendurassem ao pescoço uma pedra de moinho e o afundassem nas profundezas do mar."},
+  {"v": 7, "t": "Ai do mundo por causa dos escândalos! Pois é necessário que venham escândalos, mas ai do homem por quem vem o escândalo!"},
+  {"v": 8, "t": "Se a tua mão ou o teu pé te escandaliza, corta-o e lança-o fora de ti: é melhor para ti entrar na vida aleijado ou coxo do que, tendo duas mãos ou dois pés, ser lançado no fogo eterno."},
+  {"v": 9, "t": "E, se o teu olho te escandaliza, arranca-o e lança-o fora de ti: é melhor para ti entrar na vida com um só olho do que, tendo dois olhos, ser lançado no fogo da geena."},
+  {"s": "A ovelha extraviada"},
+  {"v": 10, "t": "Guardai-vos de desprezar um destes pequeninos, porque eu vos digo que os seus anjos, nos céus, veem sempre a face de meu Pai, que está nos céus."},
+  {"v": 12, "t": "Que vos parece? Se um homem tiver cem ovelhas e uma delas se extraviar, não deixará as noventa e nove nos montes para ir buscar a extraviada?"},
+  {"v": 13, "t": "E, se acontecer encontrá-la, em verdade vos digo que se alegra mais com ela do que com as noventa e nove que não se extraviaram."},
+  {"v": 14, "t": "Assim, não é da vontade de vosso Pai, que está nos céus, que se perca um só destes pequeninos."},
+  {"s": "A correção do irmão"},
+  {"v": 15, "t": "Se teu irmão pecar contra ti, vai e repreende-o a sós, entre ti e ele; se te ouvir, ganhaste o teu irmão."},
+  {"v": 16, "t": "Mas, se não te ouvir, leva contigo mais um ou dois, para que pela boca de duas ou três testemunhas se confirme toda palavra."},
+  {"v": 17, "t": "E, se não os ouvir, dize-o à Igreja; e, se também não ouvir a Igreja, seja para ti como o gentio e o publicano."},
+  {"v": 18, "t": "Em verdade vos digo: tudo o que ligardes na terra será ligado no céu, e tudo o que desligardes na terra será desligado no céu."},
+  {"v": 19, "t": "De novo, em verdade vos digo: se dois de vós, na terra, concordarem sobre qualquer coisa que peçam, isso lhes será concedido por meu Pai, que está nos céus.", "np": 1},
+  {"v": 20, "t": "Porque, onde dois ou três estiverem reunidos em meu nome, ali estou eu no meio deles."},
+  {"s": "O servo que não perdoou"},
+  {"v": 21, "t": "Então, aproximando-se Pedro, disse-lhe: Senhor, quantas vezes pecará meu irmão contra mim, e eu lhe perdoarei? Até sete vezes?"},
+  {"v": 22, "t": "Jesus lhe respondeu: Não te digo até sete vezes, mas até setenta vezes sete."},
+  {"v": 23, "t": "Por isso o Reino dos céus é semelhante a um rei que quis ajustar contas com os seus servos.", "np": 1},
+  {"v": 24, "t": "Tendo começado a ajustá-las, foi-lhe apresentado um que lhe devia dez mil talentos."},
+  {"v": 25, "t": "E, não tendo ele com que pagar, o senhor mandou que fosse vendido, ele, sua mulher, seus filhos e tudo quanto tinha, e que se pagasse a dívida."},
+  {"v": 26, "t": "Então o servo, prostrando-se, suplicava-lhe: Tem paciência comigo, e tudo te pagarei."},
+  {"v": 27, "t": "Compadecido, o senhor daquele servo soltou-o e perdoou-lhe a dívida."},
+  {"v": 28, "t": "Mas, saindo aquele servo, encontrou um dos seus companheiros que lhe devia cem denários; e, agarrando-o, sufocava-o, dizendo: Paga o que deves.", "np": 1},
+  {"v": 29, "t": "Então o seu companheiro, prostrando-se, suplicava-lhe: Tem paciência comigo, e te pagarei."},
+  {"v": 30, "t": "Ele, porém, não quis; antes foi lançá-lo na prisão, até que pagasse a dívida."},
+  {"v": 31, "t": "Vendo os seus companheiros o que acontecera, ficaram muito tristes e foram contar ao seu senhor tudo o que se passara.", "np": 1},
+  {"v": 32, "t": "Então o seu senhor o chamou e lhe disse: Servo mau, perdoei-te toda aquela dívida porque me suplicaste."},
+  {"v": 33, "t": "Não devias tu também compadecer-te do teu companheiro, como eu me compadeci de ti?"},
+  {"v": 34, "t": "E, indignado, o seu senhor entregou-o aos torturadores, até que pagasse toda a dívida."},
+  {"v": 35, "t": "Assim também vos fará meu Pai celeste, se cada um de vós não perdoar de coração a seu irmão.", "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 6, "apos": "moinho", "texto": "A pedra grande do moinho, que um animal fazia girar.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 10, "apos": "céus.", "texto": "Outras Bíblias trazem aqui o versículo 11: «Porque o Filho do Homem veio salvar o que estava perdido» (ver Lc 19,10). Ele falta nos manuscritos mais antigos, e por isso a numeração salta.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 24, "apos": "talentos", "texto": "Um talento valia uns seis mil denários, e o denário era o pagamento de um dia de trabalho. Ninguém conseguiria pagar essa dívida.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {},
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "mt-18-22-setenta",
+    "ref": "Mt 18,22",
+    "titulo": "Mt 18,22: «setenta vezes sete» ou «setenta e sete vezes»?",
+    "contexto": "O grego se pode ler dos dois modos. Em Gn 4,24, Lamec se vinga «setenta e sete» vezes, e a Bíblia grega usa ali a mesma expressão que Jesus usa aqui para o perdão. A Vulgata e a liturgia do Brasil dizem «setenta vezes sete».",
+    "opcoes": [
+     {"id": "a", "texto": "«Não te digo até sete vezes, mas até setenta vezes sete»", "nota": "Como o lecionário e a forma conhecida.", "recomendada": true},
+     {"id": "b", "texto": "«Não te digo até sete vezes, mas até setenta e sete vezes»", "nota": "Mostra o contraste com a vingança de Lamec."}
+    ]
+   }
+  ]
+ }
+}

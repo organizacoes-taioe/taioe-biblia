@@ -1,0 +1,52 @@
+{
+ "livro": "mateus",
+ "cap": 17,
+ "estado": "em preparo",
+ "atualizado": "2027-01-01",
+ "trechos": [
+  {"id": "1", "titulo": "A Transfiguração", "de": 1},
+  {"id": "2", "titulo": "Elias já veio", "de": 9},
+  {"id": "3", "titulo": "A cura do menino", "de": 14},
+  {"id": "4", "titulo": "O segundo anúncio da Paixão", "de": 22},
+  {"id": "5", "titulo": "O imposto do templo", "de": 24}
+ ],
+ "texto": [
+  {"s": "A Transfiguração"},
+  {"v": 1, "t": "Seis dias depois, Jesus tomou consigo Pedro, Tiago e João, seu irmão, e os levou à parte, a um monte alto."},
+  {"v": 2, "t": "E transfigurou-se diante deles: o seu rosto resplandeceu como o sol, e as suas vestes tornaram-se brancas como a luz."},
+  {"v": 3, "t": "E eis que lhes apareceram Moisés e Elias, falando com ele."},
+  {"v": 4, "t": "Tomando a palavra, Pedro disse a Jesus: Senhor, é bom estarmos aqui; se queres, farei aqui três tendas: uma para ti, uma para Moisés e uma para Elias."},
+  {"v": 5, "t": "Ainda ele falava, quando uma nuvem luminosa os cobriu; e eis que da nuvem saiu uma voz, dizendo: Este é o meu Filho amado, em quem me comprazo; escutai-o.", "np": 1},
+  {"v": 6, "t": "Ouvindo isso, os discípulos caíram com o rosto em terra e tiveram grande medo."},
+  {"v": 7, "t": "E Jesus aproximou-se, tocou-os e disse: Levantai-vos e não temais."},
+  {"v": 8, "t": "Levantando os olhos, não viram ninguém, senão Jesus sozinho."},
+  {"s": "Elias já veio"},
+  {"v": 9, "t": "E, ao descerem do monte, Jesus ordenou-lhes: A ninguém conteis a visão, até que o Filho do Homem ressuscite dos mortos."},
+  {"v": 10, "t": "E os discípulos lhe perguntaram: Por que dizem, pois, os escribas que primeiro é necessário que venha Elias?"},
+  {"v": 11, "t": "Ele respondeu: Elias, na verdade, há de vir e restaurará todas as coisas."},
+  {"v": 12, "t": "Mas eu vos digo que Elias já veio, e não o reconheceram; antes, fizeram com ele tudo o que quiseram. Assim também o Filho do Homem há de sofrer às suas mãos."},
+  {"v": 13, "t": "Então os discípulos compreenderam que lhes falara de João Batista."},
+  {"s": "A cura do menino"},
+  {"v": 14, "t": "E, chegando eles junto da multidão, aproximou-se dele um homem que, pondo-se de joelhos diante dele, disse:"},
+  {"v": 15, "t": "Senhor, tem piedade do meu filho, porque é epiléptico e sofre muito; pois muitas vezes cai no fogo e muitas vezes na água."},
+  {"v": 16, "t": "Eu o trouxe aos teus discípulos, e não puderam curá-lo."},
+  {"v": 17, "t": "Jesus respondeu: Ó geração incrédula e perversa! Até quando estarei convosco? Até quando vos suportarei? Trazei-o aqui a mim."},
+  {"v": 18, "t": "E Jesus o repreendeu, e o demônio saiu dele; e desde aquela hora o menino ficou curado."},
+  {"v": 19, "t": "Então, aproximando-se a sós de Jesus, os discípulos disseram: Por que nós não pudemos expulsá-lo?", "np": 1},
+  {"v": 20, "t": "Ele lhes disse: Por causa da vossa pouca fé. Porque em verdade vos digo: se tiverdes fé como um grão de mostarda, direis a este monte: Passa daqui para lá, e ele passará; e nada vos será impossível."},
+  {"s": "O segundo anúncio da Paixão"},
+  {"v": 22, "t": "Estando eles reunidos na Galileia, disse-lhes Jesus: O Filho do Homem há de ser entregue nas mãos dos homens,"},
+  {"v": 23, "t": "e o matarão, e ao terceiro dia ressuscitará. E eles ficaram muito tristes."},
+  {"s": "O imposto do templo"},
+  {"v": 24, "t": "Tendo chegado a Cafarnaum, aproximaram-se de Pedro os cobradores da didracma e disseram: O vosso Mestre não paga a didracma?"},
+  {"v": 25, "t": "Ele disse: Sim, paga. E, ao entrar em casa, Jesus se antecipou, dizendo: Que te parece, Simão? De quem cobram os reis da terra tributos ou imposto? Dos seus filhos ou dos estranhos?"},
+  {"v": 26, "t": "Ele respondeu: Dos estranhos. Disse-lhe Jesus: Logo, os filhos estão isentos."},
+  {"v": 27, "t": "Mas, para que não os escandalizemos, vai ao mar, lança o anzol, toma o primeiro peixe que subir e, abrindo-lhe a boca, encontrarás um estáter; toma-o e dá-o a eles por mim e por ti."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 20, "apos": "impossível", "texto": "Outras Bíblias trazem aqui o versículo 21: «Mas esta espécie de demônio não se expulsa senão pela oração e pelo jejum» (ver Mc 9,29). Ele falta nos manuscritos mais antigos, e por isso a numeração salta.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 24, "apos": "didracma", "texto": "Moeda de prata. Era o imposto que todo judeu adulto pagava cada ano para o templo de Jerusalém.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 27, "apos": "estáter", "texto": "Moeda que valia duas didracmas: o imposto de duas pessoas.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}

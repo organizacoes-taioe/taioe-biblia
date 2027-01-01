@@ -1,0 +1,70 @@
+{
+ "livro": "mateus",
+ "cap": 16,
+ "estado": "em preparo",
+ "atualizado": "2027-01-01",
+ "trechos": [
+  {"id": "1", "titulo": "O sinal do céu", "de": 1},
+  {"id": "2", "titulo": "O fermento dos fariseus", "de": 5},
+  {"id": "3", "titulo": "A confissão de Pedro", "de": 13},
+  {"id": "4", "titulo": "O primeiro anúncio da Paixão", "de": 21},
+  {"id": "5", "titulo": "Tomar a cruz", "de": 24}
+ ],
+ "texto": [
+  {"s": "O sinal do céu"},
+  {"v": 1, "t": "Aproximaram-se dele os fariseus e os saduceus e, para o porem à prova, pediram-lhe que lhes mostrasse um sinal do céu."},
+  {"v": 2, "t": "Mas ele lhes respondeu: Ao cair da tarde, dizeis: Vai fazer bom tempo, porque o céu está avermelhado."},
+  {"v": 3, "t": "E, de manhã: Hoje haverá tempestade, porque o céu está avermelhado e sombrio. Sabeis discernir o aspecto do céu, mas não podeis discernir os sinais dos tempos."},
+  {"v": 4, "t": "Uma geração má e adúltera pede um sinal, e nenhum sinal lhe será dado, senão o sinal de Jonas. E, deixando-os, partiu."},
+  {"s": "O fermento dos fariseus"},
+  {"v": 5, "t": "Ao passarem para a outra margem, os discípulos esqueceram-se de levar pães."},
+  {"v": 6, "t": "Jesus lhes disse: Olhai e acautelai-vos do fermento dos fariseus e dos saduceus."},
+  {"v": 7, "t": "Eles comentavam entre si, dizendo: É porque não trouxemos pães."},
+  {"v": 8, "t": "Sabendo-o, Jesus disse: Homens de pouca fé, por que comentais entre vós que não tendes pães?"},
+  {"v": 9, "t": "Ainda não compreendeis, nem vos lembrais dos cinco pães para os cinco mil, e de quantos cestos recolhestes?"},
+  {"v": 10, "t": "Nem dos sete pães para os quatro mil, e de quantos cestos recolhestes?"},
+  {"v": 11, "t": "Como não compreendeis que não foi de pães que vos falei? Acautelai-vos, sim, do fermento dos fariseus e dos saduceus."},
+  {"v": 12, "t": "Então compreenderam que não dissera para se acautelarem do fermento dos pães, mas da doutrina dos fariseus e dos saduceus."},
+  {"s": "A confissão de Pedro"},
+  {"v": 13, "t": "Chegando Jesus à região de Cesareia de Filipe, perguntava aos seus discípulos: Quem dizem os homens ser o Filho do Homem?"},
+  {"v": 14, "t": "Eles responderam: Uns, João Batista; outros, Elias; outros, Jeremias ou um dos profetas."},
+  {"v": 15, "t": "Disse-lhes ele: E vós, quem dizeis que eu sou?"},
+  {"v": 16, "t": "Respondendo Simão Pedro, disse: Tu és o Cristo, o Filho do Deus vivo."},
+  {"v": 17, "t": "Jesus lhe respondeu: Bem-aventurado és tu, Simão, filho de Jonas, porque não foi carne nem sangue que te revelou isso, mas meu Pai, que está nos céus.", "np": 1},
+  {"v": 18, "t": "E eu te digo que tu és Pedro, e sobre esta pedra edificarei a minha Igreja; e as portas do inferno não prevalecerão contra ela."},
+  {"v": 19, "t": "Eu te darei as chaves do Reino dos céus; e tudo o que ligares na terra será ligado nos céus, e tudo o que desligares na terra será desligado nos céus."},
+  {"v": 20, "t": "Então ordenou aos discípulos que a ninguém dissessem que ele era o Cristo.", "np": 1},
+  {"s": "O primeiro anúncio da Paixão"},
+  {"v": 21, "t": "Desde então começou Jesus a mostrar aos seus discípulos que era necessário que ele fosse a Jerusalém e sofresse muito da parte dos anciãos, dos sumos sacerdotes e dos escribas, e fosse morto, e ressuscitasse ao terceiro dia."},
+  {"v": 22, "t": "E Pedro, tomando-o à parte, começou a repreendê-lo, dizendo: Longe de ti, Senhor! Isso não te acontecerá."},
+  {"v": 23, "t": "Mas ele, voltando-se, disse a Pedro: Vai para trás de mim, Satanás! Tu me serves de escândalo, porque não pensas as coisas de Deus, mas as dos homens."},
+  {"s": "Tomar a cruz"},
+  {"v": 24, "t": "Então disse Jesus aos seus discípulos: Se alguém quer vir após mim, renuncie a si mesmo, tome a sua cruz e siga-me."},
+  {"v": 25, "t": "Porque quem quiser salvar a sua vida a perderá; mas quem perder a sua vida por causa de mim a encontrará."},
+  {"v": 26, "t": "Pois que aproveitará ao homem ganhar o mundo inteiro, se perder a sua alma? Ou que dará o homem em troca da sua alma?"},
+  {"v": 27, "t": "Porque o Filho do Homem há de vir na glória de seu Pai, com os seus anjos, e então retribuirá a cada um segundo as suas obras.", "np": 1},
+  {"v": 28, "t": "Em verdade vos digo: há alguns dos que aqui estão que não provarão a morte até que vejam o Filho do Homem vindo no seu Reino."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 13, "apos": "Filipe", "texto": "Cidade de população sobretudo pagã, no extremo norte, junto às nascentes do Jordão.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 18, "apos": "Pedro", "texto": "Em aramaico, a língua que Jesus falava, «Pedro» e «pedra» são a mesma palavra: Kefa.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 18, "apos": "inferno", "texto": "O lugar dos mortos. As portas eram a defesa das cidades.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n04", "v": 19, "apos": "chaves", "texto": "Sinal do administrador da casa do rei (Is 22,22).", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n05", "v": 19, "apos": "desligares", "texto": "Entre os judeus, «ligar» e «desligar» queria dizer proibir e permitir, e também excluir da comunidade e readmitir nela.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {},
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "mt-16-26-psyche",
+    "ref": "Mt 16,26",
+    "titulo": "Mt 16,26: «perder a sua alma» ou «perder a sua vida»?",
+    "contexto": "O grego usa a mesma palavra, *psyché*, nos versículos 25 e 26. No 25 a tradução diz «vida»; no 26, a de partida dizia «alma», como a Vulgata latina e a frase conhecida. A liturgia do Brasil diz «vida» nos dois. A escolha vale também para Mc 8,36-37.",
+    "opcoes": [
+     {"id": "a", "texto": "«Pois que aproveitará ao homem ganhar o mundo inteiro, se perder a sua alma?»", "nota": "A frase como os santos a citam; diz logo que se trata da salvação.", "recomendada": true},
+     {"id": "b", "texto": "«Pois que aproveitará ao homem ganhar o mundo inteiro, se perder a sua vida?»", "nota": "Como o lecionário; mostra a ligação com o versículo 25."}
+    ]
+   }
+  ]
+ }
+}
