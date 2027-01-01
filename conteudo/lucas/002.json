@@ -1,0 +1,110 @@
+{
+ "livro": "lucas",
+ "cap": 2,
+ "estado": "em preparo",
+ "atualizado": "2027-01-01",
+ "trechos": [
+  {"id": "1", "titulo": "O nascimento de Jesus", "de": 1},
+  {"id": "2", "titulo": "Os anjos e os pastores", "de": 8},
+  {"id": "3", "titulo": "O nome de Jesus", "de": 21},
+  {"id": "4", "titulo": "A apresentação no templo", "de": 22},
+  {"id": "5", "titulo": "O menino Jesus entre os doutores", "de": 41},
+  {"id": "6", "titulo": "A vida em Nazaré", "de": 51}
+ ],
+ "texto": [
+  {"s": "O nascimento de Jesus"},
+  {"v": 1, "t": "Naqueles dias, saiu um decreto de César Augusto para que se recenseasse toda a terra."},
+  {"v": 2, "t": "Este primeiro recenseamento foi feito quando Quirino era governador da Síria."},
+  {"v": 3, "t": "E todos iam recensear-se, cada um à sua cidade."},
+  {"v": 4, "t": "José também subiu da Galileia, da cidade de Nazaré, para a Judeia, à cidade de Davi, chamada Belém, por ser da casa e da família de Davi,"},
+  {"v": 5, "t": "para recensear-se com Maria, que estava desposada com ele e se achava grávida."},
+  {"v": 6, "t": "Enquanto estavam ali, completaram-se os dias de ela dar à luz,", "np": 1},
+  {"v": 7, "t": "e deu à luz o seu filho primogênito; envolveu-o em faixas e reclinou-o numa manjedoura, porque não havia lugar para eles na hospedaria."},
+  {"s": "Os anjos e os pastores"},
+  {"v": 8, "t": "Havia naquela região pastores que viviam nos campos e guardavam de noite os turnos de vigília junto ao seu rebanho."},
+  {"v": 9, "t": "Um anjo do Senhor apareceu junto deles, e a glória do Senhor os envolveu de luz, e temeram com grande temor."},
+  {"v": 10, "t": "O anjo disse a eles: Não temais; eis que eu vos anuncio uma grande alegria, que será para todo o povo:"},
+  {"v": 11, "t": "nasceu para vós hoje, na cidade de Davi, um Salvador, que é Cristo, o Senhor."},
+  {"v": 12, "t": "E isto vos servirá de sinal: encontrareis um recém-nascido envolto em faixas e deitado numa manjedoura."},
+  {"v": 13, "t": "De repente, juntou-se ao anjo uma multidão do exército celeste, que louvava a Deus, dizendo:", "np": 1},
+  {"v": 14, "t": "Glória a Deus nas alturas, e paz na terra aos homens do seu agrado."},
+  {"v": 15, "t": "Quando os anjos se retiraram deles para o céu, os pastores diziam uns aos outros: Vamos até Belém e vejamos o que aconteceu, o que o Senhor nos deu a conhecer.", "np": 1},
+  {"v": 16, "t": "Foram apressadamente e encontraram Maria, José e o recém-nascido deitado na manjedoura."},
+  {"v": 17, "t": "Ao verem, contaram o que se dissera a eles a respeito daquele menino."},
+  {"v": 18, "t": "E todos os que ouviram admiraram-se do que os pastores diziam."},
+  {"v": 19, "t": "Maria, porém, conservava todas essas coisas, meditando-as no seu coração."},
+  {"v": 20, "t": "Os pastores voltaram, glorificando e louvando a Deus por tudo o que tinham ouvido e visto, conforme se dissera a eles.", "np": 1},
+  {"s": "O nome de Jesus"},
+  {"v": 21, "t": "Quando se completaram os oito dias para a circuncisão do menino, foi chamado Jesus, nome que o anjo dissera antes de ele ser concebido no ventre."},
+  {"s": "A apresentação no templo"},
+  {"v": 22, "t": "Quando se completaram os dias da purificação deles, segundo a Lei de Moisés, levaram-no a Jerusalém para apresentá-lo ao Senhor,"},
+  {"v": 23, "t": "como está escrito na Lei do Senhor: Todo varão que abre o seio materno será chamado santo para o Senhor,"},
+  {"v": 24, "t": "e para oferecer em sacrifício, segundo o que se diz na Lei do Senhor, um par de rolas ou dois pombinhos."},
+  {"v": 25, "t": "E eis que havia em Jerusalém um homem chamado Simeão; era justo e piedoso, esperava a consolação de Israel, e o Espírito Santo estava sobre ele.", "np": 1},
+  {"v": 26, "t": "Fora revelado a ele pelo Espírito Santo que não veria a morte antes de ver o Cristo do Senhor."},
+  {"v": 27, "t": "Movido pelo Espírito, foi ao templo; e, quando os pais trouxeram o menino Jesus para cumprirem a seu respeito o costume da Lei,"},
+  {"v": 28, "t": "ele o tomou nos braços e bendisse a Deus, dizendo:"},
+  {"v": 29, "l": ["Agora, Senhor, deixas ir em paz o teu servo,", "segundo a tua palavra,"], "np": 1},
+  {"v": 30, "l": ["porque os meus olhos viram a tua salvação,"]},
+  {"v": 31, "l": ["que preparaste diante de todos os povos:"]},
+  {"v": 32, "l": ["luz para iluminar as nações", "e glória do teu povo Israel."]},
+  {"v": 33, "t": "Seu pai e sua mãe admiravam-se do que se dizia a respeito dele.", "np": 1},
+  {"v": 34, "t": "Simeão os abençoou e disse a Maria, sua mãe: Eis que este menino está posto para queda e reerguimento de muitos em Israel e como sinal de contradição"},
+  {"v": 35, "t": "— e uma espada traspassará a tua própria alma —, para que se revelem os pensamentos de muitos corações."},
+  {"v": 36, "t": "Havia também uma profetisa, Ana, filha de Fanuel, da tribo de Aser; era de idade muito avançada: vivera com o marido sete anos desde a sua virgindade", "np": 1},
+  {"v": 37, "t": "e, viúva, tinha chegado aos oitenta e quatro anos; não se afastava do templo, servindo a Deus noite e dia com jejuns e orações."},
+  {"v": 38, "t": "Chegando naquela mesma hora, louvava a Deus e falava do menino a todos os que esperavam a redenção de Jerusalém."},
+  {"v": 39, "t": "Quando cumpriram tudo segundo a Lei do Senhor, voltaram para a Galileia, para a sua cidade de Nazaré.", "np": 1},
+  {"v": 40, "t": "O menino crescia e fortalecia-se, cheio de sabedoria, e a graça de Deus estava sobre ele."},
+  {"s": "O menino Jesus entre os doutores"},
+  {"v": 41, "t": "Seus pais iam todos os anos a Jerusalém, para a festa da Páscoa."},
+  {"v": 42, "t": "Quando ele completou doze anos, subiram, segundo o costume da festa;"},
+  {"v": 43, "t": "terminados aqueles dias, ao voltarem, o menino Jesus ficou em Jerusalém, sem que os seus pais o soubessem."},
+  {"v": 44, "t": "Pensando que ele estava na caravana, caminharam um dia e procuravam-no entre os parentes e conhecidos;"},
+  {"v": 45, "t": "não o encontrando, voltaram a Jerusalém à sua procura."},
+  {"v": 46, "t": "Depois de três dias, encontraram-no no templo, sentado no meio dos doutores, ouvindo-os e interrogando-os;", "np": 1},
+  {"v": 47, "t": "e todos os que o ouviam pasmavam da sua inteligência e das suas respostas."},
+  {"v": 48, "t": "Ao vê-lo, ficaram atônitos, e sua mãe disse a ele: Filho, por que agiste assim conosco? Eis que teu pai e eu, aflitos, te procurávamos.", "np": 1},
+  {"v": 49, "t": "Ele respondeu: Por que me procuráveis? Não sabíeis que devo estar na casa de meu Pai?"},
+  {"v": 50, "t": "Mas eles não compreenderam a palavra que dissera a eles."},
+  {"s": "A vida em Nazaré"},
+  {"v": 51, "t": "Desceu com eles, foi para Nazaré e era submisso a eles. Sua mãe conservava todas essas coisas no coração."},
+  {"v": 52, "t": "E Jesus crescia em sabedoria, em estatura e em graça, diante de Deus e dos homens."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Augusto", "texto": "O primeiro imperador de Roma, que governou de 27 a.C. a 14 d.C.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 4, "apos": "Belém,", "texto": "Davi nasceu em Belém, e o profeta Miqueias tinha anunciado que dali sairia o chefe de Israel (Mq 5,1).", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 7, "apos": "primogênito;", "texto": "Título do primeiro filho, com os direitos e deveres que a Lei lhe dava. Não quer dizer que depois tenham nascido outros.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n04", "v": 14, "apos": "agrado.", "texto": "Com o canto dos anjos começa o Glória da Missa.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n05", "v": 22, "apos": "purificação", "texto": "Quarenta dias depois do nascimento de um menino, a mãe se purificava com um sacrifício (Lv 12,2-8).", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n06", "v": 23, "apos": "Senhor,", "texto": "O primeiro filho pertencia a Deus e era resgatado, em memória da noite em que os primogênitos de Israel foram poupados no Egito (Ex 13,12-15).", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n07", "v": 24, "apos": "pombinhos.", "texto": "Era a oferta dos pobres, que não podiam dar um cordeiro (Lv 12,8).", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n08", "v": 25, "apos": "Israel,", "texto": "A vinda do Messias.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n09", "v": 42, "apos": "anos,", "texto": "Por volta dos treze anos, o menino judeu passava a ser obrigado a cumprir a Lei.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {},
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "lc-2-14-do-seu-agrado",
+    "ref": "Lc 2,14",
+    "titulo": "Lc 2,14: «homens do seu agrado» ou «homens por ele amados»?",
+    "contexto": "O grego diz «homens da benevolência», isto é, aqueles em quem Deus põe o seu agrado. O Glória da Missa no Brasil e o lecionário dizem «por ele amados». Os Padres latinos leem «homens de boa vontade».",
+    "opcoes": [
+     {"id": "a", "texto": "«Glória a Deus nas alturas, e paz na terra aos homens do seu agrado.»", "nota": "Mais perto do grego.", "recomendada": true},
+     {"id": "b", "texto": "«Glória a Deus nas alturas, e paz na terra aos homens por ele amados.»", "nota": "Como se reza na Missa."}
+    ]
+   },
+   {
+    "id": "lc-2-49-casa-de-meu-pai",
+    "ref": "Lc 2,49",
+    "titulo": "Lc 2,49: «na casa de meu Pai» ou «nas coisas de meu Pai»?",
+    "contexto": "O grego diz só «nas de meu Pai», e cabem os dois sentidos. A expressão era comum para «na casa de», e José e Maria procuravam onde ele estava. A Vulgata traduz «nas coisas de meu Pai», e assim leem os Padres latinos.",
+    "opcoes": [
+     {"id": "a", "texto": "«Não sabíeis que devo estar na casa de meu Pai?»", "nota": "Como o lecionário. Responde à procura dos pais.", "recomendada": true},
+     {"id": "b", "texto": "«Não sabíeis que devo estar nas coisas de meu Pai?»", "nota": "Como a Vulgata. Fala da missão de Jesus."}
+    ]
+   }
+  ]
+ }
+}
