@@ -1,0 +1,90 @@
+{
+ "livro": "lucas",
+ "cap": 10,
+ "estado": "em preparo",
+ "atualizado": "2027-01-01",
+ "trechos": [
+  {"id": "1", "titulo": "A missão dos setenta e dois", "de": 1},
+  {"id": "2", "titulo": "A volta dos setenta e dois", "de": 17},
+  {"id": "3", "titulo": "O louvor de Jesus ao Pai", "de": 21},
+  {"id": "4", "titulo": "O bom samaritano", "de": 25},
+  {"id": "5", "titulo": "Marta e Maria", "de": 38}
+ ],
+ "texto": [
+  {"s": "A missão dos setenta e dois"},
+  {"v": 1, "t": "Depois disso, designou o Senhor outros setenta e dois e enviou-os dois a dois adiante de si, a toda cidade e lugar aonde ele havia de ir."},
+  {"v": 2, "t": "E dizia-lhes: A messe é grande, mas os trabalhadores são poucos. Rogai, pois, ao Senhor da messe que envie trabalhadores para a sua messe."},
+  {"v": 3, "t": "Ide; eis que vos envio como cordeiros no meio de lobos.", "np": 1},
+  {"v": 4, "t": "Não leveis bolsa, nem alforje, nem sandálias; e a ninguém saudeis pelo caminho."},
+  {"v": 5, "t": "Em qualquer casa em que entrardes, dizei primeiro: Paz a esta casa.", "np": 1},
+  {"v": 6, "t": "E, se ali houver um filho da paz, a vossa paz repousará sobre ele; se não, voltará para vós."},
+  {"v": 7, "t": "Ficai na mesma casa, comendo e bebendo do que tiverem, porque o trabalhador é digno do seu salário. Não passeis de casa em casa."},
+  {"v": 8, "t": "E, em qualquer cidade em que entrardes e vos receberem, comei o que vos puserem diante", "np": 1},
+  {"v": 9, "t": "e curai os enfermos que nela houver, e dizei-lhes: Está próximo de vós o Reino de Deus."},
+  {"v": 10, "t": "Mas, em qualquer cidade em que entrardes e não vos receberem, saindo pelas suas praças, dizei:"},
+  {"v": 11, "t": "Até o pó da vossa cidade, que se nos pegou aos pés, sacudimos contra vós; sabei, contudo, isto: está próximo o Reino de Deus."},
+  {"v": 12, "t": "Digo-vos que naquele dia haverá menos rigor para Sodoma do que para aquela cidade."},
+  {"v": 13, "t": "Ai de ti, Corazin! Ai de ti, Betsaida! Porque, se em Tiro e Sidônia se tivessem feito os milagres que em vós se fizeram, há muito, sentadas em cilício e cinza, teriam feito penitência.", "np": 1},
+  {"v": 14, "t": "Contudo, no juízo haverá menos rigor para Tiro e Sidônia do que para vós."},
+  {"v": 15, "t": "E tu, Cafarnaum, acaso serás elevada até o céu? Até ao abismo descerás."},
+  {"v": 16, "t": "Quem vos ouve, a mim me ouve; e quem vos rejeita, a mim me rejeita; e quem me rejeita, rejeita aquele que me enviou.", "np": 1},
+  {"s": "A volta dos setenta e dois"},
+  {"v": 17, "t": "Voltaram os setenta e dois com alegria, dizendo: Senhor, até os demônios se nos submetem em teu nome."},
+  {"v": 18, "t": "E ele lhes disse: Eu via Satanás cair do céu como um raio."},
+  {"v": 19, "t": "Eis que vos dei poder de pisar sobre serpentes e escorpiões, e sobre todo o poder do inimigo; e nada vos fará dano."},
+  {"v": 20, "t": "Contudo, não vos alegreis porque os espíritos se vos submetem; alegrai-vos antes porque os vossos nomes estão escritos nos céus."},
+  {"s": "O louvor de Jesus ao Pai"},
+  {"v": 21, "t": "Naquela hora, exultou no Espírito Santo e disse: Eu te louvo, Pai, Senhor do céu e da terra, porque escondeste estas coisas aos sábios e prudentes e as revelaste aos pequeninos. Sim, Pai, porque assim foi do teu agrado."},
+  {"v": 22, "t": "Tudo me foi entregue por meu Pai; e ninguém conhece quem é o Filho senão o Pai, nem quem é o Pai senão o Filho, e aquele a quem o Filho o quiser revelar."},
+  {"v": 23, "t": "E, voltando-se para os discípulos, disse em particular: Bem-aventurados os olhos que veem o que vós vedes.", "np": 1},
+  {"v": 24, "t": "Porque eu vos digo que muitos profetas e reis desejaram ver o que vós vedes, e não viram; e ouvir o que ouvis, e não ouviram."},
+  {"s": "O bom samaritano"},
+  {"v": 25, "t": "E eis que um doutor da lei se levantou, para o pôr à prova, dizendo: Mestre, que farei para herdar a vida eterna?"},
+  {"v": 26, "t": "E ele lhe disse: Que está escrito na lei? Como lês?"},
+  {"v": 27, "t": "Ele respondeu: Amarás o Senhor teu Deus de todo o teu coração, de toda a tua alma, com todas as tuas forças e com todo o teu entendimento; e ao teu próximo como a ti mesmo."},
+  {"v": 28, "t": "Disse-lhe Jesus: Respondeste corretamente; faze isso e viverás."},
+  {"v": 29, "t": "Mas ele, querendo justificar-se, disse a Jesus: E quem é o meu próximo?", "np": 1},
+  {"v": 30, "t": "Tomando a palavra, Jesus disse: Um homem descia de Jerusalém para Jericó e caiu nas mãos de salteadores, que o despojaram, o espancaram e foram embora, deixando-o meio morto."},
+  {"v": 31, "t": "Por acaso, descia um sacerdote por aquele caminho e, vendo-o, passou ao largo."},
+  {"v": 32, "t": "Do mesmo modo, um levita, chegando àquele lugar e vendo-o, passou ao largo."},
+  {"v": 33, "t": "Mas um samaritano, que ia de viagem, chegou perto dele e, vendo-o, compadeceu-se;", "np": 1},
+  {"v": 34, "t": "e, aproximando-se, atou-lhe as feridas, deitando nelas azeite e vinho; e, pondo-o sobre a sua própria montaria, levou-o a uma hospedaria e cuidou dele."},
+  {"v": 35, "t": "No dia seguinte, tirou dois denários, deu-os ao hospedeiro e disse: Cuida dele; e o que gastares a mais, eu te pagarei quando voltar."},
+  {"v": 36, "t": "Qual destes três te parece ter sido o próximo daquele que caiu nas mãos dos salteadores?", "np": 1},
+  {"v": 37, "t": "Ele disse: Aquele que usou de misericórdia para com ele. E Jesus lhe disse: Vai e faze tu o mesmo."},
+  {"s": "Marta e Maria"},
+  {"v": 38, "t": "Enquanto iam de caminho, entrou ele numa aldeia; e certa mulher, chamada Marta, o recebeu em sua casa."},
+  {"v": 39, "t": "Tinha ela uma irmã chamada Maria, a qual, sentada aos pés do Senhor, ouvia a sua palavra."},
+  {"v": 40, "t": "Marta, porém, andava ocupada com muito serviço. Aproximando-se, disse: Senhor, não te importa que minha irmã me deixe servir sozinha? Dize-lhe, pois, que me ajude.", "np": 1},
+  {"v": 41, "t": "Respondendo, disse-lhe o Senhor: Marta, Marta, andas inquieta e te preocupas com muitas coisas;"},
+  {"v": 42, "t": "mas uma só é necessária. Maria escolheu a melhor parte, que não lhe será tirada."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "setenta e dois", "texto": "Alguns manuscritos dizem «setenta». É o número das nações da terra em Gn 10.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 4, "apos": "caminho.", "texto": "As saudações no Oriente eram demoradas. Eliseu deu a mesma ordem ao seu servo (2Rs 4,29).", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 6, "apos": "filho da paz,", "texto": "Modo hebraico de dizer: alguém que acolhe a paz.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n04", "v": 12, "apos": "Sodoma", "texto": "Cidade destruída por causa dos seus pecados (Gn 19).", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n05", "v": 13, "apos": "Sidônia", "texto": "Cidades pagãs da costa, ao norte da Galileia.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n06", "v": 27, "apos": "mesmo.", "texto": "Dt 6,5; Lv 19,18.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n07", "v": 30, "apos": "Jericó", "texto": "A estrada desce cerca de mil metros, por uma região deserta.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n08", "v": 32, "apos": "levita,", "texto": "Os levitas ajudavam os sacerdotes no serviço do templo.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n09", "v": 33, "apos": "samaritano,", "texto": "Judeus e samaritanos não se davam (Jo 4,9).", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n10", "v": 35, "apos": "denários,", "texto": "O pagamento de dois dias de trabalho.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n11", "v": 39, "apos": "pés", "texto": "Era o lugar do discípulo diante do mestre (At 22,3).", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {},
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "lc-10-42-uma-so-e-necessaria",
+    "ref": "Lc 10,42",
+    "titulo": "Lc 10,42: «uma só é necessária» ou «poucas são necessárias, ou uma só»?",
+    "contexto": "Os manuscritos se dividem. A Vulgata e a Nova Vulgata trazem «uma só é necessária», e assim leem os Padres latinos. O texto grego que seguimos traz «poucas são necessárias, ou uma só».",
+    "opcoes": [
+     {"id": "a", "texto": "«mas uma só é necessária.»", "nota": "Como a Nova Vulgata.", "recomendada": true},
+     {"id": "b", "texto": "«mas poucas são necessárias, ou uma só.»", "nota": "Como outros manuscritos antigos."}
+    ]
+   }
+  ]
+ }
+}
