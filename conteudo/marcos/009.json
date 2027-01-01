@@ -1,0 +1,91 @@
+{
+ "livro": "marcos",
+ "cap": 9,
+ "estado": "em preparo",
+ "atualizado": "2027-01-01",
+ "trechos": [
+  {"id": "1", "titulo": "A transfiguração", "de": 1},
+  {"id": "2", "titulo": "O menino possesso e a oração do pai", "de": 14},
+  {"id": "3", "titulo": "O segundo anúncio da Paixão; quem é o maior", "de": 30},
+  {"id": "4", "titulo": "Quem não é contra nós é por nós", "de": 38},
+  {"id": "5", "titulo": "O escândalo, a geena e o sal", "de": 42}
+ ],
+ "texto": [
+  {"s": "A transfiguração"},
+  {"v": 1, "t": "E dizia-lhes: Em verdade vos digo: há alguns dos que aqui estão que não provarão a morte até que vejam o Reino de Deus vindo com poder."},
+  {"v": 2, "t": "Seis dias depois, Jesus tomou consigo Pedro, Tiago e João e os levou, a sós, à parte, a um monte alto; e transfigurou-se diante deles.", "np": 1},
+  {"v": 3, "t": "E as suas vestes tornaram-se resplandecentes, de uma brancura tal, que nenhum lavandeiro na terra as poderia branquear assim."},
+  {"v": 4, "t": "E apareceu-lhes Elias com Moisés, e falavam com Jesus."},
+  {"v": 5, "t": "Tomando a palavra, Pedro disse a Jesus: Rabi, é bom estarmos aqui; façamos três tendas: uma para ti, uma para Moisés e uma para Elias."},
+  {"v": 6, "t": "Pois não sabia o que dizer, porque estavam tomados de medo."},
+  {"v": 7, "t": "E veio uma nuvem que os cobriu com a sua sombra; e da nuvem saiu uma voz: Este é o meu Filho amado; escutai-o."},
+  {"v": 8, "t": "E, de repente, olhando ao redor, já não viram ninguém consigo, senão Jesus sozinho."},
+  {"v": 9, "t": "E, ao descerem do monte, ordenou-lhes que a ninguém contassem o que tinham visto, senão quando o Filho do Homem tivesse ressuscitado dos mortos.", "np": 1},
+  {"v": 10, "t": "Eles guardaram a palavra, discutindo entre si o que seria ressuscitar dos mortos."},
+  {"v": 11, "t": "E o interrogavam, dizendo: Por que dizem os escribas que primeiro é necessário que venha Elias?", "np": 1},
+  {"v": 12, "t": "Ele lhes disse: Elias, vindo primeiro, restaura todas as coisas; e como está escrito do Filho do Homem, que há de sofrer muito e ser desprezado?"},
+  {"v": 13, "t": "Mas eu vos digo que Elias já veio, e fizeram com ele tudo o que quiseram, como dele está escrito."},
+  {"s": "O menino possesso e a oração do pai"},
+  {"v": 14, "t": "E, chegando junto dos discípulos, viram grande multidão ao redor deles, e escribas que discutiam com eles."},
+  {"v": 15, "t": "E logo toda a multidão, ao vê-lo, ficou admirada e, correndo, o saudava."},
+  {"v": 16, "t": "E perguntou-lhes: De que discutis com eles?"},
+  {"v": 17, "t": "E um da multidão lhe respondeu: Mestre, trouxe-te o meu filho, que tem um espírito mudo;"},
+  {"v": 18, "t": "e, onde quer que o apanhe, lança-o por terra, e ele espuma, range os dentes e fica rígido. E disse aos teus discípulos que o expulsassem, e não puderam."},
+  {"v": 19, "t": "Ele lhes respondeu: Ó geração incrédula! Até quando estarei convosco? Até quando vos suportarei? Trazei-o a mim."},
+  {"v": 20, "t": "E trouxeram-no. Ao vê-lo, logo o espírito o convulsionou; e, caindo por terra, rolava, espumando.", "np": 1},
+  {"v": 21, "t": "E perguntou ao pai: Há quanto tempo lhe acontece isso? Ele disse: Desde a infância;"},
+  {"v": 22, "t": "e muitas vezes o lançou no fogo e na água, para o matar. Mas, se podes alguma coisa, ajuda-nos, compadecido de nós."},
+  {"v": 23, "t": "Jesus lhe disse: Se podes! Tudo é possível ao que crê."},
+  {"v": 24, "t": "Logo o pai do menino exclamou, dizendo: Creio; ajuda a minha incredulidade."},
+  {"v": 25, "t": "Vendo Jesus que a multidão acorria, repreendeu o espírito imundo, dizendo: Espírito mudo e surdo, eu te ordeno: sai dele e não entres mais nele.", "np": 1},
+  {"v": 26, "t": "E, gritando e convulsionando-o muito, saiu; e o menino ficou como morto, de modo que muitos diziam: Morreu."},
+  {"v": 27, "t": "Mas Jesus, tomando-o pela mão, o levantou, e ele pôs-se de pé."},
+  {"v": 28, "t": "E, quando entrou em casa, os seus discípulos lhe perguntavam em particular: Por que não pudemos nós expulsá-lo?", "np": 1},
+  {"v": 29, "t": "E ele lhes disse: Esta casta não pode sair de modo algum, senão pela oração."},
+  {"s": "O segundo anúncio da Paixão; quem é o maior"},
+  {"v": 30, "t": "Saindo dali, atravessavam a Galileia; e ele não queria que ninguém o soubesse,"},
+  {"v": 31, "t": "pois ensinava os seus discípulos e lhes dizia: O Filho do Homem será entregue nas mãos dos homens, e o matarão; e, morto, depois de três dias ressuscitará."},
+  {"v": 32, "t": "Mas eles não entendiam essa palavra e temiam interrogá-lo."},
+  {"v": 33, "t": "E vieram a Cafarnaum. Estando em casa, perguntava-lhes: De que discutíeis pelo caminho?", "np": 1},
+  {"v": 34, "t": "Mas eles calavam-se, pois pelo caminho tinham discutido entre si sobre quem era o maior."},
+  {"v": 35, "t": "E, sentando-se, chamou os Doze e disse-lhes: Se alguém quer ser o primeiro, seja o último de todos e o servo de todos."},
+  {"v": 36, "t": "E, tomando uma criança, colocou-a no meio deles e, abraçando-a, disse-lhes:", "np": 1},
+  {"v": 37, "t": "Quem receber em meu nome uma destas crianças, a mim me recebe; e quem a mim me receber, não recebe a mim, mas àquele que me enviou."},
+  {"s": "Quem não é contra nós é por nós"},
+  {"v": 38, "t": "Disse-lhe João: Mestre, vimos alguém que expulsava demônios em teu nome, e o proibimos, porque não nos segue."},
+  {"v": 39, "t": "Mas Jesus disse: Não o proibais, porque ninguém há que faça um milagre em meu nome e logo possa falar mal de mim."},
+  {"v": 40, "t": "Pois quem não é contra nós é por nós."},
+  {"v": 41, "t": "Porque quem vos der de beber um copo de água em meu nome, por serdes de Cristo, em verdade vos digo: não perderá a sua recompensa."},
+  {"s": "O escândalo, a geena e o sal"},
+  {"v": 42, "t": "E quem escandalizar um destes pequeninos que creem em mim, melhor seria para ele que lhe pendurassem ao pescoço uma pedra de moinho e o lançassem no mar."},
+  {"v": 43, "t": "E, se a tua mão te escandaliza, corta-a: é melhor para ti entrar na vida aleijado do que, tendo duas mãos, ir para a geena, para o fogo inextinguível.", "np": 1},
+  {"v": 45, "t": "E, se o teu pé te escandaliza, corta-o: é melhor para ti entrar na vida coxo do que, tendo dois pés, ser lançado na geena."},
+  {"v": 47, "t": "E, se o teu olho te escandaliza, arranca-o: é melhor para ti entrar com um só olho no Reino de Deus do que, tendo dois olhos, ser lançado na geena,"},
+  {"v": 48, "t": "onde o seu verme não morre e o fogo não se apaga."},
+  {"v": 49, "t": "Porque cada um será salgado com fogo.", "np": 1},
+  {"v": 50, "t": "Bom é o sal; mas, se o sal se tornar insípido, com que o temperareis? Tende sal em vós mesmos e vivei em paz uns com os outros."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 4, "apos": "Moisés,", "texto": "Moisés representa a Lei, e Elias, os Profetas.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 5, "apos": "tendas:", "texto": "Na festa das Tendas, o povo morava em cabanas de ramos, em memória dos anos no deserto.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 13, "apos": "veio,", "texto": "Jesus fala de João Batista (Mt 17,13).", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n04", "v": 43, "apos": "aleijado", "texto": "Outras Bíblias trazem aqui os versículos 44 e 46, que repetem o 48. Eles faltam nos manuscritos mais antigos, e por isso a numeração salta.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n05", "v": 43, "apos": "geena,", "texto": "Vale ao sul de Jerusalém, onde se tinham queimado crianças em sacrifício aos ídolos. O nome passou a designar o inferno.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n06", "v": 49, "apos": "fogo.", "texto": "Toda oferta levada ao altar era salgada antes de ir ao fogo (Lv 2,13).", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {},
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "mc-9-29-oracao",
+    "ref": "Mc 9,29",
+    "titulo": "Mc 9,29: «senão pela oração» ou «senão pela oração e pelo jejum»?",
+    "contexto": "A maior parte dos manuscritos gregos, a Vulgata latina e os Padres leem «pela oração e pelo jejum». Dois dos mais antigos param em «oração», e com eles a edição do grego que seguimos, a Nova Vulgata e a liturgia do Brasil.",
+    "opcoes": [
+     {"id": "a", "texto": "«Esta casta não pode sair de modo algum, senão pela oração.»", "nota": "Como o grego que seguimos e a Missa.", "recomendada": true},
+     {"id": "b", "texto": "«Esta casta não pode sair de modo algum, senão pela oração e pelo jejum.»", "nota": "A frase como os santos a citam."}
+    ]
+   }
+  ]
+ }
+}
