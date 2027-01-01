@@ -1,0 +1,42 @@
+{
+ "livro": "marcos",
+ "cap": 16,
+ "estado": "em preparo",
+ "atualizado": "2027-01-01",
+ "trechos": [
+  {"id": "1", "titulo": "A ressurreição", "de": 1},
+  {"id": "2", "titulo": "As aparições do Ressuscitado", "de": 9},
+  {"id": "3", "titulo": "O envio e a ascensão", "de": 15}
+ ],
+ "texto": [
+  {"s": "A ressurreição"},
+  {"v": 1, "t": "Passado o sábado, Maria Madalena, Maria, mãe de Tiago, e Salomé compraram aromas para irem ungi-lo."},
+  {"v": 2, "t": "E, muito cedo, no primeiro dia da semana, foram ao sepulcro, ao nascer do sol."},
+  {"v": 3, "t": "E diziam umas às outras: Quem nos rolará a pedra da entrada do sepulcro?"},
+  {"v": 4, "t": "Mas, levantando os olhos, viram que a pedra já tinha sido rolada; e era muito grande."},
+  {"v": 5, "t": "E, entrando no sepulcro, viram um jovem sentado do lado direito, vestido com uma túnica branca, e ficaram assustadas.", "np": 1},
+  {"v": 6, "t": "Ele disse-lhes: Não vos assusteis! Procurais Jesus de Nazaré, o crucificado. Ressuscitou, não está aqui; eis o lugar onde o puseram."},
+  {"v": 7, "t": "Mas ide dizer aos seus discípulos e a Pedro: Ele vai à vossa frente para a Galileia; lá o vereis, como vos disse."},
+  {"v": 8, "t": "Elas saíram e fugiram do sepulcro, porque estavam tomadas de tremor e espanto; e não disseram nada a ninguém, porque tinham medo.", "np": 1},
+  {"s": "As aparições do Ressuscitado"},
+  {"v": 9, "t": "Tendo ressuscitado de manhã, no primeiro dia da semana, apareceu primeiro a Maria Madalena, da qual tinha expulsado sete demônios."},
+  {"v": 10, "t": "Ela foi anunciá-lo aos que tinham estado com ele, os quais estavam de luto e chorando."},
+  {"v": 11, "t": "Eles, ouvindo que vivia e que tinha sido visto por ela, não acreditaram."},
+  {"v": 12, "t": "Depois disso, apareceu com outra aparência a dois deles, que iam a caminho do campo.", "np": 1},
+  {"v": 13, "t": "E estes foram anunciá-lo aos outros; mas também nestes não acreditaram."},
+  {"v": 14, "t": "Por fim, apareceu aos Onze, quando estavam à mesa, e censurou-lhes a incredulidade e a dureza de coração, porque não tinham acreditado nos que o tinham visto ressuscitado.", "np": 1},
+  {"s": "O envio e a ascensão"},
+  {"v": 15, "t": "E disse-lhes: Ide pelo mundo inteiro e anunciai o Evangelho a toda criatura."},
+  {"v": 16, "t": "Quem crer e for batizado será salvo; quem não crer será condenado."},
+  {"v": 17, "t": "Estes são os sinais que acompanharão os que crerem: em meu nome expulsarão demônios, falarão línguas novas,"},
+  {"v": 18, "t": "pegarão em serpentes e, se beberem algum veneno mortal, não lhes fará mal; imporão as mãos sobre os doentes, e eles ficarão curados."},
+  {"v": 19, "t": "E o Senhor Jesus, depois de lhes ter falado, foi elevado ao céu e sentou-se à direita de Deus.", "np": 1},
+  {"v": 20, "t": "E eles partiram e pregaram por toda parte, e o Senhor agia com eles e confirmava a palavra com os sinais que a acompanhavam."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "ungi-lo.", "texto": "Ungir o corpo com perfumes fazia parte da sepultura. Na sexta-feira, não houvera tempo.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 2, "apos": "semana,", "texto": "O domingo: para os judeus, a semana começava depois do sábado.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 8, "apos": "medo.", "texto": "Nota do tradutor: os manuscritos mais antigos terminam aqui. Os versículos 9 a 20 faltam neles, mas a Igreja os recebe como Escritura inspirada.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {}
+}
