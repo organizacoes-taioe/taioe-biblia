@@ -13,6 +13,7 @@ grupos copiados abaixo (originais e `PEDIDO.md` em `pesquisa/cache/marcos/relato
 - **Inteiros, por perícope**: Agostinho, sermões 95–97; Gregório Magno, homilias 21 e 29; Crisólogo, Beda, Máximo, Bernardo.
 - **Não conferido**: miolo não lido, OCR sem correção; na Glosa (PL 114) muitos arquivos medem mais Mateus ou Lucas (lemas comuns); Maldonado 5 mede o 6; santos, Papas, Catecismo e Escrivá
   entraram pela sigla, sem medida contra os paralelos; Trento e Vaticano I de memória. Jerônimo, *Tractatus in Marci evangelium*: fora do cache, só pista.
+- **Jerônimo, *Tractatus in Marci evangelium*: achado em 01/01/2027** (Morin, *Anecdota Maredsolana* III, 2, OCR): `pesquisa/cache/marcos-1-5/antigos-a/anecdotamaredsol03unse.txt`; a homilia sobre Mc 5,30-43 começa perto da linha 31200, e há outras sobre Mc 8, 9 e 11.
 
 ---
 
