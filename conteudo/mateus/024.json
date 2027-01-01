@@ -1,0 +1,93 @@
+{
+ "livro": "mateus",
+ "cap": 24,
+ "estado": "em preparo",
+ "atualizado": "2027-01-01",
+ "trechos": [
+  {"id": "1", "titulo": "O princípio das dores", "de": 1},
+  {"id": "2", "titulo": "A grande tribulação", "de": 15},
+  {"id": "3", "titulo": "A vinda do Filho do Homem", "de": 29},
+  {"id": "4", "titulo": "Vigiai", "de": 37},
+  {"id": "5", "titulo": "O servo fiel e prudente", "de": 45}
+ ],
+ "texto": [
+  {"s": "O princípio das dores"},
+  {"v": 1, "t": "Jesus saiu do templo e ia-se embora, quando se aproximaram dele os seus discípulos para lhe mostrarem as construções do templo."},
+  {"v": 2, "t": "Mas ele lhes disse: Vedes tudo isto? Em verdade vos digo: não ficará aqui pedra sobre pedra que não seja derrubada."},
+  {"v": 3, "t": "Estando ele sentado no monte das Oliveiras, aproximaram-se dele os discípulos em particular, dizendo: Dize-nos quando acontecerão essas coisas, e qual será o sinal da tua vinda e do fim do mundo.", "np": 1},
+  {"v": 4, "t": "Jesus respondeu-lhes: Cuidado para que ninguém vos engane."},
+  {"v": 5, "t": "Porque muitos virão em meu nome, dizendo: Eu sou o Cristo; e enganarão a muitos."},
+  {"v": 6, "t": "Ouvireis falar de guerras e de rumores de guerras; cuidado, não vos alarmeis; porque é necessário que isso aconteça, mas ainda não é o fim."},
+  {"v": 7, "t": "Porque se levantará nação contra nação e reino contra reino; e haverá fomes e terremotos em vários lugares."},
+  {"v": 8, "t": "Mas tudo isso é o princípio das dores."},
+  {"v": 9, "t": "Então vos entregarão à tribulação e vos matarão; e sereis odiados por todas as nações por causa do meu nome.", "np": 1},
+  {"v": 10, "t": "Nesse tempo, muitos tropeçarão, hão de trair-se uns aos outros e odiar-se mutuamente."},
+  {"v": 11, "t": "E surgirão muitos falsos profetas, e enganarão a muitos."},
+  {"v": 12, "t": "E, por se multiplicar a iniquidade, esfriará a caridade de muitos."},
+  {"v": 13, "t": "Mas quem perseverar até o fim, esse será salvo."},
+  {"v": 14, "t": "E este Evangelho do Reino será anunciado em todo o mundo, em testemunho a todas as nações; e então virá o fim."},
+  {"s": "A grande tribulação"},
+  {"v": 15, "t": "Quando, pois, virdes a abominação da desolação, de que falou o profeta Daniel, instalada no lugar santo — quem lê, entenda —,"},
+  {"v": 16, "t": "então os que estiverem na Judeia fujam para os montes;"},
+  {"v": 17, "t": "quem estiver no terraço não desça para tirar o que houver em sua casa;"},
+  {"v": 18, "t": "e quem estiver no campo não volte atrás para buscar o seu manto."},
+  {"v": 19, "t": "Ai das que estiverem grávidas e das que amamentarem naqueles dias!"},
+  {"v": 20, "t": "Orai para que a vossa fuga não aconteça no inverno nem em dia de sábado."},
+  {"v": 21, "t": "Porque haverá então grande tribulação, como nunca houve desde o princípio do mundo até agora, nem jamais haverá."},
+  {"v": 22, "t": "E, se aqueles dias não fossem abreviados, ninguém se salvaria; mas, por causa dos escolhidos, serão abreviados aqueles dias."},
+  {"v": 23, "t": "Então, se alguém vos disser: Eis aqui o Cristo!, ou: Ei-lo ali!, não acrediteis.", "np": 1},
+  {"v": 24, "t": "Porque surgirão falsos cristos e falsos profetas, e farão grandes sinais e prodígios, para enganar, se possível, até os escolhidos."},
+  {"v": 25, "t": "Eis que vos predisse isso."},
+  {"v": 26, "t": "Se, pois, vos disserem: Eis que ele está no deserto!, não saiais; Eis que ele está nos aposentos!, não acrediteis."},
+  {"v": 27, "t": "Porque, como o relâmpago sai do oriente e se mostra até o ocidente, assim será a vinda do Filho do Homem."},
+  {"v": 28, "t": "Onde estiver o cadáver, ali se ajuntarão as águias."},
+  {"s": "A vinda do Filho do Homem"},
+  {"v": 29, "t": "Logo depois da tribulação daqueles dias, o sol escurecerá, a lua não dará a sua claridade, as estrelas cairão do céu e as potências dos céus serão abaladas."},
+  {"v": 30, "t": "Então aparecerá no céu o sinal do Filho do Homem; e então todas as tribos da terra se lamentarão e verão o Filho do Homem vindo sobre as nuvens do céu, com poder e grande glória."},
+  {"v": 31, "t": "E ele enviará os seus anjos com trombeta de grande som, e eles reunirão os seus escolhidos dos quatro ventos, de uma extremidade dos céus à outra."},
+  {"v": 32, "t": "Aprendei da figueira esta parábola: quando o seu ramo se torna tenro e brotam as folhas, sabeis que o verão está próximo.", "np": 1},
+  {"v": 33, "t": "Assim também vós, quando virdes todas estas coisas, sabei que ele está próximo, às portas."},
+  {"v": 34, "t": "Em verdade vos digo: não passará esta geração sem que todas estas coisas aconteçam."},
+  {"v": 35, "t": "O céu e a terra passarão, mas as minhas palavras não passarão."},
+  {"v": 36, "t": "Quanto àquele dia e àquela hora, ninguém sabe, nem os anjos dos céus, nem o Filho, mas somente o Pai.", "np": 1},
+  {"s": "Vigiai"},
+  {"v": 37, "t": "Como foram os dias de Noé, assim será a vinda do Filho do Homem."},
+  {"v": 38, "t": "Pois, como nos dias anteriores ao dilúvio comiam e bebiam, casavam-se e davam-se em casamento, até o dia em que Noé entrou na arca,"},
+  {"v": 39, "t": "e não perceberam nada até que veio o dilúvio e os levou a todos, assim será também a vinda do Filho do Homem."},
+  {"v": 40, "t": "Então estarão dois no campo: um será tomado, e o outro deixado."},
+  {"v": 41, "t": "Duas mulheres estarão moendo no moinho: uma será tomada, e a outra deixada."},
+  {"v": 42, "t": "Vigiai, pois, porque não sabeis em que dia virá o vosso Senhor.", "np": 1},
+  {"v": 43, "t": "Mas sabei isto: se o dono da casa soubesse em que vigília viria o ladrão, vigiaria e não deixaria arrombar a sua casa."},
+  {"v": 44, "t": "Por isso, estai também vós preparados, porque na hora em que não pensais virá o Filho do Homem."},
+  {"s": "O servo fiel e prudente"},
+  {"v": 45, "t": "Quem é, pois, o servo fiel e prudente, a quem o senhor pôs à frente da sua criadagem, para lhes dar o alimento a seu tempo?"},
+  {"v": 46, "t": "Feliz aquele servo que o seu senhor, ao chegar, encontrar procedendo assim!"},
+  {"v": 47, "t": "Em verdade vos digo que o porá à frente de todos os seus bens."},
+  {"v": 48, "t": "Mas, se aquele servo mau disser no seu coração: O meu senhor demora,"},
+  {"v": 49, "t": "e começar a espancar os seus companheiros, e a comer e beber com os bêbados,"},
+  {"v": 50, "t": "virá o senhor daquele servo no dia em que não o espera e na hora que não sabe,"},
+  {"v": 51, "t": "e o partirá ao meio, e lhe dará a sorte dos hipócritas: ali haverá pranto e ranger de dentes."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 2, "apos": "derrubada.", "texto": "Os romanos destruíram o templo no ano 70.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 8, "apos": "dores", "texto": "As dores do parto.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 15, "apos": "desolação", "texto": "No livro de Daniel, é o altar pagão que o rei Antíoco mandou pôr no templo de Jerusalém, em 167 antes de Cristo.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n04", "v": 17, "apos": "terraço", "texto": "O teto plano da casa, a que se subia por uma escada do lado de fora.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n05", "v": 20, "apos": "sábado", "texto": "No sábado, os judeus só podiam andar uma distância curta.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {},
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "mt-24-28-aetoi",
+    "ref": "Mt 24,28",
+    "titulo": "Mt 24,28: «as águias» ou «os abutres»?",
+    "contexto": "O grego diz «águias», a palavra de Jó 39,27-30 («onde há cadáveres, ali está ela»). Os Padres leem nessas águias os santos reunidos em volta de Cristo. A ave que se junta em volta de um cadáver é o abutre, e assim traduzia o texto de partida. A escolha vale também para Lc 17,37.",
+    "opcoes": [
+     {"id": "a", "texto": "«Onde estiver o cadáver, ali se ajuntarão as águias.»", "nota": "Como o grego, a Vulgata e os Padres.", "recomendada": true},
+     {"id": "b", "texto": "«Onde estiver o cadáver, ali se ajuntarão os abutres.»", "nota": "A imagem fica mais clara para o leitor de hoje."}
+    ]
+   }
+  ]
+ }
+}
