@@ -17,7 +17,7 @@
   "lingua": "latim",
   "original": "De qua illuminatione habes in Ioanne quod Iesus expuit in terram et fecit lutum, et linivit oculos caeci nati (Cf. Io 9, 6). Sputum, descendens a capite Patris, sapientiam significat: Caput, inquit Apostolus, Christi, Deus (1 Cor 11, 3). Unitur ergo sputum pulveri, idest divinitas humanitati, ut illuminentur oculi caeci nati, idest generis humani, in primo parente excaecati.",
   "fonte_url": "https://www.documentacatholicaomnia.eu/03d/1195-1231%2C_Antonius_Patavinus%2C_Sermo_001_Dominica_in_Septuagesima%2C_LT.pdf",
-  "traducao_pt": "Sobre essa iluminação, lês em João que Jesus cuspiu na terra, fez lodo e ungiu os olhos do cego de nascença. A saliva, que desce da cabeça, significa a Sabedoria do Pai, pois o Apóstolo diz: «A cabeça de Cristo é Deus». A saliva, portanto, une-se ao pó, isto é, a divindade à humanidade, para que sejam iluminados os olhos do cego de nascença, isto é, do gênero humano, cegado no primeiro pai.",
+  "traducao_pt": "Sobre essa iluminação, lês em João que Jesus cuspiu na terra, fez lodo e ungiu os olhos do cego de nascença. A saliva, que desce da cabeça do Pai, significa a Sabedoria do Pai, pois o Apóstolo diz: «A cabeça de Cristo é Deus». A saliva, portanto, une-se ao pó, isto é, a divindade à humanidade, para que sejam iluminados os olhos do cego de nascença, isto é, do gênero humano, cegado no primeiro pai.",
   "temas": [
    "Encarnação",
    "Luz"
@@ -83,5 +83,89 @@
   "relevancia": 11,
   "direitos": "domínio público",
   "nota_edicao": "Texto litúrgico latino lido na transcrição de societaslaudis.org (Missal Romano)."
+ },
+ {
+  "id": "lapide-jo9-13-interrogatorio-atesta-o-milagre",
+  "autor": "Cornélio a Lápide",
+  "autor_id": "Cornélio a Lápide",
+  "datas": "1567–1637",
+  "titulo_autor": "jesuíta, comentador da Escritura",
+  "obra": "Comentário ao Evangelho de São João (Commentaria in Ioannem)",
+  "passagem": "In Ioannem IX, 13",
+  "edicao": "Cornelii a Lapide Commentaria in Scripturam Sacram, Paris, Vivès, t. XVI",
+  "livro": "joao",
+  "capitulo": 9,
+  "trecho": 2,
+  "versiculos": [
+   13
+  ],
+  "lingua": "latim",
+  "original": "Consilio Dei id faetum est, ut miraculum fieret testatissimum et celeberrimum, ipsique Pharisci illud negare non possent. Unde S. Augustinus : « Ceecus, inquit, confitebatur , et cor impiorum frangebatur. » Adducunt ergo cioum ad Phariseos , quasi ad judices",
+  "fonte_url": "https://archive.org/details/commentariainscr16lapi",
+  "traducao_pt": "Foi por desígnio de Deus que o cego curado foi levado aos fariseus, para que o milagre ficasse plenamente atestado e muito conhecido, e nem eles o pudessem negar. Por isso diz Santo Agostinho que o cego confessava, e o coração dos ímpios se quebrava. Levam, pois, o cego aos fariseus como a juízes.",
+  "temas": [
+   "Providência",
+   "Testemunho"
+  ],
+  "resumo": "O interrogatório, sem o querer, torna o milagre mais certo e conhecido.",
+  "relevancia": 9,
+  "direitos": "domínio público",
+  "nota_edicao": "OCR corrigido só na grafia evidente; não conferido na imagem."
+ },
+ {
+  "id": "sales-jo9-8-medico-ama-os-mendigos",
+  "autor": "São Francisco de Sales",
+  "autor_id": "São Francisco de Sales",
+  "datas": "1567–1622",
+  "titulo_autor": "bispo e doutor da Igreja",
+  "obra": "Sermões de São Francisco de Sales, notas sobre o cego de nascença",
+  "passagem": "Œuvres, t. VIII (Jo 9)",
+  "edicao": "Œuvres de saint François de Sales, edição de Annecy, t. VIII",
+  "livro": "joao",
+  "capitulo": 9,
+  "trecho": 1,
+  "versiculos": [
+   8
+  ],
+  "lingua": "francês",
+  "original": "Ce mendiant est guéri par le médecin, parce que le médecin aime les mendiants ; pour nous, bien que nous soyons aveugles, comme nous ne mendions pas, nous ne sommes pas guéris par le Médecin céleste qui comble de biens les affamés et renvoie les riches les mains vides.",
+  "fonte_url": "https://archive.org/details/oeuvresdesaintfr08fran",
+  "traducao_pt": "O cego que mendigava é curado pelo médico, porque o médico ama os mendigos. Quanto a nós, embora sejamos cegos, como não mendigamos, não somos curados pelo Médico celeste, que enche de bens os famintos e despede os ricos de mãos vazias.",
+  "temas": [
+   "Humildade",
+   "Oração"
+  ],
+  "resumo": "Cegos que não pedem esmola não são curados: o Médico ama os mendigos.",
+  "relevancia": 14,
+  "direitos": "domínio público",
+  "nota_edicao": "OCR; não conferido na imagem."
+ },
+ {
+  "id": "antonio-jo9-39-colirio-para-quem-se-sabe-cego",
+  "autor": "Santo Antônio de Pádua",
+  "autor_id": "Santo Antônio de Pádua",
+  "datas": "1195–1231",
+  "titulo_autor": "franciscano e doutor da Igreja",
+  "obra": "Sermões (Sermones), Sermão 31 da série (11º domingo depois de Pentecostes)",
+  "passagem": "Sermo in Dominica XI post Pentecosten",
+  "edicao": "texto latino dos Sermones em Documenta Catholica Omnia (transcrição em PDF)",
+  "livro": "joao",
+  "capitulo": 9,
+  "trecho": 3,
+  "versiculos": [
+   39,
+   41
+  ],
+  "lingua": "latim",
+  "original": "Unde ipse dicit in Ioanne: In iudicium ego in hunc mundum veni, ut qui non vident videant, et qui vident caeci fiant (Io 9, 39). Et iterum: Si caeci essetis, non haberetis peccatum --quia quaereretis collyrium, quod aufert omne peccatum --; nunc vero dicitis: Quia videmus. Peccatum vestrum manet (Io 9, 41).",
+  "fonte_url": "https://www.documentacatholicaomnia.eu/03d/1195-1231%2C_Antonius_Patavinus%2C_Sermo_031_Dominica_XI_Post_Pentecosten%2C_LT.pdf",
+  "traducao_pt": "Por isso Cristo diz em João: «É para um julgamento que eu vim a este mundo, para que os que não veem vejam, e os que veem se tornem cegos». E ainda: «Se fôsseis cegos, não teríeis pecado», porque procuraríeis o colírio que tira todo pecado; «mas agora dizeis: “Nós vemos”. O vosso pecado permanece».",
+  "temas": [
+   "Humildade",
+   "Conversão"
+  ],
+  "resumo": "Quem se reconhece cego procura o colírio que tira o pecado.",
+  "relevancia": 12,
+  "direitos": "domínio público"
  }
 ]
