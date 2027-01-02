@@ -1,0 +1,307 @@
+{
+ "livro": "lucas",
+ "cap": 6,
+ "estado": "em revisão",
+ "atualizado": "2027-01-01",
+ "trechos": [
+  {"id": "1", "titulo": "As espigas no sábado", "de": 1},
+  {"id": "2", "titulo": "O homem da mão seca", "de": 6},
+  {"id": "3", "titulo": "A escolha dos Doze", "de": 12},
+  {"id": "4", "titulo": "As bem-aventuranças e os ais", "de": 17},
+  {"id": "5", "titulo": "O amor aos inimigos", "de": 27},
+  {"id": "6", "titulo": "Não julgar", "de": 37},
+  {"id": "7", "titulo": "A árvore e os frutos", "de": 43},
+  {"id": "8", "titulo": "A casa sobre a rocha", "de": 46}
+ ],
+ "texto": [
+  {"s": "As espigas no sábado"},
+  {"v": 1, "t": "Aconteceu que, num sábado, passava ele pelas searas, e os seus discípulos arrancavam espigas e comiam, esfregando-as com as mãos."},
+  {"v": 2, "t": "Alguns dos fariseus disseram: Por que fazeis o que não é lícito nos sábados?"},
+  {"v": 3, "t": "Jesus respondeu-lhes: Nem sequer lestes o que fez Davi, quando teve fome, ele e os que estavam com ele?", "np": 1},
+  {"v": 4, "t": "Como entrou na casa de Deus, tomou os pães da proposição, comeu e deu aos que estavam com ele, embora não seja lícito comê-los senão só aos sacerdotes?"},
+  {"v": 5, "t": "E dizia a eles: O Filho do Homem é senhor do sábado."},
+  {"s": "O homem da mão seca"},
+  {"v": 6, "t": "Aconteceu que, em outro sábado, entrou na sinagoga e ensinava. Havia ali um homem cuja mão direita estava seca."},
+  {"v": 7, "t": "Os escribas e fariseus o observavam, para ver se curaria no sábado, a fim de acharem de que o acusar."},
+  {"v": 8, "t": "Ele, porém, conhecia os pensamentos deles, e disse ao homem que tinha a mão seca: Levanta-te e fica de pé no meio. Ele se levantou e ficou de pé.", "np": 1},
+  {"v": 9, "t": "Jesus disse a eles: Pergunto-vos: é lícito, no sábado, fazer o bem ou fazer o mal? Salvar uma vida ou destruí-la?"},
+  {"v": 10, "t": "E, olhando a todos em redor, disse ao homem: Estende a tua mão. Ele o fez, e a sua mão ficou restituída."},
+  {"v": 11, "t": "Eles, porém, encheram-se de furor e discutiam entre si o que fariam a Jesus."},
+  {"s": "A escolha dos Doze"},
+  {"v": 12, "t": "Naqueles dias, saiu ao monte para orar, e passou a noite em oração a Deus."},
+  {"v": 13, "t": "Sendo dia, chamou a si os seus discípulos e escolheu doze deles, aos quais também deu o nome de apóstolos:"},
+  {"v": 14, "t": "Simão, a quem pôs o nome de Pedro, e André, seu irmão; Tiago e João; Filipe e Bartolomeu;"},
+  {"v": 15, "t": "Mateus e Tomé; Tiago, filho de Alfeu, e Simão, chamado Zelote;"},
+  {"v": 16, "t": "Judas, filho de Tiago, e Judas Iscariotes, que veio a ser o traidor."},
+  {"s": "As bem-aventuranças e os ais"},
+  {"v": 17, "t": "Descendo com eles, parou num lugar plano, com grande multidão dos seus discípulos e grande número de povo de toda a Judeia, de Jerusalém e da região litorânea de Tiro e Sidônia,"},
+  {"v": 18, "t": "que tinham vindo para o ouvir e para serem curados das suas doenças; e os atormentados por espíritos imundos eram curados."},
+  {"v": 19, "t": "E toda a multidão procurava tocá-lo, porque saía dele uma força que curava a todos."},
+  {"v": 20, "t": "Ele, levantando os olhos para os seus discípulos, dizia: Bem-aventurados vós, os pobres, porque vosso é o Reino de Deus.", "np": 1},
+  {"v": 21, "t": "Bem-aventurados vós, que agora tendes fome, porque sereis saciados. Bem-aventurados vós, que agora chorais, porque haveis de rir."},
+  {"v": 22, "t": "Bem-aventurados sereis quando os homens vos odiarem, e quando vos excluírem, insultarem e proscreverem o vosso nome como mau, por causa do Filho do Homem."},
+  {"v": 23, "t": "Alegrai-vos naquele dia e exultai, pois eis que é grande a vossa recompensa no céu; porque assim faziam os seus pais aos profetas."},
+  {"v": 24, "t": "Mas ai de vós, ricos, porque já tendes a vossa consolação.", "np": 1},
+  {"v": 25, "t": "Ai de vós, que agora estais fartos, porque haveis de ter fome. Ai de vós, que agora rides, porque haveis de lamentar e chorar."},
+  {"v": 26, "t": "Ai de vós, quando todos os homens vos louvarem; pois assim faziam os seus pais aos falsos profetas."},
+  {"s": "O amor aos inimigos"},
+  {"v": 27, "t": "Mas a vós que me ouvis eu digo: amai os vossos inimigos, fazei o bem aos que vos odeiam;"},
+  {"v": 28, "t": "bendizei os que vos amaldiçoam, orai pelos que vos difamam."},
+  {"v": 29, "t": "Ao que te bater numa face, oferece também a outra; e ao que te tirar o manto, não recuses também a túnica.", "np": 1},
+  {"v": 30, "t": "Dá a todo o que te pede; e ao que toma o que é teu, não o reclames."},
+  {"v": 31, "t": "E, como quereis que os homens vos façam, fazei-lhes também vós do mesmo modo."},
+  {"v": 32, "t": "Se amais os que vos amam, que agradecimento tereis? Pois também os pecadores amam os que os amam.", "np": 1},
+  {"v": 33, "t": "E, se fizerdes o bem aos que vos fazem o bem, que agradecimento tereis? Também os pecadores fazem o mesmo."},
+  {"v": 34, "t": "E, se emprestardes àqueles de quem esperais receber, que agradecimento tereis? Também os pecadores emprestam aos pecadores, para receberem outro tanto."},
+  {"v": 35, "t": "Amai, porém, os vossos inimigos; fazei o bem e emprestai sem nada esperar; e será grande a vossa recompensa, e sereis filhos do Altíssimo, porque ele é bom para com os ingratos e maus."},
+  {"v": 36, "t": "Sede misericordiosos, como o vosso Pai é misericordioso.", "np": 1},
+  {"s": "Não julgar"},
+  {"v": 37, "t": "Não julgueis, e não sereis julgados; não condeneis, e não sereis condenados; perdoai, e sereis perdoados."},
+  {"v": 38, "t": "Dai, e será dado a vós: uma boa medida, calcada, sacudida, transbordante, será posta no vosso regaço; pois com a medida com que medirdes vos medirão."},
+  {"v": 39, "t": "Disse-lhes também uma parábola: Pode um cego guiar outro cego? Não cairão ambos numa cova?", "np": 1},
+  {"v": 40, "t": "O discípulo não está acima do mestre; mas todo o que estiver bem formado será como o seu mestre."},
+  {"v": 41, "t": "Por que vês o cisco no olho do teu irmão e não reparas na trave que está no teu próprio olho?", "np": 1},
+  {"v": 42, "t": "Como podes dizer ao teu irmão: Irmão, deixa-me tirar o cisco do teu olho, tu que não vês a trave no teu? Hipócrita, tira primeiro a trave do teu olho, e então verás claro para tirar o cisco do olho do teu irmão."},
+  {"s": "A árvore e os frutos"},
+  {"v": 43, "t": "Não há árvore boa que dê fruto mau, nem árvore má que dê fruto bom."},
+  {"v": 44, "t": "Cada árvore se conhece pelo seu próprio fruto; pois não se colhem figos dos espinheiros, nem se vindimam uvas da sarça."},
+  {"v": 45, "t": "O homem bom, do bom tesouro do seu coração, tira o bem; e o mau, do mau, tira o mal; pois a boca fala do que transborda do coração."},
+  {"s": "A casa sobre a rocha"},
+  {"v": 46, "t": "Por que me chamais: Senhor, Senhor, e não fazeis o que eu digo?"},
+  {"v": 47, "t": "Todo o que vem a mim, ouve as minhas palavras e as põe em prática, eu vos mostrarei a quem é semelhante:", "np": 1},
+  {"v": 48, "t": "é semelhante ao homem que, edificando uma casa, cavou fundo e pôs o alicerce sobre a rocha. Vindo a enchente, a torrente arremeteu contra aquela casa e não conseguiu abalá-la, porque estava bem edificada."},
+  {"v": 49, "t": "Mas o que ouve e não põe em prática é semelhante ao homem que edificou a sua casa sobre a terra, sem alicerce; a torrente arremeteu contra ela, e logo caiu, e grande foi a ruína daquela casa."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "espigas", "texto": "A Lei permitia colher espigas com a mão na seara alheia (Dt 23,26). Os fariseus tinham essa colheita por trabalho, proibido no sábado.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 4, "apos": "proposição,", "texto": "Doze pães postos diante de Deus no santuário e trocados a cada sábado (Lv 24,5-9). O episódio de Davi está em 1Sm 21,2-7.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 13, "apos": "apóstolos:", "texto": "«Apóstolo» quer dizer «enviado».", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n04", "v": 15, "apos": "Zelote;", "texto": "«Zeloso». O nome pode indicar o ardor pela Lei ou a ligação com um grupo contrário ao domínio romano.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n05", "v": 17, "apos": "plano,", "texto": "Por isso este discurso se chama «sermão da planície». É mais breve que o sermão da montanha (Mt 5–7).", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n06", "v": 20, "apos": "pobres,", "texto": "Mateus diz «pobres em espírito» (Mt 5,3). Lucas acrescenta às bem-aventuranças quatro «ais», dirigidos aos ricos e satisfeitos.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n07", "v": 32, "apos": "agradecimento", "texto": "A palavra grega é a mesma que se traduz por «graça».", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n08", "v": 36, "apos": "misericordiosos,", "texto": "Mateus diz «perfeitos» (Mt 5,48).", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n09", "v": 38, "apos": "regaço;", "texto": "A dobra da frente do manto, presa pelo cinto, em que se levava o trigo.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "espigas",
+     "titulo": "As espigas colhidas no sábado e os pães de Davi",
+     "versiculos": [1, 2, 3, 4, 5],
+     "itens": [
+      {"id": "pseudo-atanasio-espigas-como-os-paes-de-davi", "autor": "Autor antigo (pseudo-Atanásio)", "sobre": "obra grega transmitida entre as de Santo Atanásio, de autor desconhecido", "obra": "Homilia sobre as sementeiras (De semente)", "passagem": "sobre as espigas colhidas no sábado (PG 28)", "texto": "Como os judeus censuravam o Salvador porque os discípulos arrancavam e comiam espigas em dia de sábado, ele recordou muito a propósito o que acontecera num sábado, para lhes mostrar que, se a Davi e aos seus companheiros foi permitido, para um alimento que os salvava, tocar nos pães da mesa, também não era proibido aos discípulos colher espigas, esfregá-las e comê-las.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Athanasius%20the%20Great%20of%20Alexandria_%20PG%2025-28/Homilia%20de%20semente.pdf", "original": "Ἐπεὶ οὖν οἱ Ἰουδαῖοι κατεμέμφοντο τῷ Σωτῆρι, διὰ τὸ ἐν Σαββάτῳ τοὺς μαθητὰς τίλλειν στάχυας καὶ ἐσθίειν· διὰ τοῦτο εὐκαιρότατα ἐμνημόνευσε τῆς ἱστορίας τῆς ἐν Σαββάτῳ γενομένης· ἵνα δείξῃ αὐτοῖς, ὅτι, εἰ πρὸς σωτήριον τροφὴν ἠφίετο τῷ Δαβὶδ καὶ τοῖς μετ' αὐτοῦ ἐφάψασθαι ἄρτων ἐκ τῆς τραπέζης, οὐκ ἦν ἀπηγορευμένον καὶ τὸ στάχυας λαμβάνοντας, καὶ ψώχοντας ἐσθίειν τοὺς μαθητάς."},
+      {"id": "beda-lc-6-5-verdadeiro-rei-e-sacerdote", "autor": "São Beda, o Venerável", "sobre": "monge (c. 673–735), Doutor da Igreja", "obra": "Comentário ao Evangelho de Lucas (In Lucae Evangelium expositio)", "passagem": "sobre Lc 6,5 (PL 92)", "texto": "Se, diz ele, o rei Davi, alimentado com a comida dos sacerdotes, é desculpado, e se, segundo o que diz outro Evangelho, os sacerdotes que violam o sábado pelo serviço do templo não têm culpa, quanto mais o Filho do Homem, que é o verdadeiro rei e o verdadeiro sacerdote, e por isso senhor do sábado, não pode ser tido por culpado das espigas arrancadas em dia de sábado.", "link": "https://mlat.uzh.ch/browser?idno=8470", "original": "Si, inquit, David rex sacerdotali cibo pastus excusabilis est, et juxta alterius Evangelii fidem sacerdotes Sabbatum per templi ministerium violantes crimine carent, quanto magis Filius hominis, qui verus rex et verus sacerdos, et ideo Dominus est Sabbati, evulsarum Sabbato spicarum noxa non tenetur."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "sabado",
+     "titulo": "Cristo cura no sábado, e quem o vigia quer acusá-lo",
+     "versiculos": [6, 7, 9, 10, 11],
+     "itens": [
+      {"id": "maximo-turim-116-o-criador-refaz-a-mao-seca", "autor": "São Máximo de Turim", "sobre": "bispo de Turim (m. c. 420)", "obra": "Homilias (Homiliae)", "passagem": "homilia 116 (PL 57)", "texto": "Não admira que tenha restaurado uma mão direita ressequida aquele que do pó seco fez o corpo inteiro, e que restitua pela palavra o que no princípio estabeleceu ao criar. A sua criatura, como quem reconhece o autor, obedece numa pequena parte àquele a quem se deve toda inteira.", "link": "https://mlat.uzh.ch/browser?idno=7652", "original": "Non mirum est si is arentem reparavit dexteram, qui totum corpus de arenti pulvere procreavit, et id verbi imperio restituit quod in principio factura operationis instituit, velut auctorem suum plasma cognoscens obsequitur et in portiuncula, cui totam se deberet in massa."},
+      {"id": "gaudencio-sermao-senhor-do-sabado-salvar-a-vida", "autor": "São Gaudêncio de Bréscia", "sobre": "bispo de Bréscia († c. 410), discípulo de Santo Ambrósio", "obra": "Sermões (Sermones)", "passagem": "sermão 11 (PL 20)", "texto": "Cristo, portanto, trabalha no sábado pela salvação de uma vida; e, trabalhando no sábado, cumpre a Lei, enquanto explica o que a Lei estabelece.", "link": "https://mlat.uzh.ch/browser?idno=7088", "original": "Operatur ergo pro salute animae Christus in sabbato; et operatur in sabbato, et implet Legem, dum conditionem interpretatur Legis"},
+      {"id": "crisologo-sermao-32-vigiam-o-sabado-para-acusar", "autor": "São Pedro Crisólogo", "sobre": "bispo de Ravena (c. 380–450), Doutor da Igreja", "obra": "Sermões (Sermones)", "passagem": "sermão 32 (PL 52)", "texto": "Vigiavam atentos os sábados, não para ver se ele pecava, mas se curava, a fim de o acusar. Os que amam os crimes ficam de vigia, armam ciladas para acusar as virtudes, como se o sábado tivesse sido dado contra a saúde e não a favor dela.", "link": "https://mlat.uzh.ch/browser?idno=7597", "original": "Observabant solliciti sacerdotes sabbatis, non si peccaret, sed si curaret, ut accusarent eum. Amatores criminum invigilant, insidiantur in accusatione virtutum, quasi contra salutem, non pro salute sabbatum sit provisum."},
+      {"id": "beda-lc-6-11-loucura-de-tramar-contra-quem-cura", "autor": "São Beda, o Venerável", "sobre": "monge (c. 673–735), Doutor da Igreja", "obra": "Comentário ao Evangelho de Lucas (In Lucae Evangelium expositio)", "passagem": "sobre Lc 6,11 (PL 92)", "texto": "Grande insensatez, com efeito: aqueles que mais precisavam de salvação fazerem planos para matar o Salvador. Vê-se até que ponto se entregam à maldade, pois têm por crime até isto: que, à palavra dele, o doente tenha estendido a mão curada.", "link": "https://mlat.uzh.ch/browser?idno=8470", "original": "Magna utique insipientia, eos qui salute plurimum indigebant, de nece Salvatoris agere consilium. Qui quantum nequitiae studeant, ostenditur, cum et hoc in crimen reputant, quod ad verbum illius salvam qui languebat extenderit dexteram."}
+     ]
+    }
+   ]
+  },
+  "3": {
+   "temas": [
+    {
+     "id": "noite",
+     "titulo": "A noite de Jesus em oração antes de escolher os Doze",
+     "versiculos": [12, 13],
+     "itens": [
+      {"id": "ambrosio-lucam-5-43-pernoitava-em-oracao-por-ti", "autor": "Santo Ambrósio", "sobre": "bispo de Milão (c. 340–397), Doutor da Igreja", "obra": "Exposição do Evangelho segundo Lucas (Expositio Evangelii secundum Lucam)", "passagem": "livro V, n. 43 (PL 15)", "texto": "«E passou a noite em oração a Deus.» Aqui se te dá um modelo, prescreve-se a forma que deves imitar. Que não te convém fazer pela tua salvação, quando por ti Cristo passa a noite em oração? Que te cumpre fazer, quando queres empreender alguma obra de piedade, se Cristo, antes de enviar os apóstolos, orou primeiro, e orou sozinho?", "link": "https://mlat.uzh.ch/browser/cps_2.AmbMed.ExEvSeL", "original": "Et erat, inquit, pernoctans in oratione Dei. Species tibi datur, forma praescribitur quam debeas aemulari. Quid enim te pro salute tua facere oportet, quando pro te Christus in oratione pernoctat? Quid te facere convenit, cum vis aliquod pietatis officium adoriri; quando Christus missurus apostolos, oravit prius, et solus oravit?"},
+      {"id": "cipriano-oracao-29-ele-orava-sem-pecado", "autor": "São Cipriano de Cartago", "sobre": "bispo de Cartago (c. 200–258), mártir", "obra": "A oração do Senhor (De oratione dominica)", "passagem": "cap. 29 (PL 4)", "texto": "E outra vez: «Saiu ao monte para orar, e passou a noite em oração a Deus.» Se orava aquele que era sem pecado, quanto mais devem orar os pecadores! E se ele, vigiando continuamente a noite inteira, orava com súplicas incessantes, quanto mais devemos nós vigiar de noite em oração frequente!", "link": "https://mlat.uzh.ch/browser?idno=125", "original": "Et iterum: Exivit in monte orare, et fuit pernoctans in oratione Dei. Quod si ille orabat qui sine peccato erat, quanto magis peccatores oportet orare? Et si ille per totam noctem jugiter vigilans continuis precibus orabat, quanto nos magis in frequentanda oratione debemus nocte vigilare?"},
+      {"id": "escriva-caminho-104-passou-a-noite-em-oracao", "autor": "São Josemaria Escrivá", "sobre": "presbítero (1902–1975), fundador do Opus Dei", "obra": "Caminho (Camino)", "passagem": "n. 104 (escriva.org (espanhol))", "texto": "«Passou a noite em oração a Deus.» É o que São Lucas nos diz do Senhor. E tu, quantas vezes perseveraste assim? Então...", "link": "https://escriva.org/es/camino/104/", "original": "«Pernoctans in oratione Dei» —pasó la noche en oración. —Esto nos dice San Lucas, del Señor. Tú, ¿cuántas veces has perseverado así? —Entonces..."}
+     ]
+    }
+   ]
+  },
+  "4": {
+   "temas": [
+    {
+     "id": "forca",
+     "titulo": "A multidão dos discípulos e a força que saía de Cristo",
+     "versiculos": [17, 19],
+     "itens": [
+      {"id": "agostinho-consenso-17-discipulos-sao-todos", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "A concordância dos Evangelistas (De consensu Evangelistarum)", "passagem": "livro II, cap. 17, n. 40 (PL 34)", "texto": "É preciso notar que a Escritura evangélica e apostólica não chama discípulos dele só aqueles doze, mas todos os que, crendo nele, eram instruídos pelo seu ensino para o Reino dos céus. Dentre a multidão deles escolheu doze, a que chamou também apóstolos, como Lucas recorda. Pois o mesmo Lucas diz pouco depois: «Descendo com eles, parou num lugar plano, com grande multidão dos seus discípulos e grande número de povo.» Não diria multidão de discípulos se fossem doze homens.", "link": "https://mlat.uzh.ch/browser?idno=7304", "original": "Sane animadvertendum est quod Scriptura evangelica et apostolica non solos illos duodecim appellat discipulos ejus, sed omnes qui in eum credentes, magisterio ejus ad regnum coelorum erudiebantur. Ex quorum multitudine elegit duodecim, quos et Apostolos nominavit, sicut Lucas commemorat. Ipse quippe paulo post ait: Et descendens cum illis stetit in loco campestri, et turba discipulorum ejus, et multitudo copiosa plebis. Non utique diceret turbam discipulorum, homines duodecim."},
+      {"id": "cirilo-lc-6-19-forca-propria-nao-emprestada", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário ao Evangelho de Lucas (Commentarii in Lucam)", "passagem": "sobre Lc 6,19 (PG 72)", "texto": "«Saía dele uma força que curava a todos.» […] Pois Cristo não tomava emprestada de outro a sua força, mas, sendo Deus por natureza, ainda que se tenha feito carne, enviava sobre os doentes a sua própria força e curava a todos.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarii%20in%20Lucam_.pdf", "original": "\"Δύναμις γὰρ παρ' αὐτοῦ ἐξήρχετο, καὶ ἰᾶτο πάντας. [...] Οὐ γὰρ ἰσχὺν ἐδανείζετο τὴν παρ' ἑτέρου Χριστὸς, ἀλλ' αὐτὸς ὢν φύσει Θεὸς, εἰ καὶ γέγονε σὰρξ, τὴν ἐπὶ τοῖς κάμνουσιν ἐκπέμπων δύναμιν, ἰᾶτο πάντας."},
+      {"id": "pedro-de-cava-forca-que-nem-moises-teve", "autor": "Pedro de Cava", "sobre": "monge beneditino da abadia de Cava, perto de Salerno (séc. XII); o seu comentário ao primeiro livro dos Reis circulou sob o nome de São Gregório Magno", "obra": "Comentário ao Primeiro Livro dos Reis, publicado sob o nome de São Gregório Magno (In librum I Regum)", "passagem": "livro I, cap. 3 (sobre 1Sm 2) (PL 79)", "texto": "«Saía dele uma força que curava a todos.» Este sinal de poder, nem Moisés nem Elias o puderam ter, para que, manifestando-se sinais incomparáveis, se indicasse com toda a clareza a vinda do Unigênito.", "link": "https://mlat.uzh.ch/browser?idno=21352", "original": "Virtus de illo exibat, et sanabat omnes. Hoc namque insigne fortitudinis, nec Moyses, nec Helias habere potuit, ut, dum incomparabilia signa innotescerent, adventum unigeniti apertissime designarent."},
+      {"id": "catecismo-1116-forca-que-sai-do-corpo-de-cristo", "autor": "Catecismo da Igreja Católica", "obra": "Catecismo da Igreja Católica", "passagem": "n. 1116 (editio typica latina (vatican.va))", "texto": "«Forças que saem» do Corpo de Cristo, sempre vivo e vivificante, ações do Espírito Santo que opera no seu Corpo, que é a Igreja, os sacramentos são «as obras-primas de Deus» na nova e eterna Aliança.", "link": "https://www.vatican.va/archive/catechism_lt/p2s1c1a2_lt.htm", "original": "« Virtutes quae exeunt » de corpore Christi, semper viventis et vivificantis, actiones Spiritus Sancti in Eius corpore operantis quod est Ecclesia, sacramenta « opera capitalia Dei » sunt in Novo et aeterno Foedere."}
+     ]
+    },
+    {
+     "id": "pobres",
+     "titulo": "Quem são os pobres que Jesus chama de bem-aventurados",
+     "versiculos": [20],
+     "itens": [
+      {"id": "eusebio-lc-6-20-olhar-alegre-antes-da-palavra", "autor": "Eusébio de Cesareia", "sobre": "bispo de Cesareia (c. 263–339), o primeiro historiador da Igreja; escritor eclesiástico, não canonizado", "obra": "Fragmentos sobre Lucas (Fragmenta in Lucam)", "passagem": "sobre Lc 6,20 (PG 24)", "texto": "E levantou os olhos para eles, atraindo-os, já antes da palavra, a que o escutassem, com um olhar alegre.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Eusebius%20Caesariensis_PG%2019-24/Fragmenta%20in%20Lucam.pdf", "original": "Εἰς αὐτοὺς δὲ καὶ τοὺς ὀφθαλμοὺς ἐπῆρε, καὶ πρὸ τοῦ λόγου τῷ ἱλαρῷ βλέμματι πρὸς τὴν ἀκρόασιν αὐτοὺς ἐφελκόμενος·"},
+      {"id": "cirilo-lc-6-20-pobres-sem-apego-ao-dinheiro", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário ao Evangelho de Lucas (Commentarii in Lucam)", "passagem": "sobre Lc 6,20 (PG 72)", "texto": "Nas leituras que temos diante de nós, porém, diz que serão bem-aventurados os pobres, sem acrescentar «em espírito». […] Parece, portanto, que aqui chama pobres os que estão acima do amor ao lucro e têm um modo de viver sem apego ao dinheiro.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarii%20in%20Lucam_.pdf", "original": "Ἐν δέ γε τοῖς προκειμένοις ἡμῖν ἀναγνώσμασι, μακαρίους ἔσεσθαί φησι τοὺς πτωχοὺς, οὐ προσκειμένου τοῦ, πνεύματι. [...] Ἔοικε τοίνυν πτωχοὺς ὀνομάζειν ἐν τούτοις, τοὺς φιλοκερδείας κρείττονας, καὶ τὸν τρόπον ἔχοντας ἀφιλάργυρον."},
+      {"id": "bento-xvi-angelus-2010-02-14-justica-que-levanta", "autor": "Bento XVI", "sobre": "papa (1927–2022)", "obra": "Ângelus de 14 de fevereiro de 2010", "passagem": "sobre Lc 6,20-26 (vatican.va (texto italiano))", "texto": "As bem-aventuranças se apoiam no fato de que existe uma justiça divina, que levanta quem foi injustamente humilhado e abaixa quem se exaltou.", "link": "https://www.vatican.va/content/benedict-xvi/it/angelus/2010/documents/hf_ben-xvi_ang_20100214.html", "original": "Le beatitudini si basano sul fatto che esiste una giustizia divina, che rialza chi è stato a torto umiliato e abbassa chi si è esaltato (cfr Lc 14,11)."}
+     ]
+    },
+    {
+     "id": "chorar",
+     "titulo": "Chorar agora para rir depois: as duas vidas do cristão",
+     "versiculos": [21, 25],
+     "itens": [
+      {"id": "aelredo-todos-santos-duas-vidas-na-memoria", "autor": "Santo Aelredo de Rievaulx", "sobre": "abade cisterciense (1110–1167)", "obra": "Sermões do tempo (Sermones de tempore)", "passagem": "sermão 23 (PL 195)", "texto": "Mas vede o que eu disse: é preciso que tenhamos na memória estas duas coisas, isto é, como devemos ser aqui e como havemos de ser lá; porque, se só olharmos para o que pertence a esta vida, não poderemos aguentar.", "link": "https://mlat.uzh.ch/browser?idno=11501", "original": "Sed jam videte quod dixi, quia oportet ut haec duo habeamus in memoria nostra, id est quales debemus hic esse, et quales futuri sumus ibi; quia si tantum illa attendamus quae pertinent ad istam, non poterimus sustinere."},
+      {"id": "crisologo-sermao-46-chorar-para-o-mundo-alegrar-se", "autor": "São Pedro Crisólogo", "sobre": "bispo de Ravena (c. 380–450), Doutor da Igreja", "obra": "Sermões (Sermones)", "passagem": "sermão 46 (PL 52)", "texto": "E onde fica aquilo: «Bem-aventurados os que choram», e «Ai de vós, que rides»? Sim, bem-aventurados os que choram para o mundo, e ai dos que riem para o mundo. Mas bem-aventurados os que exultam no Senhor, que nada sabem de roubos, que nada sabem de fraudes, que não sabem alegrar-se com as lágrimas do próximo.", "link": "https://mlat.uzh.ch/browser?idno=7597", "original": "Et ubi est illud: Beati qui lugent, et Vae vobis qui ridetis? Plane beati qui lugent mundo, et vae qui rident mundo: sed beati qui exsultant Domino, qui nesciunt de rapinis, nesciunt de fraudibus, nesciunt laetari de lacrymis proximorum."},
+      {"id": "isaac-stella-chorou-nao-se-le-que-risse", "autor": "Bem-aventurado Isaac de Stella", "sobre": "monge cisterciense (c. 1100–c. 1170), abade de L’Étoile", "obra": "Sermões (Sermones)", "passagem": "sermão 2 (PL 194)", "texto": "«Ai de vós, que agora rides.» Chorou aquele que nos manda chorar; que tenha rido, não se lê. As lágrimas das irmãs mereceram a ressurreição do irmão. As lágrimas das irmãs fizeram chorar aquele que o havia de ressuscitar, para que também tu, chorando, ressuscites.", "link": "https://archive.org/details/patrologiaecur194mign", "original": "Vae vobis, qui ridetis nunc. Flevit, qui flere nos monet, risisse non legitur. Sororum lacrymae resuscitationem fratris meruerunt. Sororum lacrymae resuscitatorem flere fecerunt, ut et tu te, flendo, resuscites."}
+     ]
+    },
+    {
+     "id": "perseguicao",
+     "titulo": "A alegria de quem é odiado por causa do Filho do Homem",
+     "versiculos": [22, 23],
+     "itens": [
+      {"id": "cipriano-carta-56-alegrar-se-na-perseguicao", "autor": "São Cipriano de Cartago", "sobre": "bispo de Cartago (c. 200–258), mártir", "obra": "Carta aos cristãos de Tíbaris (Epistola ad Thibaritanos)", "passagem": "carta 56 (58 na numeração de Hartel) (PL 4)", "texto": "Quis o Senhor que nos alegrássemos e exultássemos nas perseguições, porque, quando há perseguições, então se dão as coroas da fé, então se provam os soldados de Deus, então se abrem os céus aos mártires.", "link": "https://mlat.uzh.ch/browser?idno=130", "original": "Gaudere nos et exultare voluit in persecutionibus Dominus, quia, quando persecutiones fiunt, tunc dantur coronae fidei, tunc probantur milites Dei, tunc martyribus patent coeli."},
+      {"id": "clemente-stromata-4-nao-odiar-quem-persegue", "autor": "Clemente de Alexandria", "sobre": "mestre cristão de Alexandria (c. 150–c. 215), escritor eclesiástico", "obra": "Miscelâneas (Stromata)", "passagem": "IV, 6, 41 (PG 8)", "texto": "«Bem-aventurados sereis quando os homens vos odiarem, quando vos excluírem, quando proscreverem o vosso nome como mau, por causa do Filho do Homem»: isto é, se não detestarmos os que nos perseguem e suportarmos os castigos que deles vêm sem os odiar.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Clement%20of%20Alexandria_PG%2008-09/Stromata.pdf", "original": "καὶ μακάριοί ἐστε, ὅταν οἱ ἄνθρωποι μισήσωσιν ὑμᾶς, ὅταν ἀφορίσωσιν, ὅταν ἐκβάλωσι τὸ ὄνομα ὑμῶν ὡς πονηρὸν ἕνεκα τοῦ υἱοῦ τοῦ ἀνθρώπου· ἐὰν μὴ βδελυσσώμεθα δηλονότι τοὺς διώκοντας καὶ ὑπομένωμεν τὰς παρ' αὐτῶν τιμωρίας, μὴ μισοῦντες αὐτούς."}
+     ]
+    },
+    {
+     "id": "ais",
+     "titulo": "Os ais contra a riqueza mal usada e contra os elogios",
+     "versiculos": [24, 26],
+     "itens": [
+      {"id": "ambrosio-lucam-5-69-ricos-nao-os-bens-o-afeto", "autor": "Santo Ambrósio", "sobre": "bispo de Milão (c. 340–397), Doutor da Igreja", "obra": "Exposição do Evangelho segundo Lucas (Expositio Evangelii secundum Lucam)", "passagem": "livro V, n. 69 (PL 15)", "texto": "Embora nas riquezas haja muitos atrativos para o pecado, há também muitos estímulos para as virtudes. A virtude, é certo, não precisa de recursos, e a oferta do pobre é mais louvável que a liberalidade do rico; contudo, a sentença do céu não condena os que têm riquezas, mas os que não sabem usar delas.", "link": "https://mlat.uzh.ch/browser/cps_2.AmbMed.ExEvSeL", "original": "Licet in pecuniariis copiis multa sint lenocinia delictorum; pleraque tamen sunt etiam incentiva virtutum. Quamquam virtus subsidia non requirat, et commendatior sit collatio pauperis, quam divitis liberalitas; tamen non eos qui habeant divitias, sed eos qui uti his nesciant, sententiae coelestis auctoritate condemnat."},
+      {"id": "gregorio-regra-pastoral-ricos-consolacao", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Regra pastoral (Regula pastoralis)", "passagem": "III, 2 (PL 77)", "texto": "Destes o Senhor diz no Evangelho: «Ai de vós, ricos, porque já tendes a vossa consolação.» Como não conhecem as alegrias eternas, consolam-se com a abundância da vida presente.", "link": "https://mlat.uzh.ch/browser?idno=21435", "original": "De his in Evangelio Dominus dicit: Vae vobis divitibus, qui habetis consolationem vestram. Quia enim quae sunt aeterna gaudia nesciunt, ex praesentis vitae abundantia consolantur."},
+      {"id": "francisco-angelus-2019-02-17-ais-despertar", "autor": "Papa Francisco", "sobre": "papa (1936–2025)", "obra": "Ângelus de 17 de fevereiro de 2019", "passagem": "sobre Lc 6,24-26 (vatican.va (texto italiano))", "texto": "E, do mesmo modo, o «ai de vós», dirigido aos que hoje estão bem de vida, serve para «despertá-los» do perigoso engano do egoísmo e abri-los à lógica do amor, enquanto ainda têm tempo.", "link": "https://www.vatican.va/content/francesco/it/angelus/2019/documents/papa-francesco_angelus_20190217.html", "original": "E ugualmente il “guai a voi”, rivolto a quanti oggi se la passano bene, serve a “svegliarli” dal pericoloso inganno dell’egoismo e aprirli alla logica dell’amore, finché sono in tempo per farlo."},
+      {"id": "beda-lc-6-26-louvor-oleo-no-fogo-do-pecado", "autor": "São Beda, o Venerável", "sobre": "monge (c. 673–735), Doutor da Igreja", "obra": "Comentário ao Evangelho de Lucas (In Lucae Evangelium expositio)", "passagem": "sobre Lc 6,26 (PL 92)", "texto": "Por isso o Senhor, com cuidado, não diz: «Ai de vós, porque os homens falam bem de vós», como se o castigo viesse mais tarde, depois de algum tempo, mas diz: «Ai de vós, quando todos os homens vos louvarem.» Porque a própria adulação, que alimenta o pecado, acostumada a dar combustível aos que ardem na culpa, como o óleo às chamas, é com certeza o maior castigo dos pecadores.", "link": "https://mlat.uzh.ch/browser?idno=8470", "original": "Unde provide Dominus non ait: Vae, quia bene vobis dicunt homines, quasi distante aliquantum tempore culpam tardius poena sequatur, sed vae (inquit) cum bene vobis dixerint omnes homines. Quia ipsa peccati nutrix adulatio; sicut oleum flammis, sic in culpa ardentibus solita ministrare fomentum, maxima est utique poena peccantium."}
+     ]
+    }
+   ]
+  },
+  "5": {
+   "temas": [
+    {
+     "id": "inimigos",
+     "titulo": "Amar os inimigos, como o médico que suporta o doente",
+     "versiculos": [27, 28],
+     "itens": [
+      {"id": "crisologo-sermao-38-o-medico-que-suporta-o-doente", "autor": "São Pedro Crisólogo", "sobre": "bispo de Ravena (c. 380–450), Doutor da Igreja", "obra": "Sermões (Sermones)", "passagem": "sermão 38 (PL 52)", "texto": "Então o médico, para louvor da virtude, para glória da arte, para cumular a sua fama, arma-se de paciência: toma sobre si a tolerância, despreza as injúrias, suporta as mordidas, aguenta as fadigas e padece penas não leves, para livrar da pena aquele que sofre; cuida dele com óleo, insiste nos cuidados, dá-lhe o remédio, certo de que o doente, quando recobrar a saúde, há de pagar com honra os serviços prestados.", "link": "https://mlat.uzh.ch/browser?idno=7597", "original": "Tunc medicus ad virtutis laudem, ad artis gloriam, ad famae cumulum armatur patientia: tolerantiam sumit, injurias despicit, morsus sustinet, fert labores, et non leves poenas patitur, ut a poena liberet laborantem; fovet oleo, insistit curis, erogat medicinam, certus quod mercedem honoris obsequiis repenset aegrotus dum receperit sanitatem."},
+      {"id": "cirilo-lc-6-27-sem-vinganca-o-anuncio-continua", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário ao Evangelho de Lucas (Commentarii in Lucam)", "passagem": "sobre Lc 6,27 (PG 72)", "texto": "Se acontecesse aos discípulos afligir-se com tais sofrimentos e, depois, querer vingar-se de quem os tinha afligido, haviam de se calar e passar por eles sem lhes oferecer mais o anúncio divino, sem os chamar ao conhecimento da verdade. […] Era preciso, portanto, refrear com uma paciência tão venerável o espírito dos santos mestres, para que suportassem com coragem o que lhes sobreviesse, ainda que alguns os insultassem, ainda que tramassem impiamente contra eles.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarii%20in%20Lucam_.pdf", "original": "ἀλλ' εἰ συνέβη ταῖς τοιαύταις λύπαις ἀχθεσθῆναι τοὺς μαθητὰς, εἶτα θέλειν ἀμύνεσθαι τοὺς λελυπηκότας, ἐσίγησαν ἂν καὶ παρέδραμον αὐτοὺς, οὐκέτι τὸ θεῖον αὐτοῖς παρατιθέντες κήρυγμα, οὐ καλοῦντες εἰς ἐπίγνωσιν ἀληθείας. [...] Ἔδει τοίνυν ταῖς οὕτω σεπταῖς ἀνεξικακίαις, τὸν τῶν ἁγίων μυσταγωγῶν ἀναχαιτίσαι νοῦν, ἵνα πάντα γενναίως φέρωσι τὰ συμβαίνοντα, κἂν ὑβρίζωσί τινες, κἂν ἀνοσίως ἐπιβουλεύωσι."},
+      {"id": "francisco-assis-regra-22-inimigos-sao-amigos", "autor": "São Francisco de Assis", "sobre": "frade (1181/82–1226), fundador dos Frades Menores", "obra": "Regra não bulada (Regula non bullata)", "passagem": "cap. XXII, 1-4 (texto latino (Wikisource))", "texto": "Consideremos todos, irmãos, o que diz o Senhor: «Amai os vossos inimigos, fazei o bem aos que vos odeiam». […] São, pois, nossos amigos todos aqueles que injustamente nos causam tribulações e angústias, vergonhas e injúrias, dores e tormentos, martírio e morte; devemos amá-los muito, porque, pelo que nos causam, temos a vida eterna.", "link": "https://la.wikisource.org/wiki/Regula_non_Bullata_%28Franciscus_Assisiensis%29", "original": "Attendamus, omnes fratres, quod dicit Dominus: Diligite inimicos vestros et benefacite his qui oderunt vos (cfr. Mt 5,44 par.), [...] Amici igitur nostri sunt omnes illi, qui nobis iniuste inferunt tribulationes et angustias, verecundias et iniurias, dolores et tormenta, martyrium et mortem; quos multum diligere debemus, quia ex hoc quod nobis inferunt, habemus vitam aeternam."}
+     ]
+    },
+    {
+     "id": "face",
+     "titulo": "Oferecer a outra face é vencer o mal com o bem",
+     "versiculos": [29],
+     "itens": [
+      {"id": "ambrosio-lucam-5-76-a-outra-face-quebra-a-ira", "autor": "Santo Ambrósio", "sobre": "bispo de Milão (c. 340–397), Doutor da Igreja", "obra": "Exposição do Evangelho segundo Lucas (Expositio Evangelii secundum Lucam)", "passagem": "livro V, n. 76 (PL 15)", "texto": "Que há de tão admirável como oferecer a outra face a quem te bate? Não se quebra assim todo o ímpeto de quem está indignado, e a ira não se acalma? Não acontece que, pela paciência, a pancada se volte contra quem a deu, com um arrependimento maior? Deste modo afastas a injúria e ganhas o favor do outro. E muitas vezes nascem grandes motivos de amizade quando à insolência se responde com paciência, e à injúria com um favor.", "link": "https://mlat.uzh.ch/browser/cps_2.AmbMed.ExEvSeL", "original": "Quid autem tam mirum, quam percutienti maxillam praebere alteram? Nonne omnis indignantis frangitur impetus, ira sedatur? Nonne fit per patientiam, ut sua amplius poenitentia reverberes verberantem? Ita erit ut et injuriam repellas, et gratiam quaeras. Ac saepe maximae causae amoris existunt, cum patientia insolentiae, gratia refertur injuriae."},
+      {"id": "bento-xvi-angelus-2007-02-18-outra-face-cadeia-injustica", "autor": "Bento XVI", "sobre": "papa (1927–2022)", "obra": "Ângelus de 18 de fevereiro de 2007", "passagem": "sobre Lc 6,27-29 (vatican.va (texto italiano))", "texto": "Com razão esta página do Evangelho é considerada a carta magna da não violência cristã, que não consiste em render-se ao mal, segundo uma falsa interpretação de «oferecer a outra face», mas em responder ao mal com o bem, quebrando assim a cadeia da injustiça.", "link": "https://www.vatican.va/content/benedict-xvi/it/angelus/2007/documents/hf_ben-xvi_ang_20070218.html", "original": "Giustamente questa pagina evangelica viene considerata la magna charta della nonviolenza cristiana, che non consiste nell’arrendersi al male – secondo una falsa interpretazione del \"porgere l’altra guancia\" (cfr Lc 6,29) – ma nel rispondere al male con il bene (cfr Rm 12,17-21), spezzando in tal modo la catena dell’ingiustizia."}
+     ]
+    },
+    {
+     "id": "dar",
+     "titulo": "Dar a quem pede, e não reclamar o que nos tiram",
+     "versiculos": [30],
+     "itens": [
+      {"id": "basilio-sl14-dar-com-amor-e-discernimento", "autor": "São Basílio Magno", "sobre": "bispo de Cesareia da Capadócia (c. 330–379), Doutor da Igreja", "obra": "Homilias sobre os Salmos (Homiliae super Psalmos)", "passagem": "homilia 1 sobre o Salmo 14 (PG 29)", "texto": "«Dá a quem te pede.» Ele quer que, pelo amor, sejas simples e largo para com os que pedem, e que, pela razão, distingas a necessidade de cada um dos que te suplicam.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Basilius%20Caesariensis_PG%2029-32/Homiliae%20super%20Psalmos.pdf", "original": "Τῷ αἰτοῦντί σε δός. Βούλεταί σε διὰ μὲν τὴν ἀγάπην ἐν ἁπλότητι ἀνειμένον εἶναι πρὸς τοὺς αἰτοῦντας, λογισμῷ δὲ πάλιν διακρίνειν ἑκάστου τὴν χρείαν τῶν προσαιτούντων."},
+      {"id": "teresinha-manuscrito-c-nao-reclamar-o-que-tiram", "autor": "Santa Teresa do Menino Jesus e da Sagrada Face", "sobre": "virgem (1873–1897), carmelita descalça, Doutora da Igreja", "obra": "História de uma alma (Histoire d’une âme)", "passagem": "manuscrito C (edição francesa, Project Gutenberg, n. 36708)", "texto": "Eu dizia: «Jesus não quer que eu reclame o que me pertence; isso deveria parecer-me muito natural, pois na verdade nada me pertence como próprio; devo, portanto, alegrar-me quando me acontece sentir a pobreza da qual fiz voto solene».", "link": "https://www.gutenberg.org/ebooks/36708", "original": "Je disais: Jésus ne veut pas que je réclame ce qui m'appartient; cela devrait me paraître tout naturel, puisque réellement rien ne m'appartient en propre: je dois donc me réjouir lorsqu'il m'arrive de sentir la pauvreté dont j'ai fait le vœu solennel."}
+     ]
+    },
+    {
+     "id": "emprestar",
+     "titulo": "Amar quem não nos ama e emprestar sem nada esperar",
+     "versiculos": [32, 34, 35],
+     "itens": [
+      {"id": "beda-lc-6-32-amar-quem-nao-nos-ama", "autor": "São Beda, o Venerável", "sobre": "monge (c. 673–735), Doutor da Igreja", "obra": "Comentário ao Evangelho de Lucas (In Lucae Evangelium expositio)", "passagem": "sobre Lc 6,31-32 (PL 92)", "texto": "Amar de volta quem nos ama, a todos ensinou a natureza. Mas levar ao amor, com benefícios, quem não nos ama, só a doutrina de Cristo o ensinou aos perfeitos.", "link": "https://mlat.uzh.ch/browser?idno=8470", "original": "Nam redamare amantem, cunctos natura docuit. Non amantem vero beneficiis ad amorem cogere Christi solum doctrina perfectos instituit."},
+      {"id": "nissa-usurarios-emprestar-a-deus-sem-comercio", "autor": "São Gregório de Nissa", "sobre": "bispo de Nissa (c. 335–c. 395), irmão de São Basílio", "obra": "Contra os usurários (Contra usurarios)", "passagem": "discurso contra os que emprestam a juros (PG 46)", "texto": "Sê sensato, homem: não ultrajes a Deus nem o tenhas em menor conta do que os banqueiros, nos quais confias sem hesitar quando te dão garantia. Dá a um fiador que não morre, confia num recibo que não se rouba nem se rasga. Não perguntes pelo lucro: dá o benefício sem fazer comércio, e verás Deus retribuir-te o favor com acréscimo.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Gregory%20of%20Nyssa_PG%2044-46/Contra%20usurarios.pdf", "original": "σωφρόνησον, ἄνθρωπε· μὴ καθυβρίσῃς τὸν θεὸν μηδὲ ἡγήσῃ τῶν τραπεζιτῶν ἀτιμότερον, οἷς ἐγγυωμένοις ἀναμφιβόλως πιστεύεις. δὸς ἐγγυητῇ μὴ ἀποθνῄσκοντι, πίστευσον χειρογράφῳ μὴ κλεπτομένῳ μηδὲ σπαρασσομένῳ. μὴ ἐπερωτήσῃς τὴν ἐργασίαν, ἀλλὰ δὸς ἀκαπήλευτον τὴν εὐεργεσίαν, καὶ ὄψει σοι τὸν θεὸν μετὰ προσθήκης ἀποδιδόντα τὴν χάριν."},
+      {"id": "tomas-suma-ii-ii-78-emprestar-sem-esperar-esperanca-em-deus", "autor": "São Tomás de Aquino", "sobre": "dominicano (1225–1274), Doutor da Igreja", "obra": "Suma teológica (Summa theologiae)", "passagem": "II-II, q. 78, a. 1, ad 4 (Corpus Thomisticum (texto latino))", "texto": "Nem sempre se está obrigado a emprestar, e, quanto a isso, o empréstimo é um conselho; mas não procurar lucro no empréstimo é preceito. […] Não devemos emprestar, nem fazer bem algum, pela esperança posta no homem, mas pela esperança posta em Deus.", "link": "https://www.corpusthomisticum.org/sth3061.html", "original": "dare mutuum non semper tenetur homo, et ideo quantum ad hoc ponitur inter consilia. Sed quod homo lucrum de mutuo non quaerat, hoc cadit sub ratione praecepti. [...] Non enim debemus mutuum dare, vel quodcumque bonum facere, propter spem hominis, sed propter spem Dei."},
+      {"id": "teresinha-manuscrito-c-emprestar-sem-esperar", "autor": "Santa Teresa do Menino Jesus e da Sagrada Face", "sobre": "virgem (1873–1897), carmelita descalça, Doutora da Igreja", "obra": "História de uma alma (Histoire d’une âme)", "passagem": "manuscrito C (edição francesa, Project Gutenberg, n. 36708)", "texto": "Oh! sim, a recompensa é grande, mesmo na terra. Neste caminho, só o primeiro passo custa. «Emprestar sem nada esperar» parece duro; preferiríamos dar, porque uma coisa dada já não nos pertence.", "link": "https://www.gutenberg.org/ebooks/36708", "original": "Oh! oui, la récompense est grande, même sur la terre. Dans cette voie, il n'y a que le premier pas qui coûte. Prêter sans en rien espérer, cela paraît dur; on aimerait mieux donner, car une chose donnée n'appartient plus."}
+     ]
+    },
+    {
+     "id": "misericordia",
+     "titulo": "A misericórdia nos torna semelhantes ao Pai",
+     "versiculos": [36],
+     "itens": [
+      {"id": "cirilo-lc-6-36-misericordia-nos-forma-para-deus", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário ao Evangelho de Lucas (Commentarii in Lucam)", "passagem": "sobre Lc 6,36 (PG 72)", "texto": "Grande é a glória da misericórdia. Por isso está escrito: «Grande coisa é o homem, e preciosa o homem misericordioso.» Pois esta virtude nos forma à semelhança de Deus e imprime em nossas almas como que alguns traços da natureza mais alta.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarii%20in%20Lucam_.pdf", "original": "Μέγα τῆς ἐλεημοσύνης τὸ καύχημα. Καὶ γοῦν γέγραπται, ὡς \"Μέγα ἄνθρωπος, καὶ τίμιον ἀνὴρ ἐλεήμων.\" Μορφοῖ γὰρ ἡμᾶς πρὸς Θεὸν ἡ ἀρετὴ, καὶ τῆς ἀνωτάτω φύσεως οἱονεί τινας χαρακτῆρας ταῖς ἡμετέραις ψυχαῖς ἐνεργάζεται."},
+      {"id": "escriva-amigos-de-deus-232-misericordia-coracao-vivo", "autor": "São Josemaria Escrivá", "sobre": "presbítero (1902–1975), fundador do Opus Dei", "obra": "Amigos de Deus (Amigos de Dios)", "passagem": "n. 232 (escriva.org (espanhol))", "texto": "A misericórdia não se limita a uma simples atitude de compaixão: identifica-se com a superabundância da caridade, que traz consigo, ao mesmo tempo, a superabundância da justiça. Misericórdia significa manter o coração em carne viva.", "link": "https://escriva.org/es/amigos-de-dios/232/", "original": "La misericordia no se queda en una escueta actitud de compasión: la misericordia se identifica con la superabundancia de la caridad que, al mismo tiempo, trae consigo la superabundancia de la justicia. Misericordia significa mantener el corazón en carne viva"}
+     ]
+    }
+   ]
+  },
+  "6": {
+   "temas": [
+    {
+     "id": "julgar",
+     "titulo": "Quem não quer ser julgado não julga o irmão",
+     "versiculos": [37],
+     "itens": [
+      {"id": "leao-sermao-17-sentenca-na-mao-de-quem-julga", "autor": "São Leão Magno", "sobre": "papa (c. 400–461), Doutor da Igreja", "obra": "Sermões (Sermones)", "passagem": "sermão 17 (16 na outra numeração) (PL 54)", "texto": "O Senhor diz: «Sede misericordiosos, como o vosso Pai é misericordioso; perdoai, e sereis perdoados.» Que há de mais benigno do que esta justiça? Que há de mais clemente do que esta retribuição, em que a sentença de quem há de julgar é posta nas mãos de quem há de ser julgado?", "link": "https://mlat.uzh.ch/browser?idno=7631", "original": "dicente Domino: Estote misericordes, sicut et Pater vester misericors est; dimittite, et dimittetur vobis. Quid hac justitia benignius? Quid hac retributione clementius, ubi sententia judicaturi in potestate ponitur judicandi?"},
+      {"id": "cirilo-lc-6-37-compadecer-em-vez-de-julgar", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário ao Evangelho de Lucas (Commentarii in Lucam)", "passagem": "sobre Lc 6,37 (PG 72)", "texto": "Muito mais se deveria ter compaixão dos fracos, prostrados que estão pelos assaltos das paixões e presos sem saída nos laços do pecado: rezar por eles, exortá-los, despertá-los para a vigilância e procurar não cair nas mesmas faltas.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarii%20in%20Lucam_.pdf", "original": "Καίτοι μᾶλλον ἐχρῆν ἀσθενοῦντας ἐλεεῖν, ὡς ταῖς τῶν παθῶν ἐφόδοις ὑπεστρωμένους, καὶ τοῖς ἁμαρτίας βρόχοις ἀφύκτως ἐνειλημμένους, καὶ ὑπερεύχεσθαι τῶν τούτων, καὶ παρακαλεῖν αὐτοὺς, καὶ διεγείρειν εἰς νῆψιν, καὶ πειρᾶσθαι μὴ τοῖς ἴσοις περιπεσεῖν αἰτιάμασιν."},
+      {"id": "francisco-sales-introducao-iii-28-nao-julgar-julgar-se", "autor": "São Francisco de Sales", "sobre": "bispo de Genebra (1567–1622), Doutor da Igreja", "obra": "Introdução à vida devota (Introduction à la vie dévote)", "passagem": "III parte, cap. 28, «Des jugemens téméraires» (texto francês, Project Gutenberg n. 53540)", "texto": "Para não sermos julgados, é igualmente necessário não julgar os outros e julgar-nos a nós mesmos; pois, assim como Nosso Senhor nos proíbe uma coisa, o Apóstolo nos ordena a outra, dizendo: «Se nos julgássemos a nós mesmos, não seríamos julgados». Mas, ó Deus, fazemos tudo ao contrário.", "link": "https://www.gutenberg.org/cache/epub/53540/pg53540.txt", "original": "C'est une chose également nécessaire pour n'être point jugé, de ne point juger les autres et de se juger soi-même; car, comme Notre-Seigneur nous défend l'un, l'Apôtre nous ordonne l'autre, en disant: Si nous nous jugions nous-mêmes, nous ne serions pas jugés. Mais, ô Dieu! nous faisons tout le contraire"},
+      {"id": "francisco-misericordiae-vultus-14-nao-julgar", "autor": "Papa Francisco", "sobre": "papa (1936–2025)", "obra": "Bula Misericordiae Vultus", "passagem": "n. 14 (Misericordiae vultus (vatican.va, italiano))", "texto": "Se não se quer incorrer no juízo de Deus, ninguém pode tornar-se juiz do próprio irmão. Com efeito, os homens, no seu julgamento, ficam na superfície, ao passo que o Pai olha o íntimo. Quanto mal fazem as palavras quando são movidas por sentimentos de ciúme e inveja!", "link": "https://www.vatican.va/content/francesco/it/bulls/documents/papa-francesco_bolla_20150411_misericordiae-vultus.html", "original": "Se non si vuole incorrere nel giudizio di Dio, nessuno può diventare giudice del proprio fratello. Gli uomini, infatti, con il loro giudizio si fermano alla superficie, mentre il Padre guarda nell’intimo. Quanto male fanno le parole quando sono mosse da sentimenti di gelosia e invidia!"}
+     ]
+    },
+    {
+     "id": "dar-se",
+     "titulo": "Perdoar e dar: o que se semeia e o que se colhe de Deus",
+     "versiculos": [37, 38],
+     "itens": [
+      {"id": "agostinho-sermao-259-perdoar-sem-gastar-nada", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Sermões (Sermones)", "passagem": "sermão 259 (PL 38)", "texto": "Não se te diz: «Tira a bolsa, abre a arca, destranca o celeiro.» Nem tampouco se te diz: «Vem, caminha, corre, apressa-te, intercede, fala, visita, trabalha.» Parado no mesmo lugar, lançaste fora do teu peito o que tinhas contra o teu irmão: fizeste uma obra de misericórdia sem nenhum gasto, sem nenhum trabalho, só com a bondade, só com um pensamento de misericórdia.", "link": "https://mlat.uzh.ch/browser?idno=7335", "original": "Non tibi dicitur, Profer sacculum, aperi arcam, resigna horreum: neque hoc tibi dicitur, Veni, ambula, curre, festina, intercede, loquere, visita, labora. Stans uno loco projecisti de pectore tuo duo tenes contra fratrem tuum, fecisti misericordiam, nullo sumptu, nullo labore, sola bonitate, sola misericordiae cogitatione."},
+      {"id": "agostinho-sermao-42-mendigo-diz-o-pai-de-familia", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Sermões (Sermones)", "passagem": "sermão 42, 2 (PL 38)", "texto": "«Perdoai», diz ele, «e sereis perdoados; dai, e será dado a vós.» Quando diz: «Dai, e será dado a vós», repara a quem o diz. Deus o diz ao homem, o imortal o diz ao mortal, o grande pai de família o diz ao mendigo. Não nos há de tirar o que lhe dermos. Achamos a quem emprestar. Demos a juros, mas a Deus, não a um homem. Damos àquele que tem de sobra, damos àquele que nos deu o que havemos de dar.", "link": "https://mlat.uzh.ch/browser?idno=7334", "original": "Dimittite, inquit, et dimittetur vobis; date, et dabitur vobis. Quando dicit, Date, et dabitur vobis, attende cui dicat. Homini dicit Deus, mortali dicit immortalis, mendico dicit tantus paterfamilias. Neque enim hoc revocaturus est quod dedimus. Invenimus quem feneremus. Demus in usuram, sed Deo, non homini. Ei damus qui abundat, ei damus qui dedit quod demus."},
+      {"id": "leao-sermao-17-semeia-o-que-colheras", "autor": "São Leão Magno", "sobre": "papa (c. 400–461), Doutor da Igreja", "obra": "Sermões (Sermones)", "passagem": "sermão 17 (16 na outra numeração) (PL 54)", "texto": "Sê constante, cristão generoso: dá o que hás de receber, semeia o que hás de ceifar, espalha o que hás de recolher. Não temas a perda, não suspires por uma colheita incerta. Os teus bens, quando bem distribuídos, aumentam.", "link": "https://mlat.uzh.ch/browser?idno=7631", "original": "Constans esto, Christiane largitor: da quod accipias, sere quod metas, sparge quod colligas. Noli metuere dispendium, noli de dubio suspirare proventu. Substantia tua cum bene erogatur, augetur."}
+     ]
+    },
+    {
+     "id": "cego",
+     "titulo": "O guia cego, o discípulo e a trave no próprio olho",
+     "versiculos": [39, 40, 41, 42],
+     "itens": [
+      {"id": "beda-lc-6-39-guiar-o-cego-com-o-coracao-sereno", "autor": "São Beda, o Venerável", "sobre": "monge (c. 673–735), Doutor da Igreja", "obra": "Comentário ao Evangelho de Lucas (In Lucae Evangelium expositio)", "passagem": "sobre Lc 6,39 (PL 92)", "texto": "Se, diz ele, a ira contra o violento e a cobiça contra o que te pede te cegarem, poderás porventura, com o espírito viciado, curar o vício dele? Ou será tido por culpado só aquele que fez a injustiça, e não também tu, que não a soubeste suportar? Mas, se a maldade dele te achar manso e de coração tranquilo, também ele será movido ao arrependimento, e tu receberás o prêmio da paciência, porque procuravas guiar para a luz um cego com o olho que vê, isto é, com o coração sereno.", "link": "https://mlat.uzh.ch/browser?idno=8470", "original": "Si te (inquit) ira contra violentum, et contra petentem philargyria, caecaverit, nunquid tua mente vitiata vitium ejus curare poteris? aut ille solus, qui injuriam fecit, et non tu etiam, qui ferre nesciebas, reus deputaberis? At si mitem te tranquillique pectoris ejus improbitas invenerit, et ille ad poenitentiam movebitur, et tu patientiae praemio donaberis, quia caecum vidente oculo, hoc est, corde sereno, ducere curabas ad lumen."},
+      {"id": "godefrido-admont-lc-6-40-discipulo-abaixo-do-mestre", "autor": "Godefrido de Admont", "sobre": "abade beneditino de Admont (c. 1060–1165), pregador", "obra": "Homilias dominicais (Homiliae dominicales)", "passagem": "homilia 64, sobre Lc 6, 36-42 (PL 174)", "texto": "És discípulo: como discípulo, deves estar abaixo. Para isso Deus te colocou, para seres discípulo. Não procures erguer-te acima do mestre, não presumas tentar o que não te foi confiado. «Todo o que estiver bem formado será como o seu mestre.» A perfeição do discípulo não consiste só em imitar a vida louvável do mestre com atos exteriores; será deveras perfeito se for como é o seu mestre.", "link": "https://archive.org/details/patrologiaecursu174mign", "original": "Discipulus es, ut discipulus subesse debes. Ad hoc enim ordinatus a Deo es, ut sis discipulus. Erigere te super magistrum ne quaesieris, quod commissum tibi non est, attentare ne praesumpseris. Perfectus autem omnis erit, si sit sicut magister ejus. Perfectio discipuli in eo non solum constat si laudabilem vitam magistri exterioribus tantum actibus imitetur; sed vere perfectus erit, si sit sicut est magister ejus"},
+      {"id": "beda-lc-6-42-condenar-em-vez-de-corrigir", "autor": "São Beda, o Venerável", "sobre": "monge (c. 673–735), Doutor da Igreja", "obra": "Comentário ao Evangelho de Lucas (In Lucae Evangelium expositio)", "passagem": "sobre Lc 6,41-42 (PL 92)", "texto": "Muitos, dominados pela soberba, pelo ódio, pela cobiça, pela avareza ou por qualquer outro pecado, julgando-os leves ou de nenhuma importância, repreendem com a maior dureza aqueles que veem perturbados por uma ira súbita, como quem teve o olho da alma tirado da sua pureza habitual por um cisco que entrou; e, esquecidos do preceito do Senhor, que diz: «Não condeneis, e não sereis condenados», gostam mais de censurar e condenar que de emendar e corrigir.", "link": "https://mlat.uzh.ch/browser?idno=8470", "original": "Multi enim superbia, vel odio, philargyria, vel avaritia, vel alio quolibet crimine praeventi, laevia haec aut nulla judicantes, acerrime corripiunt eos quos subita viderint ira turbatos, oculum mentis a solito puritatis statu, quasi festuca irruente, mutasse, atque immemores dominici praecepti, quo ait: Nolite condemnare, et non condemnabimini, magis amant vituperare et damnare, quam emendare atque corrigere."}
+     ]
+    }
+   ]
+  },
+  "7": {
+   "temas": [
+    {
+     "id": "frutos",
+     "titulo": "A boca e as obras mostram o que há no coração",
+     "versiculos": [43, 44, 45],
+     "itens": [
+      {"id": "haimo-figos-e-espinheiros-nas-pessoas", "autor": "Haimo de Auxerre", "sobre": "monge beneditino (séc. IX (m. c. 865)); publicado na PL como «Haimo de Halberstadt»", "obra": "Homilias sobre o ano litúrgico (Homiliae de tempore)", "passagem": "homilia 141, sobre Lc 6, 43-48 (PL 118)", "texto": "Há, com efeito, alguns em quem os aguilhões do pecado são tantos que não se pode conviver com eles sem se ferir: vivendo mal consigo mesmos, são para os próximos amargos, ásperos e desagradáveis, por viverem mal ou por fazerem injúrias. Outros, porém, como uma videira, mostram nas suas obras a doce lembrança da pátria do céu e, espalhando o perfume de uma boa fama, atraem outros ao amor celeste.", "link": "https://mlat.uzh.ch/browser?idno=9086", "original": "Sunt enim nonnulli, in quibus ita aculei peccatorum abundant, ut eorum societas absque laesione haberi non possit, quoniam cum male in seipsis vivant, proximis amari, asperi et insuaves existunt vel male vivendo, vel injurias irrogando. Sunt vero alii, qui velut vitis, dulcem coelestis patriae memoriam in suis operibus ostendentes, et fragrantiam bonae opinionis reddentes, ad amorem coelestem alios pertrahunt"},
+      {"id": "gregorio-morais-11-a-boca-fala-do-que-se-ama", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Moralia sobre Jó (Moralia in Iob)", "passagem": "livro XI, sobre Jó 12, 20 (PL 75)", "texto": "Quando o espírito se abrasa no amor das coisas terrenas, é sempre das coisas terrenas que fala. Por isso a Verdade diz no Evangelho: «A boca fala do que transborda do coração: o homem bom, do bom tesouro, tira o bem; e o mau, do mau tesouro, tira o mal.»", "link": "https://mlat.uzh.ch/browser?idno=21427", "original": "quatenus cum mens ejus terrenarum rerum amore incenditur, de terrenis rebus semper loquatur. Unde in Evangelio Veritas dicit: Ex abundantia cordis os loquitur: Bonus homo de bono thesauro profert bona, et malus homo de malo thesauro profert mala."}
+     ]
+    }
+   ]
+  },
+  "8": {
+   "temas": [
+    {
+     "id": "senhor",
+     "titulo": "Chamar Jesus de Senhor e não fazer o que ele diz",
+     "versiculos": [46],
+     "itens": [
+      {"id": "beda-lc-6-46-folhas-sem-frutos", "autor": "São Beda, o Venerável", "sobre": "monge (c. 673–735), Doutor da Igreja", "obra": "Comentário ao Evangelho de Lucas (In Lucae Evangelium expositio)", "passagem": "sobre Lc 6,46 (PL 92)", "texto": "«Por que me chamais: Senhor, Senhor, e não fazeis o que eu digo?» É como se dissesse, por outras palavras: «Por que vos gabais de produzir as folhas de uma reta confissão, vós que não mostrais nenhum fruto de boas obras?»", "link": "https://mlat.uzh.ch/browser?idno=8470", "original": "Quid autem vocatis me Domine, Domine, et non facitis, quae dico? Ac si aliis verbis ita diceret: Quid folia rectae confessionis vos germinare jactatis, qui nullos operis boni fructus ostenditis?"},
+      {"id": "bernardo-diversos-91-oracao-sem-mortificar", "autor": "São Bernardo de Claraval", "sobre": "abade cisterciense (1090–1153), Doutor da Igreja", "obra": "Sermões sobre diversos assuntos (Sermones de diversis)", "passagem": "sermão 91 (PL 183)", "texto": "Do mesmo modo, se alguém rezar, mas não cuidar de mortificar a sua carne, ouvirá: «Por que me chamais: Senhor, Senhor, e não fazeis o que eu digo?»", "link": "https://mlat.uzh.ch/browser?idno=11257", "original": "Item si oraverit, et carnem suam mortificare neglexerit, audiet: Quid vocatis me, Domine, Domine, et non facitis quae dico?"}
+     ]
+    },
+    {
+     "id": "fundo",
+     "titulo": "Cavar fundo: o exercício de cada dia e a humildade",
+     "versiculos": [47, 48],
+     "itens": [
+      {"id": "cirilo-lc-6-48-cavou-fundo-o-exercicio-de-cada-dia", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário ao Evangelho de Lucas (Commentarii in Lucam)", "passagem": "sobre Lc 6,47-48 (PG 72)", "texto": "É preciso firmar-nos nos preceitos do Senhor pelo exercício de cada dia, para que o prazer, arremetendo como águas violentas, não desfaça as nossas convicções frágeis, mas a virtude, indestrutível, se mostre vitoriosa nas adversidades.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarii%20in%20Lucam_.pdf", "original": "Δεῖ γὰρ διὰ τῆς καθ' ἡμέραν ἀσκήσεως βεβαιοῦν ἑαυτοὺς τοῖς τοῦ Κυρίου παραγγέλμασιν, ἵνα μὴ καθάπερ βιαίων ὑδάτων προσβαλοῦσα ἡδονὴ, σαθρὰ τὰ ἐν ἡμῖν δόγματα διασκεδάσῃ· ἀλλ' ἐνευδοκιμήσῃ τοῖς ἐναντίοις πράγμασιν, ἀκατάλυτος οὖσα ἡ ἀρετή·"},
+      {"id": "boaventura-lucam-6-cavou-fundo-humildade", "autor": "São Boaventura", "sobre": "ministro geral franciscano (1217/21–1274), bispo, Doutor da Igreja", "obra": "Comentário ao Evangelho de Lucas (Commentarius in Evangelium S. Lucae)", "passagem": "sobre Lc 6,48 (Opera omnia, t. VII, Quaracchi, 1895)", "texto": "Cava mais fundo quem mais desce pela humildade, e o seu edifício sobe mais alto, porque «quem se humilha será exaltado».", "link": "https://archive.org/download/operaomnia07bona/operaomnia07bona_djvu.txt", "original": "Ille autem altius fodit, qui magis per humilitatem descendit, et huius aedificium altius ascendit, quia « qui se humiliat exaltabitur »"}
+     ]
+    }
+   ]
+  }
+ }
+}

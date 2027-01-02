@@ -1,0 +1,281 @@
+{
+ "livro": "lucas",
+ "cap": 8,
+ "estado": "em revisão",
+ "atualizado": "2027-01-01",
+ "trechos": [
+  {"id": "1", "titulo": "As mulheres que serviam a Jesus", "de": 1},
+  {"id": "2", "titulo": "A parábola do semeador", "de": 4},
+  {"id": "3", "titulo": "A lâmpada", "de": 16},
+  {"id": "4", "titulo": "A mãe e os irmãos de Jesus", "de": 19},
+  {"id": "5", "titulo": "A tempestade acalmada", "de": 22},
+  {"id": "6", "titulo": "O endemoninhado geraseno", "de": 26},
+  {"id": "7", "titulo": "A filha de Jairo e a mulher com hemorragia", "de": 40}
+ ],
+ "texto": [
+  {"s": "As mulheres que serviam a Jesus"},
+  {"v": 1, "t": "Aconteceu depois que ele percorria cidades e aldeias, pregando e anunciando a boa nova do Reino de Deus; e com ele iam os Doze"},
+  {"v": 2, "t": "e algumas mulheres que tinham sido curadas de espíritos maus e de enfermidades: Maria, chamada Madalena, da qual tinham saído sete demônios;"},
+  {"v": 3, "t": "Joana, mulher de Cusa, procurador de Herodes; Susana e muitas outras, que os serviam com os seus bens."},
+  {"s": "A parábola do semeador"},
+  {"v": 4, "t": "Reunindo-se uma grande multidão, e vindo a ele gente de todas as cidades, disse por parábola:"},
+  {"v": 5, "t": "Saiu o semeador a semear a sua semente. E, ao semear, uma parte caiu à beira do caminho e foi pisada; e as aves do céu a comeram."},
+  {"v": 6, "t": "Outra caiu sobre a rocha e, tendo nascido, secou, porque não tinha umidade."},
+  {"v": 7, "t": "Outra caiu no meio dos espinhos; e os espinhos, crescendo com ela, a sufocaram."},
+  {"v": 8, "t": "Outra caiu em terra boa e, tendo nascido, produziu fruto, cem por um. Dizendo isso, exclamava: Quem tem ouvidos para ouvir, ouça."},
+  {"v": 9, "t": "Os seus discípulos perguntavam-lhe o que significava essa parábola.", "np": 1},
+  {"v": 10, "t": "Ele disse: A vós foi dado conhecer os mistérios do Reino de Deus; aos demais, em parábolas, para que, vendo, não vejam, e, ouvindo, não entendam."},
+  {"v": 11, "t": "Esta é a parábola: a semente é a palavra de Deus.", "np": 1},
+  {"v": 12, "t": "Os que estão à beira do caminho são os que ouvem; depois vem o diabo e tira-lhes do coração a palavra, para que não creiam e se salvem."},
+  {"v": 13, "t": "Os que estão sobre a rocha são os que, ao ouvirem, recebem a palavra com alegria; mas não têm raiz, creem por algum tempo e, na hora da provação, desistem."},
+  {"v": 14, "t": "O que caiu entre os espinhos são os que ouviram, mas, ao seguirem o caminho, são sufocados pelas preocupações, pelas riquezas e pelos prazeres da vida, e não chegam a dar fruto maduro."},
+  {"v": 15, "t": "O que caiu em terra boa são os que, ouvindo a palavra com coração reto e bom, a retêm e dão fruto pela perseverança."},
+  {"s": "A lâmpada"},
+  {"v": 16, "t": "Ninguém acende uma lâmpada e a cobre com uma vasilha ou a põe debaixo da cama; mas põe-na sobre o candeeiro, para que os que entram vejam a luz."},
+  {"v": 17, "t": "Porque nada há oculto que não venha a manifestar-se, nem escondido que não venha a ser conhecido e a vir à luz."},
+  {"v": 18, "t": "Vede, pois, como ouvis; porque ao que tem será dado, e ao que não tem, até o que julga ter lhe será tirado."},
+  {"s": "A mãe e os irmãos de Jesus"},
+  {"v": 19, "t": "Vieram a ele sua mãe e seus irmãos, e não podiam aproximar-se dele por causa da multidão."},
+  {"v": 20, "t": "Foi-lhe anunciado: Tua mãe e teus irmãos estão lá fora e querem ver-te."},
+  {"v": 21, "t": "Mas ele lhes respondeu: Minha mãe e meus irmãos são estes que ouvem a palavra de Deus e a põem em prática."},
+  {"s": "A tempestade acalmada"},
+  {"v": 22, "t": "Aconteceu que, num daqueles dias, entrou numa barca com os seus discípulos e lhes disse: Passemos à outra margem do lago. E partiram."},
+  {"v": 23, "t": "Enquanto navegavam, ele adormeceu. E desceu sobre o lago um vendaval; a barca enchia-se de água, e corriam perigo."},
+  {"v": 24, "t": "Aproximando-se, despertaram-no, dizendo: Mestre, Mestre, perecemos! Ele, despertando, repreendeu o vento e a fúria da água; cessaram, e fez-se bonança.", "np": 1},
+  {"v": 25, "t": "E disse-lhes: Onde está a vossa fé? Eles, atemorizados, admiraram-se, dizendo uns aos outros: Quem é este, que dá ordens até mesmo aos ventos e à água, e lhe obedecem?"},
+  {"s": "O endemoninhado geraseno"},
+  {"v": 26, "t": "E navegaram para a região dos gerasenos, que fica defronte da Galileia."},
+  {"v": 27, "t": "Quando desembarcou em terra, veio ao seu encontro um homem da cidade, possuído por demônios; havia muito tempo não vestia roupa nem morava em casa, mas nos sepulcros."},
+  {"v": 28, "t": "Vendo Jesus, gritou, prostrou-se diante dele e disse com grande voz: Que tenho eu contigo, Jesus, Filho do Deus Altíssimo? Peço-te que não me atormentes.", "np": 1},
+  {"v": 29, "t": "Pois ordenava ao espírito imundo que saísse daquele homem; muitas vezes se apoderara dele, e era guardado preso com cadeias e grilhões; mas, quebrando as prisões, era impelido pelo demônio para os desertos."},
+  {"v": 30, "t": "Perguntou-lhe Jesus: Qual é o teu nome? Ele disse: Legião — porque muitos demônios tinham entrado nele."},
+  {"v": 31, "t": "E suplicavam-lhe que não os mandasse para o abismo."},
+  {"v": 32, "t": "Havia ali uma grande manada de porcos, pastando no monte; e suplicaram-lhe que lhes permitisse entrar neles. E ele o permitiu.", "np": 1},
+  {"v": 33, "t": "Saindo os demônios do homem, entraram nos porcos; e a manada precipitou-se pelo despenhadeiro no lago, e afogou-se."},
+  {"v": 34, "t": "Vendo os pastores o que acontecera, fugiram e contaram na cidade e pelos campos.", "np": 1},
+  {"v": 35, "t": "Saíram para ver o que acontecera; vieram a Jesus e encontraram o homem, de quem tinham saído os demônios, sentado aos pés de Jesus, vestido e em seu juízo perfeito; e tiveram medo."},
+  {"v": 36, "t": "Os que tinham visto contaram-lhes como fora salvo o endemoninhado."},
+  {"v": 37, "t": "E toda a multidão da região dos gerasenos lhe rogou que se retirasse deles, porque grande temor os tomara. Ele entrou na barca e voltou."},
+  {"v": 38, "t": "O homem, de quem tinham saído os demônios, pedia-lhe para ficar com ele; mas Jesus o despediu, dizendo:", "np": 1},
+  {"v": 39, "t": "Volta para tua casa e conta quanto Deus te fez. E ele foi, proclamando por toda a cidade quanto Jesus lhe fizera."},
+  {"s": "A filha de Jairo e a mulher com hemorragia"},
+  {"v": 40, "t": "Ao voltar Jesus, a multidão o recebeu, pois todos o esperavam."},
+  {"v": 41, "t": "E eis que veio um homem chamado Jairo, que era chefe da sinagoga; e, prostrando-se aos pés de Jesus, suplicava-lhe que fosse à sua casa,"},
+  {"v": 42, "t": "porque tinha uma filha única, de cerca de doze anos, que estava morrendo. Enquanto ia, as multidões o apertavam."},
+  {"v": 43, "t": "E uma mulher, que havia doze anos sofria de hemorragia e gastara com médicos tudo o que tinha para viver, sem que ninguém a pudesse curar,"},
+  {"v": 44, "t": "aproximou-se por trás e tocou a orla do seu manto; e logo se estancou a sua hemorragia."},
+  {"v": 45, "t": "E disse Jesus: Quem me tocou? Como todos negassem, disse Pedro: Mestre, as multidões te cercam e te apertam.", "np": 1},
+  {"v": 46, "t": "Mas Jesus disse: Alguém me tocou, pois senti que de mim saiu uma força."},
+  {"v": 47, "t": "A mulher, vendo que não passara despercebida, veio tremendo e, prostrando-se diante dele, declarou diante de todo o povo por que motivo o tocara e como logo ficara curada."},
+  {"v": 48, "t": "E ele lhe disse: Filha, a tua fé te salvou; vai em paz."},
+  {"v": 49, "t": "Ainda ele falava, quando veio alguém da casa do chefe da sinagoga, dizendo: Tua filha morreu; não incomodes mais o Mestre.", "np": 1},
+  {"v": 50, "t": "Mas Jesus, ouvindo, respondeu-lhe: Não temas; crê somente, e ela será salva."},
+  {"v": 51, "t": "Chegando à casa, não permitiu que ninguém entrasse com ele, senão Pedro, João e Tiago, e o pai e a mãe da menina.", "np": 1},
+  {"v": 52, "t": "Todos choravam e se lamentavam por ela. Mas ele disse: Não choreis; não está morta, mas dorme."},
+  {"v": 53, "t": "E riam-se dele, sabendo que estava morta."},
+  {"v": 54, "t": "Ele, porém, tomando-lhe a mão, exclamou: Menina, levanta-te.", "np": 1},
+  {"v": 55, "t": "E o seu espírito voltou, e ela se levantou imediatamente; e ele mandou que lhe dessem de comer."},
+  {"v": 56, "t": "Os seus pais ficaram atônitos; mas ele ordenou-lhes que a ninguém dissessem o que acontecera."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 2, "apos": "Madalena,", "texto": "De Magdala, povoado à beira do mar da Galileia.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 3, "apos": "Herodes;", "texto": "Herodes Antipas, que governava a Galileia.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 10, "apos": "não entendam.", "texto": "Is 6,9.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n04", "v": 19, "apos": "irmãos,", "texto": "Na Bíblia, «irmãos» são também os parentes próximos. A Igreja professa que Maria permaneceu sempre virgem.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n05", "v": 26, "apos": "gerasenos,", "texto": "Terra de pagãos, a leste do mar da Galileia. Por isso havia ali criação de porcos, animais impuros para os judeus.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n06", "v": 30, "apos": "Legião", "texto": "A legião romana tinha cerca de seis mil soldados.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n07", "v": 31, "apos": "abismo.", "texto": "O lugar onde os demônios ficam presos (Ap 20,1-3).", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n08", "v": 43, "apos": "médicos", "texto": "Alguns manuscritos antigos não trazem a menção aos médicos.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n09", "v": 44, "apos": "orla", "texto": "As franjas que a Lei mandava pôr nas pontas do manto, para lembrar os mandamentos (Nm 15,38-39).", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {
+  "1": {
+   "temas": [
+    {
+     "id": "mulheres",
+     "titulo": "As mulheres que seguiam Jesus e o ajudavam com os seus bens",
+     "versiculos": [2, 3],
+     "itens": [
+      {"id": "bento-xvi-audiencia-2007-02-14-mulheres-que-serviam", "autor": "Bento XVI", "sobre": "papa (1927–2022)", "obra": "Audiência geral de 14 de fevereiro de 2007", "passagem": "sobre Lc 8,2-3 (vatican.va (texto italiano))", "texto": "Exemplo eloquente são as mulheres que seguiam Jesus para ajudá-lo com os seus bens, e das quais Lucas nos transmite alguns nomes: Maria de Magdala, Joana, Susana e «muitas outras». Depois, os Evangelhos nos informam que as mulheres, ao contrário dos Doze, não abandonaram Jesus na hora da Paixão.", "link": "https://www.vatican.va/content/benedict-xvi/it/audiences/2007/documents/hf_ben-xvi_aud_20070214.html", "original": "Ne sono esempio eloquente le donne che seguivano Gesù per assisterlo con le loro sostanze e di cui Luca ci tramanda alcuni nomi: Maria di Magdala, Giovanna, Susanna e «molte altre» (cfr Lc 8,2-3). Poi i Vangeli ci informano che le donne, a differenza dei Dodici, non abbandonarono Gesù nell’ora della Passione"},
+      {"id": "jeronimo-mt-27-mulheres-sustentavam-os-mestres", "autor": "São Jerônimo", "sobre": "presbítero e tradutor da Bíblia (c. 347–420), Doutor da Igreja", "obra": "Comentário ao Evangelho de Mateus (Commentarii in Matthaeum)", "passagem": "livro IV, sobre Mt 27,55 (PL 26)", "texto": "Era costume judaico, e, pelo uso antigo do povo, não se tinha por falta, que as mulheres fornecessem dos seus bens o alimento e a roupa aos mestres.", "link": "https://mlat.uzh.ch/browser?idno=7191", "original": "Consuetudinis Judaicae fuit, nec ducebatur in culpam more gentis antiquo, ut mulieres de substantia sua victum atque vestitum praeceptoribus ministrarent."},
+      {"id": "agostinho-op-monach-mulheres-que-o-serviam", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "O trabalho dos monges (De opere monachorum)", "passagem": "5, 6 (PL 40)", "texto": "E quis que mulheres o seguissem para preparar e fornecer o necessário, mostrando o que o povo de Deus deve aos evangelistas e ministros de Deus, como os habitantes das províncias aos soldados; de modo que, se alguém não quisesse usar do que lhe era devido, como não quis o apóstolo Paulo, desse mais à Igreja, não exigindo o salário devido, mas provendo com o próprio trabalho o sustento de cada dia.", "link": "https://mlat.uzh.ch/browser?idno=7408", "original": "Et mulieres voluit ut se ad praeparanda et ministranda necessaria sequerentur, ostendens quid evangelistis et ministris Dei tanquam militibus, a plebibus Dei tanquam provincialibus deberetur; ut si quis eo quod sibi deberetur, uti nollet, sicut Paulus apostolus noluit, amplius impenderet Ecclesiae, non exigendo stipendium debitum, sed quotidianum victum de suis laboribus transigendo."},
+      {"id": "escriva-caminho-981-mulheres-santa-inveja", "autor": "São Josemaria Escrivá", "sobre": "presbítero (1902–1975), fundador do Opus Dei", "obra": "Caminho (Camino)", "passagem": "n. 981 (escriva.org (espanhol))", "texto": "«Algum tempo depois, lê-se no capítulo VIII de São Lucas, andava Jesus pelas cidades e aldeias pregando e anunciando o reino de Deus, acompanhado dos Doze e de algumas mulheres, que tinham sido libertadas dos espíritos malignos e curadas de várias enfermidades: Maria, chamada Madalena, da qual tinha expulsado sete demônios, Joana, mulher de Cusa, administrador do rei Herodes, Susana e outras, que o assistiam com os seus bens.» Copio. E peço a Deus que, se alguma mulher me ler, se encha de uma santa inveja, cheia de eficácia.", "link": "https://escriva.org/es/camino/981/", "original": "«Algún tiempo después —se lee en el cap. VIII de San Lucas— andaba Jesús por las ciudades y aldeas predicando, y anunciando el reino de Dios, acompañado de los doce y de algunas mujeres, que habían sido libradas de los espíritus malignos y curadas de varias enfermedades, de María, por sobrenombre Magdalena, de la cual había echado siete demonios, y de Juana, mujer de Cusa, mayordomo del rey Herodes, y de Susana y de otras que le asistían con sus bienes». Copio. Y pido a Dios que, si alguna mujer me lee, se llene de una santa envidia, llena de eficacia."}
+     ]
+    }
+   ]
+  },
+  "2": {
+   "temas": [
+    {
+     "id": "semeador",
+     "titulo": "O semeador não teme as terras ruins: sejamos a terra boa",
+     "versiculos": [5, 11],
+     "itens": [
+      {"id": "agostinho-serm-101-semeador-sem-medo", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Sermões (Sermones)", "passagem": "sermão 101, 3 (PL 38)", "texto": "Aqui saiu o semeador a semear, sem preguiça. Pois que temeu ele, se uma parte caiu à beira do caminho, outra em lugar pedregoso, outra entre os espinhos? Se temesse essas terras difíceis, não chegaria à terra boa. […] A nós só isto importa: não sejamos caminho, nem pedra, nem espinhos, mas terra boa.", "link": "https://mlat.uzh.ch/browser/cps_2.AugHip.SeDeSc", "original": "hic exiit seminans seminare impiger. Quid enim pertimuit, quod aliud cecidit in viam, aliud in petrosa loca, aliud inter spinas? Si istas difficiles terras timeret, ad terram bonam non perveniret. [...] Hoc solum ad nos, ne via simus, ne saxum, ne spinae, sed terra bona."},
+      {"id": "bruno-hom-23-dois-celeiros-de-semente", "autor": "São Bruno de Segni", "sobre": "bispo e abade de Montecassino (c. 1045–1123)", "obra": "Homilias (Homiliae)", "passagem": "homilia 23 (PL 165)", "texto": "A semente, com efeito, é a palavra de Deus; é muita a semente, porque é grande o campo. Desta semente temos dois grandes celeiros cheios: o Novo e o Antigo Testamento. Dali tiramos tudo o que em toda parte se semeia. Vede, pois, que terra ofereceis a esta semente.", "link": "https://mlat.uzh.ch/browser?idno=21411", "original": "Semen enim est verbum Dei, multum est semen, quia magnus est ager. Hoc enim semine duo magna horrea plena habemus, Novum videlicet et Vetus Testamentum. Inde enim sumimus quidquid ubicunque seminatur. Videte ergo qualem terram huic semini exhibeatis;"},
+      {"id": "francisco-assis-regra-22-nao-sejamos-beira-do-caminho", "autor": "São Francisco de Assis", "sobre": "frade (1181/82–1226), fundador dos Frades Menores", "obra": "Regra não bulada (Regula non bullata)", "passagem": "cap. XXII, 9-10 (texto latino (Wikisource))", "texto": "Agora, depois que deixamos o mundo, nada mais temos a fazer senão seguir a vontade do Senhor e agradar-lhe. Tomemos muito cuidado para não sermos a terra à beira do caminho, ou a pedregosa, ou a cheia de espinhos.", "link": "https://la.wikisource.org/wiki/Regula_non_Bullata_%28Franciscus_Assisiensis%29", "original": "Nunc autem, postquam dimisimus mundum, nihil aliud habemus facere, nisi sequi voluntatem Domini et placere sibi ipsi. Multum caveamus, ne simus terra secus viam vel petrosa vel spinosa"}
+     ]
+    },
+    {
+     "id": "ouvir",
+     "titulo": "Ouvir com o coração e guardar a palavra na memória",
+     "versiculos": [8, 9],
+     "itens": [
+      {"id": "bruno-hom-23-quem-clama-quer-ser-ouvido", "autor": "São Bruno de Segni", "sobre": "bispo e abade de Montecassino (c. 1045–1123)", "obra": "Homilias (Homiliae)", "passagem": "homilia 23 (PL 165)", "texto": "Não sem razão Jesus clamava: pois quem clama deseja ser ouvido. Com razão, portanto, clama o Senhor, porque eram poucos ali os que o ouviam. Ouviam, é certo, a voz, ouviam também a comparação; mas não ouviam o que por aquela voz e por aquela comparação se significava. Por isso pedia ouvidos para ouvir, porque não são os ouvidos do corpo, e sim os do coração que ouvem e entendem este clamor.", "link": "https://mlat.uzh.ch/browser?idno=21411", "original": "Non sine causa clamabat Jesus; qui enim clamat audiri desiderat. Merito igitur clamat Dominus, quia pauci ibi erant qui eum audirent. Audiebant quidem vocem, audiebant et similitudinem; illud tamen non audiebant quod per illam vocem et per illam similitudinem significabatur; unde et aures audiendi requirebat, quia non aures corporis, sed potius aures cordis hunc clamorem audiunt et intelligunt."},
+      {"id": "gregorio-hom-15-o-senhor-explica-a-parabola", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Homilias sobre os Evangelhos (Homiliae in Evangelia)", "passagem": "homilia 15, 1 (PL 76)", "texto": "Por isso o próprio Senhor se dignou explicar o que dizia, para que saibais procurar o sentido das coisas também naquelas que ele mesmo não quis explicar.", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.HoInEv", "original": "Unde et idem Dominus per semetipsum dignatus est exponere quod dicebat, ut sciatis rerum significationes quaerere in iis etiam quae per semetipsum noluit explanare."},
+      {"id": "gregorio-hom-15-semente-na-memoria", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Homilias sobre os Evangelhos (Homiliae in Evangelia)", "passagem": "homilia 15, 2 (PL 76)", "texto": "Conservai na mente as palavras do Senhor que recebeis pelo ouvido. O alimento da mente é a palavra de Deus. A palavra ouvida, quando não se retém no ventre da memória, é como o alimento tomado que um estômago fraco rejeita. Mas quem não retém os alimentos tem a vida, sem dúvida, sem esperança. Temei, pois, o perigo da morte eterna, se recebeis o alimento da santa exortação, mas não guardais na memória as palavras de vida, isto é, o alimento da justiça.", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.HoInEv", "original": "Verba Domini, quae aure percipitis, mente retinete. Cibus enim mentis est sermo Dei. Et quasi acceptus cibus stomacho languente rejicitur, quando auditus sermo in ventre memoriae non tenetur. Sed quisquis alimenta non retinet, hujus profecto vita desperatur. Aeternae igitur mortis periculum formidate, si cibum quidem sanctae exhortationis accipitis, sed verba vitae, id est alimenta justitiae, in memoria non tenetis."}
+     ]
+    },
+    {
+     "id": "terrenos",
+     "titulo": "O caminho pisado, a pedra e os espinhos dentro de nós",
+     "versiculos": [6, 12, 13, 14],
+     "itens": [
+      {"id": "beda-lc-8-caminho-coracao-pisado", "autor": "São Beda, o Venerável", "sobre": "monge (c. 673–735), Doutor da Igreja", "obra": "Comentário ao Evangelho de Lucas (In Lucae Evangelium expositio)", "passagem": "sobre Lc 8,12 (PL 92)", "texto": "O caminho é o coração pisado e ressequido pelo contínuo passar dos maus pensamentos, a ponto de não poder receber a semente da palavra nem fazê-la germinar. E por isso, tudo o que de boa semente cai junto de um tal caminho, pisado pela passagem do pensamento péssimo, é arrebatado pelos demônios.", "link": "https://mlat.uzh.ch/browser/cps_2.Beda.InEvSLu", "original": "Via est ergo cor, sedulo malarum cogitationum transitu attritum atque arefactum, ne verbi semen excipere ac germinare sufficiat. Atque ideo quidquid boni seminis vicinia talis viae contingit, pessimae cogitationis meatu conculcatum, a daemonibus eripitur."},
+      {"id": "beda-lc-8-sem-raiz-sem-umidade", "autor": "São Beda, o Venerável", "sobre": "monge (c. 673–735), Doutor da Igreja", "obra": "Comentário ao Evangelho de Lucas (In Lucae Evangelium expositio)", "passagem": "sobre Lc 8,6 (PL 92)", "texto": "Com razão chama aqui rocha ao coração duro e indômito, que nenhum arado da verdadeira fé penetrou. E a umidade para a raiz da semente é o que, em outra parábola, é o azeite que alimenta as lâmpadas das virgens, isto é, o amor e a perseverança na virtude.", "link": "https://mlat.uzh.ch/browser/cps_2.Beda.InEvSLu", "original": "Petram hic recte dicit, durum et indomitum cor, ac nullo verae fidei vomere penetratum. Hoc est autem humor ad radicem seminis quod juxta aliam parabolam, oleum ad lampades virginum nutriendas, id est, amor et perseverantia virtutis."},
+      {"id": "catecismo-2731-aridez-palavra-sobre-pedra", "autor": "Catecismo da Igreja Católica", "obra": "Catecismo da Igreja Católica", "passagem": "n. 2731 (editio typica latina (vatican.va))", "texto": "Outra dificuldade, especialmente para os que querem sinceramente rezar, é a aridez. […] Se a aridez se deve à falta de raiz, porque a palavra caiu sobre a pedra, o combate pertence ao campo da conversão.", "link": "https://www.vatican.va/archive/catechism_lt/p4s1c3a2_lt.htm", "original": "Alia difficultas, speciatim pro illis qui sincere volunt orare, est siccitas. [...] Si siccitas defectui debetur radicis, quia verbum super petram cecidit, dimicatio ad conversionem refertur."},
+      {"id": "gregorio-hom-15-cuidados-e-prazeres", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Homilias sobre os Evangelhos (Homiliae in Evangelia)", "passagem": "homilia 15, 3 (PL 76)", "texto": "Deve notar-se também que são duas as coisas que ele junta às riquezas, a saber, os cuidados e os prazeres, porque elas, de fato, oprimem a alma pela preocupação e a amolecem pela abundância.", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.HoInEv", "original": "Notandum etiam quod duo sunt quae divitiis jungit, sollicitudines videlicet et voluptates, quia profecto et per curam mentem opprimunt, et per affluentiam resolvunt."}
+     ]
+    },
+    {
+     "id": "fruto",
+     "titulo": "A terra boa dá fruto pela paciência",
+     "versiculos": [15],
+     "itens": [
+      {"id": "cirilo-lc-8-terra-boa-recebe-no-fundo", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário ao Evangelho de Lucas (Commentarii in Lucam)", "passagem": "sobre Lc 8,15 (PG 72)", "texto": "Terra fértil e fecunda, que dá fruto cem vezes maior, são as almas belas e boas, que recebem no fundo as sementes da palavra, as conservam e as nutrem generosamente.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarii%20in%20Lucam_.pdf", "original": "Εἴη δ' ἂν γῆ πίων καὶ εὔτοκος, ποιοῦσα καρπὸν ἑκατονταπλασίονα, ψυχαὶ καλαί τε καὶ ἀγαθαὶ, εἰς βάθος δεχόμεναι τὰ τοῦ λόγου σπέρματα, καὶ κατέχουσαι, καὶ γενναίως τρέφουσαι."},
+      {"id": "radulfo-semeador-terra-que-sofre-o-arado", "autor": "Radulfo Ardente", "sobre": "presbítero e pregador da diocese de Poitiers (m. c. 1200); não canonizado", "obra": "Homilias (Homiliae)", "passagem": "homilia 29, no domingo da Sexagésima (PL 155)", "texto": "Dará fruto com paciência, porque, se a boa terra não suportar ser limpa e arada, o frio e o calor, não pode frutificar. Assim, se o homem não arrancar de si com paciência os espinhos e abrolhos dos vícios, se não lavrar a dureza do coração com o arado da penitência e da compunção, se não carregar com paciência as aflições e perseguições da carne, a palavra de Deus não pode frutificar nele.", "link": "https://mlat.uzh.ch/browser?idno=10558", "original": "Afferet autem fructum in patientia, quia, nisi bona terra patiatur exstirpationes, arationes, frigus et calores, fructificare non potest. Ita nisi homo patienter exstirpet a se spinas et tribulos vitiorum, nisi duritiam cordis aret, vomere poenitentiae et compunctionis, nisi maceries carnis afflictiones et persecutiones patienter portet, verbum Dei in eo fructificare non potest."},
+      {"id": "gregorio-hom-15-fruto-na-paciencia", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Homilias sobre os Evangelhos (Homiliae in Evangelia)", "passagem": "homilia 15, 4 (PL 76)", "texto": "A terra boa dá fruto pela paciência, porque nenhum bem que fazemos é verdadeiro se não suportamos também com igualdade de ânimo os males que vêm do próximo.", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.HoInEv", "original": "Terra autem bona fructum per patientiam reddit, quia videlicet nulla sunt bona quae agimus, si non aequanimiter etiam proximorum mala toleramus."},
+      {"id": "gregorio-hom-15-uva-azeitona-trigo", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Homilias sobre os Evangelhos (Homiliae in Evangelia)", "passagem": "homilia 15, 4 (PL 76)", "texto": "Vemos que muitos fazem o bem e, contudo, suam sob um pesado fardo de tribulações. […] Mas, segundo a palavra do Senhor, dão fruto pela paciência, porque, recebendo com humildade os flagelos, são depois deles acolhidos no alto descanso. Assim a uva é pisada com os pés e se desfaz em sabor de vinho. Assim a azeitona, espremida às pancadas, deixa a borra e engrossa no licor do azeite. Assim, pela debulha na eira, os grãos se separam da palha e chegam limpos ao celeiro.", "link": "https://mlat.uzh.ch/browser/cps_2.GreI.HoInEv", "original": "Plerosque cernimus et bona agere, et tamen sub gravi tribulationum fasce desudare. [...] Sed juxta vocem Domini fructum per patientiam reddunt, quia cum humiliter flagella suscipiunt, post flagella ad requiem sublimiter suscipiuntur. Sic uva calcibus tunditur, et in vini saporem liquatur. Sic oliva contusionibus expressa amurcam suam deserit, et in olei liquorem pinguescit. Sic per trituram areae a paleis grana separantur, et ad horreum purgata perveniunt."}
+     ]
+    }
+   ]
+  },
+  "3": {
+   "temas": [
+    {
+     "id": "lampada",
+     "titulo": "A lâmpada acesa na alma não se esconde por medo",
+     "versiculos": [16],
+     "itens": [
+      {"id": "origenes-lc-8-lampada-nao-se-esconde-na-alma", "autor": "Orígenes", "sobre": "mestre de Alexandria (c. 185–c. 254), escritor eclesiástico, não canonizado; texto da tradução latina de Rufino", "obra": "Escólios sobre Lucas (Scholia in Lucam), de atribuição discutida", "passagem": "sobre Lc 8,16 (PG 17)", "texto": "Não deve, portanto, aquele que acendeu uma lâmpada na alma dotada de razão escondê-la, mas pô-la sobre o candeeiro.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Origenes_PG%2011-17/Scholia%20in%20Lucam.pdf", "original": "Οὐ δεῖ τοίνυν τὸν ἅψαντα λύχνον ἐν ψυχῇ λογικῇ κρύπτειν αὐτὸν, ἀλλ' ἐπιτιθέναι λυχνίᾳ·"},
+      {"id": "agostinho-qe-lampada-medo-de-pregar", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Questões sobre os Evangelhos (Quaestiones Evangeliorum)", "passagem": "livro II, questão 12 (PL 35)", "texto": "Quando o Senhor diz que «ninguém acende uma lâmpada e a cobre com uma vasilha ou a põe debaixo da cama, mas põe-na sobre o candeeiro, para que os que entram vejam a luz», mostra que quem esconde a palavra de Deus por medo dos incômodos da carne antepõe a própria carne à manifestação da verdade e como que cobre com ela a palavra, temendo pregar.", "link": "https://mlat.uzh.ch/browser/cps_2.AugHip.QuaEva", "original": "Quod Dominus ait, Nemo autem lucernam accendens operit eam vase, aut subtus lectum ponit; sed super candelabrum ponit, ut intrantes videant lumen; qui verbum Dei timore carnalium incommodorum abscondit, ipsam utique carnem praeponit manifestationi veritatis, et ea quasi cooperit verbum, timendo praedicare:"},
+      {"id": "escriva-forja-44-lampada-que-se-consome", "autor": "São Josemaria Escrivá", "sobre": "presbítero (1902–1975), fundador do Opus Dei", "obra": "Forja (Forja)", "passagem": "n. 44 (escriva.org (espanhol))", "texto": "É preciso saber entregar-se, arder diante de Deus como essa luz que se põe no candelabro para iluminar os homens que andam nas trevas; como essas lamparinas que ardem junto ao altar e se consomem iluminando até se gastarem.", "link": "https://escriva.org/es/forja/44/", "original": "Hay que saber entregarse, arder delante de Dios como esa luz, que se pone sobre el candelero, para iluminar a los hombres que andan en tinieblas; como esas lamparillas que se queman junto al altar, y se consumen alumbrando hasta gastarse."}
+     ]
+    },
+    {
+     "id": "ouvis",
+     "titulo": "Cuidar do modo de ouvir, para receber mais e repartir",
+     "versiculos": [18],
+     "itens": [
+      {"id": "gregorio-cantico-delicias-da-escritura-ao-que-tem", "autor": "São Gregório Magno", "sobre": "papa (c. 540–604), Doutor da Igreja", "obra": "Exposição sobre o Cântico dos Cânticos (Expositio super Cantica canticorum)", "passagem": "cap. 7 (PL 79)", "texto": "Deve notar-se que se diz «caríssima em delícias» porque não chega à caridade e à familiaridade de Cristo quem não procura ter em abundância as delícias da Sagrada Escritura. Por isso se diz: «A todo o que tem será dado, e terá em abundância; mas ao que não tem, até o que julga ter lhe será tirado.» Pois quem tem em abundância estas delícias se refaz com elas; refeito, prepara-se continuamente para receber coisas maiores.", "link": "https://mlat.uzh.ch/browser?idno=8105", "original": "Notandum quod charissima in deliciis dicitur, quia ad charitatem et familiaritatem Christi non pervenit, quisquis Scripturae sanctae deliciis abundare non contendit. Inde enim dicitur: Omni habenti dabitur, et abundabit: ei autem qui non habet, et quod videtur habere, auferetur ab eo. His enim deliciis qui abundat, reficitur: his refectus, assidue ad majora percipienda praeparatur."},
+      {"id": "boaventura-lucam-8-vede-como-ouvis-para-repartir", "autor": "São Boaventura", "sobre": "ministro geral franciscano (1217/21–1274), bispo, Doutor da Igreja", "obra": "Comentário ao Evangelho de Lucas (Commentarius in Evangelium S. Lucae)", "passagem": "sobre Lc 8,18, n. 27 (Opera omnia, t. VII, Quaracchi, 1895)", "texto": "Não escuteis as palavras do ensinamento divino com negligência, sem lhes dar importância, mas com diligência, para terdes em abundância e repartirdes com os outros.", "link": "https://archive.org/download/operaomnia07bona/operaomnia07bona_djvu.txt", "original": "non audiatis verba eruditionis divinae negligenter, ut non curetis, sed diligenter, ut abundetis et aliis tribuatis."}
+     ]
+    }
+   ]
+  },
+  "4": {
+   "temas": [
+    {
+     "id": "mae",
+     "titulo": "Quem ouve a palavra e a cumpre é mãe e irmão de Jesus",
+     "versiculos": [20, 21],
+     "itens": [
+      {"id": "beda-lc-8-mae-quem-gera-cristo-nos-outros", "autor": "São Beda, o Venerável", "sobre": "monge (c. 673–735), Doutor da Igreja", "obra": "Comentário ao Evangelho de Lucas (In Lucae Evangelium expositio)", "passagem": "sobre Lc 8,21 (PL 92)", "texto": "Estes são chamados mãe do Senhor porque cada dia, pelo exemplo ou pela palavra, como que o dão à luz na alma do próximo.", "link": "https://mlat.uzh.ch/browser/cps_2.Beda.InEvSLu", "original": "Qui mater Domini vocantur, eo quod illum quotidie suo vel exemplo vel dicto quasi pariant in mente proximorum."},
+      {"id": "joao-paulo-ii-redemptoris-mater-20-lacos-do-espirito", "autor": "São João Paulo II", "sobre": "papa (1920–2005)", "obra": "Encíclica Redemptoris Mater", "passagem": "n. 20 (Redemptoris Mater (vatican.va, italiano))", "texto": "Quando anunciam a Jesus que sua mãe e seus irmãos estão fora e desejam vê-lo, ele responde: «Minha mãe e meus irmãos são os que ouvem a palavra de Deus e a põem em prática». […] Essas expressões parecem situar-se na linha do que Jesus, aos doze anos, respondeu a Maria e a José, quando foi encontrado depois de três dias no templo de Jerusalém.", "link": "https://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html", "original": "Quando viene annunciato a Gesù che «sua madre e i suoi fratelli sono fuori e desiderano vederlo», egli risponde: «Mia madre e i miei fratelli sono coloro che ascoltano la parola di Dio e la mettono in pratica» (Lc 8,20). [...] Queste espressioni sembrano collocarsi sulla scia quel che Gesù dodicenne rispose a Maria e a Giuseppe, quando fu ritrovato dopo tre giorni nel tempio di Gerusalemme."},
+      {"id": "bento-xvi-verbum-domini-124-minha-mae-alegria", "autor": "Bento XVI", "sobre": "papa (1927–2022)", "obra": "Exortação apostólica Verbum Domini", "passagem": "n. 124 (Verbum Domini (vatican.va, italiano))", "texto": "Jesus afirma: «Minha mãe e meus irmãos são estes: os que ouvem a palavra de Deus e a põem em prática». […] Jesus mostra a verdadeira grandeza de Maria, abrindo assim também a cada um de nós a possibilidade daquela bem-aventurança que nasce da Palavra acolhida e posta em prática.", "link": "https://www.vatican.va/content/benedict-xvi/it/apost_exhortations/documents/hf_ben-xvi_exh_20100930_verbum-domini.html", "original": "Gesù afferma: «Mia madre e miei fratelli sono questi: coloro che ascoltano la parola di Dio e la mettono in pratica» (8,21). [...] Gesù mostra la vera grandezza di Maria, aprendo così anche a ciascuno di noi la possibilità di quella beatitudine che nasce dalla Parola accolta e messa in pratica."}
+     ]
+    }
+   ]
+  },
+  "5": {
+   "temas": [
+    {
+     "id": "dorme",
+     "titulo": "Por que Jesus dorme na barca durante a tempestade",
+     "versiculos": [22, 23],
+     "itens": [
+      {"id": "beda-lc-8-dorme-homem-manda-deus", "autor": "São Beda, o Venerável", "sobre": "monge (c. 673–735), Doutor da Igreja", "obra": "Comentário ao Evangelho de Lucas (In Lucae Evangelium expositio)", "passagem": "sobre Lc 8,23-24 (PL 92)", "texto": "Nesta travessia o Senhor digna-se mostrar as duas naturezas de uma só e mesma pessoa sua: ele que, como homem, dorme na barca, e, como Deus, reprime com a palavra a fúria do mar.", "link": "https://mlat.uzh.ch/browser/cps_2.Beda.InEvSLu", "original": "In hac navigatione Dominus utramque unius ejusdemque suae personae naturam dignatur ostendere, dum is qui ut homo dormit in navi, furorem maris ut Deus verbo coercet."},
+      {"id": "cirilo-lc-8-dorme-para-a-provacao-crescer", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário ao Evangelho de Lucas (Commentarii in Lucam)", "passagem": "sobre Lc 8,23 (PG 72)", "texto": "Parece-me que isto também foi feito com muita sabedoria: para que não corressem à barca logo no começo da tempestade, buscando o seu socorro, mas, quando o mal já chegasse ao auge, aparecesse mais claramente o poder da autoridade própria de Deus, que faz calar o mar enfurecido e o muda em grande bonança, de modo que não fique nem vestígio da agitação.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarii%20in%20Lucam_.pdf", "original": "Οἰκονομικώτατα δέ μοι καὶ τοῦτο λίαν πεπρᾶχθαι δοκεῖ, ἵνα μὴ εὐθὺς ἀρξαμένου τοῦ κλύδωνος ἐπιπηδᾷν τῷ σκάφει, τὴν παρ' αὐτοῦ ζητῶσιν ἐπικουρίαν· ἀλλ' οἶον ἀκμάσαντος ἤδη τοῦ κακοῦ, ἐμφανεστέρα γένηται τῆς θεοπρεποῦς ἐξουσίας ἡ δύναμις, μαινομένην καθιστῶσα θάλασσαν, καὶ μεθιστῶσα πρὸς γαλήνην μεγάλην, ὡς μηδὲ ἴχνος ἐπιμεῖναι τῆς ταραχῆς."},
+      {"id": "ambrosio-lc-6-nao-durma-o-nosso-corpo", "autor": "Santo Ambrósio", "sobre": "bispo de Milão (c. 340–397), Doutor da Igreja", "obra": "Exposição do Evangelho segundo Lucas (Expositio Evangelii secundum Lucam)", "passagem": "livro VI, 43 (PL 15)", "texto": "E, se ele já não dorme o sono do seu corpo, cuidemos, porém, que pelo sono do nosso corpo não durma e repouse para nós.", "link": "https://mlat.uzh.ch/browser/cps_2.AmbMed.ExEvSeL", "original": "Et si jam non dormiat sui corporis somno, caveamus tamen ne nostri corporis somno nobis dormiat et quiescat."},
+      {"id": "teresinha-manuscrito-a-jesus-dormia-na-barca", "autor": "Santa Teresa do Menino Jesus e da Sagrada Face", "sobre": "virgem (1873–1897), carmelita descalça, Doutora da Igreja", "obra": "História de uma alma (Histoire d’une âme)", "passagem": "manuscrito A (edição francesa, Project Gutenberg, n. 36708)", "texto": "Jesus dormia, como sempre, na minha barquinha. Ah! vejo que bem raramente as almas o deixam dormir tranquilo nelas. Esse bom Mestre está tão cansado de fazer continuamente gastos e adiantamentos, que se apressa em aproveitar o descanso que lhe ofereço.", "link": "https://www.gutenberg.org/ebooks/36708", "original": "Jésus dormait comme toujours dans ma petite nacelle. Ah! je vois que bien rarement les âmes le laissent dormir tranquillement en elles. Ce bon Maître est si fatigué de faire continuellement des frais et des avances, qu'il s'empresse de profiter du repos que je lui offre."}
+     ]
+    },
+    {
+     "id": "acalma",
+     "titulo": "Despertar o Senhor, a quem o vento e as águas obedecem",
+     "versiculos": [24, 25],
+     "itens": [
+      {"id": "beda-lc-8-correr-ao-timoneiro", "autor": "São Beda, o Venerável", "sobre": "monge (c. 673–735), Doutor da Igreja", "obra": "Comentário ao Evangelho de Lucas (In Lucae Evangelium expositio)", "passagem": "sobre Lc 8,24 (PL 92)", "texto": "Mas, no meio de tais tempestades, é preciso que corramos àquele timoneiro, que o despertemos com empenho, a ele que não obedece aos ventos, mas manda neles. Logo reprimirá as tempestades, restituirá a calma e concederá o porto da salvação.", "link": "https://mlat.uzh.ch/browser/cps_2.Beda.InEvSLu", "original": "Verum inter hujusmodi procellas, ad illum necesse est gubernatorem curramus, illum seduli excitemus qui non serviat, sed imperet ventis. Mox tempestates compescet, refundet tranquillitatem, portum salutis indulgebit."},
+      {"id": "cirilo-lc-8-desperta-senhor-nao-despreza", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário ao Evangelho de Lucas (Commentarii in Lucam)", "passagem": "sobre Lc 8,24 (PG 72)", "texto": "Quando, pois, a agitação for de verdade desmedida e já insuportável para os que navegam, e ele vir as ovelhas no extremo do mal, então convém clamar, como que dizendo: «Desperta, por que dormes, Senhor?» Ele se levantará sem demora e afastará todo temor; repreenderá os que tentam e mudará o luto em alegria, estendendo uma bonança suave e sem ondas; porque de modo nenhum há de desprezar os que nele confiam.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarii%20in%20Lucam_.pdf", "original": "Ὅταν τοίνυν ὑπέρμετρος ἀληθῶς, καὶ οὐκέτι τοῖς πλωτῆρσι φορητὸς ὁ θόρυβος ᾖ, καὶ πρὸς ἄκρον ἤδη τοῦ κακοῦ τὰ πρόβατα βλέπῃ, τότε προσήκει βοᾷν μονονουχὶ λέγοντας· \"Ἐξεγέρθητι, ἵνα τί ὑπνοῖς, Κύριε;\" Ἀμελητὶ γὰρ διαναστήσεται, καὶ πάντα μὲν ἐκποδὼν ποιήσει φόβον· ἐπιτιμήσει δὲ τοῖς πειράζουσι, καὶ μεταστήσει τὸ πένθος εἰς εὐθυμίαν, εὐδίαν ἁπλώσας τὴν ἁπαλὴν καὶ ἀκύμονα· περιόψεται γὰρ οὐδαμῶς τοὺς ἐπ' αὐτῷ πεποιθότας."},
+      {"id": "cirilo-lc-8-quem-e-este-admiracao", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário ao Evangelho de Lucas (Commentarii in Lucam)", "passagem": "sobre Lc 8,25 (PG 72)", "texto": "Então era como quem não o conhecia que diziam uns aos outros «Quem é este?»? Isso não seria de todo incrível? Pois sabiam que Jesus é Deus e Filho de Deus; espantados, porém, com o excesso do poder que há nele e com a glória da divindade, embora fosse como nós e visto na carne, dizem «Quem é este?», isto é: quão grande é, e de que qualidade, e com quanto poder e autoridade, pois dá ordens às próprias águas e ao vento, e eles lhe obedecem?", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarii%20in%20Lucam_.pdf", "original": "Ἆρ' οὖν ὡς οὐκ εἰδότες αὐτὸν, τὸ, \"Τίς οὗτός ἐστι;\" παρηγόρευον ἀλλήλων; Εἶτα, πῶς οὐκ ἀπίθανον παντελῶς τὸ χρῆμά ἐστιν; Ἤδεσαν γὰρ ὄντα Θεὸν καὶ Υἱὸν Θεοῦ τὸν Ἰησοῦν, καταπληττόμενοι δὲ τῆς ἐνούσης αὐτῷ δυνάμεως τὴν ὑπερβολὴν, καὶ τὴν τῆς θεότητος δόξαν· καίτοι καθ' ἡμᾶς ὄντι τε καὶ ὁρωμένῳ κατὰ τὴν σάρκα, λέγουσι τό· \"Τίς οὗτός ἐστιν·\" ἀντὶ τοῦ, Πόσος καὶ οἷος, καὶ ἐν ὅσῃ δυνάμει καὶ ἐξουσίᾳ, ὅτι καὶ αὐτοῖς ἐπιτάσσει τοῖς ὕδασι καὶ τῷ ἀνέμῳ, καὶ ὑπακούουσιν αὐτῷ;"}
+     ]
+    }
+   ]
+  },
+  "6": {
+   "temas": [
+    {
+     "id": "demonios",
+     "titulo": "O homem sem roupa entre os sepulcros, e o limite dos demônios",
+     "versiculos": [27, 29, 32],
+     "itens": [
+      {"id": "agostinho-qe-sem-veste-nos-sepulcros", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Questões sobre os Evangelhos (Quaestiones Evangeliorum)", "passagem": "livro II, questão 13 (PL 35)", "texto": "O não ter roupa significa que não tinha fé. O não habitar em casa, que não repousava na sua consciência. O morar nos sepulcros, que se deleitava em obras mortas, isto é, nos pecados.", "link": "https://mlat.uzh.ch/browser/cps_2.AugHip.QuaEva", "original": "Quod sine vestimento erat, non habebat fidem, etc. Quod in domo non habitabat, in conscientia sua non requiescebat. Quod in monumentis manebat, in mortuis operibus, hoc est peccatis, delectabatur."},
+      {"id": "cirilo-lc-8-um-sofre-muitos-se-edificam", "autor": "São Cirilo de Alexandria", "sobre": "bispo de Alexandria (c. 376–444), Doutor da Igreja", "obra": "Comentário ao Evangelho de Lucas (Commentarii in Lucam)", "passagem": "sobre Lc 8,27-29 (PG 72)", "texto": "O Deus do universo permite, no seu desígnio, que alguns fiquem sob o poder deles, não para que estes sofram mais, e sim para que, por meio deles, aprendamos o que eles são para conosco e assim recusemos querer submeter-nos a eles: pois, tendo um sofrido, muitos são edificados.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarii%20in%20Lucam_.pdf", "original": "Ἐφίησι γάρ τινας οἰκονομικῶς ὁ τῶν ὅλων Θεὸς ὑπ' αὐτοῖς γίνεσθαι, οὐχ ἵνα πάθωσι μᾶλλον, ἀλλ' ἵν' ἡμεῖς δι' αὐτῶν μάθωμεν ὁποῖοί τινές εἰσιν ἐκεῖνοι περὶ ἡμᾶς, οὕτω τε παραιτώμεθα τὸ ὑποκεῖσθαι θέλειν αὐτοῖς· ἑνὸς γοῦν πεπονθότος, οἰκοδομοῦνται πολλοί."},
+      {"id": "beda-lc-8-demonios-nem-sobre-os-porcos", "autor": "São Beda, o Venerável", "sobre": "monge (c. 673–735), Doutor da Igreja", "obra": "Comentário ao Evangelho de Lucas (In Lucae Evangelium expositio)", "passagem": "sobre Lc 8,32-33 (PL 92)", "texto": "E deve notar-se que os espíritos imundos não iriam para os porcos se o próprio Salvador, benigno, não o concedesse a eles que o pediam, quando certamente os podia relegar ao abismo: querendo ensinar-nos uma coisa necessária, a saber, que muito menos podem fazer mal aos homens pelo seu próprio poder aqueles que nem a animais puderam.", "link": "https://mlat.uzh.ch/browser/cps_2.Beda.InEvSLu", "original": "Et notandum quod spiritus immundi nec in porcos irent, nisi hoc illis benignus ipse Salvator petentibus, quos certe in abyssum posset relegare, concederet: rem necessariam docere nos volens, ut scilicet noverimus eos, multo minus sua potestate posse nocere hominibus, qui nec pecoribus qualibetcunque potuerunt."}
+     ]
+    },
+    {
+     "id": "vestido",
+     "titulo": "O homem curado aos pés de Jesus, e os que pedem que ele vá",
+     "versiculos": [35, 37],
+     "itens": [
+      {"id": "beda-lc-8-sentado-aos-pes-vestido", "autor": "São Beda, o Venerável", "sobre": "monge (c. 673–735), Doutor da Igreja", "obra": "Comentário ao Evangelho de Lucas (In Lucae Evangelium expositio)", "passagem": "sobre Lc 8,35 (PL 92)", "texto": "Sentar-se aos pés do Senhor é alguém, apoiado no reto juízo da mente, contemplar as pegadas do Salvador para as seguir. Tornar a vestir-se é enfeitar-se com o exercício das virtudes que, enganado, havia perdido.", "link": "https://mlat.uzh.ch/browser/cps_2.Beda.InEvSLu", "original": "Sedere namque ad pedes Domini est, rationali quempiam mentis examine subnixum vestigia Salvatoris, quae sequatur, intueri. Vestitum resumere, est virtutum studiis, quae deceptus amiserat, ornari."},
+      {"id": "ambrosio-lc-6-gerasenos-mente-fraca-pede-que-se-va", "autor": "Santo Ambrósio", "sobre": "bispo de Milão (c. 340–397), Doutor da Igreja", "obra": "Exposição do Evangelho segundo Lucas (Expositio Evangelii secundum Lucam)", "passagem": "livro VI, 50-51 (PL 15)", "texto": "Ele não se digna curar os que não querem, e logo deixa os enfermos aos quais vê que a sua presença é pesada, […] «porque estavam tomados de grande temor». Pois uma alma fraca não abarca a palavra de Deus nem pode sustentar o peso da sabedoria; desfalece e se desfaz.", "link": "https://mlat.uzh.ch/browser/cps_2.AmbMed.ExEvSeL", "original": "Caeterum curare non dignatur invitos, et cito infirmos deserit, quibus oneri videt esse praesentiam suam, [...] Quia timore magno tenebantur; Infirma enim mens non capit Dei verbum, nec potest pondus sustinere sapientiae; fatiscit, et solvitur."}
+     ]
+    },
+    {
+     "id": "casa",
+     "titulo": "Por que Jesus manda de volta para casa o homem curado",
+     "versiculos": [38, 39],
+     "itens": [
+      {"id": "ambrosio-lc-6-volta-para-casa-sepulcro-vira-templo", "autor": "Santo Ambrósio", "sobre": "bispo de Milão (c. 340–397), Doutor da Igreja", "obra": "Exposição do Evangelho segundo Lucas (Expositio Evangelii secundum Lucam)", "passagem": "livro VI, 53 (PL 15)", "texto": "Mas por que o homem libertado não é recebido, e sim se julga que deve voltar para casa, senão para que se evite a ocasião de vanglória e sirva de exemplo aos incrédulos, já que aquela casa é a sua morada natural? Por isso ele, que alcançara o remédio da saúde, é mandado voltar dos túmulos e sepulcros para aquela casa espiritual, para que se torne templo de Deus aquele em que estava o sepulcro da alma.", "link": "https://mlat.uzh.ch/browser/cps_2.AmbMed.ExEvSeL", "original": "Cur autem non recipitur liberatus, sed domum redire censetur; nisi ut et jactantiae causa vitetur, et infidelibus sit exemplo, quoniam domus illa naturale sit diversorium? et ideo qui remedium sanitatis fuerat consecutus, a tumulis et sepulcris in illam spiritalem domum redire praecipitur; ut fiat Dei templum, in quo erat mentis sepulcrum."},
+      {"id": "origenes-lc-8-volta-para-casa-para-ensinar", "autor": "Orígenes", "sobre": "mestre de Alexandria (c. 185–c. 254), escritor eclesiástico, não canonizado; texto da tradução latina de Rufino", "obra": "Escólios sobre Lucas (Scholia in Lucam), de atribuição discutida", "passagem": "sobre Lc 8,38-39 (PG 17)", "texto": "Nem por isso deixou de prover à salvação dos que ali podiam recebê-la, despedindo aquele que já se tinha sentado o bastante aos seus pés, para que ensinasse o que Deus lhe fizera.", "link": "https://khazarzar.skeptik.net/pgm/PG_Migne/Origenes_PG%2011-17/Scholia%20in%20Lucam.pdf", "original": "οὐδὲν ἧττον προενοήσατο τῆς τῶν δυναμένων ἐκεῖ σωτηρίας, τὸν αὐτάρκως παρακαθίσαντα τοῖς ποσὶν αὐτοῦ ἀπολύσας, ἵνα διδάσκῃ ἃ ἐποίησεν αὐτῷ ὁ Θεός."},
+      {"id": "newman-pps-i-9-contraria-para-provar-a-fe", "autor": "São John Henry Newman", "sobre": "cardeal (1801–1890), Doutor da Igreja", "obra": "Sermões paroquiais e simples (Parochial and Plain Sermons)", "passagem": "vol. I, sermão 9, «The Religious Use of Excited Feelings» (Parochial and Plain Sermons, vol. I (newmanreader.org))", "texto": "Cristo impôs a outros, como mandamento, que o acompanhassem; ao jovem rico, por exemplo, mandou que o seguisse. Mas ele dá ordens contrárias, conforme o nosso temperamento e os nossos gostos; contraria-nos para provar a nossa fé. Neste caso, não permitiu o que em outras ocasiões tinha mandado.", "link": "https://www.newmanreader.org/works/parochial/volume1/sermon9.html", "original": "Christ imposed this attendance as a command on others; He bade, for instance, the young ruler follow Him; but He gives opposite commands, according to our tempers and likings; He thwarts us, that He may try our faith. In the case before us He suffered not, what at other times He had bidden."}
+     ]
+    }
+   ]
+  },
+  "7": {
+   "temas": [
+    {
+     "id": "fonte",
+     "titulo": "A mulher que nenhum médico curava vai à fonte da força",
+     "versiculos": [43, 44, 47],
+     "itens": [
+      {"id": "bernardo-diversis-aguas-da-fonte-da-forca", "autor": "São Bernardo de Claraval", "sobre": "abade cisterciense (1090–1153), Doutor da Igreja", "obra": "Sermões sobre diversos assuntos (Sermones de diversis)", "passagem": "sermão 96 sobre diversos assuntos (PL 183)", "texto": "Eis que águas de socorro a mulher tirou da fonte do poder, com as quais foi lavada do fluxo de sangue, ela que não podia ser curada por nenhuma arte dos médicos.", "link": "https://mlat.uzh.ch/browser?idno=11257", "original": "Ecce quas aquas praesidii hauserit mulier de fonte virtutis, quibus abluta est a profluvio sanguinis, quae nulla medicorum arte poterat sanari."},
+      {"id": "boaventura-lucam-8-veio-tremendo-caiu-aos-pes", "autor": "São Boaventura", "sobre": "ministro geral franciscano (1217/21–1274), bispo, Doutor da Igreja", "obra": "Comentário ao Evangelho de Lucas (Commentarius in Evangelium S. Lucae)", "passagem": "sobre Lc 8,47, n. 84 (Opera omnia, t. VII, Quaracchi, 1895)", "texto": "«Veio tremendo e caiu aos pés dele», para honrar a sua majestade, como diz Miqueias: «Que coisa digna oferecerei ao Senhor? Dobrarei o joelho diante do Deus excelso». E com tremor, porque é para os que assim vêm que Deus olha.", "link": "https://archive.org/download/operaomnia07bona/operaomnia07bona_djvu.txt", "original": "Et tremens venit et procidit ad pedes eius , ad honorificandam Maiestatem ; Michaeae sexto : « Quid dignum offeram Domino ? Curvabo genu Deo excelso ». Et hoc cum tremore, quia solos tales respicit Deus"}
+     ]
+    },
+    {
+     "id": "tocou",
+     "titulo": "A multidão aperta Jesus, mas só a mulher o toca, pela fé",
+     "versiculos": [45, 46],
+     "itens": [
+      {"id": "agostinho-jo-26-tocar-e-crer", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Tratados sobre o Evangelho de João (In Ioannis evangelium tractatus)", "passagem": "tratado 26, 3 (PL 35)", "texto": "Pois não corremos a Cristo andando, mas crendo; nem nos aproximamos dele pelo movimento do corpo, mas pela vontade do coração. Por isso aquela mulher que tocou a orla tocou mais do que a multidão que apertava. Por isso o Senhor disse: «Quem me tocou?» E os discípulos, admirados, disseram: «As multidões te apertam, e dizes: Quem me tocou?» E ele repetiu: «Alguém me tocou.» Ela toca, a multidão aperta. Que quer dizer «tocou», senão «creu»?", "link": "https://mlat.uzh.ch/browser?idno=7323", "original": "Non enim ad Christum ambulando currimus, sed credendo: nec motu corporis, sed voluntate cordis accedimus. Ideo illa mulier quae fimbriam tetigit, magis tetigit quam turba quae pressit. Ideo Dominus dixit, Quis me tetigit?. Et mirantes discipuli, dixerunt: Turbae te comprimunt, et dicis, Quis me tetigit? Et ille repetivit: Tetigit me aliquis. Illa tangit, turba premit. Quid est tetigit, nisi credidit?"},
+      {"id": "agostinho-serm-62-ausente-pergunta-presente-cura", "autor": "Santo Agostinho", "sobre": "bispo de Hipona (354–430), Doutor da Igreja", "obra": "Sermões (Sermones)", "passagem": "sermão 62, 5 (PL 38)", "texto": "De certo modo, ele figurou essa ausência do seu corpo e a presença do seu poder em todas as nações também naquela mulher que tocara a orla da sua veste, quando pergunta: «Quem me tocou?» Pergunta como ausente; cura como presente.", "link": "https://mlat.uzh.ch/browser/cps_2.AugHip.SeDeSc", "original": "Hanc quodam modo absentiam corporis sui et praesentiam virtutis suae in omnibus Gentibus, et in illa muliere significavit, quae fimbriam vestimenti ejus tetigerat, cum requirit dicens: Quis me tetigit? Tanquam absens, requirit: tanquam praesens, sanat."},
+      {"id": "crisologo-quem-me-tocou-penetrou-pela-fe", "autor": "São Pedro Crisólogo", "sobre": "bispo de Ravena (c. 380–450), Doutor da Igreja", "obra": "Sermões (Sermones)", "passagem": "sermão 100 (PL 52)", "texto": "Aos discípulos parecia que todos, apertando o Senhor, o tocavam só com o corpo, e que todos se uniam a ele do mesmo modo por aquele contato carnal; mas aquele que sentira de outro modo e perguntava de outro modo sabia que a mulher chegara até a sua majestade, penetrara até o seu poder, com a mente, não com o corpo, não por um toque comum, mas pela fé.", "link": "https://mlat.uzh.ch/browser?idno=7597", "original": "Discipulis videbatur quod omnes tangerent Dominum solo corpore comprimentes, et tali carnali incessu omnes similiter jungerentur: similiter ille, qui aliter senserat, et aliter inquirebat, pervenisse mulierem ad majestatem suam, ad suam penetrasse virtutem, mente, non corpore, non communi tactu, sed fide, istam sciebat."},
+      {"id": "ambrosio-lc-6-alguem-me-tocou-a-forca-transborda", "autor": "Santo Ambrósio", "sobre": "bispo de Milão (c. 340–397), Doutor da Igreja", "obra": "Exposição do Evangelho segundo Lucas (Expositio Evangelii secundum Lucam)", "passagem": "livro VI, 58 (PL 15)", "texto": "Isto é sinal evidente de que a Sabedoria não está fechada dentro das possibilidades da condição humana nem da prisão do corpo, que a divindade não foi apertada: não é abrangida pelas estreitezas corporais, não é retida, mas para além dos limites da nossa pequenez transborda a força eterna.", "link": "https://mlat.uzh.ch/browser/cps_2.AmbMed.ExEvSeL", "original": "Quod est evidentis indicii, quia non intra possibilitatem conditionis humanae, atque intra corporis claustrum inclusa sapientia, divinitas coarctata est: non capitur angustiis corporalibus, non tenetur, sed ultra fines nostrae mediocritatis virtus exundat aeterna."}
+     ]
+    },
+    {
+     "id": "jairo",
+     "titulo": "A mulher é curada antes da menina, para suscitar a fé",
+     "versiculos": [49, 50],
+     "itens": [
+      {"id": "ambrosio-lc-6-cura-a-mulher-antes-da-menina", "autor": "Santo Ambrósio", "sobre": "bispo de Milão (c. 340–397), Doutor da Igreja", "obra": "Exposição do Evangelho segundo Lucas (Expositio Evangelii secundum Lucam)", "passagem": "livro VI, 60 (PL 15)", "texto": "E consideremos primeiro que, estando para ressuscitar a morta, curou antes a mulher que sofria de hemorragia, para suscitar a fé. E, para que saibas que o fluxo de sangue foi estancado como exemplo: enquanto se pede por aquela, esta é curada.", "link": "https://mlat.uzh.ch/browser/cps_2.AmbMed.ExEvSeL", "original": "Et primum illud consideremus quod suscitaturus mortuam, ad faciendam fidem haemorrhousam ante curavit. Et ut scias exempli gratia stetisse sanguinis fluxum: dum illa petitur, ista curatur."}
+     ]
+    }
+   ]
+  }
+ }
+}
