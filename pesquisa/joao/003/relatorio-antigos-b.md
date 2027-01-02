@@ -19,7 +19,7 @@
 - 8: São Cirilo de Alexandria, O vento que se ouve e não se vê ensina pela mão o nascimento do Espírito. (`cirilo-alex-joao-2-jo3-8-vento-invisivel-sentido`)
 - 10: São Beda, o Venerável, A pergunta a Nicodemos não o humilha por desprezo: chama-o à humildade que abre o céu. (`beda-homilia-trindade-jo3-10-caminho-da-humildade`)
 - 11,12: São Beda, o Venerável, Quem não acolhe o que Jesus diz da sua carne não alcança os mistérios do céu. (`beda-homilia-trindade-jo3-12-terrenas-e-celestes`)
-- 13: Bem-aventurado Isaac de Stella, Só o Filho do Homem sobe ao céu, e com ele, como cabeça e corpo, a Igreja. (`isaac-stella-sermao-9-jo3-13-cabeca-e-corpo-sobem`)
+- 13: Bem-aventurado Isaac de Stella, Só o Filho do Homem sobe ao céu, e com ele, como cabeça e corpo, a Igreja. (`isaac-stella-sermao-11-jo3-13-cabeca-e-corpo-sobem`)
 - 13: São Gregório Magno, Subimos ao céu porque somos um só com Cristo, o único que sobe. (`gregorio-moralia-jo3-13-so-cristo-sobe-com-os-membros`)
 - 14: São Máximo de Turim, Se a serpente de bronze curava, muito mais salva o Senhor crucificado. (`maximo-turim-homilia-49-jo3-14-serpente-se-a-figura`)
 - 14,15: São Gregório de Nissa, Mordidos ainda pelo desejo, olhamos para o Crucificado, e o veneno se desfaz. (`nisseno-vida-moises-jo3-14-olhar-o-elevado-no-madeiro`)
