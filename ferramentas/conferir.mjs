@@ -11,7 +11,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 // Números que a Nova Vulgata salta (o Eclesiástico segue a numeração dela).
-const SALTOS = { 'lucas/017.json': [36], 'lucas/023.json': [17], 'eclesiastico/001.json': [19], 'eclesiastico/009.json': [10, 11], 'eclesiastico/019.json': [6], 'eclesiastico/022.json': [23], 'eclesiastico/027.json': [3], 'eclesiastico/029.json': [16, 17, 21, 23], 'eclesiastico/032.json': [23], 'eclesiastico/034.json': [11], 'eclesiastico/035.json': [3], 'eclesiastico/043.json': [33], 'mateus/017.json': [21], 'mateus/018.json': [11], 'mateus/023.json': [14], 'marcos/007.json': [16], 'marcos/009.json': [44, 46], 'marcos/011.json': [26], 'marcos/015.json': [28] };
+const SALTOS = { 'joao/005.json': [4], 'lucas/017.json': [36], 'lucas/023.json': [17], 'eclesiastico/001.json': [19], 'eclesiastico/009.json': [10, 11], 'eclesiastico/019.json': [6], 'eclesiastico/022.json': [23], 'eclesiastico/027.json': [3], 'eclesiastico/029.json': [16, 17, 21, 23], 'eclesiastico/032.json': [23], 'eclesiastico/034.json': [11], 'eclesiastico/035.json': [3], 'eclesiastico/043.json': [33], 'mateus/017.json': [21], 'mateus/018.json': [11], 'mateus/023.json': [14], 'marcos/007.json': [16], 'marcos/009.json': [44, 46], 'marcos/011.json': [26], 'marcos/015.json': [28] };
 
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const C = path.join(RAIZ, 'conteudo');
