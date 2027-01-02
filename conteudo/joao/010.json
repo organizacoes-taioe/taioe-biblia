@@ -1,0 +1,80 @@
+{
+ "livro": "joao",
+ "cap": 10,
+ "estado": "em revisão",
+ "atualizado": "2027-01-02",
+ "trechos": [
+  {"id": "1", "titulo": "O pastor e a porta das ovelhas", "de": 1},
+  {"id": "2", "titulo": "O Bom Pastor", "de": 11},
+  {"id": "3", "titulo": "A festa da Dedicação", "de": 22}
+ ],
+ "texto": [
+  {"s": "O pastor e a porta das ovelhas"},
+  {"v": 1, "t": "Em verdade, em verdade vos digo: quem não entra pela porta no redil das ovelhas, mas sobe por outra parte, esse é ladrão e salteador."},
+  {"v": 2, "t": "Mas quem entra pela porta é o pastor das ovelhas."},
+  {"v": 3, "t": "A este o porteiro abre, e as ovelhas ouvem a sua voz; e ele chama pelo nome as suas ovelhas e as conduz para fora."},
+  {"v": 4, "t": "Quando faz sair todas as suas, vai adiante delas; e as ovelhas o seguem, porque conhecem a sua voz."},
+  {"v": 5, "t": "Mas a um estranho não seguirão; antes fugirão dele, porque não conhecem a voz dos estranhos."},
+  {"v": 6, "t": "Jesus fez-lhes essa comparação; eles, porém, não compreenderam o que lhes dizia."},
+  {"v": 7, "t": "Disse-lhes, pois, Jesus de novo: Em verdade, em verdade vos digo: eu sou a porta das ovelhas.", "np": 1},
+  {"v": 8, "t": "Todos quantos vieram antes de mim são ladrões e salteadores; mas as ovelhas não os ouviram."},
+  {"v": 9, "t": "Eu sou a porta. Se alguém entrar por mim, será salvo; e entrará, sairá e encontrará pastagem."},
+  {"v": 10, "t": "O ladrão não vem senão para roubar, matar e destruir. Eu vim para que tenham vida, e a tenham em abundância."},
+  {"s": "O Bom Pastor"},
+  {"v": 11, "t": "Eu sou o bom pastor. O bom pastor dá a sua vida pelas ovelhas."},
+  {"v": 12, "t": "O mercenário, que não é pastor e a quem as ovelhas não pertencem, vê vir o lobo, abandona as ovelhas e foge — e o lobo as arrebata e dispersa —,"},
+  {"v": 13, "t": "porque é mercenário e não se importa com as ovelhas."},
+  {"v": 14, "t": "Eu sou o bom pastor; conheço as minhas, e as minhas me conhecem,", "np": 1},
+  {"v": 15, "t": "assim como o Pai me conhece e eu conheço o Pai; e dou a minha vida pelas ovelhas."},
+  {"v": 16, "t": "Tenho ainda outras ovelhas, que não são deste redil; também a essas é necessário que eu conduza, e ouvirão a minha voz; e haverá um só rebanho e um só pastor."},
+  {"v": 17, "t": "Por isso o Pai me ama: porque eu dou a minha vida, para de novo a receber.", "np": 1},
+  {"v": 18, "t": "Ninguém a tira de mim, mas eu a dou por mim mesmo. Tenho poder de a dar e poder de a receber de novo. Este mandamento recebi de meu Pai."},
+  {"v": 19, "t": "Houve de novo divisão entre os judeus por causa dessas palavras.", "np": 1},
+  {"v": 20, "t": "Muitos deles diziam: Tem um demônio e está louco; por que o ouvis?"},
+  {"v": 21, "t": "Outros diziam: Estas palavras não são de quem tem demônio. Pode, porventura, um demônio abrir os olhos aos cegos?"},
+  {"s": "A festa da Dedicação"},
+  {"v": 22, "t": "Celebrava-se então em Jerusalém a festa da Dedicação. Era inverno,"},
+  {"v": 23, "t": "e Jesus passeava no templo, no pórtico de Salomão."},
+  {"v": 24, "t": "Rodearam-no, pois, os judeus e lhe diziam: Até quando nos deixarás em suspenso? Se tu és o Cristo, dize-o abertamente.", "np": 1},
+  {"v": 25, "t": "Respondeu-lhes Jesus: Eu vos disse, e não credes. As obras que eu faço em nome de meu Pai, essas dão testemunho de mim."},
+  {"v": 26, "t": "Mas vós não credes, porque não sois das minhas ovelhas."},
+  {"v": 27, "t": "As minhas ovelhas ouvem a minha voz; eu as conheço, e elas me seguem."},
+  {"v": 28, "t": "E eu lhes dou a vida eterna, e jamais perecerão, e ninguém as arrebatará da minha mão."},
+  {"v": 29, "t": "O que meu Pai me deu é maior do que tudo, e ninguém o pode arrebatar da mão do Pai."},
+  {"v": 30, "t": "Eu e o Pai somos um."},
+  {"v": 31, "t": "De novo os judeus pegaram em pedras para o apedrejar.", "np": 1},
+  {"v": 32, "t": "Respondeu-lhes Jesus: Muitas obras boas vos mostrei, vindas do Pai; por qual delas me apedrejais?"},
+  {"v": 33, "t": "Responderam-lhe os judeus: Não te apedrejamos por obra boa, mas por blasfêmia; porque tu, sendo homem, te fazes Deus."},
+  {"v": 34, "t": "Respondeu-lhes Jesus: Não está escrito na vossa Lei: Eu disse: sois deuses?", "np": 1},
+  {"v": 35, "t": "Se chamou deuses àqueles a quem foi dirigida a palavra de Deus — e a Escritura não pode ser anulada —,"},
+  {"v": 36, "t": "como dizeis vós: Blasfemas, àquele que o Pai santificou e enviou ao mundo, porque eu disse: Sou Filho de Deus?"},
+  {"v": 37, "t": "Se não faço as obras de meu Pai, não creiais em mim."},
+  {"v": 38, "t": "Mas, se as faço, ainda que não creiais em mim, crede nas obras, para que conheçais e reconheçais que o Pai está em mim, e eu no Pai."},
+  {"v": 39, "t": "Procuravam, pois, de novo prendê-lo; mas ele escapou-lhes das mãos.", "np": 1},
+  {"v": 40, "t": "E foi de novo para além do Jordão, ao lugar onde João primeiro batizava; e ali ficou."},
+  {"v": 41, "t": "E muitos vieram a ele e diziam: João não fez sinal algum; mas tudo o que João disse deste homem era verdade."},
+  {"v": 42, "t": "E muitos ali creram nele."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "redil", "texto": "Um cercado de pedra onde vários rebanhos passavam a noite juntos, guardados por um porteiro. De manhã, cada pastor chamava as suas ovelhas.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 11, "apos": "pastor.", "texto": "Por Ezequiel, Deus tinha prometido que ele mesmo viria apascentar as suas ovelhas, no lugar dos maus pastores (Ez 34,11-16).", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 22, "apos": "Dedicação.", "texto": "Celebrava-se em dezembro, em memória do dia em que Judas Macabeu purificou o templo, profanado pelos pagãos (1Mc 4,59).", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n04", "v": 23, "apos": "pórtico", "texto": "Uma galeria coberta, do lado leste do templo.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n05", "v": 34, "apos": "deuses?", "texto": "Do Salmo 82 (v. 6). «Lei» quer dizer aqui toda a Escritura.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {},
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "jo-10-29-maior",
+    "ref": "Jo 10,29",
+    "titulo": "Jo 10,29: maior do que tudo é o Pai ou o que ele deu?",
+    "contexto": "Os manuscritos gregos se dividem. Em alguns dos mais antigos, maior do que tudo é o que o Pai deu a Jesus. Em muitos outros, é o próprio Pai.",
+    "opcoes": [
+     {"id": "a", "texto": "«O que meu Pai me deu é maior do que tudo, e ninguém o pode arrebatar da mão do Pai.»", "nota": "Como a Vulgata e a Nova Vulgata.", "recomendada": true},
+     {"id": "b", "texto": "«Meu Pai, que me deu as ovelhas, é maior do que todos, e ninguém as pode arrebatar da mão do Pai.»", "nota": "Como a Missa. A ligação com o versículo anterior fica mais clara."}
+    ]
+   }
+  ]
+ }
+}
