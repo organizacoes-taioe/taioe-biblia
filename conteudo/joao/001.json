@@ -1,0 +1,112 @@
+{
+ "livro": "joao",
+ "cap": 1,
+ "estado": "em preparo",
+ "atualizado": "2027-01-02",
+ "trechos": [
+  {"id": "1", "titulo": "No princípio era o Verbo", "de": 1},
+  {"id": "2", "titulo": "A luz verdadeira", "de": 6},
+  {"id": "3", "titulo": "O Verbo se fez carne", "de": 14},
+  {"id": "4", "titulo": "O testemunho de João Batista", "de": 19},
+  {"id": "5", "titulo": "O Cordeiro de Deus", "de": 29},
+  {"id": "6", "titulo": "Os primeiros discípulos", "de": 35},
+  {"id": "7", "titulo": "Filipe e Natanael", "de": 43}
+ ],
+ "texto": [
+  {"s": "No princípio era o Verbo"},
+  {"v": 1, "t": "No princípio era o Verbo, e o Verbo estava junto de Deus, e o Verbo era Deus."},
+  {"v": 2, "t": "Ele estava no princípio junto de Deus."},
+  {"v": 3, "t": "Todas as coisas foram feitas por meio dele, e sem ele nada se fez do que foi feito."},
+  {"v": 4, "t": "Nele estava a vida, e a vida era a luz dos homens;"},
+  {"v": 5, "t": "e a luz brilha nas trevas, e as trevas não a dominaram."},
+  {"s": "A luz verdadeira"},
+  {"v": 6, "t": "Houve um homem enviado por Deus, cujo nome era João."},
+  {"v": 7, "t": "Este veio como testemunha, para dar testemunho da luz, a fim de que todos cressem por meio dele."},
+  {"v": 8, "t": "Ele não era a luz, mas veio para dar testemunho da luz."},
+  {"v": 9, "t": "Era a luz verdadeira, que ilumina todo homem, vindo ao mundo."},
+  {"v": 10, "t": "Estava no mundo, e o mundo foi feito por meio dele, e o mundo não o conheceu.", "np": 1},
+  {"v": 11, "t": "Veio para o que era seu, e os seus não o receberam."},
+  {"v": 12, "t": "Mas a todos os que o receberam deu o poder de se tornarem filhos de Deus: aos que creem no seu nome,"},
+  {"v": 13, "t": "os quais não nasceram do sangue, nem da vontade da carne, nem da vontade do homem, mas de Deus."},
+  {"s": "O Verbo se fez carne"},
+  {"v": 14, "t": "E o Verbo se fez carne e habitou entre nós; e vimos a sua glória, glória como do Unigênito do Pai, cheio de graça e de verdade."},
+  {"v": 15, "t": "João dá testemunho dele e clama: Este era aquele de quem eu disse: O que vem depois de mim passou adiante de mim, porque existia antes de mim."},
+  {"v": 16, "t": "Porque da sua plenitude todos nós recebemos, e graça sobre graça."},
+  {"v": 17, "t": "Porque a Lei foi dada por meio de Moisés; a graça e a verdade vieram por meio de Jesus Cristo."},
+  {"v": 18, "t": "A Deus, ninguém jamais o viu; o Deus Unigênito, que está no seio do Pai, esse o deu a conhecer."},
+  {"s": "O testemunho de João Batista"},
+  {"v": 19, "t": "Este é o testemunho de João, quando os judeus enviaram de Jerusalém sacerdotes e levitas para lhe perguntarem: Quem és tu?"},
+  {"v": 20, "t": "Ele confessou e não negou; confessou: Eu não sou o Cristo."},
+  {"v": 21, "t": "Perguntaram: Então quem és? És Elias? Disse: Não sou. És o Profeta? Respondeu: Não."},
+  {"v": 22, "t": "Disseram então: Quem és? Para darmos resposta aos que nos enviaram, que dizes de ti mesmo?"},
+  {"v": 23, "t": "Declarou: Eu sou a voz do que clama no deserto: Endireitai o caminho do Senhor, como disse o profeta Isaías."},
+  {"v": 24, "t": "Os enviados eram dos fariseus", "np": 1},
+  {"v": 25, "t": "e perguntaram: Por que batizas, então, se não és o Cristo, nem Elias, nem o Profeta?"},
+  {"v": 26, "t": "João respondeu: Eu batizo com água; no meio de vós está quem vós não conheceis,"},
+  {"v": 27, "t": "aquele que vem depois de mim, de quem não sou digno de desatar a correia da sandália."},
+  {"v": 28, "t": "Isso aconteceu em Betânia, além do Jordão, onde João estava batizando."},
+  {"s": "O Cordeiro de Deus"},
+  {"v": 29, "t": "No dia seguinte, viu Jesus vir ao seu encontro e disse: Eis o Cordeiro de Deus, que tira o pecado do mundo."},
+  {"v": 30, "t": "Este é aquele de quem eu disse: Depois de mim vem um homem que passou adiante de mim, porque existia antes de mim."},
+  {"v": 31, "t": "Eu não o conhecia, mas foi para que ele fosse manifestado a Israel que eu vim batizar com água."},
+  {"v": 32, "t": "E João deu testemunho, dizendo: Vi o Espírito descer do céu como pomba e permanecer sobre ele.", "np": 1},
+  {"v": 33, "t": "Eu não o conhecia, mas quem me enviou a batizar com água me disse: Aquele sobre quem vires o Espírito descer e permanecer, esse é o que batiza no Espírito Santo."},
+  {"v": 34, "t": "E eu vi e dou testemunho: este é o Filho de Deus."},
+  {"s": "Os primeiros discípulos"},
+  {"v": 35, "t": "No dia seguinte, João estava de novo ali com dois dos seus discípulos"},
+  {"v": 36, "t": "e, fixando o olhar em Jesus, que passava, disse: Eis o Cordeiro de Deus."},
+  {"v": 37, "t": "Os dois discípulos ouviram-no falar e seguiram Jesus."},
+  {"v": 38, "t": "Jesus voltou-se e, vendo que o seguiam, perguntou: Que procurais? Disseram: Rabi — que quer dizer Mestre —, onde moras?"},
+  {"v": 39, "t": "Respondeu: Vinde e vede. Foram, viram onde morava e permaneceram com ele aquele dia; era por volta da hora décima."},
+  {"v": 40, "t": "André, irmão de Simão Pedro, era um dos dois que tinham ouvido João e seguido Jesus.", "np": 1},
+  {"v": 41, "t": "Ele encontrou primeiro o seu irmão Simão e disse: Encontramos o Messias — que quer dizer Cristo —"},
+  {"v": 42, "t": "e o levou a Jesus. Fixando nele o olhar, Jesus disse: Tu és Simão, filho de João; tu te chamarás Cefas — que quer dizer Pedra."},
+  {"s": "Filipe e Natanael"},
+  {"v": 43, "t": "No dia seguinte, Jesus resolveu partir para a Galileia. Encontrou Filipe e lhe disse: Segue-me."},
+  {"v": 44, "t": "Filipe era de Betsaida, a cidade de André e de Pedro."},
+  {"v": 45, "t": "Filipe encontrou Natanael e disse: Encontramos aquele de quem escreveram Moisés, na Lei, e os profetas: Jesus, filho de José, de Nazaré."},
+  {"v": 46, "t": "Natanael disse: De Nazaré pode sair algo de bom? Filipe respondeu: Vem e vê."},
+  {"v": 47, "t": "Jesus viu Natanael vir ao seu encontro e disse dele: Eis um verdadeiro israelita, em quem não há falsidade.", "np": 1},
+  {"v": 48, "t": "Natanael perguntou: Donde me conheces? Jesus respondeu: Antes de Filipe te chamar, eu te vi, quando estavas debaixo da figueira."},
+  {"v": 49, "t": "Natanael respondeu: Rabi, tu és o Filho de Deus, tu és o Rei de Israel!"},
+  {"v": 50, "t": "Jesus disse: Crês porque eu disse que te vi debaixo da figueira? Verás coisas maiores do que estas."},
+  {"v": 51, "t": "E acrescentou: Em verdade, em verdade vos digo: vereis o céu aberto e os anjos de Deus subirem e descerem sobre o Filho do Homem."}
+ ],
+ "notas": [
+  {"id": "n01", "v": 1, "apos": "Verbo,", "texto": "A Palavra eterna de Deus, que é o seu Filho. O Evangelho abre com as mesmas palavras do Gênesis: «No princípio».", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 14, "apos": "habitou", "texto": "Em grego, «armou a sua tenda». No deserto, a glória de Deus enchia a tenda em que ele morava no meio de Israel (Êx 40,34).", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 19, "apos": "judeus", "texto": "Nota do tradutor: em João, «os judeus» são muitas vezes as autoridades de Jerusalém que se opõem a Jesus, e não o povo inteiro, a que ele mesmo pertencia (4,9.22).", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n04", "v": 21, "apos": "Elias?", "texto": "Malaquias tinha anunciado que Elias viria antes do dia do Senhor (Ml 3,23).", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n05", "v": 21, "apos": "Profeta?", "texto": "O profeta semelhante a Moisés, que Deus tinha prometido enviar (Dt 18,15).", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n06", "v": 28, "apos": "Betânia,", "texto": "Não é a aldeia de Lázaro, que ficava perto de Jerusalém.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n07", "v": 29, "apos": "Cordeiro", "texto": "Na Páscoa, cada família imolava um cordeiro, em memória da saída do Egito. Isaías também compara a um cordeiro o Servo do Senhor, que carrega os pecados de muitos (Is 53,7.12).", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n08", "v": 39, "apos": "décima.", "texto": "Cerca de quatro horas da tarde.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n09", "v": 42, "apos": "Pedra.", "texto": "Cefas vem do aramaico, a língua que Jesus falava. «Pedro» é a mesma palavra em grego.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n10", "v": 51, "apos": "Homem.", "texto": "Jacó viu em sonho uma escada que ia da terra ao céu, e os anjos de Deus subiam e desciam por ela (Gn 28,12).", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {},
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "jo-1-5-dominaram",
+    "ref": "Jo 1,5",
+    "titulo": "Jo 1,5: as trevas «não a dominaram» ou «não a compreenderam»?",
+    "contexto": "O verbo grego quer dizer «agarrar», e daí tanto «dominar» como «compreender». João usa o mesmo verbo em 12,35, para as trevas que alcançam quem caminha. A Vulgata e a Nova Vulgata dizem «não a compreenderam», e é assim que Santo Agostinho comenta.",
+    "opcoes": [
+     {"id": "a", "texto": "«e a luz brilha nas trevas, e as trevas não a dominaram.»", "nota": "Como a Missa («não conseguiram dominá-la»).", "recomendada": true},
+     {"id": "b", "texto": "«e a luz brilha nas trevas, e as trevas não a compreenderam.»", "nota": "Como a Vulgata e os Padres latinos."}
+    ]
+   },
+   {
+    "id": "jo-1-34-filho-de-deus",
+    "ref": "Jo 1,34",
+    "titulo": "Jo 1,34: «o Filho de Deus» ou «o Eleito de Deus»?",
+    "contexto": "Quase todos os manuscritos gregos, a Vulgata e a Nova Vulgata dizem «o Filho de Deus». Alguns poucos manuscritos antigos, e a edição do grego que seguimos, dizem «o Eleito de Deus».",
+    "opcoes": [
+     {"id": "a", "texto": "«E eu vi e dou testemunho: este é o Filho de Deus.»", "nota": "Como a Vulgata.", "recomendada": true},
+     {"id": "b", "texto": "«E eu vi e dou testemunho: este é o Eleito de Deus.»", "nota": "Como a edição do grego que seguimos. Lembra o Servo do Senhor em Isaías (Is 42,1)."}
+    ]
+   }
+  ]
+ }
+}
