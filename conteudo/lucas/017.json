@@ -1,0 +1,77 @@
+{
+ "livro": "lucas",
+ "cap": 17,
+ "estado": "em preparo",
+ "atualizado": "2027-01-02",
+ "trechos": [
+  {"id": "1", "titulo": "O escândalo, o perdão e a fé", "de": 1},
+  {"id": "2", "titulo": "Os servos inúteis", "de": 7},
+  {"id": "3", "titulo": "Os dez leprosos", "de": 11},
+  {"id": "4", "titulo": "A vinda do Reino de Deus", "de": 20}
+ ],
+ "texto": [
+  {"s": "O escândalo, o perdão e a fé"},
+  {"v": 1, "t": "Disse aos seus discípulos: É impossível que não venham escândalos; mas ai daquele por quem vêm!"},
+  {"v": 2, "t": "Melhor seria para ele que lhe pusessem ao pescoço uma pedra de moinho e o lançassem ao mar, do que escandalizar um destes pequeninos."},
+  {"v": 3, "t": "Tende cuidado convosco. Se teu irmão pecar, repreende-o; e, se se arrepender, perdoa-lhe.", "np": 1},
+  {"v": 4, "t": "E, se pecar contra ti sete vezes no dia e sete vezes no dia voltar a ti, dizendo: Arrependo-me, perdoa-lhe."},
+  {"v": 5, "t": "Disseram então os apóstolos ao Senhor: Aumenta-nos a fé.", "np": 1},
+  {"v": 6, "t": "E o Senhor disse: Se tivésseis fé como um grão de mostarda, diríeis a esta amoreira: Arranca-te e planta-te no mar; e ela vos obedeceria."},
+  {"s": "Os servos inúteis"},
+  {"v": 7, "t": "Qual de vós, tendo um servo lavrando ou apascentando, lhe dirá, quando ele voltar do campo: Vem depressa e senta-te à mesa?"},
+  {"v": 8, "t": "Não lhe dirá antes: Prepara-me o jantar, cinge-te e serve-me, enquanto como e bebo; e depois comerás e beberás tu?"},
+  {"v": 9, "t": "Acaso fica agradecido ao servo por ter feito o que lhe foi mandado?"},
+  {"v": 10, "t": "Assim também vós, quando tiverdes feito tudo o que vos foi mandado, dizei: Somos servos inúteis; fizemos apenas o que devíamos fazer."},
+  {"s": "Os dez leprosos"},
+  {"v": 11, "t": "Aconteceu que, indo ele para Jerusalém, passava entre a Samaria e a Galileia."},
+  {"v": 12, "t": "Ao entrar numa aldeia, vieram ao seu encontro dez homens leprosos, que pararam ao longe"},
+  {"v": 13, "t": "e levantaram a voz, dizendo: Jesus, Mestre, tem piedade de nós!"},
+  {"v": 14, "t": "Vendo-os, disse-lhes: Ide mostrar-vos aos sacerdotes. E aconteceu que, enquanto iam, ficaram purificados.", "np": 1},
+  {"v": 15, "t": "Um deles, vendo-se curado, voltou, glorificando a Deus em alta voz,"},
+  {"v": 16, "t": "e prostrou-se com o rosto em terra aos pés de Jesus, dando-lhe graças. E este era samaritano."},
+  {"v": 17, "t": "Tomando a palavra, Jesus disse: Não foram purificados os dez? Onde estão os outros nove?", "np": 1},
+  {"v": 18, "t": "Não houve quem voltasse para dar glória a Deus, senão este estrangeiro?"},
+  {"v": 19, "t": "E disse-lhe: Levanta-te e vai; a tua fé te salvou."},
+  {"s": "A vinda do Reino de Deus"},
+  {"v": 20, "t": "Interrogado pelos fariseus sobre quando viria o Reino de Deus, respondeu-lhes: O Reino de Deus não vem de modo observável,"},
+  {"v": 21, "t": "nem se dirá: Ei-lo aqui!, ou: Ei-lo ali!; porque eis que o Reino de Deus está no meio de vós."},
+  {"v": 22, "t": "E disse aos discípulos: Virão dias em que desejareis ver um só dos dias do Filho do Homem, e não o vereis.", "np": 1},
+  {"v": 23, "t": "E vos dirão: Ei-lo ali!, ou: Ei-lo aqui!; não vades, nem os sigais."},
+  {"v": 24, "t": "Porque, como o relâmpago, fulgurando de uma extremidade do céu, brilha até a outra, assim será o Filho do Homem no seu dia."},
+  {"v": 25, "t": "Mas primeiro é necessário que ele sofra muito e seja rejeitado por esta geração."},
+  {"v": 26, "t": "E, como aconteceu nos dias de Noé, assim será também nos dias do Filho do Homem:", "np": 1},
+  {"v": 27, "t": "comiam, bebiam, casavam-se e davam-se em casamento, até o dia em que Noé entrou na arca; e veio o dilúvio e fez perecer a todos."},
+  {"v": 28, "t": "Do mesmo modo, como aconteceu nos dias de Ló: comiam, bebiam, compravam, vendiam, plantavam e edificavam;"},
+  {"v": 29, "t": "mas, no dia em que Ló saiu de Sodoma, choveu do céu fogo e enxofre e fez perecer a todos."},
+  {"v": 30, "t": "Assim será no dia em que o Filho do Homem se revelar."},
+  {"v": 31, "t": "Naquele dia, quem estiver no terraço e tiver os seus bens em casa, não desça para os buscar; e, do mesmo modo, quem estiver no campo não volte para trás.", "np": 1},
+  {"v": 32, "t": "Lembrai-vos da mulher de Ló."},
+  {"v": 33, "t": "Quem procurar salvar a sua vida há de perdê-la; e quem a perder há de conservá-la."},
+  {"v": 34, "t": "Eu vos digo: naquela noite estarão dois numa cama; um será tomado, e o outro será deixado.", "np": 1},
+  {"v": 35, "t": "Duas mulheres estarão moendo juntas; uma será tomada, e a outra será deixada."},
+  {"v": 37, "t": "Tomando a palavra, disseram-lhe: Onde, Senhor? Ele lhes disse: Onde estiver o corpo, ali se ajuntarão também as águias.", "np": 1}
+ ],
+ "notas": [
+  {"id": "n01", "v": 6, "apos": "amoreira:", "texto": "Árvore de raízes muito fundas, difícil de arrancar.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n02", "v": 12, "apos": "longe", "texto": "A Lei mandava que os leprosos vivessem separados e avisassem de longe que estavam impuros (Lv 13,45-46).", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n03", "v": 14, "apos": "sacerdotes.", "texto": "O sacerdote examinava quem tinha sarado e o declarava puro; só então ele podia voltar a viver com os outros (Lv 14).", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n04", "v": 16, "apos": "samaritano.", "texto": "Os judeus desprezavam os samaritanos, gente de origem misturada, que não rezava no templo de Jerusalém.", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n05", "v": 32, "apos": "Ló.", "texto": "Ao fugir de Sodoma, ela olhou para trás e se tornou uma estátua de sal (Gn 19,26).", "origem": "revista do projeto antigo ou nova: contexto histórico"},
+  {"id": "n06", "v": 35, "apos": "deixada.", "texto": "Outras Bíblias trazem aqui o versículo 36: «Dois estarão no campo; um será tomado, e o outro será deixado» (ver Mt 24,40). Ele falta nos manuscritos mais antigos, e por isso a numeração salta.", "origem": "revista do projeto antigo ou nova: contexto histórico"}
+ ],
+ "comentarios": {},
+ "revisao": {
+  "escolhas": [
+   {
+    "id": "lc-17-21-no-meio-de-vos",
+    "ref": "Lc 17,21",
+    "titulo": "Lc 17,21: «no meio de vós» ou «dentro de vós»?",
+    "contexto": "A palavra grega admite os dois sentidos. A Vulgata e a Nova Vulgata trazem «dentro de vós», e assim leem muitos Padres. Jesus responde aos fariseus, e no primeiro sentido o Reino já está entre eles, na sua pessoa.",
+    "opcoes": [
+     {"id": "a", "texto": "«o Reino de Deus está no meio de vós.»", "nota": "Combina com a cena: Jesus fala aos fariseus.", "recomendada": true},
+     {"id": "b", "texto": "«o Reino de Deus está dentro de vós.»", "nota": "Como a Nova Vulgata e muitos Padres."}
+    ]
+   }
+  ]
+ }
+}
