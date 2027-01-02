@@ -148,8 +148,7 @@
   "capitulo": 10,
   "trecho": 1,
   "versiculos": [
-   9,
-   16
+   9
   ],
   "lingua": "la",
   "original": "Nulla nos prosperitas blandiens seducat, quia stultus viator est, qui in itinere amoena prata conspiciens, obliviscitur ire quo tendebat.",
@@ -668,42 +667,13 @@
   "direitos": "domínio público"
  },
  {
-  "id": "beda-hom-jo10-23-portico-do-coracao",
-  "autor": "São Beda, o Venerável",
-  "autor_id": "São Beda, o Venerável",
-  "datas": "c. 673–735",
-  "titulo_autor": "monge e doutor da Igreja",
-  "obra": "Homilias sobre os Evangelhos (Homeliae in Evangelia)",
-  "passagem": "II, 24",
-  "edicao": "PL 94",
-  "livro": "joao",
-  "capitulo": 10,
-  "trecho": 3,
-  "versiculos": [
-   22,
-   23
-  ],
-  "lingua": "la",
-  "original": "Si perambulare non despexit porticum, in quo rex quondam mortalis ac terrenus, quamvis potentissimus et sapientissimus, ad orandum stare solebat, quanto magis penetralia cordium nostrorum invisere atque illustrare desiderat, si tamen ea porticum esse Salomonis, hoc est, si ea timorem suum quod est initium sapientiae habere perspexerit!",
-  "fonte_url": "https://mlat.uzh.ch/browser?idno=8509",
-  "traducao_pt": "Se não desprezou passear pelo pórtico onde outrora um rei mortal e terreno, ainda que poderosíssimo e sapientíssimo, costumava ficar para rezar, quanto mais deseja visitar e iluminar o íntimo dos nossos corações, contanto que veja que são o pórtico de Salomão, isto é, que neles há o temor dele, que é o princípio da sabedoria!",
-  "temas": [
-   "coração",
-   "temor de Deus"
-  ],
-  "resumo": "O Senhor que passeou no pórtico quer passear em nossos corações.",
-  "relevancia": 12,
-  "direitos": "domínio público",
-  "nota_edicao": "Homilia da dedicação; II, 24 na edição crítica (numeração não conferida)."
- },
- {
   "id": "beda-hom-jo10-28-os-martires-nao-perecem",
   "autor": "São Beda, o Venerável",
   "autor_id": "São Beda, o Venerável",
   "datas": "c. 673–735",
   "titulo_autor": "monge e doutor da Igreja",
   "obra": "Homilias sobre os Evangelhos (Homeliae in Evangelia)",
-  "passagem": "II, 24",
+  "passagem": "homilia XXI, na dedicação da igreja",
   "edicao": "PL 94",
   "livro": "joao",
   "capitulo": 10,
@@ -722,6 +692,511 @@
   "resumo": "Os mártires pareceram perecer, mas a mão de Cristo os guardou.",
   "relevancia": 10,
   "direitos": "domínio público",
-  "nota_edicao": "Homilia da dedicação; II, 24 na edição crítica (numeração não conferida)."
+  "nota_edicao": "Número e título da PL 94, que mistura homilias autênticas e alheias; não conferido na edição crítica."
+ },
+ {
+  "id": "inacio-filadelfios9-jo10-9-a-porta-do-pai",
+  "autor": "Santo Inácio de Antioquia",
+  "autor_id": "Santo Inácio de Antioquia",
+  "datas": "† c. 107",
+  "titulo_autor": "bispo de Antioquia e mártir",
+  "obra": "Carta aos Filadélfios (Ad Philadelphenos)",
+  "passagem": "9, 1",
+  "edicao": "ed. P. Th. Camelot (SC 10), Paris",
+  "livro": "joao",
+  "capitulo": 10,
+  "trecho": 1,
+  "versiculos": [
+   7,
+   9
+  ],
+  "lingua": "grc",
+  "original": "ὁ ἀρχιερεὺς ὁ πεπιστευμένος τὰ ἅγια τῶν ἁγίων, ὃς μόνος πεπίστευται τὰ κρυπτὰ τοῦ θεοῦ· αὐτὸς ὢν θύρα τοῦ πατρός, δι' ἧς εἰσέρχονται Ἀβραὰμ καὶ Ἰσαὰκ καὶ Ἰακὼβ καὶ οἱ προφῆται καὶ οἱ ἀπόστολοι καὶ ἡ ἐκκλησία. Πάντα ταῦτα εἰς ἑνότητα θεοῦ.",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Ignatius%20of%20Antioch_PG%2005/Epistulae%20vii%20genuinae.pdf",
+  "traducao_pt": "O sumo sacerdote a quem foi confiado o Santo dos Santos, o único a quem foram confiados os segredos de Deus, é ele mesmo a porta do Pai, pela qual entram Abraão, Isaac, Jacó, os profetas, os apóstolos e a Igreja. Tudo isso leva à unidade de Deus.",
+  "temas": [
+   "Cristo porta",
+   "unidade"
+  ],
+  "resumo": "Cristo é a porta do Pai, por onde entram patriarcas, profetas, apóstolos e a Igreja.",
+  "relevancia": 13,
+  "direitos": "citação curta"
+ },
+ {
+  "id": "clemente-pedagogo1-jo10-11-o-pastor-dos-pequeninos",
+  "autor": "Clemente de Alexandria",
+  "autor_id": "Clemente de Alexandria",
+  "datas": "c. 150–c. 215",
+  "titulo_autor": "mestre cristão de Alexandria",
+  "obra": "O Pedagogo (Paedagogus)",
+  "passagem": "1, 7, 53",
+  "edicao": "ed. O. Stählin (GCS)",
+  "livro": "joao",
+  "capitulo": 10,
+  "trecho": 2,
+  "versiculos": [
+   11,
+   16
+  ],
+  "lingua": "grc",
+  "original": "Ἔσθ' ὅτε οὖν ποιμένα ἑαυτὸν καλεῖ καὶ λέγει ἐγώ εἰμι ὁ ποιμὴν ὁ καλός, κατὰ μεταφορὰν ἀπὸ τῶν ποιμένων τῶν καθηγουμένων τοῖς προβάτοις ὁ καθηγούμενος τῶν παιδίων παιδαγωγὸς νοούμενος, ὁ τῶν νηπίων κηδεμονικὸς ποιμήν· ἁπλοῖ γὰρ οἱ νήπιοι ὡς πρόβατα ἀλληγορούμενοι",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Clement%20of%20Alexandria_PG%2008-09/Paedagogus.pdf",
+  "traducao_pt": "Por isso às vezes chama a si mesmo de pastor e diz: «Eu sou o bom pastor»: pela imagem dos pastores que vão à frente das ovelhas, entende-se o Pedagogo que guia as crianças, o pastor cheio de cuidado pelos pequeninos; pois os pequeninos, simples, são figurados como ovelhas.",
+  "temas": [
+   "infância espiritual",
+   "Bom Pastor"
+  ],
+  "resumo": "O Bom Pastor é o educador que cuida dos pequeninos e simples.",
+  "relevancia": 11,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "afraates-dem10-jo10-11-imitai-o-pastor-diligente",
+  "autor": "Afraates, o Sábio Persa",
+  "autor_id": "Afraates, o Sábio Persa",
+  "datas": "séc. IV",
+  "titulo_autor": "sábio persa, escritor siríaco",
+  "obra": "Demonstrações (Taḥwyāthā), 10, Sobre os pastores",
+  "passagem": "10, 4",
+  "edicao": "ed. J. Parisot (Patrologia Syriaca I)",
+  "livro": "joao",
+  "capitulo": 10,
+  "trecho": 2,
+  "versiculos": [
+   11,
+   14
+  ],
+  "lingua": "syr",
+  "original": "ܐܬܕܡܘ ܐܘ ܪ̈ܥܘܬܐ ܠܗܢܐ ܪܥܝܐ ܚܦܝܛܐ܂ ܪܫܐ ܕܟܠܗ ܡܪܥܝܬܐ܂ ܕܟܡܐ ܐܬܒܛܠ ܠܗ ܥܠ ܓܙܪܗ܂ ܘܩܪܒ ܪ̈ܚܝܩܬܐ܂ ܘܐܦܢܝ ܛܥܝ̈ܬܐ܂ ܘܣܥܪ ܟܪ̈ܝܗܬܐ܂ ܘܚܝܠ ܡܚ̈ܝܠܬܐ܂ ܘܥܨܒ ܬܒܝܪ̈ܬܐ܂ ܘܢܛܪ ܫܡ̈ܝܢܬܐ܂ ܢܦܫܗ ܐܫܠܡ ܥܠ ܐ̈ܦܝܗ ܕܥܢܐ܂",
+  "fonte_url": "https://syriaccorpus.org/10",
+  "traducao_pt": "Imitai, ó pastores, este pastor diligente, o chefe de todo o rebanho: como cuidou da sua grei! Aproximou as que estavam longe, fez voltar as desgarradas, visitou as doentes, fortaleceu as fracas, enfaixou as feridas, guardou as gordas e entregou a própria vida pelas ovelhas.",
+  "temas": [
+   "pastores",
+   "cuidado"
+  ],
+  "resumo": "Os pastores imitem o Pastor que foi buscar, curar e dar a vida.",
+  "relevancia": 13,
+  "direitos": "domínio público",
+  "nota_edicao": "Texto siríaco tomado da base do projeto; tradução direta."
+ },
+ {
+  "id": "crisostomo-hom61-jo10-41-o-lugar-lembra-joao",
+  "autor": "São João Crisóstomo",
+  "autor_id": "São João Crisóstomo",
+  "datas": "c. 349–407",
+  "titulo_autor": "bispo de Constantinopla e doutor da Igreja",
+  "obra": "Homilias sobre o Evangelho de João (Homiliae in Joannem)",
+  "passagem": "61, 3",
+  "edicao": "PG 59",
+  "livro": "joao",
+  "capitulo": 10,
+  "trecho": 3,
+  "versiculos": [
+   40,
+   41,
+   42
+  ],
+  "lingua": "grc",
+  "original": "Τίνος δὲ ἕνεκεν τὸν τόπον ὁ εὐαγγελιστὴς λέγει; Ἵνα μάθῃς ὅτι διὰ τοῦτο ἀπῆλθεν ἐκεῖ, ἀναμιμνήσκων αὐτοὺς τῶν ἐκεῖ γενομένων τε καὶ λεχθέντων παρὰ Ἰωάννου, καὶ τῆς μαρτυρίας τῆς ἐκείνου. Ἐλθόντες γοῦν ἐκεῖ, εὐθέως ἀνεμνήσθησαν τοῦ Ἰωάννου",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/John%20Chrysostom_PG%2047-64/In%20Joannem%20%28homiliae%201-88%29.pdf",
+  "traducao_pt": "E por que razão o evangelista indica o lugar? Para que aprendas que foi para lá por isto: para lhes recordar o que ali se tinha passado e o que João dissera, e o testemunho dele. Assim que chegaram lá, lembraram-se logo de João.",
+  "temas": [
+   "memória",
+   "testemunho"
+  ],
+  "resumo": "Jesus volta ao lugar do Batista para que a memória do testemunho leve à fé.",
+  "relevancia": 11,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "agostinho-trat48-jo10-41-pela-lampada-ao-dia",
+  "autor": "Santo Agostinho",
+  "autor_id": "Santo Agostinho",
+  "datas": "354–430",
+  "titulo_autor": "bispo de Hipona e doutor da Igreja",
+  "obra": "Tratados sobre o Evangelho de João (In Iohannis evangelium tractatus)",
+  "passagem": "48, 12",
+  "edicao": "PL 35",
+  "livro": "joao",
+  "capitulo": 10,
+  "trecho": 3,
+  "versiculos": [
+   41,
+   42
+  ],
+  "lingua": "la",
+  "original": "Nullum, inquiunt, miraculum ostendit Joannes: non daemonia fugavit, non expulit febrem, non caecos illuminavit, non mortuos suscitavit, non tot millia hominum de quinque vel septem panibus pavit, non supra mare ambulavit, non ventis et fluctibus imperavit; nihil horum fecit Joannes: et totum quidquid dicebat, huic testimonium perhibebat. Per lucernam veniamus ad diem.",
+  "fonte_url": "https://mlat.uzh.ch/browser?idno=7323",
+  "traducao_pt": "Dizem: «João não mostrou nenhum milagre: não expulsou demônios, não afastou a febre, não deu vista a cegos, não ressuscitou mortos, não saciou tantos milhares de homens com cinco ou sete pães, não andou sobre o mar, não deu ordens aos ventos e às ondas; nada disso fez João». E, no entanto, tudo o que dizia dava testemunho dele. Pela lâmpada cheguemos ao dia.",
+  "temas": [
+   "testemunho",
+   "João Batista"
+  ],
+  "resumo": "João não fez sinais, mas tudo o que disse apontava para Cristo: pela lâmpada se chega ao dia.",
+  "relevancia": 13,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "jeronimo-pelagianos2-jo10-8-os-que-vieram-sem-ser-enviados",
+  "autor": "São Jerônimo",
+  "autor_id": "São Jerônimo",
+  "datas": "c. 347–420",
+  "titulo_autor": "presbítero e doutor da Igreja",
+  "obra": "Diálogo contra os pelagianos (Dialogus adversus Pelagianos)",
+  "passagem": "II, 17",
+  "edicao": "PL 23",
+  "livro": "joao",
+  "capitulo": 10,
+  "trecho": 1,
+  "versiculos": [
+   8
+  ],
+  "lingua": "la",
+  "original": "Omnes, inquit, qui venerunt ante me, fures fuerunt et latrones[317]. Si omnes, nullus excipitur. Qui venerunt, inquit, non, qui missi sunt, de quibus Propheta ait: Ipsi veniebant a se, et ego non mittebam eos[318].",
+  "fonte_url": "https://mlat.uzh.ch/browser?idno=7158",
+  "traducao_pt": "«Todos os que vieram antes de mim foram ladrões e salteadores», diz ele. «Os que vieram», diz, não os que foram enviados; daqueles diz o Profeta: «Vinham por si mesmos, e eu não os enviava».",
+  "temas": [
+   "missão",
+   "profetas"
+  ],
+  "resumo": "Ladrões são os que vieram por conta própria, não os enviados por Deus.",
+  "relevancia": 10,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "cipriano-unidade8-jo10-16-um-rebanho-um-pastor",
+  "autor": "São Cipriano de Cartago",
+  "autor_id": "São Cipriano de Cartago",
+  "datas": "c. 210–258",
+  "titulo_autor": "bispo e mártir",
+  "obra": "A unidade da Igreja (De unitate Ecclesiae)",
+  "passagem": "8",
+  "edicao": "PL 4",
+  "livro": "joao",
+  "capitulo": 10,
+  "trecho": 2,
+  "versiculos": [
+   16
+  ],
+  "lingua": "la",
+  "original": "Monet ipse in Evangelio suo et docet dicens: Et erit unus grex et unus pastor[17]. Et esse posse uno in loco aliquis existimat aut multos pastores aut plures greges?",
+  "fonte_url": "https://mlat.uzh.ch/browser?idno=127",
+  "traducao_pt": "Ele mesmo adverte e ensina no seu Evangelho, dizendo: «Haverá um só rebanho e um só pastor». E alguém pensa que num mesmo lugar possa haver muitos pastores ou vários rebanhos?",
+  "temas": [
+   "unidade",
+   "Igreja"
+  ],
+  "resumo": "Um só pastor pede um só rebanho, sem divisões.",
+  "relevancia": 12,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "pedro-veneravel-carta-jo10-27-ovelhas-brancas-e-pretas",
+  "autor": "Pedro, o Venerável",
+  "autor_id": "Pedro, o Venerável",
+  "datas": "c. 1092–1156",
+  "titulo_autor": "abade de Cluny",
+  "obra": "Cartas (Epistulae), carta a São Bernardo",
+  "passagem": "entre as cartas de São Bernardo, carta 221 (assim no arquivo), 21",
+  "edicao": "PL 182",
+  "livro": "joao",
+  "capitulo": 10,
+  "trecho": 3,
+  "versiculos": [
+   27,
+   28
+  ],
+  "lingua": "la",
+  "original": "Cur tibi, o albe monache, nigredo fratris tui, non mentis, sed vestis, exsecranda videtur? Cur tibi, o niger monache, albedo fratris tui, non mentis, sed vestis, admiranda creditur? Nonne uterque vestrum de ovibus Pastoris illius est, qui dicit: Oves meae vocem meam audiunt, et ego Dominus agnosco eas, et sequuntur me: et ego vitam aeternam do eis, et non peribunt in aeternum, neque rapiet eas quisquam de manu mea?[755]Et quis unquam pastor, non dicam Deus, sed vel homo, de velleribus ovium suarum discoloribus disputavit?",
+  "fonte_url": "https://mlat.uzh.ch/browser?idno=21392",
+  "traducao_pt": "Por que, ó monge branco, te parece detestável a cor preta do teu irmão, que não é a da alma, mas a do hábito? Por que, ó monge preto, te parece admirável a cor branca do teu irmão, que não é a da alma, mas a do hábito? Não sois ambos ovelhas daquele Pastor que diz: «As minhas ovelhas ouvem a minha voz, e eu, o Senhor, as conheço, e elas me seguem; e eu lhes dou a vida eterna, e jamais perecerão, e ninguém as arrebatará da minha mão»? E que pastor, já não digo Deus, mas mesmo um homem, jamais discutiu sobre a cor diferente da lã das suas ovelhas?",
+  "temas": [
+   "caridade",
+   "unidade"
+  ],
+  "resumo": "Ovelhas do mesmo pastor não brigam pela cor da lã, ou do hábito.",
+  "relevancia": 13,
+  "direitos": "domínio público",
+  "nota_edicao": "O cabeçalho do texto digital traz CCXXI; conferir o número na PL."
+ },
+ {
+  "id": "hilario-trindade7-jo10-38-crede-nas-obras",
+  "autor": "Santo Hilário de Poitiers",
+  "autor_id": "Santo Hilário de Poitiers",
+  "datas": "c. 310–367",
+  "titulo_autor": "bispo e doutor da Igreja",
+  "obra": "A Trindade (De Trinitate)",
+  "passagem": "7, 26",
+  "edicao": "PL 10",
+  "livro": "joao",
+  "capitulo": 10,
+  "trecho": 3,
+  "versiculos": [
+   37,
+   38
+  ],
+  "lingua": "la",
+  "original": "Quod si facit opera, et per humilitatem corporis fide professionis indignus est, operum fidem postulat. [...] Si igitur homini per opera non creditur quod Dei filius sit; credatur operibus quod Dei filii sint, quia negari quod Dei sint non possunt.",
+  "fonte_url": "https://mlat.uzh.ch/browser?idno=6871",
+  "traducao_pt": "Se ele faz as obras e, pela humildade do corpo, não parece digno de que se creia no que declara, pede que se creia nas obras. [...] Se, pois, vendo-o homem, não se crê pelas obras que é Filho de Deus, creia-se nas obras que são do Filho de Deus, porque não se pode negar que são de Deus.",
+  "temas": [
+   "divindade de Cristo",
+   "obras"
+  ],
+  "resumo": "Quem tropeça na humildade do homem creia ao menos nas obras de Deus.",
+  "relevancia": 10,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "beda-apocalipse-jo10-3-pelo-nome",
+  "autor": "São Beda, o Venerável",
+  "autor_id": "São Beda, o Venerável",
+  "datas": "c. 673–735",
+  "titulo_autor": "monge e doutor da Igreja",
+  "obra": "Explicação do Apocalipse (Explanatio Apocalypsis)",
+  "passagem": "1, sobre Ap 3, 4",
+  "edicao": "PL 93",
+  "livro": "joao",
+  "capitulo": 10,
+  "trecho": 1,
+  "versiculos": [
+   3
+  ],
+  "lingua": "la",
+  "original": "Non dixit paucos, sed pauca nomina. Proprias enim oves vocat nominatim; qui Moysen novit ex nomine, et suorum nomina scribit in coelo sanctorum",
+  "fonte_url": "https://mlat.uzh.ch/browser?idno=8490",
+  "traducao_pt": "Não disse «poucos», mas «poucos nomes». Pois chama pelo nome as suas ovelhas aquele que conheceu Moisés pelo nome e escreve no céu os nomes dos seus santos.",
+  "temas": [
+   "nome",
+   "amor pessoal"
+  ],
+  "resumo": "Deus conta nomes, não números: o pastor chama cada ovelha pelo nome.",
+  "relevancia": 13,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "bernardo-cantares68-jo10-5-nao-ouco-a-voz-de-estranhos",
+  "autor": "São Bernardo de Claraval",
+  "autor_id": "São Bernardo de Claraval",
+  "datas": "1090–1153",
+  "titulo_autor": "abade e doutor da Igreja",
+  "obra": "Sermões sobre o Cântico dos Cânticos (Sermones in Cantica canticorum)",
+  "passagem": "68, 3",
+  "edicao": "PL 183",
+  "livro": "joao",
+  "capitulo": 10,
+  "trecho": 1,
+  "versiculos": [
+   4,
+   5
+  ],
+  "lingua": "la",
+  "original": "Ille mihi gratiam ex gratia, ego illi gratiam pro gratia; ille meae liberationi, ego illius honori; ille saluti meae, ego illius voluntati; ille mihi, et non alteri, quoniam una sum columba ejus; ego illi, et non alteri: nec enim audio vocem alienorum",
+  "fonte_url": "https://mlat.uzh.ch/browser?idno=11258",
+  "traducao_pt": "Ele me dá graça sobre graça, eu lhe dou ação de graças pela graça; ele cuida da minha libertação, eu da sua honra; ele, da minha salvação, eu, da sua vontade; ele é para mim e não para outra, porque sou a sua única pomba; eu sou para ele e não para outro, porque não escuto a voz dos estranhos.",
+  "temas": [
+   "fidelidade",
+   "amor a Cristo"
+  ],
+  "resumo": "A Igreja esposa não escuta a voz dos estranhos porque é só dele.",
+  "relevancia": 13,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "agostinho-trat48-jo10-39-agarrar-com-a-mente",
+  "autor": "Santo Agostinho",
+  "autor_id": "Santo Agostinho",
+  "datas": "354–430",
+  "titulo_autor": "bispo de Hipona e doutor da Igreja",
+  "obra": "Tratados sobre o Evangelho de João (In Iohannis evangelium tractatus)",
+  "passagem": "48, 11",
+  "edicao": "PL 35",
+  "livro": "joao",
+  "capitulo": 10,
+  "trecho": 3,
+  "versiculos": [
+   39
+  ],
+  "lingua": "la",
+  "original": "simul omnes apprehendere volumus Christum. Quid est apprehendere? Intellexisti, apprehendisti. [...] Mente Verbum apprehendere, hoc est Christum recte apprehendere.",
+  "fonte_url": "https://mlat.uzh.ch/browser?idno=7323",
+  "traducao_pt": "Todos juntos queremos agarrar Cristo. Que é agarrar? Entendeste, agarraste. [...] Agarrar com a mente o Verbo: isso é agarrar Cristo como se deve.",
+  "temas": [
+   "inteligência da fé",
+   "união"
+  ],
+  "resumo": "Ele escapa das mãos que o querem prender e deixa-se agarrar pela mente que o entende.",
+  "relevancia": 12,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "cirilo-joao-jo10-19-a-palavra-e-os-coracoes",
+  "autor": "São Cirilo de Alexandria",
+  "autor_id": "São Cirilo de Alexandria",
+  "datas": "c. 376–444",
+  "titulo_autor": "bispo de Alexandria e doutor da Igreja",
+  "obra": "Comentário sobre o Evangelho de João (Commentarii in Joannem)",
+  "passagem": "sobre Jo 10, 19-21 (Pusey II)",
+  "edicao": "ed. P. E. Pusey, Oxford, 1872",
+  "livro": "joao",
+  "capitulo": 10,
+  "trecho": 2,
+  "versiculos": [
+   19,
+   20,
+   21
+  ],
+  "lingua": "grc",
+  "original": "Κάτεισι τοῦ Σωτῆρος ὁ λόγος εἰς τὰς τῶν ἀκροωμένων καρδίας, καὶ τρυφερωτέρας μὲν εὑρὼν μεταπλάττει παραχρῆμα, καὶ πρὸς ἕξιν μεθίστησιν ἀγαθήν· σκληραῖς δὲ περιτυχὼν ἀπανίσταται καὶ ἀπονεύει τρόπον τινά. οὐκοῦν ὁ μὲν ἕτοιμόν πως εἰς εὐγνωμοσύνην ἔχων τὸν νοῦν, τὸν σωτήριον ἀσμένως παραδέξεται λόγον, ὁ δὲ μὴ τοιοῦτος, οὐκέτι.",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Cyril%20of%20Alexandria_PG%2068-77/Commentarii%20in%20Joannem.pdf",
+  "traducao_pt": "A palavra do Salvador desce ao coração dos que a ouvem: se encontra um coração brando, molda-o logo e o faz passar a uma boa disposição; se dá com um coração duro, como que salta fora e se desvia. Assim, quem tem a mente pronta para a boa vontade acolherá com alegria a palavra que salva; quem não é assim, já não.",
+  "temas": [
+   "escuta",
+   "coração"
+  ],
+  "resumo": "A mesma palavra molda o coração brando e ricocheteia no duro.",
+  "relevancia": 13,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "beda-hom-jo10-22-o-inverno-do-coracao",
+  "autor": "São Beda, o Venerável",
+  "autor_id": "São Beda, o Venerável",
+  "datas": "c. 673–735",
+  "titulo_autor": "monge e doutor da Igreja",
+  "obra": "Homilias sobre os Evangelhos (Homeliae in Evangelia)",
+  "passagem": "homilia XXI, na dedicação da igreja",
+  "edicao": "PL 94",
+  "livro": "joao",
+  "capitulo": 10,
+  "trecho": 3,
+  "versiculos": [
+   22,
+   23
+  ],
+  "lingua": "la",
+  "original": "Si ergo templum Dei sumus, curemus solerter, et bonis actibus satagamus, ut in eodem suo templo saepius ipse et venire, et mansionem facere dignetur. Caveamus hiemis exemplum, ne, videlicet, corda nostra Dominus adveniens a charitatis ardore torpentia reperiat, et ideo ea citius aversatus relinquat.",
+  "fonte_url": "https://mlat.uzh.ch/browser?idno=8509",
+  "traducao_pt": "Se, pois, somos templo de Deus, cuidemos com diligência e esforcemo-nos com boas obras para que ele se digne vir muitas vezes a este seu templo e nele fazer morada. Fujamos do exemplo do inverno, para que o Senhor, ao chegar, não encontre os nossos corações entorpecidos, sem o ardor da caridade, e por isso, desgostoso, os deixe depressa.",
+  "temas": [
+   "fervor",
+   "templo de Deus"
+  ],
+  "resumo": "Que o Senhor não encontre no templo do coração o frio do inverno.",
+  "relevancia": 13,
+  "direitos": "domínio público",
+  "nota_edicao": "Número e título da PL 94, que mistura homilias autênticas e alheias; não conferido na edição crítica."
+ },
+ {
+  "id": "beda-hom-jo10-24-oracao-tu-es-o-cristo",
+  "autor": "São Beda, o Venerável",
+  "autor_id": "São Beda, o Venerável",
+  "datas": "c. 673–735",
+  "titulo_autor": "monge e doutor da Igreja",
+  "obra": "Homilias sobre os Evangelhos (Homeliae in Evangelia)",
+  "passagem": "homilia XXI, na dedicação da igreja",
+  "edicao": "PL 94",
+  "livro": "joao",
+  "capitulo": 10,
+  "trecho": 3,
+  "versiculos": [
+   24,
+   25
+  ],
+  "lingua": "la",
+  "original": "Dicamus ei supplices, quia tu es Christus, te Filium unigenitum Dei, Patri et Spiritui sancto coaeternum esse, et consubstantialem in divinitate [...] nostrae substantiae participem, ex tempore factum esse cognovimus, da ut quod interim pia fide veneramur, plena in futuro visione speculemur. Haec est etenim unica animae nostrae salus et vita, tuum perpetuum vultum, tuam cernere lucem.",
+  "fonte_url": "https://mlat.uzh.ch/browser?idno=8509",
+  "traducao_pt": "Digamos-lhe, suplicantes: porque tu és o Cristo, sabemos que és o Filho unigênito de Deus, coeterno com o Pai e o Espírito Santo, consubstancial na divindade, feito no tempo participante da nossa natureza; dá-nos contemplar no futuro, em plena visão, o que agora veneramos com fé piedosa. Pois esta é a única salvação e vida da nossa alma: ver para sempre o teu rosto, ver a tua luz.",
+  "temas": [
+   "oração",
+   "visão de Deus"
+  ],
+  "resumo": "À pergunta «és o Cristo?», responde-se com uma oração: dá-nos ver o teu rosto.",
+  "relevancia": 13,
+  "direitos": "domínio público",
+  "nota_edicao": "Número e título da PL 94, que mistura homilias autênticas e alheias; não conferido na edição crítica."
+ },
+ {
+  "id": "atanasio-serapiao2-jo10-35-deuses-por-participacao",
+  "autor": "Santo Atanásio",
+  "autor_id": "Santo Atanásio",
+  "datas": "c. 296–373",
+  "titulo_autor": "bispo de Alexandria e doutor da Igreja",
+  "obra": "Cartas a Serapião (Epistulae ad Serapionem)",
+  "passagem": "2 (PG 26, cerca da col. 616)",
+  "edicao": "PG 26",
+  "livro": "joao",
+  "capitulo": 10,
+  "trecho": 3,
+  "versiculos": [
+   34,
+   35,
+   36
+  ],
+  "lingua": "grc",
+  "original": "Εἰ δὲ καὶ θεοί τινες ἐκλήθησαν, ἀλλ' οὐ τῇ φύσει, ἀλλὰ τῇ μετουσίᾳ τοῦ Υἱοῦ. Οὕτω γὰρ καὶ αὐτὸς εἶπεν· «Εἰ ἐκείνους εἶπεν θεοὺς, πρὸς οὓς ὁ Λόγος τοῦ Θεοῦ ἐγένετο.»",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Athanasius%20the%20Great%20of%20Alexandria_%20PG%2025-28/Epistulae%20quattuor%20ad%20Serapionem.pdf",
+  "traducao_pt": "E, se alguns foram chamados deuses, não o foram por natureza, mas pela participação no Filho. Pois assim ele mesmo disse: «Se chamou deuses àqueles a quem foi dirigida a palavra de Deus».",
+  "temas": [
+   "filiação divina",
+   "participação"
+  ],
+  "resumo": "Somos chamados deuses não por natureza, mas por participar do Filho.",
+  "relevancia": 11,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "basilio-mamante-jo10-11-aprende-quem-e-o-pastor",
+  "autor": "São Basílio Magno",
+  "autor_id": "São Basílio Magno",
+  "datas": "c. 330–379",
+  "titulo_autor": "bispo de Cesareia e doutor da Igreja",
+  "obra": "Homilia sobre o mártir Mamas (In Mamantem martyrem)",
+  "passagem": "PG 31, 596",
+  "edicao": "PG 31",
+  "livro": "joao",
+  "capitulo": 10,
+  "trecho": 2,
+  "versiculos": [
+   11
+  ],
+  "lingua": "grc",
+  "original": "Ἀποδιώκει τοὺς νόθους, καὶ τὴν ἀλήθειαν εἰς ἑαυτὸν περιίστησιν. Ἐγώ εἰμι ὁ ποιμὴν ὁ καλός. Μάθε τίς ἐστιν ὁ ποιμὴν, καὶ τίς ἐστιν ὁ καλός. Αὐτὸς ἑρμηνεύει. Ὁ ἀληθινὸς ποιμὴν τὴν ψυχὴν αὐτοῦ τίθησιν ὑπὲρ τῶν προβάτων",
+  "fonte_url": "https://khazarzar.skeptik.net/pgm/PG_Migne/Basilius%20Caesariensis_PG%2029-32/In%20Mamantem%20martyrem.pdf",
+  "traducao_pt": "Ele afasta os falsos e reclama para si a verdade: «Eu sou o bom pastor». Aprende quem é o pastor e quem é o bom. Ele mesmo o explica: o verdadeiro pastor dá a sua vida pelas ovelhas.",
+  "temas": [
+   "Bom Pastor",
+   "verdade"
+  ],
+  "resumo": "O bom pastor se conhece por dar a vida.",
+  "relevancia": 9,
+  "direitos": "domínio público"
+ },
+ {
+  "id": "bernardo-cantares47-jo10-32-o-exemplo-de-fazer-o-bem",
+  "autor": "São Bernardo de Claraval",
+  "autor_id": "São Bernardo de Claraval",
+  "datas": "1090–1153",
+  "titulo_autor": "abade e doutor da Igreja",
+  "obra": "Sermões sobre o Cântico dos Cânticos (Sermones in Cantica canticorum)",
+  "passagem": "47, 5",
+  "edicao": "PL 183",
+  "livro": "joao",
+  "capitulo": 10,
+  "trecho": 3,
+  "versiculos": [
+   32
+  ],
+  "lingua": "la",
+  "original": "Ipse item thalami flos, speculum et exemplum totius beneficentiae, quemadmodum ipse Judaeis protestatus est, dicens: Multa bona opera ostendi vobis ex Patre meo[1202]; et item Scriptura de eo: Qui pertransiit, ait, benefaciendo et sanando omnes[1203].",
+  "fonte_url": "https://mlat.uzh.ch/browser?idno=11258",
+  "traducao_pt": "Ele mesmo é também a flor do tálamo, espelho e exemplo de toda a beneficência, como ele próprio declarou aos judeus, dizendo: «Muitas obras boas vos mostrei, vindas do meu Pai»; e a Escritura diz dele: «Passou fazendo o bem e curando a todos».",
+  "temas": [
+   "boas obras",
+   "exemplo"
+  ],
+  "resumo": "Cristo é o espelho de quem passa fazendo o bem.",
+  "relevancia": 10,
+  "direitos": "domínio público"
  }
 ]
